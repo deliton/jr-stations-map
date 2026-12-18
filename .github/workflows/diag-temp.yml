@@ -1,0 +1,36 @@
+name: Temporary unit test diagnostics
+
+on:
+  pull_request:
+    types: [synchronize]
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    name: Unit test failure messages
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_16.4.app
+      - name: Run unit tests
+        run: |
+          xcodebuild test \
+            -project JRStationsMap.xcodeproj \
+            -scheme JRStationsMap \
+            -destination "platform=iOS Simulator,name=iPhone 16,OS=latest" \
+            -derivedDataPath build/DerivedData \
+            -resultBundlePath build/diag.xcresult \
+            -skipPackagePluginValidation \
+            -skipMacroValidation \
+            -only-testing:JRStationsMapTests/PreviewTests/test_ButtonChip_Preview \
+            -parallel-testing-enabled NO \
+            CODE_SIGNING_ALLOWED=NO > build-log.txt 2>&1 || true
+          grep -n -i -E "fatal|crash|error|Switch to|failed|SIMULATOR" build-log.txt | grep -v -E "^.*(Compil|warning: unable)" | tail -80
+      - name: Test results
+        run: |
+          xcrun xcresulttool get test-results tests --path build/diag.xcresult | head -c 30000
+          find ~/Library/Logs/DiagnosticReports -name '*JRStationsMap*' -mmin -60 -print -exec head -c 6000 {} \; || true
