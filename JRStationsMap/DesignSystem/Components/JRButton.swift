@@ -31,7 +31,7 @@ struct JRButtonKind {
     )
     static let ctaOutline = JRButtonKind(
         height: Size.buttonXL, radius: Radius.pt16, padding: Space.pt20, gap: Space.pt10, iconSize: Size.icon,
-        text: .cta, background: nil, foreground: .onColor, border: .chromeBorder
+        text: .cta, background: nil, foreground: .onColored, border: .chromeBorder
     )
     static let small = JRButtonKind(
         height: Size.buttonSmall, radius: Radius.pt12, padding: Space.pt14, gap: Space.pt8, iconSize: Size.iconSM,

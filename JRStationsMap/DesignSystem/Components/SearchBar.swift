@@ -35,11 +35,11 @@ struct SearchField: View {
             JRIcon(resource: .search, size: Size.icon)
                 .foregroundStyle(Color(.ink))
             TextField(placeholder, text: $text, prompt: Text(placeholder).foregroundStyle(Color(.textSecondary)))
-            .jrTextStyle(.input)
-            .foregroundStyle(Color(.ink))
-            .focused($isFocused)
-            .submitLabel(.search)
-            .autocorrectionDisabled()
+                .jrTextStyle(.input)
+                .foregroundStyle(Color(.ink))
+                .focused($isFocused)
+                .submitLabel(.search)
+                .autocorrectionDisabled()
             if !text.isEmpty {
                 clearButton
             }

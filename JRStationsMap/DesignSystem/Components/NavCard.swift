@@ -10,7 +10,7 @@ struct NavCardStyle {
 
     static let dark = NavCardStyle(
         background: .inkSurface, title: .onDark, subtitle: .onDarkMuted,
-        tile: .history, tileIcon: .onColor, chevron: .onDark
+        tile: .history, tileIcon: .onColored, chevron: .onDark
     )
     static let light = NavCardStyle(
         background: .surface, title: .ink, subtitle: .textSecondary,

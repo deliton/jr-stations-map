@@ -27,7 +27,8 @@ struct TextCard: View {
 }
 
 enum TextSample {
-    static let unesco = "Tō-ji was listed as a World Heritage Site in 1994, "
+    static let unesco =
+        "Tō-ji was listed as a World Heritage Site in 1994, "
         + "as part of the Historic Monuments of Ancient Kyoto."
 }
 

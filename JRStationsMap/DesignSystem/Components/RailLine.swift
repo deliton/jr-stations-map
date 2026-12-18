@@ -23,7 +23,7 @@ struct LineBadge: View {
     var body: some View {
         Text(line.name)
             .jrTextStyle(.label)
-            .foregroundStyle(Color(.onColor))
+            .foregroundStyle(Color(.onColored))
             .padding(.vertical, Space.pt5)
             .padding(.horizontal, Space.pt10)
             .background(Color(line.color), in: shape)

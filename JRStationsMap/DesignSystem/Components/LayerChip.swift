@@ -54,12 +54,12 @@ struct LayerChipMarker: View {
         switch marker {
         case .dot:
             Circle()
-                .fill(Color(.onColor))
+                .fill(Color(.onColored))
                 .overlay(Circle().strokeBorder(Color(.lineKyoto), lineWidth: 2))
                 .frame(width: 10, height: 10)
         case .badge(let icon, let color):
             JRIcon(resource: icon, size: Size.icon2XS)
-                .foregroundStyle(Color(.onColor))
+                .foregroundStyle(Color(.onColored))
                 .frame(width: Size.icon, height: Size.icon)
                 .background(Color(color), in: Circle())
         }

@@ -40,7 +40,7 @@ enum JRPalette {
         ("floating", .floating),
         ("on-floating", .onFloating),
         ("on-floating-secondary", .onFloatingSecondary),
-        ("on-color", .onColor),
+        ("on-color", .onColored),
         ("pager-active", .pagerActive),
         ("pager-inactive", .pagerInactive),
         ("map-bg", .mapBg),

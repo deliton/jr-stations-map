@@ -6,7 +6,7 @@ struct Stat: Identifiable, Hashable {
 
     var id: String { label }
 
-    static let kyotoStation: [Stat] = [
+    static let kyotoFacts: [Stat] = [
         Stat(label: "Opened", value: "1877"),
         Stat(label: "Building", value: "1997"),
         Stat(label: "JR lines", value: "5"),
@@ -45,7 +45,7 @@ struct StatGrid: View {
 }
 
 #Preview("StatTile · Grid", traits: .sizeThatFitsLayout) {
-    PreviewPair { StatGrid(stats: Stat.kyotoStation) }
+    PreviewPair { StatGrid(stats: Stat.kyotoFacts) }
 }
 
 #Preview("StatTile · Single", traits: .sizeThatFitsLayout) {
