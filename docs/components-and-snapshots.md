@@ -33,7 +33,7 @@ Launch the app with the argument `-playbook` (Edit Scheme, Run, Arguments). The 
 
 `PrefireTestsPlugin` generates `PreviewTests` in `JRStationsMapTests` on every build. Each preview becomes `test_<name>_Preview`, and its reference image is `JRStationsMapTests/__Snapshots__/PreviewTests.generated/<name>.png`. A preview without a reference fails, and so does any pixel difference.
 
-References are recorded on iPhone 16 with iOS 18 (Xcode 16.4), the same simulator CI uses. The tests stop with an error on any other simulator or OS, because images from another device never match.
+References are recorded on the simulator CI uses: iPhone 16 with the newest installed iOS runtime, which is iOS 26 on the `macos-15` runners (the `OS=latest` destination in `scripts/quality/xcode.sh`). `.prefire.yml` pins the device model and the iOS major version, and the tests stop with an error on any other simulator or OS, because images from another device never match. When the runners move to a new iOS major version, update `required_os` and record the references again.
 
 ### Recording or updating references
 
