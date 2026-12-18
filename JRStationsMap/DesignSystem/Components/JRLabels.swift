@@ -51,11 +51,9 @@ struct JRSectionHeader: View {
     }
 }
 
-enum JRTitleScale: String, CaseIterable, Identifiable {
+enum JRTitleScale {
     case station
     case sheet
-
-    var id: String { rawValue }
 
     var title: JRTextStyle { self == .station ? .displayLarge : .displaySmall }
     var japanese: JRTextStyle { self == .station ? .japaneseDisplay : .japaneseTitle }

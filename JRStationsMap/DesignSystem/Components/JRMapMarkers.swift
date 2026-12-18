@@ -1,10 +1,8 @@
 import SwiftUI
 
-enum JRPinSize: String, CaseIterable, Identifiable {
+enum JRPinSize {
     case small
     case large
-
-    var id: String { rawValue }
 
     var diameter: CGFloat { self == .large ? JRSize.pinLarge : JRSize.pinSmall }
     var tail: CGSize { self == .large ? CGSize(width: 8, height: 8) : CGSize(width: 6, height: 6) }

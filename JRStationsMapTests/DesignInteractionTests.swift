@@ -96,4 +96,17 @@ struct DesignInteractionTests {
     func launchArgumentsPickTheRootScreen(arguments: [String], route: JRLaunchRoute) {
         #expect(JRLaunchRoute(arguments: arguments) == route)
     }
+
+    @Test func componentsFallBackToTheDesignDefaults() {
+        let style = JRButtonStyle()
+        #expect(style.variant == .primary)
+        #expect(style.size == .regular)
+        #expect(style.isFullWidth)
+        #expect(JRIconView(icon: .train).size == JRIconSize.medium)
+        #expect(JRIconTile(icon: .train).foreground == JRPalette.ink)
+        #expect(JRCategoryIcon(category: .temple).diameter == JRSize.stationDot)
+        let result = JRSearchResult(title: "Nara", japanese: "奈良", icon: .train, tint: JRPalette.ink)
+        #expect(result.meta.isEmpty)
+        #expect(JRSearchResultRow(result: result, action: JRCatalog.none).query.isEmpty)
+    }
 }
