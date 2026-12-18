@@ -2,7 +2,7 @@ import SwiftUI
 
 struct JRIcon: View {
     let resource: ImageResource
-    var size: CGFloat = Size.icon
+    let size: CGFloat
 
     var body: some View {
         Image(resource)

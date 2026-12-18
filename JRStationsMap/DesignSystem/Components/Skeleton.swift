@@ -61,21 +61,23 @@ struct SkeletonLines: View {
 }
 
 struct Shimmering: ViewModifier {
-    var isAnimated = true
+    let isAnimated: Bool
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var phase: CGFloat = 0
 
     func body(content: Content) -> some View {
         content
             .environment(\.shimmerPhase, isAnimated && !reduceMotion ? phase : nil)
-            .onAppear {
-                guard isAnimated, !reduceMotion else { return }
-                withAnimation(.easeInOut(duration: 1.2).repeatForever(autoreverses: false)) {
-                    phase = 1
-                }
-            }
+            .onAppear(perform: start)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel("Loading")
+    }
+
+    private func start() {
+        guard isAnimated, !reduceMotion else { return }
+        withAnimation(.easeInOut(duration: 1.2).repeatForever(autoreverses: false)) {
+            phase = 1
+        }
     }
 }
 

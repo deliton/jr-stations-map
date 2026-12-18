@@ -23,9 +23,7 @@ struct LayerChip: View {
     @Binding var isOn: Bool
 
     var body: some View {
-        Button {
-            isOn.toggle()
-        } label: {
+        Button(action: toggle) {
             HStack(spacing: Space.pt8) {
                 LayerChipMarker(marker: layer.marker)
                 Text(layer.title)
@@ -40,6 +38,10 @@ struct LayerChip: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(isOn ? .isSelected : [])
+    }
+
+    func toggle() {
+        isOn.toggle()
     }
 
     private var shape: RoundedRectangle {

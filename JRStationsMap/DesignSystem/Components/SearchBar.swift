@@ -49,8 +49,20 @@ struct SearchField: View {
         .frame(height: Size.searchField)
         .background(Color(.bgPage), in: shape)
         .overlay(shape.strokeBorder(Color(isEditing ? .accent : .surfaceSunken), lineWidth: isEditing ? 2 : 1))
-        .onChange(of: isFocused) { _, focused in isEditing = focused }
-        .onChange(of: isEditing) { _, editing in isFocused = editing }
+        .onChange(of: isFocused, focusChanged)
+        .onChange(of: isEditing, editingChanged)
+    }
+
+    func clear() {
+        text = ""
+    }
+
+    private func focusChanged(_: Bool, _ focused: Bool) {
+        isEditing = focused
+    }
+
+    private func editingChanged(_: Bool, _ editing: Bool) {
+        isFocused = editing
     }
 
     private var shape: RoundedRectangle {
@@ -58,9 +70,7 @@ struct SearchField: View {
     }
 
     private var clearButton: some View {
-        Button {
-            text = ""
-        } label: {
+        Button(action: clear) {
             JRIcon(resource: .close, size: Size.iconXS)
                 .foregroundStyle(Color(.ink))
                 .frame(width: 32, height: 32)

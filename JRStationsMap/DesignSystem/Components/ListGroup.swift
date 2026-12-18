@@ -16,11 +16,11 @@ struct ListItem: Identifiable, Hashable {
 
 struct ListRow: View {
     let item: ListItem
-    var showsDivider = false
-    let action: () -> Void
+    let showsDivider: Bool
+    let onSelect: (ListItem) -> Void
 
     var body: some View {
-        Button(action: action) {
+        Button(action: select) {
             HStack(spacing: Space.pt14) {
                 LineBar(line: item.line)
                 VStack(alignment: .leading, spacing: Space.pt2) {
@@ -46,6 +46,10 @@ struct ListRow: View {
             }
         }
     }
+
+    func select() {
+        onSelect(item)
+    }
 }
 
 struct ListCard: View {
@@ -55,9 +59,7 @@ struct ListCard: View {
     var body: some View {
         VStack(spacing: 0) {
             ForEach(items) { item in
-                ListRow(item: item, showsDivider: item != items.last) {
-                    onSelect(item)
-                }
+                ListRow(item: item, showsDivider: item != items.last, onSelect: onSelect)
             }
         }
         .background(Color(.surface))

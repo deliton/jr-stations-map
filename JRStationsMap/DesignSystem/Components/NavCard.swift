@@ -22,7 +22,7 @@ struct NavCard: View {
     let title: String
     let subtitle: String
     let icon: ImageResource
-    var style: NavCardStyle = .light
+    let style: NavCardStyle
     let action: () -> Void
 
     var body: some View {
@@ -53,9 +53,9 @@ struct NavCard: View {
 }
 
 #Preview("NavCard · History", traits: .sizeThatFitsLayout) {
-    PreviewPair { NavCardPreview.history }
+    PreviewPair { NavCardPreview.history {} }
 }
 
 #Preview("NavCard · Nearby", traits: .sizeThatFitsLayout) {
-    PreviewPair { NavCardPreview.nearby }
+    PreviewPair { NavCardPreview.nearby {} }
 }

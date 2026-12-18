@@ -27,7 +27,7 @@ struct JRIconButtonKind {
 struct JRIconButton: View {
     let icon: ImageResource
     let label: String
-    var kind: JRIconButtonKind = .floating
+    let kind: JRIconButtonKind
     let action: () -> Void
 
     var body: some View {
@@ -54,11 +54,11 @@ struct JRIconButton: View {
 }
 
 #Preview("IconButton · Over map", traits: .sizeThatFitsLayout) {
-    PreviewPair(ground: .map) { IconButtonPreview.overMap }
+    PreviewPair(ground: .map) { IconButtonPreview.overMap {} }
 }
 
 #Preview("IconButton · On content", traits: .sizeThatFitsLayout) {
-    PreviewPair { IconButtonPreview.onContent }
+    PreviewPair { IconButtonPreview.onContent {} }
 }
 
 #Preview("IconButton · Dark header", traits: .sizeThatFitsLayout) {

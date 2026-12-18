@@ -7,19 +7,23 @@ struct SegmentedControl: View {
     var body: some View {
         HStack(spacing: Space.pt6) {
             ForEach(options, id: \.self) { option in
-                segment(option)
+                SegmentedControlSegment(option: option, selection: $selection)
             }
         }
         .padding(Space.pt4)
         .background(Color(.surfaceSunken), in: RoundedRectangle(cornerRadius: Radius.pt14, style: .continuous))
     }
 
-    private func segment(_ option: String) -> some View {
+}
+
+struct SegmentedControlSegment: View {
+    let option: String
+    @Binding var selection: String
+
+    var body: some View {
         let isActive = option == selection
         let shape = RoundedRectangle(cornerRadius: Radius.pt11, style: .continuous)
-        return Button {
-            selection = option
-        } label: {
+        return Button(action: select) {
             Text(option)
                 .jrTextStyle(.segment)
                 .foregroundStyle(Color(isActive ? .onPrimary : .textLabel))
@@ -30,6 +34,10 @@ struct SegmentedControl: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(isActive ? .isSelected : [])
+    }
+
+    func select() {
+        selection = option
     }
 }
 

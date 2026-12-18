@@ -122,7 +122,7 @@ struct JRButtonChrome<Label: View>: View {
 }
 
 #Preview("Button · Primary and secondary", traits: .sizeThatFitsLayout) {
-    PreviewPair { ButtonPreview.sheetActions }
+    PreviewPair { ButtonPreview.sheetActions {} }
 }
 
 #Preview("Button · Primary with icon", traits: .sizeThatFitsLayout) {
@@ -130,11 +130,11 @@ struct JRButtonChrome<Label: View>: View {
 }
 
 #Preview("Button · States", traits: .sizeThatFitsLayout) {
-    PreviewPair { ButtonPreview.states }
+    PreviewPair { ButtonPreview.states {} }
 }
 
 #Preview("Button · On dark", traits: .sizeThatFitsLayout) {
-    PreviewPair(ground: .ink) { ButtonPreview.onDark }
+    PreviewPair(ground: .ink) { ButtonPreview.onDark {} }
 }
 
 #Preview("Button · Chip", traits: .sizeThatFitsLayout) {

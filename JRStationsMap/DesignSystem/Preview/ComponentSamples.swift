@@ -2,46 +2,46 @@ import SwiftUI
 
 @MainActor
 enum ButtonPreview {
-    static var sheetActions: some View {
+    static func sheetActions(_ action: @escaping () -> Void) -> some View {
         HStack(spacing: Space.pt10) {
-            JRButton(title: "Open station", kind: .primary) {}
-            JRButton(title: "What's nearby", kind: .secondary) {}
+            JRButton(title: "Open station", kind: .primary, action: action)
+            JRButton(title: "What's nearby", kind: .secondary, action: action)
         }
     }
 
-    static var states: some View {
+    static func states(_ action: @escaping () -> Void) -> some View {
         VStack(spacing: Space.pt10) {
-            JRButton(title: "Open station") {}
+            JRButton(title: "Open station", action: action)
             JRButtonChrome(kind: .primary, isPressed: true) {
                 JRButtonLabel(title: "Open station", icon: nil, kind: .primary)
             }
-            JRButton(title: "Open station") {}
+            JRButton(title: "Open station", action: action)
                 .disabled(true)
         }
     }
 
-    static var onDark: some View {
+    static func onDark(_ action: @escaping () -> Void) -> some View {
         VStack(spacing: Space.pt10) {
-            JRButton(title: "Use my location", icon: .navigate, kind: .ctaLight) {}
-            JRButton(title: "Browse the map instead", kind: .ctaOutline) {}
-            JRButton(title: "See what's nearby", icon: .map, kind: .small) {}
+            JRButton(title: "Use my location", icon: .navigate, kind: .ctaLight, action: action)
+            JRButton(title: "Browse the map instead", kind: .ctaOutline, action: action)
+            JRButton(title: "See what's nearby", icon: .map, kind: .small, action: action)
         }
     }
 }
 
 @MainActor
 enum IconButtonPreview {
-    static var overMap: some View {
+    static func overMap(_ action: @escaping () -> Void) -> some View {
         HStack(spacing: Space.pt12) {
-            JRIconButton(icon: .back, label: "Back", kind: .floating) {}
-            JRIconButton(icon: .navigate, label: "Recenter", kind: .fab) {}
+            JRIconButton(icon: .back, label: "Back", kind: .floating, action: action)
+            JRIconButton(icon: .navigate, label: "Recenter", kind: .fab, action: action)
         }
     }
 
-    static var onContent: some View {
+    static func onContent(_ action: @escaping () -> Void) -> some View {
         HStack(spacing: Space.pt12) {
-            JRIconButton(icon: .map, label: "Show on map", kind: .square) {}
-            JRIconButton(icon: .back, label: "Back", kind: .plain) {}
+            JRIconButton(icon: .map, label: "Show on map", kind: .square, action: action)
+            JRIconButton(icon: .back, label: "Back", kind: .plain, action: action)
         }
     }
 }
@@ -72,17 +72,17 @@ enum ListGroupPreview {
 
 @MainActor
 enum NavCardPreview {
-    static var history: some View {
+    static func history(_ action: @escaping () -> Void) -> some View {
         NavCard(
             title: "History of the area", subtitle: "From Heian-kyō to the railway age",
-            icon: .clockHistory, style: .dark
-        ) {}
+            icon: .clockHistory, style: .dark, action: action
+        )
     }
 
-    static var nearby: some View {
+    static func nearby(_ action: @escaping () -> Void) -> some View {
         NavCard(
             title: "Things to do nearby", subtitle: "Temples, food, museums within walking distance",
-            icon: .walker, style: .light
-        ) {}
+            icon: .walker, style: .light, action: action
+        )
     }
 }
