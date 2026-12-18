@@ -25,6 +25,18 @@
       "uiTests": [
         "HomeScreenUITests"
       ]
+    },
+    "playbook": {
+      "description": "Design system components and the Prefire playbook catalog",
+      "sources": [
+        "JRStationsMap/DesignSystem/**",
+        "JRStationsMap/Resources/**",
+        "JRStationsMap/Info.plist",
+        ".prefire.yml"
+      ],
+      "uiTests": [
+        "PlaybookUITests"
+      ]
     }
   },
   "noUiImpact": [

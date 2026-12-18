@@ -1,0 +1,87 @@
+import SwiftUI
+
+struct RailLine: Identifiable, Hashable {
+    let name: String
+    let color: ColorResource
+    var isShinkansen = false
+
+    var id: String { name }
+
+    static let kyoto = RailLine(name: "Kyoto Line", color: .lineKyoto)
+    static let biwako = RailLine(name: "Biwako Line", color: .lineBiwako)
+    static let sagano = RailLine(name: "Sagano Line", color: .lineSagano)
+    static let nara = RailLine(name: "Nara Line", color: .lineNara)
+    static let shinkansen = RailLine(name: "Tōkaidō Shinkansen", color: .lineShinkansen, isShinkansen: true)
+
+    static let kyotoStation: [RailLine] = [.kyoto, .biwako, .sagano, .nara, .shinkansen]
+}
+
+struct LineBadge: View {
+    let line: RailLine
+    @Environment(\.colorScheme) private var colorScheme
+
+    var body: some View {
+        Text(line.name)
+            .jrTextStyle(.label)
+            .foregroundStyle(Color(.onColor))
+            .padding(.vertical, Space.pt5)
+            .padding(.horizontal, Space.pt10)
+            .background(Color(line.color), in: shape)
+            .overlay {
+                if line.isShinkansen && colorScheme == .dark {
+                    shape.strokeBorder(Color(.chromeBorder), lineWidth: 1)
+                }
+            }
+    }
+
+    private var shape: RoundedRectangle {
+        RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous)
+    }
+}
+
+struct LineBadgeGroup: View {
+    let lines: [RailLine]
+
+    var body: some View {
+        FlowLayout(spacing: Space.pt6) {
+            ForEach(lines) { LineBadge(line: $0) }
+        }
+    }
+}
+
+struct LineBar: View {
+    let line: RailLine
+
+    var body: some View {
+        RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
+            .fill(Color(line.color))
+            .frame(width: 6, height: 36)
+            .accessibilityHidden(true)
+    }
+}
+
+struct LineChip: View {
+    let line: RailLine
+
+    var body: some View {
+        RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
+            .fill(Color(line.color))
+            .frame(width: 14, height: 6)
+            .accessibilityHidden(true)
+    }
+}
+
+#Preview("LineBadge · Badges", traits: .sizeThatFitsLayout) {
+    PreviewPair { LineBadgeGroup(lines: RailLine.kyotoStation) }
+}
+
+#Preview("LineBadge · Bar and chip", traits: .sizeThatFitsLayout) {
+    PreviewPair {
+        HStack(spacing: Space.pt10) {
+            LineBar(line: .kyoto)
+            LineBar(line: .nara)
+            LineChip(line: .sagano)
+            LineChip(line: .biwako)
+        }
+    }
+}

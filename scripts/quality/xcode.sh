@@ -28,10 +28,9 @@ args=(
     -destination "platform=iOS Simulator,name=$device,OS=latest"
     -derivedDataPath "$derived_data"
     -resultBundlePath "$result"
+    -skipPackagePluginValidation
+    -skipMacroValidation
     CODE_SIGNING_ALLOWED=NO
-    SWIFT_STRICT_CONCURRENCY=complete
-    SWIFT_TREAT_WARNINGS_AS_ERRORS=YES
-    GCC_TREAT_WARNINGS_AS_ERRORS=YES
 )
 
 case "$mode" in

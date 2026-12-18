@@ -2,9 +2,15 @@ import SwiftUI
 
 @main
 struct JRStationsMapApp: App {
+    private let showsCatalog = ProcessInfo.processInfo.arguments.contains("-playbook")
+
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            if showsCatalog {
+                ComponentCatalog()
+            } else {
+                ContentView()
+            }
         }
     }
 }
