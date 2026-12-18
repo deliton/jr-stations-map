@@ -12,7 +12,7 @@ jobs:
     name: Branch name and PR description
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check branch name and description sections
         env:
           PR_BRANCH: ${{ github.head_ref }}

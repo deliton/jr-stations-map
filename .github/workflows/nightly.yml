@@ -28,7 +28,7 @@ jobs:
           - iPhone 16 Pro Max
           - iPhone SE (3rd generation)
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Select Xcode
         run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
       - name: Run the full UI suite three times, stopping at the first failure
@@ -37,7 +37,7 @@ jobs:
         run: scripts/quality/xcode.sh ui-repeat build/ui.xcresult
       - name: Upload test results
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: nightly-ui-${{ strategy.job-index }}
           path: build/ui.xcresult
