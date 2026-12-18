@@ -1,0 +1,75 @@
+included:
+  - JRStationsMap
+  - JRStationsMapTests
+  - JRStationsMapUITests
+
+disabled_rules:
+  - trailing_comma
+  - opening_brace
+
+opt_in_rules:
+  - accessibility_label_for_image
+  - accessibility_trait_for_button
+  - closure_spacing
+  - contains_over_first_not_nil
+  - convenience_type
+  - direct_return
+  - discouraged_optional_boolean
+  - empty_count
+  - empty_string
+  - explicit_init
+  - fatal_error_message
+  - first_where
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - last_where
+  - legacy_random
+  - modifier_order
+  - overridden_super_call
+  - prefer_self_type_over_type_of_self
+  - prefer_zero_over_explicit_init
+  - private_swiftui_state
+  - redundant_nil_coalescing
+  - redundant_type_annotation
+  - shorthand_optional_binding
+  - sorted_first_last
+  - superfluous_else
+  - toggle_bool
+  - unhandled_throwing_task
+  - unneeded_parentheses_in_closure_argument
+  - yoda_condition
+
+line_length:
+  warning: 120
+  error: 120
+  ignores_comments: false
+
+cyclomatic_complexity:
+  warning: 10
+  error: 10
+
+function_body_length:
+  warning: 40
+  error: 40
+
+function_parameter_count:
+  warning: 5
+  error: 5
+
+type_body_length:
+  warning: 200
+  error: 250
+
+file_length:
+  warning: 300
+  error: 400
+
+custom_rules:
+  no_code_comments:
+    name: "No code comments"
+    regex: '(//|/\*)'
+    match_kinds:
+      - comment
+      - doccomment
+    message: "Code comments are not allowed here. Explain the change in the PR description or in docs/."
+    severity: error

@@ -32,7 +32,18 @@ xcodebuild -project JRStationsMap.xcodeproj -scheme JRStationsMap \
 ```
 JRStationsMap.xcodeproj   Xcode project
 JRStationsMap/            App sources and asset catalog
+JRStationsMapTests/       Unit and integration tests (Swift Testing)
+JRStationsMapUITests/     UI tests (XCUITest)
+quality/                  Quality thresholds and the file to UI test map
+scripts/                  Local and CI quality scripts
+docs/                     Project documentation
 ```
+
+## Quality checks
+
+Every pull request runs formatting, linting, complexity, duplication, secret scanning, the build with warnings as errors, unit tests with a coverage gate, dead code detection and the UI tests that cover the files it changes. A single "Quality gate" check summarises them. The full UI suite runs on every push to `main` and every night on three simulators.
+
+Run the same checks locally with `scripts/verify.sh`. How it all works, with diagrams, is in [docs/quality-pipeline.md](docs/quality-pipeline.md). Contributors, including coding agents, follow [AGENTS.md](AGENTS.md).
 
 ## License
 
