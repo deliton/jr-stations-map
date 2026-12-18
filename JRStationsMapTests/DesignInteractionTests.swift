@@ -48,7 +48,7 @@ struct DesignInteractionTests {
         let middle = JRHighlight("Tō-ji", matching: "o")
         #expect(middle.prefix == "T")
         #expect(middle.match == "ō")
-        #expect(String(middle.attributed.characters) == "Tō-ji")
+        #expect(middle.prefix + middle.match + middle.suffix == "Tō-ji")
     }
 
     @Test(arguments: ["", "   ", "Nara"])

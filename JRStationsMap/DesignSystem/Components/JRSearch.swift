@@ -63,13 +63,8 @@ struct JRHighlight: Hashable {
         suffix = String(text[range.upperBound...])
     }
 
-    var attributed: AttributedString {
-        var result = AttributedString(prefix)
-        var highlighted = AttributedString(match)
-        highlighted.font = JRTextStyle.resultMatch.font
-        result.append(highlighted)
-        result.append(AttributedString(suffix))
-        return result
+    var text: Text {
+        Text("\(prefix)\(Text(match).font(JRTextStyle.resultMatch.font))\(suffix)")
     }
 }
 
@@ -115,7 +110,7 @@ struct JRSearchResultRow: View {
 
     private var titleLine: some View {
         HStack(alignment: .firstTextBaseline, spacing: JRSpacing.space8) {
-            Text(JRHighlight(result.title, matching: query).attributed)
+            JRHighlight(result.title, matching: query).text
                 .jrTextStyle(.resultTitle)
                 .foregroundStyle(JRPalette.ink)
             Text(result.japanese)
