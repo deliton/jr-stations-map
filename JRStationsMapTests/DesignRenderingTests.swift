@@ -45,6 +45,12 @@ struct DesignRenderingTests {
         #expect(try Self.render(JRCatalogMap()).size.height > 500)
     }
 
+    @Test func filterBarFallsBackToTheGridIconWithoutAnIcon() throws {
+        let bar = JRFilterBar(selection: .constant(1), segments: [JRSegment(value: 1, title: "All")])
+        let image = try #require(ImageRenderer(content: bar.frame(width: 120)).uiImage)
+        #expect(image.size.height >= JRSize.filterSegment)
+    }
+
     @Test(arguments: [JRLaunchRoute.home, JRLaunchRoute.designCatalog])
     func appRootRendersEveryRoute(route: JRLaunchRoute) throws {
         let renderer = ImageRenderer(content: JRAppRoot(route: route).frame(width: Self.width, height: 852))

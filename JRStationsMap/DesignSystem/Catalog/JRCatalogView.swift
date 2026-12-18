@@ -1,7 +1,7 @@
 import SwiftUI
 
 enum JRCatalog {
-    static func none() {}
+    static var none: () -> Void { {} }
 }
 
 struct JRCatalogView: View {
