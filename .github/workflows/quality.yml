@@ -152,6 +152,7 @@ jobs:
       - name: Select Xcode
         run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
       - name: Build and run unit tests
+        id: tests
         run: scripts/quality/xcode.sh unit build/unit.xcresult
       - name: Extract coverage
         run: python3 scripts/quality/coverage_gate.py extract --xcresult build/unit.xcresult --out build/coverage.json
@@ -193,8 +194,10 @@ jobs:
           path: build/baseline/coverage.json
           key: coverage-main-${{ github.sha }}
       - name: Install Periphery
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: brew install periphery
       - name: Dead code
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: periphery scan --skip-build --index-store-path build/DerivedData/Index.noindex/DataStore
       - name: Upload test results
         if: always()
