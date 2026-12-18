@@ -24,14 +24,15 @@ final class DesignCatalogUITests: XCTestCase {
     }
 
     @MainActor
+    private func drag(in app: XCUIApplication, from start: XCUICoordinate, toHeight height: CGFloat) {
+        start.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: height)))
+    }
+
+    @MainActor
     private func scrollTo(_ target: XCUIElement, in app: XCUIApplication) {
-        let scroll = app.scrollViews["designCatalog.scroll"]
         var attempts = 0
         while !target.isHittable && attempts < 30 {
-            scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85))
-                .press(
-                    forDuration: 0.05,
-                    thenDragTo: scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.2)))
+            drag(in: app, from: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85)), toHeight: 0.2)
             attempts += 1
         }
         XCTAssertTrue(target.isHittable, "Could not scroll to \(target)")
@@ -40,11 +41,7 @@ final class DesignCatalogUITests: XCTestCase {
     @MainActor
     private func bringToTop(_ target: XCUIElement, in app: XCUIApplication) {
         scrollTo(target, in: app)
-        let scroll = app.scrollViews["designCatalog.scroll"]
-        target.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-            .press(
-                forDuration: 0.05,
-                thenDragTo: scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)))
+        drag(in: app, from: target.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)), toHeight: 0.1)
     }
 
     @MainActor

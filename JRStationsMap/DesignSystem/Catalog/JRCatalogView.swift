@@ -61,6 +61,7 @@ struct JRCatalogGrid<Item: Identifiable, Cell: View>: View {
                     ForEach(items[start..<min(start + columns, items.count)]) { item in
                         cell(item)
                             .frame(maxWidth: .infinity, alignment: .leading)
+                            .accessibilityElement(children: .combine)
                     }
                     let filler = JRCatalogGrid.padding(for: items.count, start: start, columns: columns)
                     ForEach(0..<filler, id: \.self) { _ in

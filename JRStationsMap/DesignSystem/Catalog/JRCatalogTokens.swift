@@ -19,6 +19,7 @@ struct JRCatalogTypography: View {
                         .foregroundStyle(JRPalette.ink)
                     JRCatalogCaption(title: style.name, detail: JRCatalogTypography.detail(for: style))
                 }
+                .accessibilityElement(children: .combine)
             }
         }
     }
@@ -46,6 +47,7 @@ struct JRCatalogMetrics: View {
                         .frame(width: metric.value, height: JRSpacing.space12)
                     JRCatalogCaption(title: metric.name, detail: "\(metric.value.formatted()) pt")
                 }
+                .accessibilityElement(children: .combine)
             }
             JREyebrow(text: "Corner radius")
             JRCatalogGrid(items: JRRadius.scale, columns: 5) { metric in
