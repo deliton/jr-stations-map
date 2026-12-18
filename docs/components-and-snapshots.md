@@ -11,7 +11,7 @@ The design system lives in `JRStationsMap/DesignSystem`. Every component has one
 | --- | --- |
 | `DesignSystem/Foundations` | spacing, radius and size scales, text styles, color and icon tokens |
 | `DesignSystem/Components` | the components and their previews |
-| `DesignSystem/Preview` | preview helpers: `PreviewPair` renders light and dark at a fixed 393 pt width |
+| `DesignSystem/Preview` | preview helpers: `PreviewPair` renders light and dark at a fixed 375 pt width, the canvas Prefire gives components in snapshot tests |
 | `DesignSystem/Playbook` | `ComponentCatalog`, the Playbook screen |
 | `Assets.xcassets/Colors`, `Assets.xcassets/Icons` | color tokens with light and dark values, template SVG icons |
 | `Resources/Fonts` | Inter, Space Grotesk and Noto Sans JP, registered in `Info.plist` |

@@ -18,7 +18,7 @@ enum PreviewGround {
 
 struct PreviewPair<Content: View>: View {
     var ground: PreviewGround = .page
-    var width: CGFloat = 393
+    var width: CGFloat = 375
     var inset: CGFloat = Space.pt16
     @ViewBuilder let content: () -> Content
 
