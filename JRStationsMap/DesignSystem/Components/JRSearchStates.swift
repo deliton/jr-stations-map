@@ -42,9 +42,10 @@ struct JRRecentSearchRow: View {
 struct JRSpinner: View {
     var diameter = JRIconSize.small
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.jrPausesMotion) private var pausesMotion
 
     var body: some View {
-        TimelineView(.animation(paused: reduceMotion)) { context in
+        TimelineView(.animation(paused: reduceMotion || pausesMotion)) { context in
             ZStack {
                 Circle()
                     .stroke(JRPalette.spinnerTrack, lineWidth: JRStroke.focus)
@@ -77,9 +78,10 @@ struct JRLoadingStatus: View {
 
 struct JRSkeletonRow: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.jrPausesMotion) private var pausesMotion
 
     var body: some View {
-        TimelineView(.animation(paused: reduceMotion)) { context in
+        TimelineView(.animation(paused: reduceMotion || pausesMotion)) { context in
             HStack(spacing: JRSpacing.space12) {
                 RoundedRectangle(cornerRadius: JRRadius.radius12)
                     .frame(width: JRSize.tile, height: JRSize.tile)

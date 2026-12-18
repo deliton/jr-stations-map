@@ -8,7 +8,11 @@ struct JRStationsMapApp: App {
 
     var body: some Scene {
         WindowGroup {
-            JRAppRoot(route: JRLaunchRoute(arguments: ProcessInfo.processInfo.arguments))
+            let arguments = ProcessInfo.processInfo.arguments
+            JRAppRoot(
+                route: JRLaunchRoute(arguments: arguments),
+                pausesMotion: JRLaunchRoute.pausesMotion(in: arguments)
+            )
         }
     }
 }

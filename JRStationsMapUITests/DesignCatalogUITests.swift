@@ -12,7 +12,7 @@ final class DesignCatalogUITests: XCTestCase {
     @MainActor
     private func launchCatalog() -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-designCatalog"]
+        app.launchArguments = ["-designCatalog", "-pauseMotion"]
         app.launch()
         XCTAssertTrue(element("designCatalog.title", in: app).waitForExistence(timeout: 10))
         return app
@@ -27,13 +27,24 @@ final class DesignCatalogUITests: XCTestCase {
     private func scrollTo(_ target: XCUIElement, in app: XCUIApplication) {
         let scroll = app.scrollViews["designCatalog.scroll"]
         var attempts = 0
-        while !target.isHittable && attempts < 40 {
-            let start = scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.75))
-            start.press(
-                forDuration: 0.05, thenDragTo: scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.35)))
+        while !target.isHittable && attempts < 30 {
+            scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.85))
+                .press(
+                    forDuration: 0.05,
+                    thenDragTo: scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.2)))
             attempts += 1
         }
         XCTAssertTrue(target.isHittable, "Could not scroll to \(target)")
+    }
+
+    @MainActor
+    private func bringToTop(_ target: XCUIElement, in app: XCUIApplication) {
+        scrollTo(target, in: app)
+        let scroll = app.scrollViews["designCatalog.scroll"]
+        target.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            .press(
+                forDuration: 0.05,
+                thenDragTo: scroll.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)))
     }
 
     @MainActor
@@ -49,7 +60,7 @@ final class DesignCatalogUITests: XCTestCase {
         let app = launchCatalog()
         capture("Design catalog top", of: app)
         for section in Self.sections {
-            scrollTo(element("designCatalog.section.\(section)", in: app), in: app)
+            bringToTop(element("designCatalog.section.\(section)", in: app), in: app)
             capture("Design catalog \(section)", of: app)
         }
     }

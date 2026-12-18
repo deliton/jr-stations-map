@@ -2,7 +2,7 @@
 
 The tokens and components in `JRStationsMap/DesignSystem` come from the JR stations design canvas. The canvas had screens but no saved design system, so the values below were read off the screens and named here.
 
-Run the app with the launch argument `-designCatalog` to open the catalog screen, which shows every token and component. Each component file also has an Xcode preview.
+Run the app with the launch argument `-designCatalog` to open the catalog screen, which shows every token and component. Each component file also has an Xcode preview. Add `-pauseMotion` to freeze the looping animations (pulse rings, spinner, skeleton shimmer); the UI tests use it, because XCUITest waits for the app to go idle and a running animation keeps it busy.
 
 ## Tokens
 

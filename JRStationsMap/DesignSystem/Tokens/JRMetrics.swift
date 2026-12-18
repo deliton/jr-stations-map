@@ -125,3 +125,7 @@ enum JRMotion {
         return elapsed.truncatingRemainder(dividingBy: period) / period
     }
 }
+
+extension EnvironmentValues {
+    @Entry var jrPausesMotion = false
+}

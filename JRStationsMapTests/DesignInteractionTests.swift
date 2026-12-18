@@ -97,6 +97,11 @@ struct DesignInteractionTests {
         #expect(JRLaunchRoute(arguments: arguments) == route)
     }
 
+    @Test func pauseMotionArgumentFreezesAnimations() {
+        #expect(JRLaunchRoute.pausesMotion(in: ["JRStationsMap", "-designCatalog", "-pauseMotion"]))
+        #expect(!JRLaunchRoute.pausesMotion(in: ["JRStationsMap", "-designCatalog"]))
+    }
+
     @Test func componentsFallBackToTheDesignDefaults() {
         let style = JRButtonStyle()
         #expect(style.variant == .primary)

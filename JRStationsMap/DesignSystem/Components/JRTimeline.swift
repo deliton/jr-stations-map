@@ -70,9 +70,10 @@ struct JRPulseRing: View {
     var peakOpacity = 0.35
     var startScale = 1.0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.jrPausesMotion) private var pausesMotion
 
     var body: some View {
-        TimelineView(.animation(paused: reduceMotion)) { context in
+        TimelineView(.animation(paused: reduceMotion || pausesMotion)) { context in
             let progress = JRMotion.progress(at: context.date, period: JRMotion.pulse)
             Circle()
                 .fill(JRPalette.accentBlue.withOpacity(peakOpacity * (1 - progress)))
