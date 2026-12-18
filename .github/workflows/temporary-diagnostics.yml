@@ -22,8 +22,19 @@ jobs:
         run: scripts/quality/xcode.sh unit build/unit.xcresult
       - name: Print per-file coverage
         run: |
-          python3 scripts/quality/coverage_gate.py extract --xcresult build/unit.xcresult --out build/coverage.json
-          cat build/coverage.json
+          xcrun xccov view --report --json build/unit.xcresult > build/report.json
+          python3 - <<'PY'
+          import json
+          report = json.load(open("build/report.json"))
+          for target in report["targets"]:
+              for entry in target["files"]:
+                  if entry["coveredLines"] == entry["executableLines"]:
+                      continue
+                  print("==", entry["path"], entry["coveredLines"], entry["executableLines"])
+                  for function in entry["functions"]:
+                      if function["coveredLines"] < function["executableLines"]:
+                          print("  ", function["lineNumber"], function["name"], function["coveredLines"], function["executableLines"], function["executionCount"])
+          PY
       - name: Print uncovered lines
         run: |
           find JRStationsMap -name '*.swift' | sort | while read -r file; do
@@ -37,27 +48,4 @@ jobs:
                 printf '%s: %s\n' "$number" "$(sed -n "${number}p" "$file")"
               done <<<"$missing"
             fi
-          done
-
-  screenshots:
-    name: Catalog screenshots
-    runs-on: macos-15
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v7
-      - name: Select Xcode
-        run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
-      - name: Run catalog UI tests
-        run: scripts/quality/xcode.sh ui build/ui.xcresult JRStationsMapUITests/DesignCatalogUITests
-      - name: Print screenshots
-        run: |
-          mkdir -p build/attachments build/small
-          xcrun xcresulttool export attachments --path build/ui.xcresult --output-path build/attachments
-          cat build/attachments/manifest.json
-          for image in build/attachments/*.png; do
-            name="$(basename "$image")"
-            sips -Z 1000 "$image" --out "build/small/$name" >/dev/null
-            echo "BEGIN $name"
-            base64 -i "build/small/$name" | fold -w 4000
-            echo "END $name"
           done
