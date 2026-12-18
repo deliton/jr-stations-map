@@ -7,6 +7,7 @@
   "fullSuite": [
     "JRStationsMap.xcodeproj/**",
     "JRStationsMap/JRStationsMapApp.swift",
+    "JRStationsMap/JRAppRoot.swift",
     "JRStationsMap/Assets.xcassets/**",
     "JRStationsMapUITests/Support/**",
     "quality/e2e-map.json",
@@ -24,6 +25,15 @@
       ],
       "uiTests": [
         "HomeScreenUITests"
+      ]
+    },
+    "designSystem": {
+      "description": "Design tokens, component library and the design catalog screen",
+      "sources": [
+        "JRStationsMap/DesignSystem/**"
+      ],
+      "uiTests": [
+        "DesignCatalogUITests"
       ]
     }
   },
