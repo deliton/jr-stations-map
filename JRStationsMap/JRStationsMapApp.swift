@@ -4,7 +4,7 @@ import SwiftUI
 struct JRStationsMapApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppRoot(arguments: ProcessInfo.processInfo.arguments)
         }
     }
 }

@@ -1,0 +1,76 @@
+name: Record snapshots
+
+on:
+  pull_request:
+    types: [labeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: snapshots-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+env:
+  XCODE_VERSION: "16.4"
+  SIMULATOR: iPhone 16
+  SNAPSHOT_DIR: JRStationsMapTests/__Snapshots__
+
+jobs:
+  record:
+    name: Record snapshot references
+    if: >-
+      github.event.label.name == 'snapshots:record' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: macos-15
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+      - name: Select Xcode
+        run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
+      - name: Build for testing
+        run: |
+          xcodebuild build-for-testing \
+            -project JRStationsMap.xcodeproj \
+            -scheme JRStationsMap \
+            -destination "platform=iOS Simulator,name=$SIMULATOR,OS=latest" \
+            -derivedDataPath build/DerivedData \
+            -skipPackagePluginValidation \
+            -skipMacroValidation \
+            CODE_SIGNING_ALLOWED=NO
+      - name: Record references
+        env:
+          TEST_RUNNER_SNAPSHOT_TESTING_RECORD: all
+        run: |
+          rm -rf "$SNAPSHOT_DIR"
+          status=0
+          scripts/quality/xcode.sh unit build/record.xcresult || status=$?
+          echo "Recording run exited with $status, failures are expected because every assertion records"
+          count="$(find "$SNAPSHOT_DIR" -name '*.png' | wc -l | tr -d ' ')"
+          echo "Recorded $count reference images"
+          [ "$count" -gt 0 ]
+      - name: Commit references
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A "$SNAPSHOT_DIR"
+          if git diff --cached --quiet; then
+            echo "References already match the recording"
+          else
+            git commit -m "Record snapshot references"
+            git push origin "HEAD:$HEAD_REF"
+          fi
+      - name: Remove the label
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh api -X DELETE "repos/$REPO/issues/$PR/labels/snapshots%3Arecord" || true

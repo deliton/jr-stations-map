@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4A6B1C0E2D1000010000002D /* Prefire in Frameworks */ = {isa = PBXBuildFile; productRef = 4A6B1C0E2D10000100000028 /* Prefire */; };
+		4A6B1C0E2D1000010000002F /* SnapshotTesting in Frameworks */ = {isa = PBXBuildFile; productRef = 4A6B1C0E2D1000010000002B /* SnapshotTesting */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4A6B1C0E2D1000010000001C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +34,22 @@
 		4A6B1C0E2D10000100000011 /* JRStationsMapUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JRStationsMapUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4A6B1C0E2D10000100000032 /* Exceptions for "JRStationsMap" folder in "JRStationsMap" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4A6B1C0E2D10000100000006 /* JRStationsMap */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4A6B1C0E2D10000100000002 /* JRStationsMap */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				4A6B1C0E2D10000100000032 /* Exceptions for "JRStationsMap" folder in "JRStationsMap" target */,
+			);
 			path = JRStationsMap;
 			sourceTree = "<group>";
 		};
@@ -52,6 +70,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4A6B1C0E2D1000010000002D /* Prefire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +78,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4A6B1C0E2D1000010000002F /* SnapshotTesting in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -106,12 +126,14 @@
 			buildRules = (
 			);
 			dependencies = (
+				4A6B1C0E2D10000100000030 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				4A6B1C0E2D10000100000002 /* JRStationsMap */,
 			);
 			name = JRStationsMap;
 			packageProductDependencies = (
+				4A6B1C0E2D10000100000028 /* Prefire */,
 			);
 			productName = JRStationsMap;
 			productReference = 4A6B1C0E2D10000100000001 /* JRStationsMap.app */;
@@ -128,6 +150,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				4A6B1C0E2D10000100000031 /* PBXTargetDependency */,
 				4A6B1C0E2D1000010000001B /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
@@ -135,6 +158,7 @@
 			);
 			name = JRStationsMapTests;
 			packageProductDependencies = (
+				4A6B1C0E2D1000010000002B /* SnapshotTesting */,
 			);
 			productName = JRStationsMapTests;
 			productReference = 4A6B1C0E2D10000100000010 /* JRStationsMapTests.xctest */;
@@ -195,6 +219,10 @@
 			);
 			mainGroup = 4A6B1C0E2D10000100000004;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				4A6B1C0E2D10000100000026 /* XCRemoteSwiftPackageReference "Prefire" */,
+				4A6B1C0E2D10000100000027 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4A6B1C0E2D10000100000005 /* Products */;
 			projectDirPath = "";
@@ -256,6 +284,14 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		4A6B1C0E2D10000100000030 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 4A6B1C0E2D10000100000029 /* PrefirePlaybookPlugin */;
+		};
+		4A6B1C0E2D10000100000031 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = 4A6B1C0E2D1000010000002C /* PrefireTestsPlugin */;
+		};
 		4A6B1C0E2D1000010000001B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 4A6B1C0E2D10000100000006 /* JRStationsMap */;
@@ -310,6 +346,7 @@
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
@@ -329,6 +366,8 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
 			};
 			name = Debug;
 		};
@@ -372,6 +411,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
@@ -385,6 +425,8 @@
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
 			};
 			name = Release;
 		};
@@ -397,6 +439,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JRStationsMap/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "JR Stations";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -424,6 +467,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JRStationsMap/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "JR Stations";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -552,6 +596,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4A6B1C0E2D10000100000026 /* XCRemoteSwiftPackageReference "Prefire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/BarredEwe/Prefire";
+			requirement = {
+				kind = exactVersion;
+				version = 6.6.3;
+			};
+		};
+		4A6B1C0E2D10000100000027 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/pointfreeco/swift-snapshot-testing";
+			requirement = {
+				kind = exactVersion;
+				version = 1.19.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4A6B1C0E2D10000100000028 /* Prefire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A6B1C0E2D10000100000026 /* XCRemoteSwiftPackageReference "Prefire" */;
+			productName = Prefire;
+		};
+		4A6B1C0E2D10000100000029 /* PrefirePlaybookPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A6B1C0E2D10000100000026 /* XCRemoteSwiftPackageReference "Prefire" */;
+			productName = "plugin:PrefirePlaybookPlugin";
+		};
+		4A6B1C0E2D1000010000002B /* SnapshotTesting */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A6B1C0E2D10000100000027 /* XCRemoteSwiftPackageReference "swift-snapshot-testing" */;
+			productName = SnapshotTesting;
+		};
+		4A6B1C0E2D1000010000002C /* PrefireTestsPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A6B1C0E2D10000100000026 /* XCRemoteSwiftPackageReference "Prefire" */;
+			productName = "plugin:PrefireTestsPlugin";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4A6B1C0E2D1000010000000A /* Project object */;
 }
