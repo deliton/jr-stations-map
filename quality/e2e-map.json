@@ -1,0 +1,47 @@
+{
+  "uiTestTarget": "JRStationsMapUITests",
+  "uiTestDir": "JRStationsMapUITests",
+  "uiTestSupport": [
+    "JRStationsMapUITests/Support/**"
+  ],
+  "fullSuite": [
+    "JRStationsMap.xcodeproj/**",
+    "JRStationsMap/JRStationsMapApp.swift",
+    "JRStationsMap/Assets.xcassets/**",
+    "JRStationsMapUITests/Support/**",
+    "quality/e2e-map.json",
+    ".github/workflows/quality.yml",
+    ".github/workflows/nightly.yml",
+    "scripts/quality/e2e_select.py",
+    "scripts/verify.sh",
+    "scripts/quality/xcode.sh"
+  ],
+  "features": {
+    "home": {
+      "description": "Launch and the home screen",
+      "sources": [
+        "JRStationsMap/ContentView.swift"
+      ],
+      "uiTests": [
+        "HomeScreenUITests"
+      ]
+    }
+  },
+  "noUiImpact": [
+    "**/*.md",
+    "LICENSE",
+    ".gitignore",
+    ".swift-format",
+    ".swiftlint.yml",
+    ".jscpd.json",
+    "docs/**",
+    ".claude/**",
+    ".github/workflows/**",
+    "JRStationsMapTests/**",
+    "quality/config.json",
+    "scripts/quality/**",
+    "ruff.toml",
+    ".periphery.yml",
+    ".shellcheckrc"
+  ]
+}

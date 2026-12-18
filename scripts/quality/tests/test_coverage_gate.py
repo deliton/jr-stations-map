@@ -1,0 +1,74 @@
+import unittest
+
+from coverage_gate import evaluate, from_xccov, percent
+
+RULES = {"minTotalPercent": 80, "minChangedFilePercent": 70, "maxDropPercentPoints": 0}
+
+
+def data(**files):
+    return {"files": {path.replace("__", "/"): {"covered": c, "executable": e} for path, (c, e) in files.items()}}
+
+
+class PercentTests(unittest.TestCase):
+    def test_no_executable_lines_counts_as_covered(self):
+        self.assertEqual(percent(0, 0), 100.0)
+
+    def test_rounds_to_two_places(self):
+        self.assertEqual(percent(2, 3), 66.67)
+
+
+class XccovTests(unittest.TestCase):
+    def test_reads_only_the_app_target_and_relativizes_paths(self):
+        report = {
+            "targets": [
+                {
+                    "name": "AppTests.xctest",
+                    "files": [{"path": "/r/AppTests/T.swift", "coveredLines": 1, "executableLines": 1}],
+                },
+                {"name": "App.app", "files": [{"path": "/r/App/A.swift", "coveredLines": 3, "executableLines": 4}]},
+            ]
+        }
+        result = from_xccov(report, "App.app", "/r")
+        self.assertEqual(result["files"], {"App/A.swift": {"covered": 3, "executable": 4}})
+
+    def test_missing_target_fails(self):
+        with self.assertRaises(SystemExit):
+            from_xccov({"targets": []}, "App.app", "/r")
+
+
+class EvaluateTests(unittest.TestCase):
+    def test_passes_when_above_floors_and_no_drop(self):
+        errors, _ = evaluate(data(App__A_swift=(9, 10)), data(App__A_swift=(9, 10)), ["App/A_swift"], RULES)
+        self.assertEqual(errors, [])
+
+    def test_total_below_floor_fails(self):
+        errors, _ = evaluate(data(App__A=(7, 10)), None, [], RULES)
+        self.assertIn("total coverage 70.00% is below 80%", errors)
+
+    def test_changed_file_below_floor_fails(self):
+        current = data(App__A=(100, 100), App__B=(6, 10))
+        errors, _ = evaluate(current, None, ["App/B"], RULES)
+        self.assertEqual(errors, ["App/B is 60.00% covered, below 70%"])
+
+    def test_unchanged_file_below_file_floor_is_not_checked(self):
+        current = data(App__A=(100, 100), App__B=(6, 10))
+        errors, _ = evaluate(current, None, [], RULES)
+        self.assertEqual(errors, [])
+
+    def test_drop_against_baseline_fails_even_above_floors(self):
+        errors, _ = evaluate(data(App__A=(90, 100)), data(App__A=(95, 100)), [], RULES)
+        self.assertIn("total coverage dropped from 95.00% to 90.00%", errors)
+        self.assertIn("App/A coverage dropped from 95.00% to 90.00%", errors)
+
+    def test_empty_baseline_only_applies_floors(self):
+        errors, lines = evaluate(data(App__A=(9, 10)), {"files": {}}, [], RULES)
+        self.assertEqual(errors, [])
+        self.assertIn("baseline: base commit has no coverage data", lines)
+
+    def test_empty_report_fails(self):
+        errors, _ = evaluate({"files": {}}, None, [], RULES)
+        self.assertIn("coverage report has no files for the app target", errors)
+
+
+if __name__ == "__main__":
+    unittest.main()

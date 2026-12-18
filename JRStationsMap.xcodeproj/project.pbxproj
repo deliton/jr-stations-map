@@ -6,8 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		4A6B1C0E2D1000010000001C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A6B1C0E2D1000010000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A6B1C0E2D10000100000006;
+			remoteInfo = JRStationsMap;
+		};
+		4A6B1C0E2D10000100000025 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A6B1C0E2D1000010000000A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A6B1C0E2D10000100000006;
+			remoteInfo = JRStationsMap;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		4A6B1C0E2D10000100000001 /* JRStationsMap.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JRStationsMap.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A6B1C0E2D10000100000010 /* JRStationsMapTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JRStationsMapTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A6B1C0E2D10000100000011 /* JRStationsMapUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JRStationsMapUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +35,34 @@
 			path = JRStationsMap;
 			sourceTree = "<group>";
 		};
+		4A6B1C0E2D10000100000012 /* JRStationsMapTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JRStationsMapTests;
+			sourceTree = "<group>";
+		};
+		4A6B1C0E2D10000100000013 /* JRStationsMapUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = JRStationsMapUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		4A6B1C0E2D10000100000003 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A6B1C0E2D10000100000016 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A6B1C0E2D1000010000001F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +76,8 @@
 			isa = PBXGroup;
 			children = (
 				4A6B1C0E2D10000100000002 /* JRStationsMap */,
+				4A6B1C0E2D10000100000012 /* JRStationsMapTests */,
+				4A6B1C0E2D10000100000013 /* JRStationsMapUITests */,
 				4A6B1C0E2D10000100000005 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +86,8 @@
 			isa = PBXGroup;
 			children = (
 				4A6B1C0E2D10000100000001 /* JRStationsMap.app */,
+				4A6B1C0E2D10000100000010 /* JRStationsMapTests.xctest */,
+				4A6B1C0E2D10000100000011 /* JRStationsMapUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +117,52 @@
 			productReference = 4A6B1C0E2D10000100000001 /* JRStationsMap.app */;
 			productType = "com.apple.product-type.application";
 		};
+		4A6B1C0E2D10000100000014 /* JRStationsMapTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A6B1C0E2D10000100000018 /* Build configuration list for PBXNativeTarget "JRStationsMapTests" */;
+			buildPhases = (
+				4A6B1C0E2D10000100000015 /* Sources */,
+				4A6B1C0E2D10000100000016 /* Frameworks */,
+				4A6B1C0E2D10000100000017 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A6B1C0E2D1000010000001B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4A6B1C0E2D10000100000012 /* JRStationsMapTests */,
+			);
+			name = JRStationsMapTests;
+			packageProductDependencies = (
+			);
+			productName = JRStationsMapTests;
+			productReference = 4A6B1C0E2D10000100000010 /* JRStationsMapTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4A6B1C0E2D1000010000001D /* JRStationsMapUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A6B1C0E2D10000100000021 /* Build configuration list for PBXNativeTarget "JRStationsMapUITests" */;
+			buildPhases = (
+				4A6B1C0E2D1000010000001E /* Sources */,
+				4A6B1C0E2D1000010000001F /* Frameworks */,
+				4A6B1C0E2D10000100000020 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A6B1C0E2D10000100000024 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4A6B1C0E2D10000100000013 /* JRStationsMapUITests */,
+			);
+			name = JRStationsMapUITests;
+			packageProductDependencies = (
+			);
+			productName = JRStationsMapUITests;
+			productReference = 4A6B1C0E2D10000100000011 /* JRStationsMapUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +175,14 @@
 				TargetAttributes = {
 					4A6B1C0E2D10000100000006 = {
 						CreatedOnToolsVersion = 16.2;
+					};
+					4A6B1C0E2D10000100000014 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 4A6B1C0E2D10000100000006;
+					};
+					4A6B1C0E2D1000010000001D = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 4A6B1C0E2D10000100000006;
 					};
 				};
 			};
@@ -100,12 +201,28 @@
 			projectRoot = "";
 			targets = (
 				4A6B1C0E2D10000100000006 /* JRStationsMap */,
+				4A6B1C0E2D10000100000014 /* JRStationsMapTests */,
+				4A6B1C0E2D1000010000001D /* JRStationsMapUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		4A6B1C0E2D10000100000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A6B1C0E2D10000100000017 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A6B1C0E2D10000100000020 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +239,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		4A6B1C0E2D10000100000015 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A6B1C0E2D1000010000001E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A6B1C0E2D1000010000001B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A6B1C0E2D10000100000006 /* JRStationsMap */;
+			targetProxy = 4A6B1C0E2D1000010000001C /* PBXContainerItemProxy */;
+		};
+		4A6B1C0E2D10000100000024 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A6B1C0E2D10000100000006 /* JRStationsMap */;
+			targetProxy = 4A6B1C0E2D10000100000025 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		4A6B1C0E2D1000010000000C /* Debug */ = {
@@ -298,6 +442,76 @@
 			};
 			name = Release;
 		};
+		4A6B1C0E2D10000100000019 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.deliton.JRStationsMapTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JRStationsMap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JRStationsMap";
+			};
+			name = Debug;
+		};
+		4A6B1C0E2D1000010000001A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.deliton.JRStationsMapTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JRStationsMap.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JRStationsMap";
+			};
+			name = Release;
+		};
+		4A6B1C0E2D10000100000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.deliton.JRStationsMapUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = JRStationsMap;
+			};
+			name = Debug;
+		};
+		4A6B1C0E2D10000100000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.deliton.JRStationsMapUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = JRStationsMap;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -315,6 +529,24 @@
 			buildConfigurations = (
 				4A6B1C0E2D1000010000000C /* Debug */,
 				4A6B1C0E2D1000010000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A6B1C0E2D10000100000018 /* Build configuration list for PBXNativeTarget "JRStationsMapTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A6B1C0E2D10000100000019 /* Debug */,
+				4A6B1C0E2D1000010000001A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A6B1C0E2D10000100000021 /* Build configuration list for PBXNativeTarget "JRStationsMapUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A6B1C0E2D10000100000022 /* Debug */,
+				4A6B1C0E2D10000100000023 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

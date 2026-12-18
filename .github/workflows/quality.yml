@@ -1,0 +1,251 @@
+name: Quality
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.event.pull_request.number || github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+env:
+  XCODE_VERSION: "16.4"
+  SIMULATOR: iPhone 16
+  GITLEAKS_VERSION: "8.24.3"
+  SWIFTLINT_IMAGE: ghcr.io/realm/swiftlint:0.59.1
+  SWIFT_IMAGE: swift:6.1-noble
+  JSCPD_VERSION: "5.4.4"
+
+jobs:
+  changes:
+    name: Changes and e2e selection
+    runs-on: ubuntu-24.04
+    outputs:
+      e2e_mode: ${{ steps.select.outputs.mode }}
+      only_testing: ${{ steps.select.outputs.only_testing }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Validate the e2e map against the tree
+        run: python3 scripts/quality/e2e_select.py validate
+      - name: Select UI tests
+        id: select
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          FULL_LABEL: ${{ contains(github.event.pull_request.labels.*.name, 'e2e:full') }}
+        run: |
+          if [ "$EVENT" = "pull_request" ] && [ "$FULL_LABEL" != "true" ]; then
+            python3 scripts/quality/e2e_select.py select --base "$BASE_SHA" --head HEAD \
+              --github-output "$GITHUB_OUTPUT" --summary "$GITHUB_STEP_SUMMARY"
+          else
+            python3 scripts/quality/e2e_select.py select --base HEAD --head HEAD --full \
+              --github-output "$GITHUB_OUTPUT" --summary "$GITHUB_STEP_SUMMARY"
+          fi
+
+  scripts:
+    name: Scripts and workflows
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/quality/requirements.txt
+      - name: Python lint
+        run: ruff check scripts
+      - name: Python format
+        run: ruff format --check scripts
+      - name: Unit tests of the quality scripts
+        run: python -m unittest discover -s scripts/quality/tests -t scripts/quality -v
+      - name: Shell scripts
+        run: shellcheck scripts/*.sh scripts/quality/*.sh
+      - name: Workflows
+        run: actionlint
+
+  format:
+    name: Swift format
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: swift format lint
+        run: |
+          docker run --rm -v "$PWD:/work" -w /work "$SWIFT_IMAGE" \
+            swift format lint --strict --recursive --parallel JRStationsMap JRStationsMapTests JRStationsMapUITests
+
+  lint:
+    name: SwiftLint
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: swiftlint
+        run: |
+          docker run --rm -v "$PWD:/work" -w /work "$SWIFTLINT_IMAGE" \
+            swiftlint lint --strict --reporter github-actions-logging
+
+  complexity:
+    name: Complexity
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/quality/requirements.txt
+      - run: python scripts/quality/complexity.py
+
+  duplication:
+    name: Duplication
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: npx --yes "jscpd@$JSCPD_VERSION" --config .jscpd.json
+
+  secrets:
+    name: Secrets
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          base="https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}"
+          archive="gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -fsSLO "$base/$archive"
+          curl -fsSLO "$base/gitleaks_${GITLEAKS_VERSION}_checksums.txt"
+          grep " $archive\$" "gitleaks_${GITLEAKS_VERSION}_checksums.txt" | sha256sum --check
+          tar -xzf "$archive" gitleaks
+          sudo mv gitleaks /usr/local/bin/gitleaks
+      - name: Scan commits
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            gitleaks git --redact --verbose --log-opts="$BASE_SHA..HEAD" .
+          else
+            gitleaks git --redact --verbose .
+          fi
+      - name: Scan working tree
+        run: gitleaks dir --redact --verbose .
+
+  unit:
+    name: Build, unit tests, coverage, dead code
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Select Xcode
+        run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
+      - name: Build and run unit tests
+        id: tests
+        run: scripts/quality/xcode.sh unit build/unit.xcresult
+      - name: Extract coverage
+        run: python3 scripts/quality/coverage_gate.py extract --xcresult build/unit.xcresult --out build/coverage.json
+      - name: Restore base coverage
+        id: base-coverage
+        if: github.event_name == 'pull_request'
+        uses: actions/cache/restore@v6
+        with:
+          path: build/baseline/coverage.json
+          key: coverage-main-${{ github.event.pull_request.base.sha }}
+      - name: Compute base coverage
+        if: github.event_name == 'pull_request' && steps.base-coverage.outputs.cache-hit != 'true'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          mkdir -p build/baseline
+          scripts/quality/base_coverage.sh "$BASE_SHA" build/baseline/coverage.json
+      - name: Coverage gate
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            git diff --name-only --diff-filter=AM "$BASE_SHA...HEAD" > build/changed.txt
+            python3 scripts/quality/coverage_gate.py check --current build/coverage.json \
+              --baseline build/baseline/coverage.json --changed-files build/changed.txt --summary "$GITHUB_STEP_SUMMARY"
+          else
+            python3 scripts/quality/coverage_gate.py check --current build/coverage.json --summary "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Keep main coverage as the next baseline
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p build/baseline
+          cp build/coverage.json build/baseline/coverage.json
+      - name: Save main coverage
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/cache/save@v6
+        with:
+          path: build/baseline/coverage.json
+          key: coverage-main-${{ github.sha }}
+      - name: Install Periphery
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: brew install periphery
+      - name: Dead code
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        run: periphery scan --skip-build --index-store-path build/DerivedData/Index.noindex/DataStore
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: unit-xcresult
+          path: build/unit.xcresult
+          if-no-files-found: ignore
+          retention-days: 14
+
+  ui:
+    name: UI tests
+    needs: changes
+    if: needs.changes.outputs.e2e_mode == 'full' || needs.changes.outputs.e2e_mode == 'selected'
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - name: Select Xcode
+        run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
+      - name: Run UI tests
+        env:
+          MODE: ${{ needs.changes.outputs.e2e_mode }}
+          ONLY_TESTING: ${{ needs.changes.outputs.only_testing }}
+        run: |
+          if [ "$MODE" = "full" ]; then
+            scripts/quality/xcode.sh ui-full build/ui.xcresult
+          else
+            read -r -a tests <<<"$ONLY_TESTING"
+            scripts/quality/xcode.sh ui build/ui.xcresult "${tests[@]}"
+          fi
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ui-xcresult
+          path: build/ui.xcresult
+          if-no-files-found: ignore
+          retention-days: 14
+
+  gate:
+    name: Quality gate
+    if: always()
+    needs: [changes, scripts, format, lint, complexity, duplication, secrets, unit, ui]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - name: Every check passed
+        env:
+          NEEDS_JSON: ${{ toJSON(needs) }}
+        run: python3 scripts/quality/gate.py
