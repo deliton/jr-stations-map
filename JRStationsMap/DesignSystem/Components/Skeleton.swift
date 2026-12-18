@@ -63,7 +63,12 @@ struct SkeletonLines: View {
 struct Shimmering: ViewModifier {
     let isAnimated: Bool
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var phase: CGFloat = 0
+    @State private var phase: CGFloat
+
+    init(isAnimated: Bool) {
+        self.isAnimated = isAnimated
+        _phase = State(initialValue: 0)
+    }
 
     func body(content: Content) -> some View {
         content
