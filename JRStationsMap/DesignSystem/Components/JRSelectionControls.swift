@@ -8,6 +8,8 @@ struct JRSegment<Value: Hashable>: Identifiable {
     var id: Value { value }
 }
 
+extension JRSegment: Sendable where Value: Sendable {}
+
 enum JRSelection {
     static func select<Value>(_ value: Value, in binding: Binding<Value>) -> () -> Void {
         { binding.wrappedValue = value }

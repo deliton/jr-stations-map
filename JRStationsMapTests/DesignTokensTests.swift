@@ -129,15 +129,12 @@ struct DesignTokensTests {
         #expect(JRShadow.marker.tint.opacity == 0.45)
     }
 
-    @Test(arguments: [
-        (JRTextStyle.displayLarge, Font.TextStyle.largeTitle),
-        (JRTextStyle.title, Font.TextStyle.title2),
-        (JRTextStyle.body, Font.TextStyle.body),
-        (JRTextStyle.secondary, Font.TextStyle.footnote),
-        (JRTextStyle.caption, Font.TextStyle.caption2),
-    ])
-    func textStylesScaleWithTheMatchingDynamicTypeStyle(style: JRTextStyle, anchor: Font.TextStyle) {
-        #expect(style.anchor == anchor)
+    @Test func textStylesScaleWithTheMatchingDynamicTypeStyle() {
+        #expect(JRTextStyle.displayLarge.anchor == .largeTitle)
+        #expect(JRTextStyle.title.anchor == .title2)
+        #expect(JRTextStyle.body.anchor == .body)
+        #expect(JRTextStyle.secondary.anchor == .footnote)
+        #expect(JRTextStyle.caption.anchor == .caption2)
     }
 
     @Test func textStyleCatalogueIsComplete() {
