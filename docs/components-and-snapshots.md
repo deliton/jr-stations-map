@@ -25,7 +25,7 @@ Launch the app with the argument `-playbook` (Edit Scheme, Run, Arguments). The 
 
 1. Build the view from the tokens in `Foundations`.
 2. Add a `#Preview("Component · State")` for each variant and state, wrapped in `PreviewPair` so it renders in light and dark at a fixed width.
-3. Keep previews deterministic: no animation, no current date, no network. Animated views take a switch to turn the animation off, as `Skeleton` does with `.shimmering(false)`.
+3. Keep previews deterministic: no animation, no current date, no network. Animated views take a switch to turn the animation off, as `Skeleton` does with `.shimmering(false)` and `UserLocationMarker`, `HistoryTimeline` and `SearchLoadingState` do with `isAnimated: false`.
 4. Build. Prefire adds the preview to the Playbook and generates its snapshot test.
 5. Record its reference image as below.
 
