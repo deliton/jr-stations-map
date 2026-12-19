@@ -26,12 +26,14 @@ CREATE TABLE station (
     about_ja TEXT,
     commons_category TEXT,
     apple_place_id TEXT,
-    status TEXT NOT NULL CHECK (status IN ('open', 'closed')),
+    parent_id TEXT REFERENCES station (id),
+    use_state TEXT,
+    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'closed')),
     source TEXT NOT NULL,
     license TEXT NOT NULL
 );
 
-CREATE INDEX station_location ON station (status, lat, lon);
+CREATE INDEX station_location ON station (status, parent_id, lat, lon);
 
 CREATE TABLE station_operator (
     station_id TEXT NOT NULL REFERENCES station (id),

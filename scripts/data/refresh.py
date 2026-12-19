@@ -17,6 +17,8 @@ COVERAGE_FIELDS = {
     "codes": lambda s: bool(s["codes"]),
     "opened_on": lambda s: bool(s["opened_on"]),
     "adjacent": lambda s: s["adjacent_count"] > 0,
+    "part_of_other": lambda s: s["parent_id"] is not None,
+    "shown": lambda s: s["status"] == "open" and s["parent_id"] is None and s["lat"] is not None,
 }
 
 

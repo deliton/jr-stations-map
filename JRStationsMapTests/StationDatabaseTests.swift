@@ -1,0 +1,69 @@
+import Foundation
+import MapKit
+import Testing
+
+@testable import JRStationsMap
+
+struct StationDatabaseTests {
+    static let japan = MKCoordinateRegion(
+        center: CLLocationCoordinate2D(latitude: 36, longitude: 137),
+        span: MKCoordinateSpan(latitudeDelta: 22, longitudeDelta: 24)
+    )
+
+    static func emptyFile() throws -> URL {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".sqlite")
+        try Data().write(to: url)
+        return url
+    }
+
+    @Test func bundledDatabaseListsTheStationsAroundKyoto() throws {
+        let database = try StationDatabase.bundled()
+        let area = StationArea(region: StationMapDefaults.start)
+        let page = try database.stations(in: area, limit: StationMapDefaults.limit)
+        #expect(page.total == page.stations.count)
+        #expect(page.stations.contains { $0.title.hasPrefix("Kyoto") || $0.title.hasPrefix("Kyōto") })
+        let first = try #require(page.stations.first)
+        #expect(abs(first.coordinate.latitude - StationMapDefaults.start.center.latitude) < 0.07)
+    }
+
+    @Test func aCrowdedAreaReturnsOnlyTheCount() throws {
+        let database = try StationDatabase.bundled()
+        let page = try database.stations(in: StationArea(region: Self.japan), limit: StationMapDefaults.limit)
+        #expect(page.total > StationMapDefaults.limit)
+        #expect(page.stations.isEmpty)
+    }
+
+    @Test func areaSpansTheRegion() {
+        let area = StationArea(region: StationMapDefaults.start)
+        #expect(area.north - area.south == StationMapDefaults.start.span.latitudeDelta)
+        #expect(area.east - area.west == StationMapDefaults.start.span.longitudeDelta)
+    }
+
+    @Test func missingFileFailsToOpen() {
+        let url = URL(fileURLWithPath: "/nonexistent/jr-stations.sqlite")
+        #expect(throws: StationDatabaseError.open("unable to open database file")) {
+            try StationDatabase(url: url)
+        }
+    }
+
+    @Test func bundleWithoutTheDatabaseFails() throws {
+        let bundle = try #require(Bundle(path: FileManager.default.temporaryDirectory.path))
+        #expect(throws: StationDatabaseError.open("jr-stations.sqlite is not in the app bundle")) {
+            try StationDatabase.bundled(in: bundle)
+        }
+    }
+
+    @Test func databaseWithoutTablesFailsToQuery() throws {
+        let database = try StationDatabase(url: Self.emptyFile())
+        #expect(throws: StationDatabaseError.query("no such table: station")) {
+            try database.stations(in: StationArea(region: StationMapDefaults.start), limit: 1)
+        }
+    }
+
+    @Test func errorWhileSteppingFailsTheQuery() throws {
+        let database = try StationDatabase(url: Self.emptyFile())
+        #expect(throws: StationDatabaseError.query("integer overflow")) {
+            try database.rows("SELECT abs(-9223372036854775807 - 1)", []) { _ in 0 }
+        }
+    }
+}

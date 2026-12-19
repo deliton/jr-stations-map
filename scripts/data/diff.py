@@ -56,7 +56,18 @@ def section(title: str, changes: Changes, old: dict[str, dict], new: dict[str, d
 
 
 def coverage_table(coverage: dict) -> list[str]:
-    columns = ["stations", "open", "coordinates", "name_en", "kana", "codes", "opened_on", "adjacent", "photo"]
+    columns = [
+        "stations",
+        "open",
+        "part_of_other",
+        "shown",
+        "coordinates",
+        "name_en",
+        "kana",
+        "codes",
+        "adjacent",
+        "photo",
+    ]
     lines = ["### Coverage", "", "| operator | " + " | ".join(columns) + " |"]
     lines.append("|" + " --- |" * (len(columns) + 1))
     for operator, counts in coverage.items():

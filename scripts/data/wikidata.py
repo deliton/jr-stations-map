@@ -40,6 +40,8 @@ def stations_query(operator_qid: str) -> str:
   (SAMPLE(?coord) AS ?location) (GROUP_CONCAT(DISTINCT ?code; separator="|") AS ?codes)
   (MIN(?opened) AS ?openedOn) (SAMPLE(?closed) AS ?closedOn) (SAMPLE(?image) AS ?photo)
   (SAMPLE(?commons) AS ?commonsCategory) (COUNT(DISTINCT ?adjacent) AS ?adjacentCount)
+  (GROUP_CONCAT(DISTINCT ?part; separator="|") AS ?partOf) (SAMPLE(?state) AS ?useState)
+  (SAMPLE(?stateName) AS ?useStateName)
 WHERE {{
   ?s wdt:P137 wd:{operator_qid} ;
      wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
@@ -53,6 +55,8 @@ WHERE {{
   OPTIONAL {{ ?s wdt:P18 ?image }}
   OPTIONAL {{ ?s wdt:P373 ?commons }}
   OPTIONAL {{ ?s wdt:P197 ?adjacent }}
+  OPTIONAL {{ ?s wdt:P361 ?part }}
+  OPTIONAL {{ ?s wdt:P5817 ?state . OPTIONAL {{ ?state rdfs:label ?stateName . FILTER(LANG(?stateName) = "en") }} }}
 }}
 GROUP BY ?s"""
 
@@ -121,6 +125,9 @@ def parse_station(binding: dict, operator_id: str) -> dict:
         "photo": photo_file(value(binding, "photo")),
         "commons_category": value(binding, "commonsCategory"),
         "adjacent_count": int(value(binding, "adjacentCount") or 0),
+        "part_of": sorted(qid(part) for part in (value(binding, "partOf") or "").split("|") if part),
+        "use_state": qid(value(binding, "useState") or "") or None,
+        "use_state_name": value(binding, "useStateName"),
         "operators": [operator_id],
     }
 
@@ -130,7 +137,13 @@ def merge_station(existing: dict, incoming: dict) -> dict:
     merged["adjacent_count"] = max(existing["adjacent_count"], incoming["adjacent_count"])
     merged["operators"] = sorted(set(existing["operators"]) | set(incoming["operators"]))
     merged["codes"] = sorted(set(existing["codes"]) | set(incoming["codes"]))
+    merged["part_of"] = sorted(set(existing["part_of"]) | set(incoming["part_of"]))
     return merged
+
+
+def with_parent(station: dict, known: set[str]) -> dict:
+    parents = [part for part in station.pop("part_of") if part in known and part != station["id"]]
+    return {**station, "parent_id": parents[0] if parents else None}
 
 
 def collect_stations(per_operator: dict[str, list[dict]]) -> list[dict]:
@@ -140,7 +153,8 @@ def collect_stations(per_operator: dict[str, list[dict]]) -> list[dict]:
             station = parse_station(binding, operator_id)
             previous = stations.get(station["id"])
             stations[station["id"]] = merge_station(previous, station) if previous else station
-    return [stations[key] for key in sorted(stations, key=sort_key)]
+    known = set(stations)
+    return [with_parent(stations[key], known) for key in sorted(stations, key=sort_key)]
 
 
 def sort_key(identifier: str) -> tuple[int, str]:

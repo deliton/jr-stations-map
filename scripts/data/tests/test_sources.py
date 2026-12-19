@@ -23,6 +23,9 @@ class WikidataTests(unittest.TestCase):
         self.assertEqual(kyoto["photo"], "Kyoto Station.jpg")
         self.assertEqual(kyoto["status"], "open")
         self.assertEqual(stations[0]["status"], "closed")
+        self.assertEqual(stations[0]["parent_id"], "Q801551")
+        self.assertIsNone(kyoto["parent_id"])
+        self.assertEqual(kyoto["use_state"], "Q55654238")
 
     def test_ambiguous_operator_label_fails(self) -> None:
         bindings = fixtures.operator_bindings()

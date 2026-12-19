@@ -13,10 +13,13 @@ KYOTO = {
     "photo": {"value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kyoto%20Station.jpg"},
     "commonsCategory": {"value": "Kyōto Station"},
     "adjacentCount": {"value": "4"},
+    "partOf": {"value": ENTITY_PREFIX + "Q801551|" + ENTITY_PREFIX + "Q5"},
 }
 
 KYOTO_CENTRAL = {
     "s": {"value": ENTITY_PREFIX + "Q801551"},
+    "useState": {"value": ENTITY_PREFIX + "Q55654238"},
+    "useStateName": {"value": "in use"},
     "nameJa": {"value": "京都駅"},
     "codes": {"value": "CA"},
     "location": {"value": "Point(135.758767 34.985458)"},
@@ -25,6 +28,7 @@ KYOTO_CENTRAL = {
 
 OLD_STOP = {
     "s": {"value": ENTITY_PREFIX + "Q42"},
+    "partOf": {"value": ENTITY_PREFIX + "Q801551"},
     "nameJa": {"value": "旧駅"},
     "closedOn": {"value": "1990-01-01T00:00:00Z"},
     "codes": {"value": ""},
