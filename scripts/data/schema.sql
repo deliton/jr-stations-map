@@ -28,7 +28,7 @@ CREATE TABLE station (
     apple_place_id TEXT,
     parent_id TEXT REFERENCES station (id),
     use_state TEXT,
-    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'closed')),
+    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'suspended', 'closed')),
     source TEXT NOT NULL,
     license TEXT NOT NULL
 );

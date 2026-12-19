@@ -46,6 +46,13 @@ class WikidataTests(unittest.TestCase):
         self.assertIsNone(wikidata.value({"x": {"value": ""}}, "x"))
         self.assertEqual(wikidata.sort_key("L12"), (0, "L12"))
 
+    def test_state_of_use_sets_the_status(self) -> None:
+        self.assertEqual(wikidata.status(None, "Q811683"), "planned")
+        self.assertEqual(wikidata.status(None, "Q111802839"), "suspended")
+        self.assertEqual(wikidata.status(None, "Q11639308"), "closed")
+        self.assertEqual(wikidata.status("2020-01-01", "Q55654238"), "closed")
+        self.assertEqual(wikidata.status(None, None), "open")
+
     def test_station_query_names_operator_and_station_class(self) -> None:
         query = wikidata.stations_query("Q1234")
         self.assertIn("wdt:P137 wd:Q1234 ;", query)

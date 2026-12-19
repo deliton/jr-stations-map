@@ -7,6 +7,18 @@ SPARQL_URL = "https://query.wikidata.org/sparql"
 ENTITY_PREFIX = "http://www.wikidata.org/entity/"
 FILE_PATH_MARKER = "/Special:FilePath/"
 RAILWAY_STATION = "Q55488"
+STATE_STATUS = {
+    "Q11639308": "closed",
+    "Q63065035": "closed",
+    "Q104664889": "closed",
+    "Q122081374": "closed",
+    "Q30108381": "closed",
+    "Q111802839": "suspended",
+    "Q55653430": "suspended",
+    "Q55570340": "suspended",
+    "Q811683": "planned",
+    "Q12377751": "planned",
+}
 
 
 @dataclass(frozen=True)
@@ -109,8 +121,15 @@ def resolve_operators(bindings: list[dict], operators: list[Operator]) -> dict[s
     return resolved
 
 
+def status(closed_on: str | None, use_state: str | None) -> str:
+    if closed_on:
+        return "closed"
+    return STATE_STATUS.get(use_state or "", "open")
+
+
 def parse_station(binding: dict, operator_id: str) -> dict:
     lat, lon = parse_point(value(binding, "location"))
+    use_state = qid(value(binding, "useState") or "") or None
     codes = sorted({code for code in (value(binding, "codes") or "").split("|") if code})
     return {
         "id": qid(binding["s"]["value"]),
@@ -121,12 +140,12 @@ def parse_station(binding: dict, operator_id: str) -> dict:
         "lon": lon,
         "codes": codes,
         "opened_on": parse_date(value(binding, "openedOn")),
-        "status": "closed" if value(binding, "closedOn") else "open",
+        "status": status(value(binding, "closedOn"), use_state),
         "photo": photo_file(value(binding, "photo")),
         "commons_category": value(binding, "commonsCategory"),
         "adjacent_count": int(value(binding, "adjacentCount") or 0),
         "part_of": sorted(qid(part) for part in (value(binding, "partOf") or "").split("|") if part),
-        "use_state": qid(value(binding, "useState") or "") or None,
+        "use_state": use_state,
         "use_state_name": value(binding, "useStateName"),
         "operators": [operator_id],
     }

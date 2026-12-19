@@ -10,6 +10,12 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 | `coverage.json` | Per company: how many stations have coordinates, an English name, kana, station codes, an opening date, adjacent stations and a photo | computed | CC0 1.0 |
 | `meta.json` | Date of the last fetch that changed something | computed | CC0 1.0 |
 
+## How stations are picked
+
+- A station is any Wikidata item with a JR company as operator (P137) that is an instance of railway station (Q55488) or a subclass of it.
+- A station item that is part of (P361) another station item in the set gets `parent_id`. Wikidata splits some big stations into one item per company (Kyōto Station, JR West Kyōto Station, JR Central Kyōto Station); the app shows only the item without a parent.
+- `status` comes from the closing date (P3999, P576) and the state of use (P5817): `closed`, `suspended` (not in operation, temporarily closed), `planned` (proposed, under construction) or `open`. The app shows only `open` stations.
+
 ## Attribution
 
 - Station data: Wikidata contributors, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No attribution is required; the app credits Wikidata anyway.
