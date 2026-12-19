@@ -13,8 +13,12 @@ struct Spinner: View {
         }
         .padding(1)
         .frame(width: 14, height: 14)
-        .rotationEffect(.degrees(-135 + 360 * (progress ?? 0)))
+        .rotationEffect(angle)
         .accessibilityHidden(true)
+    }
+
+    private var angle: Angle {
+        .degrees(-135 + 360 * Double(progress ?? 0))
     }
 }
 

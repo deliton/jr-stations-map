@@ -22,7 +22,7 @@ struct PulseHalo: View {
 
     private var opacity: Double {
         guard let progress else { return Motion.restingOpacity }
-        return fromOpacity * (1 - progress)
+        return fromOpacity * (1 - Double(progress))
     }
 }
 
