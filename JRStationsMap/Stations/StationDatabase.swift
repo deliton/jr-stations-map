@@ -39,6 +39,10 @@ enum StationDatabaseError: Error, Equatable {
 
 final class StationDatabase {
     static let resourceName = "jr-stations"
+    static let openStationsInArea = """
+        FROM station WHERE status = 'open' AND parent_id IS NULL
+        AND lat BETWEEN ?1 AND ?2 AND lon BETWEEN ?3 AND ?4
+        """
 
     private let handle: OpaquePointer
 
@@ -66,8 +70,7 @@ final class StationDatabase {
 
     func stations(in area: StationArea, limit: Int) throws -> StationPage {
         let bounds = [area.south, area.north, area.west, area.east]
-        let filter = "FROM station WHERE status = 'open' AND parent_id IS NULL"
-            + " AND lat BETWEEN ?1 AND ?2 AND lon BETWEEN ?3 AND ?4"
+        let filter = Self.openStationsInArea
         let total = try rows("SELECT COUNT(*) " + filter, bounds) { Int(sqlite3_column_int64($0, 0)) }.first ?? 0
         guard total <= limit else { return StationPage(total: total, stations: []) }
         let sql = "SELECT id, COALESCE(name_en, name_ja, id), lat, lon " + filter + " ORDER BY id"

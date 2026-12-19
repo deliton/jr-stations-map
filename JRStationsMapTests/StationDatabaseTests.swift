@@ -35,8 +35,8 @@ struct StationDatabaseTests {
 
     @Test func areaSpansTheRegion() {
         let area = StationArea(region: StationMapDefaults.start)
-        #expect(area.north - area.south == StationMapDefaults.start.span.latitudeDelta)
-        #expect(area.east - area.west == StationMapDefaults.start.span.longitudeDelta)
+        #expect(abs(area.north - area.south - StationMapDefaults.start.span.latitudeDelta) < 1e-9)
+        #expect(abs(area.east - area.west - StationMapDefaults.start.span.longitudeDelta) < 1e-9)
     }
 
     @Test func missingFileFailsToOpen() {
