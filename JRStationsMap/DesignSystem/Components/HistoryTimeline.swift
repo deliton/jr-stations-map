@@ -1,10 +1,8 @@
 import SwiftUI
 
-struct TimelineEvent: Identifiable, Hashable {
+struct TimelineEvent: Hashable {
     let year: String
     let text: String
-
-    var id: String { year }
 
     static let kyoto: [TimelineEvent] = [
         TimelineEvent(

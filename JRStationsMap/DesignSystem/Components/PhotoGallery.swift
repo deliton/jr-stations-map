@@ -72,11 +72,9 @@ struct PhotoHero: View {
     }
 }
 
-struct PhotoThumb: Identifiable, Hashable {
+struct PhotoThumb: Hashable {
     let caption: String
     let icon: ImageResource
-
-    var id: String { caption }
 
     static let kyotoStation: [PhotoThumb] = [
         PhotoThumb(caption: "Atrium", icon: .atrium),
