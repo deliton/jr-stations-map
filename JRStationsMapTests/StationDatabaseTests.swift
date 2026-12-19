@@ -60,6 +60,12 @@ struct StationDatabaseTests {
         }
     }
 
+    @Test func nullTextReadsAsEmpty() throws {
+        let database = try StationDatabase(url: Self.emptyFile())
+        let values = try database.rows("SELECT NULL UNION ALL SELECT 'Kyoto'", []) { StationDatabase.text($0, 0) }
+        #expect(values == ["", "Kyoto"])
+    }
+
     @Test func errorWhileSteppingFailsTheQuery() throws {
         let database = try StationDatabase(url: Self.emptyFile())
         #expect(throws: StationDatabaseError.query("integer overflow")) {

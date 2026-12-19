@@ -50,9 +50,8 @@ final class StationDatabase {
         var pointer: OpaquePointer?
         let status = sqlite3_open_v2(url.path, &pointer, SQLITE_OPEN_READONLY, nil)
         guard status == SQLITE_OK, let pointer else {
-            let message = pointer.map { String(cString: sqlite3_errmsg($0)) } ?? "status \(status)"
             sqlite3_close(pointer)
-            throw StationDatabaseError.open(message)
+            throw StationDatabaseError.open(String(cString: sqlite3_errstr(status)))
         }
         handle = pointer
     }
@@ -71,7 +70,7 @@ final class StationDatabase {
     func stations(in area: StationArea, limit: Int) throws -> StationPage {
         let bounds = [area.south, area.north, area.west, area.east]
         let filter = Self.openStationsInArea
-        let total = try rows("SELECT COUNT(*) " + filter, bounds) { Int(sqlite3_column_int64($0, 0)) }.first ?? 0
+        let total = try rows("SELECT COUNT(*) " + filter, bounds) { Int(sqlite3_column_int64($0, 0)) }.reduce(0, +)
         guard total <= limit else { return StationPage(total: total, stations: []) }
         let sql = "SELECT id, COALESCE(name_en, name_ja, id), lat, lon " + filter + " ORDER BY id"
         let stations = try rows(sql, bounds) { statement in
@@ -106,7 +105,7 @@ final class StationDatabase {
         return result
     }
 
-    private static func text(_ statement: OpaquePointer, _ column: Int32) -> String {
+    static func text(_ statement: OpaquePointer, _ column: Int32) -> String {
         sqlite3_column_text(statement, column).map { String(cString: $0) } ?? ""
     }
 }
