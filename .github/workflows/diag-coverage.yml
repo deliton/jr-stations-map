@@ -1,0 +1,27 @@
+name: Diagnostic coverage
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  lines:
+    name: Uncovered lines in the station files
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      SIMULATOR: iPhone 16
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo xcode-select -s /Applications/Xcode_16.4.app
+      - run: scripts/quality/xcode.sh unit build/unit.xcresult
+      - name: Print line counts
+        run: |
+          for file in JRStationsMap/Stations/StationDatabase.swift JRStationsMap/Stations/StationMapModel.swift \
+            JRStationsMap/Stations/StationMapView.swift JRStationsMap/ContentView.swift; do
+            echo "== $file"
+            xcrun xccov view --archive --file "$PWD/$file" build/unit.xcresult | grep -E ': 0( |$)' || true
+          done
