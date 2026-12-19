@@ -20,8 +20,7 @@ jobs:
       - run: scripts/quality/xcode.sh unit build/unit.xcresult
       - name: Print line counts
         run: |
-          for file in JRStationsMap/Stations/StationDatabase.swift JRStationsMap/Stations/StationMapModel.swift \
-            JRStationsMap/Stations/StationMapView.swift JRStationsMap/ContentView.swift; do
+          for file in JRStationsMap/Stations/StationDatabase.swift; do
             echo "== $file"
-            xcrun xccov view --archive --file "$PWD/$file" build/unit.xcresult | grep -E ': 0( |$)' || true
+            xcrun xccov view --archive --file "$PWD/$file" build/unit.xcresult || true
           done
