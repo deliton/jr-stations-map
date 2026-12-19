@@ -51,8 +51,9 @@ struct SearchHighlight: Equatable {
     }
 
     var text: Text {
-        let bold = Font.custom("SpaceGrotesk-Bold", size: JRTextStyle.resultName.size)
-        return Text("\(prefix)\(Text(match).font(bold))\(suffix)")
+        var bold = AttributedString(match)
+        bold.font = Font.custom("SpaceGrotesk-Bold", size: JRTextStyle.resultName.size)
+        return Text(AttributedString(prefix) + bold + AttributedString(suffix))
     }
 }
 

@@ -62,10 +62,17 @@ struct LineBar: View {
 
 struct LineChip: View {
     let line: RailLine
+    @Environment(\.colorScheme) private var colorScheme
 
     var body: some View {
         RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
             .fill(Color(line.color))
+            .overlay {
+                if line.isShinkansen && colorScheme == .dark {
+                    RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
+                        .strokeBorder(Color(.chromeBorder), lineWidth: 1)
+                }
+            }
             .frame(width: 14, height: 6)
             .accessibilityHidden(true)
     }
