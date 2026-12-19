@@ -6,17 +6,23 @@ final class HomeScreenUITests: XCTestCase {
     }
 
     @MainActor
-    func testHomeScreenShowsTitleAndIcon() throws {
+    func testHomeMapShowsTheJRStationsAroundKyoto() throws {
         let app = XCUIApplication()
         app.launch()
 
-        let title = app.staticTexts["home.title"]
-        XCTAssertTrue(title.waitForExistence(timeout: 10))
-        XCTAssertEqual(title.label, "JR Stations")
-        XCTAssertTrue(app.images["home.icon"].exists)
+        let status = app.staticTexts["map.status"]
+        XCTAssertTrue(status.waitForExistence(timeout: 15))
+        let loaded = NSPredicate(format: "label ENDSWITH ' JR stations'")
+        let wait = expectation(for: loaded, evaluatedWith: status)
+        XCTAssertEqual(XCTWaiter().wait(for: [wait], timeout: 20), .completed, status.label)
+
+        let stations = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'"))
+        XCTAssertTrue(stations.firstMatch.waitForExistence(timeout: 10))
+        XCTAssertGreaterThan(stations.count, 1)
 
         let screenshot = XCTAttachment(screenshot: app.screenshot())
-        screenshot.name = "Home screen"
+        screenshot.name = "Home map around Kyoto"
         screenshot.lifetime = .keepAlways
         add(screenshot)
     }

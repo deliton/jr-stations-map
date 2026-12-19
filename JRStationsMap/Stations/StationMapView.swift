@@ -1,0 +1,40 @@
+import MapKit
+import SwiftUI
+
+struct StationMapView: View {
+    static let marker = RailLine(name: "JR", color: .lineKyoto)
+
+    @State private var model: StationMapModel
+    @State private var position = MapCameraPosition.region(StationMapDefaults.start)
+
+    init(model: StationMapModel) {
+        _model = State(initialValue: model)
+    }
+
+    var body: some View {
+        Map(position: $position) {
+            ForEach(model.stations) { station in
+                Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
+                    StationDot(line: Self.marker)
+                        .accessibilityElement(children: .ignore)
+                        .accessibilityLabel(station.title)
+                        .accessibilityIdentifier("map.station.\(station.id)")
+                }
+            }
+        }
+        .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
+        .onMapCameraChange(frequency: .onEnd) { context in
+            model.show(context.region)
+        }
+        .overlay(alignment: .top) {
+            Text(model.status)
+                .jrTextStyle(.status)
+                .foregroundStyle(Color(.onFloating))
+                .padding(.vertical, Space.pt8)
+                .padding(.horizontal, Space.pt14)
+                .background(Color(.floating), in: Capsule())
+                .padding(.top, Space.pt8)
+                .accessibilityIdentifier("map.status")
+        }
+    }
+}

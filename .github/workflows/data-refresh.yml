@@ -1,0 +1,90 @@
+name: Data refresh
+
+on:
+  schedule:
+    - cron: "17 3 1 * *"
+  workflow_dispatch:
+  pull_request:
+    types: [labeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-refresh-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+env:
+  DATABASE: JRStationsMap/Stations/jr-stations.sqlite
+
+jobs:
+  refresh:
+    name: Fetch, compare and rebuild the station data
+    if: >-
+      github.event_name != 'pull_request' ||
+      (github.event.label.name == 'data:refresh' &&
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Fetch Wikidata and Wikimedia Commons, compare with data/
+        id: refresh
+        run: |
+          mkdir -p build
+          python scripts/data/refresh.py --data data --database "$DATABASE" \
+            --report build/data-report.md --pr-body build/pr-body.md
+          cat build/data-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the rebuilt database against data/
+        run: python scripts/data/build_db.py --data data --database "$DATABASE" --check
+      - name: Commit to the pull request
+        if: github.event_name == 'pull_request' && steps.refresh.outputs.changed == 'true'
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data "$DATABASE"
+          git commit -m "Refresh station data from Wikidata and Wikimedia Commons"
+          git push origin "HEAD:$HEAD_REF"
+      - name: Open a pull request with the changes
+        if: github.event_name != 'pull_request' && steps.refresh.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          today="$(date -u +%Y-%m-%d)"
+          branch="feature/data-refresh-$today"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data "$DATABASE"
+          git commit -m "Refresh station data from Wikidata and Wikimedia Commons ($today)"
+          git push --force origin "$branch"
+          gh pr view "$branch" >/dev/null 2>&1 || gh pr create --base main --head "$branch" \
+            --title "Station data refresh $today" --body-file build/pr-body.md
+      - name: Record the check when nothing changed
+        if: steps.refresh.outputs.changed != 'true'
+        run: echo "No station, operator or photo changed since the last snapshot." >> "$GITHUB_STEP_SUMMARY"
+      - name: Remove the label
+        if: always() && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh api -X DELETE "repos/$REPO/issues/$PR/labels/data%3Arefresh" || true
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: data-report
+          path: build/
+          if-no-files-found: ignore
+          retention-days: 30

@@ -1,0 +1,129 @@
+import io
+import unittest
+import urllib.error
+
+import commons
+import web
+import wikidata
+
+from tests import fixtures
+
+
+class WikidataTests(unittest.TestCase):
+    def test_fetch_resolves_operators_and_merges_shared_stations(self) -> None:
+        operators, stations = wikidata.fetch(request=fixtures.fake_request)
+        self.assertEqual([o["id"] for o in operators], [o.id for o in wikidata.OPERATORS])
+        self.assertEqual(operators[3]["qid"], fixtures.OPERATOR_QIDS["jr-west"])
+        self.assertEqual([s["id"] for s in stations], ["Q42", "Q801551"])
+        kyoto = stations[1]
+        self.assertEqual(kyoto["operators"], ["jr-central", "jr-west"])
+        self.assertEqual(kyoto["codes"], ["CA", "JR-A31", "JR-E01"])
+        self.assertEqual((kyoto["lat"], kyoto["lon"]), (34.985458, 135.758767))
+        self.assertEqual(kyoto["opened_on"], "1877-02-06")
+        self.assertEqual(kyoto["photo"], "Kyoto Station.jpg")
+        self.assertEqual(kyoto["status"], "open")
+        self.assertEqual(stations[0]["status"], "closed")
+        self.assertEqual(stations[0]["parent_id"], "Q801551")
+        self.assertIsNone(kyoto["parent_id"])
+        self.assertEqual(kyoto["use_state"], "Q55654238")
+
+    def test_ambiguous_operator_label_fails(self) -> None:
+        bindings = fixtures.operator_bindings()
+        bindings.append({"op": {"value": wikidata.ENTITY_PREFIX + "Q999"}, "label": {"value": "東日本旅客鉄道"}})
+        with self.assertRaisesRegex(ValueError, "jr-east"):
+            wikidata.resolve_operators(bindings, wikidata.OPERATORS)
+
+    def test_missing_operator_fails(self) -> None:
+        with self.assertRaisesRegex(ValueError, "jr-hokkaido"):
+            wikidata.resolve_operators([], wikidata.OPERATORS)
+
+    def test_parsers_reject_unusable_values(self) -> None:
+        self.assertEqual(wikidata.parse_point(None), (None, None))
+        self.assertEqual(wikidata.parse_point("Polygon(1 2)"), (None, None))
+        self.assertIsNone(wikidata.parse_date("-0500-01-01T00:00:00Z"))
+        self.assertIsNone(wikidata.parse_date(None))
+        self.assertIsNone(wikidata.photo_file("http://example.org/file.jpg"))
+        self.assertIsNone(wikidata.value({"x": {"value": ""}}, "x"))
+        self.assertEqual(wikidata.sort_key("L12"), (0, "L12"))
+
+    def test_state_of_use_sets_the_status(self) -> None:
+        self.assertEqual(wikidata.status(None, "Q811683"), "planned")
+        self.assertEqual(wikidata.status(None, "Q111802839"), "suspended")
+        self.assertEqual(wikidata.status(None, "Q11639308"), "closed")
+        self.assertEqual(wikidata.status("2020-01-01", "Q55654238"), "closed")
+        self.assertEqual(wikidata.status(None, None), "open")
+
+    def test_station_query_names_operator_and_station_class(self) -> None:
+        query = wikidata.stations_query("Q1234")
+        self.assertIn("wdt:P137 wd:Q1234 ;", query)
+        self.assertIn("wd:Q55488", query)
+        self.assertIn("GROUP BY ?s", query)
+
+
+class CommonsTests(unittest.TestCase):
+    def test_fetch_photos_keeps_attribution(self) -> None:
+        photos = commons.fetch_photos(["Kyoto Station.jpg", "Kyoto Station.jpg"], request=fixtures.fake_request)
+        photo = photos["Kyoto Station.jpg"]
+        self.assertEqual(photo["author"], "Example Author")
+        self.assertEqual(photo["author_url"], "https://commons.wikimedia.org/wiki/User:Example")
+        self.assertEqual(photo["license"], "CC BY-SA 4.0")
+        self.assertEqual(photo["caption_en"], "Kyoto Station at night")
+        self.assertTrue(photo["url_1920"].endswith("/1920px-Kyoto_Station.jpg"))
+
+    def test_photos_without_license_or_author_are_dropped(self) -> None:
+        page = fixtures.commons_page()
+        del page["imageinfo"][0]["extmetadata"]["LicenseShortName"]
+        self.assertIsNone(commons.parse_page(page))
+        self.assertIsNone(commons.parse_page({"title": "File:x.jpg", "missing": True}))
+
+    def test_small_photos_have_no_full_size_url(self) -> None:
+        self.assertIsNone(commons.larger_thumb("https://x/960px-a.jpg", 1200))
+        self.assertEqual(commons.text_and_link(None), (None, None))
+        self.assertEqual(commons.text_and_link('<a href="https://a.example">A</a>'), ("A", "https://a.example"))
+
+    def test_batches_hold_fifty_titles(self) -> None:
+        calls: list[dict] = []
+
+        def record(url: str, data: dict | None = None) -> dict:
+            calls.append(data or {})
+            return {}
+
+        commons.fetch_photos([f"{n}.jpg" for n in range(120)], request=record)
+        self.assertEqual([len(c["titles"].split("|")) for c in calls], [50, 50, 20])
+
+
+class WebTests(unittest.TestCase):
+    def error(self, code: int, retry_after: str | None = None) -> urllib.error.HTTPError:
+        headers = {"Retry-After": retry_after} if retry_after else {}
+        return urllib.error.HTTPError("https://x", code, "error", headers, io.BytesIO())
+
+    def test_retries_on_rate_limit_then_succeeds(self) -> None:
+        responses = [self.error(429, "7"), self.error(503), b'{"ok": true}']
+        waits: list[float] = []
+
+        def opener(request, timeout):
+            self.assertEqual(request.get_header("User-agent"), web.USER_AGENT)
+            item = responses.pop(0)
+            if isinstance(item, Exception):
+                raise item
+            return item
+
+        self.assertEqual(web.request_json("https://x", {"a": "b"}, opener, waits.append), {"ok": True})
+        self.assertEqual(waits, [7.0, 2.0])
+
+    def test_gives_up_on_client_errors_and_after_last_attempt(self) -> None:
+        def forbidden(request, timeout):
+            raise self.error(403)
+
+        with self.assertRaises(urllib.error.HTTPError):
+            web.request_json("https://x", None, forbidden, lambda _: None)
+
+        def busy(request, timeout):
+            raise self.error(503)
+
+        with self.assertRaises(urllib.error.HTTPError):
+            web.request_json("https://x", None, busy, lambda _: None, attempts=2)
+
+
+if __name__ == "__main__":
+    unittest.main()

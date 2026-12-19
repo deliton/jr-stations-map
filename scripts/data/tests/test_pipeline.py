@@ -1,0 +1,139 @@
+import sqlite3
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+import build_db
+import dataset
+import diff
+import manifest
+import refresh
+
+from tests import fixtures
+
+
+class PipelineTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.folder = tempfile.TemporaryDirectory()
+        self.root = Path(self.folder.name)
+        self.data = self.root / "data"
+        self.database = self.root / "app" / "jr-stations.sqlite"
+        self.new = refresh.collect(request=fixtures.fake_request)
+
+    def tearDown(self) -> None:
+        self.folder.cleanup()
+
+    def query(self, sql: str) -> list[tuple]:
+        connection = sqlite3.connect(self.database)
+        try:
+            return connection.execute(sql).fetchall()
+        finally:
+            connection.close()
+
+    def test_first_refresh_writes_data_and_database(self) -> None:
+        changed, report = refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        self.assertTrue(changed)
+        self.assertIn("2 added, 0 removed, 0 changed", report)
+        self.assertEqual(self.query("SELECT COUNT(*) FROM station"), [(2,)])
+        self.assertEqual(
+            self.query("SELECT operator_id FROM station_operator WHERE station_id = 'Q801551'"),
+            [
+                ("jr-central",),
+                ("jr-west",),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT author, license, checked_at FROM photo"),
+            [
+                ("Example Author", "CC BY-SA 4.0", "2027-01-01"),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id FROM station_search WHERE station_search MATCH 'kyoto'"),
+            [
+                ("Q801551",),
+            ],
+        )
+        self.assertEqual(self.query("PRAGMA user_version"), [(1,)])
+        self.assertEqual(build_db.check(self.data, self.database), [])
+
+    def test_second_refresh_with_same_sources_changes_nothing(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        before = self.database.read_bytes()
+        changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new)
+        self.assertFalse(changed)
+        self.assertIn("0 added, 0 removed, 0 changed", report)
+        self.assertEqual(self.database.read_bytes(), before)
+        self.assertEqual(dataset.read(self.data, "meta", {})["fetched_on"], "2027-01-01")
+
+    def test_renamed_station_is_reported_as_changed(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        self.new["stations"][1]["name_en"] = "Kyoto"
+        changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new)
+        self.assertTrue(changed)
+        self.assertIn("- changed: Q801551 Kyoto (name_en)", report)
+
+    def test_check_finds_a_database_that_drifted_from_data(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        connection = sqlite3.connect(self.database)
+        connection.execute("UPDATE station SET name_en = 'Edited' WHERE id = 'Q42'")
+        connection.commit()
+        connection.close()
+        self.assertEqual(build_db.check(self.data, self.database), [f"{self.database}: station differs from data/"])
+        self.assertEqual(build_db.main(["--data", str(self.data), "--database", str(self.database), "--check"]), 1)
+
+    def test_build_command_and_missing_database(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        other = self.root / "other.sqlite"
+        self.assertEqual(build_db.check(self.data, other), [f"{other} does not exist"])
+        self.assertEqual(build_db.main(["--data", str(self.data), "--database", str(other)]), 0)
+        self.assertEqual(build_db.main(["--data", str(self.data), "--database", str(other), "--check"]), 0)
+
+    def test_coverage_counts_each_operator(self) -> None:
+        coverage = self.new["coverage"]
+        self.assertEqual(coverage["jr-west"]["stations"], 2)
+        self.assertEqual(coverage["jr-west"]["open"], 1)
+        self.assertEqual(coverage["jr-central"]["photo"], 1)
+        self.assertEqual(coverage["jr-east"]["stations"], 0)
+        self.assertEqual(coverage["all"]["kana"], 1)
+        self.assertIn("::notice title=Wikidata jr-west::adjacent 1", refresh.notices(coverage)[3])
+
+    def test_long_change_lists_are_cut(self) -> None:
+        rows = [{"id": f"Q{n}", "name_en": str(n)} for n in range(diff.LIST_LIMIT + 5)]
+        lines = diff.section("Stations", diff.compare([], rows), {}, {r["id"]: r for r in rows})
+        self.assertEqual(lines[-2], "- and 5 more")
+        self.assertEqual(diff.label(None, "Q1"), "Q1")
+
+    def test_main_writes_report_pr_body_and_output(self) -> None:
+        report = self.root / "report.md"
+        body = self.root / "body.md"
+        output = self.root / "output"
+        args = ["--data", str(self.data), "--database", str(self.database), "--report", str(report)]
+        args += ["--pr-body", str(body), "--today", "2027-01-01"]
+        with (
+            mock.patch.object(refresh, "collect", return_value=self.new),
+            mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(output)}),
+            mock.patch("sys.stdout"),
+        ):
+            self.assertEqual(refresh.main(args), 0)
+        self.assertIn("### Coverage", report.read_text())
+        for section in ("## Before", "## After", "## How", "## Verification", "## Not verified"):
+            self.assertIn(section, body.read_text())
+        self.assertEqual(output.read_text(), "changed=true\n")
+
+    def test_manifest_names_the_release_after_the_fetch_date(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        out = self.root / "release" / "manifest.json"
+        with mock.patch("sys.stdout"):
+            self.assertEqual(
+                manifest.main(["--data", str(self.data), "--database", str(self.database), "--out", str(out)]), 0
+            )
+        content = manifest.manifest(self.data, self.database)
+        self.assertEqual(content["tag"], "data-2027.01.01")
+        self.assertEqual(content["size"], self.database.stat().st_size)
+        self.assertIn(content["sha256"], (out.parent / "release-notes.md").read_text())
+
+
+if __name__ == "__main__":
+    unittest.main()
