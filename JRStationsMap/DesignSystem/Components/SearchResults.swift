@@ -52,7 +52,9 @@ struct SearchHighlight: Equatable {
 
     var text: Text {
         var bold = AttributedString(match)
-        bold.font = Font.custom("SpaceGrotesk-Bold", size: JRTextStyle.resultName.size)
+        bold[AttributeScopes.SwiftUIAttributes.FontAttribute.self] = Font.custom(
+            "SpaceGrotesk-Bold", size: JRTextStyle.resultName.size
+        )
         return Text(AttributedString(prefix) + bold + AttributedString(suffix))
     }
 }
