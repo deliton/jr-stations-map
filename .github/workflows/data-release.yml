@@ -1,0 +1,47 @@
+name: Data release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - JRStationsMap/Stations/jr-stations.sqlite
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-release
+  cancel-in-progress: false
+
+env:
+  DATABASE: JRStationsMap/Stations/jr-stations.sqlite
+
+jobs:
+  release:
+    name: Publish the database as a release asset
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Check the database against data/
+        run: python scripts/data/build_db.py --data data --database "$DATABASE" --check
+      - name: Write the manifest
+        run: python scripts/data/manifest.py --data data --database "$DATABASE" --out build/manifest.json
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="$(python3 -c 'import json; print(json.load(open("build/manifest.json"))["tag"])')"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          cp "$DATABASE" build/jr-stations.sqlite
+          gh release create "$tag" build/jr-stations.sqlite build/manifest.json \
+            --target "$GITHUB_SHA" --title "Station data $tag" --notes-file build/release-notes.md
+          echo "Published $tag" >> "$GITHUB_STEP_SUMMARY"
