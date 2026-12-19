@@ -29,7 +29,8 @@ struct TimelineEvent: Identifiable, Hashable {
         ),
     ]
 
-    static let kyotoToday = "Kyoto Station's current building, designed by Hiroshi Hara, opened in 1997. "
+    static let kyotoToday =
+        "Kyoto Station's current building, designed by Hiroshi Hara, opened in 1997. "
         + "The temples on this timeline are all within walking distance of its gates."
 }
 

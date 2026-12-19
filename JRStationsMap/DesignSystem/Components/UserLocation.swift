@@ -36,7 +36,7 @@ struct HeadingCone: Shape {
         path.move(to: center)
         for step in 0...12 {
             let degrees = -90 - Self.halfWidth + 2 * Self.halfWidth * Double(step) / 12
-            let radians = degrees * .pi / 180
+            let radians = CGFloat(degrees * .pi / 180)
             path.addLine(to: CGPoint(x: center.x + radius * cos(radians), y: center.y + radius * sin(radians)))
         }
         path.closeSubpath()
