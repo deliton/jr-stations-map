@@ -88,5 +88,5 @@ struct SkeletonListCard: View {
 }
 
 #Preview("Skeleton · Shimmer frame", traits: .sizeThatFitsLayout) {
-    PreviewPair(inset: 0) { SkeletonResults().environment(\.shimmerPhase, 0.5) }
+    PreviewPair(inset: 0) { SkeletonResults().environment(\.loopProgress, 0.5) }
 }

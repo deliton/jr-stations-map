@@ -9,7 +9,7 @@ import UIKit
 struct HostedComponentTests {
     @Test func shimmerStartsItsSweepOnAppear() async throws {
         let phase = Box<CGFloat?>(nil)
-        let window = try Host.show(ShimmerProbe(phase: phase).shimmering())
+        let window = try Host.show(LoopProbe(phase: phase).shimmering())
         try await Host.settle()
         #expect(phase.value == 1)
         window.isHidden = true
@@ -17,9 +17,27 @@ struct HostedComponentTests {
 
     @Test func staticShimmerHasNoSweep() async throws {
         let phase = Box<CGFloat?>(0)
-        let window = try Host.show(ShimmerProbe(phase: phase).shimmering(false))
+        let window = try Host.show(LoopProbe(phase: phase).shimmering(false))
         try await Host.settle()
         #expect(phase.value == nil)
+        window.isHidden = true
+    }
+
+    @Test func pulsesAndSpinnersStartLoopingOnAppear() async throws {
+        let pulse = Box<CGFloat?>(nil)
+        let spin = Box<CGFloat?>(nil)
+        let window = try Host.show(
+            VStack {
+                LoopProbe(phase: pulse).pulsing(true)
+                LoopProbe(phase: spin).spinning(true)
+                UserLocationMarker()
+                NowMarker(isAnimated: true)
+                SearchLoadingState(query: "Kyo", isAnimated: true)
+            }
+        )
+        try await Host.settle()
+        #expect(pulse.value == 1)
+        #expect(spin.value == 1)
         window.isHidden = true
     }
 
@@ -40,9 +58,9 @@ struct HostedComponentTests {
     }
 }
 
-private struct ShimmerProbe: View {
+private struct LoopProbe: View {
     let phase: Box<CGFloat?>
-    @Environment(\.shimmerPhase) private var current
+    @Environment(\.loopProgress) private var current
 
     var body: some View {
         phase.value = current

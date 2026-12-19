@@ -1,0 +1,89 @@
+import SwiftUI
+
+enum CalloutPlacement {
+    case abovePin
+    case belowPin
+}
+
+struct MapCallout: View {
+    let place: MapPlace
+    let kanji: String
+    let meta: String
+    let placement: CalloutPlacement
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            VStack(spacing: 0) {
+                if placement == .belowPin {
+                    tail.rotationEffect(.degrees(180))
+                }
+                box
+                if placement == .abovePin {
+                    tail
+                }
+            }
+            .frame(width: 236)
+        }
+        .buttonStyle(.plain)
+    }
+
+    private var shape: RoundedRectangle {
+        RoundedRectangle(cornerRadius: Radius.pt14, style: .continuous)
+    }
+
+    private var tail: some View {
+        PinTail()
+            .fill(Color(place.layer.tint))
+            .frame(width: 14, height: 8)
+    }
+
+    private var box: some View {
+        HStack(spacing: Space.pt10) {
+            VStack(alignment: .leading, spacing: Space.pt3) {
+                HStack(alignment: .firstTextBaseline, spacing: Space.pt6) {
+                    Text(place.name)
+                        .jrTextStyle(.cardTitle)
+                        .foregroundStyle(Color(.onDark))
+                    Text(kanji)
+                        .jrTextStyle(.jpLabel)
+                        .foregroundStyle(Color(.onDarkMuted))
+                }
+                .lineLimit(1)
+                HStack(spacing: Space.pt6) {
+                    Circle()
+                        .fill(Color(place.layer.tint))
+                        .frame(width: 8, height: 8)
+                    Text(meta)
+                        .jrTextStyle(.meta)
+                        .foregroundStyle(Color(.onDarkSecondary))
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            JRIcon(resource: .arrowRight, size: Size.iconSM)
+                .foregroundStyle(Color(place.layer.onTint))
+                .frame(width: 32, height: 32)
+                .background(
+                    Color(place.layer.tint), in: RoundedRectangle(cornerRadius: Radius.pt10, style: .continuous)
+                )
+        }
+        .padding(.vertical, Space.pt10)
+        .padding(.leading, Space.pt12)
+        .padding(.trailing, Space.pt10)
+        .background(Color(.inkSurface), in: shape)
+        .overlay(shape.strokeBorder(Color(place.layer.tint), lineWidth: 1.5))
+        .jrShadow(.callout)
+    }
+}
+
+#Preview("MapCallout · Above pin", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map) {
+        MapCallout(place: .toji, kanji: "東寺", meta: "Temple · 15 min walk", placement: .abovePin) {}
+    }
+}
+
+#Preview("MapCallout · Below pin", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map) {
+        MapCallout(place: .kyotoTower, kanji: "京都タワー", meta: "View · 1 min walk", placement: .belowPin) {}
+    }
+}

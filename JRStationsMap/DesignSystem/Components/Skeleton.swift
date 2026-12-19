@@ -1,21 +1,10 @@
 import SwiftUI
 
-struct ShimmerPhaseKey: EnvironmentKey {
-    static let defaultValue: CGFloat? = nil
-}
-
-extension EnvironmentValues {
-    var shimmerPhase: CGFloat? {
-        get { self[ShimmerPhaseKey.self] }
-        set { self[ShimmerPhaseKey.self] = newValue }
-    }
-}
-
 struct SkeletonBlock: View {
     var width: CGFloat?
     var height: CGFloat
     var radius: CGFloat
-    @Environment(\.shimmerPhase) private var phase
+    @Environment(\.loopProgress) private var phase
 
     var body: some View {
         shape
@@ -57,37 +46,5 @@ struct SkeletonLines: View {
             }
         }
         .frame(height: 30)
-    }
-}
-
-struct Shimmering: ViewModifier {
-    let isAnimated: Bool
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var phase: CGFloat
-
-    init(isAnimated: Bool) {
-        self.isAnimated = isAnimated
-        _phase = State(initialValue: 0)
-    }
-
-    func body(content: Content) -> some View {
-        content
-            .environment(\.shimmerPhase, isAnimated && !reduceMotion ? phase : nil)
-            .onAppear(perform: start)
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel("Loading")
-    }
-
-    private func start() {
-        guard isAnimated, !reduceMotion else { return }
-        withAnimation(.easeInOut(duration: 1.2).repeatForever(autoreverses: false)) {
-            phase = 1
-        }
-    }
-}
-
-extension View {
-    func shimmering(_ isAnimated: Bool = true) -> some View {
-        modifier(Shimmering(isAnimated: isAnimated))
     }
 }
