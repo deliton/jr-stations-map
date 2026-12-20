@@ -78,7 +78,7 @@ boot_log="$(mktemp)"
 xcrun simctl bootstatus "$udid" -b >"$boot_log" 2>&1 &
 boot_pid=$!
 
-xcodebuild_phase build-for-testing "${common[@]}"
+xcodebuild_phase build-for-testing "${common[@]}" -showBuildTimingSummary
 
 boot_wait="$SECONDS"
 if ! wait "$boot_pid"; then
