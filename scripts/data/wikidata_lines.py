@@ -1,23 +1,26 @@
-from wikidata import RAILWAY_STATION, qid, run_query, value
+from wikidata import qid, run_query, sort_key, value
 
 LINE_BATCH = 150
+STATION_BATCH = 300
 
 
-def adjacency_query(operator_qid: str) -> str:
+def station_values(stations: list[str]) -> str:
+    return "VALUES ?s { " + " ".join(f"wd:{station}" for station in stations) + " }"
+
+
+def adjacency_query(stations: list[str]) -> str:
     return f"""SELECT ?s ?adjacent ?line WHERE {{
-  ?s wdt:P137 wd:{operator_qid} ;
-     wdt:P31/wdt:P279* wd:{RAILWAY_STATION} ;
-     p:P197 ?statement .
+  {station_values(stations)}
+  ?s p:P197 ?statement .
   ?statement ps:P197 ?adjacent .
   OPTIONAL {{ ?statement pq:P81 ?line }}
 }}"""
 
 
-def station_lines_query(operator_qid: str) -> str:
+def station_lines_query(stations: list[str]) -> str:
     return f"""SELECT ?s ?line WHERE {{
-  ?s wdt:P137 wd:{operator_qid} ;
-     wdt:P31/wdt:P279* wd:{RAILWAY_STATION} ;
-     wdt:P81 ?line .
+  {station_values(stations)}
+  ?s wdt:P81 ?line .
 }}"""
 
 
@@ -26,11 +29,10 @@ def parse_station_lines(bindings: list[dict], known: set[str]) -> list[dict]:
     return [{"station": station, "line": line} for station, line in sorted(rows) if station in known]
 
 
-def codes_query(operator_qid: str) -> str:
+def codes_query(stations: list[str]) -> str:
     return f"""SELECT ?s ?code ?line ?codeOperator ?kind WHERE {{
-  ?s wdt:P137 wd:{operator_qid} ;
-     wdt:P31/wdt:P279* wd:{RAILWAY_STATION} ;
-     p:P296 ?statement .
+  {station_values(stations)}
+  ?s p:P296 ?statement .
   ?statement ps:P296 ?code .
   OPTIONAL {{ ?statement pq:P81 ?line }}
   OPTIONAL {{ ?statement pq:P137 ?codeOperator }}
@@ -112,10 +114,12 @@ def fetch(qids: dict[str, str], known: set[str], request) -> dict[str, list[dict
     adjacency: list[dict] = []
     codes: list[dict] = []
     station_lines: list[dict] = []
-    for operator_qid in qids.values():
-        adjacency += parse_adjacency(run_query(adjacency_query(operator_qid), request), known)
-        codes += parse_codes(run_query(codes_query(operator_qid), request))
-        station_lines += parse_station_lines(run_query(station_lines_query(operator_qid), request), known)
+    ordered = sorted(known, key=sort_key)
+    for start in range(0, len(ordered), STATION_BATCH):
+        batch = ordered[start : start + STATION_BATCH]
+        adjacency += parse_adjacency(run_query(adjacency_query(batch), request), known)
+        codes += parse_codes(run_query(codes_query(batch), request))
+        station_lines += parse_station_lines(run_query(station_lines_query(batch), request), known)
     station_lines = [dict(pair) for pair in sorted({tuple(sorted(r.items())) for r in station_lines})]
     adjacency = list({(r["station"], r["adjacent"], r["line"] or ""): r for r in adjacency}.values())
     codes = list({(r["station"], r["code"], r["line"] or ""): r for r in codes}.values())

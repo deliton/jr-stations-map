@@ -5,6 +5,7 @@ import urllib.error
 import commons
 import web
 import wikidata
+import wikidata_lines
 
 from tests import fixtures
 
@@ -59,6 +60,25 @@ class WikidataTests(unittest.TestCase):
         self.assertIn("GROUP BY ?s", query)
 
 
+class WikidataLinesBatchTests(unittest.TestCase):
+    def test_stations_are_asked_for_in_batches(self) -> None:
+        asked: list[str] = []
+
+        def record(url: str, data: dict | None = None) -> dict:
+            asked.append((data or {})["query"])
+            return {"results": {"bindings": []}}
+
+        original = wikidata_lines.STATION_BATCH
+        wikidata_lines.STATION_BATCH = 2
+        try:
+            wikidata_lines.fetch({"jr-west": "Q103"}, {"Q1", "Q2", "Q10"}, record)
+        finally:
+            wikidata_lines.STATION_BATCH = original
+        self.assertEqual(len(asked), 6)
+        self.assertIn("VALUES ?s { wd:Q1 wd:Q2 }", asked[0])
+        self.assertIn("VALUES ?s { wd:Q10 }", asked[3])
+
+
 class CommonsTests(unittest.TestCase):
     def test_fetch_photos_keeps_attribution(self) -> None:
         photos = commons.fetch_photos(["Kyoto Station.jpg", "Kyoto Station.jpg"], request=fixtures.fake_request)
@@ -111,7 +131,7 @@ class WebTests(unittest.TestCase):
         self.assertEqual(waits, [7.0, 2.0])
 
     def test_retries_after_a_timeout(self) -> None:
-        responses: list = [TimeoutError("slow"), urllib.error.URLError("reset"), b"[]"]
+        responses: list = [TimeoutError("slow"), urllib.error.URLError("reset"), b'{"cut', b"[]"]
         waits: list[float] = []
 
         def opener(request, timeout):
@@ -121,7 +141,7 @@ class WebTests(unittest.TestCase):
             return item
 
         self.assertEqual(web.request_json("https://x", None, opener, waits.append), [])
-        self.assertEqual(waits, [1.0, 2.0])
+        self.assertEqual(waits, [1.0, 2.0, 4.0])
 
         def always_slow(request, timeout):
             raise TimeoutError("slow")

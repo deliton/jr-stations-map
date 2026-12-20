@@ -83,8 +83,6 @@ SECTIONS = [
 
 
 def west_lines(query: str) -> list[dict]:
-    if f"wd:{OPERATOR_QIDS['jr-west']} " not in query:
-        return []
     if "p:P197" in query:
         return ADJACENCY
     if "p:P296" in query:
