@@ -36,6 +36,7 @@ jobs:
        github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-24.04
     timeout-minutes: 120
+    environment: ${{ ((github.event_name == 'pull_request' && github.event.label.name == 'text:live') || (github.event_name == 'workflow_dispatch' && inputs.mode == 'live')) && (github.ref == 'refs/heads/main' && 'anthropic' || 'anthropic-pr') || '' }}
     permissions:
       contents: write
       pull-requests: write
