@@ -20,6 +20,7 @@ NOTICE = {
 }
 TRANSLATION_INPUT_TOKENS = 1500
 HIDDEN = ("text", "readings", "labels")
+LEFT_OUT = "English left out"
 DISAMBIGUATION = re.compile(r" \(.*\)$")
 OPERATOR_EN = re.compile(r"^JR(?: East| Central| West| Kyushu| Hokkaido| Shikoku)? ")
 CLOSED = re.compile(r"廃駅|にあった")
@@ -203,6 +204,8 @@ def town_record(job: dict, today: str, status: str) -> dict:
 def unchanged(previous: dict | None, job: dict) -> bool:
     if not previous or previous.get("status") != "ai" or previous.get("prompt_version") != text_ai.PROMPT_VERSION:
         return False
+    if any(str(item.get("reason", "")).startswith(LEFT_OUT) for item in previous.get("dropped", [])):
+        return False
     old = [(s["title"], s["revision"]) for s in previous["sources"]]
     return old == [(s["title"], s["revision"]) for s in job["sources"]]
 
@@ -210,7 +213,7 @@ def unchanged(previous: dict | None, job: dict) -> bool:
 def translated(record: dict, ja: dict, en: dict, names: dict, sources: list[dict]) -> dict:
     problem = text_ai.translation_problem(ja, en)
     if problem:
-        record["dropped"].append({"kind": "translation", "reason": f"English left out: {problem}", "item": en})
+        record["dropped"].append({"kind": "translation", "reason": f"{LEFT_OUT}: {problem}", "item": en})
         merged = text_ai.japanese_only(ja, sources)
     else:
         merged = text_ai.merge(ja, en, names, sources)

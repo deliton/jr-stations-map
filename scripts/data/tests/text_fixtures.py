@@ -81,7 +81,7 @@ ENTITIES = {
     },
     "Q13": {
         "sitelinks": {},
-        "claims": {"P361": [{"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q8"}}}}]},
+        "claims": {"P361": [{"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q93"}}}}]},
     },
     "Q10": {"sitelinks": {"jawiki": {"title": "南駅"}}, "claims": located("Q96")},
 }

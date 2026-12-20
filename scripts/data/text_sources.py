@@ -152,7 +152,7 @@ def with_article(item: dict, request) -> dict:
         return item
     for part in claim_ids(item, PART_OF):
         whole = entity(part, request)
-        if jawiki_title(whole):
+        if (jawiki_title(whole) or "").split(" (")[0].endswith("駅"):
             claims = item.get("claims") or {}
             located = claims if located_in(item) else (whole.get("claims") or {})
             return item | {

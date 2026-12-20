@@ -991,6 +991,8 @@ class RunTests(unittest.TestCase):
         self.assertEqual((record["glossary"][0]["term_en"], record["glossary"][0]["en"]), (None, None))
         self.assertEqual((record["places"][0]["name_en"], record["places"][0]["en"]), (None, None))
         self.assertEqual(record["dropped"][-1]["reason"], "English left out: glossary count differs")
+        job = text_run.prepare(fx.STATIONS[0], fx.fake_request)
+        self.assertFalse(text_run.unchanged(record, job))
 
     def test_station_without_source_is_marked(self) -> None:
         replies = self.root / "replies"
