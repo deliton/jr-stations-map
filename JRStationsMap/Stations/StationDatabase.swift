@@ -105,6 +105,27 @@ final class StationDatabase {
         return StationPage(total: total, stations: stations)
     }
 
+    func linePaths(_ detail: LineDetail) throws -> [LinePath] {
+        let sql = """
+            SELECT line.id, line.color, line_shape.polyline FROM line_shape
+            JOIN line ON line.id = line_shape.line_id WHERE line_shape.zoom = ?1
+            ORDER BY line.name_kind, line.id
+            """
+        return try rows(sql, [detail.rawValue]) { statement in
+            (Self.text(statement, 0), Self.optionalText(statement, 1), Self.text(statement, 2))
+        }
+        .flatMap { lineID, hex, polylines in
+            polylines.split(separator: " ").enumerated().map { index, piece in
+                LinePath(
+                    id: "\(lineID) \(index)",
+                    lineID: lineID,
+                    color: LineColor.color(hex),
+                    coordinates: EncodedPolyline.decode(String(piece))
+                )
+            }
+        }
+    }
+
     func rows<Row>(_ sql: String, _ values: [Double], row: (OpaquePointer) -> Row) throws -> [Row] {
         var pointer: OpaquePointer?
         guard sqlite3_prepare_v2(handle, sql, -1, &pointer, nil) == SQLITE_OK, let statement = pointer else {
@@ -124,6 +145,10 @@ final class StationDatabase {
             throw StationDatabaseError.query(String(cString: sqlite3_errmsg(handle)))
         }
         return result
+    }
+
+    static func optionalText(_ statement: OpaquePointer, _ column: Int32) -> String? {
+        sqlite3_column_text(statement, column).map { String(cString: $0) }
     }
 
     static func text(_ statement: OpaquePointer, _ column: Int32) -> String {

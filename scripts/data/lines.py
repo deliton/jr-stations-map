@@ -3,6 +3,7 @@ import re
 from collections import Counter, defaultdict, deque
 
 import popular
+import transfers
 from geo import distance_km
 
 TOKYO = (35.681236, 139.767125)
@@ -225,11 +226,42 @@ def derive(data: dict, definitions: list[dict] = ()) -> tuple[list[dict], list[d
     for line_id in sorted(edges, key=lambda q: int(q[1:])):
         item = items.get(line_id)
         for operator, pairs in sorted(by_operator(edges[line_id], station_ops).items()):
-            graphs[(line_id, operator)] = graph_of(pairs, coords)
+            graph = graph_of(pairs, coords)
+            graphs[(line_id, operator)] = graph
             if item:
-                lines.append(line_record(item, operator, order_graph(graphs[(line_id, operator)], coords), codes))
+                line = line_record(item, operator, order_graph(graph, coords), codes)
+                lines.append({**line, "loop": is_loop(line, graph)})
     lines, missing = popular.apply(lines, definitions, popular.Network(graphs, coords, codes, items))
-    return under_parents(lines, stations, usable), missing
+    return with_towards(under_parents(lines, stations, usable), stations), missing
+
+
+def is_loop(line: dict, graph: dict[str, set[str]]) -> bool:
+    main = [row["station"] for row in line["stations"] if row["branch"] is None]
+    return len(main) > 2 and main[-1] in graph[main[0]]
+
+
+def end_names(station: dict) -> dict[str, str | None]:
+    return {
+        "ja": transfers.base_name(station["name_ja"]) or None,
+        "en": transfers.base_name_en(station["name_en"]) or None,
+    }
+
+
+def with_towards(lines: list[dict], stations: dict[str, dict]) -> list[dict]:
+    result = []
+    for line in lines:
+        main = [row["station"] for row in line["stations"] if row["branch"] is None]
+        ends = {"toward_start_ja": None, "toward_start_en": None, "toward_end_ja": None, "toward_end_en": None}
+        if main and not line["loop"]:
+            first, last = end_names(stations[main[0]]), end_names(stations[main[-1]])
+            ends = {
+                "toward_start_ja": first["ja"],
+                "toward_start_en": first["en"],
+                "toward_end_ja": last["ja"],
+                "toward_end_en": last["en"],
+            }
+        result.append({**line, **ends})
+    return result
 
 
 def under_parents(lines: list[dict], stations: dict[str, dict], usable: set[str]) -> list[dict]:

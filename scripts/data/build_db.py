@@ -15,8 +15,13 @@ STATION_COLUMNS = (
     "name_ja",
     "name_kana",
     "name_en",
+    "name_romaji",
     "lat",
     "lon",
+    "prefecture_ja",
+    "prefecture_en",
+    "city_ja",
+    "city_en",
     "station_numbers",
     "telegraph_code",
     "other_codes",
@@ -59,8 +64,13 @@ def station_row(station: dict) -> tuple:
         station["name_ja"],
         station["name_kana"],
         station["name_en"],
+        station["name_romaji"],
         station["lat"],
         station["lon"],
+        station["prefecture_ja"],
+        station["prefecture_en"],
+        station["city_ja"],
+        station["city_en"],
         " ".join(station["station_numbers"]) or None,
         station["telegraph_code"],
         " ".join(station["other_codes"]) or None,
@@ -106,6 +116,10 @@ def line_rows(data: dict) -> list[tuple]:
             line["name_en"],
             line["kind"],
             line["color"],
+            line["toward_start_ja"],
+            line["toward_start_en"],
+            line["toward_end_ja"],
+            line["toward_end_en"],
             line["qid"],
         )
         for line in data["lines"]
@@ -118,6 +132,10 @@ def line_station_rows(data: dict) -> list[tuple]:
         for line in data["lines"]
         for row in line["stations"]
     ]
+
+
+def other_line_rows(data: dict) -> list[tuple]:
+    return [(row["station"], row["operator_ja"], row["line_ja"]) for row in data["other_lines"]]
 
 
 def line_section_rows(data: dict) -> list[tuple]:
@@ -160,11 +178,27 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at) for p in data["photos"]])
     search = [(s["id"], s["name_ja"], s["name_kana"], s["name_en"]) for s in data["stations"]]
     insert(connection, "station_search", ("station_id", "name_ja", "name_kana", "name_en"), search)
-    line_columns = ("id", "operator_id", "name_kind", "official_line_ja", "name_ja", "name_en", "kind", "color", "qid")
+    line_columns = (
+        "id",
+        "operator_id",
+        "name_kind",
+        "official_line_ja",
+        "name_ja",
+        "name_en",
+        "kind",
+        "color",
+        "toward_start_ja",
+        "toward_start_en",
+        "toward_end_ja",
+        "toward_end_en",
+        "qid",
+    )
     insert(connection, "line", line_columns, line_rows(data))
     insert(
         connection, "line_station", ("line_id", "station_id", "seq", "station_code", "branch"), line_station_rows(data)
     )
+    other_columns = ("station_id", "operator_name_ja", "line_name_ja")
+    insert(connection, "station_other_line", other_columns, other_line_rows(data))
     section_columns = ("line_id", "seq", "official_line_id", "from_station_id", "to_station_id")
     insert(connection, "line_section", section_columns, line_section_rows(data))
     shape_columns = ("line_id", "zoom", "polyline", "match", "source", "license")

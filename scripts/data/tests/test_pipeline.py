@@ -19,7 +19,7 @@ class PipelineTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.data = self.root / "data"
         self.database = self.root / "app" / "jr-stations.sqlite"
-        self.new = refresh.collect(fixtures.SECTIONS, request=fixtures.fake_request)
+        self.new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
 
     def tearDown(self) -> None:
         self.folder.cleanup()
@@ -82,6 +82,20 @@ class PipelineTests(unittest.TestCase):
             ],
         )
         self.assertEqual(
+            self.query("SELECT toward_start_ja, toward_start_en, toward_end_ja, toward_end_en FROM line"),
+            [("京都", "Kyōto", "東", None)],
+        )
+        self.assertEqual(
+            self.query(
+                "SELECT name_romaji, prefecture_ja, prefecture_en, city_ja, city_en FROM station WHERE id = 'Q801551'"
+            ),
+            [("Kyōto-eki", "京都府", "Kyoto Prefecture", "京都市下京区", "Shimogyō-ku, Kyoto")],
+        )
+        self.assertEqual(
+            self.query("SELECT operator_name_ja, line_name_ja FROM station_other_line ORDER BY 1"),
+            [("京都市", "烏丸線"), ("近畿日本鉄道", "京都線")],
+        )
+        self.assertEqual(
             self.query("SELECT station_numbers, telegraph_code, other_codes FROM station WHERE id = 'Q8'"),
             [
                 ("JR-A33", None, "HGS"),
@@ -137,7 +151,13 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(coverage["all"]["kana"], 1)
         self.assertEqual(coverage["all"]["numbers"], 3)
         self.assertEqual(coverage["all"]["telegraph"], 1)
-        self.assertIn("::notice title=Wikidata jr-west::coordinates 3", refresh.notices(coverage)[3])
+        notice = refresh.notices(coverage)[3]
+        self.assertTrue(notice.startswith("::notice title=Wikidata jr-west::"))
+        self.assertIn("coordinates 3", notice)
+        self.assertEqual(coverage["all"]["city"], 2)
+        self.assertEqual(coverage["all"]["prefecture"], 2)
+        self.assertEqual(coverage["all"]["romaji"], 1)
+        self.assertEqual(coverage["all"]["shown_with_other_lines"], 1)
 
     def test_long_change_lists_are_cut(self) -> None:
         rows = [{"id": f"Q{n}", "name_en": str(n)} for n in range(diff.LIST_LIMIT + 5)]
@@ -155,6 +175,7 @@ class PipelineTests(unittest.TestCase):
             mock.patch.object(refresh, "collect", return_value=self.new),
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=fixtures.SECTIONS),
+            mock.patch.object(refresh.mlit, "other_stations", return_value=fixtures.OTHER_STATIONS),
             mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(output)}),
             mock.patch("sys.stdout"),
         ):

@@ -4,10 +4,13 @@ import unittest
 import urllib.error
 import zipfile
 
+import admin
 import lines
 import mlit
 import popular
+import romaji
 import shapes
+import transfers
 import wikidata_lines
 
 COORDS = {
@@ -190,6 +193,92 @@ class PopularLineTests(unittest.TestCase):
             self.assertTrue({"id", "operator", "name_ja", "sections"} <= set(entry))
 
 
+class StationDetailTests(unittest.TestCase):
+    def test_romaji_follows_hepburn_with_long_vowels(self) -> None:
+        cases = {
+            "きょうとえき": "Kyōto-eki",
+            "おおさかえき": "Ōsaka-eki",
+            "しんばしえき": "Shimbashi-eki",
+            "しんおおさかえき": "Shin'ōsaka-eki",
+            "さっぽろえき": "Sapporo-eki",
+            "はっちょうぼりえき": "Hatchōbori-eki",
+            "ユニバーサルシティえき": "Yunibāsarushiti-eki",
+            "ふぁみりーぱーく": "Famirīpāku",
+            "えき": "Eki",
+            "ん": "N",
+        }
+        for kana, expected in cases.items():
+            self.assertEqual(romaji.romanize(kana), expected, kana)
+        self.assertIsNone(romaji.romanize(None))
+        self.assertIsNone(romaji.romanize("京都"))
+        self.assertIsNone(romaji.romanize("   "))
+
+    def test_a_ward_is_written_with_its_city_and_the_prefecture_is_found_by_its_suffix(self) -> None:
+        ward = {"station": "Q1", "a1_ja": "下京区", "a1_en": "Shimogyō-ku", "a2_ja": "京都市", "a2_en": None}
+        ward |= {"a3_ja": "京都府", "a3_en": "Kyoto Prefecture"}
+        self.assertEqual(
+            admin.place(ward),
+            {
+                "prefecture_ja": "京都府",
+                "prefecture_en": "Kyoto Prefecture",
+                "city_ja": "京都市下京区",
+                "city_en": "Shimogyō-ku",
+            },
+        )
+        only_prefecture = {"station": "Q2", "a1_ja": "北海道", "a1_en": "Hokkaido"}
+        only_prefecture |= {"a2_ja": None, "a2_en": None, "a3_ja": None, "a3_en": None}
+        self.assertEqual(admin.place(only_prefecture)["city_ja"], None)
+        self.assertEqual(admin.place(only_prefecture)["prefecture_en"], "Hokkaido")
+        tokyo_ward = {"station": "Q3", "a1_ja": "千代田区", "a1_en": None, "a2_ja": "東京都", "a2_en": "Tokyo"}
+        tokyo_ward |= {"a3_ja": None, "a3_en": None}
+        self.assertEqual(admin.place(tokyo_ward)["city_ja"], "千代田区")
+        best = admin.by_station([only_prefecture | {"station": "Q9"}, ward | {"station": "Q9"}])
+        self.assertEqual(best["Q9"]["city_ja"], "京都市下京区")
+
+    def test_company_prefixes_are_dropped_from_station_names(self) -> None:
+        self.assertEqual(transfers.base_name("JR東日本神田駅"), "神田")
+        self.assertEqual(transfers.base_name(None), "")
+        self.assertEqual(transfers.base_name_en("JR East Kanda Station"), "Kanda")
+
+    def test_other_companies_lines_match_by_name_and_distance(self) -> None:
+        stations = [
+            {"id": "Q1", "name_ja": "京都駅", "lat": 34.9855, "lon": 135.7588, "parent_id": None},
+            {"id": "Q2", "name_ja": "JR西日本京都駅", "lat": 34.9855, "lon": 135.7588, "parent_id": "Q1"},
+            {"id": "Q3", "name_ja": "未定駅", "lat": None, "lon": None, "parent_id": None},
+        ]
+        others = [
+            {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.9860, 135.7590)},
+            {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (35.5, 135.7)},
+        ]
+        self.assertEqual(
+            transfers.other_lines(stations, others),
+            [{"station": "Q1", "operator_ja": "京都市", "line_ja": "烏丸線"}],
+        )
+
+    def test_line_ends_name_the_direction_except_on_a_loop(self) -> None:
+        stations = {
+            "A": {"name_ja": "JR西日本京都駅", "name_en": "JR West Kyōto Station"},
+            "D": {"name_ja": "大阪駅", "name_en": None},
+        }
+        rows = [{"station": "A", "branch": None}, {"station": "D", "branch": None}]
+        straight, loop = lines.with_towards(
+            [{"stations": rows, "loop": False}, {"stations": rows, "loop": True}], stations
+        )
+        self.assertEqual(
+            (straight["toward_start_ja"], straight["toward_start_en"], straight["toward_end_ja"]),
+            ("京都", "Kyōto", "大阪"),
+        )
+        self.assertIsNone(straight["toward_end_en"])
+        self.assertIsNone(loop["toward_start_ja"])
+        self.assertTrue(
+            lines.is_loop(
+                {"stations": [{"station": s, "branch": None} for s in "ABCE"]},
+                lines.graph_of(pairs("A", "B", "C", "E", "A"), COORDS),
+            )
+        )
+        self.assertFalse(lines.is_loop({"stations": rows}, {"A": {"D"}}))
+
+
 class ParentStationTests(unittest.TestCase):
     def test_a_station_split_by_company_shows_its_lines_on_the_parent(self) -> None:
         stations = {
@@ -306,6 +395,25 @@ class MlitTests(unittest.TestCase):
         with zipfile.ZipFile(buffer, "w") as archive:
             archive.writestr(name, json.dumps({"features": features}))
         return buffer.getvalue()
+
+    def test_other_companies_stations_come_from_the_station_layer(self) -> None:
+        def feature(operator: str, name: str | None, geometry: dict) -> dict:
+            return {"properties": {"N02_003": "烏丸線", "N02_004": operator, "N02_005": name}, "geometry": geometry}
+
+        line = {"type": "LineString", "coordinates": [[135.0, 34.0], [135.002, 34.002]]}
+        found = [
+            feature("京都市", "京都", line),
+            feature("西日本旅客鉄道", "京都", line),
+            feature("京都市", None, line),
+            feature("京都市", "四条", {"type": "Point", "coordinates": [135.0, 34.0]}),
+        ]
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as archive:
+            archive.writestr("N02-25_GML/UTF-8/N02-25_Station.geojson", json.dumps({"features": found}))
+        self.assertEqual(
+            mlit.other_stations(buffer.getvalue()),
+            [{"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.001, 135.001)}],
+        )
 
     def test_jr_sections_keep_operator_kind_and_points(self) -> None:
         sections = mlit.jr_sections(self.archive("N02-25_GML/UTF-8/N02-25_RailroadSection.geojson"))
