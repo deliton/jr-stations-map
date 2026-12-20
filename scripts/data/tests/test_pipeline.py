@@ -88,6 +88,9 @@ class PipelineTests(unittest.TestCase):
             ],
         )
         self.assertEqual(self.query("SELECT value FROM dataset_meta WHERE key = 'mlit_edition'"), [("N02-26",)])
+        attribution = self.query("SELECT value FROM dataset_meta WHERE key = 'attribution'")[0][0]
+        self.assertIn("国土数値情報（鉄道データ）", attribution)
+        self.assertIn("CC BY 4.0", attribution)
 
     def test_second_refresh_with_same_sources_changes_nothing(self) -> None:
         refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
