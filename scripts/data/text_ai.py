@@ -5,7 +5,7 @@ import text_dates
 import text_names
 
 MODEL = "claude-haiku-5-5"
-PROMPT_VERSION = 5
+PROMPT_VERSION = 6
 EFFORT = "low"
 MAX_TOKENS = 16000
 TIMELINE_MAX = 12
@@ -19,7 +19,7 @@ ABOUT_CHARS = 400
 QUOTE_MIN = 6
 SUPPORT_MIN = 0.85
 SUPPORT_SLACK = 1
-PARAPHRASE = "在的化行"
+PARAPHRASE = "在的化行取"
 REPAIR_ENDS = 6
 SPACES = re.compile(r"\s+")
 CONTENT = re.compile(r"[\u4e00-\u9fff々\u30a0-\u30ffA-Za-z0-9]")
@@ -29,8 +29,12 @@ JAPANESE = re.compile(r"[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf
 NUMBER = re.compile(r"\d+")
 SENTENCE = re.compile(r"[^。]+。?")
 THIS_STATION = re.compile(r"当駅|当信号場|本駅")
+PLANNING = re.compile(r"新駅|駅の?設置|仮称|起工|着工|期成|請願|設置計画")
+STATION_SOURCE = "S1"
+ERAS = {"Meiji", "Taishō", "Shōwa", "Heisei", "Reiwa"}
+TERMS = ((re.compile(r"荷物"), re.compile(r"貨物"), re.compile(r"\bfreight\b", re.I)),)
 MUNICIPAL = re.compile(
-    r"合併|分村|分立|分離|編入|町村制|[市町村]制を?施行|[市町村区](?:が|と|名を|に)?(?:誕生|発足|改称)|新設合併"
+    r"合併|分村|分立|分離|編入|町村制|[市町村]制を?施行|[市町村区](?:が|と|名を|に)?(?:誕生|発足|改称|成立)|新設合併"
 )
 DISASTER = re.compile(r"地震|津波|土石流|洪水|氾濫|噴火|豪雨|台風|大火|大雪|雪崩")
 LINE_NAME = re.compile(r"[^、。（）()「」\s]{2,12}?線")
@@ -100,7 +104,10 @@ quotes に根拠の文をすべて写す（文の一部を抜いて写さない�
 TRANSLATE_SYSTEM = """You translate the Japanese text of a station guide app into natural English.
 Translate only what each field says. Add nothing, drop nothing, keep every year and number as written.
 Keep the scope of every statement: "the first time at this station" never becomes "the first in Japan".
-Write timeline items in the present simple tense.
+Write timeline items in the present simple tense and highlights in the past tense.
+Give every year as a Western year only. Never write a Japanese era name or era year \
+(昭和44年 is 1969, 文安2年 is 1445).
+荷物 is parcels or luggage, never freight; 貨物 is freight.
 
 Names of places, stations, lines, ships and people:
 - If a name is in the name table with an English form, use exactly that English form.
@@ -113,10 +120,13 @@ Never guess a reading, and never copy Japanese script into the English text. Say
 (泉村、須釜村が合併 is "two villages merge", 紀勢西線 is "the former line", 祐徳稲荷神社の最寄駅 is "the nearest \
 station \
 to a well-known shrine"), unless the name is the subject of a place or glossary item, where the English stays empty.
-- In addresses, leave out 郡, 大字, 字 and block numbers; give only the municipality and prefecture.
+- Leave out 郡 (district) names everywhere, and in addresses also 大字, 字 and block numbers; \
+give only the municipality and prefecture. Leave out a ward (区) name that is not in the name table.
 - The English text must contain no Japanese characters or Japanese brackets such as 「」.
 - A name written in Latin letters in the Japanese (SUGOCA, HAMA BAR, JK03) stays exactly as written.
-- A name in 「」 written only in kana is in the name table with its reading: romanize it as above.
+- A name in 「」 written only in hiragana is in the name table with its reading: romanize it as above.
+- A name in 「」 written in katakana is usually a foreign word: translate it back into that word \
+(「シーサイドライナー」 is the Seaside Liner, 「エアポート」 is the Airport), never romanize the katakana.
 - A company or organization with an established English name is translated, not described \
 (ヤマト運輸 is Yamato Transport, 国鉄 is JNR). Common nouns are translated, never romanized (朝霧 is morning mist).
 Translate everything that is not such a name, including companies, organizations, events and common nouns \
@@ -299,6 +309,8 @@ def before_opening(event: dict, full_name: str, opened_year: int | None) -> bool
     if opened_year is None or event["year"] >= opened_year:
         return False
     quote = event.get("quote", "")
+    if event.get("source") == STATION_SOURCE and PLANNING.search(quote):
+        return False
     return not (full_name and full_name in quote) and not THIS_STATION.search(quote)
 
 
@@ -333,7 +345,10 @@ class Checker:
     def repaired(self, kind: str, item: dict) -> dict:
         source = self.by_id.get(item.get("source", ""))
         if kind == "about" and "quotes" in item:
-            return item | {"quotes": mended(item["quotes"], self.everything)}
+            return item | {
+                "text": self.with_subject(item.get("text", "")),
+                "quotes": mended(item["quotes"], self.everything),
+            }
         if kind in ("places", "glossary", "highlights") and "quotes" in item:
             item = item | {"quotes": mended(item["quotes"], source)}
         if kind == "places":
@@ -345,6 +360,12 @@ class Checker:
         if bare != quote and quote_problem(quote, source) and not quote_problem(bare, source):
             return item | {"quote": bare}
         return item | {"quote": mended([quote], source)[0]}
+
+    def with_subject(self, text: str) -> str:
+        first = text.split("。", 1)[0]
+        if self.full_name in first or not first.endswith("駅である"):
+            return text
+        return f"{self.full_name}は、{text}"
 
     def timeline(self, event: dict) -> str | None:
         source = self.by_id.get(event.get("source", ""))
@@ -498,6 +519,10 @@ def unknown_place(text: str, known: set[str]) -> bool:
     return any(text_names.fold(word) not in known for words in text_names.named_places(text) for word in words)
 
 
+def wrong_term(ja: str, text: str) -> bool:
+    return any(word.search(ja) and not unless.search(ja) and english.search(text) for word, unless, english in TERMS)
+
+
 def checked_text(
     text: str,
     allowed: set[str],
@@ -505,6 +530,7 @@ def checked_text(
     kind: str,
     known: set[str] | None = None,
     rejected: list[str] | None = None,
+    ja: str = "",
 ) -> str | None:
     reason = None
     if JAPANESE.search(text):
@@ -513,6 +539,8 @@ def checked_text(
         reason = "romanized name not from a source reading"
     elif known is not None and unknown_place(text, known):
         reason = "place name not from a source"
+    elif wrong_term(ja, text):
+        reason = "term translated with the wrong meaning"
     if reason:
         dropped.append({"kind": kind, "reason": reason, "item": text})
         return None
@@ -524,15 +552,22 @@ class Merger:
         self.names = names
         self.sources = sources
         romanized, self.dropped = checked_romanized(en, names)
-        self.allowed = allowed_words(names, romanized)
+        self.allowed = allowed_words(names, romanized) | ERAS
         self.known = known_words(names, romanized)
-        self.rejected = [item["item"]["en"] for item in self.dropped if len(item["item"]["en"]) >= REJECTED_MIN]
+        self.rejected = [
+            item["item"]["en"]
+            for item in self.dropped
+            if len(item["item"]["en"]) >= REJECTED_MIN and not self.listed(item["item"]["en"])
+        ]
 
-    def text(self, text: str, kind: str) -> str | None:
-        return checked_text(text, self.allowed, self.dropped, kind, self.known, self.rejected)
+    def listed(self, english: str) -> bool:
+        return all(text_names.fold(word) in self.known for word in text_names.plain(english).split())
+
+    def text(self, text: str, kind: str, ja: str = "") -> str | None:
+        return checked_text(text, self.allowed, self.dropped, kind, self.known, self.rejected, ja)
 
     def event(self, event: dict, text: str) -> dict:
-        return {"year": event["year"], "ja": event["text"], "en": self.text(text, "timeline")} | {
+        return {"year": event["year"], "ja": event["text"], "en": self.text(text, "timeline", event["text"])} | {
             "quote": event["quote"],
             "source": event["source"],
         }
@@ -543,7 +578,7 @@ class Merger:
             "reading": reading_of(place["name"], self.sources),
             "name_en": english_name(place["name"], tr["name"], self.names),
             "ja": place["text"],
-            "en": self.text(tr["text"], "places") if place["text"] else "",
+            "en": self.text(tr["text"], "places", place["text"]) if place["text"] else "",
             "quotes": place["quotes"],
             "source": place["source"],
         }
@@ -554,7 +589,7 @@ class Merger:
             "reading": reading_of(term["term"], self.sources),
             "term_en": self.text(tr["term"], "glossary"),
             "ja": term["text"],
-            "en": self.text(tr["text"], "glossary"),
+            "en": self.text(tr["text"], "glossary", term["text"]),
             "quotes": term["quotes"],
             "source": term["source"],
         }
@@ -564,7 +599,11 @@ def merge(ja: dict, en: dict, names: dict[str, dict] | None = None, sources: lis
     merger = Merger(en, names or {}, sources or [])
     about = ja["about"]
     record = {
-        "about": {"ja": about["text"], "en": merger.text(en["about"], "about"), "quotes": about["quotes"]}
+        "about": {
+            "ja": about["text"],
+            "en": merger.text(en["about"], "about", about["text"]),
+            "quotes": about["quotes"],
+        }
         if about
         else None,
         "timeline": [merger.event(event, text) for event, text in zip(ja["timeline"], en["timeline"], strict=True)],
@@ -573,7 +612,7 @@ def merge(ja: dict, en: dict, names: dict[str, dict] | None = None, sources: lis
         "highlights": [
             {
                 "ja": item["text"],
-                "en": merger.text(text, "highlights"),
+                "en": merger.text(text, "highlights", item["text"]),
                 "quotes": item["quotes"],
                 "source": item["source"],
             }

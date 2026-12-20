@@ -500,6 +500,84 @@ class AuditRulesTests(unittest.TestCase):
         self.assertEqual(text_run.review({"name_ja": "西駅"}, []), [])
 
 
+class RunFiveRulesTests(unittest.TestCase):
+    def test_toriatsukai_counts_as_a_paraphrase_of_atsukai(self) -> None:
+        self.assertTrue(text_ai.well_supported("荷物の取扱いが廃止される", ["荷物の扱いを廃止。"], ""))
+
+    def test_a_city_that_is_established_is_a_formation_event(self) -> None:
+        event = {"year": 1933, "quote": "4月1日に牡鹿郡石巻町を廃して石巻市が成立した。", "source": "S2"}
+        self.assertTrue(text_ai.town_event_ok(event))
+
+    def test_planning_of_the_station_is_kept_before_it_opened(self) -> None:
+        plan = {"year": 2014, "quote": "2014年（平成26年）6月3日：JR東日本が新駅設置の計画を発表。", "source": "S1"}
+        self.assertFalse(text_ai.before_opening(plan, "高輪ゲートウェイ駅", 2020))
+        self.assertTrue(text_ai.before_opening(plan | {"source": "S2"}, "高輪ゲートウェイ駅", 2020))
+        line = {"year": 1900, "quote": "1900年：本線が開通。", "source": "S1"}
+        self.assertTrue(text_ai.before_opening(line, "西駅", 1920))
+
+    def test_an_about_without_the_station_as_subject_gets_it(self) -> None:
+        checker = text_ai.Checker([{"id": "S1", "title": "丹荘駅", "text": ""}], "丹荘")
+        self.assertEqual(
+            checker.with_subject("埼玉県神川町にあるJR東日本八高線の駅である。"),
+            "丹荘駅は、埼玉県神川町にあるJR東日本八高線の駅である。",
+        )
+        kept = "丹荘駅は八高線の駅である。"
+        self.assertEqual(checker.with_subject(kept), kept)
+        self.assertEqual(checker.with_subject("町の駅。"), "町の駅。")
+
+    def test_katakana_is_translated_and_hiragana_line_nicknames_get_a_reading(self) -> None:
+        names = text_names.table(["快速「エアポート」が停車する。紀勢本線（きのくに線）の駅である。"], [], {})
+        self.assertNotIn("エアポート", names)
+        self.assertEqual(names["きのくに線"]["kana"], "きのくに線")
+        self.assertTrue(text_names.same_reading("Kinokuni Line", "きのくにせん"))
+
+    def test_city_names_lose_their_romanized_suffix(self) -> None:
+        self.assertEqual(text_names.place_en("Kaiyō-chō"), "Kaiyō")
+        self.assertEqual(text_names.place_en("Shūnan-shi"), "Shūnan")
+        self.assertEqual(text_names.place_en("Kita-ku, Osaka"), "Kita Ward, Osaka")
+        self.assertEqual(text_names.place_en("Tanabe"), "Tanabe")
+        station = {"prefecture_ja": "徳島県", "prefecture_en": "Tokushima Prefecture", "city_ja": "海陽町"}
+        self.assertEqual(text_names.station_labels(station | {"city_en": "Kaiyō-chō"})["海陽町"], "Kaiyō")
+
+    def test_only_the_word_before_town_or_city_must_be_a_known_name(self) -> None:
+        known = text_ai.known_words({"伊達市": {"ja": "伊達市", "en": "Date", "kana": None}}, {})
+        dropped: list[dict] = []
+        text = "Becomes Date Town as the town system takes effect."
+        self.assertEqual(text_ai.checked_text(text, set(), dropped, "timeline", known), text)
+        self.assertIsNone(text_ai.checked_text("Joins Usu Town.", set(), dropped, "timeline", known))
+
+    def test_modern_era_names_are_allowed_and_possessives_do_not_count(self) -> None:
+        merger = text_ai.Merger({"romanized": []}, {}, [])
+        text = "An imperial train for Emperor Shōwa's visit arrives."
+        self.assertEqual(merger.text(text, "timeline"), text)
+        self.assertIsNone(merger.text("In the Kaō era, a manor is set up.", "highlights"))
+
+    def test_parcels_are_not_freight(self) -> None:
+        merger = text_ai.Merger({"romanized": []}, {}, [])
+        self.assertIsNone(merger.text("Freight handling ends.", "timeline", "荷物の扱いを廃止する"))
+        self.assertEqual(
+            merger.text("Parcel handling ends.", "timeline", "荷物の扱いを廃止する"), "Parcel handling ends."
+        )
+        self.assertEqual(
+            merger.text("Freight and parcel handling ends.", "timeline", "貨物・荷物の扱いを廃止する"),
+            "Freight and parcel handling ends.",
+        )
+        self.assertEqual(merger.dropped[0]["reason"], "term translated with the wrong meaning")
+
+    def test_a_rejected_romanization_does_not_drop_a_name_the_table_knows(self) -> None:
+        names = {
+            "海陽町": {"ja": "海陽町", "en": "Kaiyō", "kana": None},
+            "海陽": {"ja": "海陽", "en": None, "kana": None},
+        }
+        merger = text_ai.Merger({"romanized": [{"ja": "海陽", "en": "Kaiyō"}]}, names, [])
+        self.assertEqual(merger.rejected, [])
+        self.assertEqual(
+            merger.text("Three towns merge into Kaiyō Town.", "timeline"), "Three towns merge into Kaiyō Town."
+        )
+        other = text_ai.Merger({"romanized": [{"ja": "宍喰", "en": "Shishikui"}]}, names, [])
+        self.assertEqual(other.rejected, ["Shishikui"])
+
+
 class FakeClient:
     def __init__(self, response) -> None:
         self.calls: list[dict] = []

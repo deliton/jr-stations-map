@@ -3,7 +3,10 @@ import unicodedata
 
 FURIGANA = re.compile(r"([\u4e00-\u9fff々〆ヶ\u30a0-\u30ffA-Za-z0-9・]{1,30})（([\u3041-\u3096ー・ ]{2,40})[、）]")
 MACRON = str.maketrans("āēīōūĀĒĪŌŪâêîôûÂÊÎÔÛ", "aeiouaeiouaeiouaeiou")
-KANA_NAME = re.compile(r"「([\u3041-\u3096\u30a1-\u30faー]{2,20})」")
+KANA_NAME = re.compile(r"「([\u3041-\u3096ー]{2,20})」|[（(]([\u3041-\u3096ー]{2,20}線)[）)]")
+PLACE_SUFFIX = re.compile(r"^(.+?)[- ](?:shi|chō|cho|machi|mura|son|gun)$")
+WARD = re.compile(r"^(.+?)[- ]ku$")
+POSSESSIVE = re.compile(r"['’]s$")
 NAMED_PLACE = re.compile(r"((?:[A-Z][A-Za-zāēīōūĀĒĪŌŪâêîôû'’-]*[ ])+)(?:Village|Town|City|Ward|Prefecture|District)\b")
 MACRON_WORD = re.compile(r"[A-Za-zāēīōūĀĒĪŌŪâêîôûÂÊÎÔÛ'’-]*[āēīōūĀĒĪŌŪâêîôûÂÊÎÔÛ][A-Za-zāēīōūĀĒĪŌŪâêîôûÂÊÎÔÛ'’-]*")
 KANA_ROMAJI = {
@@ -116,7 +119,7 @@ def plain(text: str) -> str:
 
 
 def macron_words(text: str) -> set[str]:
-    return set(MACRON_WORD.findall(plain(text)))
+    return {POSSESSIVE.sub("", word) for word in MACRON_WORD.findall(plain(text))}
 
 
 def operator_labels(operators: list[dict]) -> list[dict]:
@@ -131,7 +134,19 @@ def area_labels(station: dict) -> list[dict]:
         (station.get("prefecture_ja"), station.get("prefecture_en")),
         (station.get("city_ja"), station.get("city_en")),
     ]
-    return [{"name_ja": ja, "name_en": PLACE_EN.get(ja, en)} for ja, en in pairs if ja and en]
+    return [{"name_ja": ja, "name_en": PLACE_EN.get(ja, place_en(en))} for ja, en in pairs if ja and en]
+
+
+def place_en(english: str) -> str:
+    parts = []
+    for part in english.split(", "):
+        if ward := WARD.match(part):
+            parts.append(f"{ward.group(1)} Ward")
+        elif town := PLACE_SUFFIX.match(part):
+            parts.append(town.group(1))
+        else:
+            parts.append(part)
+    return ", ".join(parts)
 
 
 def short_station(item: dict) -> dict | None:
@@ -168,10 +183,11 @@ def table(texts: list[str], sources: list[dict], labels: dict[str, str]) -> dict
         for name, kana in source.get("readings", {}).items():
             if name in joined and name not in entries:
                 entries[name] = {"ja": name, "en": None, "kana": kana}
-    for name in KANA_NAME.findall(joined):
+    for quoted, line in KANA_NAME.findall(joined):
+        name = quoted or line
         entries.setdefault(name, {"ja": name, "en": None, "kana": hiragana(name)})
     return entries
 
 
 def named_places(text: str) -> list[list[str]]:
-    return [match.split() for match in NAMED_PLACE.findall(plain(text))]
+    return [match.split()[-1:] for match in NAMED_PLACE.findall(plain(text))]
