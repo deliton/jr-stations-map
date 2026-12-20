@@ -85,6 +85,14 @@ jobs:
           python scripts/data/text_run.py --data data --out data/text --mode "$MODE" --max-usd "$MAX_USD" \
             --report build/text-report.md --prompts build/text-prompts --stations "${ids[@]}"
           tee -a "$GITHUB_STEP_SUMMARY" < build/text-report.md
+      - name: Show the prompts
+        run: |
+          shopt -s nullglob
+          for file in build/text-prompts/*.txt; do
+            echo "::group::$file"
+            cat "$file"
+            echo "::endgroup::"
+          done
       - name: Commit to the branch
         env:
           BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
