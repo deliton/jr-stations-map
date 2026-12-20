@@ -38,4 +38,4 @@ What the checks cannot catch: a rewrite that uses the quote's own words but chan
 python3 scripts/data/text_run.py --stations Q590272 --mode dry-run --report build/text-report.md --prompts build/text-prompts
 ```
 
-`--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` repository secret.
+`--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` secret of the `anthropic-pr` environment. A live run on `main` uses the `anthropic` environment instead, which only `main` can use, so no other branch, pull request or workflow can read the production key. The `anthropic-pr` key is a separate key with a low monthly spend limit in the Anthropic Console.
