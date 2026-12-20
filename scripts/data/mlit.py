@@ -55,11 +55,15 @@ def lines_of(geometry: dict) -> list[list[list[float]]]:
     return []
 
 
+def features(archive: zipfile.ZipFile, suffix: str) -> list[dict]:
+    return json.loads(archive.read(member(archive, suffix)))["features"]
+
+
 def jr_sections(content: bytes) -> list[dict]:
     with zipfile.ZipFile(io.BytesIO(content)) as archive:
-        collection = json.loads(archive.read(member(archive, "RailroadSection.geojson")))
+        found = features(archive, "RailroadSection.geojson") + features(archive, "Station.geojson")
     sections = []
-    for feature in collection["features"]:
+    for feature in found:
         properties = feature["properties"]
         operator = JR_COMPANIES.get(properties.get("N02_004", ""))
         if not operator:

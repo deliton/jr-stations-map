@@ -6,7 +6,8 @@ TOKYO = (35.681236, 139.767125)
 NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}$")
 TELEGRAPH = re.compile(r"^[\u30a1-\u30fa\u30fc]{1,4}$")
 SHINKANSEN = "新幹線"
-PREFIX_SHARE = 0.3
+PREFIX_SHARE = 0.1
+PREFIX_MINIMUM = 3
 DETOUR = 1.25
 DETOUR_KM = 1.0
 DETOUR_HOPS = 8
@@ -178,7 +179,7 @@ def order(pairs: set[frozenset], coords: dict[str, tuple[float, float]]) -> list
 
 def line_prefixes(numbers: list[list[str]]) -> set[str]:
     counts = Counter(prefix(n) for station in numbers for n in set(station))
-    needed = max(2, PREFIX_SHARE * len(numbers))
+    needed = max(PREFIX_MINIMUM, PREFIX_SHARE * len(numbers))
     return {p for p, count in counts.items() if count >= needed}
 
 
