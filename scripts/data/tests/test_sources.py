@@ -14,16 +14,15 @@ class WikidataTests(unittest.TestCase):
         operators, stations = wikidata.fetch(request=fixtures.fake_request)
         self.assertEqual([o["id"] for o in operators], [o.id for o in wikidata.OPERATORS])
         self.assertEqual(operators[3]["qid"], fixtures.OPERATOR_QIDS["jr-west"])
-        self.assertEqual([s["id"] for s in stations], ["Q42", "Q801551"])
-        kyoto = stations[1]
+        self.assertEqual([s["id"] for s in stations], ["Q7", "Q8", "Q42", "Q801551"])
+        kyoto = stations[3]
         self.assertEqual(kyoto["operators"], ["jr-central", "jr-west"])
-        self.assertEqual(kyoto["codes"], ["CA", "JR-A31", "JR-E01"])
         self.assertEqual((kyoto["lat"], kyoto["lon"]), (34.985458, 135.758767))
         self.assertEqual(kyoto["opened_on"], "1877-02-06")
         self.assertEqual(kyoto["photo"], "Kyoto Station.jpg")
         self.assertEqual(kyoto["status"], "open")
-        self.assertEqual(stations[0]["status"], "closed")
-        self.assertEqual(stations[0]["parent_id"], "Q801551")
+        self.assertEqual(stations[2]["status"], "closed")
+        self.assertEqual(stations[2]["parent_id"], "Q801551")
         self.assertIsNone(kyoto["parent_id"])
         self.assertEqual(kyoto["use_state"], "Q55654238")
 

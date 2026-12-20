@@ -8,11 +8,9 @@ KYOTO = {
     "nameEn": {"value": "Kyōto Station"},
     "nameKana": {"value": "きょうとえき"},
     "location": {"value": "Point(135.758767 34.985458)"},
-    "codes": {"value": "JR-A31|JR-E01"},
     "openedOn": {"value": "1877-02-06T00:00:00Z"},
     "photo": {"value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kyoto%20Station.jpg"},
     "commonsCategory": {"value": "Kyōto Station"},
-    "adjacentCount": {"value": "4"},
     "partOf": {"value": ENTITY_PREFIX + "Q801551|" + ENTITY_PREFIX + "Q5"},
 }
 
@@ -21,9 +19,7 @@ KYOTO_CENTRAL = {
     "useState": {"value": ENTITY_PREFIX + "Q55654238"},
     "useStateName": {"value": "in use"},
     "nameJa": {"value": "京都駅"},
-    "codes": {"value": "CA"},
     "location": {"value": "Point(135.758767 34.985458)"},
-    "adjacentCount": {"value": "2"},
 }
 
 OLD_STOP = {
@@ -31,9 +27,69 @@ OLD_STOP = {
     "partOf": {"value": ENTITY_PREFIX + "Q801551"},
     "nameJa": {"value": "旧駅"},
     "closedOn": {"value": "1990-01-01T00:00:00Z"},
-    "codes": {"value": ""},
-    "adjacentCount": {"value": "0"},
 }
+
+
+NISHI = {
+    "s": {"value": ENTITY_PREFIX + "Q7"},
+    "nameJa": {"value": "西駅"},
+    "nameEn": {"value": "Nishi Station"},
+    "location": {"value": "Point(135.70 34.99)"},
+}
+
+HIGASHI = {
+    "s": {"value": ENTITY_PREFIX + "Q8"},
+    "nameJa": {"value": "東駅"},
+    "location": {"value": "Point(135.65 34.995)"},
+}
+
+LINE = "Q900"
+
+
+def entity(identifier: str) -> dict:
+    return {"value": ENTITY_PREFIX + identifier}
+
+
+ADJACENCY = [
+    {"s": entity("Q801551"), "adjacent": entity("Q7"), "line": entity(LINE)},
+    {"s": entity("Q7"), "adjacent": entity("Q8")},
+    {"s": entity("Q801551"), "adjacent": entity("Q8")},
+    {"s": entity("Q801551"), "adjacent": entity("Q42")},
+    {"s": entity("Q8"), "adjacent": entity("Q999")},
+]
+
+CODES = [
+    {"s": entity("Q801551"), "code": {"value": "JR-A31"}},
+    {"s": entity("Q801551"), "code": {"value": "キト"}},
+    {"s": entity("Q7"), "code": {"value": "JR-A32"}, "line": entity(LINE), "codeOperator": entity("Q103")},
+    {"s": entity("Q8"), "code": {"value": "JR-A 33"}},
+    {"s": entity("Q8"), "code": {"value": "HGS"}},
+    {"s": entity("Q8"), "code": {"value": " "}},
+]
+
+LINE_ITEM = {
+    "line": entity(LINE),
+    "nameJa": {"value": "山陽本線"},
+    "nameEn": {"value": "San'yō Main Line"},
+    "operators": {"value": ENTITY_PREFIX + "Q103|" + ENTITY_PREFIX + "Q55"},
+    "color": {"value": "0072BC"},
+    "types": {"value": ENTITY_PREFIX + "Q728937"},
+}
+
+SECTIONS = [
+    {"operator": "jr-west", "shinkansen": False, "name": "山陽線", "points": [(135.7588, 34.9855), (135.70, 34.99)]},
+    {"operator": "jr-west", "shinkansen": False, "name": "山陽線", "points": [(135.65, 34.995), (135.70, 34.99)]},
+]
+
+
+def west_lines(query: str) -> list[dict]:
+    if f"wd:{OPERATOR_QIDS['jr-west']} " not in query:
+        return []
+    if "p:P197" in query:
+        return ADJACENCY
+    if "p:P296" in query:
+        return CODES
+    return [{"s": entity(s), "line": entity(LINE)} for s in ("Q801551", "Q7", "Q8")]
 
 
 def operator_bindings() -> list[dict]:
@@ -45,7 +101,7 @@ def operator_bindings() -> list[dict]:
 
 def station_bindings(query: str) -> list[dict]:
     if f"wd:{OPERATOR_QIDS['jr-west']} " in query:
-        return [KYOTO, OLD_STOP]
+        return [KYOTO, OLD_STOP, NISHI, HIGASHI]
     if f"wd:{OPERATOR_QIDS['jr-central']} " in query:
         return [KYOTO_CENTRAL]
     return []
@@ -82,4 +138,8 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     query = (data or {})["query"]
     if "VALUES ?label" in query:
         return {"results": {"bindings": operator_bindings()}}
+    if "VALUES ?line" in query:
+        return {"results": {"bindings": [LINE_ITEM]}}
+    if "p:P197" in query or "p:P296" in query or "wdt:P81 ?line" in query:
+        return {"results": {"bindings": west_lines(query)}}
     return {"results": {"bindings": station_bindings(query)}}

@@ -19,7 +19,7 @@ class PipelineTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.data = self.root / "data"
         self.database = self.root / "app" / "jr-stations.sqlite"
-        self.new = refresh.collect(request=fixtures.fake_request)
+        self.new = refresh.collect(fixtures.SECTIONS, request=fixtures.fake_request)
 
     def tearDown(self) -> None:
         self.folder.cleanup()
@@ -32,10 +32,10 @@ class PipelineTests(unittest.TestCase):
             connection.close()
 
     def test_first_refresh_writes_data_and_database(self) -> None:
-        changed, report = refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        changed, report = refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         self.assertTrue(changed)
-        self.assertIn("2 added, 0 removed, 0 changed", report)
-        self.assertEqual(self.query("SELECT COUNT(*) FROM station"), [(2,)])
+        self.assertIn("4 added, 0 removed, 0 changed", report)
+        self.assertEqual(self.query("SELECT COUNT(*) FROM station"), [(4,)])
         self.assertEqual(
             self.query("SELECT operator_id FROM station_operator WHERE station_id = 'Q801551'"),
             [
@@ -58,24 +58,55 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(self.query("PRAGMA user_version"), [(1,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
+    def test_lines_and_shapes_reach_the_database(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        self.assertEqual(
+            self.query("SELECT id, operator_id, name_en, kind, color FROM line"),
+            [
+                ("Q900-jr-west", "jr-west", "San'yō Main Line", "conventional", "0072BC"),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id, seq, station_code, branch FROM line_station ORDER BY seq"),
+            [
+                ("Q801551", 1, "JR-A31", None),
+                ("Q7", 2, "JR-A32", None),
+                ("Q8", 3, "JR-A33", None),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT zoom, match, source, license FROM line_shape ORDER BY zoom"),
+            [
+                (0, "name", "mlit-N02-26", "CC-BY-4.0"),
+                (10, "name", "mlit-N02-26", "CC-BY-4.0"),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT station_numbers, telegraph_code, other_codes FROM station WHERE id = 'Q8'"),
+            [
+                ("JR-A33", None, "HGS"),
+            ],
+        )
+        self.assertEqual(self.query("SELECT value FROM dataset_meta WHERE key = 'mlit_edition'"), [("N02-26",)])
+
     def test_second_refresh_with_same_sources_changes_nothing(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         before = self.database.read_bytes()
-        changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new)
+        changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new, "N02-26")
         self.assertFalse(changed)
         self.assertIn("0 added, 0 removed, 0 changed", report)
         self.assertEqual(self.database.read_bytes(), before)
         self.assertEqual(dataset.read(self.data, "meta", {})["fetched_on"], "2027-01-01")
 
     def test_renamed_station_is_reported_as_changed(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
-        self.new["stations"][1]["name_en"] = "Kyoto"
-        changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new)
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        self.new["stations"][3]["name_en"] = "Kyoto"
+        changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new, "N02-26")
         self.assertTrue(changed)
         self.assertIn("- changed: Q801551 Kyoto (name_en)", report)
 
     def test_check_finds_a_database_that_drifted_from_data(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         connection = sqlite3.connect(self.database)
         connection.execute("UPDATE station SET name_en = 'Edited' WHERE id = 'Q42'")
         connection.commit()
@@ -84,7 +115,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(build_db.main(["--data", str(self.data), "--database", str(self.database), "--check"]), 1)
 
     def test_build_command_and_missing_database(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         other = self.root / "other.sqlite"
         self.assertEqual(build_db.check(self.data, other), [f"{other} does not exist"])
         self.assertEqual(build_db.main(["--data", str(self.data), "--database", str(other)]), 0)
@@ -92,12 +123,18 @@ class PipelineTests(unittest.TestCase):
 
     def test_coverage_counts_each_operator(self) -> None:
         coverage = self.new["coverage"]
-        self.assertEqual(coverage["jr-west"]["stations"], 2)
-        self.assertEqual(coverage["jr-west"]["open"], 1)
+        self.assertEqual(coverage["jr-west"]["stations"], 4)
+        self.assertEqual(coverage["jr-west"]["open"], 3)
+        self.assertEqual(coverage["jr-west"]["shown_on_a_line"], 3)
+        self.assertEqual(coverage["jr-west"]["lines"], 1)
+        self.assertEqual(coverage["jr-west"]["lines_in_one_piece"], 1)
+        self.assertEqual(coverage["jr-west"]["lines_with_shape"], 1)
         self.assertEqual(coverage["jr-central"]["photo"], 1)
         self.assertEqual(coverage["jr-east"]["stations"], 0)
         self.assertEqual(coverage["all"]["kana"], 1)
-        self.assertIn("::notice title=Wikidata jr-west::adjacent 1", refresh.notices(coverage)[3])
+        self.assertEqual(coverage["all"]["numbers"], 3)
+        self.assertEqual(coverage["all"]["telegraph"], 1)
+        self.assertIn("::notice title=Wikidata jr-west::coordinates 3", refresh.notices(coverage)[3])
 
     def test_long_change_lists_are_cut(self) -> None:
         rows = [{"id": f"Q{n}", "name_en": str(n)} for n in range(diff.LIST_LIMIT + 5)]
@@ -113,6 +150,8 @@ class PipelineTests(unittest.TestCase):
         args += ["--pr-body", str(body), "--today", "2027-01-01"]
         with (
             mock.patch.object(refresh, "collect", return_value=self.new),
+            mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
+            mock.patch.object(refresh.mlit, "jr_sections", return_value=fixtures.SECTIONS),
             mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(output)}),
             mock.patch("sys.stdout"),
         ):
@@ -123,7 +162,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(output.read_text(), "changed=true\n")
 
     def test_manifest_names_the_release_after_the_fetch_date(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new)
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         out = self.root / "release" / "manifest.json"
         with mock.patch("sys.stdout"):
             self.assertEqual(

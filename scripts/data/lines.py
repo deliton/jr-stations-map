@@ -206,13 +206,17 @@ def derive(data: dict) -> list[dict]:
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
     codes = station_codes(data["codes"])
-    edges = edges_by_line(data["adjacency"], data["station_lines"])
+    located = {sid for sid, point in coords.items() if point[0] is not None}
+    edges = {
+        line: {pair for pair in pairs if pair <= located}
+        for line, pairs in edges_by_line(data["adjacency"], data["station_lines"]).items()
+    }
     items = {item["id"]: item for item in data["line_items"]}
     station_ops = {sid: s["operators"] for sid, s in stations.items()}
     lines = []
     for line_id in sorted(edges, key=lambda q: int(q[1:])):
         item = items.get(line_id)
-        if not item:
+        if not item or not edges[line_id]:
             continue
         for operator, rows in sorted(line_operator(order(edges[line_id], coords), station_ops).items()):
             if len(rows) > 1:

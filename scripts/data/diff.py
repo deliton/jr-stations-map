@@ -60,14 +60,13 @@ def section(title: str, changes: Changes, old: dict[str, dict], new: dict[str, d
 def coverage_table(coverage: dict) -> list[str]:
     columns = [
         "stations",
-        "open",
-        "part_of_other",
         "shown",
-        "coordinates",
-        "name_en",
-        "kana",
-        "codes",
-        "adjacent",
+        "shown_on_a_line",
+        "numbers",
+        "telegraph",
+        "lines",
+        "lines_in_one_piece",
+        "lines_with_shape",
         "photo",
     ]
     lines = ["### Coverage", "", "| operator | " + " | ".join(columns) + " |"]
