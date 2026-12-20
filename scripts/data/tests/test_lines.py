@@ -515,6 +515,19 @@ class TrackOrderTests(unittest.TestCase):
         self.assertEqual([(r["station"], r["branch"]) for r in rows], [(s, None) for s in ("S1", "S2", "S3", "S4")])
         self.assertEqual((found[0]["toward_start_ja"], found[0]["toward_end_ja"]), ("木津", "京橋"))
 
+    def test_a_station_where_the_track_ends_joins_the_line_even_when_listed_under_another(self) -> None:
+        stations = [
+            track_station("S0", "米原駅", 135.5, operators=["jr-central", "jr-west"]),
+            track_station("S1", "木津駅", 135.4),
+            track_station("S2", "祝園駅", 135.3),
+            track_station("S9", "途中駅", 135.25),
+        ]
+        adjacency = [{"station": "S1", "adjacent": "S2", "line": "Q10"}]
+        features = [feature("米原", 135.5, line="北陸線"), feature("木津", 135.4), feature("祝園", 135.3)]
+        features.append(feature("途中", 135.25, line="北陸線"))
+        found, _ = lines.derive(self.data(stations, adjacency), (), TRACK, features)
+        self.assertEqual([r["station"] for r in found[0]["stations"]], ["S0", "S1", "S2"])
+
     def test_without_track_data_the_wikidata_pieces_stay_as_they_are(self) -> None:
         stations = [track_station("S1", "木津駅", 135.4), track_station("S2", "祝園駅", 135.3)]
         stations += [track_station("S3", "長尾駅", 135.2), track_station("S4", "京橋駅", 135.1)]
