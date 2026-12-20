@@ -1,5 +1,4 @@
 import argparse
-import json
 import datetime
 import os
 import sys
@@ -9,7 +8,9 @@ import build_db
 import commons
 import dataset
 import diff
+import lines
 import mlit
+import shapes
 import wikidata
 import wikidata_lines
 from web import request_json
@@ -18,12 +19,16 @@ COVERAGE_FIELDS = {
     "coordinates": lambda s: s["lat"] is not None,
     "name_en": lambda s: bool(s["name_en"]),
     "kana": lambda s: bool(s["name_kana"]),
-    "codes": lambda s: bool(s["codes"]),
+    "numbers": lambda s: bool(s["station_numbers"]),
+    "telegraph": lambda s: s["telegraph_code"] is not None,
     "opened_on": lambda s: bool(s["opened_on"]),
-    "adjacent": lambda s: s["adjacent_count"] > 0,
     "part_of_other": lambda s: s["parent_id"] is not None,
-    "shown": lambda s: s["status"] == "open" and s["parent_id"] is None and s["lat"] is not None,
+    "shown": lambda s: is_shown(s),
 }
+
+
+def is_shown(station: dict) -> bool:
+    return station["status"] == "open" and station["parent_id"] is None and station["lat"] is not None
 
 
 def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
@@ -35,43 +40,55 @@ def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
     return rows
 
 
-def counts(stations: list[dict], with_photo: set[str]) -> dict[str, int]:
+def counts(stations: list[dict], with_photo: set[str], on_line: set[str]) -> dict[str, int]:
     result = {"stations": len(stations), "open": sum(s["status"] == "open" for s in stations)}
     for name, test in COVERAGE_FIELDS.items():
         result[name] = sum(1 for s in stations if test(s))
     result["photo"] = sum(1 for s in stations if s["id"] in with_photo)
+    result["shown_on_a_line"] = sum(1 for s in stations if is_shown(s) and s["id"] in on_line)
     return result
 
 
-def coverage(operators: list[dict], stations: list[dict], photos: list[dict]) -> dict[str, dict[str, int]]:
-    with_photo = {p["owner_id"] for p in photos}
+def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, int]:
+    return {
+        "lines": len(lines_of_operator),
+        "lines_in_one_piece": sum(1 for line in lines_of_operator if lines.pieces(line) == 1),
+        "lines_with_shape": sum(1 for line in lines_of_operator if line["id"] in shaped),
+    }
+
+
+def coverage(new: dict) -> dict[str, dict[str, int]]:
+    with_photo = {p["owner_id"] for p in new["photos"]}
+    shaped = {shape["line"] for shape in new["line_shapes"]}
     result = {}
-    for operator in operators:
-        result[operator["id"]] = counts([s for s in stations if operator["id"] in s["operators"]], with_photo)
-    result["all"] = counts(stations, with_photo)
+    for operator in [o["id"] for o in new["operators"]] + ["all"]:
+        own = [line for line in new["lines"] if operator in ("all", line["operator"])]
+        on_line = {row["station"] for line in own for row in line["stations"]}
+        stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
+        result[operator] = counts(stations, with_photo, on_line) | line_counts(own, shaped)
     return result
 
 
-def collect(request=None) -> dict:
+def collect(sections: list[dict], request=None) -> dict:
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json)
+    stations = lines.with_codes(stations, raw["codes"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
-    photos = photo_rows(stations, found)
-    return {
-        "operators": operators,
-        "stations": stations,
-        "photos": photos,
-        **raw,
-        "coverage": coverage(operators, stations, photos),
-    }
+    new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
+    new["lines"] = lines.derive(new)
+    coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
+    new["line_shapes"] = shapes.match(new["lines"], sections, coords)
+    new["coverage"] = coverage(new)
+    return new
 
 
-def save(data_dir: Path, new: dict, today: str) -> None:
+def save(data_dir: Path, new: dict, today: str, edition: str) -> None:
     for name in (*dataset.TABLES, "coverage"):
         dataset.write(data_dir, name, new[name])
-    dataset.write(data_dir, "meta", {"fetched_on": today, "sources": ["wikidata", "wikimedia-commons"]})
+    sources = ["wikidata", "wikimedia-commons", "mlit-n02"]
+    dataset.write(data_dir, "meta", {"fetched_on": today, "sources": sources, "mlit_edition": edition})
 
 
 def notices(coverage_counts: dict[str, dict[str, int]]) -> list[str]:
@@ -91,7 +108,7 @@ def pr_body(report: str, today: str) -> str:
             "",
             "## After",
             "",
-            f"`data/` and the bundled database hold the Wikidata and Commons snapshot of {today}.",
+            f"`data/` and the bundled database hold the Wikidata, Commons and MLIT N02 snapshot of {today}.",
             "",
             "## How",
             "",
@@ -119,12 +136,12 @@ def write_output(changed: bool) -> None:
             output.write(f"changed={'true' if changed else 'false'}\n")
 
 
-def refresh(data_dir: Path, database: Path, today: str, new: dict) -> tuple[bool, str]:
+def refresh(data_dir: Path, database: Path, today: str, new: dict, edition: str) -> tuple[bool, str]:
     old = dataset.load(data_dir)
     results = {name: diff.compare(old[name], new[name]) for name in dataset.TABLES}
     changed = any(not changes.empty for changes in results.values())
     if changed:
-        save(data_dir, new, today)
+        save(data_dir, new, today, edition)
         build_db.build(data_dir, database)
     return changed, diff.report(old, new, results)
 
@@ -137,16 +154,9 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--pr-body", type=Path)
     parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
     args = parser.parse_args(argv)
-    new = collect()
     edition, content = mlit.latest(int(args.today[:4]))
-    sections = mlit.jr_sections(content)
-    names: dict[str, int] = {}
-    for section in sections:
-        label = f"{section['operator']} {'S' if section['shinkansen'] else 'C'} {section['name']}"
-        names[label] = names.get(label, 0) + 1
-    print(f"MLIT {edition}: {len(content)} bytes, {len(sections)} JR sections")
-    print(json.dumps(names, ensure_ascii=False, sort_keys=True))
-    changed, text = refresh(args.data, args.database, args.today, new)
+    new = collect(mlit.jr_sections(content))
+    changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")
     if args.pr_body:

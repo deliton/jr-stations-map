@@ -19,7 +19,9 @@ CREATE TABLE station (
     prefecture TEXT,
     city_ja TEXT,
     city_en TEXT,
-    codes TEXT,
+    station_numbers TEXT,
+    telegraph_code TEXT,
+    other_codes TEXT,
     opened_on TEXT,
     building_year INTEGER,
     about_en TEXT,
@@ -65,10 +67,15 @@ CREATE TABLE line_station (
     PRIMARY KEY (line_id, station_id, seq)
 );
 
+CREATE INDEX line_station_by_station ON line_station (station_id);
+
 CREATE TABLE line_shape (
     line_id TEXT NOT NULL REFERENCES line (id),
     zoom INTEGER NOT NULL,
     polyline TEXT NOT NULL,
+    match TEXT NOT NULL CHECK (match IN ('name', 'nearby')),
+    source TEXT NOT NULL,
+    license TEXT NOT NULL,
     PRIMARY KEY (line_id, zoom)
 );
 

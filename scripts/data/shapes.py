@@ -1,0 +1,168 @@
+from collections import defaultdict
+
+from lines import distance_km
+
+ZOOMS = {0: 0.002, 10: 0.0002}
+BASE_TOLERANCE_KM = 0.3
+SEGMENT_TOLERANCE = 0.2
+BOX_MARGIN = 0.05
+
+Point = tuple[float, float]
+
+
+def normalized(name: str) -> str:
+    return name.replace("JR", "").replace("本線", "線").strip()
+
+
+def by_name(sections: list[dict]) -> dict[tuple[str, bool, str], list[list[Point]]]:
+    index: dict[tuple[str, bool, str], list[list[Point]]] = defaultdict(list)
+    for section in sections:
+        index[(section["operator"], section["shinkansen"], normalized(section["name"]))].append(section["points"])
+    return index
+
+
+def segment_distance(point: Point, a: Point, b: Point) -> float:
+    ax, ay, bx, by, px, py = a[1], a[0], b[1], b[0], point[0], point[1]
+    dx, dy = bx - ax, by - ay
+    length = dx * dx + dy * dy
+    t = 0.0 if length == 0 else max(0.0, min(1.0, ((px - ax) * dx + (py - ay) * dy) / length))
+    return distance_km((py, px), (ay + t * dy, ax + t * dx))
+
+
+def near_chain(point: Point, chain: list[Point]) -> bool:
+    for a, b in zip(chain, chain[1:], strict=False):
+        allowed = BASE_TOLERANCE_KM + SEGMENT_TOLERANCE * distance_km(a, b)
+        if segment_distance(point, a, b) <= allowed:
+            return True
+    return False
+
+
+def chains(line: dict, coords: dict[str, Point]) -> list[list[Point]]:
+    groups: dict[str | None, list[Point]] = defaultdict(list)
+    for row in line["stations"]:
+        groups[row["branch"]].append(coords[row["station"]])
+    return [chain for chain in groups.values() if len(chain) > 1]
+
+
+def box(paths: list[list[Point]]) -> tuple[float, float, float, float]:
+    lats = [p[0] for path in paths for p in path]
+    lons = [p[1] for path in paths for p in path]
+    return min(lats) - BOX_MARGIN, max(lats) + BOX_MARGIN, min(lons) - BOX_MARGIN, max(lons) + BOX_MARGIN
+
+
+def inside(point: Point, bounds: tuple[float, float, float, float]) -> bool:
+    return bounds[0] <= point[1] <= bounds[1] and bounds[2] <= point[0] <= bounds[3]
+
+
+def nearby(line: dict, sections: list[dict], coords: dict[str, Point]) -> list[list[Point]]:
+    shinkansen = line["kind"] == "shinkansen"
+    paths = chains(line, coords)
+    if not paths:
+        return []
+    bounds = box(paths)
+    found = []
+    for section in sections:
+        if section["operator"] != line["operator"] or section["shinkansen"] != shinkansen:
+            continue
+        if not inside(section["points"][0], bounds):
+            continue
+        ends = (section["points"][0], section["points"][-1])
+        if any(all(near_chain(end, chain) for end in ends) for chain in paths):
+            found.append(section["points"])
+    return found
+
+
+def merge(pieces: list[list[Point]]) -> list[list[Point]]:
+    ends: dict[Point, list[int]] = defaultdict(list)
+    for index, piece in enumerate(pieces):
+        ends[piece[0]].append(index)
+        ends[piece[-1]].append(index)
+    used: set[int] = set()
+    merged = []
+    starts = [i for i, p in enumerate(pieces) if len(ends[p[0]]) != 2 or len(ends[p[-1]]) != 2] + list(
+        range(len(pieces))
+    )
+    for start in starts:
+        if start not in used:
+            merged.append(extend(start, pieces, ends, used))
+    return merged
+
+
+def extend(start: int, pieces: list[list[Point]], ends: dict[Point, list[int]], used: set[int]) -> list[Point]:
+    used.add(start)
+    piece = pieces[start]
+    path = list(piece if len(ends[piece[0]]) != 2 else piece[::-1])
+    while True:
+        following = [i for i in ends[path[-1]] if i not in used]
+        if len(ends[path[-1]]) != 2 or not following:
+            return path
+        nxt = following[0]
+        used.add(nxt)
+        piece = pieces[nxt]
+        path += piece[1:] if piece[0] == path[-1] else piece[::-1][1:]
+
+
+def simplify(points: list[Point], tolerance: float) -> list[Point]:
+    keep = [False] * len(points)
+    keep[0] = keep[-1] = True
+    stack = [(0, len(points) - 1)]
+    while stack:
+        first, last = stack.pop()
+        best, index = 0.0, first
+        for i in range(first + 1, last):
+            gap = offset(points[i], points[first], points[last])
+            if gap > best:
+                best, index = gap, i
+        if best > tolerance:
+            keep[index] = True
+            stack += [(first, index), (index, last)]
+    return [point for point, kept in zip(points, keep, strict=True) if kept]
+
+
+def offset(point: Point, a: Point, b: Point) -> float:
+    dx, dy = b[0] - a[0], b[1] - a[1]
+    length = dx * dx + dy * dy
+    t = 0.0 if length == 0 else max(0.0, min(1.0, ((point[0] - a[0]) * dx + (point[1] - a[1]) * dy) / length))
+    return ((point[0] - a[0] - t * dx) ** 2 + (point[1] - a[1] - t * dy) ** 2) ** 0.5
+
+
+def encode_number(value: int) -> str:
+    value = ~(value << 1) if value < 0 else value << 1
+    chunks = []
+    while value >= 0x20:
+        chunks.append(chr((0x20 | (value & 0x1F)) + 63))
+        value >>= 5
+    chunks.append(chr(value + 63))
+    return "".join(chunks)
+
+
+def encode(points: list[Point]) -> str:
+    result, last_lat, last_lon = [], 0, 0
+    for lon, lat in points:
+        lat_e5, lon_e5 = round(lat * 1e5), round(lon * 1e5)
+        result.append(encode_number(lat_e5 - last_lat) + encode_number(lon_e5 - last_lon))
+        last_lat, last_lon = lat_e5, lon_e5
+    return "".join(result)
+
+
+def shape(line: dict, index: dict, sections: list[dict], coords: dict[str, Point]) -> tuple[str, list[list[Point]]]:
+    key = (line["operator"], line["kind"] == "shinkansen", normalized(line["name_ja"]))
+    if index.get(key):
+        return "name", index[key]
+    return "nearby", nearby(line, sections, coords)
+
+
+def match(lines: list[dict], sections: list[dict], coords: dict[str, Point]) -> list[dict]:
+    index = by_name(sections)
+    shapes = []
+    for line in lines:
+        method, pieces = shape(line, index, sections, coords)
+        if not pieces:
+            continue
+        merged = merge(pieces)
+        for zoom, tolerance in ZOOMS.items():
+            encoded = [encode(simplify(path, tolerance)) for path in merged]
+            shapes.append(
+                {"id": f"{line['id']} {zoom}", "line": line["id"], "zoom": zoom, "match": method, "polylines": encoded}
+            )
+    return shapes

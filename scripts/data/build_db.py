@@ -17,7 +17,9 @@ STATION_COLUMNS = (
     "name_en",
     "lat",
     "lon",
-    "codes",
+    "station_numbers",
+    "telegraph_code",
+    "other_codes",
     "opened_on",
     "commons_category",
     "parent_id",
@@ -58,7 +60,9 @@ def station_row(station: dict) -> tuple:
         station["name_en"],
         station["lat"],
         station["lon"],
-        " ".join(station["codes"]) or None,
+        " ".join(station["station_numbers"]) or None,
+        station["telegraph_code"],
+        " ".join(station["other_codes"]) or None,
         station["opened_on"],
         station["commons_category"],
         station["parent_id"],
@@ -89,6 +93,38 @@ def photo_row(photo: dict, checked_at: str) -> tuple:
     )
 
 
+def line_rows(data: dict) -> list[tuple]:
+    return [
+        (
+            line["id"],
+            line["operator"],
+            line["name_ja"],
+            line["name_ja"],
+            line["name_en"],
+            line["kind"],
+            line["color"],
+            line["qid"],
+        )
+        for line in data["lines"]
+    ]
+
+
+def line_station_rows(data: dict) -> list[tuple]:
+    return [
+        (line["id"], row["station"], row["seq"], row["code"], row["branch"])
+        for line in data["lines"]
+        for row in line["stations"]
+    ]
+
+
+def line_shape_rows(data: dict) -> list[tuple]:
+    edition = data["meta"].get("mlit_edition", "")
+    return [
+        (shape["line"], shape["zoom"], " ".join(shape["polylines"]), shape["match"], f"mlit-{edition}", "CC-BY-4.0")
+        for shape in data["line_shapes"]
+    ]
+
+
 def meta_rows(data: dict) -> list[tuple[str, str]]:
     meta = data["meta"]
     return [
@@ -97,6 +133,8 @@ def meta_rows(data: dict) -> list[tuple[str, str]]:
         ("operator_count", str(len(data["operators"]))),
         ("station_count", str(len(data["stations"]))),
         ("photo_count", str(len(data["photos"]))),
+        ("line_count", str(len(data["lines"]))),
+        ("mlit_edition", meta.get("mlit_edition", "")),
         ("attribution", dataset.ATTRIBUTION),
     ]
 
@@ -111,6 +149,13 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at) for p in data["photos"]])
     search = [(s["id"], s["name_ja"], s["name_kana"], s["name_en"]) for s in data["stations"]]
     insert(connection, "station_search", ("station_id", "name_ja", "name_kana", "name_en"), search)
+    line_columns = ("id", "operator_id", "official_line_ja", "name_ja", "name_en", "kind", "color", "qid")
+    insert(connection, "line", line_columns, line_rows(data))
+    insert(
+        connection, "line_station", ("line_id", "station_id", "seq", "station_code", "branch"), line_station_rows(data)
+    )
+    shape_columns = ("line_id", "zoom", "polyline", "match", "source", "license")
+    insert(connection, "line_shape", shape_columns, line_shape_rows(data))
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))
 
 

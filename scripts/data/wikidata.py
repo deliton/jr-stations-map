@@ -49,9 +49,8 @@ def operators_query(operators: list[Operator]) -> str:
 
 def stations_query(operator_qid: str) -> str:
     return f"""SELECT ?s (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?kana) AS ?nameKana)
-  (SAMPLE(?coord) AS ?location) (GROUP_CONCAT(DISTINCT ?code; separator="|") AS ?codes)
-  (MIN(?opened) AS ?openedOn) (SAMPLE(?closed) AS ?closedOn) (SAMPLE(?image) AS ?photo)
-  (SAMPLE(?commons) AS ?commonsCategory) (COUNT(DISTINCT ?adjacent) AS ?adjacentCount)
+  (SAMPLE(?coord) AS ?location) (MIN(?opened) AS ?openedOn) (SAMPLE(?closed) AS ?closedOn) (SAMPLE(?image) AS ?photo)
+  (SAMPLE(?commons) AS ?commonsCategory)
   (GROUP_CONCAT(DISTINCT ?part; separator="|") AS ?partOf) (SAMPLE(?state) AS ?useState)
   (SAMPLE(?stateName) AS ?useStateName)
 WHERE {{
@@ -61,12 +60,10 @@ WHERE {{
   OPTIONAL {{ ?s rdfs:label ?en . FILTER(LANG(?en) = "en") }}
   OPTIONAL {{ ?s wdt:P1814 ?kana }}
   OPTIONAL {{ ?s wdt:P625 ?coord }}
-  OPTIONAL {{ ?s wdt:P296 ?code }}
   OPTIONAL {{ ?s wdt:P1619 ?opened }}
   OPTIONAL {{ ?s wdt:P3999|wdt:P576 ?closed }}
   OPTIONAL {{ ?s wdt:P18 ?image }}
   OPTIONAL {{ ?s wdt:P373 ?commons }}
-  OPTIONAL {{ ?s wdt:P197 ?adjacent }}
   OPTIONAL {{ ?s wdt:P361 ?part }}
   OPTIONAL {{ ?s wdt:P5817 ?state . OPTIONAL {{ ?state rdfs:label ?stateName . FILTER(LANG(?stateName) = "en") }} }}
 }}
@@ -130,7 +127,6 @@ def status(closed_on: str | None, use_state: str | None) -> str:
 def parse_station(binding: dict, operator_id: str) -> dict:
     lat, lon = parse_point(value(binding, "location"))
     use_state = qid(value(binding, "useState") or "") or None
-    codes = sorted({code for code in (value(binding, "codes") or "").split("|") if code})
     return {
         "id": qid(binding["s"]["value"]),
         "name_ja": value(binding, "nameJa"),
@@ -138,12 +134,10 @@ def parse_station(binding: dict, operator_id: str) -> dict:
         "name_en": value(binding, "nameEn"),
         "lat": lat,
         "lon": lon,
-        "codes": codes,
         "opened_on": parse_date(value(binding, "openedOn")),
         "status": status(value(binding, "closedOn"), use_state),
         "photo": photo_file(value(binding, "photo")),
         "commons_category": value(binding, "commonsCategory"),
-        "adjacent_count": int(value(binding, "adjacentCount") or 0),
         "part_of": sorted(qid(part) for part in (value(binding, "partOf") or "").split("|") if part),
         "use_state": use_state,
         "use_state_name": value(binding, "useStateName"),
@@ -153,9 +147,7 @@ def parse_station(binding: dict, operator_id: str) -> dict:
 
 def merge_station(existing: dict, incoming: dict) -> dict:
     merged = {key: existing[key] if existing[key] is not None else incoming[key] for key in existing}
-    merged["adjacent_count"] = max(existing["adjacent_count"], incoming["adjacent_count"])
     merged["operators"] = sorted(set(existing["operators"]) | set(incoming["operators"]))
-    merged["codes"] = sorted(set(existing["codes"]) | set(incoming["codes"]))
     merged["part_of"] = sorted(set(existing["part_of"]) | set(incoming["part_of"]))
     return merged
 

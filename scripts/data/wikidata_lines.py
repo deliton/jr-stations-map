@@ -13,6 +13,19 @@ def adjacency_query(operator_qid: str) -> str:
 }}"""
 
 
+def station_lines_query(operator_qid: str) -> str:
+    return f"""SELECT ?s ?line WHERE {{
+  ?s wdt:P137 wd:{operator_qid} ;
+     wdt:P31/wdt:P279* wd:{RAILWAY_STATION} ;
+     wdt:P81 ?line .
+}}"""
+
+
+def parse_station_lines(bindings: list[dict], known: set[str]) -> list[dict]:
+    rows = {(qid(b["s"]["value"]), qid(b["line"]["value"])) for b in bindings if b.get("line")}
+    return [{"station": station, "line": line} for station, line in sorted(rows) if station in known]
+
+
 def codes_query(operator_qid: str) -> str:
     return f"""SELECT ?s ?code ?line ?codeOperator ?kind WHERE {{
   ?s wdt:P137 wd:{operator_qid} ;
@@ -98,12 +111,15 @@ def parse_lines(bindings: list[dict], operator_ids: dict[str, str]) -> list[dict
 def fetch(qids: dict[str, str], known: set[str], request) -> dict[str, list[dict]]:
     adjacency: list[dict] = []
     codes: list[dict] = []
+    station_lines: list[dict] = []
     for operator_qid in qids.values():
         adjacency += parse_adjacency(run_query(adjacency_query(operator_qid), request), known)
         codes += parse_codes(run_query(codes_query(operator_qid), request))
+        station_lines += parse_station_lines(run_query(station_lines_query(operator_qid), request), known)
+    station_lines = [dict(pair) for pair in sorted({tuple(sorted(r.items())) for r in station_lines})]
     adjacency = list({(r["station"], r["adjacent"], r["line"] or ""): r for r in adjacency}.values())
     codes = list({(r["station"], r["code"], r["line"] or ""): r for r in codes}.values())
-    line_qids = sorted({row["line"] for row in adjacency + codes if row["line"]})
+    line_qids = sorted({row["line"] for row in adjacency + codes + station_lines if row["line"]})
     operator_ids = {operator_qid: operator_id for operator_id, operator_qid in qids.items()}
     bindings: list[dict] = []
     for start in range(0, len(line_qids), LINE_BATCH):
@@ -111,5 +127,6 @@ def fetch(qids: dict[str, str], known: set[str], request) -> dict[str, list[dict
     return {
         "adjacency": sorted(adjacency, key=lambda r: (r["station"], r["adjacent"], r["line"] or "")),
         "codes": sorted(codes, key=lambda r: (r["station"], r["code"], r["line"] or "")),
+        "station_lines": sorted(station_lines, key=lambda r: (r["station"], r["line"])),
         "line_items": parse_lines(bindings, operator_ids),
     }

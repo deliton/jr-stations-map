@@ -1,7 +1,17 @@
 import json
 from pathlib import Path
 
-TABLES = ("operators", "stations", "photos", "adjacency", "codes", "line_items")
+TABLES = (
+    "operators",
+    "stations",
+    "photos",
+    "adjacency",
+    "codes",
+    "station_lines",
+    "line_items",
+    "lines",
+    "line_shapes",
+)
 STATION_LICENSE = "CC0-1.0"
 ATTRIBUTION = (
     "Station data: Wikidata contributors, CC0 1.0. Photos: Wikimedia Commons, author and license shown with each photo."
