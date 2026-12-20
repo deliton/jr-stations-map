@@ -2,7 +2,7 @@ import MapKit
 
 enum EncodedPolyline {
     static func decode(_ text: String) -> [CLLocationCoordinate2D] {
-        var bytes = Array(text.utf8)[...]
+        var bytes = ArraySlice(text.utf8)
         var deltas: [Int] = []
         while let delta = number(&bytes) {
             deltas.append(delta)
