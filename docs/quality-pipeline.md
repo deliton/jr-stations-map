@@ -13,10 +13,9 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 | Complexity | lizard via `scripts/quality/complexity.py` | a Swift function over cyclomatic complexity 10, 40 lines or 5 parameters | Linux |
 | Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more | Linux |
 | Secrets | gitleaks 8.24.3 (checksum verified) | a secret in the PR's commits or in the working tree | Linux |
-| Build, unit tests, dead code | `xcodebuild`, `xccov`, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, unused code | macOS 15, Xcode 16.4 |
+| Build, unit tests, UI tests, dead code | `xcodebuild`, `xccov`, XCUITest on iPhone 16, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, a failing UI test among those selected, unused code | macOS 15, Xcode 16.4 |
 | Base coverage from cache, Base coverage, measured | Actions cache, `scripts/quality/base_coverage.sh` | the base commit's coverage is neither cached nor measurable | Linux, macOS only on a cache miss |
 | Coverage gate | `scripts/quality/coverage_gate.py` | coverage below the floors or below the base commit | Linux |
-| UI tests | XCUITest on iPhone 16 | a failing UI test among those selected | macOS 15, Xcode 16.4 |
 | Quality gate | `scripts/quality/gate.py` | any job above did not succeed; the UI job may be skipped only when the selection is `none` | Linux |
 | Branch name and PR description | `scripts/quality/pr_meta.py` | the branch is not `feature/`, `bug/` or `hotfix/`, or a PR template section is missing or empty | Linux |
 
@@ -39,14 +38,16 @@ flowchart TD
     PR --> CX[complexity: lizard]
     PR --> DUP[duplication: jscpd]
     PR --> SEC[secrets: gitleaks]
-    PR --> UNIT[unit: build with warnings as errors, unit tests, Periphery]
+    CH --> UNIT[unit: one build with warnings as errors, unit tests, selected UI tests, Periphery]
     CH --> BASE[baseline: base coverage from the cache, measured on macOS only on a miss]
     UNIT --> COV[coverage: gate against the floors and the base commit]
     BASE --> COV
     CH --> MODE{selection mode}
-    MODE -->|selected or full| UI[ui: XCUITest on iPhone 16]
-    MODE -->|none| SKIP[ui skipped]
+    MODE -->|selected or full| UI[UI tests step in the unit job, on the same build]
+    MODE -->|none| SKIP[UI tests step skipped]
     MODE -->|error| RED[changes fails]
+    UI --> UNIT
+    SKIP --> UNIT
     SC --> GATE
     FMT --> GATE
     LINT --> GATE
@@ -55,8 +56,6 @@ flowchart TD
     SEC --> GATE
     UNIT --> GATE
     COV --> GATE
-    UI --> GATE
-    SKIP --> GATE
     RED --> GATE
     CH --> GATE[Quality gate]
     GATE -->|every job succeeded| GREEN[Ready for review]
@@ -64,7 +63,7 @@ flowchart TD
     META --> GREEN
 ```
 
-All Linux jobs and the unit job start at the same time; the UI tests and the base coverage start as soon as `changes` has picked them (a few seconds). The Quality gate is the single check to require in branch protection, together with "Branch name and PR description".
+All Linux jobs start at the same time; the unit job and the base coverage start as soon as `changes` has picked the UI tests (a few seconds). The unit job builds once, with coverage, and runs the unit tests and then the selected UI tests on that build and the same simulator. It used to be two macOS jobs that each built the app, which took two of the five macOS runners the account gets at a time and left one of them queued when several pull requests ran together. The Quality gate is the single check to require in branch protection, together with "Branch name and PR description".
 
 ## Runs that are replaced, not waited for
 
@@ -141,7 +140,7 @@ Every push to `main` saves its coverage in the Actions cache under `coverage-mai
 
 ## Build and simulator
 
-`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
+`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`. In CI the `build` mode builds both test targets once, and the test modes run with `XCODE_SKIP_BUILD=1` against that build; so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
 
 ## On main and every night
 

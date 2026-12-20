@@ -231,30 +231,51 @@ jobs:
         run: gitleaks dir --redact --verbose .
 
   unit:
-    name: Build, unit tests, dead code
+    name: Build, unit tests, UI tests, dead code
+    needs: changes
     runs-on: macos-15
-    timeout-minutes: 45
+    timeout-minutes: 75
+    outputs:
+      unit_tests: ${{ steps.tests.outcome }}
     steps:
       - uses: actions/checkout@v7
       - name: Select Xcode
         run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
-      - name: Key the Swift package cache
-        id: packages
-        run: |
-          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
-          echo "key=spm-xcode-$XCODE_VERSION-$key" >> "$GITHUB_OUTPUT"
       - name: Swift packages
         uses: actions/cache@v6
         with:
           path: ${{ env.SOURCE_PACKAGES }}
-          key: ${{ steps.packages.outputs.key }}
+          key: ${{ needs.changes.outputs.packages_key }}
           restore-keys: spm-xcode-${{ env.XCODE_VERSION }}-
-      - name: Build and run unit tests
+      - name: Build for testing
+        id: build
+        run: scripts/quality/xcode.sh build build/build.xcresult
+      - name: Unit tests
         id: tests
+        env:
+          XCODE_SKIP_BUILD: "1"
         run: scripts/quality/xcode.sh unit build/unit.xcresult
+      - name: UI tests
+        id: ui
+        if: >-
+          !cancelled() && steps.build.outcome == 'success' &&
+          (needs.changes.outputs.e2e_mode == 'full' || needs.changes.outputs.e2e_mode == 'selected')
+        env:
+          XCODE_SKIP_BUILD: "1"
+          MODE: ${{ needs.changes.outputs.e2e_mode }}
+          ONLY_TESTING: ${{ needs.changes.outputs.only_testing }}
+        run: |
+          if [ "$MODE" = "full" ]; then
+            scripts/quality/xcode.sh ui-full build/ui.xcresult
+          else
+            read -r -a tests <<<"$ONLY_TESTING"
+            scripts/quality/xcode.sh ui build/ui.xcresult "${tests[@]}"
+          fi
       - name: Extract coverage
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: python3 scripts/quality/coverage_gate.py extract --xcresult build/unit.xcresult --out build/coverage.json
       - name: Hand coverage to the coverage gate
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         uses: actions/upload-artifact@v7
         timeout-minutes: 5
         with:
@@ -262,18 +283,20 @@ jobs:
           path: build/coverage.json
           retention-days: 1
       - name: Install Periphery
-        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: brew install periphery
       - name: Dead code
-        if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: periphery scan --skip-build --index-store-path build/DerivedData/Index.noindex/DataStore
       - name: Upload test results
         if: failure()
         timeout-minutes: 5
         uses: actions/upload-artifact@v7
         with:
-          name: unit-xcresult
-          path: build/unit.xcresult
+          name: xcresults
+          path: |
+            build/unit.xcresult
+            build/ui.xcresult
           if-no-files-found: ignore
           retention-days: 14
 
@@ -344,7 +367,7 @@ jobs:
   coverage:
     name: Coverage gate
     needs: [changes, unit, baseline, baseline-measure]
-    if: ${{ !cancelled() && needs.unit.result == 'success' }}
+    if: ${{ !cancelled() && needs.unit.outputs.unit_tests == 'success' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -391,47 +414,10 @@ jobs:
           path: build/baseline/coverage.json
           key: coverage-main-${{ github.sha }}
 
-  ui:
-    name: UI tests
-    needs: changes
-    if: needs.changes.outputs.e2e_mode == 'full' || needs.changes.outputs.e2e_mode == 'selected'
-    runs-on: macos-15
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v7
-      - name: Select Xcode
-        run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
-      - name: Swift packages
-        uses: actions/cache/restore@v6
-        with:
-          path: ${{ env.SOURCE_PACKAGES }}
-          key: ${{ needs.changes.outputs.packages_key }}
-          restore-keys: spm-xcode-${{ env.XCODE_VERSION }}-
-      - name: Run UI tests
-        env:
-          MODE: ${{ needs.changes.outputs.e2e_mode }}
-          ONLY_TESTING: ${{ needs.changes.outputs.only_testing }}
-        run: |
-          if [ "$MODE" = "full" ]; then
-            scripts/quality/xcode.sh ui-full build/ui.xcresult
-          else
-            read -r -a tests <<<"$ONLY_TESTING"
-            scripts/quality/xcode.sh ui build/ui.xcresult "${tests[@]}"
-          fi
-      - name: Upload test results
-        if: failure()
-        timeout-minutes: 5
-        uses: actions/upload-artifact@v7
-        with:
-          name: ui-xcresult
-          path: build/ui.xcresult
-          if-no-files-found: ignore
-          retention-days: 14
-
   gate:
     name: Quality gate
     if: always()
-    needs: [changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui]
+    needs: [changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage]
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

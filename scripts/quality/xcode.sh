@@ -2,7 +2,8 @@
 set -euo pipefail
 
 usage() {
-    echo "usage: $0 unit|ui|ui-full|ui-repeat RESULT_BUNDLE [TEST_IDENTIFIER...]" >&2
+    echo "usage: $0 build|unit|ui|ui-full|ui-repeat RESULT_BUNDLE [TEST_IDENTIFIER...]" >&2
+    echo "       XCODE_SKIP_BUILD=1 runs the tests against the products of an earlier 'build'" >&2
     exit 2
 }
 
@@ -34,29 +35,41 @@ common=(
     CODE_SIGNING_ALLOWED=NO
 )
 test_args=(-resultBundlePath "$result" -parallel-testing-enabled NO)
+skip_build="${XCODE_SKIP_BUILD:-0}"
+coverage=NO
+selection=()
 
 case "$mode" in
+    build)
+        coverage=YES
+        ;;
     unit)
-        common+=(-enableCodeCoverage YES -only-testing:JRStationsMapTests)
+        coverage=YES
+        selection=(-only-testing:JRStationsMapTests)
         ;;
     ui)
         [ $# -ge 1 ] || { echo "error: ui mode needs at least one test identifier" >&2; exit 2; }
-        common+=(-enableCodeCoverage NO)
         for test in "$@"; do
-            common+=("-only-testing:$test")
+            selection+=("-only-testing:$test")
         done
         ;;
     ui-full)
-        common+=(-enableCodeCoverage NO -only-testing:JRStationsMapUITests)
+        selection=(-only-testing:JRStationsMapUITests)
         ;;
     ui-repeat)
-        common+=(-enableCodeCoverage NO -only-testing:JRStationsMapUITests)
+        selection=(-only-testing:JRStationsMapUITests)
         test_args+=(-test-iterations 3 -run-tests-until-failure)
         ;;
     *)
         usage
         ;;
 esac
+
+if [ "$skip_build" = "1" ]; then
+    [ "$mode" != "build" ] || { echo "error: XCODE_SKIP_BUILD=1 has nothing to do in build mode" >&2; exit 2; }
+    coverage=YES
+fi
+common+=(-enableCodeCoverage "$coverage")
 
 renderer=()
 [ -n "${GITHUB_ACTIONS:-}" ] && renderer=(--renderer github-actions)
@@ -68,7 +81,7 @@ xcodebuild_phase() {
     local phase="$1"
     shift
     local started="$SECONDS"
-    local raw_log="$raw_log_dir/$phase.log"
+    local raw_log="$raw_log_dir/$mode-$phase.log"
     echo "==> xcodebuild $phase on $device ($udid)"
     if command -v xcbeautify >/dev/null 2>&1; then
         xcodebuild "$phase" "$@" 2>&1 | tee "$raw_log" | xcbeautify ${renderer[@]+"${renderer[@]}"}
@@ -83,7 +96,9 @@ boot_log="$(mktemp)"
 xcrun simctl bootstatus "$udid" -b >"$boot_log" 2>&1 &
 boot_pid=$!
 
-xcodebuild_phase build-for-testing "${common[@]}" -showBuildTimingSummary
+if [ "$skip_build" != "1" ]; then
+    xcodebuild_phase build-for-testing "${common[@]}" ${selection[@]+"${selection[@]}"} -showBuildTimingSummary
+fi
 
 boot_wait="$SECONDS"
 if ! wait "$boot_pid"; then
@@ -91,7 +106,9 @@ if ! wait "$boot_pid"; then
     cat "$boot_log" >&2
     exit 1
 fi
-echo "==> waited $((SECONDS - boot_wait))s for the simulator after the build"
+echo "==> waited $((SECONDS - boot_wait))s for the simulator"
+
+[ "$mode" != "build" ] || exit 0
 
 rm -rf "$result"
-xcodebuild_phase test-without-building "${common[@]}" "${test_args[@]}"
+xcodebuild_phase test-without-building "${common[@]}" "${selection[@]}" "${test_args[@]}"
