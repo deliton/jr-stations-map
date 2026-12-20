@@ -141,7 +141,7 @@ Every push to `main` saves its coverage in the Actions cache under `coverage-mai
 
 ## Build and simulator
 
-`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
+`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
 
 ## On main and every night
 
