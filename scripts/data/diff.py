@@ -15,6 +15,8 @@ class Changes:
 
 
 def key(row: dict) -> str:
+    if "station" in row:
+        return " ".join(str(row.get(name) or "") for name in ("station", "adjacent", "code", "line"))
     if "owner_id" in row:
         return f"{row['owner_id']} {row['file']}"
     return row["id"]

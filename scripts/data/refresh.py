@@ -1,4 +1,5 @@
 import argparse
+import json
 import datetime
 import os
 import sys
@@ -8,7 +9,10 @@ import build_db
 import commons
 import dataset
 import diff
+import mlit
 import wikidata
+import wikidata_lines
+from web import request_json
 
 COVERAGE_FIELDS = {
     "coordinates": lambda s: s["lat"] is not None,
@@ -51,12 +55,15 @@ def coverage(operators: list[dict], stations: list[dict], photos: list[dict]) ->
 def collect(request=None) -> dict:
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
+    qids = {operator["id"]: operator["qid"] for operator in operators}
+    raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json)
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     photos = photo_rows(stations, found)
     return {
         "operators": operators,
         "stations": stations,
         "photos": photos,
+        **raw,
         "coverage": coverage(operators, stations, photos),
     }
 
@@ -131,6 +138,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
     args = parser.parse_args(argv)
     new = collect()
+    edition, content = mlit.latest(int(args.today[:4]))
+    sections = mlit.jr_sections(content)
+    names: dict[str, int] = {}
+    for section in sections:
+        label = f"{section['operator']} {'S' if section['shinkansen'] else 'C'} {section['name']}"
+        names[label] = names.get(label, 0) + 1
+    print(f"MLIT {edition}: {len(content)} bytes, {len(sections)} JR sections")
+    print(json.dumps(names, ensure_ascii=False, sort_keys=True))
     changed, text = refresh(args.data, args.database, args.today, new)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")
