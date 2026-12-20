@@ -4,7 +4,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 3,
+ "prompt_version": 4,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -43,37 +43,8 @@
    "chars": 337
   }
  ],
+ "review": [],
  "rule_timeline": [
-  {
-   "year": 1889,
-   "month": 4,
-   "day": 1,
-   "era": "明治22年",
-   "era_ok": true,
-   "text": "町村制施行により、 藤津郡南鹿島村・北鹿島村・八本木村・古枝村・能古見村・七浦村が発足する。",
-   "quote": "1889年（明治22年）4月1日 - 町村制施行により、 藤津郡南鹿島村・北鹿島村・八本木村・古枝村・能古見村・七浦村が発足する。",
-   "source": "S2"
-  },
-  {
-   "year": 1912,
-   "month": 12,
-   "day": 1,
-   "era": "大正元年",
-   "era_ok": true,
-   "text": "南鹿島村が改称、同時に町制を施行し、鹿島町となる。同日、北鹿島村が村名を改称し、鹿島村となる。",
-   "quote": "1912年（大正元年）12月1日 - 南鹿島村が改称、同時に町制を施行し、鹿島町となる。同日、北鹿島村が村名を改称し、鹿島村となる。",
-   "source": "S2"
-  },
-  {
-   "year": 1918,
-   "month": 8,
-   "day": 3,
-   "era": "大正7年",
-   "era_ok": true,
-   "text": "八本木村が改称、町制を施行し、浜町となる。",
-   "quote": "1918年（大正7年）8月3日 - 八本木村が改称、町制を施行し、浜町となる。",
-   "source": "S2"
-  },
   {
    "year": 1930,
    "month": 11,
@@ -113,16 +84,6 @@
    "text": "駅員無配置駅となる。",
    "quote": "1985年（昭和60年）1月20日：駅員無配置駅となる。",
    "source": "S1"
-  },
-  {
-   "year": 1985,
-   "month": 4,
-   "day": 6,
-   "era": "昭和60年",
-   "era_ok": true,
-   "text": "市制30周年を記念し「鹿島市民の歌」を制定。",
-   "quote": "1985年（昭和60年）4月6日 - 市制30周年を記念し「鹿島市民の歌」を制定。",
-   "source": "S2"
   },
   {
    "year": 1987,
@@ -216,32 +177,38 @@
   }
  ],
  "about": {
-  "ja": "肥前浜駅は、佐賀県鹿島市浜町にあるJR九州長崎本線の駅だ。1930年に鉄道省の駅として開設された。",
-  "en": "Hizen-Hama Station is a station on the Nagasaki Main Line operated by JR Kyushu, located in 浜町, Kashima, 佐賀県. It opened as a station of the Ministry of Railways in 1930.",
+  "ja": "肥前浜駅は、佐賀県鹿島市にある九州旅客鉄道（JR九州）長崎本線の駅である。",
+  "en": "Hizen-Hama Station is a station on the Nagasaki Main Line of JR Kyushu in Kashima City, Saga Prefecture.",
   "quotes": [
-   "肥前浜駅（ひぜんはまえき）は、佐賀県鹿島市浜町にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
-   "1930年（昭和5年）11月30日：鉄道省の駅として開設。"
+   "肥前浜駅（ひぜんはまえき）は、佐賀県鹿島市浜町にある、九州旅客鉄道（JR九州）長崎本線の駅である。"
   ]
  },
  "timeline": [
   {
    "year": 1930,
    "ja": "肥前浜駅が鉄道省の駅として開設される。",
-   "en": "Hizen-Hama Station opens as a station of the Ministry of Railways.",
+   "en": "Hizen-Hama Station opens as a station of the Railway Ministry.",
    "quote": "1930年（昭和5年）11月30日：鉄道省の駅として開設。",
    "source": "S1"
   },
   {
    "year": 1954,
-   "ja": "鹿島町など5町村が合併し、鹿島市となる。",
-   "en": "鹿島町 and 4 other towns and villages merge to become Kashima.",
+   "ja": "鹿島町・能古見村・古枝村・浜町・鹿島村が合併し、市制を施行して鹿島市となる。",
+   "en": "Five neighboring municipalities merge and gain city status, becoming Kashima City.",
    "quote": "1954年（昭和29年）4月1日 - 鹿島町・能古見村・古枝村・浜町・鹿島村が合併、同時に市制を施行し、鹿島市となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1955,
+   "ja": "七浦村の一部が鹿島市に編入される。",
+   "en": "Part of a village is annexed to Kashima City.",
+   "quote": "1955年（昭和30年）3月1日 - 七浦村の一部を編入する。",
    "source": "S2"
   },
   {
    "year": 1985,
    "ja": "肥前浜駅が駅員無配置駅となる。",
-   "en": "Hizen-Hama Station becomes a station with no station staff assigned.",
+   "en": "Hizen-Hama Station becomes a station with no assigned staff.",
    "quote": "1985年（昭和60年）1月20日：駅員無配置駅となる。",
    "source": "S1"
   },
@@ -254,22 +221,29 @@
   },
   {
    "year": 1988,
-   "ja": "ヤマト運輸肥前鹿島営業所が設置され、当駅で簡易委託が開始される。",
-   "en": "Yamato Transport's 肥前鹿島営業所 is established, and simplified outsourcing begins at this station.",
+   "ja": "ヤマト運輸肥前鹿島営業所が設置され、簡易委託が開始される。",
+   "en": "A parcel delivery company's sales office in Hizen-Kashima is set up, and simplified consignment begins.",
    "quote": "1988年（昭和63年）：ヤマト運輸肥前鹿島営業所が設置され、簡易委託開始。",
    "source": "S1"
   },
   {
    "year": 2006,
    "ja": "肥前浜駅が無人駅となる。",
-   "en": "Hizen-Hama Station becomes an unmanned station.",
+   "en": "Hizen-Hama Station becomes an unstaffed station.",
    "quote": "2006年（平成18年）5月16日：無人駅化。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "肥前浜駅の簡易委託が終了する。",
+   "en": "Simplified consignment at Hizen-Hama Station ends.",
+   "quote": "2007年（平成19年）：簡易委託終了。",
    "source": "S1"
   },
   {
    "year": 2008,
    "ja": "肥前浜駅が完全無人駅となる。",
-   "en": "Hizen-Hama Station becomes a fully unmanned station.",
+   "en": "Hizen-Hama Station becomes a fully unstaffed station.",
    "quote": "2008年（平成20年）4月1日：完全無人駅化。",
    "source": "S1"
   },
@@ -277,27 +251,20 @@
    "year": 2018,
    "ja": "肥前浜駅の駅舎が改築される。",
    "en": "The station building of Hizen-Hama Station is rebuilt.",
-   "quote": "2018年（平成30年）3月24日：駅舎を改築。後に再度簡易委託化。",
-   "source": "S1"
-  },
-  {
-   "year": 2021,
-   "ja": "駅舎別棟に日本酒バー「HAMA BAR」が開店する。",
-   "en": "A sake bar, \"HAMA BAR\", opens in an annex to the station building.",
-   "quote": "2021年（令和3年）1月11日：駅舎別棟に日本酒バー「HAMA BAR」が開店。",
+   "quote": "2018年（平成30年）3月24日：駅舎を改築。",
    "source": "S1"
   },
   {
    "year": 2022,
-   "ja": "観光特急「ふたつ星4047」が運行を開始し、当駅が停車駅となる。",
-   "en": "The sightseeing limited express 「ふたつ星4047」 begins operation, and this station becomes a stop.",
-   "quote": "2022年（令和4年）9月23日：観光特急「ふたつ星4047」が運行を開始し、停車駅となる。当駅 - 長崎駅間が非電化となる。",
+   "ja": "観光特急「ふたつ星4047」が運行を開始し、肥前浜駅が停車駅となる。",
+   "en": "A sightseeing limited express train begins operation, and Hizen-Hama Station becomes one of its stops.",
+   "quote": "2022年（令和4年）9月23日：観光特急「ふたつ星4047」が運行を開始し、停車駅となる。",
    "source": "S1"
   },
   {
    "year": 2025,
    "ja": "肥前浜駅の簡易委託が解除される。",
-   "en": "Simplified outsourcing at Hizen-Hama Station ends.",
+   "en": "Simplified consignment at Hizen-Hama Station is lifted.",
    "quote": "2025年（令和7年）8月1日：簡易委託解除。",
    "source": "S1"
   }
@@ -307,8 +274,8 @@
    "name_ja": "祐徳稲荷神社",
    "reading": null,
    "name_en": null,
-   "ja": "日本三大稲荷である神社だ。",
-   "en": "A shrine that is one of Japan's three major Inari shrines.",
+   "ja": "祐徳稲荷神社は日本三大稲荷である。",
+   "en": "One of the three major Inari shrines in Japan.",
    "quotes": [
     "日本三大稲荷である祐徳稲荷神社の最寄駅ではあるが、徒歩では3キロ弱の距離がある上、バスなどの連絡交通機関もない（神社行きのバスが停車する、祐徳バスの「浜三ツ角」バス停までは徒歩15分程度で着くが、駅にその旨の案内掲示はない）。"
    ],
@@ -318,14 +285,37 @@
    "name_ja": "肥前浜宿",
    "reading": null,
    "name_en": null,
-   "ja": "多くの白壁土蔵や草葺民家が残る歴史的な街並みだ。",
-   "en": "A historic townscape where many white-walled storehouses and thatched-roof houses remain.",
+   "ja": "肥前浜宿は多くの白壁土蔵や草葺民家が残る歴史的な街並みである。",
+   "en": "This historic townscape has many white-plastered storehouses and thatched folk houses.",
    "quotes": [
     "肥前浜宿 - 多くの白壁土蔵や草葺民家が残る歴史的な街並み。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "浜庄津町浜金屋町",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "浜庄津町浜金屋町 - 国の重要伝統的建造物群保存地区に選定。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "浜中町八本木宿",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "浜中町八本木宿 - 国の重要伝統的建造物群保存地区に選定。"
    ],
    "source": "S1"
   }
  ],
  "glossary": [],
+ "highlights": [],
  "dropped": []
 }
