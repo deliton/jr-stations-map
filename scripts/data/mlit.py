@@ -80,24 +80,40 @@ def jr_sections(content: bytes) -> list[dict]:
     return sections
 
 
-def other_stations(content: bytes) -> list[dict]:
+def station_features(content: bytes) -> list[dict]:
     with zipfile.ZipFile(io.BytesIO(content)) as archive:
         found = features(archive, "Station.geojson")
     stations = []
     for feature in found:
         properties = feature["properties"]
-        operator = properties.get("N02_004", "")
         points = [point for path in lines_of(feature["geometry"]) for point in path]
-        if operator in JR_COMPANIES or not points or not properties.get("N02_005"):
+        if not points or not properties.get("N02_005"):
             continue
         lon = sum(p[0] for p in points) / len(points)
         lat = sum(p[1] for p in points) / len(points)
         stations.append(
             {
-                "operator": operator,
+                "operator": properties.get("N02_004", ""),
+                "shinkansen": str(properties.get("N02_002")) == SHINKANSEN_OPERATOR_TYPE,
                 "line": properties.get("N02_003", ""),
                 "name": properties["N02_005"],
                 "point": (round(lat, 6), round(lon, 6)),
             }
         )
     return stations
+
+
+def other_stations(content: bytes) -> list[dict]:
+    return [
+        {key: station[key] for key in ("operator", "line", "name", "point")}
+        for station in station_features(content)
+        if station["operator"] not in JR_COMPANIES
+    ]
+
+
+def jr_stations(content: bytes) -> list[dict]:
+    return [
+        {**station, "operator": JR_COMPANIES[station["operator"]]}
+        for station in station_features(content)
+        if station["operator"] in JR_COMPANIES
+    ]

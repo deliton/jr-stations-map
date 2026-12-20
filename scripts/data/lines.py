@@ -3,6 +3,7 @@ import re
 from collections import Counter, defaultdict, deque
 
 import popular
+import track
 import transfers
 from geo import distance_km
 
@@ -210,22 +211,31 @@ def kind(item: dict) -> str:
     return "shinkansen" if SHINKANSEN in (item.get("name_ja") or "") else "conventional"
 
 
-def derive(data: dict, definitions: list[dict] = ()) -> tuple[list[dict], list[dict]]:
+def derive(
+    data: dict, definitions: list[dict] = (), sections: list[dict] = (), features: list[dict] = ()
+) -> tuple[list[dict], list[dict]]:
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
     codes = station_codes(data["codes"])
     usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
-    edges = {
-        line: {pair for pair in pairs if pair <= usable}
-        for line, pairs in edges_by_line(data["adjacency"], data["station_lines"]).items()
+    station_ops = {sid: s["operators"] for sid, s in stations.items()}
+    known = {
+        (line, operator): pairs
+        for line, all_pairs in edges_by_line(data["adjacency"], data["station_lines"]).items()
+        for operator, pairs in by_operator({pair for pair in all_pairs if pair <= usable}, station_ops).items()
     }
     items = {item["id"]: item for item in data["line_items"]}
-    station_ops = {sid: s["operators"] for sid, s in stations.items()}
+    combined: dict[tuple[str, str], set[frozenset]] = defaultdict(set)
+    for key, pairs in known.items():
+        combined[key] |= pairs
+    for key, pairs in track.edges(stations, usable, items, known, list(sections), list(features)).items():
+        combined[key] |= pairs
     lines = []
     graphs = {}
-    for line_id in sorted(edges, key=lambda q: int(q[1:])):
+    for line_id, operator in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
         item = items.get(line_id)
-        for operator, pairs in sorted(by_operator(edges[line_id], station_ops).items()):
+        pairs = combined[(line_id, operator)]
+        if pairs:
             graph = graph_of(pairs, coords)
             graphs[(line_id, operator)] = graph
             if item:

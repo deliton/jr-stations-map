@@ -1,6 +1,6 @@
 from collections import defaultdict
 
-from lines import distance_km
+from geo import distance_km
 
 ZOOMS = {0: 0.002, 10: 0.0002}
 SNAP = 4
