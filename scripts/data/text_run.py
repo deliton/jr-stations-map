@@ -20,6 +20,8 @@ NOTICE = {
 }
 TRANSLATION_INPUT_TOKENS = 1500
 HIDDEN = ("text", "readings", "labels")
+DISAMBIGUATION = re.compile(r" \(.*\)$")
+OPERATOR_EN = re.compile(r"^JR(?: East| Central| West| Kyushu| Hokkaido| Shikoku)? ")
 CLOSED = re.compile(r"廃駅|にあった")
 SIGNAL = "信号場"
 
@@ -68,6 +70,16 @@ def bare_name(station: dict) -> str:
     return station["name_ja"].removesuffix("駅")
 
 
+def article_station(station: dict, sources: list[dict]) -> dict:
+    article = next((source["title"] for source in sources if source["id"] == text_ai.STATION_SOURCE), "")
+    title = DISAMBIGUATION.sub("", article)
+    name = DISAMBIGUATION.sub("", station["name_ja"])
+    if not title.endswith("駅") or title == station["name_ja"] or not name.endswith(title):
+        return station
+    english = OPERATOR_EN.sub("", DISAMBIGUATION.sub("", station.get("name_en") or "")) or None
+    return station | {"name_ja": title, "name_en": english}
+
+
 def lead(sources: list[dict]) -> str:
     station = next((source for source in sources if source["id"] == "S1"), None)
     if not station:
@@ -100,10 +112,11 @@ def town_id(town: dict | None) -> str | None:
 
 def prepare(station: dict, request) -> dict:
     sources, town = town_part(text_sources.collect(station["id"], request))
+    named = article_station(station, sources)
     year = text_ai.opening_year(sources, opened_year(station))
-    rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, station["name_ja"], year)]
+    rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, named["name_ja"], year)]
     trusted = [event for event in rules if event["era_ok"] is not False]
-    rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
+    rewrite = text_ai.rewrite_request(named["name_ja"], sources, trusted)
     return {
         "station": station,
         "sources": sources,
@@ -211,8 +224,11 @@ def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) 
         return base_record(job, today, "no-source")
     reply = model.complete(f"{station['id']}-ja", job["rewrite"])
     year = text_ai.opening_year(job["sources"], opened_year(station))
-    ja, dropped = text_ai.validate(reply, job["sources"], bare_name(station), year, station["name_ja"])
-    names = text_names.table(text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(station))
+    named = article_station(station, job["sources"])
+    ja, dropped = text_ai.validate(reply, job["sources"], bare_name(named), year, named["name_ja"])
+    own = {named["name_ja"]: named["name_en"]} if named is not station and named["name_en"] else {}
+    found = (labels or {}) | text_names.station_labels(station) | own
+    names = text_names.table(text_ai.ja_texts(ja), job["sources"], found)
     en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
     record = base_record(job, today, "ai") | {"model": text_ai.MODEL, "dropped": dropped}
     return translated(record, ja, en, names, job["sources"])

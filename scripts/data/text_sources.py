@@ -8,6 +8,7 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 JAWIKI_API = "https://ja.wikipedia.org/w/api.php"
 JAWIKI_ARTICLE = "https://ja.wikipedia.org/wiki/"
 LOCATED_IN = "P131"
+PART_OF = "P361"
 END_TIME = "P582"
 STATION_LIMIT = 12000
 AREA_LIMIT = 6000
@@ -52,7 +53,11 @@ def current_claim(claim: dict) -> bool:
 
 
 def located_in(item: dict) -> list[str]:
-    claims = (item.get("claims") or {}).get(LOCATED_IN) or []
+    return claim_ids(item, LOCATED_IN)
+
+
+def claim_ids(item: dict, prop: str) -> list[str]:
+    claims = (item.get("claims") or {}).get(prop) or []
     ids: list[str] = []
     for claim in claims:
         value = ((claim.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}
@@ -142,8 +147,23 @@ def area_source(item: dict, request=request_json) -> dict | None:
     return None
 
 
+def with_article(item: dict, request) -> dict:
+    if jawiki_title(item):
+        return item
+    for part in claim_ids(item, PART_OF):
+        whole = entity(part, request)
+        if jawiki_title(whole):
+            claims = item.get("claims") or {}
+            located = claims if located_in(item) else (whole.get("claims") or {})
+            return item | {
+                "sitelinks": whole.get("sitelinks"),
+                "claims": claims | {LOCATED_IN: located.get(LOCATED_IN, [])},
+            }
+    return item
+
+
 def collect(qid: str, request=request_json) -> list[dict]:
-    item = entity(qid, request)
+    item = with_article(entity(qid, request), request)
     title = jawiki_title(item)
     page = article(title, request) if title else None
     station = source("S1", page, text_sections.STATION_SECTIONS, STATION_LIMIT) if page else None

@@ -75,6 +75,14 @@ ENTITIES = {
     "Q95": {"sitelinks": {}},
     "Q96": {"sitelinks": {"jawiki": {"title": "西区"}}, "claims": located("Q92")},
     "Q8": {"sitelinks": {}},
+    "Q12": {
+        "sitelinks": {},
+        "claims": {"P361": [{"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q7"}}}}]},
+    },
+    "Q13": {
+        "sitelinks": {},
+        "claims": {"P361": [{"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q8"}}}}]},
+    },
     "Q10": {"sitelinks": {"jawiki": {"title": "南駅"}}, "claims": located("Q96")},
 }
 

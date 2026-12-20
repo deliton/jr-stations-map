@@ -638,6 +638,44 @@ class RunSixRulesTests(unittest.TestCase):
         self.assertEqual(text_ai.checked_text(text, set(), [], "highlights", known), text)
 
 
+class OperatorStationTests(unittest.TestCase):
+    def test_an_operator_item_without_an_article_uses_the_station_it_is_part_of(self) -> None:
+        sources = text_sources.collect("Q12", fx.fake_request)
+        self.assertEqual([(source["id"], source["title"]) for source in sources], [("S1", "西駅"), ("S2", "西市")])
+        self.assertEqual(text_sources.collect("Q13", fx.fake_request), [])
+
+    def test_the_text_names_the_station_as_its_article_does(self) -> None:
+        sources = [{"id": "S1", "title": "品川駅"}]
+        station = {"name_ja": "JR東日本品川駅", "name_en": "JR East Shinagawa Station"}
+        self.assertEqual(
+            text_run.article_station(station, sources), {"name_ja": "品川駅", "name_en": "Shinagawa Station"}
+        )
+        moved = {"name_ja": "山科駅 (JR西日本)", "name_en": "Yamashina Station (JR West)"}
+        self.assertEqual(
+            text_run.article_station(moved, [{"id": "S1", "title": "山科駅"}])["name_en"], "Yamashina Station"
+        )
+        same = {"name_ja": "品川駅", "name_en": "Shinagawa Station"}
+        self.assertIs(text_run.article_station(same, sources), same)
+        self.assertIs(text_run.article_station(station, [{"id": "S1", "title": "目黒駅"}]), station)
+        self.assertIs(text_run.article_station(station, []), station)
+
+    def test_a_run_writes_text_for_an_operator_item(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            operator = {"id": "Q12", "name_ja": "JR東日本西駅", "name_en": "JR East Nishi Station", "status": "open"}
+            stations = [*fx.STATIONS, operator | {"parent_id": None, "lat": 34.0}]
+            (root / "data" / "stations.json").write_text(json.dumps(stations), encoding="utf-8")
+            replies = root / "replies"
+            fx.write_replies(replies, qid="Q12")
+            argv = ["--data", str(root / "data"), "--out", str(root / "out"), "--report", str(root / "r.md")]
+            argv += ["--stations", "Q12", "--mode", "replay", "--replies", str(replies)]
+            text_run.run(text_run.parse(argv), fx.fake_request)
+            record = json.loads((root / "out" / "stations" / "Q12.json").read_text(encoding="utf-8"))
+        self.assertEqual((record["name_ja"], record["status"], record["town"]), ("JR東日本西駅", "ai", "Q93"))
+        self.assertEqual(record["about"]["ja"], "西駅は架空県西市にある架空旅客鉄道の駅である。")
+
+
 class TownCorrectionAndWeakTests(unittest.TestCase):
     def setUp(self) -> None:
         self.folder = tempfile.TemporaryDirectory()
