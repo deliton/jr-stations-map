@@ -22,7 +22,7 @@ final class HomeScreenUITests: XCTestCase {
         XCTAssertGreaterThan(stations.count, 1)
 
         let shot = app.screenshot()
-        let kyotoLineBlue = Self.pixels(in: shot.image, near: (0x00, 0x72, 0xBC))
+        let kyotoLineBlue = Self.pixels(in: shot.image, near: RGB(red: 0x00, green: 0x72, blue: 0xBC))
         XCTAssertGreaterThan(kyotoLineBlue, 300, "pixels in the JR Kyoto Line colour: \(kyotoLineBlue)")
 
         let screenshot = XCTAttachment(screenshot: shot)
@@ -31,12 +31,18 @@ final class HomeScreenUITests: XCTestCase {
         add(screenshot)
     }
 
-    static func pixels(in image: UIImage, near colour: (Int, Int, Int), tolerance: Int = 12) -> Int {
+    struct RGB {
+        let red: Int
+        let green: Int
+        let blue: Int
+    }
+
+    static func pixels(in image: UIImage, near colour: RGB, tolerance: Int = 12) -> Int {
         guard let bytes = rgba(image) else { return 0 }
         return stride(from: 0, to: bytes.count, by: 4).filter { index in
-            abs(Int(bytes[index]) - colour.0) <= tolerance
-                && abs(Int(bytes[index + 1]) - colour.1) <= tolerance
-                && abs(Int(bytes[index + 2]) - colour.2) <= tolerance
+            abs(Int(bytes[index]) - colour.red) <= tolerance
+                && abs(Int(bytes[index + 1]) - colour.green) <= tolerance
+                && abs(Int(bytes[index + 2]) - colour.blue) <= tolerance
         }.count
     }
 

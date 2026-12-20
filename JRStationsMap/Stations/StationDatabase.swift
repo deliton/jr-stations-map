@@ -27,6 +27,12 @@ struct StationArea {
     }
 }
 
+struct ShapeRow {
+    let lineID: String
+    let hex: String?
+    let polylines: String
+}
+
 struct StationPage {
     let total: Int
     let stations: [StationRecord]
@@ -111,15 +117,19 @@ final class StationDatabase {
             JOIN line ON line.id = line_shape.line_id WHERE line_shape.zoom = ?1
             ORDER BY line.name_kind, line.id
             """
-        return try rows(sql, [detail.rawValue]) { statement in
-            (Self.text(statement, 0), Self.optionalText(statement, 1), Self.text(statement, 2))
+        return try rows(sql, [detail.zoom]) { statement in
+            ShapeRow(
+                lineID: Self.text(statement, 0),
+                hex: Self.optionalText(statement, 1),
+                polylines: Self.text(statement, 2)
+            )
         }
-        .flatMap { lineID, hex, polylines in
-            polylines.split(separator: " ").enumerated().map { index, piece in
+        .flatMap { row in
+            row.polylines.split(separator: " ").enumerated().map { index, piece in
                 LinePath(
-                    id: "\(lineID) \(index)",
-                    lineID: lineID,
-                    color: LineColor.color(hex),
+                    id: "\(row.lineID) \(index)",
+                    lineID: row.lineID,
+                    color: LineColor.color(row.hex),
                     coordinates: EncodedPolyline.decode(String(piece))
                 )
             }

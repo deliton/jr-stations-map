@@ -43,6 +43,8 @@ struct LineShapeTests {
     @Test func detailFollowsTheZoom() {
         #expect(LineDetail.fitting(StationMapDefaults.start) == .close)
         #expect(LineDetail.fitting(StationDatabaseTests.japan) == .overview)
+        #expect(LineDetail.overview.zoom == 0)
+        #expect(LineDetail.close.zoom == 10)
     }
 
     @Test func bundledDatabaseHasColouredShapesAtBothDetails() throws {
