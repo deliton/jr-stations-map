@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct SearchBar: View {
-    var placeholder = "Search JR stations"
+    var placeholder: LocalizedStringKey = "JRの駅を検索"
     let action: () -> Void
 
     var body: some View {
@@ -27,7 +27,7 @@ struct SearchBar: View {
 struct SearchField: View {
     @Binding var text: String
     @Binding var isEditing: Bool
-    var placeholder = "Search stations, lines or places"
+    var placeholder: LocalizedStringKey = "駅・路線・スポットを検索"
     @FocusState private var isFocused: Bool
 
     var body: some View {
@@ -77,7 +77,7 @@ struct SearchField: View {
                 .background(Color(.controlSubtle), in: Circle())
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("Clear search")
+        .accessibilityLabel(Text("検索をクリア"))
     }
 }
 
@@ -88,7 +88,7 @@ struct SearchHeader: View {
 
     var body: some View {
         HStack(spacing: Space.pt8) {
-            JRIconButton(icon: .back, label: "Back", kind: .plain, action: onBack)
+            JRIconButton(icon: .back, label: "戻る", kind: .plain, action: onBack)
             SearchField(text: $text, isEditing: $isEditing)
         }
         .padding(.horizontal, Space.pt16)

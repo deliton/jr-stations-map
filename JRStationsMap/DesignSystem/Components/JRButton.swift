@@ -44,7 +44,7 @@ struct JRButtonKind {
 }
 
 struct JRButton: View {
-    let title: String
+    let title: LocalizedStringKey
     var icon: ImageResource?
     var kind: JRButtonKind = .primary
     let action: () -> Void
@@ -58,7 +58,7 @@ struct JRButton: View {
 }
 
 struct JRButtonLabel: View {
-    let title: String
+    let title: LocalizedStringKey
     let icon: ImageResource?
     let kind: JRButtonKind
 
@@ -126,7 +126,7 @@ struct JRButtonChrome<Label: View>: View {
 }
 
 #Preview("Button · Primary with icon", traits: .sizeThatFitsLayout) {
-    PreviewPair { JRButton(title: "Open in Google Maps", icon: .pin, kind: .primaryLarge) {} }
+    PreviewPair { JRButton(title: "Google マップで開く", icon: .pin, kind: .primaryLarge) {} }
 }
 
 #Preview("Button · States", traits: .sizeThatFitsLayout) {
@@ -138,5 +138,5 @@ struct JRButtonChrome<Label: View>: View {
 }
 
 #Preview("Button · Chip", traits: .sizeThatFitsLayout) {
-    PreviewPair(ground: .map) { JRButton(title: "Open map", icon: .map, kind: .chip) {} }
+    PreviewPair(ground: .map) { JRButton(title: "地図を開く", icon: .map, kind: .chip) {} }
 }

@@ -9,44 +9,65 @@ struct StationMapTests {
     @Test func modelWithoutDataSaysSoAndIgnoresMoves() {
         let model = StationMapModel(database: nil)
         model.show(StationMapDefaults.start)
-        #expect(model.status == "The station data is missing")
+        #expect(model.status == .missing)
         #expect(model.stations.isEmpty)
     }
 
     @Test func bundledModelShowsTheStationsAroundKyoto() {
         let model = StationMapModel.bundled()
-        #expect(model.status == "Loading stations")
+        #expect(model.status == .loading)
         model.show(StationMapDefaults.start)
         #expect(!model.stations.isEmpty)
-        #expect(model.status == "\(model.stations.count) JR stations")
+        #expect(model.status == .stations(model.stations.count))
     }
 
     @Test func unreadableDataShowsAnError() throws {
         let model = StationMapModel(database: try StationDatabase(url: StationDatabaseTests.emptyFile()))
         model.show(StationMapDefaults.start)
-        #expect(model.status == "Could not read the station data")
+        #expect(model.status == .unreadable)
         #expect(model.stations.isEmpty)
         #expect(model.lines.isEmpty)
     }
 
     @Test(arguments: [
-        (0, "No JR stations here"),
-        (1, "1 JR station"),
-        (StationMapDefaults.limit, "\(StationMapDefaults.limit) JR stations"),
-        (StationMapDefaults.limit + 1, "Zoom in to see the \(StationMapDefaults.limit + 1) JR stations here"),
+        (0, MapStatus.empty),
+        (1, MapStatus.stations(1)),
+        (StationMapDefaults.limit, MapStatus.stations(StationMapDefaults.limit)),
+        (StationMapDefaults.limit + 1, MapStatus.tooMany(StationMapDefaults.limit + 1)),
     ])
-    func statusDescribesThePage(total: Int, text: String) {
-        #expect(StationMapModel.describe(StationPage(total: total, stations: [])) == text)
+    func statusDescribesThePage(total: Int, status: MapStatus) {
+        #expect(StationMapModel.describe(StationPage(total: total, stations: [])) == status)
+    }
+
+    @Test(arguments: [
+        (MapStatus.missing, "駅のデータがありません", "The station data is missing"),
+        (MapStatus.loading, "駅を読み込んでいます", "Loading stations"),
+        (MapStatus.unreadable, "駅のデータを読み込めませんでした", "Could not read the station data"),
+        (MapStatus.empty, "この範囲にJRの駅はありません", "No JR stations here"),
+        (MapStatus.stations(1), "JRの駅 1件", "1 JR station"),
+        (MapStatus.stations(42), "JRの駅 42件", "42 JR stations"),
+        (MapStatus.tooMany(301), "拡大するとこの範囲のJRの駅301件を表示します", "Zoom in to see the 301 JR stations here"),
+    ])
+    func statusReadsInJapaneseAndEnglish(status: MapStatus, japanese: String, english: String) {
+        #expect(Self.read(status, "ja_JP") == japanese)
+        #expect(Self.read(status, "fr_FR") == japanese)
+        #expect(Self.read(status, "en_US") == english)
+    }
+
+    static func read(_ status: MapStatus, _ locale: String) -> String {
+        var resource = status.text
+        resource.locale = Locale(identifier: locale)
+        return String(localized: resource)
     }
 
     @Test func hostedMapLoadsStationsWhenTheCameraSettles() async throws {
         let model = StationMapModel.bundled()
         let window = try Host.show(StationMapView(model: model))
-        for _ in 0..<40 where model.status == "Loading stations" {
+        for _ in 0..<40 where model.status == .loading {
             try await Host.settle()
         }
         try await Host.settle()
-        #expect(model.status.hasSuffix("JR stations"))
+        #expect(model.status == .stations(model.stations.count))
         #expect(!model.stations.isEmpty)
         window.isHidden = true
     }

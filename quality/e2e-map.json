@@ -39,6 +39,17 @@
       "uiTests": [
         "PlaybookUITests"
       ]
+    },
+    "localization": {
+      "description": "Japanese as the base language with English translations",
+      "sources": [
+        "JRStationsMap/Localization/**",
+        "JRStationsMap/ContentView.swift",
+        "JRStationsMap/Stations/**"
+      ],
+      "uiTests": [
+        "LocalizationUITests"
+      ]
     }
   },
   "noUiImpact": [

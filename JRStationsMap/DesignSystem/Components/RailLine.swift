@@ -1,17 +1,20 @@
 import SwiftUI
 
 struct RailLine: Identifiable, Hashable {
-    let name: String
+    let name: LocalizedText
     let color: ColorResource
     var isShinkansen = false
 
-    var id: String { name }
+    var id: String { name.japanese }
 
-    static let kyoto = RailLine(name: "Kyoto Line", color: .lineKyoto)
-    static let biwako = RailLine(name: "Biwako Line", color: .lineBiwako)
-    static let sagano = RailLine(name: "Sagano Line", color: .lineSagano)
-    static let nara = RailLine(name: "Nara Line", color: .lineNara)
-    static let shinkansen = RailLine(name: "Tōkaidō Shinkansen", color: .lineShinkansen, isShinkansen: true)
+    static let kyoto = RailLine(name: LocalizedText(japanese: "京都線", english: "Kyoto Line"), color: .lineKyoto)
+    static let biwako = RailLine(name: LocalizedText(japanese: "琵琶湖線", english: "Biwako Line"), color: .lineBiwako)
+    static let sagano = RailLine(name: LocalizedText(japanese: "嵯峨野線", english: "Sagano Line"), color: .lineSagano)
+    static let nara = RailLine(name: LocalizedText(japanese: "奈良線", english: "Nara Line"), color: .lineNara)
+    static let shinkansen = RailLine(
+        name: LocalizedText(japanese: "東海道新幹線", english: "Tōkaidō Shinkansen"),
+        color: .lineShinkansen, isShinkansen: true
+    )
 
     static let kyotoStation: [RailLine] = [.kyoto, .biwako, .sagano, .nara, .shinkansen]
 }
@@ -19,9 +22,10 @@ struct RailLine: Identifiable, Hashable {
 struct LineBadge: View {
     let line: RailLine
     @Environment(\.colorScheme) private var colorScheme
+    @Environment(\.locale) private var locale
 
     var body: some View {
-        Text(line.name)
+        Text(line.name.resolved(for: locale))
             .jrTextStyle(.label)
             .foregroundStyle(Color(.onColored))
             .padding(.vertical, Space.pt5)
