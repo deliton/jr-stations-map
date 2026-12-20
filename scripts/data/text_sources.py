@@ -92,13 +92,11 @@ def article(title: str, request=request_json) -> dict | None:
     }
 
 
-def source(source_id: str, page: dict, names: tuple[str, ...], limit: int, keep=None) -> dict | None:
-    sections = text_sections.select(page["text"], names, limit if keep is None else len(page["text"]))
-    text = text_sections.joined(sections)
-    if keep is not None:
-        text = keep(text)[:limit]
-    if not text:
+def source(source_id: str, page: dict, names: tuple[str, ...], limit: int) -> dict | None:
+    sections = text_sections.select(page["text"], names, limit)
+    if not sections:
         return None
+    text = text_sections.joined(sections)
     return {
         "id": source_id,
         "site": "ja.wikipedia.org",
@@ -119,8 +117,7 @@ def area_page_source(qid: str, request) -> tuple[dict | None, dict]:
     item = entity(qid, request)
     title = jawiki_title(item)
     page = article(title, request) if title else None
-    keep = text_sections.municipal
-    found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT, keep) if page else None
+    found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT) if page else None
     return found, item
 
 

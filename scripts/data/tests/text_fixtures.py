@@ -35,6 +35,7 @@ AREA_ARTICLE = """西市（にしし）は、架空県の市。
 1889年（明治22年）4月1日：町村制の施行により西町が成立。
 1919年（大正8年）11月1日：市制を施行し西市となる。
 1950年（昭和25年）5月1日：市役所の新庁舎が完成。
+1960年（昭和35年）：西駅前の西港で大きな祭りが始まる。
 """
 
 WARD_ARTICLE = """西区（にしく）は、西市の区。
@@ -60,7 +61,7 @@ ENTITIES = {
                     "qualifiers": {"P582": [{}]},
                 },
                 {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q92"}}}},
-                {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q94"}}}},
+                {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q93"}}}},
             ]
         },
     },
@@ -166,6 +167,24 @@ REWRITE_REPLY = {
         },
         {"term": "港", "text": "船の場所。", "quotes": [], "source": "S1"},
     ],
+    "highlights": [
+        {
+            "text": "1950年に市役所の新庁舎が完成した。",
+            "quotes": ["1950年（昭和25年）5月1日：市役所の新庁舎が完成。"],
+            "source": "S2",
+        },
+        {
+            "text": "1889年に西町が成立した。",
+            "quotes": ["1889年（明治22年）4月1日：町村制の施行により西町が成立。"],
+            "source": "S2",
+        },
+        {
+            "text": "1960年に西港で大きな祭りが始まった。",
+            "quotes": ["1960年（昭和35年）：西駅前の西港で大きな祭りが始まる。"],
+            "source": "S2",
+        },
+        {"text": "有名な港町である。", "quotes": ["駅の南に港があり、通勤客が多い。"], "source": "S1"},
+    ],
 }
 
 TRANSLATE_REPLY = {
@@ -181,6 +200,10 @@ TRANSLATE_REPLY = {
         {"name": "Nishikō Park", "text": ""},
     ],
     "glossary": [{"term": "quadruple track", "text": "A section where four tracks run side by side."}],
+    "highlights": [
+        "The town of 西町 is formed in 1889.",
+        "A big festival starts at the harbor in front of Nishi Station in 1960.",
+    ],
     "romanized": [{"ja": "西城跡", "en": "Nishi Jōato"}, {"ja": "西港公園", "en": "Nishikō Kōen"}],
 }
 

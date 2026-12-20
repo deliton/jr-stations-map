@@ -85,26 +85,22 @@ class SourcesTests(unittest.TestCase):
         self.assertNotIn("海に面している", area["text"])
         self.assertEqual(station["readings"], {"西駅": "にしえき", "西城跡": "にしじょうあと"})
 
-    def test_area_keeps_only_dated_lines_about_the_municipality_itself(self) -> None:
+    def test_area_text_is_the_whole_history_section(self) -> None:
         area = text_sources.collect("Q7", fx.fake_request)[1]
         self.assertIn("市制を施行し西市となる", area["text"])
-        self.assertIn("町村制の施行により西町が成立", area["text"])
-        self.assertNotIn("新庁舎", area["text"])
-        text = (
-            "【歴史】\n1940年（昭和15年）\n8月2日 - 津波。\n9月1日 - 北部を分村。\n暫定措置として合併後の庁舎は未定。"
-        )
-        self.assertEqual(text_sections.municipal(text), "【歴史】\n1940年（昭和15年）\n9月1日 - 北部を分村。")
-        self.assertEqual(text_sections.municipal("2026年8月8日 - 橋が土石流で流失。"), "")
-        others = "1997年12月24日 - マスコット「ホロベー」誕生。\n1967年11月26日 - 町立病院（国保病院を改称）新築落成。"
-        self.assertEqual(text_sections.municipal(others + "\n1985年4月6日 - 市制30周年を記念し市民の歌を制定。"), "")
+        self.assertIn("新庁舎", area["text"])
+        self.assertIn("祭り", area["text"])
 
-    def test_ward_without_municipal_lines_gives_way_to_its_city(self) -> None:
+    def test_ward_with_history_is_used_before_its_city(self) -> None:
         self.assertEqual(text_sources.collect("Q7", fx.fake_request)[1]["title"], "西市")
-        self.assertEqual([source["title"] for source in text_sources.collect("Q10", fx.fake_request)], ["南駅"])
-        ward = fx.page("西区", "西区は区。\n\n== 歴史 ==\n1980年：西市から分離して西区が発足。\n", 303)
+        self.assertEqual(text_sources.collect("Q10", fx.fake_request)[1]["title"], "西区")
+        ward = fx.page("西区", "西区は区。\n\n== 地理 ==\n平地。\n", 303)
         with mock.patch.dict(fx.PAGES, {"西区": ward}):
-            self.assertEqual(text_sources.collect("Q7", fx.fake_request)[1]["title"], "西区")
-            self.assertEqual(text_sources.collect("Q10", fx.fake_request)[1]["title"], "西区")
+            self.assertEqual([source["title"] for source in text_sources.collect("Q10", fx.fake_request)], ["南駅"])
+            city_above = {"Q96": fx.ENTITIES["Q96"] | {"claims": fx.located("Q92", "Q93")}}
+            with mock.patch.dict(fx.ENTITIES, city_above):
+                city = text_sources.collect("Q10", fx.fake_request)[1]
+                self.assertEqual((city["title"], city["labels"]), ("西市", {"西市": "Nishi"}))
 
     def test_missing_article_gives_no_source(self) -> None:
         self.assertEqual(text_sources.collect("Q8", fx.fake_request), [])
@@ -135,6 +131,7 @@ class AiTests(unittest.TestCase):
         self.assertEqual([event["year"] for event in kept["timeline"]], [1888, 1906, 1919, 1972])
         self.assertEqual([place["name"] for place in kept["places"]], ["西城跡", "西港公園"])
         self.assertEqual([term["term"] for term in kept["glossary"]], ["複々線"])
+        self.assertEqual([item["text"][:5] for item in kept["highlights"]], ["1889年", "1960年"])
         reasons = sorted((item["kind"], item["reason"]) for item in dropped)
         self.assertEqual(
             reasons,
@@ -142,6 +139,8 @@ class AiTests(unittest.TestCase):
                 ("glossary", "no quote"),
                 ("glossary", "term not in quote"),
                 ("glossary", "text not supported by quote"),
+                ("highlights", "routine local news"),
+                ("highlights", "text not supported by quote"),
                 ("places", "name not in quote"),
                 ("places", "name not in quote"),
                 ("timeline", "quote not in source"),
@@ -199,7 +198,7 @@ class AiTests(unittest.TestCase):
         self.assertEqual((park["name_en"], park["reading"], park["en"]), (None, None, ""))
         self.assertEqual(merged["glossary"][0]["term_en"], "quadruple track")
         reasons = [item["reason"] for item in merged["translation_dropped"]]
-        self.assertEqual(reasons, ["romanized name not from a source reading"] * 2 + ["Japanese left in English"] * 2)
+        self.assertEqual(reasons, ["romanized name not from a source reading"] * 2 + ["Japanese left in English"] * 3)
 
     def test_english_names_follow_the_table(self) -> None:
         names = {"西駅": {"ja": "西駅", "en": "Nishi Station", "kana": None}}
@@ -237,7 +236,7 @@ class AiTests(unittest.TestCase):
         self.assertTrue(checker.supported("駅周辺の公園。", ["西港公園"]))
 
     def test_labels_from_wikidata_operators_and_suffixed_readings(self) -> None:
-        self.assertEqual(self.sources[1]["labels"], {"西区": "Nishi Ward", "西市": "Nishi"})
+        self.assertEqual(self.sources[1]["labels"], {"西市": "Nishi"})
         self.assertEqual(self.sources[0]["labels"], {})
         operators = [
             {"id": "jr-west", "name_ja": "西日本旅客鉄道", "name_en": "JR West"},
@@ -349,6 +348,50 @@ class AuditRulesTests(unittest.TestCase):
         job = text_run.prepare(station, fx.fake_request)
         self.assertTrue(all(event["year"] >= 1950 for event in job["rules"]))
         self.assertEqual(text_run.opened_year(fx.STATIONS[0] | {"opened_on": "unknown"}), None)
+
+    def test_town_article_feeds_the_timeline_only_with_its_formation(self) -> None:
+        hall = {
+            "year": 1950,
+            "text": "市役所の新庁舎が完成する。",
+            "quote": "1950年（昭和25年）5月1日：市役所の新庁舎が完成。",
+            "source": "S2",
+        }
+        self.assertEqual(self.checker.timeline(hall), "town event that is not about the town's formation")
+        city = hall | {
+            "year": 1919,
+            "text": "市制を施行し西市となる。",
+            "quote": "1919年（大正8年）11月1日：市制を施行し西市となる。",
+        }
+        self.assertIsNone(self.checker.timeline(city))
+        self.assertTrue(text_ai.town_event_ok(hall | {"source": "S1"}))
+        rules = text_run.prepare(fx.STATIONS[0], fx.fake_request)["rules"]
+        self.assertEqual([event["year"] for event in rules if event["source"] == "S2"], [1889, 1919])
+
+    def test_town_highlights_need_a_quote_and_skip_routine_news(self) -> None:
+        festival = {
+            "text": "1960年に西港で大きな祭りが始まった。",
+            "quotes": ["1960年（昭和35年）：西駅前の西港で大きな祭りが始まる。"],
+            "source": "S2",
+        }
+        self.assertIsNone(self.checker.highlight(festival))
+        self.assertEqual(self.checker.highlight(festival | {"quotes": []}), "no quote")
+        self.assertEqual(self.checker.highlight(festival | {"text": "あ" * 200}), "text empty or too long")
+        self.assertEqual(
+            self.checker.highlight(festival | {"text": "同年に祭りが始まった。"}),
+            "text starts with a reference to a subject it does not name",
+        )
+        hall = {
+            "text": "1950年に新庁舎が完成した。",
+            "quotes": ["1950年（昭和25年）5月1日：市役所の新庁舎が完成。"],
+            "source": "S2",
+        }
+        self.assertEqual(self.checker.highlight(hall), "routine local news")
+        items = [{"quotes": ["町の話。"]}, {"quotes": ["追分の話。"]}]
+        self.assertEqual(text_ai.local_first(items, "追分"), [items[1], items[0]])
+        self.assertEqual(text_ai.local_first(items, "西"), items)
+        ja = {"about": None, "timeline": [], "places": [], "glossary": [], "highlights": [festival]}
+        en = {"about": "", "timeline": [], "places": [], "glossary": [], "highlights": []}
+        self.assertEqual(text_ai.translation_problem(ja, en), "highlights count differs")
 
     def test_english_with_any_japanese_script_is_dropped(self) -> None:
         dropped: list[dict] = []
@@ -510,7 +553,8 @@ class RunTests(unittest.TestCase):
         self.assertEqual(
             record["timeline"][1]["en"], "The station is nationalized under the Railway Nationalization Act."
         )
-        self.assertEqual(len(record["dropped"]), 13)
+        self.assertEqual(len(record["dropped"]), 16)
+        self.assertEqual(record["highlights"][1]["en"][:5], "A big")
         self.assertEqual(record["places"][0]["name_en"], "Nishi Jōato")
         self.assertNotIn("readings", record["sources"][0])
         self.assertNotIn("continued", record["rule_timeline"][4])

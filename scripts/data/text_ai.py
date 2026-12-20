@@ -11,6 +11,9 @@ MAX_TOKENS = 16000
 TIMELINE_MAX = 12
 PLACES_MAX = 6
 GLOSSARY_MAX = 6
+HIGHLIGHTS_MAX = 4
+HIGHLIGHT_CHARS = 160
+LOCAL_NAME_MIN = 2
 EVENT_CHARS = 120
 ABOUT_CHARS = 400
 QUOTE_MIN = 6
@@ -26,6 +29,13 @@ JAPANESE = re.compile(r"[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf
 NUMBER = re.compile(r"\d+")
 SENTENCE = re.compile(r"[^。]+。?")
 THIS_STATION = re.compile(r"当駅|当信号場|本駅")
+MUNICIPAL = re.compile(
+    r"合併|分村|分立|分離|編入|町村制|[市町村]制を?施行|[市町村区](?:が|と|名を|に)?(?:誕生|発足|改称)|新設合併"
+)
+ROUTINE = re.compile(
+    r"庁舎|役場|役所|国道|道道|県道|バイパス|開通|学校|開校|組合|工業団地|マスコット|周年|保育所|老人ホーム|病院|診療所|消防"
+)
+TOWN = "S2"
 
 REWRITE_SYSTEM = """あなたは駅案内アプリの編集者です。渡された資料（ウィキペディア日本語版の抜粋）だけを読み、\
 同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。
@@ -40,7 +50,8 @@ text に書く内容は、すべてその quote / quotes の中にあること�
 記事の別の場所にある情報を使うなら、その文も quotes に入れる。
 - source には quote を写した資料の id（S1 など）を入れる。
 - 範囲や意味を変えない。「当駅では初めて」を「日本で初めて」のように広げない。
-- timeline: この駅の歴史の節目と、駅のある市区町村の成り立ち（合併・発足・改称など）を古い順に最大12件。\
+- timeline: この駅の歴史の節目と、駅のある市区町村の成り立ち（合併・発足・改称・市制など）を古い順に最大12件。\
+市区町村の記事（S2）から入れてよいのは成り立ちの出来事だけ。\
 路線や会社の出来事は、この駅の運営者や駅でできること（旅客・貨物・きっぷなど）が変わったときだけ入れる。\
 路線の電化・複線化、ほかの駅の出来事、道路・役所・学校の出来事は入れない。\
 駅の開業より前の出来事は、この駅について書かれていなければ入れない。\
@@ -54,6 +65,10 @@ quotes には名前が書かれた文を入れる。資料がその場所を説�
 名前しか書かれていなければ text は空文字にする。
 - glossary: 資料の文がその意味を説明している語だけを最大6件。text は quotes の言葉を使った1文の説明。\
 資料が意味を説明していない語は入れない。
+- highlights: 駅のある地域と市区町村について、資料に書かれた目立つ事実（歴史・自然・文化・災害など）を最大4件。\
+駅名や駅の所在地の地名が出てくる事実を先に並べる。年表に入れた出来事は入れない。\
+庁舎・役場・道路・学校・組合・工業団地・病院・マスコット・記念日などの行政や日常の出来事は入れない。\
+text は1〜2文、80字以内。資料に年があれば text に年を入れる。
 - about: 駅の紹介文を2〜3文、200字以内。所在地は都道府県と市区町村までにし、郡・大字・字・番地は書かない。\
 quotes に根拠の文をすべて写す（文の一部を抜いて写さない）。
 - 該当がなければ空の配列にする。"""
@@ -80,6 +95,7 @@ Translate everything that is not such a name, including companies, organizations
 (国鉄 is JNR, 阪神・淡路大震災 is the Great Hanshin-Awaji Earthquake, 駅舎 is the station building).
 For "places", "name" follows the same rules; leave it empty when the name has no English form or kana reading. \
 A place "text" still describes the place without naming it in Japanese.
+For "highlights", translate each text the same way as the timeline.
 For "glossary", "term" is an English translation of the meaning (複々線 is "quadruple track"), not a romanization.
 Return one translation for each item, in the same order."""
 
@@ -106,6 +122,7 @@ REWRITE_SCHEMA = object_schema(
         "timeline": list_of({"year": {"type": "integer"}, "text": TEXT, "quote": TEXT, "source": TEXT}),
         "places": list_of({"name": TEXT, "text": TEXT, "quotes": QUOTES, "source": TEXT}),
         "glossary": list_of({"term": TEXT, "text": TEXT, "quotes": QUOTES, "source": TEXT}),
+        "highlights": list_of({"text": TEXT, "quotes": QUOTES, "source": TEXT}),
     }
 )
 
@@ -115,6 +132,7 @@ TRANSLATE_SCHEMA = object_schema(
         "timeline": {"type": "array", "items": TEXT},
         "places": list_of({"name": TEXT, "text": TEXT}),
         "glossary": list_of({"term": TEXT, "text": TEXT}),
+        "highlights": {"type": "array", "items": TEXT},
         "romanized": list_of({"ja": TEXT, "en": TEXT}),
     }
 )
@@ -151,6 +169,7 @@ def ja_payload(ja: dict) -> dict:
         "timeline": [event["text"] for event in ja["timeline"]],
         "places": [{"name": place["name"], "text": place["text"]} for place in ja["places"]],
         "glossary": [{"term": term["term"], "text": term["text"]} for term in ja["glossary"]],
+        "highlights": [item["text"] for item in ja.get("highlights", [])],
     }
 
 
@@ -158,7 +177,7 @@ def ja_texts(ja: dict) -> list[str]:
     payload = ja_payload(ja)
     places = [f"{place['name']} {place['text']}" for place in payload["places"]]
     terms = [f"{term['term']} {term['text']}" for term in payload["glossary"]]
-    return [payload["about"], *payload["timeline"], *places, *terms]
+    return [payload["about"], *payload["timeline"], *places, *terms, *payload["highlights"]]
 
 
 def translate_request(ja: dict, names: dict[str, dict]) -> dict:
@@ -234,6 +253,16 @@ def mended(quotes: list[str], text: str | None) -> list[str]:
     return fixed
 
 
+def town_event_ok(event: dict) -> bool:
+    return event.get("source") != TOWN or bool(MUNICIPAL.search(event.get("quote", "")))
+
+
+def local_first(items: list[dict], station_name: str) -> list[dict]:
+    if len(station_name) < LOCAL_NAME_MIN:
+        return items
+    return sorted(items, key=lambda item: not any(station_name in quote for quote in item["quotes"]))
+
+
 def before_opening(event: dict, full_name: str, opened_year: int | None) -> bool:
     if opened_year is None or event["year"] >= opened_year:
         return False
@@ -268,7 +297,7 @@ class Checker:
         source = self.by_id.get(item.get("source", ""))
         if kind == "about" and "quotes" in item:
             return item | {"quotes": mended(item["quotes"], self.everything)}
-        if kind in ("places", "glossary") and "quotes" in item:
+        if kind in ("places", "glossary", "highlights") and "quotes" in item:
             item = item | {"quotes": mended(item["quotes"], source)}
         if kind == "places":
             return item | {"name": ALIAS.sub("", item.get("name", "")).strip()}
@@ -293,6 +322,8 @@ class Checker:
             return "text starts with a reference to a subject it does not name"
         if before_opening(event, self.full_name, self.opened_year):
             return "before the station opened and not about it"
+        if not town_event_ok(event):
+            return "town event that is not about the town's formation"
         source_id = event.get("source", "")
         return None if self.supported(event["text"], [event["quote"]], source_id) else "text not supported by quote"
 
@@ -320,6 +351,20 @@ class Checker:
         ):
             return "text not supported by quote"
         return None
+
+    def highlight(self, item: dict) -> str | None:
+        source_id = item.get("source", "")
+        problem = quotes_problem(item.get("quotes", []), self.by_id.get(source_id))
+        if problem:
+            return problem
+        text = item["text"].strip()
+        if not text or len(text) > HIGHLIGHT_CHARS:
+            return "text empty or too long"
+        if text.startswith("同"):
+            return "text starts with a reference to a subject it does not name"
+        if any(ROUTINE.search(quote) for quote in item["quotes"]):
+            return "routine local news"
+        return None if self.supported(text, item["quotes"], source_id) else "text not supported by quote"
 
     def about(self, about: dict) -> str | None:
         if not about["text"].strip() or len(about["text"]) > ABOUT_CHARS:
@@ -354,9 +399,10 @@ def validate(
         ("timeline", checker.timeline, TIMELINE_MAX),
         ("places", checker.place, PLACES_MAX),
         ("glossary", checker.term, GLOSSARY_MAX),
+        ("highlights", checker.highlight, HIGHLIGHTS_MAX),
     ):
         kept[kind] = []
-        for original in result[kind]:
+        for original in result.get(kind, []):
             item = checker.repaired(kind, original)
             problem = check(item) or ("over the limit" if len(kept[kind]) >= limit else None)
             if problem:
@@ -364,14 +410,15 @@ def validate(
             else:
                 kept[kind].append(item)
     kept["timeline"].sort(key=lambda event: event["year"])
+    kept["highlights"] = local_first(kept["highlights"], station_name)
     return kept, dropped
 
 
 def translation_problem(ja: dict, en: dict) -> str | None:
     if bool(ja["about"]) != bool(en["about"].strip()):
         return "about missing"
-    for kind in ("timeline", "places", "glossary"):
-        if len(ja[kind]) != len(en[kind]):
+    for kind in ("timeline", "places", "glossary", "highlights"):
+        if len(ja[kind]) != len(en.get(kind, [])):
             return f"{kind} count differs"
     for event, text in zip(ja["timeline"], en["timeline"], strict=True):
         if str(event["year"]) in event["text"] and str(event["year"]) not in text:
@@ -464,6 +511,15 @@ def merge(ja: dict, en: dict, names: dict[str, dict] | None = None, sources: lis
         "timeline": [merger.event(event, text) for event, text in zip(ja["timeline"], en["timeline"], strict=True)],
         "places": [merger.place(place, tr) for place, tr in zip(ja["places"], en["places"], strict=True)],
         "glossary": [merger.term(term, tr) for term, tr in zip(ja["glossary"], en["glossary"], strict=True)],
+        "highlights": [
+            {
+                "ja": item["text"],
+                "en": merger.text(text, "highlights"),
+                "quotes": item["quotes"],
+                "source": item["source"],
+            }
+            for item, text in zip(ja.get("highlights", []), en.get("highlights", []), strict=True)
+        ],
     }
     record["translation_dropped"] = merger.dropped
     return record

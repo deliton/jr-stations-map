@@ -86,7 +86,11 @@ def review(station: dict, sources: list[dict]) -> list[str]:
 def prepare(station: dict, request) -> dict:
     sources = text_sources.collect(station["id"], request)
     year = opened_year(station)
-    rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, station["name_ja"], year)]
+    rules = [
+        event
+        for event in rule_timeline(sources)
+        if not text_ai.before_opening(event, station["name_ja"], year) and text_ai.town_event_ok(event)
+    ]
     trusted = [event for event in rules if event["era_ok"] is not False]
     rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
     return {
@@ -117,6 +121,7 @@ def base_record(job: dict, today: str, status: str) -> dict:
         "timeline": [],
         "places": [],
         "glossary": [],
+        "highlights": [],
         "dropped": [],
     }
 
