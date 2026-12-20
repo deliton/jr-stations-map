@@ -1,36 +1,46 @@
 import SwiftUI
 
 struct KeyValue: Identifiable, Hashable {
-    let key: String
-    let value: String
+    let key: LocalizedText
+    let value: LocalizedText
 
-    var id: String { key }
+    var id: String { key.japanese }
 
     static let toji: [KeyValue] = [
         KeyValue(
-            key: "Market",
-            value: "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death."
+            key: LocalizedText(japanese: "縁日", english: "Market"),
+            value: LocalizedText(
+                japanese: "毎月21日、空海の命日にちなむ弘法市（のみの市）が開かれる。",
+                english: "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death."
+            )
         ),
-        KeyValue(key: "Hours", value: "[OPENING HOURS]"),
         KeyValue(
-            key: "Getting there",
-            value: "About 15 min walk south-west from Kyoto Station’s Hachijō exit."
+            key: LocalizedText(japanese: "拝観時間", english: "Hours"),
+            value: LocalizedText(japanese: "[拝観時間]", english: "[OPENING HOURS]")
+        ),
+        KeyValue(
+            key: LocalizedText(japanese: "アクセス", english: "Getting there"),
+            value: LocalizedText(
+                japanese: "京都駅八条口から南西へ徒歩約15分。",
+                english: "About 15 min walk south-west from Kyoto Station’s Hachijō exit."
+            )
         ),
     ]
 }
 
 struct KeyValueList: View {
     let rows: [KeyValue]
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(spacing: 0) {
             ForEach(rows) { row in
                 HStack(alignment: .top, spacing: Space.pt14) {
-                    Text(row.key)
+                    Text(row.key.resolved(for: locale))
                         .jrTextStyle(.captionStrong)
                         .foregroundStyle(Color(.textSecondary))
                         .frame(width: 88, alignment: .leading)
-                    Text(row.value)
+                    Text(row.value.resolved(for: locale))
                         .jrTextStyle(.bodyCompact)
                         .foregroundStyle(Color(.ink))
                         .frame(maxWidth: .infinity, alignment: .leading)

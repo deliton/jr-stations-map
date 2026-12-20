@@ -1,28 +1,28 @@
 import SwiftUI
 
 struct GlossaryTerm: Identifiable, Hashable {
-    let term: String
-    let kanji: String
-    let definition: String
+    let term: LocalizedText
+    let definition: LocalizedText
 
-    var id: String { term }
+    var id: String { term.japanese }
 }
 
 struct GlossaryCard: View {
     let entry: GlossaryTerm
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt6) {
             HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
-                Text(entry.term)
+                Text(entry.term.resolved(for: locale))
                     .jrTextStyle(.term)
                     .foregroundStyle(Color(.ink))
-                Text(entry.kanji)
+                Text(entry.term.counterpart(for: locale))
                     .jrTextStyle(.jpTerm)
                     .foregroundStyle(Color(.historyText))
                     .accessibilityHidden(true)
             }
-            Text(entry.definition)
+            Text(entry.definition.resolved(for: locale))
                 .jrTextStyle(.bodyCompact)
                 .foregroundStyle(Color(.textBody))
                 .fixedSize(horizontal: false, vertical: true)
@@ -40,12 +40,12 @@ struct GlossaryList: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt10) {
             HStack(alignment: .firstTextBaseline) {
-                Text("Glossary")
+                Text("用語集")
                     .jrTextStyle(.heading)
                     .foregroundStyle(Color(.ink))
                     .accessibilityAddTraits(.isHeader)
                 Spacer(minLength: 0)
-                Text("\(entries.count) terms")
+                Text("\(entries.count)語")
                     .jrTextStyle(.caption)
                     .foregroundStyle(Color(.textSecondary))
             }

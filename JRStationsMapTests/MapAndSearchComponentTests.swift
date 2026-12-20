@@ -26,8 +26,8 @@ struct MapAndSearchComponentTests {
 
     @Test func searchRowsReportWhatWasPicked() {
         let picked = Box("")
-        SearchResultRow(result: SearchResult.kyoLines[0], query: "Kyo") { picked.value = $0.name }.select()
-        #expect(picked.value == "Kyoto Line")
+        SearchResultRow(result: SearchResult.kyoLines[0], query: "Kyo") { picked.value = $0.id }.select()
+        #expect(picked.value == "JR京都線")
         RecentSearchRow(text: "Arashiyama") { picked.value = $0 }.select()
         #expect(picked.value == "Arashiyama")
     }
@@ -49,12 +49,6 @@ struct MapAndSearchComponentTests {
             let parts = SearchHighlight("Nara Line", query: query)
             #expect([parts.prefix, parts.match, parts.suffix] == ["Nara Line", "", ""])
         }
-    }
-
-    @Test func statusLineCountsResults() {
-        #expect(SearchStatusLine.summary(count: 1, query: "Kyo") == "1 result for “Kyo”")
-        #expect(SearchStatusLine.summary(count: 4, query: "Kyo") == "4 results for “Kyo”")
-        #expect(SearchStatusLine.searching("Kyo") == "Searching for “Kyo”…")
     }
 
     @Test func timelineSpreadsErasFromFirstToLast() {

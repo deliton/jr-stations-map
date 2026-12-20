@@ -38,6 +38,15 @@
       "uiTests": [
         "PlaybookUITests"
       ]
+    },
+    "localization": {
+      "description": "Japanese as the base language with English translations",
+      "sources": [
+        "JRStationsMap/Localization/**"
+      ],
+      "uiTests": [
+        "LocalizationUITests"
+      ]
     }
   },
   "noUiImpact": [

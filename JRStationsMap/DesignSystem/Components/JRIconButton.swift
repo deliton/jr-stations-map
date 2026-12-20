@@ -26,7 +26,7 @@ struct JRIconButtonKind {
 
 struct JRIconButton: View {
     let icon: ImageResource
-    let label: String
+    let label: LocalizedStringKey
     let kind: JRIconButtonKind
     let action: () -> Void
 
@@ -62,5 +62,5 @@ struct JRIconButton: View {
 }
 
 #Preview("IconButton · Dark header", traits: .sizeThatFitsLayout) {
-    PreviewPair(ground: .ink) { JRIconButton(icon: .back, label: "Back", kind: .dark) {} }
+    PreviewPair(ground: .ink) { JRIconButton(icon: .back, label: "戻る", kind: .dark) {} }
 }

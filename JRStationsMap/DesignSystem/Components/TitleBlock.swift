@@ -10,27 +10,28 @@ struct TitleBlockStyle {
 }
 
 struct TitleBlock: View {
-    let eyebrow: String
-    let name: String
-    let kanji: String
-    let subtitle: String
+    let eyebrow: LocalizedText
+    let name: LocalizedText
+    let subtitle: LocalizedText
     var style: TitleBlockStyle = .station
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt4) {
-            Text(eyebrow.uppercased())
+            Text(eyebrow.resolved(for: locale))
+                .textCase(.uppercase)
                 .jrTextStyle(style.eyebrow)
                 .foregroundStyle(Color(style.eyebrowColor))
             FlowLayout(spacing: Space.pt12) {
-                Text(name)
+                Text(name.resolved(for: locale))
                     .jrTextStyle(style.name)
                     .accessibilityAddTraits(.isHeader)
-                Text(kanji)
+                Text(name.counterpart(for: locale))
                     .jrTextStyle(.jpTitle)
                     .accessibilityHidden(true)
             }
             .foregroundStyle(Color(.ink))
-            Text(subtitle)
+            Text(subtitle.resolved(for: locale))
                 .jrTextStyle(.subtitle)
                 .foregroundStyle(Color(.textLabel))
         }
@@ -44,15 +45,20 @@ struct TitleBlock: View {
 enum TitleBlockSample {
     static var station: some View {
         TitleBlock(
-            eyebrow: "Kyoto · Shimogyō-ku", name: "Kyoto", kanji: "京都駅",
-            subtitle: "Kyōto-eki · JR West and JR Central"
+            eyebrow: LocalizedText(japanese: "京都市 · 下京区", english: "Kyoto · Shimogyō-ku"),
+            name: LocalizedText(japanese: "京都駅", english: "Kyoto"),
+            subtitle: LocalizedText(japanese: "きょうとえき · JR西日本・JR東海", english: "Kyōto-eki · JR West and JR Central")
         )
     }
 
     static var place: some View {
         TitleBlock(
-            eyebrow: "Temple · UNESCO World Heritage", name: "Tō-ji", kanji: "東寺",
-            subtitle: "Formally Kyō-ō-gokoku-ji · Minami-ku, Kyoto", style: .place
+            eyebrow: LocalizedText(japanese: "寺院 · ユネスコ世界遺産", english: "Temple · UNESCO World Heritage"),
+            name: LocalizedText(japanese: "東寺", english: "Tō-ji"),
+            subtitle: LocalizedText(
+                japanese: "正式名称は教王護国寺 · 京都市南区", english: "Formally Kyō-ō-gokoku-ji · Minami-ku, Kyoto"
+            ),
+            style: .place
         )
     }
 }

@@ -1,35 +1,71 @@
 import SwiftUI
 
 struct TimelineEvent: Hashable {
-    let year: String
-    let text: String
+    let years: YearSpan
+    let text: LocalizedText
 
     static let kyoto: [TimelineEvent] = [
         TimelineEvent(
-            year: "794", text: "Emperor Kanmu moves the capital to Heian-kyō, laid out on a grid of streets."
+            years: YearSpan(start: 794),
+            text: LocalizedText(
+                japanese: "桓武天皇が平安京に都を移す。都は碁盤の目のような街路で区切られた。",
+                english: "Emperor Kanmu moves the capital to Heian-kyō, laid out on a grid of streets."
+            )
         ),
         TimelineEvent(
-            year: "796",
-            text: "Tō-ji is founded beside the southern gate as one of two state temples guarding the capital."
+            years: YearSpan(start: 796),
+            text: LocalizedText(
+                japanese: "都を守る二つの官寺の一つとして、南の正門のそばに東寺が創建される。",
+                english: "Tō-ji is founded beside the southern gate as one of two state temples guarding the capital."
+            )
         ),
-        TimelineEvent(year: "1467–1477", text: "The Ōnin War burns large parts of the city."),
         TimelineEvent(
-            year: "1591", text: "Nishi Hongan-ji moves to its current site on land granted by Toyotomi Hideyoshi."
+            years: YearSpan(start: 1467, end: 1477),
+            text: LocalizedText(japanese: "応仁の乱で市街の大部分が焼ける。", english: "The Ōnin War burns large parts of the city.")
         ),
         TimelineEvent(
-            year: "1602", text: "Tokugawa Ieyasu splits the Hongan-ji, and Higashi Hongan-ji is founded to the east."
+            years: YearSpan(start: 1591),
+            text: LocalizedText(
+                japanese: "豊臣秀吉から与えられた土地に、西本願寺が現在の場所へ移る。",
+                english: "Nishi Hongan-ji moves to its current site on land granted by Toyotomi Hideyoshi."
+            )
         ),
-        TimelineEvent(year: "1877", text: "The railway between Kyoto and Kobe opens, and Kyoto Station with it."),
-        TimelineEvent(year: "1964", text: "The Tōkaidō Shinkansen and Kyoto Tower both open."),
         TimelineEvent(
-            year: "1994",
-            text: "Tō-ji and Nishi Hongan-ji are listed by UNESCO among the Historic Monuments of Ancient Kyoto."
+            years: YearSpan(start: 1602),
+            text: LocalizedText(
+                japanese: "徳川家康が本願寺を東西に分け、東側に東本願寺が開かれる。",
+                english: "Tokugawa Ieyasu splits the Hongan-ji, and Higashi Hongan-ji is founded to the east."
+            )
+        ),
+        TimelineEvent(
+            years: YearSpan(start: 1877),
+            text: LocalizedText(
+                japanese: "京都・神戸間の鉄道が開通し、京都駅が開業する。",
+                english: "The railway between Kyoto and Kobe opens, and Kyoto Station with it."
+            )
+        ),
+        TimelineEvent(
+            years: YearSpan(start: 1964),
+            text: LocalizedText(
+                japanese: "東海道新幹線が開業し、京都タワーも完成する。",
+                english: "The Tōkaidō Shinkansen and Kyoto Tower both open."
+            )
+        ),
+        TimelineEvent(
+            years: YearSpan(start: 1994),
+            text: LocalizedText(
+                japanese: "東寺と西本願寺が「古都京都の文化財」としてユネスコの世界遺産に登録される。",
+                english: "Tō-ji and Nishi Hongan-ji are listed by UNESCO among the Historic Monuments of Ancient Kyoto."
+            )
         ),
     ]
 
-    static let kyotoToday =
-        "Kyoto Station's current building, designed by Hiroshi Hara, opened in 1997. "
-        + "The temples on this timeline are all within walking distance of its gates."
+    static let kyotoToday = LocalizedText(
+        japanese: "現在の京都駅ビルは原広司の設計で、1997年に開業した。"
+            + "このタイムラインの寺院は、どれも駅から歩いて行ける距離にある。",
+        english: "Kyoto Station's current building, designed by Hiroshi Hara, opened in 1997. "
+            + "The temples on this timeline are all within walking distance of its gates."
+    )
 }
 
 enum TimelineEra {
@@ -90,16 +126,17 @@ struct TimelineTrack: View {
 struct TimelineEventRow: View {
     let event: TimelineEvent
     let era: Int
+    @Environment(\.locale) private var locale
 
     var body: some View {
         HStack(alignment: .top, spacing: Space.pt18) {
             TimelineDot(color: TimelineEra.dots[era])
                 .padding(.top, Space.pt3)
             VStack(alignment: .leading, spacing: Space.pt2) {
-                Text(event.year)
+                event.years.text
                     .jrTextStyle(.year)
                     .foregroundStyle(Color(TimelineEra.years[era]))
-                Text(event.text)
+                Text(event.text.resolved(for: locale))
                     .jrTextStyle(.body)
                     .foregroundStyle(Color(.textBody))
                     .fixedSize(horizontal: false, vertical: true)
@@ -139,29 +176,30 @@ struct NowMarker: View {
 }
 
 struct TodayCard: View {
-    let text: String
+    let text: LocalizedText
     let onNearby: () -> Void
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt10) {
             HStack {
-                Text("Today")
+                Text("現在")
                     .jrTextStyle(.titleToday)
                     .foregroundStyle(Color(.onDark))
                     .accessibilityAddTraits(.isHeader)
                 Spacer(minLength: 0)
-                Text("NOW")
+                Text("いま")
                     .jrTextStyle(.badge)
                     .foregroundStyle(Color(.onColored))
                     .padding(.horizontal, Space.pt10)
                     .frame(height: 24)
                     .background(Color(.accent), in: Capsule())
             }
-            Text(text)
+            Text(text.resolved(for: locale))
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.onDarkBody))
                 .fixedSize(horizontal: false, vertical: true)
-            JRButton(title: "See what's nearby", icon: .map, kind: .small, action: onNearby)
+            JRButton(title: "周辺スポットを見る", icon: .map, kind: .small, action: onNearby)
         }
         .padding(Space.pt16)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -171,7 +209,7 @@ struct TodayCard: View {
 
 struct HistoryTimeline: View {
     let events: [TimelineEvent]
-    let today: String
+    let today: LocalizedText
     let isAnimated: Bool
     let onNearby: () -> Void
 
