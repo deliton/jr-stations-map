@@ -13,7 +13,9 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 | Complexity | lizard via `scripts/quality/complexity.py` | a Swift function over cyclomatic complexity 10, 40 lines or 5 parameters | Linux |
 | Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more | Linux |
 | Secrets | gitleaks 8.24.3 (checksum verified) | a secret in the PR's commits or in the working tree | Linux |
-| Build, unit tests, coverage, dead code | `xcodebuild`, `xccov`, `scripts/quality/coverage_gate.py`, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, coverage below the floors or below the base commit, unused code | macOS 15, Xcode 16.4 |
+| Build, unit tests, dead code | `xcodebuild`, `xccov`, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, unused code | macOS 15, Xcode 16.4 |
+| Base coverage from cache, Base coverage, measured | Actions cache, `scripts/quality/base_coverage.sh` | the base commit's coverage is neither cached nor measurable | Linux, macOS only on a cache miss |
+| Coverage gate | `scripts/quality/coverage_gate.py` | coverage below the floors or below the base commit | Linux |
 | UI tests | XCUITest on iPhone 16 | a failing UI test among those selected | macOS 15, Xcode 16.4 |
 | Quality gate | `scripts/quality/gate.py` | any job above did not succeed; the UI job may be skipped only when the selection is `none` | Linux |
 | Branch name and PR description | `scripts/quality/pr_meta.py` | the branch is not `feature/`, `bug/` or `hotfix/`, or a PR template section is missing or empty | Linux |
@@ -37,7 +39,10 @@ flowchart TD
     PR --> CX[complexity: lizard]
     PR --> DUP[duplication: jscpd]
     PR --> SEC[secrets: gitleaks]
-    PR --> UNIT[unit: build with warnings as errors, unit tests, coverage gate, Periphery]
+    PR --> UNIT[unit: build with warnings as errors, unit tests, Periphery]
+    CH --> BASE[baseline: base coverage from the cache, measured on macOS only on a miss]
+    UNIT --> COV[coverage: gate against the floors and the base commit]
+    BASE --> COV
     CH --> MODE{selection mode}
     MODE -->|selected or full| UI[ui: XCUITest on iPhone 16]
     MODE -->|none| SKIP[ui skipped]
@@ -49,6 +54,7 @@ flowchart TD
     DUP --> GATE
     SEC --> GATE
     UNIT --> GATE
+    COV --> GATE
     UI --> GATE
     SKIP --> GATE
     RED --> GATE
@@ -58,7 +64,24 @@ flowchart TD
     META --> GREEN
 ```
 
-All Linux jobs and both macOS jobs start at the same time. The Quality gate is the single check to require in branch protection, together with "Branch name and PR description".
+All Linux jobs and the unit job start at the same time; the UI tests and the base coverage start as soon as `changes` has picked them (a few seconds). The Quality gate is the single check to require in branch protection, together with "Branch name and PR description".
+
+## Runs that are replaced, not waited for
+
+```mermaid
+flowchart LR
+    P1[push 1] --> R1[Quality run 1]
+    P2[push 2 to the same branch] --> R2[Quality run 2 starts at once]
+    R2 -. supersede job cancels .-> R1
+    M[push to main or the nightly run] --> RM[runs to the end, never cancelled]
+```
+
+- A new push to a branch starts its Quality run at once, and that run's first job (`supersede`) cancels the older Quality runs of the same branch that are still going. The checks always describe the newest commit and nobody waits for a run about code that no longer exists. With a concurrency group instead, the new run had to sit as "pending" until the old one finished cancelling: 25 seconds at the median, but 5 minutes at the 90th percentile and up to 11 minutes when the old run had a macOS job still starting.
+- PR meta and Record snapshots runs use a concurrency group per branch that cancels the older run; pull requests from forks use one for Quality too, because their token cannot cancel runs.
+- Runs on `main` and the nightly run are never cancelled: they save the coverage baseline that pull requests compare against.
+- Labels do not start or restart the Quality workflow. Labels such as `snapshots:record` or `data:refresh` used to restart it on the same commit, which threw away a run in progress.
+- A commit pushed by a workflow (Record snapshots and Data refresh push such commits) does not start pull request checks on its own: GitHub holds such runs as "approval required". The workflow that pushed it starts Quality and PR meta itself with `scripts/quality/run_pr_checks.sh BRANCH PR`, which dispatches both on the branch. A dispatched run checks the branch head against its merge base with the target branch, attaches its checks to that commit, and is replaced by the next push like any other run. Any new workflow that commits to a pull request branch ends with that script and needs `actions: write`. Removing and adding a label to get checks to run is no longer needed.
+- Every job has a timeout, and uploads of test results run only when a job failed and stop after 5 minutes. A stuck upload once held the whole run on `main` for 45 minutes and turned it red.
 
 ## Which UI tests a PR runs
 
@@ -94,26 +117,31 @@ flowchart LR
 - `fullSuite` holds what every screen depends on: the Xcode project, the app entry point, assets, shared UI test support, the map itself and the scripts and workflows that run UI tests.
 - A feature lists its source globs and its UI test classes. When the app grows, each screen or flow becomes a feature, for example `map` with `JRStationsMap/Map/**` and `MapUITests`.
 - `noUiImpact` holds what cannot change what the app shows: docs, lint configs, unit tests, the other quality scripts and workflows. Deleted files are classified too, so removing a file also needs a matching entry.
-- Add the label `e2e:full` to a PR to force the whole suite.
+- Add the label `e2e:full` to a PR to force the whole suite. The label is read when the run starts, so it applies from the next push; to apply it to the current commit, re-run the Quality run.
 - `validate` runs on every PR over the whole tree, so the map cannot drift: a new Swift file without a mapping, a UI test class that no feature owns, or a mapping that points at nothing fails the `changes` job.
 
 ## Coverage against the base commit
 
 ```mermaid
 flowchart TD
-    T[unit tests with coverage] --> X[xccov report for JRStationsMap.app]
-    X --> C{cache coverage-main-BASE_SHA?}
+    T[unit job: unit tests with coverage] --> X[xccov report for JRStationsMap.app]
+    C{baseline job: cache coverage-main-BASE_SHA or coverage-base-BASE_SHA?}
     C -->|hit| B[baseline from cache]
-    C -->|miss| W[worktree at the base commit]
+    C -->|miss| W[baseline-measure job, in parallel with the unit job: worktree at the base commit]
     W --> H{base has a unit test target?}
     H -->|yes| R[run its unit tests, read its coverage]
     H -->|no| E[empty baseline]
     R --> B
     E --> B
-    B --> G[gate: total and changed-file floors, no drop in total or per file]
+    X --> G
+    B --> G[coverage job: total and changed-file floors, no drop in total or per file]
 ```
 
-Every push to `main` saves its coverage in the Actions cache under `coverage-main-<sha>`. A PR reads the entry for its base commit, so the comparison is against exactly the code it merges into. If that entry is missing, the job builds the base commit in a worktree and measures it.
+Every push to `main` saves its coverage in the Actions cache under `coverage-main-<sha>`. A PR reads the entry for its base commit, so the comparison is against exactly the code it merges into. If that entry is missing, a separate macOS job builds the base commit in a worktree and measures it while the PR's own unit tests run, and the PR keeps the result under `coverage-base-<sha>` so its next pushes skip the measurement. The baseline used to be measured after the PR's own tests, in the same job, which added about 5 minutes to a third of the runs.
+
+## Build and simulator
+
+`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
 
 ## On main and every night
 

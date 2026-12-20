@@ -9,6 +9,14 @@ These rules apply to every agent and person who changes this repository. The ful
 - Fill in every section of the PR template: Before, After, How, Verification, Not verified.
 - A PR is ready for review only when the **Quality gate** and **Branch name and PR description** checks are green.
 
+## Iterating on a pull request
+
+- Do not wait for a check run to finish before writing or pushing the next change. A new push cancels the run that is still going on that branch, and the new run checks the new commit.
+- Before each push, run the checks that take seconds locally (step 2 under "Before you open or update a PR"). Push as soon as the next change is ready.
+- Read each check as it finishes instead of waiting for the whole run: the Linux checks report in about a minute, the build and unit tests in about 10. Fix a red check and push again right away.
+- Wait for the whole run only before you ask for review: the **Quality gate** and **Branch name and PR description** must be green on the newest commit.
+- Do not remove and re-add labels to get checks to run. A workflow that commits to a PR branch starts the checks itself (see "Runs that are replaced, not waited for" in [docs/quality-pipeline.md](docs/quality-pipeline.md)). If checks are missing on the newest commit, re-run the last Quality run or push.
+
 ## Code
 
 - No code comments, in Swift, scripts or workflows. Explanations go in the PR description or in `docs/`.

@@ -145,6 +145,7 @@ class ChangesTests(unittest.TestCase):
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=[]),
             mock.patch.object(refresh.mlit, "other_stations", return_value=[]),
+            mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),
             mock.patch("sys.stdout"),
         ):
             self.assertEqual(refresh.main([*args, "--today", "2027-02-01", "--max-loss", "0.5"]), 0)
