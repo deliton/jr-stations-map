@@ -14,6 +14,9 @@ on:
       max_usd:
         description: Live mode stops before any call when the estimate is above this
         default: "0.50"
+      workers:
+        description: Stations and towns processed at the same time
+        default: "8"
   pull_request:
     types: [labeled]
 
@@ -35,7 +38,7 @@ jobs:
       ((github.event.label.name == 'text:sample' || github.event.label.name == 'text:live') &&
        github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 360
     environment: ${{ ((github.event_name == 'pull_request' && github.event.label.name == 'text:live') || (github.event_name == 'workflow_dispatch' && inputs.mode == 'live')) && (github.ref == 'refs/heads/main' && 'anthropic' || 'anthropic-pr') || '' }}
     permissions:
       contents: write
@@ -55,21 +58,25 @@ jobs:
           INPUT_STATIONS: ${{ inputs.stations }}
           INPUT_MODE: ${{ inputs.mode }}
           INPUT_MAX_USD: ${{ inputs.max_usd }}
+          INPUT_WORKERS: ${{ inputs.workers }}
         run: |
           if [ "$EVENT" = "pull_request" ]; then
             stations="$SAMPLE_STATIONS"
             mode="dry-run"
             [ "$LABEL" = "text:live" ] && mode="live"
             max_usd="0.50"
+            workers="4"
           else
             stations="$INPUT_STATIONS"
             mode="$INPUT_MODE"
             max_usd="$INPUT_MAX_USD"
+            workers="$INPUT_WORKERS"
           fi
           {
             echo "stations=$stations"
             echo "mode=$mode"
             echo "max_usd=$max_usd"
+            echo "workers=$workers"
           } >> "$GITHUB_OUTPUT"
       - name: Install the Anthropic SDK
         if: steps.choice.outputs.mode == 'live'
@@ -79,16 +86,16 @@ jobs:
           STATIONS: ${{ steps.choice.outputs.stations }}
           MODE: ${{ steps.choice.outputs.mode }}
           MAX_USD: ${{ steps.choice.outputs.max_usd }}
+          WORKERS: ${{ steps.choice.outputs.workers }}
           ANTHROPIC_API_KEY: ${{ steps.choice.outputs.mode == 'live' && secrets.ANTHROPIC_API_KEY || '' }}
         run: |
           mkdir -p build
           read -r -a ids <<< "$STATIONS"
-          python scripts/data/text_run.py --data data --out data/text --mode "$MODE" --max-usd "$MAX_USD" \
+          python scripts/data/text_run.py --data data --out data/text --mode "$MODE" --max-usd "$MAX_USD" --workers "$WORKERS" \
             --report build/text-report.md --prompts build/text-prompts --save-replies build/text-replies \
             --stations "${ids[@]}"
           tee -a "$GITHUB_STEP_SUMMARY" < build/text-report.md
           python scripts/data/text_weak.py --text data/text --limit 20 | tee -a "$GITHUB_STEP_SUMMARY"
-          python scripts/data/build_db.py --data data --database JRStationsMap/Stations/jr-stations.sqlite
       - name: Show the prompts
         run: |
           shopt -s nullglob
@@ -98,10 +105,12 @@ jobs:
             echo "::endgroup::"
           done
       - name: Commit to the branch
+        if: always()
         env:
           BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
           MODE: ${{ steps.choice.outputs.mode }}
         run: |
+          python scripts/data/build_db.py --data data --database JRStationsMap/Stations/jr-stations.sqlite
           git add data/text JRStationsMap/Stations/jr-stations.sqlite
           if git diff --cached --quiet; then
             echo "Nothing changed in data/text or the database." >> "$GITHUB_STEP_SUMMARY"

@@ -5,10 +5,11 @@ import text_dates
 import text_names
 
 MODEL = "claude-haiku-5-5"
-PROMPT_VERSION = 7
+PROMPT_VERSION = 8
 EFFORT = "low"
 MAX_TOKENS = 16000
 TIMELINE_MAX = 12
+TOWN_TIMELINE_MAX = 8
 PLACES_MAX = 6
 GLOSSARY_MAX = 6
 HIGHLIGHTS_MAX = 4
@@ -34,8 +35,14 @@ STATION_SOURCE = "S1"
 ERAS = {"Meiji", "Taishō", "Shōwa", "Heisei", "Reiwa"}
 TERMS = ((re.compile(r"荷物"), re.compile(r"貨物"), re.compile(r"\bfreight\b", re.I)),)
 MUNICIPAL = re.compile(
-    r"合併|分村|分立|分離|編入|町村制|[市町村]制を?施行|[市町村区](?:が|と|名を|に)?(?:誕生|発足|改称|成立)|新設合併"
+    r"合併|分村|分立|分離|編入|町村制|[市町村][制政](?:を|が)?施行|[市町村区](?:が|と|名を|に)?(?:誕生|発足|改称|成立)|新設合併"
+    r"|を廃し|を設置"
 )
+TOWN_PART = re.compile(r"一部|大字|境界")
+TOWN_NEVER = re.compile(r"協議会|郡制|郡が(?:発足|分立)|郡を編入")
+FORMATION = re.compile(r"発足|誕生|成立|改称|[市町村][制政]|合併|を設置")
+CRIME = re.compile(r"殺人|殺害|殺し")
+OPENING = re.compile(r"として(?:開業|開設|設置)")
 DISASTER = re.compile(r"地震|津波|土石流|洪水|氾濫|噴火|豪雨|台風|大火|大雪|雪崩")
 LINE_NAME = re.compile(r"[^、。（）()「」\s]{2,12}?線")
 ROUTINE = re.compile(
@@ -43,6 +50,10 @@ ROUTINE = re.compile(
 )
 TOWN = "S2"
 COMMON_WORDS = {
+    "industrial",
+    "designated",
+    "core",
+    "special",
     "the",
     "a",
     "an",
@@ -98,7 +109,7 @@ quotes には名前が書かれた文を入れる。資料がその場所を説�
 名前しか書かれていなければ text は空文字にする。
 - glossary: 資料の文がその意味を説明している語だけを最大6件。text は quotes の言葉を使った1文の説明。\
 資料が意味を説明していない語は入れない。
-- about: 駅の紹介文を2〜3文、200字以内。最初の文は「〇〇駅は、」で始める。\
+- about: 駅の紹介文を2〜3文、200字以内。最初の文は「〇〇駅は、」で始める。電報略号は書かない。\
 所在地は都道府県と市区町村までにし、郡・大字・字・番地は書かない。\
 quotes に根拠の文をすべて写す（文の一部を抜いて写さない）。"""
 )
@@ -110,11 +121,13 @@ TOWN_SYSTEM = (
 """
     + COMMON_RULES
     + """- 資料の行に主語がなければ、主語はこの市区町村である。
-- timeline: この市区町村の成り立ち（合併・分立・編入・発足・改称・市制や町制の施行など）だけを古い順に最大12件。\
-それ以外の出来事は入れない。
+- timeline: この市区町村の成り立ち（合併・分立・編入・発足・改称・市制や町制の施行など）だけを古い順に最大8件。\
+今の市区町村ができた合併と、市制・町制の施行を先に選ぶ。\
+町村の一部や大字だけの編入・境界の変更、郡の変更、合併協議会の出来事は入れない。それ以外の出来事も入れない。
 - highlights: この市区町村について、資料に書かれた目立つ事実（歴史・自然・文化・災害など）を最大4件。\
 timeline に入れた出来事は入れない。\
 庁舎・役場・道路・学校・組合・工業団地・病院・マスコット・記念日などの行政や日常の出来事は入れない。\
+殺人などの犯罪、催しの中止、人物の名前と肩書きだけの文は入れない。\
 text は1〜2文、80字以内で、過去形で書く。資料に年があれば text に年を入れる。"""
 )
 
@@ -137,6 +150,8 @@ Never guess a reading, and never copy Japanese script into the English text. Say
 (泉村、須釜村が合併 is "two villages merge", 紀勢西線 is "the former line", 祐徳稲荷神社の最寄駅 is "the nearest \
 station \
 to a well-known shrine"), unless the name is the subject of a place or glossary item, where the English stays empty.
+- When a list mixes names you can write with names you cannot, keep the ones you can and end with "and others" \
+(高野村・河辺村・大崎村 with only 河辺 known is "Kabe and other villages"); never write "unnamed".
 - Leave out 郡 (district) names everywhere, and in addresses also 大字, 字 and block numbers; \
 give only the municipality and prefecture. Leave out a ward (区) name that is not in the name table.
 - The English text must contain no Japanese characters or Japanese brackets such as 「」.
@@ -327,7 +342,16 @@ def mended(quotes: list[str], text: str | None) -> list[str]:
 
 
 def town_event_ok(event: dict) -> bool:
-    return event.get("source") != TOWN or bool(MUNICIPAL.search(event.get("quote", "")))
+    if event.get("source") != TOWN:
+        return True
+    quote = event.get("quote", "")
+    if not MUNICIPAL.search(quote) or TOWN_NEVER.search(quote):
+        return False
+    return bool(FORMATION.search(quote)) or not TOWN_PART.search(quote)
+
+
+def formation_first(events: list[dict]) -> list[dict]:
+    return sorted(events, key=lambda event: not FORMATION.search(event.get("quote", "")))
 
 
 def local_first(items: list[dict], station_name: str) -> list[dict]:
@@ -453,6 +477,8 @@ class Checker:
             return "text starts with a reference to a subject it does not name"
         if any(routine(quote) for quote in item["quotes"]):
             return "routine local news"
+        if CRIME.search(text):
+            return "violent crime"
         return None if self.supported(text, item["quotes"], source_id) else "text not supported by quote"
 
     def about(self, about: dict) -> str | None:
@@ -474,6 +500,7 @@ def validate(
     station_name: str = "",
     opened_year: int | None = None,
     full_name: str | None = None,
+    timeline_max: int = TIMELINE_MAX,
 ) -> tuple[dict, list[dict]]:
     checker = Checker(sources, station_name, opened_year, full_name)
     kept: dict = {"about": None}
@@ -485,8 +512,9 @@ def validate(
             dropped.append({"kind": "about", "reason": problem, "item": result["about"]})
         else:
             kept["about"] = result["about"]
+    result = result | {"timeline": formation_first(result.get("timeline", []))}
     for kind, check, limit in (
-        ("timeline", checker.timeline, TIMELINE_MAX),
+        ("timeline", checker.timeline, timeline_max),
         ("places", checker.place, PLACES_MAX),
         ("glossary", checker.term, GLOSSARY_MAX),
         ("highlights", checker.highlight, HIGHLIGHTS_MAX),
@@ -494,7 +522,9 @@ def validate(
         kept[kind] = []
         for original in result.get(kind, []):
             item = checker.repaired(kind, original)
-            problem = check(item) or ("over the limit" if len(kept[kind]) >= limit else None)
+            problem = (
+                check(item) or duplicate(item, kept[kind]) or ("over the limit" if len(kept[kind]) >= limit else None)
+            )
             if problem:
                 dropped.append({"kind": kind, "reason": problem, "item": item})
             else:
@@ -502,6 +532,28 @@ def validate(
     kept["timeline"].sort(key=lambda event: event["year"])
     kept["highlights"] = local_first(kept["highlights"], station_name)
     return kept, dropped
+
+
+def duplicate(item: dict, kept: list[dict]) -> str | None:
+    text = item.get("text", "")
+    return "same text as another item" if text and any(other.get("text") == text for other in kept) else None
+
+
+def article_opening(sources: list[dict]) -> int | None:
+    station = next((source for source in sources if source["id"] == STATION_SOURCE), None)
+    if not station:
+        return None
+    years = [
+        event["year"]
+        for event in text_dates.chronology(station["text"])
+        if OPENING.search(event["text"]) and event.get("era_ok") is not False
+    ]
+    return min(years) if years else None
+
+
+def opening_year(sources: list[dict], database_year: int | None) -> int | None:
+    found = [year for year in (database_year, article_opening(sources)) if year is not None]
+    return min(found) if found else None
 
 
 def translation_problem(ja: dict, en: dict) -> str | None:

@@ -1,6 +1,7 @@
 import json
 import math
 import os
+import threading
 from pathlib import Path
 
 INPUT_USD_PER_MTOK = 0.10
@@ -10,6 +11,7 @@ REWRITE_OUTPUT_TOKENS = 4000
 TRANSLATE_OUTPUT_TOKENS = 2500
 TOWN_OUTPUT_TOKENS = 2500
 KEY_VARIABLE = "ANTHROPIC_API_KEY"
+MAX_RETRIES = 6
 
 
 class ModelError(RuntimeError):
@@ -51,14 +53,16 @@ class LiveModel:
                 raise ModelError(f"{KEY_VARIABLE} is not set")
             import anthropic
 
-            client = anthropic.Anthropic()
+            client = anthropic.Anthropic(max_retries=MAX_RETRIES)
         self.client = client
         self.usage = {"input_tokens": 0, "output_tokens": 0}
+        self.lock = threading.Lock()
 
     def complete(self, name: str, request: dict) -> dict:
         response = self.client.messages.create(**request)
-        self.usage["input_tokens"] += response.usage.input_tokens
-        self.usage["output_tokens"] += response.usage.output_tokens
+        with self.lock:
+            self.usage["input_tokens"] += response.usage.input_tokens
+            self.usage["output_tokens"] += response.usage.output_tokens
         reply = json.loads(answer_text(response))
         if self.save is not None:
             self.save.mkdir(parents=True, exist_ok=True)

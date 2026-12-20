@@ -163,7 +163,12 @@ class AiTests(unittest.TestCase):
         quote = fx.REWRITE_REPLY["timeline"][0]
         reply = {
             "about": {"text": "", "quotes": []},
-            "timeline": [quote | {"text": "あ" * 200}, quote | {"quote": "開業。"}, *[quote] * 14],
+            "timeline": [
+                quote | {"text": "あ" * 200},
+                quote | {"quote": "開業。"},
+                *(quote | {"text": quote["text"] + "。" * index} for index in range(14)),
+                quote,
+            ],
             "places": [{"name": "西港公園", "text": "江戸時代の公園。", "quotes": ["西港公園"], "source": "S1"}],
             "glossary": [],
         }
@@ -172,6 +177,7 @@ class AiTests(unittest.TestCase):
         self.assertEqual(len(kept["timeline"]), text_ai.TIMELINE_MAX)
         reasons = [item["reason"] for item in dropped]
         self.assertEqual(reasons.count("over the limit"), 2)
+        self.assertEqual(reasons.count("same text as another item"), 1)
         self.assertIn("text empty or too long", reasons)
         self.assertIn("quote too short", reasons)
         self.assertEqual(kept["places"], [])
@@ -355,7 +361,10 @@ class AuditRulesTests(unittest.TestCase):
         self.assertFalse(text_ai.before_opening({"year": 1900, "quote": "x"}, "西", None))
         station = fx.STATIONS[0] | {"opened_on": "1950-01-01"}
         job = text_run.prepare(station, fx.fake_request)
-        self.assertTrue(all(event["year"] >= 1950 for event in job["rules"]))
+        self.assertEqual(min(event["year"] for event in job["rules"]), 1888)
+        self.assertEqual(text_ai.opening_year(job["sources"], 1950), 1888)
+        self.assertEqual(text_ai.opening_year([], 1950), 1950)
+        self.assertEqual(text_ai.opening_year([{"id": "S1", "text": "1900年：開通。"}], None), None)
         self.assertEqual(text_run.opened_year(fx.STATIONS[0] | {"opened_on": "unknown"}), None)
 
     def test_town_article_feeds_the_timeline_only_with_its_formation(self) -> None:
@@ -590,6 +599,44 @@ class RunFiveRulesTests(unittest.TestCase):
         self.assertEqual(other.rejected, ["Shishikui"])
 
 
+class RunSixRulesTests(unittest.TestCase):
+    def test_town_formation_includes_setting_up_and_skips_parts_districts_and_councils(self) -> None:
+        def ok(quote: str) -> bool:
+            return text_ai.town_event_ok({"source": "S2", "quote": quote})
+
+        self.assertTrue(ok("河北郡高松町、七塚町及び宇ノ気町を廃し、その区域をもってかほく市を設置する。"))
+        self.assertTrue(ok("函館支庁管内の福山町・上磯町・八雲町についで4番目の町政が施行され森町となる。"))
+        self.assertFalse(ok("1950年 - 岡部村の一部が深谷市に編入。"))
+        self.assertFalse(ok("1896年 - 揖宿郡が頴娃郡を編入し、揖宿郡頴娃村となる。"))
+        self.assertFalse(ok("1896年 - 西群馬郡と片岡郡が合併し、群馬郡が発足。"))
+        self.assertFalse(ok("2012年 - 一関市、平泉町の境界変更（一関市に編入する区域：字塩沢の一部）。"))
+        self.assertTrue(ok("2011年 - 東磐井郡藤沢町を編入合併。これにより、東磐井郡が消滅。"))
+        self.assertTrue(ok("1954年 - 不破郡関ケ原町・玉村・今須村及び岩手村の一部が合併し、関ケ原町となる。"))
+        self.assertFalse(ok("2003年 - 新得町・鹿追町任意合併協議会が設立され、翌年解散。"))
+
+    def test_town_timeline_keeps_the_formation_events_first_within_its_limit(self) -> None:
+        sources = [{"id": "S2", "title": "東市", "text": ""}]
+        names = "北南中上下山川谷田"
+        lines = [f"{1900 + index}年：{name}村を編入。" for index, name in enumerate(names)]
+        lines.append("1950年：東町が市制を施行し東市となる。")
+        sources[0]["text"] = "\n".join(lines)
+        events = [{"year": int(line[:4]), "text": line[6:], "quote": line, "source": "S2"} for line in lines]
+        kept, dropped = text_ai.validate({"timeline": events}, sources, timeline_max=text_ai.TOWN_TIMELINE_MAX)
+        self.assertEqual(len(kept["timeline"]), text_ai.TOWN_TIMELINE_MAX)
+        self.assertIn(1950, [event["year"] for event in kept["timeline"]])
+        self.assertEqual([item["reason"] for item in dropped], ["over the limit"] * 2)
+
+    def test_highlights_about_violent_crime_are_dropped(self) -> None:
+        sources = [{"id": "S2", "title": "東市", "text": "1938年5月21日：西加茂村で津山30人殺し事件が起きる。"}]
+        item = {"text": "1938年に津山30人殺し事件が起きた。", "quotes": [sources[0]["text"]], "source": "S2"}
+        self.assertEqual(text_ai.Checker(sources, "").highlight(item), "violent crime")
+
+    def test_designation_words_are_not_place_names(self) -> None:
+        known = text_ai.known_words({"新居浜市": {"ja": "新居浜市", "en": "Niihama", "kana": None}}, {})
+        text = "In 1964 the region including Niihama City was designated a New Industrial City."
+        self.assertEqual(text_ai.checked_text(text, set(), [], "highlights", known), text)
+
+
 class TownCorrectionAndWeakTests(unittest.TestCase):
     def setUp(self) -> None:
         self.folder = tempfile.TemporaryDirectory()
@@ -716,6 +763,34 @@ class TownCorrectionAndWeakTests(unittest.TestCase):
             self.assertEqual(text_weak.main(["--text", str(text)]), 0)
         self.assertIn("九町", printed.call_args.args[0])
 
+    def test_a_failing_station_is_reported_and_the_rest_still_run(self) -> None:
+        data = self.root / "data"
+        data.mkdir()
+        (data / "stations.json").write_text(json.dumps(fx.STATIONS), encoding="utf-8")
+        replies = self.root / "replies"
+        replies.mkdir()
+        argv = ["--data", str(data), "--out", str(self.root / "out"), "--report", str(self.root / "r.md")]
+        args = text_run.parse([*argv, "--mode", "replay", "--replies", str(replies), "--workers", "4"])
+        calls: list[str] = []
+
+        def counted(url: str) -> dict:
+            calls.append(url)
+            return fx.fake_request(url)
+
+        text_run.run(args, counted)
+        report = (self.root / "r.md").read_text(encoding="utf-8")
+        self.assertIn("- Q7: ModelError: no recorded reply", report)
+        self.assertIn("- Q93: ModelError: no recorded reply", report)
+        self.assertIn("| 西駅 (Q7) |", report)
+        self.assertIn("| error |", report)
+        self.assertEqual(len(calls), len(set(calls)))
+        fetch = text_run.cached(counted)
+        before = len(calls)
+        self.assertEqual(fetch(calls[0]), fetch(calls[0]))
+        self.assertEqual(len(calls), before + 1)
+        no_source = json.loads((self.root / "out" / "stations" / "Q8.json").read_text(encoding="utf-8"))
+        self.assertEqual(no_source["status"], "no-source")
+
     def test_live_model_can_save_its_replies(self) -> None:
         model = text_model.LiveModel(FakeClient(fake_response()), save=self.root / "saved")
         self.assertEqual(model.complete("Q7-ja", {}), {"ok": True})
@@ -755,12 +830,12 @@ class ModelTests(unittest.TestCase):
             text_model.LiveModel()
 
     def test_live_model_builds_the_sdk_client_when_a_key_is_set(self) -> None:
-        fake_sdk = types.SimpleNamespace(Anthropic=lambda: "client")
+        fake_sdk = types.SimpleNamespace(Anthropic=lambda max_retries: f"client {max_retries}")
         with (
             mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "test"}),
             mock.patch.dict("sys.modules", {"anthropic": fake_sdk}),
         ):
-            self.assertEqual(text_model.LiveModel().client, "client")
+            self.assertEqual(text_model.LiveModel().client, "client 6")
 
     def test_estimate_and_cost(self) -> None:
         request = text_ai.rewrite_request("西駅", [], [])

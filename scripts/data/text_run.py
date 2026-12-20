@@ -1,8 +1,10 @@
 import argparse
+import concurrent.futures
 import datetime
 import json
 import re
 import sys
+import threading
 from pathlib import Path
 
 import text_ai
@@ -98,7 +100,7 @@ def town_id(town: dict | None) -> str | None:
 
 def prepare(station: dict, request) -> dict:
     sources, town = town_part(text_sources.collect(station["id"], request))
-    year = opened_year(station)
+    year = text_ai.opening_year(sources, opened_year(station))
     rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, station["name_ja"], year)]
     trusted = [event for event in rules if event["era_ok"] is not False]
     rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
@@ -208,7 +210,8 @@ def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) 
     if not job["sources"]:
         return base_record(job, today, "no-source")
     reply = model.complete(f"{station['id']}-ja", job["rewrite"])
-    ja, dropped = text_ai.validate(reply, job["sources"], bare_name(station), opened_year(station), station["name_ja"])
+    year = text_ai.opening_year(job["sources"], opened_year(station))
+    ja, dropped = text_ai.validate(reply, job["sources"], bare_name(station), year, station["name_ja"])
     names = text_names.table(text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(station))
     en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
     record = base_record(job, today, "ai") | {"model": text_ai.MODEL, "dropped": dropped}
@@ -217,7 +220,7 @@ def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) 
 
 def rewrite_town(job: dict, model, today: str, labels: dict[str, str] | None = None) -> dict:
     reply = model.complete(f"{job['id']}-town-ja", job["rewrite"])
-    ja, dropped = text_ai.validate(reply, job["sources"])
+    ja, dropped = text_ai.validate(reply, job["sources"], timeline_max=text_ai.TOWN_TIMELINE_MAX)
     names = text_names.table(
         text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(job["station"])
     )
@@ -330,9 +333,58 @@ STATION_KIND = {"base": base_record, "rewrite": rewrite}
 TOWN_KIND = {"base": town_record, "rewrite": rewrite_town}
 
 
+def cached(request):
+    store: dict[str, dict] = {}
+    lock = threading.Lock()
+
+    def fetch(url: str) -> dict:
+        with lock:
+            if url in store:
+                return store[url]
+        found = request(url)
+        with lock:
+            store[url] = found
+        return found
+
+    return fetch
+
+
+def parallel(function, items: list, workers: int) -> list:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=max(workers, 1)) as pool:
+        return list(pool.map(function, items))
+
+
+def guarded(function, errors: list[str], name) -> object:
+    def call(item):
+        try:
+            return function(item)
+        except Exception as error:
+            errors.append(f"{name(item)}: {type(error).__name__}: {error}")
+            return None
+
+    return call
+
+
+def report_notes(unmatched: list[str], errors: list[str], model) -> str:
+    text = ""
+    if unmatched:
+        text += f"\nCorrections that matched nothing: {', '.join(sorted(set(unmatched)))}.\n"
+    if errors:
+        text += "\nErrors (these were skipped; run them again):\n" + "".join(f"- {error}\n" for error in sorted(errors))
+    if model is not None:
+        usage = model.usage
+        text += f"\nMeasured usage: {usage['input_tokens']:,} input, {usage['output_tokens']:,} output tokens.\n"
+    return text
+
+
 def run(args: argparse.Namespace, request=None) -> int:
-    fetch = request or text_sources.request_json
-    jobs = [prepare(station, fetch) for station in pick(args.data, args.stations)]
+    fetch = cached(request or text_sources.request_json)
+    errors: list[str] = []
+    stations = pick(args.data, args.stations)
+    prepared = parallel(
+        guarded(lambda station: prepare(station, fetch), errors, lambda s: s["id"]), stations, args.workers
+    )
+    jobs = [job for job in prepared if job is not None]
     towns = town_jobs(jobs)
     total = sum(job["estimate"]["usd"] for job in [*jobs, *towns])
     if args.mode == "live" and total > args.max_usd:
@@ -344,24 +396,28 @@ def run(args: argparse.Namespace, request=None) -> int:
         "corrections": text_fix.load(args.out / "corrections.json"),
         "unmatched": [],
     }
-    statuses = [
-        process(job, model, args.out / "stations" / f"{job['station']['id']}.json", STATION_KIND, settings)
-        for job in jobs
-    ]
-    town_statuses = [
-        process(job, model, args.out / "towns" / f"{job['id']}.json", TOWN_KIND, settings) for job in towns
-    ]
+
+    def station_step(job: dict) -> str:
+        return process(job, model, args.out / "stations" / f"{job['station']['id']}.json", STATION_KIND, settings)
+
+    def town_step(job: dict) -> str:
+        return process(job, model, args.out / "towns" / f"{job['id']}.json", TOWN_KIND, settings)
+
+    statuses = parallel(guarded(station_step, errors, lambda job: job["station"]["id"]), jobs, args.workers)
+    town_statuses = parallel(guarded(town_step, errors, lambda job: job["id"]), towns, args.workers)
     if args.prompts:
         for job in jobs:
             write_prompt(args.prompts, job["station"]["id"], job)
         for job in towns:
             write_prompt(args.prompts, f"town-{job['id']}", job)
-    text = report(jobs, statuses, shown_counts(args.data), args.mode, (towns, town_statuses))
-    if settings["unmatched"]:
-        text += f"\nCorrections that matched nothing: {', '.join(sorted(set(settings['unmatched'])))}.\n"
-    if model is not None:
-        usage = model.usage
-        text += f"\nMeasured usage: {usage['input_tokens']:,} input, {usage['output_tokens']:,} output tokens.\n"
+    text = report(
+        jobs,
+        [status or "error" for status in statuses],
+        shown_counts(args.data),
+        args.mode,
+        (towns, [status or "error" for status in town_statuses]),
+    )
+    text += report_notes(settings["unmatched"], errors, model)
     if args.report:
         args.report.parent.mkdir(parents=True, exist_ok=True)
         args.report.write_text(text, encoding="utf-8")
@@ -378,6 +434,7 @@ def parse(argv: list[str] | None) -> argparse.Namespace:
     parser.add_argument("--mode", choices=("dry-run", "replay", "live"), default="dry-run")
     parser.add_argument("--replies", type=Path)
     parser.add_argument("--save-replies", type=Path)
+    parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--max-usd", type=float, default=0.5)
     parser.add_argument("--report", type=Path)
     parser.add_argument("--prompts", type=Path)
