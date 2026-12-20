@@ -126,14 +126,4 @@ def edges(
         if station is not None:
             members[(line, key[0])].setdefault(station, feature["point"])
             keys[(line, key[0])] = key
-    anchors: dict[str, dict[str, Point]] = defaultdict(dict)
-    for feature in features:
-        station = station_for(feature, by_name, stations, set())
-        if station is not None:
-            anchors[feature["operator"]].setdefault(station, feature["point"])
-    for line, found in members.items():
-        ends = [point for path in tracks[keys[line]] for point in (path[0], path[-1])]
-        for station, point in anchors[line[1]].items():
-            if station not in found and any(distance_km(point, end) <= TRACK_KM for end in ends):
-                found[station] = point
     return {line: ordered(found, tracks[keys[line]]) for line, found in sorted(members.items())}
