@@ -1,0 +1,219 @@
+import io
+import json
+import unittest
+import urllib.error
+import zipfile
+
+import lines
+import mlit
+import shapes
+import wikidata_lines
+
+COORDS = {
+    "A": (35.0, 139.0),
+    "B": (35.0, 138.9),
+    "C": (35.0, 138.8),
+    "D": (35.0, 138.7),
+    "E": (35.1, 138.8),
+    "F": (35.2, 138.6),
+    "G": (34.0, 130.0),
+    "H": (34.0, 130.1),
+}
+
+
+def pairs(*names: str) -> set[frozenset]:
+    return {frozenset(pair) for pair in zip(names, names[1:], strict=False)}
+
+
+class CodeTests(unittest.TestCase):
+    def test_codes_split_into_numbers_telegraph_and_other(self) -> None:
+        self.assertEqual(lines.classify("JR-A74"), ("number", "JR-A74"))
+        self.assertEqual(lines.classify("JY 14"), ("number", "JY14"))
+        self.assertEqual(lines.classify("ニア"), ("telegraph", "ニア"))
+        self.assertEqual(lines.classify("MI-U"), ("other", "MI-U"))
+        stations = lines.with_codes(
+            [{"id": "A"}, {"id": "B"}],
+            [
+                {"station": "A", "code": "ニア"},
+                {"station": "A", "code": "ニシ"},
+                {"station": "A", "code": "JR-A74"},
+                {"station": "A", "code": "JR-A74"},
+            ],
+        )
+        self.assertEqual(stations[0]["station_numbers"], ["JR-A74"])
+        self.assertEqual(stations[0]["telegraph_code"], "ニア")
+        self.assertEqual(stations[0]["other_codes"], ["ニシ"])
+        self.assertEqual((stations[1]["station_numbers"], stations[1]["telegraph_code"]), ([], None))
+
+    def test_line_numbers_follow_the_prefix_most_stations_share(self) -> None:
+        rows = [{"station": s} for s in "ABCD"]
+        codes = {
+            "A": {"number": ["JR-A01", "Z9"]},
+            "B": {"number": ["JR-A02"]},
+            "C": {"number": ["JR-A03"]},
+            "D": {"number": []},
+        }
+        lines.numbers_for(rows, codes)
+        self.assertEqual([row["code"] for row in rows], ["JR-A01", "JR-A02", "JR-A03", None])
+
+
+class OrderTests(unittest.TestCase):
+    def order(self, edges: set[frozenset]) -> list[tuple[str, int, str | None]]:
+        return [(row["station"], row["seq"], row["branch"]) for row in lines.order(edges, COORDS)]
+
+    def test_a_straight_line_starts_at_the_end_nearest_tokyo(self) -> None:
+        self.assertEqual(
+            self.order(pairs("D", "C", "B", "A")), [("A", 1, None), ("B", 2, None), ("C", 3, None), ("D", 4, None)]
+        )
+
+    def test_a_skip_edge_between_express_stops_is_dropped(self) -> None:
+        edges = pairs("A", "B", "C", "D") | {frozenset(("A", "C"))}
+        self.assertEqual([s for s, _, _ in self.order(edges)], ["A", "B", "C", "D"])
+
+    def test_a_branch_is_labelled_with_its_junction(self) -> None:
+        edges = pairs("A", "B", "C", "D") | pairs("C", "E", "F")
+        self.assertEqual(
+            self.order(edges),
+            [("A", 1, None), ("B", 2, None), ("C", 3, None), ("E", 4, None), ("F", 5, None), ("D", 6, "C")],
+        )
+
+    def test_a_loop_is_walked_once(self) -> None:
+        edges = pairs("A", "B", "C", "E", "A")
+        self.assertEqual(sorted(s for s, _, _ in self.order(edges)), ["A", "B", "C", "E"])
+        self.assertEqual(self.order(edges)[0][0], "A")
+
+    def test_separate_pieces_are_numbered_as_parts(self) -> None:
+        result = self.order(pairs("A", "B", "C") | pairs("G", "H"))
+        self.assertEqual([b for _, _, b in result], [None, None, None, "part-2", "part-2"])
+        self.assertEqual(lines.pieces({"stations": [{"branch": b} for _, _, b in result]}), 2)
+
+    def test_unqualified_neighbours_use_the_only_shared_line(self) -> None:
+        adjacency = [
+            {"station": "A", "adjacent": "B", "line": None},
+            {"station": "B", "adjacent": "C", "line": None},
+            {"station": "C", "adjacent": "D", "line": "L2"},
+        ]
+        station_lines = [
+            {"station": "A", "line": "L1"},
+            {"station": "B", "line": "L1"},
+            {"station": "B", "line": "L2"},
+            {"station": "C", "line": "L1"},
+            {"station": "C", "line": "L2"},
+        ]
+        edges = lines.edges_by_line(adjacency, station_lines)
+        self.assertEqual(edges["L1"], {frozenset(("A", "B"))})
+        self.assertEqual(edges["L2"], {frozenset(("C", "D"))})
+
+    def test_shinkansen_lines_are_named_by_their_japanese_label(self) -> None:
+        self.assertEqual(lines.kind({"name_ja": "山陽新幹線"}), "shinkansen")
+        self.assertEqual(lines.kind({"name_ja": None}), "conventional")
+
+
+class ShapeTests(unittest.TestCase):
+    def test_polyline_encoding_matches_the_reference_example(self) -> None:
+        points = [(-120.2, 38.5), (-120.95, 40.7), (-126.453, 43.252)]
+        self.assertEqual(shapes.encode(points), "_p~iF~ps|U_ulLnnqC_mqNvxq`@")
+
+    def test_pieces_join_end_to_end_and_simplify(self) -> None:
+        merged = shapes.merge([[(1.0, 0.0), (2.0, 0.0)], [(0.0, 0.0), (1.0, 0.0)], [(2.0, 0.0), (2.0, 1.0)]])
+        self.assertEqual(merged, [[(0.0, 0.0), (1.0, 0.0), (2.0, 0.0), (2.0, 1.0)]])
+        self.assertEqual(shapes.simplify([(0.0, 0.0), (1.0, 0.0001), (2.0, 0.0)], 0.01), [(0.0, 0.0), (2.0, 0.0)])
+        self.assertEqual(
+            shapes.merge([[(0.0, 0.0), (1.0, 0.0)], [(1.0, 0.0), (0.0, 0.0)]]), [[(1.0, 0.0), (0.0, 0.0), (1.0, 0.0)]]
+        )
+
+    def test_a_line_without_a_name_match_takes_the_sections_along_its_stations(self) -> None:
+        line = {
+            "id": "L-jr-east",
+            "operator": "jr-east",
+            "kind": "conventional",
+            "name_ja": "埼京線",
+            "stations": [{"station": "A", "branch": None}, {"station": "B", "branch": None}],
+        }
+        near = {
+            "operator": "jr-east",
+            "shinkansen": False,
+            "name": "赤羽線",
+            "points": [(139.0, 35.0), (138.95, 35.001)],
+        }
+        far = {"operator": "jr-east", "shinkansen": False, "name": "赤羽線", "points": [(139.0, 35.04), (138.9, 35.04)]}
+        outside = {"operator": "jr-east", "shinkansen": False, "name": "x", "points": [(130.0, 30.0), (130.1, 30.0)]}
+        other = {"operator": "jr-west", "shinkansen": False, "name": "埼京線", "points": [(139.0, 35.0), (138.9, 35.0)]}
+        result = shapes.match([line], [near, far, outside, other], COORDS)
+        self.assertEqual([(s["zoom"], s["match"]) for s in result], [(0, "nearby"), (10, "nearby")])
+        self.assertEqual(shapes.nearby({**line, "stations": line["stations"][:1]}, [near], COORDS), [])
+        self.assertEqual(shapes.match([{**line, "operator": "jr-kyushu"}], [near], COORDS), [])
+
+
+class MlitTests(unittest.TestCase):
+    def archive(self, name: str) -> bytes:
+        features = [
+            {
+                "properties": {"N02_002": "1", "N02_003": "山陽新幹線", "N02_004": "西日本旅客鉄道"},
+                "geometry": {"type": "MultiLineString", "coordinates": [[[135.0, 34.0], [135.1, 34.1]]]},
+            },
+            {
+                "properties": {"N02_002": "4", "N02_003": "本線", "N02_004": "山陽電気鉄道"},
+                "geometry": {"type": "LineString", "coordinates": [[135.0, 34.0], [135.1, 34.1]]},
+            },
+            {
+                "properties": {"N02_002": "2", "N02_003": "山陽線", "N02_004": "西日本旅客鉄道"},
+                "geometry": {"type": "Point", "coordinates": [135.0, 34.0]},
+            },
+        ]
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as archive:
+            archive.writestr(name, json.dumps({"features": features}))
+        return buffer.getvalue()
+
+    def test_jr_sections_keep_operator_kind_and_points(self) -> None:
+        sections = mlit.jr_sections(self.archive("N02-25_GML/UTF-8/N02-25_RailroadSection.geojson"))
+        self.assertEqual(
+            sections,
+            [
+                {
+                    "operator": "jr-west",
+                    "shinkansen": True,
+                    "name": "山陽新幹線",
+                    "points": [(135.0, 34.0), (135.1, 34.1)],
+                }
+            ],
+        )
+        with self.assertRaisesRegex(ValueError, "RailroadSection"):
+            mlit.jr_sections(self.archive("readme.txt"))
+
+    def test_latest_steps_back_until_an_edition_exists(self) -> None:
+        asked: list[str] = []
+
+        def get(url: str) -> bytes:
+            asked.append(url)
+            if "N02-27" in url:
+                raise urllib.error.HTTPError(url, 404, "missing", {}, None)
+            return b"zip"
+
+        self.assertEqual(mlit.latest(2027, get), ("N02-26", b"zip"))
+        self.assertEqual(len(asked), 2)
+
+    def test_latest_stops_on_other_errors_and_after_four_years(self) -> None:
+        def broken(url: str) -> bytes:
+            raise urllib.error.HTTPError(url, 500, "error", {}, None)
+
+        with self.assertRaises(urllib.error.HTTPError):
+            mlit.latest(2027, broken)
+
+        def missing(url: str) -> bytes:
+            raise urllib.error.HTTPError(url, 404, "missing", {}, None)
+
+        with self.assertRaisesRegex(RuntimeError, "no N02 edition"):
+            mlit.latest(2027, missing)
+
+
+class WikidataLinesTests(unittest.TestCase):
+    def test_lines_without_a_jr_operator_keep_an_empty_operator_list(self) -> None:
+        bindings = [{"line": {"value": "http://www.wikidata.org/entity/Q5"}, "operators": {"value": ""}}]
+        self.assertEqual(wikidata_lines.parse_lines(bindings, {})[0]["operators"], [])
+        self.assertIsNone(wikidata_lines.optional_qid({"line": {"value": "_:blank"}}, "line"))
+
+
+if __name__ == "__main__":
+    unittest.main()
