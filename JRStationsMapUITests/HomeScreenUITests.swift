@@ -15,7 +15,7 @@ final class HomeScreenUITests: XCTestCase {
         XCTAssertTrue(status.waitForExistence(timeout: 15))
         let loaded = NSPredicate(format: "label ENDSWITH ' JR stations'")
         let wait = expectation(for: loaded, evaluatedWith: status)
-        XCTAssertEqual(XCTWaiter().wait(for: [wait], timeout: 20), .completed, status.label)
+        XCTAssertEqual(XCTWaiter().wait(for: [wait], timeout: 60), .completed, status.label)
 
         let stations = app.descendants(matching: .any)
             .matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'"))

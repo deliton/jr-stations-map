@@ -4,7 +4,7 @@ Japanese is the base of the data, the sources and the code: every text is writte
 
 ## Interface text
 
-- The project's development region is `ja`, and the known regions are `ja`, `en` and `Base`. `Info.plist` sets `CFBundleDevelopmentRegion` to `en`, so a phone in any other language falls back to English.
+- The project's development region is `en` and the known regions are `ja`, `en` and `Base`. The development region is only the fallback: it becomes `CFBundleDevelopmentRegion`, so a phone in any language other than Japanese or English gets English. The text itself is written in Japanese, as the catalogs' source language.
 - `JRStationsMap/Localization/Localizable.xcstrings` is a String Catalog with `sourceLanguage` `ja`. Its keys are the Japanese text written in Swift, for example `Text("最寄り駅")` or `JRButton(title: "駅の詳細")`. Each key has an English translation marked as translated.
 - Components take `LocalizedStringKey` for their labels, so a literal passed to them goes through the catalog.
 - Counts use the catalog's plural variations in English (`%lld語`, `%lld駅先`, and the search summary, which uses a substitution for its count).
@@ -24,7 +24,7 @@ Names and descriptions of stations, lines, places and history are data, not inte
 
 ## Fallback
 
-A device whose languages include neither Japanese nor English gets English, because `CFBundleDevelopmentRegion` is `en`. `LocalizedText` and `StationLanguage` follow the same rule. `LocalizationUITests` opens the map in Japanese, English and French and checks the status line and the name of Kyoto station.
+A device whose languages include neither Japanese nor English gets English, because the development region is `en`. `LocalizedText` and `StationLanguage` follow the same rule. `LocalizationUITests` opens the map in Japanese, English and French and checks the status line and the name of Kyoto station.
 
 ## Adding text
 
