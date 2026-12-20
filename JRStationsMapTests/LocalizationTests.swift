@@ -23,6 +23,23 @@ struct LocalizationTests {
         }
     }
 
+    @Test(arguments: ["Localizable", "InfoPlist"])
+    func everyKeyCarriesItsJapaneseText(catalog: String) throws {
+        for (key, entry) in try StringCatalog.load(catalog).strings {
+            let japanese = entry.localizations?["ja"]?.stringUnit
+            #expect(japanese?.state == "translated", "\(key) has no Japanese text")
+            #expect(japanese?.value.isEmpty == false, "\(key) has an empty Japanese value")
+        }
+    }
+
+    @Test func theAppShipsEveryJapaneseText() throws {
+        let bundle = try AppStrings.bundle("ja")
+        for (key, entry) in try StringCatalog.load("Localizable").strings {
+            guard let value = entry.localizations?["ja"]?.stringUnit?.value else { continue }
+            #expect(bundle.localizedString(forKey: key, value: "missing", table: nil) == value, "\(key)")
+        }
+    }
+
     @Test func theAppShipsEveryEnglishTranslation() throws {
         let bundle = try AppStrings.bundle("en")
         for (key, entry) in try StringCatalog.load("Localizable").strings {

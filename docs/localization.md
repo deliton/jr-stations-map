@@ -5,7 +5,7 @@ Japanese is the base of the data, the sources and the code: every text is writte
 ## Interface text
 
 - The project's development region is `en` and the known regions are `ja`, `en` and `Base`. The development region is only the fallback: it becomes `CFBundleDevelopmentRegion`, so a phone in any language other than Japanese or English gets English. The text itself is written in Japanese, as the catalogs' source language.
-- `JRStationsMap/Localization/Localizable.xcstrings` is a String Catalog with `sourceLanguage` `ja`. Its keys are the Japanese text written in Swift, for example `Text("最寄り駅")` or `JRButton(title: "駅の詳細")`. Each key has an English translation marked as translated.
+- `JRStationsMap/Localization/Localizable.xcstrings` is a String Catalog with `sourceLanguage` `ja`. Its keys are the Japanese text written in Swift, for example `Text("最寄り駅")` or `JRButton(title: "駅の詳細")`. Each key carries its Japanese text as an explicit `ja` value and an English translation, both marked as translated. The `ja` values are what puts a Japanese table in `ja.lproj`: with `en` as the development region, a key without one would show its English text on a Japanese phone.
 - Components take `LocalizedStringKey` for their labels, so a literal passed to them goes through the catalog.
 - Counts use the catalog's plural variations in English (`%lld語`, `%lld駅先`, and the search summary, which uses a substitution for its count).
 - Numbers, years and distances are formatted for the view's locale: `YearSpan` for years and year ranges, `TravelDistance` for metres, kilometres, walking minutes and stops.
@@ -29,6 +29,6 @@ A device whose languages include neither Japanese nor English gets English, beca
 ## Adding text
 
 1. Write the Japanese text in Swift.
-2. Add the key to `Localizable.xcstrings` with its English translation, or let Xcode add it on build and translate it there.
-3. `LocalizationTests` fails if a key has no translated English value.
+2. Add the key to `Localizable.xcstrings` with its Japanese value and its English translation.
+3. `LocalizationTests` fails if a key has no Japanese value or no translated English value, or if the app does not ship either.
 4. Add or update a `Japanese · ...` preview in `DesignSystem/Preview/JapanesePreviews.swift` when the text appears on a component, and record its snapshot.
