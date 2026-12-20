@@ -61,17 +61,22 @@ esac
 renderer=()
 [ -n "${GITHUB_ACTIONS:-}" ] && renderer=(--renderer github-actions)
 
+raw_log_dir="$(dirname "$result")/logs"
+mkdir -p "$raw_log_dir"
+
 xcodebuild_phase() {
     local phase="$1"
     shift
     local started="$SECONDS"
+    local raw_log="$raw_log_dir/$phase.log"
     echo "==> xcodebuild $phase on $device ($udid)"
     if command -v xcbeautify >/dev/null 2>&1; then
-        xcodebuild "$phase" "$@" 2>&1 | xcbeautify ${renderer[@]+"${renderer[@]}"}
+        xcodebuild "$phase" "$@" 2>&1 | tee "$raw_log" | xcbeautify ${renderer[@]+"${renderer[@]}"}
     else
-        xcodebuild "$phase" "$@"
+        xcodebuild "$phase" "$@" 2>&1 | tee "$raw_log"
     fi
     echo "==> xcodebuild $phase took $((SECONDS - started))s"
+    sed -n '/Build Timing Summary/,/SUCCEEDED/p' "$raw_log" | grep ' seconds' || true
 }
 
 boot_log="$(mktemp)"
