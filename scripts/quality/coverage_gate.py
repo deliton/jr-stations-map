@@ -31,6 +31,26 @@ def from_xccov(report: dict, target: str, repo_root: str) -> dict:
     return {"target": target, "files": files}
 
 
+def uncovered_lines(xcresult: str, path: str, run=subprocess.run) -> list[int]:
+    result = run(
+        ["xcrun", "xccov", "view", "--archive", "--file", path, "--json", xcresult],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        return []
+    lines = next(iter(json.loads(result.stdout).values()), [])
+    return sorted(line["line"] for line in lines if line.get("isExecutable") and line.get("executionCount") == 0)
+
+
+def with_uncovered(data: dict, xcresult: str, repo_root: str, run=subprocess.run) -> dict:
+    root = repo_root.rstrip("/") + "/"
+    for path, entry in data["files"].items():
+        if entry["covered"] < entry["executable"]:
+            entry["uncovered"] = uncovered_lines(xcresult, root + path, run)
+    return data
+
+
 def totals(data: dict) -> tuple[int, int]:
     covered = sum(f["covered"] for f in data["files"].values())
     executable = sum(f["executable"] for f in data["files"].values())
@@ -52,7 +72,9 @@ def floor_errors(current: dict, changed: list[str], rules: dict, lines: list[str
         errors.append(f"total coverage {total:.2f}% is below {rules['minTotalPercent']}%")
     for path in sorted(p for p in changed if p in current["files"]):
         value = file_percent(current, path)
-        lines.append(f"changed {path}: {value:.2f}% (minimum {rules['minChangedFilePercent']}%)")
+        missing = current["files"][path].get("uncovered")
+        detail = f", uncovered lines {', '.join(map(str, missing))}" if missing else ""
+        lines.append(f"changed {path}: {value:.2f}% (minimum {rules['minChangedFilePercent']}%{detail})")
         if value < rules["minChangedFilePercent"]:
             errors.append(f"{path} is {value:.2f}% covered, below {rules['minChangedFilePercent']}%")
     return errors
@@ -101,7 +123,7 @@ def extract(args: argparse.Namespace) -> int:
         capture_output=True,
         text=True,
     ).stdout
-    data = from_xccov(json.loads(raw), args.target, args.repo_root)
+    data = with_uncovered(from_xccov(json.loads(raw), args.target, args.repo_root), args.xcresult, args.repo_root)
     Path(args.out).write_text(json.dumps(data, indent=2, sort_keys=True), encoding="utf-8")
     print(f"wrote {len(data['files'])} files to {args.out}")
     return 0

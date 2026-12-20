@@ -1,6 +1,8 @@
+import json
+import subprocess
 import unittest
 
-from coverage_gate import evaluate, from_xccov, percent
+from coverage_gate import evaluate, from_xccov, percent, uncovered_lines, with_uncovered
 
 RULES = {"minTotalPercent": 80, "minChangedFilePercent": 70, "maxDropPercentPoints": 0}
 
@@ -34,6 +36,40 @@ class XccovTests(unittest.TestCase):
     def test_missing_target_fails(self):
         with self.assertRaises(SystemExit):
             from_xccov({"targets": []}, "App.app", "/r")
+
+
+class UncoveredLineTests(unittest.TestCase):
+    def run_with(self, stdout: str, returncode: int = 0):
+        calls = []
+
+        def run(command, **_):
+            calls.append(command)
+            return subprocess.CompletedProcess(command, returncode, stdout=stdout)
+
+        return run, calls
+
+    def test_lists_executable_lines_that_never_ran(self):
+        lines = [
+            {"line": 3, "isExecutable": True, "executionCount": 0},
+            {"line": 1, "isExecutable": True, "executionCount": 2},
+            {"line": 2, "isExecutable": False},
+        ]
+        run, calls = self.run_with(json.dumps({"/r/App/A.swift": lines}))
+        self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [3])
+        self.assertEqual(calls[0][-1], "u.xcresult")
+
+    def test_a_failed_lookup_lists_nothing(self):
+        run, _ = self.run_with("", returncode=1)
+        self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [])
+
+    def test_only_partly_covered_files_are_looked_up(self):
+        run, calls = self.run_with(json.dumps({"/r/App/B": [{"line": 7, "isExecutable": True, "executionCount": 0}]}))
+        result = with_uncovered(data(App__A=(4, 4), App__B=(3, 4)), "u.xcresult", "/r", run)
+        self.assertEqual(result["files"]["App/B"]["uncovered"], [7])
+        self.assertNotIn("uncovered", result["files"]["App/A"])
+        self.assertEqual(len(calls), 1)
+        _, lines = evaluate(result, None, ["App/B"], RULES)
+        self.assertIn("changed App/B: 75.00% (minimum 70%, uncovered lines 7)", lines)
 
 
 class EvaluateTests(unittest.TestCase):
