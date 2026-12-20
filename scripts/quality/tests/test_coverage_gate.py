@@ -1,6 +1,9 @@
+import json
+import subprocess
 import unittest
+from unittest import mock
 
-from coverage_gate import evaluate, from_xccov, percent
+from coverage_gate import evaluate, from_xccov, percent, uncovered_lines, with_uncovered
 
 RULES = {"minTotalPercent": 80, "minChangedFilePercent": 70, "maxDropPercentPoints": 0}
 
@@ -34,6 +37,57 @@ class XccovTests(unittest.TestCase):
     def test_missing_target_fails(self):
         with self.assertRaises(SystemExit):
             from_xccov({"targets": []}, "App.app", "/r")
+
+
+class UncoveredLineTests(unittest.TestCase):
+    def run_with(self, stdout: str, returncode: int = 0):
+        calls = []
+
+        def run(command, **_):
+            calls.append(command)
+            return subprocess.CompletedProcess(command, returncode, stdout=stdout, stderr="boom")
+
+        return run, calls
+
+    def test_lists_executable_lines_that_never_ran(self):
+        lines = [
+            {"line": 3, "isExecutable": True, "executionCount": 0},
+            {"line": 1, "isExecutable": True, "executionCount": 2},
+            {"line": 2, "isExecutable": False},
+            {"line": 5, "isExecutable": True, "executionCount": 4, "subranges": [{"column": 9, "executionCount": 0}]},
+            {"line": 6, "isExecutable": True, "executionCount": 4, "subranges": [{"column": 9, "executionCount": 1}]},
+        ]
+        run, calls = self.run_with(json.dumps({"/r/App/A.swift": lines}))
+        self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [3, 5])
+        self.assertEqual(calls[0][-1], "u.xcresult")
+
+    def test_a_failed_lookup_lists_nothing_and_says_why(self):
+        run, _ = self.run_with("", returncode=1)
+        with mock.patch("builtins.print") as printed:
+            self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [])
+        self.assertIn("could not read line coverage of /r/App/A.swift", printed.call_args[0][0])
+
+    def test_lines_keyed_by_another_path_are_still_read(self):
+        run, _ = self.run_with(
+            json.dumps({"/private/r/App/A.swift": [{"line": 4, "isExecutable": True, "executionCount": 0}]})
+        )
+        self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [4])
+
+    def test_only_partly_covered_files_are_looked_up(self):
+        run, calls = self.run_with(json.dumps([{"line": 7, "isExecutable": True, "executionCount": 0}]))
+        report = {
+            "targets": [
+                {"name": "App.app", "files": [{"path": "/r/App/A"}, {"path": "/r/App/B"}]},
+                {"name": "Other", "files": [{"path": "/r/App/C"}]},
+            ]
+        }
+        current = {"target": "App.app", **data(App__A=(4, 4), App__B=(3, 4))}
+        result = with_uncovered(current, report, "/r", "u.xcresult", run)
+        self.assertEqual(result["files"]["App/B"]["uncovered"], [7])
+        self.assertNotIn("uncovered", result["files"]["App/A"])
+        self.assertEqual(calls, [["xcrun", "xccov", "view", "--archive", "--file", "/r/App/B", "--json", "u.xcresult"]])
+        _, lines = evaluate(result, None, ["App/B"], RULES)
+        self.assertIn("changed App/B: 75.00% (minimum 70%, uncovered lines 7)", lines)
 
 
 class EvaluateTests(unittest.TestCase):

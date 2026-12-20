@@ -31,6 +31,38 @@ def from_xccov(report: dict, target: str, repo_root: str) -> dict:
     return {"target": target, "files": files}
 
 
+def uncovered_lines(xcresult: str, path: str, run=subprocess.run) -> list[int]:
+    result = run(
+        ["xcrun", "xccov", "view", "--archive", "--file", path, "--json", xcresult],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        print(f"could not read line coverage of {path}: {result.stderr.strip()}")
+        return []
+    found = json.loads(result.stdout)
+    lines = found.get(path) or next(iter(found.values()), []) if isinstance(found, dict) else found
+    return sorted(line["line"] for line in lines if line.get("isExecutable") and not_run(line))
+
+
+def not_run(line: dict) -> bool:
+    parts = line.get("subranges") or []
+    return line.get("executionCount") == 0 or any(part.get("executionCount") == 0 for part in parts)
+
+
+def with_uncovered(data: dict, report: dict, repo_root: str, xcresult: str, run=subprocess.run) -> dict:
+    sources = {
+        relative(entry["path"], repo_root): entry["path"]
+        for target in report.get("targets", [])
+        if target.get("name") == data["target"]
+        for entry in target.get("files", [])
+    }
+    for path, entry in data["files"].items():
+        if entry["covered"] < entry["executable"]:
+            entry["uncovered"] = uncovered_lines(xcresult, sources[path], run)
+    return data
+
+
 def totals(data: dict) -> tuple[int, int]:
     covered = sum(f["covered"] for f in data["files"].values())
     executable = sum(f["executable"] for f in data["files"].values())
@@ -52,7 +84,9 @@ def floor_errors(current: dict, changed: list[str], rules: dict, lines: list[str
         errors.append(f"total coverage {total:.2f}% is below {rules['minTotalPercent']}%")
     for path in sorted(p for p in changed if p in current["files"]):
         value = file_percent(current, path)
-        lines.append(f"changed {path}: {value:.2f}% (minimum {rules['minChangedFilePercent']}%)")
+        missing = current["files"][path].get("uncovered")
+        detail = f", uncovered lines {', '.join(map(str, missing))}" if missing else ""
+        lines.append(f"changed {path}: {value:.2f}% (minimum {rules['minChangedFilePercent']}%{detail})")
         if value < rules["minChangedFilePercent"]:
             errors.append(f"{path} is {value:.2f}% covered, below {rules['minChangedFilePercent']}%")
     return errors
@@ -101,7 +135,9 @@ def extract(args: argparse.Namespace) -> int:
         capture_output=True,
         text=True,
     ).stdout
-    data = from_xccov(json.loads(raw), args.target, args.repo_root)
+    report = json.loads(raw)
+    data = from_xccov(report, args.target, args.repo_root)
+    data = with_uncovered(data, report, args.repo_root, args.xcresult)
     Path(args.out).write_text(json.dumps(data, indent=2, sort_keys=True), encoding="utf-8")
     print(f"wrote {len(data['files'])} files to {args.out}")
     return 0
