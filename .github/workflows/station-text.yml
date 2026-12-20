@@ -84,7 +84,7 @@ jobs:
           read -r -a ids <<< "$STATIONS"
           python scripts/data/text_run.py --data data --out data/text --mode "$MODE" --max-usd "$MAX_USD" \
             --report build/text-report.md --prompts build/text-prompts --stations "${ids[@]}"
-          cat build/text-report.md >> "$GITHUB_STEP_SUMMARY"
+          tee -a "$GITHUB_STEP_SUMMARY" < build/text-report.md
       - name: Commit to the branch
         env:
           BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
