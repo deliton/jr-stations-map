@@ -1,4 +1,4 @@
-from wikidata import qid, run_query, sort_key, value
+from wikidata import current, qid, run_query, sort_key, value
 
 LINE_BATCH = 150
 STATION_BATCH = 300
@@ -13,6 +13,7 @@ def adjacency_query(stations: list[str]) -> str:
   {station_values(stations)}
   ?s p:P197 ?statement .
   ?statement ps:P197 ?adjacent .
+  {current("?statement")}
   OPTIONAL {{ ?statement pq:P81 ?line }}
 }}"""
 
@@ -20,7 +21,9 @@ def adjacency_query(stations: list[str]) -> str:
 def station_lines_query(stations: list[str]) -> str:
     return f"""SELECT ?s ?line WHERE {{
   {station_values(stations)}
-  ?s wdt:P81 ?line .
+  ?s p:P81 ?statement .
+  ?statement ps:P81 ?line .
+  {current("?statement")}
 }}"""
 
 
@@ -34,6 +37,7 @@ def codes_query(stations: list[str]) -> str:
   {station_values(stations)}
   ?s p:P296 ?statement .
   ?statement ps:P296 ?code .
+  {current("?statement")}
   OPTIONAL {{ ?statement pq:P81 ?line }}
   OPTIONAL {{ ?statement pq:P137 ?codeOperator }}
   OPTIONAL {{ ?statement pq:P31 ?kind }}
