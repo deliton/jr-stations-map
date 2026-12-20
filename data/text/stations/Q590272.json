@@ -2,8 +2,8 @@
  "station_id": "Q590272",
  "name_ja": "西明石駅",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -696,9 +696,148 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "西明石駅は兵庫県明石市にあるJR西日本の駅で、山陽新幹線と在来線の山陽本線（JR神戸線）が乗り入れ、両線の接続駅となっている。明石市の駅では利用者数が2番目に多い。",
+  "en": "Nishi-Akashi Station is a station in Akashi, Hyōgo Prefecture, operated by JR West. The San'yō Shinkansen and the conventional San'yō Main Line (JR Kōbe Line) serve the station, making it a connecting station for both lines. It has the second-highest number of passengers among stations in Akashi City.",
+  "quotes": [
+   "西明石駅（にしあかしえき）は、兵庫県明石市小久保二丁目にある、西日本旅客鉄道（JR西日本）の駅である。",
+   "山陽新幹線、在来線の山陽本線（JR神戸線）の2路線が乗入れており、両線の接続駅となっている。",
+   "明石市にある駅では2番目に利用者数が多く、明石駅と同様に隣接する神戸市西区民の利用者も多い。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1919,
+   "ja": "明石郡明石町が市制施行し、明石市となる。",
+   "en": "Akashi-chō in Akashi-gun becomes the city of Akashi.",
+   "quote": "1919年（大正8年）11月1日 - 明石郡明石町が市制施行して明石市となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1930,
+   "ja": "鉄道省の「明石操車場」として開設される。",
+   "en": "Opened as the \"Akashi Marshalling Yard\" of the Railway Ministry.",
+   "quote": "1930年（昭和5年）3月25日：鉄道省の「明石操車場」として開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "駅に格上げされ「西明石駅」となる。当初は旅客営業のみ。",
+   "en": "Upgraded to a station and named \"Nishi-Akashi Station.\" Initially handled passenger service only.",
+   "quote": "4月1日：駅に格上げされる形で「西明石駅」となる。当時は川崎航空機工業社員専用として駅舎があった。旅客営業のみ。",
+   "source": "S1"
+  },
+  {
+   "year": 1946,
+   "ja": "一般旅客用駅として開設される。",
+   "en": "Opened as a station for general passengers.",
+   "quote": "1946年（昭和21年）4月1日：一般旅客用駅として開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "京都駅との間で新快速の運行を開始する。当初は6往復。",
+   "en": "Begins operating Shin-Kaisoku services with Kyoto Station. Initially 6 round trips.",
+   "quote": "1970年（昭和45年）10月1日：京都駅 - 当駅間で新快速の運行を開始する（当初は6往復）。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "山陽新幹線の新大阪駅 - 岡山駅間開通により、新幹線の駅が開設される。",
+   "en": "With the opening of the San'yō Shinkansen between Shin-Ōsaka and Okayama stations, a Shinkansen station is opened.",
+   "quote": "1972年（昭和47年）3月15日：山陽新幹線新大阪駅 - 岡山駅間開通により、新幹線の駅が開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "西明石駅列車脱線事故が発生する。",
+   "en": "The Nishi-Akashi Station train derailment accident occurs.",
+   "quote": "10月19日：西明石駅列車脱線事故が発生。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、JR西日本の駅となる。",
+   "en": "Becomes a JR West station following the privatization and division of Japanese National Railways.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "阪神・淡路大震災により営業を休止する。",
+   "en": "Suspends operations due to the Great Hanshin-Awaji Earthquake.",
+   "quote": "1月17日：阪神・淡路大震災により営業休止。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "Becomes possible to use the IC card \"ICOCA.\"",
+   "quote": "11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "特急の停車が始まり、在来線では初めての定期運転特急停車駅となる。",
+   "en": "Limited express trains begin stopping, becoming the first station on a conventional line to be a regular limited express stop.",
+   "quote": "2019年（平成31年）3月16日：新設された特急「らくラクはりま」及び「はまかぜ5号」と「スーパーはくと13号」が停車するようになり、在来線では初めて定期運転特急停車駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "新駅舎が完成し南口が新設される。西口は中央口に改称される。",
+   "en": "A new station building is completed, and the South Exit is newly established. The West Exit is renamed the Central Exit.",
+   "quote": "2026年（令和8年）6月26日：六甲バター工場→名鉄協商パーキング跡地に新駅舎が完成し、南口が新設される。それまでの西口を中央口に改称し、プリコ西明石南館がグランドオープン。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "吉田王塚古墳",
+   "name_en": "Kitchizuka Kofun",
+   "ja": "西明石駅の西口・東口北出口の周辺に挙げられている古墳。",
+   "en": "A burial mound listed in the surroundings of the West Exit and East Exit North Exit of Nishi-Akashi Station.",
+   "quote": "吉田王塚古墳",
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "新快速",
+   "reading": "しんかいそく",
+   "term_en": "Shin-Kaisoku",
+   "ja": "1970年に京都駅 - 西明石駅間で運行を開始した列車。",
+   "en": "A train service that began operating between Kyoto Station and Nishi-Akashi Station in 1970.",
+   "quote": "1970年（昭和45年）10月1日：京都駅 - 当駅間で新快速の運行を開始する（当初は6往復）。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "複々線",
+   "reading": "ふくふくせん",
+   "term_en": "Fukufukusen",
+   "ja": "草津駅から当駅までの区間で、日本最長の複々線区間とされる。",
+   "en": "The section from Kusatsu Station to this station, said to be the longest multiple-track section in Japan.",
+   "quote": "東海道本線（琵琶湖線）の草津駅（滋賀県草津市）から始まる複々線は当駅までであり、これは日本最長（約120km）の複々線区間である。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "JR神戸線",
+   "reading": "じぇいあーるこうべせん",
+   "term_en": "JR Kōbe Line",
+   "ja": "山陽本線の路線愛称で、在来線の当駅もこの区間に含まれる。",
+   "en": "The route nickname for the San'yō Main Line; the conventional line at this station is also included in this section.",
+   "quote": "在来線はアーバンネットワークエリア内であり、「JR神戸線」の路線愛称設定区間に含まれている。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "ICOCA",
+   "reading": "あいこか",
+   "term_en": "ICOCA",
+   "ja": "ICカードの名称で、2003年11月から当駅で利用が可能となった。",
+   "en": "The name of an IC card, which became usable at this station from November 2003.",
+   "quote": "11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  }
+ ],
  "dropped": []
 }

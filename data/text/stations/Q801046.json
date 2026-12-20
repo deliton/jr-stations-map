@@ -2,8 +2,8 @@
  "station_id": "Q801046",
  "name_ja": "京都駅",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -1117,9 +1117,168 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": []
+ "about": {
+  "ja": "京都駅は、京都府京都市下京区にある、JR西日本・JR東海・近鉄・京都市営地下鉄の駅です。京都府内では唯一の新幹線停車駅です。京都市の玄関口であり、観光の拠点となっているターミナル駅です。",
+  "en": "Kyoto Station is a station of JR West, JR Central, Kintetsu, and the Kyoto Municipal Subway, located in Shimogyō Ward, Kyoto City, Kyoto Prefecture. It is the only Shinkansen stop within Kyoto Prefecture. It is the gateway to Kyoto City and a terminal station that serves as a base for sightseeing.",
+  "quotes": [
+   "京都駅（きょうとえき）は、京都府京都市下京区にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）・京都市交通局（京都市営地下鉄）の駅。",
+   "京都府内では唯一の新幹線停車駅である。",
+   "京都市の玄関口であり、観光の拠点となっているターミナル駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1877,
+   "ja": "京都停車場（京都駅）が開業し、明治天皇を迎えて鉄道開業式が行われた。",
+   "en": "Kyoto Teishajō (Kyoto Station) opened, and a railway opening ceremony was held with the attendance of Emperor Meiji.",
+   "quote": "2月5日：京都停車場（京都駅）が開業。これに伴い大宮通仮停車場を廃止。明治天皇を迎えて鉄道開業式を挙行。",
+   "source": "S1"
+  },
+  {
+   "year": 1895,
+   "ja": "奈良鉄道（現在の奈良線）が京都駅と伏見駅の間を開業させて乗り入れた。",
+   "en": "The Nara Railway (present-day Nara Line) opened and began operating through services between Kyoto Station and Fushimi Station.",
+   "quote": "1895年（明治28年）9月5日：奈良鉄道（現在の奈良線）が当駅 - 伏見駅間を開業させて乗り入れ。",
+   "source": "S1"
+  },
+  {
+   "year": 1897,
+   "ja": "京都鉄道（現在の山陰本線）が大宮駅から延伸して当駅に乗り入れた。",
+   "en": "The Kyoto Railway (present-day San'in Main Line) extended from Ōmiya Station and began operating into this station.",
+   "quote": "11月16日：京都鉄道（現在の山陰本線）が大宮駅（のちに廃止）から延伸して当駅に乗り入れ。",
+   "source": "S1"
+  },
+  {
+   "year": 1912,
+   "ja": "京都市電烏丸線が開業した。",
+   "en": "The Kyoto Municipal Tram Karasuma Line opened.",
+   "quote": "1912年（明治45年）6月11日：京都市電烏丸線が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1921,
+   "ja": "新逢坂山トンネルの完成により、馬場駅と京都駅の間が新線に切り替えられた。",
+   "en": "With the completion of the Shin-Ōsakayama Tunnel, the section between Baba Station and Kyoto Station was switched to a new line.",
+   "quote": "1921年（大正10年）8月1日：新逢坂山トンネルの完成により、馬場駅（現在の膳所駅） - 当駅間を新線に切り替える。",
+   "source": "S1"
+  },
+  {
+   "year": 1950,
+   "ja": "駅構内の食堂からの出火により、駅舎が全焼した。",
+   "en": "The station building was completely destroyed by fire originating from the station's in-house cafeteria.",
+   "quote": "1950年（昭和25年）11月18日：駅構内の食堂からアイロンの不始末により出火し、駅舎が全焼。",
+   "source": "S1"
+  },
+  {
+   "year": 1964,
+   "ja": "東海道新幹線の京都駅が開業した。",
+   "en": "The Kyoto Station of the Tōkaidō Shinkansen opened.",
+   "quote": "1964年（昭和39年）10月1日：東海道新幹線の京都駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1974,
+   "ja": "湖西線（山科駅 - 近江塩津駅間）が開業した。",
+   "en": "The Kosei Line (between Yamashina Station and Ōmi-Shiotsu Station) opened.",
+   "quote": "1974年（昭和49年）7月20日：湖西線（山科駅 - 近江塩津駅間）が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1981,
+   "ja": "京都市営地下鉄烏丸線の開通と同時に地下鉄京都駅が開業した。",
+   "en": "Kyoto Station on the Kyoto Municipal Subway opened at the same time as the Karasuma Line of the Kyoto Municipal Subway opened.",
+   "quote": "1981年（昭和56年）5月29日：京都市営地下鉄烏丸線の当駅 - 北大路駅間の開通と同時に地下鉄京都駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄の分割民営化に伴い、新幹線部分はJR東海、在来線部分はJR西日本が継承した。",
+   "en": "With the division and privatization of JNR, the Shinkansen sections were taken over by JR Central and the conventional line sections were taken over by JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、新幹線部分を東海旅客鉄道（JR東海）、在来線部分を西日本旅客鉄道（JR西日本）が継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "4代目駅舎となる京都駅ビルが全面開業した。",
+   "en": "The Kyoto Station Building, the fourth station building, fully opened.",
+   "quote": "9月11日：京都駅ビルが全面開業。ジェイアール京都伊勢丹が開業。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "西本願寺",
+   "name_en": "Nishi Hongan-ji",
+   "ja": "浄土真宗本願寺派の本山である寺院です。",
+   "en": "A temple that is the head temple of the Jōdo Shinshū Hongan-ji sect.",
+   "quote": "西本願寺（龍谷山本願寺） - 浄土真宗本願寺派の本山。",
+   "source": "S1"
+  },
+  {
+   "name_ja": "東本願寺",
+   "name_en": "Higashi Hongan-ji",
+   "ja": "真宗大谷派の本山である寺院です。",
+   "en": "A temple that is the head temple of the Shinshū Ōtani sect.",
+   "quote": "東本願寺（真宗本廟） - 真宗大谷派の本山。",
+   "source": "S1"
+  },
+  {
+   "name_ja": "東寺",
+   "name_en": "Tō-ji",
+   "ja": "京都駅の南側、八条口付近にある東寺真言宗の総本山です。",
+   "en": "Located near the Hachijō Exit on the south side of Kyoto Station, this is the head temple of the Tōji Shingon sect.",
+   "quote": "東寺（教王護国寺） - 東寺真言宗の総本山。",
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "通過式",
+   "reading": "つうかしき",
+   "term_en": "Through-type station (tsūkashiki)",
+   "ja": "列車が駅に止まらず通り抜ける構造の駅のことです。",
+   "en": "A station structure in which trains pass through without stopping.",
+   "quote": "通過式の構造を持っていたが、数年間は終着駅として機能した。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "超特急",
+   "reading": "ちょうとっきゅう",
+   "term_en": "Super express (chōtokkyū)",
+   "ja": "新幹線の速達種別で、ひかり号のことです。",
+   "en": "A high-speed Shinkansen service category, referring to the Hikari train.",
+   "quote": "また、新幹線の速達種別である超特急（ひかり号）は京都駅を通過する計画だったが",
+   "source": "S1"
+  },
+  {
+   "term_ja": "高架化",
+   "reading": "こうかか",
+   "term_en": "Elevation (kōkaka)",
+   "ja": "線路を高い位置に架けて、ホームを地上より高くすることです。",
+   "en": "Raising the tracks onto an elevated structure so that the platforms are higher than ground level.",
+   "quote": "東海道新幹線の建設時に国鉄の要請を受けて駅を高架化し、現在のように新幹線駅の真下にホームが設けられる構造となった。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "仮設駅",
+   "reading": "かせつえき",
+   "term_en": "Temporary station (kasetsu-eki)",
+   "ja": "一時的に設けられた駅のことです。",
+   "en": "A station set up for a temporary period.",
+   "quote": "当面は仮設駅として、現在地に地上で京都駅南側に駅を建設した。",
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "quote not in source",
+   "item": {
+    "name": "京都タワー",
+    "text": "京都駅の北側、烏丸口付近にある名所です。",
+    "quote": "京都タワー",
+    "source": "S1"
+   }
+  }
+ ]
 }

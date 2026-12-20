@@ -2,8 +2,8 @@
  "station_id": "Q1151274",
  "name_ja": "函館駅",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -1794,9 +1794,150 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": []
+ "about": {
+  "ja": "函館駅は北海道函館市若松町にあるJR北海道函館本線の駅である。1902年に北海道鉄道の函館駅（初代）として開業し、青函連絡船との接続を図る駅として発展してきた。函館駅前交差点は国道の起点になっている。",
+  "en": "Hakodate Station is a station on the JR Hokkaido Hakodate Main Line, located in Wakamatsu-chō, Hakodate, Hokkaido. It opened in 1902 as the first Hakodate Station of the Hokkaido Railway and developed as a station connected with the Seikan ferry. The Hakodate-ekimae intersection serves as the starting point of a national highway.",
+  "quotes": [
+   "函館駅（はこだてえき）は、北海道函館市若松町にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+   "函館駅前交差点は、国道5号・国道278号・国道279号・国道338号の起点になっている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1902,
+   "ja": "北海道鉄道の函館駅（初代）が開業。",
+   "en": "The first Hakodate Station of the Hokkaido Railway opens.",
+   "quote": "1902年（明治35年）12月10日：北海道鉄道の函館駅（初代）が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1904,
+   "ja": "函館駅（2代目）が開業し、初代の函館駅は亀田駅と改称。",
+   "en": "The second Hakodate Station opens, and the first Hakodate Station is renamed Kameda Station.",
+   "quote": "7月1日：函館駅（2代目）が開業（一般駅）。なお、初代の函館駅は亀田駅と改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1908,
+   "ja": "青函連絡船が開設され、比羅夫丸が就航。",
+   "en": "The Seikan ferry service is established, with the Hirao Maru entering service.",
+   "quote": "3月7日：帝国鉄道庁直営の青函連絡航路（青函連絡船）が開設され、比羅夫丸が就航。",
+   "source": "S1"
+  },
+  {
+   "year": 1913,
+   "ja": "函館大火により駅舎が類焼。",
+   "en": "The station building is destroyed by spread of the Hakodate Fire.",
+   "quote": "1913年（大正2年）5月4日：函館大火により駅舎が類焼。",
+   "source": "S1"
+  },
+  {
+   "year": 1922,
+   "ja": "函館区が市制施行し函館市となる。",
+   "en": "Hakodate Ward gains city status and becomes Hakodate City.",
+   "quote": "1922年（大正11年）：函館区が市制施行し函館市となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1945,
+   "ja": "米海軍機動部隊の攻撃を受け、駅構内などに被災。",
+   "en": "The station premises and other areas are damaged by an attack from a U.S. Navy task force.",
+   "quote": "7月14日：米海軍機動部隊の攻撃を受け、3番線起点や桟橋待合室などに被災、防空壕内の鉄道郵便局員ら25名が死亡。",
+   "source": "S1"
+  },
+  {
+   "year": 1954,
+   "ja": "洞爺丸事故が発生。",
+   "en": "The Toya Maru disaster occurs.",
+   "quote": "1954年（昭和29年）9月26日：洞爺丸事故が発生。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR北海道・JR貨物の駅となる。",
+   "en": "Following the privatization and division of Japanese National Railways, the station becomes a station of JR Hokkaido and JR Freight.",
+   "quote": "4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1988,
+   "ja": "青函トンネル開通に伴い青函連絡船が廃止され、北海道と本州を結ぶ列車が当駅にも発着するようになる。",
+   "en": "With the opening of the Seikan Tunnel, the Seikan ferry service is discontinued, and trains connecting Hokkaido and Honshu begin arriving at and departing from this station as well.",
+   "quote": "3月13日：青函トンネル開通に伴い、青函連絡船廃止。函館本線の当駅 - 五稜郭駅間が電化（交流20,000V・50Hz）。これに伴い、開業以来初めて北海道と本州とを結ぶ列車が青函連絡船に代わり当駅にも発着するようになった。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "北海道新幹線開業に伴い、はこだてライナーの運行が始まる。",
+   "en": "With the opening of the Hokkaido Shinkansen, the Hakodate Liner service begins.",
+   "quote": "3月26日：北海道新幹線開業に伴い、はこだてライナー運行開始。これに伴い新函館北斗駅方面への電車運行が開始された。また五稜郭駅を経由して当駅に乗り入れていた江差線が道南いさりび鉄道による道南いさりび鉄道線となり、これに伴い、当駅から本州方面へ直通する定期旅客列車は無くなり、再び道内完結列車のみの発着となった。",
+   "source": "S1"
+  },
+  {
+   "year": 2024,
+   "ja": "ICカード「Kitaca」の利用が可能となる。",
+   "en": "IC card \"Kitaca\" becomes usable.",
+   "quote": "2024年（令和6年）3月16日：ICカード「Kitaca」の利用が可能となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "金森赤レンガ倉庫",
+   "name_en": "Kanemori Red Brick Warehouse",
+   "ja": "函館駅から車で約5分の場所にある倉庫。",
+   "en": "A warehouse located about 5 minutes by car from Hakodate Station.",
+   "quote": "金森赤レンガ倉庫まで車で約5分、函館山ロープウェイ山麓駅まで車で約7分、市電「十字街」下車後徒歩約10分、旧函館区公会堂まで車で約10分、市電「末広町」下車後徒歩約7分、五稜郭まで車で約15分、市電「五稜郭公園前」下車後徒歩約18分、湯の川温泉まで市電利用（「湯の川」下車）で約31分となっている。",
+   "source": "S1"
+  },
+  {
+   "name_ja": "五稜郭",
+   "name_en": "Goryōkaku",
+   "ja": "函館駅から車で約15分の場所にある。",
+   "en": "Located about 15 minutes by car from Hakodate Station.",
+   "quote": "金森赤レンガ倉庫まで車で約5分、函館山ロープウェイ山麓駅まで車で約7分、市電「十字街」下車後徒歩約10分、旧函館区公会堂まで車で約10分、市電「末広町」下車後徒歩約7分、五稜郭まで車で約15分、市電「五稜郭公園前」下車後徒歩約18分、湯の川温泉まで市電利用（「湯の川」下車）で約31分となっている。",
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "専用線",
+   "reading": "せんようせん",
+   "term_en": "senyōsen",
+   "ja": "特定の企業や施設のために敷設された鉄道の線路。",
+   "en": "A railway line laid for a specific company or facility.",
+   "quote": "1912年（大正元年）：北海瓦斯会社（現・北海道ガス）函館工場開設に伴い専用線敷設。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "艀",
+   "reading": "はしけ",
+   "term_en": "itadori (艀)",
+   "ja": "港で船と陸の間の荷物や人を運ぶ小型の船。",
+   "en": "A small boat that carries cargo and people between ships and land at a port.",
+   "quote": "11月：構内岸壁に艀用桟橋と荷揚場設置。桟橋待合所設置。",
+   "source": "S1"
+  },
+  {
+   "term_ja": "鉄道国有法",
+   "reading": "てつどうこくゆうほう",
+   "term_en": "Tetsudō Kokuyū Hō (Railway Nationalization Act)",
+   "ja": "私鉄の路線を国が買収して国有化するための法律。",
+   "en": "A law for the government to purchase privately operated railway lines and nationalize them.",
+   "quote": "7月1日：鉄道国有法（国有化）により、帝国鉄道庁（国有鉄道）の駅となる。",
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "name not in quote",
+   "item": {
+    "name": "函館市青函連絡船記念館（摩周丸）",
+    "text": "若松埠頭に設置された青函連絡船の記念館で、旧第2岸壁に摩周丸が置かれている。",
+    "quote": "函館市青函連絡船記念館摩周丸がある若松埠頭は旧第2岸壁に摩周丸が設置されているほか、摩周丸を囲うように新たなクルーズ客船の専用岸壁を設置・整備しており、連絡船乗り場の跡地を活用した専用の旅客ターミナル「函館クルーズターミナル」と共に2022年（令和4年）から供用している。",
+    "source": "S1"
+   }
+  }
+ ]
 }

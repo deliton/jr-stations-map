@@ -2,8 +2,8 @@
  "station_id": "Q1155118",
  "name_ja": "明石駅",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -741,9 +741,149 @@
    "source": "S2"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": []
+ "about": {
+  "ja": "明石駅は、兵庫県明石市大明石町一丁目にあるJR西日本山陽本線の駅で、駅番号はJR-A73です。駅周辺は明石市の中心街です。",
+  "en": "Akashi Station is a station on the JR West San'yō Main Line, located at 1-chome, Ōmeishichō, Akashi City, Hyōgo Prefecture, with station number JR-A73. The area around the station is the central district of Akashi City.",
+  "quotes": [
+   "明石駅（あかしえき）は、兵庫県明石市大明石町一丁目にある西日本旅客鉄道（JR西日本）の山陽本線の駅であり、駅番号はJR-A73が割り当てられている。",
+   "駅周辺は明石市の中心街である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1888,
+   "ja": "山陽鉄道の兵庫－明石間の開通と同時に開業し、旅客と貨物の取り扱いを始めた。",
+   "en": "Opened together with the opening of the Hyōgo–Akashi section of the Sanyo Railway, beginning handling of passengers and freight.",
+   "quote": "11月1日：山陽鉄道の兵庫駅 - 当駅間の開通と同時に開業。旅客・貨物の取り扱いを開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1889,
+   "ja": "町村制の施行により、明石郡明石町が発足した。",
+   "en": "With the enforcement of the town and village system, Akashi Town in Akashi District was established.",
+   "quote": "1889年（明治22年）4月1日 - 町村制の施行により、明石西本町・明石東本町・明石中町・明石西魚町・明石東魚町・明石材木町・明石樽屋町・明石細工町・明石相生町・明石鍛冶屋町・明石船町・明石戎町・明石新浜・明石西新町・当津村・王子村・大明石村・大蔵谷村の区域をもって明石郡明石町が発足。",
+   "source": "S2"
+  },
+  {
+   "year": 1906,
+   "ja": "山陽鉄道の国有化により、官設鉄道の駅となった。",
+   "en": "With the nationalization of the Sanyo Railway, it became a station of the government-operated railway.",
+   "quote": "1906年（明治39年）12月1日：山陽鉄道の国有化により官設鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1917,
+   "ja": "兵庫電気軌道の兵庫－明石間の完成時に、明石駅前駅として開業した。",
+   "en": "Upon completion of the Hyōgo–Akashi section of the Hyogo Electric Railway, it opened as Akashi-ekimae Station.",
+   "quote": "1917年（大正6年）4月12日：兵庫電気軌道の兵庫 - 明石間完成時に、明石駅前駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1919,
+   "ja": "明石郡明石町が市制を施行し、明石市となった。",
+   "en": "Akashi Town in Akashi District became a city and was renamed Akashi City.",
+   "quote": "1919年（大正8年）11月1日 - 明石郡明石町が市制施行して明石市となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1931,
+   "ja": "明石駅前駅と明石駅の間が廃止され、駅が統合された。",
+   "en": "Akashi-ekimae Station and Akashi Station were separated by abolition, and the stations were consolidated.",
+   "quote": "1931年（昭和6年）12月22日：明石駅前駅 - 明石駅間を廃止。翌日に大蔵谷駅 - 明石駅前間の軌道を移設し、駅を統合した。",
+   "source": "S1"
+  },
+  {
+   "year": 1964,
+   "ja": "下り線が高架化され、旧駅から西に約160ｍ移転して高架駅が営業を始めた。",
+   "en": "When the down line was elevated, the elevated station opened about 160 m west of the old station site.",
+   "quote": "6月28日：下り線が高架化。旧駅から西に約160ｍ移転され、高架駅が営業開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄の分割民営化により、JR西日本の駅となった。",
+   "en": "With the privatization and division of Japanese National Railways, it became a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "阪神・淡路大震災により営業を休止した。",
+   "en": "Operations were suspended due to the Great Hanshin-Awaji Earthquake.",
+   "quote": "1月17日：阪神・淡路大震災により営業休止。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」が利用可能になった。",
+   "en": "The IC card \"ICOCA\" became usable.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "駅前商業施設「ピオレ明石」が全面リニューアルオープンした。",
+   "en": "The station-front commercial facility \"Piole Akashi\" reopened after a complete renewal.",
+   "quote": "2016年（平成28年）2月26日：駅前商業施設「ピオレ明石」が全面リニューアルオープン。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "3番乗り場に昇降式ホーム柵が設置され、供用を開始した。",
+   "en": "Elevating platform gates were installed at Platform 3 and began service.",
+   "quote": "2月1日：3番乗り場に昇降式ホーム柵が設置され、供用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "明石城跡",
+   "name_en": "Akashi Castle Ruins",
+   "ja": "駅の北側にある城の跡。",
+   "en": "The ruins of a castle located on the north side of the station.",
+   "quote": "また駅のすぐ北側には明石城跡があり、各種スポーツ施設がある公園となっている。",
+   "source": "S1"
+  },
+  {
+   "name_ja": "明石市立文化博物館",
+   "name_en": "Akashi City Cultural Museum",
+   "ja": "駅北口方面にある博物館。",
+   "en": "A museum located in the direction of the station's north exit.",
+   "quote": "明石市立文化博物館",
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "駅番号",
+   "reading": "えきばんごう",
+   "term_en": "Station number",
+   "ja": "駅に割り当てられた記号と番号で、明石駅はJR-A73。",
+   "en": "A code of letters and numbers assigned to a station; Akashi Station's is JR-A73.",
+   "quote": "明石駅（あかしえき）は、兵庫県明石市大明石町一丁目にある西日本旅客鉄道（JR西日本）の山陽本線の駅であり、駅番号はJR-A73が割り当てられている。",
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "name not in quote",
+   "item": {
+    "name": "明石公園",
+    "text": "駅の北側にあり、各種スポーツ施設がある公園。",
+    "quote": "また駅のすぐ北側には明石城跡があり、各種スポーツ施設がある公園となっている。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "places",
+   "reason": "quote not in source",
+   "item": {
+    "name": "明石神社",
+    "text": "駅北口方面にある神社。",
+    "quote": "明石神社",
+    "source": "S1"
+   }
+  }
+ ]
 }
