@@ -47,6 +47,14 @@ def operators_query(operators: list[Operator]) -> str:
 }}"""
 
 
+def current(statement: str) -> str:
+    return (
+        f"{statement} wikibase:rank {statement}Rank .\n"
+        f"  FILTER({statement}Rank != wikibase:DeprecatedRank)\n"
+        f"  FILTER NOT EXISTS {{ {statement} pq:P582 {statement}End . FILTER({statement}End <= NOW()) }}"
+    )
+
+
 def stations_query(operator_qid: str) -> str:
     return f"""SELECT ?s (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?kana) AS ?nameKana)
   (SAMPLE(?coord) AS ?location) (MIN(?opened) AS ?openedOn) (SAMPLE(?closed) AS ?closedOn) (SAMPLE(?image) AS ?photo)
@@ -54,8 +62,10 @@ def stations_query(operator_qid: str) -> str:
   (GROUP_CONCAT(DISTINCT ?part; separator="|") AS ?partOf) (SAMPLE(?state) AS ?useState)
   (SAMPLE(?stateName) AS ?useStateName)
 WHERE {{
-  ?s wdt:P137 wd:{operator_qid} ;
+  ?s p:P137 ?operatorStatement ;
      wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
+  ?operatorStatement ps:P137 wd:{operator_qid} .
+  {current("?operatorStatement")}
   OPTIONAL {{ ?s rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }}
   OPTIONAL {{ ?s rdfs:label ?en . FILTER(LANG(?en) = "en") }}
   OPTIONAL {{ ?s wdt:P1814 ?kana }}

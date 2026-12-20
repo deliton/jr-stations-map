@@ -8,7 +8,7 @@ from pathlib import Path
 import dataset
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 SKIPPED_TABLES = ("sqlite_", "station_search")
 
 STATION_COLUMNS = (
@@ -31,6 +31,8 @@ STATION_COLUMNS = (
     "parent_id",
     "use_state",
     "status",
+    "missing_since",
+    "replaced_by",
     "source",
     "license",
 )
@@ -81,6 +83,8 @@ def station_row(station: dict) -> tuple:
         station["parent_id"],
         station["use_state"],
         station["status"],
+        station.get("missing_since"),
+        station.get("replaced_by"),
         "wikidata",
         dataset.STATION_LICENSE,
     )

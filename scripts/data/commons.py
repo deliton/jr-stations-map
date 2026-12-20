@@ -115,11 +115,21 @@ def normalized_names(payload: dict) -> dict[str, str]:
     return {pair["to"].removeprefix("File:"): pair["from"].removeprefix("File:") for pair in pairs}
 
 
+class CommonsError(RuntimeError):
+    pass
+
+
+def checked(payload: dict) -> dict:
+    if "error" in payload or "query" not in payload:
+        raise CommonsError(f"Commons answered without photos: {payload.get('error') or payload}")
+    return payload
+
+
 def fetch_photos(files: list[str], request=request_json) -> dict[str, dict]:
     unique = sorted(set(files))
     found: dict[str, dict] = {}
     for start in range(0, len(unique), BATCH):
-        payload = request(API_URL, batch_params(unique[start : start + BATCH]))
+        payload = checked(request(API_URL, batch_params(unique[start : start + BATCH])))
         renamed = normalized_names(payload)
         for page in payload.get("query", {}).get("pages", []):
             photo = parse_page(page)

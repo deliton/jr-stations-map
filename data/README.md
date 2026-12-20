@@ -21,9 +21,10 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 
 ## How stations are picked
 
-- A station is any Wikidata item with a JR company as operator (P137) that is an instance of railway station (Q55488) or a subclass of it.
+- A station is any Wikidata item with a JR company as operator (P137) that is an instance of railway station (Q55488) or a subclass of it. Only current statements count: a deprecated statement, or one whose end time (P582) has passed, is left out. The same holds for adjacent stations (P197), station codes (P296) and lines (P81).
 - A station item that is part of (P361) another station item in the set gets `parent_id`. Wikidata splits some big stations into one item per company (Kyōto Station, JR West Kyōto Station, JR Central Kyōto Station); the app shows only the item without a parent.
 - `status` comes from the closing date (P3999, P576) and the state of use (P5817): `closed`, `suspended` (not in operation, temporarily closed), `planned` (proposed, under construction) or `open`. The app shows only `open` stations.
+- A station is never deleted. When a station in `stations.json` is no longer returned by Wikidata, its last row is kept with `missing_since` (the refresh date that first missed it) and a status that says why: `merged` with `replaced_by` when the item now redirects to another item, `closed` when it has a closing date or was already closed, `transferred` when its JR operator statement has ended or is deprecated, and `removed` when Wikidata gives no reason. A kept row is not changed again; when Wikidata returns the station later, the fetched row replaces it.
 
 ## Language
 
@@ -43,7 +44,7 @@ Japanese is the base and English is the translation, in every table. Japanese co
 - **Line numbers per line:** a station number goes on a line when its prefix (`JR-A`) appears on at least 3 stations and 10% of that line.
 - **Stations split by company:** a line that lists a company's own item of a big station (JR West Kyōto Station) lists the parent item instead (Kyōto Station), so the station the app shows has its lines.
 - **Ends:** each line stores the names of the first and last stations of its main path (`toward_start_*`, `toward_end_*`), for "方面" signs. Loops have none.
-- **Popular names:** `scripts/data/popular_lines.json` defines each popular name (JR神戸線, JR京都線, 山手線…) as sections of official lines between two stations, with the number prefix that belongs to it. The build finds each section on the official line's graph (plus the Wikidata popular item's own neighbours where one exists), joins the sections and takes the numbers with that prefix. A popular line replaces the Wikidata item of the same name, which usually lists only a few stations. A section with a gap in Wikidata is not built and is listed in `popular_missing.json`.
+- **Popular names:** an end station in `scripts/data/popular_lines.json` whose Wikidata item has been merged into another item is replaced by that item for the build. `scripts/data/popular_lines.json` defines each popular name (JR神戸線, JR京都線, 山手線…) as sections of official lines between two stations, with the number prefix that belongs to it. The build finds each section on the official line's graph (plus the Wikidata popular item's own neighbours where one exists), joins the sections and takes the numbers with that prefix. A popular line replaces the Wikidata item of the same name, which usually lists only a few stations. A section with a gap in Wikidata is not built and is listed in `popular_missing.json`.
 - **Shapes:** a line takes the N02 sections of the same company and kind whose line name matches after `本線` becomes `線` (`山陽本線` and `山陽線`). Lines that N02 names differently (popular names such as 埼京線) take the sections of the same company that lie along their stations. Sections are joined end to end and simplified to about 200 m and 20 m.
 
 ## Attribution
@@ -54,7 +55,7 @@ Japanese is the base and English is the translation, in every table. Japanese co
 
 ## Refreshing
 
-The **Data refresh** workflow runs on the 1st of every month and on demand. It fetches Wikidata (one SPARQL query per company) and Commons (50 files per request), compares the result with these files by station ID, and opens a pull request when anything changed. On a pull request, the `data:refresh` label runs the same refresh and commits the result to that branch.
+The **Data refresh** workflow runs on the 1st of every month and on demand. It fetches Wikidata (one SPARQL query per company) and Commons (50 files per request), compares the result with these files by station ID, and opens a pull request when anything changed. The run stops without writing anything when Commons answers a request with an error instead of photos, or when more than 5% of a company's stations (`--max-loss`) are missing from Wikidata with no merge, closure or transfer to explain it, which is what an empty answer or a vandalised operator item looks like. On a pull request, the `data:refresh` label runs the same refresh and commits the result to that branch.
 
 When a change to the database reaches `main`, the **Data release** workflow publishes it as a GitHub Release asset named `data-YYYY.MM.DD`, with a `manifest.json` holding its size and SHA-256.
 

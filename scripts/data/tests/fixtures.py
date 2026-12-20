@@ -162,6 +162,6 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
         return {"results": {"bindings": [LINE_ITEM]}}
     if "wdt:P131" in query:
         return {"results": {"bindings": ADMIN}}
-    if "p:P197" in query or "p:P296" in query or "wdt:P81 ?line" in query:
+    if "p:P197" in query or "p:P296" in query or "ps:P81 ?line" in query:
         return {"results": {"bindings": west_lines(query)}}
     return {"results": {"bindings": station_bindings(query)}}
