@@ -1,10 +1,11 @@
 {
  "station_id": "Q1044897",
  "name_ja": "東福寺駅",
+ "town": "Q34600",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -28,23 +29,6 @@
     "駅周辺"
    ],
    "chars": 2651
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "京都市",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%B8%82",
-   "revision": 112220811,
-   "revision_time": "2026-12-20T03:38:37Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%AC%E9%83%BD%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 先史・古代",
-    "歴史 / 中世・近世",
-    "歴史 / 近代・現代"
-   ],
-   "chars": 1964
   }
  ],
  "review": [],
@@ -351,80 +335,111 @@
   }
  ],
  "about": {
-  "ja": "東福寺駅は、京都府京都市にある京阪電気鉄道とJR西日本の駅である。京阪本線と奈良線が乗り入れている。",
-  "en": "Tōfukuji Station is a station of the Keihan Electric Railway and JR West in Kyoto, Kyoto Prefecture. The Keihan main line and the Nara Line run through it.",
+  "ja": "東福寺駅は、京都府京都市にある、京阪電気鉄道および西日本旅客鉄道（JR西日本）の駅である。京阪本線とJR西日本の奈良線が乗り入れている。",
+  "en": "Tōfukuji Station is a station in Kyoto City, Kyoto Prefecture, operated by Keihan Electric Railway and JR West. The Keihan main line and the JR West Nara Line run through it.",
   "quotes": [
    "東福寺駅（とうふくじえき）は、京都府京都市東山区本町十二丁目にある、京阪電気鉄道および西日本旅客鉄道（JR西日本）の駅である。",
-   "京都の玄関口である京都駅の南東部に位置する駅である。",
    "京阪電気鉄道の京阪本線と、JR西日本の奈良線が乗り入れている。"
   ]
  },
  "timeline": [
   {
+   "year": 1910,
+   "ja": "京阪本線の開業と同時に東福寺駅が設置される",
+   "en": "Tōfukuji Station is set up when the Keihan main line opens",
+   "quote": "1910年（明治43年）4月15日：京阪本線の天満橋駅 - 五条駅（現・清水五条駅）間開業と同時に設置。",
+   "source": "S1"
+  },
+  {
    "year": 1943,
-   "ja": "京阪神急行電鉄の駅となる。",
-   "en": "Becomes a station of the Keihan-Hanshin Express Electric Railway.",
+   "ja": "京阪電気鉄道の東福寺駅が京阪神急行電鉄の駅となる",
+   "en": "Keihan Electric Railway's Tōfukuji Station becomes a station of another private railway company",
    "quote": "1943年（昭和18年）10月1日：会社合併により京阪神急行電鉄の駅となる。",
    "source": "S1"
   },
   {
+   "year": 1949,
+   "ja": "京阪電気鉄道の駅となる",
+   "en": "Tōfukuji Station becomes a Keihan Electric Railway station",
+   "quote": "1949年（昭和24年）12月1日：会社分離により京阪電気鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
    "year": 1957,
-   "ja": "国鉄奈良線の駅が新設開業する。",
-   "en": "A new station on the JNR Nara Line opens.",
+   "ja": "国鉄奈良線の駅として新設開業する",
+   "en": "Tōfukuji Station opens as a new station on the JNR Nara Line",
    "quote": "1957年（昭和32年）12月27日：日本国有鉄道（国鉄）奈良線の駅が稲荷駅 - 京都駅間に新設開業。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄の駅がJR西日本奈良線の駅となる。",
-   "en": "The JNR station becomes a station on the JR West Nara Line.",
+   "ja": "JR西日本奈良線の駅となる",
+   "en": "Tōfukuji Station becomes a station on the JR West Nara Line",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、国鉄の駅が西日本旅客鉄道（JR西日本）奈良線の駅となる。",
    "source": "S1"
   },
   {
    "year": 1993,
-   "ja": "JR西日本の東福寺駅が橋上駅舎化する。",
-   "en": "The JR West Tōfukuji Station building is moved onto an overpass.",
+   "ja": "JR西日本の東福寺駅が橋上駅舎化する",
+   "en": "JR West's Tōfukuji Station gets an elevated station building",
    "quote": "12月5日：JR西日本の東福寺駅が橋上駅舎化。",
    "source": "S1"
   },
   {
-   "year": 1998,
-   "ja": "JR西日本の駅に自動改札機が設置され、供用が開始する。",
-   "en": "Automatic ticket gates are installed at the JR West station and begin service.",
-   "quote": "1998年（平成10年）10月6日：JR西日本の駅に自動改札機を設置し、供用開始。",
-   "source": "S1"
-  },
-  {
    "year": 2001,
-   "ja": "JR西日本の駅が2面2線の棒線駅となる。",
-   "en": "The JR West station becomes a through station with two platforms and two tracks.",
+   "ja": "JR西日本の駅は2面2線の棒線駅となる",
+   "en": "JR West's station becomes a two-platform, two-track through station",
    "quote": "JR西日本の駅は2面2線の棒線駅となる。",
    "source": "S1"
   },
   {
    "year": 2003,
-   "ja": "JR西日本と京阪の改札が完全分離する。",
-   "en": "The ticket gates of JR West and Keihan are fully separated.",
+   "ja": "JR西日本と京阪の改札が完全分離する",
+   "en": "JR West and Keihan ticket gates are fully separated",
    "quote": "9月13日：JR西日本と京阪の改札が完全分離。",
    "source": "S1"
   },
   {
+   "year": 2003,
+   "ja": "JR西日本の駅でICOCAの利用が可能となる",
+   "en": "ICOCA can be used at JR West's station",
+   "quote": "11月1日：JR西日本の駅で「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2009,
+   "ja": "JR西日本の駅にみどりの窓口が設置される",
+   "en": "A Green Window ticket office is set up at JR West's station",
+   "quote": "2009年（平成21年）2月16日：JR西日本の駅にみどりの窓口が設置される。",
+   "source": "S1"
+  },
+  {
    "year": 2011,
-   "ja": "「のりかえ口」が完成し、使用を開始する。",
+   "ja": "JR線と京阪線を階段なしで連絡する「のりかえ口」が使用を開始する",
    "en": null,
    "quote": "11月6日：JR線下りホームと京阪線上りホームを階段なしで連絡する「のりかえ口」が完成し、使用を開始する。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "JR西日本の駅のみどりの窓口が営業を終了する。",
-   "en": "The green ticket office at the JR West station closes.",
+   "ja": "JR西日本の駅のみどりの窓口が営業を終了する",
+   "en": "JR West's Green Window ticket office closes",
    "quote": "8月7日：この日をもって、JR西日本の駅のみどりの窓口が営業を終了。",
    "source": "S1"
   }
  ],
  "places": [
+  {
+   "name_ja": "東福寺",
+   "reading": null,
+   "name_en": "Tōfukuji",
+   "ja": "秋の紅葉シーズンに観光客が多く訪れる寺である。",
+   "en": "A temple that many tourists visit during the autumn foliage season.",
+   "quotes": [
+    "駅名となった東福寺は、秋の紅葉シーズンに観光に訪れる人が多く、駅構内が狭隘なため特に混雑する。"
+   ],
+   "source": "S1"
+  },
   {
    "name_ja": "泉涌寺",
    "reading": null,
@@ -454,62 +469,14 @@
    "reading": null,
    "term_en": "transfer gate",
    "ja": "JR線下りホームと京阪線上りホームを階段なしで連絡する改札口である。",
-   "en": "A ticket gate that connects the downward JR line platform and the upward Keihan line platform without stairs.",
+   "en": "A ticket gate that connects the JR downbound platform and the Keihan upbound platform without stairs.",
    "quotes": [
     "ただし、7時から19時の間に限り、JR線下り（奈良方面行き）ホームと京阪線上り（三条・出町柳方面行き）ホームを階段なしで連絡する改札口「のりかえ口」の利用が可能である。"
    ],
    "source": "S1"
   }
  ],
- "highlights": [
-  {
-   "ja": "1994年、京都市の寺社および二条城が「古都京都の文化財」として世界遺産に登録される。",
-   "en": "In 1994, the shrines and temples of Kyoto and Nijō Castle are registered as World Heritage Sites under the title \"Historic Monuments of Ancient Kyoto.\"",
-   "quotes": [
-    "1994年（平成6年）には、京都市および宇治市、大津市の寺社および二条城が「古都京都の文化財」として世界遺産に登録された。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1997年、京都市の国立京都国際会館で京都議定書が採択される。",
-   "en": "In 1997, the Kyoto Protocol is adopted at the National Kyoto International Conference Hall in Kyoto.",
-   "quotes": [
-    "1997年（平成9年）12月には、国立京都国際会館で「地球温暖化防止京都会議」(COP3)が開催され、京都議定書が採択された。"
-   ],
-   "source": "S2"
-  }
- ],
  "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1888,
-    "text": "京都市が市制公布により成立する。",
-    "quote": "「京都市」が成立するのは、1888年（明治21年）の市制公布によってである。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "text not supported by quote",
-   "item": {
-    "year": 1910,
-    "text": "京阪電気鉄道の東福寺駅が、京阪本線の開業と同時に設置される。",
-    "quote": "1910年（明治43年）4月15日：京阪本線の天満橋駅 - 五条駅（現・清水五条駅）間開業と同時に設置。",
-    "source": "S1"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "town event that is not about the town's formation",
-   "item": {
-    "year": 1956,
-    "text": "京都市が政令指定都市となる。",
-    "quote": "戦後の1956年（昭和31年）、京都市は政令指定都市となった。",
-    "source": "S2"
-   }
-  },
   {
    "kind": "translation",
    "reason": "romanized name not from a source reading",
@@ -521,7 +488,8 @@
   {
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
-   "item": "The Norikaeguchi transfer gate is completed and begins use."
+   "item": "A Norikaeguchi connecting JR and Keihan lines without stairs begins operation"
   }
- ]
+ ],
+ "corrected": []
 }

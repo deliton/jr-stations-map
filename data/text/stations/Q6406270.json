@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -103,8 +103,8 @@
   }
  ],
  "about": {
-  "ja": "木岐駅は、徳島県美波町にある、四国旅客鉄道（JR四国）牟岐線の駅である。駅番号はM19である。",
-  "en": "Kiki Station is a station on the JR Shikoku Mugi Line in Minami, Tokushima Prefecture. Its station number is M19.",
+  "ja": "木岐駅は、徳島県海部郡美波町木岐にある、四国旅客鉄道（JR四国）牟岐線の駅である。駅番号はM19。",
+  "en": "Kiki Station is a station on the Mugi Line of JR Shikoku (Shikoku Railway Company) in Kiki, Minami, Tokushima Prefecture. Its station number is M19.",
   "quotes": [
    "木岐駅（ききえき）は、徳島県海部郡美波町木岐にある、四国旅客鉄道（JR四国）牟岐線の駅である。",
    "駅番号はM19。"
@@ -120,49 +120,62 @@
   },
   {
    "year": 1963,
-   "ja": "木岐駅が業務委託駅となる。",
-   "en": "Kiki Station becomes a station with outsourced operations.",
+   "ja": "木岐駅が業務委託駅となる。日本交通観光社に委託される。",
+   "en": "Kiki Station becomes a station operated under contract. It is entrusted to a private transport company.",
    "quote": "1963年（昭和38年）4月1日：業務委託駅となる（日本交通観光社に委託）。",
    "source": "S1"
   },
   {
    "year": 1970,
-   "ja": "木岐駅で貨物の取扱いが廃止となる。",
+   "ja": "木岐駅の貨物取扱いが廃止される。",
    "en": "Freight handling at Kiki Station is discontinued.",
    "quote": "1970年（昭和45年）4月1日：貨物取扱廃止。",
    "source": "S1"
   },
   {
    "year": 1972,
-   "ja": "木岐駅で荷物扱いが廃止され、駅員無配置駅となる。",
-   "en": "Parcel handling at Kiki Station is discontinued, and it becomes a station with no station staff.",
+   "ja": "木岐駅の荷物扱いが廃止され、駅員無配置駅となる。簡易委託化による。",
+   "en": "Parcel handling at Kiki Station is discontinued, and it becomes a station with no staff assigned, due to simplified contracting.",
    "quote": "1972年（昭和47年）10月1日：荷物扱い廃止。駅員無配置駅となる（簡易委託化）。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "木岐駅が国鉄分割民営化によりJR四国の駅となる。",
-   "en": "Kiki Station becomes a JR Shikoku station through the JNR breakup and privatization.",
+   "ja": "木岐駅がJR四国の駅となる。国鉄分割民営化による。",
+   "en": "Kiki Station becomes a station of JR Shikoku. This follows the division and privatization of JNR.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR四国の駅となる。",
    "source": "S1"
   },
   {
    "year": 2019,
-   "ja": "木岐駅でトイレが廃止となる。",
-   "en": "Toilets at Kiki Station are discontinued.",
+   "ja": "木岐駅のトイレが廃止となる。",
+   "en": "The toilet at Kiki Station is abolished.",
    "quote": "2019年（令和元年）8月5日：トイレ廃止。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "木岐駅が簡易委託解除により無人化される。",
-   "en": "Kiki Station becomes unstaffed as its simplified contract is cancelled.",
+   "ja": "木岐駅が簡易委託解除により無人化となる。",
+   "en": "Kiki Station becomes unstaffed as its simplified contract is canceled.",
    "quote": "2020年（令和2年）2月28日：簡易委託解除により無人化。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "text not supported by quote",
+   "item": {
+    "term": "業務委託駅",
+    "text": "駅の業務を外部の会社に委託している駅である。",
+    "quotes": [
+     "1963年（昭和38年）4月1日：業務委託駅となる（日本交通観光社に委託）。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

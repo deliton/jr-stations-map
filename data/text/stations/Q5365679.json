@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -32,6 +32,26 @@
  ],
  "review": [],
  "rule_timeline": [
+  {
+   "year": 1889,
+   "month": 1,
+   "day": 16,
+   "era": "明治22年",
+   "era_ok": true,
+   "text": "水戸鉄道(初代)の駅として開業。",
+   "quote": "1889年（明治22年）1月16日：水戸鉄道（初代）の駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1892,
+   "month": 3,
+   "day": 1,
+   "era": "明治25年",
+   "era_ok": true,
+   "text": "水戸鉄道が日本鉄道に営業譲渡。",
+   "quote": "1892年（明治25年）3月1日：水戸鉄道が日本鉄道に営業譲渡。",
+   "source": "S1"
+  },
   {
    "year": 1906,
    "month": 11,
@@ -215,7 +235,7 @@
  ],
  "about": {
   "ja": "内原駅は、茨城県水戸市にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。昼間以外の時間帯は、友部駅から乗り入れる水戸線の列車も停車する。",
-  "en": "Uchihara Station is a station on the Jōban Line operated by JR East and JR Freight in Mito, Ibaraki Prefecture. Outside daytime hours, Mito Line trains running through from Tomobe Station also stop here.",
+  "en": "Uchihara Station is a station on the Jōban Line of JR East and Japan Freight Railway Company (JR Freight) in Mito, Ibaraki Prefecture. Outside daytime hours, Mito Line trains running through from Tomobe Station also stop here.",
   "quotes": [
    "内原駅（うちはらえき）は、茨城県水戸市内原町にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。",
    "昼間以外の時間帯は、友部駅から乗り入れる水戸線の列車も停車する。"
@@ -223,72 +243,86 @@
  },
  "timeline": [
   {
+   "year": 1889,
+   "ja": "内原駅が水戸鉄道（初代）の駅として開業する",
+   "en": "Uchihara Station opens as a station of a former railway company",
+   "quote": "1889年（明治22年）1月16日：水戸鉄道（初代）の駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1892,
+   "ja": "水戸鉄道が日本鉄道に営業譲渡される",
+   "en": "A railway company transfers its business to another railway company",
+   "quote": "1892年（明治25年）3月1日：水戸鉄道が日本鉄道に営業譲渡。",
+   "source": "S1"
+  },
+  {
    "year": 1906,
-   "ja": "日本鉄道が国有化され官設鉄道の所属となる",
-   "en": "The Nippon Railway is nationalized and comes under the Government Railways.",
+   "ja": "日本鉄道の国有化に伴い、官設鉄道の所属となる",
+   "en": "With the nationalization of that railway company, the station becomes part of the government-run railway",
    "quote": "1906年（明治39年）11月1日：日本鉄道が国有化され、官設鉄道の所属となる。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "内原駅で荷物扱いが廃止となる",
-   "en": "Parcel handling at Uchihara Station is discontinued.",
+   "ja": "荷物扱いが廃止される",
+   "en": "Parcel handling is discontinued",
    "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1987,
    "ja": "国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅となる",
-   "en": "With the privatization and breakup of JNR, the station becomes a station of JR East and JR Freight.",
+   "en": "With the privatization of JNR, the station becomes a station of JR East and Japan Freight Railway Company (JR Freight)",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅となる。",
    "source": "S1"
   },
   {
    "year": 1992,
-   "ja": "みどりの窓口の営業が開始となる",
-   "en": "The Green Window ticket office begins operation.",
+   "ja": "みどりの窓口の営業が開始される",
+   "en": "The Midori Window ticket office opens",
    "quote": "1992年（平成4年）12月20日：みどりの窓口営業開始。",
    "source": "S1"
   },
   {
    "year": 2000,
-   "ja": "貨物列車の設定が廃止となる",
-   "en": "Freight train service is discontinued.",
+   "ja": "貨物列車の設定が廃止される",
+   "en": "Freight train service is discontinued",
    "quote": "2000年（平成12年）3月11日：貨物列車の設定廃止。",
    "source": "S1"
   },
   {
    "year": 2001,
    "ja": "ICカード「Suica」の利用が可能となる",
-   "en": "The Suica IC card can be used.",
+   "en": "The IC card Suica becomes usable",
    "quote": "2001年（平成13年）11月18日：ICカード「Suica」の利用が可能となる。",
    "source": "S1"
   },
   {
    "year": 2006,
-   "ja": "みどりの窓口の営業が終了となる",
-   "en": "The Green Window ticket office closes.",
+   "ja": "みどりの窓口の営業が終了する",
+   "en": "The Midori Window ticket office closes",
    "quote": "3月7日：みどりの窓口の営業を終了。",
    "source": "S1"
   },
   {
    "year": 2013,
    "ja": "JR水戸鉄道サービスが駅業務を受託する業務委託駅となる",
-   "en": "A local JR railway service company becomes a consigned station, taking on station operations.",
+   "en": "A railway services company takes over station operations as an outsourced station",
    "quote": "4月1日：JR水戸鉄道サービスが駅業務を受託する業務委託駅となる。",
    "source": "S1"
   },
   {
-   "year": 2015,
-   "ja": "駅業務の受託がJR東日本ステーションサービスへ移管となる",
-   "en": "Station operations are transferred to a JR East station service company.",
-   "quote": "7月1日：駅業務受託がJR東日本ステーションサービスへ移管。",
+   "year": 2020,
+   "ja": "南北自由通路および橋上駅舎化の工事に着手する",
+   "en": "Construction of the north-south free passage and elevated station building begins",
+   "quote": "2020年（令和2年）9月：南北自由通路および橋上駅舎化の工事に着手。",
    "source": "S1"
   },
   {
    "year": 2022,
-   "ja": "南北自由通路および橋上駅舎が供用開始となる",
-   "en": "The north-south free passage and the elevated station building open for use.",
+   "ja": "南北自由通路および橋上駅舎が供用開始する",
+   "en": "The north-south free passage and elevated station building open for use",
    "quote": "2022年（令和4年）11月26日：南北自由通路および橋上駅舎が供用開始。",
    "source": "S1"
   }
@@ -298,8 +332,8 @@
    "name_ja": "内原郷土史義勇軍資料館",
    "reading": null,
    "name_en": null,
-   "ja": "日輪兵舎の復元など満蒙開拓青少年義勇軍の関連資料が展示されている施設である。",
-   "en": "A facility displaying materials related to the Manchuria and Mongolia Pioneer Youth Volunteer Corps, including a restored barracks building.",
+   "ja": "日輪兵舎の復元など満蒙開拓青少年義勇軍の関連資料が展示されている場所である。",
+   "en": "This place displays materials related to the Manchuria and Mongolia Pioneer Youth Volunteer Army, including a reconstructed barracks building.",
    "quotes": [
     "内原郷土史義勇軍資料館 - 日輪兵舎の復元など満蒙開拓青少年義勇軍の関連資料が展示されている"
    ],
@@ -307,27 +341,6 @@
   }
  ],
  "glossary": [],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1889,
-    "text": "水戸鉄道（初代）の駅として開業する",
-    "quote": "1889年（明治22年）1月16日：水戸鉄道（初代）の駅として開業。",
-    "source": "S1"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1892,
-    "text": "水戸鉄道から日本鉄道に営業譲渡となる",
-    "quote": "1892年（明治25年）3月1日：水戸鉄道が日本鉄道に営業譲渡。",
-    "source": "S1"
-   }
-  }
- ],
+ "dropped": [],
  "corrected": []
 }

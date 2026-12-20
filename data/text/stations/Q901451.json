@@ -1,10 +1,11 @@
 {
  "station_id": "Q901451",
  "name_ja": "多寄駅",
+ "town": "Q766942",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 4,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -27,22 +28,6 @@
     "駅周辺"
    ],
    "chars": 905
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "士別市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%A3%AB%E5%88%A5%E5%B8%82",
-   "revision": 112163992,
-   "revision_time": "2026-12-15T16:02:23Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A3%AB%E5%88%A5%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 沿革",
-    "歴史 / 地名の変遷"
-   ],
-   "chars": 634
   }
  ],
  "review": [],
@@ -78,16 +63,6 @@
    "source": "S1"
   },
   {
-   "year": 1915,
-   "month": null,
-   "day": null,
-   "era": "大正4年",
-   "era_ok": true,
-   "text": "町制施行、士別町となる。",
-   "quote": "1915年（大正4年） - 町制施行、士別町となる。",
-   "source": "S2"
-  },
-  {
    "year": 1919,
    "month": 10,
    "day": 20,
@@ -106,16 +81,6 @@
    "text": "公共企業体である日本国有鉄道に移管。",
    "quote": "1949年（昭和24年）6月1日：公共企業体である日本国有鉄道に移管。",
    "source": "S1"
-  },
-  {
-   "year": 1954,
-   "month": 7,
-   "day": 1,
-   "era": "昭和29年",
-   "era_ok": true,
-   "text": "士別町、上士別村、多寄村、温根別村が合併・市制施行、士別市が誕生。",
-   "quote": "1954年（昭和29年）7月1日 - 士別町、上士別村、多寄村、温根別村が合併・市制施行、士別市が誕生。",
-   "source": "S2"
   },
   {
    "year": 1982,
@@ -186,110 +151,86 @@
    "text": "ホームを改築し、駅舎を旭川寄りに曳家で約20m移転。",
    "quote": "1999年（平成11年）7月：ホームを改築し、駅舎を旭川寄りに曳家で約20m移転。",
    "source": "S1"
-  },
-  {
-   "year": 2005,
-   "month": 9,
-   "day": 1,
-   "era": "平成17年",
-   "era_ok": true,
-   "text": "(旧)士別市と朝日町(上士別村字奥士別)の新設合併により、(新)士別市が誕生。",
-   "quote": "2005年（平成17年）9月1日 - （旧）士別市と朝日町（上士別村字奥士別）の新設合併により、（新）士別市が誕生。",
-   "source": "S2"
   }
  ],
  "about": {
-  "ja": "多寄駅は北海道士別市にあるJR北海道宗谷本線の駅である。駅の周辺はかつては多寄村であったが1954年（昭和29年）に士別町などと合併して士別市の一部となった。",
-  "en": "Tayoro Station is a station on the Sōya Main Line operated by JR Hokkaido in Shibetsu, Hokkaido. The area around the station was once Tayoro Village, but in 1954 (Shōwa 29) it merged with Shibetsu Town and other villages to become part of Shibetsu City.",
+  "ja": "多寄駅は、北海道士別市にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。1903年9月3日に、北海道官設鉄道天塩線の士別駅 - 名寄駅間延伸開業にともない設置された。",
+  "en": "Tayoro Station is a station on the Sōya Main Line of JR Hokkaido in Shibetsu, Hokkaido. It was established on September 3, 1903, when the section between Shibetsu Station and Nayoro Station of the former government line, the Teshio Line, opened as an extension.",
   "quotes": [
    "多寄駅（たよろえき）は、北海道士別市多寄町36線東3番地にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
-   "駅の周辺はかつては多寄村であったが1954年（昭和29年）に士別町などと合併して士別市の一部となった。"
+   "1903年（明治36年）9月3日：北海道官設鉄道天塩線士別駅 - 名寄駅間延伸開業にともない設置。一般駅。"
   ]
  },
  "timeline": [
   {
    "year": 1903,
-   "ja": "北海道官設鉄道天塩線の延伸開業にともない、この駅が一般駅として設置される",
-   "en": "With the extension of a former Hokkaido Government Railway line, this station is established as a general station.",
+   "ja": "多寄駅が一般駅として設置される",
+   "en": "Tayoro Station is established as a general station.",
    "quote": "1903年（明治36年）9月3日：北海道官設鉄道天塩線士別駅 - 名寄駅間延伸開業にともない設置。一般駅。",
    "source": "S1"
   },
   {
    "year": 1905,
-   "ja": "この駅は鉄道作業局に移管される",
-   "en": "This station is transferred to the Railway Bureau.",
+   "ja": "多寄駅が鉄道作業局に移管される",
+   "en": "Tayoro Station is transferred to the Railway Operations Bureau.",
    "quote": "1905年（明治38年）4月1日：鉄道作業局に移管。",
    "source": "S1"
   },
   {
    "year": 1949,
-   "ja": "この駅は公共企業体である日本国有鉄道に移管される",
-   "en": "This station is transferred to Japanese National Railways, a public corporation.",
+   "ja": "多寄駅が日本国有鉄道に移管される",
+   "en": "Tayoro Station is transferred to JNR.",
    "quote": "1949年（昭和24年）6月1日：公共企業体である日本国有鉄道に移管。",
    "source": "S1"
   },
   {
-   "year": 1954,
-   "ja": "士別町、上士別村、多寄村、温根別村が合併し士別市が誕生する",
-   "en": "A town and three villages merge to form Shibetsu City.",
-   "quote": "1954年（昭和29年）7月1日 - 士別町、上士別村、多寄村、温根別村が合併・市制施行、士別市が誕生。",
-   "source": "S2"
-  },
-  {
    "year": 1982,
-   "ja": "この駅で貨物の取扱いが廃止される",
-   "en": "Freight handling at this station is discontinued.",
+   "ja": "多寄駅で貨物取扱いが廃止される",
+   "en": "Freight handling ends at Tayoro Station.",
    "quote": "1982年（昭和57年）11月15日：貨物取扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "この駅で荷物の取扱いが廃止される",
-   "en": "Parcel handling at this station is discontinued.",
+   "ja": "多寄駅で荷物取扱いが廃止される",
+   "en": "Parcel handling ends at Tayoro Station.",
    "quote": "2月1日：荷物取扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "駅員無配置駅となる",
-   "en": "The station becomes a station with no station staff.",
+   "ja": "多寄駅が駅員無配置駅となる",
+   "en": "Tayoro Station becomes a station without staff.",
    "quote": "11月10日：駅員無配置駅となる。",
    "source": "S1"
   },
   {
    "year": 1986,
-   "ja": "CTC導入にともない完全無人駅となる",
-   "en": "With the introduction of CTC, the station becomes a fully unmanned station.",
+   "ja": "CTC導入にともない多寄駅が完全無人駅となる",
+   "en": "With the introduction of CTC, Tayoro Station becomes a fully unstaffed station.",
    "quote": "1986年（昭和61年）11月1日：CTC導入にともない、完全無人駅となる。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化により北海道旅客鉄道（JR北海道）の駅となる",
-   "en": "With the division and privatization of JNR, the station becomes a station of JR Hokkaido.",
+   "ja": "多寄駅が北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "Tayoro Station becomes a station of JR Hokkaido.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
    "source": "S1"
   },
   {
    "year": 1988,
-   "ja": "現駅舎に改築される",
-   "en": "The station building is rebuilt as the current station building.",
+   "ja": "多寄駅が現駅舎に改築される",
+   "en": "Tayoro Station is rebuilt as the current station building.",
    "quote": "1988年（昭和63年）：現駅舎に改築。",
    "source": "S1"
   },
   {
    "year": 1999,
-   "ja": "ホームを改築し、駅舎を旭川寄りに約20m移転する",
-   "en": "The platform is rebuilt and the station building is moved about 20 m toward Asahikawa.",
+   "ja": "多寄駅のホームが改築され、駅舎が約20m移転する",
+   "en": "The platform of Tayoro Station is rebuilt, and the station building is moved about 20 m.",
    "quote": "1999年（平成11年）7月：ホームを改築し、駅舎を旭川寄りに曳家で約20m移転。",
    "source": "S1"
-  },
-  {
-   "year": 2005,
-   "ja": "旧士別市と朝日町の新設合併により新士別市が誕生する",
-   "en": "Through a new merger of the former Shibetsu City and Asahi, the new Shibetsu City is established.",
-   "quote": "2005年（平成17年）9月1日 - （旧）士別市と朝日町（上士別村字奥士別）の新設合併により、（新）士別市が誕生。",
-   "source": "S2"
   }
  ],
  "places": [
@@ -309,24 +250,15 @@
   {
    "term_ja": "タイオロオマペッ",
    "reading": null,
-   "term_en": "river in the forest",
-   "ja": "タヨロマ川を指すアイヌ語で、林・中に・ある・川を意味する。",
-   "en": "An Ainu name for a river, meaning \"the river that is in the forest.\"",
+   "term_en": "",
+   "ja": "タイオロオマペッは、現在のタヨロマ川を指すアイヌ語である。",
+   "en": "This is an Ainu word referring to the present-day river.",
    "quotes": [
     "現在のタヨロマ川を指すアイヌ語の「タイオロオマペッ（tay-oro-oma-pet）」（林・中に・ある・川）に由来する。"
    ],
    "source": "S1"
   }
  ],
- "highlights": [
-  {
-   "ja": "1857年（安政4年）に松浦武四郎が天塩川の流域を調査し、天塩日誌にまとめられる。",
-   "en": "In 1857 (Ansei 4), an explorer surveys the river's basin, and the results are compiled into a travel journal.",
-   "quotes": [
-    "1857年（安政4年） - 松浦武四郎が天塩川の流域を調査。天塩日誌にまとめられる。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": []
+ "dropped": [],
+ "corrected": []
 }

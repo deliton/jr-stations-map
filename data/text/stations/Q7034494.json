@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -102,11 +102,11 @@
   }
  ],
  "about": {
-  "ja": "新鶴駅は、福島県会津美里町にある東日本旅客鉄道（JR東日本）只見線の駅である。1987年（昭和62年）4月1日の国鉄分割民営化により、JR東日本の駅となる。",
-  "en": "Niitsuru Station is a station on the JR East Tadami Line in Aizumisato, Fukushima Prefecture. With the privatization and division of JNR on April 1, 1987, it became a JR East station.",
+  "ja": "新鶴駅は、福島県会津美里町にある、東日本旅客鉄道（JR東日本）只見線の駅である。1926年に一般駅として開業する。",
+  "en": "Niitsuru Station is a station on the Tadami Line operated by JR East, located in Aizumisato, Fukushima Prefecture. It opened as an ordinary station in 1926.",
   "quotes": [
    "新鶴駅（にいつるえき）は、福島県大沼郡会津美里町立石田（たちいしだ）字下石田甲にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
-   "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   "1926年（大正15年）10月15日：一般駅として開業。"
   ]
  },
  "timeline": [
@@ -120,14 +120,14 @@
   {
    "year": 1971,
    "ja": "新鶴駅で貨物の取り扱いを廃止する。",
-   "en": "Niitsuru Station ends freight handling.",
+   "en": "Niitsuru Station stops handling freight.",
    "quote": "1971年（昭和46年）8月29日：貨物の取り扱いを廃止。",
    "source": "S1"
   },
   {
    "year": 1986,
    "ja": "新鶴駅で荷物の取り扱いを廃止する。",
-   "en": "Niitsuru Station ends parcel handling.",
+   "en": "Niitsuru Station stops handling parcels and luggage.",
    "quote": "2月1日：荷物の取り扱いを廃止。",
    "source": "S1"
   },
@@ -140,8 +140,8 @@
   },
   {
    "year": 1987,
-   "ja": "新鶴駅が国鉄分割民営化によりJR東日本の駅となる。",
-   "en": "Niitsuru Station becomes a JR East station as JNR is divided and privatized.",
+   "ja": "新鶴駅がJR東日本の駅となる。",
+   "en": "Niitsuru Station becomes a station of JR East.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
   },
@@ -155,13 +155,30 @@
   {
    "year": 2026,
    "ja": "新鶴駅でえきねっとQチケのサービスを開始する。",
-   "en": "Niitsuru Station starts a mobile ticket service.",
+   "en": "Niitsuru Station starts the Eki-Net Q Ticket service.",
    "quote": "2026年（令和8年）11月1日：えきねっとQチケのサービスを開始。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "新鶴駅",
+    "en": "Niitsuru Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "只見線",
+    "en": "Tadami Line"
+   }
+  }
+ ],
  "corrected": []
 }

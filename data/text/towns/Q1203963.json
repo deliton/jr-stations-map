@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -65,22 +65,22 @@
  "timeline": [
   {
    "year": 1955,
-   "ja": "1955年に相可町・佐奈村・津田村が新設合併して多気町が発足する。",
-   "en": null,
+   "ja": "相可町・佐奈村・津田村が新設合併して多気町が発足する。",
+   "en": "Ōka Town, Sana Village and others merge to form Taki Town.",
    "quote": "1955年（昭和30年）3月31日 - 相可町・佐奈村・津田村が新設合併して多気町が発足。",
    "source": "S2"
   },
   {
    "year": 1959,
-   "ja": "1959年に多気町が西外城田村を編入する。",
-   "en": "In 1959, Taki Town annexes a village west of Tokida.",
+   "ja": "多気町が西外城田村を編入する。",
+   "en": "Taki Town annexes a neighboring village.",
    "quote": "1959年（昭和34年）4月15日 - 西外城田村を編入。",
    "source": "S2"
   },
   {
    "year": 2006,
-   "ja": "2006年に多気町が勢和村と新設合併し、改めて発足する。",
-   "en": "In 2006, Taki Town merges with a village in Seiwa to form a new Taki Town.",
+   "ja": "多気町が勢和村と新設合併し、改めて多気町が発足する。",
+   "en": "Taki Town merges with a village to form Taki Town again.",
    "quote": "2006年（平成18年）1月1日 - 勢和村と新設合併し、改めて多気町が発足。",
    "source": "S2"
   }
@@ -88,43 +88,38 @@
  "highlights": [
   {
    "ja": "774年に丹生大師が創建されたと伝えられる。",
-   "en": "In 774, a Buddhist temple in Nibu was founded, according to tradition.",
+   "en": "In 774, a temple associated with Nibu was said to have been founded.",
    "quotes": [
     "774年（宝亀5年）- 丹生大師が創建されたと伝えられる。"
    ],
    "source": "S2"
   },
   {
+   "ja": "1893年に相可駅が開業した。1951年に昭和天皇のお召し列車が相可駅に停車した。",
+   "en": "Ōka Station opened in 1893. In 1951, an imperial train carrying Emperor Shōwa stopped at Ōka Station.",
+   "quotes": [
+    "1893年（明治26年） - 相可駅（現・多気駅）が開業。",
+    "1951年（昭和26年）11月22日 - 昭和天皇のお召し列車が相可駅に停車。駅前奉迎が行われた（昭和天皇の戦後巡幸）。"
+   ],
+   "source": "S2"
+  },
+  {
    "ja": "1973年に丹生鉱山が閉山した。",
-   "en": "In 1973, the Nibu mine closed.",
+   "en": "In 1973, a mine in Nibu closed.",
    "quotes": [
     "1973年（昭和48年）11月30日 - 丹生鉱山が閉山。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1984年に五桂池ふるさと村が開園した。",
-   "en": "In 1984, a hometown village attraction opened in the area.",
-   "quotes": [
-    "1984年（昭和59年）- 五桂池ふるさと村が開園。"
-   ],
-   "source": "S2"
-  },
-  {
    "ja": "1995年にシャープが多気町に進出した。",
-   "en": "In 1995, Sharp moved into Taki Town.",
+   "en": "In 1995, Sharp set up operations in Taki Town.",
    "quotes": [
     "1995年（平成7年）- シャープが多気町に進出。"
    ],
    "source": "S2"
   }
  ],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "place name not from a source",
-   "item": "In 1955, Ōka Town, Sana Village and Tsuda Village merge to form Taki Town."
-  }
- ],
+ "dropped": [],
  "corrected": []
 }

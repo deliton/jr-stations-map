@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -128,73 +128,64 @@
  ],
  "about": {
   "ja": "千早駅は、福岡県福岡市東区にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅番号はJA03である。",
-  "en": "Chihaya Station is a station on the Kagoshima Main Line of JR Kyushu (Kyushu Passenger Railway Company) in Higashi Ward, Fukuoka, Fukuoka Prefecture. Its station number is JA03.",
+  "en": "Chihaya Station is a station on the Kagoshima Main Line of JR Kyushu in Higashi Ward, Fukuoka, Fukuoka Prefecture. Its station number is JA03.",
   "quotes": [
-   "千早駅（ちはやえき）は、福岡県福岡市東区千早四丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅。",
+   "千早駅（ちはやえき）は、福岡県福岡市東区千早四丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅。駅番号はJA03。",
    "駅番号はJA03。"
   ]
  },
  "timeline": [
   {
    "year": 1951,
-   "ja": "西日本鉄道の名香野駅が開業する。",
-   "en": "The Nishi-Nippon Railroad's Nakano Station opens.",
+   "ja": "西鉄の名香野駅として開業する。",
+   "en": "Opens as Nakano Station of a private railway company.",
    "quote": "1951年（昭和26年）6月15日：名香野（なかの）駅として開業。",
    "source": "S1"
   },
   {
    "year": 2003,
-   "ja": "千早駅が開業する。",
-   "en": "Chihaya Station opens.",
+   "ja": "九州旅客鉄道の駅として開業する。",
+   "en": "Opens as a station of JR Kyushu.",
    "quote": "2003年（平成15年）7月7日：九州旅客鉄道により開業。",
    "source": "S1"
   },
   {
-   "year": 2006,
-   "ja": "駅ビル「フレスタ千早」が開業する。",
-   "en": "A station building opens.",
-   "quote": "2006年（平成18年）9月15日：駅ビル「フレスタ千早」が開業。",
-   "source": "S1"
-  },
-  {
    "year": 2009,
-   "ja": "ICカードSUGOCAの利用を開始する。",
-   "en": "Use of the IC card SUGOCA begins.",
+   "ja": "ICカードSUGOCAの利用が開始となる。",
+   "en": "Use of the IC card SUGOCA starts.",
    "quote": "2009年（平成21年）3月1日：ICカードSUGOCAの利用を開始。",
    "source": "S1"
   },
   {
    "year": 2010,
-   "ja": "特急ソニックが土休日を中心に1日2往復臨時停車する。",
-   "en": "The limited express Sonic makes two round trips a day as extra stops, mainly on weekends and holidays.",
+   "ja": "土休日を中心に特急ソニックが1日2往復臨時停車する。",
+   "en": "Mainly on weekends and holidays, a limited express stops here temporarily two round trips a day.",
    "quote": "2010年（平成21年）2月11日：土休日を中心に、特急ソニック1日2往復臨時停車（※同年4月4日まで実施）。",
-   "source": "S1"
-  },
-  {
-   "year": 2014,
-   "ja": "駅ビル「フレスタ千早」が「えきマチ1丁目 千早」に名称変更する。",
-   "en": "The station building is renamed to a different name.",
-   "quote": "2014年（平成26年）10月14日：駅ビル「フレスタ千早」が、「えきマチ1丁目 千早」に名称変更。",
-   "source": "S1"
-  },
-  {
-   "year": 2017,
-   "ja": "西鉄千早駅が駅ナンバリングを導入する。",
-   "en": "Nishitetsu Chihaya Station adopts station numbering.",
-   "quote": "2017年（平成29年）2月1日：駅ナンバリングを導入。",
    "source": "S1"
   }
  ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "千",
+   "reading": null,
+   "term_en": "Chi (first character of Chihaya)",
+   "ja": "「千」は博多湾を指す。",
+   "en": "The character refers to a nearby bay.",
+   "quotes": [
+    "「千」は博多湾を指し、「この近辺から博多湾の潮の流れが速く（早く）なる」という意味合いから付いた地名と言われる。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [
   {
    "kind": "timeline",
    "reason": "text not supported by quote",
    "item": {
-    "year": 1959,
-    "text": "西日本鉄道の名香野駅が線路と共に新たな位置に移転する。",
-    "quote": "1959年（昭和34年）3月1日：線路と共に駅を移転。",
+    "year": 2004,
+    "text": "西鉄の名香野駅が高架化に伴い移転し西鉄千早駅に改称される。",
+    "quote": "2004年（平成16年）8月2日：高架化に伴い移転し西鉄千早駅に改称。当初の予定では8月1日営業開始だったが、台風接近のため2日に延期した。",
     "source": "S1"
    }
   },
@@ -202,9 +193,9 @@
    "kind": "timeline",
    "reason": "text not supported by quote",
    "item": {
-    "year": 2004,
-    "text": "西日本鉄道の名香野駅が高架化に伴い移転し、西鉄千早駅に改称する。",
-    "quote": "2004年（平成16年）8月2日：高架化に伴い移転し西鉄千早駅に改称。",
+    "year": 1959,
+    "text": "西鉄の名香野駅が線路と共に移転となる。",
+    "quote": "1959年（昭和34年）3月1日：線路と共に駅を移転。",
     "source": "S1"
    }
   }

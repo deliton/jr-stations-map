@@ -1,10 +1,11 @@
 {
  "station_id": "Q6416385",
  "name_ja": "象潟駅",
+ "town": "Q847550",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,24 +27,6 @@
     "駅周辺"
    ],
    "chars": 1196
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "にかほ市",
-   "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82",
-   "revision": 112196882,
-   "revision_time": "2026-12-18T06:54:39Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 町名",
-    "歴史 / 合併までのいきさつ",
-    "歴史 / 新住所表示"
-   ],
-   "chars": 1001
   }
  ],
  "review": [],
@@ -159,16 +142,6 @@
    "source": "S1"
   },
   {
-   "year": 2005,
-   "month": 10,
-   "day": 1,
-   "era": "平成17年",
-   "era_ok": true,
-   "text": "由利郡内の3町(仁賀保町、金浦町、象潟町)が新設合併して発足。同時に由利郡が消滅した。",
-   "quote": "2005年（平成17年）10月1日:由利郡内の3町（仁賀保町、金浦町、象潟町）が新設合併して発足。同時に由利郡が消滅した。",
-   "source": "S2"
-  },
-  {
    "year": 2006,
    "month": 3,
    "day": 24,
@@ -230,8 +203,8 @@
   }
  ],
  "about": {
-  "ja": "象潟駅は、秋田県にかほ市にある、JR東日本羽越本線の駅である。特急「いなほ」が停車する。2002年に東北の駅百選に選定された。",
-  "en": "Kisakata Station is a station on the JR East Uetsu Main Line in Nikaho, Akita Prefecture. The limited express Inaho stops here. It was selected for the Tohoku 100 Stations list in 2002.",
+  "ja": "象潟駅は、秋田県にかほ市にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。特急「いなほ」が停車する。2002年（平成14年）に、東北の駅百選に選定された。",
+  "en": "Kisakata Station is a station on the Uetsu Main Line operated by JR East in Nikaho, Akita Prefecture. The limited express Inaho stops at the station. In 2002, it was selected as one of the Hundred Stations of Tohoku.",
   "quotes": [
    "象潟駅（きさかたえき）は、秋田県にかほ市象潟町字家の後（いえのうしろ）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
    "特急「いなほ」が停車する。",
@@ -241,86 +214,86 @@
  "timeline": [
   {
    "year": 1921,
-   "ja": "鉄道省の陸羽西線の駅として新設される",
-   "en": "Is newly opened as a station on the Rikuu West Line by the Railway Ministry",
-   "quote": "1921年（大正10年）11月15日：鉄道省（国鉄）陸羽西線・吹浦 - 象潟間開通の際、由利郡象潟町に新設。",
+   "ja": "象潟駅が由利郡象潟町に新設される。",
+   "en": "Kisakata Station is newly built in Kisakata Town.",
+   "quote": "11月15日：鉄道省（国鉄）陸羽西線・吹浦 - 象潟間開通の際、由利郡象潟町に新設。",
    "source": "S1"
   },
   {
    "year": 1966,
-   "ja": "駅舎が改築される",
-   "en": "The station building is rebuilt",
-   "quote": "1966年（昭和41年）11月19日：駅舎を改築する。",
+   "ja": "駅舎が改築される。",
+   "en": "The station building is rebuilt.",
+   "quote": "11月19日：駅舎を改築する。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "専用線発着の貨物取り扱いを廃止する",
-   "en": "Discontinues freight handling for arrivals and departures on private sidings",
-   "quote": "1984年（昭和59年）2月1日：専用線発着の貨物取り扱いを廃止。当駅からの貨物輸送を終了。",
+   "ja": "専用線発着の貨物取り扱いが廃止となる。",
+   "en": "Freight handling for dedicated-line arrivals and departures is discontinued.",
+   "quote": "2月1日：専用線発着の貨物取り扱いを廃止。当駅からの貨物輸送を終了。",
    "source": "S1"
   },
   {
    "year": 1985,
-   "ja": "荷物扱いを廃止する",
-   "en": "Discontinues baggage handling",
-   "quote": "1985年（昭和60年）3月14日：荷物扱いを廃止。",
+   "ja": "荷物扱いが廃止となる。",
+   "en": "Parcel handling is discontinued.",
+   "quote": "3月14日：荷物扱いを廃止。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化によりJR東日本の駅となる",
-   "en": "Becomes a JR East station as the JNR is divided and privatized",
+   "ja": "象潟駅がJR東日本の駅となる。",
+   "en": "Kisakata Station becomes a JR East station.",
    "quote": "4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
   },
   {
+   "year": 1987,
+   "ja": "みどりの窓口が開設される。",
+   "en": "A JR ticket office opens.",
+   "quote": "11月20日：みどりの窓口を開設。",
+   "source": "S1"
+  },
+  {
    "year": 1993,
-   "ja": "駅構内で貨物列車が脱線する事故が発生する",
-   "en": "An accident occurs in which a freight train derails within the station yard",
-   "quote": "1993年（平成5年）2月23日：駅構内で貨物列車が脱線する事故が発生。",
+   "ja": "駅構内で貨物列車が脱線する事故が発生する。",
+   "en": "A freight train derails within the station premises.",
+   "quote": "2月23日：駅構内で貨物列車が脱線する事故が発生。",
    "source": "S1"
-  },
-  {
-   "year": 2002,
-   "ja": "東北の駅百選に選定される",
-   "en": "Is selected for the Tohoku 100 Stations list",
-   "quote": "2002年（平成14年）：東北の駅百選に選定される。",
-   "source": "S1"
-  },
-  {
-   "year": 2005,
-   "ja": "にかほ市が由利郡の3町の新設合併により発足する",
-   "en": "Nikaho City is established through a new merger of three towns in the area",
-   "quote": "2005年（平成17年）10月1日:由利郡内の3町（仁賀保町、金浦町、象潟町）が新設合併して発足。同時に由利郡が消滅した。",
-   "source": "S2"
   },
   {
    "year": 2006,
-   "ja": "みどりの窓口を廃止する",
-   "en": "The staffed reserved-seat ticket window is discontinued",
-   "quote": "2006年（平成18年）3月24日：みどりの窓口を廃止。",
+   "ja": "みどりの窓口が廃止となる。",
+   "en": "The JR ticket office closes.",
+   "quote": "3月24日：みどりの窓口を廃止。",
    "source": "S1"
   },
   {
    "year": 2010,
-   "ja": "本楯駅と上浜駅間の各駅管理権限が羽後本荘駅に委譲され、自駅のみの管理となる",
-   "en": "Station management authority for the stations between Mototate and Kamihama is transferred to Ugo-Honjō Station, leaving this station managed on its own",
-   "quote": "2010年（平成22年）4月1日：本楯駅 - 上浜駅間各駅管理権限を羽後本荘駅に委譲し、自駅のみの管理となる。",
+   "ja": "駅の管理権限が自駅のみとなる。",
+   "en": "Station management authority covers only this station.",
+   "quote": "4月1日：本楯駅 - 上浜駅間各駅管理権限を羽後本荘駅に委譲し、自駅のみの管理となる。",
    "source": "S1"
   },
   {
    "year": 2012,
-   "ja": "駅舎がリニューアルされる",
-   "en": "The station building is renovated",
+   "ja": "指定席券売機が設置される。",
+   "en": "Reserved seat ticket machines are installed.",
+   "quote": "3月9日：「もしもし券売機Kaeruくん」に代わり、指定席券売機を設置。",
+   "source": "S1"
+  },
+  {
+   "year": 2012,
+   "ja": "駅舎がリニューアルされる。",
+   "en": "The station building is renovated.",
    "quote": "10月1日：プレ秋田デスティネーションキャンペーン開催に伴い、駅舎をリニューアル。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "駅長・助役が廃止され、羽後本荘駅の管理となる",
-   "en": "The stationmaster and assistant stationmaster posts are abolished, and the station is managed by Ugo-Honjō Station",
-   "quote": "象潟駅長・助役が廃止され、羽後本荘駅管理となる。",
+   "ja": "業務委託化により駅長と助役が廃止され、羽後本荘駅管理となる。",
+   "en": "Through outsourcing, the stationmaster and assistant stationmaster posts are abolished, and the station is managed from Ugo-Honjō Station.",
+   "quote": "4月1日：業務委託化。象潟駅長・助役が廃止され、羽後本荘駅管理となる。",
    "source": "S1"
   }
  ],
@@ -330,7 +303,7 @@
    "reading": null,
    "name_en": "Kisakata",
    "ja": "駅の北東方向に広がる景勝地である。",
-   "en": "A scenic area spreading to the northeast of the station.",
+   "en": "A scenic spot spreading to the northeast of the station.",
    "quotes": [
     "駅の北東方向は住宅地を抜けると景勝地の象潟が広がっている。"
    ],
@@ -338,6 +311,6 @@
   }
  ],
  "glossary": [],
- "highlights": [],
- "dropped": []
+ "dropped": [],
+ "corrected": []
 }

@@ -1,10 +1,11 @@
 {
  "station_id": "Q5695790",
  "name_ja": "蛇田駅",
+ "town": "Q270814",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -27,27 +28,6 @@
     "駅周辺"
    ],
    "chars": 1092
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "石巻市",
-   "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%BB%E5%B8%82",
-   "revision": 112191737,
-   "revision_time": "2026-12-17T20:24:54Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B7%BB%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 先史・古代",
-    "歴史 / 中世・近世",
-    "歴史 / 中世・近世 / サン・ファン・バウティスタ号と石巻",
-    "歴史 / 中世・近世 / 若宮丸の漂流と日本人世界一周",
-    "歴史 / 近代 / 明治維新",
-    "歴史 / 近代 / 町制施行から戦時期まで",
-    "歴史 / 近代 / 戦時下における石巻"
-   ],
-   "chars": 6164
   }
  ],
  "review": [],
@@ -175,7 +155,7 @@
  ],
  "about": {
   "ja": "蛇田駅は、宮城県石巻市にある、東日本旅客鉄道（JR東日本）仙石線の駅である。高城町駅から東北本線へ直通する仙石東北ラインの列車も停車する。",
-  "en": "Hebita Station is a station on the Senseki Line of JR East in Ishinomaki, Miyagi Prefecture. Trains on the through service from Takagimachi Station to the Tōhoku Main Line also stop here.",
+  "en": "Hebita Station is a station on the Senseki Line of JR East in Ishinomaki, Miyagi Prefecture. Trains of the through service running from Takagimachi Station onto the Tohoku Main Line also stop here.",
   "quotes": [
    "蛇田駅（へびたえき）は、宮城県石巻市蛇田字下谷地にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
    "高城町駅から東北本線へ直通する仙石東北ラインの列車も停車する。"
@@ -192,117 +172,83 @@
   {
    "year": 1944,
    "ja": "宮城電気鉄道が国有化され、運輸通信省の駅となる。",
-   "en": "The private railway is nationalized and the station becomes a station of the Ministry of Transport and Communications.",
+   "en": "The private railway company is nationalized, and the station becomes a station of the Ministry of Transport and Communications.",
    "quote": "1944年（昭和19年）5月1日：宮城電気鉄道が国有化され、運輸通信省の駅となる。",
    "source": "S1"
   },
   {
    "year": 1962,
    "ja": "貨物の取り扱いを廃止する。",
-   "en": "Freight handling is discontinued.",
+   "en": "Stops handling freight.",
    "quote": "1962年（昭和37年）4月1日：貨物の取り扱いを廃止。",
    "source": "S1"
   },
   {
    "year": 1970,
    "ja": "荷物の扱いを廃止し、無人化する。",
-   "en": "Parcel handling is discontinued and the station becomes unstaffed.",
+   "en": "Stops handling parcels and luggage and becomes unstaffed.",
    "quote": "1970年（昭和45年）7月1日：荷物の扱いを廃止。無人化。",
    "source": "S1"
   },
   {
    "year": 1987,
    "ja": "国鉄分割民営化によりJR東日本の駅となる。",
-   "en": "After the breakup and privatization of JNR, the station becomes a station of JR East.",
+   "en": "With the breakup and privatization of JNR, becomes a station of JR East.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
-   "source": "S1"
-  },
-  {
-   "year": 1987,
-   "ja": "有人化される。",
-   "en": "The station is staffed again.",
-   "quote": "1987年（昭和62年）：有人化。",
    "source": "S1"
   },
   {
    "year": 2003,
    "ja": "ICカード「Suica」の利用が可能となる。",
-   "en": "Suica IC card use becomes available.",
+   "en": "Becomes usable with the Suica IC card.",
    "quote": "2003年（平成15年）10月26日：ICカード「Suica」の利用が可能となる。",
    "source": "S1"
   },
   {
    "year": 2011,
+   "ja": "新駅舎およびトイレの供用を開始する。",
+   "en": "Begins service of the new station building and toilets.",
+   "quote": "3月11日：駅舎改修工事が完了し、新駅舎およびトイレの供用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2011,
    "ja": "東日本大震災の影響により、全線で不通となる。",
-   "en": "Due to the Great East Japan Earthquake, all lines are suspended.",
+   "en": "Due to the impact of the Great East Japan Earthquake, all lines are suspended.",
    "quote": "東日本大震災の影響により、全線で不通となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2011,
+   "ja": "矢本駅と石巻駅の間で運転を再開する。",
+   "en": "Resumes operation between Yamoto Station and Ishinomaki Station.",
+   "quote": "7月16日：矢本駅 - 石巻駅間で運転を再開。",
    "source": "S1"
   },
   {
    "year": 2012,
    "ja": "窓口の営業を再開する。",
-   "en": "The ticket window resumes operation.",
+   "en": "Resumes ticket window operations.",
    "quote": "2012年（平成24年）2月4日：窓口の営業を再開。",
    "source": "S1"
   },
   {
    "year": 2015,
    "ja": "仙石東北ラインの快速の停車駅となる。",
-   "en": "Becomes a stop for rapid trains on the through service.",
+   "en": "Becomes a stop for the rapid trains of the through service.",
    "quote": "2015年（平成27年）5月30日：同日運行開始の仙石東北ラインの列車のうち、快速の停車駅となる。",
    "source": "S1"
   },
   {
    "year": 2024,
    "ja": "えきねっとQチケのサービスを開始する。",
-   "en": "Launches a mobile ticketing service.",
+   "en": "Starts an e-ticket service offered by an online ticket booking site.",
    "quote": "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "寛永4年（1627年）に北上川・江合川・迫川が改修され、北上川で河川舟運が活発に行われることになる。",
-   "en": "In Kan'ei 4 (1627), three rivers in the area are improved, and river transport becomes busy on the region's main river.",
-   "quotes": [
-    "江戸時代になると、川村重吉により寛永4年（1627年）に北上川・江合川・迫川が改修されたことで北上川で河川舟運が活発に行われることになった。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "石巻港は奥州最大の米の集積港として発展し、石巻は交易都市として繁栄した。",
-   "en": null,
-   "quotes": [
-    "また、河村瑞賢による東廻り航路の開拓がなされると他藩の船も出入りするようになり、石巻港は「奥州最大の米の集積港」として発展し、石巻は交易都市として繁栄した。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1793年、石巻湊から千石船若宮丸が江戸へ向けて出港する。",
-   "en": "In 1793, a thousand-koku cargo ship sets sail from Ishinomaki port for Edo.",
-   "quotes": [
-    "寛政5年11月27日（1793年12月29日）、石巻湊から江戸へ向けて千石船「若宮丸」が出港した。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "town event that is not about the town's formation",
-   "item": {
-    "year": 1933,
-    "text": "石巻市が成立する。",
-    "quote": "4月1日に牡鹿郡石巻町を廃して石巻市が成立した。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "highlights",
-   "reason": "romanized name not from a source reading",
-   "item": "Ishinomaki Port develops as the largest rice collection port in Ōshū, and Ishinomaki prospers as a trading city."
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

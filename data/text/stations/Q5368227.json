@@ -1,10 +1,11 @@
 {
  "station_id": "Q5368227",
  "name_ja": "今宿駅",
+ "town": "Q26600",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 4,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -25,34 +26,6 @@
     "歴史"
    ],
    "chars": 720
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "福岡市",
-   "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
-   "revision": 112088897,
-   "revision_time": "2026-12-09T17:41:11Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 原始",
-    "歴史 / 伝説時代・古代",
-    "歴史 / 中世前半",
-    "歴史 / 中世前半 / 元寇",
-    "歴史 / 中世後半",
-    "歴史 / 近世",
-    "歴史 / 近代",
-    "歴史 / 現代",
-    "歴史 / 年表 / 原始 - 古墳時代",
-    "歴史 / 年表 / 古代",
-    "歴史 / 年表 / 中世",
-    "歴史 / 年表 / 近世",
-    "歴史 / 年表 / 明治時代"
-   ],
-   "chars": 6211
   }
  ],
  "review": [],
@@ -199,110 +172,101 @@
   }
  ],
  "about": {
-  "ja": "今宿駅は、福岡県福岡市西区にある、JR九州筑肥線の駅である。駅番号はJK03である。",
-  "en": "Imajuku Station is a station on the Chikuhi Line of JR Kyushu in Nishi-ku, Fukuoka, Fukuoka Prefecture. Its station number is JK03.",
+  "ja": "今宿駅は、福岡県福岡市西区にある、九州旅客鉄道（JR九州）筑肥線の駅である。1925年4月15日に北九州鉄道が開設した駅である。",
+  "en": "Imajuku Station is a station on the Chikuhi Line of JR Kyushu in Nishi Ward, Fukuoka, Fukuoka Prefecture. The station was opened by a railway company on April 15, 1925.",
   "quotes": [
    "今宿駅（いまじゅくえき）は、福岡県福岡市西区今宿駅前一丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
-   "駅番号はJK03。"
+   "1925年（大正14年）4月15日：北九州鉄道が開設。"
   ]
  },
  "timeline": [
   {
    "year": 1925,
    "ja": "北九州鉄道の駅として開設される",
-   "en": "The station opens as a station of a former private railway company.",
+   "en": "Opens as a station of a railway company",
    "quote": "1925年（大正14年）4月15日：北九州鉄道が開設。",
    "source": "S1"
   },
   {
    "year": 1937,
    "ja": "北九州鉄道が国有化され、鉄道省が所管となる",
-   "en": "The company is nationalized and the Ministry of Railways takes over management.",
+   "en": "The railway company is nationalized and the Ministry of Railways takes over management",
    "quote": "1937年（昭和12年）10月1日：北九州鉄道が国有化され、鉄道省が所管。",
    "source": "S1"
   },
   {
-   "year": 1943,
-   "ja": "ブロック造の駅舎に改築される",
-   "en": "The station building is rebuilt in block construction.",
-   "quote": "1943年（昭和18年）：ブロック造の駅舎に改築",
-   "source": "S1"
-  },
-  {
    "year": 1975,
-   "ja": "貨物取扱が廃止される",
-   "en": "Freight handling is discontinued.",
+   "ja": "貨物取扱が廃止となる",
+   "en": "Freight handling is discontinued",
    "quote": "1975年（昭和50年）3月10日：貨物取扱廃止。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "荷物扱いが廃止される",
-   "en": "Parcel handling is discontinued.",
+   "ja": "荷物扱いが廃止となる",
+   "en": "Parcel and luggage handling is discontinued",
    "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1986,
    "ja": "駅舎が改築される",
-   "en": "The station building is rebuilt.",
+   "en": "The station building is rebuilt",
    "quote": "1986年（昭和61年）：駅舎改築。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化に伴い、九州旅客鉄道（JR九州）の駅となる",
-   "en": "With the privatization and breakup of JNR, the station becomes a station of JR Kyushu.",
+   "ja": "九州旅客鉄道（JR九州）の駅となる",
+   "en": "Becomes a station of JR Kyushu",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、九州旅客鉄道（JR九州）の駅となる。",
    "source": "S1"
   },
   {
+   "year": 1998,
+   "ja": "普通列車が強風で脱線し、6人が重軽傷を負う事故が起きる",
+   "en": "An accident occurs in which a local train derails in strong winds and six people are seriously or lightly injured",
+   "quote": "19時11分ごろ、西唐津発福岡空港行き6両編成の普通列車が当駅に到着する直前に強風に煽られて先頭車1両が脱線し、6人が重軽傷を負う事故が発生。",
+   "source": "S1"
+  },
+  {
    "year": 1999,
-   "ja": "自動改札機を設置し、供用を開始する",
-   "en": "Automatic ticket gates are installed and service begins.",
+   "ja": "自動改札機を設置し、供用が開始される",
+   "en": "Automatic ticket gates are installed and begin operation",
    "quote": "1999年（平成11年）12月18日：自動改札機を設置し、供用開始。",
    "source": "S1"
   },
   {
    "year": 2010,
-   "ja": "ICカード「SUGOCA」の利用を開始する",
-   "en": "An IC card is accepted for use.",
+   "ja": "ICカード「SUGOCA」の利用が開始される",
+   "en": "Use of the IC card SUGOCA begins",
    "quote": "2010年（平成22年）3月13日：ICカード「SUGOCA」の利用を開始。",
    "source": "S1"
   },
   {
    "year": 2014,
    "ja": "今宿駅長が廃止され、業務委託化される",
-   "en": "The station master post is abolished and station duties are outsourced.",
+   "en": "The Imajuku Station master post is abolished and station operations are outsourced",
    "quote": "2014年（平成26年）3月20日：今宿駅長廃止。業務委託化。",
    "source": "S1"
   },
   {
    "year": 2021,
-   "ja": "ホームドアの使用を開始する",
-   "en": "Platform screen doors begin to be used.",
+   "ja": "ホームドアの使用が開始される",
+   "en": "Platform doors begin to be used",
    "quote": "2021年（令和3年）3月13日：ホームドアの使用を開始。",
    "source": "S1"
   },
   {
    "year": 2023,
-   "ja": "JR九州サービスサポートへの業務委託が終了し、JR九州直営となる",
-   "en": "Outsourcing to an affiliated service company ends and the station is run directly by JR Kyushu.",
+   "ja": "JR九州サービスサポートへの業務委託が終了し、JR九州の直営駅となる",
+   "en": "The outsourcing to an affiliated JR Kyushu service company ends and it becomes a station directly operated by JR Kyushu",
    "quote": "2023年（令和5年）10月1日：JR九州サービスサポートへの業務委託を終了し、同社の業務委託駅がJR九州直営となる。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "福岡市では平野部に今宿大塚古墳などの前方後円墳が点在する。",
-   "en": "In Fukuoka City, keyhole-shaped burial mounds such as the Imajuku Ōtsuka tumulus are scattered across the plain.",
-   "quotes": [
-    "市内各地に古墳が残っており、平野部には那珂八幡古墳、東光寺剣塚古墳、梅林古墳、今宿大塚古墳などの前方後円墳が点在し、油山などの丘陵部には油山古墳群、金武古墳群、今宿古墳群などの円墳の分布地帯がある。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": []
+ "dropped": [],
+ "corrected": []
 }

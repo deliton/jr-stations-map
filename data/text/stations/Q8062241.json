@@ -1,10 +1,11 @@
 {
  "station_id": "Q8062241",
  "name_ja": "遊佐駅",
+ "town": "Q1347481",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -25,23 +26,6 @@
     "歴史"
    ],
    "chars": 420
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "遊佐町",
-   "url": "https://ja.wikipedia.org/wiki/%E9%81%8A%E4%BD%90%E7%94%BA",
-   "revision": 112197173,
-   "revision_time": "2026-12-18T07:21:56Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%8A%E4%BD%90%E7%94%BA&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 沿革",
-    "出身有名人 / 歴史上"
-   ],
-   "chars": 1270
   }
  ],
  "review": [],
@@ -55,26 +39,6 @@
    "text": "開業。一般駅。",
    "quote": "1919年（大正8年）12月5日：開業。一般駅。",
    "source": "S1"
-  },
-  {
-   "year": 1941,
-   "month": 4,
-   "day": 1,
-   "era": "昭和16年",
-   "era_ok": true,
-   "text": "町制施行し遊佐町となる。",
-   "quote": "1941年（昭和16年）4月1日 - 町制施行し遊佐町となる。",
-   "source": "S2"
-  },
-  {
-   "year": 1954,
-   "month": 8,
-   "day": 1,
-   "era": "昭和29年",
-   "era_ok": true,
-   "text": "飽海郡遊佐町、稲川村、西遊佐村、蕨岡村、高瀬村、吹浦村が合併し、遊佐町を新設。",
-   "quote": "1954年（昭和29年）8月1日 - 飽海郡遊佐町、稲川村、西遊佐村、蕨岡村、高瀬村、吹浦村が合併し、遊佐町を新設。",
-   "source": "S2"
   },
   {
    "year": 1978,
@@ -115,26 +79,6 @@
    "text": "国鉄分割民営化により、JR東日本の駅となる。",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
-  },
-  {
-   "year": 2003,
-   "month": 2,
-   "day": 1,
-   "era": "平成15年",
-   "era_ok": true,
-   "text": "酒田市と飽海郡4町(遊佐町、八幡町、平田町、松山町)で「庄内北部地域合併協議会(法定協議会)」を設置。",
-   "quote": "2003年（平成15年）2月1日 - 酒田市と飽海郡4町（遊佐町、八幡町、平田町、松山町）で「庄内北部地域合併協議会（法定協議会）」を設置。",
-   "source": "S2"
-  },
-  {
-   "year": 2004,
-   "month": 10,
-   "day": 6,
-   "era": "平成16年",
-   "era_ok": true,
-   "text": "協議の難航から協議会が休止(事実上の離脱)。その後残りの1市3町は新たに協議会を立ち上げ合併した。この合併の結果、遊佐町は飽海郡に属する唯一の自治体となった。",
-   "quote": "2004年（平成16年）10月6日 - 協議の難航から協議会が休止（事実上の離脱）。その後残りの1市3町は新たに協議会を立ち上げ合併した。この合併の結果、遊佐町は飽海郡に属する唯一の自治体となった。",
-   "source": "S2"
   },
   {
    "year": 2007,
@@ -188,8 +132,8 @@
   }
  ],
  "about": {
-  "ja": "遊佐駅は山形県遊佐町にある、JR東日本羽越本線の駅である。特急「いなほ」、臨時快速「海里」が停車する。",
-  "en": "Yuza Station is a station on the JR East Uetsu Main Line in Yuza, Yamagata Prefecture. The limited express Inaho and a temporary rapid train stop here.",
+  "ja": "遊佐駅は、山形県遊佐町にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。特急「いなほ」、臨時快速「海里」が停車する。",
+  "en": "Yuza Station is a station on the Uetsu Main Line of JR East in Yuza, Yamagata Prefecture. The limited express Inaho and a special rapid train stop here.",
   "quotes": [
    "遊佐駅（ゆざえき）は、山形県飽海郡遊佐町遊佐字石田にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
    "特急「いなほ」、臨時快速「海里」が停車する。"
@@ -198,138 +142,77 @@
  "timeline": [
   {
    "year": 1919,
-   "ja": "遊佐駅が一般駅として開業する。",
-   "en": "Yuza Station opens as an ordinary station.",
+   "ja": "一般駅として開業する",
+   "en": "Opens as a general station.",
    "quote": "1919年（大正8年）12月5日：開業。一般駅。",
    "source": "S1"
   },
   {
-   "year": 1941,
-   "ja": "遊佐町が町制を施行する。",
-   "en": "Yuza becomes a town.",
-   "quote": "1941年（昭和16年）4月1日 - 町制施行し遊佐町となる。",
-   "source": "S2"
-  },
-  {
    "year": 1978,
-   "ja": "遊佐駅が貨物の取り扱いを廃止する。",
-   "en": "Yuza Station stops handling freight.",
+   "ja": "貨物の取り扱いを廃止する",
+   "en": "Stops freight handling.",
    "quote": "1978年（昭和53年）9月20日：貨物の取り扱いを廃止。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "遊佐駅が直営駅から業務委託駅となる。",
-   "en": "Yuza Station changes from a directly operated station to a contracted station.",
+   "ja": "直営駅から業務委託駅となる",
+   "en": "Changes from a directly operated station to a contracted-out station.",
    "quote": "1984年（昭和59年）3月19日：直営駅から業務委託駅となる。",
    "source": "S1"
   },
   {
    "year": 1986,
-   "ja": "遊佐駅が駅員無配置駅となり、簡易委託化される。",
-   "en": "Yuza Station has no station staff and becomes a simplified contracted station.",
+   "ja": "駅員無配置駅となり、簡易委託化となる",
+   "en": "Becomes an unstaffed station and switches to simplified contracting.",
    "quote": "1986年（昭和61年）11月1日：駅員無配置駅となり、簡易委託化。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "遊佐駅が国鉄分割民営化によりJR東日本の駅となる。",
-   "en": "Yuza Station becomes a JR East station as the Japanese National Railways is split up and privatized.",
+   "ja": "国鉄分割民営化により、JR東日本の駅となる",
+   "en": "With the JNR breakup and privatization, becomes a JR East station.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
   },
   {
-   "year": 2004,
-   "ja": "遊佐町が飽海郡で唯一の自治体となる。",
-   "en": "Yuza becomes the only municipality in its district.",
-   "quote": "この合併の結果、遊佐町は飽海郡に属する唯一の自治体となった。",
-   "source": "S2"
-  },
-  {
    "year": 2007,
-   "ja": "遊佐駅が新駅舎建設に伴い仮駅舎となる。",
-   "en": "Yuza Station uses a temporary station building while a new station building is constructed.",
+   "ja": "新駅舎建設に伴い、仮駅舎となる",
+   "en": "Becomes a temporary station building while the new station building is built.",
    "quote": "2007年（平成19年）8月：新駅舎建設に伴い、仮駅舎となる。",
    "source": "S1"
   },
   {
    "year": 2008,
-   "ja": "遊佐駅が新駅舎での営業を開始する。",
-   "en": "Yuza Station begins operating in its new station building.",
+   "ja": "新駅舎での営業を開始する",
+   "en": "Starts operations in the new station building.",
    "quote": "3月1日：新駅舎での営業を開始。",
    "source": "S1"
   },
   {
+   "year": 2008,
+   "ja": "駅舎との複合施設である遊佐元町地域交流センターが開業する",
+   "en": "A community exchange center combined with the station building opens.",
+   "quote": "3月31日：駅舎との複合施設である遊佐元町地域交流センターが開業。",
+   "source": "S1"
+  },
+  {
    "year": 2010,
-   "ja": "遊佐駅の管理駅が象潟駅から羽後本荘駅に変更となる。",
-   "en": "The managing station of Yuza Station changes from Kisakata Station to Ugo-Honjō Station.",
+   "ja": "管理駅が象潟駅から羽後本荘駅に変更となる",
+   "en": "The managing station changes from Kisakata Station to Ugo-Honjō Station.",
    "quote": "2010年（平成22年）4月1日：象潟駅から羽後本荘駅に管理駅が変更となる。",
    "source": "S1"
   },
   {
    "year": 2024,
-   "ja": "遊佐駅でえきねっとQチケのサービスを開始する。",
-   "en": "Yuza Station starts an online ticket service.",
+   "ja": "えきねっとQチケのサービスを開始する",
+   "en": "Starts a quick-ticket service on the online booking site.",
    "quote": "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "遊佐の地名は延長5年（927年）の『延喜式』に、出羽国駅馬「遊佐 十疋」として記されている。",
-   "en": "The place name Yuza is recorded in the Engishiki of 927 as \"Yuza, ten horses\" among the post horses of Dewa Province.",
-   "quotes": [
-    "遊佐の地名が歴史に登場するのは延長5年（927年）の『延喜式』二十八、兵部省、諸国駅馬の項にある出羽国駅馬「遊佐 十疋」という記述である。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "承平7年（937年）の『和名類聚抄』に「遊佐郷」とあり、文字も音もそのまま伝えられている珍しい例とされる。",
-   "en": null,
-   "quotes": [
-    "また、承平7年（937年）の『和名類聚抄』にも「遊佐郷」とあり、千年以上前から文字も音もそのまま伝えられている珍しい例とされる。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "久安4年（1148年）には藤原忠実が子の頼長に遊佐荘などを譲った記録があり、藤原摂関家の北限の荘園が立荘されていた。",
-   "en": "In 1148, a record shows that a Fujiwara regent handed over, among other estates, the Yuza manor to his son, and that the northernmost manor of the Fujiwara regent family had been established.",
-   "quotes": [
-    "久安4年（1148年）には関白の藤原忠実が子の頼長に「遊佐荘」などを譲った記録があり、藤原摂関家の北限の荘園が立荘されていた。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "宝暦5年（1755年）に歴史的大飢饉（宝暦の飢饉）が起きた。",
-   "en": null,
-   "quotes": [
-    "宝暦5年（1755年）、歴史的大飢饉（宝暦の飢饉）。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "text not supported by quote",
-   "item": {
-    "year": 1954,
-    "text": "遊佐町が稲川村など複数の村と合併し新設される。",
-    "quote": "1954年（昭和29年）8月1日 - 飽海郡遊佐町、稲川村、西遊佐村、蕨岡村、高瀬村、吹浦村が合併し、遊佐町を新設。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "highlights",
-   "reason": "romanized name not from a source reading",
-   "item": "In the Wamyō Ruijushō of 937, an old district called Yuza is mentioned, a rare case where both the characters and the sound have been passed down unchanged."
-  },
-  {
-   "kind": "highlights",
-   "reason": "romanized name not from a source reading",
-   "item": "In 1755, a major historical famine occurred (the Hōreki famine)."
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

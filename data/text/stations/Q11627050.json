@@ -1,10 +1,11 @@
 {
  "station_id": "Q11627050",
  "name_ja": "西の里信号場",
+ "town": "Q817278",
  "generated_on": "2026-12-20",
- "status": "rejected",
+ "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 4,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -28,22 +29,6 @@
     "歴史 / 名称の由来"
    ],
    "chars": 964
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "北広島市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82",
-   "revision": 112164070,
-   "revision_time": "2026-12-15T16:10:35Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 年表"
-   ],
-   "chars": 2149
   }
  ],
  "review": [
@@ -61,16 +46,6 @@
    "source": "S1"
   },
   {
-   "year": 1996,
-   "month": null,
-   "day": null,
-   "era": "平成08年",
-   "era_ok": true,
-   "text": "紋別キャンパスから道都大学(現在の星槎道都大学)美術学部が移転。9月1日に市制施行・即日改称し、北広島市となる。(これにより、札幌郡が消滅。)広島市の「広島平和記念公園」にある「平和の灯(ともしび)」分火。",
-   "quote": "1996年（平成08年）：紋別キャンパスから道都大学（現在の星槎道都大学）美術学部が移転。9月1日に市制施行・即日改称し、北広島市となる。(これにより、札幌郡が消滅。)広島市の「広島平和記念公園」にある「平和の灯（ともしび）」分火。",
-   "source": "S2"
-  },
-  {
    "year": 2016,
    "month": null,
    "day": null,
@@ -81,40 +56,40 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "西の里信号場は、北海道北広島市にある北海道旅客鉄道（JR北海道）千歳線の信号場である。",
+  "en": "Nishinosato Signal Base is a signal base on the Chitose Line of JR Hokkaido in Kitahiroshima, Hokkaido.",
+  "quotes": [
+   "西の里信号場（にしのさとしんごうじょう）は、北海道北広島市西の里にある、北海道旅客鉄道（JR北海道）千歳線の信号場である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1992,
+   "ja": "北海道旅客鉄道の信号場として北広島駅 - 上野幌駅（新線上の2代目）間に新設される。",
+   "en": "As a signal base of JR Hokkaido, it is newly built between the station at Kitahiroshima and Kami-Nopporo Station (the second one on the new line).",
+   "quote": "1992年（平成4年）7月1日：JR北海道の信号場として北広島駅 - 上野幌駅（新線上の2代目）間に新設。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "この信号場は実質的な使用を停止し、その後副本線が撤去される。",
+   "en": "This signal base stops its actual use, and its auxiliary track is then removed.",
+   "quote": "2016年（平成28年）：同年頃から実質的な使用を停止。その後副本線が撤去される。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "highlights": [],
  "dropped": [
   {
    "kind": "timeline",
    "reason": "before the station opened and not about it",
    "item": {
-    "year": 1894,
-    "text": "大曲・島松が月寒村から分離して広島村となる。",
-    "quote": "1894年（明治27年）：大曲・島松が月寒村から分離して広島村となり、戸長役場設置。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
     "year": 1961,
-    "text": "上野幌駅 - 北広島駅間に信号場が新設される。",
-    "quote": "1961年（昭和36年）1月14日：日本国有鉄道千歳線上野幌駅（旧線上の初代駅） - 北広島駅間に新設。事務管理コードは▲131412。",
+    "text": "日本国有鉄道千歳線の信号場として上野幌駅（旧線上の初代駅）- 北広島駅間に新設される。",
+    "quote": "1961年（昭和36年）1月14日：日本国有鉄道千歳線上野幌駅（旧線上の初代駅） - 北広島駅間に新設。",
     "source": "S1"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1968,
-    "text": "町制施行により広島町となる。",
-    "quote": "1968年（昭和43年）：町制施行し、広島町となる。役場新庁舎完成。",
-    "source": "S2"
    }
   },
   {
@@ -122,8 +97,8 @@
    "reason": "before the station opened and not about it",
    "item": {
     "year": 1973,
-    "text": "初代の信号場が複線の新線開通により廃止される。",
-    "quote": "初代の信号場は、上野幌駅（初代） - 北広島駅間が9.5 kmと当時単線であった千歳線で最も駅間が長かったことから、1961年（昭和36年）に輸送力増強の一環として設置され、1973年（昭和48年）に複線の新線が開通したことで廃止された。",
+    "text": "苗穂駅 - 北広島駅間の旧線が白石駅 - 新札幌駅 - 北広島駅間の複線新線へ切り替えられ、同日付で廃止となる。",
+    "quote": "1973年（昭和48年）9月10日：苗穂駅 - 北広島駅間旧線を、白石駅 - 新札幌駅 - 北広島駅間複線新線へ切り替え、同日付で廃止。",
     "source": "S1"
    }
   },
@@ -131,25 +106,22 @@
    "kind": "glossary",
    "reason": "text not supported by quote",
    "item": {
-    "term": "仮乗降場",
-    "text": "一部の気動車列車が旅客扱いを行い、乗降可能であった状態を指す語。",
+    "term": "信号場",
+    "text": "列車の行き違いや追い抜きを行うために設けられた施設である。",
     "quotes": [
-     "供用当時の文献には、一部の気動車列車が旅客扱いを行い、乗降可能であった（いわゆる仮乗降場）という記述も見られる。"
+     "途中で列車の追い抜きを可能にするため、1992年（平成4年）に改めて初代信号場のやや南の新線上に設置された信号場である。"
     ],
     "source": "S1"
    }
   },
   {
    "kind": "translation",
-   "reason": "timeline count differs",
+   "reason": "romanized name not from a source reading",
    "item": {
-    "about": "Nishinosato Signal Base is a signal base on the Chitose Line of Japan Freight... ",
-    "timeline": [],
-    "places": [],
-    "glossary": [],
-    "highlights": [],
-    "romanized": []
+    "ja": "里信号場",
+    "en": "Nishinosato Signal Base"
    }
   }
- ]
+ ],
+ "corrected": []
 }

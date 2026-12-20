@@ -1,10 +1,11 @@
 {
  "station_id": "Q11401123",
  "name_ja": "北余目駅",
+ "town": "Q1348827",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,26 +27,20 @@
     "駅周辺"
    ],
    "chars": 565
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "庄内町",
-   "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%94%BA",
-   "revision": 112197170,
-   "revision_time": "2026-12-18T07:21:42Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%86%85%E7%94%BA&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 町名の選定",
-    "歴史 / 年表"
-   ],
-   "chars": 763
   }
  ],
  "review": [],
  "rule_timeline": [
+  {
+   "year": 1963,
+   "month": 12,
+   "day": 1,
+   "era": "昭和38年",
+   "era_ok": true,
+   "text": "駅工事着工。",
+   "quote": "1963年（昭和38年）12月1日：駅工事着工。",
+   "source": "S1"
+  },
   {
    "year": 1964,
    "month": 2,
@@ -65,16 +60,6 @@
    "text": "国鉄分割民営化により、JR東日本の駅となる。",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
-  },
-  {
-   "year": 2005,
-   "month": 7,
-   "day": 1,
-   "era": "平成17年",
-   "era_ok": true,
-   "text": "東田川郡余目町と立川町の新設合併により、庄内町が発足。",
-   "quote": "7月1日：東田川郡余目町と立川町の新設合併により、庄内町が発足。",
-   "source": "S2"
   },
   {
    "year": 2022,
@@ -118,8 +103,8 @@
   }
  ],
  "about": {
-  "ja": "北余目駅は山形県庄内町にある、JR東日本羽越本線の駅である。余目駅から乗り入れる陸羽西線の列車も停車する。",
-  "en": "Kita-Amarume Station is a station on the JR East Uetsu Main Line in Shōnai-machi, Yamagata Prefecture. Rikuu West Line trains running through from Amarume Station also stop here.",
+  "ja": "北余目駅は、山形県庄内町にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。余目駅から乗り入れる陸羽西線の列車も停車する。",
+  "en": "Kita-Amarume Station is a station on the Uetsu Main Line operated by JR East in Shōnai, Yamagata Prefecture. Trains of the Rikuu West Line running through from Amarume Station also stop here.",
   "quotes": [
    "北余目駅（きたあまるめえき）は、山形県東田川郡庄内町平岡にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
    "余目駅から乗り入れる陸羽西線の列車も停車する。"
@@ -127,90 +112,88 @@
  },
  "timeline": [
   {
+   "year": 1963,
+   "ja": "北余目駅の工事が着工される。",
+   "en": "Construction of Kita-Amarume Station begins.",
+   "quote": "1963年（昭和38年）12月1日：駅工事着工。",
+   "source": "S1"
+  },
+  {
    "year": 1964,
-   "ja": "北余目駅が国鉄羽越本線の駅として新設開業する。",
-   "en": "Kita-Amarume Station opens as a new station on the JNR Uetsu Main Line.",
+   "ja": "北余目駅が羽越本線余目 - 砂越間に新設開業する。",
+   "en": "Kita-Amarume Station opens as a new station on the Uetsu Main Line between Amarume and Sagoshi.",
    "quote": "1964年（昭和39年）2月1日：日本国有鉄道（国鉄）羽越本線余目 - 砂越間に新設開業。無人駅。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化により、JR東日本の駅となる。",
-   "en": "Following the JNR breakup and privatization, it becomes a station of JR East.",
+   "ja": "北余目駅がJR東日本の駅となる。",
+   "en": "Kita-Amarume Station becomes a JR East station.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
   },
   {
-   "year": 2005,
-   "ja": "余目町と立川町の新設合併により庄内町が発足する。",
-   "en": "Shōnai-machi is formed through a new merger of Amarume Town and Tachikawa Town.",
-   "quote": "7月1日：東田川郡余目町と立川町の新設合併により、庄内町が発足。",
-   "source": "S2"
-  },
-  {
    "year": 2022,
-   "ja": "陸羽西線ならびに同線からの羽越本線直通列車が運行休止され、バス代行となる。",
-   "en": "The Rikuu West Line and the through trains from it onto the Uetsu Main Line are suspended, and bus replacement services begin.",
+   "ja": "陸羽西線ならびに同線からの羽越本線直通列車が運行休止となり、バス代行となる。",
+   "en": "The Rikuu West Line and the Uetsu Main Line through trains from that line are suspended and replaced by buses.",
    "quote": "2022年（令和4年）5月14日：高屋道路の（仮称）高屋トンネル建設関連工事に伴い、陸羽西線ならびに同線からの羽越本線直通列車が運行休止、バス代行となる。代行バスのりばは平岡農村公園付近に設置。",
    "source": "S1"
   },
   {
    "year": 2023,
    "ja": "代行バスのりばを約900メートル南に移設する。",
-   "en": "The bus replacement stop is moved about 900 meters south.",
+   "en": "The replacement bus stop is moved about 900 meters south.",
    "quote": "2023年（令和5年）3月13日：代行バスのりばを約900メートル南に移設。",
    "source": "S1"
   },
   {
    "year": 2024,
-   "ja": "えきねっとQチケのサービスを開始する。",
-   "en": "An online ticket service begins.",
+   "ja": "北余目駅でえきねっとQチケのサービスを開始する。",
+   "en": "Kita-Amarume Station starts the mobile ticket service of the Eki-net booking site.",
    "quote": "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。",
    "source": "S1"
   },
   {
    "year": 2026,
-   "ja": "陸羽西線からの羽越本線直通列車の運行が再開される。",
-   "en": "Through train service from the Rikuu West Line onto the Uetsu Main Line resumes.",
+   "ja": "陸羽西線からの羽越本線直通列車の運行を再開する。",
+   "en": "Through trains on the Uetsu Main Line from the Rikuu West Line resume operation.",
    "quote": "2026年（令和8年）1月16日：陸羽西線からの羽越本線直通列車の運行を再開。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
+ "dropped": [
   {
-   "ja": "1894年に庄内地震が発生し、59人が死亡した。",
-   "en": "An earthquake occurs in the Shōnai area in 1894, killing 59 people.",
-   "quotes": [
-    "1894年（明治27年）10月22日：庄内地震により59人死亡。"
-   ],
-   "source": "S2"
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1943,
+    "text": "北余目信号場が開設される。",
+    "quote": "1943年（昭和18年）：北余目信号場が開設。",
+    "source": "S1"
+   }
   },
   {
-   "ja": "1971年に狩川で総雨量288ミリメートルを記録する集中豪雨が発生した。",
-   "en": "In 1971, torrential rain with a total rainfall of 288 millimeters occurs in Karikawa.",
-   "quotes": [
-    "1971年（昭和46年）7月：狩川で総雨量288ミリメートルを記録する集中豪雨発生。山崩れ、冠水・浸水被害、ガス管破損発生。"
-   ],
-   "source": "S2"
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1949,
+    "text": "北余目信号場が廃止される。",
+    "quote": "1949年（昭和24年）：北余目信号場が廃止。",
+    "source": "S1"
+   }
   },
   {
-   "ja": "2006年に狩川で観測史上最大となる162センチメートルの積雪を記録した。",
-   "en": "In 2006, a snow depth of 162 centimeters, the largest ever observed, is recorded in Karikawa.",
-   "quotes": [
-    "2006年（平成18年）2月12日：平成18年豪雪により、狩川で観測史上最大となる162センチメートルの積雪を記録。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "2024年に庄内町に大雨特別警報が発令された。",
-   "en": "In 2024, a heavy rain special warning is issued for Shōnai-machi.",
-   "quotes": [
-    "2024年（令和6年）7月25日：庄内町に大雨特別警報が発令。北楯大堰が堰き止められたほか、肝煎で町道が2件落橋する。"
-   ],
-   "source": "S2"
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1958,
+    "text": "北余目信号場が再度開設される。",
+    "quote": "1958年（昭和33年）1月：北余目信号場が再度開設。",
+    "source": "S1"
+   }
   }
  ],
- "dropped": []
+ "corrected": []
 }

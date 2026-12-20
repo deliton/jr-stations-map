@@ -1,10 +1,11 @@
 {
  "station_id": "Q2490360",
  "name_ja": "拓北駅",
+ "town": "Q65269105",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -28,21 +29,6 @@
     "駅周辺"
    ],
    "chars": 1578
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "拓北",
-   "url": "https://ja.wikipedia.org/wiki/%E6%8B%93%E5%8C%97",
-   "revision": 111335908,
-   "revision_time": "2026-10-10T06:31:41Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%8B%93%E5%8C%97&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史"
-   ],
-   "chars": 871
   }
  ],
  "review": [],
@@ -199,105 +185,98 @@
   }
  ],
  "about": {
-  "ja": "拓北駅は、北海道札幌市北区にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。1967年（昭和42年）12月15日に東篠路駅として開業し、1995年（平成7年）3月16日に拓北駅に改称された。",
+  "ja": "拓北駅は、北海道札幌市北区にあるJR北海道札沼線（学園都市線）の駅である。1967年に東篠路駅として開業した。",
   "en": null,
   "quotes": [
    "拓北駅（たくほくえき）は、北海道札幌市北区拓北6条3丁目にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
-   "1967年（昭和42年）12月15日：日本国有鉄道（国鉄）札沼線の東篠路駅（ひがししのろえき）として開業。",
-   "1995年（平成7年）3月16日：拓北駅（たくほくえき）に改称。"
+   "1967年（昭和42年）12月15日：日本国有鉄道（国鉄）札沼線の東篠路駅（ひがししのろえき）として開業。旅客のみ取扱う業務委託駅で、当初は単式ホーム1面1線だった。"
   ]
  },
  "timeline": [
   {
    "year": 1967,
-   "ja": "東篠路駅として日本国有鉄道札沼線の駅が開業する",
-   "en": "The station opens as Higashi Shinoro Station on the JNR Sasshō Line.",
-   "quote": "1967年（昭和42年）12月15日：日本国有鉄道（国鉄）札沼線の東篠路駅（ひがししのろえき）として開業。",
+   "ja": "日本国有鉄道札沼線の東篠路駅として開業する",
+   "en": "Opens as Higashi Shinoro Station on the Japanese National Railways Sasshō Line",
+   "quote": "1967年（昭和42年）12月15日：日本国有鉄道（国鉄）札沼線の東篠路駅（ひがししのろえき）として開業。旅客のみ取扱う業務委託駅で、当初は単式ホーム1面1線だった。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "当駅が桑園駅駅長の管理下に置かれる",
-   "en": "This station comes under the control of the stationmaster at Sōen Station.",
+   "ja": "拓北駅は桑園駅駅長の管理下となる",
+   "en": "Takuhoku Station comes under the management of the stationmaster of Sōen Station",
    "quote": "1984年（昭和59年）4月1日：同日付で新琴似駅に駅長が置かれなくなり桑園駅駅長の管理下に置かれたため、当駅も桑園駅管理下となる。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "JR北海道の駅となる",
-   "en": "It becomes a station of JR Hokkaido.",
+   "ja": "拓北駅はJR北海道の駅となる",
+   "en": "Takuhoku Station becomes a station of JR Hokkaido",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR北海道の駅となる。",
    "source": "S1"
   },
   {
    "year": 1995,
-   "ja": "拓北駅に改称する",
-   "en": "It is renamed Takuhoku Station.",
-   "quote": "1995年（平成7年）3月16日：拓北駅（たくほくえき）に改称。",
+   "ja": "拓北駅に改称される",
+   "en": "Takuhoku Station is renamed",
+   "quote": "1995年（平成7年）3月16日：拓北駅（たくほくえき）に改称。駅構内の複線化に伴い、上り線および1番ホームが増設され2面2線になり、跨線橋も設置されるが、複線化完了までの間は2番ホームの使用は停止された。駅舎改装。",
    "source": "S1"
   },
   {
    "year": 1998,
-   "ja": "自動改札機の供用が開始される",
-   "en": "Automatic ticket gates come into use.",
+   "ja": "自動改札機が設置され、供用が開始される",
+   "en": "Automatic ticket gates are installed and begin operation",
    "quote": "1998年（平成10年）12月31日：自動改札機を設置し、供用開始。",
    "source": "S1"
   },
   {
    "year": 2008,
-   "ja": "ICカード「Kitaca」の使用が開始される",
-   "en": "Use of the IC card Kitaca begins.",
+   "ja": "ICカード「Kitaca」が使用開始される",
+   "en": "The IC card \"Kitaca\" begins to be used",
    "quote": "2008年（平成20年）10月25日：ICカード「Kitaca」使用開始。",
    "source": "S1"
   },
   {
    "year": 2017,
-   "ja": "南口駅舎が移転する",
-   "en": "The south station building is relocated.",
-   "quote": "3月15日：南口駅舎が移転。",
+   "ja": "エレベーターが設置される",
+   "en": "An elevator is installed",
+   "quote": "3月30日：エレベーターを設置。",
    "source": "S1"
   },
   {
    "year": 2017,
-   "ja": "エレベーターが設置される",
-   "en": "An elevator is installed.",
-   "quote": "3月30日：エレベーターを設置。",
+   "ja": "南口駅舎が移転する",
+   "en": "The south-side station building is relocated",
+   "quote": "3月15日：南口駅舎が移転。",
    "source": "S1"
   },
   {
    "year": 2026,
    "ja": "みどりの窓口の営業が終了する",
-   "en": "The reserved-seat ticket counter closes.",
+   "en": "The staffed ticket counter closes",
    "quote": "2026年（令和8年）4月30日：みどりの窓口の営業を終了。",
    "source": "S1"
   }
  ],
  "places": [],
- "glossary": [],
- "highlights": [
+ "glossary": [
   {
-   "ja": "石狩川に接する辺りは、かつて釜谷臼と呼ばれていた。その名はアイヌ語で「平岩の岸があるところ」を意味する「カマ・ヤ・ウシ」に由来する地名である。",
-   "en": "Along the area beside the main river nearby, the land was once called Kamayausu. The name comes from an Ainu phrase meaning 'the place with the shore of Hiraiwa.'",
+   "term_ja": "興産社",
+   "reading": null,
+   "term_en": "Industrial Development Society",
+   "ja": "興産社は、1881年（明治14年）に当地に入植した徳島県人の団体である。",
+   "en": "The Industrial Development Society was a group of settlers from Tokushima Prefecture who settled this area in 1881 (Meiji 14).",
    "quotes": [
-    "札幌市北区の北東端、石狩川に接する辺りは、かつて釜谷臼（かまやうす）と呼ばれていた。",
-    "アイヌ語で「平岩の岸があるところ」を意味する「カマ・ヤ・ウシ」に由来する地名である。"
+    "1881年（明治14年）に当地に入植した徳島県人の団体、興産社にちなみ、集落は「興産社」と呼ばれるようになった。"
    ],
-   "source": "S2"
-  },
-  {
-   "ja": "1890年、アカンボ川排水溝が開削されたため土地が改良され、農耕地となった。",
-   "en": "In 1890, a drainage channel of a nearby river was dug, which improved the land and turned it into farmland.",
-   "quotes": [
-    "1890年（明治23年）、アカンボ川排水溝が開削されたため土地が改良され、農耕地となった。"
-   ],
-   "source": "S2"
+   "source": "S1"
   }
  ],
  "dropped": [
   {
    "kind": "about",
    "reason": "place name not from a source",
-   "item": "Takuhoku Station is a station on the JR Hokkaido Sasshō Line (Campus City Line) in Kita Ward, Sapporo, Hokkaido. It opened as Higashi Shinoro Station on December 15, 1967 (Shōwa 42), and was renamed Takuhoku Station on March 16, 1995 (Heisei 7)."
+   "item": "Takuhoku Station is a station on the JR Hokkaido Sasshō Line (known as the University Town Line) in Kita Ward, Sapporo, Hokkaido. It opened in 1967 as Higashi Shinoro Station."
   }
- ]
+ ],
+ "corrected": []
 }

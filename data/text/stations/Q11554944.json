@@ -1,10 +1,11 @@
 {
  "station_id": "Q11554944",
  "name_ja": "泉郷駅",
+ "town": "Q1205448",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 4,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,22 +27,6 @@
     "駅周辺"
    ],
    "chars": 458
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "玉川村",
-   "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E6%9D%91",
-   "revision": 112197439,
-   "revision_time": "2026-12-18T07:40:25Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E5%B7%9D%E6%9D%91&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 年表",
-    "歴史 / 村域の変遷"
-   ],
-   "chars": 152
   }
  ],
  "review": [],
@@ -55,16 +40,6 @@
    "text": "開業。",
    "quote": "1934年（昭和9年）12月4日：開業。",
    "source": "S1"
-  },
-  {
-   "year": 1955,
-   "month": 3,
-   "day": 31,
-   "era": "昭和30年",
-   "era_ok": true,
-   "text": "泉村、須釜村が合併し、玉川村が誕生。",
-   "quote": "1955年（昭和30年）3月31日 - 泉村、須釜村が合併し、玉川村が誕生。",
-   "source": "S2"
   },
   {
    "year": 1970,
@@ -108,70 +83,58 @@
   }
  ],
  "about": {
-  "ja": "泉郷駅は、福島県玉川村にある、東日本旅客鉄道（JR東日本）水郡線の駅である。福島空港の最寄りの鉄道駅である。",
-  "en": "Izumigō Station is a station on the Suigun Line operated by JR East, located in Tamakawa, Fukushima Prefecture. It is the railway station nearest to Fukushima Airport.",
+  "ja": "泉郷駅は、福島県石川郡玉川村大字小高字中村前にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+  "en": "Izumigō Station is a station on the Suigun Line of JR East, located in Tamakawa, Fukushima Prefecture.",
   "quotes": [
-   "泉郷駅（いずみごうえき）は、福島県石川郡玉川村大字小高字中村前にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
-   "福島空港最寄りの鉄道駅であるが、ターミナルビルまで徒歩約60分（約4.0 km）ほど掛かる。"
+   "泉郷駅（いずみごうえき）は、福島県石川郡玉川村大字小高字中村前にある、東日本旅客鉄道（JR東日本）水郡線の駅である。"
   ]
  },
  "timeline": [
   {
-   "year": 1955,
-   "ja": "泉村と須釜村が合併し、玉川村が誕生する。",
-   "en": "Two villages merge to form Tamakawa.",
-   "quote": "1955年（昭和30年）3月31日 - 泉村、須釜村が合併し、玉川村が誕生。",
-   "source": "S2"
+   "year": 1934,
+   "ja": "泉郷駅の開業が行われる。",
+   "en": "Izumigō Station opens.",
+   "quote": "1934年（昭和9年）12月4日：開業。",
+   "source": "S1"
   },
   {
    "year": 1970,
-   "ja": "貨物および荷物扱いを廃止し、無人化される。駅事務室は民間タクシーの営業所として貸し出され、簡易委託駅となる。",
-   "en": "Freight and parcel handling is discontinued and the station becomes unstaffed. The station office is leased as an office for a private taxi company, and the station becomes a simplified contract station.",
+   "ja": "泉郷駅で貨物および荷物扱いを廃止し、無人化する。",
+   "en": "Izumigō Station stops handling freight and parcels and becomes unstaffed.",
    "quote": "1970年（昭和45年）10月1日：貨物および荷物扱いを廃止。無人化。駅事務室を民間タクシーの営業所として貸し出し、乗車券発売を委託した簡易委託駅となる。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化により、東日本旅客鉄道の駅となる。",
-   "en": "Following the breakup and privatization of JNR, the station becomes a station of JR East.",
+   "ja": "国鉄分割民営化により、泉郷駅が東日本旅客鉄道の駅となる。",
+   "en": "With the privatization and division of JNR, Izumigō Station becomes a station of JR East.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。",
    "source": "S1"
   },
   {
    "year": 2018,
-   "ja": "駅舎改築工事が開始される。",
-   "en": "Reconstruction work on the station building begins.",
+   "ja": "泉郷駅で駅舎改築工事が開始される。",
+   "en": "Izumigō Station begins reconstruction work on its station building.",
    "quote": "8月29日：駅舎改築工事を開始。",
    "source": "S1"
   },
   {
    "year": 2018,
-   "ja": "仮待合所による運用が開始される。",
-   "en": "Operation using a temporary waiting room begins.",
+   "ja": "泉郷駅で仮待合所による運用が開始される。",
+   "en": "Izumigō Station begins operating with a temporary waiting room.",
    "quote": "9月12日：仮待合所による運用を開始。",
    "source": "S1"
   },
   {
    "year": 2019,
-   "ja": "新駅舎の供用が開始される。",
-   "en": "The new station building opens for use.",
+   "ja": "泉郷駅で新駅舎の供用が開始される。",
+   "en": "Izumigō Station begins using its new station building.",
    "quote": "2019年（平成31年・令和元年）：新駅舎の供用を開始。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "text not supported by quote",
-   "item": {
-    "year": 1934,
-    "text": "泉郷駅が水郡線の駅として開業する。",
-    "quote": "1934年（昭和9年）12月4日：開業。",
-    "source": "S1"
-   }
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

@@ -1,10 +1,11 @@
 {
  "station_id": "Q39929",
  "name_ja": "日立駅",
+ "town": "Q633922",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -28,26 +29,6 @@
     "駅周辺 / 海岸口"
    ],
    "chars": 2399
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "日立市",
-   "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E5%B8%82",
-   "revision": 112043996,
-   "revision_time": "2026-12-06T07:30:11Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E7%AB%8B%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 古代",
-    "歴史 / 戦国時代から戊辰戦争終結まで",
-    "歴史 / 戊辰戦争終結から第二次大戦終結まで",
-    "歴史 / 第二次大戦後",
-    "歴史 / 行政区域変遷"
-   ],
-   "chars": 4389
   }
  ],
  "review": [],
@@ -94,16 +75,6 @@
   },
   {
    "year": 1939,
-   "month": 9,
-   "day": 1,
-   "era": "昭和14年",
-   "era_ok": true,
-   "text": "多賀郡日立町・助川町が合併し、日立市となった。(県内2番目)",
-   "quote": "1939年（昭和14年）9月1日 - 多賀郡日立町・助川町が合併し、日立市となった。（県内2番目）",
-   "source": "S2"
-  },
-  {
-   "year": 1939,
    "month": 10,
    "day": 20,
    "era": "昭和14年",
@@ -141,26 +112,6 @@
    "text": "駅舎を改築。",
    "quote": "1952年（昭和27年）：駅舎を改築。",
    "source": "S1"
-  },
-  {
-   "year": 1955,
-   "month": 2,
-   "day": 15,
-   "era": "昭和30年",
-   "era_ok": true,
-   "text": "多賀郡多賀町・日高村・久慈郡久慈町・坂本村・東小沢村・中里村を編入。",
-   "quote": "1955年（昭和30年）2月15日 - 多賀郡多賀町・日高村・久慈郡久慈町・坂本村・東小沢村・中里村を編入。",
-   "source": "S2"
-  },
-  {
-   "year": 1956,
-   "month": 9,
-   "day": 20,
-   "era": "昭和31年",
-   "era_ok": true,
-   "text": "多賀郡豊浦町を編入。",
-   "quote": "1956年（昭和31年）9月20日 - 多賀郡豊浦町を編入。",
-   "source": "S2"
   },
   {
    "year": 1960,
@@ -261,16 +212,6 @@
    "text": "東京近郊区間に編入され、ICカード「Suica」の利用が可能となる(水戸方面のみ)。",
    "quote": "2004年（平成16年）10月16日：東京近郊区間に編入され、ICカード「Suica」の利用が可能となる（水戸方面のみ）。",
    "source": "S1"
-  },
-  {
-   "year": 2004,
-   "month": 11,
-   "day": 1,
-   "era": "平成16年",
-   "era_ok": true,
-   "text": "多賀郡十王町を編入。これにより、多賀郡が消滅。",
-   "quote": "11月1日 - 多賀郡十王町を編入。これにより、多賀郡が消滅。",
-   "source": "S2"
   },
   {
    "year": 2005,
@@ -414,89 +355,90 @@
   }
  ],
  "about": {
-  "ja": "日立駅は茨城県日立市にある、JR東日本・JR貨物常磐線の駅である。2011年より使用されている橋上駅舎は妹島和世のデザイン監修によるもので、ガラス張りの意匠から「海が見える駅」として著名である。",
-  "en": "Hitachi Station is a station on the JR East and JR Freight Jōban Line in Hitachi, Ibaraki Prefecture. The elevated station building in use since 2011 was designed under the supervision of Kazuyo Sejima, and its glass-walled design makes it well known as a \"station where you can see the sea.\"",
+  "ja": "日立駅は、茨城県日立市にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。日立市の中心駅である。橋上駅舎はガラス張りの意匠から「海が見える駅」として著名である。",
+  "en": "Hitachi Station is a station on the Jōban Line in Hitachi, Ibaraki Prefecture, operated by JR East and the Japan Freight Railway Company (JR Freight). It is the central station of Hitachi. Its elevated station building, with its glass-walled design, is well known as 'the station where you can see the sea.'",
   "quotes": [
    "日立駅（ひたちえき）は、茨城県日立市幸町一丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。",
+   "日立市の中心駅である。",
    "2011年（平成23年）より使用されている橋上駅舎は、同市出身の建築家、妹島和世のデザイン監修によるもので、ガラス張りの意匠から「海が見える駅」として著名である。"
   ]
  },
  "timeline": [
   {
    "year": 1897,
-   "ja": "日本鉄道の助川駅として開業する。",
-   "en": "Opens as Sukegawa Station of the Nippon Railway.",
+   "ja": "日立駅は、日本鉄道の助川駅として開業する。",
+   "en": "Hitachi Station opens as Sukegawa Station of the Nippon Railway.",
    "quote": "1897年（明治30年）2月25日：日本鉄道の助川駅（すけがわえき）として開業。一般駅。",
    "source": "S1"
   },
   {
-   "year": 1939,
-   "ja": "多賀郡日立町と助川町が合併し、日立市となる。",
-   "en": "Two towns merge to form Hitachi.",
-   "quote": "1939年（昭和14年）9月1日 - 多賀郡日立町・助川町が合併し、日立市となった。（県内2番目）",
-   "source": "S2"
-  },
-  {
-   "year": 1939,
-   "ja": "日立市の成立にあわせ、日立駅に改称される。",
-   "en": "Renamed Hitachi Station with the establishment of Hitachi.",
-   "quote": "1939年（昭和14年）10月20日：同年9月1日の日立市成立にあわせ、日立駅に改称。",
-   "source": "S1"
-  },
-  {
    "year": 1946,
-   "ja": "昭和天皇の行幸にあわせ、お召し列車が日立駅に発着する。",
-   "en": null,
+   "ja": "昭和天皇のお召し列車が日立駅に発着する。",
+   "en": "An imperial train of the Emperor arrives at and departs from Hitachi Station.",
    "quote": "1946年（昭和21年）11月18日：昭和天皇が日立市に行幸（昭和天皇の戦後巡幸）。東京駅発 - 日立駅着、日立駅発 - 水戸駅着のお召し列車が運行。",
    "source": "S1"
   },
   {
+   "year": 1952,
+   "ja": "日立駅の駅舎が改築される。",
+   "en": "The station building of Hitachi Station is rebuilt.",
+   "quote": "1952年（昭和27年）：駅舎を改築。",
+   "source": "S1"
+  },
+  {
    "year": 1986,
-   "ja": "荷物の取扱を廃止する。",
-   "en": "Discontinues freight handling.",
+   "ja": "日立駅で荷物の取扱が廃止される。",
+   "en": "Baggage handling at Hitachi Station is discontinued.",
    "quote": "1986年（昭和61年）11月1日：荷物の取扱を廃止。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "JR東日本とJR貨物の駅となる。",
-   "en": "Becomes a station of JR East and JR Freight.",
+   "ja": "日立駅はJR東日本とJR貨物の駅となる。",
+   "en": "Hitachi Station becomes a station of JR East and JR Freight.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本とJR貨物の駅となる。",
    "source": "S1"
   },
   {
    "year": 1997,
-   "ja": "自動改札機を設置し、供用を開始する。",
-   "en": "Installs automatic ticket gates and begins service.",
+   "ja": "日立駅に自動改札機が設置され、供用が開始される。",
+   "en": "Automatic ticket gates are installed at Hitachi Station and begin operation.",
    "quote": "1997年（平成9年）3月5日：自動改札機を設置し、供用開始する。",
    "source": "S1"
   },
   {
    "year": 2004,
-   "ja": "東京近郊区間に編入され、Suicaの利用が可能となる。",
-   "en": "Is incorporated into the Tokyo commuter zone, allowing use of Suica.",
+   "ja": "日立駅でICカード「Suica」の利用が可能となる（水戸方面のみ）。",
+   "en": "The IC card Suica can be used at Hitachi Station (for the Mito direction only).",
    "quote": "2004年（平成16年）10月16日：東京近郊区間に編入され、ICカード「Suica」の利用が可能となる（水戸方面のみ）。",
    "source": "S1"
   },
   {
    "year": 2011,
-   "ja": "橋上駅舎が完成し、供用を開始する。",
-   "en": "The elevated station building is completed and begins service.",
+   "ja": "橋上駅舎が完成し、供用が開始される。",
+   "en": "The elevated station building is completed and begins operation.",
    "quote": "4月7日：橋上駅舎完成、供用開始。",
    "source": "S1"
   },
   {
    "year": 2021,
    "ja": "ブース型ワークスペース「STATION BOOTH」が開業する。",
-   "en": "A booth-type workspace called \"STATION BOOTH\" opens.",
+   "en": "The booth-type workspace 'STATION BOOTH' opens.",
    "quote": "2021年（令和3年）10月7日：ブース型ワークスペース「STATION BOOTH」が開業。",
    "source": "S1"
   },
   {
    "year": 2025,
-   "ja": "構内こ線橋が閉鎖し、臨時改札口の使用を終了する。",
-   "en": "The in-station footbridge closes and the temporary ticket gate ends use.",
+   "ja": "構内こ線橋が閉鎖され、臨時改札口の使用が終了する。",
+   "en": "The overhead footbridge within the station closes, and use of the temporary ticket gate ends.",
    "quote": "11月14日：老朽化に伴い、構内こ線橋が閉鎖。臨時改札口の使用を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2025,
+   "ja": "上りホームにて南改札口の使用が開始される。",
+   "en": "On the up platform, use of the South ticket gate begins.",
+   "quote": "11月17日：上りホームにて南改札口の使用を開始。",
    "source": "S1"
   }
  ],
@@ -526,48 +468,39 @@
  ],
  "glossary": [
   {
+   "term_ja": "海が見える駅",
+   "reading": null,
+   "term_en": "station where you can see the sea",
+   "ja": "ガラス張りの橋上駅舎の意匠から、日立駅は「海が見える駅」として知られる。",
+   "en": "From the glass-walled design of the elevated station building, Hitachi Station is known as 'the station where you can see the sea.'",
+   "quotes": [
+    "2011年（平成23年）より使用されている橋上駅舎は、同市出身の建築家、妹島和世のデザイン監修によるもので、ガラス張りの意匠から「海が見える駅」として著名である。"
+   ],
+   "source": "S1"
+  },
+  {
    "term_ja": "エスカルロード",
    "reading": null,
-   "term_en": "",
+   "term_en": "escal road",
    "ja": "中央口側と海岸口側を結ぶ跨線橋の名称である。",
-   "en": "The name of the overpass connecting the Chūō Exit side and the Kaigan Exit side.",
+   "en": "The name of the overhead footbridge connecting the Chūō exit side and the Kaigan exit side.",
    "quotes": [
     "旧海岸口付近に中央口側と海岸口側を結ぶ跨線橋があり、「エスカルロード」と名付けられている。"
    ],
    "source": "S1"
   }
  ],
- "highlights": [
-  {
-   "ja": "1695年（元禄8年）に徳川光圀が一帯を日立と命名した。",
-   "en": "In 1695 (Genroku 8), a feudal lord named the surrounding area Hitachi.",
-   "quotes": [
-    "元禄8年（1695年）旧9月 徳川光圀が神峰神社に参拝した時、海上から朝日の昇る様子を「朝日の立ち上る様は領内随一」として、一帯を日立と命名した。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1905年に日立鉱山の開発に伴い鉱山町として発展し、工業都市へと発展する。",
-   "en": "In 1905, with the development of a local mine, it grew as a mining town and developed into an industrial city.",
-   "quotes": [
-    "1905年（明治38年） - 久原房之助による日立鉱山（日立村内）の開発に伴い鉱山町として発展を始め、その従業員であった小平浪平が設立した日立製作所の規模拡大によって工業都市へと発展した。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1945年に艦砲射撃と日立空襲で被災し、市の約7割が灰となる。",
-   "en": "In 1945 it was damaged by naval gunfire and the Hitachi air raid, and about 70% of the city was burned to ash.",
-   "quotes": [
-    "1945年（昭和20年）：艦砲射撃（7月17日）と日立空襲（6月10日と7月19日の2度）で被災。市の約7割が灰となり、その被災規模は北関東でも上位であった。"
-   ],
-   "source": "S2"
-  }
- ],
  "dropped": [
   {
    "kind": "timeline",
-   "reason": "romanized name not from a source reading",
-   "item": "An imperial train for Emperor Shōwa's visit arrives at and departs from Hitachi Station."
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1939,
+    "text": "助川駅から日立駅に改称される。",
+    "quote": "1939年（昭和14年）10月20日：同年9月1日の日立市成立にあわせ、日立駅に改称。",
+    "source": "S1"
+   }
   }
- ]
+ ],
+ "corrected": []
 }

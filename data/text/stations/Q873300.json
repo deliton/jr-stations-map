@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -216,7 +216,7 @@
  ],
  "about": {
   "ja": "新居浜駅は、愛媛県新居浜市にある、四国旅客鉄道（JR四国）・日本貨物鉄道（JR貨物）予讃線の駅である。JR四国の県内利用者数第3位、貨物取扱量四国第2位の駅である。",
-  "en": "Niihama Station is a station on the Yosan Line in Niihama, Ehime Prefecture, operated by JR Shikoku and Japan Freight Railway Company. It ranks third among JR Shikoku stations in the prefecture by number of users and second in Shikoku by freight handled.",
+  "en": "Niihama Station is a station on the Yosan Line in Niihama, Ehime Prefecture, operated by JR Shikoku and Japan Freight Railway Company (JR Freight). It has the third-highest number of JR Shikoku users in the prefecture and the second-largest freight handling volume in Shikoku.",
   "quotes": [
    "新居浜駅（にいはまえき）は、愛媛県新居浜市坂井町二丁目にある、四国旅客鉄道（JR四国）・日本貨物鉄道（JR貨物）予讃線の駅。",
    "JR四国の県内利用者数第3位、貨物取扱量四国第2位の駅である。"
@@ -224,22 +224,15 @@
  },
  "timeline": [
   {
-   "year": 1921,
-   "ja": "新居浜駅が鉄道省予讃本線の駅として開設される。",
-   "en": "Niihama Station opens as a station on a main line of the Railway Ministry.",
-   "quote": "1921年（大正10年）6月21日：鉄道省予讃本線伊予土居駅 - 伊予西条駅間開通と同時に開設。",
-   "source": "S1"
-  },
-  {
    "year": 1950,
-   "ja": "昭和天皇のお召し列車が伊予三島駅発 - 新居浜駅間で運行される。",
-   "en": "An imperial train carrying the Emperor runs between Iyo-Mishima Station and Niihama Station.",
+   "ja": "昭和天皇のお召し列車が伊予三島駅発・新居浜駅間で運行となる。",
+   "en": "The imperial train of Emperor Shōwa operates between Iyo-Mishima Station and Niihama Station.",
    "quote": "1950年（昭和25年）3月17日：昭和天皇のお召し列車が伊予三島駅発 - 新居浜駅間で運行（昭和天皇の戦後巡幸）。",
    "source": "S1"
   },
   {
    "year": 1979,
-   "ja": "駅舎改築のため仮駅舎に移転する。",
+   "ja": "駅舎改築のため、仮駅舎に移転する。",
    "en": "The station moves to a temporary station building while the station building is rebuilt.",
    "quote": "2月20日：駅舎改築のため、仮駅舎に移転。",
    "source": "S1"
@@ -253,36 +246,43 @@
   },
   {
    "year": 1986,
-   "ja": "荷物取扱が廃止となる（新聞紙以外を除く）。",
-   "en": "Parcel handling ends, except for newspapers.",
+   "ja": "荷物取扱が廃止となる。",
+   "en": "Parcel handling ends.",
    "quote": "1986年（昭和61年）11月1日：荷物取扱廃止（新聞紙以外を除く）。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化によりJR四国・JR貨物の駅となる。",
-   "en": "Following the JNR breakup and privatization, the station becomes a station of JR Shikoku and JR Freight.",
+   "ja": "国鉄分割民営化により、JR四国・JR貨物の駅となる。",
+   "en": "Following the division and privatization of JNR, the station becomes a station of JR Shikoku and JR Freight.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR四国・JR貨物の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2011,
+   "ja": "駅前広場が完成し、駅舎前に雨よけの屋根が設置される。",
+   "en": "The station plaza is completed, and a rain canopy is installed in front of the station building.",
+   "quote": "2011年（平成23年）5月24日：土地区画整理事業に伴う駅前広場が完成し、駅舎前に雨よけの屋根が設置される。",
    "source": "S1"
   },
   {
    "year": 2013,
    "ja": "みどりの窓口が改札横からワーププラザ右隣に移転する。",
-   "en": "The Green Window ticket office moves from beside the ticket gates to the right of the station plaza facility.",
+   "en": "The Green Window ticket office moves from beside the ticket gates to the right of the station's commercial complex.",
    "quote": "2013年（平成25年）：みどりの窓口が改札横から、ワーププラザ右隣に移転。",
    "source": "S1"
   },
   {
    "year": 2017,
-   "ja": "バリアフリー工事が実施され、跨線橋にエレベーターが設置される。",
-   "en": "Barrier-free work is carried out, and an elevator is installed on the overhead footbridge.",
+   "ja": "バリアフリー工事が行われ、エレベーターが設置される。",
+   "en": "Barrier-free work is carried out and an elevator is installed.",
    "quote": "2017年（平成29年）9月：バリアフリー工事を実施し、跨線橋の2・3番のりば東側階段を撤去し1番のりば東側と階段撤去後の2・3番のりば東側にエレベーター設置、及びLED方式の発車標を1番ホーム及び2・3番ホームに増設。",
    "source": "S1"
   },
   {
    "year": 2022,
-   "ja": "「新居浜駅ワーププラザ」の営業が終了する。",
-   "en": "The operation of the station plaza facility ends.",
+   "ja": "新居浜駅ワーププラザが営業を終了する。",
+   "en": "The commercial facility at Niihama Station ends business.",
    "quote": "2022年（令和4年）12月28日：この日をもって、「新居浜駅ワーププラザ」の営業を終了。",
    "source": "S1"
   }
@@ -303,11 +303,13 @@
  "glossary": [],
  "dropped": [
   {
-   "kind": "translation",
-   "reason": "romanized name not from a source reading",
+   "kind": "timeline",
+   "reason": "text not supported by quote",
    "item": {
-    "ja": "あかがね",
-    "en": "Akagane"
+    "year": 1921,
+    "text": "新居浜駅が開業する。",
+    "quote": "1921年（大正10年）6月21日：鉄道省予讃本線伊予土居駅 - 伊予西条駅間開通と同時に開設。",
+    "source": "S1"
    }
   }
  ],

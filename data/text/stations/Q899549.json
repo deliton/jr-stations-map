@@ -1,10 +1,11 @@
 {
  "station_id": "Q899549",
  "name_ja": "八幡浜駅",
+ "town": "Q200603",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,24 +27,6 @@
     "駅周辺"
    ],
    "chars": 847
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "八幡浜市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82",
-   "revision": 111678280,
-   "revision_time": "2026-11-07T12:05:30Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 地名重複の問題",
-    "歴史 / 沿革 / 1950年代 - 1960年代",
-    "歴史 / 沿革 / 1970年代 - 1980年代"
-   ],
-   "chars": 855
   }
  ],
  "review": [],
@@ -130,117 +113,74 @@
   }
  ],
  "about": {
-  "ja": "八幡浜駅は愛媛県八幡浜市にある、四国旅客鉄道（JR四国）予讃線の駅である。八幡浜市の代表駅で、全特急列車が停車する。",
-  "en": "Yawatahama Station is a station on the Yosan Line of JR Shikoku (Shikoku Railway Company) in Yawatahama, Ehime Prefecture. It is the representative station of Yawatahama, and all limited express trains stop here.",
+  "ja": "八幡浜駅は、愛媛県八幡浜市にある、四国旅客鉄道（JR四国）予讃線の駅である。八幡浜市の代表駅で、全特急列車が停車する。九州方面へのフェリー航路および、佐田岬半島（三崎港）方面への路線バスの乗換駅でもある。",
+  "en": "Yawatahama Station is a station on the Yosan Line of JR Shikoku (Shikoku Railway Company) in Yawatahama, Ehime Prefecture. It is the main station of Yawatahama and all limited express trains stop here. It is also the transfer station for ferry routes to Kyushu and route buses toward the peninsula's port.",
   "quotes": [
    "八幡浜駅（やわたはまえき）は、愛媛県八幡浜市江戸岡にある、四国旅客鉄道（JR四国）予讃線の駅である。",
-   "八幡浜市の代表駅で、全特急列車が停車する。"
+   "八幡浜市の代表駅で、全特急列車が停車する。",
+   "九州方面へのフェリー航路および、佐田岬半島（三崎港）方面への路線バスの乗換駅でもある。"
   ]
  },
  "timeline": [
   {
    "year": 1939,
    "ja": "八幡浜駅が国鉄の駅として開業する。",
-   "en": "Yawatahama Station opens as a JNR station.",
+   "en": "Yawatahama Station opens as a station of JNR.",
    "quote": "1939年（昭和14年）2月6日：国鉄の駅として開業する。",
    "source": "S1"
   },
   {
    "year": 1950,
    "ja": "昭和天皇のお召し列車が八幡浜駅に発着する。",
-   "en": "An imperial special train carrying Emperor Shōwa arrives at and departs from Yawatahama Station.",
+   "en": "An imperial train carrying Emperor Shōwa arrives at and departs from Yawatahama Station.",
    "quote": "1950年（昭和25年）3月20日：昭和天皇のお召し列車が発着（昭和天皇の戦後巡幸）。",
    "source": "S1"
   },
   {
    "year": 1983,
-   "ja": "八幡浜駅に100kmまでの近距離乗車券などを発券できる自動券売機が設置され、使用開始する。",
-   "en": "Automatic ticket machines that can issue short-distance tickets up to 100 km and other tickets are installed at Yawatahama Station and begin operating.",
+   "ja": "八幡浜駅に近距離乗車券などを発券できる自動券売機が設置され、使用開始する。",
+   "en": "An automatic ticket machine that can issue short-distance tickets and other tickets is installed at Yawatahama Station and starts operating.",
    "quote": "1983年（昭和58年）11月16日：100kmまでの近距離乗車券、急行券、自由席特急券、入場券を発券できる自動券売機が設置され、使用開始する。",
    "source": "S1"
   },
   {
    "year": 1984,
-   "ja": "八幡浜駅で貨物の取扱を廃止する。",
-   "en": "Yawatahama Station stops handling freight.",
+   "ja": "八幡浜駅の貨物の取扱が廃止される。",
+   "en": "Freight handling at Yawatahama Station is discontinued.",
    "quote": "1984年（昭和59年）2月1日：貨物の取扱を廃止する。",
    "source": "S1"
   },
   {
    "year": 1986,
-   "ja": "八幡浜駅で荷物扱いを廃止する。",
-   "en": "Yawatahama Station stops handling parcels.",
+   "ja": "八幡浜駅の荷物扱いが廃止される。",
+   "en": "Parcel handling at Yawatahama Station is discontinued.",
    "quote": "1986年（昭和61年）11月1日：荷物扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "八幡浜駅で貨物の取扱を再開し、蜜柑の出荷時期に限定して臨時貨物列車のみの設定となる。",
-   "en": "Yawatahama Station resumes freight handling, limited to the mandarin orange shipping season and served only by temporary freight trains.",
+   "ja": "蜜柑の出荷時期に限り、八幡浜駅の貨物の取扱が再開される。",
+   "en": "Freight handling at Yawatahama Station resumes only during the mandarin orange shipping season.",
    "quote": "3月31日：貨物の取扱を再開する。但し、蜜柑の出荷時期に限定した取扱で、臨時貨物列車のみの設定とされた。",
    "source": "S1"
   },
   {
    "year": 1987,
    "ja": "国鉄分割民営化により、八幡浜駅が四国旅客鉄道・日本貨物鉄道の駅となる。",
-   "en": "With the division and privatization of the JNR, Yawatahama Station becomes a station of JR Shikoku and Japan Freight Railway.",
+   "en": "With the division and privatization of JNR, Yawatahama Station becomes a station of JR Shikoku and JR Freight.",
    "quote": "4月1日：国鉄分割民営化により、四国旅客鉄道・日本貨物鉄道の駅となる。",
    "source": "S1"
   },
   {
    "year": 2006,
-   "ja": "JR貨物の駅（貨物の取扱）が廃止される。",
-   "en": "The JR Freight station (freight handling) is abolished.",
+   "ja": "八幡浜駅のJR貨物の駅としての貨物の取扱が廃止される。",
+   "en": "Freight handling at Yawatahama Station as a JR Freight station is discontinued.",
    "quote": "2006年（平成18年）4月1日：JR貨物の駅（貨物の取扱）が廃止される（定期貨物列車の設定には至らないまま廃止された）。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "八幡浜という地名は養老年間（717年 - 724年）からあり、八幡大神がこの地の浜に立たせられたことが由来と伝えられている。",
-   "en": null,
-   "quotes": [
-    "八幡浜という地名は、すでに養老年間（717年 - 724年）からあり、その由来は八幡大神がこの地の浜に立たせられたことによると伝えられている。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "天正年間（1573年 - 1592年）には八幡浜地区で埋立工事が行われたと伝えられている。",
-   "en": null,
-   "quotes": [
-    "現在の八幡浜地区は中心部を流れる千丈川によるデルタ地帯を土台として、すでに天正年間（1573年 - 1592年）には埋立工事が行われたと伝えられており、以後たび重なる埋立てによって、市街地は海へ海へと拡大されてきた。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "第二次大戦後、八幡浜の水産業は飛躍的に発展し、トロール漁業の基地として全国に名を広めた。",
-   "en": "After World War II, Yawatahama's fishing industry developed dramatically and became known nationwide as a base for trawl fishing.",
-   "quotes": [
-    "第二次大戦後、水産業は飛躍的な発展を遂げ、トロール漁業の基地として、その名を全国に広めた。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1972年に全国的な生産過剰による価格大暴落を契機に、温州ミカンの品種更新が始まる。",
-   "en": "In 1972, a sharp price collapse caused by nationwide overproduction triggers the renewal of Wenzhou mandarin orange varieties.",
-   "quotes": [
-    "温州ミカンは1972年（昭和47年）に全国的な生産過剰による価格大暴落を契機に、品種更新が始まり、宮内伊予柑の比率が高まる。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": [
-  {
-   "kind": "highlights",
-   "reason": "romanized name not from a source reading",
-   "item": "The place name Yawatahama has existed since the Yōrō era (717 - 724), and it is said to derive from the Yahata Ōga deity having been made to stand on this shore."
-  },
-  {
-   "kind": "highlights",
-   "reason": "romanized name not from a source reading",
-   "item": "During the Tenshō era (1573 - 1592), land reclamation work is said to have been carried out in the Yawatahama area."
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

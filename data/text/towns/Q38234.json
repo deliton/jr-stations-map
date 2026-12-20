@@ -1,0 +1,105 @@
+{
+ "town_id": "Q38234",
+ "name_ja": "長崎市",
+ "name_en": "Nagasaki",
+ "generated_on": "2026-12-20",
+ "status": "ai",
+ "model": "claude-haiku-5-5",
+ "prompt_version": 8,
+ "notice": {
+  "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+  "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "site": "ja.wikipedia.org",
+   "title": "長崎市",
+   "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%B8%82",
+   "revision": 112086380,
+   "revision_time": "2026-12-09T13:03:43Z",
+   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E5%B4%8E%E5%B8%82&action=history",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+   "sections": [
+    "歴史 / 年表",
+    "歴史 / 事始め",
+    "歴史 / 天領 長崎",
+    "歴史 / 2020年夏季オリンピック誘致関係"
+   ],
+   "qid": "Q38234",
+   "chars": 4342
+  }
+ ],
+ "rule_timeline": [
+  {
+   "year": 1889,
+   "month": 4,
+   "day": 1,
+   "era": "明治22年",
+   "era_ok": true,
+   "text": "市制施行で長崎市が発足する。",
+   "quote": "1889年（明治22年）4月1日 - 市制施行で長崎市が発足する。",
+   "source": "S2"
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "長崎市が発足する。",
+   "en": "Nagasaki City is established.",
+   "quote": "1889年（明治22年）4月1日 - 市制施行で長崎市が発足する。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1945年8月9日に、アメリカ軍により原子爆弾が投下された。7万人以上の住民が死亡した。",
+   "en": "On August 9, 1945, the United States Army dropped an atomic bomb. More than 70,000 residents died.",
+   "quotes": [
+    "1945年（昭和20年）8月9日 - 午前11時2分、アメリカ軍により原子爆弾が投下される。7万人以上の住民が死亡し、市内家屋の約36%が壊滅。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1982年7月23日に、最大1時間雨量111.5mmの記録的な大雨が降り、299人が犠牲となった。",
+   "en": "On July 23, 1982, a record-breaking heavy rain fell, with a maximum hourly rainfall of 111.5 mm, and 299 people were lost.",
+   "quotes": [
+    "1982年（昭和57年）7月23日 - 最大1時間雨量が111.5mmという記録的な大雨が降り299人が犠牲となった（長崎大水害）。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1865年にグラバーが大浦海岸で蒸気機関車を走行させた。",
+   "en": " In 1865, Glover ran a steam locomotive on Ōura Kaigan.",
+   "quotes": [
+    "元治2年、慶応元年（1865年） - グラバー、大浦海岸で蒸気機関車を走行させる。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1997,
+    "text": "長崎市が中核市に指定される。",
+    "quote": "1997年（平成9年）4月1日 - 中核市に指定される。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "1571年（元亀2年）に大村純忠が6町を建設した。",
+    "quotes": [
+     "元亀2年  （1571年） - ポルトガル船初来航（〜寛永16年（1639年））。大村純忠、六町（島原町、大村町、外浦町、平戸町、横瀬浦町、文知町）を建設。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
+ "corrected": []
+}

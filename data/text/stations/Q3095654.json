@@ -1,10 +1,11 @@
 {
  "station_id": "Q3095654",
  "name_ja": "青野ケ原駅",
+ "town": "Q911717",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,21 +27,6 @@
     "駅周辺"
    ],
    "chars": 743
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "小野市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%B8%82",
-   "revision": 112203926,
-   "revision_time": "2026-12-18T17:01:55Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E9%87%8E%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史"
-   ],
-   "chars": 4537
   }
  ],
  "review": [],
@@ -84,26 +70,6 @@
    "text": "播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となる。同時に青野ケ原駅に改称。",
    "quote": "1943年（昭和18年）6月1日：播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となる。同時に青野ケ原駅に改称。",
    "source": "S1"
-  },
-  {
-   "year": 1954,
-   "month": 12,
-   "day": 1,
-   "era": "昭和29年",
-   "era_ok": true,
-   "text": "加東郡小野町・河合村・来住村・市場村・大部村・下東条村が合併して小野市が発足。同時に「小」を図案化し、「の」で囲ったものを市章として制定し、市歌を制定する。面積は90.95km2 35184人である。",
-   "quote": "1954年（昭和29年）12月1日 - 加東郡小野町・河合村・来住村・市場村・大部村・下東条村が合併して小野市が発足。同時に「小」を図案化し、「の」で囲ったものを市章として制定し、市歌を制定する。面積は90.95km² 35184人である。",
-   "source": "S2"
-  },
-  {
-   "year": 1956,
-   "month": 4,
-   "day": 1,
-   "era": "昭和31年",
-   "era_ok": true,
-   "text": "加東郡社町の一部(大字久保木・古川)を編入。現在の市域が確定。面積は93.84km2 で36621人である。",
-   "quote": "1956年（昭和31年）4月1日 - 加東郡社町の一部（大字久保木・古川）を編入。現在の市域が確定。面積は93.84km² で36621人である。",
-   "source": "S2"
   },
   {
    "year": 1962,
@@ -187,95 +153,87 @@
   }
  ],
  "about": {
-  "ja": "青野ケ原駅は兵庫県小野市にあり、西日本旅客鉄道（JR西日本）加古川線の駅である。1913年に大門口駅として開業した。",
-  "en": "Aonogahara Station is in Ono, Hyōgo Prefecture, and is a station on the Kakogawa Line of JR West. It opened in 1913 as Daimonguchi Station.",
+  "ja": "青野ケ原駅は、兵庫県小野市復井町にある、西日本旅客鉄道（JR西日本）加古川線の駅である。",
+  "en": "Aonogahara Station is a station on the Kakogawa Line of JR West in Ono, Hyōgo Prefecture.",
   "quotes": [
-   "青野ケ原駅（あおのがはらえき）は、兵庫県小野市復井町にある、西日本旅客鉄道（JR西日本）加古川線の駅である。",
-   "1913年（大正2年）8月10日：播州鉄道の国包駅（現在の厄神駅） - 西脇駅間開通と同時に、大門口駅（だいもんぐちえき）として開業。"
+   "青野ケ原駅（あおのがはらえき）は、兵庫県小野市復井町にある、西日本旅客鉄道（JR西日本）加古川線の駅である。"
   ]
  },
  "timeline": [
   {
    "year": 1913,
-   "ja": "当駅が大門口駅として開業する",
-   "en": "This station opens as Daimonguchi Station.",
+   "ja": "青野ケ原駅は大門口駅として開業する",
+   "en": "Aonogahara Station opens as Daimonguchi Station.",
    "quote": "1913年（大正2年）8月10日：播州鉄道の国包駅（現在の厄神駅） - 西脇駅間開通と同時に、大門口駅（だいもんぐちえき）として開業。旅客・貨物の取扱を開始。",
    "source": "S1"
   },
   {
    "year": 1916,
-   "ja": "当駅が播鉄大門駅に改称される",
-   "en": "This station is renamed Bantetsu Daimon Station.",
+   "ja": "青野ケ原駅は播鉄大門駅に改称される",
+   "en": "Aonogahara Station is renamed Bantetsu Daimon Station.",
    "quote": "1916年（大正5年）11月22日：播鉄大門駅（ばんてつだいもんえき）に改称。",
    "source": "S1"
   },
   {
    "year": 1923,
-   "ja": "当駅が路線譲渡により播丹鉄道の駅となる",
-   "en": "This station becomes a station of a private railway company through a line transfer.",
+   "ja": "青野ケ原駅は播丹鉄道の駅となる",
+   "en": "Aonogahara Station becomes a station on a private railway.",
    "quote": "1923年（大正12年）12月21日：路線譲渡により播丹鉄道の駅となる。",
    "source": "S1"
   },
   {
    "year": 1943,
-   "ja": "当駅が播丹鉄道の買収により国有鉄道加古川線の駅となり、青野ケ原駅に改称する",
-   "en": "This station becomes a station of the national railway's Kakogawa Line through the company's purchase, and is renamed Aonogahara Station.",
+   "ja": "播丹鉄道の買収により国有鉄道加古川線の駅となり、青野ケ原駅に改称される",
+   "en": "Following the purchase of the private railway, the station becomes a station on the Kakogawa Line of the national railways and is renamed Aonogahara Station.",
    "quote": "1943年（昭和18年）6月1日：播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となる。同時に青野ケ原駅に改称。",
    "source": "S1"
   },
   {
-   "year": 1954,
-   "ja": "小野市が発足する",
-   "en": "Ono is established.",
-   "quote": "1954年（昭和29年）12月1日 - 加東郡小野町・河合村・来住村・市場村・大部村・下東条村が合併して小野市が発足。",
-   "source": "S2"
-  },
-  {
    "year": 1962,
-   "ja": "当駅が貨物の取扱を廃止する",
-   "en": "This station stops handling freight.",
+   "ja": "青野ケ原駅は貨物の取扱を廃止する",
+   "en": "Aonogahara Station stops handling freight.",
    "quote": "1962年（昭和37年）9月1日：貨物の取扱を廃止。",
    "source": "S1"
   },
   {
    "year": 1973,
-   "ja": "当駅が荷物扱いを廃止する",
-   "en": "This station stops handling baggage.",
+   "ja": "青野ケ原駅は荷物扱いを廃止する",
+   "en": "Aonogahara Station stops handling parcels.",
    "quote": "1973年（昭和48年）10月1日：荷物扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1986,
-   "ja": "当駅が無人化される",
-   "en": "This station becomes unstaffed.",
+   "ja": "青野ケ原駅が無人化される",
+   "en": "Aonogahara Station becomes unstaffed.",
    "quote": "1986年（昭和61年）11月1日：無人化。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化によりJR西日本の駅となる",
-   "en": "With the breakup and privatization of JNR, this station becomes a station of JR West.",
+   "ja": "国鉄分割民営化により西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "Following the division and privatization of JNR, Aonogahara Station becomes a station of JR West.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道（JR西日本）の駅となる。",
    "source": "S1"
   },
   {
    "year": 2004,
-   "ja": "加古川線の電化と同時に駅舎が改築される",
-   "en": "The station building is rebuilt at the same time as the Kakogawa Line is electrified.",
+   "ja": "加古川線電化と同時に、青野ケ原駅の駅舎が改築される",
+   "en": "At the same time as the Kakogawa Line is electrified, the station building of Aonogahara Station is rebuilt.",
    "quote": "2004年（平成16年）12月19日：加古川線電化と同時に駅舎改築。",
    "source": "S1"
   },
   {
    "year": 2009,
-   "ja": "当駅が加古川鉄道部廃止に伴い神戸支社直轄となり、加古川駅が管理するようになる",
-   "en": "With the abolition of the Kakogawa Railway Division, this station comes under the direct control of the Kobe Branch Office, and Kakogawa Station manages it.",
+   "ja": "加古川鉄道部廃止に伴い、青野ケ原駅は神戸支社直轄となり、加古川駅が管理するようになる",
+   "en": "With the abolition of the Kakogawa railway division, Aonogahara Station comes under direct control of the Kōbe branch office and is managed by Kakogawa Station.",
    "quote": "2009年（平成21年）7月1日：加古川鉄道部廃止に伴い神戸支社直轄へ変更され、加古川駅が管理するようになる。",
    "source": "S1"
   },
   {
    "year": 2016,
-   "ja": "当駅でICカード「ICOCA」の利用が可能となる",
-   "en": "This station makes the IC card ICOCA available.",
+   "ja": "青野ケ原駅でICカード「ICOCA」の利用が可能となる",
+   "en": "The ICOCA IC card can be used at Aonogahara Station.",
    "quote": "2016年（平成28年）3月26日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
    "source": "S1"
   }
@@ -302,76 +260,21 @@
     "慶徳寺"
    ],
    "source": "S1"
-  },
-  {
-   "name_ja": "河合運動広場",
-   "reading": null,
-   "name_en": null,
-   "ja": "",
-   "en": "",
-   "quotes": [
-    "河合運動広場"
-   ],
-   "source": "S1"
-  },
-  {
-   "name_ja": "陸上自衛隊青野原駐屯地",
-   "reading": null,
-   "name_en": null,
-   "ja": "",
-   "en": "",
-   "quotes": [
-    "陸上自衛隊青野原駐屯地"
-   ],
-   "source": "S1"
   }
  ],
  "glossary": [
   {
    "term_ja": "大門",
    "reading": null,
-   "term_en": "Daimon",
-   "ja": "加古川を挟んだ対岸の加東市にある地名である。",
-   "en": "A place name in Katō-shi, on the opposite bank of the Kakogawa River.",
+   "term_en": "Great Gate",
+   "ja": "大門は加古川を挟んだ対岸の加東市にある地名である。",
+   "en": "Daimon is a place name in Katō, on the opposite bank of the Kakogawa River.",
    "quotes": [
     "開業時より1943年まで駅名に使用されていた「大門」は加古川を挟んだ対岸の加東市にある地名で、加古川の水運の要所として栄えた。"
    ],
    "source": "S1"
   }
  ],
- "highlights": [
-  {
-   "ja": "7世紀末に広渡寺が建立される。",
-   "en": "In the late 7th century, a temple is founded.",
-   "quotes": [
-    "7世紀末 - 広渡寺が建立される。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1190年から1198年にかけて重源により浄土寺が創建される。",
-   "en": "From 1190 to 1198, a Buddhist temple is founded by a monk.",
-   "quotes": [
-    "1190年〜1198年 - 重源により浄土寺が創建される。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1783年に盛町宗兵衛により握り鋏の生産が開始される。",
-   "en": "In 1783, a local craftsman starts producing hand shears.",
-   "quotes": [
-    "1783年 - 盛町宗兵衛により握り鋏の生産が開始される（後に日本一の生産量に）。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1981年に広渡廃寺が国の史跡に指定される。",
-   "en": "In 1981, the ruins of a former temple are designated a national historic site.",
-   "quotes": [
-    "1981年（昭和56年）12月 - 広渡廃寺が国の史跡に指定される。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": []
+ "dropped": [],
+ "corrected": []
 }

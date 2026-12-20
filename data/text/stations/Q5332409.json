@@ -1,10 +1,11 @@
 {
  "station_id": "Q5332409",
  "name_ja": "越後広瀬駅",
+ "town": "Q850352",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,23 +27,6 @@
     "駅周辺"
    ],
    "chars": 335
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "魚沼市",
-   "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B2%BC%E5%B8%82",
-   "revision": 112197927,
-   "revision_time": "2026-12-18T08:14:06Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "電話番号の市外局番及びMA、電話関連の歴史等 / 過去の市外局番・市内局番の桁数変更等",
-    "電話番号の市外局番及びMA、電話関連の歴史等 / 車庫証明"
-   ],
-   "chars": 1656
   }
  ],
  "review": [],
@@ -110,7 +94,7 @@
  ],
  "about": {
   "ja": "越後広瀬駅は、新潟県魚沼市並柳にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
-  "en": "Echigo-Hirose Station is a station on the Tadami Line operated by JR East in Uonuma, Niigata Prefecture.",
+  "en": "Echigo-Hirose Station is a station on the Tadami Line operated by JR East, located in Uonuma, Niigata Prefecture.",
   "quotes": [
    "越後広瀬駅（えちごひろせえき）は、新潟県魚沼市並柳（なみやなぎ）にある、東日本旅客鉄道（JR東日本）只見線の駅である。"
   ]
@@ -118,14 +102,14 @@
  "timeline": [
   {
    "year": 1942,
-   "ja": "越後広瀬駅が只見線・小出 - 大白川間の開業の際に開設される。",
-   "en": "Echigo-Hirose Station opens when the Koide - Ōshirakawa section of the Tadami Line opens.",
+   "ja": "越後広瀬駅は只見線・小出 - 大白川間の開業の際に開設される。",
+   "en": "Echigo-Hirose Station is established when the Koide - Ōshirakawa section of the Tadami Line opens.",
    "quote": "1942年（昭和17年）11月1日：只見線・小出 - 大白川間開業の際に開設。",
    "source": "S1"
   },
   {
    "year": 1976,
-   "ja": "越後広瀬駅で貨物の取り扱いが廃止される。",
+   "ja": "越後広瀬駅で貨物の取り扱いが廃止となる。",
    "en": "Echigo-Hirose Station stops handling freight.",
    "quote": "1976年（昭和51年）9月10日：貨物の取り扱いを廃止。",
    "source": "S1"
@@ -139,53 +123,39 @@
   },
   {
    "year": 1984,
-   "ja": "越後広瀬駅で荷物の扱いが廃止される。",
-   "en": "Echigo-Hirose Station stops handling parcels.",
+   "ja": "越後広瀬駅で荷物の扱いが廃止となる。",
+   "en": "Echigo-Hirose Station stops handling parcels and luggage.",
    "quote": "1984年（昭和59年）2月1日：荷物の扱いを廃止。",
    "source": "S1"
   },
   {
    "year": 1985,
    "ja": "越後広瀬駅が無人化される。",
-   "en": "Echigo-Hirose Station becomes unstaffed.",
+   "en": "Echigo-Hirose Station becomes an unstaffed station.",
    "quote": "1985年（昭和60年）3月14日：無人化。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化により、越後広瀬駅がJR東日本の駅となる。",
-   "en": "With the privatization and division of JNR, Echigo-Hirose Station becomes a JR East station.",
+   "ja": "越後広瀬駅が国鉄分割民営化により、JR東日本の駅となる。",
+   "en": "Echigo-Hirose Station becomes a station of JR East through the breakup and privatization of JNR.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。",
    "source": "S1"
-  },
-  {
-   "year": 2004,
-   "ja": "北魚沼郡の堀之内町、小出町、湯之谷村、広神村、守門村、入広瀬村が合併し、魚沼市が市制施行する。",
-   "en": null,
-   "quote": "2004年（平成16年）11月1日、北魚沼郡堀之内町、小出町、湯之谷村、広神村、守門村、入広瀬村が合併（新設合併）して市制施行。",
-   "source": "S2"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [],
  "dropped": [
   {
-   "kind": "highlights",
-   "reason": "text not supported by quote",
+   "kind": "glossary",
+   "reason": "no quote",
    "item": {
-    "text": "2004年（平成16年）に北魚沼郡の6町村が合併し、魚沼市が市制施行された。合併の8日後の10月23日には新潟県中越地震が発生し、死者5名、全壊75世帯の被害が出た。",
-    "quotes": [
-     "2004年（平成16年）11月1日、北魚沼郡堀之内町、小出町、湯之谷村、広神村、守門村、入広瀬村が合併（新設合併）して市制施行。",
-     "合併による新市発足を8日後に控えた10月23日に新潟県中越地震が発生し、震源から程近い当地域でも死者5名、全壊75世帯を数える。"
-    ],
-    "source": "S2"
+    "term": "業務委託駅",
+    "text": "",
+    "quotes": [],
+    "source": "S1"
    }
-  },
-  {
-   "kind": "timeline",
-   "reason": "place name not from a source",
-   "item": "Two towns and four villages of the former Kitauonuma District merge, and Uonuma becomes a city."
   }
- ]
+ ],
+ "corrected": []
 }

@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -82,73 +82,55 @@
  ],
  "timeline": [
   {
-   "year": 1876,
-   "ja": "秋田町のうち楢山愛宕下が分割され、楢山村へ編入する。",
-   "en": "Part of Akita Town, the lower Atago district, is divided off and merged into a neighboring village.",
-   "quote": "1876年（明治9年） - 秋田町のうち楢山愛宕下を分割し、楢山村へ編入する。",
-   "source": "S2"
-  },
-  {
    "year": 1889,
-   "ja": "市制施行により秋田町の全域で秋田市が発足し、南秋田郡より離脱する。",
-   "en": "With the city system taking effect, Akita is established across all of Akita Town and separates from its former district.",
+   "ja": "市制施行により秋田町の全域をもって秋田市が発足する。",
+   "en": "With city status taking effect, Akita City is established covering all of Akita Town.",
    "quote": "4月1日 - 市制施行により秋田町の全域をもって秋田市が発足し、南秋田郡より離脱。南秋田郡役所は土崎港町へ移転する。",
    "source": "S2"
   },
   {
-   "year": 1905,
-   "ja": "秋田駅所在地および周辺が南秋田郡から分割され、秋田市へ編入する。",
-   "en": "The area where Akita Station stands and its surroundings are split off from their district and merged into Akita.",
-   "quote": "8月1日 - 秋田駅所在地および周辺を南秋田郡広山田村・旭川村から分割し、秋田市へ編入する。",
+   "year": 1941,
+   "ja": "秋田・第四十八・湯沢の各銀行が合併して秋田銀行となる。",
+   "en": "The Akita, Yuzawa and other banks merge to form Akita Bank.",
+   "quote": "10月20日 - 秋田・第四十八・湯沢の各銀行が合併して秋田銀行となる。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1886年、川反四丁目からの出火により、秋田町の3,554戸が焼失した。",
-   "en": "In 1886, a fire that broke out in a town district burned down 3,554 houses in Akita Town.",
+   "ja": "658年に阿倍比羅夫が齶田の蝦夷恩荷を饗応したと日本書紀に記される。",
+   "en": "In 658, the Nihon Shoki records that a Yamato court official hosted an Emishi leader from the local area.",
    "quotes": [
-    "1886年（明治19年）",
-    "4月30日 - 川反四丁目から出火し、わずか3時間で秋田町7,640戸中3,554戸が焼失した（俵屋火事）。"
+    "斉明天皇5年（658年） - 阿倍比羅夫が齶田（「あきた」の初見）の蝦夷恩荷を饗応（日本書紀）。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1945年、土崎空襲により死者250名以上が出た。",
-   "en": "In 1945, the Tsuchizaki air raid killed more than 250 people.",
-   "quotes": [
-    "1945年（昭和20年）8月14日 - 土崎空襲。夜半から翌15日未明にかけて134機のB-29が来襲し、死者250名以上。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1983年、日本海中部地震により市内で死者3名が記録された。",
-   "en": "In 1983, the Nihonkai Chubu Earthquake recorded three deaths in the city.",
+   "ja": "1983年の日本海中部地震で市内に死者3名が記録された。",
+   "en": "The 1983 Sea of Japan Central Earthquake recorded three deaths in the city.",
    "quotes": [
     "1983年（昭和58年）",
     "5月26日 - 日本海中部地震発生。津波・塀の倒壊により市内で死者3名記録。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1945年の土崎空襲で死者250名以上が出た。",
+   "en": "The 1945 Tsuchizaki air raid caused more than 250 deaths.",
+   "quotes": [
+    "1945年（昭和20年）8月14日 - 土崎空襲。夜半から翌15日未明にかけて134機のB-29が来襲し、死者250名以上。"
    ],
    "source": "S2"
   }
  ],
  "dropped": [
   {
-   "kind": "timeline",
-   "reason": "town event that is not about the town's formation",
-   "item": {
-    "year": 1871,
-    "text": "久保田藩の秋田藩への改称に伴い、久保田城下町が秋田町へ改称する。",
-    "quote": "1月13日（3月3日） - 久保田藩が秋田藩へ改称したことに伴い、久保田城下町を秋田町へ改称する。",
-    "source": "S2"
-   }
-  },
-  {
    "kind": "highlights",
-   "reason": "routine local news",
+   "reason": "text not supported by quote",
    "item": {
-    "text": "1915年、旧制秋田中学校の野球部が第1回全国中等学校優勝野球大会で準優勝した。",
+    "text": "1603年に久保田城下町が建設されたと記される。",
     "quotes": [
-     "1915年（大正4年）8月19日-8月23日 - 秋田市東根小屋町（現在の中通）に所在した旧制秋田中学校（後の秋田高校）野球部が第1回全国中等学校優勝野球大会に出場し準優勝。"
+     "慶長9年（1604年） - 秋田市中心部の原形となる久保田城下町が建設される。"
     ],
     "source": "S2"
    }

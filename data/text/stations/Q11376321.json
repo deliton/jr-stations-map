@@ -1,10 +1,11 @@
 {
  "station_id": "Q11376321",
  "name_ja": "仁保津駅",
+ "town": "Q207876",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,24 +27,6 @@
     "駅周辺"
    ],
    "chars": 346
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "山口市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
-   "revision": 111800234,
-   "revision_time": "2026-11-17T05:03:41Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 合併と分割の変遷",
-    "歴史 / 合併後の住所表記",
-    "歴史 / 市外局番"
-   ],
-   "chars": 2067
   }
  ],
  "review": [],
@@ -77,98 +60,41 @@
    "text": "営業キロ設定。",
    "quote": "1990年（平成2年）3月10日：営業キロ設定。",
    "source": "S1"
-  },
-  {
-   "year": 2005,
-   "month": 10,
-   "day": 1,
-   "era": "平成17年",
-   "era_ok": true,
-   "text": "山口市、吉敷郡小郡町、秋穂町、阿知須町及び佐波郡徳地町が合併して、改めて山口市が発足する。これにより、佐波郡及び吉敷郡が消滅。",
-   "quote": "2005年（平成17年）10月1日 - 山口市、吉敷郡小郡町、秋穂町、阿知須町及び佐波郡徳地町が合併して、改めて山口市が発足する。これにより、佐波郡及び吉敷郡が消滅。",
-   "source": "S2"
-  },
-  {
-   "year": 2010,
-   "month": 1,
-   "day": 16,
-   "era": "平成22年",
-   "era_ok": true,
-   "text": "阿武郡阿東町を編入する。",
-   "quote": "2010年（平成22年）1月16日 - 阿武郡阿東町を編入する。",
-   "source": "S2"
   }
  ],
  "about": {
-  "ja": "仁保津駅は、山口県山口市にあるJR西日本山口線の駅である。1972年に仁保津仮乗降場として新設され、1987年に仁保津駅に昇格した。",
-  "en": "Nihozu Station is a station on the Yamaguchi Line of JR West in Yamaguchi City, Yamaguchi Prefecture. It opened in 1972 as the Nihozu temporary passenger stop and was promoted to Nihozu Station in 1987.",
+  "ja": "仁保津駅は、山口県山口市にある西日本旅客鉄道（JR西日本）山口線の駅である。仁保津駅は旧小郡町北端、国道9号と椹野川に挟まれた場所にある。",
+  "en": "Nihozu Station is a station on the Yamaguchi Line of JR West in Yamaguchi, Yamaguchi Prefecture. Nihozu Station is located at the northern edge of a former town, between Kokudō 9 and a river.",
   "quotes": [
    "仁保津駅（にほづえき）は、山口県山口市小郡上郷仁保津上にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
-   "1972年（昭和47年）4月10日：国鉄山口線上郷 - 大歳間に仁保津仮乗降場として新設。",
-   "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本に移管。同時に仁保津駅に昇格。但し、営業キロは設定されず。"
+   "旧小郡町北端、国道9号と椹野川に挟まれた場所にある。"
   ]
  },
  "timeline": [
   {
    "year": 1972,
-   "ja": "仁保津仮乗降場が新設される。",
-   "en": "The Nihozu temporary passenger stop opens.",
+   "ja": "仁保津仮乗降場として新設される（国鉄山口線上郷 - 大歳間）",
+   "en": "Nihozu Temporary Platform is newly established (between Kamigō and Ōtoshi on the JNR Yamaguchi Line)",
    "quote": "1972年（昭和47年）4月10日：国鉄山口線上郷 - 大歳間に仁保津仮乗降場として新設。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "JR西日本に移管され、仁保津駅に昇格する。",
-   "en": "It is transferred to JR West and promoted to Nihozu Station.",
+   "ja": "JR西日本に移管され、仁保津駅に昇格する",
+   "en": "Is transferred to JR West and upgraded to Nihozu Station",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本に移管。同時に仁保津駅に昇格。但し、営業キロは設定されず。",
    "source": "S1"
   },
   {
-   "year": 2010,
-   "ja": "山口市が阿武郡阿東町を編入する。",
-   "en": "Yamaguchi City annexes a town.",
-   "quote": "2010年（平成22年）1月16日 - 阿武郡阿東町を編入する。",
-   "source": "S2"
+   "year": 1990,
+   "ja": "営業キロが設定される",
+   "en": "Operating distance is set",
+   "quote": "1990年（平成2年）3月10日：営業キロ設定。",
+   "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "1552年、山口で日本人信徒のクリスマスの祝が催され、日本のクリスマスの発祥の地は山口である。",
-   "en": "In 1552, Japanese believers hold a Christmas celebration in Yamaguchi, and Yamaguchi is the birthplace of Christmas in Japan.",
-   "quotes": [
-    "天文21年12月9日（1552年12月24日）に山口の宣教師コスメ・デ・トルレスらが、司祭館に日本人信徒を招いてクリスマスの祝を催した。このため、日本のクリスマスの発祥の地は山口である。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1360年、大内弘世が大内氏の本拠地を山口市中心部に移したのがルーツとされている。",
-   "en": "In 1360, the head of the Ōuchi clan moves the clan's seat to central Yamaguchi City, which is considered its origin.",
-   "quotes": [
-    "南北朝時代の延文5年/正平15年（1360年）に周防国を平定した大内弘世が大内氏の本拠地を吉敷郡御堀氷上（現在の山口市大内御堀）から現在の山口市中心部に移したのがルーツとされている。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "2024年、ニューヨーク・タイムズの『2024年に行くべき52カ所』に山口市が選ばれた。",
-   "en": "In 2024, Yamaguchi City is selected for The New York Times' 52 Places to Go in 2024.",
-   "quotes": [
-    "2024年、ニューヨーク・タイムズの『2024年に行くべき52カ所』に選ばれた。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "text not supported by quote",
-   "item": {
-    "year": 2005,
-    "text": "山口市と小郡町など4町が合併して新たな山口市が発足する。",
-    "quote": "2005年（平成17年）10月1日 - 山口市、吉敷郡小郡町、秋穂町、阿知須町及び佐波郡徳地町が合併して、改めて山口市が発足する。これにより、佐波郡及び吉敷郡が消滅。",
-    "source": "S2"
-   }
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

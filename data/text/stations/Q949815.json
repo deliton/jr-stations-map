@@ -1,10 +1,11 @@
 {
  "station_id": "Q949815",
  "name_ja": "南小樽駅",
+ "town": "Q242108",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,22 +27,6 @@
     "駅周辺"
    ],
    "chars": 1971
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "小樽市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82",
-   "revision": 112163586,
-   "revision_time": "2026-12-15T15:17:26Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%A8%BD%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 年表"
-   ],
-   "chars": 4774
   }
  ],
  "review": [],
@@ -207,26 +192,6 @@
    "source": "S1"
   },
   {
-   "year": 1922,
-   "month": null,
-   "day": null,
-   "era": "大正11年",
-   "era_ok": true,
-   "text": "市制施行し、小樽市となる。",
-   "quote": "1922年（大正11年）：市制施行し、小樽市となる。",
-   "source": "S2"
-  },
-  {
-   "year": 1940,
-   "month": null,
-   "day": null,
-   "era": "昭和15年",
-   "era_ok": true,
-   "text": "高島郡高島町、小樽郡朝里村を合併。これにより、高島郡及び小樽郡が消滅。",
-   "quote": "1940年（昭和15年）：高島郡高島町、小樽郡朝里村を合併。これにより、高島郡及び小樽郡が消滅。",
-   "source": "S2"
-  },
-  {
    "year": 1943,
    "month": 10,
    "day": 1,
@@ -265,16 +230,6 @@
    "text": "日本国有鉄道法施行に伴い、日本国有鉄道(国鉄)に継承。",
    "quote": "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。",
    "source": "S1"
-  },
-  {
-   "year": 1958,
-   "month": null,
-   "day": null,
-   "era": "昭和33年",
-   "era_ok": true,
-   "text": "忍路郡塩谷村を合併。これにより、忍路郡が消滅。『北海道大博覧会』開催。",
-   "quote": "1958年（昭和33年）：忍路郡塩谷村を合併。これにより、忍路郡が消滅。『北海道大博覧会』開催。",
-   "source": "S2"
   },
   {
    "year": 1958,
@@ -335,16 +290,6 @@
    "text": "小樽駅 - 滝川駅間が電化(交流20,000V・50Hz)。",
    "quote": "1968年（昭和43年）8月28日：小樽駅 - 滝川駅間が電化（交流20,000V・50Hz）。",
    "source": "S1"
-  },
-  {
-   "year": 1975,
-   "month": null,
-   "day": null,
-   "era": "昭和50年",
-   "era_ok": true,
-   "text": "石狩町(現在の石狩市)の一部(銭函4・5丁目)を編入。第1回『ウインターフェスティバル』開催。",
-   "quote": "1975年（昭和50年）：石狩町（現在の石狩市）の一部（銭函4・5丁目）を編入。第1回『ウインターフェスティバル』開催。",
-   "source": "S2"
   },
   {
    "year": 1982,
@@ -488,8 +433,8 @@
   }
  ],
  "about": {
-  "ja": "南小樽駅は北海道小樽市にある、北海道旅客鉄道（JR北海道）函館本線の駅である。快速「エアポート」「ニセコライナー」の停車駅であり、「南樽」（なんたる）の愛称で親しまれ、駅構内のサクラは小樽市の桜の名所の1つになっている。",
-  "en": "Minami-Otaru Station is a station on the Hakodate Main Line of JR Hokkaido in Otaru, Hokkaido. It is a stop for the rapid trains Eapōto and Niseko Rainā, and is known by a local nickname. The cherry trees on the station grounds are one of the cherry blossom spots of Otaru.",
+  "ja": "南小樽駅は、北海道小樽市にある北海道旅客鉄道（JR北海道）函館本線の駅である。快速「エアポート」「ニセコライナー」の停車駅であり、「南樽」の愛称で親しまれている。",
+  "en": "Minami-Otaru Station is a station on the Hakodate Main Line of JR Hokkaido (Hokkaido Passenger Railway) in Otaru, Hokkaido. It is a stop for the Airport and Niseko Liner rapid services, and is known by a local nickname.",
   "quotes": [
    "南小樽駅（みなみおたるえき）は、北海道小樽市住吉町にある、北海道旅客鉄道（JR北海道）函館本線の駅である。",
    "快速「エアポート」「ニセコライナー」の停車駅であり、「南樽」（なんたる）の愛称で親しまれ、駅構内のサクラは小樽市の桜の名所の1つになっている。"
@@ -498,101 +443,90 @@
  "timeline": [
   {
    "year": 1880,
-   "ja": "この駅が開運町駅として正式開業する。",
-   "en": "This station officially opens as Kaiunchō Station.",
+   "ja": "開運町駅として正式開業する。",
+   "en": null,
    "quote": "11月28日：官営幌内鉄道手宮駅 - 札幌駅間の仮開業に伴い、開運町駅（かいうんちょうえき）として正式開業。",
    "source": "S1"
   },
   {
    "year": 1881,
-   "ja": "開運町駅が小樽大火で焼失し、住吉町に移転する。",
-   "en": "Kaiunchō Station is destroyed in the Otaru Great Fire and moves to a nearby town.",
-   "quote": "5月：開運町駅が小樽大火によって焼失。第2住吉隧道を挟んだ反対側（手宮方）、入舟町陸橋（当時）手前の住吉町に移転。",
-   "source": "S1"
-  },
-  {
-   "year": 1881,
    "ja": "住吉駅に改称する。",
-   "en": "The station is renamed Sumiyoshi Station.",
+   "en": "Is renamed Sumiyoshi Station.",
    "quote": "5月22日：住吉駅（すみよしえき）に改称。",
    "source": "S1"
   },
   {
+   "year": 1881,
+   "ja": "小樽大火で焼失し、住吉町に移転する。",
+   "en": "Is destroyed in the Otaru Great Fire and relocates to Sumiyoshi Town.",
+   "quote": "5月：開運町駅が小樽大火によって焼失。第2住吉隧道を挟んだ反対側（手宮方）、入舟町陸橋（当時）手前の住吉町に移転。",
+   "source": "S1"
+  },
+  {
    "year": 1900,
-   "ja": "小樽駅と改称する。",
-   "en": "The station is renamed Otaru Station.",
-   "quote": "1900年（明治33年）6月11日：小樽駅と改称。",
+   "ja": "小樽駅に改称する。",
+   "en": "Is renamed Otaru Station.",
+   "quote": "6月11日：小樽駅と改称。",
    "source": "S1"
   },
   {
    "year": 1920,
-   "ja": "中央小樽駅が小樽駅に改称されるのに伴い、南小樽駅と改称する。",
-   "en": "As another station is renamed Otaru Station, this station is renamed Minami-Otaru Station.",
-   "quote": "1920年（大正9年）6月15日：中央小樽駅（旧高島駅）が小樽駅に改称されるのに伴い、南小樽駅と改称。",
-   "source": "S1"
-  },
-  {
-   "year": 1922,
-   "ja": "市制施行し、小樽市となる。",
-   "en": "The town is granted city status and becomes Otaru.",
-   "quote": "1922年（大正11年）：市制施行し、小樽市となる。",
-   "source": "S2"
-  },
-  {
-   "year": 1949,
-   "ja": "日本国有鉄道（国鉄）に継承される。",
-   "en": "The station is taken over by the Japanese National Railways (JNR).",
-   "quote": "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。",
-   "source": "S1"
-  },
-  {
-   "year": 1958,
-   "ja": "現駅舎となる。",
-   "en": "The current station building comes into use.",
-   "quote": "4月15日：現駅舎となる。",
+   "ja": "南小樽駅に改称する。",
+   "en": "Is renamed Minami-Otaru Station.",
+   "quote": "6月15日：中央小樽駅（旧高島駅）が小樽駅に改称されるのに伴い、南小樽駅と改称。",
    "source": "S1"
   },
   {
    "year": 1965,
-   "ja": "貨物取扱いを廃止する。",
-   "en": "Freight handling is abolished.",
+   "ja": "貨物の取扱いを廃止する。",
+   "en": "Stops handling freight.",
    "quote": "10月1日：貨物取扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1966,
-   "ja": "手小荷物輸送（チッキ）を自動車代行便に切り替える。",
-   "en": "Small parcel service (chikki) is switched to a substitute bus service.",
+   "ja": "手小荷物輸送を自動車代行便に切り替える。",
+   "en": "Switches small parcel transport to a road vehicle substitute service.",
    "quote": "1966年（昭和41年）10月1日：手小荷物輸送（チッキ）を自動車代行便に切り替え。",
    "source": "S1"
   },
   {
    "year": 1982,
-   "ja": "荷物取扱いを廃止する。",
-   "en": "Baggage handling is abolished.",
-   "quote": "1982年（昭和57年）3月1日：荷物取扱い廃止。",
+   "ja": "荷物の取扱いを廃止する。",
+   "en": "Stops handling parcels.",
+   "quote": "3月1日：荷物取扱い廃止。",
    "source": "S1"
   },
   {
-   "year": 1987,
-   "ja": "北海道旅客鉄道（JR北海道）に継承される。",
-   "en": "The station is taken over by JR Hokkaido.",
-   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、北海道旅客鉄道（JR北海道）に継承。",
+   "year": 1999,
+   "ja": "簡易自動改札機を導入する。",
+   "en": "Introduces simple automatic ticket gates.",
+   "quote": "1月28日：簡易自動改札機導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "駅業務を日交観北海道に委託する。",
+   "en": "Entrusts station operations to a private operating company.",
+   "quote": "4月1日：駅業務を「日交観北海道」（現在の北海道ジェイ・アール・サービスネット）に委託。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "ICカードKitacaの使用が始まる。",
+   "en": "Begins use of the IC card Kitaca.",
+   "quote": "10月25日：ICカードKitaca使用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2017,
+   "ja": "自動改札機を設置する。",
+   "en": "Installs automatic ticket gates.",
+   "quote": "2月5日：簡易自動改札機を更新し、自動改札機を設置。",
    "source": "S1"
   }
  ],
  "places": [
-  {
-   "name_ja": "住吉神社",
-   "reading": null,
-   "name_en": null,
-   "ja": "",
-   "en": "",
-   "quotes": [
-    "住吉神社"
-   ],
-   "source": "S1"
-  },
   {
    "name_ja": "龍徳寺",
    "reading": null,
@@ -603,34 +537,34 @@
     "メルヘン交差点まで徒歩約8分、龍徳寺まで徒歩約10分に位置している。"
    ],
    "source": "S1"
+  },
+  {
+   "name_ja": "住吉神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "住吉神社"
+   ],
+   "source": "S1"
   }
  ],
  "glossary": [],
- "highlights": [
+ "dropped": [
   {
-   "ja": "小樽市は北海道では古い歴史を有しており、古くは北前船の拠点でもあった。",
-   "en": "Otaru has a long history in Hokkaido and was once a base for northern trade ships.",
-   "quotes": [
-    "小樽市は北海道では古い歴史を有しており、古くは北前船の拠点でもあった。"
-   ],
-   "source": "S2"
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "開運町駅",
+    "en": "Kaiun Town Station"
+   }
   },
   {
-   "ja": "1924年に小樽駅構内の波止場で荷揚げ作業中の爆薬13トンが爆発し、死者・行方不明者85人、負傷者264人が出た。",
-   "en": "In 1924, 13 tons of explosives being unloaded at the wharf on the grounds of Otaru Station exploded, killing 85 people or leaving them missing and injuring 264.",
-   "quotes": [
-    "1924年（大正13年）：小樽駅構内の波止場で荷揚げ作業中の爆薬13トンが爆発。死者・行方不明者85人、負傷者264人。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1945年にアメリカ軍による空襲（北海道空襲）があった。",
-   "en": "In 1945, the American military carried out an air raid on Hokkaido.",
-   "quotes": [
-    "1945年（昭和20年）：アメリカ軍による空襲（北海道空襲）"
-   ],
-   "source": "S2"
+   "kind": "timeline",
+   "reason": "romanized name not from a source reading",
+   "item": "Officially opens as Kaiun Town Station."
   }
  ],
- "dropped": []
+ "corrected": []
 }

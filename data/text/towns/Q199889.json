@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -36,59 +36,43 @@
  "rule_timeline": [],
  "timeline": [
   {
-   "year": 1889,
-   "ja": "熊本市が市制を施行する。",
-   "en": "Kumamoto City becomes a city under the municipal system.",
-   "quote": "1889年（明治22年）、市町村制度施行により市制施行。",
-   "source": "S2"
-  },
-  {
    "year": 1921,
-   "ja": "熊本市が周辺町村を大合併し、市域が郊外へ大きく広がる。",
-   "en": "Kumamoto City merges with surrounding towns and villages in a large-scale merger, and its city area expands greatly into the suburbs.",
+   "ja": "春日や黒髪、島崎など周辺町村を大合併して市域が郊外へ広がる。",
+   "en": "Surrounding towns and villages, including Kasuga and others, merge in a major amalgamation, and the city area expands into the suburbs.",
    "quote": "1921年（大正10年）には春日や黒髪、島崎など周辺町村を大合併して人口は13万となり、これまで旧城下町内だけにとどまっていた市域が郊外へ大きく広がることになった。",
    "source": "S2"
   },
   {
    "year": 2012,
-   "ja": "熊本市が富合町、城南町、植木町と合併し、全国20番目の政令指定都市へ移行する。",
-   "en": null,
+   "ja": "富合町、城南町、植木町と合併し、全国20番目の政令指定都市へ移行する。",
+   "en": "Merges with Tomiai, Ueki and other towns, and becomes the 20th designated city in Japan.",
    "quote": "平成の大合併において導入された期間限定の政令指定都市の要件緩和に基き、富合町、城南町、植木町の周辺自治体と合併して、2012年（平成24年）4月1日に全国20番目（九州で3番目）の政令指定都市へ移行した。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1607年に加藤清正が新たな隈本城を築き、隈本から熊本へと改名した。熊本は以降、近世城下町として発展していく。",
-   "en": "In 1607, Kato Kiyomasa built a new Kumamoto Castle and the name changed from Kumamoto to Kumamoto. Kumamoto then developed as an early modern castle town.",
+   "ja": "1877年（明治10年）の西南戦争では、主戦場となった熊本の町が熊本城の天守閣を含め灰燼に帰した。",
+   "en": "In 1877, during the Satsuma Rebellion, the town of Kumamoto, which became the main battlefield, was reduced to ashes, including the main keep of Kumamoto Castle.",
    "quotes": [
-    "清正は1607年（慶長12年）に新たな隈本城を築き、その後、当地の呼称を隈本から熊本へと改名した。",
-    "これ以降、熊本は近世城下町として発展していくことになる。"
+    "1877年（明治10年）の西南戦争により植木の田原坂の戦いでは激しい戦闘が繰り広げられた。",
+    "さらに主戦場となった熊本の町は熊本城の天守閣を含め灰燼に帰した。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1877年の西南戦争では、熊本城の天守が失火により焼失し、城下町も焼失した。",
-   "en": "In the Satsuma Rebellion of 1877, the castle keep of Kumamoto Castle was destroyed by fire, and the castle town was also burned down.",
+   "ja": "1889年（明治22年）には熊本大地震に見舞われた。",
+   "en": "In 1889, the Kumamoto Earthquake struck.",
    "quotes": [
-    "1877年（明治10年）",
-    "西南戦争勃発。薩摩反乱軍が熊本鎮台攻撃。政府側が勝利するが、攻撃直前に熊本城天守が失火により焼失。戦闘により城下町も焼失。"
+    "1889年（明治22年）には熊本大地震にも見舞われた。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1945年7月の大空襲で市街地は焼け野原になった。",
-   "en": "In the massive air raid of July 1945, the urban area was reduced to burned-out ground.",
+   "ja": "1945年の大空襲で市街地は焼け野原になった。",
+   "en": "In 1945, a major air raid reduced the urban area to a burned wasteland.",
    "quotes": [
     "1945年（昭和20年）7月の大空襲で熊本市の市街地は焼け野原になり、さらに1953年6月の大水害、1957年（昭和32年）7月の大水害で市内の低地を中心に大きな被害を出したことから、東部の丘陵地帯に新しい住宅地が造られた。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1977年に人口が50万を突破した。",
-   "en": "In 1977, the population passed 500,000.",
-   "quotes": [
-    "戦後は軍都の面が縮小したものの人口増加は続き（1977年（昭和52年）には人口50万突破）、行政・商業・観光の都市として順調な発展を続けた。"
    ],
    "source": "S2"
   }
@@ -96,8 +80,23 @@
  "dropped": [
   {
    "kind": "timeline",
-   "reason": "place name not from a source",
-   "item": "Kumamoto City merges with Tomiai Town, Josei Town and Ueki Town and becomes the 20th designated city in Japan."
+   "reason": "year not in quote",
+   "item": {
+    "year": 1889,
+    "text": "熊本市が市町村制度施行により市制施行する。",
+    "quote": "1878年（明治11年）設置の熊本区を経て、1889年（明治22年）、市町村制度施行により市制施行。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1607,
+    "text": "隈本から熊本へと改称される。",
+    "quote": "清正は1607年（慶長12年）に新たな隈本城を築き、その後、当地の呼称を隈本から熊本へと改名した。",
+    "source": "S2"
+   }
   }
  ],
  "corrected": []

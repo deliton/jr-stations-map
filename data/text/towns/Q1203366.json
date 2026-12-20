@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -34,42 +34,49 @@
   }
  ],
  "rule_timeline": [],
- "timeline": [
-  {
-   "year": 1889,
-   "ja": "10町村の合併により長野原町が誕生する",
-   "en": "Naganohara is formed by the merger of 10 towns and villages.",
-   "quote": "1889年（明治22年）5月15日にこの3つの戸長役場の行政区域に属する10町村が合併し、長野原町が誕生した。",
-   "source": "S2"
-  }
- ],
+ "timeline": [],
  "highlights": [
   {
-   "ja": "1783年の浅間山の天明大噴火に伴う泥流により、低地は土砂に埋もれた。",
-   "en": "The low-lying area was buried under mudflows from the 1783 Great Tenmei eruption of a nearby volcano.",
+   "ja": "1783年の浅間山の天明大噴火に伴う泥流により、低地が土砂に埋もれたため、先史時代の遺跡・遺物は概ね山稜地帯で検出されている。",
+   "en": "The low ground was buried under mudflow from the great eruption of a nearby volcano in 1783, so prehistoric sites and artifacts were mostly found in the mountain ridge areas.",
    "quotes": [
-    "1783年に起きた浅間山の天明大噴火に伴う泥流により、低地は土砂に埋もれてしまったためである。"
+    "遺跡・遺物の検出地は概ね山稜地帯にある。",
+    "これは、1783年に起きた浅間山の天明大噴火に伴う泥流により、低地は土砂に埋もれてしまったためである。"
    ],
    "source": "S2"
   },
   {
-   "ja": "川原湯温泉は源頼朝の巻狩の際に発見されたと伝えられている。",
-   "en": "Kawarayu-Onsen was said to have been discovered during a hunting expedition by a Kamakura-period warlord.",
+   "ja": "川原湯温泉は、源頼朝の巻狩の際に発見されたと伝えられている。",
+   "en": "Kawarayu-Onsen was said to have been discovered during a hunting expedition led by a famous medieval warlord.",
    "quotes": [
-    "古来より三原（西吾妻一帯をさす言葉として使われていた。）に源頼朝が巻狩に来たという伝説がある。",
     "長野原町内にある川原湯温泉も源頼朝の巻狩の際、発見されたと伝えられている。"
    ],
    "source": "S2"
-  },
-  {
-   "ja": "古墳時代の古墳は、長野原町では3基（いずれも円墳）しか確認できなかった。",
-   "en": "Only three Kofun-period burial mounds, all of them round mounds, could be confirmed in Naganohara.",
-   "quotes": [
-    "この時代の特徴的な遺跡である古墳は、長野原町では3基（いずれも円墳）しか確認できない。"
-   ],
-   "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "year not in quote",
+   "item": {
+    "year": 1889,
+    "text": "長野原町が、長野原町など10町村の合併により誕生する。",
+    "quote": "この3つの戸長役場の行政区域に属する10町村が合併し、長野原町が誕生した。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "長野原町中央小学校の工事の際に、奈良・平安期の遺物である瓦塔の一部が出土している。",
+    "quotes": [
+     "奈良・平安期の遺物である瓦塔が長野原町中央小学校工事の際に出土している。",
+     "出土したのは塔の一部にとどまり、全体像をつかむことはできない。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

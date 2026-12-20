@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -64,7 +64,7 @@
  ],
  "about": {
   "ja": "天和駅は、兵庫県赤穂市にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
-  "en": "Tenwa Station is a station on the Akō Line of JR West, located in Akō City, Hyōgo Prefecture.",
+  "en": "Tenwa Station is a station on the Akō Line of West Japan Railway Company (JR West) in Akō, Hyōgo Prefecture.",
   "quotes": [
    "天和駅（てんわえき）は、兵庫県赤穂市鷆和にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。"
   ]
@@ -72,40 +72,53 @@
  "timeline": [
   {
    "year": 1963,
-   "ja": "国鉄赤穂線の駅として新設される",
-   "en": "Opens as a station on the JNR Akō Line",
+   "ja": "国鉄赤穂線の駅として新設される。旅客のみを取り扱う駅員無配置駅である。",
+   "en": "Is newly established as a station on the JNR Akō Line. Is an unstaffed station handling passengers only.",
    "quote": "1963年（昭和38年）5月1日：国鉄赤穂線播州赤穂駅 - 備前福河駅間に新設。旅客のみ取扱う駅員無配置駅。請願駅。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "JR西日本の駅となる",
-   "en": "Becomes a station of JR West",
+   "ja": "国鉄分割民営化に伴い、JR西日本の駅となる。",
+   "en": "With the privatization and breakup of JNR, becomes a station of JR West.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。",
    "source": "S1"
   },
   {
    "year": 2018,
-   "ja": "ICOCAが利用可能となる",
-   "en": "ICOCA becomes available for use",
+   "ja": "ICOCA対応IC専用機が導入され、ICOCAが利用可能となる。",
+   "en": "IC-only machines compatible with ICOCA are introduced, and ICOCA becomes usable.",
    "quote": "2018年（平成30年）9月15日：ICOCA対応IC専用機導入、ICOCAが利用可能となる。",
    "source": "S1"
   }
  ],
- "places": [],
- "glossary": [
+ "places": [
   {
-   "term_ja": "鷆和",
+   "name_ja": "赤穂西地区体育館",
    "reading": null,
-   "term_en": "",
-   "ja": "鷆和は、赤穂市の地名であり、1876年に真木村と鳥撫村が合併して誕生した鷆和村が元となっている。",
-   "en": "This place name in Akō City originates from a village formed in 1876 when two villages merged.",
+   "name_en": null,
+   "ja": "",
+   "en": "",
    "quotes": [
-    "所在地の「鷆和」は、1876年（明治9年）に真木村と鳥撫村が合併して誕生した鷆和村が元となっている。"
+    "赤穂西地区体育館 - 赤穂西公民館に隣接する。"
    ],
    "source": "S1"
   }
  ],
- "dropped": [],
+ "glossary": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "quote too short",
+   "item": {
+    "term": "請願駅",
+    "text": "請願駅は、地元の要望により設置される駅である。",
+    "quotes": [
+     "請願駅。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

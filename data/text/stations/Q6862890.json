@@ -1,10 +1,11 @@
 {
  "station_id": "Q6862890",
  "name_ja": "南幌延駅",
+ "town": "Q955532",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 4,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -27,24 +28,6 @@
     "駅周辺"
    ],
    "chars": 1514
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "幌延町",
-   "url": "https://ja.wikipedia.org/wiki/%E5%B9%8C%E5%BB%B6%E7%94%BA",
-   "revision": 112191267,
-   "revision_time": "2026-12-17T19:22:30Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B9%8C%E5%BB%B6%E7%94%BA&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 沿革",
-    "歴史 / 幌延問題",
-    "歴史 / 市町村合併について"
-   ],
-   "chars": 3317
   }
  ],
  "review": [
@@ -60,16 +43,6 @@
    "text": "日本国有鉄道(国鉄)宗谷本線の安牛駅 - 上幌延駅間に新設開業。気動車による旅客のみ取扱いの無人駅。",
    "quote": "1959年（昭和34年）11月1日：日本国有鉄道（国鉄）宗谷本線の安牛駅 - 上幌延駅間に新設開業。気動車による旅客のみ取扱いの無人駅。",
    "source": "S1"
-  },
-  {
-   "year": 1960,
-   "month": 9,
-   "day": 1,
-   "era": "昭和35年",
-   "era_ok": true,
-   "text": "町制施行、天塩郡幌延町となる。初代町長、赤松満太郎。",
-   "quote": "1960年（昭和35年）9月1日 - 町制施行、天塩郡幌延町となる。初代町長、赤松満太郎。",
-   "source": "S2"
   },
   {
    "year": 1987,
@@ -173,28 +146,20 @@
   }
  ],
  "about": {
-  "ja": "南幌延駅は、北海道幌延町にあった北海道旅客鉄道（JR北海道）宗谷本線の駅である。1959年に新設開業し、2025年3月15日に廃止された。",
-  "en": "Minami-Horonobe Station was a station on the Sōya Main Line of JR Hokkaido in Horonobe Town, Hokkaido. It opened as a new station in 1959 and was abolished on March 15, 2025.",
+  "ja": "南幌延駅は、北海道幌延町にあった北海道旅客鉄道（JR北海道）宗谷本線の駅である。2025年3月15日に廃止された。",
+  "en": "Minami-Horonobe Station was a station on the Sōya Main Line of JR Hokkaido in Horonobe, Hokkaido. It was abolished on March 15, 2025.",
   "quotes": [
-   "北海道（宗谷総合振興局）天塩郡幌延町字開進にあった北海道旅客鉄道（JR北海道）宗谷本線の駅（廃駅）である。",
-   "1959年（昭和34年）11月1日：日本国有鉄道（国鉄）宗谷本線の安牛駅 - 上幌延駅間に新設開業。気動車による旅客のみ取扱いの無人駅。",
+   "南幌延駅（みなみほろのべえき）は、北海道（宗谷総合振興局）天塩郡幌延町字開進にあった北海道旅客鉄道（JR北海道）宗谷本線の駅（廃駅）である。",
    "2025年（令和7年）3月15日：利用者減少とダイヤ改正に伴い、廃止。"
   ]
  },
  "timeline": [
   {
    "year": 1959,
-   "ja": "南幌延駅が国鉄宗谷本線の駅として安牛駅 - 上幌延駅間に新設開業する",
-   "en": "Minami-Horonobe Station opens as a new station on the JNR Sōya Main Line between Yasuushi Station and Kami-Horonobe Station.",
+   "ja": "日本国有鉄道宗谷本線の安牛駅 - 上幌延駅間に南幌延駅が新設開業する",
+   "en": "The newly built Minami-Horonobe Station opens between Yasuushi Station and Kami-Horonobe Station on the JNR Sōya Main Line.",
    "quote": "1959年（昭和34年）11月1日：日本国有鉄道（国鉄）宗谷本線の安牛駅 - 上幌延駅間に新設開業。気動車による旅客のみ取扱いの無人駅。",
    "source": "S1"
-  },
-  {
-   "year": 1960,
-   "ja": "町制施行により天塩郡幌延町となる",
-   "en": "The area gains town status and becomes Horonobe Town.",
-   "quote": "1960年（昭和35年）9月1日 - 町制施行、天塩郡幌延町となる。初代町長、赤松満太郎。",
-   "source": "S2"
   },
   {
    "year": 1987,
@@ -205,108 +170,63 @@
   },
   {
    "year": 2016,
-   "ja": "当駅に全普通列車が停車するようになる",
-   "en": "All local trains start stopping at this station.",
+   "ja": "全普通列車が南幌延駅に停車するようになる",
+   "en": "All local trains stop at Minami-Horonobe Station.",
    "quote": "3月26日：同日のダイヤ改正に伴う普通列車の減便で音威子府駅 - 幌延駅間の普通列車が5往復から3往復となり、全普通列車が停車するようになる。",
    "source": "S1"
   },
   {
    "year": 2016,
-   "ja": "JR北海道が幌延町に当駅を含む3駅の廃止方針を伝える",
-   "en": "JR Hokkaido informs Horonobe Town that it plans to abolish three stations, including this one.",
+   "ja": "JR北海道が南幌延駅など3駅を2017年3月のダイヤ改正に合わせて廃止する方針を幌延町に伝える",
+   "en": "JR Hokkaido tells Horonobe that it plans to abolish three stations, including Minami-Horonobe Station, in line with the March 2017 timetable revision.",
    "quote": "8月下旬：JR北海道が幌延町に対し、当駅・下沼駅・糠南駅の3駅を2017年（平成29年）3月のダイヤ改正に合わせて廃止する方針を伝える。",
    "source": "S1"
   },
   {
    "year": 2017,
-   "ja": "幌延町が当駅の維持管理費60.8万円を平成29年度一般会計に計上する",
-   "en": null,
+   "ja": "幌延町が南幌延駅を含む3駅の維持管理費を平成29年度一般会計に計上する",
+   "en": "Horonobe books the maintenance costs of three stations, including Minami-Horonobe Station, in its general account for fiscal 2017.",
    "quote": "2017年（平成29年）1月：幌延町が平成29年度一般会計に前述の廃止打診3駅の維持管理費として163万円（うち当駅分として60.8万円）を計上。",
    "source": "S1"
   },
   {
    "year": 2019,
-   "ja": "幌延町が待合所の外壁を塗り直す",
-   "en": "Horonobe Town repaints the exterior walls of the waiting room.",
-   "quote": "10月13日：開業60年を記念し、幌延町により待合所の外壁の塗り直しを実施。",
+   "ja": "JR北海道が沿線自治体に南幌延駅を含む29駅の存続方針を2020年3月までに報告するよう要請する",
+   "en": "JR Hokkaido asks local governments along the line to report by March 2020 on their plans to keep 29 stations, including Minami-Horonobe Station, open.",
+   "quote": "12月3日：JR北海道が沿線自治体に対し、宗谷本線活性化推進協議会を通じて当駅含む29駅について、自治体による維持管理もしくは費用負担による存続か、2021年（令和3年）3月での廃止かの方針を2020年3月までに報告するよう要請。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "幌延町が2021年度から町による維持管理に移行すると発表する",
-   "en": "Horonobe Town announces that it will take over maintenance from fiscal 2021.",
+   "ja": "幌延町が2021年度から南幌延駅をふるさと納税等を原資とした町による維持管理に移行すると発表する",
+   "en": "Horonobe announces that from fiscal 2021 Minami-Horonobe Station will move to town maintenance funded by hometown tax donations and other sources.",
    "quote": "2020年（令和2年）3月28日：幌延町が2021年度から、ふるさと納税等を原資とした町による維持管理に移行することを発表。",
    "source": "S1"
   },
   {
    "year": 2021,
-   "ja": "幌延町による維持管理に移行する",
-   "en": "Horonobe Town takes over maintenance.",
+   "ja": "南幌延駅が幌延町による維持管理に移行する",
+   "en": "Minami-Horonobe Station moves to maintenance by Horonobe.",
    "quote": "2021年（令和3年）4月：幌延町による維持管理に移行。",
    "source": "S1"
   },
   {
    "year": 2024,
-   "ja": "幌延町がJR北海道に2025年度の維持管理費を支出しないと通知する",
-   "en": "Horonobe Town notifies JR Hokkaido that it will not pay maintenance costs for fiscal 2025.",
+   "ja": "幌延町がJR北海道に対して2025年度の維持管理費を支出しないことを通知する",
+   "en": "Horonobe notifies JR Hokkaido that it will not pay the maintenance costs for fiscal 2025.",
    "quote": "2024年（令和6年）7月3日：駅舎補修費が新たに必要な状況となり、幌延町がJR北海道に対して2025年度の維持管理費を支出しないことを通知。",
    "source": "S1"
   },
   {
    "year": 2025,
-   "ja": "利用者減少とダイヤ改正に伴い廃止される",
-   "en": "The station is abolished due to declining ridership and a timetable revision.",
+   "ja": "南幌延駅が利用者減少とダイヤ改正に伴い廃止される",
+   "en": "Minami-Horonobe Station is abolished due to declining ridership and the timetable revision.",
    "quote": "2025年（令和7年）3月15日：利用者減少とダイヤ改正に伴い、廃止。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "1940年に積丹半島沖地震による2mの津波で、オトンルイ地区の番屋が流され11人が死亡した。",
-   "en": "In 1940, a 2 m tsunami caused by an offshore earthquake off the Shakotan Peninsula washed away fishermen's huts in a local district, killing 11 people.",
-   "quotes": [
-    "1940年（昭和15年）",
-    "8月2日 - 積丹半島沖地震によって発生した2mの津波により、オトンルイ地区（天塩市街の対岸）の番屋が流され11人死亡。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "2005年にサロベツ原野がラムサール条約に指定される。",
-   "en": "In 2005, a moor in the area was designated under the Ramsar Convention.",
-   "quotes": [
-    "2005年（平成17年）11月8日 - サロベツ原野がラムサール条約に指定される。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1919,
-    "text": "二級町村制の施行により天塩郡幌延村となる",
-    "quote": "1919年（大正8年）4月1日 - 二級町村制を施行。幌延、沙流（さる）を併せて、天塩郡幌延村となる。初代村長、森野菊次郎。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "highlights",
-   "reason": "text not supported by quote",
-   "item": {
-    "text": "1974年にサロベツ原野が利尻礼文サロベツ国立公園に指定される。",
-    "quotes": [
-     "9月20日 - サロベツ原野が利尻礼文サロベツ国立公園に指定される。"
-    ],
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "Japanese left in English",
-   "item": "Horonobe Town includes maintenance costs of 60.8万 yen for this station in its general account for fiscal 2017."
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

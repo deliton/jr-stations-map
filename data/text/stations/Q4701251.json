@@ -1,10 +1,11 @@
 {
  "station_id": "Q4701251",
  "name_ja": "安芸津駅",
+ "town": "Q653372",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -29,27 +30,6 @@
     "駅周辺 / 道路"
    ],
    "chars": 1586
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "東広島市",
-   "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82",
-   "revision": 111667457,
-   "revision_time": "2026-11-06T16:04:24Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 前史 / 旧石器時代・縄文時代",
-    "歴史 / 前史 / 弥生時代 - 古墳時代",
-    "歴史 / 前史 / 奈良時代",
-    "歴史 / 前史 / 平安時代 - 鎌倉時代",
-    "歴史 / 前史 / 室町時代 - 江戸時代",
-    "歴史 / 沿革"
-   ],
-   "chars": 2613
   }
  ],
  "review": [],
@@ -83,16 +63,6 @@
    "text": "安芸津駅(あきつえき)に改称。",
    "quote": "1949年（昭和24年）11月20日：安芸津駅（あきつえき）に改称。",
    "source": "S1"
-  },
-  {
-   "year": 1974,
-   "month": 4,
-   "day": 20,
-   "era": "昭和49年",
-   "era_ok": true,
-   "text": "賀茂郡西条町、志和町、高屋町、八本松町が新設合併し、東広島市が発足。",
-   "quote": "1974年（昭和49年）4月20日 - 賀茂郡西条町、志和町、高屋町、八本松町が新設合併し、東広島市が発足。",
-   "source": "S2"
   },
   {
    "year": 1978,
@@ -186,16 +156,6 @@
   },
   {
    "year": 2005,
-   "month": 2,
-   "day": 7,
-   "era": "平成17年",
-   "era_ok": true,
-   "text": "賀茂郡黒瀬町・河内町、豊栄町、福富町、豊田郡安芸津町を編入する。",
-   "quote": "2005年（平成17年）2月7日 - 賀茂郡黒瀬町・河内町、豊栄町、福富町、豊田郡安芸津町を編入する。",
-   "source": "S2"
-  },
-  {
-   "year": 2005,
    "month": 10,
    "day": 1,
    "era": "平成17年",
@@ -223,16 +183,6 @@
    "text": "ICカード「ICOCA」が利用可能となる。",
    "quote": "9月1日：ICカード「ICOCA」が利用可能となる。",
    "source": "S1"
-  },
-  {
-   "year": 2010,
-   "month": 4,
-   "day": 18,
-   "era": "平成22年",
-   "era_ok": true,
-   "text": "東広島市議会議員補欠選挙の投票率が8.82%となり、日本の選挙史上最低記録となった(有権者数13万8341人・投票者数1万2204人)。同時に実施するはずだった市長選が無投票当選になったことと立候補した2人の選挙地盤は5年前に編入された旧黒瀬町・旧福富町であったため有権者が7割を占める旧市内の有権者に十分浸透しなかった可能性があることが要因とされた。",
-   "quote": "2010年（平成22年）4月18日 - 東広島市議会議員補欠選挙の投票率が8.82%となり、日本の選挙史上最低記録となった（有権者数13万8341人・投票者数1万2204人）。同時に実施するはずだった市長選が無投票当選になったことと立候補した2人の選挙地盤は5年前に編入された旧黒瀬町・旧福富町であったため有権者が7割を占める旧市内の有権者に十分浸透しなかった可能性があることが要因とされた。",
-   "source": "S2"
   },
   {
    "year": 2010,
@@ -326,146 +276,102 @@
   }
  ],
  "about": {
-  "ja": "安芸津駅は広島県東広島市にあるJR西日本呉線の駅である。駅周辺は東広島市安芸津町の中心部（三津地区）に位置し、公共施設等が集中している。",
-  "en": "Akitsu Station is a station on the Kure Line of JR West in Higashihiroshima, Hiroshima Prefecture. The area around the station is in the central part of Akitsu Town, where public facilities are concentrated.",
+  "ja": "安芸津駅は、広島県東広島市にある、西日本旅客鉄道（JR西日本）呉線の駅である。1935年に安芸三津駅として開設され、2005年に安芸津町が東広島市に編入されてからは東広島市が駅業務を継承している。",
+  "en": "Akitsu Station is a station on the Kure Line of JR West in Higashihiroshima, Hiroshima Prefecture. It opened in 1935 as Akimitsu Station, and since Akitsu Town was merged into Higashihiroshima in 2005, Higashihiroshima has taken over station operations.",
   "quotes": [
    "安芸津駅（あきつえき）は、広島県東広島市安芸津町三津にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
-   "東広島市安芸津町の中心部（三津地区）に位置し、公共施設等が集中している。"
+   "鉄道省三呉線（現・呉線）竹原駅 - 三津内海駅（現・安浦駅）間延伸時に安芸三津駅（あきみつえき）として開設。",
+   "2月7日：安芸津町が東広島市に編入、駅業務は東広島市が継承。"
   ]
  },
  "timeline": [
   {
    "year": 1935,
-   "ja": "この駅が安芸三津駅として開設される。",
-   "en": "This station opens as Akimitsu Station.",
-   "quote": "2月17日：鉄道省三呉線（現・呉線）竹原駅 - 三津内海駅（現・安浦駅）間延伸時に安芸三津駅（あきみつえき）として開設。",
+   "ja": "安芸三津駅として開設される",
+   "en": "Opens as Akimitsu Station",
+   "quote": "鉄道省三呉線（現・呉線）竹原駅 - 三津内海駅（現・安浦駅）間延伸時に安芸三津駅（あきみつえき）として開設。",
    "source": "S1"
   },
   {
    "year": 1949,
-   "ja": "この駅の駅名が安芸津駅に改称される。",
-   "en": "The station is renamed Akitsu Station.",
-   "quote": "1949年（昭和24年）11月20日：安芸津駅（あきつえき）に改称。",
+   "ja": "安芸津駅に改称される",
+   "en": "Is renamed Akitsu Station",
+   "quote": "安芸津駅（あきつえき）に改称。",
    "source": "S1"
   },
   {
-   "year": 1974,
-   "ja": "西条町などの新設合併により東広島市が発足する。",
-   "en": "Higashihiroshima is formed through the new merger of a town and other municipalities.",
-   "quote": "1974年（昭和49年）4月20日 - 賀茂郡西条町、志和町、高屋町、八本松町が新設合併し、東広島市が発足。",
-   "source": "S2"
+   "year": 1978,
+   "ja": "貨物の取扱いを廃止する",
+   "en": "Stops freight handling",
+   "quote": "貨物取扱廃止。",
+   "source": "S1"
   },
   {
-   "year": 1978,
-   "ja": "この駅で貨物の取扱いが廃止される。",
-   "en": "Freight handling ends at this station.",
-   "quote": "1978年（昭和53年）4月1日：貨物取扱廃止。",
+   "year": 1985,
+   "ja": "荷物の取扱いを廃止する",
+   "en": "Stops parcel handling",
+   "quote": "荷物扱い廃止。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化に伴い、西日本旅客鉄道の駅となる。",
-   "en": "With the division and privatization of JNR, the station becomes a station of JR West.",
-   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。",
+   "ja": "西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "Becomes a station of JR West",
+   "quote": "国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。",
    "source": "S1"
   },
   {
    "year": 1990,
-   "ja": "この駅でみどりの窓口の営業が開始される。",
-   "en": "A Green Window ticket office opens at this station.",
-   "quote": "1990年（平成2年）3月：みどりの窓口営業開始。",
+   "ja": "みどりの窓口の営業を開始する",
+   "en": "The JR ticket counter begins operating",
+   "quote": "みどりの窓口営業開始。",
    "source": "S1"
   },
   {
    "year": 2003,
-   "ja": "業務委託解除に伴い、この駅のみどりの窓口の営業が終了する。",
-   "en": "With the end of contracted station services, Green Window operations at this station end.",
-   "quote": "9月30日：業務委託解除に伴い、みどりの窓口営業終了。",
+   "ja": "みどりの窓口の営業を終了する",
+   "en": "The JR ticket counter ends operations",
+   "quote": "業務委託解除に伴い、みどりの窓口営業終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "安芸津町受託の簡易委託駅となる",
+   "en": "Becomes a simplified entrusted station for Akitsu Town",
+   "quote": "簡易委託駅化（安芸津町受託）。",
    "source": "S1"
   },
   {
    "year": 2005,
-   "ja": "安芸津町が東広島市に編入され、駅業務は東広島市が継承する。",
-   "en": "Akitsu Town is absorbed into Higashihiroshima, and Higashihiroshima takes over station operations.",
+   "ja": "安芸津町が東広島市に編入され、駅業務は東広島市が継承する",
+   "en": "Akitsu Town merges into Higashihiroshima, and Higashihiroshima takes over station operations",
    "quote": "2月7日：安芸津町が東広島市に編入、駅業務は東広島市が継承。",
    "source": "S1"
   },
   {
-   "year": 2010,
-   "ja": "豪雨による土砂崩れで三原駅 - 呉駅間が不通となる。",
-   "en": "Heavy rain causes landslides, and service between Mihara Station and Kure Station is suspended.",
-   "quote": "7月14日：平成22年梅雨前線豪雨に伴い呉線内で複数の土砂崩れが発生、三原駅 - 呉駅間が不通となる。",
+   "year": 2007,
+   "ja": "ICOCAが利用可能となる",
+   "en": "ICOCA becomes usable",
+   "quote": "ICカード「ICOCA」が利用可能となる。",
    "source": "S1"
   },
   {
    "year": 2018,
-   "ja": "三原地域鉄道部の廃止に伴い、この駅は三原駅の被管理駅となる。",
-   "en": "With the abolition of the regional railway division in Mihara, this station becomes a station managed by Mihara Station.",
-   "quote": "6月1日：三原地域鉄道部廃止に伴い、三原駅の被管理駅となる。",
-   "source": "S1"
-  },
-  {
-   "year": 2018,
-   "ja": "平成30年7月豪雨に伴い、この駅の区間が不通となる。",
-   "en": "With the July Heisei 30 torrential rain, service on this station's section is suspended.",
-   "quote": "7月5日：平成30年7月豪雨に伴い、不通となる。",
+   "ja": "三原駅の被管理駅となる",
+   "en": "Becomes a station managed by Mihara Station",
+   "quote": "三原地域鉄道部廃止に伴い、三原駅の被管理駅となる。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "この駅の窓口が日曜休業となる。",
-   "en": "This station's ticket office closes on Sundays.",
-   "quote": "12月1日：窓口が日曜休業となる。",
+   "ja": "窓口が日曜休業となる",
+   "en": "The ticket window closes on Sundays",
+   "quote": "窓口が日曜休業となる。",
    "source": "S1"
   }
  ],
  "places": [],
- "glossary": [
-  {
-   "term_ja": "西條四日市宿",
-   "reading": null,
-   "term_en": "Post town area between two rivers",
-   "ja": "東は古川、西は半尾川に挟まれた範囲のこと。",
-   "en": "The area enclosed by the Furukawa to the east and a river to the west.",
-   "quotes": [
-    "東は古川、西は半尾川に挟まれた範囲を西條四日市宿という。"
-   ],
-   "source": "S2"
-  }
- ],
- "highlights": [
-  {
-   "ja": "2018年の平成30年7月豪雨により死者・行方不明者21人（災害関連死を含む）が出る。",
-   "en": "In 2018, the Heisei 30 July torrential rain leaves 21 people dead or missing, including disaster-related deaths.",
-   "quotes": [
-    "2018年（平成30年）7月6日 - 平成30年7月豪雨により死者・行方不明者21人（災害関連死を含む）。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "5世紀に県内一の規模の前方後円墳である三ツ城古墳が造成された。",
-   "en": "In the 5th century, a keyhole-shaped burial mound, the largest in the prefecture, was built.",
-   "quotes": [
-    "5世紀には前方後円墳としては県内一の規模である三ツ城古墳が造成された。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "江戸時代には東西条が西国街道の宿場町として栄えた。",
-   "en": "In the Edo period, Tōsaijō prospered as a post town on an old highway.",
-   "quotes": [
-    "江戸時代になると東西条は西国街道の宿場町として栄え、四日市宿の本陣は藩内最大の規模を誇った。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "広島大学の敷地内で、最古のもので2万2千年前の住居跡が複数見つかっている。",
-   "en": "On the grounds of a university in Hiroshima, several dwelling remains have been found, the oldest dating to 22,000 years ago.",
-   "quotes": [
-    "広島大学の敷地内に旧石器時代や縄文時代の遺跡が重なる地域があり、最古のものでは2万2千年前の住居跡が複数見つかっている。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": []
+ "glossary": [],
+ "dropped": [],
+ "corrected": []
 }

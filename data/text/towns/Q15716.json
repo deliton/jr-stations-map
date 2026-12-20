@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -42,16 +42,6 @@
    "source": "S2"
   },
   {
-   "year": 1897,
-   "month": 4,
-   "day": 1,
-   "era": null,
-   "era_ok": null,
-   "text": "郡制施行に伴う郡の統合により、阿多郡を日置郡に編入。",
-   "quote": "1897年4月1日 郡制施行に伴う郡の統合により、阿多郡を日置郡に編入。",
-   "source": "S2"
-  },
-  {
    "year": 1922,
    "month": 4,
    "day": 1,
@@ -82,16 +72,6 @@
    "source": "S2"
   },
   {
-   "year": 1956,
-   "month": 9,
-   "day": 30,
-   "era": null,
-   "era_ok": null,
-   "text": "下伊集院村を4分割し、伊集院町・東市来町・日吉町・郡山村(現在の鹿児島市の一部)に編入。",
-   "quote": "1956年9月30日 下伊集院村を4分割し、伊集院町・東市来町・日吉町・郡山村（現在の鹿児島市の一部）に編入。",
-   "source": "S2"
-  },
-  {
    "year": 2005,
    "month": 5,
    "day": 1,
@@ -104,44 +84,30 @@
  ],
  "timeline": [
   {
-   "year": 1889,
-   "ja": "町村制施行により、現在の市域に村が発足する",
-   "en": "With the enforcement of the town and village system, a village is established in the present city area.",
-   "quote": "1889年4月1日 町村制施行により、現在の市域に以下の村が発足。",
-   "source": "S2"
-  },
-  {
-   "year": 1897,
-   "ja": "阿多郡が日置郡に編入される",
-   "en": "A district is merged into another district.",
-   "quote": "1897年4月1日 郡制施行に伴う郡の統合により、阿多郡を日置郡に編入。",
-   "source": "S2"
-  },
-  {
    "year": 1922,
-   "ja": "中伊集院村が町制施行し、伊集院町となる",
-   "en": "A village gains town status and becomes Ijūin Town.",
+   "ja": "中伊集院村が町制を施行し、伊集院町となる",
+   "en": "A village is promoted to town status and becomes Ijūin Town.",
    "quote": "1922年4月1日 中伊集院村が町制施行、伊集院町となる。",
    "source": "S2"
   },
   {
    "year": 1922,
-   "ja": "伊作村が町制施行し、伊作町となる",
+   "ja": "伊作村が町制を施行し、伊作町となる",
    "en": "A village gains town status and becomes a town.",
    "quote": "1922年12月1日 伊作村が町制施行、伊作町となる。",
    "source": "S2"
   },
   {
    "year": 1937,
-   "ja": "東市来村が町制施行し、東市来町となる",
-   "en": "A village gains town status and becomes Higashi-Ichiki Town.",
+   "ja": "東市来村が町制を施行し、東市来町となる",
+   "en": "Higashi-Ichiki village is promoted to town status and becomes Higashi-Ichiki Town.",
    "quote": "1937年4月1日 東市来村が町制施行、東市来町となる。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "日置村と吉利村が新設合併し、日吉町が発足する",
-   "en": "Two villages merge to form a new municipality, and Hiyoshi Town is established.",
+   "en": "Two villages merge to form Hiyoshi Town.",
    "quote": "日置村と吉利村が新設合併し町制施行、日吉町が発足。",
    "source": "S2"
   },
@@ -153,30 +119,40 @@
    "source": "S2"
   },
   {
-   "year": 1956,
-   "ja": "下伊集院村が4分割され、周辺の町と村に編入される",
-   "en": "A village is split into four parts, which are absorbed into the surrounding towns and villages.",
-   "quote": "1956年9月30日 下伊集院村を4分割し、伊集院町・東市来町・日吉町・郡山村（現在の鹿児島市の一部）に編入。",
-   "source": "S2"
-  },
-  {
    "year": 2005,
    "ja": "伊集院町・東市来町・日吉町・吹上町が新設合併し、日置市が発足する",
-   "en": "Ijūin Town, Higashi-Ichiki Town, Hiyoshi Town and Fukiage Town merge to form Hioki.",
+   "en": "Ijūin Town, Higashi-Ichiki Town, Hiyoshi Town and Fukiage Town merge to form Hioki City.",
    "quote": "2005年5月1日 日置郡の伊集院町、東市来町、日吉町、吹上町が新設合併し市制施行、日置市が発足。",
    "source": "S2"
   }
  ],
- "highlights": [],
+ "highlights": [
+  {
+   "ja": "猪鹿倉地区の荘厳寺は1418年に真言宗の寺として建てられた",
+   "en": "A temple in a local district was built in 1418 as a Shingon Buddhist temple.",
+   "quotes": [
+    "猪鹿倉地区に真言宗の寺として1418年に建てられ現在は仁王像2体が残る「大勝山聖護院　荘厳寺」"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2025年8月21日の集中豪雨により市道の路肩とともに水道管が破損し、80戸200世帯が断水した",
+   "en": "On August 21, 2025, torrential rain damaged a water pipe along with the shoulder of a city road, and water supply was cut to 80 homes (200 households).",
+   "quotes": [
+    "2025年（令和7年）8月21日 - 集中豪雨により市道の路肩とともに水道管が破損した。",
+    "80戸200世帯が断水。"
+   ],
+   "source": "S2"
+  }
+ ],
  "dropped": [
   {
-   "kind": "highlights",
-   "reason": "routine local news",
+   "kind": "timeline",
+   "reason": "text not supported by quote",
    "item": {
-    "text": "南北朝時代から江戸時代にかけ、多数の寺院が存在し、薩摩半島における学問の中心地として栄えた。",
-    "quotes": [
-     "日置市市役所が建てられている伊集院町は、南北朝時代から江戸時代にかけ、当時は徳重神社の場所にあった徳重地区の「妙円寺」のみならず、郡地区にあった「広済寺」、猪鹿倉地区に真言宗の寺として1418年に建てられ現在は仁王像2体が残る「大勝山聖護院　荘厳寺」、下谷口上之馬場地区に時宗の寺として1338年に建てられ現在は有馬新七の墓が残る「無量寿院　龍泉寺」、下谷口地区に曹洞宗の寺として1402年に建てられ現在は島津貴久の側室と云われる花室清忻大姉の墓が残る「久木山　破鞋庵」、大田地区に戦死した婚約者を弔うため伊集院久氏の娘が1379年に建立した尼寺「捕蛇山　円通庵」をはじめ多数の寺院が存在し、薩摩半島における学問の中心地として栄えた場所だった。"
-    ],
+    "year": 1889,
+    "text": "現在の市域に中伊集院村や伊作村などの村が発足する",
+    "quote": "1889年4月1日 町村制施行により、現在の市域に以下の村が発足。",
     "source": "S2"
    }
   },
@@ -184,7 +160,7 @@
    "kind": "highlights",
    "reason": "routine local news",
    "item": {
-    "text": "1338年に下谷口上之馬場地区に時宗の寺として無量寿院龍泉寺が建てられた。",
+    "text": "伊集院町は南北朝時代から江戸時代にかけ、薩摩半島における学問の中心地として栄えた",
     "quotes": [
      "日置市市役所が建てられている伊集院町は、南北朝時代から江戸時代にかけ、当時は徳重神社の場所にあった徳重地区の「妙円寺」のみならず、郡地区にあった「広済寺」、猪鹿倉地区に真言宗の寺として1418年に建てられ現在は仁王像2体が残る「大勝山聖護院　荘厳寺」、下谷口上之馬場地区に時宗の寺として1338年に建てられ現在は有馬新七の墓が残る「無量寿院　龍泉寺」、下谷口地区に曹洞宗の寺として1402年に建てられ現在は島津貴久の側室と云われる花室清忻大姉の墓が残る「久木山　破鞋庵」、大田地区に戦死した婚約者を弔うため伊集院久氏の娘が1379年に建立した尼寺「捕蛇山　円通庵」をはじめ多数の寺院が存在し、薩摩半島における学問の中心地として栄えた場所だった。"
     ],

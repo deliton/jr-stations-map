@@ -1,10 +1,11 @@
 {
  "station_id": "Q3661775",
  "name_ja": "東尾道駅",
+ "town": "Q696694",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,27 +27,20 @@
     "駅周辺"
    ],
    "chars": 565
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "尾道市",
-   "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82",
-   "revision": 112223092,
-   "revision_time": "2026-12-20T06:53:09Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BE%E9%81%93%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 沿革",
-    "歴史 / 尾道市史"
-   ],
-   "chars": 2120
   }
  ],
  "review": [],
  "rule_timeline": [
+  {
+   "year": 1990,
+   "month": 10,
+   "day": null,
+   "era": "平成2年",
+   "era_ok": true,
+   "text": "「高須駅(仮称)設置期成同盟会」発足。",
+   "quote": "1990年（平成2年）10月：「高須駅（仮称）設置期成同盟会」発足。",
+   "source": "S1"
+  },
   {
    "year": 1992,
    "month": 1,
@@ -58,6 +52,16 @@
    "source": "S1"
   },
   {
+   "year": 1994,
+   "month": 12,
+   "day": 5,
+   "era": "平成6年",
+   "era_ok": true,
+   "text": "新駅建設の起工式。",
+   "quote": "1994年（平成6年）12月5日：新駅建設の起工式。",
+   "source": "S1"
+  },
+  {
    "year": 1996,
    "month": 7,
    "day": 21,
@@ -66,26 +70,6 @@
    "text": "山陽本線松永駅 - 尾道駅間に新設開業。",
    "quote": "1996年（平成8年）7月21日：山陽本線松永駅 - 尾道駅間に新設開業。",
    "source": "S1"
-  },
-  {
-   "year": 2005,
-   "month": 3,
-   "day": 28,
-   "era": "平成17年",
-   "era_ok": true,
-   "text": "...... 御調郡御調町、向島町を編入合併。これに伴い、御調郡は消滅。",
-   "quote": "2005年（平成17年）3月28日 ...... 御調郡御調町、向島町を編入合併。これに伴い、御調郡は消滅。",
-   "source": "S2"
-  },
-  {
-   "year": 2006,
-   "month": 1,
-   "day": 10,
-   "era": "平成18年",
-   "era_ok": true,
-   "text": "...... 因島市、豊田郡瀬戸田町を編入合併。",
-   "quote": "2006年（平成18年）1月10日 ...... 因島市、豊田郡瀬戸田町を編入合併。",
-   "source": "S2"
   },
   {
    "year": 2007,
@@ -129,142 +113,78 @@
   }
  ],
  "about": {
-  "ja": "東尾道駅は広島県尾道市にある西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-X17である。",
-  "en": "Higashi-Onomichi Station is a station on the San’yō Main Line operated by JR West in Onomichi, Hiroshima Prefecture. Its station number is JR-X17.",
+  "ja": "東尾道駅は、広島県尾道市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。1996年（平成8年）7月21日に山陽本線松永駅 - 尾道駅間に新設開業した駅である。駅番号はJR-X17である。",
+  "en": "Higashi-Onomichi Station is a station on the San’yō Main Line operated by JR West (West Japan Railway Company) in Onomichi, Hiroshima Prefecture. It opened on July 21, 1996 as a new station between Matsunaga Station and Onomichi Station on the San’yō Main Line. Its station number is JR-X17.",
   "quotes": [
    "東尾道駅（ひがしおのみちえき）は、広島県尾道市高須町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+   "1996年（平成8年）7月21日：山陽本線松永駅 - 尾道駅間に新設開業。",
    "駅番号はJR-X17。"
   ]
  },
  "timeline": [
   {
-   "year": 1992,
-   "ja": "仮称が東尾道駅に改称となる",
-   "en": "The provisional name changes to Higashi-Onomichi Station.",
-   "quote": "1992年（平成4年）1月：仮称を「東尾道駅」に改称。",
+   "year": 1990,
+   "ja": "東尾道駅の設置を求める「高須駅（仮称）設置期成同盟会」が発足する",
+   "en": "An association seeking a station at Higashi-Onomichi is formed.",
+   "quote": "1990年（平成2年）10月：「高須駅（仮称）設置期成同盟会」発足。",
+   "source": "S1"
+  },
+  {
+   "year": 1994,
+   "ja": "新駅建設の起工式が行われる",
+   "en": "A groundbreaking ceremony for the new station is held.",
+   "quote": "1994年（平成6年）12月5日：新駅建設の起工式。",
    "source": "S1"
   },
   {
    "year": 1996,
-   "ja": "この駅が山陽本線松永駅 - 尾道駅間に新設開業する",
-   "en": "This station opens as a new station between Matsunaga Station and Onomichi Station on the San’yō Main Line.",
+   "ja": "山陽本線松永駅 - 尾道駅間に新設開業する",
+   "en": "The station opens as a new station between Matsunaga Station and Onomichi Station on the San’yō Main Line.",
    "quote": "1996年（平成8年）7月21日：山陽本線松永駅 - 尾道駅間に新設開業。",
    "source": "S1"
   },
   {
-   "year": 2005,
-   "ja": "御調町、向島町を編入合併する",
-   "en": "Two nearby towns are annexed through merger.",
-   "quote": "2005年（平成17年）3月28日 ...... 御調郡御調町、向島町を編入合併。これに伴い、御調郡は消滅。",
-   "source": "S2"
+   "year": 2007,
+   "ja": "ICOCA対応簡易型自動改札機が導入される",
+   "en": "A simplified ICOCA-compatible automatic ticket gate is introduced.",
+   "quote": "6月28日：ICOCA対応簡易型自動改札機を導入。",
+   "source": "S1"
   },
   {
    "year": 2007,
-   "ja": "ICカード「ICOCA」が利用可能となる",
-   "en": "The IC card ICOCA becomes available.",
+   "ja": "ICカード「ICOCA」の利用が可能となる",
+   "en": "The IC card ICOCA becomes usable.",
    "quote": "9月1日：ICカード「ICOCA」の利用が可能となる。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "この駅のみどりの窓口が営業終了する",
-   "en": "The staffed ticket office at this station closes.",
+   "ja": "みどりの窓口が営業終了する",
+   "en": "The Green Window ticket office closes.",
    "quote": "2月29日：みどりの窓口が営業終了。",
    "source": "S1"
   },
   {
    "year": 2020,
-   "ja": "駅ナンバリングが導入され、使用を開始する",
-   "en": "Station numbering is introduced and starts to be used.",
+   "ja": "駅ナンバリングが導入され、使用が開始される",
+   "en": "Station numbering is introduced and its use begins.",
    "quote": "9月：駅ナンバリングが導入され、使用を開始。",
    "source": "S1"
   }
  ],
- "places": [
-  {
-   "name_ja": "黒崎憩いの遊歩道",
-   "reading": null,
-   "name_en": null,
-   "ja": "",
-   "en": "",
-   "quotes": [
-    "黒崎憩いの遊歩道"
-   ],
-   "source": "S1"
-  }
- ],
+ "places": [],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "1169年（嘉応元年）、尾道村が備後大田庄の倉敷地として指定され、発展の基礎となる。",
-   "en": null,
-   "quotes": [
-    "1169年（嘉応元年）、尾道村が備後大田庄（現・世羅町）の倉敷地として指定され、発展の基礎となる。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1969年（昭和44年）、集中豪雨により防地町番所で土砂崩壊が起き、2人が死亡する。",
-   "en": "In 1969 (Shōwa 44), heavy rain causes a landslide collapse in a town district, and two people die.",
-   "quotes": [
-    "1969年（昭和44年）7月1日 ...... 集中豪雨により防地町番所で土砂崩壊。6戸が全半壊して16人が下敷となる。2人が死亡。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1976年（昭和51年）、台風17号の集中豪雨により三軒家町で土石流が発生する。",
-   "en": "In 1976 (Shōwa 51), torrential rain from Typhoon 17 causes a debris flow in a town district.",
-   "quotes": [
-    "1976年（昭和51年）9月12日 ...... 台風17号の集中豪雨により三軒家町で土石流が発生。5軒全壊、3戸半壊により下敷きとなった7人が死亡。"
-   ],
-   "source": "S2"
-  }
- ],
  "dropped": [
   {
    "kind": "timeline",
-   "reason": "before the station opened and not about it",
+   "reason": "text not supported by quote",
    "item": {
-    "year": 1898,
-    "text": "尾道市が誕生する",
-    "quote": "1898年（明治31年）4月1日 ...... 御調郡尾道町が広島県下で2番目に市制施行し、尾道市が誕生。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1955,
-    "text": "沼隈郡高須村、西村を編入合併する",
-    "quote": "1955年（昭和30年）2月1日 ...... 沼隈郡高須村、西村を編入合併。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1990,
-    "text": "高須駅（仮称）設置期成同盟会が発足する",
-    "quote": "1990年（平成2年）10月：「高須駅（仮称）設置期成同盟会」発足。",
+    "year": 1992,
+    "text": "仮称の高須駅から東尾道駅に改称される",
+    "quote": "1992年（平成4年）1月：仮称を「東尾道駅」に改称。",
     "source": "S1"
    }
-  },
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1994,
-    "text": "新駅建設の起工式が行われる",
-    "quote": "1994年（平成6年）12月5日：新駅建設の起工式。",
-    "source": "S1"
-   }
-  },
-  {
-   "kind": "highlights",
-   "reason": "romanized name not from a source reading",
-   "item": "In 1169 (the first year of the Kaō era), Onomichi Village is designated as a warehouse site of a manor in Bingo Province, laying the foundation for its development."
   }
- ]
+ ],
+ "corrected": []
 }

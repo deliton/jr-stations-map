@@ -1,10 +1,11 @@
 {
  "station_id": "Q6428109",
  "name_ja": "駒鳴駅",
+ "town": "Q857266",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,23 +27,6 @@
     "駅周辺"
    ],
    "chars": 323
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "伊万里市",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82",
-   "revision": 111743612,
-   "revision_time": "2026-11-12T14:39:16Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史",
-    "歴史 / 行政区域の変遷",
-    "歴史 / 年表"
-   ],
-   "chars": 937
   }
  ],
  "review": [],
@@ -56,16 +40,6 @@
    "text": "北九州鉄道により駒鳴停留場として開設。",
    "quote": "1935年（昭和10年）3月1日：北九州鉄道により駒鳴停留場として開設。",
    "source": "S1"
-  },
-  {
-   "year": 1936,
-   "month": 4,
-   "day": 1,
-   "era": "昭和11年",
-   "era_ok": true,
-   "text": "西山代村が町制施行。山代町となる。",
-   "quote": "1936年（昭和11年）4月1日 - 西山代村が町制施行。山代町となる。",
-   "source": "S2"
   },
   {
    "year": 1937,
@@ -86,36 +60,6 @@
    "text": "一般駅化。",
    "quote": "1942年（昭和17年）4月1日：一般駅化。",
    "source": "S1"
-  },
-  {
-   "year": 1943,
-   "month": 12,
-   "day": 8,
-   "era": "昭和18年",
-   "era_ok": true,
-   "text": "伊万里町が大坪村および大川内村を編入。",
-   "quote": "1943年（昭和18年）12月8日 - 伊万里町が大坪村および大川内村を編入。",
-   "source": "S2"
-  },
-  {
-   "year": 1954,
-   "month": 4,
-   "day": 1,
-   "era": "昭和29年",
-   "era_ok": true,
-   "text": "伊万里町・山代町・東山代村・黒川村・波多津村・南波多村・大川村・松浦村・二里村が対等合併し、伊万里市が発足。",
-   "quote": "1954年（昭和29年）4月1日 - 伊万里町・山代町・東山代村・黒川村・波多津村・南波多村・大川村・松浦村・二里村が対等合併し、伊万里市が発足。",
-   "source": "S2"
-  },
-  {
-   "year": 1954,
-   "month": 4,
-   "day": 1,
-   "era": "昭和29年",
-   "era_ok": true,
-   "text": "伊万里町など西松浦郡9町村の新設合併により発足・市制施行。",
-   "quote": "1954年（昭和29年）4月1日 - 伊万里町など西松浦郡9町村の新設合併により発足・市制施行。",
-   "source": "S2"
   },
   {
    "year": 1961,
@@ -159,106 +103,77 @@
   }
  ],
  "about": {
-  "ja": "駒鳴駅は、佐賀県伊万里市にあるJR九州筑肥線の駅である。山あいにあり、住宅は少ない。",
-  "en": "Komanaki Station is a station on the JR Kyushu Chikuhi Line in Imari, Saga Prefecture. It is located in the mountains and has few houses.",
+  "ja": "駒鳴駅は、佐賀県伊万里市にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+  "en": "Komanaki Station is a station on the Chikuhi Line of JR Kyushu (Kyushu Passenger Railway Company) in Imari, Saga Prefecture.",
   "quotes": [
-   "駒鳴駅（こまなきえき）は、佐賀県伊万里市大川町駒鳴にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
-   "山あいにある。",
-   "住宅は少ない。"
+   "駒鳴駅（こまなきえき）は、佐賀県伊万里市大川町駒鳴にある、九州旅客鉄道（JR九州）筑肥線の駅である。"
   ]
  },
  "timeline": [
   {
    "year": 1935,
-   "ja": "北九州鉄道の駒鳴停留場として開設される。",
-   "en": "Opens as the Komanaki Stop of a private railway.",
+   "ja": "北九州鉄道により駒鳴停留場として開設される。",
+   "en": "Opens as Komanaki Stop of a former private railway company.",
    "quote": "1935年（昭和10年）3月1日：北九州鉄道により駒鳴停留場として開設。",
    "source": "S1"
   },
   {
-   "year": 1936,
-   "ja": "西山代村が町制施行し、山代町となる。",
-   "en": "A village gains town status and becomes a town under a new name.",
-   "quote": "1936年（昭和11年）4月1日 - 西山代村が町制施行。山代町となる。",
-   "source": "S2"
-  },
-  {
    "year": 1937,
    "ja": "国有化され、鉄道省の駒鳴駅となる。",
-   "en": "Nationalized and becomes Komanaki Station of the Ministry of Railways.",
+   "en": "Is nationalized and becomes Komanaki Station of the Railway Ministry.",
    "quote": "1937年（昭和12年）10月1日：国有化。鉄道省の駒鳴駅となる。",
    "source": "S1"
   },
   {
    "year": 1942,
-   "ja": "一般駅となる。",
-   "en": "Becomes a general station.",
+   "ja": "駒鳴駅が一般駅となる。",
+   "en": "Komanaki Station becomes an ordinary station.",
    "quote": "1942年（昭和17年）4月1日：一般駅化。",
    "source": "S1"
   },
   {
-   "year": 1943,
-   "ja": "伊万里町が大坪村および大川内村を編入する。",
-   "en": "The town of Imari annexes two neighboring villages.",
-   "quote": "1943年（昭和18年）12月8日 - 伊万里町が大坪村および大川内村を編入。",
-   "source": "S2"
-  },
-  {
-   "year": 1954,
-   "ja": "伊万里町など西松浦郡9町村の新設合併により伊万里市が発足する。",
-   "en": "Imari is formed through a merger of the town of Imari and nine other towns and villages of a district.",
-   "quote": "1954年（昭和29年）4月1日 - 伊万里町など西松浦郡9町村の新設合併により発足・市制施行。",
-   "source": "S2"
-  },
-  {
    "year": 1961,
-   "ja": "貨物の取扱いを廃止する。",
+   "ja": "貨物の取扱いが廃止される。",
    "en": "Freight handling is discontinued.",
    "quote": "1961年（昭和36年）12月1日：貨物取扱廃止。",
    "source": "S1"
   },
   {
    "year": 1970,
-   "ja": "荷物扱いを廃止し、無人駅となる。",
-   "en": "Parcel handling is discontinued and the station becomes unstaffed.",
+   "ja": "荷物扱いが廃止され、無人駅となる。",
+   "en": "Parcel handling is discontinued, and the station becomes unstaffed.",
    "quote": "1970年（昭和45年）10月1日：荷物扱い廃止。無人駅となる。",
    "source": "S1"
   },
   {
    "year": 1987,
    "ja": "国鉄分割民営化に伴い、JR九州に移管される。",
-   "en": "Transferred to JR Kyushu with the privatization and breakup of JNR.",
+   "en": "With the division and privatization of JNR, it is transferred to JR Kyushu.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州に移管。",
    "source": "S1"
   },
   {
    "year": 2009,
    "ja": "構内踏切警報機が更新される。",
-   "en": "The level crossing alarm inside the station premises is renewed.",
+   "en": "The level crossing alarm within the station grounds is renewed.",
    "quote": "2009年（平成21年）2月：構内踏切警報機が更新される。",
    "source": "S1"
   }
  ],
- "places": [],
- "glossary": [],
- "highlights": [
+ "places": [
   {
-   "ja": "伊万里市は、江戸時代に周辺地区の陶磁器の積出港として栄えた。",
-   "en": "Imari flourished in the Edo period as a port for shipping ceramics from the surrounding area.",
+   "name_ja": "駒鳴峠",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
    "quotes": [
-    "江戸時代は有田・波佐見・三川内といった周辺地区の陶磁器の積出港として栄えた。"
+    "駒鳴峠"
    ],
-   "source": "S2"
-  },
-  {
-   "ja": "1957年、山代町西大久保の人形石山で地すべりが発生し、7人が死亡した。",
-   "en": "In 1957, a landslide occurred at a stone quarry in a district of the former town of Yamashiro, killing seven people.",
-   "quotes": [
-    "1957年（昭和32年）7月6日 - 山代町西大久保の人形石山8合目付近から地すべりが発生。",
-    "住宅12戸などが土砂の下敷きとなり7人が死亡。"
-   ],
-   "source": "S2"
+   "source": "S1"
   }
  ],
- "dropped": []
+ "glossary": [],
+ "dropped": [],
+ "corrected": []
 }

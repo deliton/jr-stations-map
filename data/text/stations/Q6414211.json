@@ -1,10 +1,11 @@
 {
  "station_id": "Q6414211",
  "name_ja": "木野山駅",
+ "town": "Q851675",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 5,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -26,25 +27,6 @@
     "駅周辺"
    ],
    "chars": 699
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "高梁市",
-   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A2%81%E5%B8%82",
-   "revision": 112008293,
-   "revision_time": "2026-12-03T14:00:15Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A2%81%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 中世",
-    "歴史 / 近世",
-    "歴史 / 明治・大正",
-    "歴史 / 昭和",
-    "歴史 / 平成・令和"
-   ],
-   "chars": 6064
   }
  ],
  "review": [],
@@ -131,75 +113,67 @@
   }
  ],
  "about": {
-  "ja": "木野山駅は、岡山県高梁市にある西日本旅客鉄道（JR西日本）伯備線の駅である。1926年に終着駅として開業し、1987年にJR西日本の駅となる。",
-  "en": "Kinoyama Station is a station on the Hakubi Line of JR West in Takahashi, Okayama Prefecture. It opened as a terminus in 1926 and became a JR West station in 1987.",
+  "ja": "木野山駅は、岡山県高梁市にある、西日本旅客鉄道（JR西日本）伯備線の駅である。木野山駅は、1926年に終着駅として開業した。",
+  "en": "Kinoyama Station is a station on the Hakubi Line of JR West in Takahashi, Okayama Prefecture. Kinoyama Station opened in 1926 as a terminal station.",
   "quotes": [
    "木野山駅（きのやまえき）は、岡山県高梁市津川町今津にある、西日本旅客鉄道（JR西日本）伯備線の駅である。",
-   "1926年（大正15年）6月20日：鉄道省伯備南線（現・伯備線）美袋駅 - 木野山駅間延伸時に、終着駅として開業。",
-   "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。"
+   "1926年（大正15年）6月20日：鉄道省伯備南線（現・伯備線）美袋駅 - 木野山駅間延伸時に、終着駅として開業。"
   ]
  },
  "timeline": [
   {
    "year": 1926,
-   "ja": "木野山駅が終着駅として開業する。",
-   "en": "Kinoyama Station opens as a terminus.",
+   "ja": "木野山駅は、鉄道省伯備南線の終着駅として開業する。",
+   "en": "Kinoyama Station opens as the terminal station of the former line of the Railway Ministry.",
    "quote": "1926年（大正15年）6月20日：鉄道省伯備南線（現・伯備線）美袋駅 - 木野山駅間延伸時に、終着駅として開業。",
    "source": "S1"
   },
   {
    "year": 1927,
-   "ja": "備中川面駅までの延伸により木野山駅が途中駅となる。",
-   "en": "Kinoyama Station becomes a mid-line station with the extension to Bitchū-Kawamo Station.",
+   "ja": "木野山駅は、伯備南線の途中駅となる。",
+   "en": "Kinoyama Station becomes an intermediate station on the former line.",
    "quote": "1927年（昭和2年）7月31日：伯備南線当駅 - 備中川面駅間延伸、途中駅となる。",
    "source": "S1"
   },
   {
    "year": 1928,
-   "ja": "伯備線の一部となり、木野山駅もその所属となる。",
-   "en": "The station becomes part of the Hakubi Line, and Kinoyama Station also belongs to it.",
+   "ja": "木野山駅は、伯備線の所属となる。",
+   "en": "Kinoyama Station becomes part of the Hakubi Line.",
    "quote": "1928年（昭和3年）10月25日：伯備南線が伯備線の一部となり、当駅もその所属となる。",
    "source": "S1"
   },
   {
-   "year": 1954,
-   "ja": "高梁町や川面村などが合併し、高梁市として発足する。",
-   "en": "Several towns and villages merge to form Takahashi.",
-   "quote": "1954年（昭和29年）5月1日に高梁町・川面村・巨瀬村・津川村・宇治村・落合村・高倉村・玉川村・松原村の1町8村が合併し高梁市として発足し、翌1955年（昭和30年）には中井村も加入した。",
-   "source": "S2"
-  },
-  {
    "year": 1963,
-   "ja": "木野山駅で貨物の取扱いを廃止する。",
-   "en": "Kinoyama Station stops handling freight.",
+   "ja": "木野山駅は、貨物取扱を廃止する。",
+   "en": "Kinoyama Station abolishes freight handling.",
    "quote": "1963年（昭和38年）4月1日：貨物取扱廃止。",
    "source": "S1"
   },
   {
    "year": 1971,
-   "ja": "木野山駅で荷物の取扱いを廃止し、無人駅となる。",
-   "en": "Kinoyama Station stops handling baggage and becomes an unstaffed station.",
+   "ja": "木野山駅は、荷物扱いを廃止し無人駅となる。",
+   "en": "Kinoyama Station abolishes parcel handling and becomes an unstaffed station.",
    "quote": "1971年（昭和46年）10月1日：荷物扱い廃止、無人駅化。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化に伴い、木野山駅がJR西日本の駅となる。",
-   "en": "With the privatization of JNR, Kinoyama Station becomes a station of JR West.",
+   "ja": "木野山駅は、西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "Kinoyama Station becomes a station of JR West.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。",
    "source": "S1"
   },
   {
    "year": 2010,
-   "ja": "木野山駅で簡易委託が解除され、完全無人駅となる。",
-   "en": "Kinoyama Station ends its simplified contract and becomes a fully unstaffed station.",
+   "ja": "木野山駅は、簡易委託を解除し完全無人駅となる。",
+   "en": "Kinoyama Station cancels its simplified outsourcing arrangement and becomes a fully unstaffed station.",
    "quote": "2010年（平成22年）4月1日：簡易委託解除、完全無人駅化。",
    "source": "S1"
   },
   {
    "year": 2021,
-   "ja": "木野山駅でICカード「ICOCA」の利用が可能となる。",
-   "en": "The IC card ICOCA can be used at Kinoyama Station.",
+   "ja": "木野山駅で、ICカード「ICOCA」の利用が可能となる。",
+   "en": "IC card ICOCA can be used at Kinoyama Station.",
    "quote": "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。",
    "source": "S1"
   }
@@ -209,8 +183,8 @@
    "name_ja": "木野山カムカム公園",
    "reading": null,
    "name_en": null,
-   "ja": "",
-   "en": "",
+   "ja": "木野山カムカム公園は、高梁市津川町出身の平川唯一氏にちなんで名付けられた公園である。",
+   "en": "The park is named after a native of Tsugawa Town in Takahashi.",
    "quotes": [
     "木野山カムカム公園 - 公園名の由来は高梁市津川町出身の平川唯一氏にちなんだものである。"
    ],
@@ -229,45 +203,6 @@
   }
  ],
  "glossary": [],
- "highlights": [
-  {
-   "ja": "1972年の昭和47年7月豪雨で各地区が浸水や家屋流失などの大きな被害を受けた。",
-   "en": "Each district suffered major damage, including flooding and washed-away houses, in the Shōwa 47 July torrential rain of 1972.",
-   "quotes": [
-    "1972年の昭和47年7月豪雨では各地区で浸水や家屋流失および損壊が続出し大きな被害が出た。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1575年の備中兵乱で三村氏が滅び、備中国は高梁川を境に毛利氏と宇喜多氏に分割支配された。",
-   "en": "In 1575, the Bitchū conflict destroyed a local clan, and Bitchū Province was divided between two rival clans along the river.",
-   "quotes": [
-    "1575年（天正3年）の備中兵乱で三村氏は毛利氏・宇喜多氏両勢力によって滅ぼされると、備中国は高梁川を境に西側は毛利氏、東側は宇喜多氏によって分割支配された。"
-   ],
-   "source": "S2"
-  }
- ],
- "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "before the station opened and not about it",
-   "item": {
-    "year": 1889,
-    "text": "高梁町や松山村などが町村制施行により発足する。",
-    "quote": "1889年（明治22年）6月1日、町村制施行によりそれまで村であった単位が統廃合し、高梁町・松山村・川面村・巨瀬村・津川村・宇治村・落合村・高倉村・玉川村・松原村・宇治村が発足した。",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "highlights",
-   "reason": "text not supported by quote",
-   "item": {
-    "text": "1940年、備中松山城の天守と二重櫓が修復され、威容を取り戻す。",
-    "quotes": [
-     "1939年（昭和14年）に旧高梁町が本格的な解体修理に取り組み、1940年（昭和15年）に天守と二重櫓が威容を取り戻した。"
-    ],
-    "source": "S2"
-   }
-  }
- ]
+ "dropped": [],
+ "corrected": []
 }

@@ -1,0 +1,151 @@
+{
+ "town_id": "Q273798",
+ "name_ja": "成田市",
+ "name_en": "Narita",
+ "generated_on": "2026-12-20",
+ "status": "ai",
+ "model": "claude-haiku-5-5",
+ "prompt_version": 8,
+ "notice": {
+  "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+  "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "site": "ja.wikipedia.org",
+   "title": "成田市",
+   "url": "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%B8%82",
+   "revision": 112143616,
+   "revision_time": "2026-12-14T02:58:15Z",
+   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%90%E7%94%B0%E5%B8%82&action=history",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+   "sections": [
+    "歴史 / 地名の由来",
+    "歴史 / 前史（古代）",
+    "歴史 / 江戸時代",
+    "歴史 / 成田山信仰",
+    "歴史 / 成田市の誕生と空港建設",
+    "歴史 / 沿革"
+   ],
+   "qid": "Q273798",
+   "chars": 6091
+  }
+ ],
+ "rule_timeline": [
+  {
+   "year": 1889,
+   "month": null,
+   "day": null,
+   "era": "明治22年",
+   "era_ok": true,
+   "text": "4月1日 町村制施行により成田町、八生村、中郷村、久住村、豊住村、遠山村(下埴生郡)、公津村(印旛郡)の7ヶ町村が誕生。",
+   "quote": "1889年（明治22年）： 4月1日 町村制施行により成田町、八生村、中郷村、久住村、豊住村、遠山村（下埴生郡）、公津村（印旛郡）の7ヶ町村が誕生。",
+   "source": "S2"
+  },
+  {
+   "year": 1897,
+   "month": 4,
+   "day": 1,
+   "era": "明治30年",
+   "era_ok": true,
+   "text": "下埴生郡が印旛郡に編入され、成田町以下6町村が印旛郡に属する。",
+   "quote": "4月1日： 下埴生郡が印旛郡に編入され、成田町以下6町村が印旛郡に属する。",
+   "source": "S2"
+  },
+  {
+   "year": 1954,
+   "month": 3,
+   "day": 31,
+   "era": "昭和29年",
+   "era_ok": true,
+   "text": "成田町、公津村、八生村、中郷村、久住村、豊住村、遠山村が合併し、成田市が誕生する。千葉県内で11番目の市制施行(佐倉市と同日)。人口44,724人。",
+   "quote": "1954年（昭和29年）3月31日： 成田町、公津村、八生村、中郷村、久住村、豊住村、遠山村が合併し、成田市が誕生する。千葉県内で11番目の市制施行（佐倉市と同日）。人口44,724人。",
+   "source": "S2"
+  }
+ ],
+ "timeline": [],
+ "highlights": [
+  {
+   "ja": "940年（天慶3年）に新勝寺が創建されたと同寺縁起では記される。成田の地名は1408年（応永15年）の銘に初めて見える。",
+   "en": null,
+   "quotes": [
+    "940年（天慶 3年） ： 成田山新勝寺開山（成田山縁起による）正式名称 成田山明王院新護新勝寺。",
+    "1408年（応永15年）： 成田村安養寺の聖観音菩薩坐像胎内に「成田郷 応永十五年」の銘が見える。（成田の地名の初見。安養寺の火災により聖観音菩薩は寺台の永興寺に移される。）"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "船塚古墳は成田ニュータウンに位置し、全国的に有名である。",
+   "en": "Funatsuka Tumulus is located in Narita New Town and is well known nationwide.",
+   "quotes": [
+    "市域では、成田ニュータウンに位置する船塚古墳が全国的に有名であり、周堀と土堤をめぐらした完全な姿は偉容である。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1978年（昭和53年）5月20日に成田国際空港が暫定開港する。",
+   "en": "On May 20, 1978 (Shōwa 53), Narita International Airport opened provisionally.",
+   "quotes": [
+    "こうした混乱により予定から5年以上の遅れを経た1978年（昭和53年）5月20日、全国から約13,000人の機動隊員が動員された厳戒態勢の中、現在の成田国際空港が暫定開港した。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "quote not in source",
+   "item": {
+    "year": 1889,
+    "text": "成田町など7ヶ町村が誕生する。",
+    "quote": "4月1日： 町村制施行により成田町、八生村、中郷村、久住村、豊住村、遠山村（下埴生郡）、公津村（印旛郡）の7ヶ町村が誕生。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1954,
+    "text": "成田町など7町村が合併し、成田市が誕生する。",
+    "quote": "1954年（昭和29年）3月31日： 成田町、公津村、八生村、中郷村、久住村、豊住村、遠山村が合併し、成田市が誕生する。千葉県内で11番目の市制施行（佐倉市と同日）。人口44,724人。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "1901年（明治34年）に成田鉄道により成田－我孫子が開通し、上野駅に直結する。",
+    "quotes": [
+     "1901年（明治34年）成田鉄道（初代）により成田 - 我孫子（現・成田線）が開通、日本鉄道（現・常磐線）と接続し上野駅に直結させた。"
+    ],
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "成田",
+    "en": "Narita"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "昭和",
+    "en": "Shōwa"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "romanized name not from a source reading",
+   "item": "According to the temple's own history, Shinshō-ji was founded in 940 (Tengyō 3), though the Narita place name first appears in an inscription from 1408 (Ōei 15), the first time it is seen at this station."
+  }
+ ],
+ "corrected": []
+}

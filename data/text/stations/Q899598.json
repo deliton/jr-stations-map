@@ -5,7 +5,7 @@
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 7,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -113,60 +113,66 @@
   }
  ],
  "about": {
-  "ja": "立間駅は、愛媛県宇和島市にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はU24である。",
-  "en": "Tachima Station is a station on the Yosan Line of JR Shikoku (Shikoku Railway Company) in Uwajima, Ehime Prefecture. Its station number is U24.",
+  "ja": "立間駅は、愛媛県宇和島市にある四国旅客鉄道（JR四国）予讃線の駅である。",
+  "en": "Tachima Station is a station on the JR Shikoku Yosan Line in Uwajima, Ehime Prefecture.",
   "quotes": [
-   "立間駅（たちまえき）は、愛媛県宇和島市吉田町立間にある四国旅客鉄道（JR四国）予讃線の駅である。",
-   "駅番号はU24。"
+   "立間駅（たちまえき）は、愛媛県宇和島市吉田町立間にある四国旅客鉄道（JR四国）予讃線の駅である。"
   ]
  },
  "timeline": [
   {
    "year": 1941,
    "ja": "立間駅は国鉄の駅として開業する。",
-   "en": "Tachima Station opens as a station of the JNR.",
+   "en": "Tachima Station opens as a JNR station.",
    "quote": "1941年（昭和16年）7月2日：国鉄の駅として開業。",
    "source": "S1"
   },
   {
    "year": 1950,
-   "ja": "昭和天皇のお召し列車が八幡浜駅－立間駅間で運行される。",
-   "en": "An imperial train for Emperor Shōwa runs between Yawatahama Station and Tachima Station.",
+   "ja": "昭和天皇のお召し列車が八幡浜駅 - 立間駅間で運行される。",
+   "en": "The imperial train of Emperor Shōwa runs between Yawatahama Station and Tachima Station.",
    "quote": "1950年（昭和25年）3月20日：昭和天皇のお召し列車が八幡浜駅 - 立間駅間で運行（昭和天皇の戦後巡幸）。",
    "source": "S1"
   },
   {
    "year": 1966,
-   "ja": "お召し列車が松山駅－立間駅間で運行される。",
-   "en": "An imperial train runs between Matsuyama Station and Tachima Station.",
+   "ja": "お召し列車が松山駅 - 立間駅間で運行される。",
+   "en": "The imperial train runs between Matsuyama Station and Tachima Station.",
    "quote": "1966年（昭和41年）4月18日：昭和天皇、香淳皇后が第17回全国植樹祭に合わせ県内を巡行。お召し列車が松山駅 - 立間駅間で運行。",
    "source": "S1"
   },
   {
    "year": 1982,
-   "ja": "貨物の取扱を廃止する。",
-   "en": "Freight handling is discontinued.",
+   "ja": "立間駅で貨物の取扱が廃止される。",
+   "en": "Freight handling at Tachima Station is discontinued.",
    "quote": "1982年（昭和57年）11月15日：貨物の取扱を廃止。",
    "source": "S1"
   },
   {
    "year": 1986,
-   "ja": "立間駅は無人駅化（簡易委託駅化）となる。",
-   "en": "Tachima Station becomes an unstaffed station (converted to a simple contracted station).",
+   "ja": "立間駅が無人駅化される。",
+   "en": "Tachima Station becomes an unstaffed station.",
    "quote": "1986年（昭和61年）3月3日：無人駅化（簡易委託駅化）。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "立間駅は国鉄分割民営化により、四国旅客鉄道・日本貨物鉄道の駅となる。",
-   "en": "Tachima Station becomes a station of JR Shikoku and Japan Freight Railway Company due to the privatization and division of the JNR.",
+   "ja": "立間駅で貨物の取扱が再開される。",
+   "en": "Freight handling at Tachima Station resumes.",
+   "quote": "3月31日：貨物の取扱を再開。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、立間駅は四国旅客鉄道・日本貨物鉄道の駅となる。",
+   "en": "With the division and privatization of JNR, Tachima Station becomes a station of JR Shikoku and Japan Freight Railway.",
    "quote": "4月1日：国鉄分割民営化により、四国旅客鉄道・日本貨物鉄道の駅となる。",
    "source": "S1"
   },
   {
    "year": 2006,
-   "ja": "立間駅のJR貨物の駅（貨物の取扱）が廃止となる。",
-   "en": "Freight handling by JR Freight at Tachima Station is discontinued.",
+   "ja": "立間駅でJR貨物の駅としての貨物の取扱が廃止される。",
+   "en": "Freight handling as a JR Freight station at Tachima Station is discontinued.",
    "quote": "2006年（平成18年）4月1日：JR貨物の駅（貨物の取扱）が廃止。",
    "source": "S1"
   }
@@ -175,21 +181,11 @@
  "glossary": [],
  "dropped": [
   {
-   "kind": "timeline",
-   "reason": "text not supported by quote",
-   "item": {
-    "year": 1987,
-    "text": "立間駅は貨物の取扱を再開し、臨時貨物列車のみの設定となる。",
-    "quote": "3月31日：貨物の取扱を再開。",
-    "source": "S1"
-   }
-  },
-  {
    "kind": "places",
    "reason": "text not supported by quote",
    "item": {
     "name": "法華津峠",
-    "text": "法華津湾を望むことができる場所である。",
+    "text": "法華津峠は法華津湾を望むことができる場所である。",
     "quotes": [
      "法華津峠 - 法華津湾を望むことができる。"
     ],
