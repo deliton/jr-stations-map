@@ -10,6 +10,7 @@ import dataset
 import diff
 import lines
 import mlit
+import popular
 import shapes
 import wikidata
 import wikidata_lines
@@ -54,6 +55,7 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
         "lines": len(lines_of_operator),
         "lines_in_one_piece": sum(1 for line in lines_of_operator if lines.pieces(line) == 1),
         "lines_with_shape": sum(1 for line in lines_of_operator if line["id"] in shaped),
+        "popular_lines": sum(1 for line in lines_of_operator if line["name_kind"] == "popular"),
     }
 
 
@@ -77,7 +79,7 @@ def collect(sections: list[dict], request=None) -> dict:
     stations = lines.with_codes(stations, raw["codes"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
-    new["lines"] = lines.derive(new)
+    new["lines"], new["popular_missing"] = lines.derive(new, popular.load())
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["coverage"] = coverage(new)

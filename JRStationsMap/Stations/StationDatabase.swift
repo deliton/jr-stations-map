@@ -32,6 +32,23 @@ struct StationPage {
     let stations: [StationRecord]
 }
 
+enum StationLanguage: Equatable {
+    case japanese
+    case english
+
+    static func preferred(_ languages: [String] = Locale.preferredLanguages) -> StationLanguage {
+        let supported = languages.first { $0.hasPrefix("ja") || $0.hasPrefix("en") }
+        return supported?.hasPrefix("en") == true ? .english : .japanese
+    }
+
+    var title: String {
+        switch self {
+        case .japanese: "COALESCE(name_ja, name_en, id)"
+        case .english: "COALESCE(name_en, name_ja, id)"
+        }
+    }
+}
+
 enum StationDatabaseError: Error, Equatable {
     case open(String)
     case query(String)
@@ -67,12 +84,16 @@ final class StationDatabase {
         return try StationDatabase(url: url)
     }
 
-    func stations(in area: StationArea, limit: Int) throws -> StationPage {
+    func stations(
+        in area: StationArea,
+        limit: Int,
+        language: StationLanguage = .preferred()
+    ) throws -> StationPage {
         let bounds = [area.south, area.north, area.west, area.east]
         let filter = Self.openStationsInArea
         let total = try rows("SELECT COUNT(*) " + filter, bounds) { Int(sqlite3_column_int64($0, 0)) }.reduce(0, +)
         guard total <= limit else { return StationPage(total: total, stations: []) }
-        let sql = "SELECT id, COALESCE(name_en, name_ja, id), lat, lon " + filter + " ORDER BY id"
+        let sql = "SELECT id, \(language.title), lat, lon " + filter + " ORDER BY id"
         let stations = try rows(sql, bounds) { statement in
             StationRecord(
                 id: Self.text(statement, 0),

@@ -106,7 +106,7 @@ class PipelineTests(unittest.TestCase):
         self.new["stations"][3]["name_en"] = "Kyoto"
         changed, report = refresh.refresh(self.data, self.database, "2027-02-01", self.new, "N02-26")
         self.assertTrue(changed)
-        self.assertIn("- changed: Q801551 Kyoto (name_en)", report)
+        self.assertIn("- changed: Q801551 京都駅 (name_en)", report)
 
     def test_check_finds_a_database_that_drifted_from_data(self) -> None:
         refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")

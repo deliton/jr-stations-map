@@ -33,6 +33,7 @@ PHOTO_COLUMNS = (
     "owner_type",
     "owner_id",
     "position",
+    "caption_ja",
     "caption_en",
     "url_960",
     "url_1920",
@@ -79,6 +80,7 @@ def photo_row(photo: dict, checked_at: str) -> tuple:
         "station",
         photo["owner_id"],
         photo["position"],
+        photo["caption_ja"],
         photo["caption_en"],
         photo["url_960"],
         photo["url_1920"],
@@ -98,7 +100,8 @@ def line_rows(data: dict) -> list[tuple]:
         (
             line["id"],
             line["operator"],
-            line["name_ja"],
+            line["name_kind"],
+            line["official_ja"],
             line["name_ja"],
             line["name_en"],
             line["kind"],
@@ -114,6 +117,14 @@ def line_station_rows(data: dict) -> list[tuple]:
         (line["id"], row["station"], row["seq"], row["code"], row["branch"])
         for line in data["lines"]
         for row in line["stations"]
+    ]
+
+
+def line_section_rows(data: dict) -> list[tuple]:
+    return [
+        (line["id"], section["seq"], section["line"], section["from"], section["to"])
+        for line in data["lines"]
+        for section in line["sections"]
     ]
 
 
@@ -149,11 +160,13 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at) for p in data["photos"]])
     search = [(s["id"], s["name_ja"], s["name_kana"], s["name_en"]) for s in data["stations"]]
     insert(connection, "station_search", ("station_id", "name_ja", "name_kana", "name_en"), search)
-    line_columns = ("id", "operator_id", "official_line_ja", "name_ja", "name_en", "kind", "color", "qid")
+    line_columns = ("id", "operator_id", "name_kind", "official_line_ja", "name_ja", "name_en", "kind", "color", "qid")
     insert(connection, "line", line_columns, line_rows(data))
     insert(
         connection, "line_station", ("line_id", "station_id", "seq", "station_code", "branch"), line_station_rows(data)
     )
+    section_columns = ("line_id", "seq", "official_line_id", "from_station_id", "to_station_id")
+    insert(connection, "line_section", section_columns, line_section_rows(data))
     shape_columns = ("line_id", "zoom", "polyline", "match", "source", "license")
     insert(connection, "line_shape", shape_columns, line_shape_rows(data))
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))

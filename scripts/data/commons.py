@@ -1,3 +1,4 @@
+import re
 from html.parser import HTMLParser
 
 from web import request_json
@@ -32,8 +33,28 @@ def text_and_link(html: str | None) -> tuple[str | None, str | None]:
     return text or None, parser.link
 
 
-def meta(extmetadata: dict, key: str) -> str | None:
+JAPANESE = re.compile(r"[\u3040-\u30ff\u3400-\u9fff]")
+
+
+def raw(extmetadata: dict, key: str) -> str | dict | None:
     return (extmetadata.get(key) or {}).get("value") or None
+
+
+def meta(extmetadata: dict, key: str) -> str | None:
+    value = raw(extmetadata, key)
+    if isinstance(value, dict):
+        texts = {k: v for k, v in value.items() if not k.startswith("_") and v}
+        return texts.get("ja") or texts.get("en") or next(iter(texts.values()), None)
+    return value
+
+
+def captions(value: str | dict | None) -> tuple[str | None, str | None]:
+    if isinstance(value, dict):
+        return text_and_link(value.get("ja"))[0], text_and_link(value.get("en"))[0]
+    text, _ = text_and_link(value)
+    if text and JAPANESE.search(text):
+        return text, None
+    return None, text
 
 
 def larger_thumb(url: str, width: int) -> str | None:
@@ -51,7 +72,7 @@ def parse_page(page: dict) -> dict | None:
     extmetadata = info.get("extmetadata") or {}
     license_name = meta(extmetadata, "LicenseShortName")
     author, author_url = text_and_link(meta(extmetadata, "Artist"))
-    caption, _ = text_and_link(meta(extmetadata, "ImageDescription"))
+    caption_ja, caption_en = captions(raw(extmetadata, "ImageDescription"))
     if not license_name or not author or "thumburl" not in info:
         return None
     return {
@@ -60,7 +81,8 @@ def parse_page(page: dict) -> dict | None:
         "url_1920": larger_thumb(info["thumburl"], int(info["width"])),
         "width": int(info["width"]),
         "height": int(info["height"]),
-        "caption_en": caption,
+        "caption_ja": caption_ja,
+        "caption_en": caption_en,
         "author": author,
         "author_url": author_url,
         "license": license_name,
@@ -78,7 +100,8 @@ def batch_params(files: list[str]) -> dict[str, str]:
         "iiprop": "url|size|extmetadata",
         "iiurlwidth": str(LIST_WIDTH),
         "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl|ImageDescription",
-        "iiextmetadatalanguage": "en",
+        "iiextmetadatalanguage": "ja",
+        "iiextmetadatamultilang": "1",
         "maxlag": "5",
         "titles": "|".join("File:" + name for name in files),
     }

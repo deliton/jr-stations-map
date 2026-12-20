@@ -6,6 +6,7 @@ import zipfile
 
 import lines
 import mlit
+import popular
 import shapes
 import wikidata_lines
 
@@ -120,6 +121,99 @@ class OrderTests(unittest.TestCase):
     def test_shinkansen_lines_are_named_by_their_japanese_label(self) -> None:
         self.assertEqual(lines.kind({"name_ja": "山陽新幹線"}), "shinkansen")
         self.assertEqual(lines.kind({"name_ja": None}), "conventional")
+
+
+def network() -> popular.Network:
+    first = lines.graph_of(pairs("A", "B", "C"), COORDS)
+    second = lines.graph_of(pairs("C", "D") | pairs("C", "E", "A"), COORDS)
+    return popular.Network(
+        graphs={("L1", "x"): first, ("L2", "x"): second},
+        coords=COORDS,
+        codes={"A": {"number": ["JR-A1", "JR-AB9"]}, "C": {"number": ["JR-A3"]}, "D": {"number": ["X4"]}},
+        items={"L1": {"name_ja": "一号線", "color": None}, "L2": {"name_ja": "二号線"}, "Q9": {"color": "#0072BC"}},
+    )
+
+
+def definition(*sections: tuple[str, str, str], **extra) -> dict:
+    return {
+        "id": "demo",
+        "operator": "x",
+        "name_ja": "デモ線",
+        "sections": [{"line": line, "from": start, "to": end} for line, start, end in sections],
+        **extra,
+    }
+
+
+class PopularLineTests(unittest.TestCase):
+    def test_sections_of_official_lines_join_into_one_popular_line(self) -> None:
+        wanted = definition(("L1", "A", "C"), ("L2", "C", "D"), qid="Q9", name_en="Demo Line", number_prefix="JR-A")
+        built, missing = popular.apply([], [wanted], network())
+        self.assertEqual(missing, [])
+        line = built[0]
+        self.assertEqual(line["id"], "Q9-x")
+        self.assertEqual([r["station"] for r in line["stations"]], ["A", "B", "C", "D"])
+        self.assertEqual([r["code"] for r in line["stations"]], ["JR-A1", None, "JR-A3", None])
+        self.assertEqual(line["official_ja"], "一号線・二号線")
+        self.assertEqual((line["name_kind"], line["name_en"], line["color"]), ("popular", "Demo Line", "#0072BC"))
+        self.assertEqual(line["sections"][1], {"seq": 2, "line": "L2-x", "from": "C", "to": "D"})
+
+    def test_a_popular_line_replaces_the_wikidata_fragment_with_its_id(self) -> None:
+        fragment = {"id": "Q9-x", "name_kind": "official"}
+        other = {"id": "Q1-x", "name_kind": "official"}
+        built, _ = popular.apply([fragment, other], [definition(("L1", "A", "C"), qid="Q9")], network())
+        self.assertEqual(
+            [(line["id"], line["name_kind"]) for line in built], [("Q1-x", "official"), ("Q9-x", "popular")]
+        )
+
+    def test_a_loop_ends_where_it_started(self) -> None:
+        loop = definition(("L1", "A", "C"), ("L2", "C", "A"))
+        built, _ = popular.apply([], [loop], network())
+        self.assertEqual([r["station"] for r in built[0]["stations"]], ["A", "B", "C", "E"])
+        self.assertEqual(built[0]["id"], "demo-x")
+        self.assertIsNone(built[0]["stations"][0]["code"])
+
+    def test_a_gap_is_reported_and_nothing_is_built(self) -> None:
+        built, missing = popular.apply([], [definition(("L1", "A", "D"))], network())
+        self.assertEqual(built, [])
+        self.assertEqual(missing, [{"id": "demo", "name_ja": "デモ線", "problem": "no path from A to D on L1"}])
+
+    def test_extra_lines_can_fill_a_section(self) -> None:
+        wanted = definition(("L1", "A", "D"))
+        wanted["sections"][0]["also"] = ["L2"]
+        built, _ = popular.apply([], [wanted], network())
+        self.assertEqual(built[0]["stations"][-1]["station"], "D")
+
+    def test_definitions_load_from_the_json_file(self) -> None:
+        loaded = popular.load()
+        self.assertIsInstance(loaded, list)
+        for entry in loaded:
+            self.assertTrue({"id", "operator", "name_ja", "sections"} <= set(entry))
+
+
+class ParentStationTests(unittest.TestCase):
+    def test_a_station_split_by_company_shows_its_lines_on_the_parent(self) -> None:
+        stations = {
+            "P": {"parent_id": None},
+            "W": {"parent_id": "P"},
+            "C": {"parent_id": "P"},
+            "Z": {"parent_id": "gone"},
+        }
+        line = {
+            "id": "L-x",
+            "stations": [
+                {"station": "A", "branch": None, "seq": 1},
+                {"station": "W", "branch": None, "seq": 2},
+                {"station": "C", "branch": None, "seq": 3},
+                {"station": "Z", "branch": "W", "seq": 4},
+            ],
+            "sections": [{"seq": 1, "line": "L-x", "from": "W", "to": "A"}],
+        }
+        result = lines.under_parents([line], stations, {"P", "W", "C", "Z", "A"})[0]
+        self.assertEqual(
+            [(r["station"], r["branch"], r["seq"]) for r in result["stations"]],
+            [("A", None, 1), ("P", None, 2), ("Z", "P", 3)],
+        )
+        self.assertEqual(result["sections"][0]["from"], "P")
 
 
 class ShapeTests(unittest.TestCase):

@@ -11,6 +11,7 @@ TABLES = (
     "line_items",
     "lines",
     "line_shapes",
+    "popular_missing",
 )
 STATION_LICENSE = "CC0-1.0"
 ATTRIBUTION = (
