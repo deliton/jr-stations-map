@@ -3,6 +3,7 @@ import re
 from collections import Counter, defaultdict, deque
 
 TOKYO = (35.681236, 139.767125)
+IN_SERVICE = ("open", "suspended")
 NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}$")
 TELEGRAPH = re.compile(r"^[\u30a1-\u30fa\u30fc]{1,4}$")
 SHINKANSEN = "新幹線"
@@ -208,7 +209,7 @@ def derive(data: dict) -> list[dict]:
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
     codes = station_codes(data["codes"])
-    usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] != "closed"}
+    usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
     edges = {
         line: {pair for pair in pairs if pair <= usable}
         for line, pairs in edges_by_line(data["adjacency"], data["station_lines"]).items()
