@@ -135,6 +135,14 @@ class ShapeTests(unittest.TestCase):
             shapes.merge([[(0.0, 0.0), (1.0, 0.0)], [(1.0, 0.0), (0.0, 0.0)]]), [[(1.0, 0.0), (0.0, 0.0), (1.0, 0.0)]]
         )
 
+    def test_pieces_a_few_metres_apart_are_joined(self) -> None:
+        joined = shapes.join([[(0.0, 0.0), (1.0, 0.0)], [(2.0, 0.0), (1.0005, 0.0)], [(5.0, 5.0), (6.0, 5.0)]])
+        self.assertEqual(joined, [[(0.0, 0.0), (1.0, 0.0), (1.0005, 0.0), (2.0, 0.0)], [(5.0, 5.0), (6.0, 5.0)]])
+        self.assertEqual(
+            shapes.join([[(1.0, 0.0), (2.0, 0.0)], [(0.0, 0.0), (0.9995, 0.0)]]),
+            [[(2.0, 0.0), (1.0, 0.0), (0.9995, 0.0), (0.0, 0.0)]],
+        )
+
     def test_a_line_without_a_name_match_takes_the_sections_along_its_stations(self) -> None:
         line = {
             "id": "L-jr-east",

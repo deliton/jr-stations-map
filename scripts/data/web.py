@@ -7,6 +7,7 @@ from collections.abc import Callable
 
 USER_AGENT = "jr-stations-map-data/0.1 (https://github.com/deliton/jr-stations-map)"
 RETRY_STATUSES = {429, 500, 502, 503, 504}
+TIMEOUT = 120.0
 
 Opener = Callable[[urllib.request.Request, float], bytes]
 
@@ -35,9 +36,13 @@ def request_json(
     request = urllib.request.Request(url, data=body, headers=headers)
     for attempt in range(attempts):
         try:
-            return json.loads(opener(request, 90.0))
+            return json.loads(opener(request, TIMEOUT))
         except urllib.error.HTTPError as error:
             if error.code not in RETRY_STATUSES or attempt == attempts - 1:
                 raise
             sleep(retry_delay(error, attempt))
+        except (TimeoutError, urllib.error.URLError):
+            if attempt == attempts - 1:
+                raise
+            sleep(float(2**attempt))
     raise RuntimeError("unreachable")

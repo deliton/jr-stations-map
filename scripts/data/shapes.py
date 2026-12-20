@@ -5,6 +5,7 @@ from lines import distance_km
 ZOOMS = {0: 0.002, 10: 0.0002}
 SNAP = 4
 MIN_COVERAGE = 0.5
+JOIN_GAP = 0.001
 BASE_TOLERANCE_KM = 0.3
 SEGMENT_TOLERANCE = 0.2
 BOX_MARGIN = 0.05
@@ -119,6 +120,71 @@ def extend(start: int, pieces: list[list[Point]], ends: dict[Point, list[int]], 
         path += piece[1:] if snap(piece[0]) == tail else piece[::-1][1:]
 
 
+def gap(a: Point, b: Point) -> float:
+    return max(abs(a[0] - b[0]), abs(a[1] - b[1]))
+
+
+def endpoint_pairs(paths: list[list[Point]]) -> list[tuple[float, int, int, int, int]]:
+    cells: dict[tuple[int, int], list[tuple[int, int]]] = defaultdict(list)
+    for index, path in enumerate(paths):
+        for side in (0, 1):
+            point = path[-side]
+            cells[(int(point[0] // JOIN_GAP), int(point[1] // JOIN_GAP))].append((index, side))
+    pairs = []
+    for (cx, cy), members in cells.items():
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                pairs += close(paths, members, cells.get((cx + dx, cy + dy), []))
+    return sorted(set(pairs))
+
+
+def close(paths: list[list[Point]], members: list[tuple[int, int]], others: list[tuple[int, int]]) -> list[tuple]:
+    found = []
+    for i, side_i in members:
+        for j, side_j in others:
+            distance = gap(paths[i][-side_i], paths[j][-side_j])
+            if i < j and distance <= JOIN_GAP:
+                found.append((distance, i, side_i, j, side_j))
+    return found
+
+
+def root(parents: list[int], node: int) -> int:
+    while parents[node] != node:
+        parents[node] = parents[parents[node]]
+        node = parents[node]
+    return node
+
+
+def links(paths: list[list[Point]]) -> dict[tuple[int, int], tuple[int, int]]:
+    parents = list(range(len(paths)))
+    linked: dict[tuple[int, int], tuple[int, int]] = {}
+    for _, i, side_i, j, side_j in endpoint_pairs(paths):
+        if (i, side_i) in linked or (j, side_j) in linked or root(parents, i) == root(parents, j):
+            continue
+        linked[(i, side_i)] = (j, side_j)
+        linked[(j, side_j)] = (i, side_i)
+        parents[root(parents, i)] = root(parents, j)
+    return linked
+
+
+def join(paths: list[list[Point]]) -> list[list[Point]]:
+    linked = links(paths)
+    used: set[int] = set()
+    joined = []
+    for start in [i for i in range(len(paths)) if (i, 0) not in linked or (i, 1) not in linked]:
+        if start in used:
+            continue
+        side = 0 if (start, 0) not in linked else 1
+        chain, node = [], (start, side)
+        while node is not None:
+            index, entry = node
+            used.add(index)
+            chain += paths[index] if entry == 0 else paths[index][::-1]
+            node = linked.get((index, 1 - entry))
+        joined.append(chain)
+    return joined
+
+
 def simplify(points: list[Point], tolerance: float) -> list[Point]:
     keep = [False] * len(points)
     keep[0] = keep[-1] = True
@@ -181,7 +247,7 @@ def match(lines: list[dict], sections: list[dict], coords: dict[str, Point]) -> 
         method, pieces = shape(line, index, sections, coords)
         if not covers(pieces, line, coords):
             continue
-        merged = merge(pieces)
+        merged = join(merge(pieces))
         for zoom, tolerance in ZOOMS.items():
             encoded = [encode(simplify(path, tolerance)) for path in merged]
             row = {"id": f"{line['id']} {zoom}", "line": line["id"], "zoom": zoom, "match": method}

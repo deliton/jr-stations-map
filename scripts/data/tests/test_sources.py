@@ -110,6 +110,25 @@ class WebTests(unittest.TestCase):
         self.assertEqual(web.request_json("https://x", {"a": "b"}, opener, waits.append), {"ok": True})
         self.assertEqual(waits, [7.0, 2.0])
 
+    def test_retries_after_a_timeout(self) -> None:
+        responses: list = [TimeoutError("slow"), urllib.error.URLError("reset"), b"[]"]
+        waits: list[float] = []
+
+        def opener(request, timeout):
+            item = responses.pop(0)
+            if isinstance(item, Exception):
+                raise item
+            return item
+
+        self.assertEqual(web.request_json("https://x", None, opener, waits.append), [])
+        self.assertEqual(waits, [1.0, 2.0])
+
+        def always_slow(request, timeout):
+            raise TimeoutError("slow")
+
+        with self.assertRaises(TimeoutError):
+            web.request_json("https://x", None, always_slow, lambda _: None, attempts=2)
+
     def test_gives_up_on_client_errors_and_after_last_attempt(self) -> None:
         def forbidden(request, timeout):
             raise self.error(403)
