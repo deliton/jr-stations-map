@@ -28,4 +28,4 @@ The rest of the database (Wikidata, CC0) stays separate from this folder, so the
 python3 scripts/data/text_run.py --stations Q590272 --mode dry-run --report build/text-report.md --prompts build/text-prompts
 ```
 
-`--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` repository secret.
+`--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` secret of the `anthropic` environment. That environment requires the owner's approval, so a live run waits until the owner approves it in the Actions tab, and no other job or workflow can read the key.
