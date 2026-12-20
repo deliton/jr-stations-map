@@ -54,9 +54,11 @@ class UncoveredLineTests(unittest.TestCase):
             {"line": 3, "isExecutable": True, "executionCount": 0},
             {"line": 1, "isExecutable": True, "executionCount": 2},
             {"line": 2, "isExecutable": False},
+            {"line": 5, "isExecutable": True, "executionCount": 4, "subranges": [{"column": 9, "executionCount": 0}]},
+            {"line": 6, "isExecutable": True, "executionCount": 4, "subranges": [{"column": 9, "executionCount": 1}]},
         ]
         run, calls = self.run_with(json.dumps({"/r/App/A.swift": lines}))
-        self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [3])
+        self.assertEqual(uncovered_lines("u.xcresult", "/r/App/A.swift", run), [3, 5])
         self.assertEqual(calls[0][-1], "u.xcresult")
 
     def test_a_failed_lookup_lists_nothing_and_says_why(self):

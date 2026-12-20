@@ -42,7 +42,12 @@ def uncovered_lines(xcresult: str, path: str, run=subprocess.run) -> list[int]:
         return []
     found = json.loads(result.stdout)
     lines = found.get(path) or next(iter(found.values()), []) if isinstance(found, dict) else found
-    return sorted(line["line"] for line in lines if line.get("isExecutable") and line.get("executionCount") == 0)
+    return sorted(line["line"] for line in lines if line.get("isExecutable") and not_run(line))
+
+
+def not_run(line: dict) -> bool:
+    parts = line.get("subranges") or []
+    return line.get("executionCount") == 0 or any(part.get("executionCount") == 0 for part in parts)
 
 
 def with_uncovered(data: dict, report: dict, repo_root: str, xcresult: str, run=subprocess.run) -> dict:
