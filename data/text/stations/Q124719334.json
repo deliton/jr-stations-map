@@ -3,8 +3,8 @@
  "name_ja": "JR東日本大船駅",
  "town": "Q3330463",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -473,10 +473,130 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "大船駅は、神奈川県鎌倉市大船一丁目にある、東日本旅客鉄道（JR東日本）・湘南モノレールの駅である。鎌倉市と横浜市の境界上に位置し、JRホームの北半分および笠間口は横浜市栄区笠間一丁目に位置する。",
+  "en": null,
+  "quotes": [
+   "大船駅（おおふなえき）は、神奈川県鎌倉市大船一丁目にある、東日本旅客鉄道（JR東日本）・湘南モノレールの駅である。",
+   "鎌倉市と横浜市の境界上に位置し、JRホームの北半分および笠間口は横浜市栄区笠間一丁目に位置する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1888,
+   "ja": "官設鉄道の駅として開業し、旅客取り扱いのみの旅客駅となる。",
+   "en": "Opens as a station of the government railway and becomes a passenger-only station.",
+   "quote": "1888年（明治21年）11月1日：官設鉄道の駅として開業。旅客取り扱いのみの旅客駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1894,
+   "ja": "大船駅で貨物取り扱いを開始する。",
+   "en": "Begins handling freight at Ōfuna Station.",
+   "quote": "1894年（明治27年）5月25日：貨物取り扱いを開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "関東大震災により、大船駅の施設が全て倒壊または大破損する。",
+   "en": "The Great Kanto Earthquake collapses or severely damages all of Ōfuna Station's facilities.",
+   "quote": "9月1日：関東大震災により、ランプ小屋を除き施設全て倒壊、または大破損。死傷者多数。",
+   "source": "S1"
+  },
+  {
+   "year": 1959,
+   "ja": "乗り換え跨線橋が延伸され、東口に接続される。",
+   "en": "The transfer footbridge is extended and connects to the east exit.",
+   "quote": "1959年（昭和34年）4月：乗り換え跨線橋を延伸し、東口に接続。",
+   "source": "S1"
+  },
+  {
+   "year": 1968,
+   "ja": "大船駅付近で横須賀線電車が爆弾により破壊される事件が発生する。",
+   "en": "An incident occurs near Ōfuna Station in which a Yokosuka Line train is destroyed by a bomb.",
+   "quote": "1968年（昭和43年）6月16日：大船駅付近で横須賀線電車が車内に仕掛けられた爆弾によって破壊される事件が発生（横須賀線電車爆破事件）。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "橋上駅舎化工事に伴い、跨線橋が従来より80m東京寄りに移動する。",
+   "en": "With the construction of the elevated station building, the footbridge moves 80 m closer to Tokyo than before.",
+   "quote": "4月6日：橋上駅舎化工事に伴い、跨線橋が従来より80m東京寄りに移動。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "橋上駅舎が完成する。",
+   "en": "The elevated station building is completed.",
+   "quote": "1971年（昭和46年）4月1日：橋上駅舎完成式。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "国鉄駅での貨物取り扱いを廃止する。",
+   "en": "Freight handling at the JNR station is discontinued.",
+   "quote": "1972年（昭和47年）8月24日：国鉄駅での貨物取り扱いを廃止。ただし、住友電工横浜製作所および住友セメントサイロまでの専用線の貨物は湘南貨物駅扱いで1984年まで存続。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "国鉄駅での荷物の取り扱いを廃止する。",
+   "en": "Parcel handling at the JNR station is discontinued.",
+   "quote": "1986年（昭和61年）11月1日：国鉄駅での荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "東日本旅客鉄道（JR東日本）の駅となる。",
+   "en": "Becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "ICカード「Suica」が利用可能となる。",
+   "en": "The IC card Suica becomes usable.",
+   "quote": "2001年（平成13年）11月18日：JR東日本の駅でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2006,
+   "ja": "北改札および笠間口が新設される。",
+   "en": "The North Ticket Gate and the Kasama exit are newly installed.",
+   "quote": "2月2日：北改札および笠間口を新設。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "大船観音",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大船観音"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "over the limit",
+   "item": {
+    "year": 2020,
+    "text": "びゅうプラザの営業を終了する。",
+    "quote": "2020年（令和2年）3月31日：びゅうプラザの営業を終了。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "about",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōfuna Station is a station of JR East and a monorail line, located in Ichō-me, Ōfuna, Kamakura City, Kanagawa Prefecture. It sits on the border between Kamakura and Yokohama, and the northern half of the JR platforms and the Kasama exit are located in Kasama, Sakae Ward, Yokohama."
+  }
+ ],
  "corrected": []
 }

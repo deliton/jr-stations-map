@@ -3,8 +3,8 @@
  "name_ja": "JR東日本品川駅",
  "town": "Q2749804",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -758,10 +758,118 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "品川駅は、東京都港区高輪三丁目および港南二丁目にある、東日本旅客鉄道（JR東日本）・東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・京浜急行電鉄（京急）の駅である。山手線南部のターミナル駅で乗降人員は港区最多の78万人（2023年）、これは国内8位で北千住駅に次ぐもので、世界有数の利用者数を誇る。",
+  "en": "Shinagawa Station is in Takanawa and Kōnan, Minato Ward, Tokyo, and is operated by JR East, JR Central, JR Freight and a private railway operator. It is the southern terminus station of the Yamanote Line, with 780,000 passengers (2023), the most in Minato Ward and eighth in the country, after Kita-Senju Station. It is among the most used stations in the world.",
+  "quotes": [
+   "品川駅（しながわえき）は、東京都港区高輪三丁目および港南二丁目にある、東日本旅客鉄道（JR東日本）・東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・京浜急行電鉄（京急）の駅である。",
+   "山手線南部のターミナル駅で乗降人員は港区最多の78万人（2023年）、これは国内8位で北千住駅に次ぐもので、世界有数の利用者数を誇る。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1872,
+   "ja": "品川駅が仮開業し、営業を開始する",
+   "en": "Shinagawa Station opens provisionally and begins operations.",
+   "quote": "6月12日（旧暦5月7日）：当駅 - 横浜駅（現在の桜木町駅）間が仮開業し、当駅も営業開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1885,
+   "ja": "日本鉄道が当駅に乗り入れる",
+   "en": "The Japan Railway company runs trains into the station.",
+   "quote": "1885年（明治18年）3月1日：日本鉄道品川線（現在の山手線）が当駅に乗り入れる。",
+   "source": "S1"
+  },
+  {
+   "year": 1898,
+   "ja": "この駅で貨物の取り扱いを開始する",
+   "en": "The station starts handling freight.",
+   "quote": "1898年（明治31年）4月1日：貨物の取り扱いを開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1953,
+   "ja": "高輪口の駅舎（2代目）が竣工する",
+   "en": "The second-generation station building on the Takanawa exit is completed.",
+   "quote": "4月16日：高輪口の駅舎（2代目）が竣工。",
+   "source": "S1"
+  },
+  {
+   "year": 1965,
+   "ja": "駅構内で山手線電車が回送電車に側面から衝突する事故が起きる",
+   "en": "A Yamanote Line train collides from the side with a deadheading train within the station premises.",
+   "quote": "1965年（昭和40年）7月31日：駅構内で山手線内回り電車がポイントを通過中の回送電車に側面から衝突。15人負傷（詳細は山手線品川駅列車衝突事故を参照）。",
+   "source": "S1"
+  },
+  {
+   "year": 1968,
+   "ja": "京急の当駅 - 泉岳寺駅間が開業し、都営地下鉄1号線と相互乗り入れを開始する",
+   "en": "A private railway line opens between this station and the neighboring station, and begins through-running with a city subway line.",
+   "quote": "1968年（昭和43年）6月21日：当駅 - 泉岳寺駅が開業。都営地下鉄1号線（現都営地下鉄浅草線）と相互乗り入れを開始。主に特急、急行が乗り入れ。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "総武快速線と横須賀線が直通運転を開始し、一般向けコンテナ・車扱貨物の取り扱いが全廃となる",
+   "en": "The rapid line and the Yokosuka Line begin through-running, and handling of general container and wagon-load freight is completely discontinued.",
+   "quote": "1980年（昭和55年）10月1日：総武快速線と横須賀線の運転系統が統一され、直通運転を開始（SM分離）。一般向けコンテナ・車扱貨物の取り扱いを全廃。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "荷物の取り扱いを廃止する",
+   "en": "Parcel handling is discontinued.",
+   "quote": "1986年（昭和61年）11月1日：荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR東日本・JR貨物の駅となる",
+   "en": "Following the privatization and division of JNR, the station becomes a station of JR East and JR Freight.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、国鉄の駅はJR東日本・JR貨物の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "東西連絡通路（レインボーロード）が完成し、橋上駅舎化する",
+   "en": "The east-west connecting passage (Rainbow Road) is completed, and the station building becomes an elevated station building.",
+   "quote": "11月1日：東西連絡通路（レインボーロード）が完成し、橋上駅舎化。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "JR東海の東海道新幹線品川駅が開業する",
+   "en": "JR Central's Shinagawa Station on the Tōkaidō Shinkansen opens.",
+   "quote": "2003年（平成15年）10月1日：JR東海の東海道新幹線品川駅が開業。開業記念セレモニーの一環で、ソニーの「QRIO」が当駅から静岡駅までロボットとして初めて新幹線に乗車した。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "品川宿",
+   "reading": null,
+   "term_en": "",
+   "ja": "品川宿は東海道の宿場町である。",
+   "en": "A post town on the Tōkaidō.",
+   "quotes": [
+    "駅名は東海道の宿場町である品川宿に由来するが、所在地は品川区ではなく港区である（後述）。"
+   ],
+   "source": "S1"
+  },
+  {
+   "term_ja": "品川湊",
+   "reading": null,
+   "term_en": "",
+   "ja": "品川湊は江戸湾沿岸部の呼称である。",
+   "en": "The name for the coastal area along Edo Bay.",
+   "quotes": [
+    "古くからの当地の周辺地名、東海道の宿場町品川宿およびその北側の江戸湾沿岸部の呼称品川湊に由来する。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

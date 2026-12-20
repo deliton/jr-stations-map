@@ -3,8 +3,8 @@
  "name_ja": "JR博多駅",
  "town": "Q117474568",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -812,10 +812,106 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "博多駅は、福岡県福岡市にある、JR九州・JR西日本・福岡市交通局の駅である。在来線・新幹線・地下鉄を含めて1日約50万人が利用する、九州最大の駅である。",
+  "en": "Hakata Station is a station in Fukuoka, Fukuoka Prefecture, operated by JR Kyushu, JR West and the Fukuoka City Transportation Bureau. Including conventional lines, Shinkansen and subway, it is used by about 500,000 people a day and is the largest station in Kyushu.",
+  "quotes": [
+   "博多駅（はかたえき）は、福岡県福岡市博多区博多駅中央街にある、九州旅客鉄道（JR九州）・西日本旅客鉄道（JR西日本）・福岡市交通局（福岡市地下鉄）の駅。",
+   "在来線、新幹線、地下鉄を含めて1日約50万人利用する九州最大の駅であり、福岡市の陸の玄関口。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "九州鉄道（初代）の駅として開業する。",
+   "en": "Opens as a station of the first-generation Kyushu Railway.",
+   "quote": "1889年（明治22年）12月11日：博多駅 - 千歳川仮停車場間開業に合わせ、九州鉄道（初代）の駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1890,
+   "ja": "博多駅が現在の地下鉄祇園駅付近に移転する。",
+   "en": "Hakata Station moves to near Gion Station on the subway.",
+   "quote": "1890年（明治23年）9月28日：博多駅 - 赤間駅間に開通時に開業し、現在の地下鉄祇園駅付近に移転。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "九州鉄道が国有化され、官設鉄道に移管される。",
+   "en": "The Kyushu Railway is nationalized and transferred to the government railway.",
+   "quote": "1907年（明治40年）7月1日：九州鉄道が国有化。官設鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "新駅舎が完成する。",
+   "en": "A new station building is completed.",
+   "quote": "1909年（明治42年）3月3日：新駅舎完成。（明治42年駅舎）",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "福岡大空襲により駅が被災する。",
+   "en": "The station is damaged in the Fukuoka air raids.",
+   "quote": "1945年（昭和20年）6月19日：福岡大空襲により被災。",
+   "source": "S1"
+  },
+  {
+   "year": 1961,
+   "ja": "貨物の取り扱いが吉塚駅へ移転して廃止となる。",
+   "en": "Freight handling moves to Yoshizuka Station and is discontinued.",
+   "quote": "1961年（昭和36年）6月1日：門司港 - 久留米駅間が電化。吉塚駅へ貨物の取り扱いを移転して廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1963,
+   "ja": "現在地に再移転して高架化する。",
+   "en": "The station relocates to its current site and is elevated.",
+   "quote": "1963年（昭和38年）12月1日：吉塚駅 - 博多駅 - 竹下駅・筑前簑島駅間経路変更に伴い現在地に再移転して高架化。",
+   "source": "S1"
+  },
+  {
+   "year": 1968,
+   "ja": "過激派学生が駅構内で機動隊と衝突する（博多駅事件）。",
+   "en": "Radical student activists clash with riot police inside the station (Hakata Station incident).",
+   "quote": "1968年（昭和43年）1月16日：米海軍原子力空母「エンタープライズ」寄港反対運動のため夜行急行列車から下車した過激派学生が駅構内で機動隊と衝突（博多駅事件）。",
+   "source": "S1"
+  },
+  {
+   "year": 1975,
+   "ja": "山陽新幹線の岡山駅 - 博多駅間が開業する。",
+   "en": "The Okayama Station to Hakata Station section of the San'yō Shinkansen opens.",
+   "quote": "1975年（昭和50年）3月10日：山陽新幹線の岡山駅 - 当駅間開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1983,
+   "ja": "福岡市地下鉄1号線の仮駅が開業し、筑肥線の姪浜駅間が廃止となる。",
+   "en": "A temporary station on Fukuoka City Subway Line 1 opens, and the section to Meinohama Station on the Chikuhi Line is discontinued.",
+   "quote": "1983年（昭和58年）3月22日：福岡市交通局（福岡市地下鉄）1号線の中洲川端駅 - 当駅（仮駅）間が延伸開業。国鉄筑肥線の当駅 - 姪浜駅間が廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "在来線部分はJR九州、新幹線部分はJR西日本が承継する。",
+   "en": "JR Kyushu takes over the conventional-line section, and JR West takes over the Shinkansen section.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、在来線部分をJR九州、新幹線部分をJR西日本が承継。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "year not in quote",
+   "item": {
+    "year": 1985,
+    "text": "福岡市地下鉄1号線の本駅が完成する。",
+    "quote": "1985年（昭和60年）3月3日：福岡市地下鉄1号線の当駅（本駅）が完成し、当駅（仮駅）が廃止。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

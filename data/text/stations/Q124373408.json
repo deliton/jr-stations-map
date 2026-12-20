@@ -3,8 +3,8 @@
  "name_ja": "JR東日本仙台駅",
  "town": "Q11363547",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -626,10 +626,137 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "仙台駅は、宮城県仙台市の駅である。東日本旅客鉄道（JR東日本）と仙台市交通局（仙台市地下鉄）の駅である。東北新幹線を含め、当駅を通る全営業列車が停車する。",
+  "en": "Sendai Station is a station in Sendai, Miyagi Prefecture. It is served by JR East and by the Sendai City Bureau of Transportation, which runs the city subway. All revenue trains that run through this station stop here, including the Tōhoku Shinkansen.",
+  "quotes": [
+   "仙台駅（せんだいえき）は、宮城県仙台市青葉区中央にある、東日本旅客鉄道（JR東日本）・仙台市交通局（仙台市地下鉄）の駅。",
+   "東北新幹線（秋田新幹線・北海道新幹線直通を含む）を含め、当駅を通る全営業列車が停車する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1906,
+   "ja": "日本鉄道が国有化され、東北本線の駅となる",
+   "en": "Nippon Railway is nationalized and becomes a station on the Tōhoku Main Line",
+   "quote": "1906年（明治39年）に日本鉄道は国有化され、国有鉄道の東北本線となった。",
+   "source": "S1"
+  },
+  {
+   "year": 1961,
+   "ja": "新設の宮城野駅に貨物取扱の一部を譲渡し、一般向けの貨物営業を終了する",
+   "en": "Part of freight handling is transferred to a newly built station, and general freight service ends",
+   "quote": "1961年（昭和36年）6月1日：新設の宮城野駅に貨物取扱の一部を譲渡し、一般向けの貨物営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 1976,
+   "ja": "仙台市電が廃止となり、仙台駅前停留所も撤去される",
+   "en": "The city tram line is abolished, and the Sendai Station front stop is removed",
+   "quote": "この間、仙台市電は1976年（昭和51年）4月1日に廃止となり、仙台駅前停留所も撤去された。",
+   "source": "S1"
+  },
+  {
+   "year": 1977,
+   "ja": "6代目の駅舎が営業を開始する",
+   "en": "The sixth-generation station building opens for service",
+   "quote": "1977年（昭和52年）12月15日：6代目（現在の）駅舎が営業を開始（新幹線に使用する部分を除く）。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "東北新幹線が開業する",
+   "en": "The Tōhoku Shinkansen opens",
+   "quote": "1982年（昭和57年）6月23日：東北新幹線が開業",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "貨物の取り扱いを全廃し、旅客駅となる",
+   "en": "Freight handling is fully abolished, and the station becomes a passenger-only station",
+   "quote": "1984年（昭和59年）1月15日：貨物の取り扱いを全廃（旅客駅となる）。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "仙台空港鉄道の開業に伴い、仙台空港駅まで直通運転を開始する",
+   "en": "With the opening of the airport rail line, through service begins to the airport station",
+   "quote": "2007年（平成19年）3月18日：仙台空港鉄道仙台空港線の開業に伴い、仙台空港アクセス線として仙台空港駅まで直通運転を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "JR仙台イーストゲートビルの開業により東口一帯の再開発事業が完成する",
+   "en": "With the opening of JR Sendai East Gate Building, redevelopment of the area around the east exit is completed",
+   "quote": "2021年（令和3年）2月5日開業の「JR仙台イーストゲートビル」の開業をもって、東口一帯の再開発事業が完成となった。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "政令指定都市",
+   "reading": null,
+   "term_en": "government ordinance-designated city",
+   "ja": "仙台市は、東北地方唯一の政令指定都市である。",
+   "en": "Sendai is the only government ordinance-designated city in the Tōhoku region.",
+   "quotes": [
+    "東北地方唯一の政令指定都市である仙台市の代表駅。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1887,
+    "text": "日本鉄道の駅として開業する",
+    "quote": "仙台駅は1887年（明治20年）12月15日に開業した。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1945,
+    "text": "仙台空襲で駅舎が損傷する",
+    "quote": "1945年（昭和20年）7月10日の仙台空襲で仙台市街は大きな被害を受けた。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "year not in quote",
+   "item": {
+    "year": 1987,
+    "text": "国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる",
+    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "quote not in source",
+   "item": {
+    "year": 1987,
+    "text": "地下鉄南北線が開業する",
+    "quote": "1987年（昭和62年）7月15日、愛宕上杉通下に地下鉄南北線が開業。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 2011,
+    "text": "東日本大震災で営業休止を余儀なくされる",
+    "quote": "2011年（平成23年）3月11日、東日本大震災（東北地方太平洋沖地震）が発生した。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

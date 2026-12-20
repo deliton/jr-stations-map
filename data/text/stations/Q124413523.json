@@ -3,8 +3,8 @@
  "name_ja": "JR東日本大宮駅",
  "town": "Q11650510",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -887,10 +887,114 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "大宮駅は、埼玉県さいたま市にある、東日本旅客鉄道（JR東日本）・東武鉄道・埼玉新都市交通の駅である。新幹線と在来線の全営業列車が停車し、東京以北最大のターミナル駅である。",
+  "en": "Ōmiya Station is a station in Saitama, Saitama Prefecture, operated by JR East, a private railway company and a new urban transit company. All Shinkansen and conventional line trains stop here, and it is the largest terminal station north of Tokyo.",
+  "quotes": [
+   "大宮駅（おおみやえき）は、埼玉県さいたま市大宮区錦町にある、東日本旅客鉄道（JR東日本）・東武鉄道・埼玉新都市交通の駅である。",
+   "新幹線・在来線ともにすべての営業列車が停車し、東京と北関東・東北地方・信越地方・北陸地方・北海道地方を結ぶ多数の新幹線および在来線・私鉄が乗り入れ、東京以北最大のターミナル駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1885,
+   "ja": "日本鉄道線の駅として開業する。",
+   "en": "Opens as a station on an early railway line.",
+   "quote": "3月16日：日本鉄道線の駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1927,
+   "ja": "鉄道工場のために西口が開設される。",
+   "en": "The West Exit opens to serve a railway workshop.",
+   "quote": "1927年（昭和2年）3月15日：鉄道工場のために西口が開設される。1970年代までロータリーはなく、西方向に商店街が形成されていた。",
+   "source": "S1"
+  },
+  {
+   "year": 1929,
+   "ja": "北総鉄道の野田線が粕壁駅から大宮（仮）駅まで開業する。",
+   "en": "The Noda Line of a railway company opens from an earlier station to a provisional Ōmiya Station.",
+   "quote": "11月17日：北総鉄道・野田線の粕壁駅 ｰ 大宮（仮）駅間を開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1965,
+   "ja": "ダイヤ改正により、特急列車3往復の停車が始まる。",
+   "en": "A timetable revision begins stops for three round trips of limited express trains.",
+   "quote": "10月1日：ダイヤ改正により、特急列車3往復（東北本線「ひばり」、奥羽本線「つばさ」、上越線「とき」）の停車開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1967,
+   "ja": "東武鉄道の大宮駅が現在地に移設され、自社管理駅となる。",
+   "en": "A private railway's Ōmiya Station moves to its current location and becomes a station managed by that company.",
+   "quote": "10月3日：民衆駅化され、駅ビルの大宮ステーションビル・OSB（現・ルミネ1）が開業する。 東武大宮駅が現在地に移設され、国鉄との共同使用駅から独立し自社管理駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1968,
+   "ja": "東西地下自由通路が完成する。",
+   "en": "The East-West Underground Free Passage is completed.",
+   "quote": "4月27日：東西地下自由通路が完成。",
+   "source": "S1"
+  },
+  {
+   "year": 1981,
+   "ja": "中央自由通路が完成し、東西地下自由通路が廃止される。",
+   "en": "The Chūō Free Passage is completed, and the East-West Underground Free Passage is abolished.",
+   "quote": "10月25日：中央自由通路が完成。東西地下自由通路は10月24日廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "東北新幹線の大宮駅 - 盛岡駅間が開業する。",
+   "en": "The Tōhoku Shinkansen opens between Ōmiya Station and Morioka Station.",
+   "quote": "6月23日：東北新幹線 大宮駅 - 盛岡駅間が開業。東京都心への連絡として、大宮駅 - 上野駅間に「新幹線リレー号」運転開始、女性案内員「リレーガール」登場。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "上越新幹線が開業する。",
+   "en": "The Jōetsu Shinkansen opens.",
+   "quote": "11月15日：上越新幹線開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、JR東日本の駅となる。",
+   "en": "Following the breakup and privatization of JNR, the station becomes a station of JR East.",
+   "quote": "4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅になる。",
+   "source": "S1"
+  },
+  {
+   "year": 1992,
+   "ja": "西改札口が開設される。",
+   "en": "The West Ticket Gate opens.",
+   "quote": "5月20日：JRの南改札口・北改札口に加え、新たに西改札口が開設される。併せて、改札口に自動改札機を設置。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "在来線でICカード「Suica」の利用が可能となる。",
+   "en": "Suica IC cards become usable on conventional lines.",
+   "quote": "11月18日：JR東日本（在来線）でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "大栄橋",
+   "reading": null,
+   "term_en": "",
+   "ja": "大栄橋は、駅北側で東口と西口をつないでいる跨線橋である。",
+   "en": "An overpass on the north side of the station that connects the East Exit and the West Exit.",
+   "quotes": [
+    "大栄橋 - 当駅北側で下記の東口と西口をつないでいる跨線橋。当駅が一望できるロケーションにある。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

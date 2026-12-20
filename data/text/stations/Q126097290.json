@@ -3,8 +3,8 @@
  "name_ja": "JR東日本巣鴨駅",
  "town": "Q2469308",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -293,10 +293,134 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "巣鴨駅は、東京都豊島区にある、東日本旅客鉄道（JR東日本）と東京都交通局（都営地下鉄）の駅である。北側は近くに高岩寺があり、門前町として発展している。",
+  "en": "Sugamo Station is a station of JR East and the Tokyo Metropolitan Bureau of Transportation's subway, in Toshima, Tokyo. The north side has developed as a temple town, as Takaiwa Temple is nearby.",
+  "quotes": [
+   "巣鴨駅（すがもえき）は、東京都豊島区巣鴨にある、東日本旅客鉄道（JR東日本）・東京都交通局（都営地下鉄）の駅である。",
+   "北側は近くにとげぬき地蔵で有名な高岩寺があり、門前町として発展している。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1903,
+   "ja": "巣鴨駅が日本鉄道山手線の停車場として開業する",
+   "en": "Sugamo Station opens as a stop on the Yamanote Line of the former Japan Railway company",
+   "quote": "1903年（明治36年）4月1日：日本鉄道山手線の停車場として開業。貨物営業も開始（一般駅）。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "巣鴨駅が鉄道国有法により国有化される",
+   "en": "Sugamo Station is nationalized under the Railway Nationalization Act",
+   "quote": "1906年（明治39年）11月1日：鉄道国有法により国有化。",
+   "source": "S1"
+  },
+  {
+   "year": 1974,
+   "ja": "巣鴨駅の国鉄駅としての荷物の取り扱いが廃止される",
+   "en": "Sugamo Station stops handling parcels as a JNR station",
+   "quote": "1974年（昭和49年）10月1日：国鉄駅での荷物の取り扱いが廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1979,
+   "ja": "巣鴨駅の国鉄駅としての貨物の取り扱いが廃止される",
+   "en": "Sugamo Station stops handling freight as a JNR station",
+   "quote": "1979年（昭和54年）3月31日：国鉄駅での貨物の取り扱いが廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、巣鴨駅は東日本旅客鉄道（JR東日本）の駅となる",
+   "en": "With the division and privatization of JNR, Sugamo Station becomes a station of JR East",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅（山手線所属）となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "巣鴨駅でJR東日本のICカード「Suica」の利用が可能となる",
+   "en": "JR East's IC card Suica can be used at Sugamo Station",
+   "quote": "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "巣鴨駅のびゅうプラザが営業を終了する",
+   "en": "The JR travel service counter at Sugamo Station ends operations",
+   "quote": "2018年（平成30年）3月31日：この日をもってびゅうプラザが営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "巣鴨駅のみどりの窓口の営業が終了する",
+   "en": "The reserved-ticket office at Sugamo Station ends operations",
+   "quote": "1月31日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "高岩寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "とげぬき地蔵で有名な寺である。",
+   "en": null,
+   "quotes": [
+    "北側は近くにとげぬき地蔵で有名な高岩寺があり、門前町として発展している。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1968,
+    "text": "東京都交通局の都営地下鉄6号線が、巣鴨駅と志村駅（現：高島平駅）間で開業する",
+    "quote": "1968年（昭和43年）12月27日：都営地下鉄6号線（現：三田線）の当駅 - 志村駅（現：高島平駅）間が開業。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1972,
+    "text": "東京都交通局の都営地下鉄6号線が、日比谷駅と巣鴨駅間で延伸開業する",
+    "quote": "1972年（昭和47年）6月30日：都営地下鉄6号線の日比谷駅 - 当駅間が延伸開業。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 2007,
+    "text": "東京都交通局の都営地下鉄でICカード「PASMO」の利用が可能となる",
+    "quote": "3月18日：都営地下鉄でICカード「PASMO」の利用が可能となる。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "glossary",
+   "reason": "text not supported by quote",
+   "item": {
+    "term": "おばあちゃんの原宿",
+    "text": "多くの高齢者で賑わう巣鴨の商店街を指す呼び名である。",
+    "quotes": [
+     "商店街は多くの高齢者で賑わい、「おばあちゃんの原宿」と呼ばれている。"
+    ],
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "places",
+   "reason": "romanized name not from a source reading",
+   "item": "A temple famous for its well-known Jizō statue."
+  }
+ ],
  "corrected": []
 }

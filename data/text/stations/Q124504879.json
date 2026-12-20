@@ -3,8 +3,8 @@
  "name_ja": "JR東日本秋葉原駅",
  "town": "Q3347175",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -436,10 +436,117 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "秋葉原駅は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・首都圏新都市鉄道の駅。",
+  "en": "Akihabara Station is a station in Chiyoda, Tokyo, operated by JR East, a subway operator, and a railway company.",
+  "quotes": [
+   "秋葉原駅（あきはばらえき）は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・首都圏新都市鉄道の駅。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1890,
+   "ja": "日本鉄道の秋葉原貨物取扱所として開業する。",
+   "en": "Opens as the Akihabara freight handling office of a private railway company.",
+   "quote": "1890年（明治23年）11月1日：日本鉄道の秋葉原貨物取扱所として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1893,
+   "ja": "船溜の設置工事が完成し、水運との連絡が開始される。",
+   "en": "The boat basin construction is completed, and a link with water transport begins.",
+   "quote": "1893年（明治26年）5月1日：船溜の設置工事が完成し、水運との連絡開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "鉄道国有法により国有化され、国有鉄道の駅となる。",
+   "en": "Is nationalized under the Railway Nationalization Act and becomes a station of the national railways.",
+   "quote": "1906年（明治39年）11月1日：鉄道国有法により、国有化。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "関東地震により駅本屋など焼失する。",
+   "en": "The Great Kanto Earthquake destroys the station building and others by fire.",
+   "quote": "1923年（大正12年）9月1日：関東地震（関東大震災）により、駅本屋など焼失。",
+   "source": "S1"
+  },
+  {
+   "year": 1925,
+   "ja": "東北本線上野駅 - 東京駅間の高架線が開業し、旅客営業を開始する。",
+   "en": "The elevated line between Ueno Station and Tokyo Station on the Tōhoku Main Line opens and begins passenger service.",
+   "quote": "1925年（大正14年）11月1日：東北本線上野駅 - 東京駅間の高架線が開業、旅客営業を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "高架貨物駅西側貨物積卸場が完成し、地上での貨物扱いを廃止する。",
+   "en": "The western freight loading area of the elevated freight station is completed, and ground-level freight handling ends.",
+   "quote": "1928年（昭和3年）4月1日：高架貨物駅西側貨物積卸場が完成。地上での貨物扱いを廃止し、上野と結ぶ地上貨物線も廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1932,
+   "ja": "総武本線の御茶ノ水駅 - 両国駅間が開業し、三層構造の高架駅となる。",
+   "en": "The section of the Sōbu Main Line between a station on the line and Ryōgoku Station opens, forming a three-level elevated station.",
+   "quote": "1932年（昭和7年）7月1日：総武本線・御茶ノ水駅 - 両国駅間が開業し、乗換駅となった。この時に3層構造の高架駅となった。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "東京大空襲により駅舎が全焼する。",
+   "en": "The station building burns down in the Great Tokyo Air Raid.",
+   "quote": "1945年（昭和20年）3月10日：太平洋戦争中に空襲（東京大空襲）に遭い、駅舎が全焼。",
+   "source": "S1"
+  },
+  {
+   "year": 1975,
+   "ja": "貨物の営業を廃止する。",
+   "en": "Freight operations end.",
+   "quote": "1975年（昭和50年）2月1日：貨物の営業を廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、国鉄の駅はJR東日本の駅となる。",
+   "en": "Following the division and privatization of JNR, the national railway station becomes a JR East station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅はJR東日本の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "首都圏新都市鉄道つくばエクスプレスが開業する。",
+   "en": "The Tsukuba Express line opens.",
+   "quote": "8月24日：首都圏新都市鉄道つくばエクスプレスが開業。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "火除地",
+   "reading": null,
+   "term_en": "fire-prevention open space",
+   "ja": "火除地は、火災対策として設けられた空き地である。",
+   "en": "A fire-prevention open space is an empty area set up as a measure against fire.",
+   "quotes": [
+    "当駅の存在する辺りは火災対策として設けられた火除地となっており、空き地になっていた。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1962,
+    "text": "帝都高速度交通営団日比谷線の秋葉原駅が開業し、地下鉄の駅が加わる。",
+    "quote": "1962年（昭和37年）5月31日に地下鉄日比谷線の仲御徒町 - 人形町間が開通し、これに合わせて地下鉄の秋葉原駅が開業した。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

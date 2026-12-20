@@ -3,8 +3,8 @@
  "name_ja": "山科駅 (JR西日本)",
  "town": "Q1076993",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -428,10 +428,138 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": [],
+ "about": {
+  "ja": "山科駅は、京都府京都市山科区にある、西日本旅客鉄道（JR西日本）・京都市交通局（京都市営地下鉄）の駅である。JR西日本の駅には東海道本線と湖西線が乗り入れており、東海道本線を所属線としている。",
+  "en": "Yamashina Station is a station in Yamashina Ward, Kyoto, Kyoto Prefecture, operated by JR West and the Kyoto City Transportation Bureau (Kyoto City Subway). The JR West station has the Tōkaidō Main Line and the Kosei Line running through it, and the Tōkaidō Main Line is its home line.",
+  "quotes": [
+   "山科駅（やましなえき）は、京都府京都市山科区にある、西日本旅客鉄道（JR西日本）・京都市交通局（京都市営地下鉄）の駅である。",
+   "JR西日本の駅には東海道本線と湖西線が乗り入れており、東海道本線を所属線としている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1921,
+   "ja": "2代目駅（現駅）が開業する。",
+   "en": "The second station (the current station) opens.",
+   "quote": "1921年（大正10年）8月1日：鉄道省東海道本線馬場駅（→膳所駅）- 京都駅間ルート変更により、大津駅（3代目）- 京都駅間に2代目駅（現駅）が開業（一般駅）。旧駅は旧線と合わせ廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1966,
+   "ja": "現在の駅舎に改築される。",
+   "en": "The station is rebuilt into its current station building.",
+   "quote": "1966年（昭和41年）3月：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "貨物の取り扱いを廃止する。",
+   "en": "Freight handling is discontinued.",
+   "quote": "1971年（昭和46年）10月1日：貨物取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "新快速の停車駅となる。",
+   "en": "The station becomes a stop for the rapid train service.",
+   "quote": "1986年（昭和61年）11月1日：ダイヤ改正に伴い新快速の停車駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "The station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "二条駅 - 醍醐駅間の開業に伴い、駅が開業する。",
+   "en": "The station opens with the opening of the section between Nijō Station and Daigo Station.",
+   "quote": "1997年（平成9年）10月12日：二条駅 - 醍醐駅間の開業に伴い、駅開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "自動改札機を設置し、供用を開始する。",
+   "en": "Automatic ticket gates are installed and begin operation.",
+   "quote": "1998年（平成10年）3月22日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "改札口を無人化する。",
+   "en": "The ticket gates become unstaffed.",
+   "quote": "2022年（令和4年）11月1日：改札口を無人化。",
+   "source": "S1"
+  },
+  {
+   "year": 2029,
+   "ja": "特急はるかの発着駅が京都から山科に延伸される予定である。",
+   "en": "The arrival and departure station of the limited express service is scheduled to be extended from Kyoto to Yamashina.",
+   "quote": "2029年（令和11年）：特急はるかの発着駅を京都から山科に延伸し、それに伴いホーム・引上線を新設し、3面5線化する予定。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "毘沙門堂",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "さらに北には毘沙門堂門跡がある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "京都お箸の文化資料館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "京都お箸の文化資料館"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "旧三条通（旧東海道）",
+   "reading": null,
+   "term_en": "Former Sanjō Street (old Tōkaidō road)",
+   "ja": "旧三条通（旧東海道）は、駅のすぐ南を東西方向に走る細い道である。",
+   "en": "The former Sanjō Street (old Tōkaidō road) is a narrow road that runs east to west just south of the station.",
+   "quotes": [
+    "駅のすぐ南を東西方向に走る細い道が旧三条通（旧東海道）であり、その一本南を新しい三条通（旧国道1号、現府道四ノ宮四ツ塚線）が通る。"
+   ],
+   "source": "S1"
+  },
+  {
+   "term_ja": "ラクト山科",
+   "reading": null,
+   "term_en": "",
+   "ja": "ラクト山科は、駅周辺再開発で誕生した商業施設である。",
+   "en": "The commercial facility built through the redevelopment around the station.",
+   "quotes": [
+    "駅前には駅周辺再開発で誕生した商業施設「ラクト山科」（無印良品、ニトリ、UNIQLOなどが入居）がある。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1879,
+    "text": "初代駅が開業する。",
+    "quote": "1879年（明治12年）8月18日：初代駅が開業。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

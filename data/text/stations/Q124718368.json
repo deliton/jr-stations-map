@@ -3,8 +3,8 @@
  "name_ja": "JR東日本関内駅",
  "town": "Q28685767",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -193,9 +193,107 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "関内駅は、神奈川県横浜市中区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅である。JR東日本根岸線と横浜市営地下鉄ブルーラインの2路線が利用できる。",
+  "en": "Kannai Station is a station in Yokohama, Kanagawa Prefecture, operated by JR East (East Japan Railway Company) and the Yokohama City Transportation Bureau (Yokohama Municipal Subway). Two lines can be used: the JR East Negishi Line and the Yokohama Municipal Subway Blue Line.",
+  "quotes": [
+   "関内駅（かんないえき）は、神奈川県横浜市中区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅である。",
+   "JR東日本根岸線と横浜市営地下鉄ブルーラインの2路線が利用できる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1964,
+   "ja": "国鉄の駅として開業する",
+   "en": "Opens as a JNR station.",
+   "quote": "1964年（昭和39年）5月19日：国鉄根岸線 桜木町 - 磯子間の開通時に、国鉄の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1976,
+   "ja": "横浜市営地下鉄の駅として開業する",
+   "en": "Opens as a Yokohama Municipal Subway station.",
+   "quote": "1976年（昭和51年）9月4日：横浜市営地下鉄 伊勢佐木長者町 - 横浜間の開通時に、地下鉄の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "JR東日本の駅となる",
+   "en": "Becomes a JR East station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1994,
+   "ja": "JR東日本の駅に自動改札機が設置される",
+   "en": "Automatic ticket gates are installed at the JR East station.",
+   "quote": "1994年（平成6年）1月20日：JR東日本の駅に自動改札機を設置。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でSuicaが利用可能となる",
+   "en": "Suica becomes usable at JR East.",
+   "quote": "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "横浜市営地下鉄でPASMOが利用可能となる",
+   "en": "PASMO becomes usable on the Yokohama Municipal Subway.",
+   "quote": "3月18日：横浜市営地下鉄でICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "横浜市営地下鉄の駅ホームでホームドアの使用が開始される",
+   "en": "Platform screen doors begin use at Yokohama Municipal Subway platforms.",
+   "quote": "5月26日：横浜市営地下鉄の駅ホームでホームドアの使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2012,
+   "ja": "横浜市営地下鉄で公衆無線LANサービスが開始される",
+   "en": "Public wireless LAN service begins on the Yokohama Municipal Subway.",
+   "quote": "5月1日：横浜市営地下鉄でdocomo Wi-Fiによる、公衆無線LANサービス開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2015,
+   "ja": "横浜市営地下鉄の快速の停車駅に設定される",
+   "en": "Set as a stop for rapid trains on the Yokohama Municipal Subway.",
+   "quote": "2015年（平成27年）7月18日：横浜市営地下鉄のダイヤ改正により運転を開始した快速の停車駅に設定される。",
+   "source": "S1"
+  },
+  {
+   "year": 2017,
+   "ja": "JR東日本の北口が新しい改札口に切り替わる",
+   "en": "The north exit of JR East is switched to a new ticket gate.",
+   "quote": "2017年（平成29年）4月23日：JR東日本の北口が新しい改札口に切り替わる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "根岸線ホームでホームドアの使用が開始される",
+   "en": "Platform screen doors begin use on the Negishi Line platforms.",
+   "quote": "2020年（令和2年）11月18日：根岸線ホームでホームドアが使用を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "横浜スタジアム",
+   "reading": null,
+   "name_en": null,
+   "ja": "駅の東側にあり、プロ野球・横浜ベイスターズが本拠地としている。",
+   "en": "Located on the east side of the station, it is the home ground of a professional baseball team.",
+   "quotes": [
+    "駅の北側は神奈川県・横浜市の経済・行政の中心地である関内である。また南側には1950年代まで横浜市の商業の中心地であった伊勢佐木町が、東側には横浜スタジアム（横浜公園）がある。",
+    "2002年（平成14年）4月2日：この日から駅近くの横浜スタジアムを本拠地としているプロ野球・横浜ベイスターズ（当時、2012年より「横浜DeNAベイスターズ」）が横浜スタジアムでの開幕6連戦を迎えたが、その期間中はJR東日本の駅ホームの発車メロディに球団応援歌が用いられた。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

@@ -3,8 +3,8 @@
  "name_ja": "JR東日本目黒駅",
  "town": "Q6358670",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -443,10 +443,166 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "目黒駅は、東京都品川区上大崎にある、JR東日本・東急電鉄・東京メトロ・都営地下鉄の駅である。所在地は目黒区ではなく品川区であり、同区最北端の駅である。",
+  "en": "Meguro Station is in Kami-Ōsaki, Shinagawa, Tokyo, and is served by JR East, Tokyu Corporation, Tokyo Metro and Toei Subway. It is not in Meguro Ward but in Shinagawa, and it is the northernmost station in Shinagawa.",
+  "quotes": [
+   "目黒駅（めぐろえき）は、東京都品川区上大崎にある、東日本旅客鉄道（JR東日本）・東急電鉄（東急）・東京地下鉄（東京メトロ）・東京都交通局（都営地下鉄）の駅である。",
+   "所在地は目黒区ではなく品川区であり（後述）、同区最北端の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1885,
+   "ja": "日本鉄道の駅として開業する。",
+   "en": "The station opens as a station of a private railway company.",
+   "quote": "1885年（明治18年）3月16日：日本鉄道の駅として開業。旅客営業のみ。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "日本鉄道が国有化され、国有鉄道の駅となる。",
+   "en": "The private railway is nationalized and the station becomes a station of the national railway.",
+   "quote": "1906年（明治39年）11月1日：日本鉄道が国有化、国有鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "目黒蒲田電鉄の駅が開業する。",
+   "en": "A station of a private electric railway company opens.",
+   "quote": "1923年（大正12年）3月11日：目黒蒲田電鉄（現在の東急）の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1965,
+   "ja": "国鉄の駅で東急線方面との連絡の手荷物・小荷物の配達を開始する。",
+   "en": "The JNR station starts handling parcels and small luggage for connections toward the Tokyu lines.",
+   "quote": "1965年（昭和40年）10月1日：国鉄駅において手荷物及び小荷物を東急線方面との連絡のものに限定、配達の取り扱いを開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1967,
+   "ja": "国鉄の目黒駅が民衆駅として改築される。",
+   "en": "JNR Meguro Station is rebuilt as a people's station.",
+   "quote": "11月25日：国鉄の目黒駅が民衆駅として改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "国鉄と東急線の連絡荷物の取り扱いが廃止となる。",
+   "en": "Handling of parcels connecting JNR and the Tokyu lines ends.",
+   "quote": "1984年（昭和59年）2月21日：国鉄と東急線の連絡荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、JR東日本の駅となる。",
+   "en": "With the privatization and breakup of JNR, the station becomes a JR East station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅（山手線所属）となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "東急の駅が地下駅となる。",
+   "en": "The Tokyu station becomes an underground station.",
+   "quote": "1997年（平成9年）7月27日：東急の駅が地下駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2000,
+   "ja": "帝都高速度交通営団と都営地下鉄の駅が開業する。",
+   "en": "Stations of the Teito Rapid Transit Authority and Toei Subway open.",
+   "quote": "9月26日：帝都高速度交通営団（営団地下鉄）・都営地下鉄の駅が開業。東急目黒線と営団地下鉄南北線・都営三田線との相互直通運転を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でSuicaの利用が可能となる。",
+   "en": "Suica becomes usable on JR East.",
+   "quote": "11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "南北線の駅が東京メトロに継承される。",
+   "en": "The station on the subway line passes to Tokyo Metro.",
+   "quote": "2004年（平成16年）4月1日：帝都高速度交通営団（営団地下鉄）民営化に伴い、南北線の駅は東京地下鉄（東京メトロ）に継承される。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "東急電鉄・東京メトロ・都営地下鉄でPASMOの利用が可能となる。",
+   "en": "PASMO becomes usable on Tokyu, Tokyo Metro and Toei Subway.",
+   "quote": "2007年（平成19年）3月18日：東急電鉄・東京メトロ・都営地下鉄でICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "目黒雅叙園",
+   "reading": null,
+   "name_en": null,
+   "ja": "ホテル、結婚式場、レストラン、保存建築などがある場所である。",
+   "en": "A place with a hotel, wedding venue, restaurant and preserved buildings, among others.",
+   "quotes": [
+    "目黒雅叙園",
+    "ホテル、結婚式場、レストラン、保存建築（登録有形文化財）などがある。",
+    "駅から行人坂を下って徒歩で5分から6分程度。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "大鳥神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大鳥神社",
+    "太鼓橋を渡って山手通りと目黒通りの立体交差点の横にある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "久米美術館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "久米美術館"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "quote too short",
+   "item": {
+    "term": "権之助坂",
+    "text": "権之助坂は、駅西口側の目黒通りの坂の名称である。",
+    "quotes": [
+     "権之助坂",
+     "駅西口側目黒通りの坂の名称で一方通行の上下線に分かれている。"
+    ],
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "glossary",
+   "reason": "quote too short",
+   "item": {
+    "term": "行人坂",
+    "text": "行人坂は、権之助坂ができる前に江戸府内へ向かう主道であった坂である。",
+    "quotes": [
+     "行人坂",
+     "江戸時代のこと、権之助坂ができる前は江戸府内に入るルートとして大鳥神社から太鼓橋を渡り、途中江戸三大大火の一つ、明和9年（1772年）明和の大火（行人坂の火事）の火元となった大円寺を右に見ながら江戸府内へ向かう主道であった。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

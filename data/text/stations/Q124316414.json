@@ -3,8 +3,8 @@
  "name_ja": "JR東日本横浜駅",
  "town": "Q11669600",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -809,10 +809,115 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "横浜駅は、神奈川県横浜市西区にある、東日本旅客鉄道（JR東日本）・東急電鉄・横浜高速鉄道・京浜急行電鉄（京急）・相模鉄道（相鉄）・横浜市交通局（横浜市営地下鉄）の駅。横浜市および神奈川県の中心駅・代表駅で、JR・私鉄・地下鉄の各線が集まる日本有数のターミナル駅である。1日平均の乗降人員数は約198万人（2024年度）で、新宿駅、渋谷駅、池袋駅に次いで国内4位である。",
+  "en": "Yokohama Station is in Yokohama, Kanagawa Prefecture. It is served by JR East, four private railway companies, and the city transport bureau's subway, and it is the central and principal station of Yokohama and Kanagawa Prefecture. It is one of Japan's leading terminal stations, where JR, private and subway lines converge. It averages about 1.98 million passengers a day (FY2024), making it fourth in the country, behind Shinjuku Station, Shibuya Station and Ikebukuro Station.",
+  "quotes": [
+   "横浜駅（よこはまえき）は、神奈川県横浜市西区にある、東日本旅客鉄道（JR東日本）・東急電鉄・横浜高速鉄道・京浜急行電鉄（京急）・相模鉄道（相鉄）・横浜市交通局（横浜市営地下鉄）の駅。",
+   "横浜市および神奈川県の中心駅・代表駅で、JR・私鉄・地下鉄の各線が集まる日本有数のターミナル駅である。",
+   "1日平均の乗降人員数は約198万人（2024年度）で、新宿駅、渋谷駅、池袋駅に次いで国内4位 。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1872,
+   "ja": "品川駅からの鉄道路線が仮開通し、横浜駅（現桜木町駅）として開業する。",
+   "en": "A temporary railway line from a station in Tokyo opens, and Yokohama Station (now Sakuragichō Station) opens.",
+   "quote": "1872年（明治5年）6月12日（5月7日 (旧暦) ）：品川駅からの鉄道路線が仮開通し、横浜駅（現桜木町駅）が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1887,
+   "ja": "横浜駅と国府津駅の間が開通し、当駅で進行方向を反転するスイッチバックが行われる。",
+   "en": "The line between Yokohama Station and Kōzu Station opens, and a switchback is carried out at this station, where trains reverse direction.",
+   "quote": "1887年（明治20年）7月11日：横浜駅 - 国府津駅間が開通。新橋駅方面と国府津駅方面を直通する列車は当駅で進行方向を反転（スイッチバック）していた。",
+   "source": "S1"
+  },
+  {
+   "year": 1915,
+   "ja": "2代目の横浜駅が開業し、旧横浜駅は桜木町駅に改称される。",
+   "en": "The second Yokohama Station opens, and the former Yokohama Station is renamed Sakuragichō Station.",
+   "quote": "1915年（大正4年）8月15日：東海道本線の当駅通過を避けるため、現在の地下鉄高島町駅付近に横浜駅（2代目）が開業。旧横浜駅を桜木町駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "関東大震災で駅舎が倒壊し、桜木町駅も焼失する。",
+   "en": "The Great Kanto Earthquake collapses the station building and burns Sakuragichō Station.",
+   "quote": "1923年（大正12年）\n9月1日：当駅の駅舎が関東大震災で倒壊。桜木町駅も焼失。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "3代目の横浜駅として現在地に移転する。",
+   "en": "The third Yokohama Station moves to its current location.",
+   "quote": "10月15日：横浜駅（3代目）として、当駅が現在地に移転。",
+   "source": "S1"
+  },
+  {
+   "year": 1933,
+   "ja": "神中鉄道（現相鉄本線）が横浜駅まで延伸する。",
+   "en": "A private railway, now a main line, extends to Yokohama Station.",
+   "quote": "1933年（昭和8年）12月27日：神中鉄道（現相鉄本線）が横浜駅まで延伸。現在の西口は砂利置き場だった。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "横浜大空襲により駅設備の大半が焼失する。",
+   "en": "The Yokohama air raids destroy most of the station facilities.",
+   "quote": "1945年（昭和20年）5月29日：横浜大空襲により駅設備の大半が焼失。",
+   "source": "S1"
+  },
+  {
+   "year": 1976,
+   "ja": "横浜市営地下鉄ブルーラインが開通し、駅に乗り入れる。",
+   "en": "The city subway's Blue Line opens and serves the station.",
+   "quote": "1976年（昭和51年）9月4日：横浜市高速鉄道3号線（横浜市営地下鉄ブルーライン）が開通。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、駅はJR東日本の駅となる。",
+   "en": "With the division and privatization of JNR, the station becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、国鉄の駅はJR東日本の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "横浜駅異臭事件が発生する。",
+   "en": "The Yokohama Station odor incident occurs.",
+   "quote": "1995年（平成7年）4月19日：横浜駅異臭事件が発生。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "横浜高速鉄道みなとみらい線が開通し、東急東横線との相互直通運転を開始する。",
+   "en": "A line operated by a railway company opens and begins through-running with a private railway's line.",
+   "quote": "2月1日：横浜高速鉄道みなとみらい線が開通し、東急東横線との相互直通運転を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2014,
+   "ja": "相鉄のダイヤ改正により特急の停車駅に設定される。",
+   "en": "A timetable revision of a private railway sets the station as a stop for limited express trains.",
+   "quote": "4月27日：相鉄のダイヤ改正により運転を開始した特急の停車駅に設定される。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "スイッチバック",
+   "reading": null,
+   "term_en": "switchback",
+   "ja": "列車が当駅で進行方向を反転して運転すること。",
+   "en": "Trains reverse direction at this station when operating.",
+   "quotes": [
+    "新橋駅方面と国府津駅方面を直通する列車は当駅で進行方向を反転（スイッチバック）していた。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

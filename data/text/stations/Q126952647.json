@@ -3,8 +3,8 @@
  "name_ja": "JR西日本新神戸駅",
  "town": "Q11398783",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -256,10 +256,181 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "新神戸駅は、兵庫県神戸市中央区にある、西日本旅客鉄道（JR西日本）・神戸市交通局（神戸市営地下鉄）の駅である。JR西日本の駅には山陽新幹線が、神戸市営地下鉄の駅には西神・山手線と北神線がそれぞれ乗り入れている。",
+  "en": "Shin-Kobe Station is a station of West Japan Railway Company (JR West) and the Kobe City Transportation Bureau (Kobe Municipal Subway), located in Chūō Ward, Kobe, Hyōgo Prefecture. JR West's part of the station is served by the San'yō Shinkansen, and the subway's part is served by two subway lines.",
+  "quotes": [
+   "兵庫県神戸市中央区加納町一丁目にある、西日本旅客鉄道（JR西日本）・神戸市交通局（神戸市営地下鉄）の駅である。",
+   "JR西日本の駅には山陽新幹線が、神戸市営地下鉄の駅には西神・山手線と北神線がそれぞれ乗り入れている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1972,
+   "ja": "山陽新幹線の新大阪 - 岡山間の開通と同時に開業する。",
+   "en": "Opens together with the opening of the San'yō Shinkansen section between Shin-Ōsaka and Okayama.",
+   "quote": "1972年（昭和47年）3月15日：日本国有鉄道山陽新幹線の新大阪 - 岡山間の開通と同時に開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "神戸市営地下鉄山手線の大倉山駅 - 新神戸駅間が開業する。",
+   "en": "The Kobe Municipal Subway section between another station and Shin-Kobe Station opens.",
+   "quote": "1985年（昭和60年）6月18日：神戸市営地下鉄山手線の大倉山駅 - 当駅間が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "西日本旅客鉄道の駅となる。",
+   "en": "Becomes a station of West Japan Railway Company.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1988,
+   "ja": "北神急行電鉄北神線の新神戸駅 - 谷上駅間が開業し、相互直通運転を開始する。",
+   "en": "The Hokushin line of a private railway company opens between Shin-Kobe Station and another station, and through services begin.",
+   "quote": "1988年（昭和63年）4月2日：北神急行電鉄北神線の当駅 - 谷上駅間が開業、相互直通運転を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "阪神・淡路大震災の発生により営業を休止する。",
+   "en": "Suspends operations due to the Great Hanshin-Awaji Earthquake.",
+   "quote": "1月17日：阪神・淡路大震災発生により営業休止。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "新大阪 - 姫路間の復旧により営業を再開する。",
+   "en": "Resumes operations when the section between Shin-Ōsaka and Himeji is restored.",
+   "quote": "4月8日：新大阪 - 姫路間の復旧により営業再開。",
+   "source": "S1"
+  },
+  {
+   "year": 1996,
+   "ja": "ダイヤ改正に伴い、「ひかり」が全列車停車となる。",
+   "en": "Following a timetable revision, Hikari trains all stop here.",
+   "quote": "1996年（平成8年）3月16日：ダイヤ改正に伴い、「ひかり」が全列車停車となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "新幹線「のぞみ」の増発に伴い、東京発着の「のぞみ」が全列車停車となる。",
+   "en": "With the increase in Nozomi services, Nozomi trains departing from and arriving at Tokyo all stop here.",
+   "quote": "2001年（平成13年）10月1日：新幹線「のぞみ」増発、同時に東京発着の「のぞみ」が全列車停車、1時間に「のぞみ」上下各1本の停車駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "始発・終発の新大阪 - 博多間運行の「のぞみ」停車駅となり、客扱い列車が全列車停車となる。",
+   "en": "Becomes a stop for the first and last Nozomi services running between Shin-Ōsaka and the Kyushu terminus, and all passenger trains stop here.",
+   "quote": "2003年（平成15年）10月1日：東海道新幹線の品川駅開業に伴うダイヤ改正に伴い、始発・終発の新大阪 - 博多間運行の「のぞみ」停車駅となり、客扱い列車が全列車停車となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "自動改札機が導入される。",
+   "en": "Automatic ticket gates are introduced.",
+   "quote": "2月21日：自動改札機を導入。このとき1台は神戸市内への在来線の乗り換え用となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "北神急行電鉄北神線の市営化に伴い、神戸市営地下鉄の単独駅となる。",
+   "en": "With the municipalization of the Hokushin line, the station becomes a standalone station of the Kobe Municipal Subway.",
+   "quote": "2020年（令和2年）6月1日：北神急行電鉄北神線の市営化に伴い、共同使用駅から神戸市営地下鉄の単独駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "ホームドアの運用が開始される。",
+   "en": "Platform screen doors go into operation.",
+   "quote": "2022年（令和4年）：ホームドア運用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "布引の滝",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "布引の滝（日本の滝百選）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "うろこ美術館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "うろこ美術館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "神戸北野美術館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神戸北野美術館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "神戸北野天満神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神戸北野天満神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "布引公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "布引公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "城山展望公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "城山展望公園"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "特別下車",
+   "reading": null,
+   "term_en": "special alighting",
+   "ja": "新幹線と在来線を乗り継ぐための特別下車が、神戸市内発着の乗車券に限り認められる。",
+   "en": "Special alighting to transfer between the Shinkansen and conventional lines is permitted only for tickets for trips to and from within Kobe City.",
+   "quotes": [
+    "神戸市内発着の乗車券に限り当駅および在来線の三ノ宮駅・元町駅・神戸駅・新長田駅では、新幹線と在来線を乗り継ぐための「特別下車」ができることがJRの旅客営業取扱基準規程第145条第2項において定められている。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "JR東日本日暮里駅",
  "town": "Q3342140",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -342,10 +342,120 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "日暮里駅は、東京都荒川区にある、JR東日本・京成電鉄・東京都交通局の駅である。荒川区最南端の駅で、一部は台東区にまたがる。",
+  "en": "Nippori Station is a station of JR East, Keisei Electric Railway and the Tokyo Metropolitan Bureau of Transportation, located in Tokyo. It is the southernmost station in its ward, and partly extends into Taitō Ward.",
+  "quotes": [
+   "日暮里駅（にっぽりえき）は、東京都荒川区西日暮里二丁目にある、東日本旅客鉄道（JR東日本）・京成電鉄・東京都交通局の駅である。",
+   "荒川区最南端の駅で、一部は台東区にまたがる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1905,
+   "ja": "日本鉄道の駅として開業する。",
+   "en": "Opens as a station of a former private railway company.",
+   "quote": "1905年（明治38年）4月1日：日本鉄道の三河島駅 - 日暮里駅間が開通し、現在のルートが完成時に開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "日本鉄道の国有化に伴い、国有となる。",
+   "en": "Becomes state-owned as its railway company is nationalized.",
+   "quote": "1906年（明治39年）11月1日：日本鉄道の国有化に伴い、当駅も国有とされる。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "構内で乗客転落事故が起き、8人が死亡する。",
+   "en": "8 people die after a passenger falls onto the tracks within the station premises.",
+   "quote": "1952年（昭和27年）6月18日：日暮里駅構内乗客転落事故。国鉄の南側跨線橋（1928年〈昭和3年〉建設）の10番線に面した羽目板が破れて乗客が落下したところに電車が進入し、8人が死亡。",
+   "source": "S1"
+  },
+  {
+   "year": 1955,
+   "ja": "国鉄の11・12番線ホームの使用が始まる。",
+   "en": "Use of the JNR platforms 11 and 12 begins.",
+   "quote": "1955年（昭和30年）5月5日：国鉄が11・12番線ホームの使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "国鉄の荷物の扱いが廃止となる。",
+   "en": "JNR parcel handling is discontinued.",
+   "quote": "1985年（昭和60年）3月14日：国鉄の荷物の扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "JR東日本の駅となる。",
+   "en": "Becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "JR東日本の南口および南改札口が開設される。",
+   "en": "The JR East south exit and south ticket gate open.",
+   "quote": "1989年（平成元年）7月7日：JR東日本の駅に南口および南改札口を開設。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でSuicaの利用が可能となる。",
+   "en": "Suica becomes usable at JR East.",
+   "quote": "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "京成電鉄でPASMOの利用が可能となる。",
+   "en": "PASMO becomes usable at Keisei Electric Railway.",
+   "quote": "2007年（平成19年）3月18日：京成電鉄でICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "東京都交通局の駅が開業する。",
+   "en": "The Tokyo Metropolitan Bureau of Transportation station opens.",
+   "quote": "2008年（平成20年）3月30日：日暮里・舎人ライナーの開通に伴い、東京都交通局の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "京浜東北線（9・12番線）ホームでホームドアの使用が始まる。",
+   "en": "Platform screen doors begin use on platforms 9 and 12 of a commuter line.",
+   "quote": "2023年（令和5年）3月22日：京浜東北線（9・12番線）ホームにてホームドアの使用を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "谷中霊園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "駅の西側には昔ながらの商店街「谷中銀座」や谷中霊園がある。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "text not supported by quote",
+   "item": {
+    "name": "下御隠殿橋",
+    "text": "北口の跨線橋で、JR線と京成線の併走を見られる場所である。",
+    "quotes": [
+     "併走の様子は北口の跨線橋である下御隠殿橋(しもごいんでんばし)から見ることができ、鉄道ファンや観光客に人気がある。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

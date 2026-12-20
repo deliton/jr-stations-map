@@ -3,8 +3,8 @@
  "name_ja": "JR東日本神田駅",
  "town": null,
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -252,10 +252,114 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "神田駅は、東京都千代田区にある、JR東日本と東京メトロの駅である。周辺は中小のビルが立ち並ぶオフィス街である。",
+  "en": "Kanda Station is a station of JR East and Tokyo Metro in Chiyoda, Tokyo. The surrounding area is an office district lined with small and mid-sized buildings.",
+  "quotes": [
+   "神田駅（かんだえき）は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）の駅である。",
+   "中小のビルが立ち並ぶオフィス街。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1919,
+   "ja": "中央本線の途中駅として開業する。",
+   "en": "Opens as an intermediate station on the Chūō Main Line.",
+   "quote": "1919年（大正8年）3月1日：鉄道院の中央本線・万世橋駅 - 東京駅の延伸開業に伴い、中央本線の途中駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1931,
+   "ja": "東京地下鉄道の駅が開業する。",
+   "en": "The station of an early private subway company opens.",
+   "quote": "1931年（昭和6年）11月21日：東京地下鉄道（現・東京メトロ銀座線）の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1941,
+   "ja": "東京地下鉄道の路線が帝都高速度交通営団に譲渡される。",
+   "en": "The line of the early subway company is transferred to the Imperial Capital Rapid Transit Authority.",
+   "quote": "1941年（昭和16年）9月1日：陸上交通事業調整法により、東京地下鉄道が路線を帝都高速度交通営団（営団地下鉄）に譲渡。",
+   "source": "S1"
+  },
+  {
+   "year": 1956,
+   "ja": "ホームが1面増設され、京浜東北線と山手線の乗り場が分離される。",
+   "en": "A platform is added, and the platforms for one commuter line and the Yamanote Line are separated.",
+   "quote": "1956年（昭和31年）9月17日：ホームを1面増設し、京浜東北線と山手線の乗り場を分離。",
+   "source": "S1"
+  },
+  {
+   "year": 1960,
+   "ja": "荷物の扱いを廃止する。",
+   "en": "Parcel handling is discontinued.",
+   "quote": "1960年（昭和35年）2月5日：荷物の扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "JR東日本の駅となる。",
+   "en": "Becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "Suicaの利用が可能となる。",
+   "en": "Suica use becomes possible.",
+   "quote": "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "東京メトロに銀座線の駅が継承される。",
+   "en": "A subway line station is taken over by Tokyo Metro.",
+   "quote": "2004年（平成16年）4月1日：営団地下鉄の民営化に伴い、銀座線の駅が東京地下鉄（東京メトロ）に継承される。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "東京メトロでPASMOの利用が可能となる。",
+   "en": "PASMO use becomes possible on Tokyo Metro.",
+   "quote": "2007年（平成19年）3月18日：東京メトロでICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2015,
+   "ja": "京浜東北線の快速が停車するようになる。",
+   "en": "Rapid trains of one commuter line begin to stop here.",
+   "quote": "3月14日：京浜東北線の快速が停車するようになる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "中央線各駅停車が当駅に乗り入れなくなる。",
+   "en": "Local trains of one line no longer run into this station.",
+   "quote": "3月14日：東京駅発着の中央線電車が快速運転に統一され、当駅に乗り入れる中央線各駅停車がなくなる。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "みどりの窓口の営業を終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "2021年（令和3年）10月31日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "神田下水",
+   "reading": null,
+   "term_en": "Kanda sewer",
+   "ja": "東京都内で最初に建設された下水道である。",
+   "en": "The first sewer built in Tokyo.",
+   "quotes": [
+    "また西口周辺には、東京都内で最初に建設された下水道である神田下水の一部が現在も機能している。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

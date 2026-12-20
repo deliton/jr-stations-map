@@ -3,8 +3,8 @@
  "name_ja": "JR東日本千葉駅",
  "town": null,
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -370,10 +370,124 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "千葉駅は、千葉県千葉市にある、東日本旅客鉄道（JR東日本）・千葉都市モノレールの駅である。隣接する京成電鉄の京成千葉駅は、乗換駅となっている。",
+  "en": "Chiba Station is a station in Chiba, Chiba Prefecture, operated by JR East and a monorail company. The adjacent station of a private railway is a transfer station.",
+  "quotes": [
+   "千葉駅（ちばえき）は、千葉県千葉市中央区新千葉一丁目にある、東日本旅客鉄道（JR東日本）・千葉都市モノレールの駅である。",
+   "隣接する京成電鉄の京成千葉駅は、乗換駅となっている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1894,
+   "ja": "総武鉄道の駅として開業する。",
+   "en": "Opens as a station of a railway company.",
+   "quote": "1894年（明治27年）7月20日：総武鉄道の駅として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "総武鉄道・房総鉄道の国有化により、帝国鉄道庁の駅となる。",
+   "en": "Becomes a station of the Imperial Railways Agency through the nationalization of two railway companies.",
+   "quote": "1907年（明治40年）9月1日：総武鉄道・房総鉄道が国有化、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "関東大震災により駅が全壊する。",
+   "en": null,
+   "quote": "1923年（大正12年）9月1日：関東大震災により全壊。",
+   "source": "S1"
+  },
+  {
+   "year": 1963,
+   "ja": "現在地の高架駅に移転し、スイッチバックを解消する。",
+   "en": "Relocates to its current elevated station and eliminates the switchback.",
+   "quote": "1963年（昭和38年）4月28日：現在地の高架駅に移転。総武本線東京方面・外房線のスイッチバックを解消。ホームは4面8線で総武本線と成田線が共用だった。",
+   "source": "S1"
+  },
+  {
+   "year": 1975,
+   "ja": "貨物の取扱を廃止し、旅客駅となる。",
+   "en": "Discontinues freight handling and becomes a passenger station.",
+   "quote": "1975年（昭和50年）5月10日：貨物の取扱を廃止（旅客駅となる）。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "東日本旅客鉄道（JR東日本）の駅となる。",
+   "en": "Becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "千葉都市モノレールの1号線開業時に、本駅も開業する。",
+   "en": "This station also opens when the first line of the Chiba monorail opens.",
+   "quote": "1995年（平成7年）8月1日：千葉都市モノレール1号線開業。本駅もこの時に開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "ICカード「Suica」の利用が可能となる。",
+   "en": "Becomes available for the IC card Suica.",
+   "quote": "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "現駅舎と3階駅ナカ商業施設「ペリエ千葉エキナカ」が開業する。",
+   "en": "The current station building and a third-floor in-station commercial facility open.",
+   "quote": "2016年（平成28年）11月20日：現駅舎と3階駅ナカ商業施設「ペリエ千葉エキナカ」が開業。千葉都市モノレール千葉駅間および京成千葉駅との連絡通路が完成。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "駅ビルが全面開業する。",
+   "en": "The station building fully opens.",
+   "quote": "2018年（平成30年）6月28日：駅ビル全面開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "びゅうプラザの営業を終了する。",
+   "en": "The travel service office closes.",
+   "quote": "3月31日：びゅうプラザの営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "千葉公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "千葉公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "中央公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "葭川公園駅（千葉都市モノレール1号線） - 中央公園付近の最寄駅。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "romanized name not from a source reading",
+   "item": "The station is destroyed entirely by the Great Kantō Earthquake."
+  }
+ ],
  "corrected": []
 }

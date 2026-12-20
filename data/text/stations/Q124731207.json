@@ -3,8 +3,8 @@
  "name_ja": "JR東日本戸塚駅",
  "town": "Q11496294",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -198,10 +198,130 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "戸塚駅は、神奈川県横浜市戸塚区にある、JR東日本・横浜市営地下鉄の駅である。横浜市戸塚区の中央部、東海道（国道1号）の戸塚宿のほぼ中心に位置し、駅周辺は横浜市南西部の商業・行政の中核になっている。",
+  "en": "Totsuka Station is a station of JR East and the Yokohama Municipal Subway in Totsuka Ward, Yokohama, Kanagawa Prefecture. It is located in the central part of Totsuka Ward, near the center of the old post town on National Route 1, and the area around the station is the commercial and administrative core of southwestern Yokohama.",
+  "quotes": [
+   "戸塚駅（とつかえき）は、神奈川県横浜市戸塚区戸塚町にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅である。",
+   "横浜市戸塚区の中央部、東海道（国道1号）の戸塚宿のほぼ中心に位置し、駅周辺は横浜市南西部の商業・行政の中核になっている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1980,
+   "ja": "戸塚駅で東海道線普通列車の停車が復活する",
+   "en": "Tōkaidō Line local trains resume stopping at Totsuka Station",
+   "quote": "10月1日：戸塚駅 - 大船駅間6線化により東海道本線と横須賀線が分離運転（SM分離）され、東海道線普通列車の当駅停車が復活。現在のホーム配置となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により東日本旅客鉄道の駅となる",
+   "en": "With the privatization and division of JNR, Totsuka Station becomes a station of JR East",
+   "quote": "4月1日：国鉄分割民営化により東日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "横浜市営地下鉄の仮設駅が開業する",
+   "en": "The temporary station of the Yokohama Municipal Subway opens",
+   "quote": "5月24日：横浜市営地下鉄の駅が仮設駅として開業。ホームが4両分しか設けられず、後部2両の扉をドアカットしていた。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "横浜市営地下鉄の延伸により戸塚駅が中間駅となる",
+   "en": "The extension of the Yokohama Municipal Subway makes Totsuka Station an intermediate station",
+   "quote": "8月29日：横浜市営地下鉄 当駅 - 湘南台間開業。延伸により中間駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でICカード「Suica」の利用が可能となる",
+   "en": "JR East's IC card Suica becomes usable at the station",
+   "quote": "11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "横浜市営地下鉄でICカード「PASMO」の利用が可能となる",
+   "en": "The IC card PASMO becomes usable on the Yokohama Municipal Subway",
+   "quote": "横浜市営地下鉄でICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2015,
+   "ja": "横浜市営地下鉄のダイヤ改正により快速の停車駅となる",
+   "en": "A timetable revision of the Yokohama Municipal Subway makes Totsuka Station a stop for rapid trains",
+   "quote": "7月18日：横浜市営地下鉄のダイヤ改正により、快速の停車駅となる。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "開かずの踏切",
+   "reading": null,
+   "term_en": "Perpetually closed crossing",
+   "ja": "戸塚大踏切は、平日の朝にほとんど踏切の開く時間がない「開かずの踏切」である。",
+   "en": "Totsuka Ōfumikiri is a level crossing where the barriers almost never open during weekday mornings.",
+   "quotes": [
+    "駅北側の国道1号が交差する、かつての東海道踏切（戸塚大踏切）は「開かずの踏切」として有名であり、特に平日の朝は東海道線と横須賀線の上下、貨物線を走るライナーと貨物列車でほとんど踏切の開く時間がなく、朝夕は渋滞を防ぐために車両通行止めになっていた。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1887,
+    "text": "国鉄東海道本線の横浜 - 国府津間開通と同時に戸塚駅が開業する",
+    "quote": "7月11日：国鉄東海道本線の横浜 - 国府津間開通と同時に開業。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1939,
+    "text": "駅構内の線路内に準急列車が進入し、15人が死傷する事故が起きる",
+    "quote": "7月27日：日本光学工場裏手の駅構内線路内で、同社社員約500人が同僚の見送りを行っていたところに準急列車が進入。15人が死傷。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1969,
+    "text": "戸塚駅で橋上駅が完成する",
+    "quote": "3月26日：橋上駅が完成。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1970,
+    "text": "戸塚駅で貨物の取り扱いを廃止する",
+    "quote": "5月1日：貨物の取り扱いを廃止。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1985,
+    "text": "戸塚駅で手荷物の取り扱いを廃止する",
+    "quote": "3月14日：手荷物取り扱いを廃止。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

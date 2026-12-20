@@ -3,8 +3,8 @@
  "name_ja": "JR東日本桜木町駅",
  "town": "Q11538083",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -431,9 +431,122 @@
   }
  ],
  "about": null,
- "timeline": [],
+ "timeline": [
+  {
+   "year": 1872,
+   "ja": "横浜駅として開設される",
+   "en": "Opens as Yokohama Station",
+   "quote": "6月12日（明治5年5月7日）：横浜駅として品川駅 - 当駅間の仮開業に伴い開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1915,
+   "ja": "桜木町駅に改称され、東海道線の電車線の終点駅となる",
+   "en": "Is renamed Sakuragichō Station and becomes the terminus of the electric train service on the Tōkaidō Line (JR East)",
+   "quote": "8月15日：横浜駅（2代目）開業により桜木町駅に改称、東海道線の電車線の終点駅となった。程ヶ谷駅（現在の保土ケ谷駅）への路線が廃止され、スイッチバックが解消。",
+   "source": "S1"
+  },
+  {
+   "year": 1932,
+   "ja": "東京横浜電鉄の東横線が延伸開業し、この駅が終着駅となる",
+   "en": "A private railway company's line extends here, and this station becomes its terminus",
+   "quote": "1932年（昭和7年）3月31日：東京横浜電鉄（のちの東京急行電鉄）の東横線が高島町駅から延伸開業し、その終着駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1951,
+   "ja": "構内で京浜線電車が全焼し、死者106名・負傷者92人が出る",
+   "en": "A commuter train burns out within the station grounds, killing 106 people and injuring 92",
+   "quote": "1951年（昭和26年）4月24日：構内で京浜線電車が全焼し、死者106名・負傷者92人を出す大惨事となる（桜木町事故、国鉄戦後五大事故の一つ）。",
+   "source": "S1"
+  },
+  {
+   "year": 1976,
+   "ja": "横浜市営地下鉄の3号線の駅として開業する",
+   "en": "Opens as a station on Yokohama municipal subway Line 3",
+   "quote": "1976年（昭和51年）9月4日：3号線横浜 - 伊勢佐木長者町間の開通時に開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、東日本旅客鉄道の駅となる",
+   "en": "With the privatization and division of JNR, becomes a station of JR East",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "横浜博覧会の開催に合わせて駅舎が移転・新築される",
+   "en": "The station building is relocated and rebuilt to coincide with the Yokohama Exposition",
+   "quote": "1989年（平成元年）3月17日：横浜博覧会の開催に合わせて、駅舎を移転・新築（現駅舎）。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "ICカード「Suica」の利用が可能となる",
+   "en": null,
+   "quote": "2001年（平成13年）11月18日：ICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "南側に新南口（市役所口）が開設される",
+   "en": "A new South Exit (City Hall Exit) opens on the south side",
+   "quote": "2020年（令和2年）6月27日：当駅の南側に新南口（市役所口）を開設及び隣接する複合ビル「JR桜木町ビル」（ホテル「JR東日本ホテルメッツ横浜桜木町」・商業施設「CIAL桜木町ANNEX」が併設）が開業（後節参照）。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "停車場",
+   "reading": null,
+   "term_en": "stopping place",
+   "ja": "停車場とは、明治時代に列車の停車駅を指していた言葉である。",
+   "en": "The term for a station in the Meiji era, referring to a place where trains stopped.",
+   "quotes": [
+    "名称は当駅の前身である初代横浜駅がこの付近にあったことから、当時（明治時代）、列車の停車駅を指していた「停車場」という言葉に由来する。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "about",
+   "reason": "quote not in source",
+   "item": {
+    "text": "桜木町駅は、神奈川県横浜市中区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）・泉陽興業（YOKOHAMA AIR CABIN）の駅である。1872年、日本で最初に鉄道が開通した時に初代の横浜駅として開業した。",
+    "quotes": [
+     "桜木町駅は、神奈川県横浜市中区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）・泉陽興業（YOKOHAMA AIR CABIN）の駅である。",
+     "1872年（明治5年）、日本で最初に鉄道が開通した時に初代の横浜駅として開業した。"
+    ]
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1923,
+    "text": "関東大震災により開業時からの駅舎が焼失する",
+    "quote": "1923年（大正12年）9月1日：関東大震災により、開業時からの駅舎は焼失。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 2004,
+    "text": "東京急行電鉄の東横線が廃止となる",
+    "quote": "1月31日：廃止。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "Japanese left in English",
+   "item": "The IC card 「Suica」 becomes usable here"
+  }
+ ],
  "corrected": []
 }

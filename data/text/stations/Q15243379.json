@@ -3,8 +3,8 @@
  "name_ja": "JR東日本町田駅",
  "town": "Q11409988",
  "generated_on": "2026-12-20",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -801,10 +801,140 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "町田駅は、東京都町田市原町田にある、東日本旅客鉄道（JR東日本）横浜線・小田急電鉄小田原線の駅である。多摩地域における主要駅の1つであり、JR横浜線と小田急小田原線が乗り入れる。2社を合算した1日平均乗降人員は約45万人と多摩地域で最も多い。",
+  "en": "Machida Station is a station on the JR East Yokohama Line and the Odakyu Electric Railway Odawara Line, located in Machida, Tokyo. It is one of the main stations in the Tama area, where the JR Yokohama Line and the Odakyu Odawara Line run through. Combined daily average passenger numbers for the two companies are about 450,000, the highest in the Tama area.",
+  "quotes": [
+   "町田駅（まちだえき）は、東京都町田市原町田にある、東日本旅客鉄道（JR東日本）横浜線・小田急電鉄小田原線の駅である。",
+   "多摩地域における主要駅の1つであり、JR横浜線と小田急小田原線が乗り入れる。",
+   "2社を合算した1日平均乗降人員は約45万人と多摩地域で最も多い。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1908,
+   "ja": "横浜鉄道の駅として原町田駅の名で開設される。",
+   "en": "Opens as a station of a former railway company under the name Hara-Machida Station.",
+   "quote": "1908年（明治41年）9月23日：横浜鉄道東神奈川駅 - 八王子駅間開通時に、原町田駅（はらまちだえき）として開設 （北緯35度32分25秒 東経139度26分55.5秒）。",
+   "source": "S1"
+  },
+  {
+   "year": 1917,
+   "ja": "国有化され、鉄道院横浜線の駅となる。",
+   "en": "Is nationalized and becomes a station on the Yokohama Line under the former national railway agency.",
+   "quote": "10月1日：国有化、鉄道院横浜線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "関東大震災に伴い、駅舎が損壊する。",
+   "en": "The station building is damaged in the Great Kanto Earthquake.",
+   "quote": "1923年（大正12年）9月1日：関東大震災に伴い、駅舎損壊。",
+   "source": "S1"
+  },
+  {
+   "year": 1927,
+   "ja": "小田急電鉄の駅として新原町田駅の名で開設される。",
+   "en": "Opens as a station of Odakyu Electric Railway under the name Shin-Hara-Machida Station.",
+   "quote": "4月1日：鶴川、町田住民らの強い働きかけにより、新原町田駅（しんはらまちだえき）として開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1932,
+   "ja": "東神奈川駅との間が直流電化され、横浜線は当駅で運行系統が分断される。",
+   "en": "The section to Higashi-Kanagawa Station is electrified with DC, and the Yokohama Line's service is split at this station.",
+   "quote": "1932年（昭和7年）10月1日：東神奈川駅 - 当駅間が直流電化。当駅構内も電化され、横浜線は当駅で運行系統が分断。",
+   "source": "S1"
+  },
+  {
+   "year": 1937,
+   "ja": "お召し列車が当駅に発着する。",
+   "en": "Imperial special trains arrive at and depart from this station.",
+   "quote": "1937年（昭和12年）12月20日：当時座間にあった陸軍士官学校皇族舎へ向かう昭和天皇のお召し列車が発着（以降、1939年 - 1942年に運行）。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "開設時より行われていた貨物取扱が廃止される。",
+   "en": "Freight handling, which has been carried out since opening, is discontinued.",
+   "quote": "1972年（昭和47年）3月5日：開設時より行われていた貨物取扱廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "駅前再開発に伴い、小田急線町田駅側へ移転し、町田駅に改称される。",
+   "en": "With redevelopment in front of the station, it moves to the Odakyu Line side of Machida Station and is renamed Machida Station.",
+   "quote": "1980年（昭和55年）\n4月1日：駅前再開発に伴い、小田急線町田駅（旧・新原町田駅）側へ移転、町田駅に改称 。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "荷物扱いが廃止される。",
+   "en": "Parcel handling is discontinued.",
+   "quote": "1985年（昭和60年）3月14日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、JR東日本の駅となる。",
+   "en": "With the division and privatization of JNR, it becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "ICカード「Suica」が利用可能となる。",
+   "en": "The IC card Suica becomes usable.",
+   "quote": "2001年（平成13年）11月18日：ICカード「Suica」が利用可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2025,
+   "ja": "2・3番線でスマートホームドアの使用が開始される。",
+   "en": "Use of smart platform doors begins on Platforms 2 and 3.",
+   "quote": "2025年（令和7年）7月29日：2・3番線で「スマートホームドア」の使用を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "町田天満宮",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "町田天満宮"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "name not in quote",
+   "item": {
+    "name": "町田市立芹ヶ谷公園",
+    "text": "",
+    "quotes": [
+     "駅周辺にある公園の一つである芹ヶ谷公園には、町田市立国際版画美術館があり、古今東西の多くの版画が常設展示されている。"
+    ],
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "glossary",
+   "reason": "term not in quote",
+   "item": {
+    "term": "新原町田駅",
+    "text": "小田急線側の駅が、1927年の開設時に名付けられた駅名である。",
+    "quotes": [
+     "「原町田」に新しく設置された駅という意味で「新原町田」として開設された。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }
