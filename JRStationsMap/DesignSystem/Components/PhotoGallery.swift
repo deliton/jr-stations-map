@@ -5,7 +5,7 @@ struct PhotoCounter: View {
     let total: Int
 
     var body: some View {
-        Text("\(index) / \(total)")
+        Text(verbatim: "\(index) / \(total)")
             .jrTextStyle(.label)
             .foregroundStyle(Color(.onDark))
             .padding(.vertical, Space.pt6)
@@ -13,7 +13,7 @@ struct PhotoCounter: View {
             .background(
                 Color(.chromeOverlayStrong), in: RoundedRectangle(cornerRadius: Radius.pt10, style: .continuous)
             )
-            .accessibilityLabel("Photo \(index) of \(total)")
+            .accessibilityLabel(Text("写真\(index)枚目（全\(total)枚）"))
     }
 }
 
@@ -30,7 +30,7 @@ struct PagerDots: View {
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Page \(current + 1) of \(count)")
+        .accessibilityLabel(Text("\(current + 1)ページ目（全\(count)ページ）"))
     }
 }
 
@@ -48,7 +48,7 @@ struct PhotoHero: View {
     var body: some View {
         sized
             .overlay(alignment: .topLeading) {
-                JRIconButton(icon: .back, label: "Back", kind: .floating, action: onBack)
+                JRIconButton(icon: .back, label: "戻る", kind: .floating, action: onBack)
                     .padding(Space.pt16)
             }
             .overlay(alignment: .topTrailing) {
@@ -73,14 +73,14 @@ struct PhotoHero: View {
 }
 
 struct PhotoThumb: Hashable {
-    let caption: String
+    let caption: LocalizedText
     let icon: ImageResource
 
     static let kyotoStation: [PhotoThumb] = [
-        PhotoThumb(caption: "Atrium", icon: .atrium),
-        PhotoThumb(caption: "Staircase", icon: .staircase),
-        PhotoThumb(caption: "Platforms", icon: .platforms),
-        PhotoThumb(caption: "Night view", icon: .moon),
+        PhotoThumb(caption: LocalizedText(japanese: "吹き抜け", english: "Atrium"), icon: .atrium),
+        PhotoThumb(caption: LocalizedText(japanese: "大階段", english: "Staircase"), icon: .staircase),
+        PhotoThumb(caption: LocalizedText(japanese: "ホーム", english: "Platforms"), icon: .platforms),
+        PhotoThumb(caption: LocalizedText(japanese: "夜景", english: "Night view"), icon: .moon),
     ]
 }
 
@@ -88,6 +88,7 @@ struct PhotoThumbnail: View {
     let thumb: PhotoThumb
     let index: Int
     @Binding var selection: Int
+    @Environment(\.locale) private var locale
 
     var body: some View {
         Button(action: select) {
@@ -103,7 +104,7 @@ struct PhotoThumbnail: View {
                     }
                 HStack(spacing: Space.pt5) {
                     JRIcon(resource: thumb.icon, size: Size.iconXS)
-                    Text(thumb.caption)
+                    Text(thumb.caption.resolved(for: locale))
                         .jrTextStyle(.smallLabel)
                         .lineLimit(1)
                 }

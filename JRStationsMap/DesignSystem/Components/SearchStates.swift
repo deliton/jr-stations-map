@@ -23,7 +23,7 @@ struct Spinner: View {
 }
 
 struct SearchStatusLine: View {
-    let text: String
+    let text: LocalizedStringKey
     let isLoading: Bool
 
     var body: some View {
@@ -41,12 +41,12 @@ struct SearchStatusLine: View {
         .accessibilityElement(children: .combine)
     }
 
-    static func summary(count: Int, query: String) -> String {
-        count == 1 ? "1 result for “\(query)”" : "\(count) results for “\(query)”"
+    static func summary(count: Int, query: String) -> LocalizedStringKey {
+        "「\(query)」の検索結果 \(count)件"
     }
 
-    static func searching(_ query: String) -> String {
-        "Searching for “\(query)”…"
+    static func searching(_ query: String) -> LocalizedStringKey {
+        "「\(query)」を検索中…"
     }
 }
 
@@ -58,7 +58,7 @@ struct SearchLoadingState: View {
         VStack(alignment: .leading, spacing: 0) {
             SearchStatusLine(text: SearchStatusLine.searching(query), isLoading: true)
                 .spinning(isAnimated)
-            SearchSectionHeader(title: "Stations", isLoading: true)
+            SearchSectionHeader(title: "駅", isLoading: true)
             VStack(spacing: 0) {
                 SkeletonResultRow(first: 0.58, second: 0.82)
                 SkeletonResultRow(first: 0.44, second: 0.52)
@@ -74,7 +74,7 @@ struct SearchEmptyState: View {
     let query: String
 
     var body: some View {
-        Text("No stations, lines or places match “\(query)”.")
+        Text("「\(query)」に一致する駅・路線・スポットはありません。")
             .jrTextStyle(.bodyIntro)
             .foregroundStyle(Color(.textSecondary))
             .multilineTextAlignment(.center)

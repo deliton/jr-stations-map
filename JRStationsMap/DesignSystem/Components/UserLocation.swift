@@ -71,7 +71,7 @@ struct UserLocationMarker: View {
         }
         .frame(width: 120, height: 120)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("Your location")
+        .accessibilityLabel(Text("現在地"))
     }
 
     private var cone: RadialGradient {

@@ -38,12 +38,13 @@ struct StationDatabaseTests {
         #expect(page.stations.contains { $0.title == "Kyōto Station" })
     }
 
-    @Test func japaneseIsTheBaseLanguage() {
+    @Test func japaneseOnlyForJapanesePhones() {
         #expect(StationLanguage.preferred(["ja-JP", "en-US"]) == .japanese)
         #expect(StationLanguage.preferred(["en-GB", "ja-JP"]) == .english)
         #expect(StationLanguage.preferred(["pt-BR", "en-US"]) == .english)
-        #expect(StationLanguage.preferred(["pt-BR"]) == .japanese)
-        #expect(StationLanguage.preferred([]) == .japanese)
+        #expect(StationLanguage.preferred(["pt-BR", "ja-JP"]) == .japanese)
+        #expect(StationLanguage.preferred(["pt-BR"]) == .english)
+        #expect(StationLanguage.preferred([]) == .english)
     }
 
     @Test func aCrowdedAreaReturnsOnlyTheCount() throws {

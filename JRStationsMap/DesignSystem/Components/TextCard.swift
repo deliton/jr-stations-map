@@ -1,10 +1,11 @@
 import SwiftUI
 
 struct Prose: View {
-    let text: String
+    let text: LocalizedText
+    @Environment(\.locale) private var locale
 
     var body: some View {
-        Text(text)
+        Text(text.resolved(for: locale))
             .jrTextStyle(.bodyLong)
             .foregroundStyle(Color(.textBody))
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -13,7 +14,7 @@ struct Prose: View {
 }
 
 struct TextCard: View {
-    let paragraphs: [String]
+    let paragraphs: [LocalizedText]
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt12) {
@@ -27,9 +28,11 @@ struct TextCard: View {
 }
 
 enum TextSample {
-    static let unesco =
-        "Tō-ji was listed as a World Heritage Site in 1994, "
-        + "as part of the Historic Monuments of Ancient Kyoto."
+    static let unesco = LocalizedText(
+        japanese: "東寺は1994年、「古都京都の文化財」の一つとして世界遺産に登録された。",
+        english: "Tō-ji was listed as a World Heritage Site in 1994, "
+            + "as part of the Historic Monuments of Ancient Kyoto."
+    )
 }
 
 #Preview("TextCard · Card", traits: .sizeThatFitsLayout) {

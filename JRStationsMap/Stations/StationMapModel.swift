@@ -9,6 +9,26 @@ enum StationMapDefaults {
     )
 }
 
+enum MapStatus: Equatable {
+    case missing
+    case loading
+    case unreadable
+    case empty
+    case stations(Int)
+    case tooMany(Int)
+
+    var text: String.LocalizationValue {
+        switch self {
+        case .missing: "駅のデータがありません"
+        case .loading: "駅を読み込んでいます"
+        case .unreadable: "駅のデータを読み込めませんでした"
+        case .empty: "この範囲にJRの駅はありません"
+        case .stations(let total): "JRの駅 \(total)件"
+        case .tooMany(let total): "拡大するとこの範囲のJRの駅\(total)件を表示します"
+        }
+    }
+}
+
 @MainActor
 @Observable
 final class StationMapModel {
@@ -16,11 +36,11 @@ final class StationMapModel {
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
     private var loadedLines: [LineDetail: [LinePath]] = [:]
-    private(set) var status: String
+    private(set) var status: MapStatus
 
     init(database: StationDatabase?) {
         self.database = database
-        status = database == nil ? "The station data is missing" : "Loading stations"
+        status = database == nil ? .missing : .loading
     }
 
     static func bundled() -> StationMapModel {
@@ -38,7 +58,7 @@ final class StationMapModel {
         } catch {
             stations = []
             lines = []
-            status = "Could not read the station data"
+            status = .unreadable
         }
     }
 
@@ -51,12 +71,11 @@ final class StationMapModel {
         return loaded
     }
 
-    static func describe(_ page: StationPage) -> String {
+    static func describe(_ page: StationPage) -> MapStatus {
         switch page.total {
-        case 0: "No JR stations here"
-        case 1: "1 JR station"
-        case ...StationMapDefaults.limit: "\(page.total) JR stations"
-        default: "Zoom in to see the \(page.total) JR stations here"
+        case 0: .empty
+        case ...StationMapDefaults.limit: .stations(page.total)
+        default: .tooMany(page.total)
         }
     }
 }

@@ -60,34 +60,41 @@ struct SearchHighlight: Equatable {
 }
 
 struct SearchResult: Identifiable {
-    let name: String
-    let kanji: String
-    let meta: String
+    let name: LocalizedText
+    let meta: LocalizedText
     let tile: SearchTile
     var lines: [RailLine] = []
-    var trailing: String?
+    var trailing: TravelDistance?
 
-    var id: String { name }
+    var id: String { name.japanese }
 
     static let kyoStations: [SearchResult] = [
         SearchResult(
-            name: "Kyoto", kanji: "京都", meta: "Kyoto · Biwako · Sagano · Nara · Shinkansen", tile: .station,
-            lines: [.kyoto, .biwako, .sagano, .nara, .shinkansen], trailing: "420 m"
+            name: LocalizedText(japanese: "京都", english: "Kyoto"),
+            meta: LocalizedText(
+                japanese: "京都 · 琵琶湖 · 嵯峨野 · 奈良 · 新幹線", english: "Kyoto · Biwako · Sagano · Nara · Shinkansen"
+            ),
+            tile: .station, lines: [.kyoto, .biwako, .sagano, .nara, .shinkansen], trailing: .meters(420)
         ),
         SearchResult(
-            name: "Tokyo", kanji: "東京", meta: "Tōkaidō Shinkansen · many lines", tile: .station,
-            lines: [.shinkansen], trailing: "≈ 370 km"
+            name: LocalizedText(japanese: "東京", english: "Tokyo"),
+            meta: LocalizedText(japanese: "東海道新幹線 · ほか多数の路線", english: "Tōkaidō Shinkansen · many lines"),
+            tile: .station, lines: [.shinkansen], trailing: .roughKilometers(370)
         ),
     ]
 
     static let kyoLines: [SearchResult] = [
-        SearchResult(name: "Kyoto Line", kanji: "JR京都線", meta: "Kyoto → Osaka", tile: .line(.kyoto))
+        SearchResult(
+            name: LocalizedText(japanese: "JR京都線", english: "Kyoto Line"),
+            meta: LocalizedText(japanese: "京都 → 大阪", english: "Kyoto → Osaka"), tile: .line(.kyoto)
+        )
     ]
 
     static let kyoPlaces: [SearchResult] = [
         SearchResult(
-            name: "Kyoto Tower", kanji: "京都タワー", meta: "View · Shimogyō", tile: .place(.tower, layer: .sights),
-            trailing: "1 min"
+            name: LocalizedText(japanese: "京都タワー", english: "Kyoto Tower"),
+            meta: LocalizedText(japanese: "展望 · 下京区", english: "View · Shimogyō"), tile: .place(.tower, layer: .sights),
+            trailing: .walk(minutes: 1)
         )
     ]
 }
@@ -107,6 +114,7 @@ struct SearchResultRow: View {
     let result: SearchResult
     let query: String
     let onSelect: (SearchResult) -> Void
+    @Environment(\.locale) private var locale
 
     var body: some View {
         Button(action: select) {
@@ -114,17 +122,17 @@ struct SearchResultRow: View {
                 SearchTileView(tile: result.tile)
                 VStack(alignment: .leading, spacing: Space.pt2) {
                     HStack(alignment: .firstTextBaseline, spacing: Space.pt6) {
-                        SearchHighlight(result.name, query: query).text
+                        SearchHighlight(result.name.resolved(for: locale), query: query).text
                             .jrTextStyle(.resultName)
                             .foregroundStyle(Color(.ink))
-                        Text(result.kanji)
+                        Text(result.name.counterpart(for: locale))
                             .jrTextStyle(.jpResult)
                             .foregroundStyle(Color(.textSecondary))
                     }
                     .lineLimit(1)
                     HStack(spacing: Space.pt6) {
                         ForEach(result.lines) { LineChip(line: $0) }
-                        Text(result.meta)
+                        Text(result.meta.resolved(for: locale))
                             .jrTextStyle(.meta)
                             .foregroundStyle(Color(.textSecondary))
                             .lineLimit(1)
@@ -132,7 +140,7 @@ struct SearchResultRow: View {
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
                 if let trailing = result.trailing {
-                    Text(trailing)
+                    trailing.text
                         .jrTextStyle(.captionStrong)
                         .foregroundStyle(Color(.textLabel))
                 }
@@ -175,11 +183,12 @@ struct RecentSearchRow: View {
 }
 
 struct SearchSectionHeader: View {
-    let title: String
+    let title: LocalizedStringKey
     let isLoading: Bool
 
     var body: some View {
-        Text(title.uppercased())
+        Text(title)
+            .textCase(.uppercase)
             .jrTextStyle(.eyebrow)
             .foregroundStyle(Color(isLoading ? .textMuted : .textSecondary))
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -190,12 +199,22 @@ struct SearchSectionHeader: View {
     }
 }
 
+struct SearchGroup: Identifiable {
+    let id: String
+    let title: LocalizedStringKey
+    let results: [SearchResult]
+}
+
 struct SearchResultsList: View {
     let query: String
     let onSelect: (SearchResult) -> Void
 
-    private var groups: [(title: String, results: [SearchResult])] {
-        [("Stations", SearchResult.kyoStations), ("Lines", SearchResult.kyoLines), ("Places", SearchResult.kyoPlaces)]
+    private var groups: [SearchGroup] {
+        [
+            SearchGroup(id: "stations", title: "駅", results: SearchResult.kyoStations),
+            SearchGroup(id: "lines", title: "路線", results: SearchResult.kyoLines),
+            SearchGroup(id: "places", title: "スポット", results: SearchResult.kyoPlaces),
+        ]
     }
 
     private var count: Int {
@@ -205,7 +224,7 @@ struct SearchResultsList: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             SearchStatusLine(text: SearchStatusLine.summary(count: count, query: query), isLoading: false)
-            ForEach(groups, id: \.title) { group in
+            ForEach(groups) { group in
                 SearchSectionHeader(title: group.title, isLoading: false)
                 ForEach(group.results) { SearchResultRow(result: $0, query: query, onSelect: onSelect) }
             }
@@ -220,7 +239,7 @@ struct RecentSearches: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            SearchSectionHeader(title: "Recent", isLoading: false)
+            SearchSectionHeader(title: "最近の検索", isLoading: false)
             ForEach(items, id: \.self) { RecentSearchRow(text: $0, onSelect: onSelect) }
         }
         .background(Color(.surface))
