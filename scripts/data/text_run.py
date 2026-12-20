@@ -349,7 +349,28 @@ def cached(request):
     return fetch
 
 
-def parallel(function, items: list, workers: int) -> list:
+PROGRESS_STEPS = 20
+
+
+def counted(function, total: int, label: str):
+    lock = threading.Lock()
+    done = [0]
+    every = max(total // PROGRESS_STEPS, 1)
+
+    def call(item):
+        result = function(item)
+        with lock:
+            done[0] += 1
+            if done[0] % every == 0 or done[0] == total:
+                print(f"{label}: {done[0]}/{total}", file=sys.stderr, flush=True)
+        return result
+
+    return call
+
+
+def parallel(function, items: list, workers: int, label: str | None = None) -> list:
+    if label:
+        function = counted(function, len(items), label)
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(workers, 1)) as pool:
         return list(pool.map(function, items))
 
@@ -382,7 +403,7 @@ def run(args: argparse.Namespace, request=None) -> int:
     errors: list[str] = []
     stations = pick(args.data, args.stations)
     prepared = parallel(
-        guarded(lambda station: prepare(station, fetch), errors, lambda s: s["id"]), stations, args.workers
+        guarded(lambda station: prepare(station, fetch), errors, lambda s: s["id"]), stations, args.workers, "sources"
     )
     jobs = [job for job in prepared if job is not None]
     towns = town_jobs(jobs)
@@ -403,8 +424,8 @@ def run(args: argparse.Namespace, request=None) -> int:
     def town_step(job: dict) -> str:
         return process(job, model, args.out / "towns" / f"{job['id']}.json", TOWN_KIND, settings)
 
-    statuses = parallel(guarded(station_step, errors, lambda job: job["station"]["id"]), jobs, args.workers)
-    town_statuses = parallel(guarded(town_step, errors, lambda job: job["id"]), towns, args.workers)
+    statuses = parallel(guarded(station_step, errors, lambda job: job["station"]["id"]), jobs, args.workers, "stations")
+    town_statuses = parallel(guarded(town_step, errors, lambda job: job["id"]), towns, args.workers, "towns")
     if args.prompts:
         for job in jobs:
             write_prompt(args.prompts, job["station"]["id"], job)

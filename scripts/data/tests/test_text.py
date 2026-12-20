@@ -1,3 +1,4 @@
+import io
 import json
 import os
 import tempfile
@@ -777,7 +778,10 @@ class TownCorrectionAndWeakTests(unittest.TestCase):
             calls.append(url)
             return fx.fake_request(url)
 
-        text_run.run(args, counted)
+        with mock.patch("sys.stderr", new_callable=io.StringIO) as progress:
+            text_run.run(args, counted)
+        self.assertIn("stations: 2/2", progress.getvalue())
+        self.assertIn("towns: 1/1", progress.getvalue())
         report = (self.root / "r.md").read_text(encoding="utf-8")
         self.assertIn("- Q7: ModelError: no recorded reply", report)
         self.assertIn("- Q93: ModelError: no recorded reply", report)
