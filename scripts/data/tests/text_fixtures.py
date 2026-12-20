@@ -167,6 +167,13 @@ REWRITE_REPLY = {
         },
         {"term": "港", "text": "船の場所。", "quotes": [], "source": "S1"},
     ],
+}
+
+TOWN_REPLY = {
+    "timeline": [
+        item(1919, "市制を施行し西市となる。", "1919年（大正8年）11月1日：市制を施行し西市となる。", "S2"),
+        item(1950, "市役所の新庁舎が完成する。", "1950年（昭和25年）5月1日：市役所の新庁舎が完成。", "S2"),
+    ],
     "highlights": [
         {
             "text": "1950年に市役所の新庁舎が完成した。",
@@ -192,7 +199,6 @@ TRANSLATE_REPLY = {
     "timeline": [
         "The station opens on the 架空鉄道.",
         "The station is nationalized under the Railway Nationalization Act.",
-        "The town becomes the city of 西市.",
         "The Shinkansen station opens.",
     ],
     "places": [
@@ -200,17 +206,30 @@ TRANSLATE_REPLY = {
         {"name": "Nishikō Park", "text": ""},
     ],
     "glossary": [{"term": "quadruple track", "text": "A section where four tracks run side by side."}],
-    "highlights": [
-        "The town of 西町 is formed in 1889.",
-        "A big festival starts at the harbor in front of Nishi Station in 1960.",
-    ],
+    "highlights": [],
     "romanized": [{"ja": "西城跡", "en": "Nishi Jōato"}, {"ja": "西港公園", "en": "Nishikō Kōen"}],
 }
 
+TOWN_TRANSLATE_REPLY = {
+    "about": "",
+    "timeline": ["The town becomes the city of 西市."],
+    "places": [],
+    "glossary": [],
+    "highlights": [
+        "The town of Nishi was formed in 1889.",
+        "A big festival started at the harbor in front of Nishi Station in 1960.",
+    ],
+    "romanized": [],
+}
 
-def write_replies(folder, qid: str = "Q7", translate: dict | None = None) -> None:
+
+def write_replies(folder, qid: str = "Q7", translate: dict | None = None, town: str = "Q93") -> None:
     folder.mkdir(parents=True, exist_ok=True)
-    (folder / f"{qid}-ja.json").write_text(json.dumps(REWRITE_REPLY, ensure_ascii=False), encoding="utf-8")
-    (folder / f"{qid}-en.json").write_text(
-        json.dumps(translate or TRANSLATE_REPLY, ensure_ascii=False), encoding="utf-8"
-    )
+    replies = {
+        f"{qid}-ja": REWRITE_REPLY,
+        f"{qid}-en": translate or TRANSLATE_REPLY,
+        f"{town}-town-ja": TOWN_REPLY,
+        f"{town}-town-en": TOWN_TRANSLATE_REPLY,
+    }
+    for name, reply in replies.items():
+        (folder / f"{name}.json").write_text(json.dumps(reply, ensure_ascii=False), encoding="utf-8")

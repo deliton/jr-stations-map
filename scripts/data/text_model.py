@@ -8,6 +8,7 @@ OUTPUT_USD_PER_MTOK = 0.50
 CHARS_PER_TOKEN = 1.0
 REWRITE_OUTPUT_TOKENS = 4000
 TRANSLATE_OUTPUT_TOKENS = 2500
+TOWN_OUTPUT_TOKENS = 2500
 KEY_VARIABLE = "ANTHROPIC_API_KEY"
 
 
@@ -25,9 +26,9 @@ def cost(input_tokens: int, output_tokens: int) -> float:
     return (input_tokens * INPUT_USD_PER_MTOK + output_tokens * OUTPUT_USD_PER_MTOK) / 1_000_000
 
 
-def estimate(request: dict, translation_input: int) -> dict:
+def estimate(request: dict, translation_input: int, rewrite_output: int = REWRITE_OUTPUT_TOKENS) -> dict:
     input_tokens = estimate_input_tokens(request) + translation_input
-    output_tokens = REWRITE_OUTPUT_TOKENS + TRANSLATE_OUTPUT_TOKENS
+    output_tokens = rewrite_output + TRANSLATE_OUTPUT_TOKENS
     return {"input_tokens": input_tokens, "output_tokens": output_tokens, "usd": cost(input_tokens, output_tokens)}
 
 
@@ -43,7 +44,8 @@ def answer_text(response) -> str:
 
 
 class LiveModel:
-    def __init__(self, client=None) -> None:
+    def __init__(self, client=None, save: Path | None = None) -> None:
+        self.save = save
         if client is None:
             if not os.environ.get(KEY_VARIABLE):
                 raise ModelError(f"{KEY_VARIABLE} is not set")
@@ -57,7 +59,11 @@ class LiveModel:
         response = self.client.messages.create(**request)
         self.usage["input_tokens"] += response.usage.input_tokens
         self.usage["output_tokens"] += response.usage.output_tokens
-        return json.loads(answer_text(response))
+        reply = json.loads(answer_text(response))
+        if self.save is not None:
+            self.save.mkdir(parents=True, exist_ok=True)
+            (self.save / f"{name}.json").write_text(json.dumps(reply, ensure_ascii=False, indent=1), encoding="utf-8")
+        return reply
 
 
 class ReplayModel:

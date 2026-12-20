@@ -1,4 +1,5 @@
 import argparse
+import json
 import sqlite3
 import sys
 import tempfile
@@ -33,6 +34,7 @@ STATION_COLUMNS = (
     "source",
     "license",
 )
+TOWN_COLUMNS = ("id", "name_ja", "name_en", "source_url", "history_url", "revision", "license")
 PHOTO_COLUMNS = (
     "id",
     "owner_type",
@@ -206,13 +208,60 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))
 
 
+def text_records(data_dir: Path, kind: str) -> list[dict]:
+    folder = data_dir / "text" / kind
+    records = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(folder.glob("*.json"))]
+    return [record for record in records if record.get("status") == "ai"]
+
+
+def town_rows(towns: list[dict]) -> list[tuple]:
+    return [
+        (
+            town["town_id"],
+            town["name_ja"],
+            town.get("name_en"),
+            town["sources"][0]["url"],
+            town["sources"][0]["history_url"],
+            town["sources"][0]["revision"],
+            town["sources"][0]["license"],
+        )
+        for town in towns
+    ]
+
+
+def fill_text(connection: sqlite3.Connection, data_dir: Path, station_ids: set[str]) -> None:
+    towns = text_records(data_dir, "towns")
+    town_ids = {town["town_id"] for town in towns}
+    insert(connection, "town", TOWN_COLUMNS, town_rows(towns))
+    events = [
+        (town["town_id"], seq, event["year"], event["ja"], event.get("en"))
+        for town in towns
+        for seq, event in enumerate(town["timeline"])
+    ]
+    insert(connection, "town_event", ("town_id", "seq", "year", "body_ja", "body_en"), events)
+    highlights = [
+        (town["town_id"], seq, item["ja"], item.get("en"))
+        for town in towns
+        for seq, item in enumerate(town["highlights"])
+    ]
+    insert(connection, "town_highlight", ("town_id", "seq", "body_ja", "body_en"), highlights)
+    links = [
+        (record["station_id"], record["town"])
+        for record in text_records(data_dir, "stations")
+        if record.get("town") in town_ids and record["station_id"] in station_ids
+    ]
+    insert(connection, "station_town", ("station_id", "town_id"), links)
+
+
 def build(data_dir: Path, database: Path) -> None:
     database.parent.mkdir(parents=True, exist_ok=True)
     database.unlink(missing_ok=True)
     connection = sqlite3.connect(database)
     try:
         connection.executescript(SCHEMA.read_text(encoding="utf-8"))
-        fill(connection, dataset.load(data_dir))
+        data = dataset.load(data_dir)
+        fill(connection, data)
+        fill_text(connection, data_dir, {station["id"] for station in data["stations"]})
         connection.commit()
         connection.execute("VACUUM")
     finally:

@@ -118,7 +118,7 @@ def area_page_source(qid: str, request) -> tuple[dict | None, dict]:
     title = jawiki_title(item)
     page = article(title, request) if title else None
     found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT) if page else None
-    return found, item
+    return (found | {"qid": qid} if found else None), item
 
 
 def ward_or_city(qid: str, request) -> tuple[dict | None, dict[str, str]]:

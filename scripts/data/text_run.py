@@ -7,6 +7,7 @@ from pathlib import Path
 
 import text_ai
 import text_dates
+import text_fix
 import text_model
 import text_names
 import text_sources
@@ -83,44 +84,102 @@ def review(station: dict, sources: list[dict]) -> list[str]:
     return found
 
 
+def town_part(sources: list[dict]) -> tuple[list[dict], dict | None]:
+    station = [source for source in sources if source["id"] == text_ai.STATION_SOURCE]
+    town = next((source for source in sources if source["id"] == text_ai.TOWN), None)
+    return station, town
+
+
+def town_id(town: dict | None) -> str | None:
+    if not town:
+        return None
+    return town.get("qid") or town["title"]
+
+
 def prepare(station: dict, request) -> dict:
-    sources = text_sources.collect(station["id"], request)
+    sources, town = town_part(text_sources.collect(station["id"], request))
     year = opened_year(station)
-    rules = [
-        event
-        for event in rule_timeline(sources)
-        if not text_ai.before_opening(event, station["name_ja"], year) and text_ai.town_event_ok(event)
-    ]
+    rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, station["name_ja"], year)]
     trusted = [event for event in rules if event["era_ok"] is not False]
     rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
     return {
         "station": station,
         "sources": sources,
+        "town": town,
+        "town_id": town_id(town),
         "rules": rules,
         "rewrite": rewrite,
         "estimate": text_model.estimate(rewrite, TRANSLATION_INPUT_TOKENS),
     }
 
 
+def prepare_town(job: dict) -> dict:
+    sources = [job["town"]]
+    rules = [event for event in rule_timeline(sources) if text_ai.town_event_ok(event)]
+    trusted = [event for event in rules if event["era_ok"] is not False]
+    rewrite = text_ai.town_request(job["town"]["title"], sources, trusted)
+    estimate = text_model.estimate(rewrite, TRANSLATION_INPUT_TOKENS, text_model.TOWN_OUTPUT_TOKENS)
+    return {
+        "id": job["town_id"],
+        "station": job["station"],
+        "sources": sources,
+        "rules": rules,
+        "rewrite": rewrite,
+        "estimate": estimate,
+    }
+
+
+def town_jobs(jobs: list[dict]) -> list[dict]:
+    towns: dict[str, dict] = {}
+    for job in jobs:
+        if job["town_id"] and job["town_id"] not in towns:
+            towns[job["town_id"]] = prepare_town(job)
+    return list(towns.values())
+
+
+def source_meta(sources: list[dict]) -> list[dict]:
+    return [{key: value for key, value in s.items() if key not in HIDDEN} | {"chars": len(s["text"])} for s in sources]
+
+
 def base_record(job: dict, today: str, status: str) -> dict:
     return {
         "station_id": job["station"]["id"],
         "name_ja": job["station"]["name_ja"],
+        "town": job["town_id"],
         "generated_on": today,
         "status": status,
         "model": None,
         "prompt_version": text_ai.PROMPT_VERSION,
         "notice": NOTICE,
-        "sources": [
-            {key: value for key, value in s.items() if key not in HIDDEN} | {"chars": len(s["text"])}
-            for s in job["sources"]
-        ],
+        "sources": source_meta(job["sources"]),
         "review": review(job["station"], job["sources"]),
         "rule_timeline": job["rules"],
         "about": None,
         "timeline": [],
         "places": [],
         "glossary": [],
+        "dropped": [],
+    }
+
+
+def town_name_en(source: dict) -> str | None:
+    english = source.get("labels", {}).get(source["title"].split(" (")[0])
+    return text_names.place_en(english) if english else None
+
+
+def town_record(job: dict, today: str, status: str) -> dict:
+    return {
+        "town_id": job["id"],
+        "name_ja": job["sources"][0]["title"],
+        "name_en": town_name_en(job["sources"][0]),
+        "generated_on": today,
+        "status": status,
+        "model": None,
+        "prompt_version": text_ai.PROMPT_VERSION,
+        "notice": NOTICE,
+        "sources": source_meta(job["sources"]),
+        "rule_timeline": job["rules"],
+        "timeline": [],
         "highlights": [],
         "dropped": [],
     }
@@ -133,6 +192,17 @@ def unchanged(previous: dict | None, job: dict) -> bool:
     return old == [(s["title"], s["revision"]) for s in job["sources"]]
 
 
+def translated(record: dict, ja: dict, en: dict, names: dict, sources: list[dict]) -> dict:
+    problem = text_ai.translation_problem(ja, en)
+    if problem:
+        record["dropped"].append({"kind": "translation", "reason": f"English left out: {problem}", "item": en})
+        merged = text_ai.japanese_only(ja, sources)
+    else:
+        merged = text_ai.merge(ja, en, names, sources)
+    record["dropped"] += merged.pop("translation_dropped")
+    return record | {key: value for key, value in merged.items() if key in record}
+
+
 def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) -> dict:
     station = job["station"]
     if not job["sources"]:
@@ -141,17 +211,19 @@ def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) 
     ja, dropped = text_ai.validate(reply, job["sources"], bare_name(station), opened_year(station), station["name_ja"])
     names = text_names.table(text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(station))
     en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
-    problem = text_ai.translation_problem(ja, en)
-    record = base_record(job, today, "ai")
-    record["model"] = text_ai.MODEL
-    record["dropped"] = dropped
-    if problem:
-        record["dropped"].append({"kind": "translation", "reason": f"English left out: {problem}", "item": en})
-        merged = text_ai.japanese_only(ja, job["sources"])
-    else:
-        merged = text_ai.merge(ja, en, names, job["sources"])
-    record["dropped"] += merged.pop("translation_dropped")
-    return record | merged
+    record = base_record(job, today, "ai") | {"model": text_ai.MODEL, "dropped": dropped}
+    return translated(record, ja, en, names, job["sources"])
+
+
+def rewrite_town(job: dict, model, today: str, labels: dict[str, str] | None = None) -> dict:
+    reply = model.complete(f"{job['id']}-town-ja", job["rewrite"])
+    ja, dropped = text_ai.validate(reply, job["sources"])
+    names = text_names.table(
+        text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(job["station"])
+    )
+    en = model.complete(f"{job['id']}-town-en", text_ai.translate_request(ja, names))
+    record = town_record(job, today, "ai") | {"model": text_ai.MODEL, "dropped": dropped}
+    return translated(record, ja, en, names, job["sources"])
 
 
 def read_json(path: Path) -> dict | None:
@@ -163,11 +235,11 @@ def write_json(path: Path, value: dict) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
-def write_prompt(folder: Path, job: dict) -> None:
+def write_prompt(folder: Path, name: str, job: dict) -> None:
     folder.mkdir(parents=True, exist_ok=True)
     request = job["rewrite"]
     text = f"# system\n{request['system']}\n\n# user\n{request['messages'][0]['content']}\n"
-    (folder / f"{job['station']['id']}.txt").write_text(text, encoding="utf-8")
+    (folder / f"{name}.txt").write_text(text, encoding="utf-8")
 
 
 def report_row(job: dict, status: str) -> str:
@@ -182,9 +254,22 @@ def report_row(job: dict, status: str) -> str:
     )
 
 
-def report(jobs: list[dict], statuses: list[str], shown: int, mode: str) -> str:
-    total = sum(job["estimate"]["usd"] for job in jobs)
-    average = total / len(jobs) if jobs else 0.0
+def town_row(job: dict, status: str) -> str:
+    source = job["sources"][0]
+    cost = job["estimate"]
+    return (
+        f"| {source['title']} ({job['id']}) | rev {source['revision']}, {len(source['text'])} chars "
+        f"| {len(job['rules'])} | {cost['input_tokens']:,} | ${cost['usd']:.4f} | {status} |"
+    )
+
+
+def report(jobs: list[dict], statuses: list[str], shown: dict, mode: str, towns: tuple = ([], [])) -> str:
+    town_jobs_, town_statuses = towns
+    station_total = sum(job["estimate"]["usd"] for job in jobs)
+    town_total = sum(job["estimate"]["usd"] for job in town_jobs_)
+    station_average = station_total / len(jobs) if jobs else 0.0
+    town_average = town_total / len(town_jobs_) if town_jobs_ else 0.0
+    projected = station_average * shown["stations"] + town_average * shown["towns"]
     lines = [
         f"## Station text ({mode})",
         "",
@@ -192,15 +277,27 @@ def report(jobs: list[dict], statuses: list[str], shown: int, mode: str) -> str:
         "| --- | --- | --- | --- | --- | --- | --- | --- |",
         *(report_row(job, status) for job, status in zip(jobs, statuses, strict=True)),
         "",
-        f"Estimated cost for these {len(jobs)} stations: ${total:.4f}.",
-        f"Same average over all {shown:,} shown stations: ${average * shown:.2f} (estimate, not measured).",
+        "| Town | Source | Rule events | Est. input tokens | Est. cost | Status |",
+        "| --- | --- | --- | --- | --- | --- |",
+        *(town_row(job, status) for job, status in zip(town_jobs_, town_statuses, strict=True)),
+        "",
+        f"Estimated cost for these {len(jobs)} stations and {len(town_jobs_)} towns: "
+        f"${station_total + town_total:.4f}.",
+        f"Same averages over all {shown['stations']:,} shown stations in {shown['towns']:,} municipalities: "
+        f"${projected:.2f} (estimate, not measured).",
     ]
     return "\n".join(lines) + "\n"
 
 
-def make_model(mode: str, replies: Path | None):
+def shown_counts(data_dir: Path) -> dict:
+    stations = shown_stations(data_dir)
+    towns = {station.get("city_ja") or station["id"] for station in stations}
+    return {"stations": len(stations), "towns": len(towns)}
+
+
+def make_model(mode: str, replies: Path | None, save: Path | None = None):
     if mode == "live":
-        return text_model.LiveModel()
+        return text_model.LiveModel(save=save)
     if mode == "replay":
         if replies is None:
             raise SystemExit("--replies is required with --mode replay")
@@ -208,34 +305,60 @@ def make_model(mode: str, replies: Path | None):
     return None
 
 
-def process(job: dict, model, out: Path, today: str, labels: dict[str, str] | None = None) -> str:
-    path = out / "stations" / f"{job['station']['id']}.json"
+def process(job: dict, model, path: Path, kind: dict, settings: dict) -> str:
     previous = read_json(path)
     if model is not None and unchanged(previous, job):
-        return "unchanged"
+        return corrected(previous, path, settings, "unchanged")
     if model is None:
         if previous and previous.get("status") == "ai":
-            return "kept"
-        record = base_record(job, today, "dry-run")
+            return corrected(previous, path, settings, "kept")
+        record = kind["base"](job, settings["today"], "dry-run")
     else:
-        record = rewrite(job, model, today, labels)
-    write_json(path, record)
-    return record["status"]
+        record = kind["rewrite"](job, model, settings["today"], settings["labels"])
+    return corrected(record, path, settings, record["status"], always=True)
+
+
+def corrected(record: dict, path: Path, settings: dict, status: str, always: bool = False) -> str:
+    changed, unmatched = text_fix.apply(record, settings["corrections"])
+    settings["unmatched"] += unmatched
+    if changed or always:
+        write_json(path, record)
+    return status
+
+
+STATION_KIND = {"base": base_record, "rewrite": rewrite}
+TOWN_KIND = {"base": town_record, "rewrite": rewrite_town}
 
 
 def run(args: argparse.Namespace, request=None) -> int:
     fetch = request or text_sources.request_json
     jobs = [prepare(station, fetch) for station in pick(args.data, args.stations)]
-    total = sum(job["estimate"]["usd"] for job in jobs)
+    towns = town_jobs(jobs)
+    total = sum(job["estimate"]["usd"] for job in [*jobs, *towns])
     if args.mode == "live" and total > args.max_usd:
         raise SystemExit(f"estimated ${total:.2f} is above --max-usd {args.max_usd:.2f}")
-    model = make_model(args.mode, args.replies)
-    labels = name_labels(args.data)
-    statuses = [process(job, model, args.out, args.today, labels) for job in jobs]
+    model = make_model(args.mode, args.replies, args.save_replies)
+    settings = {
+        "today": args.today,
+        "labels": name_labels(args.data),
+        "corrections": text_fix.load(args.out / "corrections.json"),
+        "unmatched": [],
+    }
+    statuses = [
+        process(job, model, args.out / "stations" / f"{job['station']['id']}.json", STATION_KIND, settings)
+        for job in jobs
+    ]
+    town_statuses = [
+        process(job, model, args.out / "towns" / f"{job['id']}.json", TOWN_KIND, settings) for job in towns
+    ]
     if args.prompts:
         for job in jobs:
-            write_prompt(args.prompts, job)
-    text = report(jobs, statuses, len(shown_stations(args.data)), args.mode)
+            write_prompt(args.prompts, job["station"]["id"], job)
+        for job in towns:
+            write_prompt(args.prompts, f"town-{job['id']}", job)
+    text = report(jobs, statuses, shown_counts(args.data), args.mode, (towns, town_statuses))
+    if settings["unmatched"]:
+        text += f"\nCorrections that matched nothing: {', '.join(sorted(set(settings['unmatched'])))}.\n"
     if model is not None:
         usage = model.usage
         text += f"\nMeasured usage: {usage['input_tokens']:,} input, {usage['output_tokens']:,} output tokens.\n"
@@ -254,6 +377,7 @@ def parse(argv: list[str] | None) -> argparse.Namespace:
     parser.add_argument("--out", type=Path, default=Path("data/text"))
     parser.add_argument("--mode", choices=("dry-run", "replay", "live"), default="dry-run")
     parser.add_argument("--replies", type=Path)
+    parser.add_argument("--save-replies", type=Path)
     parser.add_argument("--max-usd", type=float, default=0.5)
     parser.add_argument("--report", type=Path)
     parser.add_argument("--prompts", type=Path)

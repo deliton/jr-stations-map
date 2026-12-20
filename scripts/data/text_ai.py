@@ -5,7 +5,7 @@ import text_dates
 import text_names
 
 MODEL = "claude-haiku-5-5"
-PROMPT_VERSION = 6
+PROMPT_VERSION = 7
 EFFORT = "low"
 MAX_TOKENS = 16000
 TIMELINE_MAX = 12
@@ -62,30 +62,35 @@ COMMON_WORDS = {
 }
 REJECTED_MIN = 3
 
-REWRITE_SYSTEM = """あなたは駅案内アプリの編集者です。渡された資料（ウィキペディア日本語版の抜粋）だけを読み、\
-同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。
-
-決まり:
+COMMON_RULES = """決まり:
 - 資料に書かれていないことは一切書かない。推測・補足・一般知識の追加は禁止。
 - すべて日本語の常体で書く。です・ます調は使わない。名詞で終わる文は「である」で結ぶ（「だ」で結ばない）。
-- 主語は省略せず、そのまま読んで分かるように書く。「同社」「同年」「同駅」のように前の文を指す言葉で始めない。\
-資料の行に主語がなければ、主語はこの駅である（「北九州鉄道が開設」は「北九州鉄道の駅として開設される」）。
+- 主語は省略せず、そのまま読んで分かるように書く。「同社」「同年」「同駅」のように前の文を指す言葉で始めない。
 - quote と quotes には、根拠になる資料の文を一字一句そのまま写す（1文ずつ、改行を含めない）。\
 text に書く内容は、すべてその quote / quotes の中にあること。\
 記事の別の場所にある情報を使うなら、その文も quotes に入れる。
 - source には quote を写した資料の id（S1 など）を入れる。
 - 範囲や意味を変えない。「当駅では初めて」を「日本で初めて」のように広げない。
 - 数は資料に書かれたものだけを書く。並んだ名前を数えて「7町村」のように書かず、「〜など」と書く。
-- timeline: この駅の歴史の節目と、駅のある市区町村の成り立ち（合併・発足・改称・市制など）を古い順に最大12件。\
-市区町村の記事（S2）から入れてよいのは成り立ちの出来事だけ。\
+- timeline の year は西暦の整数で、quote の年と同じにする。\
+text は1文、60字以内で「〜が開業する」「〜となる」のような現在形で書く。\
+年の見出しの下にある月日の行を使うときは、年の見出しではなく、その月日の行を quote に写す。
+- 該当がなければ空の配列にする。
+"""
+
+REWRITE_SYSTEM = (
+    """あなたは駅案内アプリの編集者です。渡された駅の記事（ウィキペディア日本語版の抜粋）だけを読み、\
+同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。
+
+"""
+    + COMMON_RULES
+    + """- 資料の行に主語がなければ、主語はこの駅である（「北九州鉄道が開設」は「北九州鉄道の駅として開設される」）。
+- timeline: この駅の歴史の節目を古い順に最大12件。\
 路線や会社の出来事は、この駅の運営者や駅でできること（旅客・貨物・きっぷなど）が変わったときだけ入れる。\
 路線の電化・複線化、ほかの駅の出来事、道路・役所・学校の出来事は入れない。\
-駅の開業より前の出来事は、この駅について書かれていなければ入れない。\
+駅の開業より前の出来事は、この駅について書かれていなければ入れない（新駅の計画や起工は入れる）。\
 資料の行にある駅の出来事（廃止・移転・改築など）を落とさない。\
 駅で起きた出来事（火災・事故・災害・お召し列車の停車など）も駅の歴史として入れる。\
-year は西暦の整数で、quote の年と同じにする。\
-text は1文、60字以内で「〜が開業する」「〜となる」のような現在形で書く。\
-年の見出しの下にある月日の行を使うときは、年の見出しではなく、その月日の行を quote に写す。\
 JR以外の会社（私鉄・市電・地下鉄など）の出来事なら、text の初めに会社名を書く。
 - places: 資料が駅の近くにあると書いている名所（寺社、城、博物館、展望台、公園など）を最大6件。\
 学校・役所・病院・店・会社・道路・商店街は入れない。name は資料の表記どおりにし、括弧の中の別名は入れない。\
@@ -93,13 +98,25 @@ quotes には名前が書かれた文を入れる。資料がその場所を説�
 名前しか書かれていなければ text は空文字にする。
 - glossary: 資料の文がその意味を説明している語だけを最大6件。text は quotes の言葉を使った1文の説明。\
 資料が意味を説明していない語は入れない。
-- highlights: 駅のある地域と市区町村について、資料に書かれた目立つ事実（歴史・自然・文化・災害など）を最大4件。\
-駅名や駅の所在地の地名が出てくる事実を先に並べる。年表に入れた出来事は入れない。\
+- about: 駅の紹介文を2〜3文、200字以内。最初の文は「〇〇駅は、」で始める。\
+所在地は都道府県と市区町村までにし、郡・大字・字・番地は書かない。\
+quotes に根拠の文をすべて写す（文の一部を抜いて写さない）。"""
+)
+
+TOWN_SYSTEM = (
+    """あなたは駅案内アプリの編集者です。渡された市区町村の記事（ウィキペディア日本語版の抜粋）だけを読み、\
+同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。この文章は、この市区町村にあるすべての駅で共通に使います。
+
+"""
+    + COMMON_RULES
+    + """- 資料の行に主語がなければ、主語はこの市区町村である。
+- timeline: この市区町村の成り立ち（合併・分立・編入・発足・改称・市制や町制の施行など）だけを古い順に最大12件。\
+それ以外の出来事は入れない。
+- highlights: この市区町村について、資料に書かれた目立つ事実（歴史・自然・文化・災害など）を最大4件。\
+timeline に入れた出来事は入れない。\
 庁舎・役場・道路・学校・組合・工業団地・病院・マスコット・記念日などの行政や日常の出来事は入れない。\
-text は1〜2文、80字以内。資料に年があれば text に年を入れる。
-- about: 駅の紹介文を2〜3文、200字以内。所在地は都道府県と市区町村までにし、郡・大字・字・番地は書かない。\
-quotes に根拠の文をすべて写す（文の一部を抜いて写さない）。
-- 該当がなければ空の配列にする。"""
+text は1〜2文、80字以内で、過去形で書く。資料に年があれば text に年を入れる。"""
+)
 
 TRANSLATE_SYSTEM = """You translate the Japanese text of a station guide app into natural English.
 Translate only what each field says. Add nothing, drop nothing, keep every year and number as written.
@@ -160,6 +177,12 @@ REWRITE_SCHEMA = object_schema(
         "timeline": list_of({"year": {"type": "integer"}, "text": TEXT, "quote": TEXT, "source": TEXT}),
         "places": list_of({"name": TEXT, "text": TEXT, "quotes": QUOTES, "source": TEXT}),
         "glossary": list_of({"term": TEXT, "text": TEXT, "quotes": QUOTES, "source": TEXT}),
+    }
+)
+
+TOWN_SCHEMA = object_schema(
+    {
+        "timeline": list_of({"year": {"type": "integer"}, "text": TEXT, "quote": TEXT, "source": TEXT}),
         "highlights": list_of({"text": TEXT, "quotes": QUOTES, "source": TEXT}),
     }
 )
@@ -194,11 +217,19 @@ def hint_lines(candidates: list[dict]) -> str:
     return "\n".join(f"- {event['year']}: {event['text']}" for event in candidates)
 
 
-def rewrite_request(name_ja: str, sources: list[dict], candidates: list[dict]) -> dict:
-    parts = [f"駅: {name_ja}", *(source_block(source) for source in sources)]
+def content_with_hints(header: str, sources: list[dict], candidates: list[dict]) -> str:
+    parts = [header, *(source_block(source) for source in sources)]
     if candidates:
         parts.append("<rule_timeline>\n規則で抜き出した年表（参考）:\n" + hint_lines(candidates) + "\n</rule_timeline>")
-    return request(REWRITE_SYSTEM, "\n\n".join(parts), REWRITE_SCHEMA)
+    return "\n\n".join(parts)
+
+
+def rewrite_request(name_ja: str, sources: list[dict], candidates: list[dict]) -> dict:
+    return request(REWRITE_SYSTEM, content_with_hints(f"駅: {name_ja}", sources, candidates), REWRITE_SCHEMA)
+
+
+def town_request(name_ja: str, sources: list[dict], candidates: list[dict]) -> dict:
+    return request(TOWN_SYSTEM, content_with_hints(f"市区町村: {name_ja}", sources, candidates), TOWN_SCHEMA)
 
 
 def ja_payload(ja: dict) -> dict:
@@ -447,12 +478,13 @@ def validate(
     checker = Checker(sources, station_name, opened_year, full_name)
     kept: dict = {"about": None}
     dropped: list[dict] = []
-    result = result | {"about": checker.repaired("about", result["about"])}
-    problem = checker.about(result["about"])
-    if problem:
-        dropped.append({"kind": "about", "reason": problem, "item": result["about"]})
-    else:
-        kept["about"] = result["about"]
+    if result.get("about"):
+        result = result | {"about": checker.repaired("about", result["about"])}
+        problem = checker.about(result["about"])
+        if problem:
+            dropped.append({"kind": "about", "reason": problem, "item": result["about"]})
+        else:
+            kept["about"] = result["about"]
     for kind, check, limit in (
         ("timeline", checker.timeline, TIMELINE_MAX),
         ("places", checker.place, PLACES_MAX),

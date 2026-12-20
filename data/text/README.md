@@ -1,6 +1,6 @@
 # Station text
 
-One file per station in `stations/<Wikidata ID>.json`, written by `scripts/data/text_run.py`, never by hand. Japanese is the base text; English is translated from the Japanese, never written from the sources directly.
+One file per station in `stations/<Wikidata ID>.json` and one per municipality in `towns/<Wikidata ID>.json`, written by `scripts/data/text_run.py`, never by hand. Hand fixes go in `corrections.json` (below). Each station file names its municipality in `town`; every station in the same municipality shares that one town file, so the municipality is rewritten and paid for once. Japanese is the base text; English is translated from the Japanese, never written from the sources directly.
 
 ## License
 
@@ -16,7 +16,7 @@ The rest of the database (Wikidata, CC0) stays separate from this folder, so the
 
 1. **Sources.** For a station's Wikidata item, the Japanese Wikipedia article linked from it (sections 冒頭, 概要, 歴史, 年表, 駅周辺; at most 12,000 characters) and the 歴史 section of the article of the municipality the item is located in (P131; at most 6,000 characters). A ward's own article is used first; when it has no history section, the city above it is used. Notes, references and links sections are left out. Readings written in the articles as `漢字（かな）` are collected from the whole articles.
 2. **Rules, no AI.** Dated lines of the 年表 form (`1888年（明治21年）11月1日：…`, `令和元年（2019年）…`, and month lines under a year, including `3月末`) become `rule_timeline`. A line the article wraps in the middle of a sentence is joined back. `era_ok` is `false` when the 和暦 in brackets does not convert to the same year; those lines are not passed to the AI as hints. Lines from before the station opened (`opened_on` in the database) are left out unless they name the station or say 当駅, and so are municipality lines that are not about its formation (merger, split, annexation, rename, 市制・町制・村制).
-3. **Japanese rewrite (Claude Haiku 5.5, effort low).** The model reads only the sources and returns `about`, `timeline`, `places`, `glossary` and `highlights` in plain Japanese (である調), each item with the exact sentences it is based on (`quote` or `quotes`) and the source they came from. Events of other companies start with the company's name. The timeline keeps to this station and its municipality's formation: a line's or company's event only when it changed who ran the station or what it offered, nothing about other stations, roads or offices. `highlights` holds up to four notable facts about the area and the municipality (history, nature, culture, disasters), the ones that name the station's own place first. A subject the source leaves out is the station, and no text starts with 同社, 同年 or 同駅. The `about` text gives the location only down to the municipality.
+3. **Japanese rewrite (Claude Haiku 5.5, effort low).** Two kinds of call. The station call reads only the station article and returns `about`, `timeline`, `places` and `glossary`; the town call reads only the municipality article, once per municipality, and returns its `timeline` (formation only) and `highlights`. Both write plain Japanese (である調), each item with the exact sentences it is based on (`quote` or `quotes`) and the source they came from. Events of other companies start with the company's name. The station timeline keeps to this station: a line's or company's event only when it changed who ran the station or what it offered, nothing about other stations, roads or offices. The town timeline keeps to mergers, splits, renames and city or town status. `highlights` holds up to four notable facts about the municipality (history, nature, culture, disasters). A subject the source leaves out is the station, and no text starts with 同社, 同年 or 同駅. The `about` text gives the location only down to the municipality.
 4. **Checks.** An item is dropped, and listed in `dropped` with the reason, when:
    - a quote is not in that source, or is too short to be a sentence (a place may quote just its own name); a quote the model cut in the middle is first replaced by the one source sentence with the same start and end,
    - a year is not the date of the quote's line (or of the year heading above a month line),
@@ -36,10 +36,36 @@ The rest of the database (Wikidata, CC0) stays separate from this folder, so the
 
 What the checks cannot catch: a rewrite that uses the quote's own words but changes their meaning or its subject (a line "abolished" where the source says the signal station was), a scope change in English, a line or company event that does not concern the station, a glossary entry whose quote uses the term without explaining it, an English description that adds a word such as "River" to a name, and a romanized name without a macron that the model did not list. These need a person to read the output.
 
+## Hand corrections
+
+`corrections.json` is a list of fixes a person writes after reading the output. Each run applies them after the AI and the checks, and to files it keeps without a call, so a fix survives later runs. Japanese is the base: `ja` is required and `en` is its translation (`null` when there is none).
+
+```json
+[
+  {"id": "parcels-1986", "target": "<station ID>", "kind": "timeline", "match": "荷物の扱いを廃止する。", "ja": "荷物の扱いを廃止する。", "en": "Parcel handling ends.", "note": "the model wrote freight"},
+  {"id": "repeat-highlight", "target": "<town ID>", "kind": "highlights", "match": "<the exact ja text>", "drop": true},
+  {"id": "about-subject", "target": "<station ID>", "kind": "about", "ja": "<new about>", "en": "<its translation>"}
+]
+```
+
+`target` is a station or town ID, `kind` is `about`, `timeline`, `places`, `glossary` or `highlights`, and `match` is the item's whole Japanese text (not needed for `about`). A fix is applied once and its `id` is added to the file's `corrected`. When a re-run rewrites the item so `match` no longer fits, the run report lists the fix under "Corrections that matched nothing", so it can be rewritten or removed.
+
+## Weakest stations
+
+```sh
+python3 scripts/data/text_weak.py --text data/text --limit 50
+```
+
+ranks station and town files by what went wrong (no source 10, no `about` 4, each review flag 4, empty timeline 3, each Japanese item without English 1, each dropped item 1) and prints the IDs of the stations to re-run. The station text workflow adds the top 20 to its summary.
+
+## Database
+
+`scripts/data/build_db.py` loads the town files with `status` `ai` into `town`, `town_event` and `town_highlight`, and the link from each station file to its town into `station_town`. Japanese bodies are required; English bodies may be `NULL`. Station text itself is not loaded yet.
+
 ## Running
 
 ```sh
 python3 scripts/data/text_run.py --stations Q590272 --mode dry-run --report build/text-report.md --prompts build/text-prompts
 ```
 
-`--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` secret of the `anthropic-pr` environment. A live run on `main` uses the `anthropic` environment instead, which only `main` can use, so no other branch, pull request or workflow can read the production key. The `anthropic-pr` key is a separate key with a low monthly spend limit in the Anthropic Console.
+`--save-replies <folder>` keeps every raw model reply, so a later check can replay a run with `--mode replay` without paying again. `--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` secret of the `anthropic-pr` environment. A live run on `main` uses the `anthropic` environment instead, which only `main` can use, so no other branch, pull request or workflow can read the production key. The `anthropic-pr` key is a separate key with a low monthly spend limit in the Anthropic Console.
