@@ -19,9 +19,10 @@
   ],
   "features": {
     "home": {
-      "description": "Launch and the home screen",
+      "description": "Launch and the home station map",
       "sources": [
-        "JRStationsMap/ContentView.swift"
+        "JRStationsMap/ContentView.swift",
+        "JRStationsMap/Stations/**"
       ],
       "uiTests": [
         "HomeScreenUITests"
@@ -42,7 +43,9 @@
     "localization": {
       "description": "Japanese as the base language with English translations",
       "sources": [
-        "JRStationsMap/Localization/**"
+        "JRStationsMap/Localization/**",
+        "JRStationsMap/ContentView.swift",
+        "JRStationsMap/Stations/**"
       ],
       "uiTests": [
         "LocalizationUITests"
@@ -64,6 +67,8 @@
     "scripts/quality/**",
     "ruff.toml",
     ".periphery.yml",
-    ".shellcheckrc"
+    ".shellcheckrc",
+    "data/**",
+    "scripts/data/**"
   ]
 }

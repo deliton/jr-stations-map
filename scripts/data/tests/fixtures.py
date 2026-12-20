@@ -1,0 +1,167 @@
+from wikidata import ENTITY_PREFIX, OPERATORS
+
+OPERATOR_QIDS = {operator.id: f"Q{100 + index}" for index, operator in enumerate(OPERATORS)}
+
+KYOTO = {
+    "s": {"value": ENTITY_PREFIX + "Q801551"},
+    "nameJa": {"value": "京都駅"},
+    "nameEn": {"value": "Kyōto Station"},
+    "nameKana": {"value": "きょうとえき"},
+    "location": {"value": "Point(135.758767 34.985458)"},
+    "openedOn": {"value": "1877-02-06T00:00:00Z"},
+    "photo": {"value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kyoto%20Station.jpg"},
+    "commonsCategory": {"value": "Kyōto Station"},
+    "partOf": {"value": ENTITY_PREFIX + "Q801551|" + ENTITY_PREFIX + "Q5"},
+}
+
+KYOTO_CENTRAL = {
+    "s": {"value": ENTITY_PREFIX + "Q801551"},
+    "useState": {"value": ENTITY_PREFIX + "Q55654238"},
+    "useStateName": {"value": "in use"},
+    "nameJa": {"value": "京都駅"},
+    "location": {"value": "Point(135.758767 34.985458)"},
+}
+
+OLD_STOP = {
+    "s": {"value": ENTITY_PREFIX + "Q42"},
+    "partOf": {"value": ENTITY_PREFIX + "Q801551"},
+    "nameJa": {"value": "旧駅"},
+    "closedOn": {"value": "1990-01-01T00:00:00Z"},
+}
+
+
+NISHI = {
+    "s": {"value": ENTITY_PREFIX + "Q7"},
+    "nameJa": {"value": "西駅"},
+    "nameEn": {"value": "Nishi Station"},
+    "location": {"value": "Point(135.70 34.99)"},
+}
+
+HIGASHI = {
+    "s": {"value": ENTITY_PREFIX + "Q8"},
+    "nameJa": {"value": "東駅"},
+    "location": {"value": "Point(135.65 34.995)"},
+}
+
+LINE = "Q900"
+
+
+def entity(identifier: str) -> dict:
+    return {"value": ENTITY_PREFIX + identifier}
+
+
+ADJACENCY = [
+    {"s": entity("Q801551"), "adjacent": entity("Q7"), "line": entity(LINE)},
+    {"s": entity("Q7"), "adjacent": entity("Q8")},
+    {"s": entity("Q801551"), "adjacent": entity("Q8")},
+    {"s": entity("Q801551"), "adjacent": entity("Q42")},
+    {"s": entity("Q8"), "adjacent": entity("Q999")},
+]
+
+CODES = [
+    {"s": entity("Q801551"), "code": {"value": "JR-A31"}},
+    {"s": entity("Q801551"), "code": {"value": "キト"}},
+    {"s": entity("Q7"), "code": {"value": "JR-A32"}, "line": entity(LINE), "codeOperator": entity("Q103")},
+    {"s": entity("Q8"), "code": {"value": "JR-A 33"}},
+    {"s": entity("Q8"), "code": {"value": "HGS"}},
+    {"s": entity("Q8"), "code": {"value": " "}},
+]
+
+LINE_ITEM = {
+    "line": entity(LINE),
+    "nameJa": {"value": "山陽本線"},
+    "nameEn": {"value": "San'yō Main Line"},
+    "operators": {"value": ENTITY_PREFIX + "Q103|" + ENTITY_PREFIX + "Q55"},
+    "color": {"value": "0072BC"},
+    "types": {"value": ENTITY_PREFIX + "Q728937"},
+}
+
+SECTIONS = [
+    {"operator": "jr-west", "shinkansen": False, "name": "山陽線", "points": [(135.7588, 34.9855), (135.70, 34.99)]},
+    {"operator": "jr-west", "shinkansen": False, "name": "山陽線", "points": [(135.65, 34.995), (135.70, 34.99)]},
+]
+
+
+ADMIN = [
+    {
+        "s": entity("Q801551"),
+        "a1": entity("Q1"),
+        "a1Ja": {"value": "下京区"},
+        "a1En": {"value": "Shimogyō-ku"},
+        "a2Ja": {"value": "京都市"},
+        "a2En": {"value": "Kyoto"},
+        "a3Ja": {"value": "京都府"},
+        "a3En": {"value": "Kyoto Prefecture"},
+    },
+    {"s": entity("Q7"), "a1Ja": {"value": "向日市"}, "a2Ja": {"value": "京都府"}},
+]
+
+OTHER_STATIONS = [
+    {"operator": "近畿日本鉄道", "line": "京都線", "name": "京都", "point": (34.9850, 135.7590)},
+    {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.9862, 135.7596)},
+    {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (35.2, 135.7)},
+    {"operator": "阪急電鉄", "line": "京都線", "name": "大宮", "point": (34.99, 135.70)},
+]
+
+
+def west_lines(query: str) -> list[dict]:
+    if "p:P197" in query:
+        return ADJACENCY
+    if "p:P296" in query:
+        return CODES
+    return [{"s": entity(s), "line": entity(LINE)} for s in ("Q801551", "Q7", "Q8")]
+
+
+def operator_bindings() -> list[dict]:
+    return [
+        {"op": {"value": ENTITY_PREFIX + OPERATOR_QIDS[operator.id]}, "label": {"value": operator.name_ja}}
+        for operator in OPERATORS
+    ]
+
+
+def station_bindings(query: str) -> list[dict]:
+    if f"wd:{OPERATOR_QIDS['jr-west']} " in query:
+        return [KYOTO, OLD_STOP, NISHI, HIGASHI]
+    if f"wd:{OPERATOR_QIDS['jr-central']} " in query:
+        return [KYOTO_CENTRAL]
+    return []
+
+
+def commons_page() -> dict:
+    return {
+        "title": "File:Kyoto Station.jpg",
+        "imageinfo": [
+            {
+                "thumburl": "https://upload.wikimedia.org/thumb/a/ab/Kyoto_Station.jpg/960px-Kyoto_Station.jpg",
+                "width": 4000,
+                "height": 3000,
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kyoto_Station.jpg",
+                "extmetadata": {
+                    "Artist": {"value": '<a href="//commons.wikimedia.org/wiki/User:Example">Example Author</a>'},
+                    "LicenseShortName": {"value": "CC BY-SA 4.0"},
+                    "LicenseUrl": {"value": "https://creativecommons.org/licenses/by-sa/4.0"},
+                    "ImageDescription": {"value": "<p>Kyoto Station at night</p>"},
+                },
+            }
+        ],
+    }
+
+
+def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
+    if "commons" in url:
+        return {
+            "query": {
+                "normalized": [{"from": "File:Kyoto Station.jpg", "to": "File:Kyoto Station.jpg"}],
+                "pages": [commons_page()],
+            }
+        }
+    query = (data or {})["query"]
+    if "VALUES ?label" in query:
+        return {"results": {"bindings": operator_bindings()}}
+    if "VALUES ?line" in query:
+        return {"results": {"bindings": [LINE_ITEM]}}
+    if "wdt:P131" in query:
+        return {"results": {"bindings": ADMIN}}
+    if "p:P197" in query or "p:P296" in query or "wdt:P81 ?line" in query:
+        return {"results": {"bindings": west_lines(query)}}
+    return {"results": {"bindings": station_bindings(query)}}

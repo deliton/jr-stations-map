@@ -23,6 +23,23 @@ struct LocalizationTests {
         }
     }
 
+    @Test(arguments: ["Localizable", "InfoPlist"])
+    func everyKeyCarriesItsJapaneseText(catalog: String) throws {
+        for (key, entry) in try StringCatalog.load(catalog).strings {
+            let japanese = entry.localizations?["ja"]?.stringUnit
+            #expect(japanese?.state == "translated", "\(key) has no Japanese text")
+            #expect(japanese?.value.isEmpty == false, "\(key) has an empty Japanese value")
+        }
+    }
+
+    @Test func theAppShipsEveryJapaneseText() throws {
+        let bundle = try AppStrings.bundle("ja")
+        for (key, entry) in try StringCatalog.load("Localizable").strings {
+            guard let value = entry.localizations?["ja"]?.stringUnit?.value else { continue }
+            #expect(bundle.localizedString(forKey: key, value: "missing", table: nil) == value, "\(key)")
+        }
+    }
+
     @Test func theAppShipsEveryEnglishTranslation() throws {
         let bundle = try AppStrings.bundle("en")
         for (key, entry) in try StringCatalog.load("Localizable").strings {
@@ -33,8 +50,8 @@ struct LocalizationTests {
         }
     }
 
-    @Test func theAppIsDevelopedInJapaneseAndTranslatedToEnglish() {
-        #expect(Bundle.main.developmentLocalization == "ja")
+    @Test func theAppIsWrittenInJapaneseAndFallsBackToEnglish() {
+        #expect(Bundle.main.developmentLocalization == "en")
         #expect(Set(Bundle.main.localizations).isSuperset(of: ["ja", "en"]))
     }
 
@@ -65,15 +82,15 @@ struct LocalizationTests {
 struct LocalizedTextTests {
     private let kyoto = LocalizedText(japanese: "京都", english: "Kyoto")
 
-    @Test(arguments: ["en", "en_US", "en_GB", "en_JP"])
-    func englishLocalesReadTheEnglishName(identifier: String) {
+    @Test(arguments: ["en", "en_US", "en_GB", "en_JP", "fr_FR", "pt_BR", "zh_Hans_CN"])
+    func everyNonJapaneseLocaleReadsTheEnglishName(identifier: String) {
         let locale = Locale(identifier: identifier)
         #expect(kyoto.resolved(for: locale) == "Kyoto")
         #expect(kyoto.counterpart(for: locale) == "京都")
     }
 
-    @Test(arguments: ["ja", "ja_JP", "fr_FR", "pt_BR", "zh_Hans_CN"])
-    func everyOtherLocaleReadsTheJapaneseBase(identifier: String) {
+    @Test(arguments: ["ja", "ja_JP", "ja_US"])
+    func japaneseLocalesReadTheJapaneseName(identifier: String) {
         let locale = Locale(identifier: identifier)
         #expect(kyoto.resolved(for: locale) == "京都")
         #expect(kyoto.counterpart(for: locale) == "Kyoto")

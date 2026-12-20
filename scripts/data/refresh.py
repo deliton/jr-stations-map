@@ -1,0 +1,189 @@
+import argparse
+import datetime
+import os
+import sys
+from pathlib import Path
+
+import admin
+import build_db
+import commons
+import dataset
+import diff
+import lines
+import mlit
+import popular
+import romaji
+import shapes
+import transfers
+import wikidata
+import wikidata_lines
+from web import request_json
+
+COVERAGE_FIELDS = {
+    "coordinates": lambda s: s["lat"] is not None,
+    "name_en": lambda s: bool(s["name_en"]),
+    "kana": lambda s: bool(s["name_kana"]),
+    "numbers": lambda s: bool(s["station_numbers"]),
+    "telegraph": lambda s: s["telegraph_code"] is not None,
+    "opened_on": lambda s: bool(s["opened_on"]),
+    "part_of_other": lambda s: s["parent_id"] is not None,
+    "shown": lambda s: is_shown(s),
+    "prefecture": lambda s: s["prefecture_ja"] is not None,
+    "city": lambda s: s["city_ja"] is not None,
+    "romaji": lambda s: s["name_romaji"] is not None,
+}
+
+
+def is_shown(station: dict) -> bool:
+    return station["status"] == "open" and station["parent_id"] is None and station["lat"] is not None
+
+
+def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
+    rows = []
+    for station in stations:
+        photo = found.get(station["photo"] or "")
+        if photo:
+            rows.append({**photo, "owner_id": station["id"], "position": 0})
+    return rows
+
+
+def counts(stations: list[dict], with_photo: set[str], on_line: set[str], with_others: set[str]) -> dict[str, int]:
+    result = {"stations": len(stations), "open": sum(s["status"] == "open" for s in stations)}
+    for name, test in COVERAGE_FIELDS.items():
+        result[name] = sum(1 for s in stations if test(s))
+    result["photo"] = sum(1 for s in stations if s["id"] in with_photo)
+    result["shown_on_a_line"] = sum(1 for s in stations if is_shown(s) and s["id"] in on_line)
+    result["shown_with_other_lines"] = sum(1 for s in stations if is_shown(s) and s["id"] in with_others)
+    return result
+
+
+def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, int]:
+    return {
+        "lines": len(lines_of_operator),
+        "lines_in_one_piece": sum(1 for line in lines_of_operator if lines.pieces(line) == 1),
+        "lines_with_shape": sum(1 for line in lines_of_operator if line["id"] in shaped),
+        "popular_lines": sum(1 for line in lines_of_operator if line["name_kind"] == "popular"),
+    }
+
+
+def coverage(new: dict) -> dict[str, dict[str, int]]:
+    with_photo = {p["owner_id"] for p in new["photos"]}
+    with_others = {row["station"] for row in new["other_lines"]}
+    shaped = {shape["line"] for shape in new["line_shapes"]}
+    result = {}
+    for operator in [o["id"] for o in new["operators"]] + ["all"]:
+        own = [line for line in new["lines"] if operator in ("all", line["operator"])]
+        on_line = {row["station"] for line in own for row in line["stations"]}
+        stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
+        result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped)
+    return result
+
+
+def with_place(stations: list[dict], admin_rows: list[dict]) -> list[dict]:
+    places = admin.by_station(admin_rows)
+    empty = {"prefecture_ja": None, "prefecture_en": None, "city_ja": None, "city_en": None}
+    return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
+
+
+def collect(sections: list[dict], others: list[dict] = (), request=None) -> dict:
+    options = {"request": request} if request else {}
+    operators, stations = wikidata.fetch(**options)
+    qids = {operator["id"]: operator["qid"] for operator in operators}
+    raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json)
+    raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
+    stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
+    found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
+    new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
+    new["lines"], new["popular_missing"] = lines.derive(new, popular.load())
+    coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
+    new["line_shapes"] = shapes.match(new["lines"], sections, coords)
+    new["other_lines"] = transfers.other_lines(stations, list(others))
+    new["coverage"] = coverage(new)
+    return new
+
+
+def save(data_dir: Path, new: dict, today: str, edition: str) -> None:
+    for name in (*dataset.TABLES, "coverage"):
+        dataset.write(data_dir, name, new[name])
+    sources = ["wikidata", "wikimedia-commons", "mlit-n02"]
+    dataset.write(data_dir, "meta", {"fetched_on": today, "sources": sources, "mlit_edition": edition})
+
+
+def notices(coverage_counts: dict[str, dict[str, int]]) -> list[str]:
+    return [
+        f"::notice title=Wikidata {operator}::"
+        + ", ".join(f"{name} {value}" for name, value in sorted(numbers.items()))
+        for operator, numbers in coverage_counts.items()
+    ]
+
+
+def pr_body(report: str, today: str) -> str:
+    return "\n".join(
+        [
+            "## Before",
+            "",
+            "`data/` and the bundled database hold the previous monthly snapshot.",
+            "",
+            "## After",
+            "",
+            f"`data/` and the bundled database hold the Wikidata, Commons and MLIT N02 snapshot of {today}.",
+            "",
+            "## How",
+            "",
+            "Opened by the Data refresh workflow. Changes by station ID:",
+            "",
+            report.replace("## Data refresh", "").strip(),
+            "",
+            "## Verification",
+            "",
+            "- `python scripts/data/refresh.py` ran against Wikidata and Wikimedia Commons in the workflow",
+            "- the Quality gate rebuilds the database from `data/` and compares it",
+            "",
+            "## Not verified",
+            "",
+            "- the source edits themselves: review the changed stations before merging",
+            "",
+        ]
+    )
+
+
+def write_output(changed: bool) -> None:
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as output:
+            output.write(f"changed={'true' if changed else 'false'}\n")
+
+
+def refresh(data_dir: Path, database: Path, today: str, new: dict, edition: str) -> tuple[bool, str]:
+    old = dataset.load(data_dir)
+    results = {name: diff.compare(old[name], new[name]) for name in dataset.TABLES}
+    changed = any(not changes.empty for changes in results.values())
+    if changed:
+        save(data_dir, new, today, edition)
+        build_db.build(data_dir, database)
+    return changed, diff.report(old, new, results)
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--data", type=Path, default=Path("data"))
+    parser.add_argument("--database", type=Path, required=True)
+    parser.add_argument("--report", type=Path, required=True)
+    parser.add_argument("--pr-body", type=Path)
+    parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
+    args = parser.parse_args(argv)
+    edition, content = mlit.latest(int(args.today[:4]))
+    new = collect(mlit.jr_sections(content), mlit.other_stations(content))
+    changed, text = refresh(args.data, args.database, args.today, new, edition)
+    args.report.parent.mkdir(parents=True, exist_ok=True)
+    args.report.write_text(text + "\n", encoding="utf-8")
+    if args.pr_body:
+        args.pr_body.write_text(pr_body(text, args.today), encoding="utf-8")
+    print("\n".join(notices(new["coverage"])))
+    print(text)
+    write_output(changed)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
