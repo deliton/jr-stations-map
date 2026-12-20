@@ -10,6 +10,11 @@ struct StationDatabaseTests {
         span: MKCoordinateSpan(latitudeDelta: 22, longitudeDelta: 24)
     )
 
+    static let japanEast = MKCoordinateRegion(
+        center: CLLocationCoordinate2D(latitude: 43, longitude: 141.3),
+        span: MKCoordinateSpan(latitudeDelta: 0.1, longitudeDelta: 0.1)
+    )
+
     static func emptyFile() throws -> URL {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".sqlite")
         try Data().write(to: url)
@@ -19,11 +24,26 @@ struct StationDatabaseTests {
     @Test func bundledDatabaseListsTheStationsAroundKyoto() throws {
         let database = try StationDatabase.bundled()
         let area = StationArea(region: StationMapDefaults.start)
-        let page = try database.stations(in: area, limit: StationMapDefaults.limit)
+        let page = try database.stations(in: area, limit: StationMapDefaults.limit, language: .japanese)
         #expect(page.total == page.stations.count)
-        #expect(page.stations.contains { $0.title.hasPrefix("Kyoto") || $0.title.hasPrefix("Kyōto") })
+        #expect(page.stations.contains { $0.title == "京都駅" })
         let first = try #require(page.stations.first)
         #expect(abs(first.coordinate.latitude - StationMapDefaults.start.center.latitude) < 0.07)
+    }
+
+    @Test func englishTitlesAreTheTranslation() throws {
+        let database = try StationDatabase.bundled()
+        let area = StationArea(region: StationMapDefaults.start)
+        let page = try database.stations(in: area, limit: StationMapDefaults.limit, language: .english)
+        #expect(page.stations.contains { $0.title == "Kyōto Station" })
+    }
+
+    @Test func japaneseIsTheBaseLanguage() {
+        #expect(StationLanguage.preferred(["ja-JP", "en-US"]) == .japanese)
+        #expect(StationLanguage.preferred(["en-GB", "ja-JP"]) == .english)
+        #expect(StationLanguage.preferred(["pt-BR", "en-US"]) == .english)
+        #expect(StationLanguage.preferred(["pt-BR"]) == .japanese)
+        #expect(StationLanguage.preferred([]) == .japanese)
     }
 
     @Test func aCrowdedAreaReturnsOnlyTheCount() throws {

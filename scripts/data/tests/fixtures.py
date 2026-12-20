@@ -82,6 +82,28 @@ SECTIONS = [
 ]
 
 
+ADMIN = [
+    {
+        "s": entity("Q801551"),
+        "a1": entity("Q1"),
+        "a1Ja": {"value": "下京区"},
+        "a1En": {"value": "Shimogyō-ku"},
+        "a2Ja": {"value": "京都市"},
+        "a2En": {"value": "Kyoto"},
+        "a3Ja": {"value": "京都府"},
+        "a3En": {"value": "Kyoto Prefecture"},
+    },
+    {"s": entity("Q7"), "a1Ja": {"value": "向日市"}, "a2Ja": {"value": "京都府"}},
+]
+
+OTHER_STATIONS = [
+    {"operator": "近畿日本鉄道", "line": "京都線", "name": "京都", "point": (34.9850, 135.7590)},
+    {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.9862, 135.7596)},
+    {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (35.2, 135.7)},
+    {"operator": "阪急電鉄", "line": "京都線", "name": "大宮", "point": (34.99, 135.70)},
+]
+
+
 def west_lines(query: str) -> list[dict]:
     if "p:P197" in query:
         return ADJACENCY
@@ -138,6 +160,8 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
         return {"results": {"bindings": operator_bindings()}}
     if "VALUES ?line" in query:
         return {"results": {"bindings": [LINE_ITEM]}}
+    if "wdt:P131" in query:
+        return {"results": {"bindings": ADMIN}}
     if "p:P197" in query or "p:P296" in query or "wdt:P81 ?line" in query:
         return {"results": {"bindings": west_lines(query)}}
     return {"results": {"bindings": station_bindings(query)}}

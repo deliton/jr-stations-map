@@ -87,6 +87,7 @@ class CommonsTests(unittest.TestCase):
         self.assertEqual(photo["author_url"], "https://commons.wikimedia.org/wiki/User:Example")
         self.assertEqual(photo["license"], "CC BY-SA 4.0")
         self.assertEqual(photo["caption_en"], "Kyoto Station at night")
+        self.assertIsNone(photo["caption_ja"])
         self.assertTrue(photo["url_1920"].endswith("/1920px-Kyoto_Station.jpg"))
 
     def test_photos_without_license_or_author_are_dropped(self) -> None:
@@ -94,6 +95,22 @@ class CommonsTests(unittest.TestCase):
         del page["imageinfo"][0]["extmetadata"]["LicenseShortName"]
         self.assertIsNone(commons.parse_page(page))
         self.assertIsNone(commons.parse_page({"title": "File:x.jpg", "missing": True}))
+
+    def test_captions_keep_japanese_as_the_base(self) -> None:
+        both = {"ja": "<p>夜の京都駅</p>", "en": "Kyoto Station at night", "_type": "lang"}
+        self.assertEqual(commons.captions(both), ("夜の京都駅", "Kyoto Station at night"))
+        self.assertEqual(commons.captions({"en": "Kyoto Station", "_type": "lang"}), (None, "Kyoto Station"))
+        self.assertEqual(commons.captions("京都駅のホーム"), ("京都駅のホーム", None))
+        self.assertEqual(commons.captions("Platform 1"), (None, "Platform 1"))
+        self.assertEqual(commons.captions({"ja": "Toyokawa station", "_type": "lang"}), (None, "Toyokawa station"))
+        self.assertEqual(commons.captions({"ja": "Ushikubo", "en": "Ushikubo Station"}), (None, "Ushikubo Station"))
+        self.assertEqual(commons.captions(None), (None, None))
+
+    def test_multilingual_metadata_prefers_japanese(self) -> None:
+        artist = {"Artist": {"value": {"en": "Someone", "ja": "誰か", "_type": "lang"}}}
+        self.assertEqual(commons.meta(artist, "Artist"), "誰か")
+        self.assertEqual(commons.meta({"Artist": {"value": {"de": "Jemand", "_type": "lang"}}}, "Artist"), "Jemand")
+        self.assertIsNone(commons.meta({"Artist": {"value": {"_type": "lang"}}}, "Artist"))
 
     def test_small_photos_have_no_full_size_url(self) -> None:
         self.assertIsNone(commons.larger_thumb("https://x/960px-a.jpg", 1200))

@@ -2,6 +2,10 @@ import math
 import re
 from collections import Counter, defaultdict, deque
 
+import popular
+import transfers
+from geo import distance_km
+
 TOKYO = (35.681236, 139.767125)
 IN_SERVICE = ("open", "suspended")
 NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}$")
@@ -51,13 +55,6 @@ def edges_by_line(adjacency: list[dict], station_lines: list[dict]) -> dict[str,
         if len(shared) == 1:
             edges[next(iter(shared))].add(pair)
     return edges
-
-
-def distance_km(a: tuple[float, float], b: tuple[float, float]) -> float:
-    lat = math.radians((a[0] + b[0]) / 2)
-    dy = (a[0] - b[0]) * 111.32
-    dx = (a[1] - b[1]) * 111.32 * math.cos(lat)
-    return math.hypot(dx, dy)
 
 
 def detour(a: str, b: str, graph: dict[str, set[str]], coords: dict[str, tuple[float, float]]) -> float:
@@ -159,13 +156,21 @@ def components(graph: dict[str, set[str]]) -> list[set[str]]:
     return sorted(parts, key=lambda part: (-len(part), min(part)))
 
 
-def order(pairs: set[frozenset], coords: dict[str, tuple[float, float]]) -> list[dict]:
+def graph_of(pairs: set[frozenset], coords: dict[str, tuple[float, float]]) -> dict[str, set[str]]:
     graph: dict[str, set[str]] = defaultdict(set)
     for pair in pairs:
         a, b = sorted(pair)
         graph[a].add(b)
         graph[b].add(a)
     prune(graph, coords)
+    return graph
+
+
+def order(pairs: set[frozenset], coords: dict[str, tuple[float, float]]) -> list[dict]:
+    return order_graph(graph_of(pairs, coords), coords)
+
+
+def order_graph(graph: dict[str, set[str]], coords: dict[str, tuple[float, float]]) -> list[dict]:
     rows: list[dict] = []
     for index, part in enumerate(components(graph)):
         near = min(sorted(part), key=lambda n: distance_km(coords[n], TOKYO))
@@ -205,7 +210,7 @@ def kind(item: dict) -> str:
     return "shinkansen" if SHINKANSEN in (item.get("name_ja") or "") else "conventional"
 
 
-def derive(data: dict) -> list[dict]:
+def derive(data: dict, definitions: list[dict] = ()) -> tuple[list[dict], list[dict]]:
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
     codes = station_codes(data["codes"])
@@ -217,24 +222,88 @@ def derive(data: dict) -> list[dict]:
     items = {item["id"]: item for item in data["line_items"]}
     station_ops = {sid: s["operators"] for sid, s in stations.items()}
     lines = []
+    graphs = {}
     for line_id in sorted(edges, key=lambda q: int(q[1:])):
         item = items.get(line_id)
         for operator, pairs in sorted(by_operator(edges[line_id], station_ops).items()):
+            graph = graph_of(pairs, coords)
+            graphs[(line_id, operator)] = graph
             if item:
-                lines.append(line_record(item, operator, order(pairs, coords), codes))
-    return lines
+                line = line_record(item, operator, order_graph(graph, coords), codes)
+                lines.append({**line, "loop": is_loop(line, graph)})
+    lines, missing = popular.apply(lines, definitions, popular.Network(graphs, coords, codes, items))
+    return with_towards(under_parents(lines, stations, usable), stations), missing
+
+
+def is_loop(line: dict, graph: dict[str, set[str]]) -> bool:
+    main = [row["station"] for row in line["stations"] if row["branch"] is None]
+    return len(main) > 2 and main[-1] in graph[main[0]]
+
+
+def end_names(station: dict) -> dict[str, str | None]:
+    return {
+        "ja": transfers.base_name(station["name_ja"]) or None,
+        "en": transfers.base_name_en(station["name_en"]) or None,
+    }
+
+
+def with_towards(lines: list[dict], stations: dict[str, dict]) -> list[dict]:
+    result = []
+    for line in lines:
+        main = [row["station"] for row in line["stations"] if row["branch"] is None]
+        ends = {"toward_start_ja": None, "toward_start_en": None, "toward_end_ja": None, "toward_end_en": None}
+        if main and not line["loop"]:
+            first, last = end_names(stations[main[0]]), end_names(stations[main[-1]])
+            ends = {
+                "toward_start_ja": first["ja"],
+                "toward_start_en": first["en"],
+                "toward_end_ja": last["ja"],
+                "toward_end_en": last["en"],
+            }
+        result.append({**line, **ends})
+    return result
+
+
+def under_parents(lines: list[dict], stations: dict[str, dict], usable: set[str]) -> list[dict]:
+    parent_of = {sid: s["parent_id"] for sid, s in stations.items() if s["parent_id"] in usable and sid in usable}
+    return [{**line, **moved(line, parent_of)} for line in lines]
+
+
+def moved(line: dict, parent_of: dict[str, str]) -> dict:
+    rows = []
+    seen = set()
+    for row in line["stations"]:
+        station = parent_of.get(row["station"], row["station"])
+        if station in seen:
+            continue
+        seen.add(station)
+        branch = parent_of.get(row["branch"], row["branch"])
+        rows.append({**row, "station": station, "branch": branch, "seq": len(rows) + 1})
+    sections = [
+        {
+            **section,
+            "from": parent_of.get(section["from"], section["from"]),
+            "to": parent_of.get(section["to"], section["to"]),
+        }
+        for section in line["sections"]
+    ]
+    return {"stations": rows, "sections": sections}
 
 
 def line_record(item: dict, operator: str, ordered: list[dict], codes: dict[str, dict]) -> dict:
     numbers_for(ordered, codes, kind(item) == "shinkansen")
+    name_ja = item["name_ja"] or item["id"]
     return {
         "id": f"{item['id']}-{operator}",
         "qid": item["id"],
         "operator": operator,
-        "name_ja": item["name_ja"] or item["name_en"] or item["id"],
-        "name_en": item["name_en"] or item["name_ja"] or item["id"],
+        "name_ja": name_ja,
+        "name_en": item["name_en"],
+        "name_kind": "official",
+        "official_ja": name_ja,
         "kind": kind(item),
         "color": item["color"],
+        "sections": [],
         "stations": ordered,
     }
 

@@ -4,7 +4,7 @@ CREATE TABLE operator (
     id TEXT PRIMARY KEY,
     qid TEXT NOT NULL UNIQUE,
     name_ja TEXT NOT NULL,
-    name_en TEXT NOT NULL,
+    name_en TEXT,
     is_jr INTEGER NOT NULL DEFAULT 1
 );
 
@@ -16,7 +16,8 @@ CREATE TABLE station (
     name_romaji TEXT,
     lat REAL,
     lon REAL,
-    prefecture TEXT,
+    prefecture_ja TEXT,
+    prefecture_en TEXT,
     city_ja TEXT,
     city_en TEXT,
     station_numbers TEXT,
@@ -24,8 +25,8 @@ CREATE TABLE station (
     other_codes TEXT,
     opened_on TEXT,
     building_year INTEGER,
-    about_en TEXT,
     about_ja TEXT,
+    about_en TEXT,
     commons_category TEXT,
     apple_place_id TEXT,
     parent_id TEXT REFERENCES station (id),
@@ -46,14 +47,18 @@ CREATE TABLE station_operator (
 CREATE TABLE line (
     id TEXT PRIMARY KEY,
     operator_id TEXT NOT NULL REFERENCES operator (id),
+    name_kind TEXT NOT NULL CHECK (name_kind IN ('official', 'popular')),
     official_line_ja TEXT,
     name_ja TEXT NOT NULL,
-    name_en TEXT NOT NULL,
+    name_en TEXT,
     kind TEXT NOT NULL CHECK (kind IN ('conventional', 'shinkansen')),
     color TEXT,
     symbol TEXT,
+    dest_ja TEXT,
     dest_en TEXT,
+    toward_start_ja TEXT,
     toward_start_en TEXT,
+    toward_end_ja TEXT,
     toward_end_en TEXT,
     qid TEXT
 );
@@ -68,6 +73,15 @@ CREATE TABLE line_station (
 );
 
 CREATE INDEX line_station_by_station ON line_station (station_id);
+
+CREATE TABLE line_section (
+    line_id TEXT NOT NULL REFERENCES line (id),
+    seq INTEGER NOT NULL,
+    official_line_id TEXT NOT NULL,
+    from_station_id TEXT NOT NULL REFERENCES station (id),
+    to_station_id TEXT NOT NULL REFERENCES station (id),
+    PRIMARY KEY (line_id, seq)
+);
 
 CREATE TABLE line_shape (
     line_id TEXT NOT NULL REFERENCES line (id),
@@ -90,7 +104,7 @@ CREATE TABLE station_other_line (
 CREATE TABLE place (
     id TEXT PRIMARY KEY,
     category TEXT NOT NULL,
-    name_ja TEXT,
+    name_ja TEXT NOT NULL,
     name_en TEXT,
     name_formal TEXT,
     lat REAL NOT NULL,
@@ -98,11 +112,16 @@ CREATE TABLE place (
     founded TEXT,
     height_m REAL,
     heritage TEXT,
+    summary_ja TEXT,
     summary_en TEXT,
-    history_md TEXT,
-    hours_text TEXT,
-    admission_text TEXT,
-    notes_md TEXT,
+    history_ja_md TEXT,
+    history_en_md TEXT,
+    hours_ja TEXT,
+    hours_en TEXT,
+    admission_ja TEXT,
+    admission_en TEXT,
+    notes_ja_md TEXT,
+    notes_en_md TEXT,
     apple_place_id TEXT,
     osm_id TEXT,
     qid TEXT,
@@ -126,6 +145,7 @@ CREATE TABLE photo (
     owner_type TEXT NOT NULL CHECK (owner_type IN ('station', 'place')),
     owner_id TEXT NOT NULL,
     position INTEGER NOT NULL,
+    caption_ja TEXT,
     caption_en TEXT,
     url_960 TEXT NOT NULL,
     url_1920 TEXT,
@@ -142,7 +162,9 @@ CREATE TABLE photo (
 
 CREATE TABLE story (
     id TEXT PRIMARY KEY,
-    title_en TEXT NOT NULL,
+    title_ja TEXT NOT NULL,
+    title_en TEXT,
+    intro_ja TEXT,
     intro_en TEXT
 );
 
@@ -150,14 +172,16 @@ CREATE TABLE story_event (
     story_id TEXT NOT NULL REFERENCES story (id),
     year_text TEXT NOT NULL,
     sort_year INTEGER NOT NULL,
-    body_en TEXT NOT NULL
+    body_ja TEXT NOT NULL,
+    body_en TEXT
 );
 
 CREATE TABLE glossary_term (
     story_id TEXT NOT NULL REFERENCES story (id),
-    term_en TEXT NOT NULL,
-    term_ja TEXT,
-    explanation_en TEXT NOT NULL
+    term_ja TEXT NOT NULL,
+    term_en TEXT,
+    explanation_ja TEXT NOT NULL,
+    explanation_en TEXT
 );
 
 CREATE TABLE dataset_meta (
