@@ -1,10 +1,11 @@
 {
  "station_id": "Q801046",
  "name_ja": "京都駅",
+ "town": "Q1077022",
  "generated_on": "2026-12-20",
  "status": "ai",
  "model": "claude-haiku-5-5",
- "prompt_version": 2,
+ "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
   "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
@@ -37,36 +38,10 @@
     "駅周辺 / 八条口"
    ],
    "chars": 10048
-  },
-  {
-   "id": "S2",
-   "site": "ja.wikipedia.org",
-   "title": "京都市",
-   "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%B8%82",
-   "revision": 112220811,
-   "revision_time": "2026-12-20T03:38:37Z",
-   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%AC%E9%83%BD%E5%B8%82&action=history",
-   "license": "CC BY-SA 4.0",
-   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
-   "sections": [
-    "歴史 / 先史・古代",
-    "歴史 / 中世・近世",
-    "歴史 / 近代・現代"
-   ],
-   "chars": 1964
   }
  ],
+ "review": [],
  "rule_timeline": [
-  {
-   "year": 1876,
-   "month": 9,
-   "day": 5,
-   "era": "明治9年",
-   "era_ok": true,
-   "text": "大宮通仮停車場(現在の京都貨物駅付近) - 向日町駅間の官設鉄道が仮開業。",
-   "quote": "1876年（明治9年）9月5日：大宮通仮停車場（現在の京都貨物駅付近） - 向日町駅間の官設鉄道が仮開業。",
-   "source": "S1"
-  },
   {
    "year": 1877,
    "month": 2,
@@ -1049,101 +1024,120 @@
   }
  ],
  "about": {
-  "ja": "京都駅は、京都府京都市下京区にあるJR西日本・JR東海・近鉄・京都市営地下鉄の駅である。東海道新幹線の全列車が停車し、京都府内では唯一の新幹線停車駅である。京都市の玄関口であり、観光の拠点となっているターミナル駅である。",
-  "en": null,
+  "ja": "京都駅は、京都府京都市下京区にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）・京都市交通局（京都市営地下鉄）の駅である。京都府内では唯一の新幹線停車駅である。京都市の玄関口であり、観光の拠点となっているターミナル駅である。",
+  "en": "Kyōto Station is in Shimogyō Ward, Kyoto, Kyoto Prefecture. It is a station of JR West, JR Central, a private railway company (Kintetsu), and the Kyoto City Transportation Bureau (Kyoto City Subway). It is the only Shinkansen stop in Kyoto Prefecture. It is the gateway to Kyoto City and a terminal station serving as a base for sightseeing.",
   "quotes": [
    "京都駅（きょうとえき）は、京都府京都市下京区にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）・京都市交通局（京都市営地下鉄）の駅。",
-   "東海道新幹線の全列車が停車するほか、JR西日本は寝台特急「サンライズ出雲」「サンライズ瀬戸」を除く全列車が停車し、北陸・山陰・関西空港・南紀（和歌山）・中部方面、近鉄は難波・奈良・橿原神宮・伊勢志摩方面など、各地を結ぶ特急列車が発着する。",
-   "京都府内では唯一の新幹線停車駅である。京都市の玄関口であり、観光の拠点となっているターミナル駅である。"
+   "京都府内では唯一の新幹線停車駅である。",
+   "京都市の玄関口であり、観光の拠点となっているターミナル駅である。"
   ]
  },
  "timeline": [
   {
    "year": 1877,
-   "ja": "京都停車場（京都駅）が開業する。",
-   "en": "京都停車場（京都駅）opens.",
+   "ja": "京都停車場として開業する。大宮通仮停車場は廃止となる。",
+   "en": null,
    "quote": "2月5日：京都停車場（京都駅）が開業。これに伴い大宮通仮停車場を廃止。明治天皇を迎えて鉄道開業式を挙行。",
    "source": "S1"
   },
   {
-   "year": 1895,
-   "ja": "奈良鉄道（現在の奈良線）が当駅 - 伏見駅間を開業させて乗り入れる。",
-   "en": "The Nara Railway (present-day Nara Line) opens the section between this station and 伏見駅 and runs trains into it.",
-   "quote": "1895年（明治28年）9月5日：奈良鉄道（現在の奈良線）が当駅 - 伏見駅間を開業させて乗り入れ。",
-   "source": "S1"
-  },
-  {
-   "year": 1897,
-   "ja": "京都鉄道（現在の山陰本線）が大宮駅（のちに廃止）から延伸して当駅に乗り入れる。",
-   "en": "The Kyoto Railway (present-day San'in Main Line) extends from 大宮駅 (later abolished) and runs trains into this station.",
-   "quote": "11月16日：京都鉄道（現在の山陰本線）が大宮駅（のちに廃止）から延伸して当駅に乗り入れ。",
-   "source": "S1"
-  },
-  {
-   "year": 1912,
-   "ja": "京都市電烏丸線が開業する。",
-   "en": "京都市電烏丸線 opens.",
-   "quote": "1912年（明治45年）6月11日：京都市電烏丸線が開業。",
-   "source": "S1"
-  },
-  {
    "year": 1914,
-   "ja": "2代目駅舎の使用が開始される。",
-   "en": "The 2代目駅舎 starts to be used.",
+   "ja": "2代目駅舎の使用を開始する。",
+   "en": "The second station building comes into use.",
    "quote": "1914年（大正3年）8月15日：2代目駅舎の使用を開始。木造ルネサンス様式の建物で豪華な貴賓室を備えていた。最終的に1915年10月完成。",
    "source": "S1"
   },
   {
-   "year": 1921,
-   "ja": "新逢坂山トンネルの完成により、馬場駅（現在の膳所駅）- 当駅間が新線に切り替わる。",
-   "en": "With the completion of the 新逢坂山トンネル, the section between 馬場駅 (present-day Zeze Station) and this station switches to a new line.",
-   "quote": "1921年（大正10年）8月1日：新逢坂山トンネルの完成により、馬場駅（現在の膳所駅） - 当駅間を新線に切り替える。",
-   "source": "S1"
-  },
-  {
-   "year": 1928,
-   "ja": "奈良電気鉄道が当駅 - 桃山御陵前駅間を開業させた際に、仮設駅として設置される。",
-   "en": "When 奈良電気鉄道 opens the section between this station and 桃山御陵前駅, a temporary station is set up here.",
-   "quote": "1928年（昭和3年）11月15日：奈良電気鉄道が当駅 - 桃山御陵前駅間を開業させた際に仮設駅として設置。",
-   "source": "S1"
-  },
-  {
    "year": 1950,
-   "ja": "駅構内の食堂からアイロンの不始末により出火し、駅舎が全焼する。",
-   "en": "A fire breaks out from the station's cafeteria due to a careless iron, and the station building burns down completely.",
+   "ja": "駅構内の食堂からの出火により駅舎が全焼する。",
+   "en": "A fire from a cafeteria inside the station destroys the station building.",
    "quote": "1950年（昭和25年）11月18日：駅構内の食堂からアイロンの不始末により出火し、駅舎が全焼。",
    "source": "S1"
   },
   {
    "year": 1952,
-   "ja": "3代目駅舎が完成し、使用が開始される。",
-   "en": "The 3代目駅舎 is completed and starts to be used.",
+   "ja": "3代目駅舎が完成し、使用を開始する。",
+   "en": "The third station building is completed and comes into use.",
    "quote": "1952年（昭和27年）5月27日：3代目駅舎が完成し、使用を開始。",
    "source": "S1"
   },
   {
    "year": 1964,
    "ja": "東海道新幹線の京都駅が開業する。",
-   "en": "The Kyōto Station of the Tōkaidō Shinkansen opens.",
+   "en": "Kyōto Station on the Tōkaidō Shinkansen opens.",
    "quote": "1964年（昭和39年）10月1日：東海道新幹線の京都駅が開業。",
    "source": "S1"
   },
   {
    "year": 1981,
-   "ja": "京都市営地下鉄烏丸線の当駅 - 北大路駅間の開通と同時に地下鉄京都駅が開業する。",
-   "en": "With the opening of the section between this station and 北大路駅 on the Kyōto Municipal Subway Karasuma Line, 地下鉄京都駅 opens.",
+   "ja": "京都市営地下鉄の地下鉄京都駅が開業する。",
+   "en": "The subway Kyōto Station of the Kyoto City Subway opens.",
    "quote": "1981年（昭和56年）5月29日：京都市営地下鉄烏丸線の当駅 - 北大路駅間の開通と同時に地下鉄京都駅が開業。",
    "source": "S1"
   },
   {
    "year": 1987,
-   "ja": "国鉄分割民営化に伴い、新幹線部分はJR東海、在来線部分はJR西日本が継承する。",
-   "en": "With the privatization of JNR, the Shinkansen section is taken over by JR Central, and the conventional line section is taken over by JR West.",
+   "ja": "新幹線部分は東海旅客鉄道が、在来線部分は西日本旅客鉄道が継承する。",
+   "en": "The Shinkansen section is taken over by JR Central, and the conventional line section by JR West.",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、新幹線部分を東海旅客鉄道（JR東海）、在来線部分を西日本旅客鉄道（JR西日本）が継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "京都駅ビルが全面開業する。",
+   "en": "The station building complex fully opens.",
+   "quote": "9月11日：京都駅ビルが全面開業。ジェイアール京都伊勢丹が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "当駅を始発・終着とする特急の運行が開始される。",
+   "en": "Limited express services starting and terminating at this station begin.",
+   "quote": "2020年（令和2年）9月11日：当駅を始発・終着とする特急「WEST EXPRESS 銀河」の運行を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "近畿日本鉄道の始発の橿原神宮前行き普通電車が駅構内で脱線事故を起こす。",
+   "en": "A first-of-the-day local train of Kintetsu bound for a station near a major shrine derails inside the station.",
+   "quote": "2026年（令和8年）6月29日：駅構内で始発の橿原神宮前行き普通電車の脱線事故が発生する。",
    "source": "S1"
   }
  ],
  "places": [
+  {
+   "name_ja": "東寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "東寺真言宗の総本山である。",
+   "en": "It is the head temple of the Shingon Esoteric Buddhist sect.",
+   "quotes": [
+    "東寺（教王護国寺） - 東寺真言宗の総本山。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "西本願寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "浄土真宗本願寺派の本山である。",
+   "en": "It is the head temple of the Hongwanji branch of the Pure Land True Sect.",
+   "quotes": [
+    "西本願寺（龍谷山本願寺） - 浄土真宗本願寺派の本山。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "東本願寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "真宗大谷派の本山である。",
+   "en": null,
+   "quotes": [
+    "東本願寺（真宗本廟） - 真宗大谷派の本山。"
+   ],
+   "source": "S1"
+  },
   {
    "name_ja": "京都タワー",
    "reading": null,
@@ -1156,77 +1150,29 @@
    "source": "S1"
   },
   {
-   "name_ja": "西本願寺（龍谷山本願寺）",
+   "name_ja": "美術館「えき」KYOTO",
    "reading": null,
    "name_en": null,
-   "ja": "浄土真宗本願寺派の本山。",
-   "en": "Head temple of the 浄土真宗本願寺派.",
+   "ja": "",
+   "en": "",
    "quotes": [
-    "西本願寺（龍谷山本願寺） - 浄土真宗本願寺派の本山。"
-   ],
-   "source": "S1"
-  },
-  {
-   "name_ja": "東本願寺（真宗本廟）",
-   "reading": null,
-   "name_en": null,
-   "ja": "真宗大谷派の本山。",
-   "en": "Head temple of the 真宗大谷派.",
-   "quotes": [
-    "東本願寺（真宗本廟） - 真宗大谷派の本山。"
-   ],
-   "source": "S1"
-  },
-  {
-   "name_ja": "東寺（教王護国寺）",
-   "reading": null,
-   "name_en": null,
-   "ja": "東寺真言宗の総本山。",
-   "en": "Head temple of the 東寺真言宗.",
-   "quotes": [
-    "東寺（教王護国寺） - 東寺真言宗の総本山。"
+    "美術館「えき」KYOTO"
    ],
    "source": "S1"
   }
  ],
- "glossary": [
-  {
-   "term_ja": "超特急",
-   "reading": null,
-   "term_en": "superexpress",
-   "ja": "新幹線の速達種別である超特急（ひかり号）は、京都駅を通過する計画だった。",
-   "en": "The superexpress (ひかり号), a Shinkansen service category, was planned to pass through Kyōto Station.",
-   "quotes": [
-    "また、新幹線の速達種別である超特急（ひかり号）は京都駅を通過する計画だったが、京都市長高山義三、京都市会、京都商工会議所など政財界は停車させるよう強く陳情した。"
-   ],
-   "source": "S1"
-  }
- ],
+ "glossary": [],
  "dropped": [
   {
    "kind": "timeline",
-   "reason": "quote not in source",
-   "item": {
-    "year": 1997,
-    "text": "4代目駅舎となる京都駅ビルが完成し、供用が開始される。",
-    "quote": "1997年（平成9年）7月12日：4代目駅舎となる新・京都駅ビルが完成。駅部分の供用が開始される。",
-    "source": "S1"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "over the limit",
-   "item": {
-    "year": 2026,
-    "text": "駅構内で始発の橿原神宮前行き普通電車の脱線事故が発生する。",
-    "quote": "2026年（令和8年）6月29日：駅構内で始発の橿原神宮前行き普通電車の脱線事故が発生する。",
-    "source": "S1"
-   }
-  },
-  {
-   "kind": "about",
    "reason": "romanized name not from a source reading",
-   "item": "Kyōto Station is a station in Shimogyō Ward, Kyōto, Kyōto Prefecture, operated by JR West, JR Central, Kintetsu, and the Kyōto Municipal Subway. All Tōkaidō Shinkansen trains stop here, and it is the only Shinkansen stop in Kyōto Prefecture. It is the gateway to Kyōto shi and a terminal station that serves as a base for sightseeing."
+   "item": "Kyōto Station opens under its original name. A temporary station on Ōmiya Avenue is abolished."
+  },
+  {
+   "kind": "places",
+   "reason": "romanized name not from a source reading",
+   "item": "It is the head temple of the Ōtani branch of the True Pure Land sect."
   }
- ]
+ ],
+ "corrected": []
 }
