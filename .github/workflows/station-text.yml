@@ -1,0 +1,117 @@
+name: Station text
+
+on:
+  workflow_dispatch:
+    inputs:
+      stations:
+        description: Wikidata IDs of shown stations, separated by spaces (empty for all)
+        default: Q590272 Q1155118 Q801046 Q1151274
+      mode:
+        description: dry-run fetches sources and applies the rules only; live also calls Claude Haiku 5.5
+        type: choice
+        options: [dry-run, live]
+        default: dry-run
+      max_usd:
+        description: Live mode stops before any call when the estimate is above this
+        default: "0.50"
+  pull_request:
+    types: [labeled]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: station-text-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: false
+
+env:
+  SAMPLE_STATIONS: Q590272 Q1155118 Q801046 Q1151274
+
+jobs:
+  text:
+    name: Fetch Wikipedia text, extract and rewrite
+    if: >-
+      github.event_name != 'pull_request' ||
+      ((github.event.label.name == 'text:sample' || github.event.label.name == 'text:live') &&
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Choose stations and mode
+        id: choice
+        env:
+          EVENT: ${{ github.event_name }}
+          LABEL: ${{ github.event.label.name }}
+          INPUT_STATIONS: ${{ inputs.stations }}
+          INPUT_MODE: ${{ inputs.mode }}
+          INPUT_MAX_USD: ${{ inputs.max_usd }}
+        run: |
+          if [ "$EVENT" = "pull_request" ]; then
+            stations="$SAMPLE_STATIONS"
+            mode="dry-run"
+            [ "$LABEL" = "text:live" ] && mode="live"
+            max_usd="0.50"
+          else
+            stations="$INPUT_STATIONS"
+            mode="$INPUT_MODE"
+            max_usd="$INPUT_MAX_USD"
+          fi
+          {
+            echo "stations=$stations"
+            echo "mode=$mode"
+            echo "max_usd=$max_usd"
+          } >> "$GITHUB_OUTPUT"
+      - name: Install the Anthropic SDK
+        if: steps.choice.outputs.mode == 'live'
+        run: pip install -r scripts/data/requirements-text.txt
+      - name: Fetch, extract and rewrite
+        env:
+          STATIONS: ${{ steps.choice.outputs.stations }}
+          MODE: ${{ steps.choice.outputs.mode }}
+          MAX_USD: ${{ steps.choice.outputs.max_usd }}
+          ANTHROPIC_API_KEY: ${{ steps.choice.outputs.mode == 'live' && secrets.ANTHROPIC_API_KEY || '' }}
+        run: |
+          mkdir -p build
+          read -r -a ids <<< "$STATIONS"
+          python scripts/data/text_run.py --data data --out data/text --mode "$MODE" --max-usd "$MAX_USD" \
+            --report build/text-report.md --prompts build/text-prompts --stations "${ids[@]}"
+          cat build/text-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit to the branch
+        env:
+          BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
+          MODE: ${{ steps.choice.outputs.mode }}
+        run: |
+          git add data/text
+          if git diff --cached --quiet; then
+            echo "Nothing changed in data/text." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh station text from Japanese Wikipedia ($MODE)"
+          git push origin "HEAD:$BRANCH"
+      - name: Remove the label
+        if: always() && github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          LABEL: ${{ github.event.label.name }}
+        run: gh api -X DELETE "repos/$REPO/issues/$PR/labels/${LABEL/:/%3A}" || true
+      - name: Upload the report and prompts
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: station-text
+          path: build/
+          if-no-files-found: ignore
+          retention-days: 30

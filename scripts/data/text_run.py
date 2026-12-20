@@ -1,0 +1,208 @@
+import argparse
+import datetime
+import json
+import sys
+from pathlib import Path
+
+import text_ai
+import text_dates
+import text_model
+import text_sources
+
+NOTICE = {
+    "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+    "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0).",
+}
+TRANSLATION_INPUT_TOKENS = 1500
+
+
+def shown_stations(data_dir: Path) -> list[dict]:
+    stations = json.loads((data_dir / "stations.json").read_text(encoding="utf-8"))
+    return [s for s in stations if s["status"] == "open" and not s.get("parent_id") and s.get("lat") is not None]
+
+
+def pick(data_dir: Path, ids: list[str] | None) -> list[dict]:
+    stations = shown_stations(data_dir)
+    if not ids:
+        return stations
+    by_id = {station["id"]: station for station in stations}
+    missing = [qid for qid in ids if qid not in by_id]
+    if missing:
+        raise SystemExit(f"not a shown station: {', '.join(missing)}")
+    return [by_id[qid] for qid in ids]
+
+
+def rule_timeline(sources: list[dict]) -> list[dict]:
+    events = [event | {"source": source["id"]} for source in sources for event in text_dates.chronology(source["text"])]
+    return sorted(events, key=text_dates.sort_date)
+
+
+def prepare(station: dict, request) -> dict:
+    sources = text_sources.collect(station["id"], request)
+    rules = rule_timeline(sources)
+    trusted = [event for event in rules if event["era_ok"] is not False]
+    rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
+    return {
+        "station": station,
+        "sources": sources,
+        "rules": rules,
+        "rewrite": rewrite,
+        "estimate": text_model.estimate(rewrite, TRANSLATION_INPUT_TOKENS),
+    }
+
+
+def base_record(job: dict, today: str, status: str) -> dict:
+    return {
+        "station_id": job["station"]["id"],
+        "name_ja": job["station"]["name_ja"],
+        "generated_on": today,
+        "status": status,
+        "model": None,
+        "notice": NOTICE,
+        "sources": [
+            {key: value for key, value in s.items() if key != "text"} | {"chars": len(s["text"])}
+            for s in job["sources"]
+        ],
+        "rule_timeline": job["rules"],
+        "about": None,
+        "timeline": [],
+        "places": [],
+        "glossary": [],
+        "dropped": [],
+    }
+
+
+def unchanged(previous: dict | None, job: dict) -> bool:
+    if not previous or previous.get("status") != "ai":
+        return False
+    old = [(s["title"], s["revision"]) for s in previous["sources"]]
+    return old == [(s["title"], s["revision"]) for s in job["sources"]]
+
+
+def rewrite(job: dict, model, today: str) -> dict:
+    qid = job["station"]["id"]
+    if not job["sources"]:
+        return base_record(job, today, "no-source")
+    ja, dropped = text_ai.validate(model.complete(f"{qid}-ja", job["rewrite"]), job["sources"])
+    en = model.complete(f"{qid}-en", text_ai.translate_request(ja))
+    problem = text_ai.translation_problem(ja, en)
+    record = base_record(job, today, "rejected" if problem else "ai")
+    record["model"] = text_ai.MODEL
+    record["dropped"] = dropped
+    if problem:
+        record["dropped"].append({"kind": "translation", "reason": problem, "item": en})
+        return record
+    return record | text_ai.merge(ja, en)
+
+
+def read_json(path: Path) -> dict | None:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+def write_json(path: Path, value: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def write_prompt(folder: Path, job: dict) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    request = job["rewrite"]
+    text = f"# system\n{request['system']}\n\n# user\n{request['messages'][0]['content']}\n"
+    (folder / f"{job['station']['id']}.txt").write_text(text, encoding="utf-8")
+
+
+def report_row(job: dict, status: str) -> str:
+    sources = ", ".join(f"{s['id']} {s['title']} (rev {s['revision']}, {len(s['text'])} chars)" for s in job["sources"])
+    rules = job["rules"]
+    mismatches = sum(1 for event in rules if event["era_ok"] is False)
+    cost = job["estimate"]
+    return (
+        f"| {job['station']['name_ja']} ({job['station']['id']}) | {sources or 'none'} | {len(rules)} "
+        f"| {mismatches} | {cost['input_tokens']:,} | ${cost['usd']:.4f} | {status} |"
+    )
+
+
+def report(jobs: list[dict], statuses: list[str], shown: int, mode: str) -> str:
+    total = sum(job["estimate"]["usd"] for job in jobs)
+    average = total / len(jobs) if jobs else 0.0
+    lines = [
+        f"## Station text ({mode})",
+        "",
+        "| Station | Sources | Rule events | Era mismatches | Est. input tokens | Est. cost | Status |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
+        *(report_row(job, status) for job, status in zip(jobs, statuses, strict=True)),
+        "",
+        f"Estimated cost for these {len(jobs)} stations: ${total:.4f}.",
+        f"Same average over all {shown:,} shown stations: ${average * shown:.2f} (estimate, not measured).",
+    ]
+    return "\n".join(lines) + "\n"
+
+
+def make_model(mode: str, replies: Path | None):
+    if mode == "live":
+        return text_model.LiveModel()
+    if mode == "replay":
+        if replies is None:
+            raise SystemExit("--replies is required with --mode replay")
+        return text_model.ReplayModel(replies)
+    return None
+
+
+def process(job: dict, model, out: Path, today: str) -> str:
+    path = out / "stations" / f"{job['station']['id']}.json"
+    previous = read_json(path)
+    if model is not None and unchanged(previous, job):
+        return "unchanged"
+    if model is None:
+        if previous and previous.get("status") == "ai":
+            return "kept"
+        record = base_record(job, today, "dry-run")
+    else:
+        record = rewrite(job, model, today)
+    write_json(path, record)
+    return record["status"]
+
+
+def run(args: argparse.Namespace, request=None) -> int:
+    fetch = request or text_sources.request_json
+    jobs = [prepare(station, fetch) for station in pick(args.data, args.stations)]
+    total = sum(job["estimate"]["usd"] for job in jobs)
+    if args.mode == "live" and total > args.max_usd:
+        raise SystemExit(f"estimated ${total:.2f} is above --max-usd {args.max_usd:.2f}")
+    model = make_model(args.mode, args.replies)
+    statuses = [process(job, model, args.out, args.today) for job in jobs]
+    if args.prompts:
+        for job in jobs:
+            write_prompt(args.prompts, job)
+    text = report(jobs, statuses, len(shown_stations(args.data)), args.mode)
+    if model is not None:
+        usage = model.usage
+        text += f"\nMeasured usage: {usage['input_tokens']:,} input, {usage['output_tokens']:,} output tokens.\n"
+    if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
+        args.report.write_text(text, encoding="utf-8")
+    else:
+        print(text)
+    return 0
+
+
+def parse(argv: list[str] | None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--stations", nargs="*")
+    parser.add_argument("--data", type=Path, default=Path("data"))
+    parser.add_argument("--out", type=Path, default=Path("data/text"))
+    parser.add_argument("--mode", choices=("dry-run", "replay", "live"), default="dry-run")
+    parser.add_argument("--replies", type=Path)
+    parser.add_argument("--max-usd", type=float, default=0.5)
+    parser.add_argument("--report", type=Path)
+    parser.add_argument("--prompts", type=Path)
+    parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
+    return parser.parse_args(argv)
+
+
+def main(argv: list[str] | None = None) -> int:
+    return run(parse(argv))
+
+
+if __name__ == "__main__":
+    sys.exit(main())
