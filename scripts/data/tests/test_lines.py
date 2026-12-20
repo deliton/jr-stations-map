@@ -10,6 +10,7 @@ import mlit
 import popular
 import romaji
 import shapes
+import track
 import transfers
 import wikidata_lines
 
@@ -462,3 +463,120 @@ class WikidataLinesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def track_station(sid: str, name: str, lon: float, **extra) -> dict:
+    return {
+        "id": sid,
+        "name_ja": name,
+        "name_en": None,
+        "operators": ["jr-west"],
+        "parent_id": None,
+        "lat": 34.7,
+        "lon": lon,
+        "status": "open",
+        **extra,
+    }
+
+
+def feature(name: str, lon: float, line: str = "片町線", operator: str = "jr-west", lat: float = 34.7) -> dict:
+    return {"operator": operator, "shinkansen": False, "line": line, "name": name, "point": (lat, lon)}
+
+
+TRACK = [{"operator": "jr-west", "shinkansen": False, "name": "片町線", "points": [(135.0, 34.7), (135.5, 34.7)]}]
+
+
+class TrackOrderTests(unittest.TestCase):
+    def data(self, stations: list[dict], adjacency: list[dict]) -> dict:
+        item = {"id": "Q10", "name_ja": "片町線", "name_en": "Katamachi Line", "color": None, "operators": ["jr-west"]}
+        return {
+            "stations": stations,
+            "codes": [],
+            "adjacency": adjacency,
+            "station_lines": [{"station": row["station"], "line": "Q10"} for row in adjacency],
+            "line_items": [item],
+        }
+
+    def test_stations_along_the_track_fill_the_gaps_wikidata_leaves(self) -> None:
+        stations = [
+            track_station("S1", "木津駅", 135.4),
+            track_station("S2", "祝園駅", 135.3),
+            track_station("S3", "長尾駅", 135.2),
+            track_station("S4", "JR西日本京橋駅", 135.1),
+            track_station("S5", "遠い駅", 135.15, lat=34.8),
+        ]
+        adjacency = [{"station": "S1", "adjacent": "S2", "line": "Q10"}]
+        features = [feature("木津", 135.4), feature("祝園", 135.3), feature("長尾", 135.2), feature("京橋", 135.1)]
+        features.append(feature("遠い", 135.15, lat=34.8))
+        found, missing = lines.derive(self.data(stations, adjacency), (), TRACK, features)
+        self.assertEqual(missing, [])
+        self.assertEqual(len(found), 1)
+        rows = found[0]["stations"]
+        self.assertEqual([(r["station"], r["branch"]) for r in rows], [(s, None) for s in ("S1", "S2", "S3", "S4")])
+        self.assertEqual((found[0]["toward_start_ja"], found[0]["toward_end_ja"]), ("木津", "京橋"))
+
+    def test_without_track_data_the_wikidata_pieces_stay_as_they_are(self) -> None:
+        stations = [track_station("S1", "木津駅", 135.4), track_station("S2", "祝園駅", 135.3)]
+        stations += [track_station("S3", "長尾駅", 135.2), track_station("S4", "京橋駅", 135.1)]
+        adjacency = [
+            {"station": "S1", "adjacent": "S2", "line": "Q10"},
+            {"station": "S3", "adjacent": "S4", "line": "Q10"},
+        ]
+        found, _ = lines.derive(self.data(stations, adjacency))
+        self.assertEqual(lines.pieces(found[0]), 2)
+
+    def test_a_station_matches_by_name_company_and_distance(self) -> None:
+        stations = {
+            "P": track_station("P", "京都駅", 135.0),
+            "W": track_station("W", "JR西日本京都駅", 135.0, parent_id="P"),
+            "C": track_station("C", "JR東海京都駅", 135.0, operators=["jr-central"], parent_id="P"),
+            "F": track_station("F", "京都駅", 135.1),
+        }
+        by_name = {"京都": ["C", "F", "P", "W"]}
+        self.assertEqual(track.station_for(feature("京都", 135.0), by_name, stations, set()), "W")
+        self.assertEqual(track.station_for(feature("京都", 135.0), by_name, stations, {"P"}), "P")
+        central = feature("京都", 135.0, operator="jr-central")
+        self.assertEqual(track.station_for(central, by_name, stations, set()), "C")
+        self.assertIsNone(track.station_for(feature("京都", 135.05), by_name, stations, set()))
+        self.assertIsNone(track.station_for(feature("大阪", 135.0), by_name, stations, set()))
+
+    def test_a_track_name_picks_the_line_item_with_the_most_wikidata_links(self) -> None:
+        items = {
+            "Q1": {"id": "Q1", "name_ja": "東海道本線", "operators": ["jr-west", "jr-central"]},
+            "Q2": {"id": "Q2", "name_ja": "東海道線", "operators": []},
+            "Q3": {"id": "Q3", "name_ja": "東海道新幹線", "operators": ["jr-central"]},
+            "Q4": {"id": "Q4", "name_ja": None, "operators": ["jr-west"]},
+        }
+        known = {("Q1", "jr-west"): pairs("A", "B", "C")}
+        self.assertEqual(track.item_for(("jr-west", False, "東海道線"), items, known), "Q1")
+        self.assertEqual(track.item_for(("jr-east", False, "東海道線"), items, known), "Q2")
+        self.assertEqual(track.item_for(("jr-central", True, "東海道新幹線"), items, known), "Q3")
+        self.assertIsNone(track.item_for(("jr-west", False, "片町線"), items, known))
+
+    def test_stations_off_the_track_are_left_out_of_its_order(self) -> None:
+        path = [[(34.7, 135.0), (34.7, 135.5)]]
+        members = {"A": (34.7, 135.1), "B": (34.701, 135.3), "C": (34.75, 135.2), "D": (34.7, 135.4)}
+        self.assertEqual(track.ordered(members, path), pairs("A", "B", "D"))
+        self.assertEqual(track.ordered({"A": (34.7, 135.1), "Z": (36.0, 135.1)}, path), set())
+        self.assertEqual(track.position((34.7, 135.0), [(34.7, 135.0), (34.7, 135.0)]), (0.0, 0.0))
+
+    def test_jr_stations_come_from_the_station_layer_with_their_company(self) -> None:
+        line = {"type": "LineString", "coordinates": [[135.0, 34.0], [135.002, 34.002]]}
+        found = [
+            {"properties": {"N02_002": "2", "N02_003": "片町線", "N02_004": "西日本旅客鉄道", "N02_005": "京橋"}},
+            {"properties": {"N02_002": "1", "N02_003": "山陽新幹線", "N02_004": "西日本旅客鉄道", "N02_005": "新神戸"}},
+            {"properties": {"N02_002": "5", "N02_003": "京阪本線", "N02_004": "京阪電気鉄道", "N02_005": "京橋"}},
+        ]
+        for entry in found:
+            entry["geometry"] = line
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as archive:
+            archive.writestr("N02-25_GML/UTF-8/N02-25_Station.geojson", json.dumps({"features": found}))
+        point = (34.001, 135.001)
+        self.assertEqual(
+            mlit.jr_stations(buffer.getvalue()),
+            [
+                {"operator": "jr-west", "shinkansen": False, "line": "片町線", "name": "京橋", "point": point},
+                {"operator": "jr-west", "shinkansen": True, "line": "山陽新幹線", "name": "新神戸", "point": point},
+            ],
+        )

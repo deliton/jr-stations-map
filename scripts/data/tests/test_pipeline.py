@@ -217,6 +217,7 @@ class PipelineTests(unittest.TestCase):
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=fixtures.SECTIONS),
             mock.patch.object(refresh.mlit, "other_stations", return_value=fixtures.OTHER_STATIONS),
+            mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),
             mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(output)}),
             mock.patch("sys.stdout"),
         ):

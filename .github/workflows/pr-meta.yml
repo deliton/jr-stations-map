@@ -3,18 +3,43 @@ name: PR meta
 on:
   pull_request:
     types: [opened, edited, synchronize, reopened]
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Pull request whose branch name and description to check
+        required: true
 
 permissions:
   contents: read
+  pull-requests: read
+
+concurrency:
+  group: pr-meta-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
 
 jobs:
   meta:
     name: Branch name and PR description
     runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
       - name: Check branch name and description sections
         env:
           PR_BRANCH: ${{ github.head_ref }}
           PR_BODY: ${{ github.event.pull_request.body }}
-        run: python3 scripts/quality/pr_meta.py
+          DISPATCHED_PR: ${{ inputs.pr }}
+          DISPATCHED_REF: ${{ github.ref_name }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -n "$DISPATCHED_PR" ]; then
+            PR_BRANCH="$(gh api "repos/$REPO/pulls/$DISPATCHED_PR" --jq .head.ref)"
+            PR_BODY="$(gh api "repos/$REPO/pulls/$DISPATCHED_PR" --jq '.body // ""')"
+            if [ "$PR_BRANCH" != "$DISPATCHED_REF" ]; then
+              echo "error: pull request #$DISPATCHED_PR is on $PR_BRANCH, but this run was started on $DISPATCHED_REF" >&2
+              exit 1
+            fi
+            export PR_BRANCH PR_BODY
+          fi
+          python3 scripts/quality/pr_meta.py

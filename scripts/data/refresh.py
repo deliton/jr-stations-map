@@ -85,7 +85,7 @@ def with_place(stations: list[dict], admin_rows: list[dict]) -> list[dict]:
     return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
 
 
-def collect(sections: list[dict], others: list[dict] = (), request=None) -> dict:
+def collect(sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = ()) -> dict:
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
@@ -94,7 +94,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None) -> dict
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
-    new["lines"], new["popular_missing"] = lines.derive(new, popular.load())
+    new["lines"], new["popular_missing"] = lines.derive(new, popular.load(), sections, features)
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["other_lines"] = transfers.other_lines(stations, list(others))
@@ -173,7 +173,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
-    new = collect(mlit.jr_sections(content), mlit.other_stations(content))
+    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=mlit.jr_stations(content))
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")
