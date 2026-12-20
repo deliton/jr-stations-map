@@ -77,6 +77,8 @@ SUFFIXES = (
     ("じょう", "castle"),
     ("こうえん", "park"),
 )
+PLACE_EN = {"北海道": "Hokkaido"}
+SHORT_MIN = 2
 JR_SHORT = {
     "jr-hokkaido": "JR北海道",
     "jr-east": "JR東日本",
@@ -122,12 +124,33 @@ def operator_labels(operators: list[dict]) -> list[dict]:
     return [*operators, *short]
 
 
+def area_labels(station: dict) -> list[dict]:
+    pairs = [
+        (station.get("prefecture_ja"), station.get("prefecture_en")),
+        (station.get("city_ja"), station.get("city_en")),
+    ]
+    return [{"name_ja": ja, "name_en": PLACE_EN.get(ja, en)} for ja, en in pairs if ja and en]
+
+
+def short_station(item: dict) -> dict | None:
+    ja, en = item.get("name_ja") or "", item.get("name_en") or ""
+    if not ja.endswith("駅") or not en.endswith(" Station") or len(ja) < SHORT_MIN + 1:
+        return None
+    return {"name_ja": ja.removesuffix("駅"), "name_en": en.removesuffix(" Station")}
+
+
 def labels(stations: list[dict], lines: list[dict], operators: list[dict] | None = None) -> dict[str, str]:
     seen: dict[str, set[str]] = {}
-    for item in [*stations, *lines, *operator_labels(operators or [])]:
+    shorts = [found for station in stations if (found := short_station(station))]
+    areas = [pair for station in stations for pair in area_labels(station)]
+    for item in [*stations, *shorts, *areas, *lines, *operator_labels(operators or [])]:
         if item.get("name_ja") and item.get("name_en"):
             seen.setdefault(item["name_ja"], set()).add(plain(item["name_en"]))
     return {name: next(iter(english)) for name, english in seen.items() if len(english) == 1}
+
+
+def station_labels(station: dict) -> dict[str, str]:
+    return {pair["name_ja"]: plain(pair["name_en"]) for pair in area_labels(station)}
 
 
 def table(texts: list[str], sources: list[dict], labels: dict[str, str]) -> dict[str, dict]:

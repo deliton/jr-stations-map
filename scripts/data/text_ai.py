@@ -5,7 +5,7 @@ import text_dates
 import text_names
 
 MODEL = "claude-haiku-5-5"
-PROMPT_VERSION = 3
+PROMPT_VERSION = 4
 EFFORT = "low"
 MAX_TOKENS = 16000
 TIMELINE_MAX = 12
@@ -15,23 +15,36 @@ EVENT_CHARS = 120
 ABOUT_CHARS = 400
 QUOTE_MIN = 6
 SUPPORT_MIN = 0.85
+SUPPORT_SLACK = 1
+PARAPHRASE = "在的化行"
+REPAIR_ENDS = 6
 SPACES = re.compile(r"\s+")
 CONTENT = re.compile(r"[\u4e00-\u9fff々\u30a0-\u30ffA-Za-z0-9]")
 DATE_PREFIX = re.compile(r"^\s*\d{4}年(?:[（(][^）)]*[）)])?\s*")
 ALIAS = re.compile(r"[（(][^）)]*[）)]")
+JAPANESE = re.compile(r"[\u3000-\u303f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uff00-\uffef]")
+NUMBER = re.compile(r"\d+")
+SENTENCE = re.compile(r"[^。]+。?")
+THIS_STATION = re.compile(r"当駅|当信号場|本駅")
 
 REWRITE_SYSTEM = """あなたは駅案内アプリの編集者です。渡された資料（ウィキペディア日本語版の抜粋）だけを読み、\
 同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。
 
 決まり:
 - 資料に書かれていないことは一切書かない。推測・補足・一般知識の追加は禁止。
-- すべて日本語の常体（だ・である調）で書く。です・ます調は使わない。
+- すべて日本語の常体で書く。です・ます調は使わない。名詞で終わる文は「である」で結ぶ（「だ」で結ばない）。
+- 主語は省略せず、そのまま読んで分かるように書く。「同社」「同年」「同駅」のように前の文を指す言葉で始めない。\
+資料の行に主語がなければ、主語はこの駅である（「北九州鉄道が開設」は「北九州鉄道の駅として開設される」）。
 - quote と quotes には、根拠になる資料の文を一字一句そのまま写す（1文ずつ、改行を含めない）。\
 text に書く内容は、すべてその quote / quotes の中にあること。\
 記事の別の場所にある情報を使うなら、その文も quotes に入れる。
 - source には quote を写した資料の id（S1 など）を入れる。
 - 範囲や意味を変えない。「当駅では初めて」を「日本で初めて」のように広げない。
-- timeline: 駅と周辺地域の歴史の節目を古い順に最大12件。year は西暦の整数で、quote の年と同じにする。\
+- timeline: この駅の歴史の節目と、駅のある市区町村の成り立ち（合併・発足・改称など）を古い順に最大12件。\
+路線や会社の出来事は、この駅の運営者や駅でできること（旅客・貨物・きっぷなど）が変わったときだけ入れる。\
+路線の電化・複線化、ほかの駅の出来事、道路・役所・学校の出来事は入れない。\
+駅の開業より前の出来事は、この駅について書かれていなければ入れない。\
+資料の行にある駅の出来事（廃止・移転・改築など）を落とさない。year は西暦の整数で、quote の年と同じにする。\
 text は1文、60字以内で「〜が開業する」「〜となる」のような現在形で書く。\
 年の見出しの下にある月日の行を使うときは、年の見出しではなく、その月日の行を quote に写す。\
 JR以外の会社（私鉄・市電・地下鉄など）の出来事なら、text の初めに会社名を書く。
@@ -41,7 +54,8 @@ quotes には名前が書かれた文を入れる。資料がその場所を説�
 名前しか書かれていなければ text は空文字にする。
 - glossary: 資料の文がその意味を説明している語だけを最大6件。text は quotes の言葉を使った1文の説明。\
 資料が意味を説明していない語は入れない。
-- about: 駅の紹介文を2〜3文、200字以内。quotes に根拠の文をすべて写す。
+- about: 駅の紹介文を2〜3文、200字以内。所在地は都道府県と市区町村までにし、郡・大字・字・番地は書かない。\
+quotes に根拠の文をすべて写す（文の一部を抜いて写さない）。
 - 該当がなければ空の配列にする。"""
 
 TRANSLATE_SYSTEM = """You translate the Japanese text of a station guide app into natural English.
@@ -55,11 +69,17 @@ Names of places, stations, lines, ships and people:
 split into words, and add it to "romanized" as {"ja": name, "en": your romanization}.
 - When a reading ends in a word such as 駅, 県, 市, 区, 町, 村, 線, 神社, 城 or 公園, translate that ending \
 (Station, Prefecture, City, Ward, Town, Village, Line, Shrine, Castle, Park) and romanize the rest.
-- Any other name of a specific place, station, line, ship or person stays in Japanese script inside the English text. \
-Never guess a reading.
+- Any other name of a specific place, station, line, train, company, ship or person has no known English form. \
+Never guess a reading, and never copy Japanese script into the English text. Say what kind of thing it is instead \
+(泉村、須釜村が合併 is "two villages merge", 紀勢西線 is "the former line", 祐徳稲荷神社の最寄駅 is "the nearest \
+station \
+to a well-known shrine"), unless the name is the subject of a place or glossary item, where the English stays empty.
+- In addresses, leave out 郡, 大字, 字 and block numbers; give only the municipality and prefecture.
+- The English text must contain no Japanese characters or Japanese brackets such as 「」.
 Translate everything that is not such a name, including companies, organizations, events and common nouns \
 (国鉄 is JNR, 阪神・淡路大震災 is the Great Hanshin-Awaji Earthquake, 駅舎 is the station building).
-For "places", "name" follows the same rules; leave it empty when the name has no English form or kana reading.
+For "places", "name" follows the same rules; leave it empty when the name has no English form or kana reading. \
+A place "text" still describes the place without naming it in Japanese.
 For "glossary", "term" is an English translation of the meaning (複々線 is "quadruple track"), not a romanization.
 Return one translation for each item, in the same order."""
 
@@ -151,10 +171,28 @@ def squeeze(text: str) -> str:
     return SPACES.sub("", text_dates.normalize(text))
 
 
-def support(text: str, quotes: list[str], allowed: str) -> float:
+def unsupported(text: str, quotes: list[str], allowed: str) -> tuple[list[str], int]:
     found = set(CONTENT.findall(text_dates.normalize("".join(quotes) + allowed)))
     used = CONTENT.findall(text_dates.normalize(text))
-    return sum(char in found for char in used) / len(used) if used else 1.0
+    return [char for char in used if char not in found], len(used)
+
+
+def support(text: str, quotes: list[str], allowed: str) -> float:
+    missing, used = unsupported(text, quotes, allowed)
+    return 1 - len(missing) / used if used else 1.0
+
+
+def numbers_in(text: str) -> set[str]:
+    return {number.lstrip("0") or "0" for number in NUMBER.findall(text_dates.normalize(text))}
+
+
+def well_supported(text: str, quotes: list[str], allowed: str) -> bool:
+    if numbers_in(text) - numbers_in("".join(quotes) + allowed):
+        return False
+    missing, used = unsupported(text, quotes, allowed)
+    if len(missing) <= SUPPORT_SLACK and all(char in PARAPHRASE for char in missing):
+        return True
+    return support(text, quotes, allowed) >= SUPPORT_MIN
 
 
 def quote_problem(quote: str, text: str | None, minimum: int = QUOTE_MIN) -> str | None:
@@ -174,6 +212,35 @@ def quotes_problem(quotes: list[str], text: str | None, minimum: int = QUOTE_MIN
     return next((problem for quote in quotes if (problem := quote_problem(quote, text, minimum))), None)
 
 
+def whole_sentence(quote: str, text: str | None) -> str | None:
+    plain = squeeze(quote).rstrip("。")
+    if text is None or len(plain) < REPAIR_ENDS * 2:
+        return None
+    head, tail = plain[:REPAIR_ENDS], plain[-REPAIR_ENDS:]
+    matches = {
+        sentence.strip()
+        for line in text.splitlines()
+        for sentence in SENTENCE.findall(line)
+        if squeeze(sentence).startswith(head) and squeeze(sentence).rstrip("。").endswith(tail)
+    }
+    return matches.pop() if len(matches) == 1 else None
+
+
+def mended(quotes: list[str], text: str | None) -> list[str]:
+    fixed = []
+    for quote in quotes:
+        sentence = whole_sentence(quote, text) if quote_problem(quote, text) == "quote not in source" else None
+        fixed.append(sentence or quote)
+    return fixed
+
+
+def before_opening(event: dict, full_name: str, opened_year: int | None) -> bool:
+    if opened_year is None or event["year"] >= opened_year:
+        return False
+    quote = event.get("quote", "")
+    return not (full_name and full_name in quote) and not THIS_STATION.search(quote)
+
+
 def heading_of(source: str, quote: str) -> str:
     position = squeeze(source).find(squeeze(quote))
     if position < 0:
@@ -183,26 +250,35 @@ def heading_of(source: str, quote: str) -> str:
 
 
 class Checker:
-    def __init__(self, sources: list[dict], station_name: str) -> None:
+    def __init__(
+        self, sources: list[dict], station_name: str, opened_year: int | None = None, full_name: str | None = None
+    ) -> None:
         self.by_id = {source["id"]: source["text"] for source in sources}
+        self.titles = {source["id"]: source.get("title", "") for source in sources}
         self.everything = "\n".join(self.by_id.values())
         self.allowed = station_name + "駅当"
+        self.full_name = full_name if full_name is not None else station_name + "駅"
+        self.opened_year = opened_year
 
-    def supported(self, text: str, quotes: list[str]) -> bool:
+    def supported(self, text: str, quotes: list[str], source_id: str = "") -> bool:
         headings = "".join(heading_of(self.everything, quote) for quote in quotes)
-        return support(text, quotes, self.allowed + headings) >= SUPPORT_MIN
+        return well_supported(text, quotes, self.allowed + headings + self.titles.get(source_id, ""))
 
     def repaired(self, kind: str, item: dict) -> dict:
+        source = self.by_id.get(item.get("source", ""))
+        if kind == "about" and "quotes" in item:
+            return item | {"quotes": mended(item["quotes"], self.everything)}
+        if kind in ("places", "glossary") and "quotes" in item:
+            item = item | {"quotes": mended(item["quotes"], source)}
         if kind == "places":
             return item | {"name": ALIAS.sub("", item.get("name", "")).strip()}
         if kind != "timeline":
             return item
-        source = self.by_id.get(item.get("source", ""))
         quote = item.get("quote", "")
         bare = DATE_PREFIX.sub("", quote)
         if bare != quote and quote_problem(quote, source) and not quote_problem(bare, source):
             return item | {"quote": bare}
-        return item
+        return item | {"quote": mended([quote], source)[0]}
 
     def timeline(self, event: dict) -> str | None:
         source = self.by_id.get(event.get("source", ""))
@@ -213,7 +289,12 @@ class Checker:
             return "year not in quote"
         if not event["text"].strip() or len(event["text"]) > EVENT_CHARS:
             return "text empty or too long"
-        return None if self.supported(event["text"], [event["quote"]]) else "text not supported by quote"
+        if event["text"].lstrip().startswith("同"):
+            return "text starts with a reference to a subject it does not name"
+        if before_opening(event, self.full_name, self.opened_year):
+            return "before the station opened and not about it"
+        source_id = event.get("source", "")
+        return None if self.supported(event["text"], [event["quote"]], source_id) else "text not supported by quote"
 
     def place(self, place: dict) -> str | None:
         minimum = min(QUOTE_MIN, max(len(squeeze(place["name"])), 2))
@@ -222,7 +303,9 @@ class Checker:
             return problem
         if not any(squeeze(place["name"]) in squeeze(quote) for quote in place["quotes"]):
             return "name not in quote"
-        if place["text"].strip() and not self.supported(place["text"], [place["name"], *place["quotes"]]):
+        if place["text"].strip() and not self.supported(
+            place["text"], [place["name"], *place["quotes"]], place["source"]
+        ):
             return "text not supported by quote"
         return None
 
@@ -232,7 +315,9 @@ class Checker:
             return problem
         if not any(squeeze(term["term"]) in squeeze(quote) for quote in term["quotes"]):
             return "term not in quote"
-        if not term["text"].strip() or not self.supported(term["text"], [term["term"], *term["quotes"]]):
+        if not term["text"].strip() or not self.supported(
+            term["text"], [term["term"], *term["quotes"]], term["source"]
+        ):
             return "text not supported by quote"
         return None
 
@@ -249,10 +334,17 @@ def reading_of(name: str, sources: list[dict]) -> str | None:
     return next((source["readings"][name] for source in sources if name in source.get("readings", {})), None)
 
 
-def validate(result: dict, sources: list[dict], station_name: str = "") -> tuple[dict, list[dict]]:
-    checker = Checker(sources, station_name)
+def validate(
+    result: dict,
+    sources: list[dict],
+    station_name: str = "",
+    opened_year: int | None = None,
+    full_name: str | None = None,
+) -> tuple[dict, list[dict]]:
+    checker = Checker(sources, station_name, opened_year, full_name)
     kept: dict = {"about": None}
     dropped: list[dict] = []
+    result = result | {"about": checker.repaired("about", result["about"])}
     problem = checker.about(result["about"])
     if problem:
         dropped.append({"kind": "about", "reason": problem, "item": result["about"]})
@@ -314,6 +406,9 @@ def allowed_words(names: dict[str, dict], romanized: dict[str, str]) -> set[str]
 
 
 def checked_text(text: str, allowed: set[str], dropped: list[dict], kind: str) -> str | None:
+    if JAPANESE.search(text):
+        dropped.append({"kind": kind, "reason": "Japanese left in English", "item": text})
+        return None
     if text_names.macron_words(text) - allowed:
         dropped.append({"kind": kind, "reason": "romanized name not from a source reading", "item": text})
         return None

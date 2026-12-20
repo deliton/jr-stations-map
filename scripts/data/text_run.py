@@ -1,6 +1,7 @@
 import argparse
 import datetime
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,6 +17,8 @@ NOTICE = {
 }
 TRANSLATION_INPUT_TOKENS = 1500
 HIDDEN = ("text", "readings", "labels")
+CLOSED = re.compile(r"廃駅|にあった")
+SIGNAL = "信号場"
 
 
 def shown_stations(data_dir: Path) -> list[dict]:
@@ -53,9 +56,37 @@ def rule_timeline(sources: list[dict]) -> list[dict]:
     return sorted(events, key=text_dates.sort_date)
 
 
+def opened_year(station: dict) -> int | None:
+    opened = station.get("opened_on") or ""
+    return int(opened[:4]) if opened[:4].isdigit() else None
+
+
+def bare_name(station: dict) -> str:
+    return station["name_ja"].removesuffix("駅")
+
+
+def lead(sources: list[dict]) -> str:
+    station = next((source for source in sources if source["id"] == "S1"), None)
+    if not station:
+        return ""
+    return station["text"].split("\n\n", 1)[0]
+
+
+def review(station: dict, sources: list[dict]) -> list[str]:
+    text = lead(sources)
+    first = text.split("。", 1)[0]
+    found = []
+    if CLOSED.search(first):
+        found.append("the article says this station is closed")
+    if SIGNAL in first or station["name_ja"].endswith(SIGNAL):
+        found.append("the article says this is a signal station, not a passenger station")
+    return found
+
+
 def prepare(station: dict, request) -> dict:
     sources = text_sources.collect(station["id"], request)
-    rules = rule_timeline(sources)
+    year = opened_year(station)
+    rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, station["name_ja"], year)]
     trusted = [event for event in rules if event["era_ok"] is not False]
     rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
     return {
@@ -80,6 +111,7 @@ def base_record(job: dict, today: str, status: str) -> dict:
             {key: value for key, value in s.items() if key not in HIDDEN} | {"chars": len(s["text"])}
             for s in job["sources"]
         ],
+        "review": review(job["station"], job["sources"]),
         "rule_timeline": job["rules"],
         "about": None,
         "timeline": [],
@@ -101,8 +133,8 @@ def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) 
     if not job["sources"]:
         return base_record(job, today, "no-source")
     reply = model.complete(f"{station['id']}-ja", job["rewrite"])
-    ja, dropped = text_ai.validate(reply, job["sources"], station["name_ja"].removesuffix("駅"))
-    names = text_names.table(text_ai.ja_texts(ja), job["sources"], labels or {})
+    ja, dropped = text_ai.validate(reply, job["sources"], bare_name(station), opened_year(station), station["name_ja"])
+    names = text_names.table(text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(station))
     en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
     problem = text_ai.translation_problem(ja, en)
     record = base_record(job, today, "rejected" if problem else "ai")
@@ -137,9 +169,10 @@ def report_row(job: dict, status: str) -> str:
     rules = job["rules"]
     mismatches = sum(1 for event in rules if event["era_ok"] is False)
     cost = job["estimate"]
+    flags = "; ".join(review(job["station"], job["sources"])) or "-"
     return (
         f"| {job['station']['name_ja']} ({job['station']['id']}) | {sources or 'none'} | {len(rules)} "
-        f"| {mismatches} | {cost['input_tokens']:,} | ${cost['usd']:.4f} | {status} |"
+        f"| {mismatches} | {cost['input_tokens']:,} | ${cost['usd']:.4f} | {status} | {flags} |"
     )
 
 
@@ -149,8 +182,8 @@ def report(jobs: list[dict], statuses: list[str], shown: int, mode: str) -> str:
     lines = [
         f"## Station text ({mode})",
         "",
-        "| Station | Sources | Rule events | Era mismatches | Est. input tokens | Est. cost | Status |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| Station | Sources | Rule events | Era mismatches | Est. input tokens | Est. cost | Status | Review |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
         *(report_row(job, status) for job, status in zip(jobs, statuses, strict=True)),
         "",
         f"Estimated cost for these {len(jobs)} stations: ${total:.4f}.",

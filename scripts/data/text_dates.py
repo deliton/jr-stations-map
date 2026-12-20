@@ -126,7 +126,10 @@ def year_context(source: str, quote: str) -> set[int]:
     position = plain.find(target)
     if position < 0:
         return set()
-    years = years_in(target)
+    own = heading(target)
+    if own is not None and own["year"]:
+        return {own["year"]}
+    years = set() if MONTH_FIRST.match(target) else years_in(target)
     if years:
         return years
     for line in reversed(plain[:position].splitlines()):

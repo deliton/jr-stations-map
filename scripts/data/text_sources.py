@@ -11,7 +11,6 @@ LOCATED_IN = "P131"
 END_TIME = "P582"
 STATION_LIMIT = 12000
 AREA_LIMIT = 6000
-AREA_MIN = 1500
 WARD = "区"
 WIKIPEDIA_LICENSE = "CC BY-SA 4.0"
 WIKIPEDIA_LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.ja"
@@ -93,9 +92,12 @@ def article(title: str, request=request_json) -> dict | None:
     }
 
 
-def source(source_id: str, page: dict, names: tuple[str, ...], limit: int) -> dict | None:
-    sections = text_sections.select(page["text"], names, limit)
-    if not sections:
+def source(source_id: str, page: dict, names: tuple[str, ...], limit: int, keep=None) -> dict | None:
+    sections = text_sections.select(page["text"], names, limit if keep is None else len(page["text"]))
+    text = text_sections.joined(sections)
+    if keep is not None:
+        text = keep(text)[:limit]
+    if not text:
         return None
     return {
         "id": source_id,
@@ -108,7 +110,7 @@ def source(source_id: str, page: dict, names: tuple[str, ...], limit: int) -> di
         "license": WIKIPEDIA_LICENSE,
         "license_url": WIKIPEDIA_LICENSE_URL,
         "sections": [" / ".join(section.path) for section in sections],
-        "text": text_sections.joined(sections),
+        "text": text,
         "readings": text_names.furigana(page["text"]),
     }
 
@@ -117,21 +119,22 @@ def area_page_source(qid: str, request) -> tuple[dict | None, dict]:
     item = entity(qid, request)
     title = jawiki_title(item)
     page = article(title, request) if title else None
-    found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT) if page else None
+    keep = text_sections.municipal
+    found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT, keep) if page else None
     return found, item
 
 
 def ward_or_city(qid: str, request) -> tuple[dict | None, dict[str, str]]:
     found, area = area_page_source(qid, request)
     labels = label_pair(area)
-    if not found or not found["title"].endswith(WARD) or len(found["text"]) >= AREA_MIN:
+    if found or not (jawiki_title(area) or "").endswith(WARD):
         return found, labels
     for parent in located_in(area):
-        bigger, city = area_page_source(parent, request)
+        city_source, city = area_page_source(parent, request)
         labels |= label_pair(city)
-        if bigger and len(bigger["text"]) > len(found["text"]):
-            return bigger, labels
-    return found, labels
+        if city_source:
+            return city_source, labels
+    return None, labels
 
 
 def area_source(item: dict, request=request_json) -> dict | None:
