@@ -1,4 +1,5 @@
 import Foundation
+import SwiftUI
 import Testing
 
 @testable import JRStationsMap
@@ -40,24 +41,41 @@ struct StationMapTests {
     }
 
     @Test(arguments: [
-        (MapStatus.missing, "駅のデータがありません", "The station data is missing"),
-        (MapStatus.loading, "駅を読み込んでいます", "Loading stations"),
-        (MapStatus.unreadable, "駅のデータを読み込めませんでした", "Could not read the station data"),
-        (MapStatus.empty, "この範囲にJRの駅はありません", "No JR stations here"),
-        (MapStatus.stations(1), "JRの駅 1件", "1 JR station"),
-        (MapStatus.stations(42), "JRの駅 42件", "42 JR stations"),
-        (MapStatus.tooMany(301), "拡大するとこの範囲のJRの駅301件を表示します", "Zoom in to see the 301 JR stations here"),
+        (MapStatus.missing, LocalizedStringKey("駅のデータがありません")),
+        (MapStatus.loading, LocalizedStringKey("駅を読み込んでいます")),
+        (MapStatus.unreadable, LocalizedStringKey("駅のデータを読み込めませんでした")),
+        (MapStatus.empty, LocalizedStringKey("この範囲にJRの駅はありません")),
+        (MapStatus.stations(42), LocalizedStringKey("JRの駅 \(42)件")),
+        (MapStatus.tooMany(301), LocalizedStringKey("拡大するとこの範囲のJRの駅\(301)件を表示します")),
     ])
-    func statusReadsInJapaneseAndEnglish(status: MapStatus, japanese: String, english: String) {
-        #expect(Self.read(status, "ja_JP") == japanese)
-        #expect(Self.read(status, "fr_FR") == japanese)
-        #expect(Self.read(status, "en_US") == english)
+    func statusIsWrittenInJapanese(status: MapStatus, key: LocalizedStringKey) {
+        #expect(status.text == key)
     }
 
-    static func read(_ status: MapStatus, _ locale: String) -> String {
-        var resource = status.text
-        resource.locale = Locale(identifier: locale)
-        return String(localized: resource)
+    @Test(arguments: [
+        ("駅のデータがありません", "The station data is missing"),
+        ("駅を読み込んでいます", "Loading stations"),
+        ("駅のデータを読み込めませんでした", "Could not read the station data"),
+        ("この範囲にJRの駅はありません", "No JR stations here"),
+    ])
+    func statusIsTranslatedToEnglish(japanese: String, english: String) throws {
+        #expect(try AppStrings.format(japanese, language: "en") == english)
+        #expect(try AppStrings.format(japanese, language: "ja") == japanese)
+    }
+
+    @Test(arguments: [
+        (1, "JRの駅 1件", "1 JR station"),
+        (42, "JRの駅 42件", "42 JR stations"),
+    ])
+    func stationCountIsPluralInEnglish(count: Int, japanese: String, english: String) throws {
+        #expect(try AppStrings.format("JRの駅 %lld件", language: "en", count) == english)
+        #expect(try AppStrings.format("JRの駅 %lld件", language: "ja", count) == japanese)
+    }
+
+    @Test func crowdedAreaAsksToZoomIn() throws {
+        let key = "拡大するとこの範囲のJRの駅%lld件を表示します"
+        #expect(try AppStrings.format(key, language: "en", 301) == "Zoom in to see the 301 JR stations here")
+        #expect(try AppStrings.format(key, language: "ja", 301) == "拡大するとこの範囲のJRの駅301件を表示します")
     }
 
     @Test func hostedMapLoadsStationsWhenTheCameraSettles() async throws {

@@ -10,7 +10,7 @@ Japanese is the app's base language. English is a translation of it.
 - Counts use the catalog's plural variations in English (`%lld語`, `%lld駅先`, and the search summary, which uses a substitution for its count).
 - Numbers, years and distances are formatted for the view's locale: `YearSpan` for years and year ranges, `TravelDistance` for metres, kilometres, walking minutes and stops.
 - `InfoPlist.xcstrings` translates the home screen name (`CFBundleDisplayName`, `JR駅マップ` in Japanese, `JR Stations` in English).
-- The home screen is the station map. Its status line (`MapStatus`) is a `LocalizedStringResource`, so the model's tests can read it in any language.
+- The home screen is the station map. Its status line comes from `MapStatus.text`, a `LocalizedStringKey`. A `LocalizedStringResource` was tried first and resolved to English on a French device, so interface text stays on `LocalizedStringKey`, which falls back to Japanese.
 - Accessibility identifiers (`map.status`, `map.station.<id>`) are never localized.
 
 ## Data
