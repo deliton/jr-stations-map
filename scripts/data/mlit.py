@@ -61,7 +61,7 @@ def features(archive: zipfile.ZipFile, suffix: str) -> list[dict]:
 
 def jr_sections(content: bytes) -> list[dict]:
     with zipfile.ZipFile(io.BytesIO(content)) as archive:
-        found = features(archive, "RailroadSection.geojson") + features(archive, "Station.geojson")
+        found = features(archive, "RailroadSection.geojson")
     sections = []
     for feature in found:
         properties = feature["properties"]

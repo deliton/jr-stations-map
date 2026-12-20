@@ -185,7 +185,7 @@ class ShapeTests(unittest.TestCase):
 
 
 class MlitTests(unittest.TestCase):
-    def archive(self, name: str, station: str = "N02-25_GML/UTF-8/N02-25_Station.geojson") -> bytes:
+    def archive(self, name: str) -> bytes:
         features = [
             {
                 "properties": {"N02_002": "1", "N02_003": "山陽新幹線", "N02_004": "西日本旅客鉄道"},
@@ -203,7 +203,6 @@ class MlitTests(unittest.TestCase):
         buffer = io.BytesIO()
         with zipfile.ZipFile(buffer, "w") as archive:
             archive.writestr(name, json.dumps({"features": features}))
-            archive.writestr(station, json.dumps({"features": features[:1]}))
         return buffer.getvalue()
 
     def test_jr_sections_keep_operator_kind_and_points(self) -> None:
@@ -214,7 +213,7 @@ class MlitTests(unittest.TestCase):
             "name": "山陽新幹線",
             "points": [(135.0, 34.0), (135.1, 34.1)],
         }
-        self.assertEqual(sections, [expected, expected])
+        self.assertEqual(sections, [expected])
         with self.assertRaisesRegex(ValueError, "RailroadSection"):
             mlit.jr_sections(self.archive("readme.txt"))
 
