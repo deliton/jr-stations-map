@@ -49,12 +49,12 @@ struct LocalizationTests {
     }
 
     @Test(arguments: [(1, "1 result for “Kyo”"), (4, "4 results for “Kyo”")])
-    func searchSummaryIsPluralInEnglish(count: Int, expected: String) throws {
-        #expect(try AppStrings.format("「%@」の検索結果 %lld件", language: "en", "Kyo", count) == expected)
+    func searchSummaryIsPluralInEnglish(count: Int, expected: String) {
+        #expect(AppStrings.searchSummary(query: "Kyo", count: count, locale: "en_US") == expected)
     }
 
-    @Test func searchSummaryReadsNaturallyInJapanese() throws {
-        #expect(try AppStrings.format("「%@」の検索結果 %lld件", language: "ja", "京", 4) == "「京」の検索結果 4件")
+    @Test func searchSummaryReadsNaturallyInJapanese() {
+        #expect(AppStrings.searchSummary(query: "京", count: 4, locale: "ja_JP") == "「京」の検索結果 4件")
     }
 
     @Test func yearRangesKeepTheirOrderInEnglish() throws {

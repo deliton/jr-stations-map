@@ -53,4 +53,10 @@ enum AppStrings {
         let format = try bundle(language).localizedString(forKey: key, value: nil, table: nil)
         return String(format: format, locale: Locale(identifier: language), arguments: arguments)
     }
+
+    static func searchSummary(query: String, count: Int, locale: String) -> String {
+        var resource = LocalizedStringResource("「\(query)」の検索結果 \(count)件")
+        resource.locale = Locale(identifier: locale)
+        return String(localized: resource)
+    }
 }
