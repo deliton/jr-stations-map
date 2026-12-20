@@ -13,7 +13,9 @@ ERA_FIRST = re.compile(
     rf"^(?P<era>{ERA_NAMES})(?P<n>元|\d{{1,2}})年(?:[(（](?P<year>\d{{4}})年[)）])?"
     r"(?:(?P<month>\d{1,2})月)?(?:(?P<day>\d{1,2})日)?"
 )
-MONTH_FIRST = re.compile(r"^(?P<month>\d{1,2})月(?:(?P<day>\d{1,2})日)?")
+MONTH_FIRST = re.compile(r"^(?P<month>\d{1,2})月(?:(?P<day>\d{1,2})日|末|上旬|中旬|下旬|頃)?")
+CONTINUATION_CHARS = 30
+ENDINGS = ("。", "」", "）", ")", "】")
 YEAR_IN_TEXT = re.compile(r"(\d{4})年")
 ERA_IN_TEXT = re.compile(rf"({ERA_NAMES})(元|\d{{1,2}})年")
 
@@ -75,12 +77,23 @@ def chronology(text: str) -> list[dict]:
         if parts is None and current is not None:
             parts = month_line(line, current)
         if parts is None:
+            continue_event(events, original)
             continue
         current = parts
         event = event_from(parts, original)
         if event:
             events.append(event)
     return events
+
+
+def continue_event(events: list[dict], line: str) -> None:
+    if not events or events[-1].get("continued") or line.startswith("【") or len(line) > CONTINUATION_CHARS:
+        return
+    if events[-1]["text"].endswith(ENDINGS) or ":" in normalize(line):
+        return
+    events[-1]["text"] += line
+    events[-1]["quote"] += line
+    events[-1]["continued"] = True
 
 
 def month_line(line: str, current: dict) -> dict | None:
@@ -113,7 +126,10 @@ def year_context(source: str, quote: str) -> set[int]:
     position = plain.find(target)
     if position < 0:
         return set()
-    years = years_in(target)
+    own = heading(target)
+    if own is not None and own["year"]:
+        return {own["year"]}
+    years = set() if MONTH_FIRST.match(target) else years_in(target)
     if years:
         return years
     for line in reversed(plain[:position].splitlines()):

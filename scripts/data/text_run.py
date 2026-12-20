@@ -1,12 +1,14 @@
 import argparse
 import datetime
 import json
+import re
 import sys
 from pathlib import Path
 
 import text_ai
 import text_dates
 import text_model
+import text_names
 import text_sources
 
 NOTICE = {
@@ -14,6 +16,9 @@ NOTICE = {
     "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0).",
 }
 TRANSLATION_INPUT_TOKENS = 1500
+HIDDEN = ("text", "readings", "labels")
+CLOSED = re.compile(r"廃駅|にあった")
+SIGNAL = "信号場"
 
 
 def shown_stations(data_dir: Path) -> list[dict]:
@@ -32,14 +37,56 @@ def pick(data_dir: Path, ids: list[str] | None) -> list[dict]:
     return [by_id[qid] for qid in ids]
 
 
+def name_labels(data_dir: Path) -> dict[str, str]:
+    stations = json.loads((data_dir / "stations.json").read_text(encoding="utf-8"))
+    lines = optional_json(data_dir / "lines.json")
+    return text_names.labels(stations, lines, optional_json(data_dir / "operators.json"))
+
+
+def optional_json(path: Path) -> list[dict]:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
+
+
 def rule_timeline(sources: list[dict]) -> list[dict]:
-    events = [event | {"source": source["id"]} for source in sources for event in text_dates.chronology(source["text"])]
+    events = [
+        {key: value for key, value in event.items() if key != "continued"} | {"source": source["id"]}
+        for source in sources
+        for event in text_dates.chronology(source["text"])
+    ]
     return sorted(events, key=text_dates.sort_date)
+
+
+def opened_year(station: dict) -> int | None:
+    opened = station.get("opened_on") or ""
+    return int(opened[:4]) if opened[:4].isdigit() else None
+
+
+def bare_name(station: dict) -> str:
+    return station["name_ja"].removesuffix("駅")
+
+
+def lead(sources: list[dict]) -> str:
+    station = next((source for source in sources if source["id"] == "S1"), None)
+    if not station:
+        return ""
+    return station["text"].split("\n\n", 1)[0]
+
+
+def review(station: dict, sources: list[dict]) -> list[str]:
+    text = lead(sources)
+    first = text.split("。", 1)[0]
+    found = []
+    if CLOSED.search(first):
+        found.append("the article says this station is closed")
+    if SIGNAL in first or station["name_ja"].endswith(SIGNAL):
+        found.append("the article says this is a signal station, not a passenger station")
+    return found
 
 
 def prepare(station: dict, request) -> dict:
     sources = text_sources.collect(station["id"], request)
-    rules = rule_timeline(sources)
+    year = opened_year(station)
+    rules = [event for event in rule_timeline(sources) if not text_ai.before_opening(event, station["name_ja"], year)]
     trusted = [event for event in rules if event["era_ok"] is not False]
     rewrite = text_ai.rewrite_request(station["name_ja"], sources, trusted)
     return {
@@ -58,11 +105,13 @@ def base_record(job: dict, today: str, status: str) -> dict:
         "generated_on": today,
         "status": status,
         "model": None,
+        "prompt_version": text_ai.PROMPT_VERSION,
         "notice": NOTICE,
         "sources": [
-            {key: value for key, value in s.items() if key != "text"} | {"chars": len(s["text"])}
+            {key: value for key, value in s.items() if key not in HIDDEN} | {"chars": len(s["text"])}
             for s in job["sources"]
         ],
+        "review": review(job["station"], job["sources"]),
         "rule_timeline": job["rules"],
         "about": None,
         "timeline": [],
@@ -73,18 +122,20 @@ def base_record(job: dict, today: str, status: str) -> dict:
 
 
 def unchanged(previous: dict | None, job: dict) -> bool:
-    if not previous or previous.get("status") != "ai":
+    if not previous or previous.get("status") != "ai" or previous.get("prompt_version") != text_ai.PROMPT_VERSION:
         return False
     old = [(s["title"], s["revision"]) for s in previous["sources"]]
     return old == [(s["title"], s["revision"]) for s in job["sources"]]
 
 
-def rewrite(job: dict, model, today: str) -> dict:
-    qid = job["station"]["id"]
+def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) -> dict:
+    station = job["station"]
     if not job["sources"]:
         return base_record(job, today, "no-source")
-    ja, dropped = text_ai.validate(model.complete(f"{qid}-ja", job["rewrite"]), job["sources"])
-    en = model.complete(f"{qid}-en", text_ai.translate_request(ja))
+    reply = model.complete(f"{station['id']}-ja", job["rewrite"])
+    ja, dropped = text_ai.validate(reply, job["sources"], bare_name(station), opened_year(station), station["name_ja"])
+    names = text_names.table(text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(station))
+    en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
     problem = text_ai.translation_problem(ja, en)
     record = base_record(job, today, "rejected" if problem else "ai")
     record["model"] = text_ai.MODEL
@@ -92,7 +143,9 @@ def rewrite(job: dict, model, today: str) -> dict:
     if problem:
         record["dropped"].append({"kind": "translation", "reason": problem, "item": en})
         return record
-    return record | text_ai.merge(ja, en)
+    merged = text_ai.merge(ja, en, names, job["sources"])
+    record["dropped"] += merged.pop("translation_dropped")
+    return record | merged
 
 
 def read_json(path: Path) -> dict | None:
@@ -116,9 +169,10 @@ def report_row(job: dict, status: str) -> str:
     rules = job["rules"]
     mismatches = sum(1 for event in rules if event["era_ok"] is False)
     cost = job["estimate"]
+    flags = "; ".join(review(job["station"], job["sources"])) or "-"
     return (
         f"| {job['station']['name_ja']} ({job['station']['id']}) | {sources or 'none'} | {len(rules)} "
-        f"| {mismatches} | {cost['input_tokens']:,} | ${cost['usd']:.4f} | {status} |"
+        f"| {mismatches} | {cost['input_tokens']:,} | ${cost['usd']:.4f} | {status} | {flags} |"
     )
 
 
@@ -128,8 +182,8 @@ def report(jobs: list[dict], statuses: list[str], shown: int, mode: str) -> str:
     lines = [
         f"## Station text ({mode})",
         "",
-        "| Station | Sources | Rule events | Era mismatches | Est. input tokens | Est. cost | Status |",
-        "| --- | --- | --- | --- | --- | --- | --- |",
+        "| Station | Sources | Rule events | Era mismatches | Est. input tokens | Est. cost | Status | Review |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
         *(report_row(job, status) for job, status in zip(jobs, statuses, strict=True)),
         "",
         f"Estimated cost for these {len(jobs)} stations: ${total:.4f}.",
@@ -148,7 +202,7 @@ def make_model(mode: str, replies: Path | None):
     return None
 
 
-def process(job: dict, model, out: Path, today: str) -> str:
+def process(job: dict, model, out: Path, today: str, labels: dict[str, str] | None = None) -> str:
     path = out / "stations" / f"{job['station']['id']}.json"
     previous = read_json(path)
     if model is not None and unchanged(previous, job):
@@ -158,7 +212,7 @@ def process(job: dict, model, out: Path, today: str) -> str:
             return "kept"
         record = base_record(job, today, "dry-run")
     else:
-        record = rewrite(job, model, today)
+        record = rewrite(job, model, today, labels)
     write_json(path, record)
     return record["status"]
 
@@ -170,7 +224,8 @@ def run(args: argparse.Namespace, request=None) -> int:
     if args.mode == "live" and total > args.max_usd:
         raise SystemExit(f"estimated ${total:.2f} is above --max-usd {args.max_usd:.2f}")
     model = make_model(args.mode, args.replies)
-    statuses = [process(job, model, args.out, args.today) for job in jobs]
+    labels = name_labels(args.data)
+    statuses = [process(job, model, args.out, args.today, labels) for job in jobs]
     if args.prompts:
         for job in jobs:
             write_prompt(args.prompts, job)

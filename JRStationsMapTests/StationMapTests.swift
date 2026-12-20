@@ -26,6 +26,7 @@ struct StationMapTests {
         model.show(StationMapDefaults.start)
         #expect(model.status == "Could not read the station data")
         #expect(model.stations.isEmpty)
+        #expect(model.lines.isEmpty)
     }
 
     @Test(arguments: [

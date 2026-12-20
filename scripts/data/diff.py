@@ -39,7 +39,7 @@ def compare(old: list[dict], new: list[dict]) -> Changes:
 def label(row: dict | None, identifier: str) -> str:
     if not row:
         return identifier
-    name = row.get("name_en") or row.get("name_ja") or row.get("file") or ""
+    name = row.get("name_ja") or row.get("name_en") or row.get("file") or ""
     return f"{identifier} {name}".strip()
 
 
@@ -62,11 +62,15 @@ def coverage_table(coverage: dict) -> list[str]:
         "stations",
         "shown",
         "shown_on_a_line",
+        "shown_with_other_lines",
+        "city",
+        "romaji",
         "numbers",
         "telegraph",
         "lines",
         "lines_in_one_piece",
         "lines_with_shape",
+        "popular_lines",
         "photo",
     ]
     lines = ["### Coverage", "", "| operator | " + " | ".join(columns) + " |"]

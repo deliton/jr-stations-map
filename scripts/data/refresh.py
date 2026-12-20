@@ -4,13 +4,17 @@ import os
 import sys
 from pathlib import Path
 
+import admin
 import build_db
 import commons
 import dataset
 import diff
 import lines
 import mlit
+import popular
+import romaji
 import shapes
+import transfers
 import wikidata
 import wikidata_lines
 from web import request_json
@@ -24,6 +28,9 @@ COVERAGE_FIELDS = {
     "opened_on": lambda s: bool(s["opened_on"]),
     "part_of_other": lambda s: s["parent_id"] is not None,
     "shown": lambda s: is_shown(s),
+    "prefecture": lambda s: s["prefecture_ja"] is not None,
+    "city": lambda s: s["city_ja"] is not None,
+    "romaji": lambda s: s["name_romaji"] is not None,
 }
 
 
@@ -40,12 +47,13 @@ def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
     return rows
 
 
-def counts(stations: list[dict], with_photo: set[str], on_line: set[str]) -> dict[str, int]:
+def counts(stations: list[dict], with_photo: set[str], on_line: set[str], with_others: set[str]) -> dict[str, int]:
     result = {"stations": len(stations), "open": sum(s["status"] == "open" for s in stations)}
     for name, test in COVERAGE_FIELDS.items():
         result[name] = sum(1 for s in stations if test(s))
     result["photo"] = sum(1 for s in stations if s["id"] in with_photo)
     result["shown_on_a_line"] = sum(1 for s in stations if is_shown(s) and s["id"] in on_line)
+    result["shown_with_other_lines"] = sum(1 for s in stations if is_shown(s) and s["id"] in with_others)
     return result
 
 
@@ -54,32 +62,42 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
         "lines": len(lines_of_operator),
         "lines_in_one_piece": sum(1 for line in lines_of_operator if lines.pieces(line) == 1),
         "lines_with_shape": sum(1 for line in lines_of_operator if line["id"] in shaped),
+        "popular_lines": sum(1 for line in lines_of_operator if line["name_kind"] == "popular"),
     }
 
 
 def coverage(new: dict) -> dict[str, dict[str, int]]:
     with_photo = {p["owner_id"] for p in new["photos"]}
+    with_others = {row["station"] for row in new["other_lines"]}
     shaped = {shape["line"] for shape in new["line_shapes"]}
     result = {}
     for operator in [o["id"] for o in new["operators"]] + ["all"]:
         own = [line for line in new["lines"] if operator in ("all", line["operator"])]
         on_line = {row["station"] for line in own for row in line["stations"]}
         stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
-        result[operator] = counts(stations, with_photo, on_line) | line_counts(own, shaped)
+        result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped)
     return result
 
 
-def collect(sections: list[dict], request=None) -> dict:
+def with_place(stations: list[dict], admin_rows: list[dict]) -> list[dict]:
+    places = admin.by_station(admin_rows)
+    empty = {"prefecture_ja": None, "prefecture_en": None, "city_ja": None, "city_en": None}
+    return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
+
+
+def collect(sections: list[dict], others: list[dict] = (), request=None) -> dict:
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json)
-    stations = lines.with_codes(stations, raw["codes"])
+    raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
+    stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
-    new["lines"] = lines.derive(new)
+    new["lines"], new["popular_missing"] = lines.derive(new, popular.load())
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
+    new["other_lines"] = transfers.other_lines(stations, list(others))
     new["coverage"] = coverage(new)
     return new
 
@@ -155,7 +173,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
-    new = collect(mlit.jr_sections(content))
+    new = collect(mlit.jr_sections(content), mlit.other_stations(content))
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")

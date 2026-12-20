@@ -4,9 +4,13 @@ import unittest
 import urllib.error
 import zipfile
 
+import admin
 import lines
 import mlit
+import popular
+import romaji
 import shapes
+import transfers
 import wikidata_lines
 
 COORDS = {
@@ -122,6 +126,185 @@ class OrderTests(unittest.TestCase):
         self.assertEqual(lines.kind({"name_ja": None}), "conventional")
 
 
+def network() -> popular.Network:
+    first = lines.graph_of(pairs("A", "B", "C"), COORDS)
+    second = lines.graph_of(pairs("C", "D") | pairs("C", "E", "A"), COORDS)
+    return popular.Network(
+        graphs={("L1", "x"): first, ("L2", "x"): second},
+        coords=COORDS,
+        codes={"A": {"number": ["JR-A1", "JR-AB9"]}, "C": {"number": ["JR-A3"]}, "D": {"number": ["X4"]}},
+        items={"L1": {"name_ja": "一号線", "color": None}, "L2": {"name_ja": "二号線"}, "Q9": {"color": "#0072BC"}},
+    )
+
+
+def definition(*sections: tuple[str, str, str], **extra) -> dict:
+    return {
+        "id": "demo",
+        "operator": "x",
+        "name_ja": "デモ線",
+        "sections": [{"line": line, "from": start, "to": end} for line, start, end in sections],
+        **extra,
+    }
+
+
+class PopularLineTests(unittest.TestCase):
+    def test_sections_of_official_lines_join_into_one_popular_line(self) -> None:
+        wanted = definition(("L1", "A", "C"), ("L2", "C", "D"), qid="Q9", name_en="Demo Line", number_prefix="JR-A")
+        built, missing = popular.apply([], [wanted], network())
+        self.assertEqual(missing, [])
+        line = built[0]
+        self.assertEqual(line["id"], "Q9-x")
+        self.assertEqual([r["station"] for r in line["stations"]], ["A", "B", "C", "D"])
+        self.assertEqual([r["code"] for r in line["stations"]], ["JR-A1", None, "JR-A3", None])
+        self.assertEqual(line["official_ja"], "一号線・二号線")
+        self.assertEqual((line["name_kind"], line["name_en"], line["color"]), ("popular", "Demo Line", "#0072BC"))
+        self.assertEqual(line["sections"][1], {"seq": 2, "line": "L2-x", "from": "C", "to": "D"})
+
+    def test_a_popular_line_replaces_the_wikidata_fragment_with_its_id(self) -> None:
+        fragment = {"id": "Q9-x", "name_kind": "official"}
+        other = {"id": "Q1-x", "name_kind": "official"}
+        built, _ = popular.apply([fragment, other], [definition(("L1", "A", "C"), qid="Q9")], network())
+        self.assertEqual(
+            [(line["id"], line["name_kind"]) for line in built], [("Q1-x", "official"), ("Q9-x", "popular")]
+        )
+
+    def test_a_loop_ends_where_it_started(self) -> None:
+        loop = definition(("L1", "A", "C"), ("L2", "C", "A"))
+        built, _ = popular.apply([], [loop], network())
+        self.assertEqual([r["station"] for r in built[0]["stations"]], ["A", "B", "C", "E"])
+        self.assertEqual(built[0]["id"], "demo-x")
+        self.assertIsNone(built[0]["stations"][0]["code"])
+
+    def test_a_gap_is_reported_and_nothing_is_built(self) -> None:
+        built, missing = popular.apply([], [definition(("L1", "A", "D"))], network())
+        self.assertEqual(built, [])
+        self.assertEqual(missing, [{"id": "demo", "name_ja": "デモ線", "problem": "no path from A to D on L1"}])
+
+    def test_extra_lines_can_fill_a_section(self) -> None:
+        wanted = definition(("L1", "A", "D"))
+        wanted["sections"][0]["also"] = ["L2"]
+        built, _ = popular.apply([], [wanted], network())
+        self.assertEqual(built[0]["stations"][-1]["station"], "D")
+
+    def test_definitions_load_from_the_json_file(self) -> None:
+        loaded = popular.load()
+        self.assertIsInstance(loaded, list)
+        for entry in loaded:
+            self.assertTrue({"id", "operator", "name_ja", "sections"} <= set(entry))
+
+
+class StationDetailTests(unittest.TestCase):
+    def test_romaji_follows_hepburn_with_long_vowels(self) -> None:
+        cases = {
+            "きょうとえき": "Kyōto-eki",
+            "おおさかえき": "Ōsaka-eki",
+            "しんばしえき": "Shimbashi-eki",
+            "しんおおさかえき": "Shin'ōsaka-eki",
+            "さっぽろえき": "Sapporo-eki",
+            "はっちょうぼりえき": "Hatchōbori-eki",
+            "ユニバーサルシティえき": "Yunibāsarushiti-eki",
+            "ふぁみりーぱーく": "Famirīpāku",
+            "えき": "Eki",
+            "ん": "N",
+        }
+        for kana, expected in cases.items():
+            self.assertEqual(romaji.romanize(kana), expected, kana)
+        self.assertIsNone(romaji.romanize(None))
+        self.assertIsNone(romaji.romanize("京都"))
+        self.assertIsNone(romaji.romanize("   "))
+
+    def test_a_ward_is_written_with_its_city_and_the_prefecture_is_found_by_its_suffix(self) -> None:
+        ward = {"station": "Q1", "a1_ja": "下京区", "a1_en": "Shimogyō-ku", "a2_ja": "京都市", "a2_en": None}
+        ward |= {"a3_ja": "京都府", "a3_en": "Kyoto Prefecture"}
+        self.assertEqual(
+            admin.place(ward),
+            {
+                "prefecture_ja": "京都府",
+                "prefecture_en": "Kyoto Prefecture",
+                "city_ja": "京都市下京区",
+                "city_en": "Shimogyō-ku",
+            },
+        )
+        only_prefecture = {"station": "Q2", "a1_ja": "北海道", "a1_en": "Hokkaido"}
+        only_prefecture |= {"a2_ja": None, "a2_en": None, "a3_ja": None, "a3_en": None}
+        self.assertEqual(admin.place(only_prefecture)["city_ja"], None)
+        self.assertEqual(admin.place(only_prefecture)["prefecture_en"], "Hokkaido")
+        tokyo_ward = {"station": "Q3", "a1_ja": "千代田区", "a1_en": None, "a2_ja": "東京都", "a2_en": "Tokyo"}
+        tokyo_ward |= {"a3_ja": None, "a3_en": None}
+        self.assertEqual(admin.place(tokyo_ward)["city_ja"], "千代田区")
+        best = admin.by_station([only_prefecture | {"station": "Q9"}, ward | {"station": "Q9"}])
+        self.assertEqual(best["Q9"]["city_ja"], "京都市下京区")
+
+    def test_company_prefixes_are_dropped_from_station_names(self) -> None:
+        self.assertEqual(transfers.base_name("JR東日本神田駅"), "神田")
+        self.assertEqual(transfers.base_name(None), "")
+        self.assertEqual(transfers.base_name_en("JR East Kanda Station"), "Kanda")
+
+    def test_other_companies_lines_match_by_name_and_distance(self) -> None:
+        stations = [
+            {"id": "Q1", "name_ja": "京都駅", "lat": 34.9855, "lon": 135.7588, "parent_id": None},
+            {"id": "Q2", "name_ja": "JR西日本京都駅", "lat": 34.9855, "lon": 135.7588, "parent_id": "Q1"},
+            {"id": "Q3", "name_ja": "未定駅", "lat": None, "lon": None, "parent_id": None},
+        ]
+        others = [
+            {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.9860, 135.7590)},
+            {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (35.5, 135.7)},
+        ]
+        self.assertEqual(
+            transfers.other_lines(stations, others),
+            [{"station": "Q1", "operator_ja": "京都市", "line_ja": "烏丸線"}],
+        )
+
+    def test_line_ends_name_the_direction_except_on_a_loop(self) -> None:
+        stations = {
+            "A": {"name_ja": "JR西日本京都駅", "name_en": "JR West Kyōto Station"},
+            "D": {"name_ja": "大阪駅", "name_en": None},
+        }
+        rows = [{"station": "A", "branch": None}, {"station": "D", "branch": None}]
+        straight, loop = lines.with_towards(
+            [{"stations": rows, "loop": False}, {"stations": rows, "loop": True}], stations
+        )
+        self.assertEqual(
+            (straight["toward_start_ja"], straight["toward_start_en"], straight["toward_end_ja"]),
+            ("京都", "Kyōto", "大阪"),
+        )
+        self.assertIsNone(straight["toward_end_en"])
+        self.assertIsNone(loop["toward_start_ja"])
+        self.assertTrue(
+            lines.is_loop(
+                {"stations": [{"station": s, "branch": None} for s in "ABCE"]},
+                lines.graph_of(pairs("A", "B", "C", "E", "A"), COORDS),
+            )
+        )
+        self.assertFalse(lines.is_loop({"stations": rows}, {"A": {"D"}}))
+
+
+class ParentStationTests(unittest.TestCase):
+    def test_a_station_split_by_company_shows_its_lines_on_the_parent(self) -> None:
+        stations = {
+            "P": {"parent_id": None},
+            "W": {"parent_id": "P"},
+            "C": {"parent_id": "P"},
+            "Z": {"parent_id": "gone"},
+        }
+        line = {
+            "id": "L-x",
+            "stations": [
+                {"station": "A", "branch": None, "seq": 1},
+                {"station": "W", "branch": None, "seq": 2},
+                {"station": "C", "branch": None, "seq": 3},
+                {"station": "Z", "branch": "W", "seq": 4},
+            ],
+            "sections": [{"seq": 1, "line": "L-x", "from": "W", "to": "A"}],
+        }
+        result = lines.under_parents([line], stations, {"P", "W", "C", "Z", "A"})[0]
+        self.assertEqual(
+            [(r["station"], r["branch"], r["seq"]) for r in result["stations"]],
+            [("A", None, 1), ("P", None, 2), ("Z", "P", 3)],
+        )
+        self.assertEqual(result["sections"][0]["from"], "P")
+
+
 class ShapeTests(unittest.TestCase):
     def test_polyline_encoding_matches_the_reference_example(self) -> None:
         points = [(-120.2, 38.5), (-120.95, 40.7), (-126.453, 43.252)]
@@ -212,6 +395,25 @@ class MlitTests(unittest.TestCase):
         with zipfile.ZipFile(buffer, "w") as archive:
             archive.writestr(name, json.dumps({"features": features}))
         return buffer.getvalue()
+
+    def test_other_companies_stations_come_from_the_station_layer(self) -> None:
+        def feature(operator: str, name: str | None, geometry: dict) -> dict:
+            return {"properties": {"N02_003": "烏丸線", "N02_004": operator, "N02_005": name}, "geometry": geometry}
+
+        line = {"type": "LineString", "coordinates": [[135.0, 34.0], [135.002, 34.002]]}
+        found = [
+            feature("京都市", "京都", line),
+            feature("西日本旅客鉄道", "京都", line),
+            feature("京都市", None, line),
+            feature("京都市", "四条", {"type": "Point", "coordinates": [135.0, 34.0]}),
+        ]
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, "w") as archive:
+            archive.writestr("N02-25_GML/UTF-8/N02-25_Station.geojson", json.dumps({"features": found}))
+        self.assertEqual(
+            mlit.other_stations(buffer.getvalue()),
+            [{"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.001, 135.001)}],
+        )
 
     def test_jr_sections_keep_operator_kind_and_points(self) -> None:
         sections = mlit.jr_sections(self.archive("N02-25_GML/UTF-8/N02-25_RailroadSection.geojson"))

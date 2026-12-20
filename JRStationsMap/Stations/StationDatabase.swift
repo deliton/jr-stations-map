@@ -27,9 +27,32 @@ struct StationArea {
     }
 }
 
+struct ShapeRow {
+    let lineID: String
+    let hex: String?
+    let polylines: String
+}
+
 struct StationPage {
     let total: Int
     let stations: [StationRecord]
+}
+
+enum StationLanguage: Equatable {
+    case japanese
+    case english
+
+    static func preferred(_ languages: [String] = Locale.preferredLanguages) -> StationLanguage {
+        let supported = languages.first { $0.hasPrefix("ja") || $0.hasPrefix("en") }
+        return supported?.hasPrefix("en") == true ? .english : .japanese
+    }
+
+    var title: String {
+        switch self {
+        case .japanese: "COALESCE(name_ja, name_en, id)"
+        case .english: "COALESCE(name_en, name_ja, id)"
+        }
+    }
 }
 
 enum StationDatabaseError: Error, Equatable {
@@ -67,12 +90,16 @@ final class StationDatabase {
         return try StationDatabase(url: url)
     }
 
-    func stations(in area: StationArea, limit: Int) throws -> StationPage {
+    func stations(
+        in area: StationArea,
+        limit: Int,
+        language: StationLanguage = .preferred()
+    ) throws -> StationPage {
         let bounds = [area.south, area.north, area.west, area.east]
         let filter = Self.openStationsInArea
         let total = try rows("SELECT COUNT(*) " + filter, bounds) { Int(sqlite3_column_int64($0, 0)) }.reduce(0, +)
         guard total <= limit else { return StationPage(total: total, stations: []) }
-        let sql = "SELECT id, COALESCE(name_en, name_ja, id), lat, lon " + filter + " ORDER BY id"
+        let sql = "SELECT id, \(language.title), lat, lon " + filter + " ORDER BY id"
         let stations = try rows(sql, bounds) { statement in
             StationRecord(
                 id: Self.text(statement, 0),
@@ -82,6 +109,31 @@ final class StationDatabase {
             )
         }
         return StationPage(total: total, stations: stations)
+    }
+
+    func linePaths(_ detail: LineDetail) throws -> [LinePath] {
+        let sql = """
+            SELECT line.id, line.color, line_shape.polyline FROM line_shape
+            JOIN line ON line.id = line_shape.line_id WHERE line_shape.zoom = ?1
+            ORDER BY line.name_kind, line.id
+            """
+        return try rows(sql, [detail.zoom]) { statement in
+            ShapeRow(
+                lineID: Self.text(statement, 0),
+                hex: Self.optionalText(statement, 1),
+                polylines: Self.text(statement, 2)
+            )
+        }
+        .flatMap { row in
+            row.polylines.split(separator: " ").enumerated().map { index, piece in
+                LinePath(
+                    id: "\(row.lineID) \(index)",
+                    lineID: row.lineID,
+                    color: LineColor.color(row.hex),
+                    coordinates: EncodedPolyline.decode(String(piece))
+                )
+            }
+        }
     }
 
     func rows<Row>(_ sql: String, _ values: [Double], row: (OpaquePointer) -> Row) throws -> [Row] {
@@ -103,6 +155,10 @@ final class StationDatabase {
             throw StationDatabaseError.query(String(cString: sqlite3_errmsg(handle)))
         }
         return result
+    }
+
+    static func optionalText(_ statement: OpaquePointer, _ column: Int32) -> String? {
+        sqlite3_column_text(statement, column).map { String(cString: $0) }
     }
 
     static func text(_ statement: OpaquePointer, _ column: Int32) -> String {

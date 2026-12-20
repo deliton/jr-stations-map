@@ -8,15 +8,19 @@ STATION_ARTICLE = """西駅（にしえき）は、架空県西市にある架�
 1888年（明治21年）11月1日：架空鉄道の駅として開業。
 1906年（明治39年）
 12月1日：鉄道国有法により国有化。
-1950年（昭和30年）4月1日 - 駅舎を改築。
+1950年（昭和30年）4月1日 - 駅舎を改
+築。
 令和元年（2019年）5月1日：新しい駅ビルが完成。
+2020年（令和2年）
+3月末：東口に昇降機を設置。
 
 === 年表 ===
 1972年（昭和47年）3月15日：新幹線の駅が開業。
 
 == 駅周辺 ==
-西城跡 - 駅の北にある城の跡。江戸時代に築かれた。
+西城跡（にしじょうあと） - 駅の北にある城の跡。江戸時代に築かれた。
 西港公園
+複々線とは、線路が4本並ぶ区間のことである。
 
 == 脚注 ==
 1888年（明治21年）1月1日：脚注の年は使わない。
@@ -30,7 +34,19 @@ AREA_ARTICLE = """西市（にしし）は、架空県の市。
 == 歴史 ==
 1889年（明治22年）4月1日：町村制の施行により西町が成立。
 1919年（大正8年）11月1日：市制を施行し西市となる。
+1950年（昭和25年）5月1日：市役所の新庁舎が完成。
 """
+
+WARD_ARTICLE = """西区（にしく）は、西市の区。
+
+== 歴史 ==
+1980年：区が置かれる。
+"""
+
+
+def located(*ids: str) -> dict:
+    return {"P131": [{"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": qid}}}} for qid in ids]}
+
 
 ENTITIES = {
     "Q7": {
@@ -44,26 +60,33 @@ ENTITIES = {
                     "qualifiers": {"P582": [{}]},
                 },
                 {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q92"}}}},
-                {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q93"}}}},
+                {"rank": "normal", "mainsnak": {"datavalue": {"value": {"id": "Q94"}}}},
             ]
         },
     },
     "Q92": {"sitelinks": {}},
-    "Q93": {"sitelinks": {"jawiki": {"title": "西市"}}},
+    "Q93": {"sitelinks": {"jawiki": {"title": "西市"}}, "labels": {"ja": {"value": "西市"}, "en": {"value": "Nishi"}}},
+    "Q94": {
+        "sitelinks": {"jawiki": {"title": "西区"}},
+        "claims": located("Q95", "Q93"),
+        "labels": {"ja": {"value": "西区"}, "en": {"value": "Nishi Ward"}},
+    },
+    "Q95": {"sitelinks": {}},
+    "Q96": {"sitelinks": {"jawiki": {"title": "西区"}}, "claims": located("Q92")},
     "Q8": {"sitelinks": {}},
+    "Q10": {"sitelinks": {"jawiki": {"title": "南駅"}}, "claims": located("Q96")},
 }
 
+
+def page(title: str, text: str, revid: int) -> dict:
+    return {"title": title, "extract": text, "revisions": [{"revid": revid, "timestamp": "2026-12-01T00:00:00Z"}]}
+
+
 PAGES = {
-    "西駅": {
-        "title": "西駅",
-        "extract": STATION_ARTICLE,
-        "revisions": [{"revid": 101, "timestamp": "2026-12-01T00:00:00Z"}],
-    },
-    "西市": {
-        "title": "西市",
-        "extract": AREA_ARTICLE,
-        "revisions": [{"revid": 202, "timestamp": "2026-11-01T00:00:00Z"}],
-    },
+    "西駅": page("西駅", STATION_ARTICLE, 101),
+    "西市": page("西市", AREA_ARTICLE, 202),
+    "西区": page("西区", WARD_ARTICLE, 303),
+    "南駅": page("南駅", "南駅（みなみえき）は架空の駅である。", 404),
 }
 
 
@@ -72,94 +95,93 @@ def fake_request(url: str) -> dict:
     if query["action"] == "wbgetentities":
         found = ENTITIES.get(query["ids"])
         return {"entities": {query["ids"]: found} if found else {}}
-    page = PAGES.get(query["titles"])
-    return {"query": {"pages": [page] if page else [{"title": query["titles"], "missing": True}]}}
+    found = PAGES.get(query["titles"])
+    return {"query": {"pages": [found] if found else [{"title": query["titles"], "missing": True}]}}
 
 
 STATIONS = [
-    {"id": "Q7", "name_ja": "西駅", "status": "open", "parent_id": None, "lat": 34.0, "lon": 135.0},
-    {"id": "Q8", "name_ja": "東駅", "status": "open", "parent_id": None, "lat": 34.1, "lon": 135.1},
-    {"id": "Q9", "name_ja": "旧駅", "status": "closed", "parent_id": None, "lat": 34.2, "lon": 135.2},
+    {"id": "Q7", "name_ja": "西駅", "name_en": "Nishi Station", "status": "open", "parent_id": None, "lat": 34.0},
+    {"id": "Q8", "name_ja": "東駅", "name_en": "Higashi Station", "status": "open", "parent_id": None, "lat": 34.1},
+    {"id": "Q9", "name_ja": "旧駅", "status": "closed", "parent_id": None, "lat": 34.2},
+    {"id": "Q11", "name_ja": "東駅", "name_en": "Higashi Station (old)", "status": "closed", "lat": 34.3},
 ]
+
+LINES = [{"name_ja": "西本線", "name_en": "Nishi Main Line"}]
+
+
+def item(year: int | None, text: str, quote: str, source: str = "S1") -> dict:
+    found = {"text": text, "quote": quote, "source": source}
+    return found if year is None else {"year": year} | found
+
 
 REWRITE_REPLY = {
     "about": {
-        "text": "架空鉄道の駅として1888年に開業した、港に近い駅です。",
+        "text": "西駅は架空県西市にある架空旅客鉄道の駅である。",
         "quotes": ["西駅（にしえき）は、架空県西市にある架空旅客鉄道の駅である。"],
     },
     "timeline": [
-        {
-            "year": 1972,
-            "text": "新幹線の駅が開業。",
-            "quote": "1972年（昭和47年）3月15日：新幹線の駅が開業。",
-            "source": "S1",
-        },
-        {
-            "year": 1888,
-            "text": "架空鉄道の駅として開業。",
-            "quote": "1888年（明治21年）11月1日：架空鉄道の駅として開業。",
-            "source": "S1",
-        },
-        {"year": 1906, "text": "国有化される。", "quote": "12月1日：鉄道国有法により国有化。", "source": "S1"},
-        {"year": 1907, "text": "年を間違えた項目。", "quote": "12月1日：鉄道国有法により国有化。", "source": "S1"},
-        {
-            "year": 1919,
-            "text": "西市が誕生。",
-            "quote": "1919年（大正8年）11月1日：市制を施行し西市となる。",
-            "source": "S2",
-        },
-        {"year": 1930, "text": "資料にない出来事。", "quote": "1930年：資料にない文。", "source": "S1"},
-        {
-            "year": 1888,
-            "text": "存在しない資料。",
-            "quote": "1888年（明治21年）11月1日：架空鉄道の駅として開業。",
-            "source": "S9",
-        },
+        item(1972, "新幹線の駅が開業する。", "1972年（昭和47年）3月15日：新幹線の駅が開業。"),
+        item(1888, "架空鉄道の駅として開業する。", "1888年（明治21年）11月1日：架空鉄道の駅として開業。"),
+        item(1906, "鉄道国有法により国有化される。", "12月1日：鉄道国有法により国有化。"),
+        item(1907, "年を間違えた項目。", "12月1日：鉄道国有法により国有化。"),
+        item(1919, "西市となる。", "1919年（大正8年）11月1日：市制を施行し西市となる。", "S2"),
+        item(1930, "資料にない出来事。", "1930年：資料にない文。"),
+        item(1888, "存在しない資料。", "1888年（明治21年）11月1日：架空鉄道の駅として開業。", "S9"),
+        item(1972, "高速の列車が毎時走る。", "1972年（昭和47年）3月15日：新幹線の駅が開業。"),
     ],
     "places": [
         {
             "name": "西城跡",
-            "text": "江戸時代の城の跡。",
-            "quote": "西城跡 - 駅の北にある城の跡。江戸時代に築かれた。",
+            "text": "江戸時代に築かれた城の跡である。",
+            "quotes": ["西城跡（にしじょうあと） - 駅の北にある城の跡。江戸時代に築かれた。"],
             "source": "S1",
         },
+        {"name": "西港公園", "text": "", "quotes": ["西港公園"], "source": "S1"},
+        {"name": "東城跡", "text": "", "quotes": ["西城跡（にしじょうあと） - 駅の北にある城の跡。"], "source": "S1"},
         {
-            "name": "東城跡",
-            "text": "名前が根拠にない。",
-            "quote": "西城跡 - 駅の北にある城の跡。江戸時代に築かれた。",
+            "name": "西城跡",
+            "text": "有名な観光地で人気が高い。",
+            "quotes": ["駅の南に港があり、通勤客が多い。"],
             "source": "S1",
         },
     ],
     "glossary": [
         {
+            "term": "複々線",
+            "text": "線路が4本並ぶ区間のことである。",
+            "quotes": ["複々線とは、線路が4本並ぶ区間のことである。"],
+            "source": "S1",
+        },
+        {
             "term": "鉄道国有法",
-            "reading": "てつどうこくゆうほう",
-            "text": "私鉄を国が買い取った法律。",
-            "quote": "12月1日：鉄道国有法により国有化。",
+            "text": "私鉄を国が買い取った法律である。",
+            "quotes": ["12月1日：鉄道国有法により国有化。"],
             "source": "S1",
         },
         {
             "term": "町村制",
-            "reading": "ちょうそんせい",
             "text": "町と村の制度。",
-            "quote": "1919年（大正8年）11月1日：市制を施行し西市となる。",
+            "quotes": ["1919年（大正8年）11月1日：市制を施行し西市となる。"],
             "source": "S2",
         },
+        {"term": "港", "text": "船の場所。", "quotes": [], "source": "S1"},
     ],
 }
 
 TRANSLATE_REPLY = {
-    "about": "A station near the harbour, opened in 1888 on the Kakū Railway.",
+    "about": "Nishi Station is a station of the Kakū Passenger Railway in Nishi, Kakū Prefecture.",
     "timeline": [
-        "The Kakū Railway station opens.",
-        "The station is nationalized.",
-        "Nishi City is created.",
+        "The station opens on the 架空鉄道.",
+        "The station is nationalized under the Railway Nationalization Act.",
+        "The town becomes the city of 西市.",
         "The Shinkansen station opens.",
     ],
-    "places": [{"name": "Nishi Castle ruins", "text": "Ruins of an Edo-period castle."}],
-    "glossary": [
-        {"term": "Railway Nationalization Act", "text": "The law under which the state bought private railways."}
+    "places": [
+        {"name": "Nishi Jōato", "text": "The ruins of a castle built in the Edo period."},
+        {"name": "Nishikō Park", "text": ""},
     ],
+    "glossary": [{"term": "quadruple track", "text": "A section where four tracks run side by side."}],
+    "romanized": [{"ja": "西城跡", "en": "Nishi Jōato"}, {"ja": "西港公園", "en": "Nishikō Kōen"}],
 }
 
 
