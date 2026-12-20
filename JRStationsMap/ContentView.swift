@@ -6,9 +6,9 @@ struct ContentView: View {
             Image(systemName: "tram.fill")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-                .accessibilityLabel("Train")
+                .accessibilityLabel(Text("電車"))
                 .accessibilityIdentifier("home.icon")
-            Text("JR Stations")
+            Text("JR駅マップ")
                 .font(.title2.bold())
                 .accessibilityIdentifier("home.title")
         }

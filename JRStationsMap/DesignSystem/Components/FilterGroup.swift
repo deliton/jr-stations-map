@@ -1,6 +1,6 @@
 import SwiftUI
 
-enum PlaceFilter: String, CaseIterable, Identifiable {
+enum PlaceFilter: CaseIterable, Identifiable {
     case all
     case temple
     case view
@@ -9,7 +9,15 @@ enum PlaceFilter: String, CaseIterable, Identifiable {
 
     var id: Self { self }
 
-    var title: String { rawValue.capitalized }
+    var title: LocalizedStringKey {
+        switch self {
+        case .all: "すべて"
+        case .temple: "寺院"
+        case .view: "展望"
+        case .museum: "博物館"
+        case .food: "グルメ"
+        }
+    }
 
     var icon: ImageResource {
         switch self {

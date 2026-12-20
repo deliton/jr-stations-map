@@ -7,10 +7,11 @@ enum CalloutPlacement {
 
 struct MapCallout: View {
     let place: MapPlace
-    let kanji: String
-    let meta: String
+    let category: PlaceCategory
+    let walkMinutes: Int
     let placement: CalloutPlacement
     let action: () -> Void
+    @Environment(\.locale) private var locale
 
     var body: some View {
         Button(action: action) {
@@ -32,6 +33,10 @@ struct MapCallout: View {
         RoundedRectangle(cornerRadius: Radius.pt14, style: .continuous)
     }
 
+    private var meta: Text {
+        Text("\(Text(category.title)) · 徒歩\(walkMinutes)分")
+    }
+
     private var tail: some View {
         PinTail()
             .fill(Color(place.layer.tint))
@@ -42,10 +47,10 @@ struct MapCallout: View {
         HStack(spacing: Space.pt10) {
             VStack(alignment: .leading, spacing: Space.pt3) {
                 HStack(alignment: .firstTextBaseline, spacing: Space.pt6) {
-                    Text(place.name)
+                    Text(place.name.resolved(for: locale))
                         .jrTextStyle(.cardTitle)
                         .foregroundStyle(Color(.onDark))
-                    Text(kanji)
+                    Text(place.name.counterpart(for: locale))
                         .jrTextStyle(.jpLabel)
                         .foregroundStyle(Color(.onDarkMuted))
                 }
@@ -54,7 +59,7 @@ struct MapCallout: View {
                     Circle()
                         .fill(Color(place.layer.tint))
                         .frame(width: 8, height: 8)
-                    Text(meta)
+                    meta
                         .jrTextStyle(.meta)
                         .foregroundStyle(Color(.onDarkSecondary))
                 }
@@ -78,12 +83,12 @@ struct MapCallout: View {
 
 #Preview("MapCallout · Above pin", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map) {
-        MapCallout(place: .toji, kanji: "東寺", meta: "Temple · 15 min walk", placement: .abovePin) {}
+        MapCallout(place: .toji, category: .temple, walkMinutes: 15, placement: .abovePin) {}
     }
 }
 
 #Preview("MapCallout · Below pin", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map) {
-        MapCallout(place: .kyotoTower, kanji: "京都タワー", meta: "View · 1 min walk", placement: .belowPin) {}
+        MapCallout(place: .kyotoTower, category: .view, walkMinutes: 1, placement: .belowPin) {}
     }
 }

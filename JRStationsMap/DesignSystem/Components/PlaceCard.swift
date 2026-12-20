@@ -21,12 +21,12 @@ enum PlaceCategory {
     case food
     case museum
 
-    var title: String {
+    var title: LocalizedStringKey {
         switch self {
-        case .temple: "Temple"
-        case .view: "View"
-        case .food: "Food"
-        case .museum: "Museum"
+        case .temple: "寺院"
+        case .view: "展望"
+        case .food: "グルメ"
+        case .museum: "博物館"
         }
     }
 
@@ -41,18 +41,29 @@ enum PlaceCategory {
 }
 
 struct Place: Identifiable, Hashable {
-    let name: String
-    let kanji: String
+    let name: LocalizedText
     let category: PlaceCategory
-    let distance: String
+    let distance: TravelDistance
 
-    var id: String { name }
+    var id: String { name.japanese }
 
     static let nearKyoto: [Place] = [
-        Place(name: "Kyoto Tower", kanji: "京都タワー", category: .view, distance: "1 min"),
-        Place(name: "Kyoto Ramen Kōji", kanji: "京都拉麺小路", category: .food, distance: "In station"),
-        Place(name: "Higashi Hongan-ji", kanji: "東本願寺", category: .temple, distance: "7 min"),
-        Place(name: "Kyoto Railway Museum", kanji: "京都鉄道博物館", category: .museum, distance: "1 stop"),
+        Place(
+            name: LocalizedText(japanese: "京都タワー", english: "Kyoto Tower"),
+            category: .view, distance: .walk(minutes: 1)
+        ),
+        Place(
+            name: LocalizedText(japanese: "京都拉麺小路", english: "Kyoto Ramen Kōji"),
+            category: .food, distance: .inStation
+        ),
+        Place(
+            name: LocalizedText(japanese: "東本願寺", english: "Higashi Hongan-ji"),
+            category: .temple, distance: .walk(minutes: 7)
+        ),
+        Place(
+            name: LocalizedText(japanese: "京都鉄道博物館", english: "Kyoto Railway Museum"),
+            category: .museum, distance: .stops(1)
+        ),
     ]
 }
 
@@ -77,6 +88,7 @@ struct CategoryTag: View {
 struct PlaceCard: View {
     let place: Place
     let onSelect: (Place) -> Void
+    @Environment(\.locale) private var locale
 
     var body: some View {
         Button(action: select) {
@@ -103,17 +115,17 @@ struct PlaceCard: View {
 
     private var details: some View {
         VStack(alignment: .leading, spacing: Space.pt2) {
-            Text(place.name)
+            Text(place.name.resolved(for: locale))
                 .jrTextStyle(.cardTitle)
                 .foregroundStyle(Color(.ink))
                 .multilineTextAlignment(.leading)
                 .lineLimit(2)
-            Text(place.kanji)
+            Text(place.name.counterpart(for: locale))
                 .jrTextStyle(.jpCaption)
                 .foregroundStyle(Color(.textSecondary))
             HStack(spacing: Space.pt5) {
                 JRIcon(resource: .walker, size: Size.iconXS)
-                Text(place.distance)
+                place.distance.text
                     .jrTextStyle(.label)
             }
             .foregroundStyle(Color(.textLabel))

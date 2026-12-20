@@ -19,8 +19,8 @@ struct NavCardStyle {
 }
 
 struct NavCard: View {
-    let title: String
-    let subtitle: String
+    let title: LocalizedStringKey
+    let subtitle: LocalizedStringKey
     let icon: ImageResource
     let style: NavCardStyle
     let action: () -> Void

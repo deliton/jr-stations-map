@@ -6,16 +6,15 @@ struct MapLayer: Identifiable {
         case badge(ImageResource, ColorResource)
     }
 
-    let title: String
+    let id: String
+    let title: LocalizedStringKey
     let marker: Marker
 
-    var id: String { title }
+    static var stations: MapLayer { MapLayer(id: "stations", title: "駅", marker: .dot) }
+    static var history: MapLayer { MapLayer(id: "history", title: "歴史", marker: .badge(.clockHistory, .history)) }
+    static var sights: MapLayer { MapLayer(id: "sights", title: "見どころ", marker: .badge(.star, .sights)) }
 
-    static let stations = MapLayer(title: "Stations", marker: .dot)
-    static let history = MapLayer(title: "History", marker: .badge(.clockHistory, .history))
-    static let sights = MapLayer(title: "Sights", marker: .badge(.star, .sights))
-
-    static let all: [MapLayer] = [.stations, .history, .sights]
+    static var all: [MapLayer] { [.stations, .history, .sights] }
 }
 
 struct LayerChip: View {
@@ -95,7 +94,7 @@ struct LayerChipRow: View {
 }
 
 #Preview("LayerChip · On", traits: .sizeThatFitsLayout) {
-    PreviewPair(ground: .map) { LayerChipRow(enabled: ["Stations", "History", "Sights"]) }
+    PreviewPair(ground: .map) { LayerChipRow(enabled: ["stations", "history", "sights"]) }
 }
 
 #Preview("LayerChip · Off", traits: .sizeThatFitsLayout) {

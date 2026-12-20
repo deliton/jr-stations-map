@@ -25,14 +25,13 @@ struct BottomSheet<Content: View>: View {
 }
 
 struct NearestStation {
-    let name: String
-    let kanji: String
-    let distance: String
-    let walk: String
+    let name: LocalizedText
+    let distance: TravelDistance
+    let walkMinutes: Int
     let lines: [RailLine]
 
     static let kyoto = NearestStation(
-        name: "Kyoto", kanji: "京都", distance: "420 m", walk: "6 min walk",
+        name: LocalizedText(japanese: "京都", english: "Kyoto"), distance: .meters(420), walkMinutes: 6,
         lines: [.kyoto, .sagano, .nara, .shinkansen]
     )
 }
@@ -41,38 +40,44 @@ struct NearestStationSheet: View {
     let station: NearestStation
     let onOpen: () -> Void
     let onNearby: () -> Void
+    @Environment(\.locale) private var locale
 
     var body: some View {
         BottomSheet {
             HStack(alignment: .bottom, spacing: Space.pt12) {
-                VStack(alignment: .leading, spacing: Space.pt4) {
-                    Text("NEAREST STATION")
-                        .jrTextStyle(.eyebrow)
-                        .foregroundStyle(Color(.textSecondary))
-                    HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
-                        Text(station.name)
-                            .jrTextStyle(.titleSheet)
-                            .accessibilityAddTraits(.isHeader)
-                        Text(station.kanji)
-                            .jrTextStyle(.jpSheet)
-                    }
-                    .foregroundStyle(Color(.ink))
-                }
+                title
                 Spacer(minLength: 0)
                 VStack(alignment: .trailing, spacing: 0) {
-                    Text(station.distance)
+                    station.distance.text
                         .jrTextStyle(.heading)
                         .foregroundStyle(Color(.ink))
-                    Text(station.walk)
+                    Text("徒歩\(station.walkMinutes)分")
                         .jrTextStyle(.caption)
                         .foregroundStyle(Color(.textSecondary))
                 }
             }
             LineBadgeGroup(lines: station.lines)
             HStack(spacing: Space.pt10) {
-                JRButton(title: "Open station", kind: .primary, action: onOpen)
-                JRButton(title: "What's nearby", kind: .secondary, action: onNearby)
+                JRButton(title: "駅の詳細", kind: .primary, action: onOpen)
+                JRButton(title: "周辺スポット", kind: .secondary, action: onNearby)
             }
+        }
+    }
+
+    private var title: some View {
+        VStack(alignment: .leading, spacing: Space.pt4) {
+            Text("最寄り駅")
+                .textCase(.uppercase)
+                .jrTextStyle(.eyebrow)
+                .foregroundStyle(Color(.textSecondary))
+            HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
+                Text(station.name.resolved(for: locale))
+                    .jrTextStyle(.titleSheet)
+                    .accessibilityAddTraits(.isHeader)
+                Text(station.name.counterpart(for: locale))
+                    .jrTextStyle(.jpSheet)
+            }
+            .foregroundStyle(Color(.ink))
         }
     }
 }

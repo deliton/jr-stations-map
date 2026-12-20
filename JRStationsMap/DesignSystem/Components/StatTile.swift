@@ -1,16 +1,31 @@
 import SwiftUI
 
-struct Stat: Identifiable, Hashable {
-    let label: String
-    let value: String
+enum StatValue {
+    case year(YearSpan)
+    case count(Int)
 
-    var id: String { label }
+    var text: Text {
+        switch self {
+        case .year(let years): years.text
+        case .count(let count): Text(count, format: IntegerFormatStyle<Int>())
+        }
+    }
+}
 
-    static let kyotoFacts: [Stat] = [
-        Stat(label: "Opened", value: "1877"),
-        Stat(label: "Building", value: "1997"),
-        Stat(label: "JR lines", value: "5"),
-    ]
+struct Stat: Identifiable {
+    let id: String
+    let label: LocalizedStringKey
+    let value: StatValue
+
+    static var opened: Stat { Stat(id: "opened", label: "開業", value: .year(YearSpan(start: 1877))) }
+
+    static var kyotoFacts: [Stat] {
+        [
+            .opened,
+            Stat(id: "building", label: "駅舎", value: .year(YearSpan(start: 1997))),
+            Stat(id: "jr-lines", label: "JR路線", value: .count(5)),
+        ]
+    }
 }
 
 struct StatTile: View {
@@ -21,7 +36,7 @@ struct StatTile: View {
             Text(stat.label)
                 .jrTextStyle(.smallLabel)
                 .foregroundStyle(Color(.textSecondary))
-            Text(stat.value)
+            stat.value.text
                 .jrTextStyle(.statValue)
                 .foregroundStyle(Color(.ink))
         }
@@ -49,5 +64,5 @@ struct StatGrid: View {
 }
 
 #Preview("StatTile · Single", traits: .sizeThatFitsLayout) {
-    PreviewPair { StatTile(stat: Stat(label: "Opened", value: "1877")) }
+    PreviewPair { StatTile(stat: .opened) }
 }

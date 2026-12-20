@@ -39,17 +39,25 @@ struct MapPinSize {
 }
 
 struct MapPlace: Identifiable {
-    let name: String
+    let name: LocalizedText
     let icon: ImageResource
     let layer: PinLayer
 
-    var id: String { name }
+    var id: String { name.japanese }
 
-    static let toji = MapPlace(name: "Tō-ji", icon: .pagoda, layer: .history)
-    static let honganji = MapPlace(name: "Higashi Hongan-ji", icon: .temple, layer: .history)
-    static let kyotoTower = MapPlace(name: "Kyoto Tower", icon: .tower, layer: .sights)
-    static let railwayMuseum = MapPlace(name: "Kyoto Railway Museum", icon: .train, layer: .sights)
-    static let fushimiInari = MapPlace(name: "Fushimi Inari", icon: .toriiAlt, layer: .sights)
+    static let toji = MapPlace(name: LocalizedText(japanese: "東寺", english: "Tō-ji"), icon: .pagoda, layer: .history)
+    static let honganji = MapPlace(
+        name: LocalizedText(japanese: "東本願寺", english: "Higashi Hongan-ji"), icon: .temple, layer: .history
+    )
+    static let kyotoTower = MapPlace(
+        name: LocalizedText(japanese: "京都タワー", english: "Kyoto Tower"), icon: .tower, layer: .sights
+    )
+    static let railwayMuseum = MapPlace(
+        name: LocalizedText(japanese: "京都鉄道博物館", english: "Kyoto Railway Museum"), icon: .train, layer: .sights
+    )
+    static let fushimiInari = MapPlace(
+        name: LocalizedText(japanese: "伏見稲荷大社", english: "Fushimi Inari"), icon: .toriiAlt, layer: .sights
+    )
 
     static let aroundKyoto: [MapPlace] = [.toji, .honganji, .kyotoTower, .railwayMuseum, .fushimiInari]
 }
@@ -57,6 +65,7 @@ struct MapPlace: Identifiable {
 struct MapPin: View {
     let place: MapPlace
     let size: MapPinSize
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(spacing: -1) {
@@ -71,7 +80,7 @@ struct MapPin: View {
         }
         .jrShadow(.pin)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(place.name)
+        .accessibilityLabel(place.name.resolved(for: locale))
     }
 }
 

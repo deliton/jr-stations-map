@@ -48,7 +48,7 @@ extension View {
     func shimmering(_ isAnimated: Bool = true) -> some View {
         modifier(Looping(animation: .easeInOut(duration: Motion.shimmer), isAnimated: isAnimated))
             .accessibilityElement(children: .ignore)
-            .accessibilityLabel("Loading")
+            .accessibilityLabel(Text("読み込み中"))
     }
 
     func pulsing(_ isAnimated: Bool) -> some View {

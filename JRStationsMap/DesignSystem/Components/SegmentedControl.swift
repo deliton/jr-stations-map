@@ -1,12 +1,23 @@
 import SwiftUI
 
+struct Segment: Identifiable {
+    let id: String
+    let title: LocalizedStringKey
+
+    static var overview: Segment { Segment(id: "overview", title: "概要") }
+    static var history: Segment { Segment(id: "history", title: "歴史") }
+    static var explore: Segment { Segment(id: "explore", title: "周辺") }
+
+    static var stationSections: [Segment] { [.overview, .history, .explore] }
+}
+
 struct SegmentedControl: View {
-    let options: [String]
+    let options: [Segment]
     @Binding var selection: String
 
     var body: some View {
         HStack(spacing: Space.pt6) {
-            ForEach(options, id: \.self) { option in
+            ForEach(options) { option in
                 SegmentedControlSegment(option: option, selection: $selection)
             }
         }
@@ -17,14 +28,14 @@ struct SegmentedControl: View {
 }
 
 struct SegmentedControlSegment: View {
-    let option: String
+    let option: Segment
     @Binding var selection: String
 
     var body: some View {
-        let isActive = option == selection
+        let isActive = option.id == selection
         let shape = RoundedRectangle(cornerRadius: Radius.pt11, style: .continuous)
         return Button(action: select) {
-            Text(option)
+            Text(option.title)
                 .jrTextStyle(.segment)
                 .foregroundStyle(Color(isActive ? .onPrimary : .textLabel))
                 .frame(maxWidth: .infinity)
@@ -37,14 +48,14 @@ struct SegmentedControlSegment: View {
     }
 
     func select() {
-        selection = option
+        selection = option.id
     }
 }
 
 #Preview("SegmentedControl · Station sections", traits: .sizeThatFitsLayout) {
-    PreviewPair { SegmentedControl(options: ["Overview", "History", "Explore"], selection: .constant("Overview")) }
+    PreviewPair { SegmentedControl(options: Segment.stationSections, selection: .constant("overview")) }
 }
 
 #Preview("SegmentedControl · Middle selected", traits: .sizeThatFitsLayout) {
-    PreviewPair { SegmentedControl(options: ["Overview", "History", "Explore"], selection: .constant("History")) }
+    PreviewPair { SegmentedControl(options: Segment.stationSections, selection: .constant("history")) }
 }
