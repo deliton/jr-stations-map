@@ -38,16 +38,23 @@ def uncovered_lines(xcresult: str, path: str, run=subprocess.run) -> list[int]:
         text=True,
     )
     if result.returncode != 0:
+        print(f"could not read line coverage of {path}: {result.stderr.strip()}")
         return []
-    lines = next(iter(json.loads(result.stdout).values()), [])
+    found = json.loads(result.stdout)
+    lines = found.get(path) or next(iter(found.values()), []) if isinstance(found, dict) else found
     return sorted(line["line"] for line in lines if line.get("isExecutable") and line.get("executionCount") == 0)
 
 
-def with_uncovered(data: dict, xcresult: str, repo_root: str, run=subprocess.run) -> dict:
-    root = repo_root.rstrip("/") + "/"
+def with_uncovered(data: dict, report: dict, repo_root: str, xcresult: str, run=subprocess.run) -> dict:
+    sources = {
+        relative(entry["path"], repo_root): entry["path"]
+        for target in report.get("targets", [])
+        if target.get("name") == data["target"]
+        for entry in target.get("files", [])
+    }
     for path, entry in data["files"].items():
         if entry["covered"] < entry["executable"]:
-            entry["uncovered"] = uncovered_lines(xcresult, root + path, run)
+            entry["uncovered"] = uncovered_lines(xcresult, sources[path], run)
     return data
 
 
@@ -123,7 +130,9 @@ def extract(args: argparse.Namespace) -> int:
         capture_output=True,
         text=True,
     ).stdout
-    data = with_uncovered(from_xccov(json.loads(raw), args.target, args.repo_root), args.xcresult, args.repo_root)
+    report = json.loads(raw)
+    data = from_xccov(report, args.target, args.repo_root)
+    data = with_uncovered(data, report, args.repo_root, args.xcresult)
     Path(args.out).write_text(json.dumps(data, indent=2, sort_keys=True), encoding="utf-8")
     print(f"wrote {len(data['files'])} files to {args.out}")
     return 0

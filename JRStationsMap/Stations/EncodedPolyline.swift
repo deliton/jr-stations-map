@@ -3,17 +3,17 @@ import MapKit
 enum EncodedPolyline {
     static func decode(_ text: String) -> [CLLocationCoordinate2D] {
         var bytes = Array(text.utf8)[...]
+        var deltas: [Int] = []
+        while let delta = number(&bytes) {
+            deltas.append(delta)
+        }
         var latitude = 0
         var longitude = 0
-        var coordinates: [CLLocationCoordinate2D] = []
-        while let deltaLatitude = number(&bytes), let deltaLongitude = number(&bytes) {
-            latitude += deltaLatitude
-            longitude += deltaLongitude
-            coordinates.append(
-                CLLocationCoordinate2D(latitude: Double(latitude) / 1e5, longitude: Double(longitude) / 1e5)
-            )
+        return stride(from: 1, to: deltas.count, by: 2).map { index in
+            latitude += deltas[index - 1]
+            longitude += deltas[index]
+            return CLLocationCoordinate2D(latitude: Double(latitude) / 1e5, longitude: Double(longitude) / 1e5)
         }
-        return coordinates
     }
 
     static func number(_ bytes: inout ArraySlice<UInt8>) -> Int? {
