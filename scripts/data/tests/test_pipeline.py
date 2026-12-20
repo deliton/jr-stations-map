@@ -55,7 +55,7 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(1,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(2,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_lines_and_shapes_reach_the_database(self) -> None:

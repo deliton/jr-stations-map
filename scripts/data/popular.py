@@ -22,6 +22,23 @@ def load(path: Path = DEFINITIONS) -> list[dict]:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def endpoints(definitions: list[dict]) -> set[str]:
+    return {station for definition in definitions for s in definition["sections"] for station in (s["from"], s["to"])}
+
+
+def follow(definitions: list[dict], moved: dict[str, str]) -> list[dict]:
+    return [
+        {
+            **definition,
+            "sections": [
+                {**s, "from": moved.get(s["from"], s["from"]), "to": moved.get(s["to"], s["to"])}
+                for s in definition["sections"]
+            ],
+        }
+        for definition in definitions
+    ]
+
+
 def trace(previous: dict[str, str | None], end: str) -> list[str]:
     path = [end]
     while previous[path[-1]] is not None:

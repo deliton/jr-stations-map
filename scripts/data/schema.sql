@@ -1,4 +1,4 @@
-PRAGMA user_version = 1;
+PRAGMA user_version = 2;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -31,7 +31,9 @@ CREATE TABLE station (
     apple_place_id TEXT,
     parent_id TEXT REFERENCES station (id),
     use_state TEXT,
-    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'suspended', 'closed')),
+    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'suspended', 'closed', 'removed', 'transferred', 'merged')),
+    missing_since TEXT,
+    replaced_by TEXT,
     source TEXT NOT NULL,
     license TEXT NOT NULL
 );
