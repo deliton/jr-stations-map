@@ -62,27 +62,49 @@ class WikidataTests(unittest.TestCase):
 
 
 def station(sid: str, name: str, lat: float, lon: float, operators: list[str]) -> dict:
-    return {"id": sid, "name_ja": name, "lat": lat, "lon": lon, "operators": operators}
+    return {"id": sid, "name_ja": name, "lat": lat, "lon": lon, "operators": operators, "status": "open"}
 
 
 class MissingStationTests(unittest.TestCase):
-    def test_n02_stations_split_into_known_joined_and_absent(self) -> None:
+    def test_n02_stations_split_into_known_joined_moved_and_absent(self) -> None:
         stations = [
             station("Q1", "米原駅", 35.3147, 136.2906, ["jr-central"]),
             station("Q2", "JR西日本京都駅", 34.9854, 135.7587, ["jr-west"]),
             station("Q3", "遠い駅", None, None, ["jr-west"]),
+            station("Q4", "坂田駅", 35.3783, 136.265, ["jr-west"]),
+            station("Q5", "大久保駅", 34.68, 134.94, ["jr-west"]),
+            station("Q6", "大久保駅", 35.0, 135.5, ["jr-west"]),
+            {**station("Q7", "旧駅", 35.1, 135.1, ["jr-west"]), "status": "closed"},
+            station("Q8", "広駅", 34.5, 133.5, ["jr-west"]),
         ]
         features = [
             {"operator": "jr-west", "name": "米原", "point": (35.3148, 136.2907)},
             {"operator": "jr-central", "name": "米原", "point": (35.3148, 136.2907)},
             {"operator": "jr-west", "name": "京都", "point": (34.9855, 135.7588)},
             {"operator": "jr-west", "name": "遠い", "point": (35.0, 135.0)},
+            {"operator": "jr-west", "name": "坂田", "point": (35.3504, 136.2822)},
+            {"operator": "jr-west", "name": "坂田", "point": (35.3506, 136.2824)},
+            {"operator": "jr-west", "name": "大久保", "point": (34.9, 135.2)},
+            {"operator": "jr-west", "name": "旧", "point": (35.5, 135.5)},
+            {"operator": "jr-west", "name": "広", "point": (34.5001, 133.5001)},
+            {"operator": "jr-west", "name": "広", "point": (34.6, 133.6)},
             {"operator": "jr-west", "name": "彦根", "point": (35.2716, 136.2614)},
             {"operator": "jr-west", "name": "彦根", "point": (35.2717, 136.2615)},
         ]
-        joined, absent = missing.split(features, stations)
+        joined, moved, absent = missing.split(features, stations)
         self.assertEqual(dict(joined), {"Q1": {"jr-west"}})
-        self.assertEqual([(f["name"], f["operator"]) for f in absent], [("彦根", "jr-west"), ("遠い", "jr-west")])
+        self.assertEqual(moved, {"Q3": (35.0, 135.0), "Q4": (35.3505, 136.2823)})
+        self.assertEqual(
+            [(f["name"], f["operator"]) for f in absent],
+            [("大久保", "jr-west"), ("彦根", "jr-west"), ("旧", "jr-west")],
+        )
+
+    def test_a_moved_station_takes_the_n02_position_and_says_so(self) -> None:
+        sakata = station("Q4", "坂田駅", 35.3783, 136.265, ["jr-west"])
+        self.assertEqual(missing.placed(sakata, {}), {**sakata, "position": "wikidata"})
+        moved = missing.placed(sakata, {"Q4": (35.3505, 136.2823)})
+        self.assertEqual((moved["lat"], moved["lon"], moved["position"]), (35.3505, 136.2823, "mlit-n02"))
+        self.assertIsNone(missing.placed(station("Q3", "遠い駅", None, None, []), {})["position"])
 
     def test_absent_stations_are_found_by_label_near_the_n02_point(self) -> None:
         asked: list[str] = []
@@ -128,7 +150,8 @@ class MissingStationTests(unittest.TestCase):
             [("Q7", ["jr-central", "jr-west"]), ("Q11", ["jr-west"]), ("Q99", ["jr-west"])],
         )
         self.assertIsNone(result[1]["parent_id"])
-        self.assertEqual(missing.add(stations, [], set(), fixtures.fake_request), stations)
+        unchanged = missing.add(stations, [], set(), fixtures.fake_request)
+        self.assertEqual(unchanged, [{**s, "position": "wikidata"} for s in stations])
 
     def test_label_query_asks_for_stations_and_their_operators(self) -> None:
         query = wikidata.labelled_query(["彦根駅", "京田辺駅"])

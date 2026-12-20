@@ -32,6 +32,7 @@ COVERAGE_FIELDS = {
     "prefecture": lambda s: s["prefecture_ja"] is not None,
     "city": lambda s: s["city_ja"] is not None,
     "romaji": lambda s: s["name_romaji"] is not None,
+    "position_from_n02": lambda s: s["position"] == "mlit-n02",
 }
 
 

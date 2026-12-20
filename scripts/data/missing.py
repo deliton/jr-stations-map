@@ -6,6 +6,8 @@ from geo import distance_km
 from web import request_json
 
 MATCH_KM = 0.5
+ONE_PLACE_KM = 1.0
+IN_SERVICE = ("open", "suspended")
 BATCH = 100
 SUFFIX = "駅"
 
@@ -22,18 +24,45 @@ def near(found: list[dict], point: tuple[float, float]) -> list[dict]:
     return [station for station in found if distance_km((station["lat"], station["lon"]), point) <= MATCH_KM]
 
 
-def split(features: list[dict], stations: list[dict]) -> tuple[dict[str, set[str]], list[dict]]:
+def one_place(points: list[tuple[float, float]]) -> bool:
+    return all(distance_km(points[0], point) <= ONE_PLACE_KM for point in points)
+
+
+def centre(points: list[tuple[float, float]]) -> tuple[float, float]:
+    return round(sum(p[0] for p in points) / len(points), 6), round(sum(p[1] for p in points) / len(points), 6)
+
+
+def split(features: list[dict], stations: list[dict]) -> tuple[dict[str, set[str]], dict[str, tuple], list[dict]]:
     by_name = located(stations)
+    named: dict[tuple[str, str], list[dict]] = defaultdict(list)
+    for station in stations:
+        if station["status"] in IN_SERVICE:
+            for operator in station["operators"]:
+                named[(operator, transfers.base_name(station["name_ja"]))].append(station)
+    first: dict[tuple[str, str], dict] = {}
+    places: dict[tuple[str, str], list[tuple[float, float]]] = defaultdict(list)
+    seen_near: set[tuple[str, str]] = set()
     joined: dict[str, set[str]] = defaultdict(set)
-    absent: dict[tuple[str, str], dict] = {}
     for feature in features:
-        here = near(by_name.get(transfers.base_name(feature["name"]), []), feature["point"])
-        if not here:
-            absent.setdefault((feature["name"], feature["operator"]), feature)
-        elif not any(feature["operator"] in station["operators"] for station in here):
+        key = (feature["operator"], transfers.base_name(feature["name"]))
+        first.setdefault(key, feature)
+        places[key].append(feature["point"])
+        here = near(by_name.get(key[1], []), feature["point"])
+        if here:
+            seen_near.add(key)
+        if here and not any(feature["operator"] in station["operators"] for station in here):
             nearest = min(here, key=lambda s: distance_km((s["lat"], s["lon"]), feature["point"]))
             joined[nearest["id"]].add(feature["operator"])
-    return joined, [absent[key] for key in sorted(absent)]
+    moved: dict[str, tuple[float, float]] = {}
+    absent = []
+    for key in sorted(places):
+        if key in seen_near:
+            continue
+        if len(named[key]) == 1 and one_place(places[key]):
+            moved[named[key][0]["id"]] = centre(places[key])
+        else:
+            absent.append(first[key])
+    return joined, moved, absent
 
 
 def run_by_others(binding: dict, jr_qids: set[str]) -> bool:
@@ -65,14 +94,21 @@ def look_up(absent: list[dict], jr_qids: set[str], request=request_json) -> list
     return [found[key] for key in sorted(found, key=wikidata.sort_key)]
 
 
+def placed(station: dict, moved: dict[str, tuple]) -> dict:
+    point = moved.get(station["id"])
+    if point is None:
+        return {**station, "position": "wikidata" if station["lat"] is not None else None}
+    return {**station, "lat": point[0], "lon": point[1], "position": "mlit-n02"}
+
+
 def add(stations: list[dict], features: list[dict], jr_qids: set[str], request=request_json) -> list[dict]:
-    joined, absent = split(features, stations)
+    joined, moved, absent = split(features, stations)
     known = {station["id"] for station in stations}
     extra = [station for station in look_up(absent, jr_qids, request) if station["id"] not in known] if absent else []
     known |= {station["id"] for station in extra}
     updated = [
-        {**station, "operators": sorted(set(station["operators"]) | joined.get(station["id"], set()))}
+        placed({**station, "operators": sorted(set(station["operators"]) | joined.get(station["id"], set()))}, moved)
         for station in stations
     ]
-    added = [wikidata.with_parent(station, known) for station in extra]
+    added = [placed(wikidata.with_parent(station, known), moved) for station in extra]
     return sorted(updated + added, key=lambda station: wikidata.sort_key(station["id"]))
