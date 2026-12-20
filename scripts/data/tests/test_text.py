@@ -211,6 +211,34 @@ class AiTests(unittest.TestCase):
         empty = {"about": "", "timeline": [], "places": [], "glossary": [], "romanized": []}
         self.assertIsNone(text_ai.merge(nothing, empty)["about"])
 
+    def test_repairs_date_prefixes_place_aliases_and_allows_section_headings(self) -> None:
+        checker = text_ai.Checker(self.sources, "西")
+        event = {"year": 1906, "text": "国有化される。", "quote": "1888年（明治21年）12月1日：鉄道国有法により国有化。"}
+        repaired = checker.repaired("timeline", event | {"source": "S1"})
+        self.assertEqual(repaired["quote"], "12月1日：鉄道国有法により国有化。")
+        self.assertIsNone(checker.timeline(repaired))
+        self.assertEqual(checker.repaired("glossary", {"term": "x"}), {"term": "x"})
+        self.assertEqual(checker.repaired("places", {"name": "西城跡（にしじょうあと）"})["name"], "西城跡")
+        self.assertIn("駅周辺", text_ai.heading_of(self.sources[0]["text"], "西港公園"))
+        self.assertEqual(text_ai.heading_of("本文", "ない"), "")
+        self.assertTrue(checker.supported("駅周辺の公園。", ["西港公園"]))
+
+    def test_labels_from_wikidata_operators_and_suffixed_readings(self) -> None:
+        self.assertEqual(self.sources[1]["labels"], {"西区": "Nishi Ward", "西市": "Nishi"})
+        self.assertEqual(self.sources[0]["labels"], {})
+        operators = [
+            {"id": "jr-west", "name_ja": "西日本旅客鉄道", "name_en": "JR West"},
+            {"id": "x", "name_ja": "某", "name_en": "X"},
+        ]
+        found = text_names.labels([], [], operators)
+        self.assertEqual(found["JR西日本"], "JR West")
+        self.assertEqual(found["西日本旅客鉄道"], "JR West")
+        self.assertTrue(text_names.same_reading("Hyōgo Prefecture", "ひょうごけん"))
+        self.assertTrue(text_names.same_reading("Sanyō Akashi Station", "サンヨウアカシエキ"))
+        self.assertFalse(text_names.same_reading("Hyōgo Castle", "ひょうごけん"))
+        names = text_names.table(["西市の駅"], self.sources, {})
+        self.assertEqual(names["西市"]["en"], "Nishi")
+
 
 class NamesTests(unittest.TestCase):
     def test_romaji_follows_modified_hepburn(self) -> None:
@@ -362,7 +390,7 @@ class RunTests(unittest.TestCase):
         self.assertNotIn("continued", record["rule_timeline"][4])
         status = text_run.process(text_run.prepare(fx.STATIONS[0], fx.fake_request), object(), self.root / "out", "x")
         self.assertEqual(status, "unchanged")
-        with mock.patch.object(text_ai, "PROMPT_VERSION", 3):
+        with mock.patch.object(text_ai, "PROMPT_VERSION", text_ai.PROMPT_VERSION + 1):
             self.assertFalse(text_run.unchanged(record, text_run.prepare(fx.STATIONS[0], fx.fake_request)))
         dry = text_run.process(text_run.prepare(fx.STATIONS[0], fx.fake_request), None, self.root / "out", "x")
         self.assertEqual(dry, "kept")

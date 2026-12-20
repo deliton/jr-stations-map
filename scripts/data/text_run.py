@@ -15,6 +15,7 @@ NOTICE = {
     "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0).",
 }
 TRANSLATION_INPUT_TOKENS = 1500
+HIDDEN = ("text", "readings", "labels")
 
 
 def shown_stations(data_dir: Path) -> list[dict]:
@@ -35,9 +36,12 @@ def pick(data_dir: Path, ids: list[str] | None) -> list[dict]:
 
 def name_labels(data_dir: Path) -> dict[str, str]:
     stations = json.loads((data_dir / "stations.json").read_text(encoding="utf-8"))
-    lines_path = data_dir / "lines.json"
-    lines = json.loads(lines_path.read_text(encoding="utf-8")) if lines_path.exists() else []
-    return text_names.labels(stations, lines)
+    lines = optional_json(data_dir / "lines.json")
+    return text_names.labels(stations, lines, optional_json(data_dir / "operators.json"))
+
+
+def optional_json(path: Path) -> list[dict]:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
 def rule_timeline(sources: list[dict]) -> list[dict]:
@@ -73,7 +77,7 @@ def base_record(job: dict, today: str, status: str) -> dict:
         "prompt_version": text_ai.PROMPT_VERSION,
         "notice": NOTICE,
         "sources": [
-            {key: value for key, value in s.items() if key not in ("text", "readings")} | {"chars": len(s["text"])}
+            {key: value for key, value in s.items() if key not in HIDDEN} | {"chars": len(s["text"])}
             for s in job["sources"]
         ],
         "rule_timeline": job["rules"],

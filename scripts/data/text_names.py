@@ -64,8 +64,40 @@ def fold(text: str) -> str:
     return plain
 
 
+SUFFIXES = (
+    ("えき", "station"),
+    ("けん", "prefecture"),
+    ("し", "city"),
+    ("く", "ward"),
+    ("ちょう", "town"),
+    ("まち", "town"),
+    ("むら", "village"),
+    ("せん", "line"),
+    ("じんじゃ", "shrine"),
+    ("じょう", "castle"),
+    ("こうえん", "park"),
+)
+JR_SHORT = {
+    "jr-hokkaido": "JR北海道",
+    "jr-east": "JR東日本",
+    "jr-central": "JR東海",
+    "jr-west": "JR西日本",
+    "jr-shikoku": "JR四国",
+    "jr-kyushu": "JR九州",
+}
+
+
 def same_reading(english: str, kana: str) -> bool:
-    return bool(english.strip()) and fold(english) == fold(romaji(kana))
+    if not english.strip():
+        return False
+    target = fold(english)
+    if target == fold(romaji(kana)):
+        return True
+    plain_kana = hiragana(kana)
+    return any(
+        plain_kana.endswith(ending) and target == fold(romaji(plain_kana[: -len(ending)])) + word
+        for ending, word in SUFFIXES
+    )
 
 
 def furigana(text: str) -> dict[str, str]:
@@ -83,9 +115,16 @@ def macron_words(text: str) -> set[str]:
     return set(MACRON_WORD.findall(plain(text)))
 
 
-def labels(stations: list[dict], lines: list[dict]) -> dict[str, str]:
+def operator_labels(operators: list[dict]) -> list[dict]:
+    short = [
+        {"name_ja": JR_SHORT[item["id"]], "name_en": item["name_en"]} for item in operators if item["id"] in JR_SHORT
+    ]
+    return [*operators, *short]
+
+
+def labels(stations: list[dict], lines: list[dict], operators: list[dict] | None = None) -> dict[str, str]:
     seen: dict[str, set[str]] = {}
-    for item in [*stations, *lines]:
+    for item in [*stations, *lines, *operator_labels(operators or [])]:
         if item.get("name_ja") and item.get("name_en"):
             seen.setdefault(item["name_ja"], set()).add(plain(item["name_en"]))
     return {name: next(iter(english)) for name, english in seen.items() if len(english) == 1}
@@ -94,7 +133,10 @@ def labels(stations: list[dict], lines: list[dict]) -> dict[str, str]:
 def table(texts: list[str], sources: list[dict], labels: dict[str, str]) -> dict[str, dict]:
     joined = "\n".join(texts)
     entries: dict[str, dict] = {}
-    for name, english in labels.items():
+    found = dict(labels)
+    for source in sources:
+        found |= source.get("labels", {})
+    for name, english in found.items():
         if name in joined:
             entries[name] = {"ja": name, "en": plain(english), "kana": None}
     for source in sources:

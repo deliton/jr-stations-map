@@ -5,7 +5,7 @@ import text_dates
 import text_names
 
 MODEL = "claude-haiku-5-5"
-PROMPT_VERSION = 2
+PROMPT_VERSION = 3
 EFFORT = "low"
 MAX_TOKENS = 16000
 TIMELINE_MAX = 12
@@ -17,6 +17,8 @@ QUOTE_MIN = 6
 SUPPORT_MIN = 0.85
 SPACES = re.compile(r"\s+")
 CONTENT = re.compile(r"[\u4e00-\u9fff々\u30a0-\u30ffA-Za-z0-9]")
+DATE_PREFIX = re.compile(r"^\s*\d{4}年(?:[（(][^）)]*[）)])?\s*")
+ALIAS = re.compile(r"[（(][^）)]*[）)]")
 
 REWRITE_SYSTEM = """あなたは駅案内アプリの編集者です。渡された資料（ウィキペディア日本語版の抜粋）だけを読み、\
 同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。
@@ -31,8 +33,10 @@ text に書く内容は、すべてその quote / quotes の中にあること�
 - 範囲や意味を変えない。「当駅では初めて」を「日本で初めて」のように広げない。
 - timeline: 駅と周辺地域の歴史の節目を古い順に最大12件。year は西暦の整数で、quote の年と同じにする。\
 text は1文、60字以内で「〜が開業する」「〜となる」のような現在形で書く。\
+年の見出しの下にある月日の行を使うときは、年の見出しではなく、その月日の行を quote に写す。\
 JR以外の会社（私鉄・市電・地下鉄など）の出来事なら、text の初めに会社名を書く。
 - places: 資料が駅の近くにあると書いている名所（寺社、城、博物館、展望台、公園など）を最大6件。\
+学校・役所・病院・店・会社・道路・商店街は入れない。name は資料の表記どおりにし、括弧の中の別名は入れない。\
 quotes には名前が書かれた文を入れる。資料がその場所を説明している場合だけ、何の場所かを text に1文で書く。\
 名前しか書かれていなければ text は空文字にする。
 - glossary: 資料の文がその意味を説明している語だけを最大6件。text は quotes の言葉を使った1文の説明。\
@@ -49,7 +53,12 @@ Names of places, stations, lines, ships and people:
 - If a name is in the name table with an English form, use exactly that English form.
 - If a name is in the name table with only a kana reading, romanize that reading in modified Hepburn with macrons, \
 split into words, and add it to "romanized" as {"ja": name, "en": your romanization}.
-- Any other Japanese name stays in Japanese script inside the English text. Never guess a reading.
+- When a reading ends in a word such as 駅, 県, 市, 区, 町, 村, 線, 神社, 城 or 公園, translate that ending \
+(Station, Prefecture, City, Ward, Town, Village, Line, Shrine, Castle, Park) and romanize the rest.
+- Any other name of a specific place, station, line, ship or person stays in Japanese script inside the English text. \
+Never guess a reading.
+Translate everything that is not such a name, including companies, organizations, events and common nouns \
+(国鉄 is JNR, 阪神・淡路大震災 is the Great Hanshin-Awaji Earthquake, 駅舎 is the station building).
 For "places", "name" follows the same rules; leave it empty when the name has no English form or kana reading.
 For "glossary", "term" is an English translation of the meaning (複々線 is "quadruple track"), not a romanization.
 Return one translation for each item, in the same order."""
@@ -165,6 +174,14 @@ def quotes_problem(quotes: list[str], text: str | None, minimum: int = QUOTE_MIN
     return next((problem for quote in quotes if (problem := quote_problem(quote, text, minimum))), None)
 
 
+def heading_of(source: str, quote: str) -> str:
+    position = squeeze(source).find(squeeze(quote))
+    if position < 0:
+        return ""
+    before = re.findall(r"【[^】]*】", squeeze(source)[:position])
+    return before[-1] if before else ""
+
+
 class Checker:
     def __init__(self, sources: list[dict], station_name: str) -> None:
         self.by_id = {source["id"]: source["text"] for source in sources}
@@ -172,7 +189,20 @@ class Checker:
         self.allowed = station_name + "駅当"
 
     def supported(self, text: str, quotes: list[str]) -> bool:
-        return support(text, quotes, self.allowed) >= SUPPORT_MIN
+        headings = "".join(heading_of(self.everything, quote) for quote in quotes)
+        return support(text, quotes, self.allowed + headings) >= SUPPORT_MIN
+
+    def repaired(self, kind: str, item: dict) -> dict:
+        if kind == "places":
+            return item | {"name": ALIAS.sub("", item.get("name", "")).strip()}
+        if kind != "timeline":
+            return item
+        source = self.by_id.get(item.get("source", ""))
+        quote = item.get("quote", "")
+        bare = DATE_PREFIX.sub("", quote)
+        if bare != quote and quote_problem(quote, source) and not quote_problem(bare, source):
+            return item | {"quote": bare}
+        return item
 
     def timeline(self, event: dict) -> str | None:
         source = self.by_id.get(event.get("source", ""))
@@ -234,7 +264,8 @@ def validate(result: dict, sources: list[dict], station_name: str = "") -> tuple
         ("glossary", checker.term, GLOSSARY_MAX),
     ):
         kept[kind] = []
-        for item in result[kind]:
+        for original in result[kind]:
+            item = checker.repaired(kind, original)
             problem = check(item) or ("over the limit" if len(kept[kind]) >= limit else None)
             if problem:
                 dropped.append({"kind": kind, "reason": problem, "item": item})
