@@ -55,6 +55,19 @@ class CodeTests(unittest.TestCase):
         }
         lines.numbers_for(rows, codes)
         self.assertEqual([row["code"] for row in rows], ["JR-A01", "JR-A02", "JR-A03", None])
+        lines.numbers_for(rows, codes, shinkansen=True)
+        self.assertEqual([row["code"] for row in rows], [None, None, None, None])
+
+    def test_the_most_common_prefix_wins_at_a_shared_station(self) -> None:
+        rows = [{"station": s} for s in "ABCD"]
+        codes = {
+            "A": {"number": ["JK01", "JT01"]},
+            "B": {"number": ["JK02", "JT02"]},
+            "C": {"number": ["JK03", "JT03"]},
+            "D": {"number": ["JT04"]},
+        }
+        lines.numbers_for(rows, codes)
+        self.assertEqual([row["code"] for row in rows], ["JT01", "JT02", "JT03", "JT04"])
 
 
 class OrderTests(unittest.TestCase):
@@ -115,8 +128,8 @@ class ShapeTests(unittest.TestCase):
         self.assertEqual(shapes.encode(points), "_p~iF~ps|U_ulLnnqC_mqNvxq`@")
 
     def test_pieces_join_end_to_end_and_simplify(self) -> None:
-        merged = shapes.merge([[(1.0, 0.0), (2.0, 0.0)], [(0.0, 0.0), (1.0, 0.0)], [(2.0, 0.0), (2.0, 1.0)]])
-        self.assertEqual(merged, [[(0.0, 0.0), (1.0, 0.0), (2.0, 0.0), (2.0, 1.0)]])
+        merged = shapes.merge([[(1.0, 0.0), (2.0, 0.0)], [(0.0, 0.0), (1.00001, 0.0)], [(2.0, 0.0), (2.0, 1.0)]])
+        self.assertEqual(merged, [[(0.0, 0.0), (1.00001, 0.0), (2.0, 0.0), (2.0, 1.0)]])
         self.assertEqual(shapes.simplify([(0.0, 0.0), (1.0, 0.0001), (2.0, 0.0)], 0.01), [(0.0, 0.0), (2.0, 0.0)])
         self.assertEqual(
             shapes.merge([[(0.0, 0.0), (1.0, 0.0)], [(1.0, 0.0), (0.0, 0.0)]]), [[(1.0, 0.0), (0.0, 0.0), (1.0, 0.0)]]
@@ -141,8 +154,34 @@ class ShapeTests(unittest.TestCase):
         other = {"operator": "jr-west", "shinkansen": False, "name": "埼京線", "points": [(139.0, 35.0), (138.9, 35.0)]}
         result = shapes.match([line], [near, far, outside, other], COORDS)
         self.assertEqual([(s["zoom"], s["match"]) for s in result], [(0, "nearby"), (10, "nearby")])
-        self.assertEqual(shapes.nearby({**line, "stations": line["stations"][:1]}, [near], COORDS), [])
+        self.assertEqual(shapes.along({**line, "stations": line["stations"][:1]}, [near], COORDS), [])
         self.assertEqual(shapes.match([{**line, "operator": "jr-kyushu"}], [near], COORDS), [])
+        short = {**near, "points": [(139.0, 35.0), (138.999, 35.0)]}
+        self.assertEqual(shapes.match([line], [short], COORDS), [])
+
+    def test_a_named_line_keeps_only_the_sections_along_its_stations(self) -> None:
+        line = {
+            "id": "L-jr-east",
+            "operator": "jr-east",
+            "kind": "conventional",
+            "name_ja": "東海道本線",
+            "stations": [{"station": "A", "branch": None}, {"station": "B", "branch": None}],
+        }
+        along = {
+            "operator": "jr-east",
+            "shinkansen": False,
+            "name": "東海道線",
+            "points": [(139.0, 35.0), (138.9, 35.0)],
+        }
+        beyond = {
+            "operator": "jr-east",
+            "shinkansen": False,
+            "name": "東海道線",
+            "points": [(138.5, 35.0), (138.4, 35.0)],
+        }
+        result = shapes.match([line], [along, beyond], COORDS)
+        self.assertEqual(result[1]["match"], "name")
+        self.assertEqual(result[1]["polylines"], [shapes.encode(along["points"])])
 
 
 class MlitTests(unittest.TestCase):

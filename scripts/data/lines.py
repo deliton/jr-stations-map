@@ -177,26 +177,27 @@ def order(pairs: set[frozenset], coords: dict[str, tuple[float, float]]) -> list
     return [{**row, "seq": seq} for seq, row in enumerate(rows, start=1)]
 
 
-def line_prefixes(numbers: list[list[str]]) -> set[str]:
+def line_prefixes(numbers: list[list[str]]) -> dict[str, int]:
     counts = Counter(prefix(n) for station in numbers for n in set(station))
     needed = max(PREFIX_MINIMUM, PREFIX_SHARE * len(numbers))
-    return {p for p, count in counts.items() if count >= needed}
+    return {p: count for p, count in counts.items() if count >= needed}
 
 
-def numbers_for(rows: list[dict], codes: dict[str, dict]) -> None:
+def numbers_for(rows: list[dict], codes: dict[str, dict], shinkansen: bool = False) -> None:
     numbers = [codes.get(row["station"], {}).get("number", []) for row in rows]
-    prefixes = line_prefixes(numbers)
+    prefixes = {} if shinkansen else line_prefixes(numbers)
     for row, station_numbers in zip(rows, numbers, strict=True):
-        matches = [n for n in station_numbers if prefix(n) in prefixes]
+        matches = sorted((n for n in station_numbers if prefix(n) in prefixes), key=lambda n: -prefixes[prefix(n)])
         row["code"] = matches[0] if matches else None
 
 
-def line_operator(rows: list[dict], station_ops: dict[str, list[str]]) -> dict[str, list[dict]]:
-    by_operator: dict[str, list[dict]] = defaultdict(list)
-    for row in rows:
-        for operator in station_ops.get(row["station"], []):
-            by_operator[operator].append(row)
-    return by_operator
+def by_operator(pairs: set[frozenset], station_ops: dict[str, list[str]]) -> dict[str, set[frozenset]]:
+    result: dict[str, set[frozenset]] = defaultdict(set)
+    for pair in pairs:
+        a, b = sorted(pair)
+        for operator in set(station_ops[a]) & set(station_ops[b]):
+            result[operator].add(pair)
+    return result
 
 
 def kind(item: dict) -> str:
@@ -207,9 +208,9 @@ def derive(data: dict) -> list[dict]:
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
     codes = station_codes(data["codes"])
-    located = {sid for sid, point in coords.items() if point[0] is not None}
+    usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] != "closed"}
     edges = {
-        line: {pair for pair in pairs if pair <= located}
+        line: {pair for pair in pairs if pair <= usable}
         for line, pairs in edges_by_line(data["adjacency"], data["station_lines"]).items()
     }
     items = {item["id"]: item for item in data["line_items"]}
@@ -217,17 +218,14 @@ def derive(data: dict) -> list[dict]:
     lines = []
     for line_id in sorted(edges, key=lambda q: int(q[1:])):
         item = items.get(line_id)
-        if not item or not edges[line_id]:
-            continue
-        for operator, rows in sorted(line_operator(order(edges[line_id], coords), station_ops).items()):
-            if len(rows) > 1:
-                lines.append(line_record(item, operator, rows, codes))
+        for operator, pairs in sorted(by_operator(edges[line_id], station_ops).items()):
+            if item:
+                lines.append(line_record(item, operator, order(pairs, coords), codes))
     return lines
 
 
-def line_record(item: dict, operator: str, rows: list[dict], codes: dict[str, dict]) -> dict:
-    ordered = [{**row, "seq": seq} for seq, row in enumerate(rows, start=1)]
-    numbers_for(ordered, codes)
+def line_record(item: dict, operator: str, ordered: list[dict], codes: dict[str, dict]) -> dict:
+    numbers_for(ordered, codes, kind(item) == "shinkansen")
     return {
         "id": f"{item['id']}-{operator}",
         "qid": item["id"],

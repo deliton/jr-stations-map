@@ -3,6 +3,8 @@ from collections import defaultdict
 from lines import distance_km
 
 ZOOMS = {0: 0.002, 10: 0.0002}
+SNAP = 4
+MIN_COVERAGE = 0.5
 BASE_TOLERANCE_KM = 0.3
 SEGMENT_TOLERANCE = 0.2
 BOX_MARGIN = 0.05
@@ -54,29 +56,43 @@ def inside(point: Point, bounds: tuple[float, float, float, float]) -> bool:
     return bounds[0] <= point[1] <= bounds[1] and bounds[2] <= point[0] <= bounds[3]
 
 
-def nearby(line: dict, sections: list[dict], coords: dict[str, Point]) -> list[list[Point]]:
-    shinkansen = line["kind"] == "shinkansen"
+def along(line: dict, candidates: list[dict], coords: dict[str, Point]) -> list[list[Point]]:
     paths = chains(line, coords)
     if not paths:
         return []
     bounds = box(paths)
     found = []
-    for section in sections:
-        if section["operator"] != line["operator"] or section["shinkansen"] != shinkansen:
-            continue
-        if not inside(section["points"][0], bounds):
-            continue
+    for section in candidates:
         ends = (section["points"][0], section["points"][-1])
+        if not inside(ends[0], bounds):
+            continue
         if any(all(near_chain(end, chain) for end in ends) for chain in paths):
             found.append(section["points"])
     return found
 
 
+def same_kind(line: dict, sections: list[dict]) -> list[dict]:
+    shinkansen = line["kind"] == "shinkansen"
+    return [s for s in sections if s["operator"] == line["operator"] and s["shinkansen"] == shinkansen]
+
+
+def length_km(path: list[Point]) -> float:
+    return sum(distance_km((a[1], a[0]), (b[1], b[0])) for a, b in zip(path, path[1:], strict=False))
+
+
+def chain_km(line: dict, coords: dict[str, Point]) -> float:
+    return sum(sum(distance_km(a, b) for a, b in zip(chain, chain[1:], strict=False)) for chain in chains(line, coords))
+
+
+def snap(point: Point) -> Point:
+    return round(point[0], SNAP), round(point[1], SNAP)
+
+
 def merge(pieces: list[list[Point]]) -> list[list[Point]]:
     ends: dict[Point, list[int]] = defaultdict(list)
     for index, piece in enumerate(pieces):
-        ends[piece[0]].append(index)
-        ends[piece[-1]].append(index)
+        ends[snap(piece[0])].append(index)
+        ends[snap(piece[-1])].append(index)
     used: set[int] = set()
     merged = []
     starts = [i for i, p in enumerate(pieces) if len(ends[p[0]]) != 2 or len(ends[p[-1]]) != 2] + list(
@@ -91,15 +107,16 @@ def merge(pieces: list[list[Point]]) -> list[list[Point]]:
 def extend(start: int, pieces: list[list[Point]], ends: dict[Point, list[int]], used: set[int]) -> list[Point]:
     used.add(start)
     piece = pieces[start]
-    path = list(piece if len(ends[piece[0]]) != 2 else piece[::-1])
+    path = list(piece if len(ends[snap(piece[0])]) != 2 else piece[::-1])
     while True:
-        following = [i for i in ends[path[-1]] if i not in used]
-        if len(ends[path[-1]]) != 2 or not following:
+        tail = snap(path[-1])
+        following = [i for i in ends[tail] if i not in used]
+        if len(ends[tail]) != 2 or not following:
             return path
         nxt = following[0]
         used.add(nxt)
         piece = pieces[nxt]
-        path += piece[1:] if piece[0] == path[-1] else piece[::-1][1:]
+        path += piece[1:] if snap(piece[0]) == tail else piece[::-1][1:]
 
 
 def simplify(points: list[Point], tolerance: float) -> list[Point]:
@@ -147,9 +164,14 @@ def encode(points: list[Point]) -> str:
 
 def shape(line: dict, index: dict, sections: list[dict], coords: dict[str, Point]) -> tuple[str, list[list[Point]]]:
     key = (line["operator"], line["kind"] == "shinkansen", normalized(line["name_ja"]))
-    if index.get(key):
-        return "name", index[key]
-    return "nearby", nearby(line, sections, coords)
+    named = [{"points": points} for points in index.get(key, [])]
+    if named:
+        return "name", along(line, named, coords)
+    return "nearby", along(line, same_kind(line, sections), coords)
+
+
+def covers(pieces: list[list[Point]], line: dict, coords: dict[str, Point]) -> bool:
+    return bool(pieces) and sum(length_km(p) for p in pieces) >= MIN_COVERAGE * chain_km(line, coords)
 
 
 def match(lines: list[dict], sections: list[dict], coords: dict[str, Point]) -> list[dict]:
@@ -157,12 +179,11 @@ def match(lines: list[dict], sections: list[dict], coords: dict[str, Point]) -> 
     shapes = []
     for line in lines:
         method, pieces = shape(line, index, sections, coords)
-        if not pieces:
+        if not covers(pieces, line, coords):
             continue
         merged = merge(pieces)
         for zoom, tolerance in ZOOMS.items():
             encoded = [encode(simplify(path, tolerance)) for path in merged]
-            shapes.append(
-                {"id": f"{line['id']} {zoom}", "line": line["id"], "zoom": zoom, "match": method, "polylines": encoded}
-            )
+            row = {"id": f"{line['id']} {zoom}", "line": line["id"], "zoom": zoom, "match": method}
+            shapes.append({**row, "polylines": encoded})
     return shapes
