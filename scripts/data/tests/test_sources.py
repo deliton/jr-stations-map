@@ -3,6 +3,7 @@ import unittest
 import urllib.error
 
 import commons
+import missing
 import web
 import wikidata
 import wikidata_lines
@@ -58,6 +59,82 @@ class WikidataTests(unittest.TestCase):
         self.assertIn("wdt:P137 wd:Q1234 ;", query)
         self.assertIn("wd:Q55488", query)
         self.assertIn("GROUP BY ?s", query)
+
+
+def station(sid: str, name: str, lat: float, lon: float, operators: list[str]) -> dict:
+    return {"id": sid, "name_ja": name, "lat": lat, "lon": lon, "operators": operators}
+
+
+class MissingStationTests(unittest.TestCase):
+    def test_n02_stations_split_into_known_joined_and_absent(self) -> None:
+        stations = [
+            station("Q1", "米原駅", 35.3147, 136.2906, ["jr-central"]),
+            station("Q2", "JR西日本京都駅", 34.9854, 135.7587, ["jr-west"]),
+            station("Q3", "遠い駅", None, None, ["jr-west"]),
+        ]
+        features = [
+            {"operator": "jr-west", "name": "米原", "point": (35.3148, 136.2907)},
+            {"operator": "jr-central", "name": "米原", "point": (35.3148, 136.2907)},
+            {"operator": "jr-west", "name": "京都", "point": (34.9855, 135.7588)},
+            {"operator": "jr-west", "name": "遠い", "point": (35.0, 135.0)},
+            {"operator": "jr-west", "name": "彦根", "point": (35.2716, 136.2614)},
+            {"operator": "jr-west", "name": "彦根", "point": (35.2717, 136.2615)},
+        ]
+        joined, absent = missing.split(features, stations)
+        self.assertEqual(dict(joined), {"Q1": {"jr-west"}})
+        self.assertEqual([(f["name"], f["operator"]) for f in absent], [("彦根", "jr-west"), ("遠い", "jr-west")])
+
+    def test_absent_stations_are_found_by_label_near_the_n02_point(self) -> None:
+        asked: list[str] = []
+
+        def record(url: str, data: dict | None = None) -> dict:
+            asked.append((data or {})["query"])
+            return fixtures.fake_request(url, data)
+
+        absent = [{"operator": "jr-west", "name": "彦根", "point": (35.2716, 136.2614)}]
+        absent.append({"operator": "jr-central", "name": "彦根", "point": (35.2716, 136.2614)})
+        absent.append({"operator": "jr-west", "name": "無い", "point": (35.0, 135.0)})
+        original = missing.BATCH
+        missing.BATCH = 1
+        try:
+            found = missing.look_up(absent, {fixtures.OPERATOR_QIDS["jr-west"]}, record)
+        finally:
+            missing.BATCH = original
+        self.assertEqual(len(asked), 2)
+        self.assertIn('"彦根駅"@ja', asked[0])
+        self.assertEqual(
+            [(s["id"], s["name_en"], s["operators"]) for s in found],
+            [("Q11", "Hikone Station", ["jr-central", "jr-west"])],
+        )
+
+    def test_a_station_run_only_by_another_company_is_not_taken(self) -> None:
+        jr = {fixtures.OPERATOR_QIDS["jr-west"]}
+        self.assertTrue(missing.run_by_others(fixtures.HIKONE_OHMI, jr))
+        self.assertFalse(missing.run_by_others(fixtures.HIKONE, jr))
+        shared = {
+            **fixtures.HIKONE_OHMI,
+            "runBy": {"value": fixtures.HIKONE_OHMI["runBy"]["value"] + "|" + wikidata.ENTITY_PREFIX + next(iter(jr))},
+        }
+        self.assertFalse(missing.run_by_others(shared, jr))
+
+    def test_found_stations_join_the_list_and_known_ones_gain_the_company(self) -> None:
+        stations = [
+            {**station("Q7", "西駅", 34.99, 135.70, ["jr-west"]), "parent_id": None},
+            {**station("Q99", "東駅", 35.5, 136.0, ["jr-west"]), "parent_id": None},
+        ]
+        result = missing.add(stations, fixtures.JR_STATIONS, {fixtures.OPERATOR_QIDS["jr-west"]}, fixtures.fake_request)
+        self.assertEqual(
+            [(s["id"], s["operators"]) for s in result],
+            [("Q7", ["jr-central", "jr-west"]), ("Q11", ["jr-west"]), ("Q99", ["jr-west"])],
+        )
+        self.assertIsNone(result[1]["parent_id"])
+        self.assertEqual(missing.add(stations, [], set(), fixtures.fake_request), stations)
+
+    def test_label_query_asks_for_stations_and_their_operators(self) -> None:
+        query = wikidata.labelled_query(["彦根駅", "京田辺駅"])
+        self.assertIn('VALUES ?name { "彦根駅"@ja "京田辺駅"@ja }', query)
+        self.assertIn("wd:Q55488", query)
+        self.assertIn("?runBy", query)
 
 
 class WikidataLinesBatchTests(unittest.TestCase):

@@ -31,6 +31,15 @@ class PipelineTests(unittest.TestCase):
         finally:
             connection.close()
 
+    def test_stations_missing_from_the_operator_query_come_in_from_n02(self) -> None:
+        new = refresh.collect(
+            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, features=fixtures.JR_STATIONS
+        )
+        operators = {s["id"]: s["operators"] for s in new["stations"]}
+        self.assertEqual(operators["Q11"], ["jr-west"])
+        self.assertEqual(operators["Q7"], ["jr-central", "jr-west"])
+        self.assertEqual(new["coverage"]["all"]["stations"], self.new["coverage"]["all"]["stations"] + 1)
+
     def test_first_refresh_writes_data_and_database(self) -> None:
         changed, report = refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         self.assertTrue(changed)

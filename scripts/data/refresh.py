@@ -10,6 +10,7 @@ import commons
 import dataset
 import diff
 import lines
+import missing
 import mlit
 import popular
 import romaji
@@ -89,6 +90,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
+    stations = missing.add(stations, list(features), set(qids.values()), request or request_json)
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json)
     raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
