@@ -1,6 +1,5 @@
 import MapKit
 import Observation
-import SwiftUI
 
 enum StationMapDefaults {
     static let limit = 300
@@ -18,7 +17,7 @@ enum MapStatus: Equatable {
     case stations(Int)
     case tooMany(Int)
 
-    var text: LocalizedStringKey {
+    var text: String.LocalizationValue {
         switch self {
         case .missing: "駅のデータがありません"
         case .loading: "駅を読み込んでいます"

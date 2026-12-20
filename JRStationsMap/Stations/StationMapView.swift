@@ -32,7 +32,7 @@ struct StationMapView: View {
             model.show(context.region)
         }
         .overlay(alignment: .top) {
-            Text(model.status.text)
+            Text(String(localized: model.status.text))
                 .jrTextStyle(.status)
                 .foregroundStyle(Color(.onFloating))
                 .padding(.vertical, Space.pt8)

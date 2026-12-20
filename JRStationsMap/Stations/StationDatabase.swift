@@ -44,7 +44,7 @@ enum StationLanguage: Equatable {
 
     static func preferred(_ languages: [String] = Locale.preferredLanguages) -> StationLanguage {
         let supported = languages.first { $0.hasPrefix("ja") || $0.hasPrefix("en") }
-        return supported?.hasPrefix("en") == true ? .english : .japanese
+        return supported?.hasPrefix("ja") == true ? .japanese : .english
     }
 
     var title: String {

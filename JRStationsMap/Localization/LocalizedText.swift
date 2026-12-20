@@ -5,14 +5,14 @@ struct LocalizedText: Hashable {
     let english: String
 
     func resolved(for locale: Locale) -> String {
-        Self.isEnglish(locale) ? english : japanese
+        Self.isJapanese(locale) ? japanese : english
     }
 
     func counterpart(for locale: Locale) -> String {
-        Self.isEnglish(locale) ? japanese : english
+        Self.isJapanese(locale) ? english : japanese
     }
 
-    static func isEnglish(_ locale: Locale) -> Bool {
-        locale.language.languageCode == .english
+    static func isJapanese(_ locale: Locale) -> Bool {
+        locale.language.languageCode == .japanese
     }
 }

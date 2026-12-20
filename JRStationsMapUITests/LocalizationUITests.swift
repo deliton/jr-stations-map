@@ -16,8 +16,8 @@ final class LocalizationUITests: XCTestCase {
     }
 
     @MainActor
-    func testUnsupportedLanguageFallsBackToJapanese() throws {
-        try assertHomeMap(language: "fr", locale: "fr_FR", status: "JRの駅 [0-9]+件", station: "京都駅")
+    func testUnsupportedLanguageFallsBackToEnglish() throws {
+        try assertHomeMap(language: "fr", locale: "fr_FR", status: "[0-9]+ JR stations", station: "Kyōto Station")
     }
 
     @MainActor
