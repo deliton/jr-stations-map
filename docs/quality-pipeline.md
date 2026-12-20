@@ -71,12 +71,13 @@ All Linux jobs and the unit job start at the same time; the UI tests and the bas
 ```mermaid
 flowchart LR
     P1[push 1] --> R1[Quality run 1]
-    P2[push 2 to the same branch] --> R2[Quality run 2]
-    R2 -. cancels .-> R1
+    P2[push 2 to the same branch] --> R2[Quality run 2 starts at once]
+    R2 -. supersede job cancels .-> R1
     M[push to main or the nightly run] --> RM[runs to the end, never cancelled]
 ```
 
-- Every Quality, PR meta and Record snapshots run on a pull request belongs to its branch. A new push to the branch cancels the run that is still going, so the checks always describe the newest commit and nobody waits for a run about code that no longer exists.
+- A new push to a branch starts its Quality run at once, and that run's first job (`supersede`) cancels the older Quality runs of the same branch that are still going. The checks always describe the newest commit and nobody waits for a run about code that no longer exists. With a concurrency group instead, the new run had to sit as "pending" until the old one finished cancelling: 25 seconds at the median, but 5 minutes at the 90th percentile and up to 11 minutes when the old run had a macOS job still starting.
+- PR meta and Record snapshots runs use a concurrency group per branch that cancels the older run; pull requests from forks use one for Quality too, because their token cannot cancel runs.
 - Runs on `main` and the nightly run are never cancelled: they save the coverage baseline that pull requests compare against.
 - Labels do not start or restart the Quality workflow. Labels such as `snapshots:record` or `data:refresh` used to restart it on the same commit, which threw away a run in progress.
 - A commit pushed by a workflow (Record snapshots and Data refresh push such commits) does not start pull request checks on its own: GitHub holds such runs as "approval required". The workflow that pushed it starts Quality and PR meta itself with `scripts/quality/run_pr_checks.sh BRANCH PR`, which dispatches both on the branch. A dispatched run checks the branch head against its merge base with the target branch, attaches its checks to that commit, and is replaced by the next push like any other run. Any new workflow that commits to a pull request branch ends with that script and needs `actions: write`. Removing and adding a label to get checks to run is no longer needed.

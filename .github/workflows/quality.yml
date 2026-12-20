@@ -18,10 +18,11 @@ permissions:
 
 concurrency:
   group: >-
-    ${{ github.ref_name == 'main'
-    && format('quality-main-{0}-{1}', github.event_name, github.run_id)
-    || format('quality-{0}', github.head_ref || github.ref_name) }}
-  cancel-in-progress: ${{ github.ref_name != 'main' }}
+    ${{ github.event.pull_request.head.repo.full_name != github.repository
+    && github.event_name == 'pull_request'
+    && format('quality-fork-{0}', github.event.pull_request.number)
+    || format('quality-{0}', github.run_id) }}
+  cancel-in-progress: true
 
 env:
   XCODE_VERSION: "16.4"
@@ -33,6 +34,32 @@ env:
   JSCPD_VERSION: "5.4.4"
 
 jobs:
+  supersede:
+    name: Cancel older runs of this branch
+    if: >-
+      github.ref_name != 'main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Cancel the runs this one replaces
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          older="$(gh api "repos/$REPO/actions/workflows/quality.yml/runs?branch=$BRANCH&per_page=50" \
+            --jq ".workflow_runs[] | select(.id < $RUN_ID and .status != \"completed\") | .id")"
+          for id in $older; do
+            echo "cancelling run $id"
+            gh api -X POST "repos/$REPO/actions/runs/$id/cancel" || echo "run $id already finished"
+          done
+          [ -n "$older" ] || echo "no older run to cancel"
+
   changes:
     name: Changes and e2e selection
     runs-on: ubuntu-24.04

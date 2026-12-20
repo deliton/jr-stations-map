@@ -15,6 +15,7 @@ jobs:
   quality:
     name: Full quality run
     permissions:
+      actions: write
       contents: read
       pull-requests: read
     uses: ./.github/workflows/quality.yml
