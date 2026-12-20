@@ -7,6 +7,7 @@ from pathlib import Path
 import text_ai
 import text_dates
 import text_model
+import text_names
 import text_sources
 
 NOTICE = {
@@ -32,8 +33,19 @@ def pick(data_dir: Path, ids: list[str] | None) -> list[dict]:
     return [by_id[qid] for qid in ids]
 
 
+def name_labels(data_dir: Path) -> dict[str, str]:
+    stations = json.loads((data_dir / "stations.json").read_text(encoding="utf-8"))
+    lines_path = data_dir / "lines.json"
+    lines = json.loads(lines_path.read_text(encoding="utf-8")) if lines_path.exists() else []
+    return text_names.labels(stations, lines)
+
+
 def rule_timeline(sources: list[dict]) -> list[dict]:
-    events = [event | {"source": source["id"]} for source in sources for event in text_dates.chronology(source["text"])]
+    events = [
+        {key: value for key, value in event.items() if key != "continued"} | {"source": source["id"]}
+        for source in sources
+        for event in text_dates.chronology(source["text"])
+    ]
     return sorted(events, key=text_dates.sort_date)
 
 
@@ -58,9 +70,10 @@ def base_record(job: dict, today: str, status: str) -> dict:
         "generated_on": today,
         "status": status,
         "model": None,
+        "prompt_version": text_ai.PROMPT_VERSION,
         "notice": NOTICE,
         "sources": [
-            {key: value for key, value in s.items() if key != "text"} | {"chars": len(s["text"])}
+            {key: value for key, value in s.items() if key not in ("text", "readings")} | {"chars": len(s["text"])}
             for s in job["sources"]
         ],
         "rule_timeline": job["rules"],
@@ -73,18 +86,20 @@ def base_record(job: dict, today: str, status: str) -> dict:
 
 
 def unchanged(previous: dict | None, job: dict) -> bool:
-    if not previous or previous.get("status") != "ai":
+    if not previous or previous.get("status") != "ai" or previous.get("prompt_version") != text_ai.PROMPT_VERSION:
         return False
     old = [(s["title"], s["revision"]) for s in previous["sources"]]
     return old == [(s["title"], s["revision"]) for s in job["sources"]]
 
 
-def rewrite(job: dict, model, today: str) -> dict:
-    qid = job["station"]["id"]
+def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) -> dict:
+    station = job["station"]
     if not job["sources"]:
         return base_record(job, today, "no-source")
-    ja, dropped = text_ai.validate(model.complete(f"{qid}-ja", job["rewrite"]), job["sources"])
-    en = model.complete(f"{qid}-en", text_ai.translate_request(ja))
+    reply = model.complete(f"{station['id']}-ja", job["rewrite"])
+    ja, dropped = text_ai.validate(reply, job["sources"], station["name_ja"].removesuffix("駅"))
+    names = text_names.table(text_ai.ja_texts(ja), job["sources"], labels or {})
+    en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
     problem = text_ai.translation_problem(ja, en)
     record = base_record(job, today, "rejected" if problem else "ai")
     record["model"] = text_ai.MODEL
@@ -92,7 +107,9 @@ def rewrite(job: dict, model, today: str) -> dict:
     if problem:
         record["dropped"].append({"kind": "translation", "reason": problem, "item": en})
         return record
-    return record | text_ai.merge(ja, en)
+    merged = text_ai.merge(ja, en, names, job["sources"])
+    record["dropped"] += merged.pop("translation_dropped")
+    return record | merged
 
 
 def read_json(path: Path) -> dict | None:
@@ -148,7 +165,7 @@ def make_model(mode: str, replies: Path | None):
     return None
 
 
-def process(job: dict, model, out: Path, today: str) -> str:
+def process(job: dict, model, out: Path, today: str, labels: dict[str, str] | None = None) -> str:
     path = out / "stations" / f"{job['station']['id']}.json"
     previous = read_json(path)
     if model is not None and unchanged(previous, job):
@@ -158,7 +175,7 @@ def process(job: dict, model, out: Path, today: str) -> str:
             return "kept"
         record = base_record(job, today, "dry-run")
     else:
-        record = rewrite(job, model, today)
+        record = rewrite(job, model, today, labels)
     write_json(path, record)
     return record["status"]
 
@@ -170,7 +187,8 @@ def run(args: argparse.Namespace, request=None) -> int:
     if args.mode == "live" and total > args.max_usd:
         raise SystemExit(f"estimated ${total:.2f} is above --max-usd {args.max_usd:.2f}")
     model = make_model(args.mode, args.replies)
-    statuses = [process(job, model, args.out, args.today) for job in jobs]
+    labels = name_labels(args.data)
+    statuses = [process(job, model, args.out, args.today, labels) for job in jobs]
     if args.prompts:
         for job in jobs:
             write_prompt(args.prompts, job)

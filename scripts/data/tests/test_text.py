@@ -9,6 +9,7 @@ from unittest import mock
 import text_ai
 import text_dates
 import text_model
+import text_names
 import text_run
 import text_sections
 import text_sources
@@ -24,16 +25,25 @@ class DatesTests(unittest.TestCase):
 
     def test_chronology_reads_both_orders_month_lines_and_checks_the_era(self) -> None:
         events = text_dates.chronology(fx.STATION_ARTICLE)
-        self.assertEqual([event["year"] for event in events], [1888, 1906, 1950, 2019, 1972, 1888])
+        self.assertEqual([event["year"] for event in events], [1888, 1906, 1950, 2019, 2020, 1972, 1888])
         self.assertEqual(events[1]["era"], "明治39年")
         self.assertEqual(events[1]["quote"], "12月1日：鉄道国有法により国有化。")
         self.assertFalse(events[2]["era_ok"])
+        self.assertEqual(events[2]["text"], "駅舎を改築。")
+        self.assertTrue(events[2]["continued"])
         self.assertTrue(events[3]["era_ok"])
         self.assertEqual(events[3]["text"], "新しい駅ビルが完成。")
+        self.assertEqual((events[4]["month"], events[4]["day"], events[4]["text"]), (3, None, "東口に昇降機を設置。"))
 
     def test_lines_without_a_dated_entry_are_skipped(self) -> None:
         self.assertEqual(text_dates.chronology("3月1日：年がないので使わない。\n2000年代に発展した。\n1900年"), [])
         self.assertEqual(text_dates.chronology("1900年\n\n5月：月だけの項目。")[0]["month"], 5)
+        joined = text_dates.chronology(
+            "1900年：開\n業\n【駅周辺】\n1901年：完了。\n周辺の長い説明文がここに続いていてこれは三十文字を超える行である。"
+        )
+        self.assertEqual([event["text"] for event in joined], ["開業", "完了。"])
+        stops = text_dates.chronology("1900年：開\n【駅周辺】\n1901年：始め\n終:わり")
+        self.assertEqual([event["text"] for event in stops], ["開", "始め"])
 
     def test_year_context_uses_the_heading_only_when_the_quote_has_no_year(self) -> None:
         text = fx.STATION_ARTICLE
@@ -73,6 +83,15 @@ class SourcesTests(unittest.TestCase):
         self.assertEqual(station["sections"], ["冒頭", "歴史", "歴史 / 年表", "駅周辺"])
         self.assertEqual(area["title"], "西市")
         self.assertNotIn("海に面している", area["text"])
+        self.assertEqual(station["readings"], {"西駅": "にしえき", "西城跡": "にしじょうあと"})
+
+    def test_small_ward_article_gives_way_to_its_city_only_when_the_city_has_more(self) -> None:
+        self.assertEqual([source["title"] for source in text_sources.collect("Q10", fx.fake_request)], ["南駅", "西区"])
+        ward_only = {"Q94": fx.ENTITIES["Q94"] | {"claims": fx.located("Q95")}}
+        with mock.patch.dict(fx.ENTITIES, ward_only):
+            self.assertEqual(text_sources.collect("Q7", fx.fake_request)[1]["title"], "西区")
+        with mock.patch.object(text_sources, "AREA_MIN", 10):
+            self.assertEqual(text_sources.collect("Q7", fx.fake_request)[1]["title"], "西区")
 
     def test_missing_article_gives_no_source(self) -> None:
         self.assertEqual(text_sources.collect("Q8", fx.fake_request), [])
@@ -96,31 +115,35 @@ class AiTests(unittest.TestCase):
         self.assertIn('<source id="S1" title="西駅">', content)
         self.assertIn("- 1888: 開業。", content)
         self.assertNotIn("rule_timeline", text_ai.rewrite_request("西駅", self.sources, [])["messages"][0]["content"])
-        self.assertIn("日本語", request["system"])
+        self.assertIn("常体", request["system"])
 
     def test_validate_keeps_only_items_backed_by_the_source(self) -> None:
-        kept, dropped = text_ai.validate(fx.REWRITE_REPLY, self.sources)
+        kept, dropped = text_ai.validate(fx.REWRITE_REPLY, self.sources, "西")
         self.assertEqual([event["year"] for event in kept["timeline"]], [1888, 1906, 1919, 1972])
-        self.assertEqual([place["name"] for place in kept["places"]], ["西城跡"])
-        self.assertEqual([term["term"] for term in kept["glossary"]], ["鉄道国有法"])
+        self.assertEqual([place["name"] for place in kept["places"]], ["西城跡", "西港公園"])
+        self.assertEqual([term["term"] for term in kept["glossary"]], ["複々線"])
         reasons = sorted((item["kind"], item["reason"]) for item in dropped)
         self.assertEqual(
             reasons,
             [
+                ("glossary", "no quote"),
                 ("glossary", "term not in quote"),
+                ("glossary", "text not supported by quote"),
+                ("places", "name not in quote"),
                 ("places", "name not in quote"),
                 ("timeline", "quote not in source"),
+                ("timeline", "text not supported by quote"),
                 ("timeline", "unknown source"),
                 ("timeline", "year not in quote"),
             ],
         )
 
-    def test_validate_drops_bad_about_long_text_and_extra_items(self) -> None:
+    def test_validate_drops_bad_about_short_quotes_long_text_and_extra_items(self) -> None:
         quote = fx.REWRITE_REPLY["timeline"][0]
         reply = {
             "about": {"text": "", "quotes": []},
-            "timeline": [quote | {"text": "あ" * 200}, *[quote] * 14],
-            "places": [],
+            "timeline": [quote | {"text": "あ" * 200}, quote | {"quote": "開業。"}, *[quote] * 14],
+            "places": [{"name": "西港公園", "text": "江戸時代の公園。", "quotes": ["西港公園"], "source": "S1"}],
             "glossary": [],
         }
         kept, dropped = text_ai.validate(reply, self.sources)
@@ -129,39 +152,88 @@ class AiTests(unittest.TestCase):
         reasons = [item["reason"] for item in dropped]
         self.assertEqual(reasons.count("over the limit"), 2)
         self.assertIn("text empty or too long", reasons)
-        by_id = {"S1": "西城跡は城の跡。"}
+        self.assertIn("quote too short", reasons)
+        self.assertEqual(kept["places"], [])
+        checker = text_ai.Checker(self.sources, "西")
         self.assertEqual(
-            text_ai.place_problem({"name": "西城跡", "quote": "西城跡は城", "source": "S2"}, by_id), "unknown source"
+            checker.place({"name": "西港公園", "text": "", "quotes": ["東港公園"], "source": "S1"}),
+            "quote not in source",
         )
+        self.assertEqual(checker.about({"text": "紹介文。", "quotes": []}), "no quote")
         self.assertEqual(
-            text_ai.term_problem({"term": "城", "quote": "ない文章です", "source": "S1"}, by_id), "quote not in source"
+            checker.about({"text": "紹介文。", "quotes": ["駅の南に港があり、通勤客が多い。"]}),
+            "text not supported by quote",
         )
-        unbacked = {"text": "紹介文。", "quotes": ["資料にない文です。"]}
-        self.assertEqual(text_ai.about_problem(unbacked, {"S1": "別の文。"}), "quote not in source")
+        self.assertIsNone(checker.about({"text": "駅の南に港がある。", "quotes": ["駅の南に港があり、通勤客が多い。"]}))
+        self.assertEqual(text_ai.support("", [], ""), 1.0)
 
-    def test_translation_is_checked_and_merged(self) -> None:
-        kept, _ = text_ai.validate(fx.REWRITE_REPLY, self.sources)
-        request = text_ai.translate_request(kept)
+    def test_names_table_romanized_names_and_merge(self) -> None:
+        kept, _ = text_ai.validate(fx.REWRITE_REPLY, self.sources, "西")
+        labels = text_names.labels(fx.STATIONS, fx.LINES)
+        names = text_names.table(text_ai.ja_texts(kept), self.sources, labels)
+        self.assertEqual(names["西駅"], {"ja": "西駅", "en": "Nishi Station", "kana": None})
+        self.assertEqual(names["西城跡"]["kana"], "にしじょうあと")
+        request = text_ai.translate_request(kept, names)
         payload = json.loads(request["messages"][0]["content"])
-        self.assertEqual(payload["timeline"][0], "架空鉄道の駅として開業。")
+        self.assertIn({"ja": "西駅", "en": "Nishi Station"}, payload["names"])
+        self.assertEqual(payload["text"]["timeline"][0], "架空鉄道の駅として開業する。")
         self.assertIsNone(text_ai.translation_problem(kept, fx.TRANSLATE_REPLY))
-        merged = text_ai.merge(kept, fx.TRANSLATE_REPLY)
-        self.assertEqual(merged["timeline"][0]["en"], "The Kakū Railway station opens.")
-        self.assertEqual(merged["places"][0]["name_en"], "Nishi Castle ruins")
-        self.assertEqual(merged["glossary"][0]["reading"], "てつどうこくゆうほう")
-        self.assertEqual(merged["about"]["ja"], kept["about"]["text"])
+        merged = text_ai.merge(kept, fx.TRANSLATE_REPLY, names, self.sources)
+        self.assertIsNone(merged["about"]["en"])
+        self.assertEqual(merged["timeline"][0]["en"], "The station opens on the 架空鉄道.")
+        castle, park = merged["places"]
+        self.assertEqual((castle["name_en"], castle["reading"]), ("Nishi Jōato", "にしじょうあと"))
+        self.assertEqual((park["name_en"], park["reading"], park["en"]), (None, None, ""))
+        self.assertEqual(merged["glossary"][0]["term_en"], "quadruple track")
+        reasons = [item["reason"] for item in merged["translation_dropped"]]
+        self.assertEqual(reasons, ["romanized name not from a source reading"] * 2)
+
+    def test_english_names_follow_the_table(self) -> None:
+        names = {"西駅": {"ja": "西駅", "en": "Nishi Station", "kana": None}}
+        names["西城跡"] = {"ja": "西城跡", "en": None, "kana": "にしじょうあと"}
+        self.assertEqual(text_ai.english_name("西駅", "nishi station", names), "Nishi Station")
+        self.assertIsNone(text_ai.english_name("西駅", "West Station", names))
+        self.assertIsNone(text_ai.english_name("西城跡", "Nishi Castle", names))
+        self.assertIsNone(text_ai.english_name("東駅", "Higashi Station", names))
+        self.assertIsNone(text_ai.english_name("西駅", " ", names))
 
     def test_translation_problems(self) -> None:
-        kept, _ = text_ai.validate(fx.REWRITE_REPLY, self.sources)
+        kept, _ = text_ai.validate(fx.REWRITE_REPLY, self.sources, "西")
         short = fx.TRANSLATE_REPLY | {"places": []}
         self.assertEqual(text_ai.translation_problem(kept, short), "places count differs")
         self.assertEqual(text_ai.translation_problem(kept, fx.TRANSLATE_REPLY | {"about": ""}), "about missing")
-        dated = kept | {"timeline": [kept["timeline"][0] | {"text": "1888年に開業。"}]}
+        dated = kept | {"timeline": [kept["timeline"][0] | {"text": "1888年に開業する。"}]}
         lost = fx.TRANSLATE_REPLY | {"timeline": ["The station opens."]}
         self.assertEqual(text_ai.translation_problem(dated, lost), "year changed in translation")
         nothing = {"about": None, "timeline": [], "places": [], "glossary": []}
-        self.assertEqual(json.loads(text_ai.translate_request(nothing)["messages"][0]["content"])["about"], "")
-        self.assertIsNone(text_ai.merge(nothing, {"about": "", "timeline": [], "places": [], "glossary": []})["about"])
+        payload = json.loads(text_ai.translate_request(nothing, {})["messages"][0]["content"])
+        self.assertEqual(payload["text"]["about"], "")
+        empty = {"about": "", "timeline": [], "places": [], "glossary": [], "romanized": []}
+        self.assertIsNone(text_ai.merge(nothing, empty)["about"])
+
+
+class NamesTests(unittest.TestCase):
+    def test_romaji_follows_modified_hepburn(self) -> None:
+        self.assertEqual(text_names.romaji("にしあかしえき"), "nishiakashieki")
+        self.assertEqual(text_names.romaji("さっぽろ"), "sapporo")
+        self.assertEqual(text_names.romaji("いっちょうめ"), "itchoume")
+        self.assertEqual(text_names.romaji("キョウト"), "kyouto")
+        self.assertEqual(text_names.romaji("らーめん・や"), "raamenya")
+
+    def test_same_reading_ignores_macrons_spaces_and_long_vowels(self) -> None:
+        self.assertTrue(text_names.same_reading("Yoshida Ōzuka Kofun", "よしだおうづかこふん"))
+        self.assertTrue(text_names.same_reading("Shin-Ōsaka", "しんおおさか"))
+        self.assertFalse(text_names.same_reading("Kitchizuka Kofun", "よしだおうづかこふん"))
+        self.assertFalse(text_names.same_reading("", "にし"))
+
+    def test_furigana_and_labels(self) -> None:
+        self.assertEqual(text_names.furigana(fx.STATION_ARTICLE)["西城跡"], "にしじょうあと")
+        self.assertEqual(text_names.furigana("吉田（よしだ、旧名）"), {"吉田": "よしだ"})
+        labels = text_names.labels(fx.STATIONS, [{"name_ja": "新線", "name_en": "Shin\u2010Ōsaka Line"}])
+        self.assertEqual(labels, {"西駅": "Nishi Station", "新線": "Shin-Ōsaka Line"})
+
+    def test_macron_words(self) -> None:
+        self.assertEqual(text_names.macron_words("Shin\u2010Ōsaka and Kōbe, plain Hirao"), {"Shin-Ōsaka", "Kōbe"})
 
 
 def fake_response(stop_reason: str = "end_turn", blocks: list | None = None):
@@ -233,6 +305,7 @@ class RunTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         (self.root / "data").mkdir()
         (self.root / "data" / "stations.json").write_text(json.dumps(fx.STATIONS), encoding="utf-8")
+        (self.root / "data" / "lines.json").write_text(json.dumps(fx.LINES), encoding="utf-8")
 
     def tearDown(self) -> None:
         self.folder.cleanup()
@@ -261,7 +334,7 @@ class RunTests(unittest.TestCase):
         record = self.record()
         self.assertEqual(record["status"], "dry-run")
         years = [event["year"] for event in record["rule_timeline"]]
-        self.assertEqual(years, [1888, 1889, 1906, 1919, 1950, 1972, 2019])
+        self.assertEqual(years, [1888, 1889, 1906, 1919, 1950, 1972, 2019, 2020])
         self.assertEqual(record["sources"][0]["chars"], len(text_sources.collect("Q7", fx.fake_request)[0]["text"]))
         self.assertNotIn("text", record["sources"][0])
         self.assertEqual(record["notice"], text_run.NOTICE)
@@ -280,10 +353,17 @@ class RunTests(unittest.TestCase):
         self.assertEqual(record["status"], "ai")
         self.assertEqual(record["model"], "claude-haiku-5-5")
         self.assertEqual([event["year"] for event in record["timeline"]], [1888, 1906, 1919, 1972])
-        self.assertEqual(record["timeline"][1]["en"], "The station is nationalized.")
-        self.assertEqual(len(record["dropped"]), 5)
+        self.assertEqual(
+            record["timeline"][1]["en"], "The station is nationalized under the Railway Nationalization Act."
+        )
+        self.assertEqual(len(record["dropped"]), 11)
+        self.assertEqual(record["places"][0]["name_en"], "Nishi Jōato")
+        self.assertNotIn("readings", record["sources"][0])
+        self.assertNotIn("continued", record["rule_timeline"][4])
         status = text_run.process(text_run.prepare(fx.STATIONS[0], fx.fake_request), object(), self.root / "out", "x")
         self.assertEqual(status, "unchanged")
+        with mock.patch.object(text_ai, "PROMPT_VERSION", 3):
+            self.assertFalse(text_run.unchanged(record, text_run.prepare(fx.STATIONS[0], fx.fake_request)))
         dry = text_run.process(text_run.prepare(fx.STATIONS[0], fx.fake_request), None, self.root / "out", "x")
         self.assertEqual(dry, "kept")
 

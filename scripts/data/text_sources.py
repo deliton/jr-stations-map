@@ -1,5 +1,6 @@
 import urllib.parse
 
+import text_names
 import text_sections
 from web import request_json
 
@@ -10,6 +11,7 @@ LOCATED_IN = "P131"
 END_TIME = "P582"
 STATION_LIMIT = 12000
 AREA_LIMIT = 6000
+AREA_MIN = 1500
 WIKIPEDIA_LICENSE = "CC BY-SA 4.0"
 WIKIPEDIA_LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/deed.ja"
 
@@ -93,14 +95,27 @@ def source(source_id: str, page: dict, names: tuple[str, ...], limit: int) -> di
         "license_url": WIKIPEDIA_LICENSE_URL,
         "sections": [" / ".join(section.path) for section in sections],
         "text": text_sections.joined(sections),
+        "readings": text_names.furigana(page["text"]),
     }
+
+
+def area_page_source(qid: str, request) -> tuple[dict | None, dict]:
+    item = entity(qid, request)
+    title = jawiki_title(item)
+    page = article(title, request) if title else None
+    found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT) if page else None
+    return found, item
 
 
 def area_source(item: dict, request=request_json) -> dict | None:
     for qid in located_in(item):
-        title = jawiki_title(entity(qid, request))
-        page = article(title, request) if title else None
-        found = source("S2", page, text_sections.AREA_SECTIONS, AREA_LIMIT) if page else None
+        found, area = area_page_source(qid, request)
+        if found and len(found["text"]) >= AREA_MIN:
+            return found
+        for parent in located_in(area):
+            bigger, _ = area_page_source(parent, request)
+            if bigger and len(bigger["text"]) > len((found or {}).get("text", "")):
+                return bigger
         if found:
             return found
     return None
