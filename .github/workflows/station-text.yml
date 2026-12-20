@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       stations:
-        description: Wikidata IDs of shown stations, separated by spaces (empty for all)
+        description: Wikidata IDs of shown stations, separated by spaces, or all
         default: Q590272 Q1155118 Q801046 Q1151274
       mode:
         description: dry-run fetches sources and applies the rules only; live also calls Claude Haiku 5.5
@@ -71,6 +71,9 @@ jobs:
             mode="$INPUT_MODE"
             max_usd="$INPUT_MAX_USD"
             workers="$INPUT_WORKERS"
+          fi
+          if [ "$stations" = "all" ]; then
+            stations=""
           fi
           {
             echo "stations=$stations"
