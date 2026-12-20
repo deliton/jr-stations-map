@@ -102,6 +102,8 @@ class CommonsTests(unittest.TestCase):
         self.assertEqual(commons.captions({"en": "Kyoto Station", "_type": "lang"}), (None, "Kyoto Station"))
         self.assertEqual(commons.captions("京都駅のホーム"), ("京都駅のホーム", None))
         self.assertEqual(commons.captions("Platform 1"), (None, "Platform 1"))
+        self.assertEqual(commons.captions({"ja": "Toyokawa station", "_type": "lang"}), (None, "Toyokawa station"))
+        self.assertEqual(commons.captions({"ja": "Ushikubo", "en": "Ushikubo Station"}), (None, "Ushikubo Station"))
         self.assertEqual(commons.captions(None), (None, None))
 
     def test_multilingual_metadata_prefers_japanese(self) -> None:

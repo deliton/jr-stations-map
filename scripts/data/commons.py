@@ -50,7 +50,10 @@ def meta(extmetadata: dict, key: str) -> str | None:
 
 def captions(value: str | dict | None) -> tuple[str | None, str | None]:
     if isinstance(value, dict):
-        return text_and_link(value.get("ja"))[0], text_and_link(value.get("en"))[0]
+        ja, en = text_and_link(value.get("ja"))[0], text_and_link(value.get("en"))[0]
+        if ja and not JAPANESE.search(ja):
+            return None, en or ja
+        return ja, en
     text, _ = text_and_link(value)
     if text and JAPANESE.search(text):
         return text, None
