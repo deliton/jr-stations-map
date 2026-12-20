@@ -14,6 +14,9 @@ env:
 jobs:
   quality:
     name: Full quality run
+    permissions:
+      contents: read
+      pull-requests: read
     uses: ./.github/workflows/quality.yml
 
   ui-devices:

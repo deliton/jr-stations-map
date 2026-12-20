@@ -30,6 +30,8 @@ python3 scripts/quality/complexity.py
 npx --yes jscpd@5.4.4 --config .jscpd.json
 ```
 
+Push as soon as the change is ready and these pass. CI runs the rest on the new commit and cancels the run for the previous one, so there is no reason to wait for an older run first.
+
 ## 2. Check what the UI test selection did
 
 `e2e_select.py select` prints the mode (`none`, `selected`, `full`, `error`) and why. If it says `error`, a file is not in `quality/e2e-map.json`: add it to a feature (and give the feature a UI test), to `fullSuite`, or to `noUiImpact`, whichever is true. A new screen gets a new feature with its own UI test class.
