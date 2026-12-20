@@ -142,13 +142,14 @@ def rewrite(job: dict, model, today: str, labels: dict[str, str] | None = None) 
     names = text_names.table(text_ai.ja_texts(ja), job["sources"], (labels or {}) | text_names.station_labels(station))
     en = model.complete(f"{station['id']}-en", text_ai.translate_request(ja, names))
     problem = text_ai.translation_problem(ja, en)
-    record = base_record(job, today, "rejected" if problem else "ai")
+    record = base_record(job, today, "ai")
     record["model"] = text_ai.MODEL
     record["dropped"] = dropped
     if problem:
-        record["dropped"].append({"kind": "translation", "reason": problem, "item": en})
-        return record
-    merged = text_ai.merge(ja, en, names, job["sources"])
+        record["dropped"].append({"kind": "translation", "reason": f"English left out: {problem}", "item": en})
+        merged = text_ai.japanese_only(ja, job["sources"])
+    else:
+        merged = text_ai.merge(ja, en, names, job["sources"])
     record["dropped"] += merged.pop("translation_dropped")
     return record | merged
 

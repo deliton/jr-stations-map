@@ -5,7 +5,7 @@ import text_dates
 import text_names
 
 MODEL = "claude-haiku-5-5"
-PROMPT_VERSION = 4
+PROMPT_VERSION = 5
 EFFORT = "low"
 MAX_TOKENS = 16000
 TIMELINE_MAX = 12
@@ -32,10 +32,31 @@ THIS_STATION = re.compile(r"当駅|当信号場|本駅")
 MUNICIPAL = re.compile(
     r"合併|分村|分立|分離|編入|町村制|[市町村]制を?施行|[市町村区](?:が|と|名を|に)?(?:誕生|発足|改称)|新設合併"
 )
+DISASTER = re.compile(r"地震|津波|土石流|洪水|氾濫|噴火|豪雨|台風|大火|大雪|雪崩")
+LINE_NAME = re.compile(r"[^、。（）()「」\s]{2,12}?線")
 ROUTINE = re.compile(
     r"庁舎|役場|役所|国道|道道|県道|バイパス|開通|学校|開校|組合|工業団地|マスコット|周年|保育所|老人ホーム|病院|診療所|消防"
 )
 TOWN = "S2"
+COMMON_WORDS = {
+    "the",
+    "a",
+    "an",
+    "in",
+    "on",
+    "at",
+    "of",
+    "for",
+    "to",
+    "from",
+    "by",
+    "with",
+    "and",
+    "new",
+    "former",
+    "old",
+}
+REJECTED_MIN = 3
 
 REWRITE_SYSTEM = """あなたは駅案内アプリの編集者です。渡された資料（ウィキペディア日本語版の抜粋）だけを読み、\
 同じ内容を短く切り出し、言い換えて、アプリの形式に合わせます。
@@ -50,6 +71,7 @@ text に書く内容は、すべてその quote / quotes の中にあること�
 記事の別の場所にある情報を使うなら、その文も quotes に入れる。
 - source には quote を写した資料の id（S1 など）を入れる。
 - 範囲や意味を変えない。「当駅では初めて」を「日本で初めて」のように広げない。
+- 数は資料に書かれたものだけを書く。並んだ名前を数えて「7町村」のように書かず、「〜など」と書く。
 - timeline: この駅の歴史の節目と、駅のある市区町村の成り立ち（合併・発足・改称・市制など）を古い順に最大12件。\
 市区町村の記事（S2）から入れてよいのは成り立ちの出来事だけ。\
 路線や会社の出来事は、この駅の運営者や駅でできること（旅客・貨物・きっぷなど）が変わったときだけ入れる。\
@@ -91,6 +113,10 @@ station \
 to a well-known shrine"), unless the name is the subject of a place or glossary item, where the English stays empty.
 - In addresses, leave out 郡, 大字, 字 and block numbers; give only the municipality and prefecture.
 - The English text must contain no Japanese characters or Japanese brackets such as 「」.
+- A name written in Latin letters in the Japanese (SUGOCA, HAMA BAR, JK03) stays exactly as written.
+- A name in 「」 written only in kana is in the name table with its reading: romanize it as above.
+- A company or organization with an established English name is translated, not described \
+(ヤマト運輸 is Yamato Transport, 国鉄 is JNR). Common nouns are translated, never romanized (朝霧 is morning mist).
 Translate everything that is not such a name, including companies, organizations, events and common nouns \
 (国鉄 is JNR, 阪神・淡路大震災 is the Great Hanshin-Awaji Earthquake, 駅舎 is the station building).
 For "places", "name" follows the same rules; leave it empty when the name has no English form or kana reading. \
@@ -201,6 +227,10 @@ def support(text: str, quotes: list[str], allowed: str) -> float:
     return 1 - len(missing) / used if used else 1.0
 
 
+def routine(quote: str) -> bool:
+    return bool(ROUTINE.search(quote)) and not DISASTER.search(quote)
+
+
 def numbers_in(text: str) -> set[str]:
     return {number.lstrip("0") or "0" for number in NUMBER.findall(text_dates.normalize(text))}
 
@@ -287,11 +317,16 @@ class Checker:
         self.everything = "\n".join(self.by_id.values())
         self.allowed = station_name + "駅当"
         self.full_name = full_name if full_name is not None else station_name + "駅"
+        lead = self.by_id.get("S1", "").split("。", 1)[0]
+        self.station_lines = "".join(LINE_NAME.findall(lead))
         self.opened_year = opened_year
 
     def supported(self, text: str, quotes: list[str], source_id: str = "") -> bool:
         headings = "".join(heading_of(self.everything, quote) for quote in quotes)
-        return well_supported(text, quotes, self.allowed + headings + self.titles.get(source_id, ""))
+        source = self.by_id.get(source_id, self.everything)
+        years = "".join(f"{year}年" for quote in quotes for year in text_dates.year_context(source, quote))
+        station = self.station_lines if source_id == "S1" else ""
+        return well_supported(text, quotes, self.allowed + headings + self.titles.get(source_id, "") + years + station)
 
     def repaired(self, kind: str, item: dict) -> dict:
         source = self.by_id.get(item.get("source", ""))
@@ -362,7 +397,7 @@ class Checker:
             return "text empty or too long"
         if text.startswith("同"):
             return "text starts with a reference to a subject it does not name"
-        if any(ROUTINE.search(quote) for quote in item["quotes"]):
+        if any(routine(quote) for quote in item["quotes"]):
             return "routine local news"
         return None if self.supported(text, item["quotes"], source_id) else "text not supported by quote"
 
@@ -452,12 +487,32 @@ def allowed_words(names: dict[str, dict], romanized: dict[str, str]) -> set[str]
     return {word for text in english for word in text_names.macron_words(text)}
 
 
-def checked_text(text: str, allowed: set[str], dropped: list[dict], kind: str) -> str | None:
+def known_words(names: dict[str, dict], romanized: dict[str, str]) -> set[str]:
+    english = [entry["en"] for entry in names.values() if entry["en"]] + list(romanized.values())
+    return {text_names.fold(word) for text in english for word in text_names.plain(text).split()} | COMMON_WORDS
+
+
+def unknown_place(text: str, known: set[str]) -> bool:
+    return any(text_names.fold(word) not in known for words in text_names.named_places(text) for word in words)
+
+
+def checked_text(
+    text: str,
+    allowed: set[str],
+    dropped: list[dict],
+    kind: str,
+    known: set[str] | None = None,
+    rejected: list[str] | None = None,
+) -> str | None:
+    reason = None
     if JAPANESE.search(text):
-        dropped.append({"kind": kind, "reason": "Japanese left in English", "item": text})
-        return None
-    if text_names.macron_words(text) - allowed:
-        dropped.append({"kind": kind, "reason": "romanized name not from a source reading", "item": text})
+        reason = "Japanese left in English"
+    elif text_names.macron_words(text) - allowed or any(name in text for name in rejected or []):
+        reason = "romanized name not from a source reading"
+    elif known is not None and unknown_place(text, known):
+        reason = "place name not from a source"
+    if reason:
+        dropped.append({"kind": kind, "reason": reason, "item": text})
         return None
     return text
 
@@ -468,9 +523,11 @@ class Merger:
         self.sources = sources
         romanized, self.dropped = checked_romanized(en, names)
         self.allowed = allowed_words(names, romanized)
+        self.known = known_words(names, romanized)
+        self.rejected = [item["item"]["en"] for item in self.dropped if len(item["item"]["en"]) >= REJECTED_MIN]
 
     def text(self, text: str, kind: str) -> str | None:
-        return checked_text(text, self.allowed, self.dropped, kind)
+        return checked_text(text, self.allowed, self.dropped, kind, self.known, self.rejected)
 
     def event(self, event: dict, text: str) -> dict:
         return {"year": event["year"], "ja": event["text"], "en": self.text(text, "timeline")} | {
@@ -522,4 +579,27 @@ def merge(ja: dict, en: dict, names: dict[str, dict] | None = None, sources: lis
         ],
     }
     record["translation_dropped"] = merger.dropped
+    return record
+
+
+def japanese_only(ja: dict, sources: list[dict]) -> dict:
+    blank = {
+        "about": "",
+        "timeline": [""] * len(ja["timeline"]),
+        "places": [{"name": "", "text": ""}] * len(ja["places"]),
+        "glossary": [{"term": "", "text": ""}] * len(ja["glossary"]),
+        "highlights": [""] * len(ja.get("highlights", [])),
+        "romanized": [],
+    }
+    record = merge(ja, blank, {}, sources)
+    if record["about"]:
+        record["about"]["en"] = None
+    for kind, fields in (
+        ("timeline", ("en",)),
+        ("places", ("en",)),
+        ("glossary", ("en", "term_en")),
+        ("highlights", ("en",)),
+    ):
+        for item in record[kind]:
+            item.update(dict.fromkeys(fields))
     return record

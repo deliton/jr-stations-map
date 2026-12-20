@@ -393,6 +393,67 @@ class AuditRulesTests(unittest.TestCase):
         en = {"about": "", "timeline": [], "places": [], "glossary": [], "highlights": []}
         self.assertEqual(text_ai.translation_problem(ja, en), "highlights count differs")
 
+    def test_english_place_names_must_come_from_a_source(self) -> None:
+        names = {
+            "安平町": {"ja": "安平町", "en": "Abira", "kana": None},
+            "北海道": {"ja": "北海道", "en": "Hokkaido", "kana": None},
+        }
+        known = text_ai.known_words(names, {"追分": "Oiwake"})
+        dropped: list[dict] = []
+        ok = "In Abira Town, Oiwake Town and another town merge, in Hokkaido Prefecture."
+        self.assertEqual(text_ai.checked_text(ok, set(), dropped, "timeline", known), ok)
+        guess = "Hayakita Town and Oiwake Town merge."
+        self.assertIsNone(text_ai.checked_text(guess, set(), dropped, "timeline", known))
+        self.assertIsNone(text_ai.checked_text("Hayakita merges.", set(), dropped, "timeline", None, ["Hayakita"]))
+        self.assertEqual(
+            [item["reason"] for item in dropped],
+            ["place name not from a source", "romanized name not from a source reading"],
+        )
+
+    def test_kana_names_in_brackets_get_a_reading_from_their_own_kana(self) -> None:
+        names = text_names.table(["特急「とかち」と「おおぞら」が停車する。"], [], {})
+        self.assertEqual(names["とかち"], {"ja": "とかち", "en": None, "kana": "とかち"})
+        self.assertEqual(names["おおぞら"]["kana"], "おおぞら")
+        self.assertTrue(text_names.same_reading("Ōzora", names["おおぞら"]["kana"]))
+
+    def test_disasters_are_not_routine_news_and_heading_years_count_as_support(self) -> None:
+        self.assertTrue(text_ai.routine("2020年 - 市役所新庁舎開庁。"))
+        self.assertFalse(text_ai.routine("2026年8月8日 - 県道327号の橋が土石流により流失。"))
+        sources = [
+            {
+                "id": "S2",
+                "title": "幌延町",
+                "text": "1974年（昭和49年）\n9月20日 - サロベツ原野が国立公園に指定される。",
+            }
+        ]
+        checker = text_ai.Checker(sources, "南幌延")
+        park = {
+            "text": "1974年にサロベツ原野が国立公園に指定される。",
+            "quotes": ["9月20日 - サロベツ原野が国立公園に指定される。"],
+            "source": "S2",
+        }
+        self.assertIsNone(checker.highlight(park))
+
+    def test_the_station_lines_in_the_lead_count_as_support(self) -> None:
+        sources = [
+            {
+                "id": "S1",
+                "title": "泉郷駅",
+                "text": "【冒頭】\n泉郷駅は、JR東日本水郡線の駅である。\n\n【歴史】\n1934年（昭和9年）12月4日：開業。",
+            }
+        ]
+        checker = text_ai.Checker(sources, "泉郷")
+        event = {
+            "year": 1934,
+            "text": "泉郷駅が水郡線の駅として開業する。",
+            "quote": "1934年（昭和9年）12月4日：開業。",
+            "source": "S1",
+        }
+        self.assertIsNone(checker.timeline(event))
+        self.assertEqual(
+            checker.timeline(event | {"text": "泉郷駅が常磐線の駅として開業する。"}), "text not supported by quote"
+        )
+
     def test_english_with_any_japanese_script_is_dropped(self) -> None:
         dropped: list[dict] = []
         self.assertIsNone(text_ai.checked_text("A sake bar opens: 「HAMA BAR」.", set(), dropped, "timeline"))
@@ -565,14 +626,19 @@ class RunTests(unittest.TestCase):
         dry = text_run.process(text_run.prepare(fx.STATIONS[0], fx.fake_request), None, self.root / "out", "x")
         self.assertEqual(dry, "kept")
 
-    def test_replay_rejects_a_translation_that_does_not_match(self) -> None:
+    def test_a_translation_that_does_not_match_keeps_the_japanese_without_english(self) -> None:
         replies = self.root / "replies"
         fx.write_replies(replies, translate=fx.TRANSLATE_REPLY | {"glossary": []})
         text_run.run(self.args("--stations", "Q7", "--mode", "replay", "--replies", str(replies)), fx.fake_request)
         record = self.record()
-        self.assertEqual(record["status"], "rejected")
-        self.assertEqual(record["timeline"], [])
-        self.assertEqual(record["dropped"][-1]["reason"], "glossary count differs")
+        self.assertEqual(record["status"], "ai")
+        self.assertEqual([event["year"] for event in record["timeline"]], [1888, 1906, 1919, 1972])
+        self.assertEqual({event["en"] for event in record["timeline"]}, {None})
+        self.assertIsNone(record["about"]["en"])
+        self.assertEqual((record["glossary"][0]["term_en"], record["glossary"][0]["en"]), (None, None))
+        self.assertEqual((record["places"][0]["name_en"], record["places"][0]["en"]), (None, None))
+        self.assertEqual({item["en"] for item in record["highlights"]}, {None})
+        self.assertEqual(record["dropped"][-1]["reason"], "English left out: glossary count differs")
 
     def test_station_without_source_is_marked(self) -> None:
         replies = self.root / "replies"
