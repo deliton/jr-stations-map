@@ -19,14 +19,13 @@ enum EncodedPolyline {
     static func number(_ bytes: inout ArraySlice<UInt8>) -> Int? {
         var result = 0
         var shift = 0
-        while let byte = bytes.popFirst() {
-            let chunk = Int(byte) - 63
+        var chunk = 0x20
+        while chunk >= 0x20, let byte = bytes.popFirst() {
+            chunk = Int(byte) - 63
             result |= (chunk & 0x1F) << shift
             shift += 5
-            if chunk < 0x20 {
-                return result & 1 == 1 ? ~(result >> 1) : result >> 1
-            }
         }
-        return nil
+        guard chunk < 0x20 else { return nil }
+        return result & 1 == 1 ? ~(result >> 1) : result >> 1
     }
 }
