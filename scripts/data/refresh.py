@@ -18,6 +18,7 @@ import places
 import popular
 import romaji
 import shapes
+import station_rules
 import transfers
 import wikidata
 import wikidata_lines
@@ -40,7 +41,8 @@ COVERAGE_FIELDS = {
 
 
 def is_shown(station: dict) -> bool:
-    return station["status"] == "open" and station["parent_id"] is None and station["lat"] is not None
+    in_service = station["status"] == "open" and not line_rules.is_signal(station)
+    return in_service and station["parent_id"] is None and station["lat"] is not None
 
 
 def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
@@ -105,10 +107,16 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
-    stations = missing.add(stations, list(features), set(qids.values()), request or request_json)
+    fixes = station_rules.load()
+    stations = station_rules.with_closures(
+        missing.add(stations, list(features), set(qids.values()), request or request_json), fixes["closed"]
+    )
     definitions = popular.load()
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
+    known = {s["id"] for s in stations}
+    raw["codes"] = station_rules.with_numbers(raw["codes"], fixes["numbers"], known)
+    raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
     raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
@@ -120,7 +128,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
-    new["other_lines"] = transfers.other_lines(stations, list(others))
+    new["other_lines"] = transfers.other_lines(stations, list(others), new["interchanges"])
     new = with_places(new, request)
     new["coverage"] = coverage(new)
     return new

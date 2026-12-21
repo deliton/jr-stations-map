@@ -5,6 +5,7 @@ import tempfile
 from pathlib import Path
 
 import dataset
+import line_rules
 import places_db
 import text_db
 
@@ -221,13 +222,23 @@ def fill_places(connection: sqlite3.Connection, data: dict, checked_at: str) -> 
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at, "place") for p in data["place_photos"]])
 
 
+def passenger_stations(data: dict) -> dict:
+    signals = {station["id"] for station in data["stations"] if line_rules.is_signal(station)}
+    return {
+        **data,
+        "stations": [station for station in data["stations"] if station["id"] not in signals],
+        "photos": [photo for photo in data["photos"] if photo["owner_id"] not in signals],
+        "other_lines": [row for row in data["other_lines"] if row["station"] not in signals],
+    }
+
+
 def build(data_dir: Path, database: Path) -> None:
     database.parent.mkdir(parents=True, exist_ok=True)
     database.unlink(missing_ok=True)
     connection = sqlite3.connect(database)
     try:
         connection.executescript(SCHEMA.read_text(encoding="utf-8"))
-        data = dataset.load(data_dir)
+        data = passenger_stations(dataset.load(data_dir))
         fill(connection, data)
         text_db.fill(connection, data_dir, {station["id"]: station["parent_id"] for station in data["stations"]})
         connection.commit()
