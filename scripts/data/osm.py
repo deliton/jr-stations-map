@@ -1,0 +1,157 @@
+import math
+import re
+from collections import defaultdict
+
+from geo import distance_km
+from web import request_json
+
+OVERPASS_URL = "https://overpass-api.de/api/interpreter"
+OVERPASS_TIMEOUT = 600
+LICENSE = "ODbL-1.0"
+SOURCE = "openstreetmap"
+AREA = 'area["ISO3166-1"="JP"][admin_level=2]->.japan;'
+SELECTORS = {
+    "view": (
+        'nwr["tourism"="viewpoint"]["name"](area.japan);',
+        'nwr["man_made"="tower"]["tower:type"="observation"]["name"](area.japan);',
+    ),
+    "food": (
+        'nwr["amenity"~"^(marketplace|food_court)$"]["name"](area.japan);',
+        'nwr["amenity"~"^(restaurant|cafe|fast_food|ice_cream)$"]["name"]["wikidata"](area.japan);',
+    ),
+}
+GENERIC_NAMES = frozenset({"展望台", "展望所", "展望広場", "見晴台", "見晴らし台", "viewpoint", "view point"})
+SAME_PLACE_M = 150
+WEB = re.compile(r"^https?://\S+$")
+QID = re.compile(r"^Q[1-9][0-9]*$")
+COMMONS_FILE = "File:"
+CELL_DEG = 0.01
+
+
+class OsmError(RuntimeError):
+    pass
+
+
+def overpass_query(category: str) -> str:
+    body = "\n  ".join(SELECTORS[category])
+    return f"[out:json][timeout:{OVERPASS_TIMEOUT}];\n{AREA}\n(\n  {body}\n);\nout center tags;"
+
+
+def web_address(text: str | None) -> str | None:
+    if not text:
+        return None
+    first = text.split(";")[0].strip()
+    return first if WEB.match(first) else None
+
+
+def point(element: dict) -> tuple[float | None, float | None]:
+    centre = element.get("center", element)
+    lat, lon = centre.get("lat"), centre.get("lon")
+    if lat is None or lon is None:
+        return None, None
+    return round(float(lat), 6), round(float(lon), 6)
+
+
+def height(tags: dict) -> float | None:
+    text = (tags.get("height") or "").removesuffix("m").strip()
+    try:
+        return round(float(text), 1)
+    except ValueError:
+        return None
+
+
+def photo(tags: dict) -> str | None:
+    file = tags.get("wikimedia_commons") or ""
+    return file.removeprefix(COMMONS_FILE) if file.startswith(COMMONS_FILE) else None
+
+
+def generic(name: str) -> bool:
+    return name.strip().lower() in GENERIC_NAMES
+
+
+def parse_element(element: dict, category: str) -> dict | None:
+    tags = element.get("tags", {})
+    name = tags.get("name:ja") or tags.get("name")
+    lat, lon = point(element)
+    if not name or generic(name) or lat is None:
+        return None
+    reference = f"{element['type']}/{element['id']}"
+    wikidata = tags.get("wikidata")
+    return {
+        "id": f"osm:{reference}",
+        "category": category,
+        "name_ja": name,
+        "name_en": tags.get("name:en"),
+        "name_kana": tags.get("name:ja-Hira") or tags.get("name:ja_kana"),
+        "name_formal_ja": None,
+        "lat": lat,
+        "lon": lon,
+        "founded": None,
+        "founded_source": None,
+        "height_m": height(tags) if category == "view" else None,
+        "heritage": None,
+        "summary_ja": None,
+        "summary_en": None,
+        "photo": photo(tags),
+        "sitelinks": 0,
+        "website": web_address(tags.get("website") or tags.get("contact:website") or tags.get("url")),
+        "parts": [],
+        "source": SOURCE,
+        "osm_id": reference,
+        "qid": wikidata if wikidata and QID.match(wikidata) else None,
+    }
+
+
+def fetch_category(category: str, request) -> list[dict]:
+    payload = request(OVERPASS_URL, {"data": overpass_query(category)})
+    found = [parse_element(element, category) for element in payload.get("elements", [])]
+    found = [place for place in found if place is not None]
+    if not found:
+        raise OsmError(f"OpenStreetMap answered no {category} places")
+    return found
+
+
+def same_place(place: dict, other: dict) -> bool:
+    if place["category"] != other["category"]:
+        return False
+    if distance_km((place["lat"], place["lon"]), (other["lat"], other["lon"])) * 1000 > SAME_PLACE_M:
+        return False
+    first, second = place["name_ja"], other["name_ja"]
+    return first in second or second in first
+
+
+def cell(place: dict) -> tuple[int, int]:
+    return math.floor(place["lat"] / CELL_DEG), math.floor(place["lon"] / CELL_DEG)
+
+
+def neighbours(cells: dict, place: dict) -> list[dict]:
+    row, col = cell(place)
+    return [other for dr in (-1, 0, 1) for dc in (-1, 0, 1) for other in cells.get((row + dr, col + dc), ())]
+
+
+def element_order(place: dict) -> tuple[str, int]:
+    kind, number = place["osm_id"].split("/")
+    return kind, int(number)
+
+
+def merge(wikidata_places: list[dict], found: list[dict]) -> list[dict]:
+    qids = {place["id"] for place in wikidata_places}
+    cells: dict[tuple[int, int], list[dict]] = defaultdict(list)
+    for place in wikidata_places:
+        cells[cell(place)].append(place)
+    result = []
+    for place in sorted(found, key=element_order):
+        if place["qid"] in qids or any(same_place(place, other) for other in neighbours(cells, place)):
+            continue
+        cells[cell(place)].append(place)
+        result.append(place)
+    return result
+
+
+def overpass_request(url: str, data: dict[str, str] | None = None) -> dict:
+    return request_json(url, data, timeout=OVERPASS_TIMEOUT + 60)
+
+
+def places(wikidata_places: list[dict], request=None) -> list[dict]:
+    found = [place for category in SELECTORS for place in fetch_category(category, request or overpass_request)]
+    return merge(wikidata_places, found)

@@ -262,6 +262,8 @@ OTHER_LINE_ITEMS = [
 
 
 def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
+    if "overpass" in url:
+        return place_fixtures.overpass((data or {})["data"])
     if "commons" in url:
         return {
             "query": {

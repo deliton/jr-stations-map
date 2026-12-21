@@ -8,6 +8,7 @@ RIDE_WALK_M = 800
 WALK_M_PER_MIN = 80
 DETOUR = 1.2
 MAX_WALK = 12
+PER_CATEGORY = 2
 MAX_RIDE = 3
 MAX_STOPS = 2
 RIDE_MIN_SITELINKS = 10
@@ -49,8 +50,20 @@ def importance(found: tuple[int, dict]) -> tuple:
     return (heritage_order(place), -place["sitelinks"], metres, place["id"])
 
 
+def mixed(ranked: list[tuple[int, dict]]) -> list[tuple[int, dict]]:
+    shown: dict[str, int] = defaultdict(int)
+    first = []
+    for found in ranked:
+        if shown[found[1]["category"]] < PER_CATEGORY:
+            shown[found[1]["category"]] += 1
+            first.append(found)
+    chosen = first[:MAX_WALK]
+    picked = {found[1]["id"] for found in chosen}
+    return chosen + [found for found in ranked if found[1]["id"] not in picked][: MAX_WALK - len(chosen)]
+
+
 def walkable(point: Point, cells: dict) -> list[tuple[int, dict]]:
-    chosen = sorted(within(point, cells, WALK_RADIUS_M), key=importance)[:MAX_WALK]
+    chosen = mixed(sorted(within(point, cells, WALK_RADIUS_M), key=importance))
     return sorted(chosen, key=lambda found: (found[0], found[1]["id"]))
 
 
