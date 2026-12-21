@@ -8,6 +8,8 @@ enum FixtureDatabase {
             source, license)
         VALUES ('S1', '東寺前駅', 'Tōjimae Station', 'とうじまええき', 34.98, 135.747, '京都市南区', 'Minami-ku, Kyoto',
             1997, 'open', 'test', 'CC0-1.0');
+        INSERT INTO station (id, name_ja, name_en, name_kana, lat, lon, status, source, license)
+        VALUES ('S2', '西大路駅', 'Nishiōji Station', 'にしおおじえき', 34.98, 135.731, 'open', 'test', 'CC0-1.0');
         INSERT INTO photo VALUES ('Broken.jpg', 'station', 'S1', 0, NULL, NULL, '', NULL, 1, 1, 'Someone', NULL,
             'CC0', NULL, 'https://commons.wikimedia.org/wiki/File:Broken.jpg', '2026-12-21');
         INSERT INTO station_other_line VALUES ('S1', '近畿日本鉄道', 'Kintetsu', '京都線', 'Kyoto Line');
@@ -19,6 +21,7 @@ enum FixtureDatabase {
             '8:00〜17:00', '8:00 to 17:00', '境内は無料', 'Grounds are free', '毎月21日は市', 'Market on the 21st',
             'test', 'CC0-1.0');
         INSERT INTO station_place VALUES ('S1', 'P1', 1200, 15, NULL, NULL, 1);
+        INSERT INTO station_place VALUES ('S2', 'P1', 300, 4, 'S1', 2, 1);
         INSERT INTO photo VALUES ('Toji.jpg', 'place', 'P1', 0, '東寺', 'Tō-ji', 'https://upload.wikimedia.org/960.jpg',
             NULL, 960, 640, 'Someone', NULL, 'CC BY-SA 4.0', NULL, 'https://commons.wikimedia.org/wiki/File:Toji.jpg',
             '2026-12-21');

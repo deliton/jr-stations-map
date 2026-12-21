@@ -22,11 +22,23 @@ struct StationSearchTests {
         #expect(results.lines.map(\.name.japanese) == ["嵯峨野線"])
     }
 
-    @Test(arguments: ["", "   ", "-", "\"", "*", "(", "AND"])
-    func punctuationAndOperatorsNeverBreakTheQuery(query: String) async throws {
+    @Test(arguments: ["", "   ", "-", "\"", "*", "("])
+    func punctuationFindsNothing(query: String) async throws {
         let results = try await StationLibrary.bundled().search(query)
-        #expect(results.places.isEmpty)
-        #expect(results.count == results.stations.count + results.lines.count)
+        #expect(results.isEmpty)
+    }
+
+    @Test func searchOperatorsAreReadAsWords() async throws {
+        let results = try await StationLibrary.bundled().search("AND")
+        #expect(results.places.contains { $0.name.english.localizedCaseInsensitiveContains("and") })
+    }
+
+    @Test func placesAreFoundByName() async throws {
+        let results = try await StationLibrary.bundled().search("Kyoto Tower")
+        let tower = try #require(results.places.first)
+        #expect(tower.id == "Q1201304")
+        #expect(tower.category == "view")
+        #expect(tower.city?.english == "Shimogyō-ku, Kyoto")
     }
 
     @Test func nothingMatchesNonsense() async throws {
