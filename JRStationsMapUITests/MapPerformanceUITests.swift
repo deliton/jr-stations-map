@@ -6,11 +6,7 @@ final class MapPerformanceUITests: XCTestCase {
     }
 
     @MainActor
-    func testZoomingOutAndPanningTheStationMap() throws {
-        let app = AppLaunch.app()
-        app.launch()
-        let status = app.staticTexts["map.status"]
-        XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
+    func measureZoomingAndPanning(_ app: XCUIApplication) {
         let map = app.maps.firstMatch
         XCTAssertTrue(map.exists)
         let options = XCTMeasureOptions()
@@ -24,7 +20,29 @@ final class MapPerformanceUITests: XCTestCase {
             map.swipeRight()
             map.pinch(withScale: 3, velocity: 1)
         }
-        XCTAssertTrue(status.exists)
+    }
+
+    @MainActor
+    func testZoomingOutAndPanningTheStationMap() throws {
+        let app = AppLaunch.app()
+        app.launch()
+        XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
+        measureZoomingAndPanning(app)
+        XCTAssertTrue(app.staticTexts["map.status"].exists)
         AppLaunch.attach(app, named: "Map after zooming and panning", to: self)
+    }
+
+    @MainActor
+    func testZoomingOutAndPanningWithTheStationsHidden() throws {
+        let app = AppLaunch.app()
+        app.launch()
+        let layer = app.buttons["map.layer.stations"]
+        XCTAssertTrue(layer.waitForExistence(timeout: 30))
+        XCTAssertTrue(app.buttons["map.station.Q801046"].waitForExistence(timeout: 10))
+        XCTAssertTrue(layer.isSelected)
+        layer.tap()
+        XCTAssertFalse(layer.isSelected)
+        XCTAssertFalse(app.buttons["map.station.Q801046"].exists)
+        measureZoomingAndPanning(app)
     }
 }
