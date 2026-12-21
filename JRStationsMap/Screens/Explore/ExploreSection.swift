@@ -49,15 +49,15 @@ struct ExploreEmpty: View {
 }
 
 #Preview("Explore · Kyoto") {
-    ExplorePreview()
+    ExplorePreview { _ in }
 }
 
 #Preview("Explore · Food") {
-    ExplorePreview(filter: .food)
+    ExplorePreview(filter: .food) { _ in }
 }
 
 #Preview("Explore · Japanese") {
-    ExplorePreview(filter: .temple).japanese()
+    ExplorePreview(filter: .temple) { _ in }.japanese()
 }
 
 #Preview("Explore · One category and empty") {

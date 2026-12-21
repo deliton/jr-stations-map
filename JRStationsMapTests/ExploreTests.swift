@@ -85,7 +85,7 @@ struct ExploreTests {
                     ExploreSection(places: ExploreSample.kyoto, filter: .food) { _ in }
                     ExploreSection(places: ExploreSample.oneCategory) { _ in }
                     ExploreSection(places: []) { _ in }
-                    ExplorePreview(filter: .temple)
+                    ExplorePreview(filter: .temple) { _ in }
                 }
             }
             .environment(\.locale, Locale(identifier: "ja_JP"))

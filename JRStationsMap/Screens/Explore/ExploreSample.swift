@@ -67,10 +67,11 @@ enum ExploreSample {
 struct ExplorePreview: View {
     var places = ExploreSample.kyoto
     var filter = PlaceFilter.all
+    let onOpen: (Route) -> Void
 
     var body: some View {
         ScrollView {
-            ExploreSection(places: places, filter: filter) { _ in }
+            ExploreSection(places: places, filter: filter, onOpen: onOpen)
                 .padding(Space.pt16)
         }
         .background(Color(.bgPage))
