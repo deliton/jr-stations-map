@@ -12,7 +12,7 @@ import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 6
+SCHEMA_VERSION = 7
 SKIPPED_TABLES = ("sqlite_", *search_db.TABLES)
 
 STATION_COLUMNS = (
@@ -222,7 +222,7 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
 
 
 def fill_places(connection: sqlite3.Connection, data: dict, checked_at: str) -> None:
-    tables = places_db.rows(data, dataset.STATION_LICENSE)
+    tables = places_db.rows(data)
     insert(connection, "place", places_db.PLACE_COLUMNS, tables["place"])
     insert(connection, "station_place", places_db.LINK_COLUMNS, tables["station_place"])
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at, "place") for p in data["place_photos"]])

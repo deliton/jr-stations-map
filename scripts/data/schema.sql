@@ -1,4 +1,4 @@
-PRAGMA user_version = 6;
+PRAGMA user_version = 7;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -127,6 +127,7 @@ CREATE TABLE place (
     admission_en TEXT,
     notes_ja_md TEXT,
     notes_en_md TEXT,
+    website TEXT,
     apple_place_id TEXT,
     osm_id TEXT,
     qid TEXT,

@@ -284,15 +284,19 @@ OTHER_LINE_ITEMS = [
 ]
 
 
-def area_answer(query: str) -> list[dict] | None:
+def extra_answer(query: str) -> list[dict] | None:
     if "wdt:P429" in query:
         return AREA_NAMES
     if "wd:Q55493" in query:
         return []
+    if "wd:Q728937; wdt:P17" in query:
+        return OTHER_LINE_ITEMS
     return None
 
 
 def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
+    if "overpass" in url:
+        return place_fixtures.overpass((data or {})["data"])
     if "commons" in url:
         return {
             "query": {
@@ -304,11 +308,9 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     places = place_fixtures.answer(query)
     if places is not None:
         return {"results": {"bindings": places}}
-    areas = area_answer(query)
-    if areas is not None:
-        return {"results": {"bindings": areas}}
-    if "wd:Q728937; wdt:P17" in query:
-        return {"results": {"bindings": OTHER_LINE_ITEMS}}
+    extra = extra_answer(query)
+    if extra is not None:
+        return {"results": {"bindings": extra}}
     if "VALUES ?name" in query:
         return {"results": {"bindings": [HIKONE, HIKONE_OHMI, FAR_HIKONE]}}
     if "VALUES ?label" in query:
