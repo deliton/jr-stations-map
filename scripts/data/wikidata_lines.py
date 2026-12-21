@@ -44,6 +44,26 @@ def codes_query(stations: list[str]) -> str:
 }}"""
 
 
+def interchanges_query(stations: list[str]) -> str:
+    return f"""SELECT ?s ?other ?ja WHERE {{
+  {station_values(stations)}
+  {{ ?s p:P833 ?statement . ?statement ps:P833 ?other . }}
+  UNION
+  {{ ?other p:P833 ?statement . ?statement ps:P833 ?s . }}
+  {current("?statement")}
+  ?other rdfs:label ?ja . FILTER(LANG(?ja) = "ja")
+}}"""
+
+
+def parse_interchanges(bindings: list[dict]) -> list[dict]:
+    rows = {
+        (qid(b["s"]["value"]), qid(b["other"]["value"])): value(b, "ja")
+        for b in bindings
+        if qid(b["s"]["value"]) != qid(b["other"]["value"])
+    }
+    return [{"station": s, "other": o, "name_ja": rows[(s, o)]} for s, o in sorted(rows)]
+
+
 def lines_query(line_qids: list[str]) -> str:
     values = " ".join(f"wd:{line}" for line in line_qids)
     return f"""SELECT ?line (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn)
@@ -118,12 +138,14 @@ def fetch(qids: dict[str, str], known: set[str], request, extra_lines: set[str] 
     adjacency: list[dict] = []
     codes: list[dict] = []
     station_lines: list[dict] = []
+    interchanges: list[dict] = []
     ordered = sorted(known, key=sort_key)
     for start in range(0, len(ordered), STATION_BATCH):
         batch = ordered[start : start + STATION_BATCH]
         adjacency += parse_adjacency(run_query(adjacency_query(batch), request), known)
         codes += parse_codes(run_query(codes_query(batch), request))
         station_lines += parse_station_lines(run_query(station_lines_query(batch), request), known)
+        interchanges += parse_interchanges(run_query(interchanges_query(batch), request))
     station_lines = [dict(pair) for pair in sorted({tuple(sorted(r.items())) for r in station_lines})]
     adjacency = list({(r["station"], r["adjacent"], r["line"] or ""): r for r in adjacency}.values())
     codes = list({(r["station"], r["code"], r["line"] or ""): r for r in codes}.values())
@@ -137,4 +159,5 @@ def fetch(qids: dict[str, str], known: set[str], request, extra_lines: set[str] 
         "codes": sorted(codes, key=lambda r: (r["station"], r["code"], r["line"] or "")),
         "station_lines": sorted(station_lines, key=lambda r: (r["station"], r["line"])),
         "line_items": parse_lines(bindings, operator_ids),
+        "interchanges": interchanges,
     }

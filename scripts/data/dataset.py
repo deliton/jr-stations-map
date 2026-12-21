@@ -14,6 +14,7 @@ TABLES = (
     "popular_missing",
     "admin",
     "other_lines",
+    "interchanges",
 )
 STATION_LICENSE = "CC0-1.0"
 ATTRIBUTION = (

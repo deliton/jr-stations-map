@@ -254,7 +254,7 @@ def derive(
     signals = {sid for sid, s in stations.items() if line_rules.is_signal(s)}
     graphs = {}
     for key in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
-        pairs = line_rules.contract(combined[key], signals)
+        pairs = line_rules.contract(combined[key], signals | rules.off_line.get(key[0], frozenset()))
         if pairs:
             graphs[key] = graph_of(pairs, coords)
     lines = []

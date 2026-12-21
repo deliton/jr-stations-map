@@ -214,9 +214,9 @@ class WikidataLinesBatchTests(unittest.TestCase):
             wikidata_lines.fetch({"jr-west": "Q103"}, {"Q1", "Q2", "Q10"}, record)
         finally:
             wikidata_lines.STATION_BATCH = original
-        self.assertEqual(len(asked), 6)
+        self.assertEqual(len(asked), 8)
         self.assertIn("VALUES ?s { wd:Q1 wd:Q2 }", asked[0])
-        self.assertIn("VALUES ?s { wd:Q10 }", asked[3])
+        self.assertIn("VALUES ?s { wd:Q10 }", asked[4])
 
     def test_popular_line_items_are_asked_for_too(self) -> None:
         asked: list[str] = []
