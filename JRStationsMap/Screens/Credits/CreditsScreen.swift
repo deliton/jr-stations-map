@@ -67,3 +67,8 @@ struct CreditsButton: View {
         onOpen(.credits)
     }
 }
+
+#Preview("Credits") {
+    CreditsShell(dataset: PreviewData.dataset)
+        .background(Color(.bgPage))
+}
