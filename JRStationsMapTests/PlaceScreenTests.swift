@@ -67,7 +67,7 @@ struct PlaceScreenTests {
     }
 
     @Test func theWalkAndMapLabelsReadInEnglish() throws {
-        #expect(try AppStrings.format("駅から徒歩", language: "en") == "Walk from station")
+        #expect(try AppStrings.format("駅から徒歩", language: "en") == "Walk")
         #expect(try AppStrings.format("%@の地図", language: "en", "Tō-ji") == "Map of Tō-ji")
     }
 
