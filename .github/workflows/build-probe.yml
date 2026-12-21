@@ -1,0 +1,63 @@
+name: Build probe
+
+on:
+  push:
+    branches: [feature/faster-ci-p42z59]
+    paths: [.github/workflows/build-probe.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    name: Probe ${{ matrix.boot }}
+    runs-on: macos-15
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        boot: [during, after]
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo xcode-select -s /Applications/Xcode_16.4.app
+      - id: packages
+        run: |
+          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
+          echo "key=spm-xcode-16.4-$key" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v6
+        with:
+          path: build/SourcePackages
+          key: ${{ steps.packages.outputs.key }}
+      - name: Time a cold build
+        env:
+          BOOT: ${{ matrix.boot }}
+        run: |
+          mkdir -p build
+          udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "iPhone 16")"
+          start="$SECONDS"
+          stamp() { echo "=== $((SECONDS - start))s $*"; }
+          boot() { xcrun simctl bootstatus "$udid" -b >/dev/null 2>&1; stamp "simulator booted"; }
+          sample() {
+            while sleep 20; do
+              echo "--- $((SECONDS - start))s load $(sysctl -n vm.loadavg)"
+              ps -Aceo pcpu,comm -r | sed -n '2,7p' | tr '\n' ';'
+              echo
+            done
+          }
+          sample &
+          sampler=$!
+          [ "$BOOT" != during ] || boot &
+          booter=$!
+          options=(-project JRStationsMap.xcodeproj -scheme JRStationsMapUITests
+            -destination "platform=iOS Simulator,id=$udid" -derivedDataPath build/DerivedData
+            -clonedSourcePackagesDirPath build/SourcePackages -skipPackagePluginValidation -skipMacroValidation)
+          xcodebuild -resolvePackageDependencies "${options[@]}" 2>&1 |
+            perl -pe 'BEGIN{$|=1;$s=time} printf "%4d ", time-$s' | cut -c1-140
+          stamp "packages resolved"
+          xcodebuild build-for-testing "${options[@]}" -enableCodeCoverage NO CODE_SIGNING_ALLOWED=NO 2>&1 |
+            perl -pe 'BEGIN{$|=1;$s=time} printf "%4d ", time-$s' > build/build.log
+          stamp "built"
+          awk '{t=$1; if (t-last>=8) print "gap", last, "->", t, substr($0,1,140); last=t}' build/build.log
+          [ "$BOOT" = during ] || boot
+          wait "$booter"
+          kill "$sampler"
