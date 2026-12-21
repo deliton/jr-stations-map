@@ -16,6 +16,7 @@ class Rules:
     colors: dict[str, str] = field(default_factory=dict)
     real_gaps: frozenset[str] = frozenset()
     main_only: frozenset[str] = frozenset()
+    no_official_color: frozenset[str] = frozenset()
 
 
 def load(path: Path = RULES) -> Rules:
@@ -28,6 +29,7 @@ def load(path: Path = RULES) -> Rules:
         colors={item: entry["color"] for item, entry in raw["colors"].items()},
         real_gaps=frozenset(raw["real_gaps"]),
         main_only=frozenset(raw["main_only"]),
+        no_official_color=frozenset(raw["no_official_color"]),
     )
 
 

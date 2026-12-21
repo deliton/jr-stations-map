@@ -178,8 +178,7 @@ class WikidataLinesBatchTests(unittest.TestCase):
         self.assertIn("VALUES ?s { wd:Q1 wd:Q2 }", asked[0])
         self.assertIn("VALUES ?s { wd:Q10 }", asked[3])
 
-
-    def test_popular_line_items_are_asked_for_with_the_lines_stations_name(self) -> None:
+    def test_popular_line_items_are_asked_for_too(self) -> None:
         asked: list[str] = []
 
         def record(url: str, data: dict | None = None) -> dict:

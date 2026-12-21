@@ -148,6 +148,10 @@ class BundledLineTests(unittest.TestCase):
         split = sorted(line["qid"] for line in self.lines if lines.pieces(line) > 1)
         self.assertEqual(split, sorted(self.rules.real_gaps))
 
+    def test_every_line_has_a_colour_unless_none_exists(self) -> None:
+        uncoloured = sorted(line["qid"] for line in self.lines if not line["color"])
+        self.assertEqual(uncoloured, sorted(self.rules.no_official_color))
+
     def test_no_signal_station_is_listed_on_a_line(self) -> None:
         stations = {s["id"]: s for s in json.loads((DATA / "stations.json").read_text(encoding="utf-8"))}
         listed = {row["station"] for line in self.lines for row in line["stations"]}
