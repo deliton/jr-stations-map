@@ -4,8 +4,8 @@ import Observation
 @MainActor
 @Observable
 final class RecentSearchStore {
-    static let key = "search.recent"
-    static let limit = 5
+    nonisolated static let key = "search.recent"
+    nonisolated static let limit = 5
 
     private let defaults: UserDefaults
     private(set) var items: [String]
