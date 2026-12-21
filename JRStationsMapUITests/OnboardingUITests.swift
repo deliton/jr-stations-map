@@ -9,9 +9,10 @@ final class OnboardingUITests: XCTestCase {
     func testSplashThenBrowsingTheMapIsRemembered() throws {
         let app = AppLaunch.app(onboarding: .pending)
         app.launchArguments.removeAll { $0 == "-skipSplash" }
+        app.launchArguments += ["-splashSeconds", "6"]
         app.launch()
 
-        XCTAssertTrue(AppLaunch.element(in: app, "splash").waitForExistence(timeout: 5))
+        XCTAssertTrue(AppLaunch.element(in: app, "splash").waitForExistence(timeout: 4))
         AppLaunch.attach(app, named: "Splash", to: self)
 
         let browse = app.buttons["onboarding.browse"]

@@ -2,7 +2,6 @@ import SwiftUI
 
 extension Motion {
     static let screen = Animation.spring(duration: 0.45, bounce: 0.12)
-    static let snappy = Animation.spring(duration: 0.3, bounce: 0.2)
     static let fade = Animation.easeInOut(duration: 0.25)
     static let draw = Animation.easeInOut(duration: 1.1)
     static let stagger: Double = 0.05
@@ -20,10 +19,6 @@ extension Motion {
 extension AnyTransition {
     static var screen: AnyTransition {
         .asymmetric(insertion: .opacity.combined(with: .offset(y: 16)), removal: .opacity)
-    }
-
-    static var rise: AnyTransition {
-        .move(edge: .bottom).combined(with: .opacity)
     }
 
     static var settle: AnyTransition {

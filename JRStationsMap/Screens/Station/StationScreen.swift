@@ -21,7 +21,6 @@ struct StationShell: View {
     let station: StationDetail
     var isAnimated = true
     @State private var section = Segment.overview.id
-    @Environment(\.locale) private var locale
 
     var body: some View {
         ScrollView {

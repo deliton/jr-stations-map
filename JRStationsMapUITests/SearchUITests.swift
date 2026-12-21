@@ -52,6 +52,7 @@ final class SearchUITests: XCTestCase {
         bar.tap()
         let field = app.textFields.firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 5))
+        field.tap()
         return field
     }
 }

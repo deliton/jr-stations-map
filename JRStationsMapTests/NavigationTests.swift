@@ -21,7 +21,9 @@ struct RouteTests {
     @Test func launchArgumentsPickTheScreenAndOptions() {
         let options = LaunchOptions(arguments: ["app", "-skipSplash", "-route", "station/Q801046"])
         #expect(options.route == .station("Q801046"))
-        #expect(options.skipsSplash)
+        #expect(options.splashHold == .zero)
+        #expect(LaunchOptions(arguments: ["-splashSeconds", "2.5"]).splashHold == .milliseconds(2500))
+        #expect(LaunchOptions(arguments: ["-splashSeconds", "x"]).splashHold == Motion.splashHold)
         #expect(!options.showsPlaybook)
         #expect(LaunchOptions(arguments: ["-playbook"]).showsPlaybook)
         #expect(LaunchOptions(arguments: ["-route"]).route == nil)

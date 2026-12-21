@@ -117,6 +117,58 @@ struct StationLibraryTests {
         }
     }
 
+    @Test func theLibraryAnswersThroughTheStoreProtocol() async throws {
+        let store: any StationStore = try StationLibrary.bundled()
+        #expect(try await store.history(stationID: Self.kyoto).events.isEmpty == false)
+        #expect(try await store.places(near: Self.kyoto).isEmpty)
+        let near = try await store.nearestStations(to: Coordinate(latitude: 34.9855, longitude: 135.7586), limit: 1)
+        #expect(near.first?.id == Self.kyoto)
+    }
+
+    @Test func aBrokenStoreFailsEveryQuestion() async {
+        let store: any StationStore = FailingStore()
+        await #expect(throws: StationDatabaseError.self) { try await store.history(stationID: "a") }
+        await #expect(throws: StationDatabaseError.self) { try await store.places(near: "a") }
+        await #expect(throws: StationDatabaseError.self) {
+            try await store.nearestStations(to: Coordinate(latitude: 0, longitude: 0), limit: 1)
+        }
+    }
+
+    @Test func historyEntriesKeepTheirTextAndSource() async throws {
+        let history = try await StationLibrary.bundled().history(stationID: Self.kyoto)
+        let first = try #require(history.events.first)
+        #expect(first.text.japanese.contains("京都停車場"))
+        #expect(first.sourceID == "S1")
+        let source = try #require(history.sources.first)
+        #expect(source.id == "S1")
+        #expect(source.title == "京都駅")
+        #expect(source.url?.host() == "ja.wikipedia.org")
+        #expect(source.historyURL?.query()?.contains("action=history") == true)
+        #expect(source.licenseURL?.host() == "creativecommons.org")
+        #expect(history.town?.events.first?.year == 1889)
+    }
+
+    @Test func glossaryTermsHaveAReadingAndAnExplanation() async throws {
+        let history = try await StationLibrary.bundled().history(stationID: "Q5359644")
+        let term = try #require(history.glossary.first)
+        #expect(term.term == LocalizedText(japanese: "春日", english: "Kasuga"))
+        #expect(term.reading == nil)
+        #expect(term.explanation.english.contains("Kasuga Shrine"))
+    }
+
+    @Test func photosCarryTheirCredit() async throws {
+        let station = try #require(try await StationLibrary.bundled().station(id: Self.kyoto))
+        let photo = try #require(station.photos.first)
+        #expect(photo.author == "663highland")
+        #expect(photo.license == "CC BY-SA 4.0")
+        #expect(photo.width > photo.height)
+        #expect(photo.caption?.japanese.contains("京都駅") == true)
+        #expect(photo.url.absoluteString.contains("960px"))
+        #expect(photo.largeURL?.absoluteString.contains("1920px") == true)
+        #expect(photo.sourceURL?.host() == "commons.wikimedia.org")
+        #expect(station.buildingYear == nil)
+    }
+
     static func line(id: String, name: String, popular: Bool, official: String) -> LineSummary {
         LineSummary(
             id: id,

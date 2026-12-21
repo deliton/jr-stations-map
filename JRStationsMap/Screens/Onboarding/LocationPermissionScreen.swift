@@ -54,6 +54,7 @@ struct LocationPermissionScreen: View {
                     Text("近くの駅を見てみよう")
                         .jrTextStyle(.titleStory)
                         .foregroundStyle(Color(.onDark))
+                        .fixedSize(horizontal: false, vertical: true)
                         .accessibilityAddTraits(.isHeader)
                     Text("位置情報を共有すると、地図はいちばん近いJRの駅から始まり、路線や歴史、訪れたい場所が見られます。アカウントは不要で、位置情報はこの端末の外に出ません。")
                         .jrTextStyle(.bodyIntro)

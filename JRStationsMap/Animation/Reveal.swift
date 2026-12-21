@@ -2,13 +2,11 @@ import SwiftUI
 
 struct Reveal: ViewModifier {
     let order: Int
-    let isAnimated: Bool
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var isShown: Bool
 
     init(order: Int, isAnimated: Bool) {
         self.order = order
-        self.isAnimated = isAnimated
         _isShown = State(initialValue: !isAnimated)
     }
 

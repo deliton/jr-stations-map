@@ -14,7 +14,7 @@ final class SearchModel {
     static let pause: Duration = .milliseconds(250)
 
     var text = ""
-    var isEditing = true
+    var isEditing = false
     private(set) var state: SearchState = .idle
     private(set) var attempt = 0
     private let pause: Duration
