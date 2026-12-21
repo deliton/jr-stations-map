@@ -1,6 +1,7 @@
 import heapq
 import json
 import math
+import re
 from collections import defaultdict
 from dataclasses import dataclass
 from pathlib import Path
@@ -8,6 +9,7 @@ from pathlib import Path
 from geo import distance_km
 
 DEFINITIONS = Path(__file__).with_name("popular_lines.json")
+STOP_NUMBER = re.compile(r"\d{1,3}(?:-\d)?")
 
 
 @dataclass
@@ -97,7 +99,7 @@ def number(codes: dict[str, dict], station: str, prefix: str | None) -> str | No
     if not prefix:
         return None
     numbers = codes.get(station, {}).get("number", [])
-    return next((n for n in numbers if n.startswith(prefix) and n[len(prefix) :].isdigit()), None)
+    return next((n for n in numbers if n.startswith(prefix) and STOP_NUMBER.fullmatch(n[len(prefix) :])), None)
 
 
 def record(definition: dict, stations: list[str], network: Network) -> dict:
