@@ -183,18 +183,22 @@ enum PlaceMapFrame {
         CLLocationCoordinate2D(latitude: coordinate.latitude, longitude: coordinate.longitude)
     }
 
+    static func bounds(_ values: [Double]) -> (low: Double, high: Double) {
+        values.reduce((low: Double.infinity, high: -Double.infinity)) { (min($0.low, $1), max($0.high, $1)) }
+    }
+
     static func region(around center: Coordinate, with others: [Coordinate]) -> MKCoordinateRegion {
         let all = [center] + others
-        let latitudes = all.map(\.latitude)
-        let longitudes = all.map(\.longitude)
-        let midLatitude = ((latitudes.min() ?? 0) + (latitudes.max() ?? 0)) / 2
-        let midLongitude = ((longitudes.min() ?? 0) + (longitudes.max() ?? 0)) / 2
-        let span = MKCoordinateSpan(
-            latitudeDelta: max(((latitudes.max() ?? 0) - (latitudes.min() ?? 0)) * 1.6, minimumSpan),
-            longitudeDelta: max(((longitudes.max() ?? 0) - (longitudes.min() ?? 0)) * 1.6, minimumSpan)
-        )
+        let latitude = bounds(all.map(\.latitude))
+        let longitude = bounds(all.map(\.longitude))
         return MKCoordinateRegion(
-            center: CLLocationCoordinate2D(latitude: midLatitude, longitude: midLongitude), span: span
+            center: CLLocationCoordinate2D(
+                latitude: (latitude.low + latitude.high) / 2, longitude: (longitude.low + longitude.high) / 2
+            ),
+            span: MKCoordinateSpan(
+                latitudeDelta: max((latitude.high - latitude.low) * 1.6, minimumSpan),
+                longitudeDelta: max((longitude.high - longitude.low) * 1.6, minimumSpan)
+            )
         )
     }
 }

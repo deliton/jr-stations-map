@@ -141,6 +141,8 @@ struct PlaceScreenTests {
         #expect(content.stations.first?.lines.isEmpty == false)
         #expect(try await PlaceContent.load(id: "none", from: library) == nil)
         #expect(try await PlaceContent.load(id: "Q1201304", from: nil) == nil)
+        let missing = try #require(try await PlaceContent.load(id: "Q1046403", from: StationlessStore()))
+        #expect(missing.stations.map(\.lines) == [[]])
     }
 
     @Test(arguments: ["ja_JP", "en_US"])
@@ -188,4 +190,15 @@ struct PlaceScreenTests {
         carousel.pageBinding.wrappedValue = 2
         #expect(carousel.photos.count == 5)
     }
+}
+
+struct StationlessStore: StationStore {
+    func dataset() async throws -> DatasetInfo { throw StationDatabaseError.query("unused") }
+    func station(id: String) async throws -> StationDetail? { nil }
+    func history(stationID: String) async throws -> StationHistory { throw StationDatabaseError.query("unused") }
+    func places(near stationID: String) async throws -> [PlaceSummary] { [] }
+    func place(id: String) async throws -> PlaceDetail? { PlaceSample.place }
+    func line(id: String) async throws -> LineProfile? { nil }
+    func search(_ query: String) async throws -> SearchResults { throw StationDatabaseError.query("unused") }
+    func nearestStations(to coordinate: Coordinate, limit: Int) async throws -> [NearbyStation] { [] }
 }

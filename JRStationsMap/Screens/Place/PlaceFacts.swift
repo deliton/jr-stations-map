@@ -23,22 +23,21 @@ enum PlaceFacts {
     }
 
     static func eyebrow(for place: PlaceDetail) -> LocalizedText {
-        joined([category(place.category), heritage(place.heritage)]) ?? category(place.category)
+        joined([category(place.category)] + [heritage(place.heritage)].compactMap { $0 })
     }
 
     static func subtitle(for place: PlaceDetail) -> LocalizedText? {
         let formal = place.formalName.map {
             LocalizedText(japanese: "正式名称は\($0)", english: "Formally \($0)")
         }
-        return joined([formal, place.city])
+        let parts = [formal, place.city].compactMap { $0 }
+        return parts.isEmpty ? nil : joined(parts)
     }
 
-    static func joined(_ parts: [LocalizedText?]) -> LocalizedText? {
-        let present = parts.compactMap { $0 }
-        guard !present.isEmpty else { return nil }
-        return LocalizedText(
-            japanese: present.map(\.japanese).joined(separator: " · "),
-            english: present.map(\.english).joined(separator: " · ")
+    static func joined(_ parts: [LocalizedText]) -> LocalizedText {
+        LocalizedText(
+            japanese: parts.map(\.japanese).joined(separator: " · "),
+            english: parts.map(\.english).joined(separator: " · ")
         )
     }
 

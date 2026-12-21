@@ -19,10 +19,16 @@ struct PlaceScreen: View {
 
 struct PlaceOverview: View {
     let content: PlaceContent
-    var isAnimated = true
-    var showsMap = true
+    let isAnimated: Bool
+    let showsMap: Bool
     @Environment(Router.self) private var router
     @Environment(\.openURL) private var openURL
+
+    init(content: PlaceContent, isAnimated: Bool = true, showsMap: Bool = true) {
+        self.content = content
+        self.isAnimated = isAnimated
+        self.showsMap = showsMap
+    }
 
     private var place: PlaceDetail { content.place }
 
@@ -51,7 +57,8 @@ struct PlaceOverview: View {
     private var details: some View {
         VStack(alignment: .leading, spacing: Space.pt24) {
             VStack(alignment: .leading, spacing: Space.pt16) {
-                PlaceActions(mapsURL: PlaceFacts.mapsURL(for: place), website: place.website, onOpen: open)
+                PlaceActions(
+                    mapsURL: PlaceFacts.mapsURL(for: place), website: place.website, onOpen: openURL.callAsFunction)
                 stats
             }
             PlaceStory(place: place)
@@ -71,10 +78,6 @@ struct PlaceOverview: View {
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("place.stats")
         }
-    }
-
-    func open(_ url: URL) {
-        openURL(url)
     }
 }
 
