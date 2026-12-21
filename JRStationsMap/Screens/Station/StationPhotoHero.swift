@@ -19,6 +19,7 @@ struct StationPhotoHero: View {
                     if photos.count > 1 {
                         PhotoCounter(index: current + 1, total: photos.count)
                             .padding(Space.pt16)
+                            .accessibilityHidden(true)
                     }
                 }
             if let photo = shown {
@@ -36,7 +37,11 @@ struct StationPhotoHero: View {
         if photos.count > 1 {
             TabView(selection: $current) {
                 ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
-                    CachedPhoto(photo: photo).tag(index)
+                    CachedPhoto(photo: photo)
+                        .accessibilityElement()
+                        .accessibilityLabel(Text("写真\(index + 1)枚目（全\(photos.count)枚）"))
+                        .accessibilityAddTraits(.isImage)
+                        .tag(index)
                 }
             }
             .tabViewStyle(.page(indexDisplayMode: .never))

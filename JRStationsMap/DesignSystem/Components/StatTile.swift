@@ -49,9 +49,13 @@ struct StatTile: View {
 
 struct StatGrid: View {
     let stats: [Stat]
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
-        HStack(spacing: Space.pt8) {
+        let layout =
+            dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(spacing: Space.pt8)) : AnyLayout(HStackLayout(spacing: Space.pt8))
+        layout {
             ForEach(stats) { stat in
                 StatTile(stat: stat)
             }

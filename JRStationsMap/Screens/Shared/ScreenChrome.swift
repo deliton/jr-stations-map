@@ -10,6 +10,7 @@ struct ScreenChrome: ViewModifier {
             .overlay(alignment: .topLeading) {
                 JRIconButton(icon: .back, label: "戻る", kind: kind, action: router.back)
                     .padding(.horizontal, Space.pt16)
+                    .accessibilitySortPriority(1)
                     .accessibilityIdentifier("screen.back")
             }
     }
@@ -29,6 +30,7 @@ struct ComingSoon: View {
             Text(title)
                 .jrTextStyle(.heading)
                 .foregroundStyle(Color(.ink))
+                .accessibilityAddTraits(.isHeader)
             Text("この内容は準備中です。")
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.textSecondary))

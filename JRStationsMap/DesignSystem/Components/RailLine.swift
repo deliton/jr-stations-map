@@ -58,6 +58,7 @@ struct LineBadgeGroup: View {
         FlowLayout(spacing: Space.pt6) {
             ForEach(lines) { LineBadge(line: $0) }
         }
+        .accessibilityElement(children: .combine)
     }
 }
 

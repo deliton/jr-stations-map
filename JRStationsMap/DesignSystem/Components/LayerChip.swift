@@ -30,13 +30,13 @@ struct LayerChip: View {
             }
             .foregroundStyle(Color(isOn ? .onFloating : .onDarkSecondary))
             .padding(.horizontal, Space.pt14)
-            .frame(height: Size.hit)
+            .frame(minHeight: Size.hit)
             .background(Color(isOn ? .floating : .chromeOverlay), in: shape)
             .overlay(shape.strokeBorder(Color(isOn ? .floating : .chromeBorder), lineWidth: 1))
             .contentShape(shape)
         }
         .buttonStyle(.plain)
-        .accessibilityAddTraits(isOn ? .isSelected : [])
+        .accessibilityAddTraits(isOn ? [.isToggle, .isSelected] : .isToggle)
     }
 
     func toggle() {
