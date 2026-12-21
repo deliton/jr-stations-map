@@ -27,6 +27,7 @@ enum AppLaunch {
             arguments += ["-route", route]
         }
         app.launchArguments = arguments
+        app.resetAuthorizationStatus(for: .location)
         return app
     }
 
