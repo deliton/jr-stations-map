@@ -131,6 +131,7 @@ struct SearchResultRow: View {
                         Text(result.name.counterpart(for: locale))
                             .jrTextStyle(.jpResult)
                             .foregroundStyle(Color(.textSecondary))
+                            .accessibilityHidden(true)
                     }
                     .lineLimit(1)
                     HStack(spacing: Space.pt6) {
