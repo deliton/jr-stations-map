@@ -51,7 +51,7 @@ struct CreditsShell: View {
         return credits + [fetched].compactMap { $0 }
     }
 
-    static func day(_ text: String) -> LocalizedText {
+    nonisolated static func day(_ text: String) -> LocalizedText {
         guard let date = try? Date(text, strategy: .iso8601.year().month().day()) else {
             return LocalizedText(japanese: text, english: text)
         }

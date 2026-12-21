@@ -15,7 +15,9 @@ final class MapPerformanceUITests: XCTestCase {
         XCTAssertTrue(map.exists)
         let options = XCTMeasureOptions()
         options.iterationCount = 5
-        let metrics: [XCTMetric] = [XCTCPUMetric(application: app), XCTMemoryMetric(application: app), XCTClockMetric()]
+        let metrics: [XCTMetric] = [
+            XCTCPUMetric(application: app), XCTMemoryMetric(application: app), XCTClockMetric(),
+        ]
         measure(metrics: metrics, options: options) {
             map.pinch(withScale: 0.3, velocity: -1)
             map.swipeLeft()
