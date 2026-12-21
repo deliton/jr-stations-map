@@ -47,4 +47,9 @@ enum AppLaunch {
     static func element(in app: XCUIApplication, _ identifier: String) -> XCUIElement {
         app.descendants(matching: .any)[identifier]
     }
+
+    @MainActor
+    static func labels(in element: XCUIElement, _ identifier: String) -> [String] {
+        element.descendants(matching: .any).matching(identifier: identifier).allElementsBoundByIndex.map(\.label)
+    }
 }

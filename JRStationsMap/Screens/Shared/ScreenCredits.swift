@@ -82,8 +82,10 @@ struct PhotoCreditLink: View {
         let label = "\(photo.author) (\(photo.license))"
         if let source = photo.sourceURL {
             Link(destination: source) { Text(verbatim: label).underline() }
+                .accessibilityIdentifier("credit.photo")
         } else {
             Text(verbatim: label)
+                .accessibilityIdentifier("credit.photo")
         }
     }
 }
@@ -139,9 +141,11 @@ struct OpenStreetMapCredit: View {
             Text("場所")
             if let url = ScreenCredits.openStreetMapCopyright {
                 Link(destination: url) { Text(verbatim: "© OpenStreetMap contributors").underline() }
+                    .accessibilityIdentifier("credit.openStreetMap")
             }
             if let url = ScreenCredits.openDatabaseLicense {
                 Link(destination: url) { Text(verbatim: "ODbL 1.0").underline() }
+                    .accessibilityIdentifier("credit.odbl")
             }
         }
         .accessibilityElement(children: .contain)

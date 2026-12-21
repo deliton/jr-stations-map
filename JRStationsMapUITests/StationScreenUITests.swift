@@ -64,9 +64,10 @@ final class StationScreenUITests: XCTestCase {
             app.swipeUp()
         }
         XCTAssertTrue(authors.isHittable)
-        XCTAssertTrue(credits.links["下京区"].exists, "town fact article")
-        XCTAssertTrue(AppLaunch.element(in: app, "screenCredits.photos").exists, "hero photo")
-        XCTAssertTrue(credits.links["663highland (CC BY-SA 4.0)"].exists, "hero photo author")
+        let articles = AppLaunch.labels(in: credits, "credit.article")
+        XCTAssertTrue(articles.contains("下京区"), "town fact article: \(articles)")
+        let photos = AppLaunch.labels(in: credits, "credit.photo")
+        XCTAssertTrue(photos.contains("663highland (CC BY-SA 4.0)"), "hero photo author: \(photos)")
         AppLaunch.attach(app, named: "Kyoto credits", to: self)
     }
 

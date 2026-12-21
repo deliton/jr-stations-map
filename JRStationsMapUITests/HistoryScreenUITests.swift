@@ -29,7 +29,8 @@ final class HistoryScreenUITests: XCTestCase {
             app.swipeUp()
         }
         XCTAssertTrue(license.isHittable, "license at the end of the screen")
-        XCTAssertTrue(credits.links["下京区"].exists, "town article credit")
+        let articles = AppLaunch.labels(in: credits, "credit.article")
+        XCTAssertTrue(articles.contains("下京区"), "town article credit: \(articles)")
         AppLaunch.attach(app, named: "Kyoto history sources", to: self)
     }
 
