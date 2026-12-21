@@ -11,7 +11,8 @@ struct MapSelection: Hashable {
 final class MapSelectionModel {
     private var store: (any StationStore)?
     private(set) var selection: MapSelection?
-    private(set) var isPinned = false
+    private(set) var pinnedID: String?
+    private var loads = 0
     var showsArea = false
 
     init(store: (any StationStore)?) {
@@ -23,8 +24,8 @@ final class MapSelectionModel {
         self.store = store
     }
 
-    var pinnedID: String? {
-        isPinned ? selection?.detail.id : nil
+    var isPinned: Bool {
+        pinnedID != nil
     }
 
     func select(_ id: String) {
@@ -44,29 +45,32 @@ final class MapSelectionModel {
     }
 
     func pick(_ id: String) async {
-        if isPinned, selection?.detail.id == id {
+        if pinnedID == id {
             release()
             return
         }
-        isPinned = true
+        pinnedID = id
         await load(id)
     }
 
     func follow(_ center: Coordinate) async {
         guard !isPinned, let store else { return }
-        guard let nearest = try? await store.nearestStations(to: center, limit: 1).first else { return }
+        guard let nearest = try? await store.nearestStations(to: center, limit: 1).first, !isPinned else { return }
         if nearest.id != selection?.detail.id {
             await load(nearest.id)
         }
     }
 
     func release() {
-        isPinned = false
+        pinnedID = nil
     }
 
     private func load(_ id: String) async {
+        loads += 1
+        let ticket = loads
         guard let store, let detail = try? await store.station(id: id) else { return }
         let history = try? await store.history(stationID: id)
+        guard ticket == loads else { return }
         selection = MapSelection(detail: detail, fact: TownFact(town: history?.town))
         if selection?.fact == nil {
             showsArea = false

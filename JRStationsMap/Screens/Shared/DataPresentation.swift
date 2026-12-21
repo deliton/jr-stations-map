@@ -10,8 +10,9 @@ struct PlaceKind {
         case "view": self.init(category: .view, icon: .tower, layer: .sights)
         case "food": self.init(category: .food, icon: .ramen, layer: .sights)
         case "museum": self.init(category: .museum, icon: .museum, layer: .sights)
-        case "shrine": self.init(category: .temple, icon: .toriiAlt, layer: .history)
-        case "castle", "garden": self.init(category: .temple, icon: .pagoda, layer: .history)
+        case "shrine": self.init(category: .shrine, icon: .toriiAlt, layer: .history)
+        case "castle": self.init(category: .castle, icon: .pagoda, layer: .history)
+        case "garden": self.init(category: .garden, icon: .pagoda, layer: .history)
         default: self.init(category: .temple, icon: .temple, layer: .history)
         }
     }
