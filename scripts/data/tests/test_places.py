@@ -40,6 +40,11 @@ class PlaceSourceTests(unittest.TestCase):
         with self.assertRaisesRegex(places.PlacesError, "no temple places"):
             places.fetch(empty_places)
 
+    def test_food_leaves_out_inns_and_chains(self) -> None:
+        query = places.places_query(["Q1"], {"world_heritage": ["Q2"], "national_treasure": ["Q3"]}, ["Q4", "Q5"])
+        self.assertIn("FILTER NOT EXISTS { VALUES ?excluded { wd:Q4 wd:Q5 } ?class wdt:P279* ?excluded }", query)
+        self.assertNotIn("?excluded", places.places_query(["Q1"], {"world_heritage": [], "national_treasure": []}, []))
+
     def test_only_places_near_a_shown_station_are_kept(self) -> None:
         self.assertEqual(sorted(self.places), ["Q70001", "Q70002", "Q70003", "Q70004", "Q70006"])
 
@@ -91,7 +96,7 @@ class NearbyTests(unittest.TestCase):
     def test_walk_minutes(self) -> None:
         self.assertEqual(nearby.walk_minutes(0), 1)
         self.assertEqual(nearby.walk_minutes(400), 6)
-        self.assertEqual(nearby.walk_minutes(nearby.WALK_RADIUS_M), 20)
+        self.assertEqual(nearby.walk_minutes(nearby.WALK_RADIUS_M), 23)
 
     def test_walk_list_keeps_the_most_important_places(self) -> None:
         crowd = [spot(f"Q{100 + i}", (35.0 + i * 0.0001, 135.0), sitelinks=i) for i in range(20)]

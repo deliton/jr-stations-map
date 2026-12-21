@@ -3,7 +3,7 @@ from collections import defaultdict
 
 from geo import distance_km
 
-WALK_RADIUS_M = 1300
+WALK_RADIUS_M = 1500
 RIDE_WALK_M = 800
 WALK_M_PER_MIN = 80
 DETOUR = 1.2

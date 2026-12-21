@@ -13,12 +13,13 @@ CATEGORIES = {
     "museum": ("museum",),
     "food": ("restaurant", "marketplace"),
 }
+EXCLUDED = {"food": ("inn", "restaurant chain")}
 HERITAGE = {
     "world_heritage": ("World Heritage Site", "part of UNESCO World Heritage Site"),
     "national_treasure": ("National Treasure of Japan",),
 }
 JAPAN = "Q17"
-LABELS = sorted({label for names in (*CATEGORIES.values(), *HERITAGE.values()) for label in names})
+LABELS = sorted({label for names in (*CATEGORIES.values(), *EXCLUDED.values(), *HERITAGE.values()) for label in names})
 YEAR_PRECISION = 9
 
 
@@ -55,7 +56,14 @@ def heritage_filter(variable: str, qids: list[str]) -> str:
     return f"OPTIONAL {{ ?p wdt:P1435|wdt:P361/wdt:P1435 ?{variable} . FILTER(?{variable} IN ({values})) }}"
 
 
-def places_query(roots: list[str], heritage: dict[str, list[str]]) -> str:
+def excluded_filter(excluded: list[str]) -> str:
+    if not excluded:
+        return ""
+    values = " ".join(f"wd:{item}" for item in excluded)
+    return f"FILTER NOT EXISTS {{ VALUES ?excluded {{ {values} }} ?class wdt:P279* ?excluded }}"
+
+
+def places_query(roots: list[str], heritage: dict[str, list[str]], excluded: list[str]) -> str:
     values = " ".join(f"wd:{root}" for root in roots)
     return f"""SELECT ?p (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?formal) AS ?formalJa)
   (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn) (SAMPLE(?coord) AS ?location)
@@ -65,6 +73,7 @@ WHERE {{
   hint:Query hint:optimizer "None" .
   VALUES ?root {{ {values} }}
   ?class wdt:P279* ?root .
+  {excluded_filter(excluded)}
   ?p wdt:P31 ?class ;
      wdt:P17 wd:{JAPAN} ;
      wdt:P625 ?coord ;
@@ -126,8 +135,11 @@ def parse_place(binding: dict, category: str) -> dict:
     }
 
 
-def category_places(category: str, roots: list[str], heritage: dict[str, list[str]], request) -> list[dict]:
-    found = [parse_place(binding, category) for binding in run_query(places_query(roots, heritage), request)]
+def category_places(category: str, classes: dict[str, str], heritage: dict[str, list[str]], request) -> list[dict]:
+    roots = [classes[name] for name in CATEGORIES[category]]
+    excluded = [classes[name] for name in EXCLUDED.get(category, ())]
+    query = places_query(roots, heritage, excluded)
+    found = [parse_place(binding, category) for binding in run_query(query, request)]
     found = [place for place in found if place["lat"] is not None]
     if not found:
         raise PlacesError(f"Wikidata answered no {category} places")
@@ -138,9 +150,8 @@ def fetch(request=request_json) -> list[dict]:
     classes = resolve_classes(run_query(classes_query(LABELS), request), LABELS)
     heritage = {mark: [classes[name] for name in names] for mark, names in HERITAGE.items()}
     found: dict[str, dict] = {}
-    for category, names in CATEGORIES.items():
-        roots = [classes[name] for name in names]
-        for place in category_places(category, roots, heritage, request):
+    for category in CATEGORIES:
+        for place in category_places(category, classes, heritage, request):
             found.setdefault(place["id"], place)
     return [found[key] for key in sorted(found, key=sort_key)]
 
