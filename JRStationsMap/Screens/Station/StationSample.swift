@@ -98,10 +98,13 @@ enum StationSample {
         name: LocalizedText(japanese: "下京区", english: "Shimogyō Ward"),
         events: [],
         highlights: [
-            LocalizedText(
-                japanese: "中世の下京は商業街区であり、民衆の町であった。",
-                english: "In the medieval period, the southern district was a commercial district "
-                    + "and a town of the common people."
+            TownHighlight(
+                text: LocalizedText(
+                    japanese: "中世の下京は商業街区であり、民衆の町であった。",
+                    english: "In the medieval period, the southern district was a commercial district "
+                        + "and a town of the common people."
+                ),
+                sourceID: "S2"
             )
         ],
         sources: [source]
@@ -132,7 +135,9 @@ enum StationSample {
     )
 
     static var content: StationContent {
-        StationContent(detail: kyoto, lines: lines, fact: TownFact(town: town), hasHistory: true, places: [])
+        StationContent(
+            detail: kyoto, lines: lines, fact: TownFact(town: town), history: HistorySample.kyoto, places: []
+        )
     }
 
     static let selection = MapSelection(detail: kyoto, fact: TownFact(town: town))
