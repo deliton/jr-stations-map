@@ -46,7 +46,7 @@ struct DataPresentationTests {
         #expect(SearchGroup.groups(for: .none("x")).isEmpty)
     }
 
-    @Test func creditRowsAddTheFetchDate() async throws {
+    @MainActor @Test func creditRowsAddTheFetchDate() async throws {
         let dataset = try await StationLibrary.bundled().dataset()
         let rows = CreditsShell.rows(for: dataset)
         #expect(rows.count == dataset.credits.count + 1)
