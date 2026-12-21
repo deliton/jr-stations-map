@@ -3,8 +3,8 @@
  "name_ja": "名古屋駅",
  "town": "Q11751",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -845,10 +845,137 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "名古屋駅は、愛知県名古屋市にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・名古屋臨海高速鉄道・名古屋市交通局（名古屋市営地下鉄）の駅である。",
+  "en": "Nagoya Station is a station in Nagoya City, Aichi Prefecture, operated by JR Central, JR Freight, the Nagoya Rinkai high-speed railway company, and the Nagoya City Transportation Bureau (Nagoya City Subway).",
+  "quotes": [
+   "名古屋駅（なごやえき）は、愛知県名古屋市中村区名駅にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・名古屋臨海高速鉄道・名古屋市交通局（名古屋市営地下鉄）の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1886,
+   "ja": "官設鉄道の名護屋駅として、熱田駅 - 清洲駅間に新設開業する。",
+   "en": "The government railway's original Nagoya station opens as a new station between Atsuta Station and Kiyosu Station.",
+   "quote": "1886年（明治19年）5月1日：官設鉄道（国鉄）の名護屋駅として、熱田駅 - 清洲駅（初代、現在の枇杷島駅）間に新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1887,
+   "ja": "名古屋駅に改称される。",
+   "en": "The station is renamed Nagoya Station.",
+   "quote": "1887年（明治20年）4月25日：名古屋駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1891,
+   "ja": "濃尾地震で初代駅舎が倒壊する。",
+   "en": "The first station building collapses in the Mino-Owari Earthquake.",
+   "quote": "1891年（明治24年）10月28日：濃尾地震が発生、初代駅舎が倒壊。",
+   "source": "S1"
+  },
+  {
+   "year": 1937,
+   "ja": "現在地に移転・高架化され、3代目の駅舎が使用を開始する。",
+   "en": "The station relocates to its current site and is elevated, and the third station building begins use.",
+   "quote": "1937年（昭和12年）2月1日：現在地に移転・高架化、3代目の駅舎が使用を開始。貨物取扱施設を分離し笹島駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "名古屋大空襲で駅舎が火災に遭う。",
+   "en": "The station building catches fire in the Nagoya air raids.",
+   "quote": "1945年（昭和20年）3月19日：名古屋大空襲で駅舎が火災に遭う。",
+   "source": "S1"
+  },
+  {
+   "year": 1964,
+   "ja": "東海道新幹線の名古屋駅が開業し、新幹線用ホームが新設される。",
+   "en": "Tōkaidō Shinkansen Nagoya Station opens, and new platforms for the Shinkansen are built.",
+   "quote": "1964年（昭和39年）10月1日：東海道新幹線の名古屋駅が開業。新幹線用ホーム2面4線を新設。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "笹島駅が廃止される。",
+   "en": "A nearby station is abolished.",
+   "quote": "1986年（昭和61年）11月1日：笹島駅が廃止される。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR東海・JR貨物が駅を承継する。",
+   "en": "With the breakup and privatization of JNR, JR Central and JR Freight take over the station.",
+   "quote": "4月1日：国鉄分割民営化により国鉄の駅は東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）が承継。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "名古屋市営地下鉄桜通線の名古屋駅が開業する。",
+   "en": "A station on the Nagoya City Subway line opens.",
+   "quote": "1989年（平成元年）9月10日：名古屋市営地下鉄桜通線の名古屋駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "JRセントラルタワーズが開業し、4代目駅舎となる。",
+   "en": "JR Central Towers opens and becomes the fourth station building.",
+   "quote": "1999年（平成11年）12月20日：JRセントラルタワーズ開業。4代目駅舎。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "ダイヤ改正に伴い、特急「しなの」の当駅以西の乗り入れが廃止される。",
+   "en": "With a timetable revision, the limited express Shinano's service beyond this station to the west is discontinued.",
+   "quote": "3月26日：ダイヤ改正に伴い、特急「しなの」の当駅以西（大阪方面）の乗り入れが廃止される。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "中央本線の列車はすべて当駅始発・終着となる。",
+   "en": "All Chūō Main Line trains start and end at this station.",
+   "quote": "2022年（令和4年）3月12日：同日のダイヤ改正で、中央本線から東海道本線岐阜駅まで直通する列車を廃止。中央本線の列車はすべて当駅始発・終着となる。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "名駅",
+   "reading": "めいえき",
+   "term_en": "Nagoya Station short name",
+   "ja": "名駅は名古屋駅の略称であり、名古屋市中村区と西区の町名となっている。",
+   "en": null,
+   "quotes": [
+    "名古屋駅の略称である名駅は、名古屋市中村区、西区の町名となっている。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "year not in quote",
+   "item": {
+    "year": 1982,
+    "text": "寝台特急「紀伊」の下り列車が当駅10番線で衝突事故を起こす。",
+    "quote": "1982年（昭和57年）3月15日：寝台特急「紀伊」の下り列車が当駅10番線で衝突事故（寝台特急「紀伊」機関車衝突事故）。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "めいえき",
+    "en": "Meieki"
+   }
+  },
+  {
+   "kind": "glossary",
+   "reason": "romanized name not from a source reading",
+   "item": "Meieki is the short name of Nagoya Station and is also the name of towns in Nakamura Ward and other wards of Nagoya."
+  }
+ ],
  "corrected": []
 }

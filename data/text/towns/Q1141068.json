@@ -3,8 +3,8 @@
  "name_ja": "中区 (横浜市)",
  "name_en": "Naka Ward",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -51,8 +51,61 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1936,
+   "ja": "鎌倉郡永野村が中区に編入となる。",
+   "en": "A village is incorporated into Naka-ku.",
+   "quote": "1936年10月1日 - 鎌倉郡永野村を編入（後に南区として分区、現在の港南区西部）。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1859年に横浜港が開港し、関内地区が居留地として外国人で栄えた。",
+   "en": "In 1859, the Port of Yokohama opened, and the Kannai area flourished as a foreign settlement filled with foreigners.",
+   "quotes": [
+    "1859年、横浜港が開港する。",
+    "関内地区（旧：横浜村）を居留地として外国人で栄え、横浜市の市名のもととなった地域である。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "戦前は絹の貿易で栄え、多くの外国商社が軒を連ねていた。",
+   "en": "Before the war, it thrived on the silk trade, and many foreign trading companies lined its streets.",
+   "quotes": [
+    "戦前は絹の貿易で栄え、バルモン商会やシーベル・ブレンワルト商会など、多くの外国商社が軒を連ねていた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "第二次世界大戦後は区内の大半がアメリカ軍に接収され、復興に大きな支障を来した。",
+   "en": "After World War II, most of the ward was requisitioned by the US military, causing major obstacles to recovery.",
+   "quotes": [
+    "第二次世界大戦後は区内の大半がアメリカ軍に接収され、復興に大きな支障を来した。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1945年5月29日に横浜大空襲があり、死傷者・行方不明者合わせて1万4157人が出た。",
+   "en": "On 29 May 1945, the Great Yokohama Air Raid took place, leaving a total of 14,157 people killed, injured or missing.",
+   "quotes": [
+    "1945年5月29日 - 横浜大空襲。死傷者・行方不明者合わせて1万4157人。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1927,
+    "text": "横浜市の区制施行に伴い中区が誕生する。",
+    "quote": "1927年10月1日 - 横浜市の区制施行に伴い誕生。",
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

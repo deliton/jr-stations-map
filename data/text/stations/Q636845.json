@@ -3,8 +3,8 @@
  "name_ja": "西日暮里駅",
  "town": "Q232624",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -203,10 +203,135 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "西日暮里駅は、東京都荒川区にある、東京地下鉄（東京メトロ）・東日本旅客鉄道（JR東日本）・東京都交通局の駅である。JR山手線・京浜東北線が南東から北西に走り、東京メトロ千代田線がそれとほぼ直交する。",
+  "en": "Nishi-Nippori Station is a station in Arakawa, Tokyo, operated by Tokyo Metro, JR East and the Tokyo Metropolitan Bureau of Transportation. The JR Yamanote Line and Keihin-Tōhoku Line run from southeast to northwest, and a subway line crosses them at almost a right angle.",
+  "quotes": [
+   "西日暮里駅（にしにっぽりえき）は、東京都荒川区西日暮里五丁目にある、東京地下鉄（東京メトロ）・東日本旅客鉄道（JR東日本）・東京都交通局の駅である。",
+   "JR山手線・京浜東北線が南東から北西に走り、東京メトロ千代田線がそれとほぼ直交する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1969,
+   "ja": "帝都高速度交通営団の千代田線の駅として開業する。",
+   "en": "The station opens as a station of the Teito Rapid Transit Authority's subway line.",
+   "quote": "帝都高速度交通営団（営団地下鉄）千代田線の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "千代田線が大手町・霞ケ関間で開業し、この駅もすべての駅施設の使用を開始する。",
+   "en": "The subway line opens between two central Tokyo stations, and this station also starts using all of its station facilities.",
+   "quote": "3月20日：営団千代田線・大手町 - 霞ケ関間が開業。これに合わせて、当駅もすべての駅施設の使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "この駅に国鉄の駅が開業する。",
+   "en": "A JNR station opens here.",
+   "quote": "4月20日：営団千代田線との乗り換え駅として国鉄の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "この駅は国鉄分割民営化に伴い、東日本旅客鉄道の駅となる。",
+   "en": "With the division and privatization of JNR, this station becomes a station of JR East.",
+   "quote": "国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1988,
+   "ja": "日中は京浜東北線列車が通過するようになる。",
+   "en": "Keihin-Tōhoku Line trains pass through the station during the daytime.",
+   "quote": "京浜東北線の快速運転開始に伴い、日中は京浜東北線列車が通過するようになる。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "千代田線の駅は東京地下鉄に継承される。",
+   "en": "The subway station is taken over by Tokyo Metro.",
+   "quote": "帝都高速度交通営団（営団地下鉄）の民営化に伴い、千代田線の駅は東京地下鉄（東京メトロ）に継承される。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "東京都交通局の日暮里・舎人ライナーの駅が開業する。",
+   "en": "A station on a Tokyo Metropolitan Bureau of Transportation line opens.",
+   "quote": "東京都交通局の日暮里・舎人ライナーの駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2013,
+   "ja": "みどりの窓口の営業が終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "みどりの窓口の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "東日本旅客鉄道の駅が株式会社JR東日本ステーションサービスに業務委託化される。",
+   "en": "Station operations of JR East are outsourced to JR East Station Service Co., Ltd.",
+   "quote": "JR東日本の駅が株式会社JR東日本ステーションサービスに業務委託化。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "西日暮里公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "同学園と道灌山通りを挟んだ向かい側は西日暮里公園になっている。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "諏方神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "毎年8月の最終土・日曜日に開催される諏方神社の例大祭には、多くの露店が出る。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1991,
+    "text": "東日本旅客鉄道の駅に自動改札機が設置される。",
+    "quote": "JR東日本の駅に自動改札機を設置。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 2001,
+    "text": "東日本旅客鉄道でICカード「Suica」の利用が可能となる。",
+    "quote": "JR東日本でICカード「Suica」の利用が可能となる。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 2007,
+    "text": "東京地下鉄でICカード「PASMO」の利用が可能となる。",
+    "quote": "東京メトロでICカード「PASMO」の利用が可能となる。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

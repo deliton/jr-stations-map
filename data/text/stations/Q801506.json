@@ -3,8 +3,8 @@
  "name_ja": "高田馬場駅",
  "town": "Q3142926",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -323,8 +323,100 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "高田馬場駅は、東京都新宿区にある、東日本旅客鉄道（JR東日本）・西武鉄道・東京地下鉄（東京メトロ）の駅である。駅前は早稲田大学に通じる早稲田通りで、学生街でもある。",
+  "en": "Takadanobaba Station in Shinjuku, Tokyo, is a station of JR East, a private railway and a subway operator. Its front is Waseda Street, which leads to Waseda University, and it is also a student town.",
+  "quotes": [
+   "高田馬場駅（たかだのばばえき）は、東京都新宿区高田馬場一丁目にある、東日本旅客鉄道（JR東日本）・西武鉄道・東京地下鉄（東京メトロ）の駅である。",
+   "駅前は早稲田大学に通じる早稲田通りで、学生街でもある。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1910,
+   "ja": "高田馬場駅が鉄道院山手線の駅として開業する",
+   "en": "Takadanobaba Station opens as a station on the Yamanote Line of the Railway Bureau.",
+   "quote": "1910年（明治43年）9月15日：鉄道院山手線の駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1927,
+   "ja": "西武鉄道の駅が山手線と立体交差する手前に仮駅として開業する",
+   "en": "A private railway station opens as a temporary station just before it crosses the Yamanote Line.",
+   "quote": "1927年（昭和2年）4月16日：西武鉄道の駅が、山手線と立体交差する手前に仮駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "西武鉄道の駅が山手線東側の現在の位置に移設する",
+   "en": "The private railway station moves to its current location on the east side of the Yamanote Line.",
+   "quote": "1928年（昭和3年）4月15日：西武鉄道の駅を山手線東側の現在の位置に移設。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "太平洋戦争中にアメリカ軍の空襲を受け、駅舎が全焼する",
+   "en": "During the Pacific War, American air raids hit the station and the station building burns down completely.",
+   "quote": "1945年（昭和20年）4月13日：太平洋戦争中にアメリカ軍の空襲を受け、駅舎が全焼。",
+   "source": "S1"
+  },
+  {
+   "year": 1964,
+   "ja": "帝都高速度交通営団（営団地下鉄）の東西線の駅が開業する",
+   "en": "A subway station on an east-west line opens, operated by a subway operator.",
+   "quote": "1964年（昭和39年）12月23日：帝都高速度交通営団（営団地下鉄）東西線の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "国鉄と西武鉄道との連絡小荷物の取り扱いが廃止される",
+   "en": "JNR ends its connecting parcel service with the private railway.",
+   "quote": "1984年（昭和59年）4月20日：国鉄と西武鉄道との連絡小荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄の駅が東日本旅客鉄道（JR東日本）の駅となる",
+   "en": "The JNR station becomes a station of JR East.",
+   "quote": "4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でICカード「Suica」の利用が可能となる",
+   "en": "The Suica IC card becomes usable at JR East.",
+   "quote": "11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "西武鉄道・東京メトロでICカード「PASMO」の利用が可能となる",
+   "en": "The PASMO IC card becomes usable at the private railway and the subway.",
+   "quote": "2007年（平成19年）3月18日：西武鉄道・東京メトロでICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "JR東日本の駅が業務委託化する",
+   "en": "JR East's station operations are outsourced to contractors.",
+   "quote": "2019年（令和元年）11月1日：JR東日本の駅が業務委託化。",
+   "source": "S1"
+  },
+  {
+   "year": 2024,
+   "ja": "みどりの窓口の営業が終了する",
+   "en": "The reserved-seat ticket office closes.",
+   "quote": "2月9日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2025,
+   "ja": "JR東日本でえきねっとQチケのサービスが開始される",
+   "en": "JR East starts its online-booked e-ticket service.",
+   "quote": "2025年（令和7年）10月1日：JR東日本でえきねっとQチケのサービスを開始。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
  "dropped": [],

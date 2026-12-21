@@ -2,7 +2,7 @@
  "town_id": "Q1156423",
  "name_ja": "菊陽町",
  "name_en": "Kikuyō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "菊陽町",
    "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E9%99%BD%E7%94%BA",
-   "revision": 111861507,
-   "revision_time": "2026-11-22T08:42:51Z",
+   "revision": 112228145,
+   "revision_time": "2026-12-20T14:06:56Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8F%8A%E9%99%BD%E7%94%BA&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -64,15 +64,15 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "町村制施行により、現在の町域にあたる町村が発足する",
-   "en": "With the enforcement of the Town and Village System, towns and villages corresponding to the current town area are established.",
+   "ja": "菊陽町の前身となる町村が町村制施行により発足する",
+   "en": "The predecessor towns and villages of Kikuyō-machi are established under the town and village system.",
    "quote": "1889年4月1日 町村制施行により、現在の町域にあたる以下の町村が発足。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "津田村・原水村・白水村が対等合併し、菊陽村が発足する",
-   "en": "Haramizu and other villages merge as equals and a new village is formed.",
+   "en": "Tsuda, Haramizu and other villages merge as equals, and a new village is established.",
    "quote": "1955年4月1日 津田村・原水村・白水村が対等合併し、菊陽村が発足。",
    "source": "S2"
   },
@@ -87,37 +87,42 @@
  "highlights": [
   {
    "ja": "1971年4月に熊本空港が開港した。",
-   "en": "In April 1971, Kumamoto Airport opened.",
+   "en": "Kumamoto Airport opened in April 1971.",
    "quotes": [
     "1971年4月 熊本空港開港。"
    ],
    "source": "S2"
   },
   {
-   "ja": "2001年10月にソニーセミコンダクタ九州熊本工場が稼動した。",
-   "en": "In October 2001, the Sony Semiconductor Kyushu Kumamoto plant began operating.",
-   "quotes": [
-    "2001年10月 ソニーセミコンダクタ九州熊本工場稼動。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "2004年4月に人口が3万人を突破した。",
-   "en": "In April 2004, the population exceeded 30,000.",
-   "quotes": [
-    "2004年4月 人口3万人突破。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "2022年4月に台湾積体電路製造（TSMC）の子会社のJASMが建設を開始した。",
-   "en": "In April 2022, JASM, a subsidiary of Taiwan Semiconductor Manufacturing Company (TSMC), began construction.",
+   "ja": "2022年4月に台湾積体電路製造（TSMC）の子会社であるJapan Advanced Semiconductor Manufacturing（JASM）が建設を開始した。",
+   "en": "Japan Advanced Semiconductor Manufacturing (JASM), a subsidiary of Taiwan Semiconductor Manufacturing Company (TSMC), began construction in April 2022.",
    "quotes": [
     "2022年4月 台湾積体電路製造（TSMC）の子会社であるJapan Advanced Semiconductor Manufacturing（JASM）が建設開始。"
    ],
    "source": "S2"
+  },
+  {
+   "ja": "2025年に税収の増加により、地方交付税を受け取らずに財政運営できる不交付団体となった。",
+   "en": "In 2025, rising tax revenue made the town a non-grant entity that can run its finances without local allocation tax grants.",
+   "quotes": [
+    "2025年 税収の増加により、地方交付税（普通交付税）を受け取らずに財政運営できる不交付団体となった。"
+   ],
+   "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "1914年6月に豊肥本線が開通し、三里木駅が開業した。1920年7月には原水駅が開業した。",
+    "quotes": [
+     "1914年6月 豊肥本線が開通、三里木駅開業。",
+     "1920年7月 原水駅開業。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

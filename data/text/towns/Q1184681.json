@@ -2,7 +2,7 @@
  "town_id": "Q1184681",
  "name_ja": "南阿蘇村",
  "name_en": "Minamiaso",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "南阿蘇村",
    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%98%BF%E8%98%87%E6%9D%91",
-   "revision": 110135391,
-   "revision_time": "2026-07-02T11:33:29Z",
+   "revision": 112228202,
+   "revision_time": "2026-12-20T14:10:15Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E9%98%BF%E8%98%87%E6%9D%91&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -64,40 +64,31 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "町村制の施行により阿蘇郡長陽村・白水村・久木野村が発足する",
+   "ja": "町村制の施行により長陽村・白水村・久木野村が発足する",
    "en": "With the enforcement of the town and village system, three villages are established.",
-   "quote": "1889年4月1日 - 町村制により阿蘇郡長陽村・白水村・久木野村が発足。",
-   "source": "S2"
-  },
-  {
-   "year": 2005,
-   "ja": "阿蘇郡の長陽村・白水村・久木野村が合併し発足する",
-   "en": "Three villages merge and are established.",
-   "quote": "2005年2月13日 - 阿蘇郡長陽村・白水村・久木野村が合併し発足。",
+   "quote": "町村制により阿蘇郡長陽村・白水村・久木野村が発足。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "2016年の熊本地震では、地表地震断層も出現した。",
-   "en": "During the 2016 Kumamoto earthquake, surface seismic faults also appeared.",
+   "ja": "2016年4月の熊本地震では、村内で関連死を含め30人が犠牲となった。",
+   "en": "In the April 2016 Kumamoto Earthquake, 30 people died within the village, including those who died later from related causes.",
    "quotes": [
-    "2016年4月14日,4月16日 - 熊本地震。14日発生の前震で震度5弱を観測。16日発生の本震では村内で震度6強を観測、村は甚大な被害を受ける。",
-    "また、地表地震断層も出現した。"
+    "2016年4月14日,4月16日 - 熊本地震。",
+    "村内では関連死を含め30人が犠牲となった。"
    ],
    "source": "S2"
   }
  ],
  "dropped": [
   {
-   "kind": "highlights",
-   "reason": "routine local news",
+   "kind": "timeline",
+   "reason": "text not supported by quote",
    "item": {
-    "text": "2016年4月の熊本地震では、村内で震度6強を観測し、村内では関連死を含め30人が犠牲となった。",
-    "quotes": [
-     "2016年4月14日,4月16日 - 熊本地震。14日発生の前震で震度5弱を観測。16日発生の本震では村内で震度6強を観測、村は甚大な被害を受ける。",
-     "各所で斜面が崩落して甚大な土砂災害が発生、国道325号の阿蘇大橋が崩落するなどし、村内では関連死を含め30人が犠牲となった。"
-    ],
+    "year": 2005,
+    "text": "長陽村・白水村・久木野村の3村が合併し南阿蘇村が発足する",
+    "quote": "2005年2月13日 - 阿蘇郡長陽村・白水村・久木野村が合併し発足。",
     "source": "S2"
    }
   }

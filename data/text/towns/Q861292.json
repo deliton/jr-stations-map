@@ -2,7 +2,7 @@
  "town_id": "Q861292",
  "name_ja": "人吉市",
  "name_en": "Hitoyoshi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "人吉市",
    "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%90%89%E5%B8%82",
-   "revision": 111995307,
-   "revision_time": "2026-12-02T14:14:21Z",
+   "revision": 112227952,
+   "revision_time": "2026-12-20T13:54:50Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%BA%E5%90%89%E5%B8%82&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -64,30 +64,30 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "町村制の施行により、現在の市域にあたる町村が発足する",
-   "en": "With the enforcement of the town and village system, the towns and villages that now make up the city area are established.",
+   "ja": "町村制の施行により、現在の市域にあたる町村が発足する。",
+   "en": "With the enforcement of the town and village system, the towns and villages that make up the present city area are established.",
    "quote": "1889年4月1日 町村制施行により、現在の市域にあたる以下の町村が発足。",
    "source": "S2"
   },
   {
    "year": 1933,
-   "ja": "人吉町が大村を編入する",
+   "ja": "人吉町が大村を編入する。",
    "en": "Hitoyoshi Town annexes Ōmura.",
    "quote": "1933年4月1日 人吉町が大村を編入。",
    "source": "S2"
   },
   {
    "year": 1942,
-   "ja": "人吉町・西瀬村・中原村・藍田村が対等合併し、人吉市が発足する",
-   "en": "Hitoyoshi Town, Nakabaru Village and other villages merge as equals, and Hitoyoshi City is established.",
+   "ja": "人吉町・西瀬村・中原村・藍田村が対等合併し、人吉市が発足する。",
+   "en": "Hitoyoshi Town, Nakabaru Village and others merge as equals, and Hitoyoshi City is established.",
    "quote": "1942年2月11日 人吉町・西瀬村・中原村・藍田村が対等合併し市制施行。人吉市が発足。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1193年に相良氏が人吉の地頭に任ぜられ、廃藩置県まで相良氏による統治が行われた。",
-   "en": "In 1193, a warrior family was appointed estate steward of Hitoyoshi, and it ruled the area until the abolition of the han system.",
+   "ja": "1193年に相良氏が人吉の地頭に任ぜられた。その後は明治時代の廃藩置県まで相良氏による統治が行われた。",
+   "en": "In 1193, a local samurai family was appointed land steward of Hitoyoshi. Afterward, the family ruled the area until the abolition of the han system in the Meiji period.",
    "quotes": [
     "鎌倉時代初期の1193年（建久4年）に相良氏が人吉の地頭に任ぜられ、その後は形を変えつつも明治時代の廃藩置県まで相良氏による統治が行われていた（詳しくは人吉藩を参照）。"
    ],
@@ -95,29 +95,35 @@
   },
   {
    "ja": "1862年に寅助火事により人吉城と城下町の大半が焼失した。",
-   "en": "In 1862, a major fire destroyed Hitoyoshi Castle and most of the castle town.",
+   "en": "In 1862, a great fire destroyed Hitoyoshi Castle and most of the castle town.",
    "quotes": [
     "文久年間（1862年） - 寅助火事により人吉城と城下町の大半が焼失。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1965年に球磨川が氾濫し、市街地の大部分が浸水した。",
-   "en": "In 1965, a nearby river overflowed and flooded most of the urban area.",
-   "quotes": [
-    "1965年7月3日 前日からの大雨で球磨川が氾濫し、市街地の大部分が浸水。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1933年頃に「泉都人吉」と称されるようになった。",
-   "en": "Around 1933, the city came to be known as the City of Springs.",
+   "ja": "1933年頃には球磨焼酎や球磨川下りとともに「泉都人吉」と称されるようになった。",
+   "en": null,
    "quotes": [
     "1933年頃には球磨焼酎や球磨川下りとともに「泉都人吉」と称されるようになる。"
    ],
    "source": "S2"
+  },
+  {
+   "ja": "1965年7月3日に球磨川が氾濫し、市街地の大部分が浸水した。",
+   "en": "On July 3, 1965, the river flooded, and most of the urban area was submerged.",
+   "quotes": [
+    "1965年7月3日 前日からの大雨で球磨川が氾濫し、市街地の大部分が浸水。"
+   ],
+   "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "place name not from a source",
+   "item": "Around 1933, the city came to be called the Spring City Hitoyoshi, alongside local shochu and boat trips down the river."
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "五反田駅",
  "town": "Q233495",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -252,10 +252,114 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "五反田駅は、東京都品川区にある、JR東日本・東急電鉄・東京都交通局（都営地下鉄）の駅である。駅名は、近隣の五反田の地名を採用したものである。",
+  "en": "Gotanda Station is a station of JR East, a private railway company, and the Tokyo Metropolitan Bureau of Transportation (Toei Subway), located in Shinagawa, Tokyo. The station name was adopted from the nearby place name Gotanda.",
+  "quotes": [
+   "五反田駅（ごたんだえき）は、東京都品川区東五反田一丁目および同二丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京都交通局（都営地下鉄）の駅である。",
+   "1911年（明治44年）、官設鉄道が荏原郡大崎町上大崎字子の神（現在地）に駅を開設したが、近隣の下大崎の字で、街が形成されつつあった五反田（現在の品川区東五反田一・二丁目の一部）を駅名に採用した。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1911,
+   "ja": "鉄道院の駅として開設され、旅客営業と荷物扱いを行う。",
+   "en": "Opens as a Railway Bureau station and handles passenger service and parcels.",
+   "quote": "1911年（明治44年）10月15日：鉄道院の駅（山手線所属）が開設。旅客営業・荷物扱い。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "池上電気鉄道（現・東急電鉄）の駅が開設される。",
+   "en": "A station of a predecessor private railway company opens.",
+   "quote": "1928年（昭和3年）6月17日：池上電気鉄道（現・東急電鉄）の駅が開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "太平洋戦争中の空襲で駅舎が全焼する。",
+   "en": "The station building is burned down in air raids during the Pacific War.",
+   "quote": "1945年（昭和20年）5月24日：太平洋戦争中に空襲を受け、駅舎全焼。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "国鉄駅での荷物扱いが廃止される。",
+   "en": "Parcel handling at JNR stations is discontinued.",
+   "quote": "1984年（昭和59年）2月1日：国鉄駅での荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、JR東日本の駅（山手線所属）となる。",
+   "en": "With the breakup and privatization of JNR, the station becomes a JR East station on the Yamanote Line.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅（山手線所属）となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本の駅でICカード「Suica」が利用可能となる。",
+   "en": "The Suica IC card becomes usable at JR East stations.",
+   "quote": "2001年（平成13年）11月18日：JR東日本の駅でICカード「Suica」が利用可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "東急・都営地下鉄の駅でICカード「PASMO」が利用可能となる。",
+   "en": "The PASMO IC card becomes usable at the private railway and Toei Subway stations.",
+   "quote": "2007年（平成19年）3月18日：東急・都営地下鉄の駅でICカード「PASMO」が利用可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "みどりの窓口の営業が終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "3月12日：みどりの窓口営業終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "JR東日本の駅が業務委託駅となる。",
+   "en": "The JR East station becomes a station operated under contract.",
+   "quote": "2022年（令和4年）2月1日：JR東日本の駅が業務委託駅化。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "五反田",
+   "reading": null,
+   "term_en": "Five Tan Paddies",
+   "ja": "五反田は「五反の田」を意味する。",
+   "en": "Gotanda means \"five tan of paddy field.\"",
+   "quotes": [
+    "なお、五反田とは「五反の田」を意味する（一反は約992 m2）。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1978,
+    "text": "東京都交通局の都営地下鉄1号線が浅草線へ改称される。",
+    "quote": "1978年（昭和53年）7月1日：都営地下鉄1号線から浅草線へ改称。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1968,
+    "text": "東京都交通局の都営地下鉄1号線の駅が開設される。",
+    "quote": "1968年（昭和43年）11月15日：都営地下鉄1号線（現・浅草線）の駅が開設。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -2,7 +2,7 @@
  "town_id": "Q548493",
  "name_ja": "枕崎市",
  "name_en": "Makurazaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "枕崎市",
    "url": "https://ja.wikipedia.org/wiki/%E6%9E%95%E5%B4%8E%E5%B8%82",
-   "revision": 112125872,
-   "revision_time": "2026-12-12T16:20:31Z",
+   "revision": 112228514,
+   "revision_time": "2026-12-20T14:38:39Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9E%95%E5%B4%8E%E5%B8%82&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -75,8 +75,8 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "川辺郡東南方村が発足する。",
-   "en": "A village is founded.",
+   "ja": "枕崎村、東鹿篭村、西鹿篭村、別府村の区域から川辺郡東南方村が発足する。",
+   "en": "Makurazaki, Beppu and other villages merge to form a new village.",
    "quote": "1889年（明治22年）4月1日　町村制施行に伴い、枕崎村、東鹿篭村、西鹿篭村、別府村の区域より川辺郡東南方村が発足。旧村名は大字名となる。",
    "source": "S2"
   },
@@ -89,38 +89,53 @@
   },
   {
    "year": 1949,
-   "ja": "枕崎市が市制を施行し、枕崎市となる。",
-   "en": "Makurazaki adopts city status and becomes Makurazaki.",
+   "ja": "枕崎町が市制を施行し、枕崎市となる。",
+   "en": "Makurazaki Town adopts city status and becomes Makurazaki City.",
    "quote": "1949年（昭和24年）9月1日 市制を施行し、枕崎市となる。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "18世紀はじめまでは寒村であったが、その後カツオ漁業によって発展した。",
-   "en": "It was a small, impoverished village until the early 18th century, but it later developed through bonito fishing.",
-   "quotes": [
-    "18世紀はじめまでは人口1000人に満たない寒村に過ぎなかったが、その後カツオ漁業によって発展した。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1895年にカツオ漁業の帆船多数が黒島近海で難破し、枕崎では411名の死者が出た。",
-   "en": "In 1895, many bonito fishing sailing boats were wrecked off a nearby island, and 411 people died in Makurazaki.",
+   "ja": "1895年7月24日、カツオ漁業の帆船多数が黒島近海で難破し、枕崎だけで411名の死者が出た。",
+   "en": "On July 24, 1895, many sailing boats of the bonito fishery were wrecked off a nearby island, and Makurazaki alone had 411 deaths.",
    "quotes": [
     "1895年（明治28年）7月24日、カツオ漁業の帆船多数が黒島近海で難破、713名が死亡。枕崎だけで411名の死者が出る（黒島流れ）。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1945年に枕崎台風が枕崎町に上陸し、町内で死者12名、損壊家屋2339戸の被害が出た。",
-   "en": "In 1945, a typhoon named after Makurazaki made landfall in Makurazaki Town, killing 12 people in the town and damaging 2,339 houses.",
+   "ja": "1945年9月17日、枕崎台風が枕崎町に上陸し、町内で死者12名、損壊家屋2339戸の惨事となった。",
+   "en": "On September 17, 1945, the Makurazaki Typhoon made landfall in Makurazaki Town, causing 12 deaths within the town and 2,339 damaged houses in a disaster.",
    "quotes": [
     "1945年（昭和20年）9月17日　伊勢湾台風につぐ史上2位の死者・行方不明者を出した枕崎台風が枕崎町に上陸。町内の死者12名、損壊家屋2339戸の惨事となる。"
    ],
    "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "江戸時代の鹿篭郷は18世紀はじめまで人口1000人に満たない寒村だったが、その後カツオ漁業によって発展した。",
+    "quotes": [
+     "18世紀はじめまでは人口1000人に満たない寒村に過ぎなかったが、その後カツオ漁業によって発展した。"
+    ],
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "1921年に枕崎で遠洋漁業に欠かせない製氷会社が設立された。",
+    "quotes": [
+     "カツオ漁船の基地は枕崎以外にも坊津などがあったが、枕崎では1921年（大正10年）に遠洋漁業に欠かせない製氷会社を設立、1923年（大正12年）に鰹節の製造を漁業から分離させるなどの改革を先んじて行い、さらに鉄道が開通することで他の地域に対して優位を得た。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

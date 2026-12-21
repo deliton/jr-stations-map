@@ -3,8 +3,8 @@
  "name_ja": "日暮里駅",
  "town": "Q3342140",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -342,10 +342,150 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": [],
+ "about": {
+  "ja": "日暮里駅は、東京都荒川区にある、JR東日本・京成電鉄・東京都交通局の駅である。荒川区最南端の駅で、一部は台東区にまたがる。",
+  "en": "Nippori Station is a station in Arakawa, Tokyo, operated by JR East, Keisei Electric Railway, and the Tokyo Metropolitan Bureau of Transportation. It is the southernmost station in Arakawa, and part of it extends into Taitō Ward.",
+  "quotes": [
+   "日暮里駅（にっぽりえき）は、東京都荒川区西日暮里二丁目にある、東日本旅客鉄道（JR東日本）・京成電鉄・東京都交通局の駅である。",
+   "荒川区最南端の駅で、一部は台東区にまたがる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1905,
+   "ja": "日本鉄道の三河島駅と日暮里駅の間の開通に伴い開業する。",
+   "en": "The station opens with the opening of the section between Mikawashima Station and Nippori Station by a former private railway company.",
+   "quote": "1905年（明治38年）4月1日：日本鉄道の三河島駅 - 日暮里駅間が開通し、現在のルートが完成時に開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "構内で乗客転落事故が起き、8人が死亡する。",
+   "en": "An accident occurs in which a passenger falls from the platform within the station, and eight people die.",
+   "quote": "1952年（昭和27年）6月18日：日暮里駅構内乗客転落事故。国鉄の南側跨線橋（1928年〈昭和3年〉建設）の10番線に面した羽目板が破れて乗客が落下したところに電車が進入し、8人が死亡。",
+   "source": "S1"
+  },
+  {
+   "year": 1955,
+   "ja": "国鉄が11・12番線ホームの使用を開始する。",
+   "en": "JNR starts using the platforms for Tracks 11 and 12.",
+   "quote": "1955年（昭和30年）5月5日：国鉄が11・12番線ホームの使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1977,
+   "ja": "東北本線・高崎線の在来線ホーム2本が撤去される。",
+   "en": "Two conventional platforms for the Tōhoku Main Line and Takasaki Line are removed.",
+   "quote": "東北本線・高崎線の在来線ホーム2本が撤去される。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "国鉄の荷物の扱いが廃止となる。",
+   "en": "JNR stops handling parcels.",
+   "quote": "1985年（昭和60年）3月14日：国鉄の荷物の扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。",
+   "en": "With the division and privatization of JNR, the station becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "JR東日本の駅に南口および南改札口が開設される。",
+   "en": "A south exit and south ticket gate are opened at the JR East station.",
+   "quote": "1989年（平成元年）7月7日：JR東日本の駅に南口および南改札口を開設。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でICカード「Suica」が利用可能となる。",
+   "en": "The Suica IC card becomes usable at JR East.",
+   "quote": "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "京成電鉄でICカード「PASMO」が利用可能となる。",
+   "en": "The PASMO IC card becomes usable on Keisei Electric Railway.",
+   "quote": "2007年（平成19年）3月18日：京成電鉄でICカード「PASMO」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "東京都交通局の駅が開業する。",
+   "en": "A station of the Tokyo Metropolitan Bureau of Transportation opens.",
+   "quote": "2008年（平成20年）3月30日：日暮里・舎人ライナーの開通に伴い、東京都交通局の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "JR東日本の南改札口で業務委託が解除される。",
+   "en": "Outsourcing at the south ticket gate of JR East is canceled.",
+   "quote": "2022年（令和4年）2月26日：JR東日本の南改札口に「お客様サポートコールシステム」導入により業務委託を解除。",
+   "source": "S1"
+  },
+  {
+   "year": 2025,
+   "ja": "JR東日本でえきねっとQチケのサービスが開始される。",
+   "en": "JR East's online ticket reservation service starts.",
+   "quote": "2025年（令和7年）10月1日：JR東日本でえきねっとQチケのサービスを開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "谷中霊園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "駅の西側には昔ながらの商店街「谷中銀座」や谷中霊園がある。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "トレインミュージアム",
+   "reading": null,
+   "term_en": "train museum",
+   "ja": "橋にある見学用スペースの呼び名である。",
+   "en": "The name for a viewing space on a bridge.",
+   "quotes": [
+    "橋にある見学用スペースを、荒川区役所などは「トレインミュージアム」と呼んでいる。"
+   ],
+   "source": "S1"
+  },
+  {
+   "term_ja": "併走区間",
+   "reading": null,
+   "term_en": "parallel running section",
+   "ja": "JR線の6複線と京成線の上り線などが並んで走る区間である。",
+   "en": "A section where 6-track JR lines and the upbound Keisei lines run side by side.",
+   "quotes": [
+    "駅北側は短い区間ながらJR線の6複線と京成線の上り線の計13線がほぼ同一平面で併走し、日本最多の併走区間となっている。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "text not supported by quote",
+   "item": {
+    "name": "下御隠殿橋",
+    "text": "北口の跨線橋で、JR線と京成線の併走の様子を見ることができる。",
+    "quotes": [
+     "併走の様子は北口の跨線橋である下御隠殿橋(しもごいんでんばし)から見ることができ、鉄道ファンや観光客に人気がある。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

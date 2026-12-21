@@ -3,8 +3,8 @@
  "name_ja": "杉並区",
  "name_en": "Suginami",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -80,8 +80,94 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "杉並村・和田堀内村・井荻村・高井戸村が発足する。",
+   "en": "Four villages are established.",
+   "quote": "1889年（明治22年）5月1日 - 町村制施行により、東多摩郡杉並村・和田堀内村・井荻村・高井戸村が発足。",
+   "source": "S2"
+  },
+  {
+   "year": 1924,
+   "ja": "杉並村が町制施行して杉並町となる。",
+   "en": "One of the villages is granted town status and becomes a town.",
+   "quote": "1924年（大正13年）6月1日 - 杉並村が町制施行して杉並町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1926,
+   "ja": "和田堀内村・井荻村・高井戸村がそれぞれ町制施行し、和田堀町・井荻町・高井戸町となる。",
+   "en": "The remaining three villages each gain town status and become towns.",
+   "quote": "1926年（大正15年）7月1日 - 和田堀内村、井荻村、高井戸村がそれぞれ町制施行し、和田堀町、井荻町、高井戸町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1932,
+   "ja": "杉並町・和田堀町・井荻町・高井戸町が東京市に編入され、東京市杉並区が発足する。",
+   "en": "The four towns are absorbed into Tokyo City, and Suginami Ward is established.",
+   "quote": "1932年（昭和7年）10月1日 - 東京市（15区）と豊多摩郡を含む周辺5郡が合併して東京市域が拡大、35区が成立する。この際、杉並町・和田堀町・井荻町・高井戸町が東京市に編入、4町の区域をもって東京市杉並区が発足。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "江戸時代後期に妙法寺の門前は立場としてにぎわい、落語「堀の内_(落語)」の舞台となった。",
+   "en": "In the late Edo period, the approach to Myōhōji temple was busy as a rest stop and became the setting of a rakugo story.",
+   "quotes": [
+    "妙法寺の門前は立場として江戸時代後期ににぎわい、落語「堀の内_(落語)」の舞台となった。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "関東大震災後に、多くの文化人や学者が都心や下町から移り住んだ。",
+   "en": "After the Great Kanto Earthquake, many cultural figures and scholars moved from central Tokyo and downtown areas.",
+   "quotes": [
+    "関東大震災後に、多くの文化人や学者が都心や下町から移り住んだ地でもある。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "明治大学和泉キャンパスの場所には江戸幕府の火薬庫「御焔硝蔵」があり、明治末まで使用された。",
+   "en": "The site of a Meiji University campus held the Edo shogunate's gunpowder storehouse, which was used until the end of the Meiji era.",
+   "quotes": [
+    "現在の明治大学和泉キャンパス（永福1丁目）は、江戸幕府の「御焔硝蔵」（火薬庫）があった場所で、維新後も陸軍省和泉新田火薬庫として明治末まで使用された。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1943,
+    "text": "東京都の成立により東京都杉並区となる。",
+    "quote": "1943年（昭和18年）7月1日 - 東京都が成立し、東京市は廃止。東京都制施行により東京都杉並区となる。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1947,
+    "text": "地方自治法施行により杉並区は特別区となる。",
+    "quote": "1947年（昭和22年）5月3日 - 地方自治法施行により杉並区は特別区となる。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "江戸時代に甲州街道の第2宿である高井戸宿が設けられた。",
+    "quotes": [
+     "甲州街道の第2宿高井戸宿が設けられた。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

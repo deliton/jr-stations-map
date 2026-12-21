@@ -3,8 +3,8 @@
  "name_ja": "目黒駅",
  "town": "Q6358670",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -443,10 +443,138 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "目黒駅は、東京都品川区にあり、JR東日本・東急電鉄・東京地下鉄・東京都交通局の駅である。",
+  "en": "Meguro Station is in Shinagawa, Tokyo, and is a station of JR East, a private railway company, Tokyo Metro and the Tokyo Metropolitan Bureau of Transportation.",
+  "quotes": [
+   "目黒駅（めぐろえき）は、東京都品川区上大崎にある、東日本旅客鉄道（JR東日本）・東急電鉄（東急）・東京地下鉄（東京メトロ）・東京都交通局（都営地下鉄）の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1885,
+   "ja": "日本鉄道の駅として開業する。",
+   "en": "Opens as a station of a private railway company.",
+   "quote": "1885年（明治18年）3月16日：日本鉄道の駅として開業。旅客営業のみ。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "日本鉄道が国有化され、国有鉄道の駅となる。",
+   "en": "The company is nationalized, and the station becomes a JNR station.",
+   "quote": "1906年（明治39年）11月1日：日本鉄道が国有化、国有鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1923,
+   "ja": "目黒蒲田電鉄（現在の東急）の駅が開業する。",
+   "en": "A station of the Meguro Kamata Electric Railway, a private railway company, opens.",
+   "quote": "1923年（大正12年）3月11日：目黒蒲田電鉄（現在の東急）の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1967,
+   "ja": "国鉄の目黒駅が民衆駅として改築される。",
+   "en": "JNR's Meguro Station is rebuilt as a people's station.",
+   "quote": "11月25日：国鉄の目黒駅が民衆駅として改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "国鉄と東急線の連絡荷物の取り扱いを廃止する。",
+   "en": "Handling of parcels connecting JNR and the Tokyu lines ends.",
+   "quote": "1984年（昭和59年）2月21日：国鉄と東急線の連絡荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "JR東日本の駅となり、山手線に所属する。",
+   "en": "Becomes a JR East station and belongs to the Yamanote Line.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅（山手線所属）となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1990,
+   "ja": "JRの駅に自動改札機が設置される。",
+   "en": "Automatic ticket gates are installed at the JR station.",
+   "quote": "1990年（平成2年）6月2日：JRの駅に自動改札機を設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "東急の駅が地下駅となる。",
+   "en": "The private railway's station becomes an underground station.",
+   "quote": "1997年（平成9年）7月27日：東急の駅が地下駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2000,
+   "ja": "東急目黒線の駅となる。",
+   "en": "Becomes a station on the Meguro Line of a private railway company.",
+   "quote": "8月6日：目蒲線が目黒線と東急多摩川線に分割され、当駅は目黒線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2000,
+   "ja": "営団地下鉄・都営地下鉄の駅が開業する。",
+   "en": "Teito Rapid Transit Authority and Toei Subway stations open.",
+   "quote": "9月26日：帝都高速度交通営団（営団地下鉄）・都営地下鉄の駅が開業。東急目黒線と営団地下鉄南北線・都営三田線との相互直通運転を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でICカード「Suica」が利用可能となる。",
+   "en": "JR East makes the IC card Suica usable.",
+   "quote": "11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "南北線の駅は東京地下鉄に継承される。",
+   "en": "The North-South Line station is inherited by Tokyo Metro.",
+   "quote": "2004年（平成16年）4月1日：帝都高速度交通営団（営団地下鉄）民営化に伴い、南北線の駅は東京地下鉄（東京メトロ）に継承される。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "大鳥神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大鳥神社",
+    "太鼓橋を渡って山手通りと目黒通りの立体交差点の横にある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "久米美術館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "久米美術館"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "term not in quote",
+   "item": {
+    "term": "権之助坂",
+    "text": "駅西口側目黒通りの坂の名称である。",
+    "quotes": [
+     "駅西口側目黒通りの坂の名称で一方通行の上下線に分かれている。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

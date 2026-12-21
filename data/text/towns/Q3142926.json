@@ -3,8 +3,8 @@
  "name_ja": "高田馬場",
  "name_en": "Takadanobaba",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -91,8 +91,76 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "市制・町村制施行により、下戸塚村などが合併し戸塚村となる。",
+   "en": "Following the enforcement of the municipal and town and village system, a nearby village and others merge to form Totsuka Village.",
+   "quote": "1889年（明治22年） - 市制・町村制施行により、下戸塚村、源兵衛村、諏訪村、戸塚村および高田村飛地が合併し南豊島郡（のちに豊多摩郡）戸塚村となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1914,
+   "ja": "町制施行し戸塚町となる。",
+   "en": "Totsuka Village gains town status and becomes Totsuka Town.",
+   "quote": "1914年（大正3年） - 町制施行し戸塚町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1932,
+   "ja": "豊多摩郡戸塚町が東京市に編入し、近隣の町と合併して淀橋区となる。",
+   "en": "Totsuka Town is absorbed into Tokyo City and merges with neighboring towns to become a ward.",
+   "quote": "1932年（昭和7年） - 豊多摩郡戸塚町が東京市に編入、近隣の町と合併し淀橋区となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1947,
+   "ja": "四谷区・牛込区と合併し新宿区となる。",
+   "en": "Totsuka Town merges with two neighboring wards to become Shinjuku Ward.",
+   "quote": "1947年（昭和22年） - 四谷区・牛込区と合併し新宿区となる。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1978年4月6日、集中豪雨により神田川が高田馬場三丁目付近で氾濫し、約80戸が床上浸水、床下浸水した。",
+   "en": "On April 6, 1978, torrential rain caused a nearby river to overflow near Takadanobaba, and about 80 homes suffered flooding both above and below floor level.",
+   "quotes": [
+    "1978年（昭和53年）4月6日 - 集中豪雨により神田川が高田馬場三丁目付近で氾濫。約80戸が床上浸水、床下浸水。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "史跡の高田馬場跡は、かつての戸塚村の中にあり、東西へ6町（約650m）、南北へ30余間（約55m）の横長の形状をしていた。",
+   "en": null,
+   "quotes": [
+    "史跡の「高田馬場跡」はかつての戸塚村の中、現在の新宿区西早稲田一丁目5の一部、および三丁目1〜2番、12〜14番付近（北緯35度42分36秒 東経139度42分54秒）にあたり、広さは東西へ6町（約650m）、南北へ30余間（約55m）。横長の形状をしていた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1636年、江戸幕府が馬場を造り、名称を高田馬場とした。",
+   "en": "In 1636, the Edo shogunate built a riding ground and named it Takadanobaba.",
+   "quotes": [
+    "寛永13年（1636年） - 江戸幕府が馬場を造り、名称を高田馬場とした。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1694年、堀部武庸の「高田馬場の決闘」で高田馬場が有名になる。",
+   "en": "In 1694, a famous duel at Takadanobaba fought by a samurai made the site well known.",
+   "quotes": [
+    "元禄7年（1694年） - のちに赤穂浪士となる堀部武庸の「高田馬場の決闘」で有名になる"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "romanized name not from a source reading",
+   "item": "The historic site was within the former Totsuka Village and was long and narrow, measuring 6 chō (about 650 m) east to west and over 30 ken (about 55 m) north to south."
+  }
+ ],
  "corrected": []
 }

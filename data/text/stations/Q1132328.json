@@ -3,8 +3,8 @@
  "name_ja": "天王寺駅",
  "town": "Q490592",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -835,10 +835,159 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "天王寺駅は、大阪府大阪市にある、西日本旅客鉄道（JR西日本）・大阪市高速電気軌道（Osaka Metro）の駅である。大阪南部のターミナル駅として、難波とともに大阪の南玄関としての機能を二分する役割をもつ。",
+  "en": "Tennōji Station is a station in Ōsaka City, Osaka Prefecture, operated by JR West and Osaka Metro. As a terminal station in southern Osaka, it shares with the other main southern gateway station the role of southern gateway to Ōsaka.",
+  "quotes": [
+   "天王寺駅（てんのうじえき）は、大阪府大阪市天王寺区悲田院町及び阿倍野区阿倍野筋一丁目にある、西日本旅客鉄道（JR西日本）・大阪市高速電気軌道（Osaka Metro）の駅である。",
+   "大阪南部のターミナル駅として、難波とともに大阪の南玄関としての機能を二分する役割をもつ。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "天王寺駅が大阪鉄道の駅として開業する。",
+   "en": "Tennōji Station opens as a station of the Osaka Railway.",
+   "quote": "1889年（明治22年）5月14日：大阪鉄道（初代）が湊町駅（現在のJR難波駅）- 柏原駅間（現在の関西本線の一部）を開通させた際に、同線の駅（一般駅）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1900,
+   "ja": "天王寺駅が関西鉄道の駅となる。",
+   "en": "Tennōji Station becomes a station of the Kansai Railway.",
+   "quote": "1900年（明治33年）6月6日：大阪鉄道の路線を関西鉄道が承継。関西鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "天王寺駅が国有化され、官設鉄道（国鉄）の駅となる。",
+   "en": "Tennōji Station is nationalized and becomes a station of the state railway, JNR.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道が国有化。官設鉄道（国鉄）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1929,
+   "ja": "阪和電気鉄道の阪和天王寺駅が開業する。",
+   "en": "Hanwa Tennōji Station of a former electric railway company opens.",
+   "quote": "1929年（昭和4年）7月18日：阪和電気鉄道の阪和天王寺駅（はんわてんのうじえき）が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "南海天王寺駅が天王寺駅に統合され、阪和線との連絡運輸を開始する。",
+   "en": "Nankai Tennōji Station is merged into Tennōji Station and begins connecting services with the Hanwa Line.",
+   "quote": "1944年（昭和19年）5月1日：南海山手線が国有化され、運輸通信省（後の日本国有鉄道）阪和線となる。同時に南海天王寺駅を天王寺駅に統合し、山手線の南海移管後も天王寺駅の駅名のままで残された、天王寺支線天王寺駅との徒歩連絡を解消する一方、阪和線との連絡運輸を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1962,
+   "ja": "天王寺駅ビル（天王寺民衆駅）が完成する。",
+   "en": "The Tennōji station building (the Tennōji Public Station) is completed.",
+   "quote": "9月21日：天王寺駅ビル（天王寺民衆駅）完成。",
+   "source": "S1"
+  },
+  {
+   "year": 1963,
+   "ja": "貨物営業を廃止し、旅客駅となる。",
+   "en": "Freight operations end, and it becomes a passenger station.",
+   "quote": "1963年（昭和38年）10月1日：貨物営業を廃止（旅客駅となる）。ただし、南海天王寺支線との貨車受け渡しは存続。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "阪和線ホームで区間快速電車が車止めに衝突する事故が発生する。",
+   "en": "A section rapid train collides with a buffer stop on the Hanwa Line platform.",
+   "quote": "1982年（昭和57年）1月29日：阪和線ホームで当駅終着の区間快速電車が車止めに衝突する事故が発生。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "With the privatization and division of JNR, it becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "阪和線ホームで快速電車が車止めに衝突する事故が発生する。",
+   "en": "A rapid train collides with a buffer stop on the Hanwa Line platform.",
+   "quote": "8月27日：14時18分ごろ、阪和線ホームで当駅終着の快速電車が車止めに衝突する事故が発生。",
+   "source": "S1"
+  },
+  {
+   "year": 2010,
+   "ja": "朝ラッシュ時のエスカレーターで将棋倒しの事故が発生する。",
+   "en": "An accident occurs in which people fall like dominoes on an escalator during the morning rush hour.",
+   "quote": "2010年（平成22年）2月1日：朝ラッシュ時にホームが混雑していたため、エスカレーターの降り口で多くの利用客が立ち往生し、エスカレーターに乗っていた人が次々に将棋倒しになるという事故が発生した。この際、軽傷者も出ていたにもかかわらず、当初大阪市が公表せず問題となった。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "大阪市高速電気軌道（Osaka Metro）の駅となる。",
+   "en": "It becomes a station of Osaka Metro.",
+   "quote": "2018年（平成30年）4月1日：大阪市交通局の民営化により、所属事業者・管轄が大阪市高速電気軌道 (Osaka Metro) に変更。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "四天王寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "なお、「天王寺」は当駅北方に所在する四天王寺の転訛による地名で、「天王寺」という寺院は存在しない。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "天王寺公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "天王寺公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "大阪市天王寺動物園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大阪市天王寺動物園"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "天王寺",
+   "reading": null,
+   "term_en": "Tennōji",
+   "ja": "天王寺は、当駅北方に所在する四天王寺の転訛による地名である。",
+   "en": "Tennōji is a place name derived from a corrupted form of the name of a temple located north of this station.",
+   "quotes": [
+    "なお、「天王寺」は当駅北方に所在する四天王寺の転訛による地名で、「天王寺」という寺院は存在しない。"
+   ],
+   "source": "S1"
+  },
+  {
+   "term_ja": "阿倍野橋",
+   "reading": null,
+   "term_en": "Abeno Bridge",
+   "ja": "阿倍野橋は、天王寺駅掘割部に架かる谷町筋の橋である。",
+   "en": "Abeno Bridge is a bridge on a major north-south street that crosses the cutting at Tennōji Station.",
+   "quotes": [
+    "大阪阿部野橋駅や大阪シティバスのあべの橋停留所に採用されている「阿倍野橋」は天王寺駅掘割部に架かる谷町筋の橋で、行政区は阿倍野橋以北が天王寺区、同以南が阿倍野区となる。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

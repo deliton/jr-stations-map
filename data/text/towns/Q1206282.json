@@ -2,7 +2,7 @@
  "town_id": "Q1206282",
  "name_ja": "東峰村",
  "name_en": "Tōhō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "東峰村",
    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B3%B0%E6%9D%91",
-   "revision": 111454156,
-   "revision_time": "2026-10-20T14:49:46Z",
+   "revision": 112227675,
+   "revision_time": "2026-12-20T13:29:06Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%B3%B0%E6%9D%91&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -56,46 +56,49 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "東峰村の前身である小石原村と宝珠山村が町村制施行により発足する。",
-   "en": "A predecessor village of Tōhō-mura and Hōshuyama Village are established under the enforcement of the town and village system.",
+   "ja": "町村制施行により小石原村と宝珠山村が発足する。",
+   "en": "With the enforcement of the town and village system, two villages are established.",
    "quote": "1889年4月1日 - 町村制施行により小石原村と宝珠山村が発足。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "小石原村と宝珠山村の対等合併により東峰村が発足する。",
-   "en": "Tōhō-mura is established through an equal merger of a village and Hōshuyama Village.",
+   "en": "Through an equal merger of two villages, Tōhō-mura is established.",
    "quote": "2005年3月28日 - 小石原村と宝珠山村の対等合併により新村制を施行し、東峰村が発足。また、2村の団結を象った村章を制定する。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1333年3月、松平遠盛が大友貞宗方への寝返りを持ちかけた。4月、星野胤親が松平遠盛を攻め滅ぼした。",
-   "en": "In March 1333, a local lord proposed switching sides to the rival faction led by a clan leader. In April, a warrior attacked and destroyed that local lord.",
-   "quotes": [
-    "元弘三年（1333年）3月：志波庄烏山城城主の松平遠盛、各外様従士に大友貞宗方への寝返りを持ちかける。",
-    "一方、後醍醐天皇方を支持する領主の星野胤親は250騎を率いて松平遠盛を攻め滅ぼした後、4月2日に烏嶽城と高鼻城を、4日に松尾城を取り囲み、3名に従属を表明させた。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1615年、松尾城が一国一城令により廃城になる。",
-   "en": "In 1615, Matsuo Castle was abandoned under the One Castle per Province edict.",
+   "ja": "1615年に松尾城が一国一城令により廃城になった。",
+   "en": "In 1615, Matsuo Castle was abandoned under the one castle per province edict.",
    "quotes": [
     "慶長20年（1615年）：松尾城、一国一城令で廃城になる。"
    ],
    "source": "S2"
   },
   {
-   "ja": "2017年7月5日、九州北部を襲った記録的な集中豪雨で大きな被害を受けた。",
-   "en": "On July 5, 2017, the area suffered heavy damage from record torrential rain that hit northern Kyushu.",
+   "ja": "2017年7月に九州北部を襲った記録的な集中豪雨で大きな被害を受けた。",
+   "en": "In July 2017, the area suffered major damage from record-breaking torrential rain that struck northern Kyushu.",
    "quotes": [
     "2017年7月5日 - 九州北部を襲った記録的な集中豪雨で大きな被害を受けた（平成29年7月九州北部豪雨）。"
    ],
    "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "1333年に星野胤親が250騎を率いて松平遠盛を攻め滅ぼした。",
+    "quotes": [
+     "一方、後醍醐天皇方を支持する領主の星野胤親は250騎を率いて松平遠盛を攻め滅ぼした後、4月2日に烏嶽城と高鼻城を、4日に松尾城を取り囲み、3名に従属を表明させた。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

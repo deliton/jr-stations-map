@@ -3,8 +3,8 @@
  "name_ja": "新橋駅",
  "town": "Q190088",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -291,10 +291,140 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": [],
+ "about": {
+  "ja": "新橋駅は、東京都港区にあり、JR東日本・東京メトロ・都営地下鉄・ゆりかもめの駅である。新橋駅の周辺はビジネス街であり、サラリーマン向けの飲食店や飲み屋も多く立ち並んでいる。",
+  "en": "Shimbashi Station is in Minato, Tokyo, and is a station of JR East, Tokyo Metro, the Toei Subway and an automated transit line. The area around Shimbashi Station is a business district, with many restaurants and bars lined up for salarymen.",
+  "quotes": [
+   "新橋駅（しんばしえき）は、東京都港区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・東京都交通局（都営地下鉄）・ゆりかもめの駅である。",
+   "当駅周辺はビジネス街であり、SL広場（日比谷口駅前広場）は「サラリーマンの街」としてテレビなどメディアの取材やインタビューで度々登場しており、そのためサラリーマン向けの飲食店や飲み屋も多く立ち並んでいる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1909,
+   "ja": "鉄道院の烏森駅として仮本屋で開業する",
+   "en": "Opens as Karasumori Station of the Railway Agency in a temporary station building",
+   "quote": "1909年（明治42年）12月16日：鉄道院の烏森駅として仮本屋で開業。旅客営業のみの旅客駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1914,
+   "ja": "東京駅の開業に伴い、新橋駅に改称する",
+   "en": "With the opening of Tokyo Station, is renamed Shimbashi Station",
+   "quote": "12月20日：東京駅の開業に伴い、新橋駅に改称。同時に従来の新橋駅は汐留駅に改称された。",
+   "source": "S1"
+  },
+  {
+   "year": 1934,
+   "ja": "東京地下鉄道の駅として開業する",
+   "en": "Opens as a station of the Tokyo Underground Railway",
+   "quote": "1934年（昭和9年）6月21日に東京地下鉄道の駅が開業した。",
+   "source": "S1"
+  },
+  {
+   "year": 1963,
+   "ja": "東京都交通局の1号線が延伸され、当駅が終着駅として開業する",
+   "en": "The Toei Subway Line 1 is extended, and this station opens as its terminus",
+   "quote": "12月12日：1号線東銀座駅から延伸された際の終着駅として開業。汐留信号所は廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1968,
+   "ja": "駅本屋を東海道新幹線高架下に移転する",
+   "en": "Moves the station building under the elevated Tōkaidō Shinkansen tracks",
+   "quote": "9月25日：駅本屋を東海道新幹線高架下に移転。",
+   "source": "S1"
+  },
+  {
+   "year": 1968,
+   "ja": "荷物の取り扱いを廃止する",
+   "en": "Discontinues parcel handling",
+   "quote": "10月1日：荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "JR東日本の駅となる",
+   "en": "Becomes a station of JR East",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1990,
+   "ja": "烏森口に自動改札機を設置する",
+   "en": "Installs automatic ticket gates at the Karasumori Exit",
+   "quote": "11月17日：烏森口に自動改札機を設置。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "ICカード「Suica」の利用が可能となる",
+   "en": "IC card Suica becomes usable",
+   "quote": "2001年（平成13年）11月18日：ICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2015,
+   "ja": "上野東京ライン開業により、宇都宮線・高崎線・常磐線の乗り入れを開始する",
+   "en": "With the opening of the Ueno-Tokyo through line, begins through service on the Utsunomiya Line, Takasaki Line and Jōban Line",
+   "quote": "2015年（平成27年）3月14日：上野東京ライン開業により、宇都宮線・高崎線・常磐線の乗り入れを開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "東京都交通局がホームドアの使用を開始する",
+   "en": "Toei Subway begins using platform screen doors",
+   "quote": "10月5日：ホームドアの使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "駅ナカ商業施設「エキュートエディション新橋」が開業する",
+   "en": "An in-station commercial facility opens",
+   "quote": "2022年（令和4年）3月28日：駅ナカ商業施設「エキュートエディション新橋」が開業。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "烏森神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "烏森神社"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "SL広場",
+   "reading": null,
+   "term_en": "SL plaza",
+   "ja": "日比谷口の駅前広場に蒸気機関車が静態保存されて以後、通称「SL広場」と呼ばれる。",
+   "en": "After a steam locomotive was placed on static display at the station plaza on the Hibiya side, the plaza came to be commonly called the \"SL plaza\".",
+   "quotes": [
+    "1972年（昭和47年）に駅前広場が再整備された際、C11形蒸気機関車（C11 292、1945年〈昭和20年〉製造・1972年〈昭和47年〉廃車）が姫路から持ち込まれて静態保存された。",
+    "以後、通称「SL広場」と呼ばれている。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "term not in quote",
+   "item": {
+    "term": "汐留信号所",
+    "text": "汐留信号所は、東銀座駅発着列車の折り返しのために使用されていた信号所である。",
+    "quotes": [
+     "この信号所は、東銀座駅発着列車の折り返しのために使用されていた。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

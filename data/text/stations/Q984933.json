@@ -2,7 +2,7 @@
  "station_id": "Q984933",
  "name_ja": "川路駅",
  "town": "Q841129",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,17 +16,18 @@
    "site": "ja.wikipedia.org",
    "title": "川路駅",
    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%B7%AF%E9%A7%85",
-   "revision": 102160875,
-   "revision_time": "2024-10-10T16:52:13Z",
+   "revision": 112233506,
+   "revision_time": "2026-12-21T04:06:51Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E8%B7%AF%E9%A7%85&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
    "sections": [
     "冒頭",
     "歴史",
-    "駅周辺"
+    "駅周辺",
+    "駅周辺 / 路線バスのりば"
    ],
-   "chars": 730
+   "chars": 763
   }
  ],
  "review": [],
@@ -114,7 +115,7 @@
  ],
  "about": {
   "ja": "川路駅は、長野県飯田市にある、東海旅客鉄道（JR東海）飯田線の駅である。",
-  "en": "Kawaji Station is a station on the Iida Line of JR Central (Central Japan Railway Company) in Iida, Nagano Prefecture.",
+  "en": "Kawaji Station is a station on the Iida Line operated by JR Central in Iida, Nagano Prefecture.",
   "quotes": [
    "川路駅（かわじえき）は、長野県飯田市川路辻前にある、東海旅客鉄道（JR東海）飯田線の駅である。"
   ]
@@ -122,55 +123,73 @@
  "timeline": [
   {
    "year": 1927,
-   "ja": "伊那川路駅として開設される",
-   "en": "Opens as Inakawaji Station",
+   "ja": "伊那電気鉄道の駅として伊那川路駅が開設される",
+   "en": "A station of a former private railway company opens as Ina Kawaji Station",
    "quote": "1927年（昭和2年）12月26日：伊那電気鉄道天竜峡 - 駄科間延伸時に伊那川路駅（いなかわじえき）として開設。一般駅。",
    "source": "S1"
   },
   {
    "year": 1943,
-   "ja": "鉄道省の駅となり、川路駅に改称される",
-   "en": "Becomes a Railway Ministry station and is renamed Kawaji Station",
+   "ja": "伊那電気鉄道線の国有化に伴い、鉄道省の駅となり川路駅に改称する",
+   "en": "With the nationalization of the former private railway line, it becomes a Railway Ministry station and is renamed Kawaji Station",
    "quote": "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。川路駅（初代）が三河東郷駅に改称したのに伴い、川路駅（かわじえき）に改称。",
    "source": "S1"
   },
   {
    "year": 1961,
-   "ja": "三六災害の大水害で駅舎の屋根まで水没する被害を受ける",
-   "en": "Is flooded up to the station building roof in a major flood disaster",
-   "quote": "1961年（昭和36年）6月26日：「三六災害」大水害が発生。駅舎の屋根まで水没するなどの被害を受けた。後に飯田市がこの地域を「災害危険区域」に指定したため、近隣の住民は高台や他地域へ移住する事となり、駅周辺はゴーストタウン化する。",
+   "ja": "三六災害で駅舎の屋根まで水没するなどの被害を受ける",
+   "en": "A flood disaster submerges the station building up to its roof and causes other damage",
+   "quote": "1961年（昭和36年）6月26日：「三六災害」大水害が発生。駅舎の屋根まで水没するなどの被害を受けた。",
    "source": "S1"
   },
   {
    "year": 1971,
-   "ja": "貨物・荷物扱いが廃止され、旅客駅となる",
-   "en": "Freight and parcel handling is discontinued, and it becomes a passenger station",
+   "ja": "貨物・荷物扱いを廃止し、旅客駅となり無人駅となる",
+   "en": "Freight and parcel handling is discontinued, and it becomes a passenger station and an unstaffed station",
    "quote": "1971年（昭和46年）12月1日：貨物・荷物扱い廃止（旅客駅化）。同時に無人駅化。",
    "source": "S1"
   },
   {
    "year": 1983,
-   "ja": "五八災害の大水害で再度被害を受ける",
-   "en": "Is damaged again in a major flood disaster",
+   "ja": "五八災害で再度大水害の被害を受ける",
+   "en": "Another major flood disaster hits the station again",
    "quote": "1983年（昭和58年）9月：「五八災害」発生。再度大水害の被害を受ける。",
    "source": "S1"
   },
   {
    "year": 1987,
    "ja": "国鉄分割民営化に伴い、JR東海の駅となる",
-   "en": "With the division and privatization of JNR, becomes a station of JR Central",
+   "en": "With the division and privatization of JNR, it becomes a station of JR Central",
    "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。",
    "source": "S1"
   },
   {
    "year": 2001,
-   "ja": "水害対策の治水工事に伴い、駅は東側に移転する",
-   "en": "With flood-control works, the station moves to the east side",
-   "quote": "2001年（平成13年）\n4月1日：水害対策の治水工事（護岸・盛土整備）に伴い、線路付替え、駅は東側に移転。",
+   "ja": "治水工事に伴い線路が付け替えられ、駅が東側に移転する",
+   "en": "With flood control works, the tracks are rerouted and the station moves to the east side",
+   "quote": "4月1日：水害対策の治水工事（護岸・盛土整備）に伴い、線路付替え、駅は東側に移転。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "旧駅舎が解体される",
+   "en": "The former station building is demolished",
+   "quote": "5月21日：旧駅舎解体。",
    "source": "S1"
   }
  ],
  "places": [
+  {
+   "name_ja": "天竜川総合学習館かわらんべ",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "天竜川総合学習館かわらんべ"
+   ],
+   "source": "S1"
+  },
   {
    "name_ja": "開善寺",
    "reading": null,

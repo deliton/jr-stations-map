@@ -2,7 +2,7 @@
  "town_id": "Q1206042",
  "name_ja": "川崎町 (福岡県)",
  "name_en": "Kawasaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "川崎町 (福岡県)",
    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E7%94%BA_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
-   "revision": 110681213,
-   "revision_time": "2026-08-17T13:50:59Z",
+   "revision": 112227697,
+   "revision_time": "2026-12-20T13:31:42Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E7%94%BA+%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -55,49 +55,47 @@
   {
    "year": 1887,
    "ja": "東川崎村と西川崎村が合併し、川崎村となる。",
-   "en": "Higashi-Kawasaki and another village merge to become Kawasaki Village.",
+   "en": "Higashi-Kawasaki village and another village merge to become Kawasaki village.",
    "quote": "東川崎村、西川崎村が合併し、川崎村となる。",
-   "source": "S2"
-  },
-  {
-   "year": 1887,
-   "ja": "安宅村、黒木村などが合併し、安真木村となる。",
-   "en": "Several villages merge to form a new village.",
-   "quote": "安宅村、黒木村、木成村、荒平村、上真崎村、下真崎村が合併し、安真木村となる。",
    "source": "S2"
   },
   {
    "year": 1889,
    "ja": "川崎村、田原村、池尻村が合併し、川崎村が成立する。",
-   "en": "Kawasaki Village, another village and Ikejiri Village merge, and Kawasaki Village is established.",
+   "en": "Kawasaki, Ikejiri and other villages merge, and Kawasaki village is established.",
    "quote": "川崎村、田原村、池尻村が合併し、川崎村が成立。",
    "source": "S2"
   },
   {
    "year": 1937,
    "ja": "川崎村と安真木村が合併し、川崎村となる。",
-   "en": "Kawasaki Village and a village merge to become Kawasaki Village.",
-   "quote": "1937年（昭和12年）4月1日 川崎村と安真木村が合併、川崎村となる。",
-   "source": "S2"
-  },
-  {
-   "year": 1938,
-   "ja": "町制が施行される。",
-   "en": "Town status is established.",
-   "quote": "1938年（昭和13年）8月15日　町制施行。",
+   "en": "Kawasaki village and another village merge to become Kawasaki village.",
+   "quote": "川崎村と安真木村が合併、川崎村となる。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1960年に集中豪雨により中元寺川の堤防が決壊し、豊洲炭鉱の坑内に河川水が流入して作業員67人が死亡した。",
-   "en": "In 1960, torrential rain caused the bank of a river to collapse, and river water flowed into the pits of a coal mine, killing 67 workers.",
+   "ja": "1960年に集中豪雨で中元寺川の堤防が決壊し、豊洲炭鉱の坑内に河川水が流入して作業員220人のうち67人が死亡した。",
+   "en": "In 1960, torrential rain broke the embankment of a river, and river water flowed into the underground workings of a coal mine, killing 67 of the 220 workers.",
    "quotes": [
-    "1960年（昭和35年）9月20日 - 集中豪雨により中元寺川の堤防が決壊。上尊鉱業豊洲炭鉱の坑内に河川水が流入して作業員220人のうち67人が死亡。"
+    "1960年（昭和35年）9月20日 - 集中豪雨により中元寺川の堤防が決壊。",
+    "上尊鉱業豊洲炭鉱の坑内に河川水が流入して作業員220人のうち67人が死亡。"
    ],
    "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "quote too short",
+   "item": {
+    "year": 1938,
+    "text": "町制が施行される。",
+    "quote": "町制施行。",
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

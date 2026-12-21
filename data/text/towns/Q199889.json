@@ -2,7 +2,7 @@
  "town_id": "Q199889",
  "name_ja": "熊本市",
  "name_en": "Kumamoto",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "熊本市",
    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
-   "revision": 111681598,
-   "revision_time": "2026-11-07T16:35:33Z",
+   "revision": 112227946,
+   "revision_time": "2026-12-20T13:54:30Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -36,43 +36,49 @@
  "rule_timeline": [],
  "timeline": [
   {
+   "year": 1889,
+   "ja": "市町村制度施行により熊本市が市制を施行する",
+   "en": "Under the municipal system, Kumamoto City gains city status.",
+   "quote": "1889年（明治22年）、市町村制度施行により市制施行。",
+   "source": "S2"
+  },
+  {
    "year": 1921,
-   "ja": "春日や黒髪、島崎など周辺町村を大合併して市域が郊外へ広がる。",
-   "en": "Surrounding towns and villages, including Kasuga and others, merge in a major amalgamation, and the city area expands into the suburbs.",
+   "ja": "春日、黒髪、島崎など周辺町村と大合併して市域が広がる",
+   "en": "Kumamoto City merges with surrounding towns and villages, including Kasuga and others, and its area expands.",
    "quote": "1921年（大正10年）には春日や黒髪、島崎など周辺町村を大合併して人口は13万となり、これまで旧城下町内だけにとどまっていた市域が郊外へ大きく広がることになった。",
    "source": "S2"
   },
   {
    "year": 2012,
-   "ja": "富合町、城南町、植木町と合併し、全国20番目の政令指定都市へ移行する。",
-   "en": "Merges with Tomiai, Ueki and other towns, and becomes the 20th designated city in Japan.",
+   "ja": "富合町、城南町、植木町と合併し、政令指定都市へ移行する",
+   "en": "Kumamoto City merges with Tomiai Town, Ueki Town and others, and becomes an ordinance-designated city.",
    "quote": "平成の大合併において導入された期間限定の政令指定都市の要件緩和に基き、富合町、城南町、植木町の周辺自治体と合併して、2012年（平成24年）4月1日に全国20番目（九州で3番目）の政令指定都市へ移行した。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1877年（明治10年）の西南戦争では、主戦場となった熊本の町が熊本城の天守閣を含め灰燼に帰した。",
-   "en": "In 1877, during the Satsuma Rebellion, the town of Kumamoto, which became the main battlefield, was reduced to ashes, including the main keep of Kumamoto Castle.",
+   "ja": "1889年に熊本大地震に見舞われた。",
+   "en": "In 1889, it was hit by a major Kumamoto earthquake.",
    "quotes": [
-    "1877年（明治10年）の西南戦争により植木の田原坂の戦いでは激しい戦闘が繰り広げられた。",
-    "さらに主戦場となった熊本の町は熊本城の天守閣を含め灰燼に帰した。"
+    "また、1889年（明治22年）には熊本大地震にも見舞われた。"
    ],
    "source": "S2"
   },
   {
-   "ja": "1889年（明治22年）には熊本大地震に見舞われた。",
-   "en": "In 1889, the Kumamoto Earthquake struck.",
-   "quotes": [
-    "1889年（明治22年）には熊本大地震にも見舞われた。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1945年の大空襲で市街地は焼け野原になった。",
-   "en": "In 1945, a major air raid reduced the urban area to a burned wasteland.",
+   "ja": "1945年7月の大空襲で市街地が焼け野原になった。",
+   "en": "In July 1945, the urban area was burned to ashes in a major air raid.",
    "quotes": [
     "1945年（昭和20年）7月の大空襲で熊本市の市街地は焼け野原になり、さらに1953年6月の大水害、1957年（昭和32年）7月の大水害で市内の低地を中心に大きな被害を出したことから、東部の丘陵地帯に新しい住宅地が造られた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1671年に水前寺成趣園が完成した。",
+   "en": "In 1671, the garden at Suizenji was completed.",
+   "quotes": [
+    "1671年（寛文11年） - 水前寺成趣園完成。"
    ],
    "source": "S2"
   }
@@ -80,21 +86,23 @@
  "dropped": [
   {
    "kind": "timeline",
-   "reason": "year not in quote",
+   "reason": "town event that is not about the town's formation",
    "item": {
-    "year": 1889,
-    "text": "熊本市が市町村制度施行により市制施行する。",
-    "quote": "1878年（明治11年）設置の熊本区を経て、1889年（明治22年）、市町村制度施行により市制施行。",
+    "year": 1607,
+    "text": "加藤清正が隈本城を築き、隈本から熊本へと改名する",
+    "quote": "清正は1607年（慶長12年）に新たな隈本城を築き、その後、当地の呼称を隈本から熊本へと改名した。",
     "source": "S2"
    }
   },
   {
-   "kind": "timeline",
-   "reason": "town event that is not about the town's formation",
+   "kind": "highlights",
+   "reason": "text not supported by quote",
    "item": {
-    "year": 1607,
-    "text": "隈本から熊本へと改称される。",
-    "quote": "清正は1607年（慶長12年）に新たな隈本城を築き、その後、当地の呼称を隈本から熊本へと改名した。",
+    "text": "1877年に西南戦争が起こり、熊本城の天守が失火により焼失した。",
+    "quotes": [
+     "攻撃直前に熊本城天守が失火により焼失。",
+     "さらに主戦場となった熊本の町は熊本城の天守閣を含め灰燼に帰した。"
+    ],
     "source": "S2"
    }
   }

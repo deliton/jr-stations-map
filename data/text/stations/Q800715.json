@@ -3,8 +3,8 @@
  "name_ja": "恵比寿駅",
  "town": "Q5331873",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -403,9 +403,113 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "恵比寿駅は、東京都渋谷区にあり、JR東日本と東京メトロの駅である。渋谷区内の鉄道駅では最も南にある。",
+  "en": "Ebisu Station is in Tokyo, in Shibuya, and is a station of JR East and Tokyo Metro. It is the southernmost railway station in Shibuya.",
+  "quotes": [
+   "恵比寿駅（えびすえき）は、東京都渋谷区恵比寿南一丁目にある、東日本旅客鉄道（JR東日本）と東京地下鉄（東京メトロ）の駅である。",
+   "渋谷区内の鉄道駅では最も南にある。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1901,
+   "ja": "恵比寿駅は日本鉄道の貨物駅として開業する。",
+   "en": "Ebisu Station opens as a freight station of the Nippon Railway.",
+   "quote": "1901年（明治34年）2月25日：日本鉄道の貨物駅として開業。ビール出荷専用の駅であった。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "恵比寿駅で旅客営業が開始される。",
+   "en": "Passenger service begins at Ebisu Station.",
+   "quote": "10月30日：旅客営業開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "日本鉄道が国有化され、官設鉄道の駅となる。",
+   "en": "The Nippon Railway is nationalized and becomes a station of the Government Railway.",
+   "quote": "11月1日：日本鉄道が国有化、官設鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "太平洋戦争中の空襲で、駅舎が全焼する。",
+   "en": "During air raids in the Pacific War, the station building burns down.",
+   "quote": "5月24日：太平洋戦争中に空襲を受け、駅舎が全焼。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "鉄筋コンクリート造2階建ての駅舎が落成する。",
+   "en": "A two-story reinforced concrete station building is completed.",
+   "quote": "4月17日：鉄筋コンクリート造2階建て駅舎が落成。",
+   "source": "S1"
+  },
+  {
+   "year": 1964,
+   "ja": "帝都高速度交通営団の日比谷線の駅として開業する。",
+   "en": "The Teito Rapid Transit Authority opens the station as a stop on one of its subway lines.",
+   "quote": "3月25日：帝都高速度交通営団（営団地下鉄）日比谷線の駅が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "国鉄恵比寿駅の貨物取り扱いが廃止される。",
+   "en": "JNR's freight handling at Ebisu Station is discontinued.",
+   "quote": "11月15日：国鉄恵比寿駅の貨物取り扱いを廃止。同時にサッポロビール東京工場専用線も廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、JR東日本の駅となる。",
+   "en": "With the breakup and privatization of JNR, the station becomes a station of JR East.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、国鉄の駅は東日本旅客鉄道（JR東日本）の駅（山手線所属）となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR東日本でICカード「Suica」の利用が可能となる。",
+   "en": "The Suica IC card becomes usable at JR East.",
+   "quote": "11月18日：JR東日本でICカード「Suica」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "東京地下鉄（東京メトロ）に日比谷線の駅が継承される。",
+   "en": "Tokyo Metro takes over the subway line station.",
+   "quote": "4月1日：帝都高速度交通営団（営団地下鉄）民営化に伴い、日比谷線の駅は東京地下鉄（東京メトロ）に継承される。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "JR東日本の駅が業務委託化される。",
+   "en": "Operations at the JR East station are outsourced.",
+   "quote": "2021年（令和3年）2月1日：JR東日本の駅が業務委託化。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "みどりの窓口の営業が終了する。",
+   "en": "The JR East ticket window service ends.",
+   "quote": "8月31日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "恵比寿神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "駅前の恵比寿神社は、戦後に成立したものである（駅周辺の節も参照）。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

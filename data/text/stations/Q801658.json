@@ -3,8 +3,8 @@
  "name_ja": "横浜駅",
  "town": "Q1203393",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -809,10 +809,97 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "横浜駅は、神奈川県横浜市西区にある駅である。JR東日本・東急電鉄・横浜高速鉄道・京浜急行電鉄・相模鉄道・横浜市交通局の駅で、横浜市および神奈川県の中心駅・代表駅である。",
+  "en": "Yokohama Station is a station in Nishi Ward, Yokohama, Kanagawa Prefecture. It is a station of JR East, Tokyu Corporation, Yokohama High-Speed Railway, Keikyu, Sagami Railway and the Yokohama City Transportation Bureau, and is the central and representative station of Yokohama City and Kanagawa Prefecture.",
+  "quotes": [
+   "横浜駅（よこはまえき）は、神奈川県横浜市西区にある、東日本旅客鉄道（JR東日本）・東急電鉄・横浜高速鉄道・京浜急行電鉄（京急）・相模鉄道（相鉄）・横浜市交通局（横浜市営地下鉄）の駅。",
+   "横浜市および神奈川県の中心駅・代表駅で、JR・私鉄・地下鉄の各線が集まる日本有数のターミナル駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1872,
+   "ja": "品川駅からの鉄道路線が仮開通し、横浜駅（現桜木町駅）として開業する。",
+   "en": "A railway line from Shinagawa Station temporarily opens as Yokohama Station (now Sakuragichō Station).",
+   "quote": "1872年（明治5年）6月12日（5月7日 (旧暦) ）：品川駅からの鉄道路線が仮開通し、横浜駅（現桜木町駅）が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1915,
+   "ja": "現在の地下鉄高島町駅付近に横浜駅（2代目）が開業し、旧横浜駅は桜木町駅に改称される。",
+   "en": "Yokohama Station (2nd generation) opens near a present-day subway station, and the former Yokohama Station is renamed Sakuragichō Station.",
+   "quote": "1915年（大正4年）8月15日：東海道本線の当駅通過を避けるため、現在の地下鉄高島町駅付近に横浜駅（2代目）が開業。旧横浜駅を桜木町駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "横浜駅（3代目）として現在地に移転する。",
+   "en": "Yokohama Station (3rd generation) relocates to its current location.",
+   "quote": "10月15日：横浜駅（3代目）として、当駅が現在地に移転。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "横浜大空襲により駅設備の大半が焼失する。",
+   "en": "Most of the station facilities are destroyed by fire in the Yokohama air raids.",
+   "quote": "1945年（昭和20年）5月29日：横浜大空襲により駅設備の大半が焼失。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄の駅がJR東日本の駅となる。",
+   "en": "The JNR station becomes a JR East station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、国鉄の駅はJR東日本の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "横浜駅異臭事件が発生する。",
+   "en": "A foul-smelling incident at Yokohama Station occurs.",
+   "quote": "1995年（平成7年）4月19日：横浜駅異臭事件が発生。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "東急東横線の当駅 - 桜木町駅が営業終了する。",
+   "en": "Sakuragichō Station, the station of the Tokyu Toyoko Line, ends operations.",
+   "quote": "1月30日：東急東横線の当駅 - 桜木町駅が、この日の終電をもって営業終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "横浜高速鉄道みなとみらい線が開通し、東急東横線との相互直通運転を開始する。",
+   "en": "A Yokohama High-Speed Railway line opens, and through operation with the Tokyu Toyoko Line begins.",
+   "quote": "2月1日：横浜高速鉄道みなとみらい線が開通し、東急東横線との相互直通運転を開始。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1923,
+    "text": "関東大震災で駅舎が倒壊し、仮駅舎を設置して営業する。",
+    "quote": "9月1日：当駅の駅舎が関東大震災で倒壊。桜木町駅も焼失。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "glossary",
+   "reason": "text not supported by quote",
+   "item": {
+    "term": "ターミナル駅",
+    "text": "複数の路線が集まる駅である。",
+    "quotes": [
+     "JR・私鉄・地下鉄の各線が集まる日本有数のターミナル駅である。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

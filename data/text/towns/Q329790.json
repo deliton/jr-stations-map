@@ -2,7 +2,7 @@
  "town_id": "Q329790",
  "name_ja": "釜石市",
  "name_en": "Kamaishi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "釜石市",
    "url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E5%B8%82",
-   "revision": 112191666,
-   "revision_time": "2026-12-17T20:15:04Z",
+   "revision": 112228919,
+   "revision_time": "2026-12-20T15:14:46Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%9C%E7%9F%B3%E5%B8%82&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -74,38 +74,46 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "釜石村と平田村が合併し、南閉伊郡釜石町が成立する。",
-   "en": "Kamaishi Village and Hirata Village merge to form Kamaishi Town.",
-   "quote": "釜石村と平田村が合併し、南閉伊郡釜石町が成立。",
+   "ja": "町村制が施行される。",
+   "en": "The Town and Village System is put into effect.",
+   "quote": "1889年（明治22年）4月1日 - 町村制が施行。",
    "source": "S2"
   },
   {
    "year": 1937,
-   "ja": "釜石町が単独で市制を施行し、釜石市となる。",
-   "en": "Kamaishi Town independently adopts city status and becomes Kamaishi City.",
-   "quote": "1937年（昭和12年）5月5日 - 釜石町が単独市制施行し、釜石市となる。市章を制定、河北新報社が「釜石市民歌」（作詞：広瀬喜志、作曲：古関裕而）を選定。",
+   "ja": "釜石町が単独市制施行し、釜石市となる。",
+   "en": "Kamaishi Town becomes Kamaishi City by enacting city status on its own.",
+   "quote": "1937年（昭和12年）5月5日 - 釜石町が単独市制施行し、釜石市となる。",
    "source": "S2"
   },
   {
    "year": 1955,
-   "ja": "旧釜石市、甲子村、鵜住居村、栗橋村、唐丹村が合併する。",
-   "en": "The former Kamaishi City, Kurihashi Village, and others merge.",
+   "ja": "旧・釜石市、甲子村、鵜住居村などが合併する。",
+   "en": "The former Kamaishi City and other villages merge.",
    "quote": "1955年（昭和30年）4月1日 - 旧・釜石市、甲子村、鵜住居村、栗橋村、唐丹村が合併。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "釜石では1880年に官営製鉄所が操業を開始したが、わずか97日で操業を停止した。",
-   "en": "In Kamaishi, a government-run ironworks began operations in 1880, but halted them after just 97 days.",
+   "ja": "1880年に官営製鉄所が操業を開始したが、わずか97日で操業を停止した。",
+   "en": "The government-run ironworks began operations in 1880 but stopped after only 97 days.",
    "quotes": [
     "1880年（明治13年）9月に操業開始した官営製鉄所は、必要な木炭の供給不足や火事などでわずか97日で操業を停止。"
    ],
    "source": "S2"
   },
   {
-   "ja": "釜石は1894年に国内初のコークス銑の生産に成功した。",
-   "en": "Kamaishi succeeded in producing coke pig iron for the first time in Japan in 1894.",
+   "ja": "1887年7月に釜石鉱山田中製鉄所が発足した。",
+   "en": "An ironworks at the Kamaishi mine was launched in July 1887.",
+   "quotes": [
+    "1887年（明治20年）7月に釜石鉱山田中製鉄所が発足した。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1894年に国内初のコークス銑の生産に成功した。",
+   "en": "In 1894 it succeeded in producing coke pig iron for the first time in Japan.",
    "quotes": [
     "1894年（明治27年）には国内初のコークス銑の生産に成功。"
    ],
@@ -113,21 +121,30 @@
   },
   {
    "ja": "新日鉄釜石ラグビー部が1978年から1984年にかけて日本選手権7連覇を達成した。",
-   "en": "The Nippon Steel Kamaishi rugby team won seven consecutive Japan Championships from 1978 to 1984.",
+   "en": "The rugby team of a steelworks company in Kamaishi won seven straight Japan Championships from 1978 to 1984.",
    "quotes": [
     "新日鉄釜石ラグビー部は、1978年から1984年にかけて日本選手権7連覇を達成し、その強さから「北の鉄人」と呼ばれ、日本ラグビー史に一時代を築いたチームとなった。"
    ],
    "source": "S2"
-  },
-  {
-   "ja": "釜石は2011年3月11日の東日本大震災による津波で壊滅的な被害を受けた。",
-   "en": "Kamaishi suffered catastrophic damage from the tsunami caused by the Great East Japan Earthquake on March 11, 2011.",
-   "quotes": [
-    "2011年（平成23年）3月11日 - 東日本大震災による津波で壊滅的な被害を受ける。"
-   ],
-   "source": "S2"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "釜石",
+    "en": "Kamaishi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "釜石市",
+    "en": "Kamaishi"
+   }
+  }
+ ],
  "corrected": []
 }
