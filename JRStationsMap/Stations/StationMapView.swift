@@ -5,11 +5,23 @@ struct StationMapView: View {
     static let marker = RailLine(name: LocalizedText(japanese: "JR", english: "JR"), color: Color(.lineKyoto))
     static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
 
-    @State private var model: StationMapModel
-    @State private var position = MapCameraPosition.region(StationMapDefaults.start)
+    let model: StationMapModel
+    let selectedID: String?
+    let showsStations: Bool
+    let onSelect: (String) -> Void
+    let onSettle: (Coordinate) -> Void
+    @State private var position: MapCameraPosition
 
-    init(model: StationMapModel) {
-        _model = State(initialValue: model)
+    init(
+        model: StationMapModel, selectedID: String? = nil, showsStations: Bool = true,
+        onSelect: @escaping (String) -> Void, onSettle: @escaping (Coordinate) -> Void
+    ) {
+        self.model = model
+        self.selectedID = selectedID
+        self.showsStations = showsStations
+        self.onSelect = onSelect
+        self.onSettle = onSettle
+        _position = State(initialValue: .region(StationMapDefaults.start))
     }
 
     var body: some View {
@@ -18,18 +30,18 @@ struct StationMapView: View {
                 MapPolyline(coordinates: path.coordinates)
                     .stroke(path.color, style: Self.stroke)
             }
-            ForEach(model.stations) { station in
-                Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
-                    StationDot(line: Self.marker)
-                        .accessibilityElement(children: .ignore)
-                        .accessibilityLabel(station.title)
-                        .accessibilityIdentifier("map.station.\(station.id)")
+            if showsStations {
+                ForEach(model.stations) { station in
+                    Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
+                        StationMapMarker(station: station, isSelected: station.id == selectedID, onSelect: onSelect)
+                    }
                 }
             }
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
+            onSettle(Coordinate(latitude: context.region.center.latitude, longitude: context.region.center.longitude))
         }
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
@@ -41,5 +53,29 @@ struct StationMapView: View {
                 .padding(.top, Space.pt8)
                 .accessibilityIdentifier("map.status")
         }
+    }
+}
+
+struct StationMapMarker: View {
+    let station: StationRecord
+    let isSelected: Bool
+    let onSelect: (String) -> Void
+
+    var body: some View {
+        Button(action: select) {
+            StationDot(line: StationMapView.marker)
+                .scaleEffect(isSelected ? 1.4 : 1)
+                .frame(width: Size.hit, height: Size.hit)
+                .contentShape(Circle())
+        }
+        .buttonStyle(.plain)
+        .animation(.snappy, value: isSelected)
+        .accessibilityLabel(station.title)
+        .accessibilityAddTraits(isSelected ? .isSelected : [])
+        .accessibilityIdentifier("map.station.\(station.id)")
+    }
+
+    func select() {
+        onSelect(station.id)
     }
 }

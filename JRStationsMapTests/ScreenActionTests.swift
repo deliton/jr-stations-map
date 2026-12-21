@@ -75,12 +75,12 @@ struct ScreenActionTests {
     }
 
     @Test func stationEyebrowFallsBackFromCityToPrefectureToName() {
-        let kyoto = PreviewData.kyoto
-        #expect(StationShell.eyebrow(for: kyoto) == kyoto.summary.city)
+        let kyoto = StationSample.kyoto
+        #expect(StationFacts.eyebrow(for: kyoto) == kyoto.summary.city)
         let noCity = Self.station(kyoto, city: nil, prefecture: kyoto.prefecture)
-        #expect(StationShell.eyebrow(for: noCity) == kyoto.prefecture)
+        #expect(StationFacts.eyebrow(for: noCity) == kyoto.prefecture)
         let bare = Self.station(kyoto, city: nil, prefecture: nil)
-        #expect(StationShell.eyebrow(for: bare) == kyoto.summary.name)
+        #expect(StationFacts.eyebrow(for: bare) == kyoto.summary.name)
     }
 
     @Test func searchRowsNameWhatTheyAre() {

@@ -3,7 +3,7 @@ import Foundation
 extension StationLibrary {
     static let lineColumns = """
         l.id, l.name_ja, l.name_en, l.color, l.kind, o.name_ja, o.name_en, l.toward_start_ja, l.toward_start_en,
-        l.toward_end_ja, l.toward_end_en, l.name_kind, l.official_line_ja
+        l.toward_end_ja, l.toward_end_en
         """
     static let lineTables = "line l JOIN operator o ON o.id = l.operator_id"
 
@@ -15,9 +15,7 @@ extension StationLibrary {
             kind: LineKind(data: row.text(column + 4)),
             operatorName: LocalizedText(japanese: row.text(column + 5), translation: row.optionalText(column + 6)),
             towardStart: .either(japanese: row.optionalText(column + 7), english: row.optionalText(column + 8)),
-            towardEnd: .either(japanese: row.optionalText(column + 9), english: row.optionalText(column + 10)),
-            isPopularName: row.text(column + 11) == "popular",
-            officialName: row.optionalText(column + 12)
+            towardEnd: .either(japanese: row.optionalText(column + 9), english: row.optionalText(column + 10))
         )
     }
 
@@ -26,21 +24,14 @@ extension StationLibrary {
         let sql = """
             SELECT \(Self.lineColumns), ls.station_code FROM \(Self.lineTables)
             JOIN line_station ls ON ls.line_id = l.id
-            WHERE ls.station_id IN (\(Self.placeholders(family.count)))
+            WHERE ls.station_id IN (\(Self.placeholders(family.count))) AND ls.covered_by IS NULL
             ORDER BY l.kind = 'shinkansen', l.name_kind = 'official', l.rowid
             """
         let found = try database.rows(sql, family) { row in
-            StationLine(line: Self.line(row, from: 0), code: row.optionalText(13))
+            StationLine(line: Self.line(row, from: 0), code: row.optionalText(11))
         }
         var seen = Set<String>()
         return found.filter { seen.insert($0.id).inserted }
-    }
-
-    static func shown(_ lines: [StationLine]) -> [StationLine] {
-        let covered = lines.filter(\.line.isPopularName).compactMap(\.line.officialName)
-        return lines.filter { entry in
-            entry.line.isPopularName || !covered.contains { $0.contains(entry.line.name.japanese) }
-        }
     }
 
     func loadLine(id: String) throws -> LineProfile? {

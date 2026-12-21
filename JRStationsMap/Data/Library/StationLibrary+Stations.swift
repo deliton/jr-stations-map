@@ -58,7 +58,7 @@ extension StationLibrary {
             about: found.about,
             codes: try codes(of: id),
             operators: try operators(of: id),
-            lines: Self.shown(try lines(at: id)),
+            lines: try lines(at: id),
             otherLines: try otherLines(at: id),
             photos: try photos(owner: "station", id: id)
         )
