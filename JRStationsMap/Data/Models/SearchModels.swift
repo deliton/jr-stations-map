@@ -5,6 +5,7 @@ struct SearchResults: Hashable, Sendable {
     let stations: [StationSummary]
     let lines: [LineSummary]
     let places: [PlaceSearchHit]
+    var stationLines: [String: [LineSummary]] = [:]
 
     var isEmpty: Bool {
         stations.isEmpty && lines.isEmpty && places.isEmpty

@@ -26,11 +26,17 @@ struct ScreenActionTests {
 
     @Test func lineStopsAndPlaceStationsOpenTheirStation() {
         let opened = Box<Route?>(nil)
-        let stop = PreviewData.naraLine.stops[1]
-        LineStopRow(stop: stop, color: .blue) { opened.value = $0 }.select()
-        #expect(opened.value == .station("Q1043787"))
-        let link = PlaceStation(station: PreviewData.kyotoSummary, walkMinutes: 15)
-        PlaceStationRow(item: PlaceStationItem(link: link, lines: [])) { opened.value = $0 }.select()
+        let stop = LineSample.nara.stops[1]
+        let position = LineStopPosition(index: 1, count: 3)
+        LineStopRow(stop: stop, color: .blue, position: position) { opened.value = $0 }.select()
+        #expect(opened.value == .station("Q1044897"))
+        let link = LineLinkRow(line: LineSample.kyotoLine, detail: LineSample.kyotoLine.name, identifier: "x") {
+            opened.value = $0
+        }
+        link.open()
+        #expect(opened.value == .line(LineSample.kyotoID))
+        let place = PlaceStation(station: PreviewData.kyotoSummary, walkMinutes: 15)
+        PlaceStationRow(item: PlaceStationItem(link: place, lines: [])) { opened.value = $0 }.select()
         #expect(opened.value == .station("Q801046"))
         CreditsButton(kind: .small) { opened.value = $0 }.select()
         #expect(opened.value == .credits)
@@ -90,7 +96,7 @@ struct ScreenActionTests {
     @Test func searchRowsNameWhatTheyAre() {
         let place = PlaceSearchHit(
             id: "P1", category: "temple", name: PreviewData.kyotoSummary.name, city: PreviewData.kyotoSummary.city)
-        #expect(SearchResult(place: place).meta == PreviewData.kyotoSummary.city)
+        #expect(SearchResult(place: place).meta.english == "Temple · Shimogyō-ku, Kyoto")
         let summary = PreviewData.kyotoSummary
         let station = StationSummary(
             id: summary.id, name: summary.name, reading: nil, coordinate: summary.coordinate, city: nil)

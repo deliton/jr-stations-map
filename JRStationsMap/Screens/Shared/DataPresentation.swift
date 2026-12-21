@@ -39,39 +39,3 @@ extension LineSummary {
         )
     }
 }
-
-extension SearchResult {
-    init(station: StationSummary) {
-        self.init(
-            name: station.name,
-            meta: station.city ?? LocalizedText(japanese: "JRの駅", english: "JR station"),
-            tile: .station,
-            route: .station(station.id)
-        )
-    }
-
-    init(line: LineSummary) {
-        self.init(name: line.name, meta: line.direction, tile: .line(RailLine(line)), route: .line(line.id))
-    }
-
-    init(place: PlaceSearchHit) {
-        let kind = PlaceKind(place.category)
-        self.init(
-            name: place.name,
-            meta: place.city ?? place.name,
-            tile: .place(kind.icon, layer: kind.layer),
-            route: .place(place.id)
-        )
-    }
-}
-
-extension SearchGroup {
-    static func groups(for results: SearchResults) -> [SearchGroup] {
-        [
-            SearchGroup(id: "stations", title: "駅", results: results.stations.map(SearchResult.init(station:))),
-            SearchGroup(id: "lines", title: "路線", results: results.lines.map(SearchResult.init(line:))),
-            SearchGroup(id: "places", title: "スポット", results: results.places.map(SearchResult.init(place:))),
-        ]
-        .filter { !$0.results.isEmpty }
-    }
-}
