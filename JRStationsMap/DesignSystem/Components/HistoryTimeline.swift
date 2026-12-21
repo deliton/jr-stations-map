@@ -235,6 +235,7 @@ struct HistoryTimeline: View {
                 .padding(.bottom, Space.pt16)
             }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .background(alignment: .leading) {
             TimelineTrack()
                 .frame(width: 4)
