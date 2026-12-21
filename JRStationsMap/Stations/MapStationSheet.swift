@@ -79,9 +79,7 @@ struct MapAreaSheet: View {
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.textBody))
                 .fixedSize(horizontal: false, vertical: true)
-            if let source = fact.source {
-                SourceCredit(source: source)
-            }
+            CreditsFooter(credits: ScreenCredits(sources: [fact.source].compactMap { $0 }))
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("map.area")

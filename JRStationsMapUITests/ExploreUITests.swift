@@ -39,6 +39,19 @@ final class ExploreUITests: XCTestCase {
     }
 
     @MainActor
+    func testTheCreditsAtTheEndNameOpenStreetMap() throws {
+        let app = openKyotoExplore()
+        let osm = AppLaunch.element(in: app, "screenCredits.openStreetMap")
+        for _ in 0..<12 where !(osm.exists && osm.isHittable) {
+            app.swipeUp()
+        }
+        XCTAssertTrue(osm.isHittable)
+        XCTAssertTrue(osm.links["© OpenStreetMap contributors"].exists)
+        XCTAssertTrue(osm.links["ODbL 1.0"].exists)
+        AppLaunch.attach(app, named: "Kyoto explore credits", to: self)
+    }
+
+    @MainActor
     func testARideShowsItsStopsAndTheStationToWalkFrom() throws {
         let app = openKyotoExplore()
         let inari = app.buttons["placeCard.Q714828"]

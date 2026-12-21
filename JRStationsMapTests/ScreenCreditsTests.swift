@@ -1,0 +1,106 @@
+import Foundation
+import SwiftUI
+import Testing
+
+@testable import JRStationsMap
+
+@MainActor
+@Suite(.serialized)
+struct ScreenCreditsTests {
+    static let photo = CreditsSample.photo
+
+    static func placePhoto(_ id: String) -> Photo {
+        Photo(
+            id: id, caption: nil, url: URL(filePath: "/\(id)"), largeURL: nil, width: 4, height: 3,
+            author: "Place author", license: "CC BY 4.0", sourceURL: nil
+        )
+    }
+
+    static var placesWithPhotos: [PlaceSummary] {
+        var temple = ExploreSample.place(ExploreSample.walking[2])
+        temple.photo = placePhoto("temple.jpg")
+        var food = ExploreSample.place(ExploreSample.walking[1])
+        food.photo = photo
+        return [temple, food]
+    }
+
+    @Test func eachPhotoAndArticleIsCreditedOnce() {
+        let credits = ScreenCredits(
+            photos: [Self.photo, Self.photo],
+            sources: [StationSample.source, StationSample.source, HistorySample.stationSource],
+            places: Self.placesWithPhotos
+        )
+        #expect(credits.photos.map(\.id) == [Self.photo.id, "temple.jpg"])
+        #expect(credits.sources.map(\.title) == ["下京区", "京都駅"])
+        #expect(credits.notices == [StationSample.source.notice])
+        #expect(credits.openStreetMap)
+        #expect(!credits.isEmpty)
+    }
+
+    @Test func openStreetMapIsCreditedOnlyForItsPlaces() {
+        let wikidata = ExploreSample.walking.filter { !$0.id.hasPrefix("osm:") }.map { ExploreSample.place($0) }
+        #expect(!ScreenCredits(places: wikidata).openStreetMap)
+        #expect(ScreenCredits(places: wikidata).isEmpty)
+        #expect(ScreenCredits(places: ExploreSample.kyoto).openStreetMap)
+        #expect(ScreenCredits().isEmpty)
+    }
+
+    @Test func articlesWithoutALinkAreKeptApartByTitle() {
+        let first = Self.bareSource(title: "A")
+        let second = Self.bareSource(title: "B")
+        #expect(ScreenCredits(sources: [first, second, first]).sources == [first, second])
+    }
+
+    @Test func theOverviewCreditsTheAboutTextAndTheTownFact() {
+        let content = StationSample.content
+        let overview = content.credits(for: Segment.overview.id)
+        #expect(overview.sources.map(\.title) == ["京都駅", "下京区"])
+        #expect(!overview.openStreetMap)
+
+        let withoutAbout = StationContent(
+            detail: StationScreenTests.bare, lines: [], fact: nil, history: HistorySample.kyoto, places: []
+        )
+        #expect(withoutAbout.credits(for: Segment.overview.id).isEmpty)
+    }
+
+    @Test func historyAndExploreCreditWhatTheyShow() {
+        let content = StationContent(
+            detail: StationSample.kyoto, lines: [], fact: nil, history: HistorySample.kyoto,
+            places: Self.placesWithPhotos
+        )
+        let history = content.credits(for: Segment.history.id)
+        #expect(history.sources.map(\.title) == ["京都駅", "下京区"])
+        #expect(history.photos.isEmpty)
+
+        let explore = content.credits(for: Segment.explore.id)
+        #expect(explore.sources.isEmpty)
+        #expect(explore.photos.count == 2)
+        #expect(explore.openStreetMap)
+    }
+
+    @Test func theFooterRendersEveryKindOfCreditAndNothingWhenEmpty() async throws {
+        let window = try Host.show(
+            VStack {
+                CreditsFooter(credits: CreditsSample.all)
+                CreditsFooter(credits: ScreenCredits(sources: [Self.bareSource(title: "A")]))
+                CreditsFooter(credits: ScreenCredits(photos: [Self.placePhoto("bare.jpg")]))
+                CreditsFooter(credits: ScreenCredits())
+            }
+        )
+        try await Host.settle()
+        window.isHidden = true
+    }
+
+    @Test(arguments: [("写真", "Photos"), ("場所", "Places")])
+    func footerLabelsAreTranslated(key: String, english: String) throws {
+        let bundle = try AppStrings.bundle("en")
+        #expect(bundle.localizedString(forKey: key, value: "missing", table: nil) == english)
+    }
+
+    static func bareSource(title: String) -> TextSource {
+        TextSource(
+            id: title, title: title, url: nil, historyURL: nil, license: "CC BY-SA 4.0", licenseURL: nil,
+            notice: StationSample.source.notice
+        )
+    }
+}

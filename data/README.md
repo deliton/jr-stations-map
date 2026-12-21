@@ -119,6 +119,8 @@ The app searches three FTS5 tables, all with the `unicode61` tokenizer and diacr
 
 ## Attribution
 
+The app gathers the credits of what a screen shows into one section in small type at the end of that screen (`CreditsFooter`), each photo, article and OpenStreetMap credit listed once, and lists every source on the credits screen.
+
 - Station data: Wikidata contributors, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No attribution is required; the app credits Wikidata anyway.
 - Prefecture and city of each station: 「国土数値情報（行政区域データ）」（国土交通省）, edition in `meta.json` (`mlit_areas_edition`), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), processed (the area that holds each station's point).
 - Line shapes and other companies' lines: 「国土数値情報（鉄道データ）」（国土交通省）, edition in `meta.json`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The shapes are simplified and matched to Wikidata lines (processed data). The app has to show this credit wherever it draws the lines.

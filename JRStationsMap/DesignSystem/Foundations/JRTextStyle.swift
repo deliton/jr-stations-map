@@ -42,6 +42,7 @@ struct JRTextStyle {
     static let meta = JRTextStyle(token: "meta", fontName: "Inter-Regular", size: 12)
     static let smallLabel = JRTextStyle(token: "small-label", fontName: "Inter-SemiBold", size: 11)
     static let badge = JRTextStyle(token: "badge", fontName: "Inter-Bold", size: 11, tracking: 1)
+    static let fine = JRTextStyle(token: "fine", fontName: "Inter-Regular", size: 10, lineHeight: 1.4)
     static let jpTitle = JRTextStyle(token: "jp-title", fontName: "NotoSansJP-Bold", size: 24)
     static let jpSheet = JRTextStyle(token: "jp-sheet", fontName: "NotoSansJP-Bold", size: 20)
     static let jpTerm = JRTextStyle(token: "jp-term", fontName: "NotoSansJP-Bold", size: 15)
@@ -54,7 +55,7 @@ struct JRTextStyle {
         .titleStation, .titlePlace, .titleStory, .titlePage, .titleSheet, .titleToday, .statValue, .year, .heading,
         .term, .resultName, .cardTitle, .mapStation, .bodyLong, .bodyIntro, .body, .bodyCompact, .subtitle, .input,
         .cta, .button, .placeholder, .segment, .chip, .caption, .captionStrong, .status, .label, .eyebrow,
-        .eyebrowStrong, .meta, .smallLabel, .badge, .jpTitle, .jpSheet, .jpTerm, .jpEyebrow, .jpResult, .jpLabel,
+        .eyebrowStrong, .meta, .smallLabel, .badge, .fine, .jpTitle, .jpSheet, .jpTerm, .jpEyebrow, .jpResult, .jpLabel,
         .jpCaption,
     ]
 
