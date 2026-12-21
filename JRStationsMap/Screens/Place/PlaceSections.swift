@@ -73,10 +73,6 @@ struct PlaceStory: View {
         if let history = place.history {
             PlaceSection(title: "歴史", id: "history") {
                 TextCard(paragraphs: PlaceFacts.paragraphs(of: history))
-                ForEach(place.sources, id: \.id) { source in
-                    SourceCredit(source: source)
-                        .padding(.horizontal, Space.pt4)
-                }
             }
         } else if let summary = place.summary {
             PlaceSection(title: "概要", id: "summary") {

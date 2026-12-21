@@ -38,7 +38,6 @@ final class PlaceScreenUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, "place.Q1046403").waitForExistence(timeout: 15))
         XCTAssertTrue(app.staticTexts["Tō-ji Temple"].exists)
         XCTAssertTrue(AppLaunch.element(in: app, "place.photos").exists)
-        XCTAssertTrue(AppLaunch.element(in: app, "station.photoCredit").exists)
         XCTAssertTrue(app.buttons["place.maps"].exists)
         XCTAssertTrue(app.buttons["place.website"].exists)
         XCTAssertTrue(AppLaunch.element(in: app, "place.stats").exists)
@@ -49,6 +48,8 @@ final class PlaceScreenUITests: XCTestCase {
         }
         XCTAssertTrue(credits.isHittable)
         XCTAssertTrue(AppLaunch.element(in: app, "place.map").exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "place.creditsSection").exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "station.photoCredit").exists)
         XCTAssertTrue(app.buttons["place.station.Q55670097"].exists)
         AppLaunch.attach(app, named: "Tō-ji, stations and map", to: self)
     }

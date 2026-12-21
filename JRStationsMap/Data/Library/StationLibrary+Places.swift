@@ -33,11 +33,15 @@ extension StationLibrary {
         try placeColumns().contains("website") ? "website" : "NULL"
     }
 
+    func sourceColumn() throws -> String {
+        try placeColumns().contains("source") ? "source" : "NULL"
+    }
+
     func loadPlace(id: String) throws -> PlaceDetail? {
         let sql = """
             SELECT id, category, name_ja, name_en, name_formal, \(try cityColumns()), lat, lon, founded, height_m,
             heritage, summary_ja, summary_en, history_ja_md, history_en_md, notes_ja_md, notes_en_md,
-            \(try websiteColumn()) FROM place WHERE id = ?1
+            \(try websiteColumn()), \(try sourceColumn()) FROM place WHERE id = ?1
             """
         guard var place = try database.first(sql, [.text(id)], row: Self.place) else { return nil }
         place.photos = try photos(owner: "place", id: id)
@@ -63,7 +67,8 @@ extension StationLibrary {
             summary: text(12),
             history: text(14),
             notes: text(16),
-            website: row.optionalText(18).flatMap(PlaceDetail.website)
+            website: row.optionalText(18).flatMap(PlaceDetail.website),
+            dataSource: row.optionalText(19)
         )
     }
 

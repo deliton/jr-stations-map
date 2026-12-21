@@ -60,8 +60,7 @@ struct PlaceOverview: View {
             if showsMap {
                 PlaceMapCard(place: place, stations: content.stations)
             }
-            CreditsButton(kind: .chip, onOpen: router.open)
-                .accessibilityIdentifier("place.credits")
+            PlaceCredits(place: place, onOpen: router.open)
         }
     }
 
@@ -90,6 +89,7 @@ struct PlaceOverview: View {
             PlaceStory(place: PlaceSample.place)
             PlaceGoodToKnow(content: PlaceSample.toji)
             PlaceStationsSection(stations: PlaceSample.toji.stations) { _ in }
+            PlaceCredits(place: PlaceSample.place) { _ in }
         }
     }
 }

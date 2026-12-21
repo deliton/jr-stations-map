@@ -31,6 +31,7 @@ struct PlaceDetail: Identifiable, Hashable, Sendable {
     let history: LocalizedText?
     let notes: LocalizedText?
     let website: URL?
+    var dataSource: String?
     var photos: [Photo] = []
     var stations: [PlaceStation] = []
     var sources: [TextSource] = []

@@ -87,6 +87,21 @@ struct PlaceScreenTests {
         #expect(three.english == "JR Kyoto Line, Nara Line, and more")
     }
 
+    @Test func creditsCollectEachPhotoAuthorOnceAndOpenStreetMap() {
+        #expect(PlaceSample.place.photos.count == 5)
+        #expect(PhotoCredits.unique(PlaceSample.place.photos).map(\.id) == ["Toji-1.jpg", "Toji-3.jpg", "Toji-5.jpg"])
+        #expect(PlaceDataCredit.link(for: "openstreetmap") == PlaceDataCredit.openStreetMap)
+        #expect(PlaceDataCredit.link(for: "wikidata") == nil)
+        #expect(PlaceCredits(place: PlaceSample.bare.place) { _ in }.hasCredits)
+        let none = PlaceDetail(
+            id: "Q3", category: "temple", name: PlaceSample.place.name, formalName: nil, city: nil,
+            coordinate: PlaceSample.place.coordinate, founded: nil, heightMeters: nil, heritage: nil, summary: nil,
+            history: nil, notes: nil, website: nil
+        )
+        #expect(!PlaceCredits(place: none) { _ in }.hasCredits)
+        #expect(PlaceCredits(place: PlaceSample.place) { _ in }.hasCredits)
+    }
+
     @Test func thePagerStaysInsideThePhotos() {
         var pager = PhotoPager(count: 3, index: 7)
         #expect(pager.index == 2)

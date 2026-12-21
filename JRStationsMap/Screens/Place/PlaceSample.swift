@@ -9,7 +9,7 @@ enum PlaceSample {
             largeURL: nil,
             width: 960,
             height: 720,
-            author: "Wikimedia Commons user \(index)",
+            author: "Wikimedia Commons user \((index + 1) / 2)",
             license: "CC BY-SA 4.0",
             sourceURL: nil
         )
@@ -63,6 +63,7 @@ enum PlaceSample {
             english: "Kōbō-ichi flea market on the 21st of every month, marking the day of Kūkai’s death."
         ),
         website: URL(string: "https://toji.or.jp/"),
+        dataSource: "wikidata",
         photos: photos,
         stations: [PlaceStation(station: StationSample.kyotoSummary, walkMinutes: 15)],
         sources: [source]
@@ -91,7 +92,8 @@ enum PlaceSample {
             summary: nil,
             history: nil,
             notes: nil,
-            website: nil
+            website: nil,
+            dataSource: "openstreetmap"
         ),
         stations: []
     )

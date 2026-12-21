@@ -56,10 +56,6 @@ struct PlacePhotoCarousel: View {
                 PlacePhotoThumbs(photos: photos, selection: pageBinding)
                     .padding(.horizontal, Space.pt16)
             }
-            if let photo = shown {
-                PhotoCredit(photo: photo)
-                    .padding(.horizontal, Space.pt16)
-            }
         }
     }
 
