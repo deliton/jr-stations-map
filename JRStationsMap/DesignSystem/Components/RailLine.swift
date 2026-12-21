@@ -3,7 +3,7 @@ import SwiftUI
 struct RailLine: Identifiable, Hashable {
     let name: LocalizedText
     let color: Color
-    var isShinkansen = false
+    let isShinkansen: Bool
     let badge: LineSwatch
 
     var id: String { name.japanese }
