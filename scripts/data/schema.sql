@@ -1,4 +1,4 @@
-PRAGMA user_version = 5;
+PRAGMA user_version = 6;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -277,6 +277,26 @@ CREATE VIRTUAL TABLE station_search USING fts5 (
     station_id UNINDEXED,
     name_ja,
     name_kana,
+    name_en,
+    name_romaji,
+    tokenize = 'unicode61 remove_diacritics 2'
+);
+
+CREATE VIRTUAL TABLE line_search USING fts5 (
+    line_id UNINDEXED,
+    name_ja,
+    name_kana,
+    name_romaji,
+    name_en,
+    tokenize = 'unicode61 remove_diacritics 2'
+);
+
+CREATE VIRTUAL TABLE place_search USING fts5 (
+    place_id UNINDEXED,
+    name_ja,
+    name_formal,
+    name_kana,
+    name_romaji,
     name_en,
     tokenize = 'unicode61 remove_diacritics 2'
 );

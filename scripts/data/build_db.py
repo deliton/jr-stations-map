@@ -7,11 +7,12 @@ from pathlib import Path
 import dataset
 import line_rules
 import places_db
+import search_db
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 5
-SKIPPED_TABLES = ("sqlite_", "station_search")
+SCHEMA_VERSION = 6
+SKIPPED_TABLES = ("sqlite_", *search_db.TABLES)
 
 STATION_COLUMNS = (
     "id",
@@ -188,8 +189,6 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "station_operator", ("station_id", "operator_id"), links)
     checked_at = data["meta"].get("fetched_on", "")
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at) for p in data["photos"]])
-    search = [(s["id"], s["name_ja"], s["name_kana"], s["name_en"]) for s in data["stations"]]
-    insert(connection, "station_search", ("station_id", "name_ja", "name_kana", "name_en"), search)
     line_columns = (
         "id",
         "operator_id",
@@ -217,6 +216,7 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "line_shape", shape_columns, line_shape_rows(data))
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))
     fill_places(connection, data, checked_at)
+    search_db.fill(connection, data, insert)
 
 
 def fill_places(connection: sqlite3.Connection, data: dict, checked_at: str) -> None:
@@ -259,7 +259,7 @@ def snapshot(database: Path) -> dict[str, list]:
         for (name,) in connection.execute("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name"):
             if not name.startswith(SKIPPED_TABLES):
                 result[name] = sorted(connection.execute(f"SELECT * FROM {name}").fetchall(), key=repr)
-        result["search"] = connection.execute("SELECT * FROM station_search ORDER BY station_id").fetchall()
+        result.update(search_db.snapshot(connection))
         result["user_version"] = connection.execute("PRAGMA user_version").fetchall()
         return result
     finally:

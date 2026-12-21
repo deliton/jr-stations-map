@@ -25,6 +25,7 @@ TOJI = place(
     (34.980556, 135.747778),
     nameEn="Tō-ji",
     formalJa="教王護国寺",
+    nameKana="とうじ",
     summaryJa="京都市南区にある東寺真言宗の総本山",
     summaryEn="Buddhist temple in Kyoto",
     founded="796",
