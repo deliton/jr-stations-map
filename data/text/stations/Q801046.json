@@ -2,7 +2,7 @@
  "station_id": "Q801046",
  "name_ja": "京都駅",
  "town": "Q1077022",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1036,7 +1036,7 @@
   {
    "year": 1877,
    "ja": "京都停車場として開業する。大宮通仮停車場は廃止となる。",
-   "en": null,
+   "en": "Opens as Kyōto Station. The temporary station is abolished.",
    "quote": "2月5日：京都停車場（京都駅）が開業。これに伴い大宮通仮停車場を廃止。明治天皇を迎えて鉄道開業式を挙行。",
    "source": "S1"
   },
@@ -1178,5 +1178,109 @@
  "kana": {
   "name_ja": "京都駅",
   "kana": "きょうとえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "京都駅の開業と歴史",
+   "en": "Opening and History of Kyōto Station",
+   "quotes": [
+    "1877年2月5日に開業 した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開業当初の京都駅付近は、旧来の繁華街である三条通などから遠く離れた寂れた地域だった。その後、1895年に奈良鉄道、1897年に京都鉄道が開通し、周辺は急速に発展していった。",
+   "en": "When the station first opened, the area around Kyōto Station was a quiet district far from the old downtown streets such as Sanjō Street. Afterwards, a railway company opened its line in 1895 and another railway company opened its line in 1897, and the surrounding area developed rapidly.",
+   "quotes": [
+    "当駅付近は旧来の繁華街である三条通などからは遠く離れた寂れた地域だった。",
+    "その後、 1895年に奈良鉄道（現：奈良線）、1897年に京都鉄道（現：山陰本線）が開通し、市内の路面電車（京都市電）も乗り入れるようになり、当駅周辺は急速に発展していった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "烏丸口",
+    "reading": null,
+    "term_en": "north exit",
+    "ja": "京都駅の北側に位置し、京都駅ビルや地下街がある表玄関である。",
+    "en": "Located on the north side of Kyōto Station, this is the main entrance, with the station building and an underground shopping arcade.",
+    "quotes": [
+     "駅の北側に位置している。当駅の表玄関であり、京都駅ビルや地下街も烏丸口に位置している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 1,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "京都駅",
+    112203115
+   ],
+   [
+    "下京区",
+    112074923
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下京区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E4%BA%AC%E5%8C%BA",
+    "revision": 112074923,
+    "revision_time": "2026-12-08T16:06:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E4%BA%AC%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1077022",
+    "chars": 551
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "現在の駅舎は、1997年に完成した4代目駅舎の京都駅ビルである。東海道新幹線の全列車が停車するほか、JR西日本、JR東海、近鉄、京都市営地下鉄の駅である。",
+     "quotes": [
+      "現存の原広司設計の烏丸口の駅ビルは「京都駅ビル」と呼ばれ、1997年に完成した4代目駅舎である。",
+      "京都駅（きょうとえき）は、京都府京都市下京区にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）・京都市交通局（京都市営地下鉄）の駅。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "八条口",
+     "text": "京都駅の南側に位置する出入口である。",
+     "quotes": [
+      "駅の南側に位置している。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1997,
+     "quote": "1997年（平成9年）の9月11日に地上16階地下3階の4代目駅舎として、京都駅ビルがグランドオープンした。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

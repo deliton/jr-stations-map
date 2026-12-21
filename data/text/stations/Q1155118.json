@@ -2,7 +2,7 @@
  "station_id": "Q1155118",
  "name_ja": "明石駅",
  "town": "Q26406",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -609,5 +609,87 @@
  "kana": {
   "name_ja": "明石駅",
   "kana": "あかしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は明石市の中心街である。駅南側の国道2号と明石港の間が伝統的な商業地である。",
+   "en": "The area around the station is the central district of Akashi. Between Kokudō 2 on the south side of the station and the harbor is the traditional commercial area.",
+   "quotes": [
+    "駅周辺は明石市の中心街である。",
+    "駅南側の国道2号と明石港の間が伝統的な商業地であり、駅前には比較的新しい商業施設や、出入口が回転ゲート式になっている有料駐輪場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "両駅の駅舎は一体化している。駅前には比較的新しい商業施設や有料駐輪場がある。",
+   "en": "The station buildings of the two stations are integrated. In front of the station there are relatively new commercial facilities and paid bicycle parking.",
+   "quotes": [
+    "両駅の駅舎は一体化している。",
+    "駅前には比較的新しい商業施設や、出入口が回転ゲート式になっている有料駐輪場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 1,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "明石駅",
+    111820735
+   ],
+   [
+    "明石市",
+    112223643
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "明石市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E5%B8%82",
+    "revision": 112223643,
+    "revision_time": "2026-12-20T07:39:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%8E%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q26406",
+    "chars": 1202
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "明石市の中心街にある駅の歴史",
+     "quotes": [
+      "駅周辺は明石市の中心街である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "パピオスあかし",
+     "text": "駅南側のバスターミナルと国道2号に挟まれた一帯で、再開発事業が行われた地区である。",
+     "quotes": [
+      "駅南側のバスターミナルと国道2号に挟まれた一帯では再開発事業が行われた地区で、2016年12月に開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }
