@@ -1,0 +1,63 @@
+# Accessibility, contrast, text size and app size
+
+Rules every screen follows. The tests named here enforce them where a test can.
+
+## Contrast
+
+- Text reaches 4.5:1 against what it sits on, in light and dark mode. Icons and other graphics reach 3:1.
+- `ContrastTests` checks every text token on every page surface (`bg-page`, `surface`, `surface-secondary`), the on-dark tokens on `ink-surface` and `chrome-button`, buttons, pins and icons, in both modes. A new pair of colours that carries text goes into `ContrastTests.pairs`.
+- `text-muted` is darker than in the first design (`#616D85` light, `#848FA5` dark): the old `#9AA3B5` was 2.5:1 on white.
+- White text never sits on the plain `accent` blue (3.7:1). Text-bearing fills use `accent-strong` (`#0F6CFF`, 4.6:1). `accent` stays for icons and strokes, where 3:1 is enough.
+- Line colours come from the data and range from navy to yellow. Never put text on `line.color` directly: use `line.badge` (`LineSwatch`), which gives a fill and a label colour. The label is white when the line colour, darkened by at most 30% toward ink, reaches 4.5:1 with white. Otherwise the label is ink on the unchanged colour (yellow, light green, pink). `everyLineBadgeInTheBundledDataIsReadable` checks all lines in the bundled database.
+- Pin and chip icons use `PinLayer.onTint` (ink on the yellow `sights` tint, white on `history`).
+
+## Text size (Dynamic Type)
+
+- Text styles scale with the user's text size. Each `JRTextStyle` has a `scale` that says which system style it grows like: titles like `.title`, headings like `.title3`, body text like `.body`, labels and captions like `.caption`. Line spacing and letter spacing grow with the text. At the default size every style keeps its design size exactly.
+- Fixed heights are minimum heights: `.frame(minHeight:)`, never `.frame(height:)`, on anything that holds text. Buttons wrap to two lines instead of truncating.
+- At accessibility sizes (`dynamicTypeSize.isAccessibilitySize`) side-by-side layouts stack: `StatGrid`, `KeyValueList`, and the onboarding screen, which drops its decorative map and scrolls. Use `AnyLayout(VStackLayout(...))` against `AnyLayout(HStackLayout(...))` so the children keep their identity.
+- `FlowLayout` proposes the row width to each item, so a long name wraps instead of running off the screen.
+- `LargeTextPreviews.swift` renders components, the map sheet, onboarding and the station screen at `.accessibility3`. Its snapshot references show how they lay out. Add a `Large text · ...` preview for each new screen.
+
+## VoiceOver
+
+- Every control has a spoken label from the String Catalog, never only an icon.
+- On/off chips carry `.isToggle` plus `.isSelected` when on. The segmented control is a tab bar (`.isTabBar`) whose selected segment is `.isSelected`.
+- Expand/collapse buttons say "Expanded" or "Collapsed" (`展開`, `折りたたみ`), not "open"/"closed", which sounds like opening hours.
+- Arrows drawn as text (`← 京都方面`) get an `accessibilityLabel` without the arrow, or VoiceOver reads "left arrow".
+- The name in the other language (`京都` under `Kyoto`) is hidden from VoiceOver, because the current voice mispronounces it.
+- Section and screen titles carry `.isHeader`. The back button is read first (`accessibilitySortPriority(1)`).
+- Groups that read as one thing (stat tiles, key/value rows, line badges, credits) use `.accessibilityElement(children: .combine)`.
+- The map status line has `.updatesFrequently`, so VoiceOver reads the new count when it changes.
+- Each station photo in the hero pager is an image element named "Photo 2 of 5", so VoiceOver can page through them.
+
+## Language of numbers, dates and lists
+
+The app shows Japanese on a Japanese phone and English everywhere else. Formatters follow the same rule: `AppRoot` sets `\.locale` to `AppLanguage.locale()`, the app's language with the phone's region. A German phone gets English lists and dates (`Kyoto and Osaka`), not German ones in an English screen.
+
+## App size
+
+Noto Sans JP ships cut down to the characters the app can show. The full fonts live in `fonts/` (not in the app). `scripts/data/fonts.py` writes the cut fonts into `JRStationsMap/Resources/Fonts/` from:
+
+- every character of JIS X 0208 (6,879 kana, kanji and symbols: the everyday Japanese character set),
+- every character in the Japanese and kana columns of the bundled database,
+- every character in the String Catalogs and the Swift sources.
+
+| Font | Before | After |
+| --- | --- | --- |
+| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,633,864 bytes |
+| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,632,980 bytes |
+
+The glyphs, metrics and features of the kept characters are unchanged, so text looks the same. A character outside the cut would fall back to the system Japanese font. `FontCoverageTests` fails if the bundled data has a character the cut fonts don't draw: then run
+
+```sh
+pip install fonttools==4.69.1
+python3 scripts/data/fonts.py
+```
+
+and commit the two fonts. The script is deterministic: the same inputs give the same bytes.
+
+## Offline
+
+- Stations, lines, places, history and search come from the bundled SQLite database and work with no network.
+- Photos come from Wikimedia Commons through `PhotoStore`. A saved photo shows straight from the device while it is fresh. When it is out of date and the download fails (offline), the saved copy still shows. A photo never downloaded shows the placeholder.
