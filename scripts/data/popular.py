@@ -73,6 +73,12 @@ def union(network: Network, lines: list[str], operator: str) -> dict[str, set[st
     return graph
 
 
+def stops(path: list[str], section: dict, prefix: str | None, codes: dict[str, dict]) -> list[str]:
+    if section.get("stops") != "numbered":
+        return path
+    return [s for s in path if s in (path[0], path[-1]) or number(codes, s, prefix)]
+
+
 def route(definition: dict, network: Network) -> tuple[list[str], str | None]:
     stations: list[str] = []
     for section in definition["sections"]:
@@ -80,6 +86,7 @@ def route(definition: dict, network: Network) -> tuple[list[str], str | None]:
         path = shortest(union(network, lines, definition["operator"]), section["from"], section["to"], network.coords)
         if path is None:
             return [], f"no path from {section['from']} to {section['to']} on {'/'.join(lines)}"
+        path = stops(path, section, definition.get("number_prefix"), network.codes)
         stations += path if not stations else path[1:]
     if len(stations) > 1 and stations[0] == stations[-1]:
         stations.pop()

@@ -218,6 +218,16 @@ class WikidataLinesBatchTests(unittest.TestCase):
         self.assertIn("VALUES ?s { wd:Q1 wd:Q2 }", asked[0])
         self.assertIn("VALUES ?s { wd:Q10 }", asked[3])
 
+    def test_popular_line_items_are_asked_for_too(self) -> None:
+        asked: list[str] = []
+
+        def record(url: str, data: dict | None = None) -> dict:
+            asked.append((data or {})["query"])
+            return {"results": {"bindings": []}}
+
+        wikidata_lines.fetch({"jr-east": "Q103"}, {"Q1"}, record, {"Q1191297"})
+        self.assertIn("VALUES ?line { wd:Q1191297 }", asked[-1])
+
 
 class CommonsTests(unittest.TestCase):
     def test_fetch_photos_keeps_attribution(self) -> None:
