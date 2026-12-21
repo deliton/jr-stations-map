@@ -22,6 +22,18 @@ enum TravelDistance: Hashable {
         }
     }
 
+    var isRide: Bool {
+        if case .stops = self {
+            return true
+        }
+        return false
+    }
+
+    static func joined(_ distances: [TravelDistance]) -> Text {
+        guard let first = distances.first else { return Text(verbatim: "") }
+        return distances.dropFirst().reduce(first.text) { $0 + Text(verbatim: " · ") + $1.text }
+    }
+
     static var lengthStyle: Measurement<UnitLength>.FormatStyle {
         Measurement<UnitLength>.FormatStyle(width: .abbreviated, usage: .asProvided)
     }
