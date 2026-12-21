@@ -70,7 +70,7 @@ struct MapPin: View {
     var body: some View {
         VStack(spacing: -1) {
             JRIcon(resource: place.icon, size: size.icon)
-                .foregroundStyle(Color(.onColored))
+                .foregroundStyle(Color(place.layer.onTint))
                 .frame(width: size.diameter, height: size.diameter)
                 .background(Color(place.layer.tint), in: Circle())
                 .overlay(Circle().strokeBorder(Color(.onColored), lineWidth: 2.5))

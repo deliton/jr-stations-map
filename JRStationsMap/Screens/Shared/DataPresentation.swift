@@ -25,7 +25,7 @@ struct PlaceKind {
 
 extension RailLine {
     init(_ line: LineSummary) {
-        self.init(name: line.name, color: LineColor.color(line.colorHex), isShinkansen: line.kind == .shinkansen)
+        self.init(name: line.name, hex: line.colorHex, isShinkansen: line.kind == .shinkansen)
     }
 }
 

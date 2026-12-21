@@ -44,13 +44,7 @@ struct MapStationSheet: View {
     }
 
     private var lines: [RailLine] {
-        detail.lines.map { entry in
-            RailLine(
-                name: entry.line.name,
-                color: LineColor.color(entry.line.colorHex),
-                isShinkansen: entry.line.kind == .shinkansen
-            )
-        }
+        detail.lines.map { RailLine($0.line) }
     }
 }
 

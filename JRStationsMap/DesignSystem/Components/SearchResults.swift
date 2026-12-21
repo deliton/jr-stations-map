@@ -3,21 +3,22 @@ import SwiftUI
 struct SearchTile {
     let icon: ImageResource
     let background: Color
-    let foreground: ColorResource
+    let foreground: Color
     let iconSize: CGFloat
 
     static let station = SearchTile(
-        icon: .train, background: Color(.inkSurface), foreground: .onDark, iconSize: Size.icon)
+        icon: .train, background: Color(.inkSurface), foreground: Color(.onDark), iconSize: Size.icon)
     static let recent = SearchTile(
-        icon: .clockRecent, background: Color(.surfaceSunken), foreground: .textLabel, iconSize: Size.iconMD
+        icon: .clockRecent, background: Color(.surfaceSunken), foreground: Color(.textLabel), iconSize: Size.iconMD
     )
 
     static func line(_ line: RailLine) -> SearchTile {
-        SearchTile(icon: .line, background: line.color, foreground: .onColored, iconSize: Size.icon)
+        SearchTile(
+            icon: .line, background: line.badge.fill.color, foreground: line.badge.label.color, iconSize: Size.icon)
     }
 
     static func place(_ icon: ImageResource, layer: PinLayer) -> SearchTile {
-        SearchTile(icon: icon, background: Color(layer.tint), foreground: layer.onTint, iconSize: Size.icon)
+        SearchTile(icon: icon, background: Color(layer.tint), foreground: Color(layer.onTint), iconSize: Size.icon)
     }
 }
 
@@ -26,7 +27,7 @@ struct SearchTileView: View {
 
     var body: some View {
         JRIcon(resource: tile.icon, size: tile.iconSize)
-            .foregroundStyle(Color(tile.foreground))
+            .foregroundStyle(tile.foreground)
             .frame(width: Size.tile, height: Size.tile)
             .background(tile.background, in: RoundedRectangle(cornerRadius: Radius.pt12, style: .continuous))
     }
