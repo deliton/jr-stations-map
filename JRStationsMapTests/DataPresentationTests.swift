@@ -1,0 +1,79 @@
+import SwiftUI
+import Testing
+
+@testable import JRStationsMap
+
+struct DataPresentationTests {
+    @Test(arguments: [
+        ("temple", PlaceCategory.temple, PinLayer.history),
+        ("shrine", .temple, .history),
+        ("castle", .temple, .history),
+        ("garden", .temple, .history),
+        ("view", .view, .sights),
+        ("museum", .museum, .sights),
+        ("food", .food, .sights),
+        ("other", .temple, .history),
+    ])
+    func placeKindsFollowTheDataCategory(data: String, category: PlaceCategory, layer: PinLayer) {
+        let kind = PlaceKind(data)
+        #expect(kind.category == category)
+        #expect(kind.layer == layer)
+    }
+
+    @Test func linesKeepTheirColourAndKind() {
+        let line = RailLine(PreviewData.naraLineSummary)
+        #expect(line.color == LineColor.color("B67C2B"))
+        #expect(!line.isShinkansen)
+        #expect(PreviewData.naraLineSummary.direction == LocalizedText(japanese: "京都 → 奈良", english: "Kyōto → Nara"))
+    }
+
+    @Test func aLineWithoutEndsShowsItsCompany() {
+        let line = StationLibraryTests.line(id: "x", name: "x", popular: true, official: "x")
+        #expect(line.direction == line.operatorName)
+    }
+
+    @Test func searchGroupsSkipEmptyKindsAndCarryRoutes() {
+        let place = PlaceSearchHit(id: "Q1", category: "view", name: PreviewData.kyotoSummary.name, city: nil)
+        let results = SearchResults(
+            query: "kyo", stations: [PreviewData.kyotoSummary], lines: [], places: [place]
+        )
+        let groups = SearchGroup.groups(for: results)
+        #expect(groups.map(\.id) == ["stations", "places"])
+        #expect(groups.flatMap(\.results).map(\.route) == [.station("Q801046"), .place("Q1")])
+        #expect(groups.first?.results.first?.id == "station/Q801046")
+        let line = SearchResult(line: PreviewData.naraLineSummary)
+        #expect(line.route == .line("Q1157044-jr-west"))
+        #expect(SearchGroup.groups(for: .none("x")).isEmpty)
+    }
+
+    @MainActor @Test func creditRowsAddTheFetchDate() async throws {
+        let dataset = try await StationLibrary.bundled().dataset()
+        let rows = CreditsShell.rows(for: dataset)
+        #expect(rows.count == dataset.credits.count + 1)
+        #expect(rows.last?.value.japanese == dataset.fetchedOn)
+        let undated = DatasetInfo(
+            schemaVersion: 4, fetchedOn: nil, attribution: "A: B.", stationCount: 0, placeCount: 0)
+        #expect(CreditsShell.rows(for: undated).map(\.key.english) == ["A"])
+    }
+
+    @Test func missingStoreHasNothing() async throws {
+        let store = MissingStore()
+        await #expect(throws: StationDatabaseError.open("missing")) { try await store.dataset() }
+        #expect(try await store.station(id: "x") == nil)
+        #expect(try await store.history(stationID: "x").isEmpty)
+        #expect(try await store.places(near: "x").isEmpty)
+        #expect(try await store.place(id: "x") == nil)
+        #expect(try await store.line(id: "x") == nil)
+        #expect(try await store.search("x").isEmpty)
+        #expect(try await store.nearestStations(to: PreviewData.kyotoSummary.coordinate, limit: 1).isEmpty)
+    }
+
+    @Test func photoRequestsNameTheAppAndRejectErrors() throws {
+        let url = try #require(URL(string: "https://upload.wikimedia.org/a.jpg"))
+        #expect(PhotoDownload.request(for: url).value(forHTTPHeaderField: "User-Agent") == PhotoDownload.userAgent)
+        let success = try #require(HTTPURLResponse(url: url, statusCode: 200, httpVersion: nil, headerFields: nil))
+        let missing = try #require(HTTPURLResponse(url: url, statusCode: 404, httpVersion: nil, headerFields: nil))
+        try PhotoDownload.check(success)
+        #expect(throws: PhotoStoreError.badResponse(404)) { try PhotoDownload.check(missing) }
+    }
+}

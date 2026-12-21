@@ -9,6 +9,13 @@
     "JRStationsMap/JRStationsMapApp.swift",
     "JRStationsMap/AppRoot.swift",
     "JRStationsMap/Assets.xcassets/**",
+    "JRStationsMap/Data/**",
+    "JRStationsMap/Screens/Home/**",
+    "JRStationsMap/Screens/Shared/**",
+    "JRStationsMap/Loading/**",
+    "JRStationsMap/Animation/**",
+    "JRStationsMap/Navigation/**",
+    "JRStationsMap/App/**",
     "JRStationsMapUITests/Support/**",
     "quality/e2e-map.json",
     ".github/workflows/quality.yml",
@@ -50,6 +57,60 @@
       ],
       "uiTests": [
         "LocalizationUITests"
+      ]
+    },
+    "onboarding": {
+      "description": "Splash, the location permission screen and remembering the choice",
+      "sources": [
+        "JRStationsMap/Screens/Onboarding/**"
+      ],
+      "uiTests": [
+        "OnboardingUITests"
+      ]
+    },
+    "search": {
+      "description": "Search for stations, lines and places, with recent searches",
+      "sources": [
+        "JRStationsMap/Screens/Search/**"
+      ],
+      "uiTests": [
+        "SearchUITests"
+      ]
+    },
+    "station": {
+      "description": "The station screen and its tabs",
+      "sources": [
+        "JRStationsMap/Screens/Station/**"
+      ],
+      "uiTests": [
+        "StationScreenUITests"
+      ]
+    },
+    "place": {
+      "description": "The place screen",
+      "sources": [
+        "JRStationsMap/Screens/Place/**"
+      ],
+      "uiTests": [
+        "PlaceScreenUITests"
+      ]
+    },
+    "line": {
+      "description": "A line and its stations in order",
+      "sources": [
+        "JRStationsMap/Screens/Line/**"
+      ],
+      "uiTests": [
+        "LineScreenUITests"
+      ]
+    },
+    "credits": {
+      "description": "The data sources and credits screen",
+      "sources": [
+        "JRStationsMap/Screens/Credits/**"
+      ],
+      "uiTests": [
+        "CreditsUITests"
       ]
     }
   },
