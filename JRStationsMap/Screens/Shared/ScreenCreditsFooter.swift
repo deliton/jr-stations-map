@@ -1,14 +1,18 @@
 import SwiftUI
 
-struct ScreenCredit: Identifiable {
+struct ScreenCredit: Identifiable, Sendable {
     let id: String
-    let text: LocalizedStringKey
+    let key: String
     var url: URL?
 
+    var text: Text {
+        Text(LocalizedStringKey(key))
+    }
+
     static let lineShapes = ScreenCredit(
-        id: "mlit-n02", text: "路線の形：「国土数値情報（鉄道データ）」（国土交通省）、CC BY 4.0、加工して作成")
+        id: "mlit-n02", key: "路線の形：「国土数値情報（鉄道データ）」（国土交通省）、CC BY 4.0、加工して作成")
     static let openStreetMap = ScreenCredit(
-        id: "osm", text: "© OpenStreetMap contributors", url: URL(string: "https://www.openstreetmap.org/copyright"))
+        id: "osm", key: "© OpenStreetMap contributors", url: URL(string: "https://www.openstreetmap.org/copyright"))
 }
 
 struct ScreenCreditsFooter: View {
@@ -23,10 +27,10 @@ struct ScreenCreditsFooter: View {
                 .accessibilityAddTraits(.isHeader)
             ForEach(credits) { credit in
                 if let url = credit.url {
-                    Link(credit.text, destination: url)
+                    Link(destination: url) { credit.text }
                         .foregroundStyle(Color(.textSecondary))
                 } else {
-                    Text(credit.text)
+                    credit.text
                         .foregroundStyle(Color(.textMuted))
                 }
             }
