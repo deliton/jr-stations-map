@@ -1,24 +1,24 @@
 import Foundation
 
+struct AccessedAPI: Decodable {
+    let category: String
+    let reasons: [String]
+
+    enum CodingKeys: String, CodingKey {
+        case category = "NSPrivacyAccessedAPIType"
+        case reasons = "NSPrivacyAccessedAPITypeReasons"
+    }
+}
+
+struct CollectedData: Decodable {
+    let type: String
+
+    enum CodingKeys: String, CodingKey {
+        case type = "NSPrivacyCollectedDataType"
+    }
+}
+
 struct PrivacyManifest: Decodable {
-    struct AccessedAPI: Decodable {
-        let category: String
-        let reasons: [String]
-
-        enum CodingKeys: String, CodingKey {
-            case category = "NSPrivacyAccessedAPIType"
-            case reasons = "NSPrivacyAccessedAPITypeReasons"
-        }
-    }
-
-    struct CollectedData: Decodable {
-        let type: String
-
-        enum CodingKeys: String, CodingKey {
-            case type = "NSPrivacyCollectedDataType"
-        }
-    }
-
     let tracks: Bool
     let trackingDomains: [String]
     let collectedData: [CollectedData]
