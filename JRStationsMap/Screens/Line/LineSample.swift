@@ -71,9 +71,7 @@ enum LineSample {
         #"RsHcI}KyGw]{HgGys@Z{\`I{Ts@NxA|JS }~asEkfbzXf@nM|BxG~CtDnrAxd@lJn@mPeC"#,
     ]
 
-    static let kyotoBorrowed = [
-        #"ybptEcmt{Xa@haAzC`}AlKdm@dHpVvz@llBrNlN"#,
-    ]
+    static let kyotoBorrowed = [#"ybptEcmt{Xa@haAzC`}AlKdm@dHpVvz@llBrNlN"#]
 
     static let nara = traced(
         LineProfile(line: naraLine, stops: naraStops, symbol: "D", shape: pieces(naraShape)),

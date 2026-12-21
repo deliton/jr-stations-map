@@ -112,10 +112,11 @@ struct TraceGeometryTests {
     @Test func aBranchIsBridgedWhereItLeavesTheMainTrack() throws {
         let main = [Grid.at(0), Grid.at(3_000)]
         let branch = [Grid.at(1_500, 100), Grid.at(1_500, 3_000)]
-        let path = try #require(TraceGeometry.bridge(from: Grid.at(100), to: Grid.at(1_500, 2_900), in: [main, branch]))
+        let far = Grid.at(1_500, 2_900)
+        let path = try #require(TraceGeometry.bridge(from: Grid.at(100), to: far, in: [main, branch]))
         #expect(path.contains { Grid.close($0, Grid.at(1_500)) })
         #expect(abs(TraceGeometry.length(path) - 4_300) < 2)
-        let back = try #require(TraceGeometry.bridge(from: Grid.at(1_500, 2_900), to: Grid.at(100), in: [branch, main]))
+        let back = try #require(TraceGeometry.bridge(from: far, to: Grid.at(100), in: [branch, main]))
         #expect(abs(TraceGeometry.length(back) - 4_300) < 2)
     }
 
