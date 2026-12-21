@@ -9,12 +9,7 @@ final class SearchUITests: XCTestCase {
     func testSearchFindsKyotoAndOpensItsStation() throws {
         let app = AppLaunch.app()
         app.launch()
-
-        let bar = app.buttons["home.search"]
-        XCTAssertTrue(bar.waitForExistence(timeout: 15))
-        bar.tap()
-        let field = app.textFields.firstMatch
-        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        let field = openSearch(in: app)
         field.typeText("kyoto")
 
         let kyoto = AppLaunch.button(in: app, containing: "Kyōto Station")
@@ -31,12 +26,7 @@ final class SearchUITests: XCTestCase {
     func testNoMatchSaysSoAndRecentSearchesComeBack() throws {
         let app = AppLaunch.app()
         app.launch()
-
-        let bar = app.buttons["home.search"]
-        XCTAssertTrue(bar.waitForExistence(timeout: 15))
-        bar.tap()
-        let field = app.textFields.firstMatch
-        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        let field = openSearch(in: app)
         field.typeText("zzqx")
         XCTAssertTrue(AppLaunch.element(in: app, "search.empty").waitForExistence(timeout: 10))
         AppLaunch.attach(app, named: "Search without results", to: self)
@@ -49,9 +39,19 @@ final class SearchUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, "line.Q1157044-jr-west").waitForExistence(timeout: 10))
 
         app.buttons["screen.back"].tap()
-        bar.tap()
+        app.buttons["home.search"].tap()
         let recent = AppLaunch.button(in: app, containing: "nara")
         XCTAssertTrue(recent.waitForExistence(timeout: 5))
         AppLaunch.attach(app, named: "Recent searches", to: self)
+    }
+
+    @MainActor
+    private func openSearch(in app: XCUIApplication) -> XCUIElement {
+        let bar = app.buttons["home.search"]
+        XCTAssertTrue(bar.waitForExistence(timeout: 15))
+        bar.tap()
+        let field = app.textFields.firstMatch
+        XCTAssertTrue(field.waitForExistence(timeout: 5))
+        return field
     }
 }
