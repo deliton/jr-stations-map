@@ -30,10 +30,11 @@ VEHICLES = r"\d\s*(系|形|[Ss]eries)|\b[EDM]C\d|\bEMU\b|\bDMU\b"
 class Kind:
     count: int
     skip: re.Pattern
+    budget: int
 
 
-STATION = Kind(4, re.compile(f"{DRAWINGS}|{NOTICES}|{VEHICLES}|{OTHER_COMPANIES}|{MACHINES}"))
-PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}"))
+STATION = Kind(4, re.compile(f"{DRAWINGS}|{NOTICES}|{VEHICLES}|{OTHER_COMPANIES}|{MACHINES}"), 3000)
+PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}"), 3000)
 
 
 def usable(candidate: dict, kind: Kind) -> bool:
@@ -79,8 +80,19 @@ def short(category: str, found: dict, kind: Kind) -> bool:
     return sum(usable(item, kind) for item in found["files"]) < kind.count
 
 
+def capped(wanted: dict[str, list[str]], limit: int) -> dict[str, list[str]]:
+    result: dict[str, list[str]] = {}
+    for name, subs in wanted.items():
+        if len(subs) > limit:
+            break
+        result[name] = subs
+        limit -= len(subs)
+    return result
+
+
 def with_subcategories(listing: dict[str, dict], kind: Kind, request, workers: int) -> dict[str, list[dict]]:
     wanted = {name: subcategories(name, found) for name, found in listing.items() if short(name, found, kind)}
+    wanted = capped(wanted, max(kind.budget - len(listing), 0))
     deeper = listed([sub for subs in wanted.values() for sub in subs], request, workers)
     files = {name: list(found["files"]) for name, found in listing.items()}
     for name, subs in wanted.items():
@@ -104,6 +116,26 @@ def settled(owner: dict, files: list[str], kind: Kind) -> bool:
     return len(files) >= kind.count and files[0] == (owner.get("photo") or files[0])
 
 
+def to_list(fresh: list[dict], before: dict[str, list[str]], limit: int) -> list[str]:
+    chosen: list[str] = []
+    for owner in sorted(fresh, key=lambda item: (len(before.get(item["id"], [])), item["id"])):
+        category = owner.get("commons_category")
+        if category and category not in chosen and len(chosen) < limit:
+            chosen.append(category)
+    return chosen
+
+
+def waiting(owner: dict, before: dict[str, list[str]]) -> list[str]:
+    return before.get(owner["id"]) or ([owner["photo"]] if owner.get("photo") else [])
+
+
+def pick(owner: dict, files: dict[str, list[dict]], before: dict[str, list[str]], kind: Kind) -> list[str]:
+    category = owner.get("commons_category") or ""
+    if category and category not in files:
+        return waiting(owner, before)
+    return shortlist(owner, files.get(category, []), kind)
+
+
 def collect(
     owners: list[dict], kind: Kind, request=None, previous: list[dict] = (), workers: int = WORKERS
 ) -> list[dict]:
@@ -111,10 +143,10 @@ def collect(
     before = previous_files(list(previous))
     kept = {owner["id"]: before[owner["id"]] for owner in owners if settled(owner, before.get(owner["id"], []), kind)}
     fresh = [owner for owner in owners if owner["id"] not in kept]
-    listing = listed([owner["commons_category"] for owner in fresh if owner.get("commons_category")], request, workers)
+    listing = listed(to_list(fresh, before, kind.budget - kind.budget // 5), request, workers)
     print(f"photos: {len(kept)} galleries kept, {len(listing)} categories listed", file=sys.stderr, flush=True)
     files = with_subcategories(listing, kind, request, workers)
-    picks = {owner["id"]: shortlist(owner, files.get(owner.get("commons_category") or "", []), kind) for owner in fresh}
+    picks = {owner["id"]: pick(owner, files, before, kind) for owner in fresh}
     picks |= kept
     found = commons.fetch_photos([name for names in picks.values() for name in names], request, workers)
     print(f"photos: credits for {len(found)} files", file=sys.stderr, flush=True)

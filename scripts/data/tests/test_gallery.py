@@ -1,3 +1,4 @@
+import dataclasses
 import threading
 import unittest
 from unittest import mock
@@ -356,3 +357,27 @@ class ThrottleTests(unittest.TestCase):
     def test_commons_stays_under_the_anonymous_limit(self) -> None:
         self.assertLessEqual(commons.REQUESTS_PER_MINUTE, 200)
         self.assertAlmostEqual(commons.throttled.interval, 60 / commons.REQUESTS_PER_MINUTE)
+
+
+class BudgetTests(unittest.TestCase):
+    def test_owners_with_fewest_photos_are_listed_first_and_the_rest_wait(self) -> None:
+        kind = dataclasses.replace(gallery.STATION, budget=1)
+        fake = FakeCommons({name: [listing(f"{name}-new.jpg", 9, "n")] for name in ("A", "B", "C")})
+        previous = kept_rows("Q1", ["A1.jpg", "A2.jpg"])
+        owners = [owner("Q1", "A", "A1.jpg"), owner("Q2", "B", "B lead.jpg"), owner("Q3", "C")]
+        rows = gallery.collect(owners, kind, fake, previous)
+        listed = sorted(a["gcmtitle"] for a in fake.asked if "gcmtitle" in a)
+        self.assertEqual(listed, ["Category:B"])
+        self.assertEqual(
+            [(r["owner_id"], r["file"]) for r in rows],
+            [("Q1", "A1.jpg"), ("Q1", "A2.jpg"), ("Q2", "B lead.jpg"), ("Q2", "B-new.jpg")],
+        )
+
+    def test_subcategories_stay_within_the_budget(self) -> None:
+        wanted = {"A": ["A (2020)", "A (2021)"], "B": ["B (2020)"], "C": ["C (2020)"]}
+        self.assertEqual(gallery.capped(wanted, 3), {"A": ["A (2020)", "A (2021)"], "B": ["B (2020)"]})
+        self.assertEqual(gallery.capped(wanted, 1), {})
+
+    def test_the_default_budgets_fit_the_workflow_timeout(self) -> None:
+        minutes = (gallery.STATION.budget + gallery.PLACE.budget) / commons.REQUESTS_PER_MINUTE
+        self.assertLess(minutes, 60)
