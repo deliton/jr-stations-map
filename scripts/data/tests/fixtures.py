@@ -63,6 +63,65 @@ FAR_HIKONE = {
     "location": {"value": "Point(139.0 36.0)"},
 }
 
+EAST_SHINAGAWA = {
+    "s": {"value": ENTITY_PREFIX + "Q20"},
+    "nameJa": {"value": "JR東日本品川駅"},
+    "nameEn": {"value": "JR East Shinagawa Station"},
+    "location": {"value": "Point(139.7386 35.6285)"},
+    "partOf": {"value": ENTITY_PREFIX + "Q30|" + ENTITY_PREFIX + "Q31"},
+}
+
+CENTRAL_SHINAGAWA = {
+    "s": {"value": ENTITY_PREFIX + "Q21"},
+    "nameJa": {"value": "JR東海品川駅"},
+    "nameEn": {"value": "JR Central Shinagawa Station"},
+    "location": {"value": "Point(139.7405 35.6276)"},
+    "openedOn": {"value": "2003-10-01T00:00:00Z"},
+    "photo": {"value": "http://commons.wikimedia.org/wiki/Special:FilePath/Shinagawa%20Shinkansen.jpg"},
+    "partOf": {"value": ENTITY_PREFIX + "Q30"},
+}
+
+SHINAGAWA = {
+    "s": {"value": ENTITY_PREFIX + "Q30"},
+    "nameJa": {"value": "品川駅"},
+    "nameEn": {"value": "Shinagawa Station"},
+    "nameKana": {"value": "しながわえき"},
+    "location": {"value": "Point(139.7395 35.6284)"},
+    "openedOn": {"value": "1872-06-12T00:00:00Z"},
+    "partOf": {"value": ENTITY_PREFIX + "Q801551"},
+}
+
+TOKYO_HUBS = {
+    "s": {"value": ENTITY_PREFIX + "Q31"},
+    "nameJa": {"value": "東京ターミナル駅群"},
+    "location": {"value": "Point(139.76 35.68)"},
+}
+
+CLOSED_PART = {
+    "s": {"value": ENTITY_PREFIX + "Q22"},
+    "nameJa": {"value": "JR東日本旧品川駅"},
+    "closedOn": {"value": "1950-01-01T00:00:00Z"},
+    "partOf": {"value": ENTITY_PREFIX + "Q32"},
+}
+
+OLD_SHINAGAWA = {
+    "s": {"value": ENTITY_PREFIX + "Q32"},
+    "nameJa": {"value": "旧品川駅"},
+    "location": {"value": "Point(139.73 35.62)"},
+}
+
+
+def shinagawa_request(url: str, data: dict[str, str] | None = None) -> dict:
+    query = (data or {})["query"]
+    if "VALUES ?s" in query and "wdt:P1814" in query:
+        return {"results": {"bindings": [SHINAGAWA, TOKYO_HUBS, OLD_SHINAGAWA]}}
+    if f"wd:{OPERATOR_QIDS['jr-east']} " in query:
+        return {"results": {"bindings": [EAST_SHINAGAWA, CLOSED_PART]}}
+    if f"wd:{OPERATOR_QIDS['jr-central']} " in query:
+        return {"results": {"bindings": [CENTRAL_SHINAGAWA]}}
+    return fake_request(url, data)
+
+
 JR_STATIONS = [
     {"operator": "jr-west", "shinkansen": False, "line": "東海道線", "name": "彦根", "point": (35.2716, 136.2614)},
     {"operator": "jr-west", "shinkansen": False, "line": "東海道線", "name": "西", "point": (34.99, 135.70)},

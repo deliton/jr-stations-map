@@ -28,6 +28,46 @@ class WikidataTests(unittest.TestCase):
         self.assertIsNone(kyoto["parent_id"])
         self.assertEqual(kyoto["use_state"], "Q55654238")
 
+    def test_company_items_of_one_station_come_under_the_station_item_they_are_part_of(self) -> None:
+        _, stations = wikidata.fetch(request=fixtures.shinagawa_request)
+        by_id = {s["id"]: s for s in stations}
+        shinagawa = by_id["Q30"]
+        self.assertEqual(shinagawa["name_ja"], "品川駅")
+        self.assertEqual(shinagawa["name_en"], "Shinagawa Station")
+        self.assertEqual(shinagawa["name_kana"], "しながわえき")
+        self.assertEqual(shinagawa["operators"], ["jr-central", "jr-east"])
+        self.assertEqual(shinagawa["opened_on"], "1872-06-12")
+        self.assertEqual(shinagawa["photo"], "Shinagawa Shinkansen.jpg")
+        self.assertIsNone(shinagawa["parent_id"])
+        self.assertEqual(by_id["Q20"]["parent_id"], "Q30")
+        self.assertEqual(by_id["Q21"]["parent_id"], "Q30")
+        self.assertNotIn("Q31", by_id)
+        self.assertNotIn("Q32", by_id)
+        self.assertIsNone(by_id["Q22"]["parent_id"])
+        shown = [
+            s["id"]
+            for s in stations
+            if s["status"] == "open" and s["parent_id"] is None and "jr-east" in s["operators"]
+        ]
+        self.assertEqual(shown, ["Q30"])
+
+    def test_parent_query_asks_for_railway_stations_by_id_in_batches(self) -> None:
+        asked: list[str] = []
+
+        def record(url: str, data: dict | None = None) -> dict:
+            asked.append((data or {})["query"])
+            return {"results": {"bindings": []}}
+
+        original = wikidata.PARENT_BATCH
+        wikidata.PARENT_BATCH = 2
+        try:
+            wikidata.fetch_parents({"Q1": {"part_of": ["Q9", "Q10", "Q11"]}, "Q9": {"part_of": []}}, record)
+        finally:
+            wikidata.PARENT_BATCH = original
+        self.assertEqual(len(asked), 1)
+        self.assertIn("VALUES ?s { wd:Q10 wd:Q11 }", asked[0])
+        self.assertIn("wd:Q55488", asked[0])
+
     def test_ambiguous_operator_label_fails(self) -> None:
         bindings = fixtures.operator_bindings()
         bindings.append({"op": {"value": wikidata.ENTITY_PREFIX + "Q999"}, "label": {"value": "東日本旅客鉄道"}})
