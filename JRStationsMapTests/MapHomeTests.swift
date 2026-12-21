@@ -47,6 +47,25 @@ struct MapHomeTests {
         #expect(!model.showsArea)
     }
 
+    @Test func aTappedStationIsPinnedWhileItLoads() async throws {
+        let model = MapSelectionModel(store: SlowStationStore(base: try StationLibrary.bundled(), slowID: "Q283196"))
+        let tap = Task { await model.pick("Q283196") }
+        try await Task.sleep(for: .milliseconds(100))
+        #expect(model.pinnedID == "Q283196")
+        await tap.value
+        #expect(model.selection?.detail.id == "Q283196")
+    }
+
+    @Test func aMapMoveStillLoadingDoesNotReplaceATappedStation() async throws {
+        let model = MapSelectionModel(store: SlowStationStore(base: try StationLibrary.bundled(), slowID: "Q801046"))
+        let move = Task { await model.follow(Self.kyotoCentre) }
+        try await Task.sleep(for: .milliseconds(100))
+        await model.pick("Q283196")
+        await move.value
+        #expect(model.pinnedID == "Q283196")
+        #expect(model.selection?.detail.id == "Q283196")
+    }
+
     @Test func mapCallbacksDriveTheSelection() async throws {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
         model.settle(Self.kyotoCentre)
@@ -122,5 +141,33 @@ struct MapHomeTests {
         )
         try await Host.settle()
         window.isHidden = true
+    }
+}
+
+struct SlowStationStore: StationStore {
+    let base: any StationStore
+    let slowID: String
+
+    func dataset() async throws -> DatasetInfo { try await base.dataset() }
+
+    func station(id: String) async throws -> StationDetail? {
+        if id == slowID {
+            try await Task.sleep(for: .milliseconds(600))
+        }
+        return try await base.station(id: id)
+    }
+
+    func history(stationID: String) async throws -> StationHistory { try await base.history(stationID: stationID) }
+
+    func places(near stationID: String) async throws -> [PlaceSummary] { try await base.places(near: stationID) }
+
+    func place(id: String) async throws -> PlaceDetail? { try await base.place(id: id) }
+
+    func line(id: String) async throws -> LineProfile? { try await base.line(id: id) }
+
+    func search(_ query: String) async throws -> SearchResults { try await base.search(query) }
+
+    func nearestStations(to coordinate: Coordinate, limit: Int) async throws -> [NearbyStation] {
+        try await base.nearestStations(to: coordinate, limit: limit)
     }
 }
