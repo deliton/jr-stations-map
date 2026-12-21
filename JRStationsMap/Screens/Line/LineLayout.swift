@@ -24,18 +24,12 @@ enum LineLayout {
     static let mainID = "main"
 
     static func groups(of profile: LineProfile) -> [LineStopGroup] {
-        var order: [String] = []
-        var members: [String: [LineStop]] = [:]
-        for stop in profile.stops {
-            let key = stop.branch ?? mainID
-            if members[key] == nil {
-                order.append(key)
-            }
-            members[key, default: []].append(stop)
-        }
+        let members = Dictionary(grouping: profile.stops) { $0.branch ?? mainID }
+        var seen = Set<String>()
+        let order = profile.stops.map { $0.branch ?? mainID }.filter { seen.insert($0).inserted }
         let keys = order.filter { $0 == mainID } + order.filter { $0 != mainID }
-        return keys.map { key in
-            LineStopGroup(id: key, kind: kind(of: key, names: profile.branchNames), stops: members[key] ?? [])
+        return keys.compactMap { key in
+            members[key].map { LineStopGroup(id: key, kind: kind(of: key, names: profile.branchNames), stops: $0) }
         }
     }
 

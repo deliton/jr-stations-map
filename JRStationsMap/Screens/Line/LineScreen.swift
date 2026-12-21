@@ -19,7 +19,7 @@ struct LineScreen: View {
 
 struct LineShell: View {
     let profile: LineProfile
-    var isAnimated = true
+    let isAnimated: Bool
     @Environment(Router.self) private var router
     @Environment(\.locale) private var locale
 
@@ -50,8 +50,10 @@ struct LineShell: View {
 
     @ViewBuilder private var trace: some View {
         let shape = LineTrace(profile: profile)
-        if !shape.isEmpty {
-            LineTraceView(trace: shape, color: color, name: profile.line.name.resolved(for: locale))
+        if let projection = shape.projection {
+            LineTraceView(
+                trace: shape, projection: projection, color: color, name: profile.line.name.resolved(for: locale)
+            )
         }
     }
 }

@@ -8,7 +8,9 @@ struct SearchQuery: Equatable {
         let normalized = raw.precomposedStringWithCompatibilityMapping
             .trimmingCharacters(in: .whitespacesAndNewlines)
         text = normalized
-        kana = normalized.applyingTransform(.hiraganaToKatakana, reverse: true) ?? normalized
+        let reading = NSMutableString(string: normalized)
+        _ = CFStringTransform(reading as CFMutableString, nil, kCFStringTransformHiraganaKatakana, true)
+        kana = reading as String
     }
 
     var match: String {

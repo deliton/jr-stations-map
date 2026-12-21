@@ -1,21 +1,24 @@
 import Foundation
 
+struct LineTraits {
+    let summary: LineSummary
+    let symbol: String?
+    let isPopularName: Bool
+}
+
 extension StationLibrary {
     static let traceZoom = 10
 
-    func profile(of line: LineSummary, stops: [LineStop]) throws -> LineProfile {
-        let traits = try database.first("SELECT symbol, name_kind FROM line WHERE id = ?1", [.text(line.id)]) {
-            (symbol: $0.optionalText(0), isPopular: $0.text(1) == "popular")
-        }
-        return LineProfile(
-            line: line,
+    func profile(of line: LineTraits, stops: [LineStop]) throws -> LineProfile {
+        LineProfile(
+            line: line.summary,
             stops: stops,
-            symbol: traits?.symbol,
-            isPopularName: traits?.isPopular ?? false,
-            sections: try sections(of: line.id),
+            symbol: line.symbol,
+            isPopularName: line.isPopularName,
+            sections: try sections(of: line.summary.id),
             covering: try lines(ids: Self.coveringIDs(stops)),
             branchNames: try branchNames(stops),
-            shape: try shape(of: line.id)
+            shape: try shape(of: line.summary.id)
         )
     }
 
@@ -56,12 +59,12 @@ extension StationLibrary {
         let rows = try database.rows(sql, junctions.map(SQLiteValue.text)) { row in
             (row.text(0), LocalizedText(japanese: row.text(1), translation: row.optionalText(2)))
         }
-        return Dictionary(rows, uniquingKeysWith: { first, _ in first })
+        return Dictionary(uniqueKeysWithValues: rows)
     }
 
     func shape(of id: String) throws -> [String] {
-        let sql = "SELECT polyline FROM line_shape WHERE line_id = ?1 ORDER BY zoom = ?2 DESC, zoom DESC"
-        let polyline = try database.first(sql, [.text(id), .integer(Self.traceZoom)]) { $0.text(0) }
-        return (polyline ?? "").split(separator: " ").map(String.init)
+        let sql = "SELECT polyline FROM line_shape WHERE line_id = ?1 ORDER BY zoom = ?2 DESC, zoom DESC LIMIT 1"
+        return try database.rows(sql, [.text(id), .integer(Self.traceZoom)]) { $0.text(0) }
+            .flatMap { $0.split(separator: " ").map(String.init) }
     }
 }

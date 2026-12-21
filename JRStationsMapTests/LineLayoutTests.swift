@@ -69,6 +69,15 @@ struct LineLayoutTests {
         #expect(LineLayout.stationCount(of: LineSample.nara) == 21)
     }
 
+    @Test(arguments: [
+        LineGroupKind.main, .branch(LocalizedText(japanese: "上菅谷駅", english: "Kami-Sugaya Station")), .branch(nil),
+        .part(2),
+    ])
+    func everyKindOfGroupHasATitle(kind: LineGroupKind) {
+        _ = LineStopList.title(kind, locale: Locale(identifier: "en"))
+        _ = LineStopList.title(kind, locale: Locale(identifier: "ja"))
+    }
+
     @Test func rowsKnowWhereTheyStandOnTheRail() {
         #expect(LineStopPosition(index: 0, count: 3) == LineStopPosition(index: 0, count: 3))
         #expect(LineStopPosition(index: 0, count: 3).isFirst)
@@ -86,7 +95,7 @@ struct LineTraceTests {
         #expect(trace.paths.map(\.count) == [2, 3, 3, 22, 4])
         #expect(trace.stations.count == 17)
         #expect(trace.ends.count == 2)
-        #expect(!trace.isEmpty)
+        #expect(trace.projection != nil)
     }
 
     @Test func withoutAShapeTheStationsAreJoinedAndBranchesStartAtTheirJunction() {
@@ -99,7 +108,7 @@ struct LineTraceTests {
 
     @Test func aLineWithoutStopsOrShapeHasNothingToDraw() {
         let trace = LineTrace(profile: LineProfile(line: LineSample.naraLine, stops: []))
-        #expect(trace.isEmpty)
+        #expect(trace.paths.isEmpty && trace.stations.isEmpty)
         #expect(trace.projection == nil)
     }
 

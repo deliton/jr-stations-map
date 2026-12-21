@@ -12,8 +12,8 @@ struct LineStopList: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt8) {
-            if let title {
-                title
+            if LineLayout.groups(of: profile).count > 1 {
+                Self.title(group.kind, locale: locale)
                     .jrTextStyle(.eyebrow)
                     .textCase(.uppercase)
                     .foregroundStyle(Color(.textSecondary))
@@ -35,17 +35,16 @@ struct LineStopList: View {
         }
     }
 
-    private var title: Text? {
-        guard LineLayout.groups(of: profile).count > 1 else { return nil }
-        switch group.kind {
+    static func title(_ kind: LineGroupKind, locale: Locale) -> Text {
+        switch kind {
         case .main:
-            return Text("本線")
+            Text("本線")
         case .branch(let junction?):
-            return Text("\(junction.resolved(for: locale))から分岐")
+            Text("\(junction.resolved(for: locale))から分岐")
         case .branch(nil):
-            return Text("支線")
+            Text("支線")
         case .part(let number):
-            return Text("区間\(number)")
+            Text("区間\(number)")
         }
     }
 }

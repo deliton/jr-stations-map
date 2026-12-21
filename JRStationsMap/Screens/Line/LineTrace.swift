@@ -10,10 +10,10 @@ struct TraceProjection {
 
     init?(_ points: [Coordinate]) {
         guard let first = points.first else { return nil }
-        west = points.map(\.longitude).min() ?? first.longitude
-        east = points.map(\.longitude).max() ?? first.longitude
-        south = points.map(\.latitude).min() ?? first.latitude
-        north = points.map(\.latitude).max() ?? first.latitude
+        west = points.map(\.longitude).reduce(first.longitude, min)
+        east = points.map(\.longitude).reduce(first.longitude, max)
+        south = points.map(\.latitude).reduce(first.latitude, min)
+        north = points.map(\.latitude).reduce(first.latitude, max)
         widthScale = cos((south + north) / 2 * .pi / 180)
     }
 
@@ -62,21 +62,17 @@ struct LineTrace: Equatable {
     var projection: TraceProjection? {
         TraceProjection(paths.flatMap { $0 } + stations)
     }
-
-    var isEmpty: Bool {
-        paths.isEmpty && stations.isEmpty
-    }
 }
 
 struct LineTraceView: View {
     static let inset: CGFloat = 18
     let trace: LineTrace
+    let projection: TraceProjection
     let color: Color
     let name: String
 
     var body: some View {
         Canvas { context, size in
-            guard let projection = trace.projection else { return }
             let place: (Coordinate) -> CGPoint = { projection.point($0, in: size, inset: Self.inset) }
             for path in trace.paths {
                 let line = Path { $0.addLines(path.map(place)) }
