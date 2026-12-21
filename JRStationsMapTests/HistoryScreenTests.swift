@@ -42,7 +42,8 @@ struct HistoryScreenTests {
 
     @Test func theNearbyButtonOpensTheExploreTab() async throws {
         let content = StationContent(
-            detail: StationSample.kyoto, lines: [], fact: nil, history: HistorySample.kyoto, hasPlaces: true
+            detail: StationSample.kyoto, lines: [], fact: nil, history: HistorySample.kyoto,
+            places: ExploreSample.kyoto
         )
         let overview = StationOverview(content: content, isAnimated: false, section: Segment.history.id)
         overview.showExplore()

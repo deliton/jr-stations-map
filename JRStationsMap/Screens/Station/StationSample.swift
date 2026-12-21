@@ -136,7 +136,8 @@ enum StationSample {
 
     static var content: StationContent {
         StationContent(
-            detail: kyoto, lines: lines, fact: TownFact(town: town), history: HistorySample.kyoto, hasPlaces: false)
+            detail: kyoto, lines: lines, fact: TownFact(town: town), history: HistorySample.kyoto, places: []
+        )
     }
 
     static let selection = MapSelection(detail: kyoto, fact: TownFact(town: town))

@@ -17,7 +17,6 @@ final class HistoryScreenUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["Timeline"].firstMatch.exists, "Timeline heading")
         let opening = timeline.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS '1877'"))
         XCTAssertTrue(opening.firstMatch.waitForExistence(timeout: 5), "1877 event")
-        XCTAssertFalse(AppLaunch.element(in: app, "comingSoon").exists, "placeholder")
         AppLaunch.attach(app, named: "Kyoto history", to: self)
 
         let credit = timeline.descendants(matching: .any).matching(identifier: "credit.license").firstMatch

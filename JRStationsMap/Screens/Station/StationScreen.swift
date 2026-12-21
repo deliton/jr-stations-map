@@ -66,7 +66,7 @@ struct StationOverview: View {
                 onNearby: nearby
             )
         case Segment.explore.id:
-            ComingSoon(title: "周辺")
+            ExploreSection(places: content.places, onOpen: router.open(_:))
         default:
             overview
         }

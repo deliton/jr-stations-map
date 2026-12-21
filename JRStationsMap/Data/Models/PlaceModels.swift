@@ -8,6 +8,8 @@ struct PlaceSummary: Identifiable, Hashable, Sendable {
     let meters: Int
     let walkMinutes: Int
     let stops: Int?
+    var via: LocalizedText?
+    var photo: Photo?
 }
 
 struct PlaceStation: Identifiable, Hashable, Sendable {
