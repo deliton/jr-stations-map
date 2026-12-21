@@ -3,8 +3,8 @@
  "name_ja": "津久野駅",
  "town": "Q193428",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -138,10 +138,110 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "津久野駅は、大阪府堺市にある、西日本旅客鉄道（JR西日本）阪和線の駅である。駅は1960年9月1日、国鉄阪和線の上野芝駅 - 鳳駅間に新設開業した。",
+  "en": "Tsukuno Station is a station on the Hanwa Line of JR West in Sakai, Osaka Prefecture. The station opened on September 1, 1960 as a new station on the JNR Hanwa Line between Uenoshiba Station and Ōtori Station.",
+  "quotes": [
+   "津久野駅（つくのえき）は、大阪府堺市西区津久野町一丁にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "1960年（昭和35年）9月1日：国鉄阪和線の上野芝駅 - 鳳駅間に新設開業。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1960,
+   "ja": "津久野駅が国鉄阪和線の上野芝駅 - 鳳駅間に新設開業する。",
+   "en": "Tsukuno Station opens as a new station on the JNR Hanwa Line between Uenoshiba Station and Ōtori Station.",
+   "quote": "1960年（昭和35年）9月1日：国鉄阪和線の上野芝駅 - 鳳駅間に新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "津久野駅は西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "Tsukuno Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "津久野駅に自動改札機が設置され、供用を開始する。",
+   "en": "Automatic ticket gates are installed at Tsukuno Station and begin service.",
+   "quote": "1998年（平成10年）5月23日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "津久野駅でICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA can be used at Tsukuno Station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2009,
+   "ja": "津久野駅にエレベーターが設置される。",
+   "en": "An elevator is installed at Tsukuno Station.",
+   "quote": "2009年（平成21年）3月 : エレベーターが設置される。",
+   "source": "S1"
+  },
+  {
+   "year": 2012,
+   "ja": "津久野駅でみどりの券売機プラスの使用を開始する。",
+   "en": "Tsukuno Station starts using a new-type ticket vending machine.",
+   "quote": "4月1日：みどりの券売機プラスの使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2012,
+   "ja": "津久野駅のみどりの窓口が廃止される。",
+   "en": "The staffed ticket window at Tsukuno Station closes.",
+   "quote": "4月15日：みどりの窓口廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "津久野駅で駅ナンバリングが導入され、使用を開始する。",
+   "en": "Station numbering is introduced at Tsukuno Station and begins use.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "家原寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "家原寺は行基生誕の地である。",
+   "en": "The temple is the birthplace of a famous Buddhist monk.",
+   "quotes": [
+    "家原寺（行基生誕の地）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "踞尾八幡神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "津久野だんじり祭で、踞尾八幡神社に宮入りが行われ、津久野駅南側ロータリー周辺道路で津久野駅前パレードが行われる。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "name not in quote",
+   "item": {
+    "name": "家原大池公園",
+    "text": "",
+    "quotes": [
+     "家原（えばら）大池公園・家原大池体育館"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

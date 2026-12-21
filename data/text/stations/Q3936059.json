@@ -3,8 +3,8 @@
  "name_ja": "櫟本駅",
  "town": "Q502196",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -142,9 +142,114 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "櫟本駅は、奈良県天理市にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。駅名は、天狗が住む巨大な櫟の木があったという伝説に由来する。",
+  "en": "Ichinomoto Station is a station of JR West's Sakurai Line, which goes by a nickname, in Tenri, Nara Prefecture. The station name comes from a legend that a giant oak tree once stood here, where a mountain goblin lived.",
+  "quotes": [
+   "櫟本駅（いちのもとえき）は、奈良県天理市櫟本町瓦釜にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+   "難読駅名の一つで、駅名は天狗が住む巨大な櫟（イチイ）の木があったという伝説に由来する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "奈良鉄道の駅として開業する",
+   "en": "The station opens as a station of a local railway company.",
+   "quote": "1898年（明治31年）5月11日：奈良鉄道が京終駅 - 桜井駅間で開業した際に設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1905,
+   "ja": "関西鉄道が奈良鉄道を合併し、この駅は関西鉄道の駅となる",
+   "en": "A railway company merges with the local railway company, and this station becomes a station of the merged company.",
+   "quote": "1905年（明治38年）2月7日：関西鉄道が奈良鉄道を合併。同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "この駅は国有化され、帝国鉄道庁の駅となる",
+   "en": "This station is nationalized and becomes a station of the Imperial Railway Agency.",
+   "quote": "1907年（明治40年）10月1日：国有化され、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "この駅で貨物の取り扱いが廃止となる",
+   "en": "Freight handling at this station is discontinued.",
+   "quote": "1970年（昭和45年）10月15日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "この駅で荷物扱いが廃止となる",
+   "en": "Parcel handling at this station is discontinued.",
+   "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、この駅は西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "With the division and privatization of JNR, this station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2002,
+   "ja": "この駅が無人駅となる",
+   "en": "This station becomes an unstaffed station.",
+   "quote": "2002年（平成14年）3月23日：無人駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "この駅でICカード「ICOCA」の利用が可能となる",
+   "en": "The IC card ICOCA can be used at this station.",
+   "quote": "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "この駅の駅舎を改装したホテル「CÉUEU櫟本駅」が開業する",
+   "en": "The station building is converted into a hotel, CÉUEU Ichinomoto Station, which opens.",
+   "quote": "2026年（令和8年）7月4日：駅舎を改装したホテル、「CÉUEU櫟本駅」が開業。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "和邇下神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "和邇下神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "楢神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "楢神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "大興寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大興寺/華道未生流流祖の墓"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

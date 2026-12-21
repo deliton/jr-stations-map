@@ -3,8 +3,8 @@
  "name_ja": "由仁町",
  "name_en": "Yuni",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -90,8 +90,73 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1902,
+   "ja": "二級町村制の施行により由仁村が成立する。",
+   "en": "With the enforcement of the second-class town and village system, Yuni Village is established.",
+   "quote": "1902年（明治35年） -  二級町村制の施行により由仁村が成立する。",
+   "source": "S2"
+  },
+  {
+   "year": 1950,
+   "ja": "由仁村が町制を施行して由仁町となる。",
+   "en": "Yuni Village adopts town status and becomes Yuni Town.",
+   "quote": "1950年(昭和25年)11月1日 - 由仁村が町制を施行して由仁町となる。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "縄文時代より栄えた。",
+   "en": null,
+   "quotes": [
+    "縄文時代より栄えた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1808年に幕府の天領となった。",
+   "en": "In 1808 it became shogunate-held territory.",
+   "quotes": [
+    "1808年(文化4年) - 幕府の天領となる。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1891年に熊本団体119人が入植した。",
+   "en": "In 1891, a group of 119 people from Kumamoto settled there.",
+   "quotes": [
+    "1891年（明治24年） - 熊本団体119人入植。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1936年に村内で陸軍特別大演習が行われ、昭和天皇が行幸した。",
+   "en": "In 1936, a major Army special grand maneuver was held within the village, and Emperor Shōwa made an imperial visit.",
+   "quotes": [
+    "1936年（昭和11年） - 村内で陸軍特別大演習が行われる。",
+    "由仁野外統監部が設けられ、昭和天皇が行幸。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1892,
+    "text": "由仁村が設村され、由仁村戸長役場が設けられる。",
+    "quote": "1892年（明治25年） - 由仁村が設村され、由仁村戸長役場が設けられる。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "romanized name not from a source reading",
+   "item": "The area flourished from the Jōmon period."
+  }
+ ],
  "corrected": []
 }

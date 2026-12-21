@@ -3,8 +3,8 @@
  "name_ja": "西和田駅",
  "town": "Q502205",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -133,9 +133,117 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "西和田駅は、北海道根室市にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。駅名は開設当時の所在自治体名（和田村）に「西」を冠したものである。",
+  "en": "Nishi-Wada Station is a station on the Nemuro Main Line (a nickname for the line) operated by JR Hokkaido, in Nemuro, Hokkaido. The station name adds \"Nishi\" (west) to the name of the municipality at the time it opened, Wada Village.",
+  "quotes": [
+   "西和田駅（にしわだえき）は、北海道根室市西和田にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。",
+   "開設当時の所在自治体名（和田村）に「西」を冠したもの。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1920,
+   "ja": "西和田駅が一般駅として開業する",
+   "en": "Nishi-Wada Station opens as a regular station",
+   "quote": "1920年（大正9年）11月10日：鉄道省釧路本線（→根室本線）厚床駅 - 当駅間延伸に伴い開業、一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1921,
+   "ja": "根室駅との間が延伸開業し、給水所と機関車方向転換用のY線が設置される",
+   "en": "The extension to Nemuro Station opens, and a water supply facility and a Y-shaped track for turning locomotives are installed",
+   "quote": "1921年（大正10年）8月5日：当駅 - 根室駅間延伸開業。給水所及び機関車方向転換用のY線（デルタ線）設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1931,
+   "ja": "西和田駅が簡易駅（旅客駅）となる",
+   "en": "Nishi-Wada Station becomes a simplified station (passenger station)",
+   "quote": "1931年（昭和6年）4月1日：簡易駅（旅客駅）となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1935,
+   "ja": "西和田駅が一般駅に戻る",
+   "en": "Nishi-Wada Station returns to being a regular station",
+   "quote": "1935年（昭和10年）10月1日：一般駅に戻る。",
+   "source": "S1"
+  },
+  {
+   "year": 1962,
+   "ja": "西和田駅で車扱貨物の取扱いが廃止される",
+   "en": "Nishi-Wada Station ends handling of wagon-load freight",
+   "quote": "1962年（昭和37年）1月15日：車扱貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1974,
+   "ja": "西和田駅で貨物の取扱いが廃止される",
+   "en": "Nishi-Wada Station ends handling of freight",
+   "quote": "1974年（昭和49年）10月1日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "西和田駅で荷物の取扱いが廃止される",
+   "en": "Nishi-Wada Station ends handling of parcels",
+   "quote": "2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "西和田駅が無人駅となる",
+   "en": "Nishi-Wada Station becomes an unstaffed station",
+   "quote": "3月1日：無人駅化。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "駅舎改築に伴い既存駅舎の公開入札が実施される",
+   "en": "With the rebuilding of the station building, a public tender for the existing station building is held",
+   "quote": "10月13日：駅舎改築に伴い、既存駅舎の公開入札を実施。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "西和田駅の駅舎が貨車駅に改築される",
+   "en": "The station building of Nishi-Wada Station is rebuilt as a freight-car station",
+   "quote": "月日不明：駅舎を貨車駅に改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "With the division and privatization of JNR, Nishi-Wada Station becomes a station of JR Hokkaido",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "屯田記念館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "屯田記念館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "和田屯田兵村の被服庫",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "和田屯田兵村の被服庫（北海道指定文化財）"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

@@ -3,8 +3,8 @@
  "name_ja": "東岸和田駅",
  "town": "Q740456",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -246,9 +246,146 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "東岸和田駅は、大阪府岸和田市にある、西日本旅客鉄道（JR西日本）阪和線の駅である。駅番号はJR-R40である。",
+  "en": "Higashi-Kishiwada Station is a station on the Hanwa Line of JR West (West Japan Railway Company) in Kishiwada, Osaka Prefecture. Its station number is JR-R40.",
+  "quotes": [
+   "東岸和田駅（ひがしきしわだえき）は、大阪府岸和田市土生町四丁目にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "駅番号はJR-R40。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1930,
+   "ja": "この駅が土生郷駅として開業する。",
+   "en": "This station opens as Habugō Station.",
+   "quote": "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸により、土生郷駅（はぶごうえき）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1932,
+   "ja": "この駅が阪和岸和田駅に改称される。",
+   "en": "This station is renamed to another station name.",
+   "quote": "1932年（昭和7年）4月1日：阪和岸和田駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1940,
+   "ja": "阪和電気鉄道が南海鉄道に吸収合併され、この駅は南海山手線の駅となる。",
+   "en": "A railway company is absorbed by another railway company, and this station becomes a station on that company's Yamate Line.",
+   "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1941,
+   "ja": "この駅が東岸和田駅に改称される。",
+   "en": "This station is renamed Higashi-Kishiwada Station.",
+   "quote": "1941年（昭和16年）8月1日：東岸和田駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "この駅は戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる。",
+   "en": "This station is nationalized through wartime acquisition and becomes a station on the Hanwa Line of the Ministry of Transport and Communications (JNR).",
+   "quote": "1944年（昭和19年）5月1日：戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "この駅が貨物の取り扱いを廃止する。",
+   "en": "This station stops handling freight.",
+   "quote": "1982年（昭和57年）10月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "この駅が荷物扱いを廃止する。",
+   "en": "This station stops handling parcels and luggage.",
+   "quote": "1985年（昭和60年）3月14日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "With the breakup and privatization of JNR, this station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "この駅が自動改札機を設置し、供用を開始する。",
+   "en": "This station installs automatic ticket gates and begins service.",
+   "quote": "1998年（平成10年）6月6日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "この駅でICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA can be used at this station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2017,
+   "ja": "この駅に駅ナカ店舗が開業する。",
+   "en": "A shop inside the station opens at this station.",
+   "quote": "駅ナカ店舗が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "この駅のみどりの窓口が営業を終了する。",
+   "en": "The reserved-seat ticket office at this station closes.",
+   "quote": "5月21日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "泉光寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "岸和田藩主岡部家の菩提所である。",
+   "en": "A family temple of the Okabe family, lords of Kishiwada Domain.",
+   "quotes": [
+    "泉光寺 - 岸和田藩主岡部家菩提所"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "矢代寸神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "和泉国岸和田藩の一の宮である。",
+   "en": "The ichinomiya of Kishiwada Domain in Izumi Province.",
+   "quotes": [
+    "矢代寸神社 - 和泉国岸和田藩一の宮"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "意賀美神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "意賀美神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "神於寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神於寺"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

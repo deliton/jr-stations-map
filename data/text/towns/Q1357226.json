@@ -3,8 +3,8 @@
  "name_ja": "上富良野町",
  "name_en": "Kamifurano",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -120,8 +120,113 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1903,
+   "ja": "富良野村が上富良野村と改称され、下富良野村が置かれる",
+   "en": "Furano Village is renamed Kami-Furano Village, and another village is set up.",
+   "quote": "富良野村南方を分割して下富良野村（現在の富良野市）を置き、富良野村を上富良野村と改称。",
+   "source": "S2"
+  },
+  {
+   "year": 1906,
+   "ja": "二級町村制が施行される",
+   "en": null,
+   "quote": "二級町村制施行。",
+   "source": "S2"
+  },
+  {
+   "year": 1919,
+   "ja": "一級町村制が施行される",
+   "en": null,
+   "quote": "一級町村制施行",
+   "source": "S2"
+  },
+  {
+   "year": 1927,
+   "ja": "北海道一・二級町村制が施行される",
+   "en": null,
+   "quote": "北海道一・二級町村制施行。",
+   "source": "S2"
+  },
+  {
+   "year": 1951,
+   "ja": "町制が施行され、上富良野町となる",
+   "en": "Town status is granted, and the area becomes Kamifurano.",
+   "quote": "町制施行し、上富良野町となる。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1926年に十勝岳大噴火が起き、死者・不明者144名が出た",
+   "en": "In 1926, a major volcanic eruption occurred, and 144 people were killed or went missing.",
+   "quotes": [
+    "十勝岳大噴火（死者・不明者144名）"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1962年に十勝岳噴火が起き、死者・不明者5名が出た",
+   "en": "In 1962, a volcanic eruption occurred, and 5 people were killed or went missing.",
+   "quotes": [
+    "十勝岳噴火（死者・不明者5名）"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1948年にラベンダー栽培が始まった",
+   "en": "In 1948, lavender cultivation began.",
+   "quotes": [
+    "ラベンダー栽培が始まる"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2001年に「ふらののラベンダー」が環境省から「かおり風景100選」に選定された",
+   "en": "In 2001, a local lavender product was selected by the Ministry of the Environment as one of the 100 Scent Landscapes.",
+   "quotes": [
+    "環境省から「ふらののラベンダー」として「かおり風景100選」に選定。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1897,
+    "text": "富良野村が創立される",
+    "quote": "富良野村創立",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1917,
+    "text": "上富良野村を分割して中富良野村が置かれる",
+    "quote": "上富良野村を分割して中富良野村（現在の中富良野町）を置き",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "The Second-Class Town and Village System comes into effect."
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "The First-Class Town and Village System comes into effect."
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "The Hokkaido First- and Second-Class Town and Village System comes into effect."
+  }
+ ],
  "corrected": []
 }

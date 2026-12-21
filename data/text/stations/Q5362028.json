@@ -3,8 +3,8 @@
  "name_ja": "甲西駅",
  "town": null,
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -94,10 +94,73 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "甲西駅は、滋賀県湖南市にあり、西日本旅客鉄道（JR西日本）草津線の駅である。草津線の駅では最も新しい駅であり、当駅はびわこ国体に際して設置された。",
+  "en": "Kōsei Station is in Konan, Shiga Prefecture, and is a station on the Kusatsu Line of JR West. It is the newest station on the Kusatsu Line, and it was set up for the national sports festival held in Shiga Prefecture.",
+  "quotes": [
+   "甲西駅（こうせいえき）は、滋賀県湖南市平松にある、西日本旅客鉄道（JR西日本）草津線の駅である。",
+   "草津線の駅では最も新しい駅であり、当駅はびわこ国体に際して設置された。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1981,
+   "ja": "甲西駅が日本国有鉄道草津線の三雲駅 - 石部駅間に新設開業する。",
+   "en": "Kōsei Station opens as a new station between Mikumo Station and Ishibe Station on the JNR Kusatsu Line.",
+   "quote": "1981年（昭和56年）10月1日：日本国有鉄道草津線の三雲駅 - 石部駅間に新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "甲西駅が国鉄分割民営化により西日本旅客鉄道の駅となる。",
+   "en": "Kōsei Station becomes a station of JR West as JNR is split up and privatized.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "甲西駅に自動改札機が設置され、供用を開始する。",
+   "en": "An automatic ticket gate is installed at Kōsei Station and begins operation.",
+   "quote": "1999年（平成10年）1月20日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "甲西駅でICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA can be used at Kōsei Station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2015,
+   "ja": "甲西駅でエレベーターの使用が開始される。",
+   "en": "Elevator use begins at Kōsei Station.",
+   "quote": "2015年（平成27年）3月18日：エレベーター使用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "甲西駅の出札窓口の営業が終了する。",
+   "en": "The ticket office at Kōsei Station ends its operations.",
+   "quote": "2026年（令和8年）8月31日：出札窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "quote not in source",
+   "item": {
+    "name": "平松のウツクシマツ自生地",
+    "text": "松の自生地で、国の天然記念物である。",
+    "quotes": [
+     "さらに南へ進むとタキイ種苗の研究農場（園芸専門学校を併設）や「平松のウツクシマツ自生地」という松の自生地（国の天然記念物）に至るが、ともに駅からやや離れた所にある。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

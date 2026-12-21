@@ -3,8 +3,8 @@
  "name_ja": "加太駅",
  "town": "Q646858",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -142,10 +142,125 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "加太駅は、三重県亀山市加太市場にある、西日本旅客鉄道（JR西日本）関西本線の駅である。亀山市加太地区の中心地の北側に位置する。",
+  "en": "Kabuto Station is a station on the Kansai Main Line of JR West in Kameyama, Mie Prefecture. It is located north of the center of the Kabuto district.",
+  "quotes": [
+   "加太駅（かぶとえき）は、三重県亀山市加太市場にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+   "亀山市加太地区の中心地の北側に位置する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1896,
+   "ja": "加太駅が関西鉄道の駅として新設開業する",
+   "en": "Kabuto Station newly opens as a station of the Kansai Railway.",
+   "quote": "1896年（明治29年）9月21日：関西鉄道の駅（一般駅）として、関駅 - 柘植駅間に新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道の国有化により、加太駅は官営鉄道の駅となる",
+   "en": "Following the nationalization of the Kansai Railway, Kabuto Station becomes a station of the government railways.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道が国有化。官営鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "加太駅は関西本線所属となる",
+   "en": "Kabuto Station belongs to the Kansai Main Line.",
+   "quote": "1909年（明治42年）10月12日：線路名称制定により、関西本線所属となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1936,
+   "ja": "加太駅の駅舎が竣工する",
+   "en": "The station building of Kabuto Station is completed.",
+   "quote": "1936年（昭和11年）：駅舎竣工。",
+   "source": "S1"
+  },
+  {
+   "year": 1962,
+   "ja": "加太駅は貨物営業を廃止し、旅客駅となる",
+   "en": "Kabuto Station ends freight service and becomes a passenger station.",
+   "quote": "1962年（昭和37年）10月1日：貨物営業廃止（旅客駅となる）。",
+   "source": "S1"
+  },
+  {
+   "year": 1983,
+   "ja": "加太駅は駅員無配置駅となる",
+   "en": "Kabuto Station becomes an unstaffed station.",
+   "quote": "1983年（昭和58年）4月1日：駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、加太駅は西日本旅客鉄道の駅となる",
+   "en": "Following the division and privatization of JNR, Kabuto Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "亀山市が加太駅の駅舎を無償で譲り受け、改修・整備することを発表する",
+   "en": "Kameyama announces that it will receive the station building of Kabuto Station free of charge and renovate and maintain it.",
+   "quote": "2019年（令和元年）7月：亀山市が年度末に駅舎をJR西日本から無償で譲り受け、市有財産として改修・整備することを発表。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "加太駅でICカード「ICOCA」の利用が可能となる",
+   "en": "The IC card ICOCA becomes usable at Kabuto Station.",
+   "quote": "3月13日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "加太駅の駅舎改修工事が完了し、供用を開始する",
+   "en": "Renovation work on the station building of Kabuto Station is completed and service begins.",
+   "quote": "4月1日：駅舎改修工事が完了、供用を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "神福寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神福寺"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "向井聴川寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "向井聴川寺"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "name not in quote",
+   "item": {
+    "name": "鹿伏兎城跡",
+    "text": "",
+    "quotes": [
+     "鹿伏兎（かぶと）城跡",
+     "城跡は駅北側、国道（旧道）・加太川・名阪国道は駅南側にあるが、名阪国道は駅から少し離れた所を通る。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

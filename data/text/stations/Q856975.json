@@ -3,8 +3,8 @@
  "name_ja": "北信太駅",
  "town": "Q696412",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -213,9 +213,132 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "北信太駅は、大阪府和泉市にある、西日本旅客鉄道（JR西日本）阪和線の駅である。駅番号はJR-R35である。",
+  "en": "Kita-Shinoda Station is a station on the Hanwa Line of JR West in Izumi, Osaka Prefecture. Its station number is JR-R35.",
+  "quotes": [
+   "北信太駅（きたしのだえき）は、大阪府和泉市太町（たいちょう）にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "駅番号はJR-R35。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1932,
+   "ja": "葛葉稲荷停留場として開業する。",
+   "en": "Opens as Kuzunoha Inari Teiryūjō.",
+   "quote": "葛葉稲荷停留場（くずのはいなりていりゅうじょう）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1940,
+   "ja": "南海鉄道に吸収合併され、南海山手線の停留場となる。",
+   "en": "Nankai Railway absorbs it and it becomes a stop on a Nankai line.",
+   "quote": "南海鉄道に吸収合併され、南海山手線の停留場となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "戦時買収により国有化され、駅に昇格して北信太駅に改称する。",
+   "en": "Is nationalized in a wartime acquisition, is upgraded to a station, and is renamed Kita-Shinoda Station.",
+   "quote": "戦時買収により国有化され、運輸通信省（国鉄）阪和線所属となる。同時に駅に昇格し北信太駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物扱いが廃止となる。",
+   "en": "Parcel handling is discontinued.",
+   "quote": "荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "Becomes a station of JR West.",
+   "quote": "国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "自動改札機が設置され、供用が開始される。",
+   "en": "Automatic ticket gates are installed and begin operation.",
+   "quote": "自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "IC card ICOCA becomes usable.",
+   "quote": "ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "みどりの窓口の営業を終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "みどりの窓口の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "駅ナンバリングが導入される。",
+   "en": "Station numbering is introduced.",
+   "quote": "駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2025,
+   "ja": "エレベーター付き東西自由通路が完成し、地下通路が閉鎖される。",
+   "en": "The east-west passageway with an elevator is completed, and the underground passage closes.",
+   "quote": "エレベーター付き東西自由通路（改札外）完成、地下通路閉鎖。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "信太森葛葉稲荷神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "開業当初の駅名の由来となった神社である。",
+   "en": "The shrine after which the station was originally named.",
+   "quotes": [
+    "信太森葛葉稲荷神社 - 開業当初の駅名の由来となった神社。葛の葉伝説で知られる。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "聖神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "聖神社 - 和泉国三宮"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "信太の森の鏡池史跡公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "信太の森の鏡池史跡公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "信太貝吹山古墳",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "信太貝吹山古墳"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

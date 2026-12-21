@@ -3,8 +3,8 @@
  "name_ja": "妙寺駅",
  "town": "Q1345594",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -112,10 +112,109 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "妙寺駅は、和歌山県かつらぎ町にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+  "en": "Myōji Station is a station on the Wakayama Line of JR West, located in Katsuragi, Wakayama Prefecture.",
+  "quotes": [
+   "妙寺駅（みょうじえき）は、和歌山県伊都郡かつらぎ町丁ノ町にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1900,
+   "ja": "妙寺駅が紀和鉄道の橋本駅 - 粉河駅間の延伸により開業する",
+   "en": "Myōji Station opens with the extension of the Hashimoto Station - Kokawa Station section of a railway company's line.",
+   "quote": "紀和鉄道の橋本駅 - 粉河駅間延伸により開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1904,
+   "ja": "紀和鉄道の路線が関西鉄道に買収され、妙寺駅は関西鉄道の駅となる",
+   "en": "The company's line is acquired by Kansai Railway, and Myōji Station becomes a station of Kansai Railway.",
+   "quote": "紀和鉄道の路線が関西鉄道に買収され、同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道が鉄道国有法により国有化され、妙寺駅は帝国鉄道庁の駅となる",
+   "en": "Kansai Railway is nationalized under the Railway Nationalization Act, and Myōji Station becomes a station of the Imperial Railways Agency.",
+   "quote": "関西鉄道が鉄道国有法により国有化され、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "妙寺駅で貨物の取り扱いを廃止する",
+   "en": "Myōji Station ends freight handling.",
+   "quote": "貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "妙寺駅で荷物扱いを廃止する",
+   "en": "Myōji Station ends parcel handling.",
+   "quote": "荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、妙寺駅は西日本旅客鉄道の駅となる",
+   "en": "With the division and privatization of JNR, Myōji Station becomes a station of JR West.",
+   "quote": "国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "妙寺駅でICカード「ICOCA」が利用可能となる",
+   "en": "Myōji Station makes the IC card ICOCA usable.",
+   "quote": "ICカード「ICOCA」が利用可能となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "かつらぎ公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "かつらぎ公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "平和祈念像",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "平和祈念像（平和地蔵尊）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "丹生酒殿神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "丹生酒殿神社 - 世界遺産「紀伊山地の霊場と参詣道」に追加登録された高野参詣道の一つ「三谷坂」の起点"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "かつらぎ公園",
+    "en": "Katsuragi Park"
+   }
+  }
+ ],
  "corrected": []
 }

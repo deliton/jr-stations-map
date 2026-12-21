@@ -3,8 +3,8 @@
  "name_ja": "御崎駅",
  "town": "Q496667",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -133,10 +133,106 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "御崎駅は、北海道室蘭市にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。1905年（明治38年）6月21日に御崎駅として正式開業した。",
+  "en": "Misaki Station is a station on the Muroran Main Line of JR Hokkaido (Hokkaido Railway Company) in Muroran, Hokkaido. It officially opened as Misaki Station on June 21, 1905.",
+  "quotes": [
+   "御崎駅（みさきえき）は北海道室蘭市御崎町2丁目にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "1905年（明治38年）6月21日：御崎駅として正式開業。当初は貨物のみの取り扱い。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1905,
+   "ja": "御崎駅が貨物のみを扱う駅として正式開業する。",
+   "en": "Misaki Station officially opens as a station handling only freight.",
+   "quote": "1905年（明治38年）6月21日：御崎駅として正式開業。当初は貨物のみの取り扱い。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "御崎駅は官設鉄道に移管され、同鉄道の駅となる。",
+   "en": "Misaki Station is transferred to the government railway and becomes its station.",
+   "quote": "1906年（明治39年）10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管、それに伴い同鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1922,
+   "ja": "御崎駅の駅舎及び旅客ホームが新築され、旅客扱いを開始する。",
+   "en": "The station building and passenger platform of Misaki Station are newly built and begin handling passengers.",
+   "quote": "1922年（大正11年）6月1日：駅舎及び旅客ホームを新築し、旅客扱い開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1958,
+   "ja": "御崎駅の構内に「室蘭線発祥の地」碑が建立される。",
+   "en": "A monument commemorating the birthplace of the former line is erected within the grounds of Misaki Station.",
+   "quote": "1958年（昭和33年）8月1日：構内に「室蘭線発祥の地」碑が建立される。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "御崎駅で荷物扱いが廃止される。",
+   "en": "Parcel handling ends at Misaki Station.",
+   "quote": "1980年（昭和55年）5月15日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "御崎駅で貨物の取扱いが廃止され、無人駅となる。",
+   "en": "Freight handling ends at Misaki Station and it becomes an unstaffed station.",
+   "quote": "1986年（昭和61年）11月1日：貨物の取扱い廃止。無人駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "御崎駅はJR北海道に継承される。",
+   "en": "Misaki Station is taken over by JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "御崎駅の駅舎が改築される。",
+   "en": "The station building of Misaki Station is rebuilt.",
+   "quote": "1989年（平成元年）：駅舎改築。",
+   "source": "S1"
+  },
+  {
+   "year": 2017,
+   "ja": "御崎駅は簡易委託が廃止され、完全無人化となる。",
+   "en": "Simplified contracted services end at Misaki Station, and it becomes fully unstaffed.",
+   "quote": "2017年（平成29年）4月1日：駅前商店の閉店により簡易委託廃止、完全無人化。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "エトチケレップ",
+   "reading": null,
+   "term_en": "cape",
+   "ja": "アイヌ語で「岬」の意味である。",
+   "en": "An Ainu word meaning \"cape.\"",
+   "quotes": [
+    "エトチケレップとはアイヌ語で「岬」の意で、室蘭方面車窓左手に見える山がそれである。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "places",
+   "reason": "name not in quote",
+   "item": {
+    "name": "エトチケレップ岬",
+    "text": "室蘭方面の車窓左手に見える岬である。",
+    "quotes": [
+     "エトチケレップとはアイヌ語で「岬」の意で、室蘭方面車窓左手に見える山がそれである。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

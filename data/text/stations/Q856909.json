@@ -3,8 +3,8 @@
  "name_ja": "百舌鳥駅",
  "town": "Q193428",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -193,10 +193,148 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "百舌鳥駅は、大阪府堺市堺区にある、西日本旅客鉄道（JR西日本）阪和線の駅である。JR駅の中で、仮名より漢字の方が字数が多い唯一の駅である。",
+  "en": "Mozu Station is a station on the Hanwa Line of JR West (West Japan Railway Company) in Sakai Ward, Sakai, Osaka Prefecture. It is the only JR station where the kanji form of its name has more characters than the kana form.",
+  "quotes": [
+   "百舌鳥駅（もずえき）は、大阪府堺市堺区百舌鳥夕雲（もずせきうん）町二丁にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "JR駅の中でも、仮名（もず）よりも漢字（百舌鳥）の方が字数が多い唯一の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1929,
+   "ja": "阪和電気鉄道の仁徳御陵前停留場として設置される。",
+   "en": "Is set up as Nintoku Goryōmae Teiryūjō by a former electric railway company.",
+   "quote": "1929年（昭和4年）7月18日：阪和電気鉄道の阪和天王寺駅（現在の天王寺駅） - 和泉府中駅間開業時に仁徳御陵前停留場（にんとくごりょうまえていりゅうじょう）として設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1938,
+   "ja": "百舌鳥御陵前停留場に改称される。",
+   "en": "Is renamed Mozu Goryōmae Teiryūjō.",
+   "quote": "1938年（昭和13年）5月：百舌鳥御陵前停留場（もずごりょうまえていりゅうじょう）に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1940,
+   "ja": "阪和電気鉄道が南海鉄道と合併し、南海山手線の停留場となる。",
+   "en": "The electric railway company merges with Nankai Railway and becomes a stop on the Nankai Yamate Line.",
+   "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道と合併、南海山手線の停留場となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "国有化され、駅に昇格して百舌鳥駅に改称される。",
+   "en": "Is nationalized, upgraded to a station, and renamed Mozu Station.",
+   "quote": "1944年（昭和19年）5月1日：戦時買収により国有化され、運輸通信省（国鉄）阪和線所属となる。同時に駅に昇格し百舌鳥駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "荷物扱いが廃止される。",
+   "en": "Parcel handling is discontinued.",
+   "quote": "1972年（昭和47年）4月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "en": "Following the JNR split and privatization, becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "大仙公園で開催のイベントに合わせ、昼間時に一部の快速列車が臨時停車する。",
+   "en": "Some rapid trains stop temporarily during the daytime to coincide with an event held at a nearby park.",
+   "quote": "1989年（平成元年）：大仙公園で開催の「オランダフェスティバル・ダッハらんど'89大阪」に合わせ、昼間時に一部の快速列車が臨時停車。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "自動改札機が設置され、供用が開始される。",
+   "en": "Automatic ticket gates are installed and begin operation.",
+   "quote": "1998年（平成10年）6月2日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」が利用可能となる。",
+   "en": "The IC card ICOCA becomes usable.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2010,
+   "ja": "駅舎リニューアル工事が完了する。",
+   "en": "The station building renovation is completed.",
+   "quote": "2010年（平成22年）2月20日：駅舎リニューアル工事が完了。",
+   "source": "S1"
+  },
+  {
+   "year": 2014,
+   "ja": "みどりの窓口の営業が終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "2月5日：みどりの窓口の営業が終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "駅ナンバリングが導入され、使用が開始される。",
+   "en": "Station numbering is introduced and starts being used.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "仁徳天皇陵",
+   "reading": null,
+   "name_en": null,
+   "ja": "百舌鳥古墳群の中心古墳である。",
+   "en": "The central tomb of the Mozu burial mound group.",
+   "quotes": [
+    "周辺は百舌鳥古墳群と呼ばれるエリアで、百舌鳥駅はその中心古墳である仁徳天皇陵（大仙陵古墳）の最寄り駅である（ただし、大仙陵古墳へのアクセスは快速電車が停車する隣の三国ヶ丘駅で降りる人が多い）。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "大仙公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大仙公園で開催の「オランダフェスティバル・ダッハらんど'89大阪」に合わせ、昼間時に一部の快速列車が臨時停車。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "百舌鳥八幡宮",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "百舌鳥八幡宮"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "百舌鳥古墳群",
+   "reading": null,
+   "term_en": "Mozu burial mound group",
+   "ja": "この駅の周辺を百舌鳥古墳群と呼ぶ。",
+   "en": "The area around this station is called the Mozu burial mound group.",
+   "quotes": [
+    "周辺は百舌鳥古墳群と呼ばれるエリアで、百舌鳥駅はその中心古墳である仁徳天皇陵（大仙陵古墳）の最寄り駅である（ただし、大仙陵古墳へのアクセスは快速電車が停車する隣の三国ヶ丘駅で降りる人が多い）。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "清水町 (北海道)",
  "name_en": "Shimizu",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -100,8 +100,88 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1915,
+   "ja": "清水町が屈足村から分村し、人舞村となる。",
+   "en": "Shimizu adopts town status and becomes Shimizu.",
+   "quote": "1915年（大正04年）：屈足村（現在の新得町）から分村し、人舞村となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1921,
+   "ja": "清水町が芽室村から分村し、御影村が開村する。",
+   "en": "Shimizu splits off from a neighboring village and becomes Hitomai Village.",
+   "quote": "1921年（大正10年）：芽室村（現在の芽室町）から分村し、御影村開村。",
+   "source": "S2"
+  },
+  {
+   "year": 1923,
+   "ja": "人舞村が北海道1級町村制を施行する。",
+   "en": "Shimizu splits from Memuro Village, and Mikage Village is established.",
+   "quote": "1923年（大正12年）：人舞村が北海道1級町村制施行。",
+   "source": "S2"
+  },
+  {
+   "year": 1927,
+   "ja": "人舞村が清水村と改称する。",
+   "en": "Hitomai Village enforces the Hokkaido Class 1 town and village system.",
+   "quote": "1927年（昭和02年）：人舞村を清水村と改称。",
+   "source": "S2"
+  },
+  {
+   "year": 1936,
+   "ja": "清水町が町制を施行し、清水町となる。",
+   "en": "Hitomai Village is renamed Shimizu Village.",
+   "quote": "1936年（昭和11年）：町制施行し、清水町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1956,
+   "ja": "清水町が御影村を編入合併する。",
+   "en": "Shimizu annexes and merges Mikage Village.",
+   "quote": "1956年（昭和31年）：清水町が御影村を編入合併。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1898年に渋沢栄一が熊牛地区に十勝開墾合資会社を設立し、越前地方から26戸99人が熊牛農場に入植した。",
+   "en": "In 1898, a well-known businessman established a reclamation company in a local district, and 26 households, 99 people, from a former province on the Sea of Japan coast settled at the farm there.",
+   "quotes": [
+    "1898年（明治31年）：渋沢栄一が熊牛地区に十勝開墾合資会社設立し、越前地方から26戸99人が熊牛農場に入植。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2016年の相次ぐ台風の上陸による大雨で久山川が氾濫するなどの被害が発生した。",
+   "en": "In 2016, repeated typhoon landfalls brought heavy rain that caused a local river to overflow and other damage.",
+   "quotes": [
+    "2016年（平成28年）：十勝圏域6消防本部を統合したとかち広域消防事務組合業務開始。相次ぐ台風（平成28年台風第10号など）の上陸による大雨で久山川が氾濫するなどの被害発生。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2016年12月に町内の養鶏場で高病原性鳥インフルエンザの発生が確認された。",
+   "en": "In December 2016, highly pathogenic avian influenza was confirmed at a poultry farm in the town.",
+   "quotes": [
+    "2016年（平成28年）：12月、町内の養鶏場で高病原性鳥インフルエンザ（H5N6亜型）の発生を確認（家禽への感染例としては北海道内初の事例）。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "1965年に日勝道路（日勝峠）が全線開通した。",
+    "quotes": [
+     "1965年（昭和40年）：日勝道路（日勝峠）全線開通（1970年に国道274号へ昇格）。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "松尾寺駅",
  "town": "Q750573",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -203,9 +203,124 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "松尾寺駅は、京都府舞鶴市にある、西日本旅客鉄道（JR西日本）小浜線の駅である。西国三十三所第29番札所の松尾寺にちなんだ駅名であるが、寺は山の中腹にあって駅からは徒歩で約50分ほどかかる。",
+  "en": "Matsunoodera Station is a station on the Obama Line of JR West in Maizuru, Kyoto Prefecture. It is named after the Matsunoodera temple, the 29th temple of a famous 33-temple pilgrimage, but the temple sits halfway up a mountain and takes about 50 minutes on foot from the station.",
+  "quotes": [
+   "松尾寺駅（まつのおでらえき）は、京都府舞鶴市字吉坂にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+   "西国三十三所第29番札所の松尾寺にちなんだ駅名であるが、寺は山の中腹にあって駅からは徒歩で約50分ほどかかる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1922,
+   "ja": "若狭高浜駅 - 東舞鶴駅間の開通と同時に、この駅が一般駅として開業する。",
+   "en": "The station opens as a regular station when the Wakasa-Takahama - Higashi-Maizuru section opens.",
+   "quote": "1922年（大正11年）12月20日：官設鉄道（後に日本国有鉄道）小浜線若狭高浜駅 - 東舞鶴駅間開通と同時に開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1973,
+   "ja": "この駅が荷物扱いを廃止し、駅員無配置駅となる。",
+   "en": "The station stops handling parcels and becomes a station with no staff assigned.",
+   "quote": "1973年（昭和48年）4月1日：荷物扱い廃止。旅客の取り扱いについては駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "この駅が無人駅となる。",
+   "en": "The station becomes an unmanned station.",
+   "quote": "1986年（昭和61年）11月：無人駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、この駅はJR西日本と日本貨物鉄道（JR貨物）が継承する。",
+   "en": "Following the JNR breakup and privatization, JR West and Japan Freight Railway (JR Freight) take over the station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR西日本と日本貨物鉄道（JR貨物）が継承する。",
+   "source": "S1"
+  },
+  {
+   "year": 1991,
+   "ja": "この駅が福知山支社から金沢支社小浜鉄道部の管轄となる。",
+   "en": "The station moves from the Fukuchiyama branch to the jurisdiction of the Obama Railway Division of the Kanazawa branch.",
+   "quote": "1991年（平成3年）4月1日：小浜鉄道部・舞鶴鉄道部の発足により、当駅は福知山支社から金沢支社小浜鉄道部の管轄となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "この駅の貨物列車の設定が廃止される。",
+   "en": "Freight train service to the station is discontinued.",
+   "quote": "1997年（平成9年）3月22日：貨物列車の設定が廃止される。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "JR貨物の駅が廃止され、この駅の貨物の取り扱いが終了する。",
+   "en": "JR Freight's station is abolished, and freight handling at this station ends.",
+   "quote": "1999年（平成11年）4月1日：JR貨物の駅が廃止され、貨物の取り扱いが終了する。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "この駅の駅舎が舞鶴市に無償譲渡される。",
+   "en": "The station building is transferred free of charge to Maizuru.",
+   "quote": "3月31日：駅舎が舞鶴市に無償譲渡される。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "舞鶴市がこの駅の駅舎の改修に着工する。",
+   "en": "Maizuru begins renovating the station building.",
+   "quote": "11月：舞鶴市が駅舎の改修に着工する。",
+   "source": "S1"
+  },
+  {
+   "year": 2009,
+   "ja": "駅舎が観光交流施設として竣工する。",
+   "en": "The station building is completed as a tourism and exchange facility.",
+   "quote": "4月12日：駅舎が観光交流施設として竣工する。NPO法人「駅舎と共にいつまでも」が指定管理者となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "この駅の旧本屋が登録有形文化財（建造物）となる。",
+   "en": "The station's former main building is registered as a Tangible Cultural Property (building).",
+   "quote": "2018年（平成30年）3月9日：文化審議会文化財分科会が当駅旧本屋を登録有形文化財（建造物）に登録するよう文部科学大臣に答申、官報告示を経て登録有形文化財となる（同年5月10日登録）。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "観光交流施設を再改装し、カフェ「サロン・ド・流々亭」が開業する。",
+   "en": "The tourism and exchange facility is renovated again, and a café opens.",
+   "quote": "2019年（令和元年）11月27日：観光交流施設を再改装しカフェ「サロン・ド・流々亭」が開業。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "松尾寺",
+   "reading": null,
+   "name_en": "Matsunoodera",
+   "ja": "西国三十三所第29番札所である。山の中腹にあり、駅から徒歩で約50分ほどかかる。",
+   "en": "The 29th temple of a famous 33-temple pilgrimage. It sits halfway up a mountain and takes about 50 minutes on foot from the station.",
+   "quotes": [
+    "西国三十三所第29番札所の松尾寺にちなんだ駅名であるが、寺は山の中腹にあって駅からは徒歩で約50分ほどかかる。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "岩室稲荷神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "山間の集落にあり、駅の北側に岩室稲荷神社がある。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

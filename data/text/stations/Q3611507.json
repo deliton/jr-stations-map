@@ -3,8 +3,8 @@
  "name_ja": "玉手駅",
  "town": "Q847334",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -53,9 +53,53 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "玉手駅は、奈良県御所市にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+  "en": "Tamade Station is a station on the Wakayama Line of West Japan Railway Company (JR West) in Gose, Nara Prefecture.",
+  "quotes": [
+   "玉手駅（たまでえき）は、奈良県御所市大字玉手字畑田にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1989,
+   "ja": "和歌山線の御所駅 - 掖上駅間に新設開業する。",
+   "en": "The new station opens on the Wakayama Line between Gose Station and Wakigami Station.",
+   "quote": "1989年（平成元年）3月11日：和歌山線の御所駅 - 掖上駅間に新設開業する。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "Use of the IC card ICOCA becomes possible.",
+   "quote": "2018年（平成30年）3月17日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "孝安天皇陵",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "孝安天皇陵（玉手丘上陵）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "吉祥草寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "吉祥草寺（役小角生誕地）"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

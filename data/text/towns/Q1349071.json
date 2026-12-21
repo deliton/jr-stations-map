@@ -3,8 +3,8 @@
  "name_ja": "高浜町",
  "name_en": "Takahama",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -63,8 +63,59 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "中津海村や鐘寄村などが合併して高浜村が発足する。",
+   "en": "Several villages merge and Takahama Village is formed.",
+   "quote": "1889年（明治22年）4月1日 - 町村制の施行により、中津海村、鐘寄村、畑村、立石村、高浜村（高浜塩土町、高浜若宮町、高浜三明町、高浜事代町及び高浜宮崎町）、薗部村、岩神村、笠原村、子生村及び坂田村の区域をもって、高浜村が発足する。",
+   "source": "S2"
+  },
+  {
+   "year": 1912,
+   "ja": "高浜村が町制を施行して高浜町となる。",
+   "en": "Takahama Village becomes Takahama Town when it is granted town status.",
+   "quote": "1912年（明治45年）4月1日 - 高浜村が町制施行して、高浜町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1955,
+   "ja": "高浜町、青郷村、和田村及び内浦村が合併して、改めて高浜町が発足する。",
+   "en": "Takahama Town, Aonogō Village, Wada Village and another village merge to form a new Takahama Town.",
+   "quote": "1955年（昭和30年）2月11日 - 高浜町、青郷村、和田村及び内浦村が合併して、改めて高浜町が発足する。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1953年に台風13号の接近に伴う集中豪雨で、子生川と関屋川が氾濫して多数の被害が出た。",
+   "en": "In 1953, heavy rain from Typhoon No. 13 caused the Sekiya River and another river to overflow, causing much damage.",
+   "quotes": [
+    "1953年9月25日 - 台風13号の接近に伴い集中豪雨。子生川、関屋川が氾濫して多数の被害。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "江戸時代に高浜城の最後の城主木下利房が大飯郡全域の領有を許され、高浜藩2万石が成立した。",
+   "en": "In the Edo period, the last lord of Takahama Castle, a man of the Kioroshi family, was allowed to rule the entire area, and the 20,000 koku Takahama Domain was established.",
+   "quotes": [
+    "最後の高浜城主木下利房は江戸の家康から大飯郡全域の領有を許され高浜藩2万石が成立した。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "1968年に昭和天皇と香淳皇后が第23回国民体育大会に合わせて県内を行幸啓し、町内の高浜小学校を訪問した。",
+    "quotes": [
+     "1968年（昭和43年）10月5日 - 昭和天皇、香淳皇后が第23回国民体育大会に合わせて県内を行幸啓。町内の高浜小学校を訪問。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

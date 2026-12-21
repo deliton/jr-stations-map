@@ -3,8 +3,8 @@
  "name_ja": "日進駅",
  "town": "Q820725",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -74,10 +74,103 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": [],
+ "about": {
+  "ja": "日進駅は、北海道名寄市日進にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。1959年11月1日に日進駅として新設開業した駅である。",
+  "en": "Nisshin Station is a station on the Sōya Main Line of JR Hokkaido, located in Nayoro, Hokkaido. It opened as Nisshin Station as a newly built station on November 1, 1959.",
+  "quotes": [
+   "日進駅（にっしんえき）は、北海道（上川総合振興局）名寄市日進にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+   "1959年（昭和34年）11月1日：日進駅として新設開業。気動車による旅客のみ取扱いの無人駅。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1959,
+   "ja": "日進駅として新設開業する",
+   "en": "Opens as Nisshin Station as a newly built station",
+   "quote": "1959年（昭和34年）11月1日：日進駅として新設開業。気動車による旅客のみ取扱いの無人駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "Becomes a station of JR Hokkaido following the privatization and breakup of JNR",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "JR北海道が沿線自治体に存続か廃止かの方針を2020年3月までに報告するよう要請する",
+   "en": "JR Hokkaido asks the local municipalities to report by March 2020 whether the station should be kept or abolished",
+   "quote": "2019年（令和元年）12月3日：JR北海道が宗谷本線沿線自治体に、当駅含む1日平均乗降人員3名以下の駅について、自治体による維持管理もしくは費用負担による存続か、2021年（令和3年）3月での廃止かの方針を2020年3月までに報告するよう要請。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "名寄市による維持管理に移行する",
+   "en": "Maintenance is transferred to Nayoro",
+   "quote": "2021年（令和3年）4月：名寄市による維持管理に移行。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "北海道立サンピラーパーク",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "北海道立サンピラーパーク"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "トムテ文化の森",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "トムテ文化の森"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "名寄ピヤシリスキー場",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "名寄ピヤシリスキー場"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "日進",
+   "reading": null,
+   "term_en": "Nisshin",
+   "ja": "所在地名から取られ、当地に岐阜県から入植した和人が「日進月歩」の意味を込めて名付けた駅名である。",
+   "en": "Taken from the name of the location, this station name was given by Japanese settlers from Gifu Prefecture who had moved to the area, with the meaning of steady progress day by day.",
+   "quotes": [
+    "所在地名より。当地に岐阜県から和人が入植した際「日進月歩」の意味を込めて「日進」と名付けたことに由来する。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1955,
+    "text": "日進仮乗降場が設置される",
+    "quote": "1955年（昭和30年）12月1日：日本国有鉄道宗谷本線名寄駅 - 智東駅間に日進仮乗降場を設置。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

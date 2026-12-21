@@ -3,8 +3,8 @@
  "name_ja": "長都駅",
  "town": "Q693237",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -254,10 +254,72 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "長都駅は、北海道千歳市にある北海道旅客鉄道千歳線の駅である。1958年に日本国有鉄道千歳線の駅として開業した。",
+  "en": "Osatsu Station is a station on the JR Hokkaido Chitose Line in Chitose, Hokkaido. It opened in 1958 as a station on the JNR Chitose Line.",
+  "quotes": [
+   "長都駅（おさつえき）は、北海道千歳市上長都にある、北海道旅客鉄道（JR北海道）千歳線の駅。",
+   "日本国有鉄道千歳線の駅として開業。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1958,
+   "ja": "正式な開業に先行して仮乗降場として設置される",
+   "en": "Is set up as a temporary stopping point ahead of the official opening",
+   "quote": "正式な開業に先行して仮乗降場として設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1958,
+   "ja": "日本国有鉄道千歳線の駅として開業する",
+   "en": "Opens as a station on the JNR Chitose Line",
+   "quote": "日本国有鉄道千歳線の駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道に継承される",
+   "en": "Is succeeded by JR Hokkaido through the privatization and division of JNR",
+   "quote": "国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "自動改札機の供用が開始される",
+   "en": "Starts operating automatic ticket gates",
+   "quote": "自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "ICカード「Kitaca」の使用が開始される",
+   "en": "Starts use of the Kitaca IC card",
+   "quote": "ICカード「Kitaca」使用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "麒麟麦酒が副駅名称を購入し、「キリンビール北海道千歳工場前」が制定される",
+   "en": "A brewery company buys the sub-name rights, and a sub-name for the brewery's Chitose factory front is established",
+   "quote": "副駅名称を麒麟麦酒が購入し、「キリンビール北海道千歳工場前」の副駅名称を制定。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "CPライン",
+   "reading": null,
+   "term_en": "platform edge warning line",
+   "ja": "赤色の線で注意喚起を図る、ホームの端に整備された線である。",
+   "en": "A line installed at the edge of the platform that uses red to draw attention and warn people.",
+   "quotes": [
+    "ホームの端にCPライン（赤色の線で注意喚起を図る）を整備。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "剣淵町",
  "name_en": "Kenbuchi",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -81,8 +81,45 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1962,
+   "ja": "剣淵村が町制を施行し、剣淵町となる。",
+   "en": "Kembuchi Village adopts town status and becomes Kenbuchi Town.",
+   "quote": "1962年（昭和37年）1月1日 - 町制施行、剣淵町となる。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1989年に世界各国から絵本の原画を集めた国際絵本原画展が開催された。1991年には絵本を集めた専門図書館の絵本の館が開館した。",
+   "en": "In 1989, an international picture book original art exhibition was held, gathering original illustrations from picture books from around the world. In 1991, a specialized picture book library opened.",
+   "quotes": [
+    "1989年（平成元年）8月 - 世界各国から絵本の原画を集めた国際絵本原画展を開催",
+    "1991年（平成3年）8月 - 絵本を集めた専門図書館の「絵本の館」を開館"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2006年に道の駅絵本の里けんぶちが開館した。",
+   "en": "In 2006, a roadside rest area opened in Kenbuchi.",
+   "quotes": [
+    "2006年（平成18年）9月 - 道の駅絵本の里けんぶちを開館"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1906,
+    "text": "剣淵町の前身である剣淵村が発足する。",
+    "quote": "1906年（明治39年）4月1日 - 北海道二級町村制施行により上川郡剣淵村が村制施行し、剣淵村が発足。",
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

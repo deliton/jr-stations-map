@@ -3,8 +3,8 @@
  "name_ja": "甲南駅",
  "town": "Q847584",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -133,10 +133,90 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "甲南駅は、滋賀県甲賀市にある、西日本旅客鉄道（JR西日本）草津線の駅である。貴生川駅開業以前は、当駅が甲南・水口地域の主要ターミナルとして機能していた。",
+  "en": "Kōnan Station is a station on the Kusatsu Line of JR West (West Japan Railway Company) in Kōka City, Shiga Prefecture. Before Kibukawa Station opened, this station served as the main terminal for the Kōnan area and other nearby areas.",
+  "quotes": [
+   "甲南駅（こうなんえき）は、滋賀県甲賀市甲南町深川（こうなんちょうふかわ）にある、西日本旅客鉄道（JR西日本）草津線の駅である。",
+   "貴生川駅開業以前は、当駅が甲南・水口地域の主要ターミナルとして機能していた。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1890,
+   "ja": "関西鉄道の柘植駅 - 三雲駅間延伸時に深川駅として開業する",
+   "en": "Opens as Fukagawa Station during the Kansai Railway's Tsuge to Mikumo extension.",
+   "quote": "1890年（明治23年）2月19日：関西鉄道の柘植駅 - 三雲駅間延伸時に深川駅（ふかわえき）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道国有化により、帝国鉄道庁の駅となる",
+   "en": "Becomes a station of the government railway agency as the Kansai Railway is nationalized.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道国有化により、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1962,
+   "ja": "貨物の取り扱いを廃止する",
+   "en": "Stops handling freight.",
+   "quote": "1962年（昭和37年）10月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物扱いを廃止する",
+   "en": "Stops handling parcels.",
+   "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、西日本旅客鉄道の駅となる",
+   "en": "Becomes a JR West station as JNR is broken up and privatized.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "ICカード「ICOCA」の利用が可能となる",
+   "en": "Allows use of the ICOCA IC card.",
+   "quote": "2018年（平成30年）3月17日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "駅舎を鉄骨2階建て橋上駅へ改築する",
+   "en": "Rebuilds the station building as a steel-frame, 2-story elevated station.",
+   "quote": "2019年（令和元年）5月11日：駅舎を鉄骨2階建て橋上駅へ改築。北側から出入りが可能となった他、バリアフリーにも対応。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "甲賀流忍術屋敷",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "甲賀流忍術屋敷や新名神高速道路の甲南IC（甲南PAを併設）はそこから更に南側へやや離れた所にある。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1956,
+    "text": "深川駅から甲南駅に改称する",
+    "quote": "1956年（昭和31年）4月10日：甲南駅に改称。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

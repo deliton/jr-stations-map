@@ -3,8 +3,8 @@
  "name_ja": "清音駅",
  "town": "Q873536",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -152,9 +152,106 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "清音駅は、岡山県総社市にある、西日本旅客鉄道（JR西日本）・井原鉄道の駅である。1925年に国有鉄道伯備南線の開業と同時に設置された駅である。",
+  "en": "Kiyone Station is a station in Sōja, Okayama Prefecture, operated by JR West and another railway company. It was established in 1925 at the same time as the opening of a National Railways line, the former line.",
+  "quotes": [
+   "清音駅（きよねえき）は、岡山県総社市清音上中島にある、西日本旅客鉄道（JR西日本）・井原鉄道の駅である。",
+   "1925年（大正14年）2月17日：国有鉄道伯備南線が倉敷駅 - 宍粟駅（現・豪渓駅）間で開業すると同時に設置。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1925,
+   "ja": "清音駅が国有鉄道伯備南線の駅として開業すると同時に設置される",
+   "en": "Kiyone Station opens as a station on the National Railways line and is established at the same time.",
+   "quote": "1925年（大正14年）2月17日：国有鉄道伯備南線が倉敷駅 - 宍粟駅（現・豪渓駅）間で開業すると同時に設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "伯備南線が伯備線に改称され、清音駅も伯備線の駅となる",
+   "en": "The former line is renamed the Hakubi Line, and Kiyone Station becomes a station on the Hakubi Line.",
+   "quote": "1928年（昭和3年）10月25日：線路名称改定。伯備南線が伯備線に改称され、当駅もその所属となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "清音駅で貨物の取扱いが廃止となる",
+   "en": "Freight handling at Kiyone Station ends.",
+   "quote": "1971年（昭和46年）10月1日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "清音駅で荷物の取扱いが廃止となる",
+   "en": "Parcel handling at Kiyone Station ends.",
+   "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により清音駅は西日本旅客鉄道の駅となる",
+   "en": "With the privatization and breakup of JNR, Kiyone Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1992,
+   "ja": "清音駅でみどりの窓口の営業が開始される",
+   "en": "The Midori no Madoguchi ticket office at Kiyone Station begins operations.",
+   "quote": "1992年（平成4年）11月1日：みどりの窓口営業開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "井原鉄道井原線の総社駅 - 清音駅 - 神辺駅間が開業する",
+   "en": "The Ibara Line section between Sōja Station, Kiyone Station and Kannabe Station opens.",
+   "quote": "1999年（平成11年）1月11日：井原鉄道井原線の総社駅 - 当駅 - 神辺駅間が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "清音駅でICOCAの利用が可能となる",
+   "en": "ICOCA can be used at Kiyone Station.",
+   "quote": "9月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2010,
+   "ja": "清音駅の東口が設置され、使用を開始する",
+   "en": "The east exit of Kiyone Station is established and begins use.",
+   "quote": "2010年（平成22年）2月1日：総社市による東口広場整備事業が完成。東口が設置され、使用を開始。井原鉄道跨線橋が東西自由通路となり、改札外のエレベーター、JR中間改札口の簡易型自動改札機が追加整備された。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "清音駅のみどりの窓口が営業を終了する",
+   "en": "The Midori no Madoguchi ticket office at Kiyone Station closes.",
+   "quote": "2月28日：この日をもってみどりの窓口が営業を終了。無人化に伴い、駅スタンプの設置、「パーク&ライド」の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "清音駅が終日無人駅となる",
+   "en": "Kiyone Station becomes an unstaffed station all day.",
+   "quote": "3月1日：JR西日本の駅がこの日より終日無人駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "金田一耕助の小径",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "金田一耕助の小径"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

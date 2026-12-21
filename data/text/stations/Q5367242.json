@@ -3,8 +3,8 @@
  "name_ja": "大津京駅",
  "town": "Q202907",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -134,9 +134,129 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "大津京駅は、滋賀県大津市にある、西日本旅客鉄道（JR西日本）湖西線の駅である。1974年に西大津駅として開業した。",
+  "en": "Ōtsukyō Station is a station on the Kosei Line of JR West (West Japan Railway Company) in Ōtsu, Shiga Prefecture. It opened in 1974 as Nishi Ōtsu Station.",
+  "quotes": [
+   "大津京駅（おおつきょうえき）は、滋賀県大津市皇子が丘二丁目にある、西日本旅客鉄道（JR西日本）湖西線の駅である。",
+   "1974年（昭和49年）7月20日：日本国有鉄道湖西線の山科駅 - 近江塩津駅間の全線開通と同時に、西大津駅（にしおおつえき）として開業。旅客扱いのみ。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1974,
+   "ja": "西大津駅として開業する。",
+   "en": "Opens as Nishi Ōtsu Station.",
+   "quote": "1974年（昭和49年）7月20日：日本国有鉄道湖西線の山科駅 - 近江塩津駅間の全線開通と同時に、西大津駅（にしおおつえき）として開業。旅客扱いのみ。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "Becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "自動改札機を設置し、供用を開始する。",
+   "en": "Installs automatic ticket gates and begins service.",
+   "quote": "1998年（平成10年）9月24日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA becomes usable.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "駅名が大津京駅に改称される。",
+   "en": "The station name changes to Ōtsukyō Station.",
+   "quote": "2008年（平成20年）3月15日：駅名を大津京駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 2011,
+   "ja": "特急「サンダーバード」の停車を取りやめる。",
+   "en": "Stops for the limited express Thunderbird are discontinued.",
+   "quote": "2011年（平成23年）3月12日：ダイヤ改正に伴い、特急「サンダーバード」の停車を取りやめる。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "京阪神緩行線列車の乗り入れが廃止される。",
+   "en": "Through-running of Keihanshin local line trains ends.",
+   "quote": "2016年（平成28年）3月26日：ダイヤ改正に伴い、京阪神緩行線列車の乗り入れが廃止される。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "駅ナンバリングが導入され、使用を開始する。",
+   "en": "Station numbering is introduced and begins use.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始する。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "大津市歴史博物館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大津市歴史博物館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "皇子が丘公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "皇子が丘公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "柳が崎湖畔公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "柳が崎湖畔公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "早尾神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "早尾神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "常盤稲荷社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "常盤稲荷社"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

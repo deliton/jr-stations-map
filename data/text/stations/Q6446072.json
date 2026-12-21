@@ -3,8 +3,8 @@
  "name_ja": "栗沢駅",
  "town": "Q693264",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -173,10 +173,114 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "栗沢駅は、北海道岩見沢市にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。栗沢駅は、1894年に清真布駅として新設開業した駅である。",
+  "en": "Kurisawa Station is a station on the Muroran Main Line of JR Hokkaido in Iwamizawa, Hokkaido. Kurisawa Station was newly opened in 1894 as Kiyomappu Station.",
+  "quotes": [
+   "栗沢駅（くりさわえき）は、北海道（空知総合振興局）岩見沢市栗沢町北本町（きたほんちょう）にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "1894年（明治27年）10月1日：北海道炭礦鉄道栗山駅 - 岩見沢駅間に清真布駅（きよまっぷえき）として新設開業。一般駅。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1894,
+   "ja": "北海道炭礦鉄道の駅として清真布駅が新設開業する",
+   "en": "Kiyomappu Station opens as a new station of the Hokkaido Colliery and Railway.",
+   "quote": "1894年（明治27年）10月1日：北海道炭礦鉄道栗山駅 - 岩見沢駅間に清真布駅（きよまっぷえき）として新設開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管される",
+   "en": "Following the nationalization of the Hokkaido Colliery and Railway's lines, the station is transferred to the government railway.",
+   "quote": "1906年（明治39年）10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "線路名の室蘭本線制定に伴い、室蘭本線の駅となる",
+   "en": "With the naming of the Muroran Main Line, the station becomes a station on the Muroran Main Line.",
+   "quote": "1909年（明治42年）10月12日：線路名を室蘭本線に制定、それに伴い同線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1949,
+   "ja": "駅名が栗沢駅に改称される",
+   "en": "The station is renamed Kurisawa Station.",
+   "quote": "1949年（昭和24年）9月1日：栗沢駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1955,
+   "ja": "跨線橋が設置される",
+   "en": "A footbridge over the tracks is installed.",
+   "quote": "1955年（昭和30年）12月：跨線橋設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "貨物取扱いが廃止となる",
+   "en": "Freight handling is discontinued.",
+   "quote": "1972年（昭和47年）7月1日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "業務委託化となる",
+   "en": "Station operations are outsourced.",
+   "quote": "1980年（昭和55年）5月15日：業務委託化。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "駅員無配置となる",
+   "en": "The station is left without station staff.",
+   "quote": "1982年（昭和57年）11月15日：駅員無配置。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物取扱いが廃止となる",
+   "en": "Parcel handling is discontinued.",
+   "quote": "2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "無人化となる",
+   "en": "The station becomes unstaffed.",
+   "quote": "4月1日：無人化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道に継承される",
+   "en": "With the division and privatization of JNR, the station passes to JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "駅舎が改築される",
+   "en": "The station building is rebuilt.",
+   "quote": "11月：駅舎改築。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "清真布",
+   "reading": "きよまっぷ",
+   "term_en": "",
+   "ja": "清真布は、当時の地名であり、アイヌ語の「キオマㇷ゚」に由来する旧駅名である。",
+   "en": "Kiyomappu was the place name at the time, and a former station name derived from an Ainu word.",
+   "quotes": [
+    "旧駅名の清真布（きよまっぷ）は、当時の地名であり、アイヌ語の「キオマㇷ゚（ki-oma-p）」（茅が・ある・もの〔川〕）に由来する。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

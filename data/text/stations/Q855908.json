@@ -3,8 +3,8 @@
  "name_ja": "河内磐船駅",
  "town": "Q819646",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -162,9 +162,113 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "河内磐船駅は、大阪府交野市にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。京阪交野線河内森駅と近接しており、乗り換え駅となっている。",
+  "en": "Kawachi-Iwafune Station is a station on the Katamachi Line (Gakkentoshi Line) of JR West in Katano, Osaka Prefecture. It is near a station on a private railway line and serves as a transfer station.",
+  "quotes": [
+   "河内磐船駅（かわちいわふねえき）は、大阪府交野市森南一丁目にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。",
+   "京阪交野線河内森駅と近接しており、乗り換え駅となっている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1935,
+   "ja": "片町線の津田駅 - 星田駅間に河内磐船駅が新設開業する",
+   "en": "Kawachi-Iwafune Station opens as a new station between Tsuda Station and Hoshida Station on the Katamachi Line.",
+   "quote": "1935年（昭和10年）12月2日：片町線の津田駅 - 星田駅間に新設開業。開業当初は1面1線のホームのみの無人駅であった。",
+   "source": "S1"
+  },
+  {
+   "year": 1975,
+   "ja": "河内磐船駅で仮駅舎の使用が開始される",
+   "en": "Use of a temporary station building begins at Kawachi-Iwafune Station.",
+   "quote": "1975年（昭和50年）4月30日：複線化工事に伴い、仮駅舎の使用を開始。複線化後に上り線として使用する予定のホームに切替え。",
+   "source": "S1"
+  },
+  {
+   "year": 1979,
+   "ja": "河内磐船駅が2面2線に拡張される",
+   "en": "Kawachi-Iwafune Station is expanded to two platforms and two tracks.",
+   "quote": "1979年（昭和54年）10月1日：複線化に伴い、2面2線に拡張される。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "河内磐船駅が西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "Kawachi-Iwafune Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1988,
+   "ja": "河内磐船駅が快速停車駅になる",
+   "en": "Kawachi-Iwafune Station becomes a rapid train stop.",
+   "quote": "9月1日：快速停車駅になる。",
+   "source": "S1"
+  },
+  {
+   "year": 1992,
+   "ja": "河内磐船駅でみどりの窓口の営業が開始される",
+   "en": "Operations begin at a staffed JR ticket office at Kawachi-Iwafune Station.",
+   "quote": "1992年（平成4年）11月1日：みどりの窓口営業開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "河内磐船駅でJスルーが導入される",
+   "en": "The J-Through system is introduced at Kawachi-Iwafune Station.",
+   "quote": "1997年（平成9年）3月8日：Jスルーを導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "河内磐船駅でICカード「ICOCA」の利用が可能となる",
+   "en": "IC card ICOCA becomes usable at Kawachi-Iwafune Station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2011,
+   "ja": "河内磐船駅で接近メロディが導入される",
+   "en": "Approach melodies are introduced at Kawachi-Iwafune Station.",
+   "quote": "2011年（平成23年）3月8日：JR宝塚・JR東西・学研都市線運行管理システム導入。接近メロディ導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "河内磐船駅で駅ナンバリングが導入され、使用が開始される",
+   "en": "Station numbering is introduced and begins use at Kawachi-Iwafune Station.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "河内磐船駅のみどりの窓口の営業が終了する",
+   "en": "Operations end at the staffed JR ticket office at Kawachi-Iwafune Station.",
+   "quote": "9月24日：この日を以ってみどりの窓口の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "河内磐船駅でみどりの券売機プラスの稼働が開始される",
+   "en": "Operations begin on an advanced ticket vending machine at Kawachi-Iwafune Station.",
+   "quote": "9月25日：みどりの券売機プラス稼働開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "磐船神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "磐船神社（徒歩1時間16分、5km） - 駅名はこの神社が由来である。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

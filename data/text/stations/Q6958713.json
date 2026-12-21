@@ -3,8 +3,8 @@
  "name_ja": "長和駅",
  "town": "Q693178",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -113,10 +113,72 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "長和駅は、北海道伊達市長和町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。駅番号はH39。",
+  "en": "Nagawa Station is a station of JR Hokkaido on the Muroran Main Line in Nagawa Town, Date, Hokkaido. Its station number is H39.",
+  "quotes": [
+   "長和駅（ながわえき）は、北海道伊達市長和町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "駅番号はH39。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1928,
+   "ja": "長流駅として開業する。",
+   "en": "Opens as Osaru Station.",
+   "quote": "1928年（昭和3年）9月10日：国有鉄道長輪線静狩駅 - 伊達紋別駅間開通に伴い長流駅（おさるえき）として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1931,
+   "ja": "室蘭本線の駅となる。",
+   "en": "Becomes a station on the Muroran Main Line.",
+   "quote": "1931年（昭和6年）4月1日：長輪線を室蘭本線に編入、それに伴い同線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1959,
+   "ja": "長和駅に改称する。",
+   "en": "Is renamed Nagawa Station.",
+   "quote": "1959年（昭和34年）10月1日：長和駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "貨物・荷物の取扱いを廃止し、無人（簡易委託）化する。",
+   "en": "Abolishes freight and parcel handling and becomes unmanned under simplified outsourcing.",
+   "quote": "1980年（昭和55年）5月15日：貨物・荷物取扱い廃止。無人（簡易委託）化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道の駅となる。",
+   "en": "Becomes a station of JR Hokkaido through the privatization and division of JNR.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "駅舎を改築する。",
+   "en": "Rebuilds the station building.",
+   "quote": "1989年（平成元年）：駅舎改築。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
+ "glossary": [
+  {
+   "term_ja": "長流",
+   "reading": null,
+   "term_en": "",
+   "ja": "長和町の地名、かつての駅名。",
+   "en": "A place name in Nagawa Town and the former name of the station.",
+   "quotes": [
+    "当地は以前、長流川に由来する「長流」（おさる）の名で、駅名も同名であったが、住民の要望により1959年（昭和34年）4月に字名が「長和（現：長和町）」に改称され、同年10月に駅名が改称された。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "迫川駅",
  "town": "Q1042680",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -173,8 +173,66 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "迫川駅は、岡山県岡山市南区迫川にある、西日本旅客鉄道（JR西日本）宇野線（宇野みなと線）の駅である。迫川駅は1910年に由加駅として開業し、1952年に迫川駅に改称した。",
+  "en": "Hazakawa Station is a station on the Uno Line (a local nickname for the line is Uno Minato Line) of JR West (West Japan Railway Company) in Hazakawa, Minami Ward, Okayama, Okayama Prefecture. Hazakawa Station opened as Yuga Station in 1910 and was renamed Hazakawa Station in 1952.",
+  "quotes": [
+   "迫川駅（はざかわえき）は、岡山県岡山市南区迫川にある、西日本旅客鉄道（JR西日本）宇野線（宇野みなと線）の駅である。",
+   "1910年（明治43年）6月12日：宇野線開通と同時に、由加駅（ゆがえき）として開業。",
+   "1952年（昭和27年）11月15日：迫川駅に改称。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1910,
+   "ja": "迫川駅は由加駅として開業する",
+   "en": "Hazakawa Station opens as Yuga Station",
+   "quote": "1910年（明治43年）6月12日：宇野線開通と同時に、由加駅（ゆがえき）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "迫川駅に改称となる",
+   "en": "Hazakawa Station is renamed Hazakawa Station",
+   "quote": "1952年（昭和27年）11月15日：迫川駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1961,
+   "ja": "貨物の取り扱いを廃止する",
+   "en": "Freight handling is discontinued",
+   "quote": "8月21日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "荷物の取扱を廃止し、無人駅となる",
+   "en": "Parcel handling is discontinued and the station becomes unstaffed",
+   "quote": "5月1日：荷物の取扱を廃止。無人駅となり、駅前の商店に簡易委託化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "迫川駅は西日本旅客鉄道に承継される",
+   "en": "Hazakawa Station is taken over by JR West",
+   "quote": "国鉄分割民営化により西日本旅客鉄道（JR西日本）に承継。",
+   "source": "S1"
+  },
+  {
+   "year": 2002,
+   "ja": "自動券売機の使用が開始される",
+   "en": "Automatic ticket vending machines begin operation",
+   "quote": "自動券売機の使用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "簡易型ICカード改札が設置される",
+   "en": "Simple IC card gates are installed",
+   "quote": "よって、当駅も簡易型ICカード改札が設置された。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
  "dropped": [],

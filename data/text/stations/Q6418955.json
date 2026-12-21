@@ -3,8 +3,8 @@
  "name_ja": "気山駅",
  "town": "Q1349039",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -52,10 +52,56 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "気山駅は、福井県若狭町にある、西日本旅客鉄道（JR西日本）小浜線の駅である。周辺は田園地帯となっている。",
+  "en": "Kiyama Station is a station on the JR West Obama Line in Wakasa, Fukui Prefecture. The surrounding area is farmland.",
+  "quotes": [
+   "気山駅（きやまえき）は、福井県三方上中郡若狭町気山にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+   "田園地帯となっている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1961,
+   "ja": "気山駅が、日本国有鉄道小浜線の美浜駅 - 三方駅間に新設開業し、旅客営業のみとなる。",
+   "en": "Kiyama Station opens as a new station between Mihama Station and Mikata Station on the Japanese National Railways Obama Line, and it becomes passenger-only.",
+   "quote": "1961年（昭和36年）8月1日：日本国有鉄道（国鉄）小浜線の美浜駅 - 三方駅間に新設開業。旅客営業のみ。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、気山駅は西日本旅客鉄道の駅となる。",
+   "en": "Following the breakup and privatization of JNR, Kiyama Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "宇波西神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "駅西側には小規模な住宅街があり、そこから西へ進むと宇波西神社に至る。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "気山",
+   "reading": null,
+   "term_en": "",
+   "ja": "駅名の「気山」は、若狭町と美浜町とに跨っている地名である。",
+   "en": "The place name Kiyama in the station name spans Wakasa and Mihama.",
+   "quotes": [
+    "駅名の「気山」は、駅所在地の若狭町と、隣接する三方郡美浜町とに跨っている地名であり、元は気山村であったものが1889年の町村制施行時に現在の若狭町側（八村 → 三方町）と美浜町側（西郷村 → 南西郷村）とに分かれた経緯を持つ。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

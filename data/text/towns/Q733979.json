@@ -3,8 +3,8 @@
  "name_ja": "恵庭市",
  "name_en": "Eniwa",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -81,8 +81,62 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1906,
+   "ja": "漁村と島松村が合併して恵庭村となり、北海道二級町村制が施行される。",
+   "en": null,
+   "quote": "漁村と島松村を合わせて恵庭村とし、北海道二級町村制施行。",
+   "source": "S2"
+  },
+  {
+   "year": 1951,
+   "ja": "恵庭町として町制が施行される。",
+   "en": "Eniwa becomes a town under the town system.",
+   "quote": "町制施行し、恵庭町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1970,
+   "ja": "恵庭市として市制が施行され、千歳郡が消滅する。",
+   "en": "Eniwa becomes a city under the city system, and its district is abolished.",
+   "quote": "市制施行し、恵庭市となる。市民憲章制定。同時に千歳郡が消滅する。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1886年に山口県岩国・和木地方から集団移住65戸が漁川沿いに入植し、本格的な開拓が始まった。",
+   "en": "In 1886, 65 households from the Iwakuni and Waki areas of Yamaguchi Prefecture settled along the river, and full-scale development began.",
+   "quotes": [
+    "1886年（明治19年）に山口県岩国・和木地方から集団移住65戸が漁川沿いに入植して本格的な開拓が始まった。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1873年に中山久蔵が島松で水稲（赤毛種）の栽培に成功した。",
+   "en": "In 1873, a man named Nakayama succeeded in growing paddy rice (red-hair variety) in Shimamatsu.",
+   "quotes": [
+    "中山久蔵が島松で水稲（赤毛種）の栽培に成功。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1936年に村内で陸軍特別大演習が行われ、昭和天皇が行幸した。",
+   "en": "In 1936, the Army special grand maneuvers were held within the village, and Emperor Shōwa made an imperial visit.",
+   "quotes": [
+    "村内で陸軍特別大演習が行われた。",
+    "島松野外統監部が設けられ昭和天皇が行幸。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "A fishing village merges with Shimamatsu village to become Eniwa village, and the Hokkaido Second-Class Town and Village System is enforced."
+  }
+ ],
  "corrected": []
 }

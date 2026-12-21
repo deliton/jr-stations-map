@@ -3,8 +3,8 @@
  "name_ja": "神楽岡駅",
  "town": "Q200740",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -54,10 +54,75 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "神楽岡駅は、北海道旭川市神楽4条14丁目にある北海道旅客鉄道(JR北海道)富良野線の駅である。",
+  "en": "Kaguraoka Station is a station on the Furano Line of JR Hokkaido, located in Asahikawa City, Hokkaido.",
+  "quotes": [
+   "神楽岡駅（かぐらおかえき）は北海道旭川市神楽4条14丁目にある北海道旅客鉄道（JR北海道）富良野線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1958,
+   "ja": "正規の駅として開業し、旅客のみを取り扱う",
+   "en": "Becomes a regular station and handles passengers only.",
+   "quote": "1958年（昭和33年）3月25日：正規の駅として開業。旅客のみ取扱い。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、北海道旅客鉄道(JR北海道)の駅となる",
+   "en": "Becomes a station of JR Hokkaido following the division and privatization of JNR.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "上川神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "上川神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "神楽岡公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神楽岡公園"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1957,
+    "text": "富良野線に気動車が投入され、神楽岡仮乗降場として新設される",
+    "quote": "1957年（昭和32年）12月1日：富良野線に気動車を投入。併せて神楽岡仮乗降場として西神楽駅 - 旭川駅間に新設。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "glossary",
+   "reason": "no quote",
+   "item": {
+    "term": "仮乗降場",
+    "text": "",
+    "quotes": [],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

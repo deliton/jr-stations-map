@@ -3,8 +3,8 @@
  "name_ja": "塩入駅",
  "town": "Q1350204",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -72,10 +72,82 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "塩入駅は、香川県仲多度郡まんのう町帆山にある四国旅客鉄道（JR四国）土讃線の駅である。駅番号はD16。",
+  "en": "Shioiri Station is a station on the Dosan Line of JR Shikoku in Mannō, Kagawa Prefecture. Its station number is D16.",
+  "quotes": [
+   "塩入駅（しおいりえき）は、香川県仲多度郡まんのう町帆山にある四国旅客鉄道（JR四国）土讃線の駅である。",
+   "駅番号はD16。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1923,
+   "ja": "塩入駅が開業する",
+   "en": "Shioiri Station opens.",
+   "quote": "1923年（大正12年）5月21日：開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "塩入駅で小口扱い貨物の取り扱いを廃止する",
+   "en": "Shioiri Station stops handling small-lot freight.",
+   "quote": "6月1日：小口扱い貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "塩入駅が無人駅化（簡易委託駅化）され、手荷物及び小荷物の取り扱いを廃止する",
+   "en": "Shioiri Station becomes an unstaffed station (simplified contracted station) and stops handling baggage and small parcels.",
+   "quote": "10月1日：無人駅化（簡易委託駅化）。同時に手荷物及び小荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "塩入駅が国鉄の分割民営化により四国旅客鉄道の駅となる",
+   "en": "Shioiri Station becomes a station of JR Shikoku as a result of the JNR division and privatization.",
+   "quote": "1987年（昭和62年）4月1日：国鉄の分割民営化により四国旅客鉄道の駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "満濃池",
+   "reading": null,
+   "name_en": null,
+   "ja": "日本最大のため池である。",
+   "en": "It is the largest reservoir pond in Japan.",
+   "quotes": [
+    "満濃池 - 満濃池森林公園あり。日本最大のため池。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "神野寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神野寺 - 四国別格二十霊場17番"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "text not supported by quote",
+   "item": {
+    "term": "塩入温泉",
+    "text": "",
+    "quotes": [
+     "塩入温泉(スーパー銭湯) - 車で10分弱"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

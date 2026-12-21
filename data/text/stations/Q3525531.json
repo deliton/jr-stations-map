@@ -3,8 +3,8 @@
  "name_ja": "高野口駅",
  "town": "Q842098",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -153,10 +153,98 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "高野口駅は、和歌山県橋本市にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+  "en": "Kōyaguchi Station is a station on the Wakayama Line of JR West in Hashimoto, Wakayama Prefecture.",
+  "quotes": [
+   "高野口駅（こうやぐちえき）は、和歌山県橋本市高野口町名倉にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1901,
+   "ja": "紀和鉄道の駅として名倉駅が開業する",
+   "en": "Nakura Station opens as a station of Kiwa Railway.",
+   "quote": "1901年（明治34年）3月29日：紀和鉄道の橋本駅 - 妙寺駅間に名倉駅（なくらえき）として新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1904,
+   "ja": "関西鉄道の駅となる",
+   "en": "Kansai Railway makes it a station.",
+   "quote": "1904年（明治37年）8月27日：紀和鉄道の路線を関西鉄道が買収。同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "帝国鉄道庁の駅となる",
+   "en": "The Imperial Railway Agency makes it a station.",
+   "quote": "1907年（明治40年）10月1日：鉄道国有法により関西鉄道が国有化され、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "貨物の取り扱いを廃止する",
+   "en": "Freight handling is discontinued.",
+   "quote": "1971年（昭和46年）10月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物扱いを廃止する",
+   "en": "Parcel and luggage handling is discontinued.",
+   "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "西日本旅客鉄道の駅となる",
+   "en": "JR West makes it a station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "ICカード「ICOCA」が利用可能となる",
+   "en": "The ICOCA IC card becomes usable.",
+   "quote": "2020年（令和2年）3月14日：ICカード「ICOCA」が利用可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "駅業務がJR西日本交通サービスに移管される",
+   "en": "Station operations are transferred to a subsidiary of JR West.",
+   "quote": "2021年（令和3年）7月1日：駅業務がJR西日本メンテックからJR西日本交通サービスに移管された。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "終日無人化される",
+   "en": "The station becomes unstaffed all day.",
+   "quote": "2022年（令和4年）4月1日：終日無人化。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "集中豪雨で構内の盛り土が崩壊し、橋本駅－粉河駅間が不通となる",
+   "en": "Torrential rain collapses an embankment within the station grounds, and service between Hashimoto Station and Kokawa Station is suspended.",
+   "quote": "2023年（令和5年）6月2日：令和5年台風第2号の集中豪雨により構内で盛り土が崩壊、復旧工事のため橋本駅－粉河駅間が不通となった。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1903,
+    "text": "名倉駅から高野口駅に改称される",
+    "quote": "1903年（明治36年）1月1日：高野口駅に改称。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

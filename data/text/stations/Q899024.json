@@ -3,8 +3,8 @@
  "name_ja": "赤平駅",
  "town": "Q413804",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -214,10 +214,127 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": [],
+ "about": {
+  "ja": "赤平駅は、北海道赤平市にある根室本線の駅である。かつては急行「狩勝」の停車駅だった。",
+  "en": "Akabira Station is a station on the Nemuro Main Line in Akabira, Hokkaido. It was formerly a stop for the express train Karikachi.",
+  "quotes": [
+   "赤平駅（あかびらえき）は、北海道赤平市泉町1丁目にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）根室本線の駅である。",
+   "かつては急行「狩勝」の停車駅だった。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1913,
+   "ja": "国有鉄道の上赤平駅として開業する。",
+   "en": "Opens as Kami-Akabira Station of the national railways.",
+   "quote": "1913年（大正2年）11月10日：国有鉄道の上赤平駅（かみあかびらえき）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1942,
+   "ja": "駅舎が改築される。",
+   "en": "The station building is rebuilt.",
+   "quote": "10月21日：駅舎改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1943,
+   "ja": "駅名が赤平駅に改称される。",
+   "en": "The station is renamed Akabira Station.",
+   "quote": "6月15日：赤平駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "専用線発着を除く車扱貨物の取扱いが廃止される。",
+   "en": "Handling of wagon-load freight, except for private siding arrivals and departures, is discontinued.",
+   "quote": "2月1日：専用線発着を除く車扱貨物の取扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "当駅は業務委託駅となる。",
+   "en": "This station becomes a contracted-operations station.",
+   "quote": "3月31日：業務委託駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "荷物の取扱いが廃止される。",
+   "en": "Handling of parcels is discontinued.",
+   "quote": "1985年（昭和60年）3月14日：荷物の取扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR北海道とJR貨物の駅となる。",
+   "en": "Following the division and privatization of JNR, the station becomes a station of JR Hokkaido and JR Freight.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道・日本貨物鉄道（JR貨物）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "JR貨物の駅としての当駅が廃止される。",
+   "en": "This station's status as a JR Freight station is discontinued.",
+   "quote": "4月1日：JR貨物の駅としては当駅が廃止される。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "みどりの窓口の営業が終了し、簡易委託駅となる。",
+   "en": "The staffed ticket counter closes, and the station becomes a simplified contracted station.",
+   "quote": "2016年（平成28年）3月25日：みどりの窓口の営業を終了。翌日より簡易委託駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "赤平公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "赤平公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "赤平山スキー場",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "赤平山スキー場"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "赤平3山",
+   "reading": null,
+   "term_en": "Three Akabira coal mines",
+   "ja": "昭和電工の豊里、北炭の赤間、住友の赤平の各炭鉱を指す。",
+   "en": "Refers to the Showa Denko mine, the Akama mine of a coal company, and the Sumitomo mine at Akabira.",
+   "quotes": [
+    "その中で赤平3山と呼ばれてきたのが、昭和電工の豊里、北炭の赤間、住友の赤平の各炭鉱で、当駅西側に豊里、中央及び空知川対岸に北炭赤間、当駅東側に住友赤平と市街を3分していた。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "same text as another item",
+   "item": {
+    "year": 1999,
+    "text": "駅舎が改築される。",
+    "quote": "1999年（平成11年）10月17日：駅舎改築。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

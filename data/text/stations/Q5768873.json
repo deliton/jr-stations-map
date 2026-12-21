@@ -3,8 +3,8 @@
  "name_ja": "平岸駅",
  "town": "Q413804",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -143,10 +143,73 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "平岸駅は、北海道赤平市にある北海道旅客鉄道（JR北海道）根室本線の駅である。平岸駅は、1913年11月10日に国有鉄道の駅として開業した。",
+  "en": "Hiragishi Station is a station on the Nemuro Main Line of JR Hokkaido in Akabira, Hokkaido. Hiragishi Station opened as a station of the national railway on 10 November 1913.",
+  "quotes": [
+   "平岸駅（ひらぎしえき）は、北海道赤平市平岸仲町1丁目にある北海道旅客鉄道（JR北海道）根室本線の駅である。",
+   "1913年（大正2年）11月10日：国有鉄道の駅として開業。一般駅。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1913,
+   "ja": "平岸駅が国有鉄道の駅として開業する",
+   "en": "Hiragishi Station opens as a national railway station.",
+   "quote": "1913年（大正2年）11月10日：国有鉄道の駅として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1943,
+   "ja": "豊田炭礦及び大谷沢炭礦が閉山となる",
+   "en": "The Toyoda and other coal mines close.",
+   "quote": "5月：「中小炭鉱整備令」により豊田炭礦及び大谷沢炭礦閉山。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "三菱鉱業系の北菱産業が平岸炭礦を開坑する",
+   "en": "A company in the Mitsubishi Mining group opens Hiragishi Coal Mine.",
+   "quote": "1952年（昭和27年）1月12日：三菱鉱業系の北菱産業平岸炭礦開坑。駅裏に選炭場及び積込み設備を設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1976,
+   "ja": "平岸駅で貨物取扱いが廃止となる",
+   "en": "Freight handling ends at Hiragishi Station.",
+   "quote": "1976年（昭和51年）2月1日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "平岸駅で荷物取扱いが廃止され、駅員無配置駅となる",
+   "en": "Parcel handling ends at Hiragishi Station, which becomes an unstaffed station.",
+   "quote": "1982年（昭和57年）5月30日：荷物取扱い廃止。同時に駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "平岸駅が国鉄分割民営化により北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "Hiragishi Station becomes a station of JR Hokkaido when the national railway is split up and privatized.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "text not supported by quote",
+   "item": {
+    "term": "ピラケㇱ",
+    "text": "「ピラケㇱ」はアイヌ語で、崖・の末端を意味する。",
+    "quotes": [
+     "アイヌ語の「ピラケㇱ（pira-kes）」（崖・の末端）に由来する。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

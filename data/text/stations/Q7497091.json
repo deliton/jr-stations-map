@@ -3,8 +3,8 @@
  "name_ja": "新平野駅",
  "town": "Q41773",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -82,8 +82,50 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "新平野駅は、福井県小浜市にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+  "en": "Shin-Hirano Station is a station on the Obama Line of JR West (West Japan Railway Company) in Obama, Fukui Prefecture.",
+  "quotes": [
+   "新平野駅（しんひらのえき）は、福井県小浜市平野にある、西日本旅客鉄道（JR西日本）小浜線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1918,
+   "ja": "鉄道院小浜線の十村駅 - 小浜駅間の延伸により開業し、旅客及び貨物の取扱を開始する",
+   "en": "The Railway Agency's Obama Line opens with the extension between Tomura Station and Obama Station, and begins handling passengers and freight.",
+   "quote": "1918年（大正7年）11月10日：鉄道院小浜線の十村駅 - 小浜駅間延伸により開業。旅客及び貨物の取扱を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1961,
+   "ja": "貨物の取扱を廃止する",
+   "en": "Freight handling is discontinued.",
+   "quote": "1961年（昭和36年）3月1日：貨物の取扱を廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1973,
+   "ja": "荷物扱いを廃止し、無人化されるとともに列車交換設備が撤去される",
+   "en": "Parcel handling is discontinued, the station becomes unstaffed, and the train passing facilities are removed.",
+   "quote": "1973年（昭和48年）3月15日：荷物扱い廃止。無人化。列車交換設備を撤去。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道の駅となる",
+   "en": "With the breakup and privatization of JNR, the station becomes a station of JR West.",
+   "quote": "4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "駅舎が改築される",
+   "en": "The station building is rebuilt.",
+   "quote": "11月：駅舎改築。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
  "dropped": [],

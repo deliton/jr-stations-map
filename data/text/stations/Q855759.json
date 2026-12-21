@@ -3,8 +3,8 @@
  "name_ja": "徳庵駅",
  "town": "Q243863",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -222,10 +222,125 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "徳庵駅は、大阪府東大阪市にあり、西日本旅客鉄道（JR西日本）と日本貨物鉄道（JR貨物）の片町線（学研都市線）の駅である。駅のすぐ西側の商店街は大阪市鶴見区に位置し、駅名もその同区の地名に由来する。",
+  "en": "Tokuan Station is in Higashiōsaka, Osaka Prefecture, and is a station on the Katamachi Line (Gakkentoshi Line), operated by JR West and JR Freight. The shopping street just west of the station is located in Tsurumi Ward, Osaka, and the station name also derives from the name of that ward's district.",
+  "quotes": [
+   "徳庵駅（とくあんえき）は、大阪府東大阪市稲田上町1丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）片町線（学研都市線）の駅である。",
+   "駅のすぐ西側の商店街（道路の西側）は大阪市鶴見区であり、駅名も同区の地名に由来する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1895,
+   "ja": "浪速鉄道の四条畷駅 - 片町駅間の開通と同時に開業する。",
+   "en": "Opens at the same time as the section of a former railway company's line between Shijōnawate Station and another station.",
+   "quote": "1895年（明治28年）8月22日：浪速鉄道の四条畷駅 - 片町駅間開通と同時に開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1897,
+   "ja": "関西鉄道に路線が譲渡され、当駅も同社へ移管される。",
+   "en": "The line is transferred to the Kansai Railway, and this station is also transferred to that company.",
+   "quote": "1897年（明治30年）2月9日：浪速鉄道が関西鉄道に路線譲渡。当駅も同社へ移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道が国有化され、官営鉄道の駅となる。",
+   "en": "The Kansai Railway is nationalized, and the station becomes a station of the state-run railway.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道が国有化。官営鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1981,
+   "ja": "駅舎が橋上化される。",
+   "en": "The station building is moved onto an elevated concourse.",
+   "quote": "1981年（昭和56年）：駅舎を橋上化。従前より有った跨線橋を改修した物で、西口は大阪市鶴見区、東口は東大阪市が、設置費用を負担した。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道（JR西日本）と日本貨物鉄道（JR貨物）に承継される。",
+   "en": "Following the JNR breakup and privatization, the station is taken over by JR West and JR Freight.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）、日本貨物鉄道（JR貨物）に承継。",
+   "source": "S1"
+  },
+  {
+   "year": 1992,
+   "ja": "みどりの窓口の営業が開始される。",
+   "en": "The Green Window ticket office begins operation.",
+   "quote": "1992年（平成4年）11月1日：みどりの窓口営業開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "Jスルーが導入される。",
+   "en": "J-Through is introduced.",
+   "quote": "1997年（平成9年）3月8日：Jスルーを導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICOCAのサービスが供用開始される。",
+   "en": "ICOCA service begins operation.",
+   "quote": "2003年（平成15年）11月1日：ICOCAのサービス供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2011,
+   "ja": "エレベーターと多目的トイレの使用が開始される。",
+   "en": "Elevators and a multipurpose restroom begin use.",
+   "quote": "3月26日：エレベーター・多目的トイレが使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "駅ナンバリングが導入され、使用が開始される。",
+   "en": "Station numbering is introduced and begins use.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "みどりの窓口の営業が終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "11月30日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "みどりの券売機プラスの営業が開始される。",
+   "en": "The Green Ticket Machine Plus begins operation.",
+   "quote": "12月1日：みどりの券売機プラスの営業を開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "今津比枝神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "今津比枝神社"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "over the limit",
+   "item": {
+    "year": 2022,
+    "text": "東出口にエレベーター設置工事と天井の耐震化工事が始まる。",
+    "quote": "2022年（令和4年）：東出口にエレベーター設置工事、天井の耐震化工事を開始。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "栗山駅",
  "town": null,
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -234,9 +234,135 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "栗山駅は、北海道栗山町にあるJR北海道室蘭本線の駅である。かつては夕張鉄道線との乗り換え駅であり、急行「夕張」の停車駅であった。",
+  "en": "Kuriyama Station is a station on the JR Hokkaido Muroran Main Line in Kuriyama, Hokkaido. It was formerly a junction with the line of a former private railway and a stop for an express train.",
+  "quotes": [
+   "栗山駅（くりやまえき）は、北海道夕張郡栗山町錦4丁目にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "かつては当駅で交わる夕張鉄道線との乗り換え駅であり、急行「夕張」の停車駅であった。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1893,
+   "ja": "栗山駅が北海道炭礦鉄道の駅として開業する。",
+   "en": "Kuriyama Station opens as a station of the Hokkaido Colliery and Railway.",
+   "quote": "1893年（明治26年）7月1日：北海道炭礦鉄道の駅として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1901,
+   "ja": "栗山駅の駅舎が焼失する。",
+   "en": "The station building of Kuriyama Station burns down.",
+   "quote": "1月12日：駅舎焼失。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "栗山駅は北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管される。",
+   "en": "Kuriyama Station is transferred to the government railway as the Hokkaido Colliery and Railway's lines are nationalized.",
+   "quote": "1906年（明治39年）10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1926,
+   "ja": "夕張鉄道の新夕張開業により、栗山駅は接続駅となる。",
+   "en": "With the opening of Shin-Yūbari on a former private railway, Kuriyama Station becomes a junction station.",
+   "quote": "1926年（大正15年）10月14日：夕張鉄道が当駅から新夕張（後の夕張本町）を開業し接続駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1934,
+   "ja": "栗山駅の駅舎が改築され、同日落成する。",
+   "en": "The station building of Kuriyama Station is rebuilt and completed on the same day.",
+   "quote": "1934年（昭和9年）12月19日：駅舎を改築し同日落成。",
+   "source": "S1"
+  },
+  {
+   "year": 1974,
+   "ja": "夕張鉄道線が栗山駅で旅客営業を休止する。",
+   "en": "The line of the former private railway suspends passenger service at Kuriyama Station.",
+   "quote": "1974年（昭和49年）4月1日：夕張鉄道線が野幌 - 当駅で旅客営業を休止する。また同日に同線が北海道炭礦汽船に譲渡される。",
+   "source": "S1"
+  },
+  {
+   "year": 1975,
+   "ja": "夕張鉄道線の廃止により、栗山駅は接続駅としての役目を終える。",
+   "en": "With the abolition of that line, Kuriyama Station ends its role as a junction station.",
+   "quote": "1975年（昭和50年）4月1日：夕張鉄道線野幌 - 鹿ノ谷間が正式に廃止となり、接続駅としての役目を終える。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "栗山駅でコンテナ取扱いが廃止となる。",
+   "en": "Container handling is abolished at Kuriyama Station.",
+   "quote": "1982年（昭和57年）11月15日：コンテナ取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "栗山駅で貨物・荷物取扱いが廃止となる。",
+   "en": "Freight and parcel handling is abolished at Kuriyama Station.",
+   "quote": "2月1日：貨物・荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "栗山駅が簡易委託駅となる。",
+   "en": "Kuriyama Station becomes a simplified entrusted station.",
+   "quote": "4月1日：簡易委託駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "栗山駅は国鉄分割民営化によりJR北海道に継承される。",
+   "en": "Kuriyama Station is succeeded by JR Hokkaido through the JNR breakup and privatization.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 2000,
+   "ja": "くりやまカルチャープラザEkiと合築の新駅舎が竣工する。",
+   "en": "A new station building combined with Kuriyama Culture Plaza Eki is completed.",
+   "quote": "2000年（平成12年）12月：くりやまカルチャープラザEkiと合築の新駅舎が竣工。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "栗山公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "夕張鉄道21号機が静態保存・展示されている公園である。",
+   "en": "A park where a No. 21 locomotive of the former private railway is preserved and displayed as a static exhibit.",
+   "quotes": [
+    "栗山公園 - 敷地内に9600形蒸気機関車と同型機である夕張鉄道21号機が静態保存・展示されている。夕張鉄道の自社発注車輌である。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "坂本九思い出記念館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "坂本九思い出記念館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "栗山町スキー場",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "栗山町スキー場"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

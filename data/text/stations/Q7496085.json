@@ -3,8 +3,8 @@
  "name_ja": "志文駅",
  "town": "Q693264",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -163,10 +163,94 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "志文駅は、北海道岩見沢市にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。かつては万字線の分岐駅であった。",
+  "en": "Shibun Station is a station on the Muroran Main Line of JR Hokkaido, located in Iwamizawa, Hokkaido. It was once a junction for a branch line.",
+  "quotes": [
+   "志文駅（しぶんえき）は、北海道岩見沢市志文本町（ほんちょう）1条4丁目にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "かつては万字線の分岐駅であった。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1902,
+   "ja": "北海道炭礦鉄道の貨物駅として志文駅が開業する",
+   "en": "Shibun Station opens as a freight station of the Hokkaido Colliery and Railway Company",
+   "quote": "1902年（明治35年）8月1日：北海道炭礦鉄道の貨物駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1903,
+   "ja": "志文駅で旅客・荷物の取扱いが開始される",
+   "en": "Shibun Station begins handling passengers and parcels",
+   "quote": "1903年（明治36年）4月21日：旅客・荷物取扱い開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "北海道炭礦鉄道の国有化により、志文駅は官設鉄道に移管される",
+   "en": "Following the nationalization of the Hokkaido Colliery and Railway Company, Shibun Station is transferred to the government railway",
+   "quote": "1906年（明治39年）10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1962,
+   "ja": "志文駅の貨物取扱いが廃止となる",
+   "en": "Shibun Station stops handling freight",
+   "quote": "1962年（昭和37年）1月15日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "志文駅が業務委託駅となる",
+   "en": "Shibun Station becomes a station with outsourced operations",
+   "quote": "1980年（昭和55年）5月15日：業務委託駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "志文駅の荷物取扱いが廃止となる",
+   "en": "Shibun Station stops handling parcels",
+   "quote": "2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "志文駅が駅員無配置駅となる",
+   "en": "Shibun Station becomes an unstaffed station",
+   "quote": "3月31日：駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、志文駅はJR北海道に継承される",
+   "en": "With the privatization and division of JNR, Shibun Station is inherited by JR Hokkaido",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1988,
+   "ja": "志文駅の現在の駅舎が竣工する",
+   "en": "The current station building of Shibun Station is completed",
+   "quote": "1988年（昭和63年）：現在の駅舎が竣工する。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "text not supported by quote",
+   "item": {
+    "term": "スプンペッ",
+    "text": "アイヌ語で、ウグイ・川を意味する語である。",
+    "quotes": [
+     "アイヌ語の「スプンペッ（supun-pet）」（ウグイ・川）から。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

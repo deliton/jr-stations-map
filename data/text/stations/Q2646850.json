@@ -3,8 +3,8 @@
  "name_ja": "田井ノ瀬駅",
  "town": "Q200747",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -174,9 +174,103 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "田井ノ瀬駅は、和歌山県和歌山市にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。かつては、ほとんどの列車が南海本線の和歌山市駅へ直通運転を行っていたが、1974年にこのルートは廃止された。",
+  "en": "Tainose Station is a station on the Wakayama Line of JR West in Wakayama, Wakayama Prefecture. Formerly, most trains ran directly through to Wakayamashi Station on a private railway's main line, but this route was discontinued in 1974.",
+  "quotes": [
+   "田井ノ瀬駅（たいのせえき）は、和歌山県和歌山市岩橋（いわせ）にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+   "かつては、阪和線の紀伊中ノ島駅を経由して紀和駅（旧・和歌山駅）に入り、南海本線の和歌山市駅へと、ほとんどの列車が直通運転を行っていたが、1974年に、このルートは廃止された。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "紀和鉄道の駅として岩橋駅が設置される",
+   "en": "An earlier-named station is set up as a station of the Kiwa Railway.",
+   "quote": "1898年（明治31年）5月4日：紀和鉄道の和歌山駅（現・紀和駅） - 船戸仮駅間開業時に岩橋駅として設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1899,
+   "ja": "駅名が田井ノ瀬駅に改称される",
+   "en": "The station is renamed Tainose Station.",
+   "quote": "1899年（明治32年）1月15日：田井ノ瀬駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1904,
+   "ja": "関西鉄道が紀和鉄道の路線を買収し、この駅は同社の駅となる",
+   "en": "The Kansai Railway acquires the Kiwa Railway's line, and this station becomes a station of that company.",
+   "quote": "1904年（明治37年）8月27日：紀和鉄道の路線を関西鉄道が買収し、同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道が国有化され、この駅は帝国鉄道庁の駅となる",
+   "en": "The Kansai Railway is nationalized, and this station becomes a station of the Imperial Railways Agency.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道が鉄道国有法により国有化され、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1963,
+   "ja": "貨物取扱が廃止される",
+   "en": "Freight handling is discontinued.",
+   "quote": "1963年（昭和38年）4月1日：貨物取扱廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "荷物扱いが廃止され、無人駅となる",
+   "en": "Parcel handling is discontinued, and the station becomes unstaffed.",
+   "quote": "1971年（昭和46年）4月26日：荷物扱い廃止。無人駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、この駅は西日本旅客鉄道の駅となる",
+   "en": "Through the breakup and privatization of JNR, this station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "ICカード「ICOCA」が利用可能となる",
+   "en": "The IC card ICOCA becomes usable.",
+   "quote": "2020年（令和2年）3月14日：ICカード「ICOCA」が利用可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "跨線橋が閉鎖され、2番のりばに待合所と出入口が完成し使用を開始する",
+   "en": "The footbridge over the tracks is closed, and a waiting room and entrance on Platform 2 are completed and begin service.",
+   "quote": "2021年（令和3年）6月7日：跨線橋閉鎖（7月までに撤去）。2番のりばに待合所と出入口が完成し、使用を開始する。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "紀伊風土記の丘",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "紀伊風土記の丘（徒歩25分）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "紀の川第2緑地",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "紀の川第2緑地"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

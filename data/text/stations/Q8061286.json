@@ -3,8 +3,8 @@
  "name_ja": "由仁駅",
  "town": "Q1355570",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -153,10 +153,136 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "由仁駅は、北海道夕張郡由仁町本町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。かつては急行「夕張」の停車駅だった。",
+  "en": "Yuni Station is a station on the Muroran Main Line of JR Hokkaido, located in Honchō, Yuni, Hokkaido. It was once a stop for an express train.",
+  "quotes": [
+   "由仁駅（ゆにえき）は、北海道夕張郡由仁町本町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "かつては急行「夕張」の停車駅だった。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1892,
+   "ja": "由仁駅は、北海道炭礦鉄道の室蘭駅（現・東室蘭駅）- 岩見沢駅間の開通に伴い開業する",
+   "en": "Yuni Station opens with the opening of the line between Muroran Station (now Higashi-Muroran Station) and Iwamizawa Station of the Hokkaido Colliery and Railway Company.",
+   "quote": "1892年（明治25年）8月1日：北海道炭礦鉄道室蘭駅（現・東室蘭駅） - 岩見沢駅間開通に伴い開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1895,
+   "ja": "由仁駅で公衆電報の取扱いが開始される",
+   "en": "Yuni Station starts handling public telegrams.",
+   "quote": "1895年（明治28年）8月：公衆電報取扱開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "由仁駅は、北海道炭礦鉄道の鉄道路線国有化により官設鉄道に移管され、北海道線の駅となる",
+   "en": "Yuni Station is transferred to the government railway as part of the nationalization of the Hokkaido Colliery and Railway Company's lines and becomes a station on the Hokkaido Line.",
+   "quote": "1906年（明治39年）10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管。北海道線となる。それに伴い同線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1928,
+   "ja": "由仁駅の駅舎が改築される",
+   "en": "The station building of Yuni Station is rebuilt.",
+   "quote": "1928年（昭和3年）：駅舎を改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1936,
+   "ja": "由仁駅発札幌駅着で、昭和天皇乗車のお召し列車が運行される",
+   "en": "An imperial train carrying Emperor Shōwa runs from Yuni Station to Sapporo Station.",
+   "quote": "1936年（昭和11年）10月3日 - 沿線で陸軍特別大演習が行われる。昭和天皇乗車のお召し列車が由仁駅発 - 札幌駅着で運行。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "由仁駅の駅舎北側に人道跨線橋が竣工する",
+   "en": "A pedestrian overbridge on the north side of the station building of Yuni Station is completed.",
+   "quote": "1971年（昭和46年）12月：駅舎北側に人道跨線橋竣工。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "由仁駅で貨物の取扱いが廃止され、業務委託駅となる",
+   "en": "Freight handling ends at Yuni Station, and it becomes a station operated under contract.",
+   "quote": "1980年（昭和55年）5月15日：貨物取扱い廃止。業務委託駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "由仁駅で荷物の取扱いが廃止される",
+   "en": "Parcel handling ends at Yuni Station.",
+   "quote": "2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "由仁駅は駅員無配置駅となる",
+   "en": "Yuni Station becomes an unstaffed station.",
+   "quote": "3月31日：駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "由仁駅は国鉄分割民営化によりJR北海道に継承される",
+   "en": "Yuni Station is inherited by JR Hokkaido with the division and privatization of JNR.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 2006,
+   "ja": "由仁駅の駅舎が解体される",
+   "en": "The station building of Yuni Station is demolished.",
+   "quote": "2006年（平成18年）8月：駅舎解体。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "旧駅舎跡に由仁町ふれあい交流館がオープンする",
+   "en": "A town exchange center opens on the site of the former station building.",
+   "quote": "2007年（平成19年）：旧駅舎跡に由仁町ふれあい交流館オープン。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "伏見台公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "伏見台公園 - 駅から南西に約2 km。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "馬追温泉",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "馬追温泉 - 駅から北西に約3 km。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "no quote",
+   "item": {
+    "term": "お召し列車",
+    "text": "",
+    "quotes": [],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

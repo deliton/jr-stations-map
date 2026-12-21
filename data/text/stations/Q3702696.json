@@ -3,8 +3,8 @@
  "name_ja": "帯解駅",
  "town": "Q169134",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -163,9 +163,128 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "帯解駅は、奈良県奈良市にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。駅の近くには安産祈願の帯解寺がある。",
+  "en": "Obitoke Station is a station of JR West on the Sakurai Line, which also has a local nickname, in Nara, Nara Prefecture. Near the station is a temple for prayers for safe childbirth.",
+  "quotes": [
+   "帯解駅（おびとけえき）は、奈良県奈良市今市町にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+   "安産祈願の帯解寺がすぐ。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "奈良鉄道が京終駅 - 桜井駅間の開業に合わせて設置される",
+   "en": "Is set up for the opening of the Kyōbate Station to Sakurai Station section by a former railway company",
+   "quote": "1898年（明治31年）5月11日：奈良鉄道が京終駅 - 桜井駅間で開業した際に設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1905,
+   "ja": "関西鉄道が奈良鉄道を合併し、同社の駅となる",
+   "en": "Kansai Railway absorbs that former railway company and the station becomes one of its stations",
+   "quote": "1905年（明治38年）2月7日：関西鉄道が奈良鉄道を合併。同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "国有化され、帝国鉄道庁の駅となる",
+   "en": "Is nationalized and becomes a station of the Imperial Railway Agency",
+   "quote": "1907年（明治40年）10月1日：国有化され、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "貨物の取り扱いを廃止する",
+   "en": "Stops handling freight",
+   "quote": "1970年（昭和45年）10月15日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物扱いを廃止する",
+   "en": "Stops handling parcels and luggage",
+   "quote": "2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "桜井線CTC化に伴い駅員が無配置となる",
+   "en": "Becomes unstaffed with the centralized traffic control (CTC) conversion of the Sakurai Line",
+   "quote": "10月20日：桜井線CTC化に伴い駅員無配置化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "With the division and privatization of JNR, becomes a station of JR West",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "ICカード「ICOCA」の利用が可能となる",
+   "en": "Becomes usable with the IC card ICOCA",
+   "quote": "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "駅舎が奈良市に無償譲渡される",
+   "en": "The station building is transferred free of charge to the city of Nara",
+   "quote": "2021年（令和3年）：駅舎が奈良市に無償譲渡。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "開業時からの駅舎が登録有形文化財となる",
+   "en": "The station building from its opening is registered as a Registered Tangible Cultural Property",
+   "quote": "2022年（令和4年）6月29日：開業時からの駅舎が登録有形文化財となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "駅舎の耐震補強・復元工事に着手する",
+   "en": "Begins earthquake-resistance reinforcement and restoration work on the station building",
+   "quote": "2026年（令和8年）：駅舎の耐震補強・復元工事着手。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "帯解寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "安産祈願の寺である。",
+   "en": "A temple for prayers for safe childbirth.",
+   "quotes": [
+    "安産祈願の帯解寺がすぐ。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "ベンショ塚古墳",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "ベンショ塚古墳"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "龍象寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "龍象寺"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

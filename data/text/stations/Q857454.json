@@ -3,8 +3,8 @@
  "name_ja": "紀伊中ノ島駅",
  "town": "Q200747",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -263,8 +263,100 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "紀伊中ノ島駅は、和歌山県和歌山市にある西日本旅客鉄道（JR西日本）阪和線の駅である。1932年に阪和電気鉄道の中間駅として開業した。",
+  "en": "Kii-Nakanoshima Station is a station on the Hanwa Line in Wakayama, Wakayama Prefecture, operated by JR West. It opened in 1932 as an intermediate station of a former private railway company.",
+  "quotes": [
+   "紀伊中ノ島駅（きいなかのしまえき）は、和歌山県和歌山市中之島にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "大阪と和歌山を高速に結ぶことを目的として建設された阪和電気鉄道の中間駅として1932年（昭和7年）1月1日に開業した（開業から1936年までは阪和中之島駅）。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1932,
+   "ja": "阪和電気鉄道の駅として中之島駅が開業する",
+   "en": "Nakanoshima Station opens as a station of a former private railway company",
+   "quote": "1月1日：阪和電気鉄道の六十谷駅 - 阪和東和歌山駅（現在の和歌山駅）間に中之島駅（なかのしまえき）として新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1935,
+   "ja": "鉄道省の紀伊中ノ島駅が開業する",
+   "en": "Kii-Nakanoshima Station opens as a station of the Railway Ministry",
+   "quote": "鉄道省和歌山線の紀伊中ノ島駅開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1936,
+   "ja": "阪和電気鉄道の駅が紀伊中ノ島駅に改称され、駅舎が撤去される",
+   "en": "The private railway company's station is renamed Kii-Nakanoshima Station, and its station building is removed",
+   "quote": "9月25日：阪和電気鉄道の駅が紀伊中ノ島駅に改称、阪和電気鉄道側の駅舎を撤去。",
+   "source": "S1"
+  },
+  {
+   "year": 1936,
+   "ja": "鉄道省と阪和電気鉄道の駅が共同使用となる",
+   "en": "The Railway Ministry and the private railway company's station come to share use",
+   "quote": "6月10日：鉄道省（国有鉄道）と阪和電気鉄道の駅が共同使用となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1940,
+   "ja": "阪和電鉄が南海鉄道に吸収合併され、南海山手線の駅となる",
+   "en": "The former private railway company is absorbed by Nankai Railway and becomes a station on one of its lines",
+   "quote": "1940年（昭和15年）12月1日：阪和電鉄が南海鉄道に吸収合併され、南海山手線と鉄道省和歌山線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "南海山手線が国有化され、阪和線所属となる",
+   "en": "One of Nankai Railway's lines is nationalized and becomes part of the Hanwa Line",
+   "quote": "1944年（昭和19年）5月1日：南海山手線が戦時買収により国有化され、運輸通信省（国鉄）阪和線所属となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "当駅の所属線が和歌山線から阪和線に変更される",
+   "en": "The station's line changes from the Wakayama Line to the Hanwa Line",
+   "quote": "1972年（昭和47年）3月15日：和歌山線の経路変更に伴い、当駅の所属線が和歌山線から阪和線に変更。",
+   "source": "S1"
+  },
+  {
+   "year": 1974,
+   "ja": "和歌山線の田井ノ瀬・紀和間が廃止され、阪和線のみの駅となる",
+   "en": "The Wakayama Line section between Tainose and Kiwa is abolished, and the station is served only by the Hanwa Line",
+   "quote": "1974年（昭和49年）10月1日：和歌山線の田井ノ瀬 - 紀伊中ノ島 - 紀和間が廃止。阪和線のみの駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1975,
+   "ja": "荷物の取り扱いが廃止される",
+   "en": "Parcel and luggage handling is discontinued",
+   "quote": "1975年（昭和50年）5月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "無人駅となる",
+   "en": "The station becomes unstaffed",
+   "quote": "1985年（昭和60年）3月14日：無人駅化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "西日本旅客鉄道の駅となる",
+   "en": "The station becomes a station of JR West",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1993,
+   "ja": "ラッシュ時の快速停車が廃止される",
+   "en": "Rush-hour rapid train stops are discontinued",
+   "quote": "3月18日：ラッシュ時の快速停車が廃止される。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
  "dropped": [],

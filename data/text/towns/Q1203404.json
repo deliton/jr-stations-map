@@ -3,8 +3,8 @@
  "name_ja": "笠置町",
  "name_en": "Kasagi",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -53,8 +53,60 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "相楽郡の笠置村、切山村、有市村、飛鳥路村が合併し、笠置村が誕生する。",
+   "en": null,
+   "quote": "1889年（明治22年）4月1日 - 相楽郡笠置村・切山村・有市村・飛鳥路村が合併し、笠置村が誕生。",
+   "source": "S2"
+  },
+  {
+   "year": 1934,
+   "ja": "笠置町が町制を施行する。",
+   "en": null,
+   "quote": "1934年（昭和9年）1月1日 - 町制施行。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "古くから木津川の水運の要衝として発達していた。奈良の東大寺の造営では、木材を切り出して木津川の水運を使って運んだ。",
+   "en": null,
+   "quotes": [
+    "笠置町一帯は奈良の東大寺の造営に際し、木材を切り出して木津川の水運を使って運んだ事など古くから水運の要衝として発達していた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1331年の元弘の乱では、笠置寺が後醍醐天皇の行在所となり、兵火にあって大半の建物が焼失した。",
+   "en": null,
+   "quotes": [
+    "南北朝の動乱時の元弘の乱（1331年）には後醍醐天皇の行在所となり、兵火にあって大半の建物が焼失した。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "English left out: highlights count differs",
+   "item": {
+    "about": "",
+    "timeline": [
+     "Kasagi Village forms when Kasagi and three other villages merge.",
+     "Kasagi Town gains town status."
+    ],
+    "places": [],
+    "glossary": [],
+    "highlights": [
+     "It had developed since ancient times as a key hub for river transport in the area.",
+     "Timber for the construction of a major temple in Nara was cut and transported by river.",
+     "In the Genkō War of 1331, a temple in Kasagi became the temporary residence of the emperor, and fire destroyed most of its buildings."
+    ],
+    "romanized": []
+   }
+  }
+ ],
  "corrected": []
 }

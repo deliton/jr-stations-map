@@ -3,8 +3,8 @@
  "name_ja": "早来駅",
  "town": "Q1354084",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -175,10 +175,115 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "早来駅は、北海道勇払郡安平町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。\nかつては早来鉄道の分岐駅で、現在もあつまバスとしてバス運行がされる同区間との接続駅である。",
+  "en": "Hayakita Station is a station on the Muroran Main Line of JR Hokkaido in Abira, Hokkaido. It was once a junction station of a former local railway, and it is still linked to the same section, which now runs as a bus service.",
+  "quotes": [
+   "早来駅（はやきたえき）は、北海道（胆振総合振興局）勇払郡安平町早来大町にある北海道旅客鉄道（JR北海道）室蘭本線の駅。事務管理コードは▲130328。",
+   "かつては早来鉄道の分岐駅で、現在もあつまバスとしてバス運行がされる同区間との接続駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1894,
+   "ja": "北海道炭礦鉄道室蘭線の苫小牧駅 - 追分駅間に新設開業する。",
+   "en": "The Tomakomai–Oiwake section of the Muroran Line, run by the Hokkaido Colliery and Railway Company, opens as a new line.",
+   "quote": "1894年（明治27年）8月1日：北海道炭礦鉄道室蘭線の苫小牧駅 - 追分駅間に新設開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管される。",
+   "en": "Following the nationalization of the Hokkaido Colliery and Railway Company's lines, the line is transferred to the government railway.",
+   "quote": "1906年（明治39年）10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "線路名を室蘭本線に制定され、同線の駅となる。",
+   "en": "The line is named the Muroran Main Line, and the station becomes a station on that line.",
+   "quote": "1909年（明治42年）10月12日：線路名を室蘭本線に制定、それに伴い同線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1922,
+   "ja": "早来軌道（後の早来鉄道、現・あつまバス）の早来駅－知決辺駅（後の厚真駅）間が開通する。",
+   "en": "A local tramway company's line between Hayakita Station and the next station, which was later renamed, opens.",
+   "quote": "1922年（大正11年）1月18日：早来軌道（後の早来鉄道、現・あつまバス）早来駅－知決辺駅（後の厚真駅）間開通（後に幌内駅まで延伸開通）。",
+   "source": "S1"
+  },
+  {
+   "year": 1951,
+   "ja": "早来鉄道線の全線廃止が許可され、バスに転換される。",
+   "en": "Abandonment of the entire former railway line is approved, and it is converted to bus service.",
+   "quote": "1951年（昭和26年）3月27日：早来鉄道線が全線廃止許可（早来駅 - 厚真駅間）。バスに転換。",
+   "source": "S1"
+  },
+  {
+   "year": 1979,
+   "ja": "構内で貨物列車の脱線事故が起きる。",
+   "en": "A freight train derails within the station yard.",
+   "quote": "1979年（昭和54年）8月20日：構内で貨物列車の脱線事故。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "貨物取扱いが廃止され、業務委託駅となる。",
+   "en": "Freight handling ends, and the station becomes a contracted-out station.",
+   "quote": "1980年（昭和55年）5月15日：貨物取扱い廃止。業務委託駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1981,
+   "ja": "室蘭本線岩見沢駅 - 沼ノ端駅間のCTC化に伴い、追分駅の被管理駅となる。",
+   "en": "With centralized traffic control (CTC) introduced between Iwamizawa Station and Numanohata Station on the Muroran Main Line, the station becomes managed from Oiwake Station.",
+   "quote": "1981年（昭和56年）11月2日：室蘭本線岩見沢駅 - 沼ノ端駅間CTC化に伴い、追分駅の被管理駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物取扱いが廃止される。",
+   "en": "Parcel handling is discontinued.",
+   "quote": "2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "無人（簡易委託）化される。",
+   "en": "The station becomes unstaffed under a simplified contract arrangement.",
+   "quote": "4月1日：無人（簡易委託）化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道に継承される。",
+   "en": "Following the division and privatization of JNR, the station is taken over by JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "現駅舎（早来町物産館合築）が竣工する。",
+   "en": "The current station building, built jointly with the former town's products hall, is completed.",
+   "quote": "1989年（平成元年）12月18日：現駅舎（早来町物産館合築）竣工。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "term not in quote",
+   "item": {
+    "term": "早来",
+    "text": "早来は、この駅の所在地名（旧町名）である。",
+    "quotes": [
+     "所在地名（旧町名）より。由来については諸説ある。"
+    ],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

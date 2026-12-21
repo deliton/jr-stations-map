@@ -3,8 +3,8 @@
  "name_ja": "彦根駅",
  "town": "Q386635",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -356,10 +356,152 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "彦根駅は、滋賀県彦根市にある、西日本旅客鉄道（JR西日本）・近江鉄道の駅である。JR西日本の東海道本線と近江鉄道の本線（彦根・多賀大社線）が乗り入れている。",
+  "en": "Hikone Station is a station in Hikone, Shiga Prefecture, operated by West Japan Railway Company (JR West) and a private railway company. The Tōkaidō Main Line of JR West and the main line of the private railway, the line to a well-known shrine, run through it.",
+  "quotes": [
+   "彦根駅（ひこねえき）は、滋賀県彦根市古沢町にある、西日本旅客鉄道（JR西日本）・近江鉄道の駅である。",
+   "JR西日本の東海道本線、近江鉄道の本線（彦根・多賀大社線）が乗り入れている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "官設鉄道の分岐点と馬場駅間の開通と同時に開業し、旅客・貨物の取り扱いを開始する。",
+   "en": "Opens together with the section between the junction of the former government railway and the neighboring station, and starts handling passengers and freight.",
+   "quote": "1889年（明治22年）7月1日：官設鉄道の分岐点（後の深谷）- 馬場駅（現在の膳所駅）間の開通と同時に開業。旅客・貨物の取り扱いを開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1898,
+   "ja": "近江鉄道の駅として開設される。",
+   "en": "Opens as a station of the private railway.",
+   "quote": "1898年（明治31年）6月11日：近江鉄道の当駅 - 愛知川駅間が開業に伴い、駅開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "新快速が彦根駅まで乗り入れを開始する。",
+   "en": "The rapid service begins running through to Hikone Station.",
+   "quote": "1985年（昭和60年）3月14日：新快速が当駅まで乗り入れを開始(各駅停車にて)。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "新快速が彦根駅まで延長運転を開始し、国鉄の彦根駅での貨物取り扱いを廃止する。",
+   "en": "The rapid service begins extended running to Hikone Station, and the former national railway ends freight handling at Hikone Station.",
+   "quote": "1986年（昭和61年）11月1日：通過運転による新快速の当駅までの延長運転を開始(途中停車駅は近江八幡駅と能登川駅の2駅)。国鉄の駅での貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "Becomes a station of West Japan Railway Company (JR West) with the privatization and division of JNR.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1988,
+   "ja": "近江鉄道の貨物連絡運輸が廃止される。",
+   "en": "The freight connection service of the private railway ends.",
+   "quote": "1988年（昭和63年）3月12日：貨物輸送の廃止に伴い、日本貨物鉄道（JR貨物）と近江鉄道の間の貨物連絡運輸が廃止。住友セメント専用線が廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "自動改札機が設置され、供用を開始する。",
+   "en": "Automatic ticket gates are installed and enter service.",
+   "quote": "4月12日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2001,
+   "ja": "JR西日本と近江鉄道の改札が分離される。",
+   "en": "The ticket gates of JR West and the private railway are separated.",
+   "quote": "2001年（平成13年）3月3日：ダイヤ改正に合わせて、エレベーターの使用を開始。これに合わせて、JR西日本と近江鉄道の改札が分離される。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA becomes usable.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "みどりの券売機プラスを導入する。",
+   "en": "Introduces a new-type ticket vending machine.",
+   "quote": "5月8日：みどりの券売機プラスを導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "みどりの窓口の営業を終了する。",
+   "en": "Ends operation of the staffed ticket office.",
+   "quote": "5月31日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "彦根城",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "彦根城"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "滋賀縣護國神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "滋賀縣護國神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "佐和山城跡",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "佐和山城跡"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "天寧寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "天寧寺"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "琵琶湖線",
+   "reading": null,
+   "term_en": "Biwako Line",
+   "ja": "東海道本線で路線愛称が設定されている区間の名称である。",
+   "en": "The name given as a route nickname to a section of the Tōkaidō Main Line.",
+   "quotes": [
+    "JR西日本の駅はアーバンネットワークエリアに所属し、東海道本線は「琵琶湖線」の路線愛称設定区間に含まれている。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

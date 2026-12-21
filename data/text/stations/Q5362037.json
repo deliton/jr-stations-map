@@ -3,8 +3,8 @@
  "name_ja": "金橋駅",
  "town": "Q496319",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -82,9 +82,75 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "金橋駅は、奈良県橿原市にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。駅名は旧金橋村から命名されている。",
+  "en": "Kanahashi Station is a station on the Sakurai Line (also called by a nickname) in Kashihara, Nara Prefecture, operated by JR West. The station is named after the former Kanahashi Village.",
+  "quotes": [
+   "金橋駅（かなはしえき）は、奈良県橿原市曲川町にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+   "駅名は旧金橋村から命名されている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1913,
+   "ja": "畝傍駅 - 高田駅間に新設開業する。",
+   "en": "Unebi Station opens as a new station between Unebi Station and a neighboring station.",
+   "quote": "1913年（大正2年）4月21日：畝傍駅 - 高田駅間に新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "駅員無配置化となる。",
+   "en": "The station becomes unstaffed.",
+   "quote": "1970年（昭和45年）10月15日：駅員無配置化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR西日本の駅となる。",
+   "en": "Following the division and privatization of JNR, the station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、JR西日本の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA becomes usable at the station.",
+   "quote": "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  },
+  {
+   "year": 2010,
+   "ja": "「万葉まほろば線」の愛称を使用開始する。",
+   "en": "The line starts using a nickname.",
+   "quote": "2010年（平成22年）3月13日：路線愛称の制定により、「万葉まほろば線」の愛称を使用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "イオンモール橿原",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "イオンモール橿原（約800m）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "アクロスプラザ橿原",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "アクロスプラザ橿原（約450m）"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

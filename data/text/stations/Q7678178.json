@@ -3,8 +3,8 @@
  "name_ja": "竹浦駅",
  "town": "Q1348760",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -183,10 +183,133 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "竹浦駅は、北海道旅客鉄道（JR北海道）室蘭本線の駅である。所在地は北海道白老町である。",
+  "en": "Takeura Station is a station on the Muroran Main Line of JR Hokkaido in Shiraoi, Hokkaido.",
+  "quotes": [
+   "竹浦駅（たけうらえき）は、北海道白老郡白老町字竹浦にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1897,
+   "ja": "北海道炭礦鉄道の駅として開業する",
+   "en": "Opens as a station of a private coal-mining railway company",
+   "quote": "1897年（明治30年）2月16日：北海道炭礦鉄道の敷生駅（しきう）として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "火災により駅舎が全焼する",
+   "en": "A fire destroys the station building",
+   "quote": "3月20日：火災により駅舎全焼。駅事務所にあるストーブから火の粉が屋根に飛び散ったことが原因であった。",
+   "source": "S1"
+  },
+  {
+   "year": 1906,
+   "ja": "北海道炭礦鉄道の鉄道路線国有化により、官設鉄道の駅となる",
+   "en": "The railway company's line is nationalized, and the station becomes a station of the government-run railway",
+   "quote": "10月1日：北海道炭礦鉄道の鉄道路線国有化により、官設鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1942,
+   "ja": "駅名が竹浦駅に改称される",
+   "en": "The station is renamed Takeura Station",
+   "quote": "4月1日：竹浦駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1954,
+   "ja": "駅舎が改築される",
+   "en": "The station building is rebuilt",
+   "quote": "10月：駅舎改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "貨物の取扱いが廃止される",
+   "en": "Freight handling is discontinued",
+   "quote": "3月15日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "簡易委託化される",
+   "en": "The station is converted to simplified outsourcing",
+   "quote": "5月15日：簡易委託化。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "荷物の取扱いが廃止される",
+   "en": "Parcel handling is discontinued",
+   "quote": "5月15日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道に承継される",
+   "en": "Through the JNR breakup and privatization, the station passes to JR Hokkaido",
+   "quote": "4月1日：国鉄分割民営化によりJR北海道に承継。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "簡易委託が廃止され、無人駅となる",
+   "en": "Simplified outsourcing ends, and the station becomes unstaffed",
+   "quote": "6月1日：簡易委託廃止。無人駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "虎杖浜温泉",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "虎杖浜温泉"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "白老カーランド",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "白老カーランド（旧北海道スピードウェイ）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "敷生川",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "敷生川"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "敷生",
+   "reading": null,
+   "term_en": "",
+   "ja": "敷生は当地の旧名である。",
+   "en": "Former name of this area.",
+   "quotes": [
+    "旧名の「敷生」は当地の旧名で、同地はもともとアイヌ語の「シキウㇱ（shiki-ush）」（鬼カヤ・群生する〔ところ〕）がなまった形である「シキウ（shiki-u）」と呼ばれており、1880年（明治13年）には「敷生村」が設置された。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

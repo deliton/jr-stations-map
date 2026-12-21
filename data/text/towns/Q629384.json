@@ -3,8 +3,8 @@
  "name_ja": "美浜町 (福井県)",
  "name_en": "Mihama",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -51,8 +51,56 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1954,
+   "ja": "三方郡美浜町が発足する。",
+   "en": "Mihama is established.",
+   "quote": "1954年2月11日 - 三方郡北西郷村、南西郷村、耳村及び山東村が合併して、三方郡美浜町が発足する。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1980年12月12日に日向の綱引き行事が国の選択無形民俗文化財に選択される。",
+   "en": "On December 12, 1980, the Hyūga tug-of-war event was selected as a national Intangible Folk Cultural Property.",
+   "quotes": [
+    "1980年12月12日 - 日向の綱引き行事（水中綱引き）が国の選択無形民俗文化財に選択。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1997年1月にロシアのタンカー「ナホトカ号」の重油が流出する。漂着量は福井県では三国町（現坂井市）に次ぐ量である。",
+   "en": "In January 1997, heavy oil from the Russian tanker Nakhodka spilled. The amount that washed ashore in Fukui Prefecture was second only to that of a former town now part of another city.",
+   "quotes": [
+    "1997年1月 - ロシアのタンカー「ナホトカ号」の重油流出。漂着量は福井県では三国町（現坂井市）に次ぐ量。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2005年11月8日に三方五湖がラムサール条約指定湿地になる。",
+   "en": "On November 8, 2005, a group of five lakes was designated a Ramsar Convention wetland.",
+   "quotes": [
+    "11月8日 - 三方五湖がラムサール条約指定湿地になる。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "quote too short",
+   "item": {
+    "text": "1970年7月29日に美浜1号機が臨界に達する。1976年12月1日には美浜3号機が営業運転を開始する。",
+    "quotes": [
+     "1970年",
+     "7月29日 - 美浜1号機臨界",
+     "1976年",
+     "12月1日 - 美浜3号機（出力82.6万kW）営業運転開始。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "崎守駅",
  "town": "Q496667",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -53,10 +53,122 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
- "dropped": [],
+ "about": {
+  "ja": "崎守駅は、北海道室蘭市にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。駅番号はH34である。",
+  "en": "Sakimori Station is a station on the Muroran Main Line of JR Hokkaido in Muroran, Hokkaido. Its station number is H34.",
+  "quotes": [
+   "崎守駅（さきもりえき）は、北海道室蘭市崎守町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+   "駅番号はH34。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1968,
+   "ja": "崎守町仮乗降場を廃止し、新線上に崎守駅として開業する。",
+   "en": "The temporary platform at the former Sakimori stop is closed, and Sakimori Station opens on the new line.",
+   "quote": "1968年（昭和43年）9月19日：黄金駅 - 陣屋町駅間の複線化および線路付替えに伴い崎守町仮乗降場を廃止し、新線上に崎守駅として開業。旅客のみ取扱い。無人駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道に継承される。",
+   "en": "Following the division and privatization of JNR, the station passes to JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "崎守神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "崎守神社（江戸時代に創建）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "白鳥湾展望台",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "白鳥湾展望台"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "南部藩モロラン陣屋跡",
+   "reading": null,
+   "name_en": null,
+   "ja": "南部藩モロラン陣屋の跡である。",
+   "en": "The site of a former outpost office (jinya) of the Minabe domain.",
+   "quotes": [
+    "南部藩モロラン陣屋跡（国指定史跡） - 駅から東に約4km。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "室蘭市民俗資料館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "室蘭市民俗資料館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "大黒島",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大黒島"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "だんパラ公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "だんパラ公園（室蘭岳山麓総合公園）"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "崎守",
+   "reading": null,
+   "term_en": "Sakimori",
+   "ja": "崎守の名は、幕末期に当地に砲台が置かれ、その守りにあたった人々が「崎守の社」という神社を祀ったことに由来する地名である。",
+   "en": "The name Sakimori comes from the fact that a battery was placed here in the late Edo period, and the people who guarded it enshrined a shrine, which gave the area its name.",
+   "quotes": [
+    "崎守の名は、幕末期に当地に砲台が置かれ、その守りにあたった人々が「崎守の社」という神社を祀ったことに由来し、社名は一説には古代日本の防人になぞらえての呼び名といわれている。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1955,
+    "text": "国有鉄道室蘭本線の崎守町仮乗降場として開業する。",
+    "quote": "1955年（昭和30年）11月1日?：国有鉄道室蘭本線の崎守町仮乗降場として開業。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "南山城村",
  "name_en": "Minamiyamashiro",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -44,8 +44,53 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1955,
+   "ja": "南山城村が誕生する。",
+   "en": "Minamiyamashiro is founded.",
+   "quote": "1955年（昭和30年）4月1日 – 相楽郡大河原村（元の南大河原村、北大河原村、野殿村、童仙房村）・高山村（元の田山村、高尾村）が合併し、南山城村が誕生。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1331年に後醍醐天皇が挙兵した元弘の変では、当地の豪族の大河原氏と田山氏が笠置の天皇方に合流した。",
+   "en": "In the 1331 uprising, when the emperor raised an army, a local clan and the Tayama clan joined the imperial side at Kasagi.",
+   "quotes": [
+    "1331年（元弘元年）に後醍醐天皇が挙兵した元弘の変では、当地の豪族の大河原氏と田山氏が笠置の天皇方に合流した。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1953年の南山城水害により甚大な被害が発生した。",
+   "en": "The 1953 Minamiyamashiro flood caused severe damage.",
+   "quotes": [
+    "1953年（昭和28年）- 南山城水害により甚大な被害が発生。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "2015年に「日本茶800年の歴史散歩」が日本遺産に認定され、南山城村の童仙房・高尾・田山・今山の茶畑（高尾）もその一部として認定された。",
+   "en": "In 2015, a walking-tour program on 800 years of Japanese tea history was certified as Japan Heritage, and the tea fields of Takao, Tayama, Imayama and others in Minamiyamashiro were also certified as part of it.",
+   "quotes": [
+    "2015年（平成27年）-「日本茶800年の歴史散歩」が日本遺産に認定されたとき、南山城村の「童仙房・高尾・田山・今山の茶畑（高尾）」もその一部として認定された。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "1897年に加茂・伊賀上野間に鉄道が開通し、木津川の水運は衰退した。",
+    "quotes": [
+     "1897年（明治30年）に加茂・伊賀上野間に鉄道が開通して以後水運は衰退した。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

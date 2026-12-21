@@ -3,8 +3,8 @@
  "name_ja": "住道駅",
  "town": "Q386668",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -223,10 +223,112 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "住道駅は、大阪府大東市にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。片町線の全列車が停車する主要駅の一つである。",
+  "en": "Suminodō Station is a station on the Katamachi Line (Gakkentoshi Line) operated by JR West, located in Daitō City, Osaka Prefecture. It is one of the main stations where all Katamachi Line trains stop.",
+  "quotes": [
+   "住道駅（すみのどうえき）は、大阪府大東市住道二丁目にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。",
+   "片町線の全列車が停車する主要駅の一つである。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1913,
+   "ja": "桜ノ宮線が片町線に編入され、住道駅もその所属となる",
+   "en": "The former line merges into the Katamachi Line, and Suminodō Station comes under it",
+   "quote": "1913年（大正2年）11月15日：線路名称改定。桜ノ宮線が片町線に編入され、当駅もその所属となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1973,
+   "ja": "貨物の取り扱いを廃止し、住道駅は旅客駅となる",
+   "en": "Freight handling is discontinued, and Suminodō Station becomes a passenger station",
+   "quote": "1973年（昭和48年）7月1日：貨物の取り扱いを廃止し、旅客駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "住道駅で荷物扱いが廃止される",
+   "en": "Parcel handling is discontinued at Suminodō Station",
+   "quote": "1985年（昭和60年）3月14日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "住道駅で下り線が高架化される",
+   "en": "The down line is elevated at Suminodō Station",
+   "quote": "2月20日：下り線高架化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、住道駅は西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "Following the division and privatization of JNR, Suminodō Station becomes a station of JR West",
+   "quote": "4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "住道駅で上り線も高架駅に切り換えられる",
+   "en": "The up line is also switched to an elevated station at Suminodō Station",
+   "quote": "3月3日：上り線も高架駅に切換（当時は1・4番線は未敷設）。",
+   "source": "S1"
+  },
+  {
+   "year": 1990,
+   "ja": "待避線が敷設され、平日夕方の緩急接続が四条畷駅から住道駅に変わる",
+   "en": "A passing track is laid, and on weekday evenings the express-local transfer changes from Shijōnawate Station to Suminodō Station",
+   "quote": "1990年（平成2年）3月10日：待避線（1・4番線）を敷設、平日夕方の緩急接続を四条畷駅から当駅に変更。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "住道駅でICカード「ICOCA」の利用が可能となる",
+   "en": "Suminodō Station becomes available for the ICOCA IC card",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "住道駅でみどりの窓口の営業が終了する",
+   "en": "The reserved-seat ticket office at Suminodō Station closes",
+   "quote": "5月21日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1895,
+    "text": "浪速鉄道の四条畷駅 - 片町駅間開業時に、住道駅が開業する",
+    "quote": "1895年（明治28年）8月22日：浪速鉄道の四条畷駅 - 片町駅間開業時に、駅開業。一般駅。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1897,
+    "text": "浪速鉄道の路線が関西鉄道に譲渡され、住道駅は関西鉄道の駅となる",
+    "quote": "1897年（明治30年）2月9日：浪速鉄道の路線が関西鉄道に譲渡され、同社の駅となる。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1907,
+    "text": "関西鉄道が国有化され、住道駅は官営鉄道の駅となる",
+    "quote": "1907年（明治40年）10月1日：関西鉄道が国有化。官営鉄道の駅となる。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "姉別駅",
  "town": "Q1185978",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -93,10 +93,75 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "姉別駅は、北海道浜中町にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。",
+  "en": "Anebetsu Station is a station on the Nemuro Main Line (an alternate line name) of JR Hokkaido in Hamanaka, Hokkaido.",
+  "quotes": [
+   "姉別駅（あねべつえき）は、北海道厚岸郡浜中町姉別3丁目にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1919,
+   "ja": "姉別駅が鉄道院の厚岸駅・厚床駅間延伸に伴い開業する",
+   "en": "Anebetsu Station opens with the Railway Agency's extension between Akkeshi Station and Attoko Station.",
+   "quote": "1919年（大正8年）11月25日：鉄道院釧路本線（→根室本線）厚岸駅 - 厚床駅間延伸に伴い開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1930,
+   "ja": "姉別駅が簡易駅（旅客駅）となる",
+   "en": "Anebetsu Station becomes a simple station (passenger station).",
+   "quote": "1930年（昭和5年）4月15日：簡易駅（旅客駅）になる。",
+   "source": "S1"
+  },
+  {
+   "year": 1942,
+   "ja": "姉別駅で駅舎が改築される",
+   "en": "The station building at Anebetsu Station is rebuilt.",
+   "quote": "1942年（昭和17年）1月：駅舎改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1973,
+   "ja": "姉別駅が無人化され、貨物・荷物の取扱いを廃止して旅客駅となる",
+   "en": "Anebetsu Station becomes unstaffed, ends freight and parcel handling, and becomes a passenger station.",
+   "quote": "1973年（昭和48年）2月5日：無人化。貨物・荷物取扱廃止（旅客駅となる）。棒線駅化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により姉別駅がJR北海道に継承される",
+   "en": "With the JNR breakup and privatization, Anebetsu Station is taken over by JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。",
+   "source": "S1"
+  }
+ ],
  "places": [],
- "glossary": [],
- "dropped": [],
+ "glossary": [
+  {
+   "term_ja": "アネペッ",
+   "reading": null,
+   "term_en": "Thin river",
+   "ja": "アネペッは、風連川支流のアイヌ語名で、細い・川を意味するとされる。",
+   "en": "The Ainu name of a tributary of the Fūren River, said to mean thin river.",
+   "quotes": [
+    "駅の北4 km ほどの場所を流れる風連川支流のアイヌ語名「アネペッ（ane-pet）」（細い・川）に由来するとされる。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "same text as another item",
+   "item": {
+    "year": 1979,
+    "text": "姉別駅で駅舎が改築される",
+    "quote": "1979年（昭和54年）12月17日：駅舎改築。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

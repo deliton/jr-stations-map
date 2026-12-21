@@ -3,8 +3,8 @@
  "name_ja": "北海道医療大学駅",
  "town": "Q1348675",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -164,10 +164,78 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "北海道医療大学駅は、北海道当別町にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。札沼線の終着駅である。",
+  "en": "Hokkaidō-Iryōdaigaku Station is a station on the Sasshō Line of JR Hokkaido in Tobetsu, Hokkaido. It is the terminus of the Sasshō Line, which is also known by its nickname.",
+  "quotes": [
+   "北海道医療大学駅（ほっかいどういりょうだいがくえき）は、北海道石狩郡当別町字金沢にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅。",
+   "同線の終着駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1981,
+   "ja": "日本国有鉄道札沼線の大学前仮乗降場として開業し、旅客のみを取り扱う",
+   "en": "Opens as a temporary passenger stop on the JNR Sasshō Line, handling passengers only",
+   "quote": "1981年（昭和56年）12月1日：日本国有鉄道（国鉄）札沼線の大学前仮乗降場として開業。旅客のみ取扱い。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "札幌圏の普通列車増発に伴い、この駅を折り返す列車が設定される",
+   "en": "Extra local services in the Sapporo area are added, with some trains turning back at this station",
+   "quote": "1986年（昭和61年）3月3日：札幌圏の普通列車増発に伴い、当駅折り返し列車が設定される。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、北海道旅客鉄道（JR北海道）に継承される",
+   "en": "Is taken over by JR Hokkaido with the JNR breakup and privatization",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、北海道旅客鉄道（JR北海道）に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "駅名が北海道医療大学駅に改称される",
+   "en": "Station name changes to Hokkaidō-Iryōdaigaku Station",
+   "quote": "3月16日：北海道医療大学駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "折り返し列車専用の2番線ホームが新設され、既存のホームが1番線となる",
+   "en": "A second platform for turn-back trains is built, and the existing platform becomes Platform 1",
+   "quote": "12月1日：折り返し列車専用ホーム（2番線）新設、既存のホームが1番線となる。同時に全国初の分岐器融雪ピットを設置。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "IC乗車券「Kitaca」の利用が可能となる（札幌方面のみ）",
+   "en": "IC card Kitaca can be used (Sapporo direction only)",
+   "quote": "2008年（平成20年）10月25日：IC乗車券「Kitaca」の利用が可能となる（札幌方面のみ）。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "当駅 - 新十津川駅間が廃止され、当駅が終着駅となる",
+   "en": "The section between this station and Shin-Totsukawa Station is abolished, and this station becomes the terminus",
+   "quote": "5月7日：当駅 - 新十津川駅間廃止、終着駅となる。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1982,
+    "text": "大学前仮乗降場が駅に昇格し、大学前駅となる",
+    "quote": "1982年（昭和57年）4月1日：駅に昇格し、大学前駅となる。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

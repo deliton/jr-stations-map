@@ -3,8 +3,8 @@
  "name_ja": "おおい町",
  "name_en": "Ōi",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -41,8 +41,48 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 2006,
+   "ja": "大飯郡大飯町と遠敷郡名田庄村が合併して、大飯郡おおい町が発足する。",
+   "en": "A town and a village merge to form Ōi-chō.",
+   "quote": "2006年（平成18年）3月3日 - 大飯郡大飯町及び遠敷郡名田庄村が合併して、大飯郡おおい町が発足する。同時に、遠敷郡が消滅する。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "若狭武田氏の最後の当主武田元明は、織田信長から大飯郡石山で3000石を与えられた。元明は明智光秀に同調したため、羽柴秀吉と丹羽長秀により自刃させられ、若狭武田家は滅亡した。",
+   "en": "The last head of a Wakasa clan was given 3,000 koku at Ishiyama by a warlord. Because he sided with another warlord, two other warlords forced him to commit suicide, and his clan was destroyed.",
+   "quotes": [
+    "元遠敷郡後瀬山城主で、最後の若狭武田氏当主となった武田元明は越前朝倉氏の滅亡後、織田信長より大飯郡石山に於いて3000石を与えられた。",
+    "しかし信長没後、明智光秀に同調した元明は武田家遺臣を糾合し、丹羽長秀の本城・近江佐和山城を攻めたため羽柴秀吉、丹羽長秀により自刃させられた。元明が没することにより若狭武田家は滅亡した。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "応仁の乱の際、陰陽師安倍晴明の直系子孫である土御門家が京都からこの地に移り、乱が収まるまで数代にわたり居住した。",
+   "en": null,
+   "quotes": [
+    "中でも、陰陽師の安倍晴明の直系子孫である土御門家は、応仁の乱を避け、京都からこの地に移り、乱が収まるまで数代にわたり居住した。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "名田庄地区にある三重城は、足利将軍家の奉公衆として著名な曽我氏の居城であった。",
+   "en": "A castle in the local district was the stronghold of a famous clan that served as a bodyguard corps for the Ashikaga shogunate.",
+   "quotes": [
+    "おおい町名田庄地区にある三重城（城跡）は足利将軍家の奉公衆として著名な曽我氏の居城として有名である。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Ōnin War, a family of yin-yang diviners descended directly from a famous diviner moved to this area from Kyōto and lived here for several generations until the war ended."
+  }
+ ],
  "corrected": []
 }

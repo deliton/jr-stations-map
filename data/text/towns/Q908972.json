@@ -3,8 +3,8 @@
  "name_ja": "貝塚市",
  "name_en": "Kaizuka",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -32,8 +32,105 @@
   }
  ],
  "rule_timeline": [],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "町村制施行により南郡貝塚町が発足する。",
+   "en": null,
+   "quote": "1889年（明治22年）4月1日、町村制施行により、南郡貝塚中之町、貝塚近木之町、貝塚南之町、貝塚西之町、貝塚北之町が合併して、南郡貝塚町が発足。大字貝塚西に町役場を設置。",
+   "source": "S2"
+  },
+  {
+   "year": 1931,
+   "ja": "貝塚町が麻生郷村などと新設合併し貝塚町となる。",
+   "en": null,
+   "quote": "1931年（昭和6年）4月1日、泉南郡麻生郷村、島村、北近義村、南近義村と新設合併し、改めて貝塚町となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1935,
+   "ja": "貝塚町が泉南郡木島村を編入する。",
+   "en": null,
+   "quote": "1935年（昭和10年）4月15日、泉南郡木島村を編入。",
+   "source": "S2"
+  },
+  {
+   "year": 1939,
+   "ja": "貝塚町が泉南郡西葛城村を編入する。",
+   "en": null,
+   "quote": "1939年（昭和14年）4月1日、泉南郡西葛城村を編入。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "貝塚は近代初頭まで諸役免許の特権を有する寺内町として残った。",
+   "en": "Kaizuka remained a temple town with privileges to exempt its residents from various duties until the early modern period.",
+   "quotes": [
+    "近世初頭に多くの寺内町がその特権を失う中で、貝塚は近代初頭まで諸役免許の特権を有する寺内町として残った。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "貝塚は1577年に織田信長による雑賀攻めで全焼した。",
+   "en": "Kaizuka was burned to the ground in 1577 during Oda Nobunaga's attack on Saika.",
+   "quotes": [
+    "1577年（天正5年）2月、織田信長による雑賀攻めにより全焼。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1613年に徳川家康の指示で3間幅の周濠がめぐらされた。",
+   "en": "In 1613, a three-ken-wide moat was dug around the town on the instructions of Tokugawa Ieyasu.",
+   "quotes": [
+    "1613年（慶長18年）、徳川家康の指示により3間幅の周濠がめぐらされる。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1943,
+    "text": "貝塚町が市制を施行し貝塚市が発足する。",
+    "quote": "1943年（昭和18年）5月1日、大阪府下で10番目に市制を施行。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "古代より澤村を中心につげ櫛の生産が盛んで、全国に知られた。現在もつげ櫛の生産量は日本一を誇る。",
+    "quotes": [
+     "古代より日根郡澤村（現・貝塚市澤）を中心に木櫛（つげ櫛）の生産が盛んで、「和泉櫛」「近木櫛」の名で全国に知られた。",
+     "現在もつげ櫛の生産量は日本一を誇り、市のマスコットキャラクター「つげさん」のモチーフになっている。"
+    ],
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "With the enforcement of the town and village system, Kaizuka Town is established in Minami District."
+  },
+  {
+   "kind": "timeline",
+   "reason": "romanized name not from a source reading",
+   "item": "Kaizuka Town merges with Asō-gō Village and others to form a new Kaizuka Town."
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "Kaizuka Town annexes Kijima Village in Sennan District."
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "Kaizuka Town annexes Nishikatsuragi Village in Sennan District."
+  }
+ ],
  "corrected": []
 }

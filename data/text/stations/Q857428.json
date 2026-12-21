@@ -3,8 +3,8 @@
  "name_ja": "山中渓駅",
  "town": "Q819670",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -134,10 +134,187 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "山中渓駅は、大阪府阪南市にある、西日本旅客鉄道（JR西日本）阪和線の駅である。阪和線の駅では大阪府の最南端に位置している。",
+  "en": "Yamanakadani Station is a station on the Hanwa Line of JR West (West Japan Railway Company) in Hannan, Osaka Prefecture. It is the southernmost station on the Hanwa Line within Osaka Prefecture.",
+  "quotes": [
+   "山中渓駅（やまなかだにえき）は、大阪府阪南市山中渓にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "阪和線の駅では大阪府の最南端に位置している。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1972,
+   "ja": "山中渓駅で荷物扱いが廃止となる。",
+   "en": "Parcel handling is discontinued at Yamanakadani Station.",
+   "quote": "1972年（昭和47年）4月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "山中渓駅が無人駅化（簡易委託化）となる。",
+   "en": "Yamanakadani Station becomes unstaffed under a simplified outsourcing contract.",
+   "quote": "1985年（昭和60年）3月14日：無人駅化（簡易委託化）。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、山中渓駅は西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "With the privatization and division of JNR, Yamanakadani Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "山中渓駅に自動改札機が設置され、供用が開始される。",
+   "en": "Automatic ticket gates are installed at Yamanakadani Station and begin operation.",
+   "quote": "1998年（平成10年）6月25日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "山中渓駅でICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA can be used at Yamanakadani Station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "簡易委託が解除され、山中渓駅は完全に無人駅となる。",
+   "en": "The simplified outsourcing contract is lifted, and Yamanakadani Station becomes fully unstaffed.",
+   "quote": "2007年（平成19年）4月1日：簡易委託解除により、完全に無人駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "山中渓駅で駅ナンバリングが導入される。",
+   "en": "Station numbering is introduced at Yamanakadani Station.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "山中渓駅で新駅舎の供用が開始される。",
+   "en": "A new station building begins operation at Yamanakadani Station.",
+   "quote": "2022年（令和4年）4月27日：新駅舎の供用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "中山王子跡",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "中山王子跡"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "山中神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "山中神社 - 境内に馬目王子の由来と石碑がある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "地福寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "地福寺は、浄土宗の寺院である。",
+   "en": null,
+   "quotes": [
+    "地福寺 - シダレザクラで知られ、地蔵堂王子が移されたとされる。浄土宗の寺院。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "境橋",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "境橋（日本最後の仇討場跡） - 和歌山市との県境。石碑が建っている。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "旧山中関所跡",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "旧山中関所跡 - 南北朝時代に橋本正高が初めて関所を設けたとされる。江戸時代に廃止。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "旧田中家住宅",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "旧田中家住宅（庄屋屋敷） - 山中神社近く。現在も田中家の子孫の住居となっている。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1940,
+    "text": "阪和電気鉄道が南海鉄道に吸収合併され、山中渓駅は南海山手線の駅となる。",
+    "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1930,
+    "text": "阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅間延伸により、山中渓駅が開業する。",
+    "quote": "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸により開業。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1944,
+    "text": "戦時買収により国有化され、山中渓駅は運輸通信省（国鉄）阪和線の駅となる。",
+    "quote": "1944年（昭和19年）5月1日：戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1961,
+    "text": "山中渓駅で貨物の取り扱いが廃止となる。",
+    "quote": "1961年（昭和36年）10月1日：貨物の取り扱いが廃止。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "places",
+   "reason": "romanized name not from a source reading",
+   "item": "It is a temple of the Jōdo sect."
+  }
+ ],
  "corrected": []
 }

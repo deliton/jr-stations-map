@@ -3,8 +3,8 @@
  "name_ja": "城北公園通駅",
  "town": "Q861271",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -62,10 +62,60 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "城北公園通駅は、大阪府大阪市旭区にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。旭区では唯一となるJRの駅である。",
+  "en": "Shirokitakōendōri Station is a station on the Osaka Higashi Line of JR West, located in Asahi Ward, Osaka, Osaka Prefecture. It is the only JR station in Asahi Ward.",
+  "quotes": [
+   "城北公園通駅（しろきたこうえんどおりえき）は、大阪府大阪市旭区赤川一丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。",
+   "旭区では唯一となるJRの駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 2018,
+   "ja": "駅名が「城北公園通駅」に決定される。",
+   "en": "The station name is decided as Shirokitakōendōri Station.",
+   "quote": "2018年（平成30年）7月24日：駅名が「城北公園通駅」に決定。仮称は「都島駅」であったが、地下鉄谷町線の都島駅や都島区の中心部と離れていることや、都島区ではなく旭区に設置されることから「城北公園通駅」となった。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "おおさか東線全線開通に伴い、城北公園通駅として開業する。",
+   "en": "With the full opening of the Osaka Higashi Line, the station opens as Shirokitakōendōri Station.",
+   "quote": "2019年（平成31年）3月16日：おおさか東線全線開通に伴い開業。",
+   "source": "S1"
+  },
+  {
+   "year": 2024,
+   "ja": "ダイヤ改正により、直通快速の停車駅となる。",
+   "en": "Following a timetable revision, the station becomes a stop for the through rapid train.",
+   "quote": "2024年（令和6年）3月16日：ダイヤ改正により、直通快速の停車駅となる。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1943,
+    "text": "この地に都島信号場が開設される。",
+    "quote": "1943年（昭和18年）10月1日：片町線（城東貨物線）巽信号場 - 吹田駅間に都島信号場が開設。",
+    "source": "S1"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1984,
+    "text": "この地の都島信号場が廃止となる。",
+    "quote": "1984年（昭和59年）10月1日：都島信号場が廃止。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

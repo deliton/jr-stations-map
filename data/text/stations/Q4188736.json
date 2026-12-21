@@ -3,8 +3,8 @@
  "name_ja": "長柄駅",
  "town": "Q502196",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -112,10 +112,117 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "長柄駅は、奈良県天理市にある西日本旅客鉄道（JR西日本）桜井線の駅である。長柄駅は、1914年に桜井線の丹波市駅（現・天理駅）- 柳本駅間に新設開業した。",
+  "en": "Nagara Station is a station on the Sakurai Line of JR West in Tenri, Nara Prefecture. In 1914, Nagara Station opened as a new station between Tamba Station (now Tenri Station) and Yanagimoto Station on the Sakurai Line.",
+  "quotes": [
+   "長柄駅（ながらえき）は、奈良県天理市兵庫町にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+   "1914年（大正3年）8月20日：桜井線の丹波市駅（現・天理駅） - 柳本駅間に新設開業。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1914,
+   "ja": "長柄駅が、桜井線の丹波市駅（現・天理駅）- 柳本駅間に新設開業する。",
+   "en": "Nagara Station opens as a new station between Tamba Station (now Tenri Station) and Yanagimoto Station on the Sakurai Line.",
+   "quote": "1914年（大正3年）8月20日：桜井線の丹波市駅（現・天理駅） - 柳本駅間に新設開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "長柄駅は駅員が無配置となり、朝夕のみ職員が派遣される。",
+   "en": "Nagara Station has no station staff, and staff are sent only in the morning and evening.",
+   "quote": "1970年（昭和45年）11月1日：桜井線営業合理化により駅員無配置化。ただし、朝夕のみ職員を派遣する。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "長柄駅に駅員が再配置される。",
+   "en": "Station staff are reassigned to Nagara Station.",
+   "quote": "1980年（昭和55年）3月1日：桜井線営業近代化により駅員再配置。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "長柄駅は駅員が無配置となる。",
+   "en": "Nagara Station has no station staff.",
+   "quote": "1984年（昭和59年）10月20日：桜井線CTC化に伴い駅員無配置化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "長柄駅が西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "Nagara Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "長柄駅でICカード「ICOCA」の利用が可能となる。",
+   "en": "The IC card ICOCA can be used at Nagara Station.",
+   "quote": "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "長柄駅の旧駅舎が撤去され、待合室が整備される。",
+   "en": "The old station building of Nagara Station is demolished, and a waiting room is installed.",
+   "quote": "2008年（平成20年）：旧駅舎を撤去し、待合室を整備。駅前広場開設。",
+   "source": "S1"
+  },
+  {
+   "year": 2010,
+   "ja": "長柄駅で「万葉まほろば線」の愛称の使用が開始される。",
+   "en": "Nagara Station begins using a nickname for the line.",
+   "quote": "2010年（平成22年）3月13日：路線愛称の制定により、「万葉まほろば線」の愛称を使用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "天理市立長柄運動公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "天理市立長柄運動公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "大和神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "大和神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "柳本飛行場跡",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "柳本飛行場跡"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "運動公園",
+    "en": "Undōkōen"
+   }
+  }
+ ],
  "corrected": []
 }

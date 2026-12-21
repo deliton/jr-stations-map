@@ -3,8 +3,8 @@
  "name_ja": "平和駅",
  "town": null,
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -102,9 +102,90 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "平和駅は、北海道札幌市白石区にある、北海道旅客鉄道（JR北海道）千歳線の駅である。駅番号はH04である。",
+  "en": "Heiwa Station is a station on the Chitose Line of JR Hokkaido in Sapporo, Hokkaido. Its station number is H04.",
+  "quotes": [
+   "平和駅（へいわえき）は、北海道札幌市白石区平和通16丁目北にある、北海道旅客鉄道（JR北海道）千歳線の駅。",
+   "駅番号はH04。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1986,
+   "ja": "日本国有鉄道の平和臨時乗降場として開業する。",
+   "en": "Opens as the Heiwa temporary stop of Japanese National Railways.",
+   "quote": "1986年（昭和61年）11月1日：日本国有鉄道の平和臨時乗降場として開業。旅客のみ取扱い。駅員無配置駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "平和駅はJR北海道に継承され、駅に昇格する。",
+   "en": "Heiwa Station is taken over by JR Hokkaido and is upgraded to a station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。同時に駅に昇格。",
+   "source": "S1"
+  },
+  {
+   "year": 1992,
+   "ja": "平和駅は上下線のプラットホームを一体化して島式ホームとなる。",
+   "en": "Heiwa Station's up and down platforms are merged into an island platform.",
+   "quote": "1992年（平成4年）2月17日：同日から21日にかけて千歳線各駅の番線を、上り本線から1番線とする付番に統一。また、同年上下線のプラットホームを一体化して島式ホームとする。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "平和駅は自動改札機を設置し、供用を開始する。",
+   "en": "Heiwa Station installs automatic ticket gates and begins service.",
+   "quote": "12月27日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "平和駅は駅舎が新設され、有人化される。",
+   "en": "A new station building is built at Heiwa Station and it becomes staffed.",
+   "quote": "7月1日：駅舎が新設され有人化（業務委託）。",
+   "source": "S1"
+  },
+  {
+   "year": 2002,
+   "ja": "柏山跨線人道橋の架け替えが完了する。",
+   "en": "The replacement of the pedestrian footbridge over the railway at Kashiwayama is completed.",
+   "quote": "2002年（平成14年）10月17日：柏山跨線人道橋が架け替え完了。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "平和駅でICカード「Kitaca」の使用が開始される。",
+   "en": "Use of the IC card Kitaca begins at Heiwa Station.",
+   "quote": "2008年（平成20年）10月25日：ICカード「Kitaca」使用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "川下公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "川下公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "北海道ノーモアヒバクシャ会館",
+   "reading": null,
+   "name_en": null,
+   "ja": "「広島・長崎原爆資料展示館」として資料展示を行っている施設である。",
+   "en": "A facility that holds material exhibitions as the Hiroshima and Nagasaki Atomic Bomb Materials Exhibition Hall.",
+   "quotes": [
+    "北海道ノーモアヒバクシャ会館",
+    "「広島・長崎原爆資料展示館」として資料展示を行っている。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

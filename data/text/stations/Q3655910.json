@@ -3,8 +3,8 @@
  "name_ja": "京終駅",
  "town": "Q169134",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -224,10 +224,123 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "京終駅は、奈良県奈良市にある、JR西日本桜井線（万葉まほろば線）の駅である。難読駅名としても知られている。",
+  "en": "Kyōbate Station is a station on JR West's Sakurai Line (also known by a nickname line name) in Nara, Nara Prefecture. It is also known as a station with a hard-to-read name.",
+  "quotes": [
+   "京終駅（きょうばてえき）は、奈良県奈良市南京終町（みなみきょうばてちょう）にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+   "難読駅名としても知られている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "奈良鉄道の終着駅として開業する。",
+   "en": "Opens as the terminus of the Nara Railway.",
+   "quote": "1898年（明治31年）5月11日：奈良鉄道が、大阪鉄道と接続する現在の桜井線桜井駅以北を建設した際、終着駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1899,
+   "ja": "奈良鉄道が奈良駅まで延伸し、途中駅となる。",
+   "en": "The Nara Railway extends to Nara Station and becomes an intermediate station.",
+   "quote": "1899年（明治32年）10月14日：奈良鉄道が当駅から奈良駅まで延伸、途中駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1905,
+   "ja": "関西鉄道が奈良鉄道を合併し、同社の駅となる。",
+   "en": "Kansai Railway merges the Nara Railway, and the station becomes a station of that company.",
+   "quote": "1905年（明治38年）2月7日：関西鉄道が奈良鉄道を合併。同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "国有化され、帝国鉄道庁の駅となる。",
+   "en": "Is nationalized and becomes a station of the Imperial Railway Agency.",
+   "quote": "1907年（明治40年）10月1日：国有化され、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1977,
+   "ja": "貨物の取り扱いを廃止する。",
+   "en": "Discontinues freight handling.",
+   "quote": "1977年（昭和52年）3月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物扱いを廃止する。",
+   "en": "Discontinues parcel handling.",
+   "quote": "2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "桜井線のCTC化に伴い、駅員を無配置化する。",
+   "en": "With the CTC conversion of the Sakurai Line, the station becomes unstaffed.",
+   "quote": "10月20日：桜井線CTC化に伴い駅員無配置化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR西日本の駅となる。",
+   "en": "With the division and privatization of JNR, becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "ICOCA IC card use becomes available.",
+   "quote": "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。",
+   "source": "S1"
+  },
+  {
+   "year": 2017,
+   "ja": "明治31年築の駅舎が、JR西日本から奈良市に無償譲渡される。",
+   "en": "The station building, built in 1898, is donated free of charge from JR West to Nara City.",
+   "quote": "2017年（平成29年）：明治31年築の駅舎が、JR西日本から奈良市に無償譲渡、奈良市はリニューアル工事に着手。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "待合室の供用が開始される。",
+   "en": "The waiting room begins operation.",
+   "quote": "3月9日：待合室（第1期工事）竣工。待合室供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "全復元工事が完了する。",
+   "en": "Full restoration work is completed.",
+   "quote": "1月：観光トイレ改修（多機能トイレ化）、駅前広場整備工事、観光案内所設置工事（第3期工事）竣工。全復元工事が完了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "ならまち",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "ならまち"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "ならまち",
+    "en": "Nara machi"
+   }
+  }
+ ],
  "corrected": []
 }

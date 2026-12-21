@@ -3,8 +3,8 @@
  "name_ja": "柚須駅",
  "town": "Q1206141",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -112,10 +112,101 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "柚須駅は、福岡県糟屋郡粕屋町大字柚須にある、九州旅客鉄道（JR九州）篠栗線（福北ゆたか線）の駅である。駅番号はJC02。",
+  "en": null,
+  "quotes": [
+   "柚須駅（ゆすえき）は、福岡県糟屋郡粕屋町大字柚須にある、九州旅客鉄道（JR九州）篠栗線（福北ゆたか線）の駅である。",
+   "駅番号はJC02。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1988,
+   "ja": "柚須駅が勝田線との分岐点跡に開業する",
+   "en": null,
+   "quote": "1988年（昭和63年）3月13日：勝田線（1985年4月1日廃止）との分岐点跡に開業。当初は1面1線であった。",
+   "source": "S1"
+  },
+  {
+   "year": 1991,
+   "ja": "柚須駅のホームが1面2線に増設される",
+   "en": null,
+   "quote": "1991年（平成3年）3月：ホームを1面2線に増設。",
+   "source": "S1"
+  },
+  {
+   "year": 2000,
+   "ja": "柚須駅に自動改札機が設置され、供用を開始する",
+   "en": null,
+   "quote": "2000年（平成12年）10月26日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2009,
+   "ja": "柚須駅でICカードSUGOCAの利用が開始される",
+   "en": null,
+   "quote": "2009年（平成21年）3月1日：ICカードSUGOCAの利用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2015,
+   "ja": "柚須駅にダイヤ改正より全ての快速列車が停車する",
+   "en": null,
+   "quote": "2015年（平成27年）3月14日：ダイヤ改正より全ての快速列車が停車。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "柚須駅で新1番ホームが供用を開始する",
+   "en": null,
+   "quote": "2016年（平成28年）10月15日：この日の始発より新1番ホームが供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "柚須駅でみどりの窓口の営業が終了する",
+   "en": null,
+   "quote": "2022年（令和4年）3月11日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "柚須駅が直営化される",
+   "en": null,
+   "quote": "2023年（令和5年）10月1日：直営化される。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "English left out: places count differs",
+   "item": {
+    "about": "Yusu Station is a station on the Sasaguri Line (Fukuhoku Yutaka Line) operated by JR Kyushu in Kasuya Town, Fukuoka Prefecture. Its station number is JC02.",
+    "timeline": [
+     "Yusu Station opens at the site of the former junction with the Katsuta Line.",
+     "Yusu Station's platform is expanded to one platform with two tracks.",
+     "Automatic ticket gates are installed at Yusu Station and begin operation.",
+     "Use of the SUGOCA IC card begins at Yusu Station.",
+     "All rapid trains begin stopping at Yusu Station with the timetable revision.",
+     "A new Platform 1 begins operation at Yusu Station.",
+     "The staffed ticket window at Yusu Station closes.",
+     "Yusu Station becomes directly managed."
+    ],
+    "places": [
+     {
+      "name": "Yusu Station",
+      "text": "A station on the Sasaguri Line in Kasuya Town, Fukuoka Prefecture, operated by JR Kyushu."
+     }
+    ],
+    "glossary": [],
+    "highlights": [],
+    "romanized": []
+   }
+  }
+ ],
  "corrected": []
 }

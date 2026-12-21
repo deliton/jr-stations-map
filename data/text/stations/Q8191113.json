@@ -3,8 +3,8 @@
  "name_ja": "西神楽駅",
  "town": "Q200740",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -163,10 +163,131 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "西神楽駅は、北海道旭川市にある北海道旅客鉄道（JR北海道）富良野線の駅である。以前の駅名は辺別である。駅周辺には小規模な市街地がある。",
+  "en": "Nishi-Kagura Station is a station on the Furano Line of JR Hokkaido in Asahikawa, Hokkaido. Its former name was Bebetsu. There is a small urban area around the station.",
+  "quotes": [
+   "西神楽駅（にしかぐらえき）は、北海道旭川市西神楽南1条1丁目にある北海道旅客鉄道（JR北海道）富良野線の駅である。",
+   "以前の駅名である「辺別」は「ごろが悪い」として、1923年（大正12年）に地元から改称の請願があり、1942年（昭和17年）に遅れて改称された。",
+   "小規模な市街地がある。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1899,
+   "ja": "当駅は辺別駅として開業する",
+   "en": "This station opens as Bebetsu Station.",
+   "quote": "1899年（明治32年）9月1日：北海道官設鉄道十勝線旭川駅 - 美瑛駅間開業にともない辺別駅（べべつえき）として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1905,
+   "ja": "当駅は鉄道作業局に移管となる",
+   "en": "This station is transferred to the Railway Works Bureau.",
+   "quote": "1905年（明治38年）4月1日：鉄道作業局に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1942,
+   "ja": "当駅は西神楽駅に改称となる",
+   "en": "This station is renamed Nishi-Kagura Station.",
+   "quote": "1942年（昭和17年）10月1日：西神楽駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1949,
+   "ja": "当駅は公共企業体である日本国有鉄道に移管となる",
+   "en": "This station is transferred to JNR, a public corporation.",
+   "quote": "1949年（昭和24年）6月1日：公共企業体である日本国有鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1978,
+   "ja": "専用線を除いて一般貨物取扱いを廃止する",
+   "en": "Except for private sidings, general freight handling is abolished.",
+   "quote": "1978年（昭和53年）12月1日：専用線を除いて一般貨物取扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "貨物取扱いを廃止する",
+   "en": "Freight handling is abolished.",
+   "quote": "1982年（昭和57年）11月15日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物取扱いを廃止する",
+   "en": "Parcel handling is abolished.",
+   "quote": "1984年（昭和59年）2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "無人（簡易委託）化される",
+   "en": "The station becomes unstaffed, with simplified commissioned service.",
+   "quote": "1986年（昭和61年）11月1日：無人（簡易委託）化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "The station becomes a station of JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1989,
+   "ja": "駅舎が改築される",
+   "en": "The station building is rebuilt.",
+   "quote": "1989年（昭和63年）：駅舎改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "簡易委託が廃止され、完全無人化される",
+   "en": "Simplified commissioned service is abolished, and the station becomes fully unstaffed.",
+   "quote": "1999年（平成11年）：簡易委託廃止、完全無人化。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "神楽神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "神楽神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "西神楽公園キャンプ場",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "西神楽公園キャンプ場（7月1日～8月31日）"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "辺別",
+   "reading": null,
+   "term_en": "Bebetsu",
+   "ja": "辺別は、この駅の以前の駅名である。",
+   "en": "Bebetsu is the station's former name.",
+   "quotes": [
+    "以前の駅名である「辺別」は「ごろが悪い」として、1923年（大正12年）に地元から改称の請願があり、1942年（昭和17年）に遅れて改称された。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

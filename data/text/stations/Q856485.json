@@ -3,8 +3,8 @@
  "name_ja": "八尾駅",
  "town": "Q490872",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -342,10 +342,125 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "八尾駅は、大阪府八尾市にある、西日本旅客鉄道（JR西日本）関西本線の駅である。八尾駅は「大和路線」の愛称区間に含まれている。",
+  "en": null,
+  "quotes": [
+   "八尾駅（やおえき）は、大阪府八尾市安中町三丁目にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+   "「大和路線」の愛称区間に含まれている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "八尾駅が大阪鉄道の駅として開業する。",
+   "en": null,
+   "quote": "1889年（明治22年）5月14日：大阪鉄道の湊町駅（現・JR難波駅） - 柏原駅間の開通時に、同線の駅（一般駅）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1900,
+   "ja": "八尾駅が関西鉄道の駅となる。",
+   "en": null,
+   "quote": "1900年（明治33年）6月6日：関西鉄道が大阪鉄道の路線を承継。関西鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "八尾駅が国有鉄道の駅となる。",
+   "en": null,
+   "quote": "1907年（明治40年）10月1日：関西鉄道が国有化。国有鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1980,
+   "ja": "八尾駅で貨物の営業が廃止され、旅客駅となる。",
+   "en": null,
+   "quote": "1980年（昭和55年）10月1日：貨物の営業が廃止され、旅客駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "八尾駅で荷物扱いが廃止される。",
+   "en": null,
+   "quote": "1985年（昭和60年）3月14日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "八尾駅が西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": null,
+   "quote": "4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "八尾駅に自動改札機が設置され、供用開始する。",
+   "en": null,
+   "quote": "1998年（平成10年）7月14日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "八尾駅でICカード「ICOCA」の利用が可能となる。",
+   "en": null,
+   "quote": "11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2013,
+   "ja": "八尾駅で橋上駅舎および自由通路の使用が開始される。",
+   "en": null,
+   "quote": "7月6日：橋上駅舎および自由通路の使用が開始される。改札前にハート・イン八尾店がオープン。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "八尾駅で駅ナンバリングが導入され、使用を開始する。",
+   "en": null,
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "八尾駅でみどりの窓口の営業を終了する。",
+   "en": null,
+   "quote": "9月30日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "English left out: places count differs",
+   "item": {
+    "about": "Yao Station is a station on the Kansai Main Line operated by JR West, in Yao, Osaka Prefecture. Yao Station is included in the nickname section of the Yamatoji Line.",
+    "timeline": [
+     "Yao Station opens as a station of the Osaka Railway.",
+     "Yao Station becomes a station of the Kansai Railway.",
+     "Yao Station becomes a station of the national railways.",
+     "Freight handling at Yao Station ends, and it becomes a passenger station.",
+     "Parcel handling at Yao Station is discontinued.",
+     "Yao Station becomes a station of JR West.",
+     "Automatic ticket gates are installed at Yao Station and begin operation.",
+     "The IC card ICOCA becomes usable at Yao Station.",
+     "Use of the elevated station building and free passage begins at Yao Station.",
+     "Station numbering is introduced and begins use at Yao Station.",
+     "The reserved-seat ticket office at Yao Station closes."
+    ],
+    "places": [
+     {
+      "name": "Yao Station",
+      "text": "A station on the Kansai Main Line in Yao, Osaka Prefecture, operated by JR West."
+     }
+    ],
+    "glossary": [],
+    "highlights": [],
+    "romanized": []
+   }
+  }
+ ],
  "corrected": []
 }

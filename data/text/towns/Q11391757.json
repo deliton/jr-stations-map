@@ -3,8 +3,8 @@
  "name_ja": "八軒 (札幌市)",
  "name_en": null,
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -30,7 +30,48 @@
  ],
  "rule_timeline": [],
  "timeline": [],
- "highlights": [],
- "dropped": [],
+ "highlights": [
+  {
+   "ja": "1871年（明治4年）、東本願寺は新潟県から40戸を山鼻地区に招き、入植させた。",
+   "en": "In 1871 (Meiji 4), Higashi Hongan-ji invited 40 households from Niigata Prefecture to the Yamahana area and settled them there.",
+   "quotes": [
+    "1871年（明治4年）、東本願寺は新潟県から現在の山鼻地区に40戸を招き、入植させた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1871年、開拓使の意向により50戸164名の住人が山鼻から別の場所へ再移住することとなった。",
+   "en": "In 1871, at the request of the Hokkaido Development Commission, 50 households totaling 164 residents were to be resettled again from Yamahana to another location.",
+   "quotes": [
+    "ところが同年の内に、山鼻の市街化を計画する開拓使の意向によって、50戸164名の住人たちは別の場所へ再移住することとなった。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "1871年、入植した集落は、その年の干支にちなみ辛未一ノ村と呼ばれた。",
+    "quotes": [
+     "その年の干支にちなんで辛未一ノ村（しんびいちのむら）と呼ばれた。"
+    ],
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "再移住した住人たちは琴似村の基礎を造り、琴似屯田兵村とともに地域を発展させた。",
+    "quotes": [
+     "彼らは小集団に分散し、円山に向かった一派以外は戸数をもって新しく入植した土地の名前とした。",
+     "彼らは琴似村の基礎を造り、その後に建設された琴似屯田兵村とともに地域を発展させていった。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

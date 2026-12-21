@@ -3,8 +3,8 @@
  "name_ja": "熊取駅",
  "town": "Q1347195",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -196,9 +196,135 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "熊取駅は、大阪府熊取町にある西日本旅客鉄道（JR西日本）阪和線の駅である。駅の一部は泉佐野市にまたがっている。",
+  "en": "Kumatori Station is a station on the Hanwa Line of JR West (West Japan Railway Company) in Kumatori, Osaka Prefecture. Part of the station lies in Izumisano.",
+  "quotes": [
+   "熊取駅（くまとりえき）は、大阪府泉南郡熊取町大久保中一丁目にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+   "所在地は熊取町だが、駅の一部が泉佐野市にまたがっている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1930,
+   "ja": "熊取駅が阪和電気鉄道の和泉府中駅・阪和東和歌山駅間延伸により開業する。",
+   "en": "Kumatori Station opens with the extension of a private railway company's line between Izumi-Fuchū Station and a station in Wakayama.",
+   "quote": "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸により開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1940,
+   "ja": "阪和電気鉄道が南海鉄道に吸収合併され、熊取駅が南海山手線の駅となる。",
+   "en": "A private railway company is absorbed by Nankai Railway, and Kumatori Station becomes a station on the Nankai Yamate Line.",
+   "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる。",
+   "en": "Wartime requisition nationalizes the station, and it becomes a station on the Hanwa Line of the Ministry of Transport and Communications (JNR).",
+   "quote": "1944年（昭和19年）5月1日：戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1950,
+   "ja": "ジェーン台風により、ホームの上屋や駅名標が倒壊するなどの被害を受ける。",
+   "en": "A typhoon damages the station, bringing down platform roofs and station signs.",
+   "quote": "1950年（昭和25年）9月：ジェーン台風により、ホームの上屋や駅名標が倒壊するなどの被害を受ける。",
+   "source": "S1"
+  },
+  {
+   "year": 1976,
+   "ja": "熊取駅で貨物の取り扱いを廃止する。",
+   "en": "Kumatori Station stops handling freight.",
+   "quote": "1976年（昭和41年）7月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "熊取駅で荷物扱いを廃止する。",
+   "en": "Kumatori Station stops handling parcels.",
+   "quote": "1985年（昭和60年）3月14日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。",
+   "en": "With the breakup and privatization of JNR, the station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "熊取駅が橋上駅化し、自動改札機を導入する。",
+   "en": "Kumatori Station becomes an elevated station and introduces automatic ticket gates.",
+   "quote": "1997年（平成9年）10月5日：橋上駅化。自動改札機を導入。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "熊取駅でICカード「ICOCA」の利用が可能となる。",
+   "en": "ICOCA IC cards can be used at Kumatori Station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "熊取駅のみどりの窓口が営業を終了する。",
+   "en": "The staffed ticket window at Kumatori Station closes.",
+   "quote": "2月29日：この日をもってみどりの窓口が営業を終了。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "熊取駅でみどりの券売機プラスの利用を開始する。",
+   "en": "Kumatori Station starts using its new-type ticket vending machines.",
+   "quote": "3月1日：みどりの券売機プラスの利用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "熊取駅西交通広場が完成し、エレベーター2基を新設する。",
+   "en": "The west transport plaza at Kumatori Station is completed, and two elevators are added.",
+   "quote": "2022年（令和4年）12月10日：熊取駅西交通広場が完成。東西自由通路を西側に延長し、エレベーター2基を新設。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "降井家書院",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "降井家書院（昭和27年指定）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "中家住宅",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "中家住宅（昭和39年指定）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "来迎寺本堂",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "来迎寺本堂（昭和24年指定）"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

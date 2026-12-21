@@ -3,8 +3,8 @@
  "name_ja": "名手駅",
  "town": "Q697002",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -134,9 +134,125 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "名手駅は、和歌山県紀の川市にある西日本旅客鉄道（JR西日本）和歌山線の駅である。1901年（明治34年）10月1日にようやく駅が開設されている。",
+  "en": "Nate Station is a station on the Wakayama Line of JR West in Kinokawa, Wakayama Prefecture. The station was finally opened on October 1, 1901.",
+  "quotes": [
+   "名手駅（なてえき）は、和歌山県紀の川市名手市場にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+   "こうした争議を経て、1901年（明治34年）10月1日にようやく駅が開設されている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1901,
+   "ja": "名手駅が開設される",
+   "en": "Nate Station opens.",
+   "quote": "こうした争議を経て、1901年（明治34年）10月1日にようやく駅が開設されている。",
+   "source": "S1"
+  },
+  {
+   "year": 1904,
+   "ja": "関西鉄道が紀和鉄道の路線を承継し、名手駅が同社の駅となる",
+   "en": "Kansai Railway takes over the Kiwa Railway's line, and Nate Station becomes its station.",
+   "quote": "1904年（明治37年）8月27日：紀和鉄道の路線を関西鉄道が承継。同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道の国有化により、名手駅が国有鉄道の駅となる",
+   "en": "The nationalization of Kansai Railway makes Nate Station a station of the national railway.",
+   "quote": "1907年（明治40年）1月1日：関西鉄道が鉄道国有法により国有化。国有鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "名手駅で貨物の取り扱いを廃止する",
+   "en": "Nate Station stops handling freight.",
+   "quote": "1971年（昭和56年）10月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "名手駅で荷物扱いを廃止する",
+   "en": "Nate Station stops handling parcels.",
+   "quote": "1984年（昭和59年）10月20日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、名手駅が西日本旅客鉄道の駅となる",
+   "en": "With the breakup and privatization of JNR, Nate Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "名手駅でICカード「ICOCA」が利用可能となる",
+   "en": "Nate Station makes the IC card ICOCA available.",
+   "quote": "3月14日：ICカード「ICOCA」が利用可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "名手駅が終日無人駅となる",
+   "en": "Nate Station becomes an unstaffed station all day.",
+   "quote": "6月1日：この日より終日無人駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2024,
+   "ja": "名手駅の南口が新設される",
+   "en": "The south exit of Nate Station is newly built.",
+   "quote": "2024年（令和6年）8月：名手駅南口を新設。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "旧名手宿本陣",
+   "reading": null,
+   "name_en": null,
+   "ja": "華岡青洲の妻加恵の実家である。",
+   "en": "It is the parental home of the wife of a famous surgeon.",
+   "quotes": [
+    "旧名手宿本陣 - 華岡青洲の妻加恵の実家、国の重要文化財3棟、国指定史跡"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "飯盛山城址",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "飯盛山城址"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "フラワーヒルミュージアム",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "青洲の里 - 春林軒、フラワーヒルミュージアム、華岡青洲顕彰記念公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "華岡青洲顕彰記念公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "青洲の里 - 春林軒、フラワーヒルミュージアム、華岡青洲顕彰記念公園"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

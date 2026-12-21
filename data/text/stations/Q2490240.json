@@ -3,8 +3,8 @@
  "name_ja": "百合が原駅",
  "town": null,
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -184,10 +184,79 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "百合が原駅は、北海道札幌市にあるJR北海道札沼線（学園都市線）の駅である。1986年の全国都市緑化フェアに合わせて臨時乗降場として設置され、1987年に駅に昇格した。",
+  "en": null,
+  "quotes": [
+   "百合が原駅（ゆりがはらえき）は、北海道札幌市北区百合が原5丁目にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
+   "1986年（昭和61年）6月28日 - 8月31日に百合が原公園で開催された全国都市緑化フェア「'86さっぽろ花と緑の博覧会」に合わせ、札幌市の負担により博覧会期間中の臨時乗降場として設置された。",
+   "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR北海道の駅となる。同時に旅客駅に昇格し、百合が原駅となる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1986,
+   "ja": "日本国有鉄道（国鉄）の札沼線の百合が原臨時乗降場として新設される。",
+   "en": "A new Yurigahara temporary stop is established on the Sasshō Line by the Japanese National Railways (JNR).",
+   "quote": "6月28日：日本国有鉄道（国鉄）札沼線の百合が原臨時乗降場として新設。旅客のみ取扱い。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "JR北海道の駅となり、旅客駅に昇格して百合が原駅となる。",
+   "en": "JR Hokkaido takes over the stop, which is upgraded to a passenger station and becomes Yurigahara Station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR北海道の駅となる。同時に旅客駅に昇格し、百合が原駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1995,
+   "ja": "ホームが増設され、跨線橋が設置される。",
+   "en": "Platforms are added and a footbridge is installed.",
+   "quote": "1995年（平成7年）3月16日：札沼線（学園都市線）のうち、当駅を含む太平駅 - 篠路駅間が複線化。同時にホームが増設され、跨線橋が設置される。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "自動改札機が設置され、供用が開始される。",
+   "en": "Automatic ticket gates are installed and service begins.",
+   "quote": "1999年（平成11年）7月13日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "駅番号G07が設定される。",
+   "en": "Station number G07 is assigned.",
+   "quote": "2007年（平成19年）10月1日：駅番号設定（G07）。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "ICカード「Kitaca」が使用開始される。",
+   "en": "The IC card Kitaca begins to be usable.",
+   "quote": "2008年（平成20年）10月25日：ICカード「Kitaca」使用開始。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "百合が原公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "百合が原公園"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "about",
+   "reason": "place name not from a source",
+   "item": "Yurigahara Station is a station on the JR Hokkaido Sasshō Line, also called the Campus City Line, in Sapporo, Hokkaido. It was set up as a temporary stop for the 1986 National Urban Greening Fair and was upgraded to a station in 1987."
+  }
+ ],
  "corrected": []
 }

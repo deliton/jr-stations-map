@@ -3,8 +3,8 @@
  "name_ja": "旭区 (大阪市)",
  "name_en": "Asahi Ward",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -61,8 +61,52 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1925,
+   "ja": "旭区域が東成区として大阪市に編入される。",
+   "en": "The Asahi Ward area is incorporated into Osaka City as a ward.",
+   "quote": "1925年（大正14年） 旭区域が東成区として大阪市に編入。それ以前の歴史は東成郡を参照。",
+   "source": "S2"
+  },
+  {
+   "year": 1932,
+   "ja": "東成区から分離して旭区が誕生する。",
+   "en": "Asahi Ward is established as it separates from another ward.",
+   "quote": "1932年（昭和7年） 10月1日 東成区から分離し誕生。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1931年に森小路遺跡が発見される。",
+   "en": "In 1931, ruins at a site in Mori were discovered.",
+   "quotes": [
+    "1931年（昭和6年） 森小路遺跡を発見。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "強頸が没した場所は現在の千林周辺である。",
+   "en": "The place where Kowakubi died was in the area around what is now a neighborhood.",
+   "quotes": [
+    "また、強頸が没した場所は現在の千林周辺で、強頸絶間（こわくびたえま）として石碑が建てられている。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "古墳時代に仁徳天皇が治水工事を開始する。",
+    "quotes": [
+     "当時、災害に対する備えを持たなかったため、仁徳天皇は治水工事を開始した。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
  "corrected": []
 }

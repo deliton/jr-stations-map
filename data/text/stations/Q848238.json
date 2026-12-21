@@ -3,8 +3,8 @@
  "name_ja": "比羅夫駅",
  "town": "Q1204596",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -144,9 +144,117 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "比羅夫駅は、北海道倶知安町にある北海道旅客鉄道（JR北海道）函館本線の駅である。2027年3月13日の廃止が予定されている。",
+  "en": "Hirafu Station is a station on the Hakodate Main Line of JR Hokkaido in Kutchan, Hokkaido. Its abolition is scheduled for March 13, 2027.",
+  "quotes": [
+   "比羅夫駅（ひらふえき）は、北海道虻田郡倶知安町字比羅夫にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+   "2027年（令和9年）3月13日：同日実施のダイヤ改正に併せ廃止（予定）。当駅の廃止後も民宿の営業は継続する予定。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1904,
+   "ja": "北海道鉄道の延伸開業に伴い、一般駅として開業する",
+   "en": "Opens as an ordinary station with the extension opening of a Hokkaido railway company",
+   "quote": "1904年（明治37年）10月15日：北海道鉄道歌棄駅（→熱郛駅） - 小沢駅間の延伸開業に伴い、同線の駅として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "北海道鉄道が国有化され、国有鉄道に移管される",
+   "en": "A Hokkaido railway company is nationalized and transferred to the national railway",
+   "quote": "1907年（明治40年）7月1日：北海道鉄道の国有化に伴い、国有鉄道に移管。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "函館本線の駅となる",
+   "en": "Becomes a station on the Hakodate Main Line",
+   "quote": "1909年（明治42年）10月12日：国有鉄道線路名称制定に伴い、函館本線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1949,
+   "ja": "日本国有鉄道（国鉄）に継承される",
+   "en": "Is taken over by Japanese National Railways (JNR)",
+   "quote": "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。",
+   "source": "S1"
+  },
+  {
+   "year": 1974,
+   "ja": "貨物の取扱いを廃止する",
+   "en": "Freight handling is discontinued",
+   "quote": "1974年（昭和49年）9月5日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1982,
+   "ja": "荷物の取扱いを廃止し、無人化される",
+   "en": "Parcel handling is discontinued and the station becomes unstaffed",
+   "quote": "1982年（昭和57年）3月1日：荷物取扱い廃止。同時に無人化。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "交換設備が撤去され、運転要員が引き上げられる",
+   "en": "Passing loop facilities are removed and operating staff are withdrawn",
+   "quote": "1985年（昭和60年）3月14日：交換設備撤去。運転要員引き上げ。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "Becomes a station of JR Hokkaido",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、北海道旅客鉄道（JR北海道）の駅となる。また、同年より駅舎を民間人が借受け、民宿「駅の宿ひらふ」を開業（後節も参照）。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "駅ナンバリングを実施する",
+   "en": "Station numbering is implemented",
+   "quote": "2007年（平成19年）10月1日：駅ナンバリングを実施。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "JR北海道が倶知安町に当駅の廃止を書面通知したことが判明する",
+   "en": "It becomes known that JR Hokkaido notified Kutchan in writing of the abolition of this station",
+   "quote": "2026年（令和8年）10月30日：同日付北海道新聞社配信記事にて、JR北海道が倶知安町に対して、当駅を2027年春予定のダイヤ改正で廃止する旨書面通知したことが判明する。",
+   "source": "S1"
+  },
+  {
+   "year": 2027,
+   "ja": "ダイヤ改正に併せて廃止される予定である",
+   "en": "Is scheduled to be abolished along with a timetable revision",
+   "quote": "2027年（令和9年）3月13日：同日実施のダイヤ改正に併せ廃止（予定）。当駅の廃止後も民宿の営業は継続する予定。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "半月湖",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "半月湖"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "尻別川",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "尻別川"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

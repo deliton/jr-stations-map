@@ -3,8 +3,8 @@
  "name_ja": "西庶路駅",
  "town": "Q1186129",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -154,10 +154,106 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
+ "about": {
+  "ja": "西庶路駅は、北海道白糠郡白糠町にある北海道旅客鉄道（JR北海道）根室本線の駅である。駅番号はK48。",
+  "en": "Nishi-Shoro Station is a station on the Nemuro Main Line of JR Hokkaido in Shiranuka, Hokkaido. Its station number is K48.",
+  "quotes": [
+   "西庶路駅（にししょろえき）は、北海道白糠郡白糠町西庶路西1条南3丁目にある北海道旅客鉄道（JR北海道）根室本線の駅である。",
+   "駅番号はK48。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1941,
+   "ja": "国有鉄道の西庶路信号場として開業する",
+   "en": "Opens as Nishi-Shoro Signal Station of the national railway",
+   "quote": "3月28日：国有鉄道の西庶路信号場として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1941,
+   "ja": "西庶路駅で専用線発着貨物の取扱いが開始される",
+   "en": "Begins handling freight arriving and departing on private sidings at Nishi-Shoro Station",
+   "quote": "4月9日：専用線発着貨物取扱い開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1951,
+   "ja": "西庶路仮乗降場として旅客取扱いが開始される",
+   "en": "Begins passenger service as Nishi-Shoro Temporary Stop",
+   "quote": "1951年（昭和26年）4月1日：西庶路仮乗降場（局設定）として旅客取扱い開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "駅に昇格し、西庶路駅となる",
+   "en": "Is promoted to a station and becomes Nishi-Shoro Station",
+   "quote": "1952年（昭和27年）3月5日：駅に昇格し、西庶路駅となる（一般駅、ただし車扱貨物は専用線発着に限る）。",
+   "source": "S1"
+  },
+  {
+   "year": 1969,
+   "ja": "貨物取扱いが廃止される",
+   "en": "Freight handling is discontinued",
+   "quote": "1969年（昭和44年）8月1日：貨物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "業務委託駅となる",
+   "en": "Becomes a consigned station",
+   "quote": "1971年（昭和46年）10月2日：業務委託駅化。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物扱いが廃止される",
+   "en": "Parcel handling is discontinued",
+   "quote": "2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "駅員無配置駅となる",
+   "en": "Becomes a station without station staff",
+   "quote": "12月1日：駅員無配置駅となる。ただし、国鉄職員による乗車券の販売を3月31日まで継続。",
+   "source": "S1"
+  },
+  {
+   "year": 1985,
+   "ja": "白糠町への簡易委託により乗車券発売が再開される",
+   "en": "Ticket sales resume through simplified consignment to Shiranuka",
+   "quote": "1985年（昭和60年）5月1日：白糠町への簡易委託により乗車券発売再開。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "北海道旅客鉄道（JR北海道）の駅となる",
+   "en": "Becomes a station of JR Hokkaido",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "委託営業が終了し、無人化される",
+   "en": "Consigned operations end and the station becomes unstaffed",
+   "quote": "2005年（平成17年）7月29日：委託営業終了・無人化。",
+   "source": "S1"
+  }
+ ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "no quote",
+   "item": {
+    "term": "信号場",
+    "text": "",
+    "quotes": [],
+    "source": ""
+   }
+  }
+ ],
  "corrected": []
 }

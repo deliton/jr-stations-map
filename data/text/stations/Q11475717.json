@@ -3,8 +3,8 @@
  "name_ja": "岩鼻駅",
  "town": "Q468765",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -132,9 +132,117 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "岩鼻駅は、山口県宇部市にある、西日本旅客鉄道宇部線の駅である。1990年5月1日に無人駅となる。",
+  "en": "Iwahana Station is a station on the Ube Line of JR West in Ube, Yamaguchi Prefecture. On May 1, 1990, it becomes an unstaffed station.",
+  "quotes": [
+   "岩鼻駅（いわはなえき）は、山口県宇部市岩鼻町にある、西日本旅客鉄道（JR西日本）宇部線の駅。",
+   "1990年（平成2年）5月1日：無人駅となる。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1914,
+   "ja": "宇部軽便鉄道の停留場として開設される。",
+   "en": "The station opens as a stop on a light railway.",
+   "quote": "1914年（大正3年）1月9日：宇部軽便鉄道が宇部新川駅 - 藤山駅（後の藤曲駅） - 宇部駅間で開業した際に、停留場として開設。",
+   "source": "S1"
+  },
+  {
+   "year": 1921,
+   "ja": "宇部鉄道の駅となる。",
+   "en": "Becomes a station of a railway company.",
+   "quote": "1921年（大正10年）12月21日：社名変更により宇部鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1938,
+   "ja": "駅舎が改築される。",
+   "en": "The station building is rebuilt.",
+   "quote": "1938年（昭和13年）：駅舎改築。",
+   "source": "S1"
+  },
+  {
+   "year": 1941,
+   "ja": "停車場となる。",
+   "en": "Becomes a railway stop.",
+   "quote": "1941年（昭和16年）6月10日認可：停車場となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1943,
+   "ja": "宇部鉄道が国有化され、宇部東線の駅となる。",
+   "en": "The railway company is nationalized, and the station becomes a station on an eastern line.",
+   "quote": "1943年（昭和18年）5月1日：宇部鉄道国有化。宇部東線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1945,
+   "ja": "宇部西線貨物支線として、居能駅との間が開業する。",
+   "en": "A freight branch line opens between here and Inō Station.",
+   "quote": "1945年（昭和20年）6月20日：宇部西線貨物支線として、居能駅 - 当駅間が開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1948,
+   "ja": "宇部東線が宇部線に改称され、当駅もその所属となる。",
+   "en": "The eastern line is renamed the Ube Line, and this station becomes part of it.",
+   "quote": "1948年（昭和23年）2月1日：宇部東線が宇部線に改称され、当駅もその所属となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1952,
+   "ja": "居能駅との間が宇部線に編入される。",
+   "en": "The section to Inō Station is incorporated into the Ube Line.",
+   "quote": "1952年（昭和27年）4月20日：小野田線貨物支線であった居能駅 - 当駅間が宇部線に編入。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "荷物扱いが廃止となる。",
+   "en": "Parcel handling is abolished.",
+   "quote": "1971年（昭和46年）10月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により西日本旅客鉄道の駅となる。",
+   "en": "Following the JNR breakup and privatization, the station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1990,
+   "ja": "無人駅となる。",
+   "en": "Becomes an unstaffed station.",
+   "quote": "1990年（平成2年）5月1日：無人駅となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "岩鼻公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "岩鼻公園"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "厚東川",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "厚東川"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

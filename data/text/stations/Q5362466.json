@@ -3,8 +3,8 @@
  "name_ja": "石部駅",
  "town": null,
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -142,9 +142,128 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "石部駅は、滋賀県湖南市にある西日本旅客鉄道（JR西日本）草津線の駅である。駅は旧石部町の中心街から西へ1 km程離れた所にある。",
+  "en": "Ishibe Station is a station on the Kusatsu Line of JR West in Konan, Shiga Prefecture. The station is about 1 km west of the center of the former town of Ishibe.",
+  "quotes": [
+   "石部駅（いしべえき）は、滋賀県湖南市石部西三丁目にある、西日本旅客鉄道（JR西日本）草津線の駅である。",
+   "旧石部町の中心街から西へ1 km程離れた所にあり、駅と中心街は滋賀県道118号線で結ばれている。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1889,
+   "ja": "関西鉄道の三雲駅 - 草津駅間開業時に、石部駅が唯一の中間駅として設置される",
+   "en": "With the opening of the Mikumo Station to Kusatsu Station section, Ishibe Station is set up as the only intermediate station on the Kansai Railway.",
+   "quote": "1889年（明治22年）12月15日：関西鉄道の創業路線である三雲駅 - 草津駅間開業時に、唯一の中間駅として設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道国有化により、石部駅が帝国鉄道庁の駅となる",
+   "en": "With the nationalization of the Kansai Railway, Ishibe Station becomes a station of the Imperial Railway Agency.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道国有化により、帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "線路名称制定により、石部駅が草津線の所属となる",
+   "en": "With the establishment of line names, Ishibe Station comes under the Kusatsu Line.",
+   "quote": "1909年（明治42年）10月12日：線路名称制定。草津線の所属となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "石部駅で貨物の取り扱いを廃止する",
+   "en": "Ishibe Station stops handling freight.",
+   "quote": "1971年（昭和46年）10月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "石部駅で荷物扱いを廃止する",
+   "en": "Ishibe Station stops handling parcels and luggage.",
+   "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、石部駅が西日本旅客鉄道の駅となる",
+   "en": "With the breakup and privatization of JNR, Ishibe Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "石部駅に自動改札機を設置し、供用を開始する",
+   "en": "Ishibe Station installs automatic ticket gates and begins operation.",
+   "quote": "1999年（平成10年）1月19日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "石部駅でICカード「ICOCA」の利用が可能となる",
+   "en": "Ishibe Station makes the IC card ICOCA usable.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "石部駅で新駅舎（南口駅舎）の供用を開始する",
+   "en": "Ishibe Station begins operating its new station building (the South Exit station building).",
+   "quote": "2022年（令和4年）9月30日：新駅舎（南口駅舎）の供用を開始する。",
+   "source": "S1"
+  },
+  {
+   "year": 2024,
+   "ja": "石部駅の駅舎と自由通路が年度鉄道建築協会賞「第69回 作品部門」に入選する",
+   "en": "The station building and free passage of Ishibe Station are selected for the 69th Works category of the annual Railway Architecture Association Award.",
+   "quote": "2024年（令和6年）：駅舎と自由通路が年度鉄道建築協会賞「第69回 作品部門」に入選。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "石部駅で出札窓口の営業を終了する",
+   "en": "Ishibe Station ends ticket window sales.",
+   "quote": "2026年（令和8年）8月31日：出札窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "東海道石部宿歴史民俗資料館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "当駅は東海道石部宿歴史民俗資料館の最寄り駅でもあるが、同施設は駅から南へやや離れた所にあり、その付近には石部宿場の里・雨山文化運動公園・湖南市立石部中学校がある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "石部宿場の里",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "当駅は東海道石部宿歴史民俗資料館の最寄り駅でもあるが、同施設は駅から南へやや離れた所にあり、その付近には石部宿場の里・雨山文化運動公園・湖南市立石部中学校がある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "雨山文化運動公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "当駅は東海道石部宿歴史民俗資料館の最寄り駅でもあるが、同施設は駅から南へやや離れた所にあり、その付近には石部宿場の里・雨山文化運動公園・湖南市立石部中学校がある。"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

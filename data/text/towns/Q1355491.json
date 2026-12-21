@@ -3,8 +3,8 @@
  "name_ja": "美瑛町",
  "name_en": "Biei",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -70,8 +70,62 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1900,
+   "ja": "美瑛村が石狩国上川郡神楽村から分村して成立する。",
+   "en": null,
+   "quote": "1900年（明治33年）：石狩国上川郡神楽村から分村し、美瑛村となる。",
+   "source": "S2"
+  },
+  {
+   "year": 1940,
+   "ja": "町制の施行により美瑛町となる。",
+   "en": "With the start of town government, Biei becomes Biei Town.",
+   "quote": "1940年（昭和15年）：町制施行で美瑛町となる。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1858年に松浦武四郎が美瑛を調査した。",
+   "en": "In 1858, an explorer surveyed Biei.",
+   "quotes": [
+    "1858年（安政5年）：松浦武四郎が美瑛を調査。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1932年に美瑛貯水池（聖台ダム）の建設が始まった。",
+   "en": "In 1932, construction began on the Biei reservoir dam.",
+   "quotes": [
+    "1932年（昭和07年）：美瑛貯水池（聖台ダム）の建設が始まる。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1987年に風景写真家前田真三のフォトギャラリー「拓真館」がオープンした。",
+   "en": "In 1987, a photo gallery of a landscape photographer opened.",
+   "quotes": [
+    "1987年（昭和62年）：風景写真家前田真三のフォトギャラリー「拓真館」オープン。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1978年に「北海道歩くスキー交歓会」が初めて開催された。",
+   "en": "In 1978, the Hokkaido Cross-Country Skiing Exchange Meeting was held for the first time.",
+   "quotes": [
+    "1978年（昭和53年）：「北海道歩くスキー交歓会」（現在の「宮様国際スキーマラソン」）初開催。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "Biei Village is formed by splitting from Kagura Village in a former province in Hokkaido."
+  }
+ ],
  "corrected": []
 }

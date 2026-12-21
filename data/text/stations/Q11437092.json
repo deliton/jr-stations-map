@@ -3,8 +3,8 @@
  "name_ja": "大河原駅",
  "town": "Q1203714",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -143,9 +143,102 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "大河原駅は、京都府南山城村にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+  "en": "Ōkawara Station is a station on the Kansai Main Line, operated by JR West, in Minamiyamashiro, Kyoto Prefecture.",
+  "quotes": [
+   "大河原駅（おおかわらえき）は、京都府相楽郡南山城村大字北大河原小字欠ヶ原にある、西日本旅客鉄道（JR西日本）関西本線の駅。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1897,
+   "ja": "関西鉄道の駅として開業する",
+   "en": "Opens as a station of the Kansai Railway",
+   "quote": "1897年（明治30年）11月11日：関西鉄道の路線として、上野駅（現在の伊賀上野駅） - 加茂駅間が開通した際に、同社の駅（一般駅）として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "関西鉄道の国有化により、官営鉄道の駅となる",
+   "en": "Becomes a government railway station when the Kansai Railway is nationalized",
+   "quote": "1907年（明治40年）10月1日：関西鉄道が国有化。官営鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1953,
+   "ja": "南山城水害で駅舎が流失する",
+   "en": "Has its station building washed away in the Minamiyamashiro flood",
+   "quote": "1953年（昭和28年）8月15日：南山城水害で駅舎が流失。玉水駅も同様。",
+   "source": "S1"
+  },
+  {
+   "year": 1954,
+   "ja": "駅舎が再建される",
+   "en": "Has its station building rebuilt",
+   "quote": "1954年（昭和29年）3月31日：駅舎再建。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "貨物営業が廃止され、旅客駅となる",
+   "en": "Ends freight operations and becomes a passenger-only station",
+   "quote": "1970年（昭和45年）8月1日：貨物営業廃止（旅客駅となる）。",
+   "source": "S1"
+  },
+  {
+   "year": 1983,
+   "ja": "荷物扱いが廃止され、駅員無配置駅となる",
+   "en": "Ends parcel handling and becomes an unstaffed station",
+   "quote": "1983年（昭和58年）5月1日：荷物扱い廃止、駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道の駅となる",
+   "en": "Becomes a station of JR West when JNR is split up and privatized",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "ICカード「ICOCA」の利用が可能となる",
+   "en": "Becomes usable with the IC card ICOCA",
+   "quote": "3月13日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2025,
+   "ja": "終日無人化となる",
+   "en": "Becomes unattended all day",
+   "quote": "2025年（令和7年）4月1日：終日無人化。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "真輪院",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "真輪院"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "戀志谷神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "戀志谷神社"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

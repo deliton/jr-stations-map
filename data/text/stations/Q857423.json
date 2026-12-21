@@ -3,8 +3,8 @@
  "name_ja": "長滝駅",
  "town": "Q852018",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -172,10 +172,118 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "長滝駅は、大阪府泉佐野市にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+  "en": "Nagataki Station is a station on the Hanwa Line of West Japan Railway Company (JR West) in Izumisano, Osaka Prefecture.",
+  "quotes": [
+   "長滝駅（ながたきえき）は、大阪府泉佐野市長滝にある、西日本旅客鉄道（JR西日本）阪和線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1930,
+   "ja": "阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅間の延伸により開業する",
+   "en": "The station opens with the extension of the line from Izumi-Fuchū Station to a station of a former private railway company.",
+   "quote": "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸により開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1940,
+   "ja": "阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる",
+   "en": "The former railway company is absorbed by Nankai Railway and the station becomes a station on the Nankai Yamate Line.",
+   "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1944,
+   "ja": "戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる",
+   "en": "Wartime nationalization puts the station under state ownership, and it becomes a station on the Hanwa Line of the Ministry of Transport and Communications (JNR).",
+   "quote": "1944年（昭和19年）5月1日：戦時買収により国有化され、運輸通信省（国鉄）阪和線の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1977,
+   "ja": "荷物扱いを廃止する",
+   "en": "The station stops handling parcels.",
+   "quote": "1977年（昭和52年）6月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "貨物の取り扱いを廃止する",
+   "en": "The station stops handling freight.",
+   "quote": "1984年（昭和59年）2月1日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "Following the division and privatization of JNR, the station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1998,
+   "ja": "自動改札機を設置し、供用を開始する",
+   "en": "The station installs automatic ticket gates and begins operation.",
+   "quote": "1998年（平成10年）6月17日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」の利用が可能となる",
+   "en": "The IC card ICOCA can be used at the station.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "蟻通神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "蟻通神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "意賀美神社",
+   "reading": "おがみじんじゃ",
+   "name_en": "Ogami Shrine",
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "意賀美神社（おがみじんじゃ）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "明福寺",
+   "reading": "みょうふくじ",
+   "name_en": "Myōfukuji",
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "明福寺（みょうふくじ）"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 2019,
+    "text": "みどりの窓口が営業終了し、同年4月1日より終日無人駅となる",
+    "quote": "2019年（平成31年）",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "柳本駅",
  "town": "Q502196",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -172,9 +172,146 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "柳本駅は、奈良県天理市にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。駅の周辺には黒塚古墳などがある。",
+  "en": "Yanagimoto Station is a station in Tenri City, Nara Prefecture, on the Sakurai Line of JR West, a line that has a local nickname. Nearby are ancient burial mounds, including a keyhole-shaped tomb.",
+  "quotes": [
+   "柳本駅（やなぎもとえき）は、奈良県天理市柳本町にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+   "黒塚古墳 - 前方後円墳で地元民には《くろづか》という名称で親しまれ、かつては公園と一体となった子供達の遊び場だった。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "柳本駅が奈良鉄道の駅として開業する",
+   "en": "Yanagimoto Station opens as a station of a private railway company.",
+   "quote": "1898年（明治31年）5月11日：奈良鉄道が京終駅 - 桜井駅間で開業した際に設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1905,
+   "ja": "柳本駅が関西鉄道の駅となる",
+   "en": "Yanagimoto Station becomes a station of another private railway company.",
+   "quote": "1905年（明治38年）2月7日：関西鉄道への路線譲渡により、同社の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "柳本駅が帝国鉄道庁の駅となる",
+   "en": "Yanagimoto Station becomes a station of a government railway agency.",
+   "quote": "1907年（明治40年）10月1日：関西鉄道国有化。帝国鉄道庁の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1930,
+   "ja": "現駅舎が竣工する",
+   "en": "The current station building is completed.",
+   "quote": "1930年（昭和5年）：現駅舎が竣工。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "柳本駅で貨物の取り扱いが廃止となる",
+   "en": "Freight handling at Yanagimoto Station is discontinued.",
+   "quote": "1970年（昭和45年）10月15日：貨物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "柳本駅で荷物扱いが廃止となる",
+   "en": "Parcel handling at Yanagimoto Station is discontinued.",
+   "quote": "1984年（昭和59年）2月1日：荷物扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "柳本駅が西日本旅客鉄道（JR西日本）の駅となる",
+   "en": "Yanagimoto Station becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2002,
+   "ja": "柳本駅が無人駅となる",
+   "en": "Yanagimoto Station becomes an unstaffed station.",
+   "quote": "2002年（平成14年）3月23日：無人駅となる",
+   "source": "S1"
+  },
+  {
+   "year": 2005,
+   "ja": "柳本駅でICカード「ICOCA」の利用が可能となる",
+   "en": "The IC card ICOCA can be used at Yanagimoto Station.",
+   "quote": "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "柳本駅の駅舎が天理市に無償譲渡される",
+   "en": "The station building of Yanagimoto Station is transferred free of charge to Tenri City.",
+   "quote": "2018年（平成30年）11月：JR西日本から天理市に駅舎が無償譲渡される。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "柳本駅にIC乗車券専用の西口改札が使用開始される",
+   "en": "A west exit ticket gate dedicated to IC travel cards starts operating at Yanagimoto Station.",
+   "quote": "4月1日：IC乗車券専用の西口改札が使用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "柳本駅の駅舎内に多目的利用施設がオープンする",
+   "en": "A multipurpose facility opens inside the station building of Yanagimoto Station.",
+   "quote": "4月27日：駅舎リニューアル、駅舎内にカフェや販売スペースなどの多目的利用施設がオープン。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "黒塚古墳",
+   "reading": null,
+   "name_en": null,
+   "ja": "前方後円墳である。",
+   "en": "It is a keyhole-shaped burial mound.",
+   "quotes": [
+    "黒塚古墳 - 前方後円墳で地元民には《くろづか》という名称で親しまれ、かつては公園と一体となった子供達の遊び場だった。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "櫛山古墳",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "櫛山古墳"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "行燈山古墳",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "行燈山古墳（崇神天皇陵）"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "長岳寺",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "長岳寺"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

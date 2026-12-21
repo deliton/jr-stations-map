@@ -3,8 +3,8 @@
  "name_ja": "佃駅",
  "town": "Q990371",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -83,10 +83,76 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "佃駅は、徳島県三好市にある四国旅客鉄道（JR四国）の駅である。吉野川南岸の低地に位置する。",
+  "en": "Tsukuda Station is a station of JR Shikoku in Miyoshi, Tokushima Prefecture. It is located in a lowland on the south bank of a major river.",
+  "quotes": [
+   "佃駅（つくだえき）は、徳島県三好市井川町西井川にある四国旅客鉄道（JR四国）の駅である。",
+   "吉野川南岸の低地に位置する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1950,
+   "ja": "佃駅が開業する。当初は土讃線の列車のみ停車する",
+   "en": "Tsukuda Station opens. Initially, only Dosan Line trains stop there.",
+   "quote": "1950年（昭和25年）1月10日：佃信号場を格上げして佃駅開業。当初は土讃線の列車のみ停車。",
+   "source": "S1"
+  },
+  {
+   "year": 1962,
+   "ja": "新ホームが設置され、徳島本線の列車も停車を開始する",
+   "en": "A new platform is installed, and trains on another line also begin to stop.",
+   "quote": "1962年（昭和37年）7月18日：新ホームを設置して徳島本線の列車も停車開始。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "手荷物及び小荷物の取り扱いを廃止する",
+   "en": "The station stops handling luggage and small parcels.",
+   "quote": "1970年（昭和45年）10月1日：手荷物及び小荷物の取り扱いを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1983,
+   "ja": "無人駅となる（簡易委託駅化）",
+   "en": "The station becomes unstaffed (converted to a simplified contracted station).",
+   "quote": "1983年（昭和58年）4月1日：無人駅化。（簡易委託駅化）。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により四国旅客鉄道が駅を継承する",
+   "en": "JNR is split up and privatized, and JR Shikoku takes over the station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により四国旅客鉄道が継承。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "幸福神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "幸福神社"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "before the station opened and not about it",
+   "item": {
+    "year": 1929,
+    "text": "佃信号場が開設され、徳島本線の分岐点となる",
+    "quote": "1929年（昭和4年）4月28日：讃予線（現在の土讃線）が讃岐財田駅から延伸。徳島本線（現在の徳島線）の分岐点として佃信号場開設。",
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

@@ -3,8 +3,8 @@
  "name_ja": "筬島駅",
  "town": "Q599841",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -214,10 +214,137 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "筬島駅は、北海道音威子府村にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。1922年（大正11年）11月8日に開業した。",
+  "en": "Osashima Station is a station on the Sōya Main Line, operated by JR Hokkaido, in Otoineppu, Hokkaido. It opened on November 8, 1922.",
+  "quotes": [
+   "筬島駅（おさしまえき）は、北海道（上川総合振興局）中川郡音威子府村物満内（ものまない）にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+   "1922年（大正11年）11月8日：鉄道省天塩線音威子府駅 - 誉平駅（後の天塩中川駅）間開通に伴い開業。一般駅。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1922,
+   "ja": "鉄道省の天塩線の一般駅として開業する。",
+   "en": "Opens as an ordinary station on a line of the Railway Ministry.",
+   "quote": "1922年（大正11年）11月8日：鉄道省天塩線音威子府駅 - 誉平駅（後の天塩中川駅）間開通に伴い開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1977,
+   "ja": "貨物の取り扱いが終了する。",
+   "en": "Freight handling ends.",
+   "quote": "1977年（昭和52年）5月25日：貨物の取り扱いが終了。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "荷物の取り扱いが終了する。",
+   "en": "Parcel handling ends.",
+   "quote": "2月1日：荷物の取り扱いが終了。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "駅員無配置駅となり、出改札要員が廃止される。",
+   "en": "Becomes an unstaffed station with no station staff, and ticket-issuing and gate staff are abolished.",
+   "quote": "11月10日：駅員無配置駅となり、出改札要員廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "交換設備が廃止され、無人化される。",
+   "en": "Passing track facilities are abolished and the station becomes unmanned.",
+   "quote": "1986年（昭和61年）11月1日：交換設備を廃止し無人化。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "北海道旅客鉄道（JR北海道）の駅となる。",
+   "en": "Becomes a station of JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "全普通列車が停車するようになる。",
+   "en": "All ordinary trains start to stop here.",
+   "quote": "3月26日：同日のダイヤ改正に伴う普通列車の減便で音威子府駅 - 幌延駅間の普通列車が5往復から3往復となり、全普通列車が停車するようになる。それ以前は夜間の上り普通列車1本が通過した。",
+   "source": "S1"
+  },
+  {
+   "year": 2016,
+   "ja": "JR北海道が当駅の廃止の意向を地元に伝えた旨が報道される。",
+   "en": "Media report that JR Hokkaido has told the local community that it intends to abolish the station.",
+   "quote": "7月上旬：JR北海道が当駅と南美深駅（美深町）、歌内駅（中川町）を2017年（平成29年）3月のダイヤ改正に合わせて廃止する意向を地元に伝えた旨が報道される。",
+   "source": "S1"
+  },
+  {
+   "year": 2017,
+   "ja": "JR北海道が当面の間自社の費用で存続させる意向であることが報道される。",
+   "en": "Media report that JR Hokkaido intends to keep the station running at its own cost for the time being.",
+   "quote": "4月：当駅含む上記の3駅について、JR北海道が当面の間自社の費用で存続させる意向であることが報道される。",
+   "source": "S1"
+  },
+  {
+   "year": 2019,
+   "ja": "JR北海道が沿線自治体に存続か廃止かの方針を報告するよう要請する。",
+   "en": "JR Hokkaido asks the local municipalities to report whether the station should be kept or abolished.",
+   "quote": "2019年（令和元年）12月3日：JR北海道が沿線自治体に対し、宗谷本線活性化推進協議会を通じて当駅含む29駅について、自治体による維持管理もしくは費用負担による存続か、2021年（令和3年）3月での廃止かの方針を2020年3月までに報告するよう要請。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "JR北海道が音威子府村による維持管理への移行を発表する。",
+   "en": "JR Hokkaido announces that maintenance will shift to Otoineppu.",
+   "quote": "2020年（令和2年）12月9日：JR北海道が、2021年度より地元自治体（音威子府村）による維持管理に移行することを発表。",
+   "source": "S1"
+  },
+  {
+   "year": 2021,
+   "ja": "音威子府村による維持管理に移行する。",
+   "en": "Maintenance shifts to Otoineppu.",
+   "quote": "2021年（令和3年）4月：音威子府村による維持管理に移行。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "エコミュージアムおさしまセンター BIKKYアトリエ3モア",
+   "reading": null,
+   "name_en": null,
+   "ja": "旧・筬島小学校の校舎をアトリエとした彫刻家、砂澤ビッキの作品が展示されている場所である。",
+   "en": "A place where works by a sculptor are displayed, the sculptor having used the former elementary school building as a studio.",
+   "quotes": [
+    "エコミュージアムおさしまセンター BIKKYアトリエ3モア（砂澤ビッキ記念館）...旧・筬島小学校。校舎をアトリエとした彫刻家、砂澤ビッキの作品が展示されている。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "北海道命名之地",
+   "reading": null,
+   "name_en": null,
+   "ja": "探検家松浦武四郎が「北海道」の名を考案したとされる場所である。",
+   "en": "The place where an explorer is said to have devised the name Hokkaido.",
+   "quotes": [
+    "北海道命名之地 - 探検家松浦武四郎が同地のアイヌの古老より聞いた話をもとに「北海道」の名を考案したとされる。筬島大橋を渡り国道40号を佐久方面へ約2km。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "オサネコ",
+   "reading": null,
+   "term_en": "fish weir",
+   "ja": "アイヌの人々が簗を指して呼んでいた語であるとされる。",
+   "en": "A word the Ainu people are said to have used to refer to a fish weir.",
+   "quotes": [
+    "この「オサネコ」という語はアイヌの人々が簗を指して呼んでいた語であるとされている。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

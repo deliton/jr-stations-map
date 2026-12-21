@@ -3,8 +3,8 @@
  "name_ja": "芦別市",
  "name_en": "Ashibetsu",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -90,8 +90,91 @@
    "source": "S2"
   }
  ],
- "timeline": [],
- "highlights": [],
- "dropped": [],
+ "timeline": [
+  {
+   "year": 1906,
+   "ja": "二級町村制が施行され、芦別村となる。",
+   "en": null,
+   "quote": "1906年 :二級町村制施行「芦別村」",
+   "source": "S2"
+  },
+  {
+   "year": 1923,
+   "ja": "一級町村制が施行され、芦別村となる。",
+   "en": null,
+   "quote": "1923年 :一級町村制施行「芦別村」",
+   "source": "S2"
+  },
+  {
+   "year": 1941,
+   "ja": "町制が施行され、芦別町となる。",
+   "en": "The town system takes effect, and Ashibetsu becomes a town.",
+   "quote": "1941年 :町制施行「芦別町」",
+   "source": "S2"
+  },
+  {
+   "year": 1953,
+   "ja": "市制が施行され、芦別市となる。",
+   "en": "The city system takes effect, and Ashibetsu becomes a city.",
+   "quote": "1953年 :市制施行「芦別市」",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1857年に松浦武四郎が空知川流域で石炭を発見した。",
+   "en": "In 1857, an explorer discovered coal along a river basin in Ashibetsu.",
+   "quotes": [
+    "1857年（安政4年） :松浦武四郎が空知川流域で石炭を発見。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1893年に佐藤伝治郎がパンケホロナイ川右岸に移住し、芦別の開基となった。",
+   "en": "In 1893, a settler moved to the right bank of a river and became the founder of Ashibetsu.",
+   "quotes": [
+    "1893年（明治26年） :歌志内で魚屋を営んでいた佐藤伝治郎（山形県出身）がパンケホロナイ川右岸に移住。＜芦別開基＞"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1952年に発電所の建設現場でがけ崩れが発生し、死者3人を出した。",
+   "en": "In 1952, a collapse of a slope occurred at a power plant construction site, killing three people.",
+   "quotes": [
+    "1952年 :発電所の建設現場でがけ崩れが発生。死者3人、重軽傷者15人。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "1984年に「星の降る里・芦別」を宣言した。",
+   "en": "In 1984, Ashibetsu declared itself a hometown of falling stars.",
+   "quotes": [
+    "1984年（昭和59年）「星の降る里・芦別」宣言"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "text not supported by quote",
+   "item": {
+    "year": 1900,
+    "text": "歌志内村から分立し、芦別村が発足する。",
+    "quote": "歌志内村から、芦別村として分立し、芦別村戸長役場を設置。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "The Second-Class Town and Village System takes effect, and Ashibetsu becomes a village."
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "The First-Class Town and Village System takes effect, and Ashibetsu becomes a village."
+  }
+ ],
  "corrected": []
 }

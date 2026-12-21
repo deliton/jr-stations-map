@@ -3,8 +3,8 @@
  "name_ja": "大成駅",
  "town": "Q1210480",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -104,10 +104,89 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "大成駅は、北海道旅客鉄道（JR北海道）根室本線の駅である。所在地は北海道芽室町である。",
+  "en": "Taisei Station is a station on the Nemuro Main Line operated by JR Hokkaido. It is located in Memuro, Hokkaido.",
+  "quotes": [
+   "大成駅（たいせいえき）は、北海道河西郡芽室町東芽室南2線にある北海道旅客鉄道（JR北海道）根室本線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1986,
+   "ja": "日本国有鉄道の大成臨時乗降場として開業する。旅客のみ取扱いで、開業当時から無人駅である。",
+   "en": "JNR opens Taisei as a temporary stop handling passengers only, and it is unstaffed from opening.",
+   "quote": "1986年（昭和61年）11月1日：日本国有鉄道の大成臨時乗降場として開業。旅客のみ取扱い。開業当時から無人駅であった。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化によりJR北海道に継承され、駅に昇格する。",
+   "en": "With the breakup and privatization of JNR, the stop passes to JR Hokkaido and is upgraded to a station.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR北海道に継承。同時に駅に昇格。",
+   "source": "S1"
+  },
+  {
+   "year": 2004,
+   "ja": "ホームを延伸し、定期列車のドアカットを廃止する。",
+   "en": "The platform is extended, and door-cut operation for scheduled trains is abolished.",
+   "quote": "2004年（平成16年）4月：ホームを延伸し、定期列車のドアカットを廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 2007,
+   "ja": "芽室高校生徒会の働きかけにより、10時台に新得方面の列車1本が停車拡大する。",
+   "en": "At the request of the student council of a high school in Memuro, one train toward Shintoku in the 10 o'clock hour begins stopping here.",
+   "quote": "2007年（平成19年）10月1日：芽室高校生徒会から停車増の働きかけにより、同日のダイヤ改正で10時台に新得方面の列車1本が停車拡大。",
+   "source": "S1"
+  },
+  {
+   "year": 2008,
+   "ja": "18時台に帯広方面の列車1本が停車拡大する。",
+   "en": "One train toward Obihiro in the 18:00 hour begins stopping here.",
+   "quote": "2008年（平成20年）3月15日：同日のダイヤ改正で18時台に帯広方面の列車1本が停車拡大。",
+   "source": "S1"
+  },
+  {
+   "year": 2020,
+   "ja": "普通列車（快速列車は除く）の全列車が当駅に停車する。",
+   "en": "All ordinary trains (excluding rapid trains) stop at this station.",
+   "quote": "2020年（令和2年）3月14日：同日のダイヤ改正にて、普通列車（快速列車は除く）の全列車が当駅に停車。",
+   "source": "S1"
+  },
+  {
+   "year": 2022,
+   "ja": "快速列車の運転が終了し、定期通過列車は特急列車のみとなる。",
+   "en": "Rapid train service ends, leaving limited express trains as the only scheduled trains that pass through without stopping.",
+   "quote": "2022年（令和4年）3月12日：同日のダイヤ改正にて、快速列車の運転が終了したため、定期通過列車は特急列車のみとなる。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "北海道芽室高等学校",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "北海道芽室高等学校"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "glossary",
+   "reason": "no quote",
+   "item": {
+    "term": "電報略号",
+    "text": "",
+    "quotes": [],
+    "source": "S1"
+   }
+  }
+ ],
  "corrected": []
 }

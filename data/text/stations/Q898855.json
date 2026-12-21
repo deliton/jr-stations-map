@@ -3,8 +3,8 @@
  "name_ja": "御影駅",
  "town": "Q1210528",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -173,10 +173,131 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "御影駅は、北海道上川郡清水町にある北海道旅客鉄道（JR北海道）根室本線の駅である。1907年に国有鉄道の佐念頃駅として開業し、1922年に御影駅に改称された。",
+  "en": "Mikage Station is a station on the Nemuro Main Line of JR Hokkaido in Shimizu, Hokkaido. It opened in 1907 as Sanenkoro Station of the national railway and was renamed Mikage Station in 1922.",
+  "quotes": [
+   "御影駅（みかげえき）は、北海道上川郡清水町御影本通1丁目にある北海道旅客鉄道（JR北海道）根室本線の駅である。",
+   "1907年（明治40年）9月8日：国有鉄道の佐念頃駅（さねんころえき）として開業。一般駅。",
+   "1922年（大正11年）10月15日：御影駅に改称。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1907,
+   "ja": "この駅は国有鉄道の佐念頃駅として開業する。",
+   "en": "This station opens as Sanenkoro Station of the national railway in 1907.",
+   "quote": "1907年（明治40年）9月8日：国有鉄道の佐念頃駅（さねんころえき）として開業。一般駅。",
+   "source": "S1"
+  },
+  {
+   "year": 1922,
+   "ja": "この駅は御影駅に改称される。",
+   "en": "This station is renamed Mikage Station in 1922.",
+   "quote": "1922年（大正11年）10月15日：御影駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1967,
+   "ja": "清水町の国鉄利用債引き受けにより、この駅の駅舎改築が着工される。",
+   "en": "Through Shimizu's underwriting of JNR-use bonds, reconstruction of this station building begins.",
+   "quote": "7月24日：清水町の国鉄利用債引き受けにより、駅舎改築着工。",
+   "source": "S1"
+  },
+  {
+   "year": 1967,
+   "ja": "この駅の駅舎改築が落成する。",
+   "en": "Reconstruction of this station building is completed.",
+   "quote": "11月22日（25日とも）：駅舎改築落成（費用1,100万円、駅前舗装含む）。",
+   "source": "S1"
+  },
+  {
+   "year": 1971,
+   "ja": "この駅の貨物取扱いが廃止され、業務委託化される。",
+   "en": "Freight handling at this station is abolished and operations are outsourced.",
+   "quote": "10月2日：貨物取扱い廃止。業務委託化。管理下にあった平野川信号場は十勝清水駅の管轄、上芽室信号場は芽室駅管轄となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1977,
+   "ja": "この駅に跨線橋が設置される。",
+   "en": "A footbridge over the tracks is installed at this station.",
+   "quote": "1977年（昭和52年）11月：跨線橋設置。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "この駅の荷物取扱いが廃止される。",
+   "en": "Parcel handling at this station is abolished.",
+   "quote": "2月1日：荷物取扱い廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1984,
+   "ja": "この駅が無人化される。",
+   "en": "This station becomes unstaffed.",
+   "quote": "12月1日：駅無人化。",
+   "source": "S1"
+  },
+  {
+   "year": 1986,
+   "ja": "この駅の交換設備が廃止される。",
+   "en": "The passing loop facilities at this station are abolished.",
+   "quote": "1986年（昭和61年）10月25日：交換設備廃止。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、この駅が北海道旅客鉄道の駅となる。",
+   "en": "Through the division and privatization of JNR, this station becomes a station of JR Hokkaido.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、北海道旅客鉄道（JR北海道）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1990,
+   "ja": "この駅に交換設備が新設される。",
+   "en": "Passing loop facilities are newly installed at this station.",
+   "quote": "1990年（平成2年）8月30日：同月26日からの工事により交換設備新設。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "御影公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "御影公園"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "佐念頃",
+   "reading": null,
+   "term_en": "",
+   "ja": "佐念頃は、この駅の当初の駅名である。",
+   "en": "Sanenkoro was the original name of this station.",
+   "quotes": [
+    "当初の駅名「佐念頃」はアイヌ語の「サンエンコロ（san-enkor)」（出ている・鼻）に由来するとされ、山田秀三は「十勝川の方に向かって出っ張っている山崎のこと」としている。"
+   ],
+   "source": "S1"
+  },
+  {
+   "term_ja": "御影石",
+   "reading": null,
+   "term_en": "granite",
+   "ja": "御影石は、日高山脈より算出される花崗岩である。",
+   "en": "Granite quarried from a mountain range.",
+   "quotes": [
+    "命名の経緯としては、「佐念頃」がどの地点を指すのか不明とされたこと、近く皇太子（のちの昭和天皇）の来道が予定されている中で、「女性の体の一部を連想」「『核（さね）』（陰核）を連想する発音」「語呂が悪い」「語調に問題」といった懸念があり、村有志で検討の結果、日高山脈より算出される花崗岩（御影石）に因んで命名された。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }

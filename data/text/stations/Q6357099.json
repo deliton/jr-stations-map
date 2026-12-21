@@ -3,8 +3,8 @@
  "name_ja": "上有田駅",
  "town": "Q668427",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -102,9 +102,132 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
+ "about": {
+  "ja": "上有田駅は、佐賀県有田町にある、九州旅客鉄道（JR九州）佐世保線の駅である。",
+  "en": "Kami-Arita Station is a station on the Sasebo Line of JR Kyushu, in Arita, Saga Prefecture.",
+  "quotes": [
+   "上有田駅（かみありたえき）は、佐賀県西松浦郡有田町中樽一丁目にある、九州旅客鉄道（JR九州）佐世保線の駅である。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "九州鉄道により中樽駅として開業し、貨物のみを取り扱う。",
+   "en": "Opens as Nakadaru Station on the Kyushu Railway, handling only freight.",
+   "quote": "1898年（明治31年）10月1日：九州鉄道により中樽駅（なかだるえき）として開業。貨物のみを取り扱う。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "九州鉄道が国有化される。",
+   "en": "The Kyushu Railway is nationalized.",
+   "quote": "1907年（明治40年）7月1日：九州鉄道が国有化。",
+   "source": "S1"
+  },
+  {
+   "year": 1909,
+   "ja": "旅客の取り扱いを開始し、上有田駅に改称する。",
+   "en": "Begins handling passengers and is renamed Kami-Arita Station.",
+   "quote": "1909年（明治42年）5月1日：旅客の取り扱いを開始、上有田駅（かみありたえき）に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1972,
+   "ja": "貨物の取り扱いを廃止し、駅員無配置駅となる。",
+   "en": "Stops handling freight and becomes an unstaffed station.",
+   "quote": "1972年（昭和47年）6月1日：貨物の取り扱いを廃止。駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、九州旅客鉄道（JR九州）の駅となる。",
+   "en": "Becomes a station of JR Kyushu as JNR is divided and privatized.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、九州旅客鉄道（JR九州）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2024,
+   "ja": "ICカード「SUGOCA」の利用が開始される。",
+   "en": "The SUGOCA IC card begins to be used.",
+   "quote": "2024年（令和6年）10月3日：ICカード「SUGOCA」の利用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2026,
+   "ja": "上有田駅で簡易委託を解除し、切符販売を終了する。",
+   "en": "Kami-Arita Station ends its simplified entrustment arrangement and stops selling tickets.",
+   "quote": "2026年（令和8年）5月30日：この日をもって簡易委託を解除し、同駅での切符販売を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "有田町有田内山伝統的建造物群保存地区",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "有田町有田内山伝統的建造物群保存地区"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "有田町歴史民俗資料館東館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "有田町歴史民俗資料館東館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "有田陶磁美術館",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "有田陶磁美術館"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "陶山神社",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "陶山神社"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "黒髪山",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "黒髪山"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "有田のイチョウ",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "有田のイチョウ"
+   ],
+   "source": "S1"
+  }
+ ],
  "glossary": [],
  "dropped": [],
  "corrected": []

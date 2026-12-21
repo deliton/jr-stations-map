@@ -3,8 +3,8 @@
  "name_ja": "京田辺駅",
  "town": "Q816728",
  "generated_on": "2026-12-21",
- "status": "dry-run",
- "model": null,
+ "status": "ai",
+ "model": "claude-haiku-5-5",
  "prompt_version": 8,
  "notice": {
   "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
@@ -223,10 +223,131 @@
    "source": "S1"
   }
  ],
- "about": null,
- "timeline": [],
- "places": [],
- "glossary": [],
+ "about": {
+  "ja": "京田辺駅は、京都府京田辺市にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。京田辺市の代表駅の1つである。駅東方約300mに近鉄京都線の新田辺駅がある。",
+  "en": "Kyōtanabe Station is a station of the JR West Katamachi Line (Gakkentoshi Line) in Kyōtanabe, Kyoto Prefecture. It is one of the main stations of Kyōtanabe. About 300 m east is a station on the Kyoto Line of a private railway.",
+  "quotes": [
+   "京田辺駅（きょうたなべえき）は、京都府京田辺市田辺久戸にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。",
+   "京田辺市の代表駅の1つ。",
+   "駅東方約300mに近鉄京都線の新田辺駅があり、徒歩7分程度で到着する。"
+  ]
+ },
+ "timeline": [
+  {
+   "year": 1898,
+   "ja": "関西鉄道の田辺駅として開業する。",
+   "en": "Opens as a station on the Kansai Railway.",
+   "quote": "1898年（明治31年）4月12日：関西鉄道長尾駅 - 新木津駅（廃止）間延伸時に、同社の田辺駅として開業。",
+   "source": "S1"
+  },
+  {
+   "year": 1907,
+   "ja": "国有化され、官営鉄道の駅となる。",
+   "en": "Is nationalized and becomes a station of the government railway.",
+   "quote": "1907年（明治40年）10月1日：国有化され、官営鉄道の駅になる。",
+   "source": "S1"
+  },
+  {
+   "year": 1970,
+   "ja": "貨物および荷物の取り扱いを廃止し、駅員無配置駅となる。",
+   "en": "Stops handling freight and parcels and becomes an unstaffed station.",
+   "quote": "1970年（昭和45年）10月1日：貨物および荷物扱い廃止。駅員無配置駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1987,
+   "ja": "国鉄分割民営化により、JR西日本の駅となる。",
+   "en": "With the privatization of JNR, becomes a station of JR West.",
+   "quote": "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。",
+   "source": "S1"
+  },
+  {
+   "year": 1997,
+   "ja": "京田辺駅に改称される。",
+   "en": "Is renamed Kyōtanabe Station.",
+   "quote": "1997年（平成9年）3月8日：京田辺市制施行開始に先立ち、京田辺駅に改称。",
+   "source": "S1"
+  },
+  {
+   "year": 1999,
+   "ja": "自動改札機を設置し、供用を開始する。",
+   "en": "Installs automatic ticket gates and begins service.",
+   "quote": "2月22日：自動改札機を設置し、供用開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2000,
+   "ja": "橋上駅舎化工事に伴い、仮駅舎に移転する。",
+   "en": "Moves to a temporary station building for the construction of the elevated station building.",
+   "quote": "2000年（平成12年）3月11日：橋上駅舎化工事に伴い、仮駅舎に移転。",
+   "source": "S1"
+  },
+  {
+   "year": 2002,
+   "ja": "橋上駅舎の使用を開始する。",
+   "en": "Begins using the elevated station building.",
+   "quote": "2月2日：橋上駅舎の使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2003,
+   "ja": "ICカード「ICOCA」の利用が可能となる。",
+   "en": "IC card ICOCA becomes available.",
+   "quote": "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+   "source": "S1"
+  },
+  {
+   "year": 2018,
+   "ja": "駅ナンバリングの使用を開始する。",
+   "en": "Begins using station numbering.",
+   "quote": "2018年（平成30年）3月17日：駅ナンバリングが導入され、使用を開始。",
+   "source": "S1"
+  },
+  {
+   "year": 2023,
+   "ja": "みどりの窓口の営業を終了する。",
+   "en": "The Green Window ticket office closes.",
+   "quote": "11月30日：みどりの窓口の営業を終了。",
+   "source": "S1"
+  }
+ ],
+ "places": [
+  {
+   "name_ja": "酬恩庵",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "駅西方には一休さんこと一休宗純ゆかりの酬恩庵（一休寺）、南方には田辺公園等の施設がある。"
+   ],
+   "source": "S1"
+  },
+  {
+   "name_ja": "田辺公園",
+   "reading": null,
+   "name_en": null,
+   "ja": "",
+   "en": "",
+   "quotes": [
+    "駅西方には一休さんこと一休宗純ゆかりの酬恩庵（一休寺）、南方には田辺公園等の施設がある。"
+   ],
+   "source": "S1"
+  }
+ ],
+ "glossary": [
+  {
+   "term_ja": "片奈連絡線",
+   "reading": null,
+   "term_en": "Katamachi-Nara connecting line",
+   "ja": "当駅と奈良線の長池駅を結ぶ建設構想の路線である。",
+   "en": "A planned line that would connect this station with Nagaike Station on the Nara Line.",
+   "quotes": [
+    "将来的に当駅から奈良線の長池駅とを結ぶ「片奈連絡線」の建設構想があり、1989年5月に出された、運輸政策審議会答申第10号では、「2005年までに整備すべき路線」として挙げられていたが、2004年10月の近畿地方審議会答申第8号には盛り込まれておらず、それ以後も建設へ向けた大きな動き・進展はみられていない。"
+   ],
+   "source": "S1"
+  }
+ ],
  "dropped": [],
  "corrected": []
 }
