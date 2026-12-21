@@ -43,7 +43,9 @@ class ChangesTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.data = self.root / "data"
         self.database = self.root / "jr-stations.sqlite"
-        first = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
+        first = refresh.collect(
+            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, locate=fixtures.locate
+        )
         refresh.refresh(self.data, self.database, "2027-01-01", first, "N02-26")
 
     def tearDown(self) -> None:
@@ -51,7 +53,7 @@ class ChangesTests(unittest.TestCase):
 
     def month(self, today: str, max_loss: float = 1.0, **sources) -> tuple[bool, str]:
         request = world(**sources)
-        new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=request)
+        new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=request, locate=fixtures.locate)
         old = dataset.load(self.data)["stations"]
         new["stations"] = history.carry(old, new, today, request, max_loss)
         return refresh.refresh(self.data, self.database, today, new, "N02-26")
@@ -119,7 +121,9 @@ class ChangesTests(unittest.TestCase):
 
     def test_a_commons_error_stops_the_refresh(self) -> None:
         with self.assertRaisesRegex(commons.CommonsError, "maxlag"):
-            refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=world(commons_error=True))
+            refresh.collect(
+                fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=world(commons_error=True), locate=fixtures.locate
+            )
 
     def test_a_popular_line_follows_a_merged_end_station(self) -> None:
         definition = {
@@ -130,19 +134,25 @@ class ChangesTests(unittest.TestCase):
         }
         request = world(fates=[fate("Q70", target=ENTITY_PREFIX + "Q8")])
         with mock.patch.object(popular, "load", return_value=[definition]):
-            new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=request)
+            new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=request, locate=fixtures.locate)
         line = next(line for line in new["lines"] if line["id"] == "nishi-jr-west")
         self.assertEqual([row["station"] for row in line["stations"]], ["Q801551", "Q7", "Q8"])
         self.assertEqual(new["popular_missing"], [])
         self.assertEqual(popular.follow([definition], {})[0]["sections"][0]["to"], "Q70")
 
     def test_main_keeps_missing_stations(self) -> None:
-        new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=world(stations=self.without_nishi()))
+        new = refresh.collect(
+            fixtures.SECTIONS,
+            fixtures.OTHER_STATIONS,
+            request=world(stations=self.without_nishi()),
+            locate=fixtures.locate,
+        )
         args = ["--data", str(self.data), "--database", str(self.database), "--report", str(self.root / "r.md")]
         with (
             mock.patch.object(refresh, "collect", return_value=copy.deepcopy(new)),
             mock.patch.object(refresh, "request_json", world(stations=self.without_nishi())),
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
+            mock.patch.object(refresh.n03, "locator", return_value=("N03-2027", fixtures.locate)),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=[]),
             mock.patch.object(refresh.mlit, "other_stations", return_value=[]),
             mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),
