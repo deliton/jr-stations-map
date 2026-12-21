@@ -231,6 +231,28 @@ class OsmFilterTests(unittest.TestCase):
         self.assertEqual([place["osm_id"] for place in merged], ["node/1", "node/3", "node/4"])
 
 
+class OverpassTests(unittest.TestCase):
+    def test_a_second_server_answers_when_the_first_fails(self) -> None:
+        asked: list[str] = []
+
+        def request(url: str, data: dict[str, str] | None = None) -> dict:
+            asked.append(url)
+            if url == osm.OVERPASS_URLS[0]:
+                raise TimeoutError("busy")
+            return {"elements": [place_fixtures.RAMEN_ALLEY]}
+
+        found = osm.fetch_category("food", request)
+        self.assertEqual(asked, list(osm.OVERPASS_URLS))
+        self.assertEqual([place["id"] for place in found], ["osm:way/501"])
+
+    def test_refresh_stops_when_no_server_answers(self) -> None:
+        def request(url: str, data: dict[str, str] | None = None) -> dict:
+            raise ConnectionResetError("reset")
+
+        with self.assertRaisesRegex(osm.OsmError, "no Overpass server answered the view query"):
+            osm.fetch_category("view", request)
+
+
 class PlaceRuleTests(unittest.TestCase):
     def test_toji_was_founded_in_796(self) -> None:
         rule = place_rules.load()["Q1046403"]

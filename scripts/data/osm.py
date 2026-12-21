@@ -1,12 +1,14 @@
+import http.client
 import math
 import re
+import sys
 from collections import Counter, defaultdict
 
 from geo import distance_km
 from web import request_json
 
-OVERPASS_URL = "https://overpass-api.de/api/interpreter"
-OVERPASS_TIMEOUT = 600
+OVERPASS_URLS = ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter")
+OVERPASS_TIMEOUT = 300
 LICENSE = "ODbL-1.0"
 SOURCE = "openstreetmap"
 AREA = 'area["ISO3166-1"="JP"][admin_level=2]->.japan;'
@@ -142,10 +144,21 @@ def without_chains(found: list[dict]) -> list[dict]:
     return [place for place in found if not place["qid"] or uses[place["qid"]] == 1]
 
 
+def ask(category: str, request) -> dict:
+    errors = []
+    for url in OVERPASS_URLS:
+        try:
+            return request(url, {"data": overpass_query(category)})
+        except (OSError, ValueError, http.client.HTTPException) as error:
+            errors.append(f"{url}: {error}")
+    raise OsmError(f"no Overpass server answered the {category} query: {'; '.join(errors)}")
+
+
 def fetch_category(category: str, request) -> list[dict]:
-    payload = request(OVERPASS_URL, {"data": overpass_query(category)})
-    found = [parse_element(element, category) for element in payload.get("elements", [])]
+    elements = ask(category, request).get("elements", [])
+    found = [parse_element(element, category) for element in elements]
     found = without_chains([place for place in found if place is not None])
+    print(f"OpenStreetMap {category}: {len(elements)} objects, {len(found)} kept", file=sys.stderr, flush=True)
     if not found:
         raise OsmError(f"OpenStreetMap answered no {category} places")
     return found
@@ -193,7 +206,7 @@ def merge(wikidata_places: list[dict], found: list[dict]) -> list[dict]:
 
 
 def overpass_request(url: str, data: dict[str, str] | None = None) -> dict:
-    return request_json(url, data, timeout=OVERPASS_TIMEOUT + 60)
+    return request_json(url, data, attempts=2, timeout=OVERPASS_TIMEOUT + 60)
 
 
 def places(wikidata_places: list[dict], request=None) -> list[dict]:
