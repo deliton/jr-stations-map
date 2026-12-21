@@ -7,6 +7,6 @@ struct ContentView: View {
     @Environment(Router.self) private var router
 
     var body: some View {
-        MapHomeView(map: map, store: store, location: location, openStation: router.openStation)
+        MapHomeView(map: map, store: store, location: location, open: router.open)
     }
 }

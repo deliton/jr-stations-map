@@ -123,7 +123,7 @@ struct MapLocatorTests {
         let source = FakeLocationSource(.allowed)
         let location = LocationModel(source: source)
         let map = StationMapModel.bundled()
-        let view = MapHomeView(map: map, store: library, location: location, picker: picker, openStation: { _ in })
+        let view = MapHomeView(map: map, store: library, location: location, picker: picker, open: { _ in })
         let window = try Host.show(view)
         #expect(source.starts == 1)
         source.onEvent?(.fix(LocationFixtures.nara))
@@ -140,10 +140,10 @@ struct MapLocatorTests {
 
         let undecided = FakeLocationSource()
         let asking = LocationModel(source: undecided)
-        MapHomeView(map: map, store: library, location: asking, openStation: { _ in }).locate()
+        MapHomeView(map: map, store: library, location: asking, open: { _ in }).locate()
         try await Host.settle()
         #expect(undecided.asks == 1)
-        MapHomeView(map: map, store: library, openStation: { _ in }).locate()
+        MapHomeView(map: map, store: library, open: { _ in }).locate()
     }
 
     private var isOnKyoto: Bool {

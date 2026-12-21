@@ -1,10 +1,11 @@
+import MapKit
 import SwiftUI
 
 struct MapHomeView: View {
     let map: StationMapModel
     let store: (any StationStore)?
     let location: LocationModel?
-    let openStation: (String) -> Void
+    let open: (Route) -> Void
     @State private var picker: MapSelectionModel
     @State private var locator: MapLocator
     @State private var showsStations: Bool
@@ -13,28 +14,25 @@ struct MapHomeView: View {
 
     init(
         map: StationMapModel, store: (any StationStore)?, location: LocationModel? = nil,
-        picker: MapSelectionModel = MapSelectionModel(store: nil), openStation: @escaping (String) -> Void
+        picker: MapSelectionModel = MapSelectionModel(store: nil), open: @escaping (Route) -> Void
     ) {
         self.map = map
         self.store = store
         self.location = location
-        self.openStation = openStation
+        self.open = open
         _picker = State(initialValue: picker)
         _locator = State(initialValue: MapLocator())
         _showsStations = State(initialValue: true)
     }
 
     var body: some View {
-        StationMapView(
-            model: map,
-            locator: locator,
-            fix: location?.fix,
-            selectedID: picker.pinnedID,
-            showsStations: showsStations,
-            onSelect: picker.select,
-            onSettle: picker.settle
-        )
-        .overlay(alignment: .bottomTrailing) { locateButton }
+        MapReader { proxy in
+            stationMap(proxy)
+                .overlay(alignment: .bottomTrailing) { locateButton }
+                .overlay { callout }
+                .onChange(of: places.layers) { arrange(proxy) }
+                .onChange(of: showsStations) { arrange(proxy) }
+        }
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
@@ -55,6 +53,33 @@ struct MapHomeView: View {
         location?.stop()
     }
 
+    static func projection(_ proxy: MapProxy) -> MapPlacesModel.Projection {
+        { proxy.convert($0.point, to: .global) }
+    }
+
+    func openStation(_ id: String) {
+        open(.station(id))
+    }
+
+    func openPlace(_ id: String) {
+        open(.place(id))
+    }
+
+    private var places: MapPlacesModel { picker.places }
+
+    func showPlaces(in region: MKCoordinateRegion, project: MapPlacesModel.Projection) async {
+        let area = map.status.showsPlaces ? StationArea(region: region) : nil
+        await places.show(area, around: stationPoints, project: project)
+    }
+
+    func arrange(_ proxy: MapProxy) {
+        places.arrange(around: stationPoints, project: Self.projection(proxy))
+    }
+
+    private var stationPoints: [Coordinate] {
+        showsStations ? map.stations.map { Coordinate($0.coordinate) } : []
+    }
+
     func locate() {
         guard let location else { return }
         let animation = Motion.respecting(reduceMotion, Motion.screen)
@@ -73,16 +98,36 @@ struct MapHomeView: View {
     }
 
     private var controls: some View {
-        HStack(spacing: Space.pt8) {
-            LayerChip(layer: .stations, isOn: $showsStations)
-                .accessibilityIdentifier("map.layer.stations")
-            Spacer(minLength: 0)
-            if let fact = picker.selection?.fact {
-                AreaChip(town: fact.town, isOn: picker.showsArea, action: picker.toggleArea)
-            }
+        MapControls(
+            showsStations: $showsStations, places: places, town: picker.selection?.fact?.town,
+            showsArea: picker.showsArea, onArea: picker.toggleArea
+        )
+    }
+
+    private func stationMap(_ proxy: MapProxy) -> some View {
+        let project = Self.projection(proxy)
+        return StationMapView(
+            model: map,
+            locator: locator,
+            fix: location?.fix,
+            selectedID: picker.pinnedID,
+            showsStations: showsStations,
+            places: MapPlacePins(places: places.pins, selectedID: places.selected?.id) { id in
+                picker.togglePlace(id, project: project)
+            },
+            onSelect: picker.select,
+            onSettle: { region, movedByUser in
+                picker.settle(Coordinate(region.center), movedByUser: movedByUser)
+                Task { await showPlaces(in: region, project: project) }
+            },
+            onMove: { places.follow(project) }
+        )
+    }
+
+    @ViewBuilder private var callout: some View {
+        if let place = places.selected, let tip = places.calloutTip {
+            MapPlaceCallout(place: place, tip: tip, onOpen: openPlace)
         }
-        .padding(.horizontal, Space.pt16)
-        .padding(.top, Space.pt8)
     }
 
     @ViewBuilder private var sheet: some View {

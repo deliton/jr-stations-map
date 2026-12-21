@@ -17,6 +17,13 @@ enum MapStatus: Equatable {
     case stations(Int)
     case tooMany(Int)
 
+    var showsPlaces: Bool {
+        switch self {
+        case .empty, .stations: true
+        case .missing, .loading, .unreadable, .tooMany: false
+        }
+    }
+
     var text: String.LocalizationValue {
         switch self {
         case .missing: "駅のデータがありません"

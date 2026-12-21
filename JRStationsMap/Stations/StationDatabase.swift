@@ -24,6 +24,10 @@ struct StationArea {
         west = region.center.longitude - region.span.longitudeDelta / 2
         east = region.center.longitude + region.span.longitudeDelta / 2
     }
+
+    func contains(_ point: Coordinate) -> Bool {
+        (south...north).contains(point.latitude) && (west...east).contains(point.longitude)
+    }
 }
 
 struct ShapeRow {

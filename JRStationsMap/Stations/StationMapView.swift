@@ -10,8 +10,10 @@ struct StationMapView: View {
     let fix: UserFix?
     let selectedID: String?
     let showsStations: Bool
+    let places: MapPlacePins
     let onSelect: (String) -> Void
-    let onSettle: (Coordinate, Bool) -> Void
+    let onSettle: (MKCoordinateRegion, Bool) -> Void
+    let onMove: () -> Void
 
     var body: some View {
         Map(position: $locator.position) {
@@ -19,6 +21,7 @@ struct StationMapView: View {
                 MapPolyline(coordinates: path.coordinates)
                     .stroke(path.color, style: Self.stroke)
             }
+            places
             if showsStations {
                 ForEach(model.stations) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
@@ -31,8 +34,9 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
-            onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
+            onSettle(context.region, locator.position.positionedByUser)
         }
+        .onMapCameraChange(frequency: .continuous) { _ in onMove() }
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
                 .jrTextStyle(.status)

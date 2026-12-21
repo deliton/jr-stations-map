@@ -164,10 +164,6 @@ extension Router {
     func open(stop: LineStop) {
         open(.station(stop.station.id))
     }
-
-    func openStation(_ id: String) {
-        open(.station(id))
-    }
 }
 
 struct StationSkeleton: View {

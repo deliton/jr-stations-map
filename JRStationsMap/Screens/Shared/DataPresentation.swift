@@ -5,6 +5,8 @@ struct PlaceKind {
     let icon: ImageResource
     let layer: PinLayer
 
+    static let sightCategories = ["view", "food", "museum"]
+
     init(_ data: String) {
         switch data {
         case "view": self.init(category: .view, icon: .tower, layer: .sights)

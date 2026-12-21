@@ -9,6 +9,7 @@ struct MapSelection: Hashable {
 @MainActor
 @Observable
 final class MapSelectionModel {
+    let places: MapPlacesModel
     private var store: (any StationStore)?
     private(set) var selection: MapSelection?
     private(set) var pinnedID: String?
@@ -18,9 +19,11 @@ final class MapSelectionModel {
 
     init(store: (any StationStore)?) {
         self.store = store
+        places = MapPlacesModel(store: store)
     }
 
     func attach(_ store: (any StationStore)?) {
+        places.attach(store)
         guard self.store == nil else { return }
         self.store = store
     }
@@ -30,6 +33,7 @@ final class MapSelectionModel {
     }
 
     func select(_ id: String) {
+        places.deselect()
         Task { await pick(id) }
     }
 
@@ -37,7 +41,13 @@ final class MapSelectionModel {
         Task { await follow(center, movedByUser: movedByUser) }
     }
 
+    func togglePlace(_ id: String, project: MapPlacesModel.Projection) {
+        places.toggle(id, project: project)
+        closeArea()
+    }
+
     func toggleArea() {
+        places.deselect()
         showsArea.toggle()
     }
 

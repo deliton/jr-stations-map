@@ -6,10 +6,13 @@ enum CalloutPlacement {
 }
 
 struct MapCallout: View {
+    static let width: CGFloat = 236
+
     let place: MapPlace
     let category: PlaceCategory
-    let walkMinutes: Int
+    let walkMinutes: Int?
     let placement: CalloutPlacement
+    var tailOffset: CGFloat = 0
     let action: () -> Void
     @Environment(\.locale) private var locale
 
@@ -24,7 +27,7 @@ struct MapCallout: View {
                     tail
                 }
             }
-            .frame(width: 236)
+            .frame(width: Self.width)
         }
         .buttonStyle(.plain)
     }
@@ -34,13 +37,15 @@ struct MapCallout: View {
     }
 
     private var meta: Text {
-        Text("\(Text(category.title)) · 徒歩\(walkMinutes)分")
+        guard let walkMinutes else { return Text(category.title) }
+        return Text("\(Text(category.title)) · 徒歩\(walkMinutes)分")
     }
 
     private var tail: some View {
         PinTail()
             .fill(Color(place.layer.tint))
             .frame(width: 14, height: 8)
+            .offset(x: tailOffset)
     }
 
     private var box: some View {

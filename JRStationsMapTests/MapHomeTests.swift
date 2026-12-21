@@ -177,6 +177,10 @@ struct SlowStationStore: StationStore {
 
     func place(id: String) async throws -> PlaceDetail? { try await base.place(id: id) }
 
+    func mapPlaces(_ layer: PinLayer, in area: StationArea, limit: Int) async throws -> [MapPlaceRecord] {
+        try await base.mapPlaces(layer, in: area, limit: limit)
+    }
+
     func line(id: String) async throws -> LineProfile? { try await base.line(id: id) }
 
     func search(_ query: String) async throws -> SearchResults { try await base.search(query) }
