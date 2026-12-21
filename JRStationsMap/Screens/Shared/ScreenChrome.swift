@@ -21,24 +21,3 @@ extension View {
         modifier(ScreenChrome(kind: kind))
     }
 }
-
-struct ComingSoon: View {
-    let title: LocalizedStringKey
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: Space.pt6) {
-            Text(title)
-                .jrTextStyle(.heading)
-                .foregroundStyle(Color(.ink))
-                .accessibilityAddTraits(.isHeader)
-            Text("この内容は準備中です。")
-                .jrTextStyle(.body)
-                .foregroundStyle(Color(.textSecondary))
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(Space.pt20)
-        .background(Color(.surface), in: RoundedRectangle(cornerRadius: Radius.pt18, style: .continuous))
-        .accessibilityElement(children: .combine)
-        .accessibilityIdentifier("comingSoon")
-    }
-}

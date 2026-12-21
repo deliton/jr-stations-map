@@ -24,8 +24,38 @@ extension StationLibrary {
             events: events,
             glossary: glossary,
             sources: try sources(owner: "station", id: stationID),
-            town: try town(of: stationID)
+            town: try town(of: stationID),
+            story: try story(of: stationID)
         )
+    }
+
+    func story(of stationID: String) throws -> StationStory? {
+        let columns = try database.columns(of: "story")
+        let parts = ["title", "intro", "today"].map { part in
+            columns.contains("\(part)_ja") ? "\(part)_ja, \(part)_en" : "NULL, NULL"
+        }
+        let sql = "SELECT \(parts.joined(separator: ", ")) FROM story WHERE id = ?1"
+        let found = try database.first(sql, [.text(stationID)]) { row in
+            StationStory(
+                title: .either(japanese: row.optionalText(0), english: row.optionalText(1)),
+                intro: .either(japanese: row.optionalText(2), english: row.optionalText(3)),
+                today: .either(japanese: row.optionalText(4), english: row.optionalText(5))
+            )
+        }
+        return found.flatMap { $0 }
+    }
+
+    func highlights(of townID: String) throws -> [TownHighlight] {
+        let titled = try database.columns(of: "town_highlight").contains("title_ja")
+        let title = titled ? "title_ja, title_en" : "NULL, NULL"
+        let sql = "SELECT body_ja, body_en, source_id, \(title) FROM town_highlight WHERE town_id = ?1 ORDER BY seq"
+        return try database.rows(sql, [.text(townID)]) { row in
+            TownHighlight(
+                title: .either(japanese: row.optionalText(3), english: row.optionalText(4)),
+                text: LocalizedText(japanese: row.text(0), translation: row.optionalText(1)),
+                sourceID: row.text(2)
+            )
+        }
     }
 
     static func event(_ row: SQLiteRow) -> HistoryEvent {
@@ -50,15 +80,11 @@ extension StationLibrary {
             [.text(found.id)],
             row: Self.event
         )
-        let highlights = try database.rows(
-            "SELECT body_ja, body_en FROM town_highlight WHERE town_id = ?1 ORDER BY seq",
-            [.text(found.id)]
-        ) { LocalizedText(japanese: $0.text(0), translation: $0.optionalText(1)) }
         return TownHistory(
             id: found.id,
             name: found.name,
             events: events,
-            highlights: highlights,
+            highlights: try highlights(of: found.id),
             sources: try sources(owner: "town", id: found.id)
         )
     }
