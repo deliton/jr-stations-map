@@ -16,7 +16,7 @@ final class StationScreenUITests: XCTestCase {
         AppLaunch.attach(app, named: "Kyoto station", to: self)
 
         app.buttons["History"].tap()
-        XCTAssertTrue(AppLaunch.element(in: app, "comingSoon").waitForExistence(timeout: 5))
+        XCTAssertTrue(AppLaunch.element(in: app, "history").waitForExistence(timeout: 5))
 
         app.buttons["screen.back"].tap()
         XCTAssertTrue(app.buttons["home.search"].waitForExistence(timeout: 10))
