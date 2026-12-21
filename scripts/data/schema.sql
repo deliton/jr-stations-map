@@ -1,4 +1,4 @@
-PRAGMA user_version = 3;
+PRAGMA user_version = 4;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -109,6 +109,8 @@ CREATE TABLE place (
     name_ja TEXT NOT NULL,
     name_en TEXT,
     name_formal TEXT,
+    city_ja TEXT,
+    city_en TEXT,
     lat REAL NOT NULL,
     lon REAL NOT NULL,
     founded TEXT,
@@ -141,6 +143,8 @@ CREATE TABLE station_place (
     rank INTEGER NOT NULL,
     PRIMARY KEY (station_id, place_id)
 );
+
+CREATE INDEX station_place_by_place ON station_place (place_id);
 
 CREATE TABLE photo (
     id TEXT NOT NULL,

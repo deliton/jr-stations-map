@@ -5,10 +5,11 @@ import tempfile
 from pathlib import Path
 
 import dataset
+import places_db
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 SKIPPED_TABLES = ("sqlite_", "station_search")
 
 STATION_COLUMNS = (
@@ -89,10 +90,10 @@ def station_row(station: dict) -> tuple:
     )
 
 
-def photo_row(photo: dict, checked_at: str) -> tuple:
+def photo_row(photo: dict, checked_at: str, owner_type: str = "station") -> tuple:
     return (
         photo["file"],
-        "station",
+        owner_type,
         photo["owner_id"],
         photo["position"],
         photo["caption_ja"],
@@ -167,6 +168,7 @@ def meta_rows(data: dict) -> list[tuple[str, str]]:
         ("operator_count", str(len(data["operators"]))),
         ("station_count", str(len(data["stations"]))),
         ("photo_count", str(len(data["photos"]))),
+        ("place_count", str(len(data["places"]))),
         ("line_count", str(len(data["lines"]))),
         ("mlit_edition", meta.get("mlit_edition", "")),
         ("attribution", dataset.ATTRIBUTION),
@@ -209,6 +211,14 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     shape_columns = ("line_id", "zoom", "polyline", "match", "source", "license")
     insert(connection, "line_shape", shape_columns, line_shape_rows(data))
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))
+    fill_places(connection, data, checked_at)
+
+
+def fill_places(connection: sqlite3.Connection, data: dict, checked_at: str) -> None:
+    tables = places_db.rows(data, dataset.STATION_LICENSE)
+    insert(connection, "place", places_db.PLACE_COLUMNS, tables["place"])
+    insert(connection, "station_place", places_db.LINK_COLUMNS, tables["station_place"])
+    insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at, "place") for p in data["place_photos"]])
 
 
 def build(data_dir: Path, database: Path) -> None:

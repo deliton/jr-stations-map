@@ -72,6 +72,7 @@ def coverage_table(coverage: dict) -> list[str]:
         "lines_with_shape",
         "popular_lines",
         "photo",
+        "shown_with_places",
     ]
     lines = ["### Coverage", "", "| operator | " + " | ".join(columns) + " |"]
     lines.append("|" + " --- |" * (len(columns) + 1))

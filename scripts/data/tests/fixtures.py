@@ -1,5 +1,7 @@
 from wikidata import ENTITY_PREFIX, OPERATORS
 
+from tests import place_fixtures
+
 OPERATOR_QIDS = {operator.id: f"Q{100 + index}" for index, operator in enumerate(OPERATORS)}
 
 KYOTO = {
@@ -179,6 +181,7 @@ ADMIN = [
         "a3En": {"value": "Kyoto Prefecture"},
     },
     {"s": entity("Q7"), "a1Ja": {"value": "向日市"}, "a2Ja": {"value": "京都府"}},
+    place_fixtures.PLACE_ADMIN,
 ]
 
 OTHER_STATIONS = [
@@ -232,15 +235,25 @@ def commons_page() -> dict:
     }
 
 
+def commons_pages(titles: str) -> list[dict]:
+    pages = [commons_page()]
+    if "To-ji pagoda.jpg" in titles:
+        pages.append(commons_page() | {"title": "File:To-ji pagoda.jpg"})
+    return pages
+
+
 def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     if "commons" in url:
         return {
             "query": {
                 "normalized": [{"from": "File:Kyoto Station.jpg", "to": "File:Kyoto Station.jpg"}],
-                "pages": [commons_page()],
+                "pages": commons_pages((data or {}).get("titles", "")),
             }
         }
     query = (data or {})["query"]
+    places = place_fixtures.answer(query)
+    if places is not None:
+        return {"results": {"bindings": places}}
     if "VALUES ?name" in query:
         return {"results": {"bindings": [HIKONE, HIKONE_OHMI, FAR_HIKONE]}}
     if "VALUES ?label" in query:
