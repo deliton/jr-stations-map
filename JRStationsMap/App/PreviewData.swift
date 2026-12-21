@@ -41,22 +41,4 @@ enum PreviewData {
         towardStart: LocalizedText(japanese: "京都", english: "Kyōto"),
         towardEnd: LocalizedText(japanese: "奈良", english: "Nara")
     )
-
-    static let naraLine = LineProfile(
-        line: naraLineSummary,
-        stops: [
-            LineStop(station: kyotoSummary, sequence: 1, code: "JR-D01"),
-            LineStop(
-                station: StationSummary(
-                    id: "Q1043787",
-                    name: LocalizedText(japanese: "東福寺駅", english: "Tōfukuji Station"),
-                    reading: "とうふくじえき",
-                    coordinate: Coordinate(latitude: 34.98, longitude: 135.77),
-                    city: nil
-                ),
-                sequence: 2,
-                code: "JR-D02"
-            ),
-        ]
-    )
 }

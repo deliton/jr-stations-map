@@ -30,11 +30,29 @@ struct LineStop: Identifiable, Hashable, Sendable {
     let station: StationSummary
     let sequence: Int
     let code: String?
+    var branch: String?
+    var coveredBy: String?
 
     var id: String { "\(sequence) \(station.id)" }
+}
+
+struct LineSection: Identifiable, Hashable, Sendable {
+    let sequence: Int
+    let line: LineSummary
+    let start: LocalizedText
+    let end: LocalizedText
+
+    var id: Int { sequence }
 }
 
 struct LineProfile: Hashable, Sendable {
     let line: LineSummary
     let stops: [LineStop]
+    var symbol: String?
+    var isPopularName = false
+    var sections: [LineSection] = []
+    var covering: [LineSummary] = []
+    var branchNames: [String: LocalizedText] = [:]
+    var shape: [String] = []
+    var trace = LineTrace()
 }
