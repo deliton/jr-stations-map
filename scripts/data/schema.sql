@@ -1,4 +1,4 @@
-PRAGMA user_version = 4;
+PRAGMA user_version = 5;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -71,6 +71,7 @@ CREATE TABLE line_station (
     seq INTEGER NOT NULL,
     station_code TEXT,
     branch TEXT,
+    covered_by TEXT REFERENCES line (id),
     PRIMARY KEY (line_id, station_id, seq)
 );
 
