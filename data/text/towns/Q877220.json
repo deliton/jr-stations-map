@@ -2,7 +2,7 @@
  "town_id": "Q877220",
  "name_ja": "武雄市",
  "name_en": "Takeo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "武雄市",
    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E9%9B%84%E5%B8%82",
-   "revision": 111837218,
-   "revision_time": "2026-11-20T09:54:50Z",
+   "revision": 112227763,
+   "revision_time": "2026-12-20T13:38:42Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%AD%A6%E9%9B%84%E5%B8%82&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -76,45 +76,47 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "杵島郡武雄町が発足する。",
-   "en": "A town is established.",
+   "ja": "杵島郡武雄町が発足する",
+   "en": "The town of Takeo is established.",
    "quote": "1889年（明治22年）4月1日 - 町村制施行により、杵島郡武雄町が発足。",
    "source": "S2"
   },
   {
-   "year": 1900,
-   "ja": "武雄村を編入する。",
-   "en": "A village is annexed.",
-   "quote": "1900年（明治33年）6月7日 - 武雄村を編入。",
-   "source": "S2"
-  },
-  {
-   "year": 1954,
-   "ja": "武雄町や朝日村などが合併し、市制施行して武雄市となる。",
-   "en": "A town, Asahi Village and others merge, gain city status, and become Takeo.",
-   "quote": "1954年（昭和29年）4月1日 - 武雄町・朝日村・武内村・橘村・東川登村・西川登村・若木村が合併、市制施行して武雄市となる。",
-   "source": "S2"
-  },
-  {
    "year": 2006,
-   "ja": "北方町・山内町と新設合併し、改めて武雄市が発足する。旧来の武雄市は廃止となる。",
-   "en": "Through a new merger with two other towns, Takeo is established anew. The former Takeo is abolished.",
+   "ja": "北方町・山内町と新設合併し、武雄市が発足する",
+   "en": "Takeo City is formed through a new merger with Kitagata and others.",
    "quote": "2006年（平成18年）3月1日 - 北方町・山内町と新設合併し、改めて武雄市が発足。旧来の武雄市は廃止となる。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "7世紀後半頃、橘町に古代山城のおつぼ山城が築かれた。",
-   "en": "In the late 7th century, an ancient mountain castle was built in a town.",
+   "ja": "7世紀後半頃、現在の橘町に古代山城のおつぼ山城が築かれた。",
+   "en": "In the late 7th century, an ancient mountain castle was built in what is now a town.",
    "quotes": [
     "7世紀後半頃、現在の橘町に古代山城のおつぼ山城が築かれた。"
    ],
    "source": "S2"
   },
   {
-   "ja": "文禄・慶長の役後、朝鮮から渡来した陶工によって窯が開かれ、陶磁器産業が発展した。",
-   "en": "After the Imjin War, potters who came from Korea opened kilns, and the ceramics industry developed.",
+   "ja": "1915年には武雄温泉の楼門・新館が完成した。",
+   "en": "In 1915, the tower gate and new annex of Takeo-Onsen were completed.",
+   "quotes": [
+    "1915年には武雄温泉の楼門・新館が完成した。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "戊辰戦争では鍋島茂昌が自ら洋式に武装した武雄軍を率いて秋田方面に出兵し戦功を挙げた。",
+   "en": "In the Boshin War, Nabeshima personally led the Western-armed Takeo force to the Akita area and distinguished himself.",
+   "quotes": [
+    "戊辰戦争では29代領主鍋島茂昌が自ら洋式に武装した武雄軍を率いて秋田方面に出兵し戦功を挙げた。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "文禄・慶長の役後には朝鮮から渡来した陶工によって窯が開かれ、陶磁器産業が発展した。",
+   "en": "After the Japanese invasions of Korea, kilns were opened by potters who had come over from Korea, and the ceramics industry developed.",
    "quotes": [
     "文禄・慶長の役後には朝鮮から渡来した陶工によって窯が開かれ、陶磁器産業が発展した。"
    ],
@@ -123,13 +125,12 @@
  ],
  "dropped": [
   {
-   "kind": "highlights",
-   "reason": "routine local news",
+   "kind": "timeline",
+   "reason": "text not supported by quote",
    "item": {
-    "text": "1915年には武雄温泉の楼門・新館が完成した。",
-    "quotes": [
-     "明治以降は鉄道の開通によって交通が発達し、1915年には武雄温泉の楼門・新館が完成した。"
-    ],
+    "year": 1954,
+    "text": "武雄町など7町村が合併し、市制施行して武雄市となる",
+    "quote": "1954年（昭和29年）4月1日 - 武雄町・朝日村・武内村・橘村・東川登村・西川登村・若木村が合併、市制施行して武雄市となる。",
     "source": "S2"
    }
   }
