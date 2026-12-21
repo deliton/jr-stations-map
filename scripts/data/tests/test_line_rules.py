@@ -145,11 +145,11 @@ class BundledLineTests(unittest.TestCase):
         self.assertEqual(wrong, [])
 
     def test_only_lines_with_a_real_gap_are_in_pieces(self) -> None:
-        split = sorted(line["qid"] for line in self.lines if lines.pieces(line) > 1)
+        split = sorted(line["qid"] or line["id"] for line in self.lines if lines.pieces(line) > 1)
         self.assertEqual(split, sorted(self.rules.real_gaps))
 
     def test_every_line_has_a_colour_unless_none_exists(self) -> None:
-        uncoloured = sorted(line["qid"] for line in self.lines if not line["color"])
+        uncoloured = sorted(line["qid"] or line["id"] for line in self.lines if not line["color"])
         self.assertEqual(uncoloured, sorted(self.rules.no_official_color))
 
     def test_no_signal_station_is_listed_on_a_line(self) -> None:
