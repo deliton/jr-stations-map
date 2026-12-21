@@ -9,7 +9,7 @@ struct TextScalingTests {
         let style = try #require(JRTextStyle.all.first { $0.token == token })
         #expect(style.scaled(style.tracking, at: .large) == style.tracking)
         #expect(style.scaled(style.lineSpacing, at: .large) == style.lineSpacing)
-        #expect(abs(style.scaled(style.size, at: .medium) - style.size) < style.size * 0.15)
+        #expect(style.scaled(style.size, at: .accessibility5) > style.size)
     }
 
     @Test func spacingGrowsWithTheTextAndTitlesGrowLessThanBodyText() {
