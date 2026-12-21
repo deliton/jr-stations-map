@@ -80,7 +80,7 @@ struct CreditLine: Identifiable, Hashable {
     static func link(_ text: String, to url: URL?) -> AttributedString {
         var string = AttributedString(text)
         if let url {
-            string.link = url
+            string[AttributeScopes.FoundationAttributes.LinkAttribute.self] = url
             string[AttributeScopes.SwiftUIAttributes.UnderlineStyleAttribute.self] = .single
         }
         return string

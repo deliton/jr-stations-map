@@ -89,17 +89,17 @@ struct ScreenCreditsTests {
     @Test func eachLineLinksItsSourceAndLicence() throws {
         let photo = CreditLine(photo: Self.photo)
         #expect(String(photo.name.characters) == "Wikimedia Commons user")
-        #expect(photo.license.runs.first?.link == Self.photo.sourceURL)
+        #expect(Self.url(of: photo.license) == Self.photo.sourceURL)
         let text = CreditLine(source: StationSample.source)
         #expect(String(text.name.characters) == "下京区")
-        #expect(text.name.runs.first?.link == StationSample.source.url)
-        #expect(text.license.runs.first?.link == StationSample.source.licenseURL)
+        #expect(Self.url(of: text.name) == StationSample.source.url)
+        #expect(Self.url(of: text.license) == StationSample.source.licenseURL)
         let osm = CreditLine.openStreetMap
-        #expect(osm.name.runs.first?.link == ScreenCredits.openStreetMapCopyright)
-        #expect(osm.license.runs.first?.link == ScreenCredits.openDatabaseLicense)
+        #expect(Self.url(of: osm.name) == ScreenCredits.openStreetMapCopyright)
+        #expect(Self.url(of: osm.license) == ScreenCredits.openDatabaseLicense)
         let bare = CreditLine(source: Self.bareSource(title: "A"))
-        #expect(bare.name.runs.first?.link == nil)
-        #expect(bare.license.runs.first?.link == nil)
+        #expect(Self.url(of: bare.name) == nil)
+        #expect(Self.url(of: bare.license) == nil)
     }
 
     @Test func thePlaceCreditsItsPhotosArticleAndOpenStreetMap() {
@@ -136,6 +136,10 @@ struct ScreenCreditsTests {
     func footerTextIsTranslated(key: String, english: String) throws {
         let bundle = try AppStrings.bundle("en")
         #expect(bundle.localizedString(forKey: key, value: "missing", table: nil) == english)
+    }
+
+    static func url(of string: AttributedString) -> URL? {
+        string.runs.first?[AttributeScopes.FoundationAttributes.LinkAttribute.self]
     }
 
     static func bareSource(title: String) -> TextSource {
