@@ -4,6 +4,7 @@ from collections import Counter, defaultdict, deque
 
 import line_rules
 import popular
+import service
 import track
 import transfers
 from geo import distance_km
@@ -286,7 +287,7 @@ def derive(
     usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
     items = {item["id"]: item for item in data["line_items"]}
     combined = combined_edges(data, usable, sections, features)
-    signals = {sid for sid, s in stations.items() if line_rules.is_signal(s)}
+    signals = {sid for sid, s in stations.items() if line_rules.is_signal(s) or not service.is_passenger(s)}
     graphs = {}
     for key in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
         pairs = line_rules.contract(combined[key], signals | rules.off_line.get(key[0], frozenset()))
@@ -376,9 +377,18 @@ def with_towards(lines: list[dict], stations: dict[str, dict]) -> list[dict]:
     return result
 
 
+def root(station: str, parent_of: dict[str, str]) -> str:
+    seen = {station}
+    while parent_of.get(station) and parent_of[station] not in seen:
+        station = parent_of[station]
+        seen.add(station)
+    return station
+
+
 def under_parents(lines: list[dict], stations: dict[str, dict], usable: set[str]) -> list[dict]:
     parent_of = {sid: s["parent_id"] for sid, s in stations.items() if s["parent_id"] in usable and sid in usable}
-    return [{**line, **moved(line, parent_of)} for line in lines]
+    tops = {sid: root(sid, parent_of) for sid in parent_of}
+    return [{**line, **moved(line, tops)} for line in lines]
 
 
 def moved(line: dict, parent_of: dict[str, str]) -> dict:

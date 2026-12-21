@@ -7,21 +7,30 @@ extension StationLibrary {
 
     func loadPlaces(near stationID: String) throws -> [PlaceSummary] {
         let sql = """
-            SELECT p.id, p.category, p.name_ja, p.name_en, p.lat, p.lon, sp.distance_m, sp.walk_min, sp.stops
+            SELECT p.id, p.category, p.name_ja, p.name_en, p.lat, p.lon, sp.distance_m, sp.walk_min, sp.stops,
+            v.name_ja, v.name_en, ph.id, ph.caption_ja, ph.caption_en, ph.url_960, ph.url_1920, ph.width, ph.height,
+            ph.author, ph.license, ph.source_url
             FROM station_place sp JOIN place p ON p.id = sp.place_id
+            LEFT JOIN station v ON v.id = sp.via_station_id
+            LEFT JOIN photo ph ON ph.owner_type = 'place' AND ph.owner_id = p.id
+            AND ph.position = (SELECT MIN(position) FROM photo WHERE owner_type = 'place' AND owner_id = p.id)
             WHERE sp.station_id = ?1 ORDER BY sp.rank, p.id
             """
-        return try database.rows(sql, [.text(stationID)]) { row in
-            PlaceSummary(
-                id: row.text(0),
-                category: row.text(1),
-                name: LocalizedText(japanese: row.text(2), translation: row.optionalText(3)),
-                coordinate: Coordinate(latitude: row.real(4), longitude: row.real(5)),
-                meters: row.integer(6),
-                walkMinutes: row.integer(7),
-                stops: row.optionalInteger(8)
-            )
-        }
+        return try database.rows(sql, [.text(stationID)], row: Self.nearbyPlace)
+    }
+
+    static func nearbyPlace(_ row: SQLiteRow) -> PlaceSummary {
+        PlaceSummary(
+            id: row.text(0),
+            category: row.text(1),
+            name: LocalizedText(japanese: row.text(2), translation: row.optionalText(3)),
+            coordinate: Coordinate(latitude: row.real(4), longitude: row.real(5)),
+            meters: row.integer(6),
+            walkMinutes: row.integer(7),
+            stops: row.optionalInteger(8),
+            via: row.optionalText(9).map { LocalizedText(japanese: $0, translation: row.optionalText(10)) },
+            photo: photo(in: row, from: 11)
+        )
     }
 
     func cityColumns() throws -> String {

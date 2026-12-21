@@ -8,6 +8,7 @@ import dataset
 import line_rules
 import places_db
 import search_db
+import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
@@ -177,6 +178,7 @@ def meta_rows(data: dict) -> list[tuple[str, str]]:
         ("place_count", str(len(data["places"]))),
         ("line_count", str(len(data["lines"]))),
         ("mlit_edition", meta.get("mlit_edition", "")),
+        ("mlit_areas_edition", meta.get("mlit_areas_edition") or ""),
         ("attribution", dataset.ATTRIBUTION),
     ]
 
@@ -227,7 +229,11 @@ def fill_places(connection: sqlite3.Connection, data: dict, checked_at: str) -> 
 
 
 def passenger_stations(data: dict) -> dict:
-    signals = {station["id"] for station in data["stations"] if line_rules.is_signal(station)}
+    signals = {
+        station["id"]
+        for station in data["stations"]
+        if line_rules.is_signal(station) or not service.is_passenger(station)
+    }
     return {
         **data,
         "stations": [station for station in data["stations"] if station["id"] not in signals],

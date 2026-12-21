@@ -18,6 +18,29 @@ struct PlaceDataTests {
         #expect(try await library.dataset().placeCount == 1)
     }
 
+    @Test func nearbyPlacesCarryTheirPhotoAndTheStationToRideTo() async throws {
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: true))
+        let walk = try #require(try await library.places(near: "S1").first)
+        #expect(walk.via == nil)
+        #expect(walk.photo?.author == "Someone")
+        #expect(walk.photo?.caption == LocalizedText(japanese: "東寺", english: "Tō-ji"))
+        #expect(walk.photo?.url.absoluteString == "https://upload.wikimedia.org/960.jpg")
+        let ride = try #require(try await library.places(near: "S2").first)
+        #expect(ride.stops == 2)
+        #expect(ride.walkMinutes == 4)
+        #expect(ride.via == LocalizedText(japanese: "東寺前駅", english: "Tōjimae Station"))
+    }
+
+    @Test func kyotoListsItsRidesWithTheStationToRideTo() async throws {
+        let nearby = try await StationLibrary.bundled().places(near: StationLibraryTests.kyoto)
+        let tower = try #require(nearby.first { $0.id == "Q1201304" })
+        #expect(tower.photo != nil)
+        #expect(tower.via == nil)
+        let inari = try #require(nearby.first { $0.id == "Q714828" })
+        #expect(inari.stops == 2)
+        #expect(inari.via?.english == "Inari Station")
+    }
+
     @Test(arguments: [true, false])
     func aPlaceCarriesItsTextPhotosAndStations(latest: Bool) async throws {
         let library = try StationLibrary(url: FixtureDatabase.make(latest: latest))
