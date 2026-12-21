@@ -53,14 +53,14 @@ struct CreditLine: Identifiable, Hashable {
         id = "photo." + ScreenCredits.key(photo)
         kind = .photo
         name = AttributedString(photo.author)
-        license = Self.link(photo.license, to: photo.sourceURL)
+        license = Self.link(Self.unbroken(photo.license), to: photo.sourceURL)
     }
 
     init(source: TextSource) {
         id = "text." + (source.url?.absoluteString ?? source.title)
         kind = .text
         name = Self.link(source.title, to: source.url)
-        license = Self.link(source.license, to: source.licenseURL)
+        license = Self.link(Self.unbroken(source.license), to: source.licenseURL)
     }
 
     init(id: String, kind: Kind, name: AttributedString, license: AttributedString) {
@@ -76,6 +76,10 @@ struct CreditLine: Identifiable, Hashable {
         name: link("© OpenStreetMap contributors", to: ScreenCredits.openStreetMapCopyright),
         license: link("ODbL", to: ScreenCredits.openDatabaseLicense)
     )
+
+    static func unbroken(_ text: String) -> String {
+        text.replacingOccurrences(of: " ", with: "\u{00A0}").replacingOccurrences(of: "-", with: "-\u{2060}")
+    }
 
     static func link(_ text: String, to url: URL?) -> AttributedString {
         var string = AttributedString(text)
@@ -172,7 +176,7 @@ struct CreditLineText: View {
         case .photo:
             Text("写真：\(line.name) · \(line.license)")
         case .text:
-            Text("文章：ウィキペディア日本語版「\(line.name)」の要約 · \(line.license)")
+            Text("文章：ウィキペディア「\(line.name)」の要約 · \(line.license)")
         case .openStreetMap:
             Text("場所のデータ：\(line.name)（\(line.license)）")
         }

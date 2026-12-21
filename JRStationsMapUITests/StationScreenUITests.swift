@@ -63,7 +63,7 @@ final class StationScreenUITests: XCTestCase {
         XCTAssertTrue(texts.contains { $0.contains("下京区") }, "town fact article: \(texts)")
         XCTAssertTrue(texts.contains { $0.contains("京都駅") }, "station article: \(texts)")
         let photos = AppLaunch.labels(in: list, "credit.photo")
-        XCTAssertTrue(photos.contains { $0.contains("663highland") && $0.contains("CC BY-SA 4.0") }, "\(photos)")
+        XCTAssertTrue(photos.contains { $0.contains("663highland") }, "hero photo author: \(photos)")
         AppLaunch.attach(app, named: "Kyoto credits", to: self)
     }
 

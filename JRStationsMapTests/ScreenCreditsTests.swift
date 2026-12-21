@@ -94,6 +94,7 @@ struct ScreenCreditsTests {
         #expect(String(text.name.characters) == "下京区")
         #expect(Self.url(of: text.name) == StationSample.source.url)
         #expect(Self.url(of: text.license) == StationSample.source.licenseURL)
+        #expect(String(text.license.characters) == "CC\u{00A0}BY-\u{2060}SA\u{00A0}4.0")
         let osm = CreditLine.openStreetMap
         #expect(Self.url(of: osm.name) == ScreenCredits.openStreetMapCopyright)
         #expect(Self.url(of: osm.license) == ScreenCredits.openDatabaseLicense)
@@ -130,7 +131,7 @@ struct ScreenCreditsTests {
     @Test(arguments: [
         ("出典", "Credits"),
         ("写真：%@ · %@", "Photo: %1$@ · %2$@"),
-        ("文章：ウィキペディア日本語版「%@」の要約 · %@", "Text: summarized from Japanese Wikipedia, “%1$@” · %2$@"),
+        ("文章：ウィキペディア「%@」の要約 · %@", "Text: summarized from Wikipedia, “%1$@” · %2$@"),
         ("場所のデータ：%@（%@）", "Place data: %1$@ (%2$@)"),
     ])
     func footerTextIsTranslated(key: String, english: String) throws {
