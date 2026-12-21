@@ -2,6 +2,7 @@ import argparse
 import datetime
 import os
 import sys
+import time
 from pathlib import Path
 
 import build_db
@@ -103,6 +104,19 @@ def with_place(stations: list[dict], admin_rows: list[dict], names: dict[str, li
     places = n03.by_station(admin_rows, names)
     empty = {"prefecture_ja": None, "prefecture_en": None, "city_ja": None, "city_en": None}
     return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
+
+
+def timed(locate: n03.Locate, clock=time.monotonic) -> n03.Locate:
+    def run(points: dict[str, tuple[float, float]]) -> list[dict]:
+        start = clock()
+        rows = locate(points)
+        print(
+            f"::notice title=MLIT N03::{len(rows)} of {len(points)} stations placed in {clock() - start:.0f} s",
+            flush=True,
+        )
+        return rows
+
+    return run
 
 
 def located(stations: list[dict], locate: n03.Locate | None) -> list[dict]:
@@ -223,7 +237,7 @@ def main(argv: list[str] | None = None) -> int:
     edition, content = mlit.latest(int(args.today[:4]))
     areas, locate = n03.locator(int(args.today[:4]))
     features = mlit.jr_stations(content)
-    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=features, locate=locate)
+    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=features, locate=timed(locate))
     old = dataset.load(args.data)["stations"]
     new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
     new["areas_edition"] = areas

@@ -5,6 +5,7 @@ import urllib.error
 import zipfile
 from collections import defaultdict
 from collections.abc import Callable, Iterator
+from concurrent.futures import ThreadPoolExecutor
 
 from geo import distance_km
 from mlit import Downloader, download
@@ -16,6 +17,7 @@ CELL = 0.05
 UNASSIGNED = "所属未定地"
 NEAR_KM = 1.0
 DANTAI = "P429"
+PARALLEL = 8
 
 Point = tuple[float, float]
 Locate = Callable[[dict[str, Point]], list[dict]]
@@ -33,8 +35,9 @@ def edition(first_year: int, get: Downloader = download) -> tuple[int, bytes]:
 
 def archives(year: int, first: bytes, get: Downloader = download) -> Iterator[bytes]:
     yield first
-    for code in PREFECTURES[1:]:
-        yield get(URL.format(year=year, code=code))
+    urls = [URL.format(year=year, code=code) for code in PREFECTURES[1:]]
+    with ThreadPoolExecutor(max_workers=PARALLEL) as pool:
+        yield from pool.map(get, urls)
 
 
 def features(content: bytes) -> list[dict]:

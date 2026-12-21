@@ -5,6 +5,7 @@ import unittest
 import urllib.error
 import zipfile
 from pathlib import Path
+from unittest import mock
 
 import build_db
 import lines
@@ -237,6 +238,15 @@ class AreaTests(unittest.TestCase):
         self.assertEqual(n03.place(tokyo, names)["city_en"], "Chiyoda")
         self.assertEqual(n03.place(n03.area(MUKO), names)["city_en"], None)
         self.assertIsNone(n03.area(UNASSIGNED))
+
+    def test_the_time_spent_placing_stations_is_reported(self) -> None:
+        ticks = iter([10.0, 52.4])
+        with mock.patch("sys.stdout", new=io.StringIO()) as out:
+            rows = refresh.timed(lambda points: [{"station": "a"}], lambda: next(ticks))(
+                {"a": (0.0, 0.0), "b": (1.0, 1.0)}
+            )
+        self.assertEqual(rows, [{"station": "a"}])
+        self.assertEqual(out.getvalue(), "::notice title=MLIT N03::1 of 2 stations placed in 42 s\n")
 
     def test_the_newest_edition_is_found_one_prefecture_at_a_time(self) -> None:
         asked: list[str] = []
