@@ -273,7 +273,7 @@ def plan(args: argparse.Namespace, settings: dict, fetch, errors: list[str]) -> 
     if "stations" in args.parts:
         makers += [(station_job, station, station["id"]) for station in text_run.pick(args.data, args.stations)]
     if "towns" in args.parts:
-        makers += [(town_job, path, path.stem) for path in sorted((args.out / "towns").glob("*.json"))]
+        makers += [(town_job, path, path.stem) for path in town_paths(args)]
     if "places" in args.parts:
         makers += [(place_job, place, place["id"]) for place in pick_places(args.data, args.place_ids)]
 
@@ -283,6 +283,15 @@ def plan(args: argparse.Namespace, settings: dict, fetch, errors: list[str]) -> 
 
     made = text_run.parallel(text_run.guarded(make, errors, lambda entry: entry[2]), makers, args.workers, "sources")
     return [job for job in made if job is not None]
+
+
+def town_paths(args: argparse.Namespace) -> list[Path]:
+    paths = sorted((args.out / "towns").glob("*.json"))
+    if not args.stations:
+        return paths
+    records = [text_run.read_json(args.out / "stations" / f"{qid}.json") or {} for qid in args.stations]
+    wanted = {record.get("town") for record in records}
+    return [path for path in paths if path.stem in wanted]
 
 
 def pick_places(data_dir: Path, ids: list[str] | None) -> list[dict]:

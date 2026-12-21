@@ -193,6 +193,10 @@ class MoreTextRunTests(unittest.TestCase):
             text_more.main([*self.common(), "--parts", "towns"])
         self.assertIn("| town | 1 | 2 |", printed.call_args[0][0])
 
+    def test_station_ids_limit_the_towns_to_theirs(self) -> None:
+        text_more.run(self.args("--stations", "Q8", "--parts", "towns"), fx.fake_request)
+        self.assertNotIn("| town |", self.report())
+
     def test_a_failing_job_is_reported(self) -> None:
         with mock.patch.object(place_text, "collect", side_effect=OSError("offline")):
             text_more.run(self.args("--parts", "places"), fx.fake_request)
