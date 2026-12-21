@@ -35,4 +35,3 @@ struct StationPhotoHero: View {
         }
     }
 }
-
