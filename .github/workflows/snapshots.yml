@@ -18,6 +18,24 @@ env:
   SNAPSHOT_DIR: JRStationsMapTests/__Snapshots__
 
 jobs:
+  pause:
+    name: Stop the checks this recording replaces
+    if: >-
+      github.event.action == 'labeled' && github.event.label.name == 'snapshots:record' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - name: Start a Quality run without its macOS jobs, which cancels the one still going
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh workflow run quality.yml --ref "$HEAD_REF" -f pr="$PR"
+
   record:
     name: Record snapshot references
     if: >-
@@ -78,12 +96,14 @@ jobs:
           REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number }}
         run: gh api -X DELETE "repos/$REPO/issues/$PR/labels/snapshots%3Arecord" || true
-      - name: Push the references and check them
+      - name: Push the references
         if: steps.commit.outputs.changed == 'true'
+        env:
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: git push origin "HEAD:$HEAD_REF"
+      - name: Start the checks
         env:
           GH_TOKEN: ${{ github.token }}
           HEAD_REF: ${{ github.event.pull_request.head.ref }}
           PR: ${{ github.event.pull_request.number }}
-        run: |
-          git push origin "HEAD:$HEAD_REF"
-          scripts/quality/run_pr_checks.sh "$HEAD_REF" "$PR"
+        run: scripts/quality/run_pr_checks.sh "$HEAD_REF" "$PR"

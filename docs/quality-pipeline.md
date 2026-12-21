@@ -6,6 +6,7 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 
 | Check | Tool | Fails when | Runs on |
 | --- | --- | --- | --- |
+| What is already proven | `scripts/quality/evidence.py` | the label or the proofs cannot be read; see "Work that is not done twice" | Linux |
 | Changes and e2e selection | `scripts/quality/e2e_select.py` | a tracked file is not in `quality/e2e-map.json`, a UI test class is unmapped or mapped twice, a mapped test or source no longer exists | Linux |
 | Scripts and workflows | ruff, `unittest`, shellcheck, actionlint | Python lint or format, a failing test of the quality scripts, a shell or workflow problem | Linux |
 | Swift format | `swift format lint --strict` (Swift 6.1) | any formatting difference from `.swift-format` | Linux (Docker) |
@@ -14,10 +15,10 @@ Every change to this repository, whether an agent or a person wrote it, goes thr
 | Duplication | jscpd 5.4.4 | any duplicated block of 60 tokens and 6 lines or more | Linux |
 | Secrets | gitleaks 8.24.3 (checksum verified) | a secret in the PR's commits or in the working tree | Linux |
 | Build, unit tests, dead code | `xcodebuild`, `xccov`, Periphery | a build warning (warnings are errors, strict concurrency), a failing unit or integration test, unused code | macOS 15, Xcode 16.4 |
-| Base coverage from cache, Base coverage, measured | Actions cache, `scripts/quality/base_coverage.sh` | the base commit's coverage is neither cached nor measurable | Linux, macOS only on a cache miss |
+| Base coverage from earlier runs, Base coverage, measured | `scripts/quality/evidence.py`, `scripts/quality/base_coverage.sh` | the base commit's coverage is neither known from an earlier run nor measurable | Linux, macOS only when no run has tested that code |
 | Coverage gate | `scripts/quality/coverage_gate.py` | coverage below the floors or below the base commit | Linux |
 | UI tests | XCUITest on iPhone 16 | a failing UI test among those selected | macOS 15, Xcode 16.4 |
-| Quality gate | `scripts/quality/gate.py` | any job above did not succeed; the UI job may be skipped only when the selection is `none` | Linux |
+| Quality gate | `scripts/quality/gate.py` | any job above did not succeed, or snapshots are being recorded; the UI job may be skipped only when the selection is `none`, and on `main` the build and UI jobs only with a green run of the same code | Linux |
 | Branch name and PR description | `scripts/quality/pr_meta.py` | the branch is not `feature/`, `bug/` or `hotfix/`, or a PR template section is missing or empty | Linux |
 
 Thresholds live in one place, `quality/config.json`:
@@ -39,8 +40,9 @@ flowchart TD
     PR --> CX[complexity: lizard]
     PR --> DUP[duplication: jscpd]
     PR --> SEC[secrets: gitleaks]
-    PR --> UNIT[unit: build with warnings as errors, unit tests, Periphery]
-    CH --> BASE[baseline: base coverage from the cache, measured on macOS only on a miss]
+    PR --> PLAN[plan: are snapshots being recorded?]
+    PLAN --> UNIT[unit: build with warnings as errors, unit tests, Periphery]
+    CH --> BASE[baseline: coverage of the base code from the run that tested it, measured on macOS only when there is none]
     UNIT --> COV[coverage: gate against the floors and the base commit]
     BASE --> COV
     CH --> MODE{selection mode}
@@ -64,7 +66,7 @@ flowchart TD
     META --> GREEN
 ```
 
-All Linux jobs and the unit job start at the same time; the UI tests and the base coverage start as soon as `changes` has picked them (a few seconds). The Quality gate is the single check to require in branch protection, together with "Branch name and PR description".
+All Linux jobs start at the same time; the unit job starts when `plan` has read the pull request's labels, and the UI tests and the base coverage when `changes` has picked them (a few seconds each). The Quality gate is the single check to require in branch protection, together with "Branch name and PR description".
 
 ## Runs that are replaced, not waited for
 
@@ -78,10 +80,36 @@ flowchart LR
 
 - A new push to a branch starts its Quality run at once, and that run's first job (`supersede`) cancels the older Quality runs of the same branch that are still going. The checks always describe the newest commit and nobody waits for a run about code that no longer exists. With a concurrency group instead, the new run had to sit as "pending" until the old one finished cancelling: 25 seconds at the median, but 5 minutes at the 90th percentile and up to 11 minutes when the old run had a macOS job still starting.
 - PR meta and Record snapshots runs use a concurrency group per branch that cancels the older run; pull requests from forks use one for Quality too, because their token cannot cancel runs.
-- Runs on `main` and the nightly run are never cancelled: they save the coverage baseline that pull requests compare against.
+- Runs on `main` and the nightly run are never cancelled: they are the check of what was merged and leave the coverage that pull requests compare against.
 - Labels do not start or restart the Quality workflow. Labels such as `snapshots:record` or `data:refresh` used to restart it on the same commit, which threw away a run in progress.
 - A commit pushed by a workflow (Record snapshots and Data refresh push such commits) does not start pull request checks on its own: GitHub holds such runs as "approval required". The workflow that pushed it starts Quality and PR meta itself with `scripts/quality/run_pr_checks.sh BRANCH PR`, which dispatches both on the branch. A dispatched run checks the branch head against its merge base with the target branch, attaches its checks to that commit, and is replaced by the next push like any other run. Any new workflow that commits to a pull request branch ends with that script and needs `actions: write`. Removing and adding a label to get checks to run is no longer needed.
 - Every job has a timeout, and uploads of test results run only when a job failed and stop after 5 minutes. A stuck upload once held the whole run on `main` for 45 minutes and turned it red.
+
+## Work that is not done twice
+
+The account gets five macOS runners at a time, for every branch together, so a macOS job that repeats work makes every other pull request wait. On 21 December, with up to eight open pull requests, about 30% of the macOS time went to repeated work. Three rules remove it, and none of them changes what has to pass:
+
+```mermaid
+flowchart TD
+    U[unit job is green] --> UP[proof unit-passed-TREE, with the coverage]
+    F[UI job is green with the full suite] --> FP[proof ui-full-passed-TREE]
+    M[push to main] --> S{proof for the tree of the merge commit?}
+    UP --> S
+    FP --> S
+    S -->|yes| R[main uses that result and names the run]
+    S -->|no| B[main builds and tests]
+    P[pull request needs the coverage of its base] --> Q{proof for the tree of the base?}
+    UP --> Q
+    Q -->|yes| C[read it]
+    Q -->|no, main is still running| W[wait for main]
+    Q -->|no run on main| T[measure it, once for all pull requests]
+```
+
+- **The same code is tested once.** A tree is Git's hash of every file in the repository, workflows and tests included. When a pull request is up to date with `main`, merging it gives `main` exactly the tree that its last run tested. The unit job leaves its coverage as the artifact `unit-passed-<tree>` after its last check, and the UI job leaves `ui-full-passed-<tree>` when it ran the whole suite. A push to `main` looks for both, and a job whose proof is there is skipped; the Quality gate prints the run it relies on. If the pull request ran only selected UI tests, `main` still runs the whole suite. If `main` had moved, the tree is new and everything runs. Only `main` does this: a pull request always runs its own checks, and the nightly run always builds and tests from scratch.
+- **The coverage of the base is not measured again.** A pull request takes the coverage of its base commit from the proof of that tree. Right after a merge the proof is the merged pull request's own run. If the run on `main` is still measuring that code, the job waits for it on Linux, up to 45 minutes. Only when no run has tested that code does a macOS job measure it, and the result (`base-coverage-<tree>`) serves every pull request on that base.
+- **No macOS checks while snapshots are being recorded.** Adding `snapshots:record` stops the Quality run in progress and starts one without its macOS jobs, because the unit tests cannot pass before the new references exist. Its Quality gate is red and says so. When the recording ends, with new references or without, it starts the whole Quality run on the newest commit. If the recording itself fails, fix the cause and push, or add the label again.
+
+A proof counts only if the artifact comes from a run of the Quality or Nightly workflow in this repository, not from a fork. Proofs are kept for 30 days.
 
 ## Which UI tests a PR runs
 
@@ -125,9 +153,9 @@ flowchart LR
 ```mermaid
 flowchart TD
     T[unit job: unit tests with coverage] --> X[xccov report for JRStationsMap.app]
-    C{baseline job: cache coverage-main-BASE_SHA or coverage-base-BASE_SHA?}
-    C -->|hit| B[baseline from cache]
-    C -->|miss| W[baseline-measure job, in parallel with the unit job: worktree at the base commit]
+    C{baseline job: has a run tested the base commit's tree?}
+    C -->|yes| B[coverage of that run]
+    C -->|no| W[baseline-measure job, in parallel with the unit job: worktree at the base commit]
     W --> H{base has a unit test target?}
     H -->|yes| R[run its unit tests, read its coverage]
     H -->|no| E[empty baseline]
@@ -137,18 +165,21 @@ flowchart TD
     B --> G[coverage job: total and changed-file floors, no drop in total or per file]
 ```
 
-Every push to `main` saves its coverage in the Actions cache under `coverage-main-<sha>`. A PR reads the entry for its base commit, so the comparison is against exactly the code it merges into. If that entry is missing, a separate macOS job builds the base commit in a worktree and measures it while the PR's own unit tests run, and the PR keeps the result under `coverage-base-<sha>` so its next pushes skip the measurement. The baseline used to be measured after the PR's own tests, in the same job, which added about 5 minutes to a third of the runs.
+The comparison is against exactly the code the pull request merges into. The baseline used to be saved by the run on `main` only when that run ended, so every pull request updated right after a merge measured the same commit on its own Mac; see "Work that is not done twice" for where it comes from now.
 
 ## Build and simulator
 
-`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
+`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it in the background while the build runs, and runs the tests on that simulator instead of on a parallel-testing clone. The UI modes build the `JRStationsMapUITests` scheme, which holds the app and the UI tests; the unit mode builds the `JRStationsMap` scheme with every target, so warnings and dead code are still checked everywhere. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
 
 ## On main and every night
 
 ```mermaid
 flowchart TD
-    P[push to main] --> Q[Quality workflow, full UI suite]
-    Q --> S[save coverage as the next baseline]
+    P[push to main] --> K{same code already green?}
+    K -->|no| Q[Quality workflow, full UI suite]
+    K -->|yes| L[Linux checks, coverage gate, and the UI suite unless it ran in full]
+    Q --> S[proof and coverage for the next pull requests]
+    L --> S
     N[every day 18:00 UTC, 03:00 JST, or by hand] --> Q2[Quality workflow, full UI suite]
     N --> M[UI suite on iPhone 16, iPhone 16 Pro Max, iPhone SE 3rd generation]
     M --> R[each device runs the suite up to 3 times and stops at the first failure]

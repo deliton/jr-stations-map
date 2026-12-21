@@ -60,6 +60,61 @@ jobs:
           done
           [ -n "$older" ] || echo "no older run to cancel"
 
+  plan:
+    name: What is already proven
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+      pull-requests: read
+    outputs:
+      recording: ${{ steps.recording.outputs.recording }}
+      unit_evidence: ${{ steps.evidence.outputs.unit_evidence }}
+      ui_evidence: ${{ steps.evidence.outputs.ui_evidence }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: scripts/quality
+      - name: See if the snapshots are being recorded
+        id: recording
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number || inputs.pr }}
+        run: |
+          recording=false
+          if [ -n "$PR" ]; then
+            recording="$(gh api "repos/$REPO/pulls/$PR" \
+              --jq '.head.repo.full_name == .base.repo.full_name and any(.labels[]; .name == "snapshots:record")')"
+          fi
+          echo "recording=$recording" | tee -a "$GITHUB_OUTPUT"
+      - name: Look for green runs of exactly this code
+        id: evidence
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/quality/evidence.py --out build/evidence/coverage.json --github-output "$GITHUB_OUTPUT" \
+            same-tree --tree "$(git rev-parse 'HEAD^{tree}')"
+          echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+      - name: Hand the proven coverage to the coverage gate
+        if: steps.evidence.outputs.unit_evidence != ''
+        uses: actions/upload-artifact@v7
+        timeout-minutes: 5
+        with:
+          name: coverage-current
+          path: build/evidence/coverage.json
+          retention-days: 1
+      - name: Keep the proof for the pull requests that start from this commit
+        if: steps.evidence.outputs.unit_evidence != ''
+        uses: actions/upload-artifact@v7
+        timeout-minutes: 5
+        with:
+          name: unit-passed-${{ steps.evidence.outputs.tree }}
+          path: build/evidence/coverage.json
+          retention-days: 30
+
   changes:
     name: Changes and e2e selection
     runs-on: ubuntu-24.04
@@ -232,6 +287,8 @@ jobs:
 
   unit:
     name: Build, unit tests, dead code
+    needs: plan
+    if: needs.plan.outputs.recording != 'true' && needs.plan.outputs.unit_evidence == ''
     runs-on: macos-15
     timeout-minutes: 45
     steps:
@@ -267,6 +324,16 @@ jobs:
       - name: Dead code
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
         run: periphery scan --skip-build --index-store-path build/DerivedData/Index.noindex/DataStore
+      - name: Name the proof after the code that passed
+        id: tree
+        run: echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+      - name: Keep the proof that this code passed
+        uses: actions/upload-artifact@v7
+        timeout-minutes: 5
+        with:
+          name: unit-passed-${{ steps.tree.outputs.tree }}
+          path: build/coverage.json
+          retention-days: 30
       - name: Upload test results
         if: failure()
         timeout-minutes: 5
@@ -278,28 +345,28 @@ jobs:
           retention-days: 14
 
   baseline:
-    name: Base coverage from cache
-    needs: changes
-    if: needs.changes.outputs.base_sha != ''
+    name: Base coverage from earlier runs
+    needs: [plan, changes]
+    if: needs.changes.outputs.base_sha != '' && needs.plan.outputs.recording != 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 60
+    permissions:
+      actions: read
+      contents: read
     outputs:
       found: ${{ steps.found.outputs.found }}
     steps:
-      - name: Restore the base commit's coverage
-        uses: actions/cache/restore@v6
+      - uses: actions/checkout@v7
         with:
-          path: build/baseline/coverage.json
-          key: coverage-main-${{ needs.changes.outputs.base_sha }}
-          restore-keys: coverage-base-${{ needs.changes.outputs.base_sha }}
-      - name: Check what was restored
+          sparse-checkout: scripts/quality
+      - name: Take the base commit's coverage from the run that tested the same code
         id: found
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ needs.changes.outputs.base_sha }}
         run: |
-          if [ -s build/baseline/coverage.json ]; then
-            echo "found=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "found=false" >> "$GITHUB_OUTPUT"
-          fi
+          python3 scripts/quality/evidence.py --out build/baseline/coverage.json --github-output "$GITHUB_OUTPUT" \
+            base --commit "$BASE_SHA"
       - name: Hand the baseline to the coverage gate
         if: steps.found.outputs.found == 'true'
         uses: actions/upload-artifact@v7
@@ -328,11 +395,13 @@ jobs:
           key: ${{ needs.changes.outputs.packages_key }}
           restore-keys: spm-xcode-${{ env.XCODE_VERSION }}-
       - name: Measure the base commit
+        id: measure
         env:
           BASE_SHA: ${{ needs.changes.outputs.base_sha }}
         run: |
           mkdir -p build/baseline
           SOURCE_PACKAGES="$PWD/$SOURCE_PACKAGES" scripts/quality/base_coverage.sh "$BASE_SHA" build/baseline/coverage.json
+          echo "tree=$(git rev-parse "$BASE_SHA^{tree}")" >> "$GITHUB_OUTPUT"
       - name: Hand the baseline to the coverage gate
         uses: actions/upload-artifact@v7
         timeout-minutes: 5
@@ -340,11 +409,18 @@ jobs:
           name: coverage-baseline
           path: build/baseline/coverage.json
           retention-days: 1
+      - name: Keep the measured baseline for every pull request on this base
+        uses: actions/upload-artifact@v7
+        timeout-minutes: 5
+        with:
+          name: base-coverage-${{ steps.measure.outputs.tree }}
+          path: build/baseline/coverage.json
+          retention-days: 30
 
   coverage:
     name: Coverage gate
-    needs: [changes, unit, baseline, baseline-measure]
-    if: ${{ !cancelled() && needs.unit.result == 'success' }}
+    needs: [plan, changes, unit, baseline, baseline-measure]
+    if: ${{ !cancelled() && (needs.unit.result == 'success' || needs.plan.outputs.unit_evidence != '') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -373,28 +449,13 @@ jobs:
           else
             python3 scripts/quality/coverage_gate.py check --current build/coverage.json --summary "$GITHUB_STEP_SUMMARY"
           fi
-      - name: Keep the measured baseline for the next push
-        if: needs.baseline-measure.result == 'success'
-        uses: actions/cache/save@v6
-        with:
-          path: build/baseline/coverage.json
-          key: coverage-base-${{ needs.changes.outputs.base_sha }}
-      - name: Keep main coverage as the next baseline
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        run: |
-          mkdir -p build/baseline
-          cp build/coverage.json build/baseline/coverage.json
-      - name: Save main coverage
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/cache/save@v6
-        with:
-          path: build/baseline/coverage.json
-          key: coverage-main-${{ github.sha }}
 
   ui:
     name: UI tests
-    needs: changes
-    if: needs.changes.outputs.e2e_mode == 'full' || needs.changes.outputs.e2e_mode == 'selected'
+    needs: [plan, changes]
+    if: >-
+      (needs.changes.outputs.e2e_mode == 'full' || needs.changes.outputs.e2e_mode == 'selected') &&
+      needs.plan.outputs.recording != 'true' && needs.plan.outputs.ui_evidence == ''
     runs-on: macos-15
     timeout-minutes: 60
     steps:
@@ -408,6 +469,7 @@ jobs:
           key: ${{ needs.changes.outputs.packages_key }}
           restore-keys: spm-xcode-${{ env.XCODE_VERSION }}-
       - name: Run UI tests
+        id: ui
         env:
           MODE: ${{ needs.changes.outputs.e2e_mode }}
           ONLY_TESTING: ${{ needs.changes.outputs.only_testing }}
@@ -418,6 +480,16 @@ jobs:
             read -r -a tests <<<"$ONLY_TESTING"
             scripts/quality/xcode.sh ui build/ui.xcresult "${tests[@]}"
           fi
+          git log -1 --format='%H %T' > build/ui-passed.txt
+          echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+      - name: Keep the proof that this code passed the whole suite
+        if: needs.changes.outputs.e2e_mode == 'full'
+        uses: actions/upload-artifact@v7
+        timeout-minutes: 5
+        with:
+          name: ui-full-passed-${{ steps.ui.outputs.tree }}
+          path: build/ui-passed.txt
+          retention-days: 30
       - name: Upload test results
         if: failure()
         timeout-minutes: 5
@@ -431,7 +503,7 @@ jobs:
   gate:
     name: Quality gate
     if: always()
-    needs: [changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui]
+    needs: [plan, changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui]
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

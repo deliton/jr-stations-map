@@ -23,9 +23,12 @@ if ! udid="$(xcrun simctl list devices available --json | python3 "$script_dir/s
     exit 1
 fi
 
+scheme=JRStationsMapUITests
+[ "$mode" != "unit" ] || scheme=JRStationsMap
+
 common=(
     -project "$project_dir/JRStationsMap.xcodeproj"
-    -scheme JRStationsMap
+    -scheme "$scheme"
     -destination "platform=iOS Simulator,id=$udid"
     -derivedDataPath "$derived_data"
     -clonedSourcePackagesDirPath "$source_packages"
