@@ -1,13 +1,17 @@
 import SwiftUI
 
 struct AppRoot: View {
-    let arguments: [String]
+    let options: LaunchOptions
+
+    init(arguments: [String]) {
+        options = LaunchOptions(arguments: arguments)
+    }
 
     var body: some View {
-        if arguments.contains("-playbook") {
+        if options.showsPlaybook {
             ComponentCatalog()
         } else {
-            ContentView()
+            RootView(model: .live(options: options))
         }
     }
 }

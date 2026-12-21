@@ -10,6 +10,10 @@ struct SearchResults: Hashable, Sendable {
         stations.count + lines.count + places.count
     }
 
+    var isEmpty: Bool {
+        stations.isEmpty && lines.isEmpty && places.isEmpty
+    }
+
     static func none(_ query: String) -> SearchResults {
         SearchResults(query: query, stations: [], lines: [], places: [])
     }

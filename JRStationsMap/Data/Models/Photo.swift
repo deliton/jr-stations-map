@@ -10,8 +10,4 @@ struct Photo: Identifiable, Hashable, Sendable {
     let author: String
     let license: String
     let sourceURL: URL?
-
-    var aspectRatio: Double {
-        height > 0 ? Double(width) / Double(height) : 1
-    }
 }

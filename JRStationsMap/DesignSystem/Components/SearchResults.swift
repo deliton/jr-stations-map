@@ -66,8 +66,9 @@ struct SearchResult: Identifiable {
     let tile: SearchTile
     var lines: [RailLine] = []
     var trailing: TravelDistance?
+    var route: Route?
 
-    var id: String { name.japanese }
+    var id: String { route?.path ?? name.japanese }
 
     static let kyoStations: [SearchResult] = [
         SearchResult(
@@ -204,19 +205,20 @@ struct SearchGroup: Identifiable {
     let id: String
     let title: LocalizedStringKey
     let results: [SearchResult]
-}
 
-struct SearchResultsList: View {
-    let query: String
-    let onSelect: (SearchResult) -> Void
-
-    private var groups: [SearchGroup] {
+    static var kyoSamples: [SearchGroup] {
         [
             SearchGroup(id: "stations", title: "駅", results: SearchResult.kyoStations),
             SearchGroup(id: "lines", title: "路線", results: SearchResult.kyoLines),
             SearchGroup(id: "places", title: "スポット", results: SearchResult.kyoPlaces),
         ]
     }
+}
+
+struct SearchResultsList: View {
+    let query: String
+    var groups: [SearchGroup] = SearchGroup.kyoSamples
+    let onSelect: (SearchResult) -> Void
 
     private var count: Int {
         groups.map(\.results.count).reduce(0, +)
