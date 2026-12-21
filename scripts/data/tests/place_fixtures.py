@@ -1,7 +1,6 @@
-from places import CATEGORIES, WORLD_HERITAGE
+from places import LABELS
 from wikidata import ENTITY_PREFIX
 
-LABELS = sorted({label for names in CATEGORIES.values() for label in (*names, WORLD_HERITAGE)})
 CLASS_QIDS = {label: f"Q{9000 + index}" for index, label in enumerate(LABELS)}
 
 
@@ -32,11 +31,12 @@ TOJI = place(
     photo="http://commons.wikimedia.org/wiki/Special:FilePath/To-ji%20pagoda.jpg",
     sitelinks="40",
     heritage="1",
+    nationalTreasure="1",
 )
 KYOTO_TOWER = place(
     "Q70002", "京都タワー", (34.9875, 135.759444), nameEn="Kyoto Tower", heightM="131.0", sitelinks="30"
 )
-FAR_TEMPLE = place("Q70003", "遠寺", (34.996, 135.651), sitelinks="20")
+FAR_TEMPLE = place("Q70003", "遠寺", (34.996, 135.651), sitelinks="20", nationalTreasure="1")
 SMALL_SHRINE = place("Q70004", "小社", (34.991, 135.701), sitelinks="2")
 HOKKAIDO = place("Q70005", "北の館", (43.06, 141.35), sitelinks="50")
 SAME_NAME = place("Q70006", "同名寺", (34.9855, 135.7585), formalJa="同名寺", sitelinks="1")

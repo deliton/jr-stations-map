@@ -54,6 +54,8 @@ class PlaceSourceTests(unittest.TestCase):
         self.assertEqual(toji["heritage"], "world_heritage")
         self.assertEqual(toji["name_formal_ja"], "教王護国寺")
         self.assertEqual((toji["city_ja"], toji["city_en"]), ("京都市南区", "Minami-ku, Kyoto"))
+        self.assertEqual(self.places["Q70003"]["heritage"], "national_treasure")
+        self.assertIsNone(self.places["Q70004"]["heritage"])
         self.assertEqual(self.places["Q70002"]["height_m"], 131.0)
         self.assertIsNone(self.places["Q70006"]["name_formal_ja"])
         self.assertNotIn("sitelinks", toji)
@@ -104,6 +106,13 @@ class NearbyTests(unittest.TestCase):
         heritage = spot("Q99", (35.01, 135.0), heritage="world_heritage")
         rows = nearby.link([{"id": "S", "lat": 35.0, "lon": 135.0}], [], [*crowd, heritage])
         self.assertIn("Q99", [row["place_id"] for row in rows])
+
+    def test_world_heritage_comes_before_national_treasure(self) -> None:
+        crowd = [spot(f"Q{100 + i}", (35.0, 135.0 + i * 0.0001), heritage="national_treasure") for i in range(12)]
+        world = spot("Q99", (35.01, 135.0), heritage="world_heritage")
+        rows = nearby.link([{"id": "S", "lat": 35.0, "lon": 135.0}], [], [*crowd, world])
+        self.assertEqual(rows[-1]["place_id"], "Q99")
+        self.assertNotIn("Q111", [row["place_id"] for row in rows])
 
     def test_branch_pieces_are_not_joined(self) -> None:
         graph = nearby.neighbours([line([("A", None), ("B", None), ("X", "part-2"), ("Y", "part-2")])])

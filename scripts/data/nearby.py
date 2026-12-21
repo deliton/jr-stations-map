@@ -13,6 +13,8 @@ MAX_STOPS = 2
 RIDE_MIN_SITELINKS = 10
 CELL_DEG = 0.02
 
+HERITAGE_ORDER = {"world_heritage": 0, "national_treasure": 1}
+
 Point = tuple[float, float]
 
 
@@ -38,9 +40,13 @@ def within(point: Point, cells: dict, radius_m: int) -> list[tuple[int, dict]]:
     return [(metres, place) for metres, place in found if metres <= radius_m]
 
 
+def heritage_order(place: dict) -> int:
+    return HERITAGE_ORDER.get(place["heritage"], len(HERITAGE_ORDER))
+
+
 def importance(found: tuple[int, dict]) -> tuple:
     metres, place = found
-    return (place["heritage"] is None, -place["sitelinks"], metres, place["id"])
+    return (heritage_order(place), -place["sitelinks"], metres, place["id"])
 
 
 def walkable(point: Point, cells: dict) -> list[tuple[int, dict]]:
@@ -90,7 +96,7 @@ def ride_candidates(stops: dict[str, int], coords: dict[str, Point], cells: dict
 
 def by_ride_importance(candidate: tuple) -> tuple:
     hops, metres, _, place = candidate
-    return (place["heritage"] is None, -place["sitelinks"], hops, metres, place["id"])
+    return (heritage_order(place), -place["sitelinks"], hops, metres, place["id"])
 
 
 def rides(station: str, context: dict, taken: set[str]) -> list[tuple]:

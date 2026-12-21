@@ -13,8 +13,12 @@ CATEGORIES = {
     "museum": ("museum",),
     "food": ("restaurant", "marketplace"),
 }
-WORLD_HERITAGE = "World Heritage Site"
+HERITAGE = {
+    "world_heritage": ("World Heritage Site", "part of UNESCO World Heritage Site"),
+    "national_treasure": ("National Treasure of Japan",),
+}
 JAPAN = "Q17"
+LABELS = sorted({label for names in (*CATEGORIES.values(), *HERITAGE.values()) for label in names})
 YEAR_PRECISION = 9
 
 
@@ -46,12 +50,17 @@ def resolve_classes(bindings: list[dict], labels: list[str]) -> dict[str, str]:
     return {label: best[label][1] for label in labels}
 
 
-def places_query(roots: list[str], heritage: str) -> str:
+def heritage_filter(variable: str, qids: list[str]) -> str:
+    values = ", ".join(f"wd:{item}" for item in qids)
+    return f"OPTIONAL {{ ?p wdt:P1435|wdt:P361/wdt:P1435 ?{variable} . FILTER(?{variable} IN ({values})) }}"
+
+
+def places_query(roots: list[str], heritage: dict[str, list[str]]) -> str:
     values = " ".join(f"wd:{root}" for root in roots)
     return f"""SELECT ?p (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?formal) AS ?formalJa)
   (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn) (SAMPLE(?coord) AS ?location)
   (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo)
-  (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage)
+  (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage) (COUNT(?treasure) AS ?nationalTreasure)
 WHERE {{
   hint:Query hint:optimizer "None" .
   VALUES ?root {{ {values} }}
@@ -76,7 +85,8 @@ WHERE {{
   }}
   OPTIONAL {{ ?p p:P2048/psn:P2048/wikibase:quantityAmount ?height }}
   OPTIONAL {{ ?p wdt:P18 ?image }}
-  OPTIONAL {{ ?p wdt:P1435|wdt:P361/wdt:P1435 ?world . FILTER(?world = wd:{heritage}) }}
+  {heritage_filter("world", heritage["world_heritage"])}
+  {heritage_filter("treasure", heritage["national_treasure"])}
 }}
 GROUP BY ?p"""
 
@@ -84,6 +94,14 @@ GROUP BY ?p"""
 def number(binding: dict, key: str) -> float | None:
     text = value(binding, key)
     return float(text) if text is not None else None
+
+
+def heritage_mark(binding: dict) -> str | None:
+    if number(binding, "worldHeritage"):
+        return "world_heritage"
+    if number(binding, "nationalTreasure"):
+        return "national_treasure"
+    return None
 
 
 def parse_place(binding: dict, category: str) -> dict:
@@ -100,7 +118,7 @@ def parse_place(binding: dict, category: str) -> dict:
         "lon": lon,
         "founded": str(int(founded)) if founded is not None else None,
         "height_m": round(height, 1) if height is not None else None,
-        "heritage": "world_heritage" if number(binding, "worldHeritage") else None,
+        "heritage": heritage_mark(binding),
         "summary_ja": value(binding, "summaryJa"),
         "summary_en": value(binding, "summaryEn"),
         "photo": photo_file(value(binding, "photo")),
@@ -108,7 +126,7 @@ def parse_place(binding: dict, category: str) -> dict:
     }
 
 
-def category_places(category: str, roots: list[str], heritage: str, request) -> list[dict]:
+def category_places(category: str, roots: list[str], heritage: dict[str, list[str]], request) -> list[dict]:
     found = [parse_place(binding, category) for binding in run_query(places_query(roots, heritage), request)]
     found = [place for place in found if place["lat"] is not None]
     if not found:
@@ -117,12 +135,12 @@ def category_places(category: str, roots: list[str], heritage: str, request) -> 
 
 
 def fetch(request=request_json) -> list[dict]:
-    labels = sorted({label for names in CATEGORIES.values() for label in (*names, WORLD_HERITAGE)})
-    classes = resolve_classes(run_query(classes_query(labels), request), labels)
+    classes = resolve_classes(run_query(classes_query(LABELS), request), LABELS)
+    heritage = {mark: [classes[name] for name in names] for mark, names in HERITAGE.items()}
     found: dict[str, dict] = {}
     for category, names in CATEGORIES.items():
         roots = [classes[name] for name in names]
-        for place in category_places(category, roots, classes[WORLD_HERITAGE], request):
+        for place in category_places(category, roots, heritage, request):
             found.setdefault(place["id"], place)
     return [found[key] for key in sorted(found, key=sort_key)]
 
