@@ -13,7 +13,7 @@ struct LineStopList: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt8) {
             if let title {
-                Text(title)
+                title
                     .jrTextStyle(.eyebrow)
                     .textCase(.uppercase)
                     .foregroundStyle(Color(.textSecondary))
