@@ -13,17 +13,17 @@
  {"id": "sagano", "qid": "Q1073011", "operator": "jr-west", "name_ja": "嵯峨野線", "name_en": "Sagano Line", "number_prefix": "JR-E",
   "sections": [
    {"line": "Q1135170", "also": ["Q1073011"], "from": "Q124363005", "to": "Q1044120"}]},
- {"id": "jr-takarazuka", "operator": "jr-west", "name_ja": "JR宝塚線", "name_en": "JR Takarazuka Line", "number_prefix": "JR-G",
+ {"id": "jr-takarazuka", "qid": "Q3239120", "operator": "jr-west", "name_ja": "JR宝塚線", "name_en": "JR Takarazuka Line", "number_prefix": "JR-G",
   "sections": [
    {"line": "Q1190152", "from": "Q801694", "to": "Q1151109"},
    {"line": "Q1154538", "from": "Q1151109", "to": "Q966175"}]},
- {"id": "gakkentoshi", "operator": "jr-west", "name_ja": "学研都市線", "name_en": "Gakkentoshi Line", "number_prefix": "JR-H",
+ {"id": "gakkentoshi", "qid": "Q1073379", "operator": "jr-west", "name_ja": "学研都市線", "name_en": "Gakkentoshi Line", "number_prefix": "JR-H",
   "sections": [
    {"line": "Q1073379", "from": "Q1131666", "to": "Q124330677"}]},
  {"id": "yamatoji", "qid": "Q1151659", "operator": "jr-west", "name_ja": "大和路線", "name_en": "Yamatoji Line", "number_prefix": "JR-Q",
   "sections": [
    {"line": "Q1199703", "also": ["Q1151659"], "from": "Q847866", "to": "Q945659"}]},
- {"id": "jr-yumesaki", "operator": "jr-west", "name_ja": "JRゆめ咲線", "name_en": "JR Yumesaki Line", "number_prefix": "JR-P",
+ {"id": "jr-yumesaki", "qid": "Q1066239", "operator": "jr-west", "name_ja": "JRゆめ咲線", "name_en": "JR Yumesaki Line", "number_prefix": "JR-P",
   "sections": [
    {"line": "Q1066239", "from": "Q1130919", "to": "Q1042687"}]},
  {"id": "yamanote", "qid": "Q693036", "operator": "jr-east", "name_ja": "山手線", "name_en": "Yamanote Line", "number_prefix": "JY",
@@ -32,14 +32,14 @@
    {"line": "Q693036", "from": "Q801503", "to": "Q124265682"},
    {"line": "Q693036", "from": "Q124265682", "to": "Q124653770"},
    {"line": "Q1190152", "from": "Q124653770", "to": "Q124211552"}]},
- {"id": "chuo-rapid", "operator": "jr-east", "name_ja": "中央線快速", "name_en": "Chūō Line (Rapid)", "number_prefix": "JC",
+ {"id": "chuo-rapid", "qid": "Q1191297", "operator": "jr-east", "name_ja": "中央線快速", "name_en": "Chūō Line (Rapid)", "number_prefix": "JC",
   "sections": [
    {"line": "Q1078110", "from": "Q124211552", "to": "Q1065002", "stops": "numbered"}]},
  {"id": "chuo-sobu-local", "qid": "Q1091295", "operator": "jr-east", "name_ja": "中央・総武線各駅停車", "name_en": "Chūō-Sōbu Line", "number_prefix": "JB",
   "sections": [
    {"line": "Q1078110", "from": "Q546655", "to": "Q124491572"},
    {"line": "Q1191364", "from": "Q124491572", "to": "Q124472085"}]},
- {"id": "keihin-tohoku", "operator": "jr-east", "name_ja": "京浜東北線", "name_en": "Keihin-Tōhoku Line", "number_prefix": "JK",
+ {"id": "keihin-tohoku", "qid": "Q1197028", "operator": "jr-east", "name_ja": "京浜東北線", "name_en": "Keihin-Tōhoku Line", "number_prefix": "JK",
   "sections": [
    {"line": "Q1194511", "from": "Q124719334", "to": "Q124316414"},
    {"line": "Q1190152", "from": "Q124316414", "to": "Q80562"},
@@ -47,13 +47,13 @@
    {"line": "Q681190", "from": "Q124211552", "to": "Q801503"},
    {"line": "Q681190", "from": "Q801503", "to": "Q652141"},
    {"line": "Q681190", "from": "Q652141", "to": "Q124413523"}]},
- {"id": "saikyo", "operator": "jr-east", "name_ja": "埼京線", "name_en": "Saikyō Line", "number_prefix": "JA",
+ {"id": "saikyo", "qid": "Q1372061", "operator": "jr-east", "name_ja": "埼京線", "name_en": "Saikyō Line", "number_prefix": "JA",
   "sections": [
    {"line": "Q693036", "from": "Q801695", "to": "Q124260233", "stops": "numbered"},
    {"line": "Q413735", "from": "Q124260233", "to": "Q800369"},
    {"line": "Q681190", "from": "Q800369", "to": "Q801208"},
    {"line": "Q681190", "from": "Q801208", "to": "Q124413523"}]},
- {"id": "shonan-shinjuku", "operator": "jr-east", "name_ja": "湘南新宿ライン", "name_en": "Shōnan-Shinjuku Line", "number_prefix": "JS",
+ {"id": "shonan-shinjuku", "qid": "Q1323851", "operator": "jr-east", "name_ja": "湘南新宿ライン", "name_en": "Shōnan-Shinjuku Line", "number_prefix": "JS",
   "sections": [
    {"line": "Q1332317", "from": "Q844325", "to": "Q124719334"},
    {"line": "Q1190152", "from": "Q124719334", "to": "Q124316414", "stops": "numbered"},
@@ -63,7 +63,7 @@
    {"line": "Q413735", "from": "Q124260233", "to": "Q800369", "stops": "numbered"},
    {"line": "Q681190", "from": "Q800369", "to": "Q652141", "stops": "numbered"},
    {"line": "Q681190", "from": "Q652141", "to": "Q124413523", "stops": "numbered"}]},
- {"id": "utsunomiya", "operator": "jr-east", "name_ja": "宇都宮線", "name_en": "Utsunomiya Line", "number_prefix": "JU",
+ {"id": "utsunomiya", "qid": "Q1144130", "operator": "jr-east", "name_ja": "宇都宮線", "name_en": "Utsunomiya Line", "number_prefix": "JU",
   "sections": [
    {"line": "Q681190", "from": "Q124211552", "to": "Q124340272", "stops": "numbered"},
    {"line": "Q681190", "from": "Q124340272", "to": "Q845113"},
@@ -71,14 +71,14 @@
    {"line": "Q681190", "from": "Q800369", "to": "Q652141", "stops": "numbered"},
    {"line": "Q681190", "from": "Q652141", "to": "Q124413523", "stops": "numbered"},
    {"line": "Q681190", "from": "Q124413523", "to": "Q843174"}]},
- {"id": "yokosuka-sobu-rapid", "operator": "jr-east", "name_ja": "横須賀・総武快速線", "name_en": "Yokosuka-Sōbu Line (Rapid)", "number_prefix": "JO",
+ {"id": "yokosuka-sobu-rapid", "qid": "Q11543512", "operator": "jr-east", "name_ja": "横須賀・総武快速線", "name_en": "Yokosuka-Sōbu Line (Rapid)", "number_prefix": "JO",
   "sections": [
    {"line": "Q1332317", "from": "Q844268", "to": "Q124719334"},
    {"line": "Q1190152", "from": "Q124719334", "to": "Q801207", "stops": "numbered"},
    {"line": "Q1190152", "from": "Q801207", "to": "Q124653770", "stops": "numbered"},
    {"line": "Q1190152", "from": "Q124653770", "to": "Q124211552", "stops": "numbered"},
    {"line": "Q1191364", "from": "Q124211552", "to": "Q124472085", "stops": "numbered"}]},
- {"id": "joban-rapid", "operator": "jr-east", "name_ja": "常磐線快速", "name_en": "Jōban Line (Rapid)", "number_prefix": "JJ",
+ {"id": "joban-rapid", "qid": "Q1952889", "operator": "jr-east", "name_ja": "常磐線快速", "name_en": "Jōban Line (Rapid)", "number_prefix": "JJ",
   "sections": [
    {"line": "Q681190", "from": "Q124340272", "to": "Q124799406", "stops": "numbered"},
    {"line": "Q1369263", "from": "Q124799406", "to": "Q847830", "stops": "numbered"}]},
