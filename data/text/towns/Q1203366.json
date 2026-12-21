@@ -1,0 +1,82 @@
+{
+ "town_id": "Q1203366",
+ "name_ja": "長野原町",
+ "name_en": "Naganohara",
+ "generated_on": "2026-12-20",
+ "status": "ai",
+ "model": "claude-haiku-5-5",
+ "prompt_version": 8,
+ "notice": {
+  "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+  "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "site": "ja.wikipedia.org",
+   "title": "長野原町",
+   "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%8E%9F%E7%94%BA",
+   "revision": 111873588,
+   "revision_time": "2026-11-23T06:34:44Z",
+   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%87%8E%E5%8E%9F%E7%94%BA&action=history",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+   "sections": [
+    "歴史 / 先史時代",
+    "歴史 / 古墳時代",
+    "歴史 / 奈良・平安時代",
+    "歴史 / 鎌倉時代から室町時代",
+    "歴史 / 源頼朝の巻狩伝説",
+    "歴史 / 長野原町の誕生"
+   ],
+   "qid": "Q1203366",
+   "chars": 1466
+  }
+ ],
+ "rule_timeline": [],
+ "timeline": [],
+ "highlights": [
+  {
+   "ja": "1783年の浅間山の天明大噴火に伴う泥流により、低地が土砂に埋もれたため、先史時代の遺跡・遺物は概ね山稜地帯で検出されている。",
+   "en": "The low ground was buried under mudflow from the great eruption of a nearby volcano in 1783, so prehistoric sites and artifacts were mostly found in the mountain ridge areas.",
+   "quotes": [
+    "遺跡・遺物の検出地は概ね山稜地帯にある。",
+    "これは、1783年に起きた浅間山の天明大噴火に伴う泥流により、低地は土砂に埋もれてしまったためである。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "川原湯温泉は、源頼朝の巻狩の際に発見されたと伝えられている。",
+   "en": "Kawarayu-Onsen was said to have been discovered during a hunting expedition led by a famous medieval warlord.",
+   "quotes": [
+    "長野原町内にある川原湯温泉も源頼朝の巻狩の際、発見されたと伝えられている。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "year not in quote",
+   "item": {
+    "year": 1889,
+    "text": "長野原町が、長野原町など10町村の合併により誕生する。",
+    "quote": "この3つの戸長役場の行政区域に属する10町村が合併し、長野原町が誕生した。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "長野原町中央小学校の工事の際に、奈良・平安期の遺物である瓦塔の一部が出土している。",
+    "quotes": [
+     "奈良・平安期の遺物である瓦塔が長野原町中央小学校工事の際に出土している。",
+     "出土したのは塔の一部にとどまり、全体像をつかむことはできない。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
+ "corrected": []
+}

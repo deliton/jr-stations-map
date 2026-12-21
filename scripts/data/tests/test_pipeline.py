@@ -1,3 +1,4 @@
+import json
 import sqlite3
 import tempfile
 import unittest
@@ -56,6 +57,46 @@ class PipelineTests(unittest.TestCase):
             ],
         )
         self.assertEqual(self.query("PRAGMA user_version"), [(2,)])
+        self.assertEqual(build_db.check(self.data, self.database), [])
+
+    def test_town_text_reaches_the_database(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        source = {
+            "url": "https://ja.wikipedia.org/wiki/x",
+            "history_url": "https://ja.wikipedia.org/w/index.php?title=x&action=history",
+            "revision": 7,
+            "license": "CC BY-SA 4.0",
+        }
+        town = {
+            "town_id": "Q93",
+            "name_ja": "西市",
+            "name_en": "Nishi",
+            "status": "ai",
+            "sources": [source],
+            "timeline": [{"year": 1919, "ja": "西市となる。", "en": "Nishi becomes a city."}],
+            "highlights": [{"ja": "祭りが始まった。", "en": None}],
+        }
+        records = {
+            "towns/Q93.json": town,
+            "towns/Q94.json": town | {"town_id": "Q94", "status": "dry-run"},
+            "stations/Q801551.json": {"station_id": "Q801551", "status": "ai", "town": "Q93"},
+            "stations/Q1.json": {"station_id": "Q1", "status": "ai", "town": "Q93"},
+            "stations/Q801046.json": {"station_id": "Q801046", "status": "ai", "town": "Q94"},
+        }
+        for name, record in records.items():
+            path = self.data / "text" / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+        build_db.build(self.data, self.database)
+        self.assertEqual(self.query("SELECT id, name_ja, name_en, revision FROM town"), [("Q93", "西市", "Nishi", 7)])
+        self.assertEqual(
+            self.query("SELECT year, body_ja, body_en FROM town_event"),
+            [(1919, "西市となる。", "Nishi becomes a city.")],
+        )
+        self.assertEqual(
+            self.query("SELECT seq, body_ja, body_en FROM town_highlight"), [(0, "祭りが始まった。", None)]
+        )
+        self.assertEqual(self.query("SELECT station_id, town_id FROM station_town"), [("Q801551", "Q93")])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_lines_and_shapes_reach_the_database(self) -> None:
