@@ -11,7 +11,7 @@ import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 SKIPPED_TABLES = ("sqlite_", "station_search")
 
 STATION_COLUMNS = (
@@ -124,6 +124,7 @@ def line_rows(data: dict) -> list[tuple]:
             line["name_en"],
             line["kind"],
             line["color"],
+            line.get("symbol"),
             line["toward_start_ja"],
             line["toward_start_en"],
             line["toward_end_ja"],
@@ -136,14 +137,17 @@ def line_rows(data: dict) -> list[tuple]:
 
 def line_station_rows(data: dict) -> list[tuple]:
     return [
-        (line["id"], row["station"], row["seq"], row["code"], row["branch"])
+        (line["id"], row["station"], row["seq"], row["code"], row["branch"], row.get("covered_by"))
         for line in data["lines"]
         for row in line["stations"]
     ]
 
 
 def other_line_rows(data: dict) -> list[tuple]:
-    return [(row["station"], row["operator_ja"], row["line_ja"]) for row in data["other_lines"]]
+    return [
+        (row["station"], row["operator_ja"], row.get("operator_en"), row["line_ja"], row.get("line_en"))
+        for row in data["other_lines"]
+    ]
 
 
 def line_section_rows(data: dict) -> list[tuple]:
@@ -197,6 +201,7 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
         "name_en",
         "kind",
         "color",
+        "symbol",
         "toward_start_ja",
         "toward_start_en",
         "toward_end_ja",
@@ -204,10 +209,9 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
         "qid",
     )
     insert(connection, "line", line_columns, line_rows(data))
-    insert(
-        connection, "line_station", ("line_id", "station_id", "seq", "station_code", "branch"), line_station_rows(data)
-    )
-    other_columns = ("station_id", "operator_name_ja", "line_name_ja")
+    station_columns = ("line_id", "station_id", "seq", "station_code", "branch", "covered_by")
+    insert(connection, "line_station", station_columns, line_station_rows(data))
+    other_columns = ("station_id", "operator_name_ja", "operator_name_en", "line_name_ja", "line_name_en")
     insert(connection, "station_other_line", other_columns, other_line_rows(data))
     section_columns = ("line_id", "seq", "official_line_id", "from_station_id", "to_station_id")
     insert(connection, "line_section", section_columns, line_section_rows(data))

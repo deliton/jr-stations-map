@@ -265,6 +265,32 @@ def commons_pages(titles: str) -> list[dict]:
     return pages
 
 
+def catalogue_line(qid: str, names: tuple[str, str], operator: tuple[str, str], alts: str = "") -> dict:
+    return {
+        "line": {"value": ENTITY_PREFIX + qid},
+        "ja": {"value": names[0]},
+        "en": {"value": names[1]},
+        "opJa": {"value": operator[0]},
+        "opEn": {"value": operator[1]},
+        "alts": {"value": alts},
+    }
+
+
+OTHER_LINE_ITEMS = [
+    catalogue_line("Q1057349", ("近鉄京都線", "Kintetsu Kyoto Line"), ("近畿日本鉄道", "Kintetsu Railway")),
+    catalogue_line("Q762347", ("烏丸線", "Karasuma Line"), ("京都市交通局", "Kyoto Municipal Transportation Bureau")),
+    catalogue_line("Q2053737", ("阪急京都本線", "Hankyu Kyoto Main Line"), ("阪急電鉄", "Hankyu Corporation")),
+]
+
+
+def area_answer(query: str) -> list[dict] | None:
+    if "wdt:P429" in query:
+        return AREA_NAMES
+    if "wd:Q55493" in query:
+        return []
+    return None
+
+
 def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     if "commons" in url:
         return {
@@ -277,10 +303,11 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     places = place_fixtures.answer(query)
     if places is not None:
         return {"results": {"bindings": places}}
-    if "wdt:P429" in query:
-        return {"results": {"bindings": AREA_NAMES}}
-    if "wd:Q55493" in query:
-        return {"results": {"bindings": []}}
+    areas = area_answer(query)
+    if areas is not None:
+        return {"results": {"bindings": areas}}
+    if "wd:Q728937; wdt:P17" in query:
+        return {"results": {"bindings": OTHER_LINE_ITEMS}}
     if "VALUES ?name" in query:
         return {"results": {"bindings": [HIKONE, HIKONE_OHMI, FAR_HIKONE]}}
     if "VALUES ?label" in query:

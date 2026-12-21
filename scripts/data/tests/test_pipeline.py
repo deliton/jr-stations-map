@@ -71,7 +71,7 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(4,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(5,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def write_text(self, records: dict[str, dict]) -> None:
@@ -152,7 +152,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(4,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(5,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:
@@ -249,8 +249,11 @@ class PipelineTests(unittest.TestCase):
             [("Kyōto-eki", "京都府", "Kyoto Prefecture", "京都市下京区", "Shimogyō-ku, Kyoto")],
         )
         self.assertEqual(
-            self.query("SELECT operator_name_ja, line_name_ja FROM station_other_line ORDER BY 1"),
-            [("京都市", "烏丸線"), ("近畿日本鉄道", "京都線")],
+            self.query("SELECT * FROM station_other_line ORDER BY operator_name_ja"),
+            [
+                ("Q801551", "京都市交通局", "Kyoto Municipal Transportation Bureau", "烏丸線", "Karasuma Line"),
+                ("Q801551", "近畿日本鉄道", "Kintetsu Railway", "近鉄京都線", "Kintetsu Kyoto Line"),
+            ],
         )
         self.assertEqual(
             self.query("SELECT station_numbers, telegraph_code, other_codes FROM station WHERE id = 'Q8'"),

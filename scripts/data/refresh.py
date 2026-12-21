@@ -14,6 +14,7 @@ import lines
 import missing
 import mlit
 import n03
+import other_names
 import places
 import popular
 import romaji
@@ -124,7 +125,8 @@ def collect(
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
     known = {s["id"] for s in stations}
-    raw["codes"] = station_rules.with_numbers(raw["codes"], fixes["numbers"], known)
+    codes = station_rules.without_numbers(raw["codes"], fixes["wrong_numbers"])
+    raw["codes"] = station_rules.with_numbers(codes, fixes["numbers"], known)
     raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
     raw["admin"] = located(stations, locate)
     names = n03.fetch_names(request or request_json) if raw["admin"] else {}
@@ -138,7 +140,8 @@ def collect(
     )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
-    new["other_lines"] = transfers.other_lines(stations, list(others), new["interchanges"])
+    found = transfers.other_lines(stations, list(others), new["interchanges"])
+    new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
     new = with_places(new, request)
     new["coverage"] = coverage(new)
     return new

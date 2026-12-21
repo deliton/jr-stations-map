@@ -18,6 +18,11 @@ def with_numbers(codes: list[dict], numbers: list[dict], known: set[str]) -> lis
     return sorted(codes + extra, key=lambda row: (row["station"], row["code"], row["line"] or ""))
 
 
+def without_numbers(codes: list[dict], wrong: list[dict]) -> list[dict]:
+    drop = {(entry["station"], entry["number"]) for entry in wrong}
+    return [row for row in codes if (row["station"], row["code"].replace(" ", "")) not in drop]
+
+
 def with_closures(stations: list[dict], closed: list[dict]) -> list[dict]:
     ids = {entry["station"] for entry in closed}
     return [{**s, "status": "closed"} if s["id"] in ids and s["status"] == "open" else s for s in stations]
