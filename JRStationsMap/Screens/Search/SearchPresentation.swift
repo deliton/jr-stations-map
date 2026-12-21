@@ -15,6 +15,10 @@ enum SearchMeta {
         )
     }
 
+    static func credits(for results: SearchResults) -> [ScreenCredit] {
+        results.places.contains { $0.id.hasPrefix("osm:") } ? [.openStreetMap] : []
+    }
+
     static func chips(_ lines: [LineSummary]) -> [RailLine] {
         var seen = Set<String>()
         return lines.map { RailLine($0) }.filter { seen.insert($0.id).inserted }

@@ -37,13 +37,15 @@ struct LineTrace: Equatable {
     let paths: [[Coordinate]]
     let stations: [Coordinate]
     let ends: [Coordinate]
+    let usesShape: Bool
 
     init(profile: LineProfile) {
         let decoded = profile.shape.map { piece in
             EncodedPolyline.decode(piece).map { Coordinate(latitude: $0.latitude, longitude: $0.longitude) }
         }
         .filter { $0.count > 1 }
-        paths = decoded.isEmpty ? Self.fallback(profile) : decoded
+        usesShape = !decoded.isEmpty
+        paths = usesShape ? decoded : Self.fallback(profile)
         stations = profile.stops.map(\.station.coordinate)
         let main = LineLayout.groups(of: profile).first?.stops ?? []
         ends = [main.first, main.last].compactMap { $0?.station.coordinate }

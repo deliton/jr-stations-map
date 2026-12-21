@@ -48,6 +48,16 @@ struct SearchPresentationTests {
         #expect(SearchResult(place: bare).route == .place("P2"))
     }
 
+    @Test func openStreetMapIsCreditedOnceWhenAResultComesFromIt() {
+        let osm = PlaceSearchHit(id: "osm:node/1", category: "food", name: PreviewData.kyotoSummary.name, city: nil)
+        let wikidata = PlaceSearchHit(id: "Q1", category: "view", name: PreviewData.kyotoSummary.name, city: nil)
+        let mixed = SearchResults(query: "x", stations: [], lines: [], places: [osm, wikidata, osm])
+        #expect(SearchMeta.credits(for: mixed).map(\.id) == ["osm"])
+        let plain = SearchResults(query: "x", stations: [], lines: [], places: [wikidata])
+        #expect(SearchMeta.credits(for: plain).isEmpty)
+        #expect(ScreenCredit.openStreetMap.url?.host() == "www.openstreetmap.org")
+    }
+
     @Test func stationGroupsUseTheLinesFoundWithTheResults() {
         var results = SearchResults(query: "kyo", stations: [PreviewData.kyotoSummary], lines: [], places: [])
         results.stationLines = [PreviewData.kyotoSummary.id: [LineSample.kyotoLine]]

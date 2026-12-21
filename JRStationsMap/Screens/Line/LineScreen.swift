@@ -28,11 +28,12 @@ struct LineShell: View {
     }
 
     var body: some View {
+        let shape = LineTrace(profile: profile)
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
                 LineHeader(profile: profile)
                     .reveal(order: 1, isAnimated: isAnimated)
-                trace
+                trace(shape)
                     .reveal(order: 2, isAnimated: isAnimated)
                 LineRelations(profile: profile, onOpen: router.open)
                     .reveal(order: 3, isAnimated: isAnimated)
@@ -40,6 +41,9 @@ struct LineShell: View {
                     LineStopList(group: group, profile: profile, onOpen: router.open)
                 }
                 .reveal(order: 4, isAnimated: isAnimated)
+                if shape.usesShape {
+                    ScreenCreditsFooter(credits: [.lineShapes])
+                }
             }
             .padding(.horizontal, Space.pt16)
             .padding(.top, 64)
@@ -48,8 +52,7 @@ struct LineShell: View {
         .accessibilityIdentifier("line.\(profile.line.id)")
     }
 
-    @ViewBuilder private var trace: some View {
-        let shape = LineTrace(profile: profile)
+    @ViewBuilder private func trace(_ shape: LineTrace) -> some View {
         if let projection = shape.projection {
             LineTraceView(
                 trace: shape, projection: projection, color: color, name: profile.line.name.resolved(for: locale)

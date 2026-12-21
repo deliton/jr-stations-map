@@ -13,6 +13,7 @@ final class LineScreenUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, "line.Q1157044-jr-west").waitForExistence(timeout: 15))
         XCTAssertTrue(app.staticTexts["Kyōto → Nara"].exists)
         XCTAssertTrue(AppLaunch.element(in: app, "line.trace").exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "screen.credits").exists)
         let kyoto = app.buttons["line.stop.Q801046"]
         XCTAssertTrue(kyoto.label.contains("D01"))
         AppLaunch.attach(app, named: "Nara Line", to: self)

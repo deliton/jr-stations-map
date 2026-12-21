@@ -96,10 +96,12 @@ struct LineTraceTests {
         #expect(trace.stations.count == 17)
         #expect(trace.ends.count == 2)
         #expect(trace.projection != nil)
+        #expect(trace.usesShape)
     }
 
     @Test func withoutAShapeTheStationsAreJoinedAndBranchesStartAtTheirJunction() {
         let trace = LineTrace(profile: LineSample.suigun)
+        #expect(!trace.usesShape)
         #expect(trace.paths.count == 2)
         let junction = LineSample.suigunStops.first { $0.station.id == LineSample.junction }?.station.coordinate
         #expect(trace.paths[1].first == junction)
