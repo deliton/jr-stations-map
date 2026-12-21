@@ -4,27 +4,32 @@ struct ScreenCredits: Hashable {
     static let openStreetMapPrefix = "osm:"
     static let openStreetMapCopyright = URL(string: "https://www.openstreetmap.org/copyright")
     static let openDatabaseLicense = URL(string: "https://opendatacommons.org/licenses/odbl/1-0/")
+    static let lineShapesLicense = URL(string: "https://creativecommons.org/licenses/by/4.0/")
 
     let photos: [Photo]
     let sources: [TextSource]
     let openStreetMap: Bool
+    let lineShapes: Bool
 
     init(
-        photos: [Photo] = [], sources: [TextSource] = [], places: [PlaceSummary] = [], openStreetMap: Bool = false
+        photos: [Photo] = [], sources: [TextSource] = [], places: [PlaceSummary] = [], openStreetMap: Bool = false,
+        lineShapes: Bool = false
     ) {
         self.photos = Self.unique(photos + places.compactMap(\.photo), key: Self.key)
         self.sources = Self.unique(sources) { $0.url?.absoluteString ?? $0.title }
         self.openStreetMap = openStreetMap || places.contains { $0.id.hasPrefix(Self.openStreetMapPrefix) }
+        self.lineShapes = lineShapes
     }
 
     var isEmpty: Bool {
-        photos.isEmpty && sources.isEmpty && !openStreetMap
+        photos.isEmpty && sources.isEmpty && !openStreetMap && !lineShapes
     }
 
     var lines: [CreditLine] {
         let photoLines = photos.map { CreditLine(photo: $0) }
         let textLines = sources.map { CreditLine(source: $0) }
-        return photoLines + textLines + (openStreetMap ? [CreditLine.openStreetMap] : [])
+        let data = [openStreetMap ? CreditLine.openStreetMap : nil, lineShapes ? CreditLine.lineShapes : nil]
+        return photoLines + textLines + data.compactMap { $0 }
     }
 
     static func key(_ photo: Photo) -> String {
@@ -42,6 +47,7 @@ struct CreditLine: Identifiable, Hashable {
         case photo
         case text
         case openStreetMap
+        case lineShapes
     }
 
     let id: String
@@ -75,6 +81,13 @@ struct CreditLine: Identifiable, Hashable {
         kind: .openStreetMap,
         name: link("© OpenStreetMap contributors", to: ScreenCredits.openStreetMapCopyright),
         license: link("ODbL", to: ScreenCredits.openDatabaseLicense)
+    )
+
+    static let lineShapes = CreditLine(
+        id: "lineShapes",
+        kind: .lineShapes,
+        name: AttributedString("「国土数値情報（鉄道データ）」（国土交通省）"),
+        license: link(unbroken("CC BY 4.0"), to: ScreenCredits.lineShapesLicense)
     )
 
     static func unbroken(_ text: String) -> String {
@@ -179,6 +192,8 @@ struct CreditLineText: View {
             Text("文章：ウィキペディア「\(line.name)」の要約 · \(line.license)")
         case .openStreetMap:
             Text("場所のデータ：\(line.name)（\(line.license)）")
+        case .lineShapes:
+            Text("路線の形：\(line.name)を加工 · \(line.license)")
         }
     }
 }
@@ -229,6 +244,7 @@ enum CreditsSample {
             CreditsFooter(credits: StationSample.content.credits(for: Segment.history.id), isOpen: true)
             CreditsFooter(credits: ScreenCredits(places: ExploreSample.kyoto), isOpen: true)
             CreditsFooter(credits: PlaceSample.place.credits, isOpen: true)
+            CreditsFooter(credits: ScreenCredits(lineShapes: true), isOpen: true)
         }
     }
 }

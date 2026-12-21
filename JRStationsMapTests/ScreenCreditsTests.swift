@@ -113,6 +113,15 @@ struct ScreenCreditsTests {
         #expect(!toji.openStreetMap)
     }
 
+    @Test func lineShapesAreCreditedWithTheirLicence() {
+        let credits = ScreenCredits(lineShapes: true)
+        #expect(!credits.isEmpty)
+        #expect(credits.lines.map(\.kind) == [.lineShapes])
+        #expect(Self.url(of: CreditLine.lineShapes.license) == ScreenCredits.lineShapesLicense)
+        #expect(ScreenCredits(lineShapes: false).isEmpty)
+        #expect(ScreenCredits(openStreetMap: true, lineShapes: true).lines.map(\.kind) == [.openStreetMap, .lineShapes])
+    }
+
     @Test func theFooterOpensAndClosesAndRendersNothingWhenEmpty() async throws {
         let window = try Host.show(
             VStack {
@@ -133,6 +142,7 @@ struct ScreenCreditsTests {
         ("写真：%@ · %@", "Photo: %1$@ · %2$@"),
         ("文章：ウィキペディア「%@」の要約 · %@", "Text: adapted from Wikipedia “%1$@” · %2$@"),
         ("場所のデータ：%@（%@）", "Place data: %1$@ (%2$@)"),
+        ("路線の形：%@を加工 · %@", "Line shapes: processed from %1$@ · %2$@"),
     ])
     func footerTextIsTranslated(key: String, english: String) throws {
         let bundle = try AppStrings.bundle("en")

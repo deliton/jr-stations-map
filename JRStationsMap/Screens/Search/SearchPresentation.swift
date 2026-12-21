@@ -15,8 +15,8 @@ enum SearchMeta {
         )
     }
 
-    static func credits(for results: SearchResults) -> [ScreenCredit] {
-        results.places.contains { $0.id.hasPrefix("osm:") } ? [.openStreetMap] : []
+    static func credits(for results: SearchResults) -> ScreenCredits {
+        ScreenCredits(openStreetMap: results.places.contains { $0.id.hasPrefix(ScreenCredits.openStreetMapPrefix) })
     }
 
     static func chips(_ lines: [LineSummary]) -> [RailLine] {
