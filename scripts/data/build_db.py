@@ -233,7 +233,17 @@ def town_rows(towns: list[dict]) -> list[tuple]:
     ]
 
 
-def fill_text(connection: sqlite3.Connection, data_dir: Path, station_ids: set[str]) -> None:
+def town_links(records: list[dict], town_ids: set[str], parents: dict[str, str | None]) -> list[tuple]:
+    own = {r["station_id"]: r["town"] for r in records if r.get("town") in town_ids and r["station_id"] in parents}
+    inherited: dict[str, str] = {}
+    for station_id, town_id in own.items():
+        parent = parents[station_id]
+        if parent in parents and parent not in own:
+            inherited.setdefault(parent, town_id)
+    return sorted((own | inherited).items())
+
+
+def fill_text(connection: sqlite3.Connection, data_dir: Path, parents: dict[str, str | None]) -> None:
     towns = text_records(data_dir, "towns")
     town_ids = {town["town_id"] for town in towns}
     insert(connection, "town", TOWN_COLUMNS, town_rows(towns))
@@ -249,11 +259,7 @@ def fill_text(connection: sqlite3.Connection, data_dir: Path, station_ids: set[s
         for seq, item in enumerate(town["highlights"])
     ]
     insert(connection, "town_highlight", ("town_id", "seq", "body_ja", "body_en"), highlights)
-    links = [
-        (record["station_id"], record["town"])
-        for record in text_records(data_dir, "stations")
-        if record.get("town") in town_ids and record["station_id"] in station_ids
-    ]
+    links = town_links(text_records(data_dir, "stations"), town_ids, parents)
     insert(connection, "station_town", ("station_id", "town_id"), links)
 
 
@@ -265,7 +271,7 @@ def build(data_dir: Path, database: Path) -> None:
         connection.executescript(SCHEMA.read_text(encoding="utf-8"))
         data = dataset.load(data_dir)
         fill(connection, data)
-        fill_text(connection, data_dir, {station["id"] for station in data["stations"]})
+        fill_text(connection, data_dir, {station["id"]: station["parent_id"] for station in data["stations"]})
         connection.commit()
         connection.execute("VACUUM")
     finally:

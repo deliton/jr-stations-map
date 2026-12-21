@@ -61,7 +61,7 @@ ranks station and town files by what went wrong (no source 10, no `about` 4, eac
 
 ## Database
 
-`scripts/data/build_db.py` loads the town files with `status` `ai` into `town`, `town_event` and `town_highlight`, and the link from each station file to its town into `station_town`. Japanese bodies are required; English bodies may be `NULL`. Station text itself is not loaded yet.
+`scripts/data/build_db.py` loads the town files with `status` `ai` into `town`, `town_event` and `town_highlight`, and the link from each station file to its town into `station_town`. A station with no file of its own takes the town of the first of its company items (stations whose `parent_id` it is) that has one, so 品川駅 gets the town of JR東日本品川駅. Japanese bodies are required; English bodies may be `NULL`. Station text itself is not loaded yet.
 
 ## Running
 

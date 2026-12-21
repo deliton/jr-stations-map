@@ -108,6 +108,32 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(self.query("SELECT station_id, town_id FROM station_town"), [("Q801551", "Q93")])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
+    def test_a_station_without_text_takes_the_town_of_its_company_items(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        source = {"url": "u", "history_url": "h", "revision": 1, "license": "CC BY-SA 4.0"}
+        town = {
+            "town_id": "Q93",
+            "name_ja": "西市",
+            "status": "ai",
+            "sources": [source],
+            "timeline": [],
+            "highlights": [],
+        }
+        records = {
+            "towns/Q93.json": town,
+            "stations/Q42.json": {"station_id": "Q42", "status": "ai", "town": "Q93"},
+            "stations/Q7.json": {"station_id": "Q7", "status": "ai", "town": "Q93"},
+        }
+        for name, record in records.items():
+            path = self.data / "text" / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query("SELECT station_id, town_id FROM station_town ORDER BY station_id"),
+            [("Q42", "Q93"), ("Q7", "Q93"), ("Q801551", "Q93")],
+        )
+
     def test_lines_and_shapes_reach_the_database(self) -> None:
         refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         self.assertEqual(
