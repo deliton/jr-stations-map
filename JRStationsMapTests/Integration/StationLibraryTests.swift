@@ -172,4 +172,16 @@ struct StationLibraryTests {
         #expect(photo.sourceURL?.host() == "commons.wikimedia.org")
         #expect(station.buildingYear == nil)
     }
+
+    static func line(id: String, name: String) -> LineSummary {
+        LineSummary(
+            id: id,
+            name: LocalizedText(japanese: name, english: name),
+            colorHex: nil,
+            kind: .conventional,
+            operatorName: LocalizedText(japanese: "JR", english: "JR"),
+            towardStart: nil,
+            towardEnd: nil
+        )
+    }
 }
