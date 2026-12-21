@@ -18,6 +18,29 @@ struct PlaceDataTests {
         #expect(try await library.dataset().placeCount == 1)
     }
 
+    @Test func nearbyPlacesCarryTheirPhotoAndTheStationToRideTo() async throws {
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: true))
+        let walk = try #require(try await library.places(near: "S1").first)
+        #expect(walk.via == nil)
+        #expect(walk.photo?.author == "Someone")
+        #expect(walk.photo?.caption == LocalizedText(japanese: "東寺", english: "Tō-ji"))
+        #expect(walk.photo?.url.absoluteString == "https://upload.wikimedia.org/960.jpg")
+        let ride = try #require(try await library.places(near: "S2").first)
+        #expect(ride.stops == 2)
+        #expect(ride.walkMinutes == 4)
+        #expect(ride.via == LocalizedText(japanese: "東寺前駅", english: "Tōjimae Station"))
+    }
+
+    @Test func kyotoListsItsRidesWithTheStationToRideTo() async throws {
+        let nearby = try await StationLibrary.bundled().places(near: StationLibraryTests.kyoto)
+        let tower = try #require(nearby.first { $0.id == "Q1201304" })
+        #expect(tower.photo != nil)
+        #expect(tower.via == nil)
+        let inari = try #require(nearby.first { $0.id == "Q714828" })
+        #expect(inari.stops == 2)
+        #expect(inari.via?.english == "Inari Station")
+    }
+
     @Test(arguments: [true, false])
     func aPlaceCarriesItsTextPhotosAndStations(latest: Bool) async throws {
         let library = try StationLibrary(url: FixtureDatabase.make(latest: latest))
@@ -32,6 +55,9 @@ struct PlaceDataTests {
         #expect(place.website?.absoluteString == (latest ? "https://toji.or.jp/" : nil))
         #expect(place.notes?.english == "Market on the 21st")
         #expect(place.photos.map(\.author) == ["Someone"])
+        #expect(place.dataSource == "test")
+        #expect(place.sources.map(\.title) == (latest ? ["東寺"] : []))
+        #expect(place.sources.first?.notice.english == (latest ? "Source: Wikipedia" : nil))
         #expect(place.stations.count == 1)
         let station = try #require(place.stations.first)
         #expect(station.station.name.english == "Tōjimae Station")
@@ -61,6 +87,7 @@ struct PlaceDataTests {
         let library = try StationLibrary.bundled()
         let tower = try #require(try await library.place(id: "Q1201304"))
         #expect(tower.name.japanese == "京都タワー")
+        #expect(tower.dataSource == "wikidata")
         #expect(tower.city?.english == "Shimogyō-ku, Kyoto")
         #expect(tower.stations.map(\.station.id).first == StationLibraryTests.kyoto)
         #expect(tower.stations.map(\.walkMinutes) == [4, 19, 22])
