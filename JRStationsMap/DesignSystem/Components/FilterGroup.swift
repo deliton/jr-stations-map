@@ -12,10 +12,19 @@ enum PlaceFilter: CaseIterable, Identifiable {
     var title: LocalizedStringKey {
         switch self {
         case .all: "すべて"
-        case .temple: "寺院"
+        case .temple: "史跡"
         case .view: "展望"
         case .museum: "博物館"
         case .food: "グルメ"
+        }
+    }
+
+    func matches(_ category: PlaceCategory) -> Bool {
+        switch (self, category) {
+        case (.all, _): true
+        case (.temple, .temple), (.temple, .shrine), (.temple, .castle), (.temple, .garden): true
+        case (.view, .view), (.museum, .museum), (.food, .food): true
+        default: false
         }
     }
 
@@ -31,11 +40,12 @@ enum PlaceFilter: CaseIterable, Identifiable {
 }
 
 struct FilterGroup: View {
+    var filters = PlaceFilter.allCases
     @Binding var selection: PlaceFilter
 
     var body: some View {
         HStack(spacing: Space.pt4) {
-            ForEach(PlaceFilter.allCases) { filter in
+            ForEach(filters) { filter in
                 FilterGroupButton(filter: filter, selection: $selection)
             }
         }
@@ -64,6 +74,7 @@ struct FilterGroupButton: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
+        .accessibilityIdentifier("filter.\(filter)")
     }
 
     private var isSelected: Bool { filter == selection }
@@ -83,4 +94,8 @@ struct FilterGroupButton: View {
 
 #Preview("FilterGroup · Temple", traits: .sizeThatFitsLayout) {
     PreviewPair { FilterGroup(selection: .constant(.temple)) }
+}
+
+#Preview("FilterGroup · Some categories", traits: .sizeThatFitsLayout) {
+    PreviewPair { FilterGroup(filters: [.all, .temple, .food], selection: .constant(.food)) }
 }

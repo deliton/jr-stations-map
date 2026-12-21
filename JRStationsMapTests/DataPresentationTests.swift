@@ -6,9 +6,9 @@ import Testing
 struct DataPresentationTests {
     @Test(arguments: [
         ("temple", PlaceCategory.temple, PinLayer.history),
-        ("shrine", .temple, .history),
-        ("castle", .temple, .history),
-        ("garden", .temple, .history),
+        ("shrine", .shrine, .history),
+        ("castle", .castle, .history),
+        ("garden", .garden, .history),
         ("view", .view, .sights),
         ("museum", .museum, .sights),
         ("food", .food, .sights),

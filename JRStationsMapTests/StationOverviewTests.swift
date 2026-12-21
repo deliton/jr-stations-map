@@ -8,10 +8,11 @@ import Testing
 struct StationOverviewTests {
     @Test func everySectionAndLinkOfTheOverviewRenders() async throws {
         let full = StationContent(
-            detail: StationSample.kyoto, lines: StationSample.lines, fact: nil, hasHistory: true, hasPlaces: true
+            detail: StationSample.kyoto, lines: StationSample.lines, fact: nil, hasHistory: true,
+            places: ExploreSample.kyoto
         )
         let empty = StationContent(
-            detail: StationScreenTests.bare, lines: [], fact: nil, hasHistory: false, hasPlaces: false
+            detail: StationScreenTests.bare, lines: [], fact: nil, hasHistory: false, places: []
         )
         let window = try Host.show(
             VStack {

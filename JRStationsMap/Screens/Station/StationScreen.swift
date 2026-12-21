@@ -62,7 +62,7 @@ struct StationOverview: View {
         case Segment.history.id:
             ComingSoon(title: "歴史")
         case Segment.explore.id:
-            ComingSoon(title: "周辺")
+            ExploreSection(places: content.places) { router.open($0) }
         default:
             overview
         }
