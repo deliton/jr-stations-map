@@ -119,7 +119,8 @@ struct ScreenCreditsTests {
         #expect(credits.lines.map(\.kind) == [.lineShapes])
         #expect(Self.url(of: CreditLine.lineShapes.license) == ScreenCredits.lineShapesLicense)
         #expect(ScreenCredits(lineShapes: false).isEmpty)
-        #expect(ScreenCredits(openStreetMap: true, lineShapes: true).lines.map(\.kind) == [.openStreetMap, .lineShapes])
+        let both = ScreenCredits(openStreetMap: true, lineShapes: true)
+        #expect(both.lines.map(\.kind) == [.openStreetMap, .lineShapes])
     }
 
     @Test func theFooterOpensAndClosesAndRendersNothingWhenEmpty() async throws {
