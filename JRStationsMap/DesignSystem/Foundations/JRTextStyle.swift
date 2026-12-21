@@ -75,6 +75,7 @@ struct JRTextStyle {
     var lineSpacing: CGFloat { lineHeight > 0 ? lineHeight * size - size : 0 }
 
     func scaled(_ value: CGFloat, at dynamicTypeSize: DynamicTypeSize) -> CGFloat {
+        guard dynamicTypeSize != .large else { return value }
         let traits = UITraitCollection(preferredContentSizeCategory: UIContentSizeCategory(dynamicTypeSize))
         let scaledSize = UIFontMetrics(forTextStyle: scale.metrics).scaledValue(for: size, compatibleWith: traits)
         return value * scaledSize / size
