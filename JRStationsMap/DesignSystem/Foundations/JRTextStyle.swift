@@ -46,7 +46,7 @@ struct JRTextStyle {
     static let captionStrong = JRTextStyle(
         token: "caption-strong", fontName: "Inter-SemiBold", size: 13, scale: .footnote)
     static let status = JRTextStyle(token: "status", fontName: "Inter-Medium", size: 13, scale: .footnote)
-    static let label = JRTextStyle(token: "label", fontName: "Inter-SemiBold", size: 12, scale: .caption)
+    static let label = JRTextStyle(token: "label", fontName: "Inter-SemiBold", size: 12)
     static let eyebrow = JRTextStyle(
         token: "eyebrow", fontName: "Inter-SemiBold", size: 12, tracking: 1, scale: .caption)
     static let eyebrowStrong = JRTextStyle(
