@@ -39,24 +39,6 @@ enum PreviewData {
         kind: .conventional,
         operatorName: LocalizedText(japanese: "西日本旅客鉄道", english: "JR West"),
         towardStart: LocalizedText(japanese: "京都", english: "Kyōto"),
-        towardEnd: LocalizedText(japanese: "奈良", english: "Nara"),
-        isPopularName: false,
-        officialName: "奈良線"
-    )
-
-    static let kyoto = StationDetail(
-        summary: kyotoSummary,
-        prefecture: LocalizedText(japanese: "京都府", english: "Kyoto Prefecture"),
-        opened: "1877-02-05",
-        buildingYear: nil,
-        about: nil,
-        codes: ["JR-A31", "JR-D01"],
-        operators: [
-            StationOperator(id: "jr-central", name: LocalizedText(japanese: "東海旅客鉄道", english: "JR Central")),
-            StationOperator(id: "jr-west", name: LocalizedText(japanese: "西日本旅客鉄道", english: "JR West")),
-        ],
-        lines: [StationLine(line: naraLineSummary, code: "JR-D01")],
-        otherLines: [],
-        photos: []
+        towardEnd: LocalizedText(japanese: "奈良", english: "Nara")
     )
 }

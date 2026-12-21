@@ -18,9 +18,7 @@ enum LineSample {
                 ? LocalizedText(japanese: "東日本旅客鉄道", english: "JR East")
                 : LocalizedText(japanese: "西日本旅客鉄道", english: "JR West"),
             towardStart: LocalizedText(japanese: ends[0], english: ends[1]),
-            towardEnd: LocalizedText(japanese: ends[2], english: ends[3]),
-            isPopularName: false,
-            officialName: nil
+            towardEnd: LocalizedText(japanese: ends[2], english: ends[3])
         )
     }
 

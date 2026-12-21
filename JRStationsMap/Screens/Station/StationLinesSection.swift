@@ -1,0 +1,216 @@
+import SwiftUI
+
+struct StationLineItem: Identifiable, Hashable, Sendable {
+    let id: String
+    let name: LocalizedText
+    let color: Color
+    let towardStart: LocalizedText?
+    let towardEnd: LocalizedText?
+    var stretch: LineStretch
+
+    init?(profile: LineProfile, stationID: String) {
+        guard let stretch = LineStretch(stops: profile.stops, stationID: stationID) else { return nil }
+        id = profile.line.id
+        name = profile.line.name
+        color = LineColor.color(profile.line.colorHex)
+        towardStart = profile.line.towardStart
+        towardEnd = profile.line.towardEnd
+        self.stretch = stretch
+    }
+
+    var directions: (start: LocalizedText?, end: LocalizedText?) {
+        let first = stretch.here == 0 && stretch.stops.count > 1
+        let last = stretch.here == stretch.stops.count - 1 && stretch.stops.count > 1
+        return (first ? nil : towardStart, last ? nil : towardEnd)
+    }
+}
+
+struct StationLinesSection: View {
+    @Binding var lines: [StationLineItem]
+    let otherLines: LocalizedText?
+    let onOpen: (LineStop) -> Void
+    @State private var open: Set<String>
+    @Environment(\.locale) private var locale
+
+    init(
+        lines: Binding<[StationLineItem]>, otherLines: LocalizedText?, open: Set<String> = [],
+        onOpen: @escaping (LineStop) -> Void
+    ) {
+        _lines = lines
+        self.otherLines = otherLines
+        _open = State(initialValue: open)
+        self.onOpen = onOpen
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.pt10) {
+            Text("この駅の路線")
+                .jrTextStyle(.heading)
+                .foregroundStyle(Color(.ink))
+                .padding(.horizontal, Space.pt4)
+                .accessibilityAddTraits(.isHeader)
+            VStack(spacing: 0) {
+                ForEach($lines) { $line in
+                    StationLineRow(
+                        line: $line,
+                        isOpen: openBinding(line.id),
+                        showsDivider: line.id != lines.last?.id,
+                        onOpen: onOpen
+                    )
+                }
+            }
+            .background(Color(.surface), in: RoundedRectangle(cornerRadius: Radius.pt18, style: .continuous))
+            if let otherLines {
+                Text(otherLines.resolved(for: locale))
+                    .jrTextStyle(.caption)
+                    .foregroundStyle(Color(.textSecondary))
+                    .padding(.horizontal, Space.pt4)
+                    .accessibilityIdentifier("station.otherLines")
+            }
+        }
+    }
+
+    func openBinding(_ id: String) -> Binding<Bool> {
+        Binding(get: { open.contains(id) }, set: { setOpen(id, $0) })
+    }
+
+    func setOpen(_ id: String, _ isOpen: Bool) {
+        if isOpen {
+            open.insert(id)
+        } else {
+            open.remove(id)
+        }
+    }
+}
+
+struct StationLineRow: View {
+    @Binding var line: StationLineItem
+    @Binding var isOpen: Bool
+    let showsDivider: Bool
+    let onOpen: (LineStop) -> Void
+    @Environment(\.locale) private var locale
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        VStack(spacing: 0) {
+            header
+            if isOpen {
+                VStack(spacing: Space.pt10) {
+                    towards
+                    LineStretchView(lineID: line.id, color: line.color, stretch: $line.stretch, onOpen: onOpen)
+                }
+                .padding(.horizontal, Space.pt12)
+                .padding(.bottom, Space.pt14)
+                .transition(.opacity.combined(with: .move(edge: .top)))
+            }
+        }
+        .overlay(alignment: .bottom) {
+            if showsDivider {
+                Rectangle().fill(Color(.divider)).frame(height: 1)
+            }
+        }
+    }
+
+    private var name: String {
+        line.name.resolved(for: locale)
+    }
+
+    private var header: some View {
+        HStack(spacing: Space.pt14) {
+            RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
+                .fill(line.color)
+                .frame(width: 6, height: 36)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: Space.pt2) {
+                Text(name)
+                    .jrTextStyle(.button)
+                    .foregroundStyle(Color(.ink))
+                LineDirections(start: line.directions.start, end: line.directions.end)
+                    .jrTextStyle(.caption)
+                    .foregroundStyle(Color(.textSecondary))
+            }
+            Spacer(minLength: 0)
+            Button(action: toggle) {
+                JRIcon(resource: .chevronRight, size: Size.icon)
+                    .foregroundStyle(Color(.textLabel))
+                    .rotationEffect(.degrees(isOpen ? -90 : 90))
+                    .frame(width: Size.hit, height: Size.hit)
+                    .background(isOpen ? Color(.surfaceSunken) : .clear, in: Circle())
+                    .contentShape(Circle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(Text("\(name)の駅"))
+            .accessibilityValue(Text(isOpen ? "開いています" : "閉じています"))
+            .accessibilityIdentifier("station.line.\(line.id).toggle")
+        }
+        .padding(.vertical, Space.pt12)
+        .padding(.leading, Space.pt16)
+        .padding(.trailing, Space.pt12)
+    }
+
+    private var towards: some View {
+        HStack {
+            LineEnd(stop: line.directions.start, arrow: .leading)
+            Spacer(minLength: Space.pt8)
+            LineEnd(stop: line.directions.end, arrow: .trailing)
+        }
+        .jrTextStyle(.smallLabel)
+        .foregroundStyle(Color(.textSecondary))
+    }
+
+    func toggle() {
+        withAnimation(Motion.respecting(reduceMotion, Motion.snappy)) {
+            isOpen.toggle()
+        }
+    }
+}
+
+struct LineEnd: View {
+    let stop: LocalizedText?
+    let arrow: HorizontalEdge
+    @Environment(\.locale) private var locale
+
+    var body: some View {
+        if let stop {
+            let name = stop.resolved(for: locale)
+            switch arrow {
+            case .leading: Text("← \(name)方面")
+            case .trailing: Text("\(name)方面 →")
+            }
+        } else {
+            switch arrow {
+            case .leading: Text("起点")
+            case .trailing: Text("終点")
+            }
+        }
+    }
+}
+
+struct LineDirections: View {
+    let start: LocalizedText?
+    let end: LocalizedText?
+    @Environment(\.locale) private var locale
+
+    var body: some View {
+        switch (start.map(name), end.map(name)) {
+        case (.some(let first), .some(let second)): Text("\(first)・\(second)方面")
+        case (.some(let only), nil), (nil, .some(let only)): Text("\(only)方面")
+        case (nil, nil): Text("環状運転")
+        }
+    }
+
+    private func name(_ stop: LocalizedText) -> String {
+        stop.resolved(for: locale)
+    }
+}
+
+#Preview("Station · Lines from here", traits: .sizeThatFitsLayout) {
+    PreviewPair {
+        StationLinesSection(
+            lines: .constant(StationSample.lines),
+            otherLines: StationFacts.otherLines(StationSample.kyoto.otherLines),
+            open: ["jr-kyoto"],
+            onOpen: { _ in }
+        )
+    }
+}
