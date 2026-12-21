@@ -137,7 +137,7 @@ class MissingStationTests(unittest.TestCase):
         self.assertEqual(moved, {"Q3": (35.0, 135.0), "Q4": (35.3505, 136.2823)})
         self.assertEqual(
             [(f["name"], f["operator"]) for f in absent],
-            [("大久保", "jr-west"), ("彦根", "jr-west"), ("旧", "jr-west")],
+            [("大久保", "jr-west"), ("広", "jr-west"), ("彦根", "jr-west"), ("旧", "jr-west")],
         )
 
     def test_a_moved_station_takes_the_n02_position_and_says_so(self) -> None:
@@ -296,7 +296,7 @@ class WebTests(unittest.TestCase):
             return item
 
         self.assertEqual(web.request_json("https://x", {"a": "b"}, opener, waits.append), {"ok": True})
-        self.assertEqual(waits, [7.0, 2.0])
+        self.assertEqual(waits, [7.0, 20.0])
 
     def test_retries_after_a_timeout(self) -> None:
         responses: list = [TimeoutError("slow"), urllib.error.URLError("reset"), b'{"cut', b"[]"]
@@ -316,6 +316,19 @@ class WebTests(unittest.TestCase):
 
         with self.assertRaises(TimeoutError):
             web.request_json("https://x", None, always_slow, lambda _: None, attempts=2)
+
+    def test_a_server_error_is_retried_for_minutes_before_giving_up(self) -> None:
+        responses: list = [self.error(500), self.error(502), self.error(500), self.error(504), b"[]"]
+        waits: list[float] = []
+
+        def opener(request, timeout):
+            item = responses.pop(0)
+            if isinstance(item, Exception):
+                raise item
+            return item
+
+        self.assertEqual(web.request_json("https://x", None, opener, waits.append), [])
+        self.assertEqual(waits, [10.0, 20.0, 40.0, 80.0])
 
     def test_retries_when_the_answer_is_cut_off_or_the_connection_drops(self) -> None:
         responses: list = [http.client.IncompleteRead(b"x" * 10), ConnectionResetError("reset"), b"[]"]

@@ -16,12 +16,12 @@ def base_name(name: str | None) -> str:
 
 
 QUALIFIER = re.compile(r"\s*[(（][^()（）]*[)）]$")
-SMALL_KANA = str.maketrans({"ヶ": "ケ", "ヵ": "カ"})
+SPELLINGS = str.maketrans({"ヶ": "ケ", "ヵ": "カ", "驒": "騨", "祗": "祇"})
 BARE_PREFIX = "JR"
 
 
 def match_name(name: str | None) -> str:
-    text = base_name(QUALIFIER.sub("", name or "").translate(SMALL_KANA))
+    text = base_name(QUALIFIER.sub("", name or "").translate(SPELLINGS))
     return text.removeprefix(BARE_PREFIX) or text
 
 

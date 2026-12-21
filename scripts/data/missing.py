@@ -15,7 +15,7 @@ SUFFIX = "駅"
 def located(stations: list[dict]) -> dict[str, list[dict]]:
     by_name: dict[str, list[dict]] = defaultdict(list)
     for station in stations:
-        if station["lat"] is not None:
+        if station["lat"] is not None and station["status"] in IN_SERVICE:
             by_name[transfers.match_name(station["name_ja"])].append(station)
     return by_name
 
@@ -32,36 +32,48 @@ def centre(points: list[tuple[float, float]]) -> tuple[float, float]:
     return round(sum(p[0] for p in points) / len(points), 6), round(sum(p[1] for p in points) / len(points), 6)
 
 
-def split(features: list[dict], stations: list[dict]) -> tuple[dict[str, set[str]], dict[str, tuple], list[dict]]:
-    by_name = located(stations)
+def by_company(stations: list[dict]) -> dict[tuple[str, str], list[dict]]:
     named: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for station in stations:
         if station["status"] in IN_SERVICE:
             for operator in station["operators"]:
                 named[(operator, transfers.match_name(station["name_ja"]))].append(station)
-    first: dict[tuple[str, str], dict] = {}
+    return named
+
+
+def spread(features: list[dict]) -> list[dict]:
+    kept: list[dict] = []
+    for feature in features:
+        if not any(distance_km(other["point"], feature["point"]) <= ONE_PLACE_KM for other in kept):
+            kept.append(feature)
+    return kept
+
+
+def split(features: list[dict], stations: list[dict]) -> tuple[dict[str, set[str]], dict[str, tuple], list[dict]]:
+    by_name = located(stations)
+    named = by_company(stations)
+    lonely: dict[tuple[str, str], list[dict]] = defaultdict(list)
     places: dict[tuple[str, str], list[tuple[float, float]]] = defaultdict(list)
     seen_near: set[tuple[str, str]] = set()
     joined: dict[str, set[str]] = defaultdict(set)
     for feature in features:
         key = (feature["operator"], transfers.match_name(feature["name"]))
-        first.setdefault(key, feature)
         places[key].append(feature["point"])
         here = near(by_name.get(key[1], []), feature["point"])
-        if here:
-            seen_near.add(key)
-        if here and not any(feature["operator"] in station["operators"] for station in here):
+        if not here:
+            lonely[key].append(feature)
+            continue
+        seen_near.add(key)
+        if not any(feature["operator"] in station["operators"] for station in here):
             nearest = min(here, key=lambda s: distance_km((s["lat"], s["lon"]), feature["point"]))
             joined[nearest["id"]].add(feature["operator"])
     moved: dict[str, tuple[float, float]] = {}
     absent = []
     for key in sorted(places):
-        if key in seen_near:
-            continue
-        if len(named[key]) == 1 and one_place(places[key]):
+        if key not in seen_near and len(named[key]) == 1 and one_place(places[key]):
             moved[named[key][0]["id"]] = centre(places[key])
         else:
-            absent.append(first[key])
+            absent += spread(lonely[key])
     return joined, moved, absent
 
 
@@ -70,24 +82,32 @@ def run_by_others(binding: dict, jr_qids: set[str]) -> bool:
     return bool(operators) and not operators & jr_qids
 
 
+def candidates_of(bindings: list[dict], jr_qids: set[str]) -> dict[str, list[dict]]:
+    return located(
+        [
+            {**wikidata.parse_station(binding, ""), "others_only": run_by_others(binding, jr_qids)}
+            for binding in bindings
+            if wikidata.value(binding, "nameJa")
+        ]
+    )
+
+
+def best(here: list[dict], point: tuple[float, float]) -> dict:
+    return min(here, key=lambda s: (s["others_only"], distance_km((s["lat"], s["lon"]), point), s["id"]))
+
+
 def look_up(absent: list[dict], jr_qids: set[str], request=request_json) -> list[dict]:
     labels = sorted({name + SUFFIX for feature in absent for name in transfers.spellings(feature["name"])})
     bindings = []
     for start in range(0, len(labels), BATCH):
         bindings += wikidata.run_query(wikidata.labelled_query(labels[start : start + BATCH]), request)
-    candidates = located(
-        [
-            wikidata.parse_station(binding, "")
-            for binding in bindings
-            if not run_by_others(binding, jr_qids) and wikidata.value(binding, "nameJa")
-        ]
-    )
+    candidates = candidates_of(bindings, jr_qids)
     found: dict[str, dict] = {}
     for feature in absent:
         here = near(candidates.get(transfers.match_name(feature["name"]), []), feature["point"])
         if not here:
             continue
-        station = min(here, key=lambda s: distance_km((s["lat"], s["lon"]), feature["point"]))
+        station = {key: item for key, item in best(here, feature["point"]).items() if key != "others_only"}
         incoming = {**station, "operators": [feature["operator"]]}
         previous = found.get(station["id"])
         found[station["id"]] = wikidata.merge_station(previous, incoming) if previous else incoming
