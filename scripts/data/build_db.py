@@ -219,7 +219,7 @@ def build(data_dir: Path, database: Path) -> None:
         connection.executescript(SCHEMA.read_text(encoding="utf-8"))
         data = dataset.load(data_dir)
         fill(connection, data)
-        text_db.fill(connection, data_dir, {station["id"] for station in data["stations"]})
+        text_db.fill(connection, data_dir, {station["id"]: station["parent_id"] for station in data["stations"]})
         connection.commit()
         connection.execute("VACUUM")
     finally:

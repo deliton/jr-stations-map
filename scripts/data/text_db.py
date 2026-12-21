@@ -126,21 +126,41 @@ def fill_towns(connection: sqlite3.Connection, towns: list[dict], notices: Notic
     insert(connection, "text_source", SOURCE_COLUMNS, sources)
 
 
-def fill_stations(connection: sqlite3.Connection, stations: list[dict], town_ids: set[str], notices: Notices) -> None:
+def town_links(records: list[dict], town_ids: set[str], parents: dict[str, str | None]) -> list[tuple]:
+    own = {r["station_id"]: r["town"] for r in records if r.get("town") in town_ids and r["station_id"] in parents}
+    inherited: dict[str, str] = {}
+    for station_id, town_id in own.items():
+        parent = parents[station_id]
+        if parent in parents and parent not in own:
+            inherited.setdefault(parent, town_id)
+    return sorted((own | inherited).items())
+
+
+def with_parent_fallback(records: list[dict], parents: dict[str, str | None]) -> list[dict]:
+    own = {record["station_id"]: record for record in records if record["station_id"] in parents}
+    inherited: dict[str, dict] = {}
+    for station_id, record in own.items():
+        parent = parents[station_id]
+        if parent in parents and parent not in own:
+            inherited.setdefault(parent, record | {"station_id": parent})
+    return [*own.values(), *inherited.values()]
+
+
+def fill_stations(connection: sqlite3.Connection, stations: list[dict], notices: Notices) -> None:
     connection.executemany("UPDATE station SET about_ja = ?, about_en = ? WHERE id = ?", about_rows(stations))
     events = [row for station in stations for row in event_rows(station["station_id"], station["timeline"])]
     insert(connection, "station_event", ("station_id", *EVENT_COLUMNS), events)
     insert(connection, "station_glossary_term", TERM_COLUMNS, [row for s in stations for row in term_rows(s)])
     sources = [row for s in stations for row in source_rows("station", s["station_id"], s, notices)]
     insert(connection, "text_source", SOURCE_COLUMNS, sources)
-    links = [(s["station_id"], s["town"]) for s in stations if s.get("town") in town_ids]
-    insert(connection, "station_town", ("station_id", "town_id"), links)
 
 
-def fill(connection: sqlite3.Connection, data_dir: Path, station_ids: set[str]) -> None:
+def fill(connection: sqlite3.Connection, data_dir: Path, parents: dict[str, str | None]) -> None:
     notices = Notices()
     towns = text_records(data_dir, "towns")
     fill_towns(connection, towns, notices)
-    stations = [s for s in text_records(data_dir, "stations") if s["station_id"] in station_ids]
-    fill_stations(connection, stations, {town["town_id"] for town in towns}, notices)
+    records = text_records(data_dir, "stations")
+    fill_stations(connection, with_parent_fallback(records, parents), notices)
+    links = town_links(records, {town["town_id"] for town in towns}, parents)
+    insert(connection, "station_town", ("station_id", "town_id"), links)
     insert(connection, "text_notice", ("id", "body_ja", "body_en"), notices.rows())

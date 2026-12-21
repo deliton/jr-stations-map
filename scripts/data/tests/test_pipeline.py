@@ -149,6 +149,54 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(self.query("PRAGMA user_version"), [(3,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
+    def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        company = text_fixtures.station_record("Q42", town="Q93")
+        company["about"] = {"ja": "JR西日本の京都駅である。", "en": None, "quotes": []}
+        self.write_text(
+            {
+                "towns/Q93.json": text_fixtures.town_record("Q93"),
+                "stations/Q42.json": company,
+                "stations/Q7.json": text_fixtures.station_record("Q7", town="Q93"),
+            }
+        )
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query("SELECT id, about_ja FROM station WHERE about_ja IS NOT NULL ORDER BY id"),
+            [
+                ("Q42", "JR西日本の京都駅である。"),
+                ("Q7", "京都駅は京都市にある駅である。"),
+                ("Q801551", "JR西日本の京都駅である。"),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id, COUNT(*) FROM station_event GROUP BY station_id ORDER BY 1"),
+            [("Q42", 2), ("Q7", 2), ("Q801551", 2)],
+        )
+        self.assertEqual(
+            self.query("SELECT owner_id FROM text_source WHERE owner_type = 'station' ORDER BY 1"),
+            [("Q42",), ("Q7",), ("Q801551",)],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id, town_id FROM station_town ORDER BY station_id"),
+            [("Q42", "Q93"), ("Q7", "Q93"), ("Q801551", "Q93")],
+        )
+
+    def test_a_station_with_its_own_text_keeps_it(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        company = text_fixtures.station_record("Q42", town=None) | {"timeline": []}
+        self.write_text(
+            {
+                "stations/Q42.json": company,
+                "stations/Q801551.json": text_fixtures.station_record("Q801551", town=None) | {"glossary": []},
+            }
+        )
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query("SELECT station_id, COUNT(*) FROM station_event GROUP BY station_id"), [("Q801551", 2)]
+        )
+        self.assertEqual(self.query("SELECT station_id FROM station_glossary_term"), [("Q42",)])
+
     def test_check_finds_station_text_that_changed(self) -> None:
         refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         record = text_fixtures.station_record("Q801551", town=None)
