@@ -158,6 +158,7 @@ LINE_ITEM = {
     "line": entity(LINE),
     "nameJa": {"value": "山陽本線"},
     "nameEn": {"value": "San'yō Main Line"},
+    "nameKana": {"value": "さんようほんせん"},
     "operators": {"value": ENTITY_PREFIX + "Q103|" + ENTITY_PREFIX + "Q55"},
     "color": {"value": "0072BC"},
     "types": {"value": ENTITY_PREFIX + "Q728937"},

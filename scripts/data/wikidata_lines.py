@@ -46,13 +46,14 @@ def codes_query(stations: list[str]) -> str:
 
 def lines_query(line_qids: list[str]) -> str:
     values = " ".join(f"wd:{line}" for line in line_qids)
-    return f"""SELECT ?line (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn)
+    return f"""SELECT ?line (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?kana) AS ?nameKana)
   (GROUP_CONCAT(DISTINCT ?operator; separator="|") AS ?operators) (SAMPLE(?colour) AS ?color)
   (GROUP_CONCAT(DISTINCT ?type; separator="|") AS ?types)
 WHERE {{
   VALUES ?line {{ {values} }}
   OPTIONAL {{ ?line rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }}
   OPTIONAL {{ ?line rdfs:label ?en . FILTER(LANG(?en) = "en") }}
+  OPTIONAL {{ ?line wdt:P1814 ?kana }}
   OPTIONAL {{ ?line wdt:P137 ?operator }}
   OPTIONAL {{ ?line wdt:P465 ?colour }}
   OPTIONAL {{ ?line wdt:P31 ?type }}
@@ -106,6 +107,7 @@ def parse_lines(bindings: list[dict], operator_ids: dict[str, str]) -> list[dict
                 "id": qid(binding["line"]["value"]),
                 "name_ja": value(binding, "nameJa"),
                 "name_en": value(binding, "nameEn"),
+                "name_kana": value(binding, "nameKana"),
                 "operators": sorted(operator_ids[op] for op in operators if op in operator_ids),
                 "color": value(binding, "color"),
                 "types": split(value(binding, "types")),
