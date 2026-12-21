@@ -5,7 +5,9 @@ enum AppLanguage {
         -> Locale
     {
         var components = Locale.Components(locale: current)
-        components.languageComponents = Locale.Language.Components(identifier: localizations.first ?? "en")
+        var language = Locale.Language.Components(identifier: localizations.first ?? "en")
+        language.region = current.region
+        components.languageComponents = language
         return Locale(components: components)
     }
 }
