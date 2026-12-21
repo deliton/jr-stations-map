@@ -1,0 +1,69 @@
+import SwiftUI
+
+struct CreditsScreen: View {
+    var isAnimated = true
+    @Environment(\.stationStore) private var store
+
+    var body: some View {
+        LoadingView(
+            load: { [store] in try await store?.dataset() },
+            isAnimated: isAnimated,
+            content: { CreditsShell(dataset: $0) },
+            placeholder: { SkeletonListCard(rows: 4).padding(Space.pt16).padding(.top, Space.pt40) }
+        )
+        .background(Color(.bgPage))
+        .screenChrome(.square)
+    }
+}
+
+struct CreditsShell: View {
+    let dataset: DatasetInfo
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: Space.pt12) {
+                Text("データの出典")
+                    .jrTextStyle(.titlePage)
+                    .foregroundStyle(Color(.ink))
+                    .accessibilityAddTraits(.isHeader)
+                Text("駅・路線・名所・写真のデータは、次の提供元によるものです。")
+                    .jrTextStyle(.body)
+                    .foregroundStyle(Color(.textSecondary))
+                KeyValueList(rows: Self.rows(for: dataset))
+            }
+            .padding(.horizontal, Space.pt16)
+            .padding(.top, 64)
+            .padding(.bottom, Space.pt40)
+        }
+        .accessibilityIdentifier("credits")
+    }
+
+    static func rows(for dataset: DatasetInfo) -> [KeyValue] {
+        let credits = dataset.credits.map { credit in
+            KeyValue(
+                key: LocalizedText(japanese: credit.subject, english: credit.subject),
+                value: LocalizedText(japanese: credit.source, english: credit.source)
+            )
+        }
+        let fetched = dataset.fetchedOn.map { date in
+            KeyValue(
+                key: LocalizedText(japanese: "データ取得日", english: "Data fetched"),
+                value: LocalizedText(japanese: date, english: date)
+            )
+        }
+        return credits + [fetched].compactMap { $0 }
+    }
+}
+
+struct CreditsButton: View {
+    let kind: JRButtonKind
+    let onOpen: (Route) -> Void
+
+    var body: some View {
+        JRButton(title: "出典", kind: kind, action: select)
+    }
+
+    func select() {
+        onOpen(.credits)
+    }
+}

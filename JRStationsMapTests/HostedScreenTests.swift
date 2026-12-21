@@ -158,8 +158,8 @@ struct HostedScreenTests {
     }
 
     @Test(arguments: [true, false])
-    func placeScreenShowsAPlace(withCity: Bool) async throws {
-        let library = try StationLibrary(url: FixtureDatabase.make(withCity: withCity))
+    func placeScreenShowsAPlace(latest: Bool) async throws {
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: latest))
         let window = try Host.show(Self.screen(PlaceScreen(id: "P1", isAnimated: false), store: library))
         try await Host.settle()
         #expect(try await library.place(id: "P1")?.stations.count == 1)
@@ -167,14 +167,29 @@ struct HostedScreenTests {
     }
 
     @Test func placeWithoutAFormalNameShowsItsName() async throws {
-        let library = try StationLibrary(url: FixtureDatabase.make(withCity: true))
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: true))
         let place = try #require(try await library.place(id: "P1"))
         let bare = PlaceDetail(
             id: place.id, category: place.category, name: place.name, formalName: nil, city: nil,
             coordinate: place.coordinate, founded: nil, heightMeters: nil, heritage: nil, summary: nil, history: nil,
-            hours: nil, admission: nil, notes: nil, photos: [], stations: []
+            notes: nil, website: nil, photos: [], stations: []
         )
         let window = try Host.show(Self.screen(PlaceShell(place: bare), store: nil))
+        try await Host.settle()
+        window.isHidden = true
+    }
+
+    @Test func creditsListTheDataSources() async throws {
+        let window = try Host.show(
+            Self.screen(
+                VStack {
+                    CreditsScreen(isAnimated: false)
+                    RouteScreen(route: .credits)
+                    HomeScreen()
+                },
+                store: try StationLibrary.bundled()
+            )
+        )
         try await Host.settle()
         window.isHidden = true
     }

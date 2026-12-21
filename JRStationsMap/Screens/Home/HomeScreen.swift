@@ -6,10 +6,14 @@ struct HomeScreen: View {
     var body: some View {
         ContentView()
             .safeAreaInset(edge: .top) {
-                SearchBar(action: router.search)
-                    .padding(.horizontal, Space.pt16)
-                    .padding(.top, Space.pt8)
-                    .accessibilityIdentifier("home.search")
+                HStack(spacing: Space.pt8) {
+                    SearchBar(action: router.search)
+                        .accessibilityIdentifier("home.search")
+                    CreditsButton(kind: .small, onOpen: router.open)
+                        .accessibilityIdentifier("home.credits")
+                }
+                .padding(.horizontal, Space.pt16)
+                .padding(.top, Space.pt8)
             }
             .toolbar(.hidden, for: .navigationBar)
     }

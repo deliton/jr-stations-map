@@ -32,6 +32,15 @@ struct ScreenActionTests {
         let link = PlaceStation(station: PreviewData.kyotoSummary, walkMinutes: 15)
         PlaceStationButton(link: link) { opened.value = $0 }.select()
         #expect(opened.value == .station("Q801046"))
+        CreditsButton(kind: .small) { opened.value = $0 }.select()
+        #expect(opened.value == .credits)
+    }
+
+    @Test func theWebsiteButtonOpensThePlaceSite() throws {
+        let opened = Box<URL?>(nil)
+        let url = try #require(URL(string: "https://toji.or.jp/"))
+        PlaceWebsiteButton(url: url) { opened.value = $0 }.select()
+        #expect(opened.value == url)
     }
 
     @Test func pickingAResultRemembersTheSearchAndOpensIt() {

@@ -36,26 +36,40 @@ enum FixtureDatabase {
         return try String(contentsOf: url, encoding: .utf8)
     }
 
-    static func make(withCity: Bool) throws -> URL {
+    static func make(latest: Bool) throws -> URL {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".sqlite")
         var handle: OpaquePointer?
         guard sqlite3_open(url.path, &handle) == SQLITE_OK, let handle else { throw FixtureError.open }
         defer { sqlite3_close(handle) }
         try run(try schema(), on: handle)
-        let hasCity = try columns(of: "place", on: handle).contains("city_ja")
-        if withCity && !hasCity {
-            try run("ALTER TABLE place ADD COLUMN city_ja TEXT; ALTER TABLE place ADD COLUMN city_en TEXT;", on: handle)
-        }
-        if !withCity && hasCity {
-            try run("ALTER TABLE place DROP COLUMN city_ja; ALTER TABLE place DROP COLUMN city_en;", on: handle)
-        }
+        try setCity(latest, on: handle)
         let insert =
-            withCity
+            latest
             ? rows
             : rows.replacingOccurrences(of: "name_formal, city_ja, city_en,", with: "name_formal,")
                 .replacingOccurrences(of: "'教王護国寺', '京都市南区', 'Minami-ku, Kyoto',", with: "'教王護国寺',")
         try run(insert, on: handle)
+        if latest {
+            try addWebsite(on: handle)
+        }
         return url
+    }
+
+    static func setCity(_ present: Bool, on handle: OpaquePointer) throws {
+        let hasCity = try columns(of: "place", on: handle).contains("city_ja")
+        if present && !hasCity {
+            try run("ALTER TABLE place ADD COLUMN city_ja TEXT; ALTER TABLE place ADD COLUMN city_en TEXT;", on: handle)
+        }
+        if !present && hasCity {
+            try run("ALTER TABLE place DROP COLUMN city_ja; ALTER TABLE place DROP COLUMN city_en;", on: handle)
+        }
+    }
+
+    static func addWebsite(on handle: OpaquePointer) throws {
+        if !(try columns(of: "place", on: handle).contains("website")) {
+            try run("ALTER TABLE place ADD COLUMN website TEXT;", on: handle)
+        }
+        try run("UPDATE place SET website = 'https://toji.or.jp/' WHERE id = 'P1';", on: handle)
     }
 
     static func run(_ sql: String, on handle: OpaquePointer) throws {

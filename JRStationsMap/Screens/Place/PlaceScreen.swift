@@ -20,6 +20,7 @@ struct PlaceScreen: View {
 struct PlaceShell: View {
     let place: PlaceDetail
     @Environment(Router.self) private var router
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         ScrollView {
@@ -38,6 +39,13 @@ struct PlaceShell: View {
                     PlaceStationButton(link: link, onOpen: router.open)
                         .padding(.horizontal, Space.pt16)
                 }
+                if let website = place.website {
+                    PlaceWebsiteButton(url: website, onOpen: openURL.callAsFunction)
+                        .padding(.horizontal, Space.pt16)
+                }
+                CreditsButton(kind: .chip, onOpen: router.open)
+                    .padding(.horizontal, Space.pt16)
+                    .accessibilityIdentifier("place.credits")
             }
             .padding(.bottom, Space.pt40)
         }
@@ -59,5 +67,20 @@ struct PlaceStationButton: View {
 
     func select() {
         onOpen(.station(link.station.id))
+    }
+}
+
+struct PlaceWebsiteButton: View {
+    let url: URL
+    let onOpen: (URL) -> Void
+
+    var body: some View {
+        JRButton(title: "公式サイト", icon: .arrowRight, kind: .secondary, action: select)
+            .accessibilityHint(Text(url.absoluteString))
+            .accessibilityIdentifier("place.website")
+    }
+
+    func select() {
+        onOpen(url)
     }
 }

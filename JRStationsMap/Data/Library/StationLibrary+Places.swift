@@ -29,11 +29,15 @@ extension StationLibrary {
         return columns.isSuperset(of: ["city_ja", "city_en"]) ? "city_ja, city_en" : "NULL, NULL"
     }
 
+    func websiteColumn() throws -> String {
+        try placeColumns().contains("website") ? "website" : "NULL"
+    }
+
     func loadPlace(id: String) throws -> PlaceDetail? {
         let sql = """
             SELECT id, category, name_ja, name_en, name_formal, \(try cityColumns()), lat, lon, founded, height_m,
-            heritage, summary_ja, summary_en, history_ja_md, history_en_md, hours_ja, hours_en,
-            admission_ja, admission_en, notes_ja_md, notes_en_md FROM place WHERE id = ?1
+            heritage, summary_ja, summary_en, history_ja_md, history_en_md, notes_ja_md, notes_en_md,
+            \(try websiteColumn()) FROM place WHERE id = ?1
             """
         guard let place = try database.first(sql, [.text(id)], row: Self.place) else { return nil }
         return place.with(photos: try photos(owner: "place", id: id), stations: try stations(nearPlace: id))
@@ -55,9 +59,8 @@ extension StationLibrary {
             heritage: row.optionalText(11),
             summary: text(12),
             history: text(14),
-            hours: text(16),
-            admission: text(18),
-            notes: text(20),
+            notes: text(16),
+            website: row.optionalText(18).flatMap(PlaceDetail.website),
             photos: [],
             stations: []
         )

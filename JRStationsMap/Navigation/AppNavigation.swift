@@ -25,6 +25,7 @@ struct RouteScreen: View {
         case .station(let id): StationScreen(id: id)
         case .place(let id): PlaceScreen(id: id)
         case .line(let id): LineScreen(id: id)
+        case .credits: CreditsScreen()
         }
     }
 }
