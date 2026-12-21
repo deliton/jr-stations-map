@@ -63,7 +63,7 @@ struct LineShell: View {
 }
 
 #Preview("Line · Popular name") {
-    LineShell(profile: LineSample.kyotoLine, isAnimated: false)
+    LineShell(profile: LineSample.kyoto, isAnimated: false)
         .environment(Router())
         .background(Color(.bgPage))
 }
