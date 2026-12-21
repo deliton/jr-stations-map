@@ -61,7 +61,19 @@ ranks station and town files by what went wrong (no source 10, no `about` 4, eac
 
 ## Database
 
-`scripts/data/build_db.py` loads the town files with `status` `ai` into `town`, `town_event` and `town_highlight`, and the link from each station file to its town into `station_town`. Japanese bodies are required; English bodies may be `NULL`. Station text itself is not loaded yet.
+`scripts/data/text_db.py` (called by `scripts/data/build_db.py`) loads every file with `status` `ai`; files in any other status are left out. Japanese bodies are required; English bodies may be `NULL`.
+
+| Table | Content |
+| --- | --- |
+| `station.about_ja`, `station.about_en` | The station's `about` |
+| `station_event` | The station's `timeline`, in file order (`seq`), with the year |
+| `station_glossary_term` | The station's `glossary`: term, reading, English term and explanation |
+| `town`, `town_event`, `town_highlight` | The municipality's name, `timeline` and `highlights` |
+| `station_town` | The link from each station file to its town, when that town file is loaded |
+| `text_source` | Every source article of every loaded station (`owner_type` `station`) and town (`town`) file: title, URL, revision, history URL, license and license URL |
+| `text_notice` | The distinct `notice` texts; `text_source.notice_id` points to the one of its file |
+
+Every event, term and highlight keeps its `source_id` (`S1`…), which is the `source_id` of its row in `text_source` with the same owner. Only stations that are in the `station` table are loaded. The `places` of station files are not loaded: they have no coordinates, and places come from their own pipeline.
 
 ## Running
 
