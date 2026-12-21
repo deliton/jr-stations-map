@@ -2,6 +2,7 @@ import http.client
 import math
 import re
 import sys
+import time
 from collections import Counter, defaultdict
 
 from geo import distance_km
@@ -9,6 +10,8 @@ from web import request_json
 
 OVERPASS_URLS = ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter")
 OVERPASS_TIMEOUT = 300
+ROUND_WAITS = (60.0, 180.0)
+pause = time.sleep
 LICENSE = "ODbL-1.0"
 SOURCE = "openstreetmap"
 AREA = 'area["ISO3166-1"="JP"][admin_level=2]->.japan;'
@@ -161,11 +164,10 @@ def runtime_error(payload: dict) -> str | None:
     return remark if "error" in remark.lower() else None
 
 
-def ask(category: str, box: tuple[float, float, float, float], request) -> dict:
-    errors = []
+def ask_once(query: str, request, errors: list[str]) -> dict | None:
     for url in OVERPASS_URLS:
         try:
-            payload = request(url, {"data": overpass_query(category, box)})
+            payload = request(url, {"data": query})
         except (OSError, ValueError, http.client.HTTPException) as error:
             errors.append(f"{url}: {error}")
             continue
@@ -173,6 +175,18 @@ def ask(category: str, box: tuple[float, float, float, float], request) -> dict:
         if problem is None:
             return payload
         errors.append(f"{url}: {problem}")
+    return None
+
+
+def ask(category: str, box: tuple[float, float, float, float], request) -> dict:
+    errors: list[str] = []
+    query = overpass_query(category, box)
+    for wait in (*ROUND_WAITS, None):
+        payload = ask_once(query, request, errors)
+        if payload is not None:
+            return payload
+        if wait is not None:
+            pause(wait)
     raise OsmError(f"no Overpass server answered the {category} query for {box}: {'; '.join(errors)}")
 
 

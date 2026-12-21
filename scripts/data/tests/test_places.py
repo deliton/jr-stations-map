@@ -3,6 +3,7 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import nearby
 import osm
@@ -254,8 +255,10 @@ class OverpassTests(unittest.TestCase):
         def request(url: str, data: dict[str, str] | None = None) -> dict:
             raise ConnectionResetError("reset")
 
-        with self.assertRaisesRegex(osm.OsmError, "no Overpass server answered the view query"):
+        with mock.patch.object(osm, "pause") as pause, self.assertRaises(osm.OsmError) as stopped:
             osm.fetch_category("view", request)
+        self.assertIn("no Overpass server answered the view query", str(stopped.exception))
+        self.assertEqual([call.args[0] for call in pause.call_args_list], list(osm.ROUND_WAITS))
 
     def test_a_query_that_timed_out_counts_as_a_failure(self) -> None:
         asked: list[str] = []
@@ -271,8 +274,22 @@ class OverpassTests(unittest.TestCase):
 
     def test_refresh_stops_when_every_server_times_out(self) -> None:
         timed_out = {"remark": "runtime error: Query timed out", "elements": []}
-        with self.assertRaisesRegex(osm.OsmError, "Query timed out"):
+        with mock.patch.object(osm, "pause"), self.assertRaisesRegex(osm.OsmError, "Query timed out"):
             osm.fetch_category("food", lambda url, data=None: timed_out)
+
+    def test_a_region_that_fails_everywhere_is_asked_again_after_a_wait(self) -> None:
+        answers = [ConnectionResetError("502"), ValueError("not json"), {"elements": [place_fixtures.RAMEN_ALLEY]}]
+
+        def request(url: str, data: dict[str, str] | None = None) -> dict:
+            answer = answers.pop(0) if answers else {"elements": [place_fixtures.RAMEN_ALLEY]}
+            if isinstance(answer, Exception):
+                raise answer
+            return answer
+
+        with mock.patch.object(osm, "pause") as pause:
+            found = osm.fetch_category("food", request)
+        self.assertEqual([place["id"] for place in found], ["osm:way/501"])
+        self.assertEqual([call.args[0] for call in pause.call_args_list], [osm.ROUND_WAITS[0]])
 
     def test_a_remark_that_is_not_an_error_is_an_answer(self) -> None:
         self.assertIsNone(osm.runtime_error({"remark": "The data included in this document is from OSM"}))
