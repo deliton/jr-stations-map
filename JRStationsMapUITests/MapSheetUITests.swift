@@ -32,7 +32,7 @@ final class MapSheetUITests: XCTestCase {
         XCTAssertTrue(chip.waitForExistence(timeout: 30))
         chip.tap()
         XCTAssertTrue(AppLaunch.element(in: app, "map.area").waitForExistence(timeout: 5))
-        XCTAssertTrue(app.links["CC BY-SA 4.0"].exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "credit.license").waitForExistence(timeout: 5))
         AppLaunch.attach(app, named: "Area fact sheet", to: self)
 
         app.buttons["map.area.close"].tap()

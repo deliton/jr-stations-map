@@ -6,11 +6,23 @@ struct StationMapView: View {
     static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
-    var selectedID: String?
-    var showsStations = true
-    var onSelect: (String) -> Void = { _ in }
-    var onSettle: (Coordinate) -> Void = { _ in }
-    @State private var position = MapCameraPosition.region(StationMapDefaults.start)
+    let selectedID: String?
+    let showsStations: Bool
+    let onSelect: (String) -> Void
+    let onSettle: (Coordinate) -> Void
+    @State private var position: MapCameraPosition
+
+    init(
+        model: StationMapModel, selectedID: String? = nil, showsStations: Bool = true,
+        onSelect: @escaping (String) -> Void, onSettle: @escaping (Coordinate) -> Void
+    ) {
+        self.model = model
+        self.selectedID = selectedID
+        self.showsStations = showsStations
+        self.onSelect = onSelect
+        self.onSettle = onSettle
+        _position = State(initialValue: .region(StationMapDefaults.start))
+    }
 
     var body: some View {
         Map(position: $position) {
@@ -50,9 +62,7 @@ struct StationMapMarker: View {
     let onSelect: (String) -> Void
 
     var body: some View {
-        Button {
-            onSelect(station.id)
-        } label: {
+        Button(action: select) {
             StationDot(line: StationMapView.marker)
                 .scaleEffect(isSelected ? 1.4 : 1)
                 .frame(width: Size.hit, height: Size.hit)
@@ -63,5 +73,9 @@ struct StationMapMarker: View {
         .accessibilityLabel(station.title)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
         .accessibilityIdentifier("map.station.\(station.id)")
+    }
+
+    func select() {
+        onSelect(station.id)
     }
 }

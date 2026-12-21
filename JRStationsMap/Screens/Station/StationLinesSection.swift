@@ -71,12 +71,15 @@ struct StationLinesSection: View {
     }
 
     func openBinding(_ id: String) -> Binding<Bool> {
-        Binding(
-            get: { open.contains(id) },
-            set: { isOpen in
-                if isOpen { open.insert(id) } else { open.remove(id) }
-            }
-        )
+        Binding(get: { open.contains(id) }, set: { setOpen(id, $0) })
+    }
+
+    func setOpen(_ id: String, _ isOpen: Bool) {
+        if isOpen {
+            open.insert(id)
+        } else {
+            open.remove(id)
+        }
     }
 }
 

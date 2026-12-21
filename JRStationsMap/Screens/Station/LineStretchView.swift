@@ -9,7 +9,7 @@ struct LineStretchView: View {
     var body: some View {
         VStack(spacing: Space.pt10) {
             HStack(alignment: .top, spacing: Space.pt4) {
-                stepButton(icon: .back, label: "前の駅", disabled: stretch.atStart) { stretch.stepBack() }
+                stepButton(icon: .back, label: "前の駅", disabled: stretch.atStart, action: back)
                     .accessibilityIdentifier("station.line.\(lineID).previous")
                 HStack(alignment: .top, spacing: 0) {
                     ForEach(stretch.slots, id: \.role) { slot in
@@ -17,7 +17,7 @@ struct LineStretchView: View {
                             .frame(maxWidth: .infinity)
                     }
                 }
-                stepButton(icon: .chevronRight, label: "次の駅", disabled: stretch.atEnd) { stretch.stepForward() }
+                stepButton(icon: .chevronRight, label: "次の駅", disabled: stretch.atEnd, action: forward)
                     .accessibilityIdentifier("station.line.\(lineID).next")
             }
             Text("この区間の\(stretch.position)駅目（全\(stretch.stops.count)駅）")
@@ -25,6 +25,14 @@ struct LineStretchView: View {
                 .foregroundStyle(Color(.textSecondary))
                 .accessibilityIdentifier("station.line.\(lineID).position")
         }
+    }
+
+    func back() {
+        stretch.stepBack()
+    }
+
+    func forward() {
+        stretch.stepForward()
     }
 
     private func stepButton(
@@ -58,9 +66,7 @@ struct StretchSlotView: View {
                     .accessibilityElement(children: .combine)
                     .accessibilityIdentifier("station.stop.\(stop.station.id)")
             } else if let stop = slot.stop {
-                Button {
-                    onOpen(stop)
-                } label: {
+                Button(action: open) {
                     label(for: stop)
                 }
                 .buttonStyle(.plain)
@@ -75,6 +81,12 @@ struct StretchSlotView: View {
     }
 
     private var isFocused: Bool { slot.role == .current }
+
+    func open() {
+        if let stop = slot.stop {
+            onOpen(stop)
+        }
+    }
 
     private var track: some View {
         ZStack {

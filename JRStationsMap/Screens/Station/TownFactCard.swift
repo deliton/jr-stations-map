@@ -54,12 +54,15 @@ struct SourceCredit: View {
             FlowLayout(spacing: Space.pt6) {
                 if let url = source.url {
                     Link(source.title, destination: url).underline()
+                        .accessibilityIdentifier("credit.article")
                 }
                 if let url = source.historyURL {
                     Link("執筆者", destination: url).underline()
+                        .accessibilityIdentifier("credit.authors")
                 }
                 if let url = source.licenseURL {
                     Link(source.license, destination: url).underline()
+                        .accessibilityIdentifier("credit.license")
                 }
             }
         }

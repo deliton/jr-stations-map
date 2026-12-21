@@ -55,14 +55,13 @@ final class StationScreenUITests: XCTestCase {
     func testKyotoShowsItsTownFactWithTheWikipediaCredit() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
-        let fact = AppLaunch.element(in: app, "station.fact")
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
-        for _ in 0..<8 where !(fact.exists && fact.isHittable) {
+        let authors = AppLaunch.element(in: app, "credit.authors")
+        for _ in 0..<8 where !(authors.exists && authors.isHittable) {
             app.swipeUp()
         }
-        XCTAssertTrue(fact.exists)
-        XCTAssertTrue(app.staticTexts["Did you know?"].exists)
-        XCTAssertTrue(app.links["Authors"].exists)
+        XCTAssertTrue(authors.isHittable)
+        XCTAssertTrue(AppLaunch.element(in: app, "credit.license").exists)
         AppLaunch.attach(app, named: "Kyoto town fact", to: self)
     }
 

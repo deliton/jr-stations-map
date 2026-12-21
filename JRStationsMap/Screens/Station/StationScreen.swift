@@ -21,13 +21,14 @@ struct StationOverview: View {
     let content: StationContent
     var isAnimated = true
     @State private var lines: [StationLineItem]
-    @State private var section = Segment.overview.id
+    @State private var section: String
     @Environment(Router.self) private var router
 
-    init(content: StationContent, isAnimated: Bool = true) {
+    init(content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id) {
         self.content = content
         self.isAnimated = isAnimated
         _lines = State(initialValue: content.lines)
+        _section = State(initialValue: section)
     }
 
     private var detail: StationDetail { content.detail }
@@ -79,7 +80,7 @@ struct StationOverview: View {
                 StationLinesSection(
                     lines: $lines,
                     otherLines: StationFacts.otherLines(detail.otherLines),
-                    onOpen: { router.open(.station($0.station.id)) }
+                    onOpen: router.open(stop:)
                 )
             }
             StationAboutSection(about: detail.about, fact: content.fact)
@@ -119,18 +120,38 @@ struct StationLinks: View {
             if content.hasHistory {
                 NavCard(
                     title: "この地域の歴史", subtitle: "駅と町の年表、用語集",
-                    icon: .clockHistory, style: .dark, action: { section = Segment.history.id }
+                    icon: .clockHistory, style: .dark, action: showHistory
                 )
                 .accessibilityIdentifier("station.history")
             }
             if content.hasPlaces {
                 NavCard(
                     title: "周辺の見どころ", subtitle: "徒歩圏内の寺院・グルメ・博物館",
-                    icon: .walker, style: .light, action: { section = Segment.explore.id }
+                    icon: .walker, style: .light, action: showExplore
                 )
                 .accessibilityIdentifier("station.nearby")
             }
         }
+    }
+}
+
+extension StationLinks {
+    func showHistory() {
+        section = Segment.history.id
+    }
+
+    func showExplore() {
+        section = Segment.explore.id
+    }
+}
+
+extension Router {
+    func open(stop: LineStop) {
+        open(.station(stop.station.id))
+    }
+
+    func openStation(_ id: String) {
+        open(.station(id))
     }
 }
 

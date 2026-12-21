@@ -2,7 +2,7 @@ import SwiftUI
 
 struct MapStationSheet: View {
     let selection: MapSelection
-    let onOpen: () -> Void
+    let onOpen: (String) -> Void
     @Environment(\.locale) private var locale
 
     private var detail: StationDetail { selection.detail }
@@ -10,10 +10,12 @@ struct MapStationSheet: View {
     var body: some View {
         BottomSheet {
             VStack(alignment: .leading, spacing: Space.pt4) {
-                Text(detail.summary.city?.resolved(for: locale) ?? "")
-                    .textCase(.uppercase)
-                    .jrTextStyle(.eyebrow)
-                    .foregroundStyle(Color(.textSecondary))
+                if let city = detail.summary.city {
+                    Text(city.resolved(for: locale))
+                        .textCase(.uppercase)
+                        .jrTextStyle(.eyebrow)
+                        .foregroundStyle(Color(.textSecondary))
+                }
                 HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
                     Text(detail.summary.name.resolved(for: locale))
                         .jrTextStyle(.titleSheet)
@@ -30,11 +32,15 @@ struct MapStationSheet: View {
             if !lines.isEmpty {
                 LineBadgeGroup(lines: lines)
             }
-            JRButton(title: "駅の詳細", kind: .primary, action: onOpen)
+            JRButton(title: "駅の詳細", kind: .primary, action: open)
                 .accessibilityIdentifier("map.sheet.open")
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("map.sheet")
+    }
+
+    func open() {
+        onOpen(detail.id)
     }
 
     private var lines: [RailLine] {
@@ -114,7 +120,7 @@ struct AreaChip: View {
 
 #Preview("Map · Station sheet", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map, inset: 0) {
-        MapStationSheet(selection: StationSample.selection, onOpen: {})
+        MapStationSheet(selection: StationSample.selection) { _ in }
             .padding(.top, Space.pt40)
     }
 }

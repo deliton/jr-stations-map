@@ -23,6 +23,26 @@ final class MapSelectionModel {
         self.store = store
     }
 
+    var pinnedID: String? {
+        isPinned ? selection?.detail.id : nil
+    }
+
+    func select(_ id: String) {
+        Task { await pick(id) }
+    }
+
+    func settle(_ center: Coordinate) {
+        Task { await follow(center) }
+    }
+
+    func toggleArea() {
+        showsArea.toggle()
+    }
+
+    func closeArea() {
+        showsArea = false
+    }
+
     func pick(_ id: String) async {
         if isPinned, selection?.detail.id == id {
             release()

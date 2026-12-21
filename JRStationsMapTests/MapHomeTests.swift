@@ -47,6 +47,48 @@ struct MapHomeTests {
         #expect(!model.showsArea)
     }
 
+    @Test func mapCallbacksDriveTheSelection() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        model.settle(Self.kyotoCentre)
+        for _ in 0..<20 where model.selection == nil {
+            try await Task.sleep(for: .milliseconds(100))
+        }
+        #expect(model.pinnedID == nil)
+        model.select("Q283196")
+        for _ in 0..<20 where model.pinnedID == nil {
+            try await Task.sleep(for: .milliseconds(100))
+        }
+        #expect(model.pinnedID == "Q283196")
+        model.toggleArea()
+        #expect(model.showsArea)
+        model.closeArea()
+        #expect(!model.showsArea)
+    }
+
+    @Test func theHomeShowsTheAreaSheetWhenAsked() async throws {
+        let picker = MapSelectionModel(store: try StationLibrary.bundled())
+        await picker.pick("Q801046")
+        picker.showsArea = true
+        let shown = MapSelectionModel(store: try StationLibrary.bundled())
+        await shown.pick("Q801046")
+        let window = try Host.show(
+            VStack {
+                MapHomeView(map: StationMapModel.bundled(), store: nil, picker: picker) { _ in }
+                MapHomeView(map: StationMapModel.bundled(), store: nil, picker: shown) { _ in }
+            }
+        )
+        try await Host.settle()
+        window.isHidden = true
+    }
+
+    @Test func sheetAndMarkerButtonsPassTheStation() {
+        var opened: [String] = []
+        MapStationSheet(selection: StationSample.selection) { opened.append($0) }.open()
+        let record = StationRecord(id: "Q1", title: "A", latitude: 35, longitude: 135)
+        StationMapMarker(station: record, isSelected: false) { opened.append($0) }.select()
+        #expect(opened == ["Q801046", "Q1"])
+    }
+
     @Test func homeShowsTheMapWithItsSheet() async throws {
         let library = try StationLibrary.bundled()
         let map = StationMapModel.bundled()
@@ -67,7 +109,8 @@ struct MapHomeTests {
     @Test func sheetsRender() async throws {
         let window = try Host.show(
             VStack {
-                MapStationSheet(selection: StationSample.selection, onOpen: {})
+                MapStationSheet(selection: StationSample.selection) { _ in }
+                MapStationSheet(selection: MapSelection(detail: StationScreenTests.bare, fact: nil)) { _ in }
                 if let fact = StationSample.selection.fact {
                     MapAreaSheet(fact: fact, onClose: {})
                 }

@@ -2,7 +2,12 @@ import SwiftUI
 
 struct StationPhotoHero: View {
     let photos: [Photo]
-    @State private var current = 0
+    @State private var current: Int
+
+    init(photos: [Photo]) {
+        self.photos = photos
+        _current = State(initialValue: 0)
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt8) {
