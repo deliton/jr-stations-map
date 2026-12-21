@@ -3,6 +3,7 @@ import SwiftUI
 struct TimelineEvent: Hashable {
     let years: YearSpan
     let text: LocalizedText
+    var source: TextSource?
 
     static let kyoto: [TimelineEvent] = [
         TimelineEvent(
@@ -140,10 +141,14 @@ struct TimelineEventRow: View {
                     .jrTextStyle(.body)
                     .foregroundStyle(Color(.textBody))
                     .fixedSize(horizontal: false, vertical: true)
+                if let source = event.source {
+                    SourceCredit(source: source)
+                        .padding(.top, Space.pt4)
+                }
             }
         }
         .padding(.bottom, Space.pt28)
-        .accessibilityElement(children: .combine)
+        .accessibilityElement(children: event.source == nil ? .combine : .contain)
     }
 }
 
@@ -177,7 +182,7 @@ struct NowMarker: View {
 
 struct TodayCard: View {
     let text: LocalizedText
-    let onNearby: () -> Void
+    let onNearby: (() -> Void)?
     @Environment(\.locale) private var locale
 
     var body: some View {
@@ -199,7 +204,10 @@ struct TodayCard: View {
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.onDarkBody))
                 .fixedSize(horizontal: false, vertical: true)
-            JRButton(title: "周辺スポットを見る", icon: .map, kind: .small, action: onNearby)
+            if let onNearby {
+                JRButton(title: "周辺スポットを見る", icon: .map, kind: .small, action: onNearby)
+                    .accessibilityIdentifier("history.nearby")
+            }
         }
         .padding(Space.pt16)
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -209,21 +217,23 @@ struct TodayCard: View {
 
 struct HistoryTimeline: View {
     let events: [TimelineEvent]
-    let today: LocalizedText
+    let today: LocalizedText?
     let isAnimated: Bool
-    let onNearby: () -> Void
+    let onNearby: (() -> Void)?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            ForEach(Array(events.enumerated()), id: \.element) { index, event in
+            ForEach(Array(events.enumerated()), id: \.offset) { index, event in
                 TimelineEventRow(event: event, era: TimelineEra.index(of: index, count: events.count))
             }
-            HStack(alignment: .top, spacing: Space.pt18) {
-                NowMarker(isAnimated: isAnimated)
-                    .padding(.leading, -9)
-                TodayCard(text: today, onNearby: onNearby)
+            if let today {
+                HStack(alignment: .top, spacing: Space.pt18) {
+                    NowMarker(isAnimated: isAnimated)
+                        .padding(.leading, -9)
+                    TodayCard(text: today, onNearby: onNearby)
+                }
+                .padding(.bottom, Space.pt16)
             }
-            .padding(.bottom, Space.pt16)
         }
         .background(alignment: .leading) {
             TimelineTrack()

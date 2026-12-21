@@ -43,7 +43,7 @@ struct StationOverview: View {
                     subtitle: StationFacts.subtitle(for: detail)
                 )
                 .reveal(order: 1, isAnimated: isAnimated)
-                SegmentedControl(options: Segment.stationSections, selection: $section)
+                SegmentedControl(options: Segment.sections(hasHistory: content.hasHistory), selection: $section)
                     .padding(.horizontal, Space.pt16)
                     .reveal(order: 2, isAnimated: isAnimated)
                 sectionContent
@@ -60,7 +60,11 @@ struct StationOverview: View {
     @ViewBuilder private var sectionContent: some View {
         switch section {
         case Segment.history.id:
-            ComingSoon(title: "歴史")
+            StationHistorySection(
+                page: HistoryPage(history: content.history, station: detail.summary.name),
+                isAnimated: isAnimated,
+                onNearby: content.hasPlaces ? showExplore : nil
+            )
         case Segment.explore.id:
             ComingSoon(title: "周辺")
         default:
@@ -132,6 +136,12 @@ struct StationLinks: View {
                 .accessibilityIdentifier("station.nearby")
             }
         }
+    }
+}
+
+extension StationOverview {
+    func showExplore() {
+        section = Segment.explore.id
     }
 }
 
