@@ -131,8 +131,9 @@ struct PlaceScreenTests {
         #expect(try await PlaceContent.load(id: "Q1201304", from: nil) == nil)
     }
 
-    @Test(arguments: [Self.japanese, Self.english])
-    func everySectionOfAFullPlaceRenders(locale: Locale) async throws {
+    @Test(arguments: ["ja_JP", "en_US"])
+    func everySectionOfAFullPlaceRenders(identifier: String) async throws {
+        let locale = Locale(identifier: identifier)
         let window = try Host.show(
             VStack {
                 PlaceOverview(content: PlaceSample.toji, isAnimated: false)
