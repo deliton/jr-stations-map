@@ -1,0 +1,50 @@
+import XCTest
+
+enum Onboarding {
+    case done
+    case pending
+    case remembered
+}
+
+enum AppLaunch {
+    static let onboardingKey = "-onboarding.locationChosen"
+
+    @MainActor
+    static func app(
+        language: String = "en",
+        locale: String = "en_US",
+        onboarding: Onboarding = .done,
+        route: String? = nil
+    ) -> XCUIApplication {
+        let app = XCUIApplication()
+        var arguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", locale, "-skipSplash"]
+        switch onboarding {
+        case .done: arguments += [onboardingKey, "YES"]
+        case .pending: arguments += [onboardingKey, "NO"]
+        case .remembered: break
+        }
+        if let route {
+            arguments += ["-route", route]
+        }
+        app.launchArguments = arguments
+        return app
+    }
+
+    @MainActor
+    static func attach(_ app: XCUIApplication, named name: String, to test: XCTestCase) {
+        let screenshot = XCTAttachment(screenshot: app.screenshot())
+        screenshot.name = name
+        screenshot.lifetime = .keepAlways
+        test.add(screenshot)
+    }
+
+    @MainActor
+    static func button(in app: XCUIApplication, containing text: String) -> XCUIElement {
+        app.buttons.containing(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
+    }
+
+    @MainActor
+    static func element(in app: XCUIApplication, _ identifier: String) -> XCUIElement {
+        app.descendants(matching: .any)[identifier]
+    }
+}

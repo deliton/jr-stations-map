@@ -4,7 +4,7 @@ struct KeyValue: Identifiable, Hashable {
     let key: LocalizedText
     let value: LocalizedText
 
-    var id: String { key.japanese }
+    var id: String { key.japanese + "|" + value.japanese }
 
     static let toji: [KeyValue] = [
         KeyValue(
