@@ -14,6 +14,7 @@ import line_rules
 import lines
 import missing
 import mlit
+import other_names
 import places
 import popular
 import romaji
@@ -128,7 +129,8 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
-    new["other_lines"] = transfers.other_lines(stations, list(others), new["interchanges"])
+    found = transfers.other_lines(stations, list(others), new["interchanges"])
+    new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
     new = with_places(new, request)
     new["coverage"] = coverage(new)
     return new
