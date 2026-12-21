@@ -13,7 +13,7 @@ Rules every screen follows. The tests named here enforce them where a test can.
 
 ## Text size (Dynamic Type)
 
-- Text styles scale with the user's text size. Each `JRTextStyle` has a `scale` that says which system style it grows like: titles like `.title`, headings like `.title3`, body text like `.body`, labels and captions like `.caption`. Line spacing and letter spacing grow with the text. At the default size every style keeps its design size exactly.
+- Text styles scale with the user's text size. Each `JRTextStyle` has a `scale` that says which system style it grows like: titles like `.title`, headings like `.title3`, body text like `.body`, captions like `.caption`. The `label` style grows like body text: as a caption it drew about a point smaller when its text was joined from several pieces (the walk distance on place cards). Line spacing and letter spacing grow with the text. At the default size every style keeps its design size and spacing exactly (`TextScalingTests`).
 - Fixed heights are minimum heights: `.frame(minHeight:)`, never `.frame(height:)`, on anything that holds text. Buttons wrap to two lines instead of truncating.
 - At accessibility sizes (`dynamicTypeSize.isAccessibilitySize`) side-by-side layouts stack: `StatGrid`, `KeyValueList`, and the onboarding screen, which drops its decorative map and scrolls. Use `AnyLayout(VStackLayout(...))` against `AnyLayout(HStackLayout(...))` so the children keep their identity.
 - `FlowLayout` proposes the row width to each item, so a long name wraps instead of running off the screen.
