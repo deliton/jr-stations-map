@@ -131,7 +131,7 @@ struct ScreenCreditsTests {
     @Test(arguments: [
         ("出典", "Credits"),
         ("写真：%@ · %@", "Photo: %1$@ · %2$@"),
-        ("文章：ウィキペディア「%@」の要約 · %@", "Text: summarized from Wikipedia, “%1$@” · %2$@"),
+        ("文章：ウィキペディア「%@」の要約 · %@", "Text: adapted from Wikipedia “%1$@” · %2$@"),
         ("場所のデータ：%@（%@）", "Place data: %1$@ (%2$@)"),
     ])
     func footerTextIsTranslated(key: String, english: String) throws {
