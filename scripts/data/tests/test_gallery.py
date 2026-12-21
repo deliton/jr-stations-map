@@ -6,6 +6,7 @@ import commons
 import gallery
 import places
 import refresh
+import web
 
 from tests import fixtures, place_fixtures
 
@@ -27,15 +28,18 @@ class FakeCommons:
         members = self.categories.get(title.removeprefix("Category:"))
         if members is None:
             return {"batchcomplete": True}
-        pages = [
+        pages = [{"pageid": 1, "ns": 14, "title": "Category:" + item["subcat"]} for item in members if "subcat" in item]
+        pages += [
             {
                 "pageid": item["page"],
+                "ns": 6,
                 "title": "File:" + item["name"],
                 "imageinfo": [
                     {"width": item["size"][0], "height": item["size"][1], "mime": item["mime"], "user": item["user"]}
                 ],
             }
             for item in members
+            if "subcat" not in item
         ]
         return {"query": {"pages": sorted(pages, key=lambda page: page["title"])}}
 
@@ -98,27 +102,30 @@ class LicenseTests(unittest.TestCase):
 
 
 class CategoryTests(unittest.TestCase):
-    def test_files_come_newest_page_first(self) -> None:
-        fake = FakeCommons({"Kyōto Station": [listing("a.jpg", 5), listing("b.jpg", 9), listing("c.jpg", 7)]})
-        files = commons.category_files("Kyōto Station", fake)
-        self.assertEqual([item["file"] for item in files], ["b.jpg", "c.jpg", "a.jpg"])
+    def test_files_come_newest_page_first_with_the_subcategories(self) -> None:
+        listed = [listing("a.jpg", 5), listing("b.jpg", 9), {"subcat": "Kyōto Station (2024)"}, listing("c.jpg", 7)]
+        fake = FakeCommons({"Kyōto Station": listed})
+        found = commons.category_members("Kyōto Station", fake)
+        self.assertEqual([item["file"] for item in found["files"]], ["b.jpg", "c.jpg", "a.jpg"])
+        self.assertEqual(found["subcats"], ["Kyōto Station (2024)"])
         self.assertEqual(fake.asked[0]["gcmtitle"], "Category:Kyōto Station")
-        self.assertEqual(fake.asked[0]["gcmtype"], "file")
+        self.assertEqual(fake.asked[0]["gcmtype"], "file|subcat")
 
     def test_empty_or_invalid_category_has_no_files(self) -> None:
-        self.assertEqual(commons.category_files("Nothing", FakeCommons({})), [])
+        self.assertEqual(commons.category_members("Nothing", FakeCommons({})), {"files": [], "subcats": []})
         invalid = {"error": {"code": "invalidtitle", "info": "Bad title"}}
-        self.assertEqual(commons.category_files("<", lambda url, data=None: invalid), [])
+        self.assertEqual(commons.category_members("<", lambda url, data=None: invalid), {"files": [], "subcats": []})
 
     def test_other_category_errors_stop_the_refresh(self) -> None:
         failure = {"error": {"code": "internal_api_error", "info": "boom"}}
         with self.assertRaisesRegex(commons.CommonsError, "Kyōto Station"):
-            commons.category_files("Kyōto Station", lambda url, data=None: failure)
+            commons.category_members("Kyōto Station", lambda url, data=None: failure)
 
     def test_maxlag_is_waited_out(self) -> None:
         answers = [{"error": {"code": "maxlag"}}, {"error": {"code": "maxlag"}}, {"query": {"pages": []}}]
         with mock.patch.object(commons, "pause") as pause:
-            self.assertEqual(commons.category_files("X", lambda url, data=None: answers.pop(0)), [])
+            found = commons.category_members("X", lambda url, data=None: answers.pop(0))
+        self.assertEqual(found, {"files": [], "subcats": []})
         self.assertEqual([call.args[0] for call in pause.call_args_list], [5.0, 10.0])
 
     def test_maxlag_that_never_clears_stops_the_refresh(self) -> None:
@@ -149,6 +156,26 @@ class SelectionTests(unittest.TestCase):
         self.assertFalse(gallery.usable(self.candidate("Tower.jpg", (1500, 4000)), kind))
         self.assertFalse(gallery.usable(self.candidate("Line.svg", mime="image/svg+xml"), kind))
         self.assertFalse(gallery.usable(self.candidate("Zero.jpg", (2000, 0)), kind))
+
+    def test_boards_tickets_and_signs_are_left_out(self) -> None:
+        names = (
+            "JR西日本北新地駅発車標 1番乗り場.jpg",
+            "Nishi-Akashi Station platform ticket 20191115.jpg",
+            "JR西日本北新地駅西改札内男性トイレ案内図.jpg",
+            "Nishi-Akashi Station Shinkansen station sign 2019-11-15.jpg",
+            "SN-Nishi-Akashi-station-name-board.jpg",
+            "須磨駅 時刻表.jpg",
+        )
+        for name in names:
+            self.assertFalse(gallery.usable(self.candidate(name), gallery.STATION), name)
+            self.assertFalse(gallery.usable(self.candidate(name), gallery.PLACE), name)
+        self.assertTrue(gallery.usable(self.candidate("JR西日本須磨駅北口.jpg"), gallery.STATION))
+
+    def test_other_companies_and_machines_are_left_out_of_stations(self) -> None:
+        for name in ("阪神西九条駅2番線ホーム.jpg", "Hankyu Umeda Station.jpg", "阪神西九条駅東改札口精算機.jpg"):
+            self.assertFalse(gallery.usable(self.candidate(name), gallery.STATION), name)
+        self.assertTrue(gallery.usable(self.candidate("Home Door at JR Nishi-Kujo Station.jpg"), gallery.STATION))
+        self.assertTrue(gallery.usable(self.candidate("阪神タイガース.jpg"), gallery.PLACE))
 
     def test_trains_are_left_out_of_stations_but_not_places(self) -> None:
         for name in ("223系 西明石駅.jpg", "JR West 225 series at Kyoto.jpg", "キハ40形.jpg", "E233 EMU.jpg"):
@@ -201,6 +228,40 @@ class CollectTests(unittest.TestCase):
         self.assertEqual(sum("gcmtitle" in asked for asked in fake.asked), 1)
 
 
+class SubcategoryTests(unittest.TestCase):
+    def test_a_category_with_only_subcategories_takes_photos_from_its_own(self) -> None:
+        fake = FakeCommons(
+            {
+                "Kagoshima Station": [
+                    {"subcat": "Kagoshima Station (2020)"},
+                    {"subcat": "History of Kagoshima Station"},
+                    {"subcat": "Kagoshima eki-mae Station"},
+                ],
+                "Kagoshima Station (2020)": [listing("K2020a.jpg", 9, "a"), listing("K2020b.jpg", 8, "b")],
+                "History of Kagoshima Station": [listing("Old.jpg", 5)],
+                "Kagoshima eki-mae Station": [listing("Tram.jpg", 5)],
+            }
+        )
+        rows = gallery.collect([owner("Q874167", "Kagoshima Station")], gallery.STATION, fake)
+        self.assertEqual([r["file"] for r in rows], ["K2020a.jpg", "K2020b.jpg"])
+        asked = sorted(a["gcmtitle"] for a in fake.asked if "gcmtitle" in a)
+        self.assertEqual(asked, ["Category:Kagoshima Station", "Category:Kagoshima Station (2020)"])
+
+    def test_a_full_category_does_not_open_its_subcategories(self) -> None:
+        members = [listing(f"F{n}.jpg", 10 - n, f"u{n}") for n in range(4)] + [{"subcat": "Full Station (2020)"}]
+        fake = FakeCommons({"Full Station": members, "Full Station (2020)": [listing("Deep.jpg", 1)]})
+        rows = gallery.collect([owner("Q1", "Full Station")], gallery.STATION, fake)
+        self.assertEqual([r["file"] for r in rows], ["F0.jpg", "F1.jpg", "F2.jpg", "F3.jpg"])
+        self.assertEqual(sum("gcmtitle" in a for a in fake.asked), 1)
+
+    def test_a_file_in_both_levels_is_shown_once(self) -> None:
+        fake = FakeCommons(
+            {"Twice": [listing("Same.jpg", 3), {"subcat": "Twice (2021)"}], "Twice (2021)": [listing("Same.jpg", 3)]}
+        )
+        rows = gallery.collect([owner("Q2", "Twice")], gallery.STATION, fake)
+        self.assertEqual([r["file"] for r in rows], ["Same.jpg"])
+
+
 class PipelineTests(unittest.TestCase):
     def test_shown_stations_get_galleries_and_hidden_ones_their_lead_photo(self) -> None:
         stations = [
@@ -236,3 +297,62 @@ class PipelineTests(unittest.TestCase):
         with mock.patch.dict(refresh.COVERAGE_FIELDS, clear=True):
             result = refresh.counts(stations, {"Q1": 4, "Q2": 1}, set(), set())
         self.assertEqual((result["photo"], result["photos"]), (2, 5))
+
+
+def kept_rows(owner_id: str, names: list[str]) -> list[dict]:
+    return [{"owner_id": owner_id, "file": name, "position": index} for index, name in enumerate(names)]
+
+
+class CarryTests(unittest.TestCase):
+    def test_a_full_gallery_is_kept_without_listing_its_category(self) -> None:
+        fake = FakeCommons({"Kyōto Station": [listing("Newer.jpg", 99, "z")]})
+        previous = kept_rows("Q1", ["Lead.jpg", "B.jpg", "C.jpg", "D.jpg"])
+        rows = gallery.collect([owner("Q1", "Kyōto Station", "Lead.jpg")], gallery.STATION, fake, previous)
+        self.assertEqual([r["file"] for r in rows], ["Lead.jpg", "B.jpg", "C.jpg", "D.jpg"])
+        self.assertFalse(any("gcmtitle" in asked for asked in fake.asked))
+
+    def test_a_kept_photo_that_lost_its_free_license_is_dropped(self) -> None:
+        fake = FakeCommons({}, {"C.jpg": "GFDL"})
+        previous = kept_rows("Q1", ["A.jpg", "B.jpg", "C.jpg", "D.jpg"])
+        rows = gallery.collect([owner("Q1", "Kyōto Station")], gallery.STATION, fake, previous)
+        self.assertEqual([(r["file"], r["position"]) for r in rows], [("A.jpg", 0), ("B.jpg", 1), ("D.jpg", 2)])
+
+    def test_a_short_or_outdated_gallery_is_picked_again(self) -> None:
+        fake = FakeCommons({"K": [listing("New.jpg", 9, "n")]})
+        short = kept_rows("Q1", ["A.jpg"])
+        rows = gallery.collect([owner("Q1", "K", "A.jpg")], gallery.STATION, fake, short)
+        self.assertEqual([r["file"] for r in rows], ["A.jpg", "New.jpg"])
+        moved = kept_rows("Q2", ["Old lead.jpg", "B.jpg", "C.jpg", "D.jpg"])
+        rows = gallery.collect([owner("Q2", "K", "New lead.jpg")], gallery.STATION, FakeCommons({"K": []}), moved)
+        self.assertEqual([r["file"] for r in rows], ["New lead.jpg"])
+
+    def test_refresh_hands_the_previous_photos_to_the_galleries(self) -> None:
+        first = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
+        kyoto = [row for row in first["photos"] if row["owner_id"] == "Q801551"]
+        previous = {"photos": kept_rows("Q801551", ["Kyoto Station.jpg", "K2.jpg", "K3.jpg", "K4.jpg"])}
+        fake = FakeCommons({})
+        new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fake, previous=previous)
+        after = [row["file"] for row in new["photos"] if row["owner_id"] == "Q801551"]
+        self.assertEqual([row["file"] for row in kyoto], ["Kyoto Station.jpg"])
+        self.assertEqual(after, ["Kyoto Station.jpg", "K2.jpg", "K3.jpg", "K4.jpg"])
+
+
+class ThrottleTests(unittest.TestCase):
+    def test_requests_are_spaced_by_the_interval(self) -> None:
+        now = [100.0]
+        waits: list[float] = []
+
+        def sleep(seconds: float) -> None:
+            waits.append(seconds)
+            now[0] += seconds
+
+        throttle = web.Throttle(lambda url, data=None: {"url": url}, 0.5, clock=lambda: now[0], sleep=sleep)
+        for _ in range(3):
+            self.assertEqual(throttle("https://x"), {"url": "https://x"})
+        now[0] += 5
+        throttle("https://x")
+        self.assertEqual(waits, [0.5, 0.5])
+
+    def test_commons_stays_under_the_anonymous_limit(self) -> None:
+        self.assertLessEqual(commons.REQUESTS_PER_MINUTE, 200)
+        self.assertAlmostEqual(commons.throttled.interval, 60 / commons.REQUESTS_PER_MINUTE)

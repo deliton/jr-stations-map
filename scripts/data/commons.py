@@ -3,17 +3,20 @@ import re
 import time
 from html.parser import HTMLParser
 
-from web import request_json
+from web import Throttle, request_json
 
 API_URL = "https://commons.wikimedia.org/w/api.php"
 BATCH = 50
 LIST_WIDTH = 960
 FULL_WIDTH = 1920
 CATEGORY_LIMIT = 100
+CATEGORY_NAMESPACE = 14
 FREE_LICENSE = re.compile(r"^(CC0|Public domain|CC BY(-SA)? \d)")
 MAXLAG_WAITS = (5.0, 10.0, 20.0, 40.0)
 SKIPPED_CATEGORY_ERRORS = {"invalidtitle", "invalidcategory"}
 pause = time.sleep
+REQUESTS_PER_MINUTE = 170
+throttled = Throttle(request_json, 60 / REQUESTS_PER_MINUTE)
 
 
 class TextAndLink(HTMLParser):
@@ -179,7 +182,7 @@ def category_params(category: str) -> dict[str, str]:
         "formatversion": "2",
         "generator": "categorymembers",
         "gcmtitle": "Category:" + category,
-        "gcmtype": "file",
+        "gcmtype": "file|subcat",
         "gcmsort": "timestamp",
         "gcmdir": "desc",
         "gcmlimit": str(CATEGORY_LIMIT),
@@ -204,11 +207,17 @@ def candidate(page: dict) -> dict | None:
     }
 
 
-def category_files(category: str, request=request_json) -> list[dict]:
+def members(payload: dict) -> dict[str, list]:
+    pages = payload.get("query", {}).get("pages", [])
+    found = [candidate(page) for page in pages]
+    subcats = sorted(page["title"].removeprefix("Category:") for page in pages if page.get("ns") == CATEGORY_NAMESPACE)
+    return {"files": sorted((item for item in found if item), key=lambda item: -item["page"]), "subcats": subcats}
+
+
+def category_members(category: str, request=request_json) -> dict[str, list]:
     payload = ask(category_params(category), request)
     if (payload.get("error") or {}).get("code") in SKIPPED_CATEGORY_ERRORS:
-        return []
+        return {"files": [], "subcats": []}
     if "error" in payload:
         raise CommonsError(f"Commons answered without files for {category}: {payload['error']}")
-    found = [candidate(page) for page in payload.get("query", {}).get("pages", [])]
-    return sorted((item for item in found if item), key=lambda item: -item["page"])
+    return members(payload)

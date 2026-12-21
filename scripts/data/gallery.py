@@ -3,15 +3,25 @@ import re
 from dataclasses import dataclass
 
 import commons
-from web import request_json
 
-WORKERS = 4
+WORKERS = 3
 SPARES = 2
+SUBCATEGORIES = 3
 MIN_WIDTH = 1200
 MIN_ASPECT = 0.75
 MAX_ASPECT = 2.0
 RASTER = {"image/jpeg", "image/png", "image/webp"}
 DRAWINGS = r"路線図|構内図|案内図|地図|配線図|図面|[Mm]ap\b|[Pp]lan\b|[Ll]ogo|[Dd]iagram"
+NOTICES = (
+    r"発車標|案内|時刻表|運賃表|乗車券|切符|入場券|駅名標|トイレ|[Tt]icket|[Tt]oilet|[Tt]imetable|"
+    r"[Ss]ign(board)?s?\b|[Nn]ame[ _-]?board|[Dd]eparture board"
+)
+OFF_TOPIC_SUBCATEGORY = re.compile(r"[Hh]istory|[Tt]rains?\b|[Rr]olling stock|[Ff]ormer|\b1\d{3}s?\b|[Mm]aps?\b")
+OTHER_COMPANIES = (
+    r"阪神|阪急|近鉄|南海|京阪|京急|京王|小田急|東急|西武|東武|名鉄|メトロ|地下鉄|市営|都営|"
+    r"Hanshin|Hankyu|Kintetsu|Nankai|Keihan|Keikyu|Keio|Odakyu|Tokyu|Seibu|Tobu|Meitetsu|Metro\b|Subway"
+)
+MACHINES = r"精算機|券売機|自動改札機|[Mm]achine"
 VEHICLES = r"\d\s*(系|形|[Ss]eries)|\b[EDM]C\d|\bEMU\b|\bDMU\b"
 
 
@@ -21,8 +31,8 @@ class Kind:
     skip: re.Pattern
 
 
-STATION = Kind(4, re.compile(f"{DRAWINGS}|{VEHICLES}"))
-PLACE = Kind(5, re.compile(DRAWINGS))
+STATION = Kind(4, re.compile(f"{DRAWINGS}|{NOTICES}|{VEHICLES}|{OTHER_COMPANIES}|{MACHINES}"))
+PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}"))
 
 
 def usable(candidate: dict, kind: Kind) -> bool:
@@ -48,13 +58,33 @@ def ordered(first: str | None, candidates: list[dict]) -> list[str]:
 
 def shortlist(owner: dict, files: list[dict], kind: Kind) -> list[str]:
     good = [item for item in files if usable(item, kind)]
-    return ordered(owner.get("photo"), good)[: kind.count + SPARES]
+    unique = list({item["file"]: item for item in reversed(good)}.values())[::-1]
+    return ordered(owner.get("photo"), unique)[: kind.count + SPARES]
 
 
-def listed(categories: list[str], request, workers: int) -> dict[str, list[dict]]:
+def listed(categories: list[str], request, workers: int) -> dict[str, dict]:
     unique = sorted(set(categories))
     with concurrent.futures.ThreadPoolExecutor(workers) as pool:
-        return dict(zip(unique, pool.map(lambda name: commons.category_files(name, request), unique), strict=True))
+        answers = pool.map(lambda name: commons.category_members(name, request), unique)
+        return dict(zip(unique, answers, strict=True))
+
+
+def subcategories(category: str, found: dict) -> list[str]:
+    near = [name for name in found["subcats"] if category.casefold() in name.casefold()]
+    return [name for name in near if not OFF_TOPIC_SUBCATEGORY.search(name)][:SUBCATEGORIES]
+
+
+def short(category: str, found: dict, kind: Kind) -> bool:
+    return sum(usable(item, kind) for item in found["files"]) < kind.count
+
+
+def with_subcategories(listing: dict[str, dict], kind: Kind, request, workers: int) -> dict[str, list[dict]]:
+    wanted = {name: subcategories(name, found) for name, found in listing.items() if short(name, found, kind)}
+    deeper = listed([sub for subs in wanted.values() for sub in subs], request, workers)
+    files = {name: list(found["files"]) for name, found in listing.items()}
+    for name, subs in wanted.items():
+        files[name] += [item for sub in subs for item in deeper[sub]["files"]]
+    return files
 
 
 def rows(owner_id: str, files: list[str], found: dict[str, dict], count: int) -> list[dict]:
@@ -62,10 +92,27 @@ def rows(owner_id: str, files: list[str], found: dict[str, dict], count: int) ->
     return [{**photo, "owner_id": owner_id, "position": index} for index, photo in enumerate(kept)]
 
 
-def collect(owners: list[dict], kind: Kind, request=request_json, workers: int = WORKERS) -> list[dict]:
-    files = listed([owner["commons_category"] for owner in owners if owner.get("commons_category")], request, workers)
-    picks = {
-        owner["id"]: shortlist(owner, files.get(owner.get("commons_category") or "", []), kind) for owner in owners
-    }
+def previous_files(previous: list[dict]) -> dict[str, list[str]]:
+    found: dict[str, list[tuple[int, str]]] = {}
+    for row in previous:
+        found.setdefault(row["owner_id"], []).append((row["position"], row["file"]))
+    return {owner: [name for _, name in sorted(rows)] for owner, rows in found.items()}
+
+
+def settled(owner: dict, files: list[str], kind: Kind) -> bool:
+    return len(files) >= kind.count and files[0] == (owner.get("photo") or files[0])
+
+
+def collect(
+    owners: list[dict], kind: Kind, request=None, previous: list[dict] = (), workers: int = WORKERS
+) -> list[dict]:
+    request = request or commons.throttled
+    before = previous_files(list(previous))
+    kept = {owner["id"]: before[owner["id"]] for owner in owners if settled(owner, before.get(owner["id"], []), kind)}
+    fresh = [owner for owner in owners if owner["id"] not in kept]
+    listing = listed([owner["commons_category"] for owner in fresh if owner.get("commons_category")], request, workers)
+    files = with_subcategories(listing, kind, request, workers)
+    picks = {owner["id"]: shortlist(owner, files.get(owner.get("commons_category") or "", []), kind) for owner in fresh}
+    picks |= kept
     found = commons.fetch_photos([name for names in picks.values() for name in names], request, workers)
     return [row for owner in owners for row in rows(owner["id"], picks[owner["id"]], found, kind.count)]

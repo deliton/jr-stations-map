@@ -57,10 +57,12 @@ def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
     return rows
 
 
-def station_photos(stations: list[dict], request) -> list[dict]:
+def station_photos(stations: list[dict], request=None, previous: list[dict] = ()) -> list[dict]:
     hidden = [station for station in stations if not is_shown(station)]
-    found = commons.fetch_photos([station["photo"] for station in hidden if station["photo"]], request)
-    shown = gallery.collect([station for station in stations if is_shown(station)], gallery.STATION, request)
+    found = commons.fetch_photos(
+        [station["photo"] for station in hidden if station["photo"]], request or commons.throttled
+    )
+    shown = gallery.collect([station for station in stations if is_shown(station)], gallery.STATION, request, previous)
     by_owner: dict[str, list[dict]] = {}
     for row in photo_rows(hidden, found) + shown:
         by_owner.setdefault(row["owner_id"], []).append(row)
@@ -94,9 +96,9 @@ def place_counts(stations: list[dict], links: list[dict]) -> dict[str, int]:
     return {"shown_with_places": sum(1 for s in stations if is_shown(s) and s["id"] in linked)}
 
 
-def with_places(new: dict, request) -> dict:
+def with_places(new: dict, request, previous: list[dict]) -> dict:
     shown = [station for station in new["stations"] if is_shown(station)]
-    return new | places.collect(shown, new["lines"], request or request_json)
+    return new | places.collect(shown, new["lines"], request, previous)
 
 
 def coverage(new: dict) -> dict[str, dict[str, int]]:
@@ -119,7 +121,10 @@ def with_place(stations: list[dict], admin_rows: list[dict]) -> list[dict]:
     return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
 
 
-def collect(sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = ()) -> dict:
+def collect(
+    sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = (), previous: dict | None = None
+) -> dict:
+    previous = previous or {}
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
@@ -136,7 +141,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
     raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
-    photos = station_photos(stations, request or request_json)
+    photos = station_photos(stations, request, previous.get("photos", []))
     new = {"operators": operators, "stations": stations, "photos": photos, **raw}
     known = {s["id"] for s in stations}
     moved = history.redirects(popular.endpoints(definitions) - known, request or request_json)
@@ -147,7 +152,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     found = transfers.other_lines(stations, list(others), new["interchanges"])
     new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
-    new = with_places(new, request)
+    new = with_places(new, request, previous.get("place_photos", []))
     new["coverage"] = coverage(new)
     return new
 
@@ -224,8 +229,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-loss", type=float, default=history.MAX_LOSS)
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
-    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=mlit.jr_stations(content))
-    old = dataset.load(args.data)["stations"]
+    loaded = dataset.load(args.data)
+    sections, others, features = mlit.jr_sections(content), mlit.other_stations(content), mlit.jr_stations(content)
+    new = collect(sections, others, features=features, previous=loaded)
+    old = loaded["stations"]
     new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)

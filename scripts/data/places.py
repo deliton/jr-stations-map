@@ -179,10 +179,10 @@ def kept(place: dict) -> dict:
     return {key: item for key, item in place.items() if key not in ("photo", "commons_category", "sitelinks")}
 
 
-def collect(shown: list[dict], lines: list[dict], request=request_json) -> dict[str, list[dict]]:
-    candidates = fetch(request)
+def collect(shown: list[dict], lines: list[dict], request=None, previous: list[dict] = ()) -> dict[str, list[dict]]:
+    candidates = fetch(request or request_json)
     links = nearby.link(shown, lines, candidates)
     linked = {row["place_id"] for row in links}
-    places = with_city([place for place in candidates if place["id"] in linked], request)
-    photos = gallery.collect(places, gallery.PLACE, request)
+    places = with_city([place for place in candidates if place["id"] in linked], request or request_json)
+    photos = gallery.collect(places, gallery.PLACE, request, previous)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}
