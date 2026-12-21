@@ -1,4 +1,3 @@
-import CoreGraphics
 import Foundation
 import Testing
 
@@ -85,67 +84,5 @@ struct LineLayoutTests {
         #expect(LineStopPosition(index: 2, count: 3).isLast)
         let single = LineStopPosition(index: 0, count: 1)
         #expect(single.isFirst && single.isLast)
-    }
-}
-
-struct LineTraceTests {
-    @Test func theNaraLineRunsOnTrackFromKyotoToNara() throws {
-        let trace = LineSample.nara.trace
-        let legs = trace.runs.flatMap(\.legs)
-        #expect(legs.count == 20)
-        #expect(!legs.contains { $0.kind == .straight })
-        #expect(legs.filter { $0.kind == .borrowed }.count == 2)
-        #expect(trace.paths.count == 1)
-        #expect(trace.stations.count == 21)
-        let stations = LineSample.naraStops.map(\.station.coordinate)
-        #expect(zip(trace.stations, stations).allSatisfy { $0.meters(to: $1) <= TraceGeometry.near })
-        #expect(trace.ends == [trace.paths[0].first, trace.paths[0].last].compactMap { $0 })
-        #expect(trace.usesShape)
-        #expect(trace.projection != nil)
-    }
-
-    @Test func theKyotoLineBorrowsTheTrackOutOfKyotoStation() {
-        let legs = LineSample.kyoto.trace.runs.flatMap(\.legs)
-        #expect(legs.first?.kind == .borrowed)
-        #expect(legs.dropFirst().allSatisfy { $0.kind == .own })
-    }
-
-    @Test func withoutAShapeTheStationsAreJoinedAndBranchesStartAtTheirJunction() {
-        let trace = LineSample.suigun.trace
-        #expect(!trace.usesShape)
-        #expect(trace.paths.count == 2)
-        let junction = LineSample.suigunStops.first { $0.station.id == LineSample.junction }?.station.coordinate
-        #expect(trace.paths[1].first == junction)
-        #expect(trace.paths[1].count == 10)
-        let main = LineSample.suigunMain.map(\.station.coordinate)
-        #expect(trace.ends == [main[0], main[main.count - 1]])
-    }
-
-    @Test func aLineWithoutStopsOrShapeHasNothingToDraw() {
-        let trace = LineTrace.plan(LineProfile(line: LineSample.naraLine, stops: []), own: []) { _, _ in [] }
-        #expect(trace == LineTrace())
-        #expect(trace.paths.isEmpty && trace.stations.isEmpty && trace.ends.isEmpty)
-        #expect(!trace.usesShape)
-        #expect(trace.projection == nil)
-    }
-
-    @Test func theProjectionFitsTheLineInsideTheInset() throws {
-        let points = [Coordinate(latitude: 35, longitude: 135), Coordinate(latitude: 36, longitude: 136)]
-        let projection = try #require(TraceProjection(points))
-        let size = CGSize(width: 300, height: 200)
-        let southWest = projection.point(points[0], in: size, inset: 10)
-        let northEast = projection.point(points[1], in: size, inset: 10)
-        #expect(abs(southWest.y - 190) < 0.001)
-        #expect(abs(northEast.y - 10) < 0.001)
-        #expect(northEast.x > southWest.x)
-        #expect(abs((southWest.x + northEast.x) / 2 - 150) < 0.001)
-    }
-
-    @Test func aSinglePointSitsInTheMiddle() throws {
-        let point = Coordinate(latitude: 35, longitude: 135)
-        let projection = try #require(TraceProjection([point]))
-        let placed = projection.point(point, in: CGSize(width: 100, height: 50), inset: 0)
-        #expect(abs(placed.x - 50) < 0.001)
-        #expect(abs(placed.y - 25) < 0.001)
     }
 }

@@ -1,3 +1,4 @@
+import CoreGraphics
 import Foundation
 import Testing
 
@@ -48,7 +49,7 @@ struct LineProfileTests {
         let nara = try #require(profile.stops.last?.station.coordinate)
         let end = try #require(profile.trace.paths.first?.last)
         #expect(end.meters(to: nara) <= TraceGeometry.near)
-        #expect(profile.trace.ends.last == end)
+        #expect(profile.trace.ends.last?.point == end)
     }
 
     @Test func theYamanoteLineAndTheOsakaLoopGoTheShortWayRound() async throws {
@@ -58,6 +59,8 @@ struct LineProfileTests {
             let legs = profile.trace.runs.flatMap(\.legs)
             #expect(!legs.contains { $0.kind == .straight })
             #expect(legs.allSatisfy { Self.ratio(of: $0) < 3 })
+            #expect(profile.trace.runs.first?.closing != nil)
+            #expect(profile.trace.ends.count == 1)
         }
     }
 
@@ -67,21 +70,62 @@ struct LineProfileTests {
         let ids = try database.rows("SELECT id FROM line ORDER BY id") { $0.text(0) }
         #expect(ids.count > 200)
         var straight = 0
+        var loops: Set<String> = []
         for id in ids {
             let profile = try #require(try await library.line(id: id))
             let runs = TracePlanner.stationRuns(of: profile)
             #expect(profile.trace.runs.count == runs.count)
+            #expect(Self.isReadable(profile.trace))
+            if profile.trace.runs.contains(where: { $0.closing != nil }) {
+                loops.insert(id)
+            }
             for (run, stations) in zip(profile.trace.runs, runs) {
                 #expect(Self.dots(of: run, sitOn: stations))
                 #expect(run.legs.allSatisfy { Self.ratio(of: $0) < 4 })
                 straight += run.legs.filter { $0.kind == .straight }.count
             }
         }
-        #expect(straight < 25)
+        #expect(straight < 15)
+        #expect(loops == [Self.yamanote, Self.osakaLoop])
     }
 
     static let yamanote = "Q693036-jr-east"
     static let osakaLoop = "Q1142127-jr-west"
+
+    static func isReadable(_ trace: LineTrace) -> Bool {
+        guard let area = trace.area else { return false }
+        let frame = TraceFrame(area: area, width: 361)
+        let sketch = TraceSketch(trace: trace, frame: frame)
+        let card = CGRect(origin: .zero, size: frame.size)
+        let main = sketch.marks.filter(\.isMain)
+        return !main.isEmpty && sketch.paths.allSatisfy { $0.allSatisfy(card.contains) }
+    }
+
+    @Test func theOtherLinesAroundAreDrawnBehind() async throws {
+        let library = try StationLibrary.bundled()
+        let nara = try #require(try await library.line(id: StationLibraryTests.naraLine))
+        let area = try #require(nara.trace.area)
+        let visible = TraceFrame(area: area, width: StationLibrary.widestCard).visible.grown(by: 0.25)
+        let everything = try await library.shapes(zoom: StationLibrary.traceZoom)
+        #expect(nara.trace.nearby.count > 5 && nara.trace.nearby.count < everything.count / 2)
+        #expect(nara.trace.nearby.compactMap { TraceArea($0) }.allSatisfy { $0.meets(visible) })
+        #expect(try await library.network(around: LineTrace(), besides: "").isEmpty)
+    }
+
+    @Test func aLongLineUsesTheCoarseShapesOfTheOthers() async throws {
+        let library = try StationLibrary.bundled()
+        let sanin = try #require(try await library.line(id: "Q1135170-jr-west"))
+        let coarse = Set(try await library.shapes(zoom: 0).map(\.points))
+        #expect(!sanin.trace.nearby.isEmpty)
+        #expect(sanin.trace.nearby.allSatisfy(coarse.contains))
+    }
+
+    @Test func scatteredBranchesLeaveFromTheNearestStation() async throws {
+        let profile = try #require(try await StationLibrary.bundled().line(id: "Q1070027-jr-east"))
+        let runs = TracePlanner.stationRuns(of: profile).dropFirst().map { $0.map(\.name.japanese) }
+        #expect(runs == [["成田駅", "酒々井駅"], ["成田駅", "空港第2ビル駅"], ["酒々井駅", "佐倉駅"], ["空港第2ビル駅", "成田空港駅"]])
+        #expect(profile.trace.ends.map(\.station.name.japanese) == ["我孫子駅", "松岸駅", "佐倉駅", "成田空港駅"])
+    }
 
     static func ratio(of leg: TraceLeg) -> Double {
         let straight = leg.points[0].meters(to: leg.points[leg.points.count - 1])
@@ -90,7 +134,8 @@ struct LineProfileTests {
 
     static func dots(of run: TraceRun, sitOn stations: [StationSummary]) -> Bool {
         let near = zip(run.dots, stations).allSatisfy { $0.meters(to: $1.coordinate) <= TraceGeometry.near + 1 }
-        let ends = run.legs.isEmpty || (run.points.first == run.dots.first && run.points.last == run.dots.last)
+        let last = run.closing == nil ? run.dots.last : run.closing?.points.last
+        let ends = run.legs.isEmpty || (run.points.first == run.dots.first && run.points.last == last)
         return near && run.dots.count == stations.count && ends
     }
 

@@ -13,16 +13,23 @@ struct TraceLeg: Hashable {
 }
 
 struct TraceRun: Hashable {
+    let stations: [StationSummary]
     let legs: [TraceLeg]
     let dots: [Coordinate]
+    var closing: TraceLeg?
 
     var points: [Coordinate] {
-        legs.flatMap(\.points)
+        (legs + [closing].compactMap { $0 }).flatMap(\.points)
     }
 }
 
 enum TracePlanner {
     typealias Borrow = (StationSummary, StationSummary) throws -> [[Coordinate]]
+
+    static let longestDetour = 2.0
+    static let loopStations = 8
+    static let mainReach = 0.5
+    static let branchReach = 1.0
 
     static func leg(
         from start: StationSummary, to end: StationSummary, own: [[Coordinate]], borrow: Borrow
@@ -30,29 +37,72 @@ enum TracePlanner {
         let first = start.coordinate
         let last = end.coordinate
         if let path = TraceGeometry.span(from: first, to: last, in: own) {
-            return TraceLeg(kind: .own, points: path)
+            return track(.own, path)
         }
         let borrowed = try borrow(start, end)
         if let path = TraceGeometry.span(from: first, to: last, in: borrowed) {
-            return TraceLeg(kind: .borrowed, points: path)
+            return track(.borrowed, path)
         }
         if let path = TraceGeometry.bridge(from: first, to: last, in: own) {
-            return TraceLeg(kind: .bridged, points: path)
+            return track(.bridged, path)
+        }
+        if let path = TraceGeometry.bridge(from: first, to: last, in: own + borrowed),
+            TraceGeometry.length(path) <= longestDetour * first.meters(to: last)
+        {
+            return track(.bridged, path)
         }
         return TraceLeg(kind: .straight, points: [first, last])
     }
 
+    static func track(_ kind: TraceLegKind, _ path: [Coordinate]) -> TraceLeg {
+        TraceLeg(kind: kind, points: TraceGeometry.withoutSpikes(path))
+    }
+
     static func run(_ stations: [StationSummary], own: [[Coordinate]], borrow: Borrow) rethrows -> TraceRun {
         let legs = try zip(stations, stations.dropFirst()).map { try leg(from: $0, to: $1, own: own, borrow: borrow) }
-        guard let last = legs.last?.points.last else { return TraceRun(legs: [], dots: stations.map(\.coordinate)) }
-        return TraceRun(legs: legs, dots: legs.compactMap(\.points.first) + [last])
+        guard let last = legs.last?.points.last else {
+            return TraceRun(stations: stations, legs: [], dots: stations.map(\.coordinate))
+        }
+        var run = TraceRun(stations: stations, legs: legs, dots: legs.compactMap(\.points.first) + [last])
+        if isLoop(run), let start = stations.first, let end = stations.last {
+            run.closing = try leg(from: end, to: start, own: own, borrow: borrow)
+        }
+        return run
+    }
+
+    static func isLoop(_ run: TraceRun) -> Bool {
+        guard run.stations.count >= loopStations, let start = run.stations.first, let end = run.stations.last else {
+            return false
+        }
+        let longest = run.legs.map { TraceGeometry.length($0.points) }.reduce(0, max)
+        return start.coordinate.meters(to: end.coordinate) <= longest
     }
 
     static func stationRuns(of profile: LineProfile) -> [[StationSummary]] {
         let stations = profile.stops.map(\.station)
-        return LineLayout.groups(of: profile).map { group in
+        return LineLayout.groups(of: profile).flatMap { group in
             let junction = stations.first { $0.id == group.id }.map { [$0] } ?? []
-            return junction + group.stops.map(\.station)
+            let reach = junction.isEmpty ? mainReach : branchReach
+            return chains(junction + group.stops.map(\.station), reach: reach)
         }
+    }
+
+    static func chains(_ stations: [StationSummary], reach: Double) -> [[StationSummary]] {
+        var chains: [[StationSummary]] = []
+        var placed: [StationSummary] = []
+        for station in stations {
+            let gap = { (other: StationSummary) in other.coordinate.meters(to: station.coordinate) }
+            if let previous = placed.last, let nearest = placed.min(by: { gap($0) < gap($1) }) {
+                if gap(nearest) < gap(previous) * reach {
+                    chains.append([nearest, station])
+                } else {
+                    chains[chains.count - 1].append(station)
+                }
+            } else {
+                chains.append([station])
+            }
+            placed.append(station)
+        }
+        return chains
     }
 }
