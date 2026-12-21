@@ -22,8 +22,7 @@ final class LocalizationUITests: XCTestCase {
 
     @MainActor
     private func assertHomeMap(language: String, locale: String, status: String, station: String) throws {
-        let app = XCUIApplication()
-        app.launchArguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", locale]
+        let app = AppLaunch.app(language: language, locale: locale)
         app.launch()
 
         let line = app.staticTexts["map.status"]

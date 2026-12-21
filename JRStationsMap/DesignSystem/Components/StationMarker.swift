@@ -6,7 +6,7 @@ struct StationDot: View {
     var body: some View {
         Circle()
             .fill(Color(.onColored))
-            .overlay(Circle().strokeBorder(Color(line.color), lineWidth: 4))
+            .overlay(Circle().strokeBorder(line.color, lineWidth: 4))
             .frame(width: Size.stationDot, height: Size.stationDot)
             .accessibilityHidden(true)
     }
@@ -59,7 +59,7 @@ struct InterchangeHub: View {
     }
 
     static func ringStops(for lines: [RailLine]) -> [Gradient.Stop] {
-        let colors = lines.map { Color($0.color) } + [Color(.onColored)]
+        let colors = lines.map(\.color) + [Color(.onColored)]
         let share = 1 / CGFloat(colors.count)
         return colors.enumerated().flatMap { index, color in
             [

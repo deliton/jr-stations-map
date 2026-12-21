@@ -171,14 +171,20 @@ def status(closed_on: str | None, use_state: str | None) -> str:
     return STATE_STATUS.get(use_state or "", "open")
 
 
+def display_name(label: str | None) -> str | None:
+    if not label:
+        return label
+    return transfers.QUALIFIER.sub("", label) or label
+
+
 def parse_station(binding: dict, operator_id: str) -> dict:
     lat, lon = parse_point(value(binding, "location"))
     use_state = qid(value(binding, "useState") or "") or None
     return {
         "id": qid(binding["s"]["value"]),
-        "name_ja": value(binding, "nameJa"),
+        "name_ja": display_name(value(binding, "nameJa")),
         "name_kana": value(binding, "nameKana"),
-        "name_en": value(binding, "nameEn"),
+        "name_en": display_name(value(binding, "nameEn")),
         "lat": lat,
         "lon": lon,
         "opened_on": parse_date(value(binding, "openedOn")),
@@ -215,8 +221,8 @@ def gather(per_operator: dict[str, list[dict]]) -> dict[str, dict]:
 
 
 def same_station(part: dict, whole: dict) -> bool:
-    name = transfers.base_name(whole["name_ja"])
-    return bool(name) and transfers.base_name(part["name_ja"]) == name and part["status"] in IN_SERVICE
+    name = transfers.match_name(whole["name_ja"])
+    return bool(name) and transfers.match_name(part["name_ja"]) == name and part["status"] in IN_SERVICE
 
 
 def filled_from(whole: dict, part: dict) -> dict:

@@ -296,10 +296,11 @@ def town_paths(args: argparse.Namespace) -> list[Path]:
 
 def pick_places(data_dir: Path, ids: list[str] | None) -> list[dict]:
     places = json.loads((data_dir / "places.json").read_text(encoding="utf-8"))
-    if not ids:
-        return places
-    wanted = set(ids)
-    return [place for place in places if place["id"] in wanted]
+    by_qid: dict[str, dict] = {}
+    for place in places:
+        if place.get("qid") and (not ids or place["qid"] in ids):
+            by_qid.setdefault(place["qid"], place | {"id": place["qid"]})
+    return list(by_qid.values())
 
 
 def summary(jobs: list[dict], statuses: list[str | None]) -> list[str]:

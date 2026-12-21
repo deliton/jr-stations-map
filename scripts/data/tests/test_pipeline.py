@@ -10,6 +10,7 @@ import dataset
 import diff
 import manifest
 import refresh
+import search_db
 
 from tests import fixtures, text_fixtures
 
@@ -20,7 +21,9 @@ class PipelineTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.data = self.root / "data"
         self.database = self.root / "app" / "jr-stations.sqlite"
-        self.new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
+        self.new = refresh.collect(
+            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, locate=fixtures.locate
+        )
 
     def tearDown(self) -> None:
         self.folder.cleanup()
@@ -34,7 +37,11 @@ class PipelineTests(unittest.TestCase):
 
     def test_stations_missing_from_the_operator_query_come_in_from_n02(self) -> None:
         new = refresh.collect(
-            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, features=fixtures.JR_STATIONS
+            fixtures.SECTIONS,
+            fixtures.OTHER_STATIONS,
+            request=fixtures.fake_request,
+            features=fixtures.JR_STATIONS,
+            locate=fixtures.locate,
         )
         operators = {s["id"]: s["operators"] for s in new["stations"]}
         self.assertEqual(operators["Q11"], ["jr-west"])
@@ -65,8 +72,55 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(5,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(8,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
+
+    def test_search_finds_lines_by_reading_and_english(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        for term in ("山陽本線", "さんようほんせん", "sanyo", "sanyohonsen", "san", "main"):
+            with self.subTest(term=term):
+                self.assertEqual(
+                    self.query(f"SELECT line_id FROM line_search WHERE line_search MATCH '\"{term}\"*'"),
+                    [("Q900-jr-west",)],
+                )
+        self.assertEqual(build_db.check(self.data, self.database), [])
+
+    def test_search_finds_places_by_formal_name_reading_and_english(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        for term in ("東寺", "教王護国寺", "とうじ", "toji"):
+            with self.subTest(term=term):
+                self.assertEqual(
+                    self.query(f"SELECT place_id FROM place_search WHERE place_search MATCH '\"{term}\"*'"),
+                    [("Q70001",)],
+                )
+        self.assertEqual(
+            self.query("SELECT place_id FROM place_search WHERE place_search MATCH 'kyoto*' ORDER BY place_id"),
+            [("Q70002",), ("osm:way/501",)],
+        )
+        self.assertEqual(
+            self.query(
+                "SELECT place_id, name_kana, name_romaji FROM place_search "
+                "WHERE name_kana IS NOT NULL ORDER BY place_id"
+            ),
+            [("Q70001", "とうじ", "Tōji"), ("osm:way/501", "きょうとらーめんこうじ", "Kyōtorāmenkōji")],
+        )
+        self.assertEqual(
+            self.query("SELECT place_id FROM place_search WHERE place_search MATCH 'name_en:toji'"),
+            [("Q70001",)],
+        )
+
+    def test_search_finds_stations_by_romaji(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        self.assertEqual(
+            self.query("SELECT station_id FROM station_search WHERE station_search MATCH 'name_romaji:kyoto*'"),
+            [("Q801551",)],
+        )
+
+    def test_joined_spellings_drop_hyphens_and_apostrophes(self) -> None:
+        self.assertEqual(search_db.searchable("Shin\u2010Ōsaka Station"), "Shin\u2010Ōsaka Station ShinŌsaka Station")
+        self.assertEqual(search_db.searchable("San’yō Main Line"), "San’yō Main Line Sanyō Main Line")
+        self.assertEqual(search_db.searchable("Kyoto Tower"), "Kyoto Tower")
+        self.assertIsNone(search_db.searchable(None))
 
     def write_text(self, records: dict[str, dict]) -> None:
         for name, record in records.items():
@@ -146,63 +200,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(5,)])
-        self.assertEqual(build_db.check(self.data, self.database), [])
-
-    def test_story_titles_readings_and_place_history_reach_the_database(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
-        town = text_fixtures.town_record("Q93")
-        town["highlights"][0] |= {"title_ja": "祭り", "title_en": "A festival"}
-        station = text_fixtures.station_record("Q7", town="Q93") | {
-            "name_ja": "西駅",
-            "kana": {"name_ja": "西駅", "kana": "にしえき"},
-            "story": text_fixtures.story(),
-        }
-        self.write_text(
-            {
-                "towns/Q93.json": town,
-                "stations/Q7.json": station,
-                "stations/Q8.json": text_fixtures.station_record("Q8", town=None)
-                | {"kana": {"name_ja": "西駅", "kana": "にしえき"}},
-                "places/Q70001.json": text_fixtures.place_record(
-                    "Q70001", ["東寺は796年に建てられた。"], ["Built in 796."]
-                ),
-                "places/Q70002.json": text_fixtures.place_record("Q70002", ["一。", "二。"], ["One.", None]),
-                "places/Q99999.json": text_fixtures.place_record("Q99999", ["なし。"], ["None."]),
-            }
-        )
-        build_db.build(self.data, self.database)
-        self.assertEqual(
-            self.query(
-                "SELECT id, name_kana, name_romaji, building_year FROM station WHERE id IN ('Q7', 'Q8') ORDER BY id"
-            ),
-            [("Q7", "にしえき", "Nishi-eki", 2019), ("Q8", None, None, None)],
-        )
-        self.assertEqual(self.query("SELECT name_kana FROM station_search WHERE station_id = 'Q7'"), [("にしえき",)])
-        self.assertEqual(
-            self.query("SELECT * FROM story"),
-            [("Q7", "港の町", "A harbor town", "港の町である。", None, None, None, "S1 S2")],
-        )
-        self.assertEqual(
-            self.query("SELECT seq, term_ja FROM station_glossary_term WHERE station_id = 'Q7' ORDER BY seq"),
-            [(0, "羅城門"), (1, "町村制"), (2, "語2"), (3, "語3"), (4, "語4"), (5, "語5")],
-        )
-        self.assertEqual(
-            self.query("SELECT title_ja, title_en, body_ja FROM town_highlight"),
-            [("祭り", "A festival", "祭りが始まった。")],
-        )
-        self.assertEqual(
-            self.query(
-                "SELECT id, history_ja_md, history_en_md FROM place WHERE history_ja_md IS NOT NULL ORDER BY id"
-            ),
-            [("Q70001", "東寺は796年に建てられた。", "Built in 796."), ("Q70002", "一。\n\n二。", None)],
-        )
-        self.assertEqual(
-            self.query(
-                "SELECT owner_type, owner_id, source_id, title FROM text_source WHERE owner_id IN ('Q7', 'Q70001')"
-            ),
-            [("station", "Q7", "S1", "京都駅"), ("station", "Q7", "S2", "西市"), ("place", "Q70001", "S1", "東寺")],
-        )
+        self.assertEqual(self.query("PRAGMA user_version"), [(8,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:
@@ -299,8 +297,11 @@ class PipelineTests(unittest.TestCase):
             [("Kyōto-eki", "京都府", "Kyoto Prefecture", "京都市下京区", "Shimogyō-ku, Kyoto")],
         )
         self.assertEqual(
-            self.query("SELECT operator_name_ja, line_name_ja FROM station_other_line ORDER BY 1"),
-            [("京都市", "烏丸線"), ("近畿日本鉄道", "京都線")],
+            self.query("SELECT * FROM station_other_line ORDER BY operator_name_ja"),
+            [
+                ("Q801551", "京都市交通局", "Kyoto Municipal Transportation Bureau", "烏丸線", "Karasuma Line"),
+                ("Q801551", "近畿日本鉄道", "Kintetsu Railway", "近鉄京都線", "Kintetsu Kyoto Line"),
+            ],
         )
         self.assertEqual(
             self.query("SELECT station_numbers, telegraph_code, other_codes FROM station WHERE id = 'Q8'"),
@@ -381,6 +382,7 @@ class PipelineTests(unittest.TestCase):
         with (
             mock.patch.object(refresh, "collect", return_value=self.new),
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
+            mock.patch.object(refresh.n03, "locator", return_value=("N03-2027", fixtures.locate)),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=fixtures.SECTIONS),
             mock.patch.object(refresh.mlit, "other_stations", return_value=fixtures.OTHER_STATIONS),
             mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),

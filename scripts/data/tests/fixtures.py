@@ -158,6 +158,7 @@ LINE_ITEM = {
     "line": entity(LINE),
     "nameJa": {"value": "山陽本線"},
     "nameEn": {"value": "San'yō Main Line"},
+    "nameKana": {"value": "さんようほんせん"},
     "operators": {"value": ENTITY_PREFIX + "Q103|" + ENTITY_PREFIX + "Q55"},
     "color": {"value": "0072BC"},
     "types": {"value": ENTITY_PREFIX + "Q728937"},
@@ -183,6 +184,29 @@ ADMIN = [
     {"s": entity("Q7"), "a1Ja": {"value": "向日市"}, "a2Ja": {"value": "京都府"}},
     place_fixtures.PLACE_ADMIN,
 ]
+
+AREAS = [
+    {
+        "station": "Q801551",
+        "code": "26106",
+        "prefecture_ja": "京都府",
+        "municipality_ja": "京都市",
+        "ward_ja": "下京区",
+    },
+    {"station": "Q7", "code": "26208", "prefecture_ja": "京都府", "municipality_ja": "向日市", "ward_ja": None},
+]
+
+AREA_NAMES = [
+    {"code": {"value": "260002"}, "ja": {"value": "京都府"}, "en": {"value": "Kyoto Prefecture"}},
+    {"code": {"value": "261009"}, "ja": {"value": "京都市"}, "en": {"value": "Kyoto"}},
+    {"code": {"value": "261068"}, "ja": {"value": "下京区"}, "en": {"value": "Shimogyō-ku"}},
+    {"code": {"value": "262081"}, "ja": {"value": "向日市"}},
+]
+
+
+def locate(points: dict) -> list[dict]:
+    return [row for row in AREAS if row["station"] in points]
+
 
 OTHER_STATIONS = [
     {"operator": "近畿日本鉄道", "line": "京都線", "name": "京都", "point": (34.9850, 135.7590)},
@@ -242,7 +266,37 @@ def commons_pages(titles: str) -> list[dict]:
     return pages
 
 
+def catalogue_line(qid: str, names: tuple[str, str], operator: tuple[str, str], alts: str = "") -> dict:
+    return {
+        "line": {"value": ENTITY_PREFIX + qid},
+        "ja": {"value": names[0]},
+        "en": {"value": names[1]},
+        "opJa": {"value": operator[0]},
+        "opEn": {"value": operator[1]},
+        "alts": {"value": alts},
+    }
+
+
+OTHER_LINE_ITEMS = [
+    catalogue_line("Q1057349", ("近鉄京都線", "Kintetsu Kyoto Line"), ("近畿日本鉄道", "Kintetsu Railway")),
+    catalogue_line("Q762347", ("烏丸線", "Karasuma Line"), ("京都市交通局", "Kyoto Municipal Transportation Bureau")),
+    catalogue_line("Q2053737", ("阪急京都本線", "Hankyu Kyoto Main Line"), ("阪急電鉄", "Hankyu Corporation")),
+]
+
+
+def extra_answer(query: str) -> list[dict] | None:
+    if "wdt:P429" in query:
+        return AREA_NAMES
+    if "wd:Q55493" in query:
+        return []
+    if "wd:Q728937; wdt:P17" in query:
+        return OTHER_LINE_ITEMS
+    return None
+
+
 def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
+    if "overpass" in url:
+        return place_fixtures.overpass((data or {})["data"])
     if "commons" in url:
         return {
             "query": {
@@ -254,6 +308,9 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     places = place_fixtures.answer(query)
     if places is not None:
         return {"results": {"bindings": places}}
+    extra = extra_answer(query)
+    if extra is not None:
+        return {"results": {"bindings": extra}}
     if "VALUES ?name" in query:
         return {"results": {"bindings": [HIKONE, HIKONE_OHMI, FAR_HIKONE]}}
     if "VALUES ?label" in query:

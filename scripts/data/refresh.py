@@ -2,9 +2,9 @@ import argparse
 import datetime
 import os
 import sys
+import time
 from pathlib import Path
 
-import admin
 import build_db
 import commons
 import dataset
@@ -14,10 +14,14 @@ import line_rules
 import lines
 import missing
 import mlit
+import n03
+import other_names
 import places
 import popular
 import romaji
+import service
 import shapes
+import station_rules
 import transfers
 import wikidata
 import wikidata_lines
@@ -40,7 +44,8 @@ COVERAGE_FIELDS = {
 
 
 def is_shown(station: dict) -> bool:
-    return station["status"] == "open" and station["parent_id"] is None and station["lat"] is not None
+    in_service = station["status"] == "open" and not line_rules.is_signal(station) and service.is_passenger(station)
+    return in_service and station["parent_id"] is None and station["lat"] is not None
 
 
 def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
@@ -71,46 +76,81 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
     }
 
 
-def place_counts(stations: list[dict], links: list[dict]) -> dict[str, int]:
-    linked = {row["station_id"] for row in links}
-    return {"shown_with_places": sum(1 for s in stations if is_shown(s) and s["id"] in linked)}
+def place_counts(stations: list[dict], links: list[dict], categories: dict[str, str]) -> dict[str, int]:
+    shown = {s["id"] for s in stations if is_shown(s)}
+    linked = {row["station_id"] for row in links} & shown
+    result = {"shown_with_places": len(linked)}
+    for category in ("food", "view"):
+        near = {row["station_id"] for row in links if categories[row["place_id"]] == category and not row["stops"]}
+        result[f"shown_with_{category}_walk"] = len(near & shown)
+    return result
 
 
 def with_places(new: dict, request) -> dict:
     shown = [station for station in new["stations"] if is_shown(station)]
-    return new | places.collect(shown, new["lines"], request or request_json)
+    return new | places.collect(shown, new["lines"], request)
 
 
 def coverage(new: dict) -> dict[str, dict[str, int]]:
     with_photo = {p["owner_id"] for p in new["photos"]}
     with_others = {row["station"] for row in new["other_lines"]}
     shaped = {shape["line"] for shape in new["line_shapes"]}
+    categories = {place["id"]: place["category"] for place in new["places"]}
     result = {}
     for operator in [o["id"] for o in new["operators"]] + ["all"]:
         own = [line for line in new["lines"] if operator in ("all", line["operator"])]
         on_line = {row["station"] for line in own for row in line["stations"]}
         stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
         result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped)
-        result[operator] |= place_counts(stations, new["station_places"])
+        result[operator] |= place_counts(stations, new["station_places"], categories)
     return result
 
 
-def with_place(stations: list[dict], admin_rows: list[dict]) -> list[dict]:
-    places = admin.by_station(admin_rows)
+def with_place(stations: list[dict], admin_rows: list[dict], names: dict[str, list[dict]]) -> list[dict]:
+    places = n03.by_station(admin_rows, names)
     empty = {"prefecture_ja": None, "prefecture_en": None, "city_ja": None, "city_en": None}
     return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
 
 
-def collect(sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = ()) -> dict:
+def timed(locate: n03.Locate, clock=time.monotonic) -> n03.Locate:
+    def run(points: dict[str, tuple[float, float]]) -> list[dict]:
+        start = clock()
+        rows = locate(points)
+        print(
+            f"::notice title=MLIT N03::{len(rows)} of {len(points)} stations placed in {clock() - start:.0f} s",
+            flush=True,
+        )
+        return rows
+
+    return run
+
+
+def located(stations: list[dict], locate: n03.Locate | None) -> list[dict]:
+    points = {s["id"]: (s["lat"], s["lon"]) for s in stations if s["lat"] is not None}
+    return locate(points) if locate else []
+
+
+def collect(
+    sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = (), locate=None
+) -> dict:
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
-    stations = missing.add(stations, list(features), set(qids.values()), request or request_json)
+    fixes = station_rules.load()
+    stations = station_rules.with_closures(
+        missing.add(stations, list(features), set(qids.values()), request or request_json), fixes["closed"]
+    )
+    stations = service.mark(stations, list(features), request or request_json)
     definitions = popular.load()
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
-    raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
-    stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
+    known = {s["id"] for s in stations}
+    codes = station_rules.without_numbers(raw["codes"], fixes["wrong_numbers"])
+    raw["codes"] = station_rules.with_numbers(codes, fixes["numbers"], known)
+    raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
+    raw["admin"] = located(stations, locate)
+    names = n03.fetch_names(request or request_json) if raw["admin"] else {}
+    stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"], names)
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
     known = {s["id"] for s in stations}
@@ -120,7 +160,8 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
-    new["other_lines"] = transfers.other_lines(stations, list(others))
+    found = transfers.other_lines(stations, list(others), new["interchanges"])
+    new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
     new = with_places(new, request)
     new["coverage"] = coverage(new)
     return new
@@ -129,8 +170,10 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
 def save(data_dir: Path, new: dict, today: str, edition: str) -> None:
     for name in (*dataset.TABLES, "coverage"):
         dataset.write(data_dir, name, new[name])
-    sources = ["wikidata", "wikimedia-commons", "mlit-n02"]
-    dataset.write(data_dir, "meta", {"fetched_on": today, "sources": sources, "mlit_edition": edition})
+    sources = ["wikidata", "wikimedia-commons", "mlit-n02", "mlit-n03", "openstreetmap"]
+    meta = {"fetched_on": today, "sources": sources, "mlit_edition": edition}
+    meta["mlit_areas_edition"] = new.get("areas_edition")
+    dataset.write(data_dir, "meta", meta)
 
 
 def notices(coverage_counts: dict[str, dict[str, int]]) -> list[str]:
@@ -150,7 +193,8 @@ def pr_body(report: str, today: str) -> str:
             "",
             "## After",
             "",
-            f"`data/` and the bundled database hold the Wikidata, Commons and MLIT N02 snapshot of {today}.",
+            "`data/` and the bundled database hold the Wikidata, Commons, MLIT N02, MLIT N03 and OpenStreetMap "
+            f"snapshot of {today}.",
             "",
             "## How",
             "",
@@ -198,9 +242,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-loss", type=float, default=history.MAX_LOSS)
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
-    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=mlit.jr_stations(content))
+    areas, locate = n03.locator(int(args.today[:4]))
+    features = mlit.jr_stations(content)
+    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=features, locate=timed(locate))
     old = dataset.load(args.data)["stations"]
     new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
+    new["areas_edition"] = areas
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")

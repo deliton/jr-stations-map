@@ -1,6 +1,8 @@
 import admin
 import commons
 import nearby
+import osm
+import place_rules
 from web import request_json
 from wikidata import parse_point, photo_file, qid, run_query, sort_key, value
 
@@ -18,8 +20,13 @@ HERITAGE = {
     "world_heritage": ("World Heritage Site", "part of UNESCO World Heritage Site"),
     "national_treasure": ("National Treasure of Japan",),
 }
+GROUPINGS = ("religious school", "decad")
+STRUCTURES = "group of structures or buildings"
 JAPAN = "Q17"
-LABELS = sorted({label for names in (*CATEGORIES.values(), *EXCLUDED.values(), *HERITAGE.values()) for label in names})
+LABELS = sorted(
+    {label for names in (*CATEGORIES.values(), *EXCLUDED.values(), *HERITAGE.values()) for label in names}
+    | {*GROUPINGS, STRUCTURES}
+)
 YEAR_PRECISION = 9
 
 
@@ -67,12 +74,30 @@ def excluded_filter(excluded: list[str]) -> str:
     return f"FILTER NOT EXISTS {{ VALUES ?excluded {{ {values} }} ?class wdt:P279* ?excluded }}"
 
 
-def places_query(roots: list[str], heritage: dict[str, list[str]], excluded: list[str]) -> str:
+def grouping_filter(groupings: list[str]) -> str:
+    if not groupings:
+        return ""
+    values = ", ".join(f"wd:{item}" for item in groupings)
+    return f"FILTER NOT EXISTS {{ ?p wdt:P31 ?grouping . FILTER(?grouping IN ({values})) }}"
+
+
+def structure_parts(structures: str | None) -> str:
+    if structures is None:
+        return ""
+    return f"OPTIONAL {{ ?p wdt:P31 wd:{structures} . {{ ?p wdt:P527 ?part }} UNION {{ ?part wdt:P361 ?p }} }}"
+
+
+def places_query(
+    roots: list[str], heritage: dict[str, list[str]], excluded: list[str], groups: dict | None = None
+) -> str:
     values = " ".join(f"wd:{root}" for root in roots)
+    groups = groups or {}
     return f"""SELECT ?p (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?formal) AS ?formalJa)
-  (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn) (SAMPLE(?coord) AS ?location)
+  (SAMPLE(?kana) AS ?nameKana) (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn)
+  (SAMPLE(?coord) AS ?location) (SAMPLE(?site) AS ?website)
   (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo)
   (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage) (COUNT(?treasure) AS ?nationalTreasure)
+  (GROUP_CONCAT(DISTINCT STRAFTER(STR(?part), "entity/"); separator=" ") AS ?parts)
 WHERE {{
   hint:Query hint:optimizer "None" .
   VALUES ?root {{ {values} }}
@@ -86,8 +111,10 @@ WHERE {{
            schema:isPartOf <https://ja.wikipedia.org/> .
   ?p rdfs:label ?ja . FILTER(LANG(?ja) = "ja")
   FILTER NOT EXISTS {{ ?p wdt:P576|wdt:P3999 ?gone }}
+  {grouping_filter(groups.get("groupings", []))}
   OPTIONAL {{ ?p rdfs:label ?en . FILTER(LANG(?en) = "en") }}
   OPTIONAL {{ ?p wdt:P1448 ?formal . FILTER(LANG(?formal) = "ja") }}
+  OPTIONAL {{ ?p wdt:P1814 ?kana }}
   OPTIONAL {{ ?p schema:description ?descJa . FILTER(LANG(?descJa) = "ja") }}
   OPTIONAL {{ ?p schema:description ?descEn . FILTER(LANG(?descEn) = "en") }}
   OPTIONAL {{
@@ -98,6 +125,8 @@ WHERE {{
   }}
   OPTIONAL {{ ?p p:P2048/psn:P2048/wikibase:quantityAmount ?height }}
   OPTIONAL {{ ?p wdt:P18 ?image }}
+  OPTIONAL {{ ?p wdt:P856 ?site }}
+  {structure_parts(groups.get("structures"))}
   {heritage_filter("world", heritage["world_heritage"], heritage["world_heritage"][:1])}
   {heritage_filter("treasure", heritage["national_treasure"], [])}
 }}
@@ -127,22 +156,33 @@ def parse_place(binding: dict, category: str) -> dict:
         "name_ja": name_ja,
         "name_en": value(binding, "nameEn"),
         "name_formal_ja": formal if formal != name_ja else None,
+        "name_kana": value(binding, "nameKana"),
         "lat": lat,
         "lon": lon,
         "founded": str(int(founded)) if founded is not None else None,
+        "founded_source": None,
         "height_m": round(height, 1) if height is not None else None,
         "heritage": heritage_mark(binding),
         "summary_ja": value(binding, "summaryJa"),
         "summary_en": value(binding, "summaryEn"),
         "photo": photo_file(value(binding, "photo")),
         "sitelinks": int(number(binding, "sitelinks") or 0),
+        "website": osm.web_address(value(binding, "website")),
+        "parts": (value(binding, "parts") or "").split(),
+        "source": "wikidata",
+        "osm_id": None,
+        "qid": qid(binding["p"]["value"]),
     }
+
+
+def groups_of(classes: dict[str, str]) -> dict:
+    return {"groupings": [classes[name] for name in GROUPINGS], "structures": classes[STRUCTURES]}
 
 
 def category_places(category: str, classes: dict[str, str], heritage: dict[str, list[str]], request) -> list[dict]:
     roots = [classes[name] for name in CATEGORIES[category]]
     excluded = [classes[name] for name in EXCLUDED.get(category, ())]
-    query = places_query(roots, heritage, excluded)
+    query = places_query(roots, heritage, excluded, groups_of(classes))
     found = [parse_place(binding, category) for binding in run_query(query, request)]
     found = [place for place in found if place["lat"] is not None]
     if not found:
@@ -157,29 +197,35 @@ def fetch(request=request_json) -> list[dict]:
     for category in CATEGORIES:
         for place in category_places(category, classes, heritage, request):
             found.setdefault(place["id"], place)
-    return [found[key] for key in sorted(found, key=sort_key)]
+    return [found[key] for key in sorted(found, key=sort_key) if not set(found[key]["parts"]) & found.keys()]
 
 
 def with_city(places: list[dict], request=request_json) -> list[dict]:
-    cities = admin.by_station(admin.fetch({place["id"] for place in places}, request))
+    cities = admin.by_station(admin.fetch({place["qid"] for place in places if place["qid"]}, request))
     empty = {"city_ja": None, "city_en": None}
     result = []
     for place in places:
-        found = cities.get(place["id"], empty)
+        found = cities.get(place["qid"], empty)
         result.append({**place, "city_ja": found["city_ja"], "city_en": found["city_en"]})
     return result
 
 
 def kept(place: dict) -> dict:
-    return {key: item for key, item in place.items() if key not in ("photo", "sitelinks")}
+    return {key: item for key, item in place.items() if key not in ("photo", "sitelinks", "parts")}
 
 
-def collect(shown: list[dict], lines: list[dict], request=request_json) -> dict[str, list[dict]]:
-    candidates = fetch(request)
+def candidates_of(request, osm_request) -> list[dict]:
+    found = place_rules.apply(fetch(request), place_rules.load())
+    return found + osm.places(found, osm_request)
+
+
+def collect(shown: list[dict], lines: list[dict], request=None) -> dict[str, list[dict]]:
+    wikidata_request = request or request_json
+    candidates = candidates_of(wikidata_request, request)
     links = nearby.link(shown, lines, candidates)
     linked = {row["place_id"] for row in links}
-    places = with_city([place for place in candidates if place["id"] in linked], request)
-    found = commons.fetch_photos([place["photo"] for place in places if place["photo"]], request=request)
+    places = with_city([place for place in candidates if place["id"] in linked], wikidata_request)
+    found = commons.fetch_photos([place["photo"] for place in places if place["photo"]], request=wikidata_request)
     photos = [
         {**found[place["photo"]], "owner_id": place["id"], "position": 0} for place in places if place["photo"] in found
     ]

@@ -3,6 +3,7 @@ import sqlite3
 from pathlib import Path
 
 import romaji
+import search_db
 
 TOWN_COLUMNS = ("id", "name_ja", "name_en", "source_url", "history_url", "revision", "license")
 SOURCE_COLUMNS = (
@@ -215,21 +216,17 @@ def fill_names(connection: sqlite3.Connection, stations: list[dict]) -> None:
         f"UPDATE station SET name_kana = ?, name_romaji = ? WHERE id = ? AND name_ja = ? AND {blank}", rows
     )
     connection.executemany(
-        f"UPDATE station_search SET name_kana = (SELECT name_kana FROM station WHERE id = ?1) "
-        f"WHERE station_id = ?1 AND {blank}",
-        [(row[2],) for row in rows],
+        f"UPDATE station_search SET name_kana = ?1, name_romaji = ?2 WHERE station_id = ?3 AND {blank} "
+        "AND EXISTS (SELECT 1 FROM station WHERE id = ?3 AND name_kana = ?1)",
+        [(kana, search_db.searchable(romanized), station_id) for kana, romanized, station_id, _ in rows],
     )
     connection.executemany(
         "UPDATE station SET building_year = ? WHERE id = ? AND building_year IS NULL", building_rows(stations)
     )
 
 
-def place_rows(places: list[dict], known: set[str]) -> list[tuple]:
-    return [
-        (history_markdown(place, "ja"), history_markdown(place, "en"), place["place_id"])
-        for place in places
-        if place["place_id"] in known and place["history"]
-    ]
+def place_rows(places: list[dict]) -> list[tuple]:
+    return [(history_markdown(place, "ja"), history_markdown(place, "en"), place["place_id"]) for place in places]
 
 
 def history_markdown(place: dict, key: str) -> str | None:
@@ -238,11 +235,12 @@ def history_markdown(place: dict, key: str) -> str | None:
 
 
 def fill_places(connection: sqlite3.Connection, data_dir: Path, notices: Notices) -> None:
-    known = {row[0] for row in connection.execute("SELECT id FROM place")}
-    places = [place for place in text_records(data_dir, "places") if place["place_id"] in known and place["history"]]
-    connection.executemany(
-        "UPDATE place SET history_ja_md = ?, history_en_md = ? WHERE id = ?", place_rows(places, known)
-    )
+    ids: dict[str, list[str]] = {}
+    for place_id, qid in connection.execute("SELECT id, qid FROM place WHERE qid IS NOT NULL"):
+        ids.setdefault(qid, []).append(place_id)
+    records = [record for record in text_records(data_dir, "places") if record["history"]]
+    places = [record | {"place_id": place_id} for record in records for place_id in ids.get(record["place_id"], [])]
+    connection.executemany("UPDATE place SET history_ja_md = ?, history_en_md = ? WHERE id = ?", place_rows(places))
     sources = [row for place in places for row in source_rows("place", place["place_id"], place, notices)]
     insert(connection, "text_source", SOURCE_COLUMNS, sources)
 

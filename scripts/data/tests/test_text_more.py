@@ -67,7 +67,12 @@ REPLIES = {
     "Q93-place-en": {"items": ["In 1889 the town of Nishi is formed under the new town system."], "romanized": []},
 }
 
-PLACES = [{"id": "Q93", "name_ja": "西市", "name_en": "Nishi"}, {"id": "Q92", "name_ja": "無名寺", "name_en": None}]
+PLACES = [
+    {"id": "Q93", "qid": "Q93", "name_ja": "西市", "name_en": "Nishi"},
+    {"id": "osm:node/1", "qid": "Q93", "name_ja": "西市", "name_en": None},
+    {"id": "Q92", "qid": "Q92", "name_ja": "無名寺", "name_en": None},
+    {"id": "osm:node/2", "qid": None, "name_ja": "食堂", "name_en": None},
+]
 
 
 def write_replies(folder: Path, replies: dict) -> None:

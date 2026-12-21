@@ -25,9 +25,11 @@ TOJI = place(
     (34.980556, 135.747778),
     nameEn="Tō-ji",
     formalJa="教王護国寺",
+    nameKana="とうじ",
     summaryJa="京都市南区にある東寺真言宗の総本山",
     summaryEn="Buddhist temple in Kyoto",
     founded="796",
+    website="https://toji.or.jp/",
     photo="http://commons.wikimedia.org/wiki/Special:FilePath/To-ji%20pagoda.jpg",
     sitelinks="40",
     heritage="1",
@@ -41,9 +43,11 @@ SMALL_SHRINE = place("Q70004", "小社", (34.991, 135.701), sitelinks="2")
 HOKKAIDO = place("Q70005", "北の館", (43.06, 141.35), sitelinks="50")
 SAME_NAME = place("Q70006", "同名寺", (34.9855, 135.7585), formalJa="同名寺", sitelinks="1")
 NO_COORDINATES = {"p": entity("Q70007"), "nameJa": {"value": "場所不明"}, "sitelinks": {"value": "3"}}
+TEMPLE_GROUP = place("Q70008", "東寺周辺の建造物", (34.9806, 135.7478), parts="Q70001 Q99999", sitelinks="30")
+BUILDINGS_ALONE = place("Q70009", "単独の社殿群", (34.9856, 135.7589), parts="Q99998", sitelinks="1")
 
 PLACES = {
-    "Buddhist temple": [TOJI, FAR_TEMPLE, SAME_NAME, NO_COORDINATES],
+    "Buddhist temple": [TOJI, FAR_TEMPLE, SAME_NAME, NO_COORDINATES, TEMPLE_GROUP, BUILDINGS_ALONE],
     "Shinto shrine": [SMALL_SHRINE],
     "observation tower": [KYOTO_TOWER],
     "museum": [TOJI, HOKKAIDO],
@@ -77,3 +81,58 @@ def answer(query: str) -> list[dict] | None:
     if "hint:Query hint:optimizer" in query:
         return place_bindings(query)
     return None
+
+
+RAMEN_ALLEY = {
+    "type": "way",
+    "id": 501,
+    "center": {"lat": 34.98535, "lon": 135.75855},
+    "tags": {
+        "amenity": "food_court",
+        "name": "京都拉麺小路",
+        "name:en": "Kyoto Ramen Koji",
+        "name:ja-Hira": "きょうとらーめんこうじ",
+        "website": "https://www.kyoto-ramen-koji.com/",
+    },
+}
+TOWER_DECK = {
+    "type": "node",
+    "id": 502,
+    "lat": 34.98752,
+    "lon": 135.75948,
+    "tags": {"tourism": "viewpoint", "name": "京都タワー展望室"},
+}
+RIVER_VIEW = {
+    "type": "node",
+    "id": 503,
+    "lat": 34.9862,
+    "lon": 135.7601,
+    "tags": {
+        "tourism": "viewpoint",
+        "name": "鴨川の眺め",
+        "website": "not a web address",
+        "wikimedia_commons": "Category:Kamo River",
+    },
+}
+NAMELESS_VIEW = {"type": "node", "id": 504, "lat": 34.9861, "lon": 135.7590, "tags": {"tourism": "viewpoint"}}
+PLAIN_VIEW = {
+    "type": "node",
+    "id": 505,
+    "lat": 34.9861,
+    "lon": 135.7590,
+    "tags": {"tourism": "viewpoint", "name": "展望台"},
+}
+TOWER_ITEM = {
+    "type": "node",
+    "id": 506,
+    "lat": 34.98751,
+    "lon": 135.75944,
+    "tags": {"man_made": "tower", "tower:type": "observation", "name": "Kyoto Tower", "wikidata": "Q70002"},
+}
+
+OSM = {"view": [TOWER_DECK, RIVER_VIEW, NAMELESS_VIEW, PLAIN_VIEW, TOWER_ITEM], "food": [RAMEN_ALLEY]}
+
+
+def overpass(query: str) -> dict:
+    category = "food" if "food_court" in query else "view"
+    return {"elements": OSM[category]}

@@ -59,7 +59,7 @@ struct StationMapTests {
 
     @Test func hostedMapLoadsStationsWhenTheCameraSettles() async throws {
         let model = StationMapModel.bundled()
-        let window = try Host.show(StationMapView(model: model))
+        let window = try Host.show(StationMapView(model: model, onSelect: { _ in }, onSettle: { _ in }))
         for _ in 0..<40 where model.status == .loading {
             try await Host.settle()
         }

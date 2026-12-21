@@ -2,18 +2,20 @@ import SwiftUI
 
 struct RailLine: Identifiable, Hashable {
     let name: LocalizedText
-    let color: ColorResource
+    let color: Color
     var isShinkansen = false
 
     var id: String { name.japanese }
 
-    static let kyoto = RailLine(name: LocalizedText(japanese: "京都線", english: "Kyoto Line"), color: .lineKyoto)
-    static let biwako = RailLine(name: LocalizedText(japanese: "琵琶湖線", english: "Biwako Line"), color: .lineBiwako)
-    static let sagano = RailLine(name: LocalizedText(japanese: "嵯峨野線", english: "Sagano Line"), color: .lineSagano)
-    static let nara = RailLine(name: LocalizedText(japanese: "奈良線", english: "Nara Line"), color: .lineNara)
+    static let kyoto = RailLine(name: LocalizedText(japanese: "京都線", english: "Kyoto Line"), color: Color(.lineKyoto))
+    static let biwako = RailLine(
+        name: LocalizedText(japanese: "琵琶湖線", english: "Biwako Line"), color: Color(.lineBiwako))
+    static let sagano = RailLine(
+        name: LocalizedText(japanese: "嵯峨野線", english: "Sagano Line"), color: Color(.lineSagano))
+    static let nara = RailLine(name: LocalizedText(japanese: "奈良線", english: "Nara Line"), color: Color(.lineNara))
     static let shinkansen = RailLine(
         name: LocalizedText(japanese: "東海道新幹線", english: "Tōkaidō Shinkansen"),
-        color: .lineShinkansen, isShinkansen: true
+        color: Color(.lineShinkansen), isShinkansen: true
     )
 
     static let kyotoStation: [RailLine] = [.kyoto, .biwako, .sagano, .nara, .shinkansen]
@@ -30,7 +32,7 @@ struct LineBadge: View {
             .foregroundStyle(Color(.onColored))
             .padding(.vertical, Space.pt5)
             .padding(.horizontal, Space.pt10)
-            .background(Color(line.color), in: shape)
+            .background(line.color, in: shape)
             .overlay {
                 if line.isShinkansen && colorScheme == .dark {
                     shape.strokeBorder(Color(.chromeBorder), lineWidth: 1)
@@ -58,7 +60,7 @@ struct LineBar: View {
 
     var body: some View {
         RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
-            .fill(Color(line.color))
+            .fill(line.color)
             .frame(width: 6, height: 36)
             .accessibilityHidden(true)
     }
@@ -70,7 +72,7 @@ struct LineChip: View {
 
     var body: some View {
         RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)
-            .fill(Color(line.color))
+            .fill(line.color)
             .overlay {
                 if line.isShinkansen && colorScheme == .dark {
                     RoundedRectangle(cornerRadius: Radius.pt3, style: .continuous)

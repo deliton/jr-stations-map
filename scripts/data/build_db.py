@@ -5,12 +5,15 @@ import tempfile
 from pathlib import Path
 
 import dataset
+import line_rules
 import places_db
+import search_db
+import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 5
-SKIPPED_TABLES = ("sqlite_", "station_search")
+SCHEMA_VERSION = 8
+SKIPPED_TABLES = ("sqlite_", *search_db.TABLES)
 
 STATION_COLUMNS = (
     "id",
@@ -122,6 +125,7 @@ def line_rows(data: dict) -> list[tuple]:
             line["name_en"],
             line["kind"],
             line["color"],
+            line.get("symbol"),
             line["toward_start_ja"],
             line["toward_start_en"],
             line["toward_end_ja"],
@@ -134,14 +138,17 @@ def line_rows(data: dict) -> list[tuple]:
 
 def line_station_rows(data: dict) -> list[tuple]:
     return [
-        (line["id"], row["station"], row["seq"], row["code"], row["branch"])
+        (line["id"], row["station"], row["seq"], row["code"], row["branch"], row.get("covered_by"))
         for line in data["lines"]
         for row in line["stations"]
     ]
 
 
 def other_line_rows(data: dict) -> list[tuple]:
-    return [(row["station"], row["operator_ja"], row["line_ja"]) for row in data["other_lines"]]
+    return [
+        (row["station"], row["operator_ja"], row.get("operator_en"), row["line_ja"], row.get("line_en"))
+        for row in data["other_lines"]
+    ]
 
 
 def line_section_rows(data: dict) -> list[tuple]:
@@ -171,6 +178,7 @@ def meta_rows(data: dict) -> list[tuple[str, str]]:
         ("place_count", str(len(data["places"]))),
         ("line_count", str(len(data["lines"]))),
         ("mlit_edition", meta.get("mlit_edition", "")),
+        ("mlit_areas_edition", meta.get("mlit_areas_edition") or ""),
         ("attribution", dataset.ATTRIBUTION),
     ]
 
@@ -183,8 +191,6 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "station_operator", ("station_id", "operator_id"), links)
     checked_at = data["meta"].get("fetched_on", "")
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at) for p in data["photos"]])
-    search = [(s["id"], s["name_ja"], s["name_kana"], s["name_en"]) for s in data["stations"]]
-    insert(connection, "station_search", ("station_id", "name_ja", "name_kana", "name_en"), search)
     line_columns = (
         "id",
         "operator_id",
@@ -194,6 +200,7 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
         "name_en",
         "kind",
         "color",
+        "symbol",
         "toward_start_ja",
         "toward_start_en",
         "toward_end_ja",
@@ -201,10 +208,9 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
         "qid",
     )
     insert(connection, "line", line_columns, line_rows(data))
-    insert(
-        connection, "line_station", ("line_id", "station_id", "seq", "station_code", "branch"), line_station_rows(data)
-    )
-    other_columns = ("station_id", "operator_name_ja", "line_name_ja")
+    station_columns = ("line_id", "station_id", "seq", "station_code", "branch", "covered_by")
+    insert(connection, "line_station", station_columns, line_station_rows(data))
+    other_columns = ("station_id", "operator_name_ja", "operator_name_en", "line_name_ja", "line_name_en")
     insert(connection, "station_other_line", other_columns, other_line_rows(data))
     section_columns = ("line_id", "seq", "official_line_id", "from_station_id", "to_station_id")
     insert(connection, "line_section", section_columns, line_section_rows(data))
@@ -212,13 +218,28 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "line_shape", shape_columns, line_shape_rows(data))
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))
     fill_places(connection, data, checked_at)
+    search_db.fill(connection, data, insert)
 
 
 def fill_places(connection: sqlite3.Connection, data: dict, checked_at: str) -> None:
-    tables = places_db.rows(data, dataset.STATION_LICENSE)
+    tables = places_db.rows(data)
     insert(connection, "place", places_db.PLACE_COLUMNS, tables["place"])
     insert(connection, "station_place", places_db.LINK_COLUMNS, tables["station_place"])
     insert(connection, "photo", PHOTO_COLUMNS, [photo_row(p, checked_at, "place") for p in data["place_photos"]])
+
+
+def passenger_stations(data: dict) -> dict:
+    signals = {
+        station["id"]
+        for station in data["stations"]
+        if line_rules.is_signal(station) or not service.is_passenger(station)
+    }
+    return {
+        **data,
+        "stations": [station for station in data["stations"] if station["id"] not in signals],
+        "photos": [photo for photo in data["photos"] if photo["owner_id"] not in signals],
+        "other_lines": [row for row in data["other_lines"] if row["station"] not in signals],
+    }
 
 
 def build(data_dir: Path, database: Path) -> None:
@@ -227,7 +248,7 @@ def build(data_dir: Path, database: Path) -> None:
     connection = sqlite3.connect(database)
     try:
         connection.executescript(SCHEMA.read_text(encoding="utf-8"))
-        data = dataset.load(data_dir)
+        data = passenger_stations(dataset.load(data_dir))
         fill(connection, data)
         text_db.fill(connection, data_dir, {station["id"]: station["parent_id"] for station in data["stations"]})
         connection.commit()
@@ -244,7 +265,7 @@ def snapshot(database: Path) -> dict[str, list]:
         for (name,) in connection.execute("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name"):
             if not name.startswith(SKIPPED_TABLES):
                 result[name] = sorted(connection.execute(f"SELECT * FROM {name}").fetchall(), key=repr)
-        result["search"] = connection.execute("SELECT * FROM station_search ORDER BY station_id").fetchall()
+        result.update(search_db.snapshot(connection))
         result["user_version"] = connection.execute("PRAGMA user_version").fetchall()
         return result
     finally:
