@@ -14,6 +14,7 @@ TABLES = (
     "popular_missing",
     "admin",
     "other_lines",
+    "interchanges",
     "places",
     "place_photos",
     "station_places",

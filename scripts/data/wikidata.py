@@ -215,8 +215,8 @@ def gather(per_operator: dict[str, list[dict]]) -> dict[str, dict]:
 
 
 def same_station(part: dict, whole: dict) -> bool:
-    name = transfers.base_name(whole["name_ja"])
-    return bool(name) and transfers.base_name(part["name_ja"]) == name and part["status"] in IN_SERVICE
+    name = transfers.match_name(whole["name_ja"])
+    return bool(name) and transfers.match_name(part["name_ja"]) == name and part["status"] in IN_SERVICE
 
 
 def filled_from(whole: dict, part: dict) -> dict:
