@@ -29,7 +29,7 @@ final class AppModel {
         self.open = open
         location = LocationPermission()
         recents = RecentSearchStore(defaults: settings.defaults)
-        splashHold = options.skipsSplash ? .zero : Motion.splashHold
+        splashHold = options.splashHold
         router = Router(path: options.route.map { [$0] } ?? [])
     }
 

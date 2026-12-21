@@ -26,6 +26,12 @@ struct SearchScreen: View {
         }
         .background(Color(.surface))
         .task(id: model.trigger) { await model.run(in: store) }
+        .onAppear(perform: focus)
+    }
+
+    private func focus() {
+        guard isAnimated else { return }
+        model.isEditing = true
     }
 
     @ViewBuilder private var content: some View {
