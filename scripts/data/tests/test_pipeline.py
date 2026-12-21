@@ -20,7 +20,9 @@ class PipelineTests(unittest.TestCase):
         self.root = Path(self.folder.name)
         self.data = self.root / "data"
         self.database = self.root / "app" / "jr-stations.sqlite"
-        self.new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
+        self.new = refresh.collect(
+            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, locate=fixtures.locate
+        )
 
     def tearDown(self) -> None:
         self.folder.cleanup()
@@ -34,7 +36,11 @@ class PipelineTests(unittest.TestCase):
 
     def test_stations_missing_from_the_operator_query_come_in_from_n02(self) -> None:
         new = refresh.collect(
-            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, features=fixtures.JR_STATIONS
+            fixtures.SECTIONS,
+            fixtures.OTHER_STATIONS,
+            request=fixtures.fake_request,
+            features=fixtures.JR_STATIONS,
+            locate=fixtures.locate,
         )
         operators = {s["id"]: s["operators"] for s in new["stations"]}
         self.assertEqual(operators["Q11"], ["jr-west"])
@@ -325,6 +331,7 @@ class PipelineTests(unittest.TestCase):
         with (
             mock.patch.object(refresh, "collect", return_value=self.new),
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
+            mock.patch.object(refresh.n03, "locator", return_value=("N03-2027", fixtures.locate)),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=fixtures.SECTIONS),
             mock.patch.object(refresh.mlit, "other_stations", return_value=fixtures.OTHER_STATIONS),
             mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),

@@ -184,6 +184,29 @@ ADMIN = [
     place_fixtures.PLACE_ADMIN,
 ]
 
+AREAS = [
+    {
+        "station": "Q801551",
+        "code": "26106",
+        "prefecture_ja": "京都府",
+        "municipality_ja": "京都市",
+        "ward_ja": "下京区",
+    },
+    {"station": "Q7", "code": "26208", "prefecture_ja": "京都府", "municipality_ja": "向日市", "ward_ja": None},
+]
+
+AREA_NAMES = [
+    {"code": {"value": "260002"}, "ja": {"value": "京都府"}, "en": {"value": "Kyoto Prefecture"}},
+    {"code": {"value": "261009"}, "ja": {"value": "京都市"}, "en": {"value": "Kyoto"}},
+    {"code": {"value": "261068"}, "ja": {"value": "下京区"}, "en": {"value": "Shimogyō-ku"}},
+    {"code": {"value": "262081"}, "ja": {"value": "向日市"}},
+]
+
+
+def locate(points: dict) -> list[dict]:
+    return [row for row in AREAS if row["station"] in points]
+
+
 OTHER_STATIONS = [
     {"operator": "近畿日本鉄道", "line": "京都線", "name": "京都", "point": (34.9850, 135.7590)},
     {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.9862, 135.7596)},
@@ -254,6 +277,10 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
     places = place_fixtures.answer(query)
     if places is not None:
         return {"results": {"bindings": places}}
+    if "wdt:P429" in query:
+        return {"results": {"bindings": AREA_NAMES}}
+    if "wd:Q55493" in query:
+        return {"results": {"bindings": []}}
     if "VALUES ?name" in query:
         return {"results": {"bindings": [HIKONE, HIKONE_OHMI, FAR_HIKONE]}}
     if "VALUES ?label" in query:

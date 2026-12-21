@@ -137,7 +137,7 @@ class MissingStationTests(unittest.TestCase):
         self.assertEqual(moved, {"Q3": (35.0, 135.0), "Q4": (35.3505, 136.2823)})
         self.assertEqual(
             [(f["name"], f["operator"]) for f in absent],
-            [("大久保", "jr-west"), ("彦根", "jr-west"), ("旧", "jr-west")],
+            [("大久保", "jr-west"), ("広", "jr-west"), ("彦根", "jr-west"), ("旧", "jr-west")],
         )
 
     def test_a_moved_station_takes_the_n02_position_and_says_so(self) -> None:

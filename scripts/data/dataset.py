@@ -24,7 +24,8 @@ ATTRIBUTION = (
     "Station data: Wikidata contributors, CC0 1.0. "
     "Places: Wikidata contributors, CC0 1.0. "
     "Photos: Wikimedia Commons, author and license shown with each photo. "
-    "Line shapes: 「国土数値情報（鉄道データ）」（国土交通省）, CC BY 4.0, processed."
+    "Line shapes: 「国土数値情報（鉄道データ）」（国土交通省）, CC BY 4.0, processed. "
+    "Prefectures and cities: 「国土数値情報（行政区域データ）」（国土交通省）, CC BY 4.0, processed."
 )
 
 
