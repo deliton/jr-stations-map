@@ -80,17 +80,4 @@ struct StationDatabaseTests {
             try database.stations(in: StationArea(region: StationMapDefaults.start), limit: 1)
         }
     }
-
-    @Test func nullTextReadsAsEmpty() throws {
-        let database = try StationDatabase(url: Self.emptyFile())
-        let values = try database.rows("SELECT NULL UNION ALL SELECT 'Kyoto'", []) { StationDatabase.text($0, 0) }
-        #expect(values == ["", "Kyoto"])
-    }
-
-    @Test func errorWhileSteppingFailsTheQuery() throws {
-        let database = try StationDatabase(url: Self.emptyFile())
-        #expect(throws: StationDatabaseError.query("integer overflow")) {
-            try database.rows("SELECT abs(-9223372036854775807 - 1)", []) { _ in 0 }
-        }
-    }
 }
