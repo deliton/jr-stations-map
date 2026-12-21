@@ -55,27 +55,49 @@ def current(statement: str) -> str:
     )
 
 
-def stations_query(operator_qid: str) -> str:
-    return f"""SELECT ?s (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?kana) AS ?nameKana)
+STATION_FIELDS = """(SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?kana) AS ?nameKana)
   (SAMPLE(?coord) AS ?location) (MIN(?opened) AS ?openedOn) (SAMPLE(?closed) AS ?closedOn) (SAMPLE(?image) AS ?photo)
   (SAMPLE(?commons) AS ?commonsCategory)
   (GROUP_CONCAT(DISTINCT ?part; separator="|") AS ?partOf) (SAMPLE(?state) AS ?useState)
-  (SAMPLE(?stateName) AS ?useStateName)
+  (SAMPLE(?stateName) AS ?useStateName)"""
+
+STATION_DETAILS = """  OPTIONAL { ?s rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }
+  OPTIONAL { ?s rdfs:label ?en . FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?s wdt:P1814 ?kana }
+  OPTIONAL { ?s wdt:P625 ?coord }
+  OPTIONAL { ?s wdt:P1619 ?opened }
+  OPTIONAL { ?s wdt:P3999|wdt:P576 ?closed }
+  OPTIONAL { ?s wdt:P18 ?image }
+  OPTIONAL { ?s wdt:P373 ?commons }
+  OPTIONAL { ?s wdt:P361 ?part }
+  OPTIONAL { ?s wdt:P5817 ?state . OPTIONAL { ?state rdfs:label ?stateName . FILTER(LANG(?stateName) = "en") } }"""
+
+
+def stations_query(operator_qid: str) -> str:
+    return f"""SELECT ?s {STATION_FIELDS}
 WHERE {{
   ?s p:P137 ?operatorStatement ;
      wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
   ?operatorStatement ps:P137 wd:{operator_qid} .
   {current("?operatorStatement")}
-  OPTIONAL {{ ?s rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }}
-  OPTIONAL {{ ?s rdfs:label ?en . FILTER(LANG(?en) = "en") }}
-  OPTIONAL {{ ?s wdt:P1814 ?kana }}
-  OPTIONAL {{ ?s wdt:P625 ?coord }}
-  OPTIONAL {{ ?s wdt:P1619 ?opened }}
-  OPTIONAL {{ ?s wdt:P3999|wdt:P576 ?closed }}
-  OPTIONAL {{ ?s wdt:P18 ?image }}
-  OPTIONAL {{ ?s wdt:P373 ?commons }}
-  OPTIONAL {{ ?s wdt:P361 ?part }}
-  OPTIONAL {{ ?s wdt:P5817 ?state . OPTIONAL {{ ?state rdfs:label ?stateName . FILTER(LANG(?stateName) = "en") }} }}
+{STATION_DETAILS}
+}}
+GROUP BY ?s"""
+
+
+def labelled_query(labels: list[str]) -> str:
+    values = " ".join(f'"{label}"@ja' for label in labels)
+    return f"""SELECT ?s {STATION_FIELDS} (GROUP_CONCAT(DISTINCT ?op; separator="|") AS ?runBy)
+WHERE {{
+  VALUES ?name {{ {values} }}
+  ?s rdfs:label ?name ;
+     wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
+  OPTIONAL {{
+    ?s p:P137 ?operatorStatement .
+    ?operatorStatement ps:P137 ?op .
+    {current("?operatorStatement")}
+  }}
+{STATION_DETAILS}
 }}
 GROUP BY ?s"""
 

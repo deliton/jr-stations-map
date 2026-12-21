@@ -26,6 +26,14 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 - `status` comes from the closing date (P3999, P576) and the state of use (P5817): `closed`, `suspended` (not in operation, temporarily closed), `planned` (proposed, under construction) or `open`. The app shows only `open` stations.
 - A station is never deleted. When a station in `stations.json` is no longer returned by Wikidata, its last row is kept with `missing_since` (the refresh date that first missed it) and a status that says why: `merged` with `replaced_by` when the item now redirects to another item, `closed` when it has a closing date or was already closed, `transferred` when its JR operator statement has ended or is deprecated, and `removed` when Wikidata gives no reason. A kept row is not changed again; when Wikidata returns the station later, the fetched row replaces it.
 
+## Stations Wikidata does not tie to a JR company
+
+Some JR stations have a Wikidata item that does not name their JR company as operator (P137), so the operator query above misses them (彦根, 京田辺, 住道 and others). The JR stations of the MLIT N02 station layer fill that in:
+
+- A N02 station that matches a station already in the list by name (company prefix and 駅 removed) within 500 m, but under another JR company, adds its company to that station (a station that N02 lists for JR West and Wikidata only for JR Central gets both).
+- When no N02 station of a name and company is within 500 m of a station in the list, but the company has exactly one open or suspended station of that name and all its N02 stations of that name lie within 1 km of each other, the Wikidata coordinate is taken to be wrong (or missing) and the station gets the centre of the N02 points. Its `position` is `mlit-n02`; every other station's is `wikidata`. Wikidata puts 坂田 and 田村 on the same point as 長浜, for example.
+- Any other N02 station with no match is looked up in Wikidata by its name plus 駅 as a Japanese label, among railway stations, in batches of 100. The item within 500 m of the N02 station is taken, unless Wikidata names only non-JR operators for it. It enters the list with every field from Wikidata and the company from N02.
+
 ## Language
 
 Japanese is the base and English is the translation, in every table. Japanese columns are filled first and are required where a text is required; English columns are optional and stay empty when no English exists, never filled with Japanese. Photo captions take the Japanese caption when Commons has one, and a caption written in Latin script counts as English even when Commons tags it as Japanese.

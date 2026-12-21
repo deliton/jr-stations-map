@@ -43,6 +43,32 @@ HIGASHI = {
     "location": {"value": "Point(135.65 34.995)"},
 }
 
+HIKONE = {
+    "s": {"value": ENTITY_PREFIX + "Q11"},
+    "nameJa": {"value": "彦根駅"},
+    "nameEn": {"value": "Hikone Station"},
+    "location": {"value": "Point(136.2614 35.2716)"},
+}
+
+HIKONE_OHMI = {
+    "s": {"value": ENTITY_PREFIX + "Q12"},
+    "nameJa": {"value": "彦根駅"},
+    "location": {"value": "Point(136.2615 35.2717)"},
+    "runBy": {"value": ENTITY_PREFIX + "Q5000"},
+}
+
+FAR_HIKONE = {
+    "s": {"value": ENTITY_PREFIX + "Q13"},
+    "nameJa": {"value": "彦根駅"},
+    "location": {"value": "Point(139.0 36.0)"},
+}
+
+JR_STATIONS = [
+    {"operator": "jr-west", "shinkansen": False, "line": "東海道線", "name": "彦根", "point": (35.2716, 136.2614)},
+    {"operator": "jr-west", "shinkansen": False, "line": "東海道線", "name": "西", "point": (34.99, 135.70)},
+    {"operator": "jr-central", "shinkansen": False, "line": "東海道線", "name": "西", "point": (34.99, 135.70)},
+]
+
 LINE = "Q900"
 
 
@@ -156,6 +182,8 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
             }
         }
     query = (data or {})["query"]
+    if "VALUES ?name" in query:
+        return {"results": {"bindings": [HIKONE, HIKONE_OHMI, FAR_HIKONE]}}
     if "VALUES ?label" in query:
         return {"results": {"bindings": operator_bindings()}}
     if "VALUES ?line" in query:

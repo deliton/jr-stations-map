@@ -159,6 +159,7 @@ class CurrentStatementTests(unittest.TestCase):
             "adjacency": wikidata_lines.adjacency_query(["Q1"]),
             "codes": wikidata_lines.codes_query(["Q1"]),
             "lines": wikidata_lines.station_lines_query(["Q1"]),
+            "labelled": wikidata.labelled_query(["彦根駅"]),
         }
         for name, query in queries.items():
             with self.subTest(name):
@@ -166,6 +167,7 @@ class CurrentStatementTests(unittest.TestCase):
                 self.assertIn("pq:P582", query)
                 self.assertIn("<= NOW()", query)
                 self.assertNotIn("wdt:P137 wd:", query)
+                self.assertNotIn("wdt:P137 ?", query)
                 self.assertNotIn("wdt:P81 ?line", query)
 
     def test_fates_are_asked_for_in_batches(self) -> None:
