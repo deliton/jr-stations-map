@@ -10,10 +10,13 @@
 | `NSPrivacyTrackingDomains` | empty | Follows from the line above |
 | `NSPrivacyCollectedDataTypes` | empty | The project has no server. Recent searches, the onboarding choice and the photo cache stay in the app's container, and the location is used on the device only |
 | User defaults, `CA92.1` | declared | `AppSettings` and `RecentSearchStore` read and write values that only this app can see |
+| System boot time, `35F9.1` | declared | Prefire 6.6.3, linked for the component playbook, reads `systemUptime` to time how long a preview takes to settle. It has no manifest of its own and its code ends up inside the app's executable, in Release builds too, so the app declares it |
 
 The app's only network code of its own downloads photos from Wikimedia Commons, with a User-Agent that names the app and nothing about the person. Apple Maps draws the map, and Apple says the developer does not answer for what Apple collects. Links to Google Maps, Wikipedia and official sites open outside the app.
 
 The photo cache keeps its dates in its own `index.json` and never asks the system for file dates or free disk space, so it needs no declaration.
+
+If Prefire ever leaves the app target, the boot time entry has to go with it, and the check below says so.
 
 ## The check
 
