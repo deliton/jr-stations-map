@@ -9,7 +9,7 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 | `adjacency.json` | Adjacent stations (P197), with the line from the statement's qualifier (P81) when Wikidata has one | Wikidata | CC0 1.0 |
 | `codes.json` | Station codes (P296) with their qualifiers, as Wikidata has them | Wikidata | CC0 1.0 |
 | `station_lines.json` | Lines each station is on (P81) | Wikidata | CC0 1.0 |
-| `line_items.json` | Every line item those files name: labels, operators, colour (P465), types | Wikidata | CC0 1.0 |
+| `line_items.json` | Every line item those files name: labels, kana reading (P1814), operators, colour (P465), types | Wikidata | CC0 1.0 |
 | `lines.json` | One line per Wikidata line and JR company, plus the popular line names, with stations in order and the end stations in Japanese and English (computed, see below) | computed from Wikidata | CC0 1.0 |
 | `popular_missing.json` | Popular line names from `scripts/data/popular_lines.json` that could not be built, and why | computed | CC0 1.0 |
 | `admin.json` | The municipality each station stands in: its code, prefecture, municipality and, in a designated city, ward | MLIT 国土数値情報 N03 行政区域 | CC BY 4.0 |
@@ -17,7 +17,7 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 | `other_lines.json` | Other companies' lines at each station: a N02 station within 500 m with the same name or the name of one of its interchange stations, named after the Wikidata line item (see below) | MLIT 国土数値情報 N02 鉄道, Wikidata | CC BY 4.0, CC0 1.0 |
 | `line_shapes.json` | Track geometry per line at two zoom levels, Google encoded polylines | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
 | `photos.json` | One photo per station: thumbnail URLs, size, Japanese and English captions, author, license, link to the file page | Wikimedia Commons | per photo, see each entry |
-| `places.json` | Temples, shrines, castles, gardens, viewpoints, museums and places to eat near the shown stations: names, coordinates, founding year, height, World Heritage, short description, city | Wikidata | CC0 1.0 |
+| `places.json` | Temples, shrines, castles, gardens, viewpoints, museums and places to eat near the shown stations: names, kana reading (P1814), coordinates, founding year, height, World Heritage, short description, city | Wikidata | CC0 1.0 |
 | `station_places.json` | Which places each shown station lists, with distance, walking time, the station to ride to and the rank on its list (computed, see below) | computed from Wikidata | CC0 1.0 |
 | `place_photos.json` | One photo per place, with the same fields as `photos.json` | Wikimedia Commons | per photo, see each entry |
 | `coverage.json` | Per company: how many stations have coordinates, an English name, kana, station codes, an opening date, adjacent stations and a photo | computed | CC0 1.0 |
@@ -93,6 +93,21 @@ The Explore and Place screens read the `place`, `station_place` and `photo` (wit
 - **Walking:** each shown station lists up to 12 places within 1,500 m in a straight line. When more are in reach, World Heritage places come first, then National Treasures, then the places with the most Wikipedia language editions. The list is in order of distance. `walk_min` is the straight-line distance times 1.2 for the street detour, at 80 m a minute, so 1,500 m is 23 minutes.
 - **A few stops away:** after the walking list, a station lists up to 3 places that are within 800 m of a station one or two stops away on the same line and are not on its own walking list. Only World Heritage places, National Treasures and places with at least 10 Wikipedia language editions count, so a station is not sent two stops for a small shrine. `via_station_id` is the station to ride to, `stops` the number of stops, and `distance_m` and `walk_min` the walk from that station.
 - **Not in Wikidata:** opening hours, admission fees, longer history and more than one photo per place are not filled in; the `hours_*`, `admission_*`, `history_*` and `notes_*` columns stay empty.
+
+## Search
+
+The app searches three FTS5 tables, all with the `unicode61` tokenizer and diacritics removed, so `kyoto` finds Kyōto:
+
+| Table | Key | Columns |
+| --- | --- | --- |
+| `station_search` | `station_id` | `name_ja`, `name_kana`, `name_en`, `name_romaji` |
+| `line_search` | `line_id` | `name_ja`, `name_kana`, `name_romaji`, `name_en` |
+| `place_search` | `place_id` | `name_ja`, `name_formal` (official name), `name_kana`, `name_romaji`, `name_en` |
+
+- **Kana:** stations, lines and places take Wikidata's kana reading (P1814). A popular line (JR神戸線) takes the reading of its own Wikidata item. Where Wikidata has no reading, the kana and romaji columns stay empty and the row is found by its Japanese and English names.
+- **Romaji:** made from the kana as described under "Place and reading".
+- **Joined spellings:** when an English name or a romaji has a hyphen or an apostrophe, the column also holds the name without them, so `toji` finds Tō-ji, `sanyo` finds San'yō Main Line and `shinosaka` finds Shin'ōsaka.
+- Japanese names are not split into words: a CJK run is one token, so a prefix query (`京都*`) finds 京都タワー, but text in the middle of a name needs a `LIKE` on the Japanese column.
 
 ## Attribution
 
