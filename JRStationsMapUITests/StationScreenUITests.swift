@@ -57,17 +57,13 @@ final class StationScreenUITests: XCTestCase {
         app.launch()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
         let fact = AppLaunch.element(in: app, "station.fact")
-        XCTAssertFalse(fact.descendants(matching: .any).matching(identifier: "credit.license").firstMatch.exists)
-        let credits = AppLaunch.element(in: app, "screenCredits")
-        let authors = credits.descendants(matching: .any).matching(identifier: "credit.authors").firstMatch
-        for _ in 0..<10 where !(authors.exists && authors.isHittable) {
-            app.swipeUp()
-        }
-        XCTAssertTrue(authors.isHittable)
-        let articles = AppLaunch.labels(in: credits, "credit.article")
-        XCTAssertTrue(articles.contains("下京区"), "town fact article: \(articles)")
-        let photos = AppLaunch.labels(in: credits, "credit.photo")
-        XCTAssertTrue(photos.contains("663highland (CC BY-SA 4.0)"), "hero photo author: \(photos)")
+        XCTAssertTrue(AppLaunch.labels(in: fact, "credit.text").isEmpty, "no credit inside the fact card")
+        let list = AppLaunch.openCredits(in: app)
+        let texts = AppLaunch.labels(in: list, "credit.text")
+        XCTAssertTrue(texts.contains { $0.contains("下京区") }, "town fact article: \(texts)")
+        XCTAssertTrue(texts.contains { $0.contains("京都駅") }, "station article: \(texts)")
+        let photos = AppLaunch.labels(in: list, "credit.photo")
+        XCTAssertTrue(photos.contains { $0.contains("663highland") && $0.contains("CC BY-SA 4.0") }, "\(photos)")
         AppLaunch.attach(app, named: "Kyoto credits", to: self)
     }
 

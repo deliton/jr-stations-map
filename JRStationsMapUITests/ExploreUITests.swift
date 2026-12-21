@@ -41,13 +41,11 @@ final class ExploreUITests: XCTestCase {
     @MainActor
     func testTheCreditsAtTheEndNameOpenStreetMap() throws {
         let app = openKyotoExplore()
-        let osm = AppLaunch.element(in: app, "credit.openStreetMap")
-        for _ in 0..<12 where !(osm.exists && osm.isHittable) {
-            app.swipeUp()
-        }
-        XCTAssertTrue(osm.isHittable, "OpenStreetMap credit")
-        XCTAssertTrue(osm.label.contains("OpenStreetMap contributors"), osm.label)
-        XCTAssertTrue(AppLaunch.element(in: app, "credit.odbl").exists, "ODbL licence")
+        let list = AppLaunch.openCredits(in: app)
+        let osm = AppLaunch.labels(in: list, "credit.openStreetMap")
+        XCTAssertEqual(osm.count, 1, "\(osm)")
+        XCTAssertTrue(osm.first?.contains("© OpenStreetMap contributors") == true, "\(osm)")
+        XCTAssertTrue(osm.first?.contains("ODbL") == true, "\(osm)")
         AppLaunch.attach(app, named: "Kyoto explore credits", to: self)
     }
 

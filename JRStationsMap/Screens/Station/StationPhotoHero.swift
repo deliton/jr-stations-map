@@ -10,7 +10,7 @@ struct StationPhotoHero: View {
     }
 
     var body: some View {
-        hero
+        PhotoPages(photos: photos, selection: $current)
             .frame(height: 260)
             .frame(maxWidth: .infinity)
             .clipped()
@@ -20,18 +20,5 @@ struct StationPhotoHero: View {
                         .padding(Space.pt16)
                 }
             }
-    }
-
-    @ViewBuilder private var hero: some View {
-        if photos.count > 1 {
-            TabView(selection: $current) {
-                ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
-                    CachedPhoto(photo: photo).tag(index)
-                }
-            }
-            .tabViewStyle(.page(indexDisplayMode: .never))
-        } else {
-            CachedPhoto(photo: photos.first)
-        }
     }
 }

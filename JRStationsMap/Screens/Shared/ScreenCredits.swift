@@ -9,18 +9,26 @@ struct ScreenCredits: Hashable {
     let sources: [TextSource]
     let openStreetMap: Bool
 
-    init(photos: [Photo] = [], sources: [TextSource] = [], places: [PlaceSummary] = []) {
-        self.photos = Self.unique(photos + places.compactMap(\.photo)) { $0.id }
+    init(
+        photos: [Photo] = [], sources: [TextSource] = [], places: [PlaceSummary] = [], openStreetMap: Bool = false
+    ) {
+        self.photos = Self.unique(photos + places.compactMap(\.photo), key: Self.key)
         self.sources = Self.unique(sources) { $0.url?.absoluteString ?? $0.title }
-        openStreetMap = places.contains { $0.id.hasPrefix(Self.openStreetMapPrefix) }
+        self.openStreetMap = openStreetMap || places.contains { $0.id.hasPrefix(Self.openStreetMapPrefix) }
     }
 
     var isEmpty: Bool {
         photos.isEmpty && sources.isEmpty && !openStreetMap
     }
 
-    var notices: [LocalizedText] {
-        Self.unique(sources.map(\.notice)) { $0 }
+    var lines: [CreditLine] {
+        let photoLines = photos.map { CreditLine(photo: $0) }
+        let textLines = sources.map { CreditLine(source: $0) }
+        return photoLines + textLines + (openStreetMap ? [CreditLine.openStreetMap] : [])
+    }
+
+    static func key(_ photo: Photo) -> String {
+        [photo.author, photo.license, photo.sourceURL?.absoluteString ?? ""].joined(separator: "|")
     }
 
     static func unique<Item, Key: Hashable>(_ items: [Item], key: (Item) -> Key) -> [Item] {
@@ -29,127 +37,145 @@ struct ScreenCredits: Hashable {
     }
 }
 
+struct CreditLine: Identifiable, Hashable {
+    enum Kind: String {
+        case photo
+        case text
+        case openStreetMap
+    }
+
+    let id: String
+    let kind: Kind
+    let name: AttributedString
+    let license: AttributedString
+
+    init(photo: Photo) {
+        id = "photo." + ScreenCredits.key(photo)
+        kind = .photo
+        name = AttributedString(photo.author)
+        license = Self.link(photo.license, to: photo.sourceURL)
+    }
+
+    init(source: TextSource) {
+        id = "text." + (source.url?.absoluteString ?? source.title)
+        kind = .text
+        name = Self.link(source.title, to: source.url)
+        license = Self.link(source.license, to: source.licenseURL)
+    }
+
+    init(id: String, kind: Kind, name: AttributedString, license: AttributedString) {
+        self.id = id
+        self.kind = kind
+        self.name = name
+        self.license = license
+    }
+
+    static let openStreetMap = CreditLine(
+        id: "openStreetMap",
+        kind: .openStreetMap,
+        name: link("© OpenStreetMap contributors", to: ScreenCredits.openStreetMapCopyright),
+        license: link("ODbL", to: ScreenCredits.openDatabaseLicense)
+    )
+
+    static func link(_ text: String, to url: URL?) -> AttributedString {
+        var string = AttributedString(text)
+        if let url {
+            string.link = url
+            string[AttributeScopes.SwiftUIAttributes.UnderlineStyleAttribute.self] = .single
+        }
+        return string
+    }
+}
+
 struct CreditsFooter: View {
     let credits: ScreenCredits
+    @State private var isOpen: Bool
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    init(credits: ScreenCredits, isOpen: Bool = false) {
+        self.credits = credits
+        _isOpen = State(initialValue: isOpen)
+    }
 
     var body: some View {
         if !credits.isEmpty {
             VStack(alignment: .leading, spacing: Space.pt4) {
-                Text("出典")
-                    .textCase(.uppercase)
-                    .accessibilityAddTraits(.isHeader)
-                if !credits.photos.isEmpty {
-                    PhotoCredits(photos: credits.photos)
+                Button(action: toggle) {
+                    CreditsToggleLabel(isOpen: isOpen)
                 }
-                if !credits.sources.isEmpty {
-                    TextCredits(notices: credits.notices, sources: credits.sources)
-                }
-                if credits.openStreetMap {
-                    OpenStreetMapCredit()
+                .buttonStyle(.plain)
+                .accessibilityValue(Text(isOpen ? "開いています" : "閉じています"))
+                .accessibilityIdentifier("screenCredits.toggle")
+                if isOpen {
+                    CreditList(lines: credits.lines)
+                        .transition(.opacity)
                 }
             }
-            .jrTextStyle(.fine)
-            .foregroundStyle(Color(.textSecondary))
-            .tint(Color(.textSecondary))
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, Space.pt4)
             .accessibilityElement(children: .contain)
             .accessibilityIdentifier("screenCredits")
         }
     }
+
+    func toggle() {
+        withAnimation(Motion.respecting(reduceMotion, Motion.snappy)) { isOpen.toggle() }
+    }
 }
 
-struct PhotoCredits: View {
-    let photos: [Photo]
+struct CreditsToggleLabel: View {
+    let isOpen: Bool
 
     var body: some View {
-        FlowLayout(spacing: Space.pt6) {
-            Text("写真")
-            ForEach(photos) { photo in
-                PhotoCreditLink(photo: photo)
-            }
-            Text(verbatim: "Wikimedia Commons")
+        HStack(spacing: Space.pt6) {
+            Text("出典")
+                .jrTextStyle(.captionStrong)
+            JRIcon(resource: .chevronRight, size: Size.iconXS)
+                .rotationEffect(.degrees(isOpen ? -90 : 90))
+            Spacer(minLength: 0)
         }
+        .foregroundStyle(Color(.textSecondary))
+        .frame(minHeight: Size.hit)
+        .contentShape(Rectangle())
+    }
+}
+
+struct CreditList: View {
+    let lines: [CreditLine]
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Space.pt6) {
+            ForEach(lines) { line in
+                HStack(alignment: .firstTextBaseline, spacing: Space.pt6) {
+                    Text(verbatim: "•")
+                        .accessibilityHidden(true)
+                    CreditLineText(line: line)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("credit.\(line.kind.rawValue)")
+                }
+            }
+        }
+        .jrTextStyle(.meta)
+        .foregroundStyle(Color(.textSecondary))
+        .tint(Color(.textSecondary))
+        .padding(.bottom, Space.pt8)
         .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("screenCredits.photos")
+        .accessibilityIdentifier("screenCredits.list")
     }
 }
 
-struct PhotoCreditLink: View {
-    let photo: Photo
+struct CreditLineText: View {
+    let line: CreditLine
 
     var body: some View {
-        let label = "\(photo.author) (\(photo.license))"
-        if let source = photo.sourceURL {
-            Link(destination: source) { Text(verbatim: label).underline() }
-                .accessibilityIdentifier("credit.photo")
-        } else {
-            Text(verbatim: label)
-                .accessibilityIdentifier("credit.photo")
+        switch line.kind {
+        case .photo:
+            Text("写真：\(line.name) · \(line.license)")
+        case .text:
+            Text("文章：ウィキペディア日本語版「\(line.name)」の要約 · \(line.license)")
+        case .openStreetMap:
+            Text("場所のデータ：\(line.name)（\(line.license)）")
         }
-    }
-}
-
-struct TextCredits: View {
-    let notices: [LocalizedText]
-    let sources: [TextSource]
-    @Environment(\.locale) private var locale
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: Space.pt2) {
-            ForEach(notices, id: \.self) { notice in
-                Text(notice.resolved(for: locale))
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            ForEach(sources, id: \.self) { source in
-                SourceLinks(source: source)
-            }
-        }
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("screenCredits.texts")
-    }
-}
-
-struct SourceLinks: View {
-    let source: TextSource
-
-    var body: some View {
-        FlowLayout(spacing: Space.pt6) {
-            if let url = source.url {
-                Link(destination: url) { Text(verbatim: source.title).underline() }
-                    .accessibilityIdentifier("credit.article")
-            } else {
-                Text(verbatim: source.title)
-            }
-            if let url = source.historyURL {
-                Link("執筆者", destination: url).underline()
-                    .accessibilityIdentifier("credit.authors")
-            }
-            if let url = source.licenseURL {
-                Link(destination: url) { Text(verbatim: source.license).underline() }
-                    .accessibilityIdentifier("credit.license")
-            } else {
-                Text(verbatim: source.license)
-            }
-        }
-    }
-}
-
-struct OpenStreetMapCredit: View {
-    var body: some View {
-        FlowLayout(spacing: Space.pt6) {
-            Text("場所")
-            if let url = ScreenCredits.openStreetMapCopyright {
-                Link(destination: url) { Text(verbatim: "© OpenStreetMap contributors").underline() }
-                    .accessibilityIdentifier("credit.openStreetMap")
-            }
-            if let url = ScreenCredits.openDatabaseLicense {
-                Link(destination: url) { Text(verbatim: "ODbL 1.0").underline() }
-                    .accessibilityIdentifier("credit.odbl")
-            }
-        }
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("screenCredits.openStreetMap")
     }
 }
 
@@ -168,26 +194,37 @@ enum CreditsSample {
 
     static let all = ScreenCredits(
         photos: [photo, photo],
-        sources: [StationSample.source, StationSample.source],
+        sources: [StationSample.source, StationSample.source, HistorySample.stationSource],
         places: ExploreSample.walking.map { ExploreSample.place($0) }
     )
 }
 
-#Preview("Credits · Footer", traits: .sizeThatFitsLayout) {
+#Preview("Credits · Collapsed", traits: .sizeThatFitsLayout) {
     PreviewPair {
         CreditsFooter(credits: CreditsSample.all)
     }
 }
 
-#Preview("Credits · Footer, photos only", traits: .sizeThatFitsLayout) {
+#Preview("Credits · Open", traits: .sizeThatFitsLayout) {
     PreviewPair {
-        CreditsFooter(credits: ScreenCredits(photos: [CreditsSample.photo]))
+        CreditsFooter(credits: CreditsSample.all, isOpen: true)
     }
 }
 
-#Preview("Credits · Footer, Japanese", traits: .sizeThatFitsLayout) {
+#Preview("Credits · Open, Japanese", traits: .sizeThatFitsLayout) {
     PreviewPair {
-        CreditsFooter(credits: CreditsSample.all)
+        CreditsFooter(credits: CreditsSample.all, isOpen: true)
     }
     .japanese()
+}
+
+#Preview("Credits · Each screen, open", traits: .sizeThatFitsLayout) {
+    PreviewPair {
+        VStack(alignment: .leading, spacing: Space.pt16) {
+            CreditsFooter(credits: StationSample.content.credits(for: Segment.overview.id), isOpen: true)
+            CreditsFooter(credits: StationSample.content.credits(for: Segment.history.id), isOpen: true)
+            CreditsFooter(credits: ScreenCredits(places: ExploreSample.kyoto), isOpen: true)
+            CreditsFooter(credits: PlaceSample.place.credits, isOpen: true)
+        }
+    }
 }

@@ -19,18 +19,11 @@ final class HistoryScreenUITests: XCTestCase {
         XCTAssertTrue(opening.firstMatch.waitForExistence(timeout: 5), "1877 event")
         AppLaunch.attach(app, named: "Kyoto history", to: self)
 
-        XCTAssertFalse(
-            timeline.descendants(matching: .any).matching(identifier: "credit.license").firstMatch.exists,
-            "no credit inside the timeline"
-        )
-        let credits = AppLaunch.element(in: app, "screenCredits")
-        let license = credits.descendants(matching: .any).matching(identifier: "credit.license").firstMatch
-        for _ in 0..<12 where !(license.exists && license.isHittable) {
-            app.swipeUp()
-        }
-        XCTAssertTrue(license.isHittable, "license at the end of the screen")
-        let articles = AppLaunch.labels(in: credits, "credit.article")
-        XCTAssertTrue(articles.contains("下京区"), "town article credit: \(articles)")
+        XCTAssertTrue(AppLaunch.labels(in: timeline, "credit.text").isEmpty, "no credit inside the timeline")
+        let list = AppLaunch.openCredits(in: app)
+        let texts = AppLaunch.labels(in: list, "credit.text")
+        XCTAssertTrue(texts.contains { $0.contains("下京区") }, "town article credit: \(texts)")
+        XCTAssertTrue(texts.contains { $0.contains("京都駅") }, "station article credit: \(texts)")
         AppLaunch.attach(app, named: "Kyoto history sources", to: self)
     }
 

@@ -32,9 +32,9 @@ struct ScreenCreditsTests {
         )
         #expect(credits.photos.map(\.id) == [Self.photo.id, "temple.jpg"])
         #expect(credits.sources.map(\.title) == ["下京区", "京都駅"])
-        #expect(credits.notices == [StationSample.source.notice])
         #expect(credits.openStreetMap)
         #expect(!credits.isEmpty)
+        #expect(credits.lines.map(\.kind) == [.photo, .photo, .text, .text, .openStreetMap])
     }
 
     @Test func openStreetMapIsCreditedOnlyForItsPlaces() {
@@ -78,21 +78,62 @@ struct ScreenCreditsTests {
         #expect(explore.openStreetMap)
     }
 
-    @Test func theFooterRendersEveryKindOfCreditAndNothingWhenEmpty() async throws {
+    @Test func aPhotoCreditedTwiceUnderAnotherFileIsListedOnce() {
+        let copy = Photo(
+            id: "copy.jpg", caption: nil, url: URL(filePath: "/copy.jpg"), largeURL: nil, width: 4, height: 3,
+            author: Self.photo.author, license: Self.photo.license, sourceURL: Self.photo.sourceURL
+        )
+        #expect(ScreenCredits(photos: [Self.photo, copy]).photos.map(\.id) == [Self.photo.id])
+    }
+
+    @Test func eachLineLinksItsSourceAndLicence() throws {
+        let photo = CreditLine(photo: Self.photo)
+        #expect(String(photo.name.characters) == "Wikimedia Commons user")
+        #expect(photo.license.runs.first?.link == Self.photo.sourceURL)
+        let text = CreditLine(source: StationSample.source)
+        #expect(String(text.name.characters) == "下京区")
+        #expect(text.name.runs.first?.link == StationSample.source.url)
+        #expect(text.license.runs.first?.link == StationSample.source.licenseURL)
+        let osm = CreditLine.openStreetMap
+        #expect(osm.name.runs.first?.link == ScreenCredits.openStreetMapCopyright)
+        #expect(osm.license.runs.first?.link == ScreenCredits.openDatabaseLicense)
+        let bare = CreditLine(source: Self.bareSource(title: "A"))
+        #expect(bare.name.runs.first?.link == nil)
+        #expect(bare.license.runs.first?.link == nil)
+    }
+
+    @Test func thePlaceCreditsItsPhotosArticleAndOpenStreetMap() {
+        let toji = PlaceSample.place.credits
+        #expect(toji.photos.map(\.id) == ["Toji-1.jpg", "Toji-3.jpg", "Toji-5.jpg"])
+        #expect(toji.sources == PlaceSample.place.sources)
+        var osm = PlaceSample.place
+        osm.dataSource = PlaceDetail.openStreetMapSource
+        #expect(osm.credits.openStreetMap)
+        #expect(!toji.openStreetMap)
+    }
+
+    @Test func theFooterOpensAndClosesAndRendersNothingWhenEmpty() async throws {
         let window = try Host.show(
             VStack {
                 CreditsFooter(credits: CreditsSample.all)
-                CreditsFooter(credits: ScreenCredits(sources: [Self.bareSource(title: "A")]))
-                CreditsFooter(credits: ScreenCredits(photos: [Self.placePhoto("bare.jpg")]))
+                CreditsFooter(credits: CreditsSample.all, isOpen: true)
+                CreditsFooter(credits: ScreenCredits(sources: [Self.bareSource(title: "A")]), isOpen: true)
+                CreditsFooter(credits: ScreenCredits(photos: [Self.placePhoto("bare.jpg")]), isOpen: true)
                 CreditsFooter(credits: ScreenCredits())
             }
         )
         try await Host.settle()
+        CreditsFooter(credits: CreditsSample.all).toggle()
         window.isHidden = true
     }
 
-    @Test(arguments: [("写真", "Photos"), ("場所", "Places")])
-    func footerLabelsAreTranslated(key: String, english: String) throws {
+    @Test(arguments: [
+        ("出典", "Credits"),
+        ("写真：%@ · %@", "Photo: %1$@ · %2$@"),
+        ("文章：ウィキペディア日本語版「%@」の要約 · %@", "Text: summarized from Japanese Wikipedia, “%1$@” · %2$@"),
+        ("場所のデータ：%@（%@）", "Place data: %1$@ (%2$@)"),
+    ])
+    func footerTextIsTranslated(key: String, english: String) throws {
         let bundle = try AppStrings.bundle("en")
         #expect(bundle.localizedString(forKey: key, value: "missing", table: nil) == english)
     }
