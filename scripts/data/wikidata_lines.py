@@ -114,7 +114,7 @@ def parse_lines(bindings: list[dict], operator_ids: dict[str, str]) -> list[dict
     return sorted(lines, key=lambda line: line["id"])
 
 
-def fetch(qids: dict[str, str], known: set[str], request) -> dict[str, list[dict]]:
+def fetch(qids: dict[str, str], known: set[str], request, extra_lines: set[str] = frozenset()) -> dict[str, list[dict]]:
     adjacency: list[dict] = []
     codes: list[dict] = []
     station_lines: list[dict] = []
@@ -127,7 +127,7 @@ def fetch(qids: dict[str, str], known: set[str], request) -> dict[str, list[dict
     station_lines = [dict(pair) for pair in sorted({tuple(sorted(r.items())) for r in station_lines})]
     adjacency = list({(r["station"], r["adjacent"], r["line"] or ""): r for r in adjacency}.values())
     codes = list({(r["station"], r["code"], r["line"] or ""): r for r in codes}.values())
-    line_qids = sorted({row["line"] for row in adjacency + codes + station_lines if row["line"]})
+    line_qids = sorted({row["line"] for row in adjacency + codes + station_lines if row["line"]} | set(extra_lines))
     operator_ids = {operator_qid: operator_id for operator_id, operator_qid in qids.items()}
     bindings: list[dict] = []
     for start in range(0, len(line_qids), LINE_BATCH):

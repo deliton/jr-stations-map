@@ -10,6 +10,7 @@ import commons
 import dataset
 import diff
 import history
+import line_rules
 import lines
 import missing
 import mlit
@@ -93,15 +94,18 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
     stations = missing.add(stations, list(features), set(qids.values()), request or request_json)
-    raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json)
+    definitions = popular.load()
+    named = {definition["qid"] for definition in definitions if definition.get("qid")}
+    raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
     raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
-    definitions = popular.load()
     known = {s["id"] for s in stations}
     moved = history.redirects(popular.endpoints(definitions) - known, request or request_json)
-    new["lines"], new["popular_missing"] = lines.derive(new, popular.follow(definitions, moved), sections, features)
+    new["lines"], new["popular_missing"] = lines.derive(
+        new, popular.follow(definitions, moved), sections, features, line_rules.load()
+    )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["other_lines"] = transfers.other_lines(stations, list(others))

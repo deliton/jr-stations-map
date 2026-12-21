@@ -2,6 +2,7 @@ import math
 import re
 from collections import Counter, defaultdict, deque
 
+import line_rules
 import popular
 import track
 import transfers
@@ -211,37 +212,60 @@ def kind(item: dict) -> str:
     return "shinkansen" if SHINKANSEN in (item.get("name_ja") or "") else "conventional"
 
 
-def derive(
-    data: dict, definitions: list[dict] = (), sections: list[dict] = (), features: list[dict] = ()
-) -> tuple[list[dict], list[dict]]:
+def combined_edges(
+    data: dict, usable: set[str], sections: list, features: list
+) -> dict[tuple[str, str], set[frozenset]]:
     stations = {s["id"]: s for s in data["stations"]}
-    coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
-    codes = station_codes(data["codes"])
-    usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
+    items = {item["id"]: item for item in data["line_items"]}
     station_ops = {sid: s["operators"] for sid, s in stations.items()}
     known = {
         (line, operator): pairs
         for line, all_pairs in edges_by_line(data["adjacency"], data["station_lines"]).items()
         for operator, pairs in by_operator({pair for pair in all_pairs if pair <= usable}, station_ops).items()
     }
-    items = {item["id"]: item for item in data["line_items"]}
     combined: dict[tuple[str, str], set[frozenset]] = defaultdict(set)
     for key, pairs in known.items():
         combined[key] |= pairs
     for key, pairs in track.edges(stations, usable, items, known, list(sections), list(features)).items():
         combined[key] |= pairs
-    lines = []
+    return combined
+
+
+def main_piece(graph: dict[str, set[str]]) -> dict[str, set[str]]:
+    nodes = components(graph)[0]
+    return {node: graph[node] & nodes for node in nodes}
+
+
+def derive(
+    data: dict,
+    definitions: list[dict] = (),
+    sections: list[dict] = (),
+    features: list[dict] = (),
+    rules: line_rules.Rules | None = None,
+) -> tuple[list[dict], list[dict]]:
+    rules = rules or line_rules.Rules()
+    data = line_rules.fold(data, rules)
+    stations = {s["id"]: s for s in data["stations"]}
+    coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
+    codes = station_codes(data["codes"])
+    usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
+    items = {item["id"]: item for item in data["line_items"]}
+    combined = combined_edges(data, usable, sections, features)
+    signals = {sid for sid, s in stations.items() if line_rules.is_signal(s)}
     graphs = {}
-    for line_id, operator in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
-        item = items.get(line_id)
-        pairs = combined[(line_id, operator)]
+    for key in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
+        pairs = line_rules.contract(combined[key], signals)
         if pairs:
-            graph = graph_of(pairs, coords)
-            graphs[(line_id, operator)] = graph
-            if item:
-                line = line_record(item, operator, order_graph(graph, coords), codes)
-                lines.append({**line, "loop": is_loop(line, graph)})
+            graphs[key] = graph_of(pairs, coords)
+    lines = []
+    for (line_id, operator), graph in graphs.items():
+        if line_id in rules.main_only:
+            graph = main_piece(graph)
+        if line_id in items:
+            line = line_record(items[line_id], operator, order_graph(graph, coords), codes)
+            lines.append({**line, "loop": is_loop(line, graph)})
     lines, missing = popular.apply(lines, definitions, popular.Network(graphs, coords, codes, items))
+    lines = [line_rules.colored(line, rules) for line in lines if line_rules.keep(line, items, rules)]
     return with_towards(under_parents(lines, stations, usable), stations), missing
 
 
