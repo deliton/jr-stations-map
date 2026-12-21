@@ -1,4 +1,4 @@
-PRAGMA user_version = 1;
+PRAGMA user_version = 2;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -31,7 +31,9 @@ CREATE TABLE station (
     apple_place_id TEXT,
     parent_id TEXT REFERENCES station (id),
     use_state TEXT,
-    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'suspended', 'closed')),
+    status TEXT NOT NULL CHECK (status IN ('open', 'planned', 'suspended', 'closed', 'removed', 'transferred', 'merged')),
+    missing_since TEXT,
+    replaced_by TEXT,
     source TEXT NOT NULL,
     license TEXT NOT NULL
 );
@@ -182,6 +184,38 @@ CREATE TABLE glossary_term (
     term_en TEXT,
     explanation_ja TEXT NOT NULL,
     explanation_en TEXT
+);
+
+CREATE TABLE town (
+    id TEXT PRIMARY KEY,
+    name_ja TEXT NOT NULL,
+    name_en TEXT,
+    source_url TEXT NOT NULL,
+    history_url TEXT NOT NULL,
+    revision INTEGER NOT NULL,
+    license TEXT NOT NULL
+);
+
+CREATE TABLE town_event (
+    town_id TEXT NOT NULL REFERENCES town (id),
+    seq INTEGER NOT NULL,
+    year INTEGER NOT NULL,
+    body_ja TEXT NOT NULL,
+    body_en TEXT,
+    PRIMARY KEY (town_id, seq)
+);
+
+CREATE TABLE town_highlight (
+    town_id TEXT NOT NULL REFERENCES town (id),
+    seq INTEGER NOT NULL,
+    body_ja TEXT NOT NULL,
+    body_en TEXT,
+    PRIMARY KEY (town_id, seq)
+);
+
+CREATE TABLE station_town (
+    station_id TEXT PRIMARY KEY REFERENCES station (id),
+    town_id TEXT NOT NULL REFERENCES town (id)
 );
 
 CREATE TABLE dataset_meta (

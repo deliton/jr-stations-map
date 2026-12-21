@@ -1,0 +1,72 @@
+# Station text
+
+One file per station in `stations/<Wikidata ID>.json` and one per municipality in `towns/<Wikidata ID>.json`, written by `scripts/data/text_run.py`, never by hand. Hand fixes go in `corrections.json` (below). Each station file names its municipality in `town`; every station in the same municipality shares that one town file, so the municipality is rewritten and paid for once. Japanese is the base text; English is translated from the Japanese, never written from the sources directly.
+
+## License
+
+Everything in this folder except this README is derived from Japanese Wikipedia articles and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja), not under the MIT license of the code. Each file lists its articles in `sources` with the article URL, the revision it was read at, the history page (the list of authors) and the license. Wherever the app shows this text it must show:
+
+- the `notice` of the file (the text was summarized and rewritten, and translated from Japanese),
+- a link to each source article (`url`) and its authors (`history_url`),
+- the license name with a link (`license`, `license_url`).
+
+The rest of the database (Wikidata, CC0) stays separate from this folder, so the CC BY-SA terms apply only to this text.
+
+## How the text is made
+
+1. **Sources.** For a station's Wikidata item, the Japanese Wikipedia article linked from it (an operator's own item with no article, such as JR東日本品川駅, uses the station item it is part of (P361) when that item's article is a station article, and takes its municipality from it when it has none; the text then names the station as its article does, 品川駅, and the English as the database does without the operator, Shinagawa Station) (sections 冒頭, 概要, 歴史, 年表, 駅周辺; at most 12,000 characters) and the 歴史 section of the article of the municipality the item is located in (P131; at most 6,000 characters). A ward's own article is used first; when it has no history section, the city above it is used. Notes, references and links sections are left out. Readings written in the articles as `漢字（かな）` are collected from the whole articles.
+2. **Rules, no AI.** Dated lines of the 年表 form (`1888年（明治21年）11月1日：…`, `令和元年（2019年）…`, and month lines under a year, including `3月末`) become `rule_timeline`. A line the article wraps in the middle of a sentence is joined back. `era_ok` is `false` when the 和暦 in brackets does not convert to the same year; those lines are not passed to the AI as hints. Lines from before the station opened (`opened_on` in the database) are left out unless they name the station or say 当駅, and so are municipality lines that are not about its formation (merger, split, annexation, rename, 市制・町制・村制).
+3. **Japanese rewrite (Claude Haiku 5.5, effort low).** Two kinds of call. The station call reads only the station article and returns `about`, `timeline`, `places` and `glossary`; the town call reads only the municipality article, once per municipality, and returns its `timeline` (formation only) and `highlights`. Both write plain Japanese (である調), each item with the exact sentences it is based on (`quote` or `quotes`) and the source they came from. Events of other companies start with the company's name. The station timeline keeps to this station: a line's or company's event only when it changed who ran the station or what it offered, nothing about other stations, roads or offices. The town timeline keeps to mergers, splits, renames and city or town status. `highlights` holds up to four notable facts about the municipality (history, nature, culture, disasters). A subject the source leaves out is the station, and no text starts with 同社, 同年 or 同駅. The `about` text gives the location only down to the municipality.
+4. **Checks.** An item is dropped, and listed in `dropped` with the reason, when:
+   - a quote is not in that source, or is too short to be a sentence (a place may quote just its own name); a quote the model cut in the middle is first replaced by the one source sentence with the same start and end,
+   - a year is not the date of the quote's line (or of the year heading above a month line),
+   - the event is from before the station opened and its quote does not name the station (planning of the station in its own article, such as 新駅設置, 起工 or 期成同盟会, is kept); the opening year is the earlier of the database date and the first line of the article that says the station opened (`…として開業`), because the database date is sometimes later than the real opening,
+   - the text starts with 同 (a reference to a subject it does not name),
+   - a town timeline event is not about the municipality's formation (merger, split, 誕生, 発足, 改称, 成立, 市制 or 町政, 〜を廃し〜を設置 and the like), is only about districts (郡) or a merger council, or moves only part of a village, an 大字 or a boundary without forming a municipality; the town timeline keeps at most 8 events, formation events first,
+   - two items of the same kind have the same text,
+   - a highlight quotes routine local news (town halls, roads, schools, co-operatives, industrial parks, hospitals, mascots, anniversaries) or is about a murder,
+   - a place or term is not named in its quotes,
+   - a number in the rewritten text is not in its quotes, or at least 15% of its kanji, katakana, letters and digits are not (the station's own name, the section heading and the source article's title excepted; one paraphrase character such as 在 in 現在 or 取 in 取扱い is allowed), which catches facts added from outside the quotes,
+   - a text is empty or too long.
+
+   An `about` whose first sentence is "…にある…駅である" without the station as subject gets "<station>は、" in front before it is checked.
+5. **Readings.** `reading` is only filled from a reading written in the articles. The AI never supplies one.
+6. **English translation.** A second call sees only the checked Japanese text and a name table: English names from Wikidata and the database (stations with and without 駅, lines, operators, prefectures and municipalities whose Japanese name appears in the text, when the name is unique; the station's own prefecture and municipality always) and kana readings from the articles, plus names written only in hiragana inside 「」 and hiragana line nicknames inside （） (きのくに線), whose reading is the kana itself. Katakana names in 「」 are usually foreign words and are translated back (Seaside Liner), never romanized. Municipality names from the database lose their romanized suffix (Kaiyō-chō is Kaiyō, Kita-ku is Kita Ward). Names with a reading are romanized by the model and checked against a modified Hepburn conversion of that reading. Names written in Latin letters stay as written, companies with an established English name are translated, and any other name is described by its kind ("two villages merge") instead of being copied or guessed. Addresses stop at the municipality; 郡 names are left out everywhere, and ward names not in the table too. Years are Western years only, with no era names. 荷物 is parcels or luggage and 貨物 is freight. An English text with any Japanese character or bracket is set to `null` and listed in `dropped`, and so is one with a romanized word (one with a macron) that is not from the table, one that uses a romanized name that did not match its reading, and one that names a place as "X Town", "X Village", "X City", "X Ward", "X Prefecture" or "X District" where X, the word right before it, is not from the table, and one that translates 荷物 as freight when the Japanese has no 貨物. The five modern era names (Meiji to Reiwa) count as known words, and a possessive 's is ignored. A romanized name that did not match its reading only drops texts when the table does not already know every word of it. `name_en` of a place is `null` when the place has no English name or reading in a source. When the translation has a different number of items or loses a year, the Japanese is kept and every English field is `null`.
+
+`status` is `dry-run` (sources and rules only, no AI call), `ai` or `no-source`. `review` lists conflicts between the article and the database that a person should settle: the article says the station is closed, or that it is a signal station rather than a passenger station. A station whose sources have the same revisions and whose `prompt_version` is current is not sent to the AI again.
+
+What the checks cannot catch: a rewrite that uses the quote's own words but changes their meaning or its subject (a line "abolished" where the source says the signal station was), a scope change in English, a line or company event that does not concern the station, a glossary entry whose quote uses the term without explaining it, an English description that adds a word such as "River" to a name, and a romanized name without a macron that the model did not list. These need a person to read the output.
+
+## Hand corrections
+
+`corrections.json` is a list of fixes a person writes after reading the output. Each run applies them after the AI and the checks, and to files it keeps without a call, so a fix survives later runs. Japanese is the base: `ja` is required and `en` is its translation (`null` when there is none).
+
+```json
+[
+  {"id": "parcels-1986", "target": "<station ID>", "kind": "timeline", "match": "荷物の扱いを廃止する。", "ja": "荷物の扱いを廃止する。", "en": "Parcel handling ends.", "note": "the model wrote freight"},
+  {"id": "repeat-highlight", "target": "<town ID>", "kind": "highlights", "match": "<the exact ja text>", "drop": true},
+  {"id": "about-subject", "target": "<station ID>", "kind": "about", "ja": "<new about>", "en": "<its translation>"}
+]
+```
+
+`target` is a station or town ID, `kind` is `about`, `timeline`, `places`, `glossary` or `highlights`, and `match` is the item's whole Japanese text (not needed for `about`). A fix is applied once and its `id` is added to the file's `corrected`. When a re-run rewrites the item so `match` no longer fits, the run report lists the fix under "Corrections that matched nothing", so it can be rewritten or removed.
+
+## Weakest stations
+
+```sh
+python3 scripts/data/text_weak.py --text data/text --limit 50
+```
+
+ranks station and town files by what went wrong (no source 10, no `about` 4, each review flag 4, empty timeline 3, each Japanese item without English 1, each dropped item 1) and prints the IDs of the stations to re-run. The station text workflow adds the top 20 to its summary.
+
+## Database
+
+`scripts/data/build_db.py` loads the town files with `status` `ai` into `town`, `town_event` and `town_highlight`, and the link from each station file to its town into `station_town`. Japanese bodies are required; English bodies may be `NULL`. Station text itself is not loaded yet.
+
+## Running
+
+```sh
+python3 scripts/data/text_run.py --stations Q590272 --mode dry-run --report build/text-report.md --prompts build/text-prompts
+```
+
+A record whose English was left out because the translation did not match is called again on the next run even when its sources and prompt are unchanged. `--workers N` runs N stations, and then N towns, at the same time; a station or town whose call fails is listed under "Errors" in the report and the rest still run. Wikipedia and Wikidata answers are fetched once per run even when many stations share a town. `--save-replies <folder>` keeps every raw model reply, so a later check can replay a run with `--mode replay` without paying again. `--mode live` needs `ANTHROPIC_API_KEY` and stops before any call when the estimate is above `--max-usd`. On a pull request, the `text:sample` label runs the dry run on four sample stations and commits the result; `text:live` does the same with the AI, using the `ANTHROPIC_API_KEY` secret of the `anthropic-pr` environment. A live run on `main` uses the `anthropic` environment instead, which only `main` can use, so no other branch, pull request or workflow can read the production key. The `anthropic-pr` key is a separate key with a low monthly spend limit in the Anthropic Console.

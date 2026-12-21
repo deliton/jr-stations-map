@@ -47,6 +47,14 @@ def operators_query(operators: list[Operator]) -> str:
 }}"""
 
 
+def current(statement: str) -> str:
+    return (
+        f"{statement} wikibase:rank {statement}Rank .\n"
+        f"  FILTER({statement}Rank != wikibase:DeprecatedRank)\n"
+        f"  FILTER NOT EXISTS {{ {statement} pq:P582 {statement}End . FILTER({statement}End <= NOW()) }}"
+    )
+
+
 STATION_FIELDS = """(SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?kana) AS ?nameKana)
   (SAMPLE(?coord) AS ?location) (MIN(?opened) AS ?openedOn) (SAMPLE(?closed) AS ?closedOn) (SAMPLE(?image) AS ?photo)
   (SAMPLE(?commons) AS ?commonsCategory)
@@ -68,8 +76,10 @@ STATION_DETAILS = """  OPTIONAL { ?s rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }
 def stations_query(operator_qid: str) -> str:
     return f"""SELECT ?s {STATION_FIELDS}
 WHERE {{
-  ?s wdt:P137 wd:{operator_qid} ;
+  ?s p:P137 ?operatorStatement ;
      wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
+  ?operatorStatement ps:P137 wd:{operator_qid} .
+  {current("?operatorStatement")}
 {STATION_DETAILS}
 }}
 GROUP BY ?s"""
@@ -82,7 +92,11 @@ WHERE {{
   VALUES ?name {{ {values} }}
   ?s rdfs:label ?name ;
      wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
-  OPTIONAL {{ ?s wdt:P137 ?op }}
+  OPTIONAL {{
+    ?s p:P137 ?operatorStatement .
+    ?operatorStatement ps:P137 ?op .
+    {current("?operatorStatement")}
+  }}
 {STATION_DETAILS}
 }}
 GROUP BY ?s"""

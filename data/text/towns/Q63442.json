@@ -1,0 +1,119 @@
+{
+ "town_id": "Q63442",
+ "name_ja": "南区 (広島市)",
+ "name_en": "Minami Ward",
+ "generated_on": "2026-12-20",
+ "status": "ai",
+ "model": "claude-haiku-5-5",
+ "prompt_version": 8,
+ "notice": {
+  "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+  "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "site": "ja.wikipedia.org",
+   "title": "南区 (広島市)",
+   "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%8C%BA_%28%E5%BA%83%E5%B3%B6%E5%B8%82%29",
+   "revision": 111820885,
+   "revision_time": "2026-11-18T23:18:06Z",
+   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E5%8C%BA+%28%E5%BA%83%E5%B3%B6%E5%B8%82%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+   "sections": [
+    "歴史",
+    "史跡・歴史的建造物"
+   ],
+   "qid": "Q63442",
+   "chars": 405
+  }
+ ],
+ "rule_timeline": [
+  {
+   "year": 1904,
+   "month": 9,
+   "day": 15,
+   "era": "明治37年",
+   "era_ok": true,
+   "text": "安芸郡仁保島村字宇品島を広島市に編入。",
+   "quote": "1904年（明治37年）9月15日 - 安芸郡仁保島村字宇品島を広島市に編入。",
+   "source": "S2"
+  },
+  {
+   "year": 1929,
+   "month": 4,
+   "day": 1,
+   "era": "昭和4年",
+   "era_ok": true,
+   "text": "安芸郡仁保村を広島市に編入。",
+   "quote": "1929年（昭和4年）4月1日 - 安芸郡仁保村を広島市に編入。",
+   "source": "S2"
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1929,
+   "ja": "安芸郡仁保村が広島市に編入される。",
+   "en": "Niho Village is annexed by Hiroshima.",
+   "quote": "1929年（昭和4年）4月1日 - 安芸郡仁保村を広島市に編入。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1921年に広島陸軍兵器支廠の填薬弾丸庫で爆発事故が発生し、死者9名を出した。",
+   "en": "In 1921, an explosion occurred at a shell-filling ammunition storehouse of an army weapons depot in Hiroshima, killing 9 people.",
+   "quotes": [
+    "1921年（大正10年）8月8日 - 広島陸軍兵器支廠（南区霞）の填薬弾丸庫で爆発事故が発生。死者9名、多数の負傷者を出す。"
+   ],
+   "source": "S2"
+  },
+  {
+   "ja": "広島市郷土資料館は市指定の重要有形文化財である。",
+   "en": "A local history museum in Hiroshima City was designated an important tangible cultural property by the city.",
+   "quotes": [
+    "重要有形文化財（市指定）",
+    "広島市郷土資料館（旧：宇品陸軍糧秣支廠、被爆建造物でもある）"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1980,
+    "text": "広島市が政令指定都市に移行し、南区が発足する。",
+    "quote": "1980年（昭和55年）4月1日 - 広島市の政令指定都市移行に伴い、南区として発足。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "quote too short",
+   "item": {
+    "text": "比治山貝塚は県指定の史跡である。",
+    "quotes": [
+     "史跡（県指定）",
+     "比治山貝塚"
+    ],
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "routine local news",
+   "item": {
+    "text": "広島大学附属中学校・高等学校講堂は国の登録文化財である。",
+    "quotes": [
+     "登録文化財（国登録）",
+     "広島大学附属中学校・高等学校講堂"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
+ "corrected": []
+}

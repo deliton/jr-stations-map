@@ -1,0 +1,80 @@
+{
+ "town_id": "Q851675",
+ "name_ja": "高梁市",
+ "name_en": "Takahashi",
+ "generated_on": "2026-12-20",
+ "status": "ai",
+ "model": "claude-haiku-5-5",
+ "prompt_version": 8,
+ "notice": {
+  "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+  "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "site": "ja.wikipedia.org",
+   "title": "高梁市",
+   "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A2%81%E5%B8%82",
+   "revision": 112224922,
+   "revision_time": "2026-12-20T09:33:20Z",
+   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A2%81%E5%B8%82&action=history",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+   "sections": [
+    "歴史 / 中世",
+    "歴史 / 近世",
+    "歴史 / 明治・大正",
+    "歴史 / 昭和",
+    "歴史 / 平成・令和"
+   ],
+   "qid": "Q851675",
+   "chars": 6064
+  }
+ ],
+ "rule_timeline": [],
+ "timeline": [
+  {
+   "year": 1954,
+   "ja": "高梁町・川面村・巨瀬村・津川村・宇治村・落合村・高倉村・玉川村・松原村の1町8村が合併し高梁市が発足する",
+   "en": "The 1 town and 8 villages of Takahashi Town, Tsugawa, Uji, Ochiai, Tamagawa, Matsubara and others merge to form Takahashi.",
+   "quote": "1954年（昭和29年）5月1日に高梁町・川面村・巨瀬村・津川村・宇治村・落合村・高倉村・玉川村・松原村の1町8村が合併し高梁市として発足し、翌1955年（昭和30年）には中井村も加入した。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1880年に同志社創立者の新島襄が4日間の伝道活動を行った。",
+   "en": "In 1880, the founder of a well-known private school carried out four days of missionary activity.",
+   "quotes": [
+    "特に1880年（明治13年）に同志社創立者の新島襄が4日間の伝道活動を行って以降急速に信仰が進んだ。"
+   ],
+   "source": "S2"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1955,
+    "text": "中井村が加入する",
+    "quote": "翌1955年（昭和30年）には中井村も加入した。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "1617年に池田氏が入封し備中松山藩が成立した。1868年の戊辰戦争では、城下町が攻撃されることなく岡山藩の支配下に置かれた。",
+    "quotes": [
+     "1617年（元和3年）大名の池田氏が入封し備中松山藩が成立すると、水谷氏の時代にかけて備中松山の城下町が完成した。",
+     "方谷は備中松山城の無血開城を決したため、城下町が攻撃されることなく岡山藩の支配下に置かれた。"
+    ],
+    "source": "S2"
+   }
+  }
+ ],
+ "corrected": []
+}

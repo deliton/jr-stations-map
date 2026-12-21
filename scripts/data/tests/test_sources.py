@@ -56,7 +56,7 @@ class WikidataTests(unittest.TestCase):
 
     def test_station_query_names_operator_and_station_class(self) -> None:
         query = wikidata.stations_query("Q1234")
-        self.assertIn("wdt:P137 wd:Q1234 ;", query)
+        self.assertIn("ps:P137 wd:Q1234 .", query)
         self.assertIn("wd:Q55488", query)
         self.assertIn("GROUP BY ?s", query)
 
@@ -222,7 +222,7 @@ class CommonsTests(unittest.TestCase):
 
         def record(url: str, data: dict | None = None) -> dict:
             calls.append(data or {})
-            return {}
+            return {"query": {"pages": []}}
 
         commons.fetch_photos([f"{n}.jpg" for n in range(120)], request=record)
         self.assertEqual([len(c["titles"].split("|")) for c in calls], [50, 50, 20])

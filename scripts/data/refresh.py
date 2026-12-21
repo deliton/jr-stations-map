@@ -9,6 +9,7 @@ import build_db
 import commons
 import dataset
 import diff
+import history
 import lines
 import missing
 import mlit
@@ -97,7 +98,10 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
     new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
-    new["lines"], new["popular_missing"] = lines.derive(new, popular.load(), sections, features)
+    definitions = popular.load()
+    known = {s["id"] for s in stations}
+    moved = history.redirects(popular.endpoints(definitions) - known, request or request_json)
+    new["lines"], new["popular_missing"] = lines.derive(new, popular.follow(definitions, moved), sections, features)
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["other_lines"] = transfers.other_lines(stations, list(others))
@@ -174,9 +178,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--pr-body", type=Path)
     parser.add_argument("--today", default=datetime.datetime.now(datetime.UTC).date().isoformat())
+    parser.add_argument("--max-loss", type=float, default=history.MAX_LOSS)
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
     new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=mlit.jr_stations(content))
+    old = dataset.load(args.data)["stations"]
+    new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")
