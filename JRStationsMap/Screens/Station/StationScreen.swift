@@ -19,15 +19,21 @@ struct StationScreen: View {
 
 struct StationShell: View {
     let station: StationDetail
-    var isAnimated = true
-    @State private var section = Segment.overview.id
+    let isAnimated: Bool
+    @State private var section: String
+
+    init(station: StationDetail, isAnimated: Bool = true, section: String = Segment.overview.id) {
+        self.station = station
+        self.isAnimated = isAnimated
+        _section = State(initialValue: section)
+    }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
                 CachedPhoto(photo: station.photos.first)
                     .frame(height: 260)
-                TitleBlock(eyebrow: eyebrow, name: station.summary.name, subtitle: subtitle)
+                TitleBlock(eyebrow: Self.eyebrow(for: station), name: station.summary.name, subtitle: subtitle)
                     .reveal(order: 1, isAnimated: isAnimated)
                 SegmentedControl(options: Segment.stationSections, selection: $section)
                     .padding(.horizontal, Space.pt16)
@@ -60,8 +66,14 @@ struct StationShell: View {
         ListFormatStyle<StringStyle, [String]>.list(type: .and).locale(Locale(identifier: "en"))
     }
 
-    private var eyebrow: LocalizedText {
-        station.summary.city ?? station.prefecture ?? station.summary.name
+    static func eyebrow(for station: StationDetail) -> LocalizedText {
+        if let city = station.summary.city {
+            return city
+        }
+        if let prefecture = station.prefecture {
+            return prefecture
+        }
+        return station.summary.name
     }
 
     private var subtitle: LocalizedText {

@@ -43,6 +43,6 @@ struct StationSearchTests {
     @Test func ftsQueryQuotesEveryWord() {
         #expect(StationLibrary.ftsQuery("kyo  to") == "\"kyo\"* \"to\"*")
         #expect(StationLibrary.ftsQuery("a\"b") == "\"ab\"*")
-        #expect(StationLibrary.ftsQuery(" \" ") == nil)
+        #expect(StationLibrary.ftsQuery(" \" ") == "\"\"")
     }
 }

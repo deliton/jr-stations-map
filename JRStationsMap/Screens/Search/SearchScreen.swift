@@ -38,7 +38,7 @@ struct SearchScreen: View {
         switch model.state {
         case .idle:
             if !recents.items.isEmpty {
-                RecentSearches(items: recents.items) { model.text = $0 }
+                RecentSearches(items: recents.items, onSelect: model.pick)
                     .accessibilityIdentifier("search.recent")
             }
         case .searching(let query):
@@ -47,22 +47,20 @@ struct SearchScreen: View {
             SearchEmptyState(query: results.query)
                 .accessibilityIdentifier("search.empty")
         case .results(let results):
-            SearchResultsList(query: results.query, groups: SearchGroup.groups(for: results), onSelect: open)
-                .accessibilityIdentifier("search.results")
+            SearchResultsList(
+                query: results.query,
+                groups: SearchGroup.groups(for: results),
+                onSelect: SearchOpener(model: model, recents: recents, router: router).open
+            )
+            .accessibilityIdentifier("search.results")
         case .failed:
             StatusMessage.failed(retry: model.retry)
         }
     }
-
-    private func open(_ result: SearchResult) {
-        guard let route = result.route else { return }
-        recents.add(model.text)
-        router.open(route)
-    }
 }
 
 #Preview("Search · Recent") {
-    SearchScreen(recents: RecentSearchStore(defaults: PreviewData.recentDefaults), isAnimated: false)
+    SearchScreen(recents: RecentSearchStore(defaults: PreviewData.recentDefaults()), isAnimated: false)
         .environment(Router())
         .environment(\.stationStore, PreviewData.library)
 }

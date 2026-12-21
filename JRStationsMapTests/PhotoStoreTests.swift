@@ -133,6 +133,38 @@ struct PhotoStoreTests {
         #expect(await store.entry(for: missing) == nil)
     }
 
+    @Test func twoViewsAskingAtOnceShareOneDownload() async throws {
+        let server = server
+        let clock = clock
+        let slow: PhotoStore.Fetch = { url in
+            try await Task.sleep(for: .milliseconds(200))
+            return try await server.fetch(url)
+        }
+        let store = PhotoStore(directory: directory, now: { clock.now }, fetch: slow)
+        async let first = store.data(for: Self.photo)
+        async let second = store.data(for: Self.photo)
+        let both = try await [first, second]
+        #expect(both[0] == both[1])
+        #expect(server.downloads(of: Self.photo) == 1)
+    }
+
+    @Test func aDamagedIndexStartsEmpty() async throws {
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        try Data("not json".utf8).write(to: directory.appendingPathComponent(PhotoStore.indexName))
+        let store = store()
+        #expect(await store.entries.isEmpty)
+        _ = try await store.data(for: Self.photo)
+        #expect(await store.entry(for: Self.photo)?.downloads == 1)
+    }
+
+    @Test func aCacheThatCannotWriteStillShowsThePhoto() async throws {
+        try Data().write(to: directory)
+        let store = store()
+        let data = try await store.data(for: Self.photo)
+        #expect(data == Data("kyoto.jpg #1".utf8))
+        #expect(await store.entry(for: Self.photo) == nil)
+    }
+
     @Test func fileNamesAreStableAndDistinct() {
         #expect(PhotoCacheKey.fileName(for: Self.photo) == PhotoCacheKey.fileName(for: Self.photo))
         #expect(PhotoCacheKey.fileName(for: Self.photo) != PhotoCacheKey.fileName(for: Self.other))

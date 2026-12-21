@@ -36,6 +36,10 @@ struct StatusMessage: View {
         )
     }
 
+    static var unreadable: StatusMessage {
+        StatusMessage(icon: .close, title: "読み込めませんでした", message: "駅のデータを開けませんでした。")
+    }
+
     static var missing: StatusMessage {
         StatusMessage(icon: .search, title: "見つかりません", message: "このデータはまだありません。")
     }
@@ -47,7 +51,6 @@ struct LoadingView<Value: Sendable, Content: View, Placeholder: View>: View {
     let content: (Value) -> Content
     let placeholder: () -> Placeholder
     @State private var state: Loadable<Value> = .loading
-    @State private var attempt = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(
@@ -72,10 +75,10 @@ struct LoadingView<Value: Sendable, Content: View, Placeholder: View>: View {
             case .missing:
                 StatusMessage.missing.transition(.settle)
             case .failed:
-                StatusMessage.failed(retry: retry).transition(.settle)
+                StatusMessage.unreadable.transition(.settle)
             }
         }
-        .task(id: attempt) { await run() }
+        .task { await run() }
     }
 
     private func run() async {
@@ -83,11 +86,6 @@ struct LoadingView<Value: Sendable, Content: View, Placeholder: View>: View {
         withAnimation(Motion.respecting(reduceMotion, Motion.fade)) {
             state = next
         }
-    }
-
-    private func retry() {
-        state = .loading
-        attempt += 1
     }
 }
 

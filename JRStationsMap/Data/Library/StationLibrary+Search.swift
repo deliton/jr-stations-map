@@ -3,11 +3,11 @@ import Foundation
 extension StationLibrary {
     static let foldOptions: String.CompareOptions = [.caseInsensitive, .diacriticInsensitive, .widthInsensitive]
 
-    static func ftsQuery(_ text: String) -> String? {
+    static func ftsQuery(_ text: String) -> String {
         let tokens = text.split(whereSeparator: \.isWhitespace)
             .map { $0.replacingOccurrences(of: "\"", with: "") }
             .filter { !$0.isEmpty }
-        guard !tokens.isEmpty else { return nil }
+        guard !tokens.isEmpty else { return "\"\"" }
         return tokens.map { "\"\($0)\"*" }.joined(separator: " ")
     }
 
@@ -40,8 +40,7 @@ extension StationLibrary {
                 length(s.name_ja), s.id
             LIMIT ?3
             """
-        let match = Self.ftsQuery(query) ?? "\"\""
-        return try database.rows(sql, [.text(match), .text(query), .integer(Self.searchLimit)]) {
+        return try database.rows(sql, [.text(Self.ftsQuery(query)), .text(query), .integer(Self.searchLimit)]) {
             Self.summary($0, from: 0)
         }
     }

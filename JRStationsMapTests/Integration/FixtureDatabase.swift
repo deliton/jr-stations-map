@@ -8,6 +8,8 @@ enum FixtureDatabase {
             source, license)
         VALUES ('S1', '東寺前駅', 'Tōjimae Station', 'とうじまええき', 34.98, 135.747, '京都市南区', 'Minami-ku, Kyoto',
             1997, 'open', 'test', 'CC0-1.0');
+        INSERT INTO photo VALUES ('Broken.jpg', 'station', 'S1', 0, NULL, NULL, '', NULL, 1, 1, 'Someone', NULL,
+            'CC0', NULL, 'https://commons.wikimedia.org/wiki/File:Broken.jpg', '2026-12-21');
         INSERT INTO station_other_line VALUES ('S1', '近畿日本鉄道', 'Kintetsu', '京都線', 'Kyoto Line');
         INSERT INTO place (id, category, name_ja, name_en, name_formal, city_ja, city_en, lat, lon, founded,
             height_m, heritage, summary_ja, summary_en, history_ja_md, history_en_md, hours_ja, hours_en,

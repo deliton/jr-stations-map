@@ -52,6 +52,10 @@ final class AppModel {
         await photos.purge()
     }
 
+    func retry() {
+        Task { await start() }
+    }
+
     func finishOnboarding() {
         settings.hasChosenLocation = true
         phase = .ready

@@ -133,6 +133,59 @@ struct HostedScreenTests {
         window.isHidden = true
     }
 
+    @Test func navigationShowsEveryRouteAndSearch() async throws {
+        let router = Router(path: [.line("Q1157044-jr-west")])
+        router.search()
+        let library = try StationLibrary.bundled()
+        let window = try Host.show(
+            AppNavigation(router: router, recents: RecentSearchStore(defaults: Fresh.defaults()))
+                .environment(\.stationStore, library)
+        )
+        try await Host.settle()
+        window.isHidden = true
+        let routes = try Host.show(
+            Self.screen(
+                VStack {
+                    RouteScreen(route: .station("Q801046"))
+                    RouteScreen(route: .place("none"))
+                    RouteScreen(route: .line("Q1157044-jr-west"))
+                },
+                store: library
+            )
+        )
+        try await Host.settle()
+        routes.isHidden = true
+    }
+
+    @Test(arguments: [true, false])
+    func placeScreenShowsAPlace(withCity: Bool) async throws {
+        let library = try StationLibrary(url: FixtureDatabase.make(withCity: withCity))
+        let window = try Host.show(Self.screen(PlaceScreen(id: "P1", isAnimated: false), store: library))
+        try await Host.settle()
+        #expect(try await library.place(id: "P1")?.stations.count == 1)
+        window.isHidden = true
+    }
+
+    @Test func placeWithoutAFormalNameShowsItsName() async throws {
+        let library = try StationLibrary(url: FixtureDatabase.make(withCity: true))
+        let place = try #require(try await library.place(id: "P1"))
+        let bare = PlaceDetail(
+            id: place.id, category: place.category, name: place.name, formalName: nil, city: nil,
+            coordinate: place.coordinate, founded: nil, heightMeters: nil, heritage: nil, summary: nil, history: nil,
+            hours: nil, admission: nil, notes: nil, photos: [], stations: []
+        )
+        let window = try Host.show(Self.screen(PlaceShell(place: bare), store: nil))
+        try await Host.settle()
+        window.isHidden = true
+    }
+
+    @Test(arguments: [Segment.history.id, Segment.explore.id])
+    func stationTabsShowTheirSection(section: String) async throws {
+        let window = try Host.show(StationShell(station: PreviewData.kyoto, isAnimated: false, section: section))
+        try await Host.settle()
+        window.isHidden = true
+    }
+
     @Test func splashAndOnboardingAnimate() async throws {
         let window = try Host.show(
             VStack {

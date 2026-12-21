@@ -79,10 +79,11 @@ actor PhotoStore {
         entry.lastUsed = date
         entry.bytes = data.count
         entry.isPermanent = entry.isPermanent || entry.downloads >= policy.downloadsToKeep
-        guard (try? data.write(to: file(name), options: .atomic)) != nil else { return }
-        entries[name] = entry
-        limitPermanentFiles()
-        saveIndex()
+        if (try? data.write(to: file(name), options: .atomic)) != nil {
+            entries[name] = entry
+            limitPermanentFiles()
+            saveIndex()
+        }
     }
 
     private func limitPermanentFiles() {
@@ -109,12 +110,15 @@ actor PhotoStore {
     }
 
     private func saveIndex() {
-        guard let data = try? JSONEncoder().encode(entries) else { return }
-        try? data.write(to: directory.appendingPathComponent(Self.indexName), options: .atomic)
+        let data = try? JSONEncoder().encode(entries)
+        try? data?.write(to: directory.appendingPathComponent(Self.indexName), options: .atomic)
     }
 
     private static func readIndex(at url: URL) -> [String: PhotoCacheEntry] {
-        guard let data = try? Data(contentsOf: url) else { return [:] }
-        return (try? JSONDecoder().decode([String: PhotoCacheEntry].self, from: data)) ?? [:]
+        do {
+            return try JSONDecoder().decode([String: PhotoCacheEntry].self, from: Data(contentsOf: url))
+        } catch {
+            return [:]
+        }
     }
 }

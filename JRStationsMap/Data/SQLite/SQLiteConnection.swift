@@ -79,7 +79,7 @@ final class SQLiteConnection {
 
     var userVersion: Int {
         get throws {
-            try rows("PRAGMA user_version") { $0.integer(0) }.first ?? 0
+            try rows("PRAGMA user_version") { $0.integer(0) }.reduce(0, +)
         }
     }
 

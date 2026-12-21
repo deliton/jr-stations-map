@@ -35,15 +35,29 @@ struct PlaceShell: View {
                 TextCard(paragraphs: [place.summary, place.history].compactMap { $0 })
                     .padding(.horizontal, Space.pt16)
                 ForEach(place.stations) { link in
-                    JRButton(title: "最寄り駅", icon: .train, kind: .secondary) {
-                        router.open(.station(link.station.id))
-                    }
-                    .padding(.horizontal, Space.pt16)
+                    PlaceStationButton(link: link, onOpen: router.open)
+                        .padding(.horizontal, Space.pt16)
                 }
             }
             .padding(.bottom, Space.pt40)
         }
         .ignoresSafeArea(edges: .top)
         .accessibilityIdentifier("place.\(place.id)")
+    }
+}
+
+struct PlaceStationButton: View {
+    let link: PlaceStation
+    let onOpen: (Route) -> Void
+    @Environment(\.locale) private var locale
+
+    var body: some View {
+        JRButton(title: "最寄り駅", icon: .train, kind: .secondary, action: select)
+            .accessibilityValue(Text(link.station.name.resolved(for: locale)))
+            .accessibilityIdentifier("place.station.\(link.station.id)")
+    }
+
+    func select() {
+        onOpen(.station(link.station.id))
     }
 }

@@ -1,9 +1,19 @@
 import CoreLocation
 import SwiftUI
 
+protocol LocationAuthorizing {
+    func requestWhenInUseAuthorization()
+}
+
+extension CLLocationManager: LocationAuthorizing {}
+
 @MainActor
 final class LocationPermission {
-    private let manager = CLLocationManager()
+    private let manager: LocationAuthorizing
+
+    init(manager: LocationAuthorizing = CLLocationManager()) {
+        self.manager = manager
+    }
 
     func request() {
         manager.requestWhenInUseAuthorization()
@@ -13,7 +23,7 @@ final class LocationPermission {
 struct OnboardingMap: View {
     static let columns = 15
     static let rows = 14
-    var isAnimated = true
+    let isAnimated: Bool
 
     var body: some View {
         ZStack {
@@ -76,7 +86,7 @@ struct LocationPermissionScreen: View {
         .background(Color(.inkSurface))
     }
 
-    private func useLocation() {
+    func useLocation() {
         permission?.request()
         onDone()
     }

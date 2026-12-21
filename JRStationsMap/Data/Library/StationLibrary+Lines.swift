@@ -12,7 +12,7 @@ extension StationLibrary {
             id: row.text(column),
             name: LocalizedText(japanese: row.text(column + 1), translation: row.optionalText(column + 2)),
             colorHex: row.optionalText(column + 3),
-            kind: LineKind(rawValue: row.text(column + 4)) ?? .conventional,
+            kind: LineKind(data: row.text(column + 4)),
             operatorName: LocalizedText(japanese: row.text(column + 5), translation: row.optionalText(column + 6)),
             towardStart: .either(japanese: row.optionalText(column + 7), english: row.optionalText(column + 8)),
             towardEnd: .either(japanese: row.optionalText(column + 9), english: row.optionalText(column + 10)),

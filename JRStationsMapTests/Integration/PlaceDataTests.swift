@@ -54,5 +54,6 @@ struct PlaceDataTests {
         let other = try #require(station.otherLines.first)
         #expect(other.operatorName == LocalizedText(japanese: "近畿日本鉄道", english: "Kintetsu"))
         #expect(other.lineName.english == "Kyoto Line")
+        #expect(station.photos.isEmpty)
     }
 }
