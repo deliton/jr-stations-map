@@ -84,6 +84,25 @@ struct PhotoThumb: Hashable {
     ]
 }
 
+struct SelectionRing: ViewModifier {
+    let isSelected: Bool
+
+    func body(content: Content) -> some View {
+        content.overlay {
+            RoundedRectangle(cornerRadius: Radius.pt12, style: .continuous)
+                .strokeBorder(Color(.ink), lineWidth: 2)
+                .padding(-2)
+                .opacity(isSelected ? 1 : 0)
+        }
+    }
+}
+
+extension View {
+    func selectionRing(_ isSelected: Bool) -> some View {
+        modifier(SelectionRing(isSelected: isSelected))
+    }
+}
+
 struct PhotoThumbnail: View {
     let thumb: PhotoThumb
     let index: Int
@@ -96,12 +115,7 @@ struct PhotoThumbnail: View {
                 PhotoPlaceholder()
                     .aspectRatio(4 / 3, contentMode: .fit)
                     .clipShape(RoundedRectangle(cornerRadius: Radius.pt10, style: .continuous))
-                    .overlay {
-                        RoundedRectangle(cornerRadius: Radius.pt12, style: .continuous)
-                            .strokeBorder(Color(.ink), lineWidth: 2)
-                            .padding(-2)
-                            .opacity(isSelected ? 1 : 0)
-                    }
+                    .selectionRing(isSelected)
                 HStack(spacing: Space.pt5) {
                     JRIcon(resource: thumb.icon, size: Size.iconXS)
                     Text(thumb.caption.resolved(for: locale))

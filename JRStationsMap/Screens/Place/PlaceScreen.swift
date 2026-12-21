@@ -7,9 +7,9 @@ struct PlaceScreen: View {
 
     var body: some View {
         LoadingView(
-            load: { [store, id] in try await store?.place(id: id) },
+            load: { [store, id] in try await PlaceContent.load(id: id, from: store) },
             isAnimated: isAnimated,
-            content: { PlaceShell(place: $0) },
+            content: { PlaceOverview(content: $0, isAnimated: isAnimated) },
             placeholder: { StationSkeleton() }
         )
         .background(Color(.bgPage))
@@ -17,70 +17,84 @@ struct PlaceScreen: View {
     }
 }
 
-struct PlaceShell: View {
-    let place: PlaceDetail
+struct PlaceOverview: View {
+    let content: PlaceContent
+    var isAnimated = true
+    var showsMap = true
     @Environment(Router.self) private var router
     @Environment(\.openURL) private var openURL
+    @Environment(\.locale) private var locale
+
+    private var place: PlaceDetail { content.place }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
-                CachedPhoto(photo: place.photos.first)
-                    .aspectRatio(4 / 3, contentMode: .fit)
+                PlacePhotoCarousel(photos: place.photos)
                 TitleBlock(
-                    eyebrow: place.city ?? place.name,
+                    eyebrow: PlaceFacts.eyebrow(for: place),
                     name: place.name,
-                    subtitle: place.formalName.map { LocalizedText(japanese: $0, english: $0) } ?? place.name,
+                    subtitle: PlaceFacts.subtitle(for: place),
                     style: .place
                 )
-                TextCard(paragraphs: [place.summary, place.history].compactMap { $0 })
+                .reveal(order: 1, isAnimated: isAnimated)
+                details
                     .padding(.horizontal, Space.pt16)
-                ForEach(place.stations) { link in
-                    PlaceStationButton(link: link, onOpen: router.open)
-                        .padding(.horizontal, Space.pt16)
-                }
-                if let website = place.website {
-                    PlaceWebsiteButton(url: website, onOpen: openURL.callAsFunction)
-                        .padding(.horizontal, Space.pt16)
-                }
-                CreditsButton(kind: .chip, onOpen: router.open)
-                    .padding(.horizontal, Space.pt16)
-                    .accessibilityIdentifier("place.credits")
+                    .reveal(order: 2, isAnimated: isAnimated)
             }
             .padding(.bottom, Space.pt40)
         }
+        .background(Color(.bgPage))
         .ignoresSafeArea(edges: .top)
         .accessibilityIdentifier("place.\(place.id)")
     }
+
+    private var details: some View {
+        VStack(alignment: .leading, spacing: Space.pt24) {
+            VStack(alignment: .leading, spacing: Space.pt16) {
+                PlaceActions(mapsURL: PlaceFacts.mapsURL(for: place), website: place.website, onOpen: open)
+                stats
+            }
+            PlaceStory(place: place)
+            goodToKnow
+            PlaceStationsSection(stations: content.stations, onOpen: router.open)
+            if showsMap {
+                PlaceMapCard(place: place, stations: content.stations)
+            }
+            CreditsButton(kind: .chip, onOpen: router.open)
+                .accessibilityIdentifier("place.credits")
+        }
+    }
+
+    @ViewBuilder private var stats: some View {
+        let stats = PlaceFacts.stats(for: content, locale: locale)
+        if !stats.isEmpty {
+            StatGrid(stats: stats)
+                .accessibilityElement(children: .contain)
+                .accessibilityIdentifier("place.stats")
+        }
+    }
+
+    @ViewBuilder private var goodToKnow: some View {
+        let rows = PlaceFacts.goodToKnow(for: content)
+        if !rows.isEmpty {
+            PlaceSection(title: "知っておきたいこと", id: "goodToKnow") {
+                KeyValueList(rows: rows)
+            }
+        }
+    }
+
+    func open(_ url: URL) {
+        openURL(url)
+    }
 }
 
-struct PlaceStationButton: View {
-    let link: PlaceStation
-    let onOpen: (Route) -> Void
-    @Environment(\.locale) private var locale
-
-    var body: some View {
-        JRButton(title: "最寄り駅", icon: .train, kind: .secondary, action: select)
-            .accessibilityValue(Text(link.station.name.resolved(for: locale)))
-            .accessibilityIdentifier("place.station.\(link.station.id)")
-    }
-
-    func select() {
-        onOpen(.station(link.station.id))
-    }
+#Preview("Place · Overview") {
+    PlaceOverview(content: PlaceSample.toji, isAnimated: false, showsMap: false)
+        .environment(Router())
 }
 
-struct PlaceWebsiteButton: View {
-    let url: URL
-    let onOpen: (URL) -> Void
-
-    var body: some View {
-        JRButton(title: "公式サイト", icon: .arrowRight, kind: .secondary, action: select)
-            .accessibilityHint(Text(url.absoluteString))
-            .accessibilityIdentifier("place.website")
-    }
-
-    func select() {
-        onOpen(url)
-    }
+#Preview("Place · Few details") {
+    PlaceOverview(content: PlaceSample.bare, isAnimated: false, showsMap: false)
+        .environment(Router())
 }

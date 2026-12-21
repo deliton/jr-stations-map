@@ -32,6 +32,8 @@ struct PlaceDataTests {
         #expect(place.website?.absoluteString == (latest ? "https://toji.or.jp/" : nil))
         #expect(place.notes?.english == "Market on the 21st")
         #expect(place.photos.map(\.author) == ["Someone"])
+        #expect(place.sources.map(\.title) == (latest ? ["東寺"] : []))
+        #expect(place.sources.first?.notice.english == (latest ? "Source: Wikipedia" : nil))
         #expect(place.stations.count == 1)
         let station = try #require(place.stations.first)
         #expect(station.station.name.english == "Tōjimae Station")

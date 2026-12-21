@@ -41,7 +41,9 @@ enum FixtureDatabase {
         var handle: OpaquePointer?
         guard sqlite3_open(url.path, &handle) == SQLITE_OK, let handle else { throw FixtureError.open }
         defer { sqlite3_close(handle) }
-        try run(try schema(), on: handle)
+        try run(
+            try schema().replacingOccurrences(of: "('station', 'town')", with: "('station', 'town', 'place')"),
+            on: handle)
         try setCity(latest, on: handle)
         let insert =
             latest
@@ -51,9 +53,17 @@ enum FixtureDatabase {
         try run(insert, on: handle)
         if latest {
             try addWebsite(on: handle)
+            try run(placeSource, on: handle)
         }
         return url
     }
+
+    static let placeSource = """
+        INSERT INTO text_notice (id, body_ja, body_en) VALUES (1, '出典：ウィキペディア', 'Source: Wikipedia');
+        INSERT INTO text_source VALUES ('place', 'P1', 'S1', '東寺', 'https://ja.wikipedia.org/wiki/東寺',
+            'https://ja.wikipedia.org/w/index.php?title=東寺&action=history', 1, NULL, 'CC BY-SA 4.0',
+            'https://creativecommons.org/licenses/by-sa/4.0/', 1);
+        """
 
     static func setCity(_ present: Bool, on handle: OpaquePointer) throws {
         let hasCity = try columns(of: "place", on: handle).contains("city_ja")

@@ -39,8 +39,11 @@ extension StationLibrary {
             heritage, summary_ja, summary_en, history_ja_md, history_en_md, notes_ja_md, notes_en_md,
             \(try websiteColumn()) FROM place WHERE id = ?1
             """
-        guard let place = try database.first(sql, [.text(id)], row: Self.place) else { return nil }
-        return place.with(photos: try photos(owner: "place", id: id), stations: try stations(nearPlace: id))
+        guard var place = try database.first(sql, [.text(id)], row: Self.place) else { return nil }
+        place.photos = try photos(owner: "place", id: id)
+        place.stations = try stations(nearPlace: id)
+        place.sources = try sources(owner: "place", id: id)
+        return place
     }
 
     static func place(_ row: SQLiteRow) -> PlaceDetail {
@@ -60,9 +63,7 @@ extension StationLibrary {
             summary: text(12),
             history: text(14),
             notes: text(16),
-            website: row.optionalText(18).flatMap(PlaceDetail.website),
-            photos: [],
-            stations: []
+            website: row.optionalText(18).flatMap(PlaceDetail.website)
         )
     }
 

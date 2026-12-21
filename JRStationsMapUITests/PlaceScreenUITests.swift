@@ -29,4 +29,39 @@ final class PlaceScreenUITests: XCTestCase {
         station.tap()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 10))
     }
+
+    @MainActor
+    func testTojiShowsItsPhotoCreditFactsLinksAndMap() throws {
+        let app = AppLaunch.app(route: "place/Q1046403")
+        app.launch()
+
+        XCTAssertTrue(AppLaunch.element(in: app, "place.Q1046403").waitForExistence(timeout: 15))
+        XCTAssertTrue(app.staticTexts["Tō-ji Temple"].exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "place.photos").exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "station.photoCredit").exists)
+        XCTAssertTrue(app.buttons["place.maps"].exists)
+        XCTAssertTrue(app.buttons["place.website"].exists)
+        XCTAssertTrue(AppLaunch.element(in: app, "place.stats").exists)
+        AppLaunch.attach(app, named: "Tō-ji", to: self)
+        let credits = app.buttons["place.credits"]
+        for _ in 0..<5 where !credits.isHittable {
+            app.swipeUp()
+        }
+        XCTAssertTrue(credits.isHittable)
+        XCTAssertTrue(AppLaunch.element(in: app, "place.map").exists)
+        XCTAssertTrue(app.buttons["place.station.Q55670097"].exists)
+        AppLaunch.attach(app, named: "Tō-ji, stations and map", to: self)
+    }
+
+    @MainActor
+    func testTojiReadsInJapanese() throws {
+        let app = AppLaunch.app(language: "ja", locale: "ja_JP", route: "place/Q1046403")
+        app.launch()
+
+        XCTAssertTrue(AppLaunch.element(in: app, "place.Q1046403").waitForExistence(timeout: 15))
+        XCTAssertTrue(app.staticTexts["東寺"].exists)
+        XCTAssertTrue(app.buttons["Googleマップで開く"].exists)
+        XCTAssertTrue(app.buttons["公式サイト"].exists)
+        AppLaunch.attach(app, named: "東寺", to: self)
+    }
 }
