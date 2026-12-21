@@ -28,7 +28,7 @@ struct DataPresentationTests {
     }
 
     @Test func aLineWithoutEndsShowsItsCompany() {
-        let line = StationLibraryTests.line(id: "x", name: "x", popular: true, official: "x")
+        let line = StationLibraryTests.line(id: "x", name: "x")
         #expect(line.direction == line.operatorName)
     }
 
