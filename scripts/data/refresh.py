@@ -116,7 +116,8 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
     known = {s["id"] for s in stations}
-    raw["codes"] = station_rules.with_numbers(raw["codes"], fixes["numbers"], known)
+    codes = station_rules.without_numbers(raw["codes"], fixes["wrong_numbers"])
+    raw["codes"] = station_rules.with_numbers(codes, fixes["numbers"], known)
     raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
     raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])

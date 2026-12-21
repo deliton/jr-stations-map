@@ -10,7 +10,8 @@ from geo import distance_km
 
 TOKYO = (35.681236, 139.767125)
 IN_SERVICE = ("open", "suspended")
-NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}$")
+NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}(?:-\d)?$")
+NUMBER_PREFIX = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?")
 TELEGRAPH = re.compile(r"^[\u30a1-\u30fa\u30fc]{1,4}$")
 SHINKANSEN = "新幹線"
 PREFIX_SHARE = 0.1
@@ -56,7 +57,8 @@ def shared_numbers(codes: dict[str, dict], stations: dict[str, dict]) -> dict[st
 
 
 def prefix(number: str) -> str:
-    return number.rstrip("0123456789")
+    found = NUMBER_PREFIX.match(number)
+    return found.group(0) if found else number
 
 
 def edges_by_line(adjacency: list[dict], station_lines: list[dict]) -> dict[str, set[frozenset]]:
