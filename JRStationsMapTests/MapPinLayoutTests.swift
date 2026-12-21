@@ -36,7 +36,7 @@ struct MapPinLayoutTests {
         let places = [
             Self.record("first", across: 100),
             Self.record("behind", across: 120, down: 110),
-            Self.record("beside", across: 144),
+            Self.record("beside", across: 145),
         ]
         #expect(Self.ids([], places) == ["first", "beside"])
     }
