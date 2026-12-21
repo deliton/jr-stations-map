@@ -29,7 +29,9 @@ def line(stations: list[tuple[str, str | None]]) -> dict:
 
 class PlaceSourceTests(unittest.TestCase):
     def setUp(self) -> None:
-        self.new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
+        self.new = refresh.collect(
+            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, locate=fixtures.locate
+        )
         self.places = {place["id"]: place for place in self.new["places"]}
 
     def test_class_with_most_sitelinks_wins_a_shared_label(self) -> None:
@@ -324,7 +326,9 @@ class NearbyTests(unittest.TestCase):
 
 class PlaceDatabaseTests(unittest.TestCase):
     def test_places_reach_the_database(self) -> None:
-        new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)
+        new = refresh.collect(
+            fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request, locate=fixtures.locate
+        )
         with tempfile.TemporaryDirectory() as folder:
             database = Path(folder) / "db.sqlite"
             refresh.refresh(Path(folder) / "data", database, "2027-01-01", new, "N02-26")
