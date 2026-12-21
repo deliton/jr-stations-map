@@ -33,7 +33,7 @@ final class SearchUITests: XCTestCase {
 
         app.buttons["Clear search"].tap()
         field.typeText("nara")
-        let line = AppLaunch.button(in: app, containing: "Nara Line")
+        let line = AppLaunch.button(in: app, containing: "Kyōto → Nara")
         XCTAssertTrue(line.waitForExistence(timeout: 10))
         line.tap()
         XCTAssertTrue(AppLaunch.element(in: app, "line.Q1157044-jr-west").waitForExistence(timeout: 10))
