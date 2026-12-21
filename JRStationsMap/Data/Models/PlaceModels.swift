@@ -33,16 +33,10 @@ struct PlaceDetail: Identifiable, Hashable, Sendable {
     let history: LocalizedText?
     let notes: LocalizedText?
     let website: URL?
-    let photos: [Photo]
-    let stations: [PlaceStation]
-
-    func with(photos: [Photo], stations: [PlaceStation]) -> PlaceDetail {
-        PlaceDetail(
-            id: id, category: category, name: name, formalName: formalName, city: city, coordinate: coordinate,
-            founded: founded, heightMeters: heightMeters, heritage: heritage, summary: summary, history: history,
-            notes: notes, website: website, photos: photos, stations: stations
-        )
-    }
+    var dataSource: String?
+    var photos: [Photo] = []
+    var stations: [PlaceStation] = []
+    var sources: [TextSource] = []
 }
 
 extension PlaceDetail {
