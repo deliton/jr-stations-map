@@ -8,7 +8,7 @@ struct TownFact: Hashable, Sendable {
     init?(town: TownHistory?) {
         guard let town, let first = town.highlights.first else { return nil }
         self.town = town.name
-        text = first
+        text = first.text
         source = town.sources.first
     }
 }

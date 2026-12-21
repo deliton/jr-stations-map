@@ -17,10 +17,12 @@ struct GlossaryCard: View {
                 Text(entry.term.resolved(for: locale))
                     .jrTextStyle(.term)
                     .foregroundStyle(Color(.ink))
-                Text(entry.term.counterpart(for: locale))
-                    .jrTextStyle(.jpTerm)
-                    .foregroundStyle(Color(.historyText))
-                    .accessibilityHidden(true)
+                if entry.term.english != entry.term.japanese {
+                    Text(entry.term.counterpart(for: locale))
+                        .jrTextStyle(.jpTerm)
+                        .foregroundStyle(Color(.historyText))
+                        .accessibilityHidden(true)
+                }
             }
             Text(entry.definition.resolved(for: locale))
                 .jrTextStyle(.bodyCompact)
