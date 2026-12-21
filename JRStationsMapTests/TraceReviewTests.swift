@@ -64,7 +64,7 @@ struct TraceOverMap: View {
 
     var body: some View {
         ZStack {
-            Image(uiImage: map)
+            Image(uiImage: map).accessibilityHidden(true)
             Canvas { context, size in
                 var trace = view.trace
                 trace.nearby = []

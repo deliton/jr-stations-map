@@ -30,13 +30,14 @@ struct TraceCurveTests {
     @Test func theCurvePassesThroughEveryPointWithoutStraying() {
         let corners = points([(0, 0), (10, 10), (20, 0), (30, 10)])
         var stops: [CGPoint] = []
-        TraceCurve.path(through: corners).forEach { element in
+        func note(_ element: Path.Element) {
             switch element {
             case .move(let point), .line(let point): stops.append(point)
             case .curve(let point, _, _), .quadCurve(let point, _): stops.append(point)
             case .closeSubpath: break
             }
         }
+        TraceCurve.path(through: corners).forEach(note)
         #expect(stops == corners)
         let bounds = TraceCurve.path(through: corners).boundingRect
         #expect(CGRect(x: -2, y: -2, width: 34, height: 14).contains(bounds))
@@ -56,8 +57,8 @@ struct TraceLabelsTests {
     let size = CGSize(width: 300, height: 170)
     let text = CGSize(width: 60, height: 16)
 
-    private func ring(_ x: CGFloat, _ y: CGFloat) -> CGRect {
-        CGRect(x: x - 6, y: y - 6, width: 12, height: 12)
+    private func ring(_ across: CGFloat, _ down: CGFloat) -> CGRect {
+        CGRect(x: across - 6, y: down - 6, width: 12, height: 12)
     }
 
     @Test func aFreeEndHasItsNameOnTheRight() throws {
@@ -79,7 +80,9 @@ struct TraceLabelsTests {
     }
 
     @Test func aBranchNameWithoutRoomIsLeftOut() {
-        let line = (0..<300).flatMap { x in (0..<34).map { y in CGPoint(x: Double(x), y: Double(y) * 5) } }
+        let line = (0..<300).flatMap { column in
+            (0..<34).map { row in CGPoint(x: Double(column), y: Double(row) * 5) }
+        }
         let labels = TraceLabels(size: size, line: line, rings: [ring(100, 80), ring(200, 80)])
         let boxes = labels.place([(size: text, isMain: true), (size: text, isMain: false)])
         #expect(boxes[0] != nil)
