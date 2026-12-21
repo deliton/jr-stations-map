@@ -32,13 +32,14 @@ def request_json(
     opener: Opener = default_opener,
     sleep: Callable[[float], None] = time.sleep,
     attempts: int = 4,
+    timeout: float = TIMEOUT,
 ) -> dict:
     body = urllib.parse.urlencode(data).encode() if data is not None else None
     headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
     request = urllib.request.Request(url, data=body, headers=headers)
     for attempt in range(attempts):
         try:
-            return json.loads(opener(request, TIMEOUT))
+            return json.loads(opener(request, timeout))
         except urllib.error.HTTPError as error:
             if error.code not in RETRY_STATUSES or attempt == attempts - 1:
                 raise

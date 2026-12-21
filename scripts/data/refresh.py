@@ -91,9 +91,14 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
     }
 
 
-def place_counts(stations: list[dict], links: list[dict]) -> dict[str, int]:
-    linked = {row["station_id"] for row in links}
-    return {"shown_with_places": sum(1 for s in stations if is_shown(s) and s["id"] in linked)}
+def place_counts(stations: list[dict], links: list[dict], categories: dict[str, str]) -> dict[str, int]:
+    shown = {s["id"] for s in stations if is_shown(s)}
+    linked = {row["station_id"] for row in links} & shown
+    result = {"shown_with_places": len(linked)}
+    for category in ("food", "view"):
+        near = {row["station_id"] for row in links if categories[row["place_id"]] == category and not row["stops"]}
+        result[f"shown_with_{category}_walk"] = len(near & shown)
+    return result
 
 
 def with_places(new: dict, request, previous: list[dict]) -> dict:
@@ -105,13 +110,14 @@ def coverage(new: dict) -> dict[str, dict[str, int]]:
     with_photo = collections.Counter(p["owner_id"] for p in new["photos"])
     with_others = {row["station"] for row in new["other_lines"]}
     shaped = {shape["line"] for shape in new["line_shapes"]}
+    categories = {place["id"]: place["category"] for place in new["places"]}
     result = {}
     for operator in [o["id"] for o in new["operators"]] + ["all"]:
         own = [line for line in new["lines"] if operator in ("all", line["operator"])]
         on_line = {row["station"] for line in own for row in line["stations"]}
         stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
         result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped)
-        result[operator] |= place_counts(stations, new["station_places"])
+        result[operator] |= place_counts(stations, new["station_places"], categories)
     return result
 
 
@@ -160,7 +166,7 @@ def collect(
 def save(data_dir: Path, new: dict, today: str, edition: str) -> None:
     for name in (*dataset.TABLES, "coverage"):
         dataset.write(data_dir, name, new[name])
-    sources = ["wikidata", "wikimedia-commons", "mlit-n02"]
+    sources = ["wikidata", "wikimedia-commons", "mlit-n02", "openstreetmap"]
     dataset.write(data_dir, "meta", {"fetched_on": today, "sources": sources, "mlit_edition": edition})
 
 
@@ -181,7 +187,8 @@ def pr_body(report: str, today: str) -> str:
             "",
             "## After",
             "",
-            f"`data/` and the bundled database hold the Wikidata, Commons and MLIT N02 snapshot of {today}.",
+            "`data/` and the bundled database hold the Wikidata, Commons, MLIT N02 and OpenStreetMap snapshot "
+            f"of {today}.",
             "",
             "## How",
             "",

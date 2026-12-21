@@ -1,6 +1,5 @@
 import Foundation
 import MapKit
-import SQLite3
 
 struct StationRecord: Identifiable {
     let id: String
@@ -67,27 +66,21 @@ final class StationDatabase {
         AND lat BETWEEN ?1 AND ?2 AND lon BETWEEN ?3 AND ?4
         """
 
-    private let handle: OpaquePointer
+    private let connection: SQLiteConnection
 
     init(url: URL) throws {
-        var pointer: OpaquePointer?
-        let status = sqlite3_open_v2(url.path, &pointer, SQLITE_OPEN_READONLY, nil)
-        guard status == SQLITE_OK, let pointer else {
-            sqlite3_close(pointer)
-            throw StationDatabaseError.open(String(cString: sqlite3_errstr(status)))
-        }
-        handle = pointer
+        connection = try SQLiteConnection(url: url)
     }
 
-    deinit {
-        sqlite3_close(handle)
-    }
-
-    static func bundled(in bundle: Bundle = .main) throws -> StationDatabase {
+    static func bundledURL(in bundle: Bundle = .main) throws -> URL {
         guard let url = bundle.url(forResource: resourceName, withExtension: "sqlite") else {
             throw StationDatabaseError.open("\(resourceName).sqlite is not in the app bundle")
         }
-        return try StationDatabase(url: url)
+        return url
+    }
+
+    static func bundled(in bundle: Bundle = .main) throws -> StationDatabase {
+        try StationDatabase(url: bundledURL(in: bundle))
     }
 
     func stations(
@@ -95,18 +88,13 @@ final class StationDatabase {
         limit: Int,
         language: StationLanguage = .preferred()
     ) throws -> StationPage {
-        let bounds = [area.south, area.north, area.west, area.east]
+        let bounds = [area.south, area.north, area.west, area.east].map(SQLiteValue.real)
         let filter = Self.openStationsInArea
-        let total = try rows("SELECT COUNT(*) " + filter, bounds) { Int(sqlite3_column_int64($0, 0)) }.reduce(0, +)
+        let total = try connection.rows("SELECT COUNT(*) " + filter, bounds) { $0.integer(0) }.reduce(0, +)
         guard total <= limit else { return StationPage(total: total, stations: []) }
         let sql = "SELECT id, \(language.title), lat, lon " + filter + " ORDER BY id"
-        let stations = try rows(sql, bounds) { statement in
-            StationRecord(
-                id: Self.text(statement, 0),
-                title: Self.text(statement, 1),
-                latitude: sqlite3_column_double(statement, 2),
-                longitude: sqlite3_column_double(statement, 3)
-            )
+        let stations = try connection.rows(sql, bounds) { row in
+            StationRecord(id: row.text(0), title: row.text(1), latitude: row.real(2), longitude: row.real(3))
         }
         return StationPage(total: total, stations: stations)
     }
@@ -117,12 +105,8 @@ final class StationDatabase {
             JOIN line ON line.id = line_shape.line_id WHERE line_shape.zoom = ?1
             ORDER BY line.name_kind, line.id
             """
-        return try rows(sql, [detail.zoom]) { statement in
-            ShapeRow(
-                lineID: Self.text(statement, 0),
-                hex: Self.optionalText(statement, 1),
-                polylines: Self.text(statement, 2)
-            )
+        return try connection.rows(sql, [.real(detail.zoom)]) { row in
+            ShapeRow(lineID: row.text(0), hex: row.optionalText(1), polylines: row.text(2))
         }
         .flatMap { row in
             row.polylines.split(separator: " ").enumerated().map { index, piece in
@@ -134,34 +118,5 @@ final class StationDatabase {
                 )
             }
         }
-    }
-
-    func rows<Row>(_ sql: String, _ values: [Double], row: (OpaquePointer) -> Row) throws -> [Row] {
-        var pointer: OpaquePointer?
-        guard sqlite3_prepare_v2(handle, sql, -1, &pointer, nil) == SQLITE_OK, let statement = pointer else {
-            throw StationDatabaseError.query(String(cString: sqlite3_errmsg(handle)))
-        }
-        defer { sqlite3_finalize(statement) }
-        for (index, value) in values.enumerated() {
-            sqlite3_bind_double(statement, Int32(index + 1), value)
-        }
-        var result: [Row] = []
-        var status = sqlite3_step(statement)
-        while status == SQLITE_ROW {
-            result.append(row(statement))
-            status = sqlite3_step(statement)
-        }
-        guard status == SQLITE_DONE else {
-            throw StationDatabaseError.query(String(cString: sqlite3_errmsg(handle)))
-        }
-        return result
-    }
-
-    static func optionalText(_ statement: OpaquePointer, _ column: Int32) -> String? {
-        sqlite3_column_text(statement, column).map { String(cString: $0) }
-    }
-
-    static func text(_ statement: OpaquePointer, _ column: Int32) -> String {
-        sqlite3_column_text(statement, column).map { String(cString: $0) } ?? ""
     }
 }

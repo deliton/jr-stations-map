@@ -7,8 +7,7 @@ final class HomeScreenUITests: XCTestCase {
 
     @MainActor
     func testHomeMapShowsTheJRStationsAroundKyoto() throws {
-        let app = XCUIApplication()
-        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
+        let app = AppLaunch.app()
         app.launch()
 
         let status = app.staticTexts["map.status"]
