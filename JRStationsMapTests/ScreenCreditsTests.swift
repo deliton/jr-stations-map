@@ -142,7 +142,7 @@ struct ScreenCreditsTests {
         ("写真：%@ · %@", "Photo: %1$@ · %2$@"),
         ("文章：ウィキペディア「%@」の要約 · %@", "Text: adapted from Wikipedia “%1$@” · %2$@"),
         ("場所のデータ：%@（%@）", "Place data: %1$@ (%2$@)"),
-        ("路線の形：国土数値情報（鉄道データ）（国土交通省）を加工 · %@", "Line shapes: MLIT 国土数値情報 railway data, processed · %@"),
+        ("路線の形：国土数値情報（鉄道データ）（国土交通省）を加工 · %@", "Line shapes: MLIT 国土数値情報, processed · %@"),
     ])
     func footerTextIsTranslated(key: String, english: String) throws {
         let bundle = try AppStrings.bundle("en")
