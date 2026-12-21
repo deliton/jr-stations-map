@@ -51,6 +51,7 @@ struct StationOverview: View {
             }
             .padding(.bottom, Space.pt40)
         }
+        .background(Color(.bgPage))
         .ignoresSafeArea(edges: .top)
         .accessibilityIdentifier("station.\(detail.id)")
     }
