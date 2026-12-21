@@ -17,6 +17,7 @@ class Rules:
     real_gaps: frozenset[str] = frozenset()
     main_only: frozenset[str] = frozenset()
     no_official_color: frozenset[str] = frozenset()
+    off_line: dict[str, frozenset[str]] = field(default_factory=dict)
 
 
 def load(path: Path = RULES) -> Rules:
@@ -30,6 +31,7 @@ def load(path: Path = RULES) -> Rules:
         real_gaps=frozenset(raw["real_gaps"]),
         main_only=frozenset(raw["main_only"]),
         no_official_color=frozenset(raw["no_official_color"]),
+        off_line={line: frozenset(stations) for line, stations in raw["off_line"].items()},
     )
 
 
@@ -84,5 +86,7 @@ def keep(line: dict, items: dict[str, dict], rules: Rules) -> bool:
 
 
 def colored(line: dict, rules: Rules) -> dict:
+    if line["qid"] in rules.no_official_color:
+        return {**line, "color": None}
     color = rules.colors.get(line["qid"] or "") or rules.colors.get(line["id"])
     return {**line, "color": color} if color else line

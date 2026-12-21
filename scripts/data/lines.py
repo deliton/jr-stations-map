@@ -39,6 +39,21 @@ def station_codes(codes: list[dict]) -> dict[str, dict]:
     return {station: {k: sorted(v) for k, v in parts.items()} for station, parts in result.items()}
 
 
+def shared_numbers(codes: dict[str, dict], stations: dict[str, dict]) -> dict[str, dict]:
+    family: dict[str, set[str]] = defaultdict(set)
+    for sid, station in stations.items():
+        if station.get("parent_id"):
+            family[station["parent_id"]].add(sid)
+            family[sid].add(station["parent_id"])
+    result = dict(codes)
+    for sid, relatives in family.items():
+        numbers = set(codes.get(sid, {}).get("number", []))
+        numbers |= {n for other in relatives for n in codes.get(other, {}).get("number", [])}
+        own = codes.get(sid, {"number": [], "telegraph": [], "other": []})
+        result[sid] = {**own, "number": sorted(numbers)}
+    return result
+
+
 def prefix(number: str) -> str:
     return number.rstrip("0123456789")
 
@@ -247,14 +262,14 @@ def derive(
     data = line_rules.fold(data, rules)
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
-    codes = station_codes(data["codes"])
+    codes = shared_numbers(station_codes(data["codes"]), stations)
     usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
     items = {item["id"]: item for item in data["line_items"]}
     combined = combined_edges(data, usable, sections, features)
     signals = {sid for sid, s in stations.items() if line_rules.is_signal(s)}
     graphs = {}
     for key in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
-        pairs = line_rules.contract(combined[key], signals)
+        pairs = line_rules.contract(combined[key], signals | rules.off_line.get(key[0], frozenset()))
         if pairs:
             graphs[key] = graph_of(pairs, coords)
     lines = []
