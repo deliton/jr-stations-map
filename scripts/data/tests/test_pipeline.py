@@ -11,7 +11,7 @@ import diff
 import manifest
 import refresh
 
-from tests import fixtures
+from tests import fixtures, text_fixtures
 
 
 class PipelineTests(unittest.TestCase):
@@ -65,48 +65,149 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(2,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(3,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
-    def test_town_text_reaches_the_database(self) -> None:
-        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
-        source = {
-            "url": "https://ja.wikipedia.org/wiki/x",
-            "history_url": "https://ja.wikipedia.org/w/index.php?title=x&action=history",
-            "revision": 7,
-            "license": "CC BY-SA 4.0",
-        }
-        town = {
-            "town_id": "Q93",
-            "name_ja": "西市",
-            "name_en": "Nishi",
-            "status": "ai",
-            "sources": [source],
-            "timeline": [{"year": 1919, "ja": "西市となる。", "en": "Nishi becomes a city."}],
-            "highlights": [{"ja": "祭りが始まった。", "en": None}],
-        }
-        records = {
-            "towns/Q93.json": town,
-            "towns/Q94.json": town | {"town_id": "Q94", "status": "dry-run"},
-            "stations/Q801551.json": {"station_id": "Q801551", "status": "ai", "town": "Q93"},
-            "stations/Q1.json": {"station_id": "Q1", "status": "ai", "town": "Q93"},
-            "stations/Q801046.json": {"station_id": "Q801046", "status": "ai", "town": "Q94"},
-        }
+    def write_text(self, records: dict[str, dict]) -> None:
         for name, record in records.items():
             path = self.data / "text" / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+
+    def test_town_text_reaches_the_database(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        town = text_fixtures.town_record("Q93")
+        self.write_text(
+            {
+                "towns/Q93.json": town,
+                "towns/Q94.json": town | {"town_id": "Q94", "status": "dry-run"},
+                "stations/Q801551.json": text_fixtures.station_record("Q801551", town="Q93"),
+                "stations/Q1.json": text_fixtures.station_record("Q1", town="Q93"),
+                "stations/Q801046.json": text_fixtures.station_record("Q801046", town="Q94"),
+            }
+        )
         build_db.build(self.data, self.database)
         self.assertEqual(self.query("SELECT id, name_ja, name_en, revision FROM town"), [("Q93", "西市", "Nishi", 7)])
         self.assertEqual(
-            self.query("SELECT year, body_ja, body_en FROM town_event"),
-            [(1919, "西市となる。", "Nishi becomes a city.")],
+            self.query("SELECT year, body_ja, body_en, source_id FROM town_event"),
+            [(1919, "西市となる。", "Nishi becomes a city.", "S1")],
         )
         self.assertEqual(
-            self.query("SELECT seq, body_ja, body_en FROM town_highlight"), [(0, "祭りが始まった。", None)]
+            self.query("SELECT seq, body_ja, body_en, source_id FROM town_highlight"),
+            [(0, "祭りが始まった。", None, "S1")],
+        )
+        self.assertEqual(
+            self.query("SELECT owner_id, url, license_url FROM text_source WHERE owner_type = 'town'"),
+            [("Q93", "https://ja.wikipedia.org/wiki/x", "https://creativecommons.org/licenses/by-sa/4.0/deed.ja")],
         )
         self.assertEqual(self.query("SELECT station_id, town_id FROM station_town"), [("Q801551", "Q93")])
         self.assertEqual(build_db.check(self.data, self.database), [])
+
+    def test_station_text_reaches_the_database(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        self.write_text(
+            {
+                "towns/Q93.json": text_fixtures.town_record("Q93"),
+                "stations/Q801551.json": text_fixtures.station_record("Q801551", town="Q93"),
+                "stations/Q7.json": text_fixtures.station_record("Q7", town=None) | {"about": None, "glossary": []},
+                "stations/Q8.json": text_fixtures.station_record("Q8", town="Q93") | {"status": "dry-run"},
+                "stations/Q1.json": text_fixtures.station_record("Q1", town="Q93"),
+            }
+        )
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query("SELECT id, about_ja, about_en FROM station WHERE about_ja IS NOT NULL"),
+            [("Q801551", "京都駅は京都市にある駅である。", "Kyōto Station is a station in Kyoto.")],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id, seq, year, body_ja, body_en, source_id FROM station_event ORDER BY 1, 2"),
+            [
+                ("Q7", 0, 1877, "駅が開業する。", "The station opens.", "S1"),
+                ("Q7", 1, 1997, "現在の駅舎が完成する。", None, "S1"),
+                ("Q801551", 0, 1877, "駅が開業する。", "The station opens.", "S1"),
+                ("Q801551", 1, 1997, "現在の駅舎が完成する。", None, "S1"),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT * FROM station_glossary_term"),
+            [("Q801551", 0, "羅城門", "らじょうもん", "Rajōmon", "平安京の南の門である。", None, "S1")],
+        )
+        self.assertEqual(
+            self.query(
+                "SELECT owner_type, owner_id, source_id, title, revision, license, notice_id FROM text_source "
+                "ORDER BY 1, 2"
+            ),
+            [
+                ("station", "Q7", "S1", "京都駅", 42, "CC BY-SA 4.0", 1),
+                ("station", "Q801551", "S1", "京都駅", 42, "CC BY-SA 4.0", 1),
+                ("town", "Q93", "S1", "西市", 7, "CC BY-SA 4.0", 1),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
+        )
+        self.assertEqual(self.query("PRAGMA user_version"), [(3,)])
+        self.assertEqual(build_db.check(self.data, self.database), [])
+
+    def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        company = text_fixtures.station_record("Q42", town="Q93")
+        company["about"] = {"ja": "JR西日本の京都駅である。", "en": None, "quotes": []}
+        self.write_text(
+            {
+                "towns/Q93.json": text_fixtures.town_record("Q93"),
+                "stations/Q42.json": company,
+                "stations/Q7.json": text_fixtures.station_record("Q7", town="Q93"),
+            }
+        )
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query("SELECT id, about_ja FROM station WHERE about_ja IS NOT NULL ORDER BY id"),
+            [
+                ("Q42", "JR西日本の京都駅である。"),
+                ("Q7", "京都駅は京都市にある駅である。"),
+                ("Q801551", "JR西日本の京都駅である。"),
+            ],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id, COUNT(*) FROM station_event GROUP BY station_id ORDER BY 1"),
+            [("Q42", 2), ("Q7", 2), ("Q801551", 2)],
+        )
+        self.assertEqual(
+            self.query("SELECT owner_id FROM text_source WHERE owner_type = 'station' ORDER BY 1"),
+            [("Q42",), ("Q7",), ("Q801551",)],
+        )
+        self.assertEqual(
+            self.query("SELECT station_id, town_id FROM station_town ORDER BY station_id"),
+            [("Q42", "Q93"), ("Q7", "Q93"), ("Q801551", "Q93")],
+        )
+
+    def test_a_station_with_its_own_text_keeps_it(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        company = text_fixtures.station_record("Q42", town=None) | {"timeline": []}
+        self.write_text(
+            {
+                "stations/Q42.json": company,
+                "stations/Q801551.json": text_fixtures.station_record("Q801551", town=None) | {"glossary": []},
+            }
+        )
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query("SELECT station_id, COUNT(*) FROM station_event GROUP BY station_id"), [("Q801551", 2)]
+        )
+        self.assertEqual(self.query("SELECT station_id FROM station_glossary_term"), [("Q42",)])
+
+    def test_check_finds_station_text_that_changed(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        record = text_fixtures.station_record("Q801551", town=None)
+        self.write_text({"stations/Q801551.json": record})
+        build_db.build(self.data, self.database)
+        record["timeline"][0]["en"] = "The station opened."
+        self.write_text({"stations/Q801551.json": record})
+        self.assertEqual(
+            build_db.check(self.data, self.database),
+            [f"{self.database}: station_event differs from data/"],
+        )
 
     def test_lines_and_shapes_reach_the_database(self) -> None:
         refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")

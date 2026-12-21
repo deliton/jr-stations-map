@@ -241,3 +241,67 @@ def write_replies(folder, qid: str = "Q7", translate: dict | None = None, town: 
     }
     for name, reply in replies.items():
         (folder / f"{name}.json").write_text(json.dumps(reply, ensure_ascii=False), encoding="utf-8")
+
+
+NOTICE = {
+    "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+    "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0).",
+}
+
+
+def source(title: str, revision: int) -> dict:
+    url = "https://ja.wikipedia.org/wiki/x" if revision == 7 else "https://ja.wikipedia.org/wiki/y"
+    return {
+        "id": "S1",
+        "site": "ja.wikipedia.org",
+        "title": title,
+        "url": url,
+        "revision": revision,
+        "revision_time": "2026-11-20T07:14:12Z",
+        "history_url": url.replace("/wiki/", "/w/index.php?title=") + "&action=history",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+        "sections": ["冒頭"],
+        "chars": 100,
+    }
+
+
+def town_record(town_id: str) -> dict:
+    return {
+        "town_id": town_id,
+        "name_ja": "西市",
+        "name_en": "Nishi",
+        "status": "ai",
+        "notice": NOTICE,
+        "sources": [source("西市", 7)],
+        "timeline": [{"year": 1919, "ja": "西市となる。", "en": "Nishi becomes a city.", "quote": "", "source": "S1"}],
+        "highlights": [{"ja": "祭りが始まった。", "en": None, "quotes": [], "source": "S1"}],
+    }
+
+
+def station_record(station_id: str, town: str | None) -> dict:
+    return {
+        "station_id": station_id,
+        "name_ja": "京都駅",
+        "town": town,
+        "status": "ai",
+        "notice": NOTICE,
+        "sources": [source("京都駅", 42)],
+        "about": {"ja": "京都駅は京都市にある駅である。", "en": "Kyōto Station is a station in Kyoto.", "quotes": []},
+        "timeline": [
+            {"year": 1877, "ja": "駅が開業する。", "en": "The station opens.", "quote": "", "source": "S1"},
+            {"year": 1997, "ja": "現在の駅舎が完成する。", "en": None, "quote": "", "source": "S1"},
+        ],
+        "places": [],
+        "glossary": [
+            {
+                "term_ja": "羅城門",
+                "reading": "らじょうもん",
+                "term_en": "Rajōmon",
+                "ja": "平安京の南の門である。",
+                "en": None,
+                "quotes": [],
+                "source": "S1",
+            }
+        ],
+    }
