@@ -1,4 +1,4 @@
-PRAGMA user_version = 2;
+PRAGMA user_version = 3;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -202,6 +202,7 @@ CREATE TABLE town_event (
     year INTEGER NOT NULL,
     body_ja TEXT NOT NULL,
     body_en TEXT,
+    source_id TEXT NOT NULL,
     PRIMARY KEY (town_id, seq)
 );
 
@@ -210,12 +211,56 @@ CREATE TABLE town_highlight (
     seq INTEGER NOT NULL,
     body_ja TEXT NOT NULL,
     body_en TEXT,
+    source_id TEXT NOT NULL,
     PRIMARY KEY (town_id, seq)
 );
 
 CREATE TABLE station_town (
     station_id TEXT PRIMARY KEY REFERENCES station (id),
     town_id TEXT NOT NULL REFERENCES town (id)
+);
+
+CREATE TABLE station_event (
+    station_id TEXT NOT NULL REFERENCES station (id),
+    seq INTEGER NOT NULL,
+    year INTEGER NOT NULL,
+    body_ja TEXT NOT NULL,
+    body_en TEXT,
+    source_id TEXT NOT NULL,
+    PRIMARY KEY (station_id, seq)
+);
+
+CREATE TABLE station_glossary_term (
+    station_id TEXT NOT NULL REFERENCES station (id),
+    seq INTEGER NOT NULL,
+    term_ja TEXT NOT NULL,
+    term_reading TEXT,
+    term_en TEXT,
+    body_ja TEXT NOT NULL,
+    body_en TEXT,
+    source_id TEXT NOT NULL,
+    PRIMARY KEY (station_id, seq)
+);
+
+CREATE TABLE text_notice (
+    id INTEGER PRIMARY KEY,
+    body_ja TEXT NOT NULL,
+    body_en TEXT
+);
+
+CREATE TABLE text_source (
+    owner_type TEXT NOT NULL CHECK (owner_type IN ('station', 'town')),
+    owner_id TEXT NOT NULL,
+    source_id TEXT NOT NULL,
+    title TEXT NOT NULL,
+    url TEXT NOT NULL,
+    history_url TEXT NOT NULL,
+    revision INTEGER NOT NULL,
+    revision_time TEXT,
+    license TEXT NOT NULL,
+    license_url TEXT NOT NULL,
+    notice_id INTEGER NOT NULL REFERENCES text_notice (id),
+    PRIMARY KEY (owner_type, owner_id, source_id)
 );
 
 CREATE TABLE dataset_meta (
