@@ -2,7 +2,7 @@
  "station_id": "Q7862690",
  "name_ja": "十川駅",
  "town": "Q1156035",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -118,5 +118,78 @@
  "kana": {
   "name_ja": "十川駅",
   "kana": "とおかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある四万十町は、2006年に高岡郡窪川町と幡多郡大正町・十和村が合併して発足した。四万十川流域は、2009年に全国初の広域的な重要文化的景観の選定を受けた。",
+   "en": "Shimanto, where the station is, was formed in 2006 when Kubokawa Town merged with Taishō Town and a village. In 2009, the basin of the Shimanto River received designation as a wide-area important cultural landscape, the first of its kind in Japan.",
+   "quotes": [
+    "2006年（平成18年）3月20日 - 高岡郡窪川町と幡多郡大正町・十和村が合併して発足。",
+    "2009年（平成21年）2月21日　全国初の広域的な重要文化的景観の選定を受けた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "十川駅は、高知県高岡郡四万十町にある四国旅客鉄道（JR四国）予土線の駅である。夏場は観光客の利用もあるが、主な利用者は高校に通う学生である。",
+   "en": "Tōkawa Station is a station on the Yodo Line, operated by JR Shikoku, in Shimanto, Kōchi Prefecture. Tourists use it in summer, but its main users are high school students.",
+   "quotes": [
+    "十川駅（とおかわえき）は、高知県高岡郡四万十町十川にある四国旅客鉄道（JR四国）予土線の駅である。",
+    "夏場は観光客の利用者もあるが、町内の北琴平町・大正にある高校に通う学生が主な利用者である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "十川駅 (高知県)",
+    110694268
+   ],
+   [
+    "四万十町",
+    112226086
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四万十町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA",
+    "revision": 112226086,
+    "revision_time": "2026-12-20T11:07:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 災害",
+     "文化財 / 四万十川流域の文化的景観 / 歴史"
+    ],
+    "qid": "Q1156035",
+    "chars": 766
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "旧十和村と四万十川の駅",
+     "quotes": [
+      "四万十町十和支所（旧十和村役場）",
+      "四万十川"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

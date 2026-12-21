@@ -2,7 +2,7 @@
  "station_id": "Q5358372",
  "name_ja": "和木駅",
  "town": "Q1354919",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -267,5 +267,75 @@
  "kana": {
   "name_ja": "和木駅",
   "kana": "わきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "和木町は山陽本線が町域を通るものの、鉄道駅がない町である。町民は隣接する大竹駅または岩国駅を利用していた。",
+   "en": "Waki is a town that the San’yō Main Line runs through, yet it has no railway station. Town residents used the neighboring Ōtake Station or Iwakuni Station.",
+   "quotes": [
+    "元々和木町には同線が通過していたものの、町域を通過する区間が1km弱と短く、隣接する大竹駅からも1.5kmと比較的近かったこともあって鉄道駅がなかった。",
+    "町民は隣接する大竹駅または岩国駅を利用していたが、1982年（昭和57年）以降広島 - 岩国間ダイヤが「短編成・高頻度」都市近郊型に移行し、同区間で新駅が続々と誕生する中で和木町がJRに新駅開設を打診。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "和木駅は山口県玖珂郡和木町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅の西側にはスーパーマーケット（丸久）があり、東側には化学工場や製油所がある。",
+   "en": "Waki Station is a station on the San’yō Main Line operated by JR West, located in Waki, Yamaguchi Prefecture. To the west of the station is a supermarket, and to the east are a chemical plant and an oil refinery.",
+   "quotes": [
+    "和木駅（わきえき）は、山口県玖珂郡和木町和木四丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅西側にはスーパーマーケット（丸久）があり、駅東側には化学工場や製油所がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和木駅",
+    111863023
+   ],
+   [
+    "和木町",
+    112236544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "和木町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%9C%A8%E7%94%BA",
+    "revision": 112236544,
+    "revision_time": "2026-12-21T09:12:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%92%8C%E6%9C%A8%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1354919",
+    "chars": 644
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "請願駅として誕生した和木駅",
+     "quotes": [
+      "広島シティネットワーク整備の一環として、町や関係機関等が駅施設の建設費を負担する請願駅として設置された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

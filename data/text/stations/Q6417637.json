@@ -2,7 +2,7 @@
  "station_id": "Q6417637",
  "name_ja": "北大町駅",
  "town": "Q385375",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -127,5 +127,87 @@
  "kana": {
   "name_ja": "北大町駅",
   "kana": "きたおおまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "黒部ダム建設の資材輸送基地",
+   "en": "Material transport base for Kurobe Dam construction",
+   "quotes": [
+    "元々当地は現在当駅隣接の大町市文化会館の敷地を含め、1956年（昭和31年）に関西電力が黒部ダム建設のために設置した資材輸送基地であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当地は1956年に関西電力が黒部ダム建設のために設置した資材輸送基地であった。黒部ダム完成後は東京電力の高瀬川電源開発の資材基地となっていた。",
+   "en": "This site was a material transport base that Kansai Electric Power set up in 1956 for the construction of Kurobe Dam. After the dam was completed, it became the materials base for Tokyo Electric Power's hydroelectric development on a local river.",
+   "quotes": [
+    "元々当地は現在当駅隣接の大町市文化会館の敷地を含め、1956年（昭和31年）に関西電力が黒部ダム建設のために設置した資材輸送基地であった。",
+    "黒部ダム完成後は、引き続き東京電力の高瀬川電源開発（高瀬ダム、七倉ダムや新高瀬川発電所など）の資材基地となっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北大町駅は長野県大町市にあるJR東日本大糸線の駅である。駅の周りは市街地のやや外れに位置し、住宅街となっている。",
+   "en": "Kita-Ōmachi Station is a JR East station on the Ōito Line in Ōmachi-shi, Nagano Prefecture. The area around the station lies on the outskirts of the urban area and is a residential neighborhood.",
+   "quotes": [
+    "北大町駅（きたおおまちえき）は、長野県大町市大町字荒沢にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "市街地のやや外れに位置し周りは住宅街となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北大町駅",
+    111045425
+   ],
+   [
+    "大町市",
+    112198460
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大町市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%BA%E5%B8%82",
+    "revision": 112198460,
+    "revision_time": "2026-12-18T08:50:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近現代以降"
+    ],
+    "qid": "Q385375",
+    "chars": 574
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "北停留所（北停）",
+     "text": "資材輸送基地時代に当地が呼ばれた名称である。",
+     "quotes": [
+      "当地は「北停留所（北停）」と呼称され、当地より大町有料道路（現在の長野県道45号扇沢大町線）を通り1958年（昭和33年）に全通した大町トンネルを経由して黒部に資材が輸送された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

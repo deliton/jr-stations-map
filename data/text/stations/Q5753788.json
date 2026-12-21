@@ -2,7 +2,7 @@
  "station_id": "Q5753788",
  "name_ja": "東能代駅",
  "town": "Q819587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -464,5 +464,101 @@
  "kana": {
   "name_ja": "東能代駅",
   "kana": "ひがしのしろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "能代は、渟代や野代などの名で文献に記されてきた地である。渟代は八郎潟湖以北の主に海岸部を、野代は米代川流域を指したものであったと考えられている。",
+   "en": "Noshiro has been recorded in historical texts under other older names. The first is thought to have referred mainly to the coastal area north of Lake Hachirōgata, and the second to the river basin of a local river.",
+   "quotes": [
+    "能代が初めて文献に登場したのは斉明天皇4年（658年）、阿倍比羅夫が蝦夷征伐のために「渟代」（ぬしろ）に上陸したことで、これは日本書紀に記されている。",
+    "ただし、厳密にはこれらの地名は現在の能代周辺を指すのではなく、渟代は八郎潟湖以北の主に海岸部を、野代は米代川流域を指したものであったと考えられている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東能代駅は奥羽本線と五能線の2路線が乗り入れ、接続駅となっている。駅前も商店などは少ない。",
+   "en": "Higashi-Noshiro Station is a junction station where the Ōu Main Line and the Gonō Line meet. There are also few shops and other stores in front of the station.",
+   "quotes": [
+    "奥羽本線と五能線の2路線が乗り入れ、接続駅となっている。",
+    "特急列車停車駅ではあるが、乗換駅としての性格が強く、駅前も商店などは少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東能代統括センター",
+    "reading": null,
+    "term_en": "Higashi-Noshiro Integrated Control Center",
+    "ja": "東能代駅と東能代運輸区を統合した組織である。",
+    "en": "An organization that merged Higashi-Noshiro Station and a transport depot.",
+    "quotes": [
+     "東能代駅（県北地区連携室を含む）と東能代運輸区を統合した東能代統括センターを設置。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "東能代オフレールステーション",
+    "reading": null,
+    "term_en": "Higashi-Noshiro off-rail station",
+    "ja": "トラック便の発着を行っていた施設であり、2013年に営業を終了した。",
+    "en": "A facility that handled truck delivery services and closed operations in 2013.",
+    "quotes": [
+     "2006年（平成18年）4月1日：東能代オフレールステーションを開設。",
+     "2013年（平成25年）3月16日：トラック便の発着がなくなり、東能代オフレールステーションの営業を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東能代駅",
+    111818356
+   ],
+   [
+    "能代市",
+    112196813
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "能代市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82",
+    "revision": 112196813,
+    "revision_time": "2026-12-18T06:49:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%BD%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称",
+     "歴史 / 年表"
+    ],
+    "qid": "Q819587",
+    "chars": 1242
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "米代川南岸の交通の要衝としての歴史",
+     "quotes": [
+      "米代川南岸に位置し、能代市の中心部からは離れている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

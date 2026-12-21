@@ -2,7 +2,7 @@
  "station_id": "Q5357267",
  "name_ja": "谷峨駅",
  "town": "Q370478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,85 @@
  "kana": {
   "name_ja": "谷峨駅",
   "kana": "やがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "谷峨駅は、1907年（明治40年）開設の信号場を前身とし、付近住民の要望により1947年（昭和22年）7月に駅として開業した山間の駅である。",
+   "en": null,
+   "quotes": [
+    "1907年（明治40年）開設の信号場を前身とし、付近住民の要望により1947年（昭和22年）7月に駅として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "谷峨駅は、神奈川県山北町にある東海旅客鉄道（JR東海）御殿場線の駅である。現在では旅客のみを扱う小さな駅である。",
+   "en": null,
+   "quotes": [
+    "神奈川県足柄上郡山北町谷ケにある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+    "現在では旅客のみを扱う小さな駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "谷峨駅",
+    109933326
+   ],
+   [
+    "山北町",
+    112117765
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山北町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8C%97%E7%94%BA",
+    "revision": 112117765,
+    "revision_time": "2026-12-12T03:47:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8C%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q370478",
+    "chars": 350
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "信号場を前身とする山間の駅",
+     "quotes": [
+      "1907年（明治40年）開設の信号場を前身とし、付近住民の要望により1947年（昭和22年）7月に駅として開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Yaga Station",
+     "intro": "Yaga Station is a mountain station that began as a signal station opened in 1907. At the request of nearby residents, it became a station in July 1947.",
+     "today": "Yaga Station is a station on the Gotemba Line in Yamakita, Kanagawa Prefecture, operated by JR Central. Today it is a small station that handles passengers only.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

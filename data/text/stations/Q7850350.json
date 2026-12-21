@@ -2,7 +2,7 @@
  "station_id": "Q7850350",
  "name_ja": "榴ケ岡駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -323,5 +323,106 @@
  "kana": {
   "name_ja": "榴ケ岡駅",
   "kana": "つつじがおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "原町の駅から仙台市内の駅へ",
+   "en": "From a station in Harumachi to a station in Sendai",
+   "quotes": [
+    "原町は1928年（昭和3年）に名取郡長町と共に仙台市に編入され、榴ケ岡駅は仙台市内の駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "榴ケ岡駅は1925年の開業時、宮城郡原町と仙台市の境界付近にあった。原町は1928年に仙台市へ編入され、駅は仙台市内の駅となった。",
+   "en": "Tsutsujigaoka Station opened in 1925 near the border between Harumachi and Sendai. In 1928 Harumachi was annexed to Sendai, and the station became a station within Sendai.",
+   "quotes": [
+    "この時、駅の所在地は宮城郡原町であり、駅の施設は原町と仙台市の境界付近にあった。",
+    "原町は1928年（昭和3年）に名取郡長町と共に仙台市に編入され、榴ケ岡駅は仙台市内の駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "榴ケ岡駅は宮城県仙台市宮城野区にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+   "en": "Tsutsujigaoka Station is a station on the Senseki Line, operated by JR East, in Miyagino Ward, Sendai, Miyagi Prefecture.",
+   "quotes": [
+    "榴ケ岡駅（つつじがおかえき）は、宮城県仙台市宮城野区榴岡5丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR東日本",
+    "reading": null,
+    "term_en": "JR East",
+    "ja": "JR東日本は東日本旅客鉄道の略称である。",
+    "en": "JR East is the short name of East Japan Railway Company.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道（JR東日本）の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "榴ケ岡駅",
+    111954339
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は運輸通信省所管の国有鉄道を指す略称である。",
+     "quotes": [
+      "1944年（昭和19年）5月1日：宮城電気鉄道が国有化され、運輸通信省所管の国有鉄道（国鉄）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

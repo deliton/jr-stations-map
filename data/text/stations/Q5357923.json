@@ -2,7 +2,7 @@
  "station_id": "Q5357923",
  "name_ja": "市棚駅",
  "town": "Q653389",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -229,5 +229,87 @@
  "kana": {
   "name_ja": "市棚駅",
   "kana": "いちたなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省が開設した市棚駅の歴史",
+   "en": "Ichitana Station, opened by the Railway Ministry",
+   "quotes": [
+    "1923年（大正12年）7月1日：鉄道省が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "延岡は1923年に日本窒素肥料の工場建設を機に、県内屈指の工業都市として発展した。",
+   "en": "Nobeoka developed into one of the prefecture's leading industrial cities after a fertilizer company built a factory there in 1923.",
+   "quotes": [
+    "1923年（大正12年）に野口遵が日本窒素肥料（現チッソ）の工場を建設したのを機に、延岡は県内屈指の工業都市として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "市棚駅は宮崎県延岡市にあり、日豊本線の駅である。2018年3月17日のダイヤ改正以降は、787系の普通列車が上り2本、下り1本のみ発着する。",
+   "en": "Ichitana Station is in Nobeoka, Miyazaki Prefecture, and is a station on the Nippō Main Line. Since the timetable revision of March 17, 2018, only 787 series ordinary trains stop here: two up and one down.",
+   "quotes": [
+    "市棚駅（いちたなえき）は、宮崎県延岡市北川町川内名にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2018年3月17日ダイヤ改正以降は、787系特急電車4両編成（先頭1両のみ乗車可）を使用した普通列車が上り2本、下り1本のみ発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市棚駅",
+    110408205
+   ],
+   [
+    "延岡市",
+    112236363
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "延岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%B2%A1%E5%B8%82",
+    "revision": 112236363,
+    "revision_time": "2026-12-21T08:54:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%B6%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 平成の大合併に伴う住所表記の変更",
+     "歴史 / 市内の主な事件・事故・災害等"
+    ],
+    "qid": "Q653389",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "企業城下町",
+     "text": "企業の関係者が人口や市税などの多くを占め、企業を中心に栄えた町のことである。",
+     "quotes": [
+      "1951年（昭和26年）頃は人口の約半数・市税納入額の3分の2・市議会議員の3分の1が旭化成関係であり、文字通り「企業城下町」として栄えた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

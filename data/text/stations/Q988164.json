@@ -2,7 +2,7 @@
  "station_id": "Q988164",
  "name_ja": "下平駅",
  "town": "Q1203136",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,101 @@
  "kana": {
   "name_ja": "下平駅",
   "kana": "しもだいらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電気鉄道から飯田線への移管と駅の変遷",
+   "en": "Transfer from a former private railway to the Iida Line and station changes",
+   "quotes": [
+    "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）に移管。同時に下平駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "停留場",
+    "reading": null,
+    "term_en": "stop",
+    "ja": "下平停留場は1923年に伊那電気鉄道の市田 - 山吹間延伸時に開設された。",
+    "en": "Shimodaira Stop opened in 1923, when the line was extended between Ichida and Yamabuki.",
+    "quotes": [
+     "1923年（大正12年）3月13日：伊那電気鉄道市田 - 山吹間延伸時に下平停留場として開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "unstaffed conversion",
+    "ja": "1971年12月1日に下平駅は無人駅化された。",
+    "en": "On December 1, 1971, Shimodaira Station was made unstaffed.",
+    "quotes": [
+     "12月1日：無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下平駅",
+    102160204
+   ],
+   [
+    "高森町 (長野県)",
+    112198609
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高森町 (長野県)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A3%AE%E7%94%BA_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+    "revision": 112198609,
+    "revision_time": "2026-12-18T09:00:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A3%AE%E7%94%BA+%28%E9%95%B7%E9%87%8E%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q1203136",
+    "chars": 345
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "下平駅は1923年に伊那電気鉄道の下平停留場として開設された。1957年に所在地の山吹村が市田村と合併して高森町となり、その後も駅の利用範囲や運営形態が変わってきた。",
+     "quotes": [
+      "1923年（大正12年）3月13日：伊那電気鉄道市田 - 山吹間延伸時に下平停留場として開設。旅客駅。当時の行政区画は長野県下伊那郡山吹村である。",
+      "1957年（昭和32年）7月1日：当駅が所在していた山吹村が市田村と合併、現在の高森町になる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "下平駅は長野県下伊那郡高森町にあり、東海旅客鉄道（JR東海）飯田線の駅である。駅の周りには天竜川、国道153号、商業施設などがある。",
+     "quotes": [
+      "下平駅（しもだいらえき）は、長野県下伊那郡高森町山吹にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+      "天竜川",
+      "国道153号",
+      "MEGAドン・キホーテ UNY高森店"
+     ]
+    }
+   }
+  ]
  }
 }

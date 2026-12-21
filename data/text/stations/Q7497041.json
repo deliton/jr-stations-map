@@ -2,7 +2,7 @@
  "station_id": "Q7497041",
  "name_ja": "新府駅",
  "town": "Q290326",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,92 @@
  "kana": {
   "name_ja": "新府駅",
   "kana": "しんぷえき"
+ },
+ "story": {
+  "title": {
+   "ja": "本土決戦に備えて設置された信号場",
+   "en": "Signal station built in preparation for the final battle on the home islands",
+   "quotes": [
+    "第二次大戦末期、本土決戦に備えて松代に大本営をはじめとする国中枢機関の移転がはかられ、新府駅（当時は信号場）はその計画に従い、中央線の輸送力強化の目的で設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りには、天正9年に武田勝頼が築城した新府城の跡地がある。新府駅は第二次大戦末期に中央線の輸送力強化を目的として設置された信号場が起源である。",
+   "en": "Near the station is the site of Shimpu Castle, which was built in 1581 by a samurai lord. Shimpu Station began as a signal station set up in the final stage of the Second World War to strengthen the transport capacity of the Chūō Main Line.",
+   "quotes": [
+    "天正9年（1581年）、武田家当主の武田勝頼は織田・徳川勢の侵攻に備えて中田町上条・藤井町駒井に新府城を新たに築城し、甲府の躑躅ヶ崎館から府中移転を試みた。",
+    "駅下の道路を西側に進むと県道17号がある。さらにその西側には国道20号が通っており、両道路の間には新府城跡がある。",
+    "第二次大戦末期、本土決戦に備えて松代に大本営をはじめとする国中枢機関の移転がはかられ、新府駅（当時は信号場）はその計画に従い、中央線の輸送力強化の目的で設置された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新府駅は山梨県韮崎市にあり、東日本旅客鉄道（JR東日本）中央本線の駅である。晴れた日にはホームから林越しに富士山が望める。",
+   "en": "Shimpu Station is in Nirasaki, Yamanashi Prefecture, and is a station on the Chūō Main Line operated by JR East. On clear days, Mount Fuji can be seen through the trees from the platform.",
+   "quotes": [
+    "新府駅（しんぷえき）は、山梨県韮崎市中田町中條にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "晴れた日にはホームから林越しに富士山が望める。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "加速線",
+    "reading": null,
+    "term_en": "acceleration track",
+    "ja": "加速線は、ホームの延長方向に直線状に敷設されていたが、有効長延伸のために本線に沿ってカーブする線形に改められたものである。",
+    "en": "The acceleration track was originally laid straight along the extension direction of the platform, but it was changed to a layout that curves along the main line to extend the usable length.",
+    "quotes": [
+     "加速線はホームの延長方向に直線状に敷設されていたが、有効長延伸のために本線に沿ってカーブする線形に改められた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新府駅",
+    110104886
+   ],
+   [
+    "韮崎市",
+    112163795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "韮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9F%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112163795,
+    "revision_time": "2026-12-15T15:37:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9F%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q290326",
+    "chars": 3844
+   }
+  ],
+  "dropped": []
  }
 }

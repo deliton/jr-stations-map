@@ -2,7 +2,7 @@
  "station_id": "Q11539557",
  "name_ja": "森岳駅",
  "town": "Q1205383",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -229,5 +229,81 @@
  "kana": {
   "name_ja": "森岳駅",
   "kana": "もりたけえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "森岳駅の周辺は、1902年に国鉄の駅として山本郡森岡村に開業した地域である。三種川の氾濫により、2022年には森岳から上岩川にかけて川沿いの約14キロの範囲で浸水被害が出た。",
+   "en": "The area around Moritake Station is where a JNR station opened in 1902 in what was then a village. Flooding from a river overflow in 2022 caused water damage along about 14 kilometers of the river, from Moritake to a nearby district.",
+   "quotes": [
+    "1902年（明治35年）8月1日：国鉄の駅として山本郡森岡村に開業。",
+    "2022年（令和4年）8月10日 - 集中豪雨により三種川が氾濫。森岳から上岩川にかけて川沿いの約14キロの範囲で浸水被害。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "森岳駅は秋田県山本郡三種町にあるJR東日本奥羽本線の駅である。1962年から使われている現駅舎があり、特急「つがる」（「スーパーつがる」を除く）と臨時快速「リゾートしらかみ」（1・2号のみ）が停車する。",
+   "en": "Moritake Station is a JR East station on the Ōu Main Line in Mitane, Akita Prefecture. The current station building has been in use since 1962. The limited express Tsugaru (except Super Tsugaru) and a special rapid service (only trains No. 1 and No. 2) stop here.",
+   "quotes": [
+    "森岳駅（もりたけえき）は、秋田県山本郡三種町森岳字町尻にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "特急「つがる」（「スーパーつがる」を除く）、臨時快速「リゾートしらかみ」（1・2号のみ）が停車する。",
+    "1962年（昭和37年）8月22日：現駅舎使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1962,
+   "quote": "1962年（昭和37年）8月22日：現駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "森岳駅",
+    111826334
+   ],
+   [
+    "三種町",
+    112196905
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三種町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%A8%AE%E7%94%BA",
+    "revision": 112196905,
+    "revision_time": "2026-12-18T06:56:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E7%A8%AE%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205383",
+    "chars": 364
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "地名の読みを駅名に合わせて変えた森岳の歴史",
+     "quotes": [
+      "森岳の地名はかつて「もりおか」と読み、森岡とも表記されていたが、東北本線の盛岡駅との混同を避けるために駅名の読みは「もりたけ」とされた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

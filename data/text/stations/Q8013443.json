@@ -2,7 +2,7 @@
  "station_id": "Q8013443",
  "name_ja": "宮ノ平駅",
  "town": "Q237683",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -298,5 +298,79 @@
  "kana": {
   "name_ja": "宮ノ平駅",
   "kana": "みやのひらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅のある付近は、1895年（明治27年）に青梅鉄道が日向和田駅までの路線を開通させた場所である。当初は会社兼営の石灰石採掘事業の積み出しに使われた。",
+   "en": "The area where this station stands is where a railway company opened a line to Hinatawada Station in 1895. At first it was used to ship out limestone from a quarrying business run by the same company.",
+   "quotes": [
+    "当駅のある付近には、青梅鉄道が1895年（明治27年）12月28日に日向和田駅までの路線を開通させた。",
+    "この駅では会社兼営の石灰石採掘事業の積み出しを行い、1898年（明治31年）3月10日に一般の貨物と旅客の営業も取り扱うようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宮ノ平駅は東京都青梅市にあり、JR東日本青梅線の駅である。駅舎は2009年11月24日に供用を開始した現駅舎である。",
+   "en": "Miyanohira Station is in Ōme City, Tokyo, and is a station on the Ōme Line operated by JR East. The station building is the current one, which began service on November 24, 2009.",
+   "quotes": [
+    "宮ノ平駅（みやのひらえき）は、東京都青梅市日向和田二丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "11月24日：現駅舎の供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2009,
+   "quote": "11月24日：現駅舎の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮ノ平駅",
+    111956874
+   ],
+   [
+    "青梅市",
+    112223635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青梅市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E5%B8%82",
+    "revision": 112223635,
+    "revision_time": "2026-12-20T07:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A2%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名由来"
+    ],
+    "qid": "Q237683",
+    "chars": 188
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "青梅線の駅として移転と開業を重ねた歴史",
+     "quotes": [
+      "宮ノ平駅（みやのひらえき）は、東京都青梅市日向和田二丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

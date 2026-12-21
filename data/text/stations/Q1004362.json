@@ -2,7 +2,7 @@
  "station_id": "Q1004362",
  "name_ja": "足利駅",
  "town": "Q374477",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -385,5 +385,86 @@
  "kana": {
   "name_ja": "足利駅",
   "kana": "あしかがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "足利は足利氏ゆかりの地として鎌倉幕府創設や足利将軍家の成立に関わった地である。足利義康の時代から絹の産地として有り、近世近代において織物業が発達した。",
+   "en": "Ashikaga is a place connected with the Ashikaga clan, which was involved in the founding of the Kamakura shogunate and the establishment of the Ashikaga shogun family. From the time of an early Ashikaga leader, it has been a silk-producing area, and textile manufacturing developed in the early modern and modern periods.",
+   "quotes": [
+    "下野国足利荘は清和源氏義家流四男・義国からの足利氏ゆかりの地で、平安時代末期には足利義兼が源頼朝の縁戚として鎌倉幕府創設に尽力し、有力御家人の本貫地として発展した。",
+    "鎌倉時代足利尊氏は後醍醐天皇の討幕運動に参加し、室町時代には足利将軍家となった。",
+    "足利義康の時代から絹の産地として有り、近世近代において織物業が発達した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "足利駅は栃木県足利市にあるJR東日本両毛線の駅である。駅舎は昭和初期に建てられた洋風木造駅舎で、関東の駅百選に選定されている。",
+   "en": null,
+   "quotes": [
+    "足利駅（あしかがえき）は、栃木県足利市伊勢町一丁目にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
+    "駅舎は昭和初期に建てられた洋風木造駅舎で、関東の駅百選に選定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1933,
+   "quote": "1933年（昭和8年）：現駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "足利駅",
+    108464409
+   ],
+   [
+    "足利市",
+    111951574
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "足利市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E5%B8%82",
+    "revision": 111951574,
+    "revision_time": "2026-11-29T08:14:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%B3%E5%88%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 歴史"
+    ],
+    "qid": "Q374477",
+    "chars": 822
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "足利の歴史と駅舎",
+     "quotes": [
+      "足利義康の時代から絹の産地として有り、近世近代において織物業が発達した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Ashikaga Station is a station in Ashikaga, Tochigi Prefecture, on the Ryōmō Line operated by JR East. The station building is a Western-style wooden building constructed in the early 20th century, and it has been selected as one of the Kantō Hundred Stations."
+   }
+  ]
  }
 }

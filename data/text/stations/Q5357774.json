@@ -2,7 +2,7 @@
  "station_id": "Q5357774",
  "name_ja": "伊勢柏崎駅",
  "town": "Q1203189",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,88 @@
  "kana": {
   "name_ja": "伊勢柏崎駅",
   "kana": "いせかしわざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "伊勢柏崎駅は1927年に終着駅として開設された。駅の周辺は大内山川が山を削って出来た僅かばかりの平地にあり、人家や郵便局、学校、役場出張所などがある。",
+   "en": "Ise-Kashiwazaki Station opened in 1927 as a terminus. The station sits on a small strip of flat land that a river carved out of the mountains, and nearby are houses, a post office, a school and a branch office of the town hall.",
+   "quotes": [
+    "1927年（昭和2年）7月3日：鉄道省紀勢東線（現・紀勢本線）滝原駅 - 当駅間延伸時に終着駅として開設。",
+    "大内山川が山を削って出来た僅かばかりの平地にあり、周囲には人家や郵便局に学校や役場出張所等がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "伊勢柏崎駅は三重県度会郡大紀町崎にあり、東海旅客鉄道（JR東海）紀勢本線の駅である。駅は無人駅である。",
+   "en": "Ise-Kashiwazaki Station is in Taiki, Mie Prefecture, and is a station on the Kisei Main Line operated by JR Central. The station is unstaffed.",
+   "quotes": [
+    "伊勢柏崎駅（いせかしわざきえき）は、三重県度会郡大紀町崎にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "1983年（昭和58年）12月21日：無人駅化、荷物扱い廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊勢柏崎駅",
+    111807992
+   ],
+   [
+    "大紀町",
+    112203483
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大紀町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%B4%80%E7%94%BA",
+    "revision": 112203483,
+    "revision_time": "2026-12-18T16:05:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%B4%80%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203189",
+    "chars": 151
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の開設と周辺集落の発展",
+     "quotes": [
+      "1927年（昭和2年）7月3日：鉄道省紀勢東線（現・紀勢本線）滝原駅 - 当駅間延伸時に終着駅として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅化とは、駅に駅員がいない状態にすることである。",
+     "quotes": [
+      "1983年（昭和58年）12月21日：無人駅化、荷物扱い廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

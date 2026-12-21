@@ -2,7 +2,7 @@
  "station_id": "Q7049528",
  "name_ja": "のの岳駅",
  "town": "Q1155902",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -108,5 +108,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "国鉄柳津線の駅として開業",
+   "en": "Opened as a station on the former JNR Yanaizu Line",
+   "quotes": [
+    "1968年（昭和43年）10月24日：日本国有鉄道（国鉄）柳津線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある涌谷町は、古代には小田郡に属し、中世になると遠田郡所属となった。駅名の由来となった箟岳山は西方約5キロメートルのところにある。",
+   "en": "Wakuya, where the station is located, belonged to a district in ancient times and became part of another district in the medieval period. The station takes its name from the mountain Hakudake-san, about 5 kilometers to the west.",
+   "quotes": [
+    "古代には小田郡に属したが中世になると遠田郡所属となる。",
+    "駅名の由来となった箟岳山は西方約5キロメートルのところにある。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "のの岳駅は宮城県遠田郡涌谷町にあり、東日本旅客鉄道（JR東日本）の気仙沼線の駅である。気仙沼線に並行する気仙沼線BRTは当駅を経由しない。",
+   "en": "Nonodake Station is in Wakuya, Miyagi Prefecture, and is a station on the Kesennuma Line operated by JR East. The bus rapid transit service running parallel to the Kesennuma Line does not stop at this station.",
+   "quotes": [
+    "のの岳駅（ののだけえき）は、宮城県遠田郡涌谷町猪岡短台字大谷地にある、東日本旅客鉄道（JR東日本）気仙沼線の駅である。",
+    "気仙沼線に並行する気仙沼線BRTは当駅を経由しない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR東日本",
+    "reading": null,
+    "term_en": "JR East",
+    "ja": "JR東日本は東日本旅客鉄道の略称である。",
+    "en": "JR East is short for East Japan Railway Company.",
+    "quotes": [
+     "のの岳駅（ののだけえき）は、宮城県遠田郡涌谷町猪岡短台字大谷地にある、東日本旅客鉄道（JR東日本）気仙沼線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "のの岳駅",
+    111627022
+   ],
+   [
+    "涌谷町",
+    112191815
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "涌谷町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B6%8C%E8%B0%B7%E7%94%BA",
+    "revision": 112191815,
+    "revision_time": "2026-12-17T20:36:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B6%8C%E8%B0%B7%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155902",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1968年（昭和43年）10月24日：日本国有鉄道（国鉄）柳津線の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

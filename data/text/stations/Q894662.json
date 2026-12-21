@@ -2,7 +2,7 @@
  "station_id": "Q894662",
  "name_ja": "田本駅",
  "town": "Q902559",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -136,5 +136,75 @@
  "kana": {
   "name_ja": "田本駅",
   "kana": "たもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "泰阜村は室町時代には知久氏の領地だった。1889年には町村制の施行により泰阜村が発足する。",
+   "en": "Yasuoka was under the domain of a local clan during the Muromachi period. In 1889, with the enforcement of the town and village system, Yasuoka was established.",
+   "quotes": [
+    "室町時代には知久氏の領地だった。",
+    "1889年（明治22年）4月1日 - 町村制の施行により、泰阜村の区域をもって、泰阜村が発足する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "田本駅は長野県下伊那郡泰阜村にあり、東海旅客鉄道（JR東海）飯田線の駅である。駅前は断崖絶壁で、自動車・バイクでの乗入は不可である。",
+   "en": "Tamoto Station is in Yasuoka, Nagano Prefecture, and is a station on the Iida Line operated by JR Central. In front of the station is a sheer cliff, and cars and motorcycles cannot enter.",
+   "quotes": [
+    "田本駅（たもとえき）は、長野県下伊那郡泰阜村田本にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "天竜川 - 駅前は断崖絶壁で、自動車・バイクでの乗入は不可。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田本駅",
+    112120327
+   ],
+   [
+    "泰阜村",
+    112198659
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "泰阜村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B3%B0%E9%98%9C%E6%9D%91",
+    "revision": 112198659,
+    "revision_time": "2026-12-18T09:03:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B3%B0%E9%98%9C%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q902559",
+    "chars": 672
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "田本停留場の開設と駅への昇格",
+     "quotes": [
+      "1935年（昭和10年）11月15日：三信鉄道温田 - 門島間延伸時に田本停留場として開設。旅客駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

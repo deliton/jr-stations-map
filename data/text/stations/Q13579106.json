@@ -2,7 +2,7 @@
  "station_id": "Q13579106",
  "name_ja": "山都駅",
  "town": "Q496506",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,76 @@
  "kana": {
   "name_ja": "山都駅",
   "kana": "やまとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業から終日無人化までの駅の歴史",
+   "en": "Station History from Opening to Full-Day Unstaffing",
+   "quotes": [
+    "1910年（明治43年）12月15日：岩越線・喜多方駅 - 当駅間開業の際に開設。",
+    "4月1日：喜多方市による乗車券委託販売（簡易委託）の受託を解除し、終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "山都駅は1910年に岩越線の駅として開設された。1972年に貨物の取り扱いが廃止され、1985年に駅員無配置駅となる。",
+   "en": "Yamato Station opened in 1910 as a station on a local line. In 1972 it stopped handling freight, and in 1985 it became an unstaffed station.",
+   "quotes": [
+    "1910年（明治43年）12月15日：岩越線・喜多方駅 - 当駅間開業の際に開設。",
+    "1972年（昭和47年）9月1日：貨物の取り扱いを廃止。",
+    "1985年（昭和60年）3月14日：駅員無配置駅となる（簡易委託化）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山都駅は福島県喜多方市にあるJR東日本磐越西線の駅である。「SLばんえつ物語」が停車する。周辺は山都そばの産地であり、蕎麦店やそば打ち体験施設、そば資料館がある。",
+   "en": "Yamato Station is a station on the Ban'etsu West Line operated by JR East in Kitakata, Fukushima Prefecture. A steam tourist train stops here. The surrounding area produces buckwheat noodles, and it has buckwheat noodle shops, soba-making experience facilities, and a soba museum.",
+   "quotes": [
+    "山都駅（やまとえき）は、福島県喜多方市山都町広野にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "「SLばんえつ物語」が停車する。",
+    "周辺は山都そばの産地であり、蕎麦店やそば打ち体験施設、そば資料館があるほか、新そばまつりなど蕎麦関連のイベントも行われる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山都駅",
+    111392348
+   ],
+   [
+    "喜多方市",
+    112197216
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "喜多方市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%96%9C%E5%A4%9A%E6%96%B9%E5%B8%82",
+    "revision": 112197216,
+    "revision_time": "2026-12-18T07:25:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%96%9C%E5%A4%9A%E6%96%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q496506",
+    "chars": 351
+   }
+  ],
+  "dropped": []
  }
 }

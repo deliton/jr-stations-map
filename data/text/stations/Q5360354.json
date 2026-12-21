@@ -2,7 +2,7 @@
  "station_id": "Q5360354",
  "name_ja": "スペースワールド駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は北九州市八幡東区東田二丁目にあり、JR九州鹿児島本線の駅である。駅周辺は幅の広い道路と区画の整った土地が広がる現代的な街並みで、大規模施設が立地している。",
+   "en": "The station is in Yahatahigashi Ward, Kitakyūshū, and is a station on the JR Kyushu Kagoshima Main Line. The area around the station is a modern townscape of wide roads and well-planned land, and large-scale facilities are located here.",
+   "quotes": [
+    "スペースワールド駅（スペースワールドえき）は、福岡県北九州市八幡東区東田二丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅周辺地区は幅の広い道路と区画の整った土地のあり電線が埋設された現代的な街並みで、大規模施設が立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "遊休地",
+    "reading": null,
+    "term_en": "idle land",
+    "ja": "東田地区は粗鋼生産の主力の移管などにより遊休地となった。",
+    "en": "The Higashida area became idle land after the transfer of its main crude steel production and other operations.",
+    "quotes": [
+     "1970年代以降、粗鋼生産の主力を君津製鐵所等へ移管したことや、戸畑地区への集約、第三技術研究所の千葉県富津市への移転等により、東田地区は遊休地となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "スペースワールド駅",
+    111716393
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八幡製鐵所と東田地区の再開発",
+     "quotes": [
+      "東田地区が遊休地化したことに伴い、東田地区再開発計画が策定され、その際に最短経路に変更された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、八幡製鐵所の敷地に沿って迂回する鉄道経路が通っていた地区である。1970年代以降、粗鋼生産の主力の移管などにより東田地区は遊休地となった。",
+     "quotes": [
+      "1970年代以降、粗鋼生産の主力を君津製鐵所等へ移管したことや、戸畑地区への集約、第三技術研究所の千葉県富津市への移転等により、東田地区は遊休地となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

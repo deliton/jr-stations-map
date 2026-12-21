@@ -2,7 +2,7 @@
  "station_id": "Q6002988",
  "name_ja": "今泉駅",
  "town": "Q847557",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,102 @@
  "kana": {
   "name_ja": "今泉駅",
   "kana": "いまいずみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "今泉駅では、JR東日本の米坂線と山形鉄道のフラワー長井線が乗り入れ、共同使用駅となっている。山形鉄道は駅業務をすべてJR東日本に委託しているため、山形鉄道の係員は配置されていない。",
+   "en": "Imaizumi Station is a shared-use station where JR East's Yonesaka Line and a local railway company's line run through. The local railway company has entrusted all station duties to JR East, so no staff from the local railway company are stationed here.",
+   "quotes": [
+    "JR東日本の米坂線と、山形鉄道のフラワー長井線が乗り入れ、共同使用駅となっている。",
+    "山形鉄道は駅業務をすべてJR東日本に委託しているため、山形鉄道の係員は配置されていない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "山形鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "山形鉄道とは、1988年に長井線を移管された鉄道会社である。",
+    "en": "A railway company that took over a local line in 1988.",
+    "quotes": [
+     "1988年（昭和63年）10月25日：長井線が山形鉄道へ移管。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "今泉駅",
+    111942681
+   ],
+   [
+    "長井市",
+    112197067
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長井市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%BA%95%E5%B8%82",
+    "revision": 112197067,
+    "revision_time": "2026-12-18T07:11:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "産業 / 歴史的経緯"
+    ],
+    "qid": "Q847557",
+    "chars": 546
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と共同使用駅への転換",
+     "quotes": [
+      "1914年（大正3年）11月15日：鉄道院長井軽便線の梨郷 - 長井間開業と共に開業。",
+      "1988年（昭和63年）10月25日：長井線が山形鉄道へ移管。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "今泉駅は、山形県長井市今泉にある駅である。1914年に鉄道院長井軽便線の駅として開業した。長井は最上川舟運の港町として栄えた商工業都市であった。",
+     "quotes": [
+      "今泉駅（いまいずみえき）は、山形県長井市今泉にある、東日本旅客鉄道（JR東日本）・山形鉄道の駅である。",
+      "長井は、最上川舟運の港町として栄えた商工業都市であり、その点で周辺部とは異なる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "共同使用駅",
+     "text": "共同使用駅とは、複数の鉄道会社が改札と構内を共用する駅である。",
+     "quotes": [
+      "共同使用駅として改札と構内を共用していながら、入場券はみどりの窓口ではJR東日本が、自動券売機では山形鉄道がそれぞれ発行しているため"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

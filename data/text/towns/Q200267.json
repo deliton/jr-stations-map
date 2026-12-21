@@ -2,7 +2,7 @@
  "town_id": "Q200267",
  "name_ja": "鎌倉市",
  "name_en": "Kamakura",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,17 +152,21 @@
    "quotes": [
     "元弘3年/正慶2年（1333年）に後醍醐天皇の討幕に呼応した上野国（群馬県）の河内源氏義家流・新田義貞は、分倍河原などで鎌倉幕府を専横した桓武平氏流北条氏の兵を撃破し、鎌倉へ進撃して泰時以来の菩提寺である東勝寺で北条氏一族を滅亡させた（東勝寺合戦）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "新田義貞の鎌倉進撃",
+   "title_en": "A medieval warrior's advance on Kamakura"
   },
   {
    "ja": "1923年に関東大震災が発生し、鎌倉では円覚寺の舎利殿や仏殿が倒壊した。",
-   "en": null,
+   "en": "In 1923, the Great Kanto Earthquake struck, and in Kamakura the Shariden and Butsuden halls of Engaku-ji collapsed.",
    "quotes": [
     "1923年（大正12年）9月1日 - 関東大震災の発生。",
     "鎌倉にも大きな被害あり。",
     "円覚寺では舎利殿や仏殿が倒壊。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1938年に豪雨で砂押川が氾濫し、食用蛙とアメリカザリガニが大量に逃げた。",
@@ -171,7 +175,9 @@
     "1938年（昭和13年）",
     "7月 - 豪雨で砂押川が氾濫し、岩鎌倉食用蛙養殖場の食用蛙とアメリカザリガニが大量に逃げ、周辺環境に拡散されてしまう。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -181,5 +187,19 @@
    "item": "In 1923, the Great Kantō Earthquake struck, and in Kamakura the reliquary hall and Buddha hall of a major temple collapsed."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "関東大震災と円覚寺の被害"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "砂押川の氾濫と生物の逃走"
+  }
+ ],
+ "retranslated": 1
 }

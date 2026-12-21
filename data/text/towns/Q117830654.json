@@ -2,7 +2,7 @@
  "town_id": "Q117830654",
  "name_ja": "大岩町 (豊橋市)",
  "name_en": "Ōiwa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -38,7 +38,9 @@
    "quotes": [
     "江戸時代 - 三河国渥美郡の大岩村として所在。当初は江戸幕府領。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の大岩村と幕府領",
+   "title_en": "Edo-era Ōiwa Village and shogunate land"
   },
   {
    "ja": "寛永9年に吉田藩領となり、寛永20年に再び幕府領となった。天和元年には志摩鳥羽藩領となり、享保10年に再び幕府領となった。",
@@ -49,7 +51,9 @@
     "天和元年 - 志摩鳥羽藩領となる。",
     "享保10年 - 再び幕府領となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -96,5 +100,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "吉田藩領から幕府領への変遷"
+  }
+ ]
 }

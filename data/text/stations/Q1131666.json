@@ -2,7 +2,7 @@
  "station_id": "Q1131666",
  "name_ja": "木津駅",
  "town": "Q990352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -394,5 +394,107 @@
  "kana": {
   "name_ja": "木津駅",
   "kana": "きづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奈良鉄道と関西鉄道の接続駅としての歴史",
+   "en": "History as a junction station between two railways",
+   "quotes": [
+    "9月16日：関西鉄道が新木津駅 - 当駅間を延伸し、当駅へ乗り入れる。当駅が奈良鉄道と関西鉄道片町方面の接続駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "木津の地は奈良時代に木材運搬用の港（木の津）として栄え、平城京の外港として機能した。明治期には鉄道が開通し、当駅は奈良鉄道と関西鉄道の接続駅となった。",
+   "en": "Kizu developed as a port for shipping timber in the Nara period, serving as the outer port of the capital. In the Meiji period a railway opened, and this station became a junction between a railway company and another railway company.",
+   "quotes": [
+    "奈良時代には平城京などの都城建設に伴い木材運搬用の港（木の津）として栄える。",
+    "その後も、「泉津」「泉木津」と称されて内陸にある平城京の外港として機能した。",
+    "9月16日：関西鉄道が新木津駅 - 当駅間を延伸し、当駅へ乗り入れる。当駅が奈良鉄道と関西鉄道片町方面の接続駅となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西日本旅客鉄道（JR西日本）の駅で、京都府木津川市木津池田にある。京都府最南端の駅であり、木津川市の代表駅である。京橋方面・京都方面・奈良方面・亀山方面の4方向に線路が延びる。",
+   "en": "This station is operated by JR West in Kizugawa, Kyoto Prefecture. It is the southernmost station in Kyoto Prefecture and the main station of Kizugawa. Tracks run in four directions: toward Kyobashi, toward Kyoto, toward Nara, and toward Kameyama.",
+   "quotes": [
+    "木津駅（きづえき）は、京都府木津川市木津池田にある、西日本旅客鉄道（JR西日本）の駅。京都府最南端の駅。",
+    "木津川市の代表駅で、京橋方面・京都方面・奈良方面・亀山方面の4方向に線路が延びる交通の要衝である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの券売機プラス",
+    "reading": null,
+    "term_en": "Plus ticket vending machine",
+    "ja": "みどりの券売機プラスは、みどりの窓口の営業終了後に導入された機器である。",
+    "en": "The Plus ticket vending machine was introduced after the staffed ticket office stopped operating for the day.",
+    "quotes": [
+     "6月30日：みどりの窓口の営業を終了。",
+     "7月1日：みどりの券売機プラスを導入。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "4月1日：橋上駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木津駅 (京都府)",
+    110635205
+   ],
+   [
+    "木津川市",
+    112203660
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "木津川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%B4%A5%E5%B7%9D%E5%B8%82",
+    "revision": 112203660,
+    "revision_time": "2026-12-18T16:28:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%A8%E6%B4%A5%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q990352",
+    "chars": 631
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、線路の上に設けられた駅舎のことである。",
+     "quotes": [
+      "4月1日：橋上駅舎の使用を開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

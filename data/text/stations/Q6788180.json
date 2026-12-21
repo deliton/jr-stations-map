@@ -2,7 +2,7 @@
  "station_id": "Q6788180",
  "name_ja": "松尾八幡平駅",
  "town": "Q765884",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,104 @@
  "kana": {
   "name_ja": "松尾八幡平駅",
   "kana": "まつおはちまんたいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松尾八幡平駅は、1926年に岩手松尾駅として岩手郡松尾村に開設された駅である。1988年に松尾八幡平駅へ改称された。",
+   "en": "Matsuo-Hachimantai Station opened in 1926 as Iwate Matsuo Station in a village. It was renamed Matsuo-Hachimantai Station in 1988.",
+   "quotes": [
+    "1926年（大正15年）11月10日：国有鉄道の岩手松尾駅（いわてまつおえき）として岩手郡松尾村に開設。",
+    "1988年（昭和63年）3月13日：松尾八幡平駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松尾八幡平駅は、岩手県八幡平市松尾にあるJR東日本花輪線の駅である。2004年3月に簡素駅舎に改築された。",
+   "en": "Matsuo-Hachimantai Station is a station on the JR East Hanawa Line in Matsuo, Hachimantai, Iwate Prefecture. In March 2004 it was rebuilt with a simple station building.",
+   "quotes": [
+    "松尾八幡平駅（まつおはちまんたいえき）は、岩手県八幡平市松尾にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2004年（平成16年）3月：簡素駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）3月：簡素駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松尾八幡平駅",
+    111955218
+   ],
+   [
+    "八幡平市",
+    112191681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡平市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82",
+    "revision": 112191681,
+    "revision_time": "2026-12-17T20:16:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q765884",
+    "chars": 118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "松尾村の開設と駅名の変遷",
+     "quotes": [
+      "1926年（大正15年）11月10日：国有鉄道の岩手松尾駅（いわてまつおえき）として岩手郡松尾村に開設。",
+      "1988年（昭和63年）3月13日：松尾八幡平駅に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国有鉄道",
+     "text": "国有鉄道は、国が運営していた鉄道である。",
+     "quotes": [
+      "1926年（大正15年）11月10日：国有鉄道の岩手松尾駅（いわてまつおえき）として岩手郡松尾村に開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "CTC化",
+     "text": "CTC化は、列車の運行を中央で制御する方式への変更である。",
+     "quotes": [
+      "1999年（平成11年）12月4日：CTC化により無人化。松尾八幡平駅長が廃止され、大更駅長管理下となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

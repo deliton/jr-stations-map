@@ -2,7 +2,7 @@
  "station_id": "Q1054907",
  "name_ja": "ガーラ湯沢駅",
  "town": "Q1204269",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -137,5 +137,92 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "大規模な温泉保養地となった湯沢",
+   "en": "Yuzawa Grows into a Major Hot Spring Resort",
+   "quotes": [
+    "その後、次々と温泉掘削に大きな成果を上げたことで現在の湯沢温泉の基礎が出来上がり、大規模な温泉保養地となっていった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "湯沢町では江戸時代に三国街道の宿場町として発展した。昭和初期には温泉掘削が成果を上げ、大規模な温泉保養地となった。",
+   "en": "Yuzawa developed in the Edo period as a post town on a major highway. In the early twentieth century, successful hot spring drilling turned it into a large hot spring resort.",
+   "quotes": [
+    "江戸時代には脇往還「三国街道（三国越、三国通り、三国往還とも）」の宿場町として発展していく。",
+    "その後、次々と温泉掘削に大きな成果を上げたことで現在の湯沢温泉の基礎が出来上がり、大規模な温泉保養地となっていった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新潟県南魚沼郡湯沢町にあるJR東日本の駅である。ガーラ湯沢スキー場に直結し、冬季のスキーシーズンのみの臨時駅となっている。",
+   "en": "This is a JR East station in Yuzawa, Niigata Prefecture. It is directly connected to the Gala-Yuzawa ski area and operates as a temporary station only during the winter ski season.",
+   "quotes": [
+    "新潟県南魚沼郡湯沢町大字湯沢にある、東日本旅客鉄道（JR東日本）の駅。",
+    "JR東日本のグループ会社が経営するガーラ湯沢スキー場に直結する。",
+    "そのため、冬季のスキーシーズン（概ね12月中旬 - 翌年5月上旬）のみの臨時駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "スキーセンター カワバンガ",
+    "reading": null,
+    "term_en": "Ski Center Cowabunga",
+    "ja": "駅舎に付与された愛称である。",
+    "en": "A nickname given to the station building.",
+    "quotes": [
+     "駅舎には「スキーセンター カワバンガ」の愛称が付与されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "ガーラ湯沢駅",
+    111965072
+   ],
+   [
+    "湯沢町",
+    112197986
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湯沢町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B2%A2%E7%94%BA",
+    "revision": 112197986,
+    "revision_time": "2026-12-18T08:17:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%AF%E6%B2%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 旧石器時代・縄文時代・弥生時代",
+     "歴史 / 古墳時代",
+     "歴史 / 飛鳥〜平安〜室町時代",
+     "歴史 / 戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 大正時代",
+     "歴史 / 昭和"
+    ],
+    "qid": "Q1204269",
+    "chars": 6125
+   }
+  ],
+  "dropped": []
+ }
 }

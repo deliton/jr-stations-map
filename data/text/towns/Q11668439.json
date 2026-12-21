@@ -2,7 +2,7 @@
  "town_id": "Q11668439",
  "name_ja": "駒込 (豊島区)",
  "name_en": "Komagome",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -40,7 +40,9 @@
     "染井村には植木職人が多く住み、村全体が花園だった。",
     "ソメイヨシノもこの地の植木職人が作り出したとされている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "染井村と植木職人",
+   "title_en": "Village and tree-planting craftsmen"
   },
   {
    "ja": "駒込染井村には伊勢津藩藤堂家が下屋敷・抱屋敷（約8万坪：26万m2）を構えていた。",
@@ -48,7 +50,9 @@
    "quotes": [
     "駒込染井村には伊勢津藩藤堂家が下屋敷・抱屋敷（約8万坪：26万m2）を構えていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "染井村の藤堂家屋敷",
+   "title_en": "Village estate of a daimyo family"
   },
   {
    "ja": "付近の西ケ原では旧石器時代の出土品や縄文時代の集落跡が見つかっている。",
@@ -56,7 +60,9 @@
    "quotes": [
     "付近の西ケ原でも旧石器時代の出土品や縄文時代の集落跡が見つかっている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -73,5 +79,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "西ヶ原の遺跡"
+  }
+ ]
 }

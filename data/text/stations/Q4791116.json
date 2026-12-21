@@ -2,7 +2,7 @@
  "station_id": "Q4791116",
  "name_ja": "有田駅",
  "town": "Q668427",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -349,5 +349,76 @@
  "kana": {
   "name_ja": "有田駅",
   "kana": "ありたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州鉄道長崎線の駅として開業",
+   "en": "Opened as a station on a former Kyushu Railway trunk line",
+   "quotes": [
+    "1897年（明治30年）7月10日：九州鉄道長崎線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "当駅は佐賀県有田町にあり、JR九州と松浦鉄道の駅である。JR九州の佐世保線と松浦鉄道の西九州線の2路線が乗り入れており、西九州線は当駅を起点としている。",
+   "en": "This station is in Arita, Saga Prefecture, and is served by JR Kyushu and Matsuura Railway. Two lines serve it: the Sasebo Line of JR Kyushu, and a Matsuura Railway line that starts at this station.",
+   "quotes": [
+    "有田駅（ありたえき）は、佐賀県西松浦郡有田町本町丙にある、九州旅客鉄道（JR九州）・松浦鉄道の駅である。",
+    "JR九州の佐世保線と、松浦鉄道の西九州線の2路線が乗り入れており、このうち西九州線は当駅を起点としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有田駅",
+    111394464
+   ],
+   [
+    "有田町",
+    112227810
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "有田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%94%B0%E7%94%BA",
+    "revision": 112227810,
+    "revision_time": "2026-12-20T13:42:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%89%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 主な出来事",
+     "観光スポット・イベント / 観光スポット / 歴史的景観"
+    ],
+    "qid": "Q668427",
+    "chars": 789
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "有田町域は1871年の廃藩置県時に有田皿山など5つに分かれていた。1889年4月1日に有田皿山は有田町に改称された。",
+     "quotes": [
+      "1871年（明治4年）廃藩置県時に有田町域は、有田皿山、新村、曲川村、大木村、山谷村に分かれていた。",
+      "1889年（明治22年）4月1日 - 町村制にあわせ、有田皿山を有田町に改称。同時に新村・曲川村・大山村が発足。"
+     ]
+    }
+   }
+  ]
  }
 }

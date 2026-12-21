@@ -2,7 +2,7 @@
  "station_id": "Q5357664",
  "name_ja": "新南陽駅",
  "town": "Q643929",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -290,5 +290,129 @@
  "kana": {
   "name_ja": "新南陽駅",
   "kana": "しんなんようえき"
+ },
+ "story": {
+  "title": {
+   "ja": "周防富田駅として新設開業",
+   "en": "Opened as Suō Tonda Station",
+   "quotes": [
+    "鉄道省山陽本線徳山駅 - 福川駅間に周防富田駅（すおうとんだえき）として新設開業。旅客・貨物の取扱を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新南陽駅がある周南市は、徳山市、新南陽市、熊毛町、鹿野町の2市2町が新設合併して2003年に発足した市である。",
+   "en": "Shūnan-shi, where Shinnan-yō Station is, was formed in 2003 through a new merger of two cities and two towns: Tokuyama City, Shinnan-yō City and two other towns.",
+   "quotes": [
+    "2003年（平成15年）4月に徳山市、新南陽市、熊毛町、鹿野町の2市2町が新設合併し発足した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新南陽駅は、周南市にある西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）山陽本線の駅である。2023年4月1日からICカード「ICOCA」の利用が可能となる。",
+   "en": null,
+   "quotes": [
+    "山口県周南市清水二丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）山陽本線の駅。",
+    "2023年（令和5年）4月1日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "周南",
+    "reading": null,
+    "term_en": "Southern Suō",
+    "ja": "周防国の南部という意味の方角地名であり、山口県の瀬戸内海沿岸の広い地域を指す名称である。",
+    "en": "A directional place name meaning the southern part of Suō Province, referring to the wide coastal area of Yamaguchi Prefecture along the Seto Inland Sea.",
+    "quotes": [
+     "「周南」とは周防国の南部という意味で（方角地名）",
+     "山口県の瀬戸内海沿岸の広い地域を指す名称（広域地名）として使用されてきた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "先行合併",
+    "reading": null,
+    "term_en": "Early merger",
+    "ja": "2市2町の合併に与えられた位置付けである。",
+    "en": "The status given to the merger of two cities and two towns.",
+    "quotes": [
+     "2市2町合併協議会の設立の際、2市2町の合併は「先行合併」と位置付けられたが、"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "サンフェスタしんなんよう",
+    "reading": null,
+    "term_en": "Sun Festa",
+    "ja": "駅前のロータリーを中心に毎年8月に開かれる夏祭りである。",
+    "en": "A summer festival held every August around the station-front roundabout.",
+    "quotes": [
+     "毎年8月には駅前のロータリーに大規模なステージを設け、そこを中心としてサンフェスタしんなんよう（夏祭り）が開かれる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新南陽駅",
+    111106365
+   ],
+   [
+    "周南市",
+    112225324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "周南市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%B8%82",
+    "revision": 112225324,
+    "revision_time": "2026-12-20T10:07:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%A8%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世・近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 周南合併"
+    ],
+    "qid": "Q643929",
+    "chars": 2860
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "周南合併",
+     "text": "周南地区の市町合併を指す呼称である。",
+     "quotes": [
+      "周南地区の市町合併は周南合併と呼ばれ、"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Shinnan-yō Station is a station in Shūnan-shi on the San'yō Main Line, operated by JR West and the Japan Freight Railway Company (JR Freight). From April 1, 2023, the IC card ICOCA can be used at the station."
+   }
+  ]
  }
 }

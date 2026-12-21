@@ -2,7 +2,7 @@
  "station_id": "Q873962",
  "name_ja": "本宮駅",
  "town": "Q867106",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,83 @@
  "kana": {
   "name_ja": "本宮駅",
   "kana": "もとみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宿場町として有名であった本宮",
+   "en": null,
+   "quotes": [
+    "会津街道の起点をはじめ、三春街道、相馬街道などが通っていたため、宿場町として有名であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "本宮は会津街道の起点をはじめ三春街道、相馬街道などが通っていたため、宿場町として有名であった。",
+   "en": "Motomiya was famous as a post town because it lay at the starting point of a major highway, and the Miharu and Sōma highways also passed through it.",
+   "quotes": [
+    "会津街道の起点をはじめ、三春街道、相馬街道などが通っていたため、宿場町として有名であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "本宮駅は福島県本宮市にある東日本旅客鉄道東北本線の駅である。",
+   "en": "Motomiya Station is a JR East station on the Tōhoku Main Line in Motomiya, Fukushima Prefecture.",
+   "quotes": [
+    "本宮駅（もとみやえき）は、福島県本宮市本宮字九縄（くなわ）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "12月18日：橋上駅舎が供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本宮駅 (福島県)",
+    110584239
+   ],
+   [
+    "本宮市",
+    112197244
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "本宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%AE%AE%E5%B8%82",
+    "revision": 112197244,
+    "revision_time": "2026-12-18T07:27:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AC%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域変遷",
+     "歴史 / 地区"
+    ],
+    "qid": "Q867106",
+    "chars": 1952
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Motomiya, Famous as a Post Town"
+   }
+  ]
  }
 }

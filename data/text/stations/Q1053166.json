@@ -2,7 +2,7 @@
  "station_id": "Q1053166",
  "name_ja": "村山駅",
  "town": "Q858008",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -264,5 +264,87 @@
  "kana": {
   "name_ja": "村山駅",
   "kana": "むらやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "楯岡駅は1901年に開業した。駅は旧楯岡町の中心部にあり、楯岡と命名された。1954年に村山市が誕生した後も駅名はそのままであった。",
+   "en": "Tateoka Station opened in 1901. The station is in the center of the former Tateoka Town and was named Tateoka. In 1954, after the city of Murayama was formed, the station name stayed the same.",
+   "quotes": [
+    "1901年（明治34年）\n8月23日：官設鉄道（のちに日本国有鉄道）奥羽南線の山形 - 当駅間開通と共に楯岡駅（たておかえき）として開業。",
+    "この駅は旧楯岡町の中心部にあり楯岡と命名された。1954年（昭和29年）の村山市が誕生後も駅名はそのままであったが、山形新幹線新庄延伸にあわせ、自治体側の要望によって、市名と同じ駅名に改称された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "村山駅は山形県村山市にあり、JR東日本の奥羽本線（山形線）の駅である。山形新幹線の停車駅である。",
+   "en": "Murayama Station is in Murayama, Yamagata Prefecture. It is a station on the Ōu Main Line (Yamagata Line) run by JR East. It is also a stop for the Shinkansen service to Yamagata.",
+   "quotes": [
+    "村山駅（むらやまえき）は、山形県村山市楯岡新町1丁目にある、東日本旅客鉄道（JR東日本）奥羽本線（山形線）の駅。",
+    "山形新幹線の停車駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "村山駅 (山形県)",
+    110591208
+   ],
+   [
+    "村山市",
+    112197061
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "村山市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B1%B1%E5%B8%82",
+    "revision": 112197061,
+    "revision_time": "2026-12-18T07:10:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%91%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q858008",
+    "chars": 293
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "楯岡駅から村山駅への改称",
+     "quotes": [
+      "1999年（平成11年）12月4日：山形新幹線の新庄延伸に併せ村山駅に改称。現駅舎の使用を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "跨線橋",
+     "text": "跨線橋は線路をまたぐために設けられた橋である。",
+     "quotes": [
+      "1962年（昭和37年）3月末：跨線橋が完成。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

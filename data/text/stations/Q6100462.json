@@ -2,7 +2,7 @@
  "station_id": "Q6100462",
  "name_ja": "岩松駅",
  "town": "Q385591",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,5 +116,93 @@
  "kana": {
   "name_ja": "岩松駅",
   "kana": "いわまつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "岩松駅がある大村市は、1897年に歩兵第46連隊が放虎原に駐屯したことで状況が一変し、軍都として発展した。",
+   "en": "Ōmura, where Iwamatsu Station is located, changed drastically in 1897 when the 46th Infantry Regiment was stationed at Hōkobaru, and it developed as a military city.",
+   "quotes": [
+    "岩松駅（いわまつえき）は、長崎県大村市岩松町にある、九州旅客鉄道（JR九州）大村線の駅である。",
+    "1897年に熊本の歩兵第46連隊（日本陸軍）が放虎原（ほうこばる）に駐屯し、各種サービス業者が営業を開始したことにより状況は一変する。",
+    "1923年には海軍航空隊が、1941年にはアジア最大ともいわれた第21海軍航空廠が開設され、大村は「軍都」として発展した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩松駅は長崎県大村市にあり、九州旅客鉄道大村線の駅である。駅付近は国道34号と鈴田川に沿っている。",
+   "en": "Iwamatsu Station is located in Ōmura, Nagasaki Prefecture, and is a station on the Ōmura Line of JR Kyushu. Around the station, Kokudō 34 runs alongside a river.",
+   "quotes": [
+    "岩松駅（いわまつえき）は、長崎県大村市岩松町にある、九州旅客鉄道（JR九州）大村線の駅である。",
+    "当駅付近は国道34号（駅舎側）と鈴田川（反対側）に沿っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "SUGOCA",
+    "reading": null,
+    "term_en": "SUGOCA",
+    "ja": "SUGOCAはICカードである。",
+    "en": "SUGOCA is an IC card.",
+    "quotes": [
+     "2012年（平成24年）12月1日：ICカード「SUGOCA」の利用を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩松駅",
+    110342039
+   ],
+   [
+    "大村市",
+    112227846
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大村市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%B8%82",
+    "revision": 112227846,
+    "revision_time": "2026-12-20T13:46:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 大村藩",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 教育史",
+     "歴史 / 主な災害"
+    ],
+    "qid": "Q385591",
+    "chars": 1923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "軍都として発展した大村の駅周辺",
+     "quotes": [
+      "1923年には海軍航空隊が、1941年にはアジア最大ともいわれた第21海軍航空廠が開設され、大村は「軍都」として発展した。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

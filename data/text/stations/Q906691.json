@@ -2,7 +2,7 @@
  "station_id": "Q906691",
  "name_ja": "博多南駅",
  "town": "Q47084",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,5 +244,86 @@
  "kana": {
   "name_ja": "博多南駅",
   "kana": "はかたみなみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "博多南駅前土地区画整理事業",
+   "en": "Hakata-Minami Station Area Land Readjustment Project",
+   "quotes": [
+    "博多南駅前土地区画整理事業により、整然と区画される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は開業当初は比較的閑静な住宅街であったが、その後は住宅・マンション・商業施設などの建設が急速に進んだ。",
+   "en": "The area around the station was a relatively quiet residential neighborhood when it opened, but afterwards housing, apartment blocks and commercial facilities were built rapidly.",
+   "quotes": [
+    "周辺は開業当初は比較的閑静な住宅街であったが、その後は住宅・マンション・商業施設などの建設が急速に進んだ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "博多南線",
+    "reading": null,
+    "term_en": "Hakata-Minami Line",
+    "ja": "博多南線は、山陽新幹線博多総合車両所への回送線を旅客線化した路線である。",
+    "en": "The Hakata-Minami Line is a passenger line converted from the empty-stock running track that led to the San'yō Shinkansen rolling stock depot.",
+    "quotes": [
+     "博多南線は山陽新幹線博多総合車両所への回送線を旅客線化したもので、当駅は博多総合車両所構内の西側（着発1番線東京方）にある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "博多南駅",
+    112210420
+   ],
+   [
+    "春日市",
+    112226235
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "春日市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E5%B8%82",
+    "revision": 112226235,
+    "revision_time": "2026-12-20T11:18:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%A5%E6%97%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q47084",
+    "chars": 773
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "博多南駅は福岡県春日市にある西日本旅客鉄道（JR西日本）博多南線の駅である。博多南駅はJR本州3社の単独駅として唯一、本州外に所在する。",
+     "quotes": [
+      "博督南駅（はかたみなみえき）は、福岡県春日市上白水（かみしろうず）八丁目にある西日本旅客鉄道（JR西日本）博多南線の駅。",
+      "JR本州3社の単独駅としては唯一、本州外に所在する。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -232,5 +232,107 @@
  "kana": {
   "name_ja": "唐崎駅",
   "kana": "からさきえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "近江八景の唐崎にちなむ駅名",
+   "en": null,
+   "quotes": [
+    "駅名の「唐崎」は、近江八景の一つ唐崎の夜雨として有名であり、古典作品などによく登場する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "唐崎駅は、滋賀県大津市にある、西日本旅客鉄道（JR西日本）湖西線の駅である。駅南側にはロータリーがあり、マンション型の公営住宅が隣接する。",
+   "en": "Karasaki Station is a station on the Kosei Line, operated by JR West, in Ōtsu-shi, Shiga Prefecture. A rotary lies on the south side of the station, and public housing in apartment-block form adjoins it.",
+   "quotes": [
+    "唐崎駅（からさきえき）は、滋賀県大津市唐崎二丁目にある、西日本旅客鉄道（JR西日本）湖西線の駅である。",
+    "駅南側にロータリーがあり、マンション型の公営住宅が隣接する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "旅客のみを取り扱う駅員無配置駅である。",
+    "en": "It is an unstaffed station that handles passengers only.",
+    "quotes": [
+     "1974年（昭和49年）7月20日：日本国有鉄道湖西線の山科駅 - 近江塩津駅間の全線開通と同時に開業。旅客のみを取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大津百艘船",
+    "reading": null,
+    "term_en": "",
+    "ja": "琵琶湖を往来する船業者の組合である。",
+    "en": "It is an association of boat operators that sail across Lake Biwa.",
+    "quotes": [
+     "江戸時代に大津は再興。琵琶湖を往来する船業者の組合・大津百艘船の本拠が置かれ琵琶湖水運の拠点となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "唐崎駅",
+    108788327
+   ],
+   [
+    "大津市",
+    112203500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%B8%82",
+    "revision": 112203500,
+    "revision_time": "2026-12-18T16:07:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代から第二次世界大戦まで",
+     "歴史 / 終戦後",
+     "歴史 / 行政区域の変遷",
+     "出身関連著名人 / 出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q202907",
+    "chars": 2886
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅南側は、かつて軍の施設が多かった場所である。",
+     "quotes": [
+      "駅南側はかつて軍の施設が多かったことから、現在でも民家は少なく、公営住宅や公共施設、官有地となっている。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Station named after Karasaki, one of the Eight Views of Ōmi"
+   }
+  ]
+ },
+ "retranslated": 1
 }

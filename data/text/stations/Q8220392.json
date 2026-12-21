@@ -2,7 +2,7 @@
  "station_id": "Q8220392",
  "name_ja": "宇美駅",
  "town": "Q945518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,113 @@
  "kana": {
   "name_ja": "宇美駅",
   "kana": "うみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "かつては比較的大規模な駅であった",
+   "en": "Once a relatively large station",
+   "quotes": [
+    "かつては比較的大規模な駅であったが現在は大幅に縮小されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宇美町は、神功皇后が応神天皇を出産した地とされ、これにちなんで「宇美」の地名がつけられたといわれている町である。駅の周辺では、1942年に両線の上宇美駅と宇美駅が統合され、西鉄糟屋線・宇美線の宇美駅となった。",
+   "en": "Umi is a town said to be the place where a legendary empress gave birth to an emperor, and the place name Umi is said to have been named after this. Near the station, in 1942 the two stations on the two lines were combined, and the merged station became Umi Station on the private railway lines.",
+   "quotes": [
+    "日本書紀・古事記の記述では神功皇后が朝鮮半島出兵（三韓征伐）の帰路に応神天皇を出産した地とされ、これにちなんで「産み」に通じる「宇美」という地名がつけられたといわれている。",
+    "1942年（昭和17年）9月19日：博多湾鉄道汽船と筑前参宮鉄道が西日本鉄道（合併時まで九州電気軌道）に合併。両線の上宇美駅と宇美駅を統合し、西鉄糟屋線・宇美線の宇美駅となる（但し距離が離れているのは変わらず）。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宇美駅は福岡県糟屋郡宇美町にあり、JR九州香椎線の終着駅である。駅は現在、大幅に縮小されている。",
+   "en": "Umi Station is in Umi, Fukuoka Prefecture, and is the terminus of the JR Kyushu Kashii Line. The station has now been greatly reduced in size.",
+   "quotes": [
+    "宇美駅（うみえき）は、福岡県糟屋郡宇美町宇美五丁目にある、九州旅客鉄道（JR九州）香椎線の駅である。",
+    "同線の終着駅。",
+    "かつては比較的大規模な駅であったが現在は大幅に縮小されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "SUGOCA",
+    "reading": null,
+    "term_en": "SUGOCA",
+    "ja": "SUGOCAはICカードである。",
+    "en": "SUGOCA is an IC card.",
+    "quotes": [
+     "2009年（平成21年）3月1日：ICカード「SUGOCA」の利用を開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ANSWER",
+    "reading": null,
+    "term_en": "ANSWER",
+    "ja": "ANSWERは駅遠隔案内システムである。",
+    "en": "ANSWER is a remote station information system.",
+    "quotes": [
+     "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」導入に伴い無人駅化。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "勝田線",
+    "reading": null,
+    "term_en": "Katsuta Line",
+    "ja": "勝田線は1985年に廃線となった路線である。",
+    "en": "The Katsuta Line was a line abolished in 1985.",
+    "quotes": [
+     "1985年（昭和60年）に廃線となった勝田線も宇美駅を設けていたが、もともと開業した会社が別であったことから、同じ国鉄路線にもかかわらず香椎線の駅から100m程度離れた場所に置かれていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1989,
+   "quote": "1989年（平成元年）：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇美駅",
+    112120097
+   ],
+   [
+    "宇美町",
+    112227597
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇美町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E7%BE%8E%E7%94%BA",
+    "revision": 112227597,
+    "revision_time": "2026-12-20T13:23:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E7%BE%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q945518",
+    "chars": 429
+   }
+  ],
+  "dropped": []
  }
 }

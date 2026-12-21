@@ -2,7 +2,7 @@
  "station_id": "Q775068",
  "name_ja": "岩本駅",
  "town": "Q666317",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,5 +231,105 @@
  "kana": {
   "name_ja": "岩本駅",
   "kana": "いわもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "岩本駅の周辺は、中世には沼田城の城下町であった。戦国末期には真田昌幸・信幸の領有となり、江戸時代は沼田藩となった。",
+   "en": "Around Iwamoto Station, in the medieval period, was the castle town of Numata Castle. In the late Sengoku period it came under the control of two lords of the Sanada family, and in the Edo period it became Numata Domain.",
+   "quotes": [
+    "中世には沼田城の城下町であった。",
+    "戦国末期には真田昌幸・信幸の領有ともなった。",
+    "江戸時代は沼田藩となり、最盛期には3万5千石を数えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩本駅は群馬県沼田市にあるJR東日本上越線の駅である。2010年3月13日から使用されている新駅舎（現行）がある。駅前を国道17号が走っている。",
+   "en": "Iwamoto Station is a station on the JR East Jōetsu Line in Numata, Gunma Prefecture. It has a new station building (current), in use since 13 March 2010. Kokudō 17 runs in front of the station.",
+   "quotes": [
+    "岩本駅（いわもとえき）は、群馬県沼田市岩本町にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "2010年（平成22年）3月13日：新駅舎（現行）の使用を開始。",
+    "駅前を国道17号が走っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "管理駅",
+    "reading": null,
+    "term_en": "managed station",
+    "ja": "管理駅とは、沼田駅の業務委託化に伴い2019年11月1日に岩本駅の管理駅が変更された駅である。",
+    "en": "A managed station is a station whose managing station was changed to Iwamoto Station on 1 November 2019, in connection with the outsourcing of operations at Numata Station.",
+    "quotes": [
+     "2019年（令和元年）11月1日：沼田駅の業務委託化に伴い、管理駅を水上駅に変更。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "特別改札",
+    "reading": null,
+    "term_en": "special ticket gate",
+    "ja": "特別改札は、1985年8月10日の無人化後に岩本駅で駅業務を継続するために用いられた仕組みである。",
+    "en": "A special ticket gate is a system used at Iwamoto Station to continue station operations after the station became unstaffed on 10 August 1985.",
+    "quotes": [
+     "1985年（昭和60年）8月10日：無人化（書類上の無人化は同年3月14日）。その後、特別改札で駅業務を継続。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）3月13日：新駅舎（現行）の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩本駅",
+    109956800
+   ],
+   [
+    "沼田市",
+    111944625
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "沼田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E7%94%B0%E5%B8%82",
+    "revision": 111944625,
+    "revision_time": "2026-11-28T22:23:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B2%BC%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q666317",
+    "chars": 505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "沼田城の城下町から上越線の駅へ",
+     "quotes": [
+      "中世には沼田城の城下町であった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

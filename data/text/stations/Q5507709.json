@@ -2,7 +2,7 @@
  "station_id": "Q5507709",
  "name_ja": "袋田駅",
  "town": "Q1346817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,85 @@
  "kana": {
   "name_ja": "袋田駅",
   "kana": "ふくろだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国有鉄道の駅として開業した袋田駅",
+   "en": "Fukuroda Station Opened as a National Railway Station",
+   "quotes": [
+    "1927年（昭和2年）3月10日：国有鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "袋田駅の周りは、1955年に袋田村などが合併して大子町が発足した地域である。駅は1927年に国有鉄道の駅として開業した。",
+   "en": "The area around Fukuroda Station became part of Daigo in 1955, when Fukuroda Village and other villages merged to form it. The station opened in 1927 as a national railway station.",
+   "quotes": [
+    "1955年（昭和30年）3月31日 - 上小川村・黒沢村・佐原村・生瀬村・袋田村・宮川村・依上村と下小川村の一部（西金・盛金の一部）と新設合併し、改めて大子町が発足。",
+    "1927年（昭和2年）3月10日：国有鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "袋田駅は茨城県大子町にあり、水郡線の駅である。駅前の茨城交通「袋田駅前」停留所と滝本（袋田の滝）の間を路線バスが往復している。",
+   "en": "Fukuroda Station is in Daigo, Ibaraki Prefecture, and is a station on the Suigun Line. Route buses run back and forth between the bus stop in front of the station and the area of the famous waterfall.",
+   "quotes": [
+    "袋田駅（ふくろだえき）は、茨城県久慈郡大子町大字袋田にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "茨城交通「袋田駅前」停留所 - 滝本（袋田の滝）との間を路線バスが往復している。列車の到着時刻に合わせて発車時刻が設定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "entrusted-ticketing station",
+    "ja": "駅舎内で地方公共団体に乗車券発売を委託した駅である。",
+    "en": "A station where ticket sales within the station building are entrusted to a local public body.",
+    "quotes": [
+     "駅舎内で地方公共団体に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "袋田駅",
+    111938471
+   ],
+   [
+    "大子町",
+    112044993
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大子町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AD%90%E7%94%BA",
+    "revision": 112044993,
+    "revision_time": "2026-12-06T08:59:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%AD%90%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1346817",
+    "chars": 495
+   }
+  ],
+  "dropped": []
  }
 }

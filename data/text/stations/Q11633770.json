@@ -2,7 +2,7 @@
  "station_id": "Q11633770",
  "name_ja": "豊栄駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,120 @@
  "kana": {
   "name_ja": "豊栄駅",
   "kana": "とよさかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "葛塚から豊栄へ、駅の周りの歴史",
+   "en": "History of the area around Toyosaka Station",
+   "quotes": [
+    "1952年（昭和27年）12月23日：白新線・新発田 - 当駅間開通の際に開設。開業当初の駅名は当時の自治体名である葛塚駅（くずつかえき）。",
+    "1976年（昭和51年）4月1日：豊栄駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "豊栄駅の周辺は、駅開業にあわせた都市計画により造成された白新町などが広がる北区葛塚地区の中心地である。駅は1952年の開設時に当時の自治体名から葛塚駅と名付けられ、1976年に豊栄駅に改称された。",
+   "en": "The area around Toyosaka Station is the centre of a district of Kita Ward, Niigata, where a planned town spread out as part of the city planning that went with the station's opening. When the station opened in 1952, it was named Kuzutsuka Station after the municipality of the time, and in 1976 it was renamed Toyosaka Station.",
+   "quotes": [
+    "元々のエントランスである南口側は、北区葛塚地区の中心地。駅前は駅開業にあわせた都市計画により造成された「白新町」、その奥には旧北蒲原郡葛塚町時代からの旧市街地が広がる。",
+    "1952年（昭和27年）12月23日：白新線・新発田 - 当駅間開通の際に開設。開業当初の駅名は当時の自治体名である葛塚駅（くずつかえき）。",
+    "1976年（昭和51年）4月1日：豊栄駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "豊栄駅は新潟市北区白新町にあり、東日本旅客鉄道白新線の駅である。特急「いなほ」をはじめ、全ての旅客列車が停車する（一部の臨時列車を除く）。北口側は主に新興住宅地である。",
+   "en": "Toyosaka Station is in Kita Ward, Niigata, and is a station on the Hakushin Line operated by JR East. All passenger trains stop here, including the limited express Inaho, except some extra trains. The north exit side is mainly new residential housing.",
+   "quotes": [
+    "豊栄駅（とよさかえき）は、新潟県新潟市北区白新町一丁目にある、東日本旅客鉄道（JR東日本）白新線の駅である。",
+    "特急「いなほ」をはじめ、全ての旅客列車が停車する（一部の臨時列車を除く）。",
+    "北口側は主に新興住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "station building over the tracks",
+    "ja": "橋上駅舎は、自由通路を内包する形で改築された駅舎である。",
+    "en": "A station building rebuilt to include a free passage.",
+    "quotes": [
+     "このため旧豊栄市とJR東日本は、駅舎を自由通路を内包する橋上駅舎として改築することを決定。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICカード「Suica」",
+    "reading": null,
+    "term_en": "IC card Suica",
+    "ja": "ICカード「Suica」は、駅での利用が可能となったICカードである。",
+    "en": "An IC card that can be used at the station.",
+    "quotes": [
+     "1月21日：ICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "3月25日：橋上駅舎の使用を開始し、北口を新設。同年4月、北口駅前広場が完工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊栄駅",
+    112143905
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅は、改札業務を外部の会社に委託している駅である。",
+     "quotes": [
+      "2018年（平成30年）7月1日：JR新潟ビジネスに改札業務を委託。直営駅から業務委託駅になる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

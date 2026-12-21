@@ -2,7 +2,7 @@
  "station_id": "Q5358752",
  "name_ja": "高瀬駅",
  "town": "Q873578",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,79 @@
  "kana": {
   "name_ja": "高瀬駅",
   "kana": "たかせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上高瀬駅として開業した駅",
+   "en": "Station that opened as Kamitakase Station",
+   "quotes": [
+    "1913年（大正2年）12月20日：上高瀬駅（かみたかせえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "高瀬駅は四国旅客鉄道予讃線の駅であり、新駅舎は木造平屋建てで約60平方メートルである。",
+   "en": "Takase Station is a station on the JR Shikoku Yosan Line, and the new station building is a single-storey wooden structure of about 60 square meters.",
+   "quotes": [
+    "高瀬駅（たかせえき）は、香川県三豊市高瀬町新名にある、四国旅客鉄道（JR四国）予讃線の駅。",
+    "新駅舎は木造平屋建てで約60平方メートル。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2025,
+   "quote": "12月24日：新駅舎の待合室供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高瀬駅 (香川県)",
+    112095252
+   ],
+   [
+    "三豊市",
+    111668071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三豊市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%B1%8A%E5%B8%82",
+    "revision": 111668071,
+    "revision_time": "2026-11-06T17:30:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E8%B1%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代自治体としての沿革"
+    ],
+    "qid": "Q873578",
+    "chars": 1759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の所在地である高瀬町新名は、1890年に上高瀬村と新名村が合併して上高瀬村が成立した地域である。",
+     "quotes": [
+      "1890年（明治23年）2月15日 - 町村制施行",
+      "上高瀬村、新名村が合併して、上高瀬村が成立。"
+     ]
+    }
+   }
+  ]
  }
 }

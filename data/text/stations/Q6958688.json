@@ -2,7 +2,7 @@
  "station_id": "Q6958688",
  "name_ja": "長門大井駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,84 @@
  "kana": {
   "name_ja": "長門大井駅",
   "kana": "ながとおおいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開設から無人駅化までの歴史",
+   "en": "History from opening to becoming an unstaffed station",
+   "quotes": [
+    "1929年（昭和4年）4月24日：鉄道省美禰線（現・山陰本線）東萩駅 - 奈古駅間延伸時に開設。客貨取扱開始。",
+    "1985年（昭和60年）3月14日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある大井は、1955年に大井村が萩市に編入された地域である。萩市は関ヶ原の戦いの後に萩城が築かれて以来、長州藩の城下町として発展した。",
+   "en": null,
+   "quotes": [
+    "1955年（昭和30年）3月1日 - 阿武郡三見村・大井村・六島村・見島村を編入。",
+    "関ヶ原の戦いの後の1608年、毛利輝元が日本海に張り出した指月山の麓に萩城を築城し、以後山口の政事堂に藩庁が移されるまでの約260年間、長州藩36万石の城下町として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長門大井駅",
+    110995711
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "長門大井駅は山口県萩市にある西日本旅客鉄道（JR西日本）山陰本線の駅である。駅の周辺には大井浦港や大井郵便局がある。",
+     "quotes": [
+      "長門大井駅（ながとおおいえき）は、山口県萩市大井字呑石にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "大井浦港",
+      "大井郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The station is in Ōi, an area where Ōi Village was incorporated into Hagi City in 1955. Hagi developed as a castle town of the Chōshū domain after Hagi Castle was built following the Battle of Sekigahara."
+   }
+  ]
  }
 }

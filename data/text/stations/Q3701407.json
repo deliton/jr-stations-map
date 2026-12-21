@@ -2,7 +2,7 @@
  "station_id": "Q3701407",
  "name_ja": "羽後牛島駅",
  "town": "Q17139",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,112 @@
  "kana": {
   "name_ja": "羽後牛島駅",
   "kana": "うごうしじまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄羽越北線の駅から始まった歴史",
+   "en": "History Starting at a Former JNR Line Station",
+   "quotes": [
+    "1921年（大正10年）7月31日：国鉄羽越北線（後の羽越本線）の駅として河辺郡牛島町に開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "羽後牛島駅は河辺郡牛島町に置かれた駅である。1921年に国鉄羽越北線の駅として開業した。",
+   "en": "Ugo-Ushijima Station was located in Ushinoshima Town. It opened in 1921 as a station on the former JNR Uetsu North Line.",
+   "quotes": [
+    "1921年（大正10年）7月31日：国鉄羽越北線（後の羽越本線）の駅として河辺郡牛島町に開業。一般駅。",
+    "1921年（大正10年）7月31日 - 河辺郡牛島町に羽越北線羽後牛島駅が開業する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "羽後牛島駅は秋田県秋田市にあるJR東日本羽越本線の駅である。2023年5月27日からICカード「Suica」の利用が可能となる。",
+   "en": "Ugo-Ushijima Station is a station in Akita, Akita Prefecture, on the Uetsu Main Line operated by JR East. From May 27, 2023, the IC card Suica can be used.",
+   "quotes": [
+    "羽後牛島駅（うごうしじまえき）は、秋田県秋田市牛島西1丁目にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2023年（令和5年）5月27日：ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR東日本",
+    "reading": null,
+    "term_en": "JR East",
+    "ja": "JR東日本は東日本旅客鉄道の略称である。",
+    "en": "JR East is short for East Japan Railway Company.",
+    "quotes": [
+     "羽後牛島駅（うごうしじまえき）は、秋田県秋田市牛島西1丁目にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1992,
+   "quote": "2月24日：ホーム上に新しく駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽後牛島駅",
+    112064486
+   ],
+   [
+    "秋田市",
+    112196802
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "秋田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82",
+    "revision": 112196802,
+    "revision_time": "2026-12-18T06:48:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A7%8B%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近現代 / 昭和時代（戦前）",
+     "歴史 / 近現代 / 昭和時代（戦後）",
+     "歴史 / 現代 / 平成時代"
+    ],
+    "qid": "Q17139",
+    "chars": 6217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR貨物",
+     "text": "JR貨物は日本貨物鉄道の略称である。",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本と日本貨物鉄道（JR貨物）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

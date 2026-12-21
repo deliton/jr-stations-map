@@ -2,7 +2,7 @@
  "station_id": "Q3701403",
  "name_ja": "越前下山駅",
  "town": "Q385684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,106 @@
  "kana": {
   "name_ja": "越前下山駅",
   "kana": "えちぜんしもやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "越前下山駅は、福井県大野市下山にある西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。駅の周辺には九頭竜温泉があり、「平成の湯」の無料バスが列車到着時刻に合わせて当駅に客を迎えに来る（予約制）。",
+   "en": "Echizen-Shimoyama Station is a station of JR West's Etsumi-Hoku Line in Shimoyama, Ōno-shi, Fukui Prefecture, and it is also called by a second line name. Around the station is a hot spring area, and a free bus from a bathhouse meets arriving trains to take guests to the station (reservation required).",
+   "quotes": [
+    "越前下山駅（えちぜんしもやまえき）は、福井県大野市下山にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+    "九頭竜温泉：「平成の湯」無料バスが列車到着時刻に合わせて当駅に客を迎えに来る（予約制）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越前下山駅",
+    110888761
+   ],
+   [
+    "大野市",
+    112198258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%B8%82",
+    "revision": 112198258,
+    "revision_time": "2026-12-18T08:34:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q385684",
+    "chars": 1058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "越美北線の開設と運休の歴史",
+     "quotes": [
+      "1972年（昭和47年）12月15日：国鉄越美北線勝原駅 - 九頭竜湖駅間延伸時に開設。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "越前下山駅は、1972年の越美北線延伸時に開設された駅である。駅の周りは豪雨による運休を繰り返し受けてきた地域である。",
+     "quotes": [
+      "1972年（昭和47年）12月15日：国鉄越美北線勝原駅 - 九頭竜湖駅間延伸時に開設。旅客営業のみ。",
+      "2004年（平成16年）",
+      "7月18日：豪雨に伴い、越美北線全線運休。",
+      "2026年（令和8年）8月30日：集中豪雨があり1か月をめどに運休。この間、代行バスの設定は見送られた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "越美北線",
+     "text": "越美北線は、JR西日本の路線で、当駅が属する路線である。",
+     "quotes": [
+      "西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旅客営業",
+     "text": "旅客営業は、旅客を対象とした営業のみを行うことである。",
+     "quotes": [
+      "旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

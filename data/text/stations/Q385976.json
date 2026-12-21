@@ -2,7 +2,7 @@
  "station_id": "Q385976",
  "name_ja": "下市田駅",
  "town": "Q1203136",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,5 +196,73 @@
  "kana": {
   "name_ja": "下市田駅",
   "kana": "しもいちだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市田村から高森町へ",
+   "en": "From Ichida Village to Takamori",
+   "quotes": [
+    "当駅の所在していた市田村が山吹村と合併、現在の高森町になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "下市田駅の周りは、1889年に下伊那郡市田村が発足し、1957年に市田村と山吹村が合併して高森町が発足した地域である。",
+   "en": "The area around Shimo-Ichida Station became Ichida Village in 1889, and in 1957 Ichida Village and Yamabuki Village merged to form Takamori.",
+   "quotes": [
+    "1889年（明治22年）4月1日には町村制の施行により、下伊那郡市田村・山吹村が発足した。",
+    "1957年（昭和32年）7月1日、市田村と山吹村が合併して高森町が発足した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下市田駅は長野県下伊那郡高森町にある、東海旅客鉄道（JR東海）飯田線の駅である。駅周辺では近年郊外店進出が著しい。",
+   "en": "Shimo-Ichida Station is a station on the Iida Line, operated by JR Central, in Takamori, Nagano Prefecture. In recent years, the opening of suburban stores has been remarkable around the station.",
+   "quotes": [
+    "下市田駅（しもいちだえき）は、長野県下伊那郡高森町下市田にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "近年では郊外店進出が著しく、天竜川沿いには工業団地の誘致も進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下市田駅",
+    105551767
+   ],
+   [
+    "高森町 (長野県)",
+    112198609
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高森町 (長野県)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A3%AE%E7%94%BA_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+    "revision": 112198609,
+    "revision_time": "2026-12-18T09:00:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A3%AE%E7%94%BA+%28%E9%95%B7%E9%87%8E%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q1203136",
+    "chars": 345
+   }
+  ],
+  "dropped": []
  }
 }

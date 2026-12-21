@@ -2,7 +2,7 @@
  "town_id": "Q823502",
  "name_ja": "光市",
  "name_en": "Hikari",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,9 @@
    "quotes": [
     "室積湾は古くは御手洗湾と呼ばれ、古代の海上交通の要衝だったと思われる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1945年（昭和20年）8月14日に光海軍工廠がB29爆撃機による空襲を受けた。大打撃を蒙った。",
@@ -102,7 +104,9 @@
    "quotes": [
     "終戦前日の1945年（昭和20年）8月14日に海軍工廠はB29爆撃機による空襲を受け大打撃を蒙った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "光海軍工廠への空襲",
+   "title_en": "Air raid on naval arsenal in Hikari"
   },
   {
    "ja": "山陽鉄道の計画は、室積村の住民の反対により島田駅、岩田駅、田布施駅を経由するルートに変更された。",
@@ -110,7 +114,9 @@
    "quotes": [
     "しかし、室積村の住民が「汽笛で魚が逃げる」「宿場が寂れる」などとして強硬に反対したため、難工事の続く島田駅、岩田駅、田布施駅を経由するルートに変更を余儀なくされた（鉄道忌避伝説）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "山陽鉄道のルート変更",
+   "title_en": "Route change of former railway company"
   },
   {
    "ja": "光市沖の海域は連合艦隊の集結地であった。",
@@ -118,9 +124,19 @@
    "quotes": [
     "このため、山口県の徳山市、下松市、光市沖の海域は、連合艦隊の集結地であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "光市沖の連合艦隊",
+   "title_en": "Combined Fleet off Hikari"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "室積湾の旧名"
+  }
+ ]
 }

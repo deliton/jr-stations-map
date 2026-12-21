@@ -2,7 +2,7 @@
  "station_id": "Q991380",
  "name_ja": "沢駅",
  "town": "Q1346975",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,5 +176,97 @@
  "kana": {
   "name_ja": "沢駅",
   "kana": "さわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "沢停留場として開設された駅の歴史",
+   "en": "History of a station that began as a tram stop",
+   "quotes": [
+    "1909年（明治42年）12月28日：伊那電車軌道（1919年に伊那電気鉄道へ改称）松島（現・伊那松島） - 辰野（後の西町）間開業時に沢停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "沢駅は1909年に伊那電車軌道の沢停留場として開設された場所である。駅がある箕輪町は、1955年に上伊那郡の中箕輪町・箕輪村・東箕輪村が合併して発足した町である。",
+   "en": "Sawa Station opened in 1909 as a tram stop on the original electric railway line. The station is in Minowa, which was formed in 1955 when three neighboring municipalities merged.",
+   "quotes": [
+    "1909年（明治42年）12月28日：伊那電車軌道（1919年に伊那電気鉄道へ改称）松島（現・伊那松島） - 辰野（後の西町）間開業時に沢停留場として開設。",
+    "1955年（昭和30年）1月1日 - 上伊那郡中箕輪町・箕輪村・東箕輪村が合併して発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "沢駅は箕輪町にあり、東海旅客鉄道（JR東海）の飯田線の駅である。駅の周辺には住宅地帯が広がる。",
+   "en": "Sawa Station is in Minowa and is a station on JR Central's Iida Line. Residential areas spread around the station.",
+   "quotes": [
+    "沢駅（さわえき）は、長野県上伊那郡箕輪町大字中箕輪にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "周辺には住宅地帯が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "伊那電気鉄道",
+    "reading": null,
+    "term_en": "former electric railway company",
+    "ja": "伊那電車軌道が1919年に改称した鉄道会社である。",
+    "en": "A railway company that the original tramway operator renamed itself to in 1919.",
+    "quotes": [
+     "伊那電車軌道（1919年に伊那電気鉄道へ改称）松島（現・伊那松島） - 辰野（後の西町）間開業時に沢停留場として開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "旧線沢停留場",
+    "reading": null,
+    "term_en": "former line's tram stop",
+    "ja": "1923年に新線が開業した後も新線沢駅とは別駅として扱われている停留場である。",
+    "en": "A stop that, even after the new line opened in 1923, is treated as a separate station from the new line's station.",
+    "quotes": [
+     "なお、旧線沢停留場と、新線沢駅は、別駅として扱われている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "沢駅",
+    108799414
+   ],
+   [
+    "箕輪町",
+    112198579
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "箕輪町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AE%95%E8%BC%AA%E7%94%BA",
+    "revision": 112198579,
+    "revision_time": "2026-12-18T08:58:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AE%95%E8%BC%AA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代 / 大正時代",
+     "歴史 / 近現代 / 昭和時代"
+    ],
+    "qid": "Q1346975",
+    "chars": 247
+   }
+  ],
+  "dropped": []
  }
 }

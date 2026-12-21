@@ -2,7 +2,7 @@
  "station_id": "Q6382382",
  "name_ja": "花原市駅",
  "town": "Q502981",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -111,5 +111,83 @@
  "kana": {
   "name_ja": "花原市駅",
   "kana": "けばらいちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄山田線の花原市駅開業",
+   "en": "JNR Yamada Line Kebaraichi Station opens",
+   "quotes": [
+    "12月20日：国鉄山田線で花原市駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "花原市駅前には華厳院があり、下閉伊地区最古の歴史を持つ場所である。",
+   "en": "In front of Kebaraichi Station stands a temple, a place with the oldest history in its district.",
+   "quotes": [
+    "華厳院（下閉伊地区最古の歴史を持つ。花原市駅前にある）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "花原市駅",
+    110141071
+   ],
+   [
+    "宮古市",
+    112191642
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮古市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B8%82",
+    "revision": 112191642,
+    "revision_time": "2026-12-17T20:11:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%8F%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 盛岡藩の外港",
+     "歴史 / 宮古湾海戦",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 縄文時代 - 中世",
+     "歴史 / 沿革 / 江戸時代",
+     "歴史 / 沿革 / 明治 - 大正時代",
+     "歴史 / 沿革 / 昭和戦前期",
+     "歴史 / 沿革 / 戦後",
+     "歴史 / 沿革 / 平成時代",
+     "歴史 / 沿革 / 令和"
+    ],
+    "qid": "Q502981",
+    "chars": 6181
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "花原市駅は岩手県宮古市にあり、東日本旅客鉄道（JR東日本）山田線の駅である。駅の周辺には国道106号と閉伊川がある。",
+     "quotes": [
+      "花原市駅（けばらいちえき）は、岩手県宮古市大字花原市にある、東日本旅客鉄道（JR東日本）山田線の駅。",
+      "国道106号",
+      "閉伊川"
+     ]
+    }
+   }
+  ]
  }
 }

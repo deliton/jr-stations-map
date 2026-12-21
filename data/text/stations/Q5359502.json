@@ -2,7 +2,7 @@
  "station_id": "Q5359502",
  "name_ja": "南木曽駅",
  "town": "Q1310803",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -270,5 +270,90 @@
  "kana": {
   "name_ja": "南木曽駅",
   "kana": "なぎそえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三留野駅としての開業と南木曽駅への改称",
+   "en": "Opening as Midono Station and Renaming to Nagiso Station",
+   "quotes": [
+    "7月15日：三留野駅（みどのえき）として、官設鉄道 三留野 - 坂下間延伸時に開業。一般駅。",
+    "1968年（昭和43年）10月1日：南木曽駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の東側には市街地が広がっており、街の元となった中山道三留野宿の中心は北に位置する。",
+   "en": "The area east of the station is a built-up town, and the center of the former post town that gave the area its origin, on the old highway, lies to the north.",
+   "quotes": [
+    "駅の東側を中央本線と平行な形に市街地が広がっている。街の元となった中山道三留野宿の中心や南木曽町役場は北に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南木曽駅は長野県木曽郡南木曽町にあり、東海旅客鉄道の中央本線の駅である。特急「しなの」の一部が停車し、駅舎内に観光案内所を併設する。",
+   "en": "Nagiso Station is in Nagiso, Nagano Prefecture, on the Chūō Main Line operated by JR Central. Some Shinano limited express trains stop here, and a tourist information office is housed inside the station building.",
+   "quotes": [
+    "南木曽駅（なぎそえき）は、長野県木曽郡南木曽町読書（よみかき）にある、東海旅客鉄道（JR東海）中央本線の駅である。",
+    "特急「しなの」の一部が停車する。",
+    "駅舎内に観光案内所を併設する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "蛇抜け",
+    "reading": null,
+    "term_en": "Debris flow",
+    "ja": "大きな石や木の切り株、根付きの木までが混じった土石流を、地元で蛇抜けと呼ぶ。",
+    "en": "A debris flow that mixes large rocks, tree stumps and even rooted trees is called by a local name in the area.",
+    "quotes": [
+     "大きな石や木の切り株、根付きの木までもが混じった土石流が特徴で、地元ではこれを「蛇抜け（じゃぬけ）」と呼んでいる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1980,
+   "quote": "1980年（昭和55年）6月18日：駅舎改築。6月25日に改築駅舎の開業式。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南木曽駅",
+    111721517
+   ],
+   [
+    "南木曽町",
+    112198681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南木曽町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%9C%A8%E6%9B%BD%E7%94%BA",
+    "revision": 112198681,
+    "revision_time": "2026-12-18T09:05:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E6%9C%A8%E6%9B%BD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 土砂災害の歴史"
+    ],
+    "qid": "Q1310803",
+    "chars": 822
+   }
+  ],
+  "dropped": []
  }
 }

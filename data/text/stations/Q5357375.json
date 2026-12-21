@@ -2,7 +2,7 @@
  "station_id": "Q5357375",
  "name_ja": "南御殿場駅",
  "town": "Q735175",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -117,5 +117,106 @@
  "kana": {
   "name_ja": "南御殿場駅",
   "kana": "みなみごてんばえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元有志の請願により開設された駅",
+   "en": "Station opened on petition by local volunteers",
+   "quotes": [
+    "駅周辺の宅地化を見込んだ地元有志の請願により開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある御殿場市は、戦国時代に境目の地域として争奪の舞台となる。",
+   "en": "Gotemba, where the station is located, becomes a contested border area during the Sengoku period.",
+   "quotes": [
+    "戦国時代、境目の地域として、駿河国の今川氏、相模国の後北条氏、甲斐国の武田氏による争奪の舞台となる（河東一乱）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南御殿場駅は静岡県御殿場市にあり、東海旅客鉄道（JR東海）御殿場線の駅である。駅前を静岡県道394号沼津小山線が通る。",
+   "en": "Minami-Gotemba Station is located in Gotemba, Shizuoka Prefecture, and is a station on the Gotemba Line operated by JR Central. Shizuoka Prefectural Route 394, the Numazu-Oyama Line, runs past the station front.",
+   "quotes": [
+    "南御殿場駅（みなみごてんばえき）は、静岡県御殿場市竈（かまど）にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+    "静岡県道394号沼津小山線 - 駅前を通る"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御厨",
+    "reading": "みくりや",
+    "term_en": "Mikuriya",
+    "ja": "平安時代に伊勢神宮の荘園があったことから、御殿場市や小山町などの一部が御厨と呼ばれた地名である。",
+    "en": "During the Heian period, a shrine estate in the area gave parts of Gotemba and Oyama the name Mikuriya.",
+    "quotes": [
+     "平安時代に伊勢神宮の荘園（大沼鮎沢御厨）があったことから、現在の御殿場市、小山町、および裾野市の一部は「御厨」と呼ばれた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "北駿地方",
+    "reading": null,
+    "term_en": "Northern Suruga region",
+    "ja": "御殿場市と小山町などを合わせて呼ぶ地域名である。",
+    "en": "A regional name covering Gotemba, Oyama and others combined.",
+    "quotes": [
+     "他に、御殿場市と小山町、場合によっては裾野市も合わせて「北駿地方」（ほくすん）と呼ぶこともある。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Shogunate domain",
+    "ja": "江戸幕府直轄地を指し、宝永大噴火の後に御殿場が置かれた地域である。",
+    "en": "Land directly controlled by the Edo shogunate. Gotemba was placed under this direct control after a great volcanic eruption nearby.",
+    "quotes": [
+     "1707年（宝永4年）に起きた富士山の 宝永大噴火で壊滅的な被害を受け、小田原藩では対処しきれないため天領（江戸幕府直轄地）となり、後に小田原藩領に戻る。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南御殿場駅",
+    109934471
+   ],
+   [
+    "御殿場市",
+    112200423
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "御殿場市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E5%B8%82",
+    "revision": 112200423,
+    "revision_time": "2026-12-18T11:38:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%A1%E6%AE%BF%E5%A0%B4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q735175",
+    "chars": 1621
+   }
+  ],
+  "dropped": []
  }
 }

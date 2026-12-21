@@ -2,7 +2,7 @@
  "station_id": "Q801260",
  "name_ja": "西大山駅",
  "town": "Q19712",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,5 +114,98 @@
  "kana": {
   "name_ja": "西大山駅",
   "kana": "にしおおやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "指宿枕崎線の駅として開設された歴史",
+   "en": "History of the Station on the Ibusuki Makurazaki Line",
+   "quotes": [
+    "1960年（昭和35年）3月22日：国鉄指宿線（現・指宿枕崎線）の駅として開設。気動車の旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅は鹿児島県指宿市山川大山にあり、九州旅客鉄道（JR九州）指宿枕崎線の駅である。同県最南端及びJR日本最南端の駅である。駅周辺には畑が広がり、駅北側には漬物工場「中園久太郎商店」がある。",
+   "en": "The station is in Ibusuki, Kagoshima Prefecture, and is a station on JR Kyushu's Ibusuki Makurazaki Line. It is the southernmost station in the prefecture and the southernmost JR station in Japan. Fields spread around the station, and to the north is a pickle factory run by a local company.",
+   "quotes": [
+    "西大山駅（にしおおやまえき）は、鹿児島県指宿市山川大山にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。同県最南端及びJR日本最南端の駅である。",
+    "駅北側に漬物工場「中園久太郎商店」があり、併設する直売所兼観光案内所では当駅到達証明書発売も行っている。この他は特段の施設は無く、周囲には畑が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西大山駅",
+    110277671
+   ],
+   [
+    "指宿市",
+    112228530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "指宿市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E5%AE%BF%E5%B8%82",
+    "revision": 112228530,
+    "revision_time": "2026-12-20T14:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%8C%87%E5%AE%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q19712",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西大山駅の周辺は、1889年に成立した大山村の一部である。1889年の町村制施行で、現在の市域にあたる村が発足したのが、この地域の行政の始まりである。",
+     "quotes": [
+      "1889年（明治22年）4月1日 - 町村制施行により、現在の市域にあたる以下の村が発足。",
+      "山川村 ← 福元村, 成川村, 大山村, 岡児ヶ水村"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "日本最南端の駅",
+     "text": "西大山駅は、現存する普通鉄道の駅として日本最南端である。",
+     "quotes": [
+      "なお、鉄道事業法に基づく、現存する普通鉄道（通常の軌条を用いた鉄道）の駅としては従来通り日本最南端である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "東屋",
+     "text": "駐車場内に設置された簡易な屋根付きの休憩所である。",
+     "quotes": [
+      "また、駐車場内には簡易な東屋が設置されており、周辺ではフリーWi-Fiも利用できる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

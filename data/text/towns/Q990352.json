@@ -2,7 +2,7 @@
  "town_id": "Q990352",
  "name_ja": "木津川市",
  "name_en": "Kizugawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -60,7 +60,9 @@
     "740年（天平12年）恭仁京が置かれた。",
     "744年（天平16年）までの4年間だけ日本の首都になる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "奈良時代には平城京などの都城建設に伴い木材運搬用の港として栄え、「泉津」「泉木津」と称されて平城京の外港として機能した。",
@@ -69,7 +71,9 @@
     "奈良時代には平城京などの都城建設に伴い木材運搬用の港（木の津）として栄える。",
     "その後も、「泉津」「泉木津」と称されて内陸にある平城京の外港として機能した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "奈良時代の木材運搬港",
+   "title_en": "Timber transport port in the Nara period"
   },
   {
    "ja": "1885年6月から7月にかけて淀川大洪水が発生し、岡崎で128メートルにわたり堤防が決壊する。",
@@ -77,7 +81,9 @@
    "quotes": [
     "1885年（明治18年）6月-7月 - 関西地方を襲った集中豪雨により淀川大洪水が発生。岡崎で128メートルにわたり堤防が決壊。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "淀川大洪水と堤防決壊",
+   "title_en": "Yodo River great flood and levee breach"
   },
   {
    "ja": "3世紀ごろから木津川が交通路として利用される。",
@@ -85,7 +91,9 @@
    "quotes": [
     "3世紀ごろから木津川が交通路として利用される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "木津川の交通路利用",
+   "title_en": "Use of the Kizu River as a transport route"
   }
  ],
  "dropped": [
@@ -100,5 +108,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "恭仁京の置かれた時代"
+  }
+ ]
 }

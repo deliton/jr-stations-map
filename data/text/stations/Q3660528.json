@@ -2,7 +2,7 @@
  "station_id": "Q3660528",
  "name_ja": "五日町駅",
  "town": "Q850524",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,81 @@
  "kana": {
   "name_ja": "五日町駅",
   "kana": "いつかまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三国街道の五日町宿",
+   "en": null,
+   "quotes": [
+    "当駅周辺は三国街道の五日町宿となっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "五日町駅の周辺は三国街道の五日町宿となっていた。",
+   "en": "The area around Itsukamachi Station had been the post town of Itsukamachi on an old highway.",
+   "quotes": [
+    "当駅周辺は三国街道の五日町宿となっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "五日町駅は、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）上越線の駅である。現駅舎は1959年12月に駅舎をすべて建て替えたものである。",
+   "en": "Itsukamachi Station is a station on the Jōetsu Line, operated by JR East and JR Freight. The current station building was entirely rebuilt in December 1959.",
+   "quotes": [
+    "五日町駅（いつかまちえき）は、新潟県南魚沼市五日町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）上越線の駅である。",
+    "1959年（昭和34年）9月27日：伊勢湾台風による暴風の影響を受け、未明に駅舎が全壊。同年12月に駅舎をすべて建て替え（現駅舎）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1959,
+   "quote": "同年12月に駅舎をすべて建て替え（現駅舎）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五日町駅",
+    110377603
+   ],
+   [
+    "南魚沼市",
+    112197931
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南魚沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82",
+    "revision": 112197931,
+    "revision_time": "2026-12-18T08:14:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q850524",
+    "chars": 4118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Itsukamachi, a Post Town on an Old Highway"
+   }
+  ]
  }
 }

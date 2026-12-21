@@ -2,7 +2,7 @@
  "station_id": "Q898773",
  "name_ja": "松島駅",
  "town": "Q1349082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -365,5 +365,81 @@
  "kana": {
   "name_ja": "松島駅",
   "kana": "まつしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山線から海線へ移った松島駅",
+   "en": "Matsushima Station moves from the mountain line to the sea line",
+   "quotes": [
+    "旧線は山線、新線は海線と通称された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "松島駅は1890年に山線上の初代松島駅として開業した。1944年には海線が開業し、新松島信号場が置かれた。1962年に山線の松島駅が廃止され、新松島駅が2代目松島駅となった。",
+   "en": "Matsushima Station opened in 1890 as the first Matsushima Station on the mountain line. In 1944 the sea line opened and Shin Matsushima shingōjō was set up. In 1962 the mountain line's Matsushima Station closed, and Shin Matsushima Station became the second Matsushima Station.",
+   "quotes": [
+    "1890年（明治23年）4月16日：日本鉄道により、山線上に初代松島駅が開業。",
+    "1944年（昭和19年）11月15日：海線の開業により、新松島信号場（しんまつしましんごうじょう）が開業。",
+    "7月1日：山線の利府駅 - 松島駅間が廃止、同日新松島駅を改称して2代目松島駅とする。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）3月28日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松島駅",
+    112021538
+   ],
+   [
+    "松島町",
+    112191796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松島町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6%E7%94%BA",
+    "revision": 112191796,
+    "revision_time": "2026-12-17T20:33:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q1349082",
+    "chars": 2419
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "松島駅は宮城県宮城郡松島町にある、JR東日本東北本線の駅である。仙石線の石巻駅方面からの列車が東北本線に乗り入れ、仙台駅まで直通している。",
+     "quotes": [
+      "松島駅は宮城県宮城郡松島町松島字小梨屋にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+      "仙石線の石巻駅方面からの列車を東北本線に乗り入れ仙台駅まで直通させることが計画され、2015年（平成27年）5月30日から営業運行を開始した。"
+     ]
+    }
+   }
+  ]
  }
 }

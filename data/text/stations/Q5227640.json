@@ -2,7 +2,7 @@
  "station_id": "Q5227640",
  "name_ja": "伊達紋別駅",
  "town": "Q693178",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -389,5 +389,100 @@
  "kana": {
   "name_ja": "伊達紋別駅",
   "kana": "だてもんべつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "3つの川が合流する地点に生まれた駅",
+   "en": "A station born where three rivers meet",
+   "quotes": [
+    "当地はかつて3つの川（現在の気紋別川、紋別川、サミチセ川）が合流して海へ注ぐ地点であり、これら3河川を総称しアイヌ語で「モペッ（mo-pet）」（静かな・川）と呼んでいた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、かつて3つの川が合流して海へ注ぐ地点であり、アイヌ語で「モペッ」と呼ばれていた。1900年に伊達村となり、1925年に町制施行して伊達町となる。",
+   "en": "The area around the station was once a point where three rivers joined and flowed into the sea, and it was called by an Ainu name. In 1900 it became Date Village, and in 1925 it gained town status and became Date Town.",
+   "quotes": [
+    "当地はかつて3つの川（現在の気紋別川、紋別川、サミチセ川）が合流して海へ注ぐ地点であり、これら3河川を総称しアイヌ語で「モペッ（mo-pet）」（静かな・川）と呼んでいた。",
+    "1900年（明治33年）：一級町村制施行により、東紋鼈村、西紋鼈村、長流村、有珠村、稀府村、黄金蘂村を併せて伊達村となる。長流村、西紋鼈村の一部を分割し、壮瞥村と合併する。",
+    "1925年（大正14年）：町制施行し、伊達町となる。伊達紋別駅開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊達紋別駅は北海道伊達市にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。特急「北斗」（2号を除く）停車駅であり、かつては胆振線の分岐駅でもあった。",
+   "en": "Datemombetsu Station is a station in Date, Hokkaido, on the Muroran Main Line operated by JR Hokkaido. It is a stop for the limited express train (except train No. 2), and it was once also a branch station for a former line.",
+   "quotes": [
+    "伊達紋別駅（だてもんべつえき）は北海道伊達市山下町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+    "特急「北斗」（2号を除く）停車駅であり、かつては胆振線の分岐駅でもあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "スムウンケモペッ",
+    "reading": null,
+    "term_en": "Western Mopet",
+    "ja": "現在の気紋別川をアイヌ語で呼んだ名称であり、西の方のモペッを意味する。",
+    "en": "The Ainu name for the present-day river, meaning western Mopet.",
+    "quotes": [
+     "一番西を流れる現在の気紋別川はアイヌ語で「スムウンケモペッ（sum-un-ke-mopet）」（西の方のモペッ）と呼ばれており"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊達紋別駅",
+    112036123
+   ],
+   [
+    "伊達市 (北海道)",
+    112205214
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊達市 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E5%B8%82_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112205214,
+    "revision_time": "2026-12-18T21:58:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E9%81%94%E5%B8%82+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q693178",
+    "chars": 2630
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "台糖",
+     "text": "後に北海道糖業と名称が変わる会社である。",
+     "quotes": [
+      "1959年（昭和34年）10月：台糖（後の北海道糖業）道南製糖所操業開始に伴い、専用線使用開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

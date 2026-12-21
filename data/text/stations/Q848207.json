@@ -2,7 +2,7 @@
  "station_id": "Q848207",
  "name_ja": "根室駅",
  "town": "Q502205",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -384,5 +384,80 @@
  "kana": {
   "name_ja": "根室駅",
   "kana": "ねむろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "根室の水産都市としての発展",
+   "en": null,
+   "quotes": [
+    "戦前戦後は国内有数の水産都市として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "明治初めの根室は北海道東部最大の町であった。周辺の海域で働く漁業労働者の一時的な滞在地で、人口の季節変動が大きかった。",
+   "en": "In the early Meiji period, Nemuro was the largest town in eastern Hokkaido. It was a temporary stopover for fishing workers operating in the surrounding waters, and its population varied greatly by season.",
+   "quotes": [
+    "明治初めの根室は北海道東部最大の町であった。",
+    "周辺の海域で働く漁業労働者の一時的な滞在地で、人口の季節変動が大きかった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "根室市にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅で、根室市の代表駅である。周辺は公共施設などの大半の施設が集積する。",
+   "en": "A station in Nemuro City on the Nemuro Main Line (the line's second name) of JR Hokkaido, and the main station of Nemuro City. Most public facilities and other major buildings are concentrated in the surrounding area.",
+   "quotes": [
+    "根室駅（ねむろえき）は、北海道根室市光和町2丁目にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅。",
+    "根室市の代表駅。",
+    "周辺は公共施設などの大半の施設が集積する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "根室駅",
+    111218959
+   ],
+   [
+    "根室市",
+    112164010
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "根室市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E5%B8%82",
+    "revision": 112164010,
+    "revision_time": "2026-12-15T16:04:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%B9%E5%AE%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 有史来",
+     "歴史 / 年表（明治以後）"
+    ],
+    "qid": "Q502205",
+    "chars": 1874
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Nemuro's Development as a Fishing City"
+   }
+  ]
  }
 }

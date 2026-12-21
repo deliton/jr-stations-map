@@ -2,7 +2,7 @@
  "station_id": "Q4702824",
  "name_ja": "越後広田駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,5 +196,81 @@
  "kana": {
   "name_ja": "越後広田駅",
   "kana": "えちごひろたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越後広田駅",
+    110985092
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "信越本線の複線化と「複線五千粁」碑",
+     "quotes": [
+      "1972年（昭和47年）5月26日：信越本線北条駅 - 当駅間が複線化され、日本の鉄道における複線が総延長5,000 kmを突破。のちに当時の国鉄常務理事、長濱政雄の揮毫による\"複線五千粁\"碑が当駅に建立される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "当駅は1921年（大正10年）12月27日に鉄道省の駅として開業した。1972年には信越本線北条駅との間が複線化された。",
+     "quotes": [
+      "1921年（大正10年）12月27日：鉄道省（国鉄の前身）の駅として開業。",
+      "1972年（昭和47年）5月26日：信越本線北条駅 - 当駅間が複線化され、日本の鉄道における複線が総延長5,000 kmを突破。のちに当時の国鉄常務理事、長濱政雄の揮毫による\"複線五千粁\"碑が当駅に建立される。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "越後広田駅は新潟県柏崎市にあるJR東日本信越本線の駅である。駅周辺には広田鉱泉がある。",
+     "quotes": [
+      "越後広田駅（えちごひろたえき）は、新潟県柏崎市大字旧広田にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+      "広田鉱泉"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q869209",
  "name_ja": "上郡駅",
  "town": "Q1155179",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -384,5 +384,114 @@
  "kana": {
   "name_ja": "上郡駅",
   "kana": "かみごおりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "古代山陽道と山陽鉄道の駅",
+   "en": "Stations on an Ancient Highway and a Former Railway",
+   "quotes": [
+    "飛鳥時代の7世紀中ごろには、町内に古代山陽道が敷設される。",
+    "1895年（明治28年）4月4日：山陽鉄道の有年駅 - 三石駅間に当駅が新設され、旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は古代山陽道沿いに高田駅家と野磨駅家が造営された地である。明治期には山陽鉄道の駅として新設された。",
+   "en": "The area around the station is where two Ekiya relay stations were built along an ancient highway. In the Meiji period it was newly opened as a station on a former railway company's line.",
+   "quotes": [
+    "白鳳期の7世紀後半には、赤穂郡唯一の古代寺院である與井廃寺が創建される。また、古代山陽道沿いに、掘立柱建物を中心とした初期の形態の駅家である高田駅家と野磨駅家が造営される。",
+    "1895年（明治28年）4月4日：山陽鉄道の有年駅 - 三石駅間に当駅が新設され、旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上郡駅は兵庫県上郡町にあるJR西日本と智頭急行の駅である。山陽本線と智頭線が接続する。",
+   "en": null,
+   "quotes": [
+    "上郡駅（かみごおりえき）は、兵庫県赤穂郡上郡町大持にある、西日本旅客鉄道（JR西日本）・智頭急行の駅である。",
+    "JR西日本の山陽本線と、智頭急行の智頭線が接続する駅であり、後者は当駅が起点である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅家",
+    "reading": null,
+    "term_en": "relay station",
+    "ja": "古代山陽道沿いに造営された駅家である。",
+    "en": null,
+    "quotes": [
+     "白鳳期の7世紀後半には、赤穂郡唯一の古代寺院である與井廃寺が創建される。また、古代山陽道沿いに、掘立柱建物を中心とした初期の形態の駅家である高田駅家と野磨駅家が造営される。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "直営駅",
+    "reading": null,
+    "term_en": "directly operated station",
+    "ja": "JRの駅は直営駅であり、相生駅の管理下に置かれている。",
+    "en": "JR stations are directly operated stations and are placed under the management of Aioi Station.",
+    "quotes": [
+     "JRの駅は直営駅であり、相生駅の管理下に置かれているが、地区駅として駅長が配置されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上郡駅",
+    111689656
+   ],
+   [
+    "上郡町",
+    112203976
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上郡町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%83%A1%E7%94%BA",
+    "revision": 112203976,
+    "revision_time": "2026-12-18T17:09:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E9%83%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1155179",
+    "chars": 2073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Relay station built along the ancient San'yō Road."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kamigōri Station is a station of JR West and a local private railway in Kamigori, Hyōgo Prefecture. The San'yō Main Line and the Chizu Line connect here."
+   }
+  ]
  }
 }

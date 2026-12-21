@@ -2,7 +2,7 @@
  "station_id": "Q3661626",
  "name_ja": "勝間田駅",
  "town": "Q1156223",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,95 @@
  "kana": {
   "name_ja": "勝間田駅",
   "kana": "かつまだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "勝間田は平安時代の武将、坂田金時（金太郎）の終焉の地と言われている。駅付近の中之町公園には金太郎像がある。",
+   "en": null,
+   "quotes": [
+    "勝間田は平安時代の武将、「坂田金時」（金太郎）の終焉の地と言われている。駅付近にある中之町公園には「金太郎像」がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "勝間田駅は岡山県勝田郡勝央町にあるJR西日本姫新線の駅である。2021年に新駅舎の使用が始まっている。",
+   "en": "Katsumada Station is a station on the Kishin Line operated by JR West, in Shōō-chō, Okayama Prefecture. A new station building has been in use since 2021.",
+   "quotes": [
+    "勝間田駅（かつまだえき）は、岡山県勝田郡勝央町勝間田にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
+    "2021年（令和3年）2月22日：新駅舎使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "2021年（令和3年）2月22日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "勝間田駅",
+    110626562
+   ],
+   [
+    "勝央町",
+    112225024
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "勝央町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8B%9D%E5%A4%AE%E7%94%BA",
+    "revision": 112225024,
+    "revision_time": "2026-12-20T09:41:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8B%9D%E5%A4%AE%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1156223",
+    "chars": 283
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "勝間田駅の開設と駅舎の変遷",
+     "quotes": [
+      "1934年（昭和9年）11月28日：鉄道省姫津西線（現・姫新線）美作江見駅 - 東津山駅間開通時に開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅とは、駅業務を委託して行う駅の形態である。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Katsumada is said to be the place where a Heian-period warrior with the surname Sakata died. A statue of the folk hero Kintarō stands in a park near the station."
+   }
+  ]
  }
 }

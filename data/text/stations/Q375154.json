@@ -2,7 +2,7 @@
  "station_id": "Q375154",
  "name_ja": "目白駅",
  "town": "Q3304792",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,100 @@
  "kana": {
   "name_ja": "目白駅",
   "kana": "めじろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "目白不動に因む地名",
+   "en": "Place name from a well-known temple",
+   "quotes": [
+    "五色不動の一つ、目白不動に因む。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "目白駅の周りは、もともと北豊島郡長崎町、高田町、雑司ヶ谷町、巣鴨町の各一部である。4町は1932年に東京市に編入され、豊島区の一部となる。",
+   "en": "The area around Mejiro Station was originally part of parts of Nagasaki Town, Sugamo Town and other towns. The four towns were merged into Tokyo City in 1932 and became part of Toshima.",
+   "quotes": [
+    "もともとは北豊島郡長崎町、高田町、雑司ヶ谷町、巣鴨町の各一部。",
+    "4町は1932年に東京市に編入され、豊島区の一部となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "目白駅は東京都豊島区にある山手線の駅である。現在の駅舎は2000年に改築されたものである。",
+   "en": "Mejiro Station is a station on the Yamanote Line in Toshima, Tokyo. The current station building was rebuilt in 2000.",
+   "quotes": [
+    "目白駅（めじろえき）は、東京都豊島区目白三丁目にある、東日本旅客鉄道（JR東日本）山手線の駅である。",
+    "2000年（平成12年）7月29日：現在の駅舎へ改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "中心駅",
+    "reading": null,
+    "term_en": "fare reference station",
+    "ja": "運賃計算上の基準となる駅である。",
+    "en": "A station that serves as the basis for fare calculations.",
+    "quotes": [
+     "中心駅（運賃計算上の基準駅）である東京駅から最も遠い"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "和敬塾",
+    "reading": null,
+    "term_en": "",
+    "ja": "学生寮である。",
+    "en": "A student dormitory.",
+    "quotes": [
+     "和敬塾という学生寮の最寄駅でもある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）7月29日：現在の駅舎へ改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "目白駅",
+    112169423
+   ],
+   [
+    "目白",
+    111810932
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "目白",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%AE%E7%99%BD",
+    "revision": 111810932,
+    "revision_time": "2026-11-18T03:10:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%AE%E7%99%BD&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q3304792",
+    "chars": 231
+   }
+  ],
+  "dropped": []
  }
 }

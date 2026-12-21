@@ -2,7 +2,7 @@
  "station_id": "Q873231",
  "name_ja": "奈井江駅",
  "town": "Q1355445",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -374,5 +374,105 @@
  "kana": {
   "name_ja": "奈井江駅",
   "kana": "ないええき"
+ },
+ "story": {
+  "title": {
+   "ja": "炭鉱と鉄道が育てた駅の歴史",
+   "en": "Coal Mines and Railways Shaped the Station's History",
+   "quotes": [
+    "1891年（明治24年）7月5日：北海道炭礦鉄道の駅として開業。一般駅。",
+    "1910年（明治43年）：日本鉱業奈井江炭山（後に山下汽船鉱業に売却）十二号坑及び十五号坑から当駅積込場へ、それぞれ馬車軌道敷設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "奈井江駅は北海道奈井江町にあるJR北海道函館本線の駅である。現在は無人駅となり、ICカード「Kitaca」が利用できる。",
+   "en": "Naie Station is a station on the JR Hokkaido Hakodate Main Line in Naie, Hokkaido. It is currently an unstaffed station, and the IC card Kitaca can be used.",
+   "quotes": [
+    "北海道空知郡奈井江町本町2区にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "2022年（令和4年）4月1日：前日の営業をもって簡易委託による窓口業務を終了、無人駅となる。",
+    "2024年（令和6年）3月16日：ICカード「Kitaca」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "馬車軌道",
+    "reading": null,
+    "term_en": "horse-drawn tramway",
+    "ja": "馬車軌道とは、馬車を走らせるために敷設された軌道である。",
+    "en": "A horse-drawn tramway is a track laid for horse-drawn carriages.",
+    "quotes": [
+     "1910年（明治43年）：日本鉱業奈井江炭山（後に山下汽船鉱業に売却）十二号坑及び十五号坑から当駅積込場へ、それぞれ馬車軌道敷設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1975,
+   "quote": "1975年（昭和50年）12月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奈井江駅",
+    108302125
+   ],
+   [
+    "奈井江町",
+    112190515
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奈井江町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E4%BA%95%E6%B1%9F%E7%94%BA",
+    "revision": 112190515,
+    "revision_time": "2026-12-17T17:24:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%88%E4%BA%95%E6%B1%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1355445",
+    "chars": 1000
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "奈井江駅の周りは、石炭の採掘と輸送に深く関わってきた場所である。駅には炭鉱から石炭を積み込む施設が置かれ、専用線が敷設された。",
+     "quotes": [
+      "1910年（明治43年）：日本鉱業奈井江炭山（後に山下汽船鉱業に売却）十二号坑及び十五号坑から当駅積込場へ、それぞれ馬車軌道敷設。",
+      "1949年（昭和24年）10月1日：三井鉱山奈井江専用鉄道開業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "専用線",
+     "text": "専用線とは、特定の企業が使うために敷設された鉄道の線路である。",
+     "quotes": [
+      "1940年（昭和15年）",
+      "4月：当駅より住友鉱業奈井江砿選炭場へ専用線1113m敷設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

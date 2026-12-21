@@ -2,7 +2,7 @@
  "station_id": "Q3381845",
  "name_ja": "冷水浦駅",
  "town": "Q841309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -175,5 +175,75 @@
  "kana": {
   "name_ja": "冷水浦駅",
   "kana": "しみずうらえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "都と白浜の湯治場の中継地",
+   "en": "Relay Point Between the Capital and Shirahama Hot Springs",
+   "quotes": [
+    "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "冷水浦駅は、和歌山県海南市にある、西日本旅客鉄道紀勢本線の駅である。",
+   "en": "Shimizuura Station is a station on the Kisei Main Line operated by JR West, in Kainan, Wakayama Prefecture.",
+   "quotes": [
+    "冷水浦駅（しみずうらえき）は、和歌山県海南市冷水にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "冷水浦駅",
+    109054858
+   ],
+   [
+    "海南市",
+    112204179
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E5%B8%82",
+    "revision": 112204179,
+    "revision_time": "2026-12-18T17:37:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q841309",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "冷水浦駅がある海南市は、古くから都と白浜の湯治場の中継地として栄えていた。",
+     "quotes": [
+      "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

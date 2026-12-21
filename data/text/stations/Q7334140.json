@@ -2,7 +2,7 @@
  "station_id": "Q7334140",
  "name_ja": "陸前富山駅",
  "town": "Q1349082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,101 @@
  "kana": {
   "name_ja": "陸前富山駅",
   "kana": "りくぜんとみやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宮城電気鉄道の開業と戦時の国有化",
+   "en": "Opening of a Former Electric Railway and Wartime Nationalization",
+   "quotes": [
+    "1928年（昭和3年）4月10日：宮城電気鉄道の富山駅（とみやまえき）として開業。",
+    "1944年（昭和19年）5月1日：宮城電気鉄道の国有化により、運輸通信省の駅となる。同時に陸前富山駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "陸前富山駅は宮城県松島町にあり、東日本旅客鉄道仙石線の駅である。2015年5月30日に仙石線の全線復旧により営業を再開した。ただし仙石東北ラインの列車は停車しない。",
+   "en": "Rikuzen-Tomiyama Station is in Matsushima, Miyagi Prefecture, and is a station on the JR East Senseki Line. It resumed operations on May 30, 2015, when the entire Senseki Line was restored. However, trains of the combined through service do not stop here.",
+   "quotes": [
+    "陸前富山駅（りくぜんとみやまえき）は、宮城県宮城郡松島町手樽早川にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "2015年（平成27年）5月30日：仙石線の全線復旧により、営業を再開。ただし、仙石東北ラインの列車は停車しない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Conversion to an unstaffed station",
+    "ja": "1958年10月1日に駅が無人駅となったことを示す。",
+    "en": "Shows that the station became unstaffed on October 1, 1958.",
+    "quotes": [
+     "1958年（昭和33年）10月1日：無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸前富山駅",
+    111576592
+   ],
+   [
+    "松島町",
+    112191796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松島町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6%E7%94%BA",
+    "revision": 112191796,
+    "revision_time": "2026-12-17T20:33:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q1349082",
+    "chars": 2419
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "陸前富山駅の周辺は、松島町の一部として松島の景勝地に近い地域である。駅は1928年に宮城電気鉄道の富山駅として開業し、1944年に陸前富山駅に改称された。",
+     "quotes": [
+      "1928年（昭和3年）4月10日：宮城電気鉄道の富山駅（とみやまえき）として開業。",
+      "1944年（昭和19年）5月1日：宮城電気鉄道の国有化により、運輸通信省の駅となる。同時に陸前富山駅に改称。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "休止",
+     "text": "駅が1945年6月10日に休止となり、翻って1946年6月10日に営業を再開したことを示す。",
+     "quotes": [
+      "1945年（昭和20年）6月10日：休止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

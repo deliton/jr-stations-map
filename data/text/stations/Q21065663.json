@@ -2,7 +2,7 @@
  "station_id": "Q21065663",
  "name_ja": "摩耶駅",
  "town": "Q48320",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -323,5 +323,88 @@
  "kana": {
   "name_ja": "摩耶駅",
   "kana": "まやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貨物駅から旅客駅へ",
+   "en": "From Freight Station to Passenger Station",
+   "quotes": [
+    "1972年まで東灘駅という貨物駅で、神戸港駅へ向かう支線（通称：神戸臨港線）が分岐していた。",
+    "2016年（平成28年）3月26日：東灘信号場を旅客駅に格上げする形で摩耶駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "摩耶駅の周りは、神戸港へ向かう貨物支線が分岐する貨物駅であった。1972年に貨物の取り扱いが廃止され、操車場に格下げされた。",
+   "en": "The area around Maya Station was a freight station where a freight branch line to the Kōbe port branched off. In 1972, freight handling was abolished and the station was downgraded to a marshalling yard.",
+   "quotes": [
+    "1972年まで東灘駅という貨物駅で、神戸港駅へ向かう支線（通称：神戸臨港線）が分岐していた。",
+    "1972年10月1日に貨物の取り扱いが廃止され、操車場に格下げされ東灘操車場となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "摩耶駅は兵庫県神戸市灘区にある、JR西日本東海道本線の駅である。ホームは島式1面2線で、駅舎は橋上駅舎として建設された。",
+   "en": "Maya Station is a JR West Tōkaidō Main Line station in Nada Ward, Kobe, Hyōgo Prefecture. The station has one island platform with two tracks, and its station building was built as an elevated station building.",
+   "quotes": [
+    "摩耶駅（まやえき）は、兵庫県神戸市灘区灘南通五丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "ホームは島式1面2線（内側線のみ）で、駅舎は橋上駅舎として建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "回生電力",
+    "reading": null,
+    "term_en": "regenerative power",
+    "ja": "回生電力は、列車がブレーキをかける際に発生する電力である。",
+    "en": "Regenerative power is the electricity generated when a train applies its brakes.",
+    "quotes": [
+     "この新駅では、列車がブレーキをかける際に発生する回生電力をそのまま駅の電力に活用できる「直流電力変換装置」を導入するとともに、太陽光発電システムも導入するなど、様々なエコメニューが用意されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "摩耶駅",
+    109822812
+   ],
+   [
+    "神戸市",
+    112203842
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82",
+    "revision": 112203842,
+    "revision_time": "2026-12-18T16:51:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 幕末・近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q48320",
+    "chars": 3923
+   }
+  ],
+  "dropped": []
  }
 }

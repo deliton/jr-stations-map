@@ -2,7 +2,7 @@
  "station_id": "Q17217417",
  "name_ja": "新札幌駅",
  "town": "Q37951",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -346,5 +346,94 @@
  "kana": {
   "name_ja": "新札幌駅",
   "kana": "しんさっぽろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は、かつて下野幌と呼ばれ陸軍の弾薬庫があった地域である。戦後の住宅団地計画を経て、副都心としての厚別副都心へ計画が変化した場所である。",
+   "en": "The area around the station was once known by an earlier district name and was the site of an army ammunition depot. After postwar housing estate plans, the plan changed to the Atsubetsu sub-center.",
+   "quotes": [
+    "駅周辺のかつて下野幌と呼ばれていた地域は、1944年（昭和19年）に白石に開設した旧北海道陸軍兵器補給廠の附属弾薬庫（厚別弾薬庫）であり、当時は林のくぼ地であった場所に4,000トンもの弾薬を保管していた。",
+    "その後1971年（昭和46年）策定の「札幌市長期総合計画」においては「『多核分散型の都市形態』を計画的に誘導して行う」基本方針が打ち出され、下野幌第2団地はもともと想定されていた商業機能に加え、副都心としての機能を持たせた、「厚別副都心」へ計画が変化した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新札幌駅は札幌市厚別区にある北海道旅客鉄道（JR北海道）の駅である。千歳線を経由する全ての定期旅客列車が停車し、札幌市営地下鉄東西線新さっぽろ駅や新札幌バスターミナルに隣接している。",
+   "en": "Shin-Sapporo Station is a JR Hokkaido station in Atsubetsu Ward, Sapporo. All regular passenger trains that run via the Chitose Line stop here, and the station is adjacent to a Sapporo Municipal Subway station and a bus terminal.",
+   "quotes": [
+    "新札幌駅（しんさっぽろえき）は、北海道札幌市厚別区厚別中央2条5丁目にある、北海道旅客鉄道（JR北海道）の駅。",
+    "千歳線を経由する全ての定期旅客列車が停車し、札幌市厚別区の中心駅かつ新札幌副都心の玄関口である。札幌市営地下鉄東西線新さっぽろ駅や新札幌バスターミナルに隣接し、地下鉄東西線の代替輸送の指定駅ともなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新札幌駅",
+    112048455
+   ],
+   [
+    "札幌市",
+    112194046
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "札幌市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AD%E5%B9%8C%E5%B8%82",
+    "revision": 112194046,
+    "revision_time": "2026-12-18T02:01:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AD%E5%B9%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 続縄文文化",
+     "歴史 / 擦文文化",
+     "歴史 / アイヌ文化期",
+     "歴史 / 近世",
+     "歴史 / 年表",
+     "歴史 / 年表 / 江戸時代以前",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q37951",
+    "chars": 6121
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "下野幌の弾薬庫から厚別副都心へ",
+     "quotes": [
+      "駅周辺のかつて下野幌と呼ばれていた地域は、1944年（昭和19年）に白石に開設した旧北海道陸軍兵器補給廠の附属弾薬庫（厚別弾薬庫）であり、当時は林のくぼ地であった場所に4,000トンもの弾薬を保管していた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "厚別副都心",
+     "text": "厚別副都心は、下野幌第2団地に副都心としての機能を持たせた計画である。",
+     "quotes": [
+      "下野幌第2団地はもともと想定されていた商業機能に加え、副都心としての機能を持たせた、「厚別副都心」へ計画が変化した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

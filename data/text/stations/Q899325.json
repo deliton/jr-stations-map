@@ -2,7 +2,7 @@
  "station_id": "Q899325",
  "name_ja": "新田駅",
  "town": "Q696401",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -235,5 +235,94 @@
  "kana": {
   "name_ja": "新田駅",
   "kana": "にったえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業した新田駅",
+   "en": "Nitta Station opens as a private railway station",
+   "quotes": [
+    "1894年（明治27年）1月4日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新田駅が立つ登米市は、鎌倉から戦国時代に葛西氏一族が領有した地域である。1894年（明治27年）に日本鉄道の駅として新田駅が開業した。",
+   "en": "Tome, where Nitta Station stands, was held from Kamakura times by a branch of a local clan during the Sengoku period. In 1894, Nitta Station opened as a station of a private railway company.",
+   "quotes": [
+    "鎌倉から戦国時代には葛西氏一族がこの地域を領有。登米寺池城に本拠をかまえる。",
+    "1894年（明治27年）：日本鉄道の駅として新田駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新田駅は宮城県登米市迫町にある、東日本旅客鉄道（JR東日本）東北本線の駅である。今の駅舎は2021年（令和3年）12月26日に使用を開始した新駅舎である。",
+   "en": "Nitta Station is in a town within Tome, Miyagi Prefecture, and is a station on the Tōhoku Main Line operated by JR East. The current station building is a new one that began service on 26 December 2021.",
+   "quotes": [
+    "宮城県登米市迫町新田字狼ノ欠（おいのがけ）にある、東日本旅客鉄道（JR東日本）東北本線の駅。",
+    "2021年（令和3年）",
+    "12月26日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "12月26日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新田駅 (宮城県)",
+    111570944
+   ],
+   [
+    "登米市",
+    112193445
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "登米市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BB%E7%B1%B3%E5%B8%82",
+    "revision": 112193445,
+    "revision_time": "2026-12-18T00:47:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BB%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 昭和",
+     "歴史 / 平成",
+     "歴史 / 令和"
+    ],
+    "qid": "Q696401",
+    "chars": 2224
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "代表駅",
+     "text": "代表駅の印は◎で示される。",
+     "quotes": [
+      "現在は代表駅の印である◎は外されている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

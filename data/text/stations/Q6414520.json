@@ -2,7 +2,7 @@
  "station_id": "Q6414520",
  "name_ja": "木下駅",
  "town": "Q637901",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,82 @@
  "kana": {
   "name_ja": "木下駅",
   "kana": "きおろしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "木下街道の宿場町「木下宿」",
+   "en": null,
+   "quotes": [
+    "駅周辺は古くから木下街道の宿場町「木下宿」として栄え、旧木下町の歴史の趣を残している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は古くから木下街道の宿場町「木下宿」として栄え、旧木下町の歴史の趣を残している。",
+   "en": "The area around the station has long prospered as a post town on an old highway, and it retains the historic atmosphere of the former Kioroshi Town.",
+   "quotes": [
+    "駅周辺は古くから木下街道の宿場町「木下宿」として栄え、旧木下町の歴史の趣を残している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "木下駅（きおろしえき）は、千葉県印西市木下にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。近くを通る国道356号には数々の店が並ぶ。",
+   "en": "Kioroshi Station is a station on the Narita Line (Abiko Branch) of JR East in Kioroshi, Inzai, Chiba Prefecture. Many shops line the nearby Kokudō 356.",
+   "quotes": [
+    "木下駅（きおろしえき）は、千葉県印西市木下にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。",
+    "近くを通る国道356号には数々の店が並ぶ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）12月17日：新駅舎・自由通路の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木下駅",
+    111924147
+   ],
+   [
+    "印西市",
+    111861270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "印西市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E8%A5%BF%E5%B8%82",
+    "revision": 111861270,
+    "revision_time": "2026-11-22T08:23:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%B0%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 市町村合併"
+    ],
+    "qid": "Q637901",
+    "chars": 2195
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "A Post Town on an Old Highway"
+   }
+  ]
  }
 }

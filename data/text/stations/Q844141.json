@@ -2,7 +2,7 @@
  "station_id": "Q844141",
  "name_ja": "古里駅",
  "town": "Q598626",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,91 @@
  "kana": {
   "name_ja": "古里駅",
   "kana": "こりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "青梅線の開通と古里駅の開業",
+   "en": "Opening of the Ōme Line and Kori Station",
+   "quotes": [
+    "1944年（昭和19年）7月1日：運輸通信省青梅線御嶽 - 氷川（現･奥多摩）間開通と同時に開業。旅客および貨物の取扱を開始（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "古里駅の周辺は、多摩川が山地を削ってできた平地に当たり、青梅街道と吉野街道の合流分岐地点にある交通の要衝である。1944年に青梅線の駅として開業した。",
+   "en": null,
+   "quotes": [
+    "当駅は多摩川が山地を削ってできたわずかばかりの平地に当たる部分に存在しているが、青梅街道と吉野街道との合流分岐地点にある交通の要衝である。",
+    "1944年（昭和19年）7月1日：運輸通信省青梅線御嶽 - 氷川（現･奥多摩）間開通と同時に開業。旅客および貨物の取扱を開始（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "古里駅は東京都奥多摩町にある東日本旅客鉄道青梅線の駅である。東京都の鉄道駅で最も北に位置する駅である。",
+   "en": "Kori Station is a station on the Ōme Line operated by JR East, located in Okutama, Tokyo. It is the northernmost station in Tokyo Metropolis.",
+   "quotes": [
+    "古里駅（こりえき）は、東京都西多摩郡奥多摩町小丹波にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "東京都の鉄道駅で最も北に位置する駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2003,
+   "quote": "2月10日：現在の南口駅舎が使用開始となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "古里駅 (東京都)",
+    111898609
+   ],
+   [
+    "奥多摩町",
+    111764859
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奥多摩町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9%E7%94%BA",
+    "revision": 111764859,
+    "revision_time": "2026-11-14T09:08:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%A5%E5%A4%9A%E6%91%A9%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q598626",
+    "chars": 932
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "古里駅",
+     "en": "Kori Station"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Kori Station lies on flatland carved out of the mountains by the Tama River, and it is a key transport junction where the Ōme Kaidō and Yoshino Kaidō roads meet and branch. It opened in 1944 as a station on the Ōme Line."
+   }
+  ]
  }
 }

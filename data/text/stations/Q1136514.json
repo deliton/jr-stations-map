@@ -2,7 +2,7 @@
  "station_id": "Q1136514",
  "name_ja": "三原駅",
  "town": "Q820760",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -389,5 +389,87 @@
  "kana": {
   "name_ja": "三原駅",
   "kana": "みはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "糸崎駅",
+    "reading": null,
+    "term_en": "Itozaki Station",
+    "ja": "三原駅の隣駅である糸崎駅は、当駅開業前に三原駅を名乗っていた駅である。",
+    "en": "Itozaki Station, the neighboring station of Mihara Station, was called Mihara Station before this station opened.",
+    "quotes": [
+     "当駅開業前は隣駅の糸崎駅が「三原駅」を名乗っていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三原駅",
+    111933383
+   ],
+   [
+    "三原市",
+    112225071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三原市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8E%9F%E5%B8%82",
+    "revision": 112225071,
+    "revision_time": "2026-12-20T09:46:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q820760",
+    "chars": 1026
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三原城と山陽鉄道・新幹線の歴史",
+     "quotes": [
+      "三原城本丸跡を横切るように建てられている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三原駅の周りは、近世の海城である三原城の跡地に位置する。",
+     "quotes": [
+      "三原城本丸跡を横切るように建てられている。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三原駅は広島県三原市城町一丁目にあるJR西日本の駅である。山陽本線と山陽新幹線が乗り入れる。",
+     "quotes": [
+      "三原駅（みはらえき）は、広島県三原市城町一丁目にある、西日本旅客鉄道（JR西日本）の駅である。"
+     ]
+    }
+   }
+  ]
  }
 }

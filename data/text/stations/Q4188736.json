@@ -228,5 +228,129 @@
  "kana": {
   "name_ja": "長柄駅",
   "kana": "ながらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧駅舎撤去と駅前広場開設",
+   "en": "Removal of Old Station Building and Opening of Station Plaza",
+   "quotes": [
+    "2008年（平成20年）：旧駅舎を撤去し、待合室を整備。駅前広場開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "長柄駅は1914年に桜井線の駅として新設開業した駅である。1970年には駅員が無配置となり、朝夕のみ職員が派遣される体制となった。",
+   "en": "Nagara Station is a station that opened as a new station on the Sakurai Line in 1914. In 1970, it became unstaffed, with staff dispatched only in the morning and evening.",
+   "quotes": [
+    "1914年（大正3年）8月20日：桜井線の丹波市駅（現・天理駅） - 柳本駅間に新設開業。",
+    "1970年（昭和45年）11月1日：桜井線営業合理化により駅員無配置化。ただし、朝夕のみ職員を派遣する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、2005年3月1日から長柄駅で利用が可能となったICカードである。",
+    "en": "ICOCA is an IC card that became usable at Nagara Station from March 1, 2005.",
+    "quotes": [
+     "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "万葉まほろば線",
+    "reading": null,
+    "term_en": "Line nickname",
+    "ja": "万葉まほろば線は、2010年3月13日に制定された路線愛称である。",
+    "en": "The line's nickname was established on March 13, 2010.",
+    "quotes": [
+     "2010年（平成22年）3月13日：路線愛称の制定により、「万葉まほろば線」の愛称を使用開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "CTC化",
+    "reading": null,
+    "term_en": "CTC conversion",
+    "ja": "CTC化は、桜井線に行われた処理であり、1984年10月20日に駅員無配置化を伴った。",
+    "en": "CTC conversion was carried out on the Sakurai Line and, on October 20, 1984, was accompanied by the station becoming unstaffed.",
+    "quotes": [
+     "1984年（昭和59年）10月20日：桜井線CTC化に伴い駅員無配置化。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "天理市",
+    "reading": "てんりし",
+    "term_en": "Tenri City",
+    "ja": "天理市は、1954年4月1日に丹波市町・朝和村・福住村・二階堂村・櫟本町・柳本町が合併して発足した市である。",
+    "en": "Tenri City was formed on April 1, 1954, when Ichinomoto Town, Yanagimoto Town and others merged.",
+    "quotes": [
+     "1954年（昭和29年）4月1日 - 山辺郡丹波市町・朝和村・福住村・二階堂村・添上郡櫟本町・磯城郡柳本町が合併して天理市が発足。奈良県下で4番目の市となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長柄駅",
+    111664523
+   ],
+   [
+    "天理市",
+    112204023
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "天理市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%90%86%E5%B8%82",
+    "revision": 112204023,
+    "revision_time": "2026-12-18T17:15:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A9%E7%90%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q502196",
+    "chars": 212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "長柄駅は奈良県天理市兵庫町にあるJR西日本桜井線（万葉まほろば線）の駅である。周辺には天理市立長柄運動公園、大和神社、柳本飛行場跡などがある。",
+     "quotes": [
+      "長柄駅（ながらえき）は、奈良県天理市兵庫町にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+      "天理市立長柄運動公園",
+      "大和神社",
+      "柳本飛行場跡"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2008年（平成20年）：旧駅舎を撤去し、待合室を整備。駅前広場開設。"
+    }
+   }
+  ]
  }
 }

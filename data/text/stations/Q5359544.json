@@ -2,7 +2,7 @@
  "station_id": "Q5359544",
  "name_ja": "久留米高校前駅",
  "town": "Q320934",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,5 +158,75 @@
  "kana": {
   "name_ja": "久留米高校前駅",
   "kana": "くるめこうこうまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久留米高校前駅",
+    111845593
+   ],
+   [
+    "久留米市",
+    112226163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久留米市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82",
+    "revision": 112226163,
+    "revision_time": "2026-12-20T11:13:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市政",
+     "歴史 / 行政区域の変遷",
+     "出身有名人 / 歴史",
+     "歴史的建造物・名所・旧跡 / 神社",
+     "歴史的建造物・名所・旧跡 / 寺院",
+     "歴史的建造物・名所・旧跡 / 美術館・博物館・動物園",
+     "歴史的建造物・名所・旧跡 / 公園",
+     "歴史的建造物・名所・旧跡 / スポーツ施設",
+     "歴史的建造物・名所・旧跡 / 旧跡・文化施設",
+     "歴史的建造物・名所・旧跡 / 祭事・催事"
+    ],
+    "qid": "Q320934",
+    "chars": 5487
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "久留米市西町の駅周辺の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "高校前駅",
+     "text": "久留米高校前駅を地元で略して呼ぶ名称である。",
+     "quotes": [
+      "地元では専ら「高校前駅」と略される。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -364,5 +364,112 @@
  "kana": {
   "name_ja": "紀伊中ノ島駅",
   "kana": "きいなかのしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "紀伊中ノ島駅は、大阪と和歌山を結ぶ阪和電気鉄道の中間駅として1932年に開業した。1935年に国有鉄道和歌山線の駅が開業し、両者の連絡駅となった。",
+   "en": "Kii-Nakanoshima Station opened in 1932 as an intermediate station on a private railway linking Ōsaka and Wakayama. In 1935 a station on the Wakayama Line of the state-run railway opened, making the two stations connecting stations.",
+   "quotes": [
+    "大阪と和歌山を高速に結ぶことを目的として建設された阪和電気鉄道の中間駅として1932年（昭和7年）1月1日に開業した（開業から1936年までは阪和中之島駅）。",
+    "その後、双方の連絡を行うために1935年（昭和10年）1月1日に両者の交点付近に国鉄が紀伊中ノ島駅を開業させ、同時に阪和電気鉄道の駅は102 m南の交点付近へ移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は、国鉄が建設したものが現存している。駅は西日本旅客鉄道阪和線の駅である。周辺は主に住宅地である。",
+   "en": "The current station building is the one JNR built, and it still stands. The station is a station on the Hanwa Line of JR West. The surrounding area is mainly residential.",
+   "quotes": [
+    "この時に国鉄が建設した駅舎が現存する駅舎で、またこの時に阪和電気鉄道が建設したホームが現存するホームである。",
+    "紀伊中ノ島駅（きいなかのしまえき）は、和歌山県和歌山市中之島にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+    "周辺は主に住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "乗換駅",
+    "reading": null,
+    "term_en": "transfer station",
+    "ja": "紀伊中ノ島駅は、阪和線と和歌山線の乗換駅となった。",
+    "en": "Kii-Nakanoshima Station became a transfer station between the Hanwa Line and the Wakayama Line.",
+    "quotes": [
+     "その後阪和電気鉄道は南海鉄道を経て国鉄に買収され、国鉄阪和線となり阪和線と和歌山線の乗換駅となった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ガソリンカー",
+    "reading": null,
+    "term_en": "gasoline railcar",
+    "ja": "和歌山線側は短距離運用のガソリンカーのみ停車としていた。",
+    "en": "On the Wakayama Line side, only gasoline railcars on short-distance services stopped.",
+    "quotes": [
+     "和歌山線との乗換駅となった当初は和歌山線側が短距離運用のガソリンカーのみ停車としたため、阪和電気鉄道側もガソリンカーに連絡する特急・急行のみ停車していた（特急は超特急のうち当駅停車列車を改称したもの。上り2本、下り1本）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊中ノ島駅",
+    111618355
+   ],
+   [
+    "和歌山市",
+    112204173
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "和歌山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112204173,
+    "revision_time": "2026-12-18T17:36:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q200747",
+    "chars": 1932
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阪和電気鉄道の中間駅から国鉄との乗換駅へ",
+     "quotes": [
+      "大阪と和歌山を高速に結ぶことを目的として建設された阪和電気鉄道の中間駅として1932年（昭和7年）1月1日に開業した（開業から1936年までは阪和中之島駅）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1935,
+     "quote": "この時に国鉄が建設した駅舎が現存する駅舎で、またこの時に阪和電気鉄道が建設したホームが現存するホームである。"
+    }
+   }
+  ]
  }
 }

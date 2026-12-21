@@ -2,7 +2,7 @@
  "station_id": "Q900618",
  "name_ja": "御来屋駅",
  "town": "Q1204975",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,81 @@
  "kana": {
   "name_ja": "御来屋駅",
   "kana": "みくりやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陰地方最古の駅舎を残す御来屋駅",
+   "en": "Mikuriya Station, Keeping the Oldest Station Building in San'in",
+   "quotes": [
+    "駅舎は1902年の開通当時のもので、山陰地方最古の駅舎であり、登録有形文化財となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は古くから牧畜が盛んで、江戸時代には「大山牛馬市」の立てられた地域である。陸軍も軍馬補充部の支部を置き、1899年に大山支部に昇格させた。",
+   "en": "The area around the station has long been known for livestock farming, and in the Edo period it was the site of a cattle and horse market. The army also set up a branch of its remount depot here, and in 1899 it upgraded the site to the Ōyama branch.",
+   "quotes": [
+    "大山周辺は古くから牧畜が盛んで、江戸時代には「大山牛馬市」の立てられた地域であった（日本三大牛馬市参照）。",
+    "陸軍はこうした地域特性を背景として軍馬補充部青野支部の大山派出所を設置、1899年（明治32年）に大山支部に昇格させた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "御来屋駅は鳥取県西伯郡大山町にある山陰本線の駅である。駅舎は1902年の開通当時のもので、登録有形文化財となっている。",
+   "en": "Mikuriya Station is a station on the San'in Main Line in Daisen, Tottori Prefecture. The station building dates from the line's opening in 1902 and is a registered tangible cultural property.",
+   "quotes": [
+    "御来屋駅（みくりやえき）は、鳥取県西伯郡大山町西坪にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "駅舎は1902年の開通当時のもので、山陰地方最古の駅舎であり、登録有形文化財となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "御来屋駅",
+    110973099
+   ],
+   [
+    "大山町",
+    112204369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大山町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%94%BA",
+    "revision": 112204369,
+    "revision_time": "2026-12-18T17:57:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B1%B1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204975",
+    "chars": 377
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1902,
+     "quote": "駅舎は1902年の開通当時のもので、山陰地方最古の駅舎であり、登録有形文化財となっている。"
+    }
+   }
+  ]
  }
 }

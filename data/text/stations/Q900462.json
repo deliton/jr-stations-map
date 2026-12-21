@@ -153,5 +153,88 @@
  "kana": {
   "name_ja": "塩入駅",
   "kana": "しおいりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "塩入駅は、かつて塩入集落を通るルートと猪鼻トンネルで池田へ抜けるコースが誘致合戦を行った場所である。敗れた塩入集落に配慮して駅名に採用された。",
+   "en": "Shioiri Station was once the site of a contest between a route through the Shioiri settlement and a course through a tunnel to Ikeda, each vying to host the station. In consideration of the defeated Shioiri settlement, the name Shioiri Station was adopted.",
+   "quotes": [
+    "かつて、塩入集落を通るルートと猪鼻トンネルで池田へ抜けるコースが誘致合戦を行い、敗れた塩入集落に配慮して駅名に採用された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Unmanned station conversion",
+    "ja": "無人駅化は、1970年10月1日に塩入駅が簡易委託駅となったことを指す。",
+    "en": "Unmanned station conversion refers to Shioiri Station becoming a simplified entrusted station on October 1, 1970.",
+    "quotes": [
+     "10月1日：無人駅化（簡易委託駅化）。同時に手荷物及び小荷物の取り扱いを廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "塩入駅",
+    110665822
+   ],
+   [
+    "まんのう町",
+    112225795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "まんのう町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%82%93%E3%81%AE%E3%81%86%E7%94%BA",
+    "revision": 112225795,
+    "revision_time": "2026-12-20T10:43:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BE%E3%82%93%E3%81%AE%E3%81%86%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1350204",
+    "chars": 213
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "塩入集落に由来する駅名の経緯",
+     "quotes": [
+      "「塩入」は同駅から約5 km山へ入った塩入集落に由来する駅名。かつて、塩入集落を通るルートと猪鼻トンネルで池田へ抜けるコースが誘致合戦を行い、敗れた塩入集落に配慮して駅名に採用された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "塩入駅は香川県仲多度郡まんのう町にある土讃線の駅である。駅前には土讃線の建設に貢献した益田穣三の銅像があり、駅の周辺には仲南郵便局や満濃池などがある。",
+     "quotes": [
+      "塩入駅（しおいりえき）は、香川県仲多度郡まんのう町帆山にある四国旅客鉄道（JR四国）土讃線の駅である。",
+      "駅前には土讃線の塩入を通っての建設に貢献した益田穣三という人物の銅像がある。",
+      "仲南郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

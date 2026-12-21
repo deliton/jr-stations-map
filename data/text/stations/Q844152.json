@@ -2,7 +2,7 @@
  "station_id": "Q844152",
  "name_ja": "昭島駅",
  "town": "Q212494",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,93 @@
  "kana": {
   "name_ja": "昭島駅",
   "kana": "あきしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "昭和飛行機工業の従業員のために設置された駅",
+   "en": "Station built for employees of an aircraft manufacturer",
+   "quotes": [
+    "元々は昭和飛行機工業の従業員のために設置された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "昭島駅は東京都昭島市にあるJR東日本青梅線の駅である。駅北東一帯のモリタウンなどは関連会社が所有し不動産賃貸を行っている。",
+   "en": "Akishima Station is a station on the JR East Ōme Line in Akishima, Tokyo. The Moritown area and other land northeast of the station is owned by affiliated companies, which lease out real estate.",
+   "quotes": [
+    "東京都昭島市昭和町二丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "モリタウンなどの駅北東一帯や「昭和の森」は同社の関連会社が所有し不動産賃貸を行っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "蚕種",
+    "reading": null,
+    "term_en": "silkworm eggs",
+    "ja": "蚕種はカイコの卵である。",
+    "en": "Silkworm eggs are the eggs of silkworms.",
+    "quotes": [
+     "当時この地域は蚕種（カイコの卵）の生産を中心として、東京府内の生産高の3割近くを占め、全国的に見てもかなりの規模を誇る養蚕村となっていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "昭島駅",
+    111898495
+   ],
+   [
+    "昭島市",
+    111878675
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "昭島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%B3%B6%E5%B8%82",
+    "revision": 111878675,
+    "revision_time": "2026-11-23T14:09:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%AD%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 主な事件・事故・出来事など"
+    ],
+    "qid": "Q212494",
+    "chars": 1894
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "拝島周辺は江戸時代に宿場町として栄えた。昭和期には陸軍航空工廠の開設に伴い従業員住宅が建設され、繁華街が形成された。",
+     "quotes": [
+      "1652年より八王子千人同心が日光勤番の任務をする際に、拝島の渡しを通り往来をしていたため、拝島宿は人馬の継ぎたて役となり、次第に宿場町として栄えてきた。",
+      "1939年に名古屋陸軍造兵廠の航空機部門が立川に移転し、陸軍航空工廠が開設すると、合わせて大規模な従業員住宅建設が行われることとなった。",
+      "特に近代化された八清住宅周辺では市場や映画館などが作られて商業が活性化し、繁華街が形成されることとなった。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q871841",
  "name_ja": "焼津駅",
  "town": "Q696783",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -286,5 +286,95 @@
  "kana": {
   "name_ja": "焼津駅",
   "kana": "やいづえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "焼津駅は静岡県焼津市にあり、東海旅客鉄道（JR東海）東海道本線の駅である。駅番号はCA20である。",
+   "en": "Yaizu Station is in Yaizu, Shizuoka Prefecture, and is a station on the Tōkaidō Main Line operated by JR Central. Its station number is CA20.",
+   "quotes": [
+    "焼津駅（やいづえき）は、静岡県焼津市栄町一丁目にある、東海旅客鉄道（JR東海）東海道本線の駅である。駅番号はCA20。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "焼津駅",
+    110329084
+   ],
+   [
+    "焼津市",
+    112200407
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "焼津市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%84%BC%E6%B4%A5%E5%B8%82",
+    "revision": 112200407,
+    "revision_time": "2026-12-18T11:37:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%84%BC%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q696783",
+    "chars": 3657
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "官設鉄道の開業と焼津港の発展",
+     "quotes": [
+      "1889年（明治22年）4月16日：官設鉄道の静岡 - 浜松間延伸により開業。一般駅。",
+      "1901年（明治34年）",
+      "6月28日：町制施行（戸数 1,780戸、人口 10,472人）。焼津町となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "焼津駅の周りは、古くから漁業で栄えた町であった。焼津港は鰹節や鮮魚の一大拠点として発展した。",
+     "quotes": [
+      "鰹節の焼津節が土佐節を抜き、東京鰹節相場の首位を確保する。",
+      "1956年（昭和31年）\n3月：原水爆実験禁止を焼津市議会で議決。\n焼津漁港が水揚高68億円に達し、漁港日本一となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎化とは、駅舎を線路の上に設ける形に変えることである。",
+     "quotes": [
+      "1975年（昭和50年）7月20日：橋上駅舎化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

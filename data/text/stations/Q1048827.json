@@ -2,7 +2,7 @@
  "station_id": "Q1048827",
  "name_ja": "桃山駅",
  "town": "Q34600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -421,5 +421,113 @@
  "kana": {
   "name_ja": "桃山駅",
   "kana": "ももやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "桃山駅は京都府京都市伏見区に位置し、西日本旅客鉄道奈良線の駅である。2025年11月1日から終日無人化された。",
+   "en": "Momoyama Station is located in Fushimi Ward, Kyoto, Kyoto Prefecture, and is a station on the JR West Nara Line. It has been unstaffed all day since 1 November 2025.",
+   "quotes": [
+    "桃山駅（ももやまえき）は、京都府京都市伏見区桃山町鍋島にある、西日本旅客鉄道（JR西日本）奈良線の駅である。駅番号はJR-D05。",
+    "11月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御陵口",
+    "reading": null,
+    "term_en": "Mausoleum visitors' ticket gate",
+    "ja": "御陵参拝用の改札口であり、1928年から1951年まで使用された。",
+    "en": "A ticket gate for visiting the mausoleum, used from 1928 to 1951.",
+    "quotes": [
+     "この改札は「御陵口」と呼ばれ、1928年（昭和3年）から1951年（昭和26年）まで使用された。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "御土居",
+    "reading": null,
+    "term_en": "Earthen rampart",
+    "ja": "京都全体を囲む土塁である。",
+    "en": "An earthen rampart that surrounds all of Kyoto.",
+    "quotes": [
+     "また、天正19年（1591年）には京都全体を囲む土塁である御土居が築かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桃山駅",
+    110261456
+   ],
+   [
+    "京都市",
+    112220811
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "京都市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%B8%82",
+    "revision": 112220811,
+    "revision_time": "2026-12-20T03:38:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%AC%E9%83%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q34600",
+    "chars": 1964
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "奈良鉄道の開業と桃山の名称",
+     "quotes": [
+      "寄付でできた駅であるので、駅名は地元で決めて欲しい」ということになり、地元は地元の村名をとって「堀内」を希望したが、大谷光尊法主が強く「桃山」を主張したことから桃山駅となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "桃山駅は、伏見桃山陵や伏見城のある桃山丘陵の南西部に位置する。1895年の奈良鉄道による開業当初は、大谷光尊法主の強い要望により「桃山」と名付けられた駅である。",
+     "quotes": [
+      "伏見桃山陵、伏見城のある桃山丘陵の南西部に位置し、大手筋通に接する。",
+      "もともと伏見駅 - 木幡駅間に駅を設ける予定はなかったが、当時、近くに西本願寺の三夜荘という別荘があり、ここからの風景を愛した大谷光尊法主の強い要望と主張により、「桃山」という名称の駅を作ることになった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "大喪列車",
+     "text": "明治天皇の大葬の際に柩を運んだ列車である。",
+     "quotes": [
+      "現在の3番線の北側にあたる御陵側に新たに大喪列車の柩が下車する仮停車場ホームと駅前広場が整備された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6862946",
  "name_ja": "南久留米駅",
  "town": "Q320934",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -210,5 +210,97 @@
  "kana": {
   "name_ja": "南久留米駅",
   "kana": "みなみくるめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "筑後国の中心として栄えた地",
+   "en": "A place that thrived as the heart of Chikugo Province",
+   "quotes": [
+    "律令制下で制定された令制国の一つである筑後国の国府が置かれ、以後、筑後国の中心として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは久留米市の中心市街地の南東部に位置している。久留米は律令制下で筑後国の国府が置かれ、以後筑後国の中心として栄えた地である。",
+   "en": null,
+   "quotes": [
+    "久留米市の中心市街地の南東部に位置しており、駅前にはショッピングセンターのサンリブ久留米がある。",
+    "律令制下で制定された令制国の一つである筑後国の国府が置かれ、以後、筑後国の中心として栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "福岡県久留米市にある九州旅客鉄道久大本線の駅である。駅前にはショッピングセンターのサンリブ久留米がある。",
+   "en": "It is a station on the Kyūdai Main Line operated by JR Kyushu, in Kurume, Fukuoka Prefecture. In front of the station is a shopping center.",
+   "quotes": [
+    "南久留米駅（みなみくるめえき）は、福岡県久留米市野中町にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "久留米市の中心市街地の南東部に位置しており、駅前にはショッピングセンターのサンリブ久留米がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南久留米駅",
+    110342915
+   ],
+   [
+    "久留米市",
+    112226163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久留米市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82",
+    "revision": 112226163,
+    "revision_time": "2026-12-20T11:13:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市政",
+     "歴史 / 行政区域の変遷",
+     "出身有名人 / 歴史",
+     "歴史的建造物・名所・旧跡 / 神社",
+     "歴史的建造物・名所・旧跡 / 寺院",
+     "歴史的建造物・名所・旧跡 / 美術館・博物館・動物園",
+     "歴史的建造物・名所・旧跡 / 公園",
+     "歴史的建造物・名所・旧跡 / スポーツ施設",
+     "歴史的建造物・名所・旧跡 / 旧跡・文化施設",
+     "歴史的建造物・名所・旧跡 / 祭事・催事"
+    ],
+    "qid": "Q320934",
+    "chars": 5487
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2024,
+     "quote": "2024年（令和6年）12月24日：駅舎リニューアル。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station lies in the southeast of the central urban area of Kurume. Under the ritsuryō system, Kurume was home to the Kokufu of Chikugo Province, and it has flourished as the center of Chikugo ever since."
+   }
+  ]
  }
 }

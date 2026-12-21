@@ -2,7 +2,7 @@
  "station_id": "Q3893013",
  "name_ja": "上有住駅",
  "town": "Q1354773",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,125 @@
  "kana": {
   "name_ja": "上有住駅",
   "kana": "かみありすえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は岩手県住田町上有住にある東日本旅客鉄道（JR東日本）釜石線の駅である。駅は無人で、交換設備は撤去されている。",
+   "en": "This station is on the Kamaishi Line of JR East in Kami-Arisu, Sumita, Iwate Prefecture. The station is unstaffed, and its passing-loop equipment has been removed.",
+   "quotes": [
+    "上有住駅（かみありすえき）は、岩手県気仙郡住田町上有住にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "1993年（平成5年）",
+    "10月1日：CTC化により無人化、交換設備撤去。上有住駅長が廃止され、釜石駅長管理下となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仙人峠",
+    "reading": null,
+    "term_en": "",
+    "ja": "鉄道で直接越えることができず、徒歩連絡が長く続けられていた険しい峠である。",
+    "en": "A steep pass that could not be crossed directly by rail, and where a foot connection was long maintained.",
+    "quotes": [
+     "しかし、その中間にある仙人峠は険しく、直接鉄道で越えることができずに徒歩連絡が長く続けられていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "CTC化",
+    "reading": null,
+    "term_en": "CTC conversion",
+    "ja": "CTC化により無人化、交換設備撤去が行われた。",
+    "en": "CTC conversion led to the station becoming unstaffed and the removal of its passing-loop equipment.",
+    "quotes": [
+     "10月1日：CTC化により無人化、交換設備撤去。上有住駅長が廃止され、釜石駅長管理下となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "住田",
+    "reading": null,
+    "term_en": "",
+    "ja": "上有住村・下有住村と世田米町からそれぞれ一文字ずつとった合成地名である。",
+    "en": "A combined place name made from one character each from two villages and a town.",
+    "quotes": [
+     "住田は、合併した上有住村・下有住村と世田米町からそれぞれ一文字ずつとった合成地名である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上有住駅",
+    109662570
+   ],
+   [
+    "住田町",
+    112191705
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "住田町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E7%94%B0%E7%94%BA",
+    "revision": 112191705,
+    "revision_time": "2026-12-17T20:20:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%8F%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q1354773",
+    "chars": 169
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "釜石線の開通と駅の開業",
+     "quotes": [
+      "1950年（昭和25年）10月10日に全線が開通し、これに伴い当駅も開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "花巻と釜石を結ぶ鉄道は東西両方から建設が行われ、仙人峠の区間は直接鉄道で越えられず徒歩連絡が長く続けられていた。この区間の工事は第二次世界大戦の戦局悪化で一時中断されたが、1948年の台風被害を受けて再開された。",
+     "quotes": [
+      "しかし、その中間にある仙人峠は険しく、直接鉄道で越えることができずに徒歩連絡が長く続けられていた。",
+      "しかし、第二次世界大戦の戦局悪化により工事は一時中断された。",
+      "1948年（昭和23年）9月にアイオン台風によって山田線が大きな被害を受けると、三陸海岸方面への鉄道連絡を早期に回復させるために釜石線の工事が再開されることになり、12月に再着工した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "釜石線",
+     "text": "花巻と釜石を結ぶ鉄道路線である。",
+     "quotes": [
+      "花巻と釜石を結ぶ鉄道は東西両方から建設が行われ、西側は岩手軽便鉄道が、東側は釜石鉱山鉄道が存在していた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

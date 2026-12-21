@@ -2,7 +2,7 @@
  "station_id": "Q4833414",
  "name_ja": "粟生津駅",
  "town": "Q571051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,110 @@
  "kana": {
   "name_ja": "粟生津駅",
   "kana": "あおうづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "燕市の金属加工業と水害からの歴史",
+   "en": "Tsubame's Metalworking and Flood History",
+   "quotes": [
+    "17世紀初頭、毎年のように起こる風水害に疲弊した三条・燕地域の領民を救うため、三条城に在任していた出雲崎陣屋代官の大谷清兵衛が、江戸から和釘の鍛冶職人を招き、農民の副業として和釘製造を奨励した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "粟生津駅は燕市下粟生津にあるJR東日本越後線の駅である。駅員無配置駅となっている。",
+   "en": "Aōzu Station is a JR East Echigo Line station in Tsubame City. It is an unstaffed station.",
+   "quotes": [
+    "粟生津駅（あおうづえき）は、新潟県燕市下粟生津にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "1982年（昭和57年）5月31日：荷物の扱いを廃止。CTC導入に伴い、駅員無配置駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "粟生津駅",
+    104674738
+   ],
+   [
+    "燕市",
+    112197633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "燕市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%B8%82",
+    "revision": 112197633,
+    "revision_time": "2026-12-18T07:52:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%87%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 飛鳥時代",
+     "歴史 / 年表 / 奈良時代",
+     "歴史 / 年表 / 平安時代",
+     "歴史 / 年表 / 鎌倉時代",
+     "歴史 / 年表 / 室町時代",
+     "歴史 / 年表 / 安土桃山時代",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代",
+     "歴史 / 行政区域の変遷",
+     "経済 / 産業 / 燕市における金属加工業の歴史"
+    ],
+    "qid": "Q571051",
+    "chars": 3941
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "粟生津駅の周りは、燕市の中でも水害に苦しみながら発展してきた地域である。周辺の燕では、和釘や銅器などの金属加工業が江戸時代から営まれてきた。",
+     "quotes": [
+      "17世紀初頭、毎年のように起こる風水害に疲弊した三条・燕地域の領民を救うため、三条城に在任していた出雲崎陣屋代官の大谷清兵衛が、江戸から和釘の鍛冶職人を招き、農民の副業として和釘製造を奨励した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "CTC",
+     "text": "CTCは、駅員無配置駅となる際に導入された仕組みである。",
+     "quotes": [
+      "1982年（昭和57年）5月31日：荷物の扱いを廃止。CTC導入に伴い、駅員無配置駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "燕銅物",
+     "text": "燕銅物は、燕で作られる銅製品を指す呼び方である。",
+     "quotes": [
+      "銅製品は「燕銅物」と呼ばれ、もともと和釘とともに高い評価を受けており、明治後期には銅器・鈩・煙管業界は盛況を極めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7094439",
  "name_ja": "尾登駅",
  "town": "Q784402",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -100,5 +100,76 @@
  "kana": {
   "name_ja": "尾登駅",
   "kana": "おのぼりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "尾登駅の周りは農家数軒の集落である。駅は1955年に日本国有鉄道の駅として開業した。",
+   "en": "The area around Onobori Station is a hamlet of a few farmhouses. The station opened in 1955 as a station of the Japanese National Railways.",
+   "quotes": [
+    "農家数軒の集落がある。",
+    "1955年（昭和30年）10月1日：日本国有鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "尾登駅は福島県耶麻郡西会津町にあり、東日本旅客鉄道の磐越西線の駅である。駅の周りには農家数軒の集落がある。",
+   "en": "Onobori Station is in Nishiaizu, Fukushima Prefecture, and is a station on the Ban'etsu West Line of JR East. Around the station is a hamlet of a few farmhouses.",
+   "quotes": [
+    "尾登駅（おのぼりえき）は、福島県耶麻郡西会津町登世島（とせじま）にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "農家数軒の集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "尾登駅",
+    111323356
+   ],
+   [
+    "西会津町",
+    112197320
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西会津町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E4%BC%9A%E6%B4%A5%E7%94%BA",
+    "revision": 112197320,
+    "revision_time": "2026-12-18T07:32:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E4%BC%9A%E6%B4%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q784402",
+    "chars": 123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text empty or too long",
+    "item": {
+     "text": "日本国有鉄道の駅として開業し、民営化で東日本旅客鉄道の駅となる",
+     "quotes": [
+      "1955年（昭和30年）10月1日：日本国有鉄道の駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

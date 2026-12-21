@@ -2,7 +2,7 @@
  "station_id": "Q4207986",
  "name_ja": "余子駅",
  "town": "Q496431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,7 +105,7 @@
  ],
  "about": {
   "ja": "余子駅は、鳥取県境港市に所在する、西日本旅客鉄道（JR西日本）境線の駅である。境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「こなきじじい駅」と名付けられている。",
-  "en": null,
+  "en": "Amariko Station is a station on the Sakai Line operated by JR West, located in Sakaiminato, Tottori Prefecture. Each station on the Sakai Line has a nickname taken from the name of a yokai, and this station has been given a nickname taken from the name of a yokai.",
   "quotes": [
    "余子駅（あまりこえき）は、鳥取県境港市竹内町字旭田にある、西日本旅客鉄道（JR西日本）境線の駅である。",
    "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「こなきじじい駅」と名付けられている。"
@@ -190,5 +190,93 @@
  "kana": {
   "name_ja": "余子駅",
   "kana": "あまりこえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "余子駅は1932年12月22日、篠津駅（現・米子空港駅）と境港駅の間に新設された一般駅である。",
+   "en": "Amariko Station opened as an ordinary station on December 22, 1932, built between an earlier station (now Yonago Airport Station) and Sakaiminato Station.",
+   "quotes": [
+    "1932年（昭和7年）12月22日：鉄道省境線篠津駅（現・米子空港駅） - 境港駅間に新設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "余子駅は鳥取県境港市にある、西日本旅客鉄道（JR西日本）境線の駅である。境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「こなきじじい駅」と名付けられている。",
+   "en": null,
+   "quotes": [
+    "余子駅（あまりこえき）は、鳥取県境港市竹内町字旭田にある、西日本旅客鉄道（JR西日本）境線の駅である。",
+    "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「こなきじじい駅」と名付けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "余子駅",
+    111703863
+   ],
+   [
+    "境港市",
+    112204339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "境港市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B8%AF%E5%B8%82",
+    "revision": 112204339,
+    "revision_time": "2026-12-18T17:53:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A2%83%E6%B8%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～平安時代",
+     "歴史 / 室町時代～戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 境港町発足",
+     "歴史 / 境港市発足",
+     "歴史 / 近年のエピソード"
+    ],
+    "qid": "Q496431",
+    "chars": 1212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "古くは夜見島と呼ばれていた地",
+     "quotes": [
+      "古くは夜見島と呼ばれていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "こなきじじい",
+     "en": "Konaki Jijii"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Amariko Station is a station on the Sakai Line in Sakaiminato, Tottori Prefecture, operated by JR West. Each station on the Sakai Line has a nickname taken from a yokai name, and this station is named Konaki Jijii Station."
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7904848",
  "name_ja": "羽前中山駅",
  "town": "Q770187",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,86 @@
  "kana": {
   "name_ja": "羽前中山駅",
   "kana": "うぜんなかやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "羽前中山駅は1952年に開業した。1957年には東置賜郡赤湯町大字中山が上山市に編入された。",
+   "en": "Uzen-Nakayama Station opened in 1952. In 1957, Nakayama in Akayu Town was merged into Kaminoyama.",
+   "quotes": [
+    "1952年（昭和27年）11月15日：開業。",
+    "1957年（昭和32年）1月1日 - 東置賜郡赤湯町大字中山を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "羽前中山駅は東日本旅客鉄道奥羽本線の駅であり、現在の駅舎は2001年に改築されたものである。「山形線」の愛称区間に含まれている。",
+   "en": "Uzen-Nakayama Station is a station on the JR East Ōu Main Line, and its current station building was rebuilt in 2001. It is included in a nicknamed section of the line.",
+   "quotes": [
+    "東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "2001年（平成13年）：現在の駅舎に改築。",
+    "「山形線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2001,
+   "quote": "2001年（平成13年）：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽前中山駅",
+    110994151
+   ],
+   [
+    "上山市",
+    112197003
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上山市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B1%B1%E5%B8%82",
+    "revision": 112197003,
+    "revision_time": "2026-12-18T07:03:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政史",
+     "歴史 / 行政区画の変遷・合併構想",
+     "歴史 / 災害史",
+     "歴史 / 公共施設史",
+     "歴史 / 交通網史",
+     "歴史 / 宅地・商工業地開発史"
+    ],
+    "qid": "Q770187",
+    "chars": 6045
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "羽前中山駅の歴史",
+     "quotes": [
+      "羽前中山駅（うぜんなかやまえき）は、山形県上山市中山にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

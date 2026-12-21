@@ -116,5 +116,86 @@
  "kana": {
   "name_ja": "土佐長岡駅",
   "kana": "とさながおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "諸役御免の町「御免町」",
+   "en": "Town Exempt from Levies",
+   "quotes": [
+    "その町作りに関わった入植者には年貢・役務を免除（御免）したことから、この町は諸役御免の町「御免町」、のちに「後免町」として、現在に至る町の中心市街地を形成することとなる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "土佐長岡駅は高知県南国市西山にあり、JR四国土讃線の駅である。駅の周辺は田園風景となっている。",
+   "en": "Tosa-Nagaoka Station is in Nishiyama, Nankoku, Kōchi Prefecture, and is a station on the Dosan Line of JR Shikoku. The area around the station is countryside of rice fields.",
+   "quotes": [
+    "土佐長岡駅（とさながおかえき）は、高知県南国市西山にある四国旅客鉄道（JR四国）土讃線の駅である。",
+    "国道195号の現道沿いにある駅で、駅の周辺は田園風景となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土佐長岡駅",
+    110669297
+   ],
+   [
+    "南国市",
+    112225960
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%9B%BD%E5%B8%82",
+    "revision": 112225960,
+    "revision_time": "2026-12-20T10:55:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861621",
+    "chars": 1064
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南国市は古代に国衙が置かれ、政治の中心として栄えた地域である。",
+     "quotes": [
+      "古代には律令国家のもとで、国衙が比江（ひえ）に置かれ、政治の中心として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "御免",
+     "text": "入植者に年貢・役務を免除したことを表す語である。",
+     "quotes": [
+      "その町作りに関わった入植者には年貢・役務を免除（御免）したことから、この町は諸役御免の町「御免町」、のちに「後免町」として、現在に至る町の中心市街地を形成することとなる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

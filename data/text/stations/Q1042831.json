@@ -2,7 +2,7 @@
  "station_id": "Q1042831",
  "name_ja": "南草津駅",
  "town": "Q386677",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -447,5 +447,101 @@
  "kana": {
   "name_ja": "南草津駅",
   "kana": "みなみくさつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは狭間池を埋め立てて造成した区域である。開業時は周囲に田畑が広がっていた。",
+   "en": "The area around the station is a site created by filling in a pond. At opening, fields spread around the station.",
+   "quotes": [
+    "現在の南草津駅は狭間池を埋め立てて造成した区域である。",
+    "開業時は周囲に田畑が広がっていただけであったが、集合住宅などの建設が進み、立命館大学在学生のうち約35%が下宿することから、駅周辺は学生街として側面を持つようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南草津駅は滋賀県草津市にあり、JR西日本の東海道本線の駅である。2021年3月13日から特急「はるか」・「びわこエクスプレス（現：らくラクびわこ）」の停車駅となる。",
+   "en": "Minami-Kusatsu Station is in Kusatsu, Shiga Prefecture, and is a station on JR West's Tōkaidō Main Line. From March 13, 2021, it becomes a stop for the limited express Haruka and for another limited express, now renamed.",
+   "quotes": [
+    "南草津駅（みなみくさつえき）は、滋賀県草津市野路（のじ）一丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "また、2021年3月13日から特急「はるか」・「びわこエクスプレス（現：らくラクびわこ）」の停車駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "南部新都心",
+    "reading": null,
+    "term_en": "southern new city centre",
+    "ja": "草津駅と瀬田駅の中間に新駅を置き、周辺を開発する構想である。",
+    "en": "A plan to place a new station between Kusatsu Station and Seta Station and develop the surrounding area.",
+    "quotes": [
+     "1978年（昭和53年）12月の市議会で、当時の草津市長が、草津駅と瀬田駅のほぼ中間の野路町辺りに新駅を設置し、周辺を「南部新都心」として開発する構想を表明したのが始まりである。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南草津駅",
+    112189310
+   ],
+   [
+    "草津市",
+    112203511
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "草津市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8D%89%E6%B4%A5%E5%B8%82",
+    "revision": 112203511,
+    "revision_time": "2026-12-18T16:09:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8D%89%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q386677",
+    "chars": 530
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南部新都心構想と新駅の誕生",
+     "quotes": [
+      "1978年（昭和53年）12月の市議会で、当時の草津市長が、草津駅と瀬田駅のほぼ中間の野路町辺りに新駅を設置し、周辺を「南部新都心」として開発する構想を表明したのが始まりである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "BKC",
+     "text": "立命館大学びわこ・くさつキャンパスを指す略称である。",
+     "quotes": [
+      "開業に先立って立命館大学びわこ・くさつキャンパス（BKC）が開設され、駅周辺は田園地帯から若者の街に様変わりしたとされる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

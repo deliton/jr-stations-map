@@ -2,7 +2,7 @@
  "town_id": "Q861296",
  "name_ja": "直方市",
  "name_en": "Nōgata",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -128,15 +128,19 @@
    "quotes": [
     "1623年（元和9年）、福岡藩藩主であった黒田長政の四男、黒田高政 が福岡藩から分封されて妙見山（現: 多賀公園）に館を構え東蓮寺藩を起こす。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "明治時代から昭和30年代まで石炭産業で栄え、筑豊地方の石炭の集積地と問屋的な機能の役割を果たすようになった。",
-   "en": null,
+   "en": "It flourished as a coal industry from 1868 until the 1955–1964 period, and came to serve as a collection hub for coal from the surrounding coal-mining region, with a wholesale-like function.",
    "quotes": [
     "筑豊で石炭が見つかり、明治時代から昭和30年代までは石炭産業で栄え、筑豊地方の石炭の集積地と問屋的な機能の役割を果たすようになった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "石炭の集積地として栄える",
+   "title_en": "Flourishes as a coal transshipment hub"
   },
   {
    "ja": "1949年、炭鉱の採掘技術を支える施設が昭和天皇の戦後巡幸の視察先の一つとなった。",
@@ -144,7 +148,9 @@
    "quotes": [
     "これら炭鉱の採掘技術を支える施設は、1949年（昭和24年）の昭和天皇の戦後巡幸の際に視察先の一つとなった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "昭和天皇の戦後巡幸",
+   "title_en": "Emperor Shōwa's postwar tours"
   },
   {
    "ja": "直方の商人たちが長崎街道を市中心部を通るルートへ変更させることに成功した。",
@@ -152,7 +158,9 @@
    "quotes": [
     "廃藩後、直方の商人たちは長崎街道を、現在の市中心部を通るルートへ変更させることに成功し、廃藩後の窮地を脱することができた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "長崎街道のルート変更",
+   "title_en": "Route change on the Nagasaki road"
   }
  ],
  "dropped": [
@@ -162,5 +170,14 @@
    "item": "From the Meiji era until the 1950s and 1960s, the town prospered from the coal industry and became a collection and wholesale hub for coal from the Chikuhō region."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東蓮寺藩の成立"
+  }
+ ],
+ "retranslated": 1
 }

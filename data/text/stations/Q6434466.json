@@ -2,7 +2,7 @@
  "station_id": "Q6434466",
  "name_ja": "小内海駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,85 @@
  "kana": {
   "name_ja": "小内海駅",
   "kana": "こうちうみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄日南線の駅として開設",
+   "en": "Opened as a station on the JNR Nichinan Line",
+   "quotes": [
+    "1963年（昭和38年）5月8日：国鉄日南線の駅として開設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある宮崎市は、平安時代に別符と呼ばれる荘園が大淀川下流域に複数置かれた地域である。",
+   "en": "The city of Miyazaki, where the station stands, was an area where several shoen estates of a particular kind were set up along the lower reaches of a river in the Heian period.",
+   "quotes": [
+    "平安時代の頃、別符と呼ばれる豊前宇佐宮領の荘園が大淀川下流域に複数置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小内海駅は、宮崎県宮崎市大字内海にある、九州旅客鉄道（JR九州）日南線の駅である。",
+   "en": "Kouchiumi Station is a station on the Nichinan Line operated by JR Kyushu, in Miyazaki, Miyazaki Prefecture.",
+   "quotes": [
+    "小内海駅（こうちうみえき）は、宮崎県宮崎市大字内海にある、九州旅客鉄道（JR九州）日南線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小内海駅",
+    111973405
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "別符",
+     "text": "別符は、平安時代に豊前宇佐宮領の荘園として大淀川下流域に置かれた土地を指す語である。",
+     "quotes": [
+      "平安時代の頃、別符と呼ばれる豊前宇佐宮領の荘園が大淀川下流域に複数置かれていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

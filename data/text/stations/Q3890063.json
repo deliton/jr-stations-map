@@ -2,7 +2,7 @@
  "station_id": "Q3890063",
  "name_ja": "岩根橋駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,85 @@
  "kana": {
   "name_ja": "岩根橋駅",
   "kana": "いわねばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩手軽便鉄道の終点駅として開業",
+   "en": "Opened as the terminus of a former light railway",
+   "quotes": [
+    "岩手軽便鉄道により1914年（大正3年）12月15日に晴山 - 岩根橋間延伸と共に終点駅として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "遠野は明治維新までの約240年間、遠野南部氏の城下町として存続した。",
+   "en": "Tōno existed as the castle town of the Tōno Minabe clan for about 240 years until the Meiji Restoration.",
+   "quotes": [
+    "以後明治維新までの約240年間、遠野は遠野南部氏の城下町として存続した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩根橋駅は岩手県遠野市にあり、東日本旅客鉄道（JR東日本）釜石線の駅である。2024年（令和6年）10月1日にえきねっとQチケのサービスを開始した。",
+   "en": "Iwanebashi Station is in Tono, Iwate Prefecture, and is a station on the Kamaishi Line of JR East. On October 1, 2024, it began an online ticket service.",
+   "quotes": [
+    "岩根橋駅（いわねばしえき）は、岩手県遠野市宮守町下宮守にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩根橋駅",
+    107241606
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "拾戸",
+     "text": "遠野南部氏時代に遠野が呼ばれた別名である。",
+     "quotes": [
+      "遠野南部氏時代、遠野は拾戸（じゅうのへ）とも呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

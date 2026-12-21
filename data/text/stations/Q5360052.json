@@ -2,7 +2,7 @@
  "station_id": "Q5360052",
  "name_ja": "築城駅",
  "town": "Q1072651",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,91 @@
  "kana": {
   "name_ja": "築城駅",
   "kana": "ついきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "築城駅の周辺は、1942年に大日本帝国海軍航空隊築城飛行場（築城基地）が建設された場所であり、現在も北側に航空自衛隊築城基地が所在する。",
+   "en": "Around Tsuiki Station, an airfield of the Imperial Japanese Navy air corps was built in 1942, and the Tsuiki base of the Japan Air Self-Defense Force still stands on the north side.",
+   "quotes": [
+    "1942年 - 大日本帝国海軍航空隊築城飛行場（築城基地）が建設される。",
+    "駅の北側には国道10号を挟み航空自衛隊築城基地が所在するほか、南側には築上町西部にあたる築城地区の住宅地となっている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "築城駅は、福岡県築上郡築上町にある九州旅客鉄道（JR九州）日豊本線の駅である。駅の北側には国道10号を挟み航空自衛隊築城基地が所在する。",
+   "en": "Tsuiki Station is a station on the Nippō Main Line of JR Kyushu (Kyushu Railway Company) in Chikujō-machi, Fukuoka Prefecture. On the north side of the station, across Kokudō 10, is the Tsuiki base of the Japan Air Self-Defense Force.",
+   "quotes": [
+    "築城駅（ついきえき）は、福岡県築上郡築上町大字東築城にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "駅の北側には国道10号を挟み航空自衛隊築城基地が所在するほか、南側には築上町西部にあたる築城地区の住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "築上郡",
+    "reading": null,
+    "term_en": "Merged district",
+    "ja": "1896年に「築城郡」と「上毛郡」が合併してできた郡である。",
+    "en": "A district formed in 1896 by the merger of Tsuiki and another district.",
+    "quotes": [
+     "「築上郡」は1896年に「築城郡」と「上毛郡」が合併してできた郡であり、「築城」＋「上毛」の頭文字を合成した名前である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "築城駅",
+    111418447
+   ],
+   [
+    "築上町",
+    112227722
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "築上町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AF%89%E4%B8%8A%E7%94%BA",
+    "revision": 112227722,
+    "revision_time": "2026-12-20T13:34:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AF%89%E4%B8%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 町名の由来",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q1072651",
+    "chars": 1537
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "築城飛行場の建設と駅周辺の歴史",
+     "quotes": [
+      "1942年 - 大日本帝国海軍航空隊築城飛行場（築城基地）が建設される。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

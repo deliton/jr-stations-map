@@ -2,7 +2,7 @@
  "station_id": "Q1136574",
  "name_ja": "新山口駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -488,5 +488,102 @@
  "kana": {
   "name_ja": "新山口駅",
   "kana": "しんやまぐちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "新山口駅の周辺は、1900年に旧吉敷郡小郡村の玄関口となる小郡駅として開業した地域である。1975年に山陽新幹線も同駅で開業し、駅北側の在来線口が旧小郡町の中心部にあたる。",
+   "en": "The area around Shin-Yamaguchi Station opened in 1900 as Ogōri Station, the gateway to the former village in the area. In 1975 the San'yō Shinkansen also opened at the same station, and the conventional-line exit on the north side lies in the center of the former town.",
+   "quotes": [
+    "1900年（明治33年）、旧吉敷郡小郡村の玄関口となる小郡駅（おごおりえき）として開業し、1975年（昭和50年）3月に新幹線も同駅で開業した。",
+    "駅北側（在来線口）が元々の旧小郡町中心部にあたり、当時からの公共施設や金融機関はこちら側に集中するが、山陽新幹線開業時に新幹線口が整備されて以降、市街地化が進展しオフィスビルが林立する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新山口駅は山口県山口市小郡令和一丁目にあり、西日本旅客鉄道（JR西日本）の駅である。山陽新幹線の停車駅であり、在来線各線との接続の他、萩・秋芳洞方面や山口宇部空港への直行バスが運行される。",
+   "en": "Shin-Yamaguchi Station is in Yamaguchi City, Yamaguchi Prefecture, and is a JR West station. It is a stop on the San'yō Shinkansen and connects with several conventional lines. Direct buses run toward a historic coastal town and a famous limestone cave, and to the nearby airport.",
+   "quotes": [
+    "新山口駅（しんやまぐちえき）は、山口県山口市小郡令和一丁目にある、西日本旅客鉄道（JR西日本）の駅。",
+    "山陽新幹線の停車駅のひとつであり、在来線各線との接続の他、萩・秋芳洞方面や山口宇部空港への直行バスが運行され、山口市や周辺地区における交通の要衝としての役割も担う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "下関総合車両所新山口支所",
+    "reading": null,
+    "term_en": "Rolling stock depot branch",
+    "ja": "下関総合車両所新山口支所は、旧小郡機関区であり、当駅に併設されている施設である。",
+    "en": "The Shin-Yamaguchi branch is the former Ogōri locomotive depot, a facility housed alongside this station.",
+    "quotes": [
+     "列車運行上の要衝でもあり、下関総合車両所新山口支所（旧小郡機関区）が併設されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新山口駅",
+    112105491
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の歴史と小郡町の沿革",
+     "quotes": [
+      "1900年（明治33年）、旧吉敷郡小郡村の玄関口となる小郡駅（おごおりえき）として開業し、1975年（昭和50年）3月に新幹線も同駅で開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "新山口駅",
+     "text": "新山口駅は、2003年10月1日に小郡駅から改称された現駅名である。",
+     "quotes": [
+      "2003年（平成15年）10月1日：新山口駅（しんやまぐちえき）に改称。同時に山陽新幹線「のぞみ」停車駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6444138",
  "name_ja": "久那土駅",
  "town": "Q1204435",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,5 +152,77 @@
  "kana": {
   "name_ja": "久那土駅",
   "kana": "くなどえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "久那土駅は山梨県南巨摩郡身延町三澤にあり、東海旅客鉄道（JR東海）身延線の駅である。1987年の国鉄分割民営化に伴いJR東海の駅となり、同時に無人駅化された。",
+   "en": "Kunado Station is in Minobu, Yamanashi Prefecture, and is a station on the Minobu Line of JR Central. With the 1987 privatization and division of JNR, it became a JR Central station and was made unstaffed at the same time.",
+   "quotes": [
+    "久那土駅（くなどえき）は、山梨県南巨摩郡身延町三澤にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。同時に無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久那土駅",
+    111834825
+   ],
+   [
+    "身延町",
+    112163853
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "身延町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E7%94%BA",
+    "revision": 112163853,
+    "revision_time": "2026-12-15T15:43:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BA%AB%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204435",
+    "chars": 1606
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富士身延鉄道の開通と駅周辺の形成",
+     "quotes": [
+      "富士身延鉄道が1927年（昭和2年）に身延駅 - 市川大門駅間を開通させた当初からの駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "久那土駅は1927年に富士身延鉄道の駅として開設された。駅の開設後、駅近くの店向地区には周辺各地域から多くの人々が移転して商店が立ち並んだ。",
+     "quotes": [
+      "店向地区は1927年（昭和2年）に当駅が開設した後、周辺各地域から多くの人々が駅近くで商売をするために移転して出来たものである。"
+     ]
+    }
+   }
+  ]
  }
 }

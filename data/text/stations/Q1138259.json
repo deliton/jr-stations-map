@@ -2,7 +2,7 @@
  "station_id": "Q1138259",
  "name_ja": "安中榛名駅",
  "town": "Q564234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,87 @@
  "kana": {
   "name_ja": "安中榛名駅",
   "kana": "あんなかはるなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "丘陵上の山林を切り開いて開業した駅",
+   "en": "Station built by clearing hillside forest",
+   "quotes": [
+    "前述の経緯から当駅は特に集落などもない丘陵上の山林を切り開いて開業したこともあり、マスメディアなどからは開業同年に公開されたアニメ映画『もののけ姫』になぞらえて「もののけ駅」と揶揄されたこともあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "安中榛名駅は群馬県安中市にある北陸新幹線の駅である。一部の「あさま」のみ停車する。",
+   "en": "Annaka-Haruna Station is a Hokuriku Shinkansen station in Annaka, Gunma Prefecture. Only some Asama trains stop here.",
+   "quotes": [
+    "安中榛名駅（あんなかはるなえき）は、群馬県安中市東上秋間にある、東日本旅客鉄道（JR東日本）北陸新幹線の駅である。",
+    "一部の「あさま」のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安中榛名駅",
+    111532588
+   ],
+   [
+    "安中市",
+    111873302
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "安中市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E4%B8%AD%E5%B8%82",
+    "revision": 111873302,
+    "revision_time": "2026-11-23T06:05:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E4%B8%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q564234",
+    "chars": 632
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅は特に集落などもない丘陵上の山林を切り開いて開業した。開業前の1993年（平成5年）には、住宅地開発と併せて高度情報産業を誘致する構想を含む「定住型リゾートオフィスモデル事業調査」が行われた。",
+     "quotes": [
+      "前述の経緯から当駅は特に集落などもない丘陵上の山林を切り開いて開業したこともあり、マスメディアなどからは開業同年に公開されたアニメ映画『もののけ姫』になぞらえて「もののけ駅」と揶揄されたこともあった。",
+      "駅周辺の開発については、開業前の1993年（平成5年）に、群馬県と安中市、および上越新幹線上毛高原駅が所在する月夜野町（現：みなかみ町）、JR東日本によって「定住型リゾートオフィスモデル事業調査」が行われた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "サテライトオフィス",
+     "text": "都内の本社と通信回線で結ばれた事務所のことである。",
+     "quotes": [
+      "快適な住環境と都内の本社と通信回線で結ばれたサテライトオフィスをセットとして"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

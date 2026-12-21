@@ -2,7 +2,7 @@
  "station_id": "Q3525564",
  "name_ja": "新八柱駅",
  "town": "Q320943",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,7 @@
  ],
  "about": {
   "ja": "新八柱駅は、千葉県松戸市にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。京成電鉄の八柱駅と同一地点別構内の乗換駅となっている。",
-  "en": null,
+  "en": "Shin-Yahashira Station is a station on the Musashino Line operated by JR East in Matsudo, Chiba Prefecture. It is a transfer station with Yabashira Station of the Keisei Electric Railway, and the two share the same site but have separate station premises.",
   "quotes": [
    "新八柱駅（しんやはしらえき）は、千葉県松戸市日暮一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
    "京成電鉄の八柱駅と同一地点別構内の乗換駅となっている。"
@@ -151,7 +151,7 @@
    "reading": "やばしら",
    "term_en": null,
    "ja": "八柱は、この駅付近より南方に広がる地域の旧村名である。",
-   "en": null,
+   "en": "Yabashira is the former village name of the area that spreads south from this station.",
    "quotes": [
     "この駅付近より南方に広がる地域の旧村名、東葛飾郡八柱村に由来する。"
    ],
@@ -187,5 +187,117 @@
  "kana": {
   "name_ja": "新八柱駅",
   "kana": "しんやはしらえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "千葉県松戸市にある東日本旅客鉄道（JR東日本）武蔵野線の駅である。京成電鉄の八柱駅と同一地点別構内の乗換駅となっている。",
+   "en": "This is a station on the Musashino Line of JR East in Matsudo, Chiba Prefecture. It is a transfer station shared with Yabashira Station of a private railway company, at the same location on separate premises.",
+   "quotes": [
+    "新八柱駅（しんやはしらえき）は、千葉県松戸市日暮一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
+    "京成電鉄の八柱駅と同一地点別構内の乗換駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "八柱村",
+    "reading": null,
+    "term_en": "",
+    "ja": "駅付近より南方に広がる地域の旧村名である。",
+    "en": "The former village name for the area spreading south from the station.",
+    "quotes": [
+     "この駅付近より南方に広がる地域の旧村名、東葛飾郡八柱村に由来する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "小金牧",
+    "reading": null,
+    "term_en": "",
+    "ja": "下総台地上にあった放牧地である。",
+    "en": "A grazing ground that was on a plateau.",
+    "quotes": [
+     "下総台地上は小金牧（中野牧）という放牧地（周辺集落の採草地を兼ねる）であった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新八柱駅",
+    111901414
+   ],
+   [
+    "松戸市",
+    111847622
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%88%B8%E5%B8%82",
+    "revision": 111847622,
+    "revision_time": "2026-11-21T07:56:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代（前史）",
+     "歴史 / 宿場",
+     "歴史 / 廃藩置県後",
+     "歴史 / 市名の由来",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q320943",
+    "chars": 1405
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "馬の港と小金牧の地",
+     "quotes": [
+      "松戸は太日川（現・江戸川）において、浅瀬を人や馬が渡河できる場所すなわち「馬の港」を意味する馬津（うまつ）や渡船場の集落として生まれたようである。",
+      "下総台地上は小金牧（中野牧）という放牧地（周辺集落の採草地を兼ねる）であった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "新八柱駅の周りは、太日川の渡河地点に生まれた松戸の集落の一帯である。江戸時代には下総台地上が小金牧という放牧地であった。",
+     "quotes": [
+      "松戸は太日川（現・江戸川）において、浅瀬を人や馬が渡河できる場所すなわち「馬の港」を意味する馬津（うまつ）や渡船場の集落として生まれたようである。",
+      "下総台地上は小金牧（中野牧）という放牧地（周辺集落の採草地を兼ねる）であった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "馬津",
+     "text": "浅瀬を人や馬が渡河できる場所である「馬の港」を意味する語である。",
+     "quotes": [
+      "松戸は太日川（現・江戸川）において、浅瀬を人や馬が渡河できる場所すなわち「馬の港」を意味する馬津（うまつ）や渡船場の集落として生まれたようである。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

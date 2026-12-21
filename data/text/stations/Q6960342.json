@@ -2,7 +2,7 @@
  "station_id": "Q6960342",
  "name_ja": "中田駅",
  "town": "Q372517",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,76 @@
  "kana": {
   "name_ja": "中田駅",
   "kana": "なかたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "中田駅の周りは田園地帯である。1956年に開業し、1989年には待合室からの出火で駅舎が全焼する火災が発生した。",
+   "en": "The area around Nakata Station is farmland. It opened in 1956, and in 1989 a fire starting in the waiting room burned down the station building.",
+   "quotes": [
+    "あたりは田園地帯。つがる市と北津軽郡鶴田町との境が近い。",
+    "1956年（昭和31年）11月30日：開業。旅客のみを取り扱う駅員無配置駅。",
+    "1989年（平成元年）4月8日：15時25分ごろに待合室から出火し、鉄骨トタンぶき平屋建ての駅舎（約23平方メートル）が全焼する火災が発生した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "中田駅は青森県つがる市にある東日本旅客鉄道五能線の駅である。あたりは田園地帯である。",
+   "en": "Nakata Station is a JR East station on the Gonō Line in Tsugaru, Aomori Prefecture. The area around it is farmland.",
+   "quotes": [
+    "中田駅（なかたえき）は、青森県つがる市森田町中田米本（よねもと）にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "あたりは田園地帯。つがる市と北津軽郡鶴田町との境が近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中田駅 (青森県)",
+    111956101
+   ],
+   [
+    "つがる市",
+    112191548
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "つがる市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%8C%E3%82%8B%E5%B8%82",
+    "revision": 112191548,
+    "revision_time": "2026-12-17T20:00:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%A4%E3%81%8C%E3%82%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q372517",
+    "chars": 334
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "田園地帯にある駅の歴史",
+     "quotes": [
+      "あたりは田園地帯。つがる市と北津軽郡鶴田町との境が近い。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

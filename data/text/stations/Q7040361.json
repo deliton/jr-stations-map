@@ -2,7 +2,7 @@
  "station_id": "Q7040361",
  "name_ja": "西片上駅",
  "town": "Q863741",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,76 @@
  "kana": {
   "name_ja": "西片上駅",
   "kana": "にしかたかみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として建設された西片上駅",
+   "en": "Nishi-Katakami Station, built at local request",
+   "quotes": [
+    "請願駅として建設され、建設費全額を地元が負担した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "西片上駅の周辺は住宅が密集しており、以前は同和鉱業片上鉄道線片上駅に最も近い駅であった。",
+   "en": "The area around Nishi-Katakami Station is densely packed with houses, and it was previously the station closest to a station on a mining company's railway line.",
+   "quotes": [
+    "住宅が密集している。",
+    "以前は同和鉱業片上鉄道線片上駅に最も近い駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西片上駅は岡山県備前市西片上にある、西日本旅客鉄道赤穂線の駅である。駅の周辺は住宅が密集している。",
+   "en": "Nishi-Katakami Station is a JR West Akō Line station in Nishi-Katakami, Bizen, Okayama Prefecture. The area around the station is densely packed with houses.",
+   "quotes": [
+    "西片上駅（にしかたかみえき）は、岡山県備前市西片上にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
+    "住宅が密集している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2026,
+   "quote": "2026年（令和8年）3月10日：リニューアル駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西片上駅",
+    110528208
+   ],
+   [
+    "備前市",
+    112224929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "備前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%B8%82",
+    "revision": 112224929,
+    "revision_time": "2026-12-20T09:33:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%82%99%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q863741",
+    "chars": 414
+   }
+  ],
+  "dropped": []
  }
 }

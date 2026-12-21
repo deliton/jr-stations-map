@@ -2,7 +2,7 @@
  "station_id": "Q1067240",
  "name_ja": "西千葉駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -254,5 +254,68 @@
  "kana": {
   "name_ja": "西千葉駅",
   "kana": "にしちばえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西千葉駅",
+    111899096
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "軍都から国際業務都市への変遷",
+     "quotes": [],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2020,
+     "quote": "2020年（令和2年）4月6日：駅ビル「ペリエ西千葉」がリニューアル。"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6417555",
  "name_ja": "北金ケ沢駅",
  "town": "Q1347642",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,5 +225,78 @@
  "kana": {
   "name_ja": "北金ケ沢駅",
   "kana": "きたかねがさわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北金ケ沢駅の開業と歩み",
+   "en": "Kita-Kanegasawa Station's opening and history",
+   "quotes": [
+    "1931年（昭和6年）10月20日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "北金ケ沢駅は、青森県西津軽郡深浦町にある、東日本旅客鉄道（JR東日本）五能線の駅である。新駅舎は2021年に供用を開始した。",
+   "en": "Kita-Kanegasawa Station is a station on the Gonō Line operated by JR East, in Fukaura, Aomori Prefecture. The new station building began service in 2021.",
+   "quotes": [
+    "北金ケ沢駅（きたかねがさわえき）は、青森県西津軽郡深浦町大字関字栃沢（とちざわ）にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "2021年（令和3年）1月21日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "2021年（令和3年）1月21日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北金ケ沢駅",
+    111955775
+   ],
+   [
+    "深浦町",
+    112191565
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "深浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%B5%A6%E7%94%BA",
+    "revision": 112191565,
+    "revision_time": "2026-12-17T20:02:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%B1%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347642",
+    "chars": 525
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北金ケ沢駅がある深浦町は、1889年に6村が合併して深浦村となり、1926年に町制を施行して深浦町となった。",
+     "quotes": [
+      "1889年（明治22年）4月1日 - 町村制の施行により深浦村、広戸村、追良瀬村、横磯村、月屋村、艫作村が合併して深浦村が発足。",
+      "1926年（大正15年）4月1日 - 深浦村が町制施行して深浦町となる。"
+     ]
+    }
+   }
+  ]
  }
 }

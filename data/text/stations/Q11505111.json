@@ -2,7 +2,7 @@
  "station_id": "Q11505111",
  "name_ja": "日向大束駅",
  "town": "Q845800",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -156,5 +156,100 @@
  "kana": {
   "name_ja": "日向大束駅",
   "kana": "ひゅうがおおつかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "野辺氏の地頭派遣から串間市の発足まで",
+   "en": "From a clan's steward appointment to the founding of Kushima",
+   "quotes": [
+    "鎌倉幕府滅亡後、室町幕府に命令され、串間に地頭として野辺久盛が派遣された。",
+    "南那珂郡福島町、大束村、本城村、都井村、市木村が新設合併し、串間市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "日向大束駅は宮崎県串間市にあり、九州旅客鉄道（JR九州）日南線の駅である。",
+   "en": "Hyūga-Ōtsuka Station is in Kushima, Miyazaki Prefecture, and is a station on the Nichinan Line of JR Kyushu.",
+   "quotes": [
+    "日向大束駅（ひゅうがおおつかえき）は、宮崎県串間市大字奈留にある、九州旅客鉄道（JR九州）日南線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大覚寺義昭",
+    "reading": null,
+    "term_en": "",
+    "ja": "室町幕府3代将軍足利義満の子・義昭が、区別のために大覚寺義昭とも呼ばれる人物である。",
+    "en": "A person who was a son of the third Muromachi shogun of the Ashikaga family, and who is also called by the name of a temple to tell him apart from others.",
+    "quotes": [
+     "室町幕府3代将軍足利義満の子・義昭（ぎしょう）が現在の串間市北方にある永徳寺にて自刃した事件。",
+     "室町最後の将軍である足利義昭とは別人であり、区別するために「大覚寺義昭」とも呼ばれる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "玉璧",
+    "reading": "ぎょくへき",
+    "term_en": "jade disc",
+    "ja": "古代中国の王が権力の象徴として持っていたといわれる玉璧（ぎょくへき）である。",
+    "en": "A jade disc that ancient Chinese kings are said to have held as a symbol of power.",
+    "quotes": [
+     "江戸時代の末期、串間から古代中国の王が権力の象徴として持っていたといわれる玉璧（ぎょくへき）が見つかったという記録がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日向大束駅",
+    110421542
+   ],
+   [
+    "串間市",
+    112228411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "串間市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B2%E9%96%93%E5%B8%82",
+    "revision": 112228411,
+    "revision_time": "2026-12-20T14:30:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B2%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 室町時代 / 野辺氏",
+     "歴史 / 室町時代 / 大覚寺義昭事件",
+     "歴史 / 江戸時代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q845800",
+    "chars": 608
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は江戸時代に高鍋藩領の飛び地（櫛間領）であり、飫肥藩と薩摩藩に挟まれた場所であった。",
+     "quotes": [
+      "江戸時代は高鍋藩領で、飫肥藩と薩摩藩に挟まれた飛び地（櫛間領）であった。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5364280",
  "name_ja": "土浦駅",
  "town": "Q653446",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -525,5 +525,115 @@
  "kana": {
   "name_ja": "土浦駅",
   "kana": "つちうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "土浦市の表玄関となる駅",
+   "en": "The Main Gateway Station to Tsuchiura",
+   "quotes": [
+    "土浦市の表玄関となる当駅は城下町の歴史を有する中心市街地の東端に位置し"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "土浦は水戸街道と霞ヶ浦水運が結びつく水陸交通の要地であり、多くの商家が軒を連ねた。土浦は常陸国では水戸に次ぐ第二の都市として繁栄した。",
+   "en": "Tsuchiura is a key transport hub where the main road to Mito and the water transport on the lake meet, and many merchant houses lined its streets. Tsuchiura prospered as the second city in the province after Mito.",
+   "quotes": [
+    "土浦は水戸街道と、霞ヶ浦水運が結びつく水陸交通の要地であり、多くの商家が軒を連ねた。",
+    "土浦は常陸国では水戸に次ぐ第二の都市として繁栄し、1786年の調査では人口3988人を数えている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "土浦駅は茨城県土浦市有明町にある、JR東日本とJR貨物の常磐線の駅である。現在はJRの単独駅である。",
+   "en": "Tsuchiura Station is a station on the Jōban Line in Ariake Town, Tsuchiura, Ibaraki Prefecture, served by JR East and JR Freight. It is now a station operated by JR alone.",
+   "quotes": [
+    "土浦駅（つちうらえき）は、茨城県土浦市有明町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。",
+    "同線は1987年（昭和62年）4月1日に廃止され、現在はJRの単独駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "予科練",
+    "reading": null,
+    "term_en": "Navy pilot trainee",
+    "ja": "海軍飛行予科練習生の通称である。",
+    "en": "Common name for the Navy Aviation Preparatory Trainees.",
+    "quotes": [
+     "海軍航空兵（海軍飛行予科練習生、通称「予科練」）の教育機関"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "科学万博",
+    "reading": null,
+    "term_en": "science expo",
+    "ja": "国際科学技術博覧会の通称である。",
+    "en": "Common name for the International Science and Technology Exposition.",
+    "quotes": [
+     "1985年（昭和60年）の国際科学技術博覧会（通称科学万博）が現在のつくば市で開催されたことにより、インフラ整備が進む。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土浦駅",
+    112167821
+   ],
+   [
+    "土浦市",
+    112044018
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "土浦市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B5%A6%E5%B8%82",
+    "revision": 112044018,
+    "revision_time": "2026-12-06T07:33:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9C%9F%E6%B5%A6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 土浦の由来",
+     "歴史 / 行政区域変遷",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q653446",
+    "chars": 2909
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "陸蒸気",
+     "text": "鉄道は「陸蒸気」と呼ばれたと説明される語である。",
+     "quotes": [
+      "鉄道は「陸蒸気」と呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

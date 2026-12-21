@@ -2,7 +2,7 @@
  "station_id": "Q988853",
  "name_ja": "伊那田島駅",
  "town": "Q1194229",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,84 @@
  "kana": {
   "name_ja": "伊那田島駅",
   "kana": "いなたじまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電気鉄道の延伸時に開設された駅",
+   "en": "Station opened during the extension of a former private railway",
+   "quotes": [
+    "1920年（大正9年）11月22日：伊那電気鉄道の上片桐 - 高遠原間延伸時に伊那田島停留場として開設。旅客駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある中川村は、1958年8月1日に片桐村と南向村が合併して発足した村である。",
+   "en": "The village where the station is, Nakagawa, was founded on 1 August 1958 when two neighboring villages merged.",
+   "quotes": [
+    "1958年（昭和33年）8月1日 - 片桐村・南向村が合併して発足し、現在に至っている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊那田島駅は、長野県上伊那郡中川村にあるJR東海飯田線の駅である。駅の南側には一面の果樹園が広がる。",
+   "en": "Ina-Tajima Station is a station on the Iida Line operated by JR Central in Nakagawa, Nagano Prefecture. Orchards stretch across the south side of the station.",
+   "quotes": [
+    "伊那田島駅（いなたじまえき）は、長野県上伊那郡中川村片桐にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "駅の南側には一面の果樹園が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那田島駅",
+    111084832
+   ],
+   [
+    "中川村",
+    112198590
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中川村",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B7%9D%E6%9D%91",
+    "revision": 112198590,
+    "revision_time": "2026-12-18T08:59:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%B7%9D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代 / 昭和時代"
+    ],
+    "qid": "Q1194229",
+    "chars": 88
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR東海",
+     "text": "JR東海は東海旅客鉄道の略称である。",
+     "quotes": [
+      "伊那田島駅（いなたじまえき）は、長野県上伊那郡中川村片桐にある、東海旅客鉄道（JR東海）飯田線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1136695",
  "name_ja": "新玉名駅",
  "town": "Q861610",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -67,5 +67,74 @@
  "kana": {
   "name_ja": "新玉名駅",
   "kana": "しんたまなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "田園地帯の一角に設けられた駅",
+   "en": "A station in farmland",
+   "quotes": [
+    "玉名市街地の北東、菊池川の右岸に広がる田園地帯の一角に駅が設けられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "玉名市は菊池川の河口港として発展してきた都市である。新玉名駅は、玉名市街地の北東に広がる田園地帯の一角に設けられた駅である。",
+   "en": "Tamana is a city that developed as a river-mouth port on the Kikuchi River. Shin-Tamana Station is a station set in a corner of the farmland that spreads northeast of the Tamana urban area.",
+   "quotes": [
+    "菊池川の河口港として発展してきた都市である。",
+    "玉名市街地の北東、菊池川の右岸に広がる田園地帯の一角に駅が設けられた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新玉名駅は熊本県玉名市にある九州新幹線の駅である。駅出入口は南口と北口に分かれている。",
+   "en": "Shin-Tamana Station is a station on the Kyushu Shinkansen in Tamana, Kumamoto Prefecture. The station exits are divided into a south exit and a north exit.",
+   "quotes": [
+    "新玉名駅（しんたまなえき）は、 熊本県玉名市玉名にある、九州旅客鉄道（JR九州）九州新幹線の駅である。",
+    "駅出入口は南口と北口に分かれているが、主たる駅前ロータリーは市街地に近い側の南口になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新玉名駅",
+    111047543
+   ],
+   [
+    "玉名市",
+    112227978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉名市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%90%8D%E5%B8%82",
+    "revision": 112227978,
+    "revision_time": "2026-12-20T13:56:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861610",
+    "chars": 1279
+   }
+  ],
+  "dropped": []
  }
 }

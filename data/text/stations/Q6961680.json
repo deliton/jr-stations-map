@@ -2,7 +2,7 @@
  "station_id": "Q6961680",
  "name_ja": "滑津駅",
  "town": "Q495821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -174,5 +174,74 @@
  "kana": {
   "name_ja": "滑津駅",
   "kana": "なめづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐久鉄道の滑津停留所として開業",
+   "en": "Opened as Namezu Stop of a Local Railway",
+   "quotes": [
+    "1916年（大正5年）6月6日：佐久鉄道の滑津停留所として開業。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "滑津駅は長野県佐久市にあり、JR東日本小海線の駅である。駅北側を滑津川が流れる。",
+   "en": "Namezu Station is in Saku, Nagano Prefecture, and is a station on the JR East Koumi Line. The Namezu River flows along the north side of the station.",
+   "quotes": [
+    "滑津駅（なめづえき）は、長野県佐久市中込にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+    "駅北側を滑津川が流れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滑津駅",
+    110949884
+   ],
+   [
+    "佐久市",
+    112198477
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐久市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B8%82",
+    "revision": 112198477,
+    "revision_time": "2026-12-18T08:51:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q495821",
+    "chars": 244
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "滑津駅は、1916年に佐久鉄道の滑津停留所として開業し、1944年に運輸営業を廃止した。1952年には小海線の駅として再度新設された。",
+     "quotes": [
+      "1944年（昭和19年）3月1日：前日限りで運輸営業を廃止。",
+      "1952年（昭和27年）3月1日：小海線中込駅 - 北中込駅間に滑津駅として再度新設。旅客のみ取り扱い。"
+     ]
+    }
+   }
+  ]
  }
 }

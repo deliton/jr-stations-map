@@ -2,7 +2,7 @@
  "station_id": "Q845041",
  "name_ja": "越生駅",
  "town": "Q783333",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -286,5 +286,72 @@
  "kana": {
   "name_ja": "越生駅",
   "kana": "おごせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八高線の開通と同時に開業した駅",
+   "en": "Station Opened with the Hachikō Line",
+   "quotes": [
+    "国有鉄道八高線 東飯能 - 当駅間開通と同時に開業。旅客・貨物の取り扱いを開始（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの越生町は、1889年に9か村が合併して成立した町である。",
+   "en": "The town of Ogose around the station was formed in 1889 when 9 villages merged.",
+   "quotes": [
+    "1889年4月1日 - 入間郡越生、上野、如意、黒岩、西和田、大谷、鹿下、成瀬村、比企郡古池村の9か村が合併、入間郡越生町が成立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "越生駅は埼玉県入間郡越生町にあり、JR八高線と東武越生線が乗り入れる接続駅である。",
+   "en": "Ogose Station is in Ogose, Saitama Prefecture, and is a connecting station where the JR Hachikō Line and a private railway line run through.",
+   "quotes": [
+    "越生駅（おごせえき）は、埼玉県入間郡越生町大字越生にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅である。",
+    "JR東日本の八高線と、当駅を終点とする東武鉄道の越生線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越生駅",
+    111922180
+   ],
+   [
+    "越生町",
+    111600823
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "越生町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E7%94%9F%E7%94%BA",
+    "revision": 111600823,
+    "revision_time": "2026-11-01T09:29:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%8A%E7%94%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町名の由来"
+    ],
+    "qid": "Q783333",
+    "chars": 299
+   }
+  ],
+  "dropped": []
  }
 }

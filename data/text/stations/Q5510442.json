@@ -2,7 +2,7 @@
  "station_id": "Q5510442",
  "name_ja": "双葉駅",
  "town": "Q1023949",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -349,5 +349,97 @@
  "kana": {
   "name_ja": "双葉駅",
   "kana": "ふたばえき"
+ },
+ "story": {
+  "title": {
+   "ja": "長塚村から双葉町へ至る駅の歴史",
+   "en": null,
+   "quotes": [
+    "開業当初は双葉郡長塚村に属し、長塚駅を称した。",
+    "長塚村は1951年（昭和26年）に新山町と合併して標葉町となり、さらに標葉町は双葉郡から名前を取って1956年（昭和31年）に双葉町に改称された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "双葉町域は標葉氏、続いて相馬氏の統治下に置かれた地域である。江戸時代の相馬中村藩政下では浜街道の宿場町であった。",
+   "en": "The Futaba Town area was ruled first by the Shinaba clan and then by the Soma clan. In the Edo period, under the Soma Nakamura domain, it was a post town on the Hama Highway.",
+   "quotes": [
+    "平安時代末期の保元年間（1156–1159年）になると、請戸城を本拠地とする標葉隆義（海道小太郎成衡（清原成衡）の四男と伝わる）の統治下に入り、これ以後、現在の双葉町は標葉郡を領土とする標葉氏の統治下に置かれた。",
+    "標葉氏が相馬氏に滅ぼされて以後の室町時代後半から戊辰戦争終結後の版籍奉還まで、現在の双葉町域は相馬氏の統治下に置かれた。",
+    "江戸時代の相馬中村藩政下では、浜街道の宿場町（長塚宿・新山宿）であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "双葉町にある、東日本旅客鉄道（JR東日本）常磐線の駅である。2020年3月14日に新駅舎（橋上駅舎）および自由通路の供用が始まった。",
+   "en": "This is a station of the Jōban Line, operated by JR East, in Futaba Town. On March 14, 2020, the new station building (elevated station building) and the free passage began service.",
+   "quotes": [
+    "双葉駅（ふたばえき）は、福島県双葉郡双葉町大字長塚字町西にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "3月14日：富岡駅 - 浪江駅間の運転再開に伴い、営業を再開。東京近郊区間に編入される。ICカード「Suica」の利用が可能となる。新駅舎（橋上駅舎）および自由通路の供用を開始。「Smart Station for EXPRESS」導入に伴い無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "3月14日：富岡駅 - 浪江駅間の運転再開に伴い、営業を再開。東京近郊区間に編入される。ICカード「Suica」の利用が可能となる。新駅舎（橋上駅舎）および自由通路の供用を開始。「Smart Station for EXPRESS」導入に伴い無人化。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "双葉駅",
+    111835289
+   ],
+   [
+    "双葉町",
+    112197536
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "双葉町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%8C%E8%91%89%E7%94%BA",
+    "revision": 112197536,
+    "revision_time": "2026-12-18T07:46:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%8C%E8%91%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 標葉氏統治時代",
+     "歴史 / 相馬氏統治時代",
+     "歴史 / 戊辰戦争勃発から第二次世界大戦終結まで",
+     "歴史 / 第二次世界大戦終結から東日本大震災及び福島第一原子力発電所事故発生まで"
+    ],
+    "qid": "Q1023949",
+    "chars": 6125
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "長塚村",
+     "en": "Osatsuka Village"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "History of the station from Osatsuka Village to Futaba Town"
+   }
+  ]
  }
 }

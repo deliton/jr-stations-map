@@ -2,7 +2,7 @@
  "station_id": "Q6543357",
  "name_ja": "大久喜駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,5 +140,80 @@
  "kana": {
   "name_ja": "大久喜駅",
   "kana": "おおくきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "大久喜駅は青森県八戸市にあり、東日本旅客鉄道八戸線の駅である。駅の周辺には種差海岸、八戸市立南浜中学校、八戸市立大久喜小学校、厳島神社がある。",
+   "en": "Ōkuki Station is in Hachinohe, Aomori Prefecture, and is a station on the Hachinohe Line of JR East. Near the station are Tanesashi-Kaigan, a city-run junior high school, a city-run elementary school, and a shrine.",
+   "quotes": [
+    "大久喜駅（おおくきえき）は、青森県八戸市大字鮫町字大久喜にある、東日本旅客鉄道（JR東日本）八戸線の駅。",
+    "種差海岸\n八戸市立南浜中学校\n八戸市立大久喜小学校\n厳島神社"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大久喜駅",
+    110604721
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "八戸藩と八戸市の近代",
+     "quotes": [
+      "1871年（明治4年）、八戸藩は八戸県を経て、弘前県など5県と合併し青森県となる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大久喜駅の周辺は、八戸市域の歴史の中で八戸藩と八戸市の近代化の流れに関わってきた地域である。",
+     "quotes": [
+      "明治4年（1871年）、八戸藩は八戸県を経て、弘前県など5県と合併し青森県となる。"
+     ]
+    }
+   }
+  ]
  }
 }

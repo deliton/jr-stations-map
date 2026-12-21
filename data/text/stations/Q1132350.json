@@ -2,7 +2,7 @@
  "station_id": "Q1132350",
  "name_ja": "相生駅",
  "town": "Q406318",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -361,5 +361,93 @@
  "kana": {
   "name_ja": "相生駅",
   "kana": "あいおいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "那波駅から相生駅への改称",
+   "en": null,
+   "quotes": [
+    "1890年（明治23年）7月10日：山陽鉄道竜野駅 - 有年駅間の開通と同時に、那波駅（なばえき）として開業。",
+    "1942年（昭和17年）10月1日：市制施行により相生市が発足したことに伴い、駅名を相生駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅は1890年に那波駅として開業した。1951年12月12日には、当駅を起点とする赤穂線が播州赤穂駅まで開業し、接続駅となる。",
+   "en": null,
+   "quotes": [
+    "1890年（明治23年）7月10日：山陽鉄道竜野駅 - 有年駅間の開通と同時に、那波駅（なばえき）として開業。",
+    "12月12日：当駅を起点とする赤穂線が播州赤穂駅まで開業、接続駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "相生駅は、兵庫県相生市にあるJR西日本の駅である。駅の周りは谷間のため、住宅や商店が密集している。",
+   "en": "Aioi Station is a JR West station in Aioi, Hyōgo Prefecture. Because the area around the station is in a valley, houses and shops are densely packed.",
+   "quotes": [
+    "相生駅（あいおいえき）は、兵庫県相生市本郷町にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "周辺は谷間のため、住宅や商店が密集している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "相生駅 (兵庫県)",
+    112128976
+   ],
+   [
+    "相生市",
+    112203890
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "相生市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E7%94%9F%E5%B8%82",
+    "revision": 112203890,
+    "revision_time": "2026-12-18T16:56:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%B8%E7%94%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q406318",
+    "chars": 1366
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "那波駅",
+     "en": "Nabae Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Renamed from Nabae Station to Aioi Station"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "This station opened in 1890 as Nabae Station. On December 12, 1951, the Akō Line, which starts from this station, opened to Banshū-Akō Station and this station became a connecting station."
+   }
+  ]
  }
 }

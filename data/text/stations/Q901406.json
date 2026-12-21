@@ -2,7 +2,7 @@
  "station_id": "Q901406",
  "name_ja": "名寄駅",
  "town": "Q820725",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -537,5 +537,91 @@
  "kana": {
   "name_ja": "名寄駅",
   "kana": "なよろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "名寄市の中心駅としての歴史",
+   "en": "History as a central station in Nayoro",
+   "quotes": [
+    "名寄市の中心駅であり、1903年（明治36年）9月に旭川方面から伸びる天塩線（宗谷本線の前身）の終着駅として開業し、8年後の1911年（明治44年）11月に路線が恩根内駅まで延伸し、途中駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "名寄市付近は縄文時代からヒトが居住してきた地域であったと考えられており、アイヌ民族も居住してきた地域である。1903年には旭川からの鉄道が開通した。",
+   "en": "The Nayoro area is considered to have been inhabited since the Jomon period, and the Ainu people have also lived there. In 1903, a railway from Asahikawa opened.",
+   "quotes": [
+    "名寄市付近は縄文時代からヒトが居住してきた地域であったと考えられている。",
+    "アイヌ民族が居住してきた地域でもあり、精霊コロポックルの民俗伝承が残る地域である。",
+    "1903年（明治36年） - 旭川からの鉄道（現在の宗谷本線）が開通。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北海道名寄市にあるJR北海道・JR貨物の宗谷本線の駅である。現在は宗谷本線のみの途中駅であるが、全列車が停車する主要駅である。",
+   "en": "This is a station on the Sōya Main Line in Nayoro, Hokkaido, operated by JR Hokkaido and JR Freight. Currently it is an intermediate station on the Sōya Main Line alone, but it is a major station where all trains stop.",
+   "quotes": [
+    "北海道名寄市東1条南6丁目にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）宗谷本線の駅である。",
+    "宗谷本線のみの途中駅となった現在でも、全列車が停車する主要駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ナイオㇿプトゥ",
+    "reading": null,
+    "term_en": "Ainu name for a river confluence",
+    "ja": "ナイオㇿプトゥは、アイヌ語で現在の名寄川と天塩川の合流点を指していた名と考えられる語である。",
+    "en": "This is thought to be an Ainu word that referred to the place where two rivers meet.",
+    "quotes": [
+     "アイヌ語で現在の名寄川と天塩川の合流点を指していた名と考えられる「ナイオㇿプトゥ（nay-or-putu）」（川・の所・の口）に由来するとされる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1927,
+   "quote": "1927年（昭和2年）11月1日：2代目の現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "名寄駅",
+    111027895
+   ],
+   [
+    "名寄市",
+    112163999
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名寄市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%AF%84%E5%B8%82",
+    "revision": 112163999,
+    "revision_time": "2026-12-15T16:03:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%AF%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q820725",
+    "chars": 1186
+   }
+  ],
+  "dropped": []
  }
 }

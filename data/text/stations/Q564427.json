@@ -2,7 +2,7 @@
  "station_id": "Q564427",
  "name_ja": "茂原駅",
  "town": "Q502486",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -353,5 +353,123 @@
  "kana": {
   "name_ja": "茂原駅",
   "kana": "もばらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "茂原駅の周辺は、房総鉄道の開業後に庁南茂原間人車軌道や南総鉄道との接続駅となった地域である。1907年に房総鉄道が買収されて帝国鉄道庁の駅となり、1939年に南総鉄道が廃止されて再び単独駅となった。",
+   "en": null,
+   "quotes": [
+    "1907年（明治40年）9月1日：房総鉄道が買収され、帝国鉄道庁の駅となる。",
+    "1909年（明治42年）：庁南茂原間人車軌道が開通、接続駅となる。",
+    "1930年（昭和5年）8月1日：南総鉄道が開通、接続駅となる。",
+    "1939年（昭和14年）3月1日：南総鉄道が廃止され、再び単独駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "茂原駅は千葉県茂原市にあり、東日本旅客鉄道（JR東日本）外房線の駅である。駅の周辺は茂原市の中心部に位置し、駅前広場が整備されている。",
+   "en": "Mobara Station is in Mobara, Chiba Prefecture, and is a station on the JR East Sotobō Line. The area around the station is in the center of Mobara, and a station plaza has been developed.",
+   "quotes": [
+    "茂原駅（もばらえき）は、千葉県茂原市町保（まちぼ）にある、東日本旅客鉄道（JR東日本）外房線の駅である。",
+    "茂原市の中心部に位置する。駅前広場が整備され、南口駅前には南総サンヴェルプラザ（複合商業施設）や三越茂原などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "茂原竜巻",
+    "reading": null,
+    "term_en": "Mobara tornado",
+    "ja": "茂原竜巻は、1990年12月11日に茂原市で発生した竜巻である。",
+    "en": "The Mobara tornado is a tornado that occurred in Mobara on December 11, 1990.",
+    "quotes": [
+     "1990年（平成2年）12月11日 - 茂原市高師地区、萩原町地区、上林地区、長尾地区で竜巻が発生（茂原竜巻）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1987,
+   "quote": "12月10日：島式2面4線となり、下り3・4番線使用開始。および、高架駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "茂原駅",
+    111924333
+   ],
+   [
+    "茂原市",
+    111847698
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "茂原市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8C%82%E5%8E%9F%E5%B8%82",
+    "revision": 111847698,
+    "revision_time": "2026-11-21T08:05:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8C%82%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表"
+    ],
+    "qid": "Q502486",
+    "chars": 961
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業から高架化までの歴史",
+     "quotes": [
+      "1897年（明治30年）4月17日：房総鉄道大網 - 一ノ宮（現在の上総一ノ宮）間の開通時に駅開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "みどりの窓口は、駅で切符の販売などを行う窓口である。",
+     "quotes": [
+      "1973年（昭和48年）4月：みどりの窓口の営業を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "Suica",
+     "text": "Suicaは、ICカードの名称である。",
+     "quotes": [
+      "2001年（平成13年）11月18日：千葉方面においてICカード「Suica」の利用が可能となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Around Mobara Station, the area became a junction with a human-powered tramway and another railway company's line after the Bōsō Railway opened. In 1907 the Bōsō Railway was bought, and the station became a station of the Imperial Railways Agency. In 1939 the other railway company was abolished, and the station became a standalone station again."
+   }
+  ]
  }
 }

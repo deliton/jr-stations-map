@@ -2,7 +2,7 @@
  "station_id": "Q6862962",
  "name_ja": "南酒出駅",
  "town": "Q633647",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,77 @@
  "kana": {
   "name_ja": "南酒出駅",
   "kana": "みなみさかいでえき"
+ },
+ "story": {
+  "title": {
+   "ja": "常陸酒出駅として開業し南酒出駅に改称",
+   "en": "Opened as Hitachi Sakaide Station and renamed Minami-Sakaide Station",
+   "quotes": [
+    "1935年（昭和10年）9月1日：国有鉄道の常陸酒出駅（ひたちさかいでえき）として開業。旅客のみ取扱い。",
+    "1953年（昭和28年）2月1日：営業再開。同時に南酒出駅に改称。気動車の旅客のみを取り扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある那珂市では、1897年に太田鉄道（現在の水郡線）が開業した。1955年には那珂郡の菅谷町・神崎村などが新設合併して那珂町となった。",
+   "en": "The station is in Naka, where in 1897 a railway company, a predecessor of the Suigun Line, opened a line. In 1955 Sugaya Town and other villages merged to form Naka Town.",
+   "quotes": [
+    "1897年（明治30年）11月16日 - 太田鉄道（現在の水郡線）が開業。",
+    "1955年（昭和30年）3月31日 - 那珂郡菅谷町・神崎村・木崎村・五台村・戸多村・額田村・芳野村が新設合併して那珂町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南酒出駅",
+    109653092
+   ],
+   [
+    "那珂市",
+    112044582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那珂市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E7%8F%82%E5%B8%82",
+    "revision": 112044582,
+    "revision_time": "2026-12-06T08:24:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E7%8F%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q633647",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "南酒出駅は茨城県那珂市にある、JR東日本水郡線（常陸太田支線）の駅である。駅周辺には国道349号、木内酒造酒出センター、南酒出城跡がある。",
+     "quotes": [
+      "南酒出駅（みなみさかいでえき）は、茨城県那珂市南酒出字船岡久保にある、東日本旅客鉄道（JR東日本）水郡線（常陸太田支線）の駅である。",
+      "国道349号",
+      "木内酒造酒出センター",
+      "南酒出城跡"
+     ]
+    }
+   }
+  ]
  }
 }

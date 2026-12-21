@@ -2,7 +2,7 @@
  "station_id": "Q5360687",
  "name_ja": "南小倉駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,93 @@
  "kana": {
   "name_ja": "南小倉駅",
   "kana": "みなみこくらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "南小倉駅は1941年に山田弾薬庫への専用線の分岐点に新設された信号場が前身である。その後1943年に旅客取扱いを始めた。",
+   "en": "Minami-Kokura Station was preceded by a signal station newly built in 1941 at the junction of a dedicated line to an ammunition depot. It began handling passengers in 1943.",
+   "quotes": [
+    "元々は1941年（昭和16年）に山田弾薬庫（現・山田緑地）への専用線を敷設した際、その分岐点に新設された信号場が当駅の前身である。",
+    "1943年（昭和18年）10月1日：南小倉駅に昇格、旅客取扱開始、但し定期券利用の乗降客のみ扱った。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南小倉駅は福岡県北九州市小倉北区にあるJR九州の日豊本線の駅である。城野駅から日豊本線に乗り入れる日田彦山線列車も利用可能である。付近には大学や高等学校が多く、朝夕は通勤者や通学者が多い。",
+   "en": "Minami-Kokura Station is a station on the Nippō Main Line operated by JR Kyushu, in Kitakyūshū, Fukuoka Prefecture. Trains of the Hitahikosan Line, which run onto the Nippō Main Line from Jōno Station, can also be used. There are many universities and high schools nearby, so there are many commuters and students in the mornings and evenings.",
+   "quotes": [
+    "南小倉駅（みなみこくらえき）は、福岡県北九州市小倉北区木町三丁目にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "城野駅から日豊本線に乗入れる日田彦山線列車も利用可能。",
+    "付近には大学や高等学校が多く存在するため、朝夕は通勤者や通学者が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南小倉駅",
+    111195806
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道省の信号場から始まる駅の歴史",
+     "quotes": [
+      "元々は1941年（昭和16年）に山田弾薬庫（現・山田緑地）への専用線を敷設した際、その分岐点に新設された信号場が当駅の前身である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場とは、山田弾薬庫への専用線を敷設した際にその分岐点に新設された施設である。",
+     "quotes": [
+      "その分岐点に新設された信号場が当駅の前身である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -296,7 +296,7 @@
  ],
  "about": {
   "ja": "新琴似駅は、北海道札幌市北区にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。札沼線は桑園駅から当駅までが高架区間となる。",
-  "en": null,
+  "en": "Shin-Kotoni Station is a station on the Sasshō Line of JR Hokkaido (also known as the university-city line) in Kita Ward, Sapporo, Hokkaido. On the Sasshō Line, the section from Sōen Station to this station is elevated.",
   "quotes": [
    "新琴似駅（しんことにえき）は、北海道札幌市北区新琴似8条1丁目にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
    "札沼線は桑園駅から当駅までが高架区間、次の太平駅から終点の北海道医療大学駅まで地上区間となる。"
@@ -425,5 +425,125 @@
    "item": "Shin-Kotoni Station is a station on the Sasshō Line (the University Town Line) operated by JR Hokkaido in Kita Ward, Sapporo, Hokkaido. The Sasshō Line is elevated from Sōen Station to this station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新琴似駅",
+  "kana": "しんことにえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "新琴似は屯田兵の入植によって開かれた地域である。駅の西口周辺は新琴似兵村の中心であった。",
+   "en": "Shin-Kotoni developed through the settlement of soldier-settlers. The area around the station's west exit was the center of the former Shin-Kotoni soldier settlement village.",
+   "quotes": [
+    "1887年（明治20年）5月20日：屯田兵が入植。「新琴似」と呼ばれるようになる",
+    "西口はかつての新琴似兵村の中心であり、西5丁目樽川通沿いを中心に体育館や図書館等の公共施設が立ち並び、商業施設が集積する麻生地区とは別の拠点を形成している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は2000年（平成12年）3月11日に完成した新駅舎である。札沼線（学園都市線）の列車が発着し、駅の周辺には大小のマンションが集積している。",
+   "en": "The station building is a new one, completed on March 11, 2000. Trains of the Sasshō Line (the university-town line) arrive and depart here, and large and small condominiums are concentrated around the station.",
+   "quotes": [
+    "2000年（平成12年）\n3月11日：新駅舎完成。",
+    "複線電化完成後、駅周辺には大小のマンションが集積し、地下鉄とは競合しない利用者層が目立ち出している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鉄北線",
+    "reading": null,
+    "term_en": "",
+    "ja": "鉄北線は札幌市電の路線で、かつて駅東南約300mに設置されていた新琴似駅前停留場が終点であった。",
+    "en": "The Sapporo streetcar line had its terminus at a stop in front of Shin-Kotoni Station, about 300 m southeast of the station.",
+    "quotes": [
+     "かつて駅東南約300mに設置されていた札幌市電鉄北線（てつほくせん）の終点であった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新琴似駅",
+    112234887
+   ],
+   [
+    "新琴似",
+    111370647
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新琴似",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%90%B4%E4%BC%BC",
+    "revision": 111370647,
+    "revision_time": "2026-10-13T04:32:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E7%90%B4%E4%BC%BC&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q17217396",
+    "chars": 663
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新琴似兵村から麻生へ",
+     "quotes": [
+      "当時新琴似の住民自治を行っていた「新琴似兵村部落会」が旭川建設事務所宛てに停車場設置請願を起こしたことに始まる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、営業事務を外部の会社に委託する駅のことである。",
+     "quotes": [
+      "営業事務は日本交通観光社に委託する業務委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "札沼線",
+     "text": "札沼線は、桑園駅から北海道医療大学駅までを結ぶJR北海道の路線である。",
+     "quotes": [
+      "札沼線は桑園駅から当駅までが高架区間、次の太平駅から終点の北海道医療大学駅まで地上区間となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "year not in quote",
+    "item": {
+     "year": 2000,
+     "quote": "2000年（平成12年）3月11日：新駅舎完成。札沼線（学園都市線）のうち、当駅を含む八軒駅 - 太平駅間に現下り線が増設され複線化。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

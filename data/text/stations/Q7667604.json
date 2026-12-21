@@ -2,7 +2,7 @@
  "station_id": "Q7667604",
  "name_ja": "相馬駅",
  "town": "Q696456",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -365,5 +365,87 @@
  "kana": {
   "name_ja": "相馬駅",
   "kana": "そうまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "相馬市は1611年以降、相馬中村藩の城下町として発展した。",
+   "en": "Sōma-shi has developed as a castle town of a feudal domain since 1611.",
+   "quotes": [
+    "以後、相馬中村藩の城下町として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "相馬駅は福島県相馬市にある、JR東日本常磐線の駅である。駅周辺にはタクシーの待ち合い広場がある。",
+   "en": "Sōma Station is a station on the JR East Jōban Line in Sōma-shi, Fukushima Prefecture. There is a taxi waiting plaza around the station.",
+   "quotes": [
+    "相馬駅（そうまえき）は、福島県相馬市中村字曲田（まがた）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "タクシーの待ち合い広場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "中村開府",
+    "reading": null,
+    "term_en": "Establishment of the Nakamura seat",
+    "ja": "中村開府は、相馬利胤が居城を小高城から相馬中村城に移したことを指す。",
+    "en": "Establishment of the Nakamura seat refers to the lord of the domain moving his residence from Odaka Castle to the new castle.",
+    "quotes": [
+     "相馬利胤が居城を小高城から相馬中村城に移す（中村開府）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "相馬駅",
+    111938678
+   ],
+   [
+    "相馬市",
+    112197218
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "相馬市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E9%A6%AC%E5%B8%82",
+    "revision": 112197218,
+    "revision_time": "2026-12-18T07:25:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%B8%E9%A6%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市制施行前",
+     "歴史 / 市制施行後"
+    ],
+    "qid": "Q696456",
+    "chars": 2505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中村駅から相馬駅への改称",
+     "quotes": [
+      "1961年（昭和36年）3月20日：相馬駅に改称。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

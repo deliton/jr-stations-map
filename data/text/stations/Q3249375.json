@@ -2,7 +2,7 @@
  "station_id": "Q3249375",
  "name_ja": "仁井田駅",
  "town": "Q1156035",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -138,5 +138,96 @@
  "kana": {
   "name_ja": "仁井田駅",
   "kana": "にいだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "仁井田駅がある四万十町は、2006年に高岡郡窪川町と幡多郡大正町・十和村が合併して発足した町である。",
+   "en": "Shimanto Town, home to Niida Station, was formed in 2006 when Kubokawa Town, Taishō Town and others merged.",
+   "quotes": [
+    "2006年（平成18年）3月20日 - 高岡郡窪川町と幡多郡大正町・十和村が合併して発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "仁井田駅は、高知県四万十町にあるJR四国土讃線の駅である。",
+   "en": "Niida Station is a station on the Dosan Line of JR Shikoku in Shimanto, Kōchi Prefecture.",
+   "quotes": [
+    "仁井田駅（にいだえき）は、高知県高岡郡四万十町仁井田にある、四国旅客鉄道（JR四国）土讃線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "（土）仁井田",
+    "reading": null,
+    "term_en": "Niida (Dosan Line)",
+    "ja": "烏山線の仁井田駅と区別するため、切符に印字される表記である。",
+    "en": "Printed on tickets to distinguish it from Niida Station on the Karasuyama Line.",
+    "quotes": [
+     "烏山線の仁井田（にいた）駅と区別するため、切符には「（土）仁井田」と印字される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "仁井田駅 (高知県)",
+    110693558
+   ],
+   [
+    "四万十町",
+    112226086
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四万十町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA",
+    "revision": 112226086,
+    "revision_time": "2026-12-20T11:07:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E4%B8%87%E5%8D%81%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 災害",
+     "文化財 / 四万十川流域の文化的景観 / 歴史"
+    ],
+    "qid": "Q1156035",
+    "chars": 766
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仁井田駅の開設とJR四国への移行",
+     "quotes": [
+      "1951年（昭和26年）11月12日：日本国有鉄道の駅として開設。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR四国の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "仁井田",
+     "en": "Niida"
+    }
+   }
+  ]
  }
 }

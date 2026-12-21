@@ -2,7 +2,7 @@
  "station_id": "Q11520740",
  "name_ja": "本竜野駅",
  "town": "Q877190",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,5 +304,96 @@
  "kana": {
   "name_ja": "本竜野駅",
   "kana": "ほんたつのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝と龍野藩の城下町",
+   "en": null,
+   "quotes": [
+    "龍野の地は揖保川沿いに出雲街道が通る交通の要衝で、中世には赤松氏の本拠地である城山城があった。",
+    "池田利隆の死に伴いこの地に本多政朝が入封、龍野藩が立藩して城下町が形成された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "龍野は揖保川沿いに出雲街道が通る交通の要衝で、本多政朝が入封して龍野藩が立藩し城下町が形成された。",
+   "en": "Tatsuno is a transport hub on an old highway that runs along a river, and a castle town that formed when a feudal lord took up residence and the Tatsuno Domain was established.",
+   "quotes": [
+    "龍野の地は揖保川沿いに出雲街道が通る交通の要衝で、中世には赤松氏の本拠地である城山城があった。",
+    "池田利隆の死に伴いこの地に本多政朝が入封、龍野藩が立藩して城下町が形成された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "本竜野駅は兵庫県たつの市にあるJR西日本姫新線の駅である。たつの市の代表駅である。",
+   "en": null,
+   "quotes": [
+    "本竜野駅（ほんたつのえき）は、兵庫県たつの市龍野町中村にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
+    "たつの市の代表駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）3月13日：2代目橋上駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本竜野駅",
+    112200989
+   ],
+   [
+    "たつの市",
+    112203954
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "たつの市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82",
+    "revision": 112203954,
+    "revision_time": "2026-12-18T17:06:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / たつの市誕生前"
+    ],
+    "qid": "Q877190",
+    "chars": 812
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "市",
+     "en": "shi"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Transport Hub and Castle Town of Tatsuno Domain"
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Hon-Tatsuno Station is a JR West station on the Kishin Line in Tatsuno, Hyōgo Prefecture. It is Tatsuno's flagship station."
+   }
+  ]
  }
 }

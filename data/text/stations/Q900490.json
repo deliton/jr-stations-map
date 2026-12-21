@@ -2,7 +2,7 @@
  "station_id": "Q900490",
  "name_ja": "厚床駅",
  "town": "Q502205",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -377,5 +377,97 @@
  "kana": {
   "name_ja": "厚床駅",
   "kana": "あっとこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "根室支庁で初の鉄道駅",
+   "en": "First railway station in Nemuro Subprefecture",
+   "quotes": [
+    "根室支庁（当時）で初の鉄道駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "厚床駅は1919年（大正8年）に開業し、根室支庁で初の鉄道駅となる。1920年（大正9年）には西和田駅までの延伸に伴い途中駅となり、かつては標津線の分岐駅であった。",
+   "en": "Attoko Station opened in 1919 (Taishō 8) and became the first railway station in Nemuro Subprefecture. In 1920 (Taishō 9), with the extension to Nishi-Wada Station, it became an intermediate station and was once a junction for a former local line.",
+   "quotes": [
+    "1919年（大正8年）11月25日：鉄道院釧路本線（→根室本線）厚岸駅 - 当駅駅間延伸に伴い開業。根室支庁（当時）で初の鉄道駅となる。釧路機関庫厚床駐泊所設置。",
+    "1920年（大正9年）11月10日：当駅 - 西和田駅間延伸開業に伴い、途中駅となる。",
+    "かつては標津線（厚床支線）の分岐駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "厚床駅は北海道根室市厚床にある北海道旅客鉄道根室本線（花咲線）の駅である。現在の駅舎（3代目）は1989年（平成元年）に完成し、駅前には厚床市街地が広がる。",
+   "en": "Attoko Station is a station on the JR Hokkaido Nemuro Main Line in Attoko, Nemuro City, Hokkaido, on a line that has a local nickname. The current station building, the third, was completed in 1989 (Heisei 1), and the Attoko built-up area spreads out in front of the station.",
+   "quotes": [
+    "北海道根室市厚床にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。",
+    "1989年（平成元年）",
+    "11月2日：現在の駅舎（3代目）・バス待合所、駅前広場のオープンセレモニー挙行。",
+    "厚床市街地が広がる。しかし、廃屋が多く駅前は寂しい。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "厚床駅",
+    111297340
+   ],
+   [
+    "根室市",
+    112164010
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "根室市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%AE%A4%E5%B8%82",
+    "revision": 112164010,
+    "revision_time": "2026-12-15T16:04:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%B9%E5%AE%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 有史来",
+     "歴史 / 年表（明治以後）"
+    ],
+    "qid": "Q502205",
+    "chars": 1874
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "根室支庁",
+     "text": "根室支庁は東北海道の行政を統括する役目を持っていた官庁である。",
+     "quotes": [
+      "これら官庁は東北海道の行政を統括する役目を持っていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "11月2日：現在の駅舎（3代目）・バス待合所、駅前広場のオープンセレモニー挙行。"
+    }
+   }
+  ]
  }
 }

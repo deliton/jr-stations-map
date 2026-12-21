@@ -2,7 +2,7 @@
  "station_id": "Q7499126",
  "name_ja": "酒々井駅",
  "town": "Q782157",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -254,5 +254,101 @@
  "kana": {
   "name_ja": "酒々井駅",
   "kana": "しすいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千葉氏の本拠地からベッドタウンへ",
+   "en": null,
+   "quotes": [
+    "室町時代から戦国時代には千葉氏の本拠地、本佐倉城が存在し、北総地域の政治的中心地であり、また印旛沼の水運を利用した水上交通管制の要衝でもあった。",
+    "現在では主として千葉・成田方面に対するベッドタウンとなっている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、室町時代から戦国時代には千葉氏の本拠地、本佐倉城が存在した地域である。江戸時代には成田山詣や芝山仁王尊詣の宿場町として栄えた。",
+   "en": "The area around the station is where the Chiba clan's home base, a castle, stood from the Muromachi period to the Sengoku period. In the Edo period it prospered as a post town for pilgrims visiting temples.",
+   "quotes": [
+    "室町時代から戦国時代には千葉氏の本拠地、本佐倉城が存在し、北総地域の政治的中心地であり、また印旛沼の水運を利用した水上交通管制の要衝でもあった。",
+    "江戸時代に入ると土井利勝の佐倉城築城に伴う本佐倉城廃城により、政治的意義は失われたが、徳川家康が整備をし、成田山詣や芝山仁王尊詣の宿場町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "酒々井駅は千葉県印旛郡酒々井町にある、東日本旅客鉄道（JR東日本）成田線の駅である。駅西口に酒々井町中央台団地、駅東口に東しすい住宅団地が広がり、ベッドタウン化が進んでいる。",
+   "en": "Shisui Station is a station on the Narita Line operated by JR East, located in Shisui, Chiba Prefecture. The Shuchudai housing estate spreads out at the west exit, and an east-side housing estate spreads out at the east exit, and the area is becoming a bedroom town.",
+   "quotes": [
+    "酒々井駅（しすいえき）は、千葉県印旛郡酒々井町酒々井にある、東日本旅客鉄道（JR東日本）成田線の駅である。",
+    "駅西口に「酒々井町中央台団地」（造成主体・酒々井町）、駅東口に「東しすい住宅団地」（造成主体・東急建設、昭苑都市開発）が広がっており、ベッドタウン化が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "酒々井駅",
+    111923817
+   ],
+   [
+    "酒々井町",
+    111963967
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒々井町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E3%80%85%E4%BA%95%E7%94%BA",
+    "revision": 111963967,
+    "revision_time": "2026-11-30T07:21:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E3%80%85%E4%BA%95%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q782157",
+    "chars": 1483
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "野馬会所",
+     "text": "野馬会所は、馬を扱う幕府直轄の施設で、馬市場とも呼ばれた。",
+     "quotes": [
+      "当時の陸上交通手段である馬を扱う幕府直轄の野馬会所（馬市場）が存在し、水上交通の便も手伝い物資の集散地となった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "1989年（平成元年）：現在の橋上駅舎になると同時に有人駅となり、みどりの窓口も設置。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Chiba Clan Base to Bedroom Town"
+   }
+  ]
  }
 }

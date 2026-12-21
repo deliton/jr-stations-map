@@ -2,7 +2,7 @@
  "station_id": "Q5367252",
  "name_ja": "波多江駅",
  "town": "Q1011145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,5 +276,94 @@
  "kana": {
   "name_ja": "波多江駅",
   "kana": "はたええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "この地域は1931年に前原町・波多江村・加布里村が新設合併し、前原町として発足した地域である。",
+   "en": "In 1931, Hatae Village, Kafuri Village and another town were newly merged to form a new town, and this area was formed from that merger.",
+   "quotes": [
+    "1931年4月1日 - 前原町・波多江村・加布里村が新設合併し、改めて前原町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "波多江駅は福岡県糸島市にあるJR九州筑肥線の駅である。駅には新しい南北自由通路と南口エレベーターが使われている。",
+   "en": "Hatae Station is a station on the Chikuhi Line of JR Kyushu in Itoshima, Fukuoka Prefecture. The station has a new north-south free passage and a south exit elevator in use.",
+   "quotes": [
+    "波多江駅（はたええき）は、福岡県糸島市波多江駅北四丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "10月28日：新しい南北自由通路及び南口エレベーターの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新設合併",
+    "reading": null,
+    "term_en": "consolidation merger",
+    "ja": "対等合併の方式で、発足時に旧市町を廃止して新しい市町を作る合併である。",
+    "en": "A merger in which equal municipalities combine, abolishing the former cities or towns at formation and creating a new one.",
+    "quotes": [
+     "合併の方式は、周辺部となる旧2町に配慮し「新設合併」（対等合併、発足時に旧3市町を廃止）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2010,
+   "quote": "2月28日：4代目駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "波多江駅",
+    111106467
+   ],
+   [
+    "糸島市",
+    112226274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B3%B6%E5%B8%82",
+    "revision": 112226274,
+    "revision_time": "2026-12-20T11:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 合併までの経緯"
+    ],
+    "qid": "Q1011145",
+    "chars": 2379
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北九州鉄道の駅から筑肥線の駅へ",
+     "quotes": [
+      "1937年（昭和12年）10月1日：鉄道省に買収され国有化、筑肥線の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

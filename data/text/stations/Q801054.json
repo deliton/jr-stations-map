@@ -2,7 +2,7 @@
  "station_id": "Q801054",
  "name_ja": "鴻巣駅",
  "town": "Q734541",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -294,5 +294,90 @@
  "kana": {
   "name_ja": "鴻巣駅",
   "kana": "こうのすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中山道の宿場町となった鴻巣",
+   "en": null,
+   "quotes": [
+    "1602年（慶長7年）に宿駅整備に伴い、中山道の宿場・鴻巣宿がこの地（市宿新田）に移転したのち宿場町となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "1602年（慶長7年）に中山道の宿場・鴻巣宿がこの地に移転し、宿場町となった。1883年（明治16年）7月28日に日本鉄道の駅として開業した。",
+   "en": "In 1602, the post station of a historic highway moved to this area, and it became a post town. On July 28, 1883, the station opened as a stop on the line of a former private railway company.",
+   "quotes": [
+    "1602年（慶長7年）に宿駅整備に伴い、中山道の宿場・鴻巣宿がこの地（市宿新田）に移転したのち宿場町となった。",
+    "1883年（明治16年）7月28日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鴻巣駅は埼玉県鴻巣市にある東日本旅客鉄道高崎線の駅である。上野駅発着系統、湘南新宿ライン、上野東京ラインが停車する。",
+   "en": "Kōnosu Station is in Kōnosu City, Saitama Prefecture, on the JR East Takasaki Line. Services running to and from Ueno Station, the Shōnan-Shinjuku Line, and the through line linking Ueno and Tokyo stop here.",
+   "quotes": [
+    "鴻巣駅（こうのすえき）は、埼玉県鴻巣市本町一丁目にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "上野駅発着系統と、新宿駅経由で東海道線に直通する湘南新宿ライン、上野駅・東京駅経由で東海道線に直通する上野東京ラインが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鴻巣駅",
+    110877147
+   ],
+   [
+    "鴻巣市",
+    112189489
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鴻巣市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B4%BB%E5%B7%A3%E5%B8%82",
+    "revision": 112189489,
+    "revision_time": "2026-12-17T15:14:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B4%BB%E5%B7%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 源氏ゆかりの地",
+     "歴史 / 変遷",
+     "著名な出身者・ゆかりのある人物 / 出身者 / 歴史上"
+    ],
+    "qid": "Q734541",
+    "chars": 1927
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1982,
+     "quote": "1982年（昭和57年）6月：橋上駅完成。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Kōnosu, a Former Post Town on a Historic Highway"
+   }
+  ]
  }
 }

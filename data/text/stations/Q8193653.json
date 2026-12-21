@@ -2,7 +2,7 @@
  "station_id": "Q8193653",
  "name_ja": "入谷駅",
  "town": "Q97495852",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,75 @@
  "kana": {
   "name_ja": "入谷駅",
   "kana": "いりやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "相模川へ向かう砂利運搬用のトロリー線",
+   "en": "Trolley line carrying gravel to a nearby river",
+   "quotes": [
+    "駅構内から相模川へ向かう砂利運搬用の610 mm軌間および762 mm軌間（小田急砂利軌道）のトロリー線が存在した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "入谷駅は神奈川県座間市にある、東日本旅客鉄道（JR東日本）相模線の駅である。駅周辺は市街化調整区域に指定されており、周囲には田圃が広がる。",
+   "en": "Iriya Station is a station on the Sagami Line operated by JR East in Zama, Kanagawa Prefecture. The area around the station is designated as an urbanization control area, and rice paddies spread out around it.",
+   "quotes": [
+    "入谷駅（いりやえき）は、神奈川県座間市入谷西五丁目45番にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
+    "駅敷地を含めた周辺は市街化調整区域に指定されている。",
+    "周囲には田圃が広がり、駅から最も近い家屋でも100 m以上離れているような場所に立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "入谷駅 (神奈川県)",
+    111579612
+   ],
+   [
+    "入谷西",
+    109954716
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "入谷西",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E8%B0%B7%E8%A5%BF",
+    "revision": 109954716,
+    "revision_time": "2026-06-16T11:36:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%A5%E8%B0%B7%E8%A5%BF&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q97495852",
+    "chars": 157
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "入谷駅の周辺は、駅構内から相模川へ向かう砂利運搬用のトロリー線が存在した場所である。",
+     "quotes": [
+      "駅構内から相模川へ向かう砂利運搬用の610 mm軌間および762 mm軌間（小田急砂利軌道）のトロリー線が存在した。"
+     ]
+    }
+   }
+  ]
  }
 }

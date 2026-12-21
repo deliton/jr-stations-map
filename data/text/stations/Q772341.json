@@ -2,7 +2,7 @@
  "station_id": "Q772341",
  "name_ja": "長山駅",
  "town": "Q389495",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,115 @@
  "kana": {
   "name_ja": "長山駅",
   "kana": "ながやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "長山駅の周辺は、豊川鉄道が1899年に開設した駅である。豊川鉄道時代には、同社が経営する「長山遊園地」の最寄り駅であった。",
+   "en": "The area around Nagayama Station is a station that a private railway company opened in 1899. In the days of the private railway company, it was the nearest station to Nagayama Amusement Park, which the company operated.",
+   "quotes": [
+    "1899年（明治32年）に、豊川鉄道と言う私鉄によって開設された。",
+    "豊川鉄道時代は、同社が経営する「長山遊園地」と言う公園の最寄り駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "長山駅は愛知県豊川市にあるJR東海飯田線の駅である。駅舎は2002年に建て替えられ、ICカード「TOICA」は2025年3月15日から利用可能となった。",
+   "en": "Nagayama Station is a station on the Iida Line of JR Central in Toyokawa, Aichi Prefecture. The station building was rebuilt in 2002, and the IC card TOICA became usable from March 15, 2025.",
+   "quotes": [
+    "長山駅（ながやまえき）は、愛知県豊川市上長山町西水神平にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2002年（平成14年）：駅舎建て替え。",
+    "2025年（令和7年）3月15日：ICカード「TOICA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "飯田線",
+    "reading": null,
+    "term_en": "Iida Line",
+    "ja": "豊橋駅と辰野駅を結ぶJRの路線である。",
+    "en": "A JR line connecting Toyohashi Station and Tatsuno Station.",
+    "quotes": [
+     "豊橋駅（愛知県）と辰野駅（長野県）を結ぶJR飯田線の中間駅（途中駅）の一つであり"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "豊川鉄道",
+    "reading": null,
+    "term_en": "Private railway company",
+    "ja": "現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。",
+    "en": "A private railway company that ran the Toyohashi–Ōmi section, now the southern part of the Iida Line.",
+    "quotes": [
+     "当駅を開設した豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Becoming an unstaffed station",
+    "ja": "1984年2月24日、飯田線南部への列車集中制御装置導入に伴い、長山駅が無人駅となった。",
+    "en": "On February 24, 1984, Nagayama Station became unstaffed when centralized train control equipment was introduced on the southern Iida Line.",
+    "quotes": [
+     "1984年（昭和59年）2月24日：飯田線南部への列車集中制御装置 (CTC) 導入に伴い、無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）：駅舎建て替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長山駅",
+    109946672
+   ],
+   [
+    "豊川市",
+    112200596
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊川市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E5%B8%82",
+    "revision": 112200596,
+    "revision_time": "2026-12-18T11:54:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q389495",
+    "chars": 2815
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "豊川鉄道の開設と国有化",
+     "quotes": [
+      "1899年（明治32年）に、豊川鉄道と言う私鉄によって開設された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -342,5 +342,173 @@
  "kana": {
   "name_ja": "東貝塚駅",
   "kana": "ひがしかいづかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大日本紡績貝塚工場の貨物搬出入のため設置された駅",
+   "en": "Station set up to move freight for the Dainippon Spinning Kaizuka mill",
+   "quotes": [
+    "当駅は、大日本紡績（現・ユニチカ）貝塚工場への貨物搬出入のため設置された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "東貝塚駅は大阪府貝塚市にある、西日本旅客鉄道（JR西日本）阪和線の駅である。西口駅舎は2023年に新設され、付近にはバス・タクシーの発着が可能な駅前広場が整備されている。",
+   "en": "Higashi-Kaizuka Station is a station on the Hanwa Line operated by JR West in Kaizuka, Osaka Prefecture. The west station building was newly built in 2023, and a station plaza with bus and taxi stops has been developed nearby.",
+   "quotes": [
+    "東貝塚駅（ひがしかいづかえき）は、大阪府貝塚市半田にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+    "2023年に新設された西口駅舎付近には、バス・タクシーの発着が可能な駅前広場が併せて整備されており、ユニチカ貝塚工場跡地の各施設に連絡している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "寺内町",
+    "reading": null,
+    "term_en": null,
+    "ja": "寺内町は一向宗の自治都市である。",
+    "en": null,
+    "quotes": [
+     "16世紀後半に一向宗の自治都市である寺内町がつくられた時には、「貝塚」(同) の字が使われていたことが、市に残る古文書からもうかがえる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "ピンクバス",
+    "reading": null,
+    "term_en": "Pink Bus",
+    "ja": "ピンクバスは、貝塚養護老人ホームや市立貝塚病院へ結ぶ路線である。",
+    "en": "The Pink Bus is a route connecting to the Kaizuka Nursing Home for the Elderly and Kaizuka City Hospital.",
+    "quotes": [
+     "貝塚養護老人ホームや市立貝塚病院へ結ぶ路線（ピンクバス）が運行されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東貝塚駅",
+    109450122
+   ],
+   [
+    "貝塚市",
+    112203739
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "貝塚市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B2%9D%E5%A1%9A%E5%B8%82",
+    "revision": 112203739,
+    "revision_time": "2026-12-18T16:38:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B2%9D%E5%A1%9A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 沿革 / 中近世",
+     "歴史 / 沿革 / 明治以降"
+    ],
+    "qid": "Q908972",
+    "chars": 1850
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りには、1935年に操業を開始した大日本紡績貝塚工場があり、1997年に操業を停止した。",
+     "quotes": [
+      "貝塚工場は翌1935年（昭和10年）1月に操業を開始し、ニチボー、ユニチカへの変更を経て、1997年（平成9年）3月に操業を停止した。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 2023,
+     "quote": "2023年12月4日：西口駅舎の使用を開始。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "東貝塚駅",
+     "en": "Higashi-Kaizuka Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "東貝塚",
+     "en": "Higashi-Kaizuka"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "貝塚市",
+     "en": "Kaizuka"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大阪府",
+     "en": "Osaka Prefecture"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "阪和線",
+     "en": "Hanwa Line"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "西日本旅客鉄道",
+     "en": "JR West"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "JR西日本",
+     "en": "JR West"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Terauchi-chō"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Terauchi-chō is a self-governing city of the Ikkō sect."
+   }
+  ]
  }
 }

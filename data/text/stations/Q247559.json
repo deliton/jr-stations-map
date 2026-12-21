@@ -2,7 +2,7 @@
  "station_id": "Q247559",
  "name_ja": "岩出山駅",
  "town": "Q385892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,82 @@
  "kana": {
   "name_ja": "岩出山駅",
   "kana": "いわでやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊達政宗が居城とした岩出山城",
+   "en": "Iwadeyama Castle, Seat of a Famous Warlord",
+   "quotes": [
+    "戦後、政宗は伊達氏の本拠だった置賜地方や信達地方を秀吉に没収され、その代わりに大崎氏と葛西氏の旧領を与えられて、玉造郡の岩出山城を居城とした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "岩出山駅は大崎市にある東日本旅客鉄道（JR東日本）陸羽東線の駅である。駅の周辺には多くの住宅がある。",
+   "en": "Iwadeyama Station is a station on the Rikuu East Line of JR East in Osaki. There are many houses around the station.",
+   "quotes": [
+    "岩出山駅（いわでやまえき）は、宮城県大崎市岩出山字東川原にある、東日本旅客鉄道（JR東日本）陸羽東線の駅である。",
+    "周辺には多くの住宅がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩出山駅",
+    112217741
+   ],
+   [
+    "大崎市",
+    112219943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%B8%82",
+    "revision": 112219943,
+    "revision_time": "2026-12-20T02:24:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代"
+    ],
+    "qid": "Q385892",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩出山駅の周辺は、伊達政宗が居城とした岩出山城がある地域である。",
+     "quotes": [
+      "戦後、政宗は伊達氏の本拠だった置賜地方や信達地方を秀吉に没収され、その代わりに大崎氏と葛西氏の旧領を与えられて、玉造郡の岩出山城を居城とした。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2008年（平成20年）9月1日：仙台・宮城デスティネーションキャンペーンにあわせ、駅舎を岩出山城をイメージしたデザインに改装。"
+    }
+   }
+  ]
  }
 }

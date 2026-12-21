@@ -2,7 +2,7 @@
  "station_id": "Q1770583",
  "name_ja": "後閑駅",
  "town": "Q1345518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,5 +257,111 @@
  "kana": {
   "name_ja": "後閑駅",
   "kana": "ごかんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上越線の開通と後閑駅の開業",
+   "en": "Opening of the Jōetsu Line and Gokan Station",
+   "quotes": [
+    "1926年（大正15年）11月20日：上越南線が沼田駅から当駅まで延伸したことに伴い開業。",
+    "1931年（昭和6年）9月1日：水上駅から越後湯沢駅までの開通により、高崎駅から宮内駅までが全通し、当駅を含む同区間が上越線とされる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "後閑駅は東日本旅客鉄道（JR東日本）上越線の駅である。駅の周りはみなかみ町の中心部で、駅前広場を抜けた先の群馬県道61号沼田水上線に沿って商店などが立ち並ぶ。",
+   "en": "Gokan Station is a station on the Jōetsu Line operated by JR East. The area around the station is the center of Minakami, and shops line the prefectural road beyond the station plaza.",
+   "quotes": [
+    "後閑駅（ごかんえき）は、群馬県利根郡みなかみ町後閑にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "駅周辺はみなかみ町の中心部である。駅前広場を抜けた先の群馬県道61号沼田水上線は交通量が多く、この道に沿って商店などが立ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "上越南線",
+    "reading": null,
+    "term_en": "",
+    "ja": "沼田駅から後閑駅、水上駅へと延伸された路線である。",
+    "en": "The line extended from Numata Station to Gokan Station and Minakami Station.",
+    "quotes": [
+     "1926年（大正15年）11月20日：上越南線が沼田駅から当駅まで延伸したことに伴い開業。",
+     "1928年（昭和3年）10月30日：上越南線が当駅から水上駅まで延伸。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "Green Window",
+    "ja": "2018年4月19日に営業を終了した駅の窓口である。",
+    "en": "A station ticket window that ceased operations on April 19, 2018.",
+    "quotes": [
+     "4月19日：みどりの窓口の営業を終了。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "ICカードの一種で、2009年3月14日から当駅で利用が可能となった。",
+    "en": "A type of IC card that became available at this station from March 14, 2009.",
+    "quotes": [
+     "2009年（平成21年）3月14日：ICカード「Suica」の利用が可能となる。東京近郊区間に組み込まれる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "後閑駅",
+    110710438
+   ],
+   [
+    "みなかみ町",
+    111874021
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなかみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA",
+    "revision": 111874021,
+    "revision_time": "2026-11-23T07:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1345518",
+    "chars": 2803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "後閑駅は1926年に上越南線の沼田駅から延伸した区間の終点として開業した。1931年に上越線が全線開通し、関東と新潟を結ぶ主要ルートの一部となる。",
+     "quotes": [
+      "1926年（大正15年）11月20日：上越南線が沼田駅から当駅まで延伸したことに伴い開業。",
+      "1931年（昭和6年）9月1日：水上駅から越後湯沢駅までの開通により、高崎駅から宮内駅までが全通し、当駅を含む同区間が上越線とされる。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q874869",
  "name_ja": "南福島駅",
  "town": "Q161176",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,107 @@
  "kana": {
   "name_ja": "南福島駅",
   "kana": "みなみふくしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信夫郡と福島の歴史",
+   "en": "History of Fukushima",
+   "quotes": [
+    "律令制で道国郡制が整備されたとき、当初は現在の福島市とほぼ同じ地域と伊達郡・伊達市の地域を合わせて信夫郡（しのぶぐん）だった（古代には信夫は忍とも表記された）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "南福島駅は、福島市にあるJR東日本東北本線の駅である。新駅舎は2020年2月22日から供用を開始している。",
+   "en": "Minami-Fukushima Station is a station on the Tōhoku Main Line operated by JR East in Fukushima City. The new station building has been in service since February 22, 2020.",
+   "quotes": [
+    "南福島駅（みなみふくしまえき）は、福島県福島市永井川字壇ノ腰にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2020年（令和2年）2月22日：新駅舎が供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "松川事件",
+    "reading": null,
+    "term_en": "Matsukawa incident",
+    "ja": "国鉄東北本線で起きた列車往来妨害事件であり、戦後最大の冤罪事件である。",
+    "en": "A train-obstruction incident that occurred on the JNR Tōhoku Main Line, and the largest postwar wrongful conviction case.",
+    "quotes": [
+     "松川事件 - 戦後最大の冤罪事件。国鉄東北本線で起きた列車往来妨害事件。国鉄三大ミステリー事件のひとつに数えられる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "庭坂事件",
+    "reading": null,
+    "term_en": "Niwasaka incident",
+    "ja": "当時の国鉄奥羽本線で起きた列車往来妨害事件である。",
+    "en": "A train-obstruction incident that occurred on the JNR Ōu Main Line at the time.",
+    "quotes": [
+     "庭坂事件 - 当時の国鉄奥羽本線で起きた列車往来妨害事件。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）2月22日：新駅舎が供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南福島駅",
+    111942402
+   ],
+   [
+    "福島市",
+    112197185
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E5%B8%82",
+    "revision": 112197185,
+    "revision_time": "2026-12-18T07:22:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革 / 前史",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世（江戸時代）",
+     "歴史 / 沿革 / 近代（戦前）",
+     "歴史 / 沿革 / 現代（戦後）",
+     "歴史 / 沿革 / 現代（2000年代以降）",
+     "歴史 / 事件"
+    ],
+    "qid": "Q161176",
+    "chars": 5524
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南福島駅がある福島市は、古代に信夫郡と呼ばれた地域とほぼ同じ範囲である。",
+     "quotes": [
+      "律令制で道国郡制が整備されたとき、当初は現在の福島市とほぼ同じ地域と伊達郡・伊達市の地域を合わせて信夫郡（しのぶぐん）だった（古代には信夫は忍とも表記された）。"
+     ]
+    }
+   }
+  ]
  }
 }

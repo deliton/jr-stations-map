@@ -2,7 +2,7 @@
  "station_id": "Q257359",
  "name_ja": "安城駅",
  "town": "Q79765898",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,104 @@
  "kana": {
   "name_ja": "安城駅",
   "kana": "あんじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "安城駅は1891年に安城村に開業し、駅前には集落が形成されて現在の安城市の中心市街として発展する。駅の周りは、設置時には駅北に農家数軒があるのみで南は荒野が広がるだけだった場所である。",
+   "en": "Anjō Station opened in 1891 in Anjō village. A settlement formed in front of the station and developed into the central urban area of present-day Anjō City. When the station was built, there were only a few farmhouses north of it, and the land to the south was just wasteland.",
+   "quotes": [
+    "1891年（明治24年）に当時の安城村に開業し、安城の発展に大きく寄与した。",
+    "設置時には、駅北に農家数軒があるのみで、南は荒野が広がるだけだったが、駅前には集落が形成され、現在の安城市の中心市街として発展する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "安城駅は愛知県安城市御幸本町にあり、JR東海東海道本線の駅である。南口にはペデストリアンデッキが設置され、周辺は安城市の中心市街地になっている。",
+   "en": "Anjō Station is located in Miyukihon-machi, Anjō, Aichi Prefecture, and is a station on the JR Central Tōkaidō Main Line. A pedestrian deck has been installed at the south exit, and the surrounding area is the central urban area of Anjō City.",
+   "quotes": [
+    "安城駅（あんじょうえき）は、愛知県安城市御幸本町にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "南口にはペデストリアンデッキが設置されており、地上部はロータリーとなっている。",
+    "周辺は安城市の中心市街地になっており、駅から南へ商店街がのびている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "碧海電気鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "名鉄西尾線の一部となる鉄道会社で、1939年に新安城駅を開設し、南安城駅までを結ぶ貨物支線を敷いた。",
+    "en": "A railway company that later became part of the Nishio Line. In 1939 it opened a new station in Anjō and laid a freight branch line connecting to another station in Anjō.",
+    "quotes": [
+     "1939年（昭和14年）から碧海電気鉄道（現在の名鉄西尾線の一部）が新安城駅（貨物駅。現在の新安城駅とは異なる）を開設し、南安城駅までを結ぶ貨物支線を敷いた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "東海交通事業が業務を受託し、三河安城駅の管理下に置かれていた駅である。",
+    "en": "A station whose operations were contracted out to a transport company and which was placed under the management of Mikawa-Anjō Station.",
+    "quotes": [
+     "かつては東海交通事業が業務を受託する業務委託駅で三河安城駅の管理下に置かれていたが、2008年（平成20年）4月1日から、三河安城駅の新幹線鉄道事業本部へのエリア変更に伴い、同駅在来線を当駅管理とするため、業務委託駅から直営駅に変更された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1982,
+   "quote": "1982年（昭和57年）8月1日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安城駅",
+    112099711
+   ],
+   [
+    "御幸本町 (安城市)",
+    98061936
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "御幸本町 (安城市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E5%B9%B8%E6%9C%AC%E7%94%BA_%28%E5%AE%89%E5%9F%8E%E5%B8%82%29",
+    "revision": 98061936,
+    "revision_time": "2023-11-21T23:13:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%A1%E5%B9%B8%E6%9C%AC%E7%94%BA+%28%E5%AE%89%E5%9F%8E%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q79765898",
+    "chars": 45
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "安城村への駅設置と市中心部の発展",
+     "quotes": [
+      "1888年（明治21年）から稲垣半平村長の下で誘致活動が始まった。",
+      "駅前には集落が形成され、現在の安城市の中心市街として発展する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

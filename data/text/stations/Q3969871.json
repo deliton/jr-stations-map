@@ -319,5 +319,120 @@
  "kana": {
   "name_ja": "北広島駅",
   "kana": "きたひろしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "北広島駅の周辺は、1884年に広島県人の移住団体が入植した地である。駅は1926年に北海道鉄道札幌線の駅として開業した。",
+   "en": "The area around Kita-Hiroshima Station was settled in 1884 by a migrant group from Hiroshima Prefecture. The station opened in 1926 as a station on a former railway line.",
+   "quotes": [
+    "1884年（明治17年）：和田郁次郎ら広島県人移住団体（25戸）が入植。",
+    "1926年（大正15年）8月21日：北海道鉄道札幌線の駅として開業。一般駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北広島駅は北海道北広島市にあり、北海道旅客鉄道千歳線の駅である。下りホーム（3・4番線）が沼ノ端方に88 m延伸され、エレベータ改札口が新設されている。",
+   "en": "Kita-Hiroshima Station is in Kitahiroshima, Hokkaido, and is a station on the JR Hokkaido Chitose Line. The down platforms (Tracks 3 and 4) have been extended 88 m toward Numanohata, and a new elevator ticket gate has been installed.",
+   "quotes": [
+    "北広島駅（きたひろしまえき）は、北海道北広島市中央6丁目にある、北海道旅客鉄道（JR北海道）千歳線の駅。",
+    "12月25日：翌年の北海道ボールパークFビレッジ開業に伴う混雑緩和の一環で下りホーム（3・4番線）を沼ノ端方に88 m延伸。エレベータ改札口を新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR北海道",
+    "reading": null,
+    "term_en": "JR Hokkaido",
+    "ja": "JR北海道は、北海道旅客鉄道の略称である。",
+    "en": "JR Hokkaido is the short name of JR Hokkaido.",
+    "quotes": [
+     "北海道旅客鉄道（JR北海道）千歳線の駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ファイターズ",
+    "reading": null,
+    "term_en": "Fighters",
+    "ja": "ファイターズは、プロ野球チーム北海道日本ハムファイターズの略称である。",
+    "en": "Fighters is the short name of the professional baseball team Hokkaido Nippon-Ham Fighters.",
+    "quotes": [
+     "プロ野球チーム北海道日本ハムファイターズ（以下、ファイターズ）の本拠地移転（北海道ボールパークFビレッジ開業）による乗客の増加に備え、ホーム延伸等の工事を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北広島駅",
+    111039651
+   ],
+   [
+    "北広島市",
+    112164070
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112164070,
+    "revision_time": "2026-12-15T16:10:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q817278",
+    "chars": 2149
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "広島県人の入植と駅の開業",
+     "quotes": [
+      "当地一体は広島県人の入植が行われ自治体名が「広島村（のちの広島町、北広島市）」であったため、広島県広島市の広島駅と区別するための「北」を冠し、「北広島駅」と命名された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は、日本国有鉄道の略称である。",
+     "quotes": [
+      "1966年（昭和41年）：北海道産業短期大学（後の道都大学短期大学部）開校（2002年廃止）。日本国有鉄道（国鉄）千歳線北広島—恵庭間複線化。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1995,
+     "quote": "1995年（平成7年）11月19日：駅舎移転開設。"
+    }
+   }
+  ]
  }
 }

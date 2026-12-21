@@ -2,7 +2,7 @@
  "station_id": "Q1139558",
  "name_ja": "米子駅",
  "town": "Q320964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -345,5 +345,93 @@
  "kana": {
   "name_ja": "米子駅",
   "kana": "よなごえき"
+ },
+ "story": {
+  "title": {
+   "ja": "米子駅前通り土地区画整理事業",
+   "en": "Yonago Station Avenue Land Readjustment Project",
+   "quotes": [
+    "これの解消を目的として米子駅前通り土地区画整理事業の施行が企図され、1970年7月の事業計画認可・着工から13年間を経て1983年6月に完工した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は1926年から1938年まで路面電車の米子電車軌道が駅前を走り、1924年から1967年まで法勝寺電鉄線の米子市駅と発着していた場所である。",
+   "en": "The area around the station was where a streetcar line ran in front of the station from 1926 to 1938, and where a private railway's Yonago City station served trains from 1924 to 1967.",
+   "quotes": [
+    "1926年から1938年には路面電車の米子電車軌道が駅前に、1924年から1967年には鉄道路線の法勝寺電鉄線が駅付近にあった米子市駅よりそれぞれ発着していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "米子駅は鳥取県米子市にあり、山陰本線と境線の2路線が乗り入れる。2023年7月29日に新駅舎と駅ビル「シャミネ米子」が供用を開始した。",
+   "en": "Yonago Station is in Yonago City, Tottori Prefecture, where the San'in Main Line and the Sakai Line both run. On July 29, 2023, the new station building and its station complex began operating.",
+   "quotes": [
+    "鳥取県米子市弥生町にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "山陰本線を所属線としており、米子駅を起点とする境線を加えた2路線が乗り入れている。",
+    "2023年（令和5年）7月29日：新駅舎、駅ビル「シャミネ米子」、南北自由通路の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ねずみ男駅",
+    "reading": null,
+    "term_en": "Ratman Station",
+    "ja": "ねずみ男駅は、当駅に乗り入れる境線の駅の愛称である。",
+    "en": "Ratman Station is the nickname of the Sakai Line stations that run into this station.",
+    "quotes": [
+     "当駅に乗り入れる、境線の駅の愛称として「ねずみ男駅」が付与されている（後述）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2023,
+   "quote": "2023年（令和5年）7月29日：新駅舎、駅ビル「シャミネ米子」、南北自由通路の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "米子駅",
+    112101355
+   ],
+   [
+    "米子市",
+    112204329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米子市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82",
+    "revision": 112204329,
+    "revision_time": "2026-12-18T17:52:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 古代 / 中世",
+     "歴史 / 古代 / 近世",
+     "歴史 / 古代 / 近代",
+     "歴史 / 古代 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q320964",
+    "chars": 3059
+   }
+  ],
+  "dropped": []
  }
 }

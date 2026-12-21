@@ -2,7 +2,7 @@
  "station_id": "Q1042500",
  "name_ja": "須磨海浜公園駅",
  "town": "Q48320",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,104 @@
  "kana": {
   "name_ja": "須磨海浜公園駅",
   "kana": "すまかいひんこうえんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "周辺地域にマンションが相次いで建設",
+   "en": "Condominiums Built One After Another in the Surrounding Area",
+   "quotes": [
+    "当駅開業に合わせ、周辺地域にマンションが相次いで建設されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "須磨海浜公園駅は請願駅ではなく、JR西日本が建設費を全額負担して建設された駅である。駅の周辺では、開業に合わせてマンションが相次いで建設されている。",
+   "en": "Sumakaihinkōen Station is not a station built at local request; JR West covered the entire construction cost. With the station's opening, condominiums have been built one after another around it.",
+   "quotes": [
+    "当駅は請願駅ではなく、JR西日本が建設費を全額負担して建設された駅である。",
+    "当駅開業に合わせ、周辺地域にマンションが相次いで建設されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "須磨海浜公園駅は神戸市須磨区にある、JR西日本山陽本線の駅である。駅前には商業ビルや医療施設・高齢者向け賃貸住宅が建設された。",
+   "en": null,
+   "quotes": [
+    "須磨海浜公園駅（すまかいひんこうえんえき）は、兵庫県神戸市須磨区松風町五丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅前には、フィットネスクラブ・コンビニなどが入店する商業ビルや医療施設・高齢者向け賃貸住宅が建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "兵庫津",
+    "reading": null,
+    "term_en": "",
+    "ja": "兵庫津は、和田岬から北へ湊川のあたりにかけて広がる港の名である。",
+    "en": "A port area spreading north from Wadamisaki to around the nearby river.",
+    "quotes": [
+     "和田岬から北へ湊川（旧河道）のあたりにかけて「兵庫津」（ひょうごのつ）と呼ばれる港が広がり、京・大坂の外港・経由地として古くから栄えていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "浜本陣",
+    "reading": null,
+    "term_en": "",
+    "ja": "浜本陣は、有力商人たちが南浜に競って建てたものである。",
+    "en": "Wealthy merchants competed to build these establishments on the southern shore.",
+    "quotes": [
+     "諸藩の大名との関係が密接な有力商人たちが南浜に競って建てた「浜本陣」の利用が江戸時代中期以降は漸増した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須磨海浜公園駅",
+    110798063
+   ],
+   [
+    "神戸市",
+    112203842
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82",
+    "revision": 112203842,
+    "revision_time": "2026-12-18T16:51:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 幕末・近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q48320",
+    "chars": 3923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Sumakaihinkōen Station is a station on JR West's San'yō Main Line, located in Suma Ward, Kobe. Commercial buildings, medical facilities and rental housing for seniors were built in front of the station."
+   }
+  ]
  }
 }

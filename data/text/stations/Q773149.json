@@ -2,7 +2,7 @@
  "station_id": "Q773149",
  "name_ja": "大海駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -238,5 +238,117 @@
  "kana": {
   "name_ja": "大海駅",
   "kana": "おおみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "大海駅は愛知県新城市にあり、JR東海飯田線の駅である。1969年8月に改築された現駅舎が使われており、2025年3月15日からICカード「TOICA」が利用可能である。",
+   "en": "Ōmi Station is in Shinshiro, Aichi Prefecture, and is a station on the JR Central Iida Line. The current station building, rebuilt in August 1969, is still in use, and the IC card TOICA has been usable since March 15, 2025.",
+   "quotes": [
+    "大海駅（おおみえき）は、愛知県新城市大海字南田にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "1969年（昭和44年）8月：現駅舎に改築。",
+    "2025年（令和7年）3月15日：ICカード「TOICA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "境界駅",
+    "reading": null,
+    "term_en": "",
+    "ja": "境界駅は、豊川鉄道と鳳来寺鉄道の境界駅として開設された駅を指す。",
+    "en": "A boundary station is a station opened where two railway lines from different companies met.",
+    "quotes": [
+     "1900年（明治33年）、南へ向かう豊川鉄道と北へ向かう鳳来寺鉄道の境界駅として開設された。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "山湊馬浪",
+    "reading": "さんそうばろう",
+    "term_en": "",
+    "ja": "山湊馬浪は、新城が伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となった様子を表す言葉である。",
+    "en": "Sansō Barō describes the place where land transport by horses coming down an old highway into Shinshiro met river shipping coming up the Toyokawa River.",
+    "quotes": [
+     "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "車扱貨物",
+    "reading": null,
+    "term_en": "wagonload freight",
+    "ja": "車扱貨物は、1984年1月16日に大海駅で取扱が廃止された貨物の種類である。",
+    "en": "Wagonload freight is a type of freight that Ōmi Station stopped handling on January 16, 1984.",
+    "quotes": [
+     "1984年（昭和59年）",
+     "1月16日：車扱貨物取扱廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1969,
+   "quote": "1969年（昭和44年）8月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大海駅",
+    109097056
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "豊川鉄道の終着駅から栄えた大海地区",
+     "quotes": [
+      "豊橋から伸びる路線の終着駅であったが故に、この頃の大海地区は奥三河や北遠、南信への玄関口となり、乗換客が利用する旅館・飲食店が立ち並び、運輸業者も多く集まって、人や物資の集積地として栄えた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大海駅の周りは、豊川鉄道が豊橋から延伸して到達した終着駅の時代に、奥三河や北遠、南信への玄関口として栄えた地域である。1923年に鳳来寺鉄道が乗り入れると、駅は境界駅となり、北遠・南信の玄関口としての機能は三河川合駅へ移っていった。",
+     "quotes": [
+      "豊橋から伸びる路線の終着駅であったが故に、この頃の大海地区は奥三河や北遠、南信への玄関口となり、乗換客が利用する旅館・飲食店が立ち並び、運輸業者も多く集まって、人や物資の集積地として栄えた。",
+      "また、北遠・南信の玄関口としての機能は新たな終着駅である三河川合駅に移っていった。"
+     ]
+    }
+   }
+  ]
  }
 }

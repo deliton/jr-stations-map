@@ -2,7 +2,7 @@
  "station_id": "Q1187743",
  "name_ja": "新八代駅",
  "town": "Q734479",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -281,5 +281,96 @@
  "kana": {
   "name_ja": "新八代駅",
   "kana": "しんやつしろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新八代駅は熊本県八代市にあり、九州新幹線と在来線の鹿児島本線が乗り入れている。駅周辺はほとんどが田畑であるが、八代駅側は八代市の郊外住宅地であるため住宅がある。",
+   "en": "Shin-Yatsushiro Station is in Yatsushiro, Kumamoto Prefecture, and the Kyushu Shinkansen and the conventional Kagoshima Main Line both run through it. Most of the area around the station is rice fields, but on the Yatsushiro Station side there are houses, because that side is a suburban residential area of Yatsushiro City.",
+   "quotes": [
+    "新八代駅（しんやつしろえき）は、熊本県八代市上日置町にある、九州旅客鉄道（JR九州）の駅である。",
+    "九州新幹線と在来線の鹿児島本線の2路線が乗り入れている。",
+    "駅周辺はほとんどが田畑であるが、八代駅側は八代市の郊外住宅地であるため住宅がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新八代駅",
+    111776547
+   ],
+   [
+    "八代市",
+    112227949
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八代市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%BB%A3%E5%B8%82",
+    "revision": 112227949,
+    "revision_time": "2026-12-20T13:54:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市域の変遷（市町村制施行以後）",
+     "八代市出身の人物 / 歴史上の人物"
+    ],
+    "qid": "Q734479",
+    "chars": 2633
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "九州新幹線開業と新八代駅の設置",
+     "quotes": [
+      "2004年（平成16年）3月13日：九州新幹線の当駅 - 鹿児島中央駅間の開業に伴い、九州旅客鉄道（JR九州）の駅として開業、同線の起点駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新八代駅の周辺は八代城や古麓城があった地域である。江戸時代には松井家3万石の城下町として栄えた。",
+     "quotes": [
+      "1632年（寛永9年）、加藤氏の改易により、細川忠利が肥後の領主となると、その父・細川忠興（三斎）が隠居所として松江城に入城。1645年に三斎が亡くなると、筆頭家老の松井興長が入城した。以後幕末まで松井家3万石の城下町として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "特定特急料金",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "新八代駅",
+     "en": "Shin-Yatsushiro Station"
+    }
+   }
+  ]
  }
 }

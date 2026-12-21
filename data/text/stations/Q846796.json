@@ -2,7 +2,7 @@
  "station_id": "Q846796",
  "name_ja": "栗橋駅",
  "town": "Q47535",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -448,5 +448,92 @@
  "kana": {
   "name_ja": "栗橋駅",
   "kana": "くりはしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "栗橋駅の周辺は、日光街道・奥州街道の旧宿場町である栗橋宿があった地域である。1885年に日本鉄道の大宮駅 - 宇都宮駅間の開業と同時に開設され、利根川橋梁の開通により鉄道の要衝となった。",
+   "en": null,
+   "quotes": [
+    "日光街道・奥州街道の旧宿場町（栗橋宿）があり、歴史的建造物も存在する。",
+    "1885年（明治18年）7月16日：日本鉄道（現・東北本線）大宮駅 - 宇都宮駅間の開業と同時に開設。",
+    "1886年（明治19年）6月17日：当駅 - 中田仮駅間の利根川初の鉄道橋梁、利根川橋梁が開通。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "栗橋駅はJR東日本と東武鉄道の駅で、JR東日本の駅は栗橋北一丁目、東武鉄道の駅は伊坂中央一丁目に所在する。西口は2000年に開設され、橋上駅舎化されている。",
+   "en": "Kurihashi Station is a station of JR East and the Tobu Railway. The JR East station is in the northern part of the area, and the Tobu Railway station is in the central part of the neighborhood. The west exit opened in 2000, and the station building is now an overpass station above the tracks.",
+   "quotes": [
+    "栗橋駅（くりはしえき）は、埼玉県久喜市にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅。",
+    "JR東日本の駅は栗橋北一丁目に、東武鉄道の駅は伊坂中央一丁目にそれぞれ所在する。",
+    "2000年（平成12年）12月10日：橋上駅舎化・西口開設。JRと東武の駅舎・改札が分割される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "栗橋駅",
+    111544956
+   ],
+   [
+    "久喜市",
+    111845330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久喜市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%96%9C%E5%B8%82",
+    "revision": 111845330,
+    "revision_time": "2026-11-21T03:45:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E5%96%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 平成の大合併における動向"
+    ],
+    "qid": "Q47535",
+    "chars": 4901
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日光街道・奥州街道の宿場町と鉄道の要衝",
+     "quotes": [
+      "日光街道・奥州街道の旧宿場町（栗橋宿）があり、歴史的建造物も存在する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2000,
+     "quote": "2000年（平成12年）12月10日：橋上駅舎化・西口開設。JRと東武の駅舎・改札が分割される。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Kurihashi Station's surroundings were the site of Kurihashi-juku, a former post town on the Nikkō and Ōshū highways. The station opened in 1885 together with the opening of the Ōmiya Station to Utsunomiya Station section of the Japan Railway Company line, and the opening of a bridge over a major river made it a key railway junction."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5358995",
  "name_ja": "四日市駅",
  "town": "Q26410",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -435,5 +435,110 @@
  "kana": {
   "name_ja": "四日市駅",
   "kana": "よっかいちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "四日市は江戸時代には東海道が通り交通の要衝だった。明治政府の鉄道計画から外れたため、民間の関西鉄道が四日市で設立され、名古屋駅と草津駅を結ぶ鉄道が建設された。",
+   "en": null,
+   "quotes": [
+    "四日市は江戸時代には東海道が通り交通の要衝だったが、明治政府の鉄道計画から外れてしまったため、民間の関西鉄道が四日市で設立され、名古屋駅と草津駅を結ぶ鉄道が建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）関西本線の駅である。駅舎・出口のある西側には街路樹のある中央通りがあり、駅裏の東側は四日市コンビナートの一帯となっている。",
+   "en": "This station is on the Kansai Main Line, operated by JR Central and Japan Freight Railway Company (JR Freight). The west side, where the station building and exit are, has a central street lined with trees, and the east side behind the station is an area of the Yokkaichi industrial complex.",
+   "quotes": [
+    "四日市駅（よっかいちえき）は、三重県四日市市本町にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）関西本線の駅である。",
+    "駅舎・出口のある西側には街路樹のある中央通りがあり、駅裏の東側は四日市コンビナートの一帯となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "四日市宿",
+    "reading": null,
+    "term_en": "Yokkaichi post town",
+    "ja": "四日市宿は、1601年に東海道の伝馬制が定められた後に本陣や宿駅が設置された宿場である。",
+    "en": null,
+    "quotes": [
+     "1601年（慶長6年）に徳川家康が東海道に伝馬制（東海道五十三次）を定めると、四日市宿として本陣や宿駅が設置された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "四日市駅",
+    112149299
+   ],
+   [
+    "四日市市",
+    112203381
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四日市市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82",
+    "revision": 112203381,
+    "revision_time": "2026-12-18T15:57:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代以降の沿革",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q26410",
+    "chars": 3937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "関西鉄道の開設と四日市の港町としての歴史",
+     "quotes": [
+      "1890年、関西鉄道によって開設された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "四日市港",
+     "text": "四日市港は、稲葉三右衛門が私財を投じて整備した港である。",
+     "quotes": [
+      "港の基礎は、幕末から明治初期に廻船問屋の稲葉三右衛門（1837年（天保8年）-1914年（大正3年））が私財を投じて整備した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Yokkaichi post town was a post station where honjin and post stations were set up after the Tōkaidō horse-relay system was established in 1601."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Yokkaichi was on the Tōkaidō during the Edo period and was an important transport hub. Because it was left out of the Meiji government's railway plans, the privately run Kansai Railway was founded in Yokkaichi, and a railway linking Nagoya Station and Kusatsu Station was built."
+   }
+  ]
  }
 }

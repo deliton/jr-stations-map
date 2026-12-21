@@ -2,7 +2,7 @@
  "station_id": "Q4803534",
  "name_ja": "浅野駅",
  "town": "Q30932888",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,75 @@
  "kana": {
   "name_ja": "浅野駅",
   "kana": "あさのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "浅野駅の周りは、鶴見埋立組合により埋立が始められた土地である。1916年以降は浅野造船所や旭硝子などの工場が操業を始めた。",
+   "en": "The area around Asano Station is land that was reclaimed by a landfill association. From 1916 onward, factories such as a shipyard and Asahi Glass began operating there.",
+   "quotes": [
+    "1914年～1915年（大正3～4年頃）より、鶴見埋立組合（現在の東亜建設工業）により埋立が始められた土地で、1916年に1丁目の一部、1922年に2丁目に相当する部分が竣工した。",
+    "1916年に浅野造船所（現在のジャパン マリンユナイテッド横浜事業所鶴見工場）と旭硝子（現在のAGC)、1917年に浅野合資会社製鉄部（日本鋼管京浜製鉄所を経て、現在のJFEスチール東日本製鉄所）が操業を始めた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "浅野駅は横浜市鶴見区にある東日本旅客鉄道鶴見線の駅である。鶴見駅と扇町駅を結ぶ本線から海芝浦支線が当駅で分岐する。",
+   "en": "Asano Station is a station on the Tsurumi Line of JR East in Tsurumi Ward, Yokohama. The Umi-Shibaura branch line splits off at this station from the main line that connects Tsurumi Station and Ōgimachi Station.",
+   "quotes": [
+    "浅野駅（あさのえき）は、神奈川県横浜市鶴見区末広町二丁目にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。",
+    "鶴見駅と扇町駅を結ぶ本線から、海芝浦駅方面へ向かう支線（海芝浦支線）が当駅で分岐する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浅野駅",
+    112149756
+   ],
+   [
+    "末広町 (横浜市鶴見区)",
+    108861359
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "末広町 (横浜市鶴見区)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AB%E5%BA%83%E7%94%BA_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%29",
+    "revision": 108861359,
+    "revision_time": "2026-03-22T16:00:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AB%E5%BA%83%E7%94%BA+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史と進出企業"
+    ],
+    "qid": "Q30932888",
+    "chars": 1089
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "埋立地に進出した工場",
+     "quotes": [
+      "1916年に浅野造船所（現在のジャパン マリンユナイテッド横浜事業所鶴見工場）と旭硝子（現在のAGC)、1917年に浅野合資会社製鉄部（日本鋼管京浜製鉄所を経て、現在のJFEスチール東日本製鉄所）が操業を始めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

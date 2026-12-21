@@ -2,7 +2,7 @@
  "station_id": "Q6739769",
  "name_ja": "牧山駅",
  "town": "Q855478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,5 +173,56 @@
  "kana": {
   "name_ja": "牧山駅",
   "kana": "まきやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "牧山駅",
+    110616724
+   ],
+   [
+    "北区 (岡山市)",
+    112229761
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229761,
+    "revision_time": "2026-12-20T17:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "沿革 / 歴史 / 古代以前",
+     "沿革 / 歴史 / 中世",
+     "沿革 / 歴史 / 近世",
+     "沿革 / 歴史 / 近現代"
+    ],
+    "qid": "Q855478",
+    "chars": 3804
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "中国鉄道から国有化、西日本旅客鉄道への駅の歩み",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

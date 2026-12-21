@@ -2,7 +2,7 @@
  "station_id": "Q3661752",
  "name_ja": "備中川面駅",
  "town": "Q851675",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,91 @@
  "kana": {
   "name_ja": "備中川面駅",
   "kana": "びっちゅうかわもえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "川面町は高梁川沿いにある。1926年に伯備線が開通し、1928年に全線開通したことで山陰と山陽が鉄道で結ばれた。",
+   "en": "The town lies along a river. In 1926 the Hakubi Line opened, and in 1928 the whole line opened, linking the Sea of Japan side and the Inland Sea side by rail.",
+   "quotes": [
+    "1926年（大正15年）国鉄伯備線美袋駅 - 木野山駅間が開通し、1927年（昭和2年）備中川面駅まで延伸、1928年（昭和3年）には足立駅まで延伸し全線開通した。",
+    "これにより山陰と山陽が鉄道で結ばれると、人や物の交流が促進されるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西日本旅客鉄道（JR西日本）伯備線の駅である。駅は岡山県高梁市川面町平田にある。2021年3月13日からICカード「ICOCA」の利用が可能となった。",
+   "en": "The station is on the Hakubi Line operated by JR West. It is in Takahashi, Okayama Prefecture. From March 13, 2021, the IC card ICOCA can be used here.",
+   "quotes": [
+    "備中川面駅（びっちゅうかわもえき）は、岡山県高梁市川面町平田にある、西日本旅客鉄道（JR西日本）伯備線の駅である。",
+    "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "無人駅とは、1971年に荷物扱いが廃止され、無人駅化された駅である。",
+    "en": "An unstaffed station is a station where, in 1971, the handling of parcels was discontinued and the station became unstaffed.",
+    "quotes": [
+     "1971年（昭和46年）10月1日：荷物扱い廃止、無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備中川面駅",
+    111019444
+   ],
+   [
+    "高梁市",
+    112224922
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高梁市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A2%81%E5%B8%82",
+    "revision": 112224922,
+    "revision_time": "2026-12-20T09:33:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A2%81%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 明治・大正",
+     "歴史 / 昭和",
+     "歴史 / 平成・令和"
+    ],
+    "qid": "Q851675",
+    "chars": 6064
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高梁川と伯備線の開通",
+     "quotes": [
+      "1926年（大正15年）国鉄伯備線美袋駅 - 木野山駅間が開通し、1927年（昭和2年）備中川面駅まで延伸、1928年（昭和3年）には足立駅まで延伸し全線開通した。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

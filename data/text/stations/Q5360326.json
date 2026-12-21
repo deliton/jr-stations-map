@@ -2,7 +2,7 @@
  "station_id": "Q5360326",
  "name_ja": "香春駅",
  "town": "Q573632",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -264,5 +264,81 @@
  "kana": {
   "name_ja": "香春駅",
   "kana": "かわらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "香春町では1935年に浅野セメント（後の太平洋セメント）香春工場が進出し、セメント産業を中心に発展した。香春駅は1915年に小倉鉄道の上香春駅として開設された。",
+   "en": "In Kawara Town, the Kawara Plant of Asano Cement (later Taiheiyo Cement) moved in in 1935, and the town developed around the cement industry. Kawara Station opened in 1915 as Kamikawara Station on a railway company's line.",
+   "quotes": [
+    "1935年には石灰石を産出する「香春鉱山」に浅野セメント（後の太平洋セメント）香春工場が進出し、セメント産業を中心に発展した。",
+    "1915年（大正4年）4月1日：小倉鉄道の上香春駅（かみかわらえき）として開設、旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "香春駅は香春町にあるJR九州の日田彦山線の駅である。駅前にはタクシーが1台程度待機しており、自家用車用の駐車場もある。",
+   "en": "Kawara Station is a JR Kyushu station in Kawara Town on the Hitahikosan Line. About one taxi usually waits in front of the station, and there is also a parking lot for private cars.",
+   "quotes": [
+    "香春駅（かわらえき）は、福岡県田川郡香春町大字香春にある、九州旅客鉄道（JR九州）日田彦山線の駅である。",
+    "駅前にタクシーが1台程度待機しており、自家用車用の駐車場もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）3月16日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "香春駅",
+    109909388
+   ],
+   [
+    "香春町",
+    112227688
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "香春町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E6%98%A5%E7%94%BA",
+    "revision": 112227688,
+    "revision_time": "2026-12-20T13:30:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A6%99%E6%98%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 歴代町長"
+    ],
+    "qid": "Q573632",
+    "chars": 1050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "香春町の中心市街地にある駅の歴史",
+     "quotes": [
+      "香春町の南西部の中心市街地に位置する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

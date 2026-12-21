@@ -2,7 +2,7 @@
  "station_id": "Q1044127",
  "name_ja": "嵯峨嵐山駅",
  "town": "Q580186",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -525,5 +525,87 @@
  "kana": {
   "name_ja": "嵯峨嵐山駅",
   "kana": "さがあらしやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは嵯峨天皇が嵯峨離宮を建てるなど多くの貴族がこの地に馴染み、嵐山に遊んだ場所である。戦国時代以降は桂川の水運が盛んとなり、嵯峨周辺に豪商が成長した。",
+   "en": "Around the station, many nobles became familiar with the area, as when an emperor built a detached palace there, and it was a place where people went to enjoy a famous scenic mountain spot. After the Sengoku period, river transport on the local river flourished, and wealthy merchants grew up in the surrounding area.",
+   "quotes": [
+    "嵯峨天皇が嵯峨離宮（後の大覚寺）を建てたりするなど多くの貴族はこの地に馴染み、また嵐山に遊んだ。",
+    "戦国時代以降より桂川の水運が盛んとなり、嵯峨周辺に豪商が成長したが、その中で嵐山の豪商角倉了以が徳川幕府と結びつき、保津川（桂川）ほか各地の河川の開削を行った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は京都府京都市右京区にある、JR西日本山陰本線の駅である。今や嵐山・嵯峨野地区を代表する観光スポットのひとつである嵯峨野観光線が乗り入れ、同路線へ乗り継ぐ利用者が多く見られる。",
+   "en": "This station is a JR West station on the San'in Main Line, located in Ukyō Ward, Kyoto, Kyoto Prefecture. Now a sightseeing line, one of the leading tourist attractions of the Arashiyama and Sagano area, runs into the station, and many passengers transfer to it.",
+   "quotes": [
+    "嵯峨嵐山駅（さがあらしやまえき）は、京都府京都市右京区嵯峨天龍寺車道町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "今や嵐山・嵯峨野地区を代表する観光スポットのひとつである嵯峨野観光線が乗り入れているため、同路線へ乗り継ぐ利用者が多く見られる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "嵯峨嵐山駅",
+    110988077
+   ],
+   [
+    "右京区",
+    112074940
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "右京区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%B3%E4%BA%AC%E5%8C%BA",
+    "revision": 112074940,
+    "revision_time": "2026-12-08T16:08:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%B3%E4%BA%AC%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q580186",
+    "chars": 964
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "嵯峨野・嵐山へのJR玄関口の歴史",
+     "quotes": [
+      "関西有数の観光名所である嵯峨野・嵐山へのJRにおける玄関口であり、嵯峨野観光鉄道における嵯峨野側の起点駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "6月14日：橋上駅舎が開業。"
+    }
+   }
+  ]
  }
 }

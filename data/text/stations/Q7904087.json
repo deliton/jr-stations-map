@@ -107,5 +107,107 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "敬川駅",
+  "kana": "うやがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "敬川駅がある江津市は、江の川の舟運と日本海の海運の要所として栄えた。1920年（大正9年）の山陰本線の開通により舟運は衰え、商業の中心が浜田へ移動した。",
+   "en": "Uyagawa Station is in Gōtsu-shi, a city that prospered as a hub of river transport on the local river and sea transport on the Sea of Japan. In 1920, the opening of the San'in Main Line caused river transport to decline, and the commercial center moved to Hamada.",
+   "quotes": [
+    "江の川の渡津集落から発展し、古くから舟運と日本海の海運の要所として繁栄した。",
+    "1920年（大正9年）の山陰本線の開通により、舟運は衰え、商業の中心が浜田へ移動した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "蔵屋敷",
+    "reading": null,
+    "term_en": "Riverside warehouses",
+    "ja": "蔵屋敷は、河岸に立ち並んだ倉庫のことである。",
+    "en": "Riverside warehouses are warehouses lined up along a riverbank.",
+    "quotes": [
+     "千石船の出入りする物品の集散地として、河岸に廻船問屋や倉庫（蔵屋敷）が立ち並んだ。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "敬川駅",
+    112232707
+   ],
+   [
+    "江津市",
+    112224789
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%B4%A5%E5%B8%82",
+    "revision": 112224789,
+    "revision_time": "2026-12-20T09:25:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q850395",
+    "chars": 1897
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "舟運と海運の要所として繁栄した地域",
+     "quotes": [
+      "江の川の渡津集落から発展し、古くから舟運と日本海の海運の要所として繁栄した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "敬川駅は島根県江津市にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。駅の周辺には敬川八幡宮や敬川饅頭中田屋などがある。",
+     "quotes": [
+      "敬川駅（うやがわえき）は、島根県江津市敬川町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "敬川八幡宮",
+      "敬川饅頭中田屋"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "天領",
+     "text": "天領は、幕府領の別の呼び方である。",
+     "quotes": [
+      "近世は幕府領（天領）になり、その中心部を山陰道が貫き、東は大森銀山、西は浜田へと向かっていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1131017",
  "name_ja": "弁天町駅",
  "town": "Q1365114",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -366,5 +366,89 @@
  "kana": {
   "name_ja": "弁天町駅",
   "kana": "べんてんちょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大阪築港への入口",
+   "en": "Gateway to the Port Development Area",
+   "quotes": [
+    "天保山を擁する大阪築港への入口に当たる駅で、JR西日本の大阪環状線と、Osaka Metro中央線との乗換駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、かつて淀川河口の三角州の小島の一画に当たる。江戸時代には10新田が開発された。",
+   "en": "The area around the station formerly corresponds to part of Oshima, a delta islet at a river mouth. During the Edo period, 10 new fields were developed.",
+   "quotes": [
+    "かつては淀川河口の三角州、難波八十島（なにわのやそしま）と形容された無数の小島の一画に当たる。",
+    "江戸時代になると、当区域には下記の10新田が開発された（人名は開発者）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "弁天町駅は大阪府大阪市港区にあり、JR西日本の大阪環状線とOsaka Metro中央線が乗り入れる。JR西日本の新駅舎が供用を開始している。",
+   "en": "Bentenchō Station is in Minato Ward, Osaka, Osaka Prefecture, where the Osaka Loop Line and the Osaka Metro Central Line run through. The new station building of JR West has opened for use.",
+   "quotes": [
+    "弁天町駅（べんてんちょうえき）は、大阪府大阪市港区波除（なみよけ）三丁目にある、西日本旅客鉄道（JR西日本）・大阪市高速電気軌道 (Osaka Metro) の駅である。",
+    "3月1日：JR西日本の新駅舎が供用開始。みどりの券売機プラスを導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2025,
+   "quote": "3月1日：JR西日本の新駅舎が供用開始。みどりの券売機プラスを導入。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "弁天町駅",
+    111317783
+   ],
+   [
+    "港区 (大阪市)",
+    112229645
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "港区 (大阪市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+    "revision": 112229645,
+    "revision_time": "2026-12-20T16:45:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%AF%E5%8C%BA+%28%E5%A4%A7%E9%98%AA%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1365114",
+    "chars": 1649
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "難波八十島",
+     "text": "淀川河口の三角州にあった無数の小島を指す語である。",
+     "quotes": [
+      "かつては淀川河口の三角州、難波八十島（なにわのやそしま）と形容された無数の小島の一画に当たる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

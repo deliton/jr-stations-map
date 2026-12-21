@@ -2,7 +2,7 @@
  "station_id": "Q844635",
  "name_ja": "相原駅",
  "town": "Q210628",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -296,5 +296,93 @@
  "kana": {
   "name_ja": "相原駅",
   "kana": "あいはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "相原駅の周辺は、境川を挟んで東京都町田市側と神奈川県相模原市側にまたがる地域である。橋本地区の人々が駅の設置運動を起こし用地を寄付したため、橋本駅がこの相原駅とわずか1.9 kmの距離に設けられた。",
+   "en": "The area around Aihara Station spans both sides of a river, the Machida side in Tokyo and the Sagamihara side in Kanagawa Prefecture. Residents of the Hashimoto district started a campaign for a station and donated the land, so Hashimoto Station was built just 1.9 km from Aihara Station.",
+   "quotes": [
+    "「相原」は、境川を挟んで東京都町田市側と神奈川県相模原市側にまたがる地名である。",
+    "しかし橋本地区の人々が駅の設置運動を起こし、用地を寄付したため駅が設けられた。橋本駅はこの相原駅とわずか1.9 kmしか離れておらず、当時としては近接した駅間距離となったのはそのような経緯があるためである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "相原駅は東京都町田市相原町にあり、JR東日本横浜線の駅である。2003年6月1日から現在の橋上駅舎が使用されている。",
+   "en": "Aihara Station is in Aihara Town, Machida, Tokyo, and is a station on the Yokohama Line of JR East. The current elevated station building has been in use since June 1, 2003.",
+   "quotes": [
+    "相原駅（あいはらえき）は、東京都町田市相原町にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
+    "2003年（平成15年）6月1日：現在の橋上駅舎を使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "留置線",
+    "reading": null,
+    "term_en": "holding line",
+    "ja": "留置線は、車両を留め置いておく線路である。",
+    "en": "A holding line is a track where rail cars are kept parked.",
+    "quotes": [
+     "開業当時は、車両の留置線や乗務員の宿泊設備があったことから、深夜と早朝に当駅を終着、始発とする列車が運転されていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2003,
+   "quote": "2003年（平成15年）6月1日：現在の橋上駅舎を使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "相原駅",
+    111891505
+   ],
+   [
+    "町田市",
+    112122319
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "町田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82",
+    "revision": 112122319,
+    "revision_time": "2026-12-12T10:42:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%BA%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から太平洋戦争まで",
+     "歴史 / 太平洋戦争後"
+    ],
+    "qid": "Q210628",
+    "chars": 2580
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と駅名の由来",
+     "quotes": [
+      "「相原」という駅名は、開設当時にこの駅周辺が東京府南多摩郡堺村相原に属していたことによる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

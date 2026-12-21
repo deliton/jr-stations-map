@@ -2,7 +2,7 @@
  "station_id": "Q5355357",
  "name_ja": "甲斐大島駅",
  "town": "Q1204435",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,117 @@
  "kana": {
   "name_ja": "甲斐大島駅",
   "kana": "かいおおしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は富士川沿いに田畑が開けた地域である。富士川に並行して走る県道10号に沿って小さな集落があり、対岸の光子沢地域にも集落が点在している。",
+   "en": "The area around the station is a region where fields have opened up along the Fujikawa River. Small settlements line Prefectural Route 10, which runs alongside the Fujikawa, and scattered settlements also lie in an area on the opposite bank.",
+   "quotes": [
+    "駅周辺は富士川沿いに田畑が開け、富士川に並行して走る県道10号に沿って小さな集落がある。",
+    "富士川の対岸の、富士川から少し入った所に身延町光子沢という地域があり、国道52号や県道813号が通り、集落が点在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "甲斐大島駅は山梨県南巨摩郡身延町にあり、東海旅客鉄道（JR東海）身延線の駅である。2000年に2代目駅舎に改築された。",
+   "en": "Kai-Ōshima Station is in Minobu, Yamanashi Prefecture, and is a station on the Minobu Line operated by JR Central. In 2000 it was rebuilt with a second station building.",
+   "quotes": [
+    "甲斐大島駅（かいおおしまえき）は、山梨県南巨摩郡身延町大島にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "2000年（平成12年）2月：2代目駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員を置かない駅となることである。",
+    "en": "A station that has no station staff assigned to it.",
+    "quotes": [
+     "1983年（昭和58年）6月1日：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）2月：2代目駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "甲斐大島駅",
+    111835015
+   ],
+   [
+    "身延町",
+    112163853
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "身延町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E7%94%BA",
+    "revision": 112163853,
+    "revision_time": "2026-12-15T15:43:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BA%AB%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204435",
+    "chars": 1606
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富士身延鉄道の開設と駅周辺の歩み",
+     "quotes": [
+      "1919年（大正8年）4月8日：富士身延鉄道線が南部内船駅から延伸、その終着駅として開設。旅客・貨物取扱開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国有化",
+     "text": "富士身延鉄道が国に買収され、鉄道省の路線となったことである。",
+     "quotes": [
+      "1941年（昭和16年）5月1日：国有化され、鉄道省身延線の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄分割民営化",
+     "text": "国鉄が分割され、JR各社が発足したことである。",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

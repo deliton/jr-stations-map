@@ -2,7 +2,7 @@
  "station_id": "Q7688330",
  "name_ja": "龍岡城駅",
  "town": "Q495821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,76 @@
  "kana": {
   "name_ja": "龍岡城駅",
   "kana": "たつおかじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は、1915年に佐久鉄道の大奈良停留場が開業し、1944年に運輸営業を休止した地域である。",
+   "en": "The area around the station is where Ōnara Teiryūjō, a stop of a local railway company, opened in 1915 and suspended transport operations in 1944.",
+   "quotes": [
+    "1915年（大正4年）12月28日：佐久鉄道 中込駅 - 羽黒下駅間の開通と同時に、大奈良停留場（おおならていりゅうじょう）として開業。旅客営業のみ。",
+    "1944年（昭和19年）11月11日：前日限りで運輸営業を休止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "龍岡城駅は、長野県佐久市にある東日本旅客鉄道（JR東日本）小海線の駅である。駅の周辺には長野県佐久平総合技術高等学校の臼田キャンパスや五稜郭展望台（田口城址）などがある。",
+   "en": "Tatsuokajō Station is a JR East station on the Koumi Line in Saku, Nagano Prefecture. Around the station are the Usuda campus of a prefectural technical high school and a lookout on the ruins of a former castle.",
+   "quotes": [
+    "龍岡城駅（たつおかじょうえき）は、長野県佐久市田口切合にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+    "長野県佐久平総合技術高等学校 臼田キャンパス",
+    "五稜郭展望台（田口城址）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "龍岡城駅",
+    111900839
+   ],
+   [
+    "佐久市",
+    112198477
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐久市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B8%82",
+    "revision": 112198477,
+    "revision_time": "2026-12-18T08:51:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q495821",
+    "chars": 244
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "佐久鉄道の開通と駅の変遷",
+     "quotes": [
+      "1915年（大正4年）12月28日：佐久鉄道 中込駅 - 羽黒下駅間の開通と同時に、大奈良停留場（おおならていりゅうじょう）として開業。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

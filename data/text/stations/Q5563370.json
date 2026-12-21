@@ -2,7 +2,7 @@
  "station_id": "Q5563370",
  "name_ja": "祇園駅",
  "town": "Q335427",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -101,5 +101,102 @@
  "kana": {
   "name_ja": "祇園駅",
   "kana": "ぎおんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "建設費112万円を地元が全額負担して建設された請願駅",
+   "en": "Petition station built with local funds of 1.12 million yen",
+   "quotes": [
+    "建設費112万円を地元が全額負担して建設された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "祇園駅の周りは、南側に中小商店や住宅地が広がり、北側は田園地帯が広がる場所である。",
+   "en": "The area around Gion Station has small shops and housing to the south, while farmland spreads to the north.",
+   "quotes": [
+    "駅前周辺（南側）には中小商店や住宅地が広がる。",
+    "駅入口反対側（北側）は田園地帯が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "祇園駅は、千葉県木更津市にある東日本旅客鉄道（JR東日本）久留里線の駅である。駅前の駐車場は、木更津市が管理する月極駐車場となった。",
+   "en": "Gion Station is a station on the Kururi Line, operated by JR East, in Kisarazu, Chiba Prefecture. The parking lot in front of the station is now a monthly parking lot managed by Kisarazu.",
+   "quotes": [
+    "祇園駅（ぎおんえき）は、千葉県木更津市祇園にある、東日本旅客鉄道（JR東日本）久留里線の駅である。",
+    "駅前の駐車場は無料開放されていたが、木更津市が管理する月極駐車場となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "木更津船",
+    "reading": null,
+    "term_en": "Kisarazu boat",
+    "ja": "木更津から江戸にやってくる五大力船の通称である。",
+    "en": "The common name for the Five Power boats that came from Kisarazu to Edo.",
+    "quotes": [
+     "木更津から江戸にやってくる五大力船は通称木更津船と呼ばれ、歌川広重の浮世絵にも描かれている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "祇園駅 (千葉県)",
+    109226476
+   ],
+   [
+    "木更津市",
+    111847584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "木更津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82",
+    "revision": 111847584,
+    "revision_time": "2026-11-21T07:52:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 古代 - 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q335427",
+    "chars": 6078
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "半手",
+     "text": "戦国期に領土を争う両勢力が、紛争地の租税を暫定的に半分ずつにすることである。",
+     "quotes": [
+      "戦国期に領土を争う両勢力が紛争地の租税を暫定的に半分ずつにする事"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

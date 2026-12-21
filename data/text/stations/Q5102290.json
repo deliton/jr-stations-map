@@ -2,7 +2,7 @@
  "station_id": "Q5102290",
  "name_ja": "千歳駅",
  "town": "Q693237",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -420,5 +420,95 @@
  "kana": {
   "name_ja": "千歳駅",
   "kana": "ちとせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "太平洋と日本海を繋ぐ交通の要衝",
+   "en": "Transport hub linking the Pacific and the Sea of Japan",
+   "quotes": [
+    "太平洋と日本海を繋ぐ交通の要衝「千歳越え、シコツ越え」として知られていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "千歳は札幌の低地帯と勇払原野の間にあり、太平洋と日本海を繋ぐ交通の要衝「千歳越え、シコツ越え」として知られていた。この地域はアイヌと和人が交易する場として16の場所（シコツ十六場所）があり、江戸時代にはユウフツ場所に編入されて千歳川会所が置かれている。",
+   "en": "Chitose lies between the lowlands of Sapporo and the Yūfutsu Harano, and was known as a crossing route linking the Pacific and the Sea of Japan. This area had sixteen trading posts where the Ainu and Japanese people traded, and in the Edo period it was incorporated into the Yūfutsu trading post, where a trading office on the Chitose River was set up.",
+   "quotes": [
+    "千歳（シコツ）は札幌の低地帯と勇払原野の間にあり、太平洋と日本海を繋ぐ交通の要衝「千歳越え、シコツ越え」として知られていた。",
+    "この地域はアイヌと和人が交易する場として16の場所（シコツ十六場所）があり、江戸時代にはユウフツ場所に編入されて千歳川会所が置かれている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "千歳駅は北海道千歳市にあり、北海道旅客鉄道（JR北海道）千歳線の駅である。千歳市の代表駅であり、石勝線直通列車は全列車当駅発着である。",
+   "en": "Chitose Station is in Chitose, Hokkaido, and is a station on the Chitose Line operated by JR Hokkaido. It is the main station of Chitose, and all Sekishō Line through trains start and end at this station.",
+   "quotes": [
+    "千歳駅（ちとせえき）は、北海道千歳市千代田町7丁目にある、北海道旅客鉄道（JR北海道）千歳線の駅。",
+    "千歳市の代表駅。",
+    "また、普通列車は当駅を境に札幌方面、苫小牧・室蘭方面へ折り返しとなる列車も多く、石勝線直通列車は全列車当駅発着である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "シコツ十六場所",
+    "reading": null,
+    "term_en": "sixteen trading posts",
+    "ja": "アイヌと和人が交易する場として16の場所があったことを示す語である。",
+    "en": "Indicates that there were sixteen places where the Ainu and Japanese people traded.",
+    "quotes": [
+     "この地域はアイヌと和人が交易する場として16の場所（シコツ十六場所）があり、江戸時代にはユウフツ場所に編入されて千歳川会所が置かれている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千歳駅 (北海道)",
+    111809122
+   ],
+   [
+    "千歳市",
+    112164017
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千歳市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%AD%B3%E5%B8%82",
+    "revision": 112164017,
+    "revision_time": "2026-12-15T16:05:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E6%AD%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q693237",
+    "chars": 3479
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1980,
+     "quote": "10月1日：4代目駅舎（高架駅）開業。"
+    }
+   }
+  ]
  }
 }

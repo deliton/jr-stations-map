@@ -2,7 +2,7 @@
  "station_id": "Q872051",
  "name_ja": "用宗駅",
  "town": "Q174691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,77 @@
  "kana": {
   "name_ja": "用宗駅",
   "kana": "もちむねえき"
+ },
+ "story": {
+  "title": {
+   "ja": "静岡市最南端の駅",
+   "en": "Shizuoka's southernmost station",
+   "quotes": [
+    "静岡市最南端の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "用宗駅は静岡県静岡市駿河区にあり、東海旅客鉄道（JR東海）東海道本線の駅である。バス路線としてしずてつジャストラインの93用宗線が通る。",
+   "en": "Mochimune Station is in Suruga Ward, Shizuoka, Shizuoka Prefecture. It is a station on the Tōkaidō Main Line operated by JR Central. A bus route, the Mochimune Line 93 run by Shizutetsu Justline, also passes through.",
+   "quotes": [
+    "用宗駅（もちむねえき）は、静岡県静岡市駿河区用宗城山町にある、東海旅客鉄道（JR東海）東海道本線の駅。",
+    "しずてつジャストライン",
+    "93用宗線 新静岡行"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "用宗駅",
+    111042275
+   ],
+   [
+    "静岡市",
+    112200314
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "静岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82",
+    "revision": 112200314,
+    "revision_time": "2026-12-18T11:28:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%99%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 静清地域（古代〜江戸時代）",
+     "歴史 / 静岡市（先代）（2003年清水市と合併前）",
+     "歴史 / 現在の静岡市（合併後）"
+    ],
+    "qid": "Q174691",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "用宗駅は1909年（明治42年）11月1日に開業した。駅の周りには用宗城跡がある。",
+     "quotes": [
+      "1909年（明治42年）11月1日：開業。一般駅。",
+      "用宗城跡"
+     ]
+    }
+   }
+  ]
  }
 }

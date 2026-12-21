@@ -2,7 +2,7 @@
  "town_id": "Q1348827",
  "name_ja": "庄内町",
  "name_en": "Shōnai",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,9 @@
    "quotes": [
     "1894年（明治27年）10月22日：庄内地震により59人死亡。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1971年（昭和46年）7月に集中豪雨が発生し、狩川で総雨量288ミリメートルを記録した。",
@@ -65,7 +67,9 @@
    "quotes": [
     "1971年（昭和46年）7月：狩川で総雨量288ミリメートルを記録する集中豪雨発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1971年7月の集中豪雨",
+   "title_en": "July 1971 torrential rain"
   },
   {
    "ja": "2006年（平成18年）2月12日に豪雪があり、狩川で観測史上最大となる162センチメートルの積雪を記録した。",
@@ -73,7 +77,9 @@
    "quotes": [
     "2006年（平成18年）2月12日：平成18年豪雪により、狩川で観測史上最大となる162センチメートルの積雪を記録。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2006年2月の豪雪と積雪",
+   "title_en": "February 2006 heavy snow and snow cover"
   },
   {
    "ja": "2024年（令和6年）7月25日に庄内町へ大雨特別警報が発令され、北楯大堰が堰き止められた。",
@@ -81,9 +87,19 @@
    "quotes": [
     "2024年（令和6年）7月25日：庄内町に大雨特別警報が発令。北楯大堰が堰き止められたほか、肝煎で町道が2件落橋する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2024年7月の大雨特別警報",
+   "title_en": "July 2024 heavy rain emergency warning"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "庄内地震による死者"
+  }
+ ]
 }

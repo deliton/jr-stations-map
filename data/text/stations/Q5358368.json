@@ -2,7 +2,7 @@
  "station_id": "Q5358368",
  "name_ja": "五日市駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -334,5 +334,115 @@
  "kana": {
   "name_ja": "五日市駅",
   "kana": "いつかいちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "五日市駅の周辺は、山陽道沿線の行政の中心地として発展した広島市の一部である。1899年に山陽鉄道の駅として開業し、1985年に所在地の五日市町が広島市に編入合併された。",
+   "en": null,
+   "quotes": [
+    "安土桃山時代の開府以降、山陽道沿線の行政の中心地として、広島市は発展した。",
+    "1899年（明治32年）12月8日：山陽鉄道己斐駅（現・西広島駅） - 廿日市駅間に新設。旅客・貨物取扱開始。",
+    "1985年（昭和60年）3月20日：所在地五日市町が広島市に編入合併、国鉄（→JR）特定都区市内制度における「広島市内」の駅となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "五日市駅は広島市佐伯区にあり、西日本旅客鉄道山陽本線の駅である。広島電鉄宮島線の広電五日市駅と一体化されている。",
+   "en": null,
+   "quotes": [
+    "五日市駅（いつかいちえき）は広島県広島市佐伯区五日市駅前一丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-R06。",
+    "広島電鉄宮島線広電五日市駅と一体化されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "station building over the tracks",
+    "ja": "橋上駅舎とは、線路の上に設けられた駅舎のことである。",
+    "en": "A station building over the tracks is a station building built above the railway tracks.",
+    "quotes": [
+     "11月1日：橋上駅舎化（但し、この時点では自由通路は未完成）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五日市駅",
+    110511044
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陽道と広島湾の水運",
+     "quotes": [
+      "7-8世紀の律令の時代には古安芸郡（現在の広島県の西半分）には11ヶ郷があり可部近辺が漢弁郷と呼ばれ、太田川、根之谷川、三篠川の合流地点であり出雲往還および石見往還の分岐点として栄えていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "特定都区市内制度",
+     "text": "特定都区市内制度とは、国鉄の運賃計算で都市内の駅を一括して扱う制度である。",
+     "quotes": [
+      "1985年（昭和60年）3月20日：所在地五日市町が広島市に編入合併、国鉄（→JR）特定都区市内制度における「広島市内」の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Itsukaichi Station's surroundings are part of Hiroshima City, which developed as an administrative center along the old highway corridor. The station opened in 1899 as a station of the San'yō Railway, and in 1985 the town of Itsukaichi, where it is located, was merged into Hiroshima City."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Itsukaichi Station is in Saeki Ward, Hiroshima. It is a station on the San'yō Main Line operated by JR West. It is integrated with a tram station on a local tram line."
+   }
+  ]
  }
 }

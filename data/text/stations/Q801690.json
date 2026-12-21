@@ -2,7 +2,7 @@
  "station_id": "Q801690",
  "name_ja": "大井町駅",
  "town": "Q11432118",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -487,5 +487,107 @@
  "kana": {
   "name_ja": "大井町駅",
   "kana": "おおいまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "延喜式に東海道の宿駅名として見える大井は、鎌倉時代には大井氏が土着して大井郷と呼ばれた地域である。江戸時代には鈴ヶ森刑場が置かれた。",
+   "en": null,
+   "quotes": [
+    "延喜式に東海道の宿駅名として見える。",
+    "鎌倉時代には紀実春が土着して大井氏を名乗り、大井郷と呼ばれた。江戸時代には鈴ヶ森刑場（南大井）が置かれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は東京都品川区大井一丁目にあり、JR東日本・東急電鉄・東京臨海高速鉄道（TWR）の駅である。JR東日本の駅ビル「アトレ大井町」と「アトレ大井町2」が併設され、駅周辺には品川区の公共施設が集中している。",
+   "en": "The station is in Shinagawa, Tokyo, and serves JR East, Tokyu Railways and Tokyo Waterfront Area Rapid Transit (TWR). Two JR East station buildings are attached to the station, and many Shinagawa public facilities are concentrated around it.",
+   "quotes": [
+    "大井町駅（おおいまちえき）は、東京都品川区大井一丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京臨海高速鉄道（TWR）の駅である。",
+    "駅周辺には、品川区の公共施設が集中している。",
+    "JR大井町駅中央口に駅ビルの「アトレ大井町」、JR大井町駅東口駅舎に「アトレ大井町2」がそれぞれ併設されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大井聯絡所",
+    "reading": null,
+    "term_en": "Ōi liaison office",
+    "ja": "1901年に国鉄東海道本線に開設された大井聯絡所は、1914年に駅に格上げされて大井町駅が開業する前身の施設である。",
+    "en": "The Ōi liaison office was opened on the JNR Tōkaidō Main Line in 1901. In 1914 it was upgraded to a station, and this predecessor facility became Ōimachi Station.",
+    "quotes": [
+     "3月15日：国鉄東海道本線に大井聯絡所を開設。",
+     "1914年（大正3年）12月20日：京浜線（京浜東北線の前身）運行開始に伴い、大井聯絡所を駅に格上げし大井町駅が開業する（旅客駅）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大井郷",
+    "reading": null,
+    "term_en": "Ōi district",
+    "ja": "鎌倉時代に紀実春が土着して大井氏を名乗った際に呼ばれた地名である。",
+    "en": "The place name used when a man who settled there in the Kamakura period took the name of the Ōi clan.",
+    "quotes": [
+     "鎌倉時代には紀実春が土着して大井氏を名乗り、大井郷と呼ばれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大井町駅",
+    112215126
+   ],
+   [
+    "大井 (品川区)",
+    110802756
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大井 (品川区)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BA%95_%28%E5%93%81%E5%B7%9D%E5%8C%BA%29",
+    "revision": 110802756,
+    "revision_time": "2026-08-28T01:46:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E4%BA%95+%28%E5%93%81%E5%B7%9D%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 町名の変遷"
+    ],
+    "qid": "Q11432118",
+    "chars": 722
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の歴史と駅の変遷",
+     "quotes": [
+      "大井町駅（おおいまちえき）は、東京都品川区大井一丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京臨海高速鉄道（TWR）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The Ōi, which appears as a post-station name on the old highway in the Engi-era code of laws, was an area where a local clan settled in the Kamakura period and was known as Ōi-gō. In the Edo period, an execution ground was set up there."
+   }
+  ]
  }
 }

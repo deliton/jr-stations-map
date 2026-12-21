@@ -2,7 +2,7 @@
  "station_id": "Q5891998",
  "name_ja": "保内駅",
  "town": "Q817273",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,102 @@
  "kana": {
   "name_ja": "保内駅",
   "kana": "ほないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旗本小浜民部の支配下にあった保内",
+   "en": "Honai under the Hatamoto Obama Minbu",
+   "quotes": [
+    "保内地区はもともと幕領であり、旗本小浜民部の支配下にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "保内地区はもともと幕領であり、旗本小浜民部の支配下にあった。低湿地で水田としては不向きであったため、「穂が無い」土地として地名「保内」の由来となったと伝わる。",
+   "en": "Honai area was originally a shogunate domain and was under the control of the hatamoto Obama Minbu. Because the low, wet ground was unsuitable for rice paddies, it is said that the name Honai, meaning \"no ears of grain\" land, came from this.",
+   "quotes": [
+    "保内地区はもともと幕領であり、旗本小浜民部の支配下にあった。",
+    "低湿地で水田としては不向きであったため、「穂が無い」土地として地名「保内」の由来となったと伝わる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "保内駅は新潟県三条市上保内にある、JR東日本信越本線の駅である。現駅舎は2000年2月29日に改築された。",
+   "en": "Honai Station is a JR East station on the Shin'etsu Main Line, located in Kaminohonai, Sanjō-shi, Niigata Prefecture. The current station building was rebuilt on February 29, 2000.",
+   "quotes": [
+    "保内駅（ほないえき）は、新潟県三条市上保内にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "2000年（平成12年）2月29日：現駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）2月29日：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "保内駅",
+    110012887
+   ],
+   [
+    "三条市",
+    112207026
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三条市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E5%B8%82",
+    "revision": 112207026,
+    "revision_time": "2026-12-19T02:08:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 年表 / 江戸時代以前",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代（旧三条市）",
+     "歴史 / 年表 / 平成時代（新市）",
+     "歴史 / 年表 / 令和時代",
+     "経済 / 三条市における金物業の歴史"
+    ],
+    "qid": "Q817273",
+    "chars": 6197
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "保内",
+     "en": "Honai"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "小浜",
+     "en": "Obama"
+    }
+   }
+  ]
  }
 }

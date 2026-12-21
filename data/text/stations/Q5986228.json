@@ -2,7 +2,7 @@
  "station_id": "Q5986228",
  "name_ja": "市波駅",
  "town": "Q201618",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,5 +116,113 @@
  "kana": {
   "name_ja": "市波駅",
   "kana": "いちなみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越美北線と豪雨による運休・再開の歴史",
+   "en": "Etsumi-Hoku Line Suspensions and Resumptions Due to Torrential Rain",
+   "quotes": [
+    "2004年（平成16年）7月18日：豪雨に伴い、越美北線全線運休。",
+    "2007年（平成19年）6月30日：最後まで不通だった、一乗谷駅 - 当駅 - 美山駅間運行再開。この間、代行バス乗り場は駅前にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "市波駅の周りは、1960年に越美北線の越前花堂駅－勝原駅間が開通したときに開設された駅である。福井市は1889年に市制を施行して福井市が発足した。",
+   "en": "The area around Ichinami Station is a station that opened in 1960, when the Echizen-Hanandō to Kadohara section of the Etsumi-Hoku Line opened. Fukui became a city in 1889, when it adopted the city system.",
+   "quotes": [
+    "1960年（昭和35年）12月15日：国鉄越美北線越前花堂駅 - 勝原駅間開通に開設。無人駅。",
+    "1889年（明治22年）4月1日 - 市制の施行により、足羽郡福井城下及び石場畑方の区域をもって、福井市が発足する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "市波駅は福井県福井市市波町にあり、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。駅前には市波郵便局があり、近くに福井市下宇坂小学校、美山森林温泉、国道158号がある。",
+   "en": "Ichinami Station is in Ichinami Town, Fukui, Fukui Prefecture, and is a station on the Etsumi-Hoku Line, operated by JR West. The line also has another name, which is not given in English. In front of the station is a post office. Nearby are an elementary school in Fukui, the Miyama Forest Hot Spring, and Kokudō 158.",
+   "quotes": [
+    "市波駅（いちなみえき）は、福井県福井市市波町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+    "市波郵便局\n福井市下宇坂小学校\n美山森林温泉\n国道158号"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "分割民営化",
+    "reading": null,
+    "term_en": "privatization through division",
+    "ja": "分割民営化は、国鉄が分割されて民営化されたことである。",
+    "en": "Breakup and privatization means that JNR was divided and privatized.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市波駅",
+    110888477
+   ],
+   [
+    "福井市",
+    112216787
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福井市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82",
+    "revision": 112216787,
+    "revision_time": "2026-12-19T17:35:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q201618",
+    "chars": 2799
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "越美北線",
+     "text": "越美北線は、市波駅が属する鉄道路線である。",
+     "quotes": [
+      "市波駅（いちなみえき）は、福井県福井市市波町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅は、駅員が置かれていない駅のことである。",
+     "quotes": [
+      "1960年（昭和35年）12月15日：国鉄越美北線越前花堂駅 - 勝原駅間開通に開設。無人駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

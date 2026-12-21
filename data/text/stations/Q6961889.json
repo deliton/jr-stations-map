@@ -2,7 +2,7 @@
  "station_id": "Q6961889",
  "name_ja": "波野駅",
  "town": "Q733681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,130 @@
  "kana": {
   "name_ja": "波野駅",
   "kana": "なみのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・波野村の名を冠する駅の周り",
+   "en": "Around a Station Named After the Former Namino Village",
+   "quotes": [
+    "旧・波野村の名を冠するものの、中心部へは隣の滝水駅のほうが近く、周囲には森林とわずかな集落しか存在しない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "波野駅は熊本県阿蘇市にあり、豊肥本線の駅である。標高754メートルは九州の鉄道駅で最も高く、駅の周りには森林とわずかな集落しか存在しない。",
+   "en": "Namino Station is in Aso, Kumamoto Prefecture, and is a station on the Hōhi Main Line. At 754 metres above sea level, it is the highest railway station in Kyushu, and the area around it has only forest and a small number of settlements.",
+   "quotes": [
+    "波野駅（なみのえき）は、熊本県阿蘇市波野大字波野にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "標高は754メートルと、九州の鉄道駅では最も高い。",
+    "旧・波野村の名を冠するものの、中心部へは隣の滝水駅のほうが近く、周囲には森林とわずかな集落しか存在しない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "閼宗県",
+    "reading": null,
+    "term_en": null,
+    "ja": "閼宗県は、『筑紫風土記』に肥後国の県（あがた）として記された阿蘇国の表記である。",
+    "en": null,
+    "quotes": [
+     "『筑紫風土記』に肥後国閼宗県（あそのあがた）という県（あがた）として記される。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "阿蘇国造",
+    "reading": null,
+    "term_en": "Aso provincial chief",
+    "ja": "阿蘇国造は、『国造本紀』によれば阿蘇国を支配した人物であり、阿蘇氏はその子孫とされる。",
+    "en": null,
+    "quotes": [
+     "『国造本紀』によれば、阿蘇国を支配したのは阿蘇国造である。阿蘇氏はその子孫とされる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "波野駅",
+    110372556
+   ],
+   [
+    "阿蘇市",
+    112228054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿蘇市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B8%82",
+    "revision": 112228054,
+    "revision_time": "2026-12-20T14:00:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%98%87%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q733681",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "波野駅の周りは、1889年に波野村が発足した地域である。1954年以降は阿蘇町や一の宮町とは別の村として存続したが、2005年に阿蘇町・一の宮町・波野村が合併して阿蘇市が誕生する。",
+     "quotes": [
+      "1889年4月1日 - 町村制度施行により、現在の市域にあたる以下の各村が発足。",
+      "阿蘇郡内牧村・黒川村・永水村・尾ヶ石村・山田村・宮地村・古城村・中通村・坂梨村・波野村",
+      "2005年2月11日 - 阿蘇町・一の宮町・波野村が新設合併・市制施行して阿蘇市が誕生する。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "あそのくに",
+     "en": "Asonokuni"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "あがた",
+     "en": "Agata"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Aso Agata region"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Aso Agata is an old written form of Asonokuni, recorded in an ancient regional gazetteer as an agata of Higo Province."
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "According to an ancient record of provincial chiefs, the Aso provincial chief was the ruler of Asonokuni, and the clan bearing the Aso name is said to be his descendants."
+   }
+  ]
  }
 }

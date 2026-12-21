@@ -2,7 +2,7 @@
  "station_id": "Q5640585",
  "name_ja": "箱石駅",
  "town": "Q502981",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,5 +190,110 @@
  "kana": {
   "name_ja": "箱石駅",
   "kana": "はこいしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "盛岡藩の外港として開かれた宮古の町",
+   "en": "Miyako, a Town Opened as Morioka Domain's Outer Port",
+   "quotes": [
+    "現在の宮古市の発祥は、盛岡藩主・南部利直によって盛岡藩（盛岡城下町）の外港として宮古の町が開かれたことに由来する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "箱石駅がある宮古市は、盛岡藩の外港として開かれた町である。江戸時代には三陸沿岸と江戸・関東を結ぶ海運が盛んになり、集荷した品を江戸へ移出する拠点となった。",
+   "en": "Miyako City, where Hakoishi Station is located, is a town that was opened as the outer port of the Morioka Domain. During the Edo period, shipping linking the coastal area facing the Pacific with the shogunal capital and its surrounding region flourished, and the town became a base for shipping collected goods to the capital.",
+   "quotes": [
+    "現在の宮古市の発祥は、盛岡藩主・南部利直によって盛岡藩（盛岡城下町）の外港として宮古の町が開かれたことに由来する。",
+    "江戸時代に三陸沿岸と江戸・関東とを結ぶ海運が盛んになると、沿岸漁村で産出される諸色や俵物を集荷し江戸へ移出するための拠点となり、前川善兵衛や鍬ヶ崎の和泉屋などの長崎俵物を扱う御用商人や、盛合家などの三陸の水産物を扱う有力商人や交易に携わる廻船問屋の活動が活発となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "閉伊街道",
+    "reading": null,
+    "term_en": "",
+    "ja": "閉伊街道は別名を宮古街道といい、現在の国道106号の前身である。",
+    "en": "This road, also known by another name, is the forerunner of Kokudō 106.",
+    "quotes": [
+     "承応3年（1654年）：閉伊街道（別名：宮古街道。現在の国道106号の前身）の大改修なる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "箱石駅",
+    110143864
+   ],
+   [
+    "宮古市",
+    112191642
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮古市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B8%82",
+    "revision": 112191642,
+    "revision_time": "2026-12-17T20:11:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%8F%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 盛岡藩の外港",
+     "歴史 / 宮古湾海戦",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 縄文時代 - 中世",
+     "歴史 / 沿革 / 江戸時代",
+     "歴史 / 沿革 / 明治 - 大正時代",
+     "歴史 / 沿革 / 昭和戦前期",
+     "歴史 / 沿革 / 戦後",
+     "歴史 / 沿革 / 平成時代",
+     "歴史 / 沿革 / 令和"
+    ],
+    "qid": "Q502981",
+    "chars": 6181
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "箱石駅は岩手県宮古市にある、JR東日本山田線の駅である。駅周辺には国道106号、閉伊川、判官神社、薬師塗漆工芸館などがある。",
+     "quotes": [
+      "箱石駅（はこいしえき）は、岩手県宮古市大字箱石にある、東日本旅客鉄道（JR東日本）山田線の駅。",
+      "国道106号",
+      "閉伊川",
+      "判官神社",
+      "薬師塗漆工芸館"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "アボルダージュ",
+     "text": "アボルダージュは接舷攻撃を指す語である。",
+     "quotes": [
+      "戊辰戦争においては、蝦夷地にて独立を図る榎本武揚・土方歳三らの旧幕府海軍艦隊（蝦夷共和国軍艦隊。総司令官：荒井郁之助。旗艦「回天丸」［艦長：甲賀源吾］）が、宮古湾の鍬ヶ崎湊（くわがさきみなと。現在の宮古港の前身）に停泊する新政府軍艦隊の主力艦である装甲艦「CSS Stonewall」（ストーンウォール［日本名：甲鉄艦］。1871年12月に「東艦」と改称）を奪取すべくアボルダージュ（接舷攻撃）作戦を決行した、いわゆる宮古湾海戦が勃発した。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

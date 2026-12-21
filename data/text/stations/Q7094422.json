@@ -2,7 +2,7 @@
  "station_id": "Q7094422",
  "name_ja": "小野駅",
  "town": "Q1347504",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,80 @@
  "kana": {
   "name_ja": "小野駅",
   "kana": "おのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宿場町小野宿と交通の要衝",
+   "en": null,
+   "quotes": [
+    "かつての宿場町小野宿であり、現在も宿場町の面影が残る。",
+    "2街道が交わる交通の要衝となっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りはかつての宿場町小野宿である。三州街道の宿場町として知られ、江戸時代初期までは中山道も小野宿を経由して2街道が交わる交通の要衝となっていた。",
+   "en": "The area around the station was once a post town on a highway. Until the early Edo period, a major highway also passed through the town, where two highways met to form a key transport hub.",
+   "quotes": [
+    "三河国へ向かう三州街道の宿場町として知られるが、江戸時代初期までは中山道も小野宿経由で下諏訪宿（今の下諏訪駅付近）から贄川宿（今の贄川駅付近）に抜けており、2街道が交わる交通の要衝となっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小野駅は長野県上伊那郡辰野町にあり、JR東日本中央本線（辰野支線）の駅である。駅周辺は住宅街になっており、現在も宿場町の面影が残る。",
+   "en": "Ono Station is in Tatsuno, Nagano Prefecture, and is a station on a branch line of the JR East Chūō Main Line. The area around the station is now residential, and traces of its past as a post town still remain.",
+   "quotes": [
+    "長野県上伊那郡辰野町大字小野にある、東日本旅客鉄道（JR東日本）中央本線（辰野支線）の駅である。",
+    "駅周辺は住宅街になっているほか、かつての宿場町小野宿であり、現在も宿場町の面影が残る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小野駅 (長野県)",
+    111384236
+   ],
+   [
+    "辰野町",
+    112198569
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "辰野町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BE%B0%E9%87%8E%E7%94%BA",
+    "revision": 112198569,
+    "revision_time": "2026-12-18T08:58:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BE%B0%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近現代 / 昭和時代",
+     "歴史 / 現代 / 平成時代"
+    ],
+    "qid": "Q1347504",
+    "chars": 322
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Former Post Town and Transport Hub"
+   }
+  ]
  }
 }

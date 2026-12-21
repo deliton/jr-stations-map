@@ -2,7 +2,7 @@
  "station_id": "Q4388236",
  "name_ja": "近永駅",
  "town": "Q1351015",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -230,5 +230,111 @@
  "kana": {
   "name_ja": "近永駅",
   "kana": "ちかながえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "近永駅は愛媛県北宇和郡鬼北町にあり、四国旅客鉄道（JR四国）予土線の駅である。2026年6月1日から仮設駅舎での供用が始まっている。",
+   "en": "Chikanaga Station is in Kihoku, Ehime Prefecture, and is a station on the Yodo Line of JR Shikoku. Since June 1, 2026, it has been operating in a temporary station building.",
+   "quotes": [
+    "近永駅（ちかながえき）は、愛媛県北宇和郡鬼北町近永にある、四国旅客鉄道（JR四国）予土線の駅である。",
+    "2026年（令和8年）6月1日：旧駅舎の撤去開始に伴い、仮設駅舎での供用を開始する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "終着駅",
+    "reading": null,
+    "term_en": "terminus",
+    "ja": "近永駅は宇和島鉄道の終着駅として開業した。",
+    "en": "Chikanaga Station opened as the terminus of a private railway line.",
+    "quotes": [
+     "1914年（大正3年）10月18日：宇和島鉄道の終着駅として開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "contracted-operation station",
+    "ja": "1983年4月1日に業務委託駅となる。",
+    "en": "Chikanaga Station becomes a contracted-operation station on April 1, 1983.",
+    "quotes": [
+     "1983年（昭和58年）4月1日：業務委託駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "停留所化",
+    "reading": null,
+    "term_en": "conversion to a stop",
+    "ja": "1985年2月1日に荷物扱いが廃止され、停留所化し、無人駅となる。",
+    "en": "On February 1, 1985, parcel handling ends, the station is converted to a stop, and it becomes an unstaffed station.",
+    "quotes": [
+     "1985年（昭和60年）2月1日：荷物扱い廃止。停留所化し、無人駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近永駅",
+    112086368
+   ],
+   [
+    "鬼北町",
+    112225929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鬼北町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AC%BC%E5%8C%97%E7%94%BA",
+    "revision": 112225929,
+    "revision_time": "2026-12-20T10:53:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AC%BC%E5%8C%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1351015",
+    "chars": 217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宇和島鉄道の終着駅から予土線の途中駅へ",
+     "quotes": [
+      "1914年（大正3年）10月18日：宇和島鉄道の終着駅として開業。",
+      "1923年（大正12年）12月12日：吉野（現・吉野生駅）まで開業、途中駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "近永駅は、1914年に宇和島鉄道の終着駅として開業した。1923年に吉野まで路線が延びると途中駅となり、鉄道の延伸とともに役割を変えた駅である。",
+     "quotes": [
+      "1914年（大正3年）10月18日：宇和島鉄道の終着駅として開業。",
+      "1923年（大正12年）12月12日：吉野（現・吉野生駅）まで開業、途中駅となる。"
+     ]
+    }
+   }
+  ]
  }
 }

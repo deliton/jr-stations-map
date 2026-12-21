@@ -2,7 +2,7 @@
  "station_id": "Q861518",
  "name_ja": "西出雲駅",
  "town": "Q825166",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -265,5 +265,81 @@
  "kana": {
   "name_ja": "西出雲駅",
   "kana": "にしいずもえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは古くから出雲平野の一部として栄えた地域である。近世後期以降は雲州木綿の生産が盛んになり、大正時代から昭和30年代にかけては繊維工業の町となった。",
+   "en": "The area around the station has long prospered as part of the surrounding plain. From the late early-modern period onward, local cotton cloth production flourished, and from the 1910s to the early 1960s the area became a textile manufacturing town.",
+   "quotes": [
+    "近世後期以降、出雲平野は「雲州木綿」の生産が盛んになり、旧平田市はその集散地として栄えた。",
+    "大正時代から昭和30年代（1917年–1964年）にかけては、出雲製織（のち大和紡績）、郡是製糸、鐘淵紡績などの工場がつくられ、繊維工業の町となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西出雲駅は島根県出雲市にあり、西日本旅客鉄道山陰本線の駅である。特急「スーパーまつかぜ」が1往復停車する。",
+   "en": "Nishi-Izumo Station is in Izumo, Shimane Prefecture, and is a station on the San'in Main Line operated by JR West. A limited express stops at the station once in each direction.",
+   "quotes": [
+    "西出雲駅（にしいずもえき）は、島根県出雲市知井宮町嘉儀にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "特急「スーパーまつかぜ」が1往復停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西出雲駅",
+    110961584
+   ],
+   [
+    "出雲市",
+    112224772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "revision": 112224772,
+    "revision_time": "2026-12-20T09:25:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近代",
+     "歴史 / 中世～近代 / 雲州木綿",
+     "歴史 / 中世～近代 / 繊維工業の町",
+     "歴史 / 第二次大戦以降",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q825166",
+    "chars": 3050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "鉄道開設と駅名の変遷",
+     "quotes": [
+      "1913年（大正2年）11月21日：鉄道院山陰本線出雲今市駅（現・出雲市駅） - 小田駅間延伸時に知井宮駅（ちいみやえき）として開設。客貨取扱開始。",
+      "1993年（平成5年）3月18日：西出雲駅に改称。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

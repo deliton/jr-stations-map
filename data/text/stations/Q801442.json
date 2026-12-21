@@ -873,5 +873,113 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "品川駅",
+  "kana": "しながわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道の宿場町と品川湊に由来する駅",
+   "en": null,
+   "quotes": [
+    "古くからの当地の周辺地名、東海道の宿場町品川宿およびその北側の江戸湾沿岸部の呼称品川湊に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "品川駅の西口側は三田 - 高輪台に跨る台地の裾野に位置する。港南側の大部分は明治時代以降に埋め立てにより造成された土地である。",
+   "en": "The west exit side of the station lies at the foot of the plateau that spans Sanda and a neighboring hill area. Most of the land on the south side was created by reclamation after 1868.",
+   "quotes": [
+    "品川駅の西口側は三田 - 高輪台に跨る台地の裾野に位置する。",
+    "港南側の大部分は明治時代以降に埋め立てにより造成された土地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "品川駅は東京都港区にあり、東日本旅客鉄道、東海旅客鉄道、日本貨物鉄道、京浜急行電鉄の駅である。",
+   "en": "Shinagawa Station is in Minato, Tokyo, and serves JR East, JR Central, JR Freight and the Keihin Electric Express Railway.",
+   "quotes": [
+    "品川駅（しながわえき）は、東京都港区高輪三丁目および港南二丁目にある、東日本旅客鉄道（JR東日本）・東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・京浜急行電鉄（京急）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "品川宿",
+    "reading": null,
+    "term_en": "Post town",
+    "ja": "品川宿は東海道の宿場町である。",
+    "en": "A post town on the old highway.",
+    "quotes": [
+     "駅名は東海道の宿場町である品川宿に由来するが、所在地は品川区ではなく港区である（後述）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "品川インターシティ",
+    "reading": null,
+    "term_en": "Large mixed-use commercial complex",
+    "ja": "品川インターシティは旧国鉄品川駅東口貨物ヤード跡地に開業した大規模な複合商業ビル群である。",
+    "en": "A large mixed-use commercial complex that opened on the site of the former JNR Shinagawa Station east-side freight yard.",
+    "quotes": [
+     "1998年（平成10年）に旧国鉄品川駅東口貨物ヤード跡地に品川インターシティと呼ばれる大規模な複合商業ビル群が開業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "品川駅",
+    112224192
+   ],
+   [
+    "港区 (東京都)",
+    111754229
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "港区 (東京都)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+    "revision": 111754229,
+    "revision_time": "2026-11-13T13:48:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%AF%E5%8C%BA+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q190088",
+    "chars": 496
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2004,
+     "quote": "2004年（平成16年）3月3日：港南口駅ビル（JR品川イーストビル・アトレ品川）が開業。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Station Born from a Post Town and an Old Port"
+   }
+  ]
+ }
 }

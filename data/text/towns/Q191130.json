@@ -2,7 +2,7 @@
  "town_id": "Q191130",
  "name_ja": "金沢市",
  "name_en": "Kanazawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -37,7 +37,9 @@
    "quotes": [
     "江戸時代の金沢の人口は17世紀後半には10万人を超え、江戸、大坂、京の三都には及ばないものの、名古屋と並ぶ日本第4位から第5位の都市として発達し、美術工芸など現在に受け継がれる都市文化が花開いた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の人口と都市発達",
+   "title_en": "Edo-period population and urban development"
   },
   {
    "ja": "1918年8月12日に米騒動が金沢に及んだ。当初数百の規模の群衆は三千人規模に膨れ上がった。",
@@ -46,7 +48,9 @@
     "1918年（大正7年）8月12日、全国で活発化した米騒動（1918年米騒動）が金沢に及ぶ。",
     "当初、数百の規模であった群衆は三千人規模に膨れ上がり、市内の米穀店に次々と押し掛けてコメの廉価販売を強要して回った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1927年4月21日に横安江町から火災が発生し、733戸が全焼する大火となった。",
@@ -55,7 +59,9 @@
     "1927年（昭和2年）1月、北陸地方が豪雪となり金沢市内でも3メートルの積雪を記録。",
     "同年4月21日には横安江町から火災が発生。強風に煽られ延焼して733戸が全焼する大火となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1927年の横安江町の大火",
+   "title_en": "1927 great fire in a town district"
   },
   {
    "ja": "第五代藩主前田綱紀は兼六園の前身にあたる蓮池庭を作庭した。",
@@ -63,7 +69,9 @@
    "quotes": [
     "第五代藩主前田綱紀は名君として名高く、兼六園の前身にあたる蓮池庭（れんちてい）を作庭し、木下順庵や室鳩巣、稲生若水といった学者の招聘につとめ学問を振興した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "前田綱紀と蓮池庭の作庭",
+   "title_en": "Feudal lord and the Renchi tei garden"
   }
  ],
  "dropped": [
@@ -86,5 +94,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1918年の米騒動と群衆の拡大"
+  }
+ ]
 }

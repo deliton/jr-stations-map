@@ -2,7 +2,7 @@
  "station_id": "Q7680526",
  "name_ja": "玉戸駅",
  "town": "Q694322",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -117,5 +117,77 @@
  "kana": {
   "name_ja": "玉戸駅",
   "kana": "たまどえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として設置された経緯",
+   "en": "How the station came to be built as a petition station",
+   "quotes": [
+    "当駅は筑西市西部に位置し、いわゆる請願駅として設置された経緯を持つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "玉戸駅は1988年に無人駅として開業した。1997年にみどりの窓口が設置され、有人化された。",
+   "en": "Tamado Station opened as an unstaffed station in 1988. In 1997 a Midori no Madoguchi ticket window was installed, and the station became staffed.",
+   "quotes": [
+    "1988年（昭和63年）6月20日：無人駅として開業。",
+    "1997年（平成9年）：みどりの窓口設置、有人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玉戸駅",
+    111938337
+   ],
+   [
+    "筑西市",
+    112044620
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "筑西市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E8%A5%BF%E5%B8%82",
+    "revision": 112044620,
+    "revision_time": "2026-12-06T08:27:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 年表 / 筑西市発足後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q694322",
+    "chars": 422
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "玉戸駅は茨城県筑西市にある、JR東日本水戸線の駅である。駅周辺には国道50号や玉戸工業団地などがある。",
+     "quotes": [
+      "玉戸駅（たまどえき）は、茨城県筑西市玉戸にある、東日本旅客鉄道（JR東日本）水戸線の駅である。",
+      "国道50号",
+      "玉戸工業団地"
+     ]
+    }
+   }
+  ]
  }
 }

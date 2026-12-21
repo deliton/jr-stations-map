@@ -2,7 +2,7 @@
  "station_id": "Q1136460",
  "name_ja": "新水俣駅",
  "town": "Q386110",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -137,5 +137,86 @@
  "kana": {
   "name_ja": "新水俣駅",
   "kana": "しんみなまたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "企業城下町として発展した水俣市",
+   "en": "Minamata, a city developed as a company town",
+   "quotes": [
+    "1908年（明治41年）に、日本窒素肥料株式会社（現・チッソ）水俣工場が開設されて以来、水俣市は同社の企業城下町として発展してきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "新水俣駅の周りは、1908年以来、日本窒素肥料水俣工場の企業城下町として発展してきた水俣市にある。駅は1968年に日本国有鉄道の初野信号場として開設された地点である。",
+   "en": "Shin-Minamata Station is in Minamata, which has developed as a company town around a fertilizer company's Minamata plant since 1908. The station site was opened in 1968 as Hatsuno signal station of JNR.",
+   "quotes": [
+    "1908年（明治41年）に、日本窒素肥料株式会社（現・チッソ）水俣工場が開設されて以来、水俣市は同社の企業城下町として発展してきた。",
+    "1968年（昭和43年）9月19日：日本国有鉄道の初野信号場として開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新水俣駅は熊本県水俣市初野にあり、九州旅客鉄道（JR九州）と肥薩おれんじ鉄道の駅である。今の駅舎は2004年に竣工した九州新幹線駅舎であり、規模は地上2階である。",
+   "en": "Shin-Minamata Station is in Hatsuno, Minamata, Kumamoto Prefecture, and is a station of JR Kyushu and a local railway company. The current station building, completed in 2004, is the Kyushu Shinkansen station building and has two floors above ground.",
+   "quotes": [
+    "新水俣駅（しんみなまたえき）は、熊本県水俣市初野にある、九州旅客鉄道（JR九州）・肥薩おれんじ鉄道の駅である。",
+    "竣工 - 2004年",
+    "規模 - 地上2階"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新水俣駅",
+    111622856
+   ],
+   [
+    "水俣市",
+    112227973
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "水俣市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%BF%A3%E5%B8%82",
+    "revision": 112227973,
+    "revision_time": "2026-12-20T13:55:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B0%B4%E4%BF%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政区域の変遷",
+     "歴史 / 年表",
+     "歴史 / 水俣病",
+     "歴史 / 環境都市づくり"
+    ],
+    "qid": "Q386110",
+    "chars": 2726
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2004,
+     "quote": "竣工 - 2004年"
+    }
+   }
+  ]
  }
 }

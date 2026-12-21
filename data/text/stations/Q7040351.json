@@ -2,7 +2,7 @@
  "station_id": "Q7040351",
  "name_ja": "西岩国駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -188,7 +188,7 @@
   {
    "year": 1934,
    "ja": "岩徳東線が山陽本線麻里布駅 - 櫛ケ浜駅間の新線として組み込まれ、当駅もその所属となる",
-   "en": null,
+   "en": "A former line is incorporated as a new line between a station on the San’yō Main Line and Kushigahama Station, and this station also comes under its operation.",
    "quote": "1934年（昭和9年）12月1日：岩徳東線が山陽本線麻里布駅 - 櫛ケ浜駅間の新線として組み込まれ、当駅もその所属となる。",
    "source": "S1"
   },
@@ -297,5 +297,87 @@
  "kana": {
   "name_ja": "西岩国駅",
   "kana": "にしいわくにえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "吉川家の城下町として発展",
+   "en": "Developed as castle town of the Yoshikawa family",
+   "quotes": [
+    "以後、岩国は、吉川家が治める岩国領6万石の城下町として発展していく。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "西岩国駅の周辺は、吉川家が治める岩国領6万石の城下町として発展した。旧市街である錦見・岩国・横山といった現西岩国駅・川西駅の周辺が繁栄した。",
+   "en": "Nishi-Iwakuni Station's surroundings developed as the castle town of the 60,000-koku Iwakuni domain, ruled by the Yoshikawa family. The old town areas of Nishimi, Iwakuni and Yokoyama, now around Nishi-Iwakuni Station and Kawanishi Station, flourished.",
+   "quotes": [
+    "以後、岩国は、吉川家が治める岩国領6万石の城下町として発展していく。",
+    "旧市街である、錦見（にしみ）・岩国・横山といった現西岩国駅・川西駅の周辺が繁栄した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西岩国駅は山口県岩国市にあるJR西日本岩徳線の駅である。川西駅から乗り入れる錦川鉄道錦川清流線の列車も利用可能であるが、当駅を含む岩国駅 - 川西駅間はJR線への片乗り入れという扱いのため、錦川鉄道の列車であってもJRの運賃が適用される。",
+   "en": "Nishi-Iwakuni Station is a station on the JR West Gantoku Line in Iwakuni, Yamaguchi Prefecture. Trains of a local railway that runs through from Kawanishi Station can also be used here, but because the Iwakuni to Kawanishi section, including this station, is one-way through service onto JR lines, JR fares apply even to the local railway's trains.",
+   "quotes": [
+    "西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+    "川西駅から乗り入れる錦川鉄道錦川清流線の列車も利用可能であるが、当駅を含む岩国駅 - 川西駅間はJR線への片乗り入れという扱いのため、錦川鉄道の列車であってもJRの運賃が適用される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "岩国領",
+    "reading": null,
+    "term_en": "Iwakuni domain",
+    "ja": "岩国領は吉川家が治める6万石の領地である。",
+    "en": "The Iwakuni domain is a territory of 60,000 koku ruled by the Yoshikawa family.",
+    "quotes": [
+     "以後、岩国は、吉川家が治める岩国領6万石の城下町として発展していく。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西岩国駅",
+    110551302
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

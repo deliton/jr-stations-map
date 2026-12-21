@@ -2,7 +2,7 @@
  "station_id": "Q6445569",
  "name_ja": "倉見駅",
  "town": "Q1342787",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,118 @@
  "kana": {
   "name_ja": "倉見駅",
   "kana": "くらみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "相模鉄道線の終着駅として開業",
+   "en": "Opened as the terminus of a former railway line",
+   "quotes": [
+    "4月1日：寒川駅から相模鉄道線が延伸開業し、その終着駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "倉見駅の周りは相模川の砂利採取と結びついた場所である。相模川の砂利採取用の専用線が続き、駅構内には砂利を貨車に積み込むホッパーもあった。",
+   "en": "The area around Kurami Station is tied to gravel extraction from the nearby river. A dedicated freight line for gravel extraction continued, and the station grounds had a hopper for loading gravel into freight wagons.",
+   "quotes": [
+    "相模川の砂利採取用の専用線が厚木方へ（現在途中まで遊歩道になっている）、トロリー線が茅ケ崎方へそれぞれ続いていた。",
+    "トロリー線で運搬された砂利を貨車に積み込むホッパーも駅構内にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "倉見駅は寒川町にあるJR東日本相模線の駅である。駅周辺にはJX金属倉見工場などがある。",
+   "en": "Kurami Station is a station on the Sagami Line of JR East in Samukawa Town. Around the station are facilities such as the Kurami plant of a metals company.",
+   "quotes": [
+    "倉見駅（くらみえき）は、神奈川県高座郡寒川町倉見にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
+    "JX金属倉見工場"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "相模新駅",
+    "reading": null,
+    "term_en": "Proposed new station",
+    "ja": "相模新駅は倉見駅南東に誘致が構想されている東海道新幹線の新駅である。",
+    "en": "A new Tōkaidō Shinkansen station proposed southeast of Kurami Station.",
+    "quotes": [
+     "倉見駅南側で相模線と相模川を跨ぐ東海道新幹線の新駅（相模新駅）を倉見駅南東に誘致する構想が1997年に本格化し、2002年には相模川対岸の神奈川県平塚市大神地区とともに再開発する「ツインシティ」計画が策定された。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ツインシティ",
+    "reading": null,
+    "term_en": null,
+    "ja": "ツインシティは相模川対岸の平塚市大神地区とともに再開発する計画である。",
+    "en": null,
+    "quotes": [
+     "2002年には相模川対岸の神奈川県平塚市大神地区とともに再開発する「ツインシティ」計画が策定された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "倉見駅",
+    112154205
+   ],
+   [
+    "寒川町",
+    111766992
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "寒川町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E5%B7%9D%E7%94%BA",
+    "revision": 111766992,
+    "revision_time": "2026-11-14T11:50:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%92%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1342787",
+    "chars": 643
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ホッパー",
+     "text": "ホッパーは砂利を貨車に積み込むための設備である。",
+     "quotes": [
+      "トロリー線で運搬された砂利を貨車に積み込むホッパーも駅構内にあった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "Twin City"
+   },
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "The Twin City plan is to redevelop the area together with the Ōga district of Hiratsuka City, across the river."
+   }
+  ]
  }
 }

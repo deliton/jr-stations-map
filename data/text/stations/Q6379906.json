@@ -2,7 +2,7 @@
  "station_id": "Q6379906",
  "name_ja": "川湯温泉駅",
  "town": "Q1186104",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -277,5 +277,86 @@
  "kana": {
   "name_ja": "川湯温泉駅",
   "kana": "かわゆおんせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "硫黄山の試掘から始まる地",
+   "en": "Land that began with trial sulfur mining at Iou-zan",
+   "quotes": [
+    "佐野孫右衛門が政府の許可を受け、1876年（明治9年）から硫黄山の試掘を始める。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "川湯温泉駅の周りは硫黄の採掘が行われた地である。1887年（明治20年）から硫黄の採掘を開始し、1896年（明治29年）に操業を停止した。",
+   "en": "The area around Kawayu-Onsen Station is land where sulfur was mined. Sulfur mining began in 1887 (Meiji 20) and stopped operations in 1896 (Meiji 29).",
+   "quotes": [
+    "1887年（明治20年）から硫黄の採掘を開始。",
+    "乱掘により資源が枯渇し、9年後の1896年（明治29年）には操業を停止した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "川湯温泉駅は弟子屈町にあり、釧網本線の駅である。阿寒摩周国立公園の玄関口でもある。",
+   "en": "Kawayu-Onsen Station is in Teshikaga and is a station on the Senmō Main Line. It is also the gateway to Akan Mashū National Park.",
+   "quotes": [
+    "川湯温泉駅（かわゆおんせんえき）は、北海道川上郡弟子屈町川湯駅前1丁目にある、北海道旅客鉄道（JR北海道）釧網本線の駅。",
+    "当駅は阿寒摩周国立公園の玄関口でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川湯温泉駅",
+    109444933
+   ],
+   [
+    "弟子屈町",
+    112191507
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "弟子屈町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA",
+    "revision": 112191507,
+    "revision_time": "2026-12-17T19:53:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1186104",
+    "chars": 1104
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "行在所",
+     "text": "行在所は宿泊所を指す語である。",
+     "quotes": [
+      "阿寒湖荘が行在所（宿泊所）となった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

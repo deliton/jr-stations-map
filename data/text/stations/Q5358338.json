@@ -2,7 +2,7 @@
  "station_id": "Q5358338",
  "name_ja": "上枝駅",
  "town": "Q622594",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -128,5 +128,76 @@
  "kana": {
   "name_ja": "上枝駅",
   "kana": "ほずええき"
+ },
+ "story": {
+  "title": {
+   "ja": "上枝村に由来する駅名",
+   "en": "Station name from Hozue village",
+   "quotes": [
+    "駅名は開設当時存在した上枝村に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "上枝駅は、高山市にある東海旅客鉄道（JR東海）高山本線の駅である。周辺は住宅地である。",
+   "en": "Hozue Station is a station on the Takayama Main Line, operated by JR Central, in Takayama City. The surrounding area is residential.",
+   "quotes": [
+    "上枝駅（ほずええき）は、岐阜県高山市下切町にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+    "周辺は住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上枝駅",
+    111129950
+   ],
+   [
+    "高山市",
+    112198825
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82",
+    "revision": 112198825,
+    "revision_time": "2026-12-18T09:14:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治維新まで",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q622594",
+    "chars": 1024
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅名の由来となった上枝村は、1943年に高山市に編入された。駅が開設された1934年当時、上枝村は存在していた。",
+     "quotes": [
+      "1943年（昭和18年）4月1日：大野郡上枝村を編入。",
+      "駅名は開設当時存在した上枝村に由来する。"
+     ]
+    }
+   }
+  ]
  }
 }

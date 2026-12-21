@@ -2,7 +2,7 @@
  "station_id": "Q876991",
  "name_ja": "須賀川駅",
  "town": "Q819664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,102 @@
  "kana": {
   "name_ja": "須賀川駅",
   "kana": "すかがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "二階堂氏の城下町として栄えた地",
+   "en": "Castle town of a former samurai clan",
+   "quotes": [
+    "鎌倉時代以降は二階堂氏の城下町として栄えたが、天正年間、伊達政宗に攻められ、須賀川城は落城した（須賀川城攻防戦）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "須賀川は江戸時代、奥州街道屈指の宿場町として独自の町人文化が花開いた地である。",
+   "en": null,
+   "quotes": [
+    "江戸時代は白河藩領で、奥州街道屈指の宿場町として独自の町人文化も花開いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "須賀川駅は福島県須賀川市中山にあり、東日本旅客鉄道東北本線の駅である。2025年1月26日から橋上駅舎が使用されている。",
+   "en": "Sukagawa Station is in Sukagawa, Fukushima Prefecture, and is a JR East station on the Tōhoku Main Line. Since January 26, 2025, the elevated station building has been in use.",
+   "quotes": [
+    "須賀川駅（すかがわえき）は、福島県須賀川市中山にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2025年（令和7年）",
+    "1月26日：橋上駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "松明あかし",
+    "reading": null,
+    "term_en": "Torch-lit ceremony",
+    "ja": "松明あかしは、二階堂家の霊を弔うために行われてきた伝統行事である。",
+    "en": null,
+    "quotes": [
+     "毎年11月の第2土曜日に行われる日本三大火祭りの1つ「松明あかし」は、このときの二階堂家の霊を弔うために行われてきた伝統行事である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2025,
+   "quote": "1月26日：橋上駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須賀川駅",
+    111844121
+   ],
+   [
+    "須賀川市",
+    112197208
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須賀川市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82",
+    "revision": 112197208,
+    "revision_time": "2026-12-18T07:24:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q819664",
+    "chars": 1344
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The torch-lit ceremony is a traditional event that has been held to mourn the spirits of the Nikaidō family."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Sukagawa is a place where, during the Edo period, a distinctive townspeople culture flourished in one of the leading post towns on the highway to the Ōshū region."
+   }
+  ]
  }
 }

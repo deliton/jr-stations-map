@@ -2,7 +2,7 @@
  "station_id": "Q252322",
  "name_ja": "松ケ浦駅",
  "town": "Q19701",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -82,5 +82,77 @@
  "kana": {
   "name_ja": "松ケ浦駅",
   "kana": "まつがうらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松ケ浦駅は1963年に国鉄指宿枕崎線の駅として開設された。1987年の国鉄分割民営化に伴い、JR九州の駅となる。",
+   "en": "Matsugaura Station opened in 1963 as a station on the JNR Ibusuki Makurazaki Line. With the breakup and privatization of JNR in 1987, it became a station of JR Kyushu.",
+   "quotes": [
+    "1963年（昭和38年）10月31日：国鉄指宿枕崎線の駅として開設。旅客のみ取扱う無人駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松ケ浦駅は鹿児島県南九州市知覧町にあるJR九州指宿枕崎線の駅である。駅の周辺には国道226号と中渡瀬簡易郵便局がある。",
+   "en": "Matsugaura Station is a station on the Ibusuki Makurazaki Line of JR Kyushu, located in a town in Minamikyushu, Kagoshima Prefecture. Near the station are Kokudō 226 and a small post office.",
+   "quotes": [
+    "松ケ浦駅（まつがうらえき）は、鹿児島県南九州市知覧町南別府にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "国道226号",
+    "中渡瀬簡易郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松ケ浦駅",
+    110277806
+   ],
+   [
+    "南九州市",
+    112228570
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112228570,
+    "revision_time": "2026-12-20T14:43:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q19701",
+    "chars": 625
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄開設からJR九州への移行",
+     "quotes": [
+      "1963年（昭和38年）10月31日：国鉄指宿枕崎線の駅として開設。旅客のみ取扱う無人駅。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

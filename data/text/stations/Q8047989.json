@@ -2,7 +2,7 @@
  "station_id": "Q8047989",
  "name_ja": "大和駅",
  "town": "Q990350",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -141,5 +141,77 @@
  "kana": {
   "name_ja": "大和駅",
   "kana": "やまとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "開業以前の旧・大和村内には水戸線の駅がなく、1987年の筑波鉄道筑波線廃止後の約1年間は鉄道駅が存在しなかった。",
+   "en": "Before the station opened, the former village of Yamato had no Mito Line station, and for about a year after a local line's Tsukuba Line closed in 1987, there was no railway station at all.",
+   "quotes": [
+    "当駅開業以前は、旧・大和村内に水戸線の駅は設置されておらず、また同村内を経由した筑波鉄道筑波線が廃止された1987年から約1年の間、同村内には鉄道駅が存在しなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大和駅は茨城県桜川市にあり、東日本旅客鉄道（JR東日本）水戸線の駅である。2005年7月9日以降は、すべての列車が停車する。",
+   "en": "Yamato Station is in Sakuragawa, Ibaraki Prefecture, and is a station on the Mito Line operated by JR East. From July 9, 2005 onward, all trains stop there.",
+   "quotes": [
+    "大和駅（やまとえき）は、茨城県桜川市高森にある、東日本旅客鉄道（JR東日本）水戸線の駅である。",
+    "2005年7月9日以降は、すべての列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大和駅 (茨城県)",
+    111938319
+   ],
+   [
+    "桜川市",
+    112050807
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桜川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B7%9D%E5%B8%82",
+    "revision": 112050807,
+    "revision_time": "2026-12-06T18:41:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%9C%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革 / 桜川市発足前",
+     "歴史 / 沿革 / 合併協議",
+     "歴史 / 沿革 / 桜川市発足後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q990350",
+    "chars": 2069
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧・大和村域に置かれた鉄道駅",
+     "quotes": [
+      "当駅は桜川市の西部の旧・大和村域に位置し、駅名も同村名に由来する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

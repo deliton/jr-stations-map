@@ -2,7 +2,7 @@
  "station_id": "Q772016",
  "name_ja": "牛久保駅",
  "town": "Q389495",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -267,5 +267,79 @@
  "kana": {
   "name_ja": "牛久保駅",
   "kana": "うしくぼえき"
+ },
+ "story": {
+  "title": {
+   "ja": "牛久保城から工業地域へ",
+   "en": "From Ushikubo Castle to an industrial area",
+   "quotes": [
+    "第二次世界大戦中は、市内に豊川海軍工廠があったことにより豊川空襲で大きな被害を受けたが、終戦後、工廠跡周辺に多くの工場や商店ができ、工業・商業地域となった。",
+    "享禄2年（1529年）牧野保成が、牛窪城付近に新城・牛久保城を築城する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "牛久保町付近には1439年に長山一色城が築かれ、1529年には牛久保城が築かれた。",
+   "en": "Near Ushikubo Town, a castle was built in Nagayama in 1439, and Ushikubo Castle was built in 1529.",
+   "quotes": [
+    "翌11年（1439年）、牛久保町付近に長山一色城を築城し根拠地とした。",
+    "享禄2年（1529年）牧野保成が、牛窪城付近に新城・牛久保城を築城する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "豊川市にあるJR東海飯田線の駅で、現駅舎は2023年3月18日に改築された。",
+   "en": "It is a station on the Iida Line of JR Central in Toyokawa City, and the current station building was rebuilt on March 18, 2023.",
+   "quotes": [
+    "愛知県豊川市牛久保町城跡にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2023年（令和5年）",
+    "3月18日：現駅舎に改築。お客様サポートサービス使用開始に伴い終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2023,
+   "quote": "3月18日：現駅舎に改築。お客様サポートサービス使用開始に伴い終日無人駅化。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "牛久保駅",
+    110037634
+   ],
+   [
+    "豊川市",
+    112200596
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊川市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E5%B8%82",
+    "revision": 112200596,
+    "revision_time": "2026-12-18T11:54:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q389495",
+    "chars": 2815
+   }
+  ],
+  "dropped": []
  }
 }

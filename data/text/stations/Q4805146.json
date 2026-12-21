@@ -2,7 +2,7 @@
  "station_id": "Q4805146",
  "name_ja": "芦沢駅",
  "town": "Q846342",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -117,5 +117,110 @@
  "kana": {
   "name_ja": "芦沢駅",
   "kana": "あしさわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開業と国鉄分割民営化による歴史",
+   "en": "History from railway opening and JNR privatization",
+   "quotes": [
+    "1916年（大正5年）12月1日：開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道（JR東日本）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "芦沢駅は東日本旅客鉄道奥羽本線の駅で、山形県尾花沢市にある。「山形線」の愛称区間に含まれている。駅は尾花沢市内にある唯一の駅であるが、市の中心部から離れた地にある。",
+   "en": "Ashisawa Station is a station on the Ōu Main Line operated by JR East, in Obanazawa, Yamagata Prefecture. It is included in a nicknamed section of the line. The station is the only station in Obanazawa, but it is located away from the city centre.",
+   "quotes": [
+    "芦沢駅（あしさわえき）は、山形県尾花沢市芦沢（あしざわ）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。「山形線」の愛称区間に含まれている。",
+    "当駅は尾花沢市内にある唯一の駅であるが市の中心部から離れた地にあり、市の中心部へは大石田駅が近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人化（簡易委託化）",
+    "reading": null,
+    "term_en": "Unmanning (simplified contracting)",
+    "ja": "1975年に貨物および荷物の扱いを廃止した際に行われた、駅の無人化（簡易委託化）である。",
+    "en": "Station unmanning (simplified contracting), carried out in 1975 when the handling of freight and parcels was abolished.",
+    "quotes": [
+     "1975年（昭和50年）4月21日：貨物および荷物の扱いを廃止。無人化（簡易委託化）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "町村制",
+    "reading": null,
+    "term_en": "Town and Village System",
+    "ja": "1889年4月1日に施行された町村制により、尾花沢村や福原村などが成立した。",
+    "en": "Under the Town and Village System, enforced on April 1, 1889, two villages, including Fukuhara Village, were established.",
+    "quotes": [
+     "1889年（明治22年）4月1日 - 町村制が施行され、北村山郡尾花沢村、福原村、宮沢村、玉野村、常盤村が各成立。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "代官陣屋",
+    "reading": null,
+    "term_en": "Magistrate's office",
+    "ja": "1658年に尾花沢代官陣屋が置かれた。",
+    "en": "In 1658, a magistrate's office was set up in Obanazawa.",
+    "quotes": [
+     "1658年（万治元年） - 尾花沢代官陣屋が置かれる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芦沢駅",
+    106935041
+   ],
+   [
+    "尾花沢市",
+    112197082
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "尾花沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E8%8A%B1%E6%B2%A2%E5%B8%82",
+    "revision": 112197082,
+    "revision_time": "2026-12-18T07:12:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BE%E8%8A%B1%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q846342",
+    "chars": 568
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "芦沢駅の周辺は、1889年の町村制施行で福原村の一部となった地域である。駅は1916年12月1日に開業した。",
+     "quotes": [
+      "1889年（明治22年）4月1日 - 町村制が施行され、北村山郡尾花沢村、福原村、宮沢村、玉野村、常盤村が各成立。",
+      "福原村 ← 野黒沢村、芦沢村、毒沢村、名木沢村、南沢村、寺内村、荻袋村",
+      "1916年（大正5年）12月1日：開業。"
+     ]
+    }
+   }
+  ]
  }
 }

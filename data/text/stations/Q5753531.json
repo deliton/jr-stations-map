@@ -2,7 +2,7 @@
  "station_id": "Q5753531",
  "name_ja": "東萩駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -346,5 +346,118 @@
  "kana": {
   "name_ja": "東萩駅",
   "kana": "ひがしはぎえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "東萩駅は萩市にあり、西日本旅客鉄道の山陰本線の駅である。駅舎は白壁武家屋敷風の鉄筋コンクリート造2階建てで、2017年6月17日からはTWILIGHT EXPRESS 瑞風の停車駅となっている。",
+   "en": "Higashi-Hagi Station is in Hagi and is a station on the San'in Main Line of JR West. The station building is a two-story reinforced concrete structure designed in the style of a white-walled samurai residence, and since June 17, 2017 it has been a stop for a luxury sightseeing train.",
+   "quotes": [
+    "東萩駅（ひがしはぎえき）は、山口県萩市大字椿東（ちんとう）字大広津にある、西日本旅客鉄道（JR西日本）山陰本線の駅。",
+    "1973年（昭和48年）7月：駅舎を白壁武家屋敷風の鉄筋コンクリート造2階建てのものに改築する。",
+    "2017年（平成29年）6月17日からは団体専用列車の「TWILIGHT EXPRESS 瑞風」（山陰コース・下り）の停車駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "美禰線",
+    "reading": null,
+    "term_en": "",
+    "ja": "美禰線は、萩駅と東萩駅の開通当時に路線として延伸された鉄道路線である。",
+    "en": "This railway line was extended when Hagi Station and Higashi-Hagi Station opened.",
+    "quotes": [
+     "1925年（大正14年）11月1日：鉄道省美禰線（現・山陰本線）萩駅 - 当駅間延伸時に終着駅として開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "貨物取扱",
+    "reading": null,
+    "term_en": "freight handling",
+    "ja": "貨物取扱は、駅で貨物を扱う業務のことであり、東萩駅では1983年12月31日に廃止された。",
+    "en": "Freight handling is the work of handling freight at a station. Higashi-Hagi Station ended freight handling on December 31, 1983.",
+    "quotes": [
+     "1983年（昭和58年）12月31日：貨物取扱廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "simplified outsourced station",
+    "ja": "簡易委託駅は、2021年9月1日に東萩駅がなった駅の形態である。",
+    "en": "A simplified outsourced station is a station form that Higashi-Hagi Station became on September 1, 2021.",
+    "quotes": [
+     "9月1日：簡易委託駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1973,
+   "quote": "1973年（昭和48年）7月：駅舎を白壁武家屋敷風の鉄筋コンクリート造2階建てのものに改築する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東萩駅",
+    110995809
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "萩城下の鉄道開通と駅の歴史",
+     "quotes": [
+      "1925年（大正14年）11月1日 - 美禰線萩駅 - 東萩駅間が開通。萩公会堂で祝賀会が行われたほか、相撲や競馬の余興が行われた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東萩駅の周辺は、関ヶ原の戦いの後に毛利輝元が萩城を築いて城下町として発展した地域である。1925年に萩駅との間が開通し、鉄道が通るようになった。",
+     "quotes": [
+      "関ヶ原の戦いの後の1608年、毛利輝元が日本海に張り出した指月山の麓に萩城を築城し、以後山口の政事堂に藩庁が移されるまでの約260年間、長州藩36万石の城下町として発展した。",
+      "1925年（大正14年）11月1日 - 美禰線萩駅 - 東萩駅間が開通。萩公会堂で祝賀会が行われたほか、相撲や競馬の余興が行われた。"
+     ]
+    }
+   }
+  ]
  }
 }

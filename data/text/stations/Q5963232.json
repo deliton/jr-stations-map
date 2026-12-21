@@ -2,7 +2,7 @@
  "station_id": "Q5963232",
  "name_ja": "伊勢崎駅",
  "town": "Q328596",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -353,5 +353,81 @@
  "kana": {
   "name_ja": "伊勢崎駅",
   "kana": "いせさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "伊勢崎駅の周りは古くからの市街地の北端にある。伊勢崎市では幹線道路沿いに大規模な商業施設が立地し、旧来の中心市街地が衰退する状況が見られる。",
+   "en": "Around Isesaki Station is at the northern edge of the long-established urban area. In Isesaki, large commercial facilities have sprung up along arterial roads, and the old town center is seen declining.",
+   "quotes": [
+    "本駅は古くからの市街地の北端にある。",
+    "伊勢崎市は幹線道路沿いに大規模な商業施設が立地し、旧来の中心市街地が衰退するという日本の地方都市に多く見られる状況下にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "伊勢崎駅は群馬県伊勢崎市にある駅である。JR東日本の両毛線と東武鉄道の伊勢崎線が乗り入れ、伊勢崎線は当駅が終点である。市内の交通の中心として、既存の路線バスと合わせて本駅が機能している。",
+   "en": "Isesaki Station is a station in Isesaki, Gunma Prefecture. JR East's Ryōmō Line and a Tobu Railway line serve the station, and the Tobu line ends here. As the center of transport in the city, the station functions together with the existing local bus routes.",
+   "quotes": [
+    "伊勢崎駅（いせさきえき）は、群馬県伊勢崎市曲輪町にある東日本旅客鉄道（JR東日本）・東武鉄道の駅である。",
+    "JR東日本の両毛線、東武鉄道の伊勢崎線が乗り入れており、伊勢崎線は当駅が終点である。",
+    "ただし、2008年（平成20年）4月1日より伊勢崎市コミュニティバスの再編整備が行われ、8系統以外の全便が本駅発着（新伊勢崎駅からの発着はなし）となったため、既存の路線バスと合わせ、本駅が市内における交通上の中心となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊勢崎駅",
+    111878505
+   ],
+   [
+    "伊勢崎市",
+    111873025
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊勢崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B4%8E%E5%B8%82",
+    "revision": 111873025,
+    "revision_time": "2026-11-23T05:38:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E5%8B%A2%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革",
+     "歴史 / 地名の由来",
+     "歴史 / 住所表記",
+     "歴史 / 災害"
+    ],
+    "qid": "Q328596",
+    "chars": 2420
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "両毛鉄道の開業と東武鉄道の乗り入れ",
+     "quotes": [
+      "1889年（明治22年）11月20日：両毛鉄道の前橋 - 桐生間が開通し、開業。",
+      "1910年（明治43年）7月13日：東武鉄道伊勢崎線の新伊勢崎 - 当駅間が開通し開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

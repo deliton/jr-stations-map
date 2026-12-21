@@ -2,7 +2,7 @@
  "station_id": "Q5357284",
  "name_ja": "相模金子駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -122,5 +122,55 @@
  "kana": {
   "name_ja": "相模金子駅",
   "kana": "さがみかねこえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "相模金子駅は大井町の金子地区に位置する駅である。1956年（昭和31年）12月に新設された。",
+   "en": "Sagami-Kaneko Station is located in the Kaneko district of Ōi. It was newly built in December 1956.",
+   "quotes": [
+    "大井町の金子地区に位置する駅。1956年（昭和31年）12月に新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "相模金子駅",
+    109932376
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "御殿場線の新設駅としての開業",
+     "quotes": [
+      "1956年（昭和31年）12月25日：日本国有鉄道御殿場線の駅として上大井 - 松田間に開業、旅客営業を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "相模金子駅は神奈川県足柄上郡大井町にある東海旅客鉄道（JR東海）御殿場線の駅である。周辺には最明寺や東名高速道路 大井松田インターチェンジなどがある。",
+     "quotes": [
+      "相模金子駅（さがみかねこえき）は、神奈川県足柄上郡大井町金子にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+      "最明寺",
+      "東名高速道路 大井松田インターチェンジ"
+     ]
+    }
+   }
+  ]
  }
 }

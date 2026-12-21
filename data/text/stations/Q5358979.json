@@ -2,7 +2,7 @@
  "station_id": "Q5358979",
  "name_ja": "河内駅",
  "town": "Q653372",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -345,5 +345,93 @@
  "kana": {
   "name_ja": "河内駅",
   "kana": "こうちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の開通と魔の場所",
+   "en": "Opening of the Sanyo Railway and a Cursed Spot",
+   "quotes": [
+    "1894年（明治27年）6月10日：山陽鉄道三原駅 - 広島駅間開通時に開設。旅客・貨物取扱開始。",
+    "現場付近では日露戦争の戦時中に貨物列車が脱線転覆、その後も単線運転時代に脱線転覆が起こり、この事故で惨事は3度目で「魔の場所」と呼ばれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "河内駅は1894年に山陽鉄道三原駅 - 広島駅間の開通時に開設された駅である。駅の周辺では日露戦争の戦時中に貨物列車が脱線転覆し、その後も単線運転時代に脱線転覆が起こるなど、事故が繰り返される場所であり、「魔の場所」と呼ばれていた。",
+   "en": "Kōchi Station opened in 1894, when the Sanyo Railway line between Mihara Station and Hiroshima Station opened. Around the station, a freight train derailed and overturned during the Russo-Japanese War, and derailments and overturns continued in the single-track era. The place was a site of repeated accidents and was called a 'cursed spot'.",
+   "quotes": [
+    "1894年（明治27年）6月10日：山陽鉄道三原駅 - 広島駅間開通時に開設。旅客・貨物取扱開始。",
+    "現場付近では日露戦争の戦時中に貨物列車が脱線転覆、その後も単線運転時代に脱線転覆が起こり、この事故で惨事は3度目で「魔の場所」と呼ばれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "河内駅",
+    110507728
+   ],
+   [
+    "東広島市",
+    112225181
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112225181,
+    "revision_time": "2026-12-20T09:55:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 前史 / 旧石器時代・縄文時代",
+     "歴史 / 前史 / 弥生時代 - 古墳時代",
+     "歴史 / 前史 / 奈良時代",
+     "歴史 / 前史 / 平安時代 - 鎌倉時代",
+     "歴史 / 前史 / 室町時代 - 江戸時代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q653372",
+    "chars": 2613
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "河内駅は広島県東広島市河内町中河内にあり、西日本旅客鉄道（JR西日本）山陽本線の駅である。2018年4月1日に無人駅化された。",
+     "quotes": [
+      "河内駅（こうちえき）は、広島県東広島市河内町中河内にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-G14。",
+      "2018年（平成30年）\n4月1日：無人駅化。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅とは、2018年4月1日に河内駅が移行した駅の運営形態である。",
+     "quotes": [
+      "4月1日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

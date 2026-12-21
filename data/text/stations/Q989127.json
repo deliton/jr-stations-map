@@ -2,7 +2,7 @@
  "station_id": "Q989127",
  "name_ja": "伊那本郷駅",
  "town": "Q522462",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,105 @@
  "kana": {
   "name_ja": "伊那本郷駅",
   "kana": "いなほんごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電気鉄道から飯田線へ",
+   "en": "From a former electric railway to the Iida Line",
+   "quotes": [
+    "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊那本郷駅は1918年に伊那電車軌道の延伸時に開設された駅である。駅の周りでは、明治時代に飯島村が発足し、戦後に飯島町として町制が整えられた。",
+   "en": "Ina-Hongō Station opened in 1918, when a tramway company extended its line. Around the station, Iijima Village was formed in the late 19th century, and after the war it gained town status as Iijima.",
+   "quotes": [
+    "1918年（大正7年）7月23日：伊那電車軌道（1919年に伊那電気鉄道へ改称）七久保 - 飯島間延伸時に開設。一般駅。",
+    "1889年（明治22年）4月1日 - 町村制の施行により、上伊那郡飯島村・田切村・本郷村の区域をもって飯島村が発足。",
+    "1956年（昭和31年）9月30日 - 七久保村と合併し、改めて飯島町が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊那本郷駅は長野県上伊那郡飯島町本郷にあり、JR東海飯田線の駅である。快速「みすず」は下り列車が通過し、上り列車が停車する。駅裏側の斜面は梨畑で、春には一面白い花が咲く。",
+   "en": "Ina-Hongō Station is in Iijima, Nagano Prefecture, and is a JR Central station on the Iida Line. Downbound rapid Misuzu trains pass through, while upbound trains stop. The slope behind the station is a pear orchard, and in spring it is covered in white blossoms.",
+   "quotes": [
+    "伊那本郷駅（いなほんごうえき）は、長野県上伊那郡飯島町本郷にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "快速「みすず」については、下り列車は通過するが、上り列車は停車する。",
+    "駅裏側の斜面は梨畑で、春には一面白い花が咲く。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "伊那電気鉄道",
+    "reading": null,
+    "term_en": "Electric railway company",
+    "ja": "伊那電車軌道は1919年に伊那電気鉄道へ改称された。",
+    "en": "The former tramway company was renamed in 1919 as an electric railway company.",
+    "quotes": [
+     "1918年（大正7年）7月23日：伊那電車軌道（1919年に伊那電気鉄道へ改称）七久保 - 飯島間延伸時に開設。一般駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "CTC化",
+    "reading": null,
+    "term_en": "CTC conversion",
+    "ja": "CTC化に伴い、伊那本郷駅は無人駅となる。",
+    "en": "With the CTC conversion, Ina-Hongō Station becomes an unstaffed station.",
+    "quotes": [
+     "1983年（昭和58年）2月24日：CTC化に伴い、無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）2月28日：新駅舎（待合室）完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那本郷駅",
+    105551865
+   ],
+   [
+    "飯島町",
+    112198585
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯島町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B3%B6%E7%94%BA",
+    "revision": 112198585,
+    "revision_time": "2026-12-18T08:59:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q522462",
+    "chars": 334
+   }
+  ],
+  "dropped": []
  }
 }

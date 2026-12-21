@@ -2,7 +2,7 @@
  "station_id": "Q845058",
  "name_ja": "行田駅",
  "town": "Q860659",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,88 @@
  "kana": {
   "name_ja": "行田駅",
   "kana": "ぎょうだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "行田市は江戸時代に忍藩の城下町となり、明治時代には機械化された足袋の一大産地となった。",
+   "en": "Gyōda-shi became the castle town of a feudal domain in the Edo period, and in the Meiji period it grew into a major mechanized producer of split-toed socks.",
+   "quotes": [
+    "江戸時代には忍藩領となり、阿部氏、後に松平氏の城下町。",
+    "明治時代を迎えて機械化されたことで一大産地（行田足袋）となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "行田駅は埼玉県行田市にあるJR東日本高崎線の駅であり、上野駅発着系統や湘南新宿ライン、上野東京ラインが停車する。",
+   "en": "Gyōda Station is a station in Gyōda-shi, Saitama Prefecture, on the Takasaki Line of JR East. Services to and from Ueno Station, the Shōnan-Shinjuku Line and the through line linking Ueno and Tokyo stop there.",
+   "quotes": [
+    "行田駅（ぎょうだえき）は、埼玉県行田市壱里山町（いちりやまちょう）にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "上野駅発着系統と、新宿駅経由で東海道線に直通する湘南新宿ライン、上野駅・東京駅経由で東海道線に直通する上野東京ラインが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "足袋蔵",
+    "reading": null,
+    "term_en": "split-toed sock storehouse",
+    "ja": "足袋蔵は、かつて足袋を保管していた蔵である。",
+    "en": "A split-toed sock storehouse is a storehouse that once stored split-toed socks.",
+    "quotes": [
+     "かつて足袋を保管していた足袋蔵を博物館や飲食店に転用して、観光資源として活用している。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "行田駅",
+    111324312
+   ],
+   [
+    "行田市",
+    112178192
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "行田市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A1%8C%E7%94%B0%E5%B8%82",
+    "revision": 112178192,
+    "revision_time": "2026-12-16T20:51:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A1%8C%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近代以後"
+    ],
+    "qid": "Q860659",
+    "chars": 1786
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "行田市に国鉄駅が開業した経緯",
+     "quotes": [
+      "行田市にも国鉄駅の設置要望があり、1966年（昭和41年）7月に当駅が開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

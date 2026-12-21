@@ -2,7 +2,7 @@
  "station_id": "Q5360642",
  "name_ja": "志井駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,5 +200,103 @@
  "kana": {
   "name_ja": "志井駅",
   "kana": "しいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小倉鉄道の志井停留場から日田彦山線の駅へ",
+   "en": "From Shii Halt to Hitahikosan Line Station",
+   "quotes": [
+    "1933年（昭和8年）10月23日：小倉鉄道の志井停留場として開設。",
+    "5月1日：小倉鉄道が戦時買収され鉄道省が所管。添田線（現・日田彦山線）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "志井駅は1933年に小倉鉄道の志井停留場として開設された。駅の周りは福岡県道257号井手浦徳力線に沿って集落が形成されてきた場所である。",
+   "en": "Shii Station opened in 1933 as Shii Halt of a former private railway. The area around the station has developed as a settlement along a prefectural road (Route 257).",
+   "quotes": [
+    "1933年（昭和8年）10月23日：小倉鉄道の志井停留場として開設。",
+    "駅前後では概ね福岡県道257号井手浦徳力線と並行し、この県道の周辺に集落が形成されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "志井駅は福岡県北九州市小倉南区にある九州旅客鉄道日田彦山線の駅である。駅の周りは県道の周辺に集落が形成されている場所である。",
+   "en": "Shii Station is a station on the Hitahikosan Line of JR Kyushu, in Kokuraminami Ward, Kitakyūshū, Fukuoka Prefecture. The station area is a place where a settlement has formed along the prefectural road.",
+   "quotes": [
+    "志井駅（しいえき）は、福岡県北九州市小倉南区大字志井にある、九州旅客鉄道（JR九州）日田彦山線の駅である。",
+    "駅前後では概ね福岡県道257号井手浦徳力線と並行し、この県道の周辺に集落が形成されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員を置かない駅のことである。",
+    "en": "A station where no station staff are posted.",
+    "quotes": [
+     "1971年（昭和46年）10月20日：荷物扱い廃止。駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "志井駅 (JR九州)",
+    108819733
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "日田彦山線",
+     "text": "九州旅客鉄道が運営する鉄道路線である。",
+     "quotes": [
+      "志井駅（しいえき）は、福岡県北九州市小倉南区大字志井にある、九州旅客鉄道（JR九州）日田彦山線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

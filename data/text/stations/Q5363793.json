@@ -2,7 +2,7 @@
  "station_id": "Q5363793",
  "name_ja": "干潟駅",
  "town": "Q637868",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,5 +135,103 @@
  "kana": {
   "name_ja": "干潟駅",
   "kana": "ひがたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、江戸時代に椿海が干拓されてできた「干潟八万石」と呼ばれる穀倉地帯である。明治には総武鉄道が開通し、落花生の加工工場が数多く造られた。",
+   "en": "The area around the station is a granary region known as the Higata 80,000-koku district, created by reclaiming a lake in the Edo period. In the Meiji period, a railway company opened a line here, and many peanut processing plants were built.",
+   "quotes": [
+    "江戸時代初期、寛文年間に当地に所在した椿海が新田開発により干拓され、「干潟八万石」と呼ばれる穀倉地帯であったことに由来する。",
+    "総武鉄道が開通して大量輸送が可能になると、落花生の加工工場が数多く造られた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は千葉県旭市にあり、東日本旅客鉄道（JR東日本）総武本線の駅である。駅前は国道126号に面しており、国道沿いには商業施設、飲食店（チェーンストア）などが林立する。",
+   "en": "The station is in Asahi, Chiba Prefecture, and is on the Sōbu Main Line, operated by JR East. In front of the station is Kokudō 126, and along the road stand shopping facilities and chain restaurants in a dense row.",
+   "quotes": [
+    "干潟駅（ひがたえき）は、千葉県旭市ニ（に）にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+    "駅前は国道126号に面しており、国道沿いには商業施設、飲食店（チェーンストア）などが林立する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "椿海",
+    "reading": null,
+    "term_en": "Camellia Sea",
+    "ja": "江戸時代初期に新田開発により干拓された湖である。",
+    "en": "A lake that was reclaimed through new-field development in the early Edo period.",
+    "quotes": [
+     "江戸時代初期、寛文年間に当地に所在した椿海が新田開発により干拓され、「干潟八万石」と呼ばれる穀倉地帯であったことに由来する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "干潟駅",
+    111923673
+   ],
+   [
+    "旭市",
+    111850010
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B8%82",
+    "revision": 111850010,
+    "revision_time": "2026-11-21T12:20:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 旭市の由来",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q637868",
+    "chars": 1143
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "椿海の干拓と総武鉄道の開業",
+     "quotes": [
+      "江戸時代初期、寛文年間に当地に所在した椿海が新田開発により干拓され、「干潟八万石」と呼ばれる穀倉地帯であったことに由来する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "干潟八万石",
+     "text": "椿海の干拓によって生まれた、穀倉地帯を指す呼び名である。",
+     "quotes": [
+      "江戸時代初期、寛文年間に当地に所在した椿海が新田開発により干拓され、「干潟八万石」と呼ばれる穀倉地帯であったことに由来する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q844325",
  "name_ja": "逗子駅",
  "town": "Q230843",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,5 +321,101 @@
  "kana": {
   "name_ja": "逗子駅",
   "kana": "ずしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅の開業と横須賀線の歴史",
+   "en": "Station Opening and History of the Yokosuka Line",
+   "quotes": [
+    "1889年（明治22年）6月16日：官設鉄道大船 - 横須賀間の開通時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "逗子駅は1889年の官設鉄道大船－横須賀間の開通時に開業した。駅の周辺は逗子村などを含む田越村が1889年に発足した地域である。",
+   "en": "Zushi Station opened in 1889 when the Ofuna–Yokosuka section of the government railway opened. The area around the station became part of a village formed in 1889 that included a neighboring village.",
+   "quotes": [
+    "1889年（明治22年）6月16日：官設鉄道大船 - 横須賀間の開通時に開業。",
+    "1889年（明治22年）4月1日 - 市町村制施行により、桜山村、逗子村、山野根村、沼間村、池子村、久木村、小坪村が合併して三浦郡田越村（たごえむら）が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "逗子駅は神奈川県逗子市にあるJR東日本・JR貨物の横須賀線の駅である。横須賀線の電車が多く発着し、湘南新宿ラインも停車する。",
+   "en": "Zushi Station is a station in Zushi, Kanagawa Prefecture, on the Yokosuka Line operated by JR East and JR Freight. Many Yokosuka Line trains arrive and depart here, and Shōnan-Shinjuku Line trains also stop.",
+   "quotes": [
+    "逗子駅（ずしえき）は、神奈川県逗子市逗子一丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）横須賀線の駅。",
+    "東京駅経由の総武線直通列車の他、新宿駅経由で宇都宮線に直通する湘南新宿ラインも停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御霊柩列車",
+    "reading": null,
+    "term_en": "Imperial funeral train",
+    "ja": "大正天皇の崩御に伴い、当駅と原宿の間で運行された列車である。",
+    "en": "A train that was operated between this station and Harajuku following the death of Emperor Taishō.",
+    "quotes": [
+     "1926年（昭和01年）12月27日：大正天皇が葉山御用邸で崩御されたことに伴い、「御霊柩列車」が当駅 - 原宿間で運行される。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "逗子",
+    "reading": null,
+    "term_en": "Zushi",
+    "ja": "もとは現在の逗子駅南側一帯の町丁（1889年までの逗子村）の地名であり、横須賀線の駅名に採用された。",
+    "en": "The name of the area just south of Zushi Station, which was the village of Zushi until 1889, later adopted as the name of the Yokosuka Line station.",
+    "quotes": [
+     "逗子という地名は、もとは現在の逗子駅南側一帯の町丁（1889年までの逗子村）のもので、これが横須賀線の駅名に採用され、さらに逗子村を含む7村が合併した田越村が町制に移行するにあたり、町名に採用されたもの。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1969,
+   "quote": "1969年（昭和44年）3月：現駅舎（3代目）に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "逗子駅",
+    112069233
+   ],
+   [
+    "逗子市",
+    111766636
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "逗子市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%80%97%E5%AD%90%E5%B8%82",
+    "revision": 111766636,
+    "revision_time": "2026-11-14T11:23:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%80%97%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q230843",
+    "chars": 1189
+   }
+  ],
+  "dropped": []
  }
 }

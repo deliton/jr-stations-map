@@ -2,7 +2,7 @@
  "station_id": "Q5771421",
  "name_ja": "広原駅",
  "town": "Q1206617",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,5 +94,90 @@
  "kana": {
   "name_ja": "広原駅",
   "kana": "ひろわらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "広原駅は1961年に開業した駅である。開業時は旅客のみを取り扱う駅員無配置駅であった。",
+   "en": "Hirowara Station opened in 1961. At its opening, it was an unstaffed station handling passengers only.",
+   "quotes": [
+    "1961年（昭和36年）10月1日：開業。旅客のみを取り扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、九州旅客鉄道が継承となる。",
+    "en": "Under the JNR breakup and privatization, JR Kyushu became the successor.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、九州旅客鉄道が継承。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "広原駅",
+    110419511
+   ],
+   [
+    "高原町",
+    112228432
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高原町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8E%9F%E7%94%BA",
+    "revision": 112228432,
+    "revision_time": "2026-12-20T14:32:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%8E%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1206617",
+    "chars": 123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と国鉄分割民営化の経緯",
+     "quotes": [
+      "1961年（昭和36年）10月1日：開業。旅客のみを取り扱う駅員無配置駅。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、九州旅客鉄道が継承。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "広原駅は宮崎県西諸県郡高原町にあり、九州旅客鉄道吉都線の駅である。駅の周辺には高原町立広原小学校、広原簡易郵便局、広原保育所などがある。",
+     "quotes": [
+      "広原駅（ひろわらえき）は、宮崎県西諸県郡高原町大字広原にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+      "高原町立広原小学校",
+      "広原簡易郵便局",
+      "広原保育所"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7424710",
  "name_ja": "猿橋駅",
  "town": "Q386508",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -444,5 +444,160 @@
  "kana": {
   "name_ja": "猿橋駅",
   "kana": "さるはしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝だった猿橋",
+   "en": "Saruhashi, once a key transport hub",
+   "quotes": [
+    "市域東部の猿橋は百済の渡来人が架橋した伝説を伝え日本三奇橋の一つに数えられているが、交通の要衝でもある付近の地域呼称でもあった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代には甲州街道の宿場が整備され、街道の45の宿場のうち12宿が現在の大月市内にあった。猿橋は交通の要衝でもある地域だった。",
+   "en": null,
+   "quotes": [
+    "江戸時代には甲州街道の宿場が整備され、街道の45の宿場のうち12宿が現在の大月市内にあった。",
+    "市域東部の猿橋は百済の渡来人が架橋した伝説を伝え日本三奇橋の一つに数えられているが、交通の要衝でもある付近の地域呼称でもあった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "猿橋駅は大月市にあるJR東日本中央本線の駅である。駅周辺は住宅地で、駅前商店街はなく、国道沿いに商店が並ぶ。",
+   "en": "Saruhashi Station is a JR East station on the Chūō Main Line in Ōtsuki City. The area around the station is residential, with no station-front shopping street, and shops line the Kokudō along the road.",
+   "quotes": [
+    "猿橋駅（さるはしえき）は、山梨県大月市猿橋町殿上にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "駅周辺は住宅地で、駅前商店街はなく、国道沿いに商店が並ぶ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "郡内織",
+    "reading": null,
+    "term_en": "Gunnai weaving",
+    "ja": "郡内織は、農間余業として行われた織物生産の呼称である。",
+    "en": "Gunnai weaving is the name for textile production carried out as a sideline alongside farm work.",
+    "quotes": [
+     "山間部である郡内の特徴として田地は少なく、市域の生業は焼畑による畑作のほか宿場での駄賃稼ぎや林業などの山稼ぎや養蚕、農間余業として郡内織と呼ばれる織物生産を行い、谷村や上野原の市場へ出荷していた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "猿橋駅",
+    109988373
+   ],
+   [
+    "大月市",
+    112163764
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大月市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9C%88%E5%B8%82",
+    "revision": 112163764,
+    "revision_time": "2026-12-15T15:35:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9C%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q386508",
+    "chars": 1287
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1997,
+     "quote": "12月25日：新駅舎の利用を開始。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "猿橋駅",
+     "en": "Saruhashi Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "国道",
+     "en": "Kokudō"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大月",
+     "en": "Ōtsuki"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "猿橋",
+     "en": "Saruhashi"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大月市",
+     "en": "Ōtsuki-shi"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "中央本線",
+     "en": "Chūō Main Line"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "JR東日本",
+     "en": "JR East"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "In the Edo period, post towns along the Kōshū Kaidō were developed, and 12 of the road's 45 post towns were within present-day Ōtsuki City. Saruhashi was an area that was also a key transport hub."
+   }
+  ]
  }
 }

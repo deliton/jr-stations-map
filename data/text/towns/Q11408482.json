@@ -2,7 +2,7 @@
  "town_id": "Q11408482",
  "name_ja": "南郡元町",
  "name_en": "Minamikōrimoto",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -38,7 +38,9 @@
    "quotes": [
     "現在の南郡元町付近は古くから繰り返し戦場となっている区域であり、南北朝時代に起こった島津貞久と平忠高の戦い及び西南戦争の紫原の戦いにおいて戦場となり、辺りは牛掛灘の古戦場と呼ばれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "南北朝時代と西南戦争の古戦場",
+   "title_en": null
   },
   {
    "ja": "西南戦争において官軍と薩摩藩が涙橋で衝突し、90名の兵士が戦死した。",
@@ -46,7 +48,9 @@
    "quotes": [
     "西南戦争においては官軍と薩摩藩が涙橋で衝突し90名の兵士が戦死している。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "西南戦争と涙橋の戦死者",
+   "title_en": "Satsuma Rebellion and war dead at Namidabashi"
   },
   {
    "ja": "北端部の涙橋は、江戸時代に南部の処刑場へ向かう罪人と家族が最後の別れをしたことから、そう呼ばれるようになったとされる。",
@@ -54,7 +58,9 @@
    "quotes": [
     "また、北端部にある涙橋は江戸時代に南部にあった処刑場に向かう罪人と家族が最後の別れをしたことから涙橋と呼ばれるようになったとされる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -69,5 +75,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "涙橋の名の由来"
+  }
+ ]
 }

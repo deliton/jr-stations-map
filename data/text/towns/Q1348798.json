@@ -2,7 +2,7 @@
  "town_id": "Q1348798",
  "name_ja": "上川町",
  "name_en": "Kamikawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -73,7 +73,9 @@
    "quotes": [
     "大正10年に愛別村から分村する際、石狩川の上流であることから村名を上川と名付けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1857年に松田市太郎や松浦武四郎らが和人として初めて大雪山系を探索し、温泉を発見した。",
@@ -81,7 +83,9 @@
    "quotes": [
     "松田市太郎や松浦武四郎らが和人として初めて大雪山系を探索し(1857年（安政4年）)、温泉を発見する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大雪山系の初探索",
+   "title_en": "First exploration of the Taisetsu Mountain Range"
   },
   {
    "ja": "1968年に昭和天皇と香淳皇后が道内を行幸啓し、大雪国立公園を視察する際にホテル層雲に宿泊した。",
@@ -89,9 +93,19 @@
    "quotes": [
     "1968年（昭和43年） - 昭和天皇、香淳皇后が道内を行幸啓。大雪国立公園を視察する際にホテル層雲に宿泊。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "天皇皇后の行幸",
+   "title_en": "Imperial visit by the Emperor and Empress"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "村名の由来"
+  }
+ ]
 }

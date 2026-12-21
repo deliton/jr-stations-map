@@ -2,7 +2,7 @@
  "station_id": "Q371933",
  "name_ja": "西条駅",
  "town": "Q1072656",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,7 +135,7 @@
  ],
  "about": {
   "ja": "西条駅は、長野県筑北村にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。広島県にある山陽本線の西条駅と区別するため、当駅発着の切符には「（篠）西条」と印字される。",
-  "en": null,
+  "en": "Nishijō Station is a station on the Shinonoi Line of JR East, located in Chikuhoku, Nagano Prefecture. To distinguish it from Nishijō Station on the San’yō Main Line in Hiroshima Prefecture, tickets issued for travel to and from this station are printed with the abbreviation \"(Shino)\" before \"Nishijō\".",
   "quotes": [
    "西条駅（にしじょうえき）は、長野県東筑摩郡筑北村西条にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。",
    "広島県にある山陽本線の西条駅と区別するため、当駅発着の切符には「（篠）西条」と印字される。"
@@ -210,5 +210,85 @@
  "kana": {
   "name_ja": "西条駅",
   "kana": "にしじょうえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "石炭や生糸の輸送で栄えた",
+   "en": "Thrived on coal and raw silk transport",
+   "quotes": [
+    "かつては石炭や生糸の輸送で栄えた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "西条駅は、長野県東筑摩郡筑北村西条にあるJR東日本の篠ノ井線の駅である。",
+   "en": "Nishijō Station is a station on the JR East Shinonoi Line in Chikuhoku, Nagano Prefecture.",
+   "quotes": [
+    "西条駅（にしじょうえき）は、長野県東筑摩郡筑北村西条にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "篠ノ井線旧線廃線敷",
+    "reading": null,
+    "term_en": "Former Shinonoi Line Trackbed",
+    "ja": "篠ノ井線旧線廃線敷は、当駅開通から1988年（昭和63年）の新線切り替えまで使われた旧線の廃線敷である。",
+    "en": "The former Shinonoi Line trackbed was used from the opening of this station until the switch to the new line in 1988.",
+    "quotes": [
+     "篠ノ井線旧線廃線敷 - 当駅開通から1988年（昭和63年）の新線切り替えまで使われた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西条駅 (長野県)",
+    110437858
+   ],
+   [
+    "筑北村",
+    112198715
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "筑北村",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%8C%97%E6%9D%91",
+    "revision": 112198715,
+    "revision_time": "2026-12-18T09:07:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E5%8C%97%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1072656",
+    "chars": 299
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西条駅の周りは、かつては石炭や生糸の輸送で栄えた場所である。",
+     "quotes": [
+      "かつては石炭や生糸の輸送で栄えた。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

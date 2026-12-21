@@ -2,7 +2,7 @@
  "station_id": "Q5357457",
  "name_ja": "岩波駅",
  "town": "Q847577",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,5 +313,88 @@
  "kana": {
   "name_ja": "岩波駅",
   "kana": "いわなみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩浪信号所が岩波駅の前身",
+   "en": "Signal Station That Preceded Iwanami Station",
+   "quotes": [
+    "御殿場線がまだ東海道本線の一部であった1911年（明治44年）5月に開設された岩浪信号所が、岩波駅の前身である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "裾野市は江戸時代、主に相模小田原藩の領地だった。岩波駅は、かつて深良村内唯一の鉄道駅であった。",
+   "en": "Susono was mainly part of the Odawara Domain in Sagami Province during the Edo period. Iwanami Station was once the only railway station in Fukara Village.",
+   "quotes": [
+    "江戸時代には御殿場市・小山町と同様に、主に相模小田原藩の領地だった（一部に旗本領が存在）。",
+    "かつては深良村内唯一の鉄道駅であった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩波駅は静岡県裾野市にあり、東海旅客鉄道（JR東海）御殿場線の駅である。",
+   "en": "Iwanami Station is in Susono, Shizuoka Prefecture, and is a station on the Gotemba Line operated by JR Central.",
+   "quotes": [
+    "岩波駅（いわなみえき）は、静岡県裾野市岩波にある、東海旅客鉄道（JR東海）御殿場線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "不交付団体",
+    "reading": null,
+    "term_en": "local government not receiving allocation tax grants",
+    "ja": "税収の増加により、国から地方交付税（普通交付税）を受け取らずに財政運営できる団体である。",
+    "en": "Local government that, thanks to increased tax revenue, can manage its finances without receiving the ordinary local allocation tax grant from the national government.",
+    "quotes": [
+     "2025年（令和7年）：税収の増加により、国から地方交付税（普通交付税）を受け取らずに財政運営できる不交付団体となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（令和元年）5月26日：新設の地上駅舎（多機能トイレ付）、上り線ホーム（2番線）の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩波駅",
+    112149248
+   ],
+   [
+    "裾野市",
+    112200461
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "裾野市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A3%BE%E9%87%8E%E5%B8%82",
+    "revision": 112200461,
+    "revision_time": "2026-12-18T11:42:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A3%BE%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q847577",
+    "chars": 1629
+   }
+  ],
+  "dropped": []
  }
 }

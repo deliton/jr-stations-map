@@ -2,7 +2,7 @@
  "station_id": "Q5359532",
  "name_ja": "弥生が丘駅",
  "town": "Q860674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "弥生が丘駅の周りは、鳥栖市北端部の丘陵地に開発された住宅地「弥生が丘」の拠点駅として設置された場所である。駅周辺では住宅の建設が進んでいる。",
+   "en": "Yayoigaoka Station was set up as the hub station of a residential area called Yayoigaoka, developed on the hilly land at the northern edge of Tosu. Housing construction is progressing around the station.",
+   "quotes": [
+    "当駅は鳥栖市北端部の丘陵地に開発された住宅地「弥生が丘」の拠点駅として設置されており、駅周辺では住宅の建設が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "弥生が丘駅は鳥栖市弥生が丘にあり、九州旅客鉄道（JR九州）の鹿児島本線が乗り入れる駅である。2023年10月1日からJR九州本体による直営駅となっている。",
+   "en": "Yayoigaoka Station is in Yayoigaoka, Tosu, and is a station where the Kagoshima Main Line operated by JR Kyushu runs through. Since October 1, 2023, it has been a station directly operated by JR Kyushu itself.",
+   "quotes": [
+    "佐賀県鳥栖市弥生が丘一丁目にある、九州旅客鉄道（JR九州）の鹿児島本線の駅である。",
+    "2023年（令和5年）10月1日：JR九州サービスサポートによる業務委託を終了し、JR九州本体による直営駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鳥栖北部丘陵新都市",
+    "reading": null,
+    "term_en": "northern hills new town of Tosu",
+    "ja": "鳥栖北部丘陵新都市は、1993年に開発が始まった「弥生が丘」を指す名称である。",
+    "en": "The northern hills new town of Tosu is the name for Yayoigaoka, whose development began in 1993.",
+    "quotes": [
+     "1993年（平成5年） - 鳥栖北部丘陵新都市「弥生が丘」の開発開始（1998年住宅分譲開始）"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "弥生が丘駅",
+    111721406
+   ],
+   [
+    "鳥栖市",
+    112227743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥栖市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%A0%96%E5%B8%82",
+    "revision": 112227743,
+    "revision_time": "2026-12-20T13:37:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E6%A0%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から江戸時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治期から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q860674",
+    "chars": 2624
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "弥生が丘の開発と鉄道駅の開業",
+     "quotes": [
+      "1993年（平成5年） - 鳥栖北部丘陵新都市「弥生が丘」の開発開始（1998年住宅分譲開始）",
+      "2001年（平成13年） - JR鹿児島本線に弥生が丘駅が開設"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

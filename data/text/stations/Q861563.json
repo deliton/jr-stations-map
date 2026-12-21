@@ -2,7 +2,7 @@
  "station_id": "Q861563",
  "name_ja": "野木駅",
  "town": "Q1203180",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,113 @@
  "kana": {
   "name_ja": "野木駅",
   "kana": "のぎえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "野木駅の周りは江戸期には日光街道の野木宿として発展した地域である。しかし領域は古くから泥湿地であり、人口の集積は起こらなかった。",
+   "en": "Around Nogi Station, the area developed in the Edo period as the Nogi post town on the Nikkō Highway. However, the area has long been muddy marshland, so no population concentration occurred.",
+   "quotes": [
+    "江戸期には古河藩に属し、「古河の3宿」の1つ、日光街道の野木宿として発展を見た。",
+    "しかし領域は古くから泥湿地であり、なかなか人口の集積は起こらなかった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "野木駅は栃木県下都賀郡野木町にあるJR東日本の駅である。駅は栃木県最南端に位置し、東北本線の列車が宇都宮線として案内される。",
+   "en": "Nogi Station is a station of JR East in Nogi, Tochigi Prefecture. The station is located at the southernmost point of Tochigi Prefecture, and trains of the Tōhoku Main Line are announced as the Utsunomiya Line.",
+   "quotes": [
+    "野木駅（のぎえき）は、栃木県下都賀郡野木町大字丸林にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "栃木県最南端の駅。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "Green Window",
+    "ja": "みどりの窓口は2007年3月9日に営業を終了した窓口である。",
+    "en": "The Green Window is a ticket window that ended operations on March 9, 2007.",
+    "quotes": [
+     "2007年（平成19年）3月9日：みどりの窓口営業終了。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICカードSuica",
+    "reading": null,
+    "term_en": "IC card Suica",
+    "ja": "ICカードSuicaは2001年11月18日に供用が開始されたICカードである。",
+    "en": "The Suica IC card is an IC card that entered service on November 18, 2001.",
+    "quotes": [
+     "11月18日：ICカードSuica供用開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野木駅",
+    111486801
+   ],
+   [
+    "野木町",
+    111952026
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "野木町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E6%9C%A8%E7%94%BA",
+    "revision": 111952026,
+    "revision_time": "2026-11-29T08:51:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%8E%E6%9C%A8%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 変遷表"
+    ],
+    "qid": "Q1203180",
+    "chars": 1748
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "陸の孤島から東京通勤のベッドタウンへ",
+     "quotes": [
+      "江戸期には古河藩に属し、「古河の3宿」の1つ、日光街道の野木宿として発展を見た。",
+      "野木ローズタウンの分譲が開始された1980年代からは野木駅やローズタウンを中心に東京方面への通勤者を抱えるベッドタウンが形成されている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "野木宿",
+     "text": "野木宿は江戸期に日光街道の宿場として発展した地域である。",
+     "quotes": [
+      "江戸期には古河藩に属し、「古河の3宿」の1つ、日光街道の野木宿として発展を見た。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

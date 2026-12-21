@@ -2,7 +2,7 @@
  "station_id": "Q872885",
  "name_ja": "永山駅",
  "town": "Q200740",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,86 @@
  "kana": {
   "name_ja": "永山駅",
   "kana": "ながやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北海道官設鉄道天塩線の駅として開業",
+   "en": "Opened as a station on a former Hokkaido Government Railway line",
+   "quotes": [
+    "8月12日：北海道官設鉄道天塩線の駅として開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは1890年に設置された永山村の地域で、1891年に屯田兵が入植した。",
+   "en": "The area around the station was the village of Nagayama, set up in 1890, and in 1891 soldier-farmer settlers arrived here.",
+   "quotes": [
+    "1890年（明治23年）：北海道庁令により、上川郡に旭川・永山・神居の3村を設置。",
+    "1891年（明治24年）：永山村に屯田兵入植。翌年には旭川村（現東旭川地区）に入植。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "旭川市にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。普通列車と快速「なよろ」が停車する。",
+   "en": "It is a station on the JR Hokkaido Sōya Main Line in Asahikawa. Local trains and the rapid Nayoro stop here.",
+   "quotes": [
+    "北海道旭川市永山1条19丁目にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+    "普通列車と快速「なよろ」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "永山新川",
+    "reading": null,
+    "term_en": "New Nagayama channel",
+    "ja": "永山新川は牛朱別川分水路である。",
+    "en": "This is a diversion channel for a river.",
+    "quotes": [
+     "2002年（平成14年）：旭川市障害者福祉センターおぴったオープン。永山新川（牛朱別川分水路）供用開始。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "永山駅",
+    109450596
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": []
  }
 }

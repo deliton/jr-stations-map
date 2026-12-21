@@ -2,7 +2,7 @@
  "station_id": "Q7688344",
  "name_ja": "竜田口駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -230,5 +230,78 @@
  "kana": {
   "name_ja": "竜田口駅",
   "kana": "たつたぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "白川と立田山に挟まれた土地",
+   "en": "Land between a river and a mountain",
+   "quotes": [
+    "周辺は白川と立田山に挟まれた狭い土地であるが、山に沿うように住宅街が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "竜田口駅は熊本市北区にあり、豊肥本線の駅である。2022年3月12日から無人化されている。",
+   "en": "Tatsutaguchi Station is in Kita Ward, Kumamoto, and is a station on the Hōhi Main Line. It has been unstaffed since March 12, 2022.",
+   "quotes": [
+    "竜田口駅（たつたぐちえき）は、熊本県熊本市北区黒髪七丁目にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "2022年（令和4年）3月12日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竜田口駅",
+    110361611
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、参勤交代道として整備された豊後街道に一里木や二里木が植えられた地域である。",
+     "quotes": [
+      "参勤交代道として整備された豊後街道には里数木として黒髪に一里木が、龍田に二里木が植えられ、現在もバス停名として名残をとどめる（菊陽町にある三里木は駅名にもなった）。"
+     ]
+    }
+   }
+  ]
  }
 }

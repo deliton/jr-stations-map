@@ -2,7 +2,7 @@
  "station_id": "Q8062241",
  "name_ja": "遊佐駅",
  "town": "Q1347481",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -218,5 +218,87 @@
  "kana": {
   "name_ja": "遊佐駅",
   "kana": "ゆざえき"
+ },
+ "story": {
+  "title": {
+   "ja": "遊佐の地名の歴史",
+   "en": "History of Yuza's place names",
+   "quotes": [
+    "遊佐の地名が歴史に登場するのは延長5年（927年）の『延喜式』二十八、兵部省、諸国駅馬の項にある出羽国駅馬「遊佐 十疋」という記述である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "遊佐駅は山形県遊佐町にあるJR東日本羽越本線の駅である。2008年3月1日から新駅舎で営業している。特急「いなほ」、臨時快速「海里」が停車する。",
+   "en": "Yuza Station is a station on the Uetsu Main Line of JR East, in Yuza, Yamagata Prefecture. It has operated from a new station building since March 1, 2008. The limited express Inaho and a temporary rapid train stop here.",
+   "quotes": [
+    "遊佐駅（ゆざえき）は、山形県飽海郡遊佐町遊佐字石田にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2008年（平成20年）",
+    "3月1日：新駅舎での営業を開始。",
+    "特急「いなほ」、臨時快速「海里」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "遊佐駅",
+    110419560
+   ],
+   [
+    "遊佐町",
+    112197173
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遊佐町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%8A%E4%BD%90%E7%94%BA",
+    "revision": 112197173,
+    "revision_time": "2026-12-18T07:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%8A%E4%BD%90%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身有名人 / 歴史上"
+    ],
+    "qid": "Q1347481",
+    "chars": 1270
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "遊佐は古くから地名が記録された地域であり、戦国期には複数の氏族が治め、江戸時代には庄内藩が置かれた地域である。",
+     "quotes": [
+      "遊佐の地名が歴史に登場するのは延長5年（927年）の『延喜式』二十八、兵部省、諸国駅馬の項にある出羽国駅馬「遊佐 十疋」という記述である。",
+      "戦国期になると砂越氏、板垣氏（石垣氏）、次いで大宝寺氏、上杉氏、最上氏がこの地を治めた。",
+      "江戸時代には庄内藩が置かれた。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "3月1日：新駅舎での営業を開始。"
+    }
+   }
+  ]
  }
 }

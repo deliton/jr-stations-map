@@ -2,7 +2,7 @@
  "station_id": "Q873075",
  "name_ja": "那加駅",
  "town": "Q641491",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,5 +201,79 @@
  "kana": {
   "name_ja": "那加駅",
   "kana": "なかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "那加駅は、1963年に那加町など4町が合併して各務原市が誕生した地域にある。",
+   "en": "Naka Station is in the area where Kakamigahara City was formed in 1963, when Naka Town and others (4 towns in all) merged.",
+   "quotes": [
+    "4月1日 - 稲葉郡那加町、稲羽町、鵜沼町、蘇原町が合併し各務原市が誕生。これにより、稲葉郡は消滅。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "那加駅は、岐阜県各務原市にある東海旅客鉄道（JR東海）高山本線の駅である。駅舎は1998年2月に改築された簡易駅舎である。",
+   "en": "Naka Station is a station on the Takayama Main Line of JR Central in Kakamigahara, Gifu Prefecture. The station building is a simple one, rebuilt in February 1998.",
+   "quotes": [
+    "那加駅（なかえき）は、岐阜県各務原市那加本町にある、東海旅客鉄道（JR東海）高山本線の駅。駅番号はCG02。",
+    "1998年（平成10年）2月：簡易駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）2月：簡易駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "那加駅",
+    108699410
+   ],
+   [
+    "各務原市",
+    112198870
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "各務原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82",
+    "revision": 112198870,
+    "revision_time": "2026-12-18T09:17:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 各務原市発足まで",
+     "歴史 / 各務原市発足後"
+    ],
+    "qid": "Q641491",
+    "chars": 2413
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高山線の開業と駅の変遷",
+     "quotes": [
+      "1920年（大正9年）11月1日：高山線（1934年に高山本線へ改称）の岐阜駅 - 各務ヶ原駅間開通と同時に開業。旅客及び貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

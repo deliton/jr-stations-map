@@ -2,7 +2,7 @@
  "station_id": "Q2490277",
  "name_ja": "太美駅",
  "town": "Q1348675",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -316,5 +316,111 @@
  "kana": {
   "name_ja": "太美駅",
   "kana": "ふとみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当別町では1872年に仙台藩の岩出山領主だった伊達邦直が元家臣などとともに開拓を開始した。駅の周りは札幌から広がってきた住宅街で、少し離れると農村地帯になる。",
+   "en": "In Tobetsu, development began in 1872 when the former lord of Iwadeyama in Sendai Domain started reclaiming the land along with his former retainers and others. The area around the station is a residential area that has spread from Sapporo, and a little further away it becomes farmland.",
+   "quotes": [
+    "1872年（明治05年）- 仙台藩の岩出山領主だった伊達邦直が元家臣などとともに当別での開拓を開始。同じ伊達家の旧宇和島藩も開拓に加わり、これが姉妹都市縁組の礎となる。",
+    "駅周辺は札幌から広がってきた住宅街があり、街ができているが少し離れると農村地帯になる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "太美駅は北海道石狩郡当別町にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。駅周辺は札幌から広がってきた住宅街があり、少し離れると農村地帯になる。",
+   "en": null,
+   "quotes": [
+    "太美駅（ふとみえき）は、北海道石狩郡当別町太美町にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
+    "駅周辺は札幌から広がってきた住宅街があり、街ができているが少し離れると農村地帯になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR北海道",
+    "reading": null,
+    "term_en": "JR Hokkaido",
+    "ja": "JR北海道は北海道旅客鉄道の略称である。",
+    "en": "JR Hokkaido is the short form of the company's name.",
+    "quotes": [
+     "太美駅（ふとみえき）は、北海道石狩郡当別町太美町にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1990,
+   "quote": "1990年（平成2年）11月4日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "太美駅",
+    110080488
+   ],
+   [
+    "当別町",
+    112190373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "当別町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%93%E5%88%A5%E7%94%BA",
+    "revision": 112190373,
+    "revision_time": "2026-12-17T17:08:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BD%93%E5%88%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1348675",
+    "chars": 522
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅名の由来と改称の経緯",
+     "quotes": [
+      "駅の開設にあたり、当時の所在地名であった当別太（とうべつぶと）と、隣接する美登江（びとえ、現・ビトエ）から一字ずつ取って命名した合成地名である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "Futomi Station is a station on the Sasshō Line, nicknamed the University Town Line, operated by JR Hokkaido, located in Tobetsu, Hokkaido. The area around the station is a residential area that has spread from Sapporo, and a little further away it becomes farmland."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5097527",
  "name_ja": "筑前垣生駅",
  "town": "Q847601",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,104 @@
  "kana": {
   "name_ja": "筑前垣生駅",
   "kana": "ちくぜんはぶえき"
+ },
+ "story": {
+  "title": {
+   "ja": "底井野信号場から駅へ",
+   "en": "From a signal station to the station",
+   "quotes": [
+    "1893年（明治26年）12月20日：底井野信号場として開設。",
+    "1935年（昭和10年）4月26日：底井野信号場を筑前垣生駅に格上げする形で鉄道省が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅の周りは住宅地で、駅のすぐ近くに垣生公園がある。中間市役所は当駅が最寄り駅である。",
+   "en": "The area around the station is residential, and a park is right near the station. The nearest station to Nakama City Hall is this station.",
+   "quotes": [
+    "周辺は住宅地で、駅のすぐ近くに垣生公園がある。",
+    "中間市役所は当駅が最寄り駅で、駅から東に進み遠賀橋を渡った先にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "筑前垣生駅",
+    111761497
+   ],
+   [
+    "中間市",
+    112226218
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中間市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%96%93%E5%B8%82",
+    "revision": 112226218,
+    "revision_time": "2026-12-20T11:17:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中間市の成り立ち",
+     "歴史 / 市制施行",
+     "歴史 / 炭鉱の町から住宅都市へ",
+     "歴史 / ダイエーグループの進出",
+     "歴史 / ふるさと・中間の創造",
+     "歴史 / 人にやさしいまちづくり"
+    ],
+    "qid": "Q847601",
+    "chars": 6113
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当地は遠賀川の左岸にあり、古代より稲作の盛んな地域であった。明治時代には筑豊炭田の石炭輸送と結びつき、炭鉱の町として全盛を誇った。",
+     "quotes": [
+      "中間市域は肥沃な遠賀平野に位置していることから古代より稲作の盛んな地域であり、遠賀川式土器など弥生時代の農耕文化を伝える遺物が多数出土している。",
+      "1891年（明治24年）に筑豊本線、1912年（明治45年）に香月線が開通すると鉄道による大量輸送が可能になり、中間は炭鉱の町として全盛を誇った。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "棒線駅",
+     "text": "線路の両側に乗り場がなく、一方向のみの乗り場を持つ駅である。",
+     "quotes": [
+      "1番線乗り場を上下線乗り場とする棒線駅として運用を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "駅の業務を外部に委託している駅である。",
+     "quotes": [
+      "1984年（昭和59年）2月1日：業務委託駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

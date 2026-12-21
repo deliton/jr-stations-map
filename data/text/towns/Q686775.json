@@ -2,7 +2,7 @@
  "town_id": "Q686775",
  "name_ja": "府中市 (広島県)",
  "name_en": "Fuchū",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,14 +116,14 @@
   {
    "year": 1889,
    "ja": "芦田郡府中市村が成立する。",
-   "en": null,
+   "en": "Ichi Village is established.",
    "quote": "1889年（明治22年）4月1日 ：町村制施行し、芦田郡府中市村が成立。郡役所を府中市村（いちむら）に設置。",
    "source": "S2"
   },
   {
    "year": 1896,
    "ja": "府中市村が町制施行と同時に府中町に改称する。",
-   "en": null,
+   "en": "At the same time it gains town status, Ichi Village is renamed Fuchū.",
    "quote": "1896年（明治29年）6月3日：府中市村が町制施行と同時に改称して府中町になる。",
    "source": "S2"
   },
@@ -163,7 +163,9 @@
    "quotes": [
     "奈良・平安時代に備後国府が現在の府中市中心部付近に置かれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1945年に枕崎台風による大水害が発生した。",
@@ -171,7 +173,9 @@
    "quotes": [
     "1945年（昭和20年）9月17日：枕崎台風による大水害が発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "枕崎台風による大水害",
+   "title_en": "Great flood from the Makurazaki Typhoon"
   },
   {
    "ja": "2018年に平成30年7月豪雨により被災した。",
@@ -179,7 +183,9 @@
    "quotes": [
     "2018年（平成30年）平成30年7月豪雨被災。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "平成30年7月豪雨の被災",
+   "title_en": "Damage from the July 2018 heavy rain"
   },
   {
    "ja": "2020年に翁座が国の登録有形文化財に登録された。",
@@ -187,7 +193,9 @@
    "quotes": [
     "2020年（令和2年）　翁座が国の登録有形文化財に登録。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "翁座の登録有形文化財登録",
+   "title_en": "Theatre listed as Registered Tangible Cultural Property"
   }
  ],
  "dropped": [
@@ -210,5 +218,14 @@
    "item": "When it becomes a town, Ichimura Village is renamed Fuchū Town."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "備後国府の所在地"
+  }
+ ],
+ "retranslated": 1
 }

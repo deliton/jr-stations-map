@@ -2,7 +2,7 @@
  "station_id": "Q2743695",
  "name_ja": "船橋法典駅",
  "town": "Q271417",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,5 +161,110 @@
  "kana": {
   "name_ja": "船橋法典駅",
   "kana": "ふなばしほうてんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍都習志野の近郊都市",
+   "en": null,
+   "quotes": [
+    "近代になると、川端康成の書いた小説に『船橋は兵隊の町』と書かれている通り、間の宿に代わり、軍都習志野の近郊都市として、兵隊・軍属相手の産業が発達した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "船橋市は近世、街道沿いの間の宿として栄えた。近代には軍都習志野の近郊都市として、兵隊・軍属相手の産業が発達した。",
+   "en": "Funabashi flourished in the early modern era as a rest-stop town along a highway. In the modern era, as a suburban city of a military garrison town, industries serving soldiers and military civilian employees developed.",
+   "quotes": [
+    "近世には房総往還・御成街道・佐倉街道などの主要街道沿いの地域は間の宿として栄えた。",
+    "近代になると、川端康成の書いた小説に『船橋は兵隊の町』と書かれている通り、間の宿に代わり、軍都習志野の近郊都市として、兵隊・軍属相手の産業が発達した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "船橋法典駅は、千葉県船橋市にある東日本旅客鉄道（JR東日本）武蔵野線の駅である。駅周辺は宅地開発が盛んで、商業施設も徐々に増えている。",
+   "en": "Funabashi-Hōten Station is a station on the Musashino Line of JR East in Funabashi, Chiba Prefecture. The area around the station is seeing active residential development, and commercial facilities are gradually increasing.",
+   "quotes": [
+    "船橋法典駅（ふなばしほうてんえき）は、千葉県船橋市藤原一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
+    "駅周辺は宅地開発が盛んで、商業施設も徐々に増えている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御菜浦",
+    "reading": null,
+    "term_en": "Exclusive rocky fishing ground",
+    "ja": "御菜浦は、専用磯魚場を指す語である。",
+    "en": "The term refers to an exclusive rocky fishing ground.",
+    "quotes": [
+     "1615年（元和元年） - 徳川家康・秀忠一行が船橋御殿に宿泊、献魚の功から船橋浦が御菜浦（専用磯魚場）に指定される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "船橋法典駅",
+    111901298
+   ],
+   [
+    "船橋市",
+    112195520
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "船橋市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82",
+    "revision": 112195520,
+    "revision_time": "2026-12-18T04:42:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%88%B9%E6%A9%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革",
+     "歴史 / 年表 / 先史時代",
+     "歴史 / 年表 / 縄文から奈良時代まで",
+     "歴史 / 年表 / 平安から戦国時代まで",
+     "歴史 / 年表 / 安土桃山から江戸時代まで",
+     "歴史 / 年表 / 明治から戦前まで",
+     "歴史 / 年表 / 明治から戦前まで / 市制後",
+     "歴史 / 年表 / 戦後から現在まで"
+    ],
+    "qid": "Q271417",
+    "chars": 6196
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ナッキーモール",
+     "text": "ナッキーモールは、中山競馬場へ専用改札口から直接行ける専用の地下通路である。",
+     "quotes": [
+      "開催日もしくは場外発売日には専用改札口から専用の地下通路（ナッキーモール）を通って直接行けるようになっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Suburb of a Garrison Town"
+   }
+  ]
  }
 }

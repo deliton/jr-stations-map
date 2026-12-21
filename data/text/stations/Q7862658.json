@@ -2,7 +2,7 @@
  "station_id": "Q7862658",
  "name_ja": "東北福祉大前駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,5 +186,65 @@
  "kana": {
   "name_ja": "東北福祉大前駅",
   "kana": "とうほくふくしだいまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東北福祉大前駅",
+    111944981
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "北目城下町と仙台城下町",
+     "quotes": [
+      "北目城下町と仙台城下町"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

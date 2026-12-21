@@ -2,7 +2,7 @@
  "station_id": "Q865781",
  "name_ja": "早川駅",
  "town": "Q267258",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,7 +104,7 @@
   {
    "year": 1923,
    "ja": "早川駅の駅舎が関東大震災で倒壊する",
-   "en": null,
+   "en": "The station building of Hayakawa Station collapses in the Great Kanto Earthquake",
    "quote": "1923年（大正12年）9月1日：関東大震災で駅舎倒壊。",
    "source": "S1"
   },
@@ -160,5 +160,80 @@
  "kana": {
   "name_ja": "早川駅",
   "kana": "はやかわえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "豆相人車鉄道と早川駅の歴史",
+   "en": "The Human-Drawn Railway and Hayakawa Station History",
+   "quotes": [
+    "東海道本線の開通以前は、人車鉄道・軽便鉄道の豆相人車鉄道（のちの熱海鉄道）も1896年 - 1922年にかけて存在し、この付近に「早川駅」が置かれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "小田原は城下町であり、東海道の沿線にあった。小田原宿は東海道五十三次中最大の規模を誇った。",
+   "en": "Odawara is a castle town located along the historic highway. Odawara post town was the largest of the fifty-three post towns on the highway.",
+   "quotes": [
+    "城下町・小田原は東海道の沿線であり、小田原宿は箱根の山越えを控えた宿場として東海道五十三次中最大の規模を誇った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "早川駅は神奈川県小田原市にある、JR東日本東海道本線の駅である。駅番号はJT 17である。",
+   "en": "Hayakawa Station is in Odawara, Kanagawa Prefecture. It is a station on the JR East Tōkaidō Main Line. Its station number is JT 17.",
+   "quotes": [
+    "早川駅（はやかわえき）は、神奈川県小田原市早川一丁目にある、東日本旅客鉄道（JR東日本）東海道本線の駅である。駅番号はJT 17。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "早川駅",
+    109886980
+   ],
+   [
+    "小田原市",
+    112049903
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小田原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82",
+    "revision": 112049903,
+    "revision_time": "2026-12-06T15:49:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代",
+     "歴史 / 第二次世界大戦後",
+     "歴史 / 21世紀",
+     "歴史 / 近代以降の主な事件・事故",
+     "関連有名人 / 小田原出身者 / 歴史上の人物"
+    ],
+    "qid": "Q267258",
+    "chars": 2881
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

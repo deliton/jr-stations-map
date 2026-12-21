@@ -2,7 +2,7 @@
  "station_id": "Q1043787",
  "name_ja": "我孫子駅",
  "town": "Q243859",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -750,5 +750,84 @@
  "kana": {
   "name_ja": "我孫子駅",
   "kana": "あびこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "文学の街「我孫子」と白樺派の拠点",
+   "en": null,
+   "quotes": [
+    "文学の街「我孫子」として白樺派の拠点となる"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "我孫子駅は千葉県我孫子市にあるJR東日本の駅である。北口には商業施設や大型マンションが建設されている。",
+   "en": "Abiko Station is a JR East station in Abiko, Chiba Prefecture. Commercial facilities and large condominium buildings are being built on the north side.",
+   "quotes": [
+    "我孫子駅（あびこえき）は、千葉県我孫子市本町二丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "北口は常磐線の複々線化に伴う駅舎建て替え時に開設され、東武ストア我孫子店、あびこショッピングプラザ、イトーヨーカドー我孫子南口店などの商業施設や大型マンションが建設されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1971,
+   "quote": "4月1日：橋上駅舎供用開始、2面4線。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "我孫子駅 (千葉県)",
+    112170404
+   ],
+   [
+    "我孫子市",
+    111860818
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "我孫子市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82",
+    "revision": 111860818,
+    "revision_time": "2026-11-22T07:47:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 自治体としての歴史"
+    ],
+    "qid": "Q243859",
+    "chars": 1556
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "我孫子駅の周辺は、江戸時代に水戸街道の宿場町「我孫子宿」が置かれ、利根川による水運が栄えた土地である。明治時代末頃には志賀直哉や武者小路実篤などの文化人が居を構え、文学の街として白樺派の拠点となった。",
+     "quotes": [
+      "江戸時代には利根川による水運が栄え",
+      "明治時代末頃、志賀直哉、武者小路実篤、柳宗悦、バーナード・リーチなどの著名な文化人が居を構えたり湖畔に別荘を持ったことで「北の鎌倉」と称され、文学の街「我孫子」として白樺派の拠点となる。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Abiko, Literary Town and Base of the White Birch School"
+   }
+  ]
  }
 }

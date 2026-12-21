@@ -2,7 +2,7 @@
  "station_id": "Q6455207",
  "name_ja": "好摩駅",
  "town": "Q200077",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,5 +228,112 @@
  "kana": {
   "name_ja": "好摩駅",
   "kana": "こうまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "花輪線の開通と駅舎の橋上化",
+   "en": "Hanawa Line opening and elevated station building",
+   "quotes": [
+    "1922年（大正11年）8月27日：花輪線が開通。",
+    "2011年（平成23年）5月15日：好摩駅周辺整備事業の一環として、駅舎が橋上化され、駅の東西を結ぶ自由通路「ふれあい通路」が開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "好摩駅は1891年に日本鉄道の駅として玉山村に開業した。1906年に日本鉄道が国有化され官設鉄道の駅となる。",
+   "en": "Kōma Station opened in 1891 as a station of a private railway company in what was then a village. In 1906 the company was nationalized and the station became a station of the state railway.",
+   "quotes": [
+    "1891年（明治24年）9月1日：日本鉄道の駅として南岩手郡玉山村に開業。",
+    "1906年（明治39年）11月1日：日本鉄道が国有化。官設鉄道の駅となる"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "好摩駅は岩手県盛岡市好摩字上山にあり、IGRいわて銀河鉄道とJR東日本の共同使用駅である。IGRいわて銀河鉄道の管轄駅である。",
+   "en": "Kōma Station is located in Morioka, Iwate Prefecture. It is shared by IGR and JR East. It is managed by IGR.",
+   "quotes": [
+    "好摩駅（こうまえき）は、岩手県盛岡市好摩字上山（かみやま）にある、IGRいわて銀河鉄道・東日本旅客鉄道（JR東日本）の駅。両社の共同使用駅で、IGRいわて銀河鉄道の管轄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ふれあい通路",
+    "reading": null,
+    "term_en": "free passage",
+    "ja": "ふれあい通路は、駅の東西を結ぶ自由通路である。",
+    "en": "The free passage connects the east and west sides of the station.",
+    "quotes": [
+     "駅の東西を結ぶ自由通路「ふれあい通路」が開設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "好摩駅",
+    110297676
+   ],
+   [
+    "盛岡市",
+    112191640
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "盛岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%B8%82",
+    "revision": 112191640,
+    "revision_time": "2026-12-17T20:11:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%9B%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 旧石器時代 - 縄文時代",
+     "歴史 / 弥生時代 - 奈良時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 明治維新以降"
+    ],
+    "qid": "Q200077",
+    "chars": 6122
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "好摩駅長",
+     "text": "好摩駅長は、2002年12月1日に廃止された駅長の職である。",
+     "quotes": [
+      "同時に好摩駅長が廃止され、IGR盛岡駅長管理となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "2011年（平成23年）5月15日：好摩駅周辺整備事業の一環として、駅舎が橋上化され、駅の東西を結ぶ自由通路「ふれあい通路」が開設された。"
+    }
+   }
+  ]
  }
 }

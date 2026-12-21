@@ -2,7 +2,7 @@
  "station_id": "Q874134",
  "name_ja": "宇土駅",
  "town": "Q861262",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -322,5 +322,107 @@
  "kana": {
   "name_ja": "宇土駅",
   "kana": "うとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州鉄道が開業させた宇土市の中心駅",
+   "en": "Central station of Uto City, opened by Kyushu Railway",
+   "quotes": [
+    "この駅を開業させたのは九州鉄道（初代）である。",
+    "宇土市の中心駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宇土は中世に宇土城が築かれ、近代に入ってからも商工業の中心であり続けた地域である。",
+   "en": "Uto is an area where Uto Castle was built in the medieval period, and it remained a center of commerce and industry after entering the modern era.",
+   "quotes": [
+    "中世宇土城は1048年に築城されたと考えられている。",
+    "近代に入ってからも九州商業銀行（肥後銀行の前身）や火力発電所・マッチ工場などが建設され、商工業の中心であり続けた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宇土市の中心駅であり、鹿児島本線と三角線の2路線が乗り入れる。",
+   "en": "It is the central station of Uto City, and 2 lines, the Kagoshima Main Line and the Misumi Line, run through it.",
+   "quotes": [
+    "宇土市の中心駅である。",
+    "鹿児島本線を所属線とし、当駅を起点とする三角線を加えた2路線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "九州商業銀行",
+    "reading": null,
+    "term_en": "Kyushu commercial bank",
+    "ja": "肥後銀行の前身である。",
+    "en": "A predecessor of a regional bank.",
+    "quotes": [
+     "近代に入ってからも九州商業銀行（肥後銀行の前身）や火力発電所・マッチ工場などが建設され、商工業の中心であり続けた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "宇土支藩",
+    "reading": null,
+    "term_en": "Uto branch domain",
+    "ja": "1646年に細川行孝を藩主として置かれた、3万石の藩である。",
+    "en": "A 30,000 koku domain set up in 1646 under a lord of the Hosokawa family.",
+    "quotes": [
+     "加藤家が改易となった後、細川家が肥後国に入り1646年、細川行孝を藩主とする宇土支藩（3万石）が置かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇土駅",
+    111729305
+   ],
+   [
+    "宇土市",
+    112228007
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇土市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%B8%82",
+    "revision": 112228007,
+    "revision_time": "2026-12-20T13:57:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9C%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 宇土市発足以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861262",
+    "chars": 1220
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2009,
+     "quote": "2009年（平成21年) 11月1日：東口設置、橋上駅舎化。"
+    }
+   }
+  ]
  }
 }

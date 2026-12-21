@@ -2,7 +2,7 @@
  "station_id": "Q7904889",
  "name_ja": "羽前山辺駅",
  "town": "Q1347748",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -143,7 +143,7 @@
  ],
  "about": {
   "ja": "羽前山辺駅は、山形県山辺町にある、東日本旅客鉄道（JR東日本）左沢線の駅である。周辺の住民からは「のべ駅」と呼ばれ、長年にわたり親しまれている。",
-  "en": null,
+  "en": "Uzen-Yamabe Station is a station on the Aterazawa Line operated by JR East in Yamanobe, Yamagata Prefecture. Local residents call it by a nickname, and it has long been loved by the community.",
   "quotes": [
    "羽前山辺駅（うぜんやまべえき）は、山形県東村山郡山辺町大字山辺にある、東日本旅客鉄道（JR東日本）左沢線の駅である。",
    "周辺の住民からは「のべ駅」と呼ばれ、長年にわたり親しまれている。"
@@ -256,5 +256,82 @@
  "kana": {
   "name_ja": "羽前山辺駅",
   "kana": "うぜんやまべえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅が所在する山辺町は、1889年に山辺村、大寺村、中村、作谷沢村、相模村が誕生した地域である。1954年10月1日に、山辺町、大寺村、中村、作谷沢村、相模村が合併し、山辺町となる。",
+   "en": "The town of Yamanobe, where the station is located, was the area where five villages were established in 1889. On October 1, 1954, Yamanobe Town and four other villages merged to form Yamanobe Town.",
+   "quotes": [
+    "1889年（明治22年） - 山辺村、大寺村、中村、作谷沢村、相模村が誕生する。",
+    "1954年（昭和29年）10月1日 - 山辺町、大寺村、中村、作谷沢村、相模村が合併し、山辺町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "羽前山辺駅は山形県東村山郡山辺町にあるJR東日本左沢線の駅である。2024年3月23日に新駅舎の使用を開始し、3月16日からICカード「Suica」の利用が可能となる。",
+   "en": "Uzen-Yamabe Station is a station on the JR East Aterazawa Line in Yamanobe, Yamagata Prefecture. On March 23, 2024, the station began using a new station building, and from March 16 the IC card Suica can be used here.",
+   "quotes": [
+    "羽前山辺駅（うぜんやまべえき）は、山形県東村山郡山辺町大字山辺にある、東日本旅客鉄道（JR東日本）左沢線の駅である。",
+    "2024年（令和6年）",
+    "3月16日：ICカード「Suica」の利用が可能となる。",
+    "3月23日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2024,
+   "quote": "3月23日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽前山辺駅",
+    110544305
+   ],
+   [
+    "山辺町",
+    112197090
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山辺町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%BE%BA%E7%94%BA",
+    "revision": 112197090,
+    "revision_time": "2026-12-18T07:13:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E8%BE%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347748",
+    "chars": 431
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "周辺住民に親しまれた「のべ駅」の歴史",
+     "quotes": [
+      "周辺の住民からは「のべ駅」と呼ばれ、長年にわたり親しまれている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

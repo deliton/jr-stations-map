@@ -2,7 +2,7 @@
  "town_id": "Q502196",
  "name_ja": "天理市",
  "name_en": "Tenri",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -56,7 +56,9 @@
    "quotes": [
     "1954年（昭和29年）4月1日 - 山辺郡丹波市町・朝和村・福住村・二階堂村・添上郡櫟本町・磯城郡柳本町が合併して天理市が発足。奈良県下で4番目の市となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -72,5 +74,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "天理市の市制施行"
+  }
+ ]
 }

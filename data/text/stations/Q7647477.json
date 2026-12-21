@@ -2,7 +2,7 @@
  "station_id": "Q7647477",
  "name_ja": "須崎駅",
  "town": "Q751154",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -227,5 +227,80 @@
  "kana": {
   "name_ja": "須崎駅",
   "kana": "すさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "高知県須崎市にある四国旅客鉄道土讃線の駅である。特急「しまんと」「あしずり」などが停車する。",
+   "en": "It is a station on the Dosan Line operated by JR Shikoku in Susaki, Kōchi Prefecture. Limited express trains such as Shimanto and Ashizuri stop here.",
+   "quotes": [
+    "須崎市原町一丁目にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "特急「しまんと」「あしずり」（高松・高知方面 - 中村方面）が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1955,
+   "quote": "現在の駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須崎駅",
+    110693405
+   ],
+   [
+    "須崎市",
+    112233795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E5%B4%8E%E5%B8%82",
+    "revision": 112233795,
+    "revision_time": "2026-12-21T04:43:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q751154",
+    "chars": 210
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "土讃線建設の拠点となった駅",
+     "quotes": [
+      "須崎港から資材の陸揚げが行われ、当駅から土讃線の建設が開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "須崎港から資材の陸揚げが行われ、当駅から土讃線の建設が開始された地域である。1954年10月1日には、須崎町、多ノ郷村などが合併して須崎市が発足した。",
+     "quotes": [
+      "須崎港から資材の陸揚げが行われ、当駅から土讃線の建設が開始。",
+      "高岡郡須崎町・多ノ郷村・浦ノ内村・吾桑村・上分村が合併して須崎市が発足。"
+     ]
+    }
+   }
+  ]
  }
 }

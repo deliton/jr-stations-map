@@ -2,7 +2,7 @@
  "station_id": "Q80562",
  "name_ja": "川崎駅",
  "town": "Q30924745",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -584,5 +584,110 @@
  "kana": {
   "name_ja": "川崎駅",
   "kana": "かわさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の西口は、東芝堀川町工場や明治製菓の工場などが建ち並ぶ工業地域であった。東口は川崎市の古くからの繁華街である。",
+   "en": "The west exit was an industrial area lined with factories, including a Toshiba plant and a Meiji Seika factory. The east exit is Kawasaki's long-established downtown district.",
+   "quotes": [
+    "かつての川崎駅西口は、東芝堀川町工場や明治製菓の工場などが建ち並ぶ工業地域であった。",
+    "川崎市の古くからの繁華街は駅東側である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "川崎市川崎区にあるJR東日本の駅である。東口を中心に繁華街が広がりその規模は首都圏有数である。",
+   "en": "The station is in Kawasaki Ward, Kawasaki, and is a JR East station. A downtown district spreads around the east exit, and its scale is among the largest in the Tokyo metropolitan area.",
+   "quotes": [
+    "川崎駅（かわさきえき）は、神奈川県川崎市川崎区駅前本町（駅の西半分は同市幸区）にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "東口を中心に繁華街が広がりその規模は首都圏有数である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "民衆駅",
+    "reading": null,
+    "term_en": "People's Station",
+    "ja": "民衆駅は神奈川県で初めての駅ビルである。",
+    "en": "This is the first station building in Kanagawa Prefecture.",
+    "quotes": [
+     "1959年（昭和34年）4月1日：民衆駅が完成。神奈川県で初めての駅ビル。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "京浜線",
+    "reading": null,
+    "term_en": "Tokyo–Yokohama line",
+    "ja": "京浜線は現在の京浜東北線にあたる路線である。",
+    "en": "This line corresponds to the present Keihin-Tōhoku Line.",
+    "quotes": [
+     "12月20日：京浜線（現在の京浜東北線）運行開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "川崎アゼリア",
+    "reading": null,
+    "term_en": "Underground shopping arcade",
+    "ja": "川崎アゼリアは、バスターミナルの地下にある地下商店街である。",
+    "en": "This underground shopping arcade lies beneath the bus terminal.",
+    "quotes": [
+     "バスターミナルの地下には地下商店街の「川崎アゼリア」があり、バスターミナル・京急川崎駅や近隣の商業施設への連絡通路になっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川崎駅",
+    111878491
+   ],
+   [
+    "駅前本町 (川崎市)",
+    110591119
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "駅前本町 (川崎市)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A7%85%E5%89%8D%E6%9C%AC%E7%94%BA_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29",
+    "revision": 110591119,
+    "revision_time": "2026-08-10T05:02:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A7%85%E5%89%8D%E6%9C%AC%E7%94%BA+%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q30924745",
+    "chars": 198
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東口の繁華街と西口の商業開発",
+     "quotes": [
+      "川崎市の古くからの繁華街は駅東側である。",
+      "工場跡地のあった駅西側は2000年代に入って商業開発が進んだ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

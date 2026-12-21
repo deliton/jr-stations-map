@@ -2,7 +2,7 @@
  "station_id": "Q6961838",
  "name_ja": "浪江駅",
  "town": "Q1023937",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,5 +283,89 @@
  "kana": {
   "name_ja": "浪江駅",
   "kana": "なみええき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の開業と原発事故による休止",
+   "en": "Former private railway opening and nuclear accident suspension",
+   "quotes": [
+    "1898年（明治31年）8月23日：日本鉄道の駅として開業。",
+    "2011年（平成23年）3月11日：東日本大震災および福島第一原子力発電所事故により、営業を休止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "浪江町は、浜通り夜ノ森以北の中では、相馬市や南相馬市に次ぐ規模の街であり、駅周辺に商店が広がっている。駅周辺は福島第一原子力発電所事故以降、避難指示区域に指定された。",
+   "en": "Namie is the second largest after Sōma and Minamisōma among the towns north of Yonomori on the coast, with shops spreading around the station. Since the nuclear power plant accident, the area around the station was designated an evacuation zone.",
+   "quotes": [
+    "浪江町は、浜通り夜ノ森以北の中では、相馬市や南相馬市に次ぐ規模の街であり、駅周辺に商店が広がっている。",
+    "当駅周辺は福島第一原子力発電所事故以降、2013年（平成25年）4月1日の警戒区域再編により避難指示解除準備区域に移行し自由に立ち入り可能（宿泊禁止）となったのち、2017年（平成29年）3月31日に避難指示を解除された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は福島県双葉郡浪江町にあり、東日本旅客鉄道の常磐線が乗り入れる。2020年3月14日から無人化されている。",
+   "en": "The station is in Namie, Fukushima Prefecture, and the Jōban Line of JR East runs through it. Since March 14, 2020, it has been unstaffed.",
+   "quotes": [
+    "浪江駅（なみええき）は、福島県双葉郡浪江町権現堂（ごんげんどう）塚越（つかのこし）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "2020年（令和2年）3月14日：当駅 - 富岡駅間の運転を再開。当駅まで東京近郊区間が延長される。ICカード「Suica」の首都圏エリアに編入され、利用が可能となる（いわき方面のみ使用可能）。「Smart Station for EXPRESS」導入に伴い、無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浪江駅",
+    111938242
+   ],
+   [
+    "浪江町",
+    112197540
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浪江町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E6%B1%9F%E7%94%BA",
+    "revision": 112197540,
+    "revision_time": "2026-12-18T07:47:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%AA%E6%B1%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 施設誘致の歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q1023937",
+    "chars": 3982
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "東京近郊区間",
+     "text": "東京近郊区間は、JR東日本の旅客運賃の区間の一つである。",
+     "quotes": [
+      "2025年3月15日現在の時点で、当駅以南は東京近郊区間に入る。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q985174",
  "name_ja": "伊那八幡駅",
  "town": "Q841129",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,5 +246,95 @@
  "kana": {
   "name_ja": "伊那八幡駅",
   "kana": "いなやわたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電気鉄道の延伸で開設された駅の歴史",
+   "en": "History of a station opened by a railway extension",
+   "quotes": [
+    "1926年（大正15年）12月17日：伊那電気鉄道が飯田駅から延伸した際の終着駅（一般駅）として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊那八幡駅の周りは、1926年に伊那電気鉄道が飯田駅から延伸した際の終着駅として開設された地域である。1927年には伊那電気鉄道の延伸により途中駅となった。",
+   "en": "In 1926, when the railway company extended its line from Iida Station, the area around Ina-Yawata Station was opened as its terminus. In 1927, the station became an intermediate stop when the company extended the line further.",
+   "quotes": [
+    "1926年（大正15年）12月17日：伊那電気鉄道が飯田駅から延伸した際の終着駅（一般駅）として開設。",
+    "1927年（昭和2年）2月5日：伊那電気鉄道が毛賀終点仮停留場（毛賀駅の前身）まで延伸し、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "弁天港",
+    "reading": null,
+    "term_en": "",
+    "ja": "弁天港は、伊那八幡駅から2㎞の距離にある天竜船下りの乗船場である。",
+    "en": "This is a boarding point for river boat rides on the Tenryu River, 2 km from Ina-Yawata Station.",
+    "quotes": [
+     "弁天港 - 当駅から2㎞の距離にある天竜船下りの乗船場"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2026,
+   "quote": "2026年（令和8年）6月：新駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那八幡駅",
+    111060727
+   ],
+   [
+    "飯田市",
+    112198399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E5%B8%82",
+    "revision": 112198399,
+    "revision_time": "2026-12-18T08:46:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q841129",
+    "chars": 1374
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "伊那八幡駅は長野県飯田市にあり、東海旅客鉄道（JR東海）の飯田線が乗り入れる駅である。駅の周辺には飯田市立病院や八幡商店街などがある。",
+     "quotes": [
+      "伊那八幡駅（いなやわたえき）は、長野県飯田市八幡町にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+      "飯田市立病院",
+      "八幡商店街"
+     ]
+    }
+   }
+  ]
  }
 }

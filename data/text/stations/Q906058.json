@@ -2,7 +2,7 @@
  "station_id": "Q906058",
  "name_ja": "千代駅",
  "town": "Q841129",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -188,5 +188,90 @@
  "kana": {
   "name_ja": "千代駅",
   "kana": "ちよえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三信鉄道の開通と千代停留場の開設",
+   "en": "Railway Section Opening and the Chiyo Stop",
+   "quotes": [
+    "1932年（昭和7年）10月30日：三信鉄道門島 - 天竜峡間開通時に千代停留場として開設。旅客駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "千代駅の周りは、1932年に三信鉄道門島－天竜峡間の開通時に千代停留場として開設された場所である。一部では秘境駅と言われる。",
+   "en": "The area around Chiyo Station is a place that was opened in 1932 as a stop when a railway section between Kadoshima and Tenryūkyō opened. In some places it is called a remote station.",
+   "quotes": [
+    "1932年（昭和7年）10月30日：三信鉄道門島 - 天竜峡間開通時に千代停留場として開設。旅客駅。",
+    "一部では秘境駅と言われ、JR東海も自らパンフレットや車内広告で秘境駅と言う言葉を使っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "千代駅は長野県飯田市千栄にあるJR東海飯田線の駅である。駅前にあった屋根付自転車置場は現在撤去され、道路の一部となっている。",
+   "en": null,
+   "quotes": [
+    "千代駅（ちよえき）は、長野県飯田市千栄（ちはえ）にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "駅前には屋根付自転車置場があったが、現在は撤去され道路の一部となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千代駅",
+    108755956
+   ],
+   [
+    "飯田市",
+    112198399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E5%B8%82",
+    "revision": 112198399,
+    "revision_time": "2026-12-18T08:46:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q841129",
+    "chars": 1374
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "千栄",
+     "en": "Chihae"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Chiyo Station is a station on the Iida Line operated by JR Central, located in Chihae, Iida, Nagano Prefecture. The covered bicycle parking shelter that was in front of the station has been removed and is now part of the road."
+   }
+  ]
  }
 }

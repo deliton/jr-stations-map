@@ -2,7 +2,7 @@
  "town_id": "Q213324",
  "name_ja": "松本市",
  "name_en": "Matsumoto",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -37,7 +37,9 @@
    "quotes": [
     "長野市と松本市は古くから仲が悪いと言われ、戦後は長野県を分割する議論も存在した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2008年に「長野・松本政経懇談会」が発足した。",
@@ -45,7 +47,9 @@
    "quotes": [
     "2008年に「長野・松本政経懇談会」が発足し、両市の市長と商工会議所会頭らが話し合う場も設けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "長野・松本政経懇談会の発足",
+   "title_en": "Nagano-Matsumoto Political and Economic Discussion Group Launched"
   },
   {
    "ja": "松本山雅FCとAC長野パルセイロの対戦は信州ダービーとして大きな盛り上がりを見せた。",
@@ -53,7 +57,9 @@
    "quotes": [
     "松本市を本拠地とする松本山雅FCと長野市を本拠地とするAC長野パルセイロの対戦は信州ダービーとして大きな盛り上がりを見せる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "信州ダービーの盛り上がり",
+   "title_en": "Rising Excitement of the Local Derby"
   },
   {
    "ja": "元長野県知事の田中康夫は「長野県」ではなく「信州」と呼称していた。",
@@ -61,9 +67,19 @@
    "quotes": [
     "元長野県知事の田中康夫（後述の通り松本市育ち）は「長野県」ではなく「信州」と呼称していたが、理由は長野県より信州の方がイメージがよいためとしている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "田中康夫の「信州」呼称",
+   "title_en": "Use of the Regional Name by a Public Figure"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "長野市と松本市の対立"
+  }
+ ]
 }

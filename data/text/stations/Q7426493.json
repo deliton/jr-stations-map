@@ -2,7 +2,7 @@
  "station_id": "Q7426493",
  "name_ja": "さつき野駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -110,5 +110,101 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "請願駅として整備された駅",
+   "en": "Station Built as a Petition Station",
+   "quotes": [
+    "駅の設置にあたっては新津市北上地区で整備が進められていた宅地整備の一環で請願駅として整備されることとなり、駅名は一般公募により「さつき野」に決定した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、東口側が1970年代から、西口側が1980年代後半から住宅地として開発が進捗した場所である。",
+   "en": "The area around the station developed as residential land: the east side from the 1970s and the west side from the late 1980s.",
+   "quotes": [
+    "東口側は1970年代から、一方の西口側は1980年代後半から住宅地として開発が進捗した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は新潟県新潟市秋葉区にあり、東日本旅客鉄道（JR東日本）信越本線の駅である。新興住宅地に面する西口側には駅前広場が整備され、ロータリーが設けられている。",
+   "en": "The station is in Akiha Ward, Niigata, Niigata Prefecture, and is a station on the Shin'etsu Main Line of JR East. The west exit side, facing a new residential area, has a station square with a rotary.",
+   "quotes": [
+    "さつき野駅（さつきのえき）は、新潟県新潟市秋葉区さつき野一丁目にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "新興住宅地に面する西口側には駅前広場が整備され、ロータリーが設けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "さつき野駅",
+    110378694
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "唐物",
+     "text": "唐物は中国製品を指す語である。",
+     "quotes": [
+      "江戸時代後期、新潟湊では唐物（中国製品）と俵物（北海道製品）の密輸が行われていたことから幕府は密輸を摘発。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "俵物",
+     "text": "俵物は北海道製品を指す語である。",
+     "quotes": [
+      "江戸時代後期、新潟湊では唐物（中国製品）と俵物（北海道製品）の密輸が行われていたことから幕府は密輸を摘発。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

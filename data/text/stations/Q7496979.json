@@ -2,7 +2,7 @@
  "station_id": "Q7496979",
  "name_ja": "下溝駅",
  "town": "Q209779",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,103 @@
  "kana": {
   "name_ja": "下溝駅",
   "kana": "しもみぞえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "下溝は明治以降に台地上で開拓された新開地の一つである。台地上は17世紀半ば以降の新田開発で開かれ、戦後は旧軍用地が開拓された。",
+   "en": "Shimomizo is one of the newly developed areas opened up on the tableland since the Meiji era. The tableland was opened by new rice-field development from the mid-17th century, and after the war former military land was reclaimed.",
+   "quotes": [
+    "台地上の開拓は明治以降も進められた。この時期の開拓地は新開と呼ばれ、橋本新開、下溝新開、谷口新開、篠原新開、中村新開、中和田新開がこれにあたる。",
+    "原野の広がった台地上段の開発は17世紀半ば以降、境川沿いの村を親村とする新田開発によって始まった。",
+    "また、戦後も日本国外からの引揚者や帰農者、戦災者などを入植者として受け入れて旧軍用地の麻溝台や新磯野を中心に開拓が行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下溝駅は相模原市南区にあるJR東日本相模線の駅である。今の駅舎は、駅舎リニューアル工事が完了して供用が始まった新駅舎である。",
+   "en": "Shimomizo Station is a station on the Sagami Line of JR East in Minami Ward, Sagamihara. The current station building is the new station building that began service after the station building renovation work was completed.",
+   "quotes": [
+    "下溝駅（しもみぞえき）は、神奈川県相模原市南区下溝にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
+    "8月5日：駅舎リニューアル工事が完了し、新駅舎を供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新開",
+    "reading": null,
+    "term_en": "newly developed area",
+    "ja": "新開とは、明治以降に台地上で開拓された開拓地のことである。",
+    "en": "A newly developed area is land on tableland that was opened up for cultivation after the Meiji era.",
+    "quotes": [
+     "台地上の開拓は明治以降も進められた。この時期の開拓地は新開と呼ばれ、橋本新開、下溝新開、谷口新開、篠原新開、中村新開、中和田新開がこれにあたる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2016,
+   "quote": "8月5日：駅舎リニューアル工事が完了し、新駅舎を供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下溝駅",
+    109595363
+   ],
+   [
+    "相模原市",
+    112116268
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "相模原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82",
+    "revision": 112116268,
+    "revision_time": "2026-12-12T01:19:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代 / 先史",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近代 / 昭和時代",
+     "歴史 / 現代 / 昭和"
+    ],
+    "qid": "Q209779",
+    "chars": 6191
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "相模原の軍都計画と台地の開拓",
+     "quotes": [
+      "養蚕を主とする畑作農村から軍事都市への急速な変貌に対応するため、神奈川県が主体となって区画整理事業に着手した。",
+      "台地上の開拓は明治以降も進められた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

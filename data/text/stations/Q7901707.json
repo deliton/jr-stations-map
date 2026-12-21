@@ -2,7 +2,7 @@
  "station_id": "Q7901707",
  "name_ja": "宇佐美駅",
  "town": "Q721163",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -337,5 +337,83 @@
  "kana": {
   "name_ja": "宇佐美駅",
   "kana": "うさみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宇佐美は1889年に宇佐美村となり、1955年に伊東市へ編入された地域である。駅は1938年に伊東線が開通するとともに開業した。",
+   "en": "Usami is an area that became Usami Village in 1889 and was merged into Ito in 1955. The station opened in 1938, when the Itō Line opened.",
+   "quotes": [
+    "1889年（明治12年）4月1日 - 町村制施行、賀茂郡対島村、小室村、伊東村、宇佐美村となる。",
+    "1955年（昭和30年）4月1日 - 対島村、宇佐美村が伊東市に編入される。",
+    "1938年（昭和13年）12月15日：鉄道省の伊東線が網代駅から伊東駅まで開通、同時に当駅が開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宇佐美駅は静岡県伊東市宇佐美にあり、東日本旅客鉄道（JR東日本）伊東線の駅である。日中を中心に伊東線、伊豆急行線との相互直通運転が実施されている。",
+   "en": "Usami Station is in Ito, Shizuoka Prefecture, and is a station on the Itō Line of JR East. Through-running services with the Itō Line and another railway line are operated, mainly during the daytime.",
+   "quotes": [
+    "宇佐美駅（うさみえき）は、静岡県伊東市宇佐美にある、東日本旅客鉄道（JR東日本）伊東線の駅である。駅番号はJT 25。",
+    "日中を中心に伊東線、伊豆急行線との相互直通運転が実施され、朝・夕 - 夜には伊東線を走行する上野東京ライン系統の列車も発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇佐美駅",
+    109935118
+   ],
+   [
+    "伊東市",
+    112200392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊東市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%B8%82",
+    "revision": 112200392,
+    "revision_time": "2026-12-18T11:36:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E6%9D%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 飛鳥時代から平安時代まで",
+     "歴史 / 鎌倉時代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 近代",
+     "歴史 / 沿革",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q721163",
+    "chars": 3617
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1938年の開業と駅周辺の歴史",
+     "quotes": [
+      "1938年（昭和13年）12月15日：鉄道省の伊東線が網代駅から伊東駅まで開通、同時に当駅が開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

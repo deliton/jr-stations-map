@@ -2,7 +2,7 @@
  "station_id": "Q5360727",
  "name_ja": "朽網駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -296,5 +296,89 @@
  "kana": {
   "name_ja": "朽網駅",
   "kana": "くさみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "朽網信号場から朽網駅へ",
+   "en": "From Kusami Shingōjō to Kusami Station",
+   "quotes": [
+    "5月1日：朽網信号場（くさみしんごうじょう）として日本国有鉄道が開設。",
+    "6月1日：業務取扱種別を変更、朽網駅（くさみえき）となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "朽網駅は、朽網信号場として開設された後に駅となった。北九州市は昔から交通の要衝であり、重化学工業で栄えた都市でもある。",
+   "en": "Kusami Station became a station after it was opened as Kusami Shingōjō. Kitakyūshū has long been a key transport hub and is also a city that has prospered through heavy chemical industry.",
+   "quotes": [
+    "5月1日：朽網信号場（くさみしんごうじょう）として日本国有鉄道が開設。",
+    "6月1日：業務取扱種別を変更、朽網駅（くさみえき）となる。",
+    "北九州市は昔から交通の要衝であり、重化学工業で栄えた都市でもある。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "朽網駅は、福岡県北九州市小倉南区にある、九州旅客鉄道（JR九州）日豊本線の駅である。北九州空港の最寄り駅であり、北九州空港へのシャトルバスが当駅から運行している。",
+   "en": "Kusami Station is a station on the Nippō Main Line of JR Kyushu in Kokuraminami Ward, Kitakyūshū, Fukuoka Prefecture. It is the nearest station to the city's airport, and airport shuttle buses run from this station.",
+   "quotes": [
+    "朽網駅（くさみえき）は、福岡県北九州市小倉南区朽網東一丁目にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "北九州空港の最寄り駅であり、北九州空港へのシャトルバスが当駅から運行している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "朽網駅",
+    112086600
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2005,
+     "quote": "2005年（平成17年）12月20日：現2代目駅本屋完工。"
+    }
+   }
+  ]
  }
 }

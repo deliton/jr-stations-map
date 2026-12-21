@@ -2,7 +2,7 @@
  "station_id": "Q844901",
  "name_ja": "桶川駅",
  "town": "Q570333",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,5 +257,100 @@
  "kana": {
   "name_ja": "桶川駅",
   "kana": "おけがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中山道の宿場町として栄えた桶川",
+   "en": null,
+   "quotes": [
+    "古くから農産物の集散地であったために、人が集まり中山道の宿場町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "桶川は古くから農産物の集散地であり、中山道の宿場町として栄えた。このあたりでは紅花が栽培されていて、宿場の発展に重要な役割を果たしていた。",
+   "en": "Okegawa has long been a center for the collection and distribution of farm produce, and it prospered as a post town on an old highway. Safflower was grown in this area and played an important role in the town's development.",
+   "quotes": [
+    "古くから農産物の集散地であったために、人が集まり中山道の宿場町として栄えた。",
+    "このあたりでは紅花が栽培されていて、宿場の発展に重要な役割を果たしていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "桶川駅は埼玉県桶川市にある、東日本旅客鉄道（JR東日本）高崎線の駅である。西口では、改札階レベルのペデストリアンデッキにより、西口から直接ショッピングセンター（パトリア・桶川マイン）にアクセスできる。",
+   "en": "Okegawa Station is a station on the Takasaki Line of JR East in Okegawa, Saitama Prefecture. On the west side, a pedestrian deck at the ticket-gate level gives direct access from the west exit to a shopping center.",
+   "quotes": [
+    "桶川駅（おけがわえき）は、埼玉県桶川市南一丁目にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "また、改札階レベルのペデストリアンデッキにより、人車分離がなされており、西口から直接ショッピングセンター（パトリア・桶川マイン）にアクセスできる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1982,
+   "quote": "1982年（昭和57年）11月：橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桶川駅",
+    110536805
+   ],
+   [
+    "桶川市",
+    110629691
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桶川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%B6%E5%B7%9D%E5%B8%82",
+    "revision": 110629691,
+    "revision_time": "2026-08-13T08:51:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%B6%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代以前",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代以降",
+     "歴史 / 地名の由来",
+     "歴史 / 年表"
+    ],
+    "qid": "Q570333",
+    "chars": 3068
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "人車分離",
+     "text": "改札階レベルのペデストリアンデッキにより、歩行者と車両が分けられている状態である。",
+     "quotes": [
+      "また、改札階レベルのペデストリアンデッキにより、人車分離がなされており、西口から直接ショッピングセンター（パトリア・桶川マイン）にアクセスできる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Okegawa, Prospering as a Post Town on an Old Highway"
+   }
+  ]
  }
 }

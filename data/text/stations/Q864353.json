@@ -2,7 +2,7 @@
  "station_id": "Q864353",
  "name_ja": "熱郛駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -312,5 +312,72 @@
  "kana": {
   "name_ja": "熱郛駅",
   "kana": "ねっぷえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "熱郛駅は北海道黒松内町にあるJR北海道函館本線の駅である。駅舎は1990年に改築されたものである。",
+   "en": "Neppu Station is a station of the Hakodate Main Line operated by JR Hokkaido in Kuromatsunai, Hokkaido. The station building was rebuilt in 1990.",
+   "quotes": [
+    "熱郛駅（ねっぷえき）は、北海道（後志総合振興局）寿都郡黒松内町字白井川（しろいかわ）にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "1990年（平成2年）12月15日：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "標木",
+    "reading": null,
+    "term_en": "marker tree",
+    "ja": "標木は目印となっている木である。",
+    "en": "A marker tree is a tree that serves as a landmark.",
+    "quotes": [
+     "地名は、アイヌ語の「クンネ・ネッ・ペッ」（黒い標木（目印となっている木）の川）の詰まった言葉に由来する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1990,
+   "quote": "1990年（平成2年）12月15日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熱郛駅",
+    109192800
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熱郛駅の改称と国有化の歴史",
+     "quotes": [
+      "1907年（明治40年）7月1日：北海道鉄道の国有化に伴い、国有鉄道に移管。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、北海道鉄道の森駅 - 当駅間の開通に伴い駅が設けられた場所である。1904年から1905年までは歌棄駅と呼ばれた。",
+     "quotes": [
+      "1903年（明治36年）11月3日：北海道鉄道 森駅 - 当駅間の開通に伴い、同線の熱郛駅（ねっぷえき）として開業。一般駅。",
+      "1904年（明治37年）10月15日：北海道鉄道 当駅 - 小沢駅間が延伸開業。同時に、歌棄駅（うたすつえき）に改称。",
+      "1905年（明治38年）12月15日：熱郛駅に再改称。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11408820",
  "name_ja": "南鳥海駅",
  "town": "Q504690",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,5 +186,90 @@
  "kana": {
   "name_ja": "南鳥海駅",
   "kana": "みなみちょうかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の鳥海仮乗降場として開業した駅",
+   "en": "Station that opened as a temporary JNR stop",
+   "quotes": [
+    "1951年（昭和26年）：国鉄の鳥海仮乗降場として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある酒田市は、北前船の寄港地として栄えた港町である。羽州屈指の港町として発展した。",
+   "en": "The city of Sakata, where the station is located, is a port town that flourished as a port of call for the northern trade ships. It developed into one of the foremost port towns in the region.",
+   "quotes": [
+    "北前船の寄港地として酒田はますます栄えるようになった。",
+    "羽州屈指の港町として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南鳥海駅は山形県酒田市にあり、東日本旅客鉄道（JR東日本）羽越本線の駅である。現駅舎は1991年に完成した。",
+   "en": "Minamichōkai Station is located in Sakata, Yamagata Prefecture, and is a station on the Uetsu Main Line operated by JR East. The current station building was completed in 1991.",
+   "quotes": [
+    "南鳥海駅（みなみちょうかいえき）は、山形県酒田市米島（よねしま）字下中道にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "1991年（平成3年）12月30日：現駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三十六人衆",
+    "reading": null,
+    "term_en": "thirty-six members",
+    "ja": "三十六人衆は、酒田の街を運営した自治組織である。",
+    "en": "The thirty-six members were a self-governing organization that ran the town of Sakata.",
+    "quotes": [
+     "街は三十六人衆という自治組織により運営されていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）12月30日：現駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南鳥海駅",
+    110749903
+   ],
+   [
+    "酒田市",
+    112196988
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E5%B8%82",
+    "revision": 112196988,
+    "revision_time": "2026-12-18T07:02:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q504690",
+    "chars": 1877
+   }
+  ],
+  "dropped": []
  }
 }

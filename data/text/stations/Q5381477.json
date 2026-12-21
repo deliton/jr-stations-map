@@ -2,7 +2,7 @@
  "station_id": "Q5381477",
  "name_ja": "塩山駅",
  "town": "Q248723",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -230,7 +230,7 @@
   {
    "year": 2017,
    "ja": "駅に「NewDays KIOSK＋甲州市観光案内所」が開業する",
-   "en": null,
+   "en": "A NewDays KIOSK + Koshu Tourist Information Center opens at the station.",
    "quote": "3月29日：NewDaysKIOSKと甲州市観光案内所が一体した店舗「NewDays KIOSK＋甲州市観光案内所」が開業。",
    "source": "S1"
   },
@@ -303,5 +303,83 @@
  "kana": {
   "name_ja": "塩山駅",
   "kana": "えんざんえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "旧塩山市の中心部の駅",
+   "en": "Central area of the former Enzan City",
+   "quotes": [
+    "駅周辺は旧塩山市の中心部であり、甲州市となった現在も甲州市役所本庁舎が駅近くにある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "塩山駅の周辺は旧塩山市の中心部である。2005年に塩山市などが合併して甲州市が発足し、甲州市役所本庁舎が駅近くにある。",
+   "en": "The area around Enzan Station is the central district of the former Enzan City. In 2005, Enzan City and other municipalities merged to form Koshu City, and the main building of Koshu City Hall is near the station.",
+   "quotes": [
+    "駅周辺は旧塩山市の中心部であり、甲州市となった現在も甲州市役所本庁舎が駅近くにある。",
+    "2005年（平成17年）11月1日に塩山市、東山梨郡勝沼町・大和村が合併して発足。これにより東山梨郡が消滅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "塩山駅は山梨県甲州市にあり、東日本旅客鉄道（JR東日本）中央本線の駅である。南口・北口とも駅前にロータリーが整備されている。",
+   "en": "Enzan Station is in Koshu City, Yamanashi Prefecture, and is a station on the Chūō Main Line operated by JR East. Both the south and north exits have a rotary in front of the station.",
+   "quotes": [
+    "塩山駅（えんざんえき）は、山梨県甲州市塩山上於曽にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "南口・北口とも駅前にロータリーが整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "塩山駅",
+    110355628
+   ],
+   [
+    "甲州市",
+    112163784
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "甲州市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%B7%9E%E5%B8%82",
+    "revision": 112163784,
+    "revision_time": "2026-12-15T15:36:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B2%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q248723",
+    "chars": 232
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1986,
+     "quote": "1986年（昭和61年）9月3日：橋上化。現在の駅舎となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

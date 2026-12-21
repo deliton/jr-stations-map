@@ -2,7 +2,7 @@
  "station_id": "Q6379693",
  "name_ja": "川原湯温泉駅",
  "town": "Q1203366",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,98 @@
  "kana": {
   "name_ja": "川原湯温泉駅",
   "kana": "かわらゆおんせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八ッ場ダムの建設に伴う駅の移設",
+   "en": "Station Relocated for Dam Construction",
+   "quotes": [
+    "八ッ場ダムの建設により、旧駅を含む川原湯地区・川原畑地区などの一帯がダムの水没地域に含まれるため、線路の付け替えおよび駅の移設が行われ、2014年（平成26年）10月に旧駅から南西へ約1.5 km離れた、約70 mほど高い現在地へ移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "川原湯温泉の旧温泉街は、旧駅の西約500メートルの高台に形成されていた。旧駅を含む一帯は八ッ場ダムの水没地域に含まれ、駅は移設された。",
+   "en": "The old hot-spring district of Kawarayu-Onsen formed on a plateau about 500 meters west of the old station. The whole area, including the old station, lay within the area to be submerged by a dam, so the station was relocated.",
+   "quotes": [
+    "旧駅から西に約500メートルほどの高台に旧温泉街が形成されていた。",
+    "八ッ場ダムの建設により、旧駅を含む川原湯地区・川原畑地区などの一帯がダムの水没地域に含まれるため、線路の付け替えおよび駅の移設が行われ、2014年（平成26年）10月に旧駅から南西へ約1.5 km離れた、約70 mほど高い現在地へ移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅は群馬県吾妻郡長野原町にあり、吾妻線の駅である。駅前には「川原湯温泉駅」停留所があり、JRバス関東の高速バスが乗り入れている。",
+   "en": "The current station is in Naganohara, Gunma Prefecture, and is a station on the Agatsuma Line. In front of the station is a bus stop called \"Kawarayu-Onsen Station\", where highway buses operated by JR Bus Kanto stop.",
+   "quotes": [
+    "川原湯温泉駅（かわらゆおんせんえき）は、群馬県吾妻郡長野原町大字川原湯にある東日本旅客鉄道（JR東日本）吾妻線の駅である。",
+    "駅前に「川原湯温泉駅」停留所があり、JRバス関東の高速バス「上州ゆめぐり号」「東京ゆめぐり号」が乗り入れている（一部便は経由しない。上野駅発着1往復は秩父鉄道観光バスによるアライアンス運行）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三原",
+    "reading": null,
+    "term_en": "Mihara",
+    "ja": "三原は西吾妻一帯をさす言葉として使われていた。",
+    "en": "Mihara was used as a term for the wider western area of the region.",
+    "quotes": [
+     "古来より三原（西吾妻一帯をさす言葉として使われていた。）に源頼朝が巻狩に来たという伝説がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川原湯温泉駅",
+    110005693
+   ],
+   [
+    "長野原町",
+    111873588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長野原町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%8E%9F%E7%94%BA",
+    "revision": 111873588,
+    "revision_time": "2026-11-23T06:34:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%87%8E%E5%8E%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 古墳時代",
+     "歴史 / 奈良・平安時代",
+     "歴史 / 鎌倉時代から室町時代",
+     "歴史 / 源頼朝の巻狩伝説",
+     "歴史 / 長野原町の誕生"
+    ],
+    "qid": "Q1203366",
+    "chars": 1466
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2014,
+     "quote": "10月1日：移転し、新駅舎にて営業を再開。東京近郊区間に編入される。"
+    }
+   }
+  ]
  }
 }

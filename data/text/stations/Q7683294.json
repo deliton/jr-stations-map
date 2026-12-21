@@ -2,7 +2,7 @@
  "station_id": "Q7683294",
  "name_ja": "谷頭駅",
  "town": "Q638301",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -175,5 +175,100 @@
  "kana": {
   "name_ja": "谷頭駅",
   "kana": "たにがしらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "谷頭駅の開業から始まる歴史",
+   "en": "History Beginning with the Opening of Tanigashira Station",
+   "quotes": [
+    "1913年（大正2年）5月11日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "谷頭駅がある山田町は、1953年に山田村から町制施行した地域であり、2006年に都城市に合併された。",
+   "en": "The town where Tanigashira Station is located was granted town status in 1953, having been a village, and was merged into Miyakonojō in 2006.",
+   "quotes": [
+    "1953年1月15日 - 山田村が町制施行",
+    "2006年1月1日 - 都城市・山之口町・高城町・山田町・高崎町が合併（新設合併）し都城市が発足"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "五口六外城制",
+    "reading": null,
+    "term_en": "Five Gates and Six Outer Castles System",
+    "ja": "五口六外城制は、都城城下を5口に分け、6つの外城（郷）を加えて領内を支配する仕組みである。",
+    "en": "The Five Gates and Six Outer Castles system divided Miyakonojō castle town into five gates and added six outer castle districts to govern the domain.",
+    "quotes": [
+     "北郷氏の領地は4万石弱におよび私領の中でも広大であったため、都城城下を弓場田口・来住口・大岩田口・鷹尾口・中尾口の5口に分け、さらに安永・山田・志和池・野々美谷・梶山・梅北の6つの外城（郷）を加えた五口六外城制で領内を支配するという、ミニ薩摩藩といえる体制が取られていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "都城県",
+    "reading": null,
+    "term_en": "Miyakonojō Prefecture",
+    "ja": "都城県は、1871年11月に誕生した県である。",
+    "en": "Miyakonojō Prefecture was established in November 1871.",
+    "quotes": [
+     "1871年11月 - 都城県誕生"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "谷頭駅",
+    110419123
+   ],
+   [
+    "都城市",
+    112228389
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都城市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82",
+    "revision": 112228389,
+    "revision_time": "2026-12-20T14:28:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638301",
+    "chars": 1937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "谷頭駅は宮崎県都城市にあり、九州旅客鉄道吉都線の駅である。駅周辺には山田郵便局や高崎観光バスの停留所がある。",
+     "quotes": [
+      "谷頭駅（たにがしらえき）は、宮崎県都城市山田町中霧島にある、九州旅客鉄道（JR九州）吉都線の駅。",
+      "山田郵便局",
+      "高崎観光バス「谷頭駅前」停留所 - 都城市役所・瀬茅公民館前方面"
+     ]
+    }
+   }
+  ]
  }
 }

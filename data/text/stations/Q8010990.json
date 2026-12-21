@@ -2,7 +2,7 @@
  "station_id": "Q8010990",
  "name_ja": "肥前飯田駅",
  "town": "Q684494",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,5 +134,85 @@
  "kana": {
   "name_ja": "肥前飯田駅",
   "kana": "ひぜんいいだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省の駅として開設された肥前飯田駅",
+   "en": "Hizen-Iida Station, opened as a Railway Ministry station",
+   "quotes": [
+    "1934年（昭和9年）4月16日：鉄道省の駅として開設。飯田駅（飯田線・長野県）と区別するため肥前飯田（ひぜんいいだ）となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "肥前飯田駅は、佐賀県鹿島市大字飯田にあるJR九州長崎本線の駅である。駅の東側を国道207号が長崎本線に並行して通っている。",
+   "en": "Hizen-Iida Station is a station on the Nagasaki Main Line operated by JR Kyushu, in Kashima, Saga Prefecture. On the east side of the station, Kokudō 207 runs alongside the Nagasaki Main Line.",
+   "quotes": [
+    "肥前飯田駅（ひぜんいいだえき）は、佐賀県鹿島市大字飯田にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "国道207号 - 駅の東側（有明海寄り）を長崎本線に並行して通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化とは、1987年4月1日に当駅がJR九州に移管された出来事である。",
+    "en": "The JNR breakup and privatization is the event on April 1, 1987, when this station was transferred to JR Kyushu.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州に移管。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前飯田駅",
+    111737873
+   ],
+   [
+    "鹿島市",
+    112227774
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E5%B8%82",
+    "revision": 112227774,
+    "revision_time": "2026-12-20T13:39:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q684494",
+    "chars": 337
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "肥前飯田駅の周りには、飯田漁港がある。駅は1934年に鉄道省の駅として開設された。",
+     "quotes": [
+      "飯田漁港"
+     ]
+    }
+   }
+  ]
  }
 }

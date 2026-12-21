@@ -2,7 +2,7 @@
  "station_id": "Q1049379",
  "name_ja": "大中山駅",
  "town": "Q1354276",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -294,5 +294,104 @@
  "kana": {
   "name_ja": "大中山駅",
   "kana": "おおなかやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "住民の要望から始まった大中山駅の歴史",
+   "en": "The History of Ōnakayama Station, Begun at Residents' Request",
+   "quotes": [
+    "長年当地には住民から駅設置の要望があり、それが汲まれる形で臨時乗降場が設置されたのが始まりである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "大中山駅は七飯町にある北海道旅客鉄道（JR北海道）函館本線の駅である。今の駅舎は、2013年12月12日に供用が開始された新駅舎である。",
+   "en": "Ōnakayama Station is a station on the Hakodate Main Line of JR Hokkaido in Nanae Town. The current station building is the new one that opened for service on December 12, 2013.",
+   "quotes": [
+    "大中山駅（おおなかやまえき）は、北海道亀田郡七飯町大中山1丁目にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "2013年（平成25年）",
+    "12月12日：新駅舎の供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "赤松街道",
+    "reading": null,
+    "term_en": "Red Pine Highway",
+    "ja": "国道5号の桔梗駅付近から七飯駅まで続く赤松並木の呼び名である。",
+    "en": "The name for the avenue of red pine trees that continues from near Kikyō Station on Kokudō 5 to Nanae Station.",
+    "quotes": [
+     "国道5号 -  桔梗駅付近から七飯駅まで続く赤松並木が有名で「赤松街道」と呼ばれ、日本の道百選である"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2013,
+   "quote": "12月12日：新駅舎の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大中山駅",
+    109091994
+   ],
+   [
+    "七飯町",
+    112190392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "七飯町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E9%A3%AF%E7%94%BA",
+    "revision": 112190392,
+    "revision_time": "2026-12-17T17:11:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%83%E9%A3%AF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1354276",
+    "chars": 3234
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、もとは大川村と中島村であった土地である。1879年に両村が合併して大中山村となった。",
+     "quotes": [
+      "当地にはもともと、村内を流れる大川から名づけられた大川村と、1858年（安政5年）当時の箱館奉行所の開拓係・中島辰三郎の名字からつけられた中島村があり、その2村が合併の折、村名を大中山村としたことに由来する。",
+      "1879年（明治12年）：大川村と中島村が合併して大中山村、七重村と飯田村が合併して七飯村となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "日本国有鉄道の略称である。",
+     "quotes": [
+      "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

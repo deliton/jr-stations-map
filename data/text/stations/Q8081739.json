@@ -2,7 +2,7 @@
  "station_id": "Q8081739",
  "name_ja": "太田部駅",
  "town": "Q495821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -82,5 +82,76 @@
  "kana": {
   "name_ja": "太田部駅",
   "kana": "おおたべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "太田部駅の開業と国鉄からJR東日本への移行",
+   "en": "Ōtabe Station's Opening and the Move from JNR to JR East",
+   "quotes": [
+    "1952年（昭和27年）5月1日：日本国有鉄道小海線龍岡城駅 - 中込駅間に新設開業（旅客駅）。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "太田部駅は1952年に日本国有鉄道小海線の龍岡城駅と中込駅の間に新設開業した駅である。1987年の国鉄分割民営化によりJR東日本の駅となった。",
+   "en": "Ōtabe Station opened in 1952 as a new station between Tatsuokajō Station and Nakagomi Station on the JNR Koumi Line. In 1987, the breakup and privatization of JNR made it a JR East station.",
+   "quotes": [
+    "1952年（昭和27年）5月1日：日本国有鉄道小海線龍岡城駅 - 中込駅間に新設開業（旅客駅）。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "太田部駅",
+    111030921
+   ],
+   [
+    "佐久市",
+    112198477
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐久市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B8%82",
+    "revision": 112198477,
+    "revision_time": "2026-12-18T08:51:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q495821",
+    "chars": 244
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "太田部駅は長野県佐久市太田部にあり、JR東日本小海線の駅である。駅の周りには離山工業団地と千曲川がある。",
+     "quotes": [
+      "太田部駅（おおたべえき）は、長野県佐久市太田部にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+      "離山工業団地",
+      "千曲川"
+     ]
+    }
+   }
+  ]
  }
 }

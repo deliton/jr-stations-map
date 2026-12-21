@@ -2,7 +2,7 @@
  "station_id": "Q7876732",
  "name_ja": "内野駅",
  "town": "Q711716",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -342,5 +342,99 @@
  "kana": {
   "name_ja": "内野駅",
   "kana": "うちのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・内野町時代からの市街地",
+   "en": "Urban area dating from the former Uchino Town era",
+   "quotes": [
+    "駅前は旧・内野町時代からの市街地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "内野駅の駅前は旧・内野町時代からの市街地である。駅周辺には住宅地が広がる。",
+   "en": "The area in front of Uchino Station is an urban area dating from the former Uchino Town era. Residential areas spread around the station.",
+   "quotes": [
+    "駅前は旧・内野町時代からの市街地である。",
+    "周辺には住宅地が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "内野駅は新潟市西区にあり、JR東日本の越後線が通る駅である。駅舎は橋上駅舎で、2014年に供用が開始された。",
+   "en": "Uchino Station is in Nishi Ward, Niigata, and is a station on the JR East Echigo Line. The station building is an elevated station building that opened for use in 2014.",
+   "quotes": [
+    "内野駅（うちのえき）は、新潟県新潟市西区内野町にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "橋上駅舎は2014年（平成26年）9月27日より供用開始された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "学校口",
+    "reading": null,
+    "term_en": "",
+    "ja": "学校口は駅の裏口である。",
+    "en": "This exit is the back entrance of the station.",
+    "quotes": [
+     "1988年（昭和63年）7月2日：学校口（裏口）がオープン。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "内野さくらロード",
+    "reading": null,
+    "term_en": "",
+    "ja": "内野さくらロードは内野小学校と結ぶ歩道橋である。",
+    "en": "This pedestrian footbridge connects to a nearby elementary school.",
+    "quotes": [
+     "内野小学校と結ぶ歩道橋「内野さくらロード」も新設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2014,
+   "quote": "橋上駅舎は2014年（平成26年）9月27日より供用開始された。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "内野駅",
+    110929519
+   ],
+   [
+    "西区 (新潟市)",
+    112229532
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西区 (新潟市)",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%8C%BA_%28%E6%96%B0%E6%BD%9F%E5%B8%82%29",
+    "revision": 112229532,
+    "revision_time": "2026-12-20T16:30:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E5%8C%BA+%28%E6%96%B0%E6%BD%9F%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q711716",
+    "chars": 335
+   }
+  ],
+  "dropped": []
  }
 }

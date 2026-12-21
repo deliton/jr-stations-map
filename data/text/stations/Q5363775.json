@@ -2,7 +2,7 @@
  "station_id": "Q5363775",
  "name_ja": "牛久駅",
  "town": "Q844133",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,5 +292,85 @@
  "kana": {
   "name_ja": "牛久駅",
   "kana": "うしくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "牛久市の中心駅",
+   "en": "Central station of Ushiku",
+   "quotes": [
+    "当駅は牛久市の中心駅であり、つくば市茎崎地区・牛久シャトーの最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1896年に牛久駅が開業し、1903年に神谷傳兵衛が牛久シャトーでワインの生産を開始した地域である。かつては当駅と牛久シャトーの間に、ワイン出荷などに使われる運搬用の線路が存在した。",
+   "en": "The area around Ushiku Station opened in 1896, and in 1903 a businessman began producing wine at a winery here. In the past, a transport track used to run between this station and the winery to carry wine shipments.",
+   "quotes": [
+    "1896年（明治29年）12月25日 - 牛久駅が開業。",
+    "1903年（明治36年）9月 - 神谷傳兵衛が牛久シャトーでワインの生産を開始。",
+    "かつて、当駅と牛久シャトー（シャトーカミヤ）の間にはワイン出荷などに使われる運搬用の線路が存在した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "牛久駅は茨城県牛久市にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。駅の周りは、西口前に再開発ビルがあり、周辺には小規模商店が存在する。",
+   "en": "Ushiku Station is in Ushiku, Ibaraki Prefecture, and is a station on the Jōban Line operated by JR East. Around the station, a redevelopment building stands in front of the west exit, and small shops are scattered nearby.",
+   "quotes": [
+    "牛久駅（うしくえき）は、茨城県牛久市牛久町にある東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "旧水戸街道牛久宿よりもやや北に位置している当駅は西口前には再開発ビル、周辺には小規模商店が存在し、牛久市の交通の中心であるのみならず、周囲は小さいながらも中心市街を形成している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "牛久駅",
+    111804405
+   ],
+   [
+    "牛久市",
+    112217934
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "牛久市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E4%B9%85%E5%B8%82",
+    "revision": 112217934,
+    "revision_time": "2026-12-19T22:46:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%89%9B%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革",
+     "歴史 / 地価変動"
+    ],
+    "qid": "Q844133",
+    "chars": 1052
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1984,
+     "quote": "1984年（昭和59年）2月1日 - 荷物扱い廃止。同年7月10日 - 駅舎の橋上化（現在の駅舎になる）。"
+    }
+   }
+  ]
  }
 }

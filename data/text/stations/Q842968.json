@@ -2,7 +2,7 @@
  "station_id": "Q842968",
  "name_ja": "奥多摩駅",
  "town": "Q598626",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,87 @@
  "kana": {
   "name_ja": "奥多摩駅",
   "kana": "おくたまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "氷川駅から奥多摩駅へ",
+   "en": "From Hikawa Station to Okutama Station",
+   "quotes": [
+    "1944年（昭和19年）7月1日：運輸通信省（→運輸省→日本国有鉄道）青梅線 御嶽 - 当駅間開通と同時に氷川駅（ひかわえき）として開業。一般駅。",
+    "1971年（昭和46年）2月1日：国鉄の駅が奥多摩駅に改称。 中央線東京駅への直通電車を新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "奥多摩駅の周りは、小河内ダムの建設資材を運ぶ東京都水道局小河内線が開通した場所である。小河内ダムの建設は、旧小河内村域が奥多摩湖の湖底に沈む形で竣工した。",
+   "en": "The area around Okutama Station is where a line run by the Tokyo waterworks bureau, which carried construction materials for a dam, opened. Construction of the dam was completed in a way that submerged the former village area beneath the bed of the reservoir.",
+   "quotes": [
+    "1952年（昭和27年）12月16日：東京都水道局小河内線（専用鉄道）が開通。小河内ダムの建設資材運搬用に建設された専用鉄道。",
+    "小河内ダム竣工。旧小河内村域が奥多摩湖の湖底に沈む。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "奥多摩駅は、東京都西多摩郡奥多摩町にあり、JR東日本青梅線の駅である。青梅線の終着駅で、東京都内で最も西に所在する。",
+   "en": "Okutama Station is located in Okutama Town, Tokyo, and is a station on the JR East Ōme Line. It is the terminus of the Ōme Line and is located furthest west in Tokyo.",
+   "quotes": [
+    "奥多摩駅（おくたまえき）は、東京都西多摩郡奥多摩町氷川にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "青梅線の終着駅で、東京都内で最も西に所在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "専用鉄道",
+    "reading": null,
+    "term_en": "dedicated railway",
+    "ja": "小河内ダムの建設資材運搬用に建設された鉄道である。",
+    "en": "A railway built to carry construction materials for the dam.",
+    "quotes": [
+     "小河内ダムの建設資材運搬用に建設された専用鉄道。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奥多摩駅",
+    112173157
+   ],
+   [
+    "奥多摩町",
+    111764859
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奥多摩町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9%E7%94%BA",
+    "revision": 111764859,
+    "revision_time": "2026-11-14T09:08:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%A5%E5%A4%9A%E6%91%A9%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q598626",
+    "chars": 932
+   }
+  ],
+  "dropped": []
  }
 }

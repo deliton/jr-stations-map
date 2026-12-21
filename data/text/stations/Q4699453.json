@@ -2,7 +2,7 @@
  "station_id": "Q4699453",
  "name_ja": "会津西方駅",
  "town": "Q1205004",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,5 +196,75 @@
  "kana": {
   "name_ja": "会津西方駅",
   "kana": "あいづにしかたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "只見線の開業と駅の歩み",
+   "en": "Tadami Line Opening and Station History",
+   "quotes": [
+    "1941年 （昭和16年）10月28日 - 只見線（会津柳津～会津宮下間）開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは名入集落で、駅名のもとになった西方集落は旧西方村の中心部である。",
+   "en": "The area around the station is Nairi hamlet, and the hamlet that gave the station its name is the center of the former village.",
+   "quotes": [
+    "当駅付近は名入（ないり）集落で、駅名のもとになった西方集落（旧西方村中心部）は坂道を登って北方に1キロメートルあまり離れたところにある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "会津西方駅は福島県大沼郡三島町にある、東日本旅客鉄道（JR東日本）只見線の駅である。現在の駅舎は2002年（平成14年）3月に改築されたものである。",
+   "en": "Aizu-Nishikata Station is a station on the Tadami Line of JR East in Mishima, Fukushima Prefecture. The current station building was rebuilt in March 2002.",
+   "quotes": [
+    "会津西方駅（あいづにしかたえき）は、福島県大沼郡三島町大字名入（ないり）字根岸居平（ねぎしいだいら）にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "2002年（平成14年）3月：現在の駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）3月：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "会津西方駅",
+    111318611
+   ],
+   [
+    "三島町",
+    112197366
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三島町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%BA",
+    "revision": 112197366,
+    "revision_time": "2026-12-18T07:35:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205004",
+    "chars": 343
+   }
+  ],
+  "dropped": []
  }
 }

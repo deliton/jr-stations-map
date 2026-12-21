@@ -2,7 +2,7 @@
  "station_id": "Q989483",
  "name_ja": "伊那福岡駅",
  "town": "Q838684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,77 @@
  "kana": {
   "name_ja": "伊那福岡駅",
   "kana": "いなふくおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "伊那福岡駅は長野県駒ヶ根市赤穂福岡にある、東海旅客鉄道（JR東海）飯田線の駅である。2004年（平成16年）2月に駅舎が解体され、現待合所が完成している。",
+   "en": "Ina-Fukuoka Station is a station on the Iida Line operated by JR Central in Komagane, Nagano Prefecture. In February 2004, the station building was demolished, and the current waiting room has been completed.",
+   "quotes": [
+    "伊那福岡駅（いなふくおかえき）は、長野県駒ヶ根市赤穂福岡にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2004年（平成16年）2月：駅舎解体、現待合所完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那福岡駅",
+    108824859
+   ],
+   [
+    "駒ヶ根市",
+    112198414
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "駒ヶ根市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E3%83%B6%E6%A0%B9%E5%B8%82",
+    "revision": 112198414,
+    "revision_time": "2026-12-18T08:48:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A7%92%E3%83%B6%E6%A0%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q838684",
+    "chars": 157
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊那電車軌道の延伸と飯田線への編入",
+     "quotes": [
+      "1915年（大正4年）7月24日：伊那電車軌道が伊那福岡終点仮停留場まで延伸、途中駅となる。",
+      "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊那福岡駅の周りは、江戸時代に三州街道（飯田街道）が整備され、宿場町として赤須上穂宿が栄えた場所である。",
+     "quotes": [
+      "三州街道（飯田街道）が整備され、宿場町として赤須上穂宿が栄える。"
+     ]
+    }
+   }
+  ]
  }
 }

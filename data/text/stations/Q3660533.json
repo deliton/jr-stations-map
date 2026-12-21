@@ -2,7 +2,7 @@
  "station_id": "Q3660533",
  "name_ja": "塩沢駅",
  "town": "Q850524",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -255,5 +255,105 @@
  "kana": {
   "name_ja": "塩沢駅",
   "kana": "しおざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三国街道の宿場町として栄えた塩沢地区",
+   "en": null,
+   "quotes": [
+    "三国街道沿いの宿場町として栄えた南魚沼市の塩沢地区（旧塩沢町）の主要駅で、駅舎は駅から程近い「三国街道・牧之通り」の町並み（雁木通り）に合わせた木造風の外観となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "塩沢地区は三国街道沿いの宿場町として栄えた地区である。駅から程近い三国街道・牧之通りの町並みは、駅舎の外観に影響を与えている。",
+   "en": "The Shiozawa area flourished as a post town along an old highway. A townscape near the station, recreating the look of that post town, influences the exterior of the station building.",
+   "quotes": [
+    "三国街道沿いの宿場町として栄えた南魚沼市の塩沢地区（旧塩沢町）の主要駅で、駅舎は駅から程近い「三国街道・牧之通り」の町並み（雁木通り）に合わせた木造風の外観となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "塩沢駅は新潟県南魚沼市塩沢にある、JR東日本上越線の駅である。木造風の外観の駅舎があり、上越線の列車と北越急行ほくほく線の直通列車が停車する。",
+   "en": "Shiozawa Station is in Minamiuonuma, Niigata Prefecture. It is a station on the JR East Jōetsu Line, with a station building styled in wood. Jōetsu Line trains and trains that run through from a private railway operated by another company stop here.",
+   "quotes": [
+    "塩沢駅（しおざわえき）は、新潟県南魚沼市塩沢にある、東日本旅客鉄道（JR東日本）上越線の駅。",
+    "駅舎は駅から程近い「三国街道・牧之通り」の町並み（雁木通り）に合わせた木造風の外観となっている。",
+    "上越線の列車と越後湯沢駅発着の北越急行ほくほく線の直通列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "牧之通り",
+    "reading": null,
+    "term_en": "",
+    "ja": "三国街道の宿場町の街並みが再現された通りである。",
+    "en": "A street where the streetscape of a post town on the old highway has been recreated.",
+    "quotes": [
+     "東西には三国街道の宿場町の街並みが再現された「牧之通り」（県道365号）が走っており、観光スポットとなっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "軽トラ市",
+    "reading": null,
+    "term_en": "Light truck market",
+    "ja": "春から秋にかけて毎月1回、軽トラックを販売所として開かれる市である。",
+    "en": "A market held once a month from spring to autumn, where light trucks serve as sales stalls.",
+    "quotes": [
+     "春から秋にかけては毎月1回、軽トラックを販売所とした軽トラ市が開催されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2012,
+   "quote": "2012年（平成24年）10月4日：木造風の駅舎（鉄骨造）に改築、ホームの両端と跨線橋を除きリニューアル。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "塩沢駅",
+    110839838
+   ],
+   [
+    "南魚沼市",
+    112197931
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南魚沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82",
+    "revision": 112197931,
+    "revision_time": "2026-12-18T08:14:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q850524",
+    "chars": 4118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Shiozawa, a Thriving Post Town on the Old Highway"
+   }
+  ]
  }
 }

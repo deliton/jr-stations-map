@@ -613,22 +613,24 @@
  "story": {
   "title": null,
   "intro": {
-   "ja": "駅周辺は明石市の中心街である。駅南側の国道2号と明石港の間が伝統的な商業地である。",
-   "en": "The area around the station is the central district of Akashi. Between Kokudō 2 on the south side of the station and the harbor is the traditional commercial area.",
+   "ja": "駅の周りは明石市の中心街である。1917年（大正6年）に兵庫電気軌道が明石に到達し、明石港からの淡路連絡を考慮して明石駅が設けられた。",
+   "en": "The area around the station is the center of Akashi. In 1917, an electric railway company reached Akashi, and Akashi Station was built with ferry links to the island across the strait from the local port in mind.",
    "quotes": [
     "駅周辺は明石市の中心街である。",
-    "駅南側の国道2号と明石港の間が伝統的な商業地であり、駅前には比較的新しい商業施設や、出入口が回転ゲート式になっている有料駐輪場がある。"
+    "兵庫電気軌道は兵庫から電気鉄道を西に延ばして明石に到達し、1917年（大正6年）4月12日開業した。",
+    "さらにそこから西へ線路は伸び、大明石町1丁目交差点の手前から南へカーブして、魚の棚西端付近に南北方向に明石駅が設置された。",
+    "これは、明石港からの淡路連絡を考慮したものであった。"
    ],
    "sources": [
     "S1"
    ]
   },
   "today": {
-   "ja": "両駅の駅舎は一体化している。駅前には比較的新しい商業施設や有料駐輪場がある。",
-   "en": "The station buildings of the two stations are integrated. In front of the station there are relatively new commercial facilities and paid bicycle parking.",
+   "ja": "明石駅は兵庫県明石市にある西日本旅客鉄道（JR西日本）の山陽本線の駅である。山陽電気鉄道の山陽明石駅と駅舎が一体化している。",
+   "en": "Akashi Station is a station on the San’yō Main Line, operated by JR West, in Akashi, Hyōgo Prefecture. Its station building is integrated with that of Sanyō Akashi Station, which is run by a private railway company.",
    "quotes": [
-    "両駅の駅舎は一体化している。",
-    "駅前には比較的新しい商業施設や、出入口が回転ゲート式になっている有料駐輪場がある。"
+    "明石駅（あかしえき）は、兵庫県明石市大明石町一丁目にある西日本旅客鉄道（JR西日本）の山陽本線の駅であり、駅番号はJR-A73が割り当てられている。",
+    "両駅の駅舎は一体化している。"
    ],
    "sources": [
     "S1"
@@ -636,7 +638,7 @@
   },
   "glossary": [],
   "building": null,
-  "version": 1,
+  "version": 2,
   "model": "claude-haiku-5-5",
   "revisions": [
    [
@@ -680,10 +682,22 @@
    },
    {
     "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "ピオレ明石",
+     "text": "ピオレ明石は、駅前にある商業施設である。",
+     "quotes": [
+      "2016年2月26日：駅前商業施設「ピオレ明石」が全面リニューアルオープン。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
     "reason": "term not in quote",
     "item": {
      "term": "パピオスあかし",
-     "text": "駅南側のバスターミナルと国道2号に挟まれた一帯で、再開発事業が行われた地区である。",
+     "text": "パピオスあかしは、駅南側のバスターミナルと国道2号に挟まれた一帯で、再開発事業が行われた地区である。",
      "quotes": [
       "駅南側のバスターミナルと国道2号に挟まれた一帯では再開発事業が行われた地区で、2016年12月に開業した。"
      ],

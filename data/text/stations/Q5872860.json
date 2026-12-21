@@ -2,7 +2,7 @@
  "station_id": "Q5872860",
  "name_ja": "日和佐駅",
  "town": "Q1351153",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -247,5 +247,83 @@
  "kana": {
   "name_ja": "日和佐駅",
   "kana": "ひわさえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日和佐を中心とする漁村「和射（わさ）」の歴史",
+   "en": null,
+   "quotes": [
+    "日和佐を中心とする漁村が「和射（わさ）」と呼ばれ、「ワカメ」を献上していた（海部郡は未だ成立していない）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "日和佐は古代に日和佐を中心とする漁村であり、「和射（わさ）」と呼ばれていた。室町時代末期には、日和佐氏の日和佐肥前守が日和佐城を築城したとされる。",
+   "en": "In ancient times, Hiwasa was a fishing village centered on the Hiwasa area and was called Wasa. In the late Muromachi period, a samurai lord of the local Hiwasa clan, Hiwasa Hizen-no-kami, is said to have built Hiwasa Castle.",
+   "quotes": [
+    "日和佐を中心とする漁村が「和射（わさ）」と呼ばれ、「ワカメ」を献上していた（海部郡は未だ成立していない）。",
+    "室町時代末期、日和佐氏の日和佐肥前守が日和佐城を築城したとされる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "日和佐駅は美波町にあるJR四国牟岐線の駅であり、道の駅日和佐と併設している。",
+   "en": "Hiwasa Station is a station on the JR Shikoku Mugi Line in Minami Town, and it is attached to a roadside rest facility.",
+   "quotes": [
+    "日和佐駅（ひわさえき）は、徳島県海部郡美波町奥河内字弁才天にある、四国旅客鉄道（JR四国）牟岐線の駅。",
+    "道の駅日和佐と併設している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日和佐駅",
+    112172029
+   ],
+   [
+    "美波町",
+    112225608
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美波町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%B3%A2%E7%94%BA",
+    "revision": 112225608,
+    "revision_time": "2026-12-20T10:30:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E6%B3%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代以降",
+     "歴史 / 美波町成立以降"
+    ],
+    "qid": "Q1351153",
+    "chars": 2447
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "History of the Wasa Fishing Village"
+   }
+  ]
  }
 }

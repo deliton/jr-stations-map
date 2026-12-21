@@ -2,7 +2,7 @@
  "station_id": "Q5358559",
  "name_ja": "本山駅",
  "town": "Q873578",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,88 @@
  "kana": {
   "name_ja": "本山駅",
   "kana": "もとやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "「水の本山」と呼ばれた駅",
+   "en": "The Station Known as the Water Motoyama",
+   "quotes": [
+    "大雨のたびに不通になり、「水の本山」と呼ばれたが、1965年（昭和40年）の水害の後、線路とホームが嵩上げされた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "本山駅の周辺は、計画段階では本山寺の近くに開設される予定だったが、地元民の反対により路線が西方に変更され、旧桑山村岡本に開設された場所である。戦前は琴平行きバスの始発駅だった。",
+   "en": "Motoyama Station was planned to open near a nearby temple, but local residents objected, so the line was moved west and the station opened in Okamoto, part of a former village. Before the war it was the starting stop of buses to Kotohira.",
+   "quotes": [
+    "計画段階では、上高瀬駅（現在の高瀬駅）の北方より、現在の国道11号線に近い経路を通り旧本山村寺家の本山寺の近くに開設される予定であったが、地元民の反対により路線が西方に変更され、旧桑山村岡本に開設された。そのため当時、駅名争いがおこったという。",
+    "戦前は、琴平行きバスの始発駅だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本山駅 (香川県)",
+    110645389
+   ],
+   [
+    "三豊市",
+    111668071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三豊市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%B1%8A%E5%B8%82",
+    "revision": 111668071,
+    "revision_time": "2026-11-06T17:30:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E8%B1%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代自治体としての沿革"
+    ],
+    "qid": "Q873578",
+    "chars": 1759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "本山駅は三豊市豊中町にある予讃線の駅で、現在は普通列車のみが停車する無人駅である。",
+     "quotes": [
+      "本山駅（もとやまえき）は、香川県三豊市豊中町岡本にある四国旅客鉄道（JR四国）予讃線の駅。",
+      "現在は普通列車のみが停車する。",
+      "無人駅。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "水の本山",
+     "text": "大雨のたびに不通になった本山駅に付けられた呼び名である。",
+     "quotes": [
+      "大雨のたびに不通になり、「水の本山」と呼ばれたが、1965年（昭和40年）の水害の後、線路とホームが嵩上げされた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

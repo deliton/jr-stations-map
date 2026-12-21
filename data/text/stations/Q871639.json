@@ -2,7 +2,7 @@
  "station_id": "Q871639",
  "name_ja": "綾部駅",
  "town": "Q694370",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -387,5 +387,62 @@
  "kana": {
   "name_ja": "綾部駅",
   "kana": "あやべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "9月25日：橋上駅舎が完成し、仮駅舎での営業を終了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "綾部駅",
+    110922988
+   ],
+   [
+    "綾部市",
+    112203630
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "綾部市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E9%83%A8%E5%B8%82",
+    "revision": 112203630,
+    "revision_time": "2026-12-18T16:24:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B6%BE%E9%83%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q694370",
+    "chars": 1081
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "鉄道と大本・郡是が築いた町",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

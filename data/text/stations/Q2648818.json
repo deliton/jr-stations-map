@@ -2,7 +2,7 @@
  "station_id": "Q2648818",
  "name_ja": "千葉みなと駅",
  "town": "Q1075869",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "京葉線の千葉港駅として開業した駅の歩み",
+   "en": "History of a station opened as Chiba Minato on the Keiyō Line",
+   "quotes": [
+    "日本国有鉄道（国鉄）京葉線の千葉港駅（ちばみなとえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある中央区は旧市域の大部分と埋立地から成る区である。蘇我町、都村、千城村、生浜町などは1937年から1955年にかけて千葉市に編入された。",
+   "en": "Chūō-ku, where the station is located, consists of most of the former city area and reclaimed land. Soga and other towns and villages were merged into Chiba City from 1937 to 1955.",
+   "quotes": [
+    "千葉市のうち、旧市域の大部分と旧千葉郡蘇我町、生浜町（おゆみ野に属する部分を除く）、千城村の一部、都村の一部の区域と埋立地から成る。",
+    "蘇我町、都村が千葉市に編入される。",
+    "千城村が千葉市に編入される。",
+    "生浜町が千葉市に編入される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "千葉市中央区にある東日本旅客鉄道と千葉都市モノレールの駅である。JR東日本の京葉線と千葉都市モノレールの1号線が乗り入れ、接続駅となっている。",
+   "en": "The station is in Chūō Ward, Chiba, and is served by JR East and the city monorail. The Keiyō Line of JR East and Line 1 of the city monorail run through it, making it a connecting station.",
+   "quotes": [
+    "千葉県千葉市中央区中央港一丁目にある、東日本旅客鉄道（JR東日本）・千葉都市モノレールの駅である。",
+    "JR東日本の京葉線と千葉都市モノレールの1号線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "STATION BOOTH",
+    "reading": null,
+    "term_en": "STATION BOOTH",
+    "ja": "STATION BOOTHはSTATION WORKのテレワークブースである。",
+    "en": "STATION BOOTH is a telework booth at STATION WORK.",
+    "quotes": [
+     "JR東日本の駅に駅ナカシェアオフィス「STATION WORK」のテレワークブース「STATION BOOTH」が開設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千葉みなと駅",
+    111901282
+   ],
+   [
+    "中央区 (千葉市)",
+    112229398
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央区 (千葉市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_%28%E5%8D%83%E8%91%89%E5%B8%82%29",
+    "revision": 112229398,
+    "revision_time": "2026-12-20T16:11:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE%E5%8C%BA+%28%E5%8D%83%E8%91%89%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1075869",
+    "chars": 1000
+   }
+  ],
+  "dropped": []
+ }
 }

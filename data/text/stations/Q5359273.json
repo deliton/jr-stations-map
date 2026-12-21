@@ -2,7 +2,7 @@
  "station_id": "Q5359273",
  "name_ja": "奈良井駅",
  "town": "Q857272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -174,5 +174,96 @@
  "kana": {
   "name_ja": "奈良井駅",
   "kana": "ならいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "奈良井駅の周りには旧中山道の奈良井宿がある。奈良井宿は中山道の宿場町として栄えた地域である。",
+   "en": "Near Narai Station is the Narai post town on the old post road. Narai post town flourished as a post town on that road.",
+   "quotes": [
+    "旧中山道奈良井宿は当駅の南西に位置する。",
+    "江戸時代は塩尻宿や洗馬宿などが中山道や北国西街道の宿場町として栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "奈良井駅は長野県塩尻市にあり、東海旅客鉄道（JR東海）中央本線の駅である。季節によっては臨時の特急列車や快速列車が当駅に停車する。",
+   "en": "Narai Station is in Shiojiri, Nagano Prefecture, and is a station on the Chūō Main Line of JR Central. Depending on the season, temporary limited express and rapid trains stop at this station.",
+   "quotes": [
+    "奈良井駅（ならいえき）は、長野県塩尻市大字奈良井にある、東海旅客鉄道（JR東海）中央本線の駅である。",
+    "季節によっては臨時の特急列車や快速列車が当駅に停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "奈良井宿",
+    "reading": null,
+    "term_en": null,
+    "ja": "旧中山道奈良井宿は当駅の南西に位置する。",
+    "en": "The Narai post town on the old post road is located southwest of this station.",
+    "quotes": [
+     "旧中山道奈良井宿は当駅の南西に位置する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奈良井駅",
+    111085490
+   ],
+   [
+    "塩尻市",
+    112198474
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塩尻市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B0%BB%E5%B8%82",
+    "revision": 112198474,
+    "revision_time": "2026-12-18T08:51:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%A9%E5%B0%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q857272",
+    "chars": 598
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧中山道奈良井宿と鉄道の歴史",
+     "quotes": [
+      "旧中山道奈良井宿は当駅の南西に位置する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "Narai Post Town"
+   }
+  ]
  }
 }

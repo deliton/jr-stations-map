@@ -2,7 +2,7 @@
  "station_id": "Q5357777",
  "name_ja": "門川駅",
  "town": "Q1205839",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,103 @@
  "kana": {
   "name_ja": "門川駅",
   "kana": "かどがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "門川駅の周りは江戸時代に延岡藩に属していた地域である。廃藩置県後は所属県が幾度と変更されたが、1883年5月の宮崎県再設置により宮崎県所属で落ち着いた。",
+   "en": "The area around Kadogawa Station belonged to Nobeoka Domain during the Edo period. After the abolition of the han system, its prefecture changed several times, but after Miyazaki Prefecture was re-established in May 1883, it settled under Miyazaki Prefecture.",
+   "quotes": [
+    "江戸時代は延岡藩に属していた。廃藩置県後は延岡県→美々津県→宮崎県→鹿児島県と所属県が幾度と変更されたが、1883年（明治16年）5月の宮崎県再設置により宮崎県所属で落ち着いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "門川駅は九州旅客鉄道日豊本線の駅である。門川町の中心駅であり、一部の特急列車が停車する。",
+   "en": "Kadogawa Station is a station on the Nippō Main Line operated by JR Kyushu. It is the central station of Kadogawa, and some limited express trains stop here.",
+   "quotes": [
+    "門川駅（かどがわえき）は、宮崎県東臼杵郡門川町大字門川尾末にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "門川町の中心駅であり、一部の特急列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "門川空襲",
+    "reading": null,
+    "term_en": "Kadogawa air raid",
+    "ja": "門川空襲は1945年8月12日に門川駅の駅本屋を含め構内が全焼した出来事である。",
+    "en": "The Kadogawa air raid was an event on August 12, 1945, in which the whole premises of Kadogawa Station, including the station building, were completely burned.",
+    "quotes": [
+     "1945年（昭和20年）8月12日：門川空襲により駅本屋を含め構内が全焼。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1994,
+   "quote": "1994年（平成6年）5月12日：現駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "門川駅",
+    110934100
+   ],
+   [
+    "門川町",
+    112228474
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "門川町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%96%80%E5%B7%9D%E7%94%BA",
+    "revision": 112228474,
+    "revision_time": "2026-12-20T14:35:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%96%80%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205839",
+    "chars": 330
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "門川町の歴史",
+     "quotes": [
+      "門川駅（かどがわえき）は、宮崎県東臼杵郡門川町大字門川尾末にある、九州旅客鉄道（JR九州）日豊本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、1981年4月14日に直営駅から変わった門川駅の運営形態である。",
+     "quotes": [
+      "1981年（昭和56年）4月14日：直営駅から業務委託駅となる（委託先は九鉄開発大分支社）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

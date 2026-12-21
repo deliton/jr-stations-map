@@ -2,7 +2,7 @@
  "station_id": "Q862970",
  "name_ja": "磐田駅",
  "town": "Q386651",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -305,5 +305,91 @@
  "kana": {
   "name_ja": "磐田駅",
   "kana": "いわたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "「見付」の時代、東海道の宿場町",
+   "en": null,
+   "quotes": [
+    "「見付」の時代、東海道の宿場町"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "律令制度下では遠江国の国府が置かれ、国分寺が建立された。江戸時代には、東海道五十三次の一つ・見付宿の宿場町であった。",
+   "en": null,
+   "quotes": [
+    "律令制度下では遠江国の国府が置かれ、国分寺が建立された。",
+    "江戸時代には、東海道五十三次の一つ・見付宿の宿場町であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "所在地は静岡県磐田市である。東海道本線の駅で、2000年に4代目の橋上駅舎に改築された。",
+   "en": "It is located in Iwata, Shizuoka Prefecture. It is a station on the Tōkaidō Main Line, and in 2000 it was rebuilt with a fourth-generation elevated station building.",
+   "quotes": [
+    "磐田駅（いわたえき）は、静岡県磐田市中泉にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+    "2000年（平成12年）1月30日：4代目の橋上駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）1月30日：4代目の橋上駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐田駅",
+    111605791
+   ],
+   [
+    "磐田市",
+    112200404
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "磐田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E7%94%B0%E5%B8%82",
+    "revision": 112200404,
+    "revision_time": "2026-12-18T11:37:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A3%90%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 律令時代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代以後"
+    ],
+    "qid": "Q386651",
+    "chars": 1689
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "The Post Town Era on the Tōkaidō"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Under the ritsuryō legal system, the Kokufu of an ancient province was established, and Kokubunji temple was built. In the Edo period, it was a post town on the Tōkaidō's Fifty-three Stations."
+   }
+  ]
  }
 }

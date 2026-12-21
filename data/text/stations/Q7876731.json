@@ -2,7 +2,7 @@
  "station_id": "Q7876731",
  "name_ja": "内野西が丘駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -119,5 +119,80 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "内野西が丘駅周辺は1970年代の福対協平和台団地の開発などから急速に宅地化が進んだ地区である。越後線が近くを通っていたが、公共交通機関は路線バスだけであり、新駅の設置は長年実現しなかった。",
+   "en": "The area around Uchino-Nishigaoka Station rapidly became residential from the 1970s, when housing developments, including a housing complex built by a housing organization, were carried out. The Echigo Line ran nearby, but the only public transport was local route buses, and a new station had not been realized for many years.",
+   "quotes": [
+    "内野西が丘駅周辺は1970年代の福対協平和台団地の開発などから急速に宅地化が進み、また1975年には新潟西高校が開校、4年後に内野小学校から分離した西内野小学校の開校など、現在に至るまで人口が増加し続けている。",
+    "しかし、この地区は、越後線が近くを通っているにもかかわらず、公共交通機関は新潟交通の路線バスだけしかなく、周辺住民は長年に亘って新潟市や国鉄・JR東日本新潟支社に対して新駅の設置を要望してきたものの、なかなか実現に至らなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "内野西が丘駅は新潟市西区にあるJR東日本越後線の駅である。駅周辺は約600区画を擁する住宅地「パレットタウン西新潟」であり、駅はそのほぼ中心に位置している。",
+   "en": "Uchino-Nishigaoka Station is a station on the Echigo Line, operated by JR East, in Nishi Ward, Niigata. The area around the station is a residential development of about 600 lots, and the station is located almost at its center.",
+   "quotes": [
+    "内野西が丘駅（うちのにしがおかえき）は、新潟県新潟市西区内野西が丘2丁目にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "上記の通り、駅周辺は約600区画を擁する住宅地「パレットタウン西新潟」。当駅はそのほぼ中心に位置している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "内野西が丘駅",
+    104684619
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新駅の設置が長年実現しなかった地区",
+     "quotes": [
+      "周辺住民は長年に亘って新潟市や国鉄・JR東日本新潟支社に対して新駅の設置を要望してきたものの、なかなか実現に至らなかった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

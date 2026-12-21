@@ -2,7 +2,7 @@
  "station_id": "Q7651563",
  "name_ja": "周防高森駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,76 @@
  "kana": {
   "name_ja": "周防高森駅",
   "kana": "すおうたかもりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "周防高森駅の周辺は、周東町が2006年に岩国市と合併して岩国市の一部となった地域である。",
+   "en": "Around Suō-Takamori Station, Shūtō Town merged with Iwakuni in 2006 and became part of Iwakuni.",
+   "quotes": [
+    "2006年（平成18年）3月20日 - 玖珂郡由宇町・玖珂町・本郷村・周東町・錦町・美川町・美和町と合併し、改めて岩国市（第2次）が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "周防高森駅は、山口県岩国市周東町にあり、西日本旅客鉄道（JR西日本）岩徳線の駅である。2002年以降は簡易委託駅となり、土休日は無人となる。",
+   "en": "Suō-Takamori Station is in Shūtō Town, Iwakuni, Yamaguchi Prefecture, and is a station on the JR West Gantoku Line. Since 2002 it has been a simplified consigned station, and it is unstaffed on Saturdays, Sundays and holidays.",
+   "quotes": [
+    "周防高森駅（すおうたかもりえき）は、山口県岩国市周東町（しゅうとうまち）大字下久原にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+    "2002年（平成14年）4月1日：業務委託駅から簡易委託駅となり、土休日は無人となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "周防高森駅",
+    111084932
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新線開業に伴う開設と駅の変遷",
+     "quotes": [
+      "1934年（昭和9年）12月1日：鉄道省山陽本線岩国駅（現・西岩国駅） - 高水駅間の新線（岩徳線の前身）開業に伴い開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

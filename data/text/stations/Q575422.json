@@ -2,7 +2,7 @@
  "station_id": "Q575422",
  "name_ja": "君津駅",
  "town": "Q637928",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -353,5 +353,78 @@
  "kana": {
   "name_ja": "君津駅",
   "kana": "きみつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "周西駅の開業から君津駅への改称まで",
+   "en": "From the opening of a station to its renaming as Kimitsu Station",
+   "quotes": [
+    "1915年（大正4年）1月15日：「木更津線」の「周西駅」（すさいえき）として開業。",
+    "1956年（昭和31年）4月10日：「君津駅」に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1943年に君津郡八重原村・周西村が合併して君津町が発足した地域である。",
+   "en": "The area around the station is where two villages merged in 1943 to form Kimitsu Town.",
+   "quotes": [
+    "1943年（昭和18年）4月1日 - 君津郡八重原村・周西村が合併して君津町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "君津駅は千葉県君津市にある内房線の駅である。現在の橋上駅舎をもち、駅南口には市の行政施設が集約している。",
+   "en": "Kimitsu Station is a station on the Uchibō Line in Kimitsu, Chiba Prefecture. It has a current elevated station building, and municipal administrative facilities are concentrated at the south exit.",
+   "quotes": [
+    "君津駅（きみつえき）は、千葉県君津市東坂田一丁目にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "1973年（昭和48年）10月11日：現在の橋上駅舎が完成。",
+    "駅南口には市の行政施設が集約している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1973,
+   "quote": "1973年（昭和48年）10月11日：現在の橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "君津駅",
+    111830441
+   ],
+   [
+    "君津市",
+    111860935
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "君津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%9B%E6%B4%A5%E5%B8%82",
+    "revision": 111860935,
+    "revision_time": "2026-11-22T07:57:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%9B%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併について"
+    ],
+    "qid": "Q637928",
+    "chars": 943
+   }
+  ],
+  "dropped": []
  }
 }

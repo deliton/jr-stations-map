@@ -2,7 +2,7 @@
  "station_id": "Q6059280",
  "name_ja": "犬川駅",
  "town": "Q1349146",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,106 @@
  "kana": {
   "name_ja": "犬川駅",
   "kana": "いぬかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "米坂線開通と共に開業した駅",
+   "en": "Station Opened with the Yonesaka Line",
+   "quotes": [
+    "1926年（大正15年）9月28日：米坂線米沢 - 今泉間開通と共に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "犬川駅の近くにある道伝遺跡では、奈良時代末の遺構から木簡や墨書きの絵馬が出土した。",
+   "en": "Wooden tablets and ema with ink inscriptions were unearthed from remains dating to the late Nara period at the ruins near Inukawa Station.",
+   "quotes": [
+    "犬川駅に程近い道伝遺跡の奈良時代末の遺構からは木簡や東日本最古と言われる墨書きの絵馬が出土した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "他屋",
+    "reading": null,
+    "term_en": "Domain-run residence",
+    "ja": "米沢藩が地域開発を管理するため、有力家臣を配して経営させた屋敷である。",
+    "en": "A residence that the Yonezawa domain set up to manage regional development, with prominent retainers placed in charge of running it.",
+    "quotes": [
+     "米沢藩は地域開発を自らの管理下で展開させるため「他屋」と呼ばれる屋敷に有力家臣を配して経営させた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "十三峠",
+    "reading": null,
+    "term_en": "Thirteen Passes",
+    "ja": "伊達稙宗によって開かれた、米沢から下越地方へ向かう新しい山道の俗称である。",
+    "en": "A common name for a new mountain road opened by a Date family head, running from Yonezawa toward the lower Echigo region.",
+    "quotes": [
+     "1521年、米沢から下越地方まで延びる古い越後街道より道のりは険しいものの距離的に短い新しい山道（俗称：十三峠）が伊達稙宗によって開かれ、1598年、上杉氏が置賜を領有してから宿駅制が本格化し、この十三峠が整備された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）2月13日：現在の駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "犬川駅",
+    111944858
+   ],
+   [
+    "川西町 (山形県)",
+    112197149
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川西町 (山形県)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%A5%BF%E7%94%BA_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+    "revision": 112197149,
+    "revision_time": "2026-12-18T07:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E8%A5%BF%E7%94%BA+%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 町史",
+     "歴史 / 町史 / 古代以前",
+     "歴史 / 町史 / 古代・中世",
+     "歴史 / 町史 / 近世",
+     "歴史 / 町史 / 近現代"
+    ],
+    "qid": "Q1349146",
+    "chars": 1796
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "犬川駅は山形県東置賜郡川西町にあるJR東日本米坂線の駅である。周辺には川西町立犬川小学校や国道287号がある。",
+     "quotes": [
+      "犬川駅は、山形県東置賜郡川西町大字小松にある、東日本旅客鉄道（JR東日本）米坂線の駅である。",
+      "川西町立犬川小学校",
+      "国道287号"
+     ]
+    }
+   }
+  ]
  }
 }

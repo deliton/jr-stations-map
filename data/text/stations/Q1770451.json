@@ -2,7 +2,7 @@
  "station_id": "Q1770451",
  "name_ja": "水上駅",
  "town": "Q1345518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -294,5 +294,100 @@
  "kana": {
   "name_ja": "水上駅",
   "kana": "みなかみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "水上駅は群馬県みなかみ町にあるJR東日本上越線の駅である。駅前には観光案内所や土産品店などが軒を連ね、水上温泉郷への玄関口の一つとなっている。",
+   "en": "Minakami Station is a station on the JR East Jōetsu Line in Minakami, Gunma Prefecture. Tourist information offices and souvenir shops line up in front of the station, which serves as one of the gateways to the Minakami hot spring resort area.",
+   "quotes": [
+    "水上駅（みなかみえき）は、群馬県利根郡みなかみ町鹿野沢にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "水上温泉郷への玄関口の一つで、駅前にある駐車スペースは公共交通の路線バスやタクシーのほか、ホテルの送迎バスが使用する。また、駅前には観光案内所のほか、土産品店などの商店が軒を連ねる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "水上機関区",
+    "reading": null,
+    "term_en": "Minakami locomotive depot",
+    "ja": "水上機関区は、上越国境越え用の機関車が配属された機関区である。",
+    "en": "The Minakami locomotive depot was the engine depot to which locomotives for hauling trains over the mountain border were assigned.",
+    "quotes": [
+     "かつては上越国境越え用の機関車（ED16、EF12、EF16など）が配属された水上機関区が置かれ、当駅は通過禁止駅のため、上越線のすべての列車が停車している。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "通過禁止駅",
+    "reading": null,
+    "term_en": "No-pass station",
+    "ja": "通過禁止駅は、上越線のすべての列車が停車する駅である。",
+    "en": "A no-pass station is a station where all Jōetsu Line trains must stop.",
+    "quotes": [
+     "当駅は通過禁止駅のため、上越線のすべての列車が停車している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "水上駅",
+    110558754
+   ],
+   [
+    "みなかみ町",
+    111874021
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなかみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA",
+    "revision": 111874021,
+    "revision_time": "2026-11-23T07:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1345518",
+    "chars": 2803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "上越線と水上機関区が育んだ駅の歴史",
+     "quotes": [
+      "1931年（昭和6年）9月1日：清水トンネルの完成により、上越線・当駅 - 越後湯沢駅間が開通し、全通。同時に当駅 - 石打駅間が電化される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "水上駅の周りは、上越線の開業で主要な鉄道拠点となった温泉地である。1928年の開業後、水上機関区が置かれ、上越国境越えの機関車が配属された。",
+     "quotes": [
+      "1928年（昭和3年）10月30日：国有鉄道上越南線・後閑駅 - 当駅間の開業に伴い開設される。",
+      "かつては上越国境越え用の機関車（ED16、EF12、EF16など）が配属された水上機関区が置かれ、当駅は通過禁止駅のため、上越線のすべての列車が停車している。"
+     ]
+    }
+   }
+  ]
  }
 }

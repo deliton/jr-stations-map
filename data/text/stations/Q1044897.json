@@ -2,7 +2,7 @@
  "station_id": "Q1044897",
  "name_ja": "東福寺駅",
  "town": "Q34600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -416,7 +416,7 @@
   {
    "year": 2011,
    "ja": "JR線と京阪線を階段なしで連絡する「のりかえ口」が使用を開始する",
-   "en": null,
+   "en": "A transfer gate that connects the JR and Keihan lines without stairs begins operation.",
    "quote": "11月6日：JR線下りホームと京阪線上りホームを階段なしで連絡する「のりかえ口」が完成し、使用を開始する。",
    "source": "S1"
   },
@@ -495,5 +495,90 @@
  "kana": {
   "name_ja": "東福寺駅",
   "kana": "とうふくじえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東福寺駅は1910年に京阪電気鉄道の駅として設置された。日本国有鉄道の東福寺駅は1957年に開業し、乗車券の販売などの駅業務は京阪に委託されていた。",
+   "en": "Tōfukuji Station was set up in 1910 as a station of Keihan Electric Railway. The Tōfukuji Station of the Japanese National Railways opened in 1957, and station operations such as selling tickets were entrusted to Keihan.",
+   "quotes": [
+    "1910年になって京阪電気鉄道が京阪本線の開業と同時に東福寺駅を設置するが、日本国有鉄道（国鉄）の東福寺駅が開業するのは47年後の1957年になってからで、それも乗車券の販売などの駅業務は京阪に委託する形をとっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東福寺駅は京都市東山区にあり、京阪電気鉄道の京阪本線とJR西日本の奈良線が乗り入れている。京阪の駅舎は本町通に面した地上にあり、JRの駅は橋上駅舎である。",
+   "en": "Tōfukuji Station is in Higashiyama Ward, Kyoto. Keihan Electric Railway's main line and JR West's Nara Line run through it. The Keihan station building is at ground level facing a street, and the JR station has an elevated station building.",
+   "quotes": [
+    "京都府京都市東山区本町十二丁目にある、京阪電気鉄道および西日本旅客鉄道（JR西日本）の駅である。",
+    "京阪電気鉄道の京阪本線と、JR西日本の奈良線が乗り入れている。",
+    "京阪の駅舎は本町通に面した地上、一方のJRは橋上と別れているため、両社間の乗り換えは跨線橋を渡る必要がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東福寺駅",
+    110040553
+   ],
+   [
+    "京都市",
+    112220811
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "京都市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%B8%82",
+    "revision": 112220811,
+    "revision_time": "2026-12-20T03:38:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%AC%E9%83%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q34600",
+    "chars": 1964
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄東福寺駅の設置と駅務の委託",
+     "quotes": [
+      "現在の奈良線京都駅 - 稲荷駅間は、東海道線の一部として1879年に開業したが、当時は東福寺駅は設けられていなかった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は線路の上に架けられた橋の上に設けられた駅舎である。",
+     "quotes": [
+      "1993年12月に橋上駅舎化され、人員が配置された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

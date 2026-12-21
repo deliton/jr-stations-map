@@ -2,7 +2,7 @@
  "station_id": "Q1133110",
  "name_ja": "藤沢駅",
  "town": "Q17211485",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -320,7 +320,7 @@
  ],
  "about": {
   "ja": "藤沢駅は、東日本旅客鉄道（JR東日本）・小田急電鉄・江ノ島電鉄（江ノ電）の駅である。1887年に東海道の藤沢宿の玄関口として開業した。名実共に藤沢市の玄関口となる駅である。",
-  "en": null,
+  "en": "Fujisawa Station is a station of JR East, a private railway company, and a local tramway company. It opened in 1887 as the gateway to Fujisawa post town on the Tōkai Road. It became the gateway of Fujisawa City both in name and in fact.",
   "quotes": [
    "藤沢駅（ふじさわえき）は、神奈川県藤沢市藤沢および南藤沢にある、東日本旅客鉄道（JR東日本）・小田急電鉄・江ノ島電鉄（江ノ電）の駅である。",
    "1887年（明治20年）7月11日に官営鉄道の旧・横浜駅 - 国府津駅間 開通と同時に東海道の藤沢宿の玄関口として開業した。",
@@ -431,5 +431,84 @@
  "kana": {
   "name_ja": "藤沢駅",
   "kana": "ふじさわえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "藤沢駅は1887年に東海道の藤沢宿の玄関口として開業した。開業時の駅周辺は閑散としていたが、その後藤沢市役所をはじめとする多くの公共施設が移転し、湘南地域でも有数の繁華街に成長した。",
+   "en": "Fujisawa Station opened in 1887 as the gateway to the Fujisawa post town on a major highway. When it opened, the area around the station was quiet, but later many public facilities, including Fujisawa City Hall, moved there, and it grew into one of the leading downtown areas in the wider region.",
+   "quotes": [
+    "1887年（明治20年）7月11日に官営鉄道の旧・横浜駅 - 国府津駅間 開通と同時に東海道の藤沢宿の玄関口として開業した。しかし、線形の問題で駅が当時の藤沢宿の中心街（東海道沿い）から1kmほど南に設置されたため、開業時の駅周辺は閑散としていたという。",
+    "その後、藤沢市役所をはじめとする多くの公共施設が駅周辺に移転し、藤沢駅前に多くの百貨店などの大型店が出店したこともあって、駅周辺は湘南地域でも有数の繁華街に成長した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅ビル「リエール藤沢」は2021年7月15日にリニューアルオープンした。駅周辺は湘南地方でも随一の繁華街で、百貨店や大型スーパーが林立する。",
+   "en": "The station building, a complex known by its own name, reopened after renewal on July 15, 2021. The area around the station is the top downtown district in the region, where department stores and large supermarkets stand close together.",
+   "quotes": [
+    "2021年（令和3年）7月15日：駅ビル「リエール藤沢」がリニューアルオープン。",
+    "駅周辺は湘南地方でも随一の繁華街で、百貨店や大型スーパーが林立する他、数多くの商店や飲食店が並ぶ商店街も各方向に伸びている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤沢駅",
+    112156845
+   ],
+   [
+    "藤沢 (藤沢市)",
+    111817500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "藤沢 (藤沢市)",
+    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%B2%A2_%28%E8%97%A4%E6%B2%A2%E5%B8%82%29",
+    "revision": 111817500,
+    "revision_time": "2026-11-18T14:01:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%97%A4%E6%B2%A2+%28%E8%97%A4%E6%B2%A2%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q17211485",
+    "chars": 437
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "藤沢駅周辺の歴史",
+     "quotes": [
+      "1887年（明治20年）7月11日に官営鉄道の旧・横浜駅 - 国府津駅間 開通と同時に東海道の藤沢宿の玄関口として開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2021,
+     "quote": "2021年（令和3年）7月15日：駅ビル「リエール藤沢」がリニューアルオープン。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

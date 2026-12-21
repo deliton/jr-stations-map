@@ -2,7 +2,7 @@
  "station_id": "Q6863040",
  "name_ja": "南大東駅",
  "town": "Q877935",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -97,5 +97,77 @@
  "kana": {
   "name_ja": "南大東駅",
   "kana": "みなみだいとうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "南大東駅は1963年に国鉄木次線の駅として新設された。1987年の国鉄分割民営化に伴い、JR西日本の駅となる。",
+   "en": "Minami Daitō Station opened in 1963 as a station on the JNR Kisuki Line. With the 1987 privatization and division of JNR, it became a station of JR West.",
+   "quotes": [
+    "1963年（昭和38年）10月1日：国鉄木次線出雲大東駅 - 木次駅間に新設。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南大東駅は島根県雲南市大東町にある、JR西日本木次線の駅である。同線で最も新しい駅である。駅の北側を島根県道24号松江木次線が走り、県道沿いには商店もある。",
+   "en": "Minami Daitō Station is a station on the JR West Kisuki Line in Unnan, Shimane Prefecture. It is the newest station on the line. North of the station runs Shimane Prefectural Route 24, and there are shops along the prefectural road.",
+   "quotes": [
+    "南大東駅（みなみだいとうえき）は、島根県雲南市大東町上佐世にある、西日本旅客鉄道（JR西日本）木次線の駅である。",
+    "同線で最も新しい駅である。",
+    "駅の北側を島根県道24号松江木次線が走る。",
+    "駅の北側の県道沿いや駅の南側などに人家があり、県道沿いには商店もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南大東駅",
+    111119116
+   ],
+   [
+    "雲南市",
+    112224801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "雲南市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E5%8D%97%E5%B8%82",
+    "revision": 112224801,
+    "revision_time": "2026-12-20T09:26:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9B%B2%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q877935",
+    "chars": 525
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄木次線の新設とJR移行",
+     "quotes": [
+      "1963年（昭和38年）10月1日：国鉄木次線出雲大東駅 - 木次駅間に新設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

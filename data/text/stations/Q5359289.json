@@ -2,7 +2,7 @@
  "station_id": "Q5359289",
  "name_ja": "弥富駅",
  "town": "Q332825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,61 @@
  "kana": {
   "name_ja": "弥富駅",
   "kana": "やとみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "関西鉄道の前ヶ須駅から弥富駅へ",
+   "en": "From Maegasu Station to Yatomi Station on the Kansai Railway",
+   "quotes": [
+    "1895年（明治28年）\n5月24日：関西鉄道の前ヶ須駅（まえがすえき）として、名古屋 - 前ヶ須間の開通時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1997,
+   "quote": "1997年 (平成9年）8月：現行の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "弥富駅",
+    110961477
+   ],
+   [
+    "弥富市",
+    112200877
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "弥富市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E5%AF%8C%E5%B8%82",
+    "revision": 112200877,
+    "revision_time": "2026-12-18T12:14:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BC%A5%E5%AF%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代〜室町時代",
+     "歴史 / 戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治・大正",
+     "歴史 / 昭和・平成",
+     "歴史 / 年表"
+    ],
+    "qid": "Q332825",
+    "chars": 6085
+   }
+  ],
+  "dropped": []
  }
 }

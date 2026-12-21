@@ -2,7 +2,7 @@
  "station_id": "Q5685960",
  "name_ja": "早口駅",
  "town": "Q329996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,79 @@
  "kana": {
   "name_ja": "早口駅",
   "kana": "はやぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・田代町の中心地",
+   "en": "Former Center of Tashiro Town",
+   "quotes": [
+    "旧・田代町の中心地。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "早口駅の周りは、1900年に早口村に駅が開業した地域である。1956年に早口町と山瀬村が合併して田代町が新設され、旧田代町の中心地となった。",
+   "en": "The area around Hayaguchi Station is where a station opened in Hayaguchi Village in 1900. In 1956, Hayaguchi Town and Yamase Village merged to form the new Tashiro Town, and the area became the center of the former Tashiro Town.",
+   "quotes": [
+    "1900年（明治33年）10月7日：官設鉄道の一般駅として北秋田郡早口村に開業する。",
+    "1956年（昭和31年）9月30日 - 早口町と山瀬村が合併し、田代町が新設。",
+    "旧・田代町の中心地。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "早口駅",
+    111083260
+   ],
+   [
+    "大館市",
+    112196830
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大館市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8%E5%B8%82",
+    "revision": 112196830,
+    "revision_time": "2026-12-18T06:50:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%A4%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 明治時代以降",
+     "歴史 / 市町村合併の経緯"
+    ],
+    "qid": "Q329996",
+    "chars": 3957
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "早口駅は大館市にある、JR東日本の奥羽本線の駅である。駅の周辺には国道7号や大館市立田代図書館などがある。",
+     "quotes": [
+      "秋田県大館市早口字弥五郎沢（やごろうさわ）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+      "国道7号",
+      "大館市立田代図書館"
+     ]
+    }
+   }
+  ]
  }
 }

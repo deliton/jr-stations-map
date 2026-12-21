@@ -2,7 +2,7 @@
  "station_id": "Q59351",
  "name_ja": "吹田駅",
  "town": "Q653510",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -359,5 +359,120 @@
  "kana": {
   "name_ja": "吹田駅",
   "kana": "すいたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は大阪府吹田市朝日町にあり、東海道本線（JR京都線）の駅である。約39万人の人口を抱える吹田市の代表駅である。",
+   "en": "The station is located in Asahi, Suita, Osaka Prefecture, and is a station on the Tōkaidō Main Line (JR Kyoto Line). It is the representative station of Suita, a city with a population of about 390,000.",
+   "quotes": [
+    "吹田駅（すいたえき）は、大阪府吹田市朝日町にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "約39万人の人口を抱える、吹田市の代表駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "吹田信号場",
+    "reading": null,
+    "term_en": "signal station replacing the former marshalling yard",
+    "ja": "吹田信号場は、吹田操車場が廃止されて設けられた信号場である。",
+    "en": "This signal station was set up when the former marshalling yard was abolished.",
+    "quotes": [
+     "1984年（昭和59年）2月1日：吹田操車場が廃止され、吹田信号場となる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "吹田貨物ターミナル駅",
+    "reading": null,
+    "term_en": "freight terminal station on former marshalling yard site",
+    "ja": "吹田貨物ターミナル駅は、吹田操車場跡地に設けられた貨物駅である。",
+    "en": "This freight station was set up on the site of the former marshalling yard.",
+    "quotes": [
+     "2007年1月30日：吹田操車場跡地にて吹田貨物ターミナル駅（当時は仮称）の起工。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "IC card",
+    "ja": "ICOCAは、ICカードの名称であり、当駅では2003年11月1日から利用が可能となった。",
+    "en": "ICOCA is the name of an IC card, and it became usable at this station from November 1, 2003.",
+    "quotes": [
+     "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1979,
+   "quote": "8月1日：現在の中央口駅舎が使用開始となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吹田駅 (JR西日本)",
+    110047806
+   ],
+   [
+    "吹田市",
+    112203728
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吹田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E7%94%B0%E5%B8%82",
+    "revision": 112203728,
+    "revision_time": "2026-12-18T16:36:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%B9%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 有史以前",
+     "歴史 / 近世以前",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q653510",
+    "chars": 4199
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道と操車場の町として発展した吹田",
+     "quotes": [
+      "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吹田村は江戸時代に天領、高槻藩、旗本領などが複雑に入り組んだ入組支配の地であった。明治以降は鉄道の開通と工場の進出により、ビールと操車場の町として発展した。",
+     "quotes": [
+      "摂津国島下郡（しましもこおり）吹田村の一部が江戸幕府直轄地の天領（旗本領）から「仙洞御料」（上皇の領地）になる。",
+      "吹田市域にあった他の村も吹田村と同じく、天領・高槻藩・淀藩・旗本領などが複雑に入り組んだ「入組支配」が行われた。",
+      "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
+     ]
+    }
+   }
+  ]
  }
 }

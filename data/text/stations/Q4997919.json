@@ -2,7 +2,7 @@
  "station_id": "Q4997919",
  "name_ja": "分水駅",
  "town": "Q571051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,104 @@
  "kana": {
   "name_ja": "分水駅",
   "kana": "ぶんすいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "分水駅は新潟県燕市にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+   "en": "Bunsui Station is a station on the Echigo Line of JR East in Tsubame, Niigata Prefecture.",
+   "quotes": [
+    "分水駅（ぶんすいえき）は、新潟県燕市分水桜町一丁目にある、東日本旅客鉄道（JR東日本）越後線の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "燕銅物",
+    "reading": null,
+    "term_en": "copper goods",
+    "ja": "銅製品を「燕銅物」と呼ぶ語である。",
+    "en": "A term referring to copper products.",
+    "quotes": [
+     "銅製品は「燕銅物」と呼ばれ、もともと和釘とともに高い評価を受けており、明治後期には銅器・鈩・煙管業界は盛況を極めた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）3月10日：老朽化に伴い、駅舎を建て替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "分水駅",
+    111346273
+   ],
+   [
+    "燕市",
+    112197633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "燕市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%B8%82",
+    "revision": 112197633,
+    "revision_time": "2026-12-18T07:52:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%87%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 飛鳥時代",
+     "歴史 / 年表 / 奈良時代",
+     "歴史 / 年表 / 平安時代",
+     "歴史 / 年表 / 鎌倉時代",
+     "歴史 / 年表 / 室町時代",
+     "歴史 / 年表 / 安土桃山時代",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代",
+     "歴史 / 行政区域の変遷",
+     "経済 / 産業 / 燕市における金属加工業の歴史"
+    ],
+    "qid": "Q571051",
+    "chars": 3941
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "地蔵堂駅から分水駅への改称",
+     "quotes": [
+      "1983年（昭和58年）4月1日：駅名を分水駅（ぶんすいえき）に改称。「分水」は当時の所在地町名。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "燕市周辺は米の集積地とされ水運の中継基地として栄えたとされている。分水駅は1912年に仮駅として新設され、1913年に現在地へ移転した。",
+     "quotes": [
+      "燕市周辺が米の集積地とされ水運の中継基地として栄えたとされている。",
+      "1913年（大正2年）4月20日：越後鉄道の出雲崎駅から当駅までが開通、同時に現在地に移転。"
+     ]
+    }
+   }
+  ]
  }
 }

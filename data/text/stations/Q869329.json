@@ -2,7 +2,7 @@
  "station_id": "Q869329",
  "name_ja": "郡元駅",
  "town": "Q15674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,91 @@
  "kana": {
   "name_ja": "郡元駅",
   "kana": "こおりもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は「中郡」と呼ばれ、鹿児島大学や附属小学校、附属中学校、専門学校等が集まる文教エリアである。背後の丘陵部にある唐湊地区は、傾斜地にもかかわらず古くから住宅が建ち並び市街地化した。",
+   "en": "The area around the station is called Chūgun and is an education district where a university, its attached elementary and junior high schools, and vocational schools are concentrated. The Toso district on the hills behind the station has been built up since long ago, with houses lining the slopes despite the steep terrain, and has become an urban area.",
+   "quotes": [
+    "周辺は「中郡」（なかごおり）と呼ばれ、鹿児島大学や附属小学校、附属中学校、専門学校等が集まる文教エリアである。",
+    "背後の丘陵部にある唐湊（とそ）地区は、傾斜地にもかかわらず古くから住宅が建ち並び市街地化した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "郡元駅は鹿児島県鹿児島市にある九州旅客鉄道（JR九州）指宿枕崎線の駅である。2020年5月30日の遠隔案内システム導入に伴い無人駅化されている。",
+   "en": "Kōrimoto Station is a station on the Ibusuki Makurazaki Line operated by JR Kyushu in Kagoshima, Kagoshima Prefecture. Since the remote guidance system was introduced on May 30, 2020, the station has been unstaffed.",
+   "quotes": [
+    "郡元駅（こおりもとえき）は、鹿児島県鹿児島市唐湊四丁目にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "2020年（令和2年）5月30日：駅遠隔案内システム（Smart Support Station）「ANSWER」導入に伴い、無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "郡元駅",
+    110270382
+   ],
+   [
+    "鹿児島市",
+    112228508
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿児島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82",
+    "revision": 112228508,
+    "revision_time": "2026-12-20T14:38:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 発祥",
+     "歴史 / 中近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革 / 行政区域の変遷",
+     "歴史 / 沿革 / 行政区域の変遷 / 変遷表",
+     "名所・旧跡・観光スポット / 歴史的・学術的建造物"
+    ],
+    "qid": "Q15674",
+    "chars": 5276
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中郡と文教エリアの歴史",
+     "quotes": [
+      "周辺は「中郡」（なかごおり）と呼ばれ、鹿児島大学や附属小学校、附属中学校、専門学校等が集まる文教エリアである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "中郡",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

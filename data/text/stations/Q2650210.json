@@ -2,7 +2,7 @@
  "station_id": "Q2650210",
  "name_ja": "紀伊浦神駅",
  "town": "Q1346730",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,97 @@
  "kana": {
   "name_ja": "紀伊浦神駅",
   "kana": "きいうらがみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "玉ノ浦の入り江の奥に開けた集落",
+   "en": "A settlement at the head of a bay",
+   "quotes": [
+    "玉ノ浦と呼ばれる入り江の奥に開けた集落に所在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "紀伊浦神駅の周りは、玉ノ浦と呼ばれる入り江の奥に開けた集落である。",
+   "en": "The area around Kii-Uragami Station is a settlement that has opened up at the head of an inlet.",
+   "quotes": [
+    "玉ノ浦と呼ばれる入り江の奥に開けた集落に所在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "紀伊浦神駅は、和歌山県那智勝浦町にある西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+   "en": null,
+   "quotes": [
+    "紀伊浦神駅（きいうらがみえき）は、和歌山県東牟婁郡那智勝浦町大字浦神にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "玉ノ浦",
+    "reading": null,
+    "term_en": "inlet",
+    "ja": "玉ノ浦は、海からまっすぐ南西に向かって伸びる入り江である。",
+    "en": "This inlet extends straight southwest from the sea.",
+    "quotes": [
+     "玉ノ浦の入り江は海からまっすぐ南西に向かって伸び、その東西の岸にそれぞれ浦神西、浦神東の集落がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊浦神駅",
+    109781910
+   ],
+   [
+    "那智勝浦町",
+    112204301
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那智勝浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA",
+    "revision": 112204301,
+    "revision_time": "2026-12-18T17:48:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q1346730",
+    "chars": 764
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kii-Uragami Station is a station on the Kisei Main Line (Kinokuni Line) of JR West, in Nachikatsuura, Wakayama Prefecture."
+   }
+  ]
  }
 }

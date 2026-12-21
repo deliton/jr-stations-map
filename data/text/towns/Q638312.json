@@ -2,7 +2,7 @@
  "town_id": "Q638312",
  "name_ja": "取手市",
  "name_en": "Toride",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,7 +155,9 @@
    "quotes": [
     "平将門（武将） - 将門は「相馬の小次郎」とも称したが、これは相馬郡にあった母の実家（現在の取手市寺田）で育ったことによる"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2011年3月11日に東日本大震災が発生し、取手市では最大震度6弱を観測した。",
@@ -164,7 +166,9 @@
     "2011年（平成23年）",
     "3月11日 - 東日本大震災（東北地方太平洋沖地震）が発生。取手市では最大震度6弱を観測。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東日本大震災と取手市",
+   "title_en": "The Great East Japan Earthquake and Toride"
   },
   {
    "ja": "2023年6月3日の豪雨により、双葉地区などが冠水した。床上浸水436棟、床下浸水165棟となった。",
@@ -173,7 +177,9 @@
     "2023年（令和5年）",
     "6月3日 - 前日から降り続いた令和5年台風第2号による豪雨で双葉地区などが冠水。床上浸水436棟、床下浸水165棟。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -183,5 +189,19 @@
    "item": "A famous warrior was raised at his mother's family home in a former area of Sōma District, now part of Toride, and was therefore also called \"Little Jirō of Sōma.\""
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "平将門の幼少期"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "2023年6月の豪雨被害"
+  }
+ ],
+ "retranslated": 1
 }

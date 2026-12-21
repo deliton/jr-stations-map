@@ -2,7 +2,7 @@
  "station_id": "Q7420740",
  "name_ja": "讃岐相生駅",
  "town": "Q861255",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,100 @@
  "kana": {
   "name_ja": "讃岐相生駅",
   "kana": "さぬきあいおいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "讃岐と阿波を結ぶ大坂峠の麓にある駅である。峠は平安時代の文献にも登場し、古くから讃岐と阿波を結んできた歴史深い峠である。",
+   "en": "This station is at the foot of a mountain pass that links two former provinces. The pass appears in Heian period texts and has long connected the two provinces, giving it a deep history.",
+   "quotes": [
+    "遠く平安時代の文献にも登場し、古くから讃岐と阿波を結んできた歴史深い峠。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "香川県東かがわ市にある四国旅客鉄道（JR四国）高徳線の駅である。香川県の鉄道駅では最東端の駅である。",
+   "en": "This station is on the Kōtoku Line, operated by JR Shikoku, in Higashikagawa, Kagawa Prefecture. It is the easternmost railway station in Kagawa Prefecture.",
+   "quotes": [
+    "讃岐相生駅（さぬきあいおいえき）は、香川県東かがわ市南野にある四国旅客鉄道（JR四国）高徳線の駅である。駅番号はT09。",
+    "高徳線の香川県側の県境の駅であり、香川県の鉄道駅では最東端の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大内郡",
+    "reading": null,
+    "term_en": "Historical district",
+    "ja": "大部分の地域が明治期まで千年以上、大内郡と呼ばれてきた郡である。",
+    "en": "This is a district where most of the area was known by its district name for over a thousand years, until the Meiji period.",
+    "quotes": [
+     "大部分の地域は明治期まで千年以上、大内郡と呼ばれてきた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "讃岐相生駅",
+    112161532
+   ],
+   [
+    "東かがわ市",
+    112225731
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東かがわ市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%81%8B%E3%81%8C%E3%82%8F%E5%B8%82",
+    "revision": 112225731,
+    "revision_time": "2026-12-20T10:38:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E3%81%8B%E3%81%8C%E3%82%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q861255",
+    "chars": 140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "坂元海岸と大坂峠の歴史",
+     "quotes": [
+      "大坂峠",
+      "遠く平安時代の文献にも登場し、古くから讃岐と阿波を結んできた歴史深い峠。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "大坂峠",
+     "text": "讃岐と阿波を結んできた峠であり、高徳線は県境の大坂峠を約10本の小トンネルと1本の大トンネルを通って超えている。",
+     "quotes": [
+      "遠く平安時代の文献にも登場し、古くから讃岐と阿波を結んできた歴史深い峠。",
+      "高徳線はこの峠を約10本の小トンネルと1本の大トンネルを通って超えているものの、勾配がきつく、引田町史によると蒸気機関車が運転されていた時代、特に戦後の石炭不足のころには、速度が人間の歩くスピードにまで落ちた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

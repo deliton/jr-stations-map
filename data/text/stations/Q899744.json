@@ -2,7 +2,7 @@
  "station_id": "Q899744",
  "name_ja": "利府駅",
  "town": "Q1202986",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -327,5 +327,116 @@
  "kana": {
   "name_ja": "利府駅",
   "kana": "りふえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "利府は丘陵を越える街道の南側の入口に位置し、森郷地区には勿来の関が築かれた。明治期にはナシ栽培が始まり、利府特産の梨の出荷が行われた。",
+   "en": "Rifu lies at the southern entrance of a road that crosses the hills, and the Nakoso Barrier was built in a district of the town. Pear cultivation began in the Meiji period, and Rifu's specialty pears were shipped.",
+   "quotes": [
+    "丘陵を越える街道の南側の入口に位置する利府の森郷地区には勿来の関が築かれた。",
+    "1884年（明治17年）、森郷仲町の日野藤吉が2反歩の水田を畑に転換し、そこにナシの苗木150本を植えた。これが利府におけるナシ栽培の始まりである。",
+    "旅客の乗り降りと共に、米穀や利府特産の梨の出荷にも利用された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "電車留置線",
+    "reading": null,
+    "term_en": "Electric train holding track",
+    "ja": "仙台の周辺で列車を留置する施設として当駅の構内に設けられた線路である。",
+    "en": "A track set up in this station's yard as a facility for holding trains in the Sendai area.",
+    "quotes": [
+     "仙台の周辺で列車を留置する施設が新しく必要になり、当駅の構内に電車留置線が設けられることになった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "海線",
+    "reading": null,
+    "term_en": "Sea Line",
+    "ja": "太平洋戦争中に陸前山王駅から品井沼駅の間に建設された新線の通称である。",
+    "en": "The nickname for a new line built between Rikuzen-Sannō Station and Shinainuma Station during the Pacific War.",
+    "quotes": [
+     "太平洋戦争中に陸前山王駅から品井沼駅の間に「海線」と通称される新線が建設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "利府駅",
+    111942503
+   ],
+   [
+    "利府町",
+    112191799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "利府町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E5%BA%9C%E7%94%BA",
+    "revision": 112191799,
+    "revision_time": "2026-12-17T20:33:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%88%A9%E5%BA%9C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1202986",
+    "chars": 1224
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道路線の変遷と利府駅",
+     "quotes": [
+      "東北本線の前身に当たる日本鉄道は1890年（明治23年）に岩切駅から一ノ関駅まで路線を延伸した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "利府駅は東日本旅客鉄道（JR東日本）東北本線（利府線）の支線の終点駅である。駅の周辺には利府町役場や利府郵便局がある。",
+     "quotes": [
+      "利府駅は宮城県宮城郡利府町森郷字柱田にある、東日本旅客鉄道（JR東日本）東北本線（利府線）の駅である。",
+      "現在の利府駅は支線の終点駅だが、当時は東北本線上の途中駅だった。",
+      "利府町役場",
+      "利府郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "山線",
+     "text": "利府駅を経由していた旧来の経路の通称である。",
+     "quotes": [
+      "1944年（昭和19年）11月15日：陸前山王駅経由の新線が開業。当駅経由の路線は「山線」と呼ばれるようになる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

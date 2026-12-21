@@ -2,7 +2,7 @@
  "station_id": "Q844354",
  "name_ja": "箱根ケ崎駅",
  "town": "Q975797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -286,5 +286,87 @@
  "kana": {
   "name_ja": "箱根ケ崎駅",
   "kana": "はこねがさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "江戸時代の宿場町「箱根ヶ崎宿」",
+   "en": null,
+   "quotes": [
+    "東側は江戸時代の宿場町「箱根ヶ崎宿」であり、現在も南北を新旧青梅街道、東西を新旧国道16号と、幹線道路に囲まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "箱根ケ崎駅は瑞穂町で唯一の鉄道駅であり、東日本旅客鉄道（JR東日本）八高線の駅である。東口は住宅街と古くからの商店街があり、西口は2000年頃から再開発が進んでいる。",
+   "en": "Hakonegasaki Station is the only railway station in Mizuho, and it is a station on the Hachikō Line operated by JR East. The east exit has residential areas and a long-established shopping street, while the west exit has been undergoing redevelopment since around 2000.",
+   "quotes": [
+    "箱根ケ崎駅（はこねがさきえき）は、東京都西多摩郡瑞穂町大字箱根ケ崎にある、東日本旅客鉄道（JR東日本）八高線の駅である。",
+    "瑞穂町で唯一の鉄道駅であり、同町の代表駅。",
+    "東口は都道166号（旧国道16号・東京環状）に面し、住宅街と古くからの商店街がある。",
+    "西口は2000年頃から再開発が進み、乗車人員も増加した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）10月9日：橋上駅舎供用開始、東西自由通路暫定供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "箱根ケ崎駅",
+    112183866
+   ],
+   [
+    "瑞穂町",
+    112183865
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "瑞穂町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E7%A9%82%E7%94%BA",
+    "revision": 112183865,
+    "revision_time": "2026-12-17T07:47:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%91%9E%E7%A9%82%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q975797",
+    "chars": 618
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "箱根ヶ崎は青梅街道と日光脇往還が交差する宿駅として発達し、江戸後期には陸上交通の要として栄えた。",
+     "quotes": [
+      "この街道と、奥多摩の石灰を江戸に輸送するために開かれた青梅街道との交差する箱根ヶ崎が宿駅として発達し、江戸後期には街道結節点の宿場町、陸上交通の要として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Edo-Period Post Town"
+   }
+  ]
  }
 }

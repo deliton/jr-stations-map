@@ -2,7 +2,7 @@
  "station_id": "Q6360578",
  "name_ja": "要田駅",
  "town": "Q734400",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,94 @@
  "kana": {
   "name_ja": "要田駅",
   "kana": "かなめたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "要田駅の歴史",
+   "en": "History of Kanameta Station",
+   "quotes": [
+    "1950年（昭和25年）1月1日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "要田駅は1950年（昭和25年）1月1日に開業した駅である。駅のある田村市は2005年（平成17年）3月1日に田村郡滝根町、大越町、都路村、常葉町、船引町の5町村が合併して発足した。",
+   "en": "Kanameta Station opened on January 1, 1950. Tamura, where the station is located, was formed on March 1, 2005, when five towns and villages, Ōgoe, Funehiki and others, merged.",
+   "quotes": [
+    "1950年（昭和25年）1月1日：開業。",
+    "2005年（平成17年）3月1日 - 田村郡滝根町、大越町、都路村、常葉町、船引町の5町村が合併し、田村市が発足した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "福島県道50号浪江三春線",
+    "reading": null,
+    "term_en": "Fukushima Prefectural Route 50 (Namie-Miharu Line)",
+    "ja": "駅前を通る県道である。",
+    "en": "A prefectural road that runs in front of the station.",
+    "quotes": [
+     "福島県道50号浪江三春線 - 駅前を通る県道"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2001,
+   "quote": "2001年（平成13年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "要田駅",
+    107912599
+   ],
+   [
+    "田村市",
+    112197224
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田村市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E5%B8%82",
+    "revision": 112197224,
+    "revision_time": "2026-12-18T07:26:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q734400",
+    "chars": 739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "要田駅は田村市にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。駅の周辺には田村市役所要田出張所、要田郵便局、要田温泉などがある。",
+     "quotes": [
+      "要田駅（かなめたえき）は、福島県田村市船引町要田字寺向（てらむかい）にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。",
+      "田村市役所要田出張所",
+      "要田郵便局",
+      "要田温泉"
+     ]
+    }
+   }
+  ]
  }
 }

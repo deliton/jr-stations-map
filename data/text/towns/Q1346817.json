@@ -2,7 +2,7 @@
  "town_id": "Q1346817",
  "name_ja": "大子町",
  "name_en": "Daigo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,7 +91,9 @@
     "戦国時代に佐竹氏の勢力下にあったが秋田への国替え後水戸藩に組み入れられた。",
     "この時、年貢納入をめぐっての諍い「生瀬乱」が起きる。（諸説あり）"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2019年に台風19号により575棟の建物被害が発生した。",
@@ -99,7 +101,9 @@
    "quotes": [
     "2019年（令和元年）10月12日-台風19号により町役場本庁舎が浸水し、575棟の建物被害が発生した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -115,5 +119,17 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "戦国時代の佐竹氏と水戸藩",
+    "生瀬乱と年貢納入",
+    "台風19号による建物被害"
+   ]
+  }
+ ]
 }

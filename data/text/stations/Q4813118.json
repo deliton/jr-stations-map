@@ -2,7 +2,7 @@
  "station_id": "Q4813118",
  "name_ja": "左沢駅",
  "town": "Q377816",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,91 @@
  "kana": {
   "name_ja": "左沢駅",
   "kana": "あてらざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "最上川の流通と左沢町場の景観",
+   "en": null,
+   "quotes": [
+    "まちなみは国の重要文化的景観「最上川の流通・往来及び左沢町場の景観」に選定されており、建築物24軒を含む35軒が重要な構成要素とされている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "左沢は中世に大江元時が左沢楯山城に拠った地である。1622年に左沢藩が成立し、酒井直次が封じられた。",
+   "en": null,
+   "quotes": [
+    "当地には次男大江元時が配され、左沢楯山城に拠った。",
+    "1622年（元和8年）、最上氏の改易により、左沢藩1万2000石が成立し、酒井直次が封じられた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "左沢駅は山形県西村山郡大江町にあり、JR東日本左沢線の終着駅である。現在の駅舎は2002年から使用されている。",
+   "en": "Aterazawa Station is located in Ōe-machi, Yamagata Prefecture, and is the terminus of the Aterazawa Line of JR East. The current station building has been in use since 2002.",
+   "quotes": [
+    "左沢駅（あてらざわえき）は、山形県西村山郡大江町大字左沢字前田にある、東日本旅客鉄道（JR東日本）左沢線の駅。",
+    "同線の終着駅。",
+    "2002年（平成14年）2月16日：上記工事が完了し、列車の運行が再開される。現在の駅舎も使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2002,
+   "quote": "現在の駅舎も使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "左沢駅",
+    111533022
+   ],
+   [
+    "大江町",
+    112197115
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大江町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B1%9F%E7%94%BA",
+    "revision": 112197115,
+    "revision_time": "2026-12-18T07:16:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B1%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世 - 近世",
+     "歴史 / 明治以降"
+    ],
+    "qid": "Q377816",
+    "chars": 2827
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Mogami River Trade and the Market Town of Aterazawa"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Aterazawa is the place where a medieval local lord, Ōe Mototoki, based himself at Aterazawa Tateyama Castle. In 1622 Aterazawa Domain was established, and a lord from the Sakai family was installed."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q735175",
  "name_ja": "御殿場市",
  "name_en": "Gotemba",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -53,7 +53,9 @@
    "quotes": [
     "1707年（宝永4年）に起きた富士山の 宝永大噴火で壊滅的な被害を受け、小田原藩では対処しきれないため天領（江戸幕府直轄地）となり、後に小田原藩領に戻る。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "宝永大噴火と天領化",
+   "title_en": "Great Hoei Eruption and Conversion to Tenryo"
   },
   {
    "ja": "1616年に徳川家康の遺体を安置するために仮の御殿が建てられた。その故事から御殿場という地名が生まれた。",
@@ -61,7 +63,9 @@
    "quotes": [
     "1616年に亡くなった徳川家康の遺体を久能山東照宮から日光東照宮へ移送する際に仮の御殿を建てて、遺体を安置したところから「御殿場」という地名は生まれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1923年の関東地震では市域も大きな被害を受けた。",
@@ -69,7 +73,9 @@
    "quotes": [
     "1923年（大正12年）9月1日に発生した関東地震（関東大震災）では、現在の御殿場市域も大きな被害を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "関東地震の市域被害",
+   "title_en": "City Damage from the Kanto Earthquake"
   },
   {
    "ja": "1929年に市内の製糸工場から出火し、女子工員ら14人が死亡した。",
@@ -77,7 +83,9 @@
    "quotes": [
     "1929年（昭和4年）2月10日、市内にあった製糸工場から出火。女子工員ら14人が死亡。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -92,5 +100,18 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "御殿場の地名の由来"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "製糸工場の火災と死者"
+  }
+ ]
 }

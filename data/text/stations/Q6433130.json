@@ -2,7 +2,7 @@
  "station_id": "Q6433130",
  "name_ja": "越水駅",
  "town": "Q372517",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -99,5 +99,78 @@
  "kana": {
   "name_ja": "越水駅",
   "kana": "こしみずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄分割民営化からJR東日本の駅へ",
+   "en": "From JNR Split to a JR East Station",
+   "quotes": [
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅があるつがる市は、2005年に1町4村の合併で誕生した市である。越水駅は1954年に開業した。",
+   "en": "Tsugaru City, where the station is located, was formed in 2005 through the merger of 1 town and 4 villages. Koshimizu Station opened in 1954.",
+   "quotes": [
+    "2005年（平成17年）2月11日：西津軽郡木造町、森田村、柏村、稲垣村、車力村の1町4村が合併して誕生。",
+    "1954年（昭和29年）11月20日：開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越水駅",
+    111955790
+   ],
+   [
+    "つがる市",
+    112191548
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "つがる市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%81%8C%E3%82%8B%E5%B8%82",
+    "revision": 112191548,
+    "revision_time": "2026-12-17T20:00:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%A4%E3%81%8C%E3%82%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q372517",
+    "chars": 334
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "越水駅は青森県つがる市にあり、JR東日本の五能線の駅である。駅の周りには国道101号、緩沢溜池、蔭ノ沢溜池、新山田川がある。",
+     "quotes": [
+      "越水駅（こしみずえき）は、青森県つがる市森田町大館広ケ平（おおだてひろがたいら）にある東日本旅客鉄道（JR東日本）五能線の駅である。",
+      "国道101号",
+      "緩沢溜池",
+      "蔭ノ沢溜池",
+      "新山田川"
+     ]
+    }
+   }
+  ]
  }
 }

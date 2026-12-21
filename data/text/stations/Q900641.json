@@ -2,7 +2,7 @@
  "station_id": "Q900641",
  "name_ja": "土佐穴内駅",
  "town": "Q1206441",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,111 @@
  "kana": {
   "name_ja": "土佐穴内駅",
   "kana": "とさあなないえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "土佐穴内駅は高知県長岡郡大豊町穴内にあり、土讃線の駅である。駅の周囲に民家は少なく、マイクロバスを除き駅前まで大型車は侵入できない。",
+   "en": "Tosa-Ananai Station is in Ōtoyo-chō, Kōchi Prefecture, and is a station on the Dosan Line. Few houses stand around the station, and apart from minibuses, large vehicles cannot enter as far as the station front.",
+   "quotes": [
+    "土佐穴内駅（とさあなないえき）は、高知県長岡郡大豊町穴内にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "駅の周囲に民家は少ない。",
+    "尚、マイクロバスを除き駅前までは大型車は侵入できない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土佐穴内駅",
+    110668654
+   ],
+   [
+    "大豊町",
+    112226028
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大豊町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B1%8A%E7%94%BA",
+    "revision": 112226028,
+    "revision_time": "2026-12-20T11:02:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E8%B1%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 災害",
+     "歴史 / 先史・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 明治期",
+     "歴史 / 大正・昭和前期",
+     "歴史 / 戦後と大豊村の成立",
+     "歴史 / 高度経済成長と過疎化",
+     "歴史 / 町制施行以後"
+    ],
+    "qid": "Q1206441",
+    "chars": 6146
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と旧線の付け替え",
+     "quotes": [
+      "1950年（昭和25年）11月に線路切り換え工事に着手した。",
+      "1954年（昭和29年）3月30日に新線に切り替えられて当駅も移転した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "土佐穴内駅の周りは吉野川と穴内川に沿う山間の地である。駅は穴内の集落からやや離れた位置にあり、1934年の開業後に線路付け替えによって現在地へ移転した。",
+     "quotes": [
+      "駅は穴内の集落からやや離れていて、駅の周囲に民家は少ない。",
+      "1934年（昭和9年）10月28日：開業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "改キロ",
+     "text": "線路付け替えに伴い駅間の営業キロを変えることである。",
+     "quotes": [
+      "線路付け替えに伴う改キロを実施、大田口まで2.7キロメートル、大杉まで4.9キロメートルであったのが、大田口まで2.8キロメートル、大杉まで4.0キロメートルとなる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "無人駅となった後の駅の扱いを指す語である。",
+     "quotes": [
+      "10月1日：無人駅となる（簡易委託駅化）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

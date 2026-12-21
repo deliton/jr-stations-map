@@ -2,7 +2,7 @@
  "station_id": "Q910858",
  "name_ja": "上中里駅",
  "town": "Q11358409",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,54 @@
  "kana": {
   "name_ja": "上中里駅",
   "kana": "かみなかざとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上中里駅",
+    111566670
+   ],
+   [
+    "上中里",
+    104244712
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上中里",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E4%B8%AD%E9%87%8C",
+    "revision": 104244712,
+    "revision_time": "2025-03-25T13:26:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E4%B8%AD%E9%87%8C&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11358409",
+    "chars": 398
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "旧日本軍の不発弾処理で運休となった駅",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

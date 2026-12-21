@@ -2,7 +2,7 @@
  "station_id": "Q5359432",
  "name_ja": "福工大前駅",
  "town": "Q26600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,91 @@
  "kana": {
   "name_ja": "福工大前駅",
   "kana": "ふっこうだいまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "筑前新宮駅から福工大前駅へ",
+   "en": "From Chikuzen Shingū Station to Fukkōdaimae Station",
+   "quotes": [
+    "1920年（大正9年）10月1日：新宮信号場を300 m博多寄りに移設し筑前新宮駅（ちくぜんしんぐうえき）へ改称・昇格。",
+    "2008年（平成20年）3月15日：福工大前駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "福工大前駅は福岡市東区にある、JR九州鹿児島本線の駅である。駅を出て200 m程度歩くと新宮町の中心市街地に入る。",
+   "en": "Fukkōdaimae Station is a station on the JR Kyushu Kagoshima Main Line in Higashi Ward, Fukuoka. Walking about 200 m from the station brings you into the town center of Shingū Town.",
+   "quotes": [
+    "福工大前駅（ふっこうだいまええき）は、福岡県福岡市東区和白丘一丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅を出て200 m程度歩くと新宮町の中心市街地に入る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2003,
+   "quote": "2003年（平成15年）5月28日：駅ビルが完成し駅本屋が移転。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "福工大前駅",
+    112106979
+   ],
+   [
+    "福岡市",
+    112226156
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
+    "revision": 112226156,
+    "revision_time": "2026-12-20T11:12:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 原始",
+     "歴史 / 伝説時代・古代",
+     "歴史 / 中世前半",
+     "歴史 / 中世前半 / 元寇",
+     "歴史 / 中世後半",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表 / 原始 - 古墳時代",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q26600",
+    "chars": 6211
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、1915年に鉄道院が新宮信号場を開設した地である。",
+     "quotes": [
+      "1915年（大正4年）6月1日：鉄道院が新宮信号場を開設。現在の位置より300 m門司港寄りであった。"
+     ]
+    }
+   }
+  ]
  }
 }

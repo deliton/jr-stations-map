@@ -2,7 +2,7 @@
  "station_id": "Q1376066",
  "name_ja": "新木場駅",
  "town": "Q215175",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -317,5 +317,96 @@
  "kana": {
   "name_ja": "新木場駅",
   "kana": "しんきばえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貯木場や木材関連企業が立地する駅周辺",
+   "en": "Area around timber yards and wood-related companies",
+   "quotes": [
+    "駅周辺には、駅名の通り貯木場や木材関連企業が多数立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新木場駅の周辺は、駅名の通り貯木場や木材関連企業が多数立地する場所である。",
+   "en": "The area around Shin-Kiba Station, as the name suggests, has many timber storage yards and wood-related companies.",
+   "quotes": [
+    "駅周辺には、駅名の通り貯木場や木材関連企業が多数立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新木場駅は東京都江東区にあり、東京メトロ、JR東日本、東京臨海高速鉄道の駅である。駅周辺には近年、スポーツ施設や大手IT企業も存在している。",
+   "en": "Shin-Kiba Station is in Kōtō Ward, Tokyo, and serves Tokyo Metro, JR East and Tokyo Waterfront Area Rapid Transit. In recent years, sports facilities and major IT companies have also been located around the station.",
+   "quotes": [
+    "東京都江東区新木場一丁目にある、東京地下鉄（東京メトロ）・東日本旅客鉄道（JR東日本）・東京臨海高速鉄道（TWR）の駅。",
+    "近年では、スポーツ施設や大手IT企業も存在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ATOS",
+    "reading": null,
+    "term_en": "ATOS",
+    "ja": "ATOSは東京圏輸送管理システムを指す。",
+    "en": "ATOS refers to the Tokyo Metropolitan Area Transport Management System.",
+    "quotes": [
+     "2016年（平成28年）9月25日：京葉線ホームに東京圏輸送管理システム (ATOS) を導入。接近メロディの使用を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新木場駅",
+    111912143
+   ],
+   [
+    "江東区",
+    111769694
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江東区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%9D%B1%E5%8C%BA",
+    "revision": 111769694,
+    "revision_time": "2026-11-14T16:10:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E6%9D%B1%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q215175",
+    "chars": 2110
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "ベイリゾート号",
+     "text": "ベイリゾート号は、地下鉄有楽町線の新木場駅から小田急小田原線本厚木駅までの臨時特急列車である。",
+     "quotes": [
+      "2008年（平成20年）5月3日：地下鉄有楽町線の当駅から小田急小田原線本厚木駅までの臨時特急列車「ベイリゾート」号の運転を開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

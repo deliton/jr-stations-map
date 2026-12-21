@@ -2,7 +2,7 @@
  "station_id": "Q900470",
  "name_ja": "下北条駅",
  "town": "Q1205642",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,5 +114,87 @@
  "kana": {
   "name_ja": "下北条駅",
   "kana": "しもほうじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧下北条村と駅の開設",
+   "en": "Former Shimohōjō Village and the Opening of the Station",
+   "quotes": [
+    "1915年（大正4年）3月10日：鉄道院山陰本線上井駅（現・倉吉駅） - 由良駅間に新設。客貨取扱開始。駅名は旧下北条村に設置されたことに由来。町村合併をするも駅名変更されることなく現在に至る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "下北条駅は、1915年に鉄道院山陰本線の駅として新設された。駅名は旧下北条村に設置されたことに由来し、町村合併後も駅名は変更されなかった。",
+   "en": "Shimohōjō Station opened in 1915 as a newly established station on the San'in Main Line, built by the Railway Agency. The station takes its name from being set up in the former Shimohōjō Village, and the station name was not changed after the town and village merger.",
+   "quotes": [
+    "1915年（大正4年）3月10日：鉄道院山陰本線上井駅（現・倉吉駅） - 由良駅間に新設。客貨取扱開始。駅名は旧下北条村に設置されたことに由来。町村合併をするも駅名変更されることなく現在に至る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下北条駅",
+    110956095
+   ],
+   [
+    "北栄町",
+    112204365
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北栄町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%A0%84%E7%94%BA",
+    "revision": 112204365,
+    "revision_time": "2026-12-18T17:56:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E6%A0%84%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史・沿革"
+    ],
+    "qid": "Q1205642",
+    "chars": 217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "下北条駅は鳥取県東伯郡北栄町にあり、西日本旅客鉄道の山陰本線の駅である。駅の周辺には北栄町役場北条支所、北条郵便局、北条湯原道路北栄ICなどがある。",
+     "quotes": [
+      "下北条駅（しもほうじょうえき）は、鳥取県東伯郡北栄町北尾にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "北栄町役場北条支所",
+      "北条郵便局",
+      "北条湯原道路北栄IC"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅とは、貨物・荷物扱いを廃止した後の下北条駅の状態を指す。",
+     "quotes": [
+      "1972年（昭和47年）2月10日：貨物・荷物扱い廃止、無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

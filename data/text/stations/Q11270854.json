@@ -2,7 +2,7 @@
  "station_id": "Q11270854",
  "name_ja": "禅昌寺駅",
  "town": "Q819639",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,94 @@
  "kana": {
   "name_ja": "禅昌寺駅",
   "kana": "ぜんしょうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元の寄付による請願駅としての歴史",
+   "en": "History as a Locally Funded Petition Station",
+   "quotes": [
+    "地元の寄付による請願駅として設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "禅昌寺駅は、当初は駅設置の予定がなかったが、地元の寄付による請願駅として設置された駅である。",
+   "en": "Zenshōji Station was not originally planned, but was set up as a petition station funded by local donations.",
+   "quotes": [
+    "当初は当駅設置の予定がなかったが、地元の寄付による請願駅として設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "禅昌寺駅は、岐阜県下呂市にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+   "en": "Zenshōji Station is a station on the Takayama Main Line, operated by JR Central, in Gero, Gifu Prefecture.",
+   "quotes": [
+    "禅昌寺駅（ぜんしょうじえき）は、岐阜県下呂市萩原町中呂にある、東海旅客鉄道（JR東海）高山本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "CTC",
+    "reading": null,
+    "term_en": "CTC",
+    "ja": "CTCは、列車集中制御装置のことである。",
+    "en": "CTC is a centralized train control device.",
+    "quotes": [
+     "1968年の列車集中制御装置（CTC）導入まで運転助役のみ配置。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員無配置駅は、旅客のみを取り扱う駅のことである。",
+    "en": "An unstaffed station is a station that handles only passengers.",
+    "quotes": [
+     "1962年（昭和37年）4月1日：荷物扱い廃止。旅客のみを取り扱う駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "禅昌寺駅",
+    108911674
+   ],
+   [
+    "下呂市",
+    112198915
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下呂市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%91%82%E5%B8%82",
+    "revision": 112198915,
+    "revision_time": "2026-12-18T09:20:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E5%91%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q819639",
+    "chars": 238
+   }
+  ],
+  "dropped": []
  }
 }

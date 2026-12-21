@@ -2,7 +2,7 @@
  "station_id": "Q844375",
  "name_ja": "日進駅",
  "town": "Q134635",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -238,5 +238,100 @@
  "kana": {
   "name_ja": "日進駅",
   "kana": "にっしんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2011,
+   "quote": "この年度、橋上駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日進駅 (埼玉県)",
+    110582153
+   ],
+   [
+    "さいたま市",
+    112197044
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さいたま市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82",
+    "revision": 112197044,
+    "revision_time": "2026-12-18T07:08:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q134635",
+    "chars": 6079
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日進駅周辺の歴史と副都心化",
+     "quotes": [
+      "さいたま市は当駅周辺を副都心のひとつに位置づけており、「日進駅周辺まちづくり推進事業」が進められている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日進駅の周辺は、大成建設跡地の区画整理事業などを経て、さいたま市の副都心のひとつとして整備が進められた場所である。駅の開業前は、川越線の開通に伴い1940年に開業した駅として歴史を重ねた。",
+     "quotes": [
+      "さいたま市は当駅周辺を副都心のひとつに位置づけており、「日進駅周辺まちづくり推進事業」が進められている。",
+      "1940年（昭和15年）7月22日：川越線の開通に伴い開業。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日進駅は、さいたま市北区日進町二丁目にあるJR東日本川越線の駅である。駅舎は橋上駅舎で、南北に駅前広場が整備されている。",
+     "quotes": [
+      "日進駅（にっしんえき）は、埼玉県さいたま市北区日進町二丁目にある、東日本旅客鉄道（JR東日本）川越線の駅である。",
+      "2011年（平成23年）",
+      "この年度、橋上駅舎完成。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎とは、線路の上に設けられた駅舎のことである。",
+     "quotes": [
+      "2010年（平成22年）3月28日：橋上化、北口を開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

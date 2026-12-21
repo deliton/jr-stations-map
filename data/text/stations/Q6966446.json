@@ -2,7 +2,7 @@
  "station_id": "Q6966446",
  "name_ja": "鳴子温泉駅",
  "town": "Q385892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,104 @@
  "kana": {
   "name_ja": "鳴子温泉駅",
   "kana": "なるこおんせんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鳴子温泉駅は陸羽東線の駅である。当駅は鳴子温泉の玄関口であり、陸羽東線の運行上の要となる駅である。",
+   "en": "Naruko-Onsen Station is a station on the Rikuu East Line. This station is the gateway to Naruko-Onsen and a key station for operations on the Rikuu East Line.",
+   "quotes": [
+    "鳴子温泉の玄関口である。",
+    "陸羽東線の運行上の要となる駅であり、一部の列車を除いて当駅で折り返しとなる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鳴子温泉駅は大崎市鳴子温泉にあるJR東日本陸羽東線の駅である。駅前広場があり、周辺には商店などがある。",
+   "en": "Naruko-Onsen Station is a JR East station on the Rikuu East Line, located in Naruko-Onsen, Osaki. There is a station plaza, and shops and others are nearby.",
+   "quotes": [
+    "宮城県大崎市鳴子温泉字湯元にある、東日本旅客鉄道（JR東日本）陸羽東線の駅である。",
+    "駅前広場がある。商店などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "陸羽東線",
+    "reading": null,
+    "term_en": "Rikuu East Line",
+    "ja": "陸羽東線は鳴子温泉駅が属する東日本旅客鉄道（JR東日本）の路線である。",
+    "en": "The Rikuu East Line is the line operated by JR East on which Naruko-Onsen Station sits.",
+    "quotes": [
+     "東日本旅客鉄道（JR東日本）陸羽東線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）12月20日：駅舎の改築が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳴子温泉駅",
+    111838092
+   ],
+   [
+    "大崎市",
+    112219943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%B8%82",
+    "revision": 112219943,
+    "revision_time": "2026-12-20T02:24:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代"
+    ],
+    "qid": "Q385892",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鳴子温泉の玄関口として発展した駅",
+     "quotes": [
+      "鳴子温泉の玄関口である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託",
+     "text": "業務委託とは駅の業務を外部の会社に委託することである。",
+     "quotes": [
+      "2018年（平成30年）9月1日：業務委託化（JR東日本東北総合サービスが受託）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

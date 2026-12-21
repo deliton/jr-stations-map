@@ -2,7 +2,7 @@
  "station_id": "Q7424750",
  "name_ja": "猿和田駅",
  "town": "Q858364",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,75 @@
  "kana": {
   "name_ja": "猿和田駅",
   "kana": "さるわだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "ガスカー停留所として開設された駅",
+   "en": "Station opened as a stop for a gas car",
+   "quotes": [
+    "1951年（昭和26年）4月1日：新津 - 馬下間ガスカー運転開始に伴い、ガスカー停留所として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "猿和田駅がある五泉市は、在郷町の性格を持つ。",
+   "en": "Gosen, where Saruwada Station is, has the character of a rural market town.",
+   "quotes": [
+    "五泉は在郷町の性格を持つが、村松は近世には村松藩の城下町、近代には軍都として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "猿和田駅は新潟県五泉市猿和田にあり、JR東日本磐越西線の駅である。",
+   "en": "Saruwada Station is in Gosen, Niigata Prefecture, and is a station on the JR East Ban'etsu West Line.",
+   "quotes": [
+    "猿和田駅（さるわだえき）は、新潟県五泉市猿和田にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）9月16日：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "猿和田駅",
+    106026573
+   ],
+   [
+    "五泉市",
+    112197909
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "五泉市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B8%82",
+    "revision": 112197909,
+    "revision_time": "2026-12-18T08:12:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%94%E6%B3%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q858364",
+    "chars": 387
+   }
+  ],
+  "dropped": []
  }
 }

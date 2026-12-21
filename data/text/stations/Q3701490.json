@@ -2,7 +2,7 @@
  "station_id": "Q3701490",
  "name_ja": "津幡駅",
  "town": "Q432014",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -305,5 +305,111 @@
  "kana": {
   "name_ja": "津幡駅",
   "kana": "つばたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北陸道の分岐点として栄えた宿場町",
+   "en": "Post town that flourished as a junction on the ancient Hokuriku road",
+   "quotes": [
+    "古代から北陸道の能登国への分岐点として宿場町が栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "津幡駅の周辺は、古代から北陸道の能登国への分岐点として宿場町が栄えた場所である。倶利伽羅峠では木曾義仲が「火牛の計」を用いて平家を破ったという伝説が残っている。",
+   "en": "The area around Tsubata Station has been a post town since ancient times, flourishing as a junction on the Hokuriku road leading to a neighboring former province. A legend remains that at Kurikara Pass, a warrior defeated a rival clan by using the fire-ox stratagem.",
+   "quotes": [
+    "古代から北陸道の能登国への分岐点として宿場町が栄えた。",
+    "倶利伽羅峠で、木曾義仲が「火牛の計」を用いて平家を破ったという伝説が残っている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "津幡駅は石川県河北郡津幡町にあり、IRいしかわ鉄道線とJR西日本の七尾線が乗り入れる。当駅はIRいしかわ鉄道の管轄駅で、両社の共同使用駅である。2025年2月より東口の自由通路設置工事が行われている。",
+   "en": "Tsubata Station is in Tsubata, Ishikawa Prefecture, where a local railway line and JR West's Nanao Line run through. The station is managed by the local railway company and shared by both companies. Construction of a pedestrian passage at the east exit has been underway since February 2025.",
+   "quotes": [
+    "IRいしかわ鉄道のIRいしかわ鉄道線と、JR西日本の七尾線が乗り入れており、このうち七尾線は当駅を起点としている。",
+    "当駅は両社の共同使用駅であり、IRいしかわ鉄道の管轄駅である。",
+    "2025年2月より自由通路設置工事が行われている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "並行在来線",
+    "reading": null,
+    "term_en": "parallel conventional line",
+    "ja": "北陸新幹線の延伸開業に伴い経営が分離された在来線である。",
+    "en": "A conventional line whose operations were separated into a different company when the Hokuriku Shinkansen extension opened.",
+    "quotes": [
+     "2015年3月14日の北陸新幹線長野駅 - 金沢駅間延伸開業に伴う並行在来線の経営分離により現在の形となった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "交直セクション",
+    "reading": null,
+    "term_en": "AC/DC section",
+    "ja": "七尾線で当駅と中津幡駅の間にあり、架線の電源方式が変わる区間である。",
+    "en": "A section of the Nanao Line between this station and Naka-Tsubata Station where the power system of the overhead wires changes.",
+    "quotes": [
+     "七尾線は当駅と中津幡駅との間に直流・交流接続の交直セクションがあり、架線の電源方式が変わる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "デッドセクション",
+    "reading": null,
+    "term_en": "dead section",
+    "ja": "1991年の七尾線直流電化の際に当駅と中津幡駅の間に設置された区間である。",
+    "en": "A section set up between this station and Naka-Tsubata Station when the Nanao Line was electrified with DC power in 1991.",
+    "quotes": [
+     "1991年（平成3年）9月1日：七尾線が直流電化。当駅 - 中津幡駅間にデッドセクションが設置される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1982,
+   "quote": "12月1日：2代目の現駅舎に改築する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津幡駅",
+    112139271
+   ],
+   [
+    "津幡町",
+    112198189
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津幡町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B9%A1%E7%94%BA",
+    "revision": 112198189,
+    "revision_time": "2026-12-18T08:30:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B9%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q432014",
+    "chars": 828
+   }
+  ],
+  "dropped": []
  }
 }

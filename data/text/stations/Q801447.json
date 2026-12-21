@@ -2,7 +2,7 @@
  "station_id": "Q801447",
  "name_ja": "新宿駅",
  "town": "Q179645",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1289,5 +1289,93 @@
  "kana": {
   "name_ja": "新宿駅",
   "kana": "しんじゅくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "現在の新宿駅は東京都新宿区・渋谷区にあり、JR東日本、京王電鉄、小田急電鉄、東京メトロ、都営地下鉄の駅である。周辺は日本最大の繁華街・歓楽街が広がり、昼夜を問わず人の流れが絶えない。",
+   "en": "The current Shinjuku Station is in Shinjuku and Shibuya in Tokyo, and is a station of JR East, two private railway companies, Tokyo Metro and the Toei Subway. The surrounding area is home to Japan's largest downtown and entertainment district, where the flow of people never ends, day or night.",
+   "quotes": [
+    "新宿駅（しんじゅくえき）は、東京都新宿区・渋谷区にある、東日本旅客鉄道（JR東日本）・京王電鉄・小田急電鉄・東京地下鉄（東京メトロ）・東京都交通局（都営地下鉄）の駅。",
+    "当駅周辺は東口（新宿・歌舞伎町）を中心として日本最大の繁華街・歓楽街が広がっており、昼夜を問わず人の流れが絶えない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新宿駅",
+    112169437
+   ],
+   [
+    "新宿区",
+    112148867
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新宿区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%BF%E5%8C%BA",
+    "revision": 112148867,
+    "revision_time": "2026-12-14T11:21:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%AE%BF%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 区名の由来",
+     "歴史 / 過去の出来事"
+    ],
+    "qid": "Q179645",
+    "chars": 6048
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "副都心と東口の繁華街の発展",
+     "quotes": [
+      "東京の副都心・新宿に位置するターミナル駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新宿駅は1885年に日本鉄道の駅として開業した。当初は東京市の郊外で田畑が広がる場所であったが、1923年の関東大震災の後に利用客が増え、東京西部のターミナル駅として発展した。",
+     "quotes": [
+      "1885年に日本鉄道により当時の南豊島郡角筈村に現在の山手線が開業したのが当駅の始まりである。",
+      "この当初は東京市（現在の東京23区）には含まれておらず、東京市の郊外として周辺は田畑が広がっていた。",
+      "1923年の関東大震災をきっかけに、浅草や銀座、日本橋といった地盤が弱い下町の繁華街が壊滅的な被害を受け、表層地盤が比較的強い武蔵野台地上の新宿や東京西部の郊外に人口がシフトしていった。",
+      "次第に東京の市街地が西側（山の手）に拡大するにつれ、東京市西部のターミナル駅として多くの私鉄が乗り入れるようになる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "ターミナル駅",
+     "text": "複数の路線が結集し、多くの通勤・通学客が乗り換えなどで利用する駅である。",
+     "quotes": [
+      "新宿駅から千代田区や港区といった都心方面に伸びる地下鉄やJRの路線が結集しており、多くの通勤・通学客が郊外から都心方面への乗り換えなどで利用するため利用者数が非常に多い。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

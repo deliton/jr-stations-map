@@ -2,7 +2,7 @@
  "town_id": "Q271917",
  "name_ja": "釧路市",
  "name_en": "Kushiro",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,9 @@
    "quotes": [
     "1908年（明治41年）：石川啄木（詩人）が編集長待遇で釧路新聞社（現・北海道新聞社）勤務のため来訪。76日間滞在する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "石川啄木の釧路来訪",
+   "title_en": "A poet's visit to Kushiro"
   },
   {
    "ja": "1935年に、タンチョウが国の天然記念物に指定された。",
@@ -153,7 +155,9 @@
    "quotes": [
     "1935年（昭和10年） - タンチョウが国の天然記念物に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "タンチョウの天然記念物指定",
+   "title_en": "Red-crowned crane named a natural monument"
   },
   {
    "ja": "1945年7月に、米軍による釧路空襲で192名が死亡した。",
@@ -161,7 +165,9 @@
    "quotes": [
     "1945年（昭和20年）7月14日 - 15日：米軍による釧路空襲で192名死亡、焼失倒壊家屋1,618戸、罹災者6,211名、負傷者273名。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1987年7月に、釧路湿原が28番目の国立公園となった。",
@@ -169,9 +175,19 @@
    "quotes": [
     "1987年（昭和62年）7月：釧路湿原が28番目の国立公園となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "釧路湿原の国立公園化",
+   "title_en": "Kushiro-Shitsugen becomes a national park"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "釧路空襲と犠牲者"
+  }
+ ]
 }

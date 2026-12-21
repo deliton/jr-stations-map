@@ -2,7 +2,7 @@
  "station_id": "Q845123",
  "name_ja": "北上尾駅",
  "town": "Q163888",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -364,5 +364,90 @@
  "kana": {
   "name_ja": "北上尾駅",
   "kana": "きたあげおえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "北上尾駅の周辺は、中山道沿いの上尾宿や原市など農村地帯だった土地である。1883年に上尾駅が開業すると上尾町周辺が発展し始めた。",
+   "en": "Kita-Ageo Station stands in an area that was farmland along the old highway, with a post town and other farming settlements. When Ageo Station opened in 1883, the area around Ageo Town began to develop.",
+   "quotes": [
+    "1883年（明治16年）に日本初の私鉄日本鉄道が開通し上尾駅が開業したことから、上尾町周辺が発展し始めた。",
+    "当市域は中世まで農村地帯であったが用水の確保が困難なため、水田よりも麦などの畑作が行われていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "requested station",
+    "ja": "北上尾駅は JR 化後初の請願駅である。",
+    "en": "Kita-Ageo Station is the first requested station since the change to JR.",
+    "quotes": [
+     "12月17日：開業。JR化後初の請願駅で、日本において昭和における最後の新駅開業となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北上尾駅",
+    112192932
+   ],
+   [
+    "上尾市",
+    111603510
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上尾市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B0%BE%E5%B8%82",
+    "revision": 111603510,
+    "revision_time": "2026-11-01T13:22:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E5%B0%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略史"
+    ],
+    "qid": "Q163888",
+    "chars": 6017
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上尾・原市の開発と駅誘致",
+     "quotes": [
+      "1986年（昭和61年）",
+      "3月：上尾市長が市議会にて上尾駅 - 桶川駅間の新駅設置構想を表明する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北上尾駅は埼玉県上尾市にあるJR東日本高崎線の駅である。東口と西口の駅前広場は2008年に再整備され、橋上駅舎内にはNewDaysミニ北上尾1号店がある。",
+     "quotes": [
+      "北上尾駅（きたあげおえき）は、埼玉県上尾市原新町にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+      "橋上駅舎内には、開業時にキヨスク（旧・鉄道弘済会北上尾店）とそば屋（旧・高鉄開発北上尾そば店）があったが、現在はNewDaysミニ北上尾1号店になっている。"
+     ]
+    }
+   }
+  ]
  }
 }

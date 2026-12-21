@@ -2,7 +2,7 @@
  "station_id": "Q899478",
  "name_ja": "陸中折居駅",
  "town": "Q386052",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,84 @@
  "kana": {
   "name_ja": "陸中折居駅",
   "kana": "りくちゅうおりいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信号場から駅となった陸中折居駅の歴史",
+   "en": "History of Rikuchū-Orii Station, from signal station to full station",
+   "quotes": [
+    "1924年（大正13年）に当初は信号場として開設され、1928年（昭和3年）11月25日に駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "陸中折居駅は東北本線の駅である。現在の駅舎は、東日本大震災で被害を受けたのち完成したものである。",
+   "en": "Rikuchū-Orii Station is a station on the Tōhoku Main Line. The current station building was completed after it was damaged in the Great East Japan Earthquake.",
+   "quotes": [
+    "陸中折居駅（りくちゅうおりいえき）は、岩手県奥州市水沢真城（しんじょう）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "信号場当時からの木造駅舎が使用されてきたが、東日本大震災で被害を受けたのち同年12月に新駅舎が完成している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2011,
+   "quote": "12月27日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸中折居駅",
+    109645847
+   ],
+   [
+    "奥州市",
+    112191682
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奥州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%B7%9E%E5%B8%82",
+    "revision": 112191682,
+    "revision_time": "2026-12-17T20:17:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%A5%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革 / 原始",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世",
+     "歴史 / 沿革 / 近代",
+     "歴史 / 沿革 / 戦後 - 現代",
+     "観光 / 歴史的・文化的建造物",
+     "観光 / 歴史的・文化的建造物 / テーマパーク・レジャー施設"
+    ],
+    "qid": "Q386052",
+    "chars": 6161
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、1954年に真城村などが合併して水沢市となった地域に含まれる。",
+     "quotes": [
+      "1954年（昭和29年） 胆沢郡水沢町、姉体村、真城村、佐倉河村、江刺郡黒石村、羽田村が合併し、水沢市となる。"
+     ]
+    }
+   }
+  ]
  }
 }

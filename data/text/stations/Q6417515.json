@@ -2,7 +2,7 @@
  "station_id": "Q6417515",
  "name_ja": "北朝霞駅",
  "town": "Q646834",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,89 @@
  "kana": {
   "name_ja": "北朝霞駅",
   "kana": "きたあさかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "朝霞台駅との乗換駅としての歴史",
+   "en": "History as a Transfer Station with a Tobu Railway Station",
+   "quotes": [
+    "東武鉄道の東上本線に朝霞台駅が開業し、乗換駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "北朝霞駅は埼玉県朝霞市浜崎一丁目にあり、東日本旅客鉄道（JR東日本）武蔵野線の駅である。東武鉄道東上本線の朝霞台駅と乗換駅となっており、駅前の広場を共有している。",
+   "en": "Kita-Asaka Station is in Hamasaki, Asaka, Saitama Prefecture, and is a station on JR East's Musashino Line. It is a transfer station with a Tobu Railway station on the Tōjō Main Line, and the two stations share the plaza in front of them.",
+   "quotes": [
+    "北朝霞駅（きたあさかえき）は、埼玉県朝霞市浜崎一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅。",
+    "朝霞台駅：当駅と乗換駅となっており、駅前の広場を共有している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北朝霞駅",
+    111901482
+   ],
+   [
+    "朝霞市",
+    112185465
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "朝霞市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E9%9C%9E%E5%B8%82",
+    "revision": 112185465,
+    "revision_time": "2026-12-17T10:06:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%9D%E9%9C%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代"
+    ],
+    "qid": "Q646834",
+    "chars": 6049
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北朝霞駅の周辺は、江戸時代に川越街道の宿場町として栄えた膝折宿の近くにある。大正期に東上鉄道の膝折駅（現・朝霞駅）が設けられ、旧村の地域は鉄道沿線として変化した。",
+     "quotes": [
+      "江戸時代、膝折宿は川越街道の第4の宿場として栄えた。",
+      "東上鉄道の池袋―田面沢間は1913年（大正2年）11月に着工した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "乗換駅",
+     "text": "乗換駅とは、複数の鉄道路線が乗り換えできる駅のことである。",
+     "quotes": [
+      "朝霞台駅：当駅と乗換駅となっており、駅前の広場を共有している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

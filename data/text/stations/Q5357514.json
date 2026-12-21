@@ -2,7 +2,7 @@
  "station_id": "Q5357514",
  "name_ja": "日向沓掛駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,5 +158,96 @@
  "kana": {
   "name_ja": "日向沓掛駅",
   "kana": "ひゅうがくつかけえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、1891年に北清武村と南清武村が合併して清武村となった地域である。",
+   "en": null,
+   "quotes": [
+    "1891年（明治24年）7月4日 - 北清武村・南清武村が合併し、清武村となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "別符",
+    "reading": null,
+    "term_en": "Bessho",
+    "ja": "別符は、豊前宇佐宮領の荘園として大淀川下流域に複数置かれた土地である。",
+    "en": "Bessho were several estates set up along the lower reaches of the Oyodo River as manors of the Usa Shrine in Buzen Province.",
+    "quotes": [
+     "平安時代の頃、別符と呼ばれる豊前宇佐宮領の荘園が大淀川下流域に複数置かれていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日向沓掛駅",
+    110415865
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "清武村の成立",
+     "quotes": [
+      "1891年（明治24年）7月4日 - 北清武村・南清武村が合併し、清武村となる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "日向沓掛駅は宮崎市清武町にあり、JR九州日豊本線の駅である。駅の周りには清武自動車学校、山王神社、清武JCTなどがある。",
+     "quotes": [
+      "日向沓掛駅（ひゅうがくつかけえき）は、宮崎県宮崎市清武町今泉にある、九州旅客鉄道（JR九州）日豊本線の駅。",
+      "清武自動車学校",
+      "山王神社",
+      "清武JCT（宮崎自動車道・東九州自動車道）"
+     ]
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The area around the station was formed in 1891, when Kita-Kiyotake Village and Minami-Kiyotake Village merged to become Kiyotake Village."
+   }
+  ]
  }
 }

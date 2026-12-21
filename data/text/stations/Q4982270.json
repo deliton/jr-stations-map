@@ -2,7 +2,7 @@
  "station_id": "Q4982270",
  "name_ja": "若狭有田駅",
  "town": "Q1349039",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,85 @@
  "kana": {
   "name_ja": "若狭有田駅",
   "kana": "わかさありたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄小浜線の新設駅としての歴史",
+   "en": "History of a Newly Built JNR Obama Line Station",
+   "quotes": [
+    "1964年（昭和39年）6月20日：日本国有鉄道（国鉄）小浜線の大鳥羽駅 - 上中駅間に新設開業。旅客営業のみの無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "若狭有田駅の周辺は、まとまった集落がある以外は水田が広がっている。駅は小浜線の駅では最も遅く開業した駅である。",
+   "en": "The area around Wakasa-Arita Station is mostly rice paddies, apart from a cluster of settlements. The station is the last station on the Obama Line to have opened.",
+   "quotes": [
+    "周辺はまとまった集落がある以外は水田が広がっている。",
+    "小浜線の駅では最も遅く開業した駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "若狭有田駅は、西日本旅客鉄道（JR西日本）小浜線の駅である。福井県三方上中郡若狭町に所在する。",
+   "en": "Wakasa-Arita Station is a station on the Obama Line, operated by JR West. It is located in Wakasa, Fukui Prefecture.",
+   "quotes": [
+    "若狭有田駅（わかさありたえき）は、福井県三方上中郡若狭町有田にある、西日本旅客鉄道（JR西日本）小浜線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "若狭有田駅",
+    110904169
+   ],
+   [
+    "若狭町",
+    112198317
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "若狭町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E7%94%BA",
+    "revision": 112198317,
+    "revision_time": "2026-12-18T08:39:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8B%A5%E7%8B%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1349039",
+    "chars": 273
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旅客営業のみ",
+     "text": "旅客営業のみとは、貨物の取り扱いを行わず旅客の輸送だけを行うことである。",
+     "quotes": [
+      "旅客営業のみの無人駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

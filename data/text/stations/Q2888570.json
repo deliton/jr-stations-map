@@ -2,7 +2,7 @@
  "station_id": "Q2888570",
  "name_ja": "朝来駅",
  "town": "Q1346882",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,75 @@
  "kana": {
   "name_ja": "朝来駅",
   "kana": "あっそえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "朝来は熊野街道と朝来街道の分岐点として古来より栄えていた。駅付近には熊野街道（国道42号）と朝来街道（国道311号）が通っている。",
+   "en": "Asso has long prospered as the junction of two old highways. Near the station, Kokudō 42 and Kokudō 311 run through.",
+   "quotes": [
+    "駅付近には熊野街道（国道42号）と朝来街道（国道311号）が通っており、朝来はこの二つの分岐点として古来より栄えていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "朝来駅は上富田町の中心部付近に位置し、町内唯一の駅である。特急は全列車通過する。",
+   "en": "Asso Station is located near the center of Kamitonda and is the only station in the town. All limited express trains pass through without stopping.",
+   "quotes": [
+    "上富田町の中心部付近に位置し、町内唯一の駅である。",
+    "特急は全列車通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "朝来駅",
+    112184055
+   ],
+   [
+    "上富田町",
+    112204296
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上富田町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%AF%8C%E7%94%B0%E7%94%BA",
+    "revision": 112204296,
+    "revision_time": "2026-12-18T17:47:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E5%AF%8C%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1346882",
+    "chars": 238
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熊野街道と朝来街道の分岐点として栄えた",
+     "quotes": [
+      "朝来はこの二つの分岐点として古来より栄えていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

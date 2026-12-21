@@ -2,7 +2,7 @@
  "station_id": "Q8011234",
  "name_ja": "佐和駅",
  "town": "Q696772",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -303,5 +303,102 @@
  "kana": {
   "name_ja": "佐和駅",
   "kana": "さわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業",
+   "en": "Opened as a Japan Railway station",
+   "quotes": [
+    "1897年（明治30年）2月25日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1897年に日本鉄道磐城線の水戸駅 - 平駅間が開業し、現市域に佐和駅が設置された。",
+   "en": "In 1897, the section between Mito Station and the next station up the Iwaki Line of the Japan Railway Company opened, and Sawa Station was set up within the present-day city area.",
+   "quotes": [
+    "1897年（明治30年）",
+    "2月25日 - 日本鉄道磐城線（現・常磐線）の水戸駅 - 平駅（現・いわき駅）間が開業し、現市域に佐和駅が設置。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "佐和駅は東日本旅客鉄道の常磐線の駅である。2023年9月2日に東西自由通路と橋上駅舎が供用開始された。駅周辺には団地が多く、住宅街が広がっている。",
+   "en": "Sawa Station is a station on the Jōban Line operated by JR East. On 2 September 2023, the east-west free passage and the elevated station building began service. Many housing estates surround the station, and residential neighborhoods spread out around it.",
+   "quotes": [
+    "佐和駅（さわえき）は、茨城県ひたちなか市大字高場（たかば）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "2023年（令和5年）9月2日：東西自由通路および橋上駅舎が供用開始。",
+    "駅前団地・稲田団地・柏野団地・板宮団地・小貫山団地・常葉台団地・さわ野杜団地等、駅周辺には団地が多く立地し、住宅街が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Contracted station",
+    "ja": "JR水戸鉄道サービスが駅業務を受託する業務委託駅である。",
+    "en": "A contracted station where a JR-affiliated railway service company handles station operations under contract.",
+    "quotes": [
+     "7月1日：JR水戸鉄道サービスが駅業務を受託する業務委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2023,
+   "quote": "2023年（令和5年）9月2日：東西自由通路および橋上駅舎が供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐和駅",
+    110112623
+   ],
+   [
+    "ひたちなか市",
+    112233140
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "ひたちなか市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%81%9F%E3%81%A1%E3%81%AA%E3%81%8B%E5%B8%82",
+    "revision": 112233140,
+    "revision_time": "2026-12-21T03:30:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%B2%E3%81%9F%E3%81%A1%E3%81%AA%E3%81%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / ひたちなか市発足以前",
+     "歴史 / 沿革 / ひたちなか市発足以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q696772",
+    "chars": 1811
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "ひたちなかし",
+     "en": "Hitachinaka City"
+    }
+   }
+  ]
  }
 }

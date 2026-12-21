@@ -2,7 +2,7 @@
  "station_id": "Q800894",
  "name_ja": "原宿駅",
  "town": "Q11589465",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -459,5 +459,137 @@
  "kana": {
   "name_ja": "原宿駅",
   "kana": "はらじゅくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "原宿駅は東京都渋谷区神宮前一丁目にあり、東日本旅客鉄道（JR東日本）山手線の駅である。駅東側は表参道や竹下通りを中心にファッション・ショッピングの街が広がり、西側は明治神宮や代々木公園の森林に接している。",
+   "en": null,
+   "quotes": [
+    "原宿駅（はらじゅくえき）は、東京都渋谷区神宮前一丁目にある、東日本旅客鉄道（JR東日本）山手線の駅である。",
+    "駅東側は表参道や竹下通りを中心にファッション・ショッピングの街が広がり、若者を中心に賑わいをみせている。一方、西側は明治神宮や代々木公園の森林に接している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "文教地区",
+    "reading": null,
+    "term_en": null,
+    "ja": "文教地区は、1957年に原宿地区が指定を受けた、風俗営業が姿を消した地域の区分である。",
+    "en": null,
+    "quotes": [
+     "原宿駅を含む原宿地区は1957年（昭和32年）、文教地区の指定を受けた。",
+     "その結果、風俗営業は姿を消した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "特定都区市内制度",
+    "reading": null,
+    "term_en": null,
+    "ja": "特定都区市内制度は、原宿駅が「東京都区内」および「東京山手線内」に属している制度である。",
+    "en": null,
+    "quotes": [
+     "特定都区市内制度における「東京都区内」および「東京山手線内」に属している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）3月21日：新駅舎が供用開始。外回りホーム（旧2番線）を旧臨時ホームに移動。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "原宿駅",
+    112169428
+   ],
+   [
+    "神宮前 (渋谷区)",
+    111832938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神宮前 (渋谷区)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%AE%AE%E5%89%8D_%28%E6%B8%8B%E8%B0%B7%E5%8C%BA%29",
+    "revision": 111832938,
+    "revision_time": "2026-11-20T01:17:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E5%AE%AE%E5%89%8D+%28%E6%B8%8B%E8%B0%B7%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11589465",
+    "chars": 321
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業から戦後の文教地区指定までの原宿駅周辺の歴史",
+     "quotes": [
+      "戦災からの復興で、隣接する千駄ヶ谷地区には連れ込み宿が林立、原宿駅前にも同様の旅館が出現した。",
+      "原宿駅を含む原宿地区は1957年（昭和32年）、文教地区の指定を受けた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "原宿駅の周りは、開業当時の原宿地名が示すように原宿村の地であった。1919年に明治神宮が造営された後に発展を続け、戦後は連れ込み宿の一掃運動を経て文教地区に指定された。",
+     "quotes": [
+      "開業時は乗降客が少なかったが、1919年（大正8年）に明治神宮が造営された後には発展を続けた。",
+      "原宿駅を含む原宿地区は1957年（昭和32年）、文教地区の指定を受けた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "臨時ホーム",
+     "text": "臨時ホームは、明治神宮側に1939年に設置された、現在の2番線ホームにあたる施設である。",
+     "quotes": [
+      "1939年（昭和14年）には明治神宮側臨時プラットホーム（現在の2番線ホーム）が設置されている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: today missing",
+    "item": {
+     "title": "",
+     "intro": "",
+     "today": "",
+     "glossary": [
+      {
+       "term": "educational district",
+       "text": "The educational district designation was applied in 1957 to the Harajuku district, an area where adult entertainment businesses disappeared."
+      },
+      {
+       "term": "special metropolitan ward-city system",
+       "text": "The special metropolitan ward-city system is the arrangement under which Harajuku Station belongs to the Tokyo ward area and the Tokyo Yamanote Line area."
+      }
+     ],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

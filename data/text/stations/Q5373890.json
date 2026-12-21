@@ -2,7 +2,7 @@
  "station_id": "Q5373890",
  "name_ja": "竜ケ水駅",
  "town": "Q11414487",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,5 +231,101 @@
  "kana": {
   "name_ja": "竜ケ水駅",
   "kana": "りゅうがみずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "竜ケ水駅と土石流災害の歴史",
+   "en": "Ryūgamizu Station and the History of Debris Flow Disasters",
+   "quotes": [
+    "1993年（平成5年）",
+    "8月6日：集中豪雨により重富駅から鹿児島駅までの各所で発生した土石流によって被災。当駅に停車中の列車及び駅構内に、土石流が直撃した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竜ケ水駅",
+    110416828
+   ],
+   [
+    "吉野 (鹿児島市)",
+    111887897
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吉野 (鹿児島市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E_%28%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%29",
+    "revision": 111887897,
+    "revision_time": "2026-11-24T10:01:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%89%E9%87%8E+%28%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史時代",
+     "歴史 / 吉野の成立",
+     "歴史 / 近世の吉野村",
+     "歴史 / 近世の吉野村 / 仙巌園の造園",
+     "歴史 / 近世の吉野村 / 藩営吉野馬牧",
+     "歴史 / 近世の吉野村 / 集成館事業と近代化工場",
+     "歴史 / 近世の吉野村 / 藩営吉野薬園",
+     "歴史 / 近世の吉野村 / 明治初期の吉野",
+     "歴史 / 近代の吉野",
+     "歴史 / 現代の吉野",
+     "歴史 / 沿革",
+     "文化財 / 国指定 / 文化財 / 美術品・歴史資料"
+    ],
+    "qid": "Q11414487",
+    "chars": 4837
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "竜ケ水駅の周辺は吉野町の竜ヶ水地区にあたり、江戸時代は大隅国帖佐郷脇元村の飛地であった。1915年に駅が設置され、1993年の土石流災害で大きな被害を受けた。",
+     "quotes": [
+      "江戸時代初期頃より竜ヶ水地区は大隅国帖佐郷（外城）脇元村（現在の姶良市脇元）の飛地であった。",
+      "1915年（大正4年）8月7日：鉄道院により重富 - 鹿児島間（鹿児島郡吉野村大字吉野）に開設。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅は鹿児島市吉野町にあり、九州旅客鉄道日豊本線の駅である。駅周辺はまとまった平地がなく、移転後の住民はほとんどいない。",
+     "quotes": [
+      "竜ケ水駅（りゅうがみずえき）は、鹿児島県鹿児島市吉野町にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+      "現在では周辺の人家は僅かに点在する程度で、居住している住民はほとんどいない。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "土石流",
+     "text": "土石流は、集中豪雨により山の土砂が水とともに流れ下る現象である。",
+     "quotes": [
+      "8月6日：集中豪雨により重富駅から鹿児島駅までの各所で発生した土石流によって被災。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

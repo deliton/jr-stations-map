@@ -2,7 +2,7 @@
  "station_id": "Q1042976",
  "name_ja": "大津駅",
  "town": "Q202907",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -268,5 +268,90 @@
  "kana": {
   "name_ja": "大津駅",
   "kana": "おおつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江戸時代の大津は琵琶湖水運の拠点となり、東海道の宿場として物資運送と人々の往来で繁栄する。大津駅の周辺では、琵琶湖の水運と鉄道が結びつく形で駅が設けられた。",
+   "en": "In the Edo period, Ōtsu became a base for water transport on the lake and, as a post town on the old highway, prospered through the transport of goods and the movement of people. Around Ōtsu Station, the station was set up in a form that linked the lake's water transport with the railway.",
+   "quotes": [
+    "江戸時代に大津は再興。琵琶湖を往来する船業者の組合・大津百艘船の本拠が置かれ琵琶湖水運の拠点となる。",
+    "また東海道の宿場である大津宿（天領）は、物資運送と人々の往来で繁栄する。",
+    "東京と神戸を結ぶ鉄道建設の中で、新政府の財政難により、当面は琵琶湖の水運を活用することになった。このため、大津駅と長浜駅は船着き場に直結する位置に建設され、乗客は鉄道連絡船に乗り換えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大津駅は大津市にあり、西日本旅客鉄道（JR西日本）東海道本線の駅である。「琵琶湖線」の愛称区間に含まれている。",
+   "en": "Ōtsu Station is in Ōtsu-shi and is a station on the Tōkaidō Main Line operated by JR West. It is included in the section nicknamed the \"Biwako Line\".",
+   "quotes": [
+    "大津駅（おおつえき）は、滋賀県大津市春日町にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "滋賀県の県庁所在地でもある大津市の代表駅であり、「琵琶湖線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大津駅",
+    110728550
+   ],
+   [
+    "大津市",
+    112203500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%B8%82",
+    "revision": 112203500,
+    "revision_time": "2026-12-18T16:07:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代から第二次世界大戦まで",
+     "歴史 / 終戦後",
+     "歴史 / 行政区域の変遷",
+     "出身関連著名人 / 出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q202907",
+    "chars": 2886
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大津市の代表駅の歴史",
+     "quotes": [
+      "滋賀県の県庁所在地でもある大津市の代表駅であり、「琵琶湖線」の愛称区間に含まれている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1975,
+     "quote": "4月1日：4代目駅舎が開業（業務は1月26日から）。"
+    }
+   }
+  ]
  }
 }

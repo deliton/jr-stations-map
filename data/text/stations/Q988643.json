@@ -2,7 +2,7 @@
  "station_id": "Q988643",
  "name_ja": "山吹駅",
  "town": "Q1203136",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,78 @@
  "kana": {
   "name_ja": "山吹駅",
   "kana": "やまぶきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山吹村から高森町へ",
+   "en": "From Yamabuki Village to Takamori",
+   "quotes": [
+    "当駅の所在していた山吹村が市田村と合併、現在の高森町となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは戦国時代に座光寺氏が山吹館を本拠とした地である。1957年には市田村と山吹村が合併して高森町となった。",
+   "en": "The area around the station was the base of a Sengoku-period clan, whose seat was a fortified residence in Yamabuki. In 1957, Ichida Village and Yamabuki Village merged to form Takamori.",
+   "quotes": [
+    "戦国時代には座光寺氏が伊那郡の国衆として活動した。",
+    "座光寺は山吹館を本拠とし、はじめ甲斐国の武田氏に従い、1582年（天正10年）3月の武田氏滅亡後は徳川氏に従っている。",
+    "1957年（昭和32年）7月1日、市田村と山吹村が合併して高森町が発足した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "山吹駅は長野県下伊那郡高森町にあるJR東海飯田線の駅である。新駅舎（簡易型待合室）は2008年12月9日から使用されている。",
+   "en": "Yamabuki Station is a station on the Iida Line operated by JR Central, in Takamori, Nagano Prefecture. The new station building (simple-type waiting room) has been in use since December 9, 2008.",
+   "quotes": [
+    "山吹駅（やまぶきえき）は、長野県下伊那郡高森町山吹にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "12月9日：新駅舎（簡易型待合室）使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "12月9日：新駅舎（簡易型待合室）使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山吹駅",
+    109753137
+   ],
+   [
+    "高森町 (長野県)",
+    112198609
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高森町 (長野県)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A3%AE%E7%94%BA_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+    "revision": 112198609,
+    "revision_time": "2026-12-18T09:00:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A3%AE%E7%94%BA+%28%E9%95%B7%E9%87%8E%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q1203136",
+    "chars": 345
+   }
+  ],
+  "dropped": []
  }
 }

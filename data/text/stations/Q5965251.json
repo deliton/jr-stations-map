@@ -2,7 +2,7 @@
  "station_id": "Q5965251",
  "name_ja": "宝珠山駅",
  "town": "Q1206282",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -189,5 +189,85 @@
  "kana": {
   "name_ja": "宝珠山駅",
   "kana": "ほうしゅやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宝珠山の山城と村の歴史",
+   "en": "Hōshuyama's Mountain Castle and Village History",
+   "quotes": [
+    "宝珠山地区に烏嶽城の3つの山城が存在し"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "宝珠山地区には中世に烏嶽城という山城が存在した。宝珠山村は1889年に発足し、2005年に小石原村と対等合併して東峰村となる。",
+   "en": "The Hōshuyama area was home to a mountain castle in the medieval period. Hōshuyama Village was established in 1889, and in 2005 it merged on equal terms with another village to become Tōhō-mura.",
+   "quotes": [
+    "この際、小石原地区に松尾城と鼓谷高鼻城、宝珠山地区に烏嶽城の3つの山城が存在し、それぞれの城主として「宝珠山山城守元文」、「野上外記左エ門尉」、「木村了心入道」の名が確認できる。",
+    "1889年4月1日 - 町村制施行により小石原村と宝珠山村が発足。",
+    "2005年3月28日 - 小石原村と宝珠山村の対等合併により新村制を施行し、東峰村が発足。また、2村の団結を象った村章を制定する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宝珠山駅は福岡県朝倉郡東峰村にあるJR九州BRT（BRTひこぼしライン）のバス停留所である。駅舎は2025年12月13日にリニューアルが完了し、「こどものえき」としてグランドオープンした。",
+   "en": "Hōshuyama Station is a bus stop on the JR Kyushu BRT line in Tōhō-mura, Fukuoka Prefecture. The station building was renewed, the renovation was completed on December 13, 2025, and it had its grand opening as Kodomo no Eki.",
+   "quotes": [
+    "宝珠山駅（ほうしゅやまえき）は、福岡県朝倉郡東峰村大字福井にある、JR九州バス日田彦山線BRT（BRTひこぼしライン）のバス停留所である。",
+    "2025年（令和7年）12月13日：駅舎のリニューアルが完了し、「こどものえき」としてグランドオープン。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宝珠山駅",
+    108820728
+   ],
+   [
+    "東峰村",
+    112227675
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東峰村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B3%B0%E6%9D%91",
+    "revision": 112227675,
+    "revision_time": "2026-12-20T13:29:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%B3%B0%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中近世",
+     "歴史 / 近現代",
+     "歴史 / 村章",
+     "歴史 / 歴代村長"
+    ],
+    "qid": "Q1206282",
+    "chars": 814
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2025,
+     "quote": "2025年（令和7年）12月13日：駅舎のリニューアルが完了し、「こどものえき」としてグランドオープン。"
+    }
+   }
+  ]
  }
 }

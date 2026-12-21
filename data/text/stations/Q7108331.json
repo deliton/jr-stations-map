@@ -2,7 +2,7 @@
  "station_id": "Q7108331",
  "name_ja": "小田林駅",
  "town": "Q847569",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,5 +135,79 @@
  "kana": {
   "name_ja": "小田林駅",
   "kana": "おたばやしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅は結城市の西部に位置する。奈良時代頃から結城紬の特産地として発展してきた。鎌倉時代以降は結城氏の城下町となる。",
+   "en": "This station is located in the western part of Yūki-shi. From the Nara period, the area developed as a famous production center for a local silk fabric. From the Kamakura period onward, it became the castle town of a local warrior family.",
+   "quotes": [
+    "当駅は結城市の西部に位置し、水戸線における茨城県最西端の駅となっている。",
+    "奈良時代頃から結城紬の特産地として発展してきた。",
+    "鎌倉時代には小山氏から分かれた結城朝光が館を構え、以後、鎌倉以来の名家結城氏(関八家)の城下町となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小田林駅は茨城県結城市にある東日本旅客鉄道（JR東日本）水戸線の駅である。ダイヤ改正に伴い、全ての普通列車が停車となる。",
+   "en": "Otabayashi Station is a station on the Mito Line of JR East in Yūki-shi, Ibaraki Prefecture. Due to a timetable revision, all local trains will stop here.",
+   "quotes": [
+    "小田林駅（おたばやしえき）は、茨城県結城市大字小田林にある東日本旅客鉄道（JR東日本）水戸線の駅である。",
+    "ダイヤ改正に伴い、全ての普通列車が停車となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小田林駅",
+    111938358
+   ],
+   [
+    "結城市",
+    112168523
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "結城市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E5%9F%8E%E5%B8%82",
+    "revision": 112168523,
+    "revision_time": "2026-12-16T04:03:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B5%90%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q847569",
+    "chars": 760
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1955年に開業した水戸線の駅",
+     "quotes": [
+      "1955年（昭和30年）4月1日：開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

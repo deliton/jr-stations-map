@@ -2,7 +2,7 @@
  "station_id": "Q4829622",
  "name_ja": "阿波橘駅",
  "town": "Q485583",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,80 @@
  "kana": {
   "name_ja": "阿波橘駅",
   "kana": "あわたちばなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "橘町の玄関口として設けられた駅",
+   "en": "Station opened as gateway to a town without a railway",
+   "quotes": [
+    "元は鉄道の通っていない橘町（その後合併して、阿南市に）の玄関口として設けられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "阿波橘駅は、鉄道の通っていない橘町の玄関口として設けられた。橘町は、新野町・椿町・福井村などとの合併により発足した町である。",
+   "en": "Awa-Tachibana Station was opened as the gateway to the town, which had no railway. The town was formed by the merger of Nīno Town, Fukui Village and others.",
+   "quotes": [
+    "元は鉄道の通っていない橘町（その後合併して、阿南市に）の玄関口として設けられた。",
+    "3月26日 - 橘町・新野町・椿町・福井村が合併し、橘町が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "阿波橘駅は、徳島県阿南市にあり、四国旅客鉄道（JR四国）牟岐線の駅である。2025年3月15日のダイヤ改正で特急「むろと」の運行が終了し、当駅停車の優等列車はなくなった。",
+   "en": "Awa-Tachibana Station is in Anan City, Tokushima Prefecture, and is a station on the Mugi Line of JR Shikoku. The timetable revision of March 15, 2025 ended the Muroto limited express service, so no express trains stop at the station anymore.",
+   "quotes": [
+    "阿波橘駅（あわたちばなえき）は、徳島県阿南市津乃峰町東分にある四国旅客鉄道（JR四国）牟岐線の駅である。",
+    "2025年（令和7年）3月15日：ダイヤ改正により特急「むろと」の運行を終了。これにより当駅停車の優等列車が消滅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿波橘駅",
+    111606582
+   ],
+   [
+    "阿南市",
+    112225538
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿南市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%8D%97%E5%B8%82",
+    "revision": 112225538,
+    "revision_time": "2026-12-20T10:26:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市制前",
+     "歴史 / 市制後 / 1950年代・1960年代",
+     "歴史 / 市制後 / 1970年代",
+     "歴史 / 市制後 / 1980年代",
+     "歴史 / 市制後 / 1990年代",
+     "歴史 / 市制後 / 2000年代",
+     "歴史 / 市制後 / 2010年代",
+     "歴史 / 市制後 / 2020年代"
+    ],
+    "qid": "Q485583",
+    "chars": 4530
+   }
+  ],
+  "dropped": []
  }
 }

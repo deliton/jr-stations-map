@@ -2,7 +2,7 @@
  "station_id": "Q5640613",
  "name_ja": "白馬駅",
  "town": "Q1011157",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -288,5 +288,75 @@
  "kana": {
   "name_ja": "白馬駅",
   "kana": "はくばえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "今日の白馬村一帯は1882年（明治15年）頃までは田畑や原生林であった。1956年の白馬村発足当時は水稲・養蚕を中心とした純農村であった。",
+   "en": "The area of today's Hakuba was fields and primeval forest until around 1882. When Hakuba Village was founded in 1956, it was a purely agricultural village centered on paddy rice and silkworm farming.",
+   "quotes": [
+    "今日の白馬村一帯は1882年（明治15年）頃までは田畑や原生林であり、塩の道沿いの平川神社の付近に数戸の家屋のみ知られていた。",
+    "当時はスキー業は今ほど活発に行われておらず水稲・養蚕を中心とした純農村という状態であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "白馬駅は長野県白馬村にあり、JR東日本大糸線の駅である。新宿方面からの特急あずさが当駅まで乗り入れているほか、臨時特急はくばなども乗り入れている。",
+   "en": "Hakuba Station is in Hakuba, Nagano Prefecture, and is a station on the Ōito Line of JR East. A limited express service from the Shinjuku direction runs through to this station, and temporary limited express services also run through to it.",
+   "quotes": [
+    "白馬駅（はくばえき）は、長野県北安曇郡白馬村大字北城四ッ谷にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "新宿方面から定期運転の特急あずさが当駅まで乗り入れているほか、休日を中心に臨時特急はくば、臨時快速リゾートビューふるさとも乗り入れており全ての列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白馬駅",
+    111193615
+   ],
+   [
+    "白馬村",
+    112198746
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白馬村",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%A6%AC%E6%9D%91",
+    "revision": 112198746,
+    "revision_time": "2026-12-18T09:09:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E9%A6%AC%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1011157",
+    "chars": 1510
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "白馬村の中心的な駅の歴史",
+     "quotes": [
+      "白馬村の中心的な駅で白馬観光の拠点にもなっており駅前広場から村の各方面へ向かう路線バスが発着している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

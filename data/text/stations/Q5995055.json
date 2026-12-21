@@ -2,7 +2,7 @@
  "station_id": "Q5995055",
  "name_ja": "飯詰駅",
  "town": "Q1349377",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -141,5 +141,77 @@
  "kana": {
   "name_ja": "飯詰駅",
   "kana": "いいづめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "物資集散地として栄えた駅周辺",
+   "en": "Station area that thrived as a goods distribution hub",
+   "quotes": [
+    "荷馬車やトラックも使用され、物資集散地として栄えた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "飯詰駅は秋田県仙北郡美郷町にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+   "en": "Iizume Station is a station on the Ōu Main Line operated by JR East, in Misato, Akita Prefecture.",
+   "quotes": [
+    "飯詰駅（いいづめえき）は、秋田県仙北郡美郷町上深井字谷地中（やちなか）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯詰駅",
+    109227784
+   ],
+   [
+    "美郷町 (秋田県)",
+    112196958
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美郷町 (秋田県)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E9%83%B7%E7%94%BA_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+    "revision": 112196958,
+    "revision_time": "2026-12-18T06:59:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E9%83%B7%E7%94%BA+%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治期の沿革",
+     "歴史 / 昭和期の沿革",
+     "歴史 / 平成の大合併",
+     "出身・関連著名人 / 歴史上の人物"
+    ],
+    "qid": "Q1349377",
+    "chars": 1820
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "駅周辺は1・2軒しか家のない寒村であった。開業後は商家や住宅が立ち並び、米穀倉庫が並ぶ物資集散地として栄えた。",
+     "quotes": [
+      "駅周辺は、1・2軒しか家のない寒村であった。",
+      "しかし、開業後は商家、住宅、旅館、各種事業所などが立ち並び、街村を形成した。",
+      "県南部有数の穀倉地帯を後背地としており、米穀倉庫が立ち並び、鉄道貨車に米穀・貨物の積下ろしなどを行う運送業が盛んとなった。"
+     ]
+    }
+   }
+  ]
  }
 }

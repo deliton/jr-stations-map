@@ -2,7 +2,7 @@
  "station_id": "Q8081667",
  "name_ja": "多ノ郷駅",
  "town": "Q751154",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -251,5 +251,99 @@
  "kana": {
   "name_ja": "多ノ郷駅",
   "kana": "おおのごうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "多ノ郷駅は高知県須崎市妙見町にあり、四国旅客鉄道（JR四国）土讃線の駅である。特急列車「あしずり」の一部が停車する。",
+   "en": "Ōnogō Station is in Susaki, Kōchi Prefecture, and is a station on the Dosan Line of JR Shikoku. Some limited express trains, the Ashizuri, stop here.",
+   "quotes": [
+    "多ノ郷駅（おおのごうえき）は、高知県須崎市妙見町にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "特急列車は「あしずり」の一部（下りは9・11・13・15号の4本、上りは2・4号の2本）が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "多ノ郷信号場",
+    "reading": null,
+    "term_en": "Signal station",
+    "ja": "多ノ郷信号場は、1942年6月20日に開設された信号場である。",
+    "en": "The signal station was opened on June 20, 1942.",
+    "quotes": [
+     "1942年6月20日に多ノ郷信号場として開設した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "昭和南海地震",
+    "reading": null,
+    "term_en": "Nankai Earthquake of 1946",
+    "ja": "昭和南海地震は、1946年12月21日に発生した地震である。",
+    "en": "The earthquake occurred on December 21, 1946.",
+    "quotes": [
+     "12月21日 - 昭和南海地震発生。周辺が津波による被害を受ける。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "多ノ郷駅",
+    110693232
+   ],
+   [
+    "須崎市",
+    112233795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E5%B4%8E%E5%B8%82",
+    "revision": 112233795,
+    "revision_time": "2026-12-21T04:43:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q751154",
+    "chars": 210
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "須崎の新市街地と多ノ郷駅の歴史",
+     "quotes": [
+      "須崎の新市街地の最寄りで、2013年3月16日のダイヤ改正で下り夕方、上り朝方にそれぞれ2本ずつ特急が臨時停車するようになり、2020年3月14日現在は下り夕方以降4本、上り朝方2本の計6本の停車となっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "多ノ郷駅は1942年6月20日に多ノ郷信号場として開設した。1947年6月1日に駅に昇格し、須崎の新市街地の最寄り駅である。",
+     "quotes": [
+      "1942年6月20日に多ノ郷信号場として開設した。",
+      "1947年6月1日には駅に昇格し、須崎の新市街地の最寄りで、"
+     ]
+    }
+   }
+  ]
  }
 }

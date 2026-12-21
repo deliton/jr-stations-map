@@ -2,7 +2,7 @@
  "station_id": "Q7900656",
  "name_ja": "瓜連駅",
  "town": "Q633647",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,5 +152,84 @@
  "kana": {
   "name_ja": "瓜連駅",
   "kana": "うりづらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水戸鉄道の駅として開業した歴史",
+   "en": "History as a station of a former private railway",
+   "quotes": [
+    "6月12日：水戸鉄道 (2代)の駅として開業。当時は終着駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "瓜連駅は1918年に水戸鉄道の駅として開業し、当時は終着駅であった。",
+   "en": "Urizura Station opened in 1918 as a station on a former private railway, and at that time it was the terminal station.",
+   "quotes": [
+    "1918年（大正7年）",
+    "6月12日：水戸鉄道 (2代)の駅として開業。当時は終着駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "瓜連駅は、茨城県那珂市瓜連にある東日本旅客鉄道（JR東日本）水郡線の駅である。駅南側は駅前広場として整備されている。",
+   "en": "Urizura Station is a station on the Suigun Line operated by JR East, in Urizura, Naka, Ibaraki Prefecture. The south side of the station has been developed as a station plaza.",
+   "quotes": [
+    "瓜連駅（うりづらえき）は、茨城県那珂市瓜連にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "駅南側は、駅前広場として整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Entrusted-ticketing station",
+    "ja": "駅舎内で地方公共団体に乗車券発売を委託した駅である。",
+    "en": "A station where ticket sales inside the station building are entrusted to a local public body.",
+    "quotes": [
+     "行き違い設備は存続し、駅舎内で地方公共団体に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瓜連駅",
+    111938431
+   ],
+   [
+    "那珂市",
+    112044582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那珂市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E7%8F%82%E5%B8%82",
+    "revision": 112044582,
+    "revision_time": "2026-12-06T08:24:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E7%8F%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q633647",
+    "chars": 521
+   }
+  ],
+  "dropped": []
  }
 }

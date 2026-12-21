@@ -2,7 +2,7 @@
  "station_id": "Q4829804",
  "name_ja": "粟野駅",
  "town": "Q847581",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,90 @@
  "kana": {
   "name_ja": "粟野駅",
   "kana": "あわのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小浜線の駅として開業",
+   "en": "Opened as a station on the Obama Line",
+   "quotes": [
+    "1917年（大正6年）12月15日：官設鉄道（後に日本国有鉄道）小浜線の敦賀駅 - 十村駅間の開通により開業。旅客・貨物の取扱を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "敦賀市は1955年1月15日に粟野村などを編入し、かつての敦賀郡全域が敦賀市となった。粟野駅は1917年に小浜線の駅として開業した。",
+   "en": "Tsuruga City absorbed Awano Village and others on January 15, 1955, and the whole of the former district became Tsuruga City. In 1917, Awano Station opened as a station on the Obama Line.",
+   "quotes": [
+    "1955年1月15日 - 敦賀郡愛発村、粟野村、東郷村、中郷村及び東浦村を編入する。これによりかつての敦賀郡全域が敦賀市となったため、敦賀郡が消滅。",
+    "1917年（大正6年）12月15日：官設鉄道（後に日本国有鉄道）小浜線の敦賀駅 - 十村駅間の開通により開業。旅客・貨物の取扱を開始。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "粟野駅は福井県敦賀市野坂にあり、西日本旅客鉄道（JR西日本）小浜線の駅である。駅は高台の上にあり、駅前から福井県道143号線が延びる。",
+   "en": "Awano Station is in Tsuruga City, Fukui Prefecture, and is a station on JR West's Obama Line. The station sits on high ground, and a prefectural road numbered 143 extends from the front of the station.",
+   "quotes": [
+    "粟野駅（あわのえき）は、福井県敦賀市野坂にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+    "高台の上にあり、駅前から福井県道143号線が延びる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2004,
+   "quote": "3月：現駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "粟野駅",
+    109013044
+   ],
+   [
+    "敦賀市",
+    112198241
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "敦賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%95%A6%E8%B3%80%E5%B8%82",
+    "revision": 112198241,
+    "revision_time": "2026-12-18T08:33:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%95%A6%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q847581",
+    "chars": 4399
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "ふるさと夢街道（広域農道）",
+     "text": "ふるさと夢街道は、駅付近に通る広域農道である。",
+     "quotes": [
+      "ちなみに、駅付近には「ふるさと夢街道」という広域農道が通っており、関地区から福井県立敦賀工業高等学校間のバイパス道路として機能している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

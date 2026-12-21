@@ -2,7 +2,7 @@
  "station_id": "Q7651558",
  "name_ja": "周防久保駅",
  "town": "Q841316",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,5 +154,101 @@
  "kana": {
   "name_ja": "周防久保駅",
   "kana": "すおうくぼえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩徳西線の延伸により開設された駅",
+   "en": "Station opened by a line extension",
+   "quotes": [
+    "3月28日：鉄道省岩徳西線周防花岡駅 - 高水駅間延伸により開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "周防久保駅の周りは、かつて山口県都濃郡久保村であった。久保村は1939年に下松町などと合併して下松市となった。",
+   "en": "The area around Suō-Kubo Station was once a village in Yamaguchi Prefecture. In 1939 the village merged with nearby towns to become Kudamatsu.",
+   "quotes": [
+    "当時の所在地表示は山口県都濃郡久保村大字河内であった。",
+    "1939年(昭和14年)11月3日 - 都濃郡下松町・久保村・末武南村・花岡村が合併して発足。県下7番目の市制施行。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "下松空襲",
+    "reading": null,
+    "term_en": "Kudamatsu air raid",
+    "ja": "太平洋戦争でアメリカ軍が行った無差別爆撃で、250人以上の死傷者を出した出来事である。",
+    "en": "An indiscriminate American bombing raid during the Pacific War that caused more than 250 casualties.",
+    "quotes": [
+     "1945年(昭和20年) - 下松空襲。太平洋戦争でアメリカ軍が行った無差別爆撃で250人以上の死傷者を出した。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "大星",
+    "reading": null,
+    "term_en": "Great star",
+    "ja": "松の木に降りてきて7日7晩輝き続けた、北辰星ともいわれる星のことである。",
+    "en": "A star also called the Pole Star that came down to a pine tree and shone for seven days and seven nights.",
+    "quotes": [
+     "推古天皇3年（595年）、鷲頭庄青柳浦の松の木に大星（北辰星ともいわれる）が降りてきて7日7晩輝き続け、「この地に百済の王子がやって来る」とのお告げがあった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "周防久保駅",
+    110555812
+   ],
+   [
+    "下松市",
+    112225280
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下松市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E6%9D%BE%E5%B8%82",
+    "revision": 112225280,
+    "revision_time": "2026-12-20T10:03:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q841316",
+    "chars": 739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "周防久保駅は山口県下松市にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。駅の周辺には下松市立久保小学校や国道2号などがある。",
+     "quotes": [
+      "周防久保駅（すおうくぼえき）は、山口県下松市大字河内にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+      "下松市立久保小学校",
+      "国道2号"
+     ]
+    }
+   }
+  ]
  }
 }

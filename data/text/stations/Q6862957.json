@@ -2,7 +2,7 @@
  "station_id": "Q6862957",
  "name_ja": "南永山駅",
  "town": "Q200740",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -101,5 +101,77 @@
  "kana": {
   "name_ja": "南永山駅",
   "kana": "みなみながやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南永山臨時乗降場として開業",
+   "en": "Opened as Minami-Nagayama Temporary Stop",
+   "quotes": [
+    "1986年（昭和61年）11月1日：日本国有鉄道の南永山臨時乗降場として開業。旅客のみを取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "旭川市永山にある石北本線の駅である。駅の周辺にはパワーズ（ショッピングセンター）やあさひかわラーメン村がある。",
+   "en": "A station on the Sekihoku Main Line in Nagayama, Asahikawa. Near the station are a shopping centre and a ramen village.",
+   "quotes": [
+    "南永山駅（みなみながやまえき）は北海道旭川市永山10条3丁目にある北海道旅客鉄道（JR北海道）石北本線の駅である。",
+    "パワーズ（ショッピングセンター）",
+    "あさひかわラーメン村（パワーズ内）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南永山駅",
+    108740842
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は永山地区であり、明治時代に永山村へ屯田兵が入植した地域である。",
+     "quotes": [
+      "南永山駅（みなみながやまえき）は北海道旭川市永山10条3丁目にある北海道旅客鉄道（JR北海道）石北本線の駅である。",
+      "1891年（明治24年）：永山村に屯田兵入植。翌年には旭川村（現東旭川地区）に入植。"
+     ]
+    }
+   }
+  ]
  }
 }

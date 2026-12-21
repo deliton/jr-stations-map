@@ -2,7 +2,7 @@
  "station_id": "Q7082010",
  "name_ja": "翁島駅",
  "town": "Q669633",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -234,7 +234,7 @@
   {
    "year": 2024,
    "ja": "この駅でえきねっとQチケのサービスが開始される。",
-   "en": null,
+   "en": "At this station, the online-booking Q-ticket service begins.",
    "quote": "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。",
    "source": "S1"
   }
@@ -294,5 +294,101 @@
  "kana": {
   "name_ja": "翁島駅",
   "kana": "おきなしまえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "駅名の由来となった翁島村",
+   "en": "Okinajima Village, Namesake of the Station",
+   "quotes": [
+    "駅開設当時、所在地が翁島村（おきなじまむら）であったことが駅名の由来。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "かつて猪苗代湖畔に有栖川宮・高松宮の翁島別邸が設けられ、翁島駅がその最寄駅であった。",
+   "en": "Once, a villa of two imperial princely houses was set up at Okinashima on the shore of Inawashirokohan, and Okinashima Station was its nearest station.",
+   "quotes": [
+    "かつて猪苗代湖畔には有栖川宮・高松宮の翁島別邸（天鏡閣および現在の福島県迎賓館）が設けられ、翁島駅がその最寄駅であったことから、旧駅舎には貴賓室が設置されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "翁島駅は福島県耶麻郡猪苗代町にあり、JR東日本磐越西線の駅である。",
+   "en": "Okinashima Station is in Inawashiro, Fukushima Prefecture, and is a station on the Ban'etsu West Line of JR East.",
+   "quotes": [
+    "翁島駅（おきなしまえき）は、福島県耶麻郡猪苗代町大字磐根中（いわねなか）にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "翁島",
+    "reading": null,
+    "term_en": "Okinashima",
+    "ja": "猪苗代湖にある唯一の島である。",
+    "en": "The only island in the nearby lake.",
+    "quotes": [
+     "翁島村の名は猪苗代湖にある唯一の島・翁島からとられている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "翁島別邸",
+    "reading": null,
+    "term_en": "Okinashima villa",
+    "ja": "有栖川宮・高松宮が猪苗代湖畔に設けた別邸である。",
+    "en": "Villa on the shore of Inawashirokohan set up by two imperial princely houses.",
+    "quotes": [
+     "かつて猪苗代湖畔には有栖川宮・高松宮の翁島別邸（天鏡閣および現在の福島県迎賓館）が設けられ、翁島駅がその最寄駅であったことから、旧駅舎には貴賓室が設置されていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1984,
+   "quote": "12月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "翁島駅",
+    111944694
+   ],
+   [
+    "猪苗代町",
+    112197345
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "猪苗代町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E8%8B%97%E4%BB%A3%E7%94%BA",
+    "revision": 112197345,
+    "revision_time": "2026-12-18T07:34:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8C%AA%E8%8B%97%E4%BB%A3%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q669633",
+    "chars": 1247
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

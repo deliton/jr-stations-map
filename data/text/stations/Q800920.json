@@ -2,7 +2,7 @@
  "station_id": "Q800920",
  "name_ja": "東小金井駅",
  "town": "Q242874",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -330,5 +330,89 @@
  "kana": {
   "name_ja": "東小金井駅",
   "kana": "ひがしこがねいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "全額地元住民負担の請願駅として誕生",
+   "en": "Born as a petition station funded entirely by residents",
+   "quotes": [
+    "1964年（昭和39年）9月10日：日本国有鉄道の駅として開業。旅客営業のみ。全額地元住民負担の日本初（狭義上）の請願駅として誕生した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅の周りは、現在の小金井市の市域が武蔵国多磨郡内の一部として属していた地域である。1964年に日本国有鉄道の駅として開業し、全額地元住民負担の請願駅として誕生した。",
+   "en": "The area around the station was once part of a former province, in the part of what is now Koganei. The station opened as a JNR station in 1964, born as a petition station funded entirely by local residents.",
+   "quotes": [
+    "現在の市域に当たる区域は武蔵国多磨郡内の一部として属した。",
+    "1964年（昭和39年）9月10日：日本国有鉄道の駅として開業。旅客営業のみ。全額地元住民負担の日本初（狭義上）の請願駅として誕生した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東小金井駅は東京都小金井市にあるJR東日本の中央本線の駅である。2014年1月27日に「nonowa東小金井」が開業し、駅のロータリーには2020年2月から屋根が設置されている。",
+   "en": "Higashi-Koganei Station is a station on the Chūō Main Line in Koganei, Tokyo, operated by JR East. On January 27, 2014, a commercial facility opened, and a roof has been installed over the station plaza since February 2020.",
+   "quotes": [
+    "東小金井駅（ひがしこがねいえき）は、東京都小金井市梶野町五丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "1月27日：「nonowa東小金井」が開業。西口改札（nonowa口）の供用開始。",
+    "2020年2月から駅前のロータリーに屋根が設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東小金井駅",
+    111891927
+   ],
+   [
+    "小金井市",
+    111994328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小金井市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%91%E4%BA%95%E5%B8%82",
+    "revision": 111994328,
+    "revision_time": "2026-12-02T13:02:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E9%87%91%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q242874",
+    "chars": 506
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "はけ",
+     "text": "小金井市で崖を指す言葉である。",
+     "quotes": [
+      "一つは市の「はけ」（崖のこと）南側を金井原と呼んでいたものを「こがねいはら」と読んだというもの。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7850038",
  "name_ja": "塚目駅",
  "town": "Q385892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -100,5 +100,78 @@
  "kana": {
   "name_ja": "塚目駅",
   "kana": "つかのめえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "奈良時代の大崎地方は朝廷側の拠点となっていた。平安時代末には奥州藤原氏の支配を受け、その後伊達氏の所領となった。",
+   "en": "In the Nara period, the Ōsaki area served as a base for the imperial court side. At the end of the Heian period, it came under the rule of a powerful northern clan, and it later became the domain of the Date clan.",
+   "quotes": [
+    "この頃の古川は多賀城と共に、蝦夷に対する朝廷側の拠点となっており、積極的に移民拓殖・現地民の順撫を行った。",
+    "平安時代末、大崎地方は平泉に本拠地を置く奥州藤原氏による支配を受けた。",
+    "その後大崎地方は伊達氏の所領となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大崎市にあるJR東日本陸羽東線の駅である。周辺は住宅が多い。",
+   "en": "It is a station on the Rikuu East Line operated by JR East in Osaki City. The surrounding area has many homes.",
+   "quotes": [
+    "塚目駅（つかのめえき）は、宮城県大崎市古川塚ノ目字金皿（かなさら）にある、東日本旅客鉄道（JR東日本）陸羽東線の駅である。",
+    "住宅が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "塚目駅",
+    112218416
+   ],
+   [
+    "大崎市",
+    112219943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%B8%82",
+    "revision": 112219943,
+    "revision_time": "2026-12-20T02:24:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代"
+    ],
+    "qid": "Q385892",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "朝廷の拠点から伊達氏の所領へ",
+     "quotes": [
+      "奈良時代、大崎地方に朝廷の役所がつくられた（名生館官衙遺跡）。",
+      "その後大崎地方は伊達氏の所領となった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

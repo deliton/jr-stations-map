@@ -2,7 +2,7 @@
  "station_id": "Q564453",
  "name_ja": "永田駅",
  "town": "Q1203251",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,76 @@
  "kana": {
   "name_ja": "永田駅",
   "kana": "ながたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "永田駅の周辺では、住民の勤労奉仕による埋め立て工事が行われた。その後の1959年に、日本国有鉄道の駅として開業した。",
+   "en": "Around Nagata Station, residents carried out landfill work through volunteer labor. Afterwards, in 1959, it opened as a station of the Japanese National Railways.",
+   "quotes": [
+    "1959年（昭和34年）3月20日：日本国有鉄道の駅として開業。延べ2470名の住民の勤労奉仕にて、埋め立て工事が行われた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "永田駅は、千葉県大網白里市永田にある東日本旅客鉄道（JR東日本）外房線の駅である。駅の周辺にはながた野やみずほ台などの住宅街が整備されており、住宅街から離れると田園地帯が広がる。",
+   "en": "Nagata Station is a station on the Sotobō Line, operated by JR East, in Nagata, Oamishirasato, Chiba Prefecture. Around the station, residential neighborhoods such as Nagata-no and Mizuhodai have been developed, and beyond these housing areas, rural farmland stretches out.",
+   "quotes": [
+    "永田駅（ながたえき）は、千葉県大網白里市永田にある、東日本旅客鉄道（JR東日本）外房線の駅である。",
+    "ながた野、みずほ台（大網駅とほぼ同距離）など住宅街が整備されており、住宅街から離れると田園地帯が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "永田駅 (千葉県)",
+    111924288
+   ],
+   [
+    "大網白里市",
+    112233516
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大網白里市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%B6%B2%E7%99%BD%E9%87%8C%E5%B8%82",
+    "revision": 112233516,
+    "revision_time": "2026-12-21T04:08:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%B6%B2%E7%99%BD%E9%87%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 主な出来事",
+     "出身有名人 / 歴史上の人物"
+    ],
+    "qid": "Q1203251",
+    "chars": 704
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "住民の勤労奉仕による埋め立て工事を経て開業",
+     "quotes": [
+      "延べ2470名の住民の勤労奉仕にて、埋め立て工事が行われた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

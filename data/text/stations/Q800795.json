@@ -2,7 +2,7 @@
  "station_id": "Q800795",
  "name_ja": "船橋駅",
  "town": "Q271417",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -557,5 +557,106 @@
  "kana": {
   "name_ja": "船橋駅",
   "kana": "ふなばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "商都および交通の要所としての面影",
+   "en": null,
+   "quotes": [
+    "これらの歴史的要因から、当駅は商都および交通の要所としての面影を現代に残している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "中世には海老川河口の港として、近世には成田山参拝客の休憩地としての交通の要所、宿場町「船橋宿」として栄えた。近代には軍都「習志野」の近郊都市として、兵隊・軍属相手の産業が発達した。",
+   "en": "In the Middle Ages it prospered as a port at the mouth of a river, and in the early modern period as a transport hub and rest stop for visitors to the Narita temple, and as a post town, Funabashi. In modern times it developed as a suburb of a military city, with industries serving soldiers and military employees.",
+   "quotes": [
+    "中世には海老川河口の港として、近世には佐倉街道（成田街道）、房総往還（千葉街道）・御成街道（東金街道）、成田山参拝客の休憩地としての交通の要所、宿場町「船橋宿」（間宿）として栄えた。",
+    "近代になると、川端康成の書いた小説に『船橋は兵隊の町』と書かれている通り軍都「習志野」の近郊都市として、兵隊・軍属相手の産業が発達し、兵站物資の集積地・流通地として栄える。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "船橋駅には3社4路線が乗り入れている。駅ビルのシャポー船橋には約94店舗の専門店がある。",
+   "en": "Funabashi Station is served by 3 companies on 4 lines. The station building's shopping complex, Chapeau Funabashi, has about 94 specialty shops.",
+   "quotes": [
+    "東日本旅客鉄道（JR東日本）の総武本線を走行する横須賀・総武快速線（総武線快速）、中央・総武緩行線（総武線各駅停車）、東武鉄道の東武野田線、接続路線である京成電鉄の京成本線を含めると3社4路線が乗り入れている。",
+    "本館・南館合わせて約94店舗の専門店を有する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御菜浦",
+    "reading": null,
+    "term_en": "Tribute-fish coastal village",
+    "ja": "御菜浦は、船橋浦が献魚の功により専用磯魚場に指定された浦のことである。",
+    "en": "A tribute-fish coastal village was a coastal village designated as a private rocky fishing ground for its merit in offering fish.",
+    "quotes": [
+     "1615年（元和元年） - 徳川家康・秀忠一行が船橋御殿に宿泊、献魚の功から船橋浦が御菜浦（専用磯魚場）に指定される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "船橋駅",
+    112023748
+   ],
+   [
+    "船橋市",
+    112195520
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "船橋市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82",
+    "revision": 112195520,
+    "revision_time": "2026-12-18T04:42:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%88%B9%E6%A9%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革",
+     "歴史 / 年表 / 先史時代",
+     "歴史 / 年表 / 縄文から奈良時代まで",
+     "歴史 / 年表 / 平安から戦国時代まで",
+     "歴史 / 年表 / 安土桃山から江戸時代まで",
+     "歴史 / 年表 / 明治から戦前まで",
+     "歴史 / 年表 / 明治から戦前まで / 市制後",
+     "歴史 / 年表 / 戦後から現在まで"
+    ],
+    "qid": "Q271417",
+    "chars": 6196
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2016,
+     "quote": "現行のシャポー船橋本館は2016年（平成28年）にJR東日本ホテルメッツ船橋を併設した10階建てのビルに建て替え（南館）、隣接する本館も改装された。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Traces of a Merchant City and Transport Hub"
+   }
+  ]
  }
 }

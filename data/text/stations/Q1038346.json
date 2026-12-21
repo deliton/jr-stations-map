@@ -2,7 +2,7 @@
  "station_id": "Q1038346",
  "name_ja": "円町駅",
  "town": "Q1075455",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,122 @@
  "kana": {
   "name_ja": "円町駅",
   "kana": "えんまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "円町駅の周辺は、1929年に中京区が成立した際に西ノ京と呼ばれる地域に含まれていた。",
+   "en": "The area around Emmachi Station was included in the district called Nishinokyō when Nakagyō Ward, Kyoto, was established in 1929.",
+   "quotes": [
+    "中京区は、町の発展に合わせて1929年に京都市内の区を増やすことになり、旧上京区の丸太町通以南と、旧下京区の四条通以北（但し、四条通に面する町は下京区。）と、二条城周辺の聚楽廻（じゅらくまわり）、四条大宮より西にある、南は五条通・西は西大路通の周辺までの壬生（みぶ）と呼ばれる地域と、北は京都市立北野中学校、西は木辻通までの西ノ京（にしのきょう）と呼ばれる地域により成立した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "円町駅は、京都府京都市中京区にあるJR西日本山陰本線の駅である。周辺は住宅が密集し、えんえんたうんなどの商店街が構成される商業地でもある。",
+   "en": "Emmachi Station is a station on the San'in Main Line operated by JR West, in Nakagyō Ward, Kyoto, Kyoto Prefecture. The area is densely packed with housing and is also a commercial district with shopping arcades, including a local one.",
+   "quotes": [
+    "円町駅（えんまちえき）は、京都府京都市中京区西ノ京円町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "周辺は住宅が密集しているほか、前述の幹線道路沿線を中心に「えんえんたうん」などの商店街が構成されるなど商業地ともなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "嵯峨野線",
+    "reading": null,
+    "term_en": "Sagano Line",
+    "ja": "円町駅が含まれる山陰本線の愛称区間である。",
+    "en": "A nickname section of the San'in Main Line that includes Emmachi Station.",
+    "quotes": [
+     "「嵯峨野線」の愛称区間に含まれている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICカードの一種で、2003年11月1日から円町駅で利用が可能となった。",
+    "en": "A type of IC card that became usable at Emmachi Station from November 1, 2003.",
+    "quotes": [
+     "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "円町駅",
+    110987995
+   ],
+   [
+    "中京区",
+    112074914
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中京区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%BA%AC%E5%8C%BA",
+    "revision": 112074914,
+    "revision_time": "2026-12-08T16:04:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E4%BA%AC%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1075455",
+    "chars": 259
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "円町駅周辺の歴史",
+     "quotes": [
+      "円町駅（えんまちえき）は、京都府京都市中京区西ノ京円町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "駅の業務を外部の会社が受託して行う駅である。",
+     "quotes": [
+      "ジェイアール西日本交通サービス（現：JR西日本交通サービス）が受託する業務委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの券売機プラス",
+     "text": "みどりの窓口の営業終了後に利用を開始した券売機である。",
+     "quotes": [
+      "2月8日：みどりの券売機プラスの利用を開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

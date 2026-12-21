@@ -2,7 +2,7 @@
  "station_id": "Q871473",
  "name_ja": "三ケ根駅",
  "town": "Q1345954",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,81 @@
  "kana": {
   "name_ja": "三ケ根駅",
   "kana": "さんがねえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "三ケ根駅の周辺では、1951年から地元による誘致が始まった。活動は1959年に停止となるが、1960年に再び陳情が始まり、1967年3月20日に三ケ根駅が開業した。",
+   "en": "Around Sangane Station, local residents began campaigning for the station in 1951. The campaign was halted in 1959, but petitions resumed in 1960, and Sangane Station opened on March 20, 1967.",
+   "quotes": [
+    "1951年から地元による誘致が始まり、9月2日、国鉄総裁宛に陳情書が送られた。",
+    "しかし、進展は見られず、1959年に活動は停止となる。",
+    "翌1960年に東海道新幹線の町内の土地買収にあわせて再び陳情が始まる。",
+    "こうして、1966年4月19日に起工式を執り行い、1967年3月20日に三ケ根駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三ケ根駅は、愛知県額田郡幸田町にある東海旅客鉄道（JR東海）東海道本線の駅である。2017年10月1日から終日無人化されている。",
+   "en": "Sangane Station is a station on the Tōkaidō Main Line, operated by JR Central, in Kota, Aichi Prefecture. Since October 1, 2017, it has been unstaffed all day.",
+   "quotes": [
+    "三ケ根駅（さんがねえき）は、愛知県額田郡幸田町大字深溝字大池田にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "10月1日：集中旅客サービスシステム（現・お客様サポートサービス）の使用開始に伴い終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三ケ根駅",
+    112088162
+   ],
+   [
+    "幸田町",
+    112201119
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "幸田町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B9%B8%E7%94%B0%E7%94%BA",
+    "revision": 112201119,
+    "revision_time": "2026-12-18T12:35:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B9%B8%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1345954",
+    "chars": 4385
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "地元による誘致運動の歴史",
+     "quotes": [
+      "1951年から地元による誘致が始まり、9月2日、国鉄総裁宛に陳情書が送られた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

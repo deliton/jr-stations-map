@@ -2,7 +2,7 @@
  "station_id": "Q847167",
  "name_ja": "国府駅",
  "town": "Q696388",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,90 @@
  "kana": {
   "name_ja": "国府駅",
   "kana": "こくふえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国府村に開業した国府駅",
+   "en": "Kokufu Station, Opened in Kokufu Village",
+   "quotes": [
+    "1948年（昭和23年）10月13日：国有鉄道山陰本線江原駅 - 豊岡駅間に新設開業。客貨取扱（車扱貨物を除く）開始。",
+    "当時の所在地表示は兵庫県城崎郡国府村上石字高屋であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "国府駅の周辺は、開業時に兵庫県城崎郡国府村上石字高屋であった。1955年に日高町成立に伴い、所在地表示が城崎郡日高町上石字高屋になった。",
+   "en": "When the area around Kokufu Station was opened, its address was in Kokufu Village, Hyōgo Prefecture. In 1955, with the establishment of Hidaka Town, the address was changed to Hidaka Town, Hyōgo Prefecture.",
+   "quotes": [
+    "当時の所在地表示は兵庫県城崎郡国府村上石字高屋であった。",
+    "1955年（昭和30年）3月25日：日高町（第2次）成立に伴い、所在地表示が兵庫県城崎郡日高町上石字高屋になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国府駅 (兵庫県)",
+    109295143
+   ],
+   [
+    "豊岡市",
+    112203891
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B2%A1%E5%B8%82",
+    "revision": 112203891,
+    "revision_time": "2026-12-18T16:56:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q696388",
+    "chars": 2530
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "国府駅は兵庫県豊岡市にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。駅の周辺には長楽寺、西光寺、豊岡市立府中小学校などがある。",
+     "quotes": [
+      "国府駅（こくふえき）は、兵庫県豊岡市日高町上石字高屋にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "長楽寺",
+      "西光寺",
+      "豊岡市立府中小学校"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "大豊岡構想",
+     "text": "豊岡町が近隣の村落を合併して実現を目指した構想である。",
+     "quotes": [
+      "豊岡町は戦前から円山川改修や上水道、道路の整備等大規模な公共投資を行いつつ、近隣の村落を合併して「大豊岡」構想の実現を目指していた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

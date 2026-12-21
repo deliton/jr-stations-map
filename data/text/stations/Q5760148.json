@@ -2,7 +2,7 @@
  "station_id": "Q5760148",
  "name_ja": "肥後大津駅",
  "town": "Q1156406",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -326,5 +326,85 @@
  "kana": {
   "name_ja": "肥後大津駅",
   "kana": "ひごおおづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宮地軽便線の終着駅から始まった駅",
+   "en": "Station that began as the terminus of a former light railway line",
+   "quotes": [
+    "1914年（大正3年）6月21日：鉄道院（後に日本国有鉄道）宮地軽便線の終着駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある大津町は、1956年に複数の村と対等合併して発足した町である。",
+   "en": "The town of Ozu, where the station is located, was formed in 1956 through a merger of equals with several villages.",
+   "quotes": [
+    "8月1日 - 大津町・陣内村・平真城村・瀬田村（一部）・護川村（一部）・錦野村（一部）が対等合併し、大津町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は熊本県大津町にあり、九州旅客鉄道豊肥本線の駅である。北側は官公庁等がある大津町の中心市街地、南側は田畑と住宅が混在している。",
+   "en": "The station is in Ozu, Kumamoto Prefecture, and is a station on the Hōhi Main Line of JR Kyushu. The north side is the central urban area of Ozu, with government and other public offices, while the south side is a mix of fields and houses.",
+   "quotes": [
+    "肥後大津駅（ひごおおづえき）は、熊本県菊池郡大津町大字室にある、九州旅客鉄道（JR九州）豊肥本線の駅である。阿蘇くまもと空港駅の愛称がある。",
+    "駅北側は官公庁等がある大津町の中心市街地、南側は田畑と住宅が混在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "直営駅",
+    "reading": null,
+    "term_en": "directly operated station",
+    "ja": "業務委託駅から、九州旅客鉄道本体が運営する駅へと変更された駅の形態である。",
+    "en": "A station whose form changed from a contract-operated station to one run directly by JR Kyushu itself.",
+    "quotes": [
+     "10月1日：JR九州サービスサポートによる業務委託駅から九州旅客鉄道本体による直営駅へと変更される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥後大津駅",
+    111047364
+   ],
+   [
+    "大津町",
+    112228144
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E7%94%BA",
+    "revision": 112228144,
+    "revision_time": "2026-12-20T14:06:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 沿革（現代）"
+    ],
+    "qid": "Q1156406",
+    "chars": 6038
+   }
+  ],
+  "dropped": []
  }
 }

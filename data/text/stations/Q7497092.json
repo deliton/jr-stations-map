@@ -2,7 +2,7 @@
  "station_id": "Q7497092",
  "name_ja": "新広駅",
  "town": "Q223439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,81 @@
  "kana": {
   "name_ja": "新広駅",
   "kana": "しんひろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "呉鎮守府の開庁と呉海軍工廠の設立",
+   "en": null,
+   "quotes": [
+    "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
+    "11月10日 - 呉海軍工廠設立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新広駅は、広島県呉市にあるJR西日本呉線の駅である。2025年5月1日からは当駅での駅員の常駐が廃止され、インターホンでの遠隔対応となっている。",
+   "en": "Shin-Hiro Station is a station on the JR West Kure Line in Kure, Hiroshima Prefecture. From May 1, 2025, staff are no longer stationed at the station, and assistance is provided remotely through an intercom.",
+   "quotes": [
+    "新広駅（しんひろえき）は、広島県呉市広古新開二丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+    "5月1日：当駅での駅員の常駐を廃止し、インターホンでの遠隔対応に変更。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新広駅",
+    108793416
+   ],
+   [
+    "呉市",
+    112234411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "呉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
+    "revision": 112234411,
+    "revision_time": "2026-12-21T05:47:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q223439",
+    "chars": 2508
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新広駅の所在地である呉市では、呉鎮守府が開庁され、呉海軍工廠が設立された。",
+     "quotes": [
+      "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
+      "11月10日 - 呉海軍工廠設立。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Opening of Kure Naval District and Establishment of Kure Naval Arsenal"
+   }
+  ]
  }
 }

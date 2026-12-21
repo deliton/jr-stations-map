@@ -2,7 +2,7 @@
  "station_id": "Q844702",
  "name_ja": "鴨居駅",
  "town": "Q11675526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,92 @@
  "kana": {
   "name_ja": "鴨居駅",
   "kana": "かもいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鴨居は江戸時代までは武蔵国都筑郡鴨居村と称した地域である。1889年に新治村の大字鴨居となり、1939年に横浜市港北区に編入された。",
+   "en": "Kamoi was known as Kamoi Village in a former province until the Edo period. In 1889 it became Kamoi in Niihari Village, and in 1939 it was incorporated into Kōhoku Ward, Yokohama.",
+   "quotes": [
+    "江戸時代までは武蔵国都筑郡鴨居村と称した。",
+    "1889年4月1日 - 町村制に伴う「明治の大合併」で上菅田村・新井新田・本郷村・下猿山村・上猿山村・中山村・寺山村・台村・久保村・榎下村・十日市場村と合併して都筑郡新治村（にいはるむら）の大字鴨居となる。",
+    "1939年4月1日 - 新治村は横浜市に合併し、新設の港北区に編入され大字鴨居の区域に鴨居町が設置される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鴨居駅は神奈川県横浜市緑区にあるJR東日本横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
+   "en": "Kamoi Station is a station on the Yokohama Line of JR East in Midori Ward, Yokohama, Kanagawa Prefecture. Services running to and from Higashi-Kanagawa Station, and trains that run through Yokohama Station onto the Negishi Line, stop here.",
+   "quotes": [
+    "鴨居駅（かもいえき）は、神奈川県横浜市緑区鴨居一丁目にある、東日本旅客鉄道（JR東日本）横浜線の駅。駅番号はJH 18。",
+    "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "スマートホームドア",
+    "reading": null,
+    "term_en": "smart home door",
+    "ja": "スマートホームドアは、ホームに設置されたドアのことである。",
+    "en": "A smart home door is a door installed on the platform.",
+    "quotes": [
+     "2025年（令和7年）10月14日：スマートホームドアの使用を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1998,
+   "quote": "11月25日：橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鴨居駅",
+    110231189
+   ],
+   [
+    "鴨居 (横浜市)",
+    111071517
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鴨居 (横浜市)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E5%B1%85_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29",
+    "revision": 111071517,
+    "revision_time": "2026-09-19T09:39:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B4%A8%E5%B1%85+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11675526",
+    "chars": 607
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鴨居駅周辺の開発と駅の歴史",
+     "quotes": [
+      "横浜市の要請により、地主50人が敷地を寄付して開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

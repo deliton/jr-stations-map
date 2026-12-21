@@ -2,7 +2,7 @@
  "station_id": "Q841593",
  "name_ja": "名取駅",
  "town": "Q642018",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,5 +321,106 @@
  "kana": {
   "name_ja": "名取駅",
   "kana": "なとりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の開通と増田駅の設置",
+   "en": "Opening of the Nippon Railway and Masuda Station",
+   "quotes": [
+    "旧・奥州街道沿いに敷設された「日本鉄道」（現・JR東北本線）が1887年（明治20年）に仙台区（現・仙台市）の仙台駅を経て塩竈（現・塩竈市）の塩竈駅（後の塩釜埠頭駅）まで開通すると翌年、増田にも増田駅（後の名取駅）が置かれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "名取駅は宮城県名取市にあり、JR東日本・JR貨物・仙台空港鉄道の駅である。",
+   "en": "Natori Station is in Natori, Miyagi Prefecture, and is a station of JR East, JR Freight and an airport railway company.",
+   "quotes": [
+    "名取駅（なとりえき）は、宮城県名取市増田2丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・仙台空港鉄道の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "増東軌道",
+    "reading": null,
+    "term_en": "light railway",
+    "ja": "増田村と東多賀村とを結ぶ軽便鉄道である。",
+    "en": "A light railway linking two villages.",
+    "quotes": [
+     "1926年（大正15年）には増田村と東多賀村とを結ぶ軽便鉄道「増東軌道」が開通するが、バスとの競合により10年余りで廃止された。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "業務委託化",
+    "reading": null,
+    "term_en": "outsourcing of operations",
+    "ja": "業務委託化は、JR東日本東北総合サービスへ委託することである。",
+    "en": "Outsourcing of operations means entrusting them to a JR East group service company.",
+    "quotes": [
+     "2018年（平成30年）6月1日：業務委託化（JR東日本東北総合サービスへ委託）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2003,
+   "quote": "7月5日：駅舎を改築し、橋上駅舎化。同時に自動改札機を設置。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "名取駅",
+    112124894
+   ],
+   [
+    "名取市",
+    112191746
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名取市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%96%E5%B8%82",
+    "revision": 112191746,
+    "revision_time": "2026-12-17T20:26:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q642018",
+    "chars": 3153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "名取の周辺は仙台藩が奥州街道を開き増田宿を置いた地域であり、三と七がつく日に市が立った。",
+     "quotes": [
+      "仙台藩は新しく奥州街道を開き、増田宿を置いた。",
+      "増田には三と七がつく日に市が立った。"
+     ]
+    }
+   }
+  ]
  }
 }

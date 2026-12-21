@@ -2,7 +2,7 @@
  "town_id": "Q1354276",
  "name_ja": "七飯町",
  "name_en": "Nanae",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,7 +148,9 @@
    "quotes": [
     "1640年（寛永17年）：北海道駒ヶ岳大噴火。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "駒ヶ岳の大噴火",
+   "title_en": "Major eruption of Komagatake"
   },
   {
    "ja": "1958年に道立大沼公園が国立公園（大沼国定公園）に指定された。",
@@ -156,7 +158,9 @@
    "quotes": [
     "1958年（昭和33年）：道立大沼公園が国立公園（大沼国定公園）指定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大沼公園の国立公園指定",
+   "title_en": "Designation of Ōnuma-Kōen as national park"
   },
   {
    "ja": "1971年、東亜国内航空機「ばんだい号」が横津岳に墜落し、乗客・乗員68人全員が死亡した。",
@@ -164,7 +168,9 @@
    "quotes": [
     "1971年（昭和46年）：東亜国内航空機「ばんだい号」が横津岳に墜落。乗客・乗員68人全員が死亡（ばんだい号墜落事故）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2012年に大沼がラムサール条約登録湿地となる。",
@@ -172,7 +178,9 @@
    "quotes": [
     "2012年（平成24年）：大沼が「ラムサール条約」登録湿地となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大沼のラムサール条約登録",
+   "title_en": "Ōnuma listed under Ramsar Convention"
   }
  ],
  "dropped": [
@@ -187,5 +195,14 @@
    "item": "The Hokkaido First-Class Village System comes into force."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "ばんだい号の墜落事故"
+  }
+ ],
+ "retranslated": 1
 }

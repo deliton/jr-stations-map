@@ -2,7 +2,7 @@
  "town_id": "Q1362344",
  "name_ja": "野辺地町",
  "name_en": "Noheji",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,9 @@
     "古くから交通の要衝として栄えた。",
     "また現在では、下北・上北地域の広域交流の連絡都市としての期待がある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1947年に野辺地駅に昭和天皇の戦後巡幸のお召し列車が停車する。",
@@ -82,9 +84,23 @@
    "quotes": [
     "1947年（昭和22年）8月11日 - 野辺地駅に昭和天皇の戦後巡幸のお召し列車が停車。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "交通の要衝として栄えた",
+    "広域交流の連絡都市",
+    "野辺地駅への昭和天皇の巡幸"
+   ]
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q900418",
  "name_ja": "新谷駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,80 @@
  "kana": {
   "name_ja": "新谷駅",
   "kana": "にいやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "愛媛鉄道の駅として開設",
+   "en": "Opened as a station of a former Ehime railway company",
+   "quotes": [
+    "1920年（大正9年）5月1日：愛媛鉄道の駅として開設。当時は762mm軌間。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新谷地区は、漫画家・松本零士が戦時中の疎開で幼少期を過ごした場所である。",
+   "en": "The Niiya area is the place where a well-known manga artist spent his childhood during wartime evacuation.",
+   "quotes": [
+    "新谷駅のある大洲市新谷地区は、漫画家・松本零士が戦時中の疎開で幼少期を過ごした場所であり、当時、時計台を備えていた旧新谷駅や、沿線を走る蒸気機関車を見た記憶が代表作「銀河鉄道999」の誕生に影響を受けたと語っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新谷駅は愛媛県大洲市新谷にある四国旅客鉄道（JR四国）の駅である。当駅を境に内子・伊予市方面は内子線、伊予大洲方面は予讃線と路線名称が分かれる。",
+   "en": null,
+   "quotes": [
+    "新谷駅（にいやえき）は、愛媛県大洲市新谷にある四国旅客鉄道（JR四国）の駅である。",
+    "当駅を境に内子・伊予市方面は内子線、伊予大洲方面は予讃線（新線）と路線名称が分かれるが、運行系統上は分かれておらず全ての列車が相互に直通し、駅番号（U13）も共有となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新谷駅",
+    110657166
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Niiya Station is a station of JR Shikoku (Shikoku Railway Company) in Niiya, Ōzu City, Ehime Prefecture. The line name changes at this station: toward Uchiko and a nearby city it is the Uchiko Line, and toward Iyo-Ōzu it is the Yosan Line."
+   }
+  ]
  }
 }

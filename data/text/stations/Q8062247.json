@@ -2,7 +2,7 @@
  "station_id": "Q8062247",
  "name_ja": "湯瀬温泉駅",
  "town": "Q496499",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,77 @@
  "kana": {
   "name_ja": "湯瀬温泉駅",
   "kana": "ゆぜおんせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "湯瀬駅の開業と湯瀬温泉駅への改称",
+   "en": "Opening of Yuze Station and Renaming to Yuze-Onsen Station",
+   "quotes": [
+    "1931年（昭和6年）10月17日：湯瀬駅（ゆぜえき）として鹿角郡宮川村に開業。",
+    "1995年（平成7年）12月1日：湯瀬温泉駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある鹿角市付近は古くから人が住んでいた地域である。縄文時代に作られた大湯環状列石も残る。",
+   "en": null,
+   "quotes": [
+    "鹿角市付近は古くからヒトの住んでいた地域であり、縄文時代に作られた大湯環状列石も残る。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "湯瀬温泉駅は秋田県鹿角市八幡平湯瀬にある、JR東日本花輪線の駅である。秋田県の鉄道駅としては最も東にある。",
+   "en": "Yuze-Onsen Station is a station on the Hanawa Line operated by JR East, located in Kazuno, Akita Prefecture. It is the easternmost railway station in Akita Prefecture.",
+   "quotes": [
+    "湯瀬温泉駅（ゆぜおんせんえき）は、秋田県鹿角市八幡平湯瀬にある、東日本旅客鉄道（JR東日本）花輪線の駅である。秋田県の鉄道駅としては最も東にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯瀬温泉駅",
+    111955254
+   ],
+   [
+    "鹿角市",
+    112196854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿角市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%A7%92%E5%B8%82",
+    "revision": 112196854,
+    "revision_time": "2026-12-18T06:53:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E8%A7%92%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q496499",
+    "chars": 636
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station in Kazuno has been home to people since ancient times. Stone circles built in the Jōmon period also remain."
+   }
+  ]
  }
 }

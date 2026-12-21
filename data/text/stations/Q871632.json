@@ -2,7 +2,7 @@
  "station_id": "Q871632",
  "name_ja": "富士駅",
  "town": "Q328613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -326,5 +326,107 @@
  "kana": {
   "name_ja": "富士駅",
   "kana": "ふじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "富士駅は1909年（明治42年）に駅が開業し、加島村と地元有志による誘致活動の結果として設けられた。駅周辺には製紙工場が並び、製紙の町である富士市の中心を担ってきた。",
+   "en": "Fuji Station opened in 1909 as a result of campaigns by Kashima Village and local volunteers to bring the station to the area. Paper mills lined the area around the station, which has long been at the heart of the papermaking city of Fuji.",
+   "quotes": [
+    "その後、加島村（現・富士市）と地元有志による熱心な誘致活動が行われた結果、路線開通の20年後の1909年（明治42年）に富士駅は開業した。",
+    "富士市が製紙の町と呼ばれるだけあって、駅周辺には多数の製紙工場が存在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "富士駅は静岡県富士市本町にあり、東海道本線と身延線が乗り入れる。駅の北口側には駅前広場が整備され、ペデストリアンデッキが設置されている。",
+   "en": "Fuji Station is in Fuji, Shizuoka Prefecture, where the Tōkaidō Main Line and the Minobu Line run through. On the north side of the station, a station plaza has been developed, and a pedestrian deck has been installed.",
+   "quotes": [
+    "富士駅（ふじえき）は、静岡県富士市本町にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）の駅である。",
+    "東海道本線を所属線としており、同線と、当駅を起点とする身延線の2路線が乗り入れる。",
+    "駅の北口側は駅前広場が整備されており、ペデストリアンデッキが設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "富士身延鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "富士身延鉄道は、富士駅と富士宮駅を結んだ鉄道会社である。",
+    "en": "The railway company connected Fuji Station with Fujinomiya Station.",
+    "quotes": [
+     "1913年（大正2年）7月20日：富士身延鉄道の富士駅が開業（一般駅）、同社線（身延線の前身）が富士宮駅まで開通。馬車鉄道は廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "身延線",
+    "reading": null,
+    "term_en": "Minobu Line",
+    "ja": "身延線は、富士駅を起点とする路線である。",
+    "en": "The Minobu Line starts at Fuji Station.",
+    "quotes": [
+     "東海道本線を所属線としており、同線と、当駅を起点とする身延線の2路線が乗り入れる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富士駅",
+    111972865
+   ],
+   [
+    "富士市",
+    112200399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82",
+    "revision": 112200399,
+    "revision_time": "2026-12-18T11:37:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 民俗学",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 旧・富士市",
+     "歴史 / 沿革 / 吉原市",
+     "歴史 / 沿革 / 鷹岡町",
+     "歴史 / 沿革 / 富士川町",
+     "歴史 / 沿革 / 岳南合併以降",
+     "歴史 / 沿革 / 新・富士市"
+    ],
+    "qid": "Q328613",
+    "chars": 2885
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "製紙の町と東海道・身延線の駅の歴史",
+     "quotes": [
+      "富士市が製紙の町と呼ばれるだけあって、駅周辺には多数の製紙工場が存在する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

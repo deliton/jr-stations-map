@@ -2,7 +2,7 @@
  "station_id": "Q7093897",
  "name_ja": "鬼瀬駅",
  "town": "Q990455",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,102 @@
  "kana": {
   "name_ja": "鬼瀬駅",
   "kana": "おにがせえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鬼瀬駅の周辺は、牛馬の神様として信仰される大将軍神社がある地域である。駅は大湯鉄道の開通に伴って開業したが、国有化後に一度廃止された。",
+   "en": "The area around Onigase Station is where a shrine worshipped as a god of cattle and horses is located. The station opened with the opening of a private railway, but was closed once after nationalization.",
+   "quotes": [
+    "大将軍神社 - 牛馬の神様として信仰され、春の大祭時には多数の参拝者が集まる。",
+    "1915年（大正4年）10月30日：大湯鉄道の大分市駅（大分駅北東に隣接）- 小野屋駅間の開通に伴い、開業。",
+    "1922年（大正11年）12月1日：大湯鉄道国有化に伴い廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鬼瀬駅は大分県由布市挾間町鬼瀬にあり、九州旅客鉄道久大本線の駅である。1971年以降は無人駅となっている。",
+   "en": "Onigase Station is in a town in Yufu City, Ōita Prefecture, and is a station on the Kyūdai Main Line of JR Kyushu. It has been unstaffed since 1971.",
+   "quotes": [
+    "鬼瀬駅（おにがせえき）は、大分県由布市挾間町鬼瀬にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "1971年（昭和46年）2月10日：荷物扱い廃止。無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大湯鉄道",
+    "reading": null,
+    "term_en": "private railway",
+    "ja": "大湯鉄道は、1915年に大分市駅と小野屋駅の間を開通させた鉄道である。",
+    "en": "The private railway opened the section between a station in Ōita and Onoya Station in 1915.",
+    "quotes": [
+     "1915年（大正4年）10月30日：大湯鉄道の大分市駅（大分駅北東に隣接）- 小野屋駅間の開通に伴い、開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、1987年に九州旅客鉄道が鬼瀬駅を継承した。",
+    "en": "The JNR breakup and privatization led to JR Kyushu taking over Onigase Station in 1987.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により九州旅客鉄道が継承。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鬼瀬駅",
+    101571275
+   ],
+   [
+    "由布市",
+    112228364
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由布市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E5%B8%82",
+    "revision": 112228364,
+    "revision_time": "2026-12-20T14:25:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%B8%83%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 近現代 / 主な出来事"
+    ],
+    "qid": "Q990455",
+    "chars": 1111
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大湯鉄道と大将軍神社の復活運動",
+     "quotes": [
+      "当駅が国有化後に廃止された際には、氏子惣代が鉄道大臣に働きかけるなど復活運動で重要な役割を果たした。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

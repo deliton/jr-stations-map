@@ -2,7 +2,7 @@
  "station_id": "Q871797",
  "name_ja": "上夜久野駅",
  "town": "Q3355306",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -222,5 +222,91 @@
  "kana": {
   "name_ja": "上夜久野駅",
   "kana": "かみやくのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開通と夜久野の歴史",
+   "en": "Railway Opening and Local History",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線支線福知山駅 - 和田山駅間開通時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "上夜久野駅は1911年に鉄道院播但線支線の福知山駅 - 和田山駅間の開通時に開設された。駅の周辺は応仁の乱の合戦があった夜久野高原などに近い。",
+   "en": null,
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線支線福知山駅 - 和田山駅間開通時に開設。客貨取扱開始。",
+    "夜久野高原 - 応仁の乱の合戦があった所。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "上夜久野駅は京都府福知山市夜久野町平野にあり、西日本旅客鉄道山陰本線の駅である。山陰本線京都府側最後の駅で、道の駅農匠の郷やくのの最寄り駅でもある。",
+   "en": "Kami-Yakuno Station is located in Fukuchiyama, Kyoto Prefecture, and is a station on the San'in Main Line operated by JR West. It is the last station on the Kyoto Prefecture side of the San'in Main Line, and it is also the nearest station to a roadside rest area.",
+   "quotes": [
+    "上夜久野駅（かみやくのえき）は、京都府福知山市夜久野町平野にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "山陰本線京都府側最後の駅。道の駅農匠の郷やくのの最寄り駅でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上夜久野駅",
+    111707486
+   ],
+   [
+    "福知山市",
+    112203622
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福知山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%B8%82",
+    "revision": 112203622,
+    "revision_time": "2026-12-18T16:22:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q3355306",
+    "chars": 6071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2024,
+     "quote": "2024年（令和6年）2月：旧駅舎が解体されベンチと雨よけだけの簡易駅舎に置き換えられる。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Kami-Yakuno Station opened in 1911, when the Fukuchiyama Station to Wadayama Station section of the Bantan Line branch line was opened by the Railway Agency. The station area is near the highlands where fighting of the Ōnin War took place."
+   }
+  ]
  }
 }

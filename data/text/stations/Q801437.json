@@ -2,7 +2,7 @@
  "station_id": "Q801437",
  "name_ja": "新横浜駅",
  "town": "Q5359480",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -412,5 +412,72 @@
  "kana": {
   "name_ja": "新横浜駅",
   "kana": "しんよこはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新幹線によって出来た街",
+   "en": "Towns Built by the Shinkansen",
+   "quotes": [
+    "新幹線によって出来た街といえる"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "新幹線開通前の新横浜周辺は横浜市内最大の水田地帯である。1964年に東海道新幹線が開通すると状況は一変した。",
+   "en": "Before the Shinkansen opened, the area around Shin-Yokohama was the largest rice-paddy area in Yokohama City. In 1964, when the Tōkaidō Shinkansen opened, the situation changed completely.",
+   "quotes": [
+    "新幹線が開通する前は横浜市内最大の水田地帯で",
+    "1964年に東海道新幹線が、翌年に環状2号がそれぞれ開通すると状況は一変した"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新横浜駅は神奈川県横浜市港北区にあり、JR東海、JR東日本、横浜市交通局、相模鉄道、東急電鉄の駅である。駅ビルのキュービックプラザ新横浜がある北側にはバスターミナルが整備されている。",
+   "en": "Shin-Yokohama Station is in Kōhoku Ward, Yokohama, Kanagawa Prefecture. It is a station of JR Central, JR East, the Yokohama City Transportation Bureau, Sagami Railway and Tokyu Railways. On the north side, where the station building stands, a bus terminal has been developed.",
+   "quotes": [
+    "新横浜駅（しんよこはまえき）は、神奈川県横浜市港北区にある、東海旅客鉄道（JR東海）・東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）・相模鉄道（相鉄）・東急電鉄の駅。",
+    "駅ビル（キュービックプラザ新横浜）のある北側はバスターミナルが整備され、幹線道路の環状2号線が通る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新横浜駅",
+    111970055
+   ],
+   [
+    "新横浜",
+    112007538
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新横浜",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%A8%AA%E6%B5%9C",
+    "revision": 112007538,
+    "revision_time": "2026-12-03T12:56:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%A8%AA%E6%B5%9C&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q5359480",
+    "chars": 726
+   }
+  ],
+  "dropped": []
  }
 }

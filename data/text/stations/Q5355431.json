@@ -2,7 +2,7 @@
  "station_id": "Q5355431",
  "name_ja": "東園駅",
  "town": "Q596469",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,5 +134,89 @@
  "kana": {
   "name_ja": "東園駅",
   "kana": "ひがしそのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東園駅は旧多良見町・大草集落の東端に位置する駅である。元は信号場として1961年に開設され、列車交換が可能であった。",
+   "en": "Higashisono Station is at the eastern edge of Ōkusa hamlet in the former town. It originally opened in 1961 as a signal station, where trains could pass each other.",
+   "quotes": [
+    "東園駅は旧多良見町・大草集落の東端に位置する。",
+    "元は信号場（昭和36年10月1日開設）だった。信号場時代と、駅昇格後しばらくは、列車交換可能であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東園駅は長崎県諫早市多良見町東園にある、九州旅客鉄道（JR九州）長崎本線（長与支線）の駅である。大草集落には食料品・日用品を扱う商店は現状存在しておらず、山向こうの喜々津まで足を運ぶ必要がある。",
+   "en": "Higashisono Station is in Isahaya, Nagasaki Prefecture. It is a station on the JR Kyushu Nagasaki Main Line's Nagayo branch line. Ōkusa hamlet currently has no shops selling food and daily necessities, so residents must travel to Kikitsu across the mountain.",
+   "quotes": [
+    "東園駅（ひがしそのえき）は、長崎県諫早市多良見町東園にある、九州旅客鉄道（JR九州）長崎本線（長与支線）の駅である。",
+    "集落内には西園団地などの住宅地もあるものの食料品・日用品を扱う商店は現状存在しておらず、山向こうの喜々津まで足を運ぶ必要がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東園駅",
+    110316361
+   ],
+   [
+    "諫早市",
+    112227844
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "諫早市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%AB%AB%E6%97%A9%E5%B8%82",
+    "revision": 112227844,
+    "revision_time": "2026-12-20T13:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%AB%AB%E6%97%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q596469",
+    "chars": 2444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "信号場から駅への昇格と集落の暮らし",
+     "quotes": [
+      "東園駅は旧多良見町・大草集落の東端に位置する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "東園駅は1961年に信号場として開設され、後に駅に昇格した。",
+     "quotes": [
+      "元は信号場（昭和36年10月1日開設）だった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

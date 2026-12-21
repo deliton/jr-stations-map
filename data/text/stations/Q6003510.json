@@ -2,7 +2,7 @@
  "station_id": "Q6003510",
  "name_ja": "伊部駅",
  "town": "Q863741",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -254,5 +254,107 @@
  "kana": {
   "name_ja": "伊部駅",
   "kana": "いんべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "伊部駅の周辺は、山間の小さな平地に町並みが広がる地域である。旧国道沿いには備前焼の店が建ち並ぶ。",
+   "en": "Around Imbe Station, a town spreads across a small flat area in the mountains. Along the former national road, Bizen ware shops line the street.",
+   "quotes": [
+    "町並みが広がるが、山間の小さな平地のためそれほど大きい訳では無い。",
+    "旧国道（山陽道）沿いを中心に備前焼の店が建ち並んでおり、秋になると備前焼まつりが開催される（先述）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "伊部駅は岡山県備前市にあり、JR西日本赤穂線の駅である。駅番号はJR-N11である。駅北側の備前焼伝統産業会館の1階に北口がある。",
+   "en": "Imbe Station is in Bizen, Okayama Prefecture, and is a station on the JR West Akō Line. Its station number is JR-N11. The north exit is on the first floor of the Bizen Ware Traditional Industry Hall, on the north side of the station.",
+   "quotes": [
+    "伊部駅（いんべえき）は、岡山県備前市伊部にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。駅番号はJR-N11。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。同年4月15日、駅北側に備前焼伝統産業会館が開館し、その1階に当駅北口が移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "無人駅とは、1986年11月1日に当駅が無人駅化されたことを指す。",
+    "en": "Unstaffed station refers to the station becoming unstaffed on November 1, 1986.",
+    "quotes": [
+     "1986年（昭和61年）11月1日：無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊部駅",
+    111889302
+   ],
+   [
+    "備前市",
+    112224929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "備前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%B8%82",
+    "revision": 112224929,
+    "revision_time": "2026-12-20T09:33:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%82%99%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q863741",
+    "chars": 414
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "備前焼の町並みと鉄道の歴史",
+     "quotes": [
+      "旧国道（山陽道）沿いを中心に備前焼の店が建ち並んでおり、秋になると備前焼まつりが開催される（先述）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICOCA",
+     "text": "ICOCAは、2018年9月15日のIC専用機導入により当駅で利用可能となった交通系ICカードである。",
+     "quotes": [
+      "2018年（平成30年）9月15日：ICOCA対応IC専用機導入、ICOCAが利用可能となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1987,
+     "quote": "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。同年4月15日、駅北側に備前焼伝統産業会館が開館し、その1階に当駅北口が移転。"
+    }
+   }
+  ]
  }
 }

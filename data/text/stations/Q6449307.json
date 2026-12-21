@@ -2,7 +2,7 @@
  "station_id": "Q6449307",
  "name_ja": "久住駅",
  "town": "Q273798",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,84 @@
  "kana": {
   "name_ja": "久住駅",
   "kana": "くずみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "成田鉄道の駅として開業した久住駅",
+   "en": "Kuzumi Station opened as a station of a railway company",
+   "quotes": [
+    "1902年（明治35年）7月1日：成田鉄道（初代）の駅として開業。旅客・貨物取扱い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "久住駅前は、航空機騒音対策として土地区画整理事業により居住環境の整備を図るべき地区に位置付けられていた。1993年より久住駅前特定土地区画整理事業が行われ、2009年度に事業が終了した。",
+   "en": "The area in front of Kuzumi Station was designated as an area where the living environment should be improved through land readjustment, as a measure against aircraft noise. From 1993, a specific land readjustment project for the area in front of Kuzumi Station was carried out, and the project was completed in fiscal 2009.",
+   "quotes": [
+    "久住駅前は「特定空港周辺航空機騒音対策特別措置法」に基づく「航空機騒音対策基本方針に関する施設整備計画」にて、「土地区画整理事業により居住環境の整備を図るべき地区」として位置付けされており、1993年（平成5年）より「久住駅前特定土地区画整理事業」が行われて、2009年（平成21年）度に事業が終了した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "久住駅は千葉県成田市にあり、東日本旅客鉄道（JR東日本）成田線の駅である。",
+   "en": "Kuzumi Station is in Narita, Chiba Prefecture, and is a station on the JR East Narita Line.",
+   "quotes": [
+    "久住駅（くずみえき）は、千葉県成田市飯岡（いのおか）にある、東日本旅客鉄道（JR東日本）成田線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久住駅",
+    111923923
+   ],
+   [
+    "成田市",
+    112143616
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "成田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%B8%82",
+    "revision": 112143616,
+    "revision_time": "2026-12-14T02:58:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%90%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 前史（古代）",
+     "歴史 / 江戸時代",
+     "歴史 / 成田山信仰",
+     "歴史 / 成田市の誕生と空港建設",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q273798",
+    "chars": 6091
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1980,
+     "quote": "1980年（昭和55年）：現在の駅舎になる。"
+    }
+   }
+  ]
  }
 }

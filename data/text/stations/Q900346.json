@@ -2,7 +2,7 @@
  "station_id": "Q900346",
  "name_ja": "中山口駅",
  "town": "Q1204975",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -123,5 +123,72 @@
  "kana": {
   "name_ja": "中山口駅",
   "kana": "なかやまぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄山陰本線に新設された駅",
+   "en": "Station newly built on the JNR San'in Main Line",
+   "quotes": [
+    "1951年（昭和26年）11月1日：国鉄山陰本線赤碕駅 - 下市駅間に新設。旅客・手荷物・小荷物のみ取扱。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "中山口駅がある大山町は、2005年に名和町・中山町と合併して大山町（3代目）が発足した町である。",
+   "en": "Daisen, the town where Nakayamaguchi Station is located, was formed in 2005 when it merged with Nawa Town and Nakayama, creating the third Daisen.",
+   "quotes": [
+    "2005年（平成17年）3月28日 - 名和町・中山町と合併し、改めて大山町（3代目）が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中山口駅は、鳥取県西伯郡大山町にあるJR西日本山陰本線の駅である。駅の周辺には大山町役場中山支所と田中簡易郵便局がある。",
+   "en": "Nakayamaguchi Station is a JR West San'in Main Line station in Daisen, Tottori Prefecture. Near the station are the Nakayama branch office of Daisen Town Hall and a small local post office.",
+   "quotes": [
+    "中山口駅（なかやまぐちえき）は、鳥取県西伯郡大山町田中にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "大山町役場 中山支所",
+    "田中簡易郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中山口駅",
+    110956772
+   ],
+   [
+    "大山町",
+    112204369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大山町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B1%B1%E7%94%BA",
+    "revision": 112204369,
+    "revision_time": "2026-12-18T17:57:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B1%B1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204975",
+    "chars": 377
+   }
+  ],
+  "dropped": []
  }
 }

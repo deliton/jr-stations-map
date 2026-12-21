@@ -2,7 +2,7 @@
  "station_id": "Q874097",
  "name_ja": "日和田駅",
  "town": "Q264206",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,108 @@
  "kana": {
   "name_ja": "日和田駅",
   "kana": "ひわだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "郡山は明治政府の国費による開発事業の第一号として選ばれた地である。その後、紡績工場が多数進出し、近代化が加速された。",
+   "en": "Kōriyama was selected as the first site of the development project funded by the Meiji government. Afterwards, many spinning mills moved in, and modernization accelerated.",
+   "quotes": [
+    "明治政府の国費による開発事業の第一号として郡山が選ばれた。",
+    "郡山には信州を始めとする各地の資本により紡績工場が多数進出し、鉄道網の拡充とともに近代化が加速された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "日和田駅は福島県郡山市にあり、東日本旅客鉄道（JR東日本）東北本線の駅である。ICカード「Suica」の利用が可能となる。",
+   "en": "Hiwada Station is in Kōriyama, Fukushima Prefecture. It is a station on the Tōhoku Main Line operated by JR East. The IC card Suica can be used here.",
+   "quotes": [
+    "日和田駅（ひわだえき）は、福島県郡山市日和田町字小堰（こせき）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2009年（平成21年）3月14日：ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "郡衙",
+    "reading": null,
+    "term_en": "district government office",
+    "ja": "郡の官人（郡司）が政務を執った役所である。",
+    "en": "The office where the district official carried out government affairs.",
+    "quotes": [
+     "ちなみに当時の古代律令制度の下で、郡の官人（郡司）が政務を執った役所のことを郡衙と言うが、「郡山」という現在の地名は、この郡衙が当地に置かれていたことに由来する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日和田駅",
+    109537614
+   ],
+   [
+    "郡山市",
+    112197194
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "郡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112197194,
+    "revision_time": "2026-12-18T07:23:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 現代 / 音楽都市・楽都郡山",
+     "歴史 / 現代 / 郡山市と県庁",
+     "歴史 / 年表（近代・現代）",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q264206",
+    "chars": 3918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "安積開拓と郡山の発展",
+     "quotes": [
+      "これが世に言う「安積開拓」である。",
+      "農業水利として行われた安積疏水と安積開拓により郡山は肥沃な大地に生まれ変わった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "安積疏水",
+     "text": "猪苗代湖から山を越えて疏水を開削し、原野を開発するために整えられた水路である。",
+     "quotes": [
+      "山を越えて猪苗代湖から疏水を開削して原野を開発し"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

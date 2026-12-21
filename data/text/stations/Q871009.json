@@ -2,7 +2,7 @@
  "station_id": "Q871009",
  "name_ja": "清洲駅",
  "town": "Q389562",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,5 +205,76 @@
  "kana": {
   "name_ja": "清洲駅",
   "kana": "きよすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道本線の新設開業から始まる駅の歴史",
+   "en": "Station history from the Tōkaidō Main Line opening",
+   "quotes": [
+    "1934年（昭和9年）2月24日：東海道本線の枇杷島駅 - 稲沢駅間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "清洲駅の所在地の稲沢市は、大化の改新の後に尾張国の国府が置かれた地域である。江戸時代には稲葉村と小沢村の2村が脇街道美濃路の稲葉宿を構成していた。",
+   "en": "Inazawa City, where Kiyosu Station is located, was the site of the provincial government office of a former province after the Taika Reform. In the Edo period, two villages, including Kozawa, formed a post town on the Mino Road, a side road.",
+   "quotes": [
+    "大化の改新（645年）の後、尾張国の国府が置かれた。",
+    "江戸時代は、稲葉村と小沢村の2村で脇街道美濃路の稲葉宿を構成していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "清洲駅",
+    111937362
+   ],
+   [
+    "稲沢市",
+    112226553
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "稲沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E6%B2%A2%E5%B8%82",
+    "revision": 112226553,
+    "revision_time": "2026-12-20T11:51:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A8%B2%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q389562",
+    "chars": 593
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "清洲駅は愛知県稲沢市にある東海道本線の駅である。駅の周辺には、アラクス工場や清洲城などがある。",
+     "quotes": [
+      "清洲駅（きよすえき）は、愛知県稲沢市北市場町古三味（ふるざんみ）にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+      "アラクス工場",
+      "清洲城"
+     ]
+    }
+   }
+  ]
  }
 }

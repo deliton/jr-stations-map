@@ -2,7 +2,7 @@
  "station_id": "Q801694",
  "name_ja": "大阪駅",
  "town": "Q1194307",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1132,5 +1132,93 @@
  "kana": {
   "name_ja": "大阪駅",
   "kana": "おおさかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大阪市街の北玄関である梅田",
+   "en": "Umeda, the Northern Gateway to Ōsaka City",
+   "quotes": [
+    "発展の方向が北大阪に転じた第二次世界大戦後、大阪市街の北玄関である梅田は巨大化の一途をたどる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "中世の梅田は下原と呼ばれる低湿地帯であり、泥土を埋め立てて田畑地が拓かれた。1764年には周辺が田畑ばかりの「ドタ」と呼ばれる寂れた土地であった。",
+   "en": "In the medieval period, Umeda was a low-lying marshland called Shimohara, where mud was reclaimed to open rice paddies and fields. In 1764, the surrounding area was a desolate place of only rice paddies and fields, known by a local name.",
+   "quotes": [
+    "中世は下原と呼ばれる低湿地帯で、泥土を埋め立てて田畑地を拓いたことから「埋田」と呼ばれた。",
+    "1764年、曾根崎新地から北へ延びて梅田墓地（現：大深町・梅田貨物駅）へ至る「梅田道」が開かれたが、周辺は田畑ばかりの「ドタ」と呼ばれる寂れた土地だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大阪府大阪市北区梅田にある西日本旅客鉄道（JR西日本）の駅である。現在の駅舎は五代目で、2011年5月4日に大阪ステーションシティと共に開業した。",
+   "en": "A station of JR West in Umeda, Kita Ward, Osaka City, Osaka Prefecture. The current station building is the fifth, and it opened on May 4, 2011, together with a large commercial complex built alongside it.",
+   "quotes": [
+    "大阪駅（おおさかえき）は、大阪府大阪市北区梅田にある、西日本旅客鉄道（JR西日本）の駅。",
+    "5月4日：五代目駅舎と大阪ステーションシティが開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅シンボルフラワー",
+    "reading": null,
+    "term_en": "station symbol flower",
+    "ja": "大阪環状線の各駅に制定されている、駅のシンボルとなる花である。",
+    "en": "A flower designated as the symbol of each station on the Osaka Loop Line.",
+    "quotes": [
+     "次述の乗り入れ路線のうち大阪環状線は、各駅に「駅シンボルフラワー」が制定されており、当駅は「バラ」である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大阪駅",
+    112150753
+   ],
+   [
+    "梅田",
+    112024440
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "梅田",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A2%85%E7%94%B0",
+    "revision": 112024440,
+    "revision_time": "2026-12-04T23:42:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A2%85%E7%94%B0&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1194307",
+    "chars": 1287
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "5月4日：五代目駅舎と大阪ステーションシティが開業。"
+    }
+   }
+  ]
  }
 }

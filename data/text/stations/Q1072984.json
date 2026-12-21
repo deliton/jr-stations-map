@@ -2,7 +2,7 @@
  "station_id": "Q1072984",
  "name_ja": "神戸駅",
  "town": "Q48320",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -589,5 +589,107 @@
  "kana": {
   "name_ja": "神戸駅",
   "kana": "こうべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西国街道の浜側に開業した神戸駅",
+   "en": "Kōbe Station opens on the seaward side of the Saikoku Highway",
+   "quotes": [
+    "1874年には、日本で2番目の鉄道路線である東海道本線（JR神戸線）大阪駅 - 神戸駅間が開通し、西国街道より浜側の兵庫津相生町および兵庫津東川崎町に神戸駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、西国街道の浜側が兵庫津の相生町と東川崎町、山側が坂本村だった。",
+   "en": "Around the station, the seaward side of the Saikoku Highway was Aioi Town and Higashi-Kawasaki Town in a port town, and the mountain side was Sakamoto Village.",
+   "quotes": [
+    "宇治川 - 湊川間は概ね西国街道を境に浜側が兵庫津の相生町と東川崎町、山側が坂本村で、坂本村の南部は1871年から「仲町部」と称して開発されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は1930年築で、近代化遺産に指定されている。東海道本線の終点であり、山陽本線の起点である。",
+   "en": null,
+   "quotes": [
+    "現在の駅舎は1930年築で、近代化遺産に指定されている。",
+    "東京駅から続く東海道本線の終点であり、当駅から福岡県北九州市の門司駅まで続く山陽本線の起点である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "兵庫津",
+    "reading": null,
+    "term_en": "Hyōgo harbor town",
+    "ja": "京・大坂の外港・経由地として古くから栄えた港である。",
+    "en": "A port that flourished early as an outer port and stopover for Kyoto and Osaka.",
+    "quotes": [
+     "和田岬から北へ湊川（旧河道）のあたりにかけて「兵庫津」（ひょうごのつ）と呼ばれる港が広がり、京・大坂の外港・経由地として古くから栄えていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "湊川駅",
+    "reading": null,
+    "term_en": "station on the split site of Kōbe Station",
+    "ja": "神戸駅の敷地を客貨分離により分割し、神戸港駅から線路を延長して設けられた駅である。",
+    "en": "A station created by dividing the Kōbe Station grounds to separate passenger and freight services, with tracks extended from a nearby port station.",
+    "quotes": [
+     "湊川駅自体は神戸駅の敷地を客貨分離により分割し、線路を神戸港駅から延長したもの。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1930,
+   "quote": "1930年（昭和5年）7月1日：駅高架化に先駆け、三代目の現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神戸駅 (兵庫県)",
+    111880037
+   ],
+   [
+    "神戸市",
+    112203842
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82",
+    "revision": 112203842,
+    "revision_time": "2026-12-18T16:51:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 幕末・近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q48320",
+    "chars": 3923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "The present station building, built in 1930, is designated as a modernization heritage site. It is the terminus of the Tōkaidō Main Line and the starting point of the San'yō Main Line."
+   }
+  ]
  }
 }

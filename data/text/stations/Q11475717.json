@@ -249,5 +249,104 @@
  "kana": {
   "name_ja": "岩鼻駅",
   "kana": "いわはなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宇部軽便鉄道の停留場として開設された駅",
+   "en": "Station that began as a light railway stop",
+   "quotes": [
+    "1914年（大正3年）1月9日：宇部軽便鉄道が宇部新川駅 - 藤山駅（後の藤曲駅） - 宇部駅間で開業した際に、停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岩鼻駅がある宇部市は、1921年の市制施行以来、周辺の町村を編入合併して市域を拡大してきた。",
+   "en": "Ube, where Iwahana Station is located, has expanded its area since gaining city status in 1921 by annexing and merging surrounding towns and villages.",
+   "quotes": [
+    "1921年（大正10年）の市制施行以来、宇部市は周辺の町村を編入合併することにより市域を拡大してきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "平成の大合併",
+    "reading": null,
+    "term_en": "Great Heisei Mergers",
+    "ja": "1999年から2000年代前半にかけての市町村合併の動きを指す。",
+    "en": "Refers to the wave of municipal mergers from 1999 into the early 2000s.",
+    "quotes": [
+     "1999年（平成11年）から2000年代前半期を中心とした「平成の大合併」の動きの中においては"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩鼻駅",
+    111323675
+   ],
+   [
+    "宇部市",
+    112225258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇部市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%A8%E5%B8%82",
+    "revision": 112225258,
+    "revision_time": "2026-12-20T10:01:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E9%83%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q468765",
+    "chars": 4305
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "岩鼻駅は山口県宇部市にあり、西日本旅客鉄道（JR西日本）宇部線の駅である。駅周辺には岩鼻公園や厚東川がある。",
+     "quotes": [
+      "岩鼻駅（いわはなえき）は、山口県宇部市岩鼻町にある、西日本旅客鉄道（JR西日本）宇部線の駅。",
+      "岩鼻公園",
+      "厚東川"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "昭和の大合併",
+     "text": "1953年から1961年にかけての市町村合併の動きを指す。",
+     "quotes": [
+      "1953年（昭和28年）から1961年（昭和36年）に至る「昭和の大合併」の動きの中においては"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

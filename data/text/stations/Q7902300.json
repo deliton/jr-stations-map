@@ -2,7 +2,7 @@
  "station_id": "Q7902300",
  "name_ja": "宇田郷駅",
  "town": "Q1349028",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,75 @@
  "kana": {
   "name_ja": "宇田郷駅",
   "kana": "うたごうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅は宇田、惣郷と言う2つの地区の中間地点にあり、周囲に人家は無い。",
+   "en": "The station sits midway between two districts, and there are no houses nearby.",
+   "quotes": [
+    "駅は宇田、惣郷と言う2つの地区の中間地点にあり、周囲に人家は無い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宇田郷駅は山口県阿武郡阿武町にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。駅前には日本海が広がり、駅と海に挟まれるように国道191号が通っている。",
+   "en": "Utagō Station is in Abu, Yamaguchi Prefecture, and is a station on the San'in Main Line operated by JR West. The Sea of Japan spreads out in front of the station, and Kokudō 191 runs between the station and the sea.",
+   "quotes": [
+    "宇田郷駅（うたごうえき）は、山口県阿武郡阿武町大字宇田字長浜にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "また駅前には日本海が広がり、駅と海に挟まれるように国道191号が通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇田郷駅",
+    110970112
+   ],
+   [
+    "阿武町",
+    112225524
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿武町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E6%AD%A6%E7%94%BA",
+    "revision": 112225524,
+    "revision_time": "2026-12-20T10:24:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E6%AD%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "出身・ゆかりのある人物 / 歴史上の人物"
+    ],
+    "qid": "Q1349028",
+    "chars": 381
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宇田郷駅の歴史",
+     "quotes": [
+      "宇田郷駅（うたごうえき）は、山口県阿武郡阿武町大字宇田字長浜にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357064",
  "name_ja": "横川駅",
  "town": "Q22131695",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -367,5 +367,113 @@
  "kana": {
   "name_ja": "横川駅",
   "kana": "よこかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は群馬県安中市松井田町横川にあり、東日本旅客鉄道信越本線の群馬県側における終着駅となっている。駅前から碓氷線のバスが軽井沢駅まで運行されている。",
+   "en": "The station is in Annaka, Gunma Prefecture, and is the end-of-line station on the Gunma Prefecture side of the JR East Shin'etsu Main Line. Replacement buses for a former line run from in front of the station to Karuizawa Station.",
+   "quotes": [
+    "横川駅（よこかわえき）は、群馬県安中市松井田町横川にある東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "信越本線の群馬県側における終着駅となっている。",
+    "駅前のバス停から廃止代替バスとしてJRバス関東による碓氷線が軽井沢駅まで運行されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "碓氷関",
+    "reading": null,
+    "term_en": "",
+    "ja": "碓氷関は、中山道の関所で、別名は横川関である。",
+    "en": "The Usui barrier was a checkpoint on the Nakasendo, also known by another name.",
+    "quotes": [
+     "これが東海道の箱根関と並び難所とされた中山道の碓氷関（別名は横川関）であり、現在も駅の北西に関所の東門が移築され残っている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "碓氷線",
+    "reading": null,
+    "term_en": "",
+    "ja": "碓氷線は、鉄道廃止後に軽井沢駅まで運行されるJRバス関東の廃止代替バスである。",
+    "en": "The former line was replaced by a bus service run by a JR group bus operator after the railway was discontinued, running to Karuizawa Station.",
+    "quotes": [
+     "駅前のバス停から廃止代替バスとしてJRバス関東による碓氷線が軽井沢駅まで運行されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "横川駅 (群馬県)",
+    111956457
+   ],
+   [
+    "松井田町横川",
+    108893628
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松井田町横川",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E4%BA%95%E7%94%B0%E7%94%BA%E6%A8%AA%E5%B7%9D",
+    "revision": 108893628,
+    "revision_time": "2026-03-25T09:36:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E4%BA%95%E7%94%B0%E7%94%BA%E6%A8%AA%E5%B7%9D&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q22131695",
+    "chars": 450
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "碓氷峠越えの信越本線の要衝",
+     "quotes": [
+      "当駅構内には補助機関車や乗務員が所属する横川運転区が設置されているなど、信越本線における運行上の要衝となっていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは碓氷峠越えの難所を控えた信越本線の要衝であった。すべての列車が当駅に停車し、補助機関車の連結・切り離しが行われていた。",
+     "quotes": [
+      "そのため当駅ではすべての列車が停車の上、補助機関車の連結・切り離しが行われ、当駅構内には補助機関車や乗務員が所属する横川運転区が設置されているなど、信越本線における運行上の要衝となっていた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "龍駒山",
+     "text": "龍駒山は、碓氷川の右岸（南岸）にある険しい岩山である。",
+     "quotes": [
+      "川の右岸（南岸）は平地がほとんどなく龍駒山という険しい岩山になっている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

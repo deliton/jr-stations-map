@@ -2,7 +2,7 @@
  "station_id": "Q1131146",
  "name_ja": "森ノ宮駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -364,5 +364,98 @@
  "kana": {
   "name_ja": "森ノ宮駅",
   "kana": "もりのみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "森ノ宮駅は1932年に鉄道省城東線の駅として新設開業した。1967年には大阪市営地下鉄4号線の駅が開業し、同駅は鉄道路線が集まる場所となった。",
+   "en": "Morinomiya Station opened in 1932 as a new station on a Railway Ministry line. In 1967 a station on an Osaka municipal subway line opened there, and the station became a place where railway lines converge.",
+   "quotes": [
+    "1932年（昭和7年）4月21日：鉄道省城東線（現在の大阪環状線）の玉造駅 - 猫間信号場（1961年廃止）間に新設開業。旅客および荷物の取り扱いを開始。",
+    "1967年（昭和42年）9月30日：大阪市営地下鉄4号線（現在の中央線）谷町四丁目駅 - 森ノ宮駅間開通により同線の駅が開業。当初は終着駅だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "森ノ宮駅は大阪府大阪市中央区にあり、JR西日本の大阪環状線と、Osaka Metroの中央線・長堀鶴見緑地線が乗り入れている。2022年にみどりの窓口の営業が終了し、みどりの券売機プラスが稼働を開始した。",
+   "en": "Morinomiya Station is in Chūō Ward, Osaka, Osaka Prefecture, where JR West's Osaka Loop Line runs alongside two Osaka Metro lines, the Chuo Line and another Osaka Metro line. In 2022 the staffed ticket office closed and a new ticket machine service began operating.",
+   "quotes": [
+    "大阪府大阪市中央区森ノ宮中央一丁目にある、西日本旅客鉄道（JR西日本）・大阪市高速電気軌道（Osaka Metro）の駅である。",
+    "JR西日本の大阪環状線と、Osaka Metroの中央線・長堀鶴見緑地線の合計2社3路線が乗り入れている。",
+    "9月24日：みどりの窓口の営業を終了。",
+    "9月25日：みどりの券売機プラス稼働開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定都区市内制度",
+    "reading": null,
+    "term_en": "Specific metropolitan area fare system",
+    "ja": "JR西日本の駅は特定都区市内制度における「大阪市内」に属する。",
+    "en": "JR West stations belong to the 'Osaka city area' under the specific metropolitan area fare system.",
+    "quotes": [
+     "JR西日本の駅は特定都区市内制度における「大阪市内」に属する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "2003年11月1日からICカード「ICOCA」の利用が可能となる。",
+    "en": "From November 1, 2003, the IC card ICOCA can be used.",
+    "quotes": [
+     "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "可動式ホーム柵",
+    "reading": null,
+    "term_en": "Movable platform screens",
+    "ja": "長堀鶴見緑地線ホームで可動式ホーム柵の使用を開始した。",
+    "en": "Movable platform screens began to be used on the platform of the Osaka Metro line that serves the station.",
+    "quotes": [
+     "2010年（平成22年）11月8日：長堀鶴見緑地線ホームで可動式ホーム柵の使用を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "森ノ宮駅",
+    111622481
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と戦災、路線の乗り入れ",
+     "quotes": [
+      "1932年（昭和7年）4月21日：鉄道省城東線（現在の大阪環状線）の玉造駅 - 猫間信号場（1961年廃止）間に新設開業。旅客および荷物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2025,
+     "quote": "2025年（令和7年）4月11日：駅のリニューアルと「Osaka Metroの歴史と未来をテーマとしたギャラリー」が完成。"
+    }
+   }
+  ]
  }
 }

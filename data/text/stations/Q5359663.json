@@ -2,7 +2,7 @@
  "station_id": "Q5359663",
  "name_ja": "鶴崎駅",
  "town": "Q199609",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -303,5 +303,91 @@
  "kana": {
   "name_ja": "鶴崎駅",
   "kana": "つるさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・鶴崎市街地の駅",
+   "en": "Station in the former Tsurusaki downtown",
+   "quotes": [
+    "旧・鶴崎市街地に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は旧・鶴崎市街地に位置し、古くから商店街が形成されてきた。1963年の合併までは鶴崎市であった。",
+   "en": "The station area lies in the former Tsurusaki downtown, where a shopping street has formed since long ago. Until the 1963 merger, it was Tsurusaki City.",
+   "quotes": [
+    "旧・鶴崎市街地に位置する。",
+    "周辺部には行政・公共機関の窓口や施設、金融機関や病院、ビジネスホテルなどが立地する他、古くから商店街が形成されている。",
+    "1963年の合併までは鶴崎市であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鶴崎駅は大分県大分市鶴崎にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）日豊本線の駅である。2023年10月1日から九州旅客鉄道本体による直営駅となっている。",
+   "en": "Tsurusaki Station is a station in Tsurusaki, Ōita-shi, Ōita Prefecture, on the Nippō Main Line operated by JR Kyushu and the Japan Freight Railway Company (JR Freight). Since 1 October 2023, it has been a station directly managed by JR Kyushu itself.",
+   "quotes": [
+    "鶴崎駅（つるさきえき）は、大分県大分市鶴崎にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）日豊本線の駅である。",
+    "10月1日：JR九州サービスサポートによる業務委託駅から九州旅客鉄道本体による直営駅へと変更される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "府内",
+    "reading": "ふない",
+    "term_en": "Castle-town centre",
+    "ja": "大友氏の館を中心とする城下町の町の名で、現在の大分市に連なる城下町のはじまりである。",
+    "en": "The name of the castle town centred on a samurai family's residence, the origin of the castle town that continues into present-day Ōita-shi.",
+    "quotes": [
+     "室町時代に入ると、第7代当主大友氏泰は、拠城をわずかに北にずらして大分川河口付近に館を構えた（現在の市の中心部の東側で、顕徳町などにあたる）。これが現在の大分市に連なる城下町のはじまりで、町の名を府内といった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴崎駅",
+    111014404
+   ],
+   [
+    "大分市",
+    112228313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大分市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E5%B8%82",
+    "revision": 112228313,
+    "revision_time": "2026-12-20T14:20:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%88%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代",
+     "歴史 / 市内の主な事件・事故・災害等",
+     "地域 / 歴史施設"
+    ],
+    "qid": "Q199609",
+    "chars": 2697
+   }
+  ],
+  "dropped": []
  }
 }

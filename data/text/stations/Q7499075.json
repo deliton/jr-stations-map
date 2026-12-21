@@ -2,7 +2,7 @@
  "station_id": "Q7499075",
  "name_ja": "宍戸駅",
  "town": "Q845851",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,95 @@
  "kana": {
   "name_ja": "宍戸駅",
   "kana": "ししどえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は茨城県笠間市にあり、水戸線の駅である。駅前にはほとんどが住宅地が広がり、朝夕の通学時間帯はIT未来高校の学生客で賑わう。2019年3月16日から終日無人化されている。",
+   "en": "The station is in Kasama, Ibaraki Prefecture, and is a station on the Mito Line. Most of the area in front of the station is residential, and during morning and evening commuting hours it is busy with students from an IT high school. The station has been unstaffed all day since March 16, 2019.",
+   "quotes": [
+    "宍戸駅（ししどえき）は、茨城県笠間市大田町にある東日本旅客鉄道（JR東日本）水戸線の駅である。",
+    "駅前に若干空き地はあるが、ほとんどが住宅地である。IT未来高校（旧・友部高校）の最寄り駅で、朝夕通学時間帯は学生客で賑わう。",
+    "2019年（平成31年）\n3月16日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "業務委託駅とは、駅の業務を外部の会社に委託している駅のことである。",
+    "en": "An outsourced station is a station whose operations are contracted out to an external company.",
+    "quotes": [
+     "4月1日：業務委託駅となる（水戸線通運株式会社に委託）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宍戸駅",
+    111938280
+   ],
+   [
+    "笠間市",
+    112226489
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "笠間市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E9%96%93%E5%B8%82",
+    "revision": 112226489,
+    "revision_time": "2026-12-20T11:44:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AC%A0%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 合併の経緯",
+     "歴史 / おもな出来事",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q845851",
+    "chars": 2231
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "太田町駅から宍戸駅への改称と宍戸氏の統治",
+     "quotes": [
+      "当初は西茨城郡太田町村にあったため太田町駅（おおたまちえき）と命名されたが、開業4か月後に宍戸町が発足したため、駅名も宍戸駅に改称された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、平安時代末期から宍戸氏が15代380年にわたって統治した宍戸荘の地である。近世には宍戸藩が成立し、後に水戸藩の支藩となった。",
+     "quotes": [
+      "さらに八田知家の四男家政が宍戸氏を称したことで、この地域は宍戸荘とも呼ばれるようになり、以後15代380年にわたって宍戸氏の統治が続いた。",
+      "旧友部町域では秋田実季が入部して宍戸藩が成立し、後に水戸藩の支藩となった。"
+     ]
+    }
+   }
+  ]
  }
 }

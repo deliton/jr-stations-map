@@ -2,7 +2,7 @@
  "station_id": "Q6100380",
  "name_ja": "磐城常葉駅",
  "town": "Q734400",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,7 +125,7 @@
  ],
  "about": {
   "ja": "磐城常葉駅は、福島県田村市にある東日本旅客鉄道（JR東日本）磐越東線の駅である。田村市常葉町（旧田村郡常葉町）には所在しておらず、常葉町の中心へは約4キロの距離がある。",
-  "en": null,
+  "en": "Iwaki-Tokiwa Station is a station on the Ban'etsu East Line operated by JR East, located in Tamura, Fukushima Prefecture. It is not located in the former town area within Tamura, and is about 4 km from the center of that former town.",
   "quotes": [
    "磐城常葉駅（いわきときわえき）は、福島県田村市船引町今泉字田中にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。",
    "「常葉」と名がつくものの、田村市常葉町（旧田村郡常葉町）には所在しておらず、常葉町の中心へは約4キロの距離がある。"
@@ -209,5 +209,91 @@
  "kana": {
   "name_ja": "磐城常葉駅",
   "kana": "いわきときわえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "常葉町の請願と駅の設置",
+   "en": "Town petition for a station",
+   "quotes": [
+    "常葉町の町民は、開業後に鉄道の利便性と重要性に気づき、町から最短距離にある船引町今泉地区に町名を冠した駅の設置を請願した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "磐城常葉駅は、福島県田村市船引町にある東日本旅客鉄道磐越東線の駅である。",
+   "en": "Iwaki-Tokiwa Station is a station on the Ban'etsu East Line operated by JR East, in Tamura, Fukushima Prefecture.",
+   "quotes": [
+    "磐城常葉駅（いわきときわえき）は、福島県田村市船引町今泉字田中にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2012,
+   "quote": "2012年（平成24年）12月6日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐城常葉駅",
+    107910229
+   ],
+   [
+    "田村市",
+    112197224
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田村市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E5%B8%82",
+    "revision": 112197224,
+    "revision_time": "2026-12-18T07:26:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q734400",
+    "chars": 739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "磐城常葉駅の周りは、常葉町の中心から約4キロ離れた船引町今泉地区にある。鉄道敷設計画には反対運動が起きた。",
+     "quotes": [
+      "常葉町の中心へは約4キロの距離がある。",
+      "そこで憲政会を支持する町民は、この鉄道敷設計画は憲政会と対立する立憲政友会の西園寺公望を総理とする政府の計画であるとして反対運動を展開した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "常葉軌道",
+     "text": "常葉町民有志が設立した会社で、常葉町中心部と磐城常葉駅をつなぐ計画を立てた。",
+     "quotes": [
+      "その際に駅敷地を町民の寄付によって提供することを条件とし、1921年（大正10年）に開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

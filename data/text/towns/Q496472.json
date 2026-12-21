@@ -2,7 +2,7 @@
  "town_id": "Q496472",
  "name_ja": "桑名市",
  "name_en": "Kuwana",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,7 +130,7 @@
   {
    "year": 2004,
    "ja": "桑名市が多度町・長島町と合併し、改めて発足する",
-   "en": null,
+   "en": "Kuwana City merges with the towns of Tado and Nagashima and is newly established",
    "quote": "2004年（平成16年）12月6日 - 桑名郡多度町・長島町と合併し、改めて桑名市が発足。",
    "source": "S2"
   }
@@ -142,7 +142,9 @@
    "quotes": [
     "1571年（元亀2年）5月 - 長島一向一揆の際、織田信長の命を受けた大垣城主氏家卜全により、多度大社の本宮並びに摂末社、神宝、古記録、多度大社の神宮寺であった宝雲寺（真言宗）の七十余りに及ぶである堂、塔、伽藍が全て焼きつくされ焼失した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "多度大社の焼失",
+   "title_en": "Burning of a grand shrine"
   },
   {
    "ja": "1753年に薩摩藩が木曽三川の治水工事の御手伝普請を命じられた。",
@@ -150,7 +152,9 @@
    "quotes": [
     "1753年（宝暦3年）‐木曽三川の治水工事のため江戸幕府は外様の薩摩藩に対し御手伝普請を命じ、翌年2月に工事が始まった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "薩摩藩の御手伝普請",
+   "title_en": "Labor levy works for a domain"
   },
   {
    "ja": "1945年に桑名空襲により市街地の約90%が焼失した。",
@@ -158,7 +162,9 @@
    "quotes": [
     "1945年（昭和20年）1月31日、3月11日、5月17日、7月17日、7月24日 - 桑名空襲があり、アメリカ軍のB-29による爆撃を受け、市街地の約90%を焼失。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "桑名空襲による焼失",
+   "title_en": "Burning in the Kuwana air raid"
   },
   {
    "ja": "1959年に伊勢湾台風により多くの人命や家屋が失われた。",
@@ -166,7 +172,9 @@
    "quotes": [
     "1959年（昭和34年）9月26日 - 伊勢湾台風により、多くの人命や家屋が失われ甚大な被害が発生。長島町はほぼ全町が水没し多くの犠牲者を出す。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -192,5 +200,14 @@
    "item": "Kuwana City merges with Tado Town and Nagashima Town and is re-established."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "伊勢湾台風による被害"
+  }
+ ],
+ "retranslated": 1
 }

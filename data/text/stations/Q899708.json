@@ -2,7 +2,7 @@
  "station_id": "Q899708",
  "name_ja": "日詰駅",
  "town": "Q387336",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -265,5 +265,78 @@
  "kana": {
   "name_ja": "日詰駅",
   "kana": "ひづめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "郡山城下の日詰町と奥州街道の宿駅",
+   "en": null,
+   "quotes": [
+    "郡山城下の日詰町を中心に奥州街道（厳密には松前道）の宿駅が設けられ、藩政上の諸役所が置かれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "慶長年間に、郡山城下の日詰町を中心に奥州街道の宿駅が設けられた。定期市中心の商業から次第に街道筋に商店街が形成され、宿場町として栄えた。",
+   "en": "Around 1596–1615, a post station on the old northern highway was set up centered on Hizume Town in Kōriyama castle town. From a commerce centered on regular markets, a shopping street gradually formed along the highway, and the town prospered as a post town.",
+   "quotes": [
+    "慶長（1596年 - 1615年）年間 - 郡山城下の日詰町を中心に奥州街道（厳密には松前道）の宿駅が設けられ、藩政上の諸役所が置かれた。定期市中心の商業から次第に街道筋に商店街が形成され、領内でも屈指の商店街として宿場町が栄えた。",
+    "定期市中心の商業から次第に街道筋に商店街が形成され、領内でも屈指の商店街として宿場町が栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "日詰駅は岩手県紫波郡紫波町にある、東日本旅客鉄道（JR東日本）東北本線の駅である。駅は終日無人化されている。",
+   "en": "Hizume Station is a station on the Tōhoku Main Line, operated by JR East, in Shiwa, Iwate Prefecture. The station is unmanned all day.",
+   "quotes": [
+    "日詰駅（ひづめえき）は、岩手県紫波郡紫波町北日詰字八反田にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "3月16日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日詰駅",
+    109572610
+   ],
+   [
+    "紫波町",
+    112191691
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "紫波町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E6%B3%A2%E7%94%BA",
+    "revision": 112191691,
+    "revision_time": "2026-12-17T20:18:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B4%AB%E6%B3%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q387336",
+    "chars": 1314
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Hizume: A Post Town of Kōriyama Castle Town"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q864253",
  "name_ja": "石倉駅",
  "town": "Q1354319",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -267,5 +267,88 @@
  "kana": {
   "name_ja": "石倉駅",
   "kana": "いしくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鷲ノ木村から独立した石倉村",
+   "en": null,
+   "quotes": [
+    "同年、鷲ノ木村より独立した蛯谷村、石倉村が加わり、更に翌年に落部村も加わり13ヶ所の村を管轄した（1876年頃まで）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "石倉駅は北海道茅部郡森町石倉町にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+   "en": "Ishikura Station is a station on the Hakodate Main Line operated by JR Hokkaido in Ishikura Town, Mori, Hokkaido.",
+   "quotes": [
+    "石倉駅（いしくらえき）は、北海道茅部郡森町石倉町にある北海道旅客鉄道（JR北海道）函館本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1988,
+   "quote": "1988年（昭和63年）11月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石倉駅",
+    111589559
+   ],
+   [
+    "森町 (北海道)",
+    112190400
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "森町 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%BA_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112190400,
+    "revision_time": "2026-12-17T17:12:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A3%AE%E7%94%BA+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史 / 森町大火"
+    ],
+    "qid": "Q1354319",
+    "chars": 3464
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石倉は鷲ノ木村が本村となった1738年に、支村として村落が形成された地域である。1875年には鷲ノ木村より独立した石倉村が加わった。",
+     "quotes": [
+      "1738年 - （元文3年）鷲ノ木村が本村となり、森・蛯谷古丹・棒美・本茅部・石倉を支村して村落が形成されていった。",
+      "同年、鷲ノ木村より独立した蛯谷村、石倉村が加わり、更に翌年に落部村も加わり13ヶ所の村を管轄した（1876年頃まで）。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ishikura Village Splits Off From a Neighboring Village"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7451433",
  "name_ja": "仙崎駅",
  "town": "Q390812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -255,5 +255,89 @@
  "kana": {
   "name_ja": "仙崎駅",
   "kana": "せんざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は仙崎地区の中心部にあたる。長門市は江戸期に捕鯨基地として繁栄した。",
+   "en": "The area around the station is the center of the Senzaki district. Nagato prospered as a whaling base in the Edo period.",
+   "quotes": [
+    "駅周辺は仙崎地区の中心部にあたる。",
+    "江戸期は捕鯨基地として繁栄。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "仙崎駅は山口県長門市仙崎にある、西日本旅客鉄道（JR西日本）山陰本線支線（通称：仙崎線）の駅である。駅周辺は仙崎地区の中心部にあたる。",
+   "en": "Senzaki Station is a station on the San'in Main Line branch, commonly called the Senzaki Line, operated by JR West, in Senzaki, Nagato, Yamaguchi Prefecture. The area around the station is the center of the Senzaki district.",
+   "quotes": [
+    "仙崎駅（せんざきえき）は、山口県長門市仙崎にある、西日本旅客鉄道（JR西日本）山陰本線支線（通称：仙崎線）の駅である。",
+    "駅周辺は仙崎地区の中心部にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仙崎線",
+    "reading": null,
+    "term_en": "Senzaki Line",
+    "ja": "仙崎駅が属する山陰本線支線の通称である。",
+    "en": "The common name of the San'in Main Line branch that includes Senzaki Station.",
+    "quotes": [
+     "西日本旅客鉄道（JR西日本）山陰本線支線（通称：仙崎線）の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "仙崎駅",
+    110996157
+   ],
+   [
+    "長門市",
+    112225307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%96%80%E5%B8%82",
+    "revision": 112225307,
+    "revision_time": "2026-12-20T10:05:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q390812",
+    "chars": 349
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "貨物支線から始まった駅",
+     "quotes": [
+      "鉄道省美禰線の貨物支線として正明市駅（現在の長門市駅） - 当駅間が開通、貨物駅として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

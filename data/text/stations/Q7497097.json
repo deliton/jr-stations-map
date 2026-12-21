@@ -2,7 +2,7 @@
  "station_id": "Q7497097",
  "name_ja": "新飯塚駅",
  "town": "Q328605",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,97 @@
  "kana": {
   "name_ja": "新飯塚駅",
   "kana": "しんいいづかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "周辺は筑豊炭田の中心部である飯塚市にあたる。近代に石炭産業が発展し、多くの炭坑労働者が移住して人口が急増した地域である。",
+   "en": null,
+   "quotes": [
+    "近代に入り、石炭がエネルギー資源としての利用価値を帯びるようになると、石炭発掘が盛んになり、周辺一帯は筑豊炭田と呼ばれ発展し、国の基幹産業となった。",
+    "飯塚市は筑豊地域の中心部となり、全国各地や外地から多くの炭坑労働者が移住し、人口が急増した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新飯塚駅",
+    111761550
+   ],
+   [
+    "飯塚市",
+    112226175
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯塚市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%A1%9A%E5%B8%82",
+    "revision": 112226175,
+    "revision_time": "2026-12-20T11:14:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%A1%9A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代 - 昭和時代",
+     "歴史 / 平成時代以降",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 町勢・市勢の推移",
+     "歴史 / 主な事件・事故・社会問題など"
+    ],
+    "qid": "Q328605",
+    "chars": 2820
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉱と交通拠点として発展した駅",
+     "quotes": [
+      "新飯塚駅（しんいいづかえき）は、福岡県飯塚市立岩にある、九州旅客鉄道（JR九州）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅は九州旅客鉄道の駅で、筑豊本線と後藤寺線の2路線が乗り入れる接続駅である。駅の西口と東側にはロータリーがあり、バス路線が発着する。",
+     "quotes": [
+      "当駅の所属線である筑豊本線と、後藤寺線の2路線が乗り入れ、接続駅となっている。",
+      "駅西側、東側にロータリーがある。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "筑豊本線",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station is Iizuka City, the heart of the Chikuhō coalfield. In the modern era the coal industry grew, many coal miners moved here, and the population increased rapidly."
+   }
+  ]
  }
 }

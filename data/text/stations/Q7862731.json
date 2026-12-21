@@ -2,7 +2,7 @@
  "station_id": "Q7862731",
  "name_ja": "十島駅",
  "town": "Q1204802",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,83 @@
  "kana": {
   "name_ja": "十島駅",
   "kana": "とおしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富士身延鉄道の終着駅として開設",
+   "en": "Opened as the terminus of a former private railway",
+   "quotes": [
+    "8月10日：富士身延鉄道線が芝川駅から延伸、その終着駅として十島停留場が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "十島駅は山梨県南部町にある、東海旅客鉄道（JR東海）身延線の駅である。山梨県内の鉄道駅では最も南に位置する。",
+   "en": "Tōshima Station is a station on the Minobu Line of JR Central in Nanbu, Yamanashi Prefecture. It is the southernmost railway station in Yamanashi Prefecture.",
+   "quotes": [
+    "十島駅（とおしまえき）は、山梨県南巨摩郡南部町十島にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "山梨県内の鉄道駅では最も南に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1994,
+   "quote": "1994年（平成6年）3月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "十島駅",
+    112154793
+   ],
+   [
+    "南部町 (山梨県)",
+    112212533
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南部町 (山梨県)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%83%A8%E7%94%BA_%28%E5%B1%B1%E6%A2%A8%E7%9C%8C%29",
+    "revision": 112212533,
+    "revision_time": "2026-12-19T11:54:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E9%83%A8%E7%94%BA+%28%E5%B1%B1%E6%A2%A8%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代から南部氏統治時代",
+     "歴史 / 穴山・徳川氏統治時代",
+     "歴史 / 明治期から昭和の大合併まで",
+     "歴史 / （旧）南部町時代",
+     "歴史 / （旧）南部町時代 / 合併前後での違い",
+     "歴史 / （旧）南部町時代 / 南部町 (旧) の歴史"
+    ],
+    "qid": "Q1204802",
+    "chars": 2816
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "十島駅の周りは、駅南を流れる富士川を挟んで十島と万沢の集落が向かい合う地域である。",
+     "quotes": [
+      "駅南を富士川がほぼ身延線に沿う形で流れており、駅のある方に十島の、駅とは対岸に万沢の集落が開けている。"
+     ]
+    }
+   }
+  ]
  }
 }

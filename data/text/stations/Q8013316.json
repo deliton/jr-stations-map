@@ -2,7 +2,7 @@
  "station_id": "Q8013316",
  "name_ja": "石神前駅",
  "town": "Q237683",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,86 @@
  "kana": {
   "name_ja": "石神前駅",
   "kana": "いしがみまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は東京都青梅市二俣尾一丁目にあるJR東日本青梅線の駅である。駅番号はJC 65である。",
+   "en": "The station is in Futamatao, Ōme City, Tokyo, and is a station on the Ōme Line operated by JR East. Its station number is JC 65.",
+   "quotes": [
+    "石神前駅（いしがみまええき）は、東京都青梅市二俣尾一丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。駅番号はJC 65。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "楽々園",
+    "reading": null,
+    "term_en": "",
+    "ja": "楽々園は、青梅鉄道が石神社近くに開設した遊園地である。",
+    "en": "It is an amusement park that a local railway company opened near a nearby shrine.",
+    "quotes": [
+     "この一環として、二俣尾開業の際に石神社近くに買収しておいた土地に牡丹の株を植え、売店、食堂、見晴台、あずまや、腰掛などを備えて青梅鉄道楽々園を1921年（大正10年）5月1日に開設した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石神前駅",
+    111969178
+   ],
+   [
+    "青梅市",
+    112223635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青梅市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E5%B8%82",
+    "revision": 112223635,
+    "revision_time": "2026-12-20T07:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A2%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名由来"
+    ],
+    "qid": "Q237683",
+    "chars": 188
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "楽々園の開設と駅名の変遷",
+     "quotes": [
+      "1921年（大正10年）5月1日に開設した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、青梅鉄道が1921年（大正10年）に開設した遊園地「楽々園」の周辺にあたる。",
+     "quotes": [
+      "この一環として、二俣尾開業の際に石神社近くに買収しておいた土地に牡丹の株を植え、売店、食堂、見晴台、あずまや、腰掛などを備えて青梅鉄道楽々園を1921年（大正10年）5月1日に開設した。"
+     ]
+    }
+   }
+  ]
  }
 }

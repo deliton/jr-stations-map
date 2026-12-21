@@ -2,7 +2,7 @@
  "station_id": "Q2584981",
  "name_ja": "紀伊天満駅",
  "town": "Q1346730",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -229,5 +229,101 @@
  "kana": {
   "name_ja": "紀伊天満駅",
   "kana": "きいてんまえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "那智口駅として始まった駅の歴史",
+   "en": "History of the station that began as Nachiguchi Station",
+   "quotes": [
+    "1912年（大正元年）12月4日：新宮鉄道の三輪崎駅から勝浦駅（現在の紀伊勝浦駅）までの開通に伴い、那智口駅（なちぐちえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "紀伊天満駅は和歌山県那智勝浦町にあるJR西日本紀勢本線の駅である。駅は市街地の中にあり、2021年3月13日からICOCAが利用できる。",
+   "en": "Kii-Temma Station is a station on the JR West Kisei Main Line in Nachikatsuura, Wakayama Prefecture. The station is located in the urban area, and ICOCA can be used here from March 13, 2021.",
+   "quotes": [
+    "和歌山県東牟婁郡那智勝浦町大字天満にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "駅は市街地の中にあって周辺には小規模な商店街もある。",
+    "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAはICカードの一つで、紀伊天満駅では2021年3月13日から利用が可能となる。",
+    "en": "ICOCA is one of the IC cards, and it will be usable at Kii-Temma Station from March 13, 2021.",
+    "quotes": [
+     "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊天満駅",
+    109782029
+   ],
+   [
+    "那智勝浦町",
+    112204301
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那智勝浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA",
+    "revision": 112204301,
+    "revision_time": "2026-12-18T17:48:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q1346730",
+    "chars": 764
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1912年に那智口駅として開業して以来、勝浦の市街の北西端で市街地が続く場所である。",
+     "quotes": [
+      "勝浦の市街の北西端、那智に接する辺りに所在。",
+      "1912年（大正元年）12月4日：新宮鉄道の三輪崎駅から勝浦駅（現在の紀伊勝浦駅）までの開通に伴い、那智口駅（なちぐちえき）として開業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "きのくに線",
+     "text": "きのくに線は、紀伊天満駅がある紀勢本線の別名である。",
+     "quotes": [
+      "紀勢本線（きのくに線）の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

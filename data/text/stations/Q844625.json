@@ -2,7 +2,7 @@
  "station_id": "Q844625",
  "name_ja": "瀬戸駅",
  "town": "Q855491",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,86 @@
  "kana": {
   "name_ja": "瀬戸駅",
   "kana": "せとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "瀬戸地区では古代の山城とされる大廻小廻山城跡があるほか、鎌倉時代には東大寺の再建時に使用された瓦が焼かれていた。1914年に物理村が町制施行し赤磐郡瀬戸町となった。",
+   "en": null,
+   "quotes": [
+    "瀬戸地区では古代の山城とされる大廻小廻山城跡があるほか、鎌倉時代に、平安時代末期の治承・寿永の乱（源平合戦）で焼失した奈良・東大寺の再建時に使用された瓦が焼かれており、当時の遺構が発見されている（万富東大寺瓦窯跡）。",
+    "1914年（大正3年） - 4月1日、物理村が町制施行・改称し、赤磐郡瀬戸町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "瀬戸駅は岡山市東区にある西日本旅客鉄道（JR西日本）山陽本線の駅である。当駅は瀬戸地域の中心駅である。",
+   "en": "Seto Station is a station on the San’yō Main Line operated by JR West in Higashi Ward, Okayama. This station is the central station of the Seto area.",
+   "quotes": [
+    "瀬戸駅（せとえき）は、岡山県岡山市東区瀬戸町瀬戸にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "当駅は瀬戸地域の中心駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬戸駅",
+    110773913
+   ],
+   [
+    "東区 (岡山市)",
+    112229768
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229768,
+    "revision_time": "2026-12-20T17:01:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q855491",
+    "chars": 1874
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "赤磐郡瀬戸町から岡山市東区へ",
+     "quotes": [
+      "1914年（大正3年） - 4月1日、物理村が町制施行・改称し、赤磐郡瀬戸町となる。",
+      "2007年（平成19年） - 1月22日、赤磐郡瀬戸町が岡山市に合併。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The Seto area has the ruins of an ancient mountain castle, the Ōmawari-Komawari mountain castle ruins, which are considered to date from ancient times. In the Kamakura period, roof tiles used in the rebuilding of a temple were fired here. In 1914, a village was granted town status and became Seto Town."
+   }
+  ]
  }
 }

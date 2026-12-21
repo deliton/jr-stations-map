@@ -2,7 +2,7 @@
  "station_id": "Q6958682",
  "name_ja": "長門二見駅",
  "town": "Q203308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,91 @@
  "kana": {
   "name_ja": "長門二見駅",
   "kana": "ながとふたみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大正期の山陰本線最後の連結区間",
+   "en": "Last Link on the San'in Main Line Built in the 1910s–1920s",
+   "quotes": [
+    "大正期に山陰本線最後の連結区間として、この地域の鉄道敷設が行われた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "下関市豊北町にある西日本旅客鉄道（JR西日本）山陰本線の駅である。駅前には商店が少しある。",
+   "en": "The station is in Shimonoseki and is a station on the San'in Main Line, operated by JR West. There are a few shops in front of the station.",
+   "quotes": [
+    "長門二見駅（ながとふたみえき）は、山口県下関市豊北町大字神田上字上二見にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "駅前には商店が少しある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "FAZ",
+    "reading": null,
+    "term_en": "FAZ",
+    "ja": "FAZはForeign Access Zoneの略称である。",
+    "en": "FAZ is an abbreviation of Foreign Access Zone.",
+    "quotes": [
+     "下関港がFAZ〔Foreign Access Zone〕輸入促進地域に指定。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長門二見駅",
+    111256275
+   ],
+   [
+    "下関市",
+    112225253
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82",
+    "revision": 112225253,
+    "revision_time": "2026-12-20T10:00:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 戦国時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治から第二次大戦まで",
+     "歴史 / 戦後から昭和後期",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q203308",
+    "chars": 6088
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大正期に山陰本線最後の連結区間として、この地域に鉄道が敷設された。本線は滝部駅と特牛駅を内陸にあるような経路で通り、当駅周辺でほぼ90度方向転換する。",
+     "quotes": [
+      "大正期に山陰本線最後の連結区間として、この地域の鉄道敷設が行われた。",
+      "そのため本線は当駅周辺で、ほぼ90度方向転換する。"
+     ]
+    }
+   }
+  ]
  }
 }

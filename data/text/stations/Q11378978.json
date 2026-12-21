@@ -2,7 +2,7 @@
  "station_id": "Q11378978",
  "name_ja": "伊勢大井駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,85 @@
  "kana": {
   "name_ja": "伊勢大井駅",
   "kana": "いせおおいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省名松線の駅として開設",
+   "en": "Opened as a Meishō Line station under the Railway Ministry",
+   "quotes": [
+    "1938年（昭和13年）1月20日：鉄道省名松線の駅として開設。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1938年の開設当時は、参宮線津駅 - 山田駅間及び名松線各駅を発着する旅客のみ利用可能であった。",
+   "en": "When it opened in 1938, it was open only to passengers travelling to and from Tsu Station and another Sangū Line station on that section, and to and from the stations on the Meishō Line.",
+   "quotes": [
+    "当時は、参宮線津駅 - 山田駅間及び名松線各駅を発着する旅客のみ利用可能であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三重県津市一志町井生にあり、東海旅客鉄道（JR東海）名松線の駅である。駅の周辺には伊勢中川カントリークラブがある。",
+   "en": "It is in Tsu, Mie Prefecture, and is a station on the Meishō Line operated by JR Central. There is a golf course nearby.",
+   "quotes": [
+    "伊勢大井駅（いせおおいえき）は、三重県津市一志町井生（いう）にある、東海旅客鉄道（JR東海）名松線の駅である。",
+    "伊勢中川カントリークラブ"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "津",
+    "reading": null,
+    "term_en": "harbor",
+    "ja": "「津」は船舶の碇泊する所、ふなつき、港の意味である。",
+    "en": "The word means a place where ships anchor, a landing place, or a port.",
+    "quotes": [
+     "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊勢大井駅",
+    110838711
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": []
  }
 }

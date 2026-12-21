@@ -2,7 +2,7 @@
  "town_id": "Q47084",
  "name_ja": "春日市",
  "name_en": "Kasuga",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,7 +91,9 @@
    "quotes": [
     "1938年：春日原競馬場で販売された焼餅による食中毒で15人以上が死亡。原因は亜ヒ酸の誤混入。同年競馬場閉鎖。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2005年3月20日、福岡県西方沖地震が発生し、春日市では震度5強を観測した。",
@@ -99,7 +101,9 @@
    "quotes": [
     "2005年3月20日：午前10時53分、福岡県西方沖地震が発生。春日市では震度5強を観測した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福岡県西方沖地震と春日市",
+   "title_en": "Western Fukuoka Prefecture Earthquake and Kasuga"
   },
   {
    "ja": "弥生時代中期には奴国の中心部が市内にあったといわれ、市北部の須玖地区では奴国にまつわるとされる遺跡が数多く発見されている。",
@@ -107,7 +111,9 @@
    "quotes": [
     "弥生時代中期には奴国の中心部が春日市内にあったといわれ、市北部の須玖（すぐ）地区では奴国にまつわるとされる遺跡が数多く発見されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "須玖地区の奴国遺跡",
+   "title_en": "Ancient state ruins in the Sugu area"
   }
  ],
  "dropped": [
@@ -125,5 +131,14 @@
    "item": "In the middle Yayoi period, the center of an ancient kingdom was said to lie within the city, and many ruins believed to be linked to it were discovered in the Suku district in the north of the city."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "春日原競馬場の焼餅食中毒事件"
+  }
+ ],
+ "retranslated": 1
 }

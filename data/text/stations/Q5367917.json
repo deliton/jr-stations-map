@@ -2,7 +2,7 @@
  "station_id": "Q5367917",
  "name_ja": "鹿島田駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,87 @@
  "kana": {
   "name_ja": "鹿島田駅",
   "kana": "かしまだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鹿島田駅付近には、かつて日立製作所工場まで専用線が伸び、貨物輸送が行われていた。川崎市では昭和前期に、多摩川沿いの南武線沿線に主に工業地が展開した。",
+   "en": "Near Kashimada Station, a private siding once ran to a Hitachi factory, carrying freight. In Kawasaki, in the early-to-mid twentieth century, industrial areas developed mainly along the Nambu Line, beside the river.",
+   "quotes": [
+    "かつて付近にあった日立製作所工場まで専用線が伸び、貨物輸送が行われていた。",
+    "その後昭和前期になると鉄道路線の開業が相次ぎ、私鉄沿線には住宅地が、多摩川沿いの南武線沿線には主に工業地が展開した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鹿島田駅は川崎市幸区にある、JR東日本南武線の駅である。駅舎のコンコースから、駅ビル「EKiST」（エキスト）の3階へ直接つながっている。",
+   "en": "Kashimada Station is a station on the JR East Nambu Line, in Saiwai Ward, Kawasaki. From the concourse of the station building, a direct connection leads to the third floor of the EKiST station mall.",
+   "quotes": [
+    "鹿島田駅（かしまだえき）は、神奈川県川崎市幸区鹿島田一丁目にある、東日本旅客鉄道（JR東日本）南武線の駅である。",
+    "駅舎のコンコースから、駅ビル「EKiST」（エキスト）の3階へ直接つながっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1989,
+   "quote": "1989年（平成元年）3月29日：現在の橋上駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿島田駅",
+    111891529
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鹿島田停留場の開設と駅の変遷",
+     "quotes": [
+      "1927年（昭和2年）3月9日：南武鉄道川崎駅 - 登戸駅間開通時に、鹿島田停留場として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

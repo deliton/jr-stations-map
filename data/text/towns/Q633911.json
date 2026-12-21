@@ -2,7 +2,7 @@
  "town_id": "Q633911",
  "name_ja": "茅ヶ崎市",
  "name_en": "Chigasaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -80,27 +80,33 @@
  "highlights": [
   {
    "ja": "1030年に鶴嶺八幡宮が創建された。鶴嶺八幡宮は関東最古の源氏の氏社である。",
-   "en": null,
+   "en": "In 1030, Tsurumine Yahata Shrine is founded. Tsurumine Yahata Shrine is the oldest Minamoto clan shrine in the Kanto region.",
    "quotes": [
     "長元3年（1030年） - 関東最古の源氏の氏社である鶴嶺八幡宮を創建。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鶴嶺八幡宮の創建",
+   "title_en": "Founding of Tsurumine Yahata Shrine"
   },
   {
    "ja": "1896年に南湖にサナトリウム南湖院が開院した。南湖院は東洋一と謳われた。",
-   "en": null,
+   "en": "In 1896, the Nango Sanatorium opens in Nango. The Nango Sanatorium is hailed as the finest in the East.",
    "quotes": [
     "1896年（明治29年） - 市内南湖に「東洋一」と謳われたサナトリウム南湖院が開院。国木田独歩等多くの著名人が入院した。（1945年閉鎖）"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "南湖院の開院",
+   "title_en": "Opening of Nango Clinic"
   },
   {
    "ja": "1923年に関東大震災が発生し、茅ケ崎駅舎や馬入橋の崩壊を筆頭に多くの建物が全壊した。",
-   "en": null,
+   "en": "In 1923, the Great Kanto Earthquake occurs, and many buildings are totally destroyed, led by the collapse of the Chigasaki Station building and a bridge.",
    "quotes": [
     "1923年（大正12年）9月1日 - 関東大震災発生。茅ケ崎駅舎、馬入橋の崩壊を筆頭に多くの建物が全壊し多大な被害が出る。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1945年7月16日と17日に空襲を受けた。",
@@ -108,7 +114,9 @@
    "quotes": [
     "1945年（昭和20年）7月16日、17日 - 空襲。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "空襲を受ける",
+   "title_en": "Hit by air raid"
   }
  ],
  "dropped": [
@@ -146,5 +154,14 @@
    "item": "In 1923 the Great Kantō Earthquake struck, and many buildings were completely destroyed, led by the collapse of the Chigasaki Station building and a bridge."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "関東大震災による被害"
+  }
+ ],
+ "retranslated": 1
 }

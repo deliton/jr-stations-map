@@ -2,7 +2,7 @@
  "station_id": "Q5627757",
  "name_ja": "豪渓駅",
  "town": "Q873536",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,78 @@
  "kana": {
   "name_ja": "豪渓駅",
   "kana": "ごうけいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅は1925年に終着駅の宍粟駅として開設された。1935年に豪渓駅に改称された。",
+   "en": "This station opened in 1925 as the terminus Shisawa Station. In 1935 it was renamed Gōkei Station.",
+   "quotes": [
+    "1925年（大正14年）2月17日：鉄道省伯備南線（現・伯備線）倉敷駅 - 当駅間開通時に終着駅の宍粟駅（しさわえき）として開設。",
+    "1935年（昭和10年）5月16日：豪渓駅（ごうけいえき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "豪渓駅は岡山県総社市宍粟にある、伯備線の駅である。国道180号沿いにあるが、駅舎はその反対側に面する。",
+   "en": "Gōkei Station is a station on the Hakubi Line in Sōja-shi, Okayama Prefecture. It lies along Kokudō 180, but the station building faces the opposite side.",
+   "quotes": [
+    "豪渓駅（ごうけいえき）は、岡山県総社市宍粟にある、西日本旅客鉄道（JR西日本）伯備線の駅である。",
+    "国道180号沿いにあるが、駅舎はその反対側に面する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豪渓駅",
+    111019330
+   ],
+   [
+    "総社市",
+    112224918
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "総社市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B7%8F%E7%A4%BE%E5%B8%82",
+    "revision": 112224918,
+    "revision_time": "2026-12-20T09:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B7%8F%E7%A4%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 歴史",
+     "歴史 / 沿革 / 総社市（初代）",
+     "歴史 / 沿革 / 総社市（2代）",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q873536",
+    "chars": 1980
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宍粟駅から豪渓駅へ改称",
+     "quotes": [
+      "1935年（昭和10年）5月16日：豪渓駅（ごうけいえき）に改称。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

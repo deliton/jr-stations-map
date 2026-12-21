@@ -2,7 +2,7 @@
  "station_id": "Q5366826",
  "name_ja": "久地駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -189,5 +189,92 @@
  "kana": {
   "name_ja": "久地駅",
   "kana": "くじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南武鉄道の久地梅林停留場として開業",
+   "en": "Opened as Kuji Bairin Teiryūjō of a former railway company",
+   "quotes": [
+    "1927年（昭和2年）8月11日：南武鉄道の久地梅林停留場（くじばいりんていりゅうじょう）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "久地駅は神奈川県川崎市高津区にあり、JR東日本南武線の駅である。駅前を府中街道（神奈川県道・東京都道9号川崎府中線）が通る。",
+   "en": "Kuji Station is in Takatsu Ward, Kawasaki, Kanagawa Prefecture, and is a station on the JR East Nambu Line. A prefectural road that is Route 9 of both Kanagawa and Tokyo prefectures runs past the front of the station.",
+   "quotes": [
+    "久地駅（くじえき）は、神奈川県川崎市高津区久地四丁目にある、東日本旅客鉄道（JR東日本）南武線の駅である。",
+    "府中街道（神奈川県道・東京都道9号川崎府中線）が駅前を通る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "南武線",
+    "reading": null,
+    "term_en": "Nambu Line",
+    "ja": "南武線は、久地駅が属する東日本旅客鉄道の路線である。",
+    "en": "The Nambu Line is the JR East line to which Kuji Station belongs.",
+    "quotes": [
+     "東日本旅客鉄道（JR東日本）南武線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久地駅",
+    111891583
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "久地駅の周辺には、江戸時代に植えられた数百株の梅の木があった。南武鉄道は、この久地梅林を観光名所として旅客を誘致するため駅を開業させた。",
+     "quotes": [
+      "付近に江戸時代に植えられた数百株の梅の木があり、この久地梅林を観光名所として旅客の誘致をしようとしたものであった。"
+     ]
+    }
+   }
+  ]
  }
 }

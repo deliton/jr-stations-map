@@ -2,7 +2,7 @@
  "station_id": "Q1056071",
  "name_ja": "岩見沢駅",
  "town": "Q693264",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -724,5 +724,83 @@
  "kana": {
   "name_ja": "岩見沢駅",
   "kana": "いわみざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝として発展した歴史",
+   "en": "Developed as a Transport Hub",
+   "quotes": [
+    "1961年には岩見沢駅に、函館本線、室蘭本線、幌内線、万字線4本の鉄路をさばく東北以北最大の操車場が完成し、周辺の炭鉱の開発とともに交通の要衝として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "岩見沢駅の周辺は、北海道内で最古の鉄道である幌内鉄道の駅のひとつとして開業した場所である。砂川方面や室蘭方面への延長拠点として発展して来た。",
+   "en": "The area around Iwamizawa Station opened as one of the stations on the oldest railway in Hokkaido. It developed as a base for extensions toward Sunagawa and Muroran.",
+   "quotes": [
+    "北海道内で最古の鉄道である幌内鉄道の駅のひとつとして開業し、砂川方面や室蘭方面への延長拠点として発展して来た。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "岩見沢駅は北海道岩見沢市にある北海道旅客鉄道（JR北海道）の駅である。所属線の函館本線に室蘭本線が乗り入れる。現駅舎は4代目である。",
+   "en": "Iwamizawa Station is a station of JR Hokkaido in Iwamizawa, Hokkaido. The station is on the Hakodate Main Line, and the Muroran Main Line runs into it. The current station building is the fourth.",
+   "quotes": [
+    "岩見沢駅（いわみざわえき）は、北海道岩見沢市有明町にある北海道旅客鉄道（JR北海道）の駅である。",
+    "所属線である函館本線に当駅を終点とする室蘭本線が乗り入れる。",
+    "また、現駅舎（4代目駅舎）は全国初の公募型コンペでデザインを選定し、2009年度グッドデザイン賞大賞を受賞した事でも知られ、2013年からは駅舎ガイドツアーが開催される事もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩見沢駅",
+    112082443
+   ],
+   [
+    "岩見沢市",
+    112163649
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩見沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E8%A6%8B%E6%B2%A2%E5%B8%82",
+    "revision": 112163649,
+    "revision_time": "2026-12-15T15:23:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E8%A6%8B%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q693264",
+    "chars": 3587
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2007,
+     "quote": "6月23日：複合駅舎暫定開業。"
+    }
+   }
+  ]
  }
 }

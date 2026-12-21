@@ -2,7 +2,7 @@
  "station_id": "Q894419",
  "name_ja": "伊那小沢駅",
  "town": "Q1203975",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,78 @@
  "kana": {
   "name_ja": "伊那小沢駅",
   "kana": "いなこざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三信鉄道の延伸時に開設された駅の歩み",
+   "en": "History of a station opened during a railway extension",
+   "quotes": [
+    "1936年（昭和11年）12月30日：三信鉄道小和田 - 満島（現・平岡）間延伸時に開設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある天龍村は1956年に下伊那郡の平岡村と神原村が合併して発足した。平岡ダムや佐久間ダムの完成により変貌を遂げた天竜川のかつての姿を偲んで村名が命名された。",
+   "en": null,
+   "quotes": [
+    "1956年（昭和31年）9月30日 - 下伊那郡平岡村、神原村が新設合併して天龍村が発足。",
+    "平岡ダムや佐久間ダムの完成により変貌を遂げた天竜川のかつての姿を偲んで命名された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊那小沢駅は長野県下伊那郡天龍村にあり、東海旅客鉄道（JR東海）の飯田線が通る駅である。駅構内にあるカンザクラは長野県内で最も早く咲くものとされ、例年信州への春の訪れとして報道されている。",
+   "en": "Ina-Kozawa Station is in Tenryū-mura, Nagano Prefecture, on the Iida Line operated by JR Central. The station grounds have winter-blooming cherry trees, said to flower earliest in Nagano Prefecture, and their blooming is reported every year as the first sign of spring in the region.",
+   "quotes": [
+    "伊那小沢駅（いなこざわえき）は、長野県下伊那郡天龍村平岡にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "当駅構内にあるカンザクラは長野県内で最も早く咲くものとされ、例年信州への春の訪れとして報道されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那小沢駅",
+    111181386
+   ],
+   [
+    "天龍村",
+    112198649
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "天龍村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E6%9D%91",
+    "revision": 112198649,
+    "revision_time": "2026-12-18T09:02:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A9%E9%BE%8D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203975",
+    "chars": 97
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The village of Tenryū, where the station is located, was established in 1956 when Hiraoka Village and another village merged. The village name was chosen to recall the former appearance of the Tenryūgawa, which was transformed by the completion of two dams."
+   }
+  ]
  }
 }

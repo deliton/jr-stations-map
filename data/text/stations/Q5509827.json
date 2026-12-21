@@ -2,7 +2,7 @@
  "station_id": "Q5509827",
  "name_ja": "古津駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,5 +169,95 @@
  "kana": {
   "name_ja": "古津駅",
   "kana": "ふるつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "古津駅の周辺は、かつての中蒲原郡金津村の中心地にあたる。現在は住宅地となっている。",
+   "en": null,
+   "quotes": [
+    "駅周辺は住宅地となっている。駅東側はかつての中蒲原郡金津村の中心地にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1979,
+   "quote": "1979年（昭和54年）4月1日：現駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "古津駅",
+    111466946
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "古津駅の周辺の歴史",
+     "quotes": [
+      "1943年（昭和18年）9月28日：鉄道省（国有鉄道）の古津信号場として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "古津駅は新潟県新潟市秋葉区朝日にある、JR東日本信越本線の駅である。現在の駅舎は1979年4月1日から使用されている。周辺は住宅地である。",
+     "quotes": [
+      "古津駅（ふるつえき）は、新潟県新潟市秋葉区朝日にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+      "駅周辺は住宅地となっている。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Furutsu Station",
+     "intro": "The area around Furutsu Station was once the center of Kanatsu Village in Naka-Kanbara District. Today it is a residential area.",
+     "today": "",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

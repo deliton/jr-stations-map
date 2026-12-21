@@ -2,7 +2,7 @@
  "station_id": "Q4807479",
  "name_ja": "阿蘇駅",
  "town": "Q733681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,5 +201,76 @@
  "kana": {
   "name_ja": "阿蘇駅",
   "kana": "あそえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は、古く『日本書紀』に阿蘇国として記された地域である。阿蘇駅は1918年に坊中駅として開業した。",
+   "en": "The area around the station is the region described in an ancient chronicle as Aso no kuni. Aso Station opened in 1918 as Bōchū Station.",
+   "quotes": [
+    "『日本書紀』に阿蘇国（あそのくに）という国として記される。",
+    "1918年（大正7年）1月25日：鉄道院（後に日本国有鉄道）宮地軽便線の立野 - 宮地間延伸開業に伴い、坊中駅（ぼうちゅうえき）として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "阿蘇駅は熊本県阿蘇市黒川にあり、九州旅客鉄道（JR九州）豊肥本線の駅である。ななつ星 in 九州や特急列車を含む全列車が停車する。",
+   "en": "Aso Station is in Kurokawa, Aso, Kumamoto Prefecture, and is a station on the Hōhi Main Line operated by JR Kyushu. All trains stop there, including the luxury sightseeing train and limited express trains.",
+   "quotes": [
+    "阿蘇駅（あそえき）は、熊本県阿蘇市黒川にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "ななつ星 in 九州や特急列車を含む全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿蘇駅",
+    111047325
+   ],
+   [
+    "阿蘇市",
+    112228054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿蘇市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B8%82",
+    "revision": 112228054,
+    "revision_time": "2026-12-20T14:00:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%98%87%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q733681",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿蘇国から阿蘇市への歩み",
+     "quotes": [
+      "2005年2月11日 - 阿蘇町・一の宮町・波野村が新設合併・市制施行して阿蘇市が誕生する。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

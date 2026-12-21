@@ -2,7 +2,7 @@
  "station_id": "Q1059170",
  "name_ja": "伯耆大山駅",
  "town": "Q320964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -347,5 +347,89 @@
  "kana": {
   "name_ja": "伯耆大山駅",
   "kana": "ほうきだいせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "熊党駅として開業した伯耆大山駅の歴史",
+   "en": "History of Hōki-Daisen Station, Opened as Kumanto Station",
+   "quotes": [
+    "1902年（明治35年）12月1日：官設鉄道の淀江駅 - 米子駅間に熊党駅（くまんとえき）として開業。旅客駅。山陰線の開通より1ケ月遅れての開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある米子市は、1601年に中村一忠が米子城に入城し米子藩とした地である。",
+   "en": "The city where the station is located, Yonago, is the place where a feudal lord entered Yonago Castle in 1601 and made it the seat of the Yonago Domain.",
+   "quotes": [
+    "1601年 - 中村一忠が米子城に入城し米子藩とする。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伯耆大山駅は鳥取県米子市にある西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）の駅である。山陰本線を所属線とし、伯備線を加えた2路線が乗り入れている。",
+   "en": "Hōki-Daisen Station is a station in Yonago, Tottori Prefecture, operated by JR West and JR Freight. Two lines run through it: the San'in Main Line, its home line, and the Hakubi Line.",
+   "quotes": [
+    "伯耆大山駅（ほうきだいせんえき）は、鳥取県米子市にある西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "山陰本線を所属線としており、伯備線を加えた2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伯耆大山駅",
+    112146568
+   ],
+   [
+    "米子市",
+    112204329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米子市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82",
+    "revision": 112204329,
+    "revision_time": "2026-12-18T17:52:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 古代 / 中世",
+     "歴史 / 古代 / 近世",
+     "歴史 / 古代 / 近代",
+     "歴史 / 古代 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q320964",
+    "chars": 3059
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "近江聖人",
+     "text": "中江藤樹が呼ばれた別称である。",
+     "quotes": [
+      "中江藤樹（近江聖人と呼ばれる）は少年期を過ごしたが、加藤家の伊予大洲藩へ移封に伴い米子を去った。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6962163",
  "name_ja": "越前たけふ駅",
  "town": "Q877941",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,115 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "越前一向一揆の惨劇の舞台",
+   "en": "Scene of the Echizen religious uprising massacre",
+   "quotes": [
+    "旧武生市内府中から、五分市町（ごぶいち）、味真野町（あじまの）一帯は、本願寺の寺社が多く分布しており多くの浄土真宗本願寺派の門徒がいた事から越前一向一揆の惨劇の舞台となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅付近は田畑や空き地が広がる地域である。東へ進んだ味真野地区は越前一向一揆の惨劇の舞台となった。",
+   "en": null,
+   "quotes": [
+    "駅付近は田畑や空き地が広がっているが、岩内山と村国山のふもとには集落や用水路がある。",
+    "そこから東へ進むと味真野地区（かつての今立郡味真野村）に至る。",
+    "旧武生市内府中から、五分市町（ごぶいち）、味真野町（あじまの）一帯は、本願寺の寺社が多く分布しており多くの浄土真宗本願寺派の門徒がいた事から越前一向一揆の惨劇の舞台となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "越前たけふ駅は福井県越前市にある西日本旅客鉄道の北陸新幹線の駅である。2024年3月16日の北陸新幹線金沢駅・敦賀駅間の延伸に伴い開業した。",
+   "en": "Echizen-Takefu Station is a Hokuriku Shinkansen station in Echizen, Fukui Prefecture, belonging to JR West. It opened on March 16, 2024, with the extension of the Hokuriku Shinkansen between Kanazawa Station and Tsuruga Station.",
+   "quotes": [
+    "越前たけふ駅（えちぜんたけふえき）は、福井県越前市大屋町にある、西日本旅客鉄道（JR西日本）北陸新幹線の駅。",
+    "そして2024年（令和6年）3月16日、北陸新幹線金沢駅 - 敦賀駅間の延伸に伴い当駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "越前国府",
+    "reading": null,
+    "term_en": "provincial office",
+    "ja": "越前国府は古代の越前国の国府であり、通説では現在の市街地にあったとみられている。",
+    "en": "The provincial office of the former province was the government centre of ancient times, and according to the prevailing view it was located in today's urban area.",
+    "quotes": [
+     "古代の越前国の国府（越前国府）は、現在の市街地にあったとみるのが通説である。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "紙座",
+    "reading": null,
+    "term_en": "paper guild",
+    "ja": "紙座は組合を指す語であり、室町時代に今立地区の大滝村に設けられた。",
+    "en": "A paper guild is a term for an association, and in the Muromachi period one was set up in Ōtaki Village in a local district.",
+    "quotes": [
+     "室町時代には今立地区の大滝村に紙座（組合） が設けられた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "旧谷口家住宅",
+    "reading": null,
+    "term_en": "former family residence",
+    "ja": "旧谷口家住宅は江戸時代後期の農家で、国の重要文化財である。",
+    "en": "The former family residence is a farmhouse from the late Edo period and is a nationally designated Important Cultural Property.",
+    "quotes": [
+     "味真野苑には、江戸時代後期の農家で国の重要文化財である旧谷口家住宅が移されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越前たけふ駅",
+    111701233
+   ],
+   [
+    "越前市",
+    112198274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "越前市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E5%89%8D%E5%B8%82",
+    "revision": 112198274,
+    "revision_time": "2026-12-18T08:35:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%8A%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q877941",
+    "chars": 1172
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station is a district of fields and vacant lots. Further east, the district of Ajimano became the scene of the Echizen Ikkō-ikki massacre."
+   }
+  ]
+ }
 }

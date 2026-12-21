@@ -2,7 +2,7 @@
  "station_id": "Q1042687",
  "name_ja": "桜島駅",
  "town": "Q38277347",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -343,5 +343,87 @@
  "kana": {
   "name_ja": "桜島駅",
   "kana": "さくらじまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "桜島は、天保年間と明治初期に開拓が試みられたが流失した土地である。大阪北港には住友財閥の大規模工場が立つ地域であった。",
+   "en": "Sakurajima is an area where reclamation was attempted in 1830–1844 and in the early Meiji period, but was washed away. Ōsaka's reclamation area was an industrial site where large Sumitomo zaibatsu factories stood.",
+   "quotes": [
+    "天保年間と明治初期の2度、西成郡南新田の下流側に開拓が試みられたがいずれも流失。",
+    "大阪北港には住友財閥の大規模工場が立ち、1920年（大正9年）に北港運河（住友入堀）が竣工。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "桜島駅は、大阪市此花区にある西日本旅客鉄道（JR西日本）桜島線（JRゆめ咲線）の駅である。桜島線の終着駅である。",
+   "en": "Sakurajima Station is a station on the Sakurajima Line (JR Yumesaki Line) of JR West in Konohana Ward, Osaka. It is the terminus of the Sakurajima Line.",
+   "quotes": [
+    "大阪府大阪市此花区桜島一丁目にある、西日本旅客鉄道（JR西日本）桜島線（JRゆめ咲線）の駅。",
+    "桜島線の終着駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "渡船",
+    "reading": null,
+    "term_en": "ferry",
+    "ja": "天保山渡船場は、安治川を渡る大阪市営の渡船である。",
+    "en": "A municipal ferry of Osaka that crosses a river from a ferry landing.",
+    "quotes": [
+     "天保山渡船場 - 安治川を渡る大阪市営の渡船。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桜島駅",
+    110639874
+   ],
+   [
+    "桜島 (大阪市)",
+    109542614
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桜島 (大阪市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E5%B3%B6_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+    "revision": 109542614,
+    "revision_time": "2026-05-17T11:35:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%9C%E5%B3%B6+%28%E5%A4%A7%E9%98%AA%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q38277347",
+    "chars": 794
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大阪港の一大貨物輸送基地",
+     "quotes": [
+      "この頃には,辺りの岸壁や工場などに多くの専用線が張り巡らされ、一大貨物輸送基地となっていった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

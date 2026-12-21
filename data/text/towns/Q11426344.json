@@ -2,7 +2,7 @@
  "town_id": "Q11426344",
  "name_ja": "埴生",
  "name_en": "Habu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -72,7 +72,9 @@
    "quotes": [
     "文献上では埴生荘は承安元年（1171年）、津布田荘は仁治元年（1240年）がそれぞれ初見であり、埴生荘は文安2年（1445年）においても存続していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1600年の検地で埴生村の石高は約1,560石であった。",
@@ -80,7 +82,9 @@
    "quotes": [
     "慶長5年（1600年）の検地における石高は埴生村が約1,560石、津布田村が約785石であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1600年の埴生村の石高",
+   "title_en": "Habu Village rice yield in 1600"
   },
   {
    "ja": "1942年に周防灘台風が襲来し、高潮の被害を受けた。",
@@ -88,7 +92,9 @@
    "quotes": [
     "1942年8月27日には周防灘台風が襲来し、高潮の被害を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1942年の周防灘台風と高潮被害",
+   "title_en": "Bay typhoon storm surge damage in 1942"
   },
   {
    "ja": "1966年5月に埴生干拓で53.5ヘクタールの土地が完成した。",
@@ -96,7 +102,9 @@
    "quotes": [
     "埴生干拓は1954年に「王喜干拓埴生工区」として造成が認められ、1962年に着工、総工費約5億2,000万円をかけて1966年5月に53.5ヘクタールの土地が完成した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1966年の埴生干拓完成",
+   "title_en": "Completion of Habu reclamation in 1966"
   }
  ],
  "dropped": [
@@ -124,5 +132,14 @@
    "item": "Three villages, including Habu, merge to form Ikuta Village."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "埴生荘の初出記録"
+  }
+ ],
+ "retranslated": 1
 }

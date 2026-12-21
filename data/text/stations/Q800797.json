@@ -2,7 +2,7 @@
  "station_id": "Q800797",
  "name_ja": "福山駅",
  "town": "Q661038",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -489,5 +489,102 @@
  "kana": {
   "name_ja": "福山駅",
   "kana": "ふくやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "福山城の三の丸南側に建てられた駅",
+   "en": "Station built on the south side of Fukuyama Castle's third bailey",
+   "quotes": [
+    "福山駅は山陽鉄道の駅として、1891年（明治24年）に福山城の三の丸南側を東西に横断するように建てられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、水野勝成が福山城と城下町を建設した場所である。1891年の山陽鉄道開業後は工業都市へと姿を変えていった。",
+   "en": "The area around the station is where a feudal lord built Fukuyama Castle and its castle town. After a railway company opened its line in 1891, the area transformed into an industrial city.",
+   "quotes": [
+    "勝成は当時干潟であった臨海部の深津郡深津村と野上村に新たな城（福山城）と城下町を建設し、この町を福山と名づけた。",
+    "こうした中、1891年、9月11日に山陽鉄道笠岡-福山間が開業し、同年11月3日には福山-尾道までが開業すると福山町は工業都市へと姿を変えていった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "福山駅は広島県福山市にあり、山陽新幹線と山陽本線、福塩線が乗り入れている。駅のすぐ北側には福山城がある。",
+   "en": "Fukuyama Station is in Fukuyama, Hiroshima Prefecture, and the San'yō Shinkansen, San’yō Main Line and Fukuen Line run through it. Directly north of the station is Fukuyama Castle.",
+   "quotes": [
+    "福山駅（ふくやまえき）は、広島県福山市三之丸町にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）の駅。",
+    "山陽新幹線と、在来線における当駅の所属線である山陽本線、当駅起点の福塩線が乗入れている。",
+    "駅のすぐ北側には福山城があり、ホームからもその姿を眺めることができ、新幹線上りのホームにはフォトスポットがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "福山駅",
+    112193300
+   ],
+   [
+    "福山市",
+    112225081
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%B8%82",
+    "revision": 112225081,
+    "revision_time": "2026-12-20T09:46:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 市制施行後",
+     "歴史 / （旧・福山市）",
+     "歴史 / 年表（現・福山市）",
+     "歴史 / 年表（現・福山市） / 越県合併の模索",
+     "歴史 / 年表（現・福山市） / 越県合併の模索 / 騒動の経緯"
+    ],
+    "qid": "Q661038",
+    "chars": 6163
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "越県合併",
+     "text": "岡山県の県境を越えて福山市へ編入することを指す語である。",
+     "quotes": [
+      "1963年（昭和38年）岡山県笠岡市旧茂平村地区（3.4平方キロ160戸802人）が岡山県より分離、福山市への編入（越県合併）を模索した騒動。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 1974,
+     "quote": "1974年（昭和49年）10月1日：駅舎改築。"
+    }
+   }
+  ]
  }
 }

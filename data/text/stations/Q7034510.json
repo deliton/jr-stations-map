@@ -2,7 +2,7 @@
  "station_id": "Q7034510",
  "name_ja": "新座駅",
  "town": "Q386691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,109 @@
  "kana": {
   "name_ja": "新座駅",
   "kana": "にいざえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業後も駅前の様相がなかった新座駅",
+   "en": "Niiza Station, with no station-front look even after opening",
+   "quotes": [
+    "開業後も2002年（平成14年）に駅南口が再開発されるまでは、駅南側は数人の大地主のブドウ畑・ボウリング場で占められ、全く駅前の様相はなく、北側もロータリーがあったものの駅前までの道は中型車が通るのが限度であり、隣の北朝霞駅との間に工場や倉庫が点在するだけで、利用者数低迷の原因となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新座駅の周りは、2002年に駅南口が再開発されるまで全く駅前の様相がなかった。隣の北朝霞駅との間には工場や倉庫が点在するだけであった。",
+   "en": "Until the south exit was redeveloped in 2002, the area around Niiza Station had no station-front appearance at all. Between it and the neighboring Kita-Asaka Station, there were only scattered factories and warehouses.",
+   "quotes": [
+    "開業後も2002年（平成14年）に駅南口が再開発されるまでは、駅南側は数人の大地主のブドウ畑・ボウリング場で占められ、全く駅前の様相はなく、北側もロータリーがあったものの駅前までの道は中型車が通るのが限度であり、隣の北朝霞駅との間に工場や倉庫が点在するだけで、利用者数低迷の原因となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新座駅は、埼玉県新座市にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
+   "en": "Niiza Station is a station on the Musashino Line of JR East, located in Niiza, Saitama Prefecture.",
+   "quotes": [
+    "新座駅（にいざえき）は、埼玉県新座市野火止5丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "片山七騎",
+    "reading": null,
+    "term_en": "seven Katayama retainers",
+    "ja": "片山七騎は、片山村で中下級家臣の知行となった家臣を指す語である。",
+    "en": "Katayama Shichiki refers to the retainers who received fiefs as mid- and lower-ranking vassals in Katayama Village.",
+    "quotes": [
+     "片山村は「片山七騎」と呼ばれる中下級家臣の知行となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新座駅",
+    111901498
+   ],
+   [
+    "新座市",
+    111600276
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新座市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BA%A7%E5%B8%82",
+    "revision": 111600276,
+    "revision_time": "2026-11-01T09:00:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%BA%A7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始 - 古代",
+     "歴史 / 中世 - 近世",
+     "歴史 / 近代 - 現代"
+    ],
+    "qid": "Q386691",
+    "chars": 1880
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国衛領",
+     "text": "国衛領は、郷として存在した公領を指す語である。",
+     "quotes": [
+      "両郷が国衛領（公領）の郷として存在していたことを示している。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "荘園",
+     "text": "荘園は、私領を指す語として用いられている。",
+     "quotes": [
+      "逆に、荘園（私領）の存在を示す史料は見つかっていない。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

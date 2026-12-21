@@ -2,7 +2,7 @@
  "station_id": "Q7420835",
  "name_ja": "三瀬駅",
  "town": "Q734416",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -296,5 +296,102 @@
  "kana": {
   "name_ja": "三瀬駅",
   "kana": "さんぜえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄陸羽西線の駅として開設",
+   "en": "Opened as a station on the JNR Rikuu West Line",
+   "quotes": [
+    "5月22日：国鉄陸羽西線の駅として、羽前大山 - 当駅間開業と同時に開設。同日豊浦第一小学校で開通祝賀式を実施。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "三瀬駅は1922年5月22日に国鉄陸羽西線の駅として開設された。開設と同日、豊浦第一小学校で開通祝賀式が実施された。1942年11月18日には大規模火災のため、臨時列車が三瀬駅付近まで運行された。",
+   "en": "Sanze Station opened on 22 May 1922 as a station on the JNR Rikuu West Line. On the same day, an opening celebration was held at an elementary school in Toyoura. On 18 November 1942, a major fire led to a special train running as far as near Sanze Station.",
+   "quotes": [
+    "1922年（大正11年）",
+    "5月22日：国鉄陸羽西線の駅として、羽前大山 - 当駅間開業と同時に開設。同日豊浦第一小学校で開通祝賀式を実施。",
+    "1942年（昭和17年）11月18日：大規模火災のため、人員・物資をのせた臨時列車を温海駅・鶴岡駅から三瀬駅付近まで運行する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三瀬駅は山形県鶴岡市三瀬丁にあり、東日本旅客鉄道羽越本線の駅である。現在の駅舎は1981年11月に竣功した新駅舎である。",
+   "en": "Sanze Station is in Tsuruoka, Yamagata Prefecture, and is a station on the Uetsu Main Line operated by JR East. The current station building is a new one, completed in November 1981.",
+   "quotes": [
+    "三瀬駅（さんぜえき）は、山形県鶴岡市三瀬丁（さんぜてい）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "1981年（昭和56年）",
+    "11月：新駅舎（現駅舎）が竣功。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三瀬駅",
+    104872882
+   ],
+   [
+    "鶴岡市",
+    112196985
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鶴岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%B8%82",
+    "revision": 112196985,
+    "revision_time": "2026-12-18T07:01:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B6%B4%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革 / 古代（古墳時代から平安時代まで）",
+     "歴史 / 沿革 / 中世（院政期から室町時代まで）",
+     "歴史 / 沿革 / 近世（安土桃山時代から江戸時代まで）",
+     "歴史 / 沿革 / 近代（明治時代から第二次世界大戦まで）",
+     "歴史 / 沿革 / 現代（終戦から現在まで）",
+     "歴史 / 市域の変遷",
+     "施設・観光・娯楽 / 歴史的建造物 / 寺院・宗教関連施設",
+     "施設・観光・娯楽 / 歴史的建造物 / 文化財",
+     "施設・観光・娯楽 / 歴史的建造物 / 神社",
+     "施設・観光・娯楽 / 歴史的建造物 / 城郭",
+     "施設・観光・娯楽 / 歴史的建造物 / 炭鉱跡"
+    ],
+    "qid": "Q734416",
+    "chars": 3253
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1981,
+     "quote": "11月：新駅舎（現駅舎）が竣功。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "さんぜてい",
+     "en": "Sanzetei"
+    }
+   }
+  ]
  }
 }

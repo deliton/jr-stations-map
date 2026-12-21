@@ -2,7 +2,7 @@
  "station_id": "Q5366557",
  "name_ja": "平間駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -272,5 +272,94 @@
  "kana": {
   "name_ja": "平間駅",
   "kana": "ひらまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "平間駅は神奈川県川崎市中原区にあるJR東日本南武線の駅である。当駅の改札は東口のみである。",
+   "en": "Hirama Station is a station on the Nambu Line operated by JR East, located in Nakahara Ward, Kawasaki, Kanagawa Prefecture. The station's ticket gates are only at the east exit.",
+   "quotes": [
+    "平間駅（ひらまえき）は、神奈川県川崎市中原区田尻町にある、東日本旅客鉄道（JR東日本）南武線の駅である。駅番号はJN 05。",
+    "当駅の改札は東口のみであり、駅西側の利用者は主に駅北側にある神奈川県道111号大田神奈川線が通る平間駅前踏切を利用することになる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "踏切遮断時間",
+    "reading": null,
+    "term_en": "level crossing closure time",
+    "ja": "踏切遮断時間とは、踏切が遮断されている時間のことである。",
+    "en": "Level crossing closure time refers to the time that a level crossing is closed.",
+    "quotes": [
+     "この踏切は駅に近いこともあって踏切遮断時間が長い開かずの踏切となっていて、踏切道改良促進法に基づき国土交通省が「改良すべき踏切道」に指定している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "平間駅",
+    111891534
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南武線開業と平間駅前踏切",
+     "quotes": [
+      "1927年（昭和2年）3月9日：南武鉄道川崎 - 登戸間開通時に平間停留場として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平間駅の周辺は、古くから多摩川沿いの低地として開けた地域である。1927年に南武鉄道の停留場として開設された。",
+     "quotes": [
+      "1927年（昭和2年）3月9日：南武鉄道川崎 - 登戸間開通時に平間停留場として開設。"
+     ]
+    }
+   }
+  ]
  }
 }

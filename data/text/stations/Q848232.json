@@ -2,7 +2,7 @@
  "station_id": "Q848232",
  "name_ja": "長万部駅",
  "town": "Q1354333",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -459,5 +459,104 @@
  "kana": {
   "name_ja": "長万部駅",
   "kana": "おしゃまんべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の町として栄えた長万部",
+   "en": null,
+   "quotes": [
+    "往年は長万部機関区（→長万部運転所）をはじめとした鉄道関係施設が設けられた一大拠点、いわゆる鉄道の町であり"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "長万部は、交通の要衝として重視されてきた町である。駅の周りは往年、長万部機関区をはじめとした鉄道関係施設が設けられた一大拠点であった。",
+   "en": "Oshamambe is a town that has long been valued as a key transport hub. In its heyday, the area around the station was a major base with railway facilities, including the Oshamambe Engine Depot.",
+   "quotes": [
+    "渡島半島の地峡部に位置する長万部は日本海側と太平洋側を往来する交通の要衝として重視されている。",
+    "往年は長万部機関区（→長万部運転所）をはじめとした鉄道関係施設が設けられた一大拠点、いわゆる鉄道の町であり"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は長万部町にあり、函館本線と室蘭本線の2路線が乗り入れる。特急「北斗」が11往復運行され、新函館北斗駅で北海道新幹線に接続する。",
+   "en": "The station is in Oshamambe, and two lines, the Hakodate Main Line and the Muroran Main Line, run through it. A limited express service runs 11 round trips and connects with the Hokkaido Shinkansen at Shin-Hakodate-Hokuto Station.",
+   "quotes": [
+    "長万部町の代表駅で、函館本線を所属線とし、当駅を起点とする室蘭本線を加えた2路線が乗り入れている。",
+    "特急「北斗」が11往復運行されていて（最短で札幌駅から2時間7分、新函館北斗駅まで1時間8分、函館駅まで1時間22分）、新函館北斗駅で北海道新幹線（新青森・東京方面）に接続する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "長万部機関区",
+    "reading": null,
+    "term_en": "Oshamambe Engine Depot",
+    "ja": "往年、長万部駅周辺に設けられていた鉄道関係施設である。",
+    "en": "A railway facility that was once located around Oshamambe Station.",
+    "quotes": [
+     "往年は長万部機関区（→長万部運転所）をはじめとした鉄道関係施設が設けられた一大拠点、いわゆる鉄道の町であり"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長万部駅",
+    110850436
+   ],
+   [
+    "長万部町",
+    112190403
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長万部町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA",
+    "revision": 112190403,
+    "revision_time": "2026-12-17T17:13:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1354333",
+    "chars": 6025
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "並行在来線",
+     "text": "北海道新幹線の延伸に併せて経営分離・旅客営業廃止となる見込みの函館本線区間である。",
+     "quotes": [
+      "さらに、延伸に併せて並行在来線となる函館本線函館駅 - 当駅間が経営分離・旅客営業廃止、山線区間である当駅 - 小樽駅間が廃線・バス転換となる見込みである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Oshamambe, Thriving as a Railway Town"
+   }
+  ]
  }
 }

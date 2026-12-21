@@ -2,7 +2,7 @@
  "station_id": "Q5368291",
  "name_ja": "稲田堤駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -348,5 +348,64 @@
  "kana": {
   "name_ja": "稲田堤駅",
   "kana": "いなだづつみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2023,
+   "quote": "2023年（令和5年）8月6日：橋上駅舎および自由通路南側の使用を開始。発車メロディを「丘を越えて」に変更。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "稲田堤駅",
+    111891608
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "国鉄分割民営化と南武線の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

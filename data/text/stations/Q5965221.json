@@ -2,7 +2,7 @@
  "station_id": "Q5965221",
  "name_ja": "方谷駅",
  "town": "Q851675",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,90 @@
  "kana": {
   "name_ja": "方谷駅",
   "kana": "ほうこくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "方谷駅は幕末の備中松山藩士で漢学者の山田方谷に由来する人名由来の駅である。当駅付近には以前山田方谷旧居でもあった長瀬塾（開墾屋敷）があった。",
+   "en": "Hōkoku Station is named after a samurai of the Bitchū Matsuyama domain and Confucian scholar of the late Edo period. Near the station there was once a private academy and reclamation estate, which had also been the former home of the same scholar.",
+   "quotes": [
+    "周辺に方谷と言う地名は無く、幕末の備中松山藩士・漢学者で備中聖人と呼ばれた山田方谷に由来した人名由来の駅である。",
+    "当駅付近には以前山田方谷旧居でもあった長瀬塾（開墾屋敷）があり、越後長岡藩士の河井継之助が訪れたことでも知られる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "方谷駅",
+    111019458
+   ],
+   [
+    "高梁市",
+    112224922
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高梁市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A2%81%E5%B8%82",
+    "revision": 112224922,
+    "revision_time": "2026-12-20T09:33:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A2%81%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 明治・大正",
+     "歴史 / 昭和",
+     "歴史 / 平成・令和"
+    ],
+    "qid": "Q851675",
+    "chars": 6064
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "方谷駅の周りの歴史",
+     "quotes": [
+      "方谷駅（ほうこくえき）は、岡山県高梁市中井町西方にある、西日本旅客鉄道（JR西日本）伯備線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "方谷駅は岡山県高梁市中井町西方にあり、伯備線の駅である。駅舎は開設時からのもので、国の登録有形文化財に登録されている。駅周辺は数軒の商店と民家があるのみである。",
+     "quotes": [
+      "駅舎は開設時からのもので、国の登録有形文化財に登録されている。",
+      "中井地区の中心集落から遠く離れた所に立地しており、駅周辺は数軒の商店と民家があるのみ。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "備中聖人",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

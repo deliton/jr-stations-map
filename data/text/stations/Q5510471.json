@@ -2,7 +2,7 @@
  "station_id": "Q5510471",
  "name_ja": "二俣尾駅",
  "town": "Q237683",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,99 @@
  "kana": {
   "name_ja": "二俣尾駅",
   "kana": "ふたまたおえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "東京都青梅市二俣尾四丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。2016年（平成28年）4月1日から終日無人化されている。",
+   "en": "This station is located in Futamatao, Ōme, Tokyo, and is on the Ōme Line operated by JR East. It has been unstaffed all day since April 1, 2016.",
+   "quotes": [
+    "二俣尾駅（ふたまたおえき）は、東京都青梅市二俣尾四丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "2016年（平成28年）4月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "雷電山採掘場",
+    "reading": null,
+    "term_en": "Mountain limestone quarry",
+    "ja": "雷電山採掘場は、浅野セメントの投資により1921年に操業を開始した石灰石の採掘場である。",
+    "en": "This limestone quarry began operating in 1921 with investment from the cement company Asano.",
+    "quotes": [
+     "浅野側の投資により、1921年（大正10年）1月に雷電山採掘場は操業を開始して、ここからの石灰石輸送が青梅鉄道に多額の利益をもたらした。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二俣尾駅",
+    112202085
+   ],
+   [
+    "青梅市",
+    112223635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青梅市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E5%B8%82",
+    "revision": 112223635,
+    "revision_time": "2026-12-20T07:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A2%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名由来"
+    ],
+    "qid": "Q237683",
+    "chars": 188
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "青梅線の開通と石灰石採掘",
+     "quotes": [
+      "青梅鉄道を建設した青梅鉄道（後の青梅電気鉄道）は、1895年（明治28年）に日向和田駅までを開通させ、1914年（大正3年）に日向和田駅を現在地に移転させた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "二俣尾駅の周辺は、青梅鉄道の延伸と石灰石の採掘によって発展した地域である。1920年（大正9年）の開業当初から、雷電山採掘場への石灰石輸送が鉄道の利益をもたらした。",
+     "quotes": [
+      "浅野側の投資により、1921年（大正10年）1月に雷電山採掘場は操業を開始して、ここからの石灰石輸送が青梅鉄道に多額の利益をもたらした。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "青梅鉄道",
+     "text": "青梅鉄道は、青梅線を建設した会社である。",
+     "quotes": [
+      "青梅線を建設した青梅鉄道（後の青梅電気鉄道）は、1895年（明治28年）に日向和田駅までを開通させ、1914年（大正3年）に日向和田駅を現在地に移転させた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

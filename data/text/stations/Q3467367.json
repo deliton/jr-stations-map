@@ -259,5 +259,86 @@
  "kana": {
   "name_ja": "名手駅",
   "kana": "なてえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "名手市場やその紀ノ川対岸の麻生津などはミカンの産地である。その発送を期待できたこともあり、地元は駅設置に期待を寄せていた。",
+   "en": "Nate, Ichiba and other areas, including one across the Kinokawa, are mandarin orange producing areas. Locals were hoping for a station, partly because they expected to be able to ship the fruit.",
+   "quotes": [
+    "名手市場やその紀ノ川対岸の麻生津などはミカンの産地でその発送を期待できたこともあり、地元からは駅設置見送りに失望の声が上がったが、会社は機が熟すのを待つということになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "名手駅は和歌山県紀の川市名手市場にあるJR西日本和歌山線の駅である。",
+   "en": "Nate Station is a station on the Wakayama Line of JR West in Kinokawa, Wakayama Prefecture.",
+   "quotes": [
+    "名手駅（なてえき）は、和歌山県紀の川市名手市場にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀和鉄道",
+    "reading": null,
+    "term_en": "Private railway company",
+    "ja": "紀和鉄道は、和歌山線の大和二見 - 和歌山間を建設した私鉄である。",
+    "en": "A private railway company that built the section of the Wakayama Line between Yamato-Futami and Wakayama.",
+    "quotes": [
+     "和歌山線の大和二見 - 和歌山（後の紀和駅）間は、私鉄の紀和鉄道により建設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "名手駅",
+    108294210
+   ],
+   [
+    "紀の川市",
+    112204242
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "紀の川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B4%80%E3%81%AE%E5%B7%9D%E5%B8%82",
+    "revision": 112204242,
+    "revision_time": "2026-12-18T17:41:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B4%80%E3%81%AE%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "名所・旧跡・観光スポット・祭事・催事 / 歴史遺産・文化財・博物館等"
+    ],
+    "qid": "Q697002",
+    "chars": 805
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅設置をめぐる争議",
+     "quotes": [
+      "こうした争議を経て、1901年（明治34年）10月1日にようやく駅が開設されている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

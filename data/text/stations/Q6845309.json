@@ -2,7 +2,7 @@
  "station_id": "Q6845309",
  "name_ja": "三保三隅駅",
  "town": "Q432055",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,5 +201,77 @@
  "kana": {
   "name_ja": "三保三隅駅",
   "kana": "みほみすみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある三隅町は、2005年10月1日に浜田市へ合併された地域である。",
+   "en": "The town where the station is located was merged into Hamada on October 1, 2005.",
+   "quotes": [
+    "2005年（平成17年）10月1日 - （旧）浜田市・金城町・旭町・弥栄村・三隅町が合併して、（新）浜田市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は西日本旅客鉄道（JR西日本）山陰本線の駅である。特急が一部停車する。",
+   "en": "The station is on the San'in Main Line of JR West. Some limited express trains stop here.",
+   "quotes": [
+    "三保三隅駅（みほみすみえき）は、島根県浜田市三隅町西河内にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "特急が一部停車する他、以前は快速「アクアライナー」が全て停車していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三保三隅駅",
+    110969757
+   ],
+   [
+    "浜田市",
+    112224763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E5%B8%82",
+    "revision": 112224763,
+    "revision_time": "2026-12-20T09:24:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 郵便番号"
+    ],
+    "qid": "Q432055",
+    "chars": 2071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陰本線の終着駅として開設された駅",
+     "quotes": [
+      "当駅間延伸時に終着駅として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

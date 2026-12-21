@@ -2,7 +2,7 @@
  "station_id": "Q5359652",
  "name_ja": "東郷駅",
  "town": "Q819603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -217,5 +217,103 @@
  "kana": {
   "name_ja": "東郷駅",
   "kana": "とうごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宗像大社と東郷村の歴史",
+   "en": "History of the Great Shrine and Tōgō Village",
+   "quotes": [
+    "宗像大社の神領で世界文化遺産の沖ノ島を持つ。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "古代より中国や朝鮮との貿易で繁栄した地域で知られ、宗像大社の神領である。戦国時代には宗像氏貞が蔦ヶ嶽城に城を構え、周辺を他の大名の侵略から護った。",
+   "en": "Known as a region that prospered from trade with China and Korea in ancient times, it is the Jinryō of a great shrine. In the Sengoku period, a local lord built a castle there and protected the area from invasion by other feudal lords.",
+   "quotes": [
+    "古代より中国や朝鮮との貿易で繁栄した地域で知られ、魏志倭人伝の末盧国と比定する歴史研究者もいる。",
+    "戦国時代には宗像大社の大宮司・宗像氏貞が有力な大名として蔦ヶ嶽城（現・城山）に城を構え、遠賀・鞍手を含む全宗像を他の大名（立花道雪や大友氏など）の侵略から護った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東郷駅は福岡県宗像市にあり、九州旅客鉄道鹿児島本線の駅である。2017年の改築で近代的な駅舎となり、南北口双方にエスカレーター（昇り専用）が設置された。",
+   "en": "Tōgō Station is in Munakata, Fukuoka Prefecture, and is a station on the Kagoshima Main Line operated by JR Kyushu. Rebuilt in 2017 as a modern station building, it has escalators (up only) installed at both the north and south gates.",
+   "quotes": [
+    "東郷駅（とうごうえき）は、福岡県宗像市田熊四丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "2017年（平成29年）：宗像大社の世界遺産登録を機に、宗像大社へのバスが発着する北口を宗像大社口に改称して、駅前広場を整備、駅舎を大幅リニューアルしアクリルガラスを多用した近代的な駅舎に生まれ変わった。南北口双方にエスカレーター（昇り専用）も設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JA13",
+    "reading": null,
+    "term_en": "JA13",
+    "ja": "JA13は東郷駅の駅番号である。",
+    "en": "JA13 is the station number of Tōgō Station.",
+    "quotes": [
+     "駅番号はJA13。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1979,
+   "quote": "1979年（昭和54年）11月1日：全面改築し、橋上駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東郷駅",
+    111721060
+   ],
+   [
+    "宗像市",
+    112226245
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宗像市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E5%83%8F%E5%B8%82",
+    "revision": 112226245,
+    "revision_time": "2026-12-20T11:18:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%97%E5%83%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 由来",
+     "歴史 / 旧宗像市長"
+    ],
+    "qid": "Q819603",
+    "chars": 647
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "宗像郡",
+     "text": "宗像郡は、かつて宗像市を含んでいた郡であり、2005年に消滅したと説明されている。",
+     "quotes": [
+      "2005年3月28日 - 宗像郡大島村を編入。これにより、宗像郡は消滅。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8013369",
  "name_ja": "山梨市駅",
  "town": "Q840610",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -303,5 +303,112 @@
  "kana": {
   "name_ja": "山梨市駅",
   "kana": "やまなししえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは古代には山梨郡可美里と呼ばれ、中世には牧荘などの荘園が記録に残る地域である。近代に入り東山梨郡行政の中心地となった。",
+   "en": "In ancient times the area around the station was known by the name of an ancient village, and in medieval times manor estates, including pasture manors, are recorded there. In modern times it became the administrative center of the surrounding district.",
+   "quotes": [
+    "市域に関する最古の文献資料は正倉院宝物の白絁金青袋端書の墨書で、市域にあたる「山梨郡可美里」の日下部某があしぎぬを貢進していたことが記されている。",
+    "中世には牧荘、小原荘、大八幡荘などの荘園が記録に残っている。",
+    "市域には東山梨郡役所が設置され東山梨郡行政の中心地となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "3月2日：橋上駅舎、南北自由通路および北口の一部が供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山梨市駅",
+    111938755
+   ],
+   [
+    "山梨市",
+    112163770
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山梨市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E5%B8%82",
+    "revision": 112163770,
+    "revision_time": "2026-12-15T15:35:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E6%A2%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q840610",
+    "chars": 2835
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日下部駅から山梨市駅への改称と駅舎の変遷",
+     "quotes": [
+      "1903年（明治36年）6月11日：国鉄中央本線 初鹿野駅（現・甲斐大和駅）・甲府駅間開通と同時に日下部駅（くさかべえき）として開業。旅客および貨物の取り扱いを開始。",
+      "1962年（昭和37年）1月15日：山梨市駅（やまなししえき）に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山梨市駅は山梨県山梨市にあるJR東日本中央本線の駅である。橋上駅舎、南北自由通路および北口が供用されており、駅前広場が整備されて山梨市営バスやタクシーが発着する。",
+     "quotes": [
+      "山梨市駅（やまなししえき）は、山梨県山梨市上神内川にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+      "駅前広場が整備され、山梨市営バスやタクシーが発着する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "日下部駅",
+     "text": "山梨市駅が1903年に開業したときの名称である。",
+     "quotes": [
+      "1903年（明治36年）6月11日：国鉄中央本線 初鹿野駅（現・甲斐大和駅）・甲府駅間開通と同時に日下部駅（くさかべえき）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "線路の上に架けられた通路の上に設けられた駅舎である。",
+     "quotes": [
+      "2017年（平成29年）\n2月28日：みどりの窓口の営業を終了。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

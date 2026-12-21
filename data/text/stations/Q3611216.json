@@ -2,7 +2,7 @@
  "station_id": "Q3611216",
  "name_ja": "上道駅",
  "town": "Q855491",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,95 @@
  "kana": {
   "name_ja": "上道駅",
   "kana": "じょうとうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東岡山レークタウン分譲と駅の開業",
+   "en": "Housing lot sales and station opening",
+   "quotes": [
+    "駅南の丘陵地にある東岡山レークタウン分譲が1984年（昭和59年）より始まり、レークタウンを開発した不動産業者出資もあり1986年（昭和61年）に当駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "上道駅の周りは、駅南の丘陵地で東岡山レークタウン分譲が始まったのを機に宅地化が進んだ地域である。国道250号と合わせて交通至便の地となり、岡山市のベッドタウンとして世帯数が急増した。",
+   "en": "The area around Jōtō Station became residential after lot sales began on the hilly land south of the station in a nearby housing development. Together with Kokudō 250, it became a place of excellent transport access, and as a bedroom town for Okayama City, its number of households rose sharply.",
+   "quotes": [
+    "駅南の丘陵地にある東岡山レークタウン分譲が1984年（昭和59年）より始まり、レークタウンを開発した不動産業者出資もあり1986年（昭和61年）に当駅が開業した。",
+    "国道250号線と合わせ交通至便の地として宅地化に拍車が掛かり、岡山市ベッドタウンとしての機能が高まり世帯数が急増し現在に至る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "上道駅は岡山市東区中尾にある、JR西日本山陽本線の駅である。駅番号はJR-S05である。",
+   "en": "Jōtō Station is a station on the JR West San’yō Main Line in Higashi Ward, Okayama City. Its station number is JR-S05.",
+   "quotes": [
+    "上道駅（じょうとうえき）は、岡山県岡山市東区中尾にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅番号はJR-S05。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "会陽",
+    "reading": null,
+    "term_en": "naked festival",
+    "ja": "西大寺では会陽は裸祭りのことである。",
+    "en": null,
+    "quotes": [
+     "西大寺では、戦国時代から現在までおよそ500年続いている会陽（裸祭り）が行われている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上道駅 (岡山県)",
+    111527278
+   ],
+   [
+    "東区 (岡山市)",
+    112229768
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229768,
+    "revision_time": "2026-12-20T17:01:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q855491",
+    "chars": 1874
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "At Saidaiji, Eyō refers to the naked festival."
+   }
+  ]
  }
 }

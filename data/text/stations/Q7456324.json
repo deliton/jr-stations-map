@@ -2,7 +2,7 @@
  "station_id": "Q7456324",
  "name_ja": "瀬田駅",
  "town": "Q1156406",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,76 @@
  "kana": {
   "name_ja": "瀬田駅",
   "kana": "せたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "瀬田村の駅から大林の現在地へ",
+   "en": "From Seta Village station to today's district",
+   "quotes": [
+    "当初は現在地より東の瀬田村大字瀬田にあった。",
+    "瀬田村大字大林の現在地に移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "瀬田駅の周りは、瀬田村大字大林にあたる地域である。瀬田村の一部は1956年に大津町へ対等合併した。",
+   "en": "The area around Seta Station was part of Seta Village. In 1956, part of Seta Village merged with Ozu in a merger of equals.",
+   "quotes": [
+    "瀬田村大字大林の現在地に移転。",
+    "8月1日 - 大津町・陣内村・平真城村・瀬田村（一部）・護川村（一部）・錦野村（一部）が対等合併し、大津町が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "瀬田駅は熊本県大津町にあり、JR九州豊肥本線の駅である。周りは田畑が広がるが、南側にはまとまった集落がある。",
+   "en": "Seta Station is in Ozu, Kumamoto Prefecture, and is a station on the JR Kyushu Hōhi Main Line. Fields spread around it, but there is a cluster of houses to the south.",
+   "quotes": [
+    "瀬田駅（せたえき）は、熊本県菊池郡大津町大字大林にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "田畑が広がるが、南側にはまとまった集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬田駅 (熊本県)",
+    110361948
+   ],
+   [
+    "大津町",
+    112228144
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E7%94%BA",
+    "revision": 112228144,
+    "revision_time": "2026-12-20T14:06:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 沿革（現代）"
+    ],
+    "qid": "Q1156406",
+    "chars": 6038
+   }
+  ],
+  "dropped": []
  }
 }

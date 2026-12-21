@@ -2,7 +2,7 @@
  "station_id": "Q1049427",
  "name_ja": "城陽駅",
  "town": "Q817276",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,94 @@
  "kana": {
   "name_ja": "城陽駅",
   "kana": "じょうようえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "城陽駅の周辺は、1951年に久世郡の村などが合併して城陽町が発足した地域である。1972年に城陽町が市制を施行して城陽市となった。",
+   "en": "The area around Jōyō Station is where several villages merged in 1951 to form Jōyō Town. In 1972, Jōyō Town gained city status and became Jōyō-shi.",
+   "quotes": [
+    "1951年（昭和26年）4月1日 - 久世郡久津川村・富野荘村・寺田村・綴喜郡青谷村が合併して久世郡城陽町が発足。",
+    "1972年（昭和47年）5月3日 - 久世郡城陽町が市制施行して城陽市となる（埼玉県三郷市と同日市制）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1991,
+   "quote": "5月21日：橋上駅舎に改築する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "城陽駅",
+    109494020
+   ],
+   [
+    "城陽市",
+    112203639
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "城陽市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E9%99%BD%E5%B8%82",
+    "revision": 112203639,
+    "revision_time": "2026-12-18T16:25:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9F%8E%E9%99%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q817276",
+    "chars": 120
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "城陽市の沿革と城陽駅",
+     "quotes": [
+      "城陽駅（じょうようえき）は、京都府城陽市寺田林ノ口にある、西日本旅客鉄道（JR西日本）奈良線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "城陽駅は京都府城陽市にあり、西日本旅客鉄道奈良線の駅である。駅周辺には城陽市役所や城陽市立図書館東部コミュニティセンター図書室などがある。",
+     "quotes": [
+      "城陽駅（じょうようえき）は、京都府城陽市寺田林ノ口にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
+      "城陽市役所",
+      "城陽市立図書館東部コミュニティセンター図書室"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、線路の上に架けられた橋の上に設けられた駅舎である。",
+     "quotes": [
+      "1991年（平成3年）",
+      "5月21日：橋上駅舎に改築する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

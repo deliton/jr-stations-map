@@ -2,7 +2,7 @@
  "station_id": "Q2888483",
  "name_ja": "紀伊富田駅",
  "town": "Q1202728",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,115 @@
  "kana": {
   "name_ja": "紀伊富田駅",
   "kana": "きいとんだえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "富田地区の中心地が駅周辺へ移る",
+   "en": "The Tonda District's Center Moves Near the Station",
+   "quotes": [
+    "その結果、後に富田地区の中心地自体が駅周辺である白浜町栄に移ることとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開業時、当時の富田地区の中心地に駅が設けられることになっていたが、住民の反対により少し離れた当地に設置された。その結果、後に富田地区の中心地自体が駅周辺である白浜町栄に移ることとなった。",
+   "en": "When the station opened, it was to be built in the then-center of Tonda district, but because of opposition from residents it was placed a little way off. As a result, the district's center itself later moved to the station area in Shirahama.",
+   "quotes": [
+    "開業時、当時の富田地区の中心地に駅が設けられることになっていたが、住民の反対により少し離れた当地に設置された。",
+    "その結果、後に富田地区の中心地自体が駅周辺である白浜町栄に移ることとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "和歌山県西牟婁郡白浜町栄にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。現在の駅舎は2002年から供用されている。駅前から小規模ながら「さかえ商店街」が延びている。",
+   "en": null,
+   "quotes": [
+    "紀伊富田駅（きいとんだえき）は、和歌山県西牟婁郡白浜町栄にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2002年（平成14年）1月27日：現在の駅舎の供用を開始する。",
+    "駅前から小規模ながら「さかえ商店街」が延びている（名称は「白浜町栄」に由来する）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "さかえ商店街",
+    "reading": null,
+    "term_en": "",
+    "ja": "紀伊富田駅の駅前から小規模ながら延びている商店街で、名称は白浜町栄に由来する。",
+    "en": "A small shopping street extending from the front of Kii-Tonda Station; its name comes from the local area of Shirahama.",
+    "quotes": [
+     "駅前から小規模ながら「さかえ商店街」が延びている（名称は「白浜町栄」に由来する）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "南白浜地区",
+    "reading": null,
+    "term_en": "",
+    "ja": "南富田村が白浜町と合併する際に、他に先んじて合併したため南白浜地区を称した地区である。",
+    "en": "A district that was given its name because a former village merged with Shirahama ahead of the others.",
+    "quotes": [
+     "1955年（昭和30年）3月15日 - 南富田村を編入する（他に先んじて白浜町と合併したため南白浜地区を称し、富田地区の小学校で白浜を称するのは南白浜小学校だけである）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）1月27日：現在の駅舎の供用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊富田駅",
+    111331111
+   ],
+   [
+    "白浜町",
+    112204295
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白浜町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E7%94%BA",
+    "revision": 112204295,
+    "revision_time": "2026-12-18T17:47:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E6%B5%9C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1202728",
+    "chars": 442
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "This station in Shirahama, Wakayama Prefecture, is operated by JR West on the Kisei Main Line (Kinokuni Line). The current station building has been in use since 2002. A small shopping street extends from the front of the station."
+   }
+  ]
+ },
+ "retranslated": 1
 }

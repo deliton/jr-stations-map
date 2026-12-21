@@ -2,7 +2,7 @@
  "station_id": "Q576459",
  "name_ja": "広島駅",
  "town": "Q63442",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -905,5 +905,107 @@
  "kana": {
   "name_ja": "広島駅",
   "kana": "ひろしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "広島駅の立地と開業の歴史",
+   "en": "Location and Opening History of Hiroshima Station",
+   "quotes": [
+    "駅の開業は1894年（明治27年）6月で、開業時点では山陽鉄道の終点だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代の愛宕は、西国街道沿いで広島城下に宿泊できない他国の人が泊まる宿場町だった。広島駅は1894年6月に開業し、開業時点では山陽鉄道の終点だった。",
+   "en": "In the Edo period, Atago was a post town along an old highway, where travelers from other domains who could not stay in the castle town of Hiroshima lodged. Hiroshima Station opened in June 1894, and at the time of its opening it was the terminus of a private railway line.",
+   "quotes": [
+    "江戸時代は西国街道（山陽道）が近くを通り、街道沿いの愛宕（現在の「東区愛宕町」）には宿場町があり、他の国の人は広島城下に宿泊することが出来なかったので、宿泊することが出来る一番近い宿場町だった。",
+    "駅の開業は1894年（明治27年）6月で、開業時点では山陽鉄道の終点だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "広島駅は広島市南区にある西日本旅客鉄道（JR西日本）の駅で、山陽新幹線の全ての営業列車が停車する。南口には2025年3月24日に開業した新駅ビルminamoaがある。",
+   "en": "Hiroshima Station is a station in Minami Ward, Hiroshima, operated by JR West, where all commercial San'yō Shinkansen trains stop. The south exit has a new station building, minamoa, which opened on March 24, 2025.",
+   "quotes": [
+    "広島駅（ひろしまえき）は、広島県広島市南区松原町にある西日本旅客鉄道（JR西日本）の駅。",
+    "山陽新幹線の全ての営業列車が停車し、在来線についても「広島シティネットワーク」の中枢となるターミナル駅である。",
+    "2025年3月24日に、映画館『松竹マルチプレックスシアターズ』（シネマコンプレックス）・ホテル『ホテルグランヴィア広島サウスゲート』などが入居する新駅ビル兼複合商業施設『minamoa』（ミナモア）が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "広島シティネットワーク",
+    "reading": null,
+    "term_en": "Hiroshima City Network",
+    "ja": "広島シティネットワークは、広島都市圏の在来線による地域輸送の範囲を指す語である。",
+    "en": "Hiroshima City Network is a term for the local transport range of conventional lines in the Hiroshima metropolitan area.",
+    "quotes": [
+     "在来線としての役割は広島都市圏（広島シティネットワーク）内の地域輸送（通勤・通学輸送）を主体としている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "広島駅",
+    111801588
+   ],
+   [
+    "南区 (広島市)",
+    112229787
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南区 (広島市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%8C%BA_%28%E5%BA%83%E5%B3%B6%E5%B8%82%29",
+    "revision": 112229787,
+    "revision_time": "2026-12-20T17:03:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E5%8C%BA+%28%E5%BA%83%E5%B3%B6%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "史跡・歴史的建造物"
+    ],
+    "qid": "Q63442",
+    "chars": 405
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "民衆駅",
+     "text": "民衆駅は、三代目の広島駅舎が呼ばれた名称である。",
+     "quotes": [
+      "12月1日：三代目駅舎が落成（当時は広島民衆駅と呼ばれていた）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2025,
+     "quote": "2025年3月24日に、映画館『松竹マルチプレックスシアターズ』（シネマコンプレックス）・ホテル『ホテルグランヴィア広島サウスゲート』などが入居する新駅ビル兼複合商業施設『minamoa』（ミナモア）が開業した。"
+    }
+   }
+  ]
  }
 }

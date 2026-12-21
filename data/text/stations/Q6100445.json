@@ -2,7 +2,7 @@
  "station_id": "Q6100445",
  "name_ja": "岩倉駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,5 +154,87 @@
  "kana": {
   "name_ja": "岩倉駅",
   "kana": "いわくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩倉停留場の開設から始まる駅の歴史",
+   "en": "Station history from Iwakura Stop's opening",
+   "quotes": [
+    "1925年（大正14年）3月26日：宇部鉄道の小郡駅（現・新山口駅） - 本阿知須駅（現・阿知須駅）間延伸に伴い岩倉停留場が開設される（位置は0.1km起点寄り）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岩倉駅がある阿知須は、1947年に吉敷郡阿知須町として分立した地域である。",
+   "en": "Iwakura Station is in Ajisu, an area that was split off as Ajisu Town in 1947.",
+   "quotes": [
+    "岩倉駅（いわくらえき）は、山口県山口市阿知須にある、西日本旅客鉄道（JR西日本）宇部線の駅である。",
+    "1947年（昭和22年）11月23日 - 吉敷郡阿知須町を分立する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩倉駅は、山口県山口市阿知須にある、西日本旅客鉄道（JR西日本）宇部線の駅である。",
+   "en": "Iwakura Station is a station on the Ube Line of JR West, located in Ajisu, Yamaguchi City, Yamaguchi Prefecture.",
+   "quotes": [
+    "岩倉駅（いわくらえき）は、山口県山口市阿知須にある、西日本旅客鉄道（JR西日本）宇部線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "明倫館",
+    "reading": null,
+    "term_en": "",
+    "ja": "明倫館は、長州藩の藩校である。",
+    "en": "This was the domain school of a feudal domain.",
+    "quotes": [
+     "一方、長州藩の藩校である明倫館は藩庁移転の際に私塾山口講堂（後に山口講習堂）を「山口明倫館」と改称（萩明倫館も存置）、旧制山口高などを経て、現在の山口大学へとつながっている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩倉駅 (山口県)",
+    110569625
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": []
  }
 }

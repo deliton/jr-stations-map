@@ -2,7 +2,7 @@
  "town_id": "Q1205369",
  "name_ja": "井川町",
  "name_en": "Ikawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -73,7 +73,9 @@
    "quotes": [
     "鎌倉時代の『吾妻鏡』に「出羽国秋田郡湯河」とあり、これが井川にあたると考えられている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1972年に日本各地から集められた桜200種2,000本が2年がかりで植樹され、日本国花苑が開園した。",
@@ -81,9 +83,19 @@
    "quotes": [
     "1972年（昭和47年）4月 - 日本各地から集められた桜200種2,000本が同月より2年がかりで植樹され、日本国花苑が開園。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "日本国花苑の開園",
+   "title_en": "Opening of the national flower garden"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "『吾妻鏡』の記述と井川"
+  }
+ ]
 }

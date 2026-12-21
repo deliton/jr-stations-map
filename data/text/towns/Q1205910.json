@@ -2,7 +2,7 @@
  "town_id": "Q1205910",
  "name_ja": "横浜町",
  "name_en": "Yokohama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,9 @@
    "quotes": [
     "文治5年（1189年）、南部三郎光行、糠部五郡に封ぜられる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "江戸時代には天然桧や煎りナマコを中心とした海産物の上方貿易により繁栄を迎えた。",
@@ -65,7 +67,9 @@
    "quotes": [
     "江戸時代より天然桧、また煎りナマコを中心とした海産物の上方貿易により繁栄を迎える。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の海産物貿易",
+   "title_en": "Edo-period seafood trade"
   },
   {
    "ja": "1053年に源氏の軍団が乗った船が大嵐に遭った。",
@@ -73,7 +77,9 @@
    "quotes": [
     "1053年（天喜年間）、安倍貞任らの夷征伐の帰り、源氏の軍団が乗った船が大嵐に遭った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "源氏の船と大嵐",
+   "title_en": "Minamoto clan ships and Ōzore"
   },
   {
    "ja": "1763年に桧の伐採が藩の役人に厳しく規制された。",
@@ -81,7 +87,9 @@
    "quotes": [
     "ついに宝暦13年（1763年）、伐採は藩の役人に厳しく規制されることとなった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "桧の伐採規制",
+   "title_en": "Japanese cypress logging restrictions"
   }
  ],
  "dropped": [
@@ -96,5 +104,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "南部光行の封地"
+  }
+ ]
 }

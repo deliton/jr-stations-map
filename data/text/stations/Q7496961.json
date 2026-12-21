@@ -2,7 +2,7 @@
  "station_id": "Q7496961",
  "name_ja": "下切駅",
  "town": "Q853805",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -128,5 +128,85 @@
  "kana": {
   "name_ja": "下切駅",
   "kana": "しもぎりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東山道の宿場と木曽川の渡し場",
+   "en": "Post towns on an ancient highway and Kisogawa ferry crossings",
+   "quotes": [
+    "またこの頃には東山道の宿場として土田宿が成立しており、木曽川の渡し場が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は応仁の乱後に城が築かれた軍事拠点であった。大森城などの城が築かれ、東山道の宿場として土田宿が成立していた。",
+   "en": null,
+   "quotes": [
+    "応仁の乱後には東山道が通う交通の要所であると共に、天然の要害である盆地に位置していることから軍事拠点にもなっていた。",
+    "烏峰城（後の金山城）や大森城をはじめ多くの城がこの時期に築かれている。",
+    "またこの頃には東山道の宿場として土田宿が成立しており、木曽川の渡し場が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下切駅は岐阜県可児市にある、東海旅客鉄道（JR東海）太多線の駅である。2010年3月13日よりICカード「TOICA」の利用が可能となった。",
+   "en": "Shimogiri Station is a station on the Taita Line, operated by JR Central, in Kani, Gifu Prefecture. Since March 13, 2010, the TOICA IC card has been usable at the station.",
+   "quotes": [
+    "下切駅（しもぎりえき）は、岐阜県可児市下切にある、東海旅客鉄道（JR東海）太多線の駅である。",
+    "2010年（平成22年）3月13日：ICカード「TOICA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下切駅",
+    109961527
+   ],
+   [
+    "可児市",
+    112198879
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "可児市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E5%85%90%E5%B8%82",
+    "revision": 112198879,
+    "revision_time": "2026-12-18T09:17:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%AF%E5%85%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 森氏の台頭",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q853805",
+    "chars": 6085
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station was a military base where castles were built after the Ōnin War. Ōmori Castle and other castles were built, and a post town on the ancient highway had been established."
+   }
+  ]
  }
 }

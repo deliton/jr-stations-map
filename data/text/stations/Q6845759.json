@@ -2,7 +2,7 @@
  "station_id": "Q6845759",
  "name_ja": "三河内駅",
  "town": "Q328000",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,5 +162,82 @@
  "kana": {
   "name_ja": "三河内駅",
   "kana": "みかわちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍港都市としての歴史",
+   "en": null,
+   "quotes": [
+    "明治時代に入り、東郷平八郎を乗せた軍艦二隻が調査の為に佐世保を訪れた事から軍港都市としての歴史は幕開けした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "佐世保市は明治時代に軍港都市としての歴史が始まり、旧海軍四軍港の一つとして鎮守府が置かれた。",
+   "en": "Sasebo began its history as a naval port city in the Meiji era, when a naval district headquarters was set up as one of the four former naval ports.",
+   "quotes": [
+    "明治時代に入り、東郷平八郎を乗せた軍艦二隻が調査の為に佐世保を訪れた事から軍港都市としての歴史は幕開けした。",
+    "その後、旧海軍四軍港（横須賀・呉・佐世保・舞鶴）の一つとして鎮守府が置かれ、それ以降は海上防衛の拠点として発展していった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "三河内駅は佐世保市にある九州旅客鉄道（JR九州）佐世保線の駅である。ICカード「SUGOCA」の利用が2024年10月3日から始まっている。",
+   "en": "Mikawachi Station is a station on the Sasebo Line of JR Kyushu (Kyushu Railway Company) in Sasebo City. Use of the IC card SUGOCA has been available since October 3, 2024.",
+   "quotes": [
+    "三河内駅（みかわちえき）は、長崎県佐世保市三川内本町にある、九州旅客鉄道（JR九州）佐世保線の駅である。",
+    "2024年（令和6年）10月3日：ICカード「SUGOCA」の利用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三河内駅",
+    110323344
+   ],
+   [
+    "佐世保市",
+    112227838
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐世保市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82",
+    "revision": 112227838,
+    "revision_time": "2026-12-20T13:44:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷 / 明治",
+     "歴史 / 行政区域の変遷 / 大正",
+     "歴史 / 行政区域の変遷 / 昭和",
+     "歴史 / 行政区域の変遷 / 平成"
+    ],
+    "qid": "Q328000",
+    "chars": 1727
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "A Naval Port City's History"
+   }
+  ]
  }
 }

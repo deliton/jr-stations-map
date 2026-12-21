@@ -2,7 +2,7 @@
  "station_id": "Q6862011",
  "name_ja": "美作土居駅",
  "town": "Q861279",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,5 +190,100 @@
  "kana": {
   "name_ja": "美作土居駅",
   "kana": "みまさかどいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "土居宿と出雲街道の西惣門",
+   "en": "A post town and its west gate on the old Izumo road",
+   "quotes": [
+    "出雲街道土居宿西惣門：慶長年間に江戸幕府により設置された出雲街道美作七駅（土居・勝間田・坪井・久世・勝山・美甘・新庄宿）の1つ土居宿の両端に播磨との国境警備のために造られた惣門のうちの西端の門。明治時代に解体されたが、平成13年に復元された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅の周辺は、慶長年間に江戸幕府により設置された出雲街道美作七駅の1つ土居宿であった。土居宿の両端には播磨との国境警備のために惣門が造られ、西端の門が出雲街道土居宿西惣門である。",
+   "en": "The area around this station was once a post town on the old Izumo road, one of the seven Mimasaka post stations set up by the Edo shogunate in the early 1600s. Town gates were built at both ends of the post town to guard the border with the neighboring province, and the west gate is the western town gate of the old Izumo road post town.",
+   "quotes": [
+    "出雲街道土居宿西惣門：慶長年間に江戸幕府により設置された出雲街道美作七駅（土居・勝間田・坪井・久世・勝山・美甘・新庄宿）の1つ土居宿の両端に播磨との国境警備のために造られた惣門のうちの西端の門。明治時代に解体されたが、平成13年に復元された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は西日本旅客鉄道（JR西日本）姫新線の駅である。駅は岡山県美作市土居にあり、当駅から津山方面は岡山支社管轄となる。",
+   "en": "This station is on the Kishin Line operated by JR West. It is in Mimasaka, Okayama Prefecture, and from here toward Tsuyama it falls under the Okayama Branch.",
+   "quotes": [
+    "美作土居駅（みまさかどいえき）は、岡山県美作市土居にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
+    "当駅から津山方面は岡山支社管轄となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "惣門",
+    "reading": null,
+    "term_en": "town gate",
+    "ja": "土居宿の両端に播磨との国境警備のために造られた門である。",
+    "en": "A gate built at each end of a post town to guard the border with the neighboring province.",
+    "quotes": [
+     "土居宿の両端に播磨との国境警備のために造られた惣門のうちの西端の門。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美作土居駅",
+    110580147
+   ],
+   [
+    "美作市",
+    112224950
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美作市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E4%BD%9C%E5%B8%82",
+    "revision": 112224950,
+    "revision_time": "2026-12-20T09:34:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E4%BD%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 美作倉敷",
+     "歴史 / 美作倉敷 / 沿革",
+     "名所・旧跡・観光スポット・祭事・催事 / 歴史・文化 / 神社・仏閣等",
+     "名所・旧跡・観光スポット・祭事・催事 / 歴史・文化 / 町並み・旧街道",
+     "名所・旧跡・観光スポット・祭事・催事 / 歴史・文化 / 史跡"
+    ],
+    "qid": "Q861279",
+    "chars": 2103
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "",
+     "quotes": [
+      "3月31日：簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

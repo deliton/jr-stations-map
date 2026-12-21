@@ -2,7 +2,7 @@
  "town_id": "Q28686647",
  "name_ja": "大和町 (横浜市)",
  "name_en": "Yamato",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -38,7 +38,9 @@
    "quotes": [
     "1865年(慶応元年)に、川沿いの水田だったところを幕府が借り上げ、イギリス軍に射撃訓練場として貸与した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "幕府による水田の借り上げ",
+   "title_en": "Shogunate leasing of rice paddies"
   },
   {
    "ja": "石川清右衛門が1910年に射撃場跡地の払い下げを受け、工場や住宅を建てて一帯を開発した。",
@@ -46,7 +48,9 @@
    "quotes": [
     "1876年に関内の弁天通に日本初のワイシャツ専門店「大和屋シャツ店」を創業した石川清右衛門は、1910年（明治43年）9月には射撃場跡地の払い下げを受け、工場や自らの住まい、従業員の住宅などを建て、一帯を開発した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "石川清右衛門による射撃場跡地の開発",
+   "title_en": "Former shooting range developed by an individual"
   },
   {
    "ja": "1945年5月29日の横浜大空襲で大和町の工場や住宅などが灰燼に帰した。",
@@ -54,7 +58,9 @@
    "quotes": [
     "1945年5月29日の横浜大空襲では大和町の工場・住宅や弁天通の本店は灰燼に帰した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -81,5 +87,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "横浜大空襲による被害"
+  }
+ ]
 }

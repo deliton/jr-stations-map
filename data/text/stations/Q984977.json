@@ -2,7 +2,7 @@
  "station_id": "Q984977",
  "name_ja": "時又駅",
  "town": "Q841129",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,110 @@
  "kana": {
   "name_ja": "時又駅",
   "kana": "ときまたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電気鉄道の延伸と飯田線の国有化",
+   "en": "Extension of a Former Private Railway and Nationalization of the Iida Line",
+   "quotes": [
+    "1927年（昭和2年）12月26日：伊那電気鉄道天竜峡 - 駄科間延伸時に開設。一般駅。",
+    "1943年（昭和18年）8月1日：伊那電気鉄道が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "時又駅は1927年に伊那電気鉄道の天竜峡 - 駄科間延伸時に開設された駅である。周辺には天竜川があり、天竜舟下りの下船場である時又港が置かれている。",
+   "en": null,
+   "quotes": [
+    "1927年（昭和2年）12月26日：伊那電気鉄道天竜峡 - 駄科間延伸時に開設。一般駅。",
+    "時又港 - 天竜舟下りの下船場"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "時又駅は長野県飯田市にあるJR東海飯田線の駅である。2009年に駅舎が改築された。",
+   "en": "Tokimata Station is a station on the Iida Line, operated by JR Central, in Iida, Nagano Prefecture. The station building was rebuilt in 2009.",
+   "quotes": [
+    "時又駅（ときまたえき）は、長野県飯田市時又にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2009年（平成21年）：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "飯田線",
+    "reading": null,
+    "term_en": "Iida Line",
+    "ja": "飯田線は東海旅客鉄道（JR東海）の路線であり、時又駅はその駅の一つである。",
+    "en": "The Iida Line is a line operated by JR Central, and Tokimata Station is one of its stations.",
+    "quotes": [
+     "時又駅（ときまたえき）は、長野県飯田市時又にある、東海旅客鉄道（JR東海）飯田線の駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "1984年に飯田線南部CTC化に伴い無人駅化された。",
+    "en": "In 1984, the station became unstaffed when the southern section of the Iida Line was converted to centralized traffic control (CTC).",
+    "quotes": [
+     "1984年（昭和59年）2月24日：飯田線南部CTC化に伴い無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "時又駅",
+    104945746
+   ],
+   [
+    "飯田市",
+    112198399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E5%B8%82",
+    "revision": 112198399,
+    "revision_time": "2026-12-18T08:46:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q841129",
+    "chars": 1374
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Tokimata Station opened in 1927 when a former private railway was extended between Tenryūkyō and Dashina. The station is near the Tenryūgawa, and a boat landing, the disembarkation point for Tenryū River boat rides, is located there."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q905721",
  "name_ja": "日高市",
  "name_en": "Hidaka",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,7 +91,9 @@
    "quotes": [
     "716年に設置された武蔵国高麗郡高麗郷の地で、当時の高麗郡大領に任命された、朝鮮半島に存在し高句麗の王族の高麗若光を祭る高麗神社が鎮座する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "高麗神社の鎮座",
+   "title_en": "Koma Shrine enshrined"
   },
   {
    "ja": "江戸時代に高萩地区に日光脇往還の高萩宿が設けられた。",
@@ -99,7 +101,9 @@
    "quotes": [
     "江戸時代には、高萩地区に日光脇往還の高萩宿が設けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1987年に人口が5万人を超えた。",
@@ -107,7 +111,9 @@
    "quotes": [
     "1987年（昭和62年）には人口5万人を超えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "人口5万人超え",
+   "title_en": "Population passes 50,000"
   },
   {
    "ja": "668年に高句麗から来た多くの高句麗人が高麗郡に住み着いた。",
@@ -115,7 +121,9 @@
    "quotes": [
     "高麗郡には668年に高句麗から来た多くの高句麗人が住み着いた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -130,5 +138,18 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "高萩宿の設置"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "高句麗人の定住"
+  }
+ ]
 }

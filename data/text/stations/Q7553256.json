@@ -2,7 +2,7 @@
  "station_id": "Q7553256",
  "name_ja": "袖崎駅",
  "town": "Q858008",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,104 @@
  "kana": {
   "name_ja": "袖崎駅",
   "kana": "そでさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "袖崎駅の開設と市域の変遷",
+   "en": "Opening of Sodesaki Station and Changes to the City's Area",
+   "quotes": [
+    "1912年（明治45年）4月1日：袖崎信号所として開設。",
+    "1954年\n11月1日 - 北村山郡楯岡町、西郷村、大倉村、大久保村、富本村、戸沢村が合併し、村山市発足。\n12月1日 - 袖崎村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "袖崎駅の周辺は、1912年に袖崎信号所として開設された後、1918年に停車場に格上げされ袖崎駅が開業した地域である。1954年には袖崎村が村山市に編入された。",
+   "en": "The area around Sodesaki Station was where Sodesaki Signal Station opened in 1912. In 1918 it was upgraded to a stop, and Sodesaki Station opened. In 1954, Sodesaki Village was merged into Murayama City.",
+   "quotes": [
+    "1912年（明治45年）4月1日：袖崎信号所として開設。",
+    "1918年（大正7年）11月10日：信号所から停車場に格上げし、袖崎駅が開業。",
+    "12月1日 - 袖崎村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "袖崎駅は山形県村山市にあり、東日本旅客鉄道奥羽本線の駅である。駅の周辺には国道13号、村山市役所袖崎地区市民センター、袖崎郵便局がある。",
+   "en": "Sodesaki Station is in Murayama, Yamagata Prefecture, and is a station on the Ōu Main Line of JR East. Around the station are National Route 13, the Sodesaki District Citizens' Center of Murayama City Office, and Sodesaki Post Office.",
+   "quotes": [
+    "袖崎駅（そでさきえき）は、山形県村山市大字土生田（とちうだ）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "国道13号\n村山市役所 袖崎地区市民センター\n袖崎郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信号所",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "袖崎駅は1912年に袖崎信号所として開設された後、1918年に信号所から停車場に格上げされた。",
+    "en": "Sodesaki Station opened as Sodesaki Signal Station in 1912, and in 1918 it was upgraded from a signal station to a stop.",
+    "quotes": [
+     "1912年（明治45年）4月1日：袖崎信号所として開設。",
+     "1918年（大正7年）11月10日：信号所から停車場に格上げし、袖崎駅が開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "1987年に国鉄分割民営化により、袖崎駅は東日本旅客鉄道の駅となった。",
+    "en": "In 1987, with the breakup and privatization of JNR, Sodesaki Station became a station of JR East.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1982,
+   "quote": "1982年（昭和57年）：海上コンテナを改造した駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "袖崎駅",
+    106935012
+   ],
+   [
+    "村山市",
+    112197061
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "村山市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E5%B1%B1%E5%B8%82",
+    "revision": 112197061,
+    "revision_time": "2026-12-18T07:10:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%91%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q858008",
+    "chars": 293
+   }
+  ],
+  "dropped": []
  }
 }

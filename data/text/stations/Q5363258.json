@@ -2,7 +2,7 @@
  "station_id": "Q5363258",
  "name_ja": "多久駅",
  "town": "Q877177",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,5 +216,108 @@
  "kana": {
   "name_ja": "多久駅",
   "kana": "たくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "多久駅は佐賀県多久市にあり、JR九州唐津線の駅である。2020年3月14日から終日無人駅となっている。駅の北側には24時間駐車可能な市営駐車場がある。",
+   "en": "Taku Station is in Taku, Saga Prefecture, and is a station on the Karatsu Line of JR Kyushu. Since March 14, 2020, it has been unstaffed all day. On the north side of the station is a 24-hour municipal parking lot.",
+   "quotes": [
+    "多久駅（たくえき）は、佐賀県多久市北多久町大字小侍にある、九州旅客鉄道（JR九州）唐津線の駅である。",
+    "2020年（令和2年）3月14日：終日無人駅化。",
+    "駅の北側に24時間駐車可能な市営駐車場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員無配置駅とは、駅に駅員を置かない駅のことである。",
+    "en": "An unstaffed station is a station where no station staff are assigned.",
+    "quotes": [
+     "1983年（昭和58年）9月30日：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "多久駅",
+    107026608
+   ],
+   [
+    "多久市",
+    112227745
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多久市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E4%B9%85%E5%B8%82",
+    "revision": 112227745,
+    "revision_time": "2026-12-20T13:37:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q877177",
+    "chars": 130
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "唐津線と炭鉱で栄えた多久駅の歴史",
+     "quotes": [
+      "1899年（明治32年）12月25日：唐津興業鉄道（後唐津鉄道）莇原駅（あざみばるえき）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "多久駅の周辺は、1899年に莇原駅として開業して以来、住宅が多く商工業も盛んな場所であった。駅前には商店街もあった。",
+     "quotes": [
+      "住宅は多いが、隣駅の中多久と比べると商工業の方が多く、駅前には商店街もあった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎とは、線路の上に架けた橋の上に設けた駅舎のことである。",
+     "quotes": [
+      "2008年（平成20年）1月27日：周辺の土地区画整理事業の一環として移転し、橋上駅舎化。旧駅舎・線路（新駅北側）及び便所撤去が始まる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2008年（平成20年）1月27日：周辺の土地区画整理事業の一環として移転し、橋上駅舎化。旧駅舎・線路（新駅北側）及び便所撤去が始まる。"
+    }
+   }
+  ]
  }
 }

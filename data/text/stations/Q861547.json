@@ -2,7 +2,7 @@
  "station_id": "Q861547",
  "name_ja": "尾道駅",
  "town": "Q696694",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -490,5 +490,105 @@
  "kana": {
   "name_ja": "尾道駅",
   "kana": "おのみちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の開業と尾道駅の歴史",
+   "en": "The Opening of a Former Railway and the History of Onomichi Station",
+   "quotes": [
+    "1891年（明治24年）11月3日：山陽鉄道が福山駅から延伸し、その暫定的な終着として開業。旅客・貨物の取扱を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "尾道駅は広島県尾道市にあり、西日本旅客鉄道の山陽本線の駅である。2019年3月10日に建替えられた南口新駅舎が使用されており、駅舎2階には商業施設がある。",
+   "en": "Onomichi Station is in Onomichi City, Hiroshima Prefecture, and is a station on the San’yō Main Line of JR West. The new south-side station building, rebuilt on March 10, 2019, is in use, and the second floor of the station building has commercial facilities.",
+   "quotes": [
+    "尾道駅（おのみちえき）は、広島県尾道市東御所町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-X18。",
+    "2019年（平成31年）3月10日：建替えられた南口新駅舎使用開始。ツネイシホールディングス傘下の新会社TLB株式会社が駅舎2階部分の商業施設の運営にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ポーター",
+    "reading": null,
+    "term_en": "porter",
+    "ja": "ポーターは、山陽鉄道の主要駅に配置された係員である。",
+    "en": "Porters are attendants assigned to the main stations of a former railway company.",
+    "quotes": [
+     "1896年（明治29年）12月：当駅を含む山陽鉄道の主要7駅にポーターが配置される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月10日：建替えられた南口新駅舎使用開始。ツネイシホールディングス傘下の新会社TLB株式会社が駅舎2階部分の商業施設の運営にあたる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "尾道駅",
+    112008454
+   ],
+   [
+    "尾道市",
+    112225076
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "尾道市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%81%93%E5%B8%82",
+    "revision": 112225076,
+    "revision_time": "2026-12-20T09:46:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BE%E9%81%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 尾道市史"
+    ],
+    "qid": "Q696694",
+    "chars": 2120
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "尾道駅は1891年に山陽鉄道の駅として開業した。以前は寝台特急や特急、急行の停車駅であり、有蓋車用の貨物ホームや尾道鉄道の駅もあった。",
+     "quotes": [
+      "以前は「あさかぜ」・「富士」・「はやぶさ」・「なは」・「あかつき」・「彗星」等の寝台特急列車や「つばめ」等の特急、「阿蘇」・「つくし」等の急行の停車駅であった。",
+      "以前は駅西側（1番のりば南側で現在の福屋）の立体駐車場付近に有蓋車用車扱貨物ホームがあり、国道2号を横断して海沿いの倉庫まで専用線が伸びていた。",
+      "駅北側の駐輪場は1960年代まで存在していた、尾道鉄道の駅があった場所である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "家畜専用ホーム",
+     "text": "家畜専用ホームは、家畜の積み下ろしに使われたホームである。",
+     "quotes": [
+      "1952年（昭和27年）：家畜積み下ろし専用線とホームを新設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

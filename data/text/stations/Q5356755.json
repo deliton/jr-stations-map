@@ -2,7 +2,7 @@
  "station_id": "Q5356755",
  "name_ja": "身延駅",
  "town": "Q1204435",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -235,5 +235,126 @@
  "kana": {
   "name_ja": "身延駅",
   "kana": "みのぶえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富士身延鉄道の終着駅として開設",
+   "en": "Opened as the terminus of the Fuji-Minobu Railway",
+   "quotes": [
+    "富士身延鉄道線が甲斐大島駅から延伸、その終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、日蓮の草庵から発展した身延山久遠寺の門前町として発達した場所である。",
+   "en": "The area around the station developed as the temple-gate town of the head temple of the Nichiren sect, which grew out of Nichiren's hermitage.",
+   "quotes": [
+    "鎌倉期の文永11年（1274年）には波木井実長の庇護のもと日蓮が草庵を構え、日蓮の草庵から発展した身延山久遠寺は甲斐・駿河方面における日蓮宗の拠点となり、波木井実長ら南部一族も帰依した。",
+    "このころは身延山久遠寺の門前町が発達し、多くの参詣者が訪れた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は山梨県南巨摩郡身延町にあり、JR東海の身延線の駅である。特急「ふじかわ」を含む全列車が停車する。駅前は整備されており、バスロータリーやタクシー乗り場がある。",
+   "en": "The station is in Minobu, Yamanashi Prefecture, and is a station on the Minobu Line of JR Central. All trains, including the limited express \"Fujikawa\", stop here. The station front is well maintained, with a bus rotary and a taxi stand.",
+   "quotes": [
+    "身延駅（みのぶえき）は、山梨県南巨摩郡身延町角打にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "特急「ふじかわ」を含む全列車が停車する。",
+    "駅前は整備されており、バスロータリーやタクシー乗り場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "身延山久遠寺",
+    "reading": null,
+    "term_en": "",
+    "ja": "日蓮宗の総本山である寺院。",
+    "en": "A temple that is the head temple of the Nichiren sect.",
+    "quotes": [
+     "日蓮宗総本山である身延山久遠寺や南アルプスを控えた身延線の拠点駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "下山城下町",
+    "reading": null,
+    "term_en": null,
+    "ja": "下山館を中心に形成された城下町である。",
+    "en": "A castle town formed around a manor house.",
+    "quotes": [
+     "下山は下山館を中心とした城下町（下山城下町）が形成され、河内路（近世の駿州往還）の宿場が設けられ交通の要地としても機能した。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "河内路",
+    "reading": null,
+    "term_en": "Kōchi Road",
+    "ja": "近世の駿州往還にあたる道である。",
+    "en": "A road that was the early-modern highway to Suruga Province.",
+    "quotes": [
+     "下山は下山館を中心とした城下町（下山城下町）が形成され、河内路（近世の駿州往還）の宿場が設けられ交通の要地としても機能した。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "大野堤防",
+    "reading": null,
+    "term_en": "Ōno Embankment",
+    "ja": "石積の堤防である。",
+    "en": "An embankment built of stacked stone.",
+    "quotes": [
+     "大野堤防は石積の堤防で、慶安2年以前に水害により破損し、本遠寺と関係の深い紀州徳川家により修築されたと考えられている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "身延駅",
+    109935441
+   ],
+   [
+    "身延町",
+    112163853
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "身延町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E7%94%BA",
+    "revision": 112163853,
+    "revision_time": "2026-12-15T15:43:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BA%AB%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204435",
+    "chars": 1606
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "Shimoyama Castle Town"
+   }
+  ]
  }
 }

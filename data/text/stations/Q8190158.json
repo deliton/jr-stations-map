@@ -2,7 +2,7 @@
  "station_id": "Q8190158",
  "name_ja": "東高崎駅",
  "town": "Q638301",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -123,5 +123,91 @@
  "kana": {
   "name_ja": "東高崎駅",
   "kana": "ひがしたかさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "1963年開業の東高崎駅の歴史",
+   "en": "History of Higashi Takasaki Station, opened in 1963",
+   "quotes": [
+    "1963年（昭和38年）12月1日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東高崎駅",
+    110419265
+   ],
+   [
+    "都城市",
+    112228389
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都城市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82",
+    "revision": 112228389,
+    "revision_time": "2026-12-20T14:28:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638301",
+    "chars": 1937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅のある地域は、東霧島村などを含む高崎村の一部であった。高崎村は1940年に町制を施行し、2006年に都城市となった地域である。",
+     "quotes": [
+      "高崎村 ← 東霧島村, 笛水村, 江平村, 前田村, 縄瀬村, 大牟田村",
+      "1940年2月11日 - 高崎村が町制施行",
+      "2006年1月1日 - 都城市・山之口町・高城町・山田町・高崎町が合併（新設合併）し都城市が発足"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "東高崎駅は宮崎県都城市にあり、九州旅客鉄道（JR九州）吉都線の駅である。駅の周辺には東霧島神社や宮崎自動車道高崎東BSがある。",
+     "quotes": [
+      "東高崎駅（ひがしたかさきえき）は、宮崎県都城市高崎町東霧島にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+      "東霧島神社",
+      "宮崎自動車道高崎東BS"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "私領",
+     "text": "私領は、一族功臣の自治領を指す語である。",
+     "quotes": [
+      "江戸時代も薩摩藩の私領（一族功臣の自治領）の1つとして北郷氏（都城島津氏）が引き続き治めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

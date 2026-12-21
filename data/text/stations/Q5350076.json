@@ -2,7 +2,7 @@
  "station_id": "Q5350076",
  "name_ja": "永和駅",
  "town": "Q269644",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,93 @@
  "kana": {
   "name_ja": "永和駅",
   "kana": "えいわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "善太信号場から始まった駅の歴史",
+   "en": null,
+   "quotes": [
+    "1927年（昭和2年）6月1日：鉄道省関西本線の蟹江 - 弥富間に善太信号場（ぜんたしんごうじょう）として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は1927年に善太信号場として開設され、1929年に駅に昇格して永和駅となった。周辺は田園地帯である。",
+   "en": null,
+   "quotes": [
+    "1927年（昭和2年）6月1日：鉄道省関西本線の蟹江 - 弥富間に善太信号場（ぜんたしんごうじょう）として開設。",
+    "1929年（昭和4年）2月1日：駅に昇格、永和駅として開業。一般駅。",
+    "周辺は田園地帯である。また津島市との境界にも近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "愛知県愛西市にあるJR東海関西本線の駅で、2021年から終日無人化されている。",
+   "en": "A station on the JR Central Kansai Main Line in Aisai, Aichi Prefecture, that has been unstaffed all day since 2021.",
+   "quotes": [
+    "永和駅（えいわえき）は、愛知県愛西市大野町郷西（ごうにし）にある、東海旅客鉄道（JR東海）関西本線の駅である。",
+    "2021年（令和3年）",
+    "2月1日：集中旅客サービスシステム（現・お客様サポートサービス）の使用開始に伴い終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "永和駅",
+    110160806
+   ],
+   [
+    "愛西市",
+    112200864
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "愛西市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E8%A5%BF%E5%B8%82",
+    "revision": 112200864,
+    "revision_time": "2026-12-18T12:13:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%84%9B%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q269644",
+    "chars": 1842
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "善太信号場",
+     "en": "Zenta Signal Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "History of the station that began as Zenta Signal Station"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The station opened in 1927 as Zenta Signal Station, and in 1929 it was upgraded to a station and became Eiwa Station. The surroundings are farmland."
+   }
+  ]
  }
 }

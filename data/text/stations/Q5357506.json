@@ -2,7 +2,7 @@
  "station_id": "Q5357506",
  "name_ja": "隼人駅",
  "town": "Q858352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,5 +313,77 @@
  "kana": {
   "name_ja": "隼人駅",
   "kana": "はやとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国分駅から隼人駅への改称",
+   "en": "Renaming from Kokubu Station to Hayato Station",
+   "quotes": [
+    "1901年（明治34年）6月10日：国分駅（こくぶえき）として鉄道作業局が開設。",
+    "1930年（昭和5年）9月15日：隼人駅（はやとえき）に再改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "当駅は鹿児島県霧島市にある九州旅客鉄道（JR九州）の駅である。日豊本線と、当駅を終点とする肥薩線の2路線が乗入れ、接続駅となっている。",
+   "en": "This station is a JR Kyushu station in Kirishima, Kagoshima Prefecture. The Nippō Main Line and the Hisatsu Line, which ends at this station, both run through it, making it a junction station.",
+   "quotes": [
+    "隼人駅（はやとえき）は、鹿児島県霧島市隼人町内山田一丁目にある、九州旅客鉄道（JR九州）の駅である。事務管コードは▲940520。",
+    "当駅の所属線である日豊本線と、当駅を終点とする肥薩線の2路線が乗入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "隼人駅",
+    111783162
+   ],
+   [
+    "霧島市",
+    112228554
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "霧島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9C%A7%E5%B3%B6%E5%B8%82",
+    "revision": 112228554,
+    "revision_time": "2026-12-20T14:42:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9C%A7%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q858352",
+    "chars": 364
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "隼人駅の周辺は旧・隼人町の中心部である。隼人町は2005年11月7日に霧島市が発足した合併の対象となった町である。",
+     "quotes": [
+      "【駅周辺】",
+      "旧・隼人町の中心部。",
+      "2005年（平成17年）11月7日 - 国分市、姶良郡溝辺町・横川町・牧園町・霧島町・隼人町・福山町が合併し発足。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q3381851",
  "name_ja": "下津駅",
  "town": "Q841309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,97 @@
  "kana": {
   "name_ja": "下津駅",
   "kana": "しもつえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "都と白浜の湯治場の中継地として栄えた地",
+   "en": "A relay point between the capital and Shirahama hot springs",
+   "quotes": [
+    "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "海南市では弥生土器や古墳が見られ、古くから人が生活していた。熊野古道もあり、都と白浜の湯治場の中継地として栄えていた。",
+   "en": "Yayoi pottery and burial mounds can be seen in Kainan, and people have lived here since ancient times. An old pilgrimage trail also passes through, and the area prospered as a relay point between the capital and the hot-spring resort of Shirahama.",
+   "quotes": [
+    "弥生土器や古墳なども見られ古くから人間が生活した痕跡がうかがえる。",
+    "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下津駅は和歌山県海南市下津町下津にあり、JR西日本紀勢本線（きのくに線）の駅である。現在の駅舎となったのは1990年である。",
+   "en": null,
+   "quotes": [
+    "下津駅（しもつえき）は、和歌山県海南市下津町下津にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "1990年（平成2年）2月3日：現在の駅舎となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下津駅",
+    109896141
+   ],
+   [
+    "海南市",
+    112204179
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E5%B8%82",
+    "revision": 112204179,
+    "revision_time": "2026-12-18T17:37:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q841309",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1990,
+     "quote": "1990年（平成2年）2月3日：現在の駅舎となる。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Shimotsu Station is in Kainan, Wakayama Prefecture, and is a station on the JR West Kisei Main Line (Kinokuni Line). The current station building dates from 1990."
+   }
+  ]
+ },
+ "retranslated": 1
 }

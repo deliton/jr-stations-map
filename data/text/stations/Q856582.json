@@ -2,7 +2,7 @@
  "station_id": "Q856582",
  "name_ja": "王寺駅",
  "town": "Q1346392",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -479,5 +479,83 @@
  "kana": {
   "name_ja": "王寺駅",
   "kana": "おうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の町として発展してきた王寺",
+   "en": null,
+   "quotes": [
+    "近代、奈良県最初の鉄道の開通と共に発展を歩んできた「鉄道の町」である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "近代、奈良県最初の鉄道の開通と共に発展を歩んできた「鉄道の町」である。",
+   "en": "Since the modern era, it is a \"railway town\" that has developed alongside the opening of Nara Prefecture's first railway.",
+   "quotes": [
+    "近代、奈良県最初の鉄道の開通と共に発展を歩んできた「鉄道の町」である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "王寺駅は奈良県北葛城郡王寺町にある、西日本旅客鉄道（JR西日本）・近畿日本鉄道（近鉄）の駅である。JR西日本では関西本線と和歌山線が乗り入れ、近鉄では王寺駅に生駒線が、隣接する新王寺駅に田原本線が乗り入れている。",
+   "en": "Ōji Station is a station in Ōji-chō, Nara Prefecture, operated by JR West and Kintetsu Railway. On the JR West side, the Kansai Main Line and the Wakayama Line run into the station. On the Kintetsu side, another Kintetsu line runs into Ōji Station, and another Kintetsu line runs into the adjacent Shin'ōji Station.",
+   "quotes": [
+    "王寺駅（おうじえき）は、奈良県北葛城郡王寺町久度にある、西日本旅客鉄道（JR西日本）・近畿日本鉄道（近鉄）の駅である。",
+    "JR西日本の王寺駅に乗り入れている路線は、当駅の所属線である関西本線と、当駅を起点とする和歌山線の2路線である。",
+    "近畿日本鉄道は、王寺駅に生駒線が、隣接する新王寺駅に田原本線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1978,
+   "quote": "1月26日：橋上駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "王寺駅",
+    112171304
+   ],
+   [
+    "王寺町",
+    112204134
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "王寺町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%8B%E5%AF%BA%E7%94%BA",
+    "revision": 112204134,
+    "revision_time": "2026-12-18T17:31:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%8B%E5%AF%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1346392",
+    "chars": 1220
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ōji, a Railway Town"
+   }
+  ]
  }
 }

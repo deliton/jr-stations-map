@@ -2,7 +2,7 @@
  "station_id": "Q5356698",
  "name_ja": "田儀駅",
  "town": "Q825166",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,97 @@
  "kana": {
   "name_ja": "田儀駅",
   "kana": "たぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開設と町営バス一体の駅舎",
+   "en": "Railway opening and town bus station building",
+   "quotes": [
+    "1915年（大正4年）7月11日：鉄道院山陰本線小田駅 - 石見大田駅（現・大田市駅）間延伸時に開設。客貨取扱開始。",
+    "2005年（平成17年）3月16日：町営バス（現、多伎循環バス）ターミナル及び公園施設と一体化した新駅舎竣工。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "田儀駅は島根県出雲市多伎町口田儀にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。2005年に町営バスターミナルや公園施設と一体化した新駅舎が竣工している。",
+   "en": "Tagi Station is a station on the San'in Main Line, operated by JR West, in Izumo, Shimane Prefecture. A new station building integrated with a town bus terminal and park facilities was completed in 2005.",
+   "quotes": [
+    "田儀駅（たぎえき）は、島根県出雲市多伎町口田儀にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2005年（平成17年）3月16日：町営バス（現、多伎循環バス）ターミナル及び公園施設と一体化した新駅舎竣工。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "2005年（平成17年）3月16日：町営バス（現、多伎循環バス）ターミナル及び公園施設と一体化した新駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田儀駅",
+    110961636
+   ],
+   [
+    "出雲市",
+    112224772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "revision": 112224772,
+    "revision_time": "2026-12-20T09:25:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近代",
+     "歴史 / 中世～近代 / 雲州木綿",
+     "歴史 / 中世～近代 / 繊維工業の町",
+     "歴史 / 第二次大戦以降",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q825166",
+    "chars": 3050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "田儀駅は1915年に鉄道院山陰本線の延伸時に開設された駅である。開設後は貨物取扱の廃止や無人駅化などを経て、駅の機能が段階的に縮小された。",
+     "quotes": [
+      "1915年（大正4年）7月11日：鉄道院山陰本線小田駅 - 石見大田駅（現・大田市駅）間延伸時に開設。客貨取扱開始。",
+      "1962年（昭和37年）10月1日：貨物取扱廃止。",
+      "1990年（平成2年）3月10日：再度無人駅化。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅とは駅員が配置されない駅を指す語である。",
+     "quotes": [
+      "1990年（平成2年）3月10日：再度無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

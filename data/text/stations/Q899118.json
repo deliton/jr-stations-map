@@ -2,7 +2,7 @@
  "station_id": "Q899118",
  "name_ja": "愛宕駅",
  "town": "Q1349082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,79 @@
  "kana": {
   "name_ja": "愛宕駅",
   "kana": "あたごえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "愛宕駅の周辺は、1894年に地域初の鉄道駅として（旧）松島駅が開業した場所である。1962年には、その松島駅の代替として愛宕駅が開設された。",
+   "en": "The area around Atago Station is the site where the former Matsushima Station opened in 1894 as the first railway station in the area. In 1962, Atago Station was opened to replace Matsushima Station.",
+   "quotes": [
+    "1894年（明治23年）4月16日 ：地域初（松島村初）の鉄道駅として日本鉄道 （旧）松島駅（現在のJR東北本線 愛宕駅の前身）が開業。",
+    "この際、松島駅（初代）の代替として、新線上の近い位置に、国鉄の負担で代替駅が設けられることになった。",
+    "こうして開設されたのがこの愛宕駅である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "愛宕駅は宮城県松島町にあり、JR東日本東北本線の駅である。周辺には、仙台への通勤客を見込んで建築されたマンション、コンビニエンスストア、ホームセンターもある。",
+   "en": "Atago Station is in Matsushima, Miyagi Prefecture, and is a station on the Tōhoku Main Line operated by JR East. Nearby there are also an apartment building built to attract commuters to Sendai, a convenience store, and a home improvement store.",
+   "quotes": [
+    "愛宕駅（あたごえき）は、宮城県宮城郡松島町高城字三居山（さんきょざん）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "近隣から小・中学校への通学利用が多いほか、仙台への通勤客を見込んで建築されたマンション、コンビニエンスストア、ホームセンターもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "愛宕駅 (宮城県)",
+    111576515
+   ],
+   [
+    "松島町",
+    112191796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松島町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6%E7%94%BA",
+    "revision": 112191796,
+    "revision_time": "2026-12-17T20:33:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q1349082",
+    "chars": 2419
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "松島駅の移転と愛宕駅の開設",
+     "quotes": [
+      "この際、松島駅（初代）の代替として、新線上の近い位置に、国鉄の負担で代替駅が設けられることになった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

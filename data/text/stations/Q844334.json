@@ -2,7 +2,7 @@
  "station_id": "Q844334",
  "name_ja": "小宮駅",
  "town": "Q208863",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,84 @@
  "kana": {
   "name_ja": "小宮駅",
   "kana": "こみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "工場が目立つ駅周辺から閑静な住宅地へ",
+   "en": "From factory-dotted station area to quiet residential neighborhood",
+   "quotes": [
+    "駅に隣接した工場が目立つ状態であったが、現在の駅周辺は閑静な住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小宮駅は東京都八王子市小宮町にある、東日本旅客鉄道（JR東日本）八高線の駅である。現在の駅周辺は閑静な住宅地となっている。",
+   "en": "Komiya Station is in Hachiōji-shi, Tokyo, and is a station on the Hachikō Line run by JR East. The area around the station is now a quiet residential neighborhood.",
+   "quotes": [
+    "小宮駅（こみやえき）は、東京都八王子市小宮町にある、東日本旅客鉄道（JR東日本）八高線の駅である。",
+    "駅に隣接した工場が目立つ状態であったが、現在の駅周辺は閑静な住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小宮駅",
+    111910327
+   ],
+   [
+    "八王子市",
+    112232140
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八王子市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82",
+    "revision": 112232140,
+    "revision_time": "2026-12-21T01:34:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治",
+     "歴史 / 近代 / 大正",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 近代 / 平成",
+     "歴史 / 沿革 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q208863",
+    "chars": 2604
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小宮駅の周りは、以前は駅に隣接した工場が目立つ場所であった。",
+     "quotes": [
+      "駅に隣接した工場が目立つ状態であったが、現在の駅周辺は閑静な住宅地となっている。"
+     ]
+    }
+   }
+  ]
  }
 }

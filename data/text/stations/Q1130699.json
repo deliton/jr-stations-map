@@ -2,7 +2,7 @@
  "station_id": "Q1130699",
  "name_ja": "二条駅",
  "town": "Q1075455",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -451,5 +451,157 @@
  "kana": {
   "name_ja": "二条駅",
   "kana": "にじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "二条駅の周辺は、1897年に京都鉄道の駅として開業した場所である。2月15日の嵯峨駅間開通と同時に開業し、駅周辺は京都市の副都心となりつつある。",
+   "en": "The area around Nijō Station is where the station opened in 1897 as a station of a railway company. It opened on February 15, together with the opening of the section to the next station, and the area around the station is becoming a sub-centre of Kyōto City.",
+   "quotes": [
+    "2月15日：京都鉄道の当駅 - 嵯峨駅（現・嵯峨嵐山駅）間の開通と同時に開業する。",
+    "駅周辺は京都市の副都心となりつつある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "二条駅は京都府京都市中京区にあり、JR西日本の山陰本線と京都市営地下鉄東西線が乗り入れる接続駅である。JR西日本の駅は特急列車を含む全列車が停車する。",
+   "en": "Nijō Station is in Nakagyō Ward, Kyōto, Kyoto Prefecture. It is a connecting station where JR West's San'in Main Line and a Kyōto city subway line run through. At the JR West station, all trains, including limited express trains, stop.",
+   "quotes": [
+    "JR西日本の山陰本線（「嵯峨野線」の愛称区間に含まれている）、京都市交通局の京都市営地下鉄東西線の2路線が乗り入れ、接続駅となっている。",
+    "JR西日本の駅は、特急列車を含む全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定都区市内制度",
+    "reading": null,
+    "term_en": "specified metropolitan area system",
+    "ja": "特定都区市内制度における「京都市内」エリアに属する駅である。",
+    "en": "A station in the \"Kyōto city area\" zone under the specified metropolitan area system.",
+    "quotes": [
+     "また、特定都区市内制度における「京都市内」エリアに属する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二条駅",
+    111705482
+   ],
+   [
+    "中京区",
+    112074914
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中京区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%BA%AC%E5%8C%BA",
+    "revision": 112074914,
+    "revision_time": "2026-12-08T16:04:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E4%BA%AC%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1075455",
+    "chars": 259
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "京都鉄道の開業と木造駅舎の歴史",
+     "quotes": [
+      "2月15日：京都鉄道の当駅 - 嵯峨駅（現・嵯峨嵐山駅）間の開通と同時に開業する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "京都鉄道",
+     "text": "京都鉄道は、二条駅の開業と同時期に駅を開業させた鉄道会社である。",
+     "quotes": [
+      "1897年（明治30年）",
+      "2月15日：京都鉄道の当駅 - 嵯峨駅（現・嵯峨嵐山駅）間の開通と同時に開業する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "曳家",
+     "text": "曳家は、建物を解体せずに別の場所へ移動させる工事のことである。",
+     "quotes": [
+      "1990年（平成2年）10月30日：高架化事業に伴い、曳家により駅舎が15メートル東側に移動される（10月29日・30日の2日間で作業）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICOCA",
+     "text": "ICOCAは、JR西日本の駅で利用できるICカードである。",
+     "quotes": [
+      "JR西日本の駅はICOCA、地下鉄の駅はPiTaPaの利用エリアにそれぞれ含まれている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "PiTaPa",
+     "text": "PiTaPaは、京都市営地下鉄の駅で利用できるICカードである。",
+     "quotes": [
+      "2007年（平成19年）4月1日：ICカード「PiTaPa」の利用が可能となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "京都電気鉄道",
+     "text": "京都電気鉄道は、二条駅前を通る路線を運行していた鉄道会社である。",
+     "quotes": [
+      "2月10日：京都電気鉄道城南線（起点は堀川押小路停留場）が開業し、二条駅前停留場が設置される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1996,
+     "quote": "1996年（平成8年）3月16日：高架駅となる。"
+    }
+   }
+  ]
  }
 }

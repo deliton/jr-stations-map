@@ -2,7 +2,7 @@
  "station_id": "Q800978",
  "name_ja": "掛川駅",
  "town": "Q823988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -317,7 +317,7 @@
   {
    "year": 2008,
    "ja": "ICカード「TOICA」の利用が可能となる。",
-   "en": null,
+   "en": "The IC card TOICA becomes available for use.",
    "quote": "2008年（平成20年）3月1日：ICカード「TOICA」の利用が可能となる。天浜線用の改札口からもTOICAで退場することが可能になる。",
    "source": "S1"
   },
@@ -349,5 +349,100 @@
  "kana": {
   "name_ja": "掛川駅",
   "kana": "かけがわえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "城下町・宿場町から発達した商店街",
+   "en": "Shopping street grown from castle and post towns",
+   "quotes": [
+    "城下町・宿場町から発達した古くからの商店街・繁華街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "掛川は鎌倉時代に「懸川」として歴史書に描かれ、室町時代には信州塩尻に至る塩の道の始点であった。戦国時代には今川氏の配下の朝比奈氏の城下町として発展した。",
+   "en": "Kakegawa appeared in history books under an older spelling during the Kamakura period, and in the Muromachi period it was the starting point of a salt road to Shiojiri in Nagano. In the Sengoku period it developed as a castle town of the Asahina clan, a retainer clan of the Imagawa.",
+   "quotes": [
+    "鎌倉時代には「懸川」として歴史書に描かれた。また室町時代には、信州塩尻に至る塩の道の始点であった。",
+    "戦国時代には戦国大名今川氏の配下の朝比奈氏の城下町として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "掛川駅は東海道新幹線・東海道本線および天竜浜名湖鉄道天竜浜名湖線の駅である。2014年1月26日に新駅舎による客扱いが開始されている。北口は城下町・宿場町から発達した古くからの商店街・繁華街である。",
+   "en": "Kakegawa Station is served by the Tōkaidō Shinkansen, the Tōkaidō Main Line, and a local line run by a local railway company. Passenger service has been handled in the new station building since January 26, 2014. The north exit leads to an old shopping and entertainment district that grew out of castle and post towns.",
+   "quotes": [
+    "掛川駅（かけがわえき）は、静岡県掛川市南一丁目および南西郷にある、東海旅客鉄道（JR東海）東海道新幹線・東海道本線および天竜浜名湖鉄道天竜浜名湖線の駅である。",
+    "2014年（平成26年）1月26日：新駅舎による客扱いを開始する。",
+    "城下町・宿場町から発達した古くからの商店街・繁華街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "Locally funded station",
+    "ja": "請願駅とは、建設費を地元が負担する駅である。",
+    "en": "A locally funded station is a station whose construction costs are paid by the local community.",
+    "quotes": [
+     "1988年（昭和63年）3月13日：東海道新幹線の駅が開業。請願駅であり建設費は地元負担。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "掛川駅",
+    111763229
+   ],
+   [
+    "掛川市",
+    112200416
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "掛川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%8E%9B%E5%B7%9D%E5%B8%82",
+    "revision": 112200416,
+    "revision_time": "2026-12-18T11:38:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%8E%9B%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 江戸時代から明治時代まで",
+     "歴史 / 明治時代から第一次大戦まで",
+     "歴史 / 第二次大戦後から平成時代まで",
+     "歴史 / 平成時代以降"
+    ],
+    "qid": "Q823988",
+    "chars": 4503
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2014,
+     "quote": "2014年（平成26年）1月26日：新駅舎による客扱いを開始する。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

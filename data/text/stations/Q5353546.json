@@ -2,7 +2,7 @@
  "station_id": "Q5353546",
  "name_ja": "安田駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,91 @@
  "kana": {
   "name_ja": "安田駅",
   "kana": "やすだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北越鉄道の開業と国有化",
+   "en": "Opening and Nationalization of a Local Railway",
+   "quotes": [
+    "1899年（明治32年）12月10日：北越鉄道が柏崎 - 北条間に新設開業。",
+    "1907年（明治40年）8月1日：北越鉄道が国有化され、帝国鉄道庁（国有鉄道）の駅となる。このころに駅舎を設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "安田駅は、北越鉄道が柏崎 - 北条間に新設開業した1899年に開業した駅である。1907年に北越鉄道が国有化され、帝国鉄道庁の駅となった。",
+   "en": "Yasuda Station opened in 1899, when a private railway company opened its newly built section between Kashiwazaki and Kitajō. In 1907 the company was nationalized and the station became a station of the Imperial Railways Agency.",
+   "quotes": [
+    "1899年（明治32年）12月10日：北越鉄道が柏崎 - 北条間に新設開業。",
+    "1907年（明治40年）8月1日：北越鉄道が国有化され、帝国鉄道庁（国有鉄道）の駅となる。このころに駅舎を設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "安田駅は新潟県柏崎市大字安田にあり、東日本旅客鉄道信越本線の駅である。周辺には教育施設が集積している。2021年10月1日から終日無人化された。",
+   "en": "Yasuda Station is located in Kashiwazaki City, Niigata Prefecture, and is a station on the Shin'etsu Main Line operated by JR East. Educational facilities are concentrated in the surrounding area. Since 1 October 2021 the station has been unstaffed all day.",
+   "quotes": [
+    "安田駅（やすだえき）は、新潟県柏崎市大字安田にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "駅周辺には教育施設が集積している。",
+    "2021年（令和3年）10月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安田駅 (新潟県)",
+    112090207
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "終日無人化",
+     "text": "終日無人化は、一日中駅に駅員がいない状態にすることである。",
+     "quotes": [
+      "2021年（令和3年）10月1日：終日無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

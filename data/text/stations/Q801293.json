@@ -2,7 +2,7 @@
  "station_id": "Q801293",
  "name_ja": "岡山駅",
  "town": "Q855478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -751,5 +751,109 @@
  "kana": {
   "name_ja": "岡山駅",
   "kana": "おかやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の延伸による開業",
+   "en": "Opening Through the Extension of a Railway Line",
+   "quotes": [
+    "1891年（明治24年）3月に神戸駅から西方向に当時の私鉄である山陽鉄道が延伸する形で開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岡山駅のある岡山市北区では、岡山城下を中心に街道が整備されていた。明治に入ると岡山の地に県庁がおかれ、山陽鉄道が開通した。",
+   "en": "Kita Ward, Okayama, where Okayama Station is located, had roads developed around the Okayama Castle town. Later, in the modern period, the prefectural government office was set up in Okayama, and a railway company's line opened.",
+   "quotes": [
+    "岡山城下を中心に当区内には街道が整備されていた。",
+    "明治に入ると岡山の地に岡山県の県庁がおかれ、山陽鉄道が開通し、旧制岡山医科大学等の教育機関も設置され、広域拠点都市として発展を遂げた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岡山市北区にある西日本旅客鉄道（JR西日本）の駅である。東海道・山陽新幹線全営業列車と四国・山陰各方面すべての特急列車が停車する。在来線8方面と路面電車2方面が結節する中四国最大のターミナル駅である。",
+   "en": null,
+   "quotes": [
+    "岡山駅（おかやまえき）は、岡山県岡山市北区駅元町にある、西日本旅客鉄道（JR西日本）の駅。",
+    "東海道・山陽新幹線全営業列車および四国・山陰各方面すべての特急列車が停車する。",
+    "新幹線および在来線8方面（山陽本線（神戸方面・福山方面）、伯備線、瀬戸大橋線、宇野線、津山線、吉備線、赤穂線）と路面電車2方面（岡山電気軌道東山本線・清輝橋線）が結節する中四国最大のターミナル駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "さんすて岡山",
+    "reading": null,
+    "term_en": "",
+    "ja": "さんすて岡山は、駅ナカ商業施設である。",
+    "en": "A shopping facility inside the station.",
+    "quotes": [
+     "駅ナカ商業施設として、サンステーションテラス岡山（さんすて岡山）がある。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、交通系ICカードである。",
+    "en": "ICOCA is a transport IC card.",
+    "quotes": [
+     "9月1日：交通系ICカード「ICOCA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "10月15日：橋上駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岡山駅",
+    111990818
+   ],
+   [
+    "北区 (岡山市)",
+    112229761
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229761,
+    "revision_time": "2026-12-20T17:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "沿革 / 歴史 / 古代以前",
+     "沿革 / 歴史 / 中世",
+     "沿革 / 歴史 / 近世",
+     "沿革 / 歴史 / 近現代"
+    ],
+    "qid": "Q855478",
+    "chars": 3804
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "A station in Kita Ward, Okayama, operated by JR West. All Tōkai and San'yō Shinkansen services stop here, as do all limited express trains to Shikoku and the San'in region. It is the largest terminal station in Chūgoku and Shikoku, where eight directions of conventional lines and two directions of tram lines connect."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q426096",
  "name_ja": "国定駅",
  "town": "Q328596",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,5 +225,92 @@
  "kana": {
   "name_ja": "国定駅",
   "kana": "くにさだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "両毛鉄道の駅から始まった国定駅の歴史",
+   "en": "Kunisada Station's history began as a private railway stop",
+   "quotes": [
+    "1889年（明治22年）11月20日：両毛鉄道の駅として開業。旅客のみ扱い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "国鉄",
+    "reading": null,
+    "term_en": "JNR",
+    "ja": "国鉄は、公共企業体日本国有鉄道の略称である。",
+    "en": "JNR is the abbreviation of the Japanese National Railways, a public corporation.",
+    "quotes": [
+     "1949年（昭和24年）6月1日：公共企業体日本国有鉄道（国鉄）発足に伴い、その所属となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国定駅",
+    108155077
+   ],
+   [
+    "伊勢崎市",
+    111873025
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊勢崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B4%8E%E5%B8%82",
+    "revision": 111873025,
+    "revision_time": "2026-11-23T05:38:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E5%8B%A2%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革",
+     "歴史 / 地名の由来",
+     "歴史 / 住所表記",
+     "歴史 / 災害"
+    ],
+    "qid": "Q328596",
+    "chars": 2420
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国定駅の周辺は、かつて国定村があった地域である。国定村を含む東村は、2005年の新設合併で伊勢崎市の一部となる。",
+     "quotes": [
+      "東村 ← 東小保方村、西小保方村、田部井村、国定村、上田村、八寸村の一部",
+      "旧伊勢崎市、佐波郡赤堀町、東村、境町の1市2町1村が新設合併し、新たに伊勢崎市となる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "国定駅は、群馬県伊勢崎市にある東日本旅客鉄道（JR東日本）両毛線の駅である。駅の周辺には、伊勢崎市役所あずま支所や国定郵便局などがある。",
+     "quotes": [
+      "国定駅（くにさだえき）は、群馬県伊勢崎市国定町二丁目にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
+      "伊勢崎市役所あずま支所",
+      "国定郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q328067",
  "name_ja": "伊勢市",
  "name_en": "Ise",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,7 +154,9 @@
    "quotes": [
     "江戸時代には江戸幕府が伊勢神宮の管理を目的とする山田奉行所を設置した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の山田奉行所設置",
+   "title_en": "Yamada magistrate office established in Edo period"
   },
   {
    "ja": "1940年（昭和15年）には約800万人が参宮のために当地を訪れた。",
@@ -162,7 +164,9 @@
    "quotes": [
     "「皇紀2600年」にあたる1940年（昭和15年）には、約800万人が参宮のために当地を訪れた（当時の市の名称は宇治山田市）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "大戦末期には6回の大規模な空襲を繰り返し受けた。",
@@ -170,7 +174,9 @@
    "quotes": [
     "大戦末期には、6回の大規模な空襲を繰り返し受けた（宇治山田空襲）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大戦末期の大規模空襲",
+   "title_en": "Large-scale air raid late in the war"
   },
   {
    "ja": "1946年（昭和21年）11月20日には伊勢志摩国立公園に指定された。",
@@ -178,9 +184,19 @@
    "quotes": [
     "1946年（昭和21年）11月20日には伊勢志摩国立公園に指定された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "伊勢志摩国立公園に指定",
+   "title_en": "Designated as a national park"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1940年の参宮者数"
+  }
+ ]
 }

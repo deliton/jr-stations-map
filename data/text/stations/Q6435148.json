@@ -2,7 +2,7 @@
  "station_id": "Q6435148",
  "name_ja": "小屋浦駅",
  "town": "Q1351062",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,5 +276,106 @@
  "kana": {
   "name_ja": "小屋浦駅",
   "kana": "こやうらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小屋浦は山が海まで迫るリアス式海岸の街で、鉄道や車道が開通するまでは周辺の集落との交流は徒歩で山越えか海上経由で舟を利用するしかなかった。",
+   "en": "Koyaura is a town on a ria coast where mountains reach down to the sea. Until a railway and a road were opened, residents could only reach nearby settlements on foot over the Yamakoshi pass or by boat across the sea.",
+   "quotes": [
+    "周辺は平野は発達しておらず山が海まで迫り、谷がそのまま河口まで続くと言うリアス式海岸の街となっている。",
+    "このため鉄道や車道が開通するまでは周辺の集落との交流は徒歩で山越えか海上経由で舟を利用するしかなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "土砂災害特別警戒区域",
+    "reading": null,
+    "term_en": "Special Landslide Disaster Warning Area",
+    "ja": "土砂災害特別警戒区域は、土砂災害防止法に基づいて指定される区域である。",
+    "en": "A Special Landslide Disaster Warning Area is an area designated under the Sediment Disaster Prevention Act.",
+    "quotes": [
+     "天地川は広島呉道路付近を境に本流上流部及び支流等が広い範囲で土砂災害防止法における土砂災害特別警戒区域（一部は規制がやや緩い警戒区域）に指定され、複数の砂防ダム整備が進められている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1999,
+   "quote": "3月13日：2代目駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小屋浦駅",
+    110541520
+   ],
+   [
+    "坂町",
+    112225220
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "坂町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E7%94%BA",
+    "revision": 112225220,
+    "revision_time": "2026-12-20T09:58:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9D%82%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1351062",
+    "chars": 79
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と土石流被害が続いた小屋浦の歴史",
+     "quotes": [
+      "1914年（大正3年）5月1日：鉄道院呉線天応駅 - 坂駅間に新設。",
+      "1907年（明治40年）にも大規模な土石流で40人以上が死亡する被害が出ており集落内には慰霊碑が残されている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅舎は2代目で、呉線の駅として西日本旅客鉄道（JR西日本）が運営する。2017年1月28日から無人駅となっている。",
+     "quotes": [
+      "1999年（平成11年）",
+      "3月13日：2代目駅舎完成。",
+      "2017年（平成29年）1月28日：無人駅化。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、駅の業務を外部に委託している駅のことである。",
+     "quotes": [
+      "1970年（昭和45年）10月1日：業務委託駅化。荷物扱い廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

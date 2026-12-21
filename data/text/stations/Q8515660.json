@@ -2,7 +2,7 @@
  "station_id": "Q8515660",
  "name_ja": "笹島信号場",
  "town": "Q780521",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -79,5 +79,109 @@
  "kana": {
   "name_ja": "笹島信号場",
   "kana": "ささしましんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "1950年（昭和25年）開設の信号場",
+   "en": "Signal box opened in 1950",
+   "quotes": [
+    "1950年（昭和25年）6月1日：開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "笹島信号場がある中村は、奈良時代の律令制下から地名が確認できる古い地域である。中世には鎌倉街道の経由地となっており、1923年（大正12年）には中村遊廓が開業した。",
+   "en": null,
+   "quotes": [
+    "「中村」という地名は、奈良時代の律令制下から確認できる古い地名である。",
+    "中世には鎌倉街道の経由地となっており、特に東宿町は萱津宿の庄内川東岸の宿場として栄え、13世紀の『東関紀行』に「かやつの東宿」として記録が残っている。",
+    "1923年（大正12年）4月1日 、中村遊廓（または中村旭廓）が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "笹島信号場は愛知県名古屋市中村区にある信号場である。東海旅客鉄道（JR東海）関西本線と名古屋臨海高速鉄道あおなみ線の分岐・合流点で、JR東海名古屋工場の入出区線も分岐している。",
+   "en": null,
+   "quotes": [
+    "笹島信号場（ささしましんごうじょう）は、愛知県名古屋市中村区長戸井町にある信号場である。",
+    "東海旅客鉄道（JR東海）関西本線と名古屋臨海高速鉄道あおなみ線の分岐・合流点で、JR東海名古屋工場の入出区線も分岐している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "名古屋（笹島）",
+    "reading": null,
+    "term_en": "Nagoya (Sasajima)",
+    "ja": "名古屋（笹島）は、JR東海で名古屋駅構内扱いとされている当駅の運転取扱上の表記である。",
+    "en": "Nagoya (Sasajima) is the operating designation of this signal box, which JR Central treats as part of the premises of Nagoya Station.",
+    "quotes": [
+     "なお、JR東海では名古屋駅構内扱いとされているため、運転取扱上の表記は名古屋（笹島）である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "笹島信号場",
+    104814281
+   ],
+   [
+    "中村区",
+    112229587
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中村区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%9D%91%E5%8C%BA",
+    "revision": 112229587,
+    "revision_time": "2026-12-20T16:37:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E6%9D%91%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "出身・関連著名人 / 歴史人物"
+    ],
+    "qid": "Q780521",
+    "chars": 2275
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "笹島信号場",
+     "en": "Sasajima Shingōjō"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Sasajima Shingōjō is in an area whose place name can be traced to the Nara period under the ritsuryō system. In the medieval period it was a stop on the Kamakura road, and in 1923 a licensed quarter opened there."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Sasajima Shingōjō is a signal box in Nakamura Ward, Nagoya, Aichi Prefecture. It is the junction and merging point of JR Central's Kansai Main Line and the Aonami Line, which is run by a rapid railway company. A depot entry and exit line also branches off here to JR Central Nagoya Works."
+   }
+  ]
  }
 }

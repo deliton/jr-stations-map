@@ -2,7 +2,7 @@
  "station_id": "Q5296702",
  "name_ja": "伊集院駅",
  "town": "Q15716",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -426,5 +426,94 @@
  "kana": {
   "name_ja": "伊集院駅",
   "kana": "いじゅういんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "薩摩半島における学問の中心地",
+   "en": "Center of learning in the Satsuma Peninsula",
+   "quotes": [
+    "薩摩半島における学問の中心地として栄えた場所だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "伊集院町は、南北朝時代から江戸時代にかけて多数の寺院が存在し、薩摩半島における学問の中心地として栄えた場所である。",
+   "en": "Ijūin Town flourished as the center of learning in the Satsuma Peninsula, with many temples in existence from the Northern and Southern Courts period through the Edo period.",
+   "quotes": [
+    "日置市市役所が建てられている伊集院町は、南北朝時代から江戸時代にかけ、当時は徳重神社の場所にあった徳重地区の「妙円寺」のみならず、郡地区にあった「広済寺」、猪鹿倉地区に真言宗の寺として1418年に建てられ現在は仁王像2体が残る「大勝山聖護院　荘厳寺」、下谷口上之馬場地区に時宗の寺として1338年に建てられ現在は有馬新七の墓が残る「無量寿院　龍泉寺」、下谷口地区に曹洞宗の寺として1402年に建てられ現在は島津貴久の側室と云われる花室清忻大姉の墓が残る「久木山　破鞋庵」、大田地区に戦死した婚約者を弔うため伊集院久氏の娘が1379年に建立した尼寺「捕蛇山　円通庵」をはじめ多数の寺院が存在し、薩摩半島における学問の中心地として栄えた場所だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊集院駅は、鹿児島県日置市伊集院町徳重にある、九州旅客鉄道鹿児島本線の駅である。日置市の代表駅で旧伊集院町内で唯一の駅である。",
+   "en": "Ijūin Station is a station on the Kagoshima Main Line operated by JR Kyushu, located in Hioki City, Kagoshima Prefecture. It is the representative station of Hioki City and the only station in the former Ijūin Town.",
+   "quotes": [
+    "伊集院駅（いじゅういんえき）は、鹿児島県日置市伊集院町徳重にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "日置市の代表駅で旧・伊集院町内で唯一の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "電留線",
+    "reading": null,
+    "term_en": "storage track",
+    "ja": "鹿児島本線の当駅熊本方に新設された、洗浄線2本と発着線2本からなる線路設備である。",
+    "en": "A track facility newly built on the Kagoshima Main Line on the Kumamoto side of this station, consisting of two washing tracks and two arrival and departure tracks.",
+    "quotes": [
+     "同年から鹿児島本線の当駅熊本方に電留線（洗浄線2本・発着線2本）を新設する工事を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊集院駅",
+    111778185
+   ],
+   [
+    "日置市",
+    112228545
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日置市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%BD%AE%E5%B8%82",
+    "revision": 112228545,
+    "revision_time": "2026-12-20T14:41:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E7%BD%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q15716",
+    "chars": 999
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2015,
+     "quote": "2015年（平成27年）6月6日：駅舎が橋上駅化され、北口駅前広場と南口駅前広場を結ぶ自由通路が設置される。"
+    }
+   }
+  ]
  }
 }

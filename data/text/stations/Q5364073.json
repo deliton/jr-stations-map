@@ -264,5 +264,91 @@
  "kana": {
   "name_ja": "新疋田駅",
   "kana": "しんひきだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "新疋田駅の周りは、駅建設の際に地主との交渉がまとまらず、一時は開業が危ぶまれた土地である。",
+   "en": null,
+   "quotes": [
+    "駅建設の際、予定地内に桃の木30本を持つ地主が立木1本あたり5万円を要求。",
+    "交渉がまとまらず、一時は開業が危ぶまれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新疋田駅は福井県敦賀市にある北陸本線の駅で、隣の近江塩津駅から分岐する湖西線の列車も乗り入れる。現在、県内にある北陸本線の駅は当駅と敦賀駅の2駅のみである。",
+   "en": null,
+   "quotes": [
+    "新疋田駅（しんひきだえき）は、福井県敦賀市疋田にある、西日本旅客鉄道（JR西日本）北陸本線の駅である。",
+    "隣の近江塩津駅から分岐する湖西線の列車も乗り入れる。",
+    "現在、県内にある同線の駅は当駅と敦賀駅の2駅のみである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "10月11日：新駅舎の使用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新疋田駅",
+    111672183
+   ],
+   [
+    "敦賀市",
+    112198241
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "敦賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%95%A6%E8%B3%80%E5%B8%82",
+    "revision": 112198241,
+    "revision_time": "2026-12-18T08:33:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%95%A6%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q847581",
+    "chars": 4399
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北陸本線における県内最南端の駅の歴史",
+     "quotes": [
+      "ハピラインふくい線開業前（北陸本線が福井県内を縦断していた時期）から、北陸本線における県内最南端の駅であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Shin-Hikida Station",
+     "intro": "The area around Shin-Hikida Station was once so uncertain that, during its construction, negotiations with landowners failed to reach agreement and the station's opening was at one point in doubt.",
+     "today": "Shin-Hikida Station is a Hokuriku Main Line station in Tsuruga, Fukui Prefecture, and it also receives Kosei Line trains that branch off from the neighboring Ōmi-Shiotsu Station. Currently, Shin-Hikida and Tsuruga Station are the only two Hokuriku Main Line stations in the prefecture.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

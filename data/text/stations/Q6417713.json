@@ -2,7 +2,7 @@
  "station_id": "Q6417713",
  "name_ja": "北郷駅",
  "town": "Q860669",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,5 +173,79 @@
  "kana": {
   "name_ja": "北郷駅",
   "kana": "きたごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省志布志線の終着駅から日南線の駅へ",
+   "en": "From the Railway Ministry's Shibushi Line terminus to a Nichinan Line station",
+   "quotes": [
+    "1941年（昭和16年）10月28日：鉄道省志布志線（現・日南線）油津駅 - 当駅間延伸時に終着駅として開設。",
+    "1963年（昭和38年）5月8日：日南線南宮崎駅 - 当駅間開通、同時に志布志線志布志駅 - 当駅間が日南線へ編入、同線の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北郷駅のある郷之原村は、1889年4月1日の町村制施行で成立した北郷村に含まれた村である。北郷村は1959年1月1日に北郷町となり、2009年3月30日に南郷町とともに日南市へ合併された。",
+   "en": "The village where Kitagō Station stands was included in Kitagō Village, which was established on April 1, 1889, under the town and village system. Kitagō Village became Kitagō Town on January 1, 1959, and on March 30, 2009, it was merged with Nangō Town into Nichinan City.",
+   "quotes": [
+    "1889年4月1日 - 町村制施行に伴い南那珂郡に以下の町村が成立。",
+    "北郷村 ← 北河内村, 郷之原村, 大藤村",
+    "1959年1月1日 - 北郷村が町制施行して北郷町となる。",
+    "2009年3月30日 - 北郷町，南郷町と合併。改めて日南市となる。同時に南那珂郡が消滅する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北郷駅",
+    110421374
+   ],
+   [
+    "日南市",
+    112228397
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8D%97%E5%B8%82",
+    "revision": 112228397,
+    "revision_time": "2026-12-20T14:29:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q860669",
+    "chars": 1823
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "北郷駅は宮崎県日南市北郷町にある九州旅客鉄道（JR九州）日南線の駅である。駅周辺には北郷温泉や蜂之巣公園がある。",
+     "quotes": [
+      "北郷駅（きたごうえき）は、宮崎県日南市北郷町郷之原にある、九州旅客鉄道（JR九州）日南線の駅である。",
+      "北郷温泉",
+      "蜂之巣公園"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q873013",
  "name_ja": "片岡駅",
  "town": "Q695926",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -255,5 +255,92 @@
  "kana": {
   "name_ja": "片岡駅",
   "kana": "かたおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業した駅",
+   "en": "Station that opened as a Nippon Railway station",
+   "quotes": [
+    "1897年（明治30年）6月5日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "片岡駅の周りは、1886年に東北線が開通し、1955年に矢板町、泉村、片岡村の新設合併により矢板町が発足した地域である。",
+   "en": "The area around Kataoka Station is where the Tōhoku Main Line opened in 1886, and where Yaita Town was formed in 1955 through a new merger of Yaita Town, another village and Kataoka Village.",
+   "quotes": [
+    "1886年（明治19年） 東北線開通。",
+    "1955年（昭和30年）1月1日 - 矢板町、泉村、片岡村の新設合併により矢板町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "片岡駅は栃木県矢板市片岡にあるJR東日本の駅である。当駅には東北本線が乗り入れ、旅客案内上は宇都宮線として案内される。",
+   "en": "Kataoka Station is a JR East station in Kataoka, Yaita, Tochigi Prefecture. The Tōhoku Main Line runs into this station, and in passenger information it is shown as the Utsunomiya Line.",
+   "quotes": [
+    "片岡駅（かたおかえき）は、栃木県矢板市片岡にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "供用開始",
+    "reading": null,
+    "term_en": "start of service",
+    "ja": "供用開始とは、ICカードSuicaが片岡駅で使えるようになったことを指す。",
+    "en": "Start of service refers to the time when the IC card Suica became usable at Kataoka Station.",
+    "quotes": [
+     "2004年（平成16年）10月16日：ICカードSuica供用開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）3月19日：東西自由通路を持つ橋上駅舎の供用が開始され、西口の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "片岡駅",
+    112219061
+   ],
+   [
+    "矢板市",
+    111951784
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "矢板市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E6%9D%BF%E5%B8%82",
+    "revision": 111951784,
+    "revision_time": "2026-11-29T08:32:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%A2%E6%9D%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 有史以前",
+     "歴史 / 有史以降",
+     "歴史 / 近代",
+     "歴史 / 地名の由来",
+     "歴史 / 市の沿革"
+    ],
+    "qid": "Q695926",
+    "chars": 2090
+   }
+  ],
+  "dropped": []
  }
 }

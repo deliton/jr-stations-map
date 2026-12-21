@@ -2,7 +2,7 @@
  "station_id": "Q4559472",
  "name_ja": "伊勢川口駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,98 @@
  "kana": {
   "name_ja": "伊勢川口駅",
   "kana": "いせかわぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中勢鉄道の駅から名松線の駅へ",
+   "en": "From a Former Railway Station to a Meishō Line Station",
+   "quotes": [
+    "1925年（大正14年）11月27日：中勢鉄道の駅として開設。",
+    "1931年（昭和6年）9月11日：鉄道省名松線井関駅 - 家城駅間開通時に同線の駅が開設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊勢川口駅がある白山町は、2006年に津市と合併して津市の一部となった。周辺には枕草子にもその名が見える榊原温泉がある。",
+   "en": "Ise-Kawaguchi Station is in Hakusan Town, which merged with Tsu in 2006 and became part of the city. Nearby is a hot spring whose name also appears in The Pillow Book.",
+   "quotes": [
+    "2006年（平成18年）1月1日 - 久居市・安芸郡河芸町・芸濃町・美里村・安濃町・一志郡香良洲町・一志町・白山町・美杉村と合併し、改めて津市が発足。これに伴い、安芸郡及び一志郡が消滅した。",
+    "榊原温泉：枕草子にもその名が見える名湯。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊勢川口駅は三重県津市にあり、東海旅客鉄道（JR東海）名松線の駅である。",
+   "en": "Ise-Kawaguchi Station is in Tsu, Mie Prefecture, and is a station on the Meishō Line of JR Central.",
+   "quotes": [
+    "伊勢川口駅（いせかわぐちえき）は、三重県津市白山町川口にある、東海旅客鉄道（JR東海）名松線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "津",
+    "reading": null,
+    "term_en": "port",
+    "ja": "船舶の碇泊する所、ふなつき、港の意味である。",
+    "en": "A place where ships anchor; a harbor.",
+    "quotes": [
+     "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "榊原温泉",
+    "reading": null,
+    "term_en": "hot spring in The Pillow Book",
+    "ja": "枕草子にもその名が見える名湯である。",
+    "en": "A famous hot spring whose name also appears in The Pillow Book.",
+    "quotes": [
+     "榊原温泉：枕草子にもその名が見える名湯。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊勢川口駅",
+    111475656
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": []
  }
 }

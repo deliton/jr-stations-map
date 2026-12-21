@@ -2,7 +2,7 @@
  "station_id": "Q6447950",
  "name_ja": "串間駅",
  "town": "Q845800",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,104 @@
  "kana": {
   "name_ja": "串間駅",
   "kana": "くしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大覚寺義昭事件",
+   "en": "Incident Involving a Shogun's Son",
+   "quotes": [
+    "室町幕府3代将軍足利義満の子・義昭（ぎしょう）が現在の串間市北方にある永徳寺にて自刃した事件。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは江戸時代に高鍋藩領の飛び地（櫛間領）であった。1935年に福島仲町駅として開設された。",
+   "en": "The area around the station was an exclave of Takanabe Domain in the Edo period. The station opened in 1935 as Fukushima Nakamachi Station.",
+   "quotes": [
+    "江戸時代は高鍋藩領で、飫肥藩と薩摩藩に挟まれた飛び地（櫛間領）であった。",
+    "1935年（昭和10年）4月15日：鉄道省志布志線（現・日南線）の福島仲町駅（ふくしまなかまちえき）として開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "串間駅は宮崎県串間市にある、JR九州日南線の駅である。駅の周りは串間市中心街である。",
+   "en": "Kushima Station is a station on the Nichinan Line of JR Kyushu in Kushima, Miyazaki Prefecture. The area around the station is the city center of Kushima.",
+   "quotes": [
+    "串間駅（くしまえき）は、宮崎県串間市大字西方にある、九州旅客鉄道（JR九州）日南線の駅である。",
+    "周辺は串間市中心街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大覚寺義昭",
+    "reading": null,
+    "term_en": "name used to distinguish a shogun's son",
+    "ja": "大覚寺義昭とは、室町幕府3代将軍足利義満の子・義昭を区別するために呼ばれる名称である。",
+    "en": "This name is used to distinguish the son Yoshiaki of the third Muromachi-period shogun, a member of the Ashikaga family.",
+    "quotes": [
+     "室町幕府3代将軍足利義満の子・義昭（ぎしょう）が現在の串間市北方にある永徳寺にて自刃した事件。",
+     "室町最後の将軍である足利義昭とは別人であり、区別するために「大覚寺義昭」とも呼ばれる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "玉璧",
+    "reading": "ぎょくへき",
+    "term_en": "jade disc",
+    "ja": "玉璧は古代中国の王が権力の象徴として持っていたといわれるものである。",
+    "en": "A jade disc was said to be held by ancient Chinese kings as a symbol of their power.",
+    "quotes": [
+     "江戸時代の末期、串間から古代中国の王が権力の象徴として持っていたといわれる玉璧（ぎょくへき）が見つかったという記録がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2023,
+   "quote": "2023年（令和5年）3月：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "串間駅",
+    110421591
+   ],
+   [
+    "串間市",
+    112228411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "串間市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B2%E9%96%93%E5%B8%82",
+    "revision": 112228411,
+    "revision_time": "2026-12-20T14:30:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B2%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 室町時代 / 野辺氏",
+     "歴史 / 室町時代 / 大覚寺義昭事件",
+     "歴史 / 江戸時代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q845800",
+    "chars": 608
+   }
+  ],
+  "dropped": []
  }
 }

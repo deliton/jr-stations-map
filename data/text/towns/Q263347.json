@@ -2,7 +2,7 @@
  "town_id": "Q263347",
  "name_ja": "千駄ヶ谷",
  "name_en": "Sendagaya",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -46,7 +46,9 @@
     "「千駄ヶ谷大通り」は、古くから千駄ヶ谷と代々木を結ぶ主要道で",
     "戦前には『豊栄亭』という芝居小屋もあるなど大いに賑わい"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "千駄ヶ谷は1957年（昭和32年）に、隣接する原宿地区と共に文教地区の指定を受けた。",
@@ -54,7 +56,9 @@
    "quotes": [
     "その結果、千駄ヶ谷は1957年（昭和32年）、隣接する原宿地区と共に文教地区としての指定を受け、"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "千駄ヶ谷の文教地区指定",
+   "title_en": "Sendagaya Educational Zone Designation"
   }
  ],
  "dropped": [
@@ -70,5 +74,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "千駄ヶ谷大通りの歴史"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7403152",
  "name_ja": "作並駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -302,5 +302,88 @@
  "kana": {
   "name_ja": "作並駅",
   "kana": "さくなみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "作並機関区と仙山線管理所の歴史",
+   "en": "History of Sakunami Locomotive Depot and Senzan Line Office",
+   "quotes": [
+    "1960年（昭和35年）8月20日、作並に仙山線管理所が置かれ、作並機関区は仙山線管理所車両科となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "作並駅は宮城県仙台市青葉区にある、東日本旅客鉄道（JR東日本）仙山線の駅である。駅舎内には作並簡易郵便局が設置されている。",
+   "en": "Sakunami Station is a station on the Senzan Line operated by JR East in Aoba Ward, Sendai, Miyagi Prefecture. The station building houses a small post office.",
+   "quotes": [
+    "作並駅（さくなみえき）は、宮城県仙台市青葉区作並字相ノ沢にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+    "当駅舎内に設置されている作並簡易郵便局についても解説する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）3月：木造の新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "作並駅",
+    111954314
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "作並駅の周辺は、1931年の開業当時には人家が3軒しかない場所だった。駅の設置をきっかけに鉄道職員の住居が造られ、集落が形成された。",
+     "quotes": [
+      "この当時、駅の周辺には人家が3軒しかなかった。",
+      "駅の設置をきっかけに鉄道職員の住居が造られるなどして、集落が形成された。"
+     ]
+    }
+   }
+  ]
  }
 }

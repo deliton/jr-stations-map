@@ -2,7 +2,7 @@
  "station_id": "Q6933381",
  "name_ja": "向能代駅",
  "town": "Q819587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -247,5 +247,102 @@
  "kana": {
   "name_ja": "向能代駅",
   "kana": "むかいのしろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "野代から能代への地名の変遷",
+   "en": "Name changes from the earlier place name to Noshiro",
+   "quotes": [
+    "野代から能代への漢字の変遷は、元禄7年（1694年）および宝永元年（1704年）に大震災が起こり、「野代」という地名が「野に代わる」と読めることから、「よく代わる」と読める能代と改めたためである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "能代は中世に檜山安東氏が檜山城を築き、明治には材木の加工が活性化するなどして港の交易を中心として発展した場所である。",
+   "en": "Noshiro developed mainly as a port centered on trade. In medieval times a local clan built a castle there, and in 1868–1912 timber processing became active.",
+   "quotes": [
+    "その後は中世に檜山安東氏が檜山城を築き、明治には材木の加工が活性化するなどして港の交易を中心として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "向能代駅は秋田県能代市にあり、東日本旅客鉄道五能線の駅である。今の駅舎は新駅舎で、9月25日に供用が開始された。",
+   "en": "Mukai-Noshiro Station is in Noshiro, Akita Prefecture, and is a station on the JR East Gonō Line. The current station building is new and opened for use on September 25.",
+   "quotes": [
+    "向能代駅（むかいのしろえき）は、秋田県能代市落合字下大野にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "9月25日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2024,
+   "quote": "9月25日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "向能代駅",
+    111955623
+   ],
+   [
+    "能代市",
+    112196813
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "能代市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82",
+    "revision": 112196813,
+    "revision_time": "2026-12-18T06:49:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%BD%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称",
+     "歴史 / 年表"
+    ],
+    "qid": "Q819587",
+    "chars": 1242
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "渟代",
+     "text": "渟代は、阿倍比羅夫が蝦夷征伐のために上陸した地名で、ヌシロと読む。",
+     "quotes": [
+      "能代が初めて文献に登場したのは斉明天皇4年（658年）、阿倍比羅夫が蝦夷征伐のために「渟代」（ぬしろ）に上陸したことで、これは日本書紀に記されている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "野代湊",
+     "text": "野代湊は、現在の能代港を指す地名である。",
+     "quotes": [
+      "また、宝亀2年（771年）には「野代湊」（現能代港）に渤海の使節来港、宝永元年（1704年）には現在の「能代」に改称という記録がある。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

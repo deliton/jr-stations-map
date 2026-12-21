@@ -2,7 +2,7 @@
  "station_id": "Q7071607",
  "name_ja": "能町駅",
  "town": "Q502988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,92 @@
  "kana": {
   "name_ja": "能町駅",
   "kana": "のうまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中越鉄道の開業から始まる駅の歴史",
+   "en": "History Begins with a Private Railway's Opening",
+   "quotes": [
+    "1900年（明治33年）12月29日：中越鉄道高岡駅 - 伏木駅間開通と同時に開業し、旅客及び貨物の取扱を開始する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "能町駅は富山県高岡市能町にあるJR西日本・JR貨物の駅で、氷見線と貨物線の新湊線の2路線が接続している。",
+   "en": "Nōmachi Station is a JR West and JR Freight station in Nōmachi, Takaoka, Toyama Prefecture. Two lines connect here: the Himi Line and a freight line.",
+   "quotes": [
+    "能町駅（のうまちえき）は、富山県高岡市能町にある西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "氷見線と、貨物線である新湊線の2路線が接続している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新湊線",
+    "reading": null,
+    "term_en": "",
+    "ja": "新湊線は、能町駅に接続する貨物線である。",
+    "en": "The freight line connects to Nōmachi Station.",
+    "quotes": [
+     "氷見線と、貨物線である新湊線の2路線が接続している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "能町駅",
+    111953741
+   ],
+   [
+    "高岡市",
+    112198031
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82",
+    "revision": 112198031,
+    "revision_time": "2026-12-18T08:20:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷",
+     "観光 / 歴史的建造物"
+    ],
+    "qid": "Q502988",
+    "chars": 3309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "能町駅の周辺は、1942年に射水郡能町村などが高岡市に編入された地域である。",
+     "quotes": [
+      "1942年（昭和17年）",
+      "4月1日 - 射水郡伏木町、佐野村、能町村、野村、二塚村及び守山村を編入する。"
+     ]
+    }
+   }
+  ]
  }
 }

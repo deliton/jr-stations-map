@@ -2,7 +2,7 @@
  "station_id": "Q899090",
  "name_ja": "館腰駅",
  "town": "Q642018",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,91 @@
  "kana": {
   "name_ja": "館腰駅",
   "kana": "たてこしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仙台空港へのアクセスと名取市南部の利便向上のために設置",
+   "en": "Set up to improve access to the airport and southern Natori",
+   "quotes": [
+    "仙台空港へのアクセスと名取市南部の利便向上のために設置され、同時に当駅と空港を結ぶ路線バスも開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "館腰駅の周りは、1889年の町村制施行で館腰村が生まれた東北線沿いの地域である。1985年には、その東北本線に館腰駅が開業した。",
+   "en": "The area around Tatekoshi Station lies along the Tōhoku Main Line, where Tatekoshi Village was created when the town and village system took effect in 1889. In 1985, Tatekoshi Station opened on that Tōhoku Main Line.",
+   "quotes": [
+    "1889年（明治22年）の町村制施行で、現・名取市の市域には高舘丘陵東麓の高舘村と愛島村、現・東北線沿いの増田村と館腰村、沿岸の東多賀村と下増田村の合計6ヶ村が生まれた。",
+    "1985年（昭和60年）4月22日 - 東北本線に市内2番目の駅である館腰駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "館腰駅は宮城県名取市にあるJR東日本東北本線の駅である。岩沼駅から乗り入れる常磐線の普通列車も当駅に停車する。",
+   "en": "Tatekoshi Station is a JR East station on the Tōhoku Main Line in Natori, Miyagi Prefecture. Local trains on the Jōban Line that run through from Iwanuma Station also stop at this station.",
+   "quotes": [
+    "館腰駅（たてこしえき）は、宮城県名取市植松4丁目にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "岩沼駅から乗り入れる常磐線の普通列車も当駅に停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "館腰駅",
+    111571053
+   ],
+   [
+    "名取市",
+    112191746
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名取市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%96%E5%B8%82",
+    "revision": 112191746,
+    "revision_time": "2026-12-17T20:26:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q642018",
+    "chars": 3153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "評",
+     "text": "評は後の郡にあたる単位で、7世紀から建てられたと推定される。",
+     "quotes": [
+      "評（後の郡）は7世紀から建てられたと推定される。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

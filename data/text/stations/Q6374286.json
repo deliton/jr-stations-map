@@ -2,7 +2,7 @@
  "station_id": "Q6374286",
  "name_ja": "香椎神宮駅",
  "town": "Q26600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,108 @@
  "kana": {
   "name_ja": "香椎神宮駅",
   "kana": "かしいじんぐうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "香椎宮前仮停留場から香椎神宮駅へ",
+   "en": "From Kashii Miyamae Kariteiryūjō to Kashii-Jingū Station",
+   "quotes": [
+    "国鉄が香椎線を買収する以前に、博多湾鉄道汽船が香椎宮前仮停留場として1924年（大正13年）7月13日に開設していた。",
+    "1988年（昭和63年）3月13日にJR九州が現地点に新たに香椎神宮駅として開設した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "香椎神宮駅は福岡県福岡市東区にある、九州旅客鉄道（JR九州）香椎線の駅である。駅前には県道24号線が香椎線に並行して通っている。",
+   "en": "Kashii-Jingū Station is a station on the Kashii Line operated by JR Kyushu, in Higashi Ward, Fukuoka, Fukuoka Prefecture. Prefectural Route 24 runs in front of the station, parallel to the Kashii Line.",
+   "quotes": [
+    "香椎神宮駅（かしいじんぐうえき）は、福岡県福岡市東区香椎六丁目にある、九州旅客鉄道（JR九州）香椎線の駅である。",
+    "駅前を香椎線に並行する形で県道24号線が通っており、駅の出口と隣接する形で西鉄バスの神宮駅前停留所がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "香椎神宮",
+    "reading": null,
+    "term_en": "",
+    "ja": "香椎宮は正しくは神宮ではなく、誤認に基づく「香椎神宮」は俗称である。",
+    "en": null,
+    "quotes": [
+     "香椎宮に由来する。ただし香椎宮は正しくは神宮ではない。誤認に基づく「香椎神宮」の俗称は当駅名に由来している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1988,
+   "quote": "さらに7月21日には新設駅舎が使用を開始し、この日から委託駅員が配置されるようになっている。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "香椎神宮駅",
+    111761698
+   ],
+   [
+    "福岡市",
+    112226156
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
+    "revision": 112226156,
+    "revision_time": "2026-12-20T11:12:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 原始",
+     "歴史 / 伝説時代・古代",
+     "歴史 / 中世前半",
+     "歴史 / 中世前半 / 元寇",
+     "歴史 / 中世後半",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表 / 原始 - 古墳時代",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q26600",
+    "chars": 6211
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業当時の香椎宮前仮停留場は、香椎宮の大祭時などに参詣客を取り扱う駅であった。",
+     "quotes": [
+      "当時は春と秋の香椎宮の大祭時および臨時に参詣客を取り扱う時に限り営業する駅であった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The shrine is not correctly called a jingū. The name Kashii-Jingū is a popular term based on a misunderstanding."
+   }
+  ]
  }
 }

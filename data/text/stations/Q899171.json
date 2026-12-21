@@ -2,7 +2,7 @@
  "station_id": "Q899171",
  "name_ja": "南宮崎駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -356,5 +356,110 @@
  "kana": {
   "name_ja": "南宮崎駅",
   "kana": "みなみみやざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は大淀川の南側に位置し、宮崎市の中心市街地の南部にあたる。大淀川右岸河口付近の城ヶ崎は、室町時代の1551年に太田七郎左衛門忠延が町を開いて以来、赤江港を控えた商人の町として上方との交易が盛んに行われた。",
+   "en": "The station area lies on the south side of the river, in the southern part of central Miyazaki City. Jōgasaki, near the mouth of the river's right bank, was opened as a town in 1551 by a man during the Muromachi period, and since then it flourished as a merchant town with trade with the Kamigata region, supported by a nearby port.",
+   "quotes": [
+    "大淀川の南側に位置し、周辺は宮崎市の中心市街地の南部にあたる。",
+    "室町時代の1551年（天文20年）、太田七郎左衛門忠延が大淀川の右岸河口付近（南側）にある城ヶ崎という地域に町を開いた。",
+    "この城ヶ崎は赤江港を控えた商人の町として上方との交易が盛んに行われ、俳句などの町人文化が発達した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "日南線",
+    "reading": null,
+    "term_en": "Nichinan Line",
+    "ja": "日南線は南宮崎駅を起点とする路線である。",
+    "en": "The Nichinan Line starts at Minami-Miyazaki Station.",
+    "quotes": [
+     "日豊本線を所属線とし、当駅を起点とする日南線を加えた2路線が乗り入れている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "宮崎空港線",
+    "reading": null,
+    "term_en": "Miyazaki Kūkō Line",
+    "ja": "宮崎空港線は日南線田吉駅を起点とする路線である。",
+    "en": "The Miyazaki Kūkō Line starts at Tayoshi Station on the Nichinan Line.",
+    "quotes": [
+     "このほか、日南線田吉駅を起点とする宮崎空港線の全列車が当駅まで乗り入れる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1976,
+   "quote": "8月25日：鉄筋コンクリート造の現駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南宮崎駅",
+    111058861
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "赤江駅開設から大淀駅、南宮崎駅への駅名変遷",
+     "quotes": [
+      "1913年（大正2年）10月31日：赤江駅として宮崎軽便鉄道（宮崎交通の前身）が開設。",
+      "1942年（昭和17年）4月1日：南宮崎駅に駅名再改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "駅舎は鉄筋コンクリート造で、1976年8月25日に竣工した現駅舎である。日豊本線と日南線の2路線が乗り入れ、宮崎市南宮崎に位置する。構内には九州旅客鉄道宮崎支社と宮崎車両センターが設置されている。",
+     "quotes": [
+      "【歴史】\n1976年（昭和51年）\n8月25日：鉄筋コンクリート造の現駅舎が竣工。",
+      "宮崎県宮崎市東大淀二丁目にある、九州旅客鉄道（JR九州）の駅である。",
+      "日豊本線を所属線とし、当駅を起点とする日南線を加えた2路線が乗り入れている。",
+      "構内に宮崎支社と宮崎車両センターが設置されている。"
+     ]
+    }
+   }
+  ]
  }
 }

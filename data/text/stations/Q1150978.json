@@ -2,7 +2,7 @@
  "station_id": "Q1150978",
  "name_ja": "奈良駅",
  "town": "Q169134",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -502,5 +502,91 @@
  "kana": {
   "name_ja": "奈良駅",
   "kana": "ならえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奈良市の中心駅",
+   "en": "Central station of Nara",
+   "quotes": [
+    "奈良市の中心駅であり、天王寺・大阪（梅田）・京都方面へ向かう快速列車が多数発着している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "710年に都が平城京に遷り、784年の長岡京遷都まで日本の中心であった。長岡京への遷都後も寺院勢力が残り、南都と呼ばれた場所である。",
+   "en": "In 710 the capital moved to a new capital city, and it remained the center of Japan until the capital moved to Nagaokakyō in 784. Even after the move to Nagaokakyō, temple power remained, and the area became known as Nanto, meaning the southern capital.",
+   "quotes": [
+    "現在の市域周辺が日本史の舞台に登場するのは、710年に都が藤原京から平城京に遷ってからのことである。",
+    "その後、何度か短期間の遷都があったものの長岡京に遷る784年まで、この地が日本の中心となっていた。",
+    "長岡京への遷都後も、東大寺や薬師寺、興福寺などの仏教寺院勢力がこの地域に残り、南都と呼ばれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "奈良県奈良市にある西日本旅客鉄道の駅である。関西本線、桜井線、奈良線などが乗り入れている。",
+   "en": "It is a station of JR West in Nara, Nara Prefecture. The Kansai Main Line, Sakurai Line and Nara Line run through it.",
+   "quotes": [
+    "奈良駅（ならえき）は、奈良県奈良市三条本町にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "関西本線 - 当駅の所属線であり、「大和路線」の愛称区間に含まれている。駅番号はJR-Q36。",
+    "桜井線 - 当駅を起点としている。「万葉まほろば線」の愛称が設定されている。",
+    "奈良線 - 木津駅を通る全列車が当駅まで乗り入れる。駅番号はJR-D21。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奈良駅",
+    111938239
+   ],
+   [
+    "奈良市",
+    112204000
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奈良市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%88%E8%89%AF%E5%B8%82",
+    "revision": 112204000,
+    "revision_time": "2026-12-18T17:11:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%88%E8%89%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q169134",
+    "chars": 1593
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2010,
+     "quote": "10月3日：東西自由通路が開通し、ビエラ奈良が先行オープン。"
+    }
+   }
+  ]
  }
 }

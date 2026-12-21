@@ -2,7 +2,7 @@
  "station_id": "Q856530",
  "name_ja": "広野駅",
  "town": "Q847607",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -348,5 +348,108 @@
  "kana": {
   "name_ja": "広野駅",
   "kana": "ひろのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "阪鶴鉄道の延伸と広野駅の開業",
+   "en": "Railway Extension and Opening of Hirono Station",
+   "quotes": [
+    "1899年（明治32年）3月25日：阪鶴鉄道の三田駅 - 篠山駅（現在の篠山口駅）間延伸により開業。旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "広野地区では2万5千年前の溝口遺跡から石器が出土している。当駅は1899年に阪鶴鉄道の延伸により開業した。",
+   "en": "Stone tools have been unearthed from the Mizoguchi ruins, dating back 25,000 years, in the Hirono area. The station opened in 1899 when a railway company extended its line.",
+   "quotes": [
+    "2万5千年前の遺跡である広野地区の溝口遺跡からはナイフ形石器のほか、縄文時代の石鏃などが出土している。",
+    "1899年（明治32年）3月25日：阪鶴鉄道の三田駅 - 篠山駅（現在の篠山口駅）間延伸により開業。旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "広野駅は兵庫県三田市にあり、西日本旅客鉄道（JR西日本）福知山線（JR宝塚線）の駅である。2025年12月1日より終日無人駅に移行した。",
+   "en": "Hirono Station is in Sanda, Hyōgo Prefecture. It is a station of JR West on the Fukuchiyama Line (JR Takarazuka Line). From December 1, 2025, it became an unstaffed station all day.",
+   "quotes": [
+    "広野駅（ひろのえき）は、兵庫県三田市広野字下野間にある、西日本旅客鉄道（JR西日本）福知山線（JR宝塚線）の駅である。",
+    "2025年12月1日より終日無人駅に移行。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易型",
+    "reading": null,
+    "term_en": "simplified-type",
+    "ja": "出場の際に乗車券類を回収しない自動改札機である。",
+    "en": "An automatic ticket gate that does not collect tickets when passengers exit.",
+    "quotes": [
+     "自動改札機は出場の際に乗車券類を回収しない簡易型が導入されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1987,
+   "quote": "この年に駅舎が改築される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "広野駅 (兵庫県)",
+    112106440
+   ],
+   [
+    "三田市",
+    112203927
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三田市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%94%B0%E5%B8%82",
+    "revision": 112203927,
+    "revision_time": "2026-12-18T17:02:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 三田藩",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q847607",
+    "chars": 3720
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "駅業務を外部の会社が受託して運営する駅である。",
+     "quotes": [
+      "2004年10月16日のダイヤ改正以降、駅業務をジェイアール西日本交通サービス（2021年6月末まではJR西日本福知山メンテック）が受託する業務委託駅となった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

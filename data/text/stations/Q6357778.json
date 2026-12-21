@@ -2,7 +2,7 @@
  "station_id": "Q6357778",
  "name_ja": "上浜駅",
  "town": "Q847550",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,91 @@
  "kana": {
   "name_ja": "上浜駅",
   "kana": "かみはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "上浜駅の周辺は、開業当時は由利郡上浜村であった。2005年10月1日に由利郡内の3町が新設合併して発足し、同時に由利郡が消滅した。",
+   "en": "Kamihama Station's surroundings were Kamihama Village when the station opened. On October 1, 2005, three towns merged to form a new city, and the district was abolished at the same time.",
+   "quotes": [
+    "当時の所在自治体名は由利郡上浜村であった。",
+    "2005年（平成17年）10月1日:由利郡内の3町（仁賀保町、金浦町、象潟町）が新設合併して発足。同時に由利郡が消滅した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上浜駅は、秋田県にかほ市象潟町にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。2018年12月11日に駅舎を改築し、新駅舎の供用を開始した。",
+   "en": "Kamihama Station is a station on the Uetsu Main Line operated by JR East, located in Kisakata Town, Nikaho City, Akita Prefecture. On December 11, 2018, the station building was rebuilt and the new station building began operating.",
+   "quotes": [
+    "上浜駅（かみはまえき）は、秋田県にかほ市象潟町洗釜（あらいがま）字砂山にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2018年（平成30年）12月11日：駅舎を改築し、新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）12月11日：駅舎を改築し、新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上浜駅",
+    109228015
+   ],
+   [
+    "にかほ市",
+    112196882
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "にかほ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82",
+    "revision": 112196882,
+    "revision_time": "2026-12-18T06:54:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町名",
+     "歴史 / 合併までのいきさつ",
+     "歴史 / 新住所表示"
+    ],
+    "qid": "Q847550",
+    "chars": 1001
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "由利郡上浜村に開業した駅",
+     "quotes": [
+      "当時の所在自治体名は由利郡上浜村であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "にかほ",
+     "en": "Nikaho"
+    }
+   }
+  ]
  }
 }

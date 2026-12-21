@@ -2,7 +2,7 @@
  "station_id": "Q8046393",
  "name_ja": "藪神駅",
  "town": "Q850352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -103,5 +103,101 @@
  "kana": {
   "name_ja": "藪神駅",
   "kana": "やぶかみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の仮乗降場から駅への昇格",
+   "en": "Upgrade from JNR Temporary Halt to Station",
+   "quotes": [
+    "1951年（昭和26年）",
+    "3月1日：日本国有鉄道（国鉄）の藪神仮乗降場として開設。",
+    "10月1日：駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "藪神駅の周辺は、藪神荘と呼ばれる荘園であった地域に含まれる。",
+   "en": "Yabukami Station's surrounding area is part of a former manor estate.",
+   "quotes": [
+    "旧南魚沼郡大和町、川口町を含む旧北魚沼郡の全域、小千谷市の一部を含む地域は藪神荘と呼ばれる荘園であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "藪神駅は新潟県魚沼市今泉にあり、東日本旅客鉄道（JR東日本）只見線の駅である。駅の周辺には魚沼市立広神中学校や国道252号などがある。",
+   "en": "Yabukami Station is in Imaizumi, Uonuma, Niigata Prefecture, and is a station on the Tadami Line operated by JR East. Around the station are a municipal junior high school and Kokudō 252.",
+   "quotes": [
+    "藪神駅（やぶかみえき）は、新潟県魚沼市今泉にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "魚沼市立広神中学校",
+    "国道252号"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR division and privatization",
+    "ja": "国鉄分割民営化により、藪神駅は東日本旅客鉄道の駅となる。",
+    "en": "Through the JNR division and privatization, Yabukami Station becomes a station of JR East.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藪神駅",
+    104785792
+   ],
+   [
+    "魚沼市",
+    112197927
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "魚沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B2%BC%E5%B8%82",
+    "revision": 112197927,
+    "revision_time": "2026-12-18T08:14:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 過去の市外局番・市内局番の桁数変更等",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 車庫証明"
+    ],
+    "qid": "Q850352",
+    "chars": 1656
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "仮乗降場",
+     "text": "仮乗降場は、藪神駅が1951年に開設された時の形態である。",
+     "quotes": [
+      "3月1日：日本国有鉄道（国鉄）の藪神仮乗降場として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

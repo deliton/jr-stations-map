@@ -2,7 +2,7 @@
  "station_id": "Q8048252",
  "name_ja": "柳津駅",
  "town": "Q696401",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,100 @@
  "kana": {
   "name_ja": "柳津駅",
   "kana": "やないづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "柳津線の終着駅として開業",
+   "en": "Opened as the terminus of the line to Yanaizu",
+   "quotes": [
+    "1968年に前谷地駅から柳津駅までの区間が柳津線として開通し、柳津駅はその終着駅として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは北上川東岸の平地で、旧・津山町の中心地に設けられた場所である。北上川沿いには住宅地がある。",
+   "en": "The station is on the flat land on the east bank of the Kitakami River, set in the center of the former Tsuyama Town. Residential areas line the Kitakami River.",
+   "quotes": [
+    "北上川東岸の平地で、旧・津山町の中心地に設けられた駅である。",
+    "北上川沿いに住宅地があり、現在の登米市役所津山総合支所はその中に所在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宮城県登米市津山町柳津にあり、JR東日本気仙沼線の駅ならびにバス停留所である。気仙沼線BRTとの接続駅となっている。",
+   "en": "The station and bus stop are in Tome, Miyagi Prefecture. It is a station on the JR East Kesennuma Line and a connecting station for the Kesennuma Line BRT.",
+   "quotes": [
+    "柳津駅（やないづえき）は、宮城県登米市津山町柳津にある、東日本旅客鉄道（JR東日本）気仙沼線の駅ならびにバス停留所である。",
+    "当駅は鉄道路線としての気仙沼線の終着駅であり、バス・ラピッド・トランジットである気仙沼線BRTとの接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "相模土手",
+    "reading": null,
+    "term_en": "Embankment built to prevent river flooding",
+    "ja": "北上川の氾濫を防ぐために造られた土手である。",
+    "en": "It is an embankment built to prevent flooding of the Kitakami River.",
+    "quotes": [
+     "1608年（慶長13年）：新田開発の一環として、北上川の氾濫を防ぐための相模土手が完成。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柳津駅 (宮城県)",
+    111570966
+   ],
+   [
+    "登米市",
+    112193445
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "登米市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BB%E7%B1%B3%E5%B8%82",
+    "revision": 112193445,
+    "revision_time": "2026-12-18T00:47:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BB%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 昭和",
+     "歴史 / 平成",
+     "歴史 / 令和"
+    ],
+    "qid": "Q696401",
+    "chars": 2224
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "乗車券委託販売の別称である。",
+     "quotes": [
+      "2022年（令和4年）4月1日：登米市による乗車券委託販売（簡易委託）の受託を解除し、終日無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

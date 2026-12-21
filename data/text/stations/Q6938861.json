@@ -2,7 +2,7 @@
  "station_id": "Q6938861",
  "name_ja": "室蘭駅",
  "town": "Q496667",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -573,5 +573,122 @@
  "kana": {
   "name_ja": "室蘭駅",
   "kana": "むろらんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "現在の駅舎は1997年10月1日に現在地へ移転新築されたものである。駅は室蘭市中央町4丁目にあり、室蘭本線（支線）の終着駅である。",
+   "en": null,
+   "quotes": [
+    "10月1日：駅舎を1.1キロメートル東側の現在地（仏坂下の初代駅舎の置かれていた位置とほぼ同じ位置）に移転新築（4代目）。",
+    "室蘭駅（むろらんえき）は、北海道室蘭市中央町4丁目にある北海道旅客鉄道（JR北海道）室蘭本線（支線）の駅で、室蘭支線の終着駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "登録有形文化財",
+    "reading": null,
+    "term_en": "registered tangible cultural property",
+    "ja": "登録有形文化財は、旧室蘭駅舎が1999年7月に国から登録された制度である。",
+    "en": "A registered tangible cultural property is a system under which the former Muroran Station building was registered by the national government in July 1999.",
+    "quotes": [
+     "1999年（平成11年）7月：旧駅舎が国の「登録有形文化財」登録。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1997,
+   "quote": "10月1日：駅舎を1.1キロメートル東側の現在地（仏坂下の初代駅舎の置かれていた位置とほぼ同じ位置）に移転新築（4代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "室蘭駅",
+    111901030
+   ],
+   [
+    "室蘭市",
+    112163613
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "室蘭市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E8%98%AD%E5%B8%82",
+    "revision": 112163613,
+    "revision_time": "2026-12-15T15:19:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%A4%E8%98%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q496667",
+    "chars": 4004
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉄港の駅と海運の歴史",
+     "quotes": [
+      "室蘭駅（むろらんえき）は、北海道室蘭市中央町4丁目にある北海道旅客鉄道（JR北海道）室蘭本線（支線）の駅で、室蘭支線の終着駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "室蘭駅の周りは、1891年に北海道炭礦鉄道がエトスケレップに仮桟橋を設置して以来、石炭の積み出しと海運の拠点となった地域である。1892年には室蘭駅が開業し、石炭船積みに使われた。",
+     "quotes": [
+      "1891年（明治24年）2月：北海道炭礦鉄道がエトスケレップに仮桟橋を400メートル設置。鉄道機材陸揚。",
+      "1892年（明治25年）\n上期：エトスケレップ仮桟橋を長さ657メートル、最大幅12メートルの正規桟橋に整備。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "炭鉄港",
+     "text": "炭鉄港は、旧室蘭駅舎を含む地域の名称として日本遺産に認定された語である。",
+     "quotes": [
+      "2019年（令和元年）5月：旧駅舎を含む「炭鉄港」が日本遺産に認定される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "準鉄道記念物",
+     "text": "準鉄道記念物は、旧駅舎が2010年10月に指定された文化財の区分である。",
+     "quotes": [
+      "2010年（平成22年）10月：旧駅舎が「準鉄道記念物」に指定。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "The current station building was relocated to its present site and newly built on October 1, 1997. Muroran Station is at Chuo Town in Muroran, and is the terminus of a branch of the Muroran Main Line."
+   }
+  ]
  }
 }

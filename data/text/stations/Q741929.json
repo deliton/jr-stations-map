@@ -2,7 +2,7 @@
  "station_id": "Q741929",
  "name_ja": "古市駅",
  "town": "Q877169",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -306,5 +306,88 @@
  "kana": {
   "name_ja": "古市駅",
   "kana": "ふるいちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "古市駅の周りは、北西と南東を山に挟まれた場所である。その間に住宅地が密集している。",
+   "en": "The area around Furuichi Station is sandwiched between mountains to the northwest and southeast. Residential areas are densely packed between them.",
+   "quotes": [
+    "北西と南東を山に挟まれた場所に位置し、その間を中心に住宅地が密集している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "古市駅は、西日本旅客鉄道（JR西日本）福知山線の駅である。駅は丹波篠山市古市字北側にあり、アーバンネットワークおよび「JR宝塚線」の愛称区間に含まれている。",
+   "en": "Furuichi Station is a station on the Fukuchiyama Line operated by West Japan Railway Company (JR West). The station is in Furuichi, Tamba-Sasayama City, and is included in the Urban Network and in the section nicknamed JR Takarazuka Line.",
+   "quotes": [
+    "古市駅（ふるいちえき）は、兵庫県丹波篠山市古市字北側にある、西日本旅客鉄道（JR西日本）福知山線の駅である。駅番号はJR-G67。",
+    "アーバンネットワークおよび「JR宝塚線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unattended station",
+    "ja": "駅に人が常駐しない駅として、古市駅は1984年に無人駅となる。",
+    "en": "A station where no staff are permanently stationed. Furuichi Station becomes an unattended station in 1984.",
+    "quotes": [
+     "1984年（昭和59年）3月10日：無人駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "古市駅 (兵庫県)",
+    112106485
+   ],
+   [
+    "丹波篠山市",
+    112203931
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丹波篠山市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82",
+    "revision": 112203931,
+    "revision_time": "2026-12-18T17:03:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 現代"
+    ],
+    "qid": "Q877169",
+    "chars": 703
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阪鶴鉄道の延伸と福知山線への編入",
+     "quotes": [
+      "1899年（明治32年）3月25日：阪鶴鉄道の三田駅 - 篠山駅（現在の篠山口駅）間延伸により開業。旅客・貨物の取り扱いを開始。",
+      "1912年（明治45年）3月1日：線路名称改定。阪鶴線の福知山駅以南が福知山線に改称し、当駅もその所属となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

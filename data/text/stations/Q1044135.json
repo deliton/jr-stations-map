@@ -2,7 +2,7 @@
  "station_id": "Q1044135",
  "name_ja": "花園駅",
  "town": "Q580186",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -349,5 +349,77 @@
  "kana": {
   "name_ja": "花園駅",
   "kana": "はなぞのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "花園の地名の由来となった法金剛院",
+   "en": "The temple that gave Hanazono its name",
+   "quotes": [
+    "駅北側は花園の地名の由来である法金剛院があり、さらに妙心寺や双ヶ丘（史跡）など緑が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "花園駅は京都市右京区にある、JR西日本山陰本線の駅である。「嵯峨野線」の愛称区間に含まれている。",
+   "en": "Hanazono Station is a JR West station on the San'in Main Line in Ukyō Ward, Kyoto. It is included in the section with the nickname Sagano Line.",
+   "quotes": [
+    "花園駅（はなぞのえき）は、京都府京都市右京区花園寺ノ内町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "「嵯峨野線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "花園駅 (京都府)",
+    110988017
+   ],
+   [
+    "右京区",
+    112074940
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "右京区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%B3%E4%BA%AC%E5%8C%BA",
+    "revision": 112074940,
+    "revision_time": "2026-12-08T16:08:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%B3%E4%BA%AC%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q580186",
+    "chars": 964
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは花園村であり、1931年に京都市に編入されて右京区が誕生した地域の一部である。",
+     "quotes": [
+      "1931年4月1日 - 葛野郡嵯峨町、太秦村、花園村、西院村、梅津村、京極村、梅ヶ畑村、松尾村、桂村、川岡村が京都市に編入、右京区が誕生。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -1131,24 +1131,22 @@
   "kana": "はこだてえき"
  },
  "story": {
-  "title": {
-   "ja": "北海道鉄道の開業と青函連絡船の発展",
-   "en": "Opening of the Hokkaido Railway and Development of the Aomori–Hakodate Ferry",
+  "title": null,
+  "intro": {
+   "ja": "箱館は天然の良港で、江戸時代から海産物交易の集積地として栄えてきた。",
+   "en": "The port, under its former name, is a natural good harbor that has flourished since the Edo period as a center for marine product trade.",
    "quotes": [
-    "1902年（明治35年）12月10日：北海道鉄道の函館駅（初代）が開業。",
-    "1908年（明治41年）\n3月7日：帝国鉄道庁直営の青函連絡航路（青函連絡船）が開設され、比羅夫丸が就航。"
+    "箱館は天然の良港で、江戸時代から松前、江差とともに「松前三港」または「蝦夷三湊」と和人に呼ばれたところで、海産物交易の集積地として栄えてきた。"
    ],
    "sources": [
-    "S1"
+    "S2"
    ]
   },
-  "intro": null,
   "today": {
-   "ja": "現在の駅舎は2003年に使用が開始された5代目である。JR北海道函館本線の駅であり、2016年の北海道新幹線開業に伴い、はこだてライナーが運行を開始した。",
-   "en": "The current station building is the fifth, in use since 2003. It is a station on the Hakodate Main Line operated by JR Hokkaido, and with the opening of the Hokkaido Shinkansen in 2016, a liner train service began operating.",
+   "ja": "函館駅は北海道函館市若松町にあり、北海道旅客鉄道（JR北海道）函館本線の駅である。",
+   "en": "Hakodate Station is in Wakamatsu Town, Hakodate, Hokkaido, and is a station on the Hakodate Main Line operated by JR Hokkaido.",
    "quotes": [
-    "2003年（平成15年）6月21日：5代目駅舎の使用開始 。また、青森駅、八戸駅との3駅間で姉妹駅（カップルステーション）を締結。",
-    "2016年（平成28年）\n3月15日：商業ゾーンがリニューアルオープン。\n3月26日：北海道新幹線開業に伴い、はこだてライナー運行開始。これに伴い新函館北斗駅方面への電車運行が開始された。また五稜郭駅を経由して当駅に乗り入れていた江差線が道南いさりび鉄道による道南いさりび鉄道線となり、これに伴い、当駅から本州方面へ直通する定期旅客列車は無くなり、再び道内完結列車のみの発着となった。"
+    "函館駅（はこだてえき）は、北海道函館市若松町にある北海道旅客鉄道（JR北海道）函館本線の駅である。"
    ],
    "sources": [
     "S1"
@@ -1156,13 +1154,13 @@
   },
   "glossary": [
    {
-    "term_ja": "青函連絡船",
-    "reading": null,
-    "term_en": "Aomori–Hakodate ferry",
-    "ja": "青函連絡船は、1988年に青函トンネルが開通したことに伴い廃止された、青森と函館を結ぶ連絡船である。",
-    "en": "The Aomori–Hakodate ferry was a ferry linking Aomori and Hakodate, which was abolished when the undersea tunnel opened in 1988.",
+    "term_ja": "函館桟橋仮乗降場",
+    "reading": "はこだてさんばしかりじょうこうじょう",
+    "term_en": "Hakodate Pier Temporary Boarding Platform",
+    "ja": "連絡船との接続列車のみが入線する、函館桟橋上の仮の乗降場である。",
+    "en": "A temporary platform on Hakodate Pier where only trains connecting with the ferries enter.",
     "quotes": [
-     "1988年（昭和63年）\n3月13日：青函トンネル開通に伴い、青函連絡船廃止。"
+     "6月16日：青函連絡船との接続を図るため、函館駅からやや離れていた函館桟橋上の連絡船の接岸場所付近に待合所（6月1日新設、それまでの船車連絡待合所は廃止）と函館桟橋仮乗降場（はこだてさんばしかりじょうこうじょう）を設置。連絡船との接続列車のみ入線し、運賃計算上は函館駅と同一とされた。"
     ],
     "source": "S1"
    }
@@ -1172,7 +1170,7 @@
    "quote": "2003年（平成15年）6月21日：5代目駅舎の使用開始 。また、青森駅、八戸駅との3駅間で姉妹駅（カップルステーション）を締結。",
    "source": "S1"
   },
-  "version": 1,
+  "version": 2,
   "model": "claude-haiku-5-5",
   "revisions": [
    [
@@ -1212,24 +1210,12 @@
   ],
   "dropped": [
    {
-    "kind": "intro",
+    "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "函館は江戸時代から松前、江差とともに「松前三港」と呼ばれ、海産物交易の集積地として栄えた。1859年に日本国内初となる対外貿易港として開港し、異国情緒豊かな街並みが残る。",
+     "text": "北海道鉄道の開業と青函連絡船の駅",
      "quotes": [
-      "箱館は天然の良港で、江戸時代から松前、江差とともに「松前三港」または「蝦夷三湊」と和人に呼ばれたところで、海産物交易の集積地として栄えてきた。",
-      "安政06年（1859年）：日米修好通商条約に伴い、箱館港が横浜港・長崎港とともに日本国内初の国際貿易港（交易港）として開港。外国人居留地を設置。"
-     ]
-    }
-   },
-   {
-    "kind": "glossary",
-    "reason": "quote not in source",
-    "item": {
-     "term": "函館桟橋駅",
-     "text": "函館桟橋駅は、青函連絡船との接続のために函館桟橋上に設けられた駅である。",
-     "quotes": [
-      "1924年（大正13年）\n10月4日：函館桟橋連絡待合所をコンクリート3階建てに改築し、函館桟橋駅として使用開始。函館駅 - 函館桟橋駅間（0.29km）延長、および函館桟橋駅が起点駅となる。"
+      "1902年（明治35年）12月10日：北海道鉄道の函館駅（初代）が開業。"
      ],
      "source": "S1"
     }

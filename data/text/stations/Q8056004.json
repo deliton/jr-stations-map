@@ -2,7 +2,7 @@
  "station_id": "Q8056004",
  "name_ja": "吉田駅",
  "town": "Q571051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -418,5 +418,114 @@
  "kana": {
   "name_ja": "吉田駅",
   "kana": "よしだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "燕市吉田地区の中心駅",
+   "en": "Central Station of Tsubame's Yoshida District",
+   "quotes": [
+    "燕市吉田地区（旧西蒲原郡吉田町）の中心駅で、越後線と弥彦線が接続する拠点駅でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "吉田駅の西口側には吉田の古くからの市街地が広がり、その北西側を走る県道223号沿いには西川の河川舟運で発達した古くからのまちなみが残る。",
+   "en": "The west exit side of Yoshida Station opens onto Yoshida's old urban area, and along Prefectural Route 223, which runs northwest of it, an old townscape that developed through river boat transport on a local river survives.",
+   "quotes": [
+    "西口側には吉田の古くからの市街地が広がる。",
+    "その北西側を走る県道223号沿いには西川の河川舟運で発達した古くからのまちなみが残る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "吉田駅は新潟県燕市にある東日本旅客鉄道（JR東日本）の駅である。越後線を所属線とし、弥彦線を加えた2路線が乗り入れている。",
+   "en": "Yoshida Station is a JR East station in Tsubame, Niigata Prefecture. The Echigo Line is its home line, and the Yahiko Line also runs into it, so two lines serve the station.",
+   "quotes": [
+    "吉田駅（よしだえき）は、新潟県燕市吉田堤町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "越後線を所属線とし、弥彦線を加えた2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "いちび",
+    "reading": null,
+    "term_en": "regular market",
+    "ja": "1・6のつく日に旭町ロータリー周辺で開かれる定期市のことである。",
+    "en": "A regular market held on days with 1 or 6 in the date, around the roundabout in the town.",
+    "quotes": [
+     "旭町ロータリー周辺では1・6のつく日には周辺で定期市（いちび）が開かれるほか、その北西側を走る県道223号沿いには西川の河川舟運で発達した古くからのまちなみが残る。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1962,
+   "quote": "7月26日：現在の駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉田駅 (新潟県)",
+    111774229
+   ],
+   [
+    "燕市",
+    112197633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "燕市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%B8%82",
+    "revision": 112197633,
+    "revision_time": "2026-12-18T07:52:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%87%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 飛鳥時代",
+     "歴史 / 年表 / 奈良時代",
+     "歴史 / 年表 / 平安時代",
+     "歴史 / 年表 / 鎌倉時代",
+     "歴史 / 年表 / 室町時代",
+     "歴史 / 年表 / 安土桃山時代",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代",
+     "歴史 / 行政区域の変遷",
+     "経済 / 産業 / 燕市における金属加工業の歴史"
+    ],
+    "qid": "Q571051",
+    "chars": 3941
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "管理駅",
+     "text": "周辺の無人駅を管理する駅のことである。",
+     "quotes": [
+      "1973年（昭和48年）12月1日：営業近代化に伴い、管理駅となる（越後曽根 - 小木ノ城間と弥彦 - 吉田間の無人駅を管理）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

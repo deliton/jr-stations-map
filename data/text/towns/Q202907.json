@@ -2,7 +2,7 @@
  "town_id": "Q202907",
  "name_ja": "大津市",
  "name_en": "Ōtsu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,7 +193,9 @@
    "quotes": [
     "667年（天智天皇6年） - 天智天皇が近江大津宮に都を定める。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "近江大津宮への遷都",
+   "title_en": "Relocation to Ōtsu Palace"
   },
   {
    "ja": "1662年、寛文近江・若狭地震が発生し、琵琶湖沿岸から京都にかけて多くの建物が倒壊し、多くの死者が出た。",
@@ -201,7 +203,9 @@
    "quotes": [
     "1662年（寛文元年） - 寛文近江・若狭地震が発生。琵琶湖沿岸から京都にかけて多くの建物が倒壊し、多くの死者が出る。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1994年、延暦寺が金閣寺、清水寺などと共に世界遺産に登録された。",
@@ -209,7 +213,9 @@
    "quotes": [
     "1994年（平成6年） - 「世界の文化遺産及び自然遺産の保護に関する条約」（世界遺産条約）に基づいて、延暦寺が金閣寺、清水寺などと共に世界遺産に登録される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "延暦寺の世界遺産登録",
+   "title_en": "World Heritage listing of Enryaku-ji"
   },
   {
    "ja": "2003年、大津市が古都保存法に基づき全国で10番目の古都に指定された。",
@@ -217,9 +223,19 @@
    "quotes": [
     "2003年（平成15年）10月10日 - 古都保存法に基づき、全国で10番目の古都に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大津市の古都指定",
+   "title_en": "Ōtsu City designated as an ancient capital"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "寛文近江・若狭地震の被害"
+  }
+ ]
 }

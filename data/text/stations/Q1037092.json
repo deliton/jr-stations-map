@@ -2,7 +2,7 @@
  "station_id": "Q1037092",
  "name_ja": "加島駅",
  "town": "Q11398606",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,5 +173,96 @@
  "kana": {
   "name_ja": "加島駅",
   "kana": "かしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鍛冶職人の島から歌島村へ",
+   "en": "From Blacksmiths' Island to Utajima Village",
+   "quotes": [
+    "地名の由来については、「假島」が転化したという説や、鍛冶職人が多く住んでいた島・「鍛治島」から転化したとする説などがある。",
+    "1889年の町村制実施により、加島・御幣島・野里の3村が合併して西成郡歌島村となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "奈良時代ごろは宿場町として栄え、江戸時代までには摂津国西成郡加島村となった。",
+   "en": "During the Nara period it prospered as a post town, and by the Edo period it had become Kashima Village in a former province near Osaka.",
+   "quotes": [
+    "奈良時代ごろ宿場町として栄えた。",
+    "江戸時代までには摂津国西成郡加島村となり、鍛冶集住地の地盤を活かして鋳銭場が設置されていた時期もあった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "加島駅は大阪市淀川区にある西日本旅客鉄道のJR東西線の駅である。駅の南側は西淀川区に接している。",
+   "en": "Kashima Station is a station on the JR Tōzai Line, operated by JR West, in Yodogawa Ward, Osaka. The south side of the station borders a neighboring ward.",
+   "quotes": [
+    "加島駅（かしまえき）は、大阪府大阪市淀川区加島三丁目にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。",
+    "駅南側は西淀川区に接している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "青海波",
+    "reading": null,
+    "term_en": "Seigaiha (Blue Ocean Waves)",
+    "ja": "島に打ち寄せる波をイメージした駅シンボルの名称である。",
+    "en": "The name of the station symbol, evoking waves breaking against an island.",
+    "quotes": [
+     "駅シンボルは当駅付近に「島」のつく地名が多く存在することから、その「島」に打ち寄せる波をイメージした「青海波」である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "歌島村",
+    "reading": null,
+    "term_en": "Utajima Village",
+    "ja": "加島・御幣島・野里の3村が合併して西成郡に成立した村である。",
+    "en": "The village formed when the three villages of Kashima, Mitejima and Nozato merged.",
+    "quotes": [
+     "1889年の町村制実施により、加島・御幣島・野里の3村が合併して西成郡歌島村となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加島駅",
+    111102900
+   ],
+   [
+    "加島",
+    110452104
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "加島",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%B3%B6",
+    "revision": 110452104,
+    "revision_time": "2026-07-29T06:27:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8A%A0%E5%B3%B6&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11398606",
+    "chars": 532
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7877840",
  "name_ja": "羽後飯塚駅",
  "town": "Q646780",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,5 +246,95 @@
  "kana": {
   "name_ja": "羽後飯塚駅",
   "kana": "うごいいづかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省の駅として開業した歴史",
+   "en": "History as a Ministry of Railways station",
+   "quotes": [
+    "1927年（昭和2年）11月17日：鉄道省の駅として南秋田郡飯田川村に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "羽後飯塚駅は1927年に鉄道省の駅として南秋田郡飯田川村に開業した。駅の周りは、1947年に昭和天皇の戦後巡幸でお召し列車が運転された場所である。",
+   "en": null,
+   "quotes": [
+    "1927年（昭和2年）11月17日：鉄道省の駅として南秋田郡飯田川村に開業。",
+    "1947年（昭和22年）8月12日：昭和天皇の戦後巡幸があり、お召し列車が鷹ノ巣駅発 - 羽後飯塚駅着、羽後飯塚駅発 - 秋田駅着で運転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "羽後飯塚駅は秋田県潟上市にあるJR東日本奥羽本線の駅である。駅の周りには酒蔵を改造したギャラリーや飯田川郵便局などがある。",
+   "en": "Ugo-Iizuka Station is a station on the Ōu Main Line operated by JR East, in Katagami, Akita Prefecture. Around the station are a gallery converted from a sake brewery and a post office.",
+   "quotes": [
+    "羽後飯塚駅（うごいいづかえき）は、秋田県潟上市飯田川飯塚樋ノ下にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "小玉醸造 - 酒蔵を改造したギャラリーがあり、中村征夫の作品を中心に展示。",
+    "飯田川郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "お召し列車",
+    "reading": null,
+    "term_en": "Imperial train",
+    "ja": "お召し列車は天皇などが乗る列車である。",
+    "en": "The imperial train carries the emperor and others.",
+    "quotes": [
+     "1947年（昭和22年）8月12日：昭和天皇の戦後巡幸があり、お召し列車が鷹ノ巣駅発 - 羽後飯塚駅着、羽後飯塚駅発 - 秋田駅着で運転。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2016,
+   "quote": "12月23日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽後飯塚駅",
+    109237914
+   ],
+   [
+    "潟上市",
+    112196862
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "潟上市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%BD%9F%E4%B8%8A%E5%B8%82",
+    "revision": 112196862,
+    "revision_time": "2026-12-18T06:53:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%BD%9F%E4%B8%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q646780",
+    "chars": 217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Ugo-Iizuka Station opened in 1927 as a Ministry of Railways station in a village in what was then Minamiakita District. The area around the station was the site of an imperial train run during the Emperor's postwar tour in 1947."
+   }
+  ]
  }
 }

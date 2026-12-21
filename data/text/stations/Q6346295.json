@@ -2,7 +2,7 @@
  "station_id": "Q6346295",
  "name_ja": "加布里駅",
  "town": "Q1011145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,89 @@
  "kana": {
   "name_ja": "加布里駅",
   "kana": "かふりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北九州鉄道の駅として開設された歴史",
+   "en": "History as a station opened by a former railway company",
+   "quotes": [
+    "1924年（大正13年）4月1日：北九州鉄道の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "加布里は1889年に加布里村として発足し、1931年に前原町と合併した地域である。",
+   "en": "Kafuri was established as Kafuri Village in 1889 and merged with a neighboring town in 1931.",
+   "quotes": [
+    "1889年4月1日 - 町村制施行。現・糸島市域に下記14村が発足。",
+    "怡土郡: 福吉村・深江村・一貴山村・長飯本村・加布里村・雷山村・怡土村",
+    "1931年4月1日 - 前原町・波多江村・加布里村が新設合併し、改めて前原町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "加布里駅は、糸島市にある九州旅客鉄道（JR九州）筑肥線の駅である。駅番号はJK10である。",
+   "en": "Kafuri Station is a station on the Chikuhi Line of JR Kyushu in Itoshima. Its station number is JK10.",
+   "quotes": [
+    "加布里駅（かふりえき）は、福岡県糸島市神在東四丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "駅番号はJK10。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新設合併",
+    "reading": null,
+    "term_en": "consolidation",
+    "ja": "対等の関係で、発足時に旧市町を廃止して新たな市町をつくる合併である。",
+    "en": "A merger of equals in which the former municipalities are abolished and a new city or town is created when it forms.",
+    "quotes": [
+     "合併の方式は、周辺部となる旧2町に配慮し「新設合併」（対等合併、発足時に旧3市町を廃止）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加布里駅",
+    110328420
+   ],
+   [
+    "糸島市",
+    112226274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B3%B6%E5%B8%82",
+    "revision": 112226274,
+    "revision_time": "2026-12-20T11:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 合併までの経緯"
+    ],
+    "qid": "Q1011145",
+    "chars": 2379
+   }
+  ],
+  "dropped": []
  }
 }

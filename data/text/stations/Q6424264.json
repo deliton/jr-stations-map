@@ -2,7 +2,7 @@
  "station_id": "Q6424264",
  "name_ja": "小塙駅",
  "town": "Q847562",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -99,5 +99,86 @@
  "kana": {
   "name_ja": "小塙駅",
   "kana": "こばなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "烏山城の築城から始まる町の歴史",
+   "en": "Town History Begins with Karasuyama Castle's Construction",
+   "quotes": [
+    "1418年（応永25年） 沢村五郎資重が稲積城から烏山城址（寿亀山:現在の那須烏山市城山）に烏山城を築いたのがこの町の始まりである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "小塙駅は那須烏山市小塙にある駅である。那須烏山市では1418年に沢村五郎資重が烏山城を築いたことから町が始まった。",
+   "en": "Kobana Station is a station in Kobana, Nasukarasuyama. In Nasukarasuyama, a local lord named Sawamura Gorō Shigesuke built Karasuyama Castle in 1418, and the town began from it.",
+   "quotes": [
+    "小塙駅（こばなえき）は、栃木県那須烏山市小塙にある、東日本旅客鉄道（JR東日本）烏山線の駅である。",
+    "1418年（応永25年） 沢村五郎資重が稲積城から烏山城址（寿亀山:現在の那須烏山市城山）に烏山城を築いたのがこの町の始まりである。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小塙駅は那須烏山市小塙にあり、東日本旅客鉄道（JR東日本）の烏山線の駅である。周辺に小学校がないため、大金 - 小塙を通学する小学生が多い。",
+   "en": "Kobana Station is in Kobana, Nasukarasuyama, and is a station on the JR East Karasuyama Line. Because there is no elementary school nearby, many elementary school students commute between Ōgane and Kobana.",
+   "quotes": [
+    "小塙駅（こばなえき）は、栃木県那須烏山市小塙にある、東日本旅客鉄道（JR東日本）烏山線の駅である。",
+    "周辺に小学校がないため、一駅ながらも大金 - 小塙を通学する小学生がとても多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "程村紙",
+    "reading": null,
+    "term_en": "Thick washi paper",
+    "ja": "程村紙は厚手の和紙であり、程村は那須烏山市下境地区にあった地名に由来する。",
+    "en": "Thick washi paper, named after a former place name in a district of Nasukarasuyama.",
+    "quotes": [
+     "程村紙（ほどむらし=厚手の和紙、程村は現那須烏山市下境地区にあった地名に由来、和紙伝来の起源は諸説ある）を創製。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小塙駅",
+    111427882
+   ],
+   [
+    "那須烏山市",
+    111951852
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那須烏山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E7%83%8F%E5%B1%B1%E5%B8%82",
+    "revision": 111951852,
+    "revision_time": "2026-11-29T08:38:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E9%A0%88%E7%83%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 鎌倉時代から江戸時代まで",
+     "歴史 / 現代以降"
+    ],
+    "qid": "Q847562",
+    "chars": 1382
+   }
+  ],
+  "dropped": []
  }
 }

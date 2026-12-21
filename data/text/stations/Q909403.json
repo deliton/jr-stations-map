@@ -2,7 +2,7 @@
  "station_id": "Q909403",
  "name_ja": "稲毛駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -361,5 +361,105 @@
  "kana": {
   "name_ja": "稲毛駅",
   "kana": "いなげえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "明治初期には文人墨客に愛された別荘地・保養地である。昭和初期には軍郷として古くから栄えた街である。",
+   "en": "In the early Meiji period, it was a villa and health resort loved by literati and artists. In the early Shōwa period, it flourished as a military town from long ago.",
+   "quotes": [
+    "明治初期には文人墨客に愛された別荘地・保養地として、また昭和初期には軍郷として古くから栄えた街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は千葉市稲毛区の中心駅である。総武快速線と総武緩行線の2系統が停車する。",
+   "en": "This station is the central station of Inage Ward, Chiba. Two lines stop here: the rapid line and the local line.",
+   "quotes": [
+    "千葉市都市計画マスタープランによる重要地域拠点（副都心機能）を有する稲毛区の中心駅である。",
+    "運転系統としては、快速線を走行する総武快速線、および緩行線を走行する総武緩行線の2系統が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "稲毛海気療養所",
+    "reading": null,
+    "term_en": "Inage Sea-Air Sanatorium",
+    "ja": "1888年に医学士の濱野昇が設立した施設で、後に海気館と呼ばれた。",
+    "en": "Founded in 1888 by a doctor of medicine, it was later known as the sea-air hall.",
+    "quotes": [
+     "1888年（明治21年）、県内初の海水浴場が開かれ、同年、医学士の濱野昇により「稲毛海気療養所」（後の海気館）が設立。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ペリエ稲毛",
+    "reading": null,
+    "term_en": "Inage station building",
+    "ja": "千葉ステーションビルの駅ビルであり、駅ナカ商業施設である。",
+    "en": "It is a station building operated by a Chiba station building company, and a shopping facility inside the station.",
+    "quotes": [
+     "千葉ステーションビルの駅ビルであるペリエ稲毛（Perie）や総合スーパーのイオン稲毛店のほか、居酒屋、レストランなどの飲食店、アミューズメント施設などが点在している。",
+     "駅ナカ商業施設として「ペリエ稲毛」があり、専用の改札口が併設されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "稲毛駅",
+    111899087
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "軍郷と海浜リゾートの街",
+     "quotes": [
+      "明治初期には文人墨客に愛された別荘地・保養地として、また昭和初期には軍郷として古くから栄えた街である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

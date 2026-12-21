@@ -2,7 +2,7 @@
  "station_id": "Q1065988",
  "name_ja": "拝島駅",
  "town": "Q212494",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -494,5 +494,92 @@
  "kana": {
   "name_ja": "拝島駅",
   "kana": "はいじまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "拝島駅は東京都昭島市と福生市にまたがり、JR東日本・JR貨物・西武鉄道の駅である。今の駅舎は、2010年3月に橋上駅舎化工事が完了した駅舎である。",
+   "en": "Haijima Station straddles Akishima and Fussa in Tokyo, and is a station of JR East, JR Freight and Seibu Railway. The current station building is the station building whose elevated-concourse conversion work was completed in March 2010.",
+   "quotes": [
+    "拝島駅（はいじまえき）は、東京都昭島市と福生市にまたがる、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・西武鉄道の駅である。",
+    "2010年（平成22年）3月：橋上駅舎化工事完了。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "拝島駅",
+    111995473
+   ],
+   [
+    "昭島市",
+    111878675
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "昭島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%B3%B6%E5%B8%82",
+    "revision": 111878675,
+    "revision_time": "2026-11-23T14:09:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%AD%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 主な事件・事故・出来事など"
+    ],
+    "qid": "Q212494",
+    "chars": 1894
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宿場町から軍需工場・住宅地の街へ",
+     "quotes": [
+      "1652年より八王子千人同心が日光勤番の任務をする際に、拝島の渡しを通り往来をしていたため、拝島宿は人馬の継ぎたて役となり、次第に宿場町として栄えてきた。",
+      "1922年に設置された立川飛行場が1933年に陸軍専用になったことを受け、立川飛行場に近かったこの地域は、航空機製造などの大規模な軍需工場が建設されるようになった。",
+      "戦後は都心への通勤圏として近郊住宅地が発展し、大型団地建設などで人口がさらに増加し、ベッドタウンとなった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "拝島は江戸時代に人馬の継ぎたて役を担い、宿場町として栄えた地域である。昭和に入ると立川飛行場に近いことから、航空機製造などの大規模な軍需工場が建設された地域である。",
+     "quotes": [
+      "1652年より八王子千人同心が日光勤番の任務をする際に、拝島の渡しを通り往来をしていたため、拝島宿は人馬の継ぎたて役となり、次第に宿場町として栄えてきた。",
+      "1922年に設置された立川飛行場が1933年に陸軍専用になったことを受け、立川飛行場に近かったこの地域は、航空機製造などの大規模な軍需工場が建設されるようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2010,
+     "quote": "2010年（平成22年）3月：橋上駅舎化工事完了。"
+    }
+   }
+  ]
  }
 }

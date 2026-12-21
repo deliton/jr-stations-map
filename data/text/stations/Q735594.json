@@ -2,7 +2,7 @@
  "station_id": "Q735594",
  "name_ja": "熊谷駅",
  "town": "Q41106",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -514,5 +514,122 @@
  "kana": {
   "name_ja": "熊谷駅",
   "kana": "くまがやえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "上野駅 - 熊谷駅間の開業から始まる駅の歴史",
+   "en": "History Beginning with the Ueno Station to Kumagaya Station Opening",
+   "quotes": [
+    "7月28日：上野駅 - 熊谷駅間の日本鉄道第1期線（現在の高崎線）の駅（当時終着駅）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "熊谷駅は埼玉県熊谷市にある、東日本旅客鉄道（JR東日本）・秩父鉄道の駅である。熊谷市により正面口・南口・東口の入口に冷却ミストが設置されている。",
+   "en": "Kumagaya Station is in Kumagaya, Saitama Prefecture, and is served by JR East and a private railway company. Kumagaya has installed cooling mist at the entrances to the main, south and east exits.",
+   "quotes": [
+    "熊谷駅（くまがやえき）は、埼玉県熊谷市にある、東日本旅客鉄道（JR東日本）・秩父鉄道の駅である。",
+    "熊谷市により「あっぱれ・天晴・熊谷駅広場冷却ミスト事業」として、正面口・南口・東口の入口に冷却ミストが設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "正面口",
+    "reading": null,
+    "term_en": "Main entrance",
+    "ja": "出入口に面するロータリーを熊谷市が「正面口」と呼称し、利用者には「北口」で定着している。",
+    "en": "The city of Kumagaya calls the roundabout facing the exit the \"main entrance,\" but users have settled on calling it the \"north exit.\"",
+    "quotes": [
+     "出入口に面するロータリーを管理する熊谷市は「正面口」と呼称しているが、利用者には「北口」で定着している。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ラグビーロード",
+    "reading": null,
+    "term_en": "Rugby Road",
+    "ja": "熊谷ラグビー場へとつながる「ラグビータウン熊谷」の象徴的道路である。",
+    "en": "It is the signature road of the town's rugby branding, leading to the local rugby ground.",
+    "quotes": [
+     "ラグビーロード（埼玉県道91号熊谷停車場線） ※熊谷ラグビー場へとつながる「ラグビータウン熊谷」の象徴的道路"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熊谷駅",
+    112193980
+   ],
+   [
+    "熊谷市",
+    111599632
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊谷市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E5%B8%82",
+    "revision": 111599632,
+    "revision_time": "2026-11-01T08:11:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E8%B0%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 旧町名",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q41106",
+    "chars": 3444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "駅の周辺は旧熊谷宿に近く、熊谷市の中心市街地として発展してきた。1883年の開業後、鉄道の駅として周辺の発展を支えてきた。",
+     "quotes": [
+      "また、付近は旧熊谷宿にも近いことから熊谷市の中心市街地として発展してきた。",
+      "7月28日：上野駅 - 熊谷駅間の日本鉄道第1期線（現在の高崎線）の駅（当時終着駅）として開業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "東口（ティアラ口）",
+     "text": "熊谷駅東地区市街地再開発事業の中心施設として開業した駅直結の複合商業施設ティアラ21に設けられた出入口である。",
+     "quotes": [
+      "熊谷駅東地区市街地再開発事業の中心施設として2004年11月20日に開業した駅直結の複合商業施設ティアラ21に設けられた出入口。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1987,
+     "quote": "4月24日：駅ビル・アズ開業。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5389283",
  "name_ja": "襟野々駅",
  "town": "Q1205751",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,5 +94,79 @@
  "kana": {
   "name_ja": "襟野々駅",
   "kana": "えりののえき"
+ },
+ "story": {
+  "title": {
+   "ja": "深尾氏の城下町として栄えた佐川町",
+   "en": null,
+   "quotes": [
+    "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "襟野々駅のある佐川町は、江戸時代に土佐藩筆頭家老の深尾氏の城下町として栄えた場所である。",
+   "en": "Sakawa Town, where Erinono Station is located, prospered in the Edo period as a castle town of the Fukao clan, chief senior retainers of the Tosa domain.",
+   "quotes": [
+    "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "襟野々駅は佐川町にある四国旅客鉄道（JR四国）土讃線の駅である。駅の周囲には田園が広がる。",
+   "en": "Erinono Station is a station on the Dosan Line of JR Shikoku (Shikoku Railway Company) in Sakawa Town. Rice fields spread around the station.",
+   "quotes": [
+    "襟野々駅（えりののえき）は、高知県高岡郡佐川町永野にある四国旅客鉄道（JR四国）土讃線の駅である。",
+    "周囲には田園が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "襟野々駅",
+    110682418
+   ],
+   [
+    "佐川町",
+    112226045
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐川町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%B7%9D%E7%94%BA",
+    "revision": 112226045,
+    "revision_time": "2026-12-20T11:04:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1205751",
+    "chars": 700
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Sakawa, Once a Castle Town of the Fukao Clan"
+   }
+  ]
  }
 }

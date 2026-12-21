@@ -2,7 +2,7 @@
  "station_id": "Q7678300",
  "name_ja": "滝水駅",
  "town": "Q733681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -100,5 +100,92 @@
  "kana": {
   "name_ja": "滝水駅",
   "kana": "たきみずえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "波野村",
+    "reading": null,
+    "term_en": "Namino Village",
+    "ja": "波野村は、1889年4月1日の町村制度施行により発足した村の一つである。",
+    "en": "Namino Village was one of the villages established on April 1, 1889, when the town and village system came into effect.",
+    "quotes": [
+     "1889年4月1日 - 町村制度施行により、現在の市域にあたる以下の各村が発足。",
+     "阿蘇郡内牧村・黒川村・永水村・尾ヶ石村・山田村・宮地村・古城村・中通村・坂梨村・波野村"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滝水駅",
+    110372570
+   ],
+   [
+    "阿蘇市",
+    112228054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿蘇市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B8%82",
+    "revision": 112228054,
+    "revision_time": "2026-12-20T14:00:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%98%87%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q733681",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧・波野村の中心駅としての歴史",
+     "quotes": [
+      "旧・波野村の中心駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "滝水駅の周りは、阿蘇郡の一部であった時代を経て、1889年に波野村などが発足した地域である。1928年に豊肥本線の玉来 - 宮地間の開業とともに開業し、旧・波野村の中心駅となった。",
+     "quotes": [
+      "1928年（昭和3年）12月2日：鉄道省（後に日本国有鉄道）豊肥本線玉来 - 宮地間とともに開業。",
+      "旧・波野村の中心駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "滝水駅は熊本県阿蘇市波野大字滝水にあり、九州旅客鉄道（JR九州）豊肥本線の駅である。駅前には熊本県道41号高森波野線が通り、阿蘇市役所波野支所と波野郵便局がある。",
+     "quotes": [
+      "滝水駅（たきみずえき）は、熊本県阿蘇市波野大字滝水にある、九州旅客鉄道（JR九州）豊肥本線の駅。",
+      "熊本県道41号高森波野線（駅前道路）",
+      "阿蘇市役所波野支所",
+      "波野郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

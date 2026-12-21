@@ -2,7 +2,7 @@
  "station_id": "Q6808127",
  "name_ja": "女鹿駅",
  "town": "Q1347481",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -156,5 +156,82 @@
  "kana": {
   "name_ja": "女鹿駅",
   "kana": "めがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "女鹿駅がある遊佐町は、江戸時代に庄内藩が置かれた地域である。駅は1962年に国鉄の女鹿信号場として新設された。",
+   "en": "Yuza Town, where Mega Station is located, was the site of Shōnai Domain in the Edo period. The station was newly opened in 1962 as the Mega signal station of JNR.",
+   "quotes": [
+    "江戸時代には庄内藩が置かれた。",
+    "1962年（昭和37年）10月30日：国鉄の女鹿信号場として飽海郡遊佐町に新設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "女鹿駅は山形県遊佐町にあり、JR東日本羽越本線の駅である。停車する列車は酒田 - 秋田間の普通列車のうち一部のみで、その他の列車はすべて通過する。",
+   "en": "Mega Station is in Yuza Town, Yamagata Prefecture, and is a station on the Uetsu Main Line of JR East. Only some local trains between Sakata and Akita stop here; all other trains pass through.",
+   "quotes": [
+    "女鹿駅（めがえき）は、山形県飽海郡遊佐町吹浦字女鹿にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "停車する列車は酒田 - 秋田間を運行する普通列車のうち、上りが朝6時と7時だけ、下りが12時・夕方16時、18時、19時の計6本が停車するのみで、その他の列車はすべて通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2016,
+   "quote": "2016年（平成28年）3月：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "女鹿駅",
+    106285660
+   ],
+   [
+    "遊佐町",
+    112197173
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遊佐町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%8A%E4%BD%90%E7%94%BA",
+    "revision": 112197173,
+    "revision_time": "2026-12-18T07:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%8A%E4%BD%90%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身有名人 / 歴史上"
+    ],
+    "qid": "Q1347481",
+    "chars": 1270
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄の信号場から駅へ、分割民営化で昇格",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道（JR東日本）の駅となる。駅に昇格。女鹿駅開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

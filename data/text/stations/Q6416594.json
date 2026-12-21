@@ -2,7 +2,7 @@
  "station_id": "Q6416594",
  "name_ja": "岸本駅",
  "town": "Q1204493",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -150,5 +150,125 @@
  "kana": {
   "name_ja": "岸本駅",
   "kana": "きしもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "岸本駅は1919年に鉄道院伯備北線の伯耆大山駅 - 伯耆溝口駅間の開通時に開設された駅である。2005年に西伯郡岸本町と日野郡溝口町が合併して伯耆町が発足し、駅は伯耆町の代表駅である。",
+   "en": "Kishimoto Station opened in 1919 with the opening of the former Railway Agency line between Hōki-Daisen Station and Hōki-Mizoguchi Station. In 2005 Kishimoto Town and Mizoguchi Town merged to form Hōki-chō, and the station is the representative station of Hōki-chō.",
+   "quotes": [
+    "1919年（大正8年）8月10日：鉄道院伯備北線（現・伯備線）伯耆大山駅 - 伯耆溝口駅間開通時に開設。",
+    "2005年（平成17年）1月1日 - 西伯郡岸本町・日野郡溝口町が合併して伯耆町が発足。",
+    "伯耆町の代表駅でもある。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岸本駅は西日本旅客鉄道伯備線の駅であり、鳥取県西伯郡伯耆町にある。2017年4月1日に簡易委託が解除され、完全無人駅となった。",
+   "en": "Kishimoto Station is a station on the Hakubi Line operated by JR West, in Hōki-chō, Tottori Prefecture. On April 1, 2017, its simplified commissioning ended and it became a fully unmanned station.",
+   "quotes": [
+    "岸本駅（きしもとえき）は、鳥取県西伯郡伯耆町押口（おさえぐち）字三日市上にある西日本旅客鉄道（JR西日本）伯備線の駅である。",
+    "2017年（平成29年）4月1日：簡易委託解除、完全無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "貨物取扱廃止",
+    "reading": null,
+    "term_en": "discontinuation of freight handling",
+    "ja": "貨物取扱廃止は、岸本駅で貨物を扱う業務が1963年に終わったことである。",
+    "en": "Discontinuation of freight handling means that the work of handling freight at Kishimoto Station ended in 1963.",
+    "quotes": [
+     "1963年（昭和38年）2月1日：貨物取扱廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、岸本駅はJR西日本の駅となった。",
+    "en": "Through the JNR breakup and privatization, Kishimoto Station became a station of JR West.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岸本駅",
+    111029894
+   ],
+   [
+    "伯耆町",
+    112204376
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伯耆町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%AF%E8%80%86%E7%94%BA",
+    "revision": 112204376,
+    "revision_time": "2026-12-18T17:58:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%AF%E8%80%86%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "出身有名人 / 歴史上の人物"
+    ],
+    "qid": "Q1204493",
+    "chars": 90
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と伯耆町の代表駅",
+     "quotes": [
+      "岸本駅（きしもとえき）は、鳥取県西伯郡伯耆町押口（おさえぐち）字三日市上にある西日本旅客鉄道（JR西日本）伯備線の駅である。伯耆町の代表駅でもある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅化",
+     "text": "無人駅化は、駅に駅員がいない状態になることである。",
+     "quotes": [
+      "1971年（昭和46年）2月1日：荷物扱い廃止、無人駅化。その後、簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託は、駅の業務を外部に委託する形態である。",
+     "quotes": [
+      "1971年（昭和46年）2月1日：荷物扱い廃止、無人駅化。その後、簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

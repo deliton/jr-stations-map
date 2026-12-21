@@ -2,7 +2,7 @@
  "station_id": "Q7677303",
  "name_ja": "高瀬駅",
  "town": "Q205526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -133,5 +133,83 @@
  "kana": {
   "name_ja": "高瀬駅",
   "kana": "たかせえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "高瀬駅は山形市にあるJR東日本仙山線の駅である。1999年に駅舎が改築された。",
+   "en": "Takase Station is a station on the JR East Senzan Line in Yamagata. The station building was rebuilt in 1999.",
+   "quotes": [
+    "高瀬駅（たかせえき）は、山形県山形市大字下東山にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+    "1999年（平成11年）：駅舎を改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高瀬駅 (山形県)",
+    106125914
+   ],
+   [
+    "山形市",
+    112196973
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山形市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%B8%82",
+    "revision": 112196973,
+    "revision_time": "2026-12-18T07:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%BD%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から鎌倉時代",
+     "歴史 / 室町から安土桃山時代",
+     "歴史 / 江戸時代から市制施行以前",
+     "歴史 / 市制施行以後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q205526",
+    "chars": 2662
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高瀬村の山形市編入",
+     "quotes": [
+      "10月1日 - 東村山郡大郷村・金井村・高瀬村・楯山村・出羽村・明治村・南村山郡滝山村・東沢村・南沼原村を編入。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高瀬村は1954年に山形市へ編入された地域である。",
+     "quotes": [
+      "10月1日 - 東村山郡大郷村・金井村・高瀬村・楯山村・出羽村・明治村・南村山郡滝山村・東沢村・南沼原村を編入。"
+     ]
+    }
+   }
+  ]
  }
 }

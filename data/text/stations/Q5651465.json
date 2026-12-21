@@ -2,7 +2,7 @@
  "station_id": "Q5651465",
  "name_ja": "羽生田駅",
  "town": "Q1155155",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -204,5 +204,115 @@
  "kana": {
   "name_ja": "羽生田駅",
   "kana": "はにゅうだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "羽生田駅は北越鉄道の駅として1903年に開業した。駅の周りは田上村や羽生田村などが合併して田上町となった地域である。",
+   "en": "Hanyūda Station opened in 1903 as a station of a private railway. The area around the station is where Tagami Village and Hanyūda Village merged to form Tagami.",
+   "quotes": [
+    "1903年（明治36年）4月19日：北越鉄道の駅として矢代田 - 加茂間に新設開業。",
+    "1901年11月1日 - 田上村、羽生田村、保明村、横場村が合併し、田上村となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "羽生田駅は東日本旅客鉄道信越本線の駅である。駅前は商店や住宅、工場が混在し、駅裏手は新興住宅地となっている。",
+   "en": "Hanyūda Station is a station on the Shin'etsu Main Line of JR East. In front of the station, shops, houses and factories are mixed together, and behind the station is a new residential area.",
+   "quotes": [
+    "羽生田駅（はにゅうだえき）は、新潟県南蒲原郡田上町羽生田にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "駅前は商店や住宅、工場が混在する。駅裏手は新興住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国有化",
+    "reading": null,
+    "term_en": "nationalization",
+    "ja": "北越鉄道が国有化され、帝国鉄道庁（国有鉄道）の駅となる。",
+    "en": "The private railway is nationalized and the station becomes a station of the Imperial Railway Agency (national railway).",
+    "quotes": [
+     "1907年（明治40年）8月1日：北越鉄道が国有化され、帝国鉄道庁（国有鉄道）の駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、JR東日本の駅となる。",
+    "en": "Through the division and privatization of JNR, the station becomes a station of JR East.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）12月：現駅舎の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽生田駅",
+    111941220
+   ],
+   [
+    "田上町",
+    112197978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田上町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E4%B8%8A%E7%94%BA",
+    "revision": 112197978,
+    "revision_time": "2026-12-18T08:17:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E4%B8%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155155",
+    "chars": 204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北越鉄道の開業と田上町の歩み",
+     "quotes": [
+      "1903年（明治36年）4月19日：北越鉄道の駅として矢代田 - 加茂間に新設開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "終日無人化",
+     "text": "終日無人化により駅に係員がいない状態となる。",
+     "quotes": [
+      "2023年（令和5年）3月18日：終日無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

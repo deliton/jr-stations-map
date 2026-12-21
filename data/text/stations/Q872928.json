@@ -2,7 +2,7 @@
  "station_id": "Q872928",
  "name_ja": "高久駅",
  "town": "Q636416",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,5 +162,79 @@
  "kana": {
   "name_ja": "高久駅",
   "kana": "たかくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高久駅",
+    111428096
+   ],
+   [
+    "那須町",
+    112048313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那須町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E7%94%BA",
+    "revision": 112048313,
+    "revision_time": "2026-12-06T13:34:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E9%A0%88%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 旧石器時代",
+     "歴史 / 縄文時代",
+     "歴史 / 古墳時代",
+     "歴史 / 飛鳥時代",
+     "歴史 / 奈良時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 江戸時代",
+     "歴史 / 近代"
+    ],
+    "qid": "Q636416",
+    "chars": 1699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "那須温泉と那須町の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "高久信号場",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1965,
+     "quote": "1965年（昭和40年）10月21日：新駅舎完工記念式典を開催。"
+    }
+   }
+  ]
  }
 }

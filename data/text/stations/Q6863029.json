@@ -2,7 +2,7 @@
  "station_id": "Q6863029",
  "name_ja": "南大分駅",
  "town": "Q199609",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -278,5 +278,84 @@
  "kana": {
   "name_ja": "南大分駅",
   "kana": "みなみおおいたえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "田んぼが広がっていた駅周辺",
+   "en": "Station area once covered in rice paddies",
+   "quotes": [
+    "かつて、駅周辺は田んぼが広がっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "南大分駅は大分県大分市永興にある、九州旅客鉄道（JR九州）久大本線の駅である。駅の北には団地、南側には大石町などの住宅地が広がっている。",
+   "en": "Minami-Ōita Station is a station on the Kyūdai Main Line operated by JR Kyushu, located in Ryōgo, Ōita-shi, Ōita Prefecture. A housing complex lies north of the station, and residential areas spread to the south.",
+   "quotes": [
+    "南大分駅（みなみおおいたえき）は、大分県大分市永興（りょうご）三丁目にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "現在では、駅の北には団地（城南団地、旭町）、南側には大石町などといった住宅地が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1993,
+   "quote": "1993年（平成5年）3月27日：コンビニ一体駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南大分駅",
+    110354261
+   ],
+   [
+    "大分市",
+    112228313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大分市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E5%B8%82",
+    "revision": 112228313,
+    "revision_time": "2026-12-20T14:20:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%88%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代",
+     "歴史 / 市内の主な事件・事故・災害等",
+     "地域 / 歴史施設"
+    ],
+    "qid": "Q199609",
+    "chars": 2697
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南大分駅の周辺は、かつて田んぼが広がっていた場所である。",
+     "quotes": [
+      "かつて、駅周辺は田んぼが広がっていた。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

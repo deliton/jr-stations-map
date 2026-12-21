@@ -2,7 +2,7 @@
  "station_id": "Q5510021",
  "name_ja": "伏木駅",
  "town": "Q502988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -355,5 +355,101 @@
  "kana": {
   "name_ja": "伏木駅",
   "kana": "ふしきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中越鉄道の開業と現在地への移転",
+   "en": "Opening of a Local Railway and Move to Current Site",
+   "quotes": [
+    "1900年（明治33年）12月29日：中越鉄道の高岡駅 - 伏木駅間開業にともない開業（一般駅）する。",
+    "1952年（昭和27年）12月26日：当駅を現在地に移転し、また新築を行う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伏木は古代に越中国の国府が置かれた地である。近代には伏木港での交易が盛んになった。",
+   "en": "In ancient times, the provincial office of a former province was located at Fushiki. In the modern era, trade at Fushiki Port flourished.",
+   "quotes": [
+    "8世紀頃 - 越中国が成立し、現在の高岡市伏木が国府となる。",
+    "この頃から伏木港（現伏木富山港伏木地区）での交易が盛んになってくる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伏木駅は富山県高岡市にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）氷見線の駅である。",
+   "en": "Fushiki Station is a station in Takaoka, Toyama Prefecture, on the Himi Line operated by JR West and Japan Freight Railway (JR Freight).",
+   "quotes": [
+    "伏木駅（ふしきえき）は、富山県高岡市伏木古国府にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）氷見線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "伏木富山港",
+    "reading": null,
+    "term_en": "Fushiki-Toyama Port",
+    "ja": "1951年に伏木港と富山港が統合して生まれた港である。",
+    "en": "A port formed in 1951 by merging Fushiki Port and Toyama Port.",
+    "quotes": [
+     "1951年（昭和26年）5月30日 - 伏木港と富山港が統合し、伏木富山港が生まれる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "如意の渡",
+    "reading": null,
+    "term_en": "Legendary ferry crossing",
+    "ja": "義経と弁慶の逸話を題材にした渡しで、渡船廃止後に像が伏木駅前に移設された。",
+    "en": "A ferry crossing based on a famous legend about a warrior and his retainer; after the ferry service ended, its statue was moved to the front of Fushiki Station.",
+    "quotes": [
+     "義経記 如意の渡 - 義経と弁慶の像。勧進帳（歌舞伎十八番のひとつ）でも採りあげられる当地での逸話をモチーフとしている。伏木側の乗場の横に像があったが、渡船廃止に伴い伏木駅前に移設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伏木駅",
+    111351367
+   ],
+   [
+    "高岡市",
+    112198031
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82",
+    "revision": 112198031,
+    "revision_time": "2026-12-18T08:20:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷",
+     "観光 / 歴史的建造物"
+    ],
+    "qid": "Q502988",
+    "chars": 3309
+   }
+  ],
+  "dropped": []
  }
 }

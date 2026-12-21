@@ -2,7 +2,7 @@
  "station_id": "Q863065",
  "name_ja": "清水駅",
  "town": "Q174691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -308,5 +308,80 @@
  "kana": {
   "name_ja": "清水駅",
   "kana": "しみずえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "周辺の清水湊は、甲州や西国の物資を江戸へ回送する中継基地として栄える。",
+   "en": "The nearby port, which handles goods forwarded from an inland province and from western Japan on to Edo, thrives as a relay base.",
+   "quotes": [
+    "清水湊、甲州や西国の物資を江戸へ回送する中継基地として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "清水駅は静岡市清水区にあり、東海道本線の駅である。特急「ふじかわ」が停車する。",
+   "en": "Shimizu Station is in Shimizu Ward, Shizuoka. It is a station on the Tōkaidō Main Line. The limited express Fujikawa stops here.",
+   "quotes": [
+    "清水駅（しみずえき）は、静岡県静岡市清水区真砂町（まさごちょう）にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "身延線経由で甲府駅方面に向かう特急「ふじかわ」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2003,
+   "quote": "2003年（平成15年）6月21日：橋上駅舎と自由通路が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "清水駅 (静岡県)",
+    111915780
+   ],
+   [
+    "静岡市",
+    112200314
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "静岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82",
+    "revision": 112200314,
+    "revision_time": "2026-12-18T11:28:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%99%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 静清地域（古代〜江戸時代）",
+     "歴史 / 静岡市（先代）（2003年清水市と合併前）",
+     "歴史 / 現在の静岡市（合併後）"
+    ],
+    "qid": "Q174691",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "江尻駅から清水駅への改称",
+     "quotes": [
+      "1934年（昭和9年）12月1日：清水駅に改称。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11408311",
  "name_ja": "南石井駅",
  "town": "Q1205018",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -83,5 +83,84 @@
  "kana": {
   "name_ja": "南石井駅",
   "kana": "みなみいしいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として地元の負担で建設された",
+   "en": "Built at Local Expense as a Requested Station",
+   "quotes": [
+    "請願駅として地元の負担で建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "南石井駅がある下石井地区は、1957年に塙町の旧・石井村の一部として矢祭村に編入された地区である。",
+   "en": "The district where Minami-Ishii Station stands was merged in 1957 into a neighboring village, as part of the former Ishii Village of Hanawa.",
+   "quotes": [
+    "1957年（昭和32年）1月10日 - 塙町の旧・石井村の一部（中石井地区、下石井地区、戸塚地区）が分離され、矢祭村に編入。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南石井駅は福島県東白川郡矢祭町にあり、JR東日本水郡線の駅である。駅の周辺には田畑が多いが、東側には住宅や商店が立ち並んでいる。",
+   "en": "Minami-Ishii Station is in Yamatsuri, Fukushima Prefecture, and is a station on the Suigun Line of JR East. Many fields surround the station, but houses and shops line the streets on its east side.",
+   "quotes": [
+    "南石井駅（みなみいしいえき）は、福島県東白川郡矢祭町大字下石井にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "周辺には田畑が多いが、東側には住宅や商店が立ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Shogunate-held domain",
+    "ja": "天領は、江戸幕府の直轄地である。",
+    "en": "A shogunate-held domain is land directly controlled by the Edo shogunate.",
+    "quotes": [
+     "1729年（享保14年）には棚倉藩領から江戸幕府直轄地（天領）に代わり、1868年（明治元年）の戊辰戦争終結まで塙代官所の統治下に入れられた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南石井駅",
+    111938538
+   ],
+   [
+    "矢祭町",
+    112197426
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "矢祭町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E7%A5%AD%E7%94%BA",
+    "revision": 112197426,
+    "revision_time": "2026-12-18T07:39:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%A2%E7%A5%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1205018",
+    "chars": 575
+   }
+  ],
+  "dropped": []
  }
 }

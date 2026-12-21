@@ -2,7 +2,7 @@
  "station_id": "Q5359639",
  "name_ja": "福間駅",
  "town": "Q825700",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -409,7 +409,7 @@
    "reading": null,
    "term_en": "landing place",
    "ja": "「間」は「船着場」や「漁港」を意味する。",
-   "en": null,
+   "en": "The term means boat landing or fishing port.",
    "quotes": [
     "地名の由来はよく判っていないが、「福」は縁起の良いとされる佳字、「間」は「船着場」や「漁港」を意味し、この地が古代から西郷川の河口に築かれた港町で、「この港町に福が訪れるように」との意味合いで「福間」と名付けられたと言われる。"
    ],
@@ -427,5 +427,84 @@
  "kana": {
   "name_ja": "福間駅",
   "kana": "ふくまえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "西郷川河口の港町「福間」",
+   "en": null,
+   "quotes": [
+    "この地が古代から西郷川の河口に築かれた港町で"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "福間は古代から西郷川の河口に築かれた港町であった。また「福間」は古くは「福満（ふくま）」とも読まれ、荘園の多い土地であった。",
+   "en": "Fukuma was a port town built at the mouth of a river since ancient times. Fukuma was also once read as Fukuma with different characters, and was a land of many manors.",
+   "quotes": [
+    "この地が古代から西郷川の河口に築かれた港町で",
+    "「福間」は古くは「福満（ふくま）」とも読まれ、荘園の多い土地であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "福間駅は福津市にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。現在では朝夕にのみ運行される特急「きらめき」「リレーかもめ」が停車する。",
+   "en": "Fukuma Station is a station in Fukutsu City on the Kagoshima Main Line operated by JR Kyushu. Limited express trains that run only in the mornings and evenings, including Kirameki and others, stop there.",
+   "quotes": [
+    "福間駅（ふくまえき）は、福岡県福津市中央三丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "現在では朝夕にのみ運行される特急「きらめき」「リレーかもめ」の停車駅となっているほか"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "2月27日：新駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "福間駅",
+    111721076
+   ],
+   [
+    "福津市",
+    112230050
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福津市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E6%B4%A5%E5%B8%82",
+    "revision": 112230050,
+    "revision_time": "2026-12-20T18:13:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併問題論争"
+    ],
+    "qid": "Q825700",
+    "chars": 387
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Fukuma, Port Town at a River Mouth"
+   }
+  ]
+ },
+ "retranslated": 1
 }

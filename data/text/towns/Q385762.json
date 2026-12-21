@@ -2,7 +2,7 @@
  "town_id": "Q385762",
  "name_ja": "大野城市",
  "name_en": "Ōnojō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -106,7 +106,9 @@
    "quotes": [
     "6世紀中ごろから9世紀中ごろにかけて、約500基以上の須恵器の窯が営まれ、ここで生産された須恵器は、6・7世紀代は福岡平野、8世紀以降は大宰府を中心に北部九州一帯に広がった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "665年に天智天皇の命令により、憶礼福留と四比福夫の設計による大野城が築城された。",
@@ -114,7 +116,9 @@
    "quotes": [
     "665年（天智4年）に天智天皇の命令により、2023年現在の当市域内にあたる大野山（2023年現在の四王寺山）に百済人・憶礼福留と四比福夫の設計による古代山城である大野城（おおののき）を築城し、大宰府防衛を図った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大野城の築城",
+   "title_en": "Construction of Ōnojō"
   },
   {
    "ja": "1925年に福岡県蚕業試験場が完成し、福岡県下の養蚕指導の拠点となった。",
@@ -122,9 +126,19 @@
    "quotes": [
     "1925年（大正14年）大野村村議会での福岡県蚕業試験場の誘致後、現曙町に試験場は完成し、福岡県下の養蚕指導の拠点となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福岡県蚕業試験場の完成",
+   "title_en": "Fukuoka Prefecture Sericulture Station Completed"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "須恵器の窯群"
+  }
+ ]
 }

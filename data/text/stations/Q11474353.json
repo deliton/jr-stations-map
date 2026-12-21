@@ -2,7 +2,7 @@
  "station_id": "Q11474353",
  "name_ja": "岩室駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,5 +216,92 @@
  "kana": {
   "name_ja": "岩室駅",
   "kana": "いわむろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "岩室駅の周りは、旧岩室村東部の和納地域の市街地である。かつては駅正面に老朽化した農協倉庫が建ち、周辺道路は狭隘な単車線となっていた。",
+   "en": null,
+   "quotes": [
+    "旧岩室村東部、和納地域の市街地に所在する。",
+    "かつては、当駅正面には老朽化した農協倉庫が建ち、駅前通り（県道533号）をはじめとする駅周辺の道路はいずれも狭隘な単車線となっていたが、新潟市への編入合併時の建設計画で駅前広場が拡張されることになり、駅前通りに並行して市道が増設され、旧来の駅前通りと合わせたロータリー状の走路が完成し、自動車が駅前へ乗り入れやすくなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "岩室駅は新潟市西蒲区にある東日本旅客鉄道（JR東日本）越後線の駅である。2007年3月31日に簡易委託を廃止し、完全無人化されている。",
+   "en": null,
+   "quotes": [
+    "岩室駅（いわむろえき）は、新潟県新潟市西蒲区和納一丁目にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "2007年（平成19年）3月31日：簡易委託を廃止し、完全無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩室駅",
+    110459860
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "和納駅から岩室駅への改称と駅前の整備",
+     "quotes": [
+      "1912年（大正元年）8月25日：越後鉄道・白山 - 吉田間開通の際に和納駅（わのうえき）として開業。",
+      "1965年（昭和40年）12月25日：岩室駅に改称し、駅舎を改築。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Iwamuro Station",
+     "intro": "The area around Iwamuro Station is the built-up area of the eastern part of the former Iwamuro Village. In the past, a dilapidated agricultural cooperative warehouse stood in front of the station, and the roads around it were narrow single-lane roads.",
+     "today": "Iwamuro Station is a station on the Echigo Line operated by JR East in Nishikan Ward, Niigata. On March 31, 2007, it abolished its simplified outsourced staffing and is now fully unmanned.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

@@ -222,5 +222,97 @@
  "kana": {
   "name_ja": "静狩駅",
   "kana": "しずかりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "アイヌ語に由来する静狩の地名",
+   "en": "Shizukari's Ainu-derived place name",
+   "quotes": [
+    "アイヌ語の「シㇼトゥカリ（sir-tukari）」（山の・手前）に由来し、長万部から海岸沿いに北行すると、当地で礼文華の山塊に行く手を阻まれる様からついた地名である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "静狩は1918年に境界変更により弁辺村字静狩が編入された地区である。静狩金山が金鉱業整備令により休山した時期もあった。",
+   "en": "Shizukari is a district that was incorporated in 1918 through a boundary change from a village. At one point, a gold mine here was suspended under the gold mining rationalization order.",
+   "quotes": [
+    "1918年 - 境界変更により弁辺村字静狩を編入。",
+    "静狩金山が金鉱業整備令により休山した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "静狩駅は北海道山越郡長万部町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。所在地は長万部町である。",
+   "en": "Shizukari Station is a station on the Muroran Main Line of JR Hokkaido in Oshamambe, Hokkaido. The station is located in Oshamambe.",
+   "quotes": [
+    "静狩駅（しずかりえき）は北海道山越郡長万部町字静狩にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "静狩駅",
+    109393173
+   ],
+   [
+    "長万部町",
+    112190403
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長万部町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA",
+    "revision": 112190403,
+    "revision_time": "2026-12-17T17:13:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1354333",
+    "chars": 6025
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "シㇼトゥカリ",
+     "text": "山の・手前を意味するアイヌ語である。",
+     "quotes": [
+      "アイヌ語の「シㇼトゥカリ（sir-tukari）」（山の・手前）に由来し、長万部から海岸沿いに北行すると、当地で礼文華の山塊に行く手を阻まれる様からついた地名である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "エカシケンル",
+     "text": "祖先の尊き家を意味する、アイヌ文化展示施設の名称である。",
+     "quotes": [
+      "1931年 - アイヌ文化展示施設「エカシケンル」（祖先の尊き家）を開設。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

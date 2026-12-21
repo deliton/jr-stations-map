@@ -2,7 +2,7 @@
  "station_id": "Q1581652",
  "name_ja": "昭和駅",
  "town": "Q11496853",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,79 @@
  "kana": {
   "name_ja": "昭和駅",
   "kana": "しょうわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "埋め立てと工場や埠頭の設置",
+   "en": "Land Reclamation and the Setting Up of Factories and Wharves",
+   "quotes": [
+    "もともとは渡田村の地先にあった若尾新田と、その先の海であったが、浅野総一郎のもと、東京湾埋立会社（現在の東亜建設工業）により埋め立てられ、工場や埠頭が設置されていった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "昭和駅は、川崎市川崎区扇町にあるJR東日本鶴見線の駅である。2017年9月30日に新駅舎の供用が開始された。",
+   "en": "Shōwa Station is a station on the JR East Tsurumi Line in Ōgimachi, Kawasaki Ward, Kawasaki. The new station building opened on September 30, 2017.",
+   "quotes": [
+    "昭和駅（しょうわえき）は、神奈川県川崎市川崎区扇町にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。",
+    "2017年（平成29年）9月30日：新駅舎供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）9月30日：新駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "昭和駅",
+    111445267
+   ],
+   [
+    "扇町 (川崎市)",
+    109997049
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "扇町 (川崎市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%89%87%E7%94%BA_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29",
+    "revision": 109997049,
+    "revision_time": "2026-06-20T06:39:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%89%87%E7%94%BA+%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11496853",
+    "chars": 564
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "扇町は、もとは若尾新田と海であった地域である。浅野総一郎のもと埋め立てが行われ、工場や埠頭が設置されていった地域である。",
+     "quotes": [
+      "もともとは渡田村の地先にあった若尾新田と、その先の海であったが、浅野総一郎のもと、東京湾埋立会社（現在の東亜建設工業）により埋め立てられ、工場や埠頭が設置されていった。"
+     ]
+    }
+   }
+  ]
  }
 }

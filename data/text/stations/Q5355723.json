@@ -2,7 +2,7 @@
  "station_id": "Q5355723",
  "name_ja": "荘原駅",
  "town": "Q825166",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -281,5 +281,97 @@
  "kana": {
   "name_ja": "荘原駅",
   "kana": "しょうばらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "荘原駅は島根県出雲市斐川町にある西日本旅客鉄道山陰本線の駅である。2020年3月9日に新駅舎の使用が開始された。",
+   "en": "Shōbara Station is a station on the JR West San'in Main Line in Izumo, Shimane Prefecture. A new station building came into use on March 9, 2020.",
+   "quotes": [
+    "荘原駅（しょうばらえき）は、島根県出雲市斐川町学頭にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2020年（令和2年）3月9日：新駅舎使用開始（延べ床面積約58平方メートル平屋建）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "雲州木綿",
+    "reading": null,
+    "term_en": "Izumo cotton cloth",
+    "ja": "近世後期以降、出雲平野で雲州木綿の生産が盛んになった。",
+    "en": "From the late Edo period onward, cotton cloth production flourished on the local plain.",
+    "quotes": [
+     "近世後期以降、出雲平野は「雲州木綿」の生産が盛んになり、旧平田市はその集散地として栄えた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）3月9日：新駅舎使用開始（延べ床面積約58平方メートル平屋建）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "荘原駅",
+    110961466
+   ],
+   [
+    "出雲市",
+    112224772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "revision": 112224772,
+    "revision_time": "2026-12-20T09:25:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近代",
+     "歴史 / 中世～近代 / 雲州木綿",
+     "歴史 / 中世～近代 / 繊維工業の町",
+     "歴史 / 第二次大戦以降",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q825166",
+    "chars": 3050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "荘原駅と周辺の歴史",
+     "quotes": [
+      "荘原駅（しょうばらえき）は、島根県出雲市斐川町学頭にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "駅周辺には荒神谷遺跡などがある。出雲平野は古代から大勢力があったことが確実視されている。",
+     "quotes": [
+      "荒神谷遺跡",
+      "出雲平野は古くから肥沃であり、遺跡、古墳およびその出土品の種類や数の豊富さ等から、古代から大勢力があったことは確実視されている。"
+     ]
+    }
+   }
+  ]
  }
 }

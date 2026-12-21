@@ -2,7 +2,7 @@
  "station_id": "Q11666111",
  "name_ja": "飯井駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -101,7 +101,7 @@
    "reading": null,
    "term_en": "",
    "ja": "萩市と長門市との市境を流れる川である",
-   "en": null,
+   "en": "It is a river that flows along the border between Hagi and a neighboring city.",
    "quotes": [
     "すぐ近くを萩市と長門市との市境である水無浴という川が流れる。"
    ],
@@ -119,5 +119,102 @@
  "kana": {
   "name_ja": "飯井駅",
   "kana": "いいえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "飯井駅の周りは漁港の集落である。駅は山と海に囲まれた飯井という漁港集落にあり、ホームからは漁港の外に広がる日本海が一望できる。",
+   "en": "The area around Ii Station is a fishing port settlement. The station sits in the Ii fishing village settlement, surrounded by mountains and sea, and from the platform the Sea of Japan spreading beyond the fishing port can be seen in full.",
+   "quotes": [
+    "駅は山と海に囲まれた飯井という漁港集落にあり、ホームからは漁港の外に広がる日本海が一望できる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "飯井駅は西日本旅客鉄道（JR西日本）山陰本線の駅である。駅は山口県萩市大字三見にあり、ホームからは日本海が一望できる。",
+   "en": "Ii Station is a station on the San'in Main Line operated by JR West. The station is in Hagi, Yamaguchi Prefecture, and from the platform the Sea of Japan can be seen in full.",
+   "quotes": [
+    "飯井駅（いいえき）は、山口県萩市大字三見字前水無にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "ホームからは漁港の外に広がる日本海が一望できる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯井駅",
+    110996010
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と萩市の鉄道網",
+     "quotes": [
+      "1925年（大正14年） 4月3日 - 美禰線（当時）長門三隅駅 - 萩駅間が延伸されたことにより、萩町内初の鉄道が開通。萩駅前の椿西小学校（当時）で開通式。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旅客営業のみの無人駅",
+     "text": "旅客営業のみの無人駅とは、旅客の取り扱いだけを行い駅員がいない駅のことである。",
+     "quotes": [
+      "1964年（昭和39年）1月21日：国鉄山陰本線三見駅 - 長門三隅駅間に新設。旅客営業のみの無人駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "事務管コード",
+     "text": "事務管コードとは、駅に割り当てられた管理用の番号である。",
+     "quotes": [
+      "事務管コードは▲640788。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

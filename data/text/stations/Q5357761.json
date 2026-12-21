@@ -2,7 +2,7 @@
  "station_id": "Q5357761",
  "name_ja": "尾鷲駅",
  "town": "Q847554",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -237,5 +237,99 @@
  "kana": {
   "name_ja": "尾鷲駅",
   "kana": "おわせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "紀勢東線の延伸で開設された尾鷲駅と尾鷲市の歴史",
+   "en": "History of Owase Station and Owase, Opened by a Line Extension",
+   "quotes": [
+    "1934年12月、鉄道省紀勢東線（現・紀勢本線）三野瀬駅 - 当駅間延伸時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "尾鷲駅は三重県尾鷲市にある、東海旅客鉄道（JR東海）紀勢本線の駅である。尾鷲市の代表駅となっており、特急「南紀」を含む全列車が停車する。",
+   "en": "Owase Station is a JR Central station on the Kisei Main Line in Owase, Mie Prefecture. It serves as the main station of Owase, and all trains, including limited express trains, stop here.",
+   "quotes": [
+    "尾鷲駅（おわせえき）は、三重県尾鷲市中村町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "尾鷲市の代表駅となっており、特急「南紀」を含む全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀勢東線",
+    "reading": null,
+    "term_en": "",
+    "ja": "1959年の線路名称改定で紀勢本線へ編入された、開設当時の路線名である。",
+    "en": "The former line name used when the line opened, merged into the Kisei Main Line in the 1959 line renaming.",
+    "quotes": [
+     "1959年（昭和34年）7月15日：線路名称改定。紀勢東線が紀勢本線へ編入、同線の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "尾鷲駅",
+    111758010
+   ],
+   [
+    "尾鷲市",
+    112203410
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "尾鷲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%B7%B2%E5%B8%82",
+    "revision": 112203410,
+    "revision_time": "2026-12-18T15:59:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BE%E9%B7%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q847554",
+    "chars": 616
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "尾鷲市は1944年の東南海地震で壊滅的な被害を受けた後、1954年に町村が合併して成立した市である。尾鷲駅は1934年の紀勢東線延伸時に開設され、当初は同線の終着駅であった。",
+     "quotes": [
+      "1944年（昭和19年） - 東南海地震で壊滅的な被害を受ける。",
+      "1954年（昭和29年）6月20日 -  北牟婁郡尾鷲町、須賀利村、九鬼村、南牟婁郡北輪内村、南輪内村が合併し、尾鷲市となる。",
+      "当初は多気駅から延びる同線の終着駅であり、その状態は1957年1月に当駅 - 九鬼駅間延伸まで、約20年続いた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "省営自動車",
+     "text": "後に国鉄バスと呼ばれ、1936年に尾鷲から上木本間で運行された自動車路線の名称である。",
+     "quotes": [
+      "当駅開設に伴い、尾鷲への旅客・貨物輸送はほぼ鉄道が独占することとなり、尾鷲から矢ノ川峠を越えて木本町（現熊野市）へ至る県道（現・国道42号）が開通すると1936年（昭和11年）10月16日より尾鷲 - 上木本間（45km、所要2時間45分）に省営自動車（後の国鉄バス）「紀南線」が運行されるようになった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

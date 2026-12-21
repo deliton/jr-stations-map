@@ -2,7 +2,7 @@
  "station_id": "Q5353370",
  "name_ja": "誉田駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -360,5 +360,108 @@
  "kana": {
   "name_ja": "誉田駅",
   "kana": "ほんだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業当初は「野田駅」と称した",
+   "en": "Opened as Noda Station",
+   "quotes": [
+    "開業当初は「野田駅」と称した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅名の野田は旧千葉郡誉田村の大字である。誉田村は1955年2月1日に千葉市へ編入された。",
+   "en": "The Noda in the station name was part of the former Honda Village. Honda Village was merged into Chiba on February 1, 1955.",
+   "quotes": [
+    "開業当初は「野田駅」と称した。野田は同県内の野田市ではなく、旧千葉郡誉田村の大字である。",
+    "1955年（昭和30年）2月1日 - 千葉郡生浜町、椎名村、誉田村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "誉田駅は千葉市緑区にあり、JR東日本の外房線が乗り入れる駅である。",
+   "en": "Honda Station is in Midori Ward, Chiba, and is a station where the JR East Sotobō Line trains run through.",
+   "quotes": [
+    "誉田駅（ほんだえき）は、千葉県千葉市緑区誉田町二丁目にある、東日本旅客鉄道（JR東日本）外房線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）3月23日：橋上駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "誉田駅",
+    112067986
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR東日本",
+     "text": "JR東日本は東日本旅客鉄道の略称として記されている。",
+     "quotes": [
+      "誉田駅（ほんだえき）は、千葉県千葉市緑区誉田町二丁目にある、東日本旅客鉄道（JR東日本）外房線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "大網街道",
+     "text": "千葉県道20号千葉大網線の通称として大網街道と記されている。",
+     "quotes": [
+      "駅の南側すぐのところに千葉県道20号千葉大網線（大網街道）、千葉県道128号日吉誉田停車場線が走る。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

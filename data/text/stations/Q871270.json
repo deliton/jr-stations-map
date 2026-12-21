@@ -2,7 +2,7 @@
  "station_id": "Q871270",
  "name_ja": "伊予西条駅",
  "town": "Q633945",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,5 +256,117 @@
  "kana": {
   "name_ja": "伊予西条駅",
   "kana": "いよさいじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西条市の代表駅",
+   "en": "Saijo's Main Station",
+   "quotes": [
+    "西条市の代表駅であるとともに、普通列車の大部分の運転系統が当駅で分断されるほか、当駅を始終着とする特急が設定されており、さらに、高松運転所所属の6000系電車・7200系電車も当駅以東のみの運用となっているなど、運転上の拠点駅にもなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊予西条駅は1921年の開業後、西条市や市域の海岸沿いの工業地帯および石鎚山への玄関口となっている。",
+   "en": "Iyo-Saijō Station has served as the gateway to Saijo, the coastal industrial area of the city, and to Ishizuchiyama since it opened in 1921.",
+   "quotes": [
+    "1921年6月 - 国鉄伊予西条駅開業。",
+    "西条市や市域の海岸沿いに立地する工業地帯および石鎚山への玄関口となっている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊予西条駅は愛媛県西条市大町にある四国旅客鉄道予讃線の駅であり、特急「しおかぜ」「いしづち」が1時間毎に運行されている。",
+   "en": "Iyo-Saijō Station is a Yosan Line station of JR Shikoku located in Ōmachi, Saijo, Ehime Prefecture, and limited express Shiokaze and Ishizuchi services run every hour.",
+   "quotes": [
+    "伊予西条駅（いよさいじょうえき）は、愛媛県西条市大町にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "特急「しおかぜ」「いしづち」（岡山・高松 - 松山）が1時間毎に運行されている（松山駅まで約1時間、高松駅まで約1時間30分、岡山駅まで約1時間45分）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ぽっぽ橋",
+    "reading": null,
+    "term_en": null,
+    "ja": "ぽっぽ橋は2012年10月に架設された人道橋で、線路で分断されていた駅南方面を繋ぐ。",
+    "en": null,
+    "quotes": [
+     "ぽっぽ橋 - 上記の十河信二記念館と駅建物の間に2012年10月に架設された人道橋。自転車も積載可能なエレベーターが設置され、これにより線路で分断されていた駅南方面が繋がった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "四国鉄道文化館",
+    "reading": null,
+    "term_en": "",
+    "ja": "四国鉄道文化館は、JR四国が保管していた車両などを展示する施設である。",
+    "en": "This facility displays rolling stock and other items that JR Shikoku had stored.",
+    "quotes": [
+     "四国鉄道文化館 - 日本ナショナルトラストのヘリテイジセンターとして建設された。JR四国が保管していた車両などを展示。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予西条駅",
+    112095189
+   ],
+   [
+    "西条市",
+    112225832
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西条市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9D%A1%E5%B8%82",
+    "revision": 112225832,
+    "revision_time": "2026-12-20T10:46:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 行政区域の変遷",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q633945",
+    "chars": 2897
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "ぽっぽ橋",
+     "en": "Poppo-bashi"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Poppo-bashi"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Poppo-bashi is a pedestrian bridge installed in October 2012 that connects the Minamikata area south of the station, which had been cut off by the tracks."
+   }
+  ]
  }
 }

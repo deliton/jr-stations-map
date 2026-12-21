@@ -2,7 +2,7 @@
  "station_id": "Q900364",
  "name_ja": "姶良駅",
  "town": "Q407947",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,91 @@
  "kana": {
   "name_ja": "姶良駅",
   "kana": "あいらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "姶良町は1955年に旧帖佐町、重富村、山田村が合併して誕生した町である。町は鹿児島市のベッドタウンとして発展した。",
+   "en": "Aira Town was founded in 1955 when the former Chōsa Town, Shigetomi Village and others merged. The town developed as a bedroom town for Kagoshima.",
+   "quotes": [
+    "姶良町は1955年（昭和30年）に旧帖佐町、重富村、山田村が合併して誕生した町であるため、それ以前から存在していた帖佐駅、重富駅は旧町村名を名乗っており、現在の町名を付けている姶良駅は姶良町および姶良市の中心駅ではない。",
+    "旧・姶良町は鹿児島市のベッドタウンとして発展し、人口は増加を続け鉄道の利用者も多かった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "姶良駅は鹿児島県姶良市にある日豊本線の駅である。駅の周りは住宅街であり、スーパーマーケットなどの店舗が多数存在する。",
+   "en": "Aira Station is a station on the Nippō Main Line in Aira, Kagoshima Prefecture. The area around the station is residential, with many shops such as supermarkets.",
+   "quotes": [
+    "姶良駅（あいらえき）は、鹿児島県姶良市西餅田にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "駅周辺は住宅街であり、スーパーマーケットなどの店舗が多数存在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ベッドタウン",
+    "reading": null,
+    "term_en": "bedroom town",
+    "ja": "鹿児島市のベッドタウンとは、鹿児島市に通勤する人が多く住む町のことである。",
+    "en": "A bedroom town for Kagoshima is a town where many people live who commute to Kagoshima.",
+    "quotes": [
+     "旧・姶良町は鹿児島市のベッドタウンとして発展し、人口は増加を続け鉄道の利用者も多かった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "姶良駅",
+    110538697
+   ],
+   [
+    "姶良市",
+    112228577
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姶良市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%B6%E8%89%AF%E5%B8%82",
+    "revision": 112228577,
+    "revision_time": "2026-12-20T14:44:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%B6%E8%89%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 律令制度の確立と崩壊",
+     "歴史 / 豪族の割拠",
+     "歴史 / 南北朝の争乱と豪族の勢力争い",
+     "歴史 / 島津氏の支配の確立"
+    ],
+    "qid": "Q407947",
+    "chars": 6090
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新駅設置と姶良町の発展",
+     "quotes": [
+      "旧・姶良町は鹿児島市のベッドタウンとして発展し、人口は増加を続け鉄道の利用者も多かった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7397535",
  "name_ja": "貞光駅",
  "town": "Q1206005",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,100 @@
  "kana": {
   "name_ja": "貞光駅",
   "kana": "さだみつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貞光駅の開業と無人化までの歴史",
+   "en": "Sadamitsu Station: From Opening to Becoming Unstaffed",
+   "quotes": [
+    "1914年（大正03年）3月25日：開業。",
+    "2024年（令和06年）3月31日：簡易委託駅から完全な無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "貞光駅は1914年（大正03年）3月25日に開業した駅である。駅の周辺には、徳島県立つるぎ高等学校や美馬警察署つるぎ庁舎、つるぎ町役場などが集まっている。",
+   "en": "Sadamitsu Station opened on March 25, 1914. Nearby are a prefectural high school, the Tsurugi building of a police station, and Tsurugi Town Hall.",
+   "quotes": [
+    "1914年（大正03年）3月25日：開業。",
+    "徳島県立つるぎ高等学校",
+    "美馬警察署つるぎ庁舎",
+    "つるぎ町役場"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "貞光駅は徳島県美馬郡つるぎ町にある、四国旅客鉄道（JR四国）徳島線の駅である。2024年（令和06年）3月31日から完全な無人駅となっている。",
+   "en": "Sadamitsu Station is in Tsurugi, Tokushima Prefecture. It is a station on the Tokushima Line operated by JR Shikoku. It has been a fully unstaffed station since March 31, 2024.",
+   "quotes": [
+    "貞光駅（さだみつえき）は、徳島県美馬郡つるぎ町貞光字馬出にある、四国旅客鉄道（JR四国）徳島線の駅である。",
+    "2024年（令和06年）3月31日：簡易委託駅から完全な無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "エキタグ",
+    "reading": null,
+    "term_en": "Station Tag",
+    "ja": "エキタグは、2025年（令和07年）に貞光駅が対象駅に選ばれた取り組みである。",
+    "en": "Station Tag is an initiative for which Sadamitsu Station was selected as a target station in 2025.",
+    "quotes": [
+     "2025年（令和07年）：エキタグの対象駅に選ばれた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "貞光駅",
+    111498057
+   ],
+   [
+    "つるぎ町",
+    112225653
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "つるぎ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%82%8B%E3%81%8E%E7%94%BA",
+    "revision": 112225653,
+    "revision_time": "2026-12-20T10:32:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%A4%E3%82%8B%E3%81%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1206005",
+    "chars": 95
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅は、駅の業務を外部に委託している駅である。",
+     "quotes": [
+      "2019年（平成31年）4月：自動券売機の営業を終了。簡易委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

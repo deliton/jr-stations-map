@@ -2,7 +2,7 @@
  "station_id": "Q801312",
  "name_ja": "小山駅",
  "town": "Q374511",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -450,5 +450,87 @@
  "kana": {
   "name_ja": "小山駅",
   "kana": "おやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日光街道の宿場町（小山宿）の周辺",
+   "en": null,
+   "quotes": [
+    "西口周辺は元々が日光街道の宿場町（小山宿）であり、日光街道や駅前通り沿いなどに神社、寺、城山公園などの史跡のほか、公共施設も多く立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の西口周辺は元々が日光街道の宿場町（小山宿）であり、神社や寺、城山公園などの史跡がある。",
+   "en": "The area around the west exit was originally a post town on the old road to Nikkō (Oyama-juku), and it has shrines, temples and historic sites such as a park on the castle hill.",
+   "quotes": [
+    "西口周辺は元々が日光街道の宿場町（小山宿）であり、日光街道や駅前通り沿いなどに神社、寺、城山公園などの史跡のほか、公共施設も多く立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小山駅は栃木県小山市にあり、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。西口改札を出ると、新幹線の高架下を利用した3階建ての駅ビルVAL小山がある。",
+   "en": "Oyama Station is in Oyama, Tochigi Prefecture, and is served by JR East and JR Freight. Past the west ticket gate is VAL Oyama, a three-story station building that uses the space under the Shinkansen viaduct.",
+   "quotes": [
+    "小山駅（おやまえき）は、栃木県小山市城山町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "西口改札を出ると新幹線の高架下を利用した3階建ての駅ビルVAL小山がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1978,
+   "quote": "5月30日：新駅舎（現行駅舎）が完成し、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小山駅",
+    111921393
+   ],
+   [
+    "小山市",
+    111951709
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%B8%82",
+    "revision": 111951709,
+    "revision_time": "2026-11-29T08:26:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概略",
+     "歴史 / 明治以降",
+     "歴史 / 明治以降 / 昭和時代（昭和戦後）",
+     "歴史 / 明治以降 / 平成",
+     "歴史 / 明治以降 / 令和",
+     "歴史 / 関連図表",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q374511",
+    "chars": 4537
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Post Town Area Near Oyama Station"
+   }
+  ]
  }
 }

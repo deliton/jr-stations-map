@@ -2,7 +2,7 @@
  "station_id": "Q5360061",
  "name_ja": "宇島駅",
  "town": "Q633601",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -386,5 +386,92 @@
  "kana": {
   "name_ja": "宇島駅",
   "kana": "うのしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宇島駅は1897年に宇ノ島駅として開設された。駅の周辺は豊前市の中心地で商店街を形成し、北側には多くの工場が立地する工業地帯である。",
+   "en": "Unoshima Station opened in 1897 under a former name. The area around the station is the center of Buzen and forms a shopping district, and to the north is an industrial zone with many factories.",
+   "quotes": [
+    "1897年（明治30年）9月25日：宇ノ島駅として初代豊州鉄道が開設。",
+    "周辺は豊前市の中心地で、商店街を形成している。駅の北側は多くの工場が立地する工業地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宇島駅は福岡県豊前市にあり、JR九州日豊本線の駅である。豊前市の代表駅である。",
+   "en": "Unoshima Station is in Buzen, Fukuoka Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. It is Buzen's representative station.",
+   "quotes": [
+    "宇島駅（うのしまえき）は、福岡県豊前市大字八屋にある、九州旅客鉄道（JR九州）日豊本線の駅である。事務管コードは▲920505。",
+    "豊前市の代表駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宇島",
+    "reading": null,
+    "term_en": "Unoshima",
+    "ja": "宇島は駅の300 m東にある地名である。",
+    "en": "Unoshima is a place name located 300 m east of the station.",
+    "quotes": [
+     "駅名の由来となった「宇島」という地名は駅の300 m東にあり、駅周辺の地名は「八屋」となっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇島駅",
+    111006861
+   ],
+   [
+    "豊前市",
+    112226215
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊前市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%89%8D%E5%B8%82",
+    "revision": 112226215,
+    "revision_time": "2026-12-20T11:17:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 平成の大合併",
+     "歴史 / 平成の大合併 / 近隣市町の情勢",
+     "歴史 / 歴代市長"
+    ],
+    "qid": "Q633601",
+    "chars": 1373
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宇島駅の開業と駅名の経緯",
+     "quotes": [
+      "1897年（明治30年）9月25日：宇ノ島駅として初代豊州鉄道が開設。",
+      "1982年に当時の国鉄へ「豊前市宇島」という駅名に改称するよう陳情したが、国鉄はこれを受け入れなかった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

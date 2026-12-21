@@ -2,7 +2,7 @@
  "station_id": "Q6426880",
  "name_ja": "国母駅",
  "town": "Q1204276",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,83 @@
  "kana": {
   "name_ja": "国母駅",
   "kana": "こくぼえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは甲府盆地底部の釜無・笛吹両河川の氾濫原にあり、近世には町域が水害被害を受け続けた。戦後は工業団地の造成や宅地化が進んだ。",
+   "en": "The area around the station lies on the flood plains of two rivers at the bottom of the Kōfu Basin; in the early modern period the town area suffered repeated flood damage. After the war, industrial estate development and residential development progressed.",
+   "quotes": [
+    "甲府盆地底部は釜無・笛吹両河川の氾濫原であるため考古遺跡が乏しく、町域においても同様の傾向が見られる。",
+    "近世段階においても釜無川の流路は不安定で、町域は水害被害を受け続けた。",
+    "第二次世界大戦後は、工業団地の造成や甲府市の中心部から近いことから宅地化が進み、人口は増加傾向にある。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "国母駅は山梨県中巨摩郡昭和町にあるJR東海身延線の駅である。2025年10月1日からICカード「TOICA」の利用が可能となり、周囲は甲府市南郊の住宅地である。",
+   "en": "Kokubo Station is a station on the JR Central Minobu Line in Shōwa-chō, Yamanashi Prefecture. From October 1, 2025, the IC card TOICA can be used, and the surrounding area is a residential district on the southern outskirts of Kofu.",
+   "quotes": [
+    "国母駅（こくぼえき）は、山梨県中巨摩郡昭和町西条にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "2025年（令和7年）10月1日：ICカード「TOICA」の利用が可能となる。",
+    "周囲は甲府市南郊の住宅地であるが駅の南500m程の所には工場が多数存在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国母駅",
+    109945855
+   ],
+   [
+    "昭和町",
+    112163823
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "昭和町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E7%94%BA",
+    "revision": 112163823,
+    "revision_time": "2026-12-15T15:40:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%AD%E5%92%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204276",
+    "chars": 1766
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国母工業団地の形成と駅の歴史",
+     "quotes": [
+      "1970年代に駅の近くに国母工業団地が形成された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

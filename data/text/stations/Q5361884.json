@@ -215,5 +215,117 @@
  "kana": {
   "name_ja": "香久山駅",
   "kana": "かぐやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大和三山が畏れ敬われてきた地",
+   "en": "The Land Where the Three Mountains of Yamato Are Revered",
+   "quotes": [
+    "大和三山（畝傍山・耳成山・天香久山）は、古来から神聖な山として畏れ敬われてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "橿原市は大和三山が古来から神聖な山として畏れ敬われてきた土地である。694年に持統天皇により藤原京が造営され、都が平城京に移転するまで16年存続した。",
+   "en": "Kashihara City is a land where the Three Mountains of Yamato have been revered since ancient times as sacred mountains. In 694, an empress built a capital there, which lasted 16 years until the capital moved to a new city.",
+   "quotes": [
+    "大和三山（畝傍山・耳成山・天香久山）は、古来から神聖な山として畏れ敬われてきた。",
+    "694年に持統天皇により日本最初の都城である藤原京が造営され、都が平城京に移転するまで16年存続した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "香久山駅は、奈良県橿原市にある西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。2019年3月に新駅舎が竣工し、木造の旧駅舎が撤去される。",
+   "en": "Kaguyama Station is a station in Kashihara, Nara Prefecture, operated by JR West on the Sakurai Line, which is known by its nickname. In March 2019, a new station building was completed, and the old wooden station building will be demolished.",
+   "quotes": [
+    "香久山駅（かぐやまえき）は、奈良県橿原市出垣内（でがいと）町にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+    "2019年（平成31年）3月：新駅舎竣工。木造の旧駅舎および、ホーム上の待合室が撤去される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "六御県",
+    "reading": "むつのみあがた",
+    "term_en": "Six Imperial Provinces",
+    "ja": "大化の改新前代に置かれていた宮廷直轄領である。",
+    "en": "Imperial directly controlled territories set up before the Taika Reform.",
+    "quotes": [
+     "大化の改新前代に置かれていた宮廷直轄領である六御県（むつのみあがた）は、倭六県（やまとのむつのあがた）ともいい、天皇に献上するための蔬菜を栽培する菜園の霊を祀り、添（そふ）・山辺（やまのべ）・磯城（しき）・十市（といち）・高市（たけち）・葛城（かつらぎ）の6つの県（あがた）は、特別視された。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "藤原京",
+    "reading": null,
+    "term_en": "Capital built in 694",
+    "ja": "694年に持統天皇により造営された、日本最初の都城である。",
+    "en": "The first capital in Japan, built in 694 by an empress.",
+    "quotes": [
+     "694年に持統天皇により日本最初の都城である藤原京が造営され、都が平城京に移転するまで16年存続した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月：新駅舎竣工。木造の旧駅舎および、ホーム上の待合室が撤去される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "香久山駅",
+    111664563
+   ],
+   [
+    "橿原市",
+    112204024
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "橿原市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A9%BF%E5%8E%9F%E5%B8%82",
+    "revision": 112204024,
+    "revision_time": "2026-12-18T17:15:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A9%BF%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q496319",
+    "chars": 1145
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "六御県",
+     "en": "Mutsunomi Prefecture"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "県",
+     "en": "Prefecture"
+    }
+   }
+  ]
  }
 }

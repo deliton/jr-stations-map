@@ -2,7 +2,7 @@
  "station_id": "Q5396697",
  "name_ja": "江崎駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,81 @@
  "kana": {
   "name_ja": "江崎駅",
   "kana": "えさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "港町江崎",
+   "en": null,
+   "quotes": [
+    "港町江崎外れにある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "江崎駅は港町江崎の外れにある駅である。1928年に鉄道省山陰本線の飯浦駅 - 須佐駅間の延伸時に開設された。",
+   "en": "Esaki Station is a station at the edge of the port town of Esaki. It opened in 1928, when the San'in Main Line was extended between Iinoura Station and Susa Station, under the Railway Ministry.",
+   "quotes": [
+    "港町江崎外れにある。",
+    "1928年（昭和3年）3月25日：鉄道省山陰本線飯浦駅 - 須佐駅間延伸時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "江崎駅は山口県萩市にある西日本旅客鉄道山陰本線の駅である。1997年3月22日以降は普通列車のみ停車する。",
+   "en": "Esaki Station is a JR West station on the San'in Main Line in Hagi, Yamaguchi Prefecture. From March 22, 1997 onward, only local trains stop here.",
+   "quotes": [
+    "江崎駅（えさきえき）は、山口県萩市大字下田万にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "同県最北端の駅で、以前は「さんべ」・「ながと」等の急行も停車していたが、1997年3月22日以降は普通列車のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江崎駅",
+    110970083
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Port Town Esaki"
+   }
+  ]
  }
 }

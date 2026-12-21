@@ -2,7 +2,7 @@
  "station_id": "Q801503",
  "name_ja": "田端駅",
  "town": "Q11528082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -350,5 +350,121 @@
  "kana": {
   "name_ja": "田端駅",
   "kana": "たばたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "工業地帯として発展した低地部",
+   "en": "Low-lying area that developed as an industrial zone",
+   "quotes": [
+    "関東大震災後は軍用地が多くを占めた田端町台地部に対して当地及び田端新町によって形成される低地部は民間工業を中心とする工業地帯として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "当地は田端村の一部であり、台地上の上田端に対する低地部の地域である。関東大震災後は民間工業を中心とする工業地帯として発展した。",
+   "en": null,
+   "quotes": [
+    "当地域は田端村の一部であり、小名は村を二分した小名のうち下田端の西部にあたっていた。",
+    "関東大震災後は軍用地が多くを占めた田端町台地部に対して当地及び田端新町によって形成される低地部は民間工業を中心とする工業地帯として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "田端駅は東京都北区東田端一丁目にある東日本旅客鉄道（JR東日本）の駅である。駅周辺に大きな商店や繁華街などはない。",
+   "en": "Tabata Station is a JR East station in Higashi-Tabata, Kita, Tokyo. There are no large shops or downtown districts and the like around the station.",
+   "quotes": [
+    "田端駅（たばたえき）は、東京都北区東田端一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "駅周辺に大きな商店や繁華街などはない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "下田端",
+    "reading": null,
+    "term_en": "Lower Tabata",
+    "ja": "台地上の上田端に対して低地部が呼ばれた名である。",
+    "en": "The name used for the low-lying area, in contrast to the upland Tabata area.",
+    "quotes": [
+     "もう一方の台地上の上田端に対して呼ばれた名で低地部は下田端と呼ばれていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "田端大橋",
+    "reading": null,
+    "term_en": "Tabata Great Bridge",
+    "ja": "上田端側と東田端を結ぶ唯一の道路である橋である。",
+    "en": "The only road bridge linking the upland Tabata side with Higashi-Tabata.",
+    "quotes": [
+     "分離後の田端の西半、上田端側と東田端を結ぶ唯一の道路である田端大橋は、すぐ北側に1987年（昭和62年）に新田端大橋が架設されたのを機に撤去される予定だったが、地域住民からの要望により人道橋・田端ふれあい橋として改装された。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "田端操駅",
+    "reading": null,
+    "term_en": "Tabata Marshalling Station",
+    "ja": "貨物の取り扱いと操車場の両業務を分離して開業し、現在の田端信号場駅である。",
+    "en": "Opened by separating freight handling from marshalling yard operations, and is now Tabata Signal Station.",
+    "quotes": [
+     "1961年（昭和36年）2月17日：貨物の取り扱いと操車場の両業務を分離して田端操駅（現在の田端信号場駅）が開業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田端駅",
+    112169430
+   ],
+   [
+    "東田端",
+    106152253
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東田端",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%94%B0%E7%AB%AF",
+    "revision": 106152253,
+    "revision_time": "2025-08-24T03:26:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E7%94%B0%E7%AB%AF&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11528082",
+    "chars": 1534
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "7月30日：駅ビル「アトレヴィ田端」が開業。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "This area is part of Tabata Village and is the low-lying area below the upland part of Tabata. After the Great Kantō Earthquake, it developed as an industrial zone centered on private industry."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q750587",
  "name_ja": "白河市",
  "name_en": "Shirakawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,7 +144,9 @@
    "quotes": [
     "2011年（平成23年） 3月11日 - 東日本大震災では市内各域で震度6弱ないし6強を記録。六反山（葉ノ木平）が崩落し、12名が犠牲となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "戊辰戦争では白河の地が東西両軍にとって要衝の地と目され、一大激戦地となった。",
@@ -152,7 +154,9 @@
    "quotes": [
     "戊辰戦争において白河の地は東西両軍にとって要衝の地と目されたため、一大激戦地になるという悲劇を生むこととなった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "戊辰戦争の激戦地",
+   "title_en": "Fierce battleground of the Boshin War"
   },
   {
    "ja": "平安時代には能因法師が白河の関を詠んだ。",
@@ -160,7 +164,9 @@
    "quotes": [
     "平安時代には能因法師が「都をば霞とともに立ちしかど秋風ぞ吹く白河の関」と詠んでいる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "能因法師と白河の関",
+   "title_en": "A poet-monk and the Shirakawa Barrier"
   },
   {
    "ja": "江戸時代最初期には丹羽氏によって城下町が整備された。",
@@ -168,7 +174,9 @@
    "quotes": [
     "江戸時代最初期、丹羽氏によって城下町が整備され、それ以降は、譜代中藩（一時期親藩）で老中を輩出した名門白河藩の城下町として栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸初期の城下町整備",
+   "title_en": "Early Edo-period castle town development"
   }
  ],
  "dropped": [
@@ -178,5 +186,14 @@
    "item": "In the Heian period, a monk named Nōin wrote a poem about a famous barrier at Shirakawa."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東日本大震災の被害"
+  }
+ ],
+ "retranslated": 1
 }

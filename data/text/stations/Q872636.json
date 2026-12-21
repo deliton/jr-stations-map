@@ -2,7 +2,7 @@
  "station_id": "Q872636",
  "name_ja": "旭川四条駅",
  "town": "Q200740",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,89 @@
  "kana": {
   "name_ja": "旭川四条駅",
   "kana": "あさひかわよじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "旭川四条駅は旭川市の郊外住宅地である豊岡・東光方面への玄関口である。当駅は当時の旭川市長の請願により設置された仮乗降場がその出自である。",
+   "en": "Asahikawa-Yojō Station is the gateway to Toyooka and other suburban residential areas of Asahikawa. The station began as a temporary stop established at the request of the mayor of Asahikawa at the time.",
+   "quotes": [
+    "旭川市の郊外住宅地である豊岡・東光方面への玄関口である。",
+    "当時の旭川市長の請願により設置された仮乗降場がその出自である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "旭川四条駅は北海道旭川市4条通18丁目にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。待合室及びトイレは2022年3月31日から閉鎖されている。",
+   "en": "Asahikawa-Yojō Station is in Asahikawa, Hokkaido. It is a station on the Sōya Main Line operated by JR Hokkaido. The waiting room and toilets have been closed since March 31, 2022.",
+   "quotes": [
+    "旭川四条駅（あさひかわよじょうえき）は、北海道旭川市4条通18丁目にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+    "2022年（令和4年）3月31日：高架橋の耐震補強工事のため、待合室及びトイレが閉鎖。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仮乗降場",
+    "reading": null,
+    "term_en": "temporary stop",
+    "ja": "仮乗降場とは、旭川四条駅がその出自として設置された、正規の駅ではない乗降場である。",
+    "en": "A temporary stop is a stopping point that is not a regular station. Asahikawa-Yojō Station began as one.",
+    "quotes": [
+     "当時の旭川市長の請願により設置された仮乗降場がその出自である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "旭川四条駅",
+    111199630
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仮乗降場から正規の駅へ",
+     "quotes": [
+      "当時の旭川市長の請願により設置された仮乗降場がその出自である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7047495",
  "name_ja": "野木沢駅",
  "town": "Q1205335",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -175,5 +175,113 @@
  "kana": {
   "name_ja": "野木沢駅",
   "kana": "のぎさわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水郡線の開業と野木沢駅の歴史",
+   "en": "Suigun Line and Nogisawa Station history",
+   "quotes": [
+    "1934年（昭和9年）12月4日 - 水郡線の磐城棚倉駅から川東駅間の開業に伴い、町内に磐城石川駅、野木沢駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "野木沢駅は1934年に水郡線の磐城棚倉駅から川東駅間の開業に伴い開業した駅である。駅の周辺では太平洋戦争中にウラン鉱石の採石が行われた歴史がある。",
+   "en": "Nogisawa Station opened in 1934 with the opening of the section between Iwaki-Tanakura Station and Kawahigashi Station on the Suigun Line. The area around the station has a history of uranium ore being mined during the Pacific War.",
+   "quotes": [
+    "1934年（昭和9年）12月4日 - 水郡線の磐城棚倉駅から川東駅間の開業に伴い、町内に磐城石川駅、野木沢駅が開業。",
+    "太平洋戦争中には原子爆弾の材料となるウラン鉱石の採石地として知られた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "野木沢駅は福島県石川郡石川町にあり、東日本旅客鉄道水郡線の駅である。現在の駅舎は1996年にJAあぶくまの石川野木沢支店と合築の駅舎に改築されたものである。",
+   "en": "Nogisawa Station is in Ishikawa, Fukushima Prefecture, and is a station on the Suigun Line operated by JR East. The current station building was rebuilt in 1996 as a building shared with a branch of a local agricultural cooperative.",
+   "quotes": [
+    "野木沢駅（のぎさわえき）は、福島県石川郡石川町大字中野字水内（みずうち）にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "1996年（平成8年）9月2日：JAあぶくま（2016年〈平成28年〉からJA夢みなみ）の石川野木沢支店と合築の駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ウラン鉱石",
+    "reading": null,
+    "term_en": "uranium ore",
+    "ja": "ウラン鉱石は原子爆弾の材料となる鉱石である。",
+    "en": "Uranium ore is the ore used as material for atomic bombs.",
+    "quotes": [
+     "太平洋戦争中には原子爆弾の材料となるウラン鉱石の採石地として知られた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、JR東日本の駅となる。",
+    "en": "Through the JNR breakup and privatization, the station became a station of JR East.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）9月2日：JAあぶくま（2016年〈平成28年〉からJA夢みなみ）の石川野木沢支店と合築の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野木沢駅",
+    111938597
+   ],
+   [
+    "石川町",
+    112197436
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石川町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%9D%E7%94%BA",
+    "revision": 112197436,
+    "revision_time": "2026-12-18T07:40:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1205335",
+    "chars": 606
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人化",
+     "text": "無人化は駅に駅員を置かない状態にすることである。",
+     "quotes": [
+      "1970年（昭和45年）10月1日：貨物および荷物の扱いを廃止。無人化。個人商店に乗車券発売を委託した簡易委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

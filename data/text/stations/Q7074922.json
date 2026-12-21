@@ -2,7 +2,7 @@
  "station_id": "Q7074922",
  "name_ja": "飫肥駅",
  "town": "Q860669",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -172,5 +172,90 @@
  "kana": {
   "name_ja": "飫肥駅",
   "kana": "おびえき"
+ },
+ "story": {
+  "title": {
+   "ja": "飫肥城の城下町",
+   "en": null,
+   "quotes": [
+    "飫肥城の城下町、日南市飫肥地区の中心駅であるが、駅は市街地からは約500m程離れた酒谷川対岸に立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは江戸時代は一貫して伊東氏飫肥藩5万7千石の城下町として繁栄した地域である。",
+   "en": "The area around the station was a castle town of the Itō clan's Obi Domain, with 57,000 koku, and it thrived throughout the Edo period.",
+   "quotes": [
+    "江戸時代は一貫して伊東氏飫肥藩5万7千石の城下町として繁栄した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "飫肥駅は宮崎県日南市にある九州旅客鉄道（JR九州）日南線の駅である。駅は市街地から約500m程離れた酒谷川対岸に立地している。",
+   "en": "Obi Station is a station on the Nichinan Line of JR Kyushu in Nichinan, Miyazaki Prefecture. The station is located about 500 m from the built-up area, on the opposite bank of the Sakatani Gawa.",
+   "quotes": [
+    "飫肥駅（おびえき）は、宮崎県日南市星倉一丁目にある、九州旅客鉄道（JR九州）日南線の駅である。",
+    "駅は市街地からは約500m程離れた酒谷川対岸に立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "日向国",
+    "reading": null,
+    "term_en": "Hyūga Province",
+    "ja": "日向国は宮崎県の旧国名である。",
+    "en": "Hyūga Province was a former province of Miyazaki Prefecture.",
+    "quotes": [
+     "その際、他にも「日向市」や「吾平津市」など様々な意見が出されたものの、結局古くから一部で用いられており、日向国（宮崎県の旧国名）、日本の「日」とその南にあるということで「南」の2文字を取って「日南市」に落ち着いた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飫肥駅",
+    110421409
+   ],
+   [
+    "日南市",
+    112228397
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8D%97%E5%B8%82",
+    "revision": 112228397,
+    "revision_time": "2026-12-20T14:29:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q860669",
+    "chars": 1823
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Obi Castle Town"
+   }
+  ]
  }
 }

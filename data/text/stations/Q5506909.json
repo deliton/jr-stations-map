@@ -2,7 +2,7 @@
  "station_id": "Q5506909",
  "name_ja": "文挟駅",
  "town": "Q235753",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,83 @@
  "kana": {
   "name_ja": "文挟駅",
   "kana": "ふばさみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "文挟駅の周辺が属する日光は、江戸時代には日光街道の終着地、日光東照宮の門前町となる。明治時代に入ると外国人が増え、以後、国際観光都市として広く世界に知られるようになった。",
+   "en": "Nikkō, the area to which the surroundings of Fubasami Station belong, was the end point of the old highway to Nikkō and the approach town to Nikkō Tōshōgū in the Edo period. After the Meiji period began, the number of foreign visitors increased, and Nikkō has since become widely known around the world as an international tourist city.",
+   "quotes": [
+    "1617年（元和3年）：日光東照宮建立。以来、江戸時代には日光街道の終着地、日光東照宮の門前町となる。",
+    "明治時代に入ると富国強兵の国策のもと、海外からお雇い外国人が渡航するようになり、当時海外にも広く知られていた景勝地日光を訪れる外国人が増えた。",
+    "こうした外国人が日光に快適に滞在・宿泊するため、ホテルなどの施設が整備され、以後、国際観光都市として広く世界に知られるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "文挟駅は栃木県日光市小倉にある、東日本旅客鉄道（JR東日本）日光線の駅である。2008年に東口駅舎が完成し、ICカード「Suica」の利用が可能となった。",
+   "en": "Fubasami Station is a JR East station on the Nikkō Line in Nikkō-shi, Tochigi Prefecture. In 2008 the east station building was completed, and the IC card Suica became usable there.",
+   "quotes": [
+    "文挟駅（ふばさみえき）は、栃木県日光市小倉（こぐら）にある、東日本旅客鉄道（JR東日本）日光線の駅である。",
+    "2008年（平成20年）3月15日：東京近郊区間拡大により、ICカード「Suica」の利用が可能となる。東口駅舎完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）3月15日：東京近郊区間拡大により、ICカード「Suica」の利用が可能となる。東口駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "文挟駅",
+    106909368
+   ],
+   [
+    "日光市",
+    112233791
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日光市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E5%B8%82",
+    "revision": 112233791,
+    "revision_time": "2026-12-21T04:43:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%85%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史・沿革",
+     "歴史・沿革 / 江戸時代まで",
+     "歴史・沿革 / 明治維新以後",
+     "歴史・沿革 / 合併前後の違い"
+    ],
+    "qid": "Q235753",
+    "chars": 1537
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日光線の駅として1890年に開業",
+     "quotes": [
+      "1890年（明治23年）6月1日：開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

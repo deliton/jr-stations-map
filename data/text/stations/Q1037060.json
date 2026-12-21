@@ -2,7 +2,7 @@
  "station_id": "Q1037060",
  "name_ja": "向日町駅",
  "town": "Q850640",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -369,5 +369,117 @@
  "kana": {
   "name_ja": "向日町駅",
   "kana": "むこうまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "京都府内で最も歴史の古い鉄道駅",
+   "en": "The oldest railway station in Kyoto Prefecture",
+   "quotes": [
+    "京都府内で最も歴史の古い鉄道駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "向日町駅の周辺は、古くは山城国乙訓郡に属し、長岡京が設置された地域である。長岡京が平安京に移されてのちはその後背地として農業を産業の中心とした。",
+   "en": "In ancient times, the area around Mukōmachi Station belonged to an old province, and it was where Nagaokakyō was established. After the capital was moved from Nagaokakyō to a new capital, the area served as its hinterland, with farming as its main industry.",
+   "quotes": [
+    "古くは山城国乙訓郡に属し、長岡京が設置された。",
+    "長岡京が平安京に移されてのちはその後背地として農業を産業の中心とした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は京都府向日市寺戸町にあり、JR西日本・JR貨物の東海道本線の駅である。2026年冬をめどに橋上駅舎への改築と東口新設が進められている。",
+   "en": null,
+   "quotes": [
+    "向日町駅（むこうまちえき）は、京都府向日市寺戸町久々相（くぐそう）にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+    "2026年冬をめどに橋上駅舎への改築と東口新設が進められている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東海道本線",
+    "reading": null,
+    "term_en": "Tōkaidō Main Line",
+    "ja": "東海道本線は、向日町駅が所属する鉄道路線である。",
+    "en": "The Tōkaidō Main Line is the railway line that Mukōmachi Station belongs to.",
+    "quotes": [
+     "1895年（明治28年）4月1日：線路名称制定。東海道線（1909年より東海道本線）の所属となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "向日市",
+    "reading": "むこうし",
+    "term_en": null,
+    "ja": "向日市は、1972年10月1日の市制施行により所在地が向日市となった自治体である。",
+    "en": null,
+    "quotes": [
+     "1972年（昭和47年）10月1日：市制施行により、所在地が向日市となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2025,
+   "quote": "2025年（令和7年）10月18日：橋上駅舎の一部の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "向日町駅",
+    110635271
+   ],
+   [
+    "向日市",
+    112203641
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "向日市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%91%E6%97%A5%E5%B8%82",
+    "revision": 112203641,
+    "revision_time": "2026-12-18T16:26:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%91%E6%97%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q850640",
+    "chars": 383
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Mukō City"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Mukō City is a municipality whose location became Mukō City when it was established as a city on 1 October 1972."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "The station is in Mukō City, Kyoto Prefecture, and is a station on the Tōkaidō Main Line of JR West and JR Freight. Work is under way to rebuild it as an elevated station building and open a new east exit, with a target of winter 2026."
+   }
+  ]
  }
 }

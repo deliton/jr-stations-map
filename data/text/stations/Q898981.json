@@ -2,7 +2,7 @@
  "station_id": "Q898981",
  "name_ja": "伊予横田駅",
  "town": "Q1350953",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,79 @@
  "kana": {
   "name_ja": "伊予横田駅",
   "kana": "いよよこたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "伊予横田駅は愛媛県伊予郡松前町にある、JR四国予讃線の駅である。周辺は農村地帯である。",
+   "en": "Iyo-Yokota Station is a station on the Yosan Line operated by JR Shikoku, located in Masaki, Ehime Prefecture. The surrounding area is farming country.",
+   "quotes": [
+    "伊予横田駅（いよよこたえき）は、愛媛県伊予郡松前町横田にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "周辺は農村地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予横田駅",
+    110979266
+   ],
+   [
+    "松前町 (愛媛県)",
+    112225886
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松前町 (愛媛県)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%89%8D%E7%94%BA_%28%E6%84%9B%E5%AA%9B%E7%9C%8C%29",
+    "revision": 112225886,
+    "revision_time": "2026-12-20T10:50:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%89%8D%E7%94%BA+%28%E6%84%9B%E5%AA%9B%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略史",
+     "出身有名人 / 歴史上の人物"
+    ],
+    "qid": "Q1350953",
+    "chars": 741
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "農村地帯に開業した伊予横田駅",
+     "quotes": [
+      "周辺は農村地帯である。",
+      "1961年4月15日：日本国有鉄道（国鉄）の駅として開業。駅名は所在地名を由来としているが、既に久留里線に横田駅が存在していたことから旧国名を冠した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊予横田駅の周辺は農村地帯である。松前町は城下町でなくなってから寂れた寒村だったが、1936年の東洋絹織の愛媛工場の誘致以降、次第に財政的にも豊かになっていった。",
+     "quotes": [
+      "周辺は農村地帯である。",
+      "城下町でなくなってから寂れた寒村だった松前町は、これ以降、次第に財政的にも豊かになっていった。"
+     ]
+    }
+   }
+  ]
  }
 }

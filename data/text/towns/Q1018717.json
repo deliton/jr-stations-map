@@ -2,7 +2,7 @@
  "town_id": "Q1018717",
  "name_ja": "内子町",
  "name_en": "Uchiko",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -81,7 +81,9 @@
    "quotes": [
     "江戸時代から明治時代にかけ、和紙と木蝋の生産で栄え、特に木蝋は品質の高さで海外でも評価されるほど名を馳せ、最盛期には全国生産の約30パーセントを占めた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1982年に八日町護国の町並みが国の重要伝統的建造物群保存地区として選定される。",
@@ -89,7 +91,9 @@
    "quotes": [
     "1982年（昭和57年） - 八日町護国の町並みが国の重要伝統的建造物群保存地区として選定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1982年の町並み選定",
+   "title_en": "Townscape selection in 1982"
   },
   {
    "ja": "2009年3月にミシュランガイド（観光地）日本編において1つ星に選定される。",
@@ -97,7 +101,9 @@
    "quotes": [
     "2009年（平成21年）3月 - ミシュランガイド（観光地）日本編において1つ星に選定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2009年のミシュラン1つ星",
+   "title_en": "Michelin one-star rating in 2009"
   }
  ],
  "dropped": [
@@ -107,5 +113,14 @@
    "item": "In 1982, the townscape of a historic town district was selected as an Important Preservation District for Groups of Traditional Buildings."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "和紙と木蝋で栄えた歴史"
+  }
+ ],
+ "retranslated": 1
 }

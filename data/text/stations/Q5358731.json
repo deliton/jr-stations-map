@@ -2,7 +2,7 @@
  "station_id": "Q5358731",
  "name_ja": "瀬野駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -391,5 +391,91 @@
  "kana": {
   "name_ja": "瀬野駅",
   "kana": "せのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "瀬野駅は1894年に山陽鉄道の糸崎駅 - 広島駅間の開通と同時に開業した。客車列車の時代は、上り列車に限り補助機関車をつけるため当駅に列車が多く停車した。",
+   "en": "Seno Station opened in 1894 together with the opening of the Itozaki–Hiroshima section of a former private railway company. In the age of passenger trains, many trains stopped at this station, because only uphill trains were fitted with a helper locomotive here.",
+   "quotes": [
+    "1894年（明治27年）6月10日：山陽鉄道糸崎駅 - 広島駅間の開通と同時に開業。旅客・貨物の取扱を開始。",
+    "客車列車の時代は、上り列車に限り補助機関車（補機）をつけるため当駅に列車が多く停車した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "瀬野駅は広島県広島市安芸区にあり、西日本旅客鉄道山陽本線の駅である。1997年に橋上駅化された駅舎をもち、2面4線の構造である。",
+   "en": "Seno Station is in Aki Ward, Hiroshima, Hiroshima Prefecture, and is a station on the San’yō Main Line operated by JR West. The station building was converted to an elevated station in 1997, and the station has two platforms and four tracks.",
+   "quotes": [
+    "瀬野駅（せのえき）は、広島県広島市安芸区瀬野一丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "1997年（平成9年）3月30日：橋上駅化。2面3線から2面4線となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬野駅",
+    111820730
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "瀬野八と山陽本線の駅",
+     "quotes": [
+      "当駅から隣の八本松駅までは、瀬野八と呼ばれる急勾配区間（上り）がある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "瀬野八",
+     "text": "瀬野駅から八本松駅までの急勾配区間（上り）のことである。",
+     "quotes": [
+      "当駅から隣の八本松駅までは、瀬野八と呼ばれる急勾配区間（上り）がある。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

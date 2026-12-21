@@ -2,7 +2,7 @@
  "station_id": "Q1042665",
  "name_ja": "佐賀駅",
  "town": "Q209766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -366,5 +366,89 @@
  "kana": {
   "name_ja": "佐賀駅",
   "kana": "さがえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州鉄道の駅として開設された歴史",
+   "en": "History as a Kyushu Railway Station",
+   "quotes": [
+    "1891年（明治24年）8月20日：九州鉄道（初代）の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "佐賀駅は佐賀県佐賀市駅前中央一丁目にある、JR九州長崎本線の駅である。特急列車を含む全列車が停車し、長崎本線と唐津線の接続駅としての機能も有している。",
+   "en": "Saga Station is a JR Kyushu station on the Nagasaki Main Line in Saga, Saga Prefecture. All trains, including limited express trains, stop here. It also serves as a connecting station for the Nagasaki Main Line and Karatsu Line.",
+   "quotes": [
+    "佐賀駅（さがえき）は、佐賀県佐賀市駅前中央一丁目にある、九州旅客鉄道（JR九州）長崎本線の駅である。駅番号はJH08。",
+    "佐賀県の県庁所在地・佐賀市の代表駅である。特急列車を含む全列車が停車する。",
+    "長崎本線と唐津線の接続駅としての機能も有している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐賀駅",
+    112122257
+   ],
+   [
+    "佐賀市",
+    112227727
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%B8%82",
+    "revision": 112227727,
+    "revision_time": "2026-12-20T13:34:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 市町村合併",
+     "観光・文化 / 史跡・歴史遺産"
+    ],
+    "qid": "Q209766",
+    "chars": 6084
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "佐賀市は江戸時代に佐賀藩の本藩城下町として発展し、商工業が大きく発達した地域である。佐賀駅の周りは、佐賀市の中心市街地の北寄りに位置している。",
+     "quotes": [
+      "佐賀市は1970年代以降開発が急速に進められて都市らしくなっていったが、それまでは都心の一部を除き農村と変わらない風景だった。",
+      "佐賀市の中心市街地の北寄りに位置している。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "スクランブル交差点",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

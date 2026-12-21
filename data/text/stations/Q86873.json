@@ -193,5 +193,93 @@
  "kana": {
   "name_ja": "志賀駅",
   "kana": "しがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "湖西線の開通前は、付近を走っていた江若鉄道の近江木戸駅が当駅の位置にあった。駅は旧・志賀町の代表駅である。",
+   "en": "Before the Kosei Line opened, a former station on a nearby local railway stood at this station's site. The station was the main station of the former Shiga Town.",
+   "quotes": [
+    "湖西線開通前の1969年まで付近を走っていた江若鉄道には、当駅の位置に近江木戸駅があった。",
+    "旧・志賀町の代表駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "志賀駅は大津市にあるJR西日本湖西線の駅である。駅東側には琵琶湖があり、駅西側には田畑が広がる。",
+   "en": "Shiga Station is a station on the JR West Kosei Line in Ōtsu-shi. East of the station is a large lake, and to the west, fields spread out.",
+   "quotes": [
+    "志賀駅（しがえき）は、滋賀県大津市木戸字前田にある、西日本旅客鉄道（JR西日本）湖西線の駅である。",
+    "駅東側に琵琶湖があり、住宅や水泳場がある。",
+    "駅西側は田畑が広がるが、民家が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "松の浦水泳場",
+    "reading": null,
+    "term_en": "",
+    "ja": "松の浦水泳場は、琵琶湖の湖西地区における、水泳に適した水質の南限にあたる。",
+    "en": "This swimming area is at the southern limit of water quality suitable for swimming in the lake's western shore area.",
+    "quotes": [
+     "松の浦水泳場 - 琵琶湖の湖西地区における、水泳に適した水質の南限にあたる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "志賀駅",
+    110861752
+   ],
+   [
+    "大津市",
+    112203500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%B8%82",
+    "revision": 112203500,
+    "revision_time": "2026-12-18T16:07:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代から第二次世界大戦まで",
+     "歴史 / 終戦後",
+     "歴史 / 行政区域の変遷",
+     "出身関連著名人 / 出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q202907",
+    "chars": 2886
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "江若鉄道の近江木戸駅があった場所",
+     "quotes": [
+      "湖西線開通前の1969年まで付近を走っていた江若鉄道には、当駅の位置に近江木戸駅があった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

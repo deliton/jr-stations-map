@@ -2,7 +2,7 @@
  "station_id": "Q5508733",
  "name_ja": "船尾駅",
  "town": "Q850332",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,75 @@
  "kana": {
   "name_ja": "船尾駅",
   "kana": "ふなおえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貨物駅から始まった駅の歴史",
+   "en": "A Station History That Began as a Freight Stop",
+   "quotes": [
+    "1922年（大正11年）2月5日：九州産業鉄道（後の産業セメント鉄道）当駅 - 起行駅間開業により、貨物駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "船尾駅の周辺は、田川が筑豊最大の炭都として栄えた地域にあり、1926年に赤坂炭坑までの延伸開業で旅客扱いを始めた駅である。",
+   "en": "The area around Funao Station lies where Tagawa thrived as the largest coal town in its coal region, and the station began handling passengers in 1926 when the line was extended to a coal mine.",
+   "quotes": [
+    "田川は筑豊最大の炭都として栄え、1943年に後藤寺町と伊田町が合併し、田川市が誕生。",
+    "1926年（大正15年）7月15日：当駅 - 赤坂炭坑間延伸開業。旅客扱い開始（一般駅となる）。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "船尾駅は福岡県田川市にあり、JR九州後藤寺線の駅である。駅周囲は大半が鉱山や工場の敷地となっており、住宅や商店などはない。",
+   "en": "Funao Station is in Tagawa, Fukuoka Prefecture, and is a station on the JR Kyushu Gotōji Line. Most of the land around the station is taken up by mine and factory grounds, with no homes or shops.",
+   "quotes": [
+    "船尾駅（ふなおえき）は、福岡県田川市大字弓削田にある、九州旅客鉄道（JR九州）後藤寺線の駅である。",
+    "当駅の周辺に立地する石灰石鉱山や麻生セメントの工場は現在でも操業中であり、駅周囲は大半が鉱山や工場の敷地となっており住宅や商店などはない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "船尾駅",
+    110699817
+   ],
+   [
+    "田川市",
+    112226180
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B7%9D%E5%B8%82",
+    "revision": 112226180,
+    "revision_time": "2026-12-20T11:14:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治から1960年代にかけて",
+     "歴史 / 閉山から現在まで",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q850332",
+    "chars": 1164
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1131199",
  "name_ja": "住吉駅",
  "town": "Q48320",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -415,5 +415,109 @@
  "kana": {
   "name_ja": "住吉駅",
   "kana": "すみよしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅開設当初は駅南方に人家が多く、北側には何もない状況であった。駅の開設後は急速に発展し、住宅地が造成された。",
+   "en": "When the station first opened, many homes stood south of the station, while there was nothing to the north. After the station opened, the area developed rapidly and housing estates were built.",
+   "quotes": [
+    "駅開設当初は、駅南方には人家も多かったが北側には何もないという状況であった。",
+    "しかし、駅の開設によって急速に発展し、住宅地が造成されるようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "住吉駅は兵庫県神戸市東灘区にあり、西日本旅客鉄道と神戸新交通の駅である。駅周辺には東灘区総合庁舎や商業ビル等が並び、東灘区の中心市街地として発展している。",
+   "en": "Sumiyoshi Station is in Higashinada Ward, Kobe, Hyōgo Prefecture, and is served by JR West and a local new transit line. Around the station stand the Higashinada Ward Civic Center and commercial buildings, and the area is developing as the central urban district of Higashinada Ward.",
+   "quotes": [
+    "住吉駅（すみよしえき）は、兵庫県神戸市東灘区住吉本町一丁目にある、西日本旅客鉄道（JR西日本）・神戸新交通の駅である。",
+    "駅周辺には東灘区総合庁舎や、阪神・淡路大震災以後の都市再開発事業による商業ビル等が並び、東灘区の中心市街地として発展している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "兵庫津",
+    "reading": null,
+    "term_en": "",
+    "ja": "和田岬から北へ湊川のあたりにかけて広がる港の名である。",
+    "en": "The name of a port that spread north from Wadamisaki to the area around the river.",
+    "quotes": [
+     "和田岬から北へ湊川（旧河道）のあたりにかけて「兵庫津」（ひょうごのつ）と呼ばれる港が広がり、京・大坂の外港・経由地として古くから栄えていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "浜本陣",
+    "reading": null,
+    "term_en": "Shore headquarters",
+    "ja": "諸藩の大名との関係が密接な有力商人が南浜に競って建てた本陣である。",
+    "en": "Major merchants with close ties to the daimyo of various domains competed to build headquarters lodges on the South Shore.",
+    "quotes": [
+     "諸藩の大名との関係が密接な有力商人たちが南浜に競って建てた「浜本陣」の利用が江戸時代中期以降は漸増した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "住吉駅 (JR西日本・神戸新交通)",
+    109760019
+   ],
+   [
+    "神戸市",
+    112203842
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82",
+    "revision": 112203842,
+    "revision_time": "2026-12-18T16:51:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 幕末・近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q48320",
+    "chars": 3923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の開設による発展と移転",
+     "quotes": [
+      "しかし、駅の開設によって急速に発展し、住宅地が造成されるようになった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "1989年（平成元年）3月3日：ターミナルビルが完成（リブ住吉開業）。"
+    }
+   }
+  ]
  }
 }

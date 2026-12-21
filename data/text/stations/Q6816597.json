@@ -2,7 +2,7 @@
  "station_id": "Q6816597",
  "name_ja": "免田駅",
  "town": "Q1204817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,96 @@
  "kana": {
   "name_ja": "免田駅",
   "kana": "めんでんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新設開業から無人駅化まで",
+   "en": "From New Opening to Unstaffed Station",
+   "quotes": [
+    "1950年（昭和25年）5月1日：日本国有鉄道（国鉄）七尾線の高松駅 - 宝達駅間に新設開業。旅客営業および手小荷物のみ。",
+    "1972年（昭和47年）3月15日：荷物扱い廃止。無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "免田駅は、石川県羽咋郡宝達志水町免田にある、西日本旅客鉄道（JR西日本）七尾線の駅である。",
+   "en": "Menden Station is a station on the Nanao Line operated by JR West in Menden, Hōdatsu-shimizu-chō, Ishikawa Prefecture.",
+   "quotes": [
+    "免田駅（めんでんえき）は、石川県羽咋郡宝達志水町免田にある、西日本旅客鉄道（JR西日本）七尾線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "十村役",
+    "reading": null,
+    "term_en": "Tomura officer",
+    "ja": "十村役は、加賀藩の農政の末端を担う役である。",
+    "en": "The Tomura post was a role at the lowest level of Kaga domain's agricultural administration.",
+    "quotes": [
+     "江戸時代には、加賀藩の農政の末端を担う十村役として喜多家と岡部家が置かれた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "宝達者",
+    "reading": null,
+    "term_en": "Hōdatsu miners",
+    "ja": "宝達者は、宝達山での金の採掘が衰えた後に堤防や用水路の工事に従事した鉱夫を指す。",
+    "en": "Hōdatsu miners were miners who worked on embankment and irrigation canal construction after gold mining declined at the local mountain.",
+    "quotes": [
+     "宝達山での金の採掘が衰えたため、鉱夫は加能越三国（加賀国、能登国、越中国）の堤防や用水路の工事に従事するようになり、宝達（宝達者）と呼ばれ、辰巳用水（金沢市）の掘削や宝達川の堤防工事などにも加わったといわれるが、資料が少なく詳しいことはわかっていない。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "免田駅",
+    111700798
+   ],
+   [
+    "宝達志水町",
+    112198212
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宝達志水町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%9D%E9%81%94%E5%BF%97%E6%B0%B4%E7%94%BA",
+    "revision": 112198212,
+    "revision_time": "2026-12-18T08:31:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%9D%E9%81%94%E5%BF%97%E6%B0%B4%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204817",
+    "chars": 597
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "免田駅の周辺は、宝達山で金山が開かれ採掘された地域である。",
+     "quotes": [
+      "宝達山には金山があり1903年（明治36年）の『加賀藩貨幣録』によると、1584年（天正12年）に開山し、坑道12箇所の崩落により閉山した1628年（寛永5年）まで採掘された。"
+     ]
+    }
+   }
+  ]
  }
 }

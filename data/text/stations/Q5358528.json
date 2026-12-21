@@ -2,7 +2,7 @@
  "station_id": "Q5358528",
  "name_ja": "里庄駅",
  "town": "Q1155044",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,7 +135,7 @@
  ],
  "about": {
   "ja": "里庄駅は、岡山県里庄町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
-  "en": null,
+  "en": "Satoshō Station is a station on the San’yō Main Line operated by JR West, located in Satosho Town, Okayama Prefecture.",
   "quotes": [
    "里庄駅（さとしょうえき）は、岡山県浅口郡里庄町大字新庄にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。"
   ]
@@ -247,5 +247,100 @@
  "kana": {
   "name_ja": "里庄駅",
   "kana": "さとしょうえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "里庄駅は1917年に里庄信号場として新設された。1920年に里庄駅に昇格し、旅客と貨物の取り扱いを始めた。",
+   "en": "Satoshō Station was newly opened in 1917 as Satoshō signal station. In 1920 it was upgraded to Satoshō Station and began handling passengers and freight.",
+   "quotes": [
+    "1917年（大正6年）7月13日：鉄道院山陽本線鴨方駅 - 笠岡駅間に里庄信号場として新設。",
+    "1920年（大正9年）11月15日：里庄駅に昇格。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "里庄駅は岡山県浅口郡里庄町にある西日本旅客鉄道山陽本線の駅である。駅舎正面左側には里庄町路線バスが発着する「里庄駅」停留所がある。",
+   "en": "Satoshō Station is a West Japan Railway (JR West) station on the San’yō Main Line in Satosho Town, Okayama Prefecture. In front of the station building, on the left, is the Satoshō Station stop for the Satosho Town route bus.",
+   "quotes": [
+    "里庄駅（さとしょうえき）は、岡山県浅口郡里庄町大字新庄にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅舎正面左側（※駅前駐車場前）に「里庄駅」停留所があり、里庄町路線バス（寄島〜里庄線）が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "里庄信号場",
+    "reading": null,
+    "term_en": "Satoshō signal station",
+    "ja": "里庄信号場は、1917年に鉄道院山陽本線鴨方駅と笠岡駅の間に新設された信号場である。",
+    "en": "Satoshō signal station was newly built in 1917 by the Railway Bureau between Kamogata Station and Kasaoka Station on the San’yō Main Line.",
+    "quotes": [
+     "1917年（大正6年）7月13日：鉄道院山陽本線鴨方駅 - 笠岡駅間に里庄信号場として新設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、2007年9月1日から里庄駅で利用が可能となったICカードである。",
+    "en": "ICOCA is an IC card that became usable at Satoshō Station from September 1, 2007.",
+    "quotes": [
+     "2007年（平成19年）9月1日：ICカード「ICOCA」が利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "里庄駅",
+    110952431
+   ],
+   [
+    "里庄町",
+    112224974
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "里庄町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%8C%E5%BA%84%E7%94%BA",
+    "revision": 112224974,
+    "revision_time": "2026-12-20T09:36:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%8C%E5%BA%84%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1155044",
+    "chars": 212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "里庄駅の周りの歴史",
+     "quotes": [
+      "1917年（大正6年）7月13日：鉄道院山陽本線鴨方駅 - 笠岡駅間に里庄信号場として新設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5753994",
  "name_ja": "東館駅",
  "town": "Q1205018",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,5 +140,97 @@
  "kana": {
   "name_ja": "東館駅",
   "kana": "ひがしだてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐竹氏の統治下に付けられた地名「東舘」",
+   "en": "Higashidate, a place name given under clan rule",
+   "quotes": [
+    "この佐竹氏の統治下に付けられた地名として、中心部の「東舘」がある。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "東舘は、白河の結城氏の力で廃城となった舘である。その後、佐竹氏が前線拠点や補給線として活用していたものである。",
+   "en": "Higashidate was a fortified residence abandoned through the power of the Yūki clan of Shirakawa. Afterwards, a warrior clan used it as a forward base and supply route.",
+   "quotes": [
+    "東舘は、白河の結城氏の力で廃城となったが、その後、佐竹氏が前線拠点や補給線として活用していたものである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東館駅は、福島県東白川郡矢祭町にある、JR東日本水郡線の駅である。駅舎内には2022年に地域コミュニティ施設「ヒガシダテ待会室」がオープンした。",
+   "en": "Higashidate Station is a JR East station on the Suigun Line in Yamatsuri Town, Fukushima Prefecture. In 2022, a local community facility called the Higashidate Waiting Room opened inside the station building.",
+   "quotes": [
+    "東館駅（ひがしだてえき）は、福島県東白川郡矢祭町大字東舘（ひがしたて）字石田にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "2022年（令和4年）3月24日：駅舎内に地域コミュニティ施設「ヒガシダテ待会室」がオープン。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Simplified consignment station",
+    "ja": "駅舎内で地方公共団体に乗車券の発売を委託した駅のことである。",
+    "en": "A station where ticket sales are entrusted to a local public body, within the station building.",
+    "quotes": [
+     "駅舎内で地方公共団体に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東館駅",
+    111938534
+   ],
+   [
+    "矢祭町",
+    112197426
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "矢祭町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E7%A5%AD%E7%94%BA",
+    "revision": 112197426,
+    "revision_time": "2026-12-18T07:39:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%A2%E7%A5%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1205018",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "天領",
+     "text": "江戸幕府直轄地を指す語である。",
+     "quotes": [
+      "1729年（享保14年）には棚倉藩領から江戸幕府直轄地（天領）に代わり、"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

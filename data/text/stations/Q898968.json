@@ -2,7 +2,7 @@
  "station_id": "Q898968",
  "name_ja": "伊予大洲駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,5 +274,103 @@
  "kana": {
   "name_ja": "伊予大洲駅",
   "kana": "いよおおずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大洲駅の開設と駅の移転",
+   "en": "Opening of Ōzu Station and Its Relocation",
+   "quotes": [
+    "1918年（大正7年）2月14日：愛媛鉄道の大洲駅（おおずえき）として開設。当時の大洲駅は現在より東寄りの位置にあった。",
+    "1935年（昭和10年）10月6日：愛媛線が予讃本線に編入され、予讃本線の駅となる。駅舎を現在地に移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある大洲市は、藩政期は大洲藩に属していた。大洲駅は1918年に愛媛鉄道の駅として開設され、1935年に現在地へ移転した。",
+   "en": "Ōzu-shi, where the station is located, belonged to a feudal domain during the feudal era. Ōzu Station opened in 1918 as a station of a local railway company and moved to its current location in 1935.",
+   "quotes": [
+    "藩政期は大洲藩に属した。",
+    "1918年（大正7年）2月14日：愛媛鉄道の大洲駅（おおずえき）として開設。当時の大洲駅は現在より東寄りの位置にあった。",
+    "1935年（昭和10年）10月6日：愛媛線が予讃本線に編入され、予讃本線の駅となる。駅舎を現在地に移転。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊予大洲駅は愛媛県大洲市中村にあり、JR四国予讃線の駅である。大洲市の中心駅で、全特急列車及び観光列車「伊予灘ものがたり」が停車する。",
+   "en": "Iyo-Ōzu Station is in Ōzu-shi, Ehime Prefecture, and is a station on the Yosan Line of JR Shikoku. It is the central station of Ōzu-shi, and all limited express trains and a sightseeing train stop there.",
+   "quotes": [
+    "伊予大洲駅（いよおおずえき）は、愛媛県大洲市中村にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "大洲市の中心駅で、全特急列車及び観光列車「伊予灘ものがたり」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの券売機プラス",
+    "reading": null,
+    "term_en": "Midori Ticket Machine Plus",
+    "ja": "2021年10月以降に当駅で利用を開始した券売機である。",
+    "en": "A ticket machine that began operation at this station after October 2021.",
+    "quotes": [
+     "2021年（令和3年）10月以降：みどりの券売機プラスの利用を開始。みどりの窓口が営業を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予大洲駅",
+    112057844
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "駅の窓口業務を行う設備で、1994年6月10日に当駅に設置された。",
+     "quotes": [
+      "1994年（平成6年）6月10日：みどりの窓口を設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

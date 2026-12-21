@@ -2,7 +2,7 @@
  "station_id": "Q8193606",
  "name_ja": "池谷駅",
  "town": "Q460812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,77 @@
  "kana": {
   "name_ja": "池谷駅",
   "kana": "いけのたにえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "池谷駅は1916年に阿波電気軌道の駅として設置された。駅の周辺は田圃が多い。",
+   "en": "Ikenotani Station opened in 1916 as a station of a former private railway. The area around the station has many rice paddies.",
+   "quotes": [
+    "1916年（大正5年）7月1日：阿波電気軌道（後の阿波鉄道）古川 - 撫養間開業と同時に設置。",
+    "駅の周辺は田圃が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "池谷駅は鳴門市大麻町にあるJR四国の駅である。高徳線と鳴門線の2路線が乗り入れ、殆どの列車は高徳線経由で徳島駅に発着する。",
+   "en": "Ikenotani Station is a JR Shikoku station in Ōasa Town, Naruto. Two lines, the Kōtoku Line and the Naruto Line, serve it, and most trains arrive at and depart from Tokushima Station via the Kōtoku Line.",
+   "quotes": [
+    "池谷駅（いけのたにえき）は、徳島県鳴門市大麻町池谷字柳の本にある、四国旅客鉄道（JR四国）の駅である。",
+    "高徳線を所属線としており、鳴門線を加えた2路線が乗入れている。",
+    "鳴門線は当駅を線路名称上の起点としているが、殆どの列車は高徳線経由で徳島駅に発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "池谷駅",
+    111950093
+   ],
+   [
+    "鳴門市",
+    112225536
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳴門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%B8%82",
+    "revision": 112225536,
+    "revision_time": "2026-12-20T10:25:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%B4%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q460812",
+    "chars": 2871
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鍛冶屋原間開業による分岐駅への変化",
+     "quotes": [
+      "2月15日：当駅 - 鍛冶屋原間開業により、分岐駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

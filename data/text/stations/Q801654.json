@@ -2,7 +2,7 @@
  "station_id": "Q801654",
  "name_ja": "四ツ谷駅",
  "town": "Q3108361",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -413,5 +413,108 @@
  "kana": {
   "name_ja": "四ツ谷駅",
   "kana": "よつやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "甲武鉄道の開業と四谷の製造業の発展",
+   "en": null,
+   "quotes": [
+    "1894年、甲武鉄道（現在のJR中央線）の市街地延伸（すでに立川 - 新宿間は開通済み）により、四ツ谷駅と信濃町駅が開業。",
+    "原材料や商品の輸送が容易になり、眞崎鉛筆（三菱鉛筆の前身）や岩井商会・村井商会の煙草など、四谷地区の製造業は飛躍的に発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "駅ビル",
+    "reading": null,
+    "term_en": "Station building",
+    "ja": "駅ビル「アトレ四谷」は1990年9月28日に開業した。",
+    "en": "The station building \"Atre Yotsuya\" opened on September 28, 1990.",
+    "quotes": [
+     "1990年（平成2年）",
+     "9月28日：駅ビル「アトレ四谷」が開業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "四ツ谷駅",
+    111483311
+   ],
+   [
+    "四谷",
+    112024408
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四谷",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E8%B0%B7",
+    "revision": 112024408,
+    "revision_time": "2026-12-04T23:39:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E8%B0%B7&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 旧四谷区域と町名の沿革",
+     "歴史 / 四谷を舞台とした作品",
+     "歴史 / 旧四谷区域の史跡・旧跡・文化財"
+    ],
+    "qid": "Q3108361",
+    "chars": 4009
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "四谷は江戸時代以前にはすすき原であった。1634年以降、外堀の整備に伴い寺院が四谷地区に移転し、門前町屋が並ぶ地域となった。",
+     "quotes": [
+      "江戸時代以前には後の内藤新宿町のあたりまでを含めて潮踏の里（しおふみのさと）、あるいは潮干の里（しおほしのさと）、よつやの原（よつやのはら）などと呼ばれ、すすき原であった。",
+      "寺院の移転と見附の設置により、四谷地区の様相は一変した。寺院の周辺には門前町屋が軒を並べ、商人職人の活動が栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "四ツ谷駅は東京都新宿区四谷一丁目にあり、JR東日本と東京メトロの駅である。駅前にはホテルニューオータニなどの宿泊施設があり、国道20号などの主な道路が通る。",
+     "quotes": [
+      "四ツ谷駅（よつやえき）は、東京都新宿区四谷一丁目にある、東日本旅客鉄道（JR東日本）、東京地下鉄（東京メトロ）の駅。",
+      "ホテルニューオータニ"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "ホーム",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Kōbu Railway's Opening and Yotsuya's Manufacturing Growth"
+   }
+  ]
  }
 }

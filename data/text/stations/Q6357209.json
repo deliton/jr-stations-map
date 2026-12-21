@@ -2,7 +2,7 @@
  "station_id": "Q6357209",
  "name_ja": "上八木駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,5 +283,103 @@
  "kana": {
   "name_ja": "上八木駅",
   "kana": "かみやぎえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は太田川右岸の山際にあり、平野部は少ない。鉄道と国道は可部駅方向に向かうと太田川橋で左岸へ渡る。",
+   "en": "The area around the station lies at the foot of the mountains on the right bank of the river, with little flat land. Heading toward Kabe Station, the railway and the Kokudō cross to the left bank at the river bridge.",
+   "quotes": [
+    "西側には権現山（標高・397m）から阿武山（標高・586m）へと続く山地が迫っており駅周辺に平野部は少ない。",
+    "可部駅方向（北）に向かうに連れて山と川が更に迫り右岸側の平野は消失するので、鉄道と国道は太田川橋で左岸側へ渡るようになっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は広島市安佐南区にあり、西日本旅客鉄道可部線の駅である。駅西側の住宅地は山に向かって斜面上に立ち並んでいる。",
+   "en": "The station building is in Asaminami Ward, Hiroshima, and is a station on the Kabe Line of JR West. The residential area to the west of the station spreads up the slope toward the mountains.",
+   "quotes": [
+    "上八木駅（かみやぎえき）は、広島県広島市安佐南区八木八丁目にある、西日本旅客鉄道（JR西日本）可部線の駅である。",
+    "駅西側の住宅地は山に向かって斜面上に立ち並んでいるが、この斜面は過去の土石流による土砂堆積が繰返されて形成された扇状地だと見られている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "扇状地",
+    "reading": null,
+    "term_en": "alluvial fan",
+    "ja": "扇状地は、過去の土石流による土砂堆積が繰返されて形成された斜面である。",
+    "en": "An alluvial fan is a slope formed by repeated deposition of sediment from past debris flows.",
+    "quotes": [
+     "この斜面は過去の土石流による土砂堆積が繰返されて形成された扇状地だと見られている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ハザードマップ",
+    "reading": null,
+    "term_en": "hazard map",
+    "ja": "ハザードマップは、災害を受けて見直された広島市の地図で、土砂災害警戒区域などを示す。",
+    "en": "A hazard map is a map of Hiroshima, revised after a disaster, showing areas such as sediment disaster warning zones.",
+    "quotes": [
+     "この災害を受けて見直された広島市のハザードマップでは国道より西側を中心に一部は可部線沿いまで広範囲に渡り「土砂災害防止法における土砂災害警戒区域」に指定され、山際の一部は更に厳しい特別警戒区域に指定された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上八木駅",
+    109387605
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "太田川右岸の山地と土砂災害",
+     "quotes": [
+      "駅舎は太田川右岸（西岸）に位置する。",
+      "2014年8月には西側の山地の多くの谷で土石流が発生し、危険な扇状地上の住宅街に土砂が流入し多数の死傷者が出た。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

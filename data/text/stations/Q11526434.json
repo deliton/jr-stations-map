@@ -2,7 +2,7 @@
  "station_id": "Q11526434",
  "name_ja": "東塩釜駅",
  "town": "Q496448",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -272,5 +272,78 @@
  "kana": {
   "name_ja": "東塩釜駅",
   "kana": "ひがししおがまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仙台市の外港として発展した塩竈",
+   "en": "Shiogama, developed as Sendai's outer port",
+   "quotes": [
+    "塩竈は仙台市の外港として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "東塩釜駅は、宮城県塩竈市にある東日本旅客鉄道（JR東日本）仙石線の駅である。",
+   "en": "Higashi-Shiogama Station is a station on the Senseki Line of JR East in Shiogama, Miyagi Prefecture.",
+   "quotes": [
+    "東塩釜駅（ひがししおがまえき）は、宮城県塩竈市藤倉3丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東塩釜駅",
+    111954588
+   ],
+   [
+    "塩竈市",
+    112191741
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塩竈市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%AB%88%E5%B8%82",
+    "revision": 112191741,
+    "revision_time": "2026-12-17T20:25:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%A9%E7%AB%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q496448",
+    "chars": 2304
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "塩竈市は、古代に陸奥国府の港である国府津が造られた地である。江戸時代には仙台市の外港として発展した。",
+     "quotes": [
+      "陸奥国府の国府の港である国府津が塩竃市に造られた。",
+      "塩竈は仙台市の外港として発展した。"
+     ]
+    }
+   }
+  ]
  }
 }

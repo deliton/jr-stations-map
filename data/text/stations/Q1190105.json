@@ -554,5 +554,130 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "金山駅",
+  "kana": "かなやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "金山駅は名古屋市熱田区・中区にあり、名古屋鉄道、JR東海、名古屋市交通局の3社局5路線が乗り入れる。駅の北口と南口のビル・広場、中央のコンコースは名古屋市が建設・保有している。",
+   "en": "Kanayama Station is in Atsuta Ward, Nagoya, and one other ward. Three operators on five lines serve it: Nagoya Railroad, JR Central, and the Nagoya City Transportation Bureau. The buildings and plazas at the north and south exits and the central concourse are built and owned by Nagoya.",
+   "quotes": [
+    "金山駅（かなやまえき）は、愛知県名古屋市熱田区・中区にある、名古屋鉄道・東海旅客鉄道（JR東海）・名古屋市交通局（名古屋市営地下鉄）の駅である。",
+    "名鉄の名古屋本線、JR東海の中央本線と東海道本線、名古屋市交通局（名古屋市営地下鉄）の名城線（2号線・4号線）および名港線（2号線）の合計3社局5路線が乗り入れており、名古屋駅に次ぐターミナル駅として機能している。",
+    "駅の北口から南口のビル・広場と中央のコンコースは名古屋市が建設・保有し、全体を金山総合駅（かなやまそうごうえき）と称している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "副都心",
+    "reading": null,
+    "term_en": "Sub-center",
+    "ja": "副都心は、名古屋市が戦災復興計画において金山を位置付けた場所である。",
+    "en": "A sub-center is a place where Nagoya placed Kanayama in its war-damage reconstruction plan.",
+    "quotes": [
+     "名古屋市は戦災復興計画において金山を副都心と位置付け"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "金山駅 (愛知県)",
+    111505803
+   ],
+   [
+    "名古屋市",
+    112200566
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名古屋市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82",
+    "revision": 112200566,
+    "revision_time": "2026-12-18T11:51:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q11751",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東西連絡線と総合駅構想",
+     "quotes": [
+      "1944年（昭和19年）に名古屋鉄道の豊橋線と名岐線とを結ぶ東西連絡線が開通し、その中間駅として現・金山駅から南東へ約300 mの位置に金山駅（初代）が開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "金山駅の周辺は、東海道本線と中央本線が枝分かれする位置にあるが、両線には長らく駅がなかった。1944年に名古屋鉄道の東西連絡線の中間駅として金山駅（初代）が開業し、1989年に金山総合駅として一体化した。",
+     "quotes": [
+      "当駅は東海道本線と中央本線が枝分かれする位置に存在するが、両線には長らく駅がなく、最初に付近へ鉄道駅を設置したのは名古屋鉄道であった。",
+      "1989年（平成元年）7月9日に駅の一体化が完成し金山総合駅となった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "金山橋駅",
+     "text": "金山橋駅は、名鉄の駅で、1945年に金山駅から改称された名称である。",
+     "quotes": [
+      "1945年（昭和20年）には駅名が金山橋へと改称され"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "ライナー",
+     "text": "ライナーは、東海道線および中央本線の特急・急行を除く列車の系統の一つである。",
+     "quotes": [
+      "東海道線および中央本線の特急・急行を除く全てのライナー・快速系統・普通列車が停車するようになる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "1989年（平成元年）7月9日に駅の一体化が完成し金山総合駅となった。"
+    }
+   }
+  ]
+ }
 }

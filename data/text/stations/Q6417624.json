@@ -2,7 +2,7 @@
  "station_id": "Q6417624",
  "name_ja": "北吉田駅",
  "town": "Q571051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -100,5 +100,97 @@
  "kana": {
   "name_ja": "北吉田駅",
   "kana": "きたよしだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "燕市吉田地区の文教施設が集中する駅周辺",
+   "en": "Schools Cluster Around the Station in Tsubame's Yoshida Area",
+   "quotes": [
+    "燕市吉田地区の文教施設が集中して立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "燕市周辺は米の集積地とされ、水運の中継基地として栄えたとされている。",
+   "en": "The area around Tsubame City is said to have been a major rice collection point and to have prospered as a relay base for water transport.",
+   "quotes": [
+    "燕市周辺が米の集積地とされ水運の中継基地として栄えたとされている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北吉田駅は新潟県燕市にある、東日本旅客鉄道（JR東日本）越後線の駅である。駅表側は住宅地である。",
+   "en": "Kita-Yoshida Station is a station on JR East's Echigo Line, located in Tsubame, Niigata Prefecture. The front side of the station is a residential area.",
+   "quotes": [
+    "北吉田駅（きたよしだえき）は、新潟県燕市吉田文京町にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "駅表側は住宅地。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北吉田駅",
+    104657635
+   ],
+   [
+    "燕市",
+    112197633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "燕市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%B8%82",
+    "revision": 112197633,
+    "revision_time": "2026-12-18T07:52:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%87%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 飛鳥時代",
+     "歴史 / 年表 / 奈良時代",
+     "歴史 / 年表 / 平安時代",
+     "歴史 / 年表 / 鎌倉時代",
+     "歴史 / 年表 / 室町時代",
+     "歴史 / 年表 / 安土桃山時代",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代",
+     "歴史 / 行政区域の変遷",
+     "経済 / 産業 / 燕市における金属加工業の歴史"
+    ],
+    "qid": "Q571051",
+    "chars": 3941
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "燕銅物",
+     "text": "燕で作られた銅製品を指す呼び名である。",
+     "quotes": [
+      "銅製品は「燕銅物」と呼ばれ、もともと和釘とともに高い評価を受けており、明治後期には銅器・鈩・煙管業界は盛況を極めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

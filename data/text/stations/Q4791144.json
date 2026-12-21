@@ -2,7 +2,7 @@
  "station_id": "Q4791144",
  "name_ja": "有戸駅",
  "town": "Q1362344",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,72 @@
  "kana": {
   "name_ja": "有戸駅",
   "kana": "ありとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "古くから交通の要衝として栄えた",
+   "en": "Long a Key Transport Hub",
+   "quotes": [
+    "古くから交通の要衝として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "有戸駅は、青森県上北郡野辺地町にあり、東日本旅客鉄道（JR東日本）大湊線の駅である。",
+   "en": "Arito Station is in Noheji, Aomori Prefecture, and is a station on the JR East Ōminato Line.",
+   "quotes": [
+    "有戸駅（ありとえき）は、青森県上北郡野辺地町小沢平（おざわたい）にある、東日本旅客鉄道（JR東日本）大湊線の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有戸駅",
+    110529112
+   ],
+   [
+    "野辺地町",
+    112191582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "野辺地町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E8%BE%BA%E5%9C%B0%E7%94%BA",
+    "revision": 112191582,
+    "revision_time": "2026-12-17T20:05:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%8E%E8%BE%BA%E5%9C%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1362344",
+    "chars": 412
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "野辺地町は古くから交通の要衝として栄えた町である。",
+     "quotes": [
+      "古くから交通の要衝として栄えた。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8192546",
  "name_ja": "柳原駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -98,5 +98,75 @@
  "kana": {
   "name_ja": "柳原駅",
   "kana": "やなぎはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の駅として新設された柳原駅",
+   "en": "Yanagihara Station, newly built as a JNR station",
+   "quotes": [
+    "1963年（昭和38年）5月15日：日本国有鉄道（国鉄）の駅として新設。気動車の旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "柳原駅は1963年に日本国有鉄道の駅として新設された、気動車の旅客のみ取扱う無人駅である。1987年に国鉄の分割民営化に伴い、JR東日本の駅となる。",
+   "en": "Yanagihara Station is an unstaffed station that opened in 1963 as a station of the Japanese National Railways, handling only passengers on diesel railcars. In 1987, with the privatization and division of JNR, it became a station of JR East.",
+   "quotes": [
+    "1963年（昭和38年）5月15日：日本国有鉄道（国鉄）の駅として新設。気動車の旅客のみ取扱う無人駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "柳原駅は岩手県北上市にある、JR東日本北上線の駅である。",
+   "en": "Yanagihara Station is a station on the Kitakami Line in Kitakami, Iwate Prefecture, operated by JR East.",
+   "quotes": [
+    "柳原駅（やなぎはらえき）は、岩手県北上市柳原町1丁目にある、東日本旅客鉄道（JR東日本）北上線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR東日本",
+    "reading": null,
+    "term_en": "JR East",
+    "ja": "JR東日本は東日本旅客鉄道の略称である。",
+    "en": "JR East is the short name of East Japan Railway Company.",
+    "quotes": [
+     "東日本旅客鉄道（JR東日本）北上線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柳原駅 (岩手県)",
+    110588242
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "日本国有鉄道（国鉄）の駅として新設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5637061",
  "name_ja": "八幡平駅",
  "town": "Q496499",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,96 @@
  "kana": {
   "name_ja": "八幡平駅",
   "kana": "はちまんたいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小豆沢駅から八幡平駅への改称",
+   "en": null,
+   "quotes": [
+    "1931年（昭和6年）10月17日：小豆沢駅（あずきざわえき）として鹿角郡宮川村に開業。",
+    "1957年（昭和32年）4月1日：八幡平駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1931年に小豆沢駅が鹿角郡宮川村に開業した地域である。1956年に宮川村が曙村と合併し八幡平村が発足した。",
+   "en": null,
+   "quotes": [
+    "1931年（昭和6年）10月17日：小豆沢駅（あずきざわえき）として鹿角郡宮川村に開業。",
+    "1956年（昭和31年）6月15日：宮川村が曙村と合併し八幡平村が発足。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "八幡平駅は秋田県鹿角市にあり、東日本旅客鉄道花輪線の駅である。駅舎は2015年に完成した大日霊貴神社の社殿をモチーフとした新駅舎である。",
+   "en": "Hachimantai Station is in Kazuno, Akita Prefecture, and is a station on the JR East Hanawa Line. The station building is a new one completed in 2015, modeled on the main sanctuary of a local shrine.",
+   "quotes": [
+    "八幡平駅（はちまんたいえき）は、秋田県鹿角市八幡平字小山にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2015年（平成27年）3月25日：大日霊貴神社の社殿をモチーフとした新駅舎が完成。旧駅舎の5分の1の大きさになる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）3月25日：大日霊貴神社の社殿をモチーフとした新駅舎が完成。旧駅舎の5分の1の大きさになる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八幡平駅",
+    111955261
+   ],
+   [
+    "鹿角市",
+    112196854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿角市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%A7%92%E5%B8%82",
+    "revision": 112196854,
+    "revision_time": "2026-12-18T06:53:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E8%A7%92%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q496499",
+    "chars": 636
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "小豆沢駅",
+     "en": "Azukisawa Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Renaming from Azukisawa Station to Hachimantai Station"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The station area is where Azukisawa Station opened in 1931 in Miyagawa Village. In 1956 Miyagawa Village merged with a neighboring village to form Hachimantai Village."
+   }
+  ]
  }
 }

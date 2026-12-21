@@ -948,5 +948,106 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "町田駅",
+  "kana": "まちだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "町田駅の周辺は、鎌倉時代より宿場町として機能し始めたと考えられる地域である。明治時代以降に横浜線や小田急線が開業すると駅近隣の発展は急速に進み始めた。",
+   "en": "The area around Machida Station is thought to have begun functioning as a post town from the Kamakura period. After the Yokohama Line and a private railway line opened in the Meiji period, development around the station began to accelerate rapidly.",
+   "quotes": [
+    "鎌倉時代より宿場町として機能し始めたものと考えられる。",
+    "明治時代以降に横浜線や小田急線が開業すると駅近隣の発展は急速に進み始める。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は東京都町田市原町田にあり、東日本旅客鉄道（JR東日本）横浜線と小田急電鉄小田原線が乗り入れる。駅周辺は百貨店や専門店、飲食店などが集積する首都圏屈指の繁華街として発展している。",
+   "en": "The station is in Machida, Tokyo, and is served by the Yokohama Line of JR East and the Odawara Line of a private railway company. The area around the station has developed into one of the leading downtown districts in the Greater Tokyo area, with department stores, specialty shops and restaurants clustered together.",
+   "quotes": [
+    "東京都町田市原町田にある、東日本旅客鉄道（JR東日本）横浜線・小田急電鉄小田原線の駅である。",
+    "駅周辺は百貨店や専門店、飲食店などが集積する首都圏屈指の繁華街として発展しているため、市内のみならず神奈川県県央地域からも多くの買い物客を集める。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "町田駅",
+    111782995
+   ],
+   [
+    "町田市",
+    112122319
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "町田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82",
+    "revision": 112122319,
+    "revision_time": "2026-12-12T10:42:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%BA%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から太平洋戦争まで",
+     "歴史 / 太平洋戦争後"
+    ],
+    "qid": "Q210628",
+    "chars": 2580
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの歴史",
+     "quotes": [
+      "鎌倉時代より宿場町として機能し始めたものと考えられる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ペデストリアンデッキ",
+     "text": "ペデストリアンデッキは、両駅間を連絡する歩行者用の通路である。",
+     "quotes": [
+      "両駅間を連絡するペデストリアンデッキは乗換客や買い物客で人通りが非常に多い。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ホームドア",
+     "text": "ホームドアは、ホームの線路側に設置される扉である。",
+     "quotes": [
+      "2022年（令和4年）6月22日：ホームドアの設置準備工事が開始される。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5360111",
  "name_ja": "戸畑駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -318,5 +318,99 @@
  "kana": {
   "name_ja": "戸畑駅",
   "kana": "とばたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "工場跡地の再開発と駅舎の移転",
+   "en": "Redevelopment of a former factory site and relocation of the station building",
+   "quotes": [
+    "駅周辺の工場跡地と共に再開発が行われ、1999年に駅舎が約150m西側に移転し、現在の位置になった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は工場跡地が再開発された地域である。かつては少し離れた場所を路面電車が通っていたが、1985年に廃止された。",
+   "en": "The area around the station is a district where a former factory site has been redeveloped. A tram line once ran some distance from the site, but it was abolished in 1985.",
+   "quotes": [
+    "駅周辺の工場跡地と共に再開発が行われ、1999年に駅舎が約150m西側に移転し、現在の位置になった。",
+    "かつては少し離れた場所を路面電車（西鉄北九州線（戸畑線・枝光線））が通っていたが、1985年（昭和60年）に廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "JR九州サービスサポートが駅業務を受託する駅のことである。",
+    "en": "A station where JR Kyushu Service Support handles station operations on contract.",
+    "quotes": [
+     "JR九州サービスサポートが駅業務を受託する業務委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "戸畑駅",
+    111716369
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戸畑駅は北九州市戸畑区にあるJR九州鹿児島本線の駅である。現在の駅は1999年に約150m西側に移転した位置にあり、特急列車の約半分と快速・普通の全列車が停車する。",
+     "quotes": [
+      "駅周辺の工場跡地と共に再開発が行われ、1999年に駅舎が約150m西側に移転し、現在の位置になった。",
+      "特急列車の約半分と快速・普通の全列車が停車する。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1999,
+     "quote": "1999年（平成11年）3月1日：現4代目駅本屋完工。"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11478848",
  "name_ja": "川東駅",
  "town": "Q819664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,80 @@
  "kana": {
   "name_ja": "川東駅",
   "kana": "かわひがしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水郡北線の終着駅として開業した駅",
+   "en": "Station that opened as the terminus of a former line",
+   "quotes": [
+    "1931年（昭和6年）10月30日：水郡北線の終着駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "川東駅は、福島県須賀川市にあるJR東日本水郡線の駅である。2020年に新駅舎が完成した。",
+   "en": "Kawahigashi Station is a station on the Suigun Line of JR East in Sukagawa, Fukushima Prefecture. A new station building was completed in 2020.",
+   "quotes": [
+    "川東駅（かわひがしえき）は、福島県須賀川市小作田（こさくだ）字西舘（にしたて）にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "2020年（令和2年）3月24日：新駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）3月24日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川東駅 (福島県)",
+    111938611
+   ],
+   [
+    "須賀川市",
+    112197208
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須賀川市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82",
+    "revision": 112197208,
+    "revision_time": "2026-12-18T07:24:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q819664",
+    "chars": 1344
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある須賀川市は、江戸時代に奥州街道屈指の宿場町として独自の町人文化も花開いた地域である。",
+     "quotes": [
+      "江戸時代は白河藩領で、奥州街道屈指の宿場町として独自の町人文化も花開いた。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1188565",
  "name_ja": "佐久平駅",
  "town": "Q495821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,5 +154,74 @@
  "kana": {
   "name_ja": "佐久平駅",
   "kana": "さくだいらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、開業当初は商店や住居がほとんどなかったが、開業後はマンションや商業施設の建設が相次いでいる地域である。",
+   "en": "The area around the station had almost no shops or houses when it opened, but since then condominiums and commercial facilities have been built one after another.",
+   "quotes": [
+    "駅開業当初、周辺には商店や住居などがほとんどなかったが、開業後はマンションや商業施設の建設が相次いでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "佐久平駅は長野県佐久市にあり、北陸新幹線と在来線の小海線が乗り入れる接続駅である。",
+   "en": "Sakudaira Station is in Saku, Nagano Prefecture, and is a junction station where the Hokuriku Shinkansen and the conventional Koumi Line both run.",
+   "quotes": [
+    "佐久平駅（さくだいらえき）は、長野県佐久市佐久平駅東にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "北陸新幹線と在来線の小海線が乗り入れ、両路線の接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐久平駅",
+    111900816
+   ],
+   [
+    "佐久市",
+    112198477
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐久市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B8%82",
+    "revision": 112198477,
+    "revision_time": "2026-12-18T08:51:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q495821",
+    "chars": 244
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "佐久平の名称と駅の開業",
+     "quotes": [
+      "佐久盆地の通称、佐久平に由来するものである。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5356726",
  "name_ja": "入山瀬駅",
  "town": "Q328613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,108 @@
  "kana": {
   "name_ja": "入山瀬駅",
   "kana": "いりやませえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富士身延鉄道の開設と国有化",
+   "en": "Opening and nationalization of a former private railway",
+   "quotes": [
+    "1913年（大正2年）の開設当初は私鉄富士身延鉄道が運営していた。",
+    "その後同鉄道の国有化を経て、1987年（昭和62年）の国鉄分割民営化によりJR東海に移管された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "入山瀬駅は1913年に私鉄富士身延鉄道の駅として開設された。1941年に富士身延鉄道が正式に国有化され、1987年の国鉄分割民営化によりJR東海の駅となる。",
+   "en": "Iriyamase Station opened in 1913 as a station on a private railway. In 1941 the railway was formally nationalized, and in 1987 the JNR breakup and privatization made it a station of JR Central.",
+   "quotes": [
+    "1913年（大正2年）7月20日：富士 - 大宮町（現・富士宮駅）間開通時に、富士身延鉄道の駅として開設。旅客・貨物取扱開始。",
+    "1941年（昭和16年）5月1日：富士身延鉄道が正式に国有化。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東海旅客鉄道（JR東海）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "入山瀬駅は静岡県富士市にあり、JR東海身延線の有人駅である。駅前には駅前広場が整備されており、駅周辺には製紙工場が多数ある。",
+   "en": "Iriyamase Station is in Fuji, Shizuoka Prefecture, and is a staffed station on the Minobu Line of JR Central. A station plaza has been developed in front of the station, and many paper mills are located around it.",
+   "quotes": [
+    "入山瀬駅（いりやませえき）は、静岡県富士市鷹岡本町にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "入山瀬駅は富士市の鷹岡地区（旧・鷹岡町）に位置し、1日当たり約700人の乗車客がある有人駅である。",
+    "駅前には駅前広場が整備されている。駅周辺には、王子製紙グループ王子特殊紙等の製紙工場が多数ある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "富士身延鉄道",
+    "reading": null,
+    "term_en": "Former private railway",
+    "ja": "富士身延鉄道は、入山瀬駅の開設当初に駅を運営していた私鉄である。",
+    "en": "The private railway that operated the station when Iriyamase Station opened.",
+    "quotes": [
+     "1913年（大正2年）の開設当初は私鉄富士身延鉄道が運営していた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "入山瀬駅",
+    110589979
+   ],
+   [
+    "富士市",
+    112200399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82",
+    "revision": 112200399,
+    "revision_time": "2026-12-18T11:37:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 民俗学",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 旧・富士市",
+     "歴史 / 沿革 / 吉原市",
+     "歴史 / 沿革 / 鷹岡町",
+     "歴史 / 沿革 / 富士川町",
+     "歴史 / 沿革 / 岳南合併以降",
+     "歴史 / 沿革 / 新・富士市"
+    ],
+    "qid": "Q328613",
+    "chars": 2885
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄分割民営化",
+     "text": "国鉄分割民営化は、1987年に国鉄が分割され東海旅客鉄道などに移管された出来事である。",
+     "quotes": [
+      "1987年（昭和62年）の国鉄分割民営化によりJR東海に移管された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

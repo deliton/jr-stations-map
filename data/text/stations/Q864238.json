@@ -2,7 +2,7 @@
  "station_id": "Q864238",
  "name_ja": "小沢駅",
  "town": "Q1354347",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,77 @@
  "kana": {
   "name_ja": "小沢駅",
   "kana": "こざわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小沢は岩内線と岩内馬車鉄道が接続する駅だった。かつては急行「ニセコ」・「らいでん」などが停車していた。",
+   "en": "Kozawa was a station where a local line connected with a horse-drawn tramway. In the past, express trains such as Niseko and Raiden stopped here.",
+   "quotes": [
+    "かつては急行「ニセコ」・「らいでん」などが停車し、岩内線も接続していた。",
+    "また、岩内線が開業する前には岩内馬車鉄道も接続していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小沢駅は北海道旅客鉄道（JR北海道）函館本線の駅で、共和町にある。共和町唯一の駅だが、中心部までは約6km離れている。",
+   "en": "Kozawa Station is a station on the Hakodate Main Line of JR Hokkaido, in Kyowa. It is the only station in Kyowa, but it is about 6km from the town center.",
+   "quotes": [
+    "小沢駅（こざわえき）は、北海道岩内郡共和町小沢にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "共和町唯一の駅だが、中心部までは約6km離れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小沢駅",
+    111480682
+   ],
+   [
+    "共和町",
+    112190471
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "共和町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%B1%E5%92%8C%E7%94%BA",
+    "revision": 112190471,
+    "revision_time": "2026-12-17T17:20:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%B1%E5%92%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1354347",
+    "chars": 727
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北海道鉄道の開業と岩内線の接続",
+     "quotes": [
+      "7月18日：北海道鉄道 当駅 - 山道駅間の開通に伴い、同線の駅として開業。一般駅。",
+      "1912年（大正元年）11月1日：岩内馬車鉄道の代替として、岩内軽便線 当駅 - 岩内駅間開通（全通）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

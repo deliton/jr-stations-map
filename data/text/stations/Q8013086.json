@@ -2,7 +2,7 @@
  "station_id": "Q8013086",
  "name_ja": "中神駅",
  "town": "Q212494",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -306,5 +306,90 @@
  "kana": {
   "name_ja": "中神駅",
   "kana": "なかがみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "中神駅がある昭島市では、明治時代末に製糸工場が相次いで操業を開始した。大正時代には養蚕業が特に盛んであった。",
+   "en": "Akishima, where Nakagami Station is located, saw silk-reeling factories begin operating one after another around 1900-1910. In the 1910s and 1920s, sericulture was especially thriving.",
+   "quotes": [
+    "この地域では明治時代末より製糸工場が相次いで操業を開始した。",
+    "大正時代に入ると市域一帯に桑が植えられるなど、養蚕業が特に盛んであった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中神駅は東京都昭島市にある、東日本旅客鉄道（JR東日本）青梅線の駅である。北口にはミニ駅ビルがあり、駅前には商店街が広がり、その周りには住宅地域が広がる。",
+   "en": "Nakagami Station is a station on the Ōme Line, operated by JR East, in Akishima, Tokyo. On the north side there is a small station building, a shopping street spreads in front of the station, and residential areas extend around it.",
+   "quotes": [
+    "中神駅（なかがみえき）は、東京都昭島市朝日町一丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "ミニ駅ビル（北口）",
+    "駅前に商店街、その周りには住宅地域が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中神駅",
+    111898489
+   ],
+   [
+    "昭島市",
+    111878675
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "昭島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%B3%B6%E5%B8%82",
+    "revision": 111878675,
+    "revision_time": "2026-11-23T14:09:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%AD%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 主な事件・事故・出来事など"
+    ],
+    "qid": "Q212494",
+    "chars": 1894
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "村民の期待から開業までの中神駅",
+     "quotes": [
+      "こうした村民の強い期待は10年後の1908年（明治41年）に実ることになった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2010,
+     "quote": "2010年（平成22年）8月4日：ミニ駅ビル開業。"
+    }
+   }
+  ]
  }
 }

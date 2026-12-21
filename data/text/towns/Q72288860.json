@@ -2,7 +2,7 @@
  "town_id": "Q72288860",
  "name_ja": "西九条 (大阪市)",
  "name_en": "Nishi-ku-jo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -50,9 +50,19 @@
     "貞享元年（1684年）に河村瑞賢の安治川開削によって島が二分された。",
     "この際、島の東側が九条村（現：西区九条につながる）、西側が西九条村と呼ばれるようになった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "九条島の二分と村名の分化"
+  }
+ ]
 }

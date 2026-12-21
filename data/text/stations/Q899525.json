@@ -2,7 +2,7 @@
  "station_id": "Q899525",
  "name_ja": "千丈駅",
  "town": "Q200603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -157,5 +157,90 @@
  "kana": {
   "name_ja": "千丈駅",
   "kana": "せんじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千丈川のデルタ地帯と埋立ての歴史",
+   "en": "Delta and land reclamation history of a river",
+   "quotes": [
+    "現在の八幡浜地区は中心部を流れる千丈川によるデルタ地帯を土台として、すでに天正年間（1573年 - 1592年）には埋立工事が行われたと伝えられており、以後たび重なる埋立てによって、市街地は海へ海へと拡大されてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "千丈駅は、愛媛県八幡浜市にある四国旅客鉄道（JR四国）予讃線の駅である。1987年4月1日の国鉄分割民営化により、四国旅客鉄道の駅となった。",
+   "en": "Senjō Station is a station on the Yosan Line of JR Shikoku in Yawatahama, Ehime Prefecture. It became a JR Shikoku station on April 1, 1987, when JNR was divided and privatized.",
+   "quotes": [
+    "千丈駅（せんじょうえき）は、愛媛県八幡浜市郷にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はU17。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "千丈川",
+    "reading": null,
+    "term_en": "",
+    "ja": "千丈川は、八幡浜市の中心部を流れる川である。",
+    "en": "A river flows through the center of Yawatahama.",
+    "quotes": [
+     "現在の八幡浜地区は中心部を流れる千丈川によるデルタ地帯を土台として、すでに天正年間（1573年 - 1592年）には埋立工事が行われたと伝えられており、以後たび重なる埋立てによって、市街地は海へ海へと拡大されてきた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千丈駅",
+    110662460
+   ],
+   [
+    "八幡浜市",
+    112225819
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82",
+    "revision": 112225819,
+    "revision_time": "2026-12-20T10:45:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名重複の問題",
+     "歴史 / 沿革 / 1950年代 - 1960年代",
+     "歴史 / 沿革 / 1970年代 - 1980年代"
+    ],
+    "qid": "Q200603",
+    "chars": 855
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "千丈駅は、中心部を流れる千丈川のデルタ地帯を土台として埋立てが重ねられた八幡浜市にある。駅の周りは1939年の開業から、無人駅化や国鉄分割民営化を経て現在に至る。",
+     "quotes": [
+      "現在の八幡浜地区は中心部を流れる千丈川によるデルタ地帯を土台として、すでに天正年間（1573年 - 1592年）には埋立工事が行われたと伝えられており、以後たび重なる埋立てによって、市街地は海へ海へと拡大されてきた。",
+      "千丈駅（せんじょうえき）は、愛媛県八幡浜市郷にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はU17。",
+      "1939年（昭和14年）2月6日：開業。"
+     ]
+    }
+   }
+  ]
  }
 }

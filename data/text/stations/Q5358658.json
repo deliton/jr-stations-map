@@ -2,7 +2,7 @@
  "station_id": "Q5358658",
  "name_ja": "豊浜駅",
  "town": "Q861270",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,77 @@
  "kana": {
   "name_ja": "豊浜駅",
   "kana": "とよはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業から無人駅化までの歴史",
+   "en": "History from opening to becoming an unstaffed station",
+   "quotes": [
+    "1916年（大正5年）4月1日：開業。",
+    "2010年（平成22年）10月1日：再び無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "豊浜駅は観音寺市にある四国旅客鉄道（JR四国）予讃線の駅である。駅周辺ではのりあいバス五郷高室線・箕浦観音寺線が接続する。",
+   "en": "Toyohama Station is a station on the Yosan Line of JR Shikoku in Kan'onji City. Shared bus services connect near the station area, including the Minoura–Kan'onji line and others.",
+   "quotes": [
+    "豊浜駅（とよはまえき）は、香川県観音寺市豊浜町姫浜にある四国旅客鉄道（JR四国）予讃線の駅。駅番号はY20。",
+    "観音寺市のりあいバス五郷高室線・箕浦観音寺線が接続する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊浜駅",
+    110881099
+   ],
+   [
+    "観音寺市",
+    112225710
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "観音寺市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA%E5%B8%82",
+    "revision": 112225710,
+    "revision_time": "2026-12-20T10:37:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A6%B3%E9%9F%B3%E5%AF%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 旧観音寺市"
+    ],
+    "qid": "Q861270",
+    "chars": 1696
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、明治時代に姫之江村が姫浜村と和田浜村の合併で誕生し、1899年に町制をしいて豊浜町となった地域である。",
+     "quotes": [
+      "1889年（明治22年）12月28日 姫浜村、和田浜村が合併して姫之江村が誕生。",
+      "姫之江村が町制をしき豊浜町が誕生。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q10880415",
  "name_ja": "二軒屋駅",
  "town": "Q207309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -160,5 +160,92 @@
  "kana": {
   "name_ja": "二軒屋駅",
   "kana": "にけんやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "阿波国共同汽船から国有化への歴史",
+   "en": "History from a former steamship company to nationalization",
+   "quotes": [
+    "1913年（大正2年）4月20日：阿波国共同汽船の駅として開業。同時に国有鉄道が借上げ（小松島軽便線）。",
+    "1917年（大正6年）9月1日：阿波国共同汽船が買収・国有化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "二軒屋駅の周りは、徳島市の市域として1889年に成立した二軒屋町に位置する。駅は1913年に阿波国共同汽船の駅として開業した。",
+   "en": "The area around Niken'ya Station is in Niken'ya Town, which was established in 1889 as part of Tokushima City's urban area. The station opened in 1913 as a station of a former steamship company.",
+   "quotes": [
+    "1889年（明治22年）10月1日 - 市制施行により徳島城下を中心とした名東郡徳島町、塀裏町、中通町、通町、内魚町、八百屋町、紙屋町、西横町、寺島町、出来島町、福島本町、福島町、福島郷町、大工島村、安宅村、住吉島村、助任町、前川村、下助任村、常三島村、助任西町、東新町、西新町、富田町、桶屋町、新魚町、船場町、籃屋町、古物町、大工町、北山路町、寺町、富田浦町、二軒屋町、佐古村、佐古町、南佐古村を市域として徳島市が成立。",
+    "1913年（大正2年）4月20日：阿波国共同汽船の駅として開業。同時に国有鉄道が借上げ（小松島軽便線）。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "今の駅舎は徳島市南二軒屋町一丁目にあり、JR四国の牟岐線が乗り入れる。駅は2010年10月1日から無人化されている。",
+   "en": "Today's station building is in a town in Tokushima City, and the JR Shikoku Mugi Line runs into it. The station has been unstaffed since October 1, 2010.",
+   "quotes": [
+    "二軒屋駅（にけんやえき）は、徳島県徳島市南二軒屋町一丁目にある、四国旅客鉄道（JR四国）牟岐線の駅である。駅番号はM02。",
+    "2010年（平成22年）10月1日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二軒屋駅",
+    110846847
+   ],
+   [
+    "徳島市",
+    112225528
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "徳島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%B8%82",
+    "revision": 112225528,
+    "revision_time": "2026-12-20T10:24:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%B3%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後（昭和戦後）",
+     "歴史 / 平成",
+     "歴史 / 令和以後"
+    ],
+    "qid": "Q207309",
+    "chars": 6042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "借上げ",
+     "text": "国有鉄道が阿波国共同汽船の駅を借り上げて運営したことを表す語である。",
+     "quotes": [
+      "1913年（大正2年）4月20日：阿波国共同汽船の駅として開業。同時に国有鉄道が借上げ（小松島軽便線）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

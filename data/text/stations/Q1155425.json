@@ -2,7 +2,7 @@
  "station_id": "Q1155425",
  "name_ja": "芦屋駅",
  "town": "Q725514",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -507,5 +507,87 @@
  "kana": {
   "name_ja": "芦屋駅",
   "kana": "あしやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "精道村の請願により建設された駅",
+   "en": "Station built at the request of a village",
+   "quotes": [
+    "当時の精道村の請願、工事費1万円の寄付により建設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "芦屋・打出は中世の芦屋の庄に属し、もと尼崎藩領だった。",
+   "en": "Ashiya and a neighboring area belonged to the medieval Ashiya estate and were formerly part of the Amagasaki domain.",
+   "quotes": [
+    "芦屋、打出は中世の芦屋の庄で三条、津知は本庄に属し、もと尼崎藩領だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "芦屋駅は兵庫県芦屋市にある、JR西日本の東海道本線の駅である。駅ビルには大丸芦屋店がある。",
+   "en": "Ashiya Station is a station on the Tōkaidō Main Line operated by JR West, located in Ashiya, Hyōgo Prefecture. The station building houses a Daimaru store in Ashiya.",
+   "quotes": [
+    "芦屋駅（あしやえき）は、兵庫県芦屋市船戸町にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "駅ビルには大丸芦屋店がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "精道村",
+    "reading": null,
+    "term_en": "Village formed under the town and village system",
+    "ja": "町村制施行により打出村・芦屋村・三条村・津知村などの区域をもって発足した村である。",
+    "en": "Formed when the town and village system took effect, from the areas of Ashiya village, Sanjō village and others.",
+    "quotes": [
+     "1889年（明治22年）4月1日 - 町村制施行により、打出村・芦屋村・三条村・津知村（飛地を除く）および深江村の飛地の区域をもって精道村が発足。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2022,
+   "quote": "3月26日：第1期リニューアル工事が完了し、増築部の駅舎の供用が開始される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芦屋駅 (JR西日本)",
+    109831777
+   ],
+   [
+    "芦屋市",
+    112203865
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "芦屋市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E5%B1%8B%E5%B8%82",
+    "revision": 112203865,
+    "revision_time": "2026-12-18T16:53:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%A6%E5%B1%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q725514",
+    "chars": 801
+   }
+  ],
+  "dropped": []
  }
 }

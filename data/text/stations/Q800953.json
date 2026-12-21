@@ -2,7 +2,7 @@
  "station_id": "Q800953",
  "name_ja": "飯田橋駅",
  "town": "Q5994914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -464,7 +464,7 @@
   {
    "year": 2020,
    "ja": "新西口駅舎が供用開始し、中央・総武線のホームが西側に移設する。",
-   "en": null,
+   "en": "The new west exit station building opens for use, and the platforms of the two lines move to the west side.",
    "quote": "7月12日：新西口駅舎が供用開始。中央・総武線（各駅停車）のホームが西側に約200 m移設。",
    "source": "S1"
   },
@@ -489,5 +489,86 @@
  "kana": {
   "name_ja": "飯田橋駅",
   "kana": "いいだばしえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "牛込駅と飯田町駅を統合して開業した駅",
+   "en": "Station opened by merging Ushigome Station and a former station",
+   "quotes": [
+    "当駅は、1928年に中央本線の複々線化に伴い、従来設置していた牛込駅（うしごめえき）と飯田町駅の近距離電車ホームを分離し、これらを統合する形で開業した経緯がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "飯田橋周辺は、開府前の江戸で農村地帯だった。1966年の住居表示実施で「飯田町」の呼称が廃され、「飯田橋」の名を使った町丁名が生まれた。",
+   "en": "Before the Edo shogunate was founded, the Iidabashi area was a farming area in Edo. In 1966, the residential address system was implemented, abolishing the former town name and creating district names using Iidabashi.",
+   "quotes": [
+    "1590年（天正18年）、開府前の江戸で農村地帯だった現在の飯田橋周辺を徳川家康に案内したのが、土地の長老であった飯田喜兵衛なる人物であった。",
+    "1966年（昭和41年）の住居表示実施の折には、上記のような変化を反映して「飯田町」の呼称を廃し、駅周辺の通称地名としてすでに定着していた「飯田橋」の名を使った町丁名（一丁目から四丁目）が新たに生まれることとなった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "飯田橋駅は、東京都千代田区・新宿区・文京区にある、JR東日本・東京メトロ・都営地下鉄の駅である。",
+   "en": "Iidabashi Station is a station in Chiyoda and Shinjuku wards, Tokyo, operated by JR East, Tokyo Metro and Toei Subway.",
+   "quotes": [
+    "飯田橋駅（いいだばしえき）は、東京都千代田区・新宿区・文京区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・東京都交通局（都営地下鉄）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯田橋駅",
+    111032947
+   ],
+   [
+    "飯田橋",
+    111535483
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯田橋",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E6%A9%8B",
+    "revision": 111535483,
+    "revision_time": "2026-10-27T00:30:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E7%94%B0%E6%A9%8B&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 町名の変遷 / 再開発"
+    ],
+    "qid": "Q5994914",
+    "chars": 616
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "飯田町",
+     "text": "徳川家康が功を称えて一帯に命名した地名である。",
+     "quotes": [
+      "家康はその功を称え、一帯を「飯田町」と命名した。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5350363",
  "name_ja": "江川崎駅",
  "town": "Q166946",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,85 @@
  "kana": {
   "name_ja": "江川崎駅",
   "kana": "えかわさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "幡多郡の歴史",
+   "en": "History of the Area",
+   "quotes": [
+    "現在の四万十市は、古代の行政区画では土佐国幡多郡に含まれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江川崎駅がある四万十市は、古代の行政区画では土佐国幡多郡に含まれた地域である。",
+   "en": "Shimanto, where Ekawasaki Station is, was in the area included in an ancient former province's administrative divisions.",
+   "quotes": [
+    "現在の四万十市は、古代の行政区画では土佐国幡多郡に含まれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "江川崎駅は、四国旅客鉄道の予土線の駅である。駅の東側に隣接して観光案内所がある。",
+   "en": "Ekawasaki Station is a station on the Yodo Line of JR Shikoku. A tourist information center is located adjacent to the east side of the station.",
+   "quotes": [
+    "江川崎駅（えかわさきえき）は、高知県四万十市西土佐江川崎にある、四国旅客鉄道（JR四国）予土線の駅である。",
+    "駅の東側に隣接して観光案内所（四万十川ふるさと案内所）がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国造",
+    "reading": null,
+    "term_en": "regional chief",
+    "ja": "国造とは、ヤマト王権が任命する地方官である。",
+    "en": "A regional chief is a local official appointed by the Yamato court.",
+    "quotes": [
+     "土佐国にはヤマト王権が任命する地方官である国造として、都佐（とさ）国造と波多（はた）国造があり、波多国造は幡多郡を本拠地とした豪族と推定されている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江川崎駅",
+    110694320
+   ],
+   [
+    "四万十市",
+    112225978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四万十市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B8%82",
+    "revision": 112225978,
+    "revision_time": "2026-12-20T10:57:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地域史",
+     "歴史 / 地域史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q166946",
+    "chars": 2116
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q1349082",
  "name_ja": "松島町",
  "name_en": "Matsushima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -76,7 +76,9 @@
     "2011年（平成23年）3月11日、マグニチュード9.0の東北地方太平洋沖地震が発生し、松島町は震度6弱（観測地点：松島町高城）を記録した。",
     "さらにこの地震が引き起こした大津波は東北地方の太平洋沿岸部全域に未曽有の被害をもたらしたが、松島一帯は遠浅の多島海という松島湾の地勢が津波の威力を減衰させたと見られ、周辺地域との比較の上では軽微と言える被害に留まった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1643年、儒学者の林鵞峰が『日本国事跡考』において、松島を天橋立・厳島と共に「三処奇観」と評価した。これが後に知られる「日本三景」の端緒とされる。",
@@ -84,7 +86,9 @@
    "quotes": [
     "寛永20年（1643年） ：儒学者・林鵞峰が『日本国事跡考』において、松島を天橋立・厳島と共に「三処奇観」と風景評価した。これが後世知られる「日本三景」の端緒とされる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "日本三景の端緒となった評価",
+   "title_en": "Evaluation that started the Three Views of Japan"
   },
   {
    "ja": "1689年、俳人の松尾芭蕉が河合曾良と共に塩竈から船で松島海岸に到着した。",
@@ -92,9 +96,24 @@
    "quotes": [
     "元禄2年5月9日（1689年6月25日） ：俳人・松尾芭蕉が弟子・河合曾良と共に塩竈から船で松島海岸に到着。瑞巌寺など名所・旧蹟も拝観した。cf. おくのほそ道#松島。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東日本大震災と松島町の被害"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "松尾芭蕉の松島来訪"
+  }
+ ]
 }

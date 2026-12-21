@@ -2,7 +2,7 @@
  "station_id": "Q7813039",
  "name_ja": "斗賀野駅",
  "town": "Q1205751",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,95 @@
  "kana": {
   "name_ja": "斗賀野駅",
   "kana": "とがのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "斗賀野駅の周辺は、1924年に鉄道省の駅として開設された地域である。1942年には土佐石灰工業大平山鉱山専用線の運用が認可された。",
+   "en": "The area around Togano Station is where a station opened in 1924 as a Railway Ministry station. In 1942, a private siding serving a limestone mine run by a lime company was approved for operation.",
+   "quotes": [
+    "1924年（大正13年）3月30日：鉄道省の駅として開設。旅客・貨物営業開始。",
+    "1942年（昭和17年）7月6日：土佐石灰工業大平山鉱山専用線が運用開始認可。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "斗賀野駅は高知県高岡郡佐川町にあり、四国旅客鉄道土讃線の駅である。2017年に駅舎改修工事が完了し、2010年以降は無人駅である。",
+   "en": "Togano Station is in Sakawa, Kōchi Prefecture, and is a station on the JR Shikoku Dosan Line. The station building renovation was completed in 2017, and the station has been unstaffed since 2010.",
+   "quotes": [
+    "斗賀野駅（とがのえき）は、高知県高岡郡佐川町東組にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "2010年（平成22年）10月1日：無人駅化。",
+    "4月1日：駅舎改修工事完了。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "専用線",
+    "reading": null,
+    "term_en": "private siding",
+    "ja": "土佐石灰工業専用線は、多ノ郷駅隣接の大阪セメント高知工場へセメントの原料である石灰石を発送していた線である。",
+    "en": "A lime company's private line was a line that sent limestone, the raw material for cement, to the Osaka Cement Kōchi plant next to Ōnogō Station.",
+    "quotes": [
+     "同時に土佐石灰工業専用線も廃止。この線から多ノ郷駅隣接の大阪セメント（現在の住友大阪セメント）高知工場へセメントの原料である石灰石を発送していた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2017,
+   "quote": "4月1日：駅舎改修工事完了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "斗賀野駅",
+    110693078
+   ],
+   [
+    "佐川町",
+    112226045
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐川町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%B7%9D%E7%94%BA",
+    "revision": 112226045,
+    "revision_time": "2026-12-20T11:04:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1205751",
+    "chars": 700
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開設と石灰石輸送の歴史",
+     "quotes": [
+      "1924年（大正13年）3月30日：鉄道省の駅として開設。旅客・貨物営業開始。",
+      "1942年（昭和17年）7月6日：土佐石灰工業大平山鉱山専用線が運用開始認可。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

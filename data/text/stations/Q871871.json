@@ -2,7 +2,7 @@
  "station_id": "Q871871",
  "name_ja": "藤枝駅",
  "town": "Q734432",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -349,5 +349,80 @@
  "kana": {
   "name_ja": "藤枝駅",
   "kana": "ふじえだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道の宿場町、藤枝宿",
+   "en": null,
+   "quotes": [
+    "1601年（慶長6年）：東海道の宿場町として藤枝宿が置かれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "藤枝市は1601年に東海道の宿場町として藤枝宿が置かれた地域である。",
+   "en": "Fujieda is the area where the Tōkaidō post town of Fujieda was set up in 1601.",
+   "quotes": [
+    "1601年（慶長6年）：東海道の宿場町として藤枝宿が置かれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "藤枝駅は静岡県藤枝市にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+   "en": "Fujieda Station is a station on the Tōkaidō Main Line of JR Central, located in Fujieda, Shizuoka Prefecture.",
+   "quotes": [
+    "藤枝駅（ふじえだえき）は、静岡県藤枝市駅前一丁目にある、東海旅客鉄道（JR東海）東海道本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "9月：橋上駅舎・南北自由通路落成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤枝駅",
+    111643819
+   ],
+   [
+    "藤枝市",
+    112200417
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "藤枝市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%9E%9D%E5%B8%82",
+    "revision": 112200417,
+    "revision_time": "2026-12-18T11:38:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%97%A4%E6%9E%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q734432",
+    "chars": 1300
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Tōkaidō Post Town of Fujieda"
+   }
+  ]
  }
 }

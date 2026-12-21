@@ -2,7 +2,7 @@
  "station_id": "Q8048234",
  "name_ja": "柳田駅",
  "town": "Q496479",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,89 @@
  "kana": {
   "name_ja": "柳田駅",
   "kana": "やなぎたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "柳田信号場として設置された駅",
+   "en": "Station Established as Yanagita Signal Station",
+   "quotes": [
+    "1921年（大正10年）12月10日に、平鹿郡横手町域（奥羽本線十文字 - 横手間）に柳田信号場として設置され、1926年（大正15年）11月7日 に駅に昇格した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "柳田駅がある横手市は、江戸時代に横手城下が城下町として整備され、平鹿郡の中心都市としての地位を確立した。",
+   "en": "Yokote, where Yanagita Station is located, was developed as a castle town during the Edo period, establishing its position as the central city of the region.",
+   "quotes": [
+    "これ以降、横手城下は城下町として整備されることになる。",
+    "また、横手城下には羽州街道をはじめとする街道が各方面へと伸びており、横手は平鹿郡における中心都市としての地位を確立した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "柳田駅は秋田県横手市にあり、東日本旅客鉄道（JR東日本）奥羽本線の駅である。駅舎は2017年12月6日にリニューアルされた。",
+   "en": "Yanagita Station is in Yokote, Akita Prefecture, and is a station on the Ōu Main Line of JR East. The station building was renovated on December 6, 2017.",
+   "quotes": [
+    "秋田県横手市新藤柳田（やなぎだ）字柳田（やなぎた）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "2017年（平成29年）",
+    "12月6日：駅舎がリニューアル。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柳田駅",
+    105812781
+   ],
+   [
+    "横手市",
+    112196816
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横手市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%89%8B%E5%B8%82",
+    "revision": 112196816,
+    "revision_time": "2026-12-18T06:50:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E6%89%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 原始・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近現代の年表 / 明治",
+     "歴史 / 近現代の年表 / 昭和",
+     "歴史 / 近現代の年表 / 平成",
+     "歴史 / 近現代の年表 / 令和",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q496479",
+    "chars": 6144
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2017,
+     "quote": "12月6日：駅舎がリニューアル。"
+    }
+   }
+  ]
  }
 }

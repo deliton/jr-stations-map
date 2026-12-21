@@ -2,7 +2,7 @@
  "station_id": "Q786349",
  "name_ja": "蕨駅",
  "town": "Q673010",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,5 +274,104 @@
  "kana": {
   "name_ja": "蕨駅",
   "kana": "わらびえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧中山道沿いに栄えた蕨宿の歴史",
+   "en": "History of the post town on the old highway",
+   "quotes": [
+    "旧中山道沿いに栄えた当時を偲ばせる建物も多い。",
+    "上蕨村と下蕨村を合して蕨宿を称した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "蕨は旧中山道沿いに栄えた蕨宿の町である。第二次世界大戦後は中小の工場が立ち並び繁栄した。",
+   "en": "Warabi is a town that prospered as a post town along the old highway. After the Second World War, small and medium-sized factories lined its streets and it prospered.",
+   "quotes": [
+    "旧中山道沿いに栄えた当時を偲ばせる建物も多い。",
+    "第二次世界大戦後は中小の工場が立ち並び繁栄した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "蕨駅は埼玉県蕨市にあるJR東日本の駅である。乗り入れる路線は東北本線であるが、京浜東北線のみが停車する。現在の駅舎は1967年に改築されたものである。",
+   "en": "Warabi Station is a JR East station in Warabi, Saitama Prefecture. The Tōhoku Main Line runs into the station, but only the Keihin-Tōhoku Line stops there. The current station building was rebuilt in 1967.",
+   "quotes": [
+    "蕨駅（わらびえき）は、埼玉県蕨市中央一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "乗り入れている路線は、線路名称上は東北本線であるが、当駅には電車線を走る京浜東北線のみが停車し、旅客案内では「東北（本）線」とは案内されていない。",
+    "1967年（昭和42年）10月17日：駅舎改築（現在の駅舎）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "武南市構想",
+    "reading": null,
+    "term_en": "plan for a city merger",
+    "ja": "平成の大合併で川口市、旧鳩ヶ谷市との新設合併協議を指す名称である。",
+    "en": "Name for the proposed new merger with Kawaguchi and the former city during the Heisei mergers.",
+    "quotes": [
+     "平成の大合併では川口市、旧鳩ヶ谷市との新設合併協議（武南市構想）が実施され、新市庁舎の位置や合併予定期日も決定していた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "蕨宿",
+    "reading": null,
+    "term_en": "post town",
+    "ja": "上蕨村と下蕨村を合わせて称した名称である。",
+    "en": "Collective name for the upper and lower villages combined.",
+    "quotes": [
+     "上蕨村と下蕨村を合して蕨宿を称した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1967,
+   "quote": "1967年（昭和42年）10月17日：駅舎改築（現在の駅舎）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蕨駅",
+    111725864
+   ],
+   [
+    "蕨市",
+    111600073
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蕨市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%95%A8%E5%B8%82",
+    "revision": 111600073,
+    "revision_time": "2026-11-01T08:49:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%95%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市町村合併",
+     "歴史 / 地名の由来",
+     "関連した企業の歴史"
+    ],
+    "qid": "Q673010",
+    "chars": 1740
+   }
+  ],
+  "dropped": []
  }
 }

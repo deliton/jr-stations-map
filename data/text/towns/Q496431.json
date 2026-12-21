@@ -2,7 +2,7 @@
  "town_id": "Q496431",
  "name_ja": "境港市",
  "name_en": "Sakaiminato",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,9 @@
    "quotes": [
     "奈良時代から平安時代にかけて流砂の堆積により米子地域と陸続きとなり、1398年成立の『大山寺縁起絵巻』では弓ヶ浜半島が描写されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1896年に貿易港に指定され、釜山などとの大陸貿易も行われた。",
@@ -65,7 +67,9 @@
    "quotes": [
     "1896年には貿易港に指定され朝鮮半島の釜山、仁川、元山との大陸貿易も行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1896年の貿易港指定",
+   "title_en": "Designation as a trade port in 1896"
   },
   {
    "ja": "1970年に早稲田大教授の直良信夫が、後期旧石器時代の女性の骨だと発表した。",
@@ -73,9 +77,19 @@
    "quotes": [
     "1970年、早稲田大教授の直良信夫は「5万～2万年前の後期旧石器時代の女性」のものと発表した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1970年の骨の発表",
+   "title_en": "Announcement of the bones in 1970"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "奈良・平安時代の陸続き化"
+  }
+ ]
 }

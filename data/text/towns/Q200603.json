@@ -2,7 +2,7 @@
  "town_id": "Q200603",
  "name_ja": "八幡浜市",
  "name_en": "Yawatahama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -36,19 +36,23 @@
  "highlights": [
   {
    "ja": "八幡浜という地名は養老年間（717年 - 724年）からあった。",
-   "en": null,
+   "en": "The place name Yawatahama is recorded from 717 to 724.",
    "quotes": [
     "八幡浜という地名は、すでに養老年間（717年 - 724年）からあり、その由来は八幡大神がこの地の浜に立たせられたことによると伝えられている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "八幡浜地区では天正年間（1573年 - 1592年）に埋立工事が行われたと伝えられている。",
-   "en": null,
+   "en": "The Yawatahama district is said to have had land reclamation work from 1573 to 1592.",
    "quotes": [
     "現在の八幡浜地区は中心部を流れる千丈川によるデルタ地帯を土台として、すでに天正年間（1573年 - 1592年）には埋立工事が行われたと伝えられており、以後たび重なる埋立てによって、市街地は海へ海へと拡大されてきた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "天正年間の埋立工事",
+   "title_en": "Late 1500s land reclamation work"
   },
   {
    "ja": "1950年に昭和天皇の戦後巡幸の際、漁港等の視察が行われた。",
@@ -56,7 +60,9 @@
    "quotes": [
     "1950年（昭和25年）3月20日、昭和天皇の戦後巡幸の際には、漁港等の視察が行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "昭和天皇の戦後巡幸",
+   "title_en": "Emperor's postwar tours"
   },
   {
    "ja": "1972年に温州ミカンの全国的な生産過剰による価格大暴落を契機に、品種更新が始まった。",
@@ -64,7 +70,9 @@
    "quotes": [
     "温州ミカンは1972年（昭和47年）に全国的な生産過剰による価格大暴落を契機に、品種更新が始まり、宮内伊予柑の比率が高まる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "温州ミカンの品種更新",
+   "title_en": "Satsuma mandarin variety renewal"
   }
  ],
  "dropped": [
@@ -103,5 +111,14 @@
    "item": "It is said that land reclamation work was carried out in the Yawatahama area during the Tenshō era (1573 - 1592)."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "八幡浜の地名の由来"
+  }
+ ],
+ "retranslated": 1
 }

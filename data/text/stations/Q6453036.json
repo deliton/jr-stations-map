@@ -2,7 +2,7 @@
  "station_id": "Q6453036",
  "name_ja": "京口駅",
  "town": "Q209801",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -288,5 +288,105 @@
  "kana": {
   "name_ja": "京口駅",
   "kana": "きょうぐちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "京口駅の周辺は、城下町時代の市街地から東の外れに当たる場所である。戦前は大日本帝国陸軍の第10師団や川西航空機姫路製作所が近くにあり、兵士等で賑わった。",
+   "en": "Kyōguchi Station's surroundings lie at the eastern edge of the urban area from the castle town era. Before the war, the Imperial Japanese Army's 10th Division and the Himeji works of an aircraft maker were nearby, and the area was busy with soldiers and others.",
+   "quotes": [
+    "城下町時代の市街地からは東の外れに当たる。",
+    "戦前は大日本帝国陸軍の第10師団や川西航空機姫路製作所が近くにあり、兵士等で賑わった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "京口駅は兵庫県姫路市城東町にある西日本旅客鉄道（JR西日本）播但線の駅である。現在でも播但線西側辺りがビル街と住宅地との境界となっている。",
+   "en": "Kyōguchi Station is a station on the Bantan Line of JR West (West Japan Railway Company), located in a town in Himeji City, Hyōgo Prefecture. Even today, the western side of the Bantan Line marks the boundary between a district of office buildings and a residential area.",
+   "quotes": [
+    "京口駅（きょうぐちえき）は、兵庫県姫路市城東町字北神屋にある、西日本旅客鉄道（JR西日本）播但線の駅である。",
+    "現在でも播但線西側辺りがビル街と住宅地との境界となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは2016年3月26日から京口駅で利用が可能となったICカードである。",
+    "en": "ICOCA is an IC card that has been usable at Kyōguchi Station since March 26, 2016.",
+    "quotes": [
+     "2016年（平成28年）3月26日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "京口駅",
+    106756674
+   ],
+   [
+    "姫路市",
+    112203850
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姫路市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82",
+    "revision": 112203850,
+    "revision_time": "2026-12-18T16:52:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%AB%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 姫路市の「区」",
+     "歴史 / 行政区域の変遷 / 政令指定都市への移行",
+     "歴史 / 行政区域の変遷 / 本町68番地",
+     "景勝地・旧跡・文化・観光・温泉・娯楽 / その他歴史的建造物",
+     "出身者 / 歴史上の人物"
+    ],
+    "qid": "Q209801",
+    "chars": 4526
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "播但線の駅と姫路の城下町",
+     "quotes": [
+      "城下町時代の市街地からは東の外れに当たる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "播但線",
+     "text": "播但線は京口駅が所属する鉄道路線である。",
+     "quotes": [
+      "1909年（明治42年）10月12日：線路名称制定、播但線所属となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

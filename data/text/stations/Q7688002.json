@@ -2,7 +2,7 @@
  "station_id": "Q7688002",
  "name_ja": "立野駅",
  "town": "Q1184681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,5 +309,106 @@
  "kana": {
   "name_ja": "立野駅",
   "kana": "たてのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "スイッチバック",
+    "reading": null,
+    "term_en": "switchback",
+    "ja": "JR豊肥本線はスイッチバック構造となっており、ななつ星 in 九州を除く全ての特急・普通列車が停車する。",
+    "en": "The JR Hōhi Main Line has a switchback layout, and all limited express and local trains except the luxury sightseeing train stop here.",
+    "quotes": [
+     "JR豊肥本線はスイッチバック構造となっており、ななつ星 in 九州を除く全ての特急・普通列車が停車する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ニコニコ饅頭本舗",
+    "reading": null,
+    "term_en": "the bun shop",
+    "ja": "ニコニコ屋（ニコニコ饅頭本舗）は、1907年に大津町陣内で創業し、1916年に当駅開業に合わせて駅前に移転した。",
+    "en": "The bun shop was founded in 1907 in Ozu, and in 1916 moved to the front of the station when this station opened.",
+    "quotes": [
+     "ニコニコ屋（ニコニコ饅頭本舗） - 1907年（明治40年）に大津町陣内で創業し、1916年（大正5年）に当駅開業に合わせて駅前に移転した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2023,
+   "quote": "3月31日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "立野駅 (熊本県)",
+    111047348
+   ],
+   [
+    "南阿蘇村",
+    112228202
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南阿蘇村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%98%BF%E8%98%87%E6%9D%91",
+    "revision": 112228202,
+    "revision_time": "2026-12-20T14:10:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E9%98%BF%E8%98%87%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併・発足の経緯",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1184681",
+    "chars": 620
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "立野駅の開業と宮地線・高森線の分岐",
+     "quotes": [
+      "1916年（大正5年）11月11日：宮地軽便線肥後大津 - 当駅間延伸開業に伴い、同線の終着駅として開業。",
+      "2028年"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "立野は1916年に宮地軽便線の終着駅として開業した地である。1928年には高森線が分岐し、路線の要衝となった。",
+     "quotes": [
+      "1916年（大正5年）11月11日：宮地軽便線肥後大津 - 当駅間延伸開業に伴い、同線の終着駅として開業。",
+      "1928年（昭和3年）"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "立野駅は熊本県阿蘇郡南阿蘇村にあり、JR九州の豊肥本線と南阿蘇鉄道の高森線の2路線が乗り入れる。JR豊肥本線はスイッチバック構造となっている。",
+     "quotes": [
+      "立野駅（たてのえき）は、熊本県阿蘇郡南阿蘇村大字立野にある、九州旅客鉄道（JR九州）・南阿蘇鉄道の駅である。",
+      "JR豊肥本線はスイッチバック構造となっており、ななつ星 in 九州を除く全ての特急・普通列車が停車する。"
+     ]
+    }
+   }
+  ]
  }
 }

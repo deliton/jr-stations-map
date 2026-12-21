@@ -2,7 +2,7 @@
  "station_id": "Q899240",
  "name_ja": "油島駅",
  "town": "Q390817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,132 @@
  "kana": {
   "name_ja": "油島駅",
   "kana": "ゆしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "油島信号場の開設と駅への昇格",
+   "en": "Opening of Yushima Signal Station and Upgrade to Station",
+   "quotes": [
+    "1944年（昭和19年）2月1日：鉄道総局の油島信号場として開設。",
+    "1954年（昭和29年）7月1日：油島駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "油島駅は岩手県一関市にある東日本旅客鉄道（JR東日本）東北本線の駅である。当駅以北は盛岡事業本部の管轄となる。",
+   "en": "Yushima Station is a station on the Tōhoku Main Line operated by JR East in Ichinoseki, Iwate Prefecture. North of this station, the line is under the jurisdiction of the regional business headquarters based in Morioka.",
+   "quotes": [
+    "岩手県一関市花泉町油島字蒲ノ脇にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "当駅以北は盛岡事業本部の管轄となる（2026年6月までは盛岡支社の管轄であった）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "関塞説",
+    "reading": null,
+    "term_en": "checkpoint theory",
+    "ja": "関塞説は、関所に由来し、これを村名にしたという説である。",
+    "en": "The checkpoint theory holds that the name derives from a barrier station and was adopted as the village name.",
+    "quotes": [
+     "「関塞説」は、関所に由来し、これを村名にしたというもの（関元龍『関邑略志』）"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "用水堰説",
+    "reading": null,
+    "term_en": "irrigation weir theory",
+    "ja": "用水堰説は、照井堰用水にちなみ、堰が関に転化したとする説である。",
+    "en": "The irrigation weir theory holds that the name comes from a local irrigation weir, and that the word for weir changed into seki, meaning barrier.",
+    "quotes": [
+     "「用水堰説」は、一関地方を広く灌漑している照井堰用水にちなみ、堰が関に転化したとするもの（高平真藤『平泉誌』）。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "奥州仕置",
+    "reading": null,
+    "term_en": null,
+    "ja": "奥州仕置は、豊臣秀吉が岩手県・宮城県を支配していた葛西氏・大崎氏を滅亡させた政策である。",
+    "en": null,
+    "quotes": [
+     "小田原征伐後、秀吉は「奥州仕置」を行い、岩手県・宮城県を支配していた葛西氏・大崎氏を滅亡させて、その領地を家臣、木村吉清に与えた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）1月23日：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "油島駅",
+    111322919
+   ],
+   [
+    "一関市",
+    112191663
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "一関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E9%96%A2%E5%B8%82",
+    "revision": 112191663,
+    "revision_time": "2026-12-17T20:14:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%80%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革 / 原始",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世",
+     "歴史 / 沿革 / 近代",
+     "歴史 / 沿革 / 戦後 - 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q390817",
+    "chars": 4086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "油島駅のある一関は、古くから「関」であり、中世以降は伊達氏の領地となり、江戸時代には仙台藩の一部となった。2017年には油島の一部が宮城県栗原市に編入された。",
+     "quotes": [
+      "いずれにしても、この地は古くから「関」であった。",
+      "一関も伊達領の一部となった。",
+      "一関も仙台藩の一部となった。",
+      "2017年（平成29年）9月4日 - 一関市、宮城県栗原市の境界変更（一関市に編入する区域：宮城県栗原市若柳武鎗字左馬之亟の一部。宮城県栗原市に編入する区域：岩手県一関市花泉町油島の一部）。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōshū region settlement"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Ōshū region settlement was the policy by which the warlord who unified Japan destroyed two local clans that ruled Iwate Prefecture and Miyagi Prefecture."
+   }
+  ]
  }
 }

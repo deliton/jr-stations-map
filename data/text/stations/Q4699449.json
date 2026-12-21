@@ -2,7 +2,7 @@
  "station_id": "Q4699449",
  "name_ja": "会津宮下駅",
  "town": "Q1205004",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,77 @@
  "kana": {
   "name_ja": "会津宮下駅",
   "kana": "あいづみやしたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "会津宮下駅は福島県大沼郡三島町にあるJR東日本只見線の駅である。2023年12月1日に終日無人化された。",
+   "en": "Aizu-Miyashita Station is a station on the Tadami Line of JR East in Mishima, Fukushima Prefecture. On December 1, 2023, it became unstaffed for the entire day.",
+   "quotes": [
+    "会津宮下駅（あいづみやしたえき）は、福島県大沼郡三島町大字宮下字田中にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "2023年（令和5年）12月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "会津宮下駅",
+    111318642
+   ],
+   [
+    "三島町",
+    112197366
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三島町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E7%94%BA",
+    "revision": 112197366,
+    "revision_time": "2026-12-18T07:35:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205004",
+    "chars": 343
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "会津線の終点から只見線の途中駅へ",
+     "quotes": [
+      "1941年（昭和16年）10月28日：会津線の終点として開業。一般駅。",
+      "1956年（昭和31年）9月20日：当駅 - 会津川口間が延伸開業。途中駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの宮下集落は、1942年に大火が起き、ほとんどの家屋が全焼した地域である。",
+     "quotes": [
+      "1942年（昭和17年）",
+      "4月11日 - 宮下集落で大火が発生し、ほとんどの家屋が全焼。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11378830",
  "name_ja": "伊予若宮信号場",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -121,5 +121,89 @@
  "kana": {
   "name_ja": "伊予若宮信号場",
   "kana": "いよわかみやしんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "愛媛鉄道内子線の分岐点とするため開設",
+   "en": "Opened as the junction for the Uchiko Line of a former private railway",
+   "quotes": [
+    "1920年（大正9年）5月1日：愛媛鉄道内子線の分岐点とするため若宮連絡所として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "伊予若宮信号場は愛媛県大洲市にあり、四国旅客鉄道予讃線の信号場である。",
+   "en": null,
+   "quotes": [
+    "伊予若宮信号場（いよわかみやしんごうじょう）は、愛媛県大洲市にある四国旅客鉄道（JR四国）予讃線の信号場である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予若宮信号場",
+    110662379
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊予若宮信号場の周辺は、藩政期には大洲藩に属した地域である。1920年に愛媛鉄道内子線の分岐点として開設された後、1935年に分岐が五郎駅に変更されて廃止された。",
+     "quotes": [
+      "藩政期は大洲藩に属した。",
+      "1935年（昭和10年）10月6日：愛媛鉄道を買収した国鉄が内子線の分岐を五郎駅に変更したため、廃止される。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "伊予若宮信号場",
+     "en": "Iyo Wakamiya Signal Station"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Iyo Wakamiya Signal Station is in Ōzu-shi, Ehime Prefecture, and is a signal station on the Yosan Line of JR Shikoku."
+   }
+  ]
  }
 }

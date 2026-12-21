@@ -2,7 +2,7 @@
  "station_id": "Q900196",
  "name_ja": "坪尻駅",
  "town": "Q990371",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -224,5 +224,85 @@
  "kana": {
   "name_ja": "坪尻駅",
   "kana": "つぼじりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鮎苦谷川の川底に立地する駅",
+   "en": "A station on the riverbed of a river",
+   "quotes": [
+    "なお、駅が立地しているのは、元は鮎苦谷川（州津川）の川底だった場所である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅が立地する場所は、元は鮎苦谷川の川底だった。1950年に信号場から駅に昇格した。",
+   "en": "The station stands on what was once the riverbed of a river. In 1950 it was upgraded from a signal station to a station.",
+   "quotes": [
+    "なお、駅が立地しているのは、元は鮎苦谷川（州津川）の川底だった場所である。",
+    "1950年（昭和25年）1月10日：信号場から駅に昇格し、坪尻駅開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "坪尻駅は四国旅客鉄道（JR四国）土讃線の駅である。駅まで行ける車道はなく、徒歩でしか駅へ向かうことができない。",
+   "en": "Tsubojiri Station is a station on the Dosan Line of JR Shikoku. No road leads to the station, so it can only be reached on foot.",
+   "quotes": [
+    "坪尻駅（つぼじりえき）は、徳島県三好市池田町西山にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "車道や集落には山道でしか通じておらず徒歩でしか駅へ向かうことのできない、いわゆる秘境駅の一つとして知られる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "スイッチバック駅",
+    "reading": null,
+    "term_en": "switchback station",
+    "ja": "スイッチバック駅とは、列車が同駅をいったん通り過ぎてから後退して斜面を登る駅のことである。",
+    "en": "A switchback station is a station where a train passes the station once, then reverses and climbs the slope.",
+    "quotes": [
+     "勾配がきついためスイッチバック駅になっており、香川県側から来た列車は同駅をいったん通り過ぎてから後退し、香川県側へ向かう列車は一度戻ってから斜面を登っていく。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "坪尻駅",
+    110665900
+   ],
+   [
+    "三好市",
+    112225564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三好市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%A5%BD%E5%B8%82",
+    "revision": 112225564,
+    "revision_time": "2026-12-20T10:27:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%A5%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q990371",
+    "chars": 574
+   }
+  ],
+  "dropped": []
  }
 }

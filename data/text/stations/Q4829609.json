@@ -2,7 +2,7 @@
  "station_id": "Q4829609",
  "name_ja": "阿波半田駅",
  "town": "Q1206005",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,86 @@
  "kana": {
   "name_ja": "阿波半田駅",
   "kana": "あわはんだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業から無人駅化までの歴史",
+   "en": "History from opening to unstaffed station",
+   "quotes": [
+    "1914年（大正3年）3月25日：開業。",
+    "1985年（昭和60年）2月1日：業務委託駅から無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "阿波半田駅は1914年に開業した駅である。1950年には昭和天皇のお召し列車が5分間停車し、駅前奉迎が行われた。",
+   "en": "Awa-Handa Station opened in 1914. In 1950, an imperial train of Emperor Shōwa stopped for five minutes, and a welcoming ceremony was held in front of the station.",
+   "quotes": [
+    "1914年（大正3年）3月25日：開業。",
+    "1950年（昭和25年）3月29日：昭和天皇のお召し列車が5分間停車。駅前奉迎が行われた（昭和天皇の戦後巡幸）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "阿波半田駅は徳島県つるぎ町にあり、JR四国徳島線の駅である。2021年に駅舎が改築され、簡易駅舎となった。",
+   "en": "Awa-Handa Station is in Tsurugi, Tokushima Prefecture, and is a station on the JR Shikoku Tokushima Line. In 2021, the station building was rebuilt as a simplified station building.",
+   "quotes": [
+    "阿波半田駅（あわはんだえき）は、徳島県美馬郡つるぎ町半田字中藪にある、四国旅客鉄道（JR四国）徳島線の駅である。",
+    "2021年（令和3年）：駅舎が改築され、簡易駅舎となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿波半田駅",
+    111192176
+   ],
+   [
+    "つるぎ町",
+    112225653
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "つるぎ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%A4%E3%82%8B%E3%81%8E%E7%94%BA",
+    "revision": 112225653,
+    "revision_time": "2026-12-20T10:32:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%A4%E3%82%8B%E3%81%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1206005",
+    "chars": 95
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、駅業務を外部の会社に委託している駅である。",
+     "quotes": [
+      "1983年（昭和58年）2月1日：直営駅から業務委託駅となり、駅業務を日交観に委託する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

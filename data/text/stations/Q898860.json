@@ -2,7 +2,7 @@
  "station_id": "Q898860",
  "name_ja": "越河駅",
  "town": "Q823489",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,90 @@
  "kana": {
   "name_ja": "越河駅",
   "kana": "こすごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奥州道中の宿駅と交通の要衝",
+   "en": null,
+   "quotes": [
+    "古代東山道、中世奥大道、近世には関東から奥羽（東北地方）へと続く奥州道中の宿駅が設けられた。",
+    "白石からは、山中七ヶ宿街道から二井宿峠・金山峠越え、あるいは蔵王町宮を経て四方峠、笹谷峠越えの出羽道、角田・丸森を経て大沢峠越えの相馬道があり、古来、交通の要衝であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "越河駅がある白石市は、古来、交通の要衝であった。近世には奥州道中の宿駅が設けられた。",
+   "en": null,
+   "quotes": [
+    "古代東山道、中世奥大道、近世には関東から奥羽（東北地方）へと続く奥州道中の宿駅が設けられた。",
+    "白石からは、山中七ヶ宿街道から二井宿峠・金山峠越え、あるいは蔵王町宮を経て四方峠、笹谷峠越えの出羽道、角田・丸森を経て大沢峠越えの相馬道があり、古来、交通の要衝であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "越河駅は宮城県白石市にあり、東北本線の駅である。現駅舎は1985年3月に改築されている。",
+   "en": "Kosugō Station is in Shiroishi City, Miyagi Prefecture, and is a station on the Tōhoku Main Line. The current station building was rebuilt in March 1985.",
+   "quotes": [
+    "越河駅（こすごうえき）は、宮城県白石市越河字五賀（ごか）字海道下（かいどうした）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "1985年（昭和60年）3月：現駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1985,
+   "quote": "1985年（昭和60年）3月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越河駅",
+    111574570
+   ],
+   [
+    "白石市",
+    112191743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白石市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B8%82",
+    "revision": 112191743,
+    "revision_time": "2026-12-17T20:26:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市制施行と戦後の市政",
+     "歴史 / 白石地震"
+    ],
+    "qid": "Q823489",
+    "chars": 1933
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Post town on the Ōshū Road and a key transport hub"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Shiroishi City, where Kosugō Station is located, has long been a key transport hub. In the early modern period, a post station was set up on the Ōshū Road."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q3611166",
  "name_ja": "備後庄原駅",
  "town": "Q857234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,7 +269,7 @@
    "reading": null,
    "term_en": "Bingo (former province name)",
    "ja": "駅名の「備後」は、同音異字の荘原駅が1910年に開業していたために付いている。",
-   "en": null,
+   "en": "The station name, which refers to a former province, was adopted because Shōbara Station, which has the same sound but different characters, had already opened in 1910.",
    "quotes": [
     "｢備後｣が付いているのは、同音異字の荘原駅（山陰本線）が1910年に開業していたからである。"
    ],
@@ -327,5 +327,78 @@
  "kana": {
   "name_ja": "備後庄原駅",
   "kana": "びんごしょうばらえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "備後庄原駅は1923年に芸備鉄道の終着駅として開業した。1933年には芸備鉄道の買収により国有化され、国有鉄道の駅となった。",
+   "en": "Bingo-Shōbara Station opened in 1923 as the terminus of a private railway company's line. In 1933 the railway company was bought and nationalized, and the station became a station of the national railway.",
+   "quotes": [
+    "1923年（大正12年）12月8日：芸備鉄道が塩町駅（現・神杉駅）から延伸した際の終着駅として開業。",
+    "1933年（昭和8年）6月1日：芸備鉄道買収により同線は庄原線として国有化。国有鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "備後庄原駅は庄原市にある西日本旅客鉄道（JR西日本）芸備線の駅である。現在は普通列車のみが停車し、本数も少ない。",
+   "en": "Bingo-Shōbara Station is a station in Shōbara-shi on the Geibi Line operated by JR West. Currently only local trains stop here, and there are few services.",
+   "quotes": [
+    "広島県庄原市中本町二丁目にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "かつては急行列車も停車したが、現在は普通列車のみで本数も少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備後庄原駅",
+    109828998
+   ],
+   [
+    "庄原市",
+    112225163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%8E%9F%E5%B8%82",
+    "revision": 112225163,
+    "revision_time": "2026-12-20T09:53:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併前",
+     "歴史 / 合併後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q857234",
+    "chars": 382
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "庄原市の代表駅の歴史",
+     "quotes": [
+      "庄原市の代表駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7496496",
  "name_ja": "椎柴駅",
  "town": "Q694317",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,5 +158,112 @@
  "kana": {
   "name_ja": "椎柴駅",
   "kana": "しいしばえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "椎柴駅は千葉県銚子市野尻町にある、東日本旅客鉄道成田線の駅である。駅舎は2007年に改築されており、駅前には大丸交通の野尻営業所があり、タクシーが待機していることが多い。",
+   "en": "Shiishiba Station is a JR East station on the Narita Line in Nojiri Town, Chōshi, Chiba Prefecture. The station building was rebuilt in 2007. In front of the station is the Nojiri branch office of a local transport company, and taxis often wait there.",
+   "quotes": [
+    "椎柴駅（しいしばえき）は、千葉県銚子市野尻町にある、東日本旅客鉄道（JR東日本）成田線の駅である。",
+    "2007年（平成19年）1月中旬：駅舎改築。",
+    "駅前に大丸交通（大丸タクシー）の野尻営業所があり、タクシーが待機していることが多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東京近郊区間",
+    "reading": null,
+    "term_en": "Tokyo commuter area",
+    "ja": "東京近郊区間は、2009年3月14日に椎柴駅が組み込まれた区間である。",
+    "en": "The Tokyo commuter area is the section into which Shiishiba Station was incorporated on March 14, 2009.",
+    "quotes": [
+     "2009年（平成21年）3月14日：ICカード「Suica」の利用が可能となる。東京近郊区間に組み込まれる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）1月中旬：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "椎柴駅",
+    111924053
+   ],
+   [
+    "銚子市",
+    112211154
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "銚子市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%B8%82",
+    "revision": 112211154,
+    "revision_time": "2026-12-19T09:31:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8A%9A%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 原始 / 旧石器時代",
+     "歴史 / 原始 / 縄文時代",
+     "歴史 / 原始 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 奈良・平安時代",
+     "歴史 / 中世 / 鎌倉・室町時代",
+     "歴史 / 近世 / 江戸時代"
+    ],
+    "qid": "Q694317",
+    "chars": 6153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三前郷から銚子湊への地名の由来と駅周辺の歴史",
+     "quotes": [
+      "銚子の地名は、利根川河口の形状が酒器の銚子に似ていることから生じたものである。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "椎柴駅の周辺は、利根川の右岸に位置する地域である。江戸時代には利根川水運と漁業が発達し、銚子が物資の集散地として賑わったことが記録されている。",
+     "quotes": [
+      "利根川は、川幅の広さに対して河口付近が非常に狭い特異な形状である。",
+      "利根川の治水は、江戸を水害から救うとともに、沿岸一帯に水田を開拓したが、最も大きな変化は、流路が太平洋に直結したため、江戸と常陸・下総から東北地方との舟運が開け、物資の交流や人々の交通に大きな利便を与えたことであった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人化",
+     "text": "無人化は、1974年3月15日に椎柴駅で行われた措置である。",
+     "quotes": [
+      "1974年（昭和49年）3月15日：無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

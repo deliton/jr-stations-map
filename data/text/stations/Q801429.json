@@ -761,5 +761,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "仙台駅",
+  "kana": "せんだいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "明治期から続く仙台駅の歴史",
+   "en": "The History of Sendai Station Since the Meiji Period",
+   "quotes": [
+    "仙台駅は1887年（明治20年）12月15日に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "仙台駅は宮城県仙台市青葉区中央にある。東北新幹線を含め、当駅を通る全営業列車が停車する。",
+   "en": "Sendai Station is in Chūō, Aoba Ward, Sendai, Miyagi Prefecture. All revenue trains that pass through the station stop here, including the Tōhoku Shinkansen.",
+   "quotes": [
+    "仙台駅（せんだいえき）は、宮城県仙台市青葉区中央にある、東日本旅客鉄道（JR東日本）・仙台市交通局（仙台市地下鉄）の駅。",
+    "東北新幹線（秋田新幹線・北海道新幹線直通を含む）を含め、当駅を通る全営業列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1977,
+   "quote": "新駅舎は1977年（昭和52年）に竣工し、新幹線関連部分を除いて、まず在来線の駅として供用を開始した。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "仙台駅",
+    112230125
+   ],
+   [
+    "中央 (仙台市)",
+    111972561
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央 (仙台市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE_%28%E4%BB%99%E5%8F%B0%E5%B8%82%29",
+    "revision": 111972561,
+    "revision_time": "2026-11-30T23:07:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE+%28%E4%BB%99%E5%8F%B0%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町界の変更"
+    ],
+    "qid": "Q11363547",
+    "chars": 444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仙台駅は1887年に開業した。開業当初は東六番丁通の現在位置に決まり、地元商人の運動を経て駅の位置が変更された。",
+     "quotes": [
+      "仙台駅は1887年（明治20年）12月15日に開業した。",
+      "最終的には松平も変更を支持し、地元の費用負担なく東六番丁通の現在位置に決定した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "駅前ショウハウス",
+     "text": "駅前ショウハウスは、1951年に東北子供博覧会の建物を河北実業株式会社が店舗用に賃貸した建物である。",
+     "quotes": [
+      "これが駅前ショウハウスである。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5358039",
  "name_ja": "小野田駅",
  "town": "Q861239",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -314,5 +314,75 @@
  "kana": {
   "name_ja": "小野田駅",
   "kana": "おのだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "小野田駅は山口県山陽小野田市にある西日本旅客鉄道の駅である。山陽本線と小野田線の2路線が乗り入れる。",
+   "en": "Onoda Station is a station in Sanʼyō-Onoda, Yamaguchi Prefecture, operated by JR West. Two lines run through it: the San’yō Main Line and the Onoda Line.",
+   "quotes": [
+    "小野田駅（おのだえき）は、山口県山陽小野田市大字東高泊にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "山陽本線を所属線としており、当駅が終点となる小野田線を加えた2路線が乗入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小野田駅",
+    110518624
+   ],
+   [
+    "山陽小野田市",
+    112225326
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山陽小野田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82",
+    "revision": 112225326,
+    "revision_time": "2026-12-20T10:07:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861239",
+    "chars": 819
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小野田駅の開業と鉄道路線の変遷",
+     "quotes": [
+      "1900年（明治33年）12月3日：山陽鉄道 三田尻駅（現・防府駅） - 厚狭駅間の開通と同時に開業。旅客・貨物の取扱を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、1940年に小野田町と高千帆町が合併して小野田市となった地域である。",
+     "quotes": [
+      "1940年（昭和15年）11月3日 - 小野田町と高千帆町が合併し、市制を施行して、小野田市となる。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -105,5 +105,98 @@
  "kana": {
   "name_ja": "勢浜駅",
   "kana": "せいはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "田園風景が広がる駅付近",
+   "en": "Rice fields around the station",
+   "quotes": [
+    "駅付近は田園風景が広がるが、駅の東西に集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "勢浜駅がある小浜市は、京極家が小浜城を築いた後、小浜藩の城下町として盛えた。",
+   "en": "Obama, where Seihama Station is located, flourished as a castle town of the Obama Domain after the Kyogoku family built Obama Castle.",
+   "quotes": [
+    "京極家はさらに小浜城（雲浜城）を築き、小浜は小浜藩の城下町として盛えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小浜市にある西日本旅客鉄道（JR西日本）小浜線の駅である。駅付近は田園風景が広がるが、駅の東西に集落がある。",
+   "en": "The station is on the Obama Line, operated by JR West in Obama City. The area around the station is rice fields, but there are settlements to the east and west of the station.",
+   "quotes": [
+    "勢浜駅（せいはまえき）は、福井県小浜市西勢にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+    "駅付近は田園風景が広がるが、駅の東西に集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は西日本旅客鉄道の略称である。",
+    "en": "JR West is the short name of West Japan Railway Company.",
+    "quotes": [
+     "勢浜駅（せいはまえき）は、福井県小浜市西勢にある、西日本旅客鉄道（JR西日本）小浜線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "勢浜駅",
+    108829800
+   ],
+   [
+    "小浜市",
+    112198243
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E5%B8%82",
+    "revision": 112198243,
+    "revision_time": "2026-12-18T08:33:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q41773",
+    "chars": 2773
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1961年（昭和36年）7月15日：日本国有鉄道（国鉄）小浜線の加斗駅 - 小浜駅間に新設開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

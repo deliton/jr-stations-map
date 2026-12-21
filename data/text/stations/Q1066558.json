@@ -2,7 +2,7 @@
  "station_id": "Q1066558",
  "name_ja": "新長田駅",
  "town": "Q48320",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -439,5 +439,108 @@
  "kana": {
   "name_ja": "新長田駅",
   "kana": "しんながたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西部副都心を形成する新長田地区",
+   "en": "Shin-Nagata Area Forms a Western Sub-Center",
+   "quotes": [
+    "神戸市の西部副都心を形成する新長田地区に位置するターミナル駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は明治時代には田園風景が広がっていた。1965年に策定された神戸市総合基本計画で当駅周辺は西部副都心として位置づけられた。",
+   "en": "The area around the station was farmland in the late 19th century. In 1965, the Kobe City Comprehensive Basic Plan designated the area around this station as a western sub-center.",
+   "quotes": [
+    "明治時代には田園風景が広がっており、山陽鉄道によって現在の山陽本線が敷設されるも駅は設置されなかった。",
+    "1965年に策定された「神戸市総合基本計画」では当駅周辺が神戸市の「西部副都心」として位置づけられ、国鉄（現JR西日本）新長田駅開業より二十数年後、須磨ニュータウンと市街地を結ぶ路線として神戸市営地下鉄西神線が開業、市街地側のターミナル駅として神戸市営地下鉄新長田駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新長田駅は神戸市長田区にあるJR西日本と神戸市営地下鉄の駅である。JR西日本の駅には山陽本線が乗り入れ、神戸市営地下鉄の駅には西神・山手線と海岸線が乗り入れている。",
+   "en": "Shin-Nagata Station is a station of JR West and the Kobe City Subway in Nagata Ward, Kobe. The JR West station is served by the San’yō Main Line, and the Kobe City Subway station is served by a combined operating line and the Kaigan line.",
+   "quotes": [
+    "新長田駅（しんながたえき）は、兵庫県神戸市長田区にある、西日本旅客鉄道（JR西日本）・神戸市営地下鉄の駅である。",
+    "JR西日本の駅には山陽本線が乗り入れており、「JR神戸線」の路線愛称区間やアーバンネットワークに属している。",
+    "神戸市営地下鉄の駅には西神・山手線と海岸線が乗り入れており、このうち海岸線は当駅を起点としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "西神・山手線",
+    "reading": null,
+    "term_en": "combined operating line name",
+    "ja": "西神・山手線は営業上の呼称であり、線路名称上は当駅より長田駅方が山手線、板宿駅方が名谷駅まで西神線である。",
+    "en": "The combined name is an operating name only. On the track, the line toward Nagata Station is the Yamanote Line, and toward Itayado Station it is the Seishin Line as far as the neighboring station.",
+    "quotes": [
+     "なお「西神・山手線」は営業上の呼称で、線路名称上は当駅より長田駅方が山手線、板宿駅方が名谷駅まで西神線であるため、両線の境界にもなっており、厳密には3路線が乗り入れている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "林田区",
+    "reading": null,
+    "term_en": "combined district name",
+    "ja": "林田区は駒ヶ林と長田の合成地名である。",
+    "en": "The name combines the name of a neighborhood with Nagata.",
+    "quotes": [
+     "なお、当駅開業の9年前（1945年）まで長田区は「林田区」（駒ヶ林と長田の合成地名）と称していた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新長田駅",
+    111005391
+   ],
+   [
+    "神戸市",
+    112203842
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82",
+    "revision": 112203842,
+    "revision_time": "2026-12-18T16:51:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 幕末・近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q48320",
+    "chars": 3923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1996,
+     "quote": "4月3日：新駅舎での営業を開始。"
+    }
+   }
+  ]
  }
 }

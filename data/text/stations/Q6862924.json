@@ -2,7 +2,7 @@
  "station_id": "Q6862924",
  "name_ja": "南神城駅",
  "town": "Q1011157",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -218,5 +218,79 @@
  "kana": {
   "name_ja": "南神城駅",
   "kana": "みなみかみしろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "糸魚川街道沿いの新たな宿場町",
+   "en": null,
+   "quotes": [
+    "糸魚川街道の開通が契機となり、街道に沿った新たな宿場町の設立を希望する有志が集まり、1888年（明治21年）末には31戸を数えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "南神城駅は長野県北安曇郡白馬村にあり、JR東日本大糸線の駅である。駅は高台にあり、周辺は林に囲まれている。",
+   "en": "Minami-Kamishiro Station is in Hakuba, Nagano Prefecture, and is a station on JR East's Ōito Line. The station is on high ground, surrounded by woods.",
+   "quotes": [
+    "南神城駅（みなみかみしろえき）は、長野県北安曇郡白馬村大字神城にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "駅は高台にあり、周辺は林に囲まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南神城駅",
+    111031310
+   ],
+   [
+    "白馬村",
+    112198746
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白馬村",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%A6%AC%E6%9D%91",
+    "revision": 112198746,
+    "revision_time": "2026-12-18T09:09:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E9%A6%AC%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1011157",
+    "chars": 1510
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "白馬村一帯は、封建時代から松本藩による重税に苦しい生活を強いられてきた地域であった。明治期には糸魚川街道の開通を機に、街道沿いに新たな宿場町の設立が進んだ。",
+     "quotes": [
+      "封建時代から松本藩による重税に苦しい生活を強いられてきた地域であった。",
+      "糸魚川街道の開通が契機となり、街道に沿った新たな宿場町の設立を希望する有志が集まり、1888年（明治21年）末には31戸を数えた。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "A New Post Town Along the Itoigawa Road"
+   }
+  ]
  }
 }

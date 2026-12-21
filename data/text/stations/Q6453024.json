@@ -2,7 +2,7 @@
  "station_id": "Q6453024",
  "name_ja": "京ケ瀬駅",
  "town": "Q390466",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -137,5 +137,89 @@
  "kana": {
   "name_ja": "京ケ瀬駅",
   "kana": "きょうがせえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "京ケ瀬駅は旧京ヶ瀬村内に位置し、村名を冠している。村の中心的地区は当駅から北へ約3 km離れた国道49号沿いにあり、駅の周辺は農家などの住宅と水田が広がる場所である。",
+   "en": "Kyōgase Station is located in the former Kyōgase Village and bears the village's name. The village's central area is about 3 km north of the station, along Kokudō 49, and the area around the station is a place where farmhouses and other houses sit among rice paddies.",
+   "quotes": [
+    "当駅は旧京ヶ瀬村内に位置し、村名を冠しているが、市役所京ヶ瀬支所（旧村役場）をはじめとした公共施設が多く並ぶ村の中心的地区は当駅から北へ約3 km離れた国道49号沿いにある。",
+    "当駅周辺の沿道には農家などの住宅が立ち並び、駅の南側は水田となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "京ケ瀬駅は、東日本旅客鉄道（JR東日本）羽越本線の駅である。新潟県阿賀野市小河原にあり、ICカード「Suica」の利用が可能である。駅の周辺では農家などの住宅が立ち並び、駅の南側は水田となっている。",
+   "en": "Kyōgase Station is a station on the Uetsu Main Line of JR East. It is located in Agano, Niigata Prefecture, and the IC card Suica can be used there. Around the station, farmhouses and other houses stand in rows, and rice paddies lie to the south of the station.",
+   "quotes": [
+    "京ケ瀬駅（きょうがせえき）は、新潟県阿賀野市小河原（こがわら）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2008年（平成20年）3月15日：ICカード「Suica」の利用が可能となる。",
+    "当駅周辺の沿道には農家などの住宅が立ち並び、駅の南側は水田となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "京ケ瀬駅",
+    104505861
+   ],
+   [
+    "阿賀野市",
+    112197917
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿賀野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82",
+    "revision": 112197917,
+    "revision_time": "2026-12-18T08:13:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q390466",
+    "chars": 368
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "京ケ瀬村の中心地と駅の歴史",
+     "quotes": [
+      "当駅は旧京ヶ瀬村内に位置し、村名を冠しているが、市役所京ヶ瀬支所（旧村役場）をはじめとした公共施設が多く並ぶ村の中心的地区は当駅から北へ約3 km離れた国道49号沿いにある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場とは、京ヶ瀬信号場として開設された施設であり、後に駅に昇格した場所である。",
+     "quotes": [
+      "1943年（昭和18年）9月30日：京ヶ瀬信号場として開設。",
+      "1962年（昭和37年）4月1日：駅に昇格し、京ケ瀬駅が開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

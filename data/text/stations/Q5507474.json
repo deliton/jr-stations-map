@@ -2,7 +2,7 @@
  "station_id": "Q5507474",
  "name_ja": "藤崎駅",
  "town": "Q1348951",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -252,5 +252,91 @@
  "kana": {
   "name_ja": "藤崎駅",
   "kana": "ふじさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "陸奥鉄道から五能線へ至る駅の歴史",
+   "en": "History of the Station from a Former Railway to the Gonō Line",
+   "quotes": [
+    "1918年（大正7年）9月25日：陸奥鉄道の駅として開業。",
+    "1927年（昭和2年）6月1日：買収により、国鉄五所川原線（のち五能線）に編入される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "藤崎駅の周辺は、藤崎町の町村制施行により藤崎村が発足した地域である。1923年に藤崎村は町制施行して藤崎町となり、「ふじ」の品種登録が行われた地域でもある。",
+   "en": "The area around Fujisaki Station is where Fujisaki Village was founded under the town and village system. In 1923 Fujisaki Village became Fujisaki, and the area is also where the \"Fuji\" variety was registered.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制の施行により藤崎村、葛野村、藤越村が合併して藤崎村が発足。",
+    "1923年（大正12年）5月20日 - 藤崎村が町制施行して藤崎町となる。",
+    "1962年（昭和37年）- 東北7号が「ふじ」と命名され品種登録。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "藤崎駅は青森県南津軽郡藤崎町にある、JR東日本五能線の駅である。2013年に藤崎町とJR東日本秋田支社が共同で改築した駅舎が完成している。",
+   "en": "Fujisaki Station is a station on the JR East Gonō Line in Fujisaki, Aomori Prefecture. In 2013 the station building, rebuilt jointly by Fujisaki and a JR East branch office in Akita, was completed.",
+   "quotes": [
+    "藤崎駅（ふじさきえき）は、青森県南津軽郡藤崎町西村井大字藤崎字西村井にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "12月1日：駅舎が完成し、竣工祭と記念式典を挙行。JR東日本秋田支社の計らいにより、同日のみ臨時快速「リゾートしらかみ」が特別停車。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2013,
+   "quote": "12月1日：駅舎が完成し、竣工祭と記念式典を挙行。JR東日本秋田支社の計らいにより、同日のみ臨時快速「リゾートしらかみ」が特別停車。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤崎駅 (青森県)",
+    111956176
+   ],
+   [
+    "藤崎町",
+    112191570
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "藤崎町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E5%B4%8E%E7%94%BA",
+    "revision": 112191570,
+    "revision_time": "2026-12-17T20:03:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%97%A4%E5%B4%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1348951",
+    "chars": 360
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託とは、駅の乗車券発売を藤崎町が行う形態である。",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東日本の駅となり、乗車券発売も藤崎町委託となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

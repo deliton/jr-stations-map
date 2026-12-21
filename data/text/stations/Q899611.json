@@ -2,7 +2,7 @@
  "station_id": "Q899611",
  "name_ja": "双岩駅",
  "town": "Q200603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,5 +116,77 @@
  "kana": {
   "name_ja": "双岩駅",
   "kana": "ふたいわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "八幡浜市は戦後に水産業が発展し、トロール漁業の基地として全国に知られた地域である。九州と四国を結ぶフェリー航路が新設され、連絡港として発展した。",
+   "en": "Yawatahama developed its fisheries after the war and became known nationwide as a base for trawl fishing. A ferry route linking Kyushu and Shikoku was newly established, and the city grew as a connecting port.",
+   "quotes": [
+    "第二次大戦後、水産業は飛躍的な発展を遂げ、トロール漁業の基地として、その名を全国に広めた。",
+    "九州と四国を結ぶフェリー航路が新設され、連絡港として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "双岩駅は愛媛県八幡浜市若山にあり、四国旅客鉄道（JR四国）予讃線の駅である。",
+   "en": "Futaiwa Station is in Yawatahama, Ehime Prefecture, and is a station on the Yosan Line operated by JR Shikoku.",
+   "quotes": [
+    "双岩駅（ふたいわえき）は、愛媛県八幡浜市若山にある、四国旅客鉄道（JR四国）予讃線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "双岩駅",
+    110662655
+   ],
+   [
+    "八幡浜市",
+    112225819
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82",
+    "revision": 112225819,
+    "revision_time": "2026-12-20T10:45:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名重複の問題",
+     "歴史 / 沿革 / 1950年代 - 1960年代",
+     "歴史 / 沿革 / 1970年代 - 1980年代"
+    ],
+    "qid": "Q200603",
+    "chars": 855
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "水産業の発展と連絡港の歴史",
+     "quotes": [
+      "第二次大戦後、水産業は飛躍的な発展を遂げ、トロール漁業の基地として、その名を全国に広めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

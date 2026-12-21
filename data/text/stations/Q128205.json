@@ -2,7 +2,7 @@
  "station_id": "Q128205",
  "name_ja": "東神奈川駅",
  "town": "Q11528131",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -449,5 +449,106 @@
  "kana": {
   "name_ja": "東神奈川駅",
   "kana": "ひがしかながわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "横浜鉄道線の開通とともに開設された駅",
+   "en": "Station opened with a private railway line",
+   "quotes": [
+    "こうして1908年（明治41年）9月23日に、横浜鉄道線の開通とともに東神奈川駅は開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東神奈川駅は、横浜と八王子を結ぶ私鉄の横浜鉄道が東海道本線との接続駅として建設した駅である。周辺の町名も東神奈川駅から採られている。",
+   "en": "Higashi-Kanagawa Station was built by a private railway company linking Yokohama and Hachiōji as a junction with the Tōkaidō Main Line. The surrounding town names were also taken from Higashi-Kanagawa Station.",
+   "quotes": [
+    "東神奈川駅は東海道本線上にある駅であるが、この区間の東海道本線開通時にはまだなく、横浜と八王子を結ぶことを目的として建設された私鉄の横浜鉄道（後の横浜線）が、東海道本線との接続駅として建設した。",
+    "町名は東神奈川駅から採られている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東神奈川駅は、神奈川県横浜市にある東日本旅客鉄道（JR東日本）の駅である。駅ビルのCIAL PLATが2009年10月7日に開業した。",
+   "en": "Higashi-Kanagawa Station is a station in Yokohama City, Kanagawa Prefecture, operated by JR East. The station building, CIAL PLAT, opened on October 7, 2009.",
+   "quotes": [
+    "東神奈川駅（ひがしかながわえき）は、神奈川県横浜市神奈川区東神奈川一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "また、駅ビルのCIAL PLATが2009年10月7日に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "横浜鉄道",
+    "reading": null,
+    "term_en": "Private railway company linking Yokohama and Hachiōji",
+    "ja": "横浜と八王子を結ぶことを目的として建設された私鉄である。",
+    "en": "A private railway company built to link Yokohama and Hachiōji.",
+    "quotes": [
+     "東神奈川駅は東海道本線上にある駅であるが、この区間の東海道本線開通時にはまだなく、横浜と八王子を結ぶことを目的として建設された私鉄の横浜鉄道（後の横浜線）が、東海道本線との接続駅として建設した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "京浜電車",
+    "reading": null,
+    "term_en": "Former electric railway line",
+    "ja": "京浜電車は、後の京急本線にあたる路線であり、東神奈川駅のすぐ海側を通っていた。",
+    "en": "A former electric railway line that later became a main line of a private railway, running just on the sea side of Higashi-Kanagawa Station.",
+    "quotes": [
+     "この当時、東神奈川駅のすぐ海側にはすでに京浜電車（後の京急本線）が通っていたため、貨物支線を通すために仲木戸駅（現：京急東神奈川駅）付近を高架化する工事を行っている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東神奈川駅",
+    112021506
+   ],
+   [
+    "東神奈川",
+    106940192
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東神奈川",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%A5%9E%E5%A5%88%E5%B7%9D",
+    "revision": 106940192,
+    "revision_time": "2025-10-23T02:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E7%A5%9E%E5%A5%88%E5%B7%9D&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q11528131",
+    "chars": 197
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2009,
+     "quote": "また、駅ビルのCIAL PLATが2009年10月7日に開業した。"
+    }
+   }
+  ]
  }
 }

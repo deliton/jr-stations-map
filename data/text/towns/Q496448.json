@@ -2,7 +2,7 @@
  "town_id": "Q496448",
  "name_ja": "塩竈市",
  "name_en": "Shiogama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,9 @@
    "quotes": [
     "平安時代には、源氏物語の主人公,光源氏のモデルとなった嵯峨天皇の王子、源融（左大臣、初代嵯峨源氏）が京都の自宅、六条河原院に陸奥国の国府兼鎮守府、多賀城に隣接する塩釜の風景（千賀の浦）を模した庭園を造ったことで有名である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "六条河原院の塩釜庭園",
+   "title_en": "Shiogama Garden of the Rokujō Kawahara villa"
   },
   {
    "ja": "1685年に伊達綱村が塩竈の課役を免除し、米以外の産物に塩竈への着岸を義務付けた。",
@@ -65,7 +67,9 @@
    "quotes": [
     "鹽竈神社を尊崇した伊達綱村は事態を憂えて、1685年に塩竈から課役を免除し、米以外の産物に塩竈への着岸を義務付けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "伊達綱村の課役免除",
+   "title_en": "Date lord's labor levy exemption"
   },
   {
    "ja": "1960年のチリ地震で生じた津波により、塩竈では波で持ち上げられた船が街中に打ち上げられるなどした。",
@@ -74,7 +78,9 @@
     "1960年（昭和35年）チリ地震で生じた津波は約1日かけて日本に到達し三陸沿岸を中心に被害をもたらした。",
     "塩竈では波で持ち上げられた船が街中に打ち上げられるなどした。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2011年3月11日の東北地方太平洋沖地震に伴う津波で、沿岸部が浸水した。",
@@ -82,7 +88,9 @@
    "quotes": [
     "2011年（平成23年）3月11日、東北地方太平洋沖地震（東日本大震災）が発生し、これに伴う津波で沿岸部が浸水した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -97,5 +105,18 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "チリ地震による津波被害"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東日本大震災の津波浸水"
+  }
+ ]
 }

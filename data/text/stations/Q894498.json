@@ -2,7 +2,7 @@
  "station_id": "Q894498",
  "name_ja": "為栗駅",
  "town": "Q1203975",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,5 +161,108 @@
  "kana": {
   "name_ja": "為栗駅",
   "kana": "してぐりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "為栗駅の周りは、戦前は天竜川の川岸に為栗の集落が点在する場所であった。平岡ダムの完成に伴って集落は水没し、人家は周囲に殆ど無い。",
+   "en": "Before the war, the area around Shiteguri Station had hamlets of Shiteguri scattered along the banks of the Tenryūgawa. With the completion of Hiraoka Dam, the hamlets were submerged, and almost no houses remain nearby.",
+   "quotes": [
+    "戦前は天竜川の川岸に為栗の集落が点在していたが、平岡ダム完成に伴って水没し、人家は周囲に殆ど無い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "為栗駅は長野県下伊那郡天龍村にあり、東海旅客鉄道（JR東海）飯田線の駅である。朝夕の一部普通列車は当駅を通過する。",
+   "en": "Shiteguri Station is in Tenryū-mura, Nagano Prefecture. It is a station on the Iida Line of JR Central. Some local trains in the morning and evening pass through this station without stopping.",
+   "quotes": [
+    "為栗駅（してぐりえき）は、長野県下伊那郡天龍村平岡にある、東海旅客鉄道（JR東海）飯田線の駅。難読駅名として知られている。",
+    "朝夕の一部普通列車は当駅を通過するが、一方で朝に上り1本のみ設定されている快速列車は隣の平岡駅まで各駅に停車するため当駅にも停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "為栗停留場",
+    "reading": null,
+    "term_en": "Shiteguri Stop",
+    "ja": "三信鉄道満島（現・平岡） - 温田間に為栗停留場として開業した駅の前身である。",
+    "en": "It opened as Shiteguri Stop on a line run by a former railway company, between a stop now called Hiraoka and Nukuta. It is the predecessor of the station.",
+    "quotes": [
+     "1936年（昭和11年）8月19日：三信鉄道満島（現・平岡） - 温田間に為栗停留場として開業。旅客駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "谷京鳥獣保護区",
+    "reading": null,
+    "term_en": "wildlife sanctuary",
+    "ja": "駅周辺から先の天竜川沿いは鳥獣保護区（谷京鳥獣保護区）となっている。",
+    "en": "Beyond the station area, the Tenryūgawa along the river is a wildlife sanctuary.",
+    "quotes": [
+     "駅周辺から先の天竜川沿いは鳥獣保護区（谷京鳥獣保護区）となっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "平岡ダム",
+    "reading": null,
+    "term_en": "Hiraoka Dam",
+    "ja": "戦前は天竜川の川岸に為栗の集落が点在していたが、平岡ダム完成に伴って水没し、人家は周囲に殆ど無い。",
+    "en": "Before the war, hamlets of Shiteguri dotted the banks of the Tenryūgawa. With the completion of the dam, they were submerged, and almost no houses remain nearby.",
+    "quotes": [
+     "戦前は天竜川の川岸に為栗の集落が点在していたが、平岡ダム完成に伴って水没し、人家は周囲に殆ど無い。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "為栗駅",
+    111001665
+   ],
+   [
+    "天龍村",
+    112198649
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "天龍村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E9%BE%8D%E6%9D%91",
+    "revision": 112198649,
+    "revision_time": "2026-12-18T09:02:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A9%E9%BE%8D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203975",
+    "chars": 97
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "為栗駅の周りの歴史",
+     "quotes": [
+      "1936年（昭和11年）8月19日：三信鉄道満島（現・平岡） - 温田間に為栗停留場として開業。旅客駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

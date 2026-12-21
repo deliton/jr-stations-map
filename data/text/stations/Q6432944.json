@@ -2,7 +2,7 @@
  "station_id": "Q6432944",
  "name_ja": "小砂川駅",
  "town": "Q847550",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -230,5 +230,118 @@
  "kana": {
   "name_ja": "小砂川駅",
   "kana": "こさがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上浜村から始まった駅の歴史",
+   "en": "Station history begins in Kamihama Village",
+   "quotes": [
+    "1921年（大正10年）11月15日：国鉄陸羽西線・吹浦 - 象潟間開通の際、由利郡上浜村に新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小砂川駅は秋田県にかほ市象潟町にある羽越本線の駅である。2006年3月に現在の駅舎に改築された。2015年11月1日から無人化されている。",
+   "en": "Kosagawa Station is a station on the Uetsu Main Line in Kisakata Town, Nikaho, Akita Prefecture. The station was rebuilt into its current station building in March 2006. It has been unstaffed since November 1, 2015.",
+   "quotes": [
+    "小砂川駅（こさがわえき）は、秋田県にかほ市象潟町小砂川字小田にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2006年（平成18年）3月：現在の駅舎に改築。",
+    "2015年（平成27年）11月1日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "えきねっとQチケ",
+    "reading": null,
+    "term_en": "Q-ticket service",
+    "ja": "えきねっとQチケとは、小砂川駅で2024年10月1日に開始されたサービスである。",
+    "en": "The Q-ticket service is an online quick-ticket service that started at Kosagawa Station on October 1, 2024.",
+    "quotes": [
+     "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "新市名を一任",
+    "reading": null,
+    "term_en": "entrusting the naming of the new city",
+    "ja": "新市名を一任とは、6人の町長議長が協議して新市の名称を決めることを任された状態である。",
+    "en": "Entrusting the naming of the new city means that six town mayors and council chairs were given the task of discussing and deciding the name of the new city.",
+    "quotes": [
+     "2003年5月23日、新市名を一任された6人の町長議長により協議が行なわれ、4対2で新市名を「にかほ」市に決定し、法定協議会が全会一致でこれを了承した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）3月：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小砂川駅",
+    110749830
+   ],
+   [
+    "にかほ市",
+    112196882
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "にかほ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82",
+    "revision": 112196882,
+    "revision_time": "2026-12-18T06:54:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町名",
+     "歴史 / 合併までのいきさつ",
+     "歴史 / 新住所表示"
+    ],
+    "qid": "Q847550",
+    "chars": 1001
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "小砂川駅は1921年に由利郡上浜村に新設された駅である。駅の周辺には小砂川海水浴場や上浜郵便局がある。",
+     "quotes": [
+      "1921年（大正10年）11月15日：国鉄陸羽西線・吹浦 - 象潟間開通の際、由利郡上浜村に新設。",
+      "小砂川海水浴場",
+      "上浜郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託とは、駅員無配置駅となった駅を外部に委託して管理する仕組みである。",
+     "quotes": [
+      "1972年（昭和47年）10月1日：荷物扱いを廃止。駅員無配置駅となり、簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

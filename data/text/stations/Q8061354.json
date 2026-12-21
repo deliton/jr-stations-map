@@ -2,7 +2,7 @@
  "station_id": "Q8061354",
  "name_ja": "湯平駅",
  "town": "Q990455",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -224,5 +224,81 @@
  "kana": {
   "name_ja": "湯平駅",
   "kana": "ゆのひらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "湯平駅の周りは、1889年4月1日の町村制施行により湯平村が発足した地域である。1955年2月1日に由布院町と湯平村が合併して湯布院町となった。",
+   "en": "The area around Yunohira Station was where Yunohira Village was established on April 1, 1889, with the enforcement of the town and village system. On February 1, 1955, Yufuin Town and Yunohira Village merged to form a new town.",
+   "quotes": [
+    "1889年4月1日 町村制施行により、現在の市域にあたる以下の村が発足。",
+    "速見郡湯平村・北由布村・南由布村",
+    "1955年2月1日 【新設合併】由布院町・湯平村→湯布院町"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "湯平駅は大分県由布市にある、九州旅客鉄道（JR九州）久大本線の駅である。特急「ゆふ」号の停車駅である。",
+   "en": "Yunohira Station is a station on the Kyūdai Main Line, operated by JR Kyushu, in Yufu, Ōita Prefecture. It is a stop for the limited express Yufu.",
+   "quotes": [
+    "湯平駅（ゆのひらえき）は、大分県由布市湯布院町下湯平にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "特急「ゆふ」号の停車駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯平駅",
+    110350257
+   ],
+   [
+    "由布市",
+    112228364
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由布市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E5%B8%82",
+    "revision": 112228364,
+    "revision_time": "2026-12-20T14:25:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%B8%83%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 近現代 / 主な出来事"
+    ],
+    "qid": "Q990455",
+    "chars": 1111
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "湯平駅の開業と駅舎の改築",
+     "quotes": [
+      "1923年（大正12年）9月29日：大湯線の庄内駅 - 当駅間の開通に伴い、開業。",
+      "1984年",
+      "6月8日：改築駅舎完成。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5360805",
  "name_ja": "西小倉駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -233,5 +233,84 @@
  "kana": {
   "name_ja": "西小倉駅",
   "kana": "にしこくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日豊本線の単独駅から鹿児島本線との分岐駅へ",
+   "en": "From Nippō Main Line standalone station to Kagoshima Main Line junction",
+   "quotes": [
+    "当駅はもともと日豊本線の単独駅として開業し、鹿児島本線のホームは1987年（昭和62年）に追加された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "北九州市小倉北区にある、JR九州の駅である。鹿児島本線と日豊本線の線路が分岐し、普通列車のほか快速・区間快速列車が停車する。駅の周辺には福岡県立小倉高等学校や小倉裁判所合同庁舎などがある。",
+   "en": "Located in Kokurakita Ward, Kitakyūshū, this is a JR Kyushu station. The Kagoshima Main Line and Nippō Main Line tracks branch here, and in addition to local trains, rapid and section rapid trains stop. Around the station are a prefectural high school and a joint government office building housing the Kokura courthouse.",
+   "quotes": [
+    "西小倉駅（にしこくらえき）は、福岡県北九州市小倉北区室町三丁目にある、九州旅客鉄道（JR九州）の駅である。",
+    "鹿児島本線と日豊本線の線路が分岐する駅で（小倉駅 - 当駅間は両線の重複区間）、普通列車の他に快速・区間快速列車が停車する。",
+    "福岡県立小倉高等学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2003,
+   "quote": "3月29日：橋上駅舎新築、駅舎が鉄道建築協会賞（推薦）受賞。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西小倉駅",
+    111716331
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小倉城や紫川に近い小倉の中心市街地の西側に位置する。1958年に小倉駅が移転すると、中心市街地は小倉駅が最寄りとなる一方、当駅は北九州市役所や小倉城の最寄り駅となった。",
+     "quotes": [
+      "紫川の右岸近くに位置する小倉駅に対し、当駅は紫川の左岸近くに位置している。",
+      "北九州市役所や小倉城、リバーウォーク北九州は当駅が最寄り。小倉の中心市街地は小倉駅が最寄りとなる。"
+     ]
+    }
+   }
+  ]
  }
 }

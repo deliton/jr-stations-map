@@ -2,7 +2,7 @@
  "station_id": "Q3611249",
  "name_ja": "志和口駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -326,5 +326,79 @@
  "kana": {
   "name_ja": "志和口駅",
   "kana": "しわぐちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "志和口駅は、旧市川村と旧秋越村の境界に位置する。1915年の芸備鉄道開通時に開設された駅である。",
+   "en": "Shiwaguchi Station is located on the boundary between the former Ichikawa Village and a neighboring former village. It was opened in 1915 when the line opened.",
+   "quotes": [
+    "旧白木町の中心、旧市川村・旧秋越村の境界に位置する。",
+    "1915年（大正4年）4月28日：芸備鉄道開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "志和口駅は、広島市安佐北区白木町にあるJR西日本芸備線の駅である。井原線が停車する。",
+   "en": "Shiwaguchi Station is a station on the JR West Geibi Line in Asakita Ward, Hiroshima. Trains on another line also stop here.",
+   "quotes": [
+    "広島県広島市安佐北区白木町大字市川にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "井原線（井原市町方面 - 地区センター方面）が停車する"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "志和口駅",
+    110982226
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "村同士の協議で決まった駅名",
+     "quotes": [
+      "村同士で協議した結果、「志和口駅」になった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6381548",
  "name_ja": "鹿妻駅",
  "town": "Q511872",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,98 @@
  "kana": {
   "name_ja": "鹿妻駅",
   "kana": "かづまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大津波の影響による不通からの再開",
+   "en": "Resumption after suspension due to the great tsunami",
+   "quotes": [
+    "2011年（平成23年）3月11日：東北地方太平洋沖地震とそれに伴う大津波の影響により、全線で不通となる。",
+    "2012年（平成24年）3月17日：陸前小野駅 - 矢本駅間の復旧により、営業を再開。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鹿妻駅は1929年に宮城電気鉄道の駅として開業した。2011年の東北地方太平洋沖地震に伴う大津波の影響で、仙石線は全線で不通となった。",
+   "en": "Kazuma Station opened in 1929 as a station of a local electric railway company. Due to the great tsunami that accompanied the 2011 Great East Japan Earthquake, the entire Senseki Line was suspended.",
+   "quotes": [
+    "1929年（昭和4年）6月1日：宮城電気鉄道の駅として開業。",
+    "2011年（平成23年）3月11日：東北地方太平洋沖地震とそれに伴う大津波の影響により、全線で不通となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鹿妻駅は東松島市にある、JR東日本仙石線の駅である。駅前の国道45号に面した箇所には、ブルーインパルスの退役機が展示されている。",
+   "en": "Kazuma Station is a station on the JR East Senseki Line in Higashimatsushima. In front of the station, the part facing Kokudō 45 displays a retired Blue Impulse aircraft.",
+   "quotes": [
+    "宮城県東松島市矢本字中谷地にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "駅前の国道45号に面した箇所にブルーインパルスの退役機（T-2型69-5128号機）が展示されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "ICカードの一種であり、鹿妻駅では2003年10月26日からその利用が可能となった。",
+    "en": "It is a type of IC card, and it became usable at Kazuma Station from October 26, 2003.",
+    "quotes": [
+     "2003年（平成15年）10月26日：ICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿妻駅",
+    111588268
+   ],
+   [
+    "東松島市",
+    112191755
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東松島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%9D%BE%E5%B3%B6%E5%B8%82",
+    "revision": 112191755,
+    "revision_time": "2026-12-17T20:29:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%9D%BE%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q511872",
+    "chars": 745
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "平成の大合併",
+     "text": "市町村の合併の時期を指す呼び名であり、東松島市は桃生郡矢本町と鳴瀬町の合併によって2005年4月1日に発足した。",
+     "quotes": [
+      "2005年（平成17年）4月1日、東松島市は桃生郡矢本町と鳴瀬町の合併（平成の大合併）によって発足した。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

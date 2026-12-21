@@ -2,7 +2,7 @@
  "station_id": "Q1044107",
  "name_ja": "和歌山駅",
  "town": "Q200747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -514,5 +514,94 @@
  "kana": {
   "name_ja": "和歌山駅",
   "kana": "わかやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "最初にできた和歌山市の玄関駅は1898年に開業した紀和鉄道の和歌山駅（現在の紀和駅）である。しかしその5年後の1903年に南海鉄道が和歌山市駅を開業させ、大阪への便がよかったことから新しい和歌山の玄関となった。",
+   "en": "The first gateway station to Wakayama was Wakayama Station (now Kiwa Station), opened in 1898 by a railway company. But five years later, in 1903, a different railway company opened Wakayamashi Station, and because it had good connections to Ōsaka, it became the new gateway to Wakayama.",
+   "quotes": [
+    "最初にできた和歌山市の玄関駅は、1898年に船戸仮駅との間を開業させた紀和鉄道が建設した和歌山駅（現在の紀和駅）である。",
+    "しかしそのわずか5年後の1903年には紀ノ川駅から伸びてきた南海鉄道（現在の南海本線）が和歌山市駅を開業させる。",
+    "和歌山市駅の方が大阪への便がよかったということもあり、こちらが新しい和歌山の玄関となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "和歌山市にあり、西日本旅客鉄道（JR西日本）と和歌山電鐵の駅である。JR西日本の紀勢本線（きのくに線）・阪和線・和歌山線と、和歌山電鐵の貴志川線が乗り入れている。",
+   "en": null,
+   "quotes": [
+    "和歌山県和歌山市美園町五丁目にある、西日本旅客鉄道（JR西日本）・和歌山電鐵の駅である。",
+    "JR西日本の紀勢本線（きのくに線）・阪和線・和歌山線と、和歌山電鐵の貴志川線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和歌山駅",
+    112021522
+   ],
+   [
+    "和歌山市",
+    112204173
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "和歌山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112204173,
+    "revision_time": "2026-12-18T17:36:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q200747",
+    "chars": 1932
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "和歌山市の玄関駅の変遷",
+     "quotes": [
+      "最初にできた和歌山市の玄関駅は、1898年に船戸仮駅との間を開業させた紀和鉄道が建設した和歌山駅（現在の紀和駅）である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "It is in Wakayama and is a station of JR West and a local railway company. JR West's Kisei Main Line (Kinokuni Line), Hanwa Line and Wakayama Line run through it, along with the local railway company's line."
+   }
+  ]
  }
 }

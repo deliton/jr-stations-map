@@ -2,7 +2,7 @@
  "station_id": "Q4701218",
  "name_ja": "安芸幸崎駅",
  "town": "Q820760",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -333,5 +333,72 @@
  "kana": {
   "name_ja": "安芸幸崎駅",
   "kana": "あきさいざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三呉線の延伸で開設された駅",
+   "en": "Station opened by a line extension",
+   "quotes": [
+    "1931年（昭和6年）4月28日：鉄道省三呉線（現・呉線）須波駅 - 当駅間延伸時に終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "当駅は広島県三原市にあり、西日本旅客鉄道呉線の駅である。駅番号はJR-Y29である。",
+   "en": "This station is in Mihara, Hiroshima Prefecture, and is a station on the Kure Line of JR West. The station number is JR-Y29.",
+   "quotes": [
+    "安芸幸崎駅（あきさいざきえき）は、広島県三原市幸崎能地三丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。駅番号はJR-Y29。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安芸幸崎駅",
+    112034928
+   ],
+   [
+    "三原市",
+    112225071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三原市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8E%9F%E5%B8%82",
+    "revision": 112225071,
+    "revision_time": "2026-12-20T09:46:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q820760",
+    "chars": 1026
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは豊田郡幸崎町であった。幸崎町は1956年9月30日に三原市へ編入された地域である。",
+     "quotes": [
+      "9月30日：豊田郡幸崎町、鷺浦村（さぎうら）を編入。"
+     ]
+    }
+   }
+  ]
  }
 }

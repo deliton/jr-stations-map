@@ -2,7 +2,7 @@
  "station_id": "Q8013045",
  "name_ja": "東千葉駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,85 @@
  "kana": {
   "name_ja": "東千葉駅",
   "kana": "ひがしちばえき"
+ },
+ "story": {
+  "title": {
+   "ja": "戦前の軍都「千葉」として発展した千葉市",
+   "en": null,
+   "quotes": [
+    "戦前（第二次世界大戦勃発前）には、現在の川崎町の埋立地に日立航空機製作所と日立製作所などの軍施設が集中する軍都「千葉」として軍都「習志野」とともに発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "千葉市は、千葉氏の初代当主とされる千葉常重が居館を築いた地を含む。戦前は軍都「千葉」として発展した。",
+   "en": "Chiba City includes the site where the first head of the Chiba clan, said to be its founder, built his residence. Before the war, it developed as the military city of Chiba.",
+   "quotes": [
+    "1126年（大治元年）、猪鼻台（現在の亥鼻城址・亥鼻公園周辺）に居館（亥鼻城）を築いて、千葉介を名乗り 千葉氏の実質的な初代当主となる（千葉常重）。",
+    "戦前（第二次世界大戦勃発前）には、現在の川崎町の埋立地に日立航空機製作所と日立製作所などの軍施設が集中する軍都「千葉」として軍都「習志野」とともに発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東千葉駅は、千葉市中央区にある東日本旅客鉄道（JR東日本）総武本線の駅である。佐倉駅から成田線に乗り入れる列車も停車する。",
+   "en": "Higashi-Chiba Station is a station on the Sōbu Main Line of JR East, located in Chūō Ward, Chiba. Trains running onto the Narita Line from Sakura Station also stop here.",
+   "quotes": [
+    "東千葉駅（ひがしちばえき）は、千葉県千葉市中央区要町にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+    "佐倉駅から成田線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東千葉駅",
+    111923543
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Chiba City, Developed as a Prewar Military City"
+   }
+  ]
  }
 }

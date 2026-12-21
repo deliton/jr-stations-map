@@ -2,7 +2,7 @@
  "station_id": "Q6364290",
  "name_ja": "鹿瀬駅",
  "town": "Q1204671",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,115 @@
  "kana": {
   "name_ja": "鹿瀬駅",
   "kana": "かのせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "昭和電工の企業城下町として発展した鹿瀬",
+   "en": null,
+   "quotes": [
+    "駅前は昭和電工の企業城下町。",
+    "この昭和電工鹿瀬工場の稼働により鹿瀬は大きく発展し、町勢も駅の利用客数も工場の稼働と共にするようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "鹿瀬駅は、新潟県東蒲原郡阿賀町鹿瀬にある、JR東日本磐越西線の駅である。快速「SLばんえつ物語」は通過となる。",
+   "en": "Kanose Station is a JR East station on the Ban'etsu West Line in Kanose, Aga, Niigata Prefecture. A rapid steam-hauled train service passes through without stopping.",
+   "quotes": [
+    "鹿瀬駅（かのせえき）は、新潟県東蒲原郡阿賀町鹿瀬にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "ホーム長の関係で快速「SLばんえつ物語」も通過となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "石灰窒素",
+    "reading": null,
+    "term_en": "calcium cyanamide",
+    "ja": "カーバイドから製造される肥料である。",
+    "en": "A fertilizer made from carbide.",
+    "quotes": [
+     "そこで東信電気と東京電燈、鈴木商店の共同出資で昭和肥料が設立され鹿瀬工場が建設されて、この電力を用いてカーバイド（炭化カルシウム）から肥料となる石灰窒素を製造するようになった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "カーバイド",
+    "reading": null,
+    "term_en": "calcium carbide",
+    "ja": "炭化カルシウムのことである。",
+    "en": "Another name for calcium carbide.",
+    "quotes": [
+     "そこで東信電気と東京電燈、鈴木商店の共同出資で昭和肥料が設立され鹿瀬工場が建設されて、この電力を用いてカーバイド（炭化カルシウム）から肥料となる石灰窒素を製造するようになった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "津川船道",
+    "reading": "ふなどう",
+    "term_en": "",
+    "ja": "江戸時代に新潟湊との間の舟運ルートを統制していた水運業者である。",
+    "en": "A water transport operator that controlled the boat route to Niigata harbor during the Edo period.",
+    "quotes": [
+     "江戸時代には「津川船道（ふなどう）」と呼ばれる水運業者が新潟湊との間の舟運ルートを統制していた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿瀬駅",
+    109675112
+   ],
+   [
+    "阿賀町",
+    112197981
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿賀町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E7%94%BA",
+    "revision": 112197981,
+    "revision_time": "2026-12-18T08:17:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%B3%80%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1204671",
+    "chars": 792
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鹿瀬は、草倉銅山の鉱山町として大きな町となった後、昭和電工鹿瀬工場の稼働により大きく発展した町である。",
+     "quotes": [
+      "鉱山では700人に及ぶ従業員が働き、小学校、郵便局、請願巡査も置かれるなどの大きな町となっていた。",
+      "この昭和電工鹿瀬工場の稼働により鹿瀬は大きく発展し、町勢も駅の利用客数も工場の稼働と共にするようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Kanose, Developed as a Showa Denko Company Town"
+   }
+  ]
  }
 }

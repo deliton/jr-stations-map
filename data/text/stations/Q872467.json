@@ -2,7 +2,7 @@
  "station_id": "Q872467",
  "name_ja": "愛知御津駅",
  "town": "Q336431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -245,5 +245,124 @@
  "kana": {
   "name_ja": "愛知御津駅",
   "kana": "あいちみとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "御油駅",
+    "reading": "ごゆえき",
+    "term_en": null,
+    "ja": "開業当時の愛知御津駅の駅名で、東海道本線の経由地であった宝飯郡御油町の地名を採用したものである。",
+    "en": "The name Aichi-Mito Station had when it opened, taken from a former town on the Tōkaidō Main Line.",
+    "quotes": [
+     "開業当時の駅名は、東海道本線の当初の敷設計画の経由地（旧東海道沿い）であり、駅設置予定地であった宝飯郡御油町（現豊川市内）の地名をそのまま採用し「御油駅」とした。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "飽海川の渡し",
+    "reading": null,
+    "term_en": "Akumigawa Ferry",
+    "ja": "飽海川（現在の豊川）の河口に置かれた渡し場で、後に志香須賀の渡しとして知られた。",
+    "en": "A ferry crossing placed at the mouth of the Akumigawa, now the Toyokawa, later known as the Shikasuga Ferry.",
+    "quotes": [
+     "また、初期の東海道が設置され、飽海川（あくみがわ、現在の豊川）河口には渡し場が置かれた。",
+     "これは飽海川の渡しと呼ばれ、後に志香須賀（しかすが）の渡しとして『枕草子』の「渡は」の段などでも言及されており、よく知られている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）3月16日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "愛知御津駅",
+    109295488
+   ],
+   [
+    "豊橋市",
+    112200568
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊橋市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E5%B8%82",
+    "revision": 112200568,
+    "revision_time": "2026-12-18T11:51:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E6%A9%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q336431",
+    "chars": 4257
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "御油の地名と東海道の歴史",
+     "quotes": [
+      "開業当時の駅名は、東海道本線の当初の敷設計画の経由地（旧東海道沿い）であり、駅設置予定地であった宝飯郡御油町（現豊川市内）の地名をそのまま採用し「御油駅」とした。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、古代に初期の東海道が設置され飽海川の渡しが置かれた場所である。江戸時代には吉田宿などの宿場町として栄えた地域である。",
+     "quotes": [
+      "また、初期の東海道が設置され、飽海川（あくみがわ、現在の豊川）河口には渡し場が置かれた。",
+      "吉田は城下町、湊町（吉田湊）、宿場町（吉田宿）として栄え、二川（豊橋市二川町、大岩町）も二川宿として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅は愛知県豊川市御津町にあり、東海道本線が乗り入れる。1991年（平成3年）3月16日に改築された駅舎があり、2017年10月1日から終日無人化されている。",
+     "quotes": [
+      "愛知御津駅（あいちみとえき）は、愛知県豊川市御津町西方松本にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+      "2017年（平成29年）",
+      "10月1日：集中旅客サービスシステム（現・お客様サポートサービス）の使用開始に伴い終日無人化。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "御油駅",
+     "en": "Goyue Station"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Goyue Station"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8081617",
  "name_ja": "大湊駅",
  "town": "Q641992",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -243,5 +243,115 @@
  "kana": {
   "name_ja": "大湊駅",
   "kana": "おおみなとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大湊は下北七湊の一つであり、明治以降は帝国海軍の軍港となった。かつてはこの地に大湊海軍航空隊が所在し、当駅の乗降客も多く周辺商店も活気づいていた。",
+   "en": "Ōminato is one of the seven ports of the Shimokita area, and after the Meiji period it became an imperial navy base. Once a naval air unit was stationed here, and the station had many passengers while the surrounding shops were lively.",
+   "quotes": [
+    "大湊は下北七湊の一つであり、明治以降は帝国海軍の軍港となった。",
+    "かつてはこの地に大湊海軍航空隊が所在し、当駅の乗降客も多く周辺商店も活気づいていた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大湊駅は青森県むつ市大湊新町にある大湊線の終着駅である。駅玄関には「てっぺんの終着駅」という看板が取り付けられている。",
+   "en": "Ōminato Station is the terminus of the Ōminato Line in Shinmachi, Mutsu City, Aomori Prefecture. A sign reading \"The Terminus at the Top\" hangs at the station entrance.",
+   "quotes": [
+    "大湊駅（おおみなとえき）は、青森県むつ市大湊新町（しんちょう）にある、東日本旅客鉄道（JR東日本）大湊線の駅。大湊線の終着駅である。",
+    "「てっぺんの終着駅」という看板が駅玄関に取り付けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "斗南藩",
+    "reading": "となみはん",
+    "term_en": "Tonami Domain",
+    "ja": "斗南藩は1870年に会津藩が領地没収の引き換えに再興が許された藩である。",
+    "en": "The Tonami Domain was a domain whose revival was permitted in 1870 in return for the confiscation of territory from a former domain.",
+    "quotes": [
+     "1870年、戊辰戦争で賊軍とされた会津藩が領地没収の引き換えに斗南藩（となみはん）三万石として再興が許される。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "大湊田名部市",
+    "reading": "おおみなとたなぶし",
+    "term_en": "Ōminato Tanabu City",
+    "ja": "大湊田名部市は1959年に大湊町と田名部町が合併して誕生した市である。",
+    "en": "Ōminato Tanabu City was created in 1959 when Ōminato Town and Tanabu Town merged.",
+    "quotes": [
+     "1959年（昭和34年）9月1日 - 下北郡田名部町と大湊町が合併、青森県8番目の大湊田名部市（おおみなとたなぶし）が誕生。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大湊駅",
+    111942592
+   ],
+   [
+    "むつ市",
+    112191544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "むつ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%80%E3%81%A4%E5%B8%82",
+    "revision": 112191544,
+    "revision_time": "2026-12-17T19:59:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%82%80%E3%81%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q641992",
+    "chars": 1452
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北辺の港町と海軍の街",
+     "quotes": [
+      "大湊は下北七湊の一つであり、明治以降は帝国海軍の軍港となった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2010,
+     "quote": "2010年（平成22年）12月：駅舎をリニューアル。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大湊田名部市",
+     "en": "Ōminato Tanabu"
+    }
+   }
+  ]
  }
 }

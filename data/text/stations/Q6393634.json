@@ -2,7 +2,7 @@
  "station_id": "Q6393634",
  "name_ja": "野辺地駅",
  "town": "Q1362344",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -364,7 +364,7 @@
   {
    "year": 1997,
    "ja": "南部縦貫鉄道線の営業が休止される。",
-   "en": null,
+   "en": "Operations on the railway line are suspended.",
    "quote": "1997年（平成9年）5月5日：南部縦貫鉄道線の営業が休止される。",
    "source": "S1"
   },
@@ -401,5 +401,75 @@
  "kana": {
   "name_ja": "野辺地駅",
   "kana": "のへじえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝として栄えた野辺地",
+   "en": "Noheji, Prospering as a Transport Hub",
+   "quotes": [
+    "古くから交通の要衝として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "野辺地は古くから交通の要衝として栄えた場所である。1891年（明治24年）9月1日に日本鉄道の駅として開業し、1921年（大正10年）3月20日には大湊軽便線（大湊線）が開業する。",
+   "en": "Noheji has long prospered as an important transport hub. On 1 September 1891 it opened as a station on the Nippon Railway, and on 20 March 1921 the light railway line, known today as the Ōminato Line, opened.",
+   "quotes": [
+    "古くから交通の要衝として栄えた。",
+    "1891年（明治24年）9月1日：日本鉄道の駅として開業する。",
+    "1921年（大正10年）3月20日：大湊軽便線（大湊線）が開業する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "野辺地駅は青森県野辺地町にある、青い森鉄道とJR東日本の共同使用駅である。青い森鉄道線とJR東日本の大湊線が乗り入れ、接続駅となっている。",
+   "en": "Noheji Station is in Noheji, Aomori Prefecture, and is shared by a local railway company and JR East. The local railway line and JR East's Ōminato Line run through the station, making it a junction.",
+   "quotes": [
+    "野辺地駅（のへじえき）は、青森県上北郡野辺地町字上小中野にある青い森鉄道・東日本旅客鉄道（JR東日本）の駅。両社の共同使用駅。",
+    "青い森鉄道の青い森鉄道線とJR東日本の大湊線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野辺地駅",
+    110750805
+   ],
+   [
+    "野辺地町",
+    112191582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "野辺地町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E8%BE%BA%E5%9C%B0%E7%94%BA",
+    "revision": 112191582,
+    "revision_time": "2026-12-17T20:05:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%8E%E8%BE%BA%E5%9C%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1362344",
+    "chars": 412
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

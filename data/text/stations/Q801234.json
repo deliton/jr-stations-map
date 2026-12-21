@@ -2,7 +2,7 @@
  "station_id": "Q801234",
  "name_ja": "中野駅",
  "town": "Q234087",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -384,5 +384,86 @@
  "kana": {
   "name_ja": "中野駅",
   "kana": "なかのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "将軍家の鷹場跡地に立つ駅",
+   "en": "Station on former shogunal falconry grounds",
+   "quotes": [
+    "もともと駅前は将軍家の鷹場跡地で、徳川綱吉は鷹狩を禁止して野犬保護地に替えたが、徳川吉宗は鷹狩を復活し桃園も造った。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅前は、もともと将軍家の鷹場跡地である。明治時代には駅北側に軍の施設が多数造られ、第二次大戦中には陸軍中野学校があった。",
+   "en": "The area in front of the station was originally the former falconry grounds of the shogun's family. In the Meiji period, many military facilities were built on the north side of the station, and during World War II an army training school was located there.",
+   "quotes": [
+    "もともと駅前は将軍家の鷹場跡地で、徳川綱吉は鷹狩を禁止して野犬保護地に替えたが、徳川吉宗は鷹狩を復活し桃園も造った。",
+    "明治時代には駅北側に軍の施設が多数造られ、第二次大戦中には陸軍中野学校があった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "中野駅は東京都中野区にある、JR東日本・JR貨物・東京メトロの駅である。また、中野通りを跨ぐペデストリアンデッキが完成し、中野四季の都市方面へ横断歩道を渡らずに行き来が可能となった。",
+   "en": null,
+   "quotes": [
+    "中野駅（なかのえき）は、東京都中野区中野五丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・東京地下鉄（東京メトロ）の駅である。",
+    "中野通りを跨ぐペデストリアンデッキが完成し、中野四季の都市方面へ横断歩道を渡らずに行き来が可能となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中野駅 (東京都)",
+    112160502
+   ],
+   [
+    "中野区",
+    112017862
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中野区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%87%8E%E5%8C%BA",
+    "revision": 112017862,
+    "revision_time": "2026-12-04T10:54:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E9%87%8E%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q234087",
+    "chars": 3732
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2026,
+     "quote": "12月6日：駅西側に南北自由通路と西改札を設けた橋上駅舎の併用を開始。"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Nakano Station is a station in Nakano Ward, Tokyo, served by JR East, JR Freight and Tokyo Metro. A pedestrian deck spanning the road Nakano-dōri has also been completed, allowing people to travel between the station and the commercial complex on the other side without using a crosswalk."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6424268",
  "name_ja": "小針駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,5 +256,125 @@
  "kana": {
   "name_ja": "小針駅",
   "kana": "こばりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小針駅の歴史",
+   "en": "History of Kobari Station",
+   "quotes": [
+    "国鉄越後線の駅（旅客のみ扱い）として、寺尾 - 関屋間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅北口側の小針十字路周辺は、かつて「小針銀座」と呼ばれたほど商店が集まっていた。",
+   "en": "Around the Kobari crossroads on the north exit side, so many shops once gathered that the area was nicknamed the Kobari Ginza.",
+   "quotes": [
+    "駅北口側、市道曽和インター信濃町線と市道小針線が交わる小針十字路周辺はかつて「小針銀座」と呼ばれたほど商店があったが、現在ではその面影はほとんどなく跡地には学習塾などが入っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小針駅は新潟県新潟市西区にある、東日本旅客鉄道（JR東日本）越後線の駅である。周辺は住宅地である。",
+   "en": "Kobari Station is a station on the Echigo Line operated by JR East, in Nishi Ward, Niigata, Niigata Prefecture. The surrounding area is residential.",
+   "quotes": [
+    "小針駅（こばりえき）は、新潟県新潟市西区小針南台にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "周辺は住宅地。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三か津",
+    "reading": null,
+    "term_en": "Three Ports",
+    "ja": "新潟津、蒲原津、沼垂湊を合わせた呼び名である。",
+    "en": "A collective name for three ports: Niigata, Kambara and one other.",
+    "quotes": [
+     "新潟津は信濃川河口左岸にあり、蒲原津・沼垂湊と合せて、当時「三か津」と呼ばれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小針駅",
+    110929198
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "小針銀座",
+     "text": "小針十字路周辺で商店が集まっていた時期の呼び名である。",
+     "quotes": [
+      "駅北口側、市道曽和インター信濃町線と市道小針線が交わる小針十字路周辺はかつて「小針銀座」と呼ばれたほど商店があったが、現在ではその面影はほとんどなく跡地には学習塾などが入っている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "唐物",
+     "text": "中国製品を指す語である。",
+     "quotes": [
+      "江戸時代後期、新潟湊では唐物（中国製品）と俵物（北海道製品）の密輸が行われていたことから幕府は密輸を摘発。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "俵物",
+     "text": "北海道製品を指す語である。",
+     "quotes": [
+      "江戸時代後期、新潟湊では唐物（中国製品）と俵物（北海道製品）の密輸が行われていたことから幕府は密輸を摘発。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

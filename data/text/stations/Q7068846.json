@@ -2,7 +2,7 @@
  "station_id": "Q7068846",
  "name_ja": "糠南駅",
  "town": "Q955532",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,77 @@
  "kana": {
   "name_ja": "糠南駅",
   "kana": "ぬかなんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮乗降場から始まった駅の歴史",
+   "en": "A station that began as a temporary stop",
+   "quotes": [
+    "1950年代後半に旭川鉄道管理局管内各線で気動車の運転が開始されるなかで、いわゆる仮乗降場として設置された駅の一つであった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは1909年に2戸が入植して開拓が始まった地域である。現在は牧草地帯となっている。",
+   "en": "The area around the station began to be settled in 1909, when two households moved in and started opening the land. Today it is a pasture area.",
+   "quotes": [
+    "当地は1909年（明治42年）に2戸が入植したことに開拓がはじまり、2年後には10戸、10年後の1919年（大正8年）には12戸となり、当駅が仮乗降場として開設された15年後の1970年（昭和45年）時点では当駅含む問寒別西地区で11戸の居住がみられた。",
+    "現在周囲は牧草地帯となっており、駅から見える範囲にある建物は2026年（令和8年）現在１名が居住する住宅のみである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "糠南駅",
+    111953997
+   ],
+   [
+    "幌延町",
+    112191267
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "幌延町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B9%8C%E5%BB%B6%E7%94%BA",
+    "revision": 112191267,
+    "revision_time": "2026-12-17T19:22:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B9%8C%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 幌延問題",
+     "歴史 / 市町村合併について"
+    ],
+    "qid": "Q955532",
+    "chars": 3317
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅は2021年以降、幌延町が維持管理費用を負担して存続している。駅の周りは牧草地帯で、駅から見える範囲にある建物は1名が居住する住宅のみである。",
+     "quotes": [
+      "現在周囲は牧草地帯となっており、駅から見える範囲にある建物は2026年（令和8年）現在１名が居住する住宅のみである。",
+      "以降は幌延町が維持管理費用を負担して存続している。"
+     ]
+    }
+   }
+  ]
  }
 }

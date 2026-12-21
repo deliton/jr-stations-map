@@ -2,7 +2,7 @@
  "station_id": "Q875460",
  "name_ja": "江部乙駅",
  "town": "Q842286",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -355,5 +355,92 @@
  "kana": {
   "name_ja": "江部乙駅",
   "kana": "えべおつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "周囲が泥炭地だった駅の移転",
+   "en": "Relocation of a station surrounded by peat bog",
+   "quotes": [
+    "1901年（明治34年）：周囲が泥炭地で農業や家屋の建設に適さず、発展が見込めなかったため現在地（函館起点378.2km地点）に移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "江部乙駅の周りは、滝川市と合併する前の江部乙町の中心駅であった場所である。",
+   "en": "The area around Ebeotsu Station was once the center of Ebeotsu Town, before it merged with Takikawa City.",
+   "quotes": [
+    "滝川市と合併する前の江部乙町の中心駅であったため、小さな街としての形態が整っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "江部乙駅は北海道滝川市江部乙町にある北海道旅客鉄道（JR北海道）函館本線の駅である。2024年3月16日からICカード「Kitaca」の利用が可能である。",
+   "en": "Ebeotsu Station is a station on the Hakodate Main Line operated by JR Hokkaido in Ebeotsu, Takikawa, Hokkaido. From March 16, 2024, the IC card Kitaca can be used.",
+   "quotes": [
+    "江部乙駅（えべおつえき）は、北海道滝川市江部乙町西12丁目にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "2024年（令和6年）3月16日：ICカード「Kitaca」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1953,
+   "quote": "2月27日：4代目駅舎（現駅舎）竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江部乙駅",
+    99653949
+   ],
+   [
+    "滝川市",
+    112164026
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "滝川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E5%B7%9D%E5%B8%82",
+    "revision": 112164026,
+    "revision_time": "2026-12-15T16:05:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%BB%9D%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q842286",
+    "chars": 750
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "江部乙駅",
+     "en": "Ebeotsu Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "江部乙",
+     "en": "Ebeotsu"
+    }
+   }
+  ]
  }
 }

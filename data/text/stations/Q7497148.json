@@ -2,7 +2,7 @@
  "station_id": "Q7497148",
  "name_ja": "新夕張駅",
  "town": "Q637145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,5 +283,77 @@
  "kana": {
   "name_ja": "新夕張駅",
   "kana": "しんゆうばりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある夕張市は、明治初期から炭鉱の町として栄えた。紅葉山駅は1892年に北海道炭礦鉄道の途中駅として開業した。",
+   "en": "The station's city, Yubari, has prospered as a coal-mining town since the early Meiji period. Momijiyama Station opened in 1892 as an intermediate station on the line of a colliery railway company.",
+   "quotes": [
+    "明治初期から炭鉱の町として栄え、空知地方でも特に多くの石炭を産出した。",
+    "1892年（明治25年）11月1日に北海道炭礦鉄道が追分駅から夕張駅までの支線を開通させた際、そのほぼ中間地点に唯一の途中駅として紅葉山駅（もみじやまえき）の名称で開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新夕張駅は北海道夕張市紅葉山にあるJR北海道石勝線の駅である。現在は単一の路線の駅となっている。",
+   "en": "Shin-Yūbari Station is in Yubari, Hokkaido, on the Sekishō Line operated by JR Hokkaido. Currently, it is a station on only one line.",
+   "quotes": [
+    "新夕張駅（しんゆうばりえき）は、北海道夕張市紅葉山にある北海道旅客鉄道（JR北海道）石勝線の駅である。",
+    "現在は単一の路線の駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新夕張駅",
+    111713389
+   ],
+   [
+    "夕張市",
+    112163640
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "夕張市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%95%E5%BC%B5%E5%B8%82",
+    "revision": 112163640,
+    "revision_time": "2026-12-15T15:22:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%95%E5%BC%B5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q637145",
+    "chars": 4000
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉱の町の途中駅として開業",
+     "quotes": [
+      "1892年（明治25年）11月1日に北海道炭礦鉄道が追分駅から夕張駅までの支線を開通させた際、そのほぼ中間地点に唯一の途中駅として紅葉山駅（もみじやまえき）の名称で開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

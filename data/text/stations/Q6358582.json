@@ -2,7 +2,7 @@
  "station_id": "Q6358582",
  "name_ja": "上戸手駅",
  "town": "Q661038",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,101 @@
  "kana": {
   "name_ja": "上戸手駅",
   "kana": "かみとでえき"
+ },
+ "story": {
+  "title": {
+   "ja": "両備天王駅から上戸手駅への歩み",
+   "en": "From Ryōbi Tennō Station to Kamitode Station",
+   "quotes": [
+    "1914年（大正3年）7月21日：福塩線の前身である両備軽便鉄道開通時に両備天王駅（りょうびてんのうえき）として開設。",
+    "1933年（昭和8年）",
+    "9月1日：両備鉄道両備福山 - 府中町間国有化、鉄道省福塩線の駅となり、上戸手駅（かみとでえき）に改称。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "上戸手駅は広島県福山市新市町にあるJR西日本福塩線の駅である。2021年2月25日に新駅舎の使用が始まっている。",
+   "en": "Kamitode Station is a station on the Fukuen Line operated by JR West in Shin-ichi Town, Fukuyama, Hiroshima Prefecture. The new station building has been in use since February 25, 2021.",
+   "quotes": [
+    "上戸手駅（かみとでえき）は、広島県福山市新市町大字戸手にある、西日本旅客鉄道（JR西日本）福塩線の駅である。",
+    "2021年（令和3年）2月25日：新駅舎使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "simplified consignment station",
+    "ja": "荷物扱いを廃止した駅を簡易委託駅という。",
+    "en": "A station that has stopped handling parcels is called a simplified consignment station.",
+    "quotes": [
+     "1970年（昭和45年）12月10日：荷物扱い廃止、簡易委託駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2021,
+   "quote": "2021年（令和3年）2月25日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上戸手駅",
+    106609208
+   ],
+   [
+    "福山市",
+    112225081
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%B8%82",
+    "revision": 112225081,
+    "revision_time": "2026-12-20T09:46:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 市制施行後",
+     "歴史 / （旧・福山市）",
+     "歴史 / 年表（現・福山市）",
+     "歴史 / 年表（現・福山市） / 越県合併の模索",
+     "歴史 / 年表（現・福山市） / 越県合併の模索 / 騒動の経緯"
+    ],
+    "qid": "Q661038",
+    "chars": 6163
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上戸手駅の周辺は、古代から港や山陽道が点在した備後南部の一角である。江戸時代には福山藩の城下町として発展した福山市域に含まれる。",
+     "quotes": [
+      "瀬戸内の中央部に位置する備後南部に港が多く点在する。",
+      "現在の福山市域に含まれる山陽道は神辺平野を横断するように通され、外港として設けられた深津市は賑わい、この周辺は瀬戸内で最も栄えた地域であった。"
+     ]
+    }
+   }
+  ]
  }
 }

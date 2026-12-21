@@ -2,7 +2,7 @@
  "station_id": "Q7032190",
  "name_ja": "苦竹駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,97 @@
  "kana": {
   "name_ja": "苦竹駅",
   "kana": "にがたけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍需工場の工員輸送から始まった駅",
+   "en": "A station that began by carrying factory workers",
+   "quotes": [
+    "苦竹地区に軍需工場である東京第一陸軍造兵廠仙台製造所があったことから、ここに勤める工員の輸送を目的として、新田駅が1943年（昭和18年）に造兵廠前へ移転し、駅名が苦竹駅へと変わったのである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "造兵廠",
+    "reading": null,
+    "term_en": "Army arsenal",
+    "ja": "造兵廠は軍需工場である東京第一陸軍造兵廠仙台製造所を指す語として使われる。",
+    "en": "An arsenal is a term used for the Sendai manufacturing plant of the First Tokyo Army Arsenal, a munitions factory.",
+    "quotes": [
+     "苦竹地区に軍需工場である東京第一陸軍造兵廠仙台製造所があったことから、ここに勤める工員の輸送を目的として、新田駅が1943年（昭和18年）に造兵廠前へ移転し、駅名が苦竹駅へと変わったのである。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "苦竹駅",
+    111954436
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "苦竹駅の周辺は、太平洋戦争中に軍需工場である東京第一陸軍造兵廠仙台製造所があった地区である。戦争中は工員の輸送を目的として新田駅が移転し、苦竹駅へと駅名が変わった。",
+     "quotes": [
+      "苦竹地区に軍需工場である東京第一陸軍造兵廠仙台製造所があったことから、ここに勤める工員の輸送を目的として、新田駅が1943年（昭和18年）に造兵廠前へ移転し、駅名が苦竹駅へと変わったのである。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "苦竹駅は宮城県仙台市宮城野区にあるJR東日本仙石線の駅である。駅の南は陸上自衛隊東北方面隊の仙台駐屯地で占められる。駅の東側には自動車販売関連の店舗が連なる。",
+     "quotes": [
+      "苦竹駅は、宮城県仙台市宮城野区苦竹1丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+      "苦竹駅の南は、陸上自衛隊東北方面隊の仙台駐屯地で占められる。",
+      "また、駅の東側は、国道4号仙台バイパスとの苦竹インターチェンジから国道45号沿いに西に広がってきた自動車販売関連の店舗が連なるようになった。"
+     ]
+    }
+   }
+  ]
  }
 }

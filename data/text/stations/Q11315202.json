@@ -2,7 +2,7 @@
  "station_id": "Q11315202",
  "name_ja": "酒田駅",
  "town": "Q504690",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -449,5 +449,99 @@
  "kana": {
   "name_ja": "酒田駅",
   "kana": "さかたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1672年に河村瑞賢が西廻り航路を確立すると、北前船の寄港地として酒田はますます栄えるようになった。",
+   "en": "In 1672, when Kawamura Zuiken, a famous Edo-period shipping official, established the western sea route, Sakata thrived even more as a port of call for northern trading ships.",
+   "quotes": [
+    "1672年に河村瑞賢が西廻り航路を確立すると、北前船の寄港地として酒田はますます栄えるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "山形県酒田市にある酒田駅は、東日本旅客鉄道（JR東日本）羽越本線の駅である。駅前には2024年に整備された広場や駐輪場があり、新たな駅のシンボルとしてガス灯も設置された。",
+   "en": "Sakata Station, in Sakata, Yamagata Prefecture, is a station on the Uetsu Main Line of JR East. In front of the station there is a plaza and bicycle parking built in 2024, and a gas lamp has been installed as a new symbol of the station.",
+   "quotes": [
+    "酒田駅（さかたえき）は、山形県酒田市幸町1丁目にある、東日本旅客鉄道（JR東日本）羽越本線の駅。庄内地方最大のターミナル駅である。",
+    "駅前には2024年（令和6年）に整備された広場や駐輪場があり、新たな駅のシンボルとしてガス灯も設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "びゅうプラザ",
+    "reading": null,
+    "term_en": "Travel centre",
+    "ja": "国鉄酒田駅の旅行センターの後の名称である。",
+    "en": "The later name of the travel centre at the former JNR Sakata Station.",
+    "quotes": [
+     "1972年（昭和47年）10月14日：国鉄酒田駅 旅行センター（後のびゅうプラザ）を開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "優良建築物等整備事業",
+    "reading": null,
+    "term_en": "Quality building development project",
+    "ja": "国などの補助である事業である。",
+    "en": "A project subsidized by the national government and others.",
+    "quotes": [
+     "総事業費約49億円のうち約15億円を国などの補助である優良建築物等整備事業の適用を受け整備を進めるとし、まず、2013年（平成25年）12月までにホテルと商業棟を完成させるとしていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "酒田駅",
+    111818675
+   ],
+   [
+    "酒田市",
+    112196988
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E5%B8%82",
+    "revision": 112196988,
+    "revision_time": "2026-12-18T07:02:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q504690",
+    "chars": 1877
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅前再開発の経緯",
+     "quotes": [
+      "2001年（平成13年）には、地元の建設会社などの主導で設立された「酒田駅前ビル株式会社」がジャスコ酒田駅前店跡地に総工費42億円を投じ、12階建ての複合ビルを建設する構想を打ち出した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

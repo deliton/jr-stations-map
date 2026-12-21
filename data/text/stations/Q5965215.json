@@ -2,7 +2,7 @@
  "station_id": "Q5965215",
  "name_ja": "法界院駅",
  "town": "Q855478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,102 @@
  "kana": {
   "name_ja": "法界院駅",
   "kana": "ほうかいいんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りには、日本陸軍の歩兵第10連隊が現在の岡山大学の敷地にあった時代、引込み線により兵員や物資の輸送が当駅で行われていた。",
+   "en": "Around the station, when an infantry regiment of the Imperial Japanese Army was based on the site of today's university campus in Okayama, troops and supplies were transported at this station via a siding.",
+   "quotes": [
+    "プラットホームはかつて日本陸軍の歩兵第10連隊が現在の岡山大学の敷地にあり、引込み線により兵員や物資の輸送が当駅で行われていた名残である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "法界院駅は岡山市北区にある西日本旅客鉄道津山線の駅である。2021年6月1日から終日無人駅となり、駅の周りには密集した住宅地が広がる。",
+   "en": "Hōkaiin Station is a station on the Tsuyama Line of JR West in Kita Ward, Okayama. From June 1, 2021, it has been an unstaffed station all day, and dense residential areas spread around the station.",
+   "quotes": [
+    "法界院駅（ほうかいいんえき）は、岡山県岡山市北区学南町三丁目にある、西日本旅客鉄道（JR西日本）津山線の駅である。",
+    "6月1日：この日より終日無人駅となる。",
+    "密集した住宅地が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "中国鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "中国鉄道は、1944年に鉄道部門が国有化された鉄道会社である。",
+    "en": "A railway company whose railway division was nationalized in 1944.",
+    "quotes": [
+     "1944年（昭和19年）6月1日：中国鉄道の鉄道部門が国有化されたため、国有鉄道津山線の駅になる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "法界院駅",
+    111307033
+   ],
+   [
+    "北区 (岡山市)",
+    112229761
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229761,
+    "revision_time": "2026-12-20T17:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "沿革 / 歴史 / 古代以前",
+     "沿革 / 歴史 / 中世",
+     "沿革 / 歴史 / 近世",
+     "沿革 / 歴史 / 近現代"
+    ],
+    "qid": "Q855478",
+    "chars": 3804
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中国鉄道から国有化を経て現在に至る歴史",
+     "quotes": [
+      "1944年（昭和19年）6月1日：中国鉄道の鉄道部門が国有化されたため、国有鉄道津山線の駅になる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "引込み線",
+     "text": "引込み線は、本線から分かれて施設に引き込まれる線路である。",
+     "quotes": [
+      "引込み線により兵員や物資の輸送が当駅で行われていた名残である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

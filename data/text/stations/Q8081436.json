@@ -2,7 +2,7 @@
  "station_id": "Q8081436",
  "name_ja": "網田駅",
  "town": "Q861262",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,5 +279,99 @@
  "kana": {
   "name_ja": "網田駅",
   "kana": "おうだえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "旧網田村の中心部にある駅",
+   "en": "Station in the center of the former Ōda Village",
+   "quotes": [
+    "宇土市の西端部で宇土半島の中央部、旧網田村の中心部にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "網田駅の周辺は旧網田村の中心部にあたる。1958年に網田村が編入され、宇土市が発足した。",
+   "en": "The area around Ōda Station is the center of the former Ōda Village. In 1958, Ōda Village was incorporated and the city of Uto was formed.",
+   "quotes": [
+    "宇土市の西端部で宇土半島の中央部、旧網田村の中心部にあたる。",
+    "1958年（昭和33年）10月1日 - 網田村を編入し、同時に市制施行。宇土市が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "網田駅は熊本県宇土市下網田町にあり、九州旅客鉄道（JR九州）三角線の駅である。駅付近を網田川が流れ、北側には国道57号が線路に沿って並行している。",
+   "en": "Ōda Station is located in Uto, Kumamoto Prefecture, and is a station on the JR Kyushu Misumi Line. A river runs past the station, and on the north side Kokudō 57 runs alongside the tracks.",
+   "quotes": [
+    "網田駅（おうだえき）は、熊本県宇土市下網田町にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
+    "駅付近を網田川が流れているほか、北側には線路に沿って国道57号が並行している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御輿来海岸",
+    "reading": null,
+    "term_en": "Okoshiki Coast",
+    "ja": "御輿来海岸は、景行天皇が御輿を止めて休んだという伝説が名前の由来であり、日本の渚100選の1つである。",
+    "en": "Okoshiki Coast is named after a legend that a legendary emperor stopped his palanquin here to rest, and it is one of the 100 best shorelines in Japan.",
+    "quotes": [
+     "日本の渚100選の1つ御輿来海岸は、4世紀に九州遠征の際に立ち寄った景行天皇が景色の美しさに見惚れて、御輿を止めて休んだという伝説が名前の由来である。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "御手洗",
+    "reading": "みたらい",
+    "term_en": "Mitarai",
+    "ja": "御手洗は景行天皇がその手を洗ったという場所で、現在も澄んだ水が湧き出ている。",
+    "en": "Mitarai is the place where a legendary emperor washed his hands, and clear water still wells up there today.",
+    "quotes": [
+     "網田には、景行天皇がその手を洗ったという御手洗（みたらい）があり、現在も澄んだ水が湧き出ている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "網田駅",
+    110266315
+   ],
+   [
+    "宇土市",
+    112228007
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇土市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%B8%82",
+    "revision": 112228007,
+    "revision_time": "2026-12-20T13:57:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9C%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 宇土市発足以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861262",
+    "chars": 1220
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

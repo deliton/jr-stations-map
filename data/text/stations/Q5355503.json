@@ -2,7 +2,7 @@
  "station_id": "Q5355503",
  "name_ja": "肥前長田駅",
  "town": "Q596469",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,5 +161,85 @@
  "kana": {
   "name_ja": "肥前長田駅",
   "kana": "ひぜんながたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省開設後の長田の駅",
+   "en": "Station after the Railway Ministry was set up",
+   "quotes": [
+    "1934年（昭和9年）3月24日：鉄道省の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "肥前長田駅は長崎県諫早市長田町にあり、JR九州長崎本線の駅である。1972年2月10日から無人駅となっている。",
+   "en": "Hizen-Nagata Station is in Isahaya, Nagasaki Prefecture. It is a station on the Nagasaki Main Line of JR Kyushu. It has been an unstaffed station since February 10, 1972.",
+   "quotes": [
+    "肥前長田駅（ひぜんながたえき）は、長崎県諫早市長田町にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "1972年（昭和47年）2月10日：荷物扱い廃止。無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前長田駅",
+    111759487
+   ],
+   [
+    "諫早市",
+    112227844
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "諫早市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%AB%AB%E6%97%A9%E5%B8%82",
+    "revision": 112227844,
+    "revision_time": "2026-12-20T13:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%AB%AB%E6%97%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q596469",
+    "chars": 2444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長田は古くは伊佐早荘と呼ばれた地域である。",
+     "quotes": [
+      "古くは伊佐早荘と呼ばれた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "貨物取扱",
+     "text": "貨物取扱とは、駅で貨物を扱う業務のことである。",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

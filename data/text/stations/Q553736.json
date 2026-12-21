@@ -2,7 +2,7 @@
  "station_id": "Q553736",
  "name_ja": "和田浦駅",
  "town": "Q873521",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,92 @@
  "kana": {
   "name_ja": "和田浦駅",
   "kana": "わだうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "捕鯨基地を有する町の駅",
+   "en": "Station in a Town with a Whaling Base",
+   "quotes": [
+    "選定理由は「捕鯨基地を有する町にあって、鯨をイメージしたふるさとの顔となる駅」。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "和田浦駅は千葉県南房総市にあり、内房線の駅である。駅前にはロータリーがあるが、バス停は設置されていない。駅周辺は市街地となっており、中小商店、宿泊施設などが点在する。",
+   "en": "Wadaura Station is in Minamiboso, Chiba Prefecture, and is a station on the Uchibō Line. There is a rotary in front of the station, but no bus stop has been installed. The area around the station is urban, with small and medium-sized shops, accommodation facilities and other businesses scattered about.",
+   "quotes": [
+    "和田浦駅（わだうらえき）は、千葉県南房総市和田町仁我浦（にがうら）にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "駅前にはロータリーはあるが、バス停は設置されていない。",
+    "駅周辺は市街地となっており、中小商店、宿泊施設などが点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1995,
+   "quote": "12月22日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和田浦駅",
+    111927088
+   ],
+   [
+    "南房総市",
+    111861417
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南房総市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82",
+    "revision": 111861417,
+    "revision_time": "2026-11-22T08:34:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併の経緯"
+    ],
+    "qid": "Q873521",
+    "chars": 2128
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "和田浦駅の周りは、2006年に和田町などが合併して南房総市となった地域である。安房地域は戦国時代に里見氏が安房統一を果たした地域である。",
+     "quotes": [
+      "2006年（平成18年）3月20日に安房郡富浦町、富山町、三芳村、白浜町、千倉町、丸山町、和田町が合併し、南房総市が発足した。",
+      "戦国時代に入り、15世紀中頃に里見氏が安房統一を果たし、戦国末期に館山城を築城し、安房国統治の拠点とした。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "南房総市が行う乗車券委託販売の別名である。",
+     "quotes": [
+      "南房総市による乗車券委託販売（簡易委託）の受託を解除。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

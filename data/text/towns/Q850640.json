@@ -2,7 +2,7 @@
  "town_id": "Q850640",
  "name_ja": "向日市",
  "name_en": "Mukō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -61,7 +61,9 @@
     "古くは山城国乙訓郡に属し、長岡京が設置された。",
     "市域からは大極殿跡が発掘されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "向日市は昭和・平成の大合併の時期を含めて一度も合併を経験していない。京都府下の「市」では唯一の存在である。",
@@ -69,7 +71,9 @@
    "quotes": [
     "町村制施行以降、昭和・平成の大合併の時期を含めて一度も合併を経験していない自治体のひとつであり、京都府下の「市」では唯一の存在である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -94,5 +98,18 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "向日市の歴史と長岡京"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "向日市の合併経験と府内での特徴"
+  }
+ ]
 }

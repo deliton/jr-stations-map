@@ -2,7 +2,7 @@
  "station_id": "Q5358698",
  "name_ja": "笠岡駅",
  "town": "Q863739",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,7 +205,7 @@
  ],
  "about": {
   "ja": "笠岡駅は、岡山県笠岡市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。山陽本線では岡山県最西端である。",
-  "en": null,
+  "en": "Kasaoka Station is a station on the San’yō Main Line, operated by JR West, in Kasaoka, Okayama Prefecture. It is the westernmost station in Okayama Prefecture on the San’yō Main Line.",
   "quotes": [
    "笠岡駅（かさおかえき）は、岡山県笠岡市笠岡にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
    "山陽本線では岡山県最西端である。"
@@ -322,5 +322,92 @@
  "kana": {
   "name_ja": "笠岡駅",
   "kana": "かさおかえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "港の繁栄と干拓の歴史",
+   "en": "Harbor Prosperity and Land Reclamation History",
+   "quotes": [
+    "天然の良質な港湾を持つため、中世より中国地方山間部（特に現在の庄原市東城町・高梁市川上町・成羽町）への街道も整い物流で大いに栄え、戦国時代には陶山氏や村上水軍の所領となった。",
+    "戦後、市の南東部（富岡湾）や南西部（笠岡湾）で干拓が行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "笠岡は天然の良質な港湾により物流で大いに栄え、江戸時代には藩主導の新田開発で市街地を広げてきた地域である。",
+   "en": "Kasaoka grew prosperous through trade thanks to its natural, high-quality harbor, and during the Edo period it expanded its urban area through new fields developed under the direction of the domain lord.",
+   "quotes": [
+    "天然の良質な港湾を持つため、中世より中国地方山間部（特に現在の庄原市東城町・高梁市川上町・成羽町）への街道も整い物流で大いに栄え、戦国時代には陶山氏や村上水軍の所領となった。",
+    "江戸時代には福山藩となりその文化的な影響を受けるとともに、藩主導の新田開発により市街地を広げてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "笠岡駅は岡山県笠岡市にある西日本旅客鉄道（JR西日本）山陽本線の駅であり、山陽本線では岡山県最西端である。",
+   "en": "Kasaoka Station is a station on the San’yō Main Line operated by JR West in Kasaoka, Okayama Prefecture, and it is the westernmost station in Okayama Prefecture on the San’yō Main Line.",
+   "quotes": [
+    "笠岡駅（かさおかえき）は、岡山県笠岡市笠岡にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "山陽本線では岡山県最西端である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "笠岡駅",
+    110963809
+   ],
+   [
+    "笠岡市",
+    112231132
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "笠岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AC%A0%E5%B2%A1%E5%B8%82",
+    "revision": 112231132,
+    "revision_time": "2026-12-20T23:11:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AC%A0%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 干拓",
+     "歴史 / 市町村合併",
+     "歴史 / 茂平村越県合併騒動",
+     "歴史 / 沿革",
+     "市ゆかりの著名人 / 歴史上の人物"
+    ],
+    "qid": "Q863739",
+    "chars": 5820
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "茂平村越県合併騒動",
+     "text": "1963年頃、旧茂平村地区が笠岡市から分離し福山市との越県合併を模索した騒動である。",
+     "quotes": [
+      "1963年（昭和38年）頃、市南西端の旧茂平村地区（3.4km2/160戸/802人）が笠岡市（岡山県）より分離、福山市（広島県）との越県合併を模索した騒動である。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q899598",
  "name_ja": "立間駅",
  "town": "Q845857",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,79 @@
  "kana": {
   "name_ja": "立間駅",
   "kana": "たちまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宇和島市の旧三間町を除く地域は律令時代に立間郷に属していた。立間郷は徐々に開発が進み、鎌倉時代には旧立間郷に小立間が起こった。",
+   "en": "Excluding the former town outside Uwajima City's former Mima area, the region belonged to the Tachima district in the Ritsuryo period. The Tachima district gradually developed, and in the Kamakura period a smaller settlement arose in the former Tachima district.",
+   "quotes": [
+    "旧三間町の領域を除く宇和島市の地域は立間郷に属していた。",
+    "この立間郷は徐々に開発が進み、新しい郷が設置され、鎌倉時代には旧立間郷に小立間が起こり、また岩松・岩藤・清光の津島三郷が起こっている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "立間駅は愛媛県宇和島市にあるJR四国予讃線の駅である。駅の周辺では法華津峠から法華津湾を望むことができる。",
+   "en": "Tachima Station is a station on the JR Shikoku Yosan Line in Uwajima, Ehime Prefecture. Near the station, you can look out over a bay from a nearby mountain pass.",
+   "quotes": [
+    "立間駅（たちまえき）は、愛媛県宇和島市吉田町立間にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "法華津峠 - 法華津湾を望むことができる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "立間駅",
+    110663316
+   ],
+   [
+    "宇和島市",
+    112225817
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇和島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82",
+    "revision": 112225817,
+    "revision_time": "2026-12-20T10:45:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%92%8C%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市制以前",
+     "歴史 / 市制発足から新市まで",
+     "歴史 / 新市以降",
+     "歴史 / 歴代市長 / 旧・宇和島市"
+    ],
+    "qid": "Q845857",
+    "chars": 3135
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "立間みかんの輸送と貨物の廃止・再開",
+     "quotes": [
+      "取扱があったころは立間みかんなどを輸送していた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

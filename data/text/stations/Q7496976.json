@@ -2,7 +2,7 @@
  "station_id": "Q7496976",
  "name_ja": "下府駅",
  "town": "Q432055",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,89 @@
  "kana": {
   "name_ja": "下府駅",
   "kana": "しもこうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "下府駅は、1921年に鉄道省山陰本線の延伸時に開設された駅である。1987年の国鉄分割民営化に伴い、JR西日本の駅となる。",
+   "en": "Shimokō Station opened in 1921 when the Ministry of Railways extended the San'in Main Line. Following the breakup and privatization of JNR in 1987, it became a station of JR West.",
+   "quotes": [
+    "1921年（大正10年）9月1日：鉄道省山陰本線都野津 - 浜田間延伸時に開設。客貨取扱開始。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。同時に有人駅化"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "下府駅は、島根県浜田市にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+   "en": "Shimokō Station is a station on the San'in Main Line, operated by JR West (West Japan Railway Company), in Hamada, Shimane Prefecture.",
+   "quotes": [
+    "下府駅（しもこうえき）は、島根県浜田市下府町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "土穴橋",
+    "reading": null,
+    "term_en": "",
+    "ja": "土穴橋は、下府川に架かる橋の1つである。",
+    "en": "This is one of the bridges that span a river in the area.",
+    "quotes": [
+     "土穴橋：下府川に架かる橋の1つ。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下府駅",
+    110969545
+   ],
+   [
+    "浜田市",
+    112224763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E5%B8%82",
+    "revision": 112224763,
+    "revision_time": "2026-12-20T09:24:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 郵便番号"
+    ],
+    "qid": "Q432055",
+    "chars": 2071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "下府駅の歴史",
+     "quotes": [
+      "下府駅（しもこうえき）は、島根県浜田市下府町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

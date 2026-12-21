@@ -2,7 +2,7 @@
  "station_id": "Q6884429",
  "name_ja": "宮内駅",
  "town": "Q540312",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -318,5 +318,96 @@
  "kana": {
   "name_ja": "宮内駅",
   "kana": "みやうちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは醸造町として発展した摂田屋の最寄り駅である。摂田屋には酒蔵や醤油工場、味噌工場などの醸造施設が軒を連ねている。",
+   "en": "The station is the nearest one to a brewing district that developed around it. The district is lined with sake breweries, soy sauce factories, and miso factories.",
+   "quotes": [
+    "当駅は、醸造町として発展した摂田屋の最寄り駅である。摂田屋には酒蔵や醤油工場、味噌工場などの醸造施設が軒を連ねており、観光施設も存在する（詳細は摂田屋の項目を参照）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "今の駅舎は1992年に改築された現駅舎である。駅は東日本旅客鉄道（JR東日本）の駅で、新潟県長岡市に所在する。",
+   "en": "The current station building is the present one, rebuilt in 1992. The station is operated by JR East and is located in Nagaoka, Niigata Prefecture.",
+   "quotes": [
+    "1992年（平成4年）3月14日：現駅舎に改築、完成記念式典挙行。",
+    "宮内駅（みやうちえき）は、新潟県長岡市宮内三丁目にある、東日本旅客鉄道（JR東日本）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "分岐駅",
+    "reading": null,
+    "term_en": "junction station",
+    "ja": "分岐駅とは、上越北線（現：上越線）が宮内駅から東小千谷駅へ開通し、線路が分かれる駅のことである。",
+    "en": "A junction station is a station where the former line, now the Jōetsu Line, opened from Miyauchi Station to the neighboring station east of Ojiya and the tracks split.",
+    "quotes": [
+     "1920年（大正9年）11月1日：上越北線（現：上越線）の宮内駅 - 東小千谷駅（現：小千谷駅）が開通。分岐駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1992,
+   "quote": "1992年（平成4年）3月14日：現駅舎に改築、完成記念式典挙行。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮内駅 (新潟県)",
+    111583389
+   ],
+   [
+    "長岡市",
+    112197567
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E5%B8%82",
+    "revision": 112197567,
+    "revision_time": "2026-12-18T07:48:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 縄文時代から安土桃山時代",
+     "歴史 / 明治時代",
+     "歴史 / 大正時代",
+     "歴史 / 昭和時代",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q540312",
+    "chars": 6083
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北越鉄道の開業と分岐駅としての発展",
+     "quotes": [
+      "1898年（明治31年）12月27日：北越鉄道の信越本線・北条駅 - 長岡駅間に新設開業。",
+      "1920年（大正9年）11月1日：上越北線（現：上越線）の宮内駅 - 東小千谷駅（現：小千谷駅）が開通。分岐駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

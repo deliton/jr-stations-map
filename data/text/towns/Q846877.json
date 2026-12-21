@@ -2,7 +2,7 @@
  "town_id": "Q846877",
  "name_ja": "仙北市",
  "name_en": "Semboku",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -58,7 +58,9 @@
    "quotes": [
     "2013年（平成25年）8月9日 - 秋田・岩手豪雨により、仙北市田沢湖田沢供養佛地区において、斜面崩壊を起因とする土石流が発生し6人が死亡。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2025年8月20日、線状降水帯の影響による記録的な集中豪雨で、桧木内川が発生して民家や農地に大きな被害が発生した。",
@@ -66,7 +68,9 @@
    "quotes": [
     "2025年（令和7年）8月20日 - 線状降水帯の影響による記録的な集中豪雨。桧木内川が発生して、民家や農地に大きな被害が発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2025年8月の集中豪雨と桧木内川の被害",
+   "title_en": "Torrential rain and Hinokiuchi River damage in August 2025"
   }
  ],
  "dropped": [
@@ -81,5 +85,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "2013年の豪雨による土石流被害"
+  }
+ ]
 }

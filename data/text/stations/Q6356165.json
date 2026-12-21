@@ -2,7 +2,7 @@
  "station_id": "Q6356165",
  "name_ja": "鎌手駅",
  "town": "Q753731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,5 +190,115 @@
  "kana": {
   "name_ja": "鎌手駅",
   "kana": "かまてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省による開設から国鉄分割民営化まで",
+   "en": "From Railway Ministry Opening to JNR Privatization",
+   "quotes": [
+    "1923年（大正12年）12月26日：鉄道省山陰本線三保三隅駅 - 石見益田駅（現・益田駅）間延伸時に開設。客貨取扱開始。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鎌手駅の所在地は、中世に益田氏の本拠であった益田市域にある。1955年には美濃郡鎌手村が編入された地域である。",
+   "en": null,
+   "quotes": [
+    "中世には益田氏の本拠であり、益田氏の名字は当地に由来する。",
+    "1955年（昭和30年）3月25日 - 美濃郡鎌手村・種村・二条村・真砂村・美濃村を編入。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鎌手駅",
+    110969850
+   ],
+   [
+    "益田市",
+    112224776
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "益田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%8A%E7%94%B0%E5%B8%82",
+    "revision": 112224776,
+    "revision_time": "2026-12-20T09:25:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%8A%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q753731",
+    "chars": 942
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "鎌手駅は島根県益田市にある、JR西日本山陰本線の駅である。駅の周辺には国道9号や山陰自動車道 鎌手インターチェンジがある。",
+     "quotes": [
+      "鎌手駅（かまてえき）は、島根県益田市西平原町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "国道9号",
+      "山陰自動車道 鎌手インターチェンジ"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "鎌手駅",
+     "en": "Kamate Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "鎌手",
+     "en": "Kamate"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "益田",
+     "en": "Masuda"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "益田市",
+     "en": "Masuda"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Kamate Station is located in the area of Masuda City, which was the base of the Masuda clan in the medieval period. The area was absorbed in 1955 from Kamate Village in Mino District."
+   }
+  ]
  }
 }

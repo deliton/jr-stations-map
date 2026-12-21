@@ -2,7 +2,7 @@
  "town_id": "Q653372",
  "name_ja": "東広島市",
  "name_en": "Higashihiroshima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -89,7 +89,9 @@
    "quotes": [
     "同古墳からは小型の鏡や鉄剣、人骨などが出土しており、1982年に国の史跡に指定され、史跡公園として復元整備されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "三ツ城古墳の史跡指定と整備",
+   "title_en": "Designation and Development of Ancient Burial Mound"
   },
   {
    "ja": "2018年の平成30年7月豪雨により死者・行方不明者21人が出た。",
@@ -97,9 +99,19 @@
    "quotes": [
     "2018年（平成30年）7月6日 - 平成30年7月豪雨により死者・行方不明者21人（災害関連死を含む）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "平成30年7月豪雨の被害"
+  }
+ ]
 }

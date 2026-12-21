@@ -2,7 +2,7 @@
  "station_id": "Q6417595",
  "name_ja": "北三条駅",
  "town": "Q817273",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,5 +276,99 @@
  "kana": {
   "name_ja": "北三条駅",
   "kana": "きたさんじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅前は三条城跡となっている",
+   "en": "Station front is the site of Sanjō Castle",
+   "quotes": [
+    "駅前は三条城跡となっており、現地には案内板が建つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅前は三条城跡であり、駅南側の地域は三条市の古くからの中心市街地である。",
+   "en": "The station front is the site of Sanjō Castle, and the area south of the station is the old central district of Sanjō-shi.",
+   "quotes": [
+    "駅前は三条城跡となっており、現地には案内板が建つ。",
+    "駅南側に300メートルほど離れた地域は三条市の古くからの中心市街地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "本寺小路",
+    "reading": null,
+    "term_en": "",
+    "ja": "三条別院の門前にある通りの呼び名であり、歓楽街の要素がある。",
+    "en": "The name of a street in front of the gate of a branch temple, with entertainment-district features.",
+    "quotes": [
+     "三条別院の門前は本寺小路と呼ばれ、歓楽街の要素がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1997,
+   "quote": "9月15日：弥彦線・燕三条 - 東三条間の高架化に伴い、3代目の駅舎に建て替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北三条駅",
+    108209652
+   ],
+   [
+    "三条市",
+    112207026
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三条市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E5%B8%82",
+    "revision": 112207026,
+    "revision_time": "2026-12-19T02:08:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 年表 / 江戸時代以前",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代（旧三条市）",
+     "歴史 / 年表 / 平成時代（新市）",
+     "歴史 / 年表 / 令和時代",
+     "経済 / 三条市における金物業の歴史"
+    ],
+    "qid": "Q817273",
+    "chars": 6197
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "北三条駅は、新潟県三条市元町にある東日本旅客鉄道（JR東日本）弥彦線の駅であり、高架駅である。",
+     "quotes": [
+      "北三条駅（きたさんじょうえき）は、新潟県三条市元町にある、東日本旅客鉄道（JR東日本）弥彦線の駅である。",
+      "北三条駅は高架駅となる。"
+     ]
+    }
+   }
+  ]
  }
 }

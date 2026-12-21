@@ -361,5 +361,104 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "五反田駅",
+  "kana": "ごたんだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "街が形成されつつあった五反田",
+   "en": "Gotanda Was Taking Shape as a Town",
+   "quotes": [
+    "近隣の下大崎の字で、街が形成されつつあった五反田（現在の品川区東五反田一・二丁目の一部）を駅名に採用した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "五反田駅は東京都品川区にあり、東日本旅客鉄道（JR東日本）・東急電鉄・東京都交通局（都営地下鉄）の駅である。",
+   "en": "Gotanda Station is in Shinagawa, Tokyo, and is a station of JR East, a private railway, and the Tokyo metropolitan subway.",
+   "quotes": [
+    "五反田駅（ごたんだえき）は、東京都品川区東五反田一丁目および同二丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京都交通局（都営地下鉄）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "一反",
+    "reading": null,
+    "term_en": "tan (unit of land area)",
+    "ja": "一反は約992 m2である。",
+    "en": "One tan is about 992 m2.",
+    "quotes": [
+     "なお、五反田とは「五反の田」を意味する（一反は約992 m2）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "品川宿",
+    "reading": null,
+    "term_en": "Shinagawa post town",
+    "ja": "東海道の江戸から数えて第一の宿場である。",
+    "en": "It was the first post station counting from Edo on the highway.",
+    "quotes": [
+     "五街道中で最も交通量が多い東海道の、江戸から数えて第一の宿場（品川宿）として発展していった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五反田駅",
+    112173139
+   ],
+   [
+    "品川区",
+    112100715
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "品川区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA",
+    "revision": 112100715,
+    "revision_time": "2026-12-10T17:36:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%93%81%E5%B7%9D%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q233495",
+    "chars": 1283
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "五反田は、街が形成されつつあった地域である。品川区は江戸時代、東海道の第一の宿場として発展した。",
+     "quotes": [
+      "近隣の下大崎の字で、街が形成されつつあった五反田（現在の品川区東五反田一・二丁目の一部）を駅名に採用した。",
+      "五街道中で最も交通量が多い東海道の、江戸から数えて第一の宿場（品川宿）として発展していった。"
+     ]
+    }
+   }
+  ]
+ }
 }

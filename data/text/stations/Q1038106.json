@@ -2,7 +2,7 @@
  "station_id": "Q1038106",
  "name_ja": "須磨駅",
  "town": "Q1155010",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -352,5 +352,100 @@
  "kana": {
   "name_ja": "須磨駅",
   "kana": "すまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "須磨の歴史と別荘地の開発",
+   "en": "Suma's History and the Development of Villas",
+   "quotes": [
+    "明治時代～大正時代 - 華族、財界人の別荘地として開発が進む。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "須磨は平安時代に流刑の地として知られた場所である。明治時代から大正時代にかけては華族や財界人の別荘地として開発が進んだ。",
+   "en": "Suma is known as a place of exile in the Heian period. From the Meiji period to the Taishō period, it was developed as a villa area for members of the peerage and business leaders.",
+   "quotes": [
+    "平安時代 - 平安京に住む人々のわび住まいの場所、もしくは流刑のうちで最も軽い場所、近流の場所として散見される。",
+    "明治時代～大正時代 - 華族、財界人の別荘地として開発が進む。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "須磨駅は兵庫県神戸市須磨区須磨浦通四丁目に所在する西日本旅客鉄道山陽本線の駅である。普通と電車線経由の快速列車が停車する。",
+   "en": "Suma Station is a station on the San’yō Main Line of JR West, located in Suma Ward, Kobe, Hyōgo Prefecture. Local trains and rapid trains that run via the electric line stop here.",
+   "quotes": [
+    "須磨駅（すまえき）は、兵庫県神戸市須磨区須磨浦通四丁目に所在する、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "普通と電車線経由の快速列車停車駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "須磨離宮公園",
+    "reading": null,
+    "term_en": "",
+    "ja": "天皇の宿泊を主目的として1914年に武庫離宮として建築された施設である。",
+    "en": "A facility built in 1914 as the Muko Detached Palace, mainly for the Emperor's overnight stays.",
+    "quotes": [
+     "1914年（大正3年） - 天皇の宿泊を主目的に武庫離宮（現在の須磨離宮公園）を建築。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須磨駅",
+    112010795
+   ],
+   [
+    "須磨区",
+    112229738
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須磨区",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E5%8C%BA",
+    "revision": 112229738,
+    "revision_time": "2026-12-20T16:57:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E7%A3%A8%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q1155010",
+    "chars": 1521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "飛松",
+     "text": "菅原道真が大宰府へ左遷される際に立ち寄った場所で、慕っていた松が京から飛んできたという伝説に由来する地名である。",
+     "quotes": [
+      "飛松",
+      "菅原道真が大宰府へ左遷されるとき、ここに立ち寄ったとき、京にいたとき慕っていた松が飛んできたという伝説から。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

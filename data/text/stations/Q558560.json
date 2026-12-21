@@ -2,7 +2,7 @@
  "station_id": "Q558560",
  "name_ja": "浜金谷駅",
  "town": "Q498023",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,80 @@
  "kana": {
   "name_ja": "浜金谷駅",
   "kana": "はまかなやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業と国鉄分割民営化",
+   "en": "Opening and JNR Privatization",
+   "quotes": [
+    "1916年（大正5年）10月11日：開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "浜金谷駅がある富津市は、律令制下では上総国天羽郡全域・周淮郡の一部に属する。戦国期には佐貫城を拠点とする真里谷武田氏や房総へ進出する安房里見氏が支配した。",
+   "en": null,
+   "quotes": [
+    "律令制下では上総国天羽郡全域・周淮郡の一部に属する。",
+    "戦国期には佐貫城を拠点とする真里谷武田氏や房総へ進出する安房里見氏が支配した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "浜金谷駅は富津市金谷にあり、東日本旅客鉄道（JR東日本）内房線の駅である。千葉県の最西端に位置する駅である。",
+   "en": "Hamakanaya Station is located in Kanaya, Futtsu, Chiba Prefecture, and is a station on the Uchibō Line operated by JR East. It is the westernmost station in Chiba Prefecture.",
+   "quotes": [
+    "浜金谷駅（はまかなやえき）は、千葉県富津市金谷にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "千葉県の最西端に位置する駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜金谷駅",
+    111926991
+   ],
+   [
+    "富津市",
+    111860984
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E6%B4%A5%E5%B8%82",
+    "revision": 111860984,
+    "revision_time": "2026-11-22T08:01:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q498023",
+    "chars": 1303
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Under the ritsuryō system, Futtsu, where Hamakanaya Station stands, lay within the whole of an old district of Kazusa Province and part of another district. In the Sengoku period, a branch of the Takeda clan based at a castle controlled it, and a clan from Awa that advanced into the Chiba area also held it."
+   }
+  ]
  }
 }

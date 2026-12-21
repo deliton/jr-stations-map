@@ -2,7 +2,7 @@
  "station_id": "Q898582",
  "name_ja": "阿漕駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -239,5 +239,100 @@
  "kana": {
   "name_ja": "阿漕駅",
   "kana": "あこぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "紡績工場があった比較的大きな貨物駅",
+   "en": "Relatively large freight station that once had a spinning mill",
+   "quotes": [
+    "以前は付近に紡績工場があり、比較的大きな貨物駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "阿漕駅の周辺は、以前は紡績工場があり、比較的大きな貨物駅であった場所である。",
+   "en": "The area around Akogi Station once had a spinning mill and was a relatively large freight station.",
+   "quotes": [
+    "以前は付近に紡績工場があり、比較的大きな貨物駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "阿漕駅は三重県津市にある、東海旅客鉄道（JR東海）紀勢本線の駅である。駅の南東のヤード跡には現在シーテック三重支社が建っている。",
+   "en": "Akogi Station is a station on the Kisei Main Line, operated by JR Central, in Tsu, Mie Prefecture. On the former yard site to the southeast of the station now stands the Mie branch office of a company.",
+   "quotes": [
+    "阿漕駅（あこぎえき）は、三重県津市大倉にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "駅の南東のヤード跡は現在シーテック三重支社が建っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "津",
+    "reading": null,
+    "term_en": "harbor",
+    "ja": "「津」は船舶の碇泊する所、ふなつき、港の意味である。",
+    "en": "This term means a place where ships anchor, a landing place for boats, or a harbor.",
+    "quotes": [
+     "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "あこぎ",
+    "reading": null,
+    "term_en": "greedy",
+    "ja": "「あこぎ」は強欲を意味する語である。",
+    "en": "Akogi is a word meaning greed or avarice.",
+    "quotes": [
+     "駅名の由来であり、強欲を意味する「あこぎ」の語源とも言われる阿漕浦は東へ1.2km程度。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）3月2日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿漕駅",
+    111852236
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": []
  }
 }

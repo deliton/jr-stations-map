@@ -2,7 +2,7 @@
  "station_id": "Q5355744",
  "name_ja": "井出駅",
  "town": "Q1204802",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -206,5 +206,96 @@
  "kana": {
   "name_ja": "井出駅",
   "kana": "いでえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富士身延鉄道の井出福士停留場に始まる駅",
+   "en": "Station that began as the Ide Fukushi stop of a former private railway",
+   "quotes": [
+    "3月26日：富士身延鉄道の井出福士停留場（いでふくしていりゅうじょう・旅客駅）が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "井出駅は南部町にあるJR東海身延線の駅である。駅前では列車の到着にあわせてタクシーが客待ちをすることも多い。",
+   "en": "Ide Station is a station on the Minobu Line of JR Central in Nanbu Town. Taxis often wait for passengers in front of the station when trains arrive.",
+   "quotes": [
+    "井出駅（いでえき）は、山梨県南巨摩郡南部町井出にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "小さな駅であるが、駅前には列車の到着にあわせてタクシーが客待ちをすることも多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "井出福士駅",
+    "reading": null,
+    "term_en": "Ide Fukushi Station",
+    "ja": "開業当初の当駅の名称で、井出と福士の両方から名前を取ったものである。",
+    "en": "The name this station had when it opened, taken from both Ide and Fukushi.",
+    "quotes": [
+     "また開業当初の当駅は井出と福士両方から名前を取って井出福士駅と名乗っていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1994,
+   "quote": "1994年（平成6年）3月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "井出駅",
+    111808005
+   ],
+   [
+    "南部町 (山梨県)",
+    112212533
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南部町 (山梨県)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%83%A8%E7%94%BA_%28%E5%B1%B1%E6%A2%A8%E7%9C%8C%29",
+    "revision": 112212533,
+    "revision_time": "2026-12-19T11:54:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E9%83%A8%E7%94%BA+%28%E5%B1%B1%E6%A2%A8%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代から南部氏統治時代",
+     "歴史 / 穴山・徳川氏統治時代",
+     "歴史 / 明治期から昭和の大合併まで",
+     "歴史 / （旧）南部町時代",
+     "歴史 / （旧）南部町時代 / 合併前後での違い",
+     "歴史 / （旧）南部町時代 / 南部町 (旧) の歴史"
+    ],
+    "qid": "Q1204802",
+    "chars": 2816
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、駅名の由来となった井出が小さな集落である一方、対岸の福士は大きな集落であった。福士は富沢町の中心部であった。",
+     "quotes": [
+      "この県道を600m程東に行くとやがて駅名にもなっている井出に至るが、井出は至って小さな集落である。",
+      "福士は大きな集落であり、2003年（平成15年）に南部町と合併して消滅した富沢町の中心部であった上、両町の合併によって新しく出来た南部町の役場もこの地に置かれている。"
+     ]
+    }
+   }
+  ]
  }
 }

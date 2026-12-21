@@ -2,7 +2,7 @@
  "station_id": "Q7082749",
  "name_ja": "奥内駅",
  "town": "Q146790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,107 @@
  "kana": {
   "name_ja": "奥内駅",
   "kana": "おくないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東津軽郡奥内村の駅としての歩み",
+   "en": "Okunai Village Station History",
+   "quotes": [
+    "日本国有鉄道（国鉄）の駅として東津軽郡奥内村に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "奥内駅は1951年に東津軽郡奥内村の駅として開業した。1955年に奥内村は青森市に編入された。",
+   "en": "Okunai Station opened in 1951 as a station in Okunai Village. In 1955, Okunai Village was incorporated into Aomori City.",
+   "quotes": [
+    "1951年（昭和26年）12月5日：日本国有鉄道（国鉄）の駅として東津軽郡奥内村に開業。",
+    "1955年（昭和30年）3月1日 - 新城村、奥内村、原別村を編入する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "JR東日本",
+    "reading": null,
+    "term_en": "JR East",
+    "ja": "JR東日本は東日本旅客鉄道の略称である。",
+    "en": "JR East is the short name for JR East.",
+    "quotes": [
+     "奥内駅（おくないえき）は、青森県青森市大字清水字浜元にある、東日本旅客鉄道（JR東日本）津軽線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）3月11日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奥内駅",
+    110664378
+   ],
+   [
+    "青森市",
+    112191527
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青森市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E5%B8%82",
+    "revision": 112191527,
+    "revision_time": "2026-12-17T19:57:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A3%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前近代",
+     "歴史 / 近現代",
+     "歴史 / 沿革",
+     "観光 / 歴史・遺跡・社寺・記念碑"
+    ],
+    "qid": "Q146790",
+    "chars": 5907
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "奥内駅は青森県青森市にあり、東日本旅客鉄道（JR東日本）の津軽線の駅である。駅の周辺には奥内郵便局や青森市立北小学校などがある。",
+     "quotes": [
+      "奥内駅（おくないえき）は、青森県青森市大字清水字浜元にある、東日本旅客鉄道（JR東日本）津軽線の駅である。",
+      "奥内郵便局",
+      "青森市立北小学校"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "日本国有鉄道（国鉄）の駅として東津軽郡奥内村に開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

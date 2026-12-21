@@ -2,7 +2,7 @@
  "station_id": "Q8081543",
  "name_ja": "大蛇駅",
  "town": "Q1349010",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,5 +135,74 @@
  "kana": {
   "name_ja": "大蛇駅",
   "kana": "おおじゃえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅周辺の小さな集落",
+   "en": "Small settlement around the station",
+   "quotes": [
+    "駅周辺には小さな集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "大蛇駅は青森県三戸郡階上町にあり、東日本旅客鉄道八戸線の駅である。駅周辺には小さな集落があり、茨島のトチノキは青森県天然記念物である。",
+   "en": "Ōja Station is in Hashikami, Aomori Prefecture, and is a station on the JR East Hachinohe Line. A small settlement lies around the station, and a horse chestnut tree in a nearby area is a natural monument of Aomori Prefecture.",
+   "quotes": [
+    "大蛇駅（おおじゃえき）は、青森県三戸郡階上町大字道仏字大蛇にある、東日本旅客鉄道（JR東日本）八戸線の駅。",
+    "駅周辺には小さな集落がある。茨島のトチノキは青森県天然記念物。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大蛇駅",
+    110779118
+   ],
+   [
+    "階上町",
+    112191633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "階上町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9A%8E%E4%B8%8A%E7%94%BA",
+    "revision": 112191633,
+    "revision_time": "2026-12-17T20:10:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9A%8E%E4%B8%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1349010",
+    "chars": 778
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある階上町は、中世以前からの古い歴史があることがうかがえる地域である。1664年に八戸藩の所領になった。",
+     "quotes": [
+      "中世以前からの古い歴史があることがうかがえる。",
+      "寛文4年（1664年）：八戸藩の所領になる。"
+     ]
+    }
+   }
+  ]
  }
 }

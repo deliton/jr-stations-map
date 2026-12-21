@@ -2,7 +2,7 @@
  "station_id": "Q5097535",
  "name_ja": "筑前植木駅",
  "town": "Q861296",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,5 +246,104 @@
  "kana": {
   "name_ja": "筑前植木駅",
   "kana": "ちくぜんうえきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は福岡県直方市にあり、JR九州筑豊本線（福北ゆたか線）の駅である。2015年3月14日から無人駅である。",
+   "en": "This station is in Nōgata-shi, Fukuoka Prefecture, and is a station on the JR Kyushu Chikuhō Main Line (Fukuhoku Yutaka Line). Since March 14, 2015, it has been an unstaffed station.",
+   "quotes": [
+    "筑前植木駅（ちくぜんうえきえき）は、福岡県直方市大字植木にある、九州旅客鉄道（JR九州）筑豊本線（福北ゆたか線）の駅である。",
+    "2015年（平成27年）3月14日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "皇方",
+    "reading": "のうがた",
+    "term_en": "Nōgata",
+    "ja": "皇方は、懐良親王が城を築いて少弐氏と戦ったため呼ばれるようになった地名である。",
+    "en": "The name of this place came about because a prince built a castle here and fought against a rival clan.",
+    "quotes": [
+     "懐良親王が城を築いて少弐氏と戦ったため“皇方（のうがた）”と呼ばれるようになったのが地名の起源と云う。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "筑前植木駅",
+    111761507
+   ],
+   [
+    "直方市",
+    112226172
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "直方市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%96%B9%E5%B8%82",
+    "revision": 112226172,
+    "revision_time": "2026-12-20T11:14:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%B4%E6%96%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 江戸時代",
+     "歴史 / 近現代",
+     "歴史 / 市域の変遷",
+     "歴史 / 歴代市長"
+    ],
+    "qid": "Q861296",
+    "chars": 1176
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石炭産業で栄えた直方市の歴史",
+     "quotes": [
+      "筑豊で石炭が見つかり、明治時代から昭和30年代までは石炭産業で栄え、筑豊地方の石炭の集積地と問屋的な機能の役割を果たすようになった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "植木は長崎街道の宿場町である木屋瀬宿に隣接する地域である。筑前植木駅は1893年に植木駅として開設された。",
+     "quotes": [
+      "筑豊興業鉄道が開設。",
+      "木屋瀬宿（北九州市八幡西区）に入る。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "木屋瀬宿",
+     "text": "木屋瀬宿は、駅前の県道を東へ進み中島橋を渡った先にある地域である。",
+     "quotes": [
+      "駅前から県道筑前植木停車場線を東側にまっすぐ進み、遠賀川上に架かる中島橋を渡ると木屋瀬宿（北九州市八幡西区）に入る。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

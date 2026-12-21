@@ -2,7 +2,7 @@
  "station_id": "Q871579",
  "name_ja": "大垣駅",
  "town": "Q384926",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -536,5 +536,110 @@
  "kana": {
   "name_ja": "大垣駅",
   "kana": "おおがきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江戸時代の大垣は大垣藩10万石の城下町として明治維新まで続いた。1884年5月25日に大垣駅が開業した。",
+   "en": "During the Edo period, Ōgaki was the castle town of a 100,000-koku domain until the Meiji Restoration. Ōgaki Station opened on May 25, 1884.",
+   "quotes": [
+    "大垣藩10万石の城下町として明治維新まで続いた。",
+    "1884年 (明治17年) 5月25日 - 大垣駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大垣駅は岐阜県大垣市にあり、JR東海、樽見鉄道、養老鉄道の駅である。JR東海の東海道本線、樽見鉄道の樽見線、養老鉄道の養老線が乗り入れている。",
+   "en": "Ōgaki Station is in Ōgaki-shi, Gifu Prefecture. It is served by JR Central and two local railway companies. The Tōkaidō Main Line of JR Central runs into the station, along with a local line of one of the railway companies and another local line.",
+   "quotes": [
+    "大垣駅（おおがきえき）は、岐阜県大垣市高屋町一丁目にある、東海旅客鉄道（JR東海）・樽見鉄道・養老鉄道の駅である。",
+    "JR東海の東海道本線、樽見鉄道の樽見線、養老鉄道の養老線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "赤坂支線",
+    "reading": null,
+    "term_en": "Mino-Akasaka branch line",
+    "ja": "東海道本線の美濃赤坂駅までの支線の通称である。",
+    "en": "Nickname for the branch line of the Tōkaidō Main Line that runs to Mino-Akasaka Station.",
+    "quotes": [
+     "JR東海道本線に関しては本線と美濃赤坂駅までの支線（通称：赤坂支線）、関ケ原駅までの支線（通称：新垂井線）との分岐駅となっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "新垂井線",
+    "reading": null,
+    "term_en": "New Tarui Line",
+    "ja": "東海道本線の関ケ原駅までの支線の通称である。",
+    "en": "Nickname for the branch line of the Tōkaidō Main Line that runs to Sekigahara Station.",
+    "quotes": [
+     "JR東海道本線に関しては本線と美濃赤坂駅までの支線（通称：赤坂支線）、関ケ原駅までの支線（通称：新垂井線）との分岐駅となっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大垣駅",
+    111545243
+   ],
+   [
+    "大垣市",
+    112198811
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大垣市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9E%A3%E5%B8%82",
+    "revision": 112198811,
+    "revision_time": "2026-12-18T09:13:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%9E%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q384926",
+    "chars": 3844
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大垣藩の城下町に開業した駅",
+     "quotes": [
+      "大垣藩10万石の城下町として明治維新まで続いた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2019,
+     "quote": "2019年（平成31年）4月25日：飲食店やコンビニ、ドラッグストアなどが入居する複合駅ビル「アスティ大垣」が開業。"
+    }
+   }
+  ]
  }
 }

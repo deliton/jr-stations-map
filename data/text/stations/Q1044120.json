@@ -2,7 +2,7 @@
  "station_id": "Q1044120",
  "name_ja": "園部駅",
  "town": "Q170421",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -389,5 +389,86 @@
  "kana": {
   "name_ja": "園部駅",
   "kana": "そのべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "園部藩・小出氏の城下町",
+   "en": null,
+   "quotes": [
+    "南丹市の中心部園部は明治維新まで園部藩・小出氏の城下町として発展し、以後幕末に至るまで小出氏がこの地を治めた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "園部は1619年に小出吉親が園部藩を立藩して以来、明治維新まで園部藩・小出氏の城下町として発展した。",
+   "en": "Sonobe developed as the castle town of the Sonobe Domain under the Koide family, from 1619, when a lord of the Koide family founded the domain, until the Meiji Restoration.",
+   "quotes": [
+    "元和5年（1619年）- 小出吉親が園部に封じられ、園部城を改築、園部藩を立藩した。",
+    "南丹市の中心部園部は明治維新まで園部藩・小出氏の城下町として発展し、以後幕末に至るまで小出氏がこの地を治めた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "園部駅は京都府南丹市園部町にあり、JR西日本山陰本線の駅である。現在は全列車が停車している。",
+   "en": "Sonobe Station is in Sonobe Town, Nantan, Kyoto Prefecture, and is a station on the San'in Main Line operated by JR West. All trains now stop at the station.",
+   "quotes": [
+    "京都府南丹市園部町小山東町溝辺にある、西日本旅客鉄道（JR西日本）山陰本線の駅。",
+    "以前は特急列車の多くが通過していたが、現在は全列車が停車している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）3月16日：橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "園部駅",
+    110988279
+   ],
+   [
+    "南丹市",
+    112203657
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南丹市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B8%B9%E5%B8%82",
+    "revision": 112203657,
+    "revision_time": "2026-12-18T16:27:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B8%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q170421",
+    "chars": 998
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Castle Town of the Sonobe Domain and the Koide Family"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q369597",
  "name_ja": "胡麻駅",
  "town": "Q170421",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -277,5 +277,94 @@
  "kana": {
   "name_ja": "胡麻駅",
   "kana": "ごまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "胡麻駅は1910年に、鉄道院京都線の園部駅－綾部駅間延伸時に開設された駅である。",
+   "en": "Goma Station opened in 1910, when the Sonobe Station to Ayabe Station section of a railway line was extended.",
+   "quotes": [
+    "1910年（明治43年）8月25日：鉄道院京都線園部駅 - 綾部駅間延伸時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "胡麻駅は京都府南丹市にあり、西日本旅客鉄道山陰本線の駅である。現在は普通列車のみ停車である。",
+   "en": "Goma Station is in Nantan, Kyoto Prefecture, and is a station on the San'in Main Line operated by JR West. Currently only local trains stop there.",
+   "quotes": [
+    "胡麻駅（ごまえき）は、京都府南丹市日吉町胡麻角上にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "そのため現在は普通列車のみ停車であるが、近傍の「かやぶき音楽堂」でのイベント開催日はごく一部が臨時停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "かやぶき音楽堂",
+    "reading": null,
+    "term_en": "",
+    "ja": "福井県大飯郡大飯町（現・おおい町）にある、善応寺の旧本堂を譲り受けて移築再建したものである。",
+    "en": "Located in what was the town of Ōi, now Ōi Town, Fukui Prefecture, this building was rebuilt by acquiring and relocating the former main hall of a temple.",
+    "quotes": [
+     "かやぶき音楽堂：福井県大飯郡大飯町（現・おおい町）にある、善応寺の旧本堂を譲り受けて移築再建したもの（2006年（平成18年）に国の登録有形文化財に登録された）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）3月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "胡麻駅",
+    111997412
+   ],
+   [
+    "南丹市",
+    112203657
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南丹市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B8%B9%E5%B8%82",
+    "revision": 112203657,
+    "revision_time": "2026-12-18T16:27:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B8%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q170421",
+    "chars": 998
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "胡麻駅の歴史",
+     "quotes": [
+      "胡麻駅（ごまえき）は、京都府南丹市日吉町胡麻角上にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

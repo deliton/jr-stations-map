@@ -2,7 +2,7 @@
  "station_id": "Q558883",
  "name_ja": "竹岡駅",
  "town": "Q498023",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,79 @@
  "kana": {
   "name_ja": "竹岡駅",
   "kana": "たけおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "竹岡村の村域に位置していたため竹岡駅と名付けられた",
+   "en": "Named after Takeoka Village",
+   "quotes": [
+    "開業当時、竹岡村の村域に位置していたため竹岡駅と名付けられたとされる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅は千葉県富津市萩生にあり、東日本旅客鉄道（JR東日本）内房線の駅である。2007年2月に駅舎が改築された。",
+   "en": "The station is in Futtsu, Chiba Prefecture, and is a station on the JR East Uchibō Line. The station building was rebuilt in February 2007.",
+   "quotes": [
+    "竹岡駅（たけおかえき）は、千葉県富津市萩生（はぎう）にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "2007年（平成19年）2月：駅舎を改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）2月：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竹岡駅",
+    109653556
+   ],
+   [
+    "富津市",
+    111860984
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E6%B4%A5%E5%B8%82",
+    "revision": 111860984,
+    "revision_time": "2026-11-22T08:01:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q498023",
+    "chars": 1303
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、開業当時は竹岡村の村域であった。富津市域は戦国期に真里谷武田氏や安房里見氏が支配した地域である。",
+     "quotes": [
+      "開業当時、竹岡村の村域に位置していたため竹岡駅と名付けられたとされる。",
+      "戦国期には佐貫城を拠点とする真里谷武田氏や房総へ進出する安房里見氏が支配した。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6357755",
  "name_ja": "上深川駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -282,5 +282,90 @@
  "kana": {
   "name_ja": "上深川駅",
   "kana": "かみふかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "上深川駅は広島市安佐北区上深川町にある、西日本旅客鉄道（JR西日本）芸備線の駅である。駅番号はJR-P08である。",
+   "en": "Kami-Fukawa Station is a station in Asakita Ward, Hiroshima, on the JR West Geibi Line. Its station number is JR-P08.",
+   "quotes": [
+    "上深川駅（かみふかわえき）は、広島県広島市安佐北区上深川町にある、西日本旅客鉄道（JR西日本）芸備線の駅である。駅番号はJR-P08。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上深川駅",
+    112096006
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "芸備鉄道開業と広島市の発展",
+     "quotes": [
+      "1929年（昭和4年）3月20日：芸備鉄道の上深川駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上深川駅の周辺は、古くは太田川デルタの開発が進んだ地域である。駅は1929年に芸備鉄道の駅として開業した。",
+     "quotes": [
+      "1929年（昭和4年）3月20日：芸備鉄道の上深川駅として開業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは、たたら製鉄のための砂鉄採取で行われた方法である。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

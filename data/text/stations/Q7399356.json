@@ -2,7 +2,7 @@
  "station_id": "Q7399356",
  "name_ja": "砂越駅",
  "town": "Q504690",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,55 @@
  "kana": {
   "name_ja": "砂越駅",
   "kana": "さごしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "砂越駅",
+    110578504
+   ],
+   [
+    "酒田市",
+    112196988
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E5%B8%82",
+    "revision": 112196988,
+    "revision_time": "2026-12-18T07:02:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q504690",
+    "chars": 1877
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "鉄道開通と港町の周辺",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

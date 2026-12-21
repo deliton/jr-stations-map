@@ -2,7 +2,7 @@
  "station_id": "Q3892966",
  "name_ja": "松倉駅",
  "town": "Q329790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -133,5 +133,88 @@
  "kana": {
   "name_ja": "松倉駅",
   "kana": "まつくらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松倉駅がある釜石市は、古くは三陸地方の小さな漁村であったが、明治政府により日本初の官営製鉄所が建設され、日本の近代製鉄発祥の地となった。",
+   "en": "Matsukura Station is in Kamaishi City, which was once a small fishing village in a coastal region, but the national government built Japan's first government-run steelworks there, and it became the birthplace of modern steelmaking in Japan.",
+   "quotes": [
+    "松倉駅（まつくらえき）は、岩手県釜石市甲子町（かっしちょう）松倉にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "古くは三陸地方の小さな漁村であったが、幕末に盛岡藩士の大島高任が日本初の商用高炉（後の世界遺産・橋野高炉跡）を成功させたのを嚆矢として、明治政府により日本初の官営製鉄所が建設され、日本の近代製鉄発祥の地となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "松倉駅は、岩手県釜石市にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+   "en": "Matsukura Station is a station on the Kamaishi Line in Kamaishi City, Iwate Prefecture, operated by JR East.",
+   "quotes": [
+    "松倉駅（まつくらえき）は、岩手県釜石市甲子町（かっしちょう）松倉にある、東日本旅客鉄道（JR東日本）釜石線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "釜石艦砲射撃",
+    "reading": null,
+    "term_en": "Kamaishi naval bombardment",
+    "ja": "太平洋戦争末期に2度の艦砲射撃で市街地と製鐵所が壊滅的な被害を受ける出来事である。",
+    "en": "An event at the end of the Pacific War in which two naval bombardments caused severe damage to the urban area and the steelworks.",
+    "quotes": [
+     "太平洋戦争末期に2度の艦砲射撃で市街地、製鐵所が壊滅的な被害を受ける（釜石艦砲射撃）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松倉駅",
+    108812174
+   ],
+   [
+    "釜石市",
+    112228919
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "釜石市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E5%B8%82",
+    "revision": 112228919,
+    "revision_time": "2026-12-20T15:14:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%9C%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q329790",
+    "chars": 2170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本の近代製鉄発祥の地・釜石",
+     "quotes": [
+      "日本の近代製鉄発祥の地となった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

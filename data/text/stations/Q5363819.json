@@ -2,7 +2,7 @@
  "station_id": "Q5363819",
  "name_ja": "石岡駅",
  "town": "Q819658",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -408,5 +408,116 @@
  "kana": {
   "name_ja": "石岡駅",
   "kana": "いしおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "常陸国府と鉄道の駅",
+   "en": "Hitachi Provincial Capital and the Station",
+   "quotes": [
+    "奈良時代 - 常陸国の国府が置かれる。",
+    "1895年（明治28年）11月4日：日本鉄道土浦線の駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "石岡は奈良時代に常陸国の国府が置かれた地である。1895年に日本鉄道土浦線の駅が開業し、石岡市の中心駅として発展した。",
+   "en": "Ishioka was the site of the provincial capital of Hitachi Province in the Nara period. In 1895, a station on Japan Railway's Tsuchiura Line opened, and it developed as the central station of Ishioka City.",
+   "quotes": [
+    "奈良時代 - 常陸国の国府が置かれる。",
+    "1895年（明治28年）11月4日：日本鉄道土浦線の駅として開業。",
+    "石岡市の中心部に位置する、同市の中心駅である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は2016年3月30日に完成した橋上駅舎である。常磐線の駅として、ときわ全列車と特急ひたちの一部が停車する。",
+   "en": "The current station building is an elevated station building completed on March 30, 2016. As a station on the Jōban Line, Ishioka Station is served by all trains of one named service and some limited express services.",
+   "quotes": [
+    "3月30日：橋上駅舎が完成。",
+    "上り（土浦・取手・上野方面）、下り（友部・水戸・勝田方面）と共に日中は概ね1時間に2本の普通列車と1本の特急列車が停車し、当駅を通る「ときわ」の全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鹿島鉄道線",
+    "reading": null,
+    "term_en": "Kashima Railway line",
+    "ja": "鹿島鉄道線は、石岡駅で接続していた鉄道路線で、2007年4月1日に廃止された。",
+    "en": "The line connected at Ishioka Station and was discontinued on April 1, 2007.",
+    "quotes": [
+     "かつては鹿島鉄道線との接続駅であった（後述）が、同線は2007年（平成19年）4月1日に廃止され、現在はJRの単独駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "府中城",
+    "reading": null,
+    "term_en": "Medieval castle",
+    "ja": "府中城は、1346年に大掾詮国により現在の石岡小学校周辺に築かれた城である。",
+    "en": "The castle was built in 1346 by a local lord near the present-day elementary school in Ishioka.",
+    "quotes": [
+     "1346年（正平元年）- 大掾詮国（馬場詮国）により、現在の石岡小学校周辺に府中城が築かれる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "石岡大火",
+    "reading": null,
+    "term_en": "Ishioka Great Fire",
+    "ja": "石岡大火は、1929年に石岡町の約4分の1の面積を焼失させた火災である。",
+    "en": "The fire burned about a quarter of the area of the former Ishioka Town in 1929.",
+    "quotes": [
+     "1929年（昭和4年）3月14日 - 石岡大火により、石岡町の約4分の1の面積を焼失する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2016,
+   "quote": "3月30日：橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石岡駅",
+    109015091
+   ],
+   [
+    "石岡市",
+    112044075
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B2%A1%E5%B8%82",
+    "revision": 112044075,
+    "revision_time": "2026-12-06T07:38:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 行政区域変遷",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q819658",
+    "chars": 1788
+   }
+  ],
+  "dropped": []
  }
 }

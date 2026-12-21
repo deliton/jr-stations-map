@@ -2,7 +2,7 @@
  "station_id": "Q8081812",
  "name_ja": "大山駅",
  "town": "Q19712",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -99,5 +99,73 @@
  "kana": {
   "name_ja": "大山駅",
   "kana": "おおやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄指宿線の駅として開設",
+   "en": "Opened as a JNR Ibusuki Line station",
+   "quotes": [
+    "1960年（昭和35年）3月22日：国鉄指宿線（現・指宿枕崎線）の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1889年に発足した山川村には大山村が含まれ、同村は1930年に町制施行し山川町となった。",
+   "en": "The village of Yamakawa, established in 1889, included Ōyama Village, which became Yamakawa Town in 1930 when it adopted town status.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行により、現在の市域にあたる以下の村が発足。",
+    "山川村 ← 福元村, 成川村, 大山村, 岡児ヶ水村",
+    "1930年（昭和5年）1月1日 - 山川村が町制施行、山川町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大山駅は鹿児島県指宿市にある、JR九州指宿枕崎線の駅である。駅名標は池田湖の大鰻と竹山、長崎鼻パーキングガーデンの動物があしらわれた独自デザインのものに更新されている。",
+   "en": "Ōyama Station is a JR Kyushu Ibusuki Makurazaki Line station in Ibusuki City, Kagoshima Prefecture. Its station sign has been updated to a unique design featuring the giant eel of Lake Ikeda, a nearby mountain's bamboo, and animals from a seaside park.",
+   "quotes": [
+    "大山駅（おおやまえき）は、鹿児島県指宿市山川大山にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "駅名標は以前のJR九州標準タイプのものから独自デザインのものに更新され、池田湖の大鰻と竹山、長崎鼻パーキングガーデンの動物があしらわれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大山駅 (鹿児島県)",
+    110277655
+   ],
+   [
+    "指宿市",
+    112228530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "指宿市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E5%AE%BF%E5%B8%82",
+    "revision": 112228530,
+    "revision_time": "2026-12-20T14:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%8C%87%E5%AE%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q19712",
+    "chars": 757
+   }
+  ],
+  "dropped": []
  }
 }

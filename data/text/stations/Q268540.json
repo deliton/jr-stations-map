@@ -2,7 +2,7 @@
  "station_id": "Q268540",
  "name_ja": "南浦和駅",
  "town": "Q134635",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -329,5 +329,112 @@
  "kana": {
   "name_ja": "南浦和駅",
   "kana": "みなみうらわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "南浦和駅は、1961年に国鉄の駅として開業した。駅周辺には予備校や学習塾が数多く立地しており、「予備校銀座」などと呼ばれる。",
+   "en": null,
+   "quotes": [
+    "1961年（昭和36年）7月1日：日本国有鉄道（国鉄）の駅として開業。当初より橋上駅として建設された。",
+    "また、東口・西口ともに東進ハイスクールや城南予備校などの予備校や明光義塾や臨海セミナーなどの学習塾が数多く立地するため、駅周辺は「予備校銀座」や「塾銀座」などと呼ばれる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南浦和駅は、埼玉県さいたま市南区にあるJR東日本の駅である。駅周辺には予備校や学習塾が数多く立地している。",
+   "en": null,
+   "quotes": [
+    "南浦和駅（みなみうらわえき）は、埼玉県さいたま市南区南浦和二丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "また、東口・西口ともに東進ハイスクールや城南予備校などの予備校や明光義塾や臨海セミナーなどの学習塾が数多く立地するため、駅周辺は「予備校銀座」や「塾銀座」などと呼ばれる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南浦和駅",
+    111879859
+   ],
+   [
+    "さいたま市",
+    112197044
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さいたま市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82",
+    "revision": 112197044,
+    "revision_time": "2026-12-18T07:08:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q134635",
+    "chars": 6079
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "予備校銀座と駅周辺の発展",
+     "quotes": [
+      "また、東口・西口ともに東進ハイスクールや城南予備校などの予備校や明光義塾や臨海セミナーなどの学習塾が数多く立地するため、駅周辺は「予備校銀座」や「塾銀座」などと呼ばれる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅",
+     "text": "橋上駅は、線路をまたぐ橋の上に改札や駅施設が置かれた駅である。",
+     "quotes": [
+      "1961年（昭和36年）7月1日：日本国有鉄道（国鉄）の駅として開業。当初より橋上駅として建設された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2017,
+     "quote": "2017年（平成29年）3月29日：改札階と東口を連絡するエレベーターが使用を開始し、バリアフリー化が完了。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Minami-Urawa Station prep school area",
+     "intro": "Minami-Urawa Station opened in 1961 as a JNR station. Many prep schools and cram schools are located around the station, and it is often called Prep School Row.",
+     "today": "Minami-Urawa Station is a JR East station in Minami Ward, Saitama, Saitama Prefecture. Many prep schools and cram schools are located around the station.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

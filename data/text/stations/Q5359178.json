@@ -2,7 +2,7 @@
  "station_id": "Q5359178",
  "name_ja": "向洋駅",
  "town": "Q1204737",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -255,7 +255,7 @@
  ],
  "about": {
   "ja": "向洋駅は、広島県府中町にある山陽本線の駅である。JR西日本中国交通サービスによる業務委託駅であり、マツダ本社の最寄り駅である。",
-  "en": null,
+  "en": "Mukainada Station is a station on the San’yō Main Line in Fuchū, Hiroshima Prefecture. It is operated under contract by a transport service company affiliated with JR West, and it is the nearest station to Mazda's head office.",
   "quotes": [
    "向洋駅（むかいなだえき）は、広島県安芸郡府中町青崎南にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
    "JR西日本中国交通サービスによる業務委託駅である。",
@@ -336,7 +336,7 @@
   {
    "year": 2023,
    "ja": "向洋駅は高架化工事に伴い、呉・西条・福山方面を仮線に切り替える。",
-   "en": null,
+   "en": "With the elevated track construction, Mukainada Station switches the services toward two other places and Fukuyama to a temporary line.",
    "quote": "4月17日：高架化工事に伴い、呉・西条・福山方面を仮線に切り替え。",
    "source": "S1"
   },
@@ -366,5 +366,90 @@
  "kana": {
   "name_ja": "向洋駅",
   "kana": "むかいなだえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "向洋駅は1920年に山陽本線の海田市駅と広島駅の間に新設開業した駅である。駅名は広島市南区の向洋地区に由来し、向洋地区は当駅の南に1kmほど離れている。",
+   "en": "Mukainada Station opened in 1920 as a new station between Kaitaichi Station and Hiroshima Station on the San’yō Main Line. Its name comes from the Mukainada district of Minami Ward, Hiroshima, which lies about 1 km south of the station.",
+   "quotes": [
+    "1920年（大正9年）8月1日：鉄道省山陽本線の海田市駅 - 広島駅間に新設開業。旅客・貨物の取扱を開始。",
+    "駅名の「向洋」は広島市南区の向洋地区に由来し、向洋地区は当駅の南に1kmほど離れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "向洋駅は広島県安芸郡府中町にあり、西日本旅客鉄道の山陽本線の駅である。運転系統上は呉線の列車も乗り入れる。駅の北口には北口改札があり、マツダ本社の最寄り駅として平日の朝夕ラッシュ時に大変混雑する。",
+   "en": "Mukainada Station is in Fuchū-chō, Hiroshima Prefecture, and is a station on the San’yō Main Line operated by JR West. Trains on the Kure Line also run into the station as part of its operations. The north exit has a north-side ticket gate, and the station becomes very crowded during the weekday morning and evening rush hours because it is the nearest station to the Mazda headquarters.",
+   "quotes": [
+    "向洋駅（むかいなだえき）は、広島県安芸郡府中町青崎南にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "運転系統上呉線の列車も乗り入れる。",
+    "マツダ本社の最寄り駅であることから、平日の朝夕ラッシュ時はマツダ社員等の人々で大変混雑する駅でもある。",
+    "2011年（平成23年）3月26日：駅北口に北口改札を開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "向洋駅",
+    111215248
+   ],
+   [
+    "府中町",
+    112225209
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "府中町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E7%94%BA",
+    "revision": 112225209,
+    "revision_time": "2026-12-20T09:57:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%9C%E4%B8%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204737",
+    "chars": 114
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と特定都区市内制度の駅",
+     "quotes": [
+      "1920年（大正9年）8月1日：鉄道省山陽本線の海田市駅 - 広島駅間に新設開業。旅客・貨物の取扱を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "特定都区市内",
+     "text": "特定都区市内制度は、JRの旅客営業規則で府中町が広島市内に含まれる制度である。",
+     "quotes": [
+      "当駅は広島市ではなく府中町に位置するが、府中町自体が広島市に囲まれているために、JRの旅客営業規則では特定都区市内の広島市内に含まれている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

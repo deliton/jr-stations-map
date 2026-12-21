@@ -2,7 +2,7 @@
  "station_id": "Q1130995",
  "name_ja": "桃谷駅",
  "town": "Q490592",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -409,5 +409,95 @@
  "kana": {
   "name_ja": "桃谷駅",
   "kana": "ももだにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "桃山駅から桃谷駅への改称",
+   "en": "Renaming of Momoyama Station to Momodani Station",
+   "quotes": [
+    "1905年（明治38年）3月1日：桃谷駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "桃谷駅は大阪市天王寺区にあり、JR西日本の大阪環状線の駅である。",
+   "en": "Momodani Station is in Tennōji Ward, Osaka, and is a station on JR West's Osaka Loop Line.",
+   "quotes": [
+    "桃谷駅（ももだにえき）は、大阪府大阪市天王寺区堂ケ芝一丁目にある、西日本旅客鉄道（JR西日本）大阪環状線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "夕陽丘",
+    "reading": null,
+    "term_en": "",
+    "ja": "夕陽丘は、藤原家隆が大阪湾に沈む夕陽の絶景を歌ったことに由来する地名である。",
+    "en": "The name is a place name that comes from a poem by a poet describing the sunset over Osaka Bay.",
+    "quotes": [
+     "夕陽丘の地名は、藤原家隆がこの地から見た大阪湾に沈む夕陽の絶景を歌ったことに由来する。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "つるのはし跡公園",
+    "reading": null,
+    "term_en": "Tsuru no hashi Site Park",
+    "ja": "つるのはし跡公園は、「鶴橋」の地名の由来となった「つるのはし」の跡地である。",
+    "en": "Tsuru no hashi Site Park is the former site of the Tsuru no hashi, which gave its name to the place Tsuruhashi.",
+    "quotes": [
+     "つるのはし跡公園 - 「鶴橋」の地名の由来となった「つるのはし」の跡地。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桃谷駅",
+    109071242
+   ],
+   [
+    "天王寺区",
+    112229649
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "天王寺区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%8C%BA",
+    "revision": 112229649,
+    "revision_time": "2026-12-20T16:45:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q490592",
+    "chars": 907
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "天王寺区は、江戸・明治にかけて早くから住宅地化が進み、現在でも比較的閑静な住宅街である。",
+     "quotes": [
+      "江戸・明治にかけて早くから住宅地化が進み、特に明治以降は多くの学校や病院が立地したため、現在でも比較的閑静な住宅街である。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q910599",
  "name_ja": "高麗川駅",
  "town": "Q905721",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -335,5 +335,83 @@
  "kana": {
   "name_ja": "高麗川駅",
   "kana": "こまがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "入間郡高麗川村に由来する駅名",
+   "en": "Station named after Komagawa village",
+   "quotes": [
+    "開業当時の当地は入間郡高麗川村で、駅名はこれに由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、716年に設置された武蔵国高麗郡高麗郷の地である。江戸時代には、高萩地区に日光脇往還の高萩宿が設けられた。",
+   "en": null,
+   "quotes": [
+    "716年に設置された武蔵国高麗郡高麗郷の地で、当時の高麗郡大領に任命された、朝鮮半島に存在し高句麗の王族の高麗若光を祭る高麗神社が鎮座する。",
+    "江戸時代には、高萩地区に日光脇往還の高萩宿が設けられた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅は、埼玉県日高市にある東日本旅客鉄道（JR東日本）の駅である。2024年12月8日から新駅舎の使用を開始している。",
+   "en": "The station is currently a JR East station in Hidaka, Saitama Prefecture. Since December 8, 2024, it has been using a new station building.",
+   "quotes": [
+    "高麗川駅（こまがわえき）は、埼玉県日高市大字原宿にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "2024年（令和6年）12月8日：新駅舎の使用を開始。同時に旧駅舎に使用を停止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2024,
+   "quote": "2024年（令和6年）12月8日：新駅舎の使用を開始。同時に旧駅舎に使用を停止。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高麗川駅",
+    111922160
+   ],
+   [
+    "日高市",
+    112043290
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日高市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E5%B8%82",
+    "revision": 112043290,
+    "revision_time": "2026-12-06T06:24:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E9%AB%98%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "著名な出身者 / 歴史的人物"
+    ],
+    "qid": "Q905721",
+    "chars": 680
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station was part of Komagō, a settlement in Musashi Province established in 716. In the Edo period, the Takahagi post town of the Nikkō side road was set up in the Takahagi area."
+   }
+  ]
  }
 }

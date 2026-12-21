@@ -2,7 +2,7 @@
  "station_id": "Q3324376",
  "name_ja": "箕島駅",
  "town": "Q657843",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -301,5 +301,88 @@
  "kana": {
   "name_ja": "箕島駅",
   "kana": "みのしまえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "箕島駅の周りは有田市の中心市街地である。有田みかんの産地でもある。",
+   "en": "Minoshima Station is in the city centre of Arida. It is also in the production area of Arida mikan.",
+   "quotes": [
+    "周辺は、有田市の中心市街地である。また、有田みかんの産地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "箕島駅は和歌山県有田市箕島にあるJR西日本紀勢本線の駅である。特急「くろしお」の一部が停車する。駅前から有田市デマンドバスが運行されている。",
+   "en": "Minoshima Station is a station on the JR West Kisei Main Line in Minoshima, Arida, Wakayama Prefecture. Some limited express Kuroshio services stop here. Arida demand buses run from in front of the station.",
+   "quotes": [
+    "和歌山県有田市箕島にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "有田市の代表駅で中心地の一角にあり、特急「くろしお」の一部が停車する（主に新大阪 - 白浜間を運転する停車型タイプ）。",
+    "駅前から有田市デマンドバスを運行している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "デマンドバス",
+    "reading": null,
+    "term_en": "demand bus",
+    "ja": "デマンドバスは、駅前から運行されている有田市のバスである。",
+    "en": "The demand bus is an Arida bus service that runs from in front of the station.",
+    "quotes": [
+     "駅前から有田市デマンドバスを運行している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "箕島駅",
+    109294911
+   ],
+   [
+    "有田市",
+    112204195
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "有田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%94%B0%E5%B8%82",
+    "revision": 112204195,
+    "revision_time": "2026-12-18T17:38:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%89%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q657843",
+    "chars": 811
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "紀勢本線の開業と有田市の発展",
+     "quotes": [
+      "1924年（大正13年）2月28日：紀勢西線の駅として開業。当初は終着駅であった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

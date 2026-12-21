@@ -2,7 +2,7 @@
  "station_id": "Q267770",
  "name_ja": "南流山駅",
  "town": "Q11408101",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,85 @@
  "kana": {
   "name_ja": "南流山駅",
   "kana": "みなみながれやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "区画整理で生まれた住宅街",
+   "en": "Residential Area Built Through Land Readjustment",
+   "quotes": [
+    "武蔵野線南流山駅開業による区画整理が1989年（平成元年）2月に完了した住宅街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "南流山駅の周辺は、武蔵野線南流山駅開業による区画整理が1989年（平成元年）2月に完了した住宅街である。",
+   "en": "The area around Minami-Nagareyama Station is a residential area where land readjustment, carried out with the opening of Minami-Nagareyama Station on the Musashino Line, was completed in February 1989.",
+   "quotes": [
+    "武蔵野線南流山駅開業による区画整理が1989年（平成元年）2月に完了した住宅街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南流山駅は、千葉県流山市南流山にある、東日本旅客鉄道（JR東日本）・首都圏新都市鉄道の駅である。駅周囲は平坦な土地である。",
+   "en": "Minami-Nagareyama Station is a station in Minaminagareyama, Nagareyama, Chiba Prefecture, operated by JR East and a second railway company. The land around the station is flat.",
+   "quotes": [
+    "南流山駅（みなみながれやまえき）は、千葉県流山市南流山にある、東日本旅客鉄道（JR東日本）・首都圏新都市鉄道の駅である。",
+    "駅周囲は平坦な土地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南流山駅",
+    111901435
+   ],
+   [
+    "南流山",
+    102869587
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南流山",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%B5%81%E5%B1%B1",
+    "revision": 102869587,
+    "revision_time": "2024-12-09T11:31:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E6%B5%81%E5%B1%B1&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q11408101",
+    "chars": 411
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "日本国有鉄道の略称である。",
+     "quotes": [
+      "日本国有鉄道（国鉄）武蔵野線の駅が開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

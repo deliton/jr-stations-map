@@ -2,7 +2,7 @@
  "station_id": "Q6417591",
  "name_ja": "北小谷駅",
  "town": "Q1204497",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,78 @@
  "kana": {
   "name_ja": "北小谷駅",
   "kana": "きたおたりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "北小谷駅の周辺は、千国街道の経由地にあたる地域である。1911年の稗田山崩れでは北小谷村中心部の来馬集落が埋まるなど、姫川流域全体に甚大な被害が及んだ。",
+   "en": "The area around Kita-Otari Station was once a stopover on an old highway route. In 1911 a landslide buried a hamlet at the centre of Kita-Otari Village, and severe damage spread across the whole Himekawa basin.",
+   "quotes": [
+    "信濃国と越後国を結ぶ千国街道の経由地となる。",
+    "1911年（明治44年）8月8日 - 浦川上流の稗田山北側斜面が崩壊。4日後の天然ダム決壊による土砂流出も合わせて、北小谷村中心部の来馬集落が埋まるなど、姫川流域全体に甚大な被害が及ぶ（稗田山崩れ）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北小谷駅は西日本旅客鉄道（JR西日本）大糸線の駅である。JR西日本の管理する駅では県内最北端である。",
+   "en": "Kita-Otari Station is a station on the Ōito Line operated by JR West. It is the northernmost station in the prefecture among those managed by JR West.",
+   "quotes": [
+    "西日本旅客鉄道（JR西日本）大糸線の駅である。",
+    "また、JR西日本の管理する駅では県内最北端。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北小谷駅",
+    111544652
+   ],
+   [
+    "小谷村",
+    112198751
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小谷村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E6%9D%91",
+    "revision": 112198751,
+    "revision_time": "2026-12-18T09:09:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E8%B0%B7%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204497",
+    "chars": 846
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "稗田山崩れと7.11水害の被害",
+     "quotes": [
+      "1911年（明治44年）8月8日 - 浦川上流の稗田山北側斜面が崩壊。4日後の天然ダム決壊による土砂流出も合わせて、北小谷村中心部の来馬集落が埋まるなど、姫川流域全体に甚大な被害が及ぶ（稗田山崩れ）。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

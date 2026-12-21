@@ -2,7 +2,7 @@
  "station_id": "Q5358724",
  "name_ja": "箕浦駅",
  "town": "Q861270",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,76 @@
  "kana": {
   "name_ja": "箕浦駅",
   "kana": "みのうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開設から無人駅化までの箕浦駅",
+   "en": "Minoura Station from Opening to Becoming Unstaffed",
+   "quotes": [
+    "1916年（大正5年）4月1日：鉄道院によって開設。",
+    "1971年（昭和46年）11月8日：荷物扱い廃止。無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "箕浦駅は観音寺市にあるJR四国予讃線の駅である。香川県内の鉄道駅として最西端かつ最南端に位置する。",
+   "en": "Minoura Station is a station on the Yosan Line of JR Shikoku in Kan'onji. It is the westernmost and southernmost railway station in Kagawa Prefecture.",
+   "quotes": [
+    "箕浦駅（みのうらえき）は、香川県観音寺市豊浜町箕浦にある四国旅客鉄道（JR四国）予讃線の駅。駅番号はY21。",
+    "香川県内の鉄道駅としては最西端かつ最南端に位置し、川之江駅との間で愛媛県との県境を跨ぐ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "箕浦駅",
+    110645430
+   ],
+   [
+    "観音寺市",
+    112225710
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "観音寺市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA%E5%B8%82",
+    "revision": 112225710,
+    "revision_time": "2026-12-20T10:37:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A6%B3%E9%9F%B3%E5%AF%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 旧観音寺市"
+    ],
+    "qid": "Q861270",
+    "chars": 1696
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "箕浦駅がある観音寺市では、本大町を除く市域のほとんどが豊田郡に属した地域である。",
+     "quotes": [
+      "三野郡本山郷に属した本大町（本大村（もとのおおむら）の一部）を除く市域のほとんどは、豊田郡（坂本郷、山本郷、紀伊郷、柞田郷、高屋郷、姫江郷、和田郷）に属した。"
+     ]
+    }
+   }
+  ]
  }
 }

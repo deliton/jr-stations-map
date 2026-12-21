@@ -2,7 +2,7 @@
  "town_id": "Q653478",
  "name_ja": "三島市",
  "name_en": "Mishima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -79,7 +79,9 @@
    "quotes": [
     "1685年（貞享2年）12月10日：丑年の大火。三島の宿場町が全焼し、三嶋大社も全焼。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "丑年の大火と三嶋大社の全焼",
+   "title_en": "Ox-year fire and shrine burnt down"
   },
   {
    "ja": "1854年の安政の大地震で街並みが壊滅し、三嶋大社が全損した。",
@@ -87,7 +89,9 @@
    "quotes": [
     "1854年（安政元年）11月4日-5日：安政の大地震。街並みが地震で壊滅して火災も発生。三嶋大社が全損。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "安政の大地震と三嶋大社の全損",
+   "title_en": "Great earthquake and shrine's total loss"
   },
   {
    "ja": "1958年の狩野川台風で伊豆半島に750mmの雨が降り、各地で土砂崩れや堤防決壊が発生した。",
@@ -95,7 +99,9 @@
    "quotes": [
     "1958年（昭和33年）9月26日：狩野川台風。伊豆半島に750mmの雨が降り、各地で土砂崩れ、堤防決壊や津波による大洪水が発生。死傷者1名。床上浸水161棟。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -111,5 +117,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1958年狩野川台風の大雨被害"
+  }
+ ]
 }

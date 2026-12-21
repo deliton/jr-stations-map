@@ -2,7 +2,7 @@
  "station_id": "Q6845701",
  "name_ja": "三加茂駅",
  "town": "Q1206006",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -123,5 +123,55 @@
  "kana": {
   "name_ja": "三加茂駅",
   "kana": "みかもえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三加茂駅",
+    110746355
+   ],
+   [
+    "東みよし町",
+    112225660
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東みよし町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%81%BF%E3%82%88%E3%81%97%E7%94%BA",
+    "revision": 112225660,
+    "revision_time": "2026-12-20T10:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E3%81%BF%E3%82%88%E3%81%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併に至る経緯",
+     "歴史 / 町名、字名の扱いの変更"
+    ],
+    "qid": "Q1206006",
+    "chars": 849
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "開業と国鉄分割民営化による駅の移り変わり",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

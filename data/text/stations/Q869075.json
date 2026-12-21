@@ -2,7 +2,7 @@
  "station_id": "Q869075",
  "name_ja": "谷山駅",
  "town": "Q11632807",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,82 @@
  "kana": {
   "name_ja": "谷山駅",
   "kana": "たにやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "住宅街の中を通る駅の高架化",
+   "en": "Station elevated through a residential area",
+   "quotes": [
+    "指宿枕崎線がその住宅街の中を通っているうえ、昔からの住宅街のために車道が狭く、渋滞が起こりやすい。",
+    "そのため谷山駅 - 慈眼寺駅間の高架を含めた再開発が検討された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は1930年に指宿線の駅として開設され、周辺は通勤、通学の需要が大きい住宅街である。",
+   "en": "The station opened in 1930 as a station on the Ibusuki Line, and the surrounding area is a residential district with strong commuter and student demand.",
+   "quotes": [
+    "1930年（昭和5年）12月7日：指宿線として西鹿児島（現・鹿児島中央）駅 - 五位野駅間が開業したのに伴い、鹿児島郡谷山町大字上福元に谷山駅として鉄道省が開設。",
+    "谷山は市内の中でも大きい住宅街で、谷山駅から五位野駅付近まで通勤、通学の需要が大きく、列車の本数が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "谷山駅は鹿児島市にあるJR九州指宿枕崎線の駅である。2016年3月26日に慈眼寺駅寄りへ移動し、高架駅での営業を開始した。",
+   "en": "Taniyama Station is a station in Kagoshima City on the Ibusuki Makurazaki Line operated by JR Kyushu. On March 26, 2016, it moved toward Jigenji Station and began operating as an elevated station.",
+   "quotes": [
+    "谷山駅（たにやまえき）は、鹿児島県鹿児島市谷山中央一丁目にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "2016年（平成28年）3月26日：慈眼寺駅寄りに100 m移動し、高架駅での営業を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "谷山駅 (鹿児島県)",
+    110338675
+   ],
+   [
+    "谷山中央",
+    108473745
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "谷山中央",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B0%B7%E5%B1%B1%E4%B8%AD%E5%A4%AE",
+    "revision": 108473745,
+    "revision_time": "2026-02-21T02:29:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B0%B7%E5%B1%B1%E4%B8%AD%E5%A4%AE&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11632807",
+    "chars": 547
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2016,
+     "quote": "2016年（平成28年）3月26日：慈眼寺駅寄りに100 m移動し、高架駅での営業を開始。"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q552825",
  "name_ja": "安房小湊駅",
  "town": "Q387211",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -265,5 +265,78 @@
  "kana": {
   "name_ja": "安房小湊駅",
   "kana": "あわこみなとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは旧安房郡小湊町の中心であり、小湊鉄道線が当駅付近まで延びる計画があったが実現しなかった。",
+   "en": "The area around the station is the center of the former town, and a plan to extend the local railway line to near this station existed but was never realized.",
+   "quotes": [
+    "旧安房郡小湊町の中心に位置し、日蓮宗の大本山・小湊山誕生寺の最寄り駅でもあることから観光需要もあり、特急「わかしお」以下の全列車が停車する。",
+    "なお、小湊鉄道の社名は当地に由来し、小湊鉄道線が当駅付近まで延びる計画であったが、昭和初期の金融恐慌で工事が中断し実現せず、1936年（昭和11年）10月28日に免許が取り消された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は東日本旅客鉄道（JR東日本）外房線の駅であり、特急「わかしお」以下の全列車が停車する。駅の周辺は鯛の浦や誕生寺など観光名所が集約し、お土産屋や宿泊施設が点在する。",
+   "en": "This station is on the Sotobō Line operated by JR East, and all trains stop here, including the Wakashio limited express and all other services. Around the station, sightseeing spots such as a nearby coastal bay and Tanjōji are concentrated, with souvenir shops and accommodation scattered throughout the area.",
+   "quotes": [
+    "安房小湊駅（あわこみなとえき）は、千葉県鴨川市内浦にある、東日本旅客鉄道（JR東日本）外房線の駅である。",
+    "旧安房郡小湊町の中心に位置し、日蓮宗の大本山・小湊山誕生寺の最寄り駅でもあることから観光需要もあり、特急「わかしお」以下の全列車が停車する。",
+    "周辺は鯛の浦や誕生寺、鴨川温泉郷（小湊温泉）など観光名所が集約しているため、お土産屋や宿泊施設が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安房小湊駅",
+    111926693
+   ],
+   [
+    "鴨川市",
+    111860872
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鴨川市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E5%B7%9D%E5%B8%82",
+    "revision": 111860872,
+    "revision_time": "2026-11-22T07:51:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B4%A8%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併の経緯"
+    ],
+    "qid": "Q387211",
+    "chars": 1393
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小湊鉄道計画と駅の開業",
+     "quotes": [
+      "1928年（昭和3年）12月8日：小湊鉄道小湊停車場の工事に着手（後に工事は中断）。",
+      "1929年（昭和4年）4月15日：国鉄の駅が開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

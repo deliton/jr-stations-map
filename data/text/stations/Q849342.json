@@ -2,7 +2,7 @@
  "station_id": "Q849342",
  "name_ja": "西大宮駅",
  "town": "Q134635",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,105 @@
  "kana": {
   "name_ja": "西大宮駅",
   "kana": "にしおおみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西大宮駅の周辺は、埼玉栄高校の生徒が指扇駅から徒歩で通学するなど、地元住民が新駅設置を要望してきた地域である。",
+   "en": "The area around Nishi-Ōmiya Station is one where local residents have long asked for a new station. For example, students of a local high school walk to school from Sashiogi Station.",
+   "quotes": [
+    "日進駅と指扇駅の間は4キロメートルと長く、地元住民は昭和40年代から旧大宮市に新駅設置の要望を出していた。",
+    "当時、地域には埼玉栄高校が開校し、生徒の多くが直線距離で1.5キロメートルある指扇駅から徒歩で通学しており、踏切と県道をわたって住宅地の狭い道を通るため、学校職員による立番指導が行われていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西大宮駅は、埼玉県さいたま市西区にある東日本旅客鉄道川越線の駅である。駅北側は町名が「西大宮」に変更され、南側では指扇土地区画整理事業が進行中である。",
+   "en": "Nishi-Ōmiya Station is a station on the Kawagoe Line operated by JR East, in Nishi Ward, Saitama, Saitama Prefecture. On the north side, the district name has been changed to Nishi-Ōmiya, and on the south side a land readjustment project is under way.",
+   "quotes": [
+    "西大宮駅（にしおおみやえき）は、埼玉県さいたま市西区西大宮一丁目にある、東日本旅客鉄道（JR東日本）川越線の駅。",
+    "当駅北側では、UR都市機構による土地区画整理事業「大宮西部特定土地区画整理事業」（Liv-Field 西大宮、2017年〈平成29年〉度完了）が行われ、町名が「西大宮」に変更された。南側ではさいたま市による「指扇土地区画整理事業」（2030年〈令和12年〉度完成予定）が進行中である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "換地処分",
+    "reading": null,
+    "term_en": "land replotting",
+    "ja": "換地処分は、区画整理の後に土地の所在地を新しく定めることである。",
+    "en": "Land replotting is the setting of new locations for land after a land readjustment project is completed.",
+    "quotes": [
+     "大宮西部特定土地区画整理事業の換地処分が前日に行われたことに伴い、町名地番変更が行われ、所在地の町名が「西大宮」になる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西大宮駅",
+    107190093
+   ],
+   [
+    "さいたま市",
+    112197044
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さいたま市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82",
+    "revision": 112197044,
+    "revision_time": "2026-12-18T07:08:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q134635",
+    "chars": 6079
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大宮台地と見沼田んぼの歴史",
+     "quotes": [
+      "日進駅と指扇駅の間は4キロメートルと長く、地元住民は昭和40年代から旧大宮市に新駅設置の要望を出していた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "立番指導",
+     "text": "立番指導は、学校職員が生徒の通学路で行う見守りのことである。",
+     "quotes": [
+      "学校職員による立番指導が行われていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

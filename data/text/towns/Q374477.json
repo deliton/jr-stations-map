@@ -2,7 +2,7 @@
  "town_id": "Q374477",
  "name_ja": "足利市",
  "name_en": "Ashikaga",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,7 +187,9 @@
     "1947年（昭和22年）9月16日、カスリーン台風による豪雨で渡良瀬川が氾濫。",
     "市内一万戸の内九千戸が水没したほか、後に編入する周辺市町村（後述）も多くの浸水被害を出した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "カスリーン台風による水没",
+   "title_en": "Flooding from Typhoon Kathleen"
   },
   {
    "ja": "鎌倉時代に足利尊氏が後醍醐天皇の討幕運動に参加し、室町時代には足利将軍家となった。",
@@ -195,7 +197,9 @@
    "quotes": [
     "鎌倉時代足利尊氏は後醍醐天皇の討幕運動に参加し、室町時代には足利将軍家となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "足利義康の時代から絹の産地として有り、近世近代には織物業が発達した。",
@@ -203,7 +207,9 @@
    "quotes": [
     "足利義康の時代から絹の産地として有り、近世近代において織物業が発達した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "足利義康と絹織物の産地",
+   "title_en": "Ashikaga and the silk textile region"
   }
  ],
  "dropped": [
@@ -219,5 +225,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "足利尊氏と室町幕府の成立"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q899365",
  "name_ja": "有壁駅",
  "town": "Q469189",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,80 @@
  "kana": {
   "name_ja": "有壁駅",
   "kana": "ありかべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧奥州道中の宿場町",
+   "en": null,
+   "quotes": [
+    "有壁は旧奥州道中の宿場町だったが、現在は往時の賑わいはない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "有壁は旧奥州道中の宿場町である。現在は往時の賑わいはないが、延享年間の建築である旧有壁宿本陣の建物等から偲ぶことはできる。",
+   "en": "Arikabe is a post town on an old highway. Today it no longer has its former bustle, but the buildings of the former Arikabe main inn, built in the 1740s, still give a sense of that time.",
+   "quotes": [
+    "有壁は旧奥州道中の宿場町だったが、現在は往時の賑わいはない。",
+    "しかし、延享年間の建築である旧有壁宿本陣の建物等から偲ぶことはできる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "有壁駅は宮城県栗原市にある、JR東日本東北本線の駅である。駅は旧街道から川を渡った対岸にある。",
+   "en": "Arikabe Station is a JR East station on the Tōhoku Main Line in Kurihara, Miyagi Prefecture. The station lies on the far side of a river from the old road.",
+   "quotes": [
+    "有壁駅（ありかべえき）は、宮城県栗原市金成有壁（かんなりありかべ）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "駅は旧街道から川を渡った対岸にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有壁駅",
+    110556500
+   ],
+   [
+    "栗原市",
+    112192282
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栗原市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E5%8E%9F%E5%B8%82",
+    "revision": 112192282,
+    "revision_time": "2026-12-17T22:13:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%97%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表 / 近世以前",
+     "歴史 / 年表 / 近代以降",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q469189",
+    "chars": 3028
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Post Town on an Old Highway"
+   }
+  ]
  }
 }

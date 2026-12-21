@@ -2,7 +2,7 @@
  "station_id": "Q11459485",
  "name_ja": "小城駅",
  "town": "Q877227",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -278,5 +278,75 @@
  "kana": {
   "name_ja": "小城駅",
   "kana": "おぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開通当初の駅舎が残る",
+   "en": "Original station building remains",
+   "quotes": [
+    "駅舎は開通当初のものが残されており"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "小城駅は、九州鉄道が唐津線を開通させた1903年に開設された駅である。",
+   "en": "Ogi Station is a station that opened in 1903, when the Kyushu Railway opened the Karatsu Line.",
+   "quotes": [
+    "九州鉄道が1903年（明治36年）12月14日に唐津線を開通させた際に開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小城駅は佐賀県小城市にあり、JR九州唐津線の駅である。2026年4月30日始発から駅舎外に設けた仮通路を使うことになり、駅舎への立ち入りはできなくなった。",
+   "en": "Ogi Station is in Ogi, Saga Prefecture, and is a station on the JR Kyushu Karatsu Line. From the first train on April 30, 2026, passengers must use a temporary passage set up outside the station building, and entry to the station building is no longer possible.",
+   "quotes": [
+    "小城駅（おぎえき）は、佐賀県小城市三日月町久米にある、九州旅客鉄道（JR九州）唐津線の駅である。",
+    "このため2026年（令和8年）4月30日始発から、駅舎外に設けた仮通路を使うことになり、駅舎への立ち入りはできなくなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）5月30日：駅舎改築工事完了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小城駅",
+    111371268
+   ],
+   [
+    "小城市",
+    112227777
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%9F%8E%E5%B8%82",
+    "revision": 112227777,
+    "revision_time": "2026-12-20T13:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q877227",
+    "chars": 359
+   }
+  ],
+  "dropped": []
  }
 }

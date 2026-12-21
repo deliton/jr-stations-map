@@ -2,7 +2,7 @@
  "station_id": "Q5003445",
  "name_ja": "豊前善光寺駅",
  "town": "Q114147",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -345,5 +345,100 @@
  "kana": {
   "name_ja": "豊前善光寺駅",
   "kana": "ぶぜんぜんこうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "四日市駅から豊前善光寺駅への改称",
+   "en": "Yokkaichi Station renamed Buzen-Zenkōji Station",
+   "quotes": [
+    "1897年（明治30年）9月25日：初代豊州鉄道の行橋駅 - 柳ケ浦駅間が開通し、四日市駅として開業。",
+    "1924年（大正13年）2月1日：日出生鉄道四日市駅を豊前善光寺駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代の四日市地区には天領日田の代官所（四日市陣屋）が置かれた。東西本願寺の別院も置かれ、一時は「九州御坊」として九州全体を管轄していた。",
+   "en": null,
+   "quotes": [
+    "特に四日市地区には天領日田の代官所（四日市陣屋）が置かれた他、東西本願寺の別院（真宗大谷派四日市別院〈東別院〉・本願寺四日市別院〈西別院〉）が置かれ、一時は「九州御坊」として九州全体を管轄していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大分県宇佐市にある九州旅客鉄道日豊本線の駅である。2016年3月26日から無人駅となっている。",
+   "en": "It is a station on the Nippō Main Line of JR Kyushu, in Usa, Ōita Prefecture. It has been an unstaffed station since March 26, 2016.",
+   "quotes": [
+    "豊前善光寺駅（ぶぜんぜんこうじえき）は、大分県宇佐市大字東高家にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2016年（平成28年）3月26日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊前善光寺駅",
+    111481042
+   ],
+   [
+    "宇佐市",
+    112228358
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇佐市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%BD%90%E5%B8%82",
+    "revision": 112228358,
+    "revision_time": "2026-12-20T14:24:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E4%BD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q114147",
+    "chars": 2610
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "御許騒動",
+     "text": "佐田らが御許山に立て籠もった後、長州藩兵に急襲され鎮圧された事件である。",
+     "quotes": [
+      "佐田らは四日市陣屋から大砲などを強奪したあと御許山に立て籠もり、長州藩との連携を模索したが、逆にこれを迷惑がった長州藩兵によって急襲・鎮圧された（御許騒動）。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2006,
+     "quote": "2006年（平成18年） 3月19日：3代目駅本屋完工。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "In the Edo period, the Yokkaichi area housed a magistrate's office of the Hita tenryō (Yokkaichi magistrate's office). Branch temples of the Nishi and Higashi Hongan-ji were also located there, and for a time they had jurisdiction over all of Kyushu as the Gobō of Kyushu."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q899520",
  "name_ja": "伊予中山駅",
  "town": "Q838678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -100,5 +100,88 @@
  "kana": {
   "name_ja": "伊予中山駅",
   "kana": "いよなかやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "特急停車駅として開業した山間の駅",
+   "en": "Mountain station that opened as an express stop",
+   "quotes": [
+    "駅開業時は特急停車駅となっていたが、駅が市街地から大きく離れた山間に位置しており利用客が少なかったこともあり、現在当駅に停車する特急列車は上下合わせて7本のみとなっている（松山駅まで約20分）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある伊予市中山町は、旧伊予郡中山町である。2005年に伊予郡中山町は双海町と新設合併し、改めて伊予市が発足した。",
+   "en": "The station's town, Nakayama in Iyo City, was formerly the town of Nakayama. In 2005, the former Nakayama Town merged with a neighboring town to form Iyo City anew.",
+   "quotes": [
+    "伊予市中山町（旧伊予郡中山町）の市街地北端に当たる。",
+    "2005年（平成17年）4月1日 - 伊予郡中山町・双海町と新設合併し、改めて伊予市が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊予中山駅は愛媛県伊予市中山町にあるJR四国予讃線の駅である。現在、当駅に停車する特急列車は上下合わせて7本のみである。",
+   "en": "Iyo-Nakayama Station is a station on the JR Shikoku Yosan Line in Nakayama, Iyo, Ehime Prefecture. Currently, only 7 express trains in total, up and down combined, stop at this station.",
+   "quotes": [
+    "伊予中山駅（いよなかやまえき）は、愛媛県伊予市中山町中山にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "現在当駅に停車する特急列車は上下合わせて7本のみとなっている（松山駅まで約20分）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御替地",
+    "reading": null,
+    "term_en": "substitute territory",
+    "ja": "大洲藩主の願いにより松山藩との領地の入れ替えの対象となった地域を、郡中地方が御替地と呼ばれた。",
+    "en": "At the request of a domain lord, areas exchanged with the Matsuyama domain were called substitute territories, and a local region was one of them.",
+    "quotes": [
+     "大洲藩主・加藤氏の願いにより、松山藩の伊豫・浮穴郡の37か村と、大洲藩領地の桑村、風早郡の57か村が対象となった。このため郡中地方は御替地と呼ばれるようになった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予中山駅",
+    110795025
+   ],
+   [
+    "伊予市",
+    112225855
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊予市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%B8%82",
+    "revision": 112225855,
+    "revision_time": "2026-12-20T10:48:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%BA%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q838678",
+    "chars": 1346
+   }
+  ],
+  "dropped": []
  }
 }

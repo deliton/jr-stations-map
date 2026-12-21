@@ -2,7 +2,7 @@
  "station_id": "Q5360300",
  "name_ja": "今津駅",
  "town": "Q861221",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -238,5 +238,82 @@
  "kana": {
   "name_ja": "今津駅",
   "kana": "いまづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "豊州鉄道の設置と駅舎の改築",
+   "en": "Railway Company Founded and Station Building Rebuilt",
+   "quotes": [
+    "1897年（明治30年）9月25日：初代豊州鉄道が設置。",
+    "1937年（昭和12年）：現駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "今津駅は中津市にある、九州旅客鉄道（JR九州）日豊本線の駅である。駅舎は1937年に改築された現駅舎であり、周辺は中津市郊外の住宅地である。",
+   "en": "Imazu Station is a station in Nakatsu, on the Nippō Main Line operated by JR Kyushu. The station building is the current one, rebuilt in 1937, and the surroundings are a residential area on the outskirts of Nakatsu.",
+   "quotes": [
+    "今津駅（いまづえき）は、大分県中津市大字今津字古屋にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "1937年（昭和12年）：現駅舎に改築。",
+    "中津市郊外の住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1937,
+   "quote": "1937年（昭和12年）：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "今津駅 (大分県)",
+    110395124
+   ],
+   [
+    "中津市",
+    112228324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中津市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E5%B8%82",
+    "revision": 112228324,
+    "revision_time": "2026-12-20T14:21:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q861221",
+    "chars": 1836
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "今津駅は1897年に初代豊州鉄道が設置した駅であり、その周辺は1955年に中津市へ編入された今津町の地域である。",
+     "quotes": [
+      "1897年（明治30年）9月25日：初代豊州鉄道が設置。",
+      "1955年（昭和30年）2月1日 - 今津町を編入。"
+     ]
+    }
+   }
+  ]
  }
 }

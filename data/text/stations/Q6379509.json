@@ -2,7 +2,7 @@
  "station_id": "Q6379509",
  "name_ja": "河原駅",
  "town": "Q1156136",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,76 @@
  "kana": {
   "name_ja": "河原駅",
   "kana": "かわはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "河原駅は鳥取県八頭町にあり、西日本旅客鉄道（JR西日本）因美線の駅である。",
+   "en": "Kawahara Station is in Yazu, Tottori Prefecture, and is a station on the Inbi Line of JR West.",
+   "quotes": [
+    "河原駅（かわはらえき）は、鳥取県八頭郡八頭町国中字萩原にある西日本旅客鉄道（JR西日本）因美線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "河原駅",
+    111002061
+   ],
+   [
+    "八頭町",
+    112204353
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八頭町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%A0%AD%E7%94%BA",
+    "revision": 112204353,
+    "revision_time": "2026-12-18T17:55:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E9%A0%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史・伝承"
+    ],
+    "qid": "Q1156136",
+    "chars": 287
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "因美線の駅としての歩み",
+     "quotes": [
+      "1919年（大正8年）12月20日：鉄道院因美軽便線（現・因美線）鳥取 - 用瀬間開通時に開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "河原駅の周辺は、因幡の白兎伝説や安徳天皇が生き延びたという伝承が残る八頭町にある。",
+     "quotes": [
+      "大国主と天照大神を案内した因幡の白兎伝説　因幡は天照大神の伝承・神蹟が全国一、色濃く残る。",
+      "安徳天皇が壇ノ浦の合戦後も生き延びていたという伝承がある。"
+     ]
+    }
+   }
+  ]
  }
 }

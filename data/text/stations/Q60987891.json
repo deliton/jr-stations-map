@@ -2,7 +2,7 @@
  "station_id": "Q60987891",
  "name_ja": "南伊予駅",
  "town": "Q838678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -120,5 +120,122 @@
  "kana": {
   "name_ja": "南伊予駅",
   "kana": "みなみいよえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "南伊予駅は愛媛県伊予市にあるJR四国予讃線の駅である。松山貨物駅が隣接しており、JR四国の中で一番新しい駅である。",
+   "en": "Minami-Iyo Station is a station on the Yosan Line of JR Shikoku in Iyo, Ehime Prefecture. It is next to a freight station in Matsuyama, and it is the newest station in JR Shikoku.",
+   "quotes": [
+    "南伊予駅（みなみいよえき）は、愛媛県伊予市上三谷にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "松山貨物駅が隣接している。 JR四国の中で一番新しい駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "南伊予村",
+    "reading": null,
+    "term_en": "",
+    "ja": "南伊予村は、南伊予駅の駅名の由来となった、1954年まで当地に存在していた村である。",
+    "en": "A former village that gave Minami-Iyo Station its name, which existed on this site until 1954.",
+    "quotes": [
+     "駅名は地元住民の要望によるもので、1954年（昭和29年）まで当地に存在していた南伊予村に由来する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "郡中",
+    "reading": null,
+    "term_en": "",
+    "ja": "郡中は、1817年に大洲藩の布達により御替地から改称された地名である。",
+    "en": "A place name adopted in 1817 by a notice from the domain government, replacing an earlier name for substitute land.",
+    "quotes": [
+     "1817年（文化13年）- 大洲藩の布達により御替地から郡中に改称。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南伊予駅",
+    110979261
+   ],
+   [
+    "伊予市",
+    112225855
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊予市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%B8%82",
+    "revision": 112225855,
+    "revision_time": "2026-12-20T10:48:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%BA%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q838678",
+    "chars": 1346
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南伊予村に由来する駅名と駅周辺の歴史",
+     "quotes": [
+      "駅名は地元住民の要望によるもので、1954年（昭和29年）まで当地に存在していた南伊予村に由来する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南伊予駅の周辺は、1634年に大洲藩領となり、1635年に御替地と呼ばれるようになった地域である。",
+     "quotes": [
+      "1634年（寛永10年）- 大洲藩領となる。",
+      "1635年（寛永11年）- 松山藩領に編入された風早郡・桑村郡の御替地として伊予郡、浮穴郡を大洲藩領に編入。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "御替地",
+     "text": "御替地は、大洲藩領となった郡中地方が、松山藩の村と大洲藩領の村の交換により呼ばれるようになった地域の名称である。",
+     "quotes": [
+      "大洲藩主・加藤氏の願いにより、松山藩の伊豫・浮穴郡の37か村と、大洲藩領地の桑村、風早郡の57か村が対象となった。このため郡中地方は御替地と呼ばれるようになった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote too short",
+    "item": {
+     "year": 2020,
+     "quote": ""
+    }
+   }
+  ]
  }
 }

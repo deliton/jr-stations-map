@@ -2,7 +2,7 @@
  "station_id": "Q7034494",
  "name_ja": "新鶴駅",
  "town": "Q1205357",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,85 @@
  "kana": {
   "name_ja": "新鶴駅",
   "kana": "にいつるえき"
+ },
+ "story": {
+  "title": {
+   "ja": "一般駅として開業、JR東日本の駅へ",
+   "en": "Opened as an ordinary station, now a JR East station",
+   "quotes": [
+    "1926年（大正15年）10月15日：一般駅として開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新鶴駅が置かれた会津美里町は、2005年10月1日に大沼郡の会津高田町・会津本郷町・新鶴村が合併して発足した町である。",
+   "en": "Aizumisato, where Niitsuru Station is located, was formed on October 1, 2005, when the towns of Aizu-Takada and Aizu-Hongō and Niitsuru Village merged.",
+   "quotes": [
+    "新鶴駅（にいつるえき）は、福島県大沼郡会津美里町立石田（たちいしだ）字下石田甲にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "2005年（平成17年）10月1日 - 大沼郡会津高田町・会津本郷町・新鶴村が合併して会津美里町が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新鶴駅は福島県大沼郡会津美里町にあり、東日本旅客鉄道（JR東日本）只見線の駅である。",
+   "en": "Niitsuru Station is in Aizumisato, Fukushima Prefecture, and is a station on the Tadami Line operated by JR East.",
+   "quotes": [
+    "新鶴駅（にいつるえき）は、福島県大沼郡会津美里町立石田（たちいしだ）字下石田甲にある、東日本旅客鉄道（JR東日本）只見線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人化",
+    "reading": null,
+    "term_en": "Unmanned operation",
+    "ja": "無人化は、隣にある農協GSで乗車券を販売していた状態である。",
+    "en": "Unmanned operation means that tickets were sold at the agricultural cooperative GS next door.",
+    "quotes": [
+     "11月7日：無人化（隣にある農協GSで乗車券を販売していた）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新鶴駅",
+    111316565
+   ],
+   [
+    "会津美里町",
+    112197379
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津美里町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E7%BE%8E%E9%87%8C%E7%94%BA",
+    "revision": 112197379,
+    "revision_time": "2026-12-18T07:36:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E7%BE%8E%E9%87%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205357",
+    "chars": 111
+   }
+  ],
+  "dropped": []
  }
 }

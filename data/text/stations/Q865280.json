@@ -2,7 +2,7 @@
  "station_id": "Q865280",
  "name_ja": "国府津駅",
  "town": "Q267258",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -320,7 +320,7 @@
   {
    "year": 2012,
    "ja": "東海道線東京方面から御殿場線へ直通する列車が廃止される。",
-   "en": null,
+   "en": "Trains running directly from the Tokaido Line toward Tokyo onto the Gotemba Line are discontinued.",
    "quote": "2012年（平成24年）3月16日：東海道線東京方面から当駅をまたいで御殿場線へ直通する列車が廃止。",
    "source": "S1"
   },
@@ -352,5 +352,89 @@
  "kana": {
   "name_ja": "国府津駅",
   "kana": "こうづえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "機関車の基地として重要な役割を担った駅",
+   "en": "A station that played an important role as a base for locomotives",
+   "quotes": [
+    "当駅は機関車の基地として重要な役割を有することとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "国府津駅は1887年に開業した。御殿場回りの急勾配を越えるため機関車を連結する基地となり、熱海経由の東海道本線になると機関車連結の役割を終えた。",
+   "en": "Kōzu Station opened in 1887. It became a base for attaching locomotives to climb the steep grades on the Gotemba route, and when the Tōkaidō Main Line via Atami opened, its role of attaching locomotives ended.",
+   "quotes": [
+    "1887年、初代横浜駅（1915年以降は桜木町駅）から当駅までの鉄道路線の開通に伴い、国府津駅は開業した。",
+    "しかし、御殿場回りルートの急勾配は速度向上のネックとなっており、また、トンネル掘削技術が向上したことにより、熱海を経由する新しい路線を建設しようとの機運が高まった。",
+    "当駅は機関車の基地として重要な役割を有することとなった。",
+    "東海道本線のルートが熱海経由になったことにより当駅は本線の後押し機関車の連結駅としての役割を終え、また新ルートは当初から電化されていたため機関車を付け替える駅としての役割をも終えることとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "国府津駅は神奈川県小田原市にあり、東海道本線と御殿場線が乗り入れている。当駅と下曽我駅の中間にはJR東日本の国府津車両ベースが広がっている。",
+   "en": "Kōzu Station is in Odawara, Kanagawa Prefecture, where the Tōkaidō Main Line and the Gotemba Line run through. Between this station and Shimo-Soga Station spreads a JR East rolling stock depot.",
+   "quotes": [
+    "国府津駅（こうづえき）は、神奈川県小田原市国府津四丁目にある、東日本旅客鉄道（JR東日本）、東海旅客鉄道（JR東海）の駅である。",
+    "東海道本線と御殿場線が乗り入れている。",
+    "当駅と下曽我駅の中間にはJR東日本の国府津車両ベースが広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1970,
+   "quote": "12月：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国府津駅",
+    111878125
+   ],
+   [
+    "小田原市",
+    112049903
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小田原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82",
+    "revision": 112049903,
+    "revision_time": "2026-12-06T15:49:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E7%94%B0%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代",
+     "歴史 / 第二次世界大戦後",
+     "歴史 / 21世紀",
+     "歴史 / 近代以降の主な事件・事故",
+     "関連有名人 / 小田原出身者 / 歴史上の人物"
+    ],
+    "qid": "Q267258",
+    "chars": 2881
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

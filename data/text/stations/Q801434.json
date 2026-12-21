@@ -2,7 +2,7 @@
  "station_id": "Q801434",
  "name_ja": "新川崎駅",
  "town": "Q11677148",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,114 @@
  "kana": {
   "name_ja": "新川崎駅",
   "kana": "しんかわさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは長く新鶴見操車場の外れにあった。1980年に横須賀線の新川崎駅が開設され、鹿島田では新鶴見操車場の隣接地が新川崎となった。",
+   "en": "The area around the station was long at the edge of a rail marshalling yard. In 1980 Shin-Kawasaki Station on the Yokosuka Line opened, and in Kashimada the land next to the marshalling yard became Shin-Kawasaki.",
+   "quotes": [
+    "この場所は長く新鶴見操車場（現・新鶴見信号場）の外れにあり、駅の出入口も鹿島田跨線橋に面しているため、いわゆる「駅前商店街」は陸橋を降りた所になり、駅出口からは少し離れている。",
+    "1980年（昭和55年）10月1日 字向島の新鶴見操車場の隣接地に、品鶴線を旅客化した横須賀線の新川崎駅が開設される。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新川崎駅は神奈川県川崎市幸区にあり、東日本旅客鉄道（JR東日本）の駅である。駅の周辺には新川崎交通広場やコトニアガーデン新川崎などがある。",
+   "en": "Shin-Kawasaki Station is in Saiwai Ward, Kawasaki, Kanagawa Prefecture, and is a station of JR East. Around the station are a transport plaza and a residential and commercial complex.",
+   "quotes": [
+    "新川崎駅（しんかわさきえき）は、神奈川県川崎市幸区鹿島田一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "新川崎交通広場（2015年3月開設、上記歩道橋で接続、階段、エレベータあり、歩行者の動線には屋根あり）",
+    "コトニアガーデン新川崎 - スーパーやカフェ、塾、病院などの全13ショップが併設されている。2018年3月に3ショップが先行開業。その後、同年4月に残り10ショップが開業し、全面開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petitioned station",
+    "ja": "請願駅とは、建設費を全額地元負担として設置された駅である。",
+    "en": "A petitioned station is a station built with its full construction cost paid by the local community.",
+    "quotes": [
+     "1972年（昭和47年）3月：建設費を全額地元負担とする請願駅として着工。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鹿島大神",
+    "reading": "かしまだいじん",
+    "term_en": "",
+    "ja": "鹿島大神は、鹿島田2丁目に立地する神社で、「鹿島大神社」「鹿島神社」とも称される。",
+    "en": "Kashima Daijin is a shrine located in Kashimada, also called Kashima Shrine and by a longer shrine name.",
+    "quotes": [
+     "鹿島田2丁目に立地する。「鹿島大神社」、「鹿島神社」とも称される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新川崎駅",
+    111880151
+   ],
+   [
+    "鹿島田",
+    111630049
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿島田",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E7%94%B0",
+    "revision": 111630049,
+    "revision_time": "2026-11-03T16:41:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%B3%B6%E7%94%B0&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革",
+     "歴史 / 鹿島大神"
+    ],
+    "qid": "Q11677148",
+    "chars": 977
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "請願駅として誕生した新川崎駅",
+     "quotes": [
+      "1972年（昭和47年）3月：建設費を全額地元負担とする請願駅として着工。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "SM分離",
+     "text": "SM分離は、1980年10月1日に東戸塚駅とともに新川崎駅が開業した際の、国鉄の施策の通称である。",
+     "quotes": [
+      "1980年（昭和55年）10月1日にいわゆる「SM分離」に際して、東戸塚駅とともに開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

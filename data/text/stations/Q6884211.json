@@ -2,7 +2,7 @@
  "station_id": "Q6884211",
  "name_ja": "宮地駅",
  "town": "Q733681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,92 @@
  "kana": {
   "name_ja": "宮地駅",
   "kana": "みやじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "宮地駅は熊本県阿蘇市一の宮町宮地にあり、JR九州豊肥本線の駅である。豊肥本線の運行上の拠点となる駅で、当駅を経由する旅客全列車が停車する。2023年10月1日から九州旅客鉄道本体による直営駅となっている。",
+   "en": "Miyaji Station is in Aso, Kumamoto Prefecture, and is a station on the JR Kyushu Hōhi Main Line. It is an operational hub for the Hōhi Main Line, and all passenger trains that pass through the station stop here. Since October 1, 2023, it is a station directly operated by JR Kyushu itself.",
+   "quotes": [
+    "宮地駅（みやじえき）は、熊本県阿蘇市一の宮町宮地にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "豊肥本線の運行上の拠点となる駅で、当駅を経由する旅客全列車が停車する。",
+    "2023年（令和5年）10月1日：JR九州サービスサポートによる業務委託駅から九州旅客鉄道本体による直営駅へと変更される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宮地機関区",
+    "reading": null,
+    "term_en": "locomotive depot",
+    "ja": "宮地機関区は、1945年に当駅構内に開設され、1964年に廃止された機関区である。",
+    "en": "A locomotive depot was opened inside the station premises in 1945 and closed in 1964.",
+    "quotes": [
+     "1945年（昭和20年）8月1日：当駅構内に宮地機関区を開設。",
+     "1964年（昭和39年）3月17日：宮地機関区廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮地駅",
+    111047313
+   ],
+   [
+    "阿蘇市",
+    112228054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿蘇市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B8%82",
+    "revision": 112228054,
+    "revision_time": "2026-12-20T14:00:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%98%87%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q733681",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿蘇市の中心地としての駅周辺の歴史",
+     "quotes": [
+      "駅周辺は阿蘇市の中心地である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宮地駅の周りは、1918年の開業以来、阿蘇市の中心地である。1954年に宮地町などが合併して一の宮町となり、2005年に阿蘇市が誕生する。",
+     "quotes": [
+      "駅周辺は阿蘇市の中心地である。",
+      "1954年4月1日",
+      "宮地町・古城村・中通村・坂梨村が新設合併して一の宮町となる。",
+      "2005年2月11日 - 阿蘇町・一の宮町・波野村が新設合併・市制施行して阿蘇市が誕生する。"
+     ]
+    }
+   }
+  ]
  }
 }

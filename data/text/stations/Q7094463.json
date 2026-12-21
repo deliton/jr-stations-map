@@ -2,7 +2,7 @@
  "station_id": "Q7094463",
  "name_ja": "小野上温泉駅",
  "town": "Q851492",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -112,5 +112,99 @@
  "kana": {
   "name_ja": "小野上温泉駅",
   "kana": "おのがみおんせんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小野上温泉駅の周辺では、開業以前に住民が隣の小野上駅を利用していた。地元請願により1992年に開業した。",
+   "en": "Before the station opened, residents around Onogami-Onsen Station used the neighboring Onogami Station. It opened in 1992 following a local petition.",
+   "quotes": [
+    "当駅開業以前は駅周辺に住んでいる吾妻線利用者は隣駅の小野上駅を利用していたが、地元請願により沿線利用者の利便を図るため開業した。",
+    "1992年（平成4年）3月14日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小野上温泉駅は群馬県渋川市にある、JR東日本吾妻線の駅である。",
+   "en": "Onogami-Onsen Station is a JR East station on the Agatsuma Line in Shibukawa, Gunma Prefecture.",
+   "quotes": [
+    "小野上温泉駅（おのがみおんせんえき）は、群馬県渋川市村上字塩川にある、東日本旅客鉄道（JR東日本）吾妻線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特急「草津」",
+    "reading": null,
+    "term_en": "Limited Express Kusatsu",
+    "ja": "特急「草津」は現在の草津・四万を指す。",
+    "en": "The Kusatsu limited express now refers to the current Kusatsu and another limited express service.",
+    "quotes": [
+     "特急「草津」（現在の草津・四万）の定期列車が当駅に停車していたが、2017年3月4日のダイヤ改正により特急は全列車通過となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ハタの湯",
+    "reading": null,
+    "term_en": "Day-use hot spring facility",
+    "ja": "ハタの湯は、旧称をさちのゆという日帰り温泉施設である。",
+    "en": "This day-use hot spring facility was formerly known as Happiness Hot Spring.",
+    "quotes": [
+     "小野上温泉 ハタの湯（旧称：さちのゆ）（日帰り温泉施設）"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小野上温泉駅",
+    108667068
+   ],
+   [
+    "渋川市",
+    111873217
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "渋川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E5%B8%82",
+    "revision": 111873217,
+    "revision_time": "2026-11-23T05:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%8B%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 合併後の住所表記"
+    ],
+    "qid": "Q851492",
+    "chars": 1087
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吾妻線で最も新しい駅の歴史",
+     "quotes": [
+      "1992年（平成4年）3月14日に開業した吾妻線で最も新しい駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

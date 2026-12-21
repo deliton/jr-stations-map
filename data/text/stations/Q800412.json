@@ -2,7 +2,7 @@
  "station_id": "Q800412",
  "name_ja": "熱海駅",
  "town": "Q653364",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -458,5 +458,113 @@
  "kana": {
   "name_ja": "熱海駅",
   "kana": "あたみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "熱海は江戸時代までに将軍御用達の湯として全国的な知名度を得た温泉地である。1925年に熱海線の終着駅として開業し、1934年に東海道本線の中間駅となった。",
+   "en": "Atami is a hot spring resort that gained nationwide fame by the Edo period as a spring favored by shoguns. It opened in 1925 as the terminus of a branch line and in 1934 became an intermediate station on the Tōkaidō Main Line.",
+   "quotes": [
+    "江戸時代には「温泉番付」で行司役の一角を占めるほどに全国的な知名度と特権的格付けを獲得した。",
+    "「将軍御用達の湯」として徳川家に愛用されるようになったため、江戸時代には「温泉番付」で行司役の一角を占めるほどに全国的な知名度と特権的格付けを獲得した。",
+    "駅の開業は1925年（大正14年）3月25日である。開業当初は国府津駅を起点とする熱海線の終着駅であったが、1934年（昭和9年）12月に当駅西側の熱海 - 沼津間が開業し、東海道本線の中間駅となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "ホームドア",
+    "reading": null,
+    "term_en": "Platform screen door",
+    "ja": "新幹線ホームに設けられた可動式の扉で、1974年に日本で初めて設置された。",
+    "en": "A movable door installed on bullet train platforms, first installed in Japan in 1974.",
+    "quotes": [
+     "1974年（昭和49年）9月1日：新幹線ホームに可動式ホームドアを設置。日本初。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2016,
+   "quote": "2016年（平成28年）11月25日：新駅ビルが完成し、「ラスカ熱海」として開業する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熱海駅",
+    111840731
+   ],
+   [
+    "熱海市",
+    112200325
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熱海市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E6%B5%B7%E5%B8%82",
+    "revision": 112200325,
+    "revision_time": "2026-12-18T11:29:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%B1%E6%B5%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代 / 主要年表",
+     "歴史 / 現代",
+     "歴史 / 保養地・観光地として",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q653364",
+    "chars": 5792
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熱海温泉と熱海駅の開業",
+     "quotes": [
+      "熱海駅（あたみえき）は、静岡県熱海市田原本町にある、東日本旅客鉄道（JR東日本）・東海旅客鉄道（JR東海）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熱海市にある駅で、東海道新幹線、東海道本線、伊東線の3線が乗り入れる。2016年11月25日に開業した2代目の駅ビル「ラスカ熱海」がある。",
+     "quotes": [
+      "JR東海に所属する東海道新幹線と、JR東日本およびJR東海に所属する東海道本線、JR東日本に所属する伊東線の合計3線が乗り入れる。",
+      "2016年（平成28年）11月25日：新駅ビルが完成し、「ラスカ熱海」として開業する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "熱海線",
+     "text": "1925年に国府津駅と熱海駅の間で開通した、後の東海道本線の前身となる鉄道路線である。",
+     "quotes": [
+      "1925年（大正14年）、熱海線として、熱海駅まで鉄道路線が開業して路面電車や軽便鉄道は全廃。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

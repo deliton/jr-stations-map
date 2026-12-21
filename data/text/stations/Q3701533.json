@@ -2,7 +2,7 @@
  "station_id": "Q3701533",
  "name_ja": "羽後岩谷駅",
  "town": "Q602903",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,91 @@
  "kana": {
   "name_ja": "羽後岩谷駅",
   "kana": "うごいわやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩谷村の駅から由利本荘市の駅へ",
+   "en": "From a village station to a station in Yurihonjo",
+   "quotes": [
+    "1922年（大正11年）10月16日：国鉄陸羽西線の駅として由利郡岩谷村に開業。",
+    "2005年（平成17年）3月に由利本荘市が発足するまでは、旧・大内町の唯一の駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1922年に由利郡岩谷村に開業した駅が立つ地域である。2005年に由利本荘市が発足するまでは、旧・大内町の唯一の駅であった。",
+   "en": "The station stands in an area where a station opened in 1922 in a village. Until Yurihonjo was established in 2005, it was the only station in the former Ōuchi Town.",
+   "quotes": [
+    "1922年（大正11年）10月16日：国鉄陸羽西線の駅として由利郡岩谷村に開業。",
+    "2005年（平成17年）3月に由利本荘市が発足するまでは、旧・大内町の唯一の駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "羽後岩谷駅は、由利本荘市岩谷町にあるJR東日本羽越本線の駅である。駅舎は旧・大内町商工会との合築駅舎である。",
+   "en": "Ugo-Iwaya Station is a JR East station on the Uetsu Main Line in a town in Yurihonjo. The station building is shared with the former Ōuchi Town Chamber of Commerce and Industry.",
+   "quotes": [
+    "羽後岩谷駅（うごいわやえき）は、秋田県由利本荘市岩谷町字川端にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "3月15日：旧・大内町商工会との合築駅舎に改築し、駅部分の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "3月15日：旧・大内町商工会との合築駅舎に改築し、駅部分の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽後岩谷駅",
+    105644165
+   ],
+   [
+    "由利本荘市",
+    112196858
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由利本荘市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82",
+    "revision": 112196858,
+    "revision_time": "2026-12-18T06:53:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q602903",
+    "chars": 2038
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託は、乗車券委託販売を指す語である。",
+     "quotes": [
+      "2023年（令和5年）3月18日：由利本荘市による乗車券委託販売（簡易委託）の受託を解除し、終日無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

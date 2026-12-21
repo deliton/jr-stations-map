@@ -2,7 +2,7 @@
  "station_id": "Q5507710",
  "name_ja": "袋倉駅",
  "town": "Q1203321",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -99,5 +99,86 @@
  "kana": {
   "name_ja": "袋倉駅",
   "kana": "ふくろぐらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "無人駅として開業",
+   "en": "Opened as an unstaffed station",
+   "quotes": [
+    "1971年（昭和46年）3月7日：無人駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "袋倉駅は群馬県吾妻郡嬬恋村にあり、東日本旅客鉄道（JR東日本）吾妻線の駅である。",
+   "en": "Fukurogura Station is in Tsumagoi, Gunma Prefecture, and is a station on the JR East Agatsuma Line.",
+   "quotes": [
+    "袋倉駅（ふくろぐらえき）は、群馬県吾妻郡嬬恋村大字袋倉にある、東日本旅客鉄道（JR東日本）吾妻線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "山津波",
+    "reading": null,
+    "term_en": "mountain tsunami",
+    "ja": "山津波は大規模な地すべりである。",
+    "en": "A mountain tsunami is a large-scale landslide.",
+    "quotes": [
+     "なお1937年（昭和12年）11月11日には、山津波（大規模な地すべり）によって死者245人他多大な被害が発生。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "袋倉駅",
+    110679659
+   ],
+   [
+    "嬬恋村",
+    111873611
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "嬬恋村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AC%AC%E6%81%8B%E6%9D%91",
+    "revision": 111873611,
+    "revision_time": "2026-11-23T06:36:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AC%AC%E6%81%8B%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203321",
+    "chars": 1162
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "袋倉駅がある嬬恋村は、江戸時代に上州と信州を結ぶ街道が整備された地である。大正から昭和前期には、御飯岳の干俣側で小串鉱山が操業を開始した。",
+     "quotes": [
+      "上州（群馬県）と信州（長野県）を結ぶ街道が整備され、大笹には関所が置かれた。",
+      "長野県との県境にある御飯岳の干俣側に硫黄鉱床が発見され、いわゆる小串鉱山として操業を開始した。"
+     ]
+    }
+   }
+  ]
  }
 }

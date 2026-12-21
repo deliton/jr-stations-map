@@ -2,7 +2,7 @@
  "station_id": "Q7334136",
  "name_ja": "陸前白沢駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,108 @@
  "kana": {
   "name_ja": "陸前白沢駅",
   "kana": "りくぜんしらさわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1960年代までは、周辺住民に加え秋保町（当時）の人々や定義如来への参拝者も駅を利用していた。駅周辺には守屋木材の工場があり、木材や岩沼駅までのチップが輸送されていた。",
+   "en": "Until the 1960s, the station was used not only by local residents but also by people from a neighboring town at the time and by worshippers visiting a well-known temple. Around the station was a lumber mill, and lumber and wood chips were shipped to Iwanuma Station.",
+   "quotes": [
+    "1960年代までは、周辺住民だけでなく、南に山一つこえた秋保町（当時）の人々、北の大倉地区の定義如来に行く参拝者も利用した。",
+    "駅周辺に守屋木材の工場があり、木材や岩沼駅までのチップの輸送もあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "陸前白沢駅は宮城県仙台市青葉区にあるJR東日本仙山線の駅である。駅前の国道48号には仙台市営バス「白沢駅前」停留所があり、作並温泉・定義・秋保・仙台駅方面への路線が発着している。",
+   "en": "Rikuzen-Shirasawa Station is a station on the Senzan Line operated by JR East, located in Aoba Ward, Sendai, Miyagi Prefecture. In front of the station on Kokudō 48 is a city bus stop in front of the station, with routes to Sakunami, a nearby hot spring area, a temple area, a nearby district, and Sendai Station.",
+   "quotes": [
+    "陸前白沢駅（りくぜんしらさわえき）は、宮城県仙台市青葉区上愛子大道にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+    "国道48号に仙台市営バス「白沢駅前」停留所があり、作並温泉・定義・秋保・仙台駅方面への路線が発着している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東方微高地",
+    "reading": null,
+    "term_en": "eastern micro-elevated land",
+    "ja": "仙台開府以前に町場が形成された、沖積平野にある自然堤防などの微高地を指す。",
+    "en": "Micro-elevated features such as natural levees on the alluvial plain, where a town formed before Sendai was founded.",
+    "quotes": [
+     "伊達政宗による仙台開府以前の当地では、この街道沿いを中心に、同断層帯・丘陵より東側の沖積平野にある自然堤防などの微高地（以下「東方微高地」）にのみ町場が形成された。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "仙台輪中",
+    "reading": null,
+    "term_en": "Sendai dike enclave",
+    "ja": "江戸時代の仙台の範囲を指し、現在の仙台市域のごく一部である。",
+    "en": "Refers to the area of Sendai in the Edo period, which is only a small part of today's Sendai city area.",
+    "quotes": [
+     "仙台輪之内あるいは仙台輪中と呼ばれた江戸時代の仙台の範囲は、青葉山にある仙台城とその麓・河原にあたる川内と、広瀬川対岸の台地上に作られた城下町からなる南北5キロメートル、東西4キロメートルほどの範囲で、現在の市域のごく一部である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸前白沢駅",
+    111954298
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "木材の輸送と参拝者が利用した駅",
+     "quotes": [
+      "1960年代までは、周辺住民だけでなく、南に山一つこえた秋保町（当時）の人々、北の大倉地区の定義如来に行く参拝者も利用した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

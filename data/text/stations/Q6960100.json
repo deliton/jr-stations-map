@@ -2,7 +2,7 @@
  "station_id": "Q6960100",
  "name_ja": "中津幡駅",
  "town": "Q432014",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,107 @@
  "kana": {
   "name_ja": "中津幡駅",
   "kana": "なかつばたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北陸道の分岐点として栄えた宿場町",
+   "en": "Post town that flourished as a fork on the Hokuriku Road",
+   "quotes": [
+    "古代から北陸道の能登国への分岐点として宿場町が栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "津幡町は古代から北陸道の能登国への分岐点として宿場町が栄えた場所である。町域は加賀国と能登国に跨っていた。",
+   "en": "Tsubata has been a post town since ancient times, flourishing as the branch point on the Hokuriku Road to Noto Province. The town's territory straddled Kaga Province and Noto Province.",
+   "quotes": [
+    "古代から北陸道の能登国への分岐点として宿場町が栄えた。",
+    "町域は加賀国と能登国に跨っており、牛首・瓜生・上河合・下河合・上大田は能登の国域であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は西日本旅客鉄道（JR西日本）七尾線の駅である。駅は石川県河北郡津幡町字津幡にある。",
+   "en": "This station is a station on the Nanao Line of JR West. The station is located in Tsubata, Ishikawa Prefecture.",
+   "quotes": [
+    "中津幡駅（なかつばたえき）は、石川県河北郡津幡町字津幡にある、西日本旅客鉄道（JR西日本）七尾線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "デッドセクション",
+    "reading": null,
+    "term_en": "neutral section",
+    "ja": "デッドセクションは当駅と津幡駅との間に設置されている交流と直流の区間の境界である。",
+    "en": "A neutral section is the boundary between AC and DC sections installed between this station and Tsubata Station.",
+    "quotes": [
+     "当駅と津幡駅との間にデッドセクション（交流・直流）が設置されている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "requested station",
+    "ja": "請願駅は建設費全額を地元が負担して建設された駅である。",
+    "en": "A requested station is a station whose entire construction cost was borne by the local community.",
+    "quotes": [
+     "建設費全額を地元が負担して建設された請願駅で、鉄道弘済会が駅業務を行う業務委託駅であった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中津幡駅",
+    101601468
+   ],
+   [
+    "津幡町",
+    112198189
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津幡町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B9%A1%E7%94%BA",
+    "revision": 112198189,
+    "revision_time": "2026-12-18T08:30:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B9%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q432014",
+    "chars": 828
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅化",
+     "text": "無人駅化は駅に駅員を置かない状態に変わることである。",
+     "quotes": [
+      "1972年（昭和47年）3月15日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

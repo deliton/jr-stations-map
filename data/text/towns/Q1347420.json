@@ -2,7 +2,7 @@
  "town_id": "Q1347420",
  "name_ja": "鮭川村",
  "name_en": "Sakegawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -73,7 +73,9 @@
    "quotes": [
     "鮭川村の語源は村内を流れる鮭川で、村内には「鮭石」などの史跡や、郷土料理である「鮭の新切り（ようのじんぎり）」など、鮭にまつわる話題が多い。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1947年（昭和22年）8月、集中豪雨により河川が氾濫し、水田80町歩が冠水するなどの被害が出た。",
@@ -81,7 +83,9 @@
    "quotes": [
     "1947年（昭和22年）8月：8月1日から降り続いた集中豪雨により河川が氾濫。水田80町歩が冠水するなどの被害。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -91,5 +95,18 @@
    "item": "In August 1947, heavy rain caused rivers to overflow, flooding 80 chōbu of paddy fields and causing other damage."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "鮭川村の語源",
+    "村内の鮭にまつわる史跡と郷土料理",
+    "1947年8月の集中豪雨による被害"
+   ]
+  }
+ ],
+ "retranslated": 1
 }

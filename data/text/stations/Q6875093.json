@@ -2,7 +2,7 @@
  "station_id": "Q6875093",
  "name_ja": "美咲が丘駅",
  "town": "Q1011145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -126,5 +126,87 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "JR九州が開発した新興住宅地",
+   "en": "A new housing development built by JR Kyushu",
+   "quotes": [
+    "美咲が丘口周辺はJR九州が開発を進めた美咲が丘、南風台（みなかぜだい）の新興住宅地が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は糸島市の中心市街地の西端に位置する。美咲が丘口周辺はJR九州が開発を進めた美咲が丘、南風台の新興住宅地が広がる地域である。",
+   "en": "The area around the station lies at the western edge of Itoshima's central urban district. The Misakigaoka exit area is a region of new housing developments, Misakigaoka, which JR Kyushu has been developing, and Minakazedai.",
+   "quotes": [
+    "糸島市の中心市街地の西端。",
+    "美咲が丘口周辺はJR九州が開発を進めた美咲が丘、南風台（みなかぜだい）の新興住宅地が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は福岡県糸島市にある、JR九州筑肥線の駅である。",
+   "en": "The station is a station on the Chikuhi Line of JR Kyushu, located in Itoshima, Fukuoka Prefecture.",
+   "quotes": [
+    "美咲が丘駅（みさきがおかえき）は、福岡県糸島市荻浦四丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新設合併",
+    "reading": null,
+    "term_en": "consolidation merger",
+    "ja": "対等合併で、発足時に旧市町を廃止する合併方式である。",
+    "en": "A merger between equals in which the former municipalities are dissolved when the new municipality is formed.",
+    "quotes": [
+     "合併の方式は、周辺部となる旧2町に配慮し「新設合併」（対等合併、発足時に旧3市町を廃止）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美咲が丘駅",
+    111012000
+   ],
+   [
+    "糸島市",
+    112226274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B3%B6%E5%B8%82",
+    "revision": 112226274,
+    "revision_time": "2026-12-20T11:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 合併までの経緯"
+    ],
+    "qid": "Q1011145",
+    "chars": 2379
+   }
+  ],
+  "dropped": []
+ }
 }

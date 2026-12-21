@@ -345,5 +345,99 @@
  "kana": {
   "name_ja": "島松駅",
   "kana": "しままつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "付近住民の嘆願により設置された駅",
+   "en": "Station built at residents' request",
+   "quotes": [
+    "当初、北海道鉄道にこの駅を設置する予定は無かったが、付近住民が土地と金銭を寄付した上で嘆願し、駅が設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "島松は1873年に中山久蔵が水稲の栽培に成功した地である。1926年には北海道鉄道札幌線の駅として島松駅が開業した。",
+   "en": "Shimamatsu was the place where a local settler succeeded in growing paddy rice in 1873. In 1926, Shimamatsu Station opened as a station on the Sapporo Line of a former railway company.",
+   "quotes": [
+    "1873年（明治06年）：中山久蔵が島松で水稲（赤毛種）の栽培に成功。札幌—室蘭間道路（札幌本道）開通し、島松沢に駅逓所（旧島松駅逓所）設置。",
+    "1926年（大正15年）8月21日：北海道鉄道（2代）札幌線の駅として開業。一般駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "島松駅は恵庭市にある、北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）千歳線の駅である。改札内エレベーターが2023年1月7日から使用されている。",
+   "en": "Shimamatsu Station is a station in Eniwa on the Chitose Line, operated by JR Hokkaido and JR Freight. An elevator inside the ticket gates has been in use since January 7, 2023.",
+   "quotes": [
+    "島松駅（しままつえき）は、北海道恵庭市島松仲町1丁目1にある、北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）千歳線の駅。",
+    "2023年（令和5年）1月7日：改札内エレベーターが使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR北海道",
+    "reading": null,
+    "term_en": "JR Hokkaido",
+    "ja": "JR北海道は北海道旅客鉄道の略称である。",
+    "en": "JR Hokkaido is the abbreviation of Hokkaido Passenger Railway Company.",
+    "quotes": [
+     "北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）千歳線の駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "島松駅",
+    111090562
+   ],
+   [
+    "恵庭市",
+    112164063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "恵庭市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%81%B5%E5%BA%AD%E5%B8%82",
+    "revision": 112164063,
+    "revision_time": "2026-12-15T16:09:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%81%B5%E5%BA%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q733979",
+    "chars": 2126
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR貨物",
+     "text": "JR貨物は日本貨物鉄道の略称である。",
+     "quotes": [
+      "北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）千歳線の駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

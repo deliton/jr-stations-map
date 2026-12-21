@@ -2,7 +2,7 @@
  "town_id": "Q11496294",
  "name_ja": "戸塚町 (横浜市)",
  "name_en": "Totsukachō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -52,7 +52,9 @@
    "quotes": [
     "戦国時代には山角定勝が治めた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "東海道五十三次の戸塚宿として古くから栄えた。",
@@ -60,7 +62,9 @@
    "quotes": [
     "東海道五十三次の戸塚宿として古くから栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東海道の戸塚宿",
+   "title_en": "Totsuka post town on the Tōkai Road"
   },
   {
    "ja": "古くは富塚と書いたが、慶長年間頃に戸塚とも表すようになった。",
@@ -68,7 +72,9 @@
    "quotes": [
     "古くは富塚と書いたが、慶長年間頃に戸塚とも表すようになった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "富塚から戸塚へ",
+   "title_en": "From a nearby place to Totsuka"
   }
  ],
  "dropped": [
@@ -78,5 +84,14 @@
    "item": "It was once written as 富塚, but around 1596–1615 it also came to be written 戸塚."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "戦国時代の領主"
+  }
+ ],
+ "retranslated": 1
 }

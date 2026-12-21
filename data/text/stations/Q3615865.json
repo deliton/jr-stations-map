@@ -2,7 +2,7 @@
  "station_id": "Q3615865",
  "name_ja": "高田駅",
  "town": "Q838669",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -341,5 +341,91 @@
  "kana": {
   "name_ja": "高田駅",
   "kana": "たかだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市場町として発展した高田本郷",
+   "en": null,
+   "quotes": [
+    "中期以降綿作が盛んになると高田本郷を中心に市場町として発展"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "綿作が盛んになった中期以降に高田本郷を中心に市場町として発展し、近代には繊維産業の中心地となった。",
+   "en": "From the middle period onward, when cotton cultivation flourished, the area centered on Hongō developed as a market town, and in modern times it became the center of the textile industry.",
+   "quotes": [
+    "中期以降綿作が盛んになると高田本郷を中心に市場町として発展、近代には紡績工場が設置されたことで繊維産業の中心地となった"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大和高田市高砂町にあるJR西日本の駅で、和歌山線と万葉まほろば線の2路線が乗り入れている。",
+   "en": "A JR West station in Takasago Town, Yamatotakada City, where the Wakayama Line and a second line, a nickname for part of the Sakurai Line, both run through.",
+   "quotes": [
+    "高田駅（たかだえき）は、奈良県大和高田市高砂町にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "当駅の所属線である和歌山線に、当駅を終点とする桜井線（万葉まほろば線）を加えた2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "万葉まほろば線",
+    "reading": null,
+    "term_en": "Nickname for a line section",
+    "ja": "桜井線の当駅 - 奈良駅間で使われる路線愛称である。",
+    "en": "A nickname for the section of the Sakurai Line between this station and Nara Station.",
+    "quotes": [
+     "2010年（平成22年）3月13日：路線愛称の制定により、桜井線の当駅 - 奈良駅間で「万葉まほろば線」の愛称を使用開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高田駅 (奈良県)",
+    111220023
+   ],
+   [
+    "大和高田市",
+    112203999
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大和高田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E9%AB%98%E7%94%B0%E5%B8%82",
+    "revision": 112203999,
+    "revision_time": "2026-12-18T17:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%92%8C%E9%AB%98%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 伝説"
+    ],
+    "qid": "Q838669",
+    "chars": 1958
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Growth as a Market Town"
+   }
+  ]
  }
 }

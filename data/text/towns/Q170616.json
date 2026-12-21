@@ -2,7 +2,7 @@
  "town_id": "Q170616",
  "name_ja": "千葉市",
  "name_en": "Chiba",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -232,7 +232,9 @@
    "quotes": [
     "1126年（大治元年）、猪鼻台（現在の亥鼻城址・亥鼻公園周辺）に居館（亥鼻城）を築いて、千葉介を名乗り 千葉氏の実質的な初代当主となる（千葉常重）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "亥鼻城の築城",
+   "title_en": "Construction of the local castle"
   },
   {
    "ja": "1908年に市内で火災が発生し、511戸が焼失した。",
@@ -240,7 +242,9 @@
    "quotes": [
     "1908年（明治41年）2月12日 - 市内で火災。511戸が焼失。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1908年の市内火災",
+   "title_en": "City fire in 1908"
   },
   {
    "ja": "1945年に連合国軍の空襲を受け、市域の7割が壊滅した。",
@@ -248,7 +252,9 @@
    "quotes": [
     "1945年（昭和20年）6月10日と7月7日に連合国軍による大規模な空襲（千葉空襲・七夕空襲）に見舞われ市域の7割が壊滅する甚大な被害を受け、その後、第二次世界大戦は終結となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1989年10月に国際見本市の幕張メッセが完成した。",
@@ -256,9 +262,19 @@
    "quotes": [
     "1989年（平成元年）10月、国際見本市として幕張メッセが完成。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "幕張メッセの完成",
+   "title_en": "Completion of Makuhari Messe"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1945年の空襲被害"
+  }
+ ]
 }

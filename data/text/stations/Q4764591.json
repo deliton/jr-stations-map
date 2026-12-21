@@ -2,7 +2,7 @@
  "station_id": "Q4764591",
  "name_ja": "兄畑駅",
  "town": "Q765884",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,88 @@
  "kana": {
   "name_ja": "兄畑駅",
   "kana": "あにはたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省の駅として開業した兄畑駅の歴史",
+   "en": "History of Anihata Station, opened as a Railway Ministry station",
+   "quotes": [
+    "1931年（昭和6年）10月17日：鉄道省の駅として二戸郡田山村に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "兄畑駅は1931年に鉄道省の駅として二戸郡田山村に開業である。当駅のすぐ西は秋田県との県境である。",
+   "en": "Anihata Station opened in 1931 as a Railway Ministry station in Tayama Village. Just west of the station is the prefectural border with Akita Prefecture.",
+   "quotes": [
+    "1931年（昭和6年）10月17日：鉄道省の駅として二戸郡田山村に開業。",
+    "当駅のすぐ西は秋田県との県境である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "兄畑駅は岩手県八幡平市沖ノ平にあり、東日本旅客鉄道花輪線の駅である。2000年に簡素な駅舎に改築された。",
+   "en": "Anihata Station is in Hachimantai, Iwate Prefecture, and is a station on the Hanawa Line operated by JR East. It was rebuilt with a simple station building in 2000.",
+   "quotes": [
+    "兄畑駅（あにはたえき）は、岩手県八幡平市沖ノ平にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2000年（平成12年）：簡素な駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人化",
+    "reading": null,
+    "term_en": "Unstaffing",
+    "ja": "1971年に荷物の扱いを廃止し、駅が無人化された状態である。",
+    "en": "In 1971 the handling of parcels was discontinued, and the station became unstaffed.",
+    "quotes": [
+     "1971年（昭和46年）10月1日：荷物の扱いを廃止。無人化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）：簡素な駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "兄畑駅",
+    111955250
+   ],
+   [
+    "八幡平市",
+    112191681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡平市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82",
+    "revision": 112191681,
+    "revision_time": "2026-12-17T20:16:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q765884",
+    "chars": 118
+   }
+  ],
+  "dropped": []
  }
 }

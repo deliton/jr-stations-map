@@ -250,5 +250,100 @@
  "kana": {
   "name_ja": "三輪駅",
   "kana": "みわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "三輪駅は奈良鉄道が京終駅から桜井駅までの区間を開業した際に設置された駅である。",
+   "en": "Miwa Station was set up when a railway company opened the section from Kyōbate Station to Sakurai Station.",
+   "quotes": [
+    "1898年（明治31年）5月11日：奈良鉄道が京終駅 - 桜井駅間で開業した際に設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unmanned station",
+    "ja": "無人駅とは、2002年3月23日に三輪駅が無人駅となったことを指す語である。",
+    "en": "An unmanned station refers to the state Miwa Station entered on March 23, 2002, when it became unmanned.",
+    "quotes": [
+     "2002年（平成14年）3月23日：無人駅となる"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、三輪駅で2005年3月1日から利用が可能となったICカードである。",
+    "en": "ICOCA is an IC card that became usable at Miwa Station from March 1, 2005.",
+    "quotes": [
+     "2005年（平成17年）3月1日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三輪駅",
+    111664559
+   ],
+   [
+    "桜井市",
+    112204025
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桜井市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E4%BA%95%E5%B8%82",
+    "revision": 112204025,
+    "revision_time": "2026-12-18T17:15:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%9C%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q127026",
+    "chars": 605
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "奈良鉄道の開業から広がった駅周辺の歴史",
+     "quotes": [
+      "1898年（明治31年）5月11日：奈良鉄道が京終駅 - 桜井駅間で開業した際に設置。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "三輪駅は奈良県桜井市大字三輪にある西日本旅客鉄道桜井線の駅である。駅周辺には大神神社や山辺の道があり、日本郵便三輪郵便局も立地する。",
+     "quotes": [
+      "三輪駅（みわえき）は、奈良県桜井市大字三輪にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+      "大神神社",
+      "山辺の道",
+      "日本郵便 三輪郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

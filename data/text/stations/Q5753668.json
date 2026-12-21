@@ -2,7 +2,7 @@
  "station_id": "Q5753668",
  "name_ja": "東郡家駅",
  "town": "Q1156136",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -89,5 +89,77 @@
  "kana": {
   "name_ja": "東郡家駅",
   "kana": "ひがしこおげえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "因幡では天照大神の伝承・神蹟が全国一、色濃く残る地域である。",
+   "en": "In this former province, the legends and sacred sites of the sun goddess remain more strongly than anywhere else in Japan.",
+   "quotes": [
+    "因幡は天照大神の伝承・神蹟が全国一、色濃く残る。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東郡家駅",
+    111001503
+   ],
+   [
+    "八頭町",
+    112204353
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八頭町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E9%A0%AD%E7%94%BA",
+    "revision": 112204353,
+    "revision_time": "2026-12-18T17:55:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E9%A0%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史・伝承"
+    ],
+    "qid": "Q1156136",
+    "chars": 287
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄因美線の新設駅として開業",
+     "quotes": [
+      "1956年（昭和31年）11月1日：国鉄因美線津ノ井 - 郡家間に新設。気動車の旅客のみ取扱う無人駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "東郡家駅は鳥取県八頭郡八頭町にある西日本旅客鉄道（JR西日本）因美線の駅である。駅の周辺には八頭町立郡家東小学校や国道29号などがある。",
+     "quotes": [
+      "東郡家駅（ひがしこおげえき）は、鳥取県八頭郡八頭町堀越字堀越にある西日本旅客鉄道（JR西日本）因美線の駅である。",
+      "八頭町立郡家東小学校",
+      "国道29号"
+     ]
+    }
+   }
+  ]
  }
 }

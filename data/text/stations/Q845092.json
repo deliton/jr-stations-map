@@ -2,7 +2,7 @@
  "station_id": "Q845092",
  "name_ja": "籠原駅",
  "town": "Q41106",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -367,5 +367,98 @@
  "kana": {
   "name_ja": "籠原駅",
   "kana": "かごはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名の由来と地名の変遷",
+   "en": "Station Name Origins and Place Name Changes",
+   "quotes": [
+    "2007年（平成19年）10月、籠原中央第二土地区画整理事業により当駅南口ロータリー以南の一定区域の地名が「籠原南」（1 - 3丁目）に変更され、初めて「籠原」が市名の直後に来る表の地名となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、旧中山道の立場であった小字名から籠原と名づけられた地域である。江戸時代には中山道の宿場熊谷宿が置かれた。",
+   "en": "The area around the station is named Kagohara after a small-area name from the rest stop of the former post road. In the Edo period, the Kumagaya post town was established along that road.",
+   "quotes": [
+    "開業当初の所在地名（大里郡玉井村大字新堀）から「新堀駅」と名づけられる予定であったが、同じく貨物駅を兼ねてあった東京都の日暮里駅と混同される恐れが出てきたため、付近の小字名（旧中山道の立場であった）を取って籠原駅と名づけられた。",
+    "江戸時代のこの辺りの地域は忍藩領や幕府領、旗本領が複雑に入り組んでいた。また、中山道の宿場、熊谷宿が置かれた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "籠原駅は埼玉県熊谷市新堀にあり、東日本旅客鉄道（JR東日本）高崎線の駅である。北口には3階建ての駅ビル「E'site籠原」がある。",
+   "en": "Kagohara Station is in Kumagaya, Saitama Prefecture, and is a station on the Takasaki Line operated by JR East. On the north side is a three-story station building called E'site Kagohara.",
+   "quotes": [
+    "籠原駅（かごはらえき）は、埼玉県熊谷市新堀（にいぼり）にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "2011年3月20日、北口に3階建ての駅ビル「E'site籠原」開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新設合併",
+    "reading": null,
+    "term_en": "consolidation merger",
+    "ja": "新たに熊谷市が設置された合併である。",
+    "en": "A merger in which Kumagaya City is newly established.",
+    "quotes": [
+     "2005年10月1日 - （旧）熊谷市、大里郡妻沼町、大里郡大里町が合併し、新たに熊谷市が設置された（新設合併）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "籠原駅",
+    111903040
+   ],
+   [
+    "熊谷市",
+    111599632
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊谷市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E8%B0%B7%E5%B8%82",
+    "revision": 111599632,
+    "revision_time": "2026-11-01T08:11:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E8%B0%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 旧町名",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q41106",
+    "chars": 3444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "2011年3月20日、北口に3階建ての駅ビル「E'site籠原」開業。"
+    }
+   }
+  ]
  }
 }

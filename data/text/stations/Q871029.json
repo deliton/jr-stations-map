@@ -2,7 +2,7 @@
  "station_id": "Q871029",
  "name_ja": "中名駅",
  "town": "Q15674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,108 @@
  "kana": {
   "name_ja": "中名駅",
   "kana": "なかみょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "中名駅は鹿児島県鹿児島市にあるJR九州指宿枕崎線の駅である。駅遠隔案内システム「ANSWER」が導入されている。",
+   "en": "Nakamyō Station is a station on the Ibusuki Makurazaki Line of JR Kyushu in Kagoshima, Kagoshima Prefecture. A remote station guidance system called \"ANSWER\" has been introduced.",
+   "quotes": [
+    "中名駅（なかみょうえき）は、鹿児島県鹿児島市喜入中名町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "2020年（令和2年）5月30日：駅遠隔案内システム（Smart Support Station）「ANSWER」導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Unmanned station conversion",
+    "ja": "無人駅化は、1983年に指宿枕崎線のCTC化に伴い、中名駅が無人駅になったことを指す。",
+    "en": "Unmanned station conversion refers to Nakamyō Station becoming an unmanned station in 1983, when the Ibusuki Makurazaki Line was converted to CTC.",
+    "quotes": [
+     "1983年（昭和58年）3月8日：指宿枕崎線CTC化に伴い、無人駅化。荷物扱い廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中名駅",
+    111019419
+   ],
+   [
+    "鹿児島市",
+    112228508
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿児島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82",
+    "revision": 112228508,
+    "revision_time": "2026-12-20T14:38:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 発祥",
+     "歴史 / 中近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革 / 行政区域の変遷",
+     "歴史 / 沿革 / 行政区域の変遷 / 変遷表",
+     "名所・旧跡・観光スポット / 歴史的・学術的建造物"
+    ],
+    "qid": "Q15674",
+    "chars": 5276
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鹿児島市喜入地区の歴史",
+     "quotes": [
+      "2004年（平成16年）11月1日 - 上記合併協議会の各町を編入。人口60万人を突破。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中名駅は1934年に鉄道省指宿線の駅として開設された。駅の周りは1889年に鹿児島市が成立した後、2004年に喜入町が鹿児島市に編入されて市域に加わった地域である。",
+     "quotes": [
+      "1934年（昭和9年）5月20日：鉄道省指宿線（現・指宿枕崎線）の駅として開設。旅客営業のみ。",
+      "2004年（平成16年）11月1日 - 上記合併協議会の各町を編入。人口60万人を突破。",
+      "1956年10月15日 【町制施行】喜入村⇒喜入町",
+      "2004年11月01日 【編入】吉田町・桜島町・松元町・郡山町・喜入町⇒鹿児島市"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "一般駅化",
+     "text": "一般駅化は、1943年に中名駅が旅客営業のみの駅から一般駅になったことを指す。",
+     "quotes": [
+      "1943年（昭和18年）11月15日：一般駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

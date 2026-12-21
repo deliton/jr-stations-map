@@ -2,7 +2,7 @@
  "station_id": "Q856525",
  "name_ja": "草野駅",
  "town": "Q877169",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -218,5 +218,99 @@
  "kana": {
   "name_ja": "草野駅",
   "kana": "くさのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として開業した草野の地",
+   "en": "Kusano, a station opened by petition",
+   "quotes": [
+    "1958年（昭和33年）3月27日：日本国有鉄道福知山線の藍本駅 - 古市駅間に新設開業。建設費全額を地元が負担する請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "草野駅の周辺は田園地帯である。駅は1958年に地元が建設費全額を負担した請願駅として開業した。",
+   "en": "The area around Kusano Station is farmland. The station opened in 1958 as a petition station, with the local community paying the full construction cost.",
+   "quotes": [
+    "田園地帯で、所々に住宅が点在している。",
+    "1958年（昭和33年）3月27日：日本国有鉄道福知山線の藍本駅 - 古市駅間に新設開業。建設費全額を地元が負担する請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "草野駅は兵庫県丹波篠山市にあるJR西日本福知山線の駅である。アーバンネットワークおよび「JR宝塚線」の愛称区間に含まれている。駅の周辺は田園地帯である。",
+   "en": "Kusano Station is on the JR West Fukuchiyama Line in Tamba-Sasayama, Hyōgo Prefecture. The station is part of the Urban Network and is included in the section nicknamed JR Takarazuka Line. The area around the station is farmland.",
+   "quotes": [
+    "兵庫県丹波篠山市草野字横道ノ坪にある、西日本旅客鉄道（JR西日本）福知山線の駅である。",
+    "アーバンネットワークおよび「JR宝塚線」の愛称区間に含まれている。",
+    "田園地帯で、所々に住宅が点在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "複線化",
+    "reading": null,
+    "term_en": "double track conversion",
+    "ja": "複線化とは、1面1線の駅を2面2線に拡張することを指す。",
+    "en": "Double track conversion refers to expanding a station with one platform and one track to two platforms and two tracks.",
+    "quotes": [
+     "1997年（平成9年）3月8日：複線化に伴い、1面1線を2面2線に拡張。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "草野駅 (兵庫県)",
+    112106475
+   ],
+   [
+    "丹波篠山市",
+    112203931
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丹波篠山市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82",
+    "revision": 112203931,
+    "revision_time": "2026-12-18T17:03:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 現代"
+    ],
+    "qid": "Q877169",
+    "chars": 703
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "被管理駅",
+     "text": "被管理駅とは、他の駅の管理を受ける駅のことである。",
+     "quotes": [
+      "2009年（平成21年）6月1日：篠山口鉄道部廃止に伴い福知山支社直轄に戻され、篠山口駅の被管理駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -217,5 +217,77 @@
  "kana": {
   "name_ja": "近江中庄駅",
   "kana": "おうみなかしょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "高島は、都と北陸地方を結ぶ人々の往来や物資の運搬、交易の最短路として重要な拠点となる。",
+   "en": "Takashima is an important base as the shortest route for the movement of people between the capital and the Hokuriku region, the transport of goods, and trade.",
+   "quotes": [
+    "都と北陸地方を結ぶ人々の往来、物資の運搬や交易の最短路として高島は重要な拠点となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "近江中庄駅は、滋賀県高島市マキノ町にある西日本旅客鉄道（JR西日本）湖西線の駅である。駅前ロータリー内の停留所には高島市コミュニティバスの路線が発着する。",
+   "en": "Ōmi-Nakashō Station is a station on the Kosei Line operated by JR West in Makino Town, Takashima, Shiga Prefecture. Routes of the Takashima community bus serve the stop inside the station-front rotary.",
+   "quotes": [
+    "近江中庄駅（おうみなかしょうえき）は、滋賀県高島市マキノ町中庄にある、西日本旅客鉄道（JR西日本）湖西線の駅である。",
+    "駅前ロータリー内に「近江中庄駅」停留所があり、高島市コミュニティバスの路線が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近江中庄駅",
+    109295384
+   ],
+   [
+    "高島市",
+    112203580
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B3%B6%E5%B8%82",
+    "revision": 112203580,
+    "revision_time": "2026-12-18T16:18:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "市名の歴史と由来",
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q845794",
+    "chars": 3548
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高島の三尾と古代からの要路",
+     "quotes": [
+      "都と北陸地方を結ぶ人々の往来、物資の運搬や交易の最短路として高島は重要な拠点となる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

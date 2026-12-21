@@ -2,7 +2,7 @@
  "station_id": "Q7402824",
  "name_ja": "酒折駅",
  "town": "Q11644328",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -212,5 +212,80 @@
  "kana": {
   "name_ja": "酒折駅",
   "kana": "さかおりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "酒折駅の周辺は、伝承によると日本武尊が立ち寄り行宮とした酒折宮が創祀された地である。1926年に国鉄の駅として開業し、石材輸送のために必要と請願されて設置された。",
+   "en": "The area around Sakaori Station is the site where, according to legend, a legendary prince stopped and set up a temporary palace, and a shrine was later founded there. The station opened in 1926 as a JNR station, established at the request of people who said it was needed for transporting stone.",
+   "quotes": [
+    "伝承として日本武尊が東征の帰路、この地に立ち寄り行宮とし酒折宮の創祀を行う。",
+    "1926年（大正15年）2月11日：国鉄の駅として開業。一般駅。現在も駅周辺で採掘されている石材輸送のために必要と請願されての設置であった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "酒折駅は甲府市酒折一丁目にあるJR東日本中央本線の駅である。駅周辺は甲府市東部の住宅地で、山梨学院大学などの学生の利用が多い。",
+   "en": "Sakaori Station is on the Chūō Main Line operated by JR East, in Kofu. The area around the station is a residential district in eastern Kofu, and it is heavily used by students from a nearby university and others.",
+   "quotes": [
+    "酒折駅（さかおりえき）は、山梨県甲府市酒折一丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "同駅は甲府市東部の住宅地にあり、駅東方にある山崎三差路は、東京・新宿で甲州街道と分かれた青梅街道（青梅・大菩薩峠を経由）が、再び甲州街道と合流する交差点である。山梨学院大学、同短期大学及び同中学高等学校並びに同小学校に加え、山梨県立甲府東高等学校の最寄駅であるため、朝夕の通学時間帯を中心に学生・生徒・児童の利用が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）2月：現駅舎が竣工し、旧駅舎から移転。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "酒折駅",
+    111036741
+   ],
+   [
+    "酒折",
+    111036823
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒折",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E6%8A%98",
+    "revision": 111036823,
+    "revision_time": "2026-09-16T09:15:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E6%8A%98&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11644328",
+    "chars": 649
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "酒折駅の周りの歴史",
+     "quotes": [
+      "酒折駅（さかおりえき）は、山梨県甲府市酒折一丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5358715",
  "name_ja": "海田市駅",
  "town": "Q1347353",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -428,5 +428,110 @@
  "kana": {
   "name_ja": "海田市駅",
   "kana": "かいたいちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "海田市は、平安時代には開田荘と呼ばれる荘園だった。江戸時代には西国街道の宿場町として発展した。",
+   "en": "Kaitaichi was an estate called Kaita no shō in the Heian period. In the Edo period it developed as a post town on an old highway.",
+   "quotes": [
+    "平安時代には開田荘（かいたのしょう）と呼ばれる皇室領系の荘園だった。",
+    "江戸時代には西国街道の宿場町として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "海田市駅は広島県安芸郡海田町新町にあり、山陽本線と呉線の2路線が乗り入れる。橋上駅である。",
+   "en": "Kaitaichi Station is in Shinmachi, Kaita, Hiroshima Prefecture, and two lines run through it: the San’yō Main Line and the Kure Line. It is a station built on a footbridge over the tracks.",
+   "quotes": [
+    "海田市駅（かいたいちえき）は、広島県安芸郡海田町新町にある、西日本旅客鉄道（JR西日本）の駅。",
+    "山陽本線を所属線とし、呉線を加えた2路線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "開田荘",
+    "reading": "かいたのしょう",
+    "term_en": "Kaita estate",
+    "ja": "平安時代に海田市一帯にあった、皇室領系の荘園である。",
+    "en": "An estate in the Heian period covering the Kaitaichi area, one of the estates linked to the imperial household.",
+    "quotes": [
+     "平安時代には開田荘（かいたのしょう）と呼ばれる皇室領系の荘園だった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "二日市",
+    "reading": null,
+    "term_en": "Second-day market",
+    "ja": "海田町の街の中心と呼ばれた場所で、現在の日下橋付近にあった。",
+    "en": "A place known as the town center of Kaita, located near a present-day bridge.",
+    "quotes": [
+     "街の中心は二日市と呼ばれ、現在の日下橋付近にあった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "安芸木綿",
+    "reading": null,
+    "term_en": "Cotton from the Aki area",
+    "ja": "広島藩の特産品として生産された木綿である。",
+    "en": "Cotton cloth produced as a specialty of the Hiroshima domain.",
+    "quotes": [
+     "広島藩の特産品として安芸木綿が生産された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "海田市駅",
+    111215229
+   ],
+   [
+    "海田町",
+    112225212
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E7%94%B0%E7%94%BA",
+    "revision": 112225212,
+    "revision_time": "2026-12-20T09:57:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1347353",
+    "chars": 1602
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陽鉄道開通と西国街道の宿場町",
+     "quotes": [
+      "1894年（明治27年）の山陽鉄道開通に端を発する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

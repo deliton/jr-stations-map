@@ -2,7 +2,7 @@
  "station_id": "Q5374442",
  "name_ja": "枕崎駅",
  "town": "Q548493",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,121 @@
  "kana": {
   "name_ja": "枕崎駅",
   "kana": "まくらざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "枕崎は江戸時代には人口1000人に満たない寒村に過ぎなかったが、その後カツオ漁業によって発展した。近世末期以降は経済の中心が麓から浜辺の枕崎に移り、現在の市名に改められた。",
+   "en": "In the Edo period, Makurazaki was only a poor village with fewer than 1000 people, but it later developed through bonito fishing. From the late Edo period, the economic center moved from the foot of the mountain to the seaside Makurazaki, and the town was later renamed to its current city name.",
+   "quotes": [
+    "18世紀はじめまでは人口1000人に満たない寒村に過ぎなかったが、その後カツオ漁業によって発展した。",
+    "近世末期以降経済の中心が麓から浜辺の枕崎に移ったため、現在の市名に改められた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は2013年4月に市民の寄付により新たに落成した。枕崎市の中心市街地に位置し、指宿枕崎線の終着駅である。",
+   "en": "The station building was newly completed in April 2013 through donations from citizens. It is located in the central urban area of Makurazaki and is the terminus of the Ibusuki Makurazaki Line.",
+   "quotes": [
+    "移設後の駅には駅舎が設けられなかったが、市民の寄付により2013年4月に新たな駅舎が落成した。",
+    "枕崎市の中心市街地に位置する。",
+    "JRグループ日本最南端の路線である同線の終着駅であり、駅には「本土最南端の始発・終着駅」の碑が設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "夜間滞泊設定駅",
+    "reading": null,
+    "term_en": "Overnight stay designated station",
+    "ja": "夜間滞泊設定駅は、枕崎駅がそのように設定されている駅であることを示す語である。",
+    "en": "An overnight stay designated station is a term indicating that Makurazaki Station is set up as such a station.",
+    "quotes": [
+     "夜間滞泊設定駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "立行司",
+    "reading": null,
+    "term_en": "Top-rank sumo referee",
+    "ja": "立行司は、駅舎の相撲文字を書いた木村庄之助の身分である。",
+    "en": "Top-rank referee is the rank of the sumo referee who wrote the sumo characters on the station building.",
+    "quotes": [
+     "駅舎の「枕崎駅」の相撲文字は立行司の第36代木村庄之助（枕崎市出身）のものである。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "黒島流れ",
+    "reading": null,
+    "term_en": "Kuroshima shipwreck disaster",
+    "ja": "黒島流れは、1895年にカツオ漁業の帆船多数が黒島近海で難破した事故を指す語である。",
+    "en": "The Kuroshima shipwreck disaster refers to the 1895 accident in which many bonito fishing sailing ships were wrecked in waters near a nearby island.",
+    "quotes": [
+     "1895年（明治28年）7月24日、カツオ漁業の帆船多数が黒島近海で難破、713名が死亡。枕崎だけで411名の死者が出る（黒島流れ）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "枕崎駅",
+    111855054
+   ],
+   [
+    "枕崎市",
+    112228514
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "枕崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9E%95%E5%B4%8E%E5%B8%82",
+    "revision": 112228514,
+    "revision_time": "2026-12-20T14:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9E%95%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代年表",
+     "歴史 / 近現代年表 / 市町村合併"
+    ],
+    "qid": "Q548493",
+    "chars": 1042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通とカツオ漁業で発展した枕崎",
+     "quotes": [
+      "近世末期以降経済の中心が麓から浜辺の枕崎に移ったため、現在の市名に改められた。",
+      "さらに鉄道が開通することで他の地域に対して優位を得た。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 2013,
+     "quote": "2013年4月15日：新駅舎完成。同月28日に開業。"
+    }
+   }
+  ]
  }
 }

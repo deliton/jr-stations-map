@@ -2,7 +2,7 @@
  "station_id": "Q6455068",
  "name_ja": "府中駅",
  "town": "Q207309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,85 @@
  "kana": {
   "name_ja": "府中駅",
   "kana": "こうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "府中駅は1899年に開業した駅で、周辺は1967年に徳島市へ編入された名東郡国府町である。",
+   "en": "Kō Station is a station that opened in 1899, and the surrounding area is Kokufu Town, which was merged into Tokushima in 1967.",
+   "quotes": [
+    "1899年（明治32年）2月16日：開業。",
+    "1967年（昭和42年）1月1日 - 名東郡国府町を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "府中駅は徳島県徳島市国府町府中にある徳島線の駅である。2021年9月に簡易駅舎に建て替えられた。",
+   "en": "Kō Station is a station on the Tokushima Line in Tokushima, Tokushima Prefecture. In September 2021, the station building was rebuilt as a simplified station building.",
+   "quotes": [
+    "府中駅（こうえき）は、徳島県徳島市国府町府中にある、四国旅客鉄道（JR四国）徳島線の駅である。",
+    "2021年9月 - 簡易駅舎に建て替え。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "2021年9月 - 簡易駅舎に建て替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "府中駅 (徳島県)",
+    110845418
+   ],
+   [
+    "徳島市",
+    112225528
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "徳島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%B8%82",
+    "revision": 112225528,
+    "revision_time": "2026-12-20T10:24:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%B3%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後（昭和戦後）",
+     "歴史 / 平成",
+     "歴史 / 令和以後"
+    ],
+    "qid": "Q207309",
+    "chars": 6042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "府中駅の開業から現在まで",
+     "quotes": [
+      "1899年（明治32年）2月16日：開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

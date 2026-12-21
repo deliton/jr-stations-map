@@ -2,7 +2,7 @@
  "station_id": "Q5118987",
  "name_ja": "長府駅",
  "town": "Q203308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,105 @@
  "kana": {
   "name_ja": "長府駅",
   "kana": "ちょうふえき"
+ },
+ "story": {
+  "title": {
+   "ja": "長府の国府と長府藩の成立",
+   "en": "Kokufu of Chōfu and the Founding of Chōfu Domain",
+   "quotes": [
+    "7世紀 - 長門国国府を現在の長府に設置。",
+    "1600年（慶長5年） - 毛利秀元（長州藩主毛利輝元の養子）が長府に館を構え、長州藩の支藩として長府藩が成立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "長府は古代に長門国の国府が置かれた地である。江戸時代には長州藩の支藩である長府藩が成立した。",
+   "en": "Chōfu was the site of the provincial capital of the former province in ancient times. In the Edo period, the Chōfu Domain, a branch domain of its parent domain, was established.",
+   "quotes": [
+    "7世紀 - 長門国国府を現在の長府に設置。",
+    "1600年（慶長5年） - 毛利秀元（長州藩主毛利輝元の養子）が長府に館を構え、長州藩の支藩として長府藩が成立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "長府駅は山口県下関市にあり、山陽本線の駅である。ICカード「ICOCA」の利用が可能である。",
+   "en": "Chōfu Station is in Shimonoseki, Yamaguchi Prefecture, and is a station on the San’yō Main Line. The IC card ICOCA can be used.",
+   "quotes": [
+    "長府駅（ちょうふえき）は、山口県下関市長府松小田本町にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "2023年（令和5年）4月1日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "関門連絡船",
+    "reading": null,
+    "term_en": "connecting ferry across the Kanmon Strait",
+    "ja": "関門連絡船は、門司港との間に就航した定期航路である。",
+    "en": "The Kanmon connecting ferry was a regular route that operated between Mojikō and another port.",
+    "quotes": [
+     "1898年（明治31年） - 山陽鉄道子会社により門司港との間に定期航路（関門連絡船）が就航。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "特定重要港湾",
+    "reading": null,
+    "term_en": "specified important port",
+    "ja": "特定重要港湾は、現在名では国際拠点港湾と呼ばれる港湾である。",
+    "en": "A specified important port is a port that is now called an international hub port.",
+    "quotes": [
+     "1951年（昭和26年） - 下関港を特定重要港湾（現在名＝国際拠点港湾）に指定。下関漁港が特定第3種漁港に指定。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2012,
+   "quote": "2012年（平成24年）3月17日：長府駅橋上駅舎完成及び自由通路開通に伴う記念式典を開催・使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長府駅",
+    111504273
+   ],
+   [
+    "下関市",
+    112225253
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82",
+    "revision": 112225253,
+    "revision_time": "2026-12-20T10:00:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 戦国時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治から第二次大戦まで",
+     "歴史 / 戦後から昭和後期",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q203308",
+    "chars": 6088
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357538",
  "name_ja": "山北駅",
  "town": "Q370478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,114 @@
  "kana": {
   "name_ja": "山北駅",
   "kana": "やまきたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の町として栄えた山北",
+   "en": null,
+   "quotes": [
+    "山間部にありながらも山北は鉄道の町として栄えた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "補機",
+    "reading": null,
+    "term_en": "Helper locomotive",
+    "ja": "補機とは、御殿場経由の勾配区間で補助として連結された機関車である。",
+    "en": "A helper locomotive is a locomotive connected as an auxiliary on the gradient section via Gotemba.",
+    "quotes": [
+     "御殿場経由のルートには25パーミル（1000 m進むと25 m標高が上がる勾配）という鉄道にとっては厳しい勾配区間が連続し、補助機関車（補機）による補助なしでは通過できなかった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "山北機関区",
+    "reading": null,
+    "term_en": "Yamakita locomotive depot",
+    "ja": "山北機関区は、山北駅構内に設置された補機の機関区であり、1943年5月15日に廃止された。",
+    "en": "Yamakita locomotive depot was a depot for helper locomotives installed within the grounds of Yamakita Station, and it was abolished on May 15, 1943.",
+    "quotes": [
+     "その補機の機関区が駅構内に設置された。",
+     "5月15日：山北機関区廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "丹那トンネル",
+    "reading": null,
+    "term_en": "",
+    "ja": "丹那トンネルの開通により、東海道本線が熱海経由のルートに変更された。",
+    "en": "The opening of a long mountain tunnel changed the Tōkaidō Main Line to a route via Atami.",
+    "quotes": [
+     "しかし、1934年（昭和9年）の丹那トンネル開通を機に、駅の賑わいは消えていった。",
+     "トンネルの開通によって東海道本線が熱海経由のルートに変更され、山北を通る路線が「御殿場線」という地方路線となったためである。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山北駅",
+    112209633
+   ],
+   [
+    "山北町",
+    112117765
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山北町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8C%97%E7%94%BA",
+    "revision": 112117765,
+    "revision_time": "2026-12-12T03:47:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8C%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q370478",
+    "chars": 350
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山北駅の周りは、鉄道が開通するまで何もなかった山間の集落だった。御殿場経由の勾配区間を越える要衝の駅を擁する町となり、活況を呈するようになった。",
+     "quotes": [
+      "鉄道が開通するまで何もなかった山間の集落は、「函嶺越え」の要衝の駅を擁する町となり、活況を呈するようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山北駅は神奈川県山北町にあり、東海旅客鉄道（JR東海）御殿場線の駅である。現在は普通列車のみが停車する駅であり、小田急から乗り入れる特急ふじさん号は通過する。",
+     "quotes": [
+      "現在は普通列車のみの停車駅であり、小田急から乗り入れる特急ふじさん号も通過する。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Yamakita, a Town That Prospered as a Railway Town"
+   }
+  ]
  }
 }

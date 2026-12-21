@@ -2,7 +2,7 @@
  "station_id": "Q7677206",
  "name_ja": "鷹ノ巣駅",
  "town": "Q653545",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -358,5 +358,91 @@
  "kana": {
   "name_ja": "鷹ノ巣駅",
   "kana": "たかのすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奥羽北線の駅として開業",
+   "en": "Opened as a station on the former line",
+   "quotes": [
+    "官設鉄道である奥羽北線（現在の奥羽本線）の一般駅として鷹ノ巣駅が北秋田郡鷹巣町に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鷹ノ巣駅は1900年に官設鉄道である奥羽北線の一般駅として開業した。1934年には国鉄阿仁合線が開業した。",
+   "en": "Takanosu Station opened in 1900 as an ordinary station on the former line, a government-built railway. In 1934 a JNR line opened.",
+   "quotes": [
+    "官設鉄道である奥羽北線（現在の奥羽本線）の一般駅として鷹ノ巣駅が北秋田郡鷹巣町に開業。",
+    "国鉄阿仁合線が開業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鷹ノ巣駅は北秋田市にあるJR東日本奥羽本線の駅である。特急「つがる（スーパーつがる）」3往復が停車する。",
+   "en": null,
+   "quotes": [
+    "鷹ノ巣駅（たかのすえき）は、秋田県北秋田市松葉町にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "特急「つがる（スーパーつがる）」（秋田駅 - 青森駅）3往復が停車し（秋田駅まで約1時間10分）、急行「もりよし」（阿仁合駅・角館駅方面）が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1959,
+   "quote": "1959年（昭和34年）10月：現駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鷹ノ巣駅",
+    112189068
+   ],
+   [
+    "北秋田市",
+    112196875
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北秋田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E7%A7%8B%E7%94%B0%E5%B8%82",
+    "revision": 112196875,
+    "revision_time": "2026-12-18T06:54:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E7%A7%8B%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 事故・災害"
+    ],
+    "qid": "Q653545",
+    "chars": 1142
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "つがる",
+     "en": "Tsugaru"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Takanosu Station is a station on the Ōu Main Line of JR East in Kitaakita. Three round trips of the limited express Tsugaru (Super Tsugaru) stop here."
+   }
+  ]
  }
 }

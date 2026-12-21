@@ -2,7 +2,7 @@
  "station_id": "Q800981",
  "name_ja": "蒲田駅",
  "town": "Q217234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -484,5 +484,84 @@
  "kana": {
   "name_ja": "蒲田駅",
   "kana": "かまたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄東海道本線の駅としての歩み",
+   "en": "A history as a station on the JNR Tōkaidō Main Line",
+   "quotes": [
+    "1904年（明治37年）4月11日：国鉄東海道本線の駅が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は旧蒲田区を代表する繁華街である。旧蒲田区は1932年に蒲田区として誕生し、1947年に大森区と合併して大田区が成立した。",
+   "en": "The area around the station is a major shopping district of the former Kamata Ward. Kamata Ward was founded in 1932 and merged with Ōmori Ward in 1947 to form Ota Ward.",
+   "quotes": [
+    "官公庁が集まる大田区の行政の中心地であるとともに、区南部（旧蒲田区）を代表する繁華街である。",
+    "1932年（昭和7年）10月1日：記町村が東京市に編入され、大森・入新井・池上・馬込・東調布の5町域をもって大森区が、羽田・蒲田・矢口・六郷の4町域をもって蒲田区がそれぞれ誕生した。",
+    "大森区と蒲田区が合併し、大田区が成立。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "蒲田駅は大田区にあり、JR東日本と東急電鉄の駅である。駅ビルのグランデュオ蒲田は、2008年にパリオとサンカマタが統合されて開業している。",
+   "en": "Kamata Station is in Ota Ward and is a station of JR East and Tokyu Corporation. The station building, which opened in 2008, was created when two earlier shopping complexes merged.",
+   "quotes": [
+    "蒲田駅（かまたえき）は、東京都大田区にある、東日本旅客鉄道（JR東日本）・東急電鉄の駅である。",
+    "2008年（平成20年）4月16日：パリオとサンカマタが統合。同時に駅ビル「グランデュオ蒲田」開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蒲田駅",
+    111878554
+   ],
+   [
+    "大田区",
+    112223554
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大田区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8C%BA",
+    "revision": 112223554,
+    "revision_time": "2026-12-20T07:30:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%B0%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称の由来"
+    ],
+    "qid": "Q217234",
+    "chars": 2712
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2008年（平成20年）4月16日に「グランデュオ蒲田」として開業した。"
+    }
+   }
+  ]
  }
 }

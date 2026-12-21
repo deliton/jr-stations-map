@@ -2,7 +2,7 @@
  "station_id": "Q844185",
  "name_ja": "保土ケ谷駅",
  "town": "Q1192964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -422,5 +422,130 @@
  "kana": {
   "name_ja": "保土ケ谷駅",
   "kana": "ほどがやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅周辺は東海道の宿場の一つである保土ヶ谷宿があった所である。駅の周辺にはいくつかの史跡が散在している。",
+   "en": "The area around this station was the site of the Hodogaya post town, one of the post towns on the Tōkaidō. Several historic sites are scattered around the station.",
+   "quotes": [
+    "当駅周辺は東海道の宿場の一つである保土ヶ谷宿があった所であり、駅の周辺にはいくつかの史跡が散在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は神奈川県横浜市保土ケ谷区岩井町にある、東日本旅客鉄道（JR東日本）の駅である。1981年2月1日から現行の橋上駅舎が供用開始されている。",
+   "en": "This station is in Iwai Town, Hodogaya Ward, Yokohama, Kanagawa Prefecture, and is operated by JR East. The current elevated station building has been in service since February 1, 1981.",
+   "quotes": [
+    "保土ケ谷駅（ほどがやえき）は、神奈川県横浜市保土ケ谷区岩井町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "1981年（昭和56年）2月1日に現行の橋上駅舎が供用開始されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "SM分離",
+    "reading": null,
+    "term_en": "SM separation",
+    "ja": "SM分離は、東海道本線と横須賀線の列車が同じ線路を共用していたものを、貨物線を利用して分離することである。",
+    "en": "SM separation separates trains of the Tōkaidō Main Line and Yokosuka Line, which had shared the same tracks, by using a freight line.",
+    "quotes": [
+     "東海道線と横須賀線の列車は同じ線路を共用してきたが、貨物線を利用して分離を行うことになり（SM分離）"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1981,
+   "quote": "1981年（昭和56年）2月1日に現行の橋上駅舎が供用開始されている。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "保土ケ谷駅",
+    111878263
+   ],
+   [
+    "保土ケ谷区",
+    112229430
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "保土ケ谷区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BF%9D%E5%9C%9F%E3%82%B1%E8%B0%B7%E5%8C%BA",
+    "revision": 112229430,
+    "revision_time": "2026-12-20T16:14:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BF%9D%E5%9C%9F%E3%82%B1%E8%B0%B7%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 区域の変遷",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q1192964",
+    "chars": 2095
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東海道本線の短絡線と駅の変遷",
+     "quotes": [
+      "1898年（明治31年）8月1日に短絡線の方が本線となり、こちら経由で神奈川 - 大船間の複線化が実施された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "短絡線",
+     "text": "短絡線は、神奈川駅と当駅を結ぶ路線であり、初代横浜駅でのスイッチバックを避けるための路線である。",
+     "quotes": [
+      "この折り返しは輸送上の大きな障害となっていたこともあり、その後日清戦争が勃発して輸送量が増加した折に、陸軍省の依頼で神奈川駅と当駅の間を短絡する路線が1894年（明治27年）9月下旬に開通した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "客貨分離",
+     "text": "客貨分離は、旅客と貨物が別線路を走行するようにすることである。",
+     "quotes": [
+      "同時に桜木町駅と当駅を結ぶ路線、神奈川駅と当駅を結ぶ短絡線は廃止となった。",
+      "鶴見から当駅までの貨物線がつながり、旅客と貨物が別線路を走行するようになった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "榛谷御厨",
+     "text": "榛谷御厨は、鎌倉時代に伊勢神宮に寄進された荘園であり、「はんがや」が「ほどがや」に転訛したという説がある。",
+     "quotes": [
+      "この伊勢神宮の荘園は榛谷御厨（はんがやみくりや）と呼ばれ、「はんがや」が「ほどがや」へ転訛したという説がある（榛谷氏を参照）。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

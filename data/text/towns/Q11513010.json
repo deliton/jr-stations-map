@@ -2,7 +2,7 @@
  "town_id": "Q11513010",
  "name_ja": "星置",
  "name_en": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -80,7 +80,9 @@
    "quotes": [
     "1857年（安政4年） - 中川金之助・中島彦左衛門が住みつく。札幌越新道が開削される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1964年に東京オリンピックの聖火リレーが星置を通過した。",
@@ -88,7 +90,9 @@
    "quotes": [
     "1964年（昭和39年） - 東京オリンピックの聖火リレーが星置を通過する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東京オリンピックの聖火リレー",
+   "title_en": "Tokyo Olympics torch relay"
   },
   {
    "ja": "2007年に星置スケート場で映画「スマイル 聖夜の奇跡」のロケが行われた。",
@@ -96,7 +100,9 @@
    "quotes": [
     "2007年（平成19年） - 星置スケート場で映画「スマイル 聖夜の奇跡」のロケが行われる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "星置スケート場での映画ロケ",
+   "title_en": "Film shoot at Hoshioki skating rink"
   }
  ],
  "dropped": [
@@ -112,5 +118,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "中川金之助と中島彦左衛門の入植"
+  }
+ ]
 }

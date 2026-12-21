@@ -2,7 +2,7 @@
  "station_id": "Q869763",
  "name_ja": "津駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -466,5 +466,95 @@
  "kana": {
   "name_ja": "津駅",
   "kana": "つえき"
+ },
+ "story": {
+  "title": {
+   "ja": "関西鉄道の駅として開業",
+   "en": "Opened as a Kansai Railway station",
+   "quotes": [
+    "1891年（明治24年）11月4日：関西鉄道の駅として、津支線亀山 - 津間全通時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "津は津藩藤堂氏の城下町として栄え、江戸時代には伊勢参りの宿場町としても栄えた。",
+   "en": "Tsu prospered as the castle town of the Tsu Domain, ruled by a local daimyo family, and in the Edo period it also flourished as a post town on the pilgrimage route to Ise.",
+   "quotes": [
+    "津藩藤堂氏の城下町として栄え、ポルトガル人やスペイン人の衣装を模した仮装行列を起源とし、後には「朝鮮通信使」などの影響も受けたとされる「唐人おどり」が伝承され（現在、三重県の無形民俗文化財である。）、毎年秋に行われる津まつりで披露されている。",
+    "江戸時代には伊勢参りの宿場町としても栄え、伊勢音頭の歌詞に「伊勢は津でもつ 津は伊勢でもつ 尾張名古屋は城でもつ」と歌われるほどの活況を呈した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "津駅は三重県津市にある、JR東海・近鉄・伊勢鉄道の駅である。JR東海の紀勢本線、近鉄の名古屋線、伊勢鉄道の伊勢線の3路線が乗り入れ、接続駅となっている。",
+   "en": "Tsu Station is in Tsu, Mie Prefecture. It is a junction served by JR Central, Kintetsu Railway and a private railway company. Three lines run through it: the Kisei Main Line of JR Central, the Nagoya Line of Kintetsu Railway, and the line of the private railway company.",
+   "quotes": [
+    "津駅（つえき）は、三重県津市羽所町にある、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）・伊勢鉄道の駅である。",
+    "JR東海の紀勢本線、近鉄の名古屋線、伊勢鉄道の伊勢線の3路線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津駅",
+    112168096
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "津",
+     "text": "船舶の碇泊する所、ふなつきや港の意味を表す語である。",
+     "quotes": [
+      "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1973,
+     "quote": "3月21日：駅ビル全面開業。"
+    }
+   }
+  ]
  }
 }

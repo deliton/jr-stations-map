@@ -2,7 +2,7 @@
  "station_id": "Q5356502",
  "name_ja": "小田駅",
  "town": "Q825166",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,95 @@
  "kana": {
   "name_ja": "小田駅",
   "kana": "おだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小田駅の周辺は、大正時代から昭和30年代にかけて繊維工業の町となった地域である。出雲市には大正時代から昭和30年代にかけて、出雲製織（のち大和紡績）、郡是製糸、鐘淵紡績などの工場がつくられた。",
+   "en": "Oda Station's surroundings are an area that became a textile town from 1912 to 1964. In Izumo, factories were built from 1912 to 1964, including those of a weaving company (later Yamato Spinning), a silk-reeling company, and a spinning company.",
+   "quotes": [
+    "大正時代から昭和30年代（1917年–1964年）にかけては、出雲製織（のち大和紡績）、郡是製糸、鐘淵紡績などの工場がつくられ、繊維工業の町となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小田駅は島根県出雲市多伎町にあり、西日本旅客鉄道山陰本線の駅である。2005年2月10日に多伎町循環バスのバスターミナルを併設した新駅舎が竣工し、その駅舎が今の駅舎である。",
+   "en": "Oda Station is in a town of Izumo, Shimane Prefecture, and is a station on the JR West San'in Main Line. On February 10, 2005, a new station building was completed that includes the bus terminal for the town's loop bus, and that building is the current station building.",
+   "quotes": [
+    "【冒頭】\n小田駅（おだえき）は、島根県出雲市多伎町多岐にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2005年（平成17年）2月10日：多伎町循環バス（現・多伎循環バス）バスターミナルを併設した新駅舎竣工。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "2005年（平成17年）2月10日：多伎町循環バス（現・多伎循環バス）バスターミナルを併設した新駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小田駅 (島根県)",
+    110961624
+   ],
+   [
+    "出雲市",
+    112224772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "revision": 112224772,
+    "revision_time": "2026-12-20T09:25:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近代",
+     "歴史 / 中世～近代 / 雲州木綿",
+     "歴史 / 中世～近代 / 繊維工業の町",
+     "歴史 / 第二次大戦以降",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q825166",
+    "chars": 3050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と繊維工業の町",
+     "quotes": [
+      "1913年（大正2年）11月21日：鉄道院山陰本線出雲今市駅（現・出雲市駅） - 当駅間延伸時に終着駅として開設。客貨取扱開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅とは、駅に係員がいない駅である。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

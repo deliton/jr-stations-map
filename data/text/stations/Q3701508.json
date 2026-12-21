@@ -2,7 +2,7 @@
  "station_id": "Q3701508",
  "name_ja": "伊賀上野駅",
  "town": "Q460820",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -378,5 +378,77 @@
  "kana": {
   "name_ja": "伊賀上野駅",
   "kana": "いがうえのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "伊賀上野駅は三重県伊賀市にあるJR西日本と伊賀鉄道の駅である。JR関西本線と伊賀鉄道伊賀線が乗り入れ、駅の南側には服部川が流れ、駅付近は民家が多い。",
+   "en": "Iga-Ueno Station is a station in Iga, Mie Prefecture, served by JR West and a local private railway company. The Kansai Main Line and a local railway line run into the station. A river flows south of the station, and the area around the station has many houses.",
+   "quotes": [
+    "伊賀上野駅（いがうえのえき）は、三重県伊賀市三田にある、西日本旅客鉄道（JR西日本）・伊賀鉄道の駅である。",
+    "駅から少し離れた南側を服部川が流れる。駅付近は民家が多いが、川の辺りは田畑が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊賀上野駅",
+    111970457
+   ],
+   [
+    "伊賀市",
+    112203439
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E5%B8%82",
+    "revision": 112203439,
+    "revision_time": "2026-12-18T16:01:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q460820",
+    "chars": 261
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と駅名改称の歴史",
+     "quotes": [
+      "1897年（明治30年）\n1月15日：関西鉄道の路線として柘植駅 - 当駅間が開通した際に、同社の上野駅（一般駅）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊賀上野駅の周辺は、1897年に関西鉄道の上野駅として開業して以降、鉄道の要衝として発展した。1916年に伊賀上野駅に改称され、伊賀鉄道伊賀線も接続する。",
+     "quotes": [
+      "1897年（明治30年）\n1月15日：関西鉄道の路線として柘植駅 - 当駅間が開通した際に、同社の上野駅（一般駅）として開業。",
+      "1916年（大正5年）9月11日：駅名を伊賀上野駅に改称。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4207957",
  "name_ja": "富士見町駅",
  "town": "Q320964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -55,7 +55,7 @@
  ],
  "about": {
   "ja": "富士見町駅は、鳥取県米子市にある、西日本旅客鉄道（JR西日本）境線の駅である。妖怪の名前から取られた愛称として、「ざしきわらし駅」と名付けられている。",
-  "en": null,
+  "en": "Fujimichō Station is a station on the Sakai Line operated by JR West (West Japan Railway Company) in Yonago, Tottori Prefecture. It has been given a nickname taken from the name of a yokai (folklore spirit), and is known as the yokai-themed station.",
   "quotes": [
    "富士見町駅（ふじみちょうえき）は、鳥取県米子市冨士見町にある、西日本旅客鉄道（JR西日本）境線の駅である。",
    "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「ざしきわらし駅」と名付けられている。"
@@ -98,5 +98,110 @@
  "kana": {
   "name_ja": "富士見町駅",
   "kana": "ふじみちょうえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "米子城の城下町完成",
+   "en": null,
+   "quotes": [
+    "1602年（慶長7年）に米子城の築城工事で城下町が完成したといわれている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "当駅がある米子市では、1602年に米子城の築城工事で城下町が完成したといわれている。1927年に西伯郡米子町が市制施行して米子市となる。",
+   "en": "Yonago City, where this station is located, is said to have completed its castle town in 1602 with the construction of Yonago Castle. In 1927 Yonago Town became Yonago City.",
+   "quotes": [
+    "1602年（慶長7年）に米子城の築城工事で城下町が完成したといわれている。",
+    "1927年4月1日 - 西伯郡米子町が鳥取県下で2番目に市制施行して、米子市となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "富士見町駅は鳥取県米子市にあるJR西日本境線の駅である。愛称は「ざしきわらし駅」であり、JR西日本後藤総合車両所・本所の最寄駅である。",
+   "en": null,
+   "quotes": [
+    "富士見町駅（ふじみちょうえき）は、鳥取県米子市冨士見町にある、西日本旅客鉄道（JR西日本）境線の駅である。",
+    "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「ざしきわらし駅」と名付けられている。",
+    "JR西日本後藤総合車両所・本所の最寄駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "実キロ",
+    "reading": null,
+    "term_en": "actual distance",
+    "ja": "実際の距離のことである。",
+    "en": "It means the actual distance.",
+    "quotes": [
+     "隣駅の博労町駅との駅間距離は営業キロが0.5kmと設定されているが、実際の距離（実キロ）は約420mであり、JR全路線の中で実質的な最短駅間距離である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富士見町駅 (鳥取県)",
+    111068396
+   ],
+   [
+    "米子市",
+    112204329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米子市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82",
+    "revision": 112204329,
+    "revision_time": "2026-12-18T17:52:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 古代 / 中世",
+     "歴史 / 古代 / 近世",
+     "歴史 / 古代 / 近代",
+     "歴史 / 古代 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q320964",
+    "chars": 3059
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "ざしきわらし",
+     "en": "Zashiki Warashi"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Yonago Castle Town Completed"
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Fujimichō Station is a station on the Sakai Line of JR West in Yonago City, Tottori Prefecture. Its nickname is Zashiki Warashi Station, and it is the nearest station to the main office of JR West's Gotō rolling stock depot."
+   }
+  ]
+ },
+ "retranslated": 1
 }

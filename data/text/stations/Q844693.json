@@ -2,7 +2,7 @@
  "station_id": "Q844693",
  "name_ja": "八王子みなみ野駅",
  "town": "Q11279177",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -153,5 +153,85 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "みなみ野シティの街開きと駅",
+   "en": "Opening of a New Development and Its Station",
+   "quotes": [
+    "横浜線内で最も新しく、駅西側に広がる住宅・都市整備公団（現・都市再生機構）が開発主導となったみなみ野シティ（八王子ニュータウン）の街開きに合わせて開業した駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅西側に広がるみなみ野シティは、住宅・都市整備公団が開発主導となった街である。駅は、その街開きに合わせて1997年4月1日に開業した。",
+   "en": "The Minamino City development spreads out on the west side of the station. It is a town led by the Housing and Urban Development Corporation.",
+   "quotes": [
+    "横浜線内で最も新しく、駅西側に広がる住宅・都市整備公団（現・都市再生機構）が開発主導となったみなみ野シティ（八王子ニュータウン）の街開きに合わせて開業した駅である。",
+    "1997年（平成9年）4月1日：開業。開業当初より自動改札機を設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "八王子市みなみ野一丁目にある、JR東日本横浜線の駅である。駅東側には大型マンション「レジデンシアみなみ野」と雑居ビル「ミクリスシティー」が完成し、駅東側ロータリーが整備された。",
+   "en": "The station is on the JR East Yokohama Line in Hachiōji. On the east side, a large condominium and a multi-tenant building have been completed, and the east-side rotary has been improved.",
+   "quotes": [
+    "東京都八王子市みなみ野一丁目にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
+    "駅東側は、駅開業から10年近く空き地だったが、駅直結プロジェクトとして大型マンション「レジデンシアみなみ野」と雑居ビル「ミクリスシティー」が2009年2月ごろに完成し、自家用車・タクシー用の駅東側ロータリーが整備された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八王子みなみ野駅",
+    111891508
+   ],
+   [
+    "みなみ野",
+    112162753
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなみ野",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%BF%E9%87%8E",
+    "revision": 112162753,
+    "revision_time": "2026-12-15T14:03:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%BF%E9%87%8E&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11279177",
+    "chars": 546
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "都市再生機構",
+     "text": "都市再生機構は、住宅・都市整備公団の現在の名称である。",
+     "quotes": [
+      "駅西側に広がる住宅・都市整備公団（現・都市再生機構）が開発主導となったみなみ野シティ"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11554944",
  "name_ja": "泉郷駅",
  "town": "Q1205448",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,5 +140,92 @@
  "kana": {
   "name_ja": "泉郷駅",
   "kana": "いずみごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "泉郷駅の開業から無人化まで",
+   "en": "Izumigō Station, from Opening to Unstaffing",
+   "quotes": [
+    "1934年（昭和9年）12月4日：開業。",
+    "1970年（昭和45年）10月1日：貨物および荷物扱いを廃止。無人化。駅事務室を民間タクシーの営業所として貸し出し、乗車券発売を委託した簡易委託駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "玉川村は1955年に泉村と須釜村の合併で誕生した。泉郷駅は1934年に開業し、1970年に無人化された。",
+   "en": "Tamakawa Village was formed in 1955 when two neighboring villages merged. Izumigō Station opened in 1934 and was made unstaffed in 1970.",
+   "quotes": [
+    "1955年（昭和30年）3月31日 - 泉村、須釜村が合併し、玉川村が誕生。",
+    "1934年（昭和9年）12月4日：開業。",
+    "1970年（昭和45年）10月1日：貨物および荷物扱いを廃止。無人化。駅事務室を民間タクシーの営業所として貸し出し、乗車券発売を委託した簡易委託駅となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "泉郷駅は福島県石川郡玉川村にあり、東日本旅客鉄道の水郡線の駅である。時期は不明だが、簡易委託を解除して完全無人化されている。",
+   "en": "Izumigō Station is in Tamakawa Village, Fukushima Prefecture, and is a station on the JR East Suigun Line. The date is unknown, but the station has since become fully unstaffed, with its entrusted ticket sales ended.",
+   "quotes": [
+    "泉郷駅（いずみごうえき）は、福島県石川郡玉川村大字小高字中村前にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "時期不明：簡易委託を解除し、完全無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Entrusted-sales station",
+    "ja": "駅の乗車券発売を民間に委託した駅である。",
+    "en": "A station where ticket sales are entrusted to a private company.",
+    "quotes": [
+     "1970年（昭和45年）10月1日：貨物および荷物扱いを廃止。無人化。駅事務室を民間タクシーの営業所として貸し出し、乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年・令和元年）：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "泉郷駅",
+    111938605
+   ],
+   [
+    "玉川村",
+    112197439
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉川村",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%B7%9D%E6%9D%91",
+    "revision": 112197439,
+    "revision_time": "2026-12-18T07:40:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E5%B7%9D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 村域の変遷"
+    ],
+    "qid": "Q1205448",
+    "chars": 152
+   }
+  ],
+  "dropped": []
  }
 }

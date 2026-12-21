@@ -2,7 +2,7 @@
  "station_id": "Q6961361",
  "name_ja": "鯰田駅",
  "town": "Q328605",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,91 @@
  "kana": {
   "name_ja": "鯰田駅",
   "kana": "なまずたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鯰田駅の周りは、飯塚市北部の鯰田地区の一角である。明治期に筑豊炭田が発展して炭坑労働者が移住し、人口が急増した。",
+   "en": "Around Namazuta Station is a corner of Namazuta district in northern Iizuka City. In the Meiji period, a nearby coal mining area developed and miners moved in, and the population rapidly increased.",
+   "quotes": [
+    "飯塚市北部の鯰田地区の一角にある。",
+    "周辺一帯は筑豊炭田と呼ばれ発展し、国の基幹産業となった。飯塚市は筑豊地域の中心部となり、全国各地や外地から多くの炭坑労働者が移住し、人口が急増した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鯰田駅は、飯塚市にある九州旅客鉄道筑豊本線（福北ゆたか線）の駅である。2013年2月25日に新駅舎で営業を開始し、2015年3月14日に無人化された。",
+   "en": "Namazuta Station is a station in Iizuka City on the JR Kyushu Chikuhō Main Line (Fukuhoku Yutaka Line). It began operations in a new station building on February 25, 2013, and became unstaffed on March 14, 2015.",
+   "quotes": [
+    "鯰田駅（なまずたえき）は、福岡県飯塚市鯰田にある、九州旅客鉄道（JR九州）筑豊本線（福北ゆたか線）の駅である。",
+    "2013年（平成25年）2月25日：新駅舎で営業開始。",
+    "2015年（平成27年）3月14日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鯰田駅",
+    111761536
+   ],
+   [
+    "飯塚市",
+    112226175
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯塚市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%A1%9A%E5%B8%82",
+    "revision": 112226175,
+    "revision_time": "2026-12-20T11:14:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%A1%9A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代 - 昭和時代",
+     "歴史 / 平成時代以降",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 町勢・市勢の推移",
+     "歴史 / 主な事件・事故・社会問題など"
+    ],
+    "qid": "Q328605",
+    "chars": 2820
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉱と遠賀川に囲まれた鯰田の歴史",
+     "quotes": [
+      "鯰田駅（なまずたえき）は、福岡県飯塚市鯰田にある"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2013,
+     "quote": "2013年（平成25年）2月25日：新駅舎で営業開始。"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5356094",
  "name_ja": "富士宮駅",
  "town": "Q496072",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -312,5 +312,81 @@
  "kana": {
   "name_ja": "富士宮駅",
   "kana": "ふじのみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の北口側の市街地は、富士山本宮浅間大社の門前町として発展した地域である。",
+   "en": "The urban area on the north exit side of the station developed as the approach town of a well-known shrine.",
+   "quotes": [
+    "北口側の市街地は富士山本宮浅間大社の門前町として発展した地域で"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "富士宮駅は静岡県富士宮市にあり、東海旅客鉄道（JR東海）身延線の駅である。特急ふじかわの停車駅の一つであり、北口駅前には橋上駅舎に繋がるペデストリアンデッキが整備されている。",
+   "en": "Fujinomiya Station is in Fujinomiya, Shizuoka Prefecture, and is a station on the Minobu Line operated by JR Central. It is one of the stops of a limited express train, and a pedestrian deck connecting to the elevated station building has been built at the north exit station front.",
+   "quotes": [
+    "富士宮駅（ふじのみやえき）は、静岡県富士宮市中央町にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "特急「ふじかわ」の停車駅の一つであり、1日当たり乗車客が約2000人と身延線の中間駅では最も乗降客の多い駅である。",
+    "北口駅前には、橋上駅舎に繋がるペデストリアンデッキが整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富士宮駅",
+    109935287
+   ],
+   [
+    "富士宮市",
+    112200329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82",
+    "revision": 112200329,
+    "revision_time": "2026-12-18T11:30:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世以降",
+     "行政 / 行政の歴史",
+     "行政 / 現代の歴史",
+     "出身人物 / 歴史人物"
+    ],
+    "qid": "Q496072",
+    "chars": 3144
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富士宮市の代表駅の歴史",
+     "quotes": [
+      "当駅は富士宮市の代表駅であり、富士宮市中心市街地に位置している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

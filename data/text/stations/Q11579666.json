@@ -2,7 +2,7 @@
  "station_id": "Q11579666",
  "name_ja": "新白島駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,94 @@
  "kana": {
   "name_ja": "新白島駅",
   "kana": "しんはくしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新白島駅は広島市中区西白島町にあり、JR山陽本線・可部線と広島高速交通のアストラムラインが乗り入れる乗換駅である。",
+   "en": "Shin-Hakushima Station is located in Naka Ward, Hiroshima, and is a transfer station where JR San’yō Main Line and Kabe Line trains run through, along with the rapid transit line operated by Hiroshima Rapid Transit.",
+   "quotes": [
+    "新白島駅（しんはくしまえき）は、広島県広島市中区西白島町にある、西日本旅客鉄道（JR西日本）・広島高速交通の駅である。",
+    "JR山陽本線（広島方面 - 西広島・宮島口・岩国方面）",
+    "JR可部線（広島 - 下祗園・緑井・可部・あき亀山方面）",
+    "■ アストラムライン（本通・県庁前方面 - 中筋・長楽寺・広域公園前方面）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新白島駅",
+    110172144
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "白島新駅設置をめぐる経緯",
+     "quotes": [
+      "2003年（平成15年）11月：国土交通省中国地方整備局、国土交通省中国運輸局、広島市、西日本旅客鉄道、広島高速交通で構成するJR白島新駅設置検討協議会を設置。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新白島駅の周辺は、古代には太田川デルタが形成されていない海辺であり、江戸時代には広島藩の首府である広島城下の拡大とともに干拓が進められた地域である。",
+     "quotes": [
+      "古代には太田川デルタは未だ形成されておらず、可部付近まで海が入り込んでいたと考えられている。",
+      "毛利氏による 広島城築城開始後は福島氏や淺野氏によりデルタの開発は継続された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは、太田川デルタの形成に寄与した砂鉄採取の方法である。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

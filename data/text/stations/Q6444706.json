@@ -2,7 +2,7 @@
  "station_id": "Q6444706",
  "name_ja": "国見駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,5 +283,83 @@
  "kana": {
   "name_ja": "国見駅",
   "kana": "くにみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "国見駅は宮城県仙台市青葉区にあるJR東日本仙山線の駅である。駅の北側と東側は住宅地であり、南側と西側は雑木林となっている。",
+   "en": "Kunimi Station is a station on the Senzan Line of JR East in Aoba Ward, Sendai, Miyagi Prefecture. The north and east sides of the station are residential areas, and the south and west sides are mixed woodland.",
+   "quotes": [
+    "国見駅（くにみえき）は、宮城県仙台市青葉区荒巻字坊主門にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+    "駅の北側と東側は住宅地であり、南側と西側は雑木林となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国見駅 (宮城県)",
+    111954270
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仙台市の町場と国府の歴史",
+     "quotes": [
+      "都市としての仙台の歴史は、慶長5年12月24日（1601年1月28日）の伊達政宗による仙台城の建設に始まる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "no quote",
+    "item": {
+     "text": "国見駅の周辺は、現在の仙台市域の中では江戸時代以降の仙台の範囲に入らない地域である。",
+     "quotes": []
+    }
+   }
+  ]
  }
 }

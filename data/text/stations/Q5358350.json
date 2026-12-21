@@ -2,7 +2,7 @@
  "station_id": "Q5358350",
  "name_ja": "宮内串戸駅",
  "town": "Q736897",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -308,5 +308,103 @@
  "kana": {
   "name_ja": "宮内串戸駅",
   "kana": "みやうちくしどえき"
+ },
+ "story": {
+  "title": {
+   "ja": "廿日市町と市制移行に伴う駅新設",
+   "en": "New station with Hatsukaichi's city status",
+   "quotes": [
+    "1987年4月、廿日市町（当時）が市制移行に伴う都市基盤事業の一環として、当駅・阿品駅新設をJR西日本に要望した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "宮内串戸駅は広島県廿日市市串戸四丁目にあるJR西日本山陽本線の駅である。駅の周辺は住宅の他企業・商店・公共施設が点在する市街地である。",
+   "en": "Miyauchikushido Station is a station on the JR West San’yō Main Line in Hatsukaichi, Hiroshima Prefecture. The area around the station is an urban area with houses, businesses, shops and public facilities scattered throughout.",
+   "quotes": [
+    "宮内串戸駅（みやうちくしどえき）は、広島県廿日市市串戸四丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "周辺は住宅の他企業・商店・公共施設が点在する市街地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "合成地名",
+    "reading": null,
+    "term_en": "compound place name",
+    "ja": "駅名は、廿日市市宮内地区と串戸地区の名を組合わせたものである（合成地名）。",
+    "en": "The station name combines the names of the Miyauchi district of Hatsukaichi and a neighboring local area (a compound place name).",
+    "quotes": [
+     "駅名は、廿日市市宮内地区と串戸地区の名を組合わせたものである（合成地名）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "contracted-out station",
+    "ja": "2011年4月1日に業務委託駅となる。",
+    "en": "Becomes a contracted-out station on April 1, 2011.",
+    "quotes": [
+     "2011年（平成23年）4月1日 - 業務委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮内串戸駅",
+    110849701
+   ],
+   [
+    "廿日市市",
+    112232584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "廿日市市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82",
+    "revision": 112232584,
+    "revision_time": "2026-12-21T02:28:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q736897",
+    "chars": 3321
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "串戸地区は1925年開業の広島電鉄宮島線宮内駅に近い地域である。1987年に廿日市町が市制移行に伴う都市基盤事業として駅新設を要望し、1988年4月3日に開業した。",
+     "quotes": [
+      "古く1925年（大正14年）に開業した広島電鉄宮島線の宮内駅とほぼ隣接していること",
+      "1987年4月、廿日市町（当時）が市制移行に伴う都市基盤事業の一環として、当駅・阿品駅新設をJR西日本に要望した。",
+      "翌年廿日市市に移行した2日後の4月3日に開業した。"
+     ]
+    }
+   }
+  ]
  }
 }

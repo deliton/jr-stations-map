@@ -2,7 +2,7 @@
  "station_id": "Q5983705",
  "name_ja": "井原市駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -270,5 +270,101 @@
  "kana": {
   "name_ja": "井原市駅",
   "kana": "いばらいちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "芸備鉄道開業と同時に開設された駅",
+   "en": "Station opened together with the Geibi Railway",
+   "quotes": [
+    "1915年（大正4年）4月28日：芸備鉄道開業と同時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "井原市駅は1915年に芸備鉄道の開業と同時に開設された。1937年には芸備鉄道が国に買収され、国有鉄道の駅となった。",
+   "en": "Ibaraichi Station opened in 1915 together with the Geibi Railway. In 1937 the Geibi Railway was bought by the national government and became a station of the national railway.",
+   "quotes": [
+    "1915年（大正4年）4月28日：芸備鉄道開業と同時に開設。",
+    "1937年（昭和12年）7月1日：芸備鉄道が国に買収され、国有鉄道の駅になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "井原市駅は広島市安佐北区白木町にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+   "en": null,
+   "quotes": [
+    "井原市駅（いばらいちえき）は、広島県広島市安佐北区白木町大字井原にある、西日本旅客鉄道（JR西日本）芸備線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "井原市駅",
+    110633439
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは、たたら製鉄のための砂鉄採取で行われた方法である。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "井原市駅",
+     "en": "Ibaraichi Station"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "Ibaraichi Station is a station on the Geibi Line, operated by JR West, in Shiraki Town, Asakita Ward, Hiroshima."
+   }
+  ]
  }
 }

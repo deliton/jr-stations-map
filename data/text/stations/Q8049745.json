@@ -2,7 +2,7 @@
  "station_id": "Q8049745",
  "name_ja": "矢代田駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,107 @@
  "kana": {
   "name_ja": "矢代田駅",
   "kana": "やしろだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北越鉄道開設から国有化までの駅の歴史",
+   "en": "Station History from Private Railway Opening to Nationalization",
+   "quotes": [
+    "1897年（明治30年）11月20日：北越鉄道の沼垂 - 一ノ木戸間開通時に開設。",
+    "1907年（明治40年）8月1日：北越鉄道が国有化され、帝国鉄道庁（国有鉄道）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "矢代田駅の周辺は、小須戸に2つある市街地のうち東側の矢代田地域に位置する。東口側は古くからの矢代田地域の中心であった。",
+   "en": "The area around Yashiroda Station lies in the Yashiroda district, the eastern of the two built-up areas of the nearby town. The east exit side was the center of the long-established Yashiroda district.",
+   "quotes": [
+    "駅は秋葉区小須戸に2つある市街地（詳細は秋葉区#小須戸地区を参照）のうち、東側の矢代田地域に位置している。",
+    "東口側は古くからの矢代田地域の中心であり、南北方向に国道403号の旧道が走る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "矢代田駅は新潟市秋葉区にあり、JR東日本信越本線の駅である。橋上駅舎が2008年9月に竣工し、2010年夏に駅前広場と周辺の市道などが全面竣工した。",
+   "en": "Yashiroda Station is in Akiha Ward, Niigata, and is a station on the Shin'etsu Main Line operated by JR East. The elevated station building was completed in September 2008, and in summer 2010 the station plaza and the surrounding city roads were fully completed.",
+   "quotes": [
+    "矢代田駅（やしろだえき）は、新潟県新潟市秋葉区矢代田にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "駅舎は2008年（平成20年）9月に竣工したが、駅前広場と周辺の市道などの整備が引き続き進められ、2010年（平成22年）夏に全面竣工した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "在郷町",
+    "reading": null,
+    "term_en": "Rural market town",
+    "ja": "在郷町は、古くから発展した町のことである。",
+    "en": "A rural market town is a town that developed long ago.",
+    "quotes": [
+     "もうひとつの市街地であり、古くから在郷町として発展した「小須戸」は西に3 kmほど離れている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "駅舎は2008年（平成20年）9月に竣工したが、駅前広場と周辺の市道などの整備が引き続き進められ、2010年（平成22年）夏に全面竣工した。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "矢代田駅",
+    111527059
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、線路の上を通る駅舎のことである。",
+     "quotes": [
+      "2008年（平成20年）6月14日：橋上駅舎の仮供用を開始（西口新設）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

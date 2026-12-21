@@ -2,7 +2,7 @@
  "station_id": "Q2370433",
  "name_ja": "新習志野駅",
  "town": "Q318047",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -150,5 +150,103 @@
  "kana": {
   "name_ja": "新習志野駅",
   "kana": "しんならしのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新習志野駅は千葉県習志野市茜浜二丁目にあり、京葉線の駅である。西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+   "en": "Shin-Narashino Station is in Narashino, Chiba Prefecture, and is a station on the Keiyō Line. Trains on the Musashino Line that run through from Nishi-Funabashi Station also stop there.",
+   "quotes": [
+    "新習志野駅（しんならしのえき）は、千葉県習志野市茜浜二丁目にある、東日本旅客鉄道（JR東日本）京葉線の駅である。",
+    "西船橋駅から武蔵野線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "習志野原",
+    "reading": null,
+    "term_en": "",
+    "ja": "明治天皇によって命名された、陸軍の演習場となった地域の名称である。",
+    "en": "A name given by Emperor Meiji to an area that became an army training ground.",
+    "quotes": [
+     "後に明治天皇によって、その地は「習志野原」と命名され、陸軍の演習場となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新習志野駅",
+    111901208
+   ],
+   [
+    "習志野市",
+    112206877
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "習志野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BF%92%E5%BF%97%E9%87%8E%E5%B8%82",
+    "revision": 112206877,
+    "revision_time": "2026-12-19T01:52:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BF%92%E5%BF%97%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代・中世",
+     "歴史 / 近世",
+     "歴史 / 明治 - 昭和",
+     "歴史 / 太平洋戦争後",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q318047",
+    "chars": 4398
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "軍郷から埋め立てによる新市街へ",
+     "quotes": [
+      "戦後、軍施設は民用施設に転換され、住宅地となったり、教育施設、病院、工場として利用された。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、明治期に陸軍の演習場が置かれた習志野原に隣接する地域である。戦後は旧陸軍施設の転用や、東京湾の埋め立てによって住宅地や工業地が造られた。",
+     "quotes": [
+      "1970年代の第二次の埋め立てでは秋津、香澄の住宅公団の団地や分譲住宅地の他、芝園・茜浜などに工業地が作られ、東関東自動車道水戸線の建設の際には緑地が作られた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "津田沼",
+     "text": "町村合併の際に、谷津、久々田、鷺沼の各村名の文字を合わせて付けられた地名である。",
+     "quotes": [
+      "「津田沼」の名は、谷津の津、久々田の田、鷺沼の沼を合わせたものである。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

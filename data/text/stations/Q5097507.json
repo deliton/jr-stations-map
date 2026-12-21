@@ -2,7 +2,7 @@
  "station_id": "Q5097507",
  "name_ja": "千国駅",
  "town": "Q1204497",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,97 @@
  "kana": {
   "name_ja": "千国駅",
   "kana": "ちくにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "風張山の崩落と大糸線の寸断",
+   "en": "Mountain collapse cuts the Ōito Line",
+   "quotes": [
+    "開業前の1937年（昭和14年）に当駅付近の風張山が崩落し、大糸線が寸断される事態となり、当駅の南側に記念碑が建立されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは中世に千国荘が成立した地域で、信濃国と越後国を結ぶ千国街道の経由地となる。",
+   "en": "The area around the station is where an estate was established in the Middle Ages, and it is a stop on an old highway linking Shinano and Echigo provinces.",
+   "quotes": [
+    "中世 - 六条院領の荘園 (日本)千国荘が成立。信濃国と越後国を結ぶ千国街道の経由地となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "千国駅は長野県小谷村にあるJR東日本大糸線の駅で、駅の周りは山に囲まれている。",
+   "en": "Chikuni Station is a station on the Ōito Line of JR East in Otari, Nagano Prefecture, and the area around the station is surrounded by mountains.",
+   "quotes": [
+    "千国駅（ちくにえき）は、長野県北安曇郡小谷村大字千国にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "周りは山に囲まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "千国街道",
+    "reading": null,
+    "term_en": "Chikuni Highway",
+    "ja": "信濃国と越後国を結ぶ街道である。",
+    "en": "An old highway linking Shinano and Echigo provinces.",
+    "quotes": [
+     "中世 - 六条院領の荘園 (日本)千国荘が成立。信濃国と越後国を結ぶ千国街道の経由地となる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "千国番所",
+    "reading": null,
+    "term_en": "Chikuni checkpoint",
+    "ja": "江戸時代に松本藩が千国宿に置き、警備や取締りを行った番所である。",
+    "en": "A checkpoint set up in the Edo period at Chikuni post town by the Matsumoto domain, which handled security and enforcement.",
+    "quotes": [
+     "江戸時代 - 千国街道の宿場町である千国宿に松本藩の千国番所が置かれ、警備や取締りが行われた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千国駅",
+    110985181
+   ],
+   [
+    "小谷村",
+    112198751
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小谷村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E6%9D%91",
+    "revision": 112198751,
+    "revision_time": "2026-12-18T09:09:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E8%B0%B7%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204497",
+    "chars": 846
+   }
+  ],
+  "dropped": []
  }
 }

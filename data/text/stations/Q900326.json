@@ -2,7 +2,7 @@
  "station_id": "Q900326",
  "name_ja": "浜中駅",
  "town": "Q1185978",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,5 +186,77 @@
  "kana": {
   "name_ja": "浜中駅",
   "kana": "はまなかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名は開駅当時の村名から",
+   "en": "Station named after the village at its opening",
+   "quotes": [
+    "開駅当時の村名から。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "浜中町は1701年にキイタップ場所が開設されたことで始まった。1869年に榊町へ漁民が定住して漁業が始まったが、榊町は港に適さない地形だったため、町の中心地はのちに霧多布へと移っていった。",
+   "en": "Hamanaka began in 1701, when a trading post was established. In 1869, fishermen settled in a nearby town and fishing began, but its terrain was unsuitable for a harbor, so the town centre later moved to Kiri Tappu.",
+   "quotes": [
+    "1701年（元禄14年）、厚岸場所を分割しキイタップ場所（後の霧多布場所）が開設されたのが町の始まり。",
+    "1869年（明治元年）、北海道11国86郡が置かれ、現在の浜中町に相当する地域は釧路国厚岸郡に含まれた。同年、榊富右衛門がアシリコタン（現在の榊町）に漁民を定住させ、漁業が開始された。",
+    "榊町は港に適さない地形だったため、町の中心地はのちに霧多布へと移っていった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "浜中駅は北海道厚岸郡浜中町にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。現駅舎は1989年12月27日に新築開業した、観光案内所と物産展示室を合築した駅舎である。",
+   "en": "Hamanaka Station is in Hamanaka, Hokkaido, and is a station on the Nemuro Main Line of JR Hokkaido, a line also known locally as the Hanasaki Line. The current station building was newly built and opened on December 27, 1989, and combines a tourist information office with a products exhibition room.",
+   "quotes": [
+    "浜中駅（はまなかえき）は、北海道厚岸郡浜中町浜中桜北5にある北海道旅客鉄道（JR北海道）根室本線（花咲線）の駅である。",
+    "1989年（平成元年）12月27日：現駅舎新築開業（観光案内所、物産展示室合築）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1989,
+   "quote": "1989年（平成元年）12月27日：現駅舎新築開業（観光案内所、物産展示室合築）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜中駅",
+    109402805
+   ],
+   [
+    "浜中町",
+    112191503
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜中町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E4%B8%AD%E7%94%BA",
+    "revision": 112191503,
+    "revision_time": "2026-12-17T19:53:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E4%B8%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1185978",
+    "chars": 971
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6363050",
  "name_ja": "可児駅",
  "town": "Q853805",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,96 @@
  "kana": {
   "name_ja": "可児駅",
   "kana": "かにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要所であった可児の地",
+   "en": "Kani, Once a Transport Hub",
+   "quotes": [
+    "応仁の乱後には東山道が通う交通の要所であると共に、天然の要害である盆地に位置していることから軍事拠点にもなっていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "可児市域は東山道が通う交通の要所であり、太田の渡しには多治見街道や土岐街道も接続していた。",
+   "en": null,
+   "quotes": [
+    "応仁の乱後には東山道が通う交通の要所であると共に、天然の要害である盆地に位置していることから軍事拠点にもなっていた。",
+    "一方で太田の渡しには多治見街道や土岐街道も接続し、年貢米や美濃焼などを運ぶ人々が多く往来した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "可児駅は岐阜県可児市にある、東海旅客鉄道（JR東海）太多線の駅である。名鉄広見線新可児駅が隣接している。",
+   "en": "Kani Station is a station on the Taita Line in Kani City, Gifu Prefecture, operated by JR Central. A station of a private railway line is next to it.",
+   "quotes": [
+    "可児駅（かにえき）は、岐阜県可児市下恵土にある、東海旅客鉄道（JR東海）太多線の駅である。",
+    "名鉄広見線新可児駅が隣接している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "自由通路",
+    "reading": null,
+    "term_en": "Pedestrian passageway",
+    "ja": "自由通路は、JRの線路を越えるためのものである。",
+    "en": "A free passage is for crossing over the JR tracks.",
+    "quotes": [
+     "2つの駅舎の間には、JRの線路を越えるための自由通路がある（自由通路設置前は地下道が設置されていた）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "可児駅",
+    111852732
+   ],
+   [
+    "可児市",
+    112198879
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "可児市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E5%85%90%E5%B8%82",
+    "revision": 112198879,
+    "revision_time": "2026-12-18T09:17:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%AF%E5%85%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 森氏の台頭",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q853805",
+    "chars": 6085
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Kani City lies along an ancient highway, and the Ōta ferry crossing connects to a road to Tajimi and another old road."
+   }
+  ]
  }
 }

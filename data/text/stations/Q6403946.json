@@ -2,7 +2,7 @@
  "station_id": "Q6403946",
  "name_ja": "木花駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,5 +274,76 @@
  "kana": {
   "name_ja": "木花駅",
   "kana": "きばなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄日南線の駅として開設",
+   "en": "Opened as a station on the former JNR Nichinan Line",
+   "quotes": [
+    "1963年（昭和38年）5月8日：国鉄日南線の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "木花駅は宮崎市にあり、JR九州日南線の駅である。2026年1月17日からICカード「SUGOCA」が利用可能となる。",
+   "en": "Kibana Station is in Miyazaki City and is a station on the JR Kyushu Nichinan Line. From January 17, 2026, the IC card SUGOCA can be used.",
+   "quotes": [
+    "木花駅（きばなえき）は、宮崎県宮崎市大字熊野にある、九州旅客鉄道（JR九州）日南線の駅である。",
+    "2026年（令和8年）1月17日：ICカード「SUGOCA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木花駅",
+    112092828
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "木花は1889年の町村制施行で発足した北那珂郡の木花村である。1951年に木花村は宮崎市に編入された。",
+     "quotes": [
+      "北那珂郡 - 赤江村・檍（あおき）村・木花村・青島村・住吉村・佐土原村・広瀬村・那珂村",
+      "1951年（昭和26年）3月25日 - 瓜生野村・木花村・青島村・倉岡村を編入する。"
+     ]
+    }
+   }
+  ]
  }
 }

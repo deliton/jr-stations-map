@@ -2,7 +2,7 @@
  "town_id": "Q3330463",
  "name_ja": "大船",
  "name_en": "Ōfuna",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -45,7 +45,9 @@
    "quotes": [
     "1888年に大船駅が開業すると駅の東側が開発され商業地として発展した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大船駅開業と東側の商業地化",
+   "title_en": "Opening of Ōfuna Station and commercialization of the east side"
   },
   {
    "ja": "1936年に松竹の撮影所が蒲田から移り、数々の名作がこの地から生まれた。",
@@ -53,7 +55,9 @@
    "quotes": [
     "1936年、松竹の撮影所が蒲田から移り（松竹大船撮影所）、数々の名作がこの地から生まれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1960年代頃から東京・横浜のベッドタウンとして丘陵地帯にも住宅が開発され、人口が増加した。",
@@ -61,7 +65,9 @@
    "quotes": [
     "戦後は1960年代頃から東京・横浜のベッドタウンとして丘陵地帯にも住宅が開発され人口が増加した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1960年代からのベッドタウン化",
+   "title_en": "Becoming a bedroom town from the 1960s"
   }
  ],
  "dropped": [
@@ -76,5 +82,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "松竹撮影所の移転と名作誕生"
+  }
+ ]
 }

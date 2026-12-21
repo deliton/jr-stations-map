@@ -2,7 +2,7 @@
  "station_id": "Q642242",
  "name_ja": "上野目駅",
  "town": "Q385892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,5 +116,77 @@
  "kana": {
   "name_ja": "上野目駅",
   "kana": "かみのめえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大崎地方は奈良時代に朝廷の役所がつくられ、平安時代末には奥州藤原氏の支配を受けた地域である。室町時代には大崎氏が名生城を居城とした。",
+   "en": "The Ōsaki region had a government office of the imperial court built in the Nara period, and at the end of the Heian period it came under the rule of a powerful local clan. In the Muromachi period, the Ōsaki clan lived in a castle there.",
+   "quotes": [
+    "奈良時代、大崎地方に朝廷の役所がつくられた（名生館官衙遺跡）。",
+    "平安時代末、大崎地方は平泉に本拠地を置く奥州藤原氏による支配を受けた。",
+    "室町時代、奥州探題の大崎氏が現在の大崎市古川地区の名生城を居城とした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上野目駅は宮城県大崎市にある、JR東日本陸羽東線の駅である。駅は道路から100メートルほど離れたところにあり、周りは水田である。",
+   "en": "Kaminome Station is a JR East station on the Rikuu East Line in Osaki, Miyagi Prefecture. The station is about 100 meters from the road, and its surroundings are rice paddies.",
+   "quotes": [
+    "上野目駅（かみのめえき）は、宮城県大崎市岩出山下一栗（しもいちくり）字熊野堂にある、東日本旅客鉄道（JR東日本）陸羽東線の駅である。",
+    "駅は道路から100メートルほど離れたところにあり、周りは水田である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上野目駅",
+    111954814
+   ],
+   [
+    "大崎市",
+    112219943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%B8%82",
+    "revision": 112219943,
+    "revision_time": "2026-12-20T02:24:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代"
+    ],
+    "qid": "Q385892",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大崎地方の支配の移り変わり",
+     "quotes": [
+      "平安時代末、大崎地方は平泉に本拠地を置く奥州藤原氏による支配を受けた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

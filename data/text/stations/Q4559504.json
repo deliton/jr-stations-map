@@ -2,7 +2,7 @@
  "station_id": "Q4559504",
  "name_ja": "家城駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,5 +196,94 @@
  "kana": {
   "name_ja": "家城駅",
   "kana": "いえきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "名松線の終着駅として開設",
+   "en": "Opened as the terminus of the Meishō Line",
+   "quotes": [
+    "1931年（昭和6年）9月11日：鉄道省名松線井関駅 - 当駅間開通時に終着駅として開設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "津",
+    "reading": null,
+    "term_en": "Port",
+    "ja": "「津」は、船舶が碇泊する所、ふなつき、港を意味する語である。",
+    "en": null,
+    "quotes": [
+     "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "家城駅",
+    112145888
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "家城駅の所在地である白山町は、2006年1月1日の合併により津市の一部となった地域である。",
+     "quotes": [
+      "2006年（平成18年）1月1日 - 久居市・安芸郡河芸町・芸濃町・美里村・安濃町・一志郡香良洲町・一志町・白山町・美杉村と合併し、改めて津市が発足。これに伴い、安芸郡及び一志郡が消滅した。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "家城駅は三重県津市白山町にあり、東海旅客鉄道（JR東海）名松線の駅である。周辺には三重県立白山高等学校や家城郵便局などがある。",
+     "quotes": [
+      "家城駅（いえきえき）は、三重県津市白山町南家城にある、東海旅客鉄道（JR東海）名松線の駅である。",
+      "三重県立白山高等学校",
+      "家城郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "Japanese left in English",
+    "item": "津 is a word meaning a place where ships anchor, a landing place, or a harbor."
+   }
+  ]
  }
 }

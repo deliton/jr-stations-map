@@ -2,7 +2,7 @@
  "station_id": "Q1952908",
  "name_ja": "天王台駅",
  "town": "Q243859",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,88 @@
  "kana": {
   "name_ja": "天王台駅",
   "kana": "てんのうだいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "天王台駅の周辺は、江戸時代には交通の要衝である我孫子宿があった地域である。明治後期から大正時代にかけては多くの文化人が移り住み、白樺派の拠点にもなった。",
+   "en": "The area around Tennōdai Station was the site of Abiko-juku, a key transport hub, in the Edo period. From around 1900 through the 1910s and 1920s, many cultural figures moved here, and it became a base of the White Birch School.",
+   "quotes": [
+    "江戸時代には利根川の水運が隆盛したこと、水戸街道沿いに我孫子宿ができたことで、交通の要衝として大きく発展した。",
+    "明治後期から大正時代にかけて多くの文化人が移り住み、白樺派の拠点にもなる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "天王台駅は千葉県我孫子市柴崎台一丁目にあるJR東日本常磐線の駅である。快速線を走る常磐快速線と緩行線を走る常磐緩行線の2系統が停車する。駅周辺は戸建てが主流の新興住宅地である。",
+   "en": "Tennōdai Station is a station on the Jōban Line operated by JR East, located in 1-chome Shibazakidai, Abiko, Chiba Prefecture. Both the rapid-service tracks and the local tracks of the Jōban Line stop here. The area around the station is a new residential district dominated by detached houses.",
+   "quotes": [
+    "天王台駅（てんのうだいえき）は、千葉県我孫子市柴崎台一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。",
+    "戸建てが主流の新興住宅地が広がる。駅前には雑居ビルもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天王台",
+    "reading": null,
+    "term_en": "Tennō plateau",
+    "ja": "天王台は、駅所在地の小字名から採った「天王」に台地を示す「台」を付けた名称である。",
+    "en": "Tennōdai is named from Tennō, taken from the local subdivision name of the station site, with dai, meaning plateau, added.",
+    "quotes": [
+     "駅所在地（当時の我孫子市大字柴崎字天王裏）の小字名から採った「天王」に台地を示す「台」を付けた「天王台駅」として開業した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天王台駅",
+    111766294
+   ],
+   [
+    "我孫子市",
+    111860818
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "我孫子市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82",
+    "revision": 111860818,
+    "revision_time": "2026-11-22T07:47:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 自治体としての歴史"
+    ],
+    "qid": "Q243859",
+    "chars": 1556
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新興住宅地と駅開業の経緯",
+     "quotes": [
+      "常磐線開業当時より長い間、我孫子駅と取手駅の間（営業キロで6.1 km）に駅はなかったが、通勤五方面作戦として常磐線の取手以南を複々線化するに際し、我孫子駅東方に車両基地（松戸電車区（現・松戸車両センター）我孫子派出所）を設置することとなり、車両基地設置の見返りや近隣の宅地化への対応、車両基地へ出入りする運転士の通勤手段の確保などの理由で、車両基地の東側に新駅を設置することとなった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

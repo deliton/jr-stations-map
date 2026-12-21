@@ -2,7 +2,7 @@
  "station_id": "Q7040640",
  "name_ja": "西中駅",
  "town": "Q680384",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -97,5 +97,80 @@
  "kana": {
   "name_ja": "西中駅",
   "kana": "にしなかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西中駅周辺は農村地帯",
+   "en": "Farmland around Nishinaka Station",
+   "quotes": [
+    "農村地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "西中は1895年に伊藤喜太郎が単独で入植した地である。駅名は中富良野村（当時）の西部にあることに由来する。",
+   "en": null,
+   "quotes": [
+    "1895年（明治28年）：伊藤喜太郎が西中に単独入植。",
+    "中富良野村（当時）の西部にあることからの命名。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "周囲は農村地帯で田畑が広がり、徒歩数分で国道237号へ出るとスーパーや商店等もある。待合室には駅ノートがある。",
+   "en": "The area around the station is farming land with rice paddies and fields spreading out, and within a few minutes' walk you reach Kokudō Route 237, where there are supermarkets, shops and so on. The waiting room has a station notebook.",
+   "quotes": [
+    "農村地帯である。周囲には田畑が広がる。",
+    "しかし徒歩数分で国道237号へ出ると、スーパーや商店等もある。",
+    "待合室には駅ノートがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西中駅",
+    111851849
+   ],
+   [
+    "中富良野町",
+    112190625
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中富良野町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%AF%8C%E8%89%AF%E9%87%8E%E7%94%BA",
+    "revision": 112190625,
+    "revision_time": "2026-12-17T17:33:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%AF%8C%E8%89%AF%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q680384",
+    "chars": 524
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Nishinaka was settled in 1895 by Itō Kitarō alone. The station name comes from its location in the west of what was then Naka-Furano Village."
+   }
+  ]
  }
 }

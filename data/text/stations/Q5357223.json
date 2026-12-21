@@ -2,7 +2,7 @@
  "station_id": "Q5357223",
  "name_ja": "北俣駅",
  "town": "Q858382",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,5 +162,82 @@
  "kana": {
   "name_ja": "北俣駅",
   "kana": "きたまたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貨物・荷物扱い廃止と無人駅化",
+   "en": "Freight and Parcel Service Ended and Station Unmanned",
+   "quotes": [
+    "1961年（昭和36年）4月1日：貨物取扱廃止。",
+    "1979年（昭和54年）10月1日：荷物扱い廃止。南宮崎 - 鹿児島駅間CTC化に伴い、無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は山々が連なり、小さな集落と商店がある。平田三五郎と宮内式部の墓という史跡がある。",
+   "en": "The area around the station is lined with mountains, with a small settlement and shops. There is a historic site, the graves of two historical figures, Hirata and Miyauchi.",
+   "quotes": [
+    "山々が連なる。小さな集落があり、商店もある。",
+    "平田三五郎と宮内式部の墓 - 史跡"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鹿児島県曽於市財部町にあるJR九州日豊本線の駅である。駅の周辺は山々が連なり、小さな集落と商店がある。",
+   "en": "It is a station on the Nippō Main Line of JR Kyushu in Sō City, Kagoshima Prefecture. The area around the station is lined with mountains, with a small settlement and shops.",
+   "quotes": [
+    "北俣駅（きたまたえき）は、鹿児島県曽於市財部町北俣にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "山々が連なる。小さな集落があり、商店もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北俣駅",
+    110416295
+   ],
+   [
+    "曽於市",
+    112228548
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "曽於市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%96%BC%E5%B8%82",
+    "revision": 112228548,
+    "revision_time": "2026-12-20T14:41:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9B%BD%E6%96%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q858382",
+    "chars": 740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "曽於市",
+     "en": "Sō"
+    }
+   }
+  ]
  }
 }

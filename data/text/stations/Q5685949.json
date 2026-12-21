@@ -2,7 +2,7 @@
  "station_id": "Q5685949",
  "name_ja": "早通駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -153,5 +153,93 @@
  "kana": {
   "name_ja": "早通駅",
   "kana": "はやどおりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "県営団地の建設により現在地へ移転",
+   "en": "Moved to Present Site with Prefectural Housing Estate Construction",
+   "quotes": [
+    "1970年（昭和45年）10月1日：県営団地の建設により現在地へ移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は1968年から県の住宅供給公社による団地造成が本格的に始まり、駅を挟んで両側に宅地が広がる住宅地となった。",
+   "en": "Around the station, full-scale development of housing estates by the prefectural housing corporation has begun since 1968, and the area has become a residential neighborhood with house lots spreading on both sides of the station.",
+   "quotes": [
+    "駅を挟んで両側に宅地が拡がっている。",
+    "1968年（昭和43年）からは県の住宅供給公社による団地造成が本格的に始まり、戸建ての分譲住宅と県営住宅が建設され、移転後の駅前には共同店舗をはじめとした商店街が形成された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "早通駅は新潟県新潟市北区にあり、東日本旅客鉄道（JR東日本）白新線の駅である。",
+   "en": "Hayadōri Station is in Kita Ward, Niigata, Niigata Prefecture, and is a station on the Hakushin Line operated by JR East.",
+   "quotes": [
+    "早通駅（はやどおりえき）は、新潟県新潟市北区早通南一丁目にある、東日本旅客鉄道（JR東日本）白新線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "早通駅",
+    110914016
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "早通駅",
+     "en": "Hayadōri Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "早通",
+     "en": "Hayadōri"
+    }
+   }
+  ]
  }
 }

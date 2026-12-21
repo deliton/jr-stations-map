@@ -2,7 +2,7 @@
  "station_id": "Q6100384",
  "name_ja": "磐城太田駅",
  "town": "Q24892679",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,95 @@
  "kana": {
   "name_ja": "磐城太田駅",
   "kana": "いわきおおたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高駅から磐城太田駅への改称",
+   "en": "Renaming from Taka Station to Iwaki-Ōta Station",
+   "quotes": [
+    "5月11日：日本鉄道の高駅（たかえき）として開業。",
+    "12月1日：磐城太田駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の西側は民家の小さな集落であり、東側は田園風景が広がる。駅は2011年から2012年4月まで、福島第一原子力発電所事故に関連する警戒区域の境界線上に位置していた。",
+   "en": "The west side of the station is a small residential settlement, and the east side spreads into farmland. From 2011 to April 2012, the station was located on the boundary line of a restricted zone related to the accident at the nuclear power plant in Fukushima.",
+   "quotes": [
+    "駅西側に民家の小さな集落がある。東側は田園風景が広がる。",
+    "当駅は2011年（平成23年）から2012年（平成24年）4月までの間、福島第一原子力発電所事故に関連する警戒区域の境界線上に位置していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "磐城太田駅は福島県南相馬市原町区にあり、JR東日本常磐線の駅である。",
+   "en": "Iwaki-Ōta Station is in Haramachi-ku, Minamisōma, Fukushima Prefecture, and is a station on the JR East Jōban Line.",
+   "quotes": [
+    "磐城太田駅（いわきおおたえき）は、福島県南相馬市原町区高（たか）字金井神（かないがみ）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "避難指示解除準備区域",
+    "reading": null,
+    "term_en": "Evacuation order lifting preparation zone",
+    "ja": "宿泊はできないが自由に立ち入り可能な区域である。",
+    "en": "A zone where overnight stays are not allowed, but people can enter freely.",
+    "quotes": [
+     "警戒区域は2012年（平成24年）4月以降は避難指示解除準備区域（宿泊はできないが自由に立ち入り可能）に移行し、2016年（平成28年）7月に解除された。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "警戒区域",
+    "reading": null,
+    "term_en": "Restricted zone",
+    "ja": "福島第一原子力発電所事故に関連する区域である。",
+    "en": "A zone related to the accident at the nuclear power plant in Fukushima.",
+    "quotes": [
+     "当駅は2011年（平成23年）から2012年（平成24年）4月までの間、福島第一原子力発電所事故に関連する警戒区域の境界線上に位置していた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐城太田駅",
+    111938266
+   ],
+   [
+    "原町区",
+    105880768
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "原町区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%94%BA%E5%8C%BA",
+    "revision": 105880768,
+    "revision_time": "2025-08-05T13:39:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8E%9F%E7%94%BA%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q24892679",
+    "chars": 270
+   }
+  ],
+  "dropped": []
  }
 }

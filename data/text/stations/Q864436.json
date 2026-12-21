@@ -2,7 +2,7 @@
  "station_id": "Q864436",
  "name_ja": "多度津駅",
  "town": "Q1357346",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,94 @@
  "kana": {
   "name_ja": "多度津駅",
   "kana": "たどつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "四国鉄道と少林寺拳法発祥の駅",
+   "en": "Shikoku Railway and the Station Where Shorinji Kempo Began",
+   "quotes": [
+    "駅案内パネルのコメントは「四国鉄道と少林寺拳法発祥の駅」。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開業当初の駅は、阪神方面からの航路に接続するため港に近い場所に置かれていた。その後、1913年に現在地へ移転した。",
+   "en": "When it first opened, the station was placed near the port to connect with sea routes to the Hanshin area. In 1913 it moved to its current location.",
+   "quotes": [
+    "開設当初は、阪神方面からの航路に接続するため港に近接した場所（後の浜多度津駅の場所）に設置され、線形がスイッチバックとなっていた。",
+    "1913年（大正2年）12月20日：当駅 - 観音寺駅間開通。それに伴い当駅をスイッチバックせずに運転出来る現在地に移転。旧駅施設を流用し、貨物駅の浜多度津駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "香川県多度津町にある、JR四国とJR貨物の駅である。予讃線と土讃線の2路線が乗り入れ、全特急列車が停車する。",
+   "en": "It is a station of JR Shikoku and JR Freight in Tadotsu, Kagawa Prefecture. The Yosan Line and Dosan Line, two lines, run through it, and all limited express trains stop here.",
+   "quotes": [
+    "多度津駅（たどつえき）は、香川県仲多度郡多度津町栄町三丁目にある、四国旅客鉄道（JR四国）・日本貨物鉄道（JR貨物）の駅である。",
+    "予讃線を所属線とし、土讃線を加えた2路線が乗入れ、その乗換駅となっている。",
+    "全特急列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "浜多度津駅",
+    "reading": null,
+    "term_en": "",
+    "ja": "1913年に開業した貨物駅で、旧駅施設を流用して設けられた。",
+    "en": "A freight station that opened in 1913, set up by reusing the former station facilities.",
+    "quotes": [
+     "1913年（大正2年）12月20日：当駅 - 観音寺駅間開通。それに伴い当駅をスイッチバックせずに運転出来る現在地に移転。旧駅施設を流用し、貨物駅の浜多度津駅が開業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "多度津駅",
+    112084167
+   ],
+   [
+    "多度津町",
+    112225794
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多度津町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E5%BA%A6%E6%B4%A5%E7%94%BA",
+    "revision": 112225794,
+    "revision_time": "2026-12-20T10:43:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E5%BA%A6%E6%B4%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1357346",
+    "chars": 321
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "しおかぜ・いしづち",
+     "en": "Shiokaze Ishizuchi"
+    }
+   }
+  ]
  }
 }

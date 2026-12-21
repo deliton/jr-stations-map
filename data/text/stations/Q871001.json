@@ -2,7 +2,7 @@
  "station_id": "Q871001",
  "name_ja": "大府駅",
  "town": "Q21653596",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -330,5 +330,112 @@
  "kana": {
   "name_ja": "大府駅",
   "kana": "おおぶえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大府駅は1887年に東西幹線（東海道線）の中間駅として新設開業した駅である。1888年に浜松駅方面の官設鉄道線が開業したことで2線の分岐駅となった。",
+   "en": "Ōbu Station opened in 1887 as a newly built intermediate station on the east-west trunk line (the Tōkaidō Line). In 1888, the government railway line toward Hamamatsu Station opened, making it a junction station for two lines.",
+   "quotes": [
+    "1887年（明治20年）9月10日：既に開業していた武豊駅 - 名古屋駅 - 長浜駅間の官設鉄道に、建設中の東西幹線（東海道線）を接続させるため、その中間駅として亀崎駅 - 大高駅間に新設開業。一般駅。",
+    "1888年（明治21年）9月1日：浜松駅 - 大府駅間の官設鉄道線開業により、2線の分岐駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大府駅は愛知県大府市中央町にあるJR東海の駅である。東海道本線と武豊線が乗り入れ、分岐駅となっている。東口は商店やホテルが点在する表玄関であり、西口には工場や大学のキャンパスなどが存在する。",
+   "en": "Ōbu Station is a JR Central station in Ōbu City, Aichi Prefecture. The Tōkaidō Main Line and the Taketoyo Line run through it, making it a junction station. The east exit is the main entrance, with shops and hotels scattered around it. The west exit has factories and a university campus.",
+   "quotes": [
+    "大府駅（おおぶえき）は、愛知県大府市中央町三丁目にある、東海旅客鉄道（JR東海）の駅である。当駅の所属線である東海道本線と、当駅を起点とする武豊線が乗り入れ、分岐駅となっている。",
+    "表玄関は東口で商店やホテルが点在している。西口には工場や大学のキャンバスなどが存在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "武豊線",
+    "reading": null,
+    "term_en": "Taketoyo Line",
+    "ja": "武豊線は当駅を起点とする路線である。",
+    "en": "The Taketoyo Line starts at this station.",
+    "quotes": [
+     "当駅の所属線である東海道本線と、当駅を起点とする武豊線が乗り入れ、分岐駅となっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大府駅",
+    110160848
+   ],
+   [
+    "中央町 (大府市)",
+    110799668
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央町 (大府市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E7%94%BA_%28%E5%A4%A7%E5%BA%9C%E5%B8%82%29",
+    "revision": 110799668,
+    "revision_time": "2026-08-27T16:20:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE%E7%94%BA+%28%E5%A4%A7%E5%BA%9C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q21653596",
+    "chars": 88
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東海道本線の開業と分岐駅としての歴史",
+     "quotes": [
+      "1887年（明治20年）9月10日：既に開業していた武豊駅 - 名古屋駅 - 長浜駅間の官設鉄道に、建設中の東西幹線（東海道線）を接続させるため、その中間駅として亀崎駅 - 大高駅間に新設開業。一般駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "分岐駅",
+     "text": "分岐駅は2線以上の線路が分かれる駅である。",
+     "quotes": [
+      "1888年（明治21年）9月1日：浜松駅 - 大府駅間の官設鉄道線開業により、2線の分岐駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "中央町",
+     "text": "中央町は大府市の中心であることから命名された町名である。",
+     "quotes": [
+      "大府市の中心であることから命名されたものである。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

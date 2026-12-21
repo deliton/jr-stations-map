@@ -2,7 +2,7 @@
  "station_id": "Q6453144",
  "name_ja": "厳木駅",
  "town": "Q738275",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,104 @@
  "kana": {
   "name_ja": "厳木駅",
   "kana": "きゅうらぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "海上交通の拠点から貿易の拠点へ",
+   "en": "From Sea Hub to Trade Hub",
+   "quotes": [
+    "古くから海上交通の拠点であった唐津は、この後貿易の拠点として急速に発展していった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "厳木駅のある厳木町は唐津市の市域に含まれる。市域全体を包括的に指す地名は、もともと松浦（まつら）が一般的であった。",
+   "en": "Kyūragi Station is in Kyūragi Town, which is included in the area of Karatsu City. The place name that broadly covers the whole city area was originally Matsura, which was the common name.",
+   "quotes": [
+    "現在の市域全体を範囲に曖昧さはあるにせよ包括的に指す地名は、松浦潟や松浦川に見られるごとく、もともと松浦（まつら）が一般的であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "厳木駅は唐津市厳木町にあり、JR九州唐津線の駅である。駅前を国道203号が唐津線に並行して通る。",
+   "en": "Kyūragi Station is in Kyūragi Town, Karatsu City, and is a station on the Karatsu Line operated by JR Kyushu. In front of the station, Kokudō 203 runs parallel to the Karatsu Line.",
+   "quotes": [
+    "厳木駅（きゅうらぎえき）は、佐賀県唐津市厳木町厳木にある、九州旅客鉄道（JR九州）唐津線の駅である。",
+    "国道203号 - 駅前を唐津線に並行して通る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "唐津神祭",
+    "reading": null,
+    "term_en": "Karatsu Shrine Autumn Festival",
+    "ja": "唐津神社の秋季例大祭である。",
+    "en": "The autumn grand festival of Karatsu Shrine.",
+    "quotes": [
+     "唐津神社秋季例大祭である唐津神祭が現在のような曳山を曳く祭に変化していくきっかけとなった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "厳木駅",
+    110336701
+   ],
+   [
+    "唐津市",
+    112227734
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "唐津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B4%A5%E5%B8%82",
+    "revision": 112227734,
+    "revision_time": "2026-12-20T13:35:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%94%90%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 略史 / 先史時代",
+     "歴史 / 略史 / 古代から中世",
+     "歴史 / 略史 / 江戸時代",
+     "歴史 / 略史 / 明治から戦前",
+     "歴史 / 略史 / 戦後から昭和末期",
+     "歴史 / 略史 / 平成",
+     "歴史 / 略史 / 令和",
+     "歴史 / 略史 / 行政区域の変遷"
+    ],
+    "qid": "Q738275",
+    "chars": 4951
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "松浦党",
+     "text": "松浦地方の豪族が連合体として地域を支配した集団である。",
+     "quotes": [
+      "平安期中頃には松浦地方各地の豪族が連合体としてこの地を支配し、松浦党と呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

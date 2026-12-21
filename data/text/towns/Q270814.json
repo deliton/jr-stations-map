@@ -2,7 +2,7 @@
  "town_id": "Q270814",
  "name_ja": "石巻市",
  "name_en": "Ishinomaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -58,7 +58,9 @@
    "quotes": [
     "寛永4年（1627年）に北上川・江合川・迫川が改修されたことで北上川で河川舟運が活発に行われることになった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1613年に伊達政宗が慶長遣欧使節を派遣し、月ノ浦でサン・ファン・バウティスタ号を建造して出航させた。",
@@ -67,7 +69,9 @@
     "慶長18年（1613年）9月15日に仙台藩初代藩主伊達政宗がスペイン帝国との通商交渉のためにスペイン本国およびローマ法王庁に支倉常長を正使とする慶長遣欧使節を派遣した。",
     "政宗は当時スペイン領だったメキシコとの太平洋貿易を計画しており、月ノ浦でサン・ファン・バウティスタ号を建造して同地から出航させた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -101,5 +105,19 @@
    "item": "In 1613, the lord of the Date clan sent the Keichō Embassy to Europe, and the San Juan Bautista was built at a coastal place and set sail."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "川村重吉による北上川の改修",
+    "北上川の河川舟運の活発化",
+    "伊達政宗の慶長遣欧使節派遣",
+    "月ノ浦でのサン・ファン・バウティスタ号建造"
+   ]
+  }
+ ],
+ "retranslated": 1
 }

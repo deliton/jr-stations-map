@@ -2,7 +2,7 @@
  "station_id": "Q8189751",
  "name_ja": "西小林駅",
  "town": "Q861283",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,5 +134,100 @@
  "kana": {
   "name_ja": "西小林駅",
   "kana": "にしこばやしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "夷守から小林へ地名が変わった地",
+   "en": "From Hinamori to Kobayashi",
+   "quotes": [
+    "当初は「夷守（ひなもり）」の名で呼ばれていた。",
+    "以降、伊東の支配体制は大幅に弱体化し、 天正4年（1576年）に小林村の小林城が離反により島津氏に帰すると、小林城を中心とした治世が行われるようになり、地名も「小林」となり、以後は幕藩体制の終焉まで島津氏の治めるところとなる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "小林市は、当初「夷守（ひなもり）」の名で呼ばれていた。天正4年（1576年）に小林城が島津氏に帰すると、地名は「小林」となり、以後は幕藩体制の終焉まで島津氏の治めるところとなる。",
+   "en": "Kobayashi was originally called \"Hinamori\". When Kobayashi Castle returned to the Shimazu clan in 1576, the place became known as Kobayashi, and it remained under Shimazu rule until the end of the shogunate and domain system.",
+   "quotes": [
+    "当初は「夷守（ひなもり）」の名で呼ばれていた。",
+    "以降、伊東の支配体制は大幅に弱体化し、 天正4年（1576年）に小林村の小林城が離反により島津氏に帰すると、小林城を中心とした治世が行われるようになり、地名も「小林」となり、以後は幕藩体制の終焉まで島津氏の治めるところとなる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西小林駅は宮崎県小林市北西方にある吉都線の駅である。標高286.8mは吉都線の駅で最も高い。",
+   "en": "Nishi Kobayashi Station is a station on the Kitto Line in the northwest of Kobayashi, Miyazaki Prefecture. At 286.8 m above sea level, it is the highest station on the Kitto Line.",
+   "quotes": [
+    "西小林駅（にしこばやしえき）は、宮崎県小林市北西方にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+    "標高286.8mは吉都線の駅で最も高い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "細野3千石",
+    "reading": null,
+    "term_en": "Hosono 3,000-koku granary",
+    "ja": "細野3千石は、延宝2年（1674年）の開田により細野が称された穀倉地帯の呼び名である。",
+    "en": "Hosono 3,000 koku is the name given to a granary area called Hosono after new fields were opened in 1674.",
+    "quotes": [
+     "延宝2年（1674年）、開田の中でも大規模なものが行われ、上細野および宝光院用水路開設による下細野の水田が開墾される。",
+     "これにより細野は「細野3千石」と称される穀倉地帯となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西小林駅",
+    110419709
+   ],
+   [
+    "小林市",
+    112228402
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小林市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%B8%82",
+    "revision": 112228402,
+    "revision_time": "2026-12-20T14:29:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%9E%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861283",
+    "chars": 1342
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "夷守",
+     "text": "夷守は、夷敵を討つための兵の軍役所があったことに由来する名である。",
+     "quotes": [
+      "これは夷敵を討つための兵の軍役所があったことに由来する。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7678389",
  "name_ja": "滝ノ上信号場",
  "town": "Q637145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -260,5 +260,88 @@
  "kana": {
   "name_ja": "滝ノ上信号場",
   "kana": "たきのうえしんごうじょう"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "滝ノ上信号場は、北海道夕張市に所在する石勝線の信号場である。2024年3月16日に旅客扱いを廃止し、信号場となった。",
+   "en": "Takinoue Signal Station is a signal station on the Sekishō Line in Yubari, Hokkaido. On March 16, 2024, it discontinued passenger handling and became a signal station.",
+   "quotes": [
+    "滝ノ上信号場（たきのうえしんごうじょう）は、北海道夕張市滝ノ上に所在する北海道旅客鉄道（JR北海道）石勝線の信号場である。",
+    "2024年（令和6年）3月16日：利用者減少に伴い、同日実施のダイヤ改正に併せて旅客扱いを廃止、滝ノ上信号場となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "原料炭",
+    "reading": null,
+    "term_en": "coking coal",
+    "ja": "原料炭（高品位炭）は、製鉄所向けコークス用などの価格が高い炭種である。",
+    "en": "Coking coal (high-grade coal) is a high-priced type of coal used, among other uses, to make coke for steelworks.",
+    "quotes": [
+     "製鉄所向けコークス用などの原料炭（高品位炭）などの価格が高い炭種の供給に活路を見出すべく"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滝ノ上信号場",
+    109338334
+   ],
+   [
+    "夕張市",
+    112163640
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "夕張市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%95%E5%BC%B5%E5%B8%82",
+    "revision": 112163640,
+    "revision_time": "2026-12-15T15:22:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%95%E5%BC%B5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q637145",
+    "chars": 4000
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉱の町として栄えた夕張の歴史",
+     "quotes": [
+      "明治初期から炭鉱の町として栄え、空知地方でも特に多くの石炭を産出した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅のある夕張市は、明治初期から炭鉱の町として栄えた地域である。",
+     "quotes": [
+      "明治初期から炭鉱の町として栄え、空知地方でも特に多くの石炭を産出した。"
+     ]
+    }
+   }
+  ]
  }
 }

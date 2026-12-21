@@ -2,7 +2,7 @@
  "station_id": "Q7972997",
  "name_ja": "渡波駅",
  "town": "Q270814",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -252,5 +252,89 @@
  "kana": {
   "name_ja": "渡波駅",
   "kana": "わたのはえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "渡波駅は石巻市渡波町にある東日本旅客鉄道石巻線の駅である。2023年3月24日に新駅舎の利用が始まっている。",
+   "en": "Watanoha Station is a station on the Ishinomaki Line of JR East in Watanoha Town, Ishinomaki. The new station building has been in use since March 24, 2023.",
+   "quotes": [
+    "渡波駅（わたのはえき）は、宮城県石巻市渡波町一丁目にある、東日本旅客鉄道（JR東日本）石巻線の駅である。",
+    "2023年（令和5年）3月24日：新駅舎の利用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "渡波駅",
+    111954689
+   ],
+   [
+    "石巻市",
+    112191737
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%BB%E5%B8%82",
+    "revision": 112191737,
+    "revision_time": "2026-12-17T20:24:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 中世・近世 / サン・ファン・バウティスタ号と石巻",
+     "歴史 / 中世・近世 / 若宮丸の漂流と日本人世界一周",
+     "歴史 / 近代 / 明治維新",
+     "歴史 / 近代 / 町制施行から戦時期まで",
+     "歴史 / 近代 / 戦時下における石巻"
+    ],
+    "qid": "Q270814",
+    "chars": 6164
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石巻線の駅と石巻の港町としての歴史",
+     "quotes": [
+      "渡波駅（わたのはえき）は、宮城県石巻市渡波町一丁目にある、東日本旅客鉄道（JR東日本）石巻線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "渡波駅の周辺は、北上川の河口に位置する石巻港の米の積み出しで栄えた石巻の一角である。",
+     "quotes": [
+      "石巻は北上川流域から集荷される藩米を保管し千石船で江戸や仙台城下へと米を供給する藩米輸送機構の拠点として機能するようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2023,
+     "quote": "2023年（令和5年）3月24日：新駅舎の利用を開始。"
+    }
+   }
+  ]
  }
 }

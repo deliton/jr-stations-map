@@ -2,7 +2,7 @@
  "station_id": "Q873664",
  "name_ja": "阿品駅",
  "town": "Q736897",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,127 @@
  "kana": {
   "name_ja": "阿品駅",
   "kana": "あじなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "阿品駅は広島県廿日市市にあり、西日本旅客鉄道山陽本線の駅である。駅の西側には住宅地が広がり、朝夕のラッシュ時にはここからの通勤客も多い。",
+   "en": "Ajina Station is in Hatsukaichi, Hiroshima Prefecture, and is a station on the San’yō Main Line of JR West. Residential areas spread out to the west of the station, and many commuters travel from here during the morning and evening rush hours.",
+   "quotes": [
+    "阿品駅（あじなえき）は、広島県廿日市市阿品二丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "また、駅の西側（山側）には住宅地が広がっており、朝夕のラッシュ時にはここからの通勤客も多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "阿品信号場",
+    "reading": null,
+    "term_en": "Signal station",
+    "ja": "阿品信号場は、1961年12月21日に現在の阿品駅から100メートル広島寄りの場所に国鉄が開設した信号場である。",
+    "en": "The signal station was opened by the JNR on December 21, 1961, about 100 meters toward Hiroshima from the present Ajina Station.",
+    "quotes": [
+     "1961年（昭和36年）12月21日：現在の阿品駅から100メートル広島寄りの場所に国鉄の阿品信号場として開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの券売機",
+    "reading": null,
+    "term_en": "Ticket vending machine",
+    "ja": "みどりの券売機は、2021年10月1日に導入された、きっぷを販売する機械である。",
+    "en": "The Midori ticket vending machine is a machine that sells tickets, introduced on October 1, 2021.",
+    "quotes": [
+     "10月1日：みどりの券売機を導入。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、2007年9月1日から当駅で利用が可能となったICカードである。",
+    "en": "ICOCA is an IC card that has been usable at this station since September 1, 2007.",
+    "quotes": [
+     "9月1日：ICカード「ICOCA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿品駅",
+    110203010
+   ],
+   [
+    "廿日市市",
+    112232584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "廿日市市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82",
+    "revision": 112232584,
+    "revision_time": "2026-12-21T02:28:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q736897",
+    "chars": 3321
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "廿日市町と市制施行の経緯",
+     "quotes": [
+      "1987年4月、廿日市町（当時）が市制移行に伴う都市基盤事業の一環として、宮内串戸駅と当駅の新駅設置をJR西日本に要望した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿品駅の周りは、古くは厳島神社領に含まれる地域であった。1988年に廿日市市が発足し、同市が新駅の建設費を負担して当駅は1989年に開業した。",
+     "quotes": [
+      "1988年（昭和63年）4月1日 - 市制施行し、廿日市市が発足。",
+      "1989年（平成元年）"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "みどりの窓口は、1992年11月1日に営業を開始した、駅での切符の販売窓口である。",
+     "quotes": [
+      "1992年（平成4年）11月1日：みどりの窓口営業開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

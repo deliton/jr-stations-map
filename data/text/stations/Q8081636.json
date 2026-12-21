@@ -2,7 +2,7 @@
  "station_id": "Q8081636",
  "name_ja": "大村駅",
  "town": "Q385591",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,85 @@
  "kana": {
   "name_ja": "大村駅",
   "kana": "おおむらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍都として発展した大村",
+   "en": null,
+   "quotes": [
+    "大村は「軍都」として発展した"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "1897年に熊本の歩兵第46連隊が放虎原に駐屯して状況が一変し、1923年には海軍航空隊、1941年には第21海軍航空廠が開設されて、大村は「軍都」として発展した。",
+   "en": "In 1897 the 46th Infantry Regiment from Kumamoto was stationed at Hōkobaru, which changed everything. In 1923 a naval air unit was established, and in 1941 the 21st Naval Air Arsenal opened, and Ōmura developed as a \"military city.\"",
+   "quotes": [
+    "1897年に熊本の歩兵第46連隊（日本陸軍）が放虎原（ほうこばる）に駐屯し、各種サービス業者が営業を開始したことにより状況は一変する。",
+    "1923年には海軍航空隊が、1941年にはアジア最大ともいわれた第21海軍航空廠が開設され、大村は「軍都」として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大村駅は長崎県大村市東本町にあり、九州旅客鉄道（JR九州）大村線の駅である。全ての定期旅客列車が停車する。",
+   "en": "Ōmura Station is in Ōmura-shi, Nagasaki Prefecture, and is a station on the Ōmura Line of JR Kyushu. All scheduled passenger trains stop here.",
+   "quotes": [
+    "大村駅（おおむらえき）は、長崎県大村市東本町にある、九州旅客鉄道（JR九州）大村線の駅である。全ての定期旅客列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1918,
+   "quote": "1918年（大正7年）8月：シロアリ被害のため、現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大村駅 (長崎県)",
+    110341861
+   ],
+   [
+    "大村市",
+    112227846
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大村市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%B8%82",
+    "revision": 112227846,
+    "revision_time": "2026-12-20T13:46:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 大村藩",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 教育史",
+     "歴史 / 主な災害"
+    ],
+    "qid": "Q385591",
+    "chars": 1923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ōmura Develops as a Military City"
+   }
+  ]
  }
 }

@@ -230,5 +230,116 @@
  "kana": {
   "name_ja": "河原田駅",
   "kana": "かわらだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "関西鉄道の開業と河原田駅の歴史",
+   "en": "Opening of a Former Railway and the History of Kawarada Station",
+   "quotes": [
+    "1890年（明治23年）12月25日：関西鉄道の四日市 - 柘植間延伸時に開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "河原田駅は三重県四日市市河原田町にあり、JR東海と伊勢鉄道の駅である。2003年3月に簡易駅舎に改築された駅舎が今も使われている。",
+   "en": "Kawarada Station is in Kawarada Town, Yokkaichi, Mie Prefecture, and is a station of JR Central and a station on a private railway. The simplified station building that replaced the original in March 2003 is still in use today.",
+   "quotes": [
+    "河原田駅（かわらだえき）は、三重県四日市市河原田町にある東海旅客鉄道（JR東海）・伊勢鉄道の駅である。",
+    "2003年（平成15年）3月：簡易駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "伊勢線",
+    "reading": null,
+    "term_en": "former Ise line",
+    "ja": "伊勢線は国鉄伊勢線を指し、1973年に開業した路線で、後に伊勢鉄道伊勢線となる。",
+    "en": "The former Ise line was a JNR line opened in 1973, which later became a line of a private railway.",
+    "quotes": [
+     "1973年（昭和48年）9月1日：国鉄伊勢線（現在の伊勢鉄道伊勢線）開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "共同使用駅",
+    "reading": null,
+    "term_en": "jointly used station",
+    "ja": "共同使用駅は国鉄と伊勢鉄道が共同で使う駅である。",
+    "en": "A jointly used station is a station used together by JNR and a private railway.",
+    "quotes": [
+     "同線の起点が南四日市駅から当駅に移行し、国鉄と伊勢鉄道の共同使用駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2003,
+   "quote": "2003年（平成15年）3月：簡易駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "河原田駅",
+    109071995
+   ],
+   [
+    "四日市市",
+    112203381
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四日市市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82",
+    "revision": 112203381,
+    "revision_time": "2026-12-18T15:57:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代以降の沿革",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q26410",
+    "chars": 3937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "河原田駅は三重県四日市市河原田町にあり、1890年に関西鉄道の駅として開業した。1973年に国鉄伊勢線が開業し、1987年には国鉄伊勢線が伊勢鉄道に転換して、同線の起点が南四日市駅から当駅に移行した。",
+     "quotes": [
+      "1890年（明治23年）12月25日：関西鉄道の四日市 - 柘植間延伸時に開業。一般駅。",
+      "1987年（昭和62年）",
+      "3月27日：国鉄伊勢線が伊勢鉄道に転換。同線の起点が南四日市駅から当駅に移行し、国鉄と伊勢鉄道の共同使用駅となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅は駅員が置かれていない駅である。",
+     "quotes": [
+      "1974年（昭和49年）7月11日：荷物の取扱いを廃止。無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

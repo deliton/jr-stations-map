@@ -2,7 +2,7 @@
  "station_id": "Q7034469",
  "name_ja": "新野駅",
  "town": "Q1155215",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,84 @@
  "kana": {
   "name_ja": "新野駅",
   "kana": "にいのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新野駅の開業と駅の歴史",
+   "en": "Opening and History of Niino Station",
+   "quotes": [
+    "1951年（昭和26年）10月15日：国鉄播但線鶴居駅 - 寺前駅間に新設。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新野駅は兵庫県神崎郡神河町にあるJR西日本播但線の駅である。",
+   "en": "Niino Station is a station on the Bantan Line operated by JR West, in Kamikawa, Hyōgo Prefecture.",
+   "quotes": [
+    "新野駅（にいのえき）は、兵庫県神崎郡神河町新野字中村にある、西日本旅客鉄道（JR西日本）播但線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新野駅 (兵庫県)",
+    106438735
+   ],
+   [
+    "神河町",
+    112203971
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神河町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%B2%B3%E7%94%BA",
+    "revision": 112203971,
+    "revision_time": "2026-12-18T17:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%B2%B3%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155215",
+    "chars": 417
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "新野駅は1951年に国鉄播但線の鶴居駅と寺前駅の間に新設された駅である。",
+     "quotes": [
+      "1951年（昭和26年）10月15日：国鉄播東線鶴居駅 - 寺前駅間に新設。旅客営業のみ。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICOCA",
+     "text": "ICOCAは、ICカードとして新野駅で2016年3月26日から利用が可能となった電子乗車券である。",
+     "quotes": [
+      "2016年（平成28年）3月26日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

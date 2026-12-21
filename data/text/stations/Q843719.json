@@ -2,7 +2,7 @@
  "station_id": "Q843719",
  "name_ja": "久喜駅",
  "town": "Q47535",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,5 +304,100 @@
  "kana": {
   "name_ja": "久喜駅",
   "kana": "くきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "久喜は江戸時代に久喜藩の陣屋が置かれた地で、日光街道への道筋や常陸・下総方面への道が通じていたことから、職人や商人の街として物資流通が盛んに行われた。",
+   "en": "Kuki was where a jinya, the administrative office of a local feudal domain, was set up in the Edo period, and its roads to the Nikkō Road and to the former provinces to the northeast made it a town of craftsmen and merchants where goods were actively distributed.",
+   "quotes": [
+    "江戸時代には三河譜代米津政武がこの地に陣屋を設け久喜藩が立藩された。",
+    "日光街道への道筋や、常陸・下総方面への道が通じていたことから産業が発達し、職人や商人の街として、物資流通が盛んに行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は埼玉県久喜市の久喜中央二丁目に位置し、JR東日本と東武鉄道の駅である。東口は駅周辺が区画整理されており、ロードサイド店が多く立地する。",
+   "en": "The station building is in Kuki, Saitama Prefecture, and is a station of JR East and Tobu Railway. The east exit area has been land-readjusted around the station, and many roadside stores are located there.",
+   "quotes": [
+    "久喜駅（くきえき）は、埼玉県久喜市久喜中央二丁目にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅である。",
+    "東口は駅橋上化と同時に開設された。駅周辺が区画整理されており、駅前通りや周辺部の道幅が広く、スーパーマーケット、ドラッグストア、ディスカウントストアーなどのロードサイド店が多く立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "提灯祭り",
+    "reading": null,
+    "term_en": "Lantern Festival",
+    "ja": "提灯祭りは、久喜駅西口の提灯祭り通りを中心に毎年7月12日と7月18日に開催される祭りである。",
+    "en": "The Lantern Festival is held every year on July 12 and July 18, centered on the street of the same name at the west exit of Kuki Station.",
+    "quotes": [
+     "毎年7月12日と7月18日には提灯祭りが開催され、市内外から観客が多く訪れる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "THライナー",
+    "reading": null,
+    "term_en": "TH Liner",
+    "ja": "THライナーは、2020年6月6日から運行が開始された座席指定列車である。",
+    "en": "The TH Liner is a reserved-seat train service that began operating on June 6, 2020.",
+    "quotes": [
+     "2020年（令和2年）6月6日：座席指定列車「THライナー」が運行開始。当駅が始発終着駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久喜駅",
+    111902815
+   ],
+   [
+    "久喜市",
+    111845330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久喜市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%96%9C%E5%B8%82",
+    "revision": 111845330,
+    "revision_time": "2026-11-21T03:45:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E5%96%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 平成の大合併における動向"
+    ],
+    "qid": "Q47535",
+    "chars": 4901
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日光街道と鉄道が交わる久喜の歴史",
+     "quotes": [
+      "日光街道への道筋や、常陸・下総方面への道が通じていたことから産業が発達し、職人や商人の街として、物資流通が盛んに行われた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

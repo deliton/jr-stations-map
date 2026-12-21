@@ -2,7 +2,7 @@
  "station_id": "Q6348234",
  "name_ja": "偕楽園駅",
  "town": "Q204249",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -282,5 +282,82 @@
  "kana": {
   "name_ja": "偕楽園駅",
   "kana": "かいらくえんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "水戸市は、那珂川の舟運の河港として盛え、水運の戸口とされていた事に由来する地名である。偕楽園駅は1925年に鉄道省の公園下仮降車場として開業した。",
+   "en": "The name of Mito City comes from its role as a river port on a nearby river for boat transport, and from being regarded as the gateway to water transport. Kairakuen Station opened in 1925 as a temporary drop-off stop at the foot of the park.",
+   "quotes": [
+    "「水戸」の地名は、那珂川の舟運の河港として盛え、水運の戸口とされていた事に由来する。",
+    "1925年（大正14年）2月2日：鉄道省の公園下仮降車場として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "偕楽園駅は茨城県水戸市にあるJR東日本常磐線の臨時駅である。偕楽園の梅まつりの時期に合わせて営業し、営業時間中は下り列車（水戸方面）のみ停車する。",
+   "en": "Kairakuen Station is a temporary station on the Jōban Line of JR East in Mito, Ibaraki Prefecture. It operates in step with the Kairakuen Plum Blossom Festival, and during operating hours only down trains (toward Mito) stop.",
+   "quotes": [
+    "偕楽園駅（かいらくえんえき）は、茨城県水戸市常磐町一丁目にある東日本旅客鉄道（JR東日本）常磐線の駅（臨時駅）である。",
+    "偕楽園の梅まつりの時期に合わせて営業する臨時駅である。営業時間中（当該期間の土曜・休日の9時10分ごろ - 16時35分ごろ）の下り列車（水戸方面）のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "偕楽園駅",
+    111930614
+   ],
+   [
+    "水戸市",
+    112126546
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "水戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E5%B8%82",
+    "revision": 112126546,
+    "revision_time": "2026-12-12T17:50:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B0%B4%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 古代から律令時代まで",
+     "歴史 / 年表 / 戦国時代から江戸時代まで",
+     "歴史 / 年表 / 明治から第二次世界大戦まで",
+     "歴史 / 年表 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷",
+     "歴史 / 発祥の事物"
+    ],
+    "qid": "Q204249",
+    "chars": 5565
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "梅まつりに合わせて営業する臨時駅の歴史",
+     "quotes": [
+      "偕楽園の梅まつりの時期に合わせて営業する臨時駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

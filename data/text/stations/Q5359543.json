@@ -2,7 +2,7 @@
  "station_id": "Q5359543",
  "name_ja": "教育大前駅",
  "town": "Q819603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,5 +173,101 @@
  "kana": {
   "name_ja": "教育大前駅",
   "kana": "きょういくだいまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りには、筑前二十一宿の一つとして江戸時代に栄えた唐津街道の宿場町、赤間宿がある。戦国時代には蔦ヶ嶽城（現・城山）が築かれ、宗像氏貞が全宗像を他の大名の侵略から護った。",
+   "en": "Near the station is Akama post town, one of the twenty-one post towns of the former Chikuzen province that prospered in the Edo period along the Karatsu Highway. In the Sengoku period a castle was built on what is now Castle Mountain, and a local lord protected all of Munakata from invasion by rival daimyo.",
+   "quotes": [
+    "筑前二十一宿の一つとして数えられるほど江戸時代に栄えた唐津街道の宿場町。",
+    "戦国時代には宗像大社の大宮司・宗像氏貞が有力な大名として蔦ヶ嶽城（現・城山）に城を構え、遠賀・鞍手を含む全宗像を他の大名（立花道雪や大友氏など）の侵略から護った。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "教育大前駅は福岡県宗像市にあり、JR九州鹿児島本線の駅である。駅北側すぐに西日本鉄道赤間自動車営業所があり、近くには福岡教育大学が立地する。",
+   "en": "Kyōikudaimae Station is in Munakata, Fukuoka Prefecture, and is a station on the Kagoshima Main Line of JR Kyushu. Right on the north side of the station is a bus operations office of a railway company, and nearby is a university.",
+   "quotes": [
+    "教育大前駅（きょういくだいまええき）は、福岡県宗像市赤間六丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "西日本鉄道赤間自動車営業所 - 駅北側すぐ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICカード",
+    "reading": null,
+    "term_en": "IC card",
+    "ja": "ICカードSUGOCAは、教育大前駅で2009年3月1日に利用が始まったICカードである。",
+    "en": "SUGOCA is an IC card that began use at Kyōikudaimae Station on March 1, 2009.",
+    "quotes": [
+     "2009年（平成21年）3月1日：ICカードSUGOCAの利用を開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "宗像市",
+    "reading": "むなかたし",
+    "term_en": "Munakata City",
+    "ja": "宗像市は、1981年4月1日に宗像町が市制施行して誕生した市である。",
+    "en": "Munakata City is a city that was formed on April 1, 1981, when Munakata Town gained city status.",
+    "quotes": [
+     "1981年4月1日 - 宗像町が市制施行し、宗像市となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "教育大前駅",
+    111721047
+   ],
+   [
+    "宗像市",
+    112226245
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宗像市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E5%83%8F%E5%B8%82",
+    "revision": 112226245,
+    "revision_time": "2026-12-20T11:18:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%97%E5%83%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 由来",
+     "歴史 / 旧宗像市長"
+    ],
+    "qid": "Q819603",
+    "chars": 647
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宗像市の宿場町と城跡の歴史",
+     "quotes": [
+      "戦国時代には宗像大社の大宮司・宗像氏貞が有力な大名として蔦ヶ嶽城（現・城山）に城を構え、遠賀・鞍手を含む全宗像を他の大名（立花道雪や大友氏など）の侵略から護った。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

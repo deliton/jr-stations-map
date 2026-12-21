@@ -2,7 +2,7 @@
  "station_id": "Q873142",
  "name_ja": "坂祝駅",
  "town": "Q598446",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,80 @@
  "kana": {
   "name_ja": "坂祝駅",
   "kana": "さかほぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高山本線の開通と坂祝駅の開業",
+   "en": "Opening of the Takayama Main Line and Sakahogi Station",
+   "quotes": [
+    "1921年（大正10年）11月12日 - 高山本線が開通し、坂祝駅が開業する"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、大針村・勝山村などの村が合併して坂祝村が発足した地域である。1921年に高山本線が開通して坂祝駅が開業し、1968年に町制を施行して坂祝町となった。",
+   "en": "The area around the station is where several villages merged to form Sakahogi Village. In 1921 the Takayama Main Line opened and Sakahogi Station opened, and in 1968 Sakahogi Village became Sakahogi Town.",
+   "quotes": [
+    "1897年（明治30年）4月1日 - 大針村・勝山村・黒岩村・酒倉村・取組村・深萱村・深田村が新設合併し、坂祝村が発足。",
+    "1921年（大正10年）11月12日 - 高山本線が開通し、坂祝駅が開業する",
+    "1968年（昭和43年）10月1日 - 町制を施行し坂祝町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2026,
+   "quote": "2026年（令和8年）3月9日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "坂祝駅",
+    110869509
+   ],
+   [
+    "坂祝町",
+    112198975
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "坂祝町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E7%A5%9D%E7%94%BA",
+    "revision": 112198975,
+    "revision_time": "2026-12-18T09:25:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9D%82%E7%A5%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q598446",
+    "chars": 1619
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "坂祝駅は岐阜県加茂郡坂祝町にあるJR東海高山本線の駅である。駅の周辺には坂祝町役場と坂祝町立坂祝小学校がある。",
+     "quotes": [
+      "坂祝駅（さかほぎえき）は、岐阜県加茂郡坂祝町取組にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+      "坂祝町役場",
+      "坂祝町立坂祝小学校"
+     ]
+    }
+   }
+  ]
  }
 }

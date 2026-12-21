@@ -2,7 +2,7 @@
  "station_id": "Q5358681",
  "name_ja": "亀山駅",
  "town": "Q646858",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -618,5 +618,110 @@
  "kana": {
   "name_ja": "亀山駅",
   "kana": "かめやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "城下町・宿場町から鉄道の町へ",
+   "en": null,
+   "quotes": [
+    "亀山は伊勢亀山藩6万石の城下町かつ東海道の46番目の宿場町であったが、当駅開設以後、鉄道の町となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "亀山は伊勢亀山藩6万石の城下町かつ東海道の46番目の宿場町であった。当駅開設以後、鉄道の町となった。",
+   "en": null,
+   "quotes": [
+    "亀山は伊勢亀山藩6万石の城下町かつ東海道の46番目の宿場町であったが、当駅開設以後、鉄道の町となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "亀山駅は三重県亀山市御幸町にある、JR東海とJR西日本の駅である。関西本線と紀勢本線の2路線が接続する。2020年に駅前で再開発事業が行われ、図書館・商業施設・分譲マンションが入居する複合施設が建設された。",
+   "en": "Kameyama Station is a station in Kameyama, Mie Prefecture, served by JR Central and JR West. Two lines, the Kansai Main Line and the Kisei Main Line, connect here. In 2020, a redevelopment project was carried out in front of the station, and a complex housing a library, commercial facilities and condominiums was built.",
+   "quotes": [
+    "亀山駅（かめやまえき）は、三重県亀山市御幸町にある、東海旅客鉄道（JR東海）・西日本旅客鉄道（JR西日本）の駅である。",
+    "名古屋駅（名古屋市）とJR難波駅（大阪市）を結ぶ関西本線と、当駅を起点として紀伊半島を海沿いに走り和歌山市駅（和歌山市）までを結ぶ紀勢本線の2路線の接続駅となっている。",
+    "2020年に駅前で再開発事業が行われ、図書館・商業施設・分譲マンションが入居する複合施設が建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "短絡線",
+    "reading": null,
+    "term_en": "shortcut line",
+    "ja": "短絡線である国鉄伊勢線は、四日市 - 津間の経路を短くするために建設が検討された路線である。",
+    "en": "The former JNR line, a shortcut line, was considered for construction to shorten the route between Yokkaichi and the next station on the route.",
+    "quotes": [
+     "しかし、四日市 - 津間は当駅経由では大きく迂回する経路であり、逆に名古屋方面から伊勢・新宮方面に向かう場合にはスイッチバックを強いられるため、短絡線である国鉄伊勢線の建設が検討されるようになった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "タウンネーム",
+    "reading": null,
+    "term_en": "town name",
+    "ja": "タウンネームとは、再開発ビルの愛称である。",
+    "en": "A town name is the nickname of a redeveloped building.",
+    "quotes": [
+     "なお、この再開発ビルのタウンネーム（愛称）は「Kitto terrace（キット テラス）」であり、同ビルの建設を含む公共施設整備工事は2022年10月21日に完了し、同年11月24日に再開発事業の完成式と完成記念式典が行われた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1913,
+   "quote": "1913年（大正2年）11月3日：二代目駅舎（現在のもの）竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "亀山駅 (三重県)",
+    112001654
+   ],
+   [
+    "亀山市",
+    112203414
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "亀山市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E5%B1%B1%E5%B8%82",
+    "revision": 112203414,
+    "revision_time": "2026-12-18T15:59:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%80%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q646858",
+    "chars": 686
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Castle and Post Town to Railway Town"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Kameyama was the castle town of a 60,000-koku domain and the 46th post town on the Tōkaidō. Since this station opened, it has become a railway town."
+   }
+  ]
  }
 }

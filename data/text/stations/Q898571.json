@@ -2,7 +2,7 @@
  "station_id": "Q898571",
  "name_ja": "渡島砂原駅",
  "town": "Q1354319",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -221,5 +221,117 @@
  "kana": {
   "name_ja": "渡島砂原駅",
   "kana": "おしまさわらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "渡島砂原駅は北海道森町砂原にある北海道旅客鉄道函館本線の駅である。駅の周辺には南部藩砂原陣屋跡や道の駅つど〜る・プラザ・さわらなどがある。",
+   "en": "Oshima-Sawara Station is a station on the Hakodate Main Line operated by JR Hokkaido, located in Sawara, Mori, Hokkaido. Around the station are the ruins of the former Minabe Domain Sawara jinya, a local government office, and the roadside station Tsudo-ru Plaza Sawara.",
+   "quotes": [
+    "渡島砂原駅（おしまさわらえき）は、北海道（渡島総合振興局）茅部郡森町砂原4丁目にある北海道旅客鉄道（JR北海道）函館本線（通称：砂原支線）の駅である。",
+    "南部藩砂原陣屋跡（国指定史跡） - 駅より西の方にある",
+    "道の駅つど〜る・プラザ・さわら"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "砂原",
+    "reading": null,
+    "term_en": "",
+    "ja": "砂原は当駅の所在する地名であり、旧町名は茅部郡砂原町である。",
+    "en": "This is the place name where the station is located. The former town here was a town within the former district.",
+    "quotes": [
+     "当駅の所在する地名（旧町名茅部郡砂原町）より。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "渡島海岸鉄道",
+    "reading": null,
+    "term_en": "Former railway company",
+    "ja": "渡島海岸鉄道は国有化されるまで砂原駅を運営していた鉄道である。",
+    "en": "The former railway company operated Oshima-Sawara Station until it was nationalized.",
+    "quotes": [
+     "前身は渡島海岸鉄道の砂原駅（さわらえき）であり、同鉄道の国有化に伴い現在地に移転し、改称した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Simple contracted station",
+    "ja": "簡易委託駅は駅舎内で発券を行う駅である。",
+    "en": "A simple contracted station is a station where tickets are issued inside the station building.",
+    "quotes": [
+     "11月1日：無人化。簡易委託駅（駅舎内で発券）となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "渡島砂原駅",
+    106031856
+   ],
+   [
+    "森町 (北海道)",
+    112190400
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "森町 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%BA_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112190400,
+    "revision_time": "2026-12-17T17:12:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A3%AE%E7%94%BA+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史 / 森町大火"
+    ],
+    "qid": "Q1354319",
+    "chars": 3464
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "渡島海岸鉄道と砂原駅の移転",
+     "quotes": [
+      "1945年（昭和20年）1月25日：渡島海岸鉄道国有化に伴い国有鉄道函館本線の駅となり、新線上に渡島砂原駅として再開業。一般駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "砂原は近世にニシン漁場として集落が形成された地域である。1927年に渡島海岸鉄道の砂原駅が開業し、現在の駅は国有化に伴い新線上に設けられた。",
+     "quotes": [
+      "1751年 - （宝暦元年）ニシンの漁場（茅部場所）として沿岸部に集落が形成された。",
+      "1927年（昭和2年）12月25日：渡島海岸鉄道東森仮駅 - 砂原駅間開通に伴い砂原駅開業。現在とは別の場所に位置した。"
+     ]
+    }
+   }
+  ]
  }
 }

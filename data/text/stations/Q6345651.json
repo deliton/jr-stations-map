@@ -2,7 +2,7 @@
  "station_id": "Q6345651",
  "name_ja": "門松駅",
  "town": "Q1206141",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,96 @@
  "kana": {
   "name_ja": "門松駅",
   "kana": "かどまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "臨時乗降場の開設から無人駅化まで",
+   "en": "From Temporary Platform to Unstaffed Station",
+   "quotes": [
+    "3月9日：日本国有鉄道が臨時乗降場として開設。",
+    "3月12日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "門松駅がある粕屋町は、1957年3月31日に大川村と仲原村が新設合併して発足した町である。",
+   "en": null,
+   "quotes": [
+    "1957年3月31日 - 大川村と仲原村が新設合併し発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "門松駅は福岡県糟屋郡粕屋町大字大隈にある、九州旅客鉄道（JR九州）篠栗線（福北ゆたか線）の駅である。2022年3月12日から無人駅となっている。",
+   "en": "Kadomatsu Station is a station on the Sasaguri Line (Fukuhoku Yutaka Line) operated by JR Kyushu, in Kasuya Town, Fukuoka Prefecture. It has been an unstaffed station since March 12, 2022.",
+   "quotes": [
+    "門松駅（かどまつえき）は、福岡県糟屋郡粕屋町大字大隈にある、九州旅客鉄道（JR九州）篠栗線（福北ゆたか線）の駅である。",
+    "2022年（令和4年）",
+    "3月12日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "門松駅",
+    111761641
+   ],
+   [
+    "粕屋町",
+    112227633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "粕屋町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B2%95%E5%B1%8B%E7%94%BA",
+    "revision": 112227633,
+    "revision_time": "2026-12-20T13:25:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B2%95%E5%B1%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市町村合併"
+    ],
+    "qid": "Q1206141",
+    "chars": 146
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大川",
+     "en": "Ōkawa"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "門松",
+     "en": "Kadomatsu"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Kasuya Town, where Kadomatsu Station is located, was established on March 31, 1957, when Ōkawa Village and Nakahara Village merged to form a new town."
+   }
+  ]
  }
 }

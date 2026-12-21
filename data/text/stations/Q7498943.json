@@ -2,7 +2,7 @@
  "station_id": "Q7498943",
  "name_ja": "白丸駅",
  "town": "Q598626",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,82 @@
  "kana": {
   "name_ja": "白丸駅",
   "kana": "しろまるえき"
+ },
+ "story": {
+  "title": {
+   "ja": "青梅線開通と同時に開業",
+   "en": "Opened together with the Ōme Line",
+   "quotes": [
+    "1944年（昭和19年）7月1日：運輸通信省青梅線 御嶽 - 氷川（現･奥多摩）間開通と同時に開業。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "白丸は1889年に発足した古里村に含まれ、1955年に古里村が他町村と合併して奥多摩町が発足した地域である。",
+   "en": "Shiromaru is part of the area that was Kori Village, formed in 1889. In 1955, Kori Village merged with other towns and villages to form Okutama Town.",
+   "quotes": [
+    "1889年（明治22年）4月1日：町村制施行により、氷川村、古里村、小河内村が発足。",
+    "古里村 ← 大丹波村・川井村・梅沢村・丹三郎村・小丹波村・棚沢村・白丸村",
+    "1955年（昭和30年）4月1日：氷川町・古里村・小河内村が合併し奥多摩町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2011,
+   "quote": "2011年（平成23年）2月14日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白丸駅 (東京都)",
+    111898617
+   ],
+   [
+    "奥多摩町",
+    111764859
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奥多摩町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%A4%9A%E6%91%A9%E7%94%BA",
+    "revision": 111764859,
+    "revision_time": "2026-11-14T09:08:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%A5%E5%A4%9A%E6%91%A9%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q598626",
+    "chars": 932
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "白丸駅は奥多摩町にあるJR東日本青梅線の駅である。駅周辺には青梅街道（国道411号）や多摩川、白丸湖がある。",
+     "quotes": [
+      "白丸駅（しろまるえき）は、東京都西多摩郡奥多摩町白丸にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+      "青梅街道（国道411号）",
+      "多摩川",
+      "白丸湖（白丸ダム）"
+     ]
+    }
+   }
+  ]
  }
 }

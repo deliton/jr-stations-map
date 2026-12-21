@@ -2,7 +2,7 @@
  "station_id": "Q6958700",
  "name_ja": "長門市駅",
  "town": "Q390812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -344,5 +344,129 @@
  "kana": {
   "name_ja": "長門市駅",
   "kana": "ながとしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "長門市駅は、山口県長門市にある西日本旅客鉄道（JR西日本）の駅である。山陰本線と美祢線の2線区が乗り入れ、直営駅としてみどりの券売機プラスが設置されている。",
+   "en": "Nagatoshi Station is a JR West station in Nagato, Yamaguchi Prefecture. Two line sections, the San'in Main Line and the Mine Line, run into it, and as a directly operated station it has a ticket machine installed.",
+   "quotes": [
+    "長門市駅（ながとしえき）は、山口県長門市東深川駅前にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "山陰本線を所属線としており、美祢線を加えた2線区が乗り入れる。",
+    "直営駅であり、みどりの券売機プラスが設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "美祢線",
+    "reading": null,
+    "term_en": "Mine Line",
+    "ja": "当駅が終点となり、山陰本線仙崎支線と直通運転を行う路線である。",
+    "en": "This line ends at this station and runs direct services through to the Senzaki branch of the San'in Main Line.",
+    "quotes": [
+     "当駅が終点となる美祢線は山陰本線仙崎支線と直通運転を行い実質的に一体運用となっており"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの券売機プラス",
+    "reading": null,
+    "term_en": "Ticket machine Plus",
+    "ja": "2021年1月31日のみどりの窓口営業終了の翌日から稼働を開始した券売機である。",
+    "en": "A ticket machine that began operating the day after the staffed ticket windows closed on 31 January 2021.",
+    "quotes": [
+     "2021年（令和3年）1月31日：みどりの窓口営業終了。翌日よりみどりの券売機プラス稼働開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1958,
+   "quote": "1958年（昭和33年）4月14日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長門市駅",
+    110996135
+   ],
+   [
+    "長門市",
+    112225307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%96%80%E5%B8%82",
+    "revision": 112225307,
+    "revision_time": "2026-12-20T10:05:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q390812",
+    "chars": 349
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の延伸と駅名の変遷",
+     "quotes": [
+      "1924年（大正13年）"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長門市駅は、1924年に国有鉄道美禰線の延伸により正明市駅として開業した。その後、山陰本線の全通により多方面の路線が発着する駅となる。",
+     "quotes": [
+      "3月23日：国有鉄道美禰線が於福駅から当駅まで延伸され、正明市駅（しょうみょういちえき）として開業し、客貨取扱を開始する。",
+      "2月24日：当駅から長門三隅方・黄波戸方・仙崎方を、美禰線所属から山陰本線に変更（これをもって山陰本線が全通）され、美禰線は長門湯本方のみとなる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "正明市駅",
+     "text": "1924年の開業時の当駅の名称である。",
+     "quotes": [
+      "国有鉄道美禰線が於福駅から当駅まで延伸され、正明市駅（しょうみょういちえき）として開業し、客貨取扱を開始する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ブルーライン交通",
+     "text": "黄波戸・古市駅・日置・人丸・油谷方面などへバスを運行する会社である。",
+     "quotes": [
+      "ブルーライン交通 - 黄波戸・古市駅・日置・人丸・油谷方面、長門病院・小浜・白潟・センザキッチン方面"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

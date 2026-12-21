@@ -2,7 +2,7 @@
  "station_id": "Q6417642",
  "name_ja": "北大野駅",
  "town": "Q385684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -160,5 +160,100 @@
  "kana": {
   "name_ja": "北大野駅",
   "kana": "きたおおのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "勝原駅までの開通後に新設された",
+   "en": "Built after the Kadohara Station extension",
+   "quotes": [
+    "勝原駅までの開通後に新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北大野駅は大野市中心部の北西に位置する。大野市は奥越地方の中心地として栄えてきた。",
+   "en": "Kita-Ōno Station is located northwest of central Ōno-shi. Ōno-shi has long prospered as the hub of the inland Fukui region.",
+   "quotes": [
+    "大野市中心部の北西に位置している。",
+    "以後今日まで、大野市は奥越地方の中心地として栄えてきた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北大野駅は福井県大野市中野にある、JR西日本越美北線（九頭竜線）の駅である。越美北線の運休時には、当駅を含む美山駅 - 越前大野駅間で代行バスが運行される。",
+   "en": "Kita-Ōno Station is a JR West station on the Etsumi-Hoku Line (also known by a local name) in Nakano, Ōno-shi, Fukui Prefecture. When the Etsumi-Hoku Line is suspended, replacement buses run between Miyama Station and Echizen-Ōno Station, which includes this station.",
+   "quotes": [
+    "北大野駅（きたおおのえき）は、福井県大野市中野にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+    "9月7日：福井駅 - 美山駅間で運行本数を減らした上で運転再開、当駅を含む美山駅 - 越前大野駅間で代行バスの運行開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "Requested station",
+    "ja": "北大野駅は建設費全額を地元が負担した請願駅である。",
+    "en": "Kita-Ōno Station is a requested station, whose entire construction cost was paid by the local community.",
+    "quotes": [
+     "建設費全額地元負担の請願駅で、当初から無人駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "1987年に国鉄分割民営化に伴い、北大野駅はJR西日本の駅となる。",
+    "en": "In 1987, with the breakup and privatization of Japanese National Railways, Kita-Ōno Station becomes a station of JR West.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北大野駅",
+    110944325
+   ],
+   [
+    "大野市",
+    112198258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%B8%82",
+    "revision": 112198258,
+    "revision_time": "2026-12-18T08:34:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q385684",
+    "chars": 1058
+   }
+  ],
+  "dropped": []
  }
 }

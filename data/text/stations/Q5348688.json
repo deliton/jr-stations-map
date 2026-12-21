@@ -2,7 +2,7 @@
  "station_id": "Q5348688",
  "name_ja": "頴娃大川駅",
  "town": "Q19701",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -106,5 +106,100 @@
  "kana": {
   "name_ja": "頴娃大川駅",
   "kana": "えいおおかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "頴娃大川駅の周辺は、1950年に川辺町本別府の一部が勝目村に編入された地域である。1963年に国鉄指宿枕崎線の駅として開設された。",
+   "en": "The area around Ei-Ōkawa Station is where part of a district in Kawabe was incorporated into a village in 1950. The station opened in 1963 as a JNR station on the Ibusuki Makurazaki Line.",
+   "quotes": [
+    "1950年4月1日 - 川辺町本別府の一部を勝目村に編入。",
+    "1963年（昭和38年）10月31日：国鉄指宿枕崎線の駅として開設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "頴娃大川駅は鹿児島県南九州市頴娃町に位置し、JR九州指宿枕崎線の駅である。駅の周辺には国道226号や南薩大川郵便局がある。",
+   "en": "Ei-Ōkawa Station is located in Minamikyushu, Kagoshima Prefecture, and is a station on the JR Kyushu Ibusuki Makurazaki Line. Around the station are Kokudō 226 and a post office.",
+   "quotes": [
+    "頴娃大川駅（えいおおかわえき）は、鹿児島県南九州市頴娃町別府にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "国道226号",
+    "南薩大川郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "Unmanned station",
+    "ja": "旅客のみ取扱う無人駅である。",
+    "en": "It is an unmanned station that handles only passengers.",
+    "quotes": [
+     "1963年（昭和38年）10月31日：国鉄指宿枕崎線の駅として開設。旅客のみ取扱う無人駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "分割民営化",
+    "reading": null,
+    "term_en": "Breakup and privatization",
+    "ja": "国鉄分割民営化に伴い、JR九州の駅となる。",
+    "en": "With the breakup and privatization of JNR, it becomes a station of JR Kyushu.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "頴娃大川駅",
+    110277799
+   ],
+   [
+    "南九州市",
+    112228570
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112228570,
+    "revision_time": "2026-12-20T14:43:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q19701",
+    "chars": 625
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄開設から分割民営化まで",
+     "quotes": [
+      "1963年（昭和38年）10月31日：国鉄指宿枕崎線の駅として開設。旅客のみ取扱う無人駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

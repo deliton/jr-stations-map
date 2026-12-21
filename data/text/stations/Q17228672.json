@@ -2,7 +2,7 @@
  "station_id": "Q17228672",
  "name_ja": "更科信号場",
  "town": "Q143208",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -83,5 +83,73 @@
  "kana": {
   "name_ja": "更科信号場",
   "kana": "さらしなしんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "磐梯山にまつわる山岳信仰の地",
+   "en": "Mountain Faith Site Linked to a Sacred Peak",
+   "quotes": [
+    "磐梯町は古くから磐梯山にまつわる山岳信仰の地であったらしい。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "更科信号場は、福島県耶麻郡磐梯町にある、東日本旅客鉄道（JR東日本）磐越西線の信号場である。",
+   "en": "Sarashina Signal Base is a signal base in Bandai, Fukushima Prefecture, on the Ban'etsu West Line operated by JR East.",
+   "quotes": [
+    "更科信号場（さらしなしんごうじょう）は、福島県耶麻郡磐梯町大字更科にある、東日本旅客鉄道（JR東日本）磐越西線の信号場である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "更科信号場",
+    107444664
+   ],
+   [
+    "磐梯町",
+    112197324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "磐梯町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E7%94%BA",
+    "revision": 112197324,
+    "revision_time": "2026-12-18T07:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A3%90%E6%A2%AF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q143208",
+    "chars": 1112
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "磐梯町は、平安時代の末期に慧日寺が会津一円を支配する大寺院に発展した地である。",
+     "quotes": [
+      "慧日寺は平安時代の末期には寺僧300、僧兵3,000、寺領18万石という大寺院に発展し、会津一円を支配していた。"
+     ]
+    }
+   }
+  ]
  }
 }

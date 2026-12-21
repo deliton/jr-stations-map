@@ -2,7 +2,7 @@
  "station_id": "Q11360228",
  "name_ja": "上郷駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,107 @@
  "kana": {
   "name_ja": "上郷駅",
   "kana": "かみごうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "上郷駅は山口市小郡新町にあるJR西日本山口線の駅である。駅の周辺はニュータウン開発が行われ、小郡ICに近いことからロードサイド店舗が並ぶ。",
+   "en": "Kamigō Station is a station on the JR West Yamaguchi Line in Shinmachi, Yamaguchi City. The area around the station has been developed as a new town, and because it is close to an expressway interchange, roadside shops line the streets.",
+   "quotes": [
+    "上郷駅（かみごうえき）は、山口県山口市小郡新町五丁目にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "国道北側はみらい町（山口市立上郷小学校・山口学芸大学・山口芸術短期大学が所在）、光が丘、ヴェルコリーナ山口といったニュータウン開発が行われている。小郡ICに近いことから、いくつかのロードサイド店舗が並ぶ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新町交差点",
+    "reading": null,
+    "term_en": "Shinmachi intersection",
+    "ja": "新町交差点は、国道9号と県道28号小郡三隅線が交差する地点である。",
+    "en": "Shinmachi intersection is where Kokudō 9 crosses Prefectural Route 28.",
+    "quotes": [
+     "国道9号と県道28号小郡三隅線の交差する「新町交差点」に近く、道路交通の要衝となっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2026,
+   "quote": "2026年（令和8年）8月：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上郷駅",
+    111490324
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と駅周辺の道路交通の要衝",
+     "quotes": [
+      "1914年（大正3年）11月2日：鉄道院山口線小郡（現・新山口） - 大歳間に新設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上郷駅の周辺は、国道9号と椹野川に挟まれた場所にある。山口線の開業以後も、道路交通の要衝となっている。",
+     "quotes": [
+      "国道9号と椹野川に挟まれた場所にあり。",
+      "中国自動車道小郡IC、及び国道9号と県道28号小郡三隅線の交差する「新町交差点」に近く、道路交通の要衝となっている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅は、1986年4月1日に上郷駅が化された状態を指す。",
+     "quotes": [
+      "1986年（昭和61年）4月1日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

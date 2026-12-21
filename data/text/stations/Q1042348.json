@@ -2,7 +2,7 @@
  "station_id": "Q1042348",
  "name_ja": "能登川駅",
  "town": "Q240891",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -362,5 +362,94 @@
  "kana": {
   "name_ja": "能登川駅",
   "kana": "のとがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧能登川村から移った新興市街地",
+   "en": "New town from former Notogawa Village",
+   "quotes": [
+    "駅周辺は元は桑畑が広がる土地であったが、駅開業後、能登川村から多数の商家などが移転して新興市街地が形成された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "能登川駅の周辺は元は桑畑が広がる土地であった。駅開業後、能登川村から多数の商家などが移転して新興市街地が形成された。",
+   "en": "The area around Notogawa Station was once a land of mulberry fields. After the station opened, many merchant houses and other businesses moved from Notogawa Village, forming a new urban district.",
+   "quotes": [
+    "駅周辺は元は桑畑が広がる土地であったが、駅開業後、能登川村から多数の商家などが移転して新興市街地が形成された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "能登川駅は滋賀県東近江市林町にある、西日本旅客鉄道東海道本線の駅である。西口周辺には商業施設のほか住宅や賃貸マンションが相次いで建ち、東口周辺は明治時代からの歴史を持つ商店街である。",
+   "en": "Notogawa Station is a station on the JR West Tōkaidō Main Line in Higashiōmi-shi, Shiga Prefecture. Commercial facilities, houses and rental condominiums have gone up one after another around the west exit. The area around the east exit is a shopping street with a history dating back to the Meiji era.",
+   "quotes": [
+    "能登川駅（のとがわえき）は、滋賀県東近江市林町にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "東口周辺は明治時代からの歴史を持つ商店街。一方、西口周辺は日清紡能登川工場（2001年に閉鎖）跡地などを再開発した商業地と住宅地である。",
+    "西口周辺には商業施設のほか住宅や賃貸マンションが相次いで建ち、2010(平成22)年に14階建て分譲マンションが登場。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "能登川駅",
+    110859894
+   ],
+   [
+    "東近江市",
+    112203582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東近江市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%BF%91%E6%B1%9F%E5%B8%82",
+    "revision": 112203582,
+    "revision_time": "2026-12-18T16:18:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E8%BF%91%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "著名な出身者 / 歴史上の氏族・商人"
+    ],
+    "qid": "Q240891",
+    "chars": 233
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎とは、線路の上に架けた橋の上に設けられた駅舎である。",
+     "quotes": [
+      "2003年（平成15年）3月15日：橋上駅舎の使用が開始される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 2003,
+     "quote": "2003年（平成15年）3月15日：橋上駅舎の使用が開始される。"
+    }
+   }
+  ]
  }
 }

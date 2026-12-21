@@ -2,7 +2,7 @@
  "station_id": "Q2496626",
  "name_ja": "久ノ浜駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,66 @@
  "kana": {
   "name_ja": "久ノ浜駅",
   "kana": "ひさのはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は海が近い地区である。駅前には商店があり、住宅地もある。東日本大震災による津波で壊滅的な被害を受けた地区である。",
+   "en": "The area around the station is close to the sea. There are shops in front of the station, and there are also residential areas. It is an area that was devastated by the tsunami caused by the Great East Japan Earthquake.",
+   "quotes": [
+    "海が近い。駅前に商店がある。住宅地もある。",
+    "当駅周辺は東北地方太平洋沖地震（東日本大震災）による津波で壊滅的な被害を受けた地区である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "久ノ浜駅は福島県いわき市久之浜町にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。2020年3月14日から東京近郊区間に編入され、ICカード「Suica」の利用が可能となった。",
+   "en": "Hisanohama Station is located in a town in Iwaki, Fukushima Prefecture, and is a station on the JR East Jōban Line. Since March 14, 2020, it has been included in the Tokyo commuter area, and the IC card Suica can be used.",
+   "quotes": [
+    "久ノ浜駅（ひさのはまえき）は、福島県いわき市久之浜町久之浜字北荒蒔（あらまき）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "2020年（令和2年）3月14日：東京近郊区間に編入される。ICカード「Suica」の利用が可能となる。終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "えきねっとQチケ",
+    "reading": null,
+    "term_en": "Online quick-ticket service",
+    "ja": "えきねっとQチケは、2024年10月1日にサービスが開始されたサービスである。",
+    "en": "The online quick-ticket service is a service that started on October 1, 2024.",
+    "quotes": [
+     "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久ノ浜駅",
+    109638534
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "震災で被害を受けた駅周辺の歴史",
+     "quotes": [
+      "当駅周辺は東北地方太平洋沖地震（東日本大震災）による津波で壊滅的な被害を受けた地区である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

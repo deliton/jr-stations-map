@@ -2,7 +2,7 @@
  "station_id": "Q8191206",
  "name_ja": "幌延駅",
  "town": "Q955532",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -307,5 +307,60 @@
  "kana": {
   "name_ja": "幌延駅",
   "kana": "ほろのべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1973,
+   "quote": "1973年（昭和48年）12月1日：現在の駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "幌延駅",
+    111027944
+   ],
+   [
+    "幌延町",
+    112191267
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "幌延町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B9%8C%E5%BB%B6%E7%94%BA",
+    "revision": 112191267,
+    "revision_time": "2026-12-17T19:22:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B9%8C%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 幌延問題",
+     "歴史 / 市町村合併について"
+    ],
+    "qid": "Q955532",
+    "chars": 3317
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "鉄道と酪農で発展した幌延の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

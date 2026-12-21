@@ -2,7 +2,7 @@
  "station_id": "Q553805",
  "name_ja": "太海駅",
  "town": "Q387211",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,89 @@
  "kana": {
   "name_ja": "太海駅",
   "kana": "ふとみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "太海駅の開業から新駅舎の使用開始まで",
+   "en": "From the Opening of Futomi Station to the New Station Building",
+   "quotes": [
+    "1924年（大正13年）7月25日：開業。",
+    "2022年（令和4年）12月14日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "太海駅がある鴨川市の安房地域は、718年に上総国から分かれ、明治初期まで安房国と呼ばれていた。",
+   "en": "Futomi Station is in the local area of Kamogawa, which was split off from a neighboring province in 718 and was called by a different province name until the early Meiji period.",
+   "quotes": [
+    "本市が位置する安房地域は718年（養老2年）に上総国から分かれ、明治初期まで安房国と呼ばれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "太海駅は千葉県鴨川市にあり、東日本旅客鉄道内房線の駅である。2022年12月14日に新駅舎の使用が開始されている。",
+   "en": "Futomi Station is in Kamogawa City, Chiba Prefecture, and is a station on the Uchibō Line operated by JR East. The new station building has been in use since December 14, 2022.",
+   "quotes": [
+    "太海駅（ふとみえき）は、千葉県鴨川市太海にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "2022年（令和4年）12月14日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託",
+    "reading": null,
+    "term_en": "simplified consignment",
+    "ja": "簡易委託とは、鴨川市による乗車券委託販売を指す語である。",
+    "en": "Simplified consignment refers to the consignment sale of train tickets by Kamogawa City.",
+    "quotes": [
+     "2019年（令和元年）7月1日：鴨川市による乗車券委託販売（簡易委託）の受託を解除し、終日無人化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2022,
+   "quote": "2022年（令和4年）12月14日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "太海駅",
+    111927112
+   ],
+   [
+    "鴨川市",
+    111860872
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鴨川市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E5%B7%9D%E5%B8%82",
+    "revision": 111860872,
+    "revision_time": "2026-11-22T07:51:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B4%A8%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併の経緯"
+    ],
+    "qid": "Q387211",
+    "chars": 1393
+   }
+  ],
+  "dropped": []
  }
 }

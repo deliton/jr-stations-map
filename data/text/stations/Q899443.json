@@ -2,7 +2,7 @@
  "station_id": "Q899443",
  "name_ja": "居組駅",
  "town": "Q1154955",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,5 +257,91 @@
  "kana": {
   "name_ja": "居組駅",
   "kana": "いぐみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "居組は日本海に面した比較的大きな集落である。駅は集落から山側に約800m程離れており、駅の周囲には民家は殆ど無い。",
+   "en": "Igumi is a relatively large settlement facing the Sea of Japan. The station is about 800 m away from the settlement toward the mountains, and there are almost no houses around the station.",
+   "quotes": [
+    "居組は日本海に面した比較的大きな集落だが、駅は集落から山側に約800m程離れており、駅の周囲には民家は殆ど無い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "居組駅は新温泉町にある西日本旅客鉄道山陰本線の駅である。2019年に新駅舎が完成し供用を開始している。",
+   "en": "Igumi Station is a station on the San'in Main Line, operated by JR West, in Shin'onsen. A new station building was completed in 2019 and is now in operation.",
+   "quotes": [
+    "兵庫県美方郡新温泉町居組字大坂にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2019年（平成31年）：新駅舎完成。供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）：新駅舎完成。供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "居組駅",
+    109088786
+   ],
+   [
+    "新温泉町",
+    112203981
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新温泉町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%B8%A9%E6%B3%89%E7%94%BA",
+    "revision": 112203981,
+    "revision_time": "2026-12-18T17:09:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%B8%A9%E6%B3%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1154955",
+    "chars": 260
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道省による開設と町村合併後の所在地表示",
+     "quotes": [
+      "1911年（明治44年）11月10日：鉄道省山陰本線浜坂駅 - 岩美駅間延伸時に開設。客貨取扱開始。",
+      "2005年（平成17年）10月1日：新温泉町成立に伴い、所在地表示が現行のものになる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "福知山管理部",
+     "text": "福知山管理部は、居組駅を管轄する西日本旅客鉄道の組織である。",
+     "quotes": [
+      "福知山管理部が管轄する最西端の駅で、兵庫県に所在する山陰本線の駅としては起点から見て最後の駅で、当駅以西は鳥取県に入る。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

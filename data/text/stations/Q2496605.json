@@ -2,7 +2,7 @@
  "station_id": "Q2496605",
  "name_ja": "広野駅",
  "town": "Q1354828",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -323,5 +323,95 @@
  "kana": {
   "name_ja": "広野駅",
   "kana": "ひろのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東日本大震災による不通",
+   "en": "Service Suspended by the Great East Japan Earthquake",
+   "quotes": [
+    "3月11日：東日本大震災（東北地方太平洋沖地震および福島第一原子力発電所事故）により、当駅を含む区間が不通となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "広野駅の周りは、江戸時代には磐城平藩の領内に入っていた。1980年には広野火力発電所一号機の営業運転が開始された。",
+   "en": "The area around Hirono Station was part of a feudal domain in the Edo period. In 1980, commercial operation began at Unit 1 of a thermal power plant in Hirono.",
+   "quotes": [
+    "戦国時代までは岩城氏の領内に入り、江戸時代には磐城平藩の領内に入った。",
+    "1980年（昭和55年）4月1日 - 広野火力発電所一号機営業運転開始。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "広野駅は福島県広野町にある、東日本旅客鉄道（JR東日本）常磐線の駅である。2024年11月9日から新駅舎の使用が開始されている。",
+   "en": "Hirono Station is a station on the Jōban Line in Hirono, Fukushima Prefecture, operated by JR East. The new station building has been in use since November 9, 2024.",
+   "quotes": [
+    "広野駅（ひろのえき）は、福島県双葉郡広野町大字下浅見川字築地にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "11月9日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "福島原発事故",
+    "reading": null,
+    "term_en": "Fukushima nuclear accident",
+    "ja": "福島原発事故は、東北地方太平洋沖地震（東日本大震災）により発生した福島第一原子力発電所事故の略称である。",
+    "en": null,
+    "quotes": [
+     "当町は2011年3月11日の東北地方太平洋沖地震（東日本大震災）により発生した福島第一原子力発電所事故（以下「福島原発事故」と略す）により、町全域が緊急時避難準備区域に指定され、町民が避難した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2024,
+   "quote": "11月9日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "広野駅 (福島県)",
+    112137719
+   ],
+   [
+    "広野町",
+    112197490
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広野町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E9%87%8E%E7%94%BA",
+    "revision": 112197490,
+    "revision_time": "2026-12-18T07:44:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 福島原発事故の影響"
+    ],
+    "qid": "Q1354828",
+    "chars": 777
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Fukushima nuclear accident is the short name for the accident at a nuclear power plant caused by the Tōhoku Pacific Ocean Earthquake (Great East Japan Earthquake)."
+   }
+  ]
  }
 }

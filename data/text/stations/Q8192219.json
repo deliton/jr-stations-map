@@ -2,7 +2,7 @@
  "station_id": "Q8192219",
  "name_ja": "羽後長野駅",
  "town": "Q695920",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,121 @@
  "kana": {
   "name_ja": "羽後長野駅",
   "kana": "うごながのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "羽後長野駅の周りは、旧・中仙町の中心部である。1921年に生保内軽便線の駅として開業し、1922年に生保内線の駅となった。",
+   "en": "The area around Ugo-Nagano Station is the center of a former town. The station opened in 1921 as a station on a former light railway line, and became a station on a former line in 1922.",
+   "quotes": [
+    "旧・中仙町の中心部に位置する。",
+    "1921年（大正10年）7月30日：鉄道省（のちに日本国有鉄道）生保内軽便線の駅として開業。",
+    "1922年（大正11年）9月2日：路線名改称に伴い、生保内線の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "羽後長野駅は秋田県大仙市にあり、東日本旅客鉄道（JR東日本）田沢湖線の駅である。駅舎は2009年3月15日から使われている現駅舎である。",
+   "en": "Ugo-Nagano Station is in Daisen, Akita Prefecture, and is a station on the Tazawako Line of JR East. The station building is the current one, in use since March 15, 2009.",
+   "quotes": [
+    "羽後長野駅（うごながのえき）は、秋田県大仙市長野字柳田にある、東日本旅客鉄道（JR東日本）田沢湖線の駅である。",
+    "2009年（平成21年）",
+    "3月15日：現駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "田沢湖線",
+    "reading": null,
+    "term_en": "Tazawako Line",
+    "ja": "田沢湖線は、羽後長野駅が属する東日本旅客鉄道の路線である。",
+    "en": "The Tazawako Line is the JR East line that Ugo-Nagano Station belongs to.",
+    "quotes": [
+     "羽後長野駅（うごながのえき）は、秋田県大仙市長野字柳田にある、東日本旅客鉄道（JR東日本）田沢湖線の駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "えきねっとQチケ",
+    "reading": null,
+    "term_en": "",
+    "ja": "えきねっとQチケは、2024年10月1日に羽後長野駅で開始されたサービスである。",
+    "en": "This service started at Ugo-Nagano Station on October 1, 2024.",
+    "quotes": [
+     "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽後長野駅",
+    106721253
+   ],
+   [
+    "大仙市",
+    112196873
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大仙市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%B8%82",
+    "revision": 112196873,
+    "revision_time": "2026-12-18T06:54:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E4%BB%99%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q695920",
+    "chars": 275
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と駅の変遷",
+     "quotes": [
+      "1921年（大正10年）7月30日：鉄道省（のちに日本国有鉄道）生保内軽便線の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託化",
+     "text": "簡易委託化は、駅員無配置駅となった駅の業務を外部に委託する扱いである。",
+     "quotes": [
+      "1986年（昭和61年）12月25日：荷物の扱いを廃止。駅員無配置駅となり、簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2009,
+     "quote": "2009年（平成21年）"
+    }
+   }
+  ]
  }
 }

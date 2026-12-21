@@ -2,7 +2,7 @@
  "station_id": "Q11360046",
  "name_ja": "上総清川駅",
  "town": "Q335427",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,110 @@
  "kana": {
   "name_ja": "上総清川駅",
   "kana": "かずさきよかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍都として発展した木更津",
+   "en": null,
+   "quotes": [
+    "日本国内が軍国主義にある1930年代、木更津は軍都として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "海軍工廠の設置で工員とその家族が移住した後、隣接する清川村も移住者の受け皿としての役割を求められた。",
+   "en": "After a naval arsenal was set up and its workers and their families moved in, neighboring Kiyokawa Village was also called on to take in migrants.",
+   "quotes": [
+    "1941年（昭和16年）同航空隊の北東、君津郡巖根村に海軍工廠（第二海軍航空廠）が設置され、木更津町および巖根村には工廠で働く工員とその家族が移住したため、急激な人口増加による住宅不足の問題に直面する。",
+    "2町村では大勢の移住者を受け入れる住居や新しく家を建てる土地も無く、隣接する清川村にも移住者の受け皿としての役割を求めるようになり、木更津町、巖根村、清川村の3自治体を中心に合併協議が進められる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "木更津市菅生にあるJR東日本久留里線の駅である。駅南側は住宅地が点在し、清見台中央通りやほたる野周辺に商業施設が並ぶ。",
+   "en": "It is a station on the JR East Kururi Line in Kisarazu City. Residential areas are scattered on the south side of the station, and commercial facilities line a main street in a local housing district and the area around a local residential development.",
+   "quotes": [
+    "上総清川駅（かずさきよかわえき）は、千葉県木更津市菅生（すごう）にある、東日本旅客鉄道（JR東日本）久留里線の駅である。",
+    "駅南側は住宅地が点在しており、清見台中央通りやほたる野（地名）周辺にアピタ木更津店、おどや木更津清見台店、上総の駅わくわく広場清見台店、スーパー富分清見台店、ケーズデンキ木更津店、DCM木更津ほたる野店などの商業施設が並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "五大力船",
+    "reading": null,
+    "term_en": "shallow-draft sea and river transport boat",
+    "ja": "運送に用いられ、喫水が浅く海川両用の船である。",
+    "en": "Used for transport, a boat with a shallow draft that works on both sea and rivers.",
+    "quotes": [
+     "運送には喫水が浅く海川両用の五大力船が用いられた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "半手",
+    "reading": null,
+    "term_en": "split tax arrangement",
+    "ja": "戦国期に領土を争う両勢力が、紛争地の租税を暫定的に半分ずつにすることである。",
+    "en": "In the Sengoku period, when two rival forces contested territory, the taxes of the disputed area were temporarily split equally between them.",
+    "quotes": [
+     "1576年に江戸湾沿岸の諸港に半手（戦国期に領土を争う両勢力が紛争地の租税を暫定的に半分ずつにする事）を認めた北条氏規の朱印状には、内陸化した高柳に代わって江川や葛間（現在の久津間、江川ともに岩根地区）の名前はあるものの木佐良津の名前は無いため、当時は租税を取るほどではない小さな漁港に近かったと推測されている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2005,
+   "quote": "2005年（平成17年）：新駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上総清川駅",
+    109226625
+   ],
+   [
+    "木更津市",
+    111847584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "木更津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82",
+    "revision": 111847584,
+    "revision_time": "2026-11-21T07:52:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%A8%E6%9B%B4%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 古代 - 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q335427",
+    "chars": 6078
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Kisarazu, Grown as a Military City"
+   }
+  ]
  }
 }

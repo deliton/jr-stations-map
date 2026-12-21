@@ -283,5 +283,88 @@
  "kana": {
   "name_ja": "善通寺駅",
   "kana": "ぜんつうじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "この地は空海が建立した寺の名から善通寺と呼ばれるようになった地である。明治時代には陸軍の駐屯地が置かれた。",
+   "en": null,
+   "quotes": [
+    "空海が建立した寺の名（善通寺）からその寺が建つ地も善通寺と呼ばれるようになった。",
+    "明治時代、陸軍の駐屯地が置かれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "善通寺駅は香川県善通寺市にある四国旅客鉄道（JR四国）土讃線の駅である。善通寺市の中心駅で、全特急列車が停車する。",
+   "en": null,
+   "quotes": [
+    "善通寺駅（ぜんつうじえき）は、香川県善通寺市文京町一丁目にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "善通寺市の中心駅で、全特急列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "善通寺駅",
+    112095228
+   ],
+   [
+    "善通寺市",
+    112225701
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "善通寺市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%96%84%E9%80%9A%E5%AF%BA%E5%B8%82",
+    "revision": 112225701,
+    "revision_time": "2026-12-20T10:36:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%96%84%E9%80%9A%E5%AF%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q191300",
+    "chars": 557
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "善通寺市の中心駅の歴史",
+     "quotes": [
+      "善通寺市の中心駅で、全特急列車が停車する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Zentsūji Station",
+     "intro": "This area came to be called Zentsūji after the temple founded by Kūkai. In the Meiji period, an army garrison was set up here.",
+     "today": "Zentsūji Station is a station on the Dosan Line of JR Shikoku in Zentsūji-shi, Kagawa Prefecture. It is the central station of Zentsūji-shi, and all limited express trains stop here.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

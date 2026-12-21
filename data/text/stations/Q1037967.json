@@ -2,7 +2,7 @@
  "station_id": "Q1037967",
  "name_ja": "五稜郭駅",
  "town": "Q26418",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -517,5 +517,98 @@
  "kana": {
   "name_ja": "五稜郭駅",
   "kana": "ごりょうかくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "函館貨物駅",
+    "reading": "はこだてかもつえき",
+    "term_en": "Hakodate Kamotsu Station",
+    "ja": "函館貨物駅は、営業キロ上で五稜郭駅と同一地点にある日本貨物鉄道（JR貨物）の貨物駅である。",
+    "en": "Hakodate Kamotsu Station is a freight station of Japan Freight Railway (JR Freight) located at the same point as Goryōkaku Station in terms of operating kilometers.",
+    "quotes": [
+     "本稿では営業キロ上で同一地点にある日本貨物鉄道（JR貨物）の函館貨物駅（はこだてかもつえき）や、かつて駅前にあった函館市交通局（現・函館市企業局交通部、函館市電）本線の五稜郭駅前停留場（ごりょうかくえきまえていりゅうじょう）についても記述する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五稜郭駅",
+    111560276
+   ],
+   [
+    "函館市",
+    112163583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "函館市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BD%E9%A4%A8%E5%B8%82",
+    "revision": 112163583,
+    "revision_time": "2026-12-15T15:16:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BD%E9%A4%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略年表",
+     "歴史 / 略年表 / 有史来",
+     "歴史 / 略年表 / 江戸時代",
+     "歴史 / 略年表 / 明治",
+     "歴史 / 略年表 / 大正",
+     "歴史 / 略年表 / 昭和（戦前）",
+     "歴史 / 略年表 / 昭和（戦後）",
+     "歴史 / 略年表 / 平成"
+    ],
+    "qid": "Q26418",
+    "chars": 6155
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "函館本線と青函連絡船を支えた鉄道の拠点",
+     "quotes": [
+      "1922年（大正11年）6月15日：函館工場が移転、五稜郭工場と改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "五稜郭駅の周りは、1913年に上磯軽便線の開業を迎えるなど鉄道の拠点として発展した。1944年には有川埠頭に青函連絡船用の岸壁が竣工した。",
+     "quotes": [
+      "1913年（大正2年）9月15日：国有鉄道上磯軽便線として、当駅 - 上磯駅間が開業。",
+      "1944年（昭和19年）9月30日：函館本線の当駅 - 桔梗駅間が複線化。有川埠頭に青函連絡船（貨物便）用の第4岸壁（第2可動橋）が竣工、使用開始。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "五稜郭駅は北海道函館市亀田本町にあり、JR北海道と道南いさりび鉄道の共同使用駅である。駅前を国道5号が通っており、駅裏側にはポールスターショッピングセンターや市立函館病院が立地している。",
+     "quotes": [
+      "五稜郭駅は、北海道函館市亀田本町にある、北海道旅客鉄道（JR北海道）・道南いさりび鉄道の駅である。",
+      "両社の共同使用駅であり、JR北海道が管轄する。",
+      "駅前を国道5号が通っており、駅裏側にはポールスターショッピングセンターや市立函館病院が立地している。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -449,5 +449,97 @@
  "kana": {
   "name_ja": "野幌駅",
   "kana": "のっぽろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "野幌駅の開業と江別の歴史",
+   "en": "Nopporo Station's Opening and Ebetsu's History",
+   "quotes": [
+    "1889年（明治22年）：白石街道（厚別—大曲—4番通—8丁目—1番通）開通。野幌駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "野幌駅は北海道江別市野幌町にあるJR北海道函館本線の駅である。2011年10月23日に高架新駅舎が開業している。",
+   "en": "Nopporo Station is a station on the JR Hokkaido Hakodate Main Line in Ebetsu, Hokkaido. A new elevated station building has been open since October 23, 2011.",
+   "quotes": [
+    "野幌駅（のっぽろえき）は、北海道江別市野幌町にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "2011年（平成23年）10月23日：高架新駅舎開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野幌駅",
+    112194844
+   ],
+   [
+    "江別市",
+    112163987
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江別市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%88%A5%E5%B8%82",
+    "revision": 112163987,
+    "revision_time": "2026-12-15T16:01:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E5%88%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～近世",
+     "歴史 / 明治期",
+     "歴史 / 歴史"
+    ],
+    "qid": "Q496681",
+    "chars": 4054
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "野幌は明治期に屯田兵が入地した地である。1889年に野幌駅が開業し、1898年には野幌煉瓦工場が創業した。",
+     "quotes": [
+      "1885年（明治18年）：第1次野幌屯田兵138戸入地。",
+      "1889年（明治22年）：白石街道（厚別—大曲—4番通—8丁目—1番通）開通。野幌駅開業。",
+      "1898年（明治31年）：野幌煉瓦工場創業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "江別式土器",
+     "text": "江別式墳墓から伴出する土器を指す語である。",
+     "quotes": [
+      "江別式墳墓から伴出する土器は「江別式土器」（後北式土器）と呼ばれ、A型式からD型式までの編年がある。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "2011年（平成23年）10月23日：高架新駅舎開業。"
+    }
+   }
+  ]
  }
 }

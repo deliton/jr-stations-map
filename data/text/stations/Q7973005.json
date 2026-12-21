@@ -2,7 +2,7 @@
  "station_id": "Q7973005",
  "name_ja": "亘理駅",
  "town": "Q1205296",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -359,5 +359,87 @@
  "kana": {
   "name_ja": "亘理駅",
   "kana": "わたりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "亘理は慶長7年に伊達成実が亘理城主となった地である。1955年に亘理町、荒浜町、吉田村及び逢隈村が合併して亘理町が発足した。",
+   "en": "Watari was the place where a Date lord became lord of Watari Castle in 1602. In 1955, the towns of Watari and Arahama and the villages of Yoshida and Ōkuma merged to form Watari Town.",
+   "quotes": [
+    "慶長7年12月30日（1603年2月10日） - 伊達政宗の一門・伊達成実が亘理城主となる（亘理伊達氏）。",
+    "1955年（昭和30年）2月1日 - 亘理町、荒浜町、吉田村及び逢隈村が合併し、亘理町（わたりちょう）が発足する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "亘理駅は宮城県亘理町にあるJR東日本常磐線の駅である。駅の東側には城を模した外観の建物「悠里館」がある。",
+   "en": "Watari Station is a station on the JR East Jōban Line in Watari, Miyagi Prefecture. On the east side of the station is a building styled after a castle.",
+   "quotes": [
+    "亘理駅（わたりえき）は、宮城県亘理郡亘理町道田西（どうだにし）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "駅の東側に城を模した特徴的な外観の建物「悠里館」がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "亘理駅バスセンター",
+    "reading": null,
+    "term_en": "Watari Station Bus Center",
+    "ja": "列車代行バスの案内拠点として西口に設置された施設である。",
+    "en": "A facility set up on the west exit as a base for guiding replacement train buses.",
+    "quotes": [
+     "これに伴い、西口に列車代行バスの案内拠点として「亘理駅バスセンター」が設置された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "亘理駅",
+    111627217
+   ],
+   [
+    "亘理町",
+    112191792
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "亘理町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%98%E7%90%86%E7%94%BA",
+    "revision": 112191792,
+    "revision_time": "2026-12-17T20:32:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%98%E7%90%86%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205296",
+    "chars": 915
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東日本大震災からの運転再開と駅の歩み",
+     "quotes": [
+      "2011年（平成23年）3月の東日本大震災の津波によって、当駅以南の常磐線は甚大な被害を受けた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5366278",
  "name_ja": "稲城長沼駅",
  "town": "Q317847",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -326,5 +326,111 @@
  "kana": {
   "name_ja": "稲城長沼駅",
   "kana": "いなぎながぬまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "稲城長沼駅の周りの歴史",
+   "en": "History around Inagi-Naganuma Station",
+   "quotes": [
+    "1927年（昭和2年）11月1日：南武鉄道登戸 - 大丸間開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "稲城長沼駅の周辺は、稲城市の古くからの市街地の中にある。駅前から稲城商店街が始まっている。",
+   "en": "The area around Inagi-Naganuma Station is in the old built-up part of Inagi City. A shopping street begins in front of the station.",
+   "quotes": [
+    "稲城市の古くからの市街地の中にあり、また市役所へは市役所通りを通って約2km程離れているが、JTB時刻表では稲城市の代表駅とされている。",
+    "駅前から稲城商店街（ペアリーロード）が始まっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "稲城長沼駅は東京都稲城市にあり、東日本旅客鉄道（JR東日本）南武線の駅である。2025年2月4日に2・3番線ホームでスマートホームドアの使用が開始されている。",
+   "en": "Inagi-Naganuma Station is in Inagi City, Tokyo, and is a station on the Nambu Line operated by JR East. Smart home doors have been in use on platforms 2 and 3 since February 4, 2025.",
+   "quotes": [
+    "稲城長沼駅（いなぎながぬまえき）は、東京都稲城市東長沼にある、東日本旅客鉄道（JR東日本）南武線の駅である。駅番号はJN 18。",
+    "2025年（令和7年）2月4日：2・3番線ホームでスマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "多摩ニュータウン",
+    "reading": null,
+    "term_en": "",
+    "ja": "多摩ニュータウンは、稲城市域も計画に組み込まれた開発計画である。",
+    "en": "The development plan incorporated parts of Inagi City.",
+    "quotes": [
+     "1965年の同法改正でグリーンベルト構想は撤回され、稲城村域も多摩ニュータウン計画に組み込まれたという経緯がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "稲城長沼駅",
+    111891643
+   ],
+   [
+    "稲城市",
+    111764489
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "稲城市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E5%9F%8E%E5%B8%82",
+    "revision": 111764489,
+    "revision_time": "2026-11-14T08:43:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A8%B2%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 旧石器時代",
+     "歴史 / 縄文時代",
+     "歴史 / 弥生時代",
+     "歴史 / 奈良時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代・稲城村の誕生",
+     "歴史 / 市制施行まで",
+     "歴史 / 市制施行後",
+     "歴史 / 多摩ニュータウン開発",
+     "歴史 / 多摩ニュータウン開発 / 開発遅滞のメリット",
+     "社会教育 / 歴史博物館系施設"
+    ],
+    "qid": "Q317847",
+    "chars": 4265
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "稲城村",
+     "text": "稲城村は、東長沼外五か村連合の母体を経て成立した村である。",
+     "quotes": [
+      "この地域が地域としての一体性を持ったのは稲城村の成立をもって嚆矢とする。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

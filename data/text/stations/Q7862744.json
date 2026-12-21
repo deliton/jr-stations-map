@@ -2,7 +2,7 @@
  "station_id": "Q7862744",
  "name_ja": "遠矢駅",
  "town": "Q1186155",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,90 @@
  "kana": {
   "name_ja": "遠矢駅",
   "kana": "とおやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "遠矢の開拓と駅の開業",
+   "en": "Tōya's Settlement and Station Opening",
+   "quotes": [
+    "1892年（明治25年）：群馬県の20戸が遠矢移住。",
+    "1927年（昭和02年）：釧網線別保信号所（現在の東釧路駅）—標茶間開業に伴い、遠矢駅、細岡駅開設。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "遠矢は1892年に群馬県の20戸が移住した地である。1927年の釧網線別保信号所（現在の東釧路駅）—標茶間の開業に伴い、遠矢駅が開設された。",
+   "en": "Tōya was settled in 1892 by 20 households from Gunma Prefecture. With the opening of the line between Beppo Signal Station (now Higashi-Kushiro Station) and Shibecha in 1927, Tōya Station was established.",
+   "quotes": [
+    "1892年（明治25年）：群馬県の20戸が遠矢移住。",
+    "1927年（昭和02年）：釧網線別保信号所（現在の東釧路駅）—標茶間開業に伴い、遠矢駅、細岡駅開設。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "遠矢駅は北海道釧路郡釧路町にあるJR北海道の釧網本線の駅である。周辺は釧路市のベッドタウンとして急速に宅地化が進む。",
+   "en": "Tōya Station is a station on the Senmō Main Line of JR Hokkaido, located in Kushiro Town, Hokkaido. The surrounding area is rapidly being developed for housing as a bedroom town for Kushiro City.",
+   "quotes": [
+    "遠矢駅（とおやえき）は、北海道釧路郡釧路町遠矢2丁目にある北海道旅客鉄道（JR北海道）釧網本線の駅である。",
+    "釧路市のベッドタウンとして急速に宅地化が進む。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1988,
+   "quote": "1988年（昭和63年）：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "遠矢駅",
+    109579127
+   ],
+   [
+    "釧路町",
+    112227628
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "釧路町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E7%94%BA",
+    "revision": 112227628,
+    "revision_time": "2026-12-20T13:25:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%A7%E8%B7%AF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1186155",
+    "chars": 2396
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "トヤ",
+     "text": "トヤはアイヌ語で沼の岸を意味する語である。",
+     "quotes": [
+      "アイヌ語の「トヤ（to-ya）」（沼の岸）に由来するが、沼は現存しない。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

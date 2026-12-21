@@ -2,7 +2,7 @@
  "station_id": "Q772724",
  "name_ja": "新城駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -222,5 +222,89 @@
  "kana": {
   "name_ja": "新城駅",
   "kana": "しんしろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新城駅は東海旅客鉄道（JR東海）飯田線の駅であり、特急「伊那路」を含む全列車が停車する。駅の周囲は新城市の中心市街地に当たる。",
+   "en": "Shinshiro Station is a station on the Iida Line of JR Central, where all trains stop, including a limited express train. The area around the station lies in the central urban area of Shinshiro.",
+   "quotes": [
+    "新城駅（しんしろえき）は、愛知県新城市宮ノ西にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "駅の周囲は新城市の中心市街地に当たる。特急「伊那路」を含む全列車が停車し、普通列車の一部がこの駅を起終点としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新城駅",
+    109946806
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "豊川鉄道の開設と中間駅化",
+     "quotes": [
+      "当駅を開設した豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新城駅の周辺は、戦国時代に奥平氏が新城城を築いた地である。江戸時代には伊那街道と豊川の水運が接合する場となり、「山湊馬浪」と称された。",
+     "quotes": [
+      "1576年（天正4年）、奥平信昌が、長篠の戦いで損傷した長篠城を廃城し、新城城（現在の新城小学校周辺）に移転築城した。",
+      "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "中間駅",
+     "text": "中間駅とは、豊川鉄道線が大海まで延伸して途中駅となった駅である。",
+     "quotes": [
+      "1900年（明治33年）9月23日：豊川鉄道線が大海まで延伸、途中駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

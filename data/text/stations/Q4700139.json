@@ -2,7 +2,7 @@
  "station_id": "Q4700139",
  "name_ja": "赤川駅",
  "town": "Q641992",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,93 @@
  "kana": {
   "name_ja": "赤川駅",
   "kana": "あかがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "田名部駅から赤川駅への歩み",
+   "en": "From Tanabu Station to Akagawa Station",
+   "quotes": [
+    "かつては「田名部駅」を名乗り、田名部町（現むつ市）の中心部に向かう馬車軌道の起点でもあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "赤川駅の周りは、かつて田名部町の中心部に向かう馬車軌道の起点だった地域である。田名部は藩政時代に南部藩の代官所が置かれ、下北地方の要の町として開けた。",
+   "en": "Around Akagawa Station is the area that was once the starting point of a horse-drawn tramway to the centre of Tanabu Town. In the feudal era, Tanabu housed a domain magistrate's office and developed as the key town of the Shimokita region.",
+   "quotes": [
+    "かつては「田名部駅」を名乗り、田名部町（現むつ市）の中心部に向かう馬車軌道の起点でもあった。",
+    "田名部は藩政時代には南部藩（盛岡藩）の代官所が置かれていた。当時より下北地方の要の町として開け、田名部川の水運で栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "赤川駅は青森県むつ市にある東日本旅客鉄道大湊線の駅である。",
+   "en": "Akagawa Station is a station on the Ōminato Line of JR East in Mutsu, Aomori Prefecture.",
+   "quotes": [
+    "赤川駅（あかがわえき）は、青森県むつ市赤川町にある、東日本旅客鉄道（JR東日本）大湊線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "斗南藩",
+    "reading": "となみはん",
+    "term_en": "Tonami Domain",
+    "ja": "1870年に戊辰戦争で賊軍とされた会津藩が、領地没収の引き換えに三万石の藩として再興を許された藩である。",
+    "en": "A domain that was allowed to be revived in 1870 with 30,000 koku, in exchange for the surrender of its territory, after the Aizu domain, which had been treated as a rebel force in the Boshin War, lost its lands.",
+    "quotes": [
+     "1870年、戊辰戦争で賊軍とされた会津藩が領地没収の引き換えに斗南藩（となみはん）三万石として再興が許される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤川駅",
+    110544623
+   ],
+   [
+    "むつ市",
+    112191544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "むつ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%80%E3%81%A4%E5%B8%82",
+    "revision": 112191544,
+    "revision_time": "2026-12-17T19:59:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%82%80%E3%81%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q641992",
+    "chars": 1452
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "市",
+     "en": "City"
+    }
+   }
+  ]
  }
 }

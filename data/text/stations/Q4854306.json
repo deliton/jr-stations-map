@@ -2,7 +2,7 @@
  "station_id": "Q4854306",
  "name_ja": "番田駅",
  "town": "Q209779",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,100 @@
  "kana": {
   "name_ja": "番田駅",
   "kana": "ばんだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "相模鉄道の上溝駅として開業し番田駅へ改称",
+   "en": "Opened as Kamimizo Station on the Sagami Railway, later renamed Banda Station",
+   "quotes": [
+    "1931年（昭和6年）4月29日：厚木 - 橋本間の開通時に、相模鉄道の上溝駅（初代）として開業。",
+    "1944年（昭和19年）6月1日：国有化、運輸通信省（後の日本国有鉄道）相模線の駅となる。同時に番田駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "番田駅の周りの上溝は、江戸時代に幕府領、烏山藩領、旗本領が入り混じる村であった。1926年には溝村に町制が施行され、上溝町となった。",
+   "en": "Kamimizo, the area around Banda Station, was a village in the Edo period where shogunate land, Karasuyama Domain land and hatamoto land were mixed together. In 1926 the local village was granted town status and became Kamimizo Town.",
+   "quotes": [
+    "上溝村 - 幕府領、烏山藩領、旗本領（石野家、森川家、戸田家、高木家、佐野家）",
+    "1926年1月1日には、溝村に町制が施行され、上溝町となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "番田駅は相模原市にあり、JR東日本相模線の駅である。駅前にはロータリーと数軒の商店がある。",
+   "en": "Banda Station is in Sagamihara and is a station on the JR East Sagami Line. In front of the station there is a rotary and several shops.",
+   "quotes": [
+    "番田駅（ばんだえき）は、神奈川県相模原市中央区上溝にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
+    "駅前にはロータリーと数軒の商店がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "5月下旬：駅舎リニューアル工事が完了し、新駅舎の全面供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "番田駅 (神奈川県)",
+    109790741
+   ],
+   [
+    "相模原市",
+    112116268
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "相模原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82",
+    "revision": 112116268,
+    "revision_time": "2026-12-12T01:19:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代 / 先史",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近代 / 昭和時代",
+     "歴史 / 現代 / 昭和"
+    ],
+    "qid": "Q209779",
+    "chars": 6191
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "新開",
+     "text": "明治以降の台地上の開拓地を指す語である。",
+     "quotes": [
+      "台地上の開拓は明治以降も進められた。この時期の開拓地は新開と呼ばれ、橋本新開、下溝新開、谷口新開、篠原新開、中村新開、中和田新開がこれにあたる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

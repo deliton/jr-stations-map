@@ -2,7 +2,7 @@
  "station_id": "Q8013017",
  "name_ja": "四街道駅",
  "town": "Q429373",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -318,5 +318,91 @@
  "kana": {
   "name_ja": "四街道駅",
   "kana": "よつかいどうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍都として発展を遂げていく四街道の町",
+   "en": null,
+   "quotes": [
+    "この事により、四街道の町は軍都として発展を遂げていく。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "幕末には下志津原に佐倉藩の砲術練習所が置かれ、1897年に陸軍射撃学校が四街道駅の北側に移転してきた。この事により、四街道の町は軍都として発展を遂げていく。",
+   "en": "In the late Edo period, an artillery training school of the Sakura Domain was set up on a nearby plain, and in 1897 the Army Firing School moved to the north side of Yotsukaidō Station. As a result, the town of Yotsukaidō grows as a military city.",
+   "quotes": [
+    "幕末には下志津原に佐倉藩の砲術練習所が置かれ、その後1886年（明治19年）4月に「陸軍砲兵射的学校」が創立され、1897年（明治30年）に「陸軍射撃学校」と改称され四街道駅の北側に移転してきた。",
+    "この事により、四街道の町は軍都として発展を遂げていく。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "四街道駅は、千葉県四街道市にある東日本旅客鉄道（JR東日本）総武本線の駅である。佐倉駅から成田線に乗り入れる列車も停車する。",
+   "en": "Yotsukaidō Station is a station on the Sōbu Main Line, operated by JR East, in Yotsukaidō-shi, Chiba Prefecture. Trains that run from Sakura Station onto the Narita Line also stop here.",
+   "quotes": [
+    "四街道駅（よつかいどうえき）は、千葉県四街道市四街道一丁目にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+    "佐倉駅から成田線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "四街道駅",
+    111838105
+   ],
+   [
+    "四街道市",
+    111861079
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四街道市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E8%A1%97%E9%81%93%E5%B8%82",
+    "revision": 111861079,
+    "revision_time": "2026-11-22T08:10:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E8%A1%97%E9%81%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成・令和時代"
+    ],
+    "qid": "Q429373",
+    "chars": 2430
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2003,
+     "quote": "2月17日：駅ビル全面オープン。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "The Town of Yotsukaidō Grows as a Military City"
+   }
+  ]
  }
 }

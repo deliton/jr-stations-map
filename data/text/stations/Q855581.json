@@ -2,7 +2,7 @@
  "station_id": "Q855581",
  "name_ja": "鶴舞駅",
  "town": "Q1207921",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -366,5 +366,127 @@
  "kana": {
   "name_ja": "鶴舞駅",
   "kana": "つるまいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鶴舞公園内の商店主や地元住民などで構成される鶴園振興会が陳情を繰り返した結果、駅の建設が決まった。",
+   "en": null,
+   "quotes": [
+    "1935年（昭和10年）から鶴舞公園内の商店主や地元住民などで構成される鶴園振興会が名古屋市や国に陳情を繰り返した結果、地元が駅用地約800平方メートルを寄付し、工事費約2万3000円を負担し、道路を新設することを条件に建設されることになったものという。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鶴舞駅は名古屋市中区にあり、JR東海の中央本線と名古屋市営地下鉄の鶴舞線が乗り入れる接続駅である。",
+   "en": "Tsurumai Station is in Naka Ward, Nagoya, and is a connecting station where JR Central's Chūō Main Line and the Tsurumai Line of the Nagoya city subway run through.",
+   "quotes": [
+    "鶴舞駅（つるまいえき）は、愛知県名古屋市中区千代田にある、東海旅客鉄道（JR東海）・名古屋市交通局（名古屋市営地下鉄）の駅である。",
+    "JR東海の中央本線と、名古屋市営地下鉄の鶴舞線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鶴舞線",
+    "reading": null,
+    "term_en": "Tsurumai Line",
+    "ja": "鶴舞線は、沿線に鶴舞公園と鶴舞中央図書館があり、その最寄り駅が鶴舞駅であることから名付けられた路線名である。",
+    "en": null,
+    "quotes": [
+     "地下鉄鶴舞線の路線名は鶴舞公園・鶴舞中央図書館が沿線にあり、公園・図書館の最寄り駅が鶴舞駅であることから名付けられた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "Green Window",
+    "ja": "みどりの窓口は、民営化後の「JR全線きっぷうりば」に当たる窓口である。",
+    "en": "The Green Window is the counter that corresponds to the \"JR All-Lines Ticket Office\" after privatization.",
+    "quotes": [
+     "1986年（昭和61年）3月21日：みどりの窓口（民営化後の「JR全線きっぷうりば」）を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1989,
+   "quote": "1989年（平成元年）7月22日：駅舎総合改良工事が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴舞駅",
+    110550977
+   ],
+   [
+    "中区 (名古屋市)",
+    112229590
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中区 (名古屋市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BA_%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29",
+    "revision": 112229590,
+    "revision_time": "2026-12-20T16:37:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%8C%BA+%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近現代 / 昭和(戦前)",
+     "歴史 / 近現代 / 昭和(戦後)",
+     "歴史 / 現代 / 平成",
+     "歴史 / 現代 / 令和"
+    ],
+    "qid": "Q1207921",
+    "chars": 4661
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鶴舞公園の博覧会に伴い設けられた仮駅に始まる",
+     "quotes": [
+      "御大典奉祝名古屋博覧会が鶴舞公園において開催されるのに伴い、その便宜を図る目的で設置されたという。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "鶴舞公園",
+     "en": "Tsurumai Park"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Tsurumai Line runs past Tsurumai Park and a city central library, and is named after Tsurumai Station, the nearest station to them."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "After a local promotion association made up of shopkeepers, local residents and others in Tsurumai Park repeatedly petitioned, the construction of the station was decided."
+   }
+  ]
  }
 }

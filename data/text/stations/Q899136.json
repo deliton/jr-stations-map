@@ -2,7 +2,7 @@
  "station_id": "Q899136",
  "name_ja": "東浜駅",
  "town": "Q281925",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,90 @@
  "kana": {
   "name_ja": "東浜駅",
   "kana": "ひがしはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東浜駅の周辺は、居組駅と岩美駅の間で住民が不便を強いられた地域である。駅の設置は、大正から昭和初期にかけて3回請願されたが採算性を理由に拒まれた。",
+   "en": "The area around Higashihama Station is where residents were left inconvenienced between Igumi Station and Iwami Station. Requests for a station here were made three times from 1912 to the early 1930s, but were refused on grounds of profitability.",
+   "quotes": [
+    "このため当駅周辺の住民は歩いて岩美駅か危険をおかしてトンネルを通って居組駅を利用するしか無く、不便に耐えかねて大正から昭和初期にかけて3回に渡り駅新設の請願を行ったが採算性を理由に拒まれた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東浜駅は鳥取県岩美郡岩美町にあり、西日本旅客鉄道山陰本線の駅である。駅舎は2017年4月12日に新駅舎完成記念式典が挙行されたものである。",
+   "en": "Higashihama Station is in Iwami-chō, Tottori Prefecture, and is a station on the San'in Main Line operated by JR West. The station building held a ceremony on April 12, 2017 to celebrate the completion of the new station building.",
+   "quotes": [
+    "東浜駅（ひがしはまえき）は、鳥取県岩美郡岩美町大字陸上（くがみ）字下塚畑にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2017年4月12日に新駅舎完成記念式典が、地元選出の石破茂衆議院議員や平井伸治鳥取県知事が参加して挙行された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年4月12日に新駅舎完成記念式典が、地元選出の石破茂衆議院議員や平井伸治鳥取県知事が参加して挙行された。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東浜駅",
+    111037349
+   ],
+   [
+    "岩美町",
+    112204341
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩美町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E7%BE%8E%E7%94%BA",
+    "revision": 112204341,
+    "revision_time": "2026-12-18T17:53:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E7%BE%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q281925",
+    "chars": 73
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東浜駅の開設と無人駅化までの歴史",
+     "quotes": [
+      "山陰本線の工事が進んでいた1910年（明治43年）頃に当地に停車場が設けられる予定はあったが、隣の兵庫県美方郡西浜村居組の有志が猛烈な駅誘致運動を起こし、これを知った東浜の有志が必死の阻止運動を展開したものの駅は居組に開業することとなった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "立寄り観光駅",
+     "text": "立寄り観光駅とは、クルーズトレインの対象となる観光地に合わせて停車する駅である。",
+     "quotes": [
+      "JR西日本が2017年6月から運転を開始したクルーズトレイン「TWILIGHT EXPRESS 瑞風」では、「世界ジオパーク認定の浦富海岸の眺望と地引網の実演」を対象として、東浜駅が立ち寄り観光駅になった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

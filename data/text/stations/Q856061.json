@@ -2,7 +2,7 @@
  "station_id": "Q856061",
  "name_ja": "同志社前駅",
  "town": "Q816728",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,83 @@
  "kana": {
   "name_ja": "同志社前駅",
   "kana": "どうししゃまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、1889年に旧来の17の村から再編成された田辺村の区域である。1951年に大住村・草内村・三山木村・普賢寺村の4村が田辺町に編入合併され、1997年に綴喜郡田辺町から市制を施行して京田辺市となった。",
+   "en": "The area around the station was part of Tanabe Village, reorganized in 1889 from 17 former villages. In 1951, four villages, including Ōsumi and others, were merged into Tanabe Town, and in 1997 Tanabe Town was granted city status and became Kyōtanabe-shi, Kyoto Prefecture.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 市制町村制の施行により、本市の区域に旧来からあった17の村が再編成されて綴喜郡田辺村、大住村、草内村、三山木村、普賢寺村が置かれた。",
+    "1951年（昭和26年）4月1日 - 大住村、草内村、三山木村、普賢寺村の4村が田辺町に編入合併された。人口は15391人。",
+    "綴喜郡田辺町より市制施行。京都府で八幡市以来20年振り12番目、全国で669番目の市として誕生した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "京都府京田辺市にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。この駅終着、始発の電車も数多く存在する。大学や高校等の最寄り駅であるが、学生向けの飲食店は少ない。",
+   "en": "It is a station in Kyōtanabe-shi, Kyoto Prefecture, on the line also called the Gakkentoshi Line, operated by JR West. Many trains also end or start here. It is the nearest station to universities, high schools and so on, but there are few restaurants catering to students.",
+   "quotes": [
+    "同志社前駅（どうししゃまええき）は、京都府京田辺市三山木垣ノ内にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。",
+    "この駅終着、始発の電車も数多く存在する。",
+    "大学や高校等の最寄り駅であるが、学生向けの飲食店は少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "2005年（平成17年）1月29日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "同志社前駅",
+    109225255
+   ],
+   [
+    "京田辺市",
+    112203651
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "京田辺市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E7%94%B0%E8%BE%BA%E5%B8%82",
+    "revision": 112203651,
+    "revision_time": "2026-12-18T16:27:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%AC%E7%94%B0%E8%BE%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q816728",
+    "chars": 1171
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text starts with a reference to a subject it does not name",
+    "item": {
+     "text": "同志社大学京田辺キャンパスへの最寄駅",
+     "quotes": [
+      "駅名の由来となっているように、同志社大学京田辺キャンパスへの最寄駅となっている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

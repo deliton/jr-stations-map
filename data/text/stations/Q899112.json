@@ -2,7 +2,7 @@
  "station_id": "Q899112",
  "name_ja": "五郎駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -227,5 +227,103 @@
  "kana": {
   "name_ja": "五郎駅",
   "kana": "ごろうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "五郎駅は愛媛県大洲市五郎にある四国旅客鉄道予讃線の駅である。駅の近くには菜の花畑があり、毎年3月ごろにはこのあたりは黄色に染まることになる。",
+   "en": "Gorō Station is a station on the Yosan Line of JR Shikoku in Gorō, Ōzu-shi, Ehime Prefecture. Near the station is a field of rapeseed flowers, and around March each year the area turns yellow.",
+   "quotes": [
+    "五郎駅（ごろうえき）は、愛媛県大洲市五郎にある四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。",
+    "駅の近くには菜の花畑があり毎年3月ごろにはこのあたりは黄色に染まることになる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "分岐駅",
+    "reading": null,
+    "term_en": "junction station",
+    "ja": "五郎駅は、かつて内子線が分岐する駅だった。",
+    "en": "Gorō Station was once the station where the Uchiko Line branched off.",
+    "quotes": [
+     "かつては内子線の分岐駅だった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託化",
+    "reading": null,
+    "term_en": "simplified station management outsourcing",
+    "ja": "1986年に駅員無配置駅となることが、簡易委託化と記されている。",
+    "en": "The record states that in 1986 the station became unstaffed under simplified outsourcing.",
+    "quotes": [
+     "同時に駅員無配置駅となる（簡易委託化）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五郎駅",
+    111834958
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "愛媛鉄道の開業と国有化を経た駅",
+     "quotes": [
+      "この駅を開業させたのは愛媛鉄道である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "五郎駅は、1918年に愛媛鉄道の途中駅として開業した。1933年に愛媛鉄道が国有化され、1935年には予讃本線の駅となった。",
+     "quotes": [
+      "1918年（大正7年）の2月14日に愛媛鉄道が長浜町駅（現在の伊予長浜駅）から大洲駅（現在の伊予大洲駅）までを開通させたのに伴い愛媛鉄道の途中駅、五郎駅（ごろうえき）としてこの駅は開業した。",
+      "愛媛鉄道は1933年（昭和8年）の10月1日に国有化となり愛媛線とされる。",
+      "このとき高松駅から下灘駅まですでにのびていた予讃本線が愛媛線を含めて伊予大洲駅までがつながったため、高松駅から伊予大洲駅までが予讃本線とされ、当駅も予讃本線の駅となった。"
+     ]
+    }
+   }
+  ]
  }
 }

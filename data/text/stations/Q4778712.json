@@ -2,7 +2,7 @@
  "station_id": "Q4778712",
  "name_ja": "青野山駅",
  "town": "Q640586",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -82,5 +82,81 @@
  "kana": {
   "name_ja": "青野山駅",
   "kana": "あおのやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "津和野藩亀井氏の城下町",
+   "en": null,
+   "quotes": [
+    "明治維新前には津和野藩亀井氏の城下町であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "津和野町は明治維新前には津和野藩亀井氏の城下町であった。青野山駅は1961年4月1日に国鉄山口線の駅として新設された。",
+   "en": "Tsuwano was the castle town of Tsuwano Domain before the Meiji Restoration. Aonoyama Station opened on April 1, 1961 as a station on the JNR Yamaguchi Line.",
+   "quotes": [
+    "明治維新前には津和野藩亀井氏の城下町であった。",
+    "1961年（昭和36年）4月1日：国鉄山口線津和野駅 - 日原駅間に新設。気動車の旅客のみを取扱う無人駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "青野山駅は、島根県津和野町にあるJR西日本山口線の駅である。駅の北側を国道9号が通っている。",
+   "en": "Aonoyama Station is a JR West station on the Yamaguchi Line in Tsuwano, Shimane Prefecture. Kokudō 9 runs along the north side of the station.",
+   "quotes": [
+    "青野山駅（あおのやまえき）は、島根県鹿足郡津和野町直地（ただち）にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "駅の北側を国道9号が通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "青野山駅",
+    111179089
+   ],
+   [
+    "津和野町",
+    112224832
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津和野町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA",
+    "revision": 112224832,
+    "revision_time": "2026-12-20T09:28:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q640586",
+    "chars": 1101
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Castle Town of Tsuwano Domain"
+   }
+  ]
  }
 }

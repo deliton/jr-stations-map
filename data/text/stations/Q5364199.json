@@ -2,7 +2,7 @@
  "station_id": "Q5364199",
  "name_ja": "猿田駅",
  "town": "Q694317",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,117 @@
  "kana": {
   "name_ja": "猿田駅",
   "kana": "さるだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "猿田は中世に三崎庄の一帯に含まれていた。1566年には正木氏が猿田神社の社殿を焼き討ちした。",
+   "en": "Saruda was included in the area of an estate in the medieval period. In 1566, a local clan burned the main shrine building of Saruda Shrine.",
+   "quotes": [
+    "三崎庄には、他に本城・松本・今宮・荒野・新生・飯沼・高神・小川戸・辺田から猿田・豊岡に及ぶ一帯が包括されていた。",
+    "1566年（永禄9年）には、上総夷隅郡の正木氏が海上・香取地方を侵略、海上城・見広城・伊達城・中島城を陥落させ、猿田神社社殿を焼き討ちしたが、矢作城主国分胤憲に敗れて退却した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "猿田駅は千葉県銚子市にある、JR東日本総武本線の駅である。駅前にはロータリーがあり、その中央は花壇となっている。",
+   "en": "Saruda Station is a JR East station on the Sōbu Main Line in Chōshi, Chiba Prefecture. In front of the station is a roundabout with a flower bed in its centre.",
+   "quotes": [
+    "猿田駅（さるだえき）は、千葉県銚子市猿田町にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+    "駅前にはロータリーがあり、その中央は花壇となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みさき",
+    "reading": null,
+    "term_en": "cape",
+    "ja": "「みさき」は、陸地が海に突き出したところを意味する和語である。",
+    "en": "Misaki is a native Japanese word meaning a place where land juts out into the sea.",
+    "quotes": [
+     "和語の「みさき」は陸地が海に突き出したところを意味している。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "三崎庄",
+    "reading": null,
+    "term_en": "",
+    "ja": "三崎庄は、鎌倉時代に海上郡三前郷が荘園となった名称である。",
+    "en": "This was a manor in the Kamakura period, formed from a rural area that had been part of a village in a former district.",
+    "quotes": [
+     "鎌倉時代、海上郡三前郷は三崎庄という荘園となり、荘官片岡常春が支配した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "猿田駅",
+    111923709
+   ],
+   [
+    "銚子市",
+    112211154
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "銚子市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%B8%82",
+    "revision": 112211154,
+    "revision_time": "2026-12-19T09:31:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8A%9A%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 原始 / 旧石器時代",
+     "歴史 / 原始 / 縄文時代",
+     "歴史 / 原始 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 奈良・平安時代",
+     "歴史 / 中世 / 鎌倉・室町時代",
+     "歴史 / 近世 / 江戸時代"
+    ],
+    "qid": "Q694317",
+    "chars": 6153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三崎庄に含まれた猿田",
+     "quotes": [
+      "三崎庄には、他に本城・松本・今宮・荒野・新生・飯沼・高神・小川戸・辺田から猿田・豊岡に及ぶ一帯が包括されていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "干鰯",
+     "text": "干鰯は、イワシをそのまま乾燥させた肥料である。",
+     "quotes": [
+      "肥料にはそのまま乾燥した干鰯、煮て圧搾した〆粕があり、〆粕製造過程では灯火用の魚油がとれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

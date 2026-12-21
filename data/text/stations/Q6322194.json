@@ -2,7 +2,7 @@
  "station_id": "Q6322194",
  "name_ja": "上下浜駅",
  "town": "Q582289",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,79 @@
  "kana": {
   "name_ja": "上下浜駅",
   "kana": "じょうげはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮乗降場から駅に昇格",
+   "en": "Upgraded from Halt to Station",
+   "quotes": [
+    "1950年（昭和25年）7月25日：仮乗降場として開設。上下各3本が停車。",
+    "1952年（昭和27年）7月25日：駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "上下浜駅は新潟県上越市柿崎区にある、JR東日本信越本線の駅である。駅の周辺では春になると桜が咲く。",
+   "en": "Jōgehama Station is a JR East station on the Shin'etsu Main Line in Kakizaki Ward, Jōetsu-shi, Niigata Prefecture. Cherry blossoms bloom around the station in spring.",
+   "quotes": [
+    "上下浜駅（じょうげはまえき）は、新潟県上越市柿崎区にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "春になると桜が咲く。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上下浜駅",
+    110971239
+   ],
+   [
+    "上越市",
+    112197911
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上越市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%B6%8A%E5%B8%82",
+    "revision": 112197911,
+    "revision_time": "2026-12-18T08:13:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E8%B6%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q582289",
+    "chars": 4909
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上下浜駅がある柿崎区は、2005年に柿崎町などが上越市に編入された地域である。",
+     "quotes": [
+      "2005年（平成17年）1月1日 - 東頸城郡安塚町、浦川原村、大島村、牧村ならびに中頸城郡板倉町、大潟町、柿崎町、清里村、頸城村、中郷村、三和村、吉川町および西頸城郡名立町を編入。合併特例債等の特例による平成の大合併の一環。"
+     ]
+    }
+   }
+  ]
  }
 }

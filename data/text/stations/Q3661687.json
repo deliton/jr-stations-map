@@ -2,7 +2,7 @@
  "station_id": "Q3661687",
  "name_ja": "足立駅",
  "town": "Q873596",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,5 +144,77 @@
  "kana": {
   "name_ja": "足立駅",
   "kana": "あしだちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伯備線の終着駅から途中駅へ",
+   "en": "From Terminus to Intermediate Station on the Hakubi Line",
+   "quotes": [
+    "1926年（大正15年）12月1日：鉄道省伯備北線（現・伯備線）上石見駅 - 当駅間延伸時に終着駅として開設。",
+    "10月25日：当駅 - 伯備南線備中川面駅間延伸に伴い伯備線成立、当駅もその所属となる。これに伴い途中駅となる。同時に備中川面駅 - 当駅 - 上石見駅間列車運行休止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "足立駅は1926年に伯備線の終着駅として開設された。1928年の延伸により途中駅となった。1972年まで石灰石運搬専用列車の発車駅であり、近隣の足立石灰工業株式会社までの引込線があった。",
+   "en": "Ashidachi Station opened in 1926 as the terminus of the Hakubi Line. The extension in 1928 made it an intermediate station. Until 1972 it was the departure station for limestone transport trains only, and a siding ran to a nearby limestone company.",
+   "quotes": [
+    "1926年（大正15年）12月1日：鉄道省伯備北線（現・伯備線）上石見駅 - 当駅間延伸時に終着駅として開設。",
+    "10月25日：当駅 - 伯備南線備中川面駅間延伸に伴い伯備線成立、当駅もその所属となる。これに伴い途中駅となる。同時に備中川面駅 - 当駅 - 上石見駅間列車運行休止。",
+    "（1972年まで走っていた石灰石運搬専用列車D513重連の発車駅。当時は近隣の足立石灰工業株式会社までの引込線があった）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "足立駅",
+    111389159
+   ],
+   [
+    "新見市",
+    112224928
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新見市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E8%A6%8B%E5%B8%82",
+    "revision": 112224928,
+    "revision_time": "2026-12-20T09:33:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E8%A6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史・沿革"
+    ],
+    "qid": "Q873596",
+    "chars": 1502
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "足立駅は岡山県新見市にあるJR西日本伯備線の駅である。駅の周辺には西川や足立石灰工業などがある。",
+     "quotes": [
+      "足立駅（あしだちえき）は、岡山県新見市神郷油野にある、西日本旅客鉄道（JR西日本）伯備線の駅である。",
+      "西川",
+      "足立石灰工業"
+     ]
+    }
+   }
+  ]
  }
 }

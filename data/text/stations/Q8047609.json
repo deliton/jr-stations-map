@@ -2,7 +2,7 @@
  "station_id": "Q8047609",
  "name_ja": "山寺駅",
  "town": "Q205526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,78 @@
  "kana": {
   "name_ja": "山寺駅",
   "kana": "やまでらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "山寺駅の周りは、1956年に山形市へ編入された東村山郡山寺村の一部（大字山寺）である。",
+   "en": "Yamadera Station is in the area that was part of the former Yamadera Village, which merged into Yamagata City in 1956.",
+   "quotes": [
+    "6月1日 - 東村山郡山寺村の一部（大字山寺）を編入。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "山寺駅は山形市にあり、東日本旅客鉄道（JR東日本）仙山線の駅である。2024年10月1日からえきねっとQチケのサービスが始まっている。",
+   "en": "Yamadera Station is in Yamagata City and is a station on the Senzan Line operated by JR East. The online ticket service has been available since October 1, 2024.",
+   "quotes": [
+    "山寺駅（やまでらえき）は、山形県山形市大字山寺にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山寺駅",
+    110994053
+   ],
+   [
+    "山形市",
+    112196973
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山形市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%B8%82",
+    "revision": 112196973,
+    "revision_time": "2026-12-18T07:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%BD%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から鎌倉時代",
+     "歴史 / 室町から安土桃山時代",
+     "歴史 / 江戸時代から市制施行以前",
+     "歴史 / 市制施行以後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q205526",
+    "chars": 2662
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仙山線の駅の歴史",
+     "quotes": [
+      "山寺駅（やまでらえき）は、山形県山形市大字山寺にある、東日本旅客鉄道（JR東日本）仙山線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

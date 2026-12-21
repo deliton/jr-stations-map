@@ -2,7 +2,7 @@
  "station_id": "Q4207591",
  "name_ja": "後藤駅",
  "town": "Q320964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,5 +169,76 @@
  "kana": {
   "name_ja": "後藤駅",
   "kana": "ごとうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "米子の豪商に由来する駅名",
+   "en": "Station named after a wealthy Yonago merchant",
+   "quotes": [
+    "鉄道敷設に尽力した米子の豪商・後藤快五郎に由来する駅名である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある米子市は、米子城の築城工事で城下町が完成したといわれる地である。",
+   "en": "Yonago City, where the station is located, is said to be the place where the castle town was completed through the castle construction work at Yonago Castle.",
+   "quotes": [
+    "1602年（慶長7年）に米子城の築城工事で城下町が完成したといわれている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "後藤駅は鳥取県米子市にある、JR西日本境線の駅である。営業列車は全て気動車での運行である。",
+   "en": "Gotō Station is located in Yonago City, Tottori Prefecture, and is a JR West Sakai Line station. All trains in revenue service are operated by diesel railcars.",
+   "quotes": [
+    "鳥取県米子市米原字三軒家道西空地にある、西日本旅客鉄道（JR西日本）境線の駅である。",
+    "後藤総合車両所（本所）への車両入出場のため、境線は米子駅から当駅まで電化されているが、営業列車は全て気動車での運行である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "後藤駅",
+    111112643
+   ],
+   [
+    "米子市",
+    112204329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米子市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82",
+    "revision": 112204329,
+    "revision_time": "2026-12-18T17:52:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 古代 / 中世",
+     "歴史 / 古代 / 近世",
+     "歴史 / 古代 / 近代",
+     "歴史 / 古代 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q320964",
+    "chars": 3059
+   }
+  ],
+  "dropped": []
  }
 }

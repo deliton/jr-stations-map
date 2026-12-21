@@ -2,7 +2,7 @@
  "station_id": "Q1581516",
  "name_ja": "新芝浦駅",
  "town": "Q30932888",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,5 +162,72 @@
  "kana": {
   "name_ja": "新芝浦駅",
   "kana": "しんしばうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "埋立地の工業地帯",
+   "en": "Reclaimed land industrial zone",
+   "quotes": [
+    "横浜市鶴見区の埋立地にある駅で、周囲は工業地帯となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、大正期に鶴見埋立組合により埋め立てられた土地である。昭和に入ると2丁目に工場が開設された。",
+   "en": "The area around the station is land that was reclaimed in the early twentieth century by a land reclamation association. From 1926, a factory opened in the second block.",
+   "quotes": [
+    "1914年～1915年（大正3～4年頃）より、鶴見埋立組合（現在の東亜建設工業）により埋立が始められた土地で、1916年に1丁目の一部、1922年に2丁目に相当する部分が竣工した。",
+    "2丁目には、昭和に入り協同国産自動車（現在のいすゞ自動車）が工場を開設した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は横浜市鶴見区の埋立地にあり、周囲は工業地帯である。駅のすぐ南には東芝京浜事業所の入口がある。",
+   "en": "The station is on reclaimed land in Tsurumi Ward, Yokohama, and the surrounding area is an industrial zone. Directly south of the station is the entrance to a Toshiba works.",
+   "quotes": [
+    "横浜市鶴見区の埋立地にある駅で、周囲は工業地帯となっている。",
+    "当駅のすぐ南には東芝京浜事業所の入口があり、それより南側は事業所敷地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新芝浦駅",
+    109056170
+   ],
+   [
+    "末広町 (横浜市鶴見区)",
+    108861359
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "末広町 (横浜市鶴見区)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AB%E5%BA%83%E7%94%BA_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%29",
+    "revision": 108861359,
+    "revision_time": "2026-03-22T16:00:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AB%E5%BA%83%E7%94%BA+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%B6%B4%E8%A6%8B%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史と進出企業"
+    ],
+    "qid": "Q30932888",
+    "chars": 1089
+   }
+  ],
+  "dropped": []
  }
 }

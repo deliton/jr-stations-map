@@ -2,7 +2,7 @@
  "station_id": "Q871547",
  "name_ja": "高岡駅",
  "town": "Q502988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -894,5 +894,101 @@
  "kana": {
   "name_ja": "高岡駅",
   "kana": "たかおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "開業当時の下関村は畑地や笹原が多く、人家は少ない地帯であったという。",
+   "en": "When the station opened, the area around Shimonoseki Village was mostly fields and bamboo grass, with few houses, it is said.",
+   "quotes": [
+    "開業当時の下関村は畑地や笹原が多く、人家は少ない地帯であったという。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "高岡駅は富山県高岡市にあり、あいの風とやま鉄道とJR西日本の駅である。橋上駅は2011年に完成し、供用を開始した。",
+   "en": "Takaoka Station is in Takaoka, Toyama Prefecture, and serves a regional railway company and JR West. Its overpass station building was completed in 2011 and opened for use.",
+   "quotes": [
+    "高岡駅（たかおかえき）は、富山県高岡市下関町にある、あいの風とやま鉄道・西日本旅客鉄道（JR西日本）の駅である。",
+    "橋上駅は2011年（平成23年）8月28日に完成し、供用を開始した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "万葉線",
+    "reading": null,
+    "term_en": "tram line nickname",
+    "ja": "万葉線は、加越能鉄道高岡軌道線に付けられた愛称である。",
+    "en": "The tram line is a nickname given to the Takaoka tramway line of a former railway company.",
+    "quotes": [
+     "1980年（昭和55年）12月6日：加越能鉄道高岡軌道線に「万葉線」の愛称が付けられる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高岡駅",
+    112139275
+   ],
+   [
+    "高岡市",
+    112198031
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82",
+    "revision": 112198031,
+    "revision_time": "2026-12-18T08:20:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷",
+     "観光 / 歴史的建造物"
+    ],
+    "qid": "Q502988",
+    "chars": 3309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中越鉄道の駅としての開業と駅舎の変遷",
+     "quotes": [
+      "中越鉄道高岡 - 黒田仮停車場間の延伸開業に伴い、中越鉄道の駅として開業する。",
+      "12月1日：駅舎が竣工し、竣工式を挙行する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "橋上駅は2011年（平成23年）8月28日に完成し、供用を開始した。"
+    }
+   }
+  ]
  }
 }

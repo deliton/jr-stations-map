@@ -2,7 +2,7 @@
  "station_id": "Q11360080",
  "name_ja": "上菅駅",
  "town": "Q1156127",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -133,5 +133,86 @@
  "kana": {
   "name_ja": "上菅駅",
   "kana": "かみすげえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "上菅駅は1925年に伯備北線の生山駅と黒坂駅の間に新設された駅である。",
+   "en": "Kamisuge Station was newly built in 1925 between Shōyama Station and Kurosaka Station on a northern section of a railway line.",
+   "quotes": [
+    "1925年（大正14年）4月1日：鉄道省伯備北線（現・伯備線）生山駅 - 黒坂駅間に新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "上菅駅は西日本旅客鉄道（JR西日本）伯備線の駅であり、鳥取県日野郡日野町にある。",
+   "en": "Kamisuge Station is a station on the Hakubi Line of JR West, located in Hino, Tottori Prefecture.",
+   "quotes": [
+    "上菅駅（かみすげえき）は、鳥取県日野郡日野町上菅字内原にある西日本旅客鉄道（JR西日本）伯備線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上菅駅",
+    111019746
+   ],
+   [
+    "日野町 (鳥取県)",
+    112204382
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日野町 (鳥取県)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E7%94%BA_%28%E9%B3%A5%E5%8F%96%E7%9C%8C%29",
+    "revision": 112204382,
+    "revision_time": "2026-12-18T17:58:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E9%87%8E%E7%94%BA+%28%E9%B3%A5%E5%8F%96%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q1156127",
+    "chars": 142
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伯備線の開業と駅の歴史",
+     "quotes": [
+      "1925年（大正14年）4月1日：鉄道省伯備北線（現・伯備線）生山駅 - 黒坂駅間に新設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "貨物取扱",
+     "text": "貨物取扱は、駅で貨物を扱う業務のことである。",
+     "quotes": [
+      "1963年（昭和38年）2月1日：貨物取扱廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

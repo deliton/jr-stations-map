@@ -2,7 +2,7 @@
  "station_id": "Q801546",
  "name_ja": "鶯谷駅",
  "town": "Q11536292",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -339,5 +339,86 @@
  "kana": {
   "name_ja": "鶯谷駅",
   "kana": "うぐいすだにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上野の崖の下の根岸",
+   "en": "Negishi at the Foot of Ueno's Cliff",
+   "quotes": [
+    "名前の由来は、上野の崖の下にあり、かつて海が入り込んでいた頃、木の根のように岸辺が続いていたためといわれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代は武蔵国豊島郡金杉村の一部であり、正保3年に東叡山寛永寺領となった。",
+   "en": "In the Edo period, Negishi was part of a village in an old province, and in 1646 it became land belonging to a major temple.",
+   "quotes": [
+    "江戸時代は、武蔵国豊島郡金杉村の一部であり、正保3年に東叡山寛永寺領となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鶯谷駅は東京都台東区にある東日本旅客鉄道（JR東日本）の駅である。駅周辺では近年、古い建物が次第に姿を消し、新築マンションが竣工されている。",
+   "en": "Uguisudani Station is a JR East station in Taitō Ward, Tokyo. Around the station, old buildings are gradually disappearing, and new condominiums are being completed.",
+   "quotes": [
+    "鶯谷駅（うぐいすだにえき）は、東京都台東区根岸一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "近年古い建物は次第に姿を消し、新築マンションが竣工されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶯谷駅",
+    112103548
+   ],
+   [
+    "根岸 (台東区)",
+    111479962
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "根岸 (台東区)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%B9%E5%B2%B8_%28%E5%8F%B0%E6%9D%B1%E5%8C%BA%29",
+    "revision": 111479962,
+    "revision_time": "2026-10-23T01:41:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%B9%E5%B2%B8+%28%E5%8F%B0%E6%9D%B1%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革",
+     "歴史 / 明治期の名所・旧跡・名産"
+    ],
+    "qid": "Q11536292",
+    "chars": 865
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "根岸",
+     "text": "上野の崖の下にあり、かつて海が入り込んでいた頃に岸辺が続いていたことに由来する地名である。",
+     "quotes": [
+      "名前の由来は、上野の崖の下にあり、かつて海が入り込んでいた頃、木の根のように岸辺が続いていたためといわれる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

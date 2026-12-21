@@ -2,7 +2,7 @@
  "station_id": "Q474512",
  "name_ja": "国立駅",
  "town": "Q330007",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -499,5 +499,112 @@
  "kana": {
   "name_ja": "国立駅",
   "kana": "くにたちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "学園都市の駅として生まれた国立駅",
+   "en": null,
+   "quotes": [
+    "堤康次郎率いる箱根土地（後の西武グループ）が駅を作り、同時に一橋大学（当時の東京商科大学）を中心とした学園都市として街づくりを行なった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、箱根土地が一橋大学を中心とした学園都市として街づくりを行なった場所である。",
+   "en": "The area around the station is a campus town that a land development company built around a major university.",
+   "quotes": [
+    "堤康次郎率いる箱根土地（後の西武グループ）が駅を作り、同時に一橋大学（当時の東京商科大学）を中心とした学園都市として街づくりを行なった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "国立駅は東京都国立市にある東日本旅客鉄道（JR東日本）の駅である。中央本線と武蔵野線支線（国立支線）が乗入れる。",
+   "en": "Kunitachi Station is a JR East station in Kunitachi, Tokyo. The Chūō Main Line and a branch of the Musashino Line run into it.",
+   "quotes": [
+    "国立駅（くにたちえき）は、東京都国立市北一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "中央本線と、当駅から分岐し新小平駅へ通じる武蔵野線支線（国立支線）が乗入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "武蔵野線支線",
+    "reading": null,
+    "term_en": "Musashino Line branch",
+    "ja": "当駅から分岐し新小平駅へ通じる路線である。",
+    "en": "A branch line that splits from this station and leads to Shin-Kodaira Station.",
+    "quotes": [
+     "中央本線と、当駅から分岐し新小平駅へ通じる武蔵野線支線（国立支線）が乗入れる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大学通り",
+    "reading": null,
+    "term_en": "University Avenue",
+    "ja": "駅の南側から谷保駅まで伸びる大通りである。",
+    "en": "A main street that runs from the south side of the station to Yaho Station.",
+    "quotes": [
+     "駅から南側には大学通りと呼ばれる大通りが南武線の谷保駅まで伸びており、春には桜並木の桜が満開に咲き誇る。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "nonowa口改札",
+    "reading": null,
+    "term_en": "nonowa Gate",
+    "ja": "交通系ICカード専用の改札である。",
+    "en": "A ticket gate exclusively for transit IC cards.",
+    "quotes": [
+     "2016年（平成28年）4月24日：商業施設「nonowa国立WEST」が開業。nonowa口改札（交通系ICカード専用）の供用を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国立駅",
+    111891974
+   ],
+   [
+    "国立市",
+    112044712
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "国立市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B8%82",
+    "revision": 112044712,
+    "revision_time": "2026-12-06T08:34:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%BD%E7%AB%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q330007",
+    "chars": 960
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Kunitachi Station, Born as a University Town"
+   }
+  ]
  }
 }

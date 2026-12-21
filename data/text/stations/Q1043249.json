@@ -2,7 +2,7 @@
  "station_id": "Q1043249",
  "name_ja": "丹波竹田駅",
  "town": "Q877196",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,87 @@
  "kana": {
   "name_ja": "丹波竹田駅",
   "kana": "たんばたけだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "阪鶴鉄道による開業と国有化の歴史",
+   "en": "Opening by a Former Private Railway and Nationalization",
+   "quotes": [
+    "1899年（明治32年）7月15日：阪鶴鉄道の柏原駅 - 福知山南口駅（のちの福知駅）間延伸により竹田駅として開業。旅客・貨物取扱開始。",
+    "1907年（明治40年）8月1日：阪鶴鉄道が国有化され、国有鉄道の駅になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "丹波竹田駅は兵庫県丹波市市島町中竹田にあり、西日本旅客鉄道福知山線の駅である。北側は県道沿いを中心に住宅街が広がり、南側一帯は田園地帯が続いている。",
+   "en": "Tamba-Takeda Station is in Ichijima Town, Tamba, Hyōgo Prefecture, and is a station on the JR West Fukuchiyama Line. The north side is mainly residential along the prefectural road, and the south side is farmland that continues into the distance.",
+   "quotes": [
+    "丹波竹田駅（たんばたけだえき）は、兵庫県丹波市市島町中竹田字中嶋にある、西日本旅客鉄道（JR西日本）福知山線の駅である。",
+    "北側は県道沿いを中心に住宅街が広がっているが、南側一帯は田園地帯が続いている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "阪鶴線",
+    "reading": null,
+    "term_en": "Former line name",
+    "ja": "阪鶴線は、1909年10月12日に線路名称が制定された際に当駅が所属した路線である。",
+    "en": "The former line was the route this station belonged to when its line name was set on October 12, 1909.",
+    "quotes": [
+     "10月12日：線路名称制定。阪鶴線所属駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "丹波竹田駅",
+    109104663
+   ],
+   [
+    "丹波市",
+    112203935
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丹波市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E5%B8%82",
+    "revision": 112203935,
+    "revision_time": "2026-12-18T17:03:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B9%E6%B3%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q877196",
+    "chars": 1039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、江戸時代には北由良藩や柏原藩など複数の藩の領地や旗本領が複雑に入り組んでいた地域である。明治維新後の1871年に豊岡県へ統合され、1876年に兵庫県に属した。",
+     "quotes": [
+      "幕末には柏原藩、三田藩、鶴牧藩の領地や旗本領が市域全体に複雑に入り組んでいた。明治維新後の1871年に豊岡県へ統合され、1876年に兵庫県に属した。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8081561",
  "name_ja": "大川野駅",
  "town": "Q857266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,127 @@
  "kana": {
   "name_ja": "大川野駅",
   "kana": "おおかわのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北九州鉄道の駅として開設された歴史",
+   "en": "Origins as a station on a former private railway",
+   "quotes": [
+    "1935年（昭和10年）3月1日：北九州鉄道の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "大川野駅は佐賀県伊万里市大川町にあり、JR九州筑肥線の駅である。2006年に眉山ふるさと館を併設した駅舎が完成した。駅周辺は伊万里市大川町の中心部である。",
+   "en": "Ōkawano Station is in Ōkawa Town, Imari, Saga Prefecture, and is a station on the Chikuhi Line of JR Kyushu. In 2006 the station building was completed, with a local heritage hall attached. The area around the station is the center of Ōkawa Town in Imari.",
+   "quotes": [
+    "大川野駅（おおかわのえき）は、佐賀県伊万里市大川町大川野にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "2006年（平成18年）3月18日：眉山ふるさと館を併設した駅舎が完成。",
+    "伊万里市大川町（旧大川村）の中心部。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国有化",
+    "reading": null,
+    "term_en": "nationalization",
+    "ja": "鉄道が国の所管となることである。",
+    "en": "It means a railway comes under the control of the national government.",
+    "quotes": [
+     "1937年（昭和12年）10月1日：国有化、鉄道省が所管。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "伊万里焼",
+    "reading": null,
+    "term_en": "Imari ware",
+    "ja": "積出港の名から「伊万里焼」と称された肥前の磁器である。",
+    "en": "Hizen porcelain, named after the port from which it was shipped.",
+    "quotes": [
+     "肥前の磁器は、積出港の名から「伊万里焼」（今利焼）と称され、\"Imari\"の名は輸出先のヨーロッパにも知られた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "鍋島焼",
+    "reading": null,
+    "term_en": "Nabeshima ware",
+    "ja": "現在の市域にある大川内山の鍋島藩窯で生産された最高品質の磁器である。",
+    "en": "The highest-quality porcelain made in the Nabeshima domain kilns in a mountain village within the present city limits.",
+    "quotes": [
+     "現在の市域にある大川内山にあった鍋島藩窯では将軍・朝廷などへの献上用として最高品質の磁器（鍋島焼）が生産されていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）3月18日：眉山ふるさと館を併設した駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大川野駅",
+    110336608
+   ],
+   [
+    "伊万里市",
+    112227760
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊万里市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82",
+    "revision": 112227760,
+    "revision_time": "2026-12-20T13:38:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 年表"
+    ],
+    "qid": "Q857266",
+    "chars": 937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大川野駅の周辺は、江戸時代に伊万里焼の積出港として栄えた伊万里市の大川町である。明治時代から昭和30年代までは石炭の積出港としての役割も持っていた。",
+     "quotes": [
+      "江戸時代は有田・波佐見・三川内といった周辺地区の陶磁器の積出港として栄えた。",
+      "明治時代から昭和30年代までは石炭の積出港としての役割を持っていた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "駅に人が配置されていない駅である。",
+     "quotes": [
+      "1983年（昭和58年）3月22日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

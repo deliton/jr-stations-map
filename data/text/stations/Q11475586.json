@@ -2,7 +2,7 @@
  "station_id": "Q11475586",
  "name_ja": "岩舟駅",
  "town": "Q44830",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -251,5 +251,101 @@
  "kana": {
   "name_ja": "岩舟駅",
   "kana": "いわふねえき"
+ },
+ "story": {
+  "title": {
+   "ja": "両毛鉄道の岩船駅として開業",
+   "en": "Opened as Iwafune Station of a former private railway",
+   "quotes": [
+    "1889年（明治22年）10月10日：両毛鉄道の岩船駅（いわふねえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岩舟村は1889年4月1日の町村制施行により、畳岡村・下津原村・静村・鷲巣村の区域をもって発足した。",
+   "en": "Iwafune Village was formed on April 1, 1889, when the town and village system took effect, from the areas of four former villages.",
+   "quotes": [
+    "1889年（明治22年）4月1日：町村制の施行により、畳岡村・下津原村・静村・鷲巣村の区域をもって岩舟村が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩舟駅は栃木県栃木市岩舟町静にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
+   "en": "Iwafune Station is in Iwafune Town, Tochigi, Tochigi Prefecture, and is a station on the Ryōmō Line operated by JR East.",
+   "quotes": [
+    "岩舟駅（いわふねえき）は、栃木県栃木市岩舟町静にある、東日本旅客鉄道（JR東日本）両毛線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国鉄",
+    "reading": null,
+    "term_en": "JNR",
+    "ja": "国鉄は公共企業体日本国有鉄道の略称である。",
+    "en": "JNR is the abbreviation of Japanese National Railways, a public corporation.",
+    "quotes": [
+     "1949年（昭和24年）6月1日：公共企業体日本国有鉄道（国鉄）発足に伴い、その所属となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Direct shogunal domain",
+    "ja": "天領は江戸幕府の直轄地である。",
+    "en": "A direct shogunal domain is land governed directly by the Edo shogunate.",
+    "quotes": [
+     "1613年（慶長18年）：阿部善八郎と加藤喜助によって検地が行われ、江戸幕府の直轄地（天領）、旗本領、大名領などに細分される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）3月30日：駅舎改築完成。窓口・事務室部分を撤去。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩舟駅",
+    112209712
+   ],
+   [
+    "栃木市",
+    111951606
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栃木市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E5%B8%82",
+    "revision": 111951606,
+    "revision_time": "2026-11-29T08:17:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%83%E6%9C%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 前近代",
+     "歴史 / 近現代",
+     "歴史 / 沿革",
+     "歴史 / 旧・栃木市"
+    ],
+    "qid": "Q44830",
+    "chars": 5455
+   }
+  ],
+  "dropped": []
  }
 }

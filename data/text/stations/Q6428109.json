@@ -2,7 +2,7 @@
  "station_id": "Q6428109",
  "name_ja": "駒鳴駅",
  "town": "Q857266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,87 @@
  "kana": {
   "name_ja": "駒鳴駅",
   "kana": "こまなきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駒鳴停留場として開設された駅の歴史",
+   "en": "History of the station opened as Komanaki Stop",
+   "quotes": [
+    "1935年（昭和10年）3月1日：北九州鉄道により駒鳴停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駒鳴駅は佐賀県伊万里市大川町駒鳴にある、九州旅客鉄道（JR九州）筑肥線の駅である。駅の周りは山あいにあり、住宅は少ない。",
+   "en": "Komanaki Station is a station on the JR Kyushu Chikuhi Line in Komanaki, Ōkawa Town, Imari, Saga Prefecture. The area around the station is in a mountain valley, and there are few houses.",
+   "quotes": [
+    "駒鳴駅（こまなきえき）は、佐賀県伊万里市大川町駒鳴にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "山あいにある。住宅は少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "伊万里焼",
+    "reading": null,
+    "term_en": "Imari ware",
+    "ja": "肥前の磁器が積出港の名から称された名である。",
+    "en": "Porcelain of the former Hizen Province, named after the port from which it was shipped.",
+    "quotes": [
+     "肥前の磁器は、積出港の名から「伊万里焼」（今利焼）と称され、\"Imari\"の名は輸出先のヨーロッパにも知られた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "駒鳴駅",
+    110336593
+   ],
+   [
+    "伊万里市",
+    112227760
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊万里市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82",
+    "revision": 112227760,
+    "revision_time": "2026-12-20T13:38:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 年表"
+    ],
+    "qid": "Q857266",
+    "chars": 937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駒鳴駅の周りは山あいにあり、住宅は少ない場所である。",
+     "quotes": [
+      "山あいにある。住宅は少ない。"
+     ]
+    }
+   }
+  ]
  }
 }

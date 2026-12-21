@@ -2,7 +2,7 @@
  "station_id": "Q79378",
  "name_ja": "磯子駅",
  "town": "Q11539051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -272,5 +272,83 @@
  "kana": {
   "name_ja": "磯子駅",
   "kana": "いそごえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄根岸線の終着駅として開業",
+   "en": "Opened as the terminus of the JNR Negishi Line",
+   "quotes": [
+    "5月19日：日本国有鉄道（国鉄）根岸線が桜木町駅から延伸開通し、その終着駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "磯子駅の周りは、1889年に森中原村などと合併して久良岐郡屏風浦村大字森となり、1927年に横浜市森町となった地域である。1964年に国鉄根岸線の桜木町-磯子間が開通し、駅が置かれた。",
+   "en": null,
+   "quotes": [
+    "1889年（明治22年）4月1日 森中原村、杉田村、磯子村、岡村、滝頭村と合併し、久良岐郡屏風浦村大字森となる。",
+    "4月1日 屏風浦村が横浜市に編入。横浜市森町となる。",
+    "1964年（昭和39年）5月19日 国鉄根岸線 桜木町-磯子間開通。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "磯子駅は横浜市磯子区にあり、東日本旅客鉄道（JR東日本）根岸線の駅である。2025年6月13日からスマートホームドアの使用が始まっている。",
+   "en": "Isogo Station is in Isogo Ward, Yokohama, and is a station on the Negishi Line operated by JR East. Smart home doors have been in use since June 13, 2025.",
+   "quotes": [
+    "磯子駅（いそごえき）は、神奈川県横浜市磯子区森一丁目にある、東日本旅客鉄道（JR東日本）根岸線の駅である。",
+    "2025年（令和7年）6月13日：スマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2001,
+   "quote": "10月26日：西口に駅ビル完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磯子駅",
+    111880211
+   ],
+   [
+    "森 (横浜市)",
+    107314520
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "森 (横浜市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29",
+    "revision": 107314520,
+    "revision_time": "2025-11-21T10:57:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A3%AE+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11539051",
+    "chars": 1135
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Isogo Station is one that in 1889 merged with other villages to become part of a village, and in 1927 became Mori, Yokohama. In 1964 the Sakuragichō-Isogo section of the JNR Negishi Line opened and the station was built."
+   }
+  ]
  }
 }

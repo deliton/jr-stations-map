@@ -2,7 +2,7 @@
  "station_id": "Q7850289",
  "name_ja": "鶴丸駅",
  "town": "Q1350873",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -96,5 +96,99 @@
  "kana": {
   "name_ja": "鶴丸駅",
   "kana": "つるまるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "鶴丸駅は鹿児島県姶良郡湧水町にある、JR九州吉都線の駅である。駅前には鶴丸温泉があり、国道268号は駅の西300メートルほどを南北に走っている。",
+   "en": "Tsurumaru Station is a station on the Kitto Line of JR Kyushu in Yūsui-chō, Kagoshima Prefecture. In front of the station is a hot spring, and Kokudō 268 runs north to south about 300 meters west of the station.",
+   "quotes": [
+    "鶴丸駅（つるまるえき）は、鹿児島県姶良郡湧水町鶴丸にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+    "駅前には鶴丸温泉がある。",
+    "国道268号は駅の西300メートルほどのところを南北に走っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "吉都線",
+    "reading": null,
+    "term_en": "Kitto Line",
+    "ja": "吉都線は、現在の日豊本線が全通したことにより、一支線に格下げとなった路線である。",
+    "en": "The Kitto Line is a branch line that was downgraded to a single branch when the present Nippō Main Line was fully completed.",
+    "quotes": [
+     "現在の日豊本線が全通すると一支線である吉都線に格下げとなった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "湧水町",
+    "reading": "ゆうすいちょう",
+    "term_en": "Yūsui-chō",
+    "ja": "湧水町は、2005年3月22日に吉松町と栗野町が合併して発足した町である。",
+    "en": "Yūsui-chō was established on March 22, 2005, when Yoshimatsu Town and Kurino Town merged.",
+    "quotes": [
+     "2005年3月22日 - 吉松町と栗野町が合併して姶良郡湧水町が発足。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴丸駅",
+    110419854
+   ],
+   [
+    "湧水町",
+    112228612
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湧水町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%A7%E6%B0%B4%E7%94%BA",
+    "revision": 112228612,
+    "revision_time": "2026-12-20T14:47:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%A7%E6%B0%B4%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1350873",
+    "chars": 86
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吉都線の駅としての歴史",
+     "quotes": [
+      "1912年（大正元年）10月1日、宮崎線の吉松駅から小林町駅（現在の小林駅）までが開通を見るが、当初この駅は設けられていなかった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鶴丸駅の周辺は、1912年に宮崎線が開通した当初は駅が設けられていなかった地域である。1958年2月1日に駅が開業したのは、路線が吉都線となってからである。",
+     "quotes": [
+      "当駅が開業したのは路線が吉都線となってからの、1958年（昭和33年）2月1日のことであった。"
+     ]
+    }
+   }
+  ]
  }
 }

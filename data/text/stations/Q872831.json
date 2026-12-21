@@ -2,7 +2,7 @@
  "station_id": "Q872831",
  "name_ja": "肥後伊倉駅",
  "town": "Q861610",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,92 @@
  "kana": {
   "name_ja": "肥後伊倉駅",
   "kana": "ひごいくらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "伊倉は菊池川や木葉川に面した水の豊富な土地であり、中世には川港が他国との貿易で栄えた。中国からの貿易船が頻繁に訪れたことから「唐人町」や「唐の平」という地名が残っている。",
+   "en": "Ikura is a water-rich area beside two rivers, and in the medieval period its river port prospered from trade with other countries. Because Chinese trading ships visited often, two local place names referring to China remain.",
+   "quotes": [
+    "古くから菊池川や木葉川に面した水の豊富な土地で、中世にはこの地の川港が他国との貿易で栄え、特に中国からの貿易船がこの地に頻繁に訪れたことから「唐人町」や「唐の平」という地名が残っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "肥後伊倉駅は熊本県玉名市伊倉北方にあり、JR九州鹿児島本線の駅である。現在の駅本屋は2代目であり、2012年3月3日に新駅舎が落成した。",
+   "en": "Higo-Ikura Station is in Tamana, Kumamoto Prefecture, and is a station on the JR Kyushu Kagoshima Main Line. The current station building is the second one, and a new station building was completed on March 3, 2012.",
+   "quotes": [
+    "肥後伊倉駅（ひごいくらえき）は、熊本県玉名市伊倉北方にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "現在の駅本屋は2代目である。",
+    "2012年（平成24年）\n3月3日：新駅舎落成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2012,
+   "quote": "3月3日：新駅舎落成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥後伊倉駅",
+    111729210
+   ],
+   [
+    "玉名市",
+    112227978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉名市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%90%8D%E5%B8%82",
+    "revision": 112227978,
+    "revision_time": "2026-12-20T13:56:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861610",
+    "chars": 1279
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開設と伊倉の川港",
+     "quotes": [
+      "1935年（昭和10年）4月3日：鉄道省が開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、1971年2月20日に肥後伊倉駅が業務を委託された駅となった制度上の状態である。",
+     "quotes": [
+      "1971年（昭和46年）2月20日：業務委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

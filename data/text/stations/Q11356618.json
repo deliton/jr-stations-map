@@ -2,7 +2,7 @@
  "station_id": "Q11356618",
  "name_ja": "三滝駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,107 @@
  "kana": {
   "name_ja": "三滝駅",
   "kana": "みたきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅周辺は、1930年に広島電気線の大芝公園口停留場として開設された。太田川東岸に置かれていたが、1962年に太田川放水路建設に伴い現在地へ移転した。",
+   "en": "The area around this station opened in 1930 as Ōshiba Kōenguchi Teiryūjō, a stop on an electric tram line. It was on the east bank of the river, but in 1962 it moved to its present site with the construction of a river diversion channel.",
+   "quotes": [
+    "1930年（昭和5年）10月頃：広島電気線（当時）の大芝公園口停留場（おおしばこうえんぐちていりゅうじょう）として開設。旅客駅。",
+    "当駅周辺の可部線は、以前は太田川放水路（放水路建設前は安川または山手川）東岸を走っており、当駅も太田川東岸に設置されていた（現在の三篠北町公園に記念碑が残る）。1962年（昭和37年）、放水路建設進展に伴い横川 - 安芸長束間線路が放水路西岸の現在線に付替えられると、当駅も放水路西岸の現在位置に移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は広島市西区三滝本町にあるJR西日本可部線の駅である。駅番号はJR-B04で、周辺には太田川や三瀧寺（三滝観音）がある。",
+   "en": "This station is on JR West's Kabe Line in Mitaki, Nishi Ward, Hiroshima. Its station number is JR-B04, and nearby are the river and a temple known as Mitaki Kannon.",
+   "quotes": [
+    "三滝駅（みたきえき）は、広島県広島市西区三滝本町二丁目にある、西日本旅客鉄道（JR西日本）可部線の駅である。駅番号はJR-B04。",
+    "【駅周辺】\n太田川\n三瀧寺（三滝観音）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "太田川放水路",
+    "reading": null,
+    "term_en": "river diversion channel",
+    "ja": "太田川放水路は、太田川の山手川と福島川の改修工事として1932年に帝国議会で決定された工事である。",
+    "en": null,
+    "quotes": [
+     "1932年（昭和7年）\n太田川の山手川と福島川の改修工事（太田川放水路）が帝国議会で決定。工事は第二次世界大戦で一時中断。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unmanned station",
+    "ja": "無人駅は、1991年に可部線のCTC化に伴い運転取扱社員が配置廃止され、同時に無人駅化された駅のことである。",
+    "en": "An unmanned station is a station that, in 1991, when the Kabe Line was converted to centralized traffic control (CTC), had its train operation staff removed and became unmanned at the same time.",
+    "quotes": [
+     "11月1日：可部線CTC化に伴い、運転取扱社員配置廃止。同時に無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三滝駅",
+    110225140
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "可部線の移転と太田川放水路",
+     "quotes": [
+      "1962年（昭和37年）、放水路建設進展に伴い横川 - 安芸長束間線路が放水路西岸の現在線に付替えられると、当駅も放水路西岸の現在位置に移転した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A river diversion channel is the construction work on the Ōta River, approved by the Imperial Diet in 1932, to improve the Yamate River and Fukushima River."
+   }
+  ]
  }
 }

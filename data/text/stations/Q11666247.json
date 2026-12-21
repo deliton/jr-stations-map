@@ -2,7 +2,7 @@
  "station_id": "Q11666247",
  "name_ja": "飯塚駅",
  "town": "Q328605",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -296,5 +296,107 @@
  "kana": {
   "name_ja": "飯塚駅",
   "kana": "いいづかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "飯塚市は筑豊地域の中心部となり、全国各地や外地から多くの炭坑労働者が移住し、人口が急増した。駅周辺はかつて飯塚市役所が至近にあり市の代表駅であったが、1964年に市役所は新飯塚駅近くに移転し、市街地の外れに位置する形となった。",
+   "en": "Iizuka City became the center of the Chikuhō region, and many coal miners moved there from across Japan and from overseas, causing the population to grow rapidly. The area around the station once had Iizuka City Hall close by and was the city's main station, but in 1964 the city hall moved near Shin-Iizuka Station, so it now sits on the edge of the urban area.",
+   "quotes": [
+    "飯塚市は筑豊地域の中心部となり、全国各地や外地から多くの炭坑労働者が移住し、人口が急増した。",
+    "かつては飯塚市役所が至近にあり市の代表駅であったが、1964年に市役所は新飯塚駅近くに移転、市街地の外れに位置する形となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は2025年8月2日に仮駅舎へ移行し、東口を新設した。筑豊本線（福北ゆたか線）が乗り入れ、朝晩には特急「かいおう」が停車する。",
+   "en": "The station building switched to a temporary station building on August 2, 2025, and a new east exit was built. The Chikuhō Main Line (Fukuhoku Yutaka Line) runs through the station, and in the morning and evening the limited express Kaiō stops here.",
+   "quotes": [
+    "2025年（令和7年）8月2日：仮駅舎に移行し、東口を新設。",
+    "朝晩には博多 - 直方間に1往復運行される特急「かいおう」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "上山田線",
+    "reading": null,
+    "term_en": "",
+    "ja": "以前は山田方面に伸びる路線で、1988年9月1日に全線廃止となった。",
+    "en": "Formerly a line running toward Yamada, it was fully closed on September 1, 1988.",
+    "quotes": [
+     "以前は山田方面に伸びる上山田線の起点だったが石炭産業衰退や山田市（現：嘉麻市）の人口減などが要因で上山田線は廃止された。",
+     "1988年（昭和63年）9月1日：上山田線全線廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯塚駅",
+    110933598
+   ],
+   [
+    "飯塚市",
+    112226175
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯塚市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%A1%9A%E5%B8%82",
+    "revision": 112226175,
+    "revision_time": "2026-12-20T11:14:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%A1%9A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代 - 昭和時代",
+     "歴史 / 平成時代以降",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 町勢・市勢の推移",
+     "歴史 / 主な事件・事故・社会問題など"
+    ],
+    "qid": "Q328605",
+    "chars": 2820
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石炭産業の発展と衰退",
+     "quotes": [
+      "近代に入り、石炭がエネルギー資源としての利用価値を帯びるようになると、石炭発掘が盛んになり、周辺一帯は筑豊炭田と呼ばれ発展し、国の基幹産業となった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "筑豊炭田",
+     "text": "石炭発掘が盛んになった周辺一帯が発展した地域である。",
+     "quotes": [
+      "周辺一帯は筑豊炭田と呼ばれ発展し、国の基幹産業となった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

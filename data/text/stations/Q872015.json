@@ -2,7 +2,7 @@
  "station_id": "Q872015",
  "name_ja": "高津駅",
  "town": "Q694370",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,5 +135,107 @@
  "kana": {
   "name_ja": "高津駅",
   "kana": "たかつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "高津駅は京都府綾部市にあり、西日本旅客鉄道山陰本線の駅である。時間帯によって隣の綾部駅を経由して直通する舞鶴線の一部列車も利用可能である。駅の周りは集落や商業施設が駅から離れており、比較的閑散としている。",
+   "en": "Takatsu Station is in Ayabe, Kyoto Prefecture, and is a station on JR West's San'in Main Line. Depending on the time of day, some Maizuru Line trains that run through the neighboring Ayabe Station can also be used. Settlements and commercial facilities are located away from the station, and the area around it is relatively quiet.",
+   "quotes": [
+    "高津駅（たかつえき）は、京都府綾部市高津町江尻にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "時間帯によって、隣の綾部駅を経由して直通して来る舞鶴線の一部列車も利用可能である。",
+    "集落や商業施設は駅から離れており、比較的閑散としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "舞鶴鉄道部",
+    "reading": null,
+    "term_en": "",
+    "ja": "舞鶴鉄道部は、1991年に発足し、2006年に廃止された、高津駅を管轄していた組織である。",
+    "en": "This organization was formed in 1991 and abolished in 2006. It managed Takatsu Station.",
+    "quotes": [
+     "1991年（平成3年）4月1日：舞鶴鉄道部発足に伴い、その管轄となる。",
+     "2006年（平成18年）7月1日：舞鶴鉄道部廃止に伴い福知山支社直轄に戻され、福知山駅の被管理駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高津駅 (京都府)",
+    110923006
+   ],
+   [
+    "綾部市",
+    112203630
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "綾部市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E9%83%A8%E5%B8%82",
+    "revision": 112203630,
+    "revision_time": "2026-12-18T16:24:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B6%BE%E9%83%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q694370",
+    "chars": 1081
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄分割民営化と駅の管理の変遷",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高津駅の周辺は、綾部市の歴史の中で大きな変化を経験した地域である。綾部市は1950年に市制を施行し、その後も周辺町村との合併を重ねた。",
+     "quotes": [
+      "8月1日 – 何鹿郡綾部町、中筋村、吉美村、西八田村、東八田村、山家村、口上林村が合併し、市制施行。",
+      "1956年（昭和31年）9月30日 – 何鹿郡佐賀村の東部（石原・小貝および私市の一部）を合併（西部は福知山市へ。これにより何鹿郡が消滅）。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旅客営業",
+     "text": "旅客営業は、旅客を対象に行う鉄道の営業である。",
+     "quotes": [
+      "1958年（昭和33年）2月12日：国鉄山陰本線綾部駅 - 石原駅間に新設。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

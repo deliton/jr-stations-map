@@ -215,5 +215,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八軒駅",
+  "kana": "はちけんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "八軒駅は札幌市西区にあるJR北海道札沼線（学園都市線）の駅である。札幌の都心部にあり、周辺にはビルやマンションなどが多くある。",
+   "en": null,
+   "quotes": [
+    "八軒駅（はちけんえき）は、北海道札幌市西区八軒6条東2丁目にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
+    "札幌の都心部にあり、周辺にはビルやマンションなどが多くある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1997,
+   "quote": "1997年（平成9年）3月22日：新駅舎完成。同時に、業務委託駅となり、有人化。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八軒駅",
+    112234513
+   ],
+   [
+    "八軒 (札幌市)",
+    109582369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八軒 (札幌市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E8%BB%92_%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29",
+    "revision": 109582369,
+    "revision_time": "2026-05-19T02:21:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E8%BB%92+%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11391757",
+    "chars": 301
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "入植者の集落が八軒の地名となる",
+     "quotes": [
+      "彼らは小集団に分散し、円山に向かった一派以外は戸数をもって新しく入植した土地の名前とした。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "1871年に東本願寺が新潟県から入植させた人々は、開拓使の意向で別の場所へ再移住することとなった。彼らは小集団に分散し、八軒では8戸が入植した。",
+     "quotes": [
+      "1871年（明治4年）、東本願寺は新潟県から現在の山鼻地区に40戸を招き、入植させた。",
+      "山鼻の市街化を計画する開拓使の意向によって、50戸164名の住人たちは別の場所へ再移住することとなった。",
+      "彼らは小集団に分散し、円山に向かった一派以外は戸数をもって新しく入植した土地の名前とした。",
+      "8戸 - 八軒"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "直上高架方式",
+     "text": "既存の駅を跨ぐ形で線路を高架にする建設方式である。",
+     "quotes": [
+      "高架化に際しては追加の用地買収が困難であったため、既存の駅を跨ぐ直上高架方式にて建設された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "Hachiken Station is a station on JR Hokkaido's Sasshō Line, also called the Academic City Line, in Nishi Ward, Sapporo. It is located in the urban center of Sapporo, and there are many buildings and condominiums in the surrounding area."
+   }
+  ]
+ }
 }

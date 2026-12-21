@@ -2,7 +2,7 @@
  "station_id": "Q801505",
  "name_ja": "高崎駅",
  "town": "Q336438",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -787,5 +787,97 @@
  "kana": {
   "name_ja": "高崎駅",
   "kana": "たかさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "高崎駅は1884年に日本鉄道の駅として開業した。新幹線開業前は東京方面から上越線方面と信越本線方面との分岐点として機能していた。",
+   "en": "Takasaki Station opened in 1884 as a station of the Nippon Railway. Before the Shinkansen opened, it functioned as a junction from Tokyo toward the Jōetsu Line and the Shin'etsu Main Line.",
+   "quotes": [
+    "1884年（明治17年）\n5月1日：日本鉄道の駅として、新町 - 高崎間開通と同時に開業。",
+    "新幹線開業前は東京方面から上越線方面と信越本線方面との分岐点として機能していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "高崎駅は群馬県高崎市にある。上越新幹線と北陸新幹線の分岐点となっており、在来線では群馬県内各地へ向かう各路線のターミナル駅としての役割を担っている。",
+   "en": "Takasaki Station is in Takasaki, Gunma Prefecture. It is a junction for the Jōetsu Shinkansen and the Hokuriku Shinkansen, and on the conventional lines it serves as the terminal station for the lines heading to various parts of Gunma Prefecture.",
+   "quotes": [
+    "高崎駅（たかさきえき）は、群馬県高崎市八島町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・上信電鉄の駅である。",
+    "長距離輸送の役目を新幹線に譲ったが上越新幹線と北陸新幹線の分岐点となっているほか、在来線においても群馬県内各地へ向かう各路線のターミナル駅としての役割を担っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "遺失物取卸駅",
+    "reading": null,
+    "term_en": "lost-property handling station",
+    "ja": "遺失物取卸駅は、遺失物を取り扱う駅として指定された駅である。",
+    "en": "A lost-property handling station is a station designated to handle lost property.",
+    "quotes": [
+     "1928年（昭和3年）：遺失物取卸駅に指定される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1982,
+   "quote": "3月1日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高崎駅",
+    112027842
+   ],
+   [
+    "高崎市",
+    111872959
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%B8%82",
+    "revision": 111872959,
+    "revision_time": "2026-11-23T05:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革 / 町村制施行前",
+     "歴史 / 沿革 / 高崎町",
+     "歴史 / 沿革 / 高崎市",
+     "歴史 / 都市名の由来",
+     "歴史 / 高崎市と群馬県庁",
+     "歴史 / 「平成の大合併」について （2000年代）"
+    ],
+    "qid": "Q336438",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "交通の要衝として栄えた歴史",
+     "quotes": [
+      "古くから交通の要衝として栄え、9路線が乗り入れる県内かつ北関東最大のターミナル駅として機能している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

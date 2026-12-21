@@ -2,7 +2,7 @@
  "station_id": "Q873190",
  "name_ja": "宇多津駅",
  "town": "Q1156290",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -328,5 +328,84 @@
  "kana": {
   "name_ja": "宇多津駅",
   "kana": "うたづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "本州と四国を結ぶ交通の要衝",
+   "en": "A Transport Hub Linking Honshu and Shikoku",
+   "quotes": [
+    "本四備讃線の開業後は本州と四国を結ぶ交通の要衝となり、また駅舎の移転・高架化に伴って駅周辺が再開発された結果、利用者も多くなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宇多津は古代に港として貢物を積み出す場所であり、1363年に細川頼之が居城を構えて讃岐の守護所を置いてからは政治の中心地となり、四国の中心地になった。",
+   "en": "Utazu was a port in ancient times where tribute goods were shipped out. From 1363, when a local lord built his residence here and set up the provincial governor's seat for the former province of Sanuki, it became a political center and the center of Shikoku.",
+   "quotes": [
+    "古代、港として大和朝廷に貢物を積み出していた。",
+    "1363年（貞治2年）、細川頼之が細川清氏を破り、宇多津に居城を構え、讃岐の守護所とする。",
+    "これより政治の中心地となり細川頼之が四国を分国として統治する際も宇多津の居城に在住したため、四国の中心地になった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宇多津駅は香川県綾歌郡宇多津町にあり、四国旅客鉄道（JR四国）の駅である。予讃線と本四備讃線（瀬戸大橋線）の2路線が乗り入れており、徒歩圏内にはイオンタウンなどの商業施設や飲食店が多く建ち並んでいる。",
+   "en": "Utazu Station is in Utazu, Kagawa Prefecture, and is a station of JR Shikoku. Two lines run through it, the Yosan Line and the Honshi-Bisan Line (Seto-Ōhashi Line), and within walking distance are many shopping facilities, such as a large shopping mall, and restaurants.",
+   "quotes": [
+    "宇多津駅（うたづえき）は、香川県綾歌郡宇多津町浜五番丁にある、四国旅客鉄道（JR四国）の駅。駅番号はY09。",
+    "当駅の所属線である予讃線と、当駅を終点とする本四備讃線（瀬戸大橋線）の2路線が乗り入れている。",
+    "現在の駅は広大な塩田の跡地にできたため、移転当初は当時の宇多津町の中心部からは外れており閑散としていたが、現在は徒歩圏内にイオンタウンを始めとした商業施設や飲食店などが多く建ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇多津駅",
+    110600002
+   ],
+   [
+    "宇多津町",
+    112225774
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇多津町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%A4%9A%E6%B4%A5%E7%94%BA",
+    "revision": 112225774,
+    "revision_time": "2026-12-20T10:42:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%A4%9A%E6%B4%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1156290",
+    "chars": 1037
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1987,
+     "quote": "10月2日：旧駅の西側に高架駅として移転。"
+    }
+   }
+  ]
  }
 }

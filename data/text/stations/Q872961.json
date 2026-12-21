@@ -2,7 +2,7 @@
  "station_id": "Q872961",
  "name_ja": "光珠内駅",
  "town": "Q817271",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,99 @@
  "kana": {
   "name_ja": "光珠内駅",
   "kana": "こうしゅないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "光珠信号所の開設から始まった駅の歴史",
+   "en": "Station history began with a temporary signal station",
+   "quotes": [
+    "1920年（大正9年）9月11日：鉄道省函館本線の光珠信号所として、岩見沢-滝川間複線化工事に伴い暫定的に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは美唄市の郊外に位置し、1920年に岩見沢-滝川間複線化工事に伴い光珠信号所が暫定的に開設された地である。",
+   "en": "The station area lies on the outskirts of Bibai City, where a temporary signal station was set up in 1920 along with the double-tracking work between Iwamizawa and Takikawa.",
+   "quotes": [
+    "美唄市の郊外に位置する。",
+    "1920年（大正9年）9月11日：鉄道省函館本線の光珠信号所として、岩見沢-滝川間複線化工事に伴い暫定的に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "光珠内駅は美唄市にあり、北海道旅客鉄道（JR北海道）函館本線の駅である。2024年3月16日からICカード「Kitaca」の利用が可能となる。",
+   "en": "Kōshunai Station is in Bibai City and is a station on the Hakodate Main Line of JR Hokkaido. From March 16, 2024, the IC card Kitaca can be used.",
+   "quotes": [
+    "光珠内駅（こうしゅないえき）は、北海道美唄市光珠内町北にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "2024年（令和6年）3月16日：ICカード「Kitaca」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "カウㇱナイ",
+    "reading": null,
+    "term_en": "Ainu term meaning 'trap, there is, river'",
+    "ja": "アイヌ語で「わな・ある・川」を意味し、駅のある所在地名の由来となった語である。",
+    "en": "An Ainu word meaning 'trap, there is, river', which gave its name to the location where the station stands.",
+    "quotes": [
+     "所在地名より。アイヌ語の「カウㇱナイ（ka-us-nay）」（わな・ある・川）に由来し、隣接する峰延駅北方の川の名が地名となって広がったものとされる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "光珠内駅",
+    106894692
+   ],
+   [
+    "美唄市",
+    112163915
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美唄市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%94%84%E5%B8%82",
+    "revision": 112163915,
+    "revision_time": "2026-12-15T15:49:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E5%94%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域・町名の変遷",
+     "歴史 / 字名の変遷"
+    ],
+    "qid": "Q817271",
+    "chars": 1349
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "カ",
+     "text": "アイヌ語で本来「糸」の意を表す語であり、転じて仕掛け弓などの糸を使ったわなの意でも使われる。",
+     "quotes": [
+      "「カ(ka)」は本来「糸」の意であるが、転じて仕掛け弓などの糸を使ったわなの意としても使われる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

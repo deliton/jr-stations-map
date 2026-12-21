@@ -2,7 +2,7 @@
  "station_id": "Q898890",
  "name_ja": "北白川駅",
  "town": "Q823489",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,79 @@
  "kana": {
   "name_ja": "北白川駅",
   "kana": "きたしらかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奥州道中の宿駅が設けられた白石",
+   "en": null,
+   "quotes": [
+    "古代東山道、中世奥大道、近世には関東から奥羽（東北地方）へと続く奥州道中の宿駅が設けられた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "白石は古代東山道、中世奥大道の時代から交通の要地であった。近世には奥州道中の宿駅が設けられ、古来、交通の要衝であった。",
+   "en": "Shiroishi was a key transport hub from the time of an ancient highway and a medieval road. In the early modern period, post towns were set up on an old highway that had been a major transport route since ancient times.",
+   "quotes": [
+    "古代東山道、中世奥大道、近世には関東から奥羽（東北地方）へと続く奥州道中の宿駅が設けられた。",
+    "古来、交通の要衝であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北白川駅は宮城県白石市にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+   "en": "Kita-Shirakawa Station is a station on the Tōhoku Main Line, operated by JR East, in Shiroishi, Miyagi Prefecture.",
+   "quotes": [
+    "北白川駅（きたしらかわえき）は、宮城県白石市白川津田下谷地にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北白川駅",
+    111574582
+   ],
+   [
+    "白石市",
+    112191743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白石市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B8%82",
+    "revision": 112191743,
+    "revision_time": "2026-12-17T20:26:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市制施行と戦後の市政",
+     "歴史 / 白石地震"
+    ],
+    "qid": "Q823489",
+    "chars": 1933
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Shiroishi, Site of a Post Town on an Old Highway"
+   }
+  ]
  }
 }

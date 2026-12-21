@@ -2,7 +2,7 @@
  "station_id": "Q5359542",
  "name_ja": "都府楼南駅",
  "town": "Q728218",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -136,5 +136,89 @@
  "kana": {
   "name_ja": "都府楼南駅",
   "kana": "とふろうみなみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "1989年に開業した都府楼南駅",
+   "en": "Tofurōminami Station opened in 1989",
+   "quotes": [
+    "1989年（平成元年）3月11日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある太宰府市は、7世紀に筑紫大宰が置かれた地である。1982年に市制を施行し、太宰府市となる。",
+   "en": null,
+   "quotes": [
+    "7世紀 - 筑紫大宰（つくしのおおみこともちのつかさ）が置かれる。",
+    "1982年（昭和57年）4月1日 - 市制施行。太宰府市となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "都府楼南駅は福岡県太宰府市にあるJR九州鹿児島本線の駅である。駅の南側の土地は使用されていない空き地となっており、出入り口は北側のみである。",
+   "en": "Tofurōminami Station is a JR Kyushu station on the Kagoshima Main Line in Dazaifu, Fukuoka Prefecture. The land to the south of the station is an unused vacant lot, and the only entrance and exit is on the north side.",
+   "quotes": [
+    "都府楼南駅（とふろうみなみえき）は、福岡県太宰府市都府楼南三丁目にある九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅舎と反対側の南側の土地は特に開発されておらず、使用されていない空き地となっており、出入り口も北側のみとなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "都府楼南駅",
+    111721345
+   ],
+   [
+    "太宰府市",
+    112226246
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "太宰府市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82",
+    "revision": 112226246,
+    "revision_time": "2026-12-20T11:18:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 合併問題",
+     "名所・旧跡・観光スポット / 歴史関連施設等"
+    ],
+    "qid": "Q728218",
+    "chars": 1903
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "筑紫大宰",
+     "en": "Tsukushi no Ōmikotomochi no Tsukasa"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The city of Dazaifu, where the station is located, was the site of Tsukushi no Ōmikotomochi no Tsukasa in the 7th century. In 1982 it gained city status and became Dazaifu."
+   }
+  ]
  }
 }

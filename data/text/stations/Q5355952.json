@@ -2,7 +2,7 @@
  "station_id": "Q5355952",
  "name_ja": "本川内駅",
  "town": "Q683858",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,94 @@
  "kana": {
   "name_ja": "本川内駅",
   "kana": "ほんかわちえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "本川内駅は、1943年に鉄道省の信号場として開設された駅である。1952年に旅客駅となり、1974年には荷物扱いが廃止された。",
+   "en": "Honkawachi Station is a station that opened in 1943 as a signal station of the Ministry of Railways. It became a passenger station in 1952, and in 1974 its parcel handling was discontinued.",
+   "quotes": [
+    "1943年（昭和18年）10月1日に信号場として開設された。",
+    "1952年（昭和27年）6月1日に旅客駅となり、この際に読みが「ほんかわち」となった。",
+    "1974年（昭和49年）3月5日にこの扱いは廃止となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本川内駅",
+    110316479
+   ],
+   [
+    "長与町",
+    112227890
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長与町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%8E%E7%94%BA",
+    "revision": 112227890,
+    "revision_time": "2026-12-20T13:48:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E4%B8%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代 / 明治",
+     "歴史 / 近現代 / 昭和",
+     "歴史 / 近現代 / 平成",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q683858",
+    "chars": 1585
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "信号場から旅客駅への歩みと長与町の変遷",
+     "quotes": [
+      "1943年（昭和18年）10月1日に信号場として開設された。",
+      "1952年（昭和27年）6月1日に旅客駅となり、この際に読みが「ほんかわち」となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "本川内駅は長崎県西彼杵郡長与町にある、JR九州長崎本線（長与支線）の駅である。駅の周辺には長与ダムや長与町立洗切小学校がある。",
+     "quotes": [
+      "本川内駅（ほんかわちえき）は、長崎県西彼杵郡長与町本川内郷にある九州旅客鉄道（JR九州）長崎本線（長与支線）の駅である。",
+      "長与ダム",
+      "長与町立洗切小学校"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場は、列車の行き違いや待避などに用いられる鉄道施設である。",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

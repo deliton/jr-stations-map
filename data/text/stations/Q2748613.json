@@ -2,7 +2,7 @@
  "station_id": "Q2748613",
  "name_ja": "紀伊有田駅",
  "town": "Q1343733",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,68 @@
  "kana": {
   "name_ja": "紀伊有田駅",
   "kana": "きいありたえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊有田駅",
+    111195379
+   ],
+   [
+    "串本町",
+    112204312
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "串本町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B2%E6%9C%AC%E7%94%BA",
+    "revision": 112204312,
+    "revision_time": "2026-12-18T17:49:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B2%E6%9C%AC%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 第一次西牟婁郡串本町時代",
+     "歴史 / 第二次西牟婁郡串本町時代",
+     "歴史 / 東牟婁郡串本町時代"
+    ],
+    "qid": "Q1343733",
+    "chars": 691
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "串本町の歴史と紀勢本線の駅",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICOCA",
+     "text": "ICOCAは、ICカードの名称である。",
+     "quotes": [
+      "ICカード「ICOCA」の利用が可能となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

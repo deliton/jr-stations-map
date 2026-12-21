@@ -2,7 +2,7 @@
  "town_id": "Q1155682",
  "name_ja": "大河原町",
  "name_en": "Ogawara",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -53,15 +53,19 @@
    "quotes": [
     "藩政時代には奥州街道沿いの大河原村には大河原宿が設置され、宿場町を形成していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大河原宿の設置",
+   "title_en": "Establishment of a post town"
   },
   {
    "ja": "大河原村出身の鉄砲組足軽が居住した仙台城下町の東八番丁は、「大河原町」との別称でも呼ばれた。",
-   "en": null,
+   "en": "Musket-unit foot soldiers born in a village lived on a street in the Sendai castle town, which was also known by the alternate name Ogawara.",
    "quotes": [
     "伊達政宗に従った大河原村出身の鉄砲組足軽が仙台城下町の東八番丁に居住したため、東八番丁は「大河原町」（仙台弁発音：おがらまち）との別称でも呼ばれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東八番丁の別称",
+   "title_en": "Alternative name for an eastern street"
   },
   {
    "ja": "1917年から1923年の白石川治水工事の完了半年前に、高山開治郎がソメイヨシノ1000本余りを寄贈した。これが「一目千本桜」の起源となった。",
@@ -71,7 +75,9 @@
     "工事が完了する半年前に、大河原出身で、当時、東京商機新聞の社長だった高山開治郎がソメイヨシノ1000本余りを町に寄贈した。",
     "これが現在、白石川を彩り「一目千本桜」と呼ばれる桜並木の起源である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "白石川治水と桜の寄贈",
+   "title_en": "Flood control and cherry tree donation"
   },
   {
    "ja": "大河原の名は「多くの河が合流する（逢う）原」の意味で、「逢河原」から変化したものである。",
@@ -79,7 +85,9 @@
    "quotes": [
     "「大きな川を有する原」という意味ではない。「多くの河が合流する（逢う）原」という意味である。即ち、「逢河原」から「大河原」へと変化した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -89,5 +97,14 @@
    "item": "Matchlock foot soldiers from Ōgawara village lived in the Higashi Hachiban-chō district of the Sendai castle town, which was also known by the alternate name Ogawara Town."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "大河原の地名の由来"
+  }
+ ],
+ "retranslated": 1
 }

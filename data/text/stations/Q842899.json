@@ -2,7 +2,7 @@
  "station_id": "Q842899",
  "name_ja": "小淵沢駅",
  "town": "Q825272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,119 @@
  "kana": {
   "name_ja": "小淵沢駅",
   "kana": "こぶちざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中央本線開通と開拓の歴史",
+   "en": "Chūō Main Line and the History of Frontier Development",
+   "quotes": [
+    "明治の終わりに中央本線が開通した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小淵沢駅は北杜市小淵沢町にある東日本旅客鉄道の駅である。2017年7月3日に供用を開始した新駅舎があり、中央線と小海線が乗り入れる。",
+   "en": "Kobuchizawa Station is a JR East station in Hokuto City. A new station building that began service on July 3, 2017 is in place, and the Koumi Line and another line run through the station.",
+   "quotes": [
+    "小淵沢駅（こぶちざわえき）は、山梨県北杜市小淵沢町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "2017年（平成29年）\n7月1日：小海線 小諸駅 - 当駅間で臨時快速列車「HIGH RAIL 1375」が運行を開始。\n7月3日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "小海線",
+    "reading": null,
+    "term_en": "Koumi Line",
+    "ja": "小海線は、当駅から清里・佐久平方面に向かう路線である。",
+    "en": "The Koumi Line runs from this station toward Kiyosato and Sakudaira.",
+    "quotes": [
+     "清里・佐久平方面に向かう小海線の起点・終着となっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "棒道",
+    "reading": null,
+    "term_en": "straight road",
+    "ja": "棒道は、武田氏の信濃侵攻において軍用道路として整備されたと言われる道である。",
+    "en": "A straight road said to have been built as a military road during a warlord clan's invasion of a neighboring province.",
+    "quotes": [
+     "戦国時代には武田氏の信濃侵攻における拠点となり、軍用道路として整備されたと言われる棒道と伝わる自然道が長坂町 - 小淵沢町にある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2017,
+   "quote": "7月3日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小淵沢駅",
+    111544694
+   ],
+   [
+    "北杜市",
+    112163799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北杜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%9C%E5%B8%82",
+    "revision": 112163799,
+    "revision_time": "2026-12-15T15:38:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E6%9D%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q825272",
+    "chars": 1113
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小淵沢駅の周辺は、古くは良馬の産地として知られた逸見筋に属し、戦国時代には武田氏の信濃侵攻の拠点となった地域である。明治の終わりに中央本線が開通し、終戦直後は八ヶ岳南麓の高原地帯で開拓が行われた。",
+     "quotes": [
+      "この地に赴いた源清光は「逸見」の名を冠し、「逸見清光」を名乗った。",
+      "戦国時代には武田氏の信濃侵攻における拠点となり、軍用道路として整備されたと言われる棒道と伝わる自然道が長坂町 - 小淵沢町にある。",
+      "明治の終わりに中央本線が開通した。",
+      "終戦直後の食糧難、引揚者の生計確保といった目的で、大東豊・篠原・女取（小淵沢町）、小泉・蕪（長坂町）、大開・大泉帰農・泉原・石堂・油川（大泉村）、清里（高根町）などの八ヶ岳南麓をはじめとする高原地帯に入植が行われた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "峡北",
+     "text": "峡北は、明治以降に北巨摩郡と韮崎市の総称として広く用いられた名称である。",
+     "quotes": [
+      "峡北という名称は北杜市成立まで、北巨摩郡と韮崎市の総称として広く用いられた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

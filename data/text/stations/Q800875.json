@@ -924,5 +924,97 @@
  "kana": {
   "name_ja": "博多駅",
   "kana": "はかたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "博多駅は福岡県福岡市博多区にあり、JR九州、JR西日本、福岡市地下鉄が乗り入れる。山陽新幹線の終点であり、九州新幹線の起点でもある。駅周辺は福岡市の都心部である。",
+   "en": "Hakata Station is in Hakata Ward, Fukuoka, Fukuoka Prefecture, where JR Kyushu, JR West and the Fukuoka City Subway run services. It is the terminus of the San'yō Shinkansen and also the starting point of the Kyushu Shinkansen. The area around the station is the city centre of Fukuoka.",
+   "quotes": [
+    "福岡県福岡市博多区博多駅中央街にある、九州旅客鉄道（JR九州）・西日本旅客鉄道（JR西日本）・福岡市交通局（福岡市地下鉄）の駅。",
+    "山陽新幹線の終点にして東海道・山陽新幹線系統の西端でもあり、九州新幹線の起点でもある。",
+    "駅周辺は中央区の天神地区と並ぶ福岡市の都心部、並びにビジネス街・商業地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "博多駅",
+    112106993
+   ],
+   [
+    "博多駅中央街",
+    111276900
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "博多駅中央街",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%97",
+    "revision": 111276900,
+    "revision_time": "2026-10-05T05:16:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%97&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町域の変遷"
+    ],
+    "qid": "Q117474568",
+    "chars": 85
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "九州鉄道の開業と博多駅の移転",
+     "quotes": [
+      "1889年（明治22年）、九州鉄道が九州初の鉄道路線を敷設するにあたり、当時の「博多」の南限にあたる承天寺境内南端部、現在の「出来町公園」付近に福岡市の玄関駅を開業させ「博多駅」としたものである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "博多駅は1889年に九州鉄道の駅として開業した。当時の周辺は博多の市街地の南端にあたり、その南側は田畑の広がる田園地帯であった。",
+     "quotes": [
+      "この時代から次の明治終期を経て昭和期の現在地移転に至る前までは、博多駅の南側は田畑の広がる田園地帯であった。",
+      "鉄道は現在の祇園大通り付近、萬行寺、覚永寺や承天寺などの博多の寺社仏閣のすぐ南を通っており、博多の市街地の南端を形成していた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "転車台",
+     "text": "転車台は、機関車の向きを変えるための設備である。",
+     "quotes": [
+      "島式ホーム外側には転車台（ターンテーブル）などを備えた機関庫が設けられ、"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "新駅ビル「JR博多シティ」が開業。"
+    }
+   }
+  ]
  }
 }

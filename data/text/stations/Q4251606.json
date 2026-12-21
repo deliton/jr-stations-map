@@ -2,7 +2,7 @@
  "station_id": "Q4251606",
  "name_ja": "中浜駅",
  "town": "Q496431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,79 @@
  "kana": {
   "name_ja": "中浜駅",
   "kana": "なかはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅は1952年に国鉄境線の大篠津駅と余子駅の間に新設開業した駅である。大篠津駅の移転改称で米子空港駅が設置される前は、当駅が米子空港最寄駅であった。",
+   "en": "This station opened as a new station in 1952 on the JNR Sakai Line, between a neighboring station and Amariko Station. Before the neighboring station was relocated and renamed to create Yonago Airport Station, this station was the nearest station to Yonago Airport.",
+   "quotes": [
+    "1952年（昭和27年）7月1日：国鉄境線大篠津駅（現・米子空港駅） - 余子駅間に新設開業。",
+    "隣接する米子空港駅（空港まで徒歩5分）が大篠津駅の移転改称で設置される前は、当駅が米子空港最寄駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は鳥取県境港市にあり、西日本旅客鉄道（JR西日本）境線の駅である。",
+   "en": "This station is in Sakaiminato, Tottori Prefecture, and is a station on the Sakai Line of JR West.",
+   "quotes": [
+    "中浜駅（なかはまえき）は、鳥取県境港市小篠津町字本角にある、西日本旅客鉄道（JR西日本）境線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中浜駅",
+    111703844
+   ],
+   [
+    "境港市",
+    112204339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "境港市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B8%AF%E5%B8%82",
+    "revision": 112204339,
+    "revision_time": "2026-12-18T17:53:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A2%83%E6%B8%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～平安時代",
+     "歴史 / 室町時代～戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 境港町発足",
+     "歴史 / 境港市発足",
+     "歴史 / 近年のエピソード"
+    ],
+    "qid": "Q496431",
+    "chars": 1212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "米子空港の最寄駅だった時代",
+     "quotes": [
+      "隣接する米子空港駅（空港まで徒歩5分）が大篠津駅の移転改称で設置される前は、当駅が米子空港最寄駅であった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

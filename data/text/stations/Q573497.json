@@ -2,7 +2,7 @@
  "station_id": "Q573497",
  "name_ja": "八幡宿駅",
  "town": "Q207881",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,96 @@
  "kana": {
   "name_ja": "八幡宿駅",
   "kana": "やわたじゅくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄木更津線の開業と八幡宿駅の設置",
+   "en": "Opening of the JNR Kisarazu Line and Establishment of Yawatajuku Station",
+   "quotes": [
+    "1912年（明治45年）",
+    "国鉄木更津線が開業し、八幡宿駅・五井駅・姉ケ崎駅設置。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "八幡宿駅は、千葉県市原市八幡にあるJR東日本内房線の駅である。1995年12月23日に橋上駅舎が完成し、駅周辺にはマンションが点在する。",
+   "en": "Yawatajuku Station is a station on the JR East Uchibō Line in Yahata, Ichihara, Chiba Prefecture. The elevated station building was completed on December 23, 1995, and condominiums are scattered around the station.",
+   "quotes": [
+    "八幡宿駅（やわたじゅくえき）は、千葉県市原市八幡にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "1995年（平成7年）12月23日：橋上駅舎完成。同時に自動改札機の使用を開始。",
+    "駅周辺にはマンションが点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1995,
+   "quote": "1995年（平成7年）12月23日：橋上駅舎完成。同時に自動改札機の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八幡宿駅",
+    109270404
+   ],
+   [
+    "市原市",
+    111860541
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%8E%9F%E5%B8%82",
+    "revision": 111860541,
+    "revision_time": "2026-11-22T07:28:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 - 近現代",
+     "歴史 / 市制施行に際して",
+     "歴史 / 市制施行後",
+     "歴史 / 年表"
+    ],
+    "qid": "Q207881",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八幡宿駅の周辺は、市原市の旧町域である市原郡八幡町にあたる地域である。1912年に国鉄木更津線が開業し、八幡宿駅が設置された。",
+     "quotes": [
+      "国鉄木更津線が開業し、八幡宿駅・五井駅・姉ケ崎駅設置。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、線路の上に設けられた駅舎である。",
+     "quotes": [
+      "1995年（平成7年）12月23日：橋上駅舎完成。同時に自動改札機の使用を開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

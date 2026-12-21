@@ -2,7 +2,7 @@
  "station_id": "Q870616",
  "name_ja": "天津駅",
  "town": "Q114147",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -177,5 +177,77 @@
  "kana": {
   "name_ja": "天津駅",
   "kana": "あまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "双葉山にちなんだ施設が集まる駅北側",
+   "en": "Facilities Named After a Sumo Champion Gather North of the Station",
+   "quotes": [
+    "第35代横綱双葉山にちなんだ施設（神社・生家跡・資料館）は駅北側に集約されているが、生家跡と資料館（双葉山資料館「双葉の里」）は駅からやや離れた所にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "天津駅は、大分県宇佐市にある九州旅客鉄道（JR九州）日豊本線の駅である。周辺は田園風景が大きく広がるが、集落が点在する。",
+   "en": "Amatsu Station is a station on the Nippō Main Line, operated by JR Kyushu, in Usa, Ōita Prefecture. The surrounding area is a wide expanse of farmland, but hamlets are scattered across it.",
+   "quotes": [
+    "天津駅（あまつえき）は、大分県宇佐市大字下敷田にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "田園風景が大きく広がるが、集落が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天津駅",
+    110395153
+   ],
+   [
+    "宇佐市",
+    112228358
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇佐市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E4%BD%90%E5%B8%82",
+    "revision": 112228358,
+    "revision_time": "2026-12-20T14:24:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E4%BD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q114147",
+    "chars": 2610
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "天津駅の周辺は、宇佐郡の天津村があった地域である。天津村は1954年、四日市町などとともに新設合併の対象となった。",
+     "quotes": [
+      "1889年（明治22年）4月1日 - 町村制施行により、宇佐郡に、現在の市域にあたる以下の町村が発足。",
+      "1954年（昭和29年）3月31日",
+      "四日市町・麻生村・横山村・糸口村・天津村・八幡村・高家村・長峰村が新設合併し、新たに四日市町が発足する。"
+     ]
+    }
+   }
+  ]
  }
 }

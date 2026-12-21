@@ -2,7 +2,7 @@
  "station_id": "Q1057370",
  "name_ja": "深川駅",
  "town": "Q817268",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -439,5 +439,77 @@
  "kana": {
   "name_ja": "深川駅",
   "kana": "ふかがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅前を中心に市街地が形成される",
+   "en": "Town forms around the station front",
+   "quotes": [
+    "深川駅と納内駅の開業により駅前を中心に市街地が形成される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "深川駅の周りは、農場開拓と屯田兵入植が進められた地域である。1898年の鉄道開通後は、駅前を中心に市街地が形成される。",
+   "en": "Around Fukagawa Station was an area where farm development and settlement by military farmer settlers were promoted. After the railway opened in 1898, a town forms around the station front.",
+   "quotes": [
+    "三条公爵、蜂須賀侯爵、菊亭侯爵による農場開拓と屯田兵入植を中心に市街地の形成と周辺開拓が進められる。",
+    "深川駅と納内駅の開業により駅前を中心に市街地が形成される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "深川駅は北海道深川市にあるJR北海道函館本線の駅である。すべての定期旅客列車が停車し、現在も留萌本線と深名線の代替バスとの接続駅になっている。",
+   "en": "Fukagawa Station is a station in Fukagawa, Hokkaido, on the Hakodate Main Line operated by JR Hokkaido. All scheduled passenger trains stop here, and it is still the connecting station for the replacement buses of the Rumoi Main Line and a former line.",
+   "quotes": [
+    "深川駅（ふかがわえき）は、北海道深川市1条9番にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "すべての定期旅客列車が停車する。",
+    "現在も両線の代替バス（沿岸バス留萌旭川線・道北バス留萌線、道北バス沼田深川線「きたそライナー」、ジェイ・アール北海道バス深名線）との接続駅になっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1960,
+   "quote": "1960年（昭和35年）6月30日：駅本屋改築竣工（現駅舎）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "深川駅",
+    111684377
+   ],
+   [
+    "深川市",
+    112164042
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "深川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E5%B7%9D%E5%B8%82",
+    "revision": 112164042,
+    "revision_time": "2026-12-15T16:07:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%B1%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q817268",
+    "chars": 1779
+   }
+  ],
+  "dropped": []
  }
 }

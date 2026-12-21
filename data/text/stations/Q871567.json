@@ -2,7 +2,7 @@
  "station_id": "Q871567",
  "name_ja": "三河三谷駅",
  "town": "Q694930",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,5 +304,102 @@
  "kana": {
   "name_ja": "三河三谷駅",
   "kana": "みかわみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "三河三谷駅は愛知県蒲郡市にあるJR東海東海道本線の駅である。蒲郡市内の住宅街の中にあり、2019年にエレベーターと多機能トイレが使用開始された。",
+   "en": "Mikawa Miya Station is a station on the Tōkaidō Main Line, operated by JR Central, in Gamagōri-shi, Aichi Prefecture. It is located in a residential area within Gamagōri-shi, and in 2019 an elevator and a multifunction toilet were put into use.",
+   "quotes": [
+    "三河三谷駅（みかわみやえき）は、愛知県蒲郡市三谷町上野にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "蒲郡市内の住宅街の中にある駅で、蒲郡市内の観光地「三谷温泉」の最寄り駅でもある。",
+    "2019年（平成31年）3月19日：エレベーター、多機能トイレ使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三河三谷駅",
+    109458919
+   ],
+   [
+    "蒲郡市",
+    112206606
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蒲郡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E9%83%A1%E5%B8%82",
+    "revision": 112206606,
+    "revision_time": "2026-12-19T01:22:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%92%B2%E9%83%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概要",
+     "歴史 / 年表"
+    ],
+    "qid": "Q694930",
+    "chars": 3026
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と請願駅の歴史",
+     "quotes": [
+      "地元住民による請願駅で用地買収資金、駅舎建設費などの費用を地区住民の寄付でまかなわれた（当時の金額で27万8,000円）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三河三谷駅の周辺は、三谷町が鉄道院や鉄道大臣へ請願書を提出するなどして駅の設置を求めた地域である。1929年に東海道本線の駅として新設開業した。",
+     "quotes": [
+      "1908年（明治41年）5月25日：三谷町長より鉄道院総裁へ一回めの請願書を提出。",
+      "1929年（昭和4年）7月3日：国鉄東海道本線の御油（現・愛知御津） - 蒲郡間に新設開業。一般駅。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "新設開業",
+     "text": "新設開業とは、既存の路線に新たに駅を設けて営業を始めることである。",
+     "quotes": [
+      "1929年（昭和4年）7月3日：国鉄東海道本線の御油（現・愛知御津） - 蒲郡間に新設開業。一般駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "遥任",
+     "text": "遥任とは、任国に赴かず京都などから国司の職務を担うことである。",
+     "quotes": [
+      "平安時代、12世紀に3年半ほど三河の国司を務めた歌人藤原俊成は遥任と考えられているが、当地に屋敷を構えて荘園、蒲形荘・竹谷荘を開発し"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

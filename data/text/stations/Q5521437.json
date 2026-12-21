@@ -2,7 +2,7 @@
  "station_id": "Q5521437",
  "name_ja": "雁ノ巣駅",
  "town": "Q26600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,113 @@
  "kana": {
   "name_ja": "雁ノ巣駅",
   "kana": "がんのすえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "雁ノ巣駅は福岡県福岡市東区にあり、九州旅客鉄道（JR九州）香椎線の駅である。駅の周辺には雁の巣レクリエーションセンターや福岡空港奈多地区（奈多ヘリポート）などがある。",
+   "en": "Gannosu Station is in Higashi Ward, Fukuoka, Fukuoka Prefecture, and is a station on the Kashii Line operated by JR Kyushu. Nearby are a recreation center and the Nata area of an airport, including Nata Heliport.",
+   "quotes": [
+    "雁ノ巣駅（がんのすえき）は、福岡県福岡市東区雁の巣二丁目にある、九州旅客鉄道（JR九州）香椎線の駅である。",
+    "雁の巣レクリエーションセンター（雁の巣球場、アビスパ福岡練習場等）",
+    "福岡空港奈多地区（奈多ヘリポート）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "戦時買収",
+    "reading": null,
+    "term_en": "wartime nationalization",
+    "ja": "戦時買収とは、1944年に行われた国有化のことである。",
+    "en": "Wartime nationalization refers to the nationalization carried out in 1944.",
+    "quotes": [
+     "1944年（昭和19年）5月1日：戦時買収により国有化。国鉄香椎線の駅となる。同時に雁ノ巣駅（がんのすえき）に改称。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "駅遠隔案内システム",
+    "reading": null,
+    "term_en": "remote station guidance system",
+    "ja": "駅遠隔案内システムは、Smart Support Stationと呼ばれ、「ANSWER」の名で導入された仕組みである。",
+    "en": "The remote station guidance system, called Smart Support Station, is a system introduced under the name \"ANSWER\".",
+    "quotes": [
+     "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」を導入。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "雁ノ巣駅",
+    111761686
+   ],
+   [
+    "福岡市",
+    112226156
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
+    "revision": 112226156,
+    "revision_time": "2026-12-20T11:12:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 原始",
+     "歴史 / 伝説時代・古代",
+     "歴史 / 中世前半",
+     "歴史 / 中世前半 / 元寇",
+     "歴史 / 中世後半",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表 / 原始 - 古墳時代",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q26600",
+    "chars": 6211
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "博多湾鉄道から続く駅の歴史",
+     "quotes": [
+      "雁ノ巣駅（がんのすえき）は、福岡県福岡市東区雁の巣二丁目にある、九州旅客鉄道（JR九州）香椎線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "雁ノ巣駅は、1904年に博多湾鉄道の奈多駅として開設された。駅の周りには、福岡市の歴史として古代から中世にかけて博多湾岸が国際交流の拠点であったことが資料に記されている。",
+     "quotes": [
+      "1904年（明治37年）1月1日：博多湾鉄道（1920年、博多湾鉄道汽船に改称）の奈多駅（なたえき）として開設。",
+      "1161年には平清盛により日本初の人工港『袖の湊』が建設された。"
+     ]
+    }
+   }
+  ]
  }
 }

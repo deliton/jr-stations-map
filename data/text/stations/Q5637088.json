@@ -2,7 +2,7 @@
  "station_id": "Q5637088",
  "name_ja": "蓮駅",
  "town": "Q851097",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,82 @@
  "kana": {
   "name_ja": "蓮駅",
   "kana": "はちすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "飯山鉄道の停留所として開業",
+   "en": "Opened as a stop on a former local railway",
+   "quotes": [
+    "1921年（大正10年）10月20日：飯山鉄道株式会社の停留所として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "蓮駅がある飯山市は、戦国期には上杉氏が支配した北信地域であった。近世には飯山城を本拠とした飯山藩の城下町として栄えた。",
+   "en": "Iiyama, where Hachisu Station is located, was in the northern Nagano region that a powerful warlord clan ruled during the Sengoku period. In the early modern period it prospered as the castle town of a local domain based at its castle.",
+   "quotes": [
+    "戦国期は、上杉氏が支配した北信地域であった。",
+    "近世は、飯山城を本拠とした飯山藩の城下町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "蓮駅は長野県飯山市にあり、東日本旅客鉄道の飯山線の駅である。駅舎は2014年にリニューアルされた。",
+   "en": "Hachisu Station is in Iiyama, Nagano Prefecture, and is a station on the Iiyama Line of JR East. The station building was renovated in 2014.",
+   "quotes": [
+    "蓮駅（はちすえき）は、長野県飯山市大字蓮にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "2014年（平成26年）8月中旬 - 12月中旬：駅舎がリニューアル。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蓮駅",
+    111045689
+   ],
+   [
+    "飯山市",
+    112229197
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B1%B1%E5%B8%82",
+    "revision": 112229197,
+    "revision_time": "2026-12-20T15:43:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q851097",
+    "chars": 238
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2014,
+     "quote": "2014年（平成26年）8月中旬 - 12月中旬：駅舎がリニューアル。"
+    }
+   }
+  ]
  }
 }

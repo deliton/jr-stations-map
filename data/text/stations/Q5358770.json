@@ -2,7 +2,7 @@
  "station_id": "Q5358770",
  "name_ja": "佐伯駅",
  "town": "Q847546",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,5 +283,83 @@
  "kana": {
   "name_ja": "佐伯駅",
   "kana": "さいきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "海軍航空隊の開隊と佐伯の町",
+   "en": "Naval Air Corps Opens and the Town of Saiki",
+   "quotes": [
+    "昭和9年（1934年）2月15日 - 佐伯海軍航空隊（さえきかいぐんこうくうたい）の開隊式が行われる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "佐伯町は、昭和16年（1941年）4月29日に佐伯・八幡・西上浦・大入島の合併により佐伯市となった。",
+   "en": "Saiki Town became Saiki on April 29, 1941, when it merged with Yahata, Dainyū Island and others.",
+   "quotes": [
+    "昭和16年（1941年）4月29日 - 佐伯町・八幡村・大入島村・西上浦村が合併し、佐伯市（さいきし）が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "佐伯市の代表駅で全列車が停車する。駅前にはロータリーが整備され、バスやタクシーが発着する。",
+   "en": "Saiki's main station, where all trains stop. A roundabout has been built in front of the station, where buses and taxis arrive and depart.",
+   "quotes": [
+    "佐伯市の代表駅で全列車が停車し、当駅始終着で博多駅まで運行される特急「ソニック」が1往復設定されている。",
+    "駅前にはロータリーが整備されておりバスやタクシーが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐伯駅",
+    111014489
+   ],
+   [
+    "佐伯市",
+    112228334
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐伯市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%B8%82",
+    "revision": 112228334,
+    "revision_time": "2026-12-20T14:22:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%BC%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 椎茸",
+     "歴史 / 市制施行",
+     "歴史 / 近現代の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q847546",
+    "chars": 1183
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1979,
+     "quote": "1979年（昭和54年）6月10日：現2代目駅本屋完成。"
+    }
+   }
+  ]
  }
 }

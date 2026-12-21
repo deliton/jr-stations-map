@@ -2,7 +2,7 @@
  "station_id": "Q5335680",
  "name_ja": "枝光駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,91 @@
  "kana": {
   "name_ja": "枝光駅",
   "kana": "えだみつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "古くからの市街地にある駅",
+   "en": "Station in an old urban district",
+   "quotes": [
+    "古くからの市街地にあり、民家や商店が密集している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "枝光駅の周辺は古くからの市街地にあり、民家や商店が密集している。駅の西側約150mの場所を鹿児島本線の貨物専用線が通り、南東約200mの場所には日本製鉄八幡製鐵所鉱滓鉄道（くろがね線）が通っている。",
+   "en": null,
+   "quotes": [
+    "古くからの市街地にあり、民家や商店が密集している。",
+    "駅の西側約150mの場所を鹿児島本線の貨物専用線が通り、南東約200mの場所には日本製鉄八幡製鐵所鉱滓鉄道（くろがね線）が通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "枝光駅は福岡県北九州市八幡東区にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅の周辺は古くからの市街地にあり、民家や商店が密集している。",
+   "en": "Edamitsu Station is a station on the Kagoshima Main Line, operated by JR Kyushu, in Yahatahigashi Ward, Kitakyūshū, Fukuoka Prefecture. The area around the station is an old urban district, with houses and shops packed closely together.",
+   "quotes": [
+    "福岡県北九州市八幡東区枝光二丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "古くからの市街地にあり、民家や商店が密集している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "枝光駅",
+    111716385
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "くろがね線",
+     "en": "Kurogane Line"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Edamitsu Station is in an old urban area, with houses and shops packed closely together. About 150 m west of the station, a freight-only line of the Kagoshima Main Line runs, and about 200 m to the southeast runs a slag railway of a steelworks (Kurogane Line)."
+   }
+  ]
  }
 }

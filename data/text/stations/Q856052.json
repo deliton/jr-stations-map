@@ -2,7 +2,7 @@
  "station_id": "Q856052",
  "name_ja": "JR長瀬駅",
  "town": "Q243863",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,105 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "貨物線を旅客線化して生まれた駅",
+   "en": "Station Created by Converting a Freight Line to Passenger Use",
+   "quotes": [
+    "おおさか東線は片町線貨物支線（城東貨物線）を旅客線化したものであるが、貨物線であった当時は単線であったため、当駅付近に列車の行き違いを行うための蛇草信号場（はぐさしんごうじょう）が設置されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東大阪市の中央部は長い間湿地帯で、開発は遅れがちであった。",
+   "en": null,
+   "quotes": [
+    "東大阪市の中央部は長い間、北にある深野池や西にある新開池、そこに注いでいる付け替え前の大和川のため長らく湿地帯で、東大阪市の市域で早くに開けたのは、確かにこれら大和川の流域と高野街道沿いの地域ではあるが、開発は遅れがちであった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "JR長瀬駅は東大阪市にあり、西日本旅客鉄道（JR西日本）おおさか東線の駅である。2016年7月29日から大阪バスの路線バスが運行を開始し、駅前交通広場に乗り入れている。",
+   "en": "JR Nagase Station is in Higashiōsaka-shi and is a station on the JR West Osaka Higashi Line. Since July 29, 2016, a local bus route run by a bus company has served the station forecourt transport plaza.",
+   "quotes": [
+    "大阪府東大阪市長瀬町三丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅。",
+    "2016年7月29日より、大阪バスによる路線バスが運行を開始した。駅前交通広場に乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "深田",
+    "reading": null,
+    "term_en": "deep paddy field",
+    "ja": "深田は、底に足がつきにくい水田のことである。",
+    "en": "A deep paddy field is a rice field where one's feet cannot easily reach the bottom.",
+    "quotes": [
+     "こうした経緯から湿地や、底に足がつきにくい水田（深田）が多く、また洪水に見舞われやすい土地であったが、早くから開けていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "河内湾",
+    "reading": null,
+    "term_en": "ancient bay",
+    "ja": "河内湾は、古代にこの一帯にあった大阪湾の奥の小さな湾である。",
+    "en": "This ancient small bay lay at the inner end of Osaka Bay across this area.",
+    "quotes": [
+     "古代にはこの一帯は河内湾と呼ばれる大阪湾の奥にある小さな湾であったが、次第に海から分離して湖となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "JR長瀬駅",
+    110917616
+   ],
+   [
+    "東大阪市",
+    112203792
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東大阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82",
+    "revision": 112203792,
+    "revision_time": "2026-12-18T16:45:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市成立後の沿革",
+     "歴史 / 主な出来事",
+     "歴史 / ご当地キャラクター",
+     "歴史 / 楽曲",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q243863",
+    "chars": 2118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "For a long time, the central part of Higashiōsaka City was marshland, and development tended to lag behind."
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1131330",
  "name_ja": "桜ノ宮駅",
  "town": "Q490581",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -371,5 +371,94 @@
  "kana": {
   "name_ja": "桜ノ宮駅",
   "kana": "さくらのみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大阪鉄道の駅として始まった歴史",
+   "en": "Origins as a station of a former railway",
+   "quotes": [
+    "1898年（明治31年）4月27日：大阪鉄道 (初代)の京橋駅 - 天満駅間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、明治時代以降に農村地域から住宅地・工業地・商業地の混在する市街地へと変わり、大阪市北部有数の産業地区となった。",
+   "en": "Since the Meiji period, the area has changed from farming villages into a built-up district mixing housing, factories, and shops, and it became one of the leading industrial areas in northern Ōsaka City.",
+   "quotes": [
+    "明治時代以降は大阪の急速な発展によって次第に農村地域から住宅地・工業地・商業地の混在化した市街地に変貌を遂げ、大阪市北部有数の産業地区となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "桜ノ宮駅は大阪府大阪市都島区にある、西日本旅客鉄道（JR西日本）大阪環状線の駅である。東口（南側）には小さなロータリーがある。",
+   "en": "Sakuranomiya Station is an Ōsaka Loop Line station operated by JR West in Miyakojima Ward, Ōsaka, Osaka Prefecture. The east exit (south side) has a small rotary.",
+   "quotes": [
+    "大阪府大阪市都島区中野町五丁目にある、西日本旅客鉄道（JR西日本）大阪環状線の駅である。",
+    "東口（南側）には、小さなロータリーがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "櫻宮",
+    "reading": "さくらのみや",
+    "term_en": "Sakuranomiya",
+    "ja": "駅名の元となった神社で、桜宮神社と通称されるが正式な社名は櫻宮である。",
+    "en": "The shrine that gave the station its name. It is commonly known by a different name, but its formal name is Sakuranomiya.",
+    "quotes": [
+     "櫻宮（さくらのみや） - 当駅の駅名の元となった神社。桜宮神社と通称されるが、正式な社名は「櫻宮」である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大阪アメニティパーク（通称・OAP）",
+    "reading": null,
+    "term_en": "Osaka Amenity Park (commonly called OAP)",
+    "ja": "大阪アメニティパークの通称がOAPである。",
+    "en": "The commonly used name of Osaka Amenity Park is OAP.",
+    "quotes": [
+     "大阪アメニティパーク（通称・OAP）"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桜ノ宮駅",
+    110585676
+   ],
+   [
+    "都島区",
+    112229635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都島区",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%B3%B6%E5%8C%BA",
+    "revision": 112229635,
+    "revision_time": "2026-12-20T16:43:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%B3%B6%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q490581",
+    "chars": 576
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7081260",
  "name_ja": "笈川駅",
  "town": "Q1205591",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -101,5 +101,83 @@
  "kana": {
   "name_ja": "笈川駅",
   "kana": "おいかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として設置された駅",
+   "en": "Station Built as a Petitioned Station",
+   "quotes": [
+    "1934年（昭和9年）に、気動車が会津地方に投入されて短区間で運転されるようになり、これに伴ってバスへの対抗を兼ねて駅を増設することになり、請願駅として設置された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "笈川駅は、1934年に気動車が会津地方に投入されたことに伴い、バスへの対抗を兼ねて請願駅として設置された駅である。",
+   "en": "Oikawa Station was built as a petitioned station in 1934, when railcars were introduced to the region, partly as a counter to buses.",
+   "quotes": [
+    "1934年（昭和9年）に、気動車が会津地方に投入されて短区間で運転されるようになり、これに伴ってバスへの対抗を兼ねて駅を増設することになり、請願駅として設置された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "笈川駅は福島県河沼郡湯川村にあるJR東日本磐越西線の駅である。利用できる列車は上下5往復の気動車列車のみである。",
+   "en": "Oikawa Station is in Yugawa, Fukushima Prefecture, on the JR East Ban'etsu West Line. Only railcar trains serve it, with 5 round trips in each direction.",
+   "quotes": [
+    "笈川駅（おいかわえき）は、福島県河沼郡湯川村大字松川甲にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "朝夕の一部と日中の1本を除き普通列車も通過し、利用できる列車は上下5往復の気動車列車のみである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "Petitioned station",
+    "ja": "請願駅とは、地元が費用を負担して開業した駅である。",
+    "en": "A petitioned station is a station opened with the costs borne by the local community.",
+    "quotes": [
+     "地元が費用を負担して開業した請願駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "笈川駅",
+    111944706
+   ],
+   [
+    "湯川村",
+    112197354
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湯川村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E5%B7%9D%E6%9D%91",
+    "revision": 112197354,
+    "revision_time": "2026-12-18T07:34:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%AF%E5%B7%9D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205591",
+    "chars": 112
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7496590",
  "name_ja": "敷戸駅",
  "town": "Q199609",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,91 @@
  "kana": {
   "name_ja": "敷戸駅",
   "kana": "しきどえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄時代末期に開業した駅",
+   "en": "Station Opened Near the End of the JNR Era",
+   "quotes": [
+    "当駅は国鉄時代末期に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、大規模な住宅団地をはじめとして住宅が多い地域である。",
+   "en": "The area around the station has many homes, including a large housing complex.",
+   "quotes": [
+    "周辺は大規模な住宅団地をはじめとして住宅が多い。",
+    "周辺部の丘陵地帯には次々に大規模な住宅団地が造成され、城南団地、明野団地、敷戸団地などのニュータウンがスプロール化して連なる特異な郊外環境が誕生した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "敷戸駅は大分県大分市にある、JR九州の豊肥本線の駅である。駅の出入口は国道10号に面しており、周辺は住宅が多い。",
+   "en": "Shikido Station is a station on the JR Kyushu Hōhi Main Line in Ōita-shi, Ōita Prefecture. The station's entrance faces Kokudō 10, and the surrounding area has many homes.",
+   "quotes": [
+    "敷戸駅（しきどえき）は、大分県大分市大字鴛野にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "駅の出入口は国道10号に面している。周辺は大規模な住宅団地をはじめとして住宅が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "停車帯",
+    "reading": null,
+    "term_en": "Stopping bay",
+    "ja": "停車帯は、国道に送迎の自動車が数台程度停車できるように設けられた場所である。",
+    "en": "A stopping bay is a space set up beside the Kokudō where several vehicles dropping off or picking up people can stop.",
+    "quotes": [
+     "当初は団地入口の交差点付近に設けられる予定であったが、送迎の自家用車が国道を塞ぐおそれがあったため、50 m大分寄りに移動した現在地に建設し、あわせて国道に送迎の自動車が数台程度停車できる停車帯を設けた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "敷戸駅",
+    110373159
+   ],
+   [
+    "大分市",
+    112228313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大分市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E5%B8%82",
+    "revision": 112228313,
+    "revision_time": "2026-12-20T14:20:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%88%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代",
+     "歴史 / 市内の主な事件・事故・災害等",
+     "地域 / 歴史施設"
+    ],
+    "qid": "Q199609",
+    "chars": 2697
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5360752",
  "name_ja": "城野駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -293,5 +293,86 @@
  "kana": {
   "name_ja": "城野駅",
   "kana": "じょうのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州鉄道の開設と駅の歴史",
+   "en": "Opening of Kyushu's Railway and the Station's History",
+   "quotes": [
+    "1895年（明治28年）4月1日：九州鉄道（初代）が開設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "城野駅がある小倉南区は、令制国では豊前国（企救郡）に属していた。",
+   "en": null,
+   "quotes": [
+    "令制国においては、北九州市における門司区・小倉北区・小倉南区の全域、および、八幡東区の東半分に相当する地域は豊前国（企救郡）、八幡西区・若松区・戸畑区の全域、および、八幡東区の西半分に相当する地域は筑前国（遠賀郡、鞍手郡）に属しており、別の国であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "城野駅は九州旅客鉄道（JR九州）の駅で、日豊本線と日田彦山線の2路線が乗り入れる。",
+   "en": "Jōno Station is a station of JR Kyushu, and 2 lines run into it: the Nippō Main Line and the Hitahikosan Line.",
+   "quotes": [
+    "城野駅（じょうのえき）は、福岡県北九州市小倉南区城野一丁目にある、九州旅客鉄道（JR九州）の駅である。",
+    "日豊本線を所属線とし、当駅を起点とする日田彦山線を加えた2路線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2014,
+   "quote": "2014年（平成26年）12月6日：新駅舎（橋上駅舎）使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "城野駅 (JR九州)",
+    111006747
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Jōno Station is in Kokura, which under the ritsuryō system belonged to a former province."
+   }
+  ]
  }
 }

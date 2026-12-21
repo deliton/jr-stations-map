@@ -2,7 +2,7 @@
  "station_id": "Q4805094",
  "name_ja": "足守駅",
  "town": "Q855478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,5 +169,107 @@
  "kana": {
   "name_ja": "足守駅",
   "kana": "あしもりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中国鉄道吉備線の開設と足守の名称",
+   "en": "Opening of the Kibi Line and the Name Ashimori",
+   "quotes": [
+    "1904年（明治37年）11月15日：中国鉄道吉備線開通時に開設。足守駅の名称は、足守に居を構える中国鉄道社長藤田連蔵の命による。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "足守駅は岡山県岡山市北区にあり、西日本旅客鉄道吉備線（桃太郎線）の駅である。駅東側の足守川を吉備線の線路が渡り、駅東側には足守駅バス停があり、足守地区生活バスなどの路線バスが発着する。",
+   "en": "Ashimori Station is in Kita Ward, Okayama, Okayama Prefecture. It is a station on the Kibi Line of JR West. East of the station, the Kibi Line tracks cross the Ashimori River, and the Ashimori Station bus stop on the east side is served by local route buses, including a community bus for the Ashimori area.",
+   "quotes": [
+    "足守駅（あしもりえき）は、岡山県岡山市北区福崎にある、西日本旅客鉄道（JR西日本）吉備線（桃太郎線）の駅である。",
+    "吉備線の線路は駅東側で南へ流れる足守川を渡る。",
+    "駅東側にある足守駅バス停に以下の路線バスが発着する。",
+    "足守地区生活バス"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "足守川",
+    "reading": null,
+    "term_en": "Ashimori River",
+    "ja": "足守川は、吉備線の線路が駅東側で渡る川である。",
+    "en": "The Ashimori River is the river that the Kibi Line tracks cross east of the station.",
+    "quotes": [
+     "吉備線の線路は駅東側で南へ流れる足守川を渡る。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "足守駅",
+    110616292
+   ],
+   [
+    "北区 (岡山市)",
+    112229761
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229761,
+    "revision_time": "2026-12-20T17:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "沿革 / 歴史 / 古代以前",
+     "沿革 / 歴史 / 中世",
+     "沿革 / 歴史 / 近世",
+     "沿革 / 歴史 / 近現代"
+    ],
+    "qid": "Q855478",
+    "chars": 3804
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "足守駅の周辺は、古くから吉備国の一部であり、中世には足守庄が開かれた地域である。江戸時代には足守に陣屋が置かれ、足守藩の陣屋町として栄えた。",
+     "quotes": [
+      "古くから大和国や出雲国などと並ぶ勢力を持ったといわれる吉備国の一部であり",
+      "備中国域にあたるのは、西部の足守地域・高松地域・吉備地域で、足守地域と高松地域北半分（庄内・真金）および吉備地域東半分（旧庭瀬町域）が賀陽郡（賀陽郡）、高松地域南半分（加茂）と吉備地域の西半分（旧撫川町域）が都宇郡に属していた。",
+      "備中国賀陽郡では",
+      "足守庄",
+      "当区の備中国域には、足守に陣屋を構え木下氏が支配した足守藩",
+      "足守は陣屋町として栄え、現在も町並み保存地区としてその風情が残されている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "陣屋",
+     "text": "陣屋は、大名や旗本の領地支配の拠点として置かれた施設である。",
+     "quotes": [
+      "現在、御津地域の金川村の日置氏、建部地域の建部町中田（建部新町）の建部池田氏がそれぞれ陣屋を設置し、領地（金川領、建部領）の支配拠点とした。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

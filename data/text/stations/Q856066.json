@@ -309,5 +309,101 @@
  "kana": {
   "name_ja": "星田駅",
   "kana": "ほしだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "星にまつわる地名・伝説が多い地",
+   "en": "Area with many star-related place names and legends",
+   "quotes": [
+    "星田、天野川、八丁三所伝説、七夕伝説など星にまつわる地名・伝説が多い。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "当駅の周辺は、1941年から1948年まで陸軍の専用線が敷設されていた場所である。星田は星にまつわる地名・伝説が多い土地である。",
+   "en": "The area around this station is where an army siding was laid from 1941 to 1948. Hoshida is an area with many place names and legends related to stars.",
+   "quotes": [
+    "1941年（昭和16年）から1948年（昭和23年）までの間、当駅のすぐ東から枚方市・大阪砲兵工廠香里製造所まで陸軍の専用線が敷設されていた。",
+    "星田、天野川、八丁三所伝説、七夕伝説など星にまつわる地名・伝説が多い。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "星田駅は大阪府交野市にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。所在地は交野市ではあるが、寝屋川市との境界付近に位置している。",
+   "en": "Hoshida Station is a station in Katano, Osaka Prefecture, on the Gakkentoshi Line operated by JR West. Although its address is in Katano, it is located near the border with Neyagawa.",
+   "quotes": [
+    "星田駅（ほしだえき）は、大阪府交野市星田五丁目にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。",
+    "所在地は交野市ではあるが、寝屋川市との境界付近に位置している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "交野が原",
+    "reading": null,
+    "term_en": "",
+    "ja": "交野が原は、平安時代に交野市から枚方市の一部にかけての丘陵地を指す呼び名である。",
+    "en": "This name refers to a hilly area stretching from Katano to part of Hirakata during the Heian period.",
+    "quotes": [
+     "平安時代、交野市から枚方市の一部にかけての丘陵地は「交野が原」と呼ばれ、皇室の遊猟地で桜の名所であった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "星田駅",
+    110129728
+   ],
+   [
+    "交野市",
+    112203804
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "交野市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%A4%E9%87%8E%E5%B8%82",
+    "revision": 112203804,
+    "revision_time": "2026-12-18T16:46:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%A4%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区画の変遷",
+     "歴史 / 主な出来事",
+     "歴史 / ご当地キャラクター"
+    ],
+    "qid": "Q819646",
+    "chars": 2057
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "里正",
+     "text": "里正は村の長を指す語である。",
+     "quotes": [
+      "当時の星田の里正〔村の長〕平井三郎右衛門清貞宅"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

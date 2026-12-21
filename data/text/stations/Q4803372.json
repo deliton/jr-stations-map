@@ -2,7 +2,7 @@
  "station_id": "Q4803372",
  "name_ja": "旭駅",
  "town": "Q200251",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -224,5 +224,90 @@
  "kana": {
   "name_ja": "旭駅",
   "kana": "あさひえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省高知線の駅として開設",
+   "en": "Opened as a station on the Railway Ministry's Kōchi Line",
+   "quotes": [
+    "1924年（大正13年）11月15日：鉄道省高知線の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "旭駅は1924年に鉄道省高知線の駅として開設された。高知市は翌1925年に土佐郡旭村を編入した。",
+   "en": "Asahi Station opened in 1924 as a station on the Railway Ministry's Kōchi Line. In 1925, Kōchi-shi annexed a neighboring village.",
+   "quotes": [
+    "1924年（大正13年）11月15日：鉄道省高知線の駅として開設。",
+    "1925年（大正14年）1月1日 - 土佐郡旭村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "旭駅は高知市にあるJR四国土讃線の駅である。現在の駅舎は1988年に改築されたものである。",
+   "en": "Asahi Station is a station in Kōchi-shi on the Dosan Line operated by JR Shikoku. The current station building was rebuilt in 1988.",
+   "quotes": [
+    "旭駅（あさひえき）は、高知県高知市旭駅前町にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "1988年（昭和63年）：現在の駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "（土）旭",
+    "reading": null,
+    "term_en": "Asahi with a prefix",
+    "ja": "千葉県旭市の旭駅と同名のため、窓口乗車券類などで区別するために付けられる表示である。",
+    "en": "Used on ticket windows and similar documents to distinguish this station from Asahi Station in Asahi, Chiba Prefecture, which has the same name.",
+    "quotes": [
+     "千葉県旭市にある東日本旅客鉄道（JR東日本）総武本線の旭駅と同名のため、自動券売機を含む窓口乗車券類（窓口発売の普通入場券を除く）には、区別するため「（土）旭」と表示される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1988,
+   "quote": "1988年（昭和63年）：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "旭駅 (高知県)",
+    110929461
+   ],
+   [
+    "高知市",
+    112225938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高知市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%B8%82",
+    "revision": 112225938,
+    "revision_time": "2026-12-20T10:53:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%9F%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q200251",
+    "chars": 2755
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8193573",
  "name_ja": "ほっとゆだ駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "陸中川尻駅の開業からほっとゆだ駅への改称まで",
+   "en": "From the opening of the former station to its renaming as Hottoyuda Station",
+   "quotes": [
+    "1922年（大正11年）12月16日：鉄道省（国鉄）西横黒線陸中川尻駅（りくちゅうかわしりえき）として開業。",
+    "1991年（平成3年）6月20日：ほっとゆだ駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1989年に温泉施設「ほっとゆだ」の営業が始まり、同時に新駅舎の運用が始まった駅である。",
+   "en": "This station opened in 1989, when the Hottoyuda hot spring facility began operating and a new station building came into use.",
+   "quotes": [
+    "1989年（平成元年）4月1日：温泉施設「ほっとゆだ」の営業を開始。同時に、新駅舎運用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西和賀町川尻にある北上線の駅で、入浴施設ほっとゆだを併設している。",
+   "en": "A station on the Kitakami Line in Kawashiri, Nishiwaga, with the Hottoyuda bathing facility attached.",
+   "quotes": [
+    "ほっとゆだ駅（ほっとゆだえき）は、岩手県和賀郡西和賀町川尻にある、東日本旅客鉄道（JR東日本）北上線の駅である。",
+    "入浴施設であるほっとゆだを併設している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "ほっとゆだ駅",
+    111082723
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "悠々館",
+     "text": "悠々館は、交通孤立対策として冬季に高齢者が自炊滞在できる施設である。",
+     "quotes": [
+      "交通孤立対策として冬季に高齢者が自炊滞在できる施設で、駅舎とともにふるさと創生事業により整備された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "1989年（平成元年）4月1日：温泉施設「ほっとゆだ」の営業を開始。同時に、新駅舎運用開始。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "ほっとゆだえき",
+     "en": "Hottoyuda Station"
+    }
+   }
+  ]
+ }
 }

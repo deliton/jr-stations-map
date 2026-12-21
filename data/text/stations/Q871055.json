@@ -2,7 +2,7 @@
  "station_id": "Q871055",
  "name_ja": "刈谷駅",
  "town": "Q389515",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -873,5 +873,78 @@
  "kana": {
   "name_ja": "刈谷駅",
   "kana": "かりやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "開業当時の刈谷駅は中心市街地から離れた場所に立地していた。大正時代には豊田紡織などの系列企業が駅前に進出し、刈谷市の工業都市としての発展をもたらした。",
+   "en": "When it opened, Kariya Station was located away from the city center. In 1912–1926, affiliated companies, including a textile company of the Toyoda group, moved in front of the station, bringing development to Kariya as an industrial city.",
+   "quotes": [
+    "開業当時は中心市街地から離れた場所に立地していたが、大正時代には豊田紡織 が駅付近に工場を設けたのを皮切りに系列企業の駅前進出が進み、刈谷駅の利用者増加および刈谷市の工業都市としての発展をもたらした。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "愛知県刈谷市にある刈谷駅には、JR東海の東海道本線と名鉄の三河線が乗り入れる。現在では名実ともに刈谷市の中心地となっており、駅周辺の開発も進んでいる。",
+   "en": "Kariya Station in Kariya, Aichi Prefecture, is served by the Tōkaidō Main Line of JR Central and a private railway line. It is now the center of Kariya City in both name and fact, and development around the station is progressing.",
+   "quotes": [
+    "刈谷駅（かりやえき）は、愛知県刈谷市桜町一丁目および若松町一丁目にある、東海旅客鉄道（JR東海）・名古屋鉄道（名鉄）の駅である。",
+    "刈谷市の玄関口となる駅で、JR東海の東海道本線、名鉄の三河線が乗り入れる。",
+    "現在では名実ともに刈谷市の中心地となっており、駅周辺の開発も進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "刈谷駅",
+    111375045
+   ],
+   [
+    "刈谷市",
+    112200651
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "刈谷市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%88%88%E8%B0%B7%E5%B8%82",
+    "revision": 112200651,
+    "revision_time": "2026-12-18T11:56:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%88%88%E8%B0%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 年表（明治以降）"
+    ],
+    "qid": "Q389515",
+    "chars": 2416
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業から工業都市発展までの刈谷駅",
+     "quotes": [
+      "三河鉄道の開業によって刈谷駅は東西南北に鉄路を伸ばす交通結節点となった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

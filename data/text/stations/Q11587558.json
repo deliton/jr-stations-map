@@ -2,7 +2,7 @@
  "station_id": "Q11587558",
  "name_ja": "砥堀駅",
  "town": "Q209801",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,93 @@
  "kana": {
   "name_ja": "砥堀駅",
   "kana": "とほりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "砥堀駅は兵庫県姫路市にある西日本旅客鉄道播但線の駅である。周辺は田畑が多く見られるが、宅地化が進んでいる。",
+   "en": "Tohori Station is a station on the Bantan Line of JR West in Himeji, Hyōgo Prefecture. The surrounding area has many fields, but residential development is progressing.",
+   "quotes": [
+    "砥堀駅（とほりえき）は、兵庫県姫路市砥堀にある、西日本旅客鉄道（JR西日本）播但線の駅である。",
+    "周辺は田畑が多く見られるが、宅地化が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "砥堀駅",
+    106443310
+   ],
+   [
+    "姫路市",
+    112203850
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姫路市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82",
+    "revision": 112203850,
+    "revision_time": "2026-12-18T16:52:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%AB%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 姫路市の「区」",
+     "歴史 / 行政区域の変遷 / 政令指定都市への移行",
+     "歴史 / 行政区域の変遷 / 本町68番地",
+     "景勝地・旧跡・文化・観光・温泉・娯楽 / その他歴史的建造物",
+     "出身者 / 歴史上の人物"
+    ],
+    "qid": "Q209801",
+    "chars": 4526
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "砥堀村の姫路市への編入",
+     "quotes": [
+      "1933年（昭和8年）4月1日 - 飾磨郡水上村・神崎郡砥堀村を編入。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "砥堀駅の周辺は、1933年に神崎郡砥堀村が姫路市に編入された地域である。",
+     "quotes": [
+      "1933年（昭和8年）4月1日 - 飾磨郡水上村・神崎郡砥堀村を編入。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ラモート合併",
+     "text": "1946年の姫路市と周辺市町村の合併を指す名称である。",
+     "quotes": [
+      "1946年の合併はGHQ指揮下でアメリカ第31軍政部部長のニコラス・D・ラモート中佐が関与したことから「ラモート合併」と称される（後述）。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

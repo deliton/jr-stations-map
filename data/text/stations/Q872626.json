@@ -2,7 +2,7 @@
  "station_id": "Q872626",
  "name_ja": "江別駅",
  "town": "Q496681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -427,5 +427,90 @@
  "kana": {
   "name_ja": "江別駅",
   "kana": "えべつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官営幌内鉄道の駅として開業",
+   "en": "Opened as a station on the state-run Horonai Railway",
+   "quotes": [
+    "11月13日：官営幌内鉄道の駅として開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1878年に屯田兵の入地が始まり江別村が誕生した。1882年に江別駅ができると、駅までの通りに農産物や木材、生活物資が集まった。",
+   "en": "In 1878, farmer-soldier settlers began to arrive and Ebetsu Village was founded. In 1882, when Ebetsu Station opened, farm produce, timber and daily goods gathered along the road to the station.",
+   "quotes": [
+    "1878年（明治11年）から江別太（石狩川と千歳川の合流点。現在の緑町・王子周辺）において屯田兵の入地が始まり、同年に江別村が誕生した。",
+    "1882年（明治15年）に官営幌内鉄道が開通して江別駅ができると、江別港（現在の新江別橋周辺）から江別駅までの通りには石狩川上流から船で運ばれてきた農産物や木材、小樽や札幌から鉄道で運ばれてきた生活物資が集まった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "江別駅は北海道江別市萩ケ岡にある函館本線の駅である。江別市立病院や飛鳥山公園などへの最寄駅になっている。",
+   "en": "Ebetsu Station is a station on the Hakodate Main Line in Ebetsu, Hokkaido. It is the nearest station to the municipal hospital and a park.",
+   "quotes": [
+    "北海道江別市萩ケ岡にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "江別市立病院、飛鳥山公園、江別市郷土資料館、王子エフテックス江別工場などへの最寄駅になっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "江別太",
+    "reading": null,
+    "term_en": "",
+    "ja": "江別太は石狩川と千歳川の合流点で、現在の緑町・王子周辺にあたる。",
+    "en": "This place was where the Ishikari River met the Chitose River, in the area around present-day Ōji.",
+    "quotes": [
+     "江別太（石狩川と千歳川の合流点。現在の緑町・王子周辺）"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1973,
+   "quote": "1973年（昭和48年）6月：駅舎改築。RC造平屋となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江別駅",
+    111354010
+   ],
+   [
+    "江別市",
+    112163987
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江別市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%88%A5%E5%B8%82",
+    "revision": 112163987,
+    "revision_time": "2026-12-15T16:01:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E5%88%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～近世",
+     "歴史 / 明治期",
+     "歴史 / 歴史"
+    ],
+    "qid": "Q496681",
+    "chars": 4054
+   }
+  ],
+  "dropped": []
  }
 }

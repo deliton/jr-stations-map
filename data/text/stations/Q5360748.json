@@ -2,7 +2,7 @@
  "station_id": "Q5360748",
  "name_ja": "有年駅",
  "town": "Q424813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,5 +292,109 @@
  "kana": {
   "name_ja": "有年駅",
   "kana": "うねえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市北部の有年地区の歴史",
+   "en": "History of the Une District in the North of the City",
+   "quotes": [
+    "市北部の有年地区を中心に集落の増加がみられ"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "有年地区は縄文時代後期以降に集落が増え、弥生時代中期には大規模な集落が出現する。飛鳥時代から平安時代にかけても遺跡が集中している。",
+   "en": "The Une district sees settlements increase from the late Jomon period onward, and large settlements appear in the middle Yayoi period. Remains are also concentrated from the Asuka period through the Heian period.",
+   "quotes": [
+    "縄文時代後期以降には市北部の有年地区を中心に集落の増加がみられ、弥生時代中期に入ると大規模な集落（東有年・沖田遺跡、有年原・田中遺跡）が出現する。",
+    "飛鳥時代から平安時代にかけても市北部の有年地区に遺跡が集中している。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "有年駅は兵庫県赤穂市有年横尾にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅舎は橋上駅舎で、無人駅である。",
+   "en": null,
+   "quotes": [
+    "有年駅（うねえき）は、兵庫県赤穂市有年横尾にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "2017年（平成29年）10月1日：橋上駅舎全面使用開始。無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "旧赤穂郡",
+    "reading": null,
+    "term_en": "Former district",
+    "ja": "旧赤穂郡は現在の赤穂市・相生市・上郡町域である。",
+    "en": "The former district covers the present-day areas of Akō-shi, Aioi and Kamigori.",
+    "quotes": [
+     "旧赤穂郡（現在の赤穂市・相生市・上郡町域）は古代の令制国における播磨国に属したことが平城宮・京跡出土木簡から判明している。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2017,
+   "quote": "橋上駅舎全面使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有年駅",
+    111689570
+   ],
+   [
+    "赤穂市",
+    112203893
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "赤穂市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%B8%82",
+    "revision": 112203893,
+    "revision_time": "2026-12-18T16:57:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B5%A4%E7%A9%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治年間",
+     "歴史 / 昭和年間",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q424813",
+    "chars": 1831
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "坂内地区",
+     "text": "坂内地区は赤穂・坂越・高雄の3町村を指す。",
+     "quotes": [
+      "1946年（昭和21年）1月23日付の「坂内」地区（赤穂・坂越・高雄）3町村長連名による申し合わせでは、3町村の合併により市制施行後、有年村・福河村に合併を働きかけることが記されていて、この時点ですでに現在の赤穂市域とほぼ同じ構想であったことがわかる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Une Station is a station on the San'yō Main Line operated by JR West, located in Akō-shi, Hyōgo Prefecture. The station building is an elevated station building spanning the tracks, and the station is unstaffed."
+   }
+  ]
  }
 }

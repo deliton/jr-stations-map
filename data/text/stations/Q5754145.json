@@ -2,7 +2,7 @@
  "station_id": "Q5754145",
  "name_ja": "東浦駅",
  "town": "Q677745",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,5 +310,114 @@
  "kana": {
   "name_ja": "東浦駅",
   "kana": "ひがしうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "尾張生路駅と藤江駅の統廃合で生まれた東浦駅",
+   "en": "Higashiura Station formed from two merged stations",
+   "quotes": [
+    "尾張生路駅と藤江駅も対象となり、両駅は統廃合されて東浦駅が新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東浦駅の付近には、武豊線の気動車運転開始を契機に開業した尾張生路駅と藤江駅が存在した。藤江駅の開設を求める請願活動は1911年（明治44年）から行われていた。",
+   "en": "Near Higashiura Station, there were two stations that opened when diesel railcar service began on the Taketoyo Line: one former station and another. Petition campaigns calling for the opening of the second station had been held since 1911 (Meiji 44).",
+   "quotes": [
+    "東浦駅が開業する前、付近には尾張生路駅（大府起点6.0km）と藤江駅（大府起点7.2km）が存在した。",
+    "どちらも武豊線の気動車運転開始を契機に開業した駅で、尾張生路駅は1933年（昭和8年）に、藤江駅は翌1934年（昭和9年）に開設された。",
+    "このうち藤江駅は、駅開設を求める請願活動が1911年（明治44年）から行われている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東浦駅は愛知県知多郡東浦町にある駅で、JR東海の武豊線と衣浦臨海鉄道の碧南線が乗り入れる。",
+   "en": "Higashiura Station is a station in Higashiura, Aichi Prefecture, where the Taketoyo Line of JR Central and a line run by another railway company run through.",
+   "quotes": [
+    "東浦駅（ひがしうらえき）は、愛知県知多郡東浦町大字藤江字柳牛（やぎゅう）にある、東海旅客鉄道（JR東海）・衣浦臨海鉄道の駅である。",
+    "JR東海の武豊線と、衣浦臨海鉄道の碧南線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "第一種鉄道事業者",
+    "reading": null,
+    "term_en": "first-type railway operator",
+    "ja": "施設を有する鉄道事業者のことである。",
+    "en": "A railway operator that owns the facilities it runs on.",
+    "quotes": [
+     "武豊線はJR東海が施設を有する第一種鉄道事業者で、日本貨物鉄道（JR貨物）がそれを借用して貨物列車を運行する第二種鉄道事業者になっているが、駅自体はJR貨物には属さない。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "第二種鉄道事業者",
+    "reading": null,
+    "term_en": "second-type railway operator",
+    "ja": "施設を借りて貨物列車を運行する鉄道事業者のことである。",
+    "en": "A railway operator that runs freight trains on facilities it rents.",
+    "quotes": [
+     "武豊線はJR東海が施設を有する第一種鉄道事業者で、日本貨物鉄道（JR貨物）がそれを借用して貨物列車を運行する第二種鉄道事業者になっているが、駅自体はJR貨物には属さない。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東浦駅",
+    111984809
+   ],
+   [
+    "東浦町",
+    112201100
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%A6%E7%94%BA",
+    "revision": 112201100,
+    "revision_time": "2026-12-18T12:34:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 年表",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q677745",
+    "chars": 3266
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "貨物線",
+     "text": "貨物列車専用の鉄道路線のことである。",
+     "quotes": [
+      "武豊線は愛知県内の大府駅と武豊駅を結び、当駅を起点とする貨物列車専用の貨物線である碧南線が碧南市内の碧南市駅まで伸びている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

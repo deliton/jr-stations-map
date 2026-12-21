@@ -2,7 +2,7 @@
  "station_id": "Q4812260",
  "name_ja": "吾桑駅",
  "town": "Q751154",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,5 +152,97 @@
  "kana": {
   "name_ja": "吾桑駅",
   "kana": "あそうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "吾桑村から続く駅の歴史",
+   "en": "History of the station from Asō Village",
+   "quotes": [
+    "当駅の所在地「吾井郷」と、温泉のある「桑田山」を合成した開業当時の村名「吾桑村」に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "吾桑駅は1924年に開業した。駅名は開業当時の村名である吾桑村に由来する。",
+   "en": "Asō Station opened in 1924. Its name comes from Asō Village, the village name at the time it opened.",
+   "quotes": [
+    "1924年（大正13年）3月30日：開業。",
+    "当駅の所在地「吾井郷」と、温泉のある「桑田山」を合成した開業当時の村名「吾桑村」に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "吾桑駅は高知県須崎市吾井郷にあり、JR四国土讃線の駅である。駅番号はK16である。",
+   "en": null,
+   "quotes": [
+    "吾桑駅（あそうえき）は、高知県須崎市吾井郷（あいごう）にある四国旅客鉄道（JR四国）土讃線の駅。駅番号はK16。標高25.8 m。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吾桑駅",
+    110693108
+   ],
+   [
+    "須崎市",
+    112233795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E5%B4%8E%E5%B8%82",
+    "revision": 112233795,
+    "revision_time": "2026-12-21T04:43:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q751154",
+    "chars": 210
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅は、駅の業務を委託して運営する駅の形態である。",
+     "quotes": [
+      "1970年（昭和45年）10月1日：無人駅化（簡易委託駅化）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "吾井郷",
+     "en": "Aigō"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Asō Station is in Aigō, Susaki, Kōchi Prefecture, and is a station on the JR Shikoku Dosan Line. Its station number is K16."
+   }
+  ]
  }
 }

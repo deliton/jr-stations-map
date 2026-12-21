@@ -2,7 +2,7 @@
  "station_id": "Q1136709",
  "name_ja": "徳山駅",
  "town": "Q643929",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -402,5 +402,110 @@
  "kana": {
   "name_ja": "徳山駅",
   "kana": "とくやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の終着駅として開業",
+   "en": "Opened as the terminus of a former private railway",
+   "quotes": [
+    "1897年（明治30年）9月25日：山陽鉄道が広島駅から延伸し、その終着として開業。旅客・貨物の取扱を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "山口県周南市にある、西日本旅客鉄道（JR西日本）山陽本線・山陽新幹線の駅である。在来線の新駅舎は橋上駅であり、2014年9月6日から利用が始まった。",
+   "en": "Located in Shūnan-shi, Yamaguchi Prefecture, this is a station on the San’yō Main Line and San'yō Shinkansen operated by JR West. The new elevated station building on the conventional lines has been in use since 6 September 2014.",
+   "quotes": [
+    "山口県周南市御幸通二丁目にある、西日本旅客鉄道（JR西日本）山陽本線・山陽新幹線の駅。",
+    "2014年（平成26年）9月6日：在来線の新駅舎（橋上駅）および徳山駅南北自由通路の利用開始。新幹線駅舎に新幹線改札口を設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "周南合併",
+    "reading": null,
+    "term_en": null,
+    "ja": "周南合併は、主に4市4町を指す呼称として浸透した、広域合併の構想の呼び名である。",
+    "en": null,
+    "quotes": [
+     "昭和後期以降、当時の4市4町（徳山市、下松市、光市、新南陽市、熊毛町、鹿野町、大和町、田布施町）において広域合併の議論が高まるにつれ、この合併構想が「周南合併」と呼称されるようになり、主に4市4町を指す呼称として浸透していった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "徳山駅",
+    112207424
+   ],
+   [
+    "周南市",
+    112225324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "周南市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%B8%82",
+    "revision": 112225324,
+    "revision_time": "2026-12-20T10:07:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%A8%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世・近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 周南合併"
+    ],
+    "qid": "Q643929",
+    "chars": 2860
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1897年に山陽鉄道の駅として開業した徳山駅は、周南市（旧徳山市）の中心駅である。1945年の空襲で徳山市街地は焦土と化したが、当駅舎は被害を免れ、1968年の新駅舎着工まで使用された。",
+     "quotes": [
+      "1897年（明治30年）9月25日：山陽鉄道が広島駅から延伸し、その終着として開業。旅客・貨物の取扱を開始。",
+      "周南市（旧徳山市）の中心駅である。",
+      "徳山市街地は焦土と化すが、当駅舎は奇跡的に被害を免れ、1968年（昭和43年）の新駅舎着工まで使用された。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2018,
+     "quote": "2018年（平成30年）2月3日に供用を開始した。"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shūnan merger"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shūnan merger is the name that became widely used for a wide-area merger plan, mainly referring to four cities and four towns."
+   }
+  ]
  }
 }

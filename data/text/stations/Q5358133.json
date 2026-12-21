@@ -2,7 +2,7 @@
  "station_id": "Q5358133",
  "name_ja": "一身田駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -238,5 +238,93 @@
  "kana": {
   "name_ja": "一身田駅",
   "kana": "いしんでんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "真宗高田派総本山専修寺の寺内町・一身田",
+   "en": null,
+   "quotes": [
+    "東側に真宗高田派総本山専修寺の所在する寺内町・一身田（いっしんでん）地区が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の東側には真宗高田派総本山専修寺の所在する寺内町・一身田地区が広がる。当駅は1891年（明治24年）8月21日に関西鉄道津支線の終着駅として開設された。",
+   "en": "East of the station spreads the Isshinden temple-town district, home to the head temple of the Takada branch of Shin Buddhism. The station opened on 21 August 1891 as the terminus of a branch line of the Kansai Railway.",
+   "quotes": [
+    "東側に真宗高田派総本山専修寺の所在する寺内町・一身田（いっしんでん）地区が広がる。",
+    "1891年（明治24年）",
+    "8月21日：関西鉄道津支線亀山駅 - 当駅間開通時に終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "津",
+    "reading": null,
+    "term_en": "Tsu",
+    "ja": "津とは、船舶の碇泊する所、ふなつき、港の意味である。",
+    "en": "Tsu means a place where ships anchor, a landing place, or a harbor.",
+    "quotes": [
+     "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "一身田駅",
+    111939521
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "一身田駅は三重県津市大里窪田町にあり、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+     "quotes": [
+      "一身田駅は、三重県津市大里窪田町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Isshinden Temple Town"
+   }
+  ]
  }
 }

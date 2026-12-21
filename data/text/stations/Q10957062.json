@@ -2,7 +2,7 @@
  "station_id": "Q10957062",
  "name_ja": "野矢駅",
  "town": "Q1184672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,5 +161,87 @@
  "kana": {
   "name_ja": "野矢駅",
   "kana": "のやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "野矢駅は1926年に大湯線の駅として開業した。駅周辺は比較的小さな集落があるのみである。",
+   "en": "Noya Station opened in 1926 as a station on a local line. Only a relatively small settlement lies around the station.",
+   "quotes": [
+    "1926年（大正15年）11月26日：大湯線北由布駅（現・由布院駅） - 当駅間開通に伴い、開業。",
+    "周囲は比較的小さな集落があるのみである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "野矢駅は大分県玖珠郡九重町にあるJR九州久大本線の駅である。標高は543mで、久大本線の駅では最も高い。",
+   "en": "Noya Station is a station on the Kyūdai Main Line of JR Kyushu, located in Kokonoe, Ōita Prefecture. At 543 m above sea level, it is the highest station on the Kyūdai Main Line.",
+   "quotes": [
+    "野矢駅（のやえき）は、大分県玖珠郡九重町大字野上にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "標高は543mあり、久大本線の駅では最も高い（「海抜五四三米」と書かれた標識が構内に設置されている）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野矢駅",
+    110350212
+   ],
+   [
+    "九重町",
+    112228379
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "九重町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%E7%94%BA",
+    "revision": 112228379,
+    "revision_time": "2026-12-20T14:27:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%9D%E9%87%8D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1184672",
+    "chars": 70
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大湯線の開通と野上の集落",
+     "quotes": [
+      "1926年（大正15年）11月26日：大湯線北由布駅（現・由布院駅） - 当駅間開通に伴い、開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "交換設備",
+     "text": "列車同士がすれ違うための設備である。",
+     "quotes": [
+      "1992年（平成4年）7月15日：交換設備を設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

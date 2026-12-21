@@ -2,7 +2,7 @@
  "station_id": "Q3892979",
  "name_ja": "釜石駅",
  "town": "Q329790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -391,5 +391,111 @@
  "kana": {
   "name_ja": "釜石駅",
   "kana": "かまいしえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "鉄の町の玄関口として日本の鉄産業に貢献した駅舎",
+   "en": "Station building that contributed to Japan's steel industry as the gateway to an iron town",
+   "quotes": [
+    "鉄の町の玄関口として、日本の鉄産業の歴史に貢献してきた駅舎"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "釜石は古くは三陸地方の小さな漁村であったが、明治政府により日本初の官営製鉄所が建設され、日本の近代製鉄発祥の地となった。",
+   "en": "Kamaishi was once a small fishing village on the northeastern coast, but the Meiji government built Japan's first government-run ironworks there, making it the birthplace of modern iron-making in Japan.",
+   "quotes": [
+    "古くは三陸地方の小さな漁村であったが、幕末に盛岡藩士の大島高任が日本初の商用高炉（後の世界遺産・橋野高炉跡）を成功させたのを嚆矢として、明治政府により日本初の官営製鉄所が建設され、日本の近代製鉄発祥の地となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "釜石駅は岩手県釜石市にあり、JR東日本の釜石線と三陸鉄道のリアス線が乗り入れている。駅舎は2012年に「鉄のまち」を象徴する駅舎に改装されている。",
+   "en": null,
+   "quotes": [
+    "釜石駅（かまいしえき）は、岩手県釜石市鈴子町にある、東日本旅客鉄道（JR東日本）・三陸鉄道の駅である。",
+    "JR東日本の釜石線、三陸鉄道のリアス線が乗り入れている。",
+    "2012年（平成24年）12月8日：「鉄のまち」を象徴する駅舎に改装。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "釜石艦砲射撃",
+    "reading": null,
+    "term_en": "Kamaishi naval bombardment",
+    "ja": "太平洋戦争末期の2度の艦砲射撃で市街地と製鐵所が壊滅的な被害を受けた出来事である。",
+    "en": "Two naval bombardments at the end of the Pacific War caused devastating damage to the city and the steelworks.",
+    "quotes": [
+     "1945年（昭和20年）7月14日・8月9日 - 太平洋戦争末期に2度の艦砲射撃で市街地、製鐵所が壊滅的な被害を受ける（釜石艦砲射撃）。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "北の鉄人",
+    "reading": null,
+    "term_en": "Iron Men of the North",
+    "ja": "新日鉄釜石ラグビー部が1978年から1984年にかけて日本選手権7連覇を達成した強さから呼ばれた呼び名である。",
+    "en": "A nickname for the Nippon Steel Kamaishi rugby team, earned from its strength in winning the All-Japan Championship seven times in a row from 1978 to 1984.",
+    "quotes": [
+     "新日鉄釜石ラグビー部は、1978年から1984年にかけて日本選手権7連覇を達成し、その強さから「北の鉄人」と呼ばれ、日本ラグビー史に一時代を築いたチームとなった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "釜石駅",
+    111818633
+   ],
+   [
+    "釜石市",
+    112228919
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "釜石市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E5%B8%82",
+    "revision": 112228919,
+    "revision_time": "2026-12-20T15:14:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%9C%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q329790",
+    "chars": 2170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2012,
+     "quote": "2012年（平成24年）12月8日：「鉄のまち」を象徴する駅舎に改装。"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "Kamaishi Station is in Kamaishi, Iwate Prefecture. JR East's Kamaishi Line and a line run by a local railway company both run through it. The station building was remodeled in 2012 to symbolize the Iron Town."
+   }
+  ]
+ },
+ "retranslated": 1
 }

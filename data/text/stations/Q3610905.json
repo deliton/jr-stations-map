@@ -2,7 +2,7 @@
  "station_id": "Q3610905",
  "name_ja": "大多羅駅",
  "town": "Q200078",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,77 @@
  "kana": {
   "name_ja": "大多羅駅",
   "kana": "おおだらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大多羅駅の周辺は、南側が住宅地となっているが田畑もある地域である。北側は芥子山に面しており、寳泉寺・布勢神社・大多羅寄宮跡がこちら側にある。",
+   "en": "The area around Ōdara Station has housing on its south side, along with fields. The north side faces a mountain, and a temple, a shrine and the site of a former shrine are on this side.",
+   "quotes": [
+    "駅南側は住宅地となっているが、田畑もある。駅西側には中学校がある。駅北側は芥子山に面している。寳泉寺・布勢神社・大多羅寄宮跡はこちら側にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大多羅駅は岡山市東区大多羅町にあり、西日本旅客鉄道赤穂線の駅である。駅番号はJR-N05である。",
+   "en": "Ōdara Station is in Ōdara Town, Higashi Ward, Okayama City, and is a station on the Akō Line operated by JR West. Its station number is JR-N05.",
+   "quotes": [
+    "大多羅駅（おおだらえき）は、岡山県岡山市東区大多羅町にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。駅番号はJR-N05。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大多羅駅",
+    112114900
+   ],
+   [
+    "岡山市",
+    112224874
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112224874,
+    "revision_time": "2026-12-20T09:30:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から律令時代まで",
+     "歴史 / 戦国時代から天正期",
+     "歴史 / 江戸時代",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 終戦後"
+    ],
+    "qid": "Q200078",
+    "chars": 2644
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの歴史",
+     "quotes": [
+      "大多羅駅（おおだらえき）は、岡山県岡山市東区大多羅町にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

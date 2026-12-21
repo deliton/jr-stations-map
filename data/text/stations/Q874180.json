@@ -230,5 +230,90 @@
  "kana": {
   "name_ja": "納内駅",
   "kana": "おさむないえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1898年の深川駅と納内駅の開業により、駅前を中心に市街地が形成される。",
+   "en": "With the opening of Fukagawa Station and Osamunai Station in 1898, an urban area is formed centered on the station fronts.",
+   "quotes": [
+    "深川駅と納内駅の開業により駅前を中心に市街地が形成される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "納内駅は北海道旅客鉄道（JR北海道）函館本線の駅である。現在は無人駅となっている。",
+   "en": "Osamunai Station is a station on the Hakodate Main Line of JR Hokkaido. It is currently an unstaffed station.",
+   "quotes": [
+    "納内駅（おさむないえき）は、北海道深川市納内町字納内にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "現在は無人駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大正用水",
+    "reading": null,
+    "term_en": "",
+    "ja": "石狩川の水を引く用水路である。",
+    "en": "A canal that draws water from a river in Hokkaido.",
+    "quotes": [
+     "1916年（大正5年）に石狩川の水を引く用水路（大正用水）が完成されてからは各地区に水田が広がった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）11月1日：旧駅舎跡地を深川市が取得し「深川市納内時計台プラザ『ゆうあい』」落成、待合室機能を持たせたため事実上の新駅舎となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "納内駅",
+    109454139
+   ],
+   [
+    "深川市",
+    112164042
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "深川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E5%B7%9D%E5%B8%82",
+    "revision": 112164042,
+    "revision_time": "2026-12-15T16:07:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%B1%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q817268",
+    "chars": 1779
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と駅前市街地の形成",
+     "quotes": [
+      "深川駅と納内駅の開業により駅前を中心に市街地が形成される。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

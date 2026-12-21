@@ -2,7 +2,7 @@
  "station_id": "Q874040",
  "name_ja": "鏡石駅",
  "town": "Q1205431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -191,5 +191,76 @@
  "kana": {
   "name_ja": "鏡石駅",
   "kana": "かがみいしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鏡石駅と鏡石町の歴史",
+   "en": "History of Kagamiishi Station and Kagamiishi",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行に伴い、鏡田村・久来石村・笠石村・成田村が合併し鏡石村が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "鏡石駅の周辺は、1889年に鏡田村・久来石村・笠石村・成田村が合併して鏡石村が発足した地域である。1962年に鏡石村は町制を施行し鏡石町になる。",
+   "en": "The area around Kagamiishi Station is where Kagamiishi Village was formed in 1889 when Narita and other villages merged. In 1962 Kagamiishi Village was granted town status and became Kagamiishi.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行に伴い、鏡田村・久来石村・笠石村・成田村が合併し鏡石村が発足。",
+    "1962年（昭和37年）8月1日 - 鏡石村は町制施行し鏡石町になる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鏡石駅",
+    111396344
+   ],
+   [
+    "鏡石町",
+    112197275
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鏡石町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8F%A1%E7%9F%B3%E7%94%BA",
+    "revision": 112197275,
+    "revision_time": "2026-12-18T07:29:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8F%A1%E7%9F%B3%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205431",
+    "chars": 247
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "鏡石駅は福島県岩瀬郡鏡石町にあり、東日本旅客鉄道（JR東日本）の東北本線の駅である。駅の周辺には岩瀬牧場、鳥見山公園、福島県立岩瀬農業高等学校などがある。",
+     "quotes": [
+      "鏡石駅（かがみいしえき）は、福島県岩瀬郡鏡石町大字笠石字北原にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+      "岩瀬牧場",
+      "鳥見山公園",
+      "福島県立岩瀬農業高等学校"
+     ]
+    }
+   }
+  ]
  }
 }

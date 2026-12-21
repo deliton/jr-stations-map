@@ -2,7 +2,7 @@
  "station_id": "Q4348293",
  "name_ja": "米山駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -251,5 +251,86 @@
  "kana": {
   "name_ja": "米山駅",
   "kana": "よねやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉢崎駅として開業し米山駅に改称",
+   "en": "Opened as Hassaki Station, renamed Yoneyama Station",
+   "quotes": [
+    "1897年（明治30年）5月13日：北越鉄道が鉢崎駅（はっさきえき）として設置、開業。",
+    "1961年（昭和36年）3月20日：駅名を米山駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "米山駅の周辺では、1897年に北越鉄道が鉢崎駅として開業した。1961年に駅名が米山駅に改称された。",
+   "en": "Around Yoneyama Station, a railway company opened Hassaki Station in 1897. In 1961 the station was renamed Yoneyama Station.",
+   "quotes": [
+    "1897年（明治30年）5月13日：北越鉄道が鉢崎駅（はっさきえき）として設置、開業。",
+    "1961年（昭和36年）3月20日：駅名を米山駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "米山駅は新潟県柏崎市米山町にある、JR東日本信越本線の駅である。現駅舎は農協との合築である。",
+   "en": "Yoneyama Station is a JR East station on the Shin'etsu Main Line in Yoneyama, Kashiwazaki, Niigata Prefecture. The current station building is shared with an agricultural cooperative.",
+   "quotes": [
+    "米山駅（よねやまえき）は、新潟県柏崎市米山町にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "10月31日：農協との合築で現駅舎が開業し、開業セレモニーを開催。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "米山駅",
+    111941055
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1986,
+     "quote": "10月31日：農協との合築で現駅舎が開業し、開業セレモニーを開催。"
+    }
+   }
+  ]
  }
 }

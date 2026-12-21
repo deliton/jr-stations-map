@@ -2,7 +2,7 @@
  "station_id": "Q5331862",
  "name_ja": "えびの上江駅",
  "town": "Q374701",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "上江駅の開業からえびの上江駅への改称",
+   "en": null,
+   "quotes": [
+    "1957年（昭和32年）7月5日：上江駅（うわええき）として開業。",
+    "1990年（平成2年）11月1日：えびの上江駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "えびの上江駅があるえびの市は、1966年に飯野町・加久藤町・真幸町が対等合併してえびの町となり、1970年に市制施行した。",
+   "en": "Ebino Uwae Station is in Ebino, which was formed in 1966 when Masaki Town and other towns merged as equals to create Ebino Town, and which gained city status in 1970.",
+   "quotes": [
+    "えびの上江駅（えびのうわええき）は、宮崎県えびの市大字上江にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+    "1966年（昭和41年）11月3日 飯野町・加久藤町・真幸町が対等合併し、えびの町が発足。",
+    "1970年（昭和45年）12月1日 えびの町が市制施行。えびの市となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "えびの上江駅",
+    110419766
+   ],
+   [
+    "えびの市",
+    112228420
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "えびの市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%B3%E3%81%AE%E5%B8%82",
+    "revision": 112228420,
+    "revision_time": "2026-12-20T14:31:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%88%E3%81%B3%E3%81%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q374701",
+    "chars": 507
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "えびの上江駅はえびの市にあり、九州旅客鉄道吉都線の駅である。駅周辺にはえびの市立上江小中学校、上江保育所、えびの上江簡易郵便局がある。",
+     "quotes": [
+      "えびの上江駅（えびのうわええき）は、宮崎県えびの市大字上江にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+      "えびの市立上江小中学校",
+      "上江保育所",
+      "えびの上江簡易郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "上江駅",
+     "en": "Uwaē Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Opening of Uwaē Station and its renaming to Ebino Uwae Station"
+   }
+  ]
+ }
 }

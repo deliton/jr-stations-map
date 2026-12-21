@@ -2,7 +2,7 @@
  "station_id": "Q11663882",
  "name_ja": "鞍手駅",
  "town": "Q629799",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,5 +173,86 @@
  "kana": {
   "name_ja": "鞍手駅",
   "kana": "くらてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "室木線廃止と鞍手駅の開業",
+   "en": "Closure of a Line and Opening of Kurate Station",
+   "quotes": [
+    "室木線の廃止に伴い旧鞍手駅を始めとした町内所在の駅を全て失った鞍手町が、室木線廃止と引替えに当時同町を通りながらも駅が無かった筑豊本線に新駅を設置すべく請願を行い、結果的に室木線廃止の2年後、1987年に当駅が開業した（現在当駅は鞍手町唯一の鉄道駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鞍手町では1908年に室木線が開業し町内に3駅が置かれたが、1985年の室木線廃止で町内から鉄道駅が消えた。",
+   "en": "In 1908, a local line opened in Kurate Town with three stations, but its closure in 1985 removed all railway stations from the town.",
+   "quotes": [
+    "1908年7月1日 - 官営鉄道（後の国鉄）室木線開業。町内に3駅が設置される。",
+    "1985年4月1日 - 室木線廃止。町内から鉄道駅が消滅（のちに旧室木線跡は福岡県道55号宮田遠賀線のバイパス道路に転用）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鞍手駅は福岡県鞍手郡鞍手町にあり、JR九州筑豊本線（福北ゆたか線）の駅である。駅前は民家が数軒ある程度で閑散としている。",
+   "en": "Kurate Station is in Kurate, Fukuoka Prefecture, and is a station on JR Kyushu's Chikuhō Main Line (Fukuhoku Yutaka Line). The area in front of the station has only a few houses and is quiet.",
+   "quotes": [
+    "鞍手駅（くらてえき）は、福岡県鞍手郡鞍手町大字小牧にある、九州旅客鉄道（JR九州）筑豊本線（福北ゆたか線）の駅である。",
+    "駅前は民家が数軒ある程度で閑散としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "転換交付金",
+    "reading": null,
+    "term_en": "conversion subsidy",
+    "ja": "鉄道廃止の際に運輸省（現・国土交通省）から1km当たり3000万円の転換交付金が受けられる。",
+    "en": "When a railway is closed, the Ministry of Transport (now the Ministry of Land, Infrastructure, Transport and Tourism) can provide a conversion subsidy of 30 million yen per 1 km.",
+    "quotes": [
+     "鉄道廃止の際、運輸省（現・国土交通省）から1km当たり3000万円の転換交付金が受けられるが、この駅はその室木線の転換交付金で作られており、その費用はほぼ1km分に相当する約3000万円である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鞍手駅",
+    111761502
+   ],
+   [
+    "鞍手町",
+    112227666
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鞍手町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9E%8D%E6%89%8B%E7%94%BA",
+    "revision": 112227666,
+    "revision_time": "2026-12-20T13:28:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9E%8D%E6%89%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 歴代町長"
+    ],
+    "qid": "Q629799",
+    "chars": 1217
+   }
+  ],
+  "dropped": []
  }
 }

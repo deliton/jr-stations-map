@@ -2,7 +2,7 @@
  "station_id": "Q990680",
  "name_ja": "伊那北駅",
  "town": "Q840888",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -247,5 +247,94 @@
  "kana": {
   "name_ja": "伊那北駅",
   "kana": "いなきたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "伊那北駅の周辺は、1912年に伊那電車軌道の終着駅として開設された場所である。同年5月には延伸されて途中駅となった。",
+   "en": "The area around Ina-Kita Station was opened in 1912 as the terminus of a local electric tramway. In May of the same year it was extended and became an intermediate station.",
+   "quotes": [
+    "1912年（明治45年）",
+    "1月4日：伊那電車軌道（1919年に伊那電気鉄道へ改称）御園停留場（現存せず） - 当駅間延伸時に、終着駅として開設。一般駅。",
+    "5月11日：伊那電車軌道が入舟町停留場（後の入舟停留場、現存せず）まで延伸し、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "伊那北駅は長野県伊那市にあり、東海旅客鉄道（JR東海）飯田線の駅である。1991年に現駅舎に改築され、2013年に無人駅化された。",
+   "en": "Ina-Kita Station is in Ina, Nagano Prefecture, and is a station on the Iida Line of JR Central. It was rebuilt with the current station building in 1991 and became an unstaffed station in 2013.",
+   "quotes": [
+    "伊那北駅（いなきたえき）は、長野県伊那市山寺にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "1991年（平成3年）3月15日：現駅舎に改築。",
+    "2013年（平成25年）4月1日：窓口廃止、無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）3月15日：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那北駅",
+    108824685
+   ],
+   [
+    "伊那市",
+    112198412
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊那市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%82%A3%E5%B8%82",
+    "revision": 112198412,
+    "revision_time": "2026-12-18T08:47:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E9%82%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 現代"
+    ],
+    "qid": "Q840888",
+    "chars": 404
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊那電車軌道の開設と国有化",
+     "quotes": [
+      "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化され、鉄道省（後の日本国有鉄道）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旧・伊那市",
+     "text": "2006年に廃止された旧・伊那市について、資料で解説が行われる。",
+     "quotes": [
+      "ここでは2006年に廃止された旧・伊那市についても解説する。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

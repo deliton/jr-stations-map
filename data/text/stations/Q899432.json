@@ -2,7 +2,7 @@
  "station_id": "Q899432",
  "name_ja": "新鹿駅",
  "town": "Q819672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -133,5 +133,108 @@
  "kana": {
   "name_ja": "新鹿駅",
   "kana": "あたしかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄紀勢西線の終着駅として開設",
+   "en": "Opened as the terminus of the former JNR line",
+   "quotes": [
+    "1956年（昭和31年）4月1日：国鉄紀勢西線（現・紀勢本線）の終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新鹿駅は、三重県熊野市新鹿町にある紀勢本線の駅である。1956年に国鉄紀勢西線の終着駅として開設された。",
+   "en": "Atashika Station is a station on the Kisei Main Line in Kumano, Mie Prefecture. It opened in 1956 as the terminus of the former JNR line.",
+   "quotes": [
+    "新鹿駅（あたしかえき）は、三重県熊野市新鹿町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "1956年（昭和31年）4月1日：国鉄紀勢西線（現・紀勢本線）の終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新鹿駅は、三重県熊野市にある東海旅客鉄道（JR東海）紀勢本線の駅である。1983年に荷物扱いが廃止され、無人駅となっている。",
+   "en": "Atashika Station is a station on the Kisei Main Line in Kumano, Mie Prefecture, operated by JR Central. Parcel handling was discontinued in 1983, and it became an unstaffed station.",
+   "quotes": [
+    "新鹿駅（あたしかえき）は、三重県熊野市新鹿町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "1983年（昭和58年）12月21日：荷物扱い廃止、無人駅化。ただし、1992年頃までは管理駅から職員が派遣され、乗車券販売を行っていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Unstaffed station conversion",
+    "ja": "無人駅化は、1983年12月21日に荷物扱いが廃止され、駅に職員がいなくなったことである。",
+    "en": "Unstaffed station conversion was when parcel handling was discontinued on December 21, 1983 and no staff remained at the station.",
+    "quotes": [
+     "1983年（昭和58年）12月21日：荷物扱い廃止、無人駅化。ただし、1992年頃までは管理駅から職員が派遣され、乗車券販売を行っていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "分割民営化",
+    "reading": null,
+    "term_en": "Division and privatization",
+    "ja": "分割民営化は、1987年に国鉄がJR各社に分けて民営化されたことである。",
+    "en": "Division and privatization was when JNR was split into JR companies and privatized in 1987.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新鹿駅",
+    112109906
+   ],
+   [
+    "熊野市",
+    112224443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%B8%82",
+    "revision": 112224443,
+    "revision_time": "2026-12-20T08:53:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q819672",
+    "chars": 178
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "紀勢西線",
+     "text": "紀勢西線は、1956年に新鹿駅が開設された時点で国鉄が使っていた路線名である。",
+     "quotes": [
+      "1956年（昭和31年）4月1日：国鉄紀勢西線（現・紀勢本線）の終着駅として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

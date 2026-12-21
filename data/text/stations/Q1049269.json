@@ -2,7 +2,7 @@
  "station_id": "Q1049269",
  "name_ja": "赤井川駅",
  "town": "Q1354319",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,5 +279,106 @@
  "kana": {
   "name_ja": "赤井川駅",
   "kana": "あかいがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "縄文時代より続く歴史",
+   "en": "History Dating Back to the Jomon Period",
+   "quotes": [
+    "古代（縄文時代）より人間が暮らし、各地に遺跡が残されている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "森町は古代から人々が暮らした地域である。16世紀には和人も定住し、先住民族アイヌと和人が併存した。",
+   "en": "Mori was home to people from ancient times. In the 16th century, ethnic Japanese also settled there, and the Indigenous Ainu and ethnic Japanese coexisted.",
+   "quotes": [
+    "古代（縄文時代）より人間が暮らし、各地に遺跡が残されている。",
+    "16世紀には本州から移住した和人も定住し集落を形成し、　先住民族アイヌと、和人が併存した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "赤井川駅は森町にあり、北海道旅客鉄道（JR北海道）函館本線の駅である。",
+   "en": "Akaigawa Station is in Mori and is a station on the Hakodate Main Line of JR Hokkaido.",
+   "quotes": [
+    "赤井川駅（あかいがわえき）は、北海道茅部郡森町字赤井川にある北海道旅客鉄道（JR北海道）函館本線（本線）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "蓴菜沼",
+    "reading": null,
+    "term_en": "",
+    "ja": "蓴菜沼は駅から南に約1.5kmにあるカルデラ湖である。",
+    "en": "This caldera lake lies about 1.5 km south of the station.",
+    "quotes": [
+     "蓴菜沼 - 駅から南に約1.5km。カルデラ湖。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1987,
+   "quote": "3月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤井川駅",
+    112123685
+   ],
+   [
+    "森町 (北海道)",
+    112190400
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "森町 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%BA_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112190400,
+    "revision_time": "2026-12-17T17:12:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A3%AE%E7%94%BA+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史 / 森町大火"
+    ],
+    "qid": "Q1354319",
+    "chars": 3464
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

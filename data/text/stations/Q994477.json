@@ -2,7 +2,7 @@
  "station_id": "Q994477",
  "name_ja": "厚木駅",
  "town": "Q734390",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -396,5 +396,88 @@
  "kana": {
   "name_ja": "厚木駅",
   "kana": "あつぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "厚木市ではなく海老名市に所在する駅",
+   "en": "A Station in Ebina, Not Atsugi",
+   "quotes": [
+    "駅名は「厚木」であるが、厚木市ではなく海老名市に所在する（経緯については後述）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当初、神中鉄道と相模鉄道の接続駅は海老名村河原口に置かれ、厚木町へは相模橋を徒歩で渡ることとなった。第二次世界大戦下の1944年6月1日には、相模線厚木駅のプラットホームが現在地に移動し、共同使用駅の形態が成立した。",
+   "en": "At first, the junction station of two railway companies was placed in what was then Ebina Village, and passengers had to walk across a bridge to reach Atsugi Town. During World War II, on June 1, 1944, the platform of the Sagami Line's Atsugi Station moved to its present location, and a shared-use station arrangement was established.",
+   "quotes": [
+    "そこで神中鉄道と相模鉄道（現在のJR相模線）との接続駅を、大山道（矢倉沢往還）の相模橋（現在のあゆみ橋の前身）のたもとの高座郡海老名村河原口（現・海老名市河原口）に設置することにし、厚木町には相模橋を徒歩で渡ることとした。",
+    "第二次世界大戦下、小田急電鉄の大東急への吸収や相模鉄道・神中鉄道の合併を経て、1944年6月1日に戦時買収により国有化された相模線厚木駅のプラットホームを、河原口駅（同日に厚木駅に改称）にあわせて約200メートル南側の現在地に移動し、現在の共同使用駅の形態が成立した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "神奈川県海老名市河原口にある小田急電鉄・JR東日本・相模鉄道の駅である。駅前の商業的な広がりは薄く、飲食店が多少ある程度である。",
+   "en": "This station in Ebina, Kanagawa Prefecture, is operated by Odakyu Electric Railway, JR East and Sagami Railway. The commercial area in front of the station is small, with only a few restaurants.",
+   "quotes": [
+    "厚木駅（あつぎえき）は、神奈川県海老名市河原口一丁目と四丁目にある、小田急電鉄・東日本旅客鉄道（JR東日本）・相模鉄道（相鉄）の駅である。",
+    "厚木市街地からは相模川を隔てて2kmほど離れている上、海老名市の中心市街にもないため駅前の商業的な広がりは薄く、飲食店が多少ある程度。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "厚木駅",
+    111339750
+   ],
+   [
+    "海老名市",
+    112121734
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海老名市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82",
+    "revision": 112121734,
+    "revision_time": "2026-12-12T09:40:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q734390",
+    "chars": 2170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "砂利採取線",
+     "text": "砂利採取線は、駅構内から相模川の川岸にある相模興業の敷地まで砂利輸送用の専用線である。",
+     "quotes": [
+      "駅構内から茅ヶ崎方へ向かい、相模川の川岸にある相模興業の敷地内まで砂利輸送用の専用線があり、その先にはトロリー線もあった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

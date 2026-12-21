@@ -2,7 +2,7 @@
  "town_id": "Q3594047",
  "name_ja": "大崎 (品川区)",
  "name_en": "Ōsaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -55,11 +55,13 @@
  "highlights": [
   {
    "ja": "縄文時代の土器や貝塚などが居木橋遺跡で出土した。",
-   "en": null,
+   "en": "Pottery and shell mounds from the Jomon period were unearthed at the Irukibashi ruins.",
    "quotes": [
     "西品川三丁目付近を含むこれらの地域は居木橋遺跡と呼ばれ、縄文時代の土器や貝塚などが出土している。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "居木橋遺跡の出土品",
+   "title_en": "Artifacts from Iruki Bashi ruins"
   },
   {
    "ja": "室町時代に目黒川に居木橋が架けられた。",
@@ -67,7 +69,9 @@
    "quotes": [
     "室町時代には、品川宿から多摩地域への街道のため、目黒川に居木橋（いるきばし）が架けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "目黒川と居木橋",
+   "title_en": "Meguro River and Iruki Bashi"
   },
   {
    "ja": "大崎という地名が江戸時代に現れたという説が有力であった。",
@@ -75,7 +79,9 @@
    "quotes": [
     "大崎という地名が現れたのは江戸時代という説が有力である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -85,5 +91,14 @@
    "item": "Jōmon-period pottery and shell mounds were unearthed at the Irukibashi site."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "大崎の地名の由来"
+  }
+ ],
+ "retranslated": 1
 }

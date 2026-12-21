@@ -2,7 +2,7 @@
  "station_id": "Q8047946",
  "name_ja": "山下駅",
  "town": "Q1205163",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,5 +304,83 @@
  "kana": {
   "name_ja": "山下駅",
   "kana": "やましたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "停車場開設運動と震災後の内陸移設",
+   "en": "Campaigns for a station and inland relocation after the quake",
+   "quotes": [
+    "早くも翌1898年（明治31年）には地元の有志により停車場開設運動が始められ、以後繰り返し請願が行われた。",
+    "12月3日：東日本大震災からの復興事業として、「山元都市計画都市高速鉄道東日本旅客鉄道株式会社常磐線」(L=12,010メートル) が宮城県により決定され、当駅を含むJR常磐線の区間が内陸移設、および、高架化されることになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "山下村域では1897年の開業時に駅が設けられず、地元で停車場開設運動が繰り返された地域である。運動は戦後に再開され、1949年に駅が開業した。",
+   "en": "In the Yamashita village area, no station was set up when the line opened in 1897, so local residents repeatedly campaigned for a stop. The campaign resumed after the war, and the station opened in 1949.",
+   "quotes": [
+    "当駅は1897年（明治30年）11月10日の中村駅（現在の相馬駅） - 岩沼駅間開業に合わせて隣駅の坂元駅や吉田駅（現・浜吉田駅）などと共に開設される予定であったが、起工に際して日本鉄道と山下村との間に対立が生じたため、開業の時点では山下村域に駅が開設されなかった。",
+    "早くも翌1898年（明治31年）には地元の有志により停車場開設運動が始められ、以後繰り返し請願が行われた。",
+    "この運動は第二次世界大戦により一時中断したものの、終戦後の1946年（昭和21年）に請願が再開され、1948年（昭和23年）6月に着工が決定、11ヶ月ほど後の1949年（昭和24年）5月10日に開業に至った。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山下駅は、宮城県亘理郡山元町にあるJR東日本常磐線の駅である。2016年12月10日に、旧駅舎の西方約1キロメートルの地点に移転した新駅舎で営業を再開した。",
+   "en": "Yamashita Station is a JR East station on the Jōban Line in Yamamoto, Miyagi Prefecture. On December 10, 2016, it resumed operations in a new station building relocated about 1 kilometer west of the former station building.",
+   "quotes": [
+    "山下駅（やましたえき）は、宮城県亘理郡山元町つばめの杜1丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "12月10日：相馬駅 - 浜吉田駅間運行再開。駒ケ嶺駅 - 浜吉田駅間の内陸側移設復旧にともない、旧駅舎の西方約1キロメートルの地点に移転した新駅舎で営業を再開。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山下駅 (宮城県)",
+    111627543
+   ],
+   [
+    "山元町",
+    112191795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山元町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%85%83%E7%94%BA",
+    "revision": 112191795,
+    "revision_time": "2026-12-17T20:33:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%85%83%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205163",
+    "chars": 634
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2016,
+     "quote": "12月10日：相馬駅 - 浜吉田駅間運行再開。駒ケ嶺駅 - 浜吉田駅間の内陸側移設復旧にともない、旧駅舎の西方約1キロメートルの地点に移転した新駅舎で営業を再開。"
+    }
+   }
+  ]
  }
 }

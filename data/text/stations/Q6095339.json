@@ -2,7 +2,7 @@
  "station_id": "Q6095339",
  "name_ja": "伊東駅",
  "town": "Q721163",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -314,5 +314,86 @@
  "kana": {
   "name_ja": "伊東駅",
   "kana": "いとうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "伊東駅は東日本旅客鉄道、日本貨物鉄道、伊豆急行の駅である。JR東日本の駅では最も南に位置し、伊東市街の北端にあって、観光客の利用が主である。",
+   "en": "Itō Station is served by JR East, the Japan Freight Railway Company and a private railway company. It is the southernmost station on the JR East network, sits at the northern edge of Ito city centre, and is mainly used by sightseers.",
+   "quotes": [
+    "伊東駅（いとうえき）は、静岡県伊東市湯川三丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・伊豆急行の駅である。",
+    "JR東日本の駅では最も南に位置する。伊東市街の北端にあり、伊東温泉にも近く、観光客の利用が主であるが、朝夕には通勤通学客の姿も目立つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月：駅舎改修工事終了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊東駅",
+    111840427
+   ],
+   [
+    "伊東市",
+    112200392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊東市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E6%9D%B1%E5%B8%82",
+    "revision": 112200392,
+    "revision_time": "2026-12-18T11:36:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E6%9D%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 飛鳥時代から平安時代まで",
+     "歴史 / 鎌倉時代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 近代",
+     "歴史 / 沿革",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q721163",
+    "chars": 3617
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と伊東温泉の発展",
+     "quotes": [
+      "1938年（昭和13年）12月15日：鉄道省の伊東線が網代駅から開通、その終着駅として当駅が開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊東駅の周りは、1938年に伊東線が開通したことで鉄道の拠点となった。1961年には伊豆急行線が開通し、伊東市は観光地としての性格を強めた。",
+     "quotes": [
+      "1938年（昭和13年）12月15日：鉄道省の伊東線が網代駅から開通、その終着駅として当駅が開業。",
+      "1961年（昭和36年）12月10日：伊豆急行の伊豆急行線が伊豆急下田駅まで開通。"
+     ]
+    }
+   }
+  ]
  }
 }

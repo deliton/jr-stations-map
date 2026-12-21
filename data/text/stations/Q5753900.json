@@ -2,7 +2,7 @@
  "station_id": "Q5753900",
  "name_ja": "東山梨駅",
  "town": "Q840610",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -141,5 +141,90 @@
  "kana": {
   "name_ja": "東山梨駅",
   "kana": "ひがしやまなしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元からの要望により建設された請願駅",
+   "en": "Station built at local residents' request",
+   "quotes": [
+    "地元からの要望により建設された請願駅で、建設費370万円全額を地元が負担した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある山梨市は、甲州街道の栗原宿を中心に交通の要衝地となる。また、1903年（明治36年）に中央線日下部駅（山梨市駅）が開業した。",
+   "en": "The city of Yamanashi, where the station is located, is a major transport hub centered on a post town on an old highway. Also, in 1903 a station on the Chūō line, now Yamanashishi Station, opened.",
+   "quotes": [
+    "甲州街道や青梅街道、秩父往還などの諸街道が整備され、市域では甲州街道の栗原宿を中心に交通の要衝地となる。",
+    "1903年（明治36年）には中央線日下部駅（山梨市駅）が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東山梨駅は山梨市にあり、東日本旅客鉄道（JR東日本）中央本線の駅である。駅周辺の山梨県営東山梨団地では近年駅利用者が増えている。",
+   "en": "Higashi-Yamanashi Station is in Yamanashi and is a station on the Chūō Main Line operated by JR East. In recent years, the number of station users has been increasing at the prefectural Higashi-Yamanashi housing complex near the station.",
+   "quotes": [
+    "東山梨駅（ひがしやまなしえき）は、山梨県山梨市上之割にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "山梨県営東山梨団地 - 近年は駅利用者が増えている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "九筋二領",
+    "reading": null,
+    "term_en": "Nine Lines and Two Territories",
+    "ja": "九筋二領は、甲斐の支配において江戸時代まで引き継がれる行政区分である。",
+    "en": "Nine Lines and Two Territories was an administrative division used in the governance of the former province, carried over into the Edo period.",
+    "quotes": [
+     "甲斐の支配において江戸時代まで引き継がれる九筋二領の行政区分が敷かれ"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東山梨駅",
+    105170971
+   ],
+   [
+    "山梨市",
+    112163770
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山梨市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%A2%A8%E5%B8%82",
+    "revision": 112163770,
+    "revision_time": "2026-12-15T15:35:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E6%A2%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q840610",
+    "chars": 2835
+   }
+  ],
+  "dropped": []
  }
 }

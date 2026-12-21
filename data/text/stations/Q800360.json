@@ -2,7 +2,7 @@
  "station_id": "Q800360",
  "name_ja": "上尾駅",
  "town": "Q163888",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -413,5 +413,115 @@
  "kana": {
   "name_ja": "上尾駅",
   "kana": "あげおえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中山道の宿場町から鉄道の駅へ",
+   "en": "From an old highway post town to a railway station",
+   "quotes": [
+    "上尾は中山道の宿場町であったが、沿道の他の宿場と比べると小さかった。",
+    "1883年（明治16年）に、日本で3番目の鉄道である日本鉄道（現・高崎線）の開業とともに上尾駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "上尾は中山道の宿場町であったが、沿道の他の宿場と比べると小さかった。1883年（明治16年）に、日本で3番目の鉄道である日本鉄道（現・高崎線）の開業とともに上尾駅が開業した。",
+   "en": "Ageo was a post town on the old highway, but it was small compared with other post towns along the road. In 1883, the opening of Japan's third railway, the former Takasaki Line, brought Ageo Station into service.",
+   "quotes": [
+    "上尾は中山道の宿場町であったが、沿道の他の宿場と比べると小さかった。",
+    "1883年（明治16年）に、日本で3番目の鉄道である日本鉄道（現・高崎線）の開業とともに上尾駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "上尾駅は埼玉県上尾市にある、東日本旅客鉄道（JR東日本）高崎線の駅である。駅の北側を通る路線はなく、2021年（令和3年）3月13日からは、すべての快速列車の停車駅となる。",
+   "en": "Ageo Station is a station on the Takasaki Line of JR East in Ageo, Saitama Prefecture. No line runs past the north side of the station, and from March 13, 2021, it becomes a stop for all rapid trains.",
+   "quotes": [
+    "上尾駅（あげおえき）は、埼玉県上尾市柏座一丁目にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "2021年（令和3年）3月13日：当駅通過の通勤快速廃止に伴い、すべての快速列車の停車駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "上尾事件",
+    "reading": null,
+    "term_en": "Ageo Incident",
+    "ja": "日本国有鉄道の労働組合による遵法闘争に怒った乗客が、駅舎や電車を破壊した騒動である。",
+    "en": "A disturbance in which passengers, angered by a work-to-rule action by the JNR labor union, destroyed the station building and trains.",
+    "quotes": [
+     "1973年（昭和48年）には日本国有鉄道（国鉄）の労働組合による遵法闘争に怒った乗客が暴動を起こし、駅舎や電車を破壊するという騒動が起きている（上尾事件）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1969,
+   "quote": "1969年（昭和44年）12月8日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上尾駅",
+    112197794
+   ],
+   [
+    "上尾市",
+    111603510
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上尾市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%B0%BE%E5%B8%82",
+    "revision": 111603510,
+    "revision_time": "2026-11-01T13:22:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E5%B0%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略史"
+    ],
+    "qid": "Q163888",
+    "chars": 6017
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "通勤快速",
+     "text": "夕ラッシュ時に停車駅を減らした快速「タウン」が、後に名称を変えた快速列車である。",
+     "quotes": [
+      "国鉄分割民営化により、夕ラッシュ時に停車駅を減らした快速「タウン」（後に通勤快速）の運転が開始されたが、当駅は通過となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "日本国有鉄道の略称である。",
+     "quotes": [
+      "1973年（昭和48年）には日本国有鉄道（国鉄）の労働組合による遵法闘争に怒った乗客が暴動を起こし、駅舎や電車を破壊するという騒動が起きている（上尾事件）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

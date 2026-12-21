@@ -2,7 +2,7 @@
  "station_id": "Q7862746",
  "name_ja": "洞爺駅",
  "town": "Q1022930",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -356,5 +356,110 @@
  "kana": {
   "name_ja": "洞爺駅",
   "kana": "とうやえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "虻田駅の開業から洞爺駅への改称まで",
+   "en": "From Abuta Station to Tōya Station",
+   "quotes": [
+    "1928年（昭和3年）9月10日：国有鉄道長輪線の静狩駅 - 伊達紋別駅間開通に伴い、虻田駅（あぶたえき）として開業。一般駅。",
+    "1962年（昭和37年）11月1日：洞爺駅（とうやえき）と改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は1928年に虻田駅として開業した。駅の周りは洞爺湖町（旧虻田町）の中心市街地であり、洞爺湖周辺観光の最寄駅でもある。",
+   "en": "The station opened in 1928 as Abuta Station. Around the station is the central commercial district of Tōyako-chō (formerly a neighboring town), and it is also the nearest station for sightseeing around Lake Tōya.",
+   "quotes": [
+    "1928年（昭和3年）9月10日：国有鉄道長輪線の静狩駅 - 伊達紋別駅間開通に伴い、虻田駅（あぶたえき）として開業。一般駅。",
+    "洞爺湖町（旧虻田町）の中心市街地に位置する。",
+    "また、洞爺湖周辺観光の最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "洞爺駅は洞爺湖町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。特急「北斗」（2号を除く）が停車する。現在の駅舎は2006年に改築され、地域交流センターが併設されている。",
+   "en": "Tōya Station is a station on the Muroran Main Line operated by JR Hokkaido in Tōyako-chō. Limited express trains, except train No. 2, stop here. The current station building was rebuilt in 2006 and has a community exchange center attached.",
+   "quotes": [
+    "洞爺駅（とうやえき）は、北海道虻田郡洞爺湖町旭町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+    "函館駅 - 札幌駅間運転の特急「北斗」（2号を除く）が停車する。",
+    "2006年（平成18年）2月：駅舎改築し、地域交流センター併設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "洞爺",
+    "reading": null,
+    "term_en": "Tōya",
+    "ja": "洞爺の名はアイヌ語の「トー」（湖）と「ヤ」（岸）に由来する。",
+    "en": null,
+    "quotes": [
+     "「洞爺」の名はアイヌ語の「トー」（湖）と「ヤ」（岸）に由来する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）2月：駅舎改築し、地域交流センター併設。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "洞爺駅",
+    111901009
+   ],
+   [
+    "洞爺湖町",
+    112191339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "洞爺湖町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA",
+    "revision": 112191339,
+    "revision_time": "2026-12-17T19:34:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%9E%E7%88%BA%E6%B9%96%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1022930",
+    "chars": 1360
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "虻田",
+     "text": "旧駅名の虻田は、当駅の所在している地名に由来する。",
+     "quotes": [
+      "旧駅名（虻田駅）の「虻田」は当駅の所在している地名より。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The name Tōya comes from the Ainu words \"tō\" (lake) and \"ya\" (shore)."
+   }
+  ]
+ },
+ "retranslated": 1
 }

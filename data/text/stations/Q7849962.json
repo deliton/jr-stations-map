@@ -2,7 +2,7 @@
  "station_id": "Q7849962",
  "name_ja": "津軽新城駅",
  "town": "Q146790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,87 @@
  "kana": {
   "name_ja": "津軽新城駅",
   "kana": "つがるしんじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新城駅として開業し津軽新城駅に改称",
+   "en": "Opened as Shinshiro Station, renamed Tsugaru-Shinjō Station",
+   "quotes": [
+    "1894年（明治27年）12月1日：官設鉄道（国鉄）の駅が新城駅（しんじょうえき）として東津軽郡新城村に開業。",
+    "1915年（大正4年）9月11日：津軽新城駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "津軽新城駅は青森市西部の新城に所在し、2022年12月下旬に新駅舎が開業している。2020年3月14日のダイヤ改正により終日無人駅となった。",
+   "en": "Tsugaru-Shinjō Station is located in Shinshiro in western Aomori, and a new station building opened in late December 2022. Following the timetable revision of March 14, 2020, it became an unstaffed station all day.",
+   "quotes": [
+    "青森市西部のベッドタウンである新城に所在する。",
+    "2022年（令和4年）12月下旬：新駅舎が開業。",
+    "2020年（令和2年）3月14日のダイヤ改正によりみどりの窓口が営業を終了し、終日無人駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津軽新城駅",
+    111942631
+   ],
+   [
+    "青森市",
+    112191527
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青森市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E5%B8%82",
+    "revision": 112191527,
+    "revision_time": "2026-12-17T19:57:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A3%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前近代",
+     "歴史 / 近現代",
+     "歴史 / 沿革",
+     "観光 / 歴史・遺跡・社寺・記念碑"
+    ],
+    "qid": "Q146790",
+    "chars": 5907
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は明治期に東津軽郡新城村に属していた。1955年に新城村が青森市に編入された。",
+     "quotes": [
+      "1894年（明治27年）12月1日：官設鉄道（国鉄）の駅が新城駅（しんじょうえき）として東津軽郡新城村に開業。",
+      "1955年（昭和30年）3月1日 - 新城村、奥内村、原別村を編入する。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2022,
+     "quote": "2022年（令和4年）12月下旬：新駅舎が開業。"
+    }
+   }
+  ]
  }
 }

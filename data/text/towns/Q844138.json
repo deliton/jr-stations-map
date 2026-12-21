@@ -2,7 +2,7 @@
  "town_id": "Q844138",
  "name_ja": "龍ケ崎市",
  "name_en": "Ryūgasaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -76,7 +76,9 @@
    "quotes": [
     "805年に常陸国府に向かう東海道の経路が変更され布佐付近から北上し龍ケ崎付近を通った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東海道の経路変更",
+   "title_en": "Tokaido route change"
   },
   {
    "ja": "豪商小野瀬家の店舗兼住宅が国の登録有形文化財に登録されて保存された。",
@@ -84,7 +86,9 @@
    "quotes": [
     "当時の豪商「小野瀬家」の店舗兼住宅が残されており、国の登録有形文化財に登録されて保存されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "小野瀬家の文化財登録",
+   "title_en": "Ono-se family cultural property registration"
   },
   {
    "ja": "旧水戸街道の若柴宿は、度重なる火災によって建物が失われた。",
@@ -92,7 +96,9 @@
    "quotes": [
     "若柴宿は、南東端の八坂神社、北西端の金竜寺に挟まれ、両端にクランクを持つ古い宿場町の立地をよく残す街並みとなっている（ただし建物は、度重なる火災によって失われた）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "水戸街道の制定により、龍ケ崎は正式な街道筋から外れた。",
@@ -100,9 +106,19 @@
    "quotes": [
     "江戸幕府によって水戸街道が制定された際に、水戸街道は龍ヶ崎より西の取手宿・藤代宿・若柴宿・牛久宿を抜けるルートになり、龍ヶ崎は正式な街道筋からは外れた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "水戸街道と龍ケ崎",
+   "title_en": "Mito Highway and Ryugasaki"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "若柴宿の火災被害"
+  }
+ ]
 }

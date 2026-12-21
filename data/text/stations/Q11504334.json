@@ -2,7 +2,7 @@
  "station_id": "Q11504334",
  "name_ja": "新鶴見信号場",
  "town": "Q1153579",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -153,5 +153,108 @@
  "kana": {
   "name_ja": "新鶴見信号場",
   "kana": "しんつるみしんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "新鶴見操車場から信号場への変更",
+   "en": "Marshalling Yard Becomes Signal Station",
+   "quotes": [
+    "1984年（昭和59年）2月のヤード集結形貨物輸送の終結に伴い一部機能を残して、操車場から信号場に変更されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りでは1929年に新鶴見操車場が建設され、幸区の区域が分断された。新鶴見操車場は日本三大操車場のひとつであった。",
+   "en": "Around the station, a marshalling yard was built in 1929, dividing the area of Saiwai-ku. The marshalling yard was one of Japan's three major marshalling yards.",
+   "quotes": [
+    "1929年 新鶴見操車場が建設され、区域が分断（跨線橋を建設）",
+    "前身は、日本三大操車場のひとつであった新鶴見操車場であり、1984年（昭和59年）2月のヤード集結形貨物輸送の終結に伴い一部機能を残して、操車場から信号場に変更されている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新鶴見信号場は、神奈川県川崎市幸区鹿島田・小倉にある、東日本旅客鉄道（JR東日本）の信号場である。構内には上下本線2本と着発線が1番線から11番線まで存在する。",
+   "en": "Shin-Tsurumi Yard is a signal station of JR East in Kashimada and Kokura, Saiwai-ku, Kawasaki City, Kanagawa Prefecture. The yard has two main lines, up and down, and arrival-departure tracks numbered 1 to 11.",
+   "quotes": [
+    "新鶴見信号場（しんつるみしんごうじょう）は、神奈川県川崎市幸区鹿島田・小倉にある、東日本旅客鉄道（JR東日本）の信号場である。",
+    "構内には上下本線2本と着発線が1番線から11番線まで存在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "割畑",
+    "reading": "わりはた",
+    "term_en": "Warihata",
+    "ja": "割畑は、新鶴見信号場構内の鶴見寄りにある東海道貨物線と南武線（尻手短絡線）の合流点にある地点である。",
+    "en": "Warihata is the point within the yard, on the Tsurumi side, where the freight line joins the Nambu Line and its short-cut line.",
+    "quotes": [
+     "構内の鶴見寄りにある東海道貨物線と南武線（尻手短絡線）の合流点には、同じ新鶴見信号場構内でも割畑（わりはた）と呼ばれる地点が存在しており、品鶴旅客線新川崎駅 - 鶴見駅間に位置するが、この地点が当信号場の正式地点である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "新鶴見機関区",
+    "reading": null,
+    "term_en": "Locomotive depot",
+    "ja": "新鶴見機関区は、乗務員と車両が所属する機関区であり、構内の新川崎駅に隣接する場所に併設されている。",
+    "en": "A locomotive depot is where crews and rolling stock are based. This one is built alongside Shin-Kawasaki Station within the yard.",
+    "quotes": [
+     "構内の新川崎駅に隣接する場所には乗務員と車両が所属する新鶴見機関区が併設されているため、乗務員交代もしくは機関車の付け替え（機関車交換）を行う列車を中心に運転停車を行い、1、2分程度の運転停車や通過する列車は本線に、機関車交換や折り返しなどで数十分停車する列車は着発線に入線する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "機関車交換",
+    "reading": null,
+    "term_en": "Locomotive change",
+    "ja": "機関車交換は、機関車の付け替えを指す。",
+    "en": "Locomotive change means swapping the locomotive attached to a train for another one.",
+    "quotes": [
+     "乗務員交代もしくは機関車の付け替え（機関車交換）を行う列車を中心に運転停車を行い"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新鶴見信号場",
+    109687474
+   ],
+   [
+    "幸区",
+    112229484
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "幸区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B9%B8%E5%8C%BA",
+    "revision": 112229484,
+    "revision_time": "2026-12-20T16:22:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B9%B8%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1153579",
+    "chars": 1531
+   }
+  ],
+  "dropped": []
  }
 }

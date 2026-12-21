@@ -2,7 +2,7 @@
  "station_id": "Q1049779",
  "name_ja": "辻堂駅",
  "town": "Q11638174",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -522,5 +522,100 @@
  "kana": {
   "name_ja": "辻堂駅",
   "kana": "つじどうえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "辻堂駅は1916年に、日本海軍の砲術試験場への物資運搬を理由に開業した駅である。用地と建設資金は住民が負担した請願駅である。",
+   "en": "Tsujidō Station opened in 1916 to transport supplies for an Imperial Japanese Navy gunnery test range. It is a petition station, for which residents paid the land and construction costs.",
+   "quotes": [
+    "日本海軍横須賀鎮守府の砲術試験場（辻堂海岸）への物資運搬を理由に国有鉄道の駅として高座郡藤沢町辻堂に開業。",
+    "用地2500坪と建設資金2,483円は住民負担とした（請願駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "辻堂駅は藤沢市にある、JR東日本東海道本線の駅である。東京駅発着系統、湘南新宿ライン、上野東京ラインが停車する。",
+   "en": "Tsujidō Station is a station in Fujisawa City on the JR East Tōkaidō Main Line. Services to and from Tokyo Station, the Shōnan-Shinjuku Line and a through line linking Ueno and Tokyo stop here.",
+   "quotes": [
+    "辻堂駅（つじどうえき）は、神奈川県藤沢市辻堂一丁目にある、東日本旅客鉄道（JR東日本）東海道本線の駅である。",
+    "東京駅発着系統と、新宿駅経由で高崎線に直通する湘南新宿ライン、東京駅・上野駅経由で宇都宮線・高崎線に直通する上野東京ラインが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petition station",
+    "ja": "用地と建設資金を住民が負担して設置された駅である。",
+    "en": "A station for which residents paid the land and construction costs.",
+    "quotes": [
+     "用地2500坪と建設資金2,483円は住民負担とした（請願駅）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "湘南C-X",
+    "reading": null,
+    "term_en": "",
+    "ja": "関東特殊製鋼の本社工場の跡地である。",
+    "en": "The former head office factory site of a special steel company.",
+    "quotes": [
+     "湘南C-X - 関東特殊製鋼本社工場跡地。居住人口2300人、就業人口1万人のまちをつくる辻堂駅周辺地域都市再生事業として藤沢市と茅ヶ崎市を中心に再開発が行われた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "辻堂駅",
+    112224078
+   ],
+   [
+    "辻堂 (藤沢市)",
+    109354074
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "辻堂 (藤沢市)",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BE%BB%E5%A0%82_%28%E8%97%A4%E6%B2%A2%E5%B8%82%29",
+    "revision": 109354074,
+    "revision_time": "2026-05-02T02:10:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BE%BB%E5%A0%82+%28%E8%97%A4%E6%B2%A2%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11638174",
+    "chars": 813
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "請願駅として開業した辻堂駅の歴史",
+     "quotes": [
+      "用地2500坪と建設資金2,483円は住民負担とした（請願駅）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

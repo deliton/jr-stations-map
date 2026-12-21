@@ -2,7 +2,7 @@
  "station_id": "Q5286466",
  "name_ja": "土合駅",
  "town": "Q1345518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -339,7 +339,7 @@
   {
    "year": 2004,
    "ja": "新潟県中越地震により水上駅から宮内駅までの区間が不通となる。",
-   "en": null,
+   "en": "The section from Minakami Station to Miyauchi Station is closed due to the Niigata Prefecture Chuetsu Earthquake.",
    "quote": "10月23日：新潟県中越地震により、水上駅 - 当駅 - 宮内駅間が不通となる。",
    "source": "S1"
   },
@@ -409,5 +409,114 @@
  "kana": {
   "name_ja": "土合駅",
   "kana": "どあいえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "土合駅は1931年に上越線の信号場として開設され、スキー季節に限って旅客営業を始めた。1936年に駅へ昇格した。",
+   "en": "Doai Station opened in 1931 as a signal station on the Jōetsu Line and began passenger service only during the ski season. It was upgraded to a station in 1936.",
+   "quotes": [
+    "1931年（昭和6年）9月1日：上越線水上駅 - 越後湯沢駅間の開通とともに、信号場として開設。",
+    "1932年（昭和7年）12月17日：スキー季節中に限り、旅客営業を開始。",
+    "1936年（昭和11年）12月19日：駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は群馬県利根郡みなかみ町にあり、東日本旅客鉄道の上越線が乗り入れる。下り線ホームは新清水トンネル内の地下深くにあり、地上の駅舎から486段の階段を10分ほどかけて下りないと到達できない。",
+   "en": "The station is in Minakami, Gunma Prefecture, and is served by the Jōetsu Line of JR East. The down platform lies deep underground inside a tunnel and can be reached only by walking down 486 steps from the station building above ground, a descent of about 10 minutes.",
+   "quotes": [
+    "土合駅（どあいえき）は、群馬県利根郡みなかみ町湯桧曽にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "下り線ホームは新清水トンネル内の地下深くにあり、地上の駅舎から486段の階段（標高差82 m、長さ338 m）を10分ほどかけて下りないと到達できないことから、「日本一のモグラ駅」として親しまれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信号場",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "信号場は、上越線水上駅 - 越後湯沢駅間の開通とともに開設された施設である。",
+    "en": "A signal station is a facility that was opened when the section between Minakami Station and Echigo-Yuzawa Station opened.",
+    "quotes": [
+     "1931年（昭和6年）9月1日：上越線水上駅 - 越後湯沢駅間の開通とともに、信号場として開設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1967,
+   "quote": "10月：改築駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土合駅",
+    110869821
+   ],
+   [
+    "みなかみ町",
+    111874021
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなかみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA",
+    "revision": 111874021,
+    "revision_time": "2026-11-23T07:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1345518",
+    "chars": 2803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本一のモグラ駅と開業の歴史",
+     "quotes": [
+      "上越線水上駅 - 越後湯沢駅間の開通とともに、信号場として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "遠隔化",
+     "text": "信号扱いを越後湯沢駅からの遠隔 (RC) 化し、無人化。",
+     "quotes": [
+      "1985年（昭和60年）3月14日：信号扱いを越後湯沢駅からの遠隔 (RC) 化し、無人化。その後、特別改札で1990年代中ごろまで駅業務を継続。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "みなかみまち",
+     "en": "Minakami Town"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

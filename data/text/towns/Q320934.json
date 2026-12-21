@@ -2,7 +2,7 @@
  "town_id": "Q320934",
  "name_ja": "久留米市",
  "name_en": "Kurume",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -354,7 +354,9 @@
    "quotes": [
     "律令制下で制定された令制国の一つである筑後国の国府が置かれ、以後、筑後国の中心として栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "律令制下の国府と筑後国",
+   "title_en": "Ritsuryo-era Kokufu and former province"
   },
   {
    "ja": "1945年の久留米空襲により死者214名、焼失戸数4,506戸が出た。",
@@ -362,7 +364,9 @@
    "quotes": [
     "太平洋戦争末期、1945年（昭和20年）8月11日の久留米空襲により死者214名、焼失戸数4,506戸を出した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1953年の昭和28年西日本水害では、筑後川にかかる橋梁の流出や氾濫が発生した。",
@@ -370,7 +374,9 @@
    "quotes": [
     "1953年（昭和28年）6月に九州一帯を襲った昭和28年西日本水害では、筑後川にかかる橋梁の流出や氾濫が発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1953年の西日本水害と筑後川",
+   "title_en": "1953 West Japan floods and the river"
   },
   {
    "ja": "江戸時代に藩の殖産興業策もあり、久留米絣など商業都市として発展した。",
@@ -378,7 +384,9 @@
    "quotes": [
     "江戸時代は藩の殖産興業策もあり久留米絣など、商業都市として発展する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の殖産興業と久留米絣",
+   "title_en": "Edo-period industry and Kurume textiles"
   }
  ],
  "dropped": [
@@ -388,5 +396,14 @@
    "item": "Under the ritsuryō system, the provincial capital of a former province was established here, and the area thrived afterward as the center of that province."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1945年の久留米空襲の被害"
+  }
+ ],
+ "retranslated": 1
 }

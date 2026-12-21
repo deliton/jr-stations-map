@@ -2,7 +2,7 @@
  "station_id": "Q1092587",
  "name_ja": "鳴子御殿湯駅",
  "town": "Q385892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -210,5 +210,114 @@
  "kana": {
   "name_ja": "鳴子御殿湯駅",
   "kana": "なるこごてんゆえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "仙台藩藩主専用の風呂（御殿湯）が置かれた温泉",
+   "en": "Hot spring with a bath reserved for the lord of Sendai Domain",
+   "quotes": [
+    "東鳴子温泉 - 駅名の由来でもある、仙台藩藩主専用の風呂（御殿湯）が置かれた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅は宮城県大崎市にあり、JR東日本陸羽東線の駅である。2024年10月1日からえきねっとQチケのサービスを開始した。",
+   "en": "The station is in Osaki, Miyagi Prefecture, and is a station on the Rikuu East Line of JR East. From October 1, 2024, it began offering an online ticket service.",
+   "quotes": [
+    "鳴子御殿湯駅（なるこごてんゆえき）は、宮城県大崎市鳴子温泉字鷲ノ巣（わしのす）にある、東日本旅客鉄道（JR東日本）陸羽東線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御殿湯",
+    "reading": null,
+    "term_en": "Lord's bath",
+    "ja": "御殿湯は仙台藩藩主専用の風呂である。",
+    "en": "The lord's bath is a bath reserved for the lord of Sendai Domain.",
+    "quotes": [
+     "東鳴子温泉 - 駅名の由来でもある、仙台藩藩主専用の風呂（御殿湯）が置かれた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鳴子総合支所庁舎等複合施設",
+    "reading": null,
+    "term_en": "Integrated branch office and community hall complex",
+    "ja": "鳴子総合支所庁舎等複合施設は、総合支所と鳴子公民館を集約した施設である。",
+    "en": "The integrated branch office and community hall complex brings together a general branch office and a local community hall.",
+    "quotes": [
+     "鳴子総合支所庁舎等複合施設 - 総合支所と鳴子公民館を集約した施設。2021年10月11日開庁。外壁には直交集成板（CLT）が使われている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大崎耕土",
+    "reading": null,
+    "term_en": "Ōsaki farmlands",
+    "ja": "大崎耕土は仙台平野の一部である。",
+    "en": "The Ōsaki farmlands are part of the Sendai Plain.",
+    "quotes": [
+     "2017年（平成29年）12月 - 大崎市を中心とする「大崎耕土」（仙台平野の一部）が、国連食糧農業機関が認定する世界農業遺産に、東北地方として初めて認定される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "9月18日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳴子御殿湯駅",
+    112218859
+   ],
+   [
+    "大崎市",
+    112219943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%B8%82",
+    "revision": 112219943,
+    "revision_time": "2026-12-20T02:24:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代"
+    ],
+    "qid": "Q385892",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大崎地方は伊達氏の所領を経て仙台藩の一部となった。鳴子町は2006年3月31日に新設合併して大崎市が発足した町の一つである。",
+     "quotes": [
+      "こうして、大崎市一帯は仙台藩の一部となった。",
+      "2006年（平成18年）3月31日 - 古川市および遠田郡田尻町、志田郡三本木町・松山町・鹿島台町、玉造郡岩出山町・鳴子町が新設合併し大崎市が発足（これにより、志田郡及び玉造郡が消滅。）。同時に市章を制定する。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

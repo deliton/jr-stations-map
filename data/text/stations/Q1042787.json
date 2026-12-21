@@ -2,7 +2,7 @@
  "station_id": "Q1042787",
  "name_ja": "守山駅",
  "town": "Q857225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -314,5 +314,116 @@
  "kana": {
   "name_ja": "守山駅",
   "kana": "もりやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "守山駅は1912年に東海道本線の駅として開業した。1945年には守山駅を発車した列車が空母艦載機の機銃掃射を受け、11人が死亡した。",
+   "en": "Moriyama Station opened in 1912 as a station on the Tōkaidō Main Line. In 1945, a train that had left Moriyama Station was strafed by carrier-based aircraft, and 11 people were killed.",
+   "quotes": [
+    "1912年（明治45年）4月16日：国有鉄道（国鉄）東海道本線の野洲駅 - 草津駅間に新設開業。旅客・貨物の取り扱いを開始。",
+    "1945年（昭和20年）7月30日：アメリカ海軍の空母艦載機が守山駅を発車した列車へ機銃掃射、11人が死亡（守山空襲）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "守山駅は滋賀県守山市にあり、西日本旅客鉄道と日本貨物鉄道の東海道本線の駅である。現在の駅舎は橋上駅舎であり、「琵琶湖線」の愛称区間に含まれている。",
+   "en": "Moriyama Station is in Moriyama, Shiga Prefecture, and is a station on the Tōkaidō Main Line, operated by JR West and JR Freight. The current station building is an elevated station building above the tracks, and the station is included in the section nicknamed the Biwako Line.",
+   "quotes": [
+    "守山駅（もりやまえき）は、滋賀県守山市梅田町にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+    "1973年（昭和48年）4月1日：現在の橋上駅舎に改築（2代目）。",
+    "駅番号はJR-A22。「琵琶湖線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は西日本旅客鉄道の略称である。",
+    "en": "JR West is the abbreviation of West Japan Railway Company.",
+    "quotes": [
+     "守山駅（もりやまえき）は、滋賀県守山市梅田町にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）東海道本線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1973,
+   "quote": "1973年（昭和48年）4月1日：現在の橋上駅舎に改築（2代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "守山駅 (滋賀県)",
+    110633643
+   ],
+   [
+    "守山市",
+    112203513
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "守山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%88%E5%B1%B1%E5%B8%82",
+    "revision": 112203513,
+    "revision_time": "2026-12-18T16:09:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%88%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q857225",
+    "chars": 516
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東海道本線の守山駅と守山空襲の歴史",
+     "quotes": [
+      "1945年（昭和20年）7月30日：アメリカ海軍の空母艦載機が守山駅を発車した列車へ機銃掃射、11人が死亡（守山空襲）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は国有鉄道の略称である。",
+     "quotes": [
+      "1912年（明治45年）4月16日：国有鉄道（国鉄）東海道本線の野洲駅 - 草津駅間に新設開業。旅客・貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR貨物",
+     "text": "JR貨物は日本貨物鉄道の略称である。",
+     "quotes": [
+      "守山駅（もりやまえき）は、滋賀県守山市梅田町にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）東海道本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

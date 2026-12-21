@@ -2,7 +2,7 @@
  "station_id": "Q7633991",
  "name_ja": "須恵中央駅",
  "town": "Q1205588",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,5 +140,91 @@
  "kana": {
   "name_ja": "須恵中央駅",
   "kana": "すえちゅうおうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "須恵器の生産地から炭坑村へ",
+   "en": null,
+   "quotes": [
+    "須恵の町名は、古墳時代に須恵器が当地で生産されていたことに由来するといわれている。",
+    "明治から昭和にかけては炭坑村として有名だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "須恵町は古墳時代に須恵器が生産された地であり、明治から昭和にかけては炭坑村として有名だった。",
+   "en": "Sue Town was a site where Sue ware was produced in the Kofun period, and from the late 1800s to the mid-1900s it was well known as a coal mining village.",
+   "quotes": [
+    "須恵の町名は、古墳時代に須恵器が当地で生産されていたことに由来するといわれている。",
+    "明治から昭和にかけては炭坑村として有名だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "須恵中央駅は福岡県糟屋郡須恵町にあり、JR九州香椎線の駅である。駅周辺には住宅地や商業施設なども多い。",
+   "en": "Sue-Chūō Station is in Sue Town, Fukuoka Prefecture, and is a station on the Kashii Line of JR Kyushu. Around the station there are many residential areas and commercial facilities.",
+   "quotes": [
+    "福岡県糟屋郡須恵町大字須恵にある、九州旅客鉄道（JR九州）香椎線の駅である。",
+    "また駅周辺には住宅地や商業施設なども多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ANSWER",
+    "reading": null,
+    "term_en": "ANSWER",
+    "ja": "ANSWERは駅遠隔案内システム（Smart Support Station）である。",
+    "en": "ANSWER is a remote station guidance system (Smart Support Station).",
+    "quotes": [
+     "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須恵中央駅",
+    111761725
+   ],
+   [
+    "須恵町",
+    112227615
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須恵町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E6%81%B5%E7%94%BA",
+    "revision": 112227615,
+    "revision_time": "2026-12-20T13:24:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E6%81%B5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205588",
+    "chars": 465
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Sue Ware Production Site to Coal Mining Village"
+   }
+  ]
  }
 }

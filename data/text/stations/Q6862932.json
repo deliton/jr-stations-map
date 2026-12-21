@@ -2,7 +2,7 @@
  "station_id": "Q6862932",
  "name_ja": "南熊本駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,125 @@
  "kana": {
   "name_ja": "南熊本駅",
   "kana": "みなみくまもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "春竹駅として開業した歴史",
+   "en": "Opened as Haru take Station",
+   "quotes": [
+    "1914年（大正3年）6月21日：鉄道院（後の日本国有鉄道）宮地軽便線の開通に伴い、春竹駅（はるたけえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅から熊延鉄道が延びていた。熊本市電春竹線の南熊本駅前停留場も近接して存在していた。",
+   "en": null,
+   "quotes": [
+    "かつては当駅から熊延鉄道が延びていた他、熊本市交通局（熊本市電）春竹線の南熊本駅前停留場（みなみくまもとえきまえていりゅうじょう）が近接して存在していた。本稿では同停留場についても記述する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南熊本駅は熊本市中央区にある九州旅客鉄道（JR九州）豊肥本線の駅である。2023年（令和5年）10月1日からは九州旅客鉄道本体による直営駅（駅長配置なし）となっている。",
+   "en": "Minami-Kumamoto Station is a Hōhi Main Line station of JR Kyushu in Chūō Ward, Kumamoto. Since 1 October 2023, it has been a directly operated station of JR Kyushu itself, with no stationmaster assigned.",
+   "quotes": [
+    "南熊本駅（みなみくまもとえき）は、熊本県熊本市中央区南熊本三丁目にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "2023年（令和5年）10月1日：JR九州サービスサポートによる業務委託駅から九州旅客鉄道本体による直営駅（駅長配置なし）へと変更される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "熊延鉄道",
+    "reading": null,
+    "term_en": "Former railway company",
+    "ja": "御船鉄道の後の名称で、1915年4月6日に当駅で接続していた。",
+    "en": "The later name of a railway company, which connected at this station on 6 April 1915.",
+    "quotes": [
+     "1915年（大正4年）4月6日：御船鉄道（後の熊延鉄道）が開業し、当駅で接続。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "SUGOCA",
+    "reading": null,
+    "term_en": "SUGOCA",
+    "ja": "交通系ICカードであり、2012年12月1日に導入された。",
+    "en": "A transit IC card, introduced on 1 December 2012.",
+    "quotes": [
+     "2012年（平成24年）12月1日：交通系ICカードSUGOCA導入。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南熊本駅",
+    110361167
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "日本国有鉄道",
+     "text": "鉄道院が後に改称した名称である。",
+     "quotes": [
+      "1914年（大正3年）6月21日：鉄道院（後の日本国有鉄道）宮地軽便線の開通に伴い、春竹駅（はるたけえき）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "南熊本駅前停留場",
+     "en": "Minami kumamoto ekimae Stop"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The Kumaen Railway had extended from this station. A tram stop, Minami kumamoto ekimae Stop, on a city tram line was also located nearby."
+   }
+  ]
  }
 }

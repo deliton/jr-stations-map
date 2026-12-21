@@ -2,7 +2,7 @@
  "station_id": "Q4844946",
  "name_ja": "田主丸駅",
  "town": "Q320934",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,113 @@
  "kana": {
   "name_ja": "田主丸駅",
   "kana": "たぬしまるえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国有鉄道の開業から河童の駅舎まで",
+   "en": "From the national railway's opening to the kappa station building",
+   "quotes": [
+    "1928年（昭和3年）12月24日：鉄道省（国有鉄道）の久大線久留米 - 筑後吉井間開業と同時に開業。初代駅舎建設。",
+    "1992年（平成4年）4月23日：河童の形の新駅舎完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "田主丸駅は福岡県久留米市田主丸町にあり、九州旅客鉄道久大本線の駅である。駅舎は1992年に完成した河童の形の新駅舎である。",
+   "en": "Tanushimaru Station is in Tanushimaru Town, Kurume, Fukuoka Prefecture, and is a station on the Kyūdai Main Line of JR Kyushu. The station building is a new one completed in 1992, shaped like a kappa.",
+   "quotes": [
+    "田主丸駅（たぬしまるえき）は、福岡県久留米市田主丸町田主丸にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "1992年（平成4年）4月23日：河童の形の新駅舎完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "委託駅",
+    "reading": null,
+    "term_en": "Entrusted station",
+    "ja": "地元の観光協会に委託する形で委託駅になったことを示す語である。",
+    "en": "A term showing that the station became an entrusted station, with its operation entrusted to a local tourism association.",
+    "quotes": [
+     "1990年（平成2年）2月：地元の観光協会に委託する形で委託駅になる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1992,
+   "quote": "1992年（平成4年）4月23日：河童の形の新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田主丸駅",
+    110762226
+   ],
+   [
+    "久留米市",
+    112226163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久留米市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82",
+    "revision": 112226163,
+    "revision_time": "2026-12-20T11:13:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市政",
+     "歴史 / 行政区域の変遷",
+     "出身有名人 / 歴史",
+     "歴史的建造物・名所・旧跡 / 神社",
+     "歴史的建造物・名所・旧跡 / 寺院",
+     "歴史的建造物・名所・旧跡 / 美術館・博物館・動物園",
+     "歴史的建造物・名所・旧跡 / 公園",
+     "歴史的建造物・名所・旧跡 / スポーツ施設",
+     "歴史的建造物・名所・旧跡 / 旧跡・文化施設",
+     "歴史的建造物・名所・旧跡 / 祭事・催事"
+    ],
+    "qid": "Q320934",
+    "chars": 5487
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "田主丸は1954年に田主丸町として周辺の村と合併して発足した地域である。2005年には久留米市に編入された。",
+     "quotes": [
+      "1954年12月1日 - 【対等合併】田主丸町・水分村・筑陽村・水縄村・竹野村および船越村（のちの吉井町、現うきは市）の一部 ⇒ 田主丸町",
+      "2005年2月5日 - 【編入】北野町・三潴町・城島町・田主丸町"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国有鉄道",
+     "text": "鉄道省と併記され、鉄道省が運営した国有の鉄道を指す語である。",
+     "quotes": [
+      "1928年（昭和3年）12月24日：鉄道省（国有鉄道）の久大線久留米 - 筑後吉井間開業と同時に開業。初代駅舎建設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

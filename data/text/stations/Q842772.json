@@ -2,7 +2,7 @@
  "station_id": "Q842772",
  "name_ja": "東飯能駅",
  "town": "Q850472",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -303,5 +303,101 @@
  "kana": {
   "name_ja": "東飯能駅",
   "kana": "ひがしはんのうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八高南線の開業と武蔵野鉄道の駅",
+   "en": "Opening of a former line and a Musashino Railway station",
+   "quotes": [
+    "1931年（昭和6年）12月10日：開業。国有鉄道（後のJR）八高南線八王子駅 - 当駅間開業と同時に、隣接する武蔵野鉄道（現在の西武池袋線の前身）飯能駅 - 高麗駅間に武蔵野鉄道の駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある飯能市は中世より林業で栄えた地域である。江戸時代には木材の需要が増え、飯能の材木は西川材と呼ばれ栄えた。",
+   "en": "The city of Hannō, where the station is, has prospered from forestry since the medieval period. In the Edo period, demand for timber grew, and Hannō's local timber, known by its regional name, became prosperous.",
+   "quotes": [
+    "中世より林業で栄えた。",
+    "江戸時代 - 江戸での相次ぐ火事により木材の需要が増え、入間川や高麗川の水運により10日ほどで運ばれる飯能の材木は「西川材」と呼ばれ栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東飯能駅は埼玉県飯能市にある西武鉄道・東日本旅客鉄道（JR東日本）の駅である。2024年4月1日から西武鉄道で遠隔対応駅へ変更され、窓口での切符等の販売が終了した。",
+   "en": "Higashi-Hannō Station is a station in Hannō, Saitama Prefecture, operated by Seibu Railway and JR East. Since April 1, 2024, it has been changed to a remotely supported station on the Seibu Railway, and ticket sales at the ticket window have ended.",
+   "quotes": [
+    "東飯能駅（ひがしはんのうえき）は、埼玉県飯能市東町（あずまちょう）にある西武鉄道・東日本旅客鉄道（JR東日本）の駅である。",
+    "2024年（令和6年）4月1日：西武鉄道で駅係員によるインターホンでご案内する遠隔対応駅へ変更するとともに、窓口での切符等の販売を終了。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "遠隔対応駅",
+    "reading": null,
+    "term_en": "Remotely supported station",
+    "ja": "駅係員がインターホンでご案内する駅である。",
+    "en": "A station where station staff provide guidance through an intercom.",
+    "quotes": [
+     "2024年（令和6年）4月1日：西武鉄道で駅係員によるインターホンでご案内する遠隔対応駅へ変更するとともに、窓口での切符等の販売を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）2月10日：橋上駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東飯能駅",
+    111922150
+   ],
+   [
+    "飯能市",
+    112194349
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯能市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E8%83%BD%E5%B8%82",
+    "revision": 112194349,
+    "revision_time": "2026-12-18T02:37:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E8%83%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q850472",
+    "chars": 703
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "西川材",
+     "text": "江戸での火事により需要が増えた飯能の材木を指す言葉である。",
+     "quotes": [
+      "江戸時代 - 江戸での相次ぐ火事により木材の需要が増え、入間川や高麗川の水運により10日ほどで運ばれる飯能の材木は「西川材」と呼ばれ栄えた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

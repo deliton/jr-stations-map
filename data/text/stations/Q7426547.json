@@ -2,7 +2,7 @@
  "station_id": "Q7426547",
  "name_ja": "札弦駅",
  "town": "Q1365488",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,100 @@
  "kana": {
   "name_ja": "札弦駅",
   "kana": "さっつるえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国有鉄道の札鶴駅から札弦駅へ",
+   "en": "From a National Railway Station to Sattsuru Station",
+   "quotes": [
+    "1929年（昭和4年）11月14日：国有鉄道の札鶴駅として開業。一般駅。",
+    "1956年（昭和31年）4月10日：札弦駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "札弦駅の周りは札弦の集落が広がる地域である。駅名は札鶴川のアイヌ語名に由来し、かつてこの川に沿って標津へ至る交通路があったことによるものである。",
+   "en": "The area around Sattsuru Station is a region where the Sattsuru settlement spreads. The station's name comes from the Ainu name of the river, and it reflects the fact that a transport route once ran along this river to a nearby town.",
+   "quotes": [
+    "札弦の集落が広がる。",
+    "札鶴川のアイヌ語名である「サクル（sak-ru）」（夏・道）に由来する。",
+    "かつてはこの川に沿って山越えして標津へ至る交通路があったことによるものである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "完全無人化",
+    "reading": null,
+    "term_en": "complete unstaffing",
+    "ja": "完全無人化は、簡易委託が廃止され駅に人がいなくなったことである。",
+    "en": "Complete unstaffing is when the simplified commission service is abolished and no one is left at the station.",
+    "quotes": [
+     "1992年（平成4年）4月1日：簡易委託廃止、完全無人化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "札弦駅",
+    111606109
+   ],
+   [
+    "清里町",
+    112201549
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "清里町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E9%87%8C%E7%94%BA",
+    "revision": 112201549,
+    "revision_time": "2026-12-18T13:10:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%85%E9%87%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1365488",
+    "chars": 383
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "札弦駅は北海道斜里郡清里町にあり、釧網本線の駅である。1992年に完全無人化された駅である。",
+     "quotes": [
+      "札弦駅は、北海道斜里郡清里町札弦町にある、北海道旅客鉄道（JR北海道）の釧網本線の駅である。",
+      "1992年（平成4年）4月1日：簡易委託廃止、完全無人化。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "札鶴",
+     "text": "札鶴は、1956年に札弦駅へ改称されるまでの駅名である。",
+     "quotes": [
+      "駅名の表記は当初「札鶴」であったが、1955年（昭和30年）8月1日の上斜里村の町制施行・清里町改名に先立つ同年7月1日、町字の区域・名称の整理変更が行われて、当地の町字も札弦町となり、駅名も翌年改められた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

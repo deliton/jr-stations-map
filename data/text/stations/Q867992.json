@@ -664,5 +664,111 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "福井駅",
+  "kana": "ふくいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "福井駅は1896年に官設鉄道の北陸線の一般駅として開業し、当時は終点であった。1945年の福井空襲で駅舎が全焼し、1948年の福井地震では駅舎が半壊した。",
+   "en": null,
+   "quotes": [
+    "1896年（明治29年）7月15日：官設鉄道の北陸線として敦賀駅 - 福井駅間が開業した際に一般駅として開業する。当時は終点であった。",
+    "1945年（昭和20年）7月19日：福井空襲により駅舎が全焼。その後、バラックの仮駅舎を設置する。",
+    "1948年（昭和23年）6月28日：福井地震により駅舎が半壊。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "今の駅舎は2005年に新築された駅舎である。駅の西口側は福井県内最大の繁華街で、再開発が進んでいる。",
+   "en": null,
+   "quotes": [
+    "2005年（平成17年）",
+    "4月18日：駅付近の在来線高架化が完成し、新駅舎および商業施設の「プリズム福井」が開業。",
+    "駅表（西口側）は福井県内最大の繁華街で再開発が進んでおり、2016年には駅隣接地に高層再開発ビルのハピリン、2024年には西口広場向かいに県内で最も高い建物となった高層再開発ビル群ふくまちブロックがそれぞれ開業している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "4月18日：駅付近の在来線高架化が完成し、新駅舎および商業施設の「プリズム福井」が開業。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "福井駅 (福井県)",
+    112230241
+   ],
+   [
+    "福井市",
+    112216787
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福井市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82",
+    "revision": 112216787,
+    "revision_time": "2026-12-19T17:35:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q201618",
+    "chars": 2799
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "福井駅の周りの歴史",
+     "quotes": [
+      "福井駅（ふくいえき）は、福井県福井市中央一丁目にある、西日本旅客鉄道（JR西日本）・ハピラインふくい・えちぜん鉄道の駅。福井市の代表駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "福井駅駅",
+     "text": "福井駅駅は、福井鉄道福武線の駅である。",
+     "quotes": [
+      "本項では隣接する福井鉄道福武線の福井駅駅（ふくいえきえき）についても扱う。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Fukui Station",
+     "intro": "Fukui Station opened in 1896 as an ordinary station on the government-run Hokuriku Line, and at that time it was the terminus. In the 1945 Fukui air raid the station building was completely burned down, and in the 1948 Fukui earthquake the station building was half destroyed.",
+     "today": "The current station building was newly built in 2005. The west exit side is the largest downtown area in Fukui Prefecture, and redevelopment is underway.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6348036",
  "name_ja": "開聞駅",
  "town": "Q19712",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -191,5 +191,75 @@
  "kana": {
   "name_ja": "開聞駅",
   "kana": "かいもんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅舎の改装と解体",
+   "en": "Station building renovation and demolition",
+   "quotes": [
+    "1976年（昭和51年）：駅舎を開聞町が借上げ、観光案内所と喫茶店に改装。",
+    "2002年（平成14年）3月：駅舎解体。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開聞駅の周辺は、1955年に開聞村が町制施行して開聞町となり、2006年に山川町・開聞町が指宿市と合併して指宿市の一部となった地域である。",
+   "en": "The area around Kaimon Station is part of Ibusuki. In 1955, Kaimon Village became Kaimon Town, and in 2006, Yamakawa Town and Kaimon Town merged with Ibusuki and became part of Ibusuki.",
+   "quotes": [
+    "1955年（昭和30年）4月1日 - 利永村を分割し、山川町と開聞村に編入。同時に開聞村が町制施行し、開聞町となる。",
+    "2006年（平成18年）1月1日 - 山川町・開聞町と合併（新設合併）し、新たに指宿市となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "開聞駅",
+    110277701
+   ],
+   [
+    "指宿市",
+    112228530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "指宿市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E5%AE%BF%E5%B8%82",
+    "revision": 112228530,
+    "revision_time": "2026-12-20T14:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%8C%87%E5%AE%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q19712",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "開聞駅は鹿児島県指宿市にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。駅名標は独自デザインのものに更新されており、菜の花と池田湖の怪獣イッシーがあしらわれている。",
+     "quotes": [
+      "開聞駅は鹿児島県指宿市開聞十町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+      "駅名標は独自デザインのものに更新されており、菜の花と池田湖の怪獣イッシーがあしらわれている。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7400054",
  "name_ja": "西金駅",
  "town": "Q1346817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,87 @@
  "kana": {
   "name_ja": "西金駅",
   "kana": "さいがねえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西金駅増設をめぐる運動",
+   "en": "Campaign for the Addition of Saigane Station",
+   "quotes": [
+    "水郡線の建設に際して、当初は西金に駅が建設される計画であった。",
+    "西金の住民が激怒し、西金駅設置のための激しい運動を繰り広げるようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "西金駅は茨城県久慈郡大子町にあるJR東日本水郡線の駅である。駅舎の前には増設記念之碑と感謝の碑が建てられている。",
+   "en": "Saigane Station is a station on the Suigun Line of JR East in Daigo, Ibaraki Prefecture. In front of the station building stand a monument commemorating the station's addition and a monument of thanks.",
+   "quotes": [
+    "西金駅（さいがねえき）は、茨城県久慈郡大子町大字西金にある東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "駅舎の前には、1957年（昭和32年）4月建立の「水郡線西金駅増設記念之碑」と、1961年（昭和36年）8月建立の「感謝の碑」が建てられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "停車場設置費用",
+    "reading": null,
+    "term_en": "Station installation costs",
+    "ja": "地元から寄付された、駅を設置するための費用である。",
+    "en": "Funds donated by local residents to set up the station.",
+    "quotes": [
+     "地元から停車場設置費用を寄付する条件で1925年（大正14年）7月3日に駅の増設が決定した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西金駅",
+    111938464
+   ],
+   [
+    "大子町",
+    112044993
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大子町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AD%90%E7%94%BA",
+    "revision": 112044993,
+    "revision_time": "2026-12-06T08:59:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%AD%90%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1346817",
+    "chars": 495
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西金は水郡線の建設時に駅の設置計画があった地域である。1921年の測量で駅の予定が漏れ、周辺住民の運動により西金には駅が建設されない事態となったが、西金の住民が激怒して駅設置の運動を繰り広げた。",
+     "quotes": [
+      "水郡線の建設に際して、当初は西金に駅が建設される計画であった。",
+      "西金の住民が激怒し、西金駅設置のための激しい運動を繰り広げるようになった。"
+     ]
+    }
+   }
+  ]
  }
 }

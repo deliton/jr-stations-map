@@ -2,7 +2,7 @@
  "station_id": "Q873068",
  "name_ja": "浅海井駅",
  "town": "Q847546",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,5 +201,88 @@
  "kana": {
   "name_ja": "浅海井駅",
   "kana": "あざむいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "浅海井駅は大分県佐伯市上浦大字浅海井浦にあり、九州旅客鉄道日豊本線の駅である。周辺の豊後二見ヶ浦や暁嵐の滝などの景勝地はJR九州ウォーキングの定番コースとなっている。",
+   "en": "Azamui Station is in Saiki, Ōita Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. Nearby scenic spots, including a famous coastal bay and a waterfall, are standard courses on JR Kyushu walking routes.",
+   "quotes": [
+    "浅海井駅（あざむいえき）は、大分県佐伯市上浦大字浅海井浦にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "周辺に豊後二見ヶ浦や暁嵐の滝などの景勝地があることから、JR九州ウォーキングの定番コースとなっており、当日には特急にちりんの臨時停車が設定される場合がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託",
+    "reading": null,
+    "term_en": "Simplified consignment station",
+    "ja": "簡易委託駅化とは、1984年に駅員無配置駅となった駅が位置づけられた形態である。",
+    "en": "A simplified consignment station is a form given to stations that became unstaffed in 1984.",
+    "quotes": [
+     "1984年（昭和59年）11月1日：荷物扱い廃止。駅員無配置駅となる（簡易委託駅化）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浅海井駅",
+    111255895
+   ],
+   [
+    "佐伯市",
+    112228334
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐伯市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%B8%82",
+    "revision": 112228334,
+    "revision_time": "2026-12-20T14:22:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%BC%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 椎茸",
+     "歴史 / 市制施行",
+     "歴史 / 近現代の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q847546",
+    "chars": 1183
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "九州最東端の駅としての歴史",
+     "quotes": [
+      "当駅は九州最東端の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "no quote",
+    "item": {
+     "text": "浅海井駅の周辺は、1916年に駅が開業する以前から景勝地として知られていた場所である。",
+     "quotes": []
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6417528",
  "name_ja": "北府中駅",
  "town": "Q208818",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,107 @@
  "kana": {
   "name_ja": "北府中駅",
   "kana": "きたふちゅうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "北府中駅は東京都府中市にあり、東日本旅客鉄道武蔵野線の駅である。改札を出て左側が府中街道、右側が東芝府中事業所および歩行者専用道路への連絡口である。",
+   "en": "Kita-Fuchū Station is in Fuchū City, Tokyo, and is a station on the JR East Musashino Line.",
+   "quotes": [
+    "北府中駅（きたふちゅうえき）は、東京都府中市晴見町二丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
+    "改札を出て左側が府中街道、右側が東芝府中事業所および歩行者専用道路への連絡口である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東京砂利鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "東京砂利鉄道は、中央本線国分寺駅から多摩川（下河原駅）までの専用鉄道を運営していた鉄道である。",
+    "en": "The railway operated a private line from Kokubunji Station on the Chūō Main Line to a riverside station on a major river.",
+    "quotes": [
+     "もともとは、中央本線国分寺駅から多摩川（下河原駅）までの東京砂利鉄道の専用鉄道の途中に位置していた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "富士見仮信号場",
+    "reading": null,
+    "term_en": "",
+    "ja": "富士見仮信号場は、国分寺 - 東京競馬場前間に設けられ、当駅の元となった信号場である。",
+    "en": "The temporary signal station set between Kokubunji and the station in front of a racecourse, and the predecessor of this station.",
+    "quotes": [
+     "11月6日：国分寺 - 東京競馬場前間に当駅の元となる富士見仮信号場が開設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北府中駅",
+    111902503
+   ],
+   [
+    "府中市 (東京都)",
+    111825691
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "府中市 (東京都)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E5%B8%82_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+    "revision": 111825691,
+    "revision_time": "2026-11-19T09:13:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%9C%E4%B8%AD%E5%B8%82+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 現代",
+     "歴史 / 年表 / 古代 - 明治以前",
+     "歴史 / 年表 / 明治時代 - 太平洋戦争終戦",
+     "歴史 / 年表 / 終戦 - 1990年代",
+     "歴史 / 年表 / 2000年代以降"
+    ],
+    "qid": "Q208818",
+    "chars": 3442
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戦時の従業員輸送と下河原線の変遷",
+     "quotes": [
+      "戦時中に、東芝府中事業所（当時は軍需工場）の従業員輸送のため、客扱いが開始され、戦後には仮乗降場となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北府中駅の周辺は、古くから府中の地として栄えた地域である。戦時中には東芝府中事業所の従業員輸送のための鉄道が通る場所となった。",
+     "quotes": [
+      "旧北多摩郡で、大化の改新後武蔵国の国府所在地である事など政治、経済、文化の中心であり、古くから栄えていた事が各資料から判明している。",
+      "戦時中に、東芝府中事業所（当時は軍需工場）の従業員輸送のため、客扱いが開始され、戦後には仮乗降場となる。"
+     ]
+    }
+   }
+  ]
  }
 }

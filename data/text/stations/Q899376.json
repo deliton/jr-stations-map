@@ -2,7 +2,7 @@
  "station_id": "Q899376",
  "name_ja": "都城駅",
  "town": "Q638301",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -375,5 +375,105 @@
  "kana": {
   "name_ja": "都城駅",
   "kana": "みやこのじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "都城の町に最初に出来た駅",
+   "en": "The first station built in Miyakonojō",
+   "quotes": [
+    "都城の町に最初に出来た駅が当駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "都城は平安時代末期から島津氏の歴史が始まった地であり、駅は1913年に宮崎線の終着駅として開業した。宮崎線は当時九州の南側に伸びる唯一の鉄道であった鹿児島本線吉松駅から宮崎方面に向かう路線である。",
+   "en": "Miyakonojō is the place where the history of a powerful samurai family began in the late Heian period, and the station opened in 1913 as the terminus of a former line. That line ran from Yoshimatsu Station on the Kagoshima Main Line, the only railway then extending along the south of Kyushu, toward Miyazaki.",
+   "quotes": [
+    "当時九州の南側に伸びる唯一の鉄道であった鹿児島本線（現・肥薩線）吉松駅から、宮崎方面に向かう宮崎線の終着駅として1913年（大正2年）に開業した。",
+    "1185年にその下司職、翌1186年惣地頭職になった惟宗忠久が荘園の名前である「島津」を名乗り、島津氏の歴史がスタートする。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は宮崎県都城市にあるJR九州の駅で、日豊本線と吉都線の2路線が乗り入れている。駅前にはホテルや大規模商業施設などがある。",
+   "en": "The station is a JR Kyushu station in Miyakonojō, Miyazaki Prefecture, where two lines run: the Nippō Main Line and the Kitto Line. In front of the station there are hotels, large commercial facilities and so on.",
+   "quotes": [
+    "都城駅（みやこのじょうえき）は、宮崎県都城市栄町にある、九州旅客鉄道（JR九州）の駅である。",
+    "日豊本線を所属線とし、当駅が終点である吉都線を加えた2路線が乗り入れている。",
+    "駅前にはホテルや大規模商業施設などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "都城大空襲",
+    "reading": null,
+    "term_en": "Miyakonojō air raid",
+    "ja": "都城大空襲は、1945年8月6日に米軍の空襲で多数の死傷者と家屋等の被害が出た出来事である。",
+    "en": "The Miyakonojō air raid was an event on August 6, 1945, when a US military air raid caused many casualties and damage to houses and other buildings.",
+    "quotes": [
+     "1945年（昭和20年）8月6日、米軍からの空襲（焼夷弾投下および機銃掃射）を受け、多数の死傷者および家屋等の被害が発生することとなった（都城大空襲）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1975,
+   "quote": "1975年（昭和50年）3月25日：3代目となる現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "都城駅",
+    111844468
+   ],
+   [
+    "都城市",
+    112228389
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都城市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82",
+    "revision": 112228389,
+    "revision_time": "2026-12-20T14:28:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638301",
+    "chars": 1937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "私領",
+     "text": "私領とは、一族功臣の自治領を指す語である。",
+     "quotes": [
+      "薩摩藩の私領（一族功臣の自治領）の1つとして北郷氏（都城島津氏）が引き続き治めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

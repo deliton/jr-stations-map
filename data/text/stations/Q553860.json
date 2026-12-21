@@ -2,7 +2,7 @@
  "station_id": "Q553860",
  "name_ja": "九重駅",
  "town": "Q646755",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,5 +169,97 @@
  "kana": {
   "name_ja": "九重駅",
   "kana": "ここのええき"
+ },
+ "story": {
+  "title": {
+   "ja": "九重村に由来する駅の歴史",
+   "en": "History of a station named after a former village",
+   "quotes": [
+    "駅名は旧村名の九重村に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "九重駅の周辺は、1954年に九重村が館山市に編入されるまで旧村名の九重村の一部だった。駅は1921年に開業し、1987年に国鉄分割民営化に伴いJR東日本の駅となる。",
+   "en": "The area around Kokonoe Station was part of the former village of Kokonoe until 1954, when it was merged into Tateyama. The station opened in 1921 and became a JR East station in 1987, when JNR was split up and privatized.",
+   "quotes": [
+    "駅名は旧村名の九重村に由来する。",
+    "1921年（大正10年）6月1日：開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。",
+    "1954年（昭和29年）5月3日 安房郡西岬村、富崎村、豊房村、神戸村、九重村、館野村を編入。現在の市域となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "九重駅は千葉県館山市にあり、JR東日本内房線の駅である。駅前には小さいながらロータリーがあり、2021年3月に棒線（1面1線）化された。",
+   "en": "Kokonoe Station is in Tateyama, Chiba Prefecture, and is a station on the Uchibō Line operated by JR East. A small roundabout stands in front of the station, and in March 2021 it was converted to a single-platform, single-track station.",
+   "quotes": [
+    "九重駅（ここのええき）は、千葉県館山市二子（ふたご）にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "駅前には小さいながらロータリーがある。",
+    "2021年（令和3年）3月 : 棒線（1面1線）化される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "九重駅",
+    111927056
+   ],
+   [
+    "館山市",
+    111847510
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "館山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A4%A8%E5%B1%B1%E5%B8%82",
+    "revision": 111847510,
+    "revision_time": "2026-11-21T07:43:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A4%A8%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代（前史）",
+     "歴史 / 里見氏と館山",
+     "歴史 / 稲葉家館山藩",
+     "歴史 / 廃藩置県後の交通整備",
+     "歴史 / 軍都から港湾都市へ",
+     "歴史 / 沿革",
+     "歴史 / 安房国府"
+    ],
+    "qid": "Q646755",
+    "chars": 5353
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "九重村",
+     "text": "九重村は、館山市に編入される前の旧村名である。",
+     "quotes": [
+      "駅名は旧村名の九重村に由来する。",
+      "1954年（昭和29年）5月3日 安房郡西岬村、富崎村、豊房村、神戸村、九重村、館野村を編入。現在の市域となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

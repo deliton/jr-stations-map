@@ -2,7 +2,7 @@
  "station_id": "Q7818925",
  "name_ja": "富岡駅",
  "town": "Q1023943",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -287,5 +287,79 @@
  "kana": {
   "name_ja": "富岡駅",
   "kana": "とみおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "津波で駅舎が流失し立ち入りが規制された駅",
+   "en": "Station whose building was swept away by tsunami and access restricted",
+   "quotes": [
+    "東北地方太平洋沖地震（東日本大震災）による津波で駅舎が流失。",
+    "福島第一原子力発電所事故で警戒区域となり、立ち入りが規制される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "富岡の地は戦国時代頃から岩城氏の所領であった。江戸時代には富岡一帯が幕領・棚倉藩領・多古藩領に三分割されて明治に至った。",
+   "en": "Tomioka was the territory of a local samurai clan from around the Sengoku period. In the Edo period, the Tomioka area was divided three ways among shogunate land, Tanakura Domain land, and another domain's land, and this arrangement lasted until the Meiji period.",
+   "quotes": [
+    "この地が富岡と呼ばれるようになったのは戦国時代頃と考えられており、当時は岩城氏の所領であった。",
+    "富岡一帯は仙台藩預かり地を経て、幕領・棚倉藩領・多古藩領に三分割されて明治に至った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "富岡駅は福島県双葉郡富岡町にある、JR東日本常磐線の駅である。浪江駅との間が運転を再開し、ICカード「Suica」の利用が可能となった。",
+   "en": "Tomioka Station is a station on the JR East Jōban Line in Tomioka, Fukushima Prefecture. Service has resumed between Tomioka Station and Namie Station, and the Suica IC card can now be used.",
+   "quotes": [
+    "富岡駅（とみおかえき）は、福島県双葉郡富岡町大字仏浜（おおあざほとけはま）字釜田（あざかまでん）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "当駅 - 浪江駅間が運転を再開。",
+    "ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "10月21日：竜田駅 - 当駅間の運転を再開。新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富岡駅",
+    111938225
+   ],
+   [
+    "富岡町",
+    112197503
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富岡町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E7%94%BA",
+    "revision": 112197503,
+    "revision_time": "2026-12-18T07:44:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B2%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1023943",
+    "chars": 892
+   }
+  ],
+  "dropped": []
  }
 }

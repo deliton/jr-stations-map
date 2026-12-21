@@ -2,7 +2,7 @@
  "station_id": "Q7961150",
  "name_ja": "脇本駅",
  "town": "Q633935",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -254,5 +254,94 @@
  "kana": {
   "name_ja": "脇本駅",
   "kana": "わきもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "脇本駅は1914年（大正3年）に南秋田郡脇本村の駅として開業した。かつては石油資源開発の専用線が接続し、原油輸送の拠点であった。",
+   "en": "Wakimoto Station opened in 1914 as the station of the village of Wakimoto. A private line run by an oil exploration company once connected to it, and the station was a base for crude oil transport.",
+   "quotes": [
+    "1914年（大正3年）11月8日：南秋田郡脇本村に国有鉄道船川軽便線（後の男鹿線）の駅として開業。",
+    "かつては石油資源開発の専用線が接続し、そこに申川油田からパイプラインがつながっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2016,
+   "quote": "2016年（平成28年）9月23日から建て替え工事が始まり、9月28日から仮駅舎での営業となっている。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "脇本駅",
+    109238187
+   ],
+   [
+    "男鹿市",
+    112196831
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "男鹿市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E9%B9%BF%E5%B8%82",
+    "revision": 112196831,
+    "revision_time": "2026-12-18T06:50:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B7%E9%B9%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 公務員の不祥事",
+     "歴史 / 不審船漂着"
+    ],
+    "qid": "Q633935",
+    "chars": 898
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石油輸送と脇本村の歴史",
+     "quotes": [
+      "かつては石油資源開発の専用線が接続し、そこに申川油田からパイプラインがつながっていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "今の駅舎は2016年（平成28年）11月29日から使用されている木造平屋建ての新駅舎である。駅は秋田県男鹿市にあり、JR東日本男鹿線の駅である。",
+     "quotes": [
+      "新駅舎は寒風山をイメージした木造平屋建て9.8平方メートルとなり、同年11月29日より新駅舎の使用を開始している。",
+      "脇本駅（わきもとえき）は、秋田県男鹿市脇本字曲田（まがりた）にある、東日本旅客鉄道（JR東日本）男鹿線の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "専用線",
+     "text": "専用線は、石油資源開発の施設が駅に接続していた線路である。",
+     "quotes": [
+      "かつては石油資源開発の専用線が接続し、そこに申川油田からパイプラインがつながっていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

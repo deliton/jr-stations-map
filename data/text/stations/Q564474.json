@@ -2,7 +2,7 @@
  "station_id": "Q564474",
  "name_ja": "東浪見駅",
  "town": "Q1203602",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -230,5 +230,105 @@
  "kana": {
   "name_ja": "東浪見駅",
   "kana": "とらみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "明治中期から昭和初期の別荘町",
+   "en": null,
+   "quotes": [
+    "明治中期から昭和初期にかけては別荘町として有名で、100軒以上が軒を連ね、俗に「東の大磯」と呼ばれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある一宮町は、明治中期から昭和初期にかけて別荘町として有名で、100軒以上が軒を連ね、俗に「東の大磯」と呼ばれた。",
+   "en": "Ichinomiya was well known as a villa town from the late 1800s to the early 1900s, when more than 100 villas lined up together, and it was popularly called the Ōiso of the east.",
+   "quotes": [
+    "明治中期から昭和初期にかけては別荘町として有名で、100軒以上が軒を連ね、俗に「東の大磯」と呼ばれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東浪見駅は千葉県長生郡一宮町にある、東日本旅客鉄道（JR東日本）外房線の駅である。駅舎新築工事は2007年（平成19年）2月1日に終了している。",
+   "en": "Torami Station is a station on the Sotobō Line operated by JR East, in Ichinomiya, Chiba Prefecture. Construction of the new station building was completed on February 1, 2007.",
+   "quotes": [
+    "東浪見駅（とらみえき）は、千葉県長生郡一宮町東浪見にある、東日本旅客鉄道（JR東日本）外房線の駅である。",
+    "2007年（平成19年）2月1日：駅舎新築工事終了。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "一宮藩",
+    "reading": null,
+    "term_en": "",
+    "ja": "江戸時代に脇坂氏や加納氏が一帯を治めた藩である。",
+    "en": "A domain of the Edo period, ruled over this area by a clan and the Kanō clan.",
+    "quotes": [
+     "江戸時代には、脇坂氏や加納氏が一帯を治めている（一宮藩）。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "東の大磯",
+    "reading": null,
+    "term_en": "Eastern Ōiso",
+    "ja": "明治中期から昭和初期に一宮町の別荘町が呼ばれた俗称である。",
+    "en": "A nickname for Ichinomiya's villa town from the late 1800s to the early 1900s.",
+    "quotes": [
+     "明治中期から昭和初期にかけては別荘町として有名で、100軒以上が軒を連ね、俗に「東の大磯」と呼ばれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）2月1日：駅舎新築工事終了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東浪見駅",
+    111924422
+   ],
+   [
+    "一宮町",
+    112060127
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "一宮町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%AE%AE%E7%94%BA",
+    "revision": 112060127,
+    "revision_time": "2026-12-07T12:10:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%80%E5%AE%AE%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1203602",
+    "chars": 1736
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Former Seaside Villa Town"
+   }
+  ]
  }
 }

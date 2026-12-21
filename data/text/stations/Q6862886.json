@@ -2,7 +2,7 @@
  "station_id": "Q6862886",
  "name_ja": "南橋本駅",
  "town": "Q1132074",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,101 @@
  "kana": {
   "name_ja": "南橋本駅",
   "kana": "みなみはしもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大河原停留場から相模町駅を経て南橋本駅へ",
+   "en": null,
+   "quotes": [
+    "1932年（昭和7年）11月1日：相模鉄道の大河原停留場（おおかわらていりゅうじょう）として開業。",
+    "1944年（昭和19年）6月1日：戦時買収により国有化、運輸通信省（後の日本国有鉄道）相模線の駅となる。同時に南橋本駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "南橋本駅の周辺は、1950年代に市が行った工場誘致政策もあって大手企業の工場が集まる場所であった。国道16号や国道129号といった幹線道路に程近い場所である。",
+   "en": "The area around Minami-Hashimoto Station was a place where factories of major companies gathered, partly because of the factory-attraction policy the city carried out in the 1950s. It is located close to major arterial roads such as Kokudō 16 and Kokudō 129.",
+   "quotes": [
+    "国道16号や国道129号といった幹線道路に程近く、1950年代に市が行った工場誘致政策もあって、駅周辺には大手企業の工場が集まっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南橋本駅は東日本旅客鉄道（JR東日本）相模線の駅であり、相模原市中央区にある。2006年10月3日に供用を開始した橋上駅舎がある。駅東側には多くのマンションが建ち並んでいる。",
+   "en": "Minami-Hashimoto Station is a station on the Sagami Line operated by JR East, in Chūō Ward, Sagamihara. It has an elevated station building that opened on October 3, 2006. On the east side of the station, many condominium buildings line the streets.",
+   "quotes": [
+    "南橋本駅（みなみはしもとえき）は、神奈川県相模原市中央区南橋本二丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
+    "10月3日：橋上駅舎供用開始。",
+    "駅東側には多くのマンションが建ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "10月3日：橋上駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南橋本駅",
+    111772890
+   ],
+   [
+    "中央区 (相模原市)",
+    112229503
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央区 (相模原市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_%28%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%29",
+    "revision": 112229503,
+    "revision_time": "2026-12-20T16:25:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE%E5%8C%BA+%28%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1132074",
+    "chars": 69
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、線路の上に架けられた通路の上に設けられた駅の建物である。",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大河原停留場",
+     "en": "Ōkawara Tram Stop"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "From Ōkawara Tram Stop via Sagamimachi Station to Minami-Hashimoto Station"
+   }
+  ]
  }
 }

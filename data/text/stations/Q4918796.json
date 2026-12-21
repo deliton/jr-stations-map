@@ -2,7 +2,7 @@
  "station_id": "Q4918796",
  "name_ja": "備中高梁駅",
  "town": "Q851675",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -423,5 +423,98 @@
  "kana": {
   "name_ja": "備中高梁駅",
   "kana": "びっちゅうたかはしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "高瀬舟",
+    "reading": null,
+    "term_en": "shallow-draft cargo boat",
+    "ja": "高瀬舟は高梁からの水運で使われた舟である。",
+    "en": "The shallow-draft cargo boat was used for water transport from Takahashi.",
+    "quotes": [
+     "高梁からの高瀬舟による水運が発達し、玉島港の繁栄に伴い高梁は物流拠点の地位を確立した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "4月11日：新駅舎使用開始、旧駅舎使用終了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備中高梁駅",
+    111255861
+   ],
+   [
+    "高梁市",
+    112224922
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高梁市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A2%81%E5%B8%82",
+    "revision": 112224922,
+    "revision_time": "2026-12-20T09:33:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A2%81%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 明治・大正",
+     "歴史 / 昭和",
+     "歴史 / 平成・令和"
+    ],
+    "qid": "Q851675",
+    "chars": 6064
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高梁川と城下町に息づく武家と商いの歴史",
+     "quotes": [
+      "備中松山藩が整備した城下町地区",
+      "高梁川を境に西側は毛利氏、東側は宇喜多氏によって分割支配された"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、江戸時代に備中松山藩が整備した城下町地区の北側と西側に広がる。明治時代以降に発展した新市街地には駅が位置し、城下町には古い町屋や武家屋敷が多く残る。",
+     "quotes": [
+      "新市街地エリアよりも北側及び西側のエリアは、主に江戸時代に備中松山藩が整備した城下町地区であり、古い建物が多く見られる。",
+      "駅周辺のエリアには栄町商店街、金融機関、高梁市役所等が立地するが、ここは明治時代以降に発展した新市街地である。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅舎は2015年4月11日に使用が始まった新駅舎である。駅は岡山県高梁市にあり、伯備線の駅として特急やくもや寝台特急サンライズ出雲が停車する。",
+     "quotes": [
+      "4月11日：新駅舎使用開始、旧駅舎使用終了。",
+      "「やくも」は1時間毎に運行されていて（岡山駅まで約35分）、岡山駅で山陽新幹線（東京・新大阪方面 - 博多・鹿児島中央方面）に接続する（新大阪駅まで約1時間30分）。"
+     ]
+    }
+   }
+  ]
  }
 }

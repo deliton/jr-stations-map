@@ -2,7 +2,7 @@
  "station_id": "Q1652443",
  "name_ja": "井野駅",
  "town": "Q336438",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,100 @@
  "kana": {
   "name_ja": "井野駅",
   "kana": "いのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上越線と両毛線の重複区間の駅",
+   "en": "Station in the section shared by the Jōetsu and Ryōmō Lines",
+   "quotes": [
+    "本区間は上越線開業以降上越線と両毛線の単線を並列させた重複区間となっていたが、上越線側（現下り線）のみに交換設備を設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "井野駅は1944年に信号場として開設された。1948年に旅客取り扱いを開始し、1957年に駅に変更された。",
+   "en": "Ino Station opened in 1944 as a signal station. In 1948 it began handling passengers, and in 1957 it was changed to a station.",
+   "quotes": [
+    "1944年（昭和19年）10月11日：信号場として開設。",
+    "1948年（昭和23年）12月25日：両毛線側（現上り線）のみにホームを設置し旅客取り扱い開始。",
+    "1957年（昭和32年）12月20日：信号場から駅に変更。現下り線にホームを設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "井野駅は群馬県高崎市井野町にあるJR東日本上越線の駅である。上越線に乗り入れる吾妻線と両毛線の列車も停車する。",
+   "en": "Ino Station is a JR East station on the Jōetsu Line in Takasaki, Gunma Prefecture. Trains of the Agatsuma Line and the Ryōmō Line, which run onto the Jōetsu Line, also stop here.",
+   "quotes": [
+    "井野駅（いのえき）は、群馬県高崎市井野町にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "上越線に乗り入れる吾妻線と両毛線の列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "重複区間",
+    "reading": null,
+    "term_en": "overlapping section",
+    "ja": "上越線と両毛線の単線を並列させた区間である。",
+    "en": "A section where the single tracks of the Jōetsu Line and the Ryōmō Line run side by side.",
+    "quotes": [
+     "本区間は上越線開業以降上越線と両毛線の単線を並列させた重複区間となっていたが、上越線側（現下り線）のみに交換設備を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "井野駅 (群馬県)",
+    109947014
+   ],
+   [
+    "高崎市",
+    111872959
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%B8%82",
+    "revision": 111872959,
+    "revision_time": "2026-11-23T05:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革 / 町村制施行前",
+     "歴史 / 沿革 / 高崎町",
+     "歴史 / 沿革 / 高崎市",
+     "歴史 / 都市名の由来",
+     "歴史 / 高崎市と群馬県庁",
+     "歴史 / 「平成の大合併」について （2000年代）"
+    ],
+    "qid": "Q336438",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2022,
+     "quote": "2022年（令和4年）3月19日：西口新駅舎の利用を開始。"
+    }
+   }
+  ]
  }
 }

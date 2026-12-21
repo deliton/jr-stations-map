@@ -2,7 +2,7 @@
  "station_id": "Q3557822",
  "name_ja": "下兵庫駅",
  "town": "Q842098",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -111,5 +111,92 @@
  "kana": {
   "name_ja": "下兵庫駅",
   "kana": "しもひょうごえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "下兵庫駅は和歌山県橋本市隅田町下兵庫にあり、西日本旅客鉄道和歌山線の駅である。駅の周りは田畑が広がり、所々に住宅が建つ。",
+   "en": "Shimohyōgo Station is in Hashimoto, Wakayama Prefecture, and is a station on the Wakayama Line of JR West. Fields spread around the station, and houses stand here and there.",
+   "quotes": [
+    "和歌山県橋本市隅田町下兵庫にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+    "田畑が広がり、所々に住宅が建つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "request station",
+    "ja": "地元が建設費を負担して建設された駅である。",
+    "en": "A station built with construction costs borne by the local community.",
+    "quotes": [
+     "地元が建設費529万円全額を負担して建設された請願駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下兵庫駅",
+    108701242
+   ],
+   [
+    "橋本市",
+    112204192
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "橋本市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E5%B8%82",
+    "revision": 112204192,
+    "revision_time": "2026-12-18T17:38:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A9%8B%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代・現代",
+     "歴史 / 行政の沿革",
+     "著名な出身者・ゆかりの人物 / 歴史上の人物"
+    ],
+    "qid": "Q842098",
+    "chars": 1699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "隅田村と駅の開業",
+     "quotes": [
+      "1968年（昭和43年）10月1日：日本国有鉄道和歌山線の隅田駅 - 橋本駅間に新設開業。地元が建設費529万円全額を負担して建設された請願駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "下兵庫駅の周辺は、紀の川沿いの交通と産業が発展した橋本市域の一部である。江戸時代には紀州藩領として街道交通と紀の川の水運を背景に商業が発展し、近代には鉄道が通じた。",
+     "quotes": [
+      "江戸時代には紀州藩領として、街道交通と紀の川の水運を背景に商業が発展した。",
+      "1898年（明治31年）4月11日、紀和鉄道の五条駅 - 橋本駅間が開業し、橋本に鉄道が通じた。"
+     ]
+    }
+   }
+  ]
  }
 }

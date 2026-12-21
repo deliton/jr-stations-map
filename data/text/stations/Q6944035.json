@@ -2,7 +2,7 @@
  "station_id": "Q6944035",
  "name_ja": "陸奥白浜駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -139,5 +139,106 @@
  "kana": {
   "name_ja": "陸奥白浜駅",
   "kana": "むつしらはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "陸奥白浜駅は青森県八戸市大字鮫町にあり、東日本旅客鉄道（JR東日本）八戸線の駅である。2024年10月1日からえきねっとQチケのサービスを開始している。",
+   "en": "Mutsu-Shirahama Station is in Hachinohe, Aomori Prefecture, and is a station on the Hachinohe Line of JR East. Since October 1, 2024, it has offered an online ticket service.",
+   "quotes": [
+    "陸奥白浜駅（むつしらはまえき）は、青森県八戸市大字鮫町字横道通にある、東日本旅客鉄道（JR東日本）八戸線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "八戸市",
+    "reading": "はちのへし",
+    "term_en": "Hachinohe",
+    "ja": "陸奥白浜駅がある青森県の市である。",
+    "en": "The city in Aomori Prefecture where Mutsu-Shirahama Station is located.",
+    "quotes": [
+     "陸奥白浜駅（むつしらはまえき）は、青森県八戸市大字鮫町字横道通にある"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸奥白浜駅",
+    110596612
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八戸市の歴史と鮫町の海岸",
+     "quotes": [
+      "陸奥白浜駅（むつしらはまえき）は、青森県八戸市大字鮫町字横道通にある、東日本旅客鉄道（JR東日本）八戸線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "駅の周りには大須賀海岸や白浜海水浴場がある。海水浴シーズンには海の家が営業される。",
+     "quotes": [
+      "大須賀海岸",
+      "白浜海水浴場",
+      "海水浴シーズンには海の家を営業。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "八戸線",
+     "text": "陸奥白浜駅が属する、JR東日本の路線である。",
+     "quotes": [
+      "東日本旅客鉄道（JR東日本）八戸線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q844689",
  "name_ja": "成瀬駅",
  "town": "Q210628",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -229,5 +229,92 @@
  "kana": {
   "name_ja": "成瀬駅",
   "kana": "なるせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の駅として開業した成瀬駅",
+   "en": "Naruse Station, which opened as a JNR station",
+   "quotes": [
+    "4月1日：国鉄の駅として十日市場駅と同時開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "成瀬駅がある町田市は、武蔵国多摩郡の南端に位置する。鎌倉時代より宿場町として機能し始めたものと考えられる。",
+   "en": "Machida, where Naruse Station is, lies at the southern edge of an old province. It is thought to have begun functioning as a post town from the Kamakura period.",
+   "quotes": [
+    "武蔵国多摩郡の南端に位置する。",
+    "鎌倉街道上道として定説化しているルートが本町田～小野路を通っており、鎌倉時代より宿場町として機能し始めたものと考えられる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "成瀬駅は東京都町田市にあり、東日本旅客鉄道の横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
+   "en": "Naruse Station is in Machida, Tokyo, and is a station on the Yokohama Line of JR East. Services running to and from Higashi-Kanagawa Station and trains running through to the Negishi Line via Yokohama Station stop here.",
+   "quotes": [
+    "成瀬駅（なるせえき）は、東京都町田市南成瀬一丁目にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
+    "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Direct shogunate domain",
+    "ja": "天領とは、幕府直轄領のことである。",
+    "en": null,
+    "quotes": [
+     "江戸時代初期、市域内の村の多くは幕府直轄領（天領）であった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "成瀬駅",
+    111725526
+   ],
+   [
+    "町田市",
+    112122319
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "町田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%BA%E7%94%B0%E5%B8%82",
+    "revision": 112122319,
+    "revision_time": "2026-12-12T10:42:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%BA%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から太平洋戦争まで",
+     "歴史 / 太平洋戦争後"
+    ],
+    "qid": "Q210628",
+    "chars": 2580
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A tenryō is a domain directly controlled by the shogunate."
+   }
+  ]
  }
 }

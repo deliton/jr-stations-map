@@ -2,7 +2,7 @@
  "town_id": "Q841309",
  "name_ja": "海南市",
  "name_en": "Kainan",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -92,7 +92,9 @@
    "quotes": [
     "弥生土器や古墳なども見られ古くから人間が生活した痕跡がうかがえる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "海南市は古くから都と白浜の湯治場の中継地として栄えていた。",
@@ -100,7 +102,9 @@
    "quotes": [
     "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "都と湯治場の中継地",
+   "title_en": "Relay stop between capital and spa town"
   },
   {
    "ja": "戦国時代に織田信長側と雑賀衆との合戦が行われた。",
@@ -108,7 +112,9 @@
    "quotes": [
     "戦国時代には全国を制覇しようと目論む織田信長側とこれを阻む雑賀衆との合戦も行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "戦国時代の合戦",
+   "title_en": "Battles of the Sengoku period"
   },
   {
    "ja": "江戸時代に紀州徳川家が黒江地区を紀州漆器の生産地として特別に保護し、同地区は大いに栄えた。",
@@ -116,9 +122,19 @@
    "quotes": [
     "江戸時代、紀州徳川家は黒江地区を紀州漆器の生産地として特別の保護を与え、大いに栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の黒江漆器",
+   "title_en": "Edo-period Kuroe lacquerware"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "古代の生活の痕跡"
+  }
+ ]
 }

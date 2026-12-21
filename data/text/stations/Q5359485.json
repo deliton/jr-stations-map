@@ -2,7 +2,7 @@
  "station_id": "Q5359485",
  "name_ja": "高城駅",
  "town": "Q199609",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,104 @@
  "kana": {
   "name_ja": "高城駅",
   "kana": "たかじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高城山子安観音にちなむ駅",
+   "en": "Station named after a hilltop Kannon temple",
+   "quotes": [
+    "駅名の由来は、所在地（開設当時は大分県大分郡桃園村大字千歳）の丘上に現存する「高城山子安観音」の名にちなむ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開設当時の所在地は大分県大分郡桃園村大字千歳であり、丘上に高城山子安観音が現存する。",
+   "en": "When the station opened, it was in Chitose, a village in Ōita Prefecture. A hilltop Kannon temple still stands there.",
+   "quotes": [
+    "駅名の由来は、所在地（開設当時は大分県大分郡桃園村大字千歳）の丘上に現存する「高城山子安観音」の名にちなむ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "高城駅は大分県大分市高城新町にあり、九州旅客鉄道（JR九州）日豊本線の駅である。大分スタジアムの最寄駅である。",
+   "en": "Takajō Station is in Takajō Shinmachi, Ōita City, Ōita Prefecture. It is a station on the Nippō Main Line, operated by JR Kyushu. It is the nearest station to a stadium.",
+   "quotes": [
+    "高城駅（たかじょうえき）は、大分県大分市高城新町にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2002年サッカーワールドカップも行われた大分スタジアム（愛称・ビッグアイ、命名権による呼称・レゾナックドーム大分）の最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "府内",
+    "reading": "ふない",
+    "term_en": "Funai",
+    "ja": "大分市に連なる城下町の町名である。",
+    "en": "The name of a castle-town district that extends into Ōita City.",
+    "quotes": [
+     "これが現在の大分市に連なる城下町のはじまりで、町の名を府内といった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "ビッグアイ",
+    "reading": null,
+    "term_en": "Big Eye",
+    "ja": "大分スタジアムの愛称である。",
+    "en": "The nickname of Ōita Stadium.",
+    "quotes": [
+     "2002年サッカーワールドカップも行われた大分スタジアム（愛称・ビッグアイ、命名権による呼称・レゾナックドーム大分）の最寄駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "6月2日：サッカーワールドカップにあわせて改築を行っていた駅舎竣工、南口を新設。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高城駅",
+    111014548
+   ],
+   [
+    "大分市",
+    112228313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大分市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E5%B8%82",
+    "revision": 112228313,
+    "revision_time": "2026-12-20T14:20:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%88%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代",
+     "歴史 / 市内の主な事件・事故・災害等",
+     "地域 / 歴史施設"
+    ],
+    "qid": "Q199609",
+    "chars": 2697
+   }
+  ],
+  "dropped": []
  }
 }

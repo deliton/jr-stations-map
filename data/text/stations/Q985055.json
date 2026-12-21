@@ -2,7 +2,7 @@
  "station_id": "Q985055",
  "name_ja": "駄科駅",
  "town": "Q841129",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,90 @@
  "kana": {
   "name_ja": "駄科駅",
   "kana": "だしなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駄科駅の周辺は、1927年に伊那電気鉄道の駅として開設された地域である。1943年に伊那電気鉄道線が飯田線の一部として国有化され、鉄道省の駅となった。",
+   "en": "The area around Dashina Station is a place that opened in 1927 as a station on a private railway. In 1943 the private railway line was nationalized as part of the Iida Line and became a Railway Ministry station.",
+   "quotes": [
+    "4月8日：伊那電気鉄道当駅 - 毛賀駅間延伸時に開設。一般駅。",
+    "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駄科駅は長野県飯田市にあり、東海旅客鉄道の飯田線が乗り入れる。1999年に待合所が竣工した。",
+   "en": "Dashina Station is in Iida, Nagano Prefecture, and is served by the Iida Line operated by JR Central. The waiting room was completed in 1999.",
+   "quotes": [
+    "駄科駅（だしなえき）は、長野県飯田市駄科下平にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "1999年（平成11年）2月1日：待合所竣工。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "駄科駅",
+    109689546
+   ],
+   [
+    "飯田市",
+    112198399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E5%B8%82",
+    "revision": 112198399,
+    "revision_time": "2026-12-18T08:46:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q841129",
+    "chars": 1374
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊那電気鉄道の開通と飯田線の国有化",
+     "quotes": [
+      "1927年（昭和2年）",
+      "4月8日：伊那電気鉄道当駅 - 毛賀駅間延伸時に開設。一般駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "交換設備",
+     "text": "交換設備は、列車同士がすれ違うための設備である。",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

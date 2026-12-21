@@ -2,7 +2,7 @@
  "station_id": "Q5332421",
  "name_ja": "越後鹿渡駅",
  "town": "Q1204292",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -191,5 +191,103 @@
  "kana": {
   "name_ja": "越後鹿渡駅",
   "kana": "えちごしかわたりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国有化と民営化を経た駅の歴史",
+   "en": "A station's history through nationalization and privatization",
+   "quotes": [
+    "1944年（昭和19年）6月1日：国有化により、運輸通信省（のちの日本国有鉄道）飯山線の駅となる。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "越後鹿渡駅は1927年に開業し、1944年に国有化されて飯山線の駅となる。",
+   "en": "Echigo-Shikawatari Station opened in 1927, and in 1944 it was nationalized and became a station on the Iiyama Line.",
+   "quotes": [
+    "1927年（昭和2年）11月6日：開業。",
+    "1944年（昭和19年）6月1日：国有化により、運輸通信省（のちの日本国有鉄道）飯山線の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "越後鹿渡駅は新潟県津南町にあり、東日本旅客鉄道の飯山線の駅である。現在の駅舎は2002年12月に完成した。",
+   "en": "Echigo-Shikawatari Station is in Tsunan, Niigata Prefecture, and is a station on the Iiyama Line operated by JR East. The current station building was completed in December 2002.",
+   "quotes": [
+    "越後鹿渡駅（えちごしかわたりえき）は、新潟県中魚沼郡津南町大字三箇にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "2002年（平成14年）12月：現在の駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Contracted-operation station",
+    "ja": "業務委託駅とは、貨物の取り扱いを廃止した後に駅の業務を委託した駅のことである。",
+    "en": "A contracted-operation station is a station whose operations were outsourced after freight handling was discontinued.",
+    "quotes": [
+     "1970年（昭和45年）12月21日：貨物の取り扱いを廃止。業務委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）12月：現在の駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越後鹿渡駅",
+    104776074
+   ],
+   [
+    "津南町",
+    112197999
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津南町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%8D%97%E7%94%BA",
+    "revision": 112197999,
+    "revision_time": "2026-12-18T08:18:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%8D%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市町村合併"
+    ],
+    "qid": "Q1204292",
+    "chars": 485
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託とは、駅員無配置駅となった後の駅の運営形態のことである。",
+     "quotes": [
+      "1982年（昭和57年）11月1日：荷物の扱いを廃止。駅員無配置駅となり、簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

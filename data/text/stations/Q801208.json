@@ -2,7 +2,7 @@
  "station_id": "Q801208",
  "name_ja": "武蔵浦和駅",
  "town": "Q134635",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,101 @@
  "kana": {
   "name_ja": "武蔵浦和駅",
   "kana": "むさしうらわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "武蔵浦和駅は、埼玉県さいたま市南区にあるJR東日本の駅である。駅ビルとして、ビーンズ武蔵浦和が使われている。",
+   "en": "Musashi-Urawa Station is a JR East station in Minami Ward, Saitama, Saitama Prefecture. A commercial facility serves as the station building.",
+   "quotes": [
+    "武蔵浦和駅（むさしうらわえき）は、埼玉県さいたま市南区別所七丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "1991年（平成3年）11月15日：駅ビル「武蔵浦和ウィセカンド」が「ビーンズ武蔵浦和」に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武蔵浦和駅",
+    111899256
+   ],
+   [
+    "さいたま市",
+    112197044
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さいたま市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82",
+    "revision": 112197044,
+    "revision_time": "2026-12-18T07:08:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q134635",
+    "chars": 6079
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "浦和市・大宮市の発展と駅の開業",
+     "quotes": [
+      "1985年（昭和60年）9月30日：埼京線の開通に伴い武蔵浦和駅が開業。田島信号場を当駅構内に統合する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "武蔵浦和駅の周辺は、埼京線の開通に伴い1985年に駅が開業した地域である。",
+     "quotes": [
+      "1985年（昭和60年）9月30日：埼京線の開通に伴い武蔵浦和駅が開業。田島信号場を当駅構内に統合する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "駅ナカ",
+     "text": "駅ナカは、駅の構内に設けられた店舗やオフィスを指す語である。",
+     "quotes": [
+      "2014年（平成26年）12月11日：耐震補強工事とともに実施されていた駅全面改修工事（床面を御影石化・トイレ拡張・みどりの窓口移設など）が完了し、店舗22店から構成される駅ナカ「ビーンズキッチン」が開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1987,
+     "quote": "6月28日：駅ビル「武蔵浦和ウィセカンド」が開業。"
+    }
+   }
+  ]
  }
 }

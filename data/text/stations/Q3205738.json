@@ -2,7 +2,7 @@
  "station_id": "Q3205738",
  "name_ja": "湯浅駅",
  "town": "Q1345625",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,84 @@
  "kana": {
   "name_ja": "湯浅駅",
   "kana": "ゆあさえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "湯浅は古来より熊野街道の宿駅として栄えており、有田地方の中心地のひとつとしても賑わいを見せるようになった。",
+   "en": "Yuasa has prospered since ancient times as a post town on the old pilgrimage road to Kumano, and has also become a bustling hub and one of the centers of the Arita area.",
+   "quotes": [
+    "湯浅は古来より熊野街道の宿駅として栄えており、紀州藩の有田代官所や明治・大正期の有田郡役所が置かれてからは有田地方の中心地のひとつとしても賑わいを見せるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "湯浅駅は和歌山県有田郡湯浅町にある、西日本旅客鉄道紀勢本線の駅である。特急「くろしお」の一部が停車する。",
+   "en": "Yuasa Station is a station on the Kisei Main Line of JR West in Yuasa, Wakayama Prefecture. Some limited express Kuroshio services stop here.",
+   "quotes": [
+    "湯浅駅（ゆあさえき）は、和歌山県有田郡湯浅町大字湯浅にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "湯浅町だけでなく広川町の中心にも近く、特急「くろしお」の一部が停車する（主に新大阪〜白浜間を運転する停車型タイプ）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯浅駅",
+    109776113
+   ],
+   [
+    "湯浅町",
+    112204271
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湯浅町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B5%85%E7%94%BA",
+    "revision": 112204271,
+    "revision_time": "2026-12-18T17:43:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%AF%E6%B5%85%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地区"
+    ],
+    "qid": "Q1345625",
+    "chars": 414
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "湯浅町・広川町の玄関口の歴史",
+     "quotes": [
+      "広川の河口に開けた湯浅・広川のかなり大きな集落の入口に当たり湯浅町・広川町の玄関口となっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2020,
+     "quote": "2020年（令和2年）：駅舎や湯浅町立図書館、観光交流センターなどの入る「湯浅 えき蔵」全面開業。"
+    }
+   }
+  ]
  }
 }

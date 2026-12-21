@@ -2,7 +2,7 @@
  "station_id": "Q11596577",
  "name_ja": "稲尾駅",
  "town": "Q385375",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,5 +165,103 @@
  "kana": {
   "name_ja": "稲尾駅",
   "kana": "いなおえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地域住民の請願により建設された駅",
+   "en": "Station built at residents' request",
+   "quotes": [
+    "地域住民の請願により建設された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大町市では、鎌倉時代に市場町が形成されて現在の大町市街の原型となった。江戸時代には千国街道の宿場・大町宿として整備され、物流の中継地点として栄えた。",
+   "en": "Ōmachi-shi developed in the Kamakura period, when the Ichiba market town formed, becoming the original form of the present Ōmachi urban area. In the Edo period it was developed as the Ōmachi post town on the Chikuni Highway and prospered as a relay point for distribution.",
+   "quotes": [
+    "鎌倉時代になると、仁科氏の城館「天正寺館」を中心に京に倣った都市計画が進められ市場町が形成され、現在の大町市街の原型となった。",
+    "江戸時代は千国街道の宿場・大町宿として整備され物流の中継地点として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "稲尾駅は、長野県大町市平稲尾にある、JR東日本大糸線の駅である。この駅すぐ横の踏切は、冬季通行止め（12 - 3月）となる。",
+   "en": "Inao Station is a station on the Ōito Line of JR East in Ōmachi-shi, Nagano Prefecture. The level crossing right beside this station is closed to traffic in winter (months 12 - 3).",
+   "quotes": [
+    "稲尾駅（いなおえき）は、長野県大町市平稲尾にある、東日本旅客鉄道（JR東日本）大糸線の駅である。駅番号は「20」。",
+    "この駅すぐ横の踏切は、冬季通行止め（12 - 3月）となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仁科御厨",
+    "reading": null,
+    "term_en": "Mikuriya estate",
+    "ja": "仁科御厨は、伊勢神宮領の荘園である。",
+    "en": null,
+    "quotes": [
+     "平安時代は豪族仁科氏が伊勢神宮領の荘園「仁科御厨」と皇室領の荘園「仁科荘」を治めた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "天正寺館",
+    "reading": null,
+    "term_en": "Fortified residence of a local clan",
+    "ja": "天正寺館は、仁科氏の城館である。",
+    "en": "It was a castle residence of a local clan.",
+    "quotes": [
+     "鎌倉時代になると、仁科氏の城館「天正寺館」を中心に京に倣った都市計画が進められ市場町が形成され、現在の大町市街の原型となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "稲尾駅",
+    110946175
+   ],
+   [
+    "大町市",
+    112198460
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大町市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%BA%E5%B8%82",
+    "revision": 112198460,
+    "revision_time": "2026-12-18T08:50:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近現代以降"
+    ],
+    "qid": "Q385375",
+    "chars": 574
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Mikuriya estate was a shōen, a manor, under the Ise Grand Shrine."
+   }
+  ]
  }
 }

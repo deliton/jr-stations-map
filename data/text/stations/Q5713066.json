@@ -2,7 +2,7 @@
  "station_id": "Q5713066",
  "name_ja": "艫作駅",
  "town": "Q1347642",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,5 +169,77 @@
  "kana": {
   "name_ja": "艫作駅",
   "kana": "へなしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "町村制の施行と深浦町の歩み",
+   "en": "Town System and Fukaura's History",
+   "quotes": [
+    "町村制の施行により深浦村、広戸村、追良瀬村、横磯村、月屋村、艫作村が合併して深浦村が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "艫作駅は青森県西津軽郡深浦町にあり、五能線の駅である。普通列車のみ停車する。",
+   "en": "Henashi Station is in Fukaura, Aomori Prefecture, and is a station on the Gonō Line. Only local trains stop here.",
+   "quotes": [
+    "艫作駅（へなしえき）は、青森県西津軽郡深浦町大字艫作字清滝にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "普通列車のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "11月ごろ：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "艫作駅",
+    111955737
+   ],
+   [
+    "深浦町",
+    112191565
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "深浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%B5%A6%E7%94%BA",
+    "revision": 112191565,
+    "revision_time": "2026-12-17T20:02:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%B1%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347642",
+    "chars": 525
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは1889年に艫作村などが合併して深浦村となった地域である。",
+     "quotes": [
+      "町村制の施行により深浦村、広戸村、追良瀬村、横磯村、月屋村、艫作村が合併して深浦村が発足。"
+     ]
+    }
+   }
+  ]
  }
 }

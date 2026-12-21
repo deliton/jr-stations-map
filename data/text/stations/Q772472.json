@@ -2,7 +2,7 @@
  "station_id": "Q772472",
  "name_ja": "東上駅",
  "town": "Q389495",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -206,5 +206,107 @@
  "kana": {
   "name_ja": "東上駅",
   "kana": "とうじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東上駅の開業と豊川鉄道",
+   "en": "Opening of Tōjō Station and Its Private Railway",
+   "quotes": [
+    "当駅を開設した豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東上駅は豊川市の北東部にあたる一宮地区（旧・宝飯郡一宮町域）に位置する。1898年4月25日に豊川鉄道の駅として開設された。",
+   "en": "Tōjō Station is located in the northeastern district of Toyokawa City, in the former territory of Ichinomiya Town. It opened on April 25, 1898, as a station of a private railway company.",
+   "quotes": [
+    "豊川市の北東部にあたる一宮地区（旧・宝飯郡一宮町域）に位置し、駅の辰野方には豊川市と新城市の境界が通る。",
+    "1898年（明治31年）4月25日：豊川鉄道の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東上駅は愛知県豊川市にある、東海旅客鉄道（JR東海）飯田線の駅である。2025年3月15日からICカード「TOICA」が利用可能となっている。",
+   "en": "Tōjō Station is a station on the Iida Line, operated by JR Central, in Toyokawa City, Aichi Prefecture. Since March 15, 2025, the IC card TOICA has been available.",
+   "quotes": [
+    "東上駅（とうじょうえき）は、愛知県豊川市東上町東京寺（とうきょうじ）にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2025年（令和7年）3月15日：ICカード「TOICA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "豊川鉄道",
+    "reading": null,
+    "term_en": "Former private railway",
+    "ja": "豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。",
+    "en": "The former private railway operated the Toyohashi–Ōmi section, now the southern part of the Iida Line.",
+    "quotes": [
+     "当駅を開設した豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "CTC",
+    "reading": null,
+    "term_en": "Centralized traffic control",
+    "ja": "CTCは、飯田線南部への導入が記された列車集中制御装置のことである。",
+    "en": "CTC refers to the centralized train control system, the introduction of which to the southern Iida Line is recorded.",
+    "quotes": [
+     "1984年（昭和59年）2月24日：飯田線南部への列車集中制御装置 (CTC) 導入に伴い、無人駅化。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "姫街道",
+    "reading": null,
+    "term_en": "Princess Road",
+    "ja": "姫街道は、豊川稲荷などに向かう脇街道であり、本坂道とも呼ばれる。",
+    "en": "The Princess Road is a side road leading to Toyokawa Inari and others, and it is also called by another road name.",
+    "quotes": [
+     "豊川稲荷などに向かう脇街道である姫街道（本坂道）も利用され、御油宿は追分宿として機能し、4軒の本陣があった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東上駅",
+    109946785
+   ],
+   [
+    "豊川市",
+    112200596
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊川市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E5%B8%82",
+    "revision": 112200596,
+    "revision_time": "2026-12-18T11:54:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q389495",
+    "chars": 2815
+   }
+  ],
+  "dropped": []
  }
 }

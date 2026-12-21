@@ -2,7 +2,7 @@
  "station_id": "Q899270",
  "name_ja": "厚内駅",
  "town": "Q1186198",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -159,5 +159,76 @@
  "kana": {
   "name_ja": "厚内駅",
   "kana": "あつないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名は所在地名に由来する",
+   "en": "The Station Name Comes from the Place",
+   "quotes": [
+    "所在地名より。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "厚内駅は1903年（明治36年）12月25日に北海道官設鉄道浦幌～音別間の開業にともない設置された駅である。駅名は所在地名に由来する。",
+   "en": "Atsunai Station opened in 1903 (Meiji 36) on December 25, when the Urahoro to Onbetsu section of the Hokkaido Government Railway opened. The station name comes from the name of the place where it stands.",
+   "quotes": [
+    "1903年（明治36年）12月25日：北海道官設鉄道浦幌～音別間開業にともない設置。一般駅。",
+    "所在地名より。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "厚内駅",
+    109482031
+   ],
+   [
+    "浦幌町",
+    112191490
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浦幌町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%B9%8C%E7%94%BA",
+    "revision": 112191490,
+    "revision_time": "2026-12-17T19:51:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%A6%E5%B9%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1186198",
+    "chars": 591
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "厚内駅は浦幌町にあり、北海道旅客鉄道根室本線の駅である。駅の周りには厚内の町があり、池田警察署厚内駐在所や厚内郵便局などがある。",
+     "quotes": [
+      "厚内駅（あつないえき）は、北海道十勝郡浦幌町字厚内にある北海道旅客鉄道（JR北海道）根室本線の駅である。",
+      "厚内の町がある。",
+      "池田警察署厚内駐在所",
+      "厚内郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

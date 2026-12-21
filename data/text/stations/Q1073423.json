@@ -2,7 +2,7 @@
  "station_id": "Q1073423",
  "name_ja": "甲子園口駅",
  "town": "Q243853",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -365,5 +365,108 @@
  "kana": {
   "name_ja": "甲子園口駅",
   "kana": "こうしえんぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "周辺の開発と甲子園口駅",
+   "en": "Surrounding Development and Kōshienguchi Station",
+   "quotes": [
+    "1933年に甲子園口土地区画整理組合が設立され、周辺の開発が推進されるようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "甲子園口駅の周辺は、1933年に甲子園口土地区画整理組合が設立されて開発が推進された地域である。第二次世界大戦下には、阪神武庫川線に甲子園口駅を設けて省線との接続を図る計画もあった。",
+   "en": "The area around Kōshienguchi Station was developed after the Kōshienguchi Land Readjustment Association was established in 1933 to promote development. During the Second World War, there was also a plan to set up a station on a planned private railway line to connect with the national railway lines.",
+   "quotes": [
+    "1933年に甲子園口土地区画整理組合が設立され、周辺の開発が推進されるようになった。",
+    "第二次世界大戦下の軍需工場輸送で、阪神武庫川線に甲子園口駅を設け、省線（鉄道省線、後の日本国有鉄道）との接続を図る計画があった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "甲子園口駅は西宮市にあるJR西日本東海道本線の駅である。跡地に建設された新駅舎は2014年3月22日に使用開始となった。",
+   "en": "Kōshienguchi Station is a station in Nishinomiya on the Tōkaidō Main Line operated by JR West. The new station building, built on the former site, began operation on March 22, 2014.",
+   "quotes": [
+    "甲子園口駅（こうしえんぐちえき）は、兵庫県西宮市甲子園口二丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "北側駅舎は木造洋館が用いられていたが、老朽化のため取り壊された。跡地に建設された新駅舎は2014年3月22日に使用開始となり、駅事務室とみどりの窓口が南口駅舎から移転してきている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "甲子園口",
+    "reading": null,
+    "term_en": "Kōshienguchi",
+    "ja": "駅名の由来となった、一帯の地名としての甲子園を指す。",
+    "en": "Refers to the district name that gave the station its name.",
+    "quotes": [
+     "駅名の「甲子園口」は一帯の地名としての甲子園に由来する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "甲子園口駅",
+    111115827
+   ],
+   [
+    "西宮市",
+    112238049
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%AE%AE%E5%B8%82",
+    "revision": 112238049,
+    "revision_time": "2026-12-21T11:40:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 行政区画の変遷",
+     "歴史 / 主な事件・事故・出来事"
+    ],
+    "qid": "Q243853",
+    "chars": 3901
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "西宮七園",
+     "text": "甲東園や甲子園など7つの住宅街の総称で、いずれも高級住宅街として知られている。",
+     "quotes": [
+      "「甲東園」・「甲子園」・「甲陽園」・「苦楽園」・「香櫨園」・「甲風園」・「昭和園」は総称して『西宮七園』と呼ばれ、いずれも高級住宅街として知られている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2015,
+     "quote": "7月7日：南口に駅ビル「ビエラ甲子園口」が開業し、駅改良工事が終了。"
+    }
+   }
+  ]
  }
 }

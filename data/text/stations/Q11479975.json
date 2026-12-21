@@ -2,7 +2,7 @@
  "station_id": "Q11479975",
  "name_ja": "市ノ瀬駅",
  "town": "Q1204435",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -131,5 +131,81 @@
  "kana": {
   "name_ja": "市ノ瀬駅",
   "kana": "いちのせえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "市ノ瀬駅の周りは常葉川に沿って開けた市之瀬平の中にある集落である。駅は集落の北西の外れに位置する。",
+   "en": "Ichinose Station is in a settlement on a plain opened up along a river. The station is located at the northwestern edge of the settlement.",
+   "quotes": [
+    "常葉川に沿って市之瀬平と呼ばれる平地が開けた中に市之瀬の集落はあり、駅は集落の北西の外れにある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "市ノ瀬駅は山梨県南巨摩郡身延町にあり、東海旅客鉄道（JR東海）身延線の駅である。駅の周辺には4・5軒の人家や石材屋が見える。",
+   "en": null,
+   "quotes": [
+    "市ノ瀬駅（いちのせえき）は、山梨県南巨摩郡身延町市之瀬にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "駅の周辺に4・5軒の人家や石材屋が見える他、駅の南200m程の場所や駅から常葉川を渡った対岸の国道300号沿いに、建物が多く見られる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市ノ瀬駅",
+    109939236
+   ],
+   [
+    "身延町",
+    112163853
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "身延町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E7%94%BA",
+    "revision": 112163853,
+    "revision_time": "2026-12-15T15:43:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BA%AB%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204435",
+    "chars": 1606
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富士身延鉄道の停留場から身延線の駅へ",
+     "quotes": [
+      "1938年（昭和13年）10月1日：富士身延鉄道を鉄道省（国鉄の前身）が借り上げ。同時に駅に昇格。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "Japanese left in English",
+    "item": "Ichinose Station is in Minobu, Yamanashi Prefecture, and is a station on the Minobu Line of JR Central. Around the station, 4・5 houses and a stonemason's shop can be seen."
+   }
+  ]
  }
 }

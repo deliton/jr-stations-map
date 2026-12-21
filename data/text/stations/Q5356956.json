@@ -2,7 +2,7 @@
  "station_id": "Q5356956",
  "name_ja": "肥前大浦駅",
  "town": "Q1206942",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,98 @@
  "kana": {
   "name_ja": "肥前大浦駅",
   "kana": "ひぜんおおうらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "肥前大浦駅は1934年に一般駅として開設された。当駅は佐賀県最南端の駅であり、隣の小長井駅との間に佐賀県と長崎県の県境がある。",
+   "en": "Hizen-Ōura Station opened as an ordinary station in 1934. As the southernmost station in Saga Prefecture, it sits beside Konagai Station, and the border between Saga Prefecture and Nagasaki Prefecture lies between the two.",
+   "quotes": [
+    "1934年（昭和9年）12月1日：鉄道省長崎本線多良駅 - 湯江駅間開通（現・長崎本線が長与駅経由で全通）に伴い、一般駅として開設。",
+    "佐賀県最南端の駅で、当駅と隣の小長井駅の間に佐賀県・長崎県の県境がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "肥前大浦駅は佐賀県藤津郡太良町にあり、九州旅客鉄道（JR九州）長崎本線の駅である。普通列車のみが停車する駅である。",
+   "en": "Hizen-Ōura Station is in Tara, Saga Prefecture, and is a station on the Nagasaki Main Line of JR Kyushu. Only local trains stop at this station.",
+   "quotes": [
+    "肥前大浦駅（ひぜんおおうらえき）は、佐賀県藤津郡太良町大字大浦丙にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "普通列車のみが停車する駅で、肥前浜方面からの列車の一部が折返すほか、1本のみ当駅始発諫早行列車設定がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "県境",
+    "reading": null,
+    "term_en": "prefectural border",
+    "ja": "肥前大浦駅と小長井駅の間にある、佐賀県と長崎県の境界である。",
+    "en": "The boundary between Saga Prefecture and Nagasaki Prefecture, located between Hizen-Ōura Station and Konagai Station.",
+    "quotes": [
+     "当駅と隣の小長井駅の間に佐賀県・長崎県の県境がある。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "1983年1月から駅員が配置されない駅となったことを指す。",
+    "en": "A station that has had no station staff assigned since January 1983.",
+    "quotes": [
+     "1983年（昭和58年）1月：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前大浦駅",
+    111737884
+   ],
+   [
+    "太良町",
+    112227834
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "太良町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E8%89%AF%E7%94%BA",
+    "revision": 112227834,
+    "revision_time": "2026-12-20T13:44:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%AA%E8%89%AF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1206942",
+    "chars": 262
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開設から県境の駅へ至る歴史",
+     "quotes": [
+      "1934年（昭和9年）12月1日：鉄道省長崎本線多良駅 - 湯江駅間開通（現・長崎本線が長与駅経由で全通）に伴い、一般駅として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

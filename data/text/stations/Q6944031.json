@@ -2,7 +2,7 @@
  "station_id": "Q6944031",
  "name_ja": "陸奥鶴田駅",
  "town": "Q2358964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,107 @@
  "kana": {
   "name_ja": "陸奥鶴田駅",
   "kana": "むつつるだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "陸奥鶴田駅は1918年に陸奥鉄道の駅として開業した。周辺は鶴田村が1889年に町村制の施行により発足し、1941年に町制施行して鶴田町となった地域である。",
+   "en": "Mutsu-Tsuruda Station opened in 1918 as a station on a private railway line. The surrounding area was a village established in 1889 under the town and village system, and it became Tsuruta Town in 1941 after adopting town status.",
+   "quotes": [
+    "1918年（大正7年）9月25日：陸奥鉄道の駅として開業。",
+    "1889年（明治22年）4月1日 - 町村制の施行により鶴田村、強巻村、大巻村、大性村、菖蒲川村、鶴泊村が合併して鶴田村が発足。この時点で面積は11.70k㎡。",
+    "1941年（昭和16年）10月1日 - 鶴田村が町制施行して鶴田町となる。なお、北津軽郡内での町制施行は、当町が最後である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "陸奥鶴田駅は青森県北津軽郡鶴田町にある、JR東日本五能線の駅である。1999年に供用を開始した新駅舎が使われ、普通列車のほか、臨時快速「リゾートしらかみ」が停車する。",
+   "en": "Mutsu-Tsuruda Station is a JR East station on the Gonō Line in Tsuruta, Aomori Prefecture. A new station building, in use since 1999, serves local trains, and an extra rapid train service stops here.",
+   "quotes": [
+    "陸奥鶴田駅（むつつるだえき）は、青森県北津軽郡鶴田町大字鶴田字前田にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "鶴田町の中心に近く、普通列車のほか、臨時快速「リゾートしらかみ」が停車する。",
+    "1999年（平成11年）1月26日：鶴田町コミュニティプラザ併設の新駅舎が完成し、供用を開始。同時に旧駅舎取り壊し。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "丹頂地下道",
+    "reading": null,
+    "term_en": "Red-crowned crane underpass",
+    "ja": "丹頂地下道は、駅の東西をつなぐ地下道である。",
+    "en": "This underpass links the east and west sides of the station.",
+    "quotes": [
+     "1996年（平成8年）4月：駅の東西をつなぐ「丹頂地下道」が完成。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）1月26日：鶴田町コミュニティプラザ併設の新駅舎が完成し、供用を開始。同時に旧駅舎取り壊し。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸奥鶴田駅",
+    111956110
+   ],
+   [
+    "鶴田町",
+    112191577
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鶴田町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E7%94%B0%E7%94%BA",
+    "revision": 112191577,
+    "revision_time": "2026-12-17T20:04:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B6%B4%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q2358964",
+    "chars": 625
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と町の変遷",
+     "quotes": [
+      "1918年（大正7年）9月25日：陸奥鉄道の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託は、乗車券の販売を委託する形で行われる業務である。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：交換設備を撤去し、駅員無配置駅となる（簡易委託化）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

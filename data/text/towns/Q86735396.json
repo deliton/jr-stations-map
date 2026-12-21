@@ -2,7 +2,7 @@
  "town_id": "Q86735396",
  "name_ja": "島屋",
  "name_en": "Shimaya",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,9 @@
    "quotes": [
     "元は西成郡島屋新田・恩貴島新田・南新田のそれぞれ一部。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "宝暦年間（1751年-1763年）に島屋市兵衛によって新田開発が行われた。",
@@ -65,7 +67,9 @@
    "quotes": [
     "宝暦年間（1751年-1763年）に島屋市兵衛によって新田開発が行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "宝暦年間の新田開発",
+   "title_en": null
   },
   {
    "ja": "町名は島屋の屋号に由来した。",
@@ -73,7 +77,9 @@
    "quotes": [
     "町名は島屋の屋号に由来する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "町名の由来",
+   "title_en": "Origin of the town name"
   }
  ],
  "dropped": [
@@ -88,5 +94,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "島屋の旧地名"
+  }
+ ]
 }

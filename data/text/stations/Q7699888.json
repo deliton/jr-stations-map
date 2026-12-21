@@ -2,7 +2,7 @@
  "station_id": "Q7699888",
  "name_ja": "天神山駅",
  "town": "Q990455",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,80 @@
  "kana": {
   "name_ja": "天神山駅",
   "kana": "てんじんやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大神氏庶家の山城と島津軍の侵攻",
+   "en": "Mountain Castle of an Ōga Branch Family and Shimazu Invasion",
+   "quotes": [
+    "国司大神良臣の子孫の庶家が、松ヶ尾城、鳥ヶ鼻塞を建造した。",
+    "薩摩の島津軍が豊後国を侵攻したときには、大友氏と大神氏庶家、地元の農民がともに戦いに尽力し、島津軍を撤退させている（天正の戦）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "由布市の地域は古墳時代に大分国造、大化以降は豊後国にあった。江戸時代には大分郡の阿南郷・賀来郷、速見郡の由布郷と呼ばれ、行政はおおむね岡藩が行っていた。",
+   "en": "In the Kofun period, the area of Yufu was part of the Ōita regional chiefdom, and after 645 it lay in Bungo Province. In the Edo period it was known as the Anan, Kaku and Yufu districts, and the local feudal domain mostly administered it.",
+   "quotes": [
+    "古墳時代は大分国造、大化以降は豊後国にあり、奈良時代には大分郡の柚富郷と呼ばれていた。",
+    "江戸時代には、地域により大分郡の阿南郷・賀来郷、速見郡の由布郷と呼ばれており、行政はおおむね岡藩が行っていた（『豊後国志』）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天神山駅",
+    110358967
+   ],
+   [
+    "由布市",
+    112228364
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由布市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E5%B8%82",
+    "revision": 112228364,
+    "revision_time": "2026-12-20T14:25:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%B8%83%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 近現代 / 主な出来事"
+    ],
+    "qid": "Q990455",
+    "chars": 1111
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "天神山駅は大分県由布市にある、JR九州久大本線の駅である。駅の周辺には由布市立庄内中学校、庄内郵便局、由布市役所本庁（旧・庄内町役場）などがある。",
+     "quotes": [
+      "天神山駅（てんじんやまえき）は、大分県由布市庄内町西長宝（にしちょうほう）にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+      "由布市立庄内中学校",
+      "庄内郵便局",
+      "由布市役所本庁（旧・庄内町役場）"
+     ]
+    }
+   }
+  ]
  }
 }

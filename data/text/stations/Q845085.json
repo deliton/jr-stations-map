@@ -2,7 +2,7 @@
  "station_id": "Q845085",
  "name_ja": "新町駅",
  "town": "Q336438",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -314,5 +314,107 @@
  "kana": {
   "name_ja": "新町駅",
   "kana": "しんまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新町駅は群馬県高崎市新町にあり、JR東日本とJR貨物の高崎線の駅である。上野駅発着系統や湘南新宿ライン、上野東京ラインが停車する。",
+   "en": "Shinmachi Station is in Shinmachi, Takasaki, Gunma Prefecture, and is a Takasaki Line station of JR East and JR Freight. Services to and from Ueno Station, the Shōnan-Shinjuku Line and the line connecting Ueno and Tokyo stop here.",
+   "quotes": [
+    "新町駅（しんまちえき）は、群馬県高崎市新町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）高崎線の駅である。",
+    "上野駅発着系統のほか、新宿駅経由で東海道線に直通する湘南新宿ライン、上野駅・東京駅経由で東海道線に直通する上野東京ラインが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "CTC化",
+    "reading": null,
+    "term_en": "CTC conversion",
+    "ja": "CTC化により、当駅での運転取扱業務が終了した。",
+    "en": "Train operation work at this station ended with the CTC conversion.",
+    "quotes": [
+     "3月：高崎線CTC化により、当駅での運転取扱業務が終了（北藤岡駅の信号制御も当駅が行っていた）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新町駅",
+    111903049
+   ],
+   [
+    "高崎市",
+    111872959
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%B8%82",
+    "revision": 111872959,
+    "revision_time": "2026-11-23T05:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革 / 町村制施行前",
+     "歴史 / 沿革 / 高崎町",
+     "歴史 / 沿革 / 高崎市",
+     "歴史 / 都市名の由来",
+     "歴史 / 高崎市と群馬県庁",
+     "歴史 / 「平成の大合併」について （2000年代）"
+    ],
+    "qid": "Q336438",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高崎線の開業と新町の変遷",
+     "quotes": [
+      "1883年（明治16年）12月27日：日本鉄道本庄駅 - 当駅間開通と同時に開業。群馬県内および北関東（群馬県・栃木県・茨城県）で最初に開業した駅となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新町駅は1883年に開業した。駅の周辺は旧新町として、2006年に高崎市に編入された地域である。",
+     "quotes": [
+      "1883年（明治16年）12月27日：日本鉄道本庄駅 - 当駅間開通と同時に開業。群馬県内および北関東（群馬県・栃木県・茨城県）で最初に開業した駅となった。",
+      "2006年（平成18年）1月23日：群馬郡倉渕村・箕郷町・群馬町・多野郡新町を編入。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "みどりの窓口は、駅の窓口の名称である。",
+     "quotes": [
+      "1987年（昭和62年）",
+      "2月1日：みどりの窓口開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

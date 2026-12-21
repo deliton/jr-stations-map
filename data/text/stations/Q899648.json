@@ -2,7 +2,7 @@
  "station_id": "Q899648",
  "name_ja": "前沢駅",
  "town": "Q386052",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,7 +196,7 @@
   {
    "year": 2005,
    "ja": "前沢駅の新駅舎・東西交流通路（ぽっぽ）が完成する。",
-   "en": null,
+   "en": "Poppo, the new station building and east-west passage at Maesawa Station, is completed.",
    "quote": "2005年（平成17年）12月10日：新駅舎・東西交流通路（ぽっぽ）が完成。",
    "source": "S1"
   },
@@ -262,5 +262,89 @@
  "kana": {
   "name_ja": "前沢駅",
   "kana": "まえさわえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "前沢町の中心地",
+   "en": "Center of Maesawa Town",
+   "quotes": [
+    "旧・前沢町の中心地に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1955年に古城村・白山村および東磐井郡生母村と合併して新制の前沢町が発足した地域である。",
+   "en": "This is the area where the new Maesawa Town was formed in 1955 when it merged with Hakusan and other villages.",
+   "quotes": [
+    "1955年（昭和30年） 古城村・白山村および東磐井郡生母村と合併し、新制の前沢町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "前沢駅",
+    106600597
+   ],
+   [
+    "奥州市",
+    112191682
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "奥州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A5%A5%E5%B7%9E%E5%B8%82",
+    "revision": 112191682,
+    "revision_time": "2026-12-17T20:17:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A5%A5%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革 / 原始",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世",
+     "歴史 / 沿革 / 近代",
+     "歴史 / 沿革 / 戦後 - 現代",
+     "観光 / 歴史的・文化的建造物",
+     "観光 / 歴史的・文化的建造物 / テーマパーク・レジャー施設"
+    ],
+    "qid": "Q386052",
+    "chars": 6161
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "前沢駅は岩手県奥州市にあるJR東日本東北本線の駅である。2005年に新駅舎と東西交流通路（ぽっぽ）が完成した。",
+     "quotes": [
+      "前沢駅（まえさわえき）は、岩手県奥州市前沢字三日町浦にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+      "2005年12月10日：新駅舎・東西交流通路（ぽっぽ）が完成。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 2005,
+     "quote": "2005年12月10日：新駅舎・東西交流通路（ぽっぽ）が完成。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

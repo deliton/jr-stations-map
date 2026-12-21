@@ -2,7 +2,7 @@
  "station_id": "Q6378126",
  "name_ja": "勝間駅",
  "town": "Q643929",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,117 @@
  "kana": {
   "name_ja": "勝間駅",
   "kana": "かつまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩徳西線の延伸に伴う開設と岩徳線への所属",
+   "en": "Opening on the extension of a western line and assignment to the Gantoku Line",
+   "quotes": [
+    "3月28日：鉄道省岩徳西線周防花岡駅 - 高水駅間延伸に伴い開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "周南",
+    "reading": null,
+    "term_en": "Southern region of a former province",
+    "ja": "周防国の南部という意味で、山口県の瀬戸内海沿岸の広い地域を指す名称である。",
+    "en": "The southern part of a former province, a name for the wide coastal area of Yamaguchi Prefecture along the Seto Inland Sea.",
+    "quotes": [
+     "「周南」とは周防国の南部という意味で（方角地名）、山口県の瀬戸内海沿岸の広い地域を指す名称（広域地名）として使用されてきた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Entrusted simple station",
+    "ja": "駅員を置かず、駅前の商店で乗車券を販売する駅である。",
+    "en": "A station with no station staff, where tickets are sold at shops in front of the station.",
+    "quotes": [
+     "1971年（昭和46年）3月1日：荷物扱い廃止。駅員無配置駅となり、駅前の商店で乗車券を販売する簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "勝間駅",
+    110555786
+   ],
+   [
+    "周南市",
+    112225324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "周南市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%B8%82",
+    "revision": 112225324,
+    "revision_time": "2026-12-20T10:07:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%A8%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世・近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 周南合併"
+    ],
+    "qid": "Q643929",
+    "chars": 2860
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "勝間駅の周辺は、1932年に岩徳西線として櫛ケ浜駅 - 周防花岡駅間が開業して以降、鉄道路線の沿線となった地域である。",
+     "quotes": [
+      "1932年（昭和7年）5月 - 岩徳西線として櫛ケ浜駅 - 周防花岡駅間が開業（現在の岩徳線）。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "勝間駅は、周南市にある西日本旅客鉄道岩徳線の駅である。駅の周辺には周南カントリー倶楽部、周南市立勝間小学校、熊毛神社、国道2号がある。",
+     "quotes": [
+      "勝間駅（かつまえき）は、山口県周南市大字呼坂字西下馬場（旧・熊毛町）にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+      "周南カントリー倶楽部",
+      "周南市立勝間小学校",
+      "熊毛神社",
+      "国道2号"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "周南合併",
+     "text": "周南地区の市町合併を指す呼称である。",
+     "quotes": [
+      "周南地区の市町合併は周南合併と呼ばれ、 2003年（平成15年）4月の周南市の誕生は、いわゆる「平成の大合併」の、山口県内における初の事例となった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7446505",
  "name_ja": "瀬辺地駅",
  "town": "Q1347692",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,86 @@
  "kana": {
   "name_ja": "瀬辺地駅",
   "kana": "せへじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "瀬辺地駅は青森県東津軽郡蓬田村にある駅である。1889年の町村制施行により、瀬辺地村は蓬田村の一部となる。",
+   "en": "Seheji Station is a station in Yomogita, Aomori Prefecture. In 1889, under the town and village system, Seheji Village became part of Yomogita.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制の施行により、東津軽郡蓬田村、長科村、中沢村、阿弥陀川村、郷沢村、瀬辺地村及び広瀬村を廃し、その区域をもって東津軽郡蓬田村を設置する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "瀬辺地駅は青森県東津軽郡蓬田村にあり、東日本旅客鉄道津軽線の駅である。駅の周辺では国道280号が通る。",
+   "en": "Seheji Station is in Yomogita, Aomori Prefecture, and is a station on the JR East Tsugaru Line. Kokudō 280 runs through the area around the station.",
+   "quotes": [
+    "瀬辺地駅（せへじえき）は、青森県東津軽郡蓬田村大字瀬辺地字田浦にある、東日本旅客鉄道（JR東日本）津軽線の駅である。",
+    "国道280号"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬辺地駅",
+    109084646
+   ],
+   [
+    "蓬田村",
+    112191558
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蓬田村",
+    "url": "https://ja.wikipedia.org/wiki/%E8%93%AC%E7%94%B0%E6%9D%91",
+    "revision": 112191558,
+    "revision_time": "2026-12-17T20:01:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%93%AC%E7%94%B0%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347692",
+    "chars": 123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本国有鉄道から東日本旅客鉄道への移行",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託とは、駅の業務を外部に委託して行う形態のことである。",
+     "quotes": [
+      "1967年（昭和42年）4月1日：無人（簡易委託）化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

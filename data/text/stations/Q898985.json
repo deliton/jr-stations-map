@@ -2,7 +2,7 @@
  "station_id": "Q898985",
  "name_ja": "伊予白滝駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,99 @@
  "kana": {
   "name_ja": "伊予白滝駅",
   "kana": "いよしらたきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "愛媛鉄道の途中駅、加屋駅として開業",
+   "en": "Opened as Kaya Station on a private railway",
+   "quotes": [
+    "1918年（大正7年）の2月14日に愛媛鉄道が長浜町駅（現在の伊予長浜駅）から大洲駅（現在の伊予大洲駅）までを開通させたのに伴い愛媛鉄道の途中駅、加屋駅（かやえき）として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は肱川の作った平地にあたり、比較的人家が多い。大洲市は藩政期に大洲藩に属していた。",
+   "en": null,
+   "quotes": [
+    "当駅の周辺は肱川の作った平地にあたり比較的人家が多く駅前は商店街である（ただし商店数は多くない）。",
+    "藩政期は大洲藩に属した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は愛媛県大洲市白滝にあり、予讃線の駅である。駅の周辺は比較的人家が多く、駅前は商店街である。",
+   "en": null,
+   "quotes": [
+    "伊予白滝駅（いよしらたきえき）は、愛媛県大洲市白滝にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "当駅の周辺は肱川の作った平地にあたり比較的人家が多く駅前は商店街である（ただし商店数は多くない）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "愛ある伊予灘線",
+    "reading": null,
+    "term_en": "Nickname for a Yosan Line section",
+    "ja": "予讃線の伊予市・伊予長浜・伊予大洲間の愛称である。",
+    "en": "The nickname for the Yosan Line between a city station, Iyo-Nagahama and Iyo-Ōzu.",
+    "quotes": [
+     "2014年（平成26年）3月15日：予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予白滝駅",
+    111808002
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station lies on a plain formed by a river, and has relatively many houses. Ōzu City belonged to the local feudal domain during the feudal period."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "The station is in Ōzu City, Ehime Prefecture, and is a station on the Yosan Line. The area around the station has relatively many houses, and the front of the station is a shopping street."
+   }
+  ]
  }
 }

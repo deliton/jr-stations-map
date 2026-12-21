@@ -2,7 +2,7 @@
  "station_id": "Q845007",
  "name_ja": "竹沢駅",
  "town": "Q935037",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,77 @@
  "kana": {
   "name_ja": "竹沢駅",
   "kana": "たけざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "竹沢村の小川町への合併",
+   "en": "Takezawa Village's Merger into Ogawa",
+   "quotes": [
+    "1955年（昭和30年）2月11日 - 小川町・大河村・竹沢村・八和田村が合併し、小川町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "周辺の小川町域は、古代から近世にかけて主として武蔵国比企郡に属していた。",
+   "en": "The surrounding Ogawa area mainly belonged to an old province from ancient times to the early modern period.",
+   "quotes": [
+    "古代から近世にかけての小川町域は主として武蔵国比企郡に属し、一部の地域は男衾郡に属していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "竹沢駅は埼玉県比企郡小川町にあり、JR東日本八高線の駅である。",
+   "en": "Takezawa Station is in Ogawa, Saitama Prefecture, and is a station on the JR East Hachikō Line.",
+   "quotes": [
+    "竹沢駅（たけざわえき）は、埼玉県比企郡小川町大字勝呂（すぐろ）にある、東日本旅客鉄道（JR東日本）八高線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）3月21日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竹沢駅",
+    111922193
+   ],
+   [
+    "小川町",
+    112200339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小川町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B7%9D%E7%94%BA",
+    "revision": 112200339,
+    "revision_time": "2026-12-18T11:30:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q935037",
+    "chars": 937
+   }
+  ],
+  "dropped": []
  }
 }

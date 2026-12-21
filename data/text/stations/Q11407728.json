@@ -2,7 +2,7 @@
  "station_id": "Q11407728",
  "name_ja": "南寒河江駅",
  "town": "Q823955",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,5 +162,96 @@
  "kana": {
   "name_ja": "南寒河江駅",
   "kana": "みなみさがええき"
+ },
+ "story": {
+  "title": {
+   "ja": "寒河江の周辺で続いた歴史",
+   "en": "Centuries of history around Sagae",
+   "quotes": [
+    "寒河江市の周辺には後期旧石器時代頃から人々が住んでいたようである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "平安中期ごろ寒河江荘が成立したと考えられ、鎌倉時代には大江広元が地頭となって荘内の中心として栄えた。江戸時代には寒河江城跡に役館が置かれ陣屋町として発展した。",
+   "en": null,
+   "quotes": [
+    "平安中期ごろ寒河江荘が成立したと考えられ、荘園領主で摂政の藤原忠実により鳥羽上皇の勅宣をもって慈恩寺の大規模な再建が行われた。",
+    "鎌倉時代になると大江広元が地頭となって荘内の中心として栄えた。",
+    "元和8年（1622年）最上氏が改易されると寒河江は天領（鳥居氏預地）となり寒河江城は破却され、寒河江城跡（楯南村南町）に役館（出張陣屋）が置かれ陣屋町として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南寒河江駅は、山形県寒河江市にある、東日本旅客鉄道（JR東日本）左沢線の駅である。ICカード「Suica」の利用が可能となる。",
+   "en": "Minami-Sagae Station is a station on the Aterazawa Line operated by JR East in Sagae City, Yamagata Prefecture. Use of the Suica IC card is available.",
+   "quotes": [
+    "南寒河江駅（みなみさがええき）は、山形県寒河江市大字島字島東にある、東日本旅客鉄道（JR東日本）左沢線の駅である。",
+    "3月16日：ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "役館",
+    "reading": null,
+    "term_en": "branch jinya",
+    "ja": "役館は、寒河江城跡に置かれた出張陣屋のことである。",
+    "en": "A yakkan is a branch jinya placed at the ruins of Sagae Castle.",
+    "quotes": [
+     "元和8年（1622年）最上氏が改易されると寒河江は天領（鳥居氏預地）となり寒河江城は破却され、寒河江城跡（楯南村南町）に役館（出張陣屋）が置かれ陣屋町として発展した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南寒河江駅",
+    104442298
+   ],
+   [
+    "寒河江市",
+    112196994
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "寒河江市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B8%82",
+    "revision": 112196994,
+    "revision_time": "2026-12-18T07:02:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 - 近世",
+     "歴史 / 戊辰戦争",
+     "歴史 / 明治以降",
+     "歴史 / 市制施行以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q823955",
+    "chars": 5177
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Sagae Manor is thought to have been established around the mid-Heian period. In the Kamakura period, an official named Ōe no Hiromoto became its steward, and the manor flourished as the center of the estate. In the Edo period, a branch jinya was placed at the ruins of Sagae Castle, and the town developed as a jinya town."
+   }
+  ]
  }
 }

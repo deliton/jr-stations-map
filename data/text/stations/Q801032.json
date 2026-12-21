@@ -2,7 +2,7 @@
  "station_id": "Q801032",
  "name_ja": "駒込駅",
  "town": "Q11668439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -362,5 +362,102 @@
  "kana": {
   "name_ja": "駒込駅",
   "kana": "こまごめえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駒込駅は東京都豊島区駒込二丁目にあり、JR東日本と東京地下鉄（東京メトロ）の駅である。駅の周辺は区境に位置する住宅街で、周囲には教育機関や庭園が多い。",
+   "en": "Komagome Station is in Komagome, Toshima, Tokyo, and is a station of JR East and Tokyo Metro. The area around the station is a residential district on the ward boundary, with many educational institutions and gardens nearby.",
+   "quotes": [
+    "駒込駅（こまごめえき）は、東京都豊島区駒込二丁目にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）の駅である。",
+    "区境に位置する住宅街で、周囲には教育機関や庭園が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "Suicaは、JR東日本でICカードとして利用できる乗車券である。",
+    "en": "Suica is a ticket usable as an IC card on JR East.",
+    "quotes": [
+     "2001年（平成13年）11月18日：JR東日本でICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "駒込駅",
+    112169429
+   ],
+   [
+    "駒込 (豊島区)",
+    110002663
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "駒込 (豊島区)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E8%BE%BC_%28%E8%B1%8A%E5%B3%B6%E5%8C%BA%29",
+    "revision": 110002663,
+    "revision_time": "2026-06-20T15:58:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A7%92%E8%BE%BC+%28%E8%B1%8A%E5%B3%B6%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来 / 遺跡",
+     "歴史 / 地名の由来 / 植木・ソメイヨシノ・ツツジ"
+    ],
+    "qid": "Q11668439",
+    "chars": 546
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駒込駅周辺の歴史と地名の由来",
+     "quotes": [
+      "駒込駅（こまごめえき）は、東京都豊島区駒込二丁目にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駒込駅の周辺は、江戸時代から花園として知られた染井村の地に当たる。明治には植木職人が多く住む村全体が花園だった地域であった。",
+     "quotes": [
+      "染井村には植木職人が多く住み、村全体が花園だった。",
+      "駒込染井村には伊勢津藩藤堂家が下屋敷・抱屋敷（約8万坪：26万m2）を構えていた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "みどりの窓口は、駅で切符の購入などを行う窓口である。",
+     "quotes": [
+      "2013年（平成25年）12月14日：みどりの窓口の営業を終了。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

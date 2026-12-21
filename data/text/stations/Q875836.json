@@ -2,7 +2,7 @@
  "station_id": "Q875836",
  "name_ja": "伊予氷見駅",
  "town": "Q633945",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -150,5 +150,87 @@
  "kana": {
   "name_ja": "伊予氷見駅",
   "kana": "いよひみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄開設から分割民営化まで",
+   "en": "From JNR Opening to Privatization",
+   "quotes": [
+    "1961年（昭和36年）6月1日：国鉄によって開設。気動車の旅客のみ取扱う駅員無配置駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、1941年に新居郡西条町や氷見町などが合併して西条市（初代）が発足した地域である。駅は1961年6月1日に国鉄によって開設された。",
+   "en": "Saijo Town, Himi Town and others merged in 1941 to form the original Saijo City, the area around the station. The station was opened by JNR on June 1, 1961.",
+   "quotes": [
+    "1941年（昭和16年）4月29日 - 新居郡西条町、氷見町、飯岡村、神戸村、橘村が新設合併し、西条市（初代）が発足。",
+    "1961年（昭和36年）6月1日：国鉄によって開設。気動車の旅客のみ取扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊予氷見駅は愛媛県西条市氷見乙にある四国旅客鉄道予讃線の駅である。駅番号はY33である。",
+   "en": "Iyo-Himi Station is a station on the Yosan Line of JR Shikoku in Saijo, Ehime Prefecture. Its station number is Y33.",
+   "quotes": [
+    "伊予氷見駅（いよひみえき）は、愛媛県西条市氷見乙にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はY33。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "定府",
+    "reading": null,
+    "term_en": "Permanent Edo residence",
+    "ja": "定府とは、参勤交代を行わない大名のことである。",
+    "en": "A daimyo who did not practice alternate attendance.",
+    "quotes": [
+     "松平家は参勤交代を行わない定府の大名であった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予氷見駅",
+    101372541
+   ],
+   [
+    "西条市",
+    112225832
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西条市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9D%A1%E5%B8%82",
+    "revision": 112225832,
+    "revision_time": "2026-12-20T10:46:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 行政区域の変遷",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q633945",
+    "chars": 2897
+   }
+  ],
+  "dropped": []
  }
 }

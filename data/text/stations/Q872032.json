@@ -2,7 +2,7 @@
  "station_id": "Q872032",
  "name_ja": "浜坂駅",
  "town": "Q1154955",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,98 @@
  "kana": {
   "name_ja": "浜坂駅",
   "kana": "はまさかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "浜坂駅の周りは、近畿北部の温泉処湯村温泉への鉄道での玄関口である。1911年に鉄道院山陰本線の終着駅として開設された。",
+   "en": "Hamasaka Station is the rail gateway to the hot-spring resort of Yumura Onsen in northern Kinki. It opened in 1911 as the terminus of the San'in Main Line, built by the Railway Agency.",
+   "quotes": [
+    "新温泉町の代表駅であり、近畿北部の温泉処湯村温泉への鉄道での玄関口である。",
+    "1911年（明治44年）11月10日：鉄道院山陰本線岩美駅 - 当駅間延伸時に終着駅として開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "浜坂駅は兵庫県美方郡新温泉町にあり、西日本旅客鉄道山陰本線の駅である。特急「はまかぜ」の全列車が停車し、普通列車は2往復を除き当駅で折返しとなる。",
+   "en": "Hamasaka Station is in Shin'onsen, Hyōgo Prefecture, and is a station on the San'in Main Line operated by JR West. All trains of the limited express Hamakaze stop here, and ordinary trains turn back here except for two round trips.",
+   "quotes": [
+    "浜坂駅（はまさかえき）は、兵庫県美方郡新温泉町浜坂字東岡にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "特急「はまかぜ」（当駅折返し有）の全列車が停車し、普通列車は2往復を除き当駅で折返しとなる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "余部橋梁",
+    "reading": null,
+    "term_en": "Yobe Bridge",
+    "ja": "余部橋梁は、横風が強まった場合に香住駅 - 浜坂駅間が運休となる橋梁である。",
+    "en": "Yobe Bridge is the bridge where service between Kasumi Station and Hamasaka Station is suspended when crosswinds become strong.",
+    "quotes": [
+     "また余部橋梁での横風が強まった場合、香住駅 - 当駅間が運休となりバス代行（全但バス担当）となることもある。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鉄子の部屋",
+    "reading": null,
+    "term_en": "Women rail fans' room",
+    "ja": "鉄子の部屋は、2008年4月に新温泉町が駅舎内の空スペースを無償で借り受けて設置した鉄道グッズ館である。",
+    "en": "The Women Rail Fans' Room is a railway goods shop that Shin'onsen set up in April 2008 by borrowing vacant space inside the station building free of charge.",
+    "quotes": [
+     "2008年（平成20年）4月：新温泉町が駅舎内の空スペースを無償で借り受けて鉄道グッズ館「鉄子の部屋」を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜坂駅",
+    109420393
+   ],
+   [
+    "新温泉町",
+    112203981
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新温泉町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%B8%A9%E6%B3%89%E7%94%BA",
+    "revision": 112203981,
+    "revision_time": "2026-12-18T17:09:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%B8%A9%E6%B3%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1154955",
+    "chars": 260
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と駅の変遷",
+     "quotes": [
+      "1911年（明治44年）11月10日：鉄道院山陰本線岩美駅 - 当駅間延伸時に終着駅として開設。客貨取扱開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

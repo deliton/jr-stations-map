@@ -2,7 +2,7 @@
  "station_id": "Q899182",
  "name_ja": "串駅",
  "town": "Q838678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -126,5 +126,100 @@
  "kana": {
   "name_ja": "串駅",
   "kana": "くしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の駅として開設された歴史",
+   "en": "History of Opening as a JNR Station",
+   "quotes": [
+    "1964年（昭和39年）10月1日：日本国有鉄道の駅として開設。無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "串駅がある伊予市は、1634年に大洲藩領となった地域である。1636年には旧郡中を中心とする地域の開発に着手された。",
+   "en": "Kushi Station is in Iyo, an area that became part of a feudal domain's territory in 1634. In 1636, development began in an area centered on a former district center.",
+   "quotes": [
+    "1634年（寛永10年）- 大洲藩領となる。",
+    "1636年（寛永12年）- 宮内九右衛門、清兵衛兄弟、御替地へ入殖。旧郡中を中心とする地域の開発に着手する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "串駅は愛媛県伊予市双海町にあるJR四国の予讃線（愛ある伊予灘線）の駅である。国道378号沿いにあり、西側には本村川橋梁がある。",
+   "en": "Kushi Station is a station on the Yosan Line of JR Shikoku, in Iyo, Ehime Prefecture, on a local nickname for the Iyo-Nagahama and Iyo-Ōzu section. It stands along Kokudō 378, and to the west is a railway bridge over a local river.",
+   "quotes": [
+    "串駅（くしえき）は、愛媛県伊予市双海町串にある四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。",
+    "国道378号沿いにあり、その国道は瀬戸内海に沿っている。",
+    "駅西側には本村川橋梁がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御替地",
+    "reading": null,
+    "term_en": "replacement territory",
+    "ja": "大洲藩主の願いにより対象となった地域が、御替地と呼ばれるようになった地域である。",
+    "en": "The area that came to be known as a replacement territory at the request of the domain lord.",
+    "quotes": [
+     "大洲藩主・加藤氏の願いにより、松山藩の伊豫・浮穴郡の37か村と、大洲藩領地の桑村、風早郡の57か村が対象となった。",
+     "このため郡中地方は御替地と呼ばれるようになった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "愛ある伊予灘線",
+    "reading": null,
+    "term_en": "local nickname for a line section",
+    "ja": "予讃線の伊予市 - 伊予長浜 - 伊予大洲間の愛称である。",
+    "en": "A local nickname for the Iyo - Iyo-Nagahama - Iyo-Ōzu section of the Yosan Line.",
+    "quotes": [
+     "2014年（平成26年）3月15日：予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "串駅",
+    110657284
+   ],
+   [
+    "伊予市",
+    112225855
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊予市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%B8%82",
+    "revision": 112225855,
+    "revision_time": "2026-12-20T10:48:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%BA%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q838678",
+    "chars": 1346
+   }
+  ],
+  "dropped": []
  }
 }

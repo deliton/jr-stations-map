@@ -2,7 +2,7 @@
  "station_id": "Q801259",
  "name_ja": "西国分寺駅",
  "town": "Q317834",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,100 @@
  "kana": {
   "name_ja": "西国分寺駅",
   "kana": "にしこくぶんじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "武蔵野線開通と西国分寺駅の開業",
+   "en": "Opening of the Musashino Line and Nishi-Kokubunji Station",
+   "quotes": [
+    "1973年 - 国鉄（当時）武蔵野線開通。西国分寺駅開業。それにともない下河原線は廃止（廃線）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "西国分寺駅は東京都国分寺市にあり、中央本線と武蔵野線の2路線が乗り入れる。橋上駅舎からほぼ平面で南北出口につながっている。",
+   "en": "Nishi-Kokubunji Station is in Kokubunji, Tokyo. Two lines, the Chūō Main Line and the Musashino Line, run through it. The elevated station building connects to the north and south exits at almost the same level.",
+   "quotes": [
+    "東京都国分寺市西恋ヶ窪二丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "中央本線と武蔵野線の2路線が乗り入れ、中央本線を当駅の所属線としている。",
+    "橋上駅舎からほぼ平面で南北出口につながっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "府中街道",
+    "reading": null,
+    "term_en": "",
+    "ja": "東京都道17号所沢府中線の通称である。",
+    "en": "It is the common name of Tokyo Prefectural Route 17.",
+    "quotes": [
+     "東京都道17号所沢府中線（府中街道）"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "恋ヶ窪",
+    "reading": null,
+    "term_en": "",
+    "ja": "西国分寺駅の所在地の地名である。",
+    "en": "It is the name of the district where Nishi-Kokubunji Station is located.",
+    "quotes": [
+     "国分寺姿見の池緑地保全地域（姿見の池） - 駅所在地の地名、恋ヶ窪の由来となった池で、鎌倉時代に畠山重忠を慕う遊女の夙妻太夫（あさづまたゆう）が身を投げた場所とされる。昭和40年代に埋め立てられたが、平成11年に池を再生し公園として整備される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西国分寺駅",
+    111902496
+   ],
+   [
+    "国分寺市",
+    111832439
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "国分寺市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82",
+    "revision": 111832439,
+    "revision_time": "2026-11-19T23:53:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q317834",
+    "chars": 674
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西国分寺駅の周辺は、恋ヶ窪の由来となった姿見の池がある地域である。1973年の武蔵野線開通に伴い、乗り換えの便を図るために駅が設置された。",
+     "quotes": [
+      "国分寺姿見の池緑地保全地域（姿見の池） - 駅所在地の地名、恋ヶ窪の由来となった池で、鎌倉時代に畠山重忠を慕う遊女の夙妻太夫（あさづまたゆう）が身を投げた場所とされる。昭和40年代に埋め立てられたが、平成11年に池を再生し公園として整備される。",
+      "元々中央線には西国分寺駅は設置されていなかったが、武蔵野線開通に伴い乗り換えの便を図るために設置された。"
+     ]
+    }
+   }
+  ]
  }
 }

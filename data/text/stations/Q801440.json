@@ -2,7 +2,7 @@
  "station_id": "Q801440",
  "name_ja": "静岡駅",
  "town": "Q174691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -395,5 +395,91 @@
  "kana": {
   "name_ja": "静岡駅",
   "kana": "しずおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道本線の開通と静岡駅の開業",
+   "en": "Opening of the Tōkaidō Main Line and Shizuoka Station",
+   "quotes": [
+    "2月1日：官設鉄道の駅として、東海道本線 国府津駅 - 静岡駅間の開通時に開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "静岡駅は静岡県静岡市葵区にあるJR東海の東海道新幹線・東海道本線の駅である。在来線は寝台特急サンライズ瀬戸・サンライズ出雲を含む全旅客列車が停車し、特急「ふじかわ」の発着駅となっている。",
+   "en": "Shizuoka Station is a station on the Tōkaidō Shinkansen and Tōkaidō Main Line of JR Central in Aoi Ward, Shizuoka. All conventional-line passenger trains stop here, including the overnight sleeper limited expresses, and it is the starting and ending point of the Fujikawa limited express.",
+   "quotes": [
+    "静岡駅（しずおかえき）は、静岡県静岡市葵区黒金町にある、東海旅客鉄道（JR東海）の東海道新幹線・東海道本線の駅である。",
+    "在来線は、寝台特急サンライズ瀬戸・サンライズ出雲を含んだ全旅客列車が停車し、特急「ふじかわ」（甲府駅まで約2時間20分）の発着駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定特急料金",
+    "reading": null,
+    "term_en": "Specified limited express fare",
+    "ja": "新幹線の自由席を、当駅と浜松駅・掛川駅・新富士駅・三島駅との区間で利用する場合に適用される割安な料金である。",
+    "en": "A discounted fare that applies when using Shinkansen unreserved seats between this station and Hamamatsu, Kakegawa, Shin-Fuji and Mishima stations.",
+    "quotes": [
+     "当駅と浜松駅・掛川駅・新富士駅・三島駅との区間において自由席を利用する場合には割安な特定特急料金が適用される"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1979,
+   "quote": "10月12日：高架駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "静岡駅",
+    111772707
+   ],
+   [
+    "静岡市",
+    112200314
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "静岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82",
+    "revision": 112200314,
+    "revision_time": "2026-12-18T11:28:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%99%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 静清地域（古代〜江戸時代）",
+     "歴史 / 静岡市（先代）（2003年清水市と合併前）",
+     "歴史 / 現在の静岡市（合併後）"
+    ],
+    "qid": "Q174691",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1889年2月1日の開業日には、市街地13町・1,100戸を失う大火が発生した。",
+     "quotes": [
+      "開業日には盛大な式典が開催される予定であったが、この日に市街地13町・1,100戸を失う大火が発生し、式は簡素なものとされた。"
+     ]
+    }
+   }
+  ]
  }
 }

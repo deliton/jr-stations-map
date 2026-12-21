@@ -2,7 +2,7 @@
  "station_id": "Q8013280",
  "name_ja": "吉川駅",
  "town": "Q873546",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -143,5 +143,75 @@
  "kana": {
   "name_ja": "吉川駅",
   "kana": "よしかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "稲作地帯と二郷半領",
+   "en": "Rice Country and a Historic Domain",
+   "quotes": [
+    "中世以前から稲作地帯であり、この地域は二郷半領とよばれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "吉川市域は中世以前から稲作地帯であり、二郷半領とよばれていた。江戸時代に入ると天領になり、江戸に近い生産地で中川の水運にも恵まれ、稲作がますます盛んになった。",
+   "en": "The Yoshikawa area has been a rice-growing region since before the medieval period, and was known by a historic regional name. After the Edo period began, it became shogunate territory. Its production area close to Edo and its access to water transport on the Nakagawa River led rice farming to grow even more prosperous.",
+   "quotes": [
+    "中世以前から稲作地帯であり、この地域は二郷半領とよばれていた。",
+    "江戸時代に入ると天領になり、大消費地である江戸に近い生産地で中川の水運にも恵まれ、ますます稲作が盛んになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉川駅",
+    110148564
+   ],
+   [
+    "吉川市",
+    111600600
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吉川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E5%B7%9D%E5%B8%82",
+    "revision": 111600600,
+    "revision_time": "2026-11-01T09:20:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%89%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q873546",
+    "chars": 938
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "吉川駅は埼玉県吉川市にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。駅の周辺には吉川市中央公民館や吉川郵便局などがある。",
+     "quotes": [
+      "吉川駅（よしかわえき）は、埼玉県吉川市木売一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
+      "吉川市中央公民館",
+      "吉川郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

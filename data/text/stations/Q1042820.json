@@ -2,7 +2,7 @@
  "station_id": "Q1042820",
  "name_ja": "宝殿駅",
  "town": "Q869037",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -477,5 +477,111 @@
  "kana": {
   "name_ja": "宝殿駅",
   "kana": "ほうでんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の駅として開業した宝殿駅の歩み",
+   "en": "The history of Hōden Station, opened as a station of a former private railway",
+   "quotes": [
+    "1900年（明治33年）5月14日：山陽鉄道の駅として神戸駅から42.3km地点に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宝殿駅の周りは加古川市西部、高砂市北部の玄関口である。開業当初は印南郡米田町だった。",
+   "en": "Hōden Station is the gateway to western Kakogawa and northern Takasago. At its opening, it was in a town.",
+   "quotes": [
+    "加古川市西部、高砂市北部の玄関口である。",
+    "開業当初は印南郡米田町だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宝殿駅は高砂市にあるJR西日本・JR貨物山陽本線の駅である。駅はJR神戸線の愛称区間に含まれている。",
+   "en": "Hōden Station is a station in Takasago on the JR West and JR Freight San’yō Main Line. The station is included in the nickname section of the JR Kobe Line.",
+   "quotes": [
+    "宝殿駅（ほうでんえき）は、兵庫県高砂市神爪一丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）山陽本線の駅である。",
+    "「JR神戸線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅りんくん",
+    "reading": null,
+    "term_en": "",
+    "ja": "駅りんくんは駅構内で営業を開始したレンタサイクルである。",
+    "en": "It is a rental bicycle service that began operating inside the station.",
+    "quotes": [
+     "10月15日：駅りんくん（レンタサイクル）が駅構内で営業を開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "入浜権運動",
+    "reading": null,
+    "term_en": "shoreline rights movement",
+    "ja": "入浜権運動は、かつての海を取り戻すための市民運動である。",
+    "en": "It is a citizens' movement to recover the former sea.",
+    "quotes": [
+     "「入浜権運動」に代表される、かつての海を取り戻すための市民運動も起きた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1981,
+   "quote": "1981年（昭和56年）4月8日：橋上駅舎に改築、駅の南北をつなぐ自由通路供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宝殿駅",
+    109491070
+   ],
+   [
+    "高砂市",
+    112203921
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高砂市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%A0%82%E5%B8%82",
+    "revision": 112203921,
+    "revision_time": "2026-12-18T17:01:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%A0%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 和歌と能に登場する高砂",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 環境保全"
+    ],
+    "qid": "Q869037",
+    "chars": 4343
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "古",
+     "en": "inishie"
+    }
+   }
+  ]
  }
 }

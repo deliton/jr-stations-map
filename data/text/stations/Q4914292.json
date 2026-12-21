@@ -2,7 +2,7 @@
  "station_id": "Q4914292",
  "name_ja": "備後落合駅",
  "town": "Q857234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,5 +274,117 @@
  "kana": {
   "name_ja": "備後落合駅",
   "kana": "びんごおちあいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅の所在地は広島県庄原市である。西日本旅客鉄道の駅で、芸備線と木次線が接続し、駅は無人駅となっている。駅前には商店などはない。",
+   "en": "The station is in Shōbara-shi, Hiroshima Prefecture. It is a JR West station where the Geibi Line and the Kisuki Line connect. The station is unstaffed. There are no shops in front of the station.",
+   "quotes": [
+    "備後落合駅（びんごおちあいえき）は、広島県庄原市西城町八鳥にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "1997年（平成9年）3月22日のダイヤ改正で、木次線（当駅 - 出雲坂根駅間）で運行される列車が庄原にある列車集中制御所 (CTC) で自動制御できるようになり、運行要員が必要なくなったため、備後落合駅は同日から無人駅となった。",
+    "駅前には商店などはない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ターミナル駅",
+    "reading": null,
+    "term_en": "terminal station",
+    "ja": "ターミナル駅としての遺構が残る「秘境駅」として鉄道ファンから注目を集めた。",
+    "en": "It draws attention from railway fans as a \"remote station\" that retains remains of its former function as a terminal station.",
+    "quotes": [
+     "ターミナル駅としての遺構が残る「秘境駅」として鉄道ファンから注目を集めたことに加え"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "CTC",
+    "reading": null,
+    "term_en": "CTC",
+    "ja": "列車集中制御所 (CTC) で列車の運行を自動制御できるようになった。",
+    "en": "Train operations can now be automatically controlled from a centralized train control center (CTC).",
+    "quotes": [
+     "庄原にある列車集中制御所 (CTC) で自動制御できるようになり"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "合併",
+    "reading": null,
+    "term_en": "merger",
+    "ja": "旧・庄原市などが新設合併し、新制の庄原市となる。",
+    "en": null,
+    "quotes": [
+     "旧・庄原市、比婆郡西城町、東城町、口和町、高野町、比和町、甲奴郡総領町の1市6町が新設合併し、新制の庄原市となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備後落合駅",
+    111752269
+   ],
+   [
+    "庄原市",
+    112225163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%8E%9F%E5%B8%82",
+    "revision": 112225163,
+    "revision_time": "2026-12-20T09:53:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併前",
+     "歴史 / 合併後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q857234",
+    "chars": 382
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中国山地の山間の鉄道要衝",
+     "quotes": [
+      "当駅の所属線である芸備線と、当駅を終点とする木次線が接続する駅で、中国山地の山間部に位置する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1935年に国有鉄道庄原線の終着駅として開業し、1937年に木次線が乗り入れてからは備北地区の基幹駅の一つとなった。駅前には旅館や食堂などが進出し、「落合銀座」と呼ばれるほど盛況した。",
+     "quotes": [
+      "1935年（昭和10年）に開業し、1937年（昭和12年）に木次線が乗り入れてからは備北地区の基幹駅の一つとして機関区宿泊所・保線分区・通信分区などが設置され、一時は200人超の職員が勤務し、準急/急行「ちどり」などの優等列車の機関車付け替え・分割併合・スイッチバックなどが行われていた。また、駅前には2軒の旅館・タクシー・食堂・理髪店などが進出し、「落合銀座」と呼ばれるほど盛況した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The former Shōbara City and others merge to form the new Shōbara City."
+   }
+  ]
  }
 }

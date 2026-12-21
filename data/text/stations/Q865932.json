@@ -606,5 +606,115 @@
  "kana": {
   "name_ja": "海老名駅",
   "kana": "えびなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "神中鉄道と小田急の乗り換え駅",
+   "en": "Transfer Station of the Shinchu Railway and Odakyu",
+   "quotes": [
+    "神中鉄道（現・相模鉄道）の小田原急行電鉄（現・小田急電鉄）への乗り入れ開始に伴い、1941年11月25日に神中鉄道により共同駅として、両路線の合流点（押堀西交差点付近）に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開業当初の駅周辺は、周辺集落のいずれからも遠い水田地帯の真ん中に位置していた。東口側に形成された駅前集落の発展は長らく限定的なものであった。",
+   "en": "When the station opened, its surroundings lay in the middle of a rice-paddy area, far from any of the nearby settlements. For a long time, the station-front community that formed on the east exit side developed only to a limited extent.",
+   "quotes": [
+    "開業当初は、小田急の海老名国分駅（大東急下の1943年（昭和18年）4月1日に廃止され、同日に東急小田原線として海老名駅を開設）や周辺集落のいずれからも遠い水田地帯の真ん中に位置していた。",
+    "海老名町（1971年より海老名市）の中心集落に近い東口側に駅前集落が形成されたが、その発展は長らく限定的なものであった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は神奈川県海老名市にあり、小田急電鉄・相模鉄道・JR東日本の駅である。",
+   "en": "The station is in Ebina, Kanagawa Prefecture, and is a station of Odakyu Electric Railway, Sagami Railway and JR East.",
+   "quotes": [
+    "海老名駅（えびなえき）は、神奈川県海老名市めぐみ町及び扇町にある、小田急電鉄・相模鉄道（相鉄）・東日本旅客鉄道（JR東日本）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "シネコン",
+    "reading": null,
+    "term_en": "multiplex cinema",
+    "ja": "マルチプレックスシネマのことである。",
+    "en": "This refers to a multiplex cinema.",
+    "quotes": [
+     "日本初のシネコン（マルチプレックスシネマ）とされている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "海老名駅",
+    112124586
+   ],
+   [
+    "海老名市",
+    112121734
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海老名市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82",
+    "revision": 112121734,
+    "revision_time": "2026-12-12T09:40:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q734390",
+    "chars": 2170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "大東急",
+     "text": "戦時統制下で両社がともに東急の支配下にあった状態を指す。",
+     "quotes": [
+      "戦時統制下でいわゆる大東急として両社がともに東急の支配下にあった1943年4月1日からである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "海老名",
+     "en": "Ebina"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "小田",
+     "en": "Oda"
+    }
+   }
+  ]
  }
 }

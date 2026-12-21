@@ -2,7 +2,7 @@
  "station_id": "Q874143",
  "name_ja": "伊達駅",
  "town": "Q858423",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,109 @@
  "kana": {
   "name_ja": "伊達駅",
   "kana": "だてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "長岡村から伊達駅への改称",
+   "en": "Renaming from Nagaoka Village to Date Station",
+   "quotes": [
+    "開業当時は伊達郡長岡村にあることから長岡駅と称したが、信越本線長岡駅との駅名の重複を避けるため、1914年（大正3年）12月に、郡名から駅名をとって伊達駅と改称した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊達駅の周辺は、古代から伊達郡の一部として信夫郡と同じ福島盆地の生活圏を構成していた。江戸時代には養蚕業が発展し、梁川は全国的に知られる蚕都となった。",
+   "en": "Since ancient times, the area around Date Station was part of the same Fukushima Basin living area as its neighbouring districts. In the Edo period, sericulture flourished, and Yanagawa became a nationally known silkworm capital.",
+   "quotes": [
+    "古来より信夫郡と伊達郡は同じ福島盆地として不可分の生活圏を構成していたが、福島市が福島県の県庁所在地となって急速に都市化したことにより、伊達郡域の町は福島市の衛星都市化した。",
+    "一方、江戸時代を通じて伊達郡一帯では養蚕業が発展し、特に梁川は全国的に知られる蚕都となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊達駅は福島県伊達市にあり、東日本旅客鉄道の東北本線の駅である。2020年に駅前広場がリニューアルされ、ICカード「Suica」が利用可能である。",
+   "en": "Date Station is in Date, Fukushima Prefecture, and is a station on the Tōhoku Main Line operated by JR East. In 2020 the station square was renovated, and the IC card Suica can be used.",
+   "quotes": [
+    "伊達駅（だてえき）は、福島県伊達市細谷にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2020年（令和2年）2月1日：駅前広場をリニューアル。",
+    "2009年（平成21年）3月14日：ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "あんぽ柿",
+    "reading": null,
+    "term_en": "dried persimmon",
+    "ja": "五十沢で大正時代に発明された、この地方の特産物として名高い柿である。",
+    "en": "A persimmon invented in Isazawa between 1912 and 1926, famous as a specialty of this region.",
+    "quotes": [
+     "特に五十沢で大正時代に発明されたあんぽ柿はこの地方の特産物として名高い。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1939,
+   "quote": "1939年（昭和14年）6月：現在の駅舎が完成する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊達駅",
+    112021540
+   ],
+   [
+    "伊達市 (福島県)",
+    112197239
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊達市 (福島県)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%81%94%E5%B8%82_%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29",
+    "revision": 112197239,
+    "revision_time": "2026-12-18T07:27:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E9%81%94%E5%B8%82+%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 飛鳥・奈良時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉・室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治以降"
+    ],
+    "qid": "Q858423",
+    "chars": 3586
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "蚕都",
+     "text": "梁川は全国的に知られる蚕都となったと説明されている。",
+     "quotes": [
+      "一方、江戸時代を通じて伊達郡一帯では養蚕業が発展し、特に梁川は全国的に知られる蚕都となった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

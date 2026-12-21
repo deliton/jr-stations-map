@@ -2,7 +2,7 @@
  "station_id": "Q6419072",
  "name_ja": "清里駅",
  "town": "Q825272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,5 +300,96 @@
  "kana": {
   "name_ja": "清里駅",
   "kana": "きよさとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "清里駅の周辺は、戦後に八ヶ岳南麓の高原地帯で入植が行われた地域である。その後、酪農や高原野菜の栽培、高原観光が進展した。",
+   "en": "Around Kiyosato Station, settlement took place after the war in the highland area on the southern foot of a mountain range. Afterward, dairy farming, highland vegetable growing, and highland tourism developed.",
+   "quotes": [
+    "終戦直後の食糧難、引揚者の生計確保といった目的で、大東豊・篠原・女取（小淵沢町）、小泉・蕪（長坂町）、大開・大泉帰農・泉原・石堂・油川（大泉村）、清里（高根町）などの八ヶ岳南麓をはじめとする高原地帯に入植が行われた。",
+    "その後国民生活が安定してくると、開拓地では酪農や高原野菜の栽培などが行われるようになり、さらにはペンションなど高原観光も進展し、今では当市の経済を支える重要な位置を占めるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "JR最高標高地点",
+    "reading": null,
+    "term_en": "JR highest elevation point",
+    "ja": "JR最高標高地点は、清里駅と野辺山駅の間にある地点である。",
+    "en": "The JR highest elevation point is a point located between Kiyosato Station and Nobeyama Station.",
+    "quotes": [
+     "その野辺山駅との間にはJR最高標高地点がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1976,
+   "quote": "1976年（昭和51年）12月22日：現在のコンクリート製の駅舎へ改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "清里駅",
+    112225711
+   ],
+   [
+    "北杜市",
+    112163799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北杜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%9C%E5%B8%82",
+    "revision": 112163799,
+    "revision_time": "2026-12-15T15:38:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E6%9D%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q825272",
+    "chars": 1113
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八ヶ岳南麓の開拓と高原観光",
+     "quotes": [
+      "終戦直後の食糧難、引揚者の生計確保といった目的で、大東豊・篠原・女取（小淵沢町）、小泉・蕪（長坂町）、大開・大泉帰農・泉原・石堂・油川（大泉村）、清里（高根町）などの八ヶ岳南麓をはじめとする高原地帯に入植が行われた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "清里駅は小海線の駅で、現在は終日無人の業務委託駅である。駅前には静態保存されたC56 149が置かれている。",
+     "quotes": [
+      "3月26日：終日無人化。",
+      "駅前にはC56 149が静態保存されている。"
+     ]
+    }
+   }
+  ]
  }
 }

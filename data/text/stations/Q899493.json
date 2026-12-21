@@ -2,7 +2,7 @@
  "station_id": "Q899493",
  "name_ja": "花巻空港駅",
  "town": "Q317827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -252,5 +252,88 @@
  "kana": {
   "name_ja": "花巻空港駅",
   "kana": "はなまきくうこうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "二枚橋信号場として開業",
+   "en": null,
+   "quotes": [
+    "1922年（大正11年）7月15日：二枚橋信号場（にまいばししんごうじょう）として開業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある二枚橋は、1889年の町村制施行で発足した湯本村の区域に含まれていた。湯本村は1954年、花巻町などとともに（旧）花巻市へ合併した。",
+   "en": "The area where the station stands was included in Yumoto Village, which was formed with the 1889 introduction of the town and village system. In 1954, Yumoto Village merged with a nearby town and others to form the former Hanamaki City.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制の施行により、現在の花巻市域に以下の町村が発足。",
+    "湯本村 ← 湯本村、北湯口村、大畑村、二枚橋村、台村、金矢村、小瀬川村、椚ノ目村、狼沢村、糠塚村",
+    "4月1日 - 花巻町、湯本村、湯口村、矢沢村、太田村、宮野目村が合併し、（旧）花巻市が誕生。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "花巻空港駅は岩手県花巻市二枚橋にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）東北本線の駅である。ICカード「Suica」の利用が可能となる。",
+   "en": "Hanamaki Airport Station is a station in Hanamaki City, Iwate Prefecture, on the Tōhoku Main Line, operated by JR East and JR Freight. The Suica IC card can be used here.",
+   "quotes": [
+    "花巻空港駅（はなまきくうこうえき）は、岩手県花巻市二枚橋にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）東北本線の駅である。",
+    "2023年（令和5年）5月27日：ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "花巻空港駅",
+    111083854
+   ],
+   [
+    "花巻市",
+    112191652
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "花巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B7%BB%E5%B8%82",
+    "revision": 112191652,
+    "revision_time": "2026-12-17T20:13:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%B1%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q317827",
+    "chars": 1777
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "二枚橋信号場",
+     "en": "Nimaibashi Signal Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Opened as Nimaibashi Signal Station"
+   }
+  ]
  }
 }

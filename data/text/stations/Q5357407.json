@@ -2,7 +2,7 @@
  "station_id": "Q5357407",
  "name_ja": "財部駅",
  "town": "Q858382",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,79 @@
  "kana": {
   "name_ja": "財部駅",
   "kana": "たからべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国都線の開通と旧財部町の中心駅",
+   "en": "Opening of a line and the former Takarabe Town's central station",
+   "quotes": [
+    "1931年（昭和6年）11月1日：大隅大川原駅までの国都線開通",
+    "旧財部町の中心駅で市役所支所など中心施設も近いが都城市の郊外的要素が強く利用者は少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、江戸時代は薩摩藩領であり、1889年の町村制実施時には財部村となった地域である。",
+   "en": "The area around the station was part of Satsuma Domain territory in the Edo period, and became Takarabe Village when the town and village system was implemented in 1889.",
+   "quotes": [
+    "江戸時代は薩摩藩領。",
+    "1889年の町村制実施時に6郷はほぼそのまま村として引き継がれたが",
+    "財部村（後に町制施行）"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "財部駅は鹿児島県曽於市財部町北俣にあり、九州旅客鉄道（JR九州）日豊本線の駅である。現在の駅舎は2008年に完成した合築駅舎であり、駅前には商店がありタクシーの待合もある。",
+   "en": "Takarabe Station is in Sō, Kagoshima Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. The current station building, completed in 2008, is a combined station building, and there are shops in front of the station and a taxi waiting area.",
+   "quotes": [
+    "財部駅（たからべえき）は、鹿児島県曽於市財部町北俣にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2008年（平成20年）3月23日：合築駅舎が完成し、落成式が行われる。",
+    "駅前には商店がありタクシーの待合もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）3月23日：合築駅舎が完成し、落成式が行われる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "財部駅",
+    110416259
+   ],
+   [
+    "曽於市",
+    112228548
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "曽於市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%96%BC%E5%B8%82",
+    "revision": 112228548,
+    "revision_time": "2026-12-20T14:41:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9B%BD%E6%96%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q858382",
+    "chars": 740
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4699455",
  "name_ja": "会津坂本駅",
  "town": "Q1204988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,5 +134,92 @@
  "kana": {
   "name_ja": "会津坂本駅",
   "kana": "あいづさかもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りの坂下は古来より交通の要所として栄えた地である。江戸時代には旧坂下で毎月旧暦の14日に市が立った。",
+   "en": "The area around the station, Sakashita, has long prospered as a transport hub. In the Edo period, markets were held in the former Sakashita on the 14th day of each month of the old lunar calendar.",
+   "quotes": [
+    "古来より交通の要所として栄えた。",
+    "江戸時代には旧坂下において毎月旧暦の14日に市が立った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "会津坂本駅は福島県河沼郡会津坂下町にあるJR東日本の只見線の駅である。",
+   "en": "Aizu-Sakamoto Station is a station on the JR East Tadami Line in Aizubange, Fukushima Prefecture.",
+   "quotes": [
+    "会津坂本駅（あいづさかもとえき）は、福島県河沼郡会津坂下町大字坂本字上新田丁（かみしんでんてい）にある、東日本旅客鉄道（JR東日本）只見線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "堰止湖",
+    "reading": null,
+    "term_en": "dammed lake",
+    "ja": "山崩れにより阿賀川がせき止められ、できた湖である。",
+    "en": "A lake formed when a landslide blocked the river.",
+    "quotes": [
+     "慶長16年の会津大地震（1611年）時、現在の喜多方市山科地区で起きた山崩れにより阿賀川がせき止められ、山科湖（堰止湖）が出現し"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1984,
+   "quote": "1984年（昭和59年）4月：有蓋貨車を改造した駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "会津坂本駅",
+    111318451
+   ],
+   [
+    "会津坂下町",
+    112197351
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津坂下町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E5%9D%82%E4%B8%8B%E7%94%BA",
+    "revision": 112197351,
+    "revision_time": "2026-12-18T07:34:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E5%9D%82%E4%B8%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "地理・歴史",
+     "地理・歴史 / 隣接する自治体",
+     "歴史"
+    ],
+    "qid": "Q1204988",
+    "chars": 1019
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "交通の要所として栄えた会津坂下町",
+     "quotes": [
+      "古来より交通の要所として栄えた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7462638",
  "name_ja": "社家駅",
  "town": "Q734390",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,76 @@
  "kana": {
   "name_ja": "社家駅",
   "kana": "しゃけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅周辺は田園地帯",
+   "en": "Farmland surrounds the station",
+   "quotes": [
+    "駅周辺は田園地帯が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "社家駅は神奈川県海老名市にある、JR東日本相模線の駅である。駅周辺は田園地帯が広がり、駅のすぐ北側を東名高速道路が通過する。",
+   "en": "Shake Station is a station on the JR East Sagami Line in Ebina, Kanagawa Prefecture. Farmland spreads around the station, and the Tōna Expressway passes just north of the station.",
+   "quotes": [
+    "社家駅（しゃけえき）は、神奈川県海老名市社家五丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
+    "駅周辺は田園地帯が広がる。駅のすぐ北側を東名高速道路が通過し、海老名JCTが設けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "社家駅",
+    109610838
+   ],
+   [
+    "海老名市",
+    112121734
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海老名市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82",
+    "revision": 112121734,
+    "revision_time": "2026-12-12T09:40:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E8%80%81%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q734390",
+    "chars": 2170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "社家駅の周辺は、江戸時代に旗本の所領である社家村を含む地域である。",
+     "quotes": [
+      "元旗本領地： 上郷村、河原口村、上今泉村、下今泉村、望地村、柏ヶ谷村、杉久保村、中河内村、本郷村、社家村、中野村（烏山藩との兼領）、門沢橋村、今里村を所領する。"
+     ]
+    }
+   }
+  ]
  }
 }

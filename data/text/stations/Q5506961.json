@@ -2,7 +2,7 @@
  "station_id": "Q5506961",
  "name_ja": "婦中鵜坂駅",
  "town": "Q204266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,97 @@
  "kana": {
   "name_ja": "婦中鵜坂駅",
   "kana": "ふちゅううさかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "臨時駅から常設駅への昇格",
+   "en": "Upgrade from Temporary to Permanent Station",
+   "quotes": [
+    "2008年（平成20年）3月15日：2011年（平成23年）春までの臨時駅として、高山本線速星駅 - 西富山駅間に新設。",
+    "2014年（平成26年）3月15日：常設駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "婦中鵜坂駅は富山県富山市婦中町西本郷にある、西日本旅客鉄道高山本線の駅である。2014年3月15日に常設駅に昇格した。駅周辺には富山イノベーションパークや安田城跡（国史跡）などがある。",
+   "en": "Fuchū-Usaka Station is a JR West Takayama Main Line station in Toyama, Toyama Prefecture. It was upgraded to a permanent station on March 15, 2014. Nearby are the Toyama Innovation Park, an innovation park, and Yasuda Castle ruins (national historic site).",
+   "quotes": [
+    "富山県富山市婦中町西本郷にある、西日本旅客鉄道（JR西日本）高山本線の駅である。",
+    "2014年（平成26年）3月15日に常設駅に昇格した。",
+    "富山イノベーションパーク",
+    "安田城跡（国史跡）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "臨時駅",
+    "reading": null,
+    "term_en": "temporary station",
+    "ja": "臨時駅は、JR高山本線活性化社会実験の一環として新設された駅である。",
+    "en": "A temporary station is a station newly established as part of a Takayama Main Line revitalization social experiment.",
+    "quotes": [
+     "当駅は当初「JR高山本線活性化社会実験」の一環として、富山市が信号やホーム等の鉄道施設施工費の全部をJR西日本に対して支出し、2011年（平成23年）春までの3年間限定の臨時駅として新設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "婦中鵜坂駅",
+    109634759
+   ],
+   [
+    "富山市",
+    112198029
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112198029,
+    "revision_time": "2026-12-18T08:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古墳時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 戦前",
+     "歴史 / 戦後"
+    ],
+    "qid": "Q204266",
+    "chars": 6137
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "婦中鵜坂駅の周辺は、旧婦負郡婦中町の一帯にあたる。富山市では江戸時代に富山藩が成立し、富山町が整備されるなど、城下町と商業の発展が続いた。",
+     "quotes": [
+      "富山藩が成立し、富山町が整備されるなど"
+     ]
+    }
+   }
+  ]
  }
 }

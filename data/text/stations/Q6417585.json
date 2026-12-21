@@ -2,7 +2,7 @@
  "station_id": "Q6417585",
  "name_ja": "北能代駅",
  "town": "Q819587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -286,5 +286,115 @@
  "kana": {
   "name_ja": "北能代駅",
   "kana": "きたのしろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "羽後東雲駅から北能代駅への歴史",
+   "en": "From Ugo Shinonome Station to Kita-Noshiro Station history",
+   "quotes": [
+    "鉄道省（→国鉄）の羽後東雲駅（うごしののめえき）として山本郡東雲村に開業。",
+    "1943年（昭和18年）6月15日：北能代駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北能代駅が開業した地域は山本郡東雲村だった。東雲村は1940年に能代港町・榊村と合併して能代市となった。",
+   "en": "Kita-Noshiro Station opened in an area that was Tōun Village. Tōun Village merged in 1940 with a port town and another village to become Noshiro.",
+   "quotes": [
+    "1926年（大正15年）4月26日：鉄道省（→国鉄）の羽後東雲駅（うごしののめえき）として山本郡東雲村に開業。",
+    "1940年（昭和15年）10月1日 - 山本郡能代港町・東雲村・榊村が新設合併し、能代市が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北能代駅は秋田県能代市にあり、東日本旅客鉄道の五能線の駅である。",
+   "en": "Kita-Noshiro Station is in Noshiro, Akita Prefecture, and is a station on the Gonō Line of JR East.",
+   "quotes": [
+    "北能代駅（きたのしろえき）は、秋田県能代市竹生（たこう）字前田にある、東日本旅客鉄道（JR東日本）五能線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "渟代",
+    "reading": null,
+    "term_en": "",
+    "ja": "渟代は八郎潟湖以北の主に海岸部を指した地名であったと考えられている。",
+    "en": "This place name is thought to have mainly referred to the coastal area north of Lake Hachirōgata.",
+    "quotes": [
+     "ただし、厳密にはこれらの地名は現在の能代周辺を指すのではなく、渟代は八郎潟湖以北の主に海岸部を、野代は米代川流域を指したものであったと考えられている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "渟城",
+    "reading": "ていじょう",
+    "term_en": "",
+    "ja": "渟城は渟代の地名に現在あてられている字である。",
+    "en": "This is the current written form assigned to the old place name described above.",
+    "quotes": [
+     "なお、渟代という地名は現在も渟城（ていじょう）という字をあて小学校の校名など一部で使われている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北能代駅",
+    111955628
+   ],
+   [
+    "能代市",
+    112196813
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "能代市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82",
+    "revision": 112196813,
+    "revision_time": "2026-12-18T06:49:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%BD%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称",
+     "歴史 / 年表"
+    ],
+    "qid": "Q819587",
+    "chars": 1242
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "野代湊",
+     "text": "野代湊は現在の能代港を指す地名である。",
+     "quotes": [
+      "宝亀2年（771年）には「野代湊」（現能代港）に渤海の使節来港"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

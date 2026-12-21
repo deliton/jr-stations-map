@@ -2,7 +2,7 @@
  "town_id": "Q1023784",
  "name_ja": "東海村",
  "name_en": "Tōkai",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -59,7 +59,9 @@
     "1999年（平成11年）",
     "9月30日 - 村内にあるジェー・シー・オーの核燃料加工施設で臨界事故が発生（東海村JCO臨界事故）"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1956年に日本原子力研究所の設置が決定され、反対運動が起きた。",
@@ -67,7 +69,9 @@
    "quotes": [
     "1956年（昭和31年）4月6日 - 日本原子力研究所の設置が決定。反対運動が起きる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "日本原子力研究所の設置決定",
+   "title_en": "Decision on Japan Atomic Energy Research Institute"
   },
   {
    "ja": "1966年に日本原子力発電株式会社の東海発電所が営業運転を開始した。",
@@ -75,7 +79,9 @@
    "quotes": [
     "1966年（昭和41年）7月25日 - 日本原子力発電株式会社 東海発電所営業運転開始。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東海発電所の営業運転開始",
+   "title_en": "Tōkai Power Plant begins commercial operation"
   }
  ],
  "dropped": [
@@ -90,5 +96,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "JCO臨界事故の発生"
+  }
+ ]
 }

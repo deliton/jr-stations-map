@@ -2,7 +2,7 @@
  "station_id": "Q856990",
  "name_ja": "りんくうタウン駅",
  "town": "Q852018",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -230,5 +230,109 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "佐野浦と呼ばれた港町の歴史",
+   "en": null,
+   "quotes": [
+    "漁業や廻船業が発展し「佐野浦」と呼ばれる港町として活況を呈した佐野村は、集落のおよそ3分の2が浦方で、その規模も岸和田藩浦奉行支配の9ヶ浦のなかで突出していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "泉佐野市は、「佐野浦」と呼ばれる港町として活況を呈した地域である。駅は関西国際空港の開港に合わせて開発されたりんくうタウンの中心部にある。",
+   "en": "Izumisano City is an area that once thrived as a port town known by an older local name. The station is in the center of Rinkū Town, developed to coincide with the opening of Kansai International Airport.",
+   "quotes": [
+    "漁業や廻船業が発展し「佐野浦」と呼ばれる港町として活況を呈した佐野村は、集落のおよそ3分の2が浦方で、その規模も岸和田藩浦奉行支配の9ヶ浦のなかで突出していた。",
+    "関西国際空港の対岸にあり、同港の開港に合わせて開発されたりんくうタウンの中心部に位置している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は大阪府泉佐野市にあり、南海電気鉄道とJR西日本の駅である。南海の空港線とJR西日本の関西空港線が乗り入れている。",
+   "en": "The station is in Izumisano, Osaka Prefecture, and is a station of Nankai Electric Railway and JR West. Nankai's airport line and JR West's Kansai Airport Line run through it.",
+   "quotes": [
+    "りんくうタウン駅（りんくうタウンえき）は、大阪府泉佐野市りんくう往来北にある、南海電気鉄道・西日本旅客鉄道（JR西日本）の駅である。",
+    "南海の空港線と、JR西日本の関西空港線が乗り入れているが、両路線は当駅から関西空港駅まで施設を共用している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "七人庄屋",
+    "reading": null,
+    "term_en": null,
+    "ja": "岸和田藩が領内の民政に関して設けた制度である。",
+    "en": "A system set up by a feudal domain to administer civil affairs within its territory.",
+    "quotes": [
+     "また、岸和田藩は領内の民政に関して「七人庄屋」という制度を設けていたが、7人のうち2人を佐野村が占め、藤田家（西の庄屋）と吉田家（東の庄屋）が任ぜられていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "りんくうタウン駅",
+    112172233
+   ],
+   [
+    "泉佐野市",
+    112203752
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "泉佐野市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82",
+    "revision": 112203752,
+    "revision_time": "2026-12-18T16:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q852018",
+    "chars": 1933
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "在郷町",
+     "text": "佐野村が和泉国で堺に次ぐ商業都市となった際に付けられた呼び名である。",
+     "quotes": [
+      "食野・唐金らの活躍で巨万の富を得た佐野村は、和泉国では堺に次ぐ商業都市（在郷町）となり、人口も岸和田城下6町や貝塚寺内5町を上回るようになった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "Seven Village Headmen"
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "History of a Former Port Town"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q844358",
  "name_ja": "北戸田駅",
  "town": "Q823874",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,74 @@
  "kana": {
   "name_ja": "北戸田駅",
   "kana": "きたとだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "北戸田駅がある戸田市は、五街道の一つである中山道が通り、荒川の渡河のために「戸田の渡し」が置かれるなど交通の要衝として栄えてきた場所である。",
+   "en": "Toda City, where one of the five highways of the Edo period runs and a ferry crosses the river, has long prospered as a key transport hub.",
+   "quotes": [
+    "五街道の一つである中山道（現国道17号）が通り、荒川の渡河のために「戸田の渡し」が置かれるなど交通の要衝として栄えてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北戸田駅は埼玉県戸田市にあるJR東日本の駅である。東北本線（支線）の線路上にあり、運転系統上は埼京線として案内される。",
+   "en": "Kita-Toda Station is a JR East station in Toda City, Saitama Prefecture. It is on the tracks of the Tōhoku Main Line (branch), and on the operating schedule it is served as the Saikyō Line.",
+   "quotes": [
+    "北戸田駅（きたとだえき）は、埼玉県戸田市大字新曽字芦原にある、東日本旅客鉄道（JR東日本）の駅である。駅番号はJA 20。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線（支線）であるが、運転系統上は埼京線として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北戸田駅",
+    107429457
+   ],
+   [
+    "戸田市",
+    111600097
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "戸田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E5%B8%82",
+    "revision": 111600097,
+    "revision_time": "2026-11-01T08:51:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%B8%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q823874",
+    "chars": 791
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "計画変更で戸田市新曽に設置された駅",
+     "quotes": [
+      "そのため、新駅は当初計画になかった戸田市新曽に設置されることになり、そこに当駅が建設された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

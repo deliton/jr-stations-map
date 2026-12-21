@@ -2,7 +2,7 @@
  "station_id": "Q874847",
  "name_ja": "藤田駅",
  "town": "Q1205612",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,78 @@
  "kana": {
   "name_ja": "藤田駅",
   "kana": "ふじたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅の開業と分割民営化",
+   "en": "Station Opening and Privatization",
+   "quotes": [
+    "1900年（明治33年）9月5日：開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "藤田駅は1900年に開業した。駅がある国見町は、1954年に伊達郡の藤田町などが新設合併して発足した。",
+   "en": "Fujita Station opened in 1900. Kunimi was formed in 1954 when Fujita Town and other towns merged through a consolidation merger.",
+   "quotes": [
+    "1900年（明治33年）9月5日：開業。",
+    "1954年（昭和29年）3月31日 - 伊達郡藤田町・小坂村・森江野村・大木戸村・大枝村が新設合併し、国見町が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "藤田駅は福島県伊達郡国見町にある東日本旅客鉄道（JR東日本）東北本線の駅である。2019年3月10日に新駅舎に建て替えをし、供用を開始した。",
+   "en": "Fujita Station is a station on the Tōhoku Main Line of JR East in Kunimi, Fukushima Prefecture. On March 10, 2019, it was rebuilt as a new station building and began operating.",
+   "quotes": [
+    "藤田駅（ふじたえき）は、福島県伊達郡国見町大字山崎にある東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2019年（平成31年）3月10日：新駅舎に建て替えをし、供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月10日：新駅舎に建て替えをし、供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤田駅",
+    111949647
+   ],
+   [
+    "国見町",
+    112197265
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "国見町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%A6%8B%E7%94%BA",
+    "revision": 112197265,
+    "revision_time": "2026-12-18T07:29:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%BD%E8%A6%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205612",
+    "chars": 1097
+   }
+  ],
+  "dropped": []
  }
 }

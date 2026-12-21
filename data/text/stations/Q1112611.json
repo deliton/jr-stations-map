@@ -2,7 +2,7 @@
  "station_id": "Q1112611",
  "name_ja": "青笹駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,5 +155,88 @@
  "kana": {
   "name_ja": "青笹駅",
   "kana": "あおざさえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある遠野市は、明治維新までの約240年間、遠野南部氏の城下町として存続した。1954年に青笹村などと合併して遠野市が発足した。",
+   "en": "Tono City, where the station is, existed as the castle town of the Tōno Minabe clan for about 240 years until the Meiji Restoration. In 1954 it was formed when it merged with Aozasa Village and others.",
+   "quotes": [
+    "以後明治維新までの約240年間、遠野は遠野南部氏の城下町として存続した。",
+    "1954年（昭和29年）12月1日 - 青笹村・綾織村・小友村・上郷村・附馬牛村・土淵村・松崎村と合併して遠野市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "青笹駅は岩手県遠野市青笹町にあり、東日本旅客鉄道釜石線の駅である。",
+   "en": "Aozasa Station is in Aozasa Town, Tono, Iwate Prefecture, and is a station on the Kamaishi Line operated by JR East.",
+   "quotes": [
+    "青笹駅（あおざさえき）は、岩手県遠野市青笹町青笹にある、東日本旅客鉄道（JR東日本）釜石線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "戸",
+    "reading": null,
+    "term_en": "numbered division",
+    "ja": "南部氏の本拠地である糠部郡に設けられ、一から九までの数字が付けられた区画・地名である。",
+    "en": "A division and place name set up in the home area of the Minabe clan, numbered from one to nine.",
+    "quotes": [
+     "元々、「戸」は南部氏の本拠地であった糠部郡に設けられて一から九までの数字が付けられた区画・地名で、閉伊郡には無関係なものであったが、遠野南部氏が八戸から遠野に移った際に、遠野を新たな10番目の「戸」と位置づけることで南部氏の土地であることを強調したものと思われる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "青笹駅",
+    101676671
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道の駅から国鉄釜石線の駅へ",
+     "quotes": [
+      "青笹駅が開業するのは翌年、1915年（大正4年）9月1日のことであった。",
+      "1936年（昭和11年）8月1日に国有化されて国鉄の駅となった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

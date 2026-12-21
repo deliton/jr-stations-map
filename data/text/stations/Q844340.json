@@ -2,7 +2,7 @@
  "station_id": "Q844340",
  "name_ja": "金子駅",
  "town": "Q696925",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,91 @@
  "kana": {
   "name_ja": "金子駅",
   "kana": "かねこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "狭山茶の最大生産地に立つ駅",
+   "en": "A Station in Sayama Tea's Largest Production Area",
+   "quotes": [
+    "日本三大緑茶である狭山茶の最大生産地であり、駅の南側には広大な茶畑が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "金子駅の周りは、平安時代に須恵器窯跡群の東金子窯跡群が操業していた土地である。",
+   "en": "The area around Kaneko Station was once the site of a group of Sue ware kilns that operated during the Heian period.",
+   "quotes": [
+    "平安時代には、須恵器窯跡群である東金子窯跡群（窯跡群としては前内出窯を含む）が操業していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "金子駅は埼玉県入間市にある、東日本旅客鉄道（JR東日本）八高線の駅である。2015年2月8日に供用を開始した新駅舎が使われている。",
+   "en": "Kaneko Station is a station on the Hachikō Line, operated by JR East, in Iruma, Saitama Prefecture. The new station building, which opened for service on February 8, 2015, is in use.",
+   "quotes": [
+    "金子駅（かねこえき）は、埼玉県入間市大字南峯にある、東日本旅客鉄道（JR東日本）八高線の駅である。",
+    "2015年（平成27年）2月8日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）2月8日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "金子駅",
+    111922140
+   ],
+   [
+    "入間市",
+    112153954
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "入間市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%A5%E9%96%93%E5%B8%82",
+    "revision": 112153954,
+    "revision_time": "2026-12-14T23:47:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%A5%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来",
+     "歴史 / 市章について",
+     "歴史 / 狭山市との合併構想"
+    ],
+    "qid": "Q696925",
+    "chars": 1458
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "市章",
+     "text": "市章は、入間の「入」を若鷲の形にし、円は円満、融和と団結を表す市のしるしである。",
+     "quotes": [
+      "入間の「入」を若鷲の形にし、円は円満、融和と団結、中央の白い部分で市の躍進向上を表している。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

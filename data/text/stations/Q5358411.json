@@ -2,7 +2,7 @@
  "station_id": "Q5358411",
  "name_ja": "前空駅",
  "town": "Q736897",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,113 @@
  "kana": {
   "name_ja": "前空駅",
   "kana": "まえぞらえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "賀撫津信号場から前空駅へ",
+   "en": "From Gamutsu Shingōjō to Maezora Station",
+   "quotes": [
+    "8月21日：現在の前空駅から100m広島寄りの場所に国鉄の賀撫津信号場（がむつしんごうじょう）として新設。",
+    "2000年（平成12年）3月11日：西日本旅客鉄道（JR西日本）山陽本線宮島口駅 - 大野浦駅間に前空駅として新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "前空駅の周辺である廿日市周辺は、中世には厳島神社領であった。江戸時代には西国街道の廿日市宿が置かれて栄えた。",
+   "en": "The area around Maezora Station, in Hatsukaichi, belonged to the estate of a shrine in the medieval period. In the Edo period, the Hatsukaichi post town on an old main road was established and prospered.",
+   "quotes": [
+    "中世には廿日市周辺は厳島神社領であった。",
+    "江戸時代には西国街道の廿日市宿が置かれて栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "前空駅は広島県廿日市市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅北口には前空団地があり、タクシー乗り場とバス乗り場もある。",
+   "en": "Maezora Station is a station on the San’yō Main Line in Hatsukaichi City, Hiroshima Prefecture, operated by JR West. The north exit has a housing complex, a taxi stand and a bus stop.",
+   "quotes": [
+    "前空駅（まえぞらえき）は、広島県廿日市市前空五丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅北口に駅の名称の由来でもある、前空団地がある。また、北口にはタクシー乗り場とバス乗り場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "佐伯部",
+    "reading": null,
+    "term_en": "captive labour groups",
+    "ja": "佐伯部は東国人の捕虜を5か国に移住させて品部として設定したものである。",
+    "en": "The Saekibe were captives from the eastern provinces who were moved to five provinces and set up as craft groups.",
+    "quotes": [
+     "佐伯部は東国人の捕虜を播磨・讃岐・伊予・安芸・阿波の5か国に移住させて品部として設定したもので、在地の豪族が「佐伯直」や「佐伯造」となって伴造として業務を管掌していた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "縄文海進",
+    "reading": null,
+    "term_en": null,
+    "ja": "縄文海進とは海面の上昇のことで、これとともに瀬戸内海が形成された。",
+    "en": null,
+    "quotes": [
+     "縄文時代には海面の上昇（縄文海進）とともに瀬戸内海が形成され、沿岸部に人が居住していた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "前空駅",
+    109380784
+   ],
+   [
+    "廿日市市",
+    112232584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "廿日市市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82",
+    "revision": 112232584,
+    "revision_time": "2026-12-21T02:28:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%BF%E6%97%A5%E5%B8%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q736897",
+    "chars": 3321
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Jōmon marine transgression"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Jōmon marine transgression was a rise in sea level, and along with it the inland sea was formed."
+   }
+  ]
+ },
+ "retranslated": 1
 }

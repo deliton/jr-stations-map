@@ -2,7 +2,7 @@
  "station_id": "Q899300",
  "name_ja": "青井岳駅",
  "town": "Q638301",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,112 @@
  "kana": {
   "name_ja": "青井岳駅",
   "kana": "あおいだけえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の附近には小さな集落がある。駅がある都城市は、室町時代から島津家分家の北郷氏が治めた地域である。",
+   "en": null,
+   "quotes": [
+    "附近には小さな集落がある。",
+    "室町時代から島津家分家の北郷氏が治め、江戸時代も薩摩藩の私領（一族功臣の自治領）の1つとして北郷氏（都城島津氏）が引き続き治めた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "青井岳駅は都城市にある、JR九州日豊本線の駅である。一部時間帯の普通列車は当駅を通過する。",
+   "en": null,
+   "quotes": [
+    "青井岳駅（あおいだけえき）は、宮崎県都城市山之口町山之口にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "一部時間帯の普通列車は当駅を通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "五口六外城制",
+    "reading": null,
+    "term_en": null,
+    "ja": "都城城下を5口と6つの外城に分け、その体制で領内を支配する制度である。",
+    "en": null,
+    "quotes": [
+     "都城城下を弓場田口・来住口・大岩田口・鷹尾口・中尾口の5口に分け、さらに安永・山田・志和池・野々美谷・梶山・梅北の6つの外城（郷）を加えた五口六外城制で領内を支配するという、ミニ薩摩藩といえる体制が取られていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "私領",
+    "reading": null,
+    "term_en": null,
+    "ja": "私領は一族功臣の自治領であり、薩摩藩の私領の1つを北郷氏が治めた。",
+    "en": null,
+    "quotes": [
+     "江戸時代も薩摩藩の私領（一族功臣の自治領）の1つとして北郷氏（都城島津氏）が引き続き治めた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "青井岳駅",
+    111754872
+   ],
+   [
+    "都城市",
+    112228389
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都城市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82",
+    "revision": 112228389,
+    "revision_time": "2026-12-20T14:28:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638301",
+    "chars": 1937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小さな集落の歴史",
+     "quotes": [
+      "附近には小さな集落がある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: today missing",
+    "item": {
+     "title": "",
+     "intro": "駅の附近には小さな集落がある。 ",
+     "today": "",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q118213",
  "name_ja": "大和郡山市",
  "name_en": "Yamatokōriyama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -122,11 +122,13 @@
  "highlights": [
   {
    "ja": "郡山という地名は応保2年（1162年）の東大寺文書に登場した。",
-   "en": null,
+   "en": "The place name Kōriyama first appeared in 1162 in documents from a major Nara temple.",
    "quotes": [
     "郡山という地名は、平安末期、応保２（1162）年の東大寺文書に登場するのが最古の例である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1585年に豊臣（羽柴）秀長が郡山城に入り、城郭を大規模に整備した。",
@@ -134,7 +136,9 @@
    "quotes": [
     "順慶亡き後1585年に豊臣（羽柴）秀長が郡山城に入り、城郭を大規模に整備した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "豊臣秀長と郡山城",
+   "title_en": "A feudal lord and Kōriyama Castle"
   },
   {
    "ja": "大坂夏の陣後に水野勝成が入り、荒れた城を復興させた。",
@@ -142,7 +146,9 @@
    "quotes": [
     "大坂夏の陣後に同戦役で活躍した水野勝成が入り、荒れた城を復興させた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "水野勝成による復興",
+   "title_en": "Reconstruction by a feudal lord"
   },
   {
    "ja": "享保9年（1724年）に柳澤吉里が甲府藩から転封され、柳澤氏が郡山藩主家として一帯を統治した。",
@@ -150,7 +156,9 @@
    "quotes": [
     "享保９年（1724年）には、享保の改革における幕府直轄領拡大政策に際して甲斐国が幕領化され甲府藩藩主であった柳澤吉里が転封され、明治維新まで柳澤氏が郡山藩藩主家として一帯を統治した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "柳澤氏の郡山藩統治",
+   "title_en": "A clan's rule of Kōriyama Domain"
   }
  ],
  "dropped": [
@@ -160,5 +168,14 @@
    "item": "The name Kōriyama first appeared in Tōdaiji documents in 1162."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "郡山の地名の初出"
+  }
+ ],
+ "retranslated": 1
 }

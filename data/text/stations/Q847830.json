@@ -2,7 +2,7 @@
  "station_id": "Q847830",
  "name_ja": "取手駅",
  "town": "Q638312",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -374,7 +374,7 @@
  ],
  "about": {
   "ja": "取手駅は、茨城県取手市中央町にある、東日本旅客鉄道（JR東日本）・関東鉄道の駅である。取手市の中心駅であり、茨城県の最南端に位置する駅である。",
-  "en": null,
+  "en": "Toride Station is a station in Toride, Ibaraki Prefecture, operated by JR East and a private railway company. It is the central station of Toride and is located at the southernmost point of Ibaraki Prefecture.",
   "quotes": [
    "取手駅（とりでえき）は、茨城県取手市中央町にある、東日本旅客鉄道（JR東日本）・関東鉄道の駅である。",
    "取手市の中心駅であり、茨城県の最南端に位置する駅である。"
@@ -412,7 +412,7 @@
   {
    "year": 1992,
    "ja": "関東鉄道常総線の列車が駅ビルに衝突する事故が発生する。",
-   "en": null,
+   "en": "An accident occurs in which a train on a private railway line collides with the station building.",
    "quote": "1992年（平成4年）6月2日：関東鉄道常総線の列車が駅ビルに衝突する事故が発生（関東鉄道常総線列車衝突事故）。",
    "source": "S1"
   },
@@ -426,7 +426,7 @@
   {
    "year": 2009,
    "ja": "関東鉄道でICカード「PASMO」が利用可能となり、Suicaとの相互利用が始まる。",
-   "en": null,
+   "en": "IC card PASMO becomes usable on the private railway, and mutual use with Suica begins.",
    "quote": "3月14日：関東鉄道でICカード「PASMO」の利用が可能となる。同時にSuicaとの相互利用開始。",
    "source": "S1"
   },
@@ -475,5 +475,91 @@
  "kana": {
   "name_ja": "取手駅",
   "kana": "とりでえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は茨城県取手市に位置し、JR東日本と関東鉄道の駅である。駅ビルはアトレ取手である。",
+   "en": "The station is located in Toride, Ibaraki Prefecture, and is a station of JR East and a local private railway. The station building is a shopping complex.",
+   "quotes": [
+    "取手駅（とりでえき）は、茨城県取手市中央町にある、東日本旅客鉄道（JR東日本）・関東鉄道の駅である。",
+    "2020年（令和2年）3月26日：駅ビル「ボックスヒル取手」が「アトレ取手」へ改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "取手宿",
+    "reading": null,
+    "term_en": "",
+    "ja": "取手宿は、駅の東側にあったかつての宿場である。",
+    "en": "The former post town on the east side of the station.",
+    "quotes": [
+     "東側はかつての取手宿であり、歴史的建造物も存在する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "取手駅",
+    112028727
+   ],
+   [
+    "取手市",
+    112150338
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "取手市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%96%E6%89%8B%E5%B8%82",
+    "revision": 112150338,
+    "revision_time": "2026-12-14T13:32:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%96%E6%89%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638312",
+    "chars": 2951
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の開業と常総鉄道の発展",
+     "quotes": [
+      "1896年（明治29年）12月25日：日本鉄道の駅として開業。",
+      "1913年（大正2年）11月1日：常総鉄道が開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "取手駅は1896年に日本鉄道の駅として開業した。東側はかつての取手宿であり、取手のもともとの市街地である。",
+     "quotes": [
+      "1896年（明治29年）12月25日：日本鉄道の駅として開業。",
+      "東側はかつての取手宿であり、取手のもともとの市街地である。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

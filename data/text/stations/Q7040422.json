@@ -2,7 +2,7 @@
  "station_id": "Q7040422",
  "name_ja": "西立川駅",
  "town": "Q269634",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,103 @@
  "kana": {
   "name_ja": "西立川駅",
   "kana": "にしたちかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "基地の町として全国に知られる立川",
+   "en": "Tachikawa, known nationwide as a military base town",
+   "quotes": [
+    "これにより立川は基地の町として全国に知られるようになる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代までは甲州街道および五日市街道沿いの村落に過ぎなかった。1922年に立川飛行場が設置され、商業・工業の集積が進んだ。",
+   "en": "Until the Edo period, it was merely a village along a major highway and the Itsukaichi Road. In 1922, Tachikawa Airfield was built, and commercial and industrial activity grew there.",
+   "quotes": [
+    "江戸時代までは甲州街道および五日市街道沿いの村落に過ぎなかった。",
+    "1922年立川飛行場が設置されたことによって商業・工業の集積が進んだことが、今日の繁栄の礎となっている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西立川駅は東京都立川市にあり、JR東日本青梅線の駅である。国営昭和記念公園の最寄駅の一つでもある。",
+   "en": "Nishi-Tachikawa Station is in Tachikawa City, Tokyo, and is a station on the JR East Ōme Line. It is also one of the nearest stations to a national park.",
+   "quotes": [
+    "西立川駅（にしたちかわえき）は、東京都立川市富士見町一丁目（西側は昭島市東町）にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "国営昭和記念公園の最寄駅の一つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "立河原",
+    "reading": null,
+    "term_en": "Tachikawa riverbed",
+    "ja": "立川付近の多摩川の河原の呼称であり、後に合戦も行われた場所である。",
+    "en": "The name for the riverbed of the large river near Tachikawa, where battles were later fought.",
+    "quotes": [
+     "なお、立川付近の多摩川の河原は立河原（たちかわのはら/たちがわら）と呼称（上記いずれの説に由来するのかは不明）され、後に合戦も行われている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "多摩の横山",
+    "reading": null,
+    "term_en": "Yokoyama ridge of Tama",
+    "ja": "武蔵国府が府中市にあった時代に、現在の多摩市付近で東西に連なる山を指した呼称である。",
+    "en": null,
+    "quotes": [
+     "武蔵国府が現在の府中市にあった時代、その府中宿付近より見て現在の多摩市付近で東西に連なる山を多摩の横山と呼び、その多摩の横山から見て多摩川が縦方向（南北）に流れている近辺（現在の立川、日野近辺）を立の河と呼んでいた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西立川駅",
+    111898448
+   ],
+   [
+    "立川市",
+    112153594
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "立川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B7%9D%E5%B8%82",
+    "revision": 112153594,
+    "revision_time": "2026-12-14T22:40:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AB%8B%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 略史"
+    ],
+    "qid": "Q269634",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "The name for the ridge running east to west near present-day Tama City, when the old provincial capital was in Fuchū."
+   }
+  ]
  }
 }

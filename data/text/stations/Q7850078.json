@@ -2,7 +2,7 @@
  "station_id": "Q7850078",
  "name_ja": "月岡駅",
  "town": "Q601950",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,86 @@
  "kana": {
   "name_ja": "月岡駅",
   "kana": "つきおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "天王新田駅から月岡駅への改称",
+   "en": "Renaming from Tennō Shinden Station to Tsukioka Station",
+   "quotes": [
+    "1912年（大正元年）9月2日：信越線支線・新津 - 新発田間開業の際に天王新田駅（てんのうしんでんえき）として開設。",
+    "1950年（昭和25年）9月1日：月岡駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りには農家などの住宅が立ち並ぶ。駅の南側は水田となっている。",
+   "en": "Farmhouses and other homes line the area around the station. To the south of the station lies rice paddies.",
+   "quotes": [
+    "沿道には農家などの住宅が立ち並ぶ。駅の南側は水田となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "月岡駅は新潟県新発田市にある、JR東日本羽越本線の駅である。",
+   "en": "Tsukioka Station is a station on the JR East Uetsu Main Line in Shibata, Niigata Prefecture.",
+   "quotes": [
+    "月岡駅（つきおかえき）は、新潟県新発田市本田にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "阿賀北地域",
+    "reading": null,
+    "term_en": "area north of the Agano River",
+    "ja": "阿賀北地域は阿賀野川以北の地域を指す語である。",
+    "en": "This term refers to the area north of the Agano River.",
+    "quotes": [
+     "1878年（明治11年）の郡区町村編制法で阿賀野川以北の地域（阿賀北地域）一帯が北蒲原郡とされると、その郡役所が新発田本村に置かれ、新発田は阿賀北地域の中心地として発展していった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "月岡駅 (新潟県)",
+    104495552
+   ],
+   [
+    "新発田市",
+    112197588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新発田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%99%BA%E7%94%B0%E5%B8%82",
+    "revision": 112197588,
+    "revision_time": "2026-12-18T07:49:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E7%99%BA%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 平成の大合併",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q601950",
+    "chars": 1803
+   }
+  ],
+  "dropped": []
  }
 }

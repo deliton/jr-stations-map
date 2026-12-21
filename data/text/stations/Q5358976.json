@@ -2,7 +2,7 @@
  "station_id": "Q5358976",
  "name_ja": "八本松駅",
  "town": "Q653372",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -369,5 +369,101 @@
  "kana": {
   "name_ja": "八本松駅",
   "kana": "はちほんまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南側の開発に伴う橋上駅舎化",
+   "en": "Elevated station building due to southern development",
+   "quotes": [
+    "1968年（昭和43年）3月16日：駅南口（飯田・向原地区）の急激な開発に伴い、現駅舎へ改築（橋上駅舎化）。旧駅舎は事務舎として使用。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は西条盆地の北西にあり周囲を山に囲まれている。戦前は主な集落は線路北側にしか無く、駅の南側は家が殆ど無く一面水田であった。",
+   "en": "The station area lies on the northwest side of a basin and is surrounded by mountains. Before the war, the main settlements were only on the north side of the tracks. On the south side of the station there were almost no houses, and it was all rice paddies.",
+   "quotes": [
+    "西条盆地と呼ばれる盆地の北西にあり周囲を山に囲まれている。",
+    "戦前は主な集落は線路北側にしか無く駅北側や駅北東側の上組地区であり、駅の南側は家が殆ど無く一面水田であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "八本松駅は広島県東広島市八本松町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅舎は簡易橋上方式で、1968年に落成した。",
+   "en": null,
+   "quotes": [
+    "八本松駅（はちほんまつえき）は、広島県東広島市八本松町飯田にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "簡易橋上方式（但しペデストリアンデッキや歩行者専用の自由通路がなく、駅への連絡通路は自動車通行可能の市道扱い）",
+    "落成：1968年（昭和43年）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "elevated station building",
+    "ja": "線路の上の跨線橋に新しく設けた駅舎で、南側へのアクセスを改善するものである。",
+    "en": "A station building newly built on an overpass above the tracks, improving access to the south side.",
+    "quotes": [
+     "駅南側を中心に開発が進んだことから1968年より線路真上の跨線橋上に新駅舎を新設し（橋上駅舎）南側へのアクセス改善を図り、北側の駅舎は閉鎖された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1968,
+   "quote": "1968年（昭和43年）3月16日：駅南口（飯田・向原地区）の急激な開発に伴い、現駅舎へ改築（橋上駅舎化）。旧駅舎は事務舎として使用。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八本松駅",
+    111704834
+   ],
+   [
+    "東広島市",
+    112225181
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112225181,
+    "revision_time": "2026-12-20T09:55:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 前史 / 旧石器時代・縄文時代",
+     "歴史 / 前史 / 弥生時代 - 古墳時代",
+     "歴史 / 前史 / 奈良時代",
+     "歴史 / 前史 / 平安時代 - 鎌倉時代",
+     "歴史 / 前史 / 室町時代 - 江戸時代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q653372",
+    "chars": 2613
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Hachihonmatsu Station is a station on the San'yō Main Line operated by JR West, located in Higashihiroshima, Hiroshima Prefecture. The station building is a simple elevated type and was completed in 1968."
+   }
+  ]
  }
 }

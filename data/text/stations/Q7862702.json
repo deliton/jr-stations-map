@@ -2,7 +2,7 @@
  "station_id": "Q7862702",
  "name_ja": "当麻駅",
  "town": "Q1357085",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,91 @@
  "kana": {
   "name_ja": "当麻駅",
   "kana": "とうまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "当麻町の中心駅",
+   "en": "Central station of Toma",
+   "quotes": [
+    "当麻町の中心駅。商店街や住宅等があり市街地を形成している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは1900年に上川郡永山村から分村して當麻村が誕生した地域である。1958年に当麻村に改称され、即日町制を施行して当麻町となった。",
+   "en": null,
+   "quotes": [
+    "1900年 : 上川郡永山村（現旭川市永山）から分村、當麻村（とうま）が誕生",
+    "1958年 : 当麻村に改称・即日町制、当麻町"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当麻町にある北海道旅客鉄道（JR北海道）石北本線の駅で、快速「きたみ」と普通列車が停車する。現在は当麻町営バスが運行している。",
+   "en": "A station in Toma on the Sekihoku Main Line of JR Hokkaido, where the Kitami rapid train and local trains stop. Currently, Toma's municipal bus service operates.",
+   "quotes": [
+    "北海道上川郡当麻町4条東3丁目にある北海道旅客鉄道（JR北海道）石北本線の駅である。",
+    "快速「きたみ」と普通列車が停車する。",
+    "かつては国鉄バス当麻線の起点だったが、1984年3月末で廃止され、現在は当麻町営バスが運行している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1966,
+   "quote": "1966年（昭和41年）2月5日：現駅舎が改築落成（工費2,350万円）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "当麻駅",
+    111545398
+   ],
+   [
+    "当麻町",
+    112190603
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "当麻町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%93%E9%BA%BB%E7%94%BA",
+    "revision": 112190603,
+    "revision_time": "2026-12-17T17:31:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BD%93%E9%BA%BB%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1357085",
+    "chars": 248
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "當麻村",
+     "en": "Tōma Village"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station was split off from Nagayama Village in 1900 to form Tōma Village. In 1958 it was renamed Tōma Village and on the same day became Toma."
+   }
+  ]
  }
 }

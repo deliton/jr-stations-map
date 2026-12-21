@@ -2,7 +2,7 @@
  "station_id": "Q5357651",
  "name_ja": "岩田駅",
  "town": "Q823502",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -329,5 +329,92 @@
  "kana": {
   "name_ja": "岩田駅",
   "kana": "いわたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "岩田駅は西日本旅客鉄道（JR西日本）山陽本線の駅である。周辺は旧・大和町の中心地となっている。",
+   "en": "Iwata Station is a station on the San’yō Main Line of JR West. The area around it is the center of the former Yamato Town.",
+   "quotes": [
+    "岩田駅（いわたえき）は、山口県光市大字岩田にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "周辺は旧・大和町の中心地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鉄道忌避伝説",
+    "reading": null,
+    "term_en": "railway-avoidance legend",
+    "ja": "室積村の住民の強硬な反対により、山陽鉄道のルートが変更されたという言い伝えである。",
+    "en": "A legend that the route of a former railway company was changed because of strong opposition from residents of a nearby village.",
+    "quotes": [
+     "しかし、室積村の住民が「汽笛で魚が逃げる」「宿場が寂れる」などとして強硬に反対したため、難工事の続く島田駅、岩田駅、田布施駅を経由するルートに変更を余儀なくされた（鉄道忌避伝説）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩田駅",
+    109003767
+   ],
+   [
+    "光市",
+    112225287
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "光市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%B8%82",
+    "revision": 112225287,
+    "revision_time": "2026-12-20T10:04:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 江戸時代 - 明治",
+     "歴史 / 戦前期",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q823502",
+    "chars": 1621
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "海軍工廠と山陽鉄道の歴史",
+     "quotes": [
+      "戦前は島田川の河口部から光井川にかけての海岸を埋め立て、光海軍工廠が置かれた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩田駅の周辺は、江戸時代から商港として栄えた室積の近くに位置する。山陽鉄道の敷設では室積村の反対により、島田駅、岩田駅、田布施駅を経由するルートに変更された。",
+     "quotes": [
+      "江戸時代、毛利藩は領内に支藩と宰判を配置したが、室積には熊毛宰判が置かれた。",
+      "しかし、室積村の住民が「汽笛で魚が逃げる」「宿場が寂れる」などとして強硬に反対したため、難工事の続く島田駅、岩田駅、田布施駅を経由するルートに変更を余儀なくされた（鉄道忌避伝説）。"
+     ]
+    }
+   }
+  ]
  }
 }

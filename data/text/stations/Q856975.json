@@ -345,5 +345,91 @@
  "kana": {
   "name_ja": "北信太駅",
   "kana": "きたしのだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "葛葉稲荷停留場として開業",
+   "en": null,
+   "quotes": [
+    "1932年（昭和7年）",
+    "2月2日：葛葉稲荷停留場（くずのはいなりていりゅうじょう）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "北信太駅は大阪府和泉市にあり、西日本旅客鉄道（JR西日本）阪和線の駅である。2025年4月28日にエレベーター付きの東西自由通路（改札外）が完成し、地下通路は閉鎖された。",
+   "en": "Kita-Shinoda Station is in Izumi, Osaka Prefecture, and is a station on the JR West Hanwa Line. On April 28, 2025, an east-west free passage with an elevator (outside the ticket gates) was completed, and the underground passage was closed.",
+   "quotes": [
+    "北信太駅（きたしのだえき）は、大阪府和泉市太町（たいちょう）にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+    "2025年（令和7年）4月28日：エレベーター付き東西自由通路（改札外）完成、地下通路閉鎖。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北信太駅",
+    109449730
+   ],
+   [
+    "和泉市",
+    112207826
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "和泉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%B3%89%E5%B8%82",
+    "revision": 112207826,
+    "revision_time": "2026-12-19T03:30:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%92%8C%E6%B3%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来",
+     "歴史 / 市の沿革 / 昭和",
+     "歴史 / 市の沿革 / 平成"
+    ],
+    "qid": "Q696412",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは和泉国和泉郡に属した地域である。駅西口の参道沿いには信太森葛葉稲荷神社があり、開業当初の駅名の由来となった神社である。",
+     "quotes": [
+      "市域は全域和泉国和泉郡に属した。",
+      "信太森葛葉稲荷神社 - 開業当初の駅名の由来となった神社。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "葛葉稲荷停留場",
+     "en": "Kuzunoha Inari Stop"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Opened as Kuzunoha Inari Stop"
+   }
+  ]
  }
 }

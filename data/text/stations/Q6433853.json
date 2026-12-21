@@ -2,7 +2,7 @@
  "station_id": "Q6433853",
  "name_ja": "小滝駅",
  "town": "Q857208",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -296,5 +296,75 @@
  "kana": {
   "name_ja": "小滝駅",
   "kana": "こたきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小滝駅の近くに住宅はないが、西へしばらく行くと集落が存在する。1938年には、小滝駅を出発した列車が雪崩で埋没し、乗客が駅に避難した。",
+   "en": "There are no houses near Kotaki Station, but a settlement lies a short way west. In 1938, a train that had left Kotaki Station was buried by an avalanche, and its passengers took refuge in the station.",
+   "quotes": [
+    "近くに住宅はないが、西へしばらく行くと集落が存在。",
+    "1938年（昭和13年）1月3日：小滝駅を出発した列車が雪崩で埋没。乗客が小滝駅に避難。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小滝駅は、新潟県糸魚川市にあるJR西日本大糸線の駅である。",
+   "en": "Kotaki Station is a station on the Ōito Line of JR West in Itoigawa City, Niigata Prefecture.",
+   "quotes": [
+    "小滝駅（こたきえき）は、新潟県糸魚川市大字小滝字尾巻にある、西日本旅客鉄道（JR西日本）大糸線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小滝駅",
+    110976886
+   ],
+   [
+    "糸魚川市",
+    112197879
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸魚川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E9%AD%9A%E5%B7%9D%E5%B8%82",
+    "revision": 112197879,
+    "revision_time": "2026-12-18T08:11:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E9%AD%9A%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q857208",
+    "chars": 549
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "雪崩と水害に見舞われた駅の歴史",
+     "quotes": [
+      "1938年（昭和13年）1月3日：小滝駅を出発した列車が雪崩で埋没。乗客が小滝駅に避難。",
+      "7月12日：7.11水害の発生により不通区間となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

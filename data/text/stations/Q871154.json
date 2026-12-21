@@ -2,7 +2,7 @@
  "station_id": "Q871154",
  "name_ja": "長森駅",
  "town": "Q45798",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,101 @@
  "kana": {
   "name_ja": "長森駅",
   "kana": "ながもりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "長森駅は岐阜県岐阜市蔵前二丁目にあるJR東海の高山本線の駅である。",
+   "en": "Nagamori Station is a station on the JR Central Takayama Main Line in Gifu, Gifu Prefecture.",
+   "quotes": [
+    "長森駅（ながもりえき）は、岐阜県岐阜市蔵前二丁目にある、東海旅客鉄道（JR東海）高山本線の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北口交通広場",
+    "reading": null,
+    "term_en": "North exit transport plaza",
+    "ja": "北口交通広場は、ロータリーや駐輪場を整備した長森駅の広場である。",
+    "en": "The north exit transport plaza is the plaza of Nagamori Station, equipped with a rotary and bicycle parking.",
+    "quotes": [
+     "2024年（令和6年）4月20日：ロータリーや駐輪場を整備した北口交通広場の供用を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長森駅",
+    111285584
+   ],
+   [
+    "岐阜市",
+    112198808
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岐阜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%B8%82",
+    "revision": 112198808,
+    "revision_time": "2026-12-18T09:13:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%90%E9%98%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q45798",
+    "chars": 2943
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "井ノ口と岐阜の城下町",
+     "quotes": [
+      "城下町「井ノ口」を整備。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長森駅の周辺は、1889年の市制施行以前に南長森村や北長森村があった地域である。",
+     "quotes": [
+      "1940年（昭和15年）",
+      "7月1日 - 稲葉郡南長森村・北長森村・木田村・常磐村を編入。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICカード「TOICA」",
+     "text": "ICカードのTOICAは、長森駅で2010年3月13日から利用が可能となった電子乗車券である。",
+     "quotes": [
+      "2010年（平成22年）3月13日：ICカード「TOICA」の利用が可能となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

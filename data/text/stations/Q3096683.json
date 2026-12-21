@@ -2,7 +2,7 @@
  "station_id": "Q3096683",
  "name_ja": "河合西駅",
  "town": "Q911717",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,5 +200,103 @@
  "kana": {
   "name_ja": "河合西駅",
   "kana": "かわいにしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "播州鉄道開業と駅の歴史",
+   "en": "Opening of a Former Railway and Station History",
+   "quotes": [
+    "1913年（大正2年）8月10日：播州鉄道の国包駅（現在の厄神駅） - 西脇駅間開通と同時に開業。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "河合西駅は1913年に播州鉄道の駅として開業した。1923年に播丹鉄道の駅となり、1943年に国有鉄道加古川線の駅となる。",
+   "en": "Kawainishi Station opened in 1913 as a station of a former railway company. In 1923 it became a station of another former railway company, and in 1943 it became a station on the Kakogawa Line of the Japanese National Railways.",
+   "quotes": [
+    "1913年（大正2年）8月10日：播州鉄道の国包駅（現在の厄神駅） - 西脇駅間開通と同時に開業。旅客営業のみ。",
+    "1923年（大正12年）12月21日：路線譲渡により播丹鉄道の駅となる。",
+    "1943年（昭和18年）6月1日：播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "河合西駅は兵庫県小野市新部町にあり、西日本旅客鉄道（JR西日本）加古川線の駅である。2004年12月19日に新駅舎が竣工し、2016年3月26日からICカード「ICOCA」が利用可能となる。",
+   "en": "Kawainishi Station is in Ono, Hyōgo Prefecture, and is a station on the Kakogawa Line operated by JR West. A new station building was completed on December 19, 2004, and from March 26, 2016, the IC card ICOCA can be used.",
+   "quotes": [
+    "河合西駅（かわいにしえき）は、兵庫県小野市新部町にある、西日本旅客鉄道（JR西日本）加古川線の駅である。",
+    "2004年（平成16年）12月19日：加古川線電化と同時に新駅舎竣工。",
+    "2016年（平成28年）3月26日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、ICカードの一種で、河合西駅では2016年3月26日から利用が可能となった。",
+    "en": "ICOCA is a type of IC card, and it became usable at Kawainishi Station from March 26, 2016.",
+    "quotes": [
+     "2016年（平成28年）3月26日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）12月19日：加古川線電化と同時に新駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "河合西駅",
+    111005274
+   ],
+   [
+    "小野市",
+    112203926
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E5%B8%82",
+    "revision": 112203926,
+    "revision_time": "2026-12-18T17:01:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q911717",
+    "chars": 4537
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "播丹鉄道",
+     "text": "播丹鉄道は、1923年12月21日に路線譲渡により河合西駅の運営を担った鉄道会社である。",
+     "quotes": [
+      "1923年（大正12年）12月21日：路線譲渡により播丹鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

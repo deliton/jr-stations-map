@@ -2,7 +2,7 @@
  "station_id": "Q5356122",
  "name_ja": "大田市駅",
  "town": "Q384796",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,5 +313,119 @@
  "kana": {
   "name_ja": "大田市駅",
   "kana": "おおだしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大田市駅は、1915年に山陰本線の終着駅である石見大田駅として開設された。市街地の北端に位置し、大田市の代表駅である。",
+   "en": "Ōdashi Station opened in 1915 as Iwami Ōta Station, the terminus of the San'in Main Line. It is located at the northern edge of the urban area and is the representative station of Ōda-shi.",
+   "quotes": [
+    "1915年（大正4年）7月11日：鉄道院山陰本線小田駅 - 当駅間延伸時に終着駅の石見大田駅（いわみおおたえき）として開設。客貨取扱開始。",
+    "大田市の代表駅で、市街地の北端に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大田市駅は島根県大田市にあり、西日本旅客鉄道の山陰本線の駅である。特急列車は全て停車する。現在の駅舎は1970年に完成した3代目である。",
+   "en": "Ōdashi Station is in Ōda-shi, Shimane Prefecture, and is a station on the San'in Main Line operated by JR West. All limited express trains stop here. The current station building is the third, completed in 1970.",
+   "quotes": [
+    "大田市駅（おおだしえき）は、島根県大田市大田町大田にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。特急列車は全て停車する。事務管コードは▲640748。",
+    "1970年（昭和45年）12月6日：現3代目駅舎完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "石見大田駅",
+    "reading": "いわみおおたえき",
+    "term_en": "Iwami Ōta Station",
+    "ja": "大田市駅の開設時の駅名であり、1971年2月1日に大田市駅へ改称された。",
+    "en": "The station's name when it opened, changed to Ōdashi Station on 1 February 1971.",
+    "quotes": [
+     "1915年（大正4年）7月11日：鉄道院山陰本線小田駅 - 当駅間延伸時に終着駅の石見大田駅（いわみおおたえき）として開設。客貨取扱開始。",
+     "1971年（昭和46年）\n2月1日：大田市駅（おおだしえき）に改称。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "",
+    "ja": "2022年3月11日に営業を終了した、駅の窓口である。",
+    "en": "An in-station ticket counter that ended operations on 11 March 2022.",
+    "quotes": [
+     "3月11日：みどりの窓口営業終了。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの券売機プラス",
+    "reading": null,
+    "term_en": "",
+    "ja": "2022年3月12日に導入された券売機である。",
+    "en": "A ticket vending machine introduced on 12 March 2022.",
+    "quotes": [
+     "3月12日：みどりの券売機プラス導入。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1970,
+   "quote": "1970年（昭和45年）12月6日：現3代目駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大田市駅",
+    112118961
+   ],
+   [
+    "大田市",
+    112224778
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%B8%82",
+    "revision": 112224778,
+    "revision_time": "2026-12-20T09:25:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 神話の地",
+     "歴史 / 石見銀山",
+     "歴史 / 平成の大合併",
+     "歴史 / 年表",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q384796",
+    "chars": 1678
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石見大田駅の開設と市街地の発展",
+     "quotes": [
+      "1915年（大正4年）7月11日：鉄道院山陰本線小田駅 - 当駅間延伸時に終着駅の石見大田駅（いわみおおたえき）として開設。客貨取扱開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

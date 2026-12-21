@@ -2,7 +2,7 @@
  "station_id": "Q4700843",
  "name_ja": "安芸長束駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,95 @@
  "kana": {
   "name_ja": "安芸長束駅",
   "kana": "あきながつかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "安芸長束駅は広島県広島市安佐南区にあるJR西日本可部線の駅である。駅番号はJR-B05である。",
+   "en": "Aki-Nagatsuka Station is a station on JR West's Kabe Line in Asaminami Ward, Hiroshima, Hiroshima Prefecture. Its station number is JR-B05.",
+   "quotes": [
+    "安芸長束駅（あきながつかえき）は、広島県広島市安佐南区長束四丁目にある、西日本旅客鉄道（JR西日本）可部線の駅である。駅番号はJR-B05。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）3月27日：現駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安芸長束駅",
+    110225151
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "可部線と長束の歴史",
+     "quotes": [
+      "1928年（昭和3年）11月19日：広島電気線（当時）新庄橋停留場（現存せず） - 長束停留場（初代、後の安芸山本駅。現存せず）間に、大師停留場（だいしていりゅうじょう）として新設。旅客駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは古代から太田川デルタの形成とともに変化した地域である。平安時代後半には長束付近が湾頭にあたり、室町時代以降にデルタが広がった。",
+     "quotes": [
+      "平安時代後半（1100年ごろ）には、湾頭は長束付近 で牛田村、長束、三篠が河口を囲んでおり、山陽道は戸坂村で太田川を渡河していた。",
+      "室町時代中期（1400年ごろ）にデルタが形成され始め、戦国時代（1500年ごろ）には現在の平和大通りあたり（長束から約4km）までに広がっ た。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "特定都区市内制度",
+     "text": "国鉄の特定都区市内制度は、旅客運賃の計算などで複数の駅を一つの都区市内とみなす制度である。",
+     "quotes": [
+      "1972年（昭和47年）9月1日：国鉄（→JR）特定都区市内制度導入に伴い、「広島市内」の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7553477",
  "name_ja": "添田駅",
  "town": "Q1205805",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,5 +225,92 @@
  "kana": {
   "name_ja": "添田駅",
   "kana": "そえだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小倉鉄道の終点として開業させた駅",
+   "en": "Station opened as the terminus of a local railway",
+   "quotes": [
+    "もともとは小倉鉄道が後の添田線の前身にあたる東小倉 - 上添田間を開通させた際、その終点として開業させた駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "添田町は、かつて筑豊炭田の炭鉱が存在した町である。駅周辺は添田町の中心部にあたる。",
+   "en": "Soeda is a town where coal mines of a former major coalfield in northern Kyushu once operated. The area around the station is the center of Soeda.",
+   "quotes": [
+    "かつては筑豊炭田の炭鉱が存在。",
+    "駅周辺は添田町の中心部にあたる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "添田駅は福岡県田川郡添田町にある日田彦山線の駅である。現在の駅舎は1988年3月に竣工した。2023年8月28日に日田駅との間で日田彦山線BRTの運行を開始した。",
+   "en": "Soeda Station is a station on the Hitahikosan Line in Soeda, Fukuoka Prefecture. The current station building was completed in March 1988. Hitahikosan Line BRT service began running between Hita Station and Soeda Station on August 28, 2023.",
+   "quotes": [
+    "添田駅（そえだえき）は、福岡県田川郡添田町大字添田にある、九州旅客鉄道（JR九州）日田彦山線の駅およびJR九州バス日田彦山線BRT（BRTひこぼしライン）のバス停留所である。",
+    "1988年（昭和63年）3月：現駅舎が竣工。",
+    "2023年（令和5年）8月28日：当駅 - 久大本線の日田駅間で日田彦山線BRT（BRTひこぼしライン）の運行を開始。鉄道ホームと対面での発着となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "田川線",
+    "reading": null,
+    "term_en": "Predecessor line",
+    "ja": "田川線は日田彦山線の前身にあたる路線である。",
+    "en": "The former line was the predecessor of the Hitahikosan Line.",
+    "quotes": [
+     "その後、1942年（昭和17年）に日田彦山線の前身である田川線が延長された際、1.2 kmほど北西の西添田駅から当駅を経由するルートで開業した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1988,
+   "quote": "1988年（昭和63年）3月：現駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "添田駅",
+    108991109
+   ],
+   [
+    "添田町",
+    112227692
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "添田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%BB%E7%94%B0%E7%94%BA",
+    "revision": 112227692,
+    "revision_time": "2026-12-20T13:31:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%BB%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 歴代町長"
+    ],
+    "qid": "Q1205805",
+    "chars": 1395
+   }
+  ],
+  "dropped": []
  }
 }

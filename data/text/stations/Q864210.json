@@ -2,7 +2,7 @@
  "station_id": "Q864210",
  "name_ja": "国縫駅",
  "town": "Q1354333",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,89 @@
  "kana": {
   "name_ja": "国縫駅",
   "kana": "くんぬいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "国縫駅は北海道山越郡長万部町にあり、JR北海道函館本線の駅である。かつては瀬棚線が分岐していた。",
+   "en": "Kunnui Station is in Oshamambe, Hokkaido, and is a station on the JR Hokkaido Hakodate Main Line. Formerly, a branch line split off from here.",
+   "quotes": [
+    "国縫駅（くんぬいえき）は、北海道山越郡長万部町字国縫にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "かつては瀬棚線が分岐しており、急行「ニセコ」（下り）・「せたな」・快速「アイリス」が停車していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国縫駅",
+    109374903
+   ],
+   [
+    "長万部町",
+    112190403
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長万部町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA",
+    "revision": 112190403,
+    "revision_time": "2026-12-17T17:13:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E4%B8%87%E9%83%A8%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1354333",
+    "chars": 6025
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国縫駅周辺の歴史",
+     "quotes": [
+      "国縫駅（くんぬいえき）は、北海道山越郡長万部町字国縫にある北海道旅客鉄道（JR北海道）函館本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国縫は1903年に北海道鉄道の駅が開業した地である。国縫は、1873年に函館支庁長万部出張所が置かれた長万部村の一部として、交通の要衝として重視された地域である。",
+     "quotes": [
+      "1903年（明治36年）11月3日：北海道鉄道 森駅 - 熱郛駅間の開通に伴い、同線の駅として開業。一般駅。",
+      "渡島半島の地峡部に位置する長万部は日本海側と太平洋側を往来する交通の要衝として重視されている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "国縫",
+     "text": "国縫は、地名より名付けられた駅名の由来となった地名である。",
+     "quotes": [
+      "地名より。アイヌ語に字をあてたものであるが諸説ある。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

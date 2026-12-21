@@ -2,7 +2,7 @@
  "station_id": "Q6966490",
  "name_ja": "成東駅",
  "town": "Q873528",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -314,5 +314,78 @@
  "kana": {
   "name_ja": "成東駅",
   "kana": "なるとうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "1945年の成東駅空襲",
+   "en": "1945 Air Raid on Narutō Station",
+   "quotes": [
+    "1945年（昭和20年）8月13日：終戦の2日前、米軍グラマン機による空襲（機銃掃射）に遭い、駅に停車していた貨車に積まれていた高射砲4門と弾薬に引火する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "成東駅は山武市にあるJR東日本の駅である。総武本線を所属線とし、終点が当駅となる東金線を加えた2路線が乗り入れている。",
+   "en": "Narutō Station is a JR East station in Sanmu City. The Sōbu Main Line serves as its home line, and the Tōgane Line, which terminates at this station, also runs through it, so two lines serve the station.",
+   "quotes": [
+    "成東駅（なるとうえき）は、千葉県山武市津辺にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "総武本線を所属線としており、当駅が終点となる東金線を加えた2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "成東駅",
+    111923605
+   ],
+   [
+    "山武市",
+    111861602
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山武市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E6%AD%A6%E5%B8%82",
+    "revision": 111861602,
+    "revision_time": "2026-11-22T08:50:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E6%AD%A6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 市名",
+     "歴史 / 合併計画",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q873528",
+    "chars": 1008
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "成東駅は1897年に総武鉄道の駅として開業した。1945年8月13日の空襲では駅舎およびホームが全壊し、駅員と将兵計42名が死亡した。",
+     "quotes": [
+      "1897年（明治30年）5月1日：総武鉄道の駅として開業。",
+      "駅員や陸軍近衛第3師団将兵が消火作業に当たったものの爆発・炎上し、駅舎およびホームが全壊、また客車5両が焼失した。",
+      "この事故により駅員15名、将兵27名の計42名が死亡した。"
+     ]
+    }
+   }
+  ]
  }
 }

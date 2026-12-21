@@ -2,7 +2,7 @@
  "station_id": "Q7079797",
  "name_ja": "男鹿駅",
  "town": "Q633935",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -353,5 +353,94 @@
  "kana": {
   "name_ja": "男鹿駅",
   "kana": "おがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "男鹿駅は1916年に船川駅として開業した。周辺は男鹿市および男鹿市船川地区の中心地である。",
+   "en": "Oga Station opened in 1916 as Funakawa Station. The surrounding area is the center of Oga and of one of its districts.",
+   "quotes": [
+    "船川軽便線（のちの国鉄男鹿線）が羽立駅から船川まで延伸して全線開通した際に船川駅（ふなかわえき）として南秋田郡船川港町に開業。",
+    "周辺は男鹿市および男鹿市船川地区の中心地。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "7月1日：駅舎を線路終端部近辺に新築移転。羽立駅との営業キロが0.2キロメートル短縮。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "男鹿駅",
+    112160886
+   ],
+   [
+    "男鹿市",
+    112196831
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "男鹿市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E9%B9%BF%E5%B8%82",
+    "revision": 112196831,
+    "revision_time": "2026-12-18T06:50:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B7%E9%B9%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 公務員の不祥事",
+     "歴史 / 不審船漂着"
+    ],
+    "qid": "Q633935",
+    "chars": 898
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "男鹿線の終着駅としての歴史",
+     "quotes": [
+      "男鹿駅（おがえき）は、秋田県男鹿市船川港船川字新浜町にある、東日本旅客鉄道（JR東日本）男鹿線の駅。男鹿線の終着駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "男鹿駅は男鹿市船川港船川にあるJR東日本男鹿線の終着駅である。駅舎は2018年7月1日に線路終端部近辺に新築移転された。",
+     "quotes": [
+      "男鹿駅（おがえき）は、秋田県男鹿市船川港船川字新浜町にある、東日本旅客鉄道（JR東日本）男鹿線の駅。男鹿線の終着駅である。",
+      "2018年（平成30年）\n7月1日：駅舎を線路終端部近辺に新築移転。羽立駅との営業キロが0.2キロメートル短縮。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託化",
+     "text": "業務委託化は、駅の業務を外部に委託する形態であり、男鹿駅では2018年5月12日に行われた。",
+     "quotes": [
+      "5月12日：業務委託化。男鹿駅長が廃止され、土崎駅長管理下となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

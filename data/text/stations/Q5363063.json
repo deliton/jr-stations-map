@@ -2,7 +2,7 @@
  "station_id": "Q5363063",
  "name_ja": "神立駅",
  "town": "Q653446",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -323,5 +323,121 @@
  "kana": {
   "name_ja": "神立駅",
   "kana": "かんだつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業した神立駅",
+   "en": "Kandatsu Station, opened as a station of a former private railway",
+   "quotes": [
+    "1895年（明治28年）11月4日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "神立駅がある土浦は、茨城県南部地域の中心都市として県庁第一支庁などが置かれた都市である。神立地区はかすみがうら市との境にほど近い位置にある。",
+   "en": "Tsuchiura, where Kandatsu Station is located, is the central city of the southern Ibaraki Prefecture region and houses the prefecture's First Branch Office and other facilities. The Kandatsu district lies close to the border with a neighboring city.",
+   "quotes": [
+    "土浦は茨城県南部地域の中心都市として、県庁第一支庁（1875年設置。現在の県南県民センター）、地方裁判所支部（1875年設置）、旧制中学校（旧制土浦中学校、現在の茨城県立土浦第一高等学校。1897年開設）などが置かれた。",
+    "土浦市神立地区はかすみがうら市との境にほど近く、かすみがうら市（旧千代田町）の各種施設も近隣に位置している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "神立駅は茨城県土浦市にあり、JR東日本とJR貨物の常磐線の駅である。駅敷地の一部はかすみがうら市に跨っており、同市の中心市街地の最寄駅となっている。",
+   "en": "Kandatsu Station is in Tsuchiura City, Ibaraki Prefecture. It is a station on the Jōban Line, served by JR East and JR Freight. Part of the station site extends into the neighboring city, and it is the nearest station to that city's central commercial district.",
+   "quotes": [
+    "神立駅（かんだつえき）は、茨城県土浦市神立中央一丁目にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。",
+    "駅敷地の一部はかすみがうら市に跨っており、同市の中心市街地の最寄駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "予科練",
+    "reading": null,
+    "term_en": "Navy Flying Preparatory Training Corps",
+    "ja": "海軍飛行予科練習生の通称である。",
+    "en": "Common name for the Navy Flying Preparatory Students' Training Corps.",
+    "quotes": [
+     "海軍航空兵（海軍飛行予科練習生、通称「予科練」）の教育機関「土浦海軍航空隊」（1940年（昭和15年）開設）が置かれたことで知られる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月24日：橋上駅舎及び自由通路全体供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神立駅",
+    110923729
+   ],
+   [
+    "土浦市",
+    112044018
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "土浦市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B5%A6%E5%B8%82",
+    "revision": 112044018,
+    "revision_time": "2026-12-06T07:33:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9C%9F%E6%B5%A6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 土浦の由来",
+     "歴史 / 行政区域変遷",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q653446",
+    "chars": 2909
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "陸蒸気",
+     "text": "鉄道を指す呼び名である。",
+     "quotes": [
+      "鉄道は「陸蒸気」と呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "Suica",
+     "text": "ICカードの名称である。",
+     "quotes": [
+      "2001年（平成13年）11月18日：ICカード「Suica」の利用が可能となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

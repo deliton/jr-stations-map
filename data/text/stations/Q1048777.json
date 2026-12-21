@@ -2,7 +2,7 @@
  "station_id": "Q1048777",
  "name_ja": "日光駅",
  "town": "Q235753",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -314,5 +314,96 @@
  "kana": {
   "name_ja": "日光駅",
   "kana": "にっこうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅舎は1912年に完成した2代目で、2017年3月25日にリニューアルされた。東武日光線が乗り入れる駅ではなく、当駅に発着する定期列車は宇都宮駅との間を走る短距離普通列車のみである。",
+   "en": "The station building is the second-generation one, completed in 1912 and renovated on March 25, 2017. It is not a station where a private railway's Nikkō Line runs through, and the scheduled trains that depart from here only run short-distance local services to Utsunomiya Station.",
+   "quotes": [
+    "現在の2代目駅舎が落成した（起工は同年4月9日）。",
+    "2017年（平成29年）3月25日：駅舎がリニューアルされる。",
+    "当駅に発着する定期列車は宇都宮駅との間を走る短距離普通列車のみであるが、"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "準急",
+    "reading": null,
+    "term_en": "semi-express",
+    "ja": "準急「日光」は1959年に運転を開始した列車である。",
+    "en": "The semi-express Nikkō began operation in 1959.",
+    "quotes": [
+     "1959年（昭和34年）9月22日には日光線の電化が完成し、デラックスな157系を使用した準急「日光」の運転を開始して東武鉄道に対抗したが、運賃・所要時間ともに東武鉄道の方が勝り、"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1912,
+   "quote": "1912年（大正元年）8月25日に、現在の2代目駅舎が落成した（起工は同年4月9日）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日光駅",
+    111830537
+   ],
+   [
+    "日光市",
+    112233791
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日光市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%85%89%E5%B8%82",
+    "revision": 112233791,
+    "revision_time": "2026-12-21T04:43:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%85%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史・沿革",
+     "歴史・沿革 / 江戸時代まで",
+     "歴史・沿革 / 明治維新以後",
+     "歴史・沿革 / 合併前後の違い"
+    ],
+    "qid": "Q235753",
+    "chars": 1537
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の支線終着駅から国際観光地へ",
+     "quotes": [
+      "現在の東北本線等を建設した私鉄であった日本鉄道が、その支線の終着駅として1890年（明治23年）8月1日に開設した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日光は江戸時代以前から日光山の門前町や山岳信仰の聖地であった。明治時代に入ると外国人観光客が増え、国際観光都市として知られるようになった。",
+     "quotes": [
+      "江戸時代以前、日光は日光山の門前町、修験道の道場であり山岳信仰の聖地であった。",
+      "以後、国際観光都市として広く世界に知られるようになった。"
+     ]
+    }
+   }
+  ]
  }
 }

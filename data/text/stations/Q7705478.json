@@ -2,7 +2,7 @@
  "station_id": "Q7705478",
  "name_ja": "天塩中川駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -391,5 +391,69 @@
  "kana": {
   "name_ja": "天塩中川駅",
   "kana": "てしおなかがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "天塩中川駅の周りは、天塩川右岸に形成された中川町の中心部である。",
+   "en": "The area around Teshio-Nakagawa Station is the center of Nakagawa, formed on the right bank of the river.",
+   "quotes": [
+    "天塩川右岸に形成された中川町の中心部に位置し、駅前通りには商店や民家が並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "天塩中川駅は北海道中川郡中川町字中川にあり、北海道旅客鉄道宗谷本線の駅である。特急「宗谷」「サロベツ」含む全列車が停車する。",
+   "en": "Teshio-Nakagawa Station is in Nakagawa, Hokkaido, and is a station on the Sōya Main Line of JR Hokkaido. All trains stop there, including the limited express services.",
+   "quotes": [
+    "北海道（上川総合振興局）中川郡中川町字中川にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+    "特急「宗谷」「サロベツ」含む全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ポンピラ",
+    "reading": null,
+    "term_en": "",
+    "ja": "ポンピラは、アイヌ語で小さい・崖を意味する語である。",
+    "en": "The term is an Ainu word meaning small cliff.",
+    "quotes": [
+     "旧駅名の「誉平（ぽんぴら）」は、アイヌ語で「ポンピラ（pon-pira）」（小さい・崖）と呼ばれた市街の西方の川崖からの地名で、現在も天塩川を挟んで対岸の「誉（ほまれ）」の地名やぽんぴら温泉などに名残がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1953,
+   "quote": "1953年（昭和28年）11月：現駅舎落成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天塩中川駅",
+    111027933
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "誉平から天塩中川への改称",
+     "quotes": [
+      "その後、1951年（昭和26年）7月20日に駅名を改称することとなったが、すでに奥羽本線中川駅が存在したため旧国名「天塩」を冠することになった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

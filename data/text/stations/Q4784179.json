@@ -2,7 +2,7 @@
  "station_id": "Q4784179",
  "name_ja": "荒尾駅",
  "town": "Q626118",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,5 +292,72 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "万田駅から荒尾駅への歴史",
+   "en": "History from Manda Station to Arao Station",
+   "quotes": [
+    "三井三池炭鉱の主力坑だった万田坑から採掘された石炭の取り扱い駅として開業したため、「万田駅」と命名された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、三井三池炭鉱の主力坑だった万田坑から採掘された石炭の取り扱い駅として開業した場所である。",
+   "en": "The area around the station opened as a station handling coal mined from the main shaft of a major coal mine.",
+   "quotes": [
+    "三井三池炭鉱の主力坑だった万田坑から採掘された石炭の取り扱い駅として開業したため、「万田駅」と命名された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "荒尾駅は熊本県荒尾市にある九州旅客鉄道鹿児島本線の駅である。駅舎は線路の西側にある。",
+   "en": "Arao Station is a station on the Kagoshima Main Line of JR Kyushu in Arao, Kumamoto Prefecture. The station building is on the west side of the tracks.",
+   "quotes": [
+    "荒尾駅 （あらおえき）は、熊本県荒尾市万田にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅舎は線路の西側にあり、線路の東側との行き来には約500m離れた踏切を横断しなければならない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "荒尾駅 (熊本県)",
+    112136258
+   ],
+   [
+    "荒尾市",
+    112227966
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "荒尾市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8D%92%E5%B0%BE%E5%B8%82",
+    "revision": 112227966,
+    "revision_time": "2026-12-20T13:55:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8D%92%E5%B0%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世・近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q626118",
+    "chars": 1305
+   }
+  ],
+  "dropped": []
+ }
 }

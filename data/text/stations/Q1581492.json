@@ -2,7 +2,7 @@
  "station_id": "Q1581492",
  "name_ja": "扇町駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,94 @@
  "kana": {
   "name_ja": "扇町駅",
   "kana": "おうぎまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "扇町は浅野財閥による埋立地である。駅は1928年に鶴見臨港鉄道の貨物駅として開設された。",
+   "en": "Ōgimachi is a reclaimed area developed by the Asano zaibatsu. The station opened in 1928 as a freight station of a local railway company.",
+   "quotes": [
+    "駅のある扇町は浅野財閥による埋立地であり、その創業者である浅野家の家紋の扇に因んで駅名が付けられた。",
+    "1928年（昭和3年）8月18日：浜川崎 - 当駅間開通時に、鶴見臨港鉄道の貨物駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は川崎市川崎区にあり、JR東日本鶴見線とJR貨物の駅である。周囲は四方を運河に囲まれた地区で、化学工場が多く立地する。",
+   "en": "The station is in Kawasaki Ward, Kawasaki, and is a station of the JR East Tsurumi Line and JR Freight. The area is surrounded by canals on all four sides, and many chemical plants are located there.",
+   "quotes": [
+    "扇町駅（おうぎまちえき）は、神奈川県川崎市川崎区扇町にある、東日本旅客鉄道（JR東日本）鶴見線・日本貨物鉄道（JR貨物）の駅。駅番号はJI 10。",
+    "駅のある扇町地区は四方を運河に囲まれた地区で、化学工場が多く立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定都区市内制度",
+    "reading": null,
+    "term_en": "Specified metropolitan area fare system",
+    "ja": "扇町駅は川崎市内にあるが、JRの特定都区市内制度における「横浜市内」の駅として扱われる。",
+    "en": "Ōgimachi Station is located in Kawasaki, but under the JR specified metropolitan area system it is treated as a station in Yokohama.",
+    "quotes": [
+     "扇町駅は川崎市内にあるが、JRの特定都区市内制度における「横浜市内」の駅として扱われる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "扇町駅 (神奈川県)",
+    112149712
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鶴見線の終着駅と臨海工業地帯の歴史",
+     "quotes": [
+      "鶴見駅を起点とし京浜工業地帯を通る鶴見線の終着駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

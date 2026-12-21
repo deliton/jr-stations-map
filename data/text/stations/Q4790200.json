@@ -2,7 +2,7 @@
  "station_id": "Q4790200",
  "name_ja": "有明駅",
  "town": "Q534667",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,5 +196,84 @@
  "kana": {
   "name_ja": "有明駅",
   "kana": "ありあけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信濃鉄道開業と国有化を経た駅の歴史",
+   "en": "Station history from private railway opening to nationalization",
+   "quotes": [
+    "1915年（大正4年）8月8日：信濃鉄道の穂高駅 - 当駅間が開通し、開業。旅客・貨物の取扱を開始（一般駅）。",
+    "1937年（昭和12年）6月1日：信濃鉄道の国有化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、北アルプス燕岳への登山口として夜行列車や長距離列車に接続するバスが発着し、にぎわった場所である。1980年代まではほとんどの急行列車が穂高駅を通過して当駅に停車した。",
+   "en": "Around the station, buses that connect with night trains and long-distance trains depart and arrive, and it is a busy place as the access point for climbing a mountain in the Northern Alps. Until the 1980s, most express trains bypassed Hotaka Station and stopped at this station.",
+   "quotes": [
+    "北アルプス燕岳への登山口として、夜行列車や長距離列車に接続して中房温泉行きのバスが発着し、早朝もタクシーが待機してにぎわったが、中房温泉へのバスターミナルが穂高駅に移されたことに伴い、長距離列車も停車しなくなった。",
+    "1980年代まではほとんどの急行列車が穂高駅を通過して当駅に停車した（アルプス、つがいけ、くろよん　など）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は長野県安曇野市にあり、東日本旅客鉄道（JR東日本）大糸線の駅である。2026年3月14日に東京近郊区間に編入される。",
+   "en": "This station is in Azumino, Nagano Prefecture, and is a station on the Ōito Line of JR East. On March 14, 2026, it will be incorporated into the Tokyo metropolitan commuter area.",
+   "quotes": [
+    "有明駅（ありあけえき）は、長野県安曇野市穂高北穂高にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "2026年（令和8年）3月14日：東京近郊区間に編入される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有明駅 (長野県)",
+    111900860
+   ],
+   [
+    "安曇野市",
+    112233447
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "安曇野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%9B%87%E9%87%8E%E5%B8%82",
+    "revision": 112233447,
+    "revision_time": "2026-12-21T03:58:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E6%9B%87%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 現代"
+    ],
+    "qid": "Q534667",
+    "chars": 312
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "共同使用駅",
+     "text": "共同使用駅とは、南松本駅を松本駅に統合して同駅経由での旅客連絡運輸を行う駅である。",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

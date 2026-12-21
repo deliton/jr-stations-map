@@ -2,7 +2,7 @@
  "station_id": "Q1014134",
  "name_ja": "船岡駅",
  "town": "Q1204965",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -260,5 +260,100 @@
  "kana": {
   "name_ja": "船岡駅",
   "kana": "ふなおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "船岡城を模して建設された駅",
+   "en": "A station built to resemble Funaoka Castle",
+   "quotes": [
+    "伊達騒動の中心的存在であった原田甲斐の居城・船岡城を模して建設された駅"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1869年に船岡城が取り壊された後、1929年に国鉄船岡駅が開設された地域である。",
+   "en": "The station area is where Funaoka Castle was demolished in 1869 and JNR Funaoka Station opened in 1929.",
+   "quotes": [
+    "1869年（明治2年） 船岡城が取り壊される。",
+    "1929年（昭和4年）国鉄船岡駅が開設する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "船岡駅は柴田町にある東日本旅客鉄道東北本線の駅である。駅の周辺は柴田町の中心部で、住宅街が形成され駅の利用者も多い。",
+   "en": "Funaoka Station is a station on the Tōhoku Main Line operated by JR East, in Shibata. The area around the station is the center of Shibata, with residential neighborhoods and many people who use the station.",
+   "quotes": [
+    "船岡駅（ふなおかえき）は、宮城県柴田郡柴田町船岡中央1丁目にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "柴田町の中心部であり、仙台都市圏のベッドタウンである。",
+    "周辺には住宅街が形成され、駅の利用者も多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "船岡城",
+    "reading": null,
+    "term_en": "Funaoka Castle",
+    "ja": "伊達騒動の中心的存在であった原田甲斐の居城である。",
+    "en": "The residence of Haruda Kai, a central figure in the Date disturbance.",
+    "quotes": [
+     "伊達騒動の中心的存在であった原田甲斐の居城・船岡城を模して建設された駅"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "一目千本桜",
+    "reading": null,
+    "term_en": "Thousand Cherry Trees at a Glance",
+    "ja": "白石川堤にある桜並木の名称である。",
+    "en": "The name of a row of cherry trees along the Shiroishi River embankment.",
+    "quotes": [
+     "ここは白石川堤の桜並木「一目千本桜」と共に桜の名所で、日本さくら名所100選にも選ばれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1990,
+   "quote": "1990年（平成2年）8月4日：コミュニティプラザを併設した駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "船岡駅 (宮城県)",
+    111627598
+   ],
+   [
+    "柴田町",
+    112191782
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柴田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%B4%E7%94%B0%E7%94%BA",
+    "revision": 112191782,
+    "revision_time": "2026-12-17T20:31:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%B4%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204965",
+    "chars": 5828
+   }
+  ],
+  "dropped": []
  }
 }

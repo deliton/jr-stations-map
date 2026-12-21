@@ -2,7 +2,7 @@
  "station_id": "Q4670655",
  "name_ja": "油川駅",
  "town": "Q146790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,83 @@
  "kana": {
   "name_ja": "油川駅",
   "kana": "あぶらかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "油川駅は青森市にあり、東日本旅客鉄道津軽線の駅である。今の駅舎は2017年に使用が開始された。",
+   "en": "Aburakawa Station is in Aomori and is a station on the JR East Tsugaru Line. The current station building began operation in 2017.",
+   "quotes": [
+    "油川駅（あぶらかわえき）は、青森県青森市大字羽白字沢田にある、東日本旅客鉄道（JR東日本）津軽線の駅である。",
+    "2017年（平成29年）6月6日：駅舎がリニューアルされ、使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）6月6日：駅舎がリニューアルされ、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "油川駅",
+    106100431
+   ],
+   [
+    "青森市",
+    112191527
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青森市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E5%B8%82",
+    "revision": 112191527,
+    "revision_time": "2026-12-17T19:57:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A3%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前近代",
+     "歴史 / 近現代",
+     "歴史 / 沿革",
+     "観光 / 歴史・遺跡・社寺・記念碑"
+    ],
+    "qid": "Q146790",
+    "chars": 5907
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "油川城と大浦氏の領有",
+     "quotes": [
+      "天正13年（1585年）3月 - 大浦為信（津軽為信）、外が浜にある油川城を攻略。一帯は大浦氏（津軽氏）の領有となる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "油川城は1585年（天正13年）に大浦為信に攻略され、一帯は大浦氏の領有となる。1939年には油川町が青森市に編入された。",
+     "quotes": [
+      "天正13年（1585年）3月 - 大浦為信（津軽為信）、外が浜にある油川城を攻略。一帯は大浦氏（津軽氏）の領有となる。",
+      "1939年（昭和14年）6月1日 - 油川町を編入。19.88 km2。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q800995",
  "name_ja": "川越駅",
  "town": "Q319740",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -378,5 +378,102 @@
  "kana": {
   "name_ja": "川越駅",
   "kana": "かわごええき"
+ },
+ "story": {
+  "title": {
+   "ja": "市街地の南下により市を代表する駅となった",
+   "en": "Southward urban growth made it the city's flagship station",
+   "quotes": [
+    "川越線の開業に伴う駅名改称と、市街地の南下により市を代表する駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開業時は川越西町駅と称し、川越町の南部で市街地がはみ出した部分に接した位置にあった。当時の東上線で川越市の玄関駅だったのは隣の川越町駅である。",
+   "en": "When it opened, it was called Kawagoe Nishimachi Station, and it stood where the urban area spilled out at the south of the nearby town. At that time, the gateway station to Kawagoe City on the Tōjō Line was the neighboring station.",
+   "quotes": [
+    "開業時は「川越西町駅」と称し、当時の川越町の南部は旧中心地から川越街道に沿って細長く市街地がはみ出しており、その部分に接した位置にあった。",
+    "当時の東上線における川越市の玄関駅は、隣の川越町駅（現在の川越市駅）であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "埼玉県川越市にある東武鉄道・JR東日本の駅である。当駅周辺から本川越駅周辺にかけて商業施設が集中し、賑わいを見せている。",
+   "en": "Located in Kawagoe, Saitama Prefecture, this station is served by Tobu Railway and JR East. Commercial facilities cluster from around this station to around the nearby main Kawagoe station, drawing lively crowds.",
+   "quotes": [
+    "川越駅（かわごええき）は、埼玉県川越市にある、東武鉄道・東日本旅客鉄道（JR東日本）の駅。",
+    "当駅周辺から本川越駅周辺にかけて商業施設が集中し、賑わいを見せている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Station operated under contract",
+    "ja": "駅業務を東武鉄道に委託している駅である。",
+    "en": "A station whose station operations are contracted out to Tobu Railway.",
+    "quotes": [
+     "駅業務は東武鉄道に委託（業務委託駅）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）4月1日：JR東日本の橋上駅舎が供用開始、自動改札機の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川越駅",
+    112039536
+   ],
+   [
+    "川越市",
+    112046801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川越市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%B6%8A%E5%B8%82",
+    "revision": 112046801,
+    "revision_time": "2026-12-06T11:42:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E8%B6%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "概要・歴史",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q319740",
+    "chars": 3127
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "小江戸",
+     "text": "江戸の面影を残した旧市街地を指す呼び名である。",
+     "quotes": [
+      "「小江戸」と呼ばれる江戸の面影を残した旧市街地（いわゆる「蔵造りの町並み」）は、当駅から北へ1km以上離れた場所に位置している（川越市駅の方が近い）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

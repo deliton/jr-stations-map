@@ -2,7 +2,7 @@
  "station_id": "Q7496939",
  "name_ja": "下唯野駅",
  "town": "Q385684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -157,5 +157,79 @@
  "kana": {
   "name_ja": "下唯野駅",
   "kana": "しもゆいのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "一揆平定後、金森長近が大野城と城下町を造り始めた。以後、大野市は奥越地方の中心地として栄えてきた。",
+   "en": "After the uprising was suppressed, the local lord began building Ōnojō and its castle town. Since then, Ōno-shi has flourished as the central city of the region.",
+   "quotes": [
+    "一揆平定後、長近は大野盆地が見渡せる亀山に大野城を、その東麓に城下町を造り始めた。",
+    "以後今日まで、大野市は奥越地方の中心地として栄えてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下唯野駅は福井県大野市にあるJR西日本越美北線（九頭竜線）の駅である。",
+   "en": "Shimo-Yuino Station is a station in Ōno-shi, Fukui Prefecture, on the Etsumi-Hoku Line of JR West, which is also known by another line name.",
+   "quotes": [
+    "下唯野駅（しもゆいのえき）は、福井県大野市下唯野にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下唯野駅",
+    110888729
+   ],
+   [
+    "大野市",
+    112198258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%B8%82",
+    "revision": 112198258,
+    "revision_time": "2026-12-18T08:34:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q385684",
+    "chars": 1058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄越美北線の開通と豪雨による運休",
+     "quotes": [
+      "1960年（昭和35年）12月15日：国鉄越美北線越前花堂駅 - 勝原駅間開通時に開設。旅客のみ取扱う無人駅。",
+      "2004年（平成16年）"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

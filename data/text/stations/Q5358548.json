@@ -2,7 +2,7 @@
  "station_id": "Q5358548",
  "name_ja": "観音寺駅",
  "town": "Q861270",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -178,5 +178,83 @@
  "kana": {
   "name_ja": "観音寺駅",
   "kana": "かんおんじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "観音寺市域では古墳が知られている。市域のほとんどは豊田郡に属しており、703年に神宮寺住職の日証上人が琴弾八幡宮を創建した。807年に空海が神宮寺に聖観世音菩薩を安置して後、観音寺と呼ばれるようになる。",
+   "en": "Kofun burial mounds are known in the Kan'onji area. Most of the city area once belonged to a former district. In 703, the chief priest of Jingūji founded a local shrine. In 807, a famous Buddhist monk enshrined a statue of Holy Kannon Bodhisattva at Jingūji, after which the place came to be called Kan'onji.",
+   "quotes": [
+    "2基の古墳が知られている。",
+    "三野郡本山郷に属した本大町（本大村（もとのおおむら）の一部）を除く市域のほとんどは、豊田郡（坂本郷、山本郷、紀伊郷、柞田郷、高屋郷、姫江郷、和田郷）に属した。",
+    "703年（大宝3年）3月21日、神宮寺（当時は法相宗）住職の日証上人が、琴弾八幡宮を創建した。",
+    "807年（大同2年）、空海が神宮寺に聖観世音菩薩を安置して後、観音寺と呼ばれるようになる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "香川県観音寺市にあるJR四国予讃線の駅である。ICOCAの利用が可能となっている。",
+   "en": "It is a station on the Yosan Line of JR Shikoku in Kan'onji, Kagawa Prefecture. ICOCA can be used here.",
+   "quotes": [
+    "観音寺駅（かんおんじえき）は、香川県観音寺市栄町にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "2020年（令和2年）3月14日：ICOCAの利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1963,
+   "quote": "1963年（昭和38年）8月：現駅舎（2代目）に改築（落成式は9月4日）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "観音寺駅 (香川県)",
+    112084224
+   ],
+   [
+    "観音寺市",
+    112225710
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "観音寺市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A6%B3%E9%9F%B3%E5%AF%BA%E5%B8%82",
+    "revision": 112225710,
+    "revision_time": "2026-12-20T10:37:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A6%B3%E9%9F%B3%E5%AF%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 旧観音寺市"
+    ],
+    "qid": "Q861270",
+    "chars": 1696
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "観音寺と呼ばれるようになった由来",
+     "quotes": [
+      "807年（大同2年）、空海が神宮寺に聖観世音菩薩を安置して後、観音寺と呼ばれるようになる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6357065",
  "name_ja": "亀崎駅",
  "town": "Q463171",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,75 @@
  "kana": {
   "name_ja": "亀崎駅",
   "kana": "かめざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "武豊線の開通にあわせて開業した駅",
+   "en": "Station opened together with the Taketoyo Line",
+   "quotes": [
+    "愛知県下で最初の鉄道である武豊線の開通にあわせ、1886年（明治19年）に開業した駅の一つでもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "亀崎駅の周辺では、1886年の駅開業時から貨物営業が行われていた。駅北東には美濃窯業の工場があり、その専用線が駅に接続していた。",
+   "en": "Freight operations were carried out around Kamezaki Station from the time the station opened in 1886. A ceramics company's factory is located northeast of the station, and its private siding connects to the station.",
+   "quotes": [
+    "亀崎駅の貨物営業は、1886年の駅開業時に開始され、1975年の衣浦臨海鉄道半田線の開業にあわせて廃止された。",
+    "亀崎駅には、駅北東に工場を構える美濃窯業の専用線が接続していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "亀崎駅",
+    108576273
+   ],
+   [
+    "半田市",
+    112200583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "半田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E7%94%B0%E5%B8%82",
+    "revision": 112200583,
+    "revision_time": "2026-12-18T11:53:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%8A%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q463171",
+    "chars": 802
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "亀崎駅は愛知県半田市にある東海旅客鉄道（JR東海）武豊線の駅である。駅の周辺には半田市立亀崎小学校や衣浦大橋などの施設がある。",
+     "quotes": [
+      "亀崎駅（かめざきえき）は、愛知県半田市亀崎常盤町にある、東海旅客鉄道（JR東海）武豊線の駅である。",
+      "半田市立亀崎小学校",
+      "衣浦大橋"
+     ]
+    }
+   }
+  ]
  }
 }

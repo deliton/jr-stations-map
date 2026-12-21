@@ -2,7 +2,7 @@
  "town_id": "Q1205751",
  "name_ja": "佐川町",
  "name_en": "Sakawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -109,7 +109,9 @@
    "quotes": [
     "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の城下町",
+   "title_en": "Castle town of the Edo period"
   },
   {
    "ja": "1802年に郷校「名教館」が発展し、山間の小領地ながら多くの知識人が育った。",
@@ -117,7 +119,9 @@
    "quotes": [
     "深尾氏は代々文武を奨励し、1772年には6代領主・深尾茂澄が家塾を開き、7代深尾繁寛の時代の1802年には郷校「名教館」に発展、天文学・数学・英語なども学べる高度な教育が行われたことにより、山間の小領地ながら多くの知識人が育った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "名教館と知識人の育成",
+   "title_en": "Meikyokan and the training of intellectuals"
   },
   {
    "ja": "名教館出身の伊藤蘭林門下から田中光顕をはじめ、近代化に必要な人材が数多く生み出された。",
@@ -125,7 +129,9 @@
    "quotes": [
     "さらに名教館出身の伊藤蘭林門下からは田中光顕はじめ、政治・学問・文化を中心とした多方面にわたって明治以降の近代化に必要な人材が数多く生み出された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "縄文時代の遺跡として城ノ台遺跡、黒原遺跡、大田川遺跡が発掘された。",
@@ -133,7 +139,9 @@
    "quotes": [
     "縄文時代の遺跡として、城ノ台遺跡、黒原遺跡、大田川遺跡が発掘されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "縄文時代の遺跡",
+   "title_en": "Jomon period archaeological site"
   }
  ],
  "dropped": [
@@ -143,5 +151,14 @@
    "item": "Three Jōmon period archaeological sites were excavated."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "名教館出身者と人材輩出"
+  }
+ ],
+ "retranslated": 1
 }

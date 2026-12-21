@@ -2,7 +2,7 @@
  "station_id": "Q6428058",
  "name_ja": "駒形駅",
  "town": "Q201613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -227,5 +227,99 @@
  "kana": {
   "name_ja": "駒形駅",
   "kana": "こまがたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駒形駅は1889年に両毛鉄道の駅として開業した。駅の周りは広瀬川と桃ノ木川の合流点北西部にあり、1947年のカスリーン台風では桃ノ木川が氾濫した。",
+   "en": "Komagata Station opened in 1889 as a station of a railway company. The station area lies in the northwest part of the point where two rivers meet, and during Typhoon Kathleen in 1947, one of those rivers overflowed.",
+   "quotes": [
+    "1889年（明治22年）11月20日：両毛鉄道の駅（旅客のみ扱い）として開業。",
+    "前橋市南東部の城南地区、広瀬川と桃ノ木川の合流点北西部に位置する。",
+    "昭和22年（1947年）9月14日 ‐ 15日、カスリーン台風。",
+    "カスリーン台風の集中豪雨により桃ノ木川が氾濫。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駒形駅は群馬県前橋市にあるJR東日本両毛線の駅である。2011年に新橋上駅舎の供用が始まり、駅舎改築に合わせて北口広場が整備され、車の進入が可能になった。路線バスも乗り入れている。",
+   "en": "Komagata Station is an JR East station on the Ryōmō Line in Maebashi, Gunma Prefecture. In 2011, an elevated station building began operating, and a north plaza was developed alongside the rebuilding, allowing cars to enter. Local bus routes also serve the station.",
+   "quotes": [
+    "駒形駅（こまがたえき）は、群馬県前橋市小屋原町にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
+    "2011年（平成23年）3月26日：新橋上駅舎の供用開始。合わせて自動改札機設置。",
+    "駅舎改築に合わせて北口広場が整備され、車の進入が可能になった。路線バスも乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "女堀",
+    "reading": null,
+    "term_en": "",
+    "ja": "女堀は平安時代後期に掘られた未完成の灌漑用水路跡である。",
+    "en": "The remains of an unfinished irrigation channel dug in the late Heian period.",
+    "quotes": [
+     "女堀は平安時代後期に掘られた未完成の灌漑用水路跡で、市内の富田町、二之宮町、飯土井町、東大室町および伊勢崎市下触町に分散して残る遺構が国の史跡に指定されている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2011,
+   "quote": "2011年（平成23年）3月26日：新橋上駅舎の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "駒形駅",
+    108179924
+   ],
+   [
+    "前橋市",
+    112205211
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "前橋市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E6%A9%8B%E5%B8%82",
+    "revision": 112205211,
+    "revision_time": "2026-12-18T21:57:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%89%8D%E6%A9%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q201613",
+    "chars": 6059
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "両毛鉄道の駅としての歩み",
+     "quotes": [
+      "1889年（明治22年）11月20日：両毛鉄道の駅（旅客のみ扱い）として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

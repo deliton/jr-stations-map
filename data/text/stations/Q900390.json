@@ -2,7 +2,7 @@
  "station_id": "Q900390",
  "name_ja": "足柄駅",
  "town": "Q726418",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -277,5 +277,92 @@
  "kana": {
   "name_ja": "足柄駅",
   "kana": "あしがらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "足柄信号所から駅への昇格",
+   "en": "Ashigara Signal Stop Upgraded to Station",
+   "quotes": [
+    "1903年（明治36年）1月20日：官設鉄道（後に日本国有鉄道）の足柄信号所として、小山 - 御殿場間に開業。",
+    "1947年（昭和22年）9月15日：駿河小山駅方面に1.4km移転し足柄駅に昇格、旅客営業開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "現在の足柄駅は、静岡県駿東郡小山町にある東海旅客鉄道（JR東海）御殿場線の駅である。2020年7月に隈研吾設計の新駅舎が供用開始され、小山町役場足柄支所を兼ねた足柄駅交流センターが併設されている。",
+   "en": "The present Ashigara Station is a station on the Gotemba Line operated by JR Central in Oyama, Shizuoka Prefecture. In July 2020, a new station building designed by a noted architect began service, and a station exchange center that doubles as the Ashigara branch office of Oyama Town Hall is attached to it.",
+   "quotes": [
+    "足柄駅（あしがらえき）は、静岡県駿東郡小山町竹之下にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+    "2020年（令和2年）7月13日：隈研吾設計で、小山町役場足柄支所を兼ねた足柄駅交流センターを併設する新駅舎が供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "足柄駅交流センター",
+    "reading": null,
+    "term_en": "station exchange center",
+    "ja": "小山町役場足柄支所を兼ねた足柄駅交流センターは、足柄駅の新駅舎に併設された施設である。",
+    "en": "The station exchange center, which doubles as the Ashigara branch office of Oyama Town Hall, is a facility attached to the new station building of Ashigara Station.",
+    "quotes": [
+     "2020年（令和2年）7月13日：隈研吾設計で、小山町役場足柄支所を兼ねた足柄駅交流センターを併設する新駅舎が供用開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）7月13日：隈研吾設計で、小山町役場足柄支所を兼ねた足柄駅交流センターを併設する新駅舎が供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "足柄駅 (静岡県)",
+    110536477
+   ],
+   [
+    "小山町",
+    112200548
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小山町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E7%94%BA",
+    "revision": 112200548,
+    "revision_time": "2026-12-18T11:49:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E5%B1%B1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q726418",
+    "chars": 710
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "足柄駅の周りは、足柄峠を越える東海道足柄路の駿河側の玄関口であり、いくつかの宿場町が発達した地域である。1934年に東海道本線から御殿場線となった後、足柄地区の住民が駅の新設運動を始め、信号場は駅に変更された。",
+     "quotes": [
+      "足柄峠を越える東海道足柄路（矢倉沢往還）の駿河側の玄関口であり、いくつかの宿場町が発達した。",
+      "信号場のあった足柄地区の住民は鉄道が本線から地方路線に格下げされたのを好機と捉え、駅の新設運動を開始したという。",
+      "運動の結果、信号場は駅に変更された。"
+     ]
+    }
+   }
+  ]
  }
 }

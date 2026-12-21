@@ -2,7 +2,7 @@
  "station_id": "Q872663",
  "name_ja": "木葉駅",
  "town": "Q1156401",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,5 +309,88 @@
  "kana": {
   "name_ja": "木葉駅",
   "kana": "このはえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "木葉駅の周りは、1955年に木葉村と山北村が合併して玉東村となった地域である。駅名は前身の木葉村に因む。",
+   "en": "The area around Konoha Station was formed in 1955 when Konoha Village and Yamakita Village merged to form a new village. The station is named after its predecessor, Konoha Village.",
+   "quotes": [
+    "駅名は玉東町の前身である木葉村（1955年合併により玉東町となった）に因む。",
+    "1955年（昭和30年）3月1日 - 木葉村・山北村が対等合併し、玉東村が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "木葉駅は熊本県玉名郡玉東町にあり、JR九州鹿児島本線の駅である。駅裏の農地は現在、宅地開発が進められている。",
+   "en": "Konoha Station is in Gyokuto, Kumamoto Prefecture, and is a station on the Kagoshima Main Line operated by JR Kyushu. The farmland behind the station is currently being developed for housing.",
+   "quotes": [
+    "木葉駅（このはえき）は、熊本県玉名郡玉東町大字木葉にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅裏には農地が広がっていたが、現在は宅地開発が進められている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "木葉村",
+    "reading": null,
+    "term_en": "Konoha Village",
+    "ja": "木葉村は、1955年の合併により玉東町となった村である。",
+    "en": "Konoha Village became Gyokuto through a merger in 1955.",
+    "quotes": [
+     "駅名は玉東町の前身である木葉村（1955年合併により玉東町となった）に因む。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木葉駅",
+    111729215
+   ],
+   [
+    "玉東町",
+    112228121
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉東町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%9D%B1%E7%94%BA",
+    "revision": 112228121,
+    "revision_time": "2026-12-20T14:05:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E6%9D%B1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1156401",
+    "chars": 372
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの歴史",
+     "quotes": [
+      "1892年（明治25年）4月1日：九州鉄道（初代）の駅として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

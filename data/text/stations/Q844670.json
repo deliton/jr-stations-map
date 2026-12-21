@@ -2,7 +2,7 @@
  "station_id": "Q844670",
  "name_ja": "中山駅",
  "town": "Q1203373",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -370,5 +370,81 @@
  "kana": {
   "name_ja": "中山駅",
   "kana": "なかやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "横浜鉄道の開通で開業した駅",
+   "en": "Station Opened with a Railway Line",
+   "quotes": [
+    "1908年（明治41年）9月23日：横浜鉄道の東神奈川 - 八王子間の開通時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "中山駅がある緑区は、1969年に港北区から分区して成立した区である。",
+   "en": "Midori-ku, where Nakayama Station is located, is a ward that was formed in 1969 when it split off from another ward.",
+   "quotes": [
+    "1969年（昭和44年）10月1日 - 港北区川和支所管内（新治・田奈・川和・中里・山内地区）を緑区とし、港北区より分区して成立。区庁舎は旧港北区川和支所を使用。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中山駅は神奈川県横浜市緑区にあるJR東日本と横浜市営地下鉄の駅である。JR東日本の2番線ホームでは2025年12月17日にスマートホームドアの使用が開始された。",
+   "en": "Nakayama Station is a station of JR East and the Yokohama Municipal Subway in Midori Ward, Yokohama, Kanagawa Prefecture. Smart platform doors began operation on Platform 2 of JR East on December 17, 2025.",
+   "quotes": [
+    "中山駅（なかやまえき）は、神奈川県横浜市緑区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅。",
+    "2025年（令和7年）12月17日：JR東日本の2番線（横浜線）ホームでスマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中山駅 (神奈川県)",
+    112098744
+   ],
+   [
+    "緑区 (横浜市)",
+    112229457
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "緑区 (横浜市)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B7%91%E5%8C%BA_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29",
+    "revision": 112229457,
+    "revision_time": "2026-12-20T16:17:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B7%91%E5%8C%BA+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q1203373",
+    "chars": 585
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1985,
+     "quote": "1985年（昭和60年）11月22日：駅ビル「ロンロン中山」が開業。"
+    }
+   }
+  ]
  }
 }

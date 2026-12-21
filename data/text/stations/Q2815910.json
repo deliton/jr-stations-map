@@ -2,7 +2,7 @@
  "station_id": "Q2815910",
  "name_ja": "越前大野駅",
  "town": "Q385684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,7 +194,7 @@
  ],
  "about": {
   "ja": "越前大野駅は、福井県大野市にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。駅前広場は2011年10月22日に新しく完成した。",
-  "en": null,
+  "en": "Echizen-Ōno Station is a station on the Etsumi-Hoku Line (Kuzuryu Line) operated by JR West in Ōno City, Fukui Prefecture. The station plaza was newly completed on October 22, 2011.",
   "quotes": [
    "越前大野駅（えちぜんおおのえき）は、福井県大野市弥生町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
    "2011年3月より駅前広場再整備工事に着手、約8ヶ月の工事を経て、10月22日に新しい駅前広場が完成した。"
@@ -299,5 +299,106 @@
  "kana": {
   "name_ja": "越前大野駅",
   "kana": "えちぜんおおのえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "大野城と城下町の起こり",
+   "en": null,
+   "quotes": [
+    "天正3年（1575年）、織田信長より一向一揆討伐の命を受けて、金森長近が美濃から大野に進攻。一揆平定後、長近は大野盆地が見渡せる亀山に大野城を、その東麓に城下町を造り始めた。これが現在の大野市街地の起こりである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "越前大野駅の周りは、織田信長の命を受けた金森長近が大野城と城下町を造り始めた地に当たる。以後、大野市は奥越地方の中心地として栄えてきたとされる。",
+   "en": "The area around Echizen-Ōno Station is the site where Kanamori Nagachika, acting on the orders of a powerful warlord, began building Ōnojō Castle and its castle town. Since then, Ōno has been said to have flourished as the central city of the inland Fukui region.",
+   "quotes": [
+    "天正3年（1575年）、織田信長より一向一揆討伐の命を受けて、金森長近が美濃から大野に進攻。一揆平定後、長近は大野盆地が見渡せる亀山に大野城を、その東麓に城下町を造り始めた。これが現在の大野市街地の起こりである。以後今日まで、大野市は奥越地方の中心地として栄えてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "越前大野駅は福井県大野市にあり、西日本旅客鉄道の越美北線（九頭竜線）の駅である。駅前広場は2011年に再整備工事を経て新しく完成した。",
+   "en": "Echizen-Ōno Station is located in Ōno, Fukui Prefecture, and is a station on JR West's Etsumi-Hoku Line (under its other line name). The station square was newly completed in 2011 after redevelopment work.",
+   "quotes": [
+    "越前大野駅（えちぜんおおのえき）は、福井県大野市弥生町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+    "2011年3月より駅前広場再整備工事に着手、約8ヶ月の工事を経て、10月22日に新しい駅前広場が完成した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの券売機プラス",
+    "reading": null,
+    "term_en": "Green Ticket Machine Plus",
+    "ja": "みどりの券売機プラスは、2022年3月12日に越前大野駅へ導入された機器である。",
+    "en": "The Green Ticket Machine Plus is a ticket vending machine that was introduced at Echizen-Ōno Station on March 12, 2022.",
+    "quotes": [
+     "3月12日：みどりの券売機プラス導入。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越前大野駅",
+    112114101
+   ],
+   [
+    "大野市",
+    112198258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%B8%82",
+    "revision": 112198258,
+    "revision_time": "2026-12-18T08:34:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q385684",
+    "chars": 1058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "越美北線",
+     "text": "越美北線は、越前大野駅が属する九頭竜線の正式な路線名である。",
+     "quotes": [
+      "西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ōnojō Castle and the Origins of the Castle Town"
+   }
+  ]
+ },
+ "retranslated": 1
 }

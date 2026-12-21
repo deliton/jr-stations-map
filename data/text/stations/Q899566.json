@@ -2,7 +2,7 @@
  "station_id": "Q899566",
  "name_ja": "西大洲駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -80,5 +80,111 @@
  "kana": {
   "name_ja": "西大洲駅",
   "kana": "にしおおずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元の請願で開設された駅",
+   "en": "Station opened at local request",
+   "quotes": [
+    "当駅は地元の請願によって開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "西大洲駅は地元の請願によって開設された駅である。地元の市議やPTA会長らが中心となり西大洲駅建設委員会を設立し、陳情を重ねた。",
+   "en": "Nishi-Ōzu Station is a station that opened through a local petition. Local city councillors, PTA presidents and others formed the Nishi-Ōzu Station Construction Committee at the core of the effort and repeatedly petitioned.",
+   "quotes": [
+    "当駅は地元の請願によって開設された。",
+    "「せっかく線路が通っているのに汽車が止まらないのはもったいない」と、地元の市議やPTA会長らが中心となり昭和35年に「西大洲駅建設委員会」を設立。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西大洲駅は愛媛県大洲市阿蔵にある四国旅客鉄道予讃線の駅である。駅番号はU15である。",
+   "en": "Nishi-Ōzu Station is a station on the JR Shikoku Yosan Line in Ōzu-shi, Ehime Prefecture. Its station number is U15.",
+   "quotes": [
+    "西大洲駅（にしおおずえき）は、愛媛県大洲市阿蔵にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はU15。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、西大洲駅は四国旅客鉄道の駅となった。",
+    "en": "Through the JNR breakup and privatization, Nishi-Ōzu Station became a station of JR Shikoku.",
+    "quotes": [
+     "1987（昭和62）年4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西大洲駅",
+    110776781
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "請願",
+     "text": "請願とは、地元が駅の開設を求めて行った陳情のことである。",
+     "quotes": [
+      "基本は手紙による陳情だったが、時には寄付金を募り代表者が松山や高松へ泊りがけで陳情に出かけたともいう。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "気動車",
+     "text": "気動車とは、西大洲駅の開業時に旅客を取り扱った車両である。",
+     "quotes": [
+      "気動車の旅客のみを取り扱う駅員無配置駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

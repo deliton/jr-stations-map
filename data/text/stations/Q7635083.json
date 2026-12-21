@@ -2,7 +2,7 @@
  "station_id": "Q7635083",
  "name_ja": "菅谷駅",
  "town": "Q734400",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,82 @@
  "kana": {
   "name_ja": "菅谷駅",
   "kana": "すがやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "菅谷駅は1948年10月10日に開業した。同駅がある磐越東線は、1915年に平郡西線（現在の磐越東線）の三春 - 小野新町間が開業して始まった路線である。",
+   "en": "Sugaya Station opened on October 10, 1948. The Ban'etsu East Line, on which the station sits, began in 1915 when the Miharu - Ononiimachi section opened as the former line (now the Ban'etsu East Line).",
+   "quotes": [
+    "1948年（昭和23年）10月10日：開業。",
+    "1915年（大正4年）3月21日 - 平郡西線（現在の磐越東線）三春 - 小野新町間が開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "菅谷駅は福島県田村市滝根町にあるJR東日本磐越東線の駅である。2020年2月8日に新駅舎の供用が始まり、3月30日に簡易委託を解除して終日無人化された。",
+   "en": "Sugaya Station is a station on the Ban'etsu East Line of JR East, in Tamura, Fukushima Prefecture. On February 8, 2020, the new station building came into use, and on March 30 the simplified contracted staffing was cancelled and the station became unstaffed all day.",
+   "quotes": [
+    "菅谷駅（すがやえき）は、福島県田村市滝根町菅谷字堂田（どうでん）にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。",
+    "2020年（令和2年）2月8日：新駅舎の供用を開始。",
+    "3月30日：簡易委託を解除し、終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）2月8日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "菅谷駅",
+    107903457
+   ],
+   [
+    "田村市",
+    112197224
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田村市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%9D%91%E5%B8%82",
+    "revision": 112197224,
+    "revision_time": "2026-12-18T07:26:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q734400",
+    "chars": 739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "磐越東線で最も海抜の高い駅の歴史",
+     "quotes": [
+      "磐越東線では最も海抜の高い駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

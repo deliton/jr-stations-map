@@ -2,7 +2,7 @@
  "station_id": "Q2584973",
  "name_ja": "紀伊佐野駅",
  "town": "Q823526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -278,5 +278,92 @@
  "kana": {
   "name_ja": "紀伊佐野駅",
   "kana": "きいさのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐野村停留場から始まった駅の歴史",
+   "en": "Station history that began as Sano Village Halt",
+   "quotes": [
+    "3月1日：新宮鉄道三輪崎 - 勝浦（現・紀伊勝浦）間開業と同時に、佐野村停留場として設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "紀伊佐野駅の周辺は、1913年に佐野村停留場として設置された後、1945年に巴川製紙所新宮工場が操業を開始し、当駅から工場までの専用線が運用された場所である。",
+   "en": "The area around Kii-Sano Station was set up in 1913 as Sano Village Halt. In 1945 the Shingu plant of a paper company began operations, and a dedicated line ran from this station to the plant.",
+   "quotes": [
+    "3月1日：新宮鉄道三輪崎 - 勝浦（現・紀伊勝浦）間開業と同時に、佐野村停留場として設置。",
+    "1945年（昭和20年）8月：巴川製紙所新宮工場が操業開始。この頃、当駅から工場までの専用線が運用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "紀伊佐野駅は和歌山県新宮市にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。駅の周辺では、かつて巴川製紙所新宮工場があった場所に、スーパーセンターオークワ南紀店が立っている。",
+   "en": null,
+   "quotes": [
+    "紀伊佐野駅（きいさのえき）は、和歌山県新宮市佐野三丁目にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "当駅から南に少し行った線路沿いには、かつてこの駅から専用線が分岐していた巴川製紙所新宮工場があったが、現在は大型ショッピングセンター（コスモ石油・オートバックス・ユニクロ・ケーズデンキ・マクドナルドなどの店舗や映画館なども併設）であるスーパーセンターオークワ南紀店となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊佐野駅",
+    109781986
+   ],
+   [
+    "新宮市",
+    112204232
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%AE%E5%B8%82",
+    "revision": 112204232,
+    "revision_time": "2026-12-18T17:41:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 現代 / 昭和",
+     "歴史 / 現代 / 平成",
+     "出身関連著名人 / 歴史上の人物"
+    ],
+    "qid": "Q823526",
+    "chars": 1209
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kii-Sano Station is in Shingu, Wakayama Prefecture, and is a JR West station on the Kisei Main Line (Kinokuni Line). Around the station, a supercenter store now stands on the site where the Shingu plant once was."
+   }
+  ]
  }
 }

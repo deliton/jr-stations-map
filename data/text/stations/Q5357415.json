@@ -2,7 +2,7 @@
  "station_id": "Q5357415",
  "name_ja": "新宮駅",
  "town": "Q823526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,94 @@
  "kana": {
   "name_ja": "新宮駅",
   "kana": "しんぐうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新宮駅は和歌山県新宮市徐福二丁目にある。駅の周りは新宮中心部で、当駅を中心として新宮市街地が広がっている。",
+   "en": "Shingū Station is in Shingu, Wakayama Prefecture. The area around the station is central Shingū, and the Shingū urban area spreads out centered on the station.",
+   "quotes": [
+    "新宮駅（しんぐうえき）は、和歌山県新宮市徐福二丁目にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "駅周辺は新宮中心部で市役所等も近い。当駅を中心として新宮市街地が広がっており、新宮の主な観光地も当駅から徒歩圏内に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "分界標識",
+    "reading": null,
+    "term_en": "boundary marker",
+    "ja": "分界標識は、線路上の境界を示すために熊野川橋梁 - 丹鶴トンネル間のトンネル北口に立っている標識である。",
+    "en": "A boundary marker is a sign standing at the north entrance of a tunnel between a river bridge and another tunnel, marking the boundary on the track.",
+    "quotes": [
+     "熊野川橋梁 - 丹鶴トンネル間が線路上の境界でトンネル北口に分界標識が立っている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新宮駅",
+    111790298
+   ],
+   [
+    "新宮市",
+    112204232
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%AE%E5%B8%82",
+    "revision": 112204232,
+    "revision_time": "2026-12-18T17:41:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 現代 / 昭和",
+     "歴史 / 現代 / 平成",
+     "出身関連著名人 / 歴史上の人物"
+    ],
+    "qid": "Q823526",
+    "chars": 1209
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "紀勢本線の境界駅と新宮の歴史",
+     "quotes": [
+      "JRの境界駅の1つ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新宮駅の周りは、古代には熊野国造の領土に属した地域である。江戸時代には紀伊浅野藩の筆頭家老が入り、幕府にとって紀伊国の南の要衝として重視された。",
+     "quotes": [
+      "古代の新宮は熊野国造の領土に属し、日本書紀には、熊野神邑（くまのかむのむら）として登場した。",
+      "幕府にとって紀伊国の南の要衝として重視され、徳川頼宣が和歌山に入ると、新宮に水野重央が城代として入った。"
+     ]
+    }
+   }
+  ]
  }
 }

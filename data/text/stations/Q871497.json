@@ -2,7 +2,7 @@
  "station_id": "Q871497",
  "name_ja": "安倍川駅",
  "town": "Q174691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,82 @@
  "kana": {
   "name_ja": "安倍川駅",
   "kana": "あべかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "安倍川駅は1985年に国鉄東海道本線の駅として開業した。駅の周辺は駿河区長田地区の住宅街である。",
+   "en": "Abekawa Station opened in 1985 as a station on the JNR Tōkaidō Main Line. The area around the station is a residential neighborhood.",
+   "quotes": [
+    "1985年（昭和60年）3月14日：国鉄東海道本線の静岡 - 用宗間に新規開業。旅客営業のみ。",
+    "周辺は駿河区長田地区の住宅街で、駅名でもある一級河川の安倍川までは徒歩10分程度（但し、安倍川餅で有名な安倍川橋東詰へは静岡駅からのアクセスの方が容易）。また、とろろ汁で有名な『元祖 丁子屋』へは当駅が最寄駅となるが当駅から約3km離れており、徒歩での移動が35～40分ほど掛かるため、むしろ隣の静岡駅よりバスで行った方が早く着く。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "安倍川駅は静岡市駿河区にあり、東海旅客鉄道（JR東海）東海道本線の駅である。新駅舎は2015年9月6日に供用を開始している。",
+   "en": "Abekawa Station is in Suruga Ward, Shizuoka, and is a station on the Tōkaidō Main Line operated by JR Central. The new station building has been in use since September 6, 2015.",
+   "quotes": [
+    "安倍川駅（あべかわえき）は、静岡県静岡市駿河区鎌田にある、東海旅客鉄道（JR東海）東海道本線の駅である。駅番号はCA18。",
+    "2015年（平成27年）9月6日：新駅舎供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）9月6日：新駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安倍川駅",
+    109918509
+   ],
+   [
+    "静岡市",
+    112200314
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "静岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82",
+    "revision": 112200314,
+    "revision_time": "2026-12-18T11:28:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%99%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 静清地域（古代〜江戸時代）",
+     "歴史 / 静岡市（先代）（2003年清水市と合併前）",
+     "歴史 / 現在の静岡市（合併後）"
+    ],
+    "qid": "Q174691",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "安倍川駅の開業と駅舎の変遷",
+     "quotes": [
+      "1985年（昭和60年）3月14日：国鉄東海道本線の静岡 - 用宗間に新規開業。旅客営業のみ。",
+      "2015年（平成27年）9月6日：新駅舎供用開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

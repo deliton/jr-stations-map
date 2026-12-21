@@ -2,7 +2,7 @@
  "station_id": "Q871019",
  "name_ja": "木曽川駅",
  "town": "Q270810",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,5 +304,90 @@
  "kana": {
   "name_ja": "木曽川駅",
   "kana": "きそがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "木曽川駅の開業と尾西の織物輸送",
+   "en": "Opening of Kisogawa Station and textile shipping",
+   "quotes": [
+    "現在の一宮市域を中心に尾西地方では織物業が盛んで、1889年に東京 - 神戸間が全通すると、原料・製品の輸送が一ノ宮駅や木曽川駅を通して鉄道で行われるようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "木曽川駅は木曽川左岸の葉栗郡黒田村に設けられた。尾西地方では織物業が盛んで、原料・製品の輸送が駅を通して鉄道で行われた。",
+   "en": "Kisogawa Station was built in a village on the left bank of the Kisogawa. In this textile region, the textile industry was thriving, and raw materials and products were transported by rail through the station.",
+   "quotes": [
+    "木曽川駅は木曽川左岸の葉栗郡黒田村（後に黒田町）に設けられ、長浜駅方面に通じていた大垣駅との間は人力車で連絡が図られた。",
+    "現在の一宮市域を中心に尾西地方では織物業が盛んで、1889年に東京 - 神戸間が全通すると、原料・製品の輸送が一ノ宮駅や木曽川駅を通して鉄道で行われるようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "愛知県一宮市にある東海道本線の駅である。駅前には無料駐輪場があり、東口のロータリーと西口のタクシー乗り場にはタクシーが常駐している。",
+   "en": "It is a station on the Tōkaidō Main Line in Ichinomiya, Aichi Prefecture. Free bicycle parking is available in front of the station, and taxis are always waiting at the east exit rotary and the west exit taxi stand.",
+   "quotes": [
+    "木曽川駅（きそがわえき）は、愛知県一宮市木曽川町黒田にある東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "駅前に無料駐輪場があり、東口のロータリー、西口のタクシー乗り場にはタクシーが常駐している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）4月12日：東西自由通路と橋上駅舎が完成し、使用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木曽川駅",
+    108259172
+   ],
+   [
+    "一宮市",
+    112220276
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "一宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E5%AE%AE%E5%B8%82",
+    "revision": 112220276,
+    "revision_time": "2026-12-20T02:56:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%80%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q270810",
+    "chars": 591
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR木曽川駅",
+     "text": "名鉄新木曽川駅との区別のために使われる呼び方である。",
+     "quotes": [
+      "名鉄新木曽川駅との区別のため「JR木曽川駅」とも呼ばれる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

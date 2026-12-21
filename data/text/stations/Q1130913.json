@@ -2,7 +2,7 @@
  "station_id": "Q1130913",
  "name_ja": "芦原橋駅",
  "town": "Q861618",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,5 +246,89 @@
  "kana": {
   "name_ja": "芦原橋駅",
   "kana": "あしはらばしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の南側は渡辺村の集落に当たり、移住以来皮革産業が盛んになった。",
+   "en": "The area south of the station is the settlement of a former village, where the leather industry flourished after settlers arrived.",
+   "quotes": [
+    "駅の南側は、1701年（元禄14年）から1706年（宝永3年）にかけて穢多身分の住民移転により形成された西成郡渡辺村（大坂三郷天満組付属地。のち西浜町）の集落に当たる。",
+    "また、移住以来皮革産業が盛んになり、全盛期にはホームまで膠（にかわ）の香りがしたほどであった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "芦原橋駅は大阪府大阪市浪速区にあるJR西日本の大阪環状線の駅である。駅の周りは北側が住宅や町工場が混在する下町の町並みで、南側は公営住宅が林立する住宅団地になっている。",
+   "en": "Ashiharabashi Station is a station on the Osaka Loop Line of JR West in Naniwa Ward, Osaka, Osaka Prefecture. Around the station, the north side is a low-city townscape where houses and small factories are mixed together, and the south side is a housing estate where public housing blocks stand in dense rows.",
+   "quotes": [
+    "芦原橋駅（あしはらばしえき）は、大阪府大阪市浪速区浪速東一丁目にある、西日本旅客鉄道（JR西日本）大阪環状線の駅である。",
+    "現在の駅周辺は、北側のほとんどが住宅や町工場が混在している下町の町並みで、南側は公営住宅が林立する住宅団地になっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三宝線",
+    "reading": null,
+    "term_en": "",
+    "ja": "三宝線は大阪市電阪堺線の通称である。",
+    "en": "The nickname of an Osaka city tram route.",
+    "quotes": [
+     "阪堺電鉄（のち大阪市電阪堺線。通称：三宝線）の駅も開業した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芦原橋駅",
+    110230944
+   ],
+   [
+    "浪速区",
+    112229651
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浪速区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E9%80%9F%E5%8C%BA",
+    "revision": 112229651,
+    "revision_time": "2026-12-20T16:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%AA%E9%80%9F%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q861618",
+    "chars": 418
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "芦原の低湿地と渡辺村の歴史",
+     "quotes": [
+      "「芦原」は鼬川下流域が芦の生い茂る低湿地であったことに由来する。",
+      "駅の南側は、1701年（元禄14年）から1706年（宝永3年）にかけて穢多身分の住民移転により形成された西成郡渡辺村（大坂三郷天満組付属地。のち西浜町）の集落に当たる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

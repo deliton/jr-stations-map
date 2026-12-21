@@ -2,7 +2,7 @@
  "station_id": "Q855819",
  "name_ja": "北伊丹駅",
  "town": "Q335444",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -327,5 +327,74 @@
  "kana": {
   "name_ja": "北伊丹駅",
   "kana": "きたいたみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "北伊丹駅は、戦時体制を受けて従業員が増えた駅西隣の大阪機工の通勤用として設置された駅である。",
+   "en": "Kita-Itami Station was set up for the commuters of a nearby manufacturing company located next to the station on its west side, whose workforce grew under wartime mobilization.",
+   "quotes": [
+    "戦時体制を受け、従業員が増加した駅西隣の大阪機工（現在のニデックオーケーケー）の通勤用として設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北伊丹駅は兵庫県伊丹市にある西日本旅客鉄道福知山線の駅であり、JR西日本交通サービスによる業務委託駅である。ICOCAの利用可能エリアに含まれている。",
+   "en": "Kita-Itami Station is a station on the Fukuchiyama Line operated by JR West, located in Itami, Hyōgo Prefecture. It is an outsourced station, run under contract by a group service company. It is within the ICOCA usable area.",
+   "quotes": [
+    "兵庫県伊丹市北伊丹9丁目にある、西日本旅客鉄道（JR西日本）福知山線の駅である。",
+    "JR西日本交通サービスによる業務委託駅（宝塚駅の被管理駅）で、アーバンネットワークおよび「JR宝塚線」の愛称区間、ICOCAの利用可能エリアに含まれている（相互利用ICカードはICOCAの項を参照）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北伊丹駅",
+    109099558
+   ],
+   [
+    "伊丹市",
+    112203869
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊丹市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%B9%E5%B8%82",
+    "revision": 112203869,
+    "revision_time": "2026-12-18T16:53:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%B8%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q335444",
+    "chars": 2047
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戦時体制下に工場の通勤用として設置された駅",
+     "quotes": [
+      "戦時体制を受け、従業員が増加した駅西隣の大阪機工（現在のニデックオーケーケー）の通勤用として設置された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

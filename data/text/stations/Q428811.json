@@ -2,7 +2,7 @@
  "station_id": "Q428811",
  "name_ja": "渋谷駅",
  "town": "Q11641777",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1266,5 +1266,100 @@
  "kana": {
   "name_ja": "渋谷駅",
   "kana": "しぶやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "渋谷駅の周辺は、1885年の開業当時は田園地帯が広がる東京市郊外の田舎駅に過ぎなかった。路面電車や私鉄路線が乗り入れ、山手線南西部のターミナル駅として成長した。",
+   "en": "When Shibuya Station opened in 1885, its surroundings were just a rural station on the outskirts of Tokyo City, with rice fields spreading around it. Streetcar and private railway lines then ran into the station, and it grew into the terminal station of the southwestern section of the Yamanote Line.",
+   "quotes": [
+    "日本鉄道の駅として開業した1885年（明治18年）当時は新宿や池袋と同様に駅周辺は田園地帯が広がる東京市郊外の田舎駅に過ぎなかったが、東京市電や玉川電鉄（玉電）などの路面電車や私鉄路線が乗り入れるようになり、また東京大都市圏（首都圏）が拡大発展するにつれて郊外路線の沿線人口が大幅に増加し、山手線南西部のターミナル駅として成長してきた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "渋谷駅は東京都渋谷区にあり、JR東日本・京王電鉄・東急電鉄・東京地下鉄の駅である。駅周辺は日本を代表する繁華街・歓楽街の一つとなっている。",
+   "en": "Shibuya Station is in Shibuya, Tokyo, and is a station of JR East and others. The area around the station is one of Japan's best-known shopping and entertainment districts.",
+   "quotes": [
+    "渋谷駅（しぶやえき）は、東京都渋谷区にある、東日本旅客鉄道（JR東日本）・京王電鉄・東急電鉄・東京地下鉄（東京メトロ）の駅である。",
+    "ハチ公口を中心として駅界隈は日本を代表する繁華街・歓楽街の一つとなっており、「若者の街」として知られる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "道玄坂",
+    "reading": "どうげんざか",
+    "term_en": "Dōgenzaka",
+    "ja": "渋谷区にある坂の名前で、山賊をしていた道玄という人物に由来するという説がある。",
+    "en": "A slope in Shibuya, said to be named after a former bandit of the same name.",
+    "quotes": [
+     "「道玄坂」の名の由来は諸説あり、鎌倉時代前半まで勢力を持っていた和田氏の一族、または高座・渋谷氏（相模渋谷氏）の子孫だとされ、山賊として暮らしていた道玄という人物に由来するという説や、道玄が結んだ庵（いおり）かどうか不明ではあるものの、坂に道玄庵とよばれる庵があったからとも伝えられる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "渋谷駅",
+    112169434
+   ],
+   [
+    "道玄坂",
+    112180267
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "道玄坂",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%93%E7%8E%84%E5%9D%82",
+    "revision": 112180267,
+    "revision_time": "2026-12-17T01:53:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%93%E7%8E%84%E5%9D%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 道玄坂の由来",
+     "歴史 / 道玄坂地区沿革",
+     "歴史 / 治安の維持に向けた取り組み"
+    ],
+    "qid": "Q11641777",
+    "chars": 1672
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東急村と渋谷駅の再開発",
+     "quotes": [
+      "俗に「東急村」と呼ばれることがある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "東急村",
+     "text": "渋谷駅の周辺に東急グループの各種施設が多数集積していることを指す俗称である。",
+     "quotes": [
+      "また、駅周辺には渋谷109・Bunkamura・渋谷ヒカリエ・渋谷スクランブルスクエアなどの東急グループの各種施設が多数集積することから、俗に「東急村」と呼ばれることがある。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

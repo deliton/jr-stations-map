@@ -2,7 +2,7 @@
  "station_id": "Q3611061",
  "name_ja": "宍道駅",
  "town": "Q207321",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,86 @@
  "kana": {
   "name_ja": "宍道駅",
   "kana": "しんじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陰本線の終着駅として開設",
+   "en": "Opened as the terminus of the San'in Main Line",
+   "quotes": [
+    "1909年（明治42年）11月7日：鉄道院山陰本線松江駅 - 当駅間延伸時に終着駅として開設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1909年に山陰本線の終着駅として開設され、1916年には簸上鉄道線が開通して接続駅となる。",
+   "en": "Opened in 1909 as the terminus of the San'in Main Line, and in 1916 a private railway line opened, making it a connecting station.",
+   "quotes": [
+    "1909年（明治42年）11月7日：鉄道院山陰本線松江駅 - 当駅間延伸時に終着駅として開設。旅客・貨物取扱開始。",
+    "1916年（大正5年）10月11日：簸上鉄道線（後の木次線当駅 - 木次駅間）開通、接続駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "島根県松江市宍道町にあるJR西日本の駅で、山陰本線と木次線の2路線が乗り入れる。",
+   "en": "A JR West station in Shinji Town, Matsue, Shimane Prefecture, where two lines, the San'in Main Line and Kisuki Line, run through.",
+   "quotes": [
+    "宍道駅（しんじえき）は、島根県松江市宍道町宍道にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "山陰本線を所属線としており、当駅が起点となる木次線を加えた2路線が乗入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "オーエム線",
+    "reading": null,
+    "term_en": "",
+    "ja": "南宍道駅との間から分岐し、オーエム製作所宍道工場へ資材を搬入するための線である。",
+    "en": "A branch line that splits off between Minami Shinji Station and the Shinji plant of a manufacturer, used to carry materials into the plant.",
+    "quotes": [
+     "以前南宍道駅との間から分岐して、オーエム製作所宍道工場へ資材を搬入するためのオーエム線があった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宍道駅",
+    110961460
+   ],
+   [
+    "松江市",
+    112224760
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松江市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%B8%82",
+    "revision": 112224760,
+    "revision_time": "2026-12-20T09:23:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q207321",
+    "chars": 4438
+   }
+  ],
+  "dropped": []
  }
 }

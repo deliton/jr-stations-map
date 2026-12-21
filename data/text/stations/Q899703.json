@@ -2,7 +2,7 @@
  "station_id": "Q899703",
  "name_ja": "宮崎駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -405,5 +405,93 @@
  "kana": {
   "name_ja": "宮崎駅",
   "kana": "みやざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "宮崎駅は宮崎市錦町にあり、JR九州の駅である。1993年10月1日に完成した現在の駅舎は高架駅で、日豊本線に加え日南線・宮崎空港線の列車が乗り入れている。",
+   "en": "Miyazaki Station is in Miyazaki City and is a station of JR Kyushu. The current station building, completed on October 1, 1993, is an elevated station, and in addition to the Nippō Main Line, trains of the Nichinan Line and the Miyazaki Kūkō Line run through it.",
+   "quotes": [
+    "宮崎駅（みやざきえき）は、宮崎県宮崎市錦町にある、九州旅客鉄道（JR九州）の駅である。",
+    "1993年（平成5年）10月1日に現在の駅舎が完成した。",
+    "日豊本線南宮崎駅を起点とする日南線の列車の約半数、日南線田吉駅を起点とする宮崎空港線の列車の大半が乗り入れており、"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1993,
+   "quote": "1993年（平成5年）10月1日に現在の駅舎が完成した。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮崎駅",
+    111058940
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "県営鉄道から国鉄の駅へ",
+     "quotes": [
+      "宮崎駅へは、当時鹿児島本線の途中駅であった鹿児島県の吉松駅から吉都線・日豊本線の経路で国鉄が線路を順次建設した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宮崎駅は1913年に宮崎県営鉄道の駅として開業した。宮崎県庁所在地の宮崎市の中心部に位置し、1917年に国有化されて国鉄のみの駅となった。",
+     "quotes": [
+      "この国鉄の駅を宮崎県が借り受けて宮崎県営鉄道の駅として1913年（大正2年）12月15日にまず開業した。",
+      "1917年（大正6年）に宮崎県営鉄道が国有化されて、国鉄のみの駅となった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "RTO",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q251027",
  "name_ja": "ときがわ町",
  "name_en": "Tokigawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -56,9 +56,19 @@
    "quotes": [
     "町名の由来は、旧両村内を流れる都幾川に因み、読みやすいように、また対等合併であり既存の自治体の名称を採用するので、編入合併の印象を与えないようひらがなとした。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "町名の由来"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6138219",
  "name_ja": "和倉温泉駅",
  "town": "Q695892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -373,5 +373,80 @@
  "kana": {
   "name_ja": "和倉温泉駅",
   "kana": "わくらおんせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "和倉温泉の最寄駅",
+   "en": "Nearest Station to Wakura-Onsen",
+   "quotes": [
+    "能登地方の代表的な温泉である和倉温泉への最寄駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "和倉温泉駅は、石川県七尾市にある西日本旅客鉄道とのと鉄道の駅である。JR西日本七尾鉄道部管理の無人駅で、金沢駅から七尾線に直通するJRの特急列車と、七尾駅を起点とするのと鉄道の普通列車のみが乗り入れている。",
+   "en": "Wakura-Onsen Station is an unmanned station in Nanao, Ishikawa Prefecture, served by JR West and a local railway company. Managed by JR West's Nanao railway division, it is served only by JR limited express trains running directly from Kanazawa Station on the Nanao Line and by local trains of the local railway starting from Nanao Station.",
+   "quotes": [
+    "和倉温泉駅（わくらおんせんえき）は、石川県七尾市石崎町にある、西日本旅客鉄道（JR西日本）・のと鉄道の駅である。",
+    "JR西日本七尾鉄道部管理の無人駅。",
+    "したがって当駅には、金沢駅から七尾線に直通する当駅発着のJRの特急列車と、七尾駅を起点とするのと鉄道の普通列車のみが乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1980,
+   "quote": "7月7日：現駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和倉温泉駅",
+    111443085
+   ],
+   [
+    "七尾市",
+    112198124
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "七尾市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%B0%BE%E5%B8%82",
+    "revision": 112198124,
+    "revision_time": "2026-12-18T08:26:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%83%E5%B0%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概要",
+     "歴史 / 沿革",
+     "歴史 / 行政地区の変遷"
+    ],
+    "qid": "Q695892",
+    "chars": 2298
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "和倉温泉駅の周辺は、1939年に七尾市が設置された際に和倉町の字奥原と字和倉が編入された地域である。",
+     "quotes": [
+      "1939年（昭和14年）7月20日 - 鹿島郡七尾町、東湊村、矢田郷村、徳田村、西湊村及び石崎村を廃し、鹿島郡七尾町、東湊村、矢田郷村、徳田村、西湊村、石崎村及び和倉町字奥原及び字和倉の区域をもって七尾市を設置する。"
+     ]
+    }
+   }
+  ]
  }
 }

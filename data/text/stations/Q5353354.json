@@ -2,7 +2,7 @@
  "station_id": "Q5353354",
  "name_ja": "湯本駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -303,5 +303,81 @@
  "kana": {
   "name_ja": "湯本駅",
   "kana": "ゆもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "常磐炭田と旧常磐市の代表駅",
+   "en": "Former Coalfield Area and Its Main Station",
+   "quotes": [
+    "いわき市が発足するまで、旧常磐市の代表駅だった。",
+    "かつて周囲には常磐炭田が広がっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "湯本駅の周辺は、かつて常磐炭田が広がっていた地域である。いわき市が発足するまでは、旧常磐市の代表駅だった。",
+   "en": "The area around Yumoto Station was once a coalfield region. Until Iwaki was formed, it was the main station of the former city.",
+   "quotes": [
+    "かつて周囲には常磐炭田が広がっていた。",
+    "いわき市が発足するまで、旧常磐市の代表駅だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "湯本駅は、福島県いわき市にあるJR東日本常磐線の駅である。駅舎は2015年に改良工事が完了し、新装開業している。",
+   "en": "Yumoto Station is a JR East station on the Jōban Line in Iwaki, Fukushima Prefecture. The station building underwent renovation work completed in 2015 and has reopened as new.",
+   "quotes": [
+    "湯本駅（ゆもとえき）は、福島県いわき市常磐湯本町天王崎にある東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "2015年（平成27年）3月29日：駅舎の改良工事が完了し、新装開業。副名称「フラガールと湯けむりに出逢える町」を導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "STATION BOOTH",
+    "reading": null,
+    "term_en": "STATION BOOTH",
+    "ja": "ブース型ワークスペースとして、2021年10月7日に駅で開業したものである。",
+    "en": "A booth-style workspace that opened at the station on October 7, 2021.",
+    "quotes": [
+     "2021年（令和3年）10月7日：ブース型ワークスペース「STATION BOOTH」が開業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1967,
+   "quote": "1967年（昭和42年）3月：現在の駅舎に改築（4代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯本駅",
+    111938149
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "専用線",
+     "text": "工場へ続く専用の鉄道を指す。",
+     "quotes": [
+      "駅南側にあるトモエ化学工業工場へ続く専用鉄道が存在した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

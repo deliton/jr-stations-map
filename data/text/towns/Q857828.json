@@ -2,7 +2,7 @@
  "town_id": "Q857828",
  "name_ja": "美馬市",
  "name_en": "Mima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,7 +196,9 @@
    "quotes": [
     "1927年（昭和2年）6月1日 - 半平山村が名称変更、古宮村となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "半平山村から古宮村へ改称",
+   "title_en": "Village renamed from one name to another"
   },
   {
    "ja": "1955年に麻植郡中枝村の美郷村不参加地区が木屋平村に編入された。",
@@ -204,9 +206,19 @@
    "quotes": [
     "1955年（昭和30年）1月1日 - 麻植郡中枝村の美郷村（現・吉野川市）不参加地区を木屋平村が編入する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "中枝村の一部が木屋平村へ編入"
+  }
+ ]
 }

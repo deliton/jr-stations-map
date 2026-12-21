@@ -2,7 +2,7 @@
  "station_id": "Q286320",
  "name_ja": "魚沼田中駅",
  "town": "Q850352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -115,5 +115,86 @@
  "kana": {
   "name_ja": "魚沼田中駅",
   "kana": "うおぬまたなかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮乗降場から始まった魚沼田中駅",
+   "en": "Uonuma-Tanaka Station Began as a Temporary Halt",
+   "quotes": [
+    "3月1日：上条駅、柿ノ木駅とともに日本国有鉄道（国鉄）の魚沼田中仮乗降場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りには、以前営業していた越後アクシオムスキー場（旧名 権現堂スキー場）があり、魚沼田中駅はその最寄り駅だった。",
+   "en": "Near the station is a former ski resort that operated under another name, and Uonuma-Tanaka Station was its nearest station.",
+   "quotes": [
+    "以前営業していた越後アクシオムスキー場（旧名 権現堂スキー場）の最寄り駅だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "魚沼田中駅は新潟県魚沼市田中にあり、JR東日本只見線の駅である。駅周辺では、田園地帯が広がる中に家や店が点在する。",
+   "en": "Uonuma-Tanaka Station is in Uonuma, Niigata Prefecture, and is a station on the JR East Tadami Line. Around the station, houses and shops are scattered across farmland.",
+   "quotes": [
+    "魚沼田中駅（うおぬまたなかえき）は、新潟県魚沼市田中にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "駅周辺では、田園地帯が広がる中に家や店が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "魚沼田中駅",
+    104787051
+   ],
+   [
+    "魚沼市",
+    112197927
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "魚沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B2%BC%E5%B8%82",
+    "revision": 112197927,
+    "revision_time": "2026-12-18T08:14:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 過去の市外局番・市内局番の桁数変更等",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 車庫証明"
+    ],
+    "qid": "Q850352",
+    "chars": 1656
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称として使われる。",
+     "quotes": [
+      "3月1日：上条駅、柿ノ木駅とともに日本国有鉄道（国鉄）の魚沼田中仮乗降場として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

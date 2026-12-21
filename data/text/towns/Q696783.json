@@ -2,7 +2,7 @@
  "town_id": "Q696783",
  "name_ja": "焼津市",
  "name_en": "Yaizu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,7 +167,9 @@
    "quotes": [
     "1614年（慶長19年）：焼津産の生鰹と甘鯛を、駿府城に隠居していた徳川家康に献じる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1954年3月1日、焼津港を出港した第五福竜丸がビキニ岩礁近海で水爆実験に遭い被曝した。",
@@ -175,7 +177,9 @@
    "quotes": [
     "1954年（昭和29年）3月1日：焼津港を出港した第五福竜丸が、ビキニ岩礁近海で水爆実験に遭い、被曝する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "第五福竜丸の被曝",
+   "title_en": "Radiation exposure of a fishing boat crew"
   },
   {
    "ja": "1965年10月、焼津港所属船2隻が遭難し、乗組員72名が殉職した。",
@@ -183,7 +187,9 @@
    "quotes": [
     "1965年（昭和40年）10月：マリアナ群島アグリハン島沖合において焼津港所属船2隻遭難、乗組員72名が殉職。（マリアナ海域漁船集団遭難事件）"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "焼津港所属船の遭難",
+   "title_en": "Distress of a Yaizu Port vessel"
   },
   {
    "ja": "2009年8月11日の駿河湾地震で、焼津市は最大震度6弱を観測した。",
@@ -191,9 +197,19 @@
    "quotes": [
     "2009年8月11日 - 駿河湾地震(静岡県御前崎市・牧之原市・焼津市・伊豆市で最大震度6弱)"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "駿河湾地震の震度",
+   "title_en": "Seismic intensity of the bay earthquake"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "焼津産の献上"
+  }
+ ]
 }

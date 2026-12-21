@@ -2,7 +2,7 @@
  "station_id": "Q4207618",
  "name_ja": "弓ケ浜駅",
  "town": "Q320964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,90 @@
  "kana": {
   "name_ja": "弓ケ浜駅",
   "kana": "ゆみがはまえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "1917年に新設された境線の駅",
+   "en": "Station opened on the Sakai Line in 1917",
+   "quotes": [
+    "1917年（大正6年）7月1日：鉄道院境線後藤駅 - 大篠津駅（現・米子空港駅）間に新設。旅客駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "弓ヶ浜駅は鳥取県米子市にあり、西日本旅客鉄道（JR西日本）の境線の駅である。",
+   "en": "This station is in Yonago, Tottori Prefecture, and is a station on the Sakai Line operated by JR West.",
+   "quotes": [
+    "弓ケ浜駅（ゆみがはまえき）は、鳥取県米子市夜見町字樋口三にある、西日本旅客鉄道（JR西日本）境線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "愛称",
+    "reading": null,
+    "term_en": "Nickname",
+    "ja": "境線各駅に妖怪の名前から取られた愛称が付与されており、当駅はあずきあらい駅と名付けられている。",
+    "en": "Each station on the Sakai Line has a nickname taken from a yokai name, and this station has one of these nicknames.",
+    "quotes": [
+     "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「あずきあらい駅」と名付けられている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "弓ケ浜駅",
+    111068591
+   ],
+   [
+    "米子市",
+    112204329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米子市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82",
+    "revision": 112204329,
+    "revision_time": "2026-12-18T17:52:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 古代 / 中世",
+     "歴史 / 古代 / 近世",
+     "歴史 / 古代 / 近代",
+     "歴史 / 古代 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q320964",
+    "chars": 3059
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "弓ヶ浜駅がある米子市は、1602年に米子城の築城工事で城下町が完成したといわれている都市である。",
+     "quotes": [
+      "1602年（慶長7年）に米子城の築城工事で城下町が完成したといわれている。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

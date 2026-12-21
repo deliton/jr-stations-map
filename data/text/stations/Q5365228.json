@@ -2,7 +2,7 @@
  "station_id": "Q5365228",
  "name_ja": "高浜駅",
  "town": "Q819658",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -306,5 +306,77 @@
  "kana": {
   "name_ja": "高浜駅",
   "kana": "たかはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "高浜駅付近は、恋瀬川によって形成された沖積地帯である。線路敷設の際は、盛り土が何度も沈下する難工事を強いられた。",
+   "en": "The area around Takahama Station is an alluvial plain formed by a river. When the track was laid, workers were forced into a difficult job as the embankment repeatedly sank.",
+   "quotes": [
+    "その一方、高浜駅付近は、恋瀬川によって形成された沖積地帯となっており、スポンジの上に線路を敷設するようなものであった。",
+    "したがって、線路敷設の際は、盛り土が何度も沈下してしまうといった難工事を強いられた末に開通した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "高浜駅は茨城県石岡市北根本にあるJR東日本常磐線の駅である。駅の東側では恋瀬川が霞ヶ浦に注ぎ、周辺は釣りの名所となっている。",
+   "en": "Takahama Station is a station on the Jōban Line operated by JR East, in Ishioka, Ibaraki Prefecture. East of the station, a river flows into a nearby lake, and the surrounding area is a well-known fishing spot.",
+   "quotes": [
+    "高浜駅（たかはまえき）は、茨城県石岡市北根本にある東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "駅の東側で恋瀬川が霞ヶ浦に注ぎ、周辺は釣りの名所となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高浜駅 (茨城県)",
+    111660340
+   ],
+   [
+    "石岡市",
+    112044075
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B2%A1%E5%B8%82",
+    "revision": 112044075,
+    "revision_time": "2026-12-06T07:38:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 行政区域変遷",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q819658",
+    "chars": 1788
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "沖積地帯の難工事を経た開通",
+     "quotes": [
+      "したがって、線路敷設の際は、盛り土が何度も沈下してしまうといった難工事を強いられた末に開通した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

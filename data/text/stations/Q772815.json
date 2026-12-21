@@ -2,7 +2,7 @@
  "station_id": "Q772815",
  "name_ja": "東新町駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,5 +169,93 @@
  "kana": {
   "name_ja": "東新町駅",
   "kana": "ひがししんまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は新城市中心市街地の東端にあたる。新城は、伊那街道を下る馬による陸運と豊川を上る海運が接合する場となった。",
+   "en": "The area around the station is at the eastern edge of the central urban district of Shinshiro. Shinshiro became a place where land transport by horses coming down the old highway and sea transport going up the Toyokawa River joined.",
+   "quotes": [
+    "駅周辺は同市中心市街地東端にあたる。",
+    "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東新町駅は愛知県新城市にある、東海旅客鉄道（JR東海）の駅である。2025年3月15日からICカード「TOICA」が利用可能となる。",
+   "en": "Higashi-Shimmachi Station is a JR Central station in Shinshiro, Aichi Prefecture. From 2025 March 15, the TOICA IC card can be used.",
+   "quotes": [
+    "愛知県新城市平井字若杉にある、東海旅客鉄道（JR東海）の駅である。",
+    "2025年（令和7年）3月15日：ICカード「TOICA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "豊川鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "豊橋から大海までの区間を運営していた私鉄である。",
+    "en": "A private railway that operated the section between Toyohashi and Ōmi.",
+    "quotes": [
+     "当駅を開設した豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）：新駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東新町駅",
+    109946816
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新城市中心市街地東端の駅の歩み",
+     "quotes": [
+      "駅周辺は同市中心市街地東端にあたる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

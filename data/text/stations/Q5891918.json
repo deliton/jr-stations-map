@@ -2,7 +2,7 @@
  "station_id": "Q5891918",
  "name_ja": "本八戸駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -375,5 +375,78 @@
  "kana": {
   "name_ja": "本八戸駅",
   "kana": "ほんはちのへえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八ノ戸駅として開業した駅の歴史",
+   "en": "History of the Station Opened as Hachinohe Station",
+   "quotes": [
+    "1894年（明治27年）に日本鉄道が青森線支線を開業させた際に八ノ戸駅として開業し、1907年（明治40年）に八戸駅と改称（現在の八戸駅は尻内駅と称していた）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "本八戸駅は青森県八戸市にある、JR東日本とJR貨物の八戸線の駅である。",
+   "en": "Hon-Hachinohe Station is a station in Hachinohe, Aomori Prefecture, on the Hachinohe Line operated by JR East and JR Freight.",
+   "quotes": [
+    "本八戸駅（ほんはちのへえき）は、青森県八戸市内丸にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）八戸線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本八戸駅",
+    110507390
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "本八戸駅の周りは、八戸藩の城下町だった場所である。現在も市の中心部は八戸市中心市街地となっている。",
+     "quotes": [
+      "八戸城は寛永4年 （1627年）に築城され、現在の三八城公園にあった（したがって八戸公園は城跡ではない）。",
+      "城下町には三日町、十三日町など市の立つ日を名前とした街が並んでおり、現在も八戸市中心市街地となっている。"
+     ]
+    }
+   }
+  ]
  }
 }

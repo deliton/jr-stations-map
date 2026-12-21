@@ -2,7 +2,7 @@
  "station_id": "Q2584966",
  "name_ja": "三輪崎駅",
  "town": "Q823526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,108 @@
  "kana": {
   "name_ja": "三輪崎駅",
   "kana": "みわさきえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "三輪崎港を中心に栄えた漁港の町",
+   "en": "A fishing town that prospered around Miwasaki Port",
+   "quotes": [
+    "三輪崎港を中心に栄えた漁港の町、三輪崎市街北端に位置している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "三輪崎は1933年（昭和8年）10月1日に新宮町と合併して新宮市の一部となるまでは三輪崎町と言う単独の町であった。",
+   "en": "Miwasaki was a separate town called Miwasaki Town until October 1, 1933, when it merged with Shingū to become part of Shingu.",
+   "quotes": [
+    "三輪崎は1933年（昭和8年）10月1日に新宮町と合併して新宮市の一部となるまでは三輪崎町と言う単独の町であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三輪崎駅は和歌山県新宮市にあり、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。駅前の道路は国道42号旧道であり、駅から数分歩くと海（熊野灘）に出る。",
+   "en": null,
+   "quotes": [
+    "三輪崎駅（みわさきえき）は、和歌山県新宮市三輪崎一丁目にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "駅前の道路は国道42号旧道であるが、この旧道を駅から数分歩くとそこは海（熊野灘）である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "神領",
+    "reading": null,
+    "term_en": "sacred estate",
+    "ja": "熊野三山とその周辺の土地のうち、三山の領地として認められていた土地を指す。",
+    "en": "Land, among the lands of the three grand shrines of the Kumano region and their surroundings, that was recognized as belonging to the domain of the shrines.",
+    "quotes": [
+     "特に熊野三山とその周辺の土地は、三山の領地として(神領)認められていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1986,
+   "quote": "1986年（昭和61年）3月：現駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三輪崎駅",
+    109806981
+   ],
+   [
+    "新宮市",
+    112204232
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%AE%E5%B8%82",
+    "revision": 112204232,
+    "revision_time": "2026-12-18T17:41:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 現代 / 昭和",
+     "歴史 / 現代 / 平成",
+     "出身関連著名人 / 歴史上の人物"
+    ],
+    "qid": "Q823526",
+    "chars": 1209
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Miwasaki Station is in Shingu, Wakayama Prefecture, and is a station on the Kisei Main Line (Kinokuni Line) operated by JR West. The road in front of the station is the old road of Kokudō 42, and a walk of a few minutes from the station leads to the sea."
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7068845",
  "name_ja": "額田駅",
  "town": "Q633647",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,5 +201,72 @@
  "kana": {
   "name_ja": "額田駅",
   "kana": "ぬかだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "太田鉄道の駅として開業した歴史",
+   "en": "Opened as a Station of a Private Railway",
+   "quotes": [
+    "1897年（明治30年）11月16日：太田鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "額田駅は茨城県那珂市にあり、JR東日本水郡線（常陸太田支線）の駅である。",
+   "en": "Nukada Station is in Naka, Ibaraki Prefecture, and is a station on the Hitachi-Ōta Branch of the JR East Suigun Line.",
+   "quotes": [
+    "額田駅（ぬかだえき）は、茨城県那珂市額田南郷（みなみごう）字天神小屋にある、東日本旅客鉄道（JR東日本）水郡線（常陸太田支線）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "額田駅 (茨城県)",
+    109653105
+   ],
+   [
+    "那珂市",
+    112044582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那珂市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E7%8F%82%E5%B8%82",
+    "revision": 112044582,
+    "revision_time": "2026-12-06T08:24:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E7%8F%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q633647",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "額田駅の周辺は、1955年に額田村などが合併して那珂町となった地域である。",
+     "quotes": [
+      "1955年（昭和30年）3月31日 - 那珂郡菅谷町・神崎村・木崎村・五台村・戸多村・額田村・芳野村が新設合併して那珂町となる。"
+     ]
+    }
+   }
+  ]
  }
 }

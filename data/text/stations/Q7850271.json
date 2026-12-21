@@ -2,7 +2,7 @@
  "station_id": "Q7850271",
  "name_ja": "鶴形駅",
  "town": "Q819587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,115 @@
  "kana": {
   "name_ja": "鶴形駅",
   "kana": "つるがたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の駅としての開業と鶴形村の編入",
+   "en": "Opening as a JNR Station and Tsurugata's Incorporation",
+   "quotes": [
+    "1952年（昭和27年）1月25日：国鉄の駅として山本郡鶴形村に開業する。",
+    "1955年（昭和30年）4月1日 - 山本郡檜山町・浅内村・鶴形村・常盤村を能代市へ編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "鶴形駅は、1949年に仮乗降場として開業し、1952年に国鉄の駅として山本郡鶴形村に開業した。鶴形は後に能代市へ編入された地域である。",
+   "en": "Tsurugata Station opened in 1949 as a temporary stopping place, and in 1952 it opened as a JNR station in Tsurugata Village. Tsurugata was later incorporated into Noshiro.",
+   "quotes": [
+    "1949年（昭和24年）12月：仮乗降場として開業、上り3本、下り3本の計6本が停車。5日に開通式。",
+    "1952年（昭和27年）1月25日：国鉄の駅として山本郡鶴形村に開業する。",
+    "1955年（昭和30年）4月1日 - 山本郡檜山町・浅内村・鶴形村・常盤村を能代市へ編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "仮乗降場",
+    "reading": null,
+    "term_en": "temporary stopping place",
+    "ja": "仮乗降場は、鶴形駅が1949年に開業した時の形態である。",
+    "en": "A temporary stopping place is the form Tsurugata Station took when it opened in 1949.",
+    "quotes": [
+     "1949年（昭和24年）12月：仮乗降場として開業、上り3本、下り3本の計6本が停車。5日に開通式。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "渟代",
+    "reading": null,
+    "term_en": "",
+    "ja": "渟代は、『日本書紀』に登場する能代の古い地名である。",
+    "en": "An old place name for Noshiro, recorded in an ancient Japanese chronicle.",
+    "quotes": [
+     "能代の地名は『日本書紀』において「斉明天皇4年（658年）4月、越国守阿倍比羅夫が軍船180隻を引いて蝦夷を伐つ、齶田（飽田）・渟代二郡の蝦夷望み恐じて降わんと乞う」と「渟代」の名で登場して以後1300年以上続いている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "野代湊",
+    "reading": null,
+    "term_en": "",
+    "ja": "野代湊は、『続日本紀』に記された能代の港の名である。",
+    "en": "The name of Noshiro's port, recorded in a later ancient Japanese chronicle.",
+    "quotes": [
+     "『続日本紀』では「宝亀2年（771年）渤海使青綬大夫・壱万福等325人、船17隻に駕し出羽国賊地・野代湊に着く」と「野代湊」の名が記され、「渟代」から「野代」へと表記が変わっている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴形駅",
+    103958304
+   ],
+   [
+    "能代市",
+    112196813
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "能代市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82",
+    "revision": 112196813,
+    "revision_time": "2026-12-18T06:49:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%BD%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称",
+     "歴史 / 年表"
+    ],
+    "qid": "Q819587",
+    "chars": 1242
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "鶴形駅は秋田県能代市鶴形にあり、JR東日本奥羽本線の駅である。駅周辺には能代市役所鶴形地域センターや鶴形郵便局がある。",
+     "quotes": [
+      "鶴形駅（つるがたえき）は、秋田県能代市鶴形字草沢にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+      "能代市役所鶴形地域センター",
+      "鶴形郵便局"
+     ]
+    }
+   }
+  ]
  }
 }

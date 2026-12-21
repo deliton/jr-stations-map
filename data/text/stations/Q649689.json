@@ -2,7 +2,7 @@
  "station_id": "Q649689",
  "name_ja": "安土駅",
  "town": "Q385461",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -271,5 +271,93 @@
  "kana": {
   "name_ja": "安土駅",
   "kana": "あづちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "安土駅は1914年に国有鉄道東海道本線の駅として開業した。駅周辺は旧安土町の中心地である。",
+   "en": "Azuchi Station opened in 1914 as a station on the national railway's Tōkaidō Main Line. The area around the station is the center of the former Azuchi Town.",
+   "quotes": [
+    "1914年（大正3年）4月25日：国有鉄道東海道本線の駅として開業。旅客・貨物双方を取り扱う一般駅であった。",
+    "旧安土町の中心駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "安土駅は滋賀県近江八幡市にあり、西日本旅客鉄道東海道本線の駅である。橋上駅舎と南北自由通路があり、駅前には織田信長の銅像が立つ。",
+   "en": "Azuchi Station is in Ōmihachiman-shi, Shiga Prefecture, and is a station on the Tōkaidō Main Line operated by JR West. It has an elevated station building and a north-south free passage, and in front of the station stands a statue of a well-known warlord.",
+   "quotes": [
+    "安土駅（あづちえき）は、滋賀県近江八幡市安土町上豊浦にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "2017年（平成29年）\n11月18日：みどりの窓口の営業を終了。\n11月19日：橋上駅舎および南北自由通路の使用を開始し、南口が開設される。みどりの券売機プラスを導入。",
+    "駅前には織田信長の銅像が立つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "琵琶湖線",
+    "reading": null,
+    "term_en": "Biwako Line",
+    "ja": "「琵琶湖線」は、1988年3月13日に制定された路線愛称である。",
+    "en": "The Biwako Line was established as a line nickname on March 13, 1988.",
+    "quotes": [
+     "1988年（昭和63年）3月13日：路線愛称の制定により、「琵琶湖線」の愛称を使用開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2017,
+   "quote": "11月19日：橋上駅舎および南北自由通路の使用を開始し、南口が開設される。みどりの券売機プラスを導入。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安土駅",
+    109460734
+   ],
+   [
+    "近江八幡市",
+    112203509
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "近江八幡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E5%B8%82",
+    "revision": 112203509,
+    "revision_time": "2026-12-18T16:08:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q385461",
+    "chars": 706
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧安土町の中心駅として栄えた駅の歴史",
+     "quotes": [
+      "旧安土町の中心駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

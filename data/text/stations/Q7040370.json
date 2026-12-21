@@ -2,7 +2,7 @@
  "station_id": "Q7040370",
  "name_ja": "西栗栖駅",
  "town": "Q877190",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,91 @@
  "kana": {
   "name_ja": "西栗栖駅",
   "kana": "にしくりすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "揖保川沿いの出雲街道と龍野の城下町",
+   "en": "Old highway and castle town along the river",
+   "quotes": [
+    "龍野の地は揖保川沿いに出雲街道が通る交通の要衝で、中世には赤松氏の本拠地である城山城があった。",
+    "池田利隆の死に伴いこの地に本多政朝が入封、龍野藩が立藩して城下町が形成された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは龍野の地であり、揖保川沿いに出雲街道が通る交通の要衝である。池田利隆の死に伴い本多政朝が入封し、龍野藩が立藩して城下町が形成された。",
+   "en": "The station stands in an old castle-town area beside a river, where an old highway runs and which was a key transport hub. When the previous domain lord died, a new lord took over the domain, the domain was founded, and a castle town grew up around it.",
+   "quotes": [
+    "龍野の地は揖保川沿いに出雲街道が通る交通の要衝で、中世には赤松氏の本拠地である城山城があった。",
+    "池田利隆の死に伴いこの地に本多政朝が入封、龍野藩が立藩して城下町が形成された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西栗栖駅は兵庫県たつの市新宮町にあり、西日本旅客鉄道（JR西日本）姫新線の駅である。「西栗栖駅」停留所には、上郡駅や播磨新宮駅へと結ぶ「てくてくバス」が発着する。",
+   "en": null,
+   "quotes": [
+    "西栗栖駅（にしくりすえき）は、兵庫県たつの市新宮町鍛冶屋にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
+    "「西栗栖駅」停留所より、上郡駅や播磨新宮駅へと結ぶ播磨科学公園都市圏域定住自立圏圏域バス「てくてくバス」が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）3月：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西栗栖駅",
+    108667471
+   ],
+   [
+    "たつの市",
+    112203954
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "たつの市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82",
+    "revision": 112203954,
+    "revision_time": "2026-12-18T17:06:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / たつの市誕生前"
+    ],
+    "qid": "Q877190",
+    "chars": 812
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "たつの市",
+     "en": "Tatsuno City"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Nishi-Kurisu Station is in Shingū, Tatsuno City, Hyōgo Prefecture, and is a station on the JR West Kishin Line. The bus stop at Nishi-Kurisu Station serves the local bus service that runs to Kamigōri Station and Harima-Shingū Station."
+   }
+  ]
  }
 }

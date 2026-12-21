@@ -2,7 +2,7 @@
  "station_id": "Q7674312",
  "name_ja": "只見駅",
  "town": "Q1205514",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -278,5 +278,75 @@
  "kana": {
   "name_ja": "只見駅",
   "kana": "ただみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "只見は古くは養蚕や塩の生産で栄え、鉱山も多くあった所である。戦後は只見川の電源開発が急速に進み、今はダムが町の名物である。",
+   "en": "Tadami was prosperous long ago through sericulture and salt production, and it had many mines. After the war, hydroelectric development on the river advanced rapidly, and dams are now the town's specialty.",
+   "quotes": [
+    "只見は古くは養蚕、塩の生産などで栄えた場所で鉱山も多くあった所である。",
+    "しかし第二次世界大戦の終結後当町を流れる只見川の電源開発は急速な進展を見て今はダムが町の名物である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "只見駅は福島県南会津郡只見町にある東日本旅客鉄道（JR東日本）只見線の駅である。2013年（平成25年）3月16日ダイヤ改正で、西隣の田子倉駅が廃止になったため、福島県ならびに東北地方で最も西に位置する駅となった。",
+   "en": "Tadami Station is a station on the Tadami Line, operated by JR East, in Tadami Town, Fukushima Prefecture. After the timetable revision on March 16, 2013, the neighboring Tagokura Station to the west was closed, so Tadami Station became the westernmost station in Fukushima Prefecture and in the Tohoku region.",
+   "quotes": [
+    "只見駅（ただみえき）は、福島県南会津郡只見町大字只見字上原にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "2013年（平成25年）3月16日ダイヤ改正で、西隣の田子倉駅（臨時駅）が廃止になったため、以後福島県ならびに東北地方で最も西に位置する駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "只見駅",
+    111532214
+   ],
+   [
+    "只見町",
+    112197297
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "只見町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%AA%E8%A6%8B%E7%94%BA",
+    "revision": 112197297,
+    "revision_time": "2026-12-18T07:31:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%AA%E8%A6%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205514",
+    "chars": 588
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "只見川の電源開発とダム建設",
+     "quotes": [
+      "しかし第二次世界大戦の終結後当町を流れる只見川の電源開発は急速な進展を見て今はダムが町の名物である。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

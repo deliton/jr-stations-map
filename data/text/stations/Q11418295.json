@@ -2,7 +2,7 @@
  "station_id": "Q11418295",
  "name_ja": "咲花駅",
  "town": "Q858364",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,5 +130,97 @@
  "kana": {
   "name_ja": "咲花駅",
   "kana": "さきはなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "咲花駅の周辺は阿賀野川左岸を臨む温泉地である。駅名は温泉地の咲花温泉に由来する。",
+   "en": "The area around Sakihana Station is a hot spring area facing the left bank of the Agano River. The station's name comes from the Sakihana Hot Spring, the hot spring area.",
+   "quotes": [
+    "阿賀野川左岸を臨む温泉地に位置している。",
+    "駅名の由来は、その昔「先花地」と呼ばれ、湯の花が噴出していたところから温泉地が「咲花温泉」と命名され、その最寄り駅として命名された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "咲花駅はJR東日本磐越西線の駅であり、所在地は新潟県五泉市である。臨時快速列車「SLばんえつ物語」が停車する。駅の周辺には咲花温泉があり、五泉市全域をエリアとするデマンド交通「ごせん乗合タクシー さくら号」が利用できる。",
+   "en": "Sakihana Station is a station on the JR East Ban'etsu West Line, and is located in Gosen, Niigata Prefecture. An occasional rapid train, a steam-hauled tourist train, stops here. The Sakihana Hot Spring is in the area around the station, and an on-demand shared taxi service covering all of Gosen City can be used.",
+   "quotes": [
+    "咲花駅（さきはなえき）は、新潟県五泉市大字佐取（さどり）にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "臨時快速列車「SLばんえつ物語」（新津駅 - 会津若松駅）が停車する。",
+    "五泉市全域をエリアとするデマンド交通「ごせん乗合タクシー さくら号」が利用できる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "咲花温泉",
+    "reading": null,
+    "term_en": "Sakihana Hot Spring",
+    "ja": "咲花温泉は、咲花駅の最寄りにある温泉地である。",
+    "en": "The Sakihana Hot Spring is a hot spring area nearest to Sakihana Station.",
+    "quotes": [
+     "湯の花が噴出していたところから温泉地が「咲花温泉」と命名され、その最寄り駅として命名された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "咲花駅",
+    106416718
+   ],
+   [
+    "五泉市",
+    112197909
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "五泉市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B8%82",
+    "revision": 112197909,
+    "revision_time": "2026-12-18T08:12:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%94%E6%B3%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q858364",
+    "chars": 387
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "温泉地と駅の開設",
+     "quotes": [
+      "駅名の由来は、その昔「先花地」と呼ばれ、湯の花が噴出していたところから温泉地が「咲花温泉」と命名され、その最寄り駅として命名された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2014,
+     "quote": "2014年（平成26年）"
+    }
+   }
+  ]
  }
 }

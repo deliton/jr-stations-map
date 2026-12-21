@@ -2,7 +2,7 @@
  "station_id": "Q1067608",
  "name_ja": "市川駅",
  "town": "Q209785",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -428,5 +428,103 @@
  "kana": {
   "name_ja": "市川駅",
   "kana": "いちかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江戸時代から豪商の別荘地として栄えた。北口の菅野・八幡地区は高級住宅街となっている。国府台から八幡にかけては大規模な文教都市・学園都市となっている。",
+   "en": "Flourished since the Edo period as a villa area for wealthy merchants. The north-exit districts of Yahata and others are now upscale residential areas. From the hilltop area to Yahata, large-scale academic and campus towns have developed.",
+   "quotes": [
+    "江戸時代から豪商の別荘地として栄え、特に北口（京成本線沿い）の菅野・八幡地区は、お屋敷街を形成する高級住宅街となっている。",
+    "国府台から八幡にかけては、東京医科歯科大学など3つの大学があり、市川学園を始めとする私立高校が7校、私立中学校が5校、私立小学校が3校と大規模な文教都市・学園都市となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "市川駅は、駅ビルのシャポー市川を併設し、総武快速線と総武緩行線の2系統が停車する。",
+   "en": "Ichikawa Station is combined with a station building housing a shopping complex, and two services, a rapid line and a local line, stop here.",
+   "quotes": [
+    "運行系統としては快速線を走行する総武快速線、緩行線を走行する総武緩行線の2系統が停車する。",
+    "当駅にはJR東日本都市開発の駅ビルであるシャポー市川（shapo）、北口にはダイエー市川店、オリンピック市川店（旧松坂屋）、アクティオーレ市川、サンプラザ35ビル（ヤマザキプラザ市川）、スーパーヤマザキ市川店、南口にはオオゼキ市川店、ヤオコー市川新田店など商業施設も多く、I-linkタウンいちかわを代表する複合施設などが林立している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ペデストリアンデッキ",
+    "reading": null,
+    "term_en": "pedestrian deck",
+    "ja": "ペデストリアンデッキは、各主要施設を結ぶ歩行者デッキである。",
+    "en": "The pedestrian deck is a walkway connecting the main facilities.",
+    "quotes": [
+     "駅からの主な動線整備としては駅南口に2010年（平成22年）に竣工した各主要施設を結ぶ歩行者デッキ（ペデストリアンデッキ）が整備されており、地上2階と3階に2層のデッキが設置されている珍しい例である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市川駅",
+    112012222
+   ],
+   [
+    "市川市",
+    111847392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82",
+    "revision": 111847392,
+    "revision_time": "2026-11-21T07:33:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 下総国府",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 国府台周辺以外の地区",
+     "歴史 / 真間の手児奈伝説・江戸名所図会",
+     "歴史 / 年表",
+     "歴史 / 宿場",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q209785",
+    "chars": 4594
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "豪商の別荘地として栄えた歴史",
+     "quotes": [
+      "江戸時代から豪商の別荘地として栄え、特に北口（京成本線沿い）の菅野・八幡地区は、お屋敷街を形成する高級住宅街となっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1972,
+     "quote": "9月14日：駅ビル（ステーションセンター）「シャポー市川」が開業。"
+    }
+   }
+  ]
  }
 }

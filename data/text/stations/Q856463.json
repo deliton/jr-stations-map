@@ -2,7 +2,7 @@
  "station_id": "Q856463",
  "name_ja": "柏原駅",
  "town": "Q873583",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -376,5 +376,99 @@
  "kana": {
   "name_ja": "柏原駅",
   "kana": "かしわらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大和川沿いの交通の要所",
+   "en": "Traffic Hub Along the River",
+   "quotes": [
+    "古代より大和川が大和から難波へと抜ける地点に位置している為、交通の要所としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "柏原は大和川が大和から難波へと抜ける地点に位置し、交通の要所として栄えた。",
+   "en": "Kashiwara sits where the river flows from Yamato toward central Osaka, and it flourished as a traffic hub.",
+   "quotes": [
+    "古代より大和川が大和から難波へと抜ける地点に位置している為、交通の要所としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "柏原駅はJR西日本と近鉄の共同使用駅で、JR西日本が管轄する。乗り入れる路線はJR西日本の関西本線と、近畿日本鉄道道明寺線の2路線である。",
+   "en": "Kashiwara Station is shared by JR West and Kintetsu Railway, and JR West manages it. Two lines serve the station: JR West's Kansai Main Line and a Kintetsu Railway line.",
+   "quotes": [
+    "JR西日本と近鉄の共同使用駅で、JR西日本が管轄する。",
+    "乗り入れている路線はJR西日本の関西本線と、当駅を終点とする近畿日本鉄道道明寺線の2路線である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大和路線",
+    "reading": null,
+    "term_en": "Yamatoji Line",
+    "ja": "大和路線は関西本線の路線愛称設定区間である。",
+    "en": "The Yamatoji Line is a section of the Kansai Main Line that has its own route nickname.",
+    "quotes": [
+     "JR関西本線はアーバンネットワーク内であり、「大和路線」の路線愛称設定区間に含まれている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "きらめき号",
+    "reading": null,
+    "term_en": "Free city loop bus",
+    "ja": "きらめき号は柏原市の無料巡回バスであり、駅西口に乗り入れる。",
+    "en": "The free city loop bus of Kashiwara runs into the west exit of the station.",
+    "quotes": [
+     "駅西口には柏原市の無料巡回バス「きらめき号」が乗り入れる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）3月24日：橋上駅舎が完成し、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柏原駅 (大阪府)",
+    112196670
+   ],
+   [
+    "柏原市",
+    112203775
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏原市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%8E%9F%E5%B8%82",
+    "revision": 112203775,
+    "revision_time": "2026-12-18T16:43:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q873583",
+    "chars": 1309
+   }
+  ],
+  "dropped": []
  }
 }

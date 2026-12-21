@@ -2,7 +2,7 @@
  "station_id": "Q5654173",
  "name_ja": "原ノ町駅",
  "town": "Q642094",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -444,5 +444,80 @@
  "kana": {
   "name_ja": "原ノ町駅",
   "kana": "はらのまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "原ノ町駅は1898年に日本鉄道磐城線の駅として開業した。駅の周りは原町（原町市本町）の一帯であり、1898年には鹿島村で鹿島駅が開業している。",
+   "en": "Haranomachi Station opened in 1898 as a station on a line of the Japan Railway company. The area around the station is the Motomachi area of Harumachi, and in 1898 Kashima Station opened in Kashima Village.",
+   "quotes": [
+    "1898年（明治31年）4月3日：日本鉄道磐城線の駅として開業。",
+    "1898年（明治31年）4月3日：原町（原町市本町（もとまち）の前身。現・南相馬市原町区本町。cf. ）で日本鉄道磐城線（JR常磐線の前身路線）原ノ町駅が、鹿島村（現・鹿島区）で同じく鹿島駅が開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "原ノ町駅は南相馬市にあるJR東日本常磐線の駅である。南相馬市中心部に位置する。",
+   "en": "Haranomachi Station is a station on the JR East Jōban Line in Minamisōma-shi. It is located in the central area of Minamisōma-shi.",
+   "quotes": [
+    "原ノ町駅（はらのまちえき）は、福島県南相馬市原町区旭町にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "駅は南相馬市中心部に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "原ノ町駅",
+    111828234
+   ],
+   [
+    "南相馬市",
+    112197227
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南相馬市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82",
+    "revision": 112197227,
+    "revision_time": "2026-12-18T07:26:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E7%9B%B8%E9%A6%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷（市町村制施行以後）",
+     "歴史 / 東日本大震災関連"
+    ],
+    "qid": "Q642094",
+    "chars": 5271
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "日本鉄道磐城線の開業と震災後の再開",
+     "quotes": [
+      "1898年（明治31年）4月3日：日本鉄道磐城線の駅として開業。",
+      "2016年（平成28年）\n7月12日：小高駅 - 当駅間の運転を再開。代行バスは引き続き当駅から運行される。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

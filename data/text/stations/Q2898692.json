@@ -2,7 +2,7 @@
  "station_id": "Q2898692",
  "name_ja": "切目駅",
  "town": "Q1203734",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -243,5 +243,99 @@
  "kana": {
   "name_ja": "切目駅",
   "kana": "きりめえき"
- }
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄紀勢西線の開通と切目駅の開業",
+   "en": "Opening of the JNR Line and Kirime Station",
+   "quotes": [
+    "1931年（昭和6年）9月21日：国鉄紀勢西線の印南駅 - 南部駅間の開通に伴い開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "切目駅の周りは、太平洋の絶景を車窓から眺められる場所である。当駅と隣の岩代駅との間は絶好の撮影ポイントである。",
+   "en": "The area around Kirime Station is a place where you can enjoy views of the Pacific Ocean from the train window. Between this station and the neighboring Iwashiro Station is an excellent photography spot.",
+   "quotes": [
+    "当駅と隣の岩代駅との間は太平洋の絶景を車窓から眺めることができ、絶好の撮影ポイントである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "切目駅は和歌山県日高郡印南町にある西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。2020年3月14日からICカード「ICOCA」の利用が可能となっている。",
+   "en": null,
+   "quotes": [
+    "切目駅（きりめえき）は、和歌山県日高郡印南町大字島田にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2020年（令和2年）3月14日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "印南浦",
+    "reading": null,
+    "term_en": "Inami Bay",
+    "ja": "印南浦は、印南港の古い呼び名である。",
+    "en": "Inami Bay is the old name of Inami Port.",
+    "quotes": [
+     "印南港は古くは印南浦とも呼ばれる漁業の盛んなところだった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "切目駅",
+    107795018
+   ],
+   [
+    "印南町",
+    112204290
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "印南町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E5%8D%97%E7%94%BA",
+    "revision": 112204290,
+    "revision_time": "2026-12-18T17:46:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%B0%E5%8D%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203734",
+    "chars": 276
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kirime Station is a station on the JR West Kisei Main Line (Kinokuni Line) in Inami, Wakayama Prefecture. Since March 14, 2020, the IC card ICOCA has been usable here."
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357911",
  "name_ja": "飛驒国府駅",
  "town": "Q622594",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,5 +173,77 @@
  "kana": {
   "name_ja": "飛驒国府駅",
   "kana": "ひだこくふえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開設から終日無人駅化までの歴史",
+   "en": "History from opening to becoming an all-day unstaffed station",
+   "quotes": [
+    "1934年（昭和9年）10月25日：鉄道省高山本線飛驒小坂駅 - 坂上駅間開通時に開設。旅客・貨物取扱開始。",
+    "2007年（平成19年）4月1日：簡易委託解除、終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "飛驒国府駅は、岐阜県高山市にある東海旅客鉄道（JR東海）高山本線の駅である。2007年4月1日からは終日無人駅となっている。",
+   "en": "Hida-Kokufu Station is a station on the Takayama Main Line of JR Central in Takayama, Gifu Prefecture. Since April 1, 2007, it has been an unstaffed station all day.",
+   "quotes": [
+    "飛驒国府駅（ひだこくふえき）は、岐阜県高山市国府町広瀬町にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+    "2007年（平成19年）4月1日：簡易委託解除、終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飛驒国府駅",
+    108911866
+   ],
+   [
+    "高山市",
+    112198825
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82",
+    "revision": 112198825,
+    "revision_time": "2026-12-18T09:14:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治維新まで",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q622594",
+    "chars": 1024
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1934年に高山本線が開通した際に駅が開設された地域である。2005年には国府町が高山市に編入された。",
+     "quotes": [
+      "1934年（昭和9年）10月25日：鉄道省高山本線飛驒小坂駅 - 坂上駅間開通時に開設。旅客・貨物取扱開始。",
+      "2005年（平成17年）2月1日 - 大野郡丹生川村・清見村・荘川村・宮村・久々野町・朝日村・高根村、吉城郡国府町・上宝村を編入。"
+     ]
+    }
+   }
+  ]
  }
 }

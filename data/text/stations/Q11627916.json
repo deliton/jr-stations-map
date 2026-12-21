@@ -2,7 +2,7 @@
  "station_id": "Q11627916",
  "name_ja": "西山駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,5 +186,81 @@
  "kana": {
   "name_ja": "西山駅",
   "kana": "にしやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西山油田の積み出し基地として栄えた",
+   "en": "Thrived as a shipping base for the Nishiyama oilfield",
+   "quotes": [
+    "かつては西山油田の積み出し基地として栄えた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "西山駅は新潟県柏崎市にある、東日本旅客鉄道（JR東日本）越後線の駅である。駅は旧西山町の中心部に位置する。",
+   "en": "Nishiyama Station is a station on the Echigo Line, operated by JR East, in Kashiwazaki, Niigata Prefecture. The station is located in the center of the former Nishiyama Town.",
+   "quotes": [
+    "西山駅（にしやまえき）は、新潟県柏崎市西山町和田にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "旧西山町の中心部に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1992,
+   "quote": "1992年（平成4年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西山駅 (新潟県)",
+    110013396
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りはかつて西山油田の積み出し基地として栄えた場所である。",
+     "quotes": [
+      "かつては西山油田の積み出し基地として栄えた。"
+     ]
+    }
+   }
+  ]
  }
 }

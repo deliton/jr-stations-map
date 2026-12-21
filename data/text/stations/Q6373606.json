@@ -2,7 +2,7 @@
  "station_id": "Q6373606",
  "name_ja": "狩留家駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,93 @@
  "kana": {
   "name_ja": "狩留家駅",
   "kana": "かるがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "狩留家駅は広島県広島市安佐北区狩留家町にあり、西日本旅客鉄道の芸備線が乗り入れる駅である。駅の周りには狩留家郵便局や広島市立狩小川小学校などがある。",
+   "en": "Karuga Station is in Asakita Ward, Hiroshima, Hiroshima Prefecture, and is served by the Geibi Line of JR West. Around the station are a post office, a city elementary school and others.",
+   "quotes": [
+    "狩留家駅（かるがえき）は、広島県広島市安佐北区狩留家町にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "狩留家郵便局",
+    "広島市立狩小川小学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "狩留家駅",
+    110982217
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "芸備線の開通と駅周辺の発展",
+     "quotes": [
+      "1915年（大正4年）4月28日：芸備鉄道開業と同時に同路線上に設置。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "狩留家駅は1915年に芸備鉄道の開業と同時に設置された。駅の周りは、芸備線の一部として鉄道輸送の拠点となった。",
+     "quotes": [
+      "1915年（大正4年）4月28日：芸備鉄道開業と同時に同路線上に設置。",
+      "1937年（昭和12年）7月1日：芸備鉄道の国有化により、国有鉄道（のちの日本国有鉄道）芸備線の駅となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "快速通過駅",
+     "text": "快速通過駅とは、快速列車が停車せず通過する駅のことである。",
+     "quotes": [
+      "7月1日：ダイヤ改正により、快速通過駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

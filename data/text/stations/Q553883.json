@@ -2,7 +2,7 @@
  "station_id": "Q553883",
  "name_ja": "館山駅",
  "town": "Q646755",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -277,5 +277,95 @@
  "kana": {
   "name_ja": "館山駅",
   "kana": "たてやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "安房北条駅から館山駅へ",
+   "en": "From Awahōjō Station to Tateyama Station",
+   "quotes": [
+    "北条と館山は別の街であったことから開業当初安房北条駅を名乗っていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "館山は古代からの歴史を持つ地域である。1919年に安房北条駅が開設されると、交通の要所として北条地区に中心機能が移って行った。",
+   "en": "Tateyama has a history reaching back to ancient times. When Awahōjō Station opened in 1919, the center of activity gradually moved to the Kitajō district as a transport hub.",
+   "quotes": [
+    "館山湾に面して広がっている館山低地（北条平野）に古代の条里制の遺構がみられるなど、古代からの歴史を持つ。",
+    "1919年（大正8年）に安房北条駅（現在の館山駅）が開設されると、交通の要所として、ますます北条地区に中心機能が移って行った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "館山駅は千葉県館山市北条にあり、JR東日本内房線の駅である。関東の駅百選に選定されている。",
+   "en": "Tateyama Station is in Kitajō, Tateyama, Chiba Prefecture, and is a station on the Uchibō Line operated by JR East. It has been selected as one of the notable stations of the Kanto region.",
+   "quotes": [
+    "館山駅（たてやまえき）は、千葉県館山市北条にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "関東の駅百選に選定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "五大力船",
+    "reading": null,
+    "term_en": "Small Edo-period coastal ship",
+    "ja": "五大力船は、江戸時代に東京湾内の輸送に用いられた小型廻船である。",
+    "en": "Small Edo-period coastal ships were used for transport within Tokyo Bay.",
+    "quotes": [
+     "その後、木更津が上総国・安房国の海上輸送の玄関口として繁栄し、海上輸送が発達した江戸時代に主に東京湾内の輸送に五大力船（長さ31尺（約9.4メートル）から65尺（約19.7メートル）ほどの小型廻船）が活躍し、上総国・下総国同様、安房国においても海辺で穀類や薪炭などの運送に用いられる他、人を乗せて旅客輸送も行っていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1999,
+   "quote": "3月27日：橋上駅舎と自由通路が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "館山駅",
+    111941153
+   ],
+   [
+    "館山市",
+    111847510
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "館山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A4%A8%E5%B1%B1%E5%B8%82",
+    "revision": 111847510,
+    "revision_time": "2026-11-21T07:43:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A4%A8%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代（前史）",
+     "歴史 / 里見氏と館山",
+     "歴史 / 稲葉家館山藩",
+     "歴史 / 廃藩置県後の交通整備",
+     "歴史 / 軍都から港湾都市へ",
+     "歴史 / 沿革",
+     "歴史 / 安房国府"
+    ],
+    "qid": "Q646755",
+    "chars": 5353
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357273",
  "name_ja": "山之口駅",
  "town": "Q638301",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -239,5 +239,83 @@
  "kana": {
   "name_ja": "山之口駅",
   "kana": "やまのくちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・山之口町の中心駅",
+   "en": "Former Yamanokuchi Town's central station",
+   "quotes": [
+    "旧・山之口町の中心駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "山之口駅は旧・山之口町の中心駅であった。1914年8月15日の開業時には初代駅舎も建設された。",
+   "en": "Yamanokuchi Station was the central station of the former Yamanokuchi Town. The first station building was also built when the station opened on 15 August 1914.",
+   "quotes": [
+    "旧・山之口町の中心駅。",
+    "1914年（大正3年）8月15日：開業。初代駅舎も開業にあわせて建設される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山之口駅は宮崎県都城市山之口町にあり、九州旅客鉄道（JR九州）日豊本線の駅である。2024年6月1日から3代目駅舎（山之口駅観光スポーツ交流センター）の運用が開始されている。",
+   "en": "Yamanokuchi Station is in Miyakonojō, Miyazaki Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. The third station building, which houses a tourism and sports exchange center, has been in use since 1 June 2024.",
+   "quotes": [
+    "山之口駅（やまのくちえき）は、宮崎県都城市山之口町花木にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2024年（令和6年）6月1日：3代目駅舎（山之口駅観光スポーツ交流センター）の運用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山之口駅",
+    110416020
+   ],
+   [
+    "都城市",
+    112228389
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都城市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82",
+    "revision": 112228389,
+    "revision_time": "2026-12-20T14:28:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638301",
+    "chars": 1937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2024,
+     "quote": "2024年（令和6年）6月1日：3代目駅舎（山之口駅観光スポーツ交流センター）の運用を開始。"
+    }
+   }
+  ]
  }
 }

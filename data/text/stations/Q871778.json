@@ -2,7 +2,7 @@
  "station_id": "Q871778",
  "name_ja": "共和駅",
  "town": "Q384809",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -264,5 +264,103 @@
  "kana": {
   "name_ja": "共和駅",
   "kana": "きょうわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "共和駅の周りは、衣ヶ浦と呼ばれた遠浅の海の一部であり、魚介類が豊富であったことなどから先史時代より人々が集住していた地域である。明治19年に武豊線が開通し、大府は東海道本線と武豊線の分岐点として交通の要衝となった。",
+   "en": "The area around Kyōwa Station was once part of a shallow sea, a bay where fish and shellfish were plentiful, so people had settled there since prehistoric times. In 1886 the Taketoyo Line opened, and Ōbu became a key transport hub as the junction of the Tōkaidō Main Line and the Taketoyo Line.",
+   "quotes": [
+    "現在の市域の大部分は、かつて衣ヶ浦と呼ばれた遠浅の海の一部であり、魚介類が豊富であったことなどから先史時代より人々が集住していた。",
+    "明治19年には武豊線が開通し、翌年には大府駅が営業を開始した。さらに翌年には東海道本線が開通し、大府は東海道本線と武豊線の分岐点として、交通の要衝となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "共和駅",
+    112163134
+   ],
+   [
+    "大府市",
+    112200811
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大府市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%BA%9C%E5%B8%82",
+    "revision": 112200811,
+    "revision_time": "2026-12-18T12:09:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%BA%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 年表（明治以降）"
+    ],
+    "qid": "Q384809",
+    "chars": 3641
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の開業と大府町の発展",
+     "quotes": [
+      "1933年（昭和8年）12月7日：国鉄東海道本線の大府駅 - 大高駅に武豊線に直通するガソリンカーのみを停車させる簡易停車場として新設開業。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "共和駅は愛知県大府市共栄町にあるJR東海東海道本線の駅である。駅の東口と西口にはホテル、学校、郵便局、金融機関、工場などが並ぶ。",
+     "quotes": [
+      "共和駅（きょうわえき）は、愛知県大府市共栄町にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+      "共和ステーションホテル",
+      "大府市立大府北中学校",
+      "共和郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上本屋",
+     "text": "橋上本屋は、駅の建物が線路の上に架けられた橋の上に設けられた駅舎のことである。",
+     "quotes": [
+      "1972年（昭和47年）：橋上本屋竣工"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1972,
+     "quote": "1972年（昭和47年）：橋上本屋竣工"
+    }
+   }
+  ]
  }
 }

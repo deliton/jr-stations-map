@@ -2,7 +2,7 @@
  "station_id": "Q7827528",
  "name_ja": "土佐加茂駅",
  "town": "Q1205751",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,91 @@
  "kana": {
   "name_ja": "土佐加茂駅",
   "kana": "とさかもえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "佐川町は江戸時代に土佐藩筆頭家老の深尾氏の城下町として栄えた。郷校「名教館」では天文学・数学・英語なども学べる高度な教育が行われたである。",
+   "en": "Sakawa flourished in the Edo period as the castle town of the chief elder of a feudal domain, a leading family's seat. At a local school, students could study astronomy, mathematics, and English, and advanced education was provided.",
+   "quotes": [
+    "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。",
+    "7代深尾繁寛の時代の1802年には郷校「名教館」に発展、天文学・数学・英語なども学べる高度な教育が行われたことにより、山間の小領地ながら多くの知識人が育った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "土佐加茂駅は高知県高岡郡佐川町加茂にあり、四国旅客鉄道（JR四国）土讃線の駅である。駅の周辺には日高村佐川町学校組合立加茂中学校と加茂小学校、集落活動センター加茂の里などがある。",
+   "en": "Tosa-Kamo Station is in Kamo, Sakawa, Kōchi Prefecture, and is a station on the Dosan Line of JR Shikoku. Around the station are Kamonaka Junior High School, run by a school union of Hidaka and Sakawa, Kamo Elementary School, and a community activity center in Kamo.",
+   "quotes": [
+    "土佐加茂駅（とさかもえき）は、高知県高岡郡佐川町加茂にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "日高村佐川町学校組合立加茂中学校",
+    "日高村佐川町学校組合立加茂小学校",
+    "集落活動センター加茂の里"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土佐加茂駅",
+    110682325
+   ],
+   [
+    "佐川町",
+    112226045
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐川町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%B7%9D%E7%94%BA",
+    "revision": 112226045,
+    "revision_time": "2026-12-20T11:04:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1205751",
+    "chars": 700
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "名教館と深尾氏の城下町",
+     "quotes": [
+      "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "配達取扱",
+     "text": "配達取扱とは、駅が荷物を配達する業務である。",
+     "quotes": [
+      "1969年（昭和44年）10月1日：配達取扱廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q386691",
  "name_ja": "新座市",
  "name_en": "Niiza",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -122,7 +122,9 @@
    "quotes": [
     "天平宝字2年（758年）、奈良朝廷は、新羅の僧32人、尼2人、男19人、女21人を武蔵国に移し、新羅郡を置いた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1310年、他阿真教上人が片山に法台寺を開いた。",
@@ -130,7 +132,9 @@
    "quotes": [
     "1310年、時宗二祖の他阿真教上人が、片山に法台寺を開祖。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "法台寺の開山",
+   "title_en": "Founding of the temple"
   },
   {
    "ja": "1486年、京都聖護院の道興が新座郡を訪れ、野寺鐘や野火止塚などを『廻国雑記』に記した。",
@@ -138,7 +142,9 @@
    "quotes": [
     "1486年には京都聖護院の道興が新座郡に来て、野寺鐘や野火止塚などを『廻国雑記』に記した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "道興の新座郡訪問",
+   "title_en": "Visit to Niiza by a priest"
   },
   {
    "ja": "1655年、松平信綱の命で玉川上水を分流した野火止用水が完成した。",
@@ -146,7 +152,9 @@
    "quotes": [
     "1655年、松平信綱が安松金右衛門に命じて、玉川上水を分流し新河岸川に至る野火止用水を完成させた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "野火止用水の完成",
+   "title_en": "Completion of the Nobitome waterway"
   }
  ],
  "dropped": [
@@ -161,5 +169,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "新羅郡の設置"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q771600",
  "name_ja": "船町駅",
  "town": "Q118087364",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -191,5 +191,78 @@
  "kana": {
   "name_ja": "船町駅",
   "kana": "ふなまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "私鉄豊川鉄道の手によって開設された駅",
+   "en": "Station opened by a private railway company",
+   "quotes": [
+    "船町駅は1927年（昭和2年）に、私鉄豊川鉄道の手によって開設した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある北島町は、1932年に渥美郡牟呂吉田村東豊田の一部により成立した町である。",
+   "en": null,
+   "quotes": [
+    "1932年（昭和7年） - 渥美郡牟呂吉田村東豊田の一部により、豊橋市北島町が成立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "船町駅は愛知県豊橋市北島町にあり、JR東海の飯田線の駅である。IC乗車券サービスの対応駅の一つであり、「TOICA」など相互利用が可能なICカードが使える。",
+   "en": "Funamachi Station is in Kitajima-chō, Toyohashi, Aichi Prefecture, and is a station on the Iida Line operated by JR Central. It is one of the stations that support IC ticket services, and IC cards such as TOICA can be used for mutual access.",
+   "quotes": [
+    "船町駅（ふなまちえき）は、愛知県豊橋市北島町北島にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "IC乗車券サービスの対応駅の一つであり、「TOICA」や相互利用が可能なその他ICカードの利用が可能である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "船町駅",
+    110037629
+   ],
+   [
+    "北島町 (豊橋市)",
+    110390100
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北島町 (豊橋市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B3%B6%E7%94%BA_%28%E8%B1%8A%E6%A9%8B%E5%B8%82%29",
+    "revision": 110390100,
+    "revision_time": "2026-07-24T08:47:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%B3%B6%E7%94%BA+%28%E8%B1%8A%E6%A9%8B%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 人口および世帯数の推移",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q118087364",
+    "chars": 156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The town where the station is located, Kitajima-chō, was formed in 1932 from part of a village in Atsumi District's Muro-Yoshida area and part of Higashitoyoda."
+   }
+  ]
  }
 }

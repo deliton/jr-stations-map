@@ -2,7 +2,7 @@
  "station_id": "Q872751",
  "name_ja": "野崎駅",
  "town": "Q386322",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,5 +257,101 @@
  "kana": {
   "name_ja": "野崎駅",
   "kana": "のざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは当初、人家がなく荒涼たる原野が広がっていた。",
+   "en": "At first, there were no houses around the station, and a desolate wilderness spread out.",
+   "quotes": [
+    "当初当駅周辺には人家がなく、荒涼たる原野が広がっていたというが、鉄道のもたらす恩恵を知った人々が停車場開設を叫び、駅設置につながった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "野崎駅は栃木県大田原市にあるJR東日本の駅である。乗り入れる路線は、運転系統上や旅客案内上は宇都宮線として案内される。",
+   "en": "Nozaki Station is a JR East station in Ōtawara-shi, Tochigi Prefecture. The lines that run into it are presented as the Utsunomiya Line in train operations and passenger information.",
+   "quotes": [
+    "野崎駅（のざきえき）は、栃木県大田原市薄葉（うすば）にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "野崎村",
+    "reading": null,
+    "term_en": "Nozaki Village",
+    "ja": "1954年（昭和29年）12月31日まで存在した那須郡の村である。",
+    "en": "A village that existed until December 31, 1954.",
+    "quotes": [
+     "野崎駅を含め、周辺にも「野崎」が付く施設等が多いが、これは1954年（昭和29年）12月31日まで存在した那須郡野崎村に由来している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野崎駅 (栃木県)",
+    112004863
+   ],
+   [
+    "大田原市",
+    111978915
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大田原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%8E%9F%E5%B8%82",
+    "revision": 111978915,
+    "revision_time": "2026-12-01T09:46:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%B0%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 有史以前",
+     "歴史 / 有史以降",
+     "歴史 / 市の沿革"
+    ],
+    "qid": "Q386322",
+    "chars": 1550
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "荒涼たる原野に生まれた駅",
+     "quotes": [
+      "当初当駅周辺には人家がなく、荒涼たる原野が広がっていたというが、鉄道のもたらす恩恵を知った人々が停車場開設を叫び、駅設置につながった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "（北）野崎",
+     "text": "同名の駅が存在するため、乗車券類に印字される表記である。",
+     "quotes": [
+      "西日本旅客鉄道（JR西日本）片町線（学研都市線）に同名の駅（大阪府大東市）が存在するため、乗車券類には「（北）野崎」と印字される。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q546655",
  "name_ja": "三鷹駅",
  "town": "Q11361351",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -414,5 +414,86 @@
  "kana": {
   "name_ja": "三鷹駅",
   "kana": "みたかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三鷹仮信号場の開設から始まる駅の歴史",
+   "en": "Station History From the Opening of Mitaka Temporary Signal Point",
+   "quotes": [
+    "1月26日：鉄道省の三鷹仮信号場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺の下連雀は、明暦の大火の被災者の移住地として1658年に神田連雀新田が開墾されたことに由来する地である。",
+   "en": "The area around the station, Shimo-Renjaku, traces its origins to 1658, when a new field in Kanda was reclaimed as a place for people who had lost their homes in the Meireki Fire to settle.",
+   "quotes": [
+    "1657年（明暦3年）1月の明暦の大火による神田連雀町（現在の千代田区神田須田町・神田淡路町付近）の被災者の移住地として1658年（万治元年）に神田連雀新田として開墾されたことに由来する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "連雀",
+    "reading": null,
+    "term_en": "backpack frame",
+    "ja": "連雀とは、小板を使った背負子のことである。",
+    "en": "A backpack frame made with small boards.",
+    "quotes": [
+     "「連雀」とは小板を使った背負子のことで、江戸神田のその職人仲間が住んでいた町を連雀町と呼んでいたことが連雀の名の由来とする説もある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三鷹駅",
+    112217784
+   ],
+   [
+    "下連雀",
+    108200510
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下連雀",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%80%A3%E9%9B%80",
+    "revision": 108200510,
+    "revision_time": "2026-01-29T13:29:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%80%A3%E9%9B%80&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q11361351",
+    "chars": 260
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "三鷹市にある、JR東日本中央本線の駅である。駅正面には再開発ビル「ネオシティ三鷹（三鷹コラル）」があり、駅前商店街が広がる。",
+     "quotes": [
+      "三鷹駅は、東京都三鷹市下連雀三丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+      "駅正面には再開発ビル「ネオシティ三鷹（三鷹コラル）」がある。",
+      "この通りを挟んで比較的小規模な商店が広がり、駅前商店街を形成している。"
+     ]
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357193",
  "name_ja": "篠ノ井駅",
  "town": "Q128849",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -402,5 +402,83 @@
  "kana": {
   "name_ja": "篠ノ井駅",
   "kana": "しののいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国有鉄道信越線の駅として開業",
+   "en": "Opened as a station on a former national railway line",
+   "quotes": [
+    "8月15日：国有鉄道信越線の駅として開業する。当初は工事の都合により、営業は行わなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "篠ノ井駅は長野県長野市にあり、JR東日本としなの鉄道の駅である。両社の共同使用駅であり、出札・改札業務はJR東日本が行う。",
+   "en": "Shinonoi Station is in Nagano, Nagano Prefecture, and is a station of JR East and a local railway company. The two companies share the station, and JR East handles ticketing and gate operations.",
+   "quotes": [
+    "篠ノ井駅（しののいえき）は、長野県長野市篠ノ井布施高田にある、東日本旅客鉄道（JR東日本）・しなの鉄道の駅である。",
+    "両社の共同使用駅（JR東日本の管轄駅）であり、出札・改札業務はJR東日本が行う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1995,
+   "quote": "1995年（平成7年）9月14日：現駅舎（4代目）改築と東西自由通路が竣工し、供用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "篠ノ井駅",
+    110287514
+   ],
+   [
+    "長野市",
+    112198369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%B8%82",
+    "revision": 112198369,
+    "revision_time": "2026-12-18T08:45:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代 - シナノから信濃国へ",
+     "歴史 / 中世 - 門前町の発展と相次ぐ戦乱",
+     "歴史 / 近世 - 繁栄と災害",
+     "歴史 / 近代 - 長野市の誕生",
+     "歴史 / 現代",
+     "歴史 / 沿革",
+     "歴史 / 「長野」という地名の由来"
+    ],
+    "qid": "Q128849",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "篠ノ井の横田は、養和元年（1181年）に平氏と源氏が戦った横田河原の戦いの舞台となった場所である。",
+     "quotes": [
+      "平氏約4万、源氏約3千の両軍が養和元年（1181年）に篠ノ井の横田で戦った。"
+     ]
+    }
+   }
+  ]
  }
 }

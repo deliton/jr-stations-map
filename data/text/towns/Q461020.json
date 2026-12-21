@@ -2,7 +2,7 @@
  "town_id": "Q461020",
  "name_ja": "今治市",
  "name_en": "Imabari",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,7 +144,9 @@
    "quotes": [
     "1922年（大正11年）2月10日 - 今治港が四国初の開港場に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "今治港の四国初の開港場指定",
+   "title_en": "Imabari Port named Shikoku's first open port"
   },
   {
    "ja": "1945年に3度目の空襲により454名が死亡し、市街地中心部の8割が焼け野原となった。",
@@ -152,7 +154,9 @@
    "quotes": [
     "8月5日 - 3度目の空襲により454名が死亡し、焼夷弾により市街地中心部の8割が焼け野原となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1950年に近見山・糸山などが瀬戸内海国立公園に編入された。",
@@ -160,7 +164,9 @@
    "quotes": [
     "5月18日 - 近見山・糸山などが瀬戸内海国立公園に編入される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "近見山・糸山の国立公園編入",
+   "title_en": "Two mountains added to national park"
   },
   {
    "ja": "2001年に芸予地震が発生し、震度5強を観測した。",
@@ -168,9 +174,19 @@
    "quotes": [
     "3月24日 - 芸予地震が発生し、震度5強を観測。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2001年の芸予地震と震度5強",
+   "title_en": "2001 earthquake and upper-5 shaking"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1945年の空襲と市街地の被害"
+  }
+ ]
 }

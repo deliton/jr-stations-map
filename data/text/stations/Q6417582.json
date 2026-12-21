@@ -2,7 +2,7 @@
  "station_id": "Q6417582",
  "name_ja": "北野辺地駅",
  "town": "Q1362344",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -153,5 +153,89 @@
  "kana": {
   "name_ja": "北野辺地駅",
   "kana": "きたのへじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝として栄えた野辺地",
+   "en": "Noheji, a Thriving Transport Hub",
+   "quotes": [
+    "古くから交通の要衝として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "野辺地は古くから交通の要衝として栄えた地である。1947年には野辺地駅に昭和天皇の戦後巡幸のお召し列車が停車し、駅に戦災者、引揚者、遺族などが集まり奉迎を行った。",
+   "en": "Noheji has long prospered as an important transport hub. In 1947, the special train carrying Emperor Shōwa on his postwar tour stopped at Noheji Station, and war victims, repatriates, bereaved families and others gathered at the station to welcome him.",
+   "quotes": [
+    "古くから交通の要衝として栄えた。",
+    "1947年（昭和22年）8月11日 - 野辺地駅に昭和天皇の戦後巡幸のお召し列車が停車。駅に戦災者、引揚者、遺族などが集まり奉迎を行う。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北野辺地駅は青森県上北郡野辺地町石神裏にある、JR東日本大湊線の駅である。現在の駅舎は1998年ころに改築されたものである。",
+   "en": "Kita-Noheji Station is a station on the JR East Ōminato Line, in Noheji, Aomori Prefecture. The current station building was rebuilt around 1998.",
+   "quotes": [
+    "北野辺地駅（きたのへじえき）は、青森県上北郡野辺地町石神裏にある、東日本旅客鉄道（JR東日本）大湊線の駅。",
+    "1998年（平成10年）ころ：現在の駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）ころ：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北野辺地駅",
+    110529086
+   ],
+   [
+    "野辺地町",
+    112191582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "野辺地町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%8E%E8%BE%BA%E5%9C%B0%E7%94%BA",
+    "revision": 112191582,
+    "revision_time": "2026-12-17T20:05:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%8E%E8%BE%BA%E5%9C%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1362344",
+    "chars": 412
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "辺",
+     "text": "「辺」は、あたり、周辺を表すと言われる語である。",
+     "quotes": [
+      "「野」は自然のままの広い地を表し、「辺」・「辺地」はあたり、周辺を表すと言われる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

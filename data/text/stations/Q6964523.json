@@ -2,7 +2,7 @@
  "station_id": "Q6964523",
  "name_ja": "直江駅",
  "town": "Q825166",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -191,5 +191,78 @@
  "kana": {
   "name_ja": "直江駅",
   "kana": "なおええき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道院の延伸時に開設された駅",
+   "en": "Station opened during Railway Agency extension",
+   "quotes": [
+    "1910年（明治43年）10月10日：鉄道院山陰本線荘原駅 - 出雲今市駅（現・出雲市駅）間延伸時に開設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "直江駅は島根県出雲市斐川町にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。ICカード「ICOCA」の利用が可能である。",
+   "en": "Naoe Station is in Izumo, Shimane Prefecture, and is a station on the San'in Main Line operated by JR West. The IC card ICOCA can be used.",
+   "quotes": [
+    "直江駅（なおええき）は、島根県出雲市斐川町上直江にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2016年（平成28年）12月17日：ICカード「ICOCA」の利用が可能となる。ICカード専用簡易改札機で対応。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "直江駅",
+    110961497
+   ],
+   [
+    "出雲市",
+    112224772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "revision": 112224772,
+    "revision_time": "2026-12-20T09:25:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近代",
+     "歴史 / 中世～近代 / 雲州木綿",
+     "歴史 / 中世～近代 / 繊維工業の町",
+     "歴史 / 第二次大戦以降",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q825166",
+    "chars": 3050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "直江駅がある斐川町は、2011年10月1日に出雲市へ編入された地域である。",
+     "quotes": [
+      "2011年（平成23年）10月1日 - 簸川郡斐川町を編入。これによって、簸川郡は消滅した。"
+     ]
+    }
+   }
+  ]
  }
 }

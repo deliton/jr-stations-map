@@ -2,7 +2,7 @@
  "station_id": "Q571740",
  "name_ja": "浜野駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,5 +313,91 @@
  "kana": {
   "name_ja": "浜野駅",
   "kana": "はまのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "浜野駅の周りは、江戸時代に曽我野浦が江戸へ物資を運ぶ拠点だった地域である。戦後は川崎製鉄の誘致により、工業都市として発展した。",
+   "en": "The area around Hamano Station was a base in the Edo period for shipping goods to Edo from a nearby coastal village. After the war, it developed into an industrial city after Kawasaki Steel was attracted to the area.",
+   "quotes": [
+    "江戸時代末期ごろから海運業が盛んとなり、曽我野浦（曽我野県、現在の千葉市中央区蘇我）や登戸浦（現在の千葉市中央区登戸）は、物資を江戸へと船で運ぶ拠点となっていた。",
+    "戦後、宮内三朗市長（名誉市民第1号）の元で大規模な埋め立てと市町村合併が行われた。現在の緑区のうち、旧土気町であった部分はかつては上総国山辺郡（今の山武郡）に属していた地域である。1948年（昭和23年）7月16日、千葉港の港則法に基づく港域が決定され、日本における戦災復興都市計画の一環として川崎製鉄株式会社（現在のJFEスチール株式会社）を今井町地先埋立地（現在の蘇我副都心）に誘致し、京葉工業地帯の中心都市として再建された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "浜野駅は千葉県千葉市中央区にある、東日本旅客鉄道内房線の駅である。駅の西口側には京葉臨海鉄道臨海本線の千葉貨物駅があり、新浜町にある千葉港千葉南部地区の埠頭には京葉工業地帯の工場群がある。",
+   "en": null,
+   "quotes": [
+    "浜野駅（はまのえき）は、千葉県千葉市中央区村田町にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "西口側には京葉臨海鉄道臨海本線の千葉貨物駅があり、新浜町にある千葉港千葉南部地区の埠頭には京葉工業地帯の工場群がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）3月21日：橋上駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜野駅",
+    109269985
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "軍都から国際業務都市への歩み",
+     "quotes": [
+      "戦前（第二次世界大戦勃発前）には、現在の川崎町の埋立地に日立航空機製作所と日立製作所などの軍施設が集中する軍都「千葉」として軍都「習志野」とともに発展した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Hamano Station is a JR East station on the Uchibō Line, in Chūō Ward, Chiba, Chiba Prefecture. On the west side of the station is a freight station of a rail company's main line, and on a wharf in a nearby port district stands a cluster of factories of the Keiyō industrial zone."
+   }
+  ]
  }
 }

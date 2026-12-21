@@ -2,7 +2,7 @@
  "station_id": "Q873312",
  "name_ja": "蘇原駅",
  "town": "Q641491",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,75 @@
  "kana": {
   "name_ja": "蘇原駅",
   "kana": "そはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、1963年に稲葉郡の那加町、稲羽町、鵜沼町、蘇原町が合併して各務原市が誕生した地域である。",
+   "en": "The area around the station is where, in 1963, the towns of Naka, Unuma, Sohara and other towns merged to form Kakamigahara.",
+   "quotes": [
+    "4月1日 - 稲葉郡那加町、稲羽町、鵜沼町、蘇原町が合併し各務原市が誕生。これにより、稲葉郡は消滅。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "蘇原駅は岐阜県各務原市にあり、東海旅客鉄道（JR東海）高山本線の駅である。2023年に駅前広場が完成している。",
+   "en": "Sohara Station is in Kakamigahara, Gifu Prefecture, and is a station on the Takayama Main Line operated by JR Central. In 2023, the station square was completed.",
+   "quotes": [
+    "蘇原駅（そはらえき）は、岐阜県各務原市蘇原瑞雲町一丁目にある、東海旅客鉄道（JR東海）高山本線の駅。駅番号はCG03。",
+    "2023年（令和5年）：駅前広場完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蘇原駅",
+    108389428
+   ],
+   [
+    "各務原市",
+    112198870
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "各務原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82",
+    "revision": 112198870,
+    "revision_time": "2026-12-18T09:17:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 各務原市発足まで",
+     "歴史 / 各務原市発足後"
+    ],
+    "qid": "Q641491",
+    "chars": 2413
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "高山本線の新設開業",
+     "quotes": [
+      "6月1日：高山本線の那加駅 - 各務原駅間に新設開業。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7850356",
  "name_ja": "津和野駅",
  "town": "Q640586",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -316,5 +316,110 @@
  "kana": {
   "name_ja": "津和野駅",
   "kana": "つわのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "城下町と廃仏毀釈・浦上四番崩れの歴史",
+   "en": null,
+   "quotes": [
+    "明治維新前には津和野藩亀井氏の城下町であった。",
+    "幕末期以降の廃仏毀釈と、長崎から配流されてきたキリシタンへ、改宗の強要が実施された歴史（浦上四番崩れ）があるほか、文豪森鷗外の出生地としてもしられている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "津和野は明治維新前には津和野藩亀井氏の城下町であった。駅の周りには、城下町の整備された区画が今に残る町並みがある。",
+   "en": "Before the Meiji Restoration, Tsuwano was the castle town of the Tsuwano domain, ruled by a clan of lords. Around the station, the planned blocks of the castle town survive in the streetscape of today.",
+   "quotes": [
+    "明治維新前には津和野藩亀井氏の城下町であった。",
+    "城下町の整備された区画が今に残り、幕末から昭和初期の町並みが重要伝統的建造物群保存地区：種別「武家町・商家町」として選定されている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "津和野駅は島根県津和野町にあり、西日本旅客鉄道山口線の駅である。2021年12月1日から終日無人駅となっている。旧・津和野町の中心部に立地し、周辺には観光名所や観光客向け店舗・宿泊施設などが多い。",
+   "en": "Tsuwano Station is in Tsuwano, Shimane Prefecture, and is a station on the JR West Yamaguchi Line. Since 1 December 2021 it has been an unstaffed station all day. It stands in the centre of former Tsuwano, and many sightseeing spots, shops and accommodation for visitors are nearby.",
+   "quotes": [
+    "津和野駅（つわのえき）は、島根県鹿足郡津和野町後田にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "12月1日：この日より終日無人駅となる。",
+    "旧・津和野町の中心部に立地しており周辺には観光名所や観光客向け店舗・宿泊施設などが多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "蒸気機関車",
+    "reading": null,
+    "term_en": "steam locomotive",
+    "ja": "蒸気機関車は、津和野駅で快速「SLやまぐち号」を牽引する機関車である。",
+    "en": "A steam locomotive is the engine that pulls the rapid steam train service at Tsuwano Station.",
+    "quotes": [
+     "蒸気機関車C57 1およびD51 200が牽引する快速「SLやまぐち号」の終着駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "機関庫",
+    "reading": null,
+    "term_en": "engine shed",
+    "ja": "機関庫は、三田尻機関庫津和野駐泊所が1923年に昇格した施設である。",
+    "en": "The engine shed is the facility that the Tsuwano stabling point of a larger depot was upgraded to in 1923.",
+    "quotes": [
+     "1923年（大正12年）3月28日：三田尻機関庫津和野駐泊所が三田尻機関庫津和野分庫に昇格。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1977,
+   "quote": "1977年（昭和52年）3月3日：現在の2代目駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津和野駅",
+    112118666
+   ],
+   [
+    "津和野町",
+    112224832
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津和野町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA",
+    "revision": 112224832,
+    "revision_time": "2026-12-20T09:28:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%92%8C%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q640586",
+    "chars": 1101
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Castle Town, Anti-Buddhist Purge and the Urakami Persecution"
+   }
+  ]
  }
 }

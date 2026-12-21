@@ -2,7 +2,7 @@
  "station_id": "Q4803441",
  "name_ja": "朝倉駅",
  "town": "Q200251",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,109 @@
  "kana": {
   "name_ja": "朝倉駅",
   "kana": "あさくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄開業とログハウス駅舎の歴史",
+   "en": "JNR Opening and the Log Cabin Station Building",
+   "quotes": [
+    "1924年（大正13年）11月15日：国鉄の朝倉駅開業。",
+    "1986年（昭和61年）12月23日：朝倉駅が現在のログハウス駅舎となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "みどりの券売機プラス",
+    "reading": null,
+    "term_en": "Midori no Ticket Machine Plus",
+    "ja": "みどりの券売機プラスは、2021年10月以降に朝倉駅が利用を開始した券売機である。",
+    "en": "The Midori no Ticket Machine Plus is a ticket machine that Asakura Station started using from October 2021 onward.",
+    "quotes": [
+     "2021年（令和3年）10月以降：みどりの券売機プラスの利用を開始する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "朝倉駅 (高知県)",
+    111312178
+   ],
+   [
+    "高知市",
+    112225938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高知市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%B8%82",
+    "revision": 112225938,
+    "revision_time": "2026-12-20T10:53:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%9F%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q200251",
+    "chars": 2755
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "朝倉駅は1924年に国鉄の駅として開業した。駅の周りには高知大学の朝倉キャンパスや小学校、中学校などがある。",
+     "quotes": [
+      "1924年（大正13年）11月15日：国鉄の朝倉駅開業。",
+      "高知大学（朝倉キャンパス）への最寄り駅で、特急「しまんと」、「あしずり」が停車する"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "朝倉駅は高知市朝倉にあり、土讃線が乗り入れる。現在のログハウス駅舎は1986年に完成し、駅前にはとさでん交通の朝倉駅前停留場がある。",
+     "quotes": [
+      "高知県高知市朝倉にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+      "1986年（昭和61年）12月23日：朝倉駅が現在のログハウス駅舎となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "校倉造",
+     "text": "校倉造は、現在のログハウス駅舎の建設方式である。",
+     "quotes": [
+      "延床面積は148.5m2で、高知営林局の協力を得て建設された校倉造。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1986,
+     "quote": "1986年（昭和61年）12月23日：朝倉駅が現在のログハウス駅舎となる。"
+    }
+   }
+  ]
  }
 }

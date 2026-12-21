@@ -2,7 +2,7 @@
  "station_id": "Q5366629",
  "name_ja": "東海駅",
  "town": "Q1023784",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,5 +310,85 @@
  "kana": {
   "name_ja": "東海駅",
   "kana": "とうかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "石神駅から東海駅へ",
+   "en": "From Ishigami Station to Tōkai Station",
+   "quotes": [
+    "1898年（明治31年）4月1日：日本鉄道の石神駅（いしがみえき）として開業。",
+    "1957年（昭和32年）4月1日：東海駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東海駅の周りは、1955年に村松村と石神村が合併して東海村が発足した地域である。駅は1898年に石神駅として開業した。",
+   "en": "The area around Tōkai Station is where two villages merged in 1955 to form Tōkai-mura. The station opened in 1898 as Ishigami Station.",
+   "quotes": [
+    "1955年（昭和30年）3月31日 - 町村合併促進法によって村松村と石神村が合併し、東海村が発足。",
+    "1898年（明治31年）4月1日：日本鉄道の石神駅（いしがみえき）として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東海駅は茨城県那珂郡東海村にあり、JR東日本常磐線の駅である。東海村唯一の駅で、一部の特急列車が停車する。",
+   "en": "Tōkai Station is in Tōkai-mura, Ibaraki Prefecture, and is a station on the Jōban Line operated by JR East. It is the only station in Tōkai-mura, and some limited express trains stop here.",
+   "quotes": [
+    "東海駅（とうかいえき）は、茨城県那珂郡東海村舟石川駅西一丁目にある東日本旅客鉄道（JR東日本）常磐線の駅。",
+    "東海村唯一の駅。常磐線の駅、ならびに茨城県内の鉄道駅で唯一村に所在する。事務管コードは▲421119。一部の特急列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東海駅",
+    111931313
+   ],
+   [
+    "東海村",
+    112044973
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東海村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%B7%E6%9D%91",
+    "revision": 112044973,
+    "revision_time": "2026-12-06T08:57:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%B5%B7%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 村名の由来",
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1023784",
+    "chars": 796
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1994,
+     "quote": "1994年（平成6年）1月20日：橋上駅舎の営業を開始。"
+    }
+   }
+  ]
  }
 }

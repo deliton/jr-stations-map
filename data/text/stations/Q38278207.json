@@ -2,7 +2,7 @@
  "station_id": "Q38278207",
  "name_ja": "高輪ゲートウェイ駅",
  "town": "Q11563057",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,5 +216,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "港南は戦前、東京市・東京都の施設が立ち並び、品川駅に接しながら長い間人通りのほとんどない寂しい場所であった。2020年には港南二丁目の車両基地跡地付近に高輪ゲートウェイ駅が開業した。",
+   "en": "Before the war, Kōnan was lined with facilities of the former Tokyo municipal government and Tokyo Metropolitan facilities, and it adjoined Shinagawa Station while remaining a lonely place with almost no foot traffic for a long time. In 2020, Takanawa Gateway Station opened near the former rail depot site in Kōnan.",
+   "quotes": [
+    "町域内には戦前より東京市・東京都の施設（東京都下水道局芝浦水再生センター・都建設局の倉庫・都再生油工場・都家畜飼育場・都芝浦屠場など）が立ち並び、品川駅に接している割には長い間人通りのほとんどない寂しい場所であった。",
+    "2020年には、港南二丁目の車両基地跡地付近に山手線・京浜東北線の高輪ゲートウェイ駅が開業、周辺には2024年までに新たに宿泊施設や国際会議場を含むオフィスビル、マンション、コンサートホールなど7棟が建設される予定である（「TAKANAWA GATEWAY CITY」も参照）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "高輪ゲートウェイ駅は東京都港区にある東日本旅客鉄道（JR東日本）の駅である。2025年3月27日に隣接するTAKANAWA GATEWAY CITY第1期の街びらきに伴い全面開業した。",
+   "en": "Takanawa Gateway Station is a JR East station in Minato, Tokyo. It fully opened on March 27, 2025, along with the opening of the first phase of the adjoining TAKANAWA GATEWAY CITY development.",
+   "quotes": [
+    "高輪ゲートウェイ駅（たかなわゲートウェイえき）は、東京都港区港南二丁目にある、東日本旅客鉄道（JR東日本）の駅。",
+    "2025年（令和7年）3月27日：駅に隣接するTAKANAWA GATEWAY CITY第1期（THE LINKPILLAR 1 南北両棟）の街びらきに伴い全面開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "台場",
+    "reading": null,
+    "term_en": "coastal battery",
+    "ja": "台場（品海砲台）は江戸幕府が江戸防衛のため港南に当たる地区に建設したものである。",
+    "en": "A coastal battery built by the shogunate in the Kōnan area to defend the former capital.",
+    "quotes": [
+     "1853年（嘉永6年）、ペリー来航により危機感を抱いた江戸幕府が、江戸防衛のため現在の港南に当たる地区に台場（品海砲台）を建設する。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "田町車両センター",
+    "reading": null,
+    "term_en": "Tamachi Rolling Stock Center",
+    "ja": "東京総合車両センター田町センターの旧名である。",
+    "en": "The former name of the Tamachi Center, a JR East rolling stock center in Tokyo.",
+    "quotes": [
+     "東京総合車両センター田町センター（旧：田町車両センター）"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高輪ゲートウェイ駅",
+    112190793
+   ],
+   [
+    "港南 (東京都港区)",
+    109189924
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "港南 (東京都港区)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8D%97_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29",
+    "revision": 109189924,
+    "revision_time": "2026-04-17T14:06:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%AF%E5%8D%97+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11563057",
+    "chars": 1787
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "埋め立てで生まれた港南の歩み",
+     "quotes": [
+      "1912年（明治45年）には隅田川口改良工事が始まり、そのとき浚渫された土砂を使って芝浦一帯（現在の港南）の埋め立てが開始された。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

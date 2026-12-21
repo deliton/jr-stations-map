@@ -2,7 +2,7 @@
  "station_id": "Q899721",
  "name_ja": "紫波中央駅",
  "town": "Q387336",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,91 @@
  "kana": {
   "name_ja": "紫波中央駅",
   "kana": "しわちゅうおうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "紫波中央駅が所在する紫波町にもっとも古くからある駅は隣の日詰駅であった。日詰町は中心街から離れた場所に駅があったため、町では長らく新駅の開設を念願としていた。",
+   "en": "The oldest station in Shiwa Town, where Shiwachūō Station is located, was the neighboring Hizume Station. Hizume Town's station was far from the town center, so the town had long hoped for a new station to open.",
+   "quotes": [
+    "紫波町にもっとも古くからある駅は隣の日詰駅であったが、紫波町の合併元の1つである日詰町の中心街からは離れた場所に所在していた（いわゆる鉄道忌避説もある）。",
+    "町では長らく新駅の開設を念願としており、周辺のまちづくり計画とともに請願駅として当駅を設置することにした。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "紫波中央駅は岩手県紫波郡紫波町にある東日本旅客鉄道東北本線の駅である。2024年3月9日からエレベーターの供用を開始している。",
+   "en": "Shiwachūō Station is a station on the Tōhoku Main Line operated by JR East in Shiwa Town, Iwate Prefecture. Since March 9, 2024, the station has been offering elevator service.",
+   "quotes": [
+    "紫波中央駅（しわちゅうおうえき）は、岩手県紫波郡紫波町紫波中央駅前1丁目にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2024年（令和6年）\n3月9日：エレベーターの供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "request station",
+    "ja": "請願駅とは、地元負担を原則として設置費用をまかなう駅である。",
+    "en": "A request station is a station for which the local community, in principle, bears the installation costs.",
+    "quotes": [
+     "請願駅の設置費用は地元負担が原則であるが、公費の投入には法的な制限もあることから寄付を募ることになり、目標の2億7000万円をほぼ達成する2億6800万円が集まった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2001,
+   "quote": "2001年（平成13年）11月12日に木造平屋建ての駅舎が完成した。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紫波中央駅",
+    111225546
+   ],
+   [
+    "紫波町",
+    112191691
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "紫波町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B4%AB%E6%B3%A2%E7%94%BA",
+    "revision": 112191691,
+    "revision_time": "2026-12-17T20:18:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B4%AB%E6%B3%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q387336",
+    "chars": 1314
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "紫波町の鉄道と町づくり",
+     "quotes": [
+      "町では長らく新駅の開設を念願としており、周辺のまちづくり計画とともに請願駅として当駅を設置することにした。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

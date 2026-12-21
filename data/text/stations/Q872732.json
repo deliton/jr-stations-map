@@ -2,7 +2,7 @@
  "station_id": "Q872732",
  "name_ja": "氏家駅",
  "town": "Q696394",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,124 @@
  "kana": {
   "name_ja": "氏家駅",
   "kana": "うじいええき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝として発展した氏家",
+   "en": "Ujiie, Developed as a Transport Hub",
+   "quotes": [
+    "氏家は氏家宿や東北本線の氏家駅に代表されるように、交通の要衝として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "氏家は氏家宿や東北本線の氏家駅に代表されるように、交通の要衝として発展した。当駅は1897年に日本鉄道により開業した。",
+   "en": "Ujiie has developed as a key transport hub, as represented by the Ujiie post town and Ujiie Station on the Tōhoku Main Line. The station opened in 1897 under the Nippon Railway.",
+   "quotes": [
+    "氏家は氏家宿や東北本線の氏家駅に代表されるように、交通の要衝として発展した。",
+    "1897年（明治30年）2月25日：日本鉄道により、宇都宮駅 - 矢板駅間の経路変更と同時に開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "氏家駅は栃木県さくら市にあり、JR東日本の駅である。当駅に乗り入れる路線は、線路名称上は東北本線であるが、旅客案内上は宇都宮線として案内される。",
+   "en": "Ujiie Station is located in Sakura, Tochigi Prefecture, and is a station of JR East. The lines serving this station are officially the Tōhoku Main Line, but are called the Utsunomiya Line in passenger information.",
+   "quotes": [
+    "氏家駅（うじいええき）は、栃木県さくら市氏家にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICカードSuica",
+    "reading": null,
+    "term_en": "IC card Suica",
+    "ja": "2004年10月16日に供用が開始された、IC乗車カードである。",
+    "en": "An IC fare card that began service on October 16, 2004.",
+    "quotes": [
+     "2004年（平成16年）10月16日：ICカードSuica供用開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "氏家宿",
+    "reading": null,
+    "term_en": "",
+    "ja": "交通の要衝として発展した氏家の歴史を代表する宿場である。",
+    "en": "A post town that represents the history of Ujiie, which developed as a key transport hub.",
+    "quotes": [
+     "氏家は氏家宿や東北本線の氏家駅に代表されるように、交通の要衝として発展した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "氏家駅",
+    111417232
+   ],
+   [
+    "さくら市",
+    112136503
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さくら市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82",
+    "revision": 112136503,
+    "revision_time": "2026-12-13T11:23:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%8F%E3%82%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 平成の大合併",
+     "歴史 / 年表",
+     "さくら市にゆかりのある著名人 / 歴史上の人物"
+    ],
+    "qid": "Q696394",
+    "chars": 1193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "喜連川人車軌道",
+     "text": "喜連川人車鉄道がのちに改称された軌道である。",
+     "quotes": [
+      "1902年（明治35年）2月21日：喜連川人車鉄道（のちに喜連川人車軌道）が開業する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "鉄道国有法",
+     "text": "1906年に氏家駅を含む路線が国有化された根拠となった法律である。",
+     "quotes": [
+      "1906年（明治39年）11月1日：鉄道国有法により国有化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

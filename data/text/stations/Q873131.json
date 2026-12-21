@@ -2,7 +2,7 @@
  "station_id": "Q873131",
  "name_ja": "新旭川駅",
  "town": "Q200740",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -305,5 +305,102 @@
  "kana": {
   "name_ja": "新旭川駅",
   "kana": "しんあさひかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は旭川市にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）の駅である。所属線の宗谷本線に石北本線が乗り入れる。",
+   "en": "This station is in Asahikawa and is operated by JR Hokkaido and JR Freight (Japan Freight Railway Company). The Sekihoku Main Line runs onto the Sōya Main Line, the station's home line.",
+   "quotes": [
+    "新旭川駅（しんあさひかわえき）は、北海道旭川市東8条6丁目にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）の駅である。",
+    "所属線の宗谷本線に、当駅を起点とする石北本線が乗り入れるが、石北本線の列車に当駅始終着の列車はなく、全て旭川駅方面へ直通する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "石北本線",
+    "reading": null,
+    "term_en": "Sekihoku Main Line",
+    "ja": "石北本線は、当駅を起点として乗り入れる路線である。",
+    "en": "The Sekihoku Main Line is a line that starts at this station and runs through onto the line.",
+    "quotes": [
+     "所属線の宗谷本線に、当駅を起点とする石北本線が乗り入れるが、石北本線の列車に当駅始終着の列車はなく、全て旭川駅方面へ直通する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新旭川駅",
+    109208073
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旭川・永山の鉄道分岐と駅名の経緯",
+     "quotes": [
+      "石北本線の前身となる旭川・遠軽間鉄道計画（旭遠線とも）の建設が1917年（大正6年）に帝国議会で決定するのと前後して、既存の鉄道路線からの分岐点について、比布駅で分岐し愛別へ抜ける案、旭川駅で分岐して東旭川・当麻経由で愛別へ抜ける案のそれぞれで地元の誘致合戦が行われていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当地は永山村牛朱別であり、旭川市の編入運動が続いた地域である。1920年に鉄道省が永山村牛朱別の地を選定し、1922年に当駅が新設された。",
+     "quotes": [
+      "1920年（大正9年）に入り、北海道建設事務所長が鉄道省の命で旭川と比布を比較し、その復命を鉄道省に提出したが、鉄道省首脳部はそのどちらでもない永山村（当時）牛朱別の地を選定し、同年11月に宗谷本線上に当駅を新設し、東旭川・当麻経由で愛別へ抜ける案に決定した。",
+      "その牛朱別地区は当駅新設決定前年の1919年（大正8年）から、旭川市編入を望む住民の運動があり、当時の永山村長はこの駅名について、将来の村治上の禍根の恐れ、村と全く関係のない名称であることは納得できない、といった理由から、村議会の決議も受けて当時の鉄道大臣に対し抗議の意も込め善処を求める請願を実施しているが、聞き入れられることなく「新旭川」の名称となった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "事務管理コード",
+     "text": "事務管理コードは、駅を識別するための番号である。",
+     "quotes": [
+      "事務管理コードは▲121801。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

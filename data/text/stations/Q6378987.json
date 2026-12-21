@@ -2,7 +2,7 @@
  "station_id": "Q6378987",
  "name_ja": "鮫駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,104 @@
  "kana": {
   "name_ja": "鮫駅",
   "kana": "さめえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "鮫駅は青森県八戸市にあるJR東日本八戸線の駅である。国の天然記念物である蕪島への最寄駅であり、青森県最東端の有人駅でもある。",
+   "en": "Same Station is a station on the Hachinohe Line, operated by JR East, in Hachinohe, Aomori Prefecture. It is the nearest station to a national natural monument, and it is also the easternmost staffed station in Aomori Prefecture.",
+   "quotes": [
+    "鮫駅（さめえき）は、青森県八戸市大字鮫町字日二子石にある、東日本旅客鉄道（JR東日本）八戸線の駅である。国の天然記念物である蕪島への最寄駅。青森県最東端の有人駅でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "八戸線",
+    "reading": null,
+    "term_en": "Hachinohe Line",
+    "ja": "八戸線は、鮫駅が属する東日本旅客鉄道の路線である。",
+    "en": "The Hachinohe Line is a line operated by JR East, to which Same Station belongs.",
+    "quotes": [
+     "鮫駅（さめえき）は、青森県八戸市大字鮫町字日二子石にある、東日本旅客鉄道（JR東日本）八戸線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鮫駅",
+    110596083
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鮫駅の周りの歴史",
+     "quotes": [
+      "鮫駅（さめえき）は、青森県八戸市大字鮫町字日二子石にある、東日本旅客鉄道（JR東日本）八戸線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鮫駅の周りは、江戸時代に八戸藩が治めた八戸城下町の周辺にあたる地域である。八戸藩は1664年に盛岡藩から分かれて立藩した。",
+     "quotes": [
+      "八戸城は寛永4年 （1627年）に築城され、現在の三八城公園にあった（したがって八戸公園は城跡ではない）。",
+      "江戸幕府は盛岡藩10万石を八戸2万石と盛岡8万石に分け、八戸南部氏の祖となる南部直房により八戸城が築かれた。これが八戸藩の始まりである。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "CTC化",
+     "text": "CTC化は、八戸線で行われた運転の制御方式の変更である。",
+     "quotes": [
+      "2005年（平成17年）12月10日：八戸線のCTC化により、運転扱いと駅長・助役配置を廃止。本八戸駅管理下（在勤駅員配置）となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

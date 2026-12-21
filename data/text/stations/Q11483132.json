@@ -2,7 +2,7 @@
  "station_id": "Q11483132",
  "name_ja": "平林駅",
  "town": "Q284503",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,74 @@
  "kana": {
   "name_ja": "平林駅",
   "kana": "ひらばやしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "平林村の陳情から駅が始まるまで",
+   "en": "From Hirabayashi Village's Petition to Station Opening",
+   "quotes": [
+    "当地への駅設置は1932年（昭和7年）に国会に地元住民が陳情したのが始まりであったが、これは太平洋戦争の激化により中断されてしまった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "平林駅は新潟県村上市にあり、羽越本線の駅である。西口側は農家が立ち並ぶ。",
+   "en": "Hirabayashi Station is in Murakami, Niigata Prefecture, and is a station on the Uetsu Main Line. Farmhouses line the west exit side.",
+   "quotes": [
+    "平林駅（ひらばやしえき）は、新潟県村上市宿田（やずた）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "西口側は農家が立ち並ぶ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "平林駅 (新潟県)",
+    110289741
+   ],
+   [
+    "村上市",
+    112197630
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "村上市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E5%B8%82",
+    "revision": 112197630,
+    "revision_time": "2026-12-18T07:52:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%91%E4%B8%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q284503",
+    "chars": 452
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平林駅の周りは、1932年に地元住民が国会に駅設置を陳情したことに始まる。太平洋戦争の激化で一度中断されたが、1943年に平林村の村長らが森本義夫代議士へ陳情を重ね、仮乗降場として設置されることとなった。",
+     "quotes": [
+      "当地への駅設置は1932年（昭和7年）に国会に地元住民が陳情したのが始まりであったが、これは太平洋戦争の激化により中断されてしまった。",
+      "平林村（当時）の村長らが、当時代議士を務めていた森本義夫の元へ数回にわたり陳情が行われ、当初は仮乗降場として設置されることとなった。"
+     ]
+    }
+   }
+  ]
  }
 }

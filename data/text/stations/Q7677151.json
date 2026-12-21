@@ -2,7 +2,7 @@
  "station_id": "Q7677151",
  "name_ja": "高水駅",
  "town": "Q643929",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,5 +168,101 @@
  "kana": {
   "name_ja": "高水駅",
   "kana": "たかみずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩徳西線の暫定的な終着駅として開設",
+   "en": "Opened as the temporary terminus of a western line",
+   "quotes": [
+    "鉄道省岩徳西線が周防花岡駅から延伸し、その暫定的な終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "高水駅がある熊毛町は、2003年4月に徳山市などと新設合併して周南市の一部となった。",
+   "en": "The town where Takamizu Station is located merged with Tokuyama City and others to form a new city in April 2003, and is now part of Shūnan-shi.",
+   "quotes": [
+    "2003年（平成15年）4月に徳山市、新南陽市、熊毛町、鹿野町の2市2町が新設合併し発足した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "周南合併",
+    "reading": null,
+    "term_en": null,
+    "ja": "周南合併は、周南地区の市町合併を指す呼称である。",
+    "en": null,
+    "quotes": [
+     "周南地区の市町合併は周南合併と呼ばれ、"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高水駅",
+    110555728
+   ],
+   [
+    "周南市",
+    112225324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "周南市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%B8%82",
+    "revision": 112225324,
+    "revision_time": "2026-12-20T10:07:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%A8%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世・近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 周南合併"
+    ],
+    "qid": "Q643929",
+    "chars": 2860
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "高水駅は山口県周南市にあり、西日本旅客鉄道（JR西日本）岩徳線の駅である。駅の周辺には周南市熊毛総合支所や熊毛郵便局がある。",
+     "quotes": [
+      "高水駅（たかみずえき）は、山口県周南市大字原字（旧・熊毛町）にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+      "周南市熊毛総合支所（旧 熊毛町本庁舎）",
+      "熊毛郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shūnan merger"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Shūnan merger is the name for the merger of municipalities in the Shūnan area."
+   }
+  ]
  }
 }

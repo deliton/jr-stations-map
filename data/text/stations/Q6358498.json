@@ -2,7 +2,7 @@
  "station_id": "Q6358498",
  "name_ja": "上境駅",
  "town": "Q851097",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,82 @@
  "kana": {
   "name_ja": "上境駅",
   "kana": "かみさかいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "上境駅がある飯山市は、近世には飯山城を本拠とした飯山藩の城下町として栄えた地域である。",
+   "en": "Iiyama, home to the station at Kamisakai, flourished in the early modern period as a castle town of the Iiyama Domain, centered on Iiyama Castle.",
+   "quotes": [
+    "長野県飯山市大字一山にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "近世は、飯山城を本拠とした飯山藩の城下町として栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上境駅は、東日本旅客鉄道（JR東日本）飯山線の駅である。現駅舎は2006年12月に改築された待合所である。",
+   "en": "Kamisakai Station is a station on the Iiyama Line of JR East. The current station building is a waiting room rebuilt in December 2006.",
+   "quotes": [
+    "長野県飯山市大字一山にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "2006年（平成18年）",
+    "12月：現駅舎（待合所）に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "12月：現駅舎（待合所）に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上境駅",
+    112057501
+   ],
+   [
+    "飯山市",
+    112229197
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B1%B1%E5%B8%82",
+    "revision": 112229197,
+    "revision_time": "2026-12-20T15:43:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q851097",
+    "chars": 238
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "飯山鉄道の延伸開業で誕生した駅",
+     "quotes": [
+      "1923年（大正12年）7月6日：飯山鉄道の飯山駅 - 桑名川駅間延伸開業時に上境駅として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

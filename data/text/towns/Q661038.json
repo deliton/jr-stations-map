@@ -2,7 +2,7 @@
  "town_id": "Q661038",
  "name_ja": "福山市",
  "name_en": "Fukuyama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,7 +213,9 @@
    "quotes": [
     "1619年、福島氏の改易により徳川家康の従兄弟である水野勝成が西日本の有力外様大名への幕府方の楔として備後国東南部・備中国西南部の10万石を与えられ、福山藩が成立する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福山藩の成立",
+   "title_en": "Establishment of the Fukuyama Domain"
   },
   {
    "ja": "1945年、福山大空襲により市内中心部が壊滅的な被害を受けた。",
@@ -221,7 +223,9 @@
    "quotes": [
     "1945年（昭和20年）8月8日 - 福山大空襲により市内中心部が壊滅的な被害を受ける。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福山大空襲による被害",
+   "title_en": "Damage from the Fukuyama air raid"
   },
   {
    "ja": "2018年、西日本豪雨により駅家町でグラウンドが崩壊し、女児が死亡した。",
@@ -229,7 +233,9 @@
    "quotes": [
     "2018年（令和元年）7月7日 - 西日本豪雨。駅家町でグラウンドが崩壊して土砂がため池に流入、決壊して女児（当時3歳）が死亡した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -245,5 +251,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "西日本豪雨による被害"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7876424",
  "name_ja": "祖母島駅",
  "town": "Q851492",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,5 +134,79 @@
  "kana": {
   "name_ja": "祖母島駅",
   "kana": "うばしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "祖母島駅は1959年に開業した。渋川市は高崎から金古を経由する三国街道の宿場町で、交通の要衝として栄えた。",
+   "en": "Ubashima Station opened in 1959. Shibukawa is a post town on an old highway running from Takasaki via a nearby place, and it prospered as a transport hub.",
+   "quotes": [
+    "1959年（昭和34年）2月10日：開業。",
+    "高崎から金古を経由する三国街道の宿場町で、加えて本庄から総社を経由する佐渡奉行街道が合流する交通の要衝として栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "祖母島駅は群馬県渋川市にあるJR東日本吾妻線の駅である。駅を出ると列車はすぐ吾妻川をわたる。",
+   "en": "Ubashima Station is in Shibukawa, Gunma Prefecture, on the JR East Agatsuma Line. Just after leaving the station, the train crosses a river.",
+   "quotes": [
+    "祖母島駅（うばしまえき）は、群馬県渋川市祖母島にある、東日本旅客鉄道（JR東日本）吾妻線の駅である。",
+    "当駅を出ると、列車はすぐ吾妻川をわたり、岩島までは左岸を走る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "祖母島駅",
+    110002830
+   ],
+   [
+    "渋川市",
+    111873217
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "渋川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E5%B8%82",
+    "revision": 111873217,
+    "revision_time": "2026-11-23T05:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%8B%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 合併後の住所表記"
+    ],
+    "qid": "Q851492",
+    "chars": 1087
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と国鉄分割民営化による変遷",
+     "quotes": [
+      "1959年（昭和34年）2月10日：開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

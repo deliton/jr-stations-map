@@ -2,7 +2,7 @@
  "station_id": "Q5357756",
  "name_ja": "松阪駅",
  "town": "Q460829",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -431,5 +431,116 @@
  "kana": {
   "name_ja": "松阪駅",
   "kana": "まつさかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松阪の地は蒲生氏郷が松坂城を築いて「松坂」と名付けた場所である。江戸時代中期には江戸店持ちの松坂商人が江戸日本橋周辺に約50軒となった。",
+   "en": "Matsusaka is the site where a Sengoku-period warlord built a castle and named the town Matsusaka. In the mid-Edo period, Matsusaka merchants who ran branch shops in Edo had grown to about 50 shops around a bridge district in central Edo.",
+   "quotes": [
+    "1588年（天正16年） - 蒲生氏郷が松坂城築城を終え、入城。築城された四五百の森がある矢川庄周辺を「松坂」と名付ける。",
+    "江戸時代中期、江戸店持ちの松坂商人は江戸日本橋周辺に約50軒となり、松坂出身の商人の多さが江戸中に知られるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "松阪駅は松阪市の代表駅である。JR東海の紀勢本線・名松線と近鉄の山田線が乗り入れ、両事業者が構内を分割して管理する共同使用駅となっている。",
+   "en": "Matsusaka Station is the main station of Matsusaka City. The Kisei Main Line and Meishō Line of JR Central and the Yamada Line of a private railway company run through it. It is a shared-use station, where the two operators divide the premises and manage them separately.",
+   "quotes": [
+    "松阪市の代表駅である。",
+    "JR東海の紀勢本線及び名松線、近鉄の山田線が乗り入れており、両事業者が構内を分割して管理する共同使用駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "共同使用駅",
+    "reading": null,
+    "term_en": "shared-use station",
+    "ja": "両事業者が構内を分割して管理する駅のことである。",
+    "en": "A station where two operators divide the premises and manage them separately.",
+    "quotes": [
+     "両事業者が構内を分割して管理する共同使用駅となっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "元伊勢",
+    "reading": null,
+    "term_en": "Original Ise",
+    "ja": "天照大御神が現在の伊勢神宮の地に鎮座する以前、一時的に祀られたという伝承を持つ神社・場所のことである。",
+    "en": "A shrine or site with a legend that the sun goddess was temporarily enshrined there before being moved to the present grand shrine at Ise.",
+    "quotes": [
+     "皇祖神である天照大御神が現在の伊勢神宮の地に鎮座する以前、一時的に祀られたという伝承を持つ神社・場所、いわゆる「元伊勢」に挙げられる神社・場所が現在の松阪市域内に存在する。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "神三郡",
+    "reading": null,
+    "term_en": "Three Districts of Kami",
+    "ja": "神宮の支配が強い「神三郡」は、度会郡・多気郡とともに飯野郡を指す語である。",
+    "en": "A term for three districts under strong shrine control, which the shrine's authority extended over.",
+    "quotes": [
+     "897年（寛平9年）- 醍醐天皇により、飯野郡が永遠に神郡に復帰することとなった。度会郡、多気郡とともに神宮の支配が強い「神三郡」または「道後三郡」と呼ばれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松阪駅",
+    112154029
+   ],
+   [
+    "松阪市",
+    112203393
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%98%AA%E5%B8%82",
+    "revision": 112203393,
+    "revision_time": "2026-12-18T15:58:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 元伊勢の伝説",
+     "歴史 / 蒲生氏郷による松坂開府前の歴史",
+     "歴史 / 蒲生氏郷による松坂開府後の歴史",
+     "歴史 / 明治時代以降の歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 主な松坂商人",
+     "歴史 / 主な松坂商人 / 射和・中万エリア",
+     "歴史 / 主な松坂商人 / 松坂城下町エリア"
+    ],
+    "qid": "Q460829",
+    "chars": 6170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "JR東海と近鉄が使う松阪駅の歴史",
+     "quotes": [
+      "松阪駅（まつさかえき）は、三重県松阪市京町および京町一区にある、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

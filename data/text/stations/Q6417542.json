@@ -2,7 +2,7 @@
  "station_id": "Q6417542",
  "name_ja": "北細野駅",
  "town": "Q1204524",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -139,5 +139,96 @@
  "kana": {
   "name_ja": "北細野駅",
   "kana": "きたほそのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "おかめ前駅から北細野駅への改称",
+   "en": "Renamed to Kita-Hosono Station",
+   "quotes": [
+    "1930年（昭和5年）10月28日：信濃鉄道のおかめ前駅として開業。旅客営業のみ。",
+    "1937年（昭和12年）6月1日：信濃鉄道の国有化。同時に北細野駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは住宅が多い地域である。駅西側の鈿女神社は「おかめ様」と呼ばれ多くの信仰を集めており、開業当初の駅名はこの名を取った「おかめ前駅」であった。",
+   "en": "The area around the station is mostly residential. Uzume Shrine, to the west of the station, is known locally as 'Okame-sama' and attracts many worshippers. When the station opened, it was named Okame-mae Station after the shrine's local nickname.",
+   "quotes": [
+    "住宅が多い。駅西側にある鈿女神社（うずめじんじゃ）は「おかめ様」と呼ばれ多くの信仰を集めており、当駅も開業当初はこの名を取って「おかめ前駅」と称した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北細野駅は長野県北安曇郡松川村にあり、東日本旅客鉄道（JR東日本）大糸線の駅である。駅番号は「28」である。",
+   "en": "Kita-Hosono Station is in Matsukawa, Nagano Prefecture, and is a station on the JR East Ōito Line. Its station number is '28'.",
+   "quotes": [
+    "北細野駅（きたほそのえき）は、長野県北安曇郡松川村字赤芝にある、東日本旅客鉄道（JR東日本）大糸線の駅である。駅番号は「28」。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北細野駅",
+    111045414
+   ],
+   [
+    "松川村",
+    112198740
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松川村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B7%9D%E6%9D%91",
+    "revision": 112198740,
+    "revision_time": "2026-12-18T09:09:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B7%9D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204524",
+    "chars": 467
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "おかめ前駅",
+     "text": "北細野駅の開業当初の駅名である。",
+     "quotes": [
+      "1930年（昭和5年）10月28日：信濃鉄道のおかめ前駅として開業。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "登戸研究所北安分室",
+     "text": "1945年に戦時疎開した施設である。",
+     "quotes": [
+      "1945年（昭和20年） - 登戸研究所北安分室が戦時疎開。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
  }
 }

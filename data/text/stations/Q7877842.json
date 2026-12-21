@@ -2,7 +2,7 @@
  "station_id": "Q7877842",
  "name_ja": "羽後亀田駅",
  "town": "Q602903",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,74 @@
  "kana": {
   "name_ja": "羽後亀田駅",
   "kana": "うごかめだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "由利郡松ヶ崎村に開業",
+   "en": "Opened in a village",
+   "quotes": [
+    "1920年（大正9年）7月30日：国鉄の駅として由利郡松ヶ崎村に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "羽後亀田駅は秋田県由利本荘市にある、JR東日本羽越本線の駅である。2023年3月18日の改定により、すべての普通列車が1番線への発着に統一され、終日無人化されている。",
+   "en": "Ugo-Kameda Station is a station in Yurihonjo, Akita Prefecture, on the JR East Uetsu Main Line. Since the timetable revision of March 18, 2023, all local trains arrive at and depart from Platform 1, and the station has been unstaffed all day.",
+   "quotes": [
+    "羽後亀田駅（うごかめだえき）は、秋田県由利本荘市松ヶ崎高野（たかや）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2023年（令和5年）3月18日：すべての普通列車が1番線（駅舎側）への発着に統一。由利本荘市による乗車券委託販売（簡易委託）の受託を解除し、終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽後亀田駅",
+    111128320
+   ],
+   [
+    "由利本荘市",
+    112196858
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由利本荘市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82",
+    "revision": 112196858,
+    "revision_time": "2026-12-18T06:53:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q602903",
+    "chars": 2038
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の松ヶ崎村は、1954年に本荘町が編入した村の一つである。",
+     "quotes": [
+      "本荘町が子吉村・小友村・石沢村・南内越村・北内越村・松ヶ崎村を編入し、市制施行して本荘市となる。"
+     ]
+    }
+   }
+  ]
  }
 }

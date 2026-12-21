@@ -2,7 +2,7 @@
  "station_id": "Q7496943",
  "name_ja": "下部温泉駅",
  "town": "Q1204435",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,112 @@
  "kana": {
   "name_ja": "下部温泉駅",
   "kana": "しもべおんせんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "下部は駅名にもなった下部温泉がある温泉の町である。当駅はかつて下部駅と名乗っていた。",
+   "en": "Shimobe is a hot-spring town where Shimobe-onsen, which also gave its name to a station, is located. This station was once called Shimobe Station.",
+   "quotes": [
+    "下部は駅名にもなった下部温泉がある温泉の町で、下部集落は当駅南東の下部川沿いに細長く開けており、その中心部は駅から下部川を遡ること1km程の場所にある。",
+    "当駅はかつて下部駅と名乗っていたが、旧下部町の中心部は隣駅の甲斐常葉駅周辺であり、下部町役場も常葉に置かれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "下部温泉駅は山梨県南巨摩郡身延町にあり、東海旅客鉄道（JR東海）身延線の駅である。特急「ふじかわ」を含む全列車が停車する。2023年4月には駅前に多目的温泉施設「ヘルシースパサンロード　しもべの湯」が開業した。",
+   "en": "Shimobe-onsen Station is in Minobu, Yamanashi Prefecture, on the Minobu Line of JR Central. All trains, including the Fujikawa limited express, stop here. In April 2023, a multipurpose hot-spring facility opened in front of the station.",
+   "quotes": [
+    "下部温泉駅（しもべおんせんえき）は、山梨県南巨摩郡身延町上之平（うえのたいら）にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "下部温泉の玄関口となっており、特急「ふじかわ」を含む全列車が停車する。",
+    "2023年4月には駅前に多目的温泉施設「ヘルシースパサンロード　しもべの湯」が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "門西家住宅",
+    "reading": null,
+    "term_en": "Kadonishi family residence",
+    "ja": "江戸初期の民家で、国の重要文化財に指定されている。",
+    "en": "An early Edo-period folk house designated as an Important Cultural Property of the nation.",
+    "quotes": [
+     "湯之奥は当駅から南東へ約4kmの場所にあり、江戸初期の民家で国の重要文化財に指定されている門西家住宅、かつて採掘の行われていた富里鉱山跡などがある。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大野堤防",
+    "reading": null,
+    "term_en": "Ōno Embankment",
+    "ja": "石積の堤防である。",
+    "en": "A stone-built embankment.",
+    "quotes": [
+     "大野堤防は石積の堤防で、慶安2年以前に水害により破損し、本遠寺と関係の深い紀州徳川家により修築されたと考えられている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "下山城下町",
+    "reading": null,
+    "term_en": "Shimoyama castle town",
+    "ja": "下山館を中心とした城下町である。",
+    "en": "A castle town centered on a manor house.",
+    "quotes": [
+     "下山は下山館を中心とした城下町（下山城下町）が形成され、河内路（近世の駿州往還）の宿場が設けられ交通の要地としても機能した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下部温泉駅",
+    112201480
+   ],
+   [
+    "身延町",
+    112163853
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "身延町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BA%AB%E5%BB%B6%E7%94%BA",
+    "revision": 112163853,
+    "revision_time": "2026-12-15T15:43:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BA%AB%E5%BB%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204435",
+    "chars": 1606
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "下部温泉の玄関口の歴史",
+     "quotes": [
+      "下部温泉の玄関口となっており、特急「ふじかわ」を含む全列車が停車する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

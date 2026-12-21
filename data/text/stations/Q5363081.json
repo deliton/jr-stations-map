@@ -2,7 +2,7 @@
  "station_id": "Q5363081",
  "name_ja": "横芝駅",
  "town": "Q1203260",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,5 +309,75 @@
  "kana": {
   "name_ja": "横芝駅",
   "kana": "よこしばえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・横芝町の中心駅として玄関口を担う",
+   "en": "Serves as the gateway to the former town center of Yokoshiba",
+   "quotes": [
+    "2006年（平成18年）の合併までは旧・横芝町の中心駅であったが、栗山川の対岸の旧・光町には駅がなく、横芝町との合併前からこの駅を玄関口としていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "開業当初は蒸気機関車の給水駅としての役割も担い、停車時間も長く設定されていた。2006年の合併までは旧・横芝町の中心駅であった。",
+   "en": "At the time of opening, the station also served as a water stop for steam locomotives, and long stop times were set. Until the 2006 merger, it was the central station of the former Yokoshiba Town.",
+   "quotes": [
+    "開業当初は蒸気機関車の給水駅としての役割も担い、停車時間も長く設定されていた。",
+    "2006年（平成18年）の合併までは旧・横芝町の中心駅であったが、栗山川の対岸の旧・光町には駅がなく、横芝町との合併前からこの駅を玄関口としていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "横芝駅",
+    111923621
+   ],
+   [
+    "横芝光町",
+    111862141
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横芝光町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E8%8A%9D%E5%85%89%E7%94%BA",
+    "revision": 111862141,
+    "revision_time": "2026-11-22T09:26:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E8%8A%9D%E5%85%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203260",
+    "chars": 799
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "千葉県横芝光町にある、JR東日本総武本線の駅である。駅前には大型バス乗降場やタクシープールなどを確保している。",
+     "quotes": [
+      "横芝駅は、千葉県山武郡横芝光町横芝にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+      "駅前には大型バス乗降場、タクシープール及びタクシー乗降場、身体障害者の乗降場を確保している。"
+     ]
+    }
+   }
+  ]
  }
 }

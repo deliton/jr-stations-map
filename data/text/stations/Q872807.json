@@ -2,7 +2,7 @@
  "station_id": "Q872807",
  "name_ja": "石鎚山駅",
  "town": "Q633945",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,89 @@
  "kana": {
   "name_ja": "石鎚山駅",
   "kana": "いしづちやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "石鎚山駅の周囲は田園地帯で、民家はそれほど多くない。駅は石鎚神社への最寄駅ということになるが、神社までのアクセスは整備されていない。",
+   "en": "Around Ishizuchiyama Station are rice-field areas, and there are not many houses. The station is the nearest station to the shrine, but access to the shrine is not maintained.",
+   "quotes": [
+    "駅の周囲は田園地帯で、民家はそれほど多くない。",
+    "石鎚神社への最寄駅ということになるが、神社までのアクセスは整備されていない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "石鎚山駅は愛媛県西条市にある四国旅客鉄道（JR四国）予讃線の駅である。駅の周囲は田園地帯である。",
+   "en": "Ishizuchiyama Station is a station on the Yosan Line of JR Shikoku in Saijo, Ehime Prefecture. The area around the station is rice-field country.",
+   "quotes": [
+    "石鎚山駅（いしづちやまえき）は、愛媛県西条市西田甲にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "駅の周囲は田園地帯で、民家はそれほど多くない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "定府",
+    "reading": null,
+    "term_en": "Daimyo exempt from alternate attendance",
+    "ja": "定府とは、参勤交代を行わない大名のことである。",
+    "en": "A daimyo exempt from alternate attendance is a feudal lord who did not follow the system of alternate attendance.",
+    "quotes": [
+     "松平家は参勤交代を行わない定府の大名であった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石鎚山駅",
+    110644969
+   ],
+   [
+    "西条市",
+    112225832
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西条市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9D%A1%E5%B8%82",
+    "revision": 112225832,
+    "revision_time": "2026-12-20T10:46:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 行政区域の変遷",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q633945",
+    "chars": 2897
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "国鉄分割民営化によりJR四国の駅となる",
+     "quotes": [
+      "1987年4月1日：国鉄分割民営化により、JR四国の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

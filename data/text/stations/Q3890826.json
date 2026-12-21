@@ -2,7 +2,7 @@
  "station_id": "Q3890826",
  "name_ja": "平倉駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,5 +155,89 @@
  "kana": {
   "name_ja": "平倉駅",
   "kana": "ひらくらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "平倉駅の周辺は、岩手軽便鉄道が遠野 - 仙人峠間を開通させた区間に位置する。当駅は1915年に開業し、その後国有化されて国鉄の駅となった。",
+   "en": "The area around Hirakura Station lies along the section that a local light railway company opened between Tōno and a mountain pass. The station opened in 1915, was later nationalized, and became a JNR station.",
+   "quotes": [
+    "当駅を含む区間は1914年（大正3年）4月18日に岩手軽便鉄道が遠野 - 仙人峠間で開通させた。",
+    "1915年（大正4年）11月23日に開業した。",
+    "1936年（昭和11年）8月1日に国有化され、国鉄の駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "平倉駅は岩手県遠野市上郷町平倉にある、東日本旅客鉄道（JR東日本）釜石線の駅である。2024年10月1日からえきねっとQチケのサービスを開始している。",
+   "en": "Hirakura Station is a station on the Kamaishi Line of JR East, in Kamigō Town, Tono City, Iwate Prefecture. Since October 1, 2024, it has offered an online ticket service.",
+   "quotes": [
+    "平倉駅（ひらくらえき）は、岩手県遠野市上郷町平倉にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "改軌",
+    "reading": null,
+    "term_en": "gauge change",
+    "ja": "改軌とは、軌間を国鉄標準の1,067ミリメートル軌間に変える工事である。",
+    "en": "Gauge change is work to change the track gauge to the JNR standard gauge of 1,067 millimeters.",
+    "quotes": [
+     "その後は国鉄標準の1,067ミリメートル軌間への改軌工事が進められた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "平倉駅",
+    108474579
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道による開通と国有化",
+     "quotes": [
+      "当駅を含む区間は1914年（大正3年）4月18日に岩手軽便鉄道が遠野 - 仙人峠間で開通させた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7040437",
  "name_ja": "西敦賀駅",
  "town": "Q847581",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,99 @@
  "kana": {
   "name_ja": "西敦賀駅",
   "kana": "にしつるがえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高台の上にある駅",
+   "en": "Station on a Raised Hill",
+   "quotes": [
+    "高台の上にあり、駅西側に住宅地がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "敦賀は北前船の寄港地として江戸時代を通して栄えた。西敦賀駅は1962年9月1日に国鉄小浜線の敦賀駅 - 粟野駅間に新設開業した。",
+   "en": "Tsuruga prospered throughout the Edo period as a port of call for the coastal trading ships that sailed the Sea of Japan. Nishi-Tsuruga Station opened on September 1, 1962, as a new station between Tsuruga Station and Awano Station on the JNR Obama Line.",
+   "quotes": [
+    "日本海側から大坂へ至る北前船の寄港地として、江戸時代を通して栄えた。",
+    "1962年（昭和37年）9月1日：日本国有鉄道（国鉄）小浜線の敦賀駅 - 粟野駅間に新設開業。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西敦賀駅は福井県敦賀市にあり、西日本旅客鉄道（JR西日本）小浜線の駅である。駅西側には住宅地があり、東側には衣掛山がある。",
+   "en": "Nishi-Tsuruga Station is in Tsuruga, Fukui Prefecture, and is a station on the Obama Line operated by JR West. There is a residential area on the west side of the station, and to the east is a mountain.",
+   "quotes": [
+    "西敦賀駅（にしつるがえき）は、福井県敦賀市山泉（やましみず）にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+    "高台の上にあり、駅西側に住宅地がある。",
+    "駅東側には衣掛山があり、この山の中を北陸本線のループ線が通る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は西日本旅客鉄道の略称である。",
+    "en": "JR West is the abbreviation of West Japan Railway Company.",
+    "quotes": [
+     "西日本旅客鉄道（JR西日本）小浜線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西敦賀駅",
+    108818752
+   ],
+   [
+    "敦賀市",
+    112198241
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "敦賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%95%A6%E8%B3%80%E5%B8%82",
+    "revision": 112198241,
+    "revision_time": "2026-12-18T08:33:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%95%A6%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q847581",
+    "chars": 4399
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "日本国有鉄道（国鉄）"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

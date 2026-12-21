@@ -2,7 +2,7 @@
  "station_id": "Q6371117",
  "name_ja": "刈和野駅",
  "town": "Q695920",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,115 @@
  "kana": {
   "name_ja": "刈和野駅",
   "kana": "かりわのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官設鉄道の駅として開業した歴史",
+   "en": "History as a Government Railway Station",
+   "quotes": [
+    "1904年（明治37年）8月21日：官設鉄道（国鉄）の駅として仙北郡刈和野町に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "刈和野駅は1904年に官設鉄道の駅として仙北郡刈和野町に開業した。その後、貨物や荷物の取り扱いを廃止し、1986年には駅員無配置駅となる。",
+   "en": "Kariwano Station opened in 1904 as a station of the government railway in Kariwano Town. Afterward, it stopped handling freight and parcels, and in 1986 it became an unstaffed station.",
+   "quotes": [
+    "1904年（明治37年）8月21日：官設鉄道（国鉄）の駅として仙北郡刈和野町に開業。",
+    "1985年（昭和60年）3月14日：荷物の扱いを廃止。",
+    "1986年（昭和61年）11月1日：駅員無配置駅となり、簡易委託化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "刈和野駅は秋田県大仙市刈和野にあり、JR東日本奥羽本線の駅である。下り線には狭軌との三線軌条によるホームがある。",
+   "en": "Kariwano Station is in Kariwano, Daisen, Akita Prefecture, and is a station on the Ōu Main Line operated by JR East. The down line has a platform with a three-rail track shared with narrow gauge.",
+   "quotes": [
+    "刈和野駅（かりわのえき）は、秋田県大仙市刈和野字愛宕下（あたごした）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "駅の構造上、狭軌との三線軌条になっている下り線にはホームがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "駅員無配置駅は、駅に駅員が配置されていない駅である。",
+    "en": "An unstaffed station is a station where no station staff are assigned.",
+    "quotes": [
+     "1986年（昭和61年）11月1日：駅員無配置駅となり、簡易委託化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1990,
+   "quote": "9月28日：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "刈和野駅",
+    111586245
+   ],
+   [
+    "大仙市",
+    112196873
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大仙市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%B8%82",
+    "revision": 112196873,
+    "revision_time": "2026-12-18T06:54:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E4%BB%99%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q695920",
+    "chars": 275
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "三線軌条",
+     "text": "狭軌との三線軌条は、線路が三本のレールで構成される方式である。",
+     "quotes": [
+      "駅の構造上、狭軌との三線軌条になっている下り線にはホームがある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託化",
+     "text": "簡易委託化は、駅の業務を外部に委託する形態に変わったことである。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：駅員無配置駅となり、簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

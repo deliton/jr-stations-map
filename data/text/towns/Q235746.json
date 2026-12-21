@@ -2,7 +2,7 @@
  "town_id": "Q235746",
  "name_ja": "気仙沼市",
  "name_en": "Kesennuma",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,7 +140,9 @@
    "quotes": [
     "慶長16年（1611年）にはセバスティアン・ビスカイノが当地を測量し、仙台藩領内最良の港湾とたたえた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1915年に大火が発生し、約1,100戸が焼失した。",
@@ -148,7 +150,9 @@
    "quotes": [
     "1915年（大正4年）3月30日 - 大火。約1,100戸が焼失。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1915年の大火と焼失戸数",
+   "title_en": "Great fire of 1915 and houses burned"
   },
   {
    "ja": "2011年に東北地方太平洋沖地震が発生し、気仙沼市赤岩で震度6弱を記録した。大津波と石油の引火による広域火災も発生した。",
@@ -157,9 +161,19 @@
     "2011年（平成23年）3月11日、マグニチュード9.0の東北地方太平洋沖地震が発生し、気仙沼市赤岩で震度6弱、本吉町および笹が陣で震度5強を記録した。",
     "大津波とそれによって流出した石油の引火による広域火災も発生し、被害は甚大なものとなった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2011年の地震と大津波・火災",
+   "title_en": "Earthquake, tsunami and fire of 2011"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1611年の測量と港湾の評価"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q871545",
  "name_ja": "逢妻駅",
  "town": "Q20044032",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,5 +158,88 @@
  "kana": {
   "name_ja": "逢妻駅",
   "kana": "あいづまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "刈谷市の要望で新設された請願駅",
+   "en": "Petition station newly built at Kariya City's request",
+   "quotes": [
+    "刈谷市が駅新設を要望した請願駅であり、建設費は全額負担した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "熊野町の地名は、同地において古くから熊野三尊仏を祀っていたことに由来する。1960年に刈谷市熊・高津波の各一部により、同市熊野町として成立した。",
+   "en": "Kumanochō's place name comes from the three Buddhist statues of Kumano that have long been enshrined there. In 1960, Kumanochō was established in Kariya City from parts of two of its areas.",
+   "quotes": [
+    "同地において古くから熊野三尊仏を祀っていたことに由来する。",
+    "1960年（昭和35年） - 刈谷市熊・高津波の各一部により、同市熊野町として成立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petition station",
+    "ja": "刈谷市が新設を要望し、建設費を全額負担した駅である。",
+    "en": "A station newly built at the request of Kariya City, which bore the full cost of construction.",
+    "quotes": [
+     "刈谷市が駅新設を要望した請願駅であり、建設費は全額負担した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "逢妻駅",
+    109457325
+   ],
+   [
+    "熊野町 (刈谷市)",
+    99930623
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野町 (刈谷市)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E7%94%BA_%28%E5%88%88%E8%B0%B7%E5%B8%82%29",
+    "revision": 99930623,
+    "revision_time": "2024-04-07T07:31:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E7%94%BA+%28%E5%88%88%E8%B0%B7%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q20044032",
+    "chars": 96
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "逢妻駅は、愛知県刈谷市熊野町にある東海旅客鉄道（JR東海）東海道本線の駅である。駅の周辺には亀城公園や刈谷市歴史博物館がある。",
+     "quotes": [
+      "愛知県刈谷市熊野町二丁目にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+      "亀城公園",
+      "刈谷市歴史博物館 - 2019年3月24日開館"
+     ]
+    }
+   }
+  ]
  }
 }

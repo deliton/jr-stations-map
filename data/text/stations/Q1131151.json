@@ -507,5 +507,94 @@
  "kana": {
   "name_ja": "彦根駅",
   "kana": "ひこねえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "彦根駅の周りは、彦根城の城下町が広がる西側の市街地の東端に位置する。位置は城下町のある彦根町（当時）の隣にある青波村古沢に建設された。",
+   "en": "The area around Hikone Station lies at the eastern edge of the western urban area, where the castle town around Hikone Castle spreads. The station was built in a village next to Hikone Town (as it was at the time), which was home to the castle town.",
+   "quotes": [
+    "彦根の市街地の東端に位置し、西側に彦根城を中心として市街地が広がる。",
+    "位置は城下町のある彦根町（当時）の隣にある青波村古沢に建設されたため、結果的に城下町の町割が大きく崩れることはなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "彦根駅は滋賀県彦根市にあり、JR西日本の東海道本線と近江鉄道の本線（彦根・多賀大社線）が乗り入れている。西口の駅舎はJRの所有ではなく彦根市の所有物となっている。",
+   "en": "Hikone Station is in Hikone City, Shiga Prefecture, where JR West's Tōkaidō Main Line and the main line of a private railway run. The west exit station building is not owned by JR but is owned by Hikone City.",
+   "quotes": [
+    "JR西日本の東海道本線、近江鉄道の本線（彦根・多賀大社線）が乗り入れている。",
+    "なお西口の駅舎はJRの所有ではなく彦根市の所有物となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "アーバンネットワークエリア",
+    "reading": null,
+    "term_en": "Urban Network Area",
+    "ja": "JR西日本の彦根駅はアーバンネットワークエリアに所属している。",
+    "en": "JR West's Hikone Station belongs to the Urban Network Area.",
+    "quotes": [
+     "JR西日本の駅はアーバンネットワークエリアに所属し"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "彦根駅",
+    110022136
+   ],
+   [
+    "彦根市",
+    112233572
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "彦根市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%A6%E6%A0%B9%E5%B8%82",
+    "revision": 112233572,
+    "revision_time": "2026-12-21T04:17:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BD%A6%E6%A0%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 有史以前",
+     "歴史 / 古代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代",
+     "歴史 / 近世 / 江戸時代"
+    ],
+    "qid": "Q386635",
+    "chars": 6128
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "琵琶湖線と彦根城下の歴史",
+     "quotes": [
+      "彦根市のメインストリートの1つとなった"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

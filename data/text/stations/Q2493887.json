@@ -2,7 +2,7 @@
  "station_id": "Q2493887",
  "name_ja": "検見川浜駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,88 @@
  "kana": {
   "name_ja": "検見川浜駅",
   "kana": "けみがわはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは元々埋め立て地で地名がなかった。近くに海浜ニュータウンがあり、開業前は「検見川ニュータウン駅」という仮称が付いていた。",
+   "en": "The area around the station was originally reclaimed land with no place name. Nearby is a new town, and before the station opened it had a provisional name ending in New Town Station.",
+   "quotes": [
+    "元々はこの一帯が埋め立て地で、地名がなく、近くに海浜ニュータウンがあることから、開業前の駅名には「検見川ニュータウン駅」という仮称が付いていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "検見川浜駅は千葉県千葉市美浜区にあり、東日本旅客鉄道（JR東日本）京葉線の駅である。駅番号はJE 15である。",
+   "en": "Kemigawahama Station is in Mihama Ward, Chiba, Chiba Prefecture, and is a station on the Keiyō Line operated by JR East. Its station number is JE 15.",
+   "quotes": [
+    "検見川浜駅（けみがわはまえき）は、千葉県千葉市美浜区真砂（まさご）四丁目にある、東日本旅客鉄道（JR東日本）京葉線の駅である。駅番号はJE 15。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "検見川浜駅",
+    111901273
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "埋め立て地と新都心の開発",
+     "quotes": [
+      "元々はこの一帯が埋め立て地で、地名がなく、近くに海浜ニュータウンがあることから、開業前の駅名には「検見川ニュータウン駅」という仮称が付いていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1988,
+     "quote": "1988年（昭和63年）5月26日：高架下にJR直営駅ビルのアルカード開業。"
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q865269",
  "name_ja": "赤塚駅",
  "town": "Q204249",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,105 @@
  "kana": {
   "name_ja": "赤塚駅",
   "kana": "あかつかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "茨城交通茨城線の起点駅",
+   "en": "Starting station of a private railway line",
+   "quotes": [
+    "かつては、茨城交通茨城線の起点駅であり、桂村（現・城里町）まで結ばれていたが、1971年（昭和46年）2月11日に廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅南側には日清製粉と昭和産業水戸工場へ続く専用線があった。大川駅からの穀物輸送列車は、1990年7月末に工場が閉鎖されたため廃止された。",
+   "en": "On the south side of the station there was a private siding leading to the Nisshin Flour Milling and Shōwa Sangyo Mito plants. Grain trains from Ōkawa Station were discontinued after the plant closed at the end of July 1990.",
+   "quotes": [
+    "かつて駅南側に広がっていた日清製粉、昭和産業水戸工場へ専用線が続いていた。",
+    "大川駅からホキ2200形を使用する穀物輸送列車が運行されていたが、1990年7月末に工場が閉鎖されたため廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "茨城県水戸市にあるJR東日本常磐線の駅である。昼間時間帯を除いて友部駅から乗り入れる水戸線の列車も停車する。",
+   "en": "It is a JR East Jōban Line station in Mito, Ibaraki Prefecture. Except during daytime hours, Mito Line trains running through from Tomobe Station also stop here.",
+   "quotes": [
+    "赤塚駅（あかつかえき）は、茨城県水戸市赤塚一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "昼間時間帯を除いて友部駅から乗り入れる水戸線の列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "列車連動型エスカレーター",
+    "reading": null,
+    "term_en": "train-linked escalator",
+    "ja": "列車連動型エスカレーターは、列車が発着に合わせて運転方向が変わるエスカレーターである。",
+    "en": "A train-linked escalator is an escalator whose direction changes in step with train arrivals and departures.",
+    "quotes": [
+     "列車が発着に合わせて運転方向が変わる列車連動型エスカレーターの供用開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "outsourced station",
+    "ja": "業務委託駅は、JR水戸鉄道サービスが駅業務を受託する駅である。",
+    "en": "An outsourced station is a station where station operations are entrusted to a railway service company.",
+    "quotes": [
+     "JR水戸鉄道サービスが駅業務を受託する業務委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "3月24日：新駅舎・駅前広場など全面供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤塚駅",
+    112151367
+   ],
+   [
+    "水戸市",
+    112126546
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "水戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E5%B8%82",
+    "revision": 112126546,
+    "revision_time": "2026-12-12T17:50:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B0%B4%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 古代から律令時代まで",
+     "歴史 / 年表 / 戦国時代から江戸時代まで",
+     "歴史 / 年表 / 明治から第二次世界大戦まで",
+     "歴史 / 年表 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷",
+     "歴史 / 発祥の事物"
+    ],
+    "qid": "Q204249",
+    "chars": 5565
+   }
+  ],
+  "dropped": []
  }
 }

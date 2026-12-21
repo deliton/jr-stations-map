@@ -2,7 +2,7 @@
  "station_id": "Q7071610",
  "name_ja": "直方駅",
  "town": "Q861296",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -421,5 +421,108 @@
  "kana": {
   "name_ja": "直方駅",
   "kana": "のおがたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "直方駅の周りは、江戸時代に長崎街道沿いの城下町として形成された地域である。明治時代以降は石炭の集積地として栄え、駅には操車場や機関区が置かれた。",
+   "en": "Nōgata Station's surroundings developed as a castle town along an old highway to Nagasaki during the Edo period. From the Meiji period on, the area prospered as a coal hub, and the station had a marshalling yard and a locomotive depot.",
+   "quotes": [
+    "筑前国に属し、長崎街道に沿って城下町が形成された。",
+    "筑豊で石炭が見つかり、明治時代から昭和30年代までは石炭産業で栄え、筑豊地方の石炭の集積地と問屋的な機能の役割を果たすようになった。",
+    "石炭産業の発展とともに石炭を輸送するため鉄道網が整備され、直方駅構内には操車場や機関区が置かれて多数の鉄道職員が勤務し、直方市は鉄道網の中枢としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "直方駅は福岡県直方市にあり、JR九州の筑豊本線と平成筑豊鉄道の伊田線が乗り入れる接続駅である。2011年4月29日に新たな駅舎の供用が始まり、駅に隣接して直方運輸センターがある。",
+   "en": "Nōgata Station is in Nōgata-shi, Fukuoka Prefecture. It is a junction station where JR Kyushu's Chikuhō Main Line and another line of a local private railway meet. A new station building opened for service on April 29, 2011, and a transport center is next to the station.",
+   "quotes": [
+    "JR九州の筑豊本線と、平成筑豊鉄道の伊田線が乗り入れ、接続駅となっている。",
+    "2011年（平成23年）4月29日：新たな駅舎の供用を開始し、旧駅舎の使用を前日限りで終了する。",
+    "駅に隣接して、電車・気動車の車両区である直方運輸センターおよび乗務員区である直方運輸センター、それらを統括する筑豊篠栗鉄道事業部がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ネオ・バロック様式",
+    "reading": null,
+    "term_en": "Neo-Baroque style",
+    "ja": "旧駅本屋は木造駅舎でネオ・バロック様式の駅舎としては供用停止時点で九州最古であった。",
+    "en": "The former station main building was a wooden structure, and as a Neo-Baroque station building, it was the oldest in Kyushu when service was suspended.",
+    "quotes": [
+     "木造駅舎でネオ・バロック様式の駅舎としては供用停止時点で九州最古であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ネーミングライツ",
+    "reading": null,
+    "term_en": "naming rights",
+    "ja": "平成筑豊鉄道の駅について、藤本興業が命名権（ネーミングライツ）を取得した。",
+    "en": "A company acquired the naming rights to a station on a local railway.",
+    "quotes": [
+     "平成筑豊鉄道の駅については、2009年4月1日に北九州市に本社を置く鉄道車両部品販売・グラフィック業者の藤本興業が命名権（ネーミングライツ）を取得し、藤本興業 studiocanada 直方駅と呼称されていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2011,
+   "quote": "2011年（平成23年）4月29日：新たな駅舎の供用を開始し、旧駅舎の使用を前日限りで終了する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "直方駅",
+    111761522
+   ],
+   [
+    "直方市",
+    112226172
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "直方市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%B4%E6%96%B9%E5%B8%82",
+    "revision": 112226172,
+    "revision_time": "2026-12-20T11:14:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%B4%E6%96%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 江戸時代",
+     "歴史 / 近現代",
+     "歴史 / 市域の変遷",
+     "歴史 / 歴代市長"
+    ],
+    "qid": "Q861296",
+    "chars": 1176
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石炭輸送の拠点駅として発展した歴史",
+     "quotes": [
+      "1899年（明治32年）から、筑豊地区の石炭輸送の拠点駅とするために拡張工事が行われて、筑豊炭田の各地からやってくる石炭車がここで行き先別に編成しなおされて送り出されるようになった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

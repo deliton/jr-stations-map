@@ -2,7 +2,7 @@
  "station_id": "Q2490286",
  "name_ja": "あいの里教育大駅",
  "town": "Q11256719",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -345,5 +345,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "札幌ニュータウンあいの里の開発",
+   "en": "Development of Sapporo New Town Ainosato",
+   "quotes": [
+    "1980年から、住宅・都市整備公団（現：都市再生機構）、北海道住宅供給公社などが主体のニュータウンである札幌ニュータウンあいの里として開発された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "当地では藍の栽培が始まり、その後は米の一大生産地となったが、1975年に大型団地計画の決定により水田は姿を消した。",
+   "en": "Indigo cultivation began in this area, and it later became a major rice-producing region, but in 1975, with the decision on a large housing estate plan, the paddy fields disappeared.",
+   "quotes": [
+    "篠路興産社を設立し、大豆、小豆、大根、ソバ、トウモロコシの他、藍の栽培を始める。",
+    "一帯は米の一大生産地となったが、1975年（昭和50年）に、大型団地計画の決定により水田は姿を消した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は北海道札幌市北区にある、JR北海道札沼線（学園都市線）の駅である。駅の北側には大小の店舗が集まり、南側では南あいの里ニュータウンの土地開発が行われている。",
+   "en": null,
+   "quotes": [
+    "あいの里教育大駅（あいのさときょういくだいえき）は、北海道札幌市北区あいの里1条5丁目にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
+    "線路北側地域が「札幌ニュータウンあいの里」として開発された地域で、東光ストアやコープさっぽろなど大小の店舗が集まっている。",
+    "線路南側地域はかつては篠路町拓北の一部であり当駅開業以降も原野が長らく続いていたが、現在は「南あいの里ニュータウン」として土地開発が行われており福祉施設や温泉等も立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "セキュリティータウン",
+    "reading": null,
+    "term_en": "Security town",
+    "ja": "要所に監視カメラが設置されており、巡回警備もされている町である。",
+    "en": "A town where surveillance cameras are installed at key points and patrols are also carried out.",
+    "quotes": [
+     "同地はセキュリティータウンであるため、要所に監視カメラが設置されており、巡回警備もされている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "あいの里教育大駅",
+    111578531
+   ],
+   [
+    "あいの里",
+    111695670
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "あいの里",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%81%AE%E9%87%8C",
+    "revision": 111695670,
+    "revision_time": "2026-11-08T16:22:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%82%E3%81%84%E3%81%AE%E9%87%8C&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11256719",
+    "chars": 856
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "This station is a station on the JR Hokkaido Sasshō Line (University City Line) in Kita Ward, Sapporo, Hokkaido. On the north side of the station, shops of all sizes gather, and on the south side, a new town is being developed on the land."
+   }
+  ]
+ }
 }

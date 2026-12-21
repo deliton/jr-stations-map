@@ -150,5 +150,93 @@
  "kana": {
   "name_ja": "高橋駅",
   "kana": "たかはしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "無人駅化と集中豪雨による運休の歴史",
+   "en": "History of Unmanned Conversion and Suspensions Due to Torrential Rain",
+   "quotes": [
+    "1972年（昭和47年）4月1日：荷物扱い廃止。無人駅となる。",
+    "1976年（昭和51年）8月4日：集中豪雨により駅構内が水没。電気系統が使用不能となり全線運休。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "高橋駅がある武雄市では、文禄・慶長の役後に陶磁器産業が発展した。明治以降は鉄道の開通によって交通が発達した。",
+   "en": null,
+   "quotes": [
+    "文禄・慶長の役後には朝鮮から渡来した陶工によって窯が開かれ、陶磁器産業が発展した。",
+    "明治以降は鉄道の開通によって交通が発達し、1915年には武雄温泉の楼門・新館が完成した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "高橋駅は佐賀県武雄市にあり、九州旅客鉄道（JR九州）佐世保線の駅である。",
+   "en": "Takahashi Station is in Takeo, Saga Prefecture, and is a station on the Sasebo Line of JR Kyushu.",
+   "quotes": [
+    "高橋駅（たかはしえき）は、佐賀県武雄市朝日町大字甘久にある、九州旅客鉄道（JR九州）佐世保線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "武雄鍋島家",
+    "reading": null,
+    "term_en": "Takeo Nabeshima family",
+    "ja": "武雄鍋島家は、後藤氏が鍋島姓を称して武雄領を治めた家である。",
+    "en": "The Takeo Nabeshima family was a family in which the Gotō clan took the surname Nabeshima and ruled the Takeo domain.",
+    "quotes": [
+     "後藤氏は鍋島忠茂の娘との婚姻を機に鍋島姓を称し、武雄鍋島家として引き続き武雄領を治めた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高橋駅",
+    110323092
+   ],
+   [
+    "武雄市",
+    112227763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "武雄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E9%9B%84%E5%B8%82",
+    "revision": 112227763,
+    "revision_time": "2026-12-20T13:38:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%AD%A6%E9%9B%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代・現代",
+     "歴史 / 歴代市長"
+    ],
+    "qid": "Q877220",
+    "chars": 918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Takahashi Station is in Takeo, where the ceramics industry developed after the Bunroku-Keichō campaigns. After 1868, the opening of railways developed transportation."
+   }
+  ]
  }
 }

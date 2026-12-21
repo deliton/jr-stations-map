@@ -2,7 +2,7 @@
  "station_id": "Q6862961",
  "name_ja": "南小谷駅",
  "town": "Q1204497",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -548,5 +548,98 @@
  "kana": {
   "name_ja": "南小谷駅",
   "kana": "みなみおたりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "JR東日本とJR西日本の境界駅としての歩み",
+   "en": "A Boundary Station Between JR East and JR West",
+   "quotes": [
+    "JR東日本が管轄する電化区間と、JR西日本が管轄する非電化区間との境界駅であり、在来線では唯一のJR東日本とJR西日本との境界駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは中世以来、信濃国と越後国を結ぶ千国街道の経由地である。江戸時代には千国街道の宿場町である千国宿に松本藩の千国番所が置かれ、警備や取締りが行われた。",
+   "en": "The area around the station has been a waypoint on the Chikuni Highway, which links Shinano and Echigo provinces, since medieval times. In the Edo period, the Chikuni checkpoint of the Matsumoto Domain was set up at the Chikuni post town on the highway, where security and control were carried out.",
+   "quotes": [
+    "中世 - 六条院領の荘園 (日本)千国荘が成立。信濃国と越後国を結ぶ千国街道の経由地となる。",
+    "江戸時代 - 千国街道の宿場町である千国宿に松本藩の千国番所が置かれ、警備や取締りが行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南小谷駅は長野県北安曇郡小谷村にある大糸線の駅である。大糸線は当駅で運行系統が分断されており、松本方面と糸魚川方面は乗り換えを要する。",
+   "en": "Minami-Otari Station is a station on the Ōito Line in Otari, Nagano Prefecture. The line is split at this station, so passengers traveling toward Matsumoto and toward Itoigawa must change trains.",
+   "quotes": [
+    "長野県北安曇郡小谷村大字千国乙にある、東日本旅客鉄道（JR東日本）・西日本旅客鉄道（JR西日本）大糸線の駅である。",
+    "大糸線は当駅で運行系統が分断されており、松本方面と糸魚川方面は乗り換えを要する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "境界駅",
+    "reading": null,
+    "term_en": "boundary station",
+    "ja": "JR東日本が管轄する電化区間と、JR西日本が管轄する非電化区間との境界駅である。",
+    "en": "A boundary station between the electrified section managed by JR East and the non-electrified section managed by JR West.",
+    "quotes": [
+     "JR東日本が管轄する電化区間と、JR西日本が管轄する非電化区間との境界駅であり、在来線では唯一のJR東日本とJR西日本との境界駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "分界標識",
+    "reading": null,
+    "term_en": "boundary marker",
+    "ja": "糸魚川方にある場内信号機付近にJR東日本・JR西日本両社の分界標識が立っている。",
+    "en": "A boundary marker of JR East and JR West stands near the home signal on the Itoigawa side.",
+    "quotes": [
+     "糸魚川方にある場内信号機付近にJR東日本・JR西日本両社の分界標識が立っている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南小谷駅",
+    110441689
+   ],
+   [
+    "小谷村",
+    112198751
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小谷村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E6%9D%91",
+    "revision": 112198751,
+    "revision_time": "2026-12-18T09:09:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E8%B0%B7%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204497",
+    "chars": 846
+   }
+  ],
+  "dropped": []
  }
 }

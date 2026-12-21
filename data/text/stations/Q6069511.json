@@ -2,7 +2,7 @@
  "station_id": "Q6069511",
  "name_ja": "伊里駅",
  "town": "Q863741",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -150,5 +150,98 @@
  "kana": {
   "name_ja": "伊里駅",
   "kana": "いりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄赤穂線の延伸と無人駅化の歩み",
+   "en": "JNR Akō Line extension and unstaffing history",
+   "quotes": [
+    "1958年（昭和33年）3月25日：国鉄赤穂線日生 - 伊部間延伸時に開設。",
+    "2019年（平成31年）4月1日：簡易委託解除、終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊里駅は、1958年の国鉄赤穂線日生－伊部間の延伸時に開設された駅である。駅の周りは伊里川沿いのわずかな平地に工場・物流センター・住宅が建つ場所である。",
+   "en": "Iri Station opened in 1958 when the JNR Akō Line was extended between Hinase and Imbe. The station stands on a narrow strip of flat land along a river, where a factory, a logistics center and houses are built.",
+   "quotes": [
+    "1958年（昭和33年）3月25日：国鉄赤穂線日生 - 伊部間延伸時に開設。",
+    "駅から少し西へ離れた所を伊里川が流れており、その対岸を岡山県道261号線が通る。川沿いのわずかな平地に工場・物流センター・住宅が建っているが、商店はない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "伊里駅は岡山県備前市穂浪にあり、西日本旅客鉄道赤穂線の駅である。2019年4月1日から終日無人駅となっている。",
+   "en": "Iri Station is in Bizen, Okayama Prefecture, and is a station on the JR West Akō Line. Since April 1, 2019, it has been an unstaffed station all day.",
+   "quotes": [
+    "伊里駅（いりえき）は、岡山県備前市穂浪にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。駅番号はJR-N14。",
+    "2019年（平成31年）4月1日：簡易委託解除、終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、2018年9月15日に伊里駅で利用が可能となったICカードである。",
+    "en": "ICOCA is an IC card that became usable at Iri Station on September 15, 2018.",
+    "quotes": [
+     "2018年（平成30年）9月15日：ICOCA対応IC専用機導入。ICOCAの利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊里駅",
+    111649201
+   ],
+   [
+    "備前市",
+    112224929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "備前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%B8%82",
+    "revision": 112224929,
+    "revision_time": "2026-12-20T09:33:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%82%99%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q863741",
+    "chars": 414
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託とは、駅の業務を外部に委託する形態である。",
+     "quotes": [
+      "2019年（平成31年）4月1日：簡易委託解除、終日無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

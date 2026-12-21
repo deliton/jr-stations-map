@@ -2,7 +2,7 @@
  "station_id": "Q253483",
  "name_ja": "東城駅",
  "town": "Q857234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,5 +216,78 @@
  "kana": {
   "name_ja": "東城駅",
   "kana": "とうじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東城町はたたら製鉄や木材の集積地として栄え、広島県北有数の商都であった。駅前道路のルートをめぐる騒動の影響で、東城駅の開業は予定より遅れて1930年11月末となった。",
+   "en": "Tōjō Town flourished as a hub for traditional iron smelting and timber, and was one of the leading trading cities in northern Hiroshima Prefecture. Because of a dispute over the route of the road in front of the station, the opening of Tōjō Station was delayed from its planned date and took place at the end of November 1930.",
+   "quotes": [
+    "たたら製鉄や木材の集積地として栄え、広島県北有数の商都であった東城町への鉄道敷設構想は1890年代に勃興している。",
+    "当初、東城駅開業は1930年（昭和5年）の夏を予定していた。ところが当時の市街地と駅を結ぶ道路（駅前道路）のルートをめぐって町議会が紛糾。",
+    "この影響で駅の建設工事も止まってしまい、予定より遅れて11月末の開業となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東城駅は広島県庄原市東城町にある、西日本旅客鉄道芸備線の駅である。駅前のバス停から発着するバスの方が鉄道より賑やかであり、広島方面へ向かう高速バスは1日6往復運行されている。",
+   "en": "Tōjō Station is a JR West station on the Geibi Line, located in Tōjō Town, Shōbara-shi, Hiroshima Prefecture. Buses departing from the bus stop in front of the station are busier than the trains, and highway buses bound for Hiroshima run six round trips a day.",
+   "quotes": [
+    "東城駅（とうじょうえき）は、広島県庄原市東城町川東にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "鉄道よりも駅前にあるバス停から発着するバスの発着の方が賑やかで、広島方面へ向かう高速バス（後述）は1日6往復（うち広島行き4往復・庄原行き2往復）運行されているほか、福山行き路線バスや、庄原市東城地区内を走る路線バスも運行されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東城駅",
+    112128584
+   ],
+   [
+    "庄原市",
+    112225163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%8E%9F%E5%B8%82",
+    "revision": 112225163,
+    "revision_time": "2026-12-20T09:53:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併前",
+     "歴史 / 合併後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q857234",
+    "chars": 382
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "町を二分した駅道事件と開業の遅れ",
+     "quotes": [
+      "議場での乱闘や町民の決起集会も起こり、「駅道事件」と呼ばれる町を二分する騒動に発展した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

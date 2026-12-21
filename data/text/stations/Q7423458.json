@@ -2,7 +2,7 @@
  "station_id": "Q7423458",
  "name_ja": "佐良山駅",
  "town": "Q841125",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,83 @@
  "kana": {
   "name_ja": "佐良山駅",
   "kana": "さらやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "佐良山駅は、岡山県津山市にあるJR西日本津山線の駅である。2019年3月に新駅舎の供用が開始された。",
+   "en": "Sarayama Station is a station on the JR West Tsuyama Line in Tsuyama, Okayama Prefecture. In March 2019, the new station building opened for use.",
+   "quotes": [
+    "佐良山駅（さらやまえき）は、岡山県津山市高尾にある、西日本旅客鉄道（JR西日本）津山線の駅である。",
+    "2019年（平成31年）3月：新駅舎の供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月：新駅舎の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐良山駅",
+    110617702
+   ],
+   [
+    "津山市",
+    112224893
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津山市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%B1%E5%B8%82",
+    "revision": 112224893,
+    "revision_time": "2026-12-20T09:31:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 - 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市町村合併",
+     "歴史 / 平成の合併"
+    ],
+    "qid": "Q841125",
+    "chars": 2610
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中国鉄道の国有化と佐良山駅の誕生",
+     "quotes": [
+      "1944年（昭和19年）6月1日：中国鉄道の鉄道部門が国有化され、国鉄津山線所属となる。同時に正式な駅に昇格し、佐良山駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、1941年に久米郡佐良山村が津山市へ編入された地域である。",
+     "quotes": [
+      "1941年（昭和16年）2月11日 - 苫田郡東苫田村、久米郡佐良山村を編入。"
+     ]
+    }
+   }
+  ]
  }
 }

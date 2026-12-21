@@ -2,7 +2,7 @@
  "station_id": "Q2783576",
  "name_ja": "市川大野駅",
  "town": "Q209785",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,61 @@
  "kana": {
   "name_ja": "市川大野駅",
   "kana": "いちかわおおのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市川大野駅",
+    111901307
+   ],
+   [
+    "市川市",
+    111847392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82",
+    "revision": 111847392,
+    "revision_time": "2026-11-21T07:33:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 下総国府",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 国府台周辺以外の地区",
+     "歴史 / 真間の手児奈伝説・江戸名所図会",
+     "歴史 / 年表",
+     "歴史 / 宿場",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q209785",
+    "chars": 4594
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "軍都と江戸川水運で発展した大野周辺の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q844663",
  "name_ja": "矢部駅",
  "town": "Q11584271",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,83 @@
  "kana": {
   "name_ja": "矢部駅",
   "kana": "やべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "相模工廠の通勤輸送から始まった駅",
+   "en": "A station born from commuter transport for a former army arsenal",
+   "quotes": [
+    "相模工廠への通勤輸送のために1950年（昭和25年）に開設された横浜線の相模仮乗降場"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの地域は、陸軍相模兵器製造所の開設をきっかけに大きく変貌した。",
+   "en": "The area around the station changed greatly after an army weapons factory opened nearby.",
+   "quotes": [
+    "当地域が大きく変貌するきっかけとなったのは、1938年（昭和13年）8月の陸軍相模兵器製造所（1940年より相模陸軍造兵廠）の開設である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "矢部駅は相模原市中央区にあり、JR東日本横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
+   "en": "Yabe Station is in Chūō Ward, Sagamihara, and is a station on the Yokohama Line of JR East. Trains running to and from Higashi-Kanagawa Station and trains running through Yokohama Station onto the Negishi Line stop here.",
+   "quotes": [
+    "矢部駅（やべえき）は、神奈川県相模原市中央区矢部三丁目にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
+    "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "相模工廠",
+    "reading": null,
+    "term_en": "Sagami Arsenal",
+    "ja": "相模陸軍造兵廠が1949年に米陸軍横浜技術廠相模工廠となった施設である。",
+    "en": "A former army arsenal that in 1949 became a US Army facility, the Sagami works of a Yokohama technical depot.",
+    "quotes": [
+     "敗戦後、相模陸軍造兵廠はその大部分が進駐軍に接収されて1949年（昭和24年）に米陸軍横浜技術廠相模工廠となり、占領終了後も在日米陸軍相模総合補給廠として引き続き利用された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "矢部駅",
+    111481898
+   ],
+   [
+    "矢部 (相模原市)",
+    109954799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "矢部 (相模原市)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E9%83%A8_%28%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%29",
+    "revision": 109954799,
+    "revision_time": "2026-06-16T11:43:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%A2%E9%83%A8+%28%E7%9B%B8%E6%A8%A1%E5%8E%9F%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11584271",
+    "chars": 927
+   }
+  ],
+  "dropped": []
  }
 }

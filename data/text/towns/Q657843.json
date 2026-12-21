@@ -2,7 +2,7 @@
  "town_id": "Q657843",
  "name_ja": "有田市",
  "name_en": "Arida",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,7 +90,9 @@
    "quotes": [
     "1169年（嘉応元年）-宮崎左衛門尉定範が宮崎城を築城。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "宮崎城の築城",
+   "title_en": "Construction of Miyazaki Castle"
   },
   {
    "ja": "1574年に伊藤孫右衛門が肥後八代からみかん苗を持ち帰った。これが有田みかんの始まりである。",
@@ -98,7 +100,9 @@
    "quotes": [
     "1574年（天正2年）-伊藤孫右衛門が肥後八代からみかん苗を持ち帰る。（有田みかんの始まり）"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "有田みかんの始まり",
+   "title_en": "Origins of Arita Mandarins"
   },
   {
    "ja": "1895年に山田原の上山英一郎らによって渦巻き型の蚊取り線香が作られた。",
@@ -106,7 +110,9 @@
    "quotes": [
     "1895年（明治28年）- 山田原の上山英一郎（大日本除虫菊（金鳥）の創始者）らによって渦巻き型の蚊取り線香が作られる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1945年7月28日に海草郡椒村の東亜燃料和歌山工場が約80機のB29に空襲された。",
@@ -114,9 +120,19 @@
    "quotes": [
     "1945年（昭和20年）7月28日-海草郡椒村（初島町）の東亜燃料和歌山工場が約80機のＢ29に空襲される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "東亜燃料和歌山工場への空襲",
+   "title_en": "Air Raid on Wakayama Oil Company Plant"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "渦巻き型蚊取り線香の誕生"
+  }
+ ]
 }

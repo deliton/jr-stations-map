@@ -945,7 +945,7 @@
    "reading": "めいえき",
    "term_en": "Nagoya Station short name",
    "ja": "名駅は名古屋駅の略称であり、名古屋市中村区と西区の町名となっている。",
-   "en": null,
+   "en": "Mei Station is an abbreviation of Nagoya Station, and it is a town name in Nakamura Ward, Nagoya and in another ward.",
    "quotes": [
     "名古屋駅の略称である名駅は、名古屋市中村区、西区の町名となっている。"
    ],
@@ -977,5 +977,114 @@
    "item": "Meieki is the short name of Nagoya Station and is also the name of towns in Nakamura Ward and other wards of Nagoya."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "名古屋駅",
+  "kana": "なごやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "笹島ステンションと呼ばれた駅の歴史",
+   "en": "The History of the Station's Former Nickname",
+   "quotes": [
+    "当時は『笹島ステンション』（『ステン所』の意）と広く呼ばれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "現在の駅より南方は、葦が茫々と繁る湿地帯であった。1937年に高架化工事が竣工し、駅は北へ200 mほど移転した。",
+   "en": "Minamikata, south of the current station, was a marshland where reeds grew thickly. In 1937, the elevated track works were completed, and the station was moved about 200 m north.",
+   "quotes": [
+    "現在の駅より200 mほど南方、当時の広井村笹島地内-で葦が茫々と繁る湿地帯であった。",
+    "1937年（昭和12年）には高架化工事が竣工し、駅は北へ200 mほど移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "名古屋駅は愛知県名古屋市中村区にあり、東海旅客鉄道などの駅である。駅ビルはJR東海が直営するJRセントラルタワーズおよびJRゲートタワーである。",
+   "en": "Nagoya Station is in Nakamura Ward, Nagoya, Aichi Prefecture. It is a station of JR Central and others. The station buildings are JR Central Towers and JR Gate Tower, operated directly by JR Central.",
+   "quotes": [
+    "名古屋駅（なごやえき）は、愛知県名古屋市中村区名駅にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・名古屋臨海高速鉄道・名古屋市交通局（名古屋市営地下鉄）の駅である。",
+    "駅ビルはJR東海が直営するJRセントラルタワーズおよびJRゲートタワーである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "笹島ステンション",
+    "reading": null,
+    "term_en": "Former nickname of Nagoya Station",
+    "ja": "開業当時の名古屋駅が広く呼ばれた名称で、『ステン所』の意である。",
+    "en": "The name widely used for Nagoya Station when it opened, meaning roughly \"Sten place.\"",
+    "quotes": [
+     "開業の翌年には名古屋駅と改称されるが、当時は『笹島ステンション』（『ステン所』の意）と広く呼ばれていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "JR名古屋駅",
+    "reading": null,
+    "term_en": "JR Nagoya Station",
+    "ja": "運営各社ごとの区分のため、便宜上呼び分けられる名称である。",
+    "en": "A name used for convenience to tell apart the parts of the station run by each operating company.",
+    "quotes": [
+     "運営各社ごとの区分のため、便宜上「JR名古屋駅」「あおなみ線名古屋駅」「地下鉄名古屋駅」（または「東山線名古屋駅」「桜通線名古屋駅」）と呼び分けられることが多い。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "名古屋駅",
+    112138730
+   ],
+   [
+    "名古屋市",
+    112200566
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名古屋市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82",
+    "revision": 112200566,
+    "revision_time": "2026-12-18T11:51:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q11751",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1999,
+     "quote": "1999年（平成11年）12月20日：JRセントラルタワーズ開業。4代目駅舎。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6964422",
  "name_ja": "七日町駅",
  "town": "Q237699",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,92 @@
  "kana": {
   "name_ja": "七日町駅",
   "kana": "なぬかまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "会津若松の市街地",
+   "en": "Aizu-Wakamatsu city center",
+   "quotes": [
+    "周辺は会津若松の市街地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、会津若松市の起源が1384年の黒川城築城に遡る土地である。",
+   "en": "The area around the station is land where the origins of Aizuwakamatsu go back to the construction of Kurokawa Castle in 1384.",
+   "quotes": [
+    "都市としての会津若松市の起源は、1384年（至徳元年）の、蘆名直盛による黒川城（若松城）築城に遡る。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "七日町駅は、福島県会津若松市七日町にあるJR東日本只見線の駅である。西若松駅から乗り入れる会津鉄道会津線の列車も停車する。",
+   "en": "Nanukamachi Station is on the Tadami Line operated by JR East in Nanukamachi, Aizuwakamatsu, Fukushima Prefecture. Trains of a local railway line running from Nishi-Wakamatsu Station also stop there.",
+   "quotes": [
+    "七日町駅（なぬかまちえき）は、福島県会津若松市七日町にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "西若松駅から乗り入れる会津鉄道会津線の列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "七日町通り",
+    "reading": null,
+    "term_en": "Nanukamachi Street",
+    "ja": "駅前にある「七日町通り」と称する道路で、幹線道路として機能する。",
+    "en": "A road in front of the station known as Nanukamachi Street, which serves as a main road.",
+    "quotes": [
+     "駅前には「七日町通り」と称する道路があり、幹線道路として機能するほか、沿道に立地する施設や建築物を活かした町おこしもなされている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）7月28日：現在の駅舎が竣工し、「駅Cafe.」が開業する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "七日町駅",
+    111316236
+   ],
+   [
+    "会津若松市",
+    112197187
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津若松市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82",
+    "revision": 112197187,
+    "revision_time": "2026-12-18T07:22:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 幕末から太平洋戦争まで",
+     "歴史 / 太平洋戦争後",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 住居表示後に消滅した町名",
+     "人物 / 著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q237699",
+    "chars": 3632
+   }
+  ],
+  "dropped": []
  }
 }

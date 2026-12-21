@@ -2,7 +2,7 @@
  "station_id": "Q7850358",
  "name_ja": "津谷駅",
  "town": "Q593586",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,73 @@
  "kana": {
   "name_ja": "津谷駅",
   "kana": "つやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "最上川とともにあった村の駅",
+   "en": "A village station on the river",
+   "quotes": [
+    "戸沢村は、最上川とともにあった村であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "津谷駅の周辺は、古くから庄内地方と最上地方を結ぶ水運の要であった。江戸時代には古口集落に新庄藩の船番所が置かれ、舟の往来の監視を行っていた。",
+   "en": "Around Tsuya Station, the area has long been a key point for water transport linking the Shōnai region and the Mogami region. In the Edo period, a boat checkpoint of the Shinjō domain was set up at the Furukuchi settlement, where it monitored boat traffic.",
+   "quotes": [
+    "古くから庄内地方と最上地方を結ぶ水運の要であったが、俳人松尾芭蕉が『板敷山』と称した、最上峡の厳しい地形にさえぎられ、道路の開削はできなかった。",
+    "江戸時代には、現在の村の中心である古口集落に新庄藩の船番所が置かれ、舟の往来の監視を行っていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "津谷駅は、山形県最上郡戸沢村にあるJR東日本陸羽西線の駅である。駅前には住宅が並ぶほか、周辺には小規模な集落が点在している。",
+   "en": "Tsuya Station is a JR East Rikuu West Line station in Tozawa, Yamagata Prefecture. Houses line the area in front of the station, and small settlements are scattered around it.",
+   "quotes": [
+    "津谷駅（つやえき）は、山形県最上郡戸沢村大字津谷にある、東日本旅客鉄道（JR東日本）陸羽西線の駅である。",
+    "駅前には住宅が並ぶほか、周辺には小規模な集落が点在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津谷駅",
+    111954944
+   ],
+   [
+    "戸沢村",
+    112197138
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "戸沢村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E6%B2%A2%E6%9D%91",
+    "revision": 112197138,
+    "revision_time": "2026-12-18T07:18:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%B8%E6%B2%A2%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q593586",
+    "chars": 703
+   }
+  ],
+  "dropped": []
  }
 }

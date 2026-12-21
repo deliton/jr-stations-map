@@ -2,7 +2,7 @@
  "station_id": "Q858295",
  "name_ja": "鳥取駅",
  "town": "Q200731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -305,5 +305,107 @@
  "kana": {
   "name_ja": "鳥取駅",
   "kana": "とっとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鳥取駅は1907年に官設鉄道の終着として鳥取仮停車場が開業した場所である。鳥取城の城下町が発展した鳥取市の中心に位置し、千代川を渡る鉄橋の開通により1908年に現在の場所で開業した。",
+   "en": "Tottori Station opened in 1907 as the terminus of the government railway, at the place where the temporary Tottori stop was established. It is located in the center of Tottori City, which developed as the castle town of Tottori Castle, and with the opening of a railway bridge over the Chiyokawa in 1908 it opened at its current location.",
+   "quotes": [
+    "1907年（明治40年）4月28日：官設鉄道が青谷駅から延伸した際の終着として、千代川左岸の気高郡海徳村（現在の鳥取市）古海に鳥取仮停車場開業。",
+    "1908年（明治41年）4月5日：千代川を渡る鉄橋の開通により、その対岸に鳥取駅が開業。客貨取扱を開始。鳥取仮停車場は同時に廃止。",
+    "1545年（天文14年） - 久松山に鳥取城が築かれる。以降、城下町の形成が進められる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鳥取駅は鳥取県鳥取市にあるJR西日本の駅で、山陰本線と因美線が乗り入れている。山陰地方の東の玄関として、特急列車をはじめ多くの列車の始発駅となっている。",
+   "en": "Tottori Station is a JR West station in Tottori City, Tottori Prefecture, where the San'in Main Line and the Inbi Line run. As the eastern gateway of the San'in region, it is the starting station for many trains, including limited express trains.",
+   "quotes": [
+    "鳥取駅（とっとりえき）は、鳥取県鳥取市東品治町にある、西日本旅客鉄道（JR西日本）山陰本線・因美線の駅である。",
+    "山陰地方の東の玄関であり、鳥取県の県庁所在地でもある鳥取市の代表駅であることから利用者数は山陰地方の駅では最多となっており、特急列車をはじめ、多くの列車の始発駅となっている。",
+    "山陰本線を所属線としており、当駅が起点となる因美線を加えた2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "因美線",
+    "reading": null,
+    "term_en": "Inbi Line",
+    "ja": "因美線は鳥取駅が起点となる路線である。",
+    "en": "The Inbi Line starts at Tottori Station.",
+    "quotes": [
+     "山陰本線を所属線としており、当駅が起点となる因美線を加えた2路線が乗り入れている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳥取駅",
+    111887198
+   ],
+   [
+    "鳥取市",
+    112204328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82",
+    "revision": 112204328,
+    "revision_time": "2026-12-18T17:52:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q200731",
+    "chars": 2561
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鳥取駅の周りの歴史",
+     "quotes": [
+      "鳥取駅（とっとりえき）は、鳥取県鳥取市東品治町にある、西日本旅客鉄道（JR西日本）山陰本線・因美線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "高架化",
+     "text": "高架化は駅の線路を高い位置に移す工事である。",
+     "quotes": [
+      "12月12日：駅高架化工事着工により、貨物取扱業務を湖山駅へ移管。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

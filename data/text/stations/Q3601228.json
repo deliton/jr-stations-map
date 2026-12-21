@@ -2,7 +2,7 @@
  "station_id": "Q3601228",
  "name_ja": "沼ノ端駅",
  "town": "Q390413",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -354,5 +354,86 @@
  "kana": {
   "name_ja": "沼ノ端駅",
   "kana": "ぬまのはたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "沼ノ端駅の歴史",
+   "en": "History of Numanohata Station",
+   "quotes": [
+    "1898年（明治31年）2月1日：北海道炭礦鉄道の駅として開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "沼ノ端駅は1898年に北海道炭礦鉄道の駅として開業した。1926年には北海道鉄道札幌線（後の千歳線）が開業し、駅の周辺は鉄道の要衝となった。",
+   "en": "Numanohata Station opened in 1898 as a station of a railway company, the Hokkaido Tanko Railway. In 1926, the Sapporo-bound line of another railway company (later the Chitose Line) opened, and the area around the station became an important railway junction.",
+   "quotes": [
+    "1898年（明治31年）2月1日：北海道炭礦鉄道の駅として開業。一般駅。",
+    "1926年（大正15年）8月21日：北海道鉄道札幌線（後の千歳線）開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "千歳線",
+    "reading": null,
+    "term_en": "Chitose Line",
+    "ja": "千歳線は室蘭本線の苫小牧駅まで列車が乗り入れる路線である。",
+    "en": "The Chitose Line is a line on which trains run through to Tomakomai Station on the Muroran Main Line.",
+    "quotes": [
+     "当駅は千歳線の起点であるが、千歳線の列車はすべて室蘭本線の苫小牧駅まで乗り入れている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "沼ノ端駅",
+    112179414
+   ],
+   [
+    "苫小牧市",
+    112214978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "苫小牧市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82",
+    "revision": 112214978,
+    "revision_time": "2026-12-19T14:14:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q390413",
+    "chars": 2739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "沼ノ端駅は北海道苫小牧市にあるJR北海道の駅である。室蘭本線と千歳線の2路線が乗り入れている。駅の北口と南口にはバス停留所があり、北口周辺には商業施設が集まっている。",
+     "quotes": [
+      "沼ノ端駅（ぬまのはたえき）は、北海道苫小牧市沼ノ端中央3丁目にある北海道旅客鉄道（JR北海道）の駅である。",
+      "室蘭本線を所属線としており、千歳線を加えた2路線が乗り入れている。"
+     ]
+    }
+   }
+  ]
  }
 }

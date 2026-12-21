@@ -2,7 +2,7 @@
  "station_id": "Q6379885",
  "name_ja": "川棚駅",
  "town": "Q784698",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -206,5 +206,82 @@
  "kana": {
   "name_ja": "川棚駅",
   "kana": "かわたなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "川棚町は一農漁村としての歴史を歩んでいるが、太平洋戦争中は川棚海軍工廠が建設され、一時的に人口が急増した。",
+   "en": "Kawatana has a history as a farming and fishing village, but during the Pacific War the Kawatana Naval Arsenal was built and the population temporarily surged.",
+   "quotes": [
+    "一農漁村としての歴史を歩んでいるが、太平洋戦争中は川棚海軍工廠が建設され、一時的に人口が急増した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "川棚駅は川棚町の中心部にあり、乗降客も多い。快速「シーサイドライナー」も停車する。2025年10月9日にはICカード「SUGOCA」を導入した。",
+   "en": "Kawatana Station is in the centre of Kawatana and has many passengers. The rapid Seaside Liner also stops here. On October 9, 2025, it introduced the SUGOCA IC card.",
+   "quotes": [
+    "川棚町の中心部にあり乗降客も多く、快速「シーサイドライナー」も停車する。",
+    "2025年（令和7年）10月9日：ICカード「SUGOCA」を導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1946,
+   "quote": "1946年（昭和21年）7月18日：駅舎を現在位置に改築移転。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川棚駅",
+    110340899
+   ],
+   [
+    "川棚町",
+    112227902
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川棚町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%A3%9A%E7%94%BA",
+    "revision": 112227902,
+    "revision_time": "2026-12-20T13:50:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E6%A3%9A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 中世",
+     "歴史 / 近現代 / 昭和",
+     "歴史 / 近現代 / 平成",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q784698",
+    "chars": 1681
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "川棚町の中心部にある駅の歴史",
+     "quotes": [
+      "川棚町の中心部である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

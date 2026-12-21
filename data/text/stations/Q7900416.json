@@ -2,7 +2,7 @@
  "station_id": "Q7900416",
  "name_ja": "嬉野温泉駅",
  "town": "Q634130",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,5 +124,106 @@
  "kana": {
   "name_ja": "嬉野温泉駅",
   "kana": "うれしのおんせんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "嬉野温泉駅は佐賀県嬉野市にある西九州新幹線の駅である。嬉野市唯一の鉄道駅であり、西九州新幹線の停車駅の中では唯一の新幹線単独駅である。隣接して道の駅うれしの まるくも整備される。",
+   "en": "Ureshino-Onsen Station is a station on the Nishi Kyushu Shinkansen in Ureshino, Saga Prefecture. It is the only railway station in Ureshino, and among the stops of the Nishi Kyushu Shinkansen it is the only standalone Shinkansen station. A roadside station is being built next to it.",
+   "quotes": [
+    "嬉野温泉駅（うれしのおんせんえき）は、佐賀県嬉野市嬉野町大字下宿にある、九州旅客鉄道（JR九州）西九州新幹線の駅。",
+    "嬉野市唯一の鉄道駅であり、また、西九州新幹線の停車駅の中では唯一の新幹線単独駅である。",
+    "隣接して道の駅うれしの まるくも整備される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "末（うれ）",
+    "reading": null,
+    "term_en": "End or tip",
+    "ja": "端・末端・先端部を意味する語である。",
+    "en": "A word meaning the end, tip or extremity.",
+    "quotes": [
+     "むしろ、地名「うれしの」は『万葉集』に多くの用例がある端・末端・先端部を意味する「末（うれ）」、意味を強める助詞「し」、塩田川の水源地帯にある「野」という意味から「末（うれ）し野」と呼ばれていたものが後に変化した地名とされる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "感潮河川",
+    "reading": null,
+    "term_en": "Tidal river",
+    "ja": "有明海の満潮時に水位が高くなるという特性を持つ河川である。",
+    "en": "A river whose water level rises at high tide in the nearby bay.",
+    "quotes": [
+     "市内塩田町の地名の由来が、有明海の満潮時に塩田川の水位が高くなるという感潮河川の特性によることが分かる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "嬉野温泉駅",
+    111532324
+   ],
+   [
+    "嬉野市",
+    112227782
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "嬉野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AC%89%E9%87%8E%E5%B8%82",
+    "revision": 112227782,
+    "revision_time": "2026-12-20T13:40:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AC%89%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 西嬉野村→嬉野町（初代・2代・3代）",
+     "歴史 / 近現代 / 塩田村→塩田町",
+     "歴史 / 近現代 / 嬉野市",
+     "歴史 / 主な事件・事故・災害"
+    ],
+    "qid": "Q634130",
+    "chars": 1336
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "地名「うれしの」の由来",
+     "quotes": [
+      "むしろ、地名「うれしの」は『万葉集』に多くの用例がある端・末端・先端部を意味する「末（うれ）」、意味を強める助詞「し」、塩田川の水源地帯にある「野」という意味から「末（うれ）し野」と呼ばれていたものが後に変化した地名とされる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "嬉野温泉駅の周りは、古代には温泉が知られた土地である。中世には「うれしの」の名前が見える地域である。",
+     "quotes": [
+      "また、東辺に温泉ありて、能く人の病を癒す。",
+      "鎌倉時代、元寇襲来の合戦勲章として「宇礼志野（うれしの）」氏の名前が見え、これが地名「うれしの」の初現とされる。"
+     ]
+    }
+   }
+  ]
  }
 }

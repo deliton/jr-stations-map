@@ -2,7 +2,7 @@
  "town_id": "Q825166",
  "name_ja": "出雲市",
  "name_en": "Izumo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,7 +146,9 @@
    "quotes": [
     "6世紀後半には今市大念寺古墳や上塩冶築山古墳など、県内でも最大規模の古墳が多く造られた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "弥生時代以降は荒神谷遺跡などの遺跡があり、大型の四隅突出型墳丘墓を造る大きな勢力が存在した。",
@@ -154,7 +156,9 @@
    "quotes": [
     "特に弥生時代以降は荒神谷遺跡といった遺跡や、西谷墳墓群などの大型の四隅突出型墳丘墓を造る大きな勢力が存在した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "弥生時代以降の遺跡と勢力",
+   "title_en": "Sites and powers after the Yayoi period"
   },
   {
    "ja": "近世後期以降、出雲平野では雲州木綿の生産が盛んになった。",
@@ -162,7 +166,9 @@
    "quotes": [
     "近世後期以降、出雲平野は「雲州木綿」の生産が盛んになり、旧平田市はその集散地として栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "近世後期の雲州木綿",
+   "title_en": "Late Edo-period cotton of a former province"
   },
   {
    "ja": "1917年から1964年にかけて、出雲製織などの工場がつくられ、繊維工業の町となった。",
@@ -170,9 +176,24 @@
    "quotes": [
     "大正時代から昭和30年代（1917年–1964年）にかけては、出雲製織（のち大和紡績）、郡是製糸、鐘淵紡績などの工場がつくられ、繊維工業の町となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "古墳時代の大古墳"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "繊維工業の町への変化"
+  }
+ ]
 }

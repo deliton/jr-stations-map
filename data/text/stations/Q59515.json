@@ -2,7 +2,7 @@
  "station_id": "Q59515",
  "name_ja": "岸辺駅",
  "town": "Q653510",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -347,5 +347,105 @@
  "kana": {
   "name_ja": "岸辺駅",
   "kana": "きしべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "ビールと操車場の町",
+   "en": null,
+   "quotes": [
+    "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "岸辺駅の周辺は、1923年に吹田操車場が操業を開始し、「ビールと操車場の町」と呼ばれた地域である。",
+   "en": "The area around Kishibe Station is known as the town of beer and marshalling yards, where Suita Marshalling Yard began operations in 1923.",
+   "quotes": [
+    "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岸辺駅は大阪府吹田市にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。「JR京都線」の愛称区間に含まれている。",
+   "en": "Kishibe Station is a station on the Tōkaidō Main Line of JR West (West Japan Railway Company) in Suita, Osaka Prefecture. It is included in the section nicknamed JR Kyoto Line.",
+   "quotes": [
+    "岸辺駅（きしべえき）は、大阪府吹田市岸部南一丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅。駅番号はJR-A43。「JR京都線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仙洞御料",
+    "reading": null,
+    "term_en": "Retired emperor's estate",
+    "ja": "仙洞御料は、上皇の領地である。",
+    "en": "A retired emperor's estate is the territory belonging to a retired emperor.",
+    "quotes": [
+     "宝永3年（1706年）：摂津国島下郡（しましもこおり）吹田村の一部が江戸幕府直轄地の天領（旗本領）から「仙洞御料」（上皇の領地）になる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岸辺駅",
+    106914853
+   ],
+   [
+    "吹田市",
+    112203728
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吹田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E7%94%B0%E5%B8%82",
+    "revision": 112203728,
+    "revision_time": "2026-12-18T16:36:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%B9%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 有史以前",
+     "歴史 / 近世以前",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q653510",
+    "chars": 4199
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は、当時の日本国有鉄道の略称である。",
+     "quotes": [
+      "駅名は「岸辺」であるが地名は「岸部」である。これは当時の日本国有鉄道（国鉄）が駅名に簡便で間違いにくい表記を採用したためである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Beer and Marshalling Yard Town"
+   }
+  ]
  }
 }

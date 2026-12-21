@@ -2,7 +2,7 @@
  "station_id": "Q11457762",
  "name_ja": "寺家駅",
  "town": "Q653372",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,106 @@
  "kana": {
   "name_ja": "寺家駅",
   "kana": "じけえき"
- }
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "寺家駅の周辺は溜池を利用した稲作が発達し、農地には水田が多い地域である。",
+   "en": "The area around Jike Station is known for rice farming using reservoirs, and most of its farmland is rice paddies.",
+   "quotes": [
+    "盆地内に大河川はないが溜池を利用した稲作が発達し農地としては水田が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "寺家駅は広島県東広島市にあるJR西日本山陽本線の駅である。海田市駅が統括する無人駅で、2025年4月1日からインターホンによる遠隔管理駅となっている。",
+   "en": "Jike Station is an unstaffed station on the San’yō Main Line operated by JR West, in Higashihiroshima City, Hiroshima Prefecture. Kaitaichi Station manages it, and since April 1, 2025, it has been a remotely managed station using an intercom.",
+   "quotes": [
+    "寺家駅（じけえき）は、広島県東広島市寺家駅前にある西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "海田市駅が統括する無人駅。",
+    "4月1日：インターホンによる遠隔管理駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "電報略号",
+    "reading": null,
+    "term_en": "telegraph code",
+    "ja": "寺家駅の電報略号は「チケ」であり、「シケ」が重安駅と上下駅で使われているためである。",
+    "en": "Jike Station's telegraph code is 'chi-ke', because 'shi-ke' is used by Shigeyasu Station and Jōge Station.",
+    "quotes": [
+     "電報略号は、「シケ」が重安駅と上下駅で使われているため、「チケ」である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "東西条",
+    "reading": "とうさいじょう",
+    "term_en": "Tōsaijō",
+    "ja": "東條郷と西條郷が一括された呼称で、旧東広島地域に福富・熊野・広・三津までを含む。",
+    "en": "A combined name for two former districts, covering several former towns and villages in the former Higashi-Hiroshima area.",
+    "quotes": [
+     "東條郷と西條郷はやがて東西条（とうさいじょう）の名前に一括され、東西条は旧東広島地域に福富・熊野・広・三津までを含めた呼称となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "寺家駅",
+    110924153
+   ],
+   [
+    "東広島市",
+    112225181
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112225181,
+    "revision_time": "2026-12-20T09:55:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 前史 / 旧石器時代・縄文時代",
+     "歴史 / 前史 / 弥生時代 - 古墳時代",
+     "歴史 / 前史 / 奈良時代",
+     "歴史 / 前史 / 平安時代 - 鎌倉時代",
+     "歴史 / 前史 / 室町時代 - 江戸時代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q653372",
+    "chars": 2613
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "地元の要望で実現した新駅",
+     "quotes": [
+      "1987年（昭和62年）に発足した「寺家駅建設促進期成同盟会」等地元4団体によって、長年に渡り新駅開設が要望されて来た。",
+      "2017年（平成29年）3月4日：山陽本線西条駅 - 八本松駅間に新設。普通列車のみ停車。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

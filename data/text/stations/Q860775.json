@@ -2,7 +2,7 @@
  "station_id": "Q860775",
  "name_ja": "徳島駅",
  "town": "Q207309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -366,5 +366,94 @@
  "kana": {
   "name_ja": "徳島駅",
   "kana": "とくしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "徳島駅前の繁華街と駅ビル",
+   "en": "Downtown and Station Building at Tokushima Station",
+   "quotes": [
+    "駅周辺は県下最大の繁華街となっており、商業施設が多く、各種大型商業施設などや、オフィスビルが建ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "徳島駅は1899年に徳島鉄道の駅として開業した。徳島市の中心駅であり、駅周辺は県下最大の繁華街となっている。",
+   "en": "Tokushima Station opened in 1899 as a station of a former local railway company. It is the central station of Tokushima City, and the area around the station is the largest downtown area in the prefecture.",
+   "quotes": [
+    "1899年（明治32年）2月16日：徳島鉄道の駅として開業する。",
+    "徳島県の県庁所在地でもある徳島市の中心駅であり、四国旅客鉄道（JR四国）徳島企画部、徳島運転所、徳島保線区が置かれている。",
+    "駅周辺は県下最大の繁華街となっており、商業施設が多く、各種大型商業施設などや、オフィスビルが建ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "徳島県徳島市にある四国旅客鉄道（JR四国）の駅である。高徳線、徳島線、牟岐線、鳴門線の各列車が発着している。",
+   "en": "It is a station of JR Shikoku in Tokushima City, Tokushima Prefecture. Trains on the Kōtoku Line, Tokushima Line, Mugi Line and Naruto Line arrive and depart here.",
+   "quotes": [
+    "徳島県徳島市寺島本町西一丁目にある、四国旅客鉄道（JR四国）の駅である。",
+    "高徳線、徳島線、牟岐線、鳴門線の各列車が当駅から発着している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "徳島大空襲",
+    "reading": null,
+    "term_en": "Tokushima air raid",
+    "ja": "1945年7月4日の未明に徳島市が受けた空襲で、駅舎も焼失した。",
+    "en": "The air raid on Tokushima City in the early hours of July 4, 1945, which also destroyed the station building.",
+    "quotes": [
+     "1945年（昭和20年）7月4日：未明の徳島大空襲により駅舎を焼失する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1992,
+   "quote": "1992年（平成4年）9月15日：4代目となる現駅舎が完成する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "徳島駅",
+    112100691
+   ],
+   [
+    "徳島市",
+    112225528
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "徳島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%B8%82",
+    "revision": 112225528,
+    "revision_time": "2026-12-20T10:24:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%B3%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後（昭和戦後）",
+     "歴史 / 平成",
+     "歴史 / 令和以後"
+    ],
+    "qid": "Q207309",
+    "chars": 6042
+   }
+  ],
+  "dropped": []
  }
 }

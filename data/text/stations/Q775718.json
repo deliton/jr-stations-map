@@ -2,7 +2,7 @@
  "station_id": "Q775718",
  "name_ja": "中部天竜駅",
  "town": "Q185125",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,110 @@
  "kana": {
   "name_ja": "中部天竜駅",
   "kana": "ちゅうぶてんりゅうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "中部天竜駅は、1934年に三信鉄道線の終点佐久間駅として開設された。旅客・貨物を共に扱う一般駅であった。",
+   "en": "Chūbu-Tenryū Station opened in 1934 as the terminus Sakuma Station of a former railway line. It was a general station handling both passengers and freight.",
+   "quotes": [
+    "1934年（昭和9年）11月11日：三信鉄道線が三信三輪駅（現・東栄駅）から延伸した際の終点佐久間駅（さくまえき、初代）として開設。旅客・貨物を共に扱う一般駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "中部天竜駅は、飯田線の要所となる駅であり、同線の静岡県内にある駅では唯一の有人駅である。特急「伊那路」、快速列車も停車する。",
+   "en": "Chūbu-Tenryū Station is a key station on the Iida Line and the only staffed station on the line within Shizuoka Prefecture. A limited express train stops here, as do rapid trains.",
+   "quotes": [
+    "飯田線の要所となる駅であり、同線の静岡県内にある駅では唯一の有人駅である。",
+    "普通列車は朝を中心に当駅始発の列車が数多く設定されており、特急「伊那路」、快速列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "中部（なかっぺ）",
+    "reading": null,
+    "term_en": "Nakappe",
+    "ja": "天竜川を挟んだ対岸の地名である。",
+    "en": "The name of a place on the opposite bank of the Tenryūgawa river.",
+    "quotes": [
+     "駅名は、天竜川を挟んだ対岸の地名、中部（なかっぺ）に由来する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "佐久間レールパーク",
+    "reading": null,
+    "term_en": "",
+    "ja": "駅構内に鉄道車両を展示していた施設である。",
+    "en": "A facility at the station that displayed railway vehicles.",
+    "quotes": [
+     "かつては駅構内に鉄道車両を展示する「佐久間レールパーク」が併設されていたが、2009年に閉園した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中部天竜駅",
+    110651571
+   ],
+   [
+    "浜松市",
+    112200317
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜松市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E6%9D%BE%E5%B8%82",
+    "revision": 112200317,
+    "revision_time": "2026-12-18T11:28:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 / 鎌倉時代から室町時代まで",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近代 / 昭和時代（戦前）",
+     "歴史 / 現代 / 昭和時代（戦後）",
+     "歴史 / 現代 / 平成時代",
+     "歴史 / 現代 / 令和時代",
+     "歴史 / 市町村合併への経緯",
+     "歴史 / 市町村合併への経緯 / 旧浜松市",
+     "歴史 / 市町村合併への経緯 / 三ケ日町・三ヶ日町",
+     "歴史 / 市町村合併への経緯 / 地域型JPドメイン名"
+    ],
+    "qid": "Q185125",
+    "chars": 6305
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三信鉄道線の延伸と国有化",
+     "quotes": [
+      "三信鉄道線が飯田線の一部として国有化され、運輸通信省（後の日本国有鉄道）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
  }
 }

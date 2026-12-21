@@ -2,7 +2,7 @@
  "station_id": "Q5357994",
  "name_ja": "延岡駅",
  "town": "Q653389",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -432,5 +432,98 @@
  "kana": {
   "name_ja": "延岡駅",
   "kana": "のべおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "延岡駅の周りは、城下町延岡と五ヶ瀬川を挟んで北側の対岸にある岡富村に当駅ができたことで始まった地域である。この地は元々今山八幡宮（大師）の門前町として栄えてきた。",
+   "en": "The area around Nobeoka Station began when the station opened in a village on the north bank of the river, across from the castle town of Nobeoka. The area first grew as the approach town of a shrine in Imayama.",
+   "quotes": [
+    "城下町延岡と五ヶ瀬川を挟んで北側の対岸にある岡富村にできた当駅は開業以来、延岡の玄関口として機能し、駅出口のある西側は延岡市街に連絡するのみならず、現在では中心街の北部を構成する。",
+    "この地は元々今山八幡宮（大師）の門前町として栄えてきた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "延岡駅は宮崎県延岡市幸町にあるJR九州・JR貨物の日豊本線の駅である。2017年8月5日に運用が開始された新駅舎を使用している。",
+   "en": "Nobeoka Station is a station on the Nippō Main Line, operated by JR Kyushu and JR Freight, in a town in Nobeoka, Miyazaki Prefecture. The station uses a new station building that began operating on August 5, 2017.",
+   "quotes": [
+    "延岡駅（のべおかえき）は、宮崎県延岡市幸町三丁目にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）日豊本線の駅である。",
+    "2017年（平成29年）\n8月5日：新駅舎運用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "延岡駅",
+    111018595
+   ],
+   [
+    "延岡市",
+    112236363
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "延岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%B2%A1%E5%B8%82",
+    "revision": 112236363,
+    "revision_time": "2026-12-21T08:54:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%B6%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 平成の大合併に伴う住所表記の変更",
+     "歴史 / 市内の主な事件・事故・災害等"
+    ],
+    "qid": "Q653389",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "城下町の対岸に広がる川北地区の歴史",
+     "quotes": [
+      "城下町延岡と五ヶ瀬川を挟んで北側の対岸にある岡富村にできた当駅は開業以来、延岡の玄関口として機能し、駅出口のある西側は延岡市街に連絡するのみならず、現在では中心街の北部を構成する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "レーヨン",
+     "text": "延岡では旭化成の旧レーヨン工場を指し、地元では単に「レーヨン」で通じるほどである。",
+     "quotes": [
+      "その周辺はアーケード商店街となっているもののこちらも衰退傾向にある。このレーヨンとベンベルグの両工場に挟まれるように市街が存在しており、それぞれ北・南端のランドマークにもなっており、現在でも地元では単に「レーヨン」で通じるほどである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2017,
+     "quote": "2017年（平成29年）"
+    }
+   }
+  ]
  }
 }

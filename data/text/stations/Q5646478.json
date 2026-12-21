@@ -2,7 +2,7 @@
  "station_id": "Q5646478",
  "name_ja": "羽村駅",
  "town": "Q270465",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,76 @@
  "kana": {
   "name_ja": "羽村駅",
   "kana": "はむらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "青梅鉄道の開業と羽村駅の歩み",
+   "en": "Opening of the Former Local Railway and Hamura Station's History",
+   "quotes": [
+    "1894年（明治27年）11月19日：青梅鉄道（後の青梅電気鉄道）立川 - 青梅間開通と同時に開業。旅客および貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "近世の羽村市域は、玉川上水の羽村取水口が置かれ水元の村となった地域であり、羽村堰陣屋が設置された。",
+   "en": "In the early modern period, the area of present-day Hamura City was home to the Hamura intake of the Tamagawa canal and became a village at the water source, where the Hamura Weir Jinya office was set up.",
+   "quotes": [
+    "武蔵野台地では永安2年（1653年）には玉川上水が開削され本格な新田開発が行われるが、羽村取水口が設置され水元の村となった市域には羽村堰陣屋が設置され、江戸表からの出役人が交代で勤務し、地元百姓も水番人を務め水質などを管理した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "羽村駅は東京都羽村市にあるJR東日本青梅線の駅である。東口には路線バスやタクシーが発着する。",
+   "en": "Hamura Station is a station on the JR East Ōme Line in Hamura City, Tokyo. On the east exit, route buses and taxis arrive and depart.",
+   "quotes": [
+    "東京都羽村市羽東一丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "東口には路線バスやタクシーが発着し、西友やビジネスホテルなどの商業施設が多く、また、クルクル回るモニュメント（東口の写真左側）も特徴となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）11月3日：西口新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽村駅",
+    111898538
+   ],
+   [
+    "羽村市",
+    111799533
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "羽村市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E6%9D%91%E5%B8%82",
+    "revision": 111799533,
+    "revision_time": "2026-11-17T03:42:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%BD%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q270465",
+    "chars": 742
+   }
+  ],
+  "dropped": []
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q385423",
  "name_ja": "二戸駅",
  "town": "Q695907",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,115 @@
  "kana": {
   "name_ja": "二戸駅",
   "kana": "にのへえき"
+ },
+ "story": {
+  "title": {
+   "ja": "福岡駅の開業と二戸駅への改称",
+   "en": "Opening of Fukuoka Station and Renaming to Ninohe Station",
+   "quotes": [
+    "1891年（明治24年）12月20日：日本鉄道の福岡駅（ふくおかえき）として開業。",
+    "2月1日：二戸駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "この地は一般に福岡町と呼ばれ、現在の二戸市中心部は二戸郡福岡町であった。室町時代以降江戸時代の終わりまで南部氏の統治下に置かれ、冷涼な環境と酷政により飢饉がたびたび発生した。",
+   "en": null,
+   "quotes": [
+    "一般にはこの地は福岡町と呼ばれており、現在の二戸市中心部は、二戸郡福岡町であった（二戸という市名は郡名より採用されたものである）。",
+    "室町時代以降江戸時代の終わりまで、この地は南部氏の統治下に置かれ、冷涼な環境と酷政により飢饉がたびたび発生した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "二戸駅は岩手県二戸市にある、JR東日本とIGRいわて銀河鉄道の駅である。JR東日本の東北新幹線と、いわて銀河鉄道線が乗り入れ、接続駅となっている。",
+   "en": "Ninohe Station is a station in Ninohe, Iwate Prefecture, served by JR East and the IGR Iwate Ginga Railway. Services of the Tōhoku Shinkansen and the IGR Iwate Ginga Railway Line run into the station, making it a connecting station.",
+   "quotes": [
+    "二戸駅（にのへえき）は、岩手県二戸市石切所（いしきりどころ）にある、東日本旅客鉄道（JR東日本）・IGRいわて銀河鉄道の駅である。",
+    "JR東日本の東北新幹線と、東北新幹線延伸に伴い並行在来線であった東北本線を経営移管したIGRいわて銀河鉄道のいわて銀河鉄道線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "四門九戸",
+    "reading": "しもんくのへ",
+    "term_en": "Four Gates and Nine Households system",
+    "ja": "四門九戸の制とは、糠部郡を東西南北の四つの門と一から九までの「戸」に分けるものである。",
+    "en": "The Four Gates and Nine Households system divided the Nukabu area into four gates (east, west, south and north) and nine numbered units called 'households'.",
+    "quotes": [
+     "四門九戸の制とは、糠部郡を東西南北の四つの門と、一から九までの「戸」（あるいは部）に分けるものであり、糠部郡内の主な地域を一戸から九戸に分画して余った四方の辺地を東門、西門、南門、北門と呼んだと思われる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "爾薩体",
+    "reading": null,
+    "term_en": "Emishi tribal group",
+    "ja": "爾薩体は古代にこの近辺に居住していたエミシの部族集団と呼ばれた。",
+    "en": "In ancient times, the people living near this area were known as an Emishi tribal group.",
+    "quotes": [
+     "古代には、この近辺に爾薩体と呼ばれるエミシの部族集団が居住していたが、811年（弘仁2年）に征夷将軍だった文屋綿麻呂が爾薩体と共に弊伊を征服したと『日本後紀』に記述されている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "10月5日：在来線の改築駅舎が完成し、東西自由通路が供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二戸駅",
+    111942609
+   ],
+   [
+    "二戸市",
+    112191670
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "二戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E6%88%B8%E5%B8%82",
+    "revision": 112191670,
+    "revision_time": "2026-12-17T20:15:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%8C%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q695907",
+    "chars": 1473
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "福岡町",
+     "en": "Fukuoka Town"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "This area is generally called Fukuoka Town, and the central area of present-day Ninohe was Fukuoka Town. From the Muromachi period until the end of the Edo period, it was placed under the rule of the Minabe clan, and a cool climate and harsh rule caused famines to occur frequently."
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6958683",
  "name_ja": "長門本山駅",
  "town": "Q861239",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,92 @@
  "kana": {
   "name_ja": "長門本山駅",
   "kana": "ながともとやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宇部電気鉄道の路線として開業した駅",
+   "en": "Station opened as a line of the Ube Electric Railway",
+   "quotes": [
+    "1937年（昭和12年）1月21日：宇部電気鉄道の路線として現在の本山支線に当たる区間の開業時に、本山駅（もとやまえき）として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある山陽小野田市南端部は周防灘沿いに位置し、2005年に小野田市と山陽町が合併して山陽小野田市となる。",
+   "en": null,
+   "quotes": [
+    "山陽小野田市南端部の周防灘沿いに位置する。",
+    "2005年（平成17年）3月22日 - 小野田市と山陽町が合併して、山陽小野田市となる。同時に厚狭郡が消滅する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "山陽小野田市にある西日本旅客鉄道小野田線支線の終着駅である。駅前を山口県道354号が通り、駅周辺は住宅地となっている。",
+   "en": null,
+   "quotes": [
+    "長門本山駅（ながともとやまえき）は、山口県山陽小野田市大字小野田字三の奈良原にある、西日本旅客鉄道（JR西日本）小野田線支線（通称：本山支線）の駅。同支線の終着駅である。",
+    "駅前を山口県道354号妻崎開作小野田線が通っている。駅周辺は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長門本山駅",
+    110578806
+   ],
+   [
+    "山陽小野田市",
+    112225326
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山陽小野田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82",
+    "revision": 112225326,
+    "revision_time": "2026-12-20T10:07:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861239",
+    "chars": 819
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "山陽小野田市",
+     "en": "Sanʼyō-Onoda City"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The southern edge of Sanʼyō-Onoda City, where the station is located, lies along Suō-nada, and in 2005 Onoda City and Sanyō Town merged to form Sanʼyō-Onoda City."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "The station is the terminus of the branch of the Onoda Line, operated by JR West, in Sanʼyō-Onoda City. Yamaguchi Prefectural Route 354 runs in front of the station, and the area around the station is residential."
+   }
+  ]
  }
 }
