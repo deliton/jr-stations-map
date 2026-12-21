@@ -33,8 +33,8 @@ class Kind:
     budget: int
 
 
-STATION = Kind(4, re.compile(f"{DRAWINGS}|{NOTICES}|{VEHICLES}|{OTHER_COMPANIES}|{MACHINES}"), 3000)
-PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}"), 3000)
+STATION = Kind(4, re.compile(f"{DRAWINGS}|{NOTICES}|{VEHICLES}|{OTHER_COMPANIES}|{MACHINES}"), 2000)
+PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}"), 2000)
 
 
 def usable(candidate: dict, kind: Kind) -> bool:
