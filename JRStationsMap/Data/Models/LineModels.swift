@@ -54,4 +54,5 @@ struct LineProfile: Hashable, Sendable {
     var covering: [LineSummary] = []
     var branchNames: [String: LocalizedText] = [:]
     var shape: [String] = []
+    var trace = LineTrace()
 }

@@ -40,12 +40,58 @@ struct LineProfileTests {
         #expect(profile.stops.count == groups.map(\.stops.count).reduce(0, +))
     }
 
-    @Test func theLineCarriesItsShapeForTheTrace() async throws {
+    @Test func theNaraLineIsDrawnOnTrackAllTheWayToNara() async throws {
         let profile = try #require(try await StationLibrary.bundled().line(id: StationLibraryTests.naraLine))
-        #expect(!profile.shape.isEmpty)
-        let trace = LineTrace(profile: profile)
-        #expect(trace.paths.allSatisfy { $0.count > 1 })
-        #expect(trace.ends.count == 2)
+        let legs = profile.trace.runs.flatMap(\.legs)
+        #expect(!legs.contains { $0.kind == .straight })
+        #expect(legs.contains { $0.kind == .borrowed })
+        let nara = try #require(profile.stops.last?.station.coordinate)
+        let end = try #require(profile.trace.paths.first?.last)
+        #expect(end.meters(to: nara) <= TraceGeometry.near)
+        #expect(profile.trace.ends.last == end)
+    }
+
+    @Test func theYamanoteLineAndTheOsakaLoopGoTheShortWayRound() async throws {
+        let library = try StationLibrary.bundled()
+        for id in [Self.yamanote, Self.osakaLoop] {
+            let profile = try #require(try await library.line(id: id))
+            let legs = profile.trace.runs.flatMap(\.legs)
+            #expect(!legs.contains { $0.kind == .straight })
+            #expect(legs.allSatisfy { Self.ratio(of: $0) < 3 })
+        }
+    }
+
+    @Test func everyLineIsDrawnFromItsFirstStationToItsLast() async throws {
+        let library = try StationLibrary.bundled()
+        let database = try SQLiteConnection(url: StationDatabase.bundledURL())
+        let ids = try database.rows("SELECT id FROM line ORDER BY id") { $0.text(0) }
+        #expect(ids.count > 200)
+        var straight = 0
+        for id in ids {
+            let profile = try #require(try await library.line(id: id))
+            let runs = TracePlanner.stationRuns(of: profile)
+            #expect(profile.trace.runs.count == runs.count)
+            for (run, stations) in zip(profile.trace.runs, runs) {
+                #expect(Self.dots(of: run, sitOn: stations))
+                #expect(run.legs.allSatisfy { Self.ratio(of: $0) < 4 })
+                straight += run.legs.filter { $0.kind == .straight }.count
+            }
+        }
+        #expect(straight < 25)
+    }
+
+    static let yamanote = "Q693036-jr-east"
+    static let osakaLoop = "Q1142127-jr-west"
+
+    static func ratio(of leg: TraceLeg) -> Double {
+        let straight = leg.points[0].meters(to: leg.points[leg.points.count - 1])
+        return straight < 300 ? 1 : TraceGeometry.length(leg.points) / straight
+    }
+
+    static func dots(of run: TraceRun, sitOn stations: [StationSummary]) -> Bool {
+        let near = zip(run.dots, stations).allSatisfy { $0.meters(to: $1.coordinate) <= TraceGeometry.near + 1 }
+        let ends = run.legs.isEmpty || (run.points.first == run.dots.first && run.points.last == run.dots.last)
+        return near && run.dots.count == stations.count && ends
     }
 
     @Test func linesAskedByIDComeBackInTheSameOrder() async throws {

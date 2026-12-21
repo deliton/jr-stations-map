@@ -89,28 +89,43 @@ struct LineLayoutTests {
 }
 
 struct LineTraceTests {
-    @Test func theShapeIsDrawnWhenTheLineHasOne() {
-        let trace = LineTrace(profile: LineSample.kyoto)
-        #expect(trace.paths.count == 5)
-        #expect(trace.paths.map(\.count) == [2, 3, 3, 22, 4])
-        #expect(trace.stations.count == 17)
-        #expect(trace.ends.count == 2)
-        #expect(trace.projection != nil)
+    @Test func theNaraLineRunsOnTrackFromKyotoToNara() throws {
+        let trace = LineSample.nara.trace
+        let legs = trace.runs.flatMap(\.legs)
+        #expect(legs.count == 20)
+        #expect(!legs.contains { $0.kind == .straight })
+        #expect(legs.filter { $0.kind == .borrowed }.count == 2)
+        #expect(trace.paths.count == 1)
+        #expect(trace.stations.count == 21)
+        let stations = LineSample.naraStops.map(\.station.coordinate)
+        #expect(zip(trace.stations, stations).allSatisfy { $0.meters(to: $1) <= TraceGeometry.near })
+        #expect(trace.ends == [trace.paths[0].first, trace.paths[0].last].compactMap { $0 })
         #expect(trace.usesShape)
+        #expect(trace.projection != nil)
+    }
+
+    @Test func theKyotoLineBorrowsTheTrackOutOfKyotoStation() {
+        let legs = LineSample.kyoto.trace.runs.flatMap(\.legs)
+        #expect(legs.first?.kind == .borrowed)
+        #expect(legs.dropFirst().allSatisfy { $0.kind == .own })
     }
 
     @Test func withoutAShapeTheStationsAreJoinedAndBranchesStartAtTheirJunction() {
-        let trace = LineTrace(profile: LineSample.suigun)
+        let trace = LineSample.suigun.trace
         #expect(!trace.usesShape)
         #expect(trace.paths.count == 2)
         let junction = LineSample.suigunStops.first { $0.station.id == LineSample.junction }?.station.coordinate
         #expect(trace.paths[1].first == junction)
-        #expect(trace.paths[1].count == 6)
+        #expect(trace.paths[1].count == 10)
+        let main = LineSample.suigunMain.map(\.station.coordinate)
+        #expect(trace.ends == [main[0], main[main.count - 1]])
     }
 
     @Test func aLineWithoutStopsOrShapeHasNothingToDraw() {
-        let trace = LineTrace(profile: LineProfile(line: LineSample.naraLine, stops: []))
-        #expect(trace.paths.isEmpty && trace.stations.isEmpty)
+        let trace = LineTrace.plan(LineProfile(line: LineSample.naraLine, stops: []), own: []) { _, _ in [] }
+        #expect(trace == LineTrace())
+        #expect(trace.paths.isEmpty && trace.stations.isEmpty && trace.ends.isEmpty)
+        #expect(!trace.usesShape)
         #expect(trace.projection == nil)
     }
 

@@ -10,7 +10,7 @@ extension StationLibrary {
     static let traceZoom = 10
 
     func profile(of line: LineTraits, stops: [LineStop]) throws -> LineProfile {
-        LineProfile(
+        var profile = LineProfile(
             line: line.summary,
             stops: stops,
             symbol: line.symbol,
@@ -20,6 +20,8 @@ extension StationLibrary {
             branchNames: try branchNames(stops),
             shape: try shape(of: line.summary.id)
         )
+        profile.trace = try trace(of: profile)
+        return profile
     }
 
     static func coveringIDs(_ stops: [LineStop]) -> [String] {
@@ -66,5 +68,24 @@ extension StationLibrary {
         let sql = "SELECT polyline FROM line_shape WHERE line_id = ?1 ORDER BY zoom = ?2 DESC, zoom DESC LIMIT 1"
         return try database.rows(sql, [.text(id), .integer(Self.traceZoom)]) { $0.text(0) }
             .flatMap { $0.split(separator: " ").map(String.init) }
+    }
+
+    func trace(of profile: LineProfile) throws -> LineTrace {
+        try LineTrace.plan(profile, own: TraceGeometry.pieces(profile.shape)) { start, end in
+            try sharingLines(start.id, end.id, besides: profile.line.id).flatMap { line in
+                try TraceGeometry.pieces(shape(of: line))
+            }
+        }
+    }
+
+    func sharingLines(_ first: String, _ second: String, besides line: String) throws -> [String] {
+        let sql = """
+            SELECT DISTINCT x.line_id FROM line_station x JOIN station sx ON sx.id = x.station_id
+            JOIN line_station y ON y.line_id = x.line_id JOIN station sy ON sy.id = y.station_id
+            WHERE COALESCE(sx.parent_id, sx.id) = (SELECT COALESCE(parent_id, id) FROM station WHERE id = ?1)
+            AND COALESCE(sy.parent_id, sy.id) = (SELECT COALESCE(parent_id, id) FROM station WHERE id = ?2)
+            AND x.line_id <> ?3 ORDER BY x.line_id
+            """
+        return try database.rows(sql, [.text(first), .text(second), .text(line)]) { $0.text(0) }
     }
 }

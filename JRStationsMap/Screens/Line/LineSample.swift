@@ -50,41 +50,75 @@ enum LineSample {
     )
 
     static let naraShape = [
-        "q`_sEag_|Xsl@]evCly@s_BgCwcBxv@uoBNsaB||@aq@bI}[zt@keBrr@i`CcF_f@iSgQ}iB}r@}s@qi",
-        "C~}@wfAMwOdr@`StdAmTvcAazAkq@sn@qDa{@bh@g}AdFuThWa@bgA",
+        #"q`_sEag_|Xq^uAaMv@akB|i@iTlAiJhHoIvB_K\oP_Bqt@}BqLv@ehA|e@qZzOihA`AcWeDg"#,
+        #"NrBg{@fWke@td@cGfAwR?eUzFiF|FcQph@oBjCgFxCmk@vQwf@rW}IlB{FA_q@sIoRm@iVWk"#,
+        #"SvDgG?sGyAk]oPkGcG}BcKf@ej@gAuX}CyPyIkQ}SwZcIkEaIMibBza@gf@b[cKRql@eFiE`"#,
+        #"@wF`DoDnGcHhYcAjOvB~ZnBbGnJfOz@dGQbH}F~r@oCrG_HbG}JbCsHeBoe@sa@_^uOad@uE"#,
+        #"qIb@sJxDmb@h[_L~EgsAhC_IzAuThW^br@aA~S"#,
+    ]
+
+    static let naraBorrowed = [
+        #"}b`sEqo_|XzInDbm@fDhHtA`z@|r@|GfDnb@pLz\h^vGnC s|{rE}h}{Xnb@pLz\h^vGnCrL"#,
+        #"mAvWuO`k@yMve@cl@hG_E|KGz_@pO|H`H"#,
     ]
 
     static let kyotoShape = [
-        "o~wrEw``zXu@v_@ cbptEgnq{XNrO`@s{@ qtxrEso~yX`HnImG}I a}ptEcio{X`VoJjC_h@bTlnBnm",
-        "A`cCh}DzYvuGz{Cna@xoAhnCdkBdrAfnEd`EbeId}FrfCbcEdfFbiBhk@r{AmJ`iArLxs@tvAua@}d@m",
-        "r@iHy[}r@qgBhHlKdA }~asEkfbzXdI~[|}Ahf@mPeC",
+        #"o~wrEw``zXu@v_@ cbptEgnq{XNrOgAel@JuMj@fj@`A_TO_V qtxrEso~yX`HnImG}I a}p"#,
+        #"tEcio{XzM{AdGsGjC_h@rAzo@nQp}@bz@jnBxGjJpIhHlXhKbFn@dfCzEpUdE|wCzgAnNzI~"#,
+        #"c@de@dLpIjMbF~d@jKvFzChJpP~Hhi@hEjKzEpGvz@ft@r_Ana@|QlS`HnQnu@`sCrRtg@ji"#,
+        #"@hkAjaCj_FfH|LdJnJrn@re@hcBhe@fiBty@pOdO`yApsBfkAduAfLfK`gAh`@jP|EtO`CxQ"#,
+        #"Gtc@kIbd@Y`iArLpGxFnQfj@}KyWyA{KjOfd@_IaUz@iAf`@l|@uDwHmHqIqRsPeIcAsTlAs"#,
+        #"RsHcI}KyGw]{HgGys@Z{\`I{Ts@NxA|JS }~asEkfbzXf@nM|BxG~CtDnrAxd@lJn@mPeC"#,
     ]
 
-    static let nara = LineProfile(
-        line: naraLine, stops: naraStops, symbol: "D",
-        shape: [naraShape.joined()]
+    static let kyotoBorrowed = [
+        #"ybptEcmt{Xa@haAzC`}AlKdm@dHpVvz@llBrNlN"#,
+    ]
+
+    static let nara = traced(
+        LineProfile(line: naraLine, stops: naraStops, symbol: "D", shape: pieces(naraShape)),
+        borrowing: pieces(naraBorrowed)
     )
 
-    static let kyoto = LineProfile(
-        line: kyotoLine, stops: kyotoStops, symbol: "A", isPopularName: true,
-        sections: [
-            LineSection(
-                sequence: 1, line: tokaidoLine,
-                start: LocalizedText(japanese: "京都駅", english: "Kyōto Station"),
-                end: LocalizedText(japanese: "大阪駅", english: "Ōsaka Station")
-            )
-        ],
-        shape: kyotoShape.joined().split(separator: " ").map(String.init)
+    static let kyoto = traced(
+        LineProfile(
+            line: kyotoLine, stops: kyotoStops, symbol: "A", isPopularName: true,
+            sections: [
+                LineSection(
+                    sequence: 1, line: tokaidoLine,
+                    start: LocalizedText(japanese: "京都駅", english: "Kyōto Station"),
+                    end: LocalizedText(japanese: "大阪駅", english: "Ōsaka Station")
+                )
+            ],
+            shape: pieces(kyotoShape)
+        ),
+        borrowing: pieces(kyotoBorrowed)
     )
 
-    static let tokaido = LineProfile(
-        line: tokaidoLine, stops: tokaidoStops, symbol: "A", covering: [biwakoLine, kyotoLine, kobeLine]
+    static let tokaido = traced(
+        LineProfile(
+            line: tokaidoLine, stops: tokaidoStops, symbol: "A", covering: [biwakoLine, kyotoLine, kobeLine]
+        )
     )
 
-    static let suigun = LineProfile(
-        line: suigunLine, stops: suigunStops,
-        branchNames: [junction: LocalizedText(japanese: "上菅谷駅", english: "Kami-Sugaya Station")]
+    static let suigun = traced(
+        LineProfile(
+            line: suigunLine, stops: suigunStops,
+            branchNames: [junction: LocalizedText(japanese: "上菅谷駅", english: "Kami-Sugaya Station")]
+        )
     )
+
+    static func pieces(_ chunks: [String]) -> [String] {
+        chunks.joined().split(separator: " ").map(String.init)
+    }
+
+    static func traced(_ profile: LineProfile, borrowing borrowed: [String] = []) -> LineProfile {
+        var traced = profile
+        traced.trace = LineTrace.plan(profile, own: TraceGeometry.pieces(profile.shape)) { _, _ in
+            TraceGeometry.pieces(borrowed)
+        }
+        return traced
+    }
 
     static let naraStops: [LineStop] = [
         stop(1, "Q801046", ["京都駅", "Kyōto Station"], at: [34.985556, 135.758611], "D01"),

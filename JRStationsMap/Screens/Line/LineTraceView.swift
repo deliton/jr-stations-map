@@ -33,34 +33,7 @@ struct TraceProjection {
     }
 }
 
-struct LineTrace: Equatable {
-    let paths: [[Coordinate]]
-    let stations: [Coordinate]
-    let ends: [Coordinate]
-    let usesShape: Bool
-
-    init(profile: LineProfile) {
-        let decoded = profile.shape.map { piece in
-            EncodedPolyline.decode(piece).map { Coordinate(latitude: $0.latitude, longitude: $0.longitude) }
-        }
-        .filter { $0.count > 1 }
-        usesShape = !decoded.isEmpty
-        paths = usesShape ? decoded : Self.fallback(profile)
-        stations = profile.stops.map(\.station.coordinate)
-        let main = LineLayout.groups(of: profile).first?.stops ?? []
-        ends = [main.first, main.last].compactMap { $0?.station.coordinate }
-    }
-
-    static func fallback(_ profile: LineProfile) -> [[Coordinate]] {
-        let groups = LineLayout.groups(of: profile)
-        let all = profile.stops.map(\.station)
-        return groups.map { group in
-            let junction = all.first { $0.id == group.id }.map { [$0.coordinate] } ?? []
-            return junction + group.stops.map(\.station.coordinate)
-        }
-        .filter { $0.count > 1 }
-    }
-
+extension LineTrace {
     var projection: TraceProjection? {
         TraceProjection(paths.flatMap { $0 } + stations)
     }

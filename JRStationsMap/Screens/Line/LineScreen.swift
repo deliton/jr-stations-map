@@ -28,7 +28,7 @@ struct LineShell: View {
     }
 
     var body: some View {
-        let shape = LineTrace(profile: profile)
+        let shape = profile.trace
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
                 LineHeader(profile: profile)
