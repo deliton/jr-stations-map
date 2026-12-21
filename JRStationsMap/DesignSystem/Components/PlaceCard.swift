@@ -17,6 +17,9 @@ struct PhotoPlaceholder: View {
 
 enum PlaceCategory {
     case temple
+    case shrine
+    case castle
+    case garden
     case view
     case food
     case museum
@@ -24,6 +27,9 @@ enum PlaceCategory {
     var title: LocalizedStringKey {
         switch self {
         case .temple: "寺院"
+        case .shrine: "神社"
+        case .castle: "城"
+        case .garden: "庭園"
         case .view: "展望"
         case .food: "グルメ"
         case .museum: "博物館"
@@ -32,7 +38,7 @@ enum PlaceCategory {
 
     var tint: ColorResource {
         switch self {
-        case .temple: .history
+        case .temple, .shrine, .castle, .garden: .history
         case .view: .sights
         case .food: .categoryFood
         case .museum: .categoryMuseum
@@ -41,28 +47,37 @@ enum PlaceCategory {
 }
 
 struct Place: Identifiable, Hashable {
+    let id: String
     let name: LocalizedText
     let category: PlaceCategory
-    let distance: TravelDistance
+    let distances: [TravelDistance]
+    var note: LocalizedText?
+    var photo: Photo?
 
-    var id: String { name.japanese }
+    var icon: ImageResource {
+        distances.contains(where: \.isRide) ? .train : .walker
+    }
 
     static let nearKyoto: [Place] = [
         Place(
+            id: "Q1201304",
             name: LocalizedText(japanese: "京都タワー", english: "Kyoto Tower"),
-            category: .view, distance: .walk(minutes: 1)
+            category: .view, distances: [.walk(minutes: 1)]
         ),
         Place(
+            id: "ramen-koji",
             name: LocalizedText(japanese: "京都拉麺小路", english: "Kyoto Ramen Kōji"),
-            category: .food, distance: .inStation
+            category: .food, distances: [.inStation]
         ),
         Place(
+            id: "Q910281",
             name: LocalizedText(japanese: "東本願寺", english: "Higashi Hongan-ji"),
-            category: .temple, distance: .walk(minutes: 7)
+            category: .temple, distances: [.walk(minutes: 7)]
         ),
         Place(
+            id: "Q24014029",
             name: LocalizedText(japanese: "京都鉄道博物館", english: "Kyoto Railway Museum"),
-            category: .museum, distance: .stops(1)
+            category: .museum, distances: [.stops(1)]
         ),
     ]
 }
@@ -93,8 +108,10 @@ struct PlaceCard: View {
     var body: some View {
         Button(action: select) {
             VStack(alignment: .leading, spacing: 0) {
-                PhotoPlaceholder()
+                Color.clear
                     .aspectRatio(1, contentMode: .fit)
+                    .overlay { CachedPhoto(photo: place.photo) }
+                    .clipped()
                     .overlay(alignment: .topLeading) {
                         CategoryTag(category: place.category)
                             .padding(Space.pt8)
@@ -107,6 +124,7 @@ struct PlaceCard: View {
             .contentShape(shape)
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("placeCard.\(place.id)")
     }
 
     private var shape: RoundedRectangle {
@@ -120,16 +138,24 @@ struct PlaceCard: View {
                 .foregroundStyle(Color(.ink))
                 .multilineTextAlignment(.leading)
                 .lineLimit(2)
-            Text(place.name.counterpart(for: locale))
-                .jrTextStyle(.jpCaption)
-                .foregroundStyle(Color(.textSecondary))
+            if place.name.counterpart(for: locale) != place.name.resolved(for: locale) {
+                Text(place.name.counterpart(for: locale))
+                    .jrTextStyle(.jpCaption)
+                    .foregroundStyle(Color(.textSecondary))
+            }
             HStack(spacing: Space.pt5) {
-                JRIcon(resource: .walker, size: Size.iconXS)
-                place.distance.text
+                JRIcon(resource: place.icon, size: Size.iconXS)
+                TravelDistance.joined(place.distances)
                     .jrTextStyle(.label)
             }
             .foregroundStyle(Color(.textLabel))
             .padding(.top, Space.pt6)
+            if let note = place.note {
+                Text(note.resolved(for: locale))
+                    .jrTextStyle(.meta)
+                    .foregroundStyle(Color(.textSecondary))
+                    .multilineTextAlignment(.leading)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, Space.pt12)
@@ -151,6 +177,12 @@ struct PlaceGrid: View {
             ForEach(Self.rows(of: places), id: \.self) { row in
                 GridRow {
                     ForEach(row) { PlaceCard(place: $0, onSelect: onSelect) }
+                    if row.count == 1 {
+                        Color.clear
+                            .frame(maxWidth: .infinity)
+                            .gridCellUnsizedAxes(.vertical)
+                            .accessibilityHidden(true)
+                    }
                 }
             }
         }
@@ -163,6 +195,10 @@ struct PlaceGrid: View {
 
 #Preview("PlaceCard · Grid", traits: .sizeThatFitsLayout) {
     PreviewPair { PlaceGrid(places: Place.nearKyoto) { _ in } }
+}
+
+#Preview("PlaceCard · Single", traits: .sizeThatFitsLayout) {
+    PreviewPair { PlaceGrid(places: [Place.nearKyoto[0]]) { _ in } }
 }
 
 #Preview("PlaceCard · Tags", traits: .sizeThatFitsLayout) {

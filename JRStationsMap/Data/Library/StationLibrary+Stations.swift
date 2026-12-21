@@ -14,17 +14,23 @@ extension StationLibrary {
     }
 
     static func photo(_ row: SQLiteRow) -> Photo? {
-        guard let url = URL(string: row.text(3)) else { return nil }
+        photo(in: row, from: 0)
+    }
+
+    static func photo(in row: SQLiteRow, from first: Int32) -> Photo? {
+        guard let id = row.optionalText(first), let address = row.optionalText(first + 3),
+            let url = URL(string: address)
+        else { return nil }
         return Photo(
-            id: row.text(0),
-            caption: .either(japanese: row.optionalText(1), english: row.optionalText(2)),
+            id: id,
+            caption: .either(japanese: row.optionalText(first + 1), english: row.optionalText(first + 2)),
             url: url,
-            largeURL: row.optionalText(4).flatMap(URL.init(string:)),
-            width: row.integer(5),
-            height: row.integer(6),
-            author: row.text(7),
-            license: row.text(8),
-            sourceURL: URL(string: row.text(9))
+            largeURL: row.optionalText(first + 4).flatMap(URL.init(string:)),
+            width: row.integer(first + 5),
+            height: row.integer(first + 6),
+            author: row.text(first + 7),
+            license: row.text(first + 8),
+            sourceURL: URL(string: row.text(first + 9))
         )
     }
 
