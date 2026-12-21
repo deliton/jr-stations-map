@@ -6,7 +6,7 @@ enum CalloutPlacement {
 }
 
 struct MapCallout: View {
-    static let width: CGFloat = 236
+    nonisolated static let width: CGFloat = 236
 
     let place: MapPlace
     let category: PlaceCategory
