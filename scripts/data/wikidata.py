@@ -1,12 +1,16 @@
 import urllib.parse
 from dataclasses import dataclass
 
+import transfers
 from web import request_json
 
 SPARQL_URL = "https://query.wikidata.org/sparql"
 ENTITY_PREFIX = "http://www.wikidata.org/entity/"
 FILE_PATH_MARKER = "/Special:FilePath/"
 RAILWAY_STATION = "Q55488"
+PARENT_BATCH = 100
+IN_SERVICE = ("open", "suspended")
+OWN_FIELDS = ("id", "name_ja", "name_en", "status", "use_state", "use_state_name", "operators", "part_of")
 STATE_STATUS = {
     "Q11639308": "closed",
     "Q63065035": "closed",
@@ -102,6 +106,17 @@ WHERE {{
 GROUP BY ?s"""
 
 
+def parents_query(qids: list[str]) -> str:
+    values = " ".join(f"wd:{identifier}" for identifier in qids)
+    return f"""SELECT ?s {STATION_FIELDS}
+WHERE {{
+  VALUES ?s {{ {values} }}
+  ?s wdt:P31/wdt:P279* wd:{RAILWAY_STATION} .
+{STATION_DETAILS}
+}}
+GROUP BY ?s"""
+
+
 def run_query(query: str, request=request_json) -> list[dict]:
     payload = request(SPARQL_URL, {"query": query, "format": "json"})
     return payload["results"]["bindings"]
@@ -189,13 +204,48 @@ def with_parent(station: dict, known: set[str]) -> dict:
     return {**station, "parent_id": parents[0] if parents else None}
 
 
-def collect_stations(per_operator: dict[str, list[dict]]) -> list[dict]:
+def gather(per_operator: dict[str, list[dict]]) -> dict[str, dict]:
     stations: dict[str, dict] = {}
     for operator_id in sorted(per_operator):
         for binding in per_operator[operator_id]:
             station = parse_station(binding, operator_id)
             previous = stations.get(station["id"])
             stations[station["id"]] = merge_station(previous, station) if previous else station
+    return stations
+
+
+def same_station(part: dict, whole: dict) -> bool:
+    name = transfers.base_name(whole["name_ja"])
+    return bool(name) and transfers.base_name(part["name_ja"]) == name and part["status"] in IN_SERVICE
+
+
+def filled_from(whole: dict, part: dict) -> dict:
+    return {key: part[key] if whole[key] is None and key not in OWN_FIELDS else whole[key] for key in whole}
+
+
+def as_parent(whole: dict, stations: dict[str, dict]) -> dict | None:
+    parts = [stations[key] for key in sorted(stations, key=sort_key) if whole["id"] in stations[key]["part_of"]]
+    parts = [part for part in parts if same_station(part, whole)]
+    if not parts:
+        return None
+    for part in parts:
+        whole = filled_from(whole, part)
+    operators = sorted({operator for part in parts for operator in part["operators"]})
+    return {**whole, "operators": operators, "part_of": []}
+
+
+def fetch_parents(stations: dict[str, dict], request=request_json) -> list[dict]:
+    wanted = sorted({part for s in stations.values() for part in s["part_of"] if part not in stations}, key=sort_key)
+    bindings = []
+    for start in range(0, len(wanted), PARENT_BATCH):
+        bindings += run_query(parents_query(wanted[start : start + PARENT_BATCH]), request)
+    found = (as_parent(parse_station(binding, ""), stations) for binding in bindings)
+    return [parent for parent in found if parent]
+
+
+def collect_stations(per_operator: dict[str, list[dict]], request=request_json) -> list[dict]:
+    stations = gather(per_operator)
+    stations |= {parent["id"]: parent for parent in fetch_parents(stations, request)}
     known = set(stations)
     return [with_parent(stations[key], known) for key in sorted(stations, key=sort_key)]
 
@@ -211,4 +261,4 @@ def fetch(request=request_json, operators: list[Operator] = OPERATORS) -> tuple[
     operator_rows = [
         {"id": op.id, "qid": qids[op.id], "name_ja": op.name_ja, "name_en": op.name_en, "is_jr": 1} for op in operators
     ]
-    return operator_rows, collect_stations(per_operator)
+    return operator_rows, collect_stations(per_operator, request)

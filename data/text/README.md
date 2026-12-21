@@ -73,7 +73,7 @@ ranks station and town files by what went wrong (no source 10, no `about` 4, eac
 | `text_source` | Every source article of every loaded station (`owner_type` `station`) and town (`town`) file: title, URL, revision, history URL, license and license URL |
 | `text_notice` | The distinct `notice` texts; `text_source.notice_id` points to the one of its file |
 
-Every event, term and highlight keeps its `source_id` (`S1`…), which is the `source_id` of its row in `text_source` with the same owner. Only stations that are in the `station` table are loaded. The `places` of station files are not loaded: they have no coordinates, and places come from their own pipeline.
+Every event, term and highlight keeps its `source_id` (`S1`…), which is the `source_id` of its row in `text_source` with the same owner. Only stations that are in the `station` table are loaded. A station with no file of its own takes the file and the town of the first of its company items (stations whose `parent_id` it is) that has one, so 品川駅 shows the text written for JR東日本品川駅. The `places` of station files are not loaded: they have no coordinates, and places come from their own pipeline.
 
 ## Running
 
