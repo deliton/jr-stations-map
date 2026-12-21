@@ -180,6 +180,57 @@ class OsmPlaceTests(unittest.TestCase):
             osm.fetch_category("food", lambda url, data=None: {"elements": []})
 
 
+class OsmFilterTests(unittest.TestCase):
+    def element(self, identifier: int, **tags: str) -> dict:
+        return {"type": "node", "id": identifier, "lat": 35.0, "lon": 135.0, "tags": tags}
+
+    def kept(self, category: str, *elements: dict) -> list[str]:
+        found = osm.fetch_category(category, lambda url, data=None: {"elements": list(elements)})
+        return [place["name_ja"] for place in found]
+
+    def test_chains_are_not_food_places(self) -> None:
+        kept = self.kept(
+            "food",
+            self.element(1, amenity="cafe", name="タリーズコーヒー", wikidata="Q1"),
+            self.element(2, amenity="cafe", name="タリーズコーヒー", wikidata="Q1"),
+            self.element(3, amenity="fast_food", name="一蘭", wikidata="Q2", brand="一蘭"),
+            self.element(4, amenity="restaurant", name="煉瓦亭", wikidata="Q3"),
+        )
+        self.assertEqual(kept, ["煉瓦亭"])
+
+    def test_malls_and_wholesale_markets_are_not_food_places(self) -> None:
+        kept = self.kept(
+            "food",
+            self.element(1, amenity="marketplace", name="AMU PLAZA"),
+            self.element(2, amenity="marketplace", name="明石卸売市場"),
+            self.element(3, amenity="marketplace", name="いきいき畑直売所"),
+            self.element(4, amenity="marketplace", name="近江町市場"),
+            self.element(5, amenity="food_court", name="Food Court"),
+            self.element(6, amenity="food_court", name="新梅田食堂街"),
+        )
+        self.assertEqual(kept, ["近江町市場", "新梅田食堂街"])
+
+    def test_only_real_viewpoints_are_kept(self) -> None:
+        kept = self.kept(
+            "view",
+            self.element(1, tourism="viewpoint", name="しだれ柳"),
+            self.element(2, tourism="viewpoint", name="曲がり角"),
+            self.element(3, man_made="tower", **{"tower:type": "observation"}, name="火の見櫓"),
+            self.element(4, tourism="viewpoint", name="城山展望台"),
+            self.element(5, tourism="viewpoint", name="雲場池", wikidata="Q4"),
+            self.element(6, man_made="tower", **{"tower:type": "observation"}, name="海峡ゆめタワー"),
+        )
+        self.assertEqual(kept, ["城山展望台", "雲場池", "海峡ゆめタワー"])
+
+    def test_two_decks_of_one_tower_are_one_place(self) -> None:
+        room = osm.parse_element(self.element(1, tourism="viewpoint", name="JRタワー展望室T38"), "view")
+        deck = osm.parse_element(self.element(2, tourism="viewpoint", name="JRタワー展望台 T38"), "view")
+        north = osm.parse_element(self.element(3, tourism="viewpoint", name="東京都庁展望室 北"), "view")
+        south = osm.parse_element(self.element(4, tourism="viewpoint", name="東京都庁展望室 南"), "view")
+        merged = osm.merge([], [room, deck, north, south])
+        self.assertEqual([place["osm_id"] for place in merged], ["node/1", "node/3", "node/4"])
+
+
 class PlaceRuleTests(unittest.TestCase):
     def test_toji_was_founded_in_796(self) -> None:
         rule = place_rules.load()["Q1046403"]

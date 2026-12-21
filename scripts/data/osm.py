@@ -1,6 +1,6 @@
 import math
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 from geo import distance_km
 from web import request_json
@@ -20,7 +20,20 @@ SELECTORS = {
         'nwr["amenity"~"^(restaurant|cafe|fast_food|ice_cream)$"]["name"]["wikidata"](area.japan);',
     ),
 }
-GENERIC_NAMES = frozenset({"展望台", "展望所", "展望広場", "見晴台", "見晴らし台", "viewpoint", "view point"})
+GENERIC_NAMES = frozenset(
+    {"展望台", "展望所", "展望広場", "見晴台", "見晴らし台", "viewpoint", "view point", "フードコート", "food court"}
+)
+VIEW_WORDS = re.compile(
+    r"展望|見晴|眺望|眺め|パノラマ|タワー|スカイ|望楼|ビュー|view|tower|sky|observ|deck", re.IGNORECASE
+)
+FOOD_WORDS = re.compile(
+    r"市場|朝市|夜市|マルシェ|横丁|横町|小路|屋台|食堂|フード|グルメ|ラーメン|らーめん|拉麺|market|food|gourmet|ramen",
+    re.IGNORECASE,
+)
+NOT_A_VIEW = re.compile(r"火の見")
+WHOLESALE = re.compile(r"卸|即売|直売|販売所|青果|水産棟")
+DECK_WORDS = re.compile(r"展望室|展望台|展望デッキ|展望所|\s")
+RESTAURANTS = frozenset({"restaurant", "cafe", "fast_food", "ice_cream"})
 SAME_PLACE_M = 150
 WEB = re.compile(r"^https?://\S+$")
 QID = re.compile(r"^Q[1-9][0-9]*$")
@@ -69,11 +82,33 @@ def generic(name: str) -> bool:
     return name.strip().lower() in GENERIC_NAMES
 
 
+def worth_a_view(tags: dict, name: str) -> bool:
+    if NOT_A_VIEW.search(name):
+        return False
+    if tags.get("wikidata") or tags.get("tower:type") == "observation":
+        return True
+    return bool(VIEW_WORDS.search(name))
+
+
+def worth_a_meal(tags: dict, name: str) -> bool:
+    if tags.get("brand") or tags.get("brand:wikidata"):
+        return False
+    if tags.get("amenity") in RESTAURANTS:
+        return True
+    return bool(FOOD_WORDS.search(name)) and not WHOLESALE.search(name)
+
+
+def worth_a_visit(tags: dict, name: str | None, category: str) -> bool:
+    if not name or generic(name):
+        return False
+    return worth_a_view(tags, name) if category == "view" else worth_a_meal(tags, name)
+
+
 def parse_element(element: dict, category: str) -> dict | None:
     tags = element.get("tags", {})
     name = tags.get("name:ja") or tags.get("name")
     lat, lon = point(element)
-    if not name or generic(name) or lat is None:
+    if not worth_a_visit(tags, name, category) or lat is None:
         return None
     reference = f"{element['type']}/{element['id']}"
     wikidata = tags.get("wikidata")
@@ -102,10 +137,15 @@ def parse_element(element: dict, category: str) -> dict | None:
     }
 
 
+def without_chains(found: list[dict]) -> list[dict]:
+    uses = Counter(place["qid"] for place in found if place["qid"])
+    return [place for place in found if not place["qid"] or uses[place["qid"]] == 1]
+
+
 def fetch_category(category: str, request) -> list[dict]:
     payload = request(OVERPASS_URL, {"data": overpass_query(category)})
     found = [parse_element(element, category) for element in payload.get("elements", [])]
-    found = [place for place in found if place is not None]
+    found = without_chains([place for place in found if place is not None])
     if not found:
         raise OsmError(f"OpenStreetMap answered no {category} places")
     return found
@@ -116,8 +156,12 @@ def same_place(place: dict, other: dict) -> bool:
         return False
     if distance_km((place["lat"], place["lon"]), (other["lat"], other["lon"])) * 1000 > SAME_PLACE_M:
         return False
-    first, second = place["name_ja"], other["name_ja"]
+    first, second = core_name(place["name_ja"]), core_name(other["name_ja"])
     return first in second or second in first
+
+
+def core_name(name: str) -> str:
+    return DECK_WORDS.sub("", name) or name
 
 
 def cell(place: dict) -> tuple[int, int]:
