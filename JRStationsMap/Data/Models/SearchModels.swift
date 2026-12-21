@@ -6,10 +6,6 @@ struct SearchResults: Hashable, Sendable {
     let lines: [LineSummary]
     let places: [PlaceSearchHit]
 
-    var count: Int {
-        stations.count + lines.count + places.count
-    }
-
     var isEmpty: Bool {
         stations.isEmpty && lines.isEmpty && places.isEmpty
     }
