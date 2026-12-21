@@ -63,7 +63,7 @@ struct StationOverview: View {
             StationHistorySection(
                 page: HistoryPage(history: content.history, station: detail.summary.name),
                 isAnimated: isAnimated,
-                onNearby: content.hasPlaces ? showExplore : nil
+                onNearby: nearby
             )
         case Segment.explore.id:
             ComingSoon(title: "周辺")
@@ -140,6 +140,11 @@ struct StationLinks: View {
 }
 
 extension StationOverview {
+    var nearby: (() -> Void)? {
+        guard content.hasPlaces else { return nil }
+        return showExplore
+    }
+
     func showExplore() {
         section = Segment.explore.id
     }
