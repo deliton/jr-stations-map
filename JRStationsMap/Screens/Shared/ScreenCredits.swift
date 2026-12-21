@@ -86,7 +86,7 @@ struct CreditLine: Identifiable, Hashable {
     static let lineShapes = CreditLine(
         id: "lineShapes",
         kind: .lineShapes,
-        name: AttributedString("「国土数値情報（鉄道データ）」（国土交通省）"),
+        name: AttributedString("国土数値情報（鉄道データ）"),
         license: link(unbroken("CC BY 4.0"), to: ScreenCredits.lineShapesLicense)
     )
 
@@ -193,7 +193,7 @@ struct CreditLineText: View {
         case .openStreetMap:
             Text("場所のデータ：\(line.name)（\(line.license)）")
         case .lineShapes:
-            Text("路線の形：\(line.name)を加工 · \(line.license)")
+            Text("路線の形：国土数値情報（鉄道データ）（国土交通省）を加工 · \(line.license)")
         }
     }
 }
