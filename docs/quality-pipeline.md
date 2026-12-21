@@ -109,6 +109,8 @@ flowchart TD
 - **The coverage of the base is not measured again.** A pull request takes the coverage of its base commit from the proof of that tree. Right after a merge the proof is the merged pull request's own run. If the run on `main` is still measuring that code, the job waits for it on Linux, up to 45 minutes. Only when no run has tested that code does a macOS job measure it, and the result (`base-coverage-<tree>`) serves every pull request on that base.
 - **No macOS checks while snapshots are being recorded.** Adding `snapshots:record` stops the Quality run in progress and starts one without its macOS jobs, because the unit tests cannot pass before the new references exist. Its Quality gate is red and says so. When the recording ends, with new references or without, it starts the whole Quality run on the newest commit. If the recording itself fails, fix the cause and push, or add the label again.
 
+A merge does not send the other pull requests back to the start either: one without a conflict is not updated with `main` and keeps the checks it has. Two changes that pass separately can still break together, and then the run on `main` turns red after the merge. In that case the merge gives a tree that no run has tested, so `main` builds and tests everything, the whole UI suite included.
+
 A proof counts only if the artifact comes from a run of the Quality or Nightly workflow in this repository, not from a fork. Proofs are kept for 30 days.
 
 ## Which UI tests a PR runs
