@@ -52,7 +52,7 @@ enum PlaceFacts {
         }
     }
 
-    static func stats(for content: PlaceContent, locale: Locale) -> [Stat] {
+    static func stats(for content: PlaceContent) -> [Stat] {
         let place = content.place
         var stats: [Stat] = []
         if let year = place.founded.flatMap({ Int($0) }) {
@@ -62,8 +62,7 @@ enum PlaceFacts {
             stats.append(Stat(id: "height", label: "高さ", value: .distance(.meters(height))))
         }
         if let nearest = content.stations.first?.link {
-            let name = nearest.station.name.resolved(for: locale)
-            stats.append(Stat(id: "walk", label: "\(name)から", value: .distance(.walk(minutes: nearest.walkMinutes))))
+            stats.append(Stat(id: "walk", label: "駅から徒歩", value: .distance(.walk(minutes: nearest.walkMinutes))))
         }
         return stats
     }

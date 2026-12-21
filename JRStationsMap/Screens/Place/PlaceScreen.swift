@@ -23,7 +23,6 @@ struct PlaceOverview: View {
     var showsMap = true
     @Environment(Router.self) private var router
     @Environment(\.openURL) private var openURL
-    @Environment(\.locale) private var locale
 
     private var place: PlaceDetail { content.place }
 
@@ -56,7 +55,7 @@ struct PlaceOverview: View {
                 stats
             }
             PlaceStory(place: place)
-            goodToKnow
+            PlaceGoodToKnow(content: content)
             PlaceStationsSection(stations: content.stations, onOpen: router.open)
             if showsMap {
                 PlaceMapCard(place: place, stations: content.stations)
@@ -67,20 +66,11 @@ struct PlaceOverview: View {
     }
 
     @ViewBuilder private var stats: some View {
-        let stats = PlaceFacts.stats(for: content, locale: locale)
+        let stats = PlaceFacts.stats(for: content)
         if !stats.isEmpty {
             StatGrid(stats: stats)
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("place.stats")
-        }
-    }
-
-    @ViewBuilder private var goodToKnow: some View {
-        let rows = PlaceFacts.goodToKnow(for: content)
-        if !rows.isEmpty {
-            PlaceSection(title: "知っておきたいこと", id: "goodToKnow") {
-                KeyValueList(rows: rows)
-            }
         }
     }
 
@@ -92,6 +82,16 @@ struct PlaceOverview: View {
 #Preview("Place · Overview") {
     PlaceOverview(content: PlaceSample.toji, isAnimated: false, showsMap: false)
         .environment(Router())
+}
+
+#Preview("Place · Sections", traits: .sizeThatFitsLayout) {
+    PreviewPair {
+        VStack(alignment: .leading, spacing: Space.pt24) {
+            PlaceStory(place: PlaceSample.place)
+            PlaceGoodToKnow(content: PlaceSample.toji)
+            PlaceStationsSection(stations: PlaceSample.toji.stations) { _ in }
+        }
+    }
 }
 
 #Preview("Place · Few details") {

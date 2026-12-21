@@ -7,9 +7,6 @@ import Testing
 @MainActor
 @Suite(.serialized)
 struct PlaceScreenTests {
-    static let japanese = Locale(identifier: "ja_JP")
-    static let english = Locale(identifier: "en_US")
-
     @Test(arguments: [
         ("temple", "寺院", "Temple"),
         ("shrine", "神社", "Shrine"),
@@ -47,9 +44,9 @@ struct PlaceScreenTests {
     }
 
     @Test func statsShowTheYearTheHeightAndTheWalk() {
-        let stats = PlaceFacts.stats(for: PlaceSample.toji, locale: Self.english)
+        let stats = PlaceFacts.stats(for: PlaceSample.toji)
         #expect(stats.map(\.id) == ["founded", "height", "walk"])
-        #expect(PlaceFacts.stats(for: PlaceSample.bare, locale: Self.japanese).isEmpty)
+        #expect(PlaceFacts.stats(for: PlaceSample.bare).isEmpty)
     }
 
     @Test func historyIsSplitIntoParagraphs() {
@@ -69,8 +66,8 @@ struct PlaceScreenTests {
         #expect(PlaceFacts.goodToKnow(for: PlaceSample.bare).isEmpty)
     }
 
-    @Test func theWalkLabelNamesTheStationInEnglish() throws {
-        #expect(try AppStrings.format("%@から", language: "en", "Kyōto Station") == "From Kyōto Station")
+    @Test func theWalkAndMapLabelsReadInEnglish() throws {
+        #expect(try AppStrings.format("駅から徒歩", language: "en") == "Walk from station")
         #expect(try AppStrings.format("%@の地図", language: "en", "Tō-ji") == "Map of Tō-ji")
     }
 

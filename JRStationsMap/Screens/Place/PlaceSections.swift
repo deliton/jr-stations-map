@@ -26,16 +26,21 @@ struct PlaceActions: View {
     let onOpen: (URL) -> Void
 
     var body: some View {
-        HStack(spacing: Space.pt10) {
-            if mapsURL != nil {
-                JRButton(title: "Googleマップで開く", icon: .pin, kind: .primary, action: openMaps)
-                    .accessibilityIdentifier("place.maps")
-            }
-            if let website {
-                JRButton(title: "公式サイト", icon: .arrowRight, kind: .secondary, action: openWebsite)
-                    .accessibilityHint(Text(website.absoluteString))
-                    .accessibilityIdentifier("place.website")
-            }
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: Space.pt10) { buttons }
+            VStack(spacing: Space.pt10) { buttons }
+        }
+    }
+
+    @ViewBuilder private var buttons: some View {
+        if mapsURL != nil {
+            JRButton(title: "Googleマップで開く", icon: .pin, kind: .primary, action: openMaps)
+                .accessibilityIdentifier("place.maps")
+        }
+        if let website {
+            JRButton(title: "公式サイト", icon: .arrowRight, kind: .secondary, action: openWebsite)
+                .accessibilityHint(Text(website.absoluteString))
+                .accessibilityIdentifier("place.website")
         }
     }
 
@@ -45,6 +50,19 @@ struct PlaceActions: View {
 
     func openWebsite() {
         website.map(onOpen)
+    }
+}
+
+struct PlaceGoodToKnow: View {
+    let content: PlaceContent
+
+    var body: some View {
+        let rows = PlaceFacts.goodToKnow(for: content)
+        if !rows.isEmpty {
+            PlaceSection(title: "知っておきたいこと", id: "goodToKnow") {
+                KeyValueList(rows: rows)
+            }
+        }
     }
 }
 
