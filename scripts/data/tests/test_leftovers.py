@@ -113,6 +113,16 @@ class LineRuleTests(unittest.TestCase):
         self.assertEqual([row["station"] for row in found[0]["stations"]], ["A", "B"])
 
 
+class SharedNumberTests(unittest.TestCase):
+    def test_a_station_and_its_company_items_share_their_station_numbers(self) -> None:
+        empty = {"telegraph": [], "other": []}
+        codes = {"C": {**empty, "number": ["JR-D06"]}, "P": {**empty, "number": ["JR-H41"]}}
+        stations = {"P": {"parent_id": None}, "C": {"parent_id": "P"}, "X": {"parent_id": None}}
+        shared = lines.shared_numbers(codes, stations)
+        self.assertEqual((shared["P"]["number"], shared["C"]["number"]), (["JR-D06", "JR-H41"], ["JR-D06", "JR-H41"]))
+        self.assertNotIn("X", shared)
+
+
 class StationRuleTests(unittest.TestCase):
     def test_numbers_from_an_official_map_fill_only_what_wikidata_lacks(self) -> None:
         codes = [{"station": "Q1", "code": "JR-H 20", "line": None, "operator": None, "kind": None}]
@@ -165,6 +175,7 @@ class BundledDataTests(unittest.TestCase):
         expected = {
             "Q1073379-jr-west": [f"JR-H{n:02d}" for n in range(18, 42)],
             "Q3239120-jr-west": [f"JR-G{n:02d}" for n in range(47, 70)],
+            "Q1157044-jr-west": [f"JR-D{n:02d}" for n in range(1, 22)],
             "wakamatsu-jr-kyushu": [f"JE{n:02d}" for n in range(1, 7)],
         }
         for line_id, numbers in expected.items():
