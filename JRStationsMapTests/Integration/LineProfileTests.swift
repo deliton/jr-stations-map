@@ -117,7 +117,7 @@ struct LineProfileTests {
         let sanin = try #require(try await library.line(id: "Q1135170-jr-west"))
         let coarse = Set(try await library.shapes(zoom: 0).map(\.points))
         #expect(!sanin.trace.nearby.isEmpty)
-        #expect(sanin.trace.nearby.allSatisfy(coarse.contains))
+        #expect(coarse.isSuperset(of: sanin.trace.nearby))
     }
 
     @Test func scatteredBranchesLeaveFromTheNearestStation() async throws {

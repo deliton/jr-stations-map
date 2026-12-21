@@ -1,4 +1,4 @@
-import MapKit
+@preconcurrency import MapKit
 import SwiftUI
 import Testing
 
@@ -6,7 +6,7 @@ import Testing
 
 @MainActor
 struct TraceReviewTests {
-    static let ids = [
+    nonisolated static let ids = [
         "Q1157044-jr-west", "Q1195820-jr-west", "Q693036-jr-east", "Q1142127-jr-west", "Q1135170-jr-west",
         "Q681190-jr-east", "Q660895-jr-central", "Q900665-jr-east", "Q1070027-jr-east", "Q1366263-jr-east",
         "Q1195170-jr-east", "Q1052671-jr-west", "Q1187520-jr-kyushu", "Q1056202-jr-east", "Q899310-jr-shikoku",

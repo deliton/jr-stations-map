@@ -67,7 +67,7 @@ struct TracePlannerTests {
 
     @Test func aSingleStationIsADotAndNoStationsIsNothing() {
         let single = TracePlanner.run([start], own: [track]) { _, _ in [] }
-        #expect(single == TraceRun(legs: [], dots: [start.coordinate]))
+        #expect(single == TraceRun(stations: [start], legs: [], dots: [start.coordinate]))
         #expect(TracePlanner.run([], own: [track]) { _, _ in [] }.dots.isEmpty)
     }
 

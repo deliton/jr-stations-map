@@ -17,7 +17,7 @@ struct LineTraceTests {
         #expect(zip(trace.stations, stations).allSatisfy { $0.meters(to: $1) <= TraceGeometry.near })
         #expect(trace.ends.map(\.point) == [trace.paths[0].first, trace.paths[0].last].compactMap { $0 })
         #expect(trace.ends.map(\.station.name.japanese) == ["京都駅", "奈良駅"])
-        #expect(trace.ends.allSatisfy(\.isMain))
+        #expect(trace.ends.map(\.isMain) == [true, true])
         #expect(trace.usesShape)
         #expect(trace.area != nil)
     }
@@ -121,10 +121,7 @@ struct TracePlannerChainTests {
     let junction = Self.station("J", 0)
 
     static func station(_ id: String, _ east: Double, _ north: Double = 0) -> StationSummary {
-        StationSummary(
-            id: id, name: LocalizedText(japanese: id, english: id), reading: nil,
-            coordinate: Grid.at(east, north), city: nil
-        )
+        TracePlannerTests.station(id, Grid.at(east, north))
     }
 
     private func ids(_ stations: [StationSummary], reach: Double) -> [[String]] {
