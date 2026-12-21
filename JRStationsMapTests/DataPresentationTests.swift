@@ -50,10 +50,17 @@ struct DataPresentationTests {
         let dataset = try await StationLibrary.bundled().dataset()
         let rows = CreditsShell.rows(for: dataset)
         #expect(rows.count == dataset.credits.count + 1)
-        #expect(rows.last?.value.japanese == dataset.fetchedOn)
+        #expect(rows.last?.value == CreditsShell.day(try #require(dataset.fetchedOn)))
         let undated = DatasetInfo(
             schemaVersion: 4, fetchedOn: nil, attribution: "A: B.", stationCount: 0, placeCount: 0)
         #expect(CreditsShell.rows(for: undated).map(\.key.english) == ["A"])
+    }
+
+    @Test func theFetchDateIsWrittenOutInEachLanguage() {
+        let day = CreditsShell.day("2026-12-21")
+        #expect(day.japanese == "2026年12月21日")
+        #expect(day.english == "21 December 2026")
+        #expect(CreditsShell.day("soon") == LocalizedText(japanese: "soon", english: "soon"))
     }
 
     @Test func missingStoreHasNothing() async throws {
