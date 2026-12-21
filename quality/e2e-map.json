@@ -27,13 +27,14 @@
   ],
   "features": {
     "home": {
-      "description": "Launch and the home station map",
+      "description": "Launch, the home station map and its station and area sheets",
       "sources": [
         "JRStationsMap/ContentView.swift",
         "JRStationsMap/Stations/**"
       ],
       "uiTests": [
-        "HomeScreenUITests"
+        "HomeScreenUITests",
+        "MapSheetUITests"
       ]
     },
     "playbook": {

@@ -1,0 +1,141 @@
+import Foundation
+
+enum StationSample {
+    static func summary(_ id: String, _ japanese: String, _ english: String) -> StationSummary {
+        StationSummary(
+            id: id,
+            name: LocalizedText(japanese: japanese, english: english),
+            reading: nil,
+            coordinate: Coordinate(latitude: 34.98, longitude: 135.75),
+            city: LocalizedText(japanese: "京都市下京区", english: "Shimogyō-ku, Kyoto")
+        )
+    }
+
+    static let kyotoSummary = StationSummary(
+        id: "Q801046",
+        name: LocalizedText(japanese: "京都駅", english: "Kyōto Station"),
+        reading: "きょうとえき",
+        coordinate: Coordinate(latitude: 34.9858, longitude: 135.7588),
+        city: LocalizedText(japanese: "京都市下京区", english: "Shimogyō-ku, Kyoto")
+    )
+
+    static func line(
+        _ id: String, _ name: LocalizedText, _ hex: String, _ ends: (LocalizedText, LocalizedText)
+    ) -> LineSummary {
+        LineSummary(
+            id: id,
+            name: name,
+            colorHex: hex,
+            kind: .conventional,
+            operatorName: LocalizedText(japanese: "西日本旅客鉄道", english: "JR West"),
+            towardStart: ends.0,
+            towardEnd: ends.1,
+            isPopularName: true,
+            officialName: nil
+        )
+    }
+
+    static let kyotoLine = line(
+        "jr-kyoto", LocalizedText(japanese: "JR京都線", english: "JR Kyoto Line"), "0072BC",
+        (LocalizedText(japanese: "米原", english: "Maibara"), LocalizedText(japanese: "大阪", english: "Ōsaka"))
+    )
+    static let naraLine = line(
+        "nara", LocalizedText(japanese: "奈良線", english: "Nara Line"), "B67C2B",
+        (LocalizedText(japanese: "京都", english: "Kyōto"), LocalizedText(japanese: "奈良", english: "Nara"))
+    )
+
+    struct Stop {
+        let id: String
+        let japanese: String
+        let english: String
+    }
+
+    static func stops(_ names: [Stop]) -> [LineStop] {
+        names.enumerated().map { index, name in
+            LineStop(station: summary(name.id, name.japanese, name.english), sequence: index + 1, code: nil)
+        }
+    }
+
+    static let kyotoStop = Stop(id: "Q801046", japanese: "京都駅", english: "Kyōto Station")
+
+    static let kyotoLineStops = [
+        Stop(id: "Q801061", japanese: "山科駅", english: "Yamashina Station"), kyotoStop,
+        Stop(id: "Q1071821", japanese: "西大路駅", english: "Nishiōji Station"),
+        Stop(id: "Q1071814", japanese: "桂川駅", english: "Katsuragawa Station"),
+    ]
+
+    static var lines: [StationLineItem] {
+        [
+            StationLineItem(
+                profile: LineProfile(line: kyotoLine, stops: stops(kyotoLineStops)), stationID: kyotoSummary.id
+            ),
+            StationLineItem(
+                profile: LineProfile(
+                    line: naraLine,
+                    stops: stops([kyotoStop, Stop(id: "Q1044897", japanese: "東福寺駅", english: "Tōfukuji Station")])
+                ),
+                stationID: kyotoSummary.id
+            ),
+        ].compactMap { $0 }
+    }
+
+    static let source = TextSource(
+        id: "S2",
+        title: "下京区",
+        url: URL(string: "https://ja.wikipedia.org/wiki/%E4%B8%8B%E4%BA%AC%E5%8C%BA"),
+        historyURL: URL(
+            string: "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E4%BA%AC%E5%8C%BA&action=history"
+        ),
+        license: "CC BY-SA 4.0",
+        licenseURL: URL(string: "https://creativecommons.org/licenses/by-sa/4.0/deed.ja"),
+        notice: LocalizedText(
+            japanese: "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+            english: "Summarized and rewritten from Japanese Wikipedia articles, "
+                + "translated from Japanese (CC BY-SA 4.0)."
+        )
+    )
+
+    static let town = TownHistory(
+        id: "Q1077022",
+        name: LocalizedText(japanese: "下京区", english: "Shimogyō Ward"),
+        events: [],
+        highlights: [
+            LocalizedText(
+                japanese: "中世の下京は商業街区であり、民衆の町であった。",
+                english: "In the medieval period, the southern district was a commercial district "
+                    + "and a town of the common people."
+            )
+        ],
+        sources: [source]
+    )
+
+    static let kyoto = StationDetail(
+        summary: kyotoSummary,
+        prefecture: LocalizedText(japanese: "京都府", english: "Kyoto Prefecture"),
+        opened: "1877-02-05",
+        buildingYear: 1997,
+        about: LocalizedText(
+            japanese: "京都駅は、京都市下京区にある駅である。",
+            english: "Kyōto Station is a station in Shimogyō-ku, Kyoto."
+        ),
+        codes: ["JR-A31"],
+        operators: [
+            StationOperator(id: "jr-central", name: LocalizedText(japanese: "JR東海", english: "JR Central")),
+            StationOperator(id: "jr-west", name: LocalizedText(japanese: "JR西日本", english: "JR West")),
+        ],
+        lines: [StationLine(line: kyotoLine, code: "JR-A31"), StationLine(line: naraLine, code: "JR-D01")],
+        otherLines: [
+            OtherLine(
+                operatorName: LocalizedText(japanese: "京都市", english: "Kyoto City"),
+                lineName: LocalizedText(japanese: "烏丸線", english: "Karasuma Line")
+            )
+        ],
+        photos: []
+    )
+
+    static var content: StationContent {
+        StationContent(detail: kyoto, lines: lines, fact: TownFact(town: town), hasHistory: true, hasPlaces: false)
+    }
+
+    static let selection = MapSelection(detail: kyoto, fact: TownFact(town: town))
+}

@@ -138,7 +138,7 @@ struct HostedScreenTests {
             VStack {
                 SplashView()
                 LocationPermissionScreen(onDone: {})
-                StationShell(station: PreviewData.kyoto)
+                StationOverview(content: StationSample.content).environment(Router())
             }
         )
         try await Host.settle()

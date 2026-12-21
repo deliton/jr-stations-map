@@ -7,9 +7,9 @@ struct StationScreen: View {
 
     var body: some View {
         LoadingView(
-            load: { [store, id] in try await store?.station(id: id) },
+            load: { [store, id] in try await StationContent.load(id: id, from: store) },
             isAnimated: isAnimated,
-            content: { StationShell(station: $0, isAnimated: isAnimated) },
+            content: { StationOverview(content: $0, isAnimated: isAnimated) },
             placeholder: { StationSkeleton() }
         )
         .background(Color(.bgPage))
@@ -17,19 +17,31 @@ struct StationScreen: View {
     }
 }
 
-struct StationShell: View {
-    let station: StationDetail
+struct StationOverview: View {
+    let content: StationContent
     var isAnimated = true
+    @State private var lines: [StationLineItem]
     @State private var section = Segment.overview.id
-    @Environment(\.locale) private var locale
+    @Environment(Router.self) private var router
+
+    init(content: StationContent, isAnimated: Bool = true) {
+        self.content = content
+        self.isAnimated = isAnimated
+        _lines = State(initialValue: content.lines)
+    }
+
+    private var detail: StationDetail { content.detail }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
-                CachedPhoto(photo: station.photos.first)
-                    .frame(height: 260)
-                TitleBlock(eyebrow: eyebrow, name: station.summary.name, subtitle: subtitle)
-                    .reveal(order: 1, isAnimated: isAnimated)
+                StationPhotoHero(photos: detail.photos)
+                TitleBlock(
+                    eyebrow: StationFacts.eyebrow(for: detail) ?? detail.summary.name,
+                    name: detail.summary.name,
+                    subtitle: StationFacts.subtitle(for: detail)
+                )
+                .reveal(order: 1, isAnimated: isAnimated)
                 SegmentedControl(options: Segment.stationSections, selection: $section)
                     .padding(.horizontal, Space.pt16)
                     .reveal(order: 2, isAnimated: isAnimated)
@@ -40,7 +52,7 @@ struct StationShell: View {
             .padding(.bottom, Space.pt40)
         }
         .ignoresSafeArea(edges: .top)
-        .accessibilityIdentifier("station.\(station.id)")
+        .accessibilityIdentifier("station.\(detail.id)")
     }
 
     @ViewBuilder private var sectionContent: some View {
@@ -50,29 +62,74 @@ struct StationShell: View {
         case Segment.explore.id:
             ComingSoon(title: "周辺")
         default:
-            VStack(alignment: .leading, spacing: Space.pt12) {
-                LineBadgeGroup(lines: station.lines.map { RailLine($0.line) })
-                ComingSoon(title: "概要")
-            }
+            overview
         }
     }
 
-    static var englishList: ListFormatStyle<StringStyle, [String]> {
-        ListFormatStyle<StringStyle, [String]>.list(type: .and).locale(Locale(identifier: "en"))
+    private var overview: some View {
+        VStack(alignment: .leading, spacing: Space.pt24) {
+            let stats = StationFacts.stats(for: detail, lineCount: lines.count)
+            if !stats.isEmpty {
+                StatGrid(stats: stats)
+                    .accessibilityElement(children: .contain)
+                    .accessibilityIdentifier("station.stats")
+            }
+            if !lines.isEmpty {
+                StationLinesSection(
+                    lines: $lines,
+                    otherLines: StationFacts.otherLines(detail.otherLines),
+                    onOpen: { router.open(.station($0.station.id)) }
+                )
+            }
+            StationAboutSection(about: detail.about, fact: content.fact)
+            StationLinks(content: content, section: $section)
+        }
     }
+}
 
-    private var eyebrow: LocalizedText {
-        station.summary.city ?? station.prefecture ?? station.summary.name
+struct StationAboutSection: View {
+    let about: LocalizedText?
+    let fact: TownFact?
+
+    var body: some View {
+        if let about {
+            VStack(alignment: .leading, spacing: Space.pt10) {
+                Text("駅について")
+                    .jrTextStyle(.heading)
+                    .foregroundStyle(Color(.ink))
+                    .accessibilityAddTraits(.isHeader)
+                Prose(text: about)
+                    .accessibilityIdentifier("station.about")
+            }
+            .padding(.horizontal, Space.pt4)
+        }
+        if let fact {
+            TownFactCard(fact: fact)
+        }
     }
+}
 
-    private var subtitle: LocalizedText {
-        let companies = station.operators.map(\.name)
-        let japanese =
-            ([station.summary.reading].compactMap { $0 } + [companies.map(\.japanese).joined(separator: "・")])
-        return LocalizedText(
-            japanese: japanese.filter { !$0.isEmpty }.joined(separator: " · "),
-            english: companies.map(\.english).formatted(Self.englishList)
-        )
+struct StationLinks: View {
+    let content: StationContent
+    @Binding var section: String
+
+    var body: some View {
+        VStack(spacing: Space.pt10) {
+            if content.hasHistory {
+                NavCard(
+                    title: "この地域の歴史", subtitle: "駅と町の年表、用語集",
+                    icon: .clockHistory, style: .dark, action: { section = Segment.history.id }
+                )
+                .accessibilityIdentifier("station.history")
+            }
+            if content.hasPlaces {
+                NavCard(
+                    title: "周辺の見どころ", subtitle: "徒歩圏内の寺院・グルメ・博物館",
+                    icon: .walker, style: .light, action: { section = Segment.explore.id }
+                )
+                .accessibilityIdentifier("station.nearby")
+            }
+        }
     }
 }
 
@@ -89,8 +146,8 @@ struct StationSkeleton: View {
     }
 }
 
-#Preview("Station · Kyoto shell") {
-    StationShell(station: PreviewData.kyoto, isAnimated: false)
+#Preview("Station · Overview") {
+    StationOverview(content: StationSample.content, isAnimated: false)
         .environment(Router())
 }
 
