@@ -43,12 +43,15 @@ struct StationLibraryTests {
         #expect(station.lines.first { $0.line.name.japanese == "奈良線" }?.code == "JR-D01")
     }
 
-    @Test func officialLinesStayWhenNoPopularNameCoversThem() {
-        let official = Self.line(id: "a", name: "奈良線", popular: false, official: "奈良線")
-        let popular = Self.line(id: "b", name: "嵯峨野線", popular: true, official: "山陰本線")
-        let covered = Self.line(id: "c", name: "山陰本線", popular: false, official: "山陰本線")
-        let shown = StationLibrary.shown([official, popular, covered].map { StationLine(line: $0, code: nil) })
-        #expect(shown.map(\.id) == ["a", "b"])
+    @Test func maibaraKeepsJRCentralsTokaidoLineBesideTheBiwakoLine() async throws {
+        let station = try #require(try await StationLibrary.bundled().station(id: "Q801158"))
+        let ids = station.lines.map(\.id)
+        #expect(ids.contains("Q804135-jr-west"))
+        #expect(ids.contains("Q1190152-jr-central"))
+        #expect(!ids.contains("Q1190152-jr-west"))
+        #expect(!ids.contains("Q1318747-jr-west"))
+        let tokaido = station.lines.filter { $0.line.name.japanese == "東海道本線" }
+        #expect(tokaido.map(\.line.operatorName.japanese) == ["東海旅客鉄道"])
     }
 
     @Test func unknownIDsFindNothing() async throws {
@@ -168,19 +171,5 @@ struct StationLibraryTests {
         #expect(photo.largeURL?.absoluteString.contains("1920px") == true)
         #expect(photo.sourceURL?.host() == "commons.wikimedia.org")
         #expect(station.buildingYear == nil)
-    }
-
-    static func line(id: String, name: String, popular: Bool, official: String) -> LineSummary {
-        LineSummary(
-            id: id,
-            name: LocalizedText(japanese: name, english: name),
-            colorHex: nil,
-            kind: .conventional,
-            operatorName: LocalizedText(japanese: "JR", english: "JR"),
-            towardStart: nil,
-            towardEnd: nil,
-            isPopularName: popular,
-            officialName: official
-        )
     }
 }

@@ -86,6 +86,15 @@ struct StationScreenTests {
         #expect(StationFacts.otherLines(content.detail.otherLines) != nil)
     }
 
+    @Test func theBundledMaibaraStationShowsJRCentralsTokaidoLineInItsLinesFromHere() async throws {
+        let content = try #require(try await StationContent.load(id: "Q801158", from: try StationLibrary.bundled()))
+        let ids = content.lines.map(\.id)
+        #expect(ids.contains("Q1190152-jr-central"))
+        #expect(ids.contains("Q804135-jr-west"))
+        #expect(!ids.contains("Q1190152-jr-west"))
+        #expect(content.lines.allSatisfy { $0.stretch.stops[$0.stretch.here].station.id == "Q801158" })
+    }
+
     @Test func statsShowOnlyWhatIsKnown() {
         let full = StationFacts.stats(for: StationSample.kyoto, lineCount: 2)
         #expect(full.map(\.id) == ["opened", "building", "jr-lines"])

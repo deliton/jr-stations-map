@@ -39,9 +39,7 @@ enum PreviewData {
         kind: .conventional,
         operatorName: LocalizedText(japanese: "西日本旅客鉄道", english: "JR West"),
         towardStart: LocalizedText(japanese: "京都", english: "Kyōto"),
-        towardEnd: LocalizedText(japanese: "奈良", english: "Nara"),
-        isPopularName: false,
-        officialName: "奈良線"
+        towardEnd: LocalizedText(japanese: "奈良", english: "Nara")
     )
 
     static let naraLine = LineProfile(

@@ -29,9 +29,7 @@ enum StationSample {
             kind: .conventional,
             operatorName: LocalizedText(japanese: "西日本旅客鉄道", english: "JR West"),
             towardStart: ends.0,
-            towardEnd: ends.1,
-            isPopularName: true,
-            officialName: nil
+            towardEnd: ends.1
         )
     }
 
