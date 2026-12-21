@@ -11,7 +11,7 @@ struct StationPhotoHero: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt8) {
-            hero
+            PhotoPages(photos: photos, selection: $current)
                 .frame(height: 260)
                 .frame(maxWidth: .infinity)
                 .clipped()
@@ -31,23 +31,6 @@ struct StationPhotoHero: View {
 
     private var shown: Photo? {
         photos.indices.contains(current) ? photos[current] : nil
-    }
-
-    @ViewBuilder private var hero: some View {
-        if photos.count > 1 {
-            TabView(selection: $current) {
-                ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
-                    CachedPhoto(photo: photo)
-                        .accessibilityElement()
-                        .accessibilityLabel(Text("写真\(index + 1)枚目（全\(photos.count)枚）"))
-                        .accessibilityAddTraits(.isImage)
-                        .tag(index)
-                }
-            }
-            .tabViewStyle(.page(indexDisplayMode: .never))
-        } else {
-            CachedPhoto(photo: photos.first)
-        }
     }
 }
 

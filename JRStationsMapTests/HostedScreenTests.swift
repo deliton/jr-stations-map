@@ -172,9 +172,10 @@ struct HostedScreenTests {
         let bare = PlaceDetail(
             id: place.id, category: place.category, name: place.name, formalName: nil, city: nil,
             coordinate: place.coordinate, founded: nil, heightMeters: nil, heritage: nil, summary: nil, history: nil,
-            notes: nil, website: nil, photos: [], stations: []
+            notes: nil, website: nil
         )
-        let window = try Host.show(Self.screen(PlaceShell(place: bare), store: nil))
+        let content = PlaceContent(place: bare, stations: [])
+        let window = try Host.show(Self.screen(PlaceOverview(content: content, isAnimated: false), store: nil))
         try await Host.settle()
         window.isHidden = true
     }

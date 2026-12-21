@@ -3,11 +3,13 @@ import SwiftUI
 enum StatValue {
     case year(YearSpan)
     case count(Int)
+    case distance(TravelDistance)
 
     var text: Text {
         switch self {
         case .year(let years): years.text
         case .count(let count): Text(count, format: IntegerFormatStyle<Int>())
+        case .distance(let distance): distance.text
         }
     }
 }
