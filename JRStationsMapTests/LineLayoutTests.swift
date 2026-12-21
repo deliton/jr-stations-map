@@ -73,7 +73,7 @@ struct LineLayoutTests {
         LineGroupKind.main, .branch(LocalizedText(japanese: "上菅谷駅", english: "Kami-Sugaya Station")), .branch(nil),
         .part(2),
     ])
-    func everyKindOfGroupHasATitle(kind: LineGroupKind) {
+    @MainActor func everyKindOfGroupHasATitle(kind: LineGroupKind) {
         _ = LineStopList.title(kind, locale: Locale(identifier: "en"))
         _ = LineStopList.title(kind, locale: Locale(identifier: "ja"))
     }
