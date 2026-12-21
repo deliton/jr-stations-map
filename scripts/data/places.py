@@ -70,7 +70,8 @@ def excluded_filter(excluded: list[str]) -> str:
 def places_query(roots: list[str], heritage: dict[str, list[str]], excluded: list[str]) -> str:
     values = " ".join(f"wd:{root}" for root in roots)
     return f"""SELECT ?p (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?formal) AS ?formalJa)
-  (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn) (SAMPLE(?coord) AS ?location)
+  (SAMPLE(?kana) AS ?nameKana) (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn)
+  (SAMPLE(?coord) AS ?location)
   (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo)
   (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage) (COUNT(?treasure) AS ?nationalTreasure)
 WHERE {{
@@ -88,6 +89,7 @@ WHERE {{
   FILTER NOT EXISTS {{ ?p wdt:P576|wdt:P3999 ?gone }}
   OPTIONAL {{ ?p rdfs:label ?en . FILTER(LANG(?en) = "en") }}
   OPTIONAL {{ ?p wdt:P1448 ?formal . FILTER(LANG(?formal) = "ja") }}
+  OPTIONAL {{ ?p wdt:P1814 ?kana }}
   OPTIONAL {{ ?p schema:description ?descJa . FILTER(LANG(?descJa) = "ja") }}
   OPTIONAL {{ ?p schema:description ?descEn . FILTER(LANG(?descEn) = "en") }}
   OPTIONAL {{
@@ -127,6 +129,7 @@ def parse_place(binding: dict, category: str) -> dict:
         "name_ja": name_ja,
         "name_en": value(binding, "nameEn"),
         "name_formal_ja": formal if formal != name_ja else None,
+        "name_kana": value(binding, "nameKana"),
         "lat": lat,
         "lon": lon,
         "founded": str(int(founded)) if founded is not None else None,
