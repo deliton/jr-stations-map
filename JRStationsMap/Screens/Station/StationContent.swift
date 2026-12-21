@@ -4,10 +4,12 @@ struct StationContent: Hashable, Sendable {
     let detail: StationDetail
     let lines: [StationLineItem]
     let fact: TownFact?
-    let hasHistory: Bool
+    let history: StationHistory
     let places: [PlaceSummary]
 
     var hasPlaces: Bool { !places.isEmpty }
+
+    var hasHistory: Bool { !history.isEmpty }
 
     static func load(id: String, from store: (any StationStore)?) async throws -> StationContent? {
         guard let store, let detail = try await store.station(id: id) else { return nil }
@@ -16,7 +18,7 @@ struct StationContent: Hashable, Sendable {
             detail: detail,
             lines: try await lineItems(for: detail, from: store),
             fact: TownFact(town: history.town),
-            hasHistory: !history.isEmpty,
+            history: history,
             places: try await store.places(near: id)
         )
     }
