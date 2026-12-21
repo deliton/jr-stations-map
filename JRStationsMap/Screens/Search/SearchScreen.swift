@@ -53,6 +53,11 @@ struct SearchScreen: View {
                 onSelect: SearchOpener(model: model, recents: recents, router: router).open
             )
             .accessibilityIdentifier("search.results")
+            if !SearchMeta.credits(for: results).isEmpty {
+                ScreenCreditsFooter(credits: SearchMeta.credits(for: results))
+                    .padding(.horizontal, Space.pt16)
+                    .padding(.bottom, Space.pt24)
+            }
         case .failed:
             StatusMessage.failed(retry: model.retry)
         }

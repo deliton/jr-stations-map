@@ -7,7 +7,6 @@ enum LibraryKey: Hashable {
     case places(String)
     case place(String)
     case line(String)
-    case lines
     case placeColumns
     case search(String)
     case nearest(Coordinate, Int)
@@ -87,15 +86,6 @@ actor StationLibrary: StationStore {
 
     func nearestStations(to coordinate: Coordinate, limit: Int) throws -> [NearbyStation] {
         try cached(.nearest(coordinate, limit)) { try loadNearest(to: coordinate, limit: limit) }
-    }
-
-    func allLines() throws -> [LineSummary] {
-        try cached(.lines) {
-            let order = "ORDER BY l.name_kind = 'official', l.kind, l.name_ja"
-            return try database.rows("SELECT \(Self.lineColumns) FROM \(Self.lineTables) \(order)") {
-                Self.line($0, from: 0)
-            }
-        }
     }
 
     private func count(_ sql: String) throws -> Int {

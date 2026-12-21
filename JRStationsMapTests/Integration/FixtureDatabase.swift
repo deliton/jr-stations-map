@@ -20,6 +20,7 @@ enum FixtureDatabase {
             54.8, 'world_heritage', '真言宗の寺。', 'A Shingon temple.', '796年に創建。', 'Founded in 796.',
             '8:00〜17:00', '8:00 to 17:00', '境内は無料', 'Grounds are free', '毎月21日は市', 'Market on the 21st',
             'test', 'CC0-1.0');
+        INSERT INTO place_search VALUES ('P1', '東寺', '教王護国寺', 'とうじ', 'Tōji', 'Tō-ji Toji');
         INSERT INTO station_place VALUES ('S1', 'P1', 1200, 15, NULL, NULL, 1);
         INSERT INTO station_place VALUES ('S2', 'P1', 300, 4, 'S1', 2, 1);
         INSERT INTO photo VALUES ('Toji.jpg', 'place', 'P1', 0, '東寺', 'Tō-ji', 'https://upload.wikimedia.org/960.jpg',
