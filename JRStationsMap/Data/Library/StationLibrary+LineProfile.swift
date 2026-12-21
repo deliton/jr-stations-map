@@ -34,7 +34,7 @@ extension StationLibrary {
     func sections(of id: String) throws -> [LineSection] {
         let sql = """
             SELECT sec.seq, f.name_ja, f.name_en, t.name_ja, t.name_en, \(Self.lineColumns)
-            FROM line_section sec JOIN \(Self.lineTables) ON l.id = sec.official_line_id
+            FROM line_section sec JOIN line l ON l.id = sec.official_line_id JOIN operator o ON o.id = l.operator_id
             JOIN station f ON f.id = sec.from_station_id JOIN station t ON t.id = sec.to_station_id
             WHERE sec.line_id = ?1 ORDER BY sec.seq
             """

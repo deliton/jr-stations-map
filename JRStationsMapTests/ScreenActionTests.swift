@@ -92,7 +92,7 @@ struct ScreenActionTests {
     @Test func searchRowsNameWhatTheyAre() {
         let place = PlaceSearchHit(
             id: "P1", category: "temple", name: PreviewData.kyotoSummary.name, city: PreviewData.kyotoSummary.city)
-        #expect(SearchResult(place: place).meta == PreviewData.kyotoSummary.city)
+        #expect(SearchResult(place: place).meta.english == "Temple · Shimogyō-ku, Kyoto")
         let summary = PreviewData.kyotoSummary
         let station = StationSummary(
             id: summary.id, name: summary.name, reading: nil, coordinate: summary.coordinate, city: nil)
