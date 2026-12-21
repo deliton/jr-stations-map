@@ -61,11 +61,12 @@ struct ExploreEmpty: View {
 }
 
 #Preview("Explore · One category and empty") {
-    VStack(spacing: Space.pt24) {
-        ExploreSection(places: ExploreSample.oneCategory) { _ in }
-        ExploreSection(places: []) { _ in }
+    ScrollView {
+        VStack(spacing: Space.pt24) {
+            ExploreSection(places: ExploreSample.oneCategory) { _ in }
+            ExploreSection(places: []) { _ in }
+        }
+        .padding(Space.pt16)
     }
-    .padding(Space.pt16)
-    .frame(maxHeight: .infinity, alignment: .top)
     .background(Color(.bgPage))
 }

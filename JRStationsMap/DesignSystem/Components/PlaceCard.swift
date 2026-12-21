@@ -177,6 +177,12 @@ struct PlaceGrid: View {
             ForEach(Self.rows(of: places), id: \.self) { row in
                 GridRow {
                     ForEach(row) { PlaceCard(place: $0, onSelect: onSelect) }
+                    if row.count == 1 {
+                        Color.clear
+                            .frame(maxWidth: .infinity)
+                            .gridCellUnsizedAxes(.vertical)
+                            .accessibilityHidden(true)
+                    }
                 }
             }
         }
@@ -189,6 +195,10 @@ struct PlaceGrid: View {
 
 #Preview("PlaceCard · Grid", traits: .sizeThatFitsLayout) {
     PreviewPair { PlaceGrid(places: Place.nearKyoto) { _ in } }
+}
+
+#Preview("PlaceCard · Single", traits: .sizeThatFitsLayout) {
+    PreviewPair { PlaceGrid(places: [Place.nearKyoto[0]]) { _ in } }
 }
 
 #Preview("PlaceCard · Tags", traits: .sizeThatFitsLayout) {
