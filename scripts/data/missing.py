@@ -16,7 +16,7 @@ def located(stations: list[dict]) -> dict[str, list[dict]]:
     by_name: dict[str, list[dict]] = defaultdict(list)
     for station in stations:
         if station["lat"] is not None:
-            by_name[transfers.base_name(station["name_ja"])].append(station)
+            by_name[transfers.match_name(station["name_ja"])].append(station)
     return by_name
 
 
@@ -38,13 +38,13 @@ def split(features: list[dict], stations: list[dict]) -> tuple[dict[str, set[str
     for station in stations:
         if station["status"] in IN_SERVICE:
             for operator in station["operators"]:
-                named[(operator, transfers.base_name(station["name_ja"]))].append(station)
+                named[(operator, transfers.match_name(station["name_ja"]))].append(station)
     first: dict[tuple[str, str], dict] = {}
     places: dict[tuple[str, str], list[tuple[float, float]]] = defaultdict(list)
     seen_near: set[tuple[str, str]] = set()
     joined: dict[str, set[str]] = defaultdict(set)
     for feature in features:
-        key = (feature["operator"], transfers.base_name(feature["name"]))
+        key = (feature["operator"], transfers.match_name(feature["name"]))
         first.setdefault(key, feature)
         places[key].append(feature["point"])
         here = near(by_name.get(key[1], []), feature["point"])
@@ -71,7 +71,7 @@ def run_by_others(binding: dict, jr_qids: set[str]) -> bool:
 
 
 def look_up(absent: list[dict], jr_qids: set[str], request=request_json) -> list[dict]:
-    labels = sorted({transfers.base_name(feature["name"]) + SUFFIX for feature in absent})
+    labels = sorted({name + SUFFIX for feature in absent for name in transfers.spellings(feature["name"])})
     bindings = []
     for start in range(0, len(labels), BATCH):
         bindings += wikidata.run_query(wikidata.labelled_query(labels[start : start + BATCH]), request)
@@ -84,7 +84,7 @@ def look_up(absent: list[dict], jr_qids: set[str], request=request_json) -> list
     )
     found: dict[str, dict] = {}
     for feature in absent:
-        here = near(candidates.get(transfers.base_name(feature["name"]), []), feature["point"])
+        here = near(candidates.get(transfers.match_name(feature["name"]), []), feature["point"])
         if not here:
             continue
         station = min(here, key=lambda s: distance_km((s["lat"], s["lon"]), feature["point"]))

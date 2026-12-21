@@ -10,7 +10,8 @@ from geo import distance_km
 
 TOKYO = (35.681236, 139.767125)
 IN_SERVICE = ("open", "suspended")
-NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}$")
+NUMBER = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?\d{1,3}(?:-\d)?$")
+NUMBER_PREFIX = re.compile(r"^[A-Z]{1,3}(?:-[A-Z]{1,2})?")
 TELEGRAPH = re.compile(r"^[\u30a1-\u30fa\u30fc]{1,4}$")
 SHINKANSEN = "新幹線"
 PREFIX_SHARE = 0.1
@@ -18,6 +19,7 @@ PREFIX_MINIMUM = 3
 DETOUR = 1.25
 DETOUR_KM = 1.0
 DETOUR_HOPS = 8
+SYMBOL_SHARE = 0.5
 
 
 def classify(code: str) -> tuple[str, str]:
@@ -39,8 +41,24 @@ def station_codes(codes: list[dict]) -> dict[str, dict]:
     return {station: {k: sorted(v) for k, v in parts.items()} for station, parts in result.items()}
 
 
+def shared_numbers(codes: dict[str, dict], stations: dict[str, dict]) -> dict[str, dict]:
+    family: dict[str, set[str]] = defaultdict(set)
+    for sid, station in stations.items():
+        if station.get("parent_id"):
+            family[station["parent_id"]].add(sid)
+            family[sid].add(station["parent_id"])
+    result = dict(codes)
+    for sid, relatives in family.items():
+        numbers = set(codes.get(sid, {}).get("number", []))
+        numbers |= {n for other in relatives for n in codes.get(other, {}).get("number", [])}
+        own = codes.get(sid, {"number": [], "telegraph": [], "other": []})
+        result[sid] = {**own, "number": sorted(numbers)}
+    return result
+
+
 def prefix(number: str) -> str:
-    return number.rstrip("0123456789")
+    found = NUMBER_PREFIX.match(number)
+    return found.group(0) if found else number
 
 
 def edges_by_line(adjacency: list[dict], station_lines: list[dict]) -> dict[str, set[frozenset]]:
@@ -185,10 +203,22 @@ def order_graph(graph: dict[str, set[str]], coords: dict[str, tuple[float, float
     return [{**row, "seq": seq} for seq, row in enumerate(rows, start=1)]
 
 
+def longest_run(numbers: list[list[str]], wanted: str) -> int:
+    best = run = 0
+    for station in numbers:
+        run = run + 1 if any(prefix(n) == wanted for n in station) else 0
+        best = max(best, run)
+    return best
+
+
 def line_prefixes(numbers: list[list[str]]) -> dict[str, int]:
     counts = Counter(prefix(n) for station in numbers for n in set(station))
     needed = max(PREFIX_MINIMUM, PREFIX_SHARE * len(numbers))
-    return {p: count for p, count in counts.items() if count >= needed}
+    return {
+        p: count
+        for p, count in counts.items()
+        if count >= needed or (count >= PREFIX_MINIMUM and longest_run(numbers, p) >= PREFIX_MINIMUM)
+    }
 
 
 def numbers_for(rows: list[dict], codes: dict[str, dict], shinkansen: bool = False) -> None:
@@ -197,6 +227,11 @@ def numbers_for(rows: list[dict], codes: dict[str, dict], shinkansen: bool = Fal
     for row, station_numbers in zip(rows, numbers, strict=True):
         matches = sorted((n for n in station_numbers if prefix(n) in prefixes), key=lambda n: -prefixes[prefix(n)])
         row["code"] = matches[0] if matches else None
+
+
+def jr_codes(codes: list[dict], operators: list[dict]) -> list[dict]:
+    jr = {operator["qid"] for operator in operators}
+    return [row for row in codes if not (jr and row.get("operator") and row["operator"] not in jr)]
 
 
 def by_operator(pairs: set[frozenset], station_ops: dict[str, list[str]]) -> dict[str, set[frozenset]]:
@@ -247,14 +282,14 @@ def derive(
     data = line_rules.fold(data, rules)
     stations = {s["id"]: s for s in data["stations"]}
     coords = {sid: (s["lat"], s["lon"]) for sid, s in stations.items()}
-    codes = station_codes(data["codes"])
+    codes = shared_numbers(station_codes(jr_codes(data["codes"], data.get("operators", []))), stations)
     usable = {sid for sid, s in stations.items() if s["lat"] is not None and s["status"] in IN_SERVICE}
     items = {item["id"]: item for item in data["line_items"]}
     combined = combined_edges(data, usable, sections, features)
     signals = {sid for sid, s in stations.items() if line_rules.is_signal(s)}
     graphs = {}
     for key in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
-        pairs = line_rules.contract(combined[key], signals)
+        pairs = line_rules.contract(combined[key], signals | rules.off_line.get(key[0], frozenset()))
         if pairs:
             graphs[key] = graph_of(pairs, coords)
     lines = []
@@ -266,7 +301,50 @@ def derive(
             lines.append({**line, "loop": is_loop(line, graph)})
     lines, missing = popular.apply(lines, definitions, popular.Network(graphs, coords, codes, items))
     lines = [line_rules.colored(line, rules) for line in lines if line_rules.keep(line, items, rules)]
-    return with_towards(under_parents(lines, stations, usable), stations), missing
+    lines = covered(with_symbols(under_parents(lines, stations, usable)))
+    return with_towards(lines, stations), missing
+
+
+def symbol(line: dict) -> str | None:
+    main = [row["code"] for row in line["stations"] if row["branch"] is None]
+    prefixes = Counter(prefix(code) for code in main if code)
+    if len(prefixes) != 1 or sum(prefixes.values()) < SYMBOL_SHARE * len(main):
+        return None
+    return next(iter(prefixes)).removeprefix("JR-")
+
+
+def with_symbols(lines: list[dict]) -> list[dict]:
+    return [{**line, "symbol": symbol(line)} for line in lines]
+
+
+def span(order: list[str], start: str, end: str) -> list[str]:
+    first, last = order.index(start), order.index(end)
+    if last < first and end == order[0]:
+        return order[first:] + [end]
+    return order[min(first, last) : max(first, last) + 1]
+
+
+def section_stops(line: dict) -> dict[str, set[str]]:
+    order = [row["station"] for row in line["stations"]]
+    stops: dict[str, set[str]] = defaultdict(set)
+    for section in line["sections"]:
+        if section["from"] in order and section["to"] in order:
+            stops[section["line"]] |= set(span(order, section["from"], section["to"]))
+    return stops
+
+
+def covered(lines: list[dict]) -> list[dict]:
+    cover: dict[tuple[str, str], str] = {}
+    for line in sorted(lines, key=lambda line: line["id"], reverse=True):
+        for official, stations in section_stops(line).items():
+            cover |= {(official, station): line["id"] for station in stations}
+    return [
+        {
+            **line,
+            "stations": [{**row, "covered_by": cover.get((line["id"], row["station"]))} for row in line["stations"]],
+        }
+        for line in lines
+    ]
 
 
 def is_loop(line: dict, graph: dict[str, set[str]]) -> bool:

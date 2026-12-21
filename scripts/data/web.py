@@ -1,3 +1,4 @@
+import http.client
 import json
 import time
 import urllib.error
@@ -41,7 +42,7 @@ def request_json(
             if error.code not in RETRY_STATUSES or attempt == attempts - 1:
                 raise
             sleep(retry_delay(error, attempt))
-        except (TimeoutError, urllib.error.URLError, json.JSONDecodeError):
+        except (TimeoutError, ConnectionError, urllib.error.URLError, http.client.HTTPException, json.JSONDecodeError):
             if attempt == attempts - 1:
                 raise
             sleep(float(2**attempt))
