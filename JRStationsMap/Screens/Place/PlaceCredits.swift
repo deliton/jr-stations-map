@@ -1,15 +1,13 @@
 import SwiftUI
 
 enum PhotoCredits {
-    struct Key: Hashable {
-        let author: String
-        let license: String
-        let source: URL?
+    static func key(_ photo: Photo) -> String {
+        [photo.author, photo.license, photo.sourceURL?.absoluteString ?? ""].joined(separator: "|")
     }
 
     static func unique(_ photos: [Photo]) -> [Photo] {
-        var seen: Set<Key> = []
-        return photos.filter { seen.insert(Key(author: $0.author, license: $0.license, source: $0.sourceURL)).inserted }
+        var seen: Set<String> = []
+        return photos.filter { seen.insert(key($0)).inserted }
     }
 }
 
