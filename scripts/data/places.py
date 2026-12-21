@@ -51,9 +51,13 @@ def resolve_classes(bindings: list[dict], labels: list[str]) -> dict[str, str]:
     return {label: best[label][1] for label in labels}
 
 
-def heritage_filter(variable: str, qids: list[str]) -> str:
-    values = ", ".join(f"wd:{item}" for item in qids)
-    return f"OPTIONAL {{ ?p wdt:P1435|wdt:P361/wdt:P1435 ?{variable} . FILTER(?{variable} IN ({values})) }}"
+def heritage_filter(variable: str, own: list[str], through_part: list[str]) -> str:
+    marks = ", ".join(f"wd:{item}" for item in own)
+    pattern = f"{{ ?p wdt:P1435 ?{variable} . FILTER(?{variable} IN ({marks})) }}"
+    if through_part:
+        sites = ", ".join(f"wd:{item}" for item in through_part)
+        pattern += f" UNION {{ ?p wdt:P361/wdt:P1435 ?{variable} . FILTER(?{variable} IN ({sites})) }}"
+    return f"OPTIONAL {{ {pattern} }}"
 
 
 def excluded_filter(excluded: list[str]) -> str:
@@ -94,8 +98,8 @@ WHERE {{
   }}
   OPTIONAL {{ ?p p:P2048/psn:P2048/wikibase:quantityAmount ?height }}
   OPTIONAL {{ ?p wdt:P18 ?image }}
-  {heritage_filter("world", heritage["world_heritage"])}
-  {heritage_filter("treasure", heritage["national_treasure"])}
+  {heritage_filter("world", heritage["world_heritage"], heritage["world_heritage"][:1])}
+  {heritage_filter("treasure", heritage["national_treasure"], [])}
 }}
 GROUP BY ?p"""
 

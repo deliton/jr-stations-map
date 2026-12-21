@@ -45,6 +45,12 @@ class PlaceSourceTests(unittest.TestCase):
         self.assertIn("FILTER NOT EXISTS { VALUES ?excluded { wd:Q4 wd:Q5 } ?class wdt:P279* ?excluded }", query)
         self.assertNotIn("?excluded", places.places_query(["Q1"], {"world_heritage": [], "national_treasure": []}, []))
 
+    def test_only_a_whole_world_heritage_site_passes_its_mark_to_its_parts(self) -> None:
+        query = places.places_query(["Q1"], {"world_heritage": ["Q2", "Q3"], "national_treasure": ["Q4"]}, [])
+        self.assertIn("?p wdt:P361/wdt:P1435 ?world . FILTER(?world IN (wd:Q2))", query)
+        self.assertIn("?p wdt:P1435 ?treasure . FILTER(?treasure IN (wd:Q4))", query)
+        self.assertNotIn("?p wdt:P361/wdt:P1435 ?treasure", query)
+
     def test_only_places_near_a_shown_station_are_kept(self) -> None:
         self.assertEqual(sorted(self.places), ["Q70001", "Q70002", "Q70003", "Q70004", "Q70006"])
 
