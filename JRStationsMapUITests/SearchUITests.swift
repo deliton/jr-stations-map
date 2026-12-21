@@ -46,6 +46,38 @@ final class SearchUITests: XCTestCase {
     }
 
     @MainActor
+    func testRomajiWithoutHyphensFindsPlacesAndLines() throws {
+        let app = AppLaunch.app()
+        app.launch()
+        let field = openSearch(in: app)
+        field.typeText("sanyo")
+        let line = AppLaunch.button(in: app, containing: "San’yō Main Line")
+        XCTAssertTrue(line.waitForExistence(timeout: 10))
+        AppLaunch.attach(app, named: "Search results for sanyo", to: self)
+
+        app.buttons["Clear search"].tap()
+        field.typeText("toji")
+        let temple = AppLaunch.button(in: app, containing: "Tō-ji Temple")
+        XCTAssertTrue(temple.waitForExistence(timeout: 10))
+        XCTAssertTrue(temple.label.contains("Temple · "))
+        AppLaunch.attach(app, named: "Search results for toji", to: self)
+        temple.tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "place.Q1046403").waitForExistence(timeout: 10))
+    }
+
+    @MainActor
+    func testStationResultsNameTheirLines() throws {
+        let app = AppLaunch.app()
+        app.launch()
+        let field = openSearch(in: app)
+        field.typeText("kyoto")
+        let kyoto = AppLaunch.button(in: app, containing: "JR Kyoto Line ·")
+        XCTAssertTrue(kyoto.waitForExistence(timeout: 10))
+        XCTAssertTrue(kyoto.label.contains("Kyōto Station"))
+        AppLaunch.attach(app, named: "Station results with their lines", to: self)
+    }
+
+    @MainActor
     private func openSearch(in app: XCUIApplication) -> XCUIElement {
         let bar = app.buttons["home.search"]
         XCTAssertTrue(bar.waitForExistence(timeout: 15))

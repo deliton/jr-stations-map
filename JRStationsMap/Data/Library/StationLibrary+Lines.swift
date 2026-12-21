@@ -47,12 +47,15 @@ extension StationLibrary {
         let select = "SELECT \(Self.lineColumns) FROM \(Self.lineTables) WHERE l.id = ?1"
         guard let line = try database.first(select, [.text(id)], row: { Self.line($0, from: 0) }) else { return nil }
         let sql = """
-            SELECT \(Self.stationColumns), ls.seq, ls.station_code FROM line_station ls
+            SELECT \(Self.stationColumns), ls.seq, ls.station_code, ls.branch, ls.covered_by FROM line_station ls
             JOIN station s ON s.id = ls.station_id WHERE ls.line_id = ?1 ORDER BY ls.seq, s.id
             """
         let stops = try database.rows(sql, [.text(id)]) { row in
-            LineStop(station: Self.summary(row, from: 0), sequence: row.integer(8), code: row.optionalText(9))
+            LineStop(
+                station: Self.summary(row, from: 0), sequence: row.integer(8), code: row.optionalText(9),
+                branch: row.optionalText(10), coveredBy: row.optionalText(11)
+            )
         }
-        return LineProfile(line: line, stops: stops)
+        return try profile(of: line, stops: stops)
     }
 }
