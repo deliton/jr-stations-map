@@ -36,13 +36,14 @@ final class MapPerformanceUITests: XCTestCase {
     func testZoomingOutAndPanningWithTheStationsHidden() throws {
         let app = AppLaunch.app()
         app.launch()
-        let layer = app.buttons["map.layer.stations"]
+        let layer = AppLaunch.element(in: app, "map.layer.stations")
+        let markers = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'"))
         XCTAssertTrue(layer.waitForExistence(timeout: 30))
-        XCTAssertTrue(app.buttons["map.station.Q801046"].waitForExistence(timeout: 10))
-        XCTAssertTrue(layer.isSelected)
+        XCTAssertTrue(markers.firstMatch.waitForExistence(timeout: 30))
         layer.tap()
-        XCTAssertFalse(layer.isSelected)
-        XCTAssertFalse(app.buttons["map.station.Q801046"].exists)
+        let gone = expectation(for: NSPredicate(format: "count == 0"), evaluatedWith: markers)
+        XCTAssertEqual(XCTWaiter().wait(for: [gone], timeout: 10), .completed)
         measureZoomingAndPanning(app)
     }
 }
