@@ -42,14 +42,21 @@ extension StationLibrary {
         try placeColumns().contains("website") ? "website" : "NULL"
     }
 
+    func sourceColumn() throws -> String {
+        try placeColumns().contains("source") ? "source" : "NULL"
+    }
+
     func loadPlace(id: String) throws -> PlaceDetail? {
         let sql = """
             SELECT id, category, name_ja, name_en, name_formal, \(try cityColumns()), lat, lon, founded, height_m,
             heritage, summary_ja, summary_en, history_ja_md, history_en_md, notes_ja_md, notes_en_md,
-            \(try websiteColumn()) FROM place WHERE id = ?1
+            \(try websiteColumn()), \(try sourceColumn()) FROM place WHERE id = ?1
             """
-        guard let place = try database.first(sql, [.text(id)], row: Self.place) else { return nil }
-        return place.with(photos: try photos(owner: "place", id: id), stations: try stations(nearPlace: id))
+        guard var place = try database.first(sql, [.text(id)], row: Self.place) else { return nil }
+        place.photos = try photos(owner: "place", id: id)
+        place.stations = try stations(nearPlace: id)
+        place.sources = try sources(owner: "place", id: id)
+        return place
     }
 
     static func place(_ row: SQLiteRow) -> PlaceDetail {
@@ -70,8 +77,7 @@ extension StationLibrary {
             history: text(14),
             notes: text(16),
             website: row.optionalText(18).flatMap(PlaceDetail.website),
-            photos: [],
-            stations: []
+            dataSource: row.optionalText(19)
         )
     }
 

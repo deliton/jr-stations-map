@@ -12,7 +12,7 @@ struct TitleBlockStyle {
 struct TitleBlock: View {
     let eyebrow: LocalizedText
     let name: LocalizedText
-    let subtitle: LocalizedText
+    let subtitle: LocalizedText?
     var style: TitleBlockStyle = .station
     @Environment(\.locale) private var locale
 
@@ -31,9 +31,11 @@ struct TitleBlock: View {
                     .accessibilityHidden(true)
             }
             .foregroundStyle(Color(.ink))
-            Text(subtitle.resolved(for: locale))
-                .jrTextStyle(.subtitle)
-                .foregroundStyle(Color(.textLabel))
+            if let subtitle {
+                Text(subtitle.resolved(for: locale))
+                    .jrTextStyle(.subtitle)
+                    .foregroundStyle(Color(.textLabel))
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, Space.pt20)

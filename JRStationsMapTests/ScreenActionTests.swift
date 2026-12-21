@@ -36,17 +36,21 @@ struct ScreenActionTests {
         link.open()
         #expect(opened.value == .line(LineSample.kyotoID))
         let place = PlaceStation(station: PreviewData.kyotoSummary, walkMinutes: 15)
-        PlaceStationButton(link: place) { opened.value = $0 }.select()
+        PlaceStationRow(item: PlaceStationItem(link: place, lines: [])) { opened.value = $0 }.select()
         #expect(opened.value == .station("Q801046"))
         CreditsButton(kind: .small) { opened.value = $0 }.select()
         #expect(opened.value == .credits)
     }
 
-    @Test func theWebsiteButtonOpensThePlaceSite() throws {
-        let opened = Box<URL?>(nil)
-        let url = try #require(URL(string: "https://toji.or.jp/"))
-        PlaceWebsiteButton(url: url) { opened.value = $0 }.select()
-        #expect(opened.value == url)
+    @Test func thePlaceButtonsOpenGoogleMapsAndTheWebsite() throws {
+        let opened = Box<[URL]>([])
+        let site = try #require(URL(string: "https://toji.or.jp/"))
+        let maps = try #require(PlaceFacts.mapsURL(for: PlaceSample.place))
+        let actions = PlaceActions(mapsURL: maps, website: site) { opened.value.append($0) }
+        actions.openMaps()
+        actions.openWebsite()
+        PlaceActions(mapsURL: nil, website: nil) { opened.value.append($0) }.openWebsite()
+        #expect(opened.value == [maps, site])
     }
 
     @Test func pickingAResultRemembersTheSearchAndOpensIt() {
