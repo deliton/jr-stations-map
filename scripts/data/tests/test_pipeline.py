@@ -66,7 +66,7 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(6,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(7,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_search_finds_lines_by_reading_and_english(self) -> None:
@@ -88,12 +88,15 @@ class PipelineTests(unittest.TestCase):
                     [("Q70001",)],
                 )
         self.assertEqual(
-            self.query("SELECT place_id FROM place_search WHERE place_search MATCH 'kyoto*'"),
-            [("Q70002",)],
+            self.query("SELECT place_id FROM place_search WHERE place_search MATCH 'kyoto*' ORDER BY place_id"),
+            [("Q70002",), ("osm:way/501",)],
         )
         self.assertEqual(
-            self.query("SELECT place_id, name_kana, name_romaji FROM place_search WHERE name_kana IS NOT NULL"),
-            [("Q70001", "とうじ", "Tōji")],
+            self.query(
+                "SELECT place_id, name_kana, name_romaji FROM place_search "
+                "WHERE name_kana IS NOT NULL ORDER BY place_id"
+            ),
+            [("Q70001", "とうじ", "Tōji"), ("osm:way/501", "きょうとらーめんこうじ", "Kyōtorāmenkōji")],
         )
         self.assertEqual(
             self.query("SELECT place_id FROM place_search WHERE place_search MATCH 'name_en:toji'"),
@@ -191,7 +194,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(6,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(7,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:

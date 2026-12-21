@@ -13,14 +13,17 @@ PLACE_COLUMNS = (
     "heritage",
     "summary_ja",
     "summary_en",
+    "website",
+    "osm_id",
     "qid",
     "source",
     "license",
 )
+LICENSES = {"wikidata": "CC0-1.0", "openstreetmap": "ODbL-1.0"}
 LINK_COLUMNS = ("station_id", "place_id", "distance_m", "walk_min", "via_station_id", "stops", "rank")
 
 
-def place_row(place: dict, license_name: str) -> tuple:
+def place_row(place: dict) -> tuple:
     return (
         place["id"],
         place["category"],
@@ -36,14 +39,16 @@ def place_row(place: dict, license_name: str) -> tuple:
         place["heritage"],
         place["summary_ja"],
         place["summary_en"],
-        place["id"],
-        "wikidata",
-        license_name,
+        place["website"],
+        place["osm_id"],
+        place["qid"],
+        place["source"],
+        LICENSES[place["source"]],
     )
 
 
-def rows(data: dict, license_name: str) -> dict[str, list[tuple]]:
+def rows(data: dict) -> dict[str, list[tuple]]:
     return {
-        "place": [place_row(place, license_name) for place in data["places"]],
+        "place": [place_row(place) for place in data["places"]],
         "station_place": [tuple(link[column] for column in LINK_COLUMNS) for link in data["station_places"]],
     }
