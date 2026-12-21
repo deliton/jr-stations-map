@@ -51,12 +51,20 @@ enum LineSample {
         "Q1056202-jr-east", "水郡線", "Suigun Line", "008000", ends: ["水戸", "Mito", "郡山", "Kōriyama"]
     )
 
+    static let naraShape = [
+        "q`_sEag_|Xsl@]evCly@s_BgCwcBxv@uoBNsaB||@aq@bI}[zt@keBrr@i`CcF_f@iSgQ}iB}r@}s@qi",
+        "C~}@wfAMwOdr@`StdAmTvcAazAkq@sn@qDa{@bh@g}AdFuThWa@bgA",
+    ]
+
+    static let kyotoShape = [
+        "o~wrEw``zXu@v_@ cbptEgnq{XNrO`@s{@ qtxrEso~yX`HnImG}I a}ptEcio{X`VoJjC_h@bTlnBnm",
+        "A`cCh}DzYvuGz{Cna@xoAhnCdkBdrAfnEd`EbeId}FrfCbcEdfFbiBhk@r{AmJ`iArLxs@tvAua@}d@m",
+        "r@iHy[}r@qgBhHlKdA }~asEkfbzXdI~[|}Ahf@mPeC",
+    ]
+
     static let nara = LineProfile(
         line: naraLine, stops: naraStops, symbol: "D",
-        shape: [
-            "q`_sEag_|Xsl@]evCly@s_BgCwcBxv@uoBNsaB||@aq@bI}[zt@keBrr@i`CcF_f@iSgQ}iB}r@}s@qi"
-            + "C~}@wfAMwOdr@`StdAmTvcAazAkq@sn@qDa{@bh@g}AdFuThWa@bgA"
-        ]
+        shape: [naraShape.joined()]
     )
 
     static let kyoto = LineProfile(
@@ -64,15 +72,11 @@ enum LineSample {
         sections: [
             LineSection(
                 sequence: 1, line: tokaidoLine,
-                from: LocalizedText(japanese: "京都駅", english: "Kyōto Station"),
-                to: LocalizedText(japanese: "大阪駅", english: "Ōsaka Station")
+                start: LocalizedText(japanese: "京都駅", english: "Kyōto Station"),
+                end: LocalizedText(japanese: "大阪駅", english: "Ōsaka Station")
             )
         ],
-        shape: (
-            "o~wrEw``zXu@v_@ cbptEgnq{XNrO`@s{@ qtxrEso~yX`HnImG}I a}ptEcio{X`VoJjC_h@bTlnBnm"
-            + "A`cCh}DzYvuGz{Cna@xoAhnCdkBdrAfnEd`EbeId}FrfCbcEdfFbiBhk@r{AmJ`iArLxs@tvAua@}d@m"
-            + "r@iHy[}r@qgBhHlKdA }~asEkfbzXdI~[|}Ahf@mPeC"
-        ).split(separator: " ").map(String.init)
+        shape: kyotoShape.joined().split(separator: " ").map(String.init)
     )
 
     static let tokaido = LineProfile(
@@ -139,14 +143,16 @@ enum LineSample {
         stop(52, "Q1072984", ["神戸駅", "Kōbe Station"], at: [34.679444, 135.178056], "A63").covered(by: kobeID),
     ]
 
-    static let suigunStops: [LineStop] = [
+    static let suigunStops = suigunMain + suigunBranch.map { $0.branching(from: junction) }
+
+    static let suigunMain: [LineStop] = [
         stop(1, "Q909499", ["水戸駅", "Mito Station"], at: [36.370903, 140.475933], nil),
         stop(6, "Q6960095", ["中菅谷駅", "Naka-Sugaya Station"], at: [36.445583, 140.492917], nil),
         stop(7, "Q6357196", ["上菅谷駅", "Kami-Sugaya Station"], at: [36.455361, 140.493194], nil),
         stop(8, "Q5871600", ["常陸鴻巣駅", "Hitachi-Kōnosu Station"], at: [36.4725, 140.467417], nil),
         stop(20, "Q11481693", ["常陸大子駅", "Hitachi-Daigo Station"], at: [36.770972, 140.350806], nil),
         stop(41, "Q385879", ["郡山駅", "Kōriyama Station"], at: [37.397778, 140.388333], nil),
-    ] + suigunBranch.map { $0.branching(from: junction) }
+    ]
 
     static let suigunBranch: [LineStop] = [
         stop(42, "Q6862962", ["南酒出駅", "Minami-Sakaide Station"], at: [36.477361, 140.498472], nil),

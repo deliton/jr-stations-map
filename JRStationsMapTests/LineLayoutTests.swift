@@ -35,8 +35,8 @@ struct LineLayoutTests {
     @Test func coveredStopsBecomeStretchesOfTheirPopularLine() {
         let stretches = LineLayout.stretches(of: LineSample.tokaido)
         #expect(stretches.map(\.line.id) == [LineSample.biwakoID, LineSample.kyotoID, LineSample.kobeID])
-        #expect(stretches.map(\.from.name.japanese) == ["米原駅", "京都駅", "三ノ宮駅"])
-        #expect(stretches.map(\.to.name.japanese) == ["山科駅", "大阪駅", "神戸駅"])
+        #expect(stretches.map(\.start.name.japanese) == ["米原駅", "京都駅", "三ノ宮駅"])
+        #expect(stretches.map(\.end.name.japanese) == ["山科駅", "大阪駅", "神戸駅"])
         #expect(stretches[0].id == "\(LineSample.biwakoID) Q801158")
     }
 
@@ -49,8 +49,8 @@ struct LineLayoutTests {
         ]
         let profile = LineProfile(line: LineSample.tokaidoLine, stops: stops, covering: [LineSample.kyotoLine])
         let stretches = LineLayout.stretches(of: profile)
-        #expect(stretches.map(\.from.id) == ["A", "C"])
-        #expect(stretches.map(\.to.id) == ["A", "C"])
+        #expect(stretches.map(\.start.id) == ["A", "C"])
+        #expect(stretches.map(\.end.id) == ["A", "C"])
         #expect(LineLayout.stretches(of: LineSample.nara).isEmpty)
     }
 

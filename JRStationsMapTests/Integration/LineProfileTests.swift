@@ -14,8 +14,8 @@ struct LineProfileTests {
         #expect(profile.symbol == "A")
         let section = try #require(profile.sections.first)
         #expect(section.line.id == Self.tokaidoWest)
-        #expect(section.from.japanese == "京都駅")
-        #expect(section.to.japanese == "大阪駅")
+        #expect(section.start.japanese == "京都駅")
+        #expect(section.end.japanese == "大阪駅")
         #expect(profile.stops.first?.code == "JR-A31")
         #expect(profile.covering.isEmpty)
     }
@@ -27,8 +27,8 @@ struct LineProfileTests {
         #expect(profile.covering.map(\.name.japanese) == ["琵琶湖線", "JR京都線", "JR宝塚線", "JR神戸線"])
         let stretches = LineLayout.stretches(of: profile)
         let kyoto = try #require(stretches.first { $0.line.id == Self.kyotoLine })
-        #expect(kyoto.from.name.japanese == "京都駅")
-        #expect(kyoto.to.name.japanese == "大阪駅")
+        #expect(kyoto.start.name.japanese == "京都駅")
+        #expect(kyoto.end.name.japanese == "大阪駅")
     }
 
     @Test func branchesAreGroupedUnderTheirJunction() async throws {

@@ -101,8 +101,8 @@ struct LineLinkRow: View {
         onOpen(.line(line.id))
     }
 
-    static func span(from: LocalizedText, to: LocalizedText) -> LocalizedText {
-        LocalizedText(japanese: "\(from.japanese) → \(to.japanese)", english: "\(from.english) → \(to.english)")
+    static func span(_ start: LocalizedText, _ end: LocalizedText) -> LocalizedText {
+        LocalizedText(japanese: "\(start.japanese) → \(end.japanese)", english: "\(start.english) → \(end.english)")
     }
 }
 
@@ -116,7 +116,7 @@ struct LineRelations: View {
             LineCard(title: "正式な路線") {
                 ForEach(profile.sections) { section in
                     LineLinkRow(
-                        line: section.line, detail: LineLinkRow.span(from: section.from, to: section.to),
+                        line: section.line, detail: LineLinkRow.span(section.start, section.end),
                         identifier: "line.section.\(section.sequence)", onOpen: onOpen
                     )
                 }
@@ -125,7 +125,7 @@ struct LineRelations: View {
             LineCard(title: "通称で呼ばれる区間") {
                 ForEach(stretches) { stretch in
                     LineLinkRow(
-                        line: stretch.line, detail: LineLinkRow.span(from: stretch.from.name, to: stretch.to.name),
+                        line: stretch.line, detail: LineLinkRow.span(stretch.start.name, stretch.end.name),
                         identifier: "line.stretch.\(stretch.line.id)", onOpen: onOpen
                     )
                 }

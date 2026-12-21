@@ -42,8 +42,8 @@ extension StationLibrary {
             LineSection(
                 sequence: row.integer(0),
                 line: Self.line(row, from: 5),
-                from: LocalizedText(japanese: row.text(1), translation: row.optionalText(2)),
-                to: LocalizedText(japanese: row.text(3), translation: row.optionalText(4))
+                start: LocalizedText(japanese: row.text(1), translation: row.optionalText(2)),
+                end: LocalizedText(japanese: row.text(3), translation: row.optionalText(4))
             )
         }
     }

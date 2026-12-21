@@ -41,8 +41,8 @@ struct LineStop: Identifiable, Hashable, Sendable {
 struct LineSection: Identifiable, Hashable, Sendable {
     let sequence: Int
     let line: LineSummary
-    let from: LocalizedText
-    let to: LocalizedText
+    let start: LocalizedText
+    let end: LocalizedText
 
     var id: Int { sequence }
 }

@@ -14,10 +14,10 @@ struct LineStopGroup: Identifiable, Hashable {
 
 struct CoveredStretch: Identifiable, Hashable {
     let line: LineSummary
-    let from: StationSummary
-    let to: StationSummary
+    let start: StationSummary
+    let end: StationSummary
 
-    var id: String { "\(line.id) \(from.id)" }
+    var id: String { "\(line.id) \(start.id)" }
 }
 
 enum LineLayout {
@@ -69,7 +69,7 @@ enum LineLayout {
         guard let first = run.first, let last = run.last,
             let line = profile.covering.first(where: { $0.id == first.coveredBy })
         else { return nil }
-        return CoveredStretch(line: line, from: first.station, to: last.station)
+        return CoveredStretch(line: line, start: first.station, end: last.station)
     }
 
     static func number(_ code: String?) -> String? {
