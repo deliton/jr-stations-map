@@ -1,6 +1,19 @@
 import Foundation
 import Observation
 
+@MainActor
+struct SearchOpener {
+    let model: SearchModel
+    let recents: RecentSearchStore
+    let router: Router
+
+    func open(_ result: SearchResult) {
+        guard let route = result.route else { return }
+        recents.add(model.text)
+        router.open(route)
+    }
+}
+
 enum SearchState: Equatable {
     case idle
     case searching(String)
@@ -25,6 +38,10 @@ final class SearchModel {
 
     var trigger: String {
         "\(attempt) \(text)"
+    }
+
+    func pick(_ recent: String) {
+        text = recent
     }
 
     func retry() {

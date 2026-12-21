@@ -116,15 +116,16 @@ extension StationLibrary {
     }
 
     func loadNearest(to coordinate: Coordinate, limit: Int) throws -> [NearbyStation] {
+        var found: [NearbyStation] = []
         for span in [0.05, 0.25, 1.0, 5.0] {
-            let found = try stations(around: coordinate, span: span)
+            found = try stations(around: coordinate, span: span)
                 .map { NearbyStation(station: $0, meters: coordinate.meters(to: $0.coordinate)) }
                 .sorted { $0.meters < $1.meters }
-            if found.count >= limit || span == 5.0 {
-                return Array(found.prefix(limit))
+            if found.count >= limit {
+                break
             }
         }
-        return []
+        return Array(found.prefix(limit))
     }
 
     func stations(around coordinate: Coordinate, span: Double) throws -> [StationSummary] {

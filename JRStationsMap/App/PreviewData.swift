@@ -1,10 +1,15 @@
 import Foundation
 
 enum PreviewData {
-    static let library: any StationStore = (try? StationLibrary.bundled()) ?? MissingStore()
+    static let library = store(in: .main)
 
-    static var recentDefaults: UserDefaults {
-        let defaults = UserDefaults(suiteName: "preview.recent") ?? .standard
+    static func store(in bundle: Bundle) -> any StationStore {
+        guard let library = try? StationLibrary.bundled(in: bundle) else { return MissingStore() }
+        return library
+    }
+
+    static func recentDefaults() -> UserDefaults {
+        let defaults = UserDefaults()
         defaults.set(["Fushimi Inari", "Arashiyama", "Nara Line"], forKey: RecentSearchStore.key)
         return defaults
     }

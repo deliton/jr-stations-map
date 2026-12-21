@@ -51,8 +51,14 @@ enum StationFacts {
         return stats
     }
 
-    static func eyebrow(for detail: StationDetail) -> LocalizedText? {
-        detail.summary.city ?? detail.prefecture
+    static func eyebrow(for detail: StationDetail) -> LocalizedText {
+        if let city = detail.summary.city {
+            return city
+        }
+        if let prefecture = detail.prefecture {
+            return prefecture
+        }
+        return detail.summary.name
     }
 
     static func subtitle(for detail: StationDetail) -> LocalizedText {

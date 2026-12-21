@@ -1,8 +1,12 @@
 import Foundation
 
-enum LineKind: String, Hashable, Sendable {
+enum LineKind: Hashable, Sendable {
     case conventional
     case shinkansen
+
+    init(data: String) {
+        self = data == "shinkansen" ? .shinkansen : .conventional
+    }
 }
 
 struct LineSummary: Identifiable, Hashable, Sendable {
@@ -32,9 +36,7 @@ struct LineStop: Identifiable, Hashable, Sendable {
     var id: String { "\(sequence) \(station.id)" }
 }
 
-struct LineProfile: Identifiable, Hashable, Sendable {
+struct LineProfile: Hashable, Sendable {
     let line: LineSummary
     let stops: [LineStop]
-
-    var id: String { line.id }
 }

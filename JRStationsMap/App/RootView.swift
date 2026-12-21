@@ -19,7 +19,7 @@ struct RootView: View {
             case .ready:
                 AppNavigation(router: model.router, recents: model.recents).transition(.screen)
             case .failed:
-                StatusMessage.failed(retry: retry)
+                StatusMessage.failed(retry: model.retry)
                     .frame(maxHeight: .infinity)
                     .background(Color(.bgPage))
                     .transition(.settle)
@@ -29,9 +29,5 @@ struct RootView: View {
         .environment(\.stationStore, model.store)
         .environment(\.photoStore, model.photos)
         .task { await model.start() }
-    }
-
-    private func retry() {
-        Task { await model.start() }
     }
 }

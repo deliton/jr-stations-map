@@ -66,7 +66,8 @@ extension StationLibrary {
     func stations(nearPlace id: String) throws -> [PlaceStation] {
         let sql = """
             SELECT \(Self.stationColumns), sp.walk_min FROM station_place sp
-            JOIN station s ON s.id = sp.station_id WHERE sp.place_id = ?1 ORDER BY sp.walk_min, s.id LIMIT 3
+            JOIN station s ON s.id = sp.station_id WHERE sp.place_id = ?1 AND sp.via_station_id IS NULL
+            ORDER BY sp.distance_m, s.id LIMIT 3
             """
         return try database.rows(sql, [.text(id)]) { row in
             PlaceStation(station: Self.summary(row, from: 0), walkMinutes: row.integer(8))

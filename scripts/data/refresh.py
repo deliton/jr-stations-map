@@ -14,6 +14,7 @@ import line_rules
 import lines
 import missing
 import mlit
+import places
 import popular
 import romaji
 import shapes
@@ -70,6 +71,16 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
     }
 
 
+def place_counts(stations: list[dict], links: list[dict]) -> dict[str, int]:
+    linked = {row["station_id"] for row in links}
+    return {"shown_with_places": sum(1 for s in stations if is_shown(s) and s["id"] in linked)}
+
+
+def with_places(new: dict, request) -> dict:
+    shown = [station for station in new["stations"] if is_shown(station)]
+    return new | places.collect(shown, new["lines"], request or request_json)
+
+
 def coverage(new: dict) -> dict[str, dict[str, int]]:
     with_photo = {p["owner_id"] for p in new["photos"]}
     with_others = {row["station"] for row in new["other_lines"]}
@@ -80,6 +91,7 @@ def coverage(new: dict) -> dict[str, dict[str, int]]:
         on_line = {row["station"] for line in own for row in line["stations"]}
         stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
         result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped)
+        result[operator] |= place_counts(stations, new["station_places"])
     return result
 
 
@@ -109,6 +121,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["other_lines"] = transfers.other_lines(stations, list(others))
+    new = with_places(new, request)
     new["coverage"] = coverage(new)
     return new
 

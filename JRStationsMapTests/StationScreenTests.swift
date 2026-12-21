@@ -36,7 +36,7 @@ struct FakeStationStore: StationStore {
     }
 
     func line(id: String) async throws -> LineProfile? {
-        profiles.first { $0.id == id }
+        profiles.first { $0.line.id == id }
     }
 
     func search(_ query: String) async throws -> SearchResults {
@@ -97,8 +97,8 @@ struct StationScreenTests {
         let subtitle = StationFacts.subtitle(for: StationSample.kyoto)
         #expect(subtitle.japanese == "きょうとえき · JR東海・JR西日本")
         #expect(subtitle.english == "きょうとえき · JR Central and JR West")
-        #expect(StationFacts.eyebrow(for: StationSample.kyoto)?.english == "Shimogyō-ku, Kyoto")
-        #expect(StationFacts.eyebrow(for: Self.bare) == nil)
+        #expect(StationFacts.eyebrow(for: StationSample.kyoto).english == "Shimogyō-ku, Kyoto")
+        #expect(StationFacts.eyebrow(for: Self.bare) == Self.bare.summary.name)
         #expect(StationFacts.subtitle(for: Self.bare).japanese.isEmpty)
     }
 

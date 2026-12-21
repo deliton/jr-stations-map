@@ -15,4 +15,18 @@ final class PlaceScreenUITests: XCTestCase {
         app.buttons["screen.back"].tap()
         XCTAssertTrue(app.buttons["home.search"].waitForExistence(timeout: 10))
     }
+
+    @MainActor
+    func testKyotoTowerOpensWithItsNearestStation() throws {
+        let app = AppLaunch.app(route: "place/Q1201304")
+        app.launch()
+
+        XCTAssertTrue(AppLaunch.element(in: app, "place.Q1201304").waitForExistence(timeout: 15))
+        XCTAssertTrue(app.staticTexts["Kyoto Tower"].exists)
+        AppLaunch.attach(app, named: "Kyoto Tower", to: self)
+        let station = app.buttons["place.station.Q801046"]
+        XCTAssertTrue(station.waitForExistence(timeout: 5))
+        station.tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 10))
+    }
 }

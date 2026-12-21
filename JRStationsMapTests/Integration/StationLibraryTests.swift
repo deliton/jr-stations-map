@@ -13,7 +13,8 @@ struct StationLibraryTests {
         #expect(info.stationCount > 4000)
         #expect(info.fetchedOn != nil)
         #expect(info.attribution?.contains("Wikidata") == true)
-        #expect(info.hasPlaces == (info.placeCount > 0))
+        #expect(info.schemaVersion >= 4)
+        #expect(info.hasPlaces)
     }
 
     @Test func kyotoStationCarriesItsNamesCodesAndCompanies() async throws {
@@ -120,7 +121,7 @@ struct StationLibraryTests {
     @Test func theLibraryAnswersThroughTheStoreProtocol() async throws {
         let store: any StationStore = try StationLibrary.bundled()
         #expect(try await store.history(stationID: Self.kyoto).events.isEmpty == false)
-        #expect(try await store.places(near: Self.kyoto).isEmpty)
+        #expect(try await store.places(near: Self.kyoto).first?.name.english == "Kyoto Tower")
         let near = try await store.nearestStations(to: Coordinate(latitude: 34.9855, longitude: 135.7586), limit: 1)
         #expect(near.first?.id == Self.kyoto)
     }

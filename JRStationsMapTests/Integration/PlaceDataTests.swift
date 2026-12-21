@@ -33,6 +33,7 @@ struct PlaceDataTests {
         #expect(place.admission?.japanese == "境内は無料")
         #expect(place.notes?.english == "Market on the 21st")
         #expect(place.photos.map(\.author) == ["Someone"])
+        #expect(place.stations.count == 1)
         let station = try #require(place.stations.first)
         #expect(station.station.name.english == "Tōjimae Station")
         #expect(station.walkMinutes == 15)
@@ -54,5 +55,18 @@ struct PlaceDataTests {
         let other = try #require(station.otherLines.first)
         #expect(other.operatorName == LocalizedText(japanese: "近畿日本鉄道", english: "Kintetsu"))
         #expect(other.lineName.english == "Kyoto Line")
+        #expect(station.photos.isEmpty)
+    }
+
+    @Test func kyotoTowerComesFromTheBundledData() async throws {
+        let library = try StationLibrary.bundled()
+        let tower = try #require(try await library.place(id: "Q1201304"))
+        #expect(tower.name.japanese == "京都タワー")
+        #expect(tower.city?.english == "Shimogyō-ku, Kyoto")
+        #expect(tower.stations.map(\.station.id).first == StationLibraryTests.kyoto)
+        #expect(tower.stations.map(\.walkMinutes) == [4, 19, 22])
+        let nearby = try await library.places(near: StationLibraryTests.kyoto)
+        #expect(nearby.count > 5)
+        #expect(nearby.map(\.walkMinutes).first == 4)
     }
 }

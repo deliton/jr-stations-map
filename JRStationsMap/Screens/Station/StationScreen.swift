@@ -38,7 +38,7 @@ struct StationOverview: View {
             VStack(alignment: .leading, spacing: Space.pt16) {
                 StationPhotoHero(photos: detail.photos)
                 TitleBlock(
-                    eyebrow: StationFacts.eyebrow(for: detail) ?? detail.summary.name,
+                    eyebrow: StationFacts.eyebrow(for: detail),
                     name: detail.summary.name,
                     subtitle: StationFacts.subtitle(for: detail)
                 )

@@ -16,6 +16,9 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 | `other_lines.json` | Other companies' lines at each station: same station name in N02 within 500 m | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
 | `line_shapes.json` | Track geometry per line at two zoom levels, Google encoded polylines | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
 | `photos.json` | One photo per station: thumbnail URLs, size, Japanese and English captions, author, license, link to the file page | Wikimedia Commons | per photo, see each entry |
+| `places.json` | Temples, shrines, castles, gardens, viewpoints, museums and places to eat near the shown stations: names, coordinates, founding year, height, World Heritage, short description, city | Wikidata | CC0 1.0 |
+| `station_places.json` | Which places each shown station lists, with distance, walking time, the station to ride to and the rank on its list (computed, see below) | computed from Wikidata | CC0 1.0 |
+| `place_photos.json` | One photo per place, with the same fields as `photos.json` | Wikimedia Commons | per photo, see each entry |
 | `coverage.json` | Per company: how many stations have coordinates, an English name, kana, station codes, an opening date, adjacent stations and a photo | computed | CC0 1.0 |
 | `meta.json` | Date of the last fetch that changed something | computed | CC0 1.0 |
 
@@ -59,15 +62,26 @@ Japanese is the base and English is the translation, in every table. Japanese co
 - **Rapid sections:** a popular section with `"stops": "numbered"` keeps only the stations that carry the line's number prefix (中央線快速 stops at 四ツ谷 but not 信濃町), plus its two ends.
 - **Shapes:** a line takes the N02 sections of the same company and kind whose line name matches after `本線` becomes `線` (`山陽本線` and `山陽線`). Lines that N02 names differently (popular names such as 埼京線) take the sections of the same company that lie along their stations. Sections are joined end to end and simplified to about 200 m and 20 m.
 
+## Places near stations
+
+The Explore and Place screens read the `place`, `station_place` and `photo` (with `owner_type` `place`) tables.
+
+- **Which places:** every Wikidata item located in Japan (P17) with coordinates and a Japanese Wikipedia article that is an instance (P31) of one of these classes or a subclass: Buddhist temple (`temple`), Shinto shrine (`shrine`), Japanese castle (`castle`), Japanese garden (`garden`), observation tower and observation deck (`view`), museum (`museum`), restaurant and marketplace (`food`, leaving out inns, which take the old post towns with them, and restaurant chains, which are companies). The classes are looked up by their English label, the item with the most sitelinks winning a shared label, and the refresh stops when a label finds no class or a category finds no place. An item in two categories takes the first in that order. Items with an end date (P576, P3999) are left out. The Japanese Wikipedia article is the bar for being worth a visit; it keeps out the tens of thousands of small shrines and temples Wikidata also lists.
+- **Fields:** Japanese and English labels, official name (P1448) when it differs from the label, Wikidata's short description in both languages as the summary, founding year (P571, only when given to the year or better), height in metres (P2048), `heritage` `world_heritage` when the item is a World Heritage Site or part of one (P1435), or is part of (P361) an item that is a World Heritage Site, otherwise `national_treasure` when the item itself is a National Treasure of Japan (a sub-temple does not take the mark of its head temple), city from P131 as for stations, and the photo (P18) with its Commons credit. A place is kept only when at least one station lists it.
+- **Walking:** each shown station lists up to 12 places within 1,500 m in a straight line. When more are in reach, World Heritage places come first, then National Treasures, then the places with the most Wikipedia language editions. The list is in order of distance. `walk_min` is the straight-line distance times 1.2 for the street detour, at 80 m a minute, so 1,500 m is 23 minutes.
+- **A few stops away:** after the walking list, a station lists up to 3 places that are within 800 m of a station one or two stops away on the same line and are not on its own walking list. Only World Heritage places, National Treasures and places with at least 10 Wikipedia language editions count, so a station is not sent two stops for a small shrine. `via_station_id` is the station to ride to, `stops` the number of stops, and `distance_m` and `walk_min` the walk from that station.
+- **Not in Wikidata:** opening hours, admission fees, longer history and more than one photo per place are not filled in; the `hours_*`, `admission_*`, `history_*` and `notes_*` columns stay empty.
+
 ## Attribution
 
 - Station data: Wikidata contributors, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). No attribution is required; the app credits Wikidata anyway.
 - Line shapes and other companies' lines: 「国土数値情報（鉄道データ）」（国土交通省）, edition in `meta.json`, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The shapes are simplified and matched to Wikidata lines (processed data). The app has to show this credit wherever it draws the lines.
+- Places: Wikidata contributors, CC0 1.0, like the station data.
 - Photos: the image files stay on Wikimedia Commons. Only their metadata is stored here. Every photo the app shows must display its `author`, `license` and a link to `source_url`. Photos without a license name or an author are left out.
 
 ## Refreshing
 
-The **Data refresh** workflow runs on the 1st of every month and on demand. It fetches Wikidata (one SPARQL query per company) and Commons (50 files per request), compares the result with these files by station ID, and opens a pull request when anything changed. The run stops without writing anything when Commons answers a request with an error instead of photos, or when more than 5% of a company's stations (`--max-loss`) are missing from Wikidata with no merge, closure or transfer to explain it, which is what an empty answer or a vandalised operator item looks like. On a pull request, the `data:refresh` label runs the same refresh and commits the result to that branch.
+The **Data refresh** workflow runs on the 1st of every month and on demand. It fetches Wikidata (one SPARQL query per company, and one per place category) and Commons (50 files per request), compares the result with these files by station ID, and opens a pull request when anything changed. The run stops without writing anything when Commons answers a request with an error instead of photos, or when more than 5% of a company's stations (`--max-loss`) are missing from Wikidata with no merge, closure or transfer to explain it, which is what an empty answer or a vandalised operator item looks like. On a pull request, the `data:refresh` label runs the same refresh and commits the result to that branch.
 
 When a change to the database reaches `main`, the **Data release** workflow publishes it as a GitHub Release asset named `data-YYYY.MM.DD`, with a `manifest.json` holding its size and SHA-256.
 

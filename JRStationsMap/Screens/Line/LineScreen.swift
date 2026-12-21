@@ -35,9 +35,7 @@ struct LineShell: View {
                     .foregroundStyle(Color(.textLabel))
                 LazyVStack(spacing: 0) {
                     ForEach(profile.stops) { stop in
-                        LineStopRow(stop: stop, color: RailLine(profile.line).color) {
-                            router.open(.station(stop.station.id))
-                        }
+                        LineStopRow(stop: stop, color: RailLine(profile.line).color, onOpen: router.open)
                     }
                 }
                 .background(Color(.surface), in: RoundedRectangle(cornerRadius: Radius.pt18, style: .continuous))
@@ -53,11 +51,11 @@ struct LineShell: View {
 struct LineStopRow: View {
     let stop: LineStop
     let color: Color
-    let action: () -> Void
+    let onOpen: (Route) -> Void
     @Environment(\.locale) private var locale
 
     var body: some View {
-        Button(action: action) {
+        Button(action: select) {
             HStack(spacing: Space.pt14) {
                 Circle()
                     .strokeBorder(color, lineWidth: 4)
@@ -83,6 +81,10 @@ struct LineStopRow: View {
         }
         .buttonStyle(SearchRowStyle())
         .accessibilityIdentifier("line.stop.\(stop.station.id)")
+    }
+
+    func select() {
+        onOpen(.station(stop.station.id))
     }
 }
 

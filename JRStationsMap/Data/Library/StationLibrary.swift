@@ -43,10 +43,12 @@ actor StationLibrary: StationStore {
 
     func dataset() throws -> DatasetInfo {
         try cached(.dataset) {
-            let meta = Dictionary(
-                try database.rows("SELECT key, value FROM dataset_meta") { ($0.text(0), $0.text(1)) },
-                uniquingKeysWith: { first, _ in first }
-            )
+            var meta: [String: String] = [:]
+            for (key, value) in try database.rows(
+                "SELECT key, value FROM dataset_meta", row: { ($0.text(0), $0.text(1)) })
+            {
+                meta[key] = value
+            }
             return DatasetInfo(
                 schemaVersion: try database.userVersion,
                 fetchedOn: meta["fetched_on"],
@@ -97,6 +99,6 @@ actor StationLibrary: StationStore {
     }
 
     private func count(_ sql: String) throws -> Int {
-        try database.rows(sql) { $0.integer(0) }.first ?? 0
+        try database.rows(sql) { $0.integer(0) }.reduce(0, +)
     }
 }
