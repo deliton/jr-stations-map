@@ -102,7 +102,9 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     definitions = popular.load()
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
-    raw["codes"] = station_rules.with_numbers(raw["codes"], fixes["numbers"], {s["id"] for s in stations})
+    known = {s["id"] for s in stations}
+    raw["codes"] = station_rules.with_numbers(raw["codes"], fixes["numbers"], known)
+    raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
     raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
     found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)

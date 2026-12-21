@@ -13,7 +13,7 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 | `lines.json` | One line per Wikidata line and JR company, plus the popular line names, with stations in order and the end stations in Japanese and English (computed, see below) | computed from Wikidata | CC0 1.0 |
 | `popular_missing.json` | Popular line names from `scripts/data/popular_lines.json` that could not be built, and why | computed | CC0 1.0 |
 | `admin.json` | The administrative areas each station is in (P131), two levels up, with Japanese and English labels | Wikidata | CC0 1.0 |
-| `interchanges.json` | Stations each station is an interchange with (P833, either direction), with their Japanese labels | Wikidata | CC0 1.0 |
+| `interchanges.json` | Stations each station is an interchange with (P833, either direction), with their Japanese labels, plus the `interchanges` of `scripts/data/station_rules.json` (connections a JR company lists and Wikidata lacks, such as 高速神戸 and ハーバーランド at 神戸) | Wikidata, JR company station pages | CC0 1.0 |
 | `other_lines.json` | Other companies' lines at each station: a N02 station within 500 m with the same name or the name of one of its interchange stations | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
 | `line_shapes.json` | Track geometry per line at two zoom levels, Google encoded polylines | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
 | `photos.json` | One photo per station: thumbnail URLs, size, Japanese and English captions, author, license, link to the file page | Wikimedia Commons | per photo, see each entry |

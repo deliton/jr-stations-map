@@ -134,6 +134,16 @@ class StationRuleTests(unittest.TestCase):
         result = station_rules.with_numbers(codes, numbers, {"Q1", "Q2"})
         self.assertEqual([(r["station"], r["code"]) for r in result], [("Q1", "JR-H 20"), ("Q2", "JR-H21")])
 
+    def test_interchanges_the_company_lists_join_the_ones_from_wikidata(self) -> None:
+        wikidata_rows = [{"station": "Q1", "other": "Q9", "name_ja": "東梅田駅"}]
+        extra = [
+            {"station": "Q1", "name_ja": "東梅田駅"},
+            {"station": "Q1", "name_ja": "高速神戸駅"},
+            {"station": "Q7", "name_ja": "どこか駅"},
+        ]
+        rows = station_rules.with_interchanges(wikidata_rows, extra, {"Q1"})
+        self.assertEqual([(r["station"], r["name_ja"]) for r in rows], [("Q1", "高速神戸駅"), ("Q1", "東梅田駅")])
+
     def test_a_closure_announced_by_the_company_closes_a_station_wikidata_still_has_open(self) -> None:
         stations = [{"id": "Q1", "status": "open"}, {"id": "Q2", "status": "open"}, {"id": "Q3", "status": "merged"}]
         closed = [{"station": "Q1"}, {"station": "Q3"}]
@@ -191,9 +201,9 @@ class BundledDataTests(unittest.TestCase):
         closed = {entry["station"] for entry in self.rules["closed"]}
         self.assertEqual(sorted(s["id"] for s in self.shown() if s["id"] in closed), [])
 
-    def test_osaka_sannomiya_and_sapporo_list_their_other_companies(self) -> None:
+    def test_osaka_sannomiya_sapporo_and_kobe_list_their_other_companies(self) -> None:
         with_others = {row["station"] for row in self.others}
-        self.assertEqual({"Q801694", "Q14616729", "Q801404"} - with_others, set())
+        self.assertEqual({"Q801694", "Q14616729", "Q801404", "Q1072984"} - with_others, set())
 
     def test_the_database_holds_no_signal_station(self) -> None:
         connection = sqlite3.connect(f"file:{DATABASE}?mode=ro", uri=True)

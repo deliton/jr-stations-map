@@ -21,3 +21,13 @@ def with_numbers(codes: list[dict], numbers: list[dict], known: set[str]) -> lis
 def with_closures(stations: list[dict], closed: list[dict]) -> list[dict]:
     ids = {entry["station"] for entry in closed}
     return [{**s, "status": "closed"} if s["id"] in ids and s["status"] == "open" else s for s in stations]
+
+
+def with_interchanges(interchanges: list[dict], extra: list[dict], known: set[str]) -> list[dict]:
+    have = {(row["station"], row["name_ja"]) for row in interchanges}
+    added = [
+        {"station": entry["station"], "other": None, "name_ja": entry["name_ja"]}
+        for entry in extra
+        if entry["station"] in known and (entry["station"], entry["name_ja"]) not in have
+    ]
+    return sorted(interchanges + added, key=lambda row: (row["station"], row["other"] or "", row["name_ja"]))
