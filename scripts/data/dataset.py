@@ -15,10 +15,14 @@ TABLES = (
     "admin",
     "other_lines",
     "interchanges",
+    "places",
+    "place_photos",
+    "station_places",
 )
 STATION_LICENSE = "CC0-1.0"
 ATTRIBUTION = (
     "Station data: Wikidata contributors, CC0 1.0. "
+    "Places: Wikidata contributors, CC0 1.0. "
     "Photos: Wikimedia Commons, author and license shown with each photo. "
     "Line shapes: 「国土数値情報（鉄道データ）」（国土交通省）, CC BY 4.0, processed."
 )

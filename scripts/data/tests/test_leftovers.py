@@ -7,6 +7,7 @@ import build_db
 import line_rules
 import lines
 import missing
+import refresh
 import station_rules
 import transfers
 import wikidata
@@ -204,6 +205,12 @@ class BundledDataTests(unittest.TestCase):
     def test_osaka_sannomiya_sapporo_and_kobe_list_their_other_companies(self) -> None:
         with_others = {row["station"] for row in self.others}
         self.assertEqual({"Q801694", "Q14616729", "Q801404", "Q1072984"} - with_others, set())
+
+    def test_places_hang_only_on_shown_stations(self) -> None:
+        links = json.loads((DATA / "station_places.json").read_text(encoding="utf-8"))
+        used = {row["station_id"] for row in links} | {row["via_station_id"] for row in links if row["via_station_id"]}
+        hidden = sorted(self.stations[sid]["name_ja"] for sid in used if not refresh.is_shown(self.stations[sid]))
+        self.assertEqual(hidden, [])
 
     def test_the_database_holds_no_signal_station(self) -> None:
         connection = sqlite3.connect(f"file:{DATABASE}?mode=ro", uri=True)

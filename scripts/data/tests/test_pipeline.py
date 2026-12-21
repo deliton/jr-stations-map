@@ -54,7 +54,7 @@ class PipelineTests(unittest.TestCase):
             ],
         )
         self.assertEqual(
-            self.query("SELECT author, license, checked_at FROM photo"),
+            self.query("SELECT author, license, checked_at FROM photo WHERE owner_type = 'station'"),
             [
                 ("Example Author", "CC BY-SA 4.0", "2027-01-01"),
             ],
@@ -65,7 +65,7 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(3,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(4,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def write_text(self, records: dict[str, dict]) -> None:
@@ -146,7 +146,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(3,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(4,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:
