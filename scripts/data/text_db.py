@@ -2,6 +2,8 @@ import json
 import sqlite3
 from pathlib import Path
 
+import romaji
+
 TOWN_COLUMNS = ("id", "name_ja", "name_en", "source_url", "history_url", "revision", "license")
 SOURCE_COLUMNS = (
     "owner_type",
@@ -18,6 +20,10 @@ SOURCE_COLUMNS = (
 )
 EVENT_COLUMNS = ("seq", "year", "body_ja", "body_en", "source_id")
 TERM_COLUMNS = ("station_id", "seq", "term_ja", "term_reading", "term_en", "body_ja", "body_en", "source_id")
+HIGHLIGHT_COLUMNS = ("town_id", "seq", "title_ja", "title_en", "body_ja", "body_en", "source_id")
+STORY_COLUMNS = ("id", "title_ja", "title_en", "intro_ja", "intro_en", "today_ja", "today_en", "source_ids")
+STORY_PARTS = ("title", "intro", "today")
+GLOSSARY_MAX = 6
 
 
 def insert(connection: sqlite3.Connection, table: str, columns: tuple[str, ...], rows: list[tuple]) -> None:
@@ -55,9 +61,17 @@ def event_rows(owner_id: str, events: list[dict]) -> list[tuple]:
 
 def highlight_rows(town: dict) -> list[tuple]:
     return [
-        (town["town_id"], seq, item["ja"], item.get("en"), item["source"])
+        (town["town_id"], seq, item.get("title_ja"), item.get("title_en"), item["ja"], item.get("en"), item["source"])
         for seq, item in enumerate(town["highlights"])
     ]
+
+
+def glossary(station: dict) -> list[dict]:
+    terms: list[dict] = []
+    for term in [*station["glossary"], *((station.get("story") or {}).get("glossary") or [])]:
+        if term["term_ja"] not in {kept["term_ja"] for kept in terms} and len(terms) < GLOSSARY_MAX:
+            terms.append(term)
+    return terms
 
 
 def term_rows(station: dict) -> list[tuple]:
@@ -72,7 +86,38 @@ def term_rows(station: dict) -> list[tuple]:
             term.get("en"),
             term["source"],
         )
-        for seq, term in enumerate(station["glossary"])
+        for seq, term in enumerate(glossary(station))
+    ]
+
+
+def story_row(station: dict) -> tuple | None:
+    story = station.get("story") or {}
+    parts = [story.get(key) for key in STORY_PARTS]
+    if not any(parts):
+        return None
+    texts = [value for part in parts for value in ((part["ja"], part.get("en")) if part else (None, None))]
+    used = sorted({source for part in parts if part for source in part.get("sources", [])})
+    return (station["station_id"], *texts, " ".join(used))
+
+
+def kana_rows(stations: list[dict]) -> list[tuple]:
+    return [
+        (
+            station["kana"]["kana"],
+            romaji.romanize(station["kana"]["kana"]),
+            station["station_id"],
+            station["kana"]["name_ja"],
+        )
+        for station in stations
+        if station.get("kana")
+    ]
+
+
+def building_rows(stations: list[dict]) -> list[tuple]:
+    return [
+        (station["story"]["building"]["year"], station["station_id"])
+        for station in stations
+        if (station.get("story") or {}).get("building")
     ]
 
 
@@ -121,7 +166,7 @@ def fill_towns(connection: sqlite3.Connection, towns: list[dict], notices: Notic
     events = [row for town in towns for row in event_rows(town["town_id"], town["timeline"])]
     insert(connection, "town_event", ("town_id", *EVENT_COLUMNS), events)
     highlights = [row for town in towns for row in highlight_rows(town)]
-    insert(connection, "town_highlight", ("town_id", "seq", "body_ja", "body_en", "source_id"), highlights)
+    insert(connection, "town_highlight", HIGHLIGHT_COLUMNS, highlights)
     sources = [row for town in towns for row in source_rows("town", town["town_id"], town, notices)]
     insert(connection, "text_source", SOURCE_COLUMNS, sources)
 
@@ -146,12 +191,59 @@ def with_parent_fallback(records: list[dict], parents: dict[str, str | None]) ->
     return [*own.values(), *inherited.values()]
 
 
+def with_story_sources(station: dict) -> dict:
+    extra = (station.get("story") or {}).get("extra_sources") or []
+    own = {source["id"] for source in station["sources"]}
+    return station | {"sources": [*station["sources"], *(source for source in extra if source["id"] not in own)]}
+
+
 def fill_stations(connection: sqlite3.Connection, stations: list[dict], notices: Notices) -> None:
     connection.executemany("UPDATE station SET about_ja = ?, about_en = ? WHERE id = ?", about_rows(stations))
     events = [row for station in stations for row in event_rows(station["station_id"], station["timeline"])]
     insert(connection, "station_event", ("station_id", *EVENT_COLUMNS), events)
     insert(connection, "station_glossary_term", TERM_COLUMNS, [row for s in stations for row in term_rows(s)])
-    sources = [row for s in stations for row in source_rows("station", s["station_id"], s, notices)]
+    insert(connection, "story", STORY_COLUMNS, [row for s in stations if (row := story_row(s))])
+    sources = [row for s in stations for row in source_rows("station", s["station_id"], with_story_sources(s), notices)]
+    insert(connection, "text_source", SOURCE_COLUMNS, sources)
+    fill_names(connection, stations)
+
+
+def fill_names(connection: sqlite3.Connection, stations: list[dict]) -> None:
+    blank = "(name_kana IS NULL OR name_kana = '')"
+    rows = kana_rows(stations)
+    connection.executemany(
+        f"UPDATE station SET name_kana = ?, name_romaji = ? WHERE id = ? AND name_ja = ? AND {blank}", rows
+    )
+    connection.executemany(
+        f"UPDATE station_search SET name_kana = (SELECT name_kana FROM station WHERE id = ?1) "
+        f"WHERE station_id = ?1 AND {blank}",
+        [(row[2],) for row in rows],
+    )
+    connection.executemany(
+        "UPDATE station SET building_year = ? WHERE id = ? AND building_year IS NULL", building_rows(stations)
+    )
+
+
+def place_rows(places: list[dict], known: set[str]) -> list[tuple]:
+    return [
+        (history_markdown(place, "ja"), history_markdown(place, "en"), place["place_id"])
+        for place in places
+        if place["place_id"] in known and place["history"]
+    ]
+
+
+def history_markdown(place: dict, key: str) -> str | None:
+    texts = [item.get(key) for item in place["history"]]
+    return "\n\n".join(texts) if texts and all(texts) else None
+
+
+def fill_places(connection: sqlite3.Connection, data_dir: Path, notices: Notices) -> None:
+    known = {row[0] for row in connection.execute("SELECT id FROM place")}
+    places = [place for place in text_records(data_dir, "places") if place["place_id"] in known and place["history"]]
+    connection.executemany(
+        "UPDATE place SET history_ja_md = ?, history_en_md = ? WHERE id = ?", place_rows(places, known)
+    )
+    sources = [row for place in places for row in source_rows("place", place["place_id"], place, notices)]
     insert(connection, "text_source", SOURCE_COLUMNS, sources)
 
 
@@ -163,4 +255,5 @@ def fill(connection: sqlite3.Connection, data_dir: Path, parents: dict[str, str 
     fill_stations(connection, with_parent_fallback(records, parents), notices)
     links = town_links(records, {town["town_id"] for town in towns}, parents)
     insert(connection, "station_town", ("station_id", "town_id"), links)
+    fill_places(connection, data_dir, notices)
     insert(connection, "text_notice", ("id", "body_ja", "body_en"), notices.rows())

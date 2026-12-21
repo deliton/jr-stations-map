@@ -9,7 +9,7 @@ import places_db
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 SKIPPED_TABLES = ("sqlite_", "station_search")
 
 STATION_COLUMNS = (

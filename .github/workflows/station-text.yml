@@ -17,6 +17,14 @@ on:
       workers:
         description: Stations and towns processed at the same time
         default: "8"
+      part:
+        description: text writes station and town text; more adds History headers, glossary, curiosity titles, building years, readings, missing English and place histories
+        type: choice
+        options: [text, more]
+        default: text
+      more_parts:
+        description: With part more, the parts to run (stations towns places)
+        default: stations towns places
   pull_request:
     types: [labeled]
 
@@ -59,6 +67,8 @@ jobs:
           INPUT_MODE: ${{ inputs.mode }}
           INPUT_MAX_USD: ${{ inputs.max_usd }}
           INPUT_WORKERS: ${{ inputs.workers }}
+          INPUT_PART: ${{ inputs.part }}
+          INPUT_MORE_PARTS: ${{ inputs.more_parts }}
         run: |
           if [ "$EVENT" = "pull_request" ]; then
             stations="$SAMPLE_STATIONS"
@@ -80,11 +90,14 @@ jobs:
             echo "mode=$mode"
             echo "max_usd=$max_usd"
             echo "workers=$workers"
+            echo "part=${INPUT_PART:-text}"
+            echo "more_parts=${INPUT_MORE_PARTS:-stations towns places}"
           } >> "$GITHUB_OUTPUT"
       - name: Install the Anthropic SDK
         if: steps.choice.outputs.mode == 'live'
         run: pip install -r scripts/data/requirements-text.txt
       - name: Fetch, extract and rewrite
+        if: steps.choice.outputs.part == 'text'
         env:
           STATIONS: ${{ steps.choice.outputs.stations }}
           MODE: ${{ steps.choice.outputs.mode }}
@@ -99,6 +112,22 @@ jobs:
             --stations "${ids[@]}"
           tee -a "$GITHUB_STEP_SUMMARY" < build/text-report.md
           python scripts/data/text_weak.py --text data/text --limit 20 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Add the History header, titles, readings, missing English and place histories
+        if: steps.choice.outputs.part == 'more'
+        env:
+          STATIONS: ${{ steps.choice.outputs.stations }}
+          MODE: ${{ steps.choice.outputs.mode }}
+          MAX_USD: ${{ steps.choice.outputs.max_usd }}
+          WORKERS: ${{ steps.choice.outputs.workers }}
+          PARTS: ${{ steps.choice.outputs.more_parts }}
+          ANTHROPIC_API_KEY: ${{ steps.choice.outputs.mode == 'live' && secrets.ANTHROPIC_API_KEY || '' }}
+        run: |
+          mkdir -p build
+          read -r -a ids <<< "$STATIONS"
+          read -r -a parts <<< "$PARTS"
+          python scripts/data/text_more.py --data data --out data/text --mode "$MODE" --max-usd "$MAX_USD" --workers "$WORKERS" \
+            --report build/text-report.md --save-replies build/text-replies --parts "${parts[@]}" --stations "${ids[@]}"
+          tee -a "$GITHUB_STEP_SUMMARY" < build/text-report.md
       - name: Show the prompts
         run: |
           shopt -s nullglob
@@ -112,6 +141,7 @@ jobs:
         env:
           BRANCH: ${{ github.event.pull_request.head.ref || github.ref_name }}
           MODE: ${{ steps.choice.outputs.mode }}
+          PART: ${{ steps.choice.outputs.part }}
         run: |
           python scripts/data/build_db.py --data data --database JRStationsMap/Stations/jr-stations.sqlite
           git add data/text JRStationsMap/Stations/jr-stations.sqlite
@@ -121,7 +151,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh station text from Japanese Wikipedia ($MODE)"
+          git commit -m "Refresh station text from Japanese Wikipedia ($PART, $MODE)"
           git push origin "HEAD:$BRANCH"
       - name: Remove the label
         if: always() && github.event_name == 'pull_request'

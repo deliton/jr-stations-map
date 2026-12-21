@@ -1,4 +1,4 @@
-PRAGMA user_version = 4;
+PRAGMA user_version = 5;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -168,10 +168,13 @@ CREATE TABLE photo (
 
 CREATE TABLE story (
     id TEXT PRIMARY KEY,
-    title_ja TEXT NOT NULL,
+    title_ja TEXT,
     title_en TEXT,
     intro_ja TEXT,
-    intro_en TEXT
+    intro_en TEXT,
+    today_ja TEXT,
+    today_en TEXT,
+    source_ids TEXT NOT NULL
 );
 
 CREATE TABLE story_event (
@@ -213,6 +216,8 @@ CREATE TABLE town_event (
 CREATE TABLE town_highlight (
     town_id TEXT NOT NULL REFERENCES town (id),
     seq INTEGER NOT NULL,
+    title_ja TEXT,
+    title_en TEXT,
     body_ja TEXT NOT NULL,
     body_en TEXT,
     source_id TEXT NOT NULL,
@@ -253,7 +258,7 @@ CREATE TABLE text_notice (
 );
 
 CREATE TABLE text_source (
-    owner_type TEXT NOT NULL CHECK (owner_type IN ('station', 'town')),
+    owner_type TEXT NOT NULL CHECK (owner_type IN ('station', 'town', 'place')),
     owner_id TEXT NOT NULL,
     source_id TEXT NOT NULL,
     title TEXT NOT NULL,
