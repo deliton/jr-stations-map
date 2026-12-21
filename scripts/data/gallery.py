@@ -1,5 +1,6 @@
 import concurrent.futures
 import re
+import sys
 from dataclasses import dataclass
 
 import commons
@@ -111,8 +112,10 @@ def collect(
     kept = {owner["id"]: before[owner["id"]] for owner in owners if settled(owner, before.get(owner["id"], []), kind)}
     fresh = [owner for owner in owners if owner["id"] not in kept]
     listing = listed([owner["commons_category"] for owner in fresh if owner.get("commons_category")], request, workers)
+    print(f"photos: {len(kept)} galleries kept, {len(listing)} categories listed", file=sys.stderr, flush=True)
     files = with_subcategories(listing, kind, request, workers)
     picks = {owner["id"]: shortlist(owner, files.get(owner.get("commons_category") or "", []), kind) for owner in fresh}
     picks |= kept
     found = commons.fetch_photos([name for names in picks.values() for name in names], request, workers)
+    print(f"photos: credits for {len(found)} files", file=sys.stderr, flush=True)
     return [row for owner in owners for row in rows(owner["id"], picks[owner["id"]], found, kind.count)]
