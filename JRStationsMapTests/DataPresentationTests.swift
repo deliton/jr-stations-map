@@ -46,6 +46,16 @@ struct DataPresentationTests {
         #expect(SearchGroup.groups(for: .none("x")).isEmpty)
     }
 
+    @MainActor @Test func creditRowsAddTheFetchDate() async throws {
+        let dataset = try await StationLibrary.bundled().dataset()
+        let rows = CreditsShell.rows(for: dataset)
+        #expect(rows.count == dataset.credits.count + 1)
+        #expect(rows.last?.value.japanese == dataset.fetchedOn)
+        let undated = DatasetInfo(
+            schemaVersion: 4, fetchedOn: nil, attribution: "A: B.", stationCount: 0, placeCount: 0)
+        #expect(CreditsShell.rows(for: undated).map(\.key.english) == ["A"])
+    }
+
     @Test func missingStoreHasNothing() async throws {
         let store = MissingStore()
         await #expect(throws: StationDatabaseError.open("missing")) { try await store.dataset() }

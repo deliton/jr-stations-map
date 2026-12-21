@@ -14,6 +14,16 @@ enum PreviewData {
         return defaults
     }
 
+    static let dataset = DatasetInfo(
+        schemaVersion: 4,
+        fetchedOn: "2026-12-21",
+        attribution: "Station data: Wikidata contributors, CC0 1.0. Places: Wikidata contributors, CC0 1.0. "
+            + "Photos: Wikimedia Commons, author and license shown with each photo. "
+            + "Line shapes: 「国土数値情報（鉄道データ）」（国土交通省）, CC BY 4.0, processed.",
+        stationCount: 4593,
+        placeCount: 6016
+    )
+
     static let kyotoSummary = StationSummary(
         id: "Q801046",
         name: LocalizedText(japanese: "京都駅", english: "Kyōto Station"),

@@ -32,4 +32,21 @@ struct DatasetInfo: Hashable, Sendable {
     var hasPlaces: Bool {
         placeCount > 0
     }
+
+    var credits: [DataCredit] {
+        (attribution ?? "").components(separatedBy: ". ").compactMap(DataCredit.init(sentence:))
+    }
+}
+
+struct DataCredit: Hashable, Sendable {
+    let subject: String
+    let source: String
+
+    init?(sentence: String) {
+        let text = sentence.trimmingCharacters(in: CharacterSet.whitespacesAndNewlines.union(["."]))
+        guard !text.isEmpty else { return nil }
+        let parts = text.components(separatedBy: ": ")
+        subject = parts.count > 1 ? parts[0] : ""
+        source = parts.dropFirst(parts.count > 1 ? 1 : 0).joined(separator: ": ")
+    }
 }

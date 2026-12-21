@@ -7,13 +7,14 @@ struct RouteTests {
         ("station/Q801046", Route.station("Q801046")),
         ("place/Q1", Route.place("Q1")),
         ("line/Q1157044-jr-west", Route.line("Q1157044-jr-west")),
+        ("credits", Route.credits),
     ])
     func pathsRoundTrip(path: String, route: Route) {
         #expect(Route(path: path) == route)
         #expect(route.path == path)
     }
 
-    @Test(arguments: ["", "station", "station/", "town/Q1", "/Q1"])
+    @Test(arguments: ["", "station", "station/", "town/Q1", "/Q1", "credits/Q1", "credit"])
     func unknownPathsAreNoRoute(path: String) {
         #expect(Route(path: path) == nil)
     }

@@ -5,7 +5,7 @@ import Testing
 
 struct PlaceDataTests {
     @Test func placesNearAStationComeInRankOrder() async throws {
-        let library = try StationLibrary(url: FixtureDatabase.make(withCity: true))
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: true))
         let places = try await library.places(near: "S1")
         let place = try #require(places.first)
         #expect(place.id == "P1")
@@ -19,18 +19,17 @@ struct PlaceDataTests {
     }
 
     @Test(arguments: [true, false])
-    func aPlaceCarriesItsTextPhotosAndStations(withCity: Bool) async throws {
-        let library = try StationLibrary(url: FixtureDatabase.make(withCity: withCity))
+    func aPlaceCarriesItsTextPhotosAndStations(latest: Bool) async throws {
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: latest))
         let place = try #require(try await library.place(id: "P1"))
-        #expect(place.city?.english == (withCity ? "Minami-ku, Kyoto" : nil))
+        #expect(place.city?.english == (latest ? "Minami-ku, Kyoto" : nil))
         #expect(place.formalName == "教王護国寺")
         #expect(place.founded == "796")
         #expect(place.heightMeters == 54.8)
         #expect(place.heritage == "world_heritage")
         #expect(place.summary?.english == "A Shingon temple.")
         #expect(place.history?.japanese == "796年に創建。")
-        #expect(place.hours?.english == "8:00 to 17:00")
-        #expect(place.admission?.japanese == "境内は無料")
+        #expect(place.website?.absoluteString == (latest ? "https://toji.or.jp/" : nil))
         #expect(place.notes?.english == "Market on the 21st")
         #expect(place.photos.map(\.author) == ["Someone"])
         #expect(place.stations.count == 1)
@@ -40,7 +39,7 @@ struct PlaceDataTests {
     }
 
     @Test func placesAreFoundBySearch() async throws {
-        let library = try StationLibrary(url: FixtureDatabase.make(withCity: true))
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: true))
         let results = try await library.search("Tō-ji")
         let hit = try #require(results.places.first)
         #expect(hit.id == "P1")
@@ -49,7 +48,7 @@ struct PlaceDataTests {
     }
 
     @Test func stationsKeepTheirBuildingYearAndOtherCompanies() async throws {
-        let library = try StationLibrary(url: FixtureDatabase.make(withCity: true))
+        let library = try StationLibrary(url: FixtureDatabase.make(latest: true))
         let station = try #require(try await library.station(id: "S1"))
         #expect(station.buildingYear == 1997)
         let other = try #require(station.otherLines.first)
@@ -68,5 +67,34 @@ struct PlaceDataTests {
         let nearby = try await library.places(near: StationLibraryTests.kyoto)
         #expect(nearby.count > 5)
         #expect(nearby.map(\.walkMinutes).first == 4)
+    }
+
+    @Test(arguments: [
+        ("https://toji.or.jp/", true),
+        ("HTTP://example.com/a", true),
+        ("javascript:alert(1)", false),
+        ("mailto:a@example.com", false),
+        ("not a site", false),
+        ("", false),
+    ])
+    func onlyWebAddressesBecomeWebsites(text: String, isSite: Bool) {
+        #expect((PlaceDetail.website(text) != nil) == isSite)
+    }
+
+    @Test func creditsComeFromTheBundledAttribution() async throws {
+        let dataset = try await StationLibrary.bundled().dataset()
+        #expect(dataset.credits.map(\.subject).contains("Line shapes"))
+        #expect(dataset.credits.allSatisfy { !$0.source.isEmpty && !$0.source.hasSuffix(".") })
+    }
+
+    @Test func creditsKeepSentencesWithoutASubject() {
+        let info = DatasetInfo(
+            schemaVersion: 4, fetchedOn: nil, attribution: "Maps: OpenStreetMap contributors, ODbL. Thanks to all. ",
+            stationCount: 0, placeCount: 0
+        )
+        #expect(info.credits.map(\.subject) == ["Maps", ""])
+        #expect(info.credits.map(\.source) == ["OpenStreetMap contributors, ODbL", "Thanks to all"])
+        let empty = DatasetInfo(schemaVersion: 4, fetchedOn: nil, attribution: nil, stationCount: 0, placeCount: 0)
+        #expect(empty.credits.isEmpty)
     }
 }
