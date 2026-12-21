@@ -10,6 +10,7 @@ import commons
 import dataset
 import diff
 import history
+import line_rules
 import lines
 import missing
 import mlit
@@ -101,7 +102,9 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     definitions = popular.load()
     known = {s["id"] for s in stations}
     moved = history.redirects(popular.endpoints(definitions) - known, request or request_json)
-    new["lines"], new["popular_missing"] = lines.derive(new, popular.follow(definitions, moved), sections, features)
+    new["lines"], new["popular_missing"] = lines.derive(
+        new, popular.follow(definitions, moved), sections, features, line_rules.load()
+    )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["other_lines"] = transfers.other_lines(stations, list(others))
