@@ -98,7 +98,23 @@ struct LineProfileTests {
         let sketch = TraceSketch(trace: trace, frame: frame)
         let card = CGRect(origin: .zero, size: frame.size)
         let main = sketch.marks.filter(\.isMain)
-        return !main.isEmpty && sketch.paths.allSatisfy { $0.allSatisfy(card.contains) }
+        let isDrawn = !main.isEmpty && sketch.paths.allSatisfy { $0.allSatisfy(card.contains) }
+        return isDrawn && names(of: sketch, sitClearIn: card)
+    }
+
+    static func names(of sketch: TraceSketch, sitClearIn card: CGRect) -> Bool {
+        let rings = sketch.marks.map(\.ring)
+        let texts = sketch.marks.map { mark in
+            let count = CGFloat(StopName.short(mark.name.english).count)
+            let size = mark.isMain ? CGSize(width: count * 8, height: 17) : CGSize(width: count * 6.5, height: 14)
+            return (size: size, isMain: mark.isMain)
+        }
+        let line = sketch.paths.flatMap { TraceCurve.samples(along: $0, every: 3) }
+        let boxes = TraceLabels(size: card.size, line: line, rings: rings).place(texts)
+        return zip(boxes, sketch.marks).allSatisfy { box, mark in
+            guard let box else { return !mark.isMain }
+            return card.contains(box) && !rings.contains(where: box.intersects)
+        }
     }
 
     @Test func theOtherLinesAroundAreDrawnBehind() async throws {

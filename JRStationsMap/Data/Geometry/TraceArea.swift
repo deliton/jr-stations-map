@@ -48,7 +48,7 @@ struct TraceArea: Hashable {
 }
 
 struct TraceFrame: Hashable {
-    static let inset = CGSize(width: 30, height: 26)
+    static let inset = CGSize(width: 30, height: 30)
     static let heights: ClosedRange<CGFloat> = 170...280
 
     let area: TraceArea

@@ -83,10 +83,10 @@ struct TraceFrameTests {
     @Test func theCardGrowsForTallLinesWithinItsLimits() {
         #expect(TraceFrame(area: wide, width: 361).size == CGSize(width: 361, height: TraceFrame.heights.lowerBound))
         #expect(TraceFrame(area: tall, width: 361).size == CGSize(width: 361, height: TraceFrame.heights.upperBound))
-        let even = TraceArea(south: 35, north: 35.6, west: 135, east: 136)
+        let even = TraceArea(south: 35, north: 35.5, west: 135, east: 136)
         let frame = TraceFrame(area: even, width: 361)
         #expect(TraceFrame.heights.contains(frame.size.height))
-        let top = frame.point(Coordinate(latitude: 35.6, longitude: 135))
+        let top = frame.point(Coordinate(latitude: 35.5, longitude: 135))
         #expect(abs(top.x - TraceFrame.inset.width) < 0.001)
         #expect(abs(top.y - TraceFrame.inset.height) < 0.001)
     }

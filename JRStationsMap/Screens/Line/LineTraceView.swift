@@ -39,11 +39,13 @@ struct LineTraceView: View {
         .accessibilityIdentifier("line.trace")
     }
 
-    func drawLines(of sketch: TraceSketch, in context: GraphicsContext) {
-        for line in sketch.nearby {
-            let path = Path { $0.addLines(line) }
-            context.stroke(path, with: .color(Color(.mapLabel).opacity(0.13)), style: Self.stroke(1.5))
+    private func drawLines(of sketch: TraceSketch, in context: GraphicsContext) {
+        let network = Path { path in
+            for line in sketch.nearby {
+                path.addLines(line)
+            }
         }
+        context.stroke(network, with: .color(Color(.mapLabel).opacity(0.13)), style: Self.stroke(1.5))
         let curves = sketch.paths.map(TraceCurve.path)
         for curve in curves {
             context.stroke(curve, with: .color(Color(.mapBg)), style: Self.stroke(TraceSketch.lineWidth + 4))
@@ -53,7 +55,7 @@ struct LineTraceView: View {
         }
     }
 
-    func drawDots(of sketch: TraceSketch, in context: GraphicsContext) {
+    private func drawDots(of sketch: TraceSketch, in context: GraphicsContext) {
         if let radius = sketch.dotRadius {
             for dot in sketch.dots {
                 context.fill(Self.dot(at: dot, radius: radius), with: .color(.white))
@@ -66,7 +68,7 @@ struct LineTraceView: View {
         }
     }
 
-    func drawNames(of sketch: TraceSketch, size: CGSize, in context: GraphicsContext) {
+    private func drawNames(of sketch: TraceSketch, size: CGSize, in context: GraphicsContext) {
         let texts = sketch.marks.map { mark in
             Text(verbatim: StopName.short(mark.name.resolved(for: locale)))
                 .font((mark.isMain ? JRTextStyle.mapStation : JRTextStyle.smallLabel).font)
