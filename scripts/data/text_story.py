@@ -5,8 +5,8 @@ import text_ai
 import text_dates
 import text_names
 
-STORY_VERSION = 1
-TITLES_VERSION = 1
+STORY_VERSION = 2
+TITLES_VERSION = 2
 RETRANSLATE_VERSION = 1
 TITLE_CHARS = 30
 STORY_CHARS = 200
@@ -26,7 +26,8 @@ STORY_SYSTEM = (
 （「である」で結ばない）。quotes に根拠の文を写し、source に資料の id を入れる。
 - intro: 見出しの下に置く紹介文を1〜2文、150字以内。駅の周りが歴史の中でどんな場所だったかを書く。
 - today: 今の駅の様子を1〜2文、150字以内。今の駅舎、乗り入れる路線、駅の周りの今の様子など、\
-S1 が今のこととして書いていることだけを書く。quotes は S1 から写す。
+S1 が今のこととして書いていることだけを書く。所在地は市区町村までにし、丁目・番地は書かない。\
+これからの予定は書かない。quotes は S1 から写す。
 - glossary: 資料の文がその意味を説明している語を、下に示す既にある語を除いて最大{room}件。\
 text は quotes の言葉を使った1文の説明。資料が意味を説明していない語は入れない。
 - building: 今の駅舎（駅ビル）が完成した、または使われ始めた年。S1 にその文があれば year にその西暦、\
@@ -78,6 +79,9 @@ unless they tell what happened in the past."""
 LIST_TRANSLATE_NOTE = """
 The text is a list under "items". Return one translation for each item, in the same order, in "items"."""
 
+TITLE_TRANSLATE_NOTE = """
+Each item is a short heading: start it with a capital letter, write no full stop, and keep it under eight words."""
+
 RETRY_NOTE = """
 An earlier translation of these items was not used, for these reasons: {reasons}. Avoid them."""
 
@@ -121,8 +125,11 @@ def story_translate_request(story: dict, names: dict[str, dict]) -> dict:
     return translate({"names": visible_names(names), "text": text}, STORY_TRANSLATE_SCHEMA, STORY_TRANSLATE_NOTE)
 
 
-def list_translate_request(items: list[str], names: dict[str, dict], reasons: list[str] | None = None) -> dict:
-    note = LIST_TRANSLATE_NOTE + (RETRY_NOTE.replace("{reasons}", "; ".join(sorted(set(reasons)))) if reasons else "")
+def list_translate_request(
+    items: list[str], names: dict[str, dict], reasons: list[str] | None = None, headings: bool = False
+) -> dict:
+    note = LIST_TRANSLATE_NOTE + (TITLE_TRANSLATE_NOTE if headings else "")
+    note += RETRY_NOTE.replace("{reasons}", "; ".join(sorted(set(reasons)))) if reasons else ""
     return translate({"names": visible_names(names), "text": {"items": items}}, LIST_TRANSLATE_SCHEMA, note)
 
 

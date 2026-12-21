@@ -15,8 +15,8 @@ import text_sources
 import text_story
 
 PARTS = ("stations", "towns", "places")
-STORY_OUTPUT = 1500
-STORY_TRANSLATION = (1500, 800)
+STORY_OUTPUT = 2500
+STORY_TRANSLATION = (1500, 1500)
 TITLES_OUTPUT = 300
 TITLES_TRANSLATION = (800, 300)
 ITEM_OUTPUT = 150
@@ -214,7 +214,7 @@ def apply_titles(job: dict, model, settings: dict) -> None:
     english = iter([])
     if kept:
         names = text_story.name_table(kept, job["sources"], job["labels"])
-        en = model.complete(f"{job['id']}-titles-en", text_story.list_translate_request(kept, names))
+        en = model.complete(f"{job['id']}-titles-en", text_story.list_translate_request(kept, names, headings=True))
         english = iter(text_story.checked_list(kept, en, names, job["sources"]))
     for item, title in zip(record["highlights"], titles, strict=True):
         item["title_ja"] = title

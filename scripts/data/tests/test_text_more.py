@@ -302,6 +302,7 @@ class TitleAndReadingTests(unittest.TestCase):
         request = text_story.list_translate_request(["紹介"], {}, text_story.rejected_reasons(record))
         self.assertIn("Japanese left in English", request["system"])
         self.assertNotIn("earlier translation", text_story.list_translate_request(["紹介"], {})["system"])
+        self.assertIn("short heading", text_story.list_translate_request(["紹介"], {}, headings=True)["system"])
 
 
 class PlaceTextTests(unittest.TestCase):
