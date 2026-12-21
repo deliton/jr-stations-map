@@ -14,6 +14,7 @@ import line_rules
 import lines
 import missing
 import mlit
+import places
 import popular
 import romaji
 import shapes
@@ -74,12 +75,14 @@ def coverage(new: dict) -> dict[str, dict[str, int]]:
     with_photo = {p["owner_id"] for p in new["photos"]}
     with_others = {row["station"] for row in new["other_lines"]}
     shaped = {shape["line"] for shape in new["line_shapes"]}
+    linked = {row["station_id"] for row in new["station_places"]}
     result = {}
     for operator in [o["id"] for o in new["operators"]] + ["all"]:
         own = [line for line in new["lines"] if operator in ("all", line["operator"])]
         on_line = {row["station"] for line in own for row in line["stations"]}
         stations = [s for s in new["stations"] if operator in ("all", *s["operators"])]
-        result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped)
+        nearby = {"shown_with_places": sum(1 for s in stations if is_shown(s) and s["id"] in linked)}
+        result[operator] = counts(stations, with_photo, on_line, with_others) | line_counts(own, shaped) | nearby
     return result
 
 
@@ -109,6 +112,7 @@ def collect(sections: list[dict], others: list[dict] = (), request=None, feature
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     new["other_lines"] = transfers.other_lines(stations, list(others))
+    new.update(places.collect([s for s in stations if is_shown(s)], new["lines"], request or request_json))
     new["coverage"] = coverage(new)
     return new
 
