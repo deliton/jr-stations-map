@@ -118,8 +118,9 @@ class ChangesTests(unittest.TestCase):
         self.assertEqual(self.row("Q7"), ("removed", "2027-02-01", None))
 
     def test_a_commons_error_stops_the_refresh(self) -> None:
-        with self.assertRaisesRegex(commons.CommonsError, "maxlag"):
+        with mock.patch.object(commons, "pause") as pause, self.assertRaisesRegex(commons.CommonsError, "maxlag"):
             refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=world(commons_error=True))
+        self.assertEqual([call.args[0] for call in pause.call_args_list], list(commons.MAXLAG_WAITS))
 
     def test_a_popular_line_follows_a_merged_end_station(self) -> None:
         definition = {

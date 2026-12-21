@@ -1,5 +1,5 @@
 import admin
-import commons
+import gallery
 import nearby
 from web import request_json
 from wikidata import parse_point, photo_file, qid, run_query, sort_key, value
@@ -72,7 +72,7 @@ def places_query(roots: list[str], heritage: dict[str, list[str]], excluded: lis
     return f"""SELECT ?p (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?formal) AS ?formalJa)
   (SAMPLE(?kana) AS ?nameKana) (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn)
   (SAMPLE(?coord) AS ?location)
-  (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo)
+  (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo) (SAMPLE(?commons) AS ?commonsCategory)
   (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage) (COUNT(?treasure) AS ?nationalTreasure)
 WHERE {{
   hint:Query hint:optimizer "None" .
@@ -100,6 +100,7 @@ WHERE {{
   }}
   OPTIONAL {{ ?p p:P2048/psn:P2048/wikibase:quantityAmount ?height }}
   OPTIONAL {{ ?p wdt:P18 ?image }}
+  OPTIONAL {{ ?p wdt:P373 ?commons }}
   {heritage_filter("world", heritage["world_heritage"], heritage["world_heritage"][:1])}
   {heritage_filter("treasure", heritage["national_treasure"], [])}
 }}
@@ -138,6 +139,7 @@ def parse_place(binding: dict, category: str) -> dict:
         "summary_ja": value(binding, "summaryJa"),
         "summary_en": value(binding, "summaryEn"),
         "photo": photo_file(value(binding, "photo")),
+        "commons_category": value(binding, "commonsCategory"),
         "sitelinks": int(number(binding, "sitelinks") or 0),
     }
 
@@ -174,7 +176,7 @@ def with_city(places: list[dict], request=request_json) -> list[dict]:
 
 
 def kept(place: dict) -> dict:
-    return {key: item for key, item in place.items() if key not in ("photo", "sitelinks")}
+    return {key: item for key, item in place.items() if key not in ("photo", "commons_category", "sitelinks")}
 
 
 def collect(shown: list[dict], lines: list[dict], request=request_json) -> dict[str, list[dict]]:
@@ -182,8 +184,5 @@ def collect(shown: list[dict], lines: list[dict], request=request_json) -> dict[
     links = nearby.link(shown, lines, candidates)
     linked = {row["place_id"] for row in links}
     places = with_city([place for place in candidates if place["id"] in linked], request)
-    found = commons.fetch_photos([place["photo"] for place in places if place["photo"]], request=request)
-    photos = [
-        {**found[place["photo"]], "owner_id": place["id"], "position": 0} for place in places if place["photo"] in found
-    ]
+    photos = gallery.collect(places, gallery.PLACE, request)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}

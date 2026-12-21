@@ -1,4 +1,6 @@
+import concurrent.futures
 import re
+import time
 from html.parser import HTMLParser
 
 from web import request_json
@@ -7,6 +9,11 @@ API_URL = "https://commons.wikimedia.org/w/api.php"
 BATCH = 50
 LIST_WIDTH = 960
 FULL_WIDTH = 1920
+CATEGORY_LIMIT = 100
+FREE_LICENSE = re.compile(r"^(CC0|Public domain|CC BY(-SA)? \d)")
+MAXLAG_WAITS = (5.0, 10.0, 20.0, 40.0)
+SKIPPED_CATEGORY_ERRORS = {"invalidtitle", "invalidcategory"}
+pause = time.sleep
 
 
 class TextAndLink(HTMLParser):
@@ -60,6 +67,15 @@ def captions(value: str | dict | None) -> tuple[str | None, str | None]:
     return None, text
 
 
+def is_free(extmetadata: dict) -> bool:
+    name = meta(extmetadata, "LicenseShortName") or ""
+    return bool(FREE_LICENSE.match(name)) and str(meta(extmetadata, "NonFree") or "").lower() != "true"
+
+
+def clean_url(url: str) -> str:
+    return url.split("?", 1)[0]
+
+
 def larger_thumb(url: str, width: int) -> str | None:
     marker = f"/{LIST_WIDTH}px-"
     if width < FULL_WIDTH or marker not in url:
@@ -76,12 +92,13 @@ def parse_page(page: dict) -> dict | None:
     license_name = meta(extmetadata, "LicenseShortName")
     author, author_url = text_and_link(meta(extmetadata, "Artist"))
     caption_ja, caption_en = captions(raw(extmetadata, "ImageDescription"))
-    if not license_name or not author or "thumburl" not in info:
+    if not license_name or not author or "thumburl" not in info or not is_free(extmetadata):
         return None
+    thumb = clean_url(info["thumburl"])
     return {
         "file": page["title"].removeprefix("File:"),
-        "url_960": info["thumburl"],
-        "url_1920": larger_thumb(info["thumburl"], int(info["width"])),
+        "url_960": thumb,
+        "url_1920": larger_thumb(thumb, int(info["width"])),
         "width": int(info["width"]),
         "height": int(info["height"]),
         "caption_ja": caption_ja,
@@ -102,7 +119,7 @@ def batch_params(files: list[str]) -> dict[str, str]:
         "prop": "imageinfo",
         "iiprop": "url|size|extmetadata",
         "iiurlwidth": str(LIST_WIDTH),
-        "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl|ImageDescription",
+        "iiextmetadatafilter": "Artist|LicenseShortName|LicenseUrl|ImageDescription|NonFree",
         "iiextmetadatalanguage": "ja",
         "iiextmetadatamultilang": "1",
         "maxlag": "5",
@@ -125,14 +142,73 @@ def checked(payload: dict) -> dict:
     return payload
 
 
-def fetch_photos(files: list[str], request=request_json) -> dict[str, dict]:
-    unique = sorted(set(files))
+def ask(params: dict[str, str], request) -> dict:
+    for wait in (*MAXLAG_WAITS, None):
+        payload = request(API_URL, params)
+        if (payload.get("error") or {}).get("code") != "maxlag" or wait is None:
+            return payload
+        pause(wait)
+    raise RuntimeError("unreachable")
+
+
+def batch_photos(files: list[str], request) -> dict[str, dict]:
+    payload = checked(ask(batch_params(files), request))
+    renamed = normalized_names(payload)
     found: dict[str, dict] = {}
-    for start in range(0, len(unique), BATCH):
-        payload = checked(request(API_URL, batch_params(unique[start : start + BATCH])))
-        renamed = normalized_names(payload)
-        for page in payload.get("query", {}).get("pages", []):
-            photo = parse_page(page)
-            if photo:
-                found[renamed.get(photo["file"], photo["file"])] = photo
+    for page in payload.get("query", {}).get("pages", []):
+        photo = parse_page(page)
+        if photo:
+            found[renamed.get(photo["file"], photo["file"])] = photo
     return found
+
+
+def fetch_photos(files: list[str], request=request_json, workers: int = 1) -> dict[str, dict]:
+    unique = sorted(set(files))
+    batches = [unique[start : start + BATCH] for start in range(0, len(unique), BATCH)]
+    found: dict[str, dict] = {}
+    with concurrent.futures.ThreadPoolExecutor(workers) as pool:
+        for part in pool.map(lambda batch: batch_photos(batch, request), batches):
+            found |= part
+    return found
+
+
+def category_params(category: str) -> dict[str, str]:
+    return {
+        "action": "query",
+        "format": "json",
+        "formatversion": "2",
+        "generator": "categorymembers",
+        "gcmtitle": "Category:" + category,
+        "gcmtype": "file",
+        "gcmsort": "timestamp",
+        "gcmdir": "desc",
+        "gcmlimit": str(CATEGORY_LIMIT),
+        "prop": "imageinfo",
+        "iiprop": "size|mime|user",
+        "maxlag": "5",
+    }
+
+
+def candidate(page: dict) -> dict | None:
+    infos = page.get("imageinfo") or []
+    if not infos:
+        return None
+    info = infos[0]
+    return {
+        "file": page["title"].removeprefix("File:"),
+        "page": int(page.get("pageid") or 0),
+        "width": int(info.get("width") or 0),
+        "height": int(info.get("height") or 0),
+        "mime": info.get("mime") or "",
+        "user": info.get("user") or "",
+    }
+
+
+def category_files(category: str, request=request_json) -> list[dict]:
+    payload = ask(category_params(category), request)
+    if (payload.get("error") or {}).get("code") in SKIPPED_CATEGORY_ERRORS:
+        return []
+    if "error" in payload:
+        raise CommonsError(f"Commons answered without files for {category}: {payload['error']}")
+    found = [candidate(page) for page in payload.get("query", {}).get("pages", [])]
+    return sorted((item for item in found if item), key=lambda item: -item["page"])
