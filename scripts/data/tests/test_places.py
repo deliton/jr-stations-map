@@ -1,3 +1,4 @@
+import json
 import sqlite3
 import tempfile
 import unittest
@@ -169,13 +170,15 @@ class OsmPlaceTests(unittest.TestCase):
         self.assertIsNone(osm.height({"height": "tall"}))
 
     def test_query_asks_for_named_viewpoints_and_towers(self) -> None:
-        query = osm.overpass_query("view")
-        self.assertIn('nwr["tourism"="viewpoint"]["name"](area.japan);', query)
-        self.assertIn('nwr["man_made"="tower"]["tower:type"="observation"]["name"](area.japan);', query)
+        query = osm.overpass_query("view", (34.5, 135.4, 38.6, 139.0))
+        self.assertIn('nwr["tourism"="viewpoint"]["name"](area.japan)(34.5,135.4,38.6,139.0);', query)
+        self.assertIn(
+            'nwr["man_made"="tower"]["tower:type"="observation"]["name"](area.japan)(34.5,135.4,38.6,139.0);', query
+        )
         self.assertIn("out center tags;", query)
 
     def test_restaurants_need_a_wikidata_item(self) -> None:
-        self.assertIn('["name"]["wikidata"](area.japan);', osm.overpass_query("food"))
+        self.assertIn('["name"]["wikidata"](area.japan)(1,2,3,4);', osm.overpass_query("food", (1, 2, 3, 4)))
 
     def test_category_with_no_places_stops_the_refresh(self) -> None:
         with self.assertRaisesRegex(osm.OsmError, "no food places"):
@@ -244,7 +247,7 @@ class OverpassTests(unittest.TestCase):
             return {"elements": [place_fixtures.RAMEN_ALLEY]}
 
         found = osm.fetch_category("food", request)
-        self.assertEqual(asked, list(osm.OVERPASS_URLS))
+        self.assertEqual(asked, list(osm.OVERPASS_URLS) * len(osm.REGIONS))
         self.assertEqual([place["id"] for place in found], ["osm:way/501"])
 
     def test_refresh_stops_when_no_server_answers(self) -> None:
@@ -253,6 +256,58 @@ class OverpassTests(unittest.TestCase):
 
         with self.assertRaisesRegex(osm.OsmError, "no Overpass server answered the view query"):
             osm.fetch_category("view", request)
+
+    def test_a_query_that_timed_out_counts_as_a_failure(self) -> None:
+        asked: list[str] = []
+        timed_out = {"remark": 'runtime error: Query timed out in "query" at line 3 after 301 seconds.', "elements": []}
+
+        def request(url: str, data: dict[str, str] | None = None) -> dict:
+            asked.append(url)
+            return timed_out if url == osm.OVERPASS_URLS[0] else {"elements": [place_fixtures.RAMEN_ALLEY]}
+
+        found = osm.fetch_category("food", request)
+        self.assertEqual(asked[:2], list(osm.OVERPASS_URLS))
+        self.assertEqual([place["id"] for place in found], ["osm:way/501"])
+
+    def test_refresh_stops_when_every_server_times_out(self) -> None:
+        timed_out = {"remark": "runtime error: Query timed out", "elements": []}
+        with self.assertRaisesRegex(osm.OsmError, "Query timed out"):
+            osm.fetch_category("food", lambda url, data=None: timed_out)
+
+    def test_a_remark_that_is_not_an_error_is_an_answer(self) -> None:
+        self.assertIsNone(osm.runtime_error({"remark": "The data included in this document is from OSM"}))
+
+    def test_japan_is_asked_region_by_region(self) -> None:
+        queries: list[str] = []
+
+        def request(url: str, data: dict[str, str] | None = None) -> dict:
+            queries.append(data["data"])
+            return {"elements": [place_fixtures.RAMEN_ALLEY]}
+
+        found = osm.fetch_category("food", request)
+        self.assertEqual(len(queries), len(osm.REGIONS))
+        self.assertEqual([place["id"] for place in found], ["osm:way/501"])
+
+    def test_an_object_in_two_regions_is_not_a_chain(self) -> None:
+        cafe = {
+            "type": "node",
+            "id": 7,
+            "lat": 35.0,
+            "lon": 136.0,
+            "tags": {"amenity": "cafe", "name": "喫茶", "wikidata": "Q9"},
+        }
+        found = osm.fetch_category("food", lambda url, data=None: {"elements": [cafe]})
+        self.assertEqual([place["qid"] for place in found], ["Q9"])
+
+    def test_the_regions_cover_every_shown_station(self) -> None:
+        stations = json.loads((Path(__file__).parents[3] / "data" / "stations.json").read_text(encoding="utf-8"))
+        shown = [s for s in stations if s["status"] == "open" and s["parent_id"] is None and s["lat"] is not None]
+        outside = [
+            s["name_ja"]
+            for s in shown
+            if not any(box[0] <= s["lat"] <= box[2] and box[1] <= s["lon"] <= box[3] for box in osm.REGIONS)
+        ]
+        self.assertEqual(outside, [])
 
 
 class PlaceRuleTests(unittest.TestCase):
