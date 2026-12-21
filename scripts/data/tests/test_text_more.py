@@ -177,6 +177,14 @@ class MoreTextRunTests(unittest.TestCase):
         self.assertIn("unchanged 1", self.report())
         self.assertIn("needs: $0.00", self.report())
 
+    def test_calls_stop_once_the_measured_usage_reaches_the_budget(self) -> None:
+        replay = text_run.text_model.ReplayModel(self.replies)
+        replay.usage = {"input_tokens": 10_000_000, "output_tokens": 0}
+        with mock.patch.object(text_run, "make_model", return_value=replay):
+            text_more.run(self.args("--stations", "Q7", "--mode", "live", "--max-usd", "0.9"), fx.fake_request)
+        self.assertIn("--max-usd reached", self.report())
+        self.assertNotIn("story", self.read("stations", "Q7"))
+
     def test_live_mode_stops_above_the_budget(self) -> None:
         with self.assertRaisesRegex(SystemExit, "above --max-usd"):
             text_more.run(self.args("--mode", "live", "--max-usd", "0"), fx.fake_request)

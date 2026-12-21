@@ -22,6 +22,7 @@ TITLES_TRANSLATION = (800, 300)
 ITEM_OUTPUT = 150
 PLACE_OUTPUT = 1500
 PLACE_TRANSLATION = (1200, 1000)
+BUDGET = "skipped: --max-usd reached by the measured usage, run again later"
 STALE = "skipped: the text file is older than the article, run the station text first"
 
 
@@ -265,6 +266,12 @@ def outcome(job: dict, model) -> str:
     return "dry-run" if model is None else "ai"
 
 
+def spent(model) -> float:
+    if model is None:
+        return 0.0
+    return text_model.cost(model.usage["input_tokens"], model.usage["output_tokens"])
+
+
 STEPS = {"station": station_step, "town": town_step, "place": place_step}
 
 
@@ -346,6 +353,8 @@ def run(args: argparse.Namespace, request=None) -> int:
     model = text_run.make_model(args.mode, args.replies, args.save_replies)
 
     def step(job: dict) -> str:
+        if job["costs"] and spent(model) >= args.max_usd:
+            return BUDGET
         return STEPS[job["kind"]](job, model, settings)
 
     statuses = text_run.parallel(text_run.guarded(step, errors, lambda job: job["id"]), jobs, args.workers, "text")
