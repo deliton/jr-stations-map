@@ -196,7 +196,9 @@ struct HostedScreenTests {
 
     @Test(arguments: [Segment.history.id, Segment.explore.id])
     func stationTabsShowTheirSection(section: String) async throws {
-        let window = try Host.show(StationShell(station: PreviewData.kyoto, isAnimated: false, section: section))
+        let window = try Host.show(
+            StationOverview(content: StationSample.content, isAnimated: false, section: section).environment(Router())
+        )
         try await Host.settle()
         window.isHidden = true
     }
@@ -206,7 +208,7 @@ struct HostedScreenTests {
             VStack {
                 SplashView()
                 LocationPermissionScreen(onDone: {})
-                StationShell(station: PreviewData.kyoto)
+                StationOverview(content: StationSample.content).environment(Router())
             }
         )
         try await Host.settle()

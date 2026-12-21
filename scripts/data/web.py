@@ -10,6 +10,8 @@ from collections.abc import Callable
 USER_AGENT = "jr-stations-map-data/0.1 (https://github.com/deliton/jr-stations-map)"
 RETRY_STATUSES = {429, 500, 502, 503, 504}
 TIMEOUT = 120.0
+SERVER_WAIT = 10.0
+ATTEMPTS = 6
 
 Opener = Callable[[urllib.request.Request, float], bytes]
 
@@ -23,7 +25,7 @@ def retry_delay(error: urllib.error.HTTPError, attempt: int) -> float:
     header = error.headers.get("Retry-After") if error.headers else None
     if header and header.isdigit():
         return float(header)
-    return float(2**attempt)
+    return SERVER_WAIT * 2**attempt
 
 
 def request_json(
@@ -31,7 +33,7 @@ def request_json(
     data: dict[str, str] | None = None,
     opener: Opener = default_opener,
     sleep: Callable[[float], None] = time.sleep,
-    attempts: int = 4,
+    attempts: int = ATTEMPTS,
     timeout: float = TIMEOUT,
 ) -> dict:
     body = urllib.parse.urlencode(data).encode() if data is not None else None

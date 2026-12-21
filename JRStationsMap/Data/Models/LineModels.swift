@@ -17,8 +17,6 @@ struct LineSummary: Identifiable, Hashable, Sendable {
     let operatorName: LocalizedText
     let towardStart: LocalizedText?
     let towardEnd: LocalizedText?
-    let isPopularName: Bool
-    let officialName: String?
 }
 
 struct StationLine: Identifiable, Hashable, Sendable {

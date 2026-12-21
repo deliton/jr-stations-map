@@ -3,9 +3,9 @@ import collections
 import datetime
 import os
 import sys
+import time
 from pathlib import Path
 
-import admin
 import build_db
 import commons
 import dataset
@@ -16,10 +16,12 @@ import line_rules
 import lines
 import missing
 import mlit
+import n03
 import other_names
 import places
 import popular
 import romaji
+import service
 import shapes
 import station_rules
 import transfers
@@ -44,7 +46,7 @@ COVERAGE_FIELDS = {
 
 
 def is_shown(station: dict) -> bool:
-    in_service = station["status"] == "open" and not line_rules.is_signal(station)
+    in_service = station["status"] == "open" and not line_rules.is_signal(station) and service.is_passenger(station)
     return in_service and station["parent_id"] is None and station["lat"] is not None
 
 
@@ -121,14 +123,38 @@ def coverage(new: dict) -> dict[str, dict[str, int]]:
     return result
 
 
-def with_place(stations: list[dict], admin_rows: list[dict]) -> list[dict]:
-    places = admin.by_station(admin_rows)
+def with_place(stations: list[dict], admin_rows: list[dict], names: dict[str, list[dict]]) -> list[dict]:
+    places = n03.by_station(admin_rows, names)
     empty = {"prefecture_ja": None, "prefecture_en": None, "city_ja": None, "city_en": None}
     return [{**s, **places.get(s["id"], empty), "name_romaji": romaji.romanize(s["name_kana"])} for s in stations]
 
 
+def timed(locate: n03.Locate, clock=time.monotonic) -> n03.Locate:
+    def run(points: dict[str, tuple[float, float]]) -> list[dict]:
+        start = clock()
+        rows = locate(points)
+        print(
+            f"::notice title=MLIT N03::{len(rows)} of {len(points)} stations placed in {clock() - start:.0f} s",
+            flush=True,
+        )
+        return rows
+
+    return run
+
+
+def located(stations: list[dict], locate: n03.Locate | None) -> list[dict]:
+    points = {s["id"]: (s["lat"], s["lon"]) for s in stations if s["lat"] is not None}
+    return locate(points) if locate else []
+
+
 def collect(
-    sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = (), previous: dict | None = None
+    sections: list[dict],
+    others: list[dict] = (),
+    request=None,
+    features: list[dict] = (),
+    locate=None,
+    *,
+    previous: dict | None = None,
 ) -> dict:
     previous = previous or {}
     options = {"request": request} if request else {}
@@ -138,6 +164,7 @@ def collect(
     stations = station_rules.with_closures(
         missing.add(stations, list(features), set(qids.values()), request or request_json), fixes["closed"]
     )
+    stations = service.mark(stations, list(features), request or request_json)
     definitions = popular.load()
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
@@ -145,8 +172,9 @@ def collect(
     codes = station_rules.without_numbers(raw["codes"], fixes["wrong_numbers"])
     raw["codes"] = station_rules.with_numbers(codes, fixes["numbers"], known)
     raw["interchanges"] = station_rules.with_interchanges(raw["interchanges"], fixes["interchanges"], known)
-    raw["admin"] = admin.fetch({s["id"] for s in stations}, request or request_json)
-    stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"])
+    raw["admin"] = located(stations, locate)
+    names = n03.fetch_names(request or request_json) if raw["admin"] else {}
+    stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"], names)
     photos = station_photos(stations, request, previous.get("photos", []))
     new = {"operators": operators, "stations": stations, "photos": photos, **raw}
     known = {s["id"] for s in stations}
@@ -166,8 +194,10 @@ def collect(
 def save(data_dir: Path, new: dict, today: str, edition: str) -> None:
     for name in (*dataset.TABLES, "coverage"):
         dataset.write(data_dir, name, new[name])
-    sources = ["wikidata", "wikimedia-commons", "mlit-n02", "openstreetmap"]
-    dataset.write(data_dir, "meta", {"fetched_on": today, "sources": sources, "mlit_edition": edition})
+    sources = ["wikidata", "wikimedia-commons", "mlit-n02", "mlit-n03", "openstreetmap"]
+    meta = {"fetched_on": today, "sources": sources, "mlit_edition": edition}
+    meta["mlit_areas_edition"] = new.get("areas_edition")
+    dataset.write(data_dir, "meta", meta)
 
 
 def notices(coverage_counts: dict[str, dict[str, int]]) -> list[str]:
@@ -187,8 +217,8 @@ def pr_body(report: str, today: str) -> str:
             "",
             "## After",
             "",
-            "`data/` and the bundled database hold the Wikidata, Commons, MLIT N02 and OpenStreetMap snapshot "
-            f"of {today}.",
+            "`data/` and the bundled database hold the Wikidata, Commons, MLIT N02, MLIT N03 and OpenStreetMap "
+            f"snapshot of {today}.",
             "",
             "## How",
             "",
@@ -236,11 +266,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-loss", type=float, default=history.MAX_LOSS)
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
+    areas, locate = n03.locator(int(args.today[:4]))
+    features = mlit.jr_stations(content)
     loaded = dataset.load(args.data)
-    sections, others, features = mlit.jr_sections(content), mlit.other_stations(content), mlit.jr_stations(content)
-    new = collect(sections, others, features=features, previous=loaded)
+    sections, others = mlit.jr_sections(content), mlit.other_stations(content)
+    new = collect(sections, others, features=features, locate=timed(locate), previous=loaded)
     old = loaded["stations"]
     new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
+    new["areas_edition"] = areas
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")
