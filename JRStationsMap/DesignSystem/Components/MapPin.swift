@@ -86,7 +86,7 @@ struct MapPin: View {
                 context.draw(pin, in: CGRect(origin: .zero, size: area))
             }
         } symbols: {
-            MapPinDrawing(place: place, size: size)
+            MapPinDrawing(place: place, size: size, shadow: .pinOnCanvas)
                 .padding(Self.shadowReach)
                 .tag(place.id)
         }
@@ -100,6 +100,7 @@ struct MapPin: View {
 struct MapPinDrawing: View {
     let place: MapPlace
     let size: MapPinSize
+    let shadow: JRShadow
 
     var body: some View {
         VStack(spacing: -MapPinSize.overlap) {
@@ -112,7 +113,7 @@ struct MapPinDrawing: View {
                 .fill(Color(.onColored))
                 .frame(width: MapPinSize.tail.width, height: MapPinSize.tail.height)
         }
-        .jrShadow(.pin)
+        .jrShadow(shadow)
     }
 }
 

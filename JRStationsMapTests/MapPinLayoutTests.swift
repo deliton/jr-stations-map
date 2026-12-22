@@ -108,10 +108,33 @@ struct MapPinLayoutTests {
     @Test func aPinTakesTheSpaceOfItsDrawing() {
         for size in [MapPinSize.large, .small] {
             let pin = UIHostingController(rootView: MapPin(place: .toji, size: size))
-            let drawing = UIHostingController(rootView: MapPinDrawing(place: .toji, size: size))
+            let drawing = UIHostingController(rootView: MapPinDrawing(place: .toji, size: size, shadow: .pin))
             let room = CGSize(width: 200, height: 200)
             #expect(pin.sizeThatFits(in: room) == drawing.sizeThatFits(in: room))
             #expect(pin.sizeThatFits(in: room) == CGSize(width: size.diameter, height: size.height))
         }
+    }
+
+    @MainActor
+    @Test func aPinLooksLikeItsDrawing() async throws {
+        let pin = try await Self.pixels(of: MapPin(place: .toji, size: .large))
+        let drawing = try await Self.pixels(of: MapPinDrawing(place: .toji, size: .large, shadow: .pin))
+        let ground = try await Self.pixels(of: Color.clear)
+        #expect(Self.farthest(pin, drawing) <= 16)
+        #expect(Self.farthest(pin, ground) > 100)
+    }
+
+    @MainActor
+    static func pixels(of view: some View) async throws -> [UInt8] {
+        let stage = Color.white.ignoresSafeArea().overlay(alignment: .top) { view.padding(.top, 150) }
+        let window = try Host.show(stage)
+        try await Host.settle()
+        let picture = SegmentedControlMotionTests.picture(of: window)
+        window.isHidden = true
+        return [UInt8](try #require(picture.cgImage?.dataProvider?.data as Data?))
+    }
+
+    static func farthest(_ first: [UInt8], _ second: [UInt8]) -> Int {
+        zip(first, second).map { abs(Int($0) - Int($1)) }.max() ?? .max
     }
 }
