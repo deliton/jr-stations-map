@@ -50,11 +50,7 @@ final class HistoryScreenUITests: XCTestCase {
 
     @MainActor
     func testKyotoCuriositiesComeAfterTheTimeline() throws {
-        let app = AppLaunch.app(route: "station/Q801046")
-        app.launch()
-        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
-        app.buttons["History"].tap()
-        XCTAssertTrue(AppLaunch.element(in: app, "history.timeline").waitForExistence(timeout: 5))
+        let app = kyotoHistory()
 
         let curiosities = app.staticTexts["Curiosities"]
         for _ in 0..<12 where !(curiosities.exists && curiosities.isHittable) {
@@ -72,14 +68,8 @@ final class HistoryScreenUITests: XCTestCase {
 
     @MainActor
     func testTheClockIsReadableOverTheDarkHeaderAndTheLightPage() throws {
-        let app = AppLaunch.app(route: "station/Q801046")
-        app.launch()
-        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
-        app.buttons["History"].tap()
-        XCTAssertTrue(AppLaunch.element(in: app, "history.timeline").waitForExistence(timeout: 5))
-        let settled = expectation(description: "header settles")
-        settled.isInverted = true
-        wait(for: [settled], timeout: 1)
+        let app = kyotoHistory()
+        settle()
         let header = try StatusBarPixels.onScreen()
         XCTAssertGreaterThan(header.dark, 0.8, "dark header \(header)")
         XCTAssertGreaterThan(header.light, 0.01, "light clock \(header)")
@@ -87,11 +77,26 @@ final class HistoryScreenUITests: XCTestCase {
 
         app.swipeUp()
         app.swipeUp()
-        let moved = expectation(description: "scroll settles")
-        moved.isInverted = true
-        wait(for: [moved], timeout: 1)
+        settle()
         let page = try StatusBarPixels.onScreen()
         XCTAssertGreaterThan(page.light, 0.5, "light page \(page)")
         XCTAssertGreaterThan(page.dark, 0.01, "dark clock \(page)")
+    }
+
+    @MainActor
+    private func kyotoHistory() -> XCUIApplication {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        app.buttons["History"].tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "history.timeline").waitForExistence(timeout: 5))
+        return app
+    }
+
+    @MainActor
+    private func settle() {
+        let pause = expectation(description: "movement ends")
+        pause.isInverted = true
+        wait(for: [pause], timeout: 1)
     }
 }
