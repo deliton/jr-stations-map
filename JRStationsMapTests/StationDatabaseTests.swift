@@ -10,11 +10,6 @@ struct StationDatabaseTests {
         span: MKCoordinateSpan(latitudeDelta: 22, longitudeDelta: 24)
     )
 
-    static let japanEast = MKCoordinateRegion(
-        center: CLLocationCoordinate2D(latitude: 43, longitude: 141.3),
-        span: MKCoordinateSpan(latitudeDelta: 0.1, longitudeDelta: 0.1)
-    )
-
     static func emptyFile() throws -> URL {
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".sqlite")
         try Data().write(to: url)
