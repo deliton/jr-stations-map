@@ -3,7 +3,8 @@ import Observation
 
 enum StationMapDefaults {
     static let margin = 0.2
-    static let width: Double = 393
+    static let size = CGSize(width: 393, height: 759)
+    static let ruler: Double = 100
     static let start = MKCoordinateRegion(
         center: CLLocationCoordinate2D(latitude: 34.9858, longitude: 135.7588),
         span: MKCoordinateSpan(latitudeDelta: 0.14, longitudeDelta: 0.14)
@@ -37,7 +38,7 @@ final class StationMapModel {
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
     private(set) var status: MapStatus
-    @ObservationIgnored var width = StationMapDefaults.width
+    @ObservationIgnored var size = StationMapDefaults.size
     @ObservationIgnored private var loadedLines: [LineDetail: [LinePath]] = [:]
     @ObservationIgnored private var ranked: [StationRecord] = []
     @ObservationIgnored private var shownScale = 0.0
@@ -51,14 +52,14 @@ final class StationMapModel {
         StationMapModel(database: try? StationDatabase.bundled())
     }
 
-    func show(_ region: MKCoordinateRegion) {
+    func show(_ region: MKCoordinateRegion, scale: Double? = nil) {
         guard let database else { return }
         let area = StationArea(region: region)
         do {
             if ranked.isEmpty {
                 ranked = try database.stations()
             }
-            shownScale = StationDensity.scale(of: region, width: width)
+            shownScale = scale ?? StationDensity.scale(of: region, width: size.width)
             let around = area.widened(by: StationMapDefaults.margin)
             stations = Self.spaced(ranked.filter { around.contains($0.place) }, at: shownScale)
             status = Self.describe(
@@ -72,8 +73,8 @@ final class StationMapModel {
         }
     }
 
-    func thin(_ region: MKCoordinateRegion) {
-        let scale = StationDensity.scale(of: region, width: width)
+    func thin(_ region: MKCoordinateRegion, scale: Double? = nil) {
+        let scale = scale ?? StationDensity.scale(of: region, width: size.width)
         guard scale * StationDensity.step < shownScale else { return }
         shownScale = scale
         stations = Self.spaced(stations, at: scale)
@@ -81,7 +82,13 @@ final class StationMapModel {
 
     func pins(keeping kept: Set<String>) -> [StationRecord] {
         let missing = kept.subtracting(stations.map(\.id))
-        return missing.isEmpty ? stations : stations + ranked.filter { missing.contains($0.id) }
+        guard !missing.isEmpty else { return stations }
+        let added = ranked.filter { missing.contains($0.id) }
+        return stations.filter { kept.contains($0.id) || Self.isClear($0, of: added, at: shownScale) } + added
+    }
+
+    static func isClear(_ station: StationRecord, of others: [StationRecord], at scale: Double) -> Bool {
+        others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= StationDensity.spacing }
     }
 
     static func spaced(_ stations: [StationRecord], at scale: Double) -> [StationRecord] {

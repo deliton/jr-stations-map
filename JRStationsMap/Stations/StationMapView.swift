@@ -14,6 +14,10 @@ struct StationMapView: View {
     let onSettle: (Coordinate, Bool) -> Void
 
     var body: some View {
+        MapReader { map($0) }
+    }
+
+    func map(_ proxy: MapProxy) -> some View {
         Map(position: $locator.position) {
             ForEach(model.lines) { path in
                 MapPolyline(coordinates: path.coordinates)
@@ -30,16 +34,16 @@ struct StationMapView: View {
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
-            model.show(context.region)
+            model.show(context.region, scale: scale(proxy))
             onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
         }
         .onMapCameraChange(frequency: .continuous) { context in
-            model.thin(context.region)
+            model.thin(context.region, scale: scale(proxy))
         }
-        .onGeometryChange(for: Double.self) {
-            Double($0.size.width)
+        .onGeometryChange(for: CGSize.self) {
+            $0.size
         } action: {
-            model.width = $0
+            model.size = $0
         }
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
@@ -51,6 +55,17 @@ struct StationMapView: View {
                 .padding(.top, Space.pt8)
                 .accessibilityIdentifier("map.status")
         }
+    }
+
+    func scale(_ proxy: MapProxy) -> Double? {
+        let middle = CGPoint(x: model.size.width / 2, y: model.size.height / 2)
+        let side = CGPoint(x: middle.x + StationMapDefaults.ruler, y: middle.y)
+        guard let start = proxy.convert(middle, from: .local), let end = proxy.convert(side, from: .local) else {
+            return nil
+        }
+        return StationDensity.scale(
+            from: Coordinate(start), to: Coordinate(end), apart: StationMapDefaults.ruler
+        )
     }
 }
 

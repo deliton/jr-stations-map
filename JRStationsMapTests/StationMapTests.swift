@@ -62,6 +62,31 @@ struct StationMapTests {
         #expect(model.pins(keeping: []).count == model.stations.count)
     }
 
+    @Test func aKeptStationTakesThePlaceOfTheOnesItWouldCover() {
+        let model = StationMapModel.bundled()
+        model.show(StationDatabaseTests.japan)
+        #expect(model.stations.contains { $0.id == "Q283196" })
+        let pins = model.pins(keeping: ["Q800953"])
+        #expect(pins.last?.id == "Q800953")
+        #expect(!pins.contains { $0.id == "Q283196" })
+        #expect(pins.count > 1)
+    }
+
+    @Test func theMeasuredScaleWinsOverTheSpanOfATurnedMap() {
+        let model = StationMapModel.bundled()
+        let level = Self.region(span: 0.2)
+        model.show(level)
+        let shown = model.stations.map(\.id)
+        let turned = Self.region(span: 0.4)
+        let scale = StationDensity.scale(of: level, width: StationMapDefaults.size.width)
+        model.thin(turned, scale: scale)
+        #expect(model.stations.map(\.id) == shown)
+        model.show(turned, scale: scale)
+        #expect(Set(model.stations.map(\.id)).isSuperset(of: shown))
+        model.show(turned)
+        #expect(!Set(model.stations.map(\.id)).isSuperset(of: shown))
+    }
+
     static func region(span: Double) -> MKCoordinateRegion {
         MKCoordinateRegion(
             center: StationMapDefaults.start.center,
