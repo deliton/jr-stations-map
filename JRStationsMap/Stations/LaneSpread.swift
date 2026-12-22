@@ -31,19 +31,18 @@ struct LaneSpread: Equatable {
         self.spacing = spacing
     }
 
-    init(region: MKCoordinateRegion, width: Double) {
-        spacing = exp2((log2(Self.exactSpacing(region, width: width)) * 2).rounded() / 2)
+    init(scale: Double, latitude: Double) {
+        spacing = exp2((log2(Self.exactSpacing(scale: scale, latitude: latitude)) * 2).rounded() / 2)
     }
 
-    static func exactSpacing(_ region: MKCoordinateRegion, width: Double) -> Double {
-        let across = region.span.longitudeDelta * cos(region.center.latitude * .pi / 180)
-        return across * TraceGeometry.metersPerDegree / width * lineWidth
+    static func exactSpacing(scale: Double, latitude: Double) -> Double {
+        360 * TraceGeometry.metersPerDegree * cos(latitude * .pi / 180) / scale * lineWidth
     }
 
-    func following(_ region: MKCoordinateRegion, width: Double) -> LaneSpread {
-        guard width > 0 else { return self }
-        let drift = abs(log2(Self.exactSpacing(region, width: width) / spacing))
-        return drift < Self.slack ? self : LaneSpread(region: region, width: width)
+    func following(scale: Double, latitude: Double) -> LaneSpread {
+        guard scale > 0, scale.isFinite else { return self }
+        let drift = abs(log2(Self.exactSpacing(scale: scale, latitude: latitude) / spacing))
+        return drift < Self.slack ? self : LaneSpread(scale: scale, latitude: latitude)
     }
 
     func apply(_ track: [CLLocationCoordinate2D], lanes: [LaneMark]) -> [CLLocationCoordinate2D] {

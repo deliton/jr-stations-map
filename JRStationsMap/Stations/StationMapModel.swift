@@ -3,7 +3,8 @@ import Observation
 
 enum StationMapDefaults {
     static let margin = 0.2
-    static let width: Double = 393
+    static let size = CGSize(width: 393, height: 759)
+    static let ruler: Double = 100
     static let start = MKCoordinateRegion(
         center: CLLocationCoordinate2D(latitude: 34.9858, longitude: 135.7588),
         span: MKCoordinateSpan(latitudeDelta: 0.14, longitudeDelta: 0.14)
@@ -38,7 +39,7 @@ final class StationMapModel {
     private(set) var lines: [LinePath] = []
     private(set) var showsLinks = false
     private(set) var status: MapStatus
-    @ObservationIgnored var width = StationMapDefaults.width
+    @ObservationIgnored var size = StationMapDefaults.size
     @ObservationIgnored private var tracks: [String: LinePath] = [:]
     @ObservationIgnored private var spreadTracks: [String: LinePath] = [:]
     @ObservationIgnored private var spread = LaneSpread(spacing: 0)
@@ -55,14 +56,14 @@ final class StationMapModel {
         StationMapModel(database: try? StationDatabase.bundled())
     }
 
-    func show(_ region: MKCoordinateRegion) {
+    func show(_ region: MKCoordinateRegion, scale: Double? = nil) {
         guard let database else { return }
         let area = StationArea(region: region)
         do {
             if ranked.isEmpty {
                 ranked = try database.stations()
             }
-            shownScale = StationDensity.scale(of: region, width: width)
+            shownScale = scale ?? StationDensity.scale(of: region, width: size.width)
             let around = area.widened(by: StationMapDefaults.margin)
             stations = Self.spaced(ranked.filter { around.contains($0.place) }, at: shownScale)
             status = Self.describe(
@@ -79,18 +80,19 @@ final class StationMapModel {
         }
     }
 
-    func follow(_ region: MKCoordinateRegion) {
-        thin(region)
+    func follow(_ region: MKCoordinateRegion, scale: Double? = nil) {
+        let scale = scale ?? StationDensity.scale(of: region, width: size.width)
+        thin(region, scale: scale)
         if showsLinks, LineDetail.fitting(region) != .near {
             showsLinks = false
         }
-        if respread(region) {
+        if respread(region, scale: scale) {
             lines = laned.map(sideBySide)
         }
     }
 
-    func thin(_ region: MKCoordinateRegion) {
-        let scale = StationDensity.scale(of: region, width: width)
+    func thin(_ region: MKCoordinateRegion, scale: Double? = nil) {
+        let scale = scale ?? StationDensity.scale(of: region, width: size.width)
         guard scale * StationDensity.step < shownScale else { return }
         shownScale = scale
         stations = Self.spaced(stations, at: scale)
@@ -98,7 +100,13 @@ final class StationMapModel {
 
     func pins(keeping kept: Set<String>) -> [StationRecord] {
         let missing = kept.subtracting(stations.map(\.id))
-        return missing.isEmpty ? stations : stations + ranked.filter { missing.contains($0.id) }
+        guard !missing.isEmpty else { return stations }
+        let added = ranked.filter { missing.contains($0.id) }
+        return stations.filter { kept.contains($0.id) || Self.isClear($0, of: added, at: shownScale) } + added
+    }
+
+    static func isClear(_ station: StationRecord, of others: [StationRecord], at scale: Double) -> Bool {
+        others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= StationDensity.spacing }
     }
 
     func links(keeping kept: Set<String>) -> [StationRecord] {
@@ -121,12 +129,12 @@ final class StationMapModel {
         tracks.merge(found.map { ($0.id, $0) }) { known, _ in known }
         laned = detail == .near ? found : []
         guard detail == .near else { return found }
-        _ = respread(region)
+        _ = respread(region, scale: shownScale)
         return laned.map(sideBySide)
     }
 
-    private func respread(_ region: MKCoordinateRegion) -> Bool {
-        let fitting = spread.following(region, width: width)
+    private func respread(_ region: MKCoordinateRegion, scale: Double) -> Bool {
+        let fitting = spread.following(scale: scale, latitude: region.center.latitude)
         guard !laned.isEmpty, fitting != spread else { return false }
         spread = fitting
         spreadTracks = [:]

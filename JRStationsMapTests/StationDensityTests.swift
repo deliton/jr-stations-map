@@ -20,6 +20,15 @@ struct StationDensityTests {
         #expect(abs(StationDensity.scale(of: region, width: 400) - 400_000) < 1e-6)
     }
 
+    @Test func theScaleIsTheSameWhicheverWayTheMapIsTurned() throws {
+        let center = Coordinate(latitude: 0, longitude: 0)
+        let east = StationDensity.scale(from: center, to: Coordinate(latitude: 0, longitude: 0.09), apart: 100)
+        let north = StationDensity.scale(from: center, to: Coordinate(latitude: 0.09, longitude: 0), apart: 100)
+        #expect(abs(try #require(east) - 400_000) < 1e-3)
+        #expect(abs(try #require(north) - 400_000) < 1)
+        #expect(StationDensity.scale(from: center, to: center, apart: 100) == nil)
+    }
+
     @Test func positionsGrowEastAndSouth() {
         let tokyo = StationDensity.position(Coordinate(latitude: 35.68, longitude: 139.77))
         let osaka = StationDensity.position(Coordinate(latitude: 34.70, longitude: 135.50))

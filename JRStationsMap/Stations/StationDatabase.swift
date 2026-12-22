@@ -8,6 +8,7 @@ struct StationRecord: Identifiable {
     let latitude: Double
     let longitude: Double
     var lineColors: [String] = []
+    var lineCount = 0
     var link: [CLLocationCoordinate2D] = []
     var clearance = Double.infinity
 
@@ -20,7 +21,7 @@ struct StationRecord: Identifiable {
     }
 
     var pinColor: Color {
-        lineColors.count > 1 ? StationDot.interchange : LineColor.color(lineColors.first)
+        lineCount > 1 ? StationDot.interchange : LineColor.color(lineColors.first)
     }
 }
 
@@ -99,7 +100,8 @@ final class StationDatabase {
     func stations(language: StationLanguage = .preferred()) throws -> [StationRecord] {
         let sql = """
             WITH served AS (
-                SELECT line_station.station_id AS station, COUNT(DISTINCT line.id) AS lines,
+                SELECT line_station.station_id AS station,
+                MAX(COUNT(DISTINCT line.name_ja), COUNT(DISTINCT line.color)) AS lines,
                 GROUP_CONCAT(DISTINCT line.color) AS colors
                 FROM line_station JOIN line ON line.id = line_station.line_id
                 WHERE line_station.covered_by IS NULL OR line_station.covered_by = line_station.line_id
@@ -108,17 +110,18 @@ final class StationDatabase {
                 SELECT station_id AS station, COUNT(*) AS others FROM station_other_line GROUP BY station_id
             )
             SELECT id, \(language.title), IFNULL(pin.lat, station.lat), IFNULL(pin.lon, station.lon),
-            served.colors, pin.link
+            served.colors, IFNULL(served.lines, 0), pin.link
             FROM station LEFT JOIN served ON served.station = id LEFT JOIN shared ON shared.station = id
             LEFT JOIN station_pin pin ON pin.station_id = id
             WHERE status = 'open' AND parent_id IS NULL
-            ORDER BY IFNULL(served.lines, 0) DESC, IFNULL(shared.others, 0) DESC, id
+            ORDER BY 6 DESC, IFNULL(shared.others, 0) DESC, id
             """
         let ranked = try connection.rows(sql) { row in
             StationRecord(
                 id: row.text(0), title: row.text(1), latitude: row.real(2), longitude: row.real(3),
                 lineColors: row.text(4).split(separator: ",").map(String.init).sorted(),
-                link: EncodedPolyline.decode(row.text(5))
+                lineCount: row.integer(5),
+                link: EncodedPolyline.decode(row.text(6))
             )
         }
         let clearances = StationDensity.clearances(ranked.map(\.place))

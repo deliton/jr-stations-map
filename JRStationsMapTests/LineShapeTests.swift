@@ -117,6 +117,21 @@ struct LineShapeTests {
         #expect(Set(settled.lines.map(\.id)).isSubset(of: Set(pinched.lines.map(\.id))))
         #expect(!Set(settled.lines.map(\.id)).isSubset(of: wide))
     }
+
+    @Test func aTurnedMapKeepsTheLanesOfItsRealScale() {
+        let tokyo = CLLocationCoordinate2D(latitude: 35.6868, longitude: 139.7699)
+        let region = { (span: Double) in
+            MKCoordinateRegion(center: tokyo, span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span))
+        }
+        let model = StationMapModel.bundled()
+        model.show(region(0.04))
+        let level = Set(model.lines.map(\.id))
+        let scale = StationDensity.scale(of: region(0.04), width: StationMapDefaults.size.width)
+        model.show(region(0.08), scale: scale)
+        #expect(level.isSubset(of: Set(model.lines.map(\.id))))
+        model.show(region(0.08))
+        #expect(!level.isSubset(of: Set(model.lines.map(\.id))))
+    }
 }
 
 extension LinePath {

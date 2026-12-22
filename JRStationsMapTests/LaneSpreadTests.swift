@@ -75,17 +75,12 @@ struct LaneSpreadTests {
     }
 
     @Test func spacingHoldsUntilTheZoomHasReallyChanged() {
-        let region = { (span: Double) in
-            MKCoordinateRegion(
-                center: StationMapDefaults.start.center,
-                span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span)
-            )
-        }
-        let first = LaneSpread(spacing: 0).following(region(0.02), width: 400)
-        #expect(first == LaneSpread(region: region(0.02), width: 400))
-        #expect(first.following(region(0.0205), width: 400) == first)
-        #expect(first.following(region(0.06), width: 400) == LaneSpread(region: region(0.06), width: 400))
-        #expect(first.following(region(0.06), width: 0) == first)
+        let first = LaneSpread(spacing: 0).following(scale: 7_000_000, latitude: 35)
+        #expect(first == LaneSpread(scale: 7_000_000, latitude: 35))
+        #expect(first.following(scale: 6_900_000, latitude: 35) == first)
+        #expect(first.following(scale: 2_300_000, latitude: 35) == LaneSpread(scale: 2_300_000, latitude: 35))
+        #expect(first.following(scale: 0, latitude: 35) == first)
+        #expect(first.following(scale: .infinity, latitude: 35) == first)
     }
 
     @Test func aRepeatedPointDoesNotBreakTheLine() {
@@ -96,14 +91,13 @@ struct LaneSpreadTests {
 
     @Test func spacingIsOneLineWidthOnScreenAndMovesInSteps() {
         let kyoto = StationMapDefaults.start.center
-        let region = { (span: Double) in
-            MKCoordinateRegion(center: kyoto, span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span))
-        }
         for span in [0.005, 0.02, 0.026, 0.1] {
             let onScreen = span * Self.degree * cos(kyoto.latitude * .pi / 180) / 400
-            let share = LaneSpread(region: region(span), width: 400).spacing / (onScreen * LaneSpread.lineWidth)
+            let spread = LaneSpread(scale: 400 * 360 / span, latitude: kyoto.latitude)
+            let share = spread.spacing / (onScreen * LaneSpread.lineWidth)
             #expect(share > 0.84 && share < 1.19)
         }
-        #expect(LaneSpread(region: region(0.0200), width: 400) == LaneSpread(region: region(0.0205), width: 400))
+        let close = LaneSpread(scale: 400 * 360 / 0.02, latitude: kyoto.latitude)
+        #expect(close == LaneSpread(scale: 400 * 360 / 0.0205, latitude: kyoto.latitude))
     }
 }

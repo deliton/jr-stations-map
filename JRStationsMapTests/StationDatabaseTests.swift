@@ -65,6 +65,20 @@ struct StationDatabaseTests {
         #expect(station.pinColor == (colors.count == 1 ? LineColor.color(colors[0]) : StationDot.interchange))
     }
 
+    @Test(arguments: ["Q848232", "Q871547"])
+    func aStationOfTwoLinesInOneColourIsStillAnInterchange(id: String) throws {
+        let station = try #require(try StationDatabase.bundled().stations().first { $0.id == id })
+        #expect(station.lineColors.count == 1)
+        #expect(station.lineCount == 2)
+        #expect(station.pinColor == StationDot.interchange)
+    }
+
+    @Test func aLineSplitBetweenTwoCompaniesIsOneLine() throws {
+        let station = try #require(try StationDatabase.bundled().stations().first { $0.id == "Q15629351" })
+        #expect(station.lineCount == 1)
+        #expect(station.pinColor == LineColor.color("008000"))
+    }
+
     @Test func aStationWithoutAColourUsesTheFallback() {
         #expect(StationRecord(id: "a", title: "A", latitude: 35, longitude: 135).pinColor == LineColor.fallback)
     }

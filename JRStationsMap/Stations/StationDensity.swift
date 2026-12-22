@@ -8,6 +8,16 @@ enum StationDensity {
         width * 360 / region.span.longitudeDelta
     }
 
+    static func scale(from start: Coordinate, to end: Coordinate, apart points: Double) -> Double? {
+        let length = distance(start, end)
+        return length > 0 ? points / length : nil
+    }
+
+    static func distance(_ start: Coordinate, _ end: Coordinate) -> Double {
+        let offset = position(end) - position(start)
+        return (offset.x * offset.x + offset.y * offset.y).squareRoot()
+    }
+
     static func position(_ place: Coordinate) -> SIMD2<Double> {
         let latitude = place.latitude * .pi / 180
         return SIMD2(place.longitude / 360 + 0.5, 0.5 - asinh(tan(latitude)) / (2 * .pi))
