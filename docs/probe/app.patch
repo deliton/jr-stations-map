@@ -1,3 +1,21 @@
+diff --git a/JRStationsMap/DesignSystem/Foundations/Shadow.swift b/JRStationsMap/DesignSystem/Foundations/Shadow.swift
+index 7f809808..6491f038 100644
+--- a/JRStationsMap/DesignSystem/Foundations/Shadow.swift
++++ b/JRStationsMap/DesignSystem/Foundations/Shadow.swift
+@@ -13,7 +13,11 @@ struct JRShadow {
+ }
+ 
+ extension View {
+-    func jrShadow(_ shadow: JRShadow) -> some View {
+-        self.shadow(color: shadow.color, radius: shadow.blur / 2, x: 0, y: shadow.offsetY)
++    @ViewBuilder func jrShadow(_ shadow: JRShadow) -> some View {
++        if Variant.on("S") {
++            self
++        } else {
++            self.shadow(color: shadow.color, radius: shadow.blur / 2, x: 0, y: shadow.offsetY)
++        }
+     }
+ }
 diff --git a/JRStationsMap/Stations/MapLocator.swift b/JRStationsMap/Stations/MapLocator.swift
 index 684ce029..c64bdf2e 100644
 --- a/JRStationsMap/Stations/MapLocator.swift
@@ -10,94 +28,48 @@ index 684ce029..c64bdf2e 100644
              isAhead = true
          }
      }
+diff --git a/JRStationsMap/Stations/RailLines.swift b/JRStationsMap/Stations/RailLines.swift
+index 66641bb0..5b5e0ae7 100644
+--- a/JRStationsMap/Stations/RailLines.swift
++++ b/JRStationsMap/Stations/RailLines.swift
+@@ -19,7 +19,7 @@ struct RailLines: MapContent {
+             }
+         }
+         ForEach(local) { path in
+-            if path.shades.isEmpty {
++            if path.shades.isEmpty || Variant.on("G") {
+                 MapPolyline(coordinates: path.coordinates)
+                     .stroke(path.color, style: weight.stroke)
+                     .mapOverlayLevel(level: .aboveLabels)
 diff --git a/JRStationsMap/Stations/StallProbe.swift b/JRStationsMap/Stations/StallProbe.swift
 new file mode 100644
-index 00000000..e686d204
+index 00000000..4da6352d
 --- /dev/null
 +++ b/JRStationsMap/Stations/StallProbe.swift
-@@ -0,0 +1,69 @@
-+import Darwin
+@@ -0,0 +1,7 @@
 +import Foundation
 +
-+enum StallProbe {
-+    nonisolated(unsafe) static let beat = UnsafeMutablePointer<Double>.allocate(capacity: 2)
-+    nonisolated(unsafe) static let frames = UnsafeMutablePointer<UInt>.allocate(capacity: 64)
++enum Variant {
++    static let name = ProcessInfo.processInfo.environment["PROBE"] ?? "B"
 +
-+    static func start() {
-+        beat[0] = now()
-+        beat[1] = 0
-+        let main = mach_thread_self()
-+        Thread.detachNewThread {
-+            while true {
-+                usleep(30_000)
-+                let gap = now() - beat[0]
-+                if gap > 0.09, now() - beat[1] < 1.6 {
-+                    let count = walk(main)
-+                    say(count, gap)
-+                }
-+            }
-+        }
-+    }
-+
-+    static func now() -> Double { Double(clock_gettime_nsec_np(CLOCK_UPTIME_RAW)) / 1_000_000_000 }
-+
-+    static func walk(_ thread: thread_t) -> Int {
-+        var state = arm_thread_state64_t()
-+        var size = mach_msg_type_number_t(MemoryLayout<arm_thread_state64_t>.size / MemoryLayout<UInt32>.size)
-+        guard thread_suspend(thread) == KERN_SUCCESS else { return 0 }
-+        let words = Int(size)
-+        let result = withUnsafeMutablePointer(to: &state) { pointer in
-+            pointer.withMemoryRebound(to: natural_t.self, capacity: words) {
-+                thread_get_state(thread, thread_state_flavor_t(ARM_THREAD_STATE64), $0, &size)
-+            }
-+        }
-+        var count = 0
-+        if result == KERN_SUCCESS {
-+            frames[0] = UInt(state.__pc)
-+            frames[1] = UInt(state.__lr)
-+            count = 2
-+            var frame = UInt(state.__fp)
-+            while count < 64, frame > 4096, frame % 8 == 0, let pair = UnsafePointer<UInt>(bitPattern: frame) {
-+                let next = pair[0]
-+                frames[count] = pair[1]
-+                count += 1
-+                if next <= frame { break }
-+                frame = next
-+            }
-+        }
-+        thread_resume(thread)
-+        return count
-+    }
-+
-+    static func say(_ count: Int, _ gap: Double) {
-+        let names = (0..<count).map { name(frames[$0]) }
-+        for start in stride(from: 0, to: names.count, by: 7) {
-+            let part = names[start..<min(start + 7, names.count)].joined(separator: " < ")
-+            NSLog("%@", "JRPROBE stack \(Int(gap * 1000)) ms [\(start)] \(part)")
-+        }
-+    }
-+
-+    static func name(_ address: UInt) -> String {
-+        var info = Dl_info()
-+        guard let pointer = UnsafeRawPointer(bitPattern: address), dladdr(pointer, &info) != 0 else { return "?" }
-+        let image = info.dli_fname.map { String(cString: $0).split(separator: "/").last.map(String.init) ?? "" } ?? ""
-+        let symbol = info.dli_sname.map { String(cString: $0) } ?? "-"
-+        return "\(image)`\(symbol.prefix(100))"
-+    }
++    static func on(_ letter: Character) -> Bool { name.contains(letter) }
 +}
 diff --git a/JRStationsMap/Stations/StationMapView.swift b/JRStationsMap/Stations/StationMapView.swift
-index 75c13d83..37f5ee58 100644
+index 75c13d83..debc05a9 100644
 --- a/JRStationsMap/Stations/StationMapView.swift
 +++ b/JRStationsMap/Stations/StationMapView.swift
-@@ -15,6 +15,7 @@ struct StationMapView: View {
-     var proxy: MapProxy?
+@@ -16,8 +16,8 @@ struct StationMapView: View {
  
      var body: some View {
-+        let _ = TouchProbe.say("map body")
          Map(position: $locator.position) {
-             RailLines(lines: model.lines, weight: model.weight)
-             places
-@@ -31,13 +32,18 @@ struct StationMapView: View {
+-            RailLines(lines: model.lines, weight: model.weight)
+-            places
++            RailLines(lines: Variant.on("L") ? [] : model.lines, weight: model.weight)
++            if !Variant.on("P") { places }
+             if showsStations {
+                 PlatformLinks(stations: model.links(keeping: keptIDs), weight: model.weight)
+                 StationMarkers(
+@@ -31,6 +31,8 @@ struct StationMapView: View {
          .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
          .onMapCameraChange(frequency: .onEnd) { context in
              locator.settle()
@@ -106,22 +78,12 @@ index 75c13d83..37f5ee58 100644
              model.heading = context.camera.heading
              model.show(context.region, scale: scale)
              onSettle(SettledCamera(context))
-         }
-         .onMapCameraChange(frequency: .continuous) { context in
-+            let begun = StallProbe.now()
-             model.follow(context.region, scale: scale)
-+            TouchProbe.say("camera \(context.region.center.longitude) span \(context.region.span.longitudeDelta)")
-             onMove()
-+            TouchProbe.say("follow took \(Int((StallProbe.now() - begun) * 1000)) ms")
-         }
-         .onGeometryChange(for: CGSize.self) {
-             $0.size
 diff --git a/JRStationsMap/Stations/TouchProbe.swift b/JRStationsMap/Stations/TouchProbe.swift
 new file mode 100644
-index 00000000..9e7c37f0
+index 00000000..70972e65
 --- /dev/null
 +++ b/JRStationsMap/Stations/TouchProbe.swift
-@@ -0,0 +1,79 @@
+@@ -0,0 +1,93 @@
 +import MapKit
 +import SwiftUI
 +import UIKit
@@ -148,15 +110,28 @@ index 00000000..9e7c37f0
 +        window.addGestureRecognizer(shared)
 +        shared.link = CADisplayLink(target: shared, selector: #selector(tick))
 +        shared.link?.add(to: .main, forMode: .common)
-+        StallProbe.start()
 +        say("started")
 +    }
 +
++    private var began = 0.0
++    private var gaps: [Double] = []
++
 +    @objc func tick(_ link: CADisplayLink) {
 +        let now = CACurrentMediaTime()
-+        if last > 0, now - last > 0.15 { Self.say("hitch \(Int((now - last) * 1000)) ms") }
++        if began > 0 {
++            gaps.append(now - max(last, began))
++            if now - began > 2 { report() }
++        }
 +        last = now
-+        StallProbe.beat[0] = StallProbe.now()
++    }
++
++    private func report() {
++        let early = gaps.prefix { _ in true }
++        let slow = early.filter { $0 > 0.05 }.reduce(0, +)
++        let ms = { (value: Double) in Int(value * 1000) }
++        Self.say("RESULT \(Variant.name) worst \(ms(gaps.max() ?? 0)) slow \(ms(slow)) frames \(gaps.count) first \(gaps.prefix(12).map(ms))")
++        began = 0
++        gaps = []
 +    }
 +
 +    func gestureRecognizer(_ a: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith b: UIGestureRecognizer) -> Bool { true }
@@ -178,7 +153,8 @@ index 00000000..9e7c37f0
 +
 +    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
 +        moves = 0
-+        StallProbe.beat[1] = StallProbe.now()
++        began = CACurrentMediaTime()
++        gaps = []
 +        seen = event.allTouches?.flatMap { $0.gestureRecognizers ?? [] } ?? []
 +        let hit = touches.compactMap(\.view).map { String(describing: type(of: $0)) }.joined(separator: ",")
 +        Self.say("began \(spots(touches)) late \(late(event)) ms on \(hit), \(seen.count) recognizers")
@@ -202,7 +178,7 @@ index 00000000..9e7c37f0
 +    }
 +}
 diff --git a/JRStationsMapUITests/LocationUITests.swift b/JRStationsMapUITests/LocationUITests.swift
-index 951fdc95..600f10b6 100644
+index 951fdc95..9e0b42b8 100644
 --- a/JRStationsMapUITests/LocationUITests.swift
 +++ b/JRStationsMapUITests/LocationUITests.swift
 @@ -48,6 +48,7 @@ final class LocationUITests: XCTestCase {
@@ -221,6 +197,30 @@ index 951fdc95..600f10b6 100644
              station.pinch(withScale: scale, velocity: velocity)
              pause(3)
              log.append("zoom \(scale): sheet \(name.label), \(count) to \(status.label)")
+@@ -227,6 +229,23 @@ extension LocationUITests {
+         return app
+     }
+ 
++    @MainActor
++    func testProbe() throws {
++        for variant in ["B", "S", "G", "P", "L", "SGPL", "B", "S", "G", "P", "L", "SGPL"] {
++            AppLaunch.variant = variant
++            let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
++            _ = app.buttons["map.station.Q801655"].waitForExistence(timeout: 15)
++            pause(4)
++            for _ in 0..<5 {
++                for width in [0.4, -0.4] {
++                    drag(app, across: width)
++                    pause(2)
++                }
++            }
++            app.terminate()
++        }
++    }
++
+     @MainActor
+     private func drag(_ app: XCUIApplication, across width: Double) {
+         let map = app.maps.firstMatch
 diff --git a/JRStationsMapUITests/MapPlacesUITests.swift b/JRStationsMapUITests/MapPlacesUITests.swift
 index 41e3526d..4bc9b56a 100644
 --- a/JRStationsMapUITests/MapPlacesUITests.swift
@@ -233,3 +233,23 @@ index 41e3526d..4bc9b56a 100644
          let dot = kyoto.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
          dot.press(
              forDuration: 0.1, thenDragTo: dot.withOffset(CGVector(dx: 40, dy: 40)), withVelocity: .slow,
+diff --git a/JRStationsMapUITests/Support/AppLaunch.swift b/JRStationsMapUITests/Support/AppLaunch.swift
+index 16425c20..990d96c2 100644
+--- a/JRStationsMapUITests/Support/AppLaunch.swift
++++ b/JRStationsMapUITests/Support/AppLaunch.swift
+@@ -7,6 +7,7 @@ enum Onboarding {
+ }
+ 
+ enum AppLaunch {
++    nonisolated(unsafe) static var variant = "B"
+     static let onboardingKey = "-onboarding.locationChosen"
+ 
+     @MainActor
+@@ -27,6 +28,7 @@ enum AppLaunch {
+             arguments += ["-route", route]
+         }
+         app.launchArguments = arguments
++        app.launchEnvironment["PROBE"] = variant
+         app.resetAuthorizationStatus(for: .location)
+         return app
+     }
