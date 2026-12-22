@@ -322,6 +322,10 @@ class StoryCheckTests(unittest.TestCase):
         shown = text_story.name_table(["上郡駅が開業した。"], [], labels)
         self.assertNotIn("hidden", shown["上郡"])
 
+    def test_text_the_font_cannot_draw_is_rejected(self) -> None:
+        item = {"text": "駅舎は2022年に리ニューアルされた。", "quotes": [CITY]}
+        self.assertEqual(self.checker.intro(item), "character the app's font cannot draw")
+
     def test_building_year_needs_a_building_quote_with_that_year(self) -> None:
         self.assertEqual(self.checker.building({"year": 0, "quote": ""}), "no year")
         self.assertEqual(

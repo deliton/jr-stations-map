@@ -157,6 +157,63 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(self.query("SELECT station_id, town_id FROM station_town"), [("Q801551", "Q93")])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
+    def test_story_titles_readings_and_place_history_reach_the_database(self) -> None:
+        refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
+        town = text_fixtures.town_record("Q93")
+        town["highlights"][0] |= {"title_ja": "祭り", "title_en": "A festival"}
+        station = text_fixtures.station_record("Q7", town="Q93") | {
+            "name_ja": "西駅",
+            "kana": {"name_ja": "西駅", "kana": "にしえき"},
+            "story": text_fixtures.story()
+            | {"today": {"ja": "駅舎は리ニューアルされた。", "en": "Renewed.", "quotes": [], "sources": ["S1"]}},
+        }
+        self.write_text(
+            {
+                "towns/Q93.json": town,
+                "stations/Q7.json": station,
+                "stations/Q8.json": text_fixtures.station_record("Q8", town=None)
+                | {"kana": {"name_ja": "西駅", "kana": "にしえき"}},
+                "places/Q70001.json": text_fixtures.place_record(
+                    "Q70001", ["東寺は796年に建てられた。"], ["Built in 796."]
+                ),
+                "places/Q70002.json": text_fixtures.place_record("Q70002", ["一。", "二。"], ["One.", None]),
+                "places/Q99999.json": text_fixtures.place_record("Q99999", ["なし。"], ["None."]),
+            }
+        )
+        build_db.build(self.data, self.database)
+        self.assertEqual(
+            self.query(
+                "SELECT id, name_kana, name_romaji, building_year FROM station WHERE id IN ('Q7', 'Q8') ORDER BY id"
+            ),
+            [("Q7", "にしえき", "Nishi-eki", 2019), ("Q8", None, None, None)],
+        )
+        self.assertEqual(self.query("SELECT name_kana FROM station_search WHERE station_id = 'Q7'"), [("にしえき",)])
+        self.assertEqual(
+            self.query("SELECT * FROM story"),
+            [("Q7", "港の町", "A harbor town", "港の町である。", None, None, None, "S1 S2")],
+        )
+        self.assertEqual(
+            self.query("SELECT seq, term_ja FROM station_glossary_term WHERE station_id = 'Q7' ORDER BY seq"),
+            [(0, "羅城門"), (1, "町村制"), (2, "語2"), (3, "語3"), (4, "語4"), (5, "語5")],
+        )
+        self.assertEqual(
+            self.query("SELECT title_ja, title_en, body_ja FROM town_highlight"),
+            [("祭り", "A festival", "祭りが始まった。")],
+        )
+        self.assertEqual(
+            self.query(
+                "SELECT id, history_ja_md, history_en_md FROM place WHERE history_ja_md IS NOT NULL ORDER BY id"
+            ),
+            [("Q70001", "東寺は796年に建てられた。", "Built in 796."), ("Q70002", "一。\n\n二。", None)],
+        )
+        self.assertEqual(
+            self.query(
+                "SELECT owner_type, owner_id, source_id, title FROM text_source WHERE owner_id IN ('Q7', 'Q70001')"
+            ),
+            [("station", "Q7", "S1", "京都駅"), ("station", "Q7", "S2", "西市"), ("place", "Q70001", "S1", "東寺")],
+        )
+        self.assertEqual(build_db.check(self.data, self.database), [])
+
     def test_station_text_reaches_the_database(self) -> None:
         refresh.refresh(self.data, self.database, "2027-01-01", self.new, "N02-26")
         self.write_text(

@@ -1,3 +1,4 @@
+import captions
 import text_ai
 import text_names
 import text_sections
@@ -49,6 +50,8 @@ class PlaceChecker(text_ai.Checker):
             return "text empty or too long"
         if text.startswith("同"):
             return "text starts with a reference to a subject it does not name"
+        if captions.japanese(text) is None:
+            return "character the app's font cannot draw"
         source_id = item.get("source", "")
         problem = text_ai.quotes_problem(item.get("quotes", []), self.by_id.get(source_id))
         if problem:

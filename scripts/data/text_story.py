@@ -1,6 +1,7 @@
 import json
 import re
 
+import captions
 import text_ai
 import text_dates
 import text_names
@@ -205,6 +206,8 @@ class StoryChecker(text_ai.Checker):
             return "text empty or too long"
         if text.startswith("同"):
             return "text starts with a reference to a subject it does not name"
+        if captions.japanese(text) is None:
+            return "character the app's font cannot draw"
         source = self.by_id.get(source_id) if source_id else self.everything
         problem = text_ai.quotes_problem(item.get("quotes", []), source)
         if problem:

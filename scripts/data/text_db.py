@@ -2,6 +2,7 @@ import json
 import sqlite3
 from pathlib import Path
 
+import captions
 import romaji
 import search_db
 
@@ -60,9 +61,17 @@ def event_rows(owner_id: str, events: list[dict]) -> list[tuple]:
     ]
 
 
+def drawable(text: str | None) -> bool:
+    return text is None or captions.japanese(text) is not None
+
+
+def highlight_title(item: dict) -> tuple[str | None, str | None]:
+    return (item.get("title_ja"), item.get("title_en")) if drawable(item.get("title_ja")) else (None, None)
+
+
 def highlight_rows(town: dict) -> list[tuple]:
     return [
-        (town["town_id"], seq, item.get("title_ja"), item.get("title_en"), item["ja"], item.get("en"), item["source"])
+        (town["town_id"], seq, *highlight_title(item), item["ja"], item.get("en"), item["source"])
         for seq, item in enumerate(town["highlights"])
     ]
 
@@ -70,7 +79,8 @@ def highlight_rows(town: dict) -> list[tuple]:
 def glossary(station: dict) -> list[dict]:
     terms: list[dict] = []
     for term in [*station["glossary"], *((station.get("story") or {}).get("glossary") or [])]:
-        if term["term_ja"] not in {kept["term_ja"] for kept in terms} and len(terms) < GLOSSARY_MAX:
+        new = term["term_ja"] not in {kept["term_ja"] for kept in terms}
+        if new and drawable(term["term_ja"]) and drawable(term["ja"]) and len(terms) < GLOSSARY_MAX:
             terms.append(term)
     return terms
 
@@ -93,7 +103,7 @@ def term_rows(station: dict) -> list[tuple]:
 
 def story_row(station: dict) -> tuple | None:
     story = station.get("story") or {}
-    parts = [story.get(key) for key in STORY_PARTS]
+    parts = [story.get(key) if story.get(key) and drawable(story[key]["ja"]) else None for key in STORY_PARTS]
     if not any(parts):
         return None
     texts = [value for part in parts for value in ((part["ja"], part.get("en")) if part else (None, None))]
@@ -231,7 +241,8 @@ def place_rows(places: list[dict]) -> list[tuple]:
 
 def history_markdown(place: dict, key: str) -> str | None:
     texts = [item.get(key) for item in place["history"]]
-    return "\n\n".join(texts) if texts and all(texts) else None
+    shown = all(drawable(item["ja"]) for item in place["history"])
+    return "\n\n".join(texts) if texts and all(texts) and shown else None
 
 
 def fill_places(connection: sqlite3.Connection, data_dir: Path, notices: Notices) -> None:
