@@ -110,7 +110,7 @@ struct StationMapMarker: View {
         }
         .onTapGesture(perform: select)
         .accessibilityElement(children: .ignore)
-        .contentShape(.accessibility, Rectangle())
+        .contentShape(.accessibility, Ellipse())
         .accessibilityLabel(station.title)
         .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
         .accessibilityAction(.default, select)
