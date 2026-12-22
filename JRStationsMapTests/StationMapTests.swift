@@ -75,7 +75,7 @@ struct StationMapTests {
         #expect(model.links.isEmpty)
     }
 
-    static func region(span: Double) -> MKCoordinateRegion {
+    nonisolated static func region(span: Double) -> MKCoordinateRegion {
         MKCoordinateRegion(
             center: StationMapDefaults.start.center,
             span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span)

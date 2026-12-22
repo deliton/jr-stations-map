@@ -52,7 +52,7 @@ struct LineShapeTests {
         }
         #expect(points[0] > points[1] && points[1] > points[2])
         #expect(near.contains { !$0.lanes.isEmpty })
-        #expect(close.allSatisfy(\.lanes.isEmpty))
+        #expect(close.allSatisfy { $0.lanes.isEmpty })
         #expect(elapsed < .seconds(2))
     }
 
