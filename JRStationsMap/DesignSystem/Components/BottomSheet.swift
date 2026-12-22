@@ -1,15 +1,43 @@
 import SwiftUI
 
+struct SheetHandle {
+    let label: LocalizedStringKey
+    let identifier: String
+    let action: () -> Void
+}
+
+struct SheetGrabber: View {
+    let handle: SheetHandle?
+
+    var body: some View {
+        if let handle {
+            bar
+                .contentShape(.accessibility, Rectangle().inset(by: -Space.pt10))
+                .accessibilityElement()
+                .accessibilityLabel(Text(handle.label))
+                .accessibilityAddTraits(.isButton)
+                .accessibilityAction(.default, handle.action)
+                .accessibilityIdentifier(handle.identifier)
+        } else {
+            bar.accessibilityHidden(true)
+        }
+    }
+
+    private var bar: some View {
+        Capsule()
+            .fill(Color(.controlSubtle))
+            .frame(width: 40, height: 4)
+            .frame(maxWidth: .infinity)
+    }
+}
+
 struct BottomSheet<Content: View>: View {
+    var handle: SheetHandle?
     @ViewBuilder let content: () -> Content
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt14) {
-            Capsule()
-                .fill(Color(.controlSubtle))
-                .frame(width: 40, height: 4)
-                .frame(maxWidth: .infinity)
-                .accessibilityHidden(true)
+            SheetGrabber(handle: handle)
             content()
         }
         .padding(.top, Space.pt10)

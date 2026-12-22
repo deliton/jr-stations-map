@@ -5,13 +5,14 @@ struct MapStationSheet: View {
     var isNearest = false
     var trip: StationTrip?
     let onOpen: (Route) -> Void
+    var onDeselect: (() -> Void)?
     @Environment(\.locale) private var locale
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     private var detail: StationDetail { selection.detail }
 
     var body: some View {
-        BottomSheet {
+        BottomSheet(handle: handle) {
             headerLayout {
                 title
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -49,6 +50,10 @@ struct MapStationSheet: View {
 
     func openNearby() {
         onOpen(.nearby(detail.id))
+    }
+
+    var handle: SheetHandle? {
+        onDeselect.map { SheetHandle(label: "駅の選択を解除", identifier: "map.sheet.deselect", action: $0) }
     }
 
     private var isLargeText: Bool { dynamicTypeSize.isAccessibilitySize }

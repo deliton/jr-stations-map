@@ -1,0 +1,192 @@
+import SwiftUI
+import Testing
+import UIKit
+
+@testable import JRStationsMap
+
+@MainActor
+@Suite(.serialized)
+struct SheetPullTests {
+    final class Calls {
+        var opened = 0
+        var closed = 0
+    }
+
+    let calls = Calls()
+
+    var actions: SheetActions {
+        SheetActions(open: { [calls] in calls.opened += 1 }, close: { [calls] in calls.closed += 1 })
+    }
+
+    static func pull(travel: CGFloat = 0) -> SheetPull {
+        let pull = SheetPull(travel: travel)
+        pull.rest = 210
+        pull.full = 810
+        return pull
+    }
+
+    @Test func distanceOrSpeedDecides() {
+        let pull = Self.pull()
+        let outcomes: [SheetRelease: [CGPoint]] = [
+            .open: [Self.end(200, 0), Self.end(600, 0), Self.end(30, 800), Self.end(300, -399)],
+            .close: [Self.end(-70, 0), Self.end(-30, -800), Self.end(-150, 399)],
+            .rest: [
+                Self.end(0, 0), Self.end(199, 0), Self.end(30, 799), Self.end(20, 2000), Self.end(300, -400),
+                Self.end(-69, 0), Self.end(-30, -799), Self.end(-20, -2000), Self.end(-150, 400),
+            ],
+        ]
+        for (expected, ends) in outcomes {
+            for end in ends {
+                #expect(pull.release(at: end.x, speed: end.y) == expected, "\(end)")
+            }
+        }
+    }
+
+    static func end(_ distance: CGFloat, _ speed: CGFloat) -> CGPoint {
+        CGPoint(x: distance, y: speed)
+    }
+
+    @Test func thePointsFitShortAndTallSheets() {
+        let pull = Self.pull()
+        #expect(pull.room == 600)
+        pull.rest = 900
+        #expect(pull.room == 0)
+        #expect(pull.openPoint == 60)
+        #expect(pull.closePoint == 120)
+        pull.rest = 60
+        #expect(pull.closePoint == 40)
+    }
+
+    @Test func theSheetFollowsTheFingerWithinTheScreen() {
+        let pull = Self.pull()
+        pull.follow(.moved(90), actions: actions, reduceMotion: false)
+        #expect([pull.lift, pull.drop, pull.reveal, pull.radius] == [90, 0, 0, 24])
+        pull.follow(.moved(280), actions: actions, reduceMotion: false)
+        #expect([pull.lift, pull.reveal, pull.radius] == [280, 0.5, 24])
+        pull.follow(.moved(5000), actions: actions, reduceMotion: false)
+        #expect([pull.lift, pull.reveal, pull.radius] == [600, 1, 0])
+        pull.follow(.moved(-50), actions: actions, reduceMotion: false)
+        #expect([pull.lift, pull.drop, pull.radius] == [0, 50, 24])
+        pull.follow(.moved(-5000), actions: actions, reduceMotion: false)
+        #expect(pull.drop == 210)
+        #expect(calls.opened + calls.closed == 0)
+    }
+
+    @Test func aShortPullOrACancelledOneGoesBack() {
+        let pull = Self.pull()
+        for drag in [SheetDrag.ended(120, speed: 0), .ended(-40, speed: 0), .cancelled] {
+            pull.follow(.moved(120), actions: actions, reduceMotion: false)
+            #expect(pull.travel == 120)
+            pull.follow(drag, actions: actions, reduceMotion: false)
+            #expect(pull.travel == 0)
+        }
+        #expect(calls.opened + calls.closed == 0)
+    }
+
+    @Test func pullingDownClosesOnce() {
+        let pull = Self.pull()
+        pull.follow(.moved(-100), actions: actions, reduceMotion: false)
+        pull.follow(.ended(-100, speed: 0), actions: actions, reduceMotion: false)
+        #expect(calls.closed == 1)
+        #expect(calls.opened == 0)
+        #expect(pull.drop == 100)
+    }
+
+    @Test func pullingUpFillsTheScreenAndThenOpensOnce() async throws {
+        let pull = Self.pull()
+        let sheet = Color.clear.frame(height: 210)
+            .modifier(PullableSheet(full: 810, pull: pull, onOpen: actions.open, onClose: actions.close))
+        let window = try Host.show(sheet)
+        try await Host.settle()
+        pull.follow(.moved(260), actions: actions, reduceMotion: false)
+        try await Host.settle()
+        pull.follow(.ended(260, speed: 0), actions: actions, reduceMotion: false)
+        #expect(pull.isOpening)
+        #expect(pull.lift == pull.room)
+        pull.follow(.moved(-100), actions: actions, reduceMotion: false)
+        #expect(pull.lift == pull.room)
+        for _ in 0..<10 where calls.opened == 0 {
+            try await Host.settle()
+        }
+        #expect(calls.opened == 1)
+        #expect(calls.closed == 0)
+        pull.reset()
+        #expect(pull.travel == 0)
+        #expect(!pull.isOpening)
+        window.isHidden = true
+    }
+
+    @Test func reduceMotionOpensWithoutFillingTheScreen() {
+        let pull = Self.pull()
+        pull.follow(.moved(260), actions: actions, reduceMotion: true)
+        pull.follow(.ended(260, speed: 0), actions: actions, reduceMotion: true)
+        #expect(calls.opened == 1)
+        #expect(pull.lift == 260)
+    }
+
+    @Test func aSheetWithNothingToOpenOnlyGoesDown() {
+        let pull = Self.pull()
+        let closing = SheetActions(open: nil, close: { [calls] in calls.closed += 1 })
+        pull.follow(.moved(260), actions: closing, reduceMotion: false)
+        #expect(pull.lift == 0)
+        pull.follow(.ended(260, speed: 0), actions: closing, reduceMotion: false)
+        #expect(!pull.isOpening)
+        pull.follow(.moved(-80), actions: closing, reduceMotion: false)
+        #expect(pull.drop == 80)
+        pull.follow(.ended(-80, speed: 0), actions: closing, reduceMotion: false)
+        #expect(calls.closed == 1)
+    }
+
+    @Test func theSheetPassesItsDragsOn() {
+        let sheet = PullableSheet(full: 810, pull: Self.pull(), onOpen: actions.open, onClose: actions.close)
+        sheet.follow(.ended(-150, speed: 0))
+        #expect(calls.closed == 1)
+        let open = PullableSheet.atOnce { [calls] in calls.opened += 1 }
+        open()
+        #expect(calls.opened == 1)
+    }
+
+    @Test func thePanReportsUpwardTravelAndIgnoresSidewaysOnes() {
+        var drags: [SheetDrag] = []
+        let tracker = SheetPanTracker { drags.append($0) }
+        let pan = FakePan()
+        pan.offset = CGPoint(x: 3, y: -40)
+        pan.speed = CGPoint(x: 10, y: -900)
+        for state in [UIGestureRecognizer.State.began, .changed, .ended, .cancelled] {
+            pan.now = state
+            tracker.track(pan)
+        }
+        #expect(drags == [.moved(40), .ended(40, speed: 900), .cancelled])
+        #expect(tracker.gestureRecognizerShouldBegin(pan))
+        pan.speed = CGPoint(x: -500, y: 90)
+        #expect(!tracker.gestureRecognizerShouldBegin(pan))
+        #expect(!tracker.gestureRecognizerShouldBegin(UITapGestureRecognizer()))
+    }
+
+    @Test func theHandleDeselectsForVoiceOver() async throws {
+        let sheet = MapStationSheet(selection: StationSample.nearby, onOpen: { _ in }, onDeselect: actions.close)
+        let handle = try #require(sheet.handle)
+        #expect(handle.identifier == "map.sheet.deselect")
+        handle.action()
+        #expect(calls.closed == 1)
+        #expect(MapStationSheet(selection: StationSample.nearby) { _ in }.handle == nil)
+        let window = try Host.show(sheet)
+        try await Host.settle()
+        window.isHidden = true
+    }
+}
+
+final class FakePan: UIPanGestureRecognizer {
+    var now = UIGestureRecognizer.State.possible
+    var offset = CGPoint.zero
+    var speed = CGPoint.zero
+
+    override var state: UIGestureRecognizer.State {
+        get { now }
+        set { now = newValue }
+    }
+
+    override func translation(in view: UIView?) -> CGPoint { offset }
+
+    override func velocity(in view: UIView?) -> CGPoint { speed }
+}

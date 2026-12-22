@@ -15,6 +15,7 @@ final class MapSelectionModel {
     private(set) var selection: MapSelection?
     private(set) var selectedID: String?
     private(set) var isTapped = false
+    private(set) var dismissals = 0
     private var loads = 0
     var showsArea = false
 
@@ -53,6 +54,17 @@ final class MapSelectionModel {
     }
 
     func closeArea() {
+        guard showsArea else { return }
+        showsArea = false
+        dismissals += 1
+    }
+
+    func deselect() {
+        loads += 1
+        dismissals += 1
+        selection = nil
+        selectedID = nil
+        isTapped = true
         showsArea = false
     }
 
@@ -67,7 +79,7 @@ final class MapSelectionModel {
     }
 
     func start(near center: Coordinate) async {
-        guard selectedID == nil, let store else { return }
+        guard selectedID == nil, !isTapped, let store else { return }
         guard let nearest = try? await store.nearestStations(to: center, limit: 1).first, selectedID == nil else {
             return
         }

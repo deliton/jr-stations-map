@@ -78,6 +78,16 @@ struct MapLocatorTests {
         #expect(locator.nearestID == "Q801655")
     }
 
+    @Test func aBetterPositionDoesNotBringBackADeselectedStation() async {
+        await locator.update(LocationFixtures.approximate, store: library, picker: picker)
+        #expect(picker.selection != nil)
+        picker.deselect()
+        await locator.update(LocationFixtures.nara, store: library, picker: picker)
+        #expect(picker.selection == nil)
+        await locator.locate(allowed(LocationFixtures.nara), store: library, picker: picker, animation: nil)
+        #expect(picker.selection?.detail.summary.name.japanese == "奈良駅")
+    }
+
     @Test func theButtonGoesBackToThePerson() async throws {
         let location = allowed(LocationFixtures.yurakucho)
         await picker.pick("Q801046")

@@ -29,6 +29,7 @@ Rules every screen follows. The tests named here enforce them where a test can.
 - Section and screen titles carry `.isHeader`. The back button is read first (`accessibilitySortPriority(1)`).
 - Groups that read as one thing (stat tiles, key/value rows, line badges, credits) use `.accessibilityElement(children: .combine)`.
 - The map status line has `.updatesFrequently`, so VoiceOver reads the new count when it changes.
+- The bar at the top of the station sheet is a button named "Deselect station", so nobody needs to drag the sheet down. "Open station" does the same as dragging it up.
 - Each station photo in the hero pager is an image element named "Photo 2 of 5", so VoiceOver can page through them.
 
 ## Language of numbers, dates and lists

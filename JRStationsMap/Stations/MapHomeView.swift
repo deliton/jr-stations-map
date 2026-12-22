@@ -9,6 +9,7 @@ struct MapHomeView: View {
     @State private var picker: MapSelectionModel
     @State private var locator: MapLocator
     @State private var showsStations: Bool
+    @State private var height: CGFloat = 0
     @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -37,6 +38,11 @@ struct MapHomeView: View {
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { StationSheetReserve() }
         .overlay(alignment: .bottom) { panel }
+        .onGeometryChange(for: CGFloat.self) {
+            $0.size.height + $0.safeAreaInsets.top
+        } action: {
+            height = $0
+        }
         .modifier(LocationAlert(notice: $locator.notice, openURL: openURL))
         .onAppear(perform: appear)
         .onDisappear(perform: disappear)
@@ -140,6 +146,19 @@ struct MapHomeView: View {
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
     }
 
+    private var leave: AnyTransition { reduceMotion ? .opacity : .rise }
+
+    private func stationSheet(_ selection: MapSelection) -> some View {
+        let sheet = MapStationSheet(
+            selection: selection,
+            isNearest: selection.detail.id == locator.nearestID,
+            trip: StationTrip(from: location?.fix, to: selection.detail.summary.coordinate),
+            onOpen: open,
+            onDeselect: picker.deselect
+        )
+        return sheet.modifier(PullableSheet(full: height, onOpen: sheet.open, onClose: picker.deselect))
+    }
+
     private func stationMap(_ proxy: MapProxy) -> some View {
         let project = Self.projection(proxy)
         return StationMapView(
@@ -167,15 +186,13 @@ struct MapHomeView: View {
         if let selection = picker.selection {
             if picker.showsArea, let fact = selection.fact {
                 MapAreaSheet(fact: fact, onClose: picker.closeArea)
-                    .transition(.rise)
+                    .modifier(PullableSheet(full: height, onClose: picker.closeArea))
+                    .id(picker.dismissals)
+                    .transition(leave)
             } else {
-                MapStationSheet(
-                    selection: selection,
-                    isNearest: selection.detail.id == locator.nearestID,
-                    trip: StationTrip(from: location?.fix, to: selection.detail.summary.coordinate),
-                    onOpen: open
-                )
-                .transition(.rise)
+                stationSheet(selection)
+                    .id(picker.dismissals)
+                    .transition(leave)
             }
         }
     }
