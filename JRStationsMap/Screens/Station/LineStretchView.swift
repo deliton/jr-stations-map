@@ -16,9 +16,11 @@ struct LineStretchView: View {
             HStack(alignment: .top, spacing: Space.pt4) {
                 stepButton(icon: .back, label: "前の駅", disabled: stretch.atStart, action: back)
                     .accessibilityIdentifier("station.line.\(lineID).previous")
+                    .zIndex(1)
                 StretchStrip(stretch: stretch, color: color, focusedStop: $focusedStop, onOpen: open)
                 stepButton(icon: .chevronRight, label: "次の駅", disabled: stretch.atEnd, action: forward)
                     .accessibilityIdentifier("station.line.\(lineID).next")
+                    .zIndex(1)
             }
             Text("この区間の\(stretch.position)駅目（全\(stretch.stops.count)駅）")
                 .jrTextStyle(.label)

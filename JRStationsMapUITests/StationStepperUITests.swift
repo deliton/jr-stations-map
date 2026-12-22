@@ -118,11 +118,11 @@ final class StationStepperUITests: XCTestCase {
         let app = openLine(Self.kyotoLine, at: Self.kyoto)
         let next = arrow("next", of: Self.kyotoLine, in: app)
         XCTAssertFalse(arrow("previous", of: Self.kyotoLine, in: app).isEnabled)
-        for _ in 0..<4 {
+        for _ in 0..<7 {
             next.tap()
         }
-        assertDotReaches(stop: 5, of: Self.kyotoLine, in: app)
-        for _ in 0..<3 {
+        assertDotReaches(stop: 8, of: Self.kyotoLine, in: app)
+        for _ in 0..<6 {
             arrow("previous", of: Self.kyotoLine, in: app).tap()
         }
         assertDotReaches(stop: 2, of: Self.kyotoLine, in: app)

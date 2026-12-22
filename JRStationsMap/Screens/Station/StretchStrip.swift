@@ -58,6 +58,7 @@ struct StretchStrip: View {
         }
         .modifier(StripShift(stops: -CGFloat(stretch.center), slotsAcross: StripLayout.slots))
         .clipped()
+        .contentShape(Rectangle())
     }
 }
 
