@@ -11,7 +11,7 @@ struct StationMapView: View {
     var keptIDs: Set<String> = []
     let showsStations: Bool
     let onSelect: (String) -> Void
-    let onSettle: (Coordinate, Bool) -> Void
+    let onSettle: (Coordinate) -> Void
 
     var body: some View {
         MapReader { map($0) }
@@ -36,7 +36,7 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region, scale: scale(proxy))
-            onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
+            onSettle(Coordinate(context.region.center))
         }
         .onMapCameraChange(frequency: .continuous) { context in
             model.follow(context.region, scale: scale(proxy))
@@ -117,17 +117,17 @@ struct StationMapMarker: View {
     let onSelect: (String) -> Void
 
     var body: some View {
-        Button(action: select) {
-            StationDot(color: station.pinColor)
-                .scaleEffect(isSelected ? 1.4 : 1)
-                .frame(width: Size.hit, height: Size.hit)
-                .contentShape(Circle())
-        }
-        .buttonStyle(.plain)
-        .animation(.snappy, value: isSelected)
-        .accessibilityLabel(station.title)
-        .accessibilityAddTraits(isSelected ? .isSelected : [])
-        .accessibilityIdentifier("map.station.\(station.id)")
+        StationDot(color: station.pinColor)
+            .scaleEffect(isSelected ? 1.4 : 1)
+            .frame(width: Size.hit, height: Size.hit)
+            .contentShape(Circle())
+            .onTapGesture(perform: select)
+            .animation(.snappy, value: isSelected)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(station.title)
+            .accessibilityAddTraits(isSelected ? [.isButton, .isSelected] : .isButton)
+            .accessibilityAction(.default, select)
+            .accessibilityIdentifier("map.station.\(station.id)")
     }
 
     func select() {

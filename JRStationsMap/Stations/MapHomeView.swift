@@ -29,7 +29,7 @@ struct MapHomeView: View {
             model: map,
             locator: locator,
             fix: location?.fix,
-            selectedID: picker.pinnedID,
+            selectedID: picker.selectedID,
             keptIDs: keptIDs,
             showsStations: showsStations,
             onSelect: picker.select,
@@ -74,7 +74,7 @@ struct MapHomeView: View {
     }
 
     private var keptIDs: Set<String> {
-        Set([picker.pinnedID, picker.selection?.detail.id].compactMap(\.self))
+        Set([picker.selectedID, picker.selection?.detail.id].compactMap(\.self))
     }
 
     private var controls: some View {
