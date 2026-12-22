@@ -71,8 +71,8 @@ struct ShinkansenRouteTests {
         let bands = ShinkansenRail.bands([route]) { $0.x < 20 ? 0 : 1 }
         #expect(bands.count == ShinkansenRail.tones)
         #expect(bands[0] == [Self.points((0, 0), (10, 0), (20, 0))])
-        #expect(bands[4] == [Self.points((20, 0), (30, 0), (40, 0))])
-        #expect(bands[1...3].allSatisfy { $0.isEmpty })
+        #expect(bands[ShinkansenRail.tones - 1] == [Self.points((20, 0), (30, 0), (40, 0))])
+        #expect(bands.dropFirst().dropLast().allSatisfy { $0.isEmpty })
         let reds = (0..<ShinkansenRail.tones).map { ShinkansenRail.color($0).components?.first ?? 0 }
         #expect(reds == reds.sorted())
         #expect(Set(reds).count == ShinkansenRail.tones)

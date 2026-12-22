@@ -1,20 +1,22 @@
 import SwiftUI
 
 enum LineColor {
-    static let fallbackChannels = SIMD3(0.45, 0.47, 0.5)
-    static let fallback = Color(red: fallbackChannels.x, green: fallbackChannels.y, blue: fallbackChannels.z)
+    static let fallbackRGB = SRGB(red: 0.45, green: 0.47, blue: 0.5)
+    static let fallback = fallbackRGB.color
+
+    static func rgb(_ hex: String?) -> SRGB {
+        SRGB(hex: hex) ?? fallbackRGB
+    }
 
     static func color(_ hex: String?) -> Color {
-        guard let parts = channels(hex) else { return fallback }
-        return Color(red: parts.x, green: parts.y, blue: parts.z)
+        rgb(hex).color
+    }
+
+    static func swatch(_ hex: String?) -> LineSwatch {
+        LineSwatch(rgb(hex))
     }
 
     static func tint(_ hex: String?) -> LineTint {
-        LineTint(channels(hex) ?? fallbackChannels)
-    }
-
-    static func channels(_ hex: String?) -> SIMD3<Double>? {
-        guard let hex, hex.count == 6, let value = Int(hex, radix: 16) else { return nil }
-        return SIMD3(Double((value >> 16) & 0xFF), Double((value >> 8) & 0xFF), Double(value & 0xFF)) / 255
+        LineTint(rgb(hex))
     }
 }

@@ -143,7 +143,7 @@ final class ShinkansenMotion {
         }
         return ShinkansenRail.bands(routes) { point in
             let place = MapFrame.place(point.applying(frame.toWorld))
-            return wave.share(at: LineWave.spot(place.longitude, place.latitude))
+            return 1 - wave.share(at: LineWave.kilometers(place.point))
         }
     }
 

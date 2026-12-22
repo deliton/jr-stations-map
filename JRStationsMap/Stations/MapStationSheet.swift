@@ -74,7 +74,7 @@ struct MapStationSheet: View {
                 VStack(alignment: .leading, spacing: 0) { names }
             }
             .foregroundStyle(Color(.ink))
-            .lineLimit(1)
+            .lineLimit(isLargeText ? 2 : 1)
             .minimumScaleFactor(0.6)
         }
     }

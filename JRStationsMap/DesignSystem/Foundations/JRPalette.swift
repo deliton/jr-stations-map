@@ -18,6 +18,7 @@ enum JRPalette {
         ("primary-fill", .primaryFill),
         ("on-primary", .onPrimary),
         ("accent", .accent),
+        ("accent-strong", .accentStrong),
         ("accent-track", .accentTrack),
         ("location-halo", .locationHalo),
         ("history", .history),

@@ -23,14 +23,14 @@ final class MapPlacesUITests: XCTestCase {
         AppLaunch.attach(app, named: "Place callout", to: self)
 
         XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it was chosen")
-        let pinBefore = app.buttons[identifier].frame
-        Self.checkCallout(callout.frame, touches: pinBefore)
+        let before = app.buttons[identifier].frame
+        checkCallout(callout.frame, pointsAt: before)
         try dragDown(app)
         XCTAssertTrue(callout.exists, "the callout closed when the map moved")
         XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it moved")
-        let pinAfter = app.buttons[identifier].frame
-        XCTAssertGreaterThan(pinAfter.midY - pinBefore.midY, 10)
-        Self.checkCallout(callout.frame, touches: pinAfter)
+        let after = app.buttons[identifier].frame
+        XCTAssertGreaterThan(after.midY - before.midY, 10)
+        checkCallout(callout.frame, pointsAt: after)
         AppLaunch.attach(app, named: "Callout after moving the map", to: self)
 
         callout.tap()
@@ -38,7 +38,13 @@ final class MapPlacesUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, id).waitForExistence(timeout: 15), id)
         AppLaunch.attach(app, named: "Place opened from the map", to: self)
         app.buttons["screen.back"].tap()
-        XCTAssertTrue(app.buttons["map.layer.history"].waitForExistence(timeout: 10))
+        XCTAssertTrue(AppLaunch.element(in: app, "map.layer.history").waitForExistence(timeout: 10))
+    }
+
+    private func checkCallout(_ callout: CGRect, pointsAt pin: CGRect, line: UInt = #line) {
+        let gap = max(pin.minY - callout.maxY, callout.minY - pin.maxY)
+        XCTAssertEqual(gap, 4, accuracy: 4, "callout \(callout), pin \(pin)", line: line)
+        XCTAssertTrue((callout.minX...callout.maxX).contains(pin.midX), "callout \(callout), pin \(pin)", line: line)
     }
 
     @MainActor
@@ -46,13 +52,13 @@ final class MapPlacesUITests: XCTestCase {
         let app = launch()
         _ = try reachablePin(in: app)
         let history = ["Temple", "Shrine", "Castle", "Garden"]
-        app.buttons["map.layer.sights"].tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
         waitUntil { Self.kinds(in: app).allSatisfy(history.contains) && !Self.kinds(in: app).isEmpty }
         AppLaunch.attach(app, named: "History layer only", to: self)
-        app.buttons["map.layer.history"].tap()
+        AppLaunch.element(in: app, "map.layer.history").tap()
         waitUntil { Self.kinds(in: app).isEmpty }
         AppLaunch.attach(app, named: "Stations only", to: self)
-        app.buttons["map.layer.sights"].tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
         waitUntil { !Self.kinds(in: app).isEmpty && !Self.kinds(in: app).contains(where: history.contains) }
         AppLaunch.attach(app, named: "Sights layer only", to: self)
     }
@@ -105,18 +111,12 @@ final class MapPlacesUITests: XCTestCase {
         try reachablePin(in: app).tap()
         XCTAssertTrue(app.buttons["map.callout"].waitForExistence(timeout: 5))
         let withPins = timeToMove(app)
-        app.buttons["map.layer.sights"].tap()
-        app.buttons["map.layer.history"].tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
+        AppLaunch.element(in: app, "map.layer.history").tap()
         waitUntil { Self.pins(in: app).isEmpty }
         let without = timeToMove(app)
         print("moving the map: \(withPins) with pins and a callout, \(without) without")
         XCTAssertLessThan(withPins, without * 1.5)
-    }
-
-    private static func checkCallout(_ callout: CGRect, touches pin: CGRect) {
-        let gap = callout.midY < pin.midY ? pin.minY - callout.maxY : callout.minY - pin.maxY
-        XCTAssertEqual(gap, 4, accuracy: 4, "\(callout) is away from the pin at \(pin)")
-        XCTAssertTrue((callout.minX...callout.maxX).contains(pin.midX), "\(callout) is beside the pin at \(pin)")
     }
 
     @MainActor

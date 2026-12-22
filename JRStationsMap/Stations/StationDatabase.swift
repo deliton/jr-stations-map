@@ -174,7 +174,7 @@ final class StationDatabase {
             coordinates: track,
             lanes: LaneMark.parse(row.optionalText(4)),
             kind: kind,
-            shades: wave?.stops(along: track, tone: kind == .shinkansen ? ShinkansenSilver.tone : tint.color) ?? []
+            shades: wave?.stops(along: track, tone: kind == .shinkansen ? ShinkansenSilver.shade : tint.color) ?? []
         )
     }
 }

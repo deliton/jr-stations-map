@@ -82,6 +82,10 @@ enum ShinkansenSilver {
     static let turn = 0.55
     static let color = tone(turn)
 
+    static func shade(_ share: Double) -> Color {
+        tone(1 - share)
+    }
+
     static func tone(_ share: Double) -> Color {
         let mixed = channels(min(1, max(0, share)))
         return Color(red: mixed.x, green: mixed.y, blue: mixed.z, opacity: mixed.w)

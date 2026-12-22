@@ -64,6 +64,7 @@ struct StationHub: View {
                 .offset(y: Self.labelBox(for: station, above: labelIsAbove).midY)
         }
         .frame(height: Self.height)
+        .contentShape(.accessibility, Rectangle())
     }
 
     nonisolated static func labelBox(for station: SelectedStation, above: Bool) -> CGRect {

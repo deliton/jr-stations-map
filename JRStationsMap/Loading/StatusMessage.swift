@@ -15,6 +15,7 @@ struct StatusMessage: View {
             Text(title)
                 .jrTextStyle(.heading)
                 .foregroundStyle(Color(.ink))
+                .accessibilityAddTraits(.isHeader)
             Text(message)
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.textSecondary))

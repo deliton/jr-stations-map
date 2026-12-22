@@ -18,6 +18,7 @@ struct StationPhotoHero: View {
                 if photos.count > 1 {
                     PhotoCounter(index: current + 1, total: photos.count)
                         .padding(Space.pt16)
+                        .accessibilityHidden(true)
                 }
             }
     }

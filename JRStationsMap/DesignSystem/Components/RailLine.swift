@@ -3,22 +3,28 @@ import SwiftUI
 struct RailLine: Identifiable, Hashable {
     let name: LocalizedText
     let color: Color
-    var isShinkansen = false
+    let isShinkansen: Bool
+    let badge: LineSwatch
 
     var id: String { name.japanese }
 
-    static let kyoto = RailLine(name: LocalizedText(japanese: "京都線", english: "Kyoto Line"), color: Color(.lineKyoto))
-    static let biwako = RailLine(
-        name: LocalizedText(japanese: "琵琶湖線", english: "Biwako Line"), color: Color(.lineBiwako))
-    static let sagano = RailLine(
-        name: LocalizedText(japanese: "嵯峨野線", english: "Sagano Line"), color: Color(.lineSagano))
-    static let nara = RailLine(name: LocalizedText(japanese: "奈良線", english: "Nara Line"), color: Color(.lineNara))
+    static let kyoto = RailLine(name: LocalizedText(japanese: "京都線", english: "Kyoto Line"), hex: "1E88FF")
+    static let biwako = RailLine(name: LocalizedText(japanese: "琵琶湖線", english: "Biwako Line"), hex: "0FA394")
+    static let sagano = RailLine(name: LocalizedText(japanese: "嵯峨野線", english: "Sagano Line"), hex: "B04ADB")
+    static let nara = RailLine(name: LocalizedText(japanese: "奈良線", english: "Nara Line"), hex: "E8452C")
     static let shinkansen = RailLine(
-        name: LocalizedText(japanese: "東海道新幹線", english: "Tōkaidō Shinkansen"),
-        color: Color(.lineShinkansen), isShinkansen: true
+        name: LocalizedText(japanese: "東海道新幹線", english: "Tōkaidō Shinkansen"), hex: "0B1220", isShinkansen: true
     )
 
     static let kyotoStation: [RailLine] = [.kyoto, .biwako, .sagano, .nara, .shinkansen]
+}
+
+extension RailLine {
+    init(name: LocalizedText, hex: String?, isShinkansen: Bool = false) {
+        self.init(
+            name: name, color: LineColor.color(hex), isShinkansen: isShinkansen, badge: LineColor.swatch(hex)
+        )
+    }
 }
 
 struct LineBadge: View {
@@ -31,10 +37,10 @@ struct LineBadge: View {
         } else {
             Text(name)
                 .jrTextStyle(.label)
-                .foregroundStyle(Color(.onColored))
+                .foregroundStyle(line.badge.label.color)
                 .padding(.vertical, Space.pt5)
                 .padding(.horizontal, Space.pt10)
-                .background(line.color, in: RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous))
+                .background(line.badge.fill.color, in: RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous))
         }
     }
 
@@ -50,6 +56,7 @@ struct LineBadgeGroup: View {
         FlowLayout(spacing: Space.pt6) {
             ForEach(lines) { LineBadge(line: $0) }
         }
+        .accessibilityElement(children: .combine)
     }
 }
 

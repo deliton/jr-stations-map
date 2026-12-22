@@ -14,8 +14,8 @@ struct LineTint: Equatable {
     let light: SIMD3<Double>
     let dark: SIMD3<Double>
 
-    init(_ base: SIMD3<Double>) {
-        let tone = Self.tone(of: base)
+    init(_ base: SRGB) {
+        let tone = Self.tone(of: SIMD3(base.red, base.green, base.blue))
         light = Self.channels(
             Tone(
                 hue: Self.turn(tone.hue, toward: Self.brightHues, by: 6),
@@ -70,26 +70,26 @@ struct LineTint: Equatable {
 
 struct LineWave {
     static let latitudeScale = cos(36 * Double.pi / 180)
-    static let degree = TraceGeometry.metersPerDegree / 1000
+    static let lightest = kilometers(CLLocationCoordinate2D(latitude: 34.9858, longitude: 135.7588))
     static let steps = 4.0
 
     let halfKilometers: Double
 
     static func fitting(_ detail: LineDetail) -> LineWave? {
         switch detail {
-        case .near: LineWave(halfKilometers: 7)
-        case .close: LineWave(halfKilometers: 80)
+        case .near: LineWave(halfKilometers: 6)
+        case .close: LineWave(halfKilometers: 40)
         case .overview: nil
         }
     }
 
-    static func spot(_ longitude: Double, _ latitude: Double) -> SIMD2<Double> {
-        SIMD2(longitude * latitudeScale, latitude) * degree
+    func share(at place: SIMD2<Double>) -> Double {
+        let turn = (place - Self.lightest) * (Double.pi / halfKilometers)
+        return 0.5 - 0.5 * cos(turn.x) * cos(turn.y)
     }
 
-    func share(at place: SIMD2<Double>) -> Double {
-        let turn = place * (Double.pi / halfKilometers)
-        return min(1, max(0, 0.5 + 0.35 * (sin(turn.x) + sin(turn.y))))
+    static func kilometers(_ place: CLLocationCoordinate2D) -> SIMD2<Double> {
+        SIMD2(place.longitude * latitudeScale, place.latitude) * (TraceGeometry.metersPerDegree / 1000)
     }
 
     func stops(along track: [CLLocationCoordinate2D], tint: LineTint) -> [Gradient.Stop] {
@@ -98,7 +98,7 @@ struct LineWave {
 
     func stops(along track: [CLLocationCoordinate2D], tone: (Double) -> Color) -> [Gradient.Stop] {
         guard track.count > 1 else { return [] }
-        let points = track.map { Self.spot($0.longitude, $0.latitude) }
+        let points = track.map(Self.kilometers)
         let along = LaneSpread.distances(points)
         let total = along[along.count - 1]
         guard total > 0 else { return [] }

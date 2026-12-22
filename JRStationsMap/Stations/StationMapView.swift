@@ -75,6 +75,7 @@ struct StationMapView: View {
             .padding(.horizontal, Space.pt14)
             .background(Color(.floating), in: Capsule())
             .padding(.top, Space.pt8)
+            .accessibilityAddTraits(.updatesFrequently)
             .accessibilityIdentifier("map.status")
     }
 
@@ -144,6 +145,7 @@ struct StationMapMarker: View {
                 .shinkansenStop(station.isShinkansenStop, isTagged: isTagged, radius: dot / 2)
         }
         .accessibilityElement(children: .ignore)
+        .contentShape(.accessibility, Rectangle())
         .accessibilityLabel(station.title)
         .accessibilityValue(station.isShinkansenStop ? Text("新幹線停車駅") : Text(verbatim: ""))
         .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)

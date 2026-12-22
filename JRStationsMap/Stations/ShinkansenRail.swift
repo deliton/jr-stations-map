@@ -1,7 +1,7 @@
 import CoreGraphics
 
 enum ShinkansenRail {
-    static let tones = 5
+    static let tones = 8
 
     static func tone(of share: Double) -> Int {
         min(tones - 1, max(0, Int(share * Double(tones))))
