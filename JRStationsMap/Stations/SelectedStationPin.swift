@@ -71,7 +71,7 @@ struct StationHub: View {
             StationHubLabel(name: station.name)
                 .offset(y: Self.labelBox(above: labelIsAbove).midY)
         }
-        .frame(height: Self.height)
+        .frame(width: Size.hub, height: Self.height)
         .contentShape(.interaction, HubTouchArea(label: Self.labelBox(above: labelIsAbove)))
         .contentShape(.accessibility, Rectangle())
     }
