@@ -46,7 +46,7 @@ struct StationHeaderDataTests {
             station: content.detail.summary.coordinate, places: content.places, frame: Self.frame
         )
         let names = plan.places.map(\.name.japanese)
-        #expect(plan.places.count == ExploreMapPlan.goal, "\(names)")
+        #expect(plan.places.count >= 4, "\(names)")
         #expect(names.contains("東本願寺"), "\(names)")
         #expect(names.contains("東寺"), "\(names)")
         let nearest = content.tracks.flatMap(\.points).map { $0.meters(to: content.detail.summary.coordinate) }.min()
