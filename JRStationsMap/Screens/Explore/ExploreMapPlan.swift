@@ -65,7 +65,7 @@ struct ExploreMapPlan: Hashable {
             }
         }
         let near = options(Self.close)
-        let most = near.map(\.places.count).max() ?? 0
+        let most = near.reduce(0) { max($0, $1.places.count) }
         let best = most > 0 ? near.first { $0.places.count == most } : options(Self.far).first { !$0.places.isEmpty }
         self.frame = frame
         self.places = best?.places ?? []

@@ -5,7 +5,7 @@ struct ExploreHeader: View {
     let content: StationContent
     let topInset: CGFloat
     var openMapWidth = ExploreMapFrame.openMapWidth
-    var showsMap = true
+    let showsMap: Bool
     @Environment(\.locale) private var locale
 
     var body: some View {

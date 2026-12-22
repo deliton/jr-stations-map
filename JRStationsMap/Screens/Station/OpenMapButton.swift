@@ -21,11 +21,17 @@ struct MapsLink: Hashable {
     }
 
     @MainActor
-    func open(with openURL: OpenURLAction) {
-        guard let defaultApp else { return }
-        openURL(defaultApp) { accepted in
-            if !accepted, let appleMaps {
-                openURL(appleMaps)
+    func opening(with openURL: OpenURLAction) -> () -> Void {
+        let choices = [defaultApp, appleMaps].compactMap { $0 }
+        return { Self.open(choices[...], with: openURL) }
+    }
+
+    @MainActor
+    private static func open(_ choices: ArraySlice<URL>, with openURL: OpenURLAction) {
+        guard let next = choices.first else { return }
+        openURL(next) { accepted in
+            if !accepted {
+                open(choices.dropFirst(), with: openURL)
             }
         }
     }
@@ -38,13 +44,10 @@ struct OpenMapButton: View {
     @Environment(\.locale) private var locale
 
     var body: some View {
-        JRButton(title: "地図を開く", icon: .map, kind: kind, action: open)
+        let link = MapsLink(station.coordinate, name: station.name.resolved(for: locale))
+        JRButton(title: "地図を開く", icon: .map, kind: kind, action: link.opening(with: openURL))
             .accessibilityHint(Text("ふだんの地図アプリで駅を開きます"))
             .accessibilityIdentifier("station.openMap")
-    }
-
-    func open() {
-        MapsLink(station.coordinate, name: station.name.resolved(for: locale)).open(with: openURL)
     }
 }
 

@@ -4,10 +4,20 @@ struct StationSectionHeader: View {
     let content: StationContent
     let section: String
     let topInset: CGFloat
-    var isAnimated = true
-    var showsMap = true
-    @State private var isInView = true
-    @State private var openMapWidth = ExploreMapFrame.openMapWidth
+    let isAnimated: Bool
+    let showsMap: Bool
+    @State private var isInView: Bool
+    @State private var openMapWidth: CGFloat
+
+    init(content: StationContent, section: String, topInset: CGFloat, isAnimated: Bool, showsMap: Bool) {
+        self.content = content
+        self.section = section
+        self.topInset = topInset
+        self.isAnimated = isAnimated
+        self.showsMap = showsMap
+        _isInView = State(initialValue: true)
+        _openMapWidth = State(initialValue: ExploreMapFrame.openMapWidth)
+    }
 
     private var isDark: Bool { section == Segment.history.id }
 

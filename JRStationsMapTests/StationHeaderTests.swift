@@ -22,7 +22,7 @@ struct StationHeaderTests {
             opened.value.append(url.scheme ?? "")
             return accepted ? .handled : .discarded
         }
-        MapsLink(StationSample.kyotoSummary.coordinate, name: "京都駅").open(with: action)
+        MapsLink(StationSample.kyotoSummary.coordinate, name: "京都駅").opening(with: action)()
         try await Host.settle()
         #expect(opened.value == schemes)
     }
