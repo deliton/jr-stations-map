@@ -98,6 +98,7 @@ def station_features(content: bytes) -> list[dict]:
                 "line": properties.get("N02_003", ""),
                 "name": properties["N02_005"],
                 "point": (round(lat, 6), round(lon, 6)),
+                "track": [(round(p[0], 6), round(p[1], 6)) for p in points],
             }
         )
     return stations

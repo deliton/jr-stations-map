@@ -24,6 +24,7 @@ import romaji
 import service
 import shapes
 import station_rules
+import tracks
 import transfers
 import wikidata
 import wikidata_lines
@@ -184,6 +185,7 @@ def collect(
     )
     coords = {s["id"]: (s["lat"], s["lon"]) for s in stations}
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
+    new |= tracks.derive(new["lines"], stations, sections, list(features))
     found = transfers.other_lines(stations, list(others), new["interchanges"])
     new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
     new = with_places(new, request, previous.get("place_photos", []))

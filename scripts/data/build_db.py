@@ -12,7 +12,7 @@ import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 7
+SCHEMA_VERSION = 8
 SKIPPED_TABLES = ("sqlite_", *search_db.TABLES)
 
 STATION_COLUMNS = (
@@ -167,6 +167,19 @@ def line_shape_rows(data: dict) -> list[tuple]:
     ]
 
 
+def line_track_rows(data: dict) -> list[tuple]:
+    edition = data["meta"].get("mlit_edition", "")
+    return [
+        (row["line"], row["level"], *row["box"], row["polyline"], row["lanes"], f"mlit-{edition}", "CC-BY-4.0")
+        for row in data["line_tracks"]
+    ]
+
+
+def station_pin_rows(data: dict) -> list[tuple]:
+    kept = {station["id"] for station in data["stations"]}
+    return [(row["id"], row["lat"], row["lon"], row["link"]) for row in data["station_pins"] if row["id"] in kept]
+
+
 def meta_rows(data: dict) -> list[tuple[str, str]]:
     meta = data["meta"]
     return [
@@ -216,6 +229,9 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
     insert(connection, "line_section", section_columns, line_section_rows(data))
     shape_columns = ("line_id", "zoom", "polyline", "match", "source", "license")
     insert(connection, "line_shape", shape_columns, line_shape_rows(data))
+    track_columns = ("line_id", "level", "south", "north", "west", "east", "polyline", "lanes", "source", "license")
+    insert(connection, "line_track", track_columns, line_track_rows(data))
+    insert(connection, "station_pin", ("station_id", "lat", "lon", "link"), station_pin_rows(data))
     insert(connection, "dataset_meta", ("key", "value"), meta_rows(data))
     fill_places(connection, data, checked_at)
     search_db.fill(connection, data, insert)

@@ -11,6 +11,8 @@ TABLES = (
     "line_items",
     "lines",
     "line_shapes",
+    "line_tracks",
+    "station_pins",
     "popular_missing",
     "admin",
     "other_lines",

@@ -345,7 +345,7 @@ class ShapeTests(unittest.TestCase):
         outside = {"operator": "jr-east", "shinkansen": False, "name": "x", "points": [(130.0, 30.0), (130.1, 30.0)]}
         other = {"operator": "jr-west", "shinkansen": False, "name": "埼京線", "points": [(139.0, 35.0), (138.9, 35.0)]}
         result = shapes.match([line], [near, far, outside, other], COORDS)
-        self.assertEqual([(s["zoom"], s["match"]) for s in result], [(0, "nearby"), (10, "nearby")])
+        self.assertEqual([(s["zoom"], s["match"]) for s in result], [(10, "nearby")])
         self.assertEqual(shapes.along({**line, "stations": line["stations"][:1]}, [near], COORDS), [])
         self.assertEqual(shapes.match([{**line, "operator": "jr-kyushu"}], [near], COORDS), [])
         short = {**near, "points": [(139.0, 35.0), (138.999, 35.0)]}
@@ -372,8 +372,8 @@ class ShapeTests(unittest.TestCase):
             "points": [(138.5, 35.0), (138.4, 35.0)],
         }
         result = shapes.match([line], [along, beyond], COORDS)
-        self.assertEqual(result[1]["match"], "name")
-        self.assertEqual(result[1]["polylines"], [shapes.encode(along["points"])])
+        self.assertEqual(result[0]["match"], "name")
+        self.assertEqual(result[0]["polylines"], [shapes.encode(along["points"])])
 
 
 class MlitTests(unittest.TestCase):
@@ -572,11 +572,11 @@ class TrackOrderTests(unittest.TestCase):
         buffer = io.BytesIO()
         with zipfile.ZipFile(buffer, "w") as archive:
             archive.writestr("N02-25_GML/UTF-8/N02-25_Station.geojson", json.dumps({"features": found}))
-        point = (34.001, 135.001)
+        place = {"operator": "jr-west", "point": (34.001, 135.001), "track": [(135.0, 34.0), (135.002, 34.002)]}
         self.assertEqual(
             mlit.jr_stations(buffer.getvalue()),
             [
-                {"operator": "jr-west", "shinkansen": False, "line": "片町線", "name": "京橋", "point": point},
-                {"operator": "jr-west", "shinkansen": True, "line": "山陽新幹線", "name": "新神戸", "point": point},
+                {**place, "shinkansen": False, "line": "片町線", "name": "京橋"},
+                {**place, "shinkansen": True, "line": "山陽新幹線", "name": "新神戸"},
             ],
         )
