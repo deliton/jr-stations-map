@@ -197,12 +197,15 @@ extension LocationUITests {
         expect(name, label: "Yūrakuchō Station")
         XCTAssertTrue(shimbashi.waitForExistence(timeout: 15))
         pause(3)
-        for (pin, label) in [(shimbashi, "Shimbashi Station"), (yurakucho, "Yūrakuchō Station")] {
+        let taps = [(0.5, 0.5), (0.1, 0.9), (0.9, 0.9)].flatMap { across, down in
+            [(shimbashi, "Shimbashi Station", 0.5, 0.5), (yurakucho, "Yūrakuchō Station", across, down)]
+        }
+        for (pin, label, across, down) in taps {
             let dot = AppLaunch.element(in: app, "map.user").frame
             let pins = "Yūrakuchō \(yurakucho.frame), Shimbashi \(shimbashi.frame), position dot \(dot)"
             XCTAssertTrue(yurakucho.frame.intersects(shimbashi.frame), "the pins are too far apart: \(pins)")
-            pin.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
-            expect(name, label: label, "Tapped \(label), still on the other one. \(pins)")
+            pin.coordinate(withNormalizedOffset: CGVector(dx: across, dy: down)).tap()
+            expect(name, label: label, "Tapped \(label) at \(across), \(down), still on the other one. \(pins)")
             XCTAssertTrue(pin.isSelected, pins)
             pause(2)
             AppLaunch.attach(app, named: "\(label) tapped", to: self)

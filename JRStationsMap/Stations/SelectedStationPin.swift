@@ -98,7 +98,7 @@ struct StationPin<Dot: View>: View {
             } else {
                 dot()
                     .frame(width: Size.hit, height: Size.hit)
-                    .contentShape(Circle())
+                    .contentShape(Rectangle())
                     .transition(.opacity)
             }
         }
