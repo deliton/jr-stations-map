@@ -25,6 +25,7 @@ struct MapPlaceButton: View {
         MapPin(place: MapPlace(place), size: isSelected || place.isLandmark ? .large : .small)
             .frame(width: MapPinLayout.pinBox.width, height: MapPinLayout.pinBox.height, alignment: .bottom)
             .contentShape(Rectangle())
+            .onTapGesture(perform: select)
             .accessibilityElement(children: .combine)
             .accessibilityValue(Text(place.kind.category.title))
             .accessibilityAddTraits(isSelected ? [.isButton, .isSelected] : .isButton)
