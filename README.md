@@ -1,6 +1,6 @@
 # JR Stations Map
 
-An open-source iPhone app with an interactive map of every JR station in Japan. Pick a station to see photos, a bit of its history, and things to do nearby.
+An iPhone app with an interactive map of every JR station in Japan. Pick a station to see photos, a bit of its history, and things to do nearby.
 
 > Status: early boilerplate. The app currently opens a placeholder screen.
 
@@ -47,4 +47,10 @@ Run the same checks locally with `scripts/verify.sh`. How it all works, with dia
 
 ## License
 
-[MIT](LICENSE)
+Copyright (c) 2026 Deliton Junior. The code and the design are under the [PolyForm Strict License 1.0.0](LICENSE). The source is here to read, and it is not open source:
+
+- You may run it for noncommercial purposes, as the license defines them.
+- You may not distribute it, change it or make new works based on it. That includes publishing it on the App Store, as it is or modified.
+- Anything else needs written permission from Deliton Junior.
+
+This is a summary; the [LICENSE](LICENSE) file is what counts. The station data, texts, photo records and fonts come from others and keep their own licenses, listed in [THIRD-PARTY.md](THIRD-PARTY.md).
