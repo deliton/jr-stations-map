@@ -51,6 +51,14 @@ final class StationStepperUITests: XCTestCase {
     }
 
     @MainActor
+    private func assertDotReaches(stop: Int, of line: String, in app: XCUIApplication) {
+        let label = position(of: line, in: app)
+        let arrived = NSPredicate(format: "label BEGINSWITH %@", "Stop \(stop) of")
+        let arrival = XCTNSPredicateExpectation(predicate: arrived, object: label)
+        XCTAssertEqual(XCTWaiter.wait(for: [arrival], timeout: 5), .completed, label.label)
+    }
+
+    @MainActor
     private func tapDot(_ station: String, in app: XCUIApplication) {
         let stop = app.buttons["station.stop.\(station)"].firstMatch
         XCTAssertTrue(stop.waitForExistence(timeout: 5))
@@ -113,11 +121,11 @@ final class StationStepperUITests: XCTestCase {
         for _ in 0..<4 {
             next.tap()
         }
-        XCTAssertTrue(position(of: Self.kyotoLine, in: app).label.hasPrefix("Stop 5 of"))
+        assertDotReaches(stop: 5, of: Self.kyotoLine, in: app)
         for _ in 0..<3 {
             arrow("previous", of: Self.kyotoLine, in: app).tap()
         }
-        XCTAssertTrue(position(of: Self.kyotoLine, in: app).label.hasPrefix("Stop 2 of"))
+        assertDotReaches(stop: 2, of: Self.kyotoLine, in: app)
         XCTAssertTrue(AppLaunch.element(in: app, "station.\(Self.kyoto)").exists)
 
         tapDot(Self.nishioji, in: app)
@@ -166,22 +174,5 @@ final class StationStepperUITests: XCTestCase {
         }
         XCTAssertTrue(app.staticTexts["西大路駅"].exists)
         AppLaunch.attach(app, named: "Nishioji in Japanese with large text", to: self)
-    }
-
-    @MainActor
-    func testRecordingForReview() throws {
-        let app = openLine(Self.kyotoLine, at: Self.kyoto)
-        Thread.sleep(forTimeInterval: 1)
-        tapDot(Self.nishioji, in: app)
-        Thread.sleep(forTimeInterval: 2.5)
-        tapDot(Self.katsuragawa, in: app)
-        Thread.sleep(forTimeInterval: 2.5)
-        tapDot(Self.nishioji, in: app)
-        Thread.sleep(forTimeInterval: 2.5)
-        arrow("next", of: Self.kyotoLine, in: app).tap()
-        Thread.sleep(forTimeInterval: 1.5)
-        arrow("previous", of: Self.kyotoLine, in: app).tap()
-        Thread.sleep(forTimeInterval: 1.5)
-        XCTFail("temporary: keeps the screen recording")
     }
 }
