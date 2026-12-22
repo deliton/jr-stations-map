@@ -9,6 +9,8 @@ struct MapHomeView: View {
     @State private var picker: MapSelectionModel
     @State private var locator: MapLocator
     @State private var showsStations: Bool
+    @State private var camera: SettledCamera?
+    @State private var size = CGSize.zero
     @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -30,10 +32,11 @@ struct MapHomeView: View {
             stationMap(proxy)
                 .overlay(alignment: .bottomTrailing) { locateButton }
                 .overlay { MapCalloutLayer(places: places, onOpen: openPlace) }
-                .onChange(of: places.loads) { arrange(proxy) }
-                .onChange(of: places.layers) { arrange(proxy) }
-                .onChange(of: showsStations) { arrange(proxy) }
+                .onGeometryChange(for: CGSize.self, of: Self.fullSize) { size = $0 }
         }
+        .onChange(of: size, arrange)
+        .onChange(of: places.layers, arrange)
+        .onChange(of: showsStations, arrange)
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
@@ -68,12 +71,22 @@ struct MapHomeView: View {
 
     private var places: MapPlacesModel { picker.places }
 
-    func loadPlaces(in region: MKCoordinateRegion) async {
-        await places.load(map.status.showsPlaces ? StationArea(region: region) : nil)
+    nonisolated static func fullSize(_ map: GeometryProxy) -> CGSize {
+        let hidden = map.safeAreaInsets
+        return CGSize(
+            width: map.size.width + hidden.leading + hidden.trailing,
+            height: map.size.height + hidden.top + hidden.bottom
+        )
     }
 
-    func arrange(_ proxy: MapProxy) {
-        places.arrange(around: stationPoints, project: Self.projection(proxy))
+    func loadPlaces(in region: MKCoordinateRegion) async {
+        await places.load(map.status.showsPlaces ? StationArea(region: region) : nil)
+        arrange()
+    }
+
+    func arrange() {
+        guard let camera, let flat = FlatMap(camera, size: size) else { return }
+        places.arrange(around: stationPoints, project: flat.place)
     }
 
     private var stationPoints: [Coordinate] {
@@ -116,9 +129,10 @@ struct MapHomeView: View {
                 picker.togglePlace(id, project: project)
             },
             onSelect: picker.select,
-            onSettle: { region in
-                picker.settle(Coordinate(region.center))
-                Task { await loadPlaces(in: region) }
+            onSettle: { settled in
+                camera = settled
+                picker.settle(Coordinate(settled.region.center))
+                Task { await loadPlaces(in: settled.region) }
             },
             onMove: { places.follow(project) }
         )

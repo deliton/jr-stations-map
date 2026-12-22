@@ -12,7 +12,6 @@ final class MapPlacesModel {
     private var area: StationArea?
     private var found: [PinLayer: [MapPlaceRecord]] = [:]
     private var requests = 0
-    private(set) var loads = 0
     private(set) var pins: [MapPlaceRecord] = []
     private(set) var selected: MapPlaceRecord?
     private(set) var calloutTip: CGPoint?
@@ -39,7 +38,6 @@ final class MapPlacesModel {
         guard request == requests else { return }
         self.area = area
         found = places
-        loads += 1
     }
 
     func arrange(around stations: [Coordinate], project: Projection) {
@@ -48,7 +46,6 @@ final class MapPlacesModel {
         if let selected, !pins.contains(selected) {
             deselect()
         }
-        follow(project)
     }
 
     func follow(_ project: Projection) {
