@@ -34,6 +34,8 @@ struct SegmentedControl: View {
         .padding(Space.pt4)
         .background(Color(.surfaceSunken), in: RoundedRectangle(cornerRadius: Radius.pt14, style: .continuous))
         .geometryGroup()
+        .accessibilityElement(children: .contain)
+        .accessibilityAddTraits(.isTabBar)
     }
 }
 

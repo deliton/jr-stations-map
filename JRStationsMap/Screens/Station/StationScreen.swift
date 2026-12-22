@@ -45,6 +45,7 @@ struct StationOverview: View {
                     content: content, section: section, topInset: topInset, isAnimated: isAnimated, showsMap: showsMap
                 )
                 SegmentedControl(options: Segment.sections(hasHistory: content.hasHistory), selection: $section)
+                    .accessibilityIdentifier("station.sections")
                     .padding(.horizontal, Space.pt16)
                     .reveal(order: 2, isAnimated: isAnimated)
                 sectionContent
