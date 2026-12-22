@@ -140,7 +140,9 @@ def plain_area_labels(source: dict) -> dict:
 
 def name_table(texts: list[str], sources: list[dict], labels: dict[str, str]) -> dict[str, dict]:
     plain = [plain_area_labels(source) for source in sources]
-    return text_names.table(texts, plain, contextual_labels(texts, labels))
+    shown = text_names.table(texts, plain, contextual_labels(texts, labels))
+    full = text_names.table(texts, plain, labels)
+    return shown | {name: entry | {"hidden": True} for name, entry in full.items() if name not in shown}
 
 
 def wrong_station_name(ja: str, english: str, shorts: dict[str, str]) -> bool:
@@ -164,7 +166,9 @@ def retry_reason(ja: str | None, english: str | None, shorts: dict[str, str]) ->
 
 
 def visible_names(names: dict[str, dict]) -> list[dict]:
-    return [{key: value for key, value in entry.items() if value} for entry in names.values()]
+    return [
+        {key: value for key, value in entry.items() if value} for entry in names.values() if not entry.get("hidden")
+    ]
 
 
 def story_translate_request(story: dict, names: dict[str, dict]) -> dict:

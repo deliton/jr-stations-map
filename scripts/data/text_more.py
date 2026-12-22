@@ -151,8 +151,10 @@ def unchanged_place(previous: dict | None, sources: list[dict]) -> bool:
 def apply_retranslation(record: dict, plan: dict, model, settings: dict, sources: list[dict]) -> None:
     reply = model.complete(f"{record_id(record)}-retranslate", plan["request"])
     english = text_story.checked_list(plan["texts"], reply, plan["names"], sources, record.setdefault("dropped", []))
-    for (item, key, _), text in zip(plan["items"], english, strict=True):
-        item[key] = text
+    for (item, key, ja), text in zip(plan["items"], english, strict=True):
+        previous = item.get(key)
+        if text or not previous or text_story.english_problem(ja, previous):
+            item[key] = text
     record["retranslated"] = text_story.RETRANSLATE_VERSION
     record["generated_on"] = settings["today"]
 

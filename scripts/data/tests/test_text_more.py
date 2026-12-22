@@ -235,6 +235,21 @@ class MoreTextRunTests(unittest.TestCase):
         )
         self.assertEqual(self.read("places", "Q93")["history"][0]["en"], "Nishi is formed.")
 
+    def test_a_failed_retranslation_keeps_english_that_had_no_problem(self) -> None:
+        self.replay()
+        path = self.root / "out" / "places" / "Q93.json"
+        record = json.loads(path.read_text(encoding="utf-8"))
+        record["history"][0]["en"] = "Nishi is formed."
+        record["history"].append(dict(record["history"][0], en="Nishi-shi grows."))
+        record.pop("retranslated", None)
+        plan = {"items": [*text_story.missing_items(record), (record["history"][0], "en", record["history"][0]["ja"])]}
+        plan |= {"texts": [ja for _, _, ja in plan["items"]], "names": {}, "request": {}}
+        model = mock.Mock()
+        model.complete.return_value = {"items": ["", ""], "romanized": []}
+        text_more.apply_retranslation(record, plan, model, {"today": "2026-12-22"}, [])
+        self.assertEqual(record["history"][0]["en"], "Nishi is formed.")
+        self.assertIsNone(record["history"][1]["en"])
+
     def test_the_budget_stops_before_the_next_call(self) -> None:
         model = mock.Mock(usage={"input_tokens": 0, "output_tokens": 0})
         model.complete.return_value = {"ok": True}
@@ -294,6 +309,18 @@ class StoryCheckTests(unittest.TestCase):
         self.assertEqual(text_story.plain_area_labels(area)["labels"], {"西市": "Nishi", "東区": "Higashi Ward"})
         station = {"id": "S1", "labels": {"西市": "Nishi-shi"}}
         self.assertEqual(text_story.plain_area_labels(station), station)
+
+    def test_station_only_names_are_hidden_from_the_model_but_accepted_in_the_english(self) -> None:
+        labels = {"上郡駅": "Kamigōri Station", "上郡": "Kamigōri"}
+        names = text_story.name_table(["上郡の町が栄えた。"], [], labels)
+        self.assertTrue(names["上郡"]["hidden"])
+        self.assertEqual(text_story.visible_names(names), [])
+        english = text_story.checked_list(
+            ["上郡の町が栄えた。"], {"items": ["Kamigōri prospered."], "romanized": []}, names, []
+        )
+        self.assertEqual(english, ["Kamigōri prospered."])
+        shown = text_story.name_table(["上郡駅が開業した。"], [], labels)
+        self.assertNotIn("hidden", shown["上郡"])
 
     def test_building_year_needs_a_building_quote_with_that_year(self) -> None:
         self.assertEqual(self.checker.building({"year": 0, "quote": ""}), "no year")
