@@ -39,6 +39,20 @@ final class ExploreUITests: XCTestCase {
     }
 
     @MainActor
+    func testExploreOpensOnAMapOfTheStationWithItsPlaces() throws {
+        let app = openKyotoExplore()
+        let map = AppLaunch.element(in: app, "explore.map")
+        XCTAssertTrue(map.waitForExistence(timeout: 5))
+        XCTAssertEqual(map.label, "Map of Kyōto Station")
+        XCTAssertTrue((map.value as? String)?.contains("Higashi Hongan-ji") == true, "\(map.value ?? "")")
+        XCTAssertTrue(app.staticTexts["Things to do"].exists)
+        AppLaunch.attach(app, named: "Kyoto explore map", to: self)
+        let before = app.buttons["station.openMap"].frame.minY
+        map.swipeUp()
+        XCTAssertLessThan(app.buttons["station.openMap"].frame.minY, before, "the page scrolls from the map")
+    }
+
+    @MainActor
     func testTheCreditsAtTheEndNameOpenStreetMap() throws {
         let app = openKyotoExplore()
         let list = AppLaunch.openCredits(in: app)

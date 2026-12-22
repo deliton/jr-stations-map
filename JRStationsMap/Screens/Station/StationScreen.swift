@@ -20,13 +20,18 @@ struct StationScreen: View {
 struct StationOverview: View {
     let content: StationContent
     var isAnimated = true
+    var showsMap = true
     @State private var lines: [StationLineItem]
     @State private var section: String
+    @State private var topInset: CGFloat = 0
     @Environment(Router.self) private var router
 
-    init(content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id) {
+    init(
+        content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id, showsMap: Bool = true
+    ) {
         self.content = content
         self.isAnimated = isAnimated
+        self.showsMap = showsMap
         _lines = State(initialValue: content.lines)
         _section = State(initialValue: section)
     }
@@ -36,13 +41,9 @@ struct StationOverview: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
-                StationPhotoHero(photos: detail.photos)
-                TitleBlock(
-                    eyebrow: StationFacts.eyebrow(for: detail),
-                    name: detail.summary.name,
-                    subtitle: StationFacts.subtitle(for: detail)
+                StationSectionHeader(
+                    content: content, section: section, topInset: topInset, isAnimated: isAnimated, showsMap: showsMap
                 )
-                .reveal(order: 1, isAnimated: isAnimated)
                 SegmentedControl(options: Segment.sections(hasHistory: content.hasHistory), selection: $section)
                     .padding(.horizontal, Space.pt16)
                     .reveal(order: 2, isAnimated: isAnimated)
@@ -57,6 +58,11 @@ struct StationOverview: View {
         }
         .background(Color(.bgPage))
         .ignoresSafeArea(edges: .top)
+        .onGeometryChange(for: CGFloat.self) {
+            $0.safeAreaInsets.top
+        } action: {
+            topInset = $0
+        }
         .accessibilityIdentifier("station.\(detail.id)")
     }
 
@@ -64,7 +70,7 @@ struct StationOverview: View {
         switch section {
         case Segment.history.id:
             StationHistorySection(
-                page: HistoryPage(history: content.history, station: detail.summary.name),
+                page: HistoryPage(history: content.history),
                 isAnimated: isAnimated,
                 onNearby: nearby
             )
@@ -189,6 +195,20 @@ struct StationSkeleton: View {
 #Preview("Station · Overview") {
     StationOverview(content: StationSample.content, isAnimated: false)
         .environment(Router())
+}
+
+#Preview("Station · History") {
+    StationOverview(content: StationSample.content, isAnimated: false, section: Segment.history.id)
+        .screenChrome()
+        .environment(Router())
+}
+
+#Preview("Station · Explore") {
+    StationOverview(
+        content: StationSample.exploring, isAnimated: false, section: Segment.explore.id, showsMap: false
+    )
+    .screenChrome()
+    .environment(Router())
 }
 
 #Preview("Station · Loading") {

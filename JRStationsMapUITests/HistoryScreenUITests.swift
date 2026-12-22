@@ -28,6 +28,27 @@ final class HistoryScreenUITests: XCTestCase {
     }
 
     @MainActor
+    func testHistoryOpensOnTheDescriptionAndEndsInThePresent() throws {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        app.buttons["History"].tap()
+        XCTAssertTrue(app.staticTexts["history.title"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["history.title"].isHittable)
+        XCTAssertFalse(app.staticTexts["history.intro"].label.isEmpty)
+        AppLaunch.attach(app, named: "Kyoto history header", to: self)
+
+        let nearby = app.buttons["history.nearby"]
+        for _ in 0..<20 where !(nearby.exists && nearby.isHittable) {
+            app.swipeUp()
+        }
+        XCTAssertTrue(AppLaunch.element(in: app, "history.present").exists)
+        AppLaunch.attach(app, named: "Kyoto present card", to: self)
+        nearby.tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "explore.header").waitForExistence(timeout: 5))
+    }
+
+    @MainActor
     func testKyotoCuriositiesComeAfterTheTimeline() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()

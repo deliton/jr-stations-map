@@ -92,7 +92,7 @@ enum JapanesePreview {
 
 #Preview("Japanese · Timeline", traits: .sizeThatFitsLayout) {
     PreviewPair {
-        HistoryTimeline(events: TimelineEvent.kyoto, today: TimelineEvent.kyotoToday, isAnimated: false) {}
+        HistoryTimeline(moments: .kyoto, isAnimated: false) {}
             .japanese()
     }
 }

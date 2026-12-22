@@ -68,6 +68,26 @@ final class StationScreenUITests: XCTestCase {
     }
 
     @MainActor
+    func testOpenMapIsInEverySectionAndHandsTheStationToAMapsApp() throws {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        let open = app.buttons["station.openMap"]
+        for section in ["History", "Explore", "Overview"] {
+            app.buttons[section].tap()
+            XCTAssertTrue(open.waitForExistence(timeout: 5), section)
+            XCTAssertTrue(open.isHittable, section)
+            XCTAssertTrue(app.buttons["screen.back"].isHittable, section)
+            XCTAssertFalse(open.frame.intersects(app.buttons["screen.back"].frame), section)
+        }
+        open.tap()
+        let maps = XCUIApplication(bundleIdentifier: "com.apple.Maps")
+        XCTAssertTrue(maps.wait(for: .runningForeground, timeout: 20), "maps state \(maps.state.rawValue)")
+        AppLaunch.attach(maps, named: "Kyoto station in the maps app", to: self)
+        maps.terminate()
+    }
+
+    @MainActor
     func testUnknownStationSaysItIsNotFound() throws {
         let app = AppLaunch.app(route: "station/none")
         app.launch()

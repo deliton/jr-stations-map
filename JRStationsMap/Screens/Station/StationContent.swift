@@ -6,6 +6,7 @@ struct StationContent: Hashable, Sendable {
     let fact: TownFact?
     let history: StationHistory
     let places: [PlaceSummary]
+    var tracks: [StationTrack] = []
 
     var hasPlaces: Bool { !places.isEmpty }
 
@@ -19,16 +20,17 @@ struct StationContent: Hashable, Sendable {
             lines: try await lineItems(for: detail, from: store),
             fact: TownFact(town: history.town),
             history: history,
-            places: try await store.places(near: id)
+            places: try await store.places(near: id),
+            tracks: try await tracks(for: detail, from: store)
         )
     }
 
     func credits(for section: String) -> ScreenCredits {
         switch section {
         case Segment.history.id:
-            return ScreenCredits(photos: detail.photos, sources: HistoryPage.sources(of: history))
+            return ScreenCredits(sources: HistoryPage.sources(of: history))
         case Segment.explore.id:
-            return ScreenCredits(photos: detail.photos, places: places)
+            return ScreenCredits(places: places, lineShapes: !tracks.isEmpty)
         default:
             let about = detail.about == nil ? [] : history.sources
             return ScreenCredits(photos: detail.photos, sources: about + [fact?.source].compactMap { $0 })
