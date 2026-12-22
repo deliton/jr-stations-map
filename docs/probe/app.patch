@@ -1,0 +1,133 @@
+diff --git a/JRStationsMap/Stations/StationMapView.swift b/JRStationsMap/Stations/StationMapView.swift
+index 25afd6e2..7901d16f 100644
+--- a/JRStationsMap/Stations/StationMapView.swift
++++ b/JRStationsMap/Stations/StationMapView.swift
+@@ -31,11 +31,14 @@ struct StationMapView: View {
+         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
+         .onMapCameraChange(frequency: .onEnd) { context in
+             model.heading = context.camera.heading
++            TouchProbe.start()
++            TouchProbe.say("camera end \(context.region.center.latitude), \(context.region.center.longitude) span \(context.region.span.longitudeDelta) byUser \(locator.position.positionedByUser)")
+             model.show(context.region, scale: scale)
+             onSettle(SettledCamera(context))
+         }
+         .onMapCameraChange(frequency: .continuous) { context in
+             model.follow(context.region, scale: scale)
++            TouchProbe.say("camera \(context.region.center.longitude) span \(context.region.span.longitudeDelta)")
+             onMove()
+         }
+         .onGeometryChange(for: CGSize.self) {
+diff --git a/JRStationsMap/Stations/TouchProbe.swift b/JRStationsMap/Stations/TouchProbe.swift
+new file mode 100644
+index 00000000..bfbbe734
+--- /dev/null
++++ b/JRStationsMap/Stations/TouchProbe.swift
+@@ -0,0 +1,76 @@
++import MapKit
++import SwiftUI
++import UIKit
++import UIKit.UIGestureRecognizerSubclass
++
++final class TouchProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
++    static let shared = TouchProbe(target: nil, action: nil)
++    private var link: CADisplayLink?
++    private var last = 0.0
++    private var moves = 0
++    private var seen: [UIGestureRecognizer] = []
++
++    static func say(_ text: String) {
++        NSLog("%@", "JRPROBE \(text)")
++    }
++
++    static func start() {
++        guard shared.view == nil else { return }
++        let window = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first?.windows.first
++        guard let window else { return say("no window") }
++        shared.cancelsTouchesInView = false
++        shared.delaysTouchesEnded = false
++        shared.delegate = shared
++        window.addGestureRecognizer(shared)
++        shared.link = CADisplayLink(target: shared, selector: #selector(tick))
++        shared.link?.add(to: .main, forMode: .common)
++        say("started")
++    }
++
++    @objc func tick(_ link: CADisplayLink) {
++        let now = CACurrentMediaTime()
++        if last > 0, now - last > 0.15 { Self.say("hitch \(Int((now - last) * 1000)) ms") }
++        last = now
++    }
++
++    func gestureRecognizer(_ a: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith b: UIGestureRecognizer) -> Bool { true }
++    override func canPrevent(_ other: UIGestureRecognizer) -> Bool { false }
++    override func canBePrevented(by other: UIGestureRecognizer) -> Bool { false }
++
++    private func late(_ event: UIEvent) -> Int { Int((ProcessInfo.processInfo.systemUptime - event.timestamp) * 1000) }
++
++    private func spots(_ touches: Set<UITouch>) -> String {
++        touches.map { let p = $0.location(in: nil); return "\(Int(p.x)),\(Int(p.y))" }.joined(separator: " ")
++    }
++
++    private func states(_ note: String) {
++        let names = seen.filter { $0 !== self && $0.state != .possible }.map { r in
++            "\(type(of: r))\(r.name.map { "[\($0)]" } ?? "")@\(r.view.map { String(describing: type(of: $0)).prefix(28) } ?? "-")=\(r.state.rawValue)"
++        }
++        Self.say("\(note) states \(names.joined(separator: "; "))")
++    }
++
++    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
++        moves = 0
++        seen = event.allTouches?.flatMap { $0.gestureRecognizers ?? [] } ?? []
++        let hit = touches.compactMap(\.view).map { String(describing: type(of: $0)) }.joined(separator: ",")
++        Self.say("began \(spots(touches)) late \(late(event)) ms on \(hit), \(seen.count) recognizers")
++        let others = Set(seen.map { "\(type(of: $0))" }).sorted().joined(separator: ",")
++        Self.say("recognizers \(others)")
++    }
++
++    override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent) {
++        moves += 1
++        if moves == 3 || moves == 12 || moves == 40 { states("move \(moves) \(spots(touches)) late \(late(event)) ms") }
++    }
++
++    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent) {
++        states("ended \(spots(touches)) late \(late(event)) ms after \(moves) moves")
++        state = .failed
++    }
++
++    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent) {
++        states("cancelled after \(moves) moves")
++        state = .failed
++    }
++}
+diff --git a/JRStationsMapUITests/LocationUITests.swift b/JRStationsMapUITests/LocationUITests.swift
+index a8100135..1be9d6ad 100644
+--- a/JRStationsMapUITests/LocationUITests.swift
++++ b/JRStationsMapUITests/LocationUITests.swift
+@@ -48,6 +48,7 @@ final class LocationUITests: XCTestCase {
+         var problems = station.isSelected ? [] : ["the nearest station is not selected on opening"]
+         for (index, width) in [0.2, -0.4, 0.4, -0.4].enumerated() {
+             let start = place(of: station)
++            NSLog("%@", "JRPROBE test drag \(index + 1) from \(start)")
+             drag(app, across: width)
+             XCTAssertTrue(station.waitForExistence(timeout: 5), "gone after a drag from \(start), \(log)")
+             let coast = watch(station, for: 2)
+@@ -60,6 +61,7 @@ final class LocationUITests: XCTestCase {
+         let status = app.staticTexts["map.status"]
+         for (scale, velocity) in [(0.6, -1.0), (1.6, 1.0)] {
+             let count = status.label
++            NSLog("%@", "JRPROBE test pinch \(scale)")
+             app.maps.firstMatch.pinch(withScale: scale, velocity: velocity)
+             pause(3)
+             log.append("zoom \(scale): sheet \(name.label), \(count) to \(status.label)")
+diff --git a/JRStationsMapUITests/MapPlacesUITests.swift b/JRStationsMapUITests/MapPlacesUITests.swift
+index 41e3526d..4bc9b56a 100644
+--- a/JRStationsMapUITests/MapPlacesUITests.swift
++++ b/JRStationsMapUITests/MapPlacesUITests.swift
+@@ -93,6 +93,7 @@ final class MapPlacesUITests: XCTestCase {
+         XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
+ 
+         let before = kyoto.frame
++        NSLog("%@", "JRPROBE test places drag from \(before)")
+         let dot = kyoto.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+         dot.press(
+             forDuration: 0.1, thenDragTo: dot.withOffset(CGVector(dx: 40, dy: 40)), withVelocity: .slow,
