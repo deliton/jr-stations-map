@@ -14,7 +14,7 @@ struct StationDeparture: Hashable, Sendable {
     let openLines: Set<String>
 }
 
-struct StationPage: Identifiable {
+struct JourneyPage: Identifiable {
     let id: Int
     let content: StationContent
     let arrival: StationArrival?
@@ -26,12 +26,12 @@ struct StationPage: Identifiable {
 final class StationJourney {
     typealias Load = @Sendable (String) async -> StationContent?
 
-    private(set) var pages: [StationPage]
+    private(set) var pages: [JourneyPage]
     @ObservationIgnored private var loads: [String: Task<StationContent?, Never>] = [:]
     private let load: Load
 
     init(content: StationContent, load: @escaping Load) {
-        pages = [StationPage(id: 0, content: content, arrival: nil, pin: StationPin())]
+        pages = [JourneyPage(id: 0, content: content, arrival: nil, pin: StationPin())]
         self.load = load
     }
 
@@ -41,7 +41,7 @@ final class StationJourney {
 
     var isChangingPage: Bool { pages.count > 1 }
 
-    func isFront(_ page: StationPage) -> Bool {
+    func isFront(_ page: JourneyPage) -> Bool {
         page.id == pages.first?.id
     }
 
@@ -64,13 +64,13 @@ final class StationJourney {
             lineID: departure.line.id, top: top, openLines: departure.openLines.union([departure.line.id])
         )
         pages.append(
-            StationPage(
+            JourneyPage(
                 id: last.id + 1, content: content.arriving(by: departure), arrival: arrival, pin: StationPin()
             )
         )
     }
 
-    func show(_ page: StationPage) {
+    func show(_ page: JourneyPage) {
         pages.removeAll { $0.id < page.id }
     }
 }
@@ -97,14 +97,14 @@ extension StationContent {
 @MainActor
 struct StationWalk {
     let journey: StationJourney
-    let page: StationPage
+    let page: JourneyPage
 
     var openLines: Set<String> { page.arrival?.openLines ?? [] }
 
     static func alone(_ content: StationContent) -> StationWalk {
         StationWalk(
             journey: StationJourney(content: content, store: nil),
-            page: StationPage(id: 0, content: content, arrival: nil, pin: StationPin())
+            page: JourneyPage(id: 0, content: content, arrival: nil, pin: StationPin())
         )
     }
 

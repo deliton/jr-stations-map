@@ -86,8 +86,8 @@ struct StationJourneyTests {
         #expect(arrived.value)
     }
 
-    @Test(arguments: [180.0, 420.0, 700.0])
-    func theNextStationShowsTheLineAtTheSameHeight(top: Double) async throws {
+    @Test(arguments: [180, 420, 700] as [CGFloat])
+    func theNextStationShowsTheLineAtTheSameHeight(top: CGFloat) async throws {
         let store = try StationLibrary.bundled()
         let content = try await Self.content(Self.kyoto, from: store)
         let journey = StationJourney(content: content, store: store)

@@ -24,7 +24,7 @@ struct StationJourneyView: View {
 }
 
 struct StationJourneyPage: View {
-    let page: StationPage
+    let page: JourneyPage
     let journey: StationJourney
     let isAnimated: Bool
 
