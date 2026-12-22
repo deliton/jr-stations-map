@@ -156,7 +156,7 @@ struct StationLineRow: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel(Text("\(name)の駅"))
-            .accessibilityValue(Text(isOpen ? "開いています" : "閉じています"))
+            .accessibilityValue(Text(isOpen ? "展開" : "折りたたみ"))
             .accessibilityIdentifier("station.line.\(line.id).toggle")
         }
         .padding(.vertical, Space.pt12)
@@ -190,8 +190,8 @@ struct LineEnd: View {
         if let stop {
             let name = stop.resolved(for: locale)
             switch arrow {
-            case .leading: Text("← \(name)方面")
-            case .trailing: Text("\(name)方面 →")
+            case .leading: Text("← \(name)方面").accessibilityLabel(Text("\(name)方面"))
+            case .trailing: Text("\(name)方面 →").accessibilityLabel(Text("\(name)方面"))
             }
         } else {
             switch arrow {
