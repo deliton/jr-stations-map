@@ -5,6 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 from unittest import mock
 
+import build_db
 import lanes
 import mlit
 import pins
@@ -287,6 +288,16 @@ class PieceTests(TrackCase):
 
 
 class CommandTests(unittest.TestCase):
+    def test_tracks_and_pins_reach_the_database_rows(self) -> None:
+        data = tracks.derive(LINES, STATIONS, MAIN + NORTH, PLATFORMS)
+        kept = [one for one in STATIONS if one["id"] != "W"]
+        data |= {"stations": kept, "meta": {"mlit_edition": "N02-25"}}
+        rows = build_db.line_track_rows(data)
+        self.assertEqual(len(rows), len(data["line_tracks"]))
+        self.assertEqual(rows[0][:2], ("東線", 0))
+        self.assertEqual(rows[0][-2:], ("mlit-N02-25", "CC-BY-4.0"))
+        self.assertEqual([row[0] for row in build_db.station_pin_rows(data)], ["E", "H", "N"])
+
     def test_the_command_writes_both_tables(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             data = Path(folder)
