@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct StationSectionHeader: View {
-    let content: StationContent
+    let page: JourneyPage
     let section: String
     let topInset: CGFloat
     let isAnimated: Bool
@@ -9,8 +9,8 @@ struct StationSectionHeader: View {
     @State private var isInView: Bool
     @State private var openMapWidth: CGFloat
 
-    init(content: StationContent, section: String, topInset: CGFloat, isAnimated: Bool, showsMap: Bool) {
-        self.content = content
+    init(page: JourneyPage, section: String, topInset: CGFloat, isAnimated: Bool, showsMap: Bool) {
+        self.page = page
         self.section = section
         self.topInset = topInset
         self.isAnimated = isAnimated
@@ -18,6 +18,8 @@ struct StationSectionHeader: View {
         _isInView = State(initialValue: true)
         _openMapWidth = State(initialValue: ExploreMapFrame.openMapWidth)
     }
+
+    private var content: StationContent { page.content }
 
     private var isDark: Bool { section == Segment.history.id }
 
@@ -51,7 +53,7 @@ struct StationSectionHeader: View {
             ExploreHeader(content: content, topInset: topInset, openMapWidth: openMapWidth, showsMap: showsMap)
         default:
             VStack(alignment: .leading, spacing: Space.pt16) {
-                StationPhotoHero(photos: content.detail.photos)
+                StationPhotoHero(photos: content.detail.photos, stretch: page.pin.stretch)
                 TitleBlock(
                     eyebrow: StationFacts.eyebrow(for: content.detail),
                     name: content.detail.summary.name,

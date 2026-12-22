@@ -13,19 +13,29 @@ struct ScreenChrome: ViewModifier {
     @Environment(Router.self) private var router
 
     func body(content: Content) -> some View {
-        content
-            .toolbar(.hidden, for: .navigationBar)
-            .overlayPreferenceValue(DarkHeaderKey.self, alignment: .topLeading) { isDark in
-                JRIconButton(icon: .back, label: "戻る", kind: isDark ? .dark : kind, action: router.back)
-                    .padding(.horizontal, Space.pt16)
-                    .accessibilitySortPriority(1)
-                    .accessibilityIdentifier("screen.back")
-                    .background {
-                        if isDark {
-                            LightStatusBar()
+        ZStack(alignment: .topLeading) {
+            Color.clear
+                .frame(width: kind.size, height: kind.size)
+                .accessibilityElement()
+                .accessibilityLabel("戻る")
+                .accessibilityAddTraits(.isButton)
+                .accessibilityAction(.default, router.back)
+                .accessibilitySortPriority(1)
+                .accessibilityIdentifier("screen.back.first")
+                .padding(.horizontal, Space.pt16)
+            content
+                .overlayPreferenceValue(DarkHeaderKey.self, alignment: .topLeading) { isDark in
+                    JRIconButton(icon: .back, label: "戻る", kind: isDark ? .dark : kind, action: router.back)
+                        .padding(.horizontal, Space.pt16)
+                        .accessibilityIdentifier("screen.back")
+                        .background {
+                            if isDark {
+                                LightStatusBar()
+                            }
                         }
-                    }
-            }
+                }
+        }
+        .toolbar(.hidden, for: .navigationBar)
     }
 }
 

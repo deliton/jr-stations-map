@@ -4,35 +4,97 @@ struct LineStretchView: View {
     let lineID: String
     let color: Color
     @Binding var stretch: LineStretch
-    let onOpen: (LineStop) -> Void
+    let onDepart: @MainActor (LineStop) -> Void
+    let onLeave: @MainActor (LineStop) async -> Bool
+    @AccessibilityFocusState private var focusedStop: Int?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.isFrontPage) private var isFrontPage
+    @Environment(\.stationPin) private var pin
 
     var body: some View {
         VStack(spacing: Space.pt10) {
             HStack(alignment: .top, spacing: Space.pt4) {
                 stepButton(icon: .back, label: "前の駅", disabled: stretch.atStart, action: back)
                     .accessibilityIdentifier("station.line.\(lineID).previous")
-                HStack(alignment: .top, spacing: 0) {
-                    ForEach(stretch.slots, id: \.role) { slot in
-                        StretchSlotView(slot: slot, color: color, onOpen: onOpen)
-                            .frame(maxWidth: .infinity)
-                    }
-                }
+                    .zIndex(1)
+                StretchStrip(stretch: stretch, color: color, focusedStop: $focusedStop, onOpen: open)
                 stepButton(icon: .chevronRight, label: "次の駅", disabled: stretch.atEnd, action: forward)
                     .accessibilityIdentifier("station.line.\(lineID).next")
+                    .zIndex(1)
             }
             Text("この区間の\(stretch.position)駅目（全\(stretch.stops.count)駅）")
                 .jrTextStyle(.label)
                 .foregroundStyle(Color(.textSecondary))
                 .accessibilityIdentifier("station.line.\(lineID).position")
         }
+        .onGeometryChange(for: CGFloat.self) { proxy in
+            proxy.frame(in: .global).minY
+        } action: { top in
+            pin?.tops[lineID] = top
+        }
+        .onChange(of: isFrontPage, initial: true, land)
     }
 
     func back() {
-        stretch.stepBack()
+        step(to: stretch.focus - 1)
     }
 
     func forward() {
-        stretch.stepForward()
+        step(to: stretch.focus + 1)
+    }
+
+    func open(_ index: Int) {
+        guard stretch.canOpen(index), let stop = stretch.stop(at: index) else { return }
+        guard !stretch.isHere(index) else { return step(to: index) }
+        onDepart(stop)
+        move(to: index, leaving: true, isAnimated: !reduceMotion) { leave(for: stop) }
+    }
+
+    func step(to index: Int) {
+        move(to: index, leaving: false, isAnimated: !reduceMotion, onArrival: settle)
+    }
+
+    func move(to index: Int, leaving: Bool, isAnimated: Bool, onArrival: @escaping () -> Void) {
+        guard stretch.canMove(to: index) else { return }
+        guard isAnimated else {
+            stretch.depart(to: index, leaving: leaving)
+            stretch.settle()
+            return onArrival()
+        }
+        let move = stretch.moves + 1
+        withAnimation(Motion.travel) {
+            stretch.depart(to: index, leaving: leaving)
+        } completion: {
+            guard stretch.moves == move else { return }
+            stretch.arrive()
+            onArrival()
+        }
+    }
+
+    func land() {
+        guard isFrontPage else { return }
+        if pin?.claimLanding(of: lineID) == true {
+            focusedStop = stretch.focus
+        }
+        guard !stretch.isMoving, !stretch.isCentered else { return }
+        withAnimation(Motion.glide.delay(Motion.dissolveSeconds)) {
+            stretch.settle()
+        }
+    }
+
+    private func settle() {
+        withAnimation(reduceMotion ? nil : Motion.glide) {
+            stretch.settle()
+        }
+    }
+
+    private func leave(for stop: LineStop) {
+        Task {
+            guard await !onLeave(stop) else { return }
+            withAnimation(Motion.respecting(reduceMotion, Motion.glide)) {
+                stretch.returnHere()
+            }
+        }
     }
 
     private func stepButton(
@@ -52,102 +114,10 @@ struct LineStretchView: View {
     }
 }
 
-struct StretchSlotView: View {
-    let slot: StretchSlot
-    let color: Color
-    let onOpen: (LineStop) -> Void
-    @Environment(\.locale) private var locale
-
-    var body: some View {
-        VStack(spacing: 0) {
-            track
-            if let stop = slot.stop, slot.isHere {
-                label(for: stop)
-                    .accessibilityElement(children: .combine)
-                    .accessibilityIdentifier("station.stop.\(stop.station.id)")
-            } else if let stop = slot.stop {
-                Button(action: open) {
-                    label(for: stop)
-                }
-                .buttonStyle(.plain)
-                .accessibilityIdentifier("station.stop.\(stop.station.id)")
-            } else {
-                Text("終点")
-                    .jrTextStyle(.smallLabel)
-                    .foregroundStyle(Color(.textSecondary))
-                    .frame(minHeight: 64, alignment: .top)
-            }
-        }
-    }
-
-    private var isFocused: Bool { slot.role == .current }
-
-    func open() {
-        if let stop = slot.stop {
-            onOpen(stop)
-        }
-    }
-
-    private var track: some View {
-        ZStack {
-            HStack(spacing: 0) {
-                Rectangle().fill(slot.hasLineBefore ? color : .clear)
-                Rectangle().fill(slot.hasLineAfter ? color : .clear)
-            }
-            .frame(height: 4)
-            if slot.stop != nil {
-                Circle()
-                    .fill(isFocused ? color : Color(.surface))
-                    .overlay(Circle().strokeBorder(isFocused ? Color(.surface) : color, lineWidth: 4))
-                    .overlay(Circle().strokeBorder(color, lineWidth: 2).padding(-2).opacity(isFocused ? 1 : 0))
-                    .frame(width: isFocused ? 24 : 16, height: isFocused ? 24 : 16)
-            }
-        }
-        .frame(height: Size.hit)
-        .accessibilityHidden(true)
-    }
-
-    private func label(for stop: LineStop) -> some View {
-        VStack(spacing: Space.pt2) {
-            Text(slot.role.title)
-                .textCase(.uppercase)
-                .jrTextStyle(.smallLabel)
-                .foregroundStyle(Color(.textSecondary))
-            Text(StopName.short(stop.station.name.resolved(for: locale)))
-                .jrTextStyle(isFocused ? .captionStrong : .caption)
-                .foregroundStyle(Color(isFocused ? .ink : .textLabel))
-                .multilineTextAlignment(.center)
-                .lineLimit(2)
-                .minimumScaleFactor(0.8)
-            Text(StopName.short(stop.station.name.counterpart(for: locale)))
-                .jrTextStyle(.jpCaption)
-                .foregroundStyle(Color(.textSecondary))
-                .accessibilityHidden(true)
-        }
-        .padding(.horizontal, Space.pt4)
-        .padding(.bottom, Space.pt6)
-        .frame(maxWidth: .infinity, minHeight: 64, alignment: .top)
-        .contentShape(Rectangle())
-    }
-}
-
-extension StretchRole {
-    var title: LocalizedStringKey {
-        switch self {
-        case .previous: "前"
-        case .current: "表示中"
-        case .next: "次"
-        }
-    }
-}
-
-enum StopName {
-    static let suffixes = [" Station", "駅"]
-
-    static func short(_ name: String) -> String {
-        for suffix in suffixes where name.hasSuffix(suffix) && name.count > suffix.count {
-            return String(name.dropLast(suffix.count))
-        }
-        return name
-    }
+extension Motion {
+    static let dissolveSeconds = 0.24
+    static let arrivalPause: Duration = .milliseconds(260)
+    static let travel = Animation.easeInOut(duration: 0.36)
+    static let glide = Animation.easeInOut(duration: 0.32)
+    static let dissolve = Animation.easeInOut(duration: dissolveSeconds)
 }
