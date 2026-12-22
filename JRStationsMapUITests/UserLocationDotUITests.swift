@@ -46,9 +46,7 @@ final class UserLocationDotUITests: XCTestCase {
         let locate = app.buttons["map.locate"]
         XCTAssertTrue(locate.waitForExistence(timeout: 20))
         locate.tap()
-        let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow While Using App"]
-        XCTAssertTrue(allow.waitForExistence(timeout: 15))
-        allow.tap()
+        AppLaunch.answerLocationPrompt("Allow While Using App")
         return app
     }
 

@@ -225,9 +225,7 @@ extension LocationUITests {
         let use = app.buttons["onboarding.useLocation"]
         XCTAssertTrue(use.waitForExistence(timeout: 15), "no location button on the first screen")
         use.tap()
-        let prompt = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons[answer]
-        XCTAssertTrue(prompt.waitForExistence(timeout: 15), "no location prompt with \(answer)")
-        prompt.tap()
+        AppLaunch.answerLocationPrompt(answer)
         return app
     }
 

@@ -41,7 +41,7 @@ final class OnboardingUITests: XCTestCase {
         let allow = springboard.buttons["Allow While Using App"]
         if allow.waitForExistence(timeout: 5) {
             AppLaunch.attach(app, named: "Location prompt", to: self)
-            allow.tap()
+            AppLaunch.answerLocationPrompt("Allow While Using App")
         }
         XCTAssertTrue(app.buttons["home.search"].waitForExistence(timeout: 10))
     }
