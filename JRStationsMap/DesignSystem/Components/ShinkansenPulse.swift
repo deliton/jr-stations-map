@@ -7,6 +7,7 @@ extension EnvironmentValues {
 
 struct ShinkansenStop: ViewModifier {
     let isOn: Bool
+    let isTagged: Bool
     let radius: CGFloat
 
     func body(content: Content) -> some View {
@@ -17,7 +18,7 @@ struct ShinkansenStop: ViewModifier {
                 }
             }
             .overlay {
-                if isOn {
+                if isOn, isTagged {
                     tag
                 }
             }
@@ -34,8 +35,8 @@ struct ShinkansenStop: ViewModifier {
 }
 
 extension View {
-    func shinkansenStop(_ isOn: Bool, radius: CGFloat) -> some View {
-        modifier(ShinkansenStop(isOn: isOn, radius: radius))
+    func shinkansenStop(_ isOn: Bool, isTagged: Bool = true, radius: CGFloat) -> some View {
+        modifier(ShinkansenStop(isOn: isOn, isTagged: isTagged, radius: radius))
     }
 }
 
@@ -217,7 +218,9 @@ extension CAAnimation {
 
 #Preview("Shinkansen · Stops", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map) {
-        HStack(spacing: 120) {
+        HStack(spacing: 80) {
+            StationDot(color: Color(.shinkansenBeam))
+                .shinkansenStop(true, isTagged: false, radius: Size.stationDot / 2)
             StationDot(color: StationDot.interchange)
                 .shinkansenStop(true, radius: Size.stationDot / 2)
             InterchangeHub(lines: RailLine.kyotoStation)

@@ -240,12 +240,28 @@ struct ShinkansenViewTests {
             [ShinkansenMotionTests.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 420))],
             detail: .near, in: map.frame)
         try await Host.settle()
-        let view = try #require(Self.motionView(in: window))
+        let view = try #require(Self.views(ShinkansenMotionView.self, in: window).first)
         #expect(view.strands.count == 1)
         window.isHidden = true
     }
 
-    static func motionView(in view: UIView) -> ShinkansenMotionView? {
-        (view as? ShinkansenMotionView) ?? view.subviews.lazy.compactMap { motionView(in: $0) }.first
+    @Test func everyStopPulsesEvenWhereItsTagDoesNotFit() async throws {
+        var stop = StationRecord(id: "a", title: "A", latitude: 35, longitude: 135)
+        let local = StationRecord(id: "b", title: "B", latitude: 35, longitude: 135)
+        stop.isShinkansenStop = true
+        let window = try Host.show(
+            VStack {
+                StationMapMarker(station: stop, hub: nil) { _ in }
+                StationMapMarker(station: stop, hub: nil, isTagged: true) { _ in }
+                StationMapMarker(station: local, hub: nil) { _ in }
+            }
+        )
+        try await Host.settle()
+        #expect(Self.views(ShinkansenPulseView.self, in: window).count == 2)
+        window.isHidden = true
+    }
+
+    static func views<Kind: UIView>(_ kind: Kind.Type, in view: UIView) -> [Kind] {
+        [view as? Kind].compactMap { $0 } + view.subviews.flatMap { views(kind, in: $0) }
     }
 }

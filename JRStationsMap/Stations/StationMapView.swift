@@ -128,7 +128,7 @@ struct StationMapMarker: View {
     var body: some View {
         StationPin(hub: hub) {
             StationDot(color: station.pinColor, diameter: dot)
-                .shinkansenStop(isTagged, radius: dot / 2)
+                .shinkansenStop(station.isShinkansenStop, isTagged: isTagged, radius: dot / 2)
         }
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(station.title)
