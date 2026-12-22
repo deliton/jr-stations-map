@@ -44,13 +44,15 @@ final class LocationUITests: XCTestCase {
             let start = marker(in: app)
             drag(app, across: width)
             let dropped = marker(in: app)
-            pause(3)
-            let rested = marker(in: app)
-            log.append("drag \(index + 1): \(start) to \(dropped), then \(rested), sheet \(name.label)")
+            let rest = (0..<8).map { _ in
+                pause(0.4)
+                return marker(in: app)
+            }
+            log.append("drag \(index + 1): \(start) to \(dropped), then \(rest), sheet \(name.label)")
             if abs(dropped.x - start.x) < abs(width) * app.frame.width / 2 {
                 problems.append("drag \(index + 1) did not move the map")
             }
-            if hypot(rested.x - dropped.x, rested.y - dropped.y) > 4 {
+            if rest.contains(where: { hypot($0.x - dropped.x, $0.y - dropped.y) > 4 }) {
                 problems.append("the map moved by itself after drag \(index + 1)")
             }
             if name.label != "Yūrakuchō Station" { problems.append("drag \(index + 1) selected \(name.label)") }

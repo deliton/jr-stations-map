@@ -33,8 +33,6 @@ struct StationMapView: View {
             model.show(context.region)
             onSettle(Coordinate(context.region.center))
         }
-        .simultaneousGesture(DragGesture().onChanged { _ in locator.moveByHand() })
-        .simultaneousGesture(MagnifyGesture().onChanged { _ in locator.moveByHand() })
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
                 .jrTextStyle(.status)
