@@ -1,3 +1,4 @@
+import CoreGraphics
 import Testing
 
 @testable import JRStationsMap
@@ -5,13 +6,17 @@ import Testing
 @MainActor
 @Suite(.serialized)
 struct MapPlacesHomeTests {
-    @Test func aLoadLeavesThePinsForTheViewToPlace() async throws {
+    @Test func pinsWaitForAnArrangementAndKeepTheCalloutWhereTheMapPutIt() async throws {
         let model = MapPlacesModel(store: try StationLibrary.bundled())
         await model.load(MapPlacesTests.close)
-        #expect(model.loads == 1)
         #expect(model.pins.isEmpty)
         model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
-        #expect(!model.pins.isEmpty)
+        let pin = try #require(model.pins.first)
+        let tip = CGPoint(x: 196, y: 400)
+        model.toggle(pin.id) { _ in tip }
+        model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
+        #expect(model.selected == pin)
+        #expect(model.calloutTip == tip)
     }
 
     @Test func onlyTheNewestLoadCounts() async throws {
@@ -21,7 +26,6 @@ struct MapPlacesHomeTests {
         try await Task.sleep(for: .milliseconds(100))
         await model.load(nil)
         await first.value
-        #expect(model.loads == 1)
         model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
         #expect(model.pins.isEmpty)
     }

@@ -137,14 +137,32 @@ final class MapPlacesUITests: XCTestCase {
         let app = AppLaunch.app()
         app.launch()
         XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
+        let opened = Self.state(of: app)
         app.maps.firstMatch.pinch(withScale: 2.5, velocity: 1.5)
         var last: [CGRect] = []
-        waitUntil {
+        waitUntil("opened with \(opened), then \(Self.state(of: app)), last \(last), \(Self.arranged(app))") {
             let now = Self.pins(in: app).map(\.frame)
             defer { last = now }
             return !now.isEmpty && now == last
         }
         return app
+    }
+
+    @MainActor
+    private static func arranged(_ app: XCUIApplication) -> String {
+        AppLaunch.element(in: app, "map.layer.sights").tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
+        Thread.sleep(forTimeInterval: 2)
+        return "arranged again by the chips: \(state(of: app))"
+    }
+
+    @MainActor
+    private static func state(of app: XCUIApplication) -> String {
+        let status = app.staticTexts["map.status"].label
+        let stations = elements(in: app, prefix: "map.station.").count
+        let anyPins = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "identifier BEGINSWITH %@", "map.place.")).count
+        return "\(status), \(stations) stations, \(pins(in: app).count) pins as buttons, \(anyPins) pins"
     }
 
     @MainActor
@@ -179,11 +197,11 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    private func waitUntil(_ condition: () -> Bool) {
+    private func waitUntil(_ goal: @autoclosure () -> String = "", line: UInt = #line, _ condition: () -> Bool) {
         for _ in 0..<30 where !condition() {
             RunLoop.current.run(until: Date(timeIntervalSinceNow: 0.5))
         }
-        XCTAssertTrue(condition())
+        XCTAssertTrue(condition(), goal(), line: line)
     }
 
     @MainActor

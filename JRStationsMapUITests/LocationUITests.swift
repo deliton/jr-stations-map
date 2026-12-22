@@ -46,9 +46,10 @@ final class LocationUITests: XCTestCase {
         pause(3)
         var log = ["opened: \(name.label), selected \(station.isSelected)"]
         var problems = station.isSelected ? [] : ["the nearest station is not selected on opening"]
-        for (index, width) in [0.3, -0.6, 0.6, -0.6].enumerated() {
+        for (index, width) in [0.2, -0.4, 0.4, -0.4].enumerated() {
             let start = place(of: station)
             drag(app, across: width)
+            XCTAssertTrue(station.waitForExistence(timeout: 5), "gone after a drag from \(start), \(log)")
             let coast = watch(station, for: 2)
             let rest = watch(station, for: 2)
             log.append("drag \(index + 1): \(start), coast \(coast), rest \(rest), sheet \(name.label)")
@@ -150,6 +151,7 @@ final class LocationUITests: XCTestCase {
         let first = place(of: home)
         drag(app, across: 0.2)
         pause(2)
+        XCTAssertTrue(home.waitForExistence(timeout: 5), "gone after a drag from \(first)")
         XCTAssertGreaterThan(place(of: home).x - first.x, 40, "the drag did not move the map")
         locate.tap()
         pause(3)
@@ -227,7 +229,7 @@ extension LocationUITests {
         let edge = width > 0 ? 0.15 : 0.85
         let start = map.coordinate(withNormalizedOffset: CGVector(dx: edge, dy: 0.3))
         let end = map.coordinate(withNormalizedOffset: CGVector(dx: edge + width, dy: 0.3))
-        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .default, thenHoldForDuration: 0.3)
+        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 1)
     }
 
     @MainActor

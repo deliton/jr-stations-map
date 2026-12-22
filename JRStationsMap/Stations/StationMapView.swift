@@ -10,7 +10,7 @@ struct StationMapView: View {
     let showsStations: Bool
     let places: MapPlacePins
     let onSelect: (String) -> Void
-    let onSettle: (MKCoordinateRegion) -> Void
+    let onSettle: (SettledCamera) -> Void
     let onMove: () -> Void
     var proxy: MapProxy?
 
@@ -37,7 +37,7 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region, scale: scale)
-            onSettle(context.region)
+            onSettle(SettledCamera(region: context.region, rect: context.rect, heading: context.camera.heading))
         }
         .onMapCameraChange(frequency: .continuous) { context in
             model.follow(context.region, scale: scale)
