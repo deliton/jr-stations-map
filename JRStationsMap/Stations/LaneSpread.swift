@@ -42,11 +42,11 @@ struct LaneSpread: Equatable {
         let scale = SIMD2(degree * cos(first.latitude * .pi / 180), degree)
         let points = track.map { SIMD2($0.longitude, $0.latitude) * scale }
         let along = Self.distances(points)
-        let stops = stops(lanes, along: along)
-        let cuts = Self.cuts(along + stops.map(\.distance), upTo: along[along.count - 1])
+        let marks = stops(lanes, along: along)
+        let cuts = Self.cuts(along + marks.map(\.distance), upTo: along[along.count - 1])
         let middle = Self.blend(cuts, along: along) { points[$0] + (points[$0 + 1] - points[$0]) * $1 }
-        let shifts = Self.blend(cuts, along: stops.map(\.distance)) { index, share in
-            stops[index].lane + (stops[index + 1].lane - stops[index].lane) * share
+        let shifts = Self.blend(cuts, along: marks.map(\.distance)) { index, share in
+            marks[index].lane + (marks[index + 1].lane - marks[index].lane) * share
         }
         return zip(zip(middle, Self.sides(middle)), shifts).map { place, shift in
             let moved = (place.0 + place.1 * shift * spacing) / scale
@@ -84,7 +84,7 @@ struct LaneSpread: Equatable {
 
     static func cuts(_ distances: [Double], upTo total: Double) -> [Double] {
         let inner = distances.filter { $0 > shortest && $0 < total - shortest }.sorted()
-        return inner.reduce(into: [0]) { kept, distance in
+        return inner.reduce(into: [0.0]) { kept, distance in
             if distance - kept[kept.count - 1] > shortest { kept.append(distance) }
         } + [total]
     }
