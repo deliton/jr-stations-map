@@ -44,6 +44,15 @@ struct PlacePhotoLayoutTests {
         Issue.record("the photos did not load")
     }
 
+    func rowOffset(in window: UIWindow, near target: Double) async throws -> Double {
+        let root = try #require(window.rootViewController?.view)
+        for _ in 0..<50 {
+            if let row = Self.row(in: root), abs(row.offset - target) < 1 { break }
+            try await Task.sleep(for: .milliseconds(100))
+        }
+        return try #require(Self.row(in: root), "the thumbnails scroll").offset
+    }
+
     func show(_ view: some View, loading photos: [Photo]) async throws -> Shown {
         let store = PhotoStore(
             directory: FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString),
@@ -145,11 +154,44 @@ struct PlacePhotoLayoutTests {
         #expect(abs(row.offset - offset) < 1, "\(row)")
     }
 
+    @Test func theRowFollowsWhenThePhotoChanges() async throws {
+        let selection = ThumbSelection()
+        let photos = PlacePhotoSample.photos(PlacePhotoSample.mixed)
+        let window = try Host.show(ThumbHarness(photos: photos, selection: selection))
+        try await Host.settle()
+        let start = try await rowOffset(in: window, near: 0)
+        #expect(abs(start) < 1, "\(start)")
+        selection.index = 3
+        let moved = try await rowOffset(in: window, near: 130.5)
+        #expect(abs(moved - 130.5) < 1, "\(moved)")
+        window.isHidden = true
+    }
+
+    @Test func theDrawnStoreDrawsAPhotoItHasNotSeen() async throws {
+        let url = URL(filePath: "/drawn/\(UUID().uuidString)/300x600.png")
+        let photo = try #require(UIImage(data: try await DrawnPhoto.store.data(for: url)))
+        #expect(photo.size == DrawnPhoto.tall)
+    }
+
     @Test func drawnPhotosTakeTheirShapeFromTheAddress() async throws {
         let named = try #require(UIImage(data: try await DrawnPhoto.fetch(DrawnPhoto.url(DrawnPhoto.wide))))
         #expect(named.size == DrawnPhoto.wide)
         let other = try #require(URL(string: "https://example.org/960px-Toji.jpg"))
         #expect(DrawnPhoto.shapes.contains(DrawnPhoto.size(for: other)))
         #expect(throws: CocoaError.self) { try DrawnPhoto.png(.zero) }
+    }
+}
+
+@Observable
+private final class ThumbSelection {
+    var index = 0
+}
+
+private struct ThumbHarness: View {
+    let photos: [Photo]
+    @Bindable var selection: ThumbSelection
+
+    var body: some View {
+        PlacePhotoThumbs(photos: photos, selection: $selection.index)
     }
 }

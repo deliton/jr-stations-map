@@ -205,6 +205,7 @@ extension LocationUITests {
 
     @MainActor
     private func place(of pin: XCUIElement) -> CGPoint {
+        XCTAssertTrue(pin.waitForExistence(timeout: 5), "\(pin) left the map")
         let frame = pin.frame
         return CGPoint(x: frame.midX.rounded(), y: frame.midY.rounded())
     }
