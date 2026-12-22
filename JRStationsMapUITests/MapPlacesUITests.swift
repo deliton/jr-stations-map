@@ -38,7 +38,7 @@ final class MapPlacesUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, id).waitForExistence(timeout: 15), id)
         AppLaunch.attach(app, named: "Place opened from the map", to: self)
         app.buttons["screen.back"].tap()
-        XCTAssertTrue(app.buttons["map.layer.history"].waitForExistence(timeout: 10))
+        XCTAssertTrue(AppLaunch.element(in: app, "map.layer.history").waitForExistence(timeout: 10))
     }
 
     private func checkCallout(_ callout: CGRect, pointsAt pin: CGRect, line: UInt = #line) {
@@ -52,13 +52,13 @@ final class MapPlacesUITests: XCTestCase {
         let app = launch()
         _ = try reachablePin(in: app)
         let history = ["Temple", "Shrine", "Castle", "Garden"]
-        app.buttons["map.layer.sights"].tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
         waitUntil { Self.kinds(in: app).allSatisfy(history.contains) && !Self.kinds(in: app).isEmpty }
         AppLaunch.attach(app, named: "History layer only", to: self)
-        app.buttons["map.layer.history"].tap()
+        AppLaunch.element(in: app, "map.layer.history").tap()
         waitUntil { Self.kinds(in: app).isEmpty }
         AppLaunch.attach(app, named: "Stations only", to: self)
-        app.buttons["map.layer.sights"].tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
         waitUntil { !Self.kinds(in: app).isEmpty && !Self.kinds(in: app).contains(where: history.contains) }
         AppLaunch.attach(app, named: "Sights layer only", to: self)
     }
@@ -109,8 +109,8 @@ final class MapPlacesUITests: XCTestCase {
         try reachablePin(in: app).tap()
         XCTAssertTrue(app.buttons["map.callout"].waitForExistence(timeout: 5))
         let withPins = timeToMove(app)
-        app.buttons["map.layer.sights"].tap()
-        app.buttons["map.layer.history"].tap()
+        AppLaunch.element(in: app, "map.layer.sights").tap()
+        AppLaunch.element(in: app, "map.layer.history").tap()
         waitUntil { Self.pins(in: app).isEmpty }
         let without = timeToMove(app)
         print("moving the map: \(withPins) with pins and a callout, \(without) without")

@@ -2,7 +2,7 @@ import MapKit
 import SwiftUI
 
 struct StationMapView: View {
-    static let marker = RailLine(name: LocalizedText(japanese: "JR", english: "JR"), color: Color(.lineKyoto))
+    static let marker = RailLine(name: LocalizedText(japanese: "JR", english: "JR"), hex: "1E88FF")
     static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
@@ -47,6 +47,7 @@ struct StationMapView: View {
                 .padding(.horizontal, Space.pt14)
                 .background(Color(.floating), in: Capsule())
                 .padding(.top, Space.pt8)
+                .accessibilityAddTraits(.updatesFrequently)
                 .accessibilityIdentifier("map.status")
         }
     }
