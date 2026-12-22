@@ -2,7 +2,7 @@
  "station_id": "Q1441253",
  "name_ja": "志度駅",
  "town": "Q857202",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -222,5 +222,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "志度駅",
+  "kana": "しどえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省の駅として開業し、橋上駅舎化を経た歴史",
+   "en": "From Railway Ministry Opening to Elevated Station Building",
+   "quotes": [
+    "1925年（大正14年）8月1日：鉄道省高徳線の駅として開業。",
+    "1998年（平成10年）4月17日：橋上駅舎化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "志度駅は1925年に鉄道省高徳線の駅として開業した。1987年に国鉄分割民営化によりJR四国の駅となり、駅の周りには1989年にジョイフルが開店した。",
+   "en": "Shido Station opened in 1925 as a station on the Kōtoku Line of the Railway Ministry. In 1987, during the breakup and privatization of JNR, it became a station of JR Shikoku, and in 1989 a family restaurant chain opened around the station.",
+   "quotes": [
+    "1925年（大正14年）8月1日：鉄道省高徳線の駅として開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化によりJR四国の駅となる。",
+    "1989年（平成元年）6月10日：駅敷地内にジョイフルが開店。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "志度駅は香川県さぬき市志度にあるJR四国高徳線の駅である。特急を含む全ての旅客営業列車が停車する。",
+   "en": "Shido Station is a station on the Kōtoku Line operated by JR Shikoku, in Shido, Sanuki, Kagawa Prefecture. All passenger trains, including limited express services, stop here.",
+   "quotes": [
+    "志度駅（しどえき）は、香川県さぬき市志度にある、四国旅客鉄道（JR四国）高徳線の駅である。",
+    "特急を含む全ての旅客営業列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "志度駅",
+    111662992
+   ],
+   [
+    "さぬき市",
+    112225713
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さぬき市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82",
+    "revision": 112225713,
+    "revision_time": "2026-12-20T10:37:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q857202",
+    "chars": 182
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎とは、線路の上に架けた橋の上に駅舎を設けた形式の駅舎である。",
+     "quotes": [
+      "1997年（平成9年）6月13日：橋上駅舎化工事に着手。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1998,
+     "quote": "1998年（平成10年）4月17日：橋上駅舎化。"
+    }
+   }
+  ]
+ }
 }

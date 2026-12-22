@@ -2,7 +2,7 @@
  "station_id": "Q7497021",
  "name_ja": "下浦駅",
  "town": "Q1205943",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下浦駅",
+  "kana": "しもうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "ガソリンカー専用の停車場として開業",
+   "en": "Opened as a Gasoline Car-Only Stop",
+   "quotes": [
+    "1934年（昭和9年）9月20日：ガソリンカー専用の停車場として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "下浦駅は1934年にガソリンカー専用の停車場として開業した。1969年10月には当駅で列車衝突脱線事故が発生し、機関助士1人が死亡した。",
+   "en": "Shimoura Station opened in 1934 as a stop for gasoline cars only. In October 1969, a train collision and derailment occurred at the station, killing one assistant engineer.",
+   "quotes": [
+    "1934年（昭和9年）9月20日：ガソリンカー専用の停車場として開業。",
+    "1969年（昭和44年）",
+    "10月19日：当駅で列車衝突脱線事故が発生。機関助士1人が死亡する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下浦駅",
+    110916432
+   ],
+   [
+    "石井町",
+    112225588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石井町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E7%94%BA",
+    "revision": 112225588,
+    "revision_time": "2026-12-20T10:28:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E4%BA%95%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1205943",
+    "chars": 1309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "下浦駅は石井町にある四国旅客鉄道（JR四国）徳島線の駅である。駅周辺には石井町立高浦中学校や浦庄郵便局があり、国道192号が通っている。",
+     "quotes": [
+      "下浦駅（しもうらえき）は、徳島県名西郡石井町大字浦庄字下浦にある四国旅客鉄道（JR四国）徳島線の駅。駅番号はB06。",
+      "石井町立高浦中学校",
+      "浦庄郵便局",
+      "国道192号"
+     ]
+    }
+   }
+  ]
+ }
 }

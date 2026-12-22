@@ -2,7 +2,7 @@
  "station_id": "Q900674",
  "name_ja": "阿波川口駅",
  "town": "Q990371",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "阿波川口駅",
+  "kana": "あわかわぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山城谷村の一揆と駅の歴史",
+   "en": "Village Uprising and the Station's History",
+   "quotes": [
+    "1842年12月、山城谷村の百姓が今治藩領へ逃散し、今治藩主松平勝道の関与もあって徳島藩に要求を認めさせて帰村した（山城谷一揆）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "山城谷村では1842年12月に百姓が今治藩領へ逃散する一揆が起きた。駅は1935年11月28日に開業した。",
+   "en": "In December 1842, peasants in a village fled to Imabari Domain territory in an uprising. The station opened on November 28, 1935.",
+   "quotes": [
+    "1842年12月、山城谷村の百姓が今治藩領へ逃散し、今治藩主松平勝道の関与もあって徳島藩に要求を認めさせて帰村した（山城谷一揆）。",
+    "1935年（昭和10年）11月28日：開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は土讃線の駅である。駅舎は1988年3月に竣工した現駅舎で、徳島県では最西端の駅であり、三好市山城町の中心部への最寄駅である。",
+   "en": "The station is on the Dosan Line. Its station building is the current one, completed in March 1988. It is the westernmost station in Tokushima Prefecture and the nearest station to the central area of the former town in Miyoshi City.",
+   "quotes": [
+    "四国旅客鉄道（JR四国）土讃線の駅である。",
+    "1988年（昭和63年）3月：現駅舎竣工。",
+    "徳島県では最西端の駅であるとともに、三好市山城町の中心部への最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1988,
+   "quote": "1988年（昭和63年）3月：現駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿波川口駅",
+    111190297
+   ],
+   [
+    "三好市",
+    112225564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三好市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%A5%BD%E5%B8%82",
+    "revision": 112225564,
+    "revision_time": "2026-12-20T10:27:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%A5%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q990371",
+    "chars": 574
+   }
+  ],
+  "dropped": []
+ }
 }

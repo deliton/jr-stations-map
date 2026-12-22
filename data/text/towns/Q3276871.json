@@ -2,7 +2,7 @@
  "town_id": "Q3276871",
  "name_ja": "神田駿河台",
  "name_en": "Kanda-Surugadai",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -60,7 +60,9 @@
     "幕府は、これら家臣の屋敷として、新しく開発されていた神田台を割り当てた（これら家臣のための宅地を開発する目的で、神田台の開発を行ったという説もある）。",
     "神田台は駿府詰だった人々が多く住むようになり、駿河台と呼ぶようになったという。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1620年（元和6年）に伊達政宗が仙台堀（神田川）を開削し、本郷台地と連続していた駿河台が分離される。",
@@ -68,7 +70,9 @@
    "quotes": [
     "もとは本郷台地と連続していたが、江戸幕府二代将軍・徳川秀忠の命を受けた仙台藩祖・伊達政宗が1620年（元和6年）に仙台堀（神田川）の開削によって分離した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "伊達政宗による仙台堀開削",
+   "title_en": "Sendai moat dug by Date Masamune"
   },
   {
    "ja": "関東大震災の復興区画整理事業の第1号地となる。",
@@ -76,7 +80,9 @@
    "quotes": [
     "関東大震災の復興区画整理事業の第1号地となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "関東大震災後の区画整理第1号",
+   "title_en": "First district readjustment after the Kanto Earthquake"
   },
   {
    "ja": "1960年代に御茶ノ水駅から本郷通り沿い周辺を中心として学生相手の店が増え、日本のカルチェ・ラタンと呼ばれた。",
@@ -84,9 +90,24 @@
    "quotes": [
     "1960年代には御茶ノ水駅から本郷通り沿い周辺を中心として学生相手の店が多くなり始めた事もあって日本のカルチェ・ラタンと呼ばれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "家康死去後の駿河台の由来"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1960年代の学生街の発展"
+  }
+ ]
 }

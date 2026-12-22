@@ -2,7 +2,7 @@
  "station_id": "Q6543308",
  "name_ja": "有家駅",
  "town": "Q1347494",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "有家駅",
+  "kana": "うげえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東日本大震災からの復旧",
+   "en": "Recovery from the Great East Japan Earthquake",
+   "quotes": [
+    "2011年（平成23年）3月11日：東日本大震災の影響で、駅南側に位置する踏切以南（陸中中野方面）の線路が流出。",
+    "2012年（平成24年）3月17日：災害復旧に伴い運転再開。待合室が更新された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "有家駅の周りは江戸時代に八戸藩領であった。2011年の東日本大震災では駅南側の線路が流出した。",
+   "en": "The area around Uge Station was part of the Hachinohe Domain during the Edo period. In the 2011 Great East Japan Earthquake, the tracks on the south side of the station were washed away.",
+   "quotes": [
+    "江戸時代は八戸藩領であった。",
+    "2011年（平成23年）3月11日：東日本大震災の影響で、駅南側に位置する踏切以南（陸中中野方面）の線路が流出。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有家駅 (岩手県)",
+    110089769
+   ],
+   [
+    "洋野町",
+    112191728
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "洋野町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%8B%E9%87%8E%E7%94%BA",
+    "revision": 112191728,
+    "revision_time": "2026-12-17T20:23:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%8B%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 東日本大震災",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1347494",
+    "chars": 288
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "有家駅は洋野町にあるJR東日本八戸線の駅である。駅周辺には国道45号や有家漁港がある。",
+     "quotes": [
+      "有家駅（うげえき）は、岩手県九戸郡洋野町大字有家にある、東日本旅客鉄道（JR東日本）八戸線の駅である。",
+      "国道45号",
+      "有家漁港"
+     ]
+    }
+   }
+  ]
+ }
 }

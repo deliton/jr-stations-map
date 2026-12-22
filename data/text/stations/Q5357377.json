@@ -2,7 +2,7 @@
  "station_id": "Q5357377",
  "name_ja": "熊野市駅",
  "town": "Q819672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,5 +190,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "熊野市駅",
+  "kana": "くまのしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "熊野市駅は1940年8月に鉄道省紀勢西線の終着駅として開設された。当時は現在の熊野市はまだ誕生しておらず、木本町の代表駅という位置付けであった。",
+   "en": "Kumanoshi Station opens in August 1940 as the terminus of the former line, operated by the Ministry of Railways. At that time, the present-day Kumano does not yet exist, and the station serves as the representative station of a former town.",
+   "quotes": [
+    "1940年8月、鉄道省紀勢西線（現・紀勢本線）新宮駅 - 当駅間延伸時に終着駅として開設した。",
+    "当時は現在の熊野市はまだ誕生しておらず、木本町の代表駅と言う位置付けであった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "熊野市駅は三重県熊野市井戸町にあるJR東海紀勢本線の駅である。特急「南紀」を含む全列車が停車し、線内の主要駅である。",
+   "en": "Kumanoshi Station is a station on the JR Central Kisei Main Line in Kumano, Mie Prefecture. All trains, including limited express services, stop here, and it is the main station on the line.",
+   "quotes": [
+    "熊野市駅（くまのしえき）は、三重県熊野市井戸町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "特急「南紀」を含む全列車が停車し、また一部普通列車が折返す等、線内の主要駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀勢本線",
+    "reading": null,
+    "term_en": "Kisei Main Line",
+    "ja": "紀勢本線は、1959年に紀勢西線と紀勢東線が接続して亀山駅 - 和歌山駅（現・紀和駅）間が編入された線である。",
+    "en": "The Kisei Main Line was formed in 1959 when the former western and eastern lines were connected, and the section from Kameyama Station to Wakayama Station (now Kiwa Station) was incorporated.",
+    "quotes": [
+     "1959年に紀勢西線と紀勢東線が接続し亀山駅 - 和歌山駅（現・紀和駅）間が紀勢本線となり、同線の駅となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熊野市駅",
+    112149446
+   ],
+   [
+    "熊野市",
+    112224443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%B8%82",
+    "revision": 112224443,
+    "revision_time": "2026-12-20T08:53:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q819672",
+    "chars": 178
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熊野市の玄関口としての駅の歴史",
+     "quotes": [
+      "熊野市（旧・木本町）の市街地北端に位置していて、同市の玄関口となっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "木本町",
+     "en": "Kinomoto Town"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Kumanoshi Station opened in August 1940 as the terminus of the former line under the Ministry of Railways. At that time, the present-day Kumano had not yet been founded, and the station served as the representative station of Kinomoto Town."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q875942",
  "name_ja": "矢吹駅",
  "town": "Q1205046",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -278,5 +278,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "矢吹駅",
+  "kana": "やぶきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奥州街道と棚倉街道の追分地点",
+   "en": "Junction of Two Old Highways",
+   "quotes": [
+    "古くは、奥州街道と棚倉街道（水戸街道とも）の追分地点であり、現在にも続く交通の要点である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "矢吹町は古くは奥州街道と棚倉街道の追分地点であり、現在にも続く交通の要点である。太平洋戦争末期には町内に熊谷陸軍飛行学校矢吹分校が存在した。",
+   "en": "Yabuki Town was long ago a junction point of two old highways, and it remains an important transport hub today. Near the end of the Pacific War, the town had the Yabuki branch of the Kumagaya Army Flying School.",
+   "quotes": [
+    "古くは、奥州街道と棚倉街道（水戸街道とも）の追分地点であり、現在にも続く交通の要点である。",
+    "太平洋戦争末期、町内には熊谷陸軍飛行学校矢吹分校が存在し、多くの青年が飛び立ち若い命を落とした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "矢吹駅は福島県西白河郡矢吹町にある、JR東日本東北本線の駅である。",
+   "en": "Yabuki Station is a JR East Tōhoku Main Line station in Yabuki, Fukushima Prefecture.",
+   "quotes": [
+    "矢吹駅（やぶきえき）は、福島県西白河郡矢吹町中町にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "矢吹駅",
+    111396330
+   ],
+   [
+    "矢吹町",
+    112197411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "矢吹町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%A2%E5%90%B9%E7%94%BA",
+    "revision": 112197411,
+    "revision_time": "2026-12-18T07:38:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%A2%E5%90%B9%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域変遷",
+     "歴史 / 町名の変遷"
+    ],
+    "qid": "Q1205046",
+    "chars": 1747
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1995,
+     "quote": "1995年（平成7年）10月1日：新駅舎がオープン。"
+    }
+   }
+  ]
+ }
 }

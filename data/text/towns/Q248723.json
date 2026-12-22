@@ -2,7 +2,7 @@
  "town_id": "Q248723",
  "name_ja": "甲州市",
  "name_en": "Koshu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -45,7 +45,9 @@
    "quotes": [
     "当市域には甲州葡萄、甲州ワイン、甲州百目柿、甲州鞍馬石など、旧国名の別称である「甲州」を冠した産物が多いこともあり、「甲州市」が採用された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -53,7 +55,21 @@
    "kind": "timeline",
    "reason": "place name not from a source",
    "item": "Enzan City, Katsunuma Town and Yamato Village of Higashi-Yamanashi merge to form Koshu City."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kōshū City is formed by the merger of Enzan City and the towns and villages of Katsunuma and Yamato"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "市名の由来：甲州を冠した産物"
+  }
+ ],
+ "retranslated": 2
 }

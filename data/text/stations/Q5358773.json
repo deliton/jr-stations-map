@@ -2,7 +2,7 @@
  "station_id": "Q5358773",
  "name_ja": "牛津駅",
  "town": "Q877227",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -267,5 +267,82 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "牛津駅",
+  "kana": "うしづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "牛津町の中心部と市街地",
+   "en": "Central Ushizu Town and urban area",
+   "quotes": [
+    "駅周辺は小城市牛津町の中心部であり市街地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1894年に牛津村が町制施行して牛津町となった地域である。駅は1895年に九州鉄道の駅として開設された。",
+   "en": "The area around the station is where Ushizu Village was granted town status in 1894 and became Ushizu Town. The station opened in 1895 as a station on the Kyushu Railway.",
+   "quotes": [
+    "1894年（明治27年）4月24日 - 牛津村が町制施行。牛津町となる",
+    "1895年（明治28年）5月5日：九州鉄道（初代）の駅として開設。一般駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "牛津駅は小城市牛津町にあり、JR九州長崎本線の駅である。駅周辺は市街地となっており、待合室にはストリートピアノが設置されている。",
+   "en": "Ushizu Station is located in Ushizu Town, Ogi. It is a station on the Nagasaki Main Line of JR Kyushu. The area around the station is urban, and a street piano is installed in the waiting room.",
+   "quotes": [
+    "牛津駅（うしづえき）は、佐賀県小城市牛津町柿樋瀬（かきひせ）にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "駅周辺は小城市牛津町の中心部であり市街地となっている。",
+    "待合室にストリートピアノが設置され、コンサートも開催されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2001,
+   "quote": "2001年（平成13年）4月20日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "牛津駅",
+    111736718
+   ],
+   [
+    "小城市",
+    112227777
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%9F%8E%E5%B8%82",
+    "revision": 112227777,
+    "revision_time": "2026-12-20T13:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q877227",
+    "chars": 359
+   }
+  ],
+  "dropped": []
+ }
 }

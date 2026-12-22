@@ -2,7 +2,7 @@
  "station_id": "Q6406270",
  "name_ja": "木岐駅",
  "town": "Q1351153",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -177,5 +177,88 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "木岐駅",
+  "kana": "ききえき"
+ },
+ "story": {
+  "title": {
+   "ja": "漁業を中心とした集落の木岐",
+   "en": "A settlement centered on fishing",
+   "quotes": [
+    "木岐は由岐から山ひとつ超えた漁業を中心とした集落で、木岐川河口の狭い平地に民家が集まっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "木岐の周辺は中世に日輪之荘があった地域である。その一帯は現在の美波町木岐地区周辺にあったと考えられる。",
+   "en": "The area around it was home to a medieval estate in the Middle Ages. That area is thought to have been around the present-day district within Minami.",
+   "quotes": [
+    "中世に成立していた荘園として日輪之荘があった。",
+    "日輪之荘は現在の美波町木岐地区周辺にあったと考えられる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "木岐駅は、徳島県海部郡美波町木岐にあるJR四国牟岐線の駅である。2020年2月28日から無人駅である。",
+   "en": "Kiki Station is a station on the Mugi Line operated by JR Shikoku, in Kiki, Minami, Tokushima Prefecture. Since February 28, 2020, it has been an unstaffed station.",
+   "quotes": [
+    "木岐駅（ききえき）は、徳島県海部郡美波町木岐にある、四国旅客鉄道（JR四国）牟岐線の駅である。",
+    "2020年（令和2年）2月28日：簡易委託解除により無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木岐駅",
+    110752424
+   ],
+   [
+    "美波町",
+    112225608
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美波町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%B3%A2%E7%94%BA",
+    "revision": 112225608,
+    "revision_time": "2026-12-20T10:30:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E6%B3%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代以降",
+     "歴史 / 美波町成立以降"
+    ],
+    "qid": "Q1351153",
+    "chars": 2447
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Kiki, a Fishing Village"
+   }
+  ]
+ },
+ "retranslated": 2
 }

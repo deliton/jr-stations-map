@@ -2,7 +2,7 @@
  "station_id": "Q869293",
  "name_ja": "高知駅",
  "town": "Q200251",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -361,7 +361,7 @@
   {
    "year": 1928,
    "ja": "土佐電気の高知駅前停留場が開業する",
-   "en": null,
+   "en": "The Kōchi Ekimae Teiryūjō tram stop of a local tram company opens.",
    "quote": "1928年（昭和3年）2月16日：土佐電気の高知駅前停留場開業。",
    "source": "S1"
   },
@@ -424,7 +424,7 @@
   {
    "year": 2014,
    "ja": "とさでん交通が発足し、高知駅前停留場がとさでん交通の停留場となる",
-   "en": null,
+   "en": "A local tram company is formed, and Kōchi Ekimae Teiryūjō becomes a stop of the company.",
    "quote": "2014年（平成26年）10月1日：土佐電気鉄道が高知県交通・土佐電ドリームサービスと経営統合し、とさでん交通が発足。高知駅前停留場はとさでん交通の停留場となる。",
    "source": "S1"
   },
@@ -458,5 +458,88 @@
    "item": "A new tram company is formed, and Kōchi-ekimae Stop becomes a stop of that company"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高知駅",
+  "kana": "こうちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高知線の延伸とともに開業した駅",
+   "en": "Station Opened with the Extension of the Kōchi Line",
+   "quotes": [
+    "1924年（大正13年）11月15日：高知線の日下駅 - 当駅間延伸とともに開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "高知市は、土佐郡直轄であった上街、高知街、南街、北街が市制施行して高知市となった都市である。駅の周辺は、1924年に日下駅〜高知駅間の鉄道が開業し、1925年に高知線のうち高知駅 - 土佐山田駅間が開業した場所である。",
+   "en": "Kōchi City is a city that was formed when four formerly directly administered areas gained city status and merged into Kōchi City. In 1924 the railway between Kusaka Station and Kōchi Station opened, and in 1925 the section of the Kōchi Line between Kōchi Station and Tosa-Yamada Station opened, making this area the site of those openings.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 土佐郡直轄であった上街、高知街、南街、北街が市制施行。高知市となる。",
+    "1924年（大正13年）11月15日 - 日下駅〜高知駅間の鉄道（現在の土讃線）が開業し、須崎駅と結ばれる。",
+    "1925年（大正14年）12月5日 - 高知線のうち高知駅 - 土佐山田駅間が開業。高知城三の丸広場で全通祝賀式が開催される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は高知県高知市にある四国旅客鉄道（JR四国）土讃線の駅である。北口東側にはバスターミナルがあり、空港連絡バスや高速バスなどが発着する。",
+   "en": "The station is in Kōchi City, Kōchi Prefecture, and is a station on the Dosan Line operated by JR Shikoku. On the east side of the north exit is a bus terminal, where airport link buses, expressway buses and others arrive and depart.",
+   "quotes": [
+    "高知駅（こうちえき）は、高知県高知市栄田町二丁目にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "北口東側にはバスターミナルがあり、空港連絡バスや高速バスなどが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高知駅",
+    112114684
+   ],
+   [
+    "高知市",
+    112225938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高知市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%B8%82",
+    "revision": 112225938,
+    "revision_time": "2026-12-20T10:53:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%9F%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q200251",
+    "chars": 2755
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2月26日：高架化。同時に三代目駅舎が開業。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

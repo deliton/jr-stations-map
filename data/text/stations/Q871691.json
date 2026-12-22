@@ -2,7 +2,7 @@
  "station_id": "Q871691",
  "name_ja": "江原駅",
  "town": "Q696388",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "江原駅",
+  "kana": "えばらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "出石鉄道が乗り入れた駅",
+   "en": "Station served by a former private railway",
+   "quotes": [
+    "1929年（昭和4年）7月21日：出石鉄道開通、当駅に乗入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "江原駅は兵庫県豊岡市日高町に所在する山陰本線の駅で、終日無人駅である。",
+   "en": "Ebara Station is an unstaffed station on the San'in Main Line in Hidaka, Toyooka, Hyōgo Prefecture, and is unstaffed all day.",
+   "quotes": [
+    "江原駅（えばらえき）は、兵庫県豊岡市日高町日置字矢組にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "3月6日：みどりの券売機プラスを導入。終日無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1997,
+   "quote": "1997年（平成9年）2月27日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江原駅",
+    109190254
+   ],
+   [
+    "豊岡市",
+    112203891
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B2%A1%E5%B8%82",
+    "revision": 112203891,
+    "revision_time": "2026-12-18T16:56:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q696388",
+    "chars": 2530
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、古代に但馬国分寺と国分尼寺が建立され、但馬国府が置かれた地域である。",
+     "quotes": [
+      "741年（天平13年） - 聖武天皇により国分寺の建立の詔が出される。但馬国分寺、国分尼寺は気多郡（豊岡市日高町）に建立される。",
+      "804年（延暦23年） - 但馬国府が気多郡高田郷（豊岡市日高町）に遷される。"
+     ]
+    }
+   }
+  ]
+ }
 }

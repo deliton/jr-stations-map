@@ -2,7 +2,7 @@
  "town_id": "Q648466",
  "name_ja": "御宿町",
  "name_en": "Onjuku",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -63,7 +63,7 @@
   {
    "year": 1955,
    "ja": "御宿町が布施村の大半と浪花村の一部を編入合併し、御宿町が発足する。",
-   "en": "Onjuku Town absorbs most of a neighboring village and part of Namihana Village in a merger, establishing Onjuku Town.",
+   "en": "Onjuku absorbs most of a neighboring village and part of another village in a merger, and Onjuku is established.",
    "quote": "1955年（昭和30年）3月31日 - 御宿町・布施村の大半（下布施と上布施の一部）・浪花村の一部（岩和田）が合併し、御宿町が発足。",
    "source": "S2"
   }
@@ -71,13 +71,30 @@
  "highlights": [
   {
    "ja": "鎌倉時代に北条時頼が諸国行脚のおり当地を訪れ、須賀盛松の最明寺に宿泊した。その際に詠んだ歌の「御宿」がそのまま地名になったと伝えられている。",
-   "en": "During the Kamakura period, a member of the Kitajō family visited the area while travelling around the provinces and stayed at a temple in Suka. The place name Onjuku was said to have come directly from a poem he composed then.",
+   "en": null,
    "quotes": [
     "鎌倉時代に北条時頼が諸国行脚のおり当地を訪れ、風光明媚な景色を好み、須賀盛松に所在する最明寺に宿泊することになり、それにちなんで読んだ歌の「御宿」がそのまま地名になったと伝えられている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the Kamakura period, Hōjō Tokiyori visited this area while traveling through the provinces and stayed at a temple in the Suka area. It is said that Onjuku, the word from a poem he composed then, became the place name as it is."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "北条時頼と御宿の地名の由来"
+  }
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q1354319",
  "name_ja": "森町 (北海道)",
  "name_en": "Mori",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -149,11 +149,13 @@
  "highlights": [
   {
    "ja": "1640年に駒ヶ岳が有史始まって以来の大噴火を起こし、直下の湾岸一帯に大津波が発生した。",
-   "en": "Komagatake erupted in 1640 in the largest eruption since recorded history began, and a great tsunami struck the bay coast directly below it.",
+   "en": "In 1640, a volcano erupts in the largest eruption in recorded history, and a great tsunami arises across the bay coast directly beneath it.",
    "quotes": [
     "1640年 - （寛永17年）駒ヶ岳が有史始まって以来の大噴火。直下の湾岸一帯に大津波が発生し、被害をもたらす。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1640年の駒ヶ岳大噴火と大津波",
+   "title_en": "The 1640 eruption of a volcano and the great tsunami"
   },
   {
    "ja": "紀元前2千年紀の縄文時代に、北海道内では最大となる環状列石が作られたと見られる。",
@@ -161,7 +163,9 @@
    "quotes": [
     "紀元前2千年紀 - 縄文文化が栄える。この頃に環状列石（北海道内では最大、全国的にみても3番目となる）が作られたと見られ、イカ形土製品も出土される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "縄文時代の北海道最大の環状列石",
+   "title_en": "Largest Jomon-period Stone Circle in Hokkaido"
   },
   {
    "ja": "1961年10月23日に森町で大火があり、町内中心部の407戸が全焼した。",
@@ -170,7 +174,9 @@
     "1961年（昭和36年）10月23日、森町始まって以来、戦後道内では4番目の大火があった。",
     "町内中心部の407戸が全焼、住民80人が負傷した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1961年の森町大火と407戸全焼",
+   "title_en": "1961 Mori Fire and 407 Houses Destroyed"
   },
   {
    "ja": "2002年に北海道縦貫自動車道の建設工事中に鷲ノ木遺跡が発見され、ストーンサークルが発掘される。",
@@ -178,7 +184,9 @@
    "quotes": [
     "2002年 - (平成14年) 北海道縦貫自動車道の建設工事中に鷲ノ木遺跡を発見、翌年より調査が始まり、ストーンサークルが発掘される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鷲ノ木遺跡とストーンサークルの発掘",
+   "title_en": "Excavation of Ruins and a Stone Circle"
   }
  ],
  "dropped": [
@@ -194,7 +202,23 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Mori Village and Oshironai Village are established as they become independent of a neighboring village."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "尾白内村",
+    "en": "Oshironai Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A village and Oshironai Village become independent from another village and are established."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

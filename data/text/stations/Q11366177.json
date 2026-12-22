@@ -2,7 +2,7 @@
  "station_id": "Q11366177",
  "name_ja": "中条駅",
  "town": "Q877266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -366,5 +366,99 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中条駅",
+  "kana": "なかじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "中条駅は新潟県胎内市にあり、東日本旅客鉄道と日本貨物鉄道の羽越本線の駅である。特急「いなほ」の全列車や観光列車「海里」が停車する。東口と西口に駅前広場が整備され、ロータリー化されている。",
+   "en": "Nakajō Station is in Tainai, Niigata Prefecture, and is a station on the Uetsu Main Line, operated by JR East and Japan Freight Railway Company. All limited express Inaho trains and the sightseeing train stop here. Station plazas have been developed on the east and west exits and converted into roundabouts.",
+   "quotes": [
+    "東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）羽越本線の駅である。",
+    "特急「いなほ」の全列車や観光列車「海里」が停車するなど、大半の旅客列車が停車する。",
+    "前述の事業により東口および西口に駅前広場が整備され、ロータリー化されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）7月21日：新駅舎および自由通路の使用を開始。西口広場の一部使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中条駅",
+    111502725
+   ],
+   [
+    "胎内市",
+    112197934
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "胎内市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%8E%E5%86%85%E5%B8%82",
+    "revision": 112197934,
+    "revision_time": "2026-12-18T08:14:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%8E%E5%86%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q877266",
+    "chars": 156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中条市街地の歴史と鉄道の発展",
+     "quotes": [
+      "胎内市の中心駅で、中条市街地（旧中条町）に位置する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中条駅は、古くからの宿場町である中条の市街地に位置する。1914年の開業以来、駅周辺は鉄道の発展とともに整備が進められてきた。",
+     "quotes": [
+      "胎内市の中心駅で、中条市街地（旧中条町）に位置する。",
+      "古くからの宿場町・中条の市街地である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "中条駅周辺整備事業",
+     "text": "中条駅西口周辺整備事業は、駅西側に西口駅前広場を整備し、自由通路を併設した橋上駅舎を建設する計画である。",
+     "quotes": [
+      "このマスタープランには東側のみにしか駅舎がなかった当駅に新たに西口を新設する「中条駅西口周辺整備事業」が新規事業として盛り込まれた。",
+      "基本構想案では駅西側に西口駅前広場を整備し、自由通路を併設した橋上駅舎を建設するというもので、敷地にはJR貨物の廃線敷が活用されることとなった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

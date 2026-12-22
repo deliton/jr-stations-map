@@ -2,7 +2,7 @@
  "station_id": "Q1038072",
  "name_ja": "西宮駅",
  "town": "Q243853",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -351,5 +351,125 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西宮駅",
+  "kana": "にしのみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "門前町・宿場町として栄えた西宮の駅",
+   "en": null,
+   "quotes": [
+    "西宮は、江戸時代より西宮神社の門前町、西国街道・中国街道の宿場町、そして貿易港・漁港として栄え、人口も多かったため、官設鉄道の大阪駅 - 神戸駅間の鉄道（日本で2番目の鉄道路線）の開通時に西ノ宮駅として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの西宮は、江戸時代より門前町・宿場町・貿易港・漁港として栄えた。しかし駅は開業時、市街地から離れた農村の中にあった。",
+   "en": "The Nishinomiya area around the station has prospered since the Edo period as a temple town, post town, trading port and fishing port. However, when the station opened, it stood in farmland away from the urban area.",
+   "quotes": [
+    "西宮は、江戸時代より西宮神社の門前町、西国街道・中国街道の宿場町、そして貿易港・漁港として栄え、人口も多かったため、官設鉄道の大阪駅 - 神戸駅間の鉄道（日本で2番目の鉄道路線）の開通時に西ノ宮駅として開業した。",
+    "しかし、東海道本線が阪神間を直線で結ぶルートを取ったために、駅は開業時、西宮神社などの市街地から離れた農村の中にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西宮駅は兵庫県西宮市にある、JR西日本東海道本線の駅である。現在はすべての快速列車が停車する。",
+   "en": "Nishinomiya Station is a JR West Tōkaidō Main Line station in Nishinomiya City, Hyōgo Prefecture. Currently, all rapid trains stop there.",
+   "quotes": [
+    "西宮駅（にしのみやえき）は、兵庫県西宮市池田町にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "現在はすべての快速列車が停車するが、以前は通過していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "阪神間モダニズム",
+    "reading": null,
+    "term_en": "Modernism of the area between Osaka and Kobe",
+    "ja": "大正期からの住宅開発により生まれたライフスタイルである。",
+    "en": "A lifestyle that emerged from residential development starting in the Taishō period.",
+    "quotes": [
+     "大阪と神戸のほぼ中間にあるため、大正期から住宅開発が行われ、阪神間モダニズム（1905年 - 1940年）と呼ばれるライフスタイルが生まれる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "JR西宮",
+    "reading": null,
+    "term_en": "JR Nishinomiya",
+    "ja": "区別のために西宮駅を「JR西宮」とも呼ぶことである。",
+    "en": "Nishinomiya Station is also called \"JR Nishinomiya\" to distinguish it from other stations of the same name.",
+    "quotes": [
+     "また、区別の為当駅は「JR西宮」とも呼ばれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1998,
+   "quote": "2月28日：現在の駅舎に改築（3代目）。エレベーター、エスカレーター設置。自動改札機、電光掲示板導入。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西宮駅 (JR西日本)",
+    111522899
+   ],
+   [
+    "西宮市",
+    112239092
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%AE%AE%E5%B8%82",
+    "revision": 112239092,
+    "revision_time": "2026-12-21T13:16:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 行政区画の変遷",
+     "歴史 / 主な事件・事故・出来事"
+    ],
+    "qid": "Q243853",
+    "chars": 3901
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "西宮七園",
+     "text": "甲東園などの7つの園が総称された、高級住宅街として知られる地域である。",
+     "quotes": [
+      "現在その中でも、「甲東園」・「甲子園」・「甲陽園」・「苦楽園」・「香櫨園」・「甲風園」・「昭和園」は総称して『西宮七園』と呼ばれ、いずれも高級住宅街として知られている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "The Station of Nishinomiya, Once a Thriving Temple and Post Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

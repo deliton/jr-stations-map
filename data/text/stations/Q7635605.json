@@ -2,7 +2,7 @@
  "station_id": "Q7635605",
  "name_ja": "水前寺駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -278,5 +278,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "水前寺駅",
+  "kana": "すいぜんじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は、17世紀後半に桃山式回遊庭園の水前寺成趣園が造られた地域である。戦時中は健軍に三菱重工業の工場が立地し、跡地に国鉄小倉工場熊本分工場が設置された。",
+   "en": "The area around the station is where the Suizenji Jojuen garden, a Momoyama-style strolling garden, was built in the second half of the 17th century. During the war, a Mitsubishi Heavy Industries factory was located in a nearby district, and on the site after the war, the JNR Kokura Works Kumamoto Branch Factory was established.",
+   "quotes": [
+    "東へ向かう木山往還沿いには17世紀後半、桃山式回遊庭園の水前寺成趣園（水前寺公園）が造られた。",
+    "戦時中は現在の健軍に三菱重工業の工場「熊本航空機（第九）製作所」が立地し、跡地に戦後しばらくの間、国鉄小倉工場熊本分工場が設置され当駅より引込線（三菱工場建設と同時期に敷設）が存在した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "水前寺駅は熊本市中央区にあり、九州旅客鉄道豊肥本線の駅である。現在の4代目駅舎は2003年に完工し営業を開始した。北口側は高等学校や大学、劇場などが集中する文教地区となっている。",
+   "en": "Suizenji Station is in Chūō Ward, Kumamoto, and is a station on the Hōhi Main Line of JR Kyushu. The current fourth station building was completed in 2003 and began operations. The north exit side is an educational district where high schools, universities, theaters and other facilities are concentrated.",
+   "quotes": [
+    "水前寺駅（すいぜんじえき）は、熊本県熊本市中央区水前寺一丁目にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "2003年（平成15年）3月6日：現4代目駅舎完工営業開始。北口新設。",
+    "基本的には高層マンションなども立ち並ぶ住宅街であるが、北口側は高等学校や大学、劇場などが集中し、文教地区となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "水前寺駅",
+    110361293
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の歴史と熊本分工場",
+     "quotes": [
+      "戦時中は現在の健軍に三菱重工業の工場「熊本航空機（第九）製作所」が立地し、跡地に戦後しばらくの間、国鉄小倉工場熊本分工場が設置され当駅より引込線（三菱工場建設と同時期に敷設）が存在した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2003,
+     "quote": "2003年（平成15年）3月6日：現4代目駅舎完工営業開始。北口新設。"
+    }
+   }
+  ]
+ }
 }

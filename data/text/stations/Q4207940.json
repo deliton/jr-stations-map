@@ -2,7 +2,7 @@
  "station_id": "Q4207940",
  "name_ja": "河崎口駅",
  "town": "Q320964",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -107,5 +107,94 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "河崎口駅",
+  "kana": "かわさきぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "郊外の住宅地となった駅周辺",
+   "en": "Station Area Turned into Suburban Housing",
+   "quotes": [
+    "周辺は米子市郊外の住宅地で、木造の古い家屋が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "河崎口駅は鳥取県米子市にある、西日本旅客鉄道（JR西日本）境線の駅である。周辺は米子市郊外の住宅地で、木造の古い家屋が多い。",
+   "en": "Kawasakiguchi Station is a station on the Sakai Line of JR West in Yonago, Tottori Prefecture. The surrounding area is a suburban residential area of Yonago, with many old wooden houses.",
+   "quotes": [
+    "河崎口駅（かわさきぐちえき）は、鳥取県米子市河崎字中通矢倉分にある、西日本旅客鉄道（JR西日本）境線の駅である。",
+    "周辺は米子市郊外の住宅地で、木造の古い家屋が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "愛称",
+    "reading": null,
+    "term_en": "nickname",
+    "ja": "境線各駅に妖怪の名前から取って付与された呼び名である。",
+    "en": "A nickname given to each station on the Sakai Line, taken from the names of yokai.",
+    "quotes": [
+     "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「傘化け駅」と名付けられている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "河崎口駅",
+    111068552
+   ],
+   [
+    "米子市",
+    112204329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米子市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%AD%90%E5%B8%82",
+    "revision": 112204329,
+    "revision_time": "2026-12-18T17:52:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 古代 / 中世",
+     "歴史 / 古代 / 近世",
+     "歴史 / 古代 / 近代",
+     "歴史 / 古代 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q320964",
+    "chars": 3059
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1697年に河崎村が開拓された土地である。",
+     "quotes": [
+      "1697年 - 河崎村開拓される。"
+     ]
+    }
+   }
+  ]
+ }
 }

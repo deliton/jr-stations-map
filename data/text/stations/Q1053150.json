@@ -2,7 +2,7 @@
  "station_id": "Q1053150",
  "name_ja": "蒲原駅",
  "town": "Q174691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -86,7 +86,7 @@
  ],
  "about": {
   "ja": "蒲原駅は、静岡県静岡市清水区にある、東海旅客鉄道（JR東海）東海道本線の駅である。駅の南約100メートルには海岸線が、そのすぐ北側には国道1号が、東西に走っている。",
-  "en": "Kambara Station is a station on the Tōkaidō Main Line in Shimizu Ward, Shizuoka, Shizuoka Prefecture, operated by JR Central. About 100 meters south of the station runs the coastline, and just north of it runs Kokudō 1, both running east to west.",
+  "en": "Kambara Station is a station on the Tōkaidō Main Line operated by JR Central in Shimizu Ward, Shizuoka, Shizuoka Prefecture. About 100 meters south of the station runs the coastline, and directly to its north runs National Route 1, both running east to west.",
   "quotes": [
    "蒲原駅（かんばらえき）は、静岡県静岡市清水区蒲原堰沢（かんばらせぎさわ）にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
    "駅の南約100メートルには海岸線が、そのすぐ北側には国道1号が、東西に走っている。"
@@ -153,5 +153,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "蒲原駅",
+  "kana": "かんばらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道五十三次の宿場町と駅",
+   "en": "Post town on the historic highway's Fifty-three Stations, and the station",
+   "quotes": [
+    "もともと蒲原は東海道五十三次15番目の宿場町であり、現在の東海道本線にあたる官設鉄道線の開業当初は蒲原町に駅が設けられる予定になっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "蒲原は東海道五十三次15番目の宿場町である。旧宿場の場所には駅が置かれず、蒲原と由比の間の旧堰沢村の位置に蒲原駅が設けられた。",
+   "en": "Kambara is the 15th post town on the historic highway's Fifty-three Stations. The station is not on the old post town site; it stands at the location of a former village between Kambara and the neighboring town.",
+   "quotes": [
+    "もともと蒲原は東海道五十三次15番目の宿場町であり、現在の東海道本線にあたる官設鉄道線の開業当初は蒲原町に駅が設けられる予定になっていた。",
+    "しかし旧蒲原宿のあったところに設けると岩淵駅から近くなってしまい、また隣の由比町（現静岡市清水区）からも駅設置の請願があったため、結局蒲原と由比の間にある旧堰沢村の位置へ蒲原駅は設けられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "蒲原駅は静岡市清水区にあり、東海旅客鉄道（JR東海）東海道本線の駅である。2025年6月1日よりお客様サポートサービスを導入し、無人化された。",
+   "en": "Kambara Station is in Shimizu Ward, Shizuoka, and is a station on the Tōkaidō Main Line, operated by JR Central. Since June 1, 2025, the station has introduced a customer support service and is unmanned.",
+   "quotes": [
+    "蒲原駅（かんばらえき）は、静岡県静岡市清水区蒲原堰沢（かんばらせぎさわ）にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "2025年（令和7年）6月1日：お客様サポートサービスを導入し、無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蒲原駅",
+    110313414
+   ],
+   [
+    "静岡市",
+    112200314
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "静岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82",
+    "revision": 112200314,
+    "revision_time": "2026-12-18T11:28:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%99%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 静清地域（古代〜江戸時代）",
+     "歴史 / 静岡市（先代）（2003年清水市と合併前）",
+     "歴史 / 現在の静岡市（合併後）"
+    ],
+    "qid": "Q174691",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Post Town on the Old Highway and Its Station"
+   }
+  ]
+ },
+ "retranslated": 2
 }

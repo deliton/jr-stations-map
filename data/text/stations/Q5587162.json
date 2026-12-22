@@ -2,7 +2,7 @@
  "station_id": "Q5587162",
  "name_ja": "五泉駅",
  "town": "Q858364",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -282,7 +282,7 @@
   {
    "year": 2008,
    "ja": "ICカード「Suica」の利用が可能となる（新津方面のみ）。",
-   "en": "Suica IC card use becomes available (Niitsu direction only).",
+   "en": "Use of the IC card Suica becomes possible (only in the direction of the nearby city).",
    "quote": "2008年（平成20年）3月15日：新潟近郊区間の拡大により、ICカード「Suica」の利用が可能となる（新津方面のみ）。同時に自動改札機を導入。",
    "source": "S1"
   },
@@ -311,5 +311,101 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "五泉駅",
+  "kana": "ごせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "五泉の中心街と蒲原鉄道への乗換駅",
+   "en": "Transfer station to a private railway and the town center of Gosen",
+   "quotes": [
+    "駅周辺（特に駅北側）は五泉の中心街。",
+    "1999年（平成11年）に廃止された、蒲原鉄道への乗換駅でもあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "五泉は在郷町の性格を持つ地域である。駅の周りは五泉の中心街であり、1999年に廃止された蒲原鉄道への乗換駅でもあった。",
+   "en": "Gosen has the character of a rural market town. The area around the station is the town center of Gosen, and it was also a transfer station to a private railway that was closed in 1999.",
+   "quotes": [
+    "五泉は在郷町の性格を持つが、村松は近世には村松藩の城下町、近代には軍都として発展した。",
+    "駅周辺（特に駅北側）は五泉の中心街。",
+    "1999年（平成11年）に廃止された、蒲原鉄道への乗換駅でもあった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "五泉市にある磐越西線の駅である。普通列車のほか、定期快速列車、快速列車「SLばんえつ物語」が停車する。駅周辺（特に駅北側）は五泉の中心街である。",
+   "en": "Gosen City is a station on the Ban'etsu West Line. Local trains stop here, along with regular rapid trains and a steam-hauled rapid train. The area around the station (especially the north side) is the town center of Gosen.",
+   "quotes": [
+    "五泉駅（ごせんえき）は、新潟県五泉市駅前一丁目にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "普通列車のほか、定期快速列車(うち1本は当駅始発)、快速列車「SLばんえつ物語」が停車する。",
+    "駅周辺（特に駅北側）は五泉の中心街。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五泉駅",
+    110092718
+   ],
+   [
+    "五泉市",
+    112197909
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "五泉市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B8%82",
+    "revision": 112197909,
+    "revision_time": "2026-12-18T08:12:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%94%E6%B3%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q858364",
+    "chars": 387
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "SLばんえつ物語",
+     "en": "SL Banetsu Monogatari"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Gosen's Town Center and Transfer Station to Kambara Railway"
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "It is a station on the Ban'etsu West Line in Gosen City. In addition to local trains, regular rapid trains and the rapid train SL Banetsu Monogatari stop here. The area around the station, especially the north side of the station, is Gosen's town center."
+   }
+  ]
+ },
+ "retranslated": 2
 }

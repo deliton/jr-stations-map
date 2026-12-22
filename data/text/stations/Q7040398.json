@@ -91,5 +91,105 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西聖和駅",
+  "kana": "にしせいわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西聖和駅の周辺は農村地帯である。1957年に富良野線の気動車列車の運転が始まったことに伴い、新設された駅のひとつである。",
+   "en": "The area around Nishi-Seiwa Station is farmland. With the start of diesel railcar train services on the Furano Line in 1957, it was one of the newly built stations.",
+   "quotes": [
+    "農村地帯の真ん中にある駅。",
+    "1957年（昭和32年）から富良野線の気動車列車が運転開始されたことに伴い、新設された駅のひとつである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西聖和駅は北海道旭川市にある北海道旅客鉄道（JR北海道）富良野線の駅である。駅の周辺は農村地帯の真ん中にある。",
+   "en": "Nishi-Seiwa Station is a station on the Furano Line of JR Hokkaido in Asahikawa, Hokkaido. The station is in the middle of farmland.",
+   "quotes": [
+    "西聖和駅（にしせいわえき）は、北海道旭川市西神楽2線17号にある北海道旅客鉄道（JR北海道）富良野線の駅である。",
+    "農村地帯の真ん中にある駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "聖和",
+    "reading": null,
+    "term_en": "district behind the station name",
+    "ja": "駅名の由来となった地区の名前である。",
+    "en": "The name of the district that gave the station its name.",
+    "quotes": [
+     "地区名「聖和」より。その西方にあることから「西」を冠する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西聖和駅",
+    111157642
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富良野線の新設駅として誕生した歴史",
+     "quotes": [
+      "1957年（昭和32年）から富良野線の気動車列車が運転開始されたことに伴い、新設された駅のひとつである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "仮乗降場",
+     "text": "正規の駅になる前の、旅客の乗降だけを行う場所である。",
+     "quotes": [
+      "1957年（昭和32年）12月1日：富良野線に気動車を投入。併せて西聖和仮乗降場として千代ヶ岡駅 - 西神楽駅間に新設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4980794",
  "name_ja": "巻向駅",
  "town": "Q127026",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,5 +220,81 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "巻向駅",
+  "kana": "まきむくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りには纏向遺跡や箸墓古墳などがある。1955年に新設開業し、線内で唯一、昭和になってからの開業である。",
+   "en": "Nearby are an ancient ruins site, a famous burial mound and others. It opened as a new station in 1955, and it is the only station on the line that opened between 1926 and 1989.",
+   "quotes": [
+    "纏向遺跡 - 箸墓古墳等を含む。",
+    "1955年（昭和30年）8月1日：日本国有鉄道桜井線の柳本駅 - 三輪駅間に新設開業。旅客のみ取扱いの駅員無配置駅。線内で唯一、昭和になってからの開業である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "巻向駅",
+    111664582
+   ],
+   [
+    "桜井市",
+    112204025
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桜井市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E4%BA%95%E5%B8%82",
+    "revision": 112204025,
+    "revision_time": "2026-12-18T17:15:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%9C%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q127026",
+    "chars": 605
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "桜井線と纏向遺跡の周辺",
+     "quotes": [
+      "巻向駅（まきむくえき）は、奈良県桜井市大字辻にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "巻向駅は奈良県桜井市大字辻にあり、西日本旅客鉄道桜井線（万葉まほろば線）の駅である。駅の周りには山辺の道や纏向郵便局などがある。",
+     "quotes": [
+      "巻向駅（まきむくえき）は、奈良県桜井市大字辻にある、西日本旅客鉄道（JR西日本）桜井線（万葉まほろば線）の駅である。",
+      "山辺の道",
+      "日本郵便 纏向郵便局"
+     ]
+    }
+   }
+  ]
+ }
 }

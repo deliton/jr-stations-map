@@ -2,7 +2,7 @@
  "station_id": "Q1038106",
  "name_ja": "須磨駅",
  "town": "Q1155010",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -348,5 +348,118 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "須磨駅",
+  "kana": "すまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "歌枕として名高い須磨",
+   "en": "Suma, a Famed Poetic Place Name",
+   "quotes": [
+    "須磨は歌枕として名高く、区内にはさまざまな句碑・歌碑がある。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "須磨は明治時代から大正時代にかけて、華族や財界人の別荘地として開発が進んだ場所である。",
+   "en": "Suma developed as a villa area for nobles and business leaders from the Meiji to the Taishō era.",
+   "quotes": [
+    "明治時代～大正時代 - 華族、財界人の別荘地として開発が進む。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "須磨駅は兵庫県神戸市須磨区に所在する、西日本旅客鉄道（JR西日本）山陽本線の駅である。普通と電車線経由の快速列車停車駅である。",
+   "en": "Suma Station is a station on the San’yō Main Line operated by JR West, located in Suma Ward, Kobe, Hyōgo Prefecture. It is a stop for local trains and rapid trains running via the electric line.",
+   "quotes": [
+    "須磨駅（すまえき）は、兵庫県神戸市須磨区須磨浦通四丁目に所在する、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "普通と電車線経由の快速列車停車駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須磨駅",
+    112010795
+   ],
+   [
+    "須磨区",
+    112229738
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須磨区",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E7%A3%A8%E5%8C%BA",
+    "revision": 112229738,
+    "revision_time": "2026-12-20T16:57:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E7%A3%A8%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q1155010",
+    "chars": 1521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "飛松",
+     "text": "菅原道真が大宰府へ左遷される際に立ち寄った際、京で慕っていた松が飛んできたという伝説から名付けられた地名である。",
+     "quotes": [
+      "飛松",
+      "菅原道真が大宰府へ左遷されるとき、ここに立ち寄ったとき、京にいたとき慕っていた松が飛んできたという伝説から。または、下記の「板の宿」への返礼として大宰府から飛来したという説もある。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "板宿",
+     "text": "左遷途上の菅原道真一行が宿に困った際、近隣住民が板で臨時の宿を作って助けたという伝説により名付けられた地名である。",
+     "quotes": [
+      "板宿",
+      "左遷途上の菅原道真一行が当地で宿に困り、近隣住民が有り合わせの板で臨時の宿を作って助けたという伝説による。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "月見山",
+     "text": "在原行平が稲葉山の高台から月見をした伝承から名付けられた地名である。",
+     "quotes": [
+      "月見山",
+      "須磨に滞在した在原行平が稲葉山の高台から月見をした伝承から。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

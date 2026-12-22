@@ -2,7 +2,7 @@
  "station_id": "Q1188523",
  "name_ja": "新庄駅",
  "town": "Q840603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -335,7 +335,7 @@
   {
    "year": 1947,
    "ja": "昭和天皇の戦後巡幸で、お召し列車が新庄駅に到着する。",
-   "en": "The imperial train arrives at Shinjō Station during Emperor Shōwa's postwar tour.",
+   "en": "During the postwar tour of the Showa Emperor, the imperial train arrives at Shinjō Station.",
    "quote": "1947年（昭和22年）8月16日：昭和天皇の戦後巡幸があり、お召し列車が狩川駅発 - 新庄駅着、新庄駅発 - 山形駅着で運転。昭和天皇が下車時に、同月発生した水害復旧に当たった職員に励ましの言葉をかけた。",
    "source": "S1"
   },
@@ -411,5 +411,87 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新庄駅",
+  "kana": "しんじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "新庄市は、新庄藩が作られ沼田城周辺が城下町として開発されたことで、最上地方の中心として発達を始めた。明治時代に奥羽本線が開通し、大正時代に陸羽西線と陸羽東線が開通すると、「鉄道の町」として隆盛を極めた。",
+   "en": "Shinjō begins to develop as the center of the Mogami region when the Shinjō domain is established and the area around Numata Castle is developed as a castle town. When the Ōu Main Line opens in the years 1868 to 1912, and the Rikuu West Line and Rikuu East Line open in the years 1912 to 1926, it reaches the height of prosperity as a \"railway town\".",
+   "quotes": [
+    "新庄市が最上地方の中心として発達を始めるのは、新庄藩が作られ羽州街道沿いにあった沼田城周辺が城下町として開発されてからである。",
+    "明治時代に奥羽本線が開通し大正時代に陸羽西線、陸羽東線が開通すると「鉄道の町」として隆盛を極め物資の集積地、養蚕の町、大日本帝国陸軍軍馬も生産する馬産地、豊富な森林資源を活用した木材加工業・家具工業の町としても知られるようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新庄駅は山形県新庄市にあるJR東日本の駅である。西口にはロータリーが設けられ、カラクリ時計が設置されている。",
+   "en": "Shinjō Station is a JR East station in Shinjō, Yamagata Prefecture. The west exit has a rotary, and a mechanical clock is installed there.",
+   "quotes": [
+    "新庄駅（しんじょうえき）は、山形県新庄市多門町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "西口が中心部に出る玄関口である。",
+    "西口にはロータリーが設けられ、カラクリ時計が設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）12月4日：山形新幹線山形 - 新庄間の運行を開始・開業。現在の駅舎も完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新庄駅",
+    112135282
+   ],
+   [
+    "新庄市",
+    112196989
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新庄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BA%84%E5%B8%82",
+    "revision": 112196989,
+    "revision_time": "2026-12-18T07:02:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%BA%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷",
+     "歴史 / 主な事件"
+    ],
+    "qid": "Q840603",
+    "chars": 1598
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の町として栄えた新庄",
+     "quotes": [
+      "明治時代に奥羽本線が開通し大正時代に陸羽西線、陸羽東線が開通すると「鉄道の町」として隆盛を極め物資の集積地、養蚕の町、大日本帝国陸軍軍馬も生産する馬産地、豊富な森林資源を活用した木材加工業・家具工業の町としても知られるようになった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

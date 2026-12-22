@@ -2,7 +2,7 @@
  "town_id": "Q1205722",
  "name_ja": "金ケ崎町",
  "name_en": "Kanegasaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -108,7 +108,9 @@
    "quotes": [
     "古代には大和朝廷の蝦夷征伐や前九年の役、後三年の役などの戦場となり、中世には胆沢郡主である柏山氏が大林城に居城して胆沢地方一帯を治め、近世には伊達藩北限の町として南部藩と国境を接していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "古代の戦場",
+   "title_en": "Ancient battlefield"
   },
   {
    "ja": "中世には胆沢郡主である柏山氏が大林城に居城して胆沢地方一帯を治めた。",
@@ -116,7 +118,9 @@
    "quotes": [
     "古代には大和朝廷の蝦夷征伐や前九年の役、後三年の役などの戦場となり、中世には胆沢郡主である柏山氏が大林城に居城して胆沢地方一帯を治め、近世には伊達藩北限の町として南部藩と国境を接していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "近世には伊達藩北限の町として南部藩と国境を接していた。",
@@ -124,9 +128,19 @@
    "quotes": [
     "古代には大和朝廷の蝦夷征伐や前九年の役、後三年の役などの戦場となり、中世には胆沢郡主である柏山氏が大林城に居城して胆沢地方一帯を治め、近世には伊達藩北限の町として南部藩と国境を接していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "近世の国境の町",
+   "title_en": "Early modern border town"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "中世の胆沢地方支配"
+  }
+ ]
 }

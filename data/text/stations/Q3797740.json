@@ -2,7 +2,7 @@
  "station_id": "Q3797740",
  "name_ja": "広丘駅",
  "town": "Q857272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,7 +165,7 @@
  ],
  "about": {
   "ja": "広丘駅は、長野県塩尻市にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。駅周辺は住宅地であり、西側（西口）に商店街が形成され、東側（東口）は国道19号に面している。",
-  "en": "Hirooka Station is a station on the Shinonoi Line operated by JR East in Shiojiri, Nagano Prefecture. The area around the station is residential. A shopping street has formed on the west side (west exit), and the east side (east exit) faces Kokudō 19.",
+  "en": "Hirooka Station is a station on the Shinonoi Line of JR East in Shiojiri, Nagano Prefecture. The area around the station is residential, with a shopping street forming on the west side (West Exit), and the east side (East Exit) faces National Route 19.",
   "quotes": [
    "広丘駅（ひろおかえき）は、長野県塩尻市大字広丘野村にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。",
    "住宅地である。",
@@ -218,7 +218,7 @@
   {
    "year": 2007,
    "ja": "東西自由通路および東口（国道口）の供用が始まる",
-   "en": "The east-west pedestrian passage and the east exit (Kokudō side) open to public use.",
+   "en": "The east-west free passage and the East Exit (National Route side) begin service.",
    "quote": "12月22日：東西自由通路および東口（国道口）の供用を開始。",
    "source": "S1"
   },
@@ -281,5 +281,110 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "広丘駅",
+  "kana": "ひろおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "広丘駅の周りは住宅地である。駅の西側には従来からの商店街が形成されている。",
+   "en": "The area around Hirooka Station is residential. On the west side of the station, a traditional shopping street has formed.",
+   "quotes": [
+    "住宅地である。駅の西側（西口）に従来からの商店街が形成され、駅の東側（東口）は国道19号に面している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "広丘駅は長野県塩尻市にあるJR東日本篠ノ井線の駅である。駅の東側は国道19号に面している。",
+   "en": "Hirooka Station is a station on the JR East Shinonoi Line in Shiojiri, Nagano Prefecture. The east side of the station faces National Route 19.",
+   "quotes": [
+    "広丘駅（ひろおかえき）は、長野県塩尻市大字広丘野村にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。",
+    "住宅地である。駅の西側（西口）に従来からの商店街が形成され、駅の東側（東口）は国道19号に面している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東京近郊区間",
+    "reading": null,
+    "term_en": "Tokyo suburban zone",
+    "ja": "東京近郊区間とは、広丘駅が2014年に編入された区間である。",
+    "en": "The Tokyo suburban zone is the section into which Hirooka Station was incorporated in 2014.",
+    "quotes": [
+     "2014年（平成26年）4月1日：東京近郊区間に編入される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "11月：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "広丘駅",
+    111226410
+   ],
+   [
+    "塩尻市",
+    112198474
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塩尻市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B0%BB%E5%B8%82",
+    "revision": 112198474,
+    "revision_time": "2026-12-18T08:51:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%A9%E5%B0%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q857272",
+    "chars": 598
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の要衝となった塩尻市の交通史",
+     "quotes": [
+      "明治時代、塩尻宿から約2km西方の大門地区に塩尻駅が建設されて以降、塩尻駅を中心として中央東線・中央西線・篠ノ井線が集約する分岐点となり、国道19号・国道20号、国道153号などの主要道路も通る交通の要衝となっている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、駅の業務を外部に委託した駅のことである。",
+     "quotes": [
+      "1979年（昭和54年）7月16日：業務委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

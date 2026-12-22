@@ -2,7 +2,7 @@
  "station_id": "Q7862650",
  "name_ja": "峠駅",
  "town": "Q734378",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -206,5 +206,82 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "峠駅",
+  "kana": "とうげえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "峠駅の周りは、1942年に滑川鉱山が開発された山中である。鉄鉱石は索道で峠駅に運び込まれ、滑川鉱山は1970年に閉山となり、峠駅の貨物取り扱いは1972年に廃止となった。",
+   "en": "The area around Tōge Station is mountainous, and in 1942 an iron mine was developed there. Iron ore was carried to Tōge Station by cableway. The iron mine closed in 1970, and freight handling at Tōge Station was discontinued in 1972.",
+   "quotes": [
+    "1942年（昭和17年）に、当駅の南方約8キロメートルの山中に滑川鉱山という鉄鉱山が開発された。",
+    "その後、鉄鉱石が索道を通して峠駅に運び込まれ、専用線から貨物列車で東新潟港駅へ運ばれ、八幡製鉄所に向かっていた。",
+    "同鉱山は1970年（昭和45年）に閉山となり、また峠駅の貨物取り扱いも1972年（昭和47年）に廃止となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "峠駅は米沢市にある無人駅である。山形新幹線は通過し、普通列車が上下各6本停車する。",
+   "en": "Tōge Station is an unstaffed station in Yonezawa. The Yamagata Shinkansen passes through, and local trains stop six times in each direction.",
+   "quotes": [
+    "山中にある無人駅で、秘境駅として扱われることもある。",
+    "山形新幹線は通過し、普通列車上下各6本が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "峠駅",
+    110301046
+   ],
+   [
+    "米沢市",
+    112196977
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E6%B2%A2%E5%B8%82",
+    "revision": 112196977,
+    "revision_time": "2026-12-18T07:00:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q734378",
+    "chars": 1177
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄鉱石の輸送を担った山中の駅",
+     "quotes": [
+      "その後、鉄鉱石が索道を通して峠駅に運び込まれ、専用線から貨物列車で東新潟港駅へ運ばれ、八幡製鉄所に向かっていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357318",
  "name_ja": "錦江駅",
  "town": "Q407947",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "錦江駅",
+  "kana": "きんこうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "加治木団地の最寄り駅として建設された駅",
+   "en": "Station built as the nearest station to a housing estate",
+   "quotes": [
+    "鹿児島県住宅供給公社が開発していた加治木団地の最寄り駅として建設され、同公社が建設費全額を負担した請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は鹿児島県住宅供給公社が開発した鹿児島市郊外の団地である。",
+   "en": "The area around the station is a suburban housing estate of Kagoshima developed by a Kagoshima Prefectural housing supply corporation.",
+   "quotes": [
+    "付近は鹿児島県住宅供給公社が開発した鹿児島市郊外の団地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は鹿児島県姶良市加治木町新生町にあり、九州旅客鉄道日豊本線の駅である。2015年3月14日から終日無人駅となっている。",
+   "en": "The station is in Kajiki chō Shinsei Town, Aira City, Kagoshima Prefecture. It is a station on JR Kyushu's Nippō Main Line. Since March 14, 2015, it has been unmanned all day.",
+   "quotes": [
+    "錦江駅（きんこうえき）は、鹿児島県姶良市加治木町新生町にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2015年（平成27年）3月14日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "錦江駅",
+    110416627
+   ],
+   [
+    "姶良市",
+    112228577
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姶良市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%B6%E8%89%AF%E5%B8%82",
+    "revision": 112228577,
+    "revision_time": "2026-12-20T14:44:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%B6%E8%89%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 律令制度の確立と崩壊",
+     "歴史 / 豪族の割拠",
+     "歴史 / 南北朝の争乱と豪族の勢力争い",
+     "歴史 / 島津氏の支配の確立"
+    ],
+    "qid": "Q407947",
+    "chars": 6090
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "請願駅",
+     "text": "請願駅は、鹿児島県住宅供給公社が建設費全額を負担した駅である。",
+     "quotes": [
+      "同公社が建設費全額を負担した請願駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

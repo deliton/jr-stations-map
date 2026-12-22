@@ -2,7 +2,7 @@
  "station_id": "Q11375901",
  "name_ja": "人丸駅",
  "town": "Q390812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "人丸駅",
+  "kana": "ひとまるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "人丸駅の周りは、旧油谷町の中心部にあたる場所である。駅は1930年に鉄道省美禰線の延伸時に開設された。",
+   "en": "The area around Hitomaru Station is the center of the former town of Yuya. The station opened in 1930 when a Ministry of Railways line was extended.",
+   "quotes": [
+    "旧油谷町（2005年に長門市と合併）の中心部にあたる。",
+    "1930年（昭和5年）12月7日：鉄道省美禰線（現・山陰本線）長門古市駅 - 阿川駅間延伸時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "人丸駅は西日本旅客鉄道（JR西日本）山陰本線の駅であり、現在は普通列車のみ停車する。2014年12月31日に完全無人駅化された。所在地は山口県長門市である。",
+   "en": "Hitomaru Station is a station on JR West's San'in Main Line, and now only local trains stop there. It was made fully unmanned on December 31, 2014. It is in Nagato, Yamaguchi Prefecture.",
+   "quotes": [
+    "人丸駅（ひとまるえき）は、山口県長門市油谷新別名字上江にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "現在は普通列車のみ停車するが、土・休日ダイヤに限り2007年から運行の『快速・みすゞ色彩』（ - 2012年）、2017年から運行の『○○のはなし』の各臨時列車の停車駅となっている。",
+    "2014年（平成26年）12月31日：簡易委託解除、完全無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "人丸駅",
+    111084923
+   ],
+   [
+    "長門市",
+    112225307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%96%80%E5%B8%82",
+    "revision": 112225307,
+    "revision_time": "2026-12-20T10:05:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q390812",
+    "chars": 349
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開設と所在地の変遷",
+     "quotes": [
+      "1930年（昭和5年）12月7日：鉄道省美禰線（現・山陰本線）長門古市駅 - 阿川駅間延伸時に開設。客貨取扱開始。",
+      "1954年（昭和29年）5月1日：油谷町成立に伴い、所在地表示が山口県大津郡油谷町新別名字上江となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅とは、駅の業務を外部に委託して行う駅のことである。",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q801241",
  "name_ja": "根岸駅",
  "town": "Q11528091",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,6 +201,112 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Negishi Station is a station in Isogo Ward, Yokohama, Kanagawa Prefecture. The JR Negishi Line and a freight line operated by another railway company run through it."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "根岸駅",
+  "kana": "ねぎしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "根岸駅は横浜市磯子区東町にあり、JR東日本・JR貨物・神奈川臨海鉄道の駅である。JR根岸線と神奈川臨海鉄道の本牧線が乗り入れている。2025年4月11日からスマートホームドアの使用を開始している。",
+   "en": "Negishi Station is in Isogo Ward, Yokohama. It is a station of JR East, JR Freight and a freight railway company. The JR Negishi Line and a freight line operated by another railway company run through it. The station is using smart platform doors from April 11, 2025.",
+   "quotes": [
+    "根岸駅（ねぎしえき）は、神奈川県横浜市磯子区東町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・神奈川臨海鉄道の駅である。",
+    "JRの根岸線と、神奈川臨海鉄道の貨物線である本牧線が乗り入れている。根岸線の駅番号はJK 07。",
+    "2025年（令和7年）4月11日：スマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定都区市内制度",
+    "reading": null,
+    "term_en": "special metropolitan fare system",
+    "ja": "特定都区市内制度とは、切符の発着に関して適用される制度であり、根岸駅発着の切符にはこの制度が適用されない場合がある。",
+    "en": "The special metropolitan fare system is a system that applies to the issuing and use of tickets, and it may not apply to tickets issued from or to Negishi Station.",
+    "quotes": [
+     "当駅発着の切符には「（岸）根岸」と印字される（特定都区市内制度適用となるものを除く）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "タキ38000",
+    "reading": null,
+    "term_en": "Taki 38000 tank wagon",
+    "ja": "タキ38000は、2011年に根岸駅を発地として迂回燃料輸送を実施した際に使われた車両である。",
+    "en": "The Taki 38000 is a tank wagon used in 2011 when a detour fuel transport was run with Negishi Station as the departure point.",
+    "quotes": [
+     "2011年（平成23年）3月18日：東日本大震災被災に伴い不通となった東北本線・常磐線の代替として、タキ38000により当駅を発地として往路基準で4月19日までの32日間、新潟・青森経由、盛岡貨物ターミナルへの迂回燃料輸送を実施。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "根岸駅 (神奈川県)",
+    111891442
+   ],
+   [
+    "東町 (横浜市)",
+    111757743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東町 (横浜市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%94%BA_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29",
+    "revision": 111757743,
+    "revision_time": "2026-11-13T21:34:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E7%94%BA+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11528091",
+    "chars": 398
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "根岸駅周辺の歴史",
+     "quotes": [
+      "駅名の由来となった根岸は、東町の旧地名である中根岸町からのものである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "根岸駅の周辺は、1933年に磯子区西根岸町が分割された後、1940年に中根岸町が新設された地域である。1964年に国鉄根岸線が開業し、町内に根岸駅が開設される。",
+     "quotes": [
+      "1940年（昭和15年）4月1日 - 芝生町を廃止し、中根岸町と鳳町を新設した。現在の東町は、中根岸町の東半にあたる。",
+      "1964年（昭和39年）5月19日 - 国鉄根岸線が開業し（桜木町駅から磯子駅まで）、町内に根岸駅が開設される。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

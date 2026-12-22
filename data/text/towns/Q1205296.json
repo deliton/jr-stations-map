@@ -2,7 +2,7 @@
  "town_id": "Q1205296",
  "name_ja": "亘理町",
  "name_en": "Watari",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,7 +90,9 @@
    "quotes": [
     "養老2年（718年） - 『続日本紀』に曰理郡の名が登場。これが文献上での亘理の初見である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "続日本紀に記された亘理の初見",
+   "title_en": "First record of Watari in the Shoku Nihongi"
   },
   {
    "ja": "1603年に伊達成実が亘理城主となった。",
@@ -98,7 +100,9 @@
    "quotes": [
     "慶長7年12月30日（1603年2月10日） - 伊達政宗の一門・伊達成実が亘理城主となる（亘理伊達氏）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "伊達成実と亘理城主",
+   "title_en": "Date Shigezane and the lord of Watari Castle"
   },
   {
    "ja": "2011年の東北地方太平洋沖地震では、大津波により町の面積の47%が浸水した。",
@@ -106,9 +110,19 @@
    "quotes": [
     "2011年（平成23年）3月11日 - 東北地方太平洋沖地震が発生。亘理町では震度6弱を記録し、役場庁舎が使用不可能となる。さらに大津波により町の面積の47%が浸水し、荒浜・大畑浜・吉田浜・長瀞浜など沿岸の地区が壊滅的被害を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東日本大震災による町の浸水"
+  }
+ ]
 }

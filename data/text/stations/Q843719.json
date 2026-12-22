@@ -2,7 +2,7 @@
  "station_id": "Q843719",
  "name_ja": "久喜駅",
  "town": "Q47535",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,5 +300,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久喜駅",
+  "kana": "くきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "久喜は戦国時代に二代目古河公方足利政氏が隠居した地であり、江戸時代には久喜藩の陣屋が置かれた。日光街道への道筋や常陸・下総方面への道が通じていたことから産業が発達し、職人や商人の街として物資流通が盛んに行われた。",
+   "en": null,
+   "quotes": [
+    "戦国時代には、二代目古河公方足利政氏が、1518年（永正15年）に現在の本町六丁目にある館に隠居し、1519年（永正16年）この館を寺院に変え甘棠院とした。",
+    "江戸時代には三河譜代米津政武がこの地に陣屋を設け久喜藩が立藩された。",
+    "日光街道への道筋や、常陸・下総方面への道が通じていたことから産業が発達し、職人や商人の街として、物資流通が盛んに行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅は埼玉県久喜市にあり、東日本旅客鉄道（JR東日本）と東武鉄道の駅である。東武伊勢崎線、東京メトロ半蔵門線・東急田園都市線直通列車が当駅まで運転される。",
+   "en": "The station is in Kuki, Saitama Prefecture, and is a station of JR East and Tobu Railway. Tobu Isesaki Line trains, along with through trains from a Tokyo Metro line and a Tokyu line, run to this station.",
+   "quotes": [
+    "久喜駅（くきえき）は、埼玉県久喜市久喜中央二丁目にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅である。",
+    "2006年（平成18年）3月18日：東武伊勢崎線、東京地下鉄（東京メトロ）半蔵門線・東急田園都市線直通列車が当駅まで運転開始。特急「りょうもう」の一部列車が停車開始。また、日中は当駅で系統分割し、浅草駅から来る一般列車は区間準急となり当駅までの運行となった。館林駅方面の一般列車も当駅始発・終点で設定された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久喜駅",
+    111902815
+   ],
+   [
+    "久喜市",
+    111845330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久喜市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%96%9C%E5%B8%82",
+    "revision": 111845330,
+    "revision_time": "2026-11-21T03:45:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E5%96%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 平成の大合併における動向"
+    ],
+    "qid": "Q47535",
+    "chars": 4901
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の駅開業と東武鉄道の接続による交通の要衝",
+     "quotes": [
+      "1885年（明治18年）7月16日：日本鉄道（現在の東北本線）の駅として開業。",
+      "1899年（明治32年）8月27日：北千住駅 - 当駅間に東武鉄道が開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "提灯祭り",
+     "text": "提灯祭りは、久喜で1783年に始まった祭りである。",
+     "quotes": [
+      "天明3年（1783年） - 提燈祭りが始まる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Kuki was the place where the second-generation Koga kubō retired during the Sengoku period, and in the Edo period a local administrative office of Kuki Domain was set up here. Because it lay along the main road to Nikkō and on routes toward the eastern provinces, industry developed, and as a town of craftsmen and merchants, the distribution of goods flourished."
+   }
+  ]
+ }
 }

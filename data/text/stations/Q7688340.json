@@ -2,7 +2,7 @@
  "station_id": "Q7688340",
  "name_ja": "竜田駅",
  "town": "Q1354867",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,5 +321,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "竜田駅",
+  "kana": "たつたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "竜田駅の周辺は、明治中期に木戸駅、竜田駅が開設されたことで、石炭、粘土などの農林鉱産物の輸送で発展した地域である。その後、戦争、農村恐慌などに襲われる。",
+   "en": "The area around Tatsuta Station developed in the 1890s, when Kido Station and Tatsuta Station opened, as a transport hub for coal, clay and other agricultural, forestry and mineral products. Afterwards, it is hit by war, rural depression and others.",
+   "quotes": [
+    "明治中期に木戸駅、竜田駅の開設により、石炭、粘土の採掘、富岡営林署の官行事業、民間の木炭生産、木戸川発電所の運転など農林鉱産物の輸送で発展するが、戦争、農村恐慌などに襲われる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "竜田駅は福島県双葉郡楢葉町にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。橋上駅舎が供用されている。",
+   "en": "Tatsuta Station is in Naraha, Fukushima Prefecture, and is a station on the Jōban Line of JR East. Its elevated station building is in service.",
+   "quotes": [
+    "竜田駅（たつたえき）は、福島県双葉郡楢葉町大字井出字木屋（きや）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "12月1日：橋上駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "警戒区域",
+    "reading": null,
+    "term_en": "restricted area",
+    "ja": "町の大部分が半径20km以内の警戒区域に指定され、区域内の立ち入りが出来なくなる区域である。",
+    "en": "Most of the town was designated a restricted area within a 20 km radius, an area where entry is no longer possible.",
+    "quotes": [
+     "地震に伴う津波による福島第一原子力発電所事故の影響で町の大部分が半径20km以内の警戒区域に指定され、区域内の立ち入りが出来なくなる"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "12月1日：橋上駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竜田駅",
+    108687494
+   ],
+   [
+    "楢葉町",
+    112197491
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "楢葉町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A5%A2%E8%91%89%E7%94%BA",
+    "revision": 112197491,
+    "revision_time": "2026-12-18T07:44:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A5%A2%E8%91%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1354867",
+    "chars": 999
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "竜田駅と楢葉町の歴史",
+     "quotes": [
+      "竜田駅（たつたえき）は、福島県双葉郡楢葉町大字井出字木屋（きや）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

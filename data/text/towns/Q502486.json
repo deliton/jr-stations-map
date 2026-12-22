@@ -2,7 +2,7 @@
  "town_id": "Q502486",
  "name_ja": "茂原市",
  "name_en": "Mobara",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -85,15 +85,19 @@
     "1990年（平成2年）12月11日 - 茂原市高師地区、萩原町地区、上林地区、長尾地区で竜巻が発生（茂原竜巻）。",
     "58世帯が全壊、148世帯が半壊する甚大な被害が出る。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2019年10月25日に豪雨により市内の豊田川、一宮川、阿久川が氾濫した。",
-   "en": "On October 25, 2019, heavy rain caused the Toyoda River and other rivers within the city to overflow.",
+   "en": "On October 25, 2019, heavy rain caused the Toyoda, Ichinomiya and Aku Rivers to overflow within the city.",
    "quotes": [
     "2019年（令和元年）10月25日 - 千葉県内を襲った豪雨により市内を流れる豊田川、一宮川、阿久川が氾濫。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2019年の豪雨による氾濫",
+   "title_en": "Flood Damage in 2019"
   },
   {
    "ja": "1953年6月に汚染された水道水による集団食中毒事件が発生した。",
@@ -101,7 +105,9 @@
    "quotes": [
     "1953年（昭和28年）6月 - 汚染された水道水による集団食中毒事件が発生、茂原下痢症と命名される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1953年の集団食中毒事件",
+   "title_en": "Mass Food Poisoning Incident in 1953"
   },
   {
    "ja": "平安時代の宝亀5年（774年）に藤原黒麻呂によって拓かれた藻原荘が、茂原の地名の由来とされている。",
@@ -109,9 +115,31 @@
    "quotes": [
     "茂原の地名は、平安時代の宝亀5年（774年）に市内西部（現在の藻原寺近辺と推定）に赴任した藤原黒麻呂（貴族）によって拓かれた荘園（藻原荘）に由来しているとされている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "茂原の地名の由来",
+   "title_en": "Origin of the Name Mobara"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Mobara Town in Chōsei District, Tōgō Village and others merge to form Mobara City."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Mobara City merges with Honō Town and is newly established."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "茂原市の竜巻被害"
+  }
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5360085",
  "name_ja": "九州工大前駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "九州工大前駅",
+  "kana": "きゅうしゅうこうだいまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "新中原駅から九州工大前駅への改称",
+   "en": "Renaming from Shin Nakabaru Station to Kyūshūkōdaimae Station",
+   "quotes": [
+    "1970年（昭和45年）7月1日：新中原駅（しんなかばるえき）として日本国有鉄道が開設。",
+    "1990年（平成2年）11月1日：九州工大前駅（きゅうしゅうこうだいまええき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "福岡県北九州市戸畑区にある九州旅客鉄道鹿児島本線の駅である。2023年10月1日から九州旅客鉄道本体による直営駅となっている。",
+   "en": "Located in Tobata Ward, Kitakyūshū, Fukuoka Prefecture, this is a station on the Kagoshima Main Line operated by JR Kyushu. Since October 1, 2023, it has been a station directly operated by JR Kyushu itself.",
+   "quotes": [
+    "九州工大前駅（きゅうしゅうこうだいまええき）は、福岡県北九州市戸畑区中原西一丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "2023年（令和5年）10月1日：駅体制の見直しに伴い、これまでJR九州サービスサポートによる駅業務受託となっていた業務委託駅から、九州旅客鉄道本体による直営駅へと変更される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "九州工大前駅",
+    111716352
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "九州工大前駅の周辺は、1963年に北九州市が発足する以前から交通の要衝であり、重化学工業で栄えた都市の一部である。",
+     "quotes": [
+      "北九州市は昔から交通の要衝であり、重化学工業で栄えた都市でもある。"
+     ]
+    }
+   }
+  ]
+ }
 }

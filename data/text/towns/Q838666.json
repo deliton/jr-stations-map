@@ -2,7 +2,7 @@
  "town_id": "Q838666",
  "name_ja": "四国中央市",
  "name_en": "Shikokuchūō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -67,7 +67,7 @@
   {
    "year": 2004,
    "ja": "川之江市・伊予三島市・土居町・新宮村が新設合併して四国中央市が発足する。",
-   "en": null,
+   "en": "Two cities, a town and Shingū Village merge to form Shikokuchūō City.",
    "quote": "2004年（平成16年）4月1日、川之江市・伊予三島市・土居町・新宮村が新設合併して四国中央市が生まれた。",
    "source": "S2"
   }
@@ -79,7 +79,9 @@
    "quotes": [
     "市域で発見された遺跡から、この地方に人が住みはじめたのは1万2000年以上前と考えられる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "古墳時代中期に木梨軽皇子の墓といわれる東宮山古墳が作られた。",
@@ -87,7 +89,9 @@
    "quotes": [
     "古墳時代中期には木梨軽皇子の墓といわれている東宮山古墳が作られている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "7世紀前半に四国最大級の石室を持つ宇摩向山古墳が作られた。",
@@ -95,15 +99,19 @@
    "quotes": [
     "7世紀前半には四国最大級の石室を持つ宇摩向山古墳が作られた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "一説では1751年から1764年の宝暦年間に宇摩地方の製紙業の基礎が築かれた。",
-   "en": "According to one account, in the years 1751 to 1764 the foundations of the paper-making industry in the Uma area were laid.",
+   "en": "According to one theory, the foundations of the paper industry in this region were laid between 1751 and 1764.",
    "quotes": [
     "一説によると宝暦年間（1751年 - 1764年）に宇摩地方の製紙業の基礎が築かれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "宇摩地方の製紙業の基礎",
+   "title_en": "Foundations of the paper industry in this region"
   }
  ],
  "dropped": [
@@ -113,5 +121,24 @@
    "item": "Kawanoe City, Iyo-Mishima City, a town and Shingū Village undergo a new merger to form Shikokuchūō City."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "人の定住の始まり"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東宮山古墳の築造"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "宇摩向山古墳の築造"
+  }
+ ],
+ "retranslated": 2
 }

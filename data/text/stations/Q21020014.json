@@ -2,7 +2,7 @@
  "station_id": "Q21020014",
  "name_ja": "小田栄駅",
  "town": "Q110698531",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,90 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小田栄駅",
+  "kana": "おださかええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小田栄地区は、商業施設やマンションの建設などにより人口が飛躍的に増加している地区である。JR東日本は自治体と連携して交通利便性向上とまちづくり推進を目指し、小田栄駅は「戦略的新駅」第1号として検討されていた。",
+   "en": "The Odasakae district has seen a dramatic rise in population due to the construction of commercial facilities and condominiums. JR East worked with local governments to improve transport convenience and promote community development, and Odasakae Station was considered as the first of its strategic new stations.",
+   "quotes": [
+    "商業施設やマンションの建設などにより飛躍的に人口が増加している小田栄地区の交通利便性向上とまちづくり推進を念頭に、JR東日本が自治体と連携して鉄道の利便性向上・利用拡大を目指す「戦略的新駅」第1号として検討されていた駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小田栄駅は、神奈川県川崎市川崎区にある、JR東日本南武線（南武支線）の駅である。駅番号はJN 53である。2020年3月14日に本設化され、当駅発着運賃が設定された。",
+   "en": "Odasakae Station is a station on the Nambu Line branch line of JR East in Kawasaki Ward, Kawasaki, Kanagawa Prefecture. Its station number is JN 53. It was made a permanent station on March 14, 2020, and fares to and from this station were set.",
+   "quotes": [
+    "小田栄駅（おださかええき）は、神奈川県川崎市川崎区小田栄一丁目にある、東日本旅客鉄道（JR東日本）南武線（南武支線）の駅である。駅番号はJN 53。",
+    "2020年（令和2年）3月14日：本設化。運賃計算特例を廃止し、当駅発着運賃を設定。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "南武支線",
+    "reading": null,
+    "term_en": "Nambu Line branch line",
+    "ja": "南武支線は、南武線の支線である。",
+    "en": "This branch line is a branch of the Nambu Line.",
+    "quotes": [
+     "東日本旅客鉄道（JR東日本）南武線（南武支線）の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小田栄駅",
+    109820179
+   ],
+   [
+    "小田栄 (川崎市)",
+    109941351
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小田栄 (川崎市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%94%B0%E6%A0%84_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29",
+    "revision": 109941351,
+    "revision_time": "2026-06-15T07:10:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E7%94%B0%E6%A0%84+%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q110698531",
+    "chars": 245
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戦略的新駅として誕生した駅",
+     "quotes": [
+      "「戦略的新駅」第1号として検討されていた駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

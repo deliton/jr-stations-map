@@ -2,7 +2,7 @@
  "station_id": "Q6079748",
  "name_ja": "伊勢市駅",
  "town": "Q328067",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -408,5 +408,121 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊勢市駅",
+  "kana": "いせしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは伊勢神宮の鳥居前町として古代から発展した地域である。江戸時代には伊勢神宮の管理を目的とする山田奉行所が置かれた。",
+   "en": "The area around the station developed from ancient times as an approach town for a famous shrine. During the Edo period, a magistrate's office set up to manage the shrine was established.",
+   "quotes": [
+    "伊勢神宮の鳥居前町として古代から発展し、江戸時代には江戸幕府が伊勢神宮の管理を目的とする山田奉行所を設置した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊勢市駅は三重県伊勢市にあり、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）の駅である。JR東海の参宮線と近鉄の山田線の2路線が乗り入れ、接続駅となっている。",
+   "en": "Iseshi Station is in Ise, Mie Prefecture. It is a station of JR Central and Kintetsu Railway. The Sangū Line of JR Central and the Yamada Line of Kintetsu run through the station, making it a junction station.",
+   "quotes": [
+    "伊勢市駅（いせしえき）は、三重県伊勢市吹上一丁目にある、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）の駅である。",
+    "JR東海の参宮線と、近鉄の山田線の2路線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "おかげバス",
+    "reading": null,
+    "term_en": "Community bus nickname",
+    "ja": "おかげバスは伊勢市コミュニティバスの愛称である。",
+    "en": "A nickname for the Ise city community bus service.",
+    "quotes": [
+     "三重交通バス路線の廃止などにより、伊勢市コミュニティバス（おかげバス）のバス路線も運行されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2013,
+   "quote": "7月19日：近鉄駅舎（鉄骨造2階建、木造風の意匠）・駅前広場の完成除幕式を挙行。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊勢市駅",
+    112154086
+   ],
+   [
+    "伊勢市",
+    112203383
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊勢市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B8%82",
+    "revision": 112203383,
+    "revision_time": "2026-12-18T15:57:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E5%8B%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 主な出来事",
+     "ゆかりの著名人 / 歴史上の人物"
+    ],
+    "qid": "Q328067",
+    "chars": 1767
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊勢参りの玄関口としての歴史",
+     "quotes": [
+      "古くから利用されてきた伊勢参りの玄関口であり、宇治山田駅とともに伊勢神宮外宮の最寄駅である（伊勢神宮内宮へは近鉄鳥羽線の五十鈴川駅が最寄駅）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR東海",
+     "text": "JR東海は東海旅客鉄道を指す略称である。",
+     "quotes": [
+      "伊勢市駅（いせしえき）は、三重県伊勢市吹上一丁目にある、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "近鉄",
+     "text": "近鉄は近畿日本鉄道を指す略称である。",
+     "quotes": [
+      "伊勢市駅（いせしえき）は、三重県伊勢市吹上一丁目にある、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

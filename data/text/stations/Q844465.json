@@ -2,7 +2,7 @@
  "station_id": "Q844465",
  "name_ja": "新杉田駅",
  "town": "Q28692895",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,6 +289,99 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Shin-Sugita Station is a station in Isogo Ward, Yokohama, Kanagawa Prefecture, served by JR East and the Yokohama Seaside Line."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "新杉田駅",
+  "kana": "しんすぎたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "新杉田駅の周辺は、根岸湾の埋立によってできた土地である。埋立以前は海水浴場があり、海苔の養殖がおこなわれていた。",
+   "en": "Shin-Sugita Station's surroundings are land created by reclaiming a bay. Before the reclamation, there was a beach for swimming, and nori seaweed was farmed.",
+   "quotes": [
+    "昭和30年代に根岸湾の埋立によってできた土地であり、1964年（昭和39年）3月24日に新杉田町と新中原町が新設された。",
+    "埋立以前は海水浴場があり、海苔の養殖がおこなわれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新杉田駅は横浜市磯子区新杉田町にあり、JR東日本と横浜シーサイドラインの駅である。2025年7月11日にJR東日本でスマートホームドアの使用が開始された。",
+   "en": "Shin-Sugita Station is located in Shin-Sugita Town, Isogo Ward, Yokohama, and is a station of JR East and the Yokohama Seaside Line. On July 11, 2025, JR East began using smart platform doors.",
+   "quotes": [
+    "新杉田駅（しんすぎたえき）は、神奈川県横浜市磯子区新杉田町にある、東日本旅客鉄道（JR東日本）・横浜シーサイドラインの駅である。",
+    "2025年（令和7年）7月11日：JR東日本でスマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新杉田駅",
+    111880199
+   ],
+   [
+    "新杉田町",
+    112184752
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新杉田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%9D%89%E7%94%B0%E7%94%BA",
+    "revision": 112184752,
+    "revision_time": "2026-12-17T09:02:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%9D%89%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q28692895",
+    "chars": 273
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "埋立地に生まれた駅とその周辺の歴史",
+     "quotes": [
+      "昭和30年代に根岸湾の埋立によってできた土地であり、1964年（昭和39年）3月24日に新杉田町と新中原町が新設された。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "埋立",
+     "text": "埋立とは、根岸湾に土を入れて陸地を広げることである。",
+     "quotes": [
+      "昭和30年代に根岸湾の埋立によってできた土地であり、1964年（昭和39年）3月24日に新杉田町と新中原町が新設された。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

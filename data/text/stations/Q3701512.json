@@ -2,7 +2,7 @@
  "station_id": "Q3701512",
  "name_ja": "新屋駅",
  "town": "Q17139",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -252,5 +252,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新屋駅",
+  "kana": "あらやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新屋駅は秋田市新屋扇町にある、JR東日本羽越本線の駅である。駅周辺には「新屋駅前」や「新屋踏切前」などの停留所があり、路線バスが発着する。",
+   "en": "Araya Station is a station on the JR East Uetsu Main Line, in Ōgimachi, Araya, Akita City. Near the station are several bus stops, including one at the station front and one in front of a level crossing, where route buses stop and depart.",
+   "quotes": [
+    "新屋駅（あらやえき）は、秋田県秋田市新屋扇町（おおぎまち）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "駅周辺には「新屋駅前」や「新屋踏切前」などの停留所があり、秋田中央交通の路線バスや秋田市マイタウン・バス西部線豊岩コースの路線が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2016,
+   "quote": "12月24日：駅舎リニューアル工事が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新屋駅 (秋田県)",
+    112160870
+   ],
+   [
+    "秋田市",
+    112196802
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "秋田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82",
+    "revision": 112196802,
+    "revision_time": "2026-12-18T06:48:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A7%8B%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近現代 / 昭和時代（戦前）",
+     "歴史 / 近現代 / 昭和時代（戦後）",
+     "歴史 / 現代 / 平成時代"
+    ],
+    "qid": "Q17139",
+    "chars": 6217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "専用線と貨物の歴史",
+     "quotes": [
+      "このころまで、当駅から国立食糧倉庫へ至る専用線と、十條パルプ工場（旧・十條製紙秋田工場）への専用線があった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りには十條パルプ工場への専用線があり、パルプ工場からは数多くの貨物列車が設定されていた。工場の閉鎖後、跡地は更地になり、現在はその一部が西部工業団地になっている。",
+     "quotes": [
+      "パルプ工場からは数多くの貨物列車が設定されていたが、1986年（昭和61年）3月19日に工場が閉鎖されたために廃止された。",
+      "跡地は解体されて更地になり、現在はその一部が西部工業団地になっている。"
+     ]
+    }
+   }
+  ]
+ }
 }

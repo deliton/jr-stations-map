@@ -2,7 +2,7 @@
  "town_id": "Q117830654",
  "name_ja": "大岩町 (豊橋市)",
  "name_en": "Ōiwa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -34,22 +34,26 @@
  "highlights": [
   {
    "ja": "江戸時代には三河国渥美郡の大岩村として所在し、当初は江戸幕府領であった。",
-   "en": "During the Edo period, Ōiwa Village existed in a former province and was initially under Edo shogunate territory.",
+   "en": "During the Edo period, the village was in a former province and was initially Edo shogunate territory.",
    "quotes": [
     "江戸時代 - 三河国渥美郡の大岩村として所在。当初は江戸幕府領。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の大岩村と幕府領",
+   "title_en": "The village and shogunate territory in the Edo period"
   },
   {
    "ja": "寛永9年に吉田藩領となり、寛永20年に再び幕府領となった。天和元年には志摩鳥羽藩領となり、享保10年に再び幕府領となった。",
-   "en": "In 1632 it became part of Yoshida Domain, and in 1643 it returned to shogunate territory. In 1681 it became part of Toba Domain in a former province, and in 1725 it returned to shogunate territory again.",
+   "en": "In 1632 the village becomes part of Yoshida Domain. In 1643 it again becomes shogunate territory. In 1681 it becomes part of the Toba Domain in a former province. In 1725 it again becomes shogunate territory.",
    "quotes": [
     "寛永9年 - 吉田藩領となる。",
     "寛永20年 - 再び幕府領となる。",
     "天和元年 - 志摩鳥羽藩領となる。",
     "享保10年 - 再び幕府領となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -96,5 +100,14 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "吉田藩領から幕府領への変遷"
+  }
+ ],
+ "retranslated": 2
 }

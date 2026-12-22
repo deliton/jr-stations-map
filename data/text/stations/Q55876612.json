@@ -2,7 +2,7 @@
  "station_id": "Q55876612",
  "name_ja": "JR野江駅",
  "town": "Q490508",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -107,6 +107,83 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The station's ward was established in 1943 when it separated from the northwestern part of a neighboring ward and the southern part of another ward. In 1925 it was incorporated into Osaka City and included in a newly established ward."
+  }
+ ],
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある城東区は、1943年に東成区北西部と旭区南部から分離して発足した区である。1925年には大阪市へ編入され、新設の東成区に含まれる。",
+   "en": null,
+   "quotes": [
+    "1943年 - 東成区北西部と旭区南部より分離し、城東区が発足。",
+    "1925年 - 大阪市へ編入され、新設の東成区に含まれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は大阪市城東区にある、西日本旅客鉄道おおさか東線の駅である。駅番号はJR-F06である。2026年3月14日のダイヤ改正により直通快速の停車駅となる。",
+   "en": "The station is in Jōtō Ward, Osaka, and is a station on the Osaka Higashi Line operated by JR West. Its station number is JR-F06. With the timetable revision of March 14, 2026, it becomes a stop for direct rapid trains.",
+   "quotes": [
+    "大阪府大阪市城東区野江三丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。駅番号はJR-F06。",
+    "2026年（令和8年）3月14日：ダイヤ改正により直通快速の停車駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "JR野江駅",
+    110641695
+   ],
+   [
+    "城東区",
+    112229668
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "城東区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E6%9D%B1%E5%8C%BA",
+    "revision": 112229668,
+    "revision_time": "2026-12-20T16:47:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9F%8E%E6%9D%B1%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q490508",
+    "chars": 563
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大阪市城東区の成立と変遷",
+     "quotes": [
+      "1943年 - 東成区北西部と旭区南部より分離し、城東区が発足。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

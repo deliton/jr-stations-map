@@ -2,7 +2,7 @@
  "town_id": "Q538623",
  "name_ja": "あわら市",
  "name_en": "Awara",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -136,7 +136,9 @@
    "quotes": [
     "1884年（明治17年）6月 - 芦原温泉（あわらおんせん）が開湯。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "芦原温泉の開湯",
+   "title_en": "Opening of Awaraonsen"
   },
   {
    "ja": "1956年4月23日に芦原駅前からの出火で温泉街が延焼し、旅館20軒を含む441戸が全焼した。さらに舟津地区へ飛び火し60戸が全焼した。",
@@ -145,7 +147,9 @@
     "1956年（昭和31年）",
     "4月23日 - 芦原駅前から出火、温泉街へ延焼して旅館20軒を含む441戸を全焼。さらに約500m離れた舟津地区へ飛び火して60戸が全焼。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -160,5 +164,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "芦原駅前からの延焼被害"
+  }
+ ]
 }

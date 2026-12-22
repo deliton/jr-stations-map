@@ -2,7 +2,7 @@
  "station_id": "Q5507717",
  "name_ja": "福島今町駅",
  "town": "Q845800",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -149,5 +149,102 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "福島今町駅",
+  "kana": "ふくしまいままちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "野辺氏が櫛間城を攻める",
+   "en": "A clan attacks a castle",
+   "quotes": [
+    "建武3年（1336年）、野辺盛忠が冨山直顕諸族と共に櫛間城を攻める。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは江戸時代、高鍋藩領の飛び地（櫛間領）であった。",
+   "en": "In the Edo period, the area around the station was a detached territory of the Takanabe Domain.",
+   "quotes": [
+    "江戸時代は高鍋藩領で、飫肥藩と薩摩藩に挟まれた飛び地（櫛間領）であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "福島今町駅は、串間市にあるJR九州日南線の駅である。",
+   "en": "Fukushima-Imamachi Station is a station on the Nichinan Line operated by JR Kyushu in Kushima.",
+   "quotes": [
+    "福島今町駅（ふくしまいままちえき）は、宮崎県串間市大字西方にある、九州旅客鉄道（JR九州）日南線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "玉璧",
+    "reading": "ぎょくへき",
+    "term_en": "jade disc",
+    "ja": "古代中国の王が権力の象徴として持っていたといわれる玉璧である。",
+    "en": "It is a jade disc said to have been held by ancient Chinese kings as a symbol of power.",
+    "quotes": [
+     "江戸時代の末期、串間から古代中国の王が権力の象徴として持っていたといわれる玉璧（ぎょくへき）が見つかったという記録がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "福島今町駅",
+    110421608
+   ],
+   [
+    "串間市",
+    112228411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "串間市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B2%E9%96%93%E5%B8%82",
+    "revision": 112228411,
+    "revision_time": "2026-12-20T14:30:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B2%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 室町時代 / 野辺氏",
+     "歴史 / 室町時代 / 大覚寺義昭事件",
+     "歴史 / 江戸時代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q845800",
+    "chars": 608
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "大覚寺義昭",
+     "text": "足利義昭と区別するために呼ばれる名称である。",
+     "quotes": [
+      "室町最後の将軍である足利義昭とは別人であり、区別するために「大覚寺義昭」とも呼ばれる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

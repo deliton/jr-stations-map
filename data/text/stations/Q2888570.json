@@ -2,7 +2,7 @@
  "station_id": "Q2888570",
  "name_ja": "朝来駅",
  "town": "Q1346882",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,7 +124,7 @@
   {
    "year": 1933,
    "ja": "紀伊田辺駅から紀伊富田駅までの延伸に伴い、朝来駅が開業する。",
-   "en": "Asso Station opens with the extension from Kii-Tanabe Station to Kii-Tonda Station.",
+   "en": "Asso Station opens as the line is extended from Kii-Tanabe Station to Kii-Tonda Station.",
    "quote": "1933年（昭和8年）12月20日：国鉄紀勢西線の紀伊田辺駅から紀伊富田駅までの延伸に伴い開業する。",
    "source": "S1"
   },
@@ -205,7 +205,94 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Asso Station is a station on the Kisei Main Line (Kinokuni Line) of JR West, located in Kamitonda, Wakayama Prefecture. Asso Station is located near the center of Kamitonda and is the only station in the town."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Asso Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Kamitonda, Wakayama Prefecture. Asso Station is located near the center of Kamitonda and is the only station in the town."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "朝来駅",
+  "kana": "あっそえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "朝来は熊野街道と朝来街道の分岐点として古来より栄えていた。駅付近には熊野街道（国道42号）と朝来街道（国道311号）が通っている。",
+   "en": "Asso has long been a junction of an old pilgrimage road and an old highway. Near the station run the old pilgrimage road (National Route 42) and an old highway (National Route 311).",
+   "quotes": [
+    "駅付近には熊野街道（国道42号）と朝来街道（国道311号）が通っており、朝来はこの二つの分岐点として古来より栄えていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "朝来駅は上富田町の中心部付近に位置し、町内唯一の駅である。特急は全列車通過する。",
+   "en": "Asso Station is located near the center of Kamitonda and is the only station in the town. All limited express trains pass through without stopping.",
+   "quotes": [
+    "上富田町の中心部付近に位置し、町内唯一の駅である。",
+    "特急は全列車通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "朝来駅",
+    112184055
+   ],
+   [
+    "上富田町",
+    112204296
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上富田町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%AF%8C%E7%94%B0%E7%94%BA",
+    "revision": 112204296,
+    "revision_time": "2026-12-18T17:47:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E5%AF%8C%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1346882",
+    "chars": 238
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熊野街道と朝来街道の分岐点として栄えた",
+     "quotes": [
+      "朝来はこの二つの分岐点として古来より栄えていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

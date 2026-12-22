@@ -2,7 +2,7 @@
  "station_id": "Q7116441",
  "name_ja": "小作駅",
  "town": "Q270465",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -306,5 +306,118 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小作駅",
+  "kana": "おざくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "小作駅は東京都羽村市にあるJR東日本青梅線の駅である。橋上駅舎で、東口には会社や商店が立ち並び、西口は閑静な住宅街となっている。",
+   "en": "Ozaku Station is a station on the JR East Ōme Line in Hamura, Tokyo. It is an elevated station building. The east exit has companies and shops lining the street, while the west exit is a quiet residential area.",
+   "quotes": [
+    "小作駅（おざくえき）は、東京都羽村市小作台五丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "東口には会社や商店が立ち並び、西口は閑静な住宅街となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "青梅事件",
+    "reading": null,
+    "term_en": "Ōme Incident",
+    "ja": "1952年2月19日に、当駅構内から流出した貨車4両が福生駅まで暴走し、引き込み線に停車中の貨車に激突し、大破した出来事である。",
+    "en": "On February 19, 1952, four freight cars that rolled out of the station yard ran as far as Fussa Station and crashed into a car standing on the siding, badly wrecking it.",
+    "quotes": [
+     "1952年（昭和27年）2月19日：当駅構内から流出した貨車4両が福生駅まで暴走し、引き込み線に停車中の貨車に激突し、大破。（青梅事件）"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "ICカードであり、2001年11月18日に小作駅での利用が可能となった。",
+    "en": "It is an IC card, and on November 18, 2001 it became usable at Ozaku Station.",
+    "quotes": [
+     "2001年（平成13年）11月18日：ICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "もしもし券売機Kaeruくん",
+    "reading": null,
+    "term_en": "Moshimoshi Kaeru-kun ticket machine",
+    "ja": "2005年3月25日にみどりの窓口の営業を終了した後に小作駅に設置された券売機である。",
+    "en": "This ticket vending machine was installed at Ozaku Station after the reserved-ticket office closed on March 25, 2005.",
+    "quotes": [
+     "2005年（平成17年）3月25日：みどりの窓口の営業を終了し、「もしもし券売機Kaeruくん」を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1986,
+   "quote": "1986年（昭和61年）3月1日：橋上駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小作駅",
+    111898545
+   ],
+   [
+    "羽村市",
+    111799533
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "羽村市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%BD%E6%9D%91%E5%B8%82",
+    "revision": 111799533,
+    "revision_time": "2026-11-17T03:42:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%BD%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q270465",
+    "chars": 742
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "玉川上水と羽村堰が置かれた水元の村",
+     "quotes": [
+      "羽村取水口が設置され水元の村となった市域には羽村堰陣屋が設置され、江戸表からの出役人が交代で勤務し、地元百姓も水番人を務め水質などを管理した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小作駅の周辺は、近世に玉川上水の羽村取水口が設置され水元の村となった地域である。羽村堰陣屋が置かれ、江戸表からの出役人が交代で勤務した。",
+     "quotes": [
+      "羽村取水口が設置され水元の村となった市域には羽村堰陣屋が設置され、江戸表からの出役人が交代で勤務し、地元百姓も水番人を務め水質などを管理した。"
+     ]
+    }
+   }
+  ]
+ }
 }

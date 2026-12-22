@@ -2,7 +2,7 @@
  "station_id": "Q701753",
  "name_ja": "新潟駅",
  "town": "Q711787",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -726,5 +726,113 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新潟駅",
+  "kana": "にいがたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "手狭になった新潟駅の移転新築",
+   "en": "Niigata Station moved and rebuilt",
+   "quotes": [
+    "第二次世界大戦後の混乱が落ち着いた頃、手狭になった新潟駅の移転新築と、新潟市内の鉄道路線網の整理が計画された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新潟駅は東日本旅客鉄道（JR東日本）の駅で、2022年（令和4年）に全面開業した。新潟市中央区に位置する。",
+   "en": "Niigata Station is a JR East station that fully opened in 2022. It is located in Chūō Ward, Niigata.",
+   "quotes": [
+    "新潟駅（にいがたえき）は、新潟県新潟市中央区花園1丁目にある、東日本旅客鉄道（JR東日本）の駅。",
+    "2022年（令和4年）に全面開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "専用線",
+    "reading": null,
+    "term_en": "private railway siding",
+    "ja": "日本軽金属（日軽金）新潟工場や東洋瓦斯化学工業などが持っていた専用鉄道のことである。",
+    "en": "A private railway owned by companies such as the Niigata plant of Nippon Light Metal and a chemical company.",
+    "quotes": [
+     "1982年（昭和57年）ごろまで、日本軽金属（日軽金）新潟工場、東洋瓦斯化学工業の専用鉄道（専用線）が存在した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "連続立体交差事業",
+    "reading": null,
+    "term_en": "continuous grade separation project",
+    "ja": "新潟駅周辺の在来線約2.5 kmを高架化する事業のことである。",
+    "en": "A project to elevate about 2.5 km of the conventional lines around Niigata Station.",
+    "quotes": [
+     "そして新潟駅周辺の在来線約2.5 kmを高架化する「新潟駅連続立体交差事業」と、それに伴う駅周辺の環境整備を目的とした「新潟駅周辺整備事業」の具体案が2003年（平成15年）に発表され、2006年（平成18年）1月に都市計画が決定、同年7月に国土交通省より各事業の事業認可が順次下り、2007年（平成19年）から各工程が順次着手されている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "高架暫定開業",
+    "reading": null,
+    "term_en": "provisional opening of elevated tracks",
+    "ja": "2018年（平成30年）4月15日に信越線・白新線の高架線などが開業したことを指す語である。",
+    "en": "Refers to the opening on April 15, 2018 of the elevated tracks of the Hakushin Line and another line.",
+    "quotes": [
+     "仮線への切り替え後は従来の線路を一部撤去したうえで高架線の建設が本格的に進められ、2018年（平成30年）4月15日に信越線・白新線の高架線2本、越後線の高架複線および留置線、当駅の高架ホーム2面4線（2 - 5番線）が開業した。",
+     "この開業は高架暫定開業または高架駅第一期開業と呼ばれる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新潟駅",
+    111940303
+   ],
+   [
+    "中央区 (新潟市)",
+    112229522
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央区 (新潟市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_%28%E6%96%B0%E6%BD%9F%E5%B8%82%29",
+    "revision": 112229522,
+    "revision_time": "2026-12-20T16:28:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE%E5%8C%BA+%28%E6%96%B0%E6%BD%9F%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q711787",
+    "chars": 180
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新潟駅の周辺は、市民の鉄道誘致運動の結果、1904年（明治37年）5月3日に初代の新潟駅が沼垂町流作場に開業した場所である。",
+     "quotes": [
+      "その結果、1904年（明治37年）5月3日に初代の新潟駅が沼垂町流作場に開業した。"
+     ]
+    }
+   }
+  ]
+ }
 }

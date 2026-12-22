@@ -2,7 +2,7 @@
  "station_id": "Q7447217",
  "name_ja": "関屋駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,6 +292,140 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "The area around Sekiya Station was once known as a \"racecourse town\" because Niigata Racecourse was there. The racecourse opened in 1906 (Meiji 39 in the original; written here as 1906), and it is said that many people rode the Echigo Line to visit on weekends."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "関屋駅",
+  "kana": "せきやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越後鉄道から国鉄、JR東日本へ",
+   "en": "From a former private railway to JNR and JR East",
+   "quotes": [
+    "1913年（大正2年）11月15日：越後鉄道の駅として開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "関屋駅の周辺は、かつて新潟競馬場があったことから「競馬町」と呼ばれていた。1906年（明治39年）に開場した競馬場には、週末に多くの人々が越後線を利用して来場していたといわれている。",
+   "en": null,
+   "quotes": [
+    "かつて、北口側には新潟競馬場（関屋競馬場）があった。1906年（明治39年）に開場し、週末には多くの人々が越後線を利用して来場していたといわれている。",
+    "当駅周辺はかつて「競馬町」という通称で呼ばれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "関屋記念",
+    "reading": null,
+    "term_en": "Sekiya Memorial",
+    "ja": "関屋記念は、新潟競馬場で開催された重賞競走であり、この“関屋”の名を残している。",
+    "en": "The Sekiya Memorial was a graded race held at Niigata Racecourse, and it keeps the name Sekiya alive.",
+    "quotes": [
+     "この“関屋”の名は、新潟競馬場開催の重賞競走「関屋記念」として遺されている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "東関屋駅",
+    "reading": null,
+    "term_en": "East Sekiya Station",
+    "ja": "東関屋駅は、南口から南西へ徒歩約5分のところにあった新潟交通電車線の駅である。",
+    "en": "East Sekiya Station was a stop on a local transport company's tram line, about five minutes on foot southwest of the south exit.",
+    "quotes": [
+     "南口から南西へ徒歩約5分のところに新潟交通電車線の東関屋駅があった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "関屋駅 (新潟県)",
+    111808738
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "今の駅舎は2006年に完成した橋上駅舎であり、JR東日本越後線の駅である。所在地は新潟市中央区である。",
+     "quotes": [
+      "2006年（平成18年）12月9日：橋上駅舎が完成、供用を開始。同時に北口を新設。",
+      "関屋駅（せきやえき）は、新潟県新潟市中央区関屋大川前二丁目にある、東日本旅客鉄道（JR東日本）越後線の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、駅の北側からも利用しやすくするため、新潟市とJR新潟支社が橋上化事業として整備した駅舎である。",
+     "quotes": [
+      "新潟市とJR新潟支社は2003年度（平成15年度）から関屋駅の橋上化事業に着手し、2005年（平成17年）11月に改築工事に着工、2006年（平成18年）12月9日に橋上駅舎と自由通路が完成し供用を開始した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 2006,
+     "quote": "2006年（平成18年）12月9日：橋上駅舎が完成、供用を開始。同時に北口を新設。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The area around Sekiya Station was once called Racing Town, because Niigata Racecourse was there. The racecourse opened in 1906, and it is said that many people rode the Echigo Line to visit on weekends."
+   }
+  ]
+ },
+ "retranslated": 2
 }

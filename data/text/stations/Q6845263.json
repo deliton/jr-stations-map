@@ -2,7 +2,7 @@
  "station_id": "Q6845263",
  "name_ja": "三春駅",
  "town": "Q1348269",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,96 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三春駅",
+  "kana": "みはるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "三春駅は1914年に平郡西線の終着駅として開業し、1915年には小野新町駅との間が開通した。",
+   "en": "Miharu Station opened in 1914 as the terminus of a former line, and in 1915 the link to Ononiimachi Station opened.",
+   "quotes": [
+    "1914年（大正3年）7月21日：平郡西線の終着駅として開業。",
+    "1915年（大正4年）3月21日：三春駅 - 小野新町駅間が開通。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三春駅は福島県田村郡三春町にあり、東日本旅客鉄道（JR東日本）磐越東線の駅である。",
+   "en": "Miharu Station is in Miharu, Fukushima Prefecture. It is a station on the Ban'etsu East Line, operated by JR East.",
+   "quotes": [
+    "三春駅（みはるえき）は、福島県田村郡三春町大字平沢字担橋（かつぎばし）にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1993,
+   "quote": "12月：三春町出資の第三セクター「三春まちづくり公社」が運営する軽食および売店の「ばんとうプラザ」を併設した駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三春駅",
+    109139290
+   ],
+   [
+    "三春町",
+    112197463
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三春町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%98%A5%E7%94%BA",
+    "revision": 112197463,
+    "revision_time": "2026-12-18T07:42:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E6%98%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1348269",
+    "chars": 331
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平郡西線の終着駅から磐越東線の駅へ",
+     "quotes": [
+      "1914年（大正3年）7月21日：平郡西線の終着駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "平郡西線",
+     "text": "平郡西線は、現在の磐越東線にあたる路線の旧称である。",
+     "quotes": [
+      "1914年（大正3年）7月21日 - 平郡西線（現在の磐越東線）の郡山 - 三春間が開業。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

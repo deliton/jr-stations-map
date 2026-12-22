@@ -2,7 +2,7 @@
  "station_id": "Q5363133",
  "name_ja": "南柏駅",
  "town": "Q319743",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -275,5 +275,110 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南柏駅",
+  "kana": "みなみかしわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは1990年代頃まで西側の線路沿いに小さな商店街があった。2000年代初頭に大幅な都市再開発が行われ、駅周辺の区画や道は大きく変わった。",
+   "en": "Until around the 1990s, a small shopping street stood along the tracks on the west side of the station. In the early 2000s, large-scale urban redevelopment took place, and the blocks and roads around the station changed greatly.",
+   "quotes": [
+    "1990年代頃までは当駅から西側の線路沿い周辺に小さな商店街があったが、2000年代初頭に大幅な都市再開発が行われ様変わりした。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "千葉県柏市にある、JR東日本常磐線の駅である。常磐線各駅停車が停車し、駅東口側には歩行者デッキ（ペデストリアンデッキ）が整備されている。",
+   "en": "It is a station on the JR East Jōban Line in Kashiwa, Chiba Prefecture. Jōban Line (Local) trains stop here, and a pedestrian deck is in place on the east exit side.",
+   "quotes": [
+    "南柏駅（みなみかしわえき）は、千葉県柏市南柏一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "東日本旅客鉄道（JR東日本）の常磐線各駅停車が停車する。",
+    "駅からの主な動線整備としては駅東口側に各主要施設を結ぶ歩行者デッキ（ペデストリアンデッキ）が整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ミニ駅ビル",
+    "reading": null,
+    "term_en": "mini station building",
+    "ja": "JR東日本都市開発が運営するミニ駅ビルである。",
+    "en": "It is a mini station building operated by an urban development company of JR East.",
+    "quotes": [
+     "当駅にはJR東日本都市開発運営のミニ駅ビルであるスキップ南柏（skip）、近傍には大型商業施設のフィールズ南柏（生鮮市場TOPなど）、キュア・ラ（Cure・La）、カスミフードスクエア南柏駅前店、ビッグ・エー柏南柏店、京北スーパーアプリス店のほか、雑居ビル・集合住宅など様々な用途の建造物が混在している。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ダブルデッキ",
+    "reading": null,
+    "term_en": "double deck",
+    "ja": "柏市でペデストリアンデッキを呼んだ名称である。",
+    "en": "It is the name used in Kashiwa for the pedestrian deck.",
+    "quotes": [
+     "10月6日 - 柏駅東口に日本初のペデストリアンデッキ（柏市ではダブルデッキと呼んだ）を供用開始。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1971,
+   "quote": "12月21日：橋上駅舎が完成し、東口が新設される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南柏駅",
+    111910311
+   ],
+   [
+    "柏市",
+    111974621
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B8%82",
+    "revision": 111974621,
+    "revision_time": "2026-12-01T03:15:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 市名の由来",
+     "歴史 / 政令指定都市構想",
+     "歴史 / 令和8年8月千葉県豪雨"
+    ],
+    "qid": "Q319743",
+    "chars": 4925
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東口開設と橋上化で変わった駅周辺",
+     "quotes": [
+      "橋上化の改築にあわせて1971年12月、東口が開設された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

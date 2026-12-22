@@ -2,7 +2,7 @@
  "town_id": "Q200251",
  "name_ja": "高知市",
  "name_en": "Kōchi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,21 +145,21 @@
   {
    "year": 1889,
    "ja": "上街、高知街、南街、北街が市制施行し、高知市となる。",
-   "en": "Four towns gain city status and form Kōchi-shi.",
+   "en": "Four towns, including Kōchi, gain city status and become Kōchi.",
    "quote": "土佐郡直轄であった上街、高知街、南街、北街が市制施行。高知市となる。",
    "source": "S2"
   },
   {
    "year": 1917,
    "ja": "土佐郡江ノ口町が高知市に編入される。",
-   "en": "Enokuchi Town is annexed by Kōchi-shi.",
+   "en": "Enokuchi Town is incorporated into Kōchi.",
    "quote": "1917年（大正6年）3月15日 - 土佐郡江ノ口町を編入。",
    "source": "S2"
   },
   {
    "year": 1926,
    "ja": "土佐郡下知町が高知市に編入される。",
-   "en": "Shimoji Town is annexed by Kōchi-shi.",
+   "en": "Shimoji Town is incorporated into Kōchi.",
    "quote": "1月15日 - 土佐郡下知町を編入。",
    "source": "S2"
   },
@@ -206,7 +206,9 @@
    "quotes": [
     "1904年（明治37年）5月2日 - 土佐電気鉄道が開業（現存する日本最古の路面電車）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "土佐電気鉄道の開業",
+   "title_en": "Opening of a local electric railway"
   },
   {
    "ja": "1945年、高知大空襲で死者401人、罹災家屋約12000戸の被害が出た。",
@@ -214,7 +216,9 @@
    "quotes": [
     "1945年（昭和20年）7月4日 - 高知大空襲。死者401人、罹災家屋約12000戸。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "高知大空襲の被害",
+   "title_en": "Damage from the Great Kōchi Air Raid"
   },
   {
    "ja": "1970年、台風10号の影響で土佐湾沿岸に異常な高潮が発生し、高知市周辺一帯が水没した。",
@@ -222,7 +226,9 @@
    "quotes": [
     "1970年（昭和45年）8月20日〜8月21日 - 台風10号の影響により土佐湾沿岸では異常な高潮が発生し満潮時と重なったため、海水は防潮堤や河川護岸を乗り越えあるいはそれを決壊させ、高知市周辺一帯が水没し、当時の坂本市長がテレビで避難を呼びかけた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1998年、平成10年9月豪雨で大津・高須地区を中心に広く水没した。",
@@ -230,9 +236,20 @@
    "quotes": [
     "9月24日〜9月25日 - 平成10年9月豪雨が発生。大津・高須地区を中心に広く水没した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "平成10年9月豪雨の水没",
+   "title_en": "Flooding from the September 1998 heavy rain"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1970年の高潮被害"
+  }
+ ],
+ "retranslated": 2
 }

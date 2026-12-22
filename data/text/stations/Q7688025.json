@@ -2,7 +2,7 @@
  "station_id": "Q7688025",
  "name_ja": "楯山駅",
  "town": "Q205526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "楯山駅",
+  "kana": "たてやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "楯山駅は山形県山形市にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+   "en": "Tateyama Station is a station on the Senzan Line of JR East in Yamagata, Yamagata Prefecture.",
+   "quotes": [
+    "楯山駅（たてやまえき）は、山形県山形市大字風間にある、東日本旅客鉄道（JR東日本）仙山線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "楯山駅",
+    104456129
+   ],
+   [
+    "山形市",
+    112196973
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山形市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%B8%82",
+    "revision": 112196973,
+    "revision_time": "2026-12-18T07:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%BD%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から鎌倉時代",
+     "歴史 / 室町から安土桃山時代",
+     "歴史 / 江戸時代から市制施行以前",
+     "歴史 / 市制施行以後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q205526",
+    "chars": 2662
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "楯山村の山形市への編入",
+     "quotes": [
+      "1954年（昭和29年）10月1日 - 東村山郡大郷村・金井村・高瀬村・楯山村・出羽村・明治村・南村山郡滝山村・東沢村・南沼原村を編入。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "楯山村は1954年10月1日に山形市へ編入された。楯山駅は1933年10月17日に開業した。",
+     "quotes": [
+      "1954年（昭和29年）10月1日 - 東村山郡大郷村・金井村・高瀬村・楯山村・出羽村・明治村・南村山郡滝山村・東沢村・南沼原村を編入。",
+      "1933年（昭和8年）10月17日：開業。"
+     ]
+    }
+   }
+  ]
+ }
 }

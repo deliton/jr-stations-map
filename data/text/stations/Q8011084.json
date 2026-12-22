@@ -2,7 +2,7 @@
  "station_id": "Q8011084",
  "name_ja": "八幡駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -245,5 +245,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八幡駅",
+  "kana": "やはたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八幡村に由来する駅名",
+   "en": "Station name derived from a former village.",
+   "quotes": [
+    "遠賀郡八幡村に由来。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の南側は、駅舎が現在地に移転した旧八幡市時代から「文化の拠点」とした街づくりがされている。駅北側はかつて新日本製鐵八幡製鐵所の構内だった。",
+   "en": "The south side of the station has been developed as a cultural hub since the former city era, when the station building was moved to its current site. The north side of the station was once within the grounds of the Nippon Steel works.",
+   "quotes": [
+    "駅の南側は、駅舎が現在地に移転した旧八幡市時代から「文化の拠点」とした街づくりがされており、周辺には市立病院・市民会館・市立図書館・武道場・大学・国際村交流センターなどが存在している。",
+    "駅北側はかつて新日本製鐵（新日鉄）八幡製鐵所の構内だったが、敷地面積縮小により遊休地化し再開発が進められており、大型商業施設も立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "八幡駅は福岡県北九州市八幡東区にあり、九州旅客鉄道鹿児島本線の駅である。駅本屋はホーム南側に設置され、駅前に西鉄バスが発着する。",
+   "en": "Yahata Station is in Yahatahigashi Ward, Kitakyūshū, Fukuoka Prefecture, and is a station on the Kagoshima Main Line of JR Kyushu. The station building is on the south side of the platform, and buses of a local bus company arrive and depart in front of the station.",
+   "quotes": [
+    "八幡駅（やはたえき）は、福岡県北九州市八幡東区西本町三丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅本屋がホーム南側に設置され駅前に西鉄バスが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八幡駅 (福岡県)",
+    111716407
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2008年（平成20年）3月1日：八幡駅ビルグランドオープン。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

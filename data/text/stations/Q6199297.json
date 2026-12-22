@@ -2,7 +2,7 @@
  "station_id": "Q6199297",
  "name_ja": "神町駅",
  "town": "Q823927",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -320,5 +320,81 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "神町駅",
+  "kana": "じんまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市内で最も歴史のある駅",
+   "en": "The city's oldest station",
+   "quotes": [
+    "当駅はかつて東根市の代表駅であった東根駅よりも古く、市内で最も歴史のある駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "神町駅は、奥羽本線の開通と同時に大日本帝国陸軍神町基地の最寄り駅として開業した駅である。",
+   "en": "Jimmachi Station opened as the nearest station to a former Imperial Japanese Army base at the same time the Ōu Main Line opened.",
+   "quotes": [
+    "奥羽本線が山形駅から楯岡駅（現在の村山駅）まで開通するのと同時に、 大日本帝国陸軍神町基地（現：山形空港、陸上自衛隊神町駐屯地）の最寄り駅として開業した（当時は山形 - 楯岡間に天童駅と当駅しかなかった）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "神町駅は山形県東根市にある東日本旅客鉄道奥羽本線の駅である。駅舎は2018年2月23日に使用を開始した新駅舎である。",
+   "en": "Jimmachi Station is a station on the JR East Ōu Main Line in Higashine, Yamagata Prefecture. The station building is a new station building that began use on February 23, 2018.",
+   "quotes": [
+    "山形県東根市神町中央一丁目にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "2018年（平成30年）2月23日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）2月23日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神町駅",
+    111260910
+   ],
+   [
+    "東根市",
+    112197078
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東根市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%A0%B9%E5%B8%82",
+    "revision": 112197078,
+    "revision_time": "2026-12-18T07:12:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%A0%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来",
+     "観光 / 歴史・文化"
+    ],
+    "qid": "Q823927",
+    "chars": 2265
+   }
+  ],
+  "dropped": []
+ }
 }

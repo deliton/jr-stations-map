@@ -2,7 +2,7 @@
  "station_id": "Q5587024",
  "name_ja": "御領駅",
  "town": "Q19701",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -79,5 +79,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "御領駅",
+  "kana": "ごりょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄指宿線の延伸時に開設された駅",
+   "en": "Station opened when the JNR Ibusuki Line was extended",
+   "quotes": [
+    "当駅は 1963年（昭和38年）、国鉄指宿線（現・指宿枕崎線）西頴娃駅 - 枕崎駅間延伸時に指宿枕崎線となり、同線の駅として開設した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は集落である。",
+   "en": "The area around the station is a village settlement.",
+   "quotes": [
+    "周辺は集落である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "御領駅は南九州市頴娃町にある、JR九州の指宿枕崎線の駅である。国鉄分割民営化後はJR九州の駅として現在に至っている。",
+   "en": "Goryō Station is a station on the JR Kyushu Ibusuki Makurazaki Line, located in Ei Town, Minamikyushu. After the privatization and division of JNR, it has remained a JR Kyushu station to the present day.",
+   "quotes": [
+    "御領駅（ごりょうえき）は、鹿児島県南九州市頴娃町御領にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "その後当駅は国鉄分割民営化に伴い、JR九州へ移管、現在に至っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "御領駅 (鹿児島県)",
+    111834979
+   ],
+   [
+    "南九州市",
+    112228570
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112228570,
+    "revision_time": "2026-12-20T14:43:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q19701",
+    "chars": 625
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "頴娃",
+     "en": "Ei"
+    }
+   }
+  ]
+ }
 }

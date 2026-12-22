@@ -2,7 +2,7 @@
  "station_id": "Q845113",
  "name_ja": "尾久駅",
  "town": "Q11514119",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,7 +179,7 @@
    "reading": null,
    "term_en": "Oku",
    "ja": "駅北東の地名「尾久」の読みは「おぐ」であり、駅名と異なる。",
-   "en": "The district name Oku northeast of the station is read Ogu, which differs from the station name.",
+   "en": "The reading of the place name Oku, northeast of the station, is Ogu, which differs from the station name.",
    "quotes": [
     "駅北東の地名「尾久」（荒川区東尾久・西尾久）の読みは「おぐ」であり、駅名と異なる。"
    ],
@@ -187,5 +187,76 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "尾久駅",
+  "kana": "おくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄東北本線以東の昭和町の成立",
+   "en": "Formation of Shōwamachi East of the JNR Tōhoku Main Line",
+   "quotes": [
+    "1930年に町名変更により国鉄東北本線以東が大字昭和町一丁目-三丁目として分離・成立した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "この地域は、1889年の町村制施行時点で北豊島郡滝野川村大字中里・上中里の一部であった。1930年に国鉄東北本線以東が大字昭和町一丁目-三丁目として分離・成立した地域である。",
+   "en": "In 1889, when the town and village system took effect, this area was part of two localities in a village. In 1930, the area east of the JNR Tōhoku Main Line was separated and established as Shōwamachi.",
+   "quotes": [
+    "1889年（明治22年）の町村制施行時点における北豊島郡滝野川村（1913年に町制施行し滝野川町へ）大字中里・上中里の一部であり、1930年に町名変更により国鉄東北本線以東が大字昭和町一丁目-三丁目として分離・成立した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "尾久駅は東京都北区にある東日本旅客鉄道（JR東日本）の駅である。線路名称上は東北本線の日暮里駅-赤羽駅間の支線（尾久支線）に当たる。",
+   "en": "Oku Station is a station of JR East in Kita Ward, Tokyo. In track terms, it is a branch of the Tōhoku Main Line between Nippori Station and Akabane Station.",
+   "quotes": [
+    "尾久駅（おくえき）は、東京都北区昭和町一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "乗り入れている路線は、線路名称上は東北本線の日暮里駅 - 当駅 - 赤羽駅間の支線（尾久支線）である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "尾久駅",
+    111879767
+   ],
+   [
+    "昭和町 (東京都北区)",
+    101781333
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "昭和町 (東京都北区)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%AD%E5%92%8C%E7%94%BA_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8C%97%E5%8C%BA%29",
+    "revision": 101781333,
+    "revision_time": "2024-09-09T09:10:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%AD%E5%92%8C%E7%94%BA+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8C%97%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11514119",
+    "chars": 265
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

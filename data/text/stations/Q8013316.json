@@ -2,7 +2,7 @@
  "station_id": "Q8013316",
  "name_ja": "石神前駅",
  "town": "Q237683",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,105 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石神前駅",
+  "kana": "いしがみまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "楽々園",
+    "reading": null,
+    "term_en": "",
+    "ja": "楽々園は、青梅鉄道が駅近くに開設した遊園地である。",
+    "en": "An amusement park that a railway company opened near the station.",
+    "quotes": [
+     "この一環として、二俣尾開業の際に石神社近くに買収しておいた土地に牡丹の株を植え、売店、食堂、見晴台、あずまや、腰掛などを備えて青梅鉄道楽々園を1921年（大正10年）5月1日に開設した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石神前駅",
+    111969178
+   ],
+   [
+    "青梅市",
+    112223635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青梅市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E5%B8%82",
+    "revision": 112223635,
+    "revision_time": "2026-12-20T07:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A2%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名由来"
+    ],
+    "qid": "Q237683",
+    "chars": 188
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "楽々園の開設と駅名の変遷",
+     "quotes": [
+      "1921年（大正10年）5月1日に開設した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、青梅鉄道が開業させた行楽地の遊園地「楽々園」があった場所である。1927年に楽々園は佐久間栄に貸し出され、旅館や料理店を備えた施設として運営されることになった。",
+     "quotes": [
+      "その後も運動場、テニスコート、ブランコ、滑り台、猿小屋、鶏小屋、温室などの設備が追加されていき、遊園地として発展していった。",
+      "このため1927年（昭和2年）10月に佐久間栄という人物に楽々園が貸し出され、旅館や料理店を備えた施設として運営されることになった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "駅は東京都青梅市二俣尾一丁目にあり、東日本旅客鉄道（JR東日本）青梅線の駅である。駅舎は改築されたものが使われている。",
+     "quotes": [
+      "石神前駅（いしがみまええき）は、東京都青梅市二俣尾一丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "三田村駅",
+     "text": "三田村駅は、1944年に国有化された際に当駅が改称された駅名である。",
+     "quotes": [
+      "その際に三田村駅に改称した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

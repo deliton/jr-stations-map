@@ -2,7 +2,7 @@
  "station_id": "Q1137123",
  "name_ja": "高畠駅",
  "town": "Q772103",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -349,5 +349,119 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高畠駅",
+  "kana": "たかはたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "糠ノ目駅から高畠駅への歴史",
+   "en": "History from Nukanome Station to Takahata Station",
+   "quotes": [
+    "1900年（明治33年）4月21日：官設鉄道（のちに日本国有鉄道）奥羽南線米沢 - 山形間開通と共に、糠ノ目駅（ぬかのめえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "高畠駅は東日本旅客鉄道奥羽本線の駅で、山形新幹線の停車駅である。駅は山形県東置賜郡高畠町にあり、市街地からは車またはタクシーで約10分の距離にある。",
+   "en": "Takahata Station is a station on the Ōu Main Line operated by JR East and a stop on the Shinkansen line that runs to Yamagata. The station is in Takahata, Yamagata Prefecture, about 10 minutes by car or taxi from the urban area.",
+   "quotes": [
+    "高畠駅（たかはたえき）は、山形県東置賜郡高畠町大字福沢にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "当駅は奥羽本線上を走るミニ新幹線である山形新幹線の停車駅となっている。",
+    "市街地からは車またはタクシーで約10分の距離にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "高畠線",
+    "reading": null,
+    "term_en": "Former line",
+    "ja": "高畠線は1974年に廃止された路線である。",
+    "en": "The former line was abolished in 1974.",
+    "quotes": [
+     "1974年（昭和49年）11月18日：高畠線が廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1992,
+   "quote": "9月24日：合築駅舎「太陽館」が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高畠駅",
+    111987068
+   ],
+   [
+    "高畠町",
+    112197147
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高畠町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%95%A0%E7%94%BA",
+    "revision": 112197147,
+    "revision_time": "2026-12-18T07:19:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%95%A0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q772103",
+    "chars": 2128
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高畠駅は1900年に糠ノ目駅として開業した。駅の周りは1889年に糠野目村などが発足した地域であり、1955年に糠野目村が高畠町に編入された。",
+     "quotes": [
+      "1900年（明治33年）4月21日：官設鉄道（のちに日本国有鉄道）奥羽南線米沢 - 山形間開通と共に、糠ノ目駅（ぬかのめえき）として開業。",
+      "1955年（昭和30年）4月1日 - 社郷町が糠野目村を編入、改称し高畠町（第二次）となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "糠ノ目駅",
+     "text": "高畠駅の開業時の名称である。",
+     "quotes": [
+      "1900年（明治33年）4月21日：官設鉄道（のちに日本国有鉄道）奥羽南線米沢 - 山形間開通と共に、糠ノ目駅（ぬかのめえき）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "太陽館",
+     "text": "太陽館は駅機能と温泉施設を備えた合築駅舎である。",
+     "quotes": [
+      "6月23日：合築駅舎「太陽館」に改築し、そのうち駅機能部分のみ使用を開始。簡易委託駅から直営駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8192019",
  "name_ja": "上涌谷駅",
  "town": "Q1155902",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,5 +105,78 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上涌谷駅",
+  "kana": "かみわくやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄石巻線の駅として開業",
+   "en": "Opened as a stop on the JNR Ishinomaki Line",
+   "quotes": [
+    "日本国有鉄道（国鉄）石巻線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "上涌谷駅は宮城県涌谷町にあり、東日本旅客鉄道（JR東日本）石巻線の駅である。前谷地駅から乗り入れる気仙沼線の列車も停車する。",
+   "en": "Kami-Wakuya Station is in Wakuya, Miyagi Prefecture, and is a station on the Ishinomaki Line operated by JR East. Kesennuma Line trains that run in from Maeyachi Station also stop here.",
+   "quotes": [
+    "上涌谷駅（かみわくやえき）は、宮城県遠田郡涌谷町掃部字沖名（かもんおきな）にある、東日本旅客鉄道（JR東日本）石巻線の駅である。",
+    "前谷地駅から乗り入れる気仙沼線の列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上涌谷駅",
+    111954629
+   ],
+   [
+    "涌谷町",
+    112191815
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "涌谷町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B6%8C%E8%B0%B7%E7%94%BA",
+    "revision": 112191815,
+    "revision_time": "2026-12-17T20:36:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B6%8C%E8%B0%B7%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155902",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "涌谷町は古代には小田郡に属したが、中世になると遠田郡所属となる。天正19年（1591年）には亘理重宗が涌谷城主となる。",
+     "quotes": [
+      "古代には小田郡に属したが中世になると遠田郡所属となる。",
+      "亘理重宗が涌谷城主となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

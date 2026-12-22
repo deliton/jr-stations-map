@@ -2,7 +2,7 @@
  "station_id": "Q7700951",
  "name_ja": "天和駅",
  "town": "Q424813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -120,5 +120,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "天和駅",
+  "kana": "てんわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鷆和村の誕生と天和駅の開業",
+   "en": "Birth of a Village and Opening of Tenwa Station",
+   "quotes": [
+    "所在地の「鷆和」は、1876年（明治9年）に真木村と鳥撫村が合併して誕生した鷆和村が元となっている。",
+    "この駅はそれから約90年後に開業したが、「鷆」の字が難しいため駅名は「天和駅」とされた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、1876年に真木村と鳥撫村が合併して誕生した鷆和村が元となった地域である。この駅は、それから約90年後に開業した。",
+   "en": "The area around the station originates from a village formed in 1876, when two villages merged to create it. This station opened about 90 years later.",
+   "quotes": [
+    "所在地の「鷆和」は、1876年（明治9年）に真木村と鳥撫村が合併して誕生した鷆和村が元となっている。",
+    "この駅はそれから約90年後に開業したが、「鷆」の字が難しいため駅名は「天和駅」とされた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "天和駅は兵庫県赤穂市にある、JR西日本赤穂線の駅である。駅の南側には三菱電機の工場がある。",
+   "en": "Tenwa Station is a JR West Akō Line station in Akō City, Hyōgo Prefecture. A Mitsubishi Electric factory is on the south side of the station.",
+   "quotes": [
+    "天和駅（てんわえき）は、兵庫県赤穂市鷆和にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
+    "南側に三菱電機の工場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "旧赤穂郡",
+    "reading": null,
+    "term_en": "Former district",
+    "ja": "旧赤穂郡は、現在の赤穂市・相生市・上郡町域にあたる郡である。",
+    "en": "The former district corresponds to the present-day areas of Akō City, Aioi City and Kamigori.",
+    "quotes": [
+     "ちなみに福浦地区を除く市域をはじめとする旧赤穂郡（現在の赤穂市・相生市・上郡町域）は古代の令制国における播磨国に属したことが平城宮・京跡出土木簡から判明している。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天和駅",
+    110522046
+   ],
+   [
+    "赤穂市",
+    112203893
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "赤穂市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%B8%82",
+    "revision": 112203893,
+    "revision_time": "2026-12-18T16:57:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B5%A4%E7%A9%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治年間",
+     "歴史 / 昭和年間",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q424813",
+    "chars": 1831
+   }
+  ],
+  "dropped": []
+ }
 }

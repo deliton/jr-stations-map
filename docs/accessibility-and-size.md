@@ -46,8 +46,8 @@ Noto Sans JP ships cut down to the characters the app can show. The full fonts l
 
 | Font | Before | After |
 | --- | --- | --- |
-| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,640,220 bytes |
-| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,639,356 bytes |
+| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,640,880 bytes |
+| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,640,000 bytes |
 
 The glyphs, metrics and features of the kept characters are unchanged, so text looks the same. A character outside the cut would fall back to the system Japanese font. `FontCoverageTests` fails if the bundled data has a character the cut fonts don't draw: then run
 

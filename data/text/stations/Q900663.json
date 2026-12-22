@@ -2,7 +2,7 @@
  "station_id": "Q900663",
  "name_ja": "北高崎駅",
  "town": "Q336438",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,109 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北高崎駅",
+  "kana": "きたたかさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "飯塚駅として開業、北高崎駅に改称",
+   "en": "Opened as Iizuka Station, renamed Kita-Takasaki Station",
+   "quotes": [
+    "1885年（明治18年）10月15日：高崎駅 - 横川駅間の鉄道開通と同時に飯塚駅（いいづかえき）として開業。",
+    "1919年（大正8年）8月1日：北高崎駅に改称（九州の飯塚駅との同名回避のため）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北高崎駅は1885年に高崎駅と横川駅の間の鉄道開通と同時に飯塚駅として開業した駅である。1919年には九州の飯塚駅との同名を避けるため北高崎駅に改称された。",
+   "en": "Kita-Takasaki Station opened as Iizuka Station in 1885, at the same time as the railway between Takasaki Station and Yokogawa Station opened. In 1919 it was renamed Kita-Takasaki Station to avoid a name clash with Iizuka Station in Kyushu.",
+   "quotes": [
+    "1885年（明治18年）10月15日：高崎駅 - 横川駅間の鉄道開通と同時に飯塚駅（いいづかえき）として開業。",
+    "1919年（大正8年）8月1日：北高崎駅に改称（九州の飯塚駅との同名回避のため）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北高崎駅は群馬県高崎市にあるJR東日本の信越本線の駅である。駅の周辺にはウニクス高崎やヤオコー 高崎飯塚店がある。",
+   "en": "Kita-Takasaki Station is a station on the Shin'etsu Main Line, operated by JR East, in Takasaki City, Gunma Prefecture. Around the station are Unics Takasaki and a Yaoko store, Takasaki Iizuka branch.",
+   "quotes": [
+    "北高崎駅（きたたかさきえき）は、群馬県高崎市大橋町にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "ウニクス高崎",
+    "ヤオコー 高崎飯塚店"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北高崎駅",
+    110005846
+   ],
+   [
+    "高崎市",
+    111872959
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%B8%82",
+    "revision": 111872959,
+    "revision_time": "2026-11-23T05:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革 / 町村制施行前",
+     "歴史 / 沿革 / 高崎町",
+     "歴史 / 沿革 / 高崎市",
+     "歴史 / 都市名の由来",
+     "歴史 / 高崎市と群馬県庁",
+     "歴史 / 「平成の大合併」について （2000年代）"
+    ],
+    "qid": "Q336438",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "飯塚駅",
+     "en": "Iizuka Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "北高崎駅",
+     "en": "Kita-Takasaki Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "高崎駅",
+     "en": "Takasaki Station"
+    }
+   }
+  ]
+ }
 }

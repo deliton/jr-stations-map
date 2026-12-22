@@ -2,7 +2,7 @@
  "station_id": "Q5962834",
  "name_ja": "日向前田駅",
  "town": "Q638301",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,107 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日向前田駅",
+  "kana": "ひゅうがまえだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "1947年の開業から国鉄分割民営化まで",
+   "en": "From 1947 opening to JNR breakup and privatization",
+   "quotes": [
+    "1947年（昭和22年）3月1日：開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、九州旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1889年の町村制施行で前田村などを含む高崎村が発足した地域である。高崎村は1940年に町制施行され、2006年に都城市が発足して、その一部となった。",
+   "en": "The area around the station is where Takasaki Village was established in 1889, when the town and village system took effect, together with neighboring villages and others.",
+   "quotes": [
+    "高崎村 ← 東霧島村, 笛水村, 江平村, 前田村, 縄瀬村, 大牟田村",
+    "1940年2月11日 - 高崎村が町制施行",
+    "2006年1月1日 - 都城市・山之口町・高城町・山田町・高崎町が合併（新設合併）し都城市が発足"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "私領",
+    "reading": null,
+    "term_en": "private domain",
+    "ja": "私領は、一族功臣の自治領を指す。",
+    "en": "A private domain is a self-governing territory granted to clan members and meritorious retainers.",
+    "quotes": [
+     "江戸時代も薩摩藩の私領（一族功臣の自治領）の1つとして北郷氏（都城島津氏）が引き続き治めた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "五口六外城制",
+    "reading": null,
+    "term_en": "five-gate, six-outer-castle system",
+    "ja": "都城城下を5口に分け、6つの外城（郷）を加えて領内を支配する制度である。",
+    "en": "A system that divided the castle town of Miyakonojō into five gates and added six outer castles (districts) to govern the domain.",
+    "quotes": [
+     "都城城下を弓場田口・来住口・大岩田口・鷹尾口・中尾口の5口に分け、さらに安永・山田・志和池・野々美谷・梶山・梅北の6つの外城（郷）を加えた五口六外城制で領内を支配するという、ミニ薩摩藩といえる体制が取られていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日向前田駅",
+    110419329
+   ],
+   [
+    "都城市",
+    112228389
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都城市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82",
+    "revision": 112228389,
+    "revision_time": "2026-12-20T14:28:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638301",
+    "chars": 1937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "宮崎県都城市にある、九州旅客鉄道（JR九州）吉都線の駅である。周辺には都城市立高崎麓小学校、前田郵便局、宮崎自動車道 日向高崎PAなどがある。",
+     "quotes": [
+      "日向前田駅（ひゅうがまえだえき）は、宮崎県都城市高崎町前田にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+      "都城市立高崎麓小学校",
+      "前田郵便局",
+      "宮崎自動車道 日向高崎PA"
+     ]
+    }
+   }
+  ]
+ }
 }

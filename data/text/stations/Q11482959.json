@@ -2,7 +2,7 @@
  "station_id": "Q11482959",
  "name_ja": "平成駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,63 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "平成駅",
+  "kana": "へいせいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "平成駅",
+    111679106
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "平成駅周辺の歴史は少ない資料で示せない",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

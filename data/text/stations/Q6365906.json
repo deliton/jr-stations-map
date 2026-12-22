@@ -2,7 +2,7 @@
  "station_id": "Q6365906",
  "name_ja": "歓遊舎ひこさん駅",
  "town": "Q1205805",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -137,5 +137,76 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "九州北部豪雨による休止とBRT開業",
+   "en": "Suspension After Northern Kyushu Heavy Rain and BRT Opening",
+   "quotes": [
+    "2017年（平成29年）7月5日：平成29年7月九州北部豪雨の影響により鉄道路線ごと休止。代行バスは、道の駅構内の停留所から発着した。",
+    "2023年（令和5年）8月28日：日田彦山線BRTが開業。道の駅構内の停留所から発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅は福岡県田川郡添田町にあるJR九州バス日田彦山線BRTのバス停留所である。鉄道駅としては、2017年に発生した九州北部豪雨の影響により休止駅となっている。",
+   "en": "The station is a bus stop for the BRT service on the Hitahikosan Line, run by a JR Kyushu bus company, in Soeda, Fukuoka Prefecture. As a railway station, it is suspended as a result of the Northern Kyushu heavy rain of 2017.",
+   "quotes": [
+    "歓遊舎ひこさん駅（かんゆうしゃひこさんえき）は、福岡県田川郡添田町大字野田にある、JR九州バス日田彦山線BRT（BRTひこぼしライン）のバス停留所である。",
+    "九州旅客鉄道（JR九州）日田彦山線の鉄道駅でもあるが、2017年（平成29年）に発生した九州北部豪雨の影響により休止駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "歓遊舎ひこさん駅",
+    108820748
+   ],
+   [
+    "添田町",
+    112227692
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "添田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%BB%E7%94%B0%E7%94%BA",
+    "revision": 112227692,
+    "revision_time": "2026-12-20T13:31:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%BB%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 歴代町長"
+    ],
+    "qid": "Q1205805",
+    "chars": 1395
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある添田町は、かつて筑豊炭田の炭鉱が存在した地域である。",
+     "quotes": [
+      "かつては筑豊炭田の炭鉱が存在。"
+     ]
+    }
+   }
+  ]
+ }
 }

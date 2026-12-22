@@ -2,7 +2,7 @@
  "station_id": "Q106491365",
  "name_ja": "ロイズタウン駅",
  "town": "Q1348675",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "当別での開拓の歴史",
+   "en": "Tōbetsu Settlement History",
+   "quotes": [
+    "1872年（明治05年）- 仙台藩の岩出山領主だった伊達邦直が元家臣などとともに当別での開拓を開始。同じ伊達家の旧宇和島藩も開拓に加わり、これが姉妹都市縁組の礎となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "ロイズタウン駅は、当別町にあるJR北海道札沼線の駅である。駅周辺には当別ふれあいバスのバス停やロイズコンフェクトロイズタウン工場がある。",
+   "en": "ROYCE' Town Station is a station on the Sasshō Line operated by JR Hokkaido in Tobetsu. Near the station are a stop on the Tobetsu community bus service and the ROYCE' Town factory of a confectionery maker.",
+   "quotes": [
+    "ロイズタウン駅（ロイズタウンえき）は、北海道石狩郡当別町当別太（とうべつぶと）にある、北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
+    "当別ふれあいバス「ロイズタウン駅」バス停",
+    "ロイズコンフェクトロイズタウン工場（旧ふと美工場、無料シャトルバスあり）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ロイズ社",
+    "reading": null,
+    "term_en": "ROYCE' company",
+    "ja": "ロイズ社は、チョコレートの製造・販売で知られ町内に工場を置く札幌市の製菓会社ロイズコンフェクトの略称である。",
+    "en": "The short name for a Sapporo City confectionery company known for making and selling chocolate, which has a factory in the town.",
+    "quotes": [
+     "当別町とチョコレートの製造・販売で知られ町内に工場を置く札幌市の製菓会社ロイズコンフェクト（以下「ロイズ社」）による請願駅であり、駅舎整備費およびプラットホーム建設費約9.3億円はロイズ社、駅前広場整備費約6億円は当別町が負担した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ふと美工場",
+    "reading": null,
+    "term_en": "former factory name",
+    "ja": "ふと美工場は、ロイズタウン工場の旧称である。",
+    "en": "The former name of the ROYCE' Town factory.",
+    "quotes": [
+     "当駅の300 m北に位置するロイズ社ロイズタウン工場（旧：ふと美工場、駅開業後に改称）の集客機能強化などを目的とした増設工事に関連しての来訪者の利便性向上、周辺での宅地や集客施設開発の民間資本呼び込みを目的に計画された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "ロイズタウン駅",
+    111243424
+   ],
+   [
+    "当別町",
+    112190373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "当別町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%93%E5%88%A5%E7%94%BA",
+    "revision": 112190373,
+    "revision_time": "2026-12-17T17:08:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BD%93%E5%88%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1348675",
+    "chars": 522
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当別町は、1872年に伊達邦直らが開拓を始めた土地である。駅の周辺は、その当別町の中に位置する。",
+     "quotes": [
+      "1872年（明治05年）- 仙台藩の岩出山領主だった伊達邦直が元家臣などとともに当別での開拓を開始。同じ伊達家の旧宇和島藩も開拓に加わり、これが姉妹都市縁組の礎となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

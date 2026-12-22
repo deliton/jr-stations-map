@@ -2,7 +2,7 @@
  "station_id": "Q871575",
  "name_ja": "赤間駅",
  "town": "Q819603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -265,7 +265,7 @@
   {
    "year": 1961,
    "ja": "門司港駅 - 久留米駅間の電化により、周辺がベッドタウン化する。",
-   "en": "Electrification between Mojikō Station and Kurume Station turns the surrounding area into a bedroom town.",
+   "en": "The electrification between Mojikō Station and Kurume Station turns the surrounding area into a bedtown.",
    "quote": "1961年（昭和36年）6月1日に門司港駅 - 久留米駅間が電化して速度向上が図られると、団地の造成などと相俟って福岡市及び北九州市に通う通勤・通学する居住者が増え、当駅周辺はベッドタウン化が進んだ。",
    "source": "S1"
   },
@@ -383,5 +383,102 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "赤間駅",
+  "kana": "あかまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宿場町からベッドタウンへ",
+   "en": "From post town to bedtown",
+   "quotes": [
+    "古代から宗像氏が領有した地で、古くから宿場町（赤間宿）として栄えた。",
+    "団地の造成などと相俟って福岡市及び北九州市に通う通勤・通学する居住者が増え、当駅周辺はベッドタウン化が進んだ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は江戸時代に栄えた唐津街道の宿場町・赤間宿の西側にある旧土穴村に開設された。駅の南側の低地は、釣川を通じて海とつながる水運の地であった。",
+   "en": "The station opened in what was once a village west of a post town on the Karatsu Highway that prospered in the Edo period. The low ground south of the station was a waterway area connected to the sea by a river.",
+   "quotes": [
+    "当駅は、筑前二十一宿の一つとして数えられるほど江戸時代に栄えた唐津街道の宿場町・赤間宿の西側にある旧土穴村に開設された。",
+    "近隣にある生目八幡宮の南側にある低地はかつては入江で船着場となっており、釣川を通じて海とつながる水運の地であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "赤間駅は福岡県宗像市にあるJR九州鹿児島本線の駅である。駅の北口には赤間駅北口広場公園があり、夏と冬に祭りが開催されている。",
+   "en": "Akama Station is a JR Kyushu station on the Kagoshima Main Line in Munakata, Fukuoka Prefecture. The north exit has a plaza park, where festivals are held in summer and winter.",
+   "quotes": [
+    "赤間駅（あかまえき）は、福岡県宗像市赤間駅前一丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "赤間駅北口広場公園 - 面積約997m2でイベント開催を考慮して段差のない形で作られており、夏と冬に祭りが開催されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "自由ヶ丘",
+    "reading": null,
+    "term_en": "",
+    "ja": "自由ヶ丘は森林都市株式会社によって開発された住宅団地である。",
+    "en": "A housing estate developed by a forest city company.",
+    "quotes": [
+     "自由ヶ丘 - 森林都市株式会社によって開発された住宅団地。東海大学及び付属高校・幼稚園もその一角である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1982,
+   "quote": "10月8日：橋上駅舎に改築し、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤間駅",
+    111993935
+   ],
+   [
+    "宗像市",
+    112226245
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宗像市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E5%83%8F%E5%B8%82",
+    "revision": 112226245,
+    "revision_time": "2026-12-20T11:18:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%97%E5%83%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 由来",
+     "歴史 / 旧宗像市長"
+    ],
+    "qid": "Q819603",
+    "chars": 647
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Post Town to Bedroom Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

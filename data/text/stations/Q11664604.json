@@ -2,7 +2,7 @@
  "station_id": "Q11664604",
  "name_ja": "須波駅",
  "town": "Q820760",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -364,5 +364,93 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "須波駅",
+  "kana": "すなみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICカード「ICOCA」は、須波駅で2007年9月1日から利用可能となったICカードである。",
+    "en": "ICOCA is an IC card that became usable at Sunami Station on September 1, 2007.",
+    "quotes": [
+     "9月1日：ICカード「ICOCA」が利用可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須波駅",
+    110529449
+   ],
+   [
+    "三原市",
+    112225071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三原市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%8E%9F%E5%B8%82",
+    "revision": 112225071,
+    "revision_time": "2026-12-20T09:46:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q820760",
+    "chars": 1026
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三原城と鉄道の歴史",
+     "quotes": [
+      "天正8年（1580年）：10年、小早川隆景の修築で三原の地の小島を繋ぐ近世海城である三原城の姿が完成。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "須波駅の周辺は、旧三原城下を中心とする三原の一部として、江戸時代には広島藩の支城である三原城の城下であった。",
+     "quotes": [
+      "1619年：福島氏改易後にその領地は備後福山藩領と安芸広島藩領に二分され、三原城は安芸広島藩主浅野長晟の筆頭家老で石高3万石の浅野忠吉を城代とする広島藩の支城となる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "須波駅は広島県三原市須波一丁目にある西日本旅客鉄道呉線の駅である。2012年に無人駅化され、2018年に駅舎が解体された。",
+     "quotes": [
+      "須波駅（すなみえき）は、広島県三原市須波一丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+      "2012年（平成24年）：無人駅化。",
+      "11月：駅舎解体。"
+     ]
+    }
+   }
+  ]
+ }
 }

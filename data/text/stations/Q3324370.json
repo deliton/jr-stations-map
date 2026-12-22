@@ -2,7 +2,7 @@
  "station_id": "Q3324370",
  "name_ja": "紀伊宮原駅",
  "town": "Q657843",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,7 +113,7 @@
  ],
  "about": {
   "ja": "紀伊宮原駅は、和歌山県有田市にある、西日本旅客鉄道（JR西日本）紀勢本線の駅である。1925年（大正14年）12月11日に国鉄紀勢西線の駅として開業した。",
-  "en": "Kii-Miyahara Station is a station on the Kisei Main Line operated by JR West, located in Arida, Wakayama Prefecture. It opened on December 11, 1925, as a station on the former JNR line.",
+  "en": "Kii-Miyahara Station is a station on the Kisei Main Line of JR West in Arida, Wakayama Prefecture. On December 11, 1925, it opens as a station on a former JNR line.",
   "quotes": [
    "紀伊宮原駅（きいみやはらえき）は、和歌山県有田市宮原町滝川原にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
    "1925年（大正14年）12月11日：国鉄紀勢西線の駅として開業。"
@@ -172,6 +172,106 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kii-Miyahara Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Arida, Wakayama Prefecture. From June 1, 2021, it becomes an unstaffed station all day."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "紀伊宮原駅",
+  "kana": "きいみやはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄紀勢西線の駅として開業",
+   "en": "Opened as a station on the former JNR line",
+   "quotes": [
+    "1925年（大正14年）12月11日：国鉄紀勢西線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "紀伊宮原駅は和歌山県有田市にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。2021年6月1日からは終日無人駅となる。",
+   "en": null,
+   "quotes": [
+    "紀伊宮原駅（きいみやはらえき）は、和歌山県有田市宮原町滝川原にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2021年（令和3年）6月1日：この日より終日無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊宮原駅",
+    107693942
+   ],
+   [
+    "有田市",
+    112204195
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "有田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%94%B0%E5%B8%82",
+    "revision": 112204195,
+    "revision_time": "2026-12-18T17:38:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%89%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q657843",
+    "chars": 811
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1954年に宮原村などが合併して有田町が発足した地域である。",
+     "quotes": [
+      "1954年（昭和29年）9月19日 - 有田郡箕島町・糸我村・宮原村・保田村が合併して有田町が発足。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kii-Miyahara Station is a station in Arida, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. From June 1, 2021, it becomes an unstaffed station all day."
+   }
+  ]
+ },
+ "retranslated": 2
 }

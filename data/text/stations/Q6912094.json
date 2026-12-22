@@ -2,7 +2,7 @@
  "station_id": "Q6912094",
  "name_ja": "森宮野原駅",
  "town": "Q1204286",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "森宮野原駅",
+  "kana": "もりみやのはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "飯山鉄道の開業と県境の駅の歴史",
+   "en": "Opening of the Iiyama railway and history of the border station",
+   "quotes": [
+    "1925年（大正14年）11月、飯山鉄道の西大滝駅 - 森宮野原駅間の開通の際に、長野県下水内郡水内村大字北信に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある栄村は、戦国期には北信を巡る上杉氏と武田氏の抗争に翻弄された地である。2011年3月12日には長野県北部地震が発生し、村の足であるJR飯山線などが不通になった。",
+   "en": "The village of Sakae, where the station is, was caught up in the struggle between two rival warrior clans over the northern part of the province during the Sengoku period. On March 12, 2011, the Northern Nagano Prefecture Earthquake struck, and the JR East Iiyama Line, the village's lifeline, was suspended.",
+   "quotes": [
+    "栄村は越後国・上野国との国境に位置し、戦国期には北信国衆は越後国上杉氏と、北信へ進出を図る甲斐国武田氏、相模国後北条氏の抗争に翻弄される。",
+    "2011年（平成23年）3月12日に長野県北部地震が発生。",
+    "栄村では震度6強、その後も2度の余震で震度6弱を観測。住宅33棟が全壊、169棟が半壊し、村の足であるJR飯山線や国道117号などが不通になるなど壊滅的な被害を受けた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "森宮野原駅は長野県栄村にあるJR東日本飯山線の駅である。駅の近くには道の駅信越さかえがあり、栄村物産館またたびなどの施設が入居している。",
+   "en": "Mori-Miyanohara Station is a station on the JR East Iiyama Line in Sakae, Nagano Prefecture. Near the station is a roadside station, and the Sakae Products Hall and other facilities are located there.",
+   "quotes": [
+    "森宮野原駅（もりみやのはらえき）は、長野県下水内郡栄村大字北信にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "道の駅信越さかえ - 栄村物産館またたび、さかえミルク工房マテリアーレなどの施設が入居している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "千曲川",
+    "reading": null,
+    "term_en": "river in Nagano",
+    "ja": "長野県内を流れる千曲川は、新潟県に入ると信濃川と呼ばれる川である。",
+    "en": "The river that flows through Nagano Prefecture takes a different name once it enters Niigata Prefecture.",
+    "quotes": [
+     "長野県内を流れる千曲川は、県境を越え新潟県に入ると、信濃川と呼ばれるようになる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "3月30日：2代目駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "森宮野原駅",
+    111532336
+   ],
+   [
+    "栄村",
+    112198799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栄村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E6%9D%91",
+    "revision": 112198799,
+    "revision_time": "2026-12-18T09:12:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%84%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 縄文時代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204286",
+    "chars": 980
+   }
+  ],
+  "dropped": []
+ }
 }

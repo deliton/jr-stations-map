@@ -2,7 +2,7 @@
  "station_id": "Q860801",
  "name_ja": "田井ノ浜駅",
  "town": "Q1351153",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -126,5 +126,96 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田井ノ浜駅",
+  "kana": "たいのはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある美波町では、古代に日和佐を中心とする漁村が「和射」と呼ばれ、ワカメを献上していた。1964年7月11日に田井ノ浜駅が開業した。",
+   "en": "In ancient times, the fishing village centered on Hiwasa, in Minami where the station is located, was called Wasa and offered wakame as tribute. Tainohama Station opened on July 11, 1964.",
+   "quotes": [
+    "日和佐を中心とする漁村が「和射（わさ）」と呼ばれ、「ワカメ」を献上していた（海部郡は未だ成立していない）。",
+    "1964年（昭和39年）7月11日 - 国鉄牟岐線由岐駅 - 木岐駅間に田井ノ浜駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "田井ノ浜駅は、美波町にある四国旅客鉄道（JR四国）牟岐線の臨時駅である。駅の南側に田井の浜海水浴場があり、夏季の海水浴シーズンのみ営業する。",
+   "en": "Tainohama Station is a seasonal station on the Mugi Line of JR Shikoku in Minami. A swimming beach lies south of the station and the station operates only during the summer swimming season.",
+   "quotes": [
+    "田井ノ浜駅（たいのはまえき）は、徳島県海部郡美波町田井にある四国旅客鉄道（JR四国）牟岐線の駅（臨時駅）。",
+    "駅の南側に田井の浜海水浴場があり、夏季の海水浴シーズンのみ営業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "和射",
+    "reading": "わさ",
+    "term_en": "Old name for a fishing village",
+    "ja": "和射とは、日和佐を中心とする漁村の呼び名である。",
+    "en": "Wasa is the name of a fishing village centered on Hiwasa.",
+    "quotes": [
+     "日和佐を中心とする漁村が「和射（わさ）」と呼ばれ、「ワカメ」を献上していた（海部郡は未だ成立していない）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田井ノ浜駅",
+    110752415
+   ],
+   [
+    "美波町",
+    112225608
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美波町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%B3%A2%E7%94%BA",
+    "revision": 112225608,
+    "revision_time": "2026-12-20T10:30:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E6%B3%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代以降",
+     "歴史 / 美波町成立以降"
+    ],
+    "qid": "Q1351153",
+    "chars": 2447
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "海水浴シーズンのみ営業する臨時駅",
+     "quotes": [
+      "駅の南側に田井の浜海水浴場があり、夏季の海水浴シーズンのみ営業する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q856499",
  "name_ja": "河内堅上駅",
  "town": "Q873583",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,7 @@
   {
    "year": 1911,
    "ja": "鉄道院が王寺駅と柏原駅の間に、前身の青谷信号所を開設する",
-   "en": "The Railway Agency opens Aoya Signal Box, the station's predecessor, between Ōji Station and another station.",
+   "en": "The Railway Bureau opens its predecessor, a signal station, between Ōji Station and another station.",
    "quote": "1911年（明治44年）11月5日：鉄道院関西本線の王寺駅 - 柏原駅間に、当駅の前身である青谷信号所を開設。",
    "source": "S1"
   },
@@ -213,5 +213,83 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "河内堅上駅",
+  "kana": "かわちかたかみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大和川沿いの交通の要所",
+   "en": "A transport hub along a river.",
+   "quotes": [
+    "古代より大和川が大和から難波へと抜ける地点に位置している為、交通の要所としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "河内堅上駅の周りは、古代より大和川が大和から難波へと抜ける地点に位置しており、交通の要所として栄えた場所である。",
+   "en": "The area around Kawachi-Katakami Station is located at a point where the river passes from one ancient region to another, and it flourishes as a transport hub.",
+   "quotes": [
+    "古代より大和川が大和から難波へと抜ける地点に位置している為、交通の要所としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "河内堅上駅は、西日本旅客鉄道（JR西日本）関西本線の駅である。当駅は「大和路線」の愛称区間に含まれている。",
+   "en": "Kawachi-Katakami Station is a station on the Kansai Main Line of JR West. The station is included in the section nicknamed the Yamatoji Line.",
+   "quotes": [
+    "河内堅上駅（かわちかたかみえき）は、大阪府柏原市大字青谷にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+    "「大和路線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "河内堅上駅",
+    111981321
+   ],
+   [
+    "柏原市",
+    112203775
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏原市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%8E%9F%E5%B8%82",
+    "revision": 112203775,
+    "revision_time": "2026-12-18T16:43:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q873583",
+    "chars": 1309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "A transport hub along the Ōwa River"
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7818915",
  "name_ja": "富根駅",
  "town": "Q819587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,120 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "富根駅",
+  "kana": "とみねえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄開業から民営化までの富根駅",
+   "en": "Tomine Station, from JNR Opening to Privatization",
+   "quotes": [
+    "1907年（明治40年）1月25日：国鉄の駅として山本郡富根村に開業する。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "富根駅は1907年に国鉄の駅として山本郡富根村に開業した駅である。駅舎内には1972年に富根農協スーパーストアが開店し、同店に簡易委託された。",
+   "en": "Tomine Station opened in 1907 as a JNR station in Tomine Village. In 1972, a supermarket run by a local agricultural cooperative opened inside the station building, and the station was entrusted to it for simplified services.",
+   "quotes": [
+    "1907年（明治40年）1月25日：国鉄の駅として山本郡富根村に開業する。",
+    "1972年（昭和47年）3月1日：駅舎内に「富根農協スーパーストア」が開店し、同店に簡易委託。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "富根駅は秋田県能代市二ツ井町にある、JR東日本奥羽本線の駅である。2008年に駅舎が改築され、2024年10月1日からえきねっとQチケのサービスが開始されている。",
+   "en": "Tomine Station is a JR East station on the Ōu Main Line, in Futatsui Town, Noshiro, Akita Prefecture. The station building was rebuilt in 2008, and from October 1, 2024, a JR East online ticket service has been available there.",
+   "quotes": [
+    "富根駅（とみねえき）は、秋田県能代市二ツ井町飛根（とぶね）字町頭（まちがしら）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "2008年（平成20年）：駅舎を改築。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "野代",
+    "reading": null,
+    "term_en": "Nodai",
+    "ja": "野代は、宝亀2年（771年）に『続日本紀』で「野代湊」として記された地名である。",
+    "en": "Nodai was the earlier name for the Noshiro area. In 771 it was recorded in an official court history as Nodai Port, a place name.",
+    "quotes": [
+     "『続日本紀』では「宝亀2年（771年）渤海使青綬大夫・壱万福等325人、船17隻に駕し出羽国賊地・野代湊に着く」と「野代湊」の名が記され、「渟代」から「野代」へと表記が変わっている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "能代",
+    "reading": null,
+    "term_en": "Noshiro",
+    "ja": "能代は、宝永元年（1704年）に「野代」から改められた地名である。",
+    "en": "Noshiro replaced the earlier name Nodai as the place name in 1704.",
+    "quotes": [
+     "野代から能代への漢字の変遷は、元禄7年（1694年）および宝永元年（1704年）に大震災が起こり、「野代」という地名が「野に代わる」と読めることから、「よく代わる」と読める能代と改めたためである。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富根駅",
+    105698802
+   ],
+   [
+    "能代市",
+    112196813
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "能代市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82",
+    "revision": 112196813,
+    "revision_time": "2026-12-18T06:49:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%BD%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称",
+     "歴史 / 年表"
+    ],
+    "qid": "Q819587",
+    "chars": 1242
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "渟代",
+     "text": "渟代は、斉明天皇4年（658年）に登場した能代の古い地名である。",
+     "quotes": [
+      "能代が初めて文献に登場したのは斉明天皇4年（658年）、阿倍比羅夫が蝦夷征伐のために「渟代」（ぬしろ）に上陸したことで、これは日本書紀に記されている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

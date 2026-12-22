@@ -2,7 +2,7 @@
  "station_id": "Q5363656",
  "name_ja": "小林駅",
  "town": "Q637901",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,7 +144,7 @@
   {
    "year": 1901,
    "ja": "成田鉄道（初代）の木下 - 安食間の開業により、この駅が旅客・貨物を扱う駅として開業する。",
-   "en": "With the opening of the Kioroshi–Ajiki section of the first-generation Narita Railway, this station opens handling passengers and freight.",
+   "en": "With the opening of the section between two stations of the first Narita railway company, this station opens as a station handling passengers and freight.",
    "quote": "1901年（明治34年）8月10日：成田鉄道（初代）の木下 - 安食間に開業。旅客・貨物取り扱い。同日に下総松崎駅も開業している。",
    "source": "S1"
   },
@@ -220,5 +220,101 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小林駅",
+  "kana": "こばやしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "利根川の水運で栄えた木下河岸",
+   "en": "A riverside wharf that prospered from river transport on a major river",
+   "quotes": [
+    "江戸時代は利根川の水運が盛んで、物資移送や香取神宮、鹿島神宮、息栖神社の三社詣などで木下街道付近にあった木下河岸が栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代は利根川の水運が盛んで、木下河岸が栄えた。1920年9月1日に成田鉄道が国有化され、成田線と呼称された。",
+   "en": "During the Edo period, river transport was busy on a major river and the riverside wharf prospered. On September 1, 1920, the railway company was nationalized and the line was called the Narita Line.",
+   "quotes": [
+    "江戸時代は利根川の水運が盛んで、物資移送や香取神宮、鹿島神宮、息栖神社の三社詣などで木下街道付近にあった木下河岸が栄えた。",
+    "1920年（大正9年）9月1日 - 成田鉄道が国有化され、成田線と呼称。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小林駅は千葉県印西市にあるJR東日本成田線（我孫子支線）の駅である。2015年9月16日に新駅舎が完成した。",
+   "en": "Kobayashi Station is in Inzai, Chiba Prefecture, and is a station on the JR East Narita Line (Abiko Branch). A new station building was completed on September 16, 2015.",
+   "quotes": [
+    "小林駅（こばやしえき）は、千葉県印西市小林にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。",
+    "2015年（平成27年）9月16日：新駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）9月16日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小林駅 (千葉県)",
+    111924137
+   ],
+   [
+    "印西市",
+    111861270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "印西市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%B0%E8%A5%BF%E5%B8%82",
+    "revision": 111861270,
+    "revision_time": "2026-11-22T08:23:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%B0%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 市町村合併"
+    ],
+    "qid": "Q637901",
+    "chars": 2195
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "木下河岸",
+     "en": "Kioroshi Wharf"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Kioroshi Wharf and Tone River Shipping"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "During the Edo period, shipping on the Tone River flourished, and Kioroshi Wharf prospered. On September 1, 1920, a private railway company was nationalized and its line was called the Narita Line."
+   }
+  ]
+ },
+ "retranslated": 2
 }

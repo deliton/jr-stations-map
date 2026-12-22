@@ -2,7 +2,7 @@
  "station_id": "Q6089538",
  "name_ja": "五十鈴ケ丘駅",
  "town": "Q328067",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,5 +91,80 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "五十鈴ケ丘駅",
+  "kana": "いすずがおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "建設費全額分の利用債を地元が引き受けて建設された駅",
+   "en": "Station built with local residents underwriting the full construction cost through usage bonds",
+   "quotes": [
+    "建設費全額分の利用債を地元が引き受けて建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "五十鈴ケ丘駅は三重県伊勢市黒瀬町にあり、東海旅客鉄道（JR東海）参宮線の駅である。快速「みえ」は伊勢市駅-鳥羽駅間で各駅に停まる列車（午前中の上りと夕方以降に運転）のみ停車する。",
+   "en": "Isuzugaoka Station is in Ise, Mie Prefecture, and is a station on the Sangū Line of JR Central. The Rapid \"Mie\" stops only at trains that stop at every station between Iseshi Station and Toba Station (run in the morning for up trains and from evening onward).",
+   "quotes": [
+    "五十鈴ケ丘駅（いすずがおかえき）は、三重県伊勢市黒瀬町にある、東海旅客鉄道（JR東海）参宮線の駅である。",
+    "快速「みえ」は、伊勢市駅 - 鳥羽駅間を各駅に停まる列車（午前中の上りと夕方以降に運転）のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五十鈴ケ丘駅",
+    111187181
+   ],
+   [
+    "伊勢市",
+    112203383
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊勢市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B8%82",
+    "revision": 112203383,
+    "revision_time": "2026-12-18T15:57:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E5%8B%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 主な出来事",
+     "ゆかりの著名人 / 歴史上の人物"
+    ],
+    "qid": "Q328067",
+    "chars": 1767
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊勢市は伊勢神宮の鳥居前町として古代から発展した地域である。",
+     "quotes": [
+      "伊勢神宮の鳥居前町として古代から発展し、江戸時代には江戸幕府が伊勢神宮の管理を目的とする山田奉行所を設置した。"
+     ]
+    }
+   }
+  ]
+ }
 }

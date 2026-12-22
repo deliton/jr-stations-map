@@ -2,7 +2,7 @@
  "station_id": "Q7960796",
  "name_ja": "若宮駅",
  "town": "Q1204988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "若宮駅",
+  "kana": "わかみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "若宮駅は、福島県河沼郡会津坂下町にある、東日本旅客鉄道（JR東日本）只見線の駅である。駅の周辺はほとんどが水田で、所々に集落が点在する。",
+   "en": "Wakamiya Station is a station on the Tadami Line, operated by JR East, in Aizubange, Fukushima Prefecture. Most of the area around the station is rice paddies, with settlements scattered here and there.",
+   "quotes": [
+    "若宮駅（わかみやえき）は、福島県河沼郡会津坂下町字五ノ併（ごのへい）にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "ほとんどが水田。所々に集落が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "若宮駅",
+    111316600
+   ],
+   [
+    "会津坂下町",
+    112197351
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津坂下町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E5%9D%82%E4%B8%8B%E7%94%BA",
+    "revision": 112197351,
+    "revision_time": "2026-12-18T07:34:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E5%9D%82%E4%B8%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "地理・歴史",
+     "地理・歴史 / 隣接する自治体",
+     "歴史"
+    ],
+    "qid": "Q1204988",
+    "chars": 1019
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "交通の要所として栄えた会津坂下町",
+     "quotes": [
+      "古来より交通の要所として栄えた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "若宮駅の周辺は、古来より交通の要所として栄えた会津坂下町にある。駅の周辺はほとんどが水田である。",
+     "quotes": [
+      "古来より交通の要所として栄えた。",
+      "ほとんどが水田。所々に集落が点在する。"
+     ]
+    }
+   }
+  ]
+ }
 }

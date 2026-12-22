@@ -2,7 +2,7 @@
  "station_id": "Q4829621",
  "name_ja": "阿波富田駅",
  "town": "Q207309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -102,5 +102,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "阿波富田駅",
+  "kana": "あわとみだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "阿波富田駅は徳島県徳島市にある四国旅客鉄道（JR四国）牟岐線の駅である。2025年3月15日のダイヤ改正で特急「むろと」の運行が終了し、当駅停車の優等列車は消滅した。",
+   "en": "Awa-Tomida Station is a station on the Mugi Line of JR Shikoku in Tokushima, Tokushima Prefecture. In the timetable revision of March 15, 2025, the limited express Muroto service ended, and express trains stopping at this station disappeared.",
+   "quotes": [
+    "阿波富田駅（あわとみだえき）は、徳島県徳島市かちどき橋一丁目にある四国旅客鉄道（JR四国）牟岐線の駅である。",
+    "2025年（令和7年）3月15日：ダイヤ改正により特急「むろと」の運行を終了。これにより当駅停車の優等列車が消滅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿波富田駅",
+    111606593
+   ],
+   [
+    "徳島市",
+    112225528
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "徳島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%B8%82",
+    "revision": 112225528,
+    "revision_time": "2026-12-20T10:24:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%B3%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後（昭和戦後）",
+     "歴史 / 平成",
+     "歴史 / 令和以後"
+    ],
+    "qid": "Q207309",
+    "chars": 6042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戦前の富田浦駅の位置付近に開業した駅",
+     "quotes": [
+      "ただ、戦前現在の位置付近に富田浦駅が存在していたことがあり、実質復活ともいえる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿波富田駅の周辺は、戦前に富田浦駅が現在の位置付近にあった場所である。",
+     "quotes": [
+      "ただ、戦前現在の位置付近に富田浦駅が存在していたことがあり、実質復活ともいえる。"
+     ]
+    }
+   }
+  ]
+ }
 }

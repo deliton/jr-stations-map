@@ -2,7 +2,7 @@
  "station_id": "Q5357424",
  "name_ja": "加治木駅",
  "town": "Q407947",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -268,5 +268,110 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "加治木駅",
+  "kana": "かじきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "加治木は古くからの港町である。鉄道開通以後は衰退していたが、近年は鹿児島市のベッドタウンとして再開発が進んでいる。",
+   "en": "Kajiki is an old port town. It declined after the railway opened, but in recent years redevelopment has advanced as a bedroom town for Kagoshima City.",
+   "quotes": [
+    "加治木は古くからの港町で、鉄道開通以後は衰退していたが、近年鹿児島市のベッドタウンとして再開発が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "加治木駅は鹿児島県姶良市加治木町にある九州旅客鉄道日豊本線の駅である。周辺には地方検察庁と地方裁判所の支部、税務署などが置かれている。",
+   "en": "Kajiki Station is a station on the Nippō Main Line of JR Kyushu in Aira City, Kagoshima Prefecture. The area around it houses a district public prosecutors office, a district court branch, a tax office and so on.",
+   "quotes": [
+    "加治木駅（かじきえき）は、鹿児島県姶良市加治木町反土にある、九州旅客鉄道（JR九州）日豊本線の駅。",
+    "旧・加治木町の中心部。周辺には地方検察庁と地方裁判所の支部、税務署などが置かれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ベッドタウン",
+    "reading": null,
+    "term_en": "Bedroom town",
+    "ja": "加治木は近年鹿児島市のベッドタウンとして再開発が進んでいる。",
+    "en": "Kajiki has recently been redeveloped as a bedroom town for Kagoshima City.",
+    "quotes": [
+     "近年鹿児島市のベッドタウンとして再開発が進んでいる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1952,
+   "quote": "1952年（昭和27年）3月25日：鉄筋コンクリート造の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加治木駅",
+    111148657
+   ],
+   [
+    "姶良市",
+    112228577
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姶良市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%B6%E8%89%AF%E5%B8%82",
+    "revision": 112228577,
+    "revision_time": "2026-12-20T14:44:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%B6%E8%89%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 律令制度の確立と崩壊",
+     "歴史 / 豪族の割拠",
+     "歴史 / 南北朝の争乱と豪族の勢力争い",
+     "歴史 / 島津氏の支配の確立"
+    ],
+    "qid": "Q407947",
+    "chars": 6090
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "港町として栄えた加治木の歴史",
+     "quotes": [
+      "加治木は古くからの港町で、鉄道開通以後は衰退していたが、近年鹿児島市のベッドタウンとして再開発が進んでいる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "加治木空襲",
+     "text": "加治木空襲により初代駅本屋が焼失した出来事である。",
+     "quotes": [
+      "1945年（昭和20年）4月26日：加治木空襲により初代駅本屋焼失。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

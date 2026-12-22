@@ -2,7 +2,7 @@
  "station_id": "Q969324",
  "name_ja": "熊本駅",
  "town": "Q11513510",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -611,5 +611,96 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "熊本駅",
+  "kana": "くまもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州新幹線開業を機に進んだ駅周辺の再開発",
+   "en": "Redevelopment around the station spurred by the Kyushu Shinkansen opening",
+   "quotes": [
+    "2011年に九州新幹線が開業、2019年に在来線の高架化事業の完成と共に、駅やその周辺ではさまざまな再開発事業が計画された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "熊本機関庫",
+    "reading": null,
+    "term_en": "",
+    "ja": "熊本機関庫は、1891年に熊本駅に設置された機関車の施設である。",
+    "en": "The engine shed is a locomotive facility that was installed at Kumamoto Station in 1891.",
+    "quotes": [
+     "4月：熊本機関庫設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月16日：安藤忠雄のデザインによる白川口の新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熊本駅",
+    112145073
+   ],
+   [
+    "春日 (熊本市)",
+    110261397
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "春日 (熊本市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5_%28%E7%86%8A%E6%9C%AC%E5%B8%82%29",
+    "revision": 110261397,
+    "revision_time": "2026-07-13T07:27:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%A5%E6%97%A5+%28%E7%86%8A%E6%9C%AC%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11513510",
+    "chars": 546
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "熊本駅は1891年に九州鉄道の終着駅として春日村に開業した。周辺は駅前の開発が遅れ、都市規模に対して発展しているとは言えなかった。",
+     "quotes": [
+      "1891年（明治24年）7月1日：九州鉄道が高瀬駅（現・玉名駅）から延伸した際の終着駅として、飽田郡春日村（後に春日町）に開業。",
+      "元来、駅周辺は東側に小さな土産物屋等が僅かにあるのみで、都市規模に対して発展しているとは言えなかった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅舎は2019年3月16日に安藤忠雄のデザインによる白川口の新駅舎となる。JR九州・JR貨物の駅であり、九州新幹線と鹿児島本線、豊肥本線が乗り入れる。所在地は熊本市西区である。",
+     "quotes": [
+      "熊本駅（くまもとえき）は、熊本県熊本市西区にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）の駅である。",
+      "JR九州の駅には、九州新幹線と在来線の鹿児島本線と豊肥本線の計3路線が乗り入れている。",
+      "表玄関の白川口は建築家の安藤忠雄による設計で、熊本城の石垣である「武者返し」をイメージしたデザインとなっている。"
+     ]
+    }
+   }
+  ]
+ }
 }

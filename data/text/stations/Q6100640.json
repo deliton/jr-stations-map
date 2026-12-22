@@ -2,7 +2,7 @@
  "station_id": "Q6100640",
  "name_ja": "岩ノ下駅",
  "town": "Q390817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -118,5 +118,94 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "岩ノ下駅",
+  "kana": "いわのしたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の請願駅として開業",
+   "en": "Opened as a petitioned station of JNR",
+   "quotes": [
+    "1966年（昭和41年）12月1日：国鉄によって請願駅として開業。旅客のみを取り扱う駅員無配置駅（旅客駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岩ノ下駅の周辺には多くのアカマツが生えている。これらは東山赤松と呼ばれ、一関市の有形文化財となっている。",
+   "en": "Many red pine trees grow around Iwanoshita Station. Known as the Higashiyama red pines, they are designated as a tangible cultural property of Ichinoseki.",
+   "quotes": [
+    "駅周辺にはたくさんのアカマツが生えているが、これらは東山赤松といい、この群落は一関市の有形文化財となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "岩ノ下駅は、岩手県一関市東山町にあるJR東日本大船渡線の駅である。",
+   "en": "Iwanoshita Station is a station on the Ōfunato Line of JR East in Higashiyama Town, Ichinoseki, Iwate Prefecture.",
+   "quotes": [
+    "岩ノ下駅（いわのしたえき）は、岩手県一関市東山町松川字岩の下にある、東日本旅客鉄道（JR東日本）大船渡線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩ノ下駅",
+    101670407
+   ],
+   [
+    "一関市",
+    112191663
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "一関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E9%96%A2%E5%B8%82",
+    "revision": 112191663,
+    "revision_time": "2026-12-17T20:14:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%80%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革 / 原始",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世",
+     "歴史 / 沿革 / 近代",
+     "歴史 / 沿革 / 戦後 - 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q390817",
+    "chars": 4086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "東山赤松",
+     "text": "岩ノ下駅の周辺に生えるアカマツの呼び名である。",
+     "quotes": [
+      "駅周辺にはたくさんのアカマツが生えているが、これらは東山赤松といい、この群落は一関市の有形文化財となっている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

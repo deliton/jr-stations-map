@@ -2,7 +2,7 @@
  "station_id": "Q5506928",
  "name_ja": "淵垣駅",
  "town": "Q694370",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -156,5 +156,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "淵垣駅",
+  "kana": "ふちがきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "淵垣駅は京都府綾部市渕垣町にあり、西日本旅客鉄道舞鶴線の駅である。駅前広場はないが、送迎車用のロータリーと屋根付きの駐輪場が設けられている。",
+   "en": "Fuchigaki Station is in Fuchigaki Town, Ayabe City, Kyoto Prefecture, and is a station on the Maizuru Line of JR West. It has no station plaza, but it has a drop-off and pick-up roundabout for shuttle vehicles and a covered bicycle parking area.",
+   "quotes": [
+    "淵垣駅（ふちがきえき）は、京都府綾部市渕垣町林ノ下にある、西日本旅客鉄道（JR西日本）舞鶴線の駅である。",
+    "駅前広場は無いが、送迎車用のロータリーとの間には屋根付きの駐輪場が設けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "管理駅",
+    "reading": null,
+    "term_en": "managing station",
+    "ja": "管理駅とは、被管理駅を管理する駅のことである。",
+    "en": "A managing station is a station that manages managed stations.",
+    "quotes": [
+     "2022年（令和4年）6月1日：管理駅が綾部駅から福知山駅へ変更となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "淵垣駅",
+    110913722
+   ],
+   [
+    "綾部市",
+    112203630
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "綾部市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E9%83%A8%E5%B8%82",
+    "revision": 112203630,
+    "revision_time": "2026-12-18T16:24:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B6%BE%E9%83%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q694370",
+    "chars": 1081
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄舞鶴線の新設開業と管理体制の変遷",
+     "quotes": [
+      "1960年（昭和35年）3月29日：国鉄舞鶴線の綾部駅 - 梅迫駅間に新設開業。気動車の旅客のみを取り扱う駅員無配置駅。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "淵垣駅の周辺は、綾部市で大本の本拠地となった綾部町などを含む地域である。駅は1960年に国鉄舞鶴線の駅として新設開業された。",
+     "quotes": [
+      "1960年（昭和35年）3月29日：国鉄舞鶴線の綾部駅 - 梅迫駅間に新設開業。気動車の旅客のみを取り扱う駅員無配置駅。"
+     ]
+    }
+   }
+  ]
+ }
 }

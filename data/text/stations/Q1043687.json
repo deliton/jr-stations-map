@@ -2,7 +2,7 @@
  "station_id": "Q1043687",
  "name_ja": "浅香駅",
  "town": "Q193428",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -326,5 +326,109 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "浅香駅",
+  "kana": "あさかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "浅香駅は大阪府堺市堺区にある、西日本旅客鉄道（JR西日本）阪和線の駅である。駅番号はJR-R27である。",
+   "en": "Asaka Station is a station in Sakai Ward, Sakai, Osaka Prefecture, on the Hanwa Line operated by JR West. Its station number is JR-R27.",
+   "quotes": [
+    "浅香駅（あさかえき）は、大阪府堺市堺区浅香山町三丁にある、西日本旅客鉄道（JR西日本）阪和線の駅である。駅番号はJR-R27。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "自治都市",
+    "reading": null,
+    "term_en": "self-governing city",
+    "ja": "自治都市とは、会合衆と呼ばれる商人たちが自治的な都市運営を行った都市のことである。",
+    "en": "A self-governing city is a city in which merchants called Egōshū ran the city's affairs on their own.",
+    "quotes": [
+     "会合衆（えごうしゅう、かいごうしゅう）と呼ばれる商人たちが自治的な都市運営を行い、中世を代表する自治都市となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浅香駅",
+    109449341
+   ],
+   [
+    "堺市",
+    112203715
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "堺市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A0%BA%E5%B8%82",
+    "revision": 112203715,
+    "revision_time": "2026-12-18T16:35:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A0%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 / 先史時代",
+     "歴史 / 古代 / 古墳時代（ヤマト王権の拠点地域）",
+     "歴史 / 古代 / 飛鳥時代・奈良時代（交通網の整備）",
+     "歴史 / 古代 / 平安時代（熊野詣の隆盛）",
+     "歴史 / 中世 / 鎌倉時代（堺北荘と堺南荘）",
+     "歴史 / 中世 / 南北朝時代（南朝の外港）",
+     "歴史 / 中世 / 室町時代・戦国時代（東洋のベニス）",
+     "歴史 / 近世 / 安土桃山時代（自治都市と繁栄）",
+     "歴史 / 近世 / 江戸時代（近世都市への変容）",
+     "歴史 / 近世 / 江戸時代後期から幕末（再活性化と開港問題）",
+     "歴史 / 近代 / 明治から昭和初期（近代都市化と工業都市への発展）",
+     "歴史 / 近代 / 室戸台風による被害",
+     "歴史 / 近代 / 堺空襲",
+     "歴史 / 現代 / 昭和中期以降（戦後復興と政令指定都市への発展）",
+     "歴史 / 現代 / 町名の特徴",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 近代 / 明治"
+    ],
+    "qid": "Q193428",
+    "chars": 6501
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阪和線と堺の歴史",
+     "quotes": [
+      "堺市の町名には、一般的な「○丁目」ではなく「○丁」が用いられ、「目」がつかない。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "浅香駅の周りは、古代から人々が暮らし、中世には自治都市として栄えた堺市の一角である。堺は近代以降、工業都市として発展した。",
+     "quotes": [
+      "現在の堺市域には旧石器時代から人々が生活していたことが確認されている。",
+      "明治時代以降は、紡績や煉瓦産業を中心に次第に工業都市へと変貌を遂げ、阪神工業地帯の一角を占める経済的基盤を形成した。"
+     ]
+    }
+   }
+  ]
+ }
 }

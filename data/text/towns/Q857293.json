@@ -2,7 +2,7 @@
  "town_id": "Q857293",
  "name_ja": "加茂市",
  "name_en": "Kamo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,7 +124,9 @@
    "quotes": [
     "1658年 - 浅野三郎右衛門による加茂山の植林事業が始まる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "加茂山の植林事業",
+   "title_en": "Kamo Mountain afforestation project"
   },
   {
    "ja": "1828年11月12日に三条地震が発生した。",
@@ -132,7 +134,9 @@
    "quotes": [
     "1828年11月12日 - 三条地震発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "三条地震の発生",
+   "title_en": "Occurrence of the Sanjō earthquake"
   },
   {
    "ja": "1961年9月16日、第二室戸台風により加茂山の大杉約200本が倒れた。",
@@ -140,7 +144,9 @@
    "quotes": [
     "1961年9月16日 - 第二室戸台風により加茂山の大杉約200本が倒れる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1969年8月11日に加茂川水害（昭和44年8月豪雨）が発生した。",
@@ -148,9 +154,19 @@
    "quotes": [
     "1969年8月11日 - 加茂川水害（昭和44年8月豪雨）発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "加茂川水害の発生",
+   "title_en": "Occurrence of Kamo River flood damage"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "第二室戸台風と大杉の被害"
+  }
+ ]
 }

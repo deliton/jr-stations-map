@@ -2,7 +2,7 @@
  "station_id": "Q11408687",
  "name_ja": "南野駅",
  "town": "Q1348827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南野駅",
+  "kana": "みなみのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺の町村は1917年に鉄道院総裁へ駅設置を要望した。周辺は水田が広がる地域である。",
+   "en": "The towns and villages around the station requested the installation of the station from the Railway Agency president in 1917. The surrounding area is a region of spreading rice paddies.",
+   "quotes": [
+    "1917年（大正6年）11月：駅周辺の町村から鉄道院総裁へ駅設置が要望される。",
+    "周辺は水田が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南野駅は山形県東田川郡庄内町にある、東日本旅客鉄道（JR東日本）陸羽西線の駅である。2026年1月16日の陸羽西線の運行再開に伴い、鉄道駅としての営業を再開した。",
+   "en": "Minamino Station is a station on the Rikuu West Line, operated by JR East, in Shōnai, Yamagata Prefecture. With the resumption of Rikuu West Line service on January 16, 2026, the station resumed operations as a railway station.",
+   "quotes": [
+    "南野駅（みなみのえき）は、山形県東田川郡庄内町古関口にある、東日本旅客鉄道（JR東日本）陸羽西線の駅である。",
+    "2026年（令和8年）1月16日：陸羽西線の運行再開に伴い、鉄道駅としての営業を再開。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南野駅",
+    111955026
+   ],
+   [
+    "庄内町",
+    112197170
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄内町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%94%BA",
+    "revision": 112197170,
+    "revision_time": "2026-12-18T07:21:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%86%85%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の選定",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1348827",
+    "chars": 763
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅設置の要望から営業再開までの歴史",
+     "quotes": [
+      "1917年（大正6年）11月：駅周辺の町村から鉄道院総裁へ駅設置が要望される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1959年（昭和34年）5月15日：日本国有鉄道（国鉄）陸羽西線狩川 - 余目間に開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

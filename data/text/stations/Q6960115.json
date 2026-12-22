@@ -2,7 +2,7 @@
  "station_id": "Q6960115",
  "name_ja": "中深川駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中深川駅",
+  "kana": "なかふかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "芸備鉄道の仮停留場として始まった駅",
+   "en": "Station that began as a temporary stop on a former private railway",
+   "quotes": [
+    "1923年（大正12年）12月8日：芸備鉄道の仮停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "中深川駅は1923年に芸備鉄道の仮停留場として開設された。1937年には芸備鉄道の買収により国有化された。",
+   "en": "Naka-Fukawa Station opened in 1923 as a temporary stop on a private railway. In 1937 it was nationalized when that railway was acquired.",
+   "quotes": [
+    "1923年（大正12年）12月8日：芸備鉄道の仮停留場として開設。",
+    "1937年（昭和12年）7月1日：芸備鉄道買収により国有化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "中深川駅は広島県広島市安佐北区にあり、西日本旅客鉄道（JR西日本）芸備線の駅である。駅舎側には住宅地が広がり、反対側にはロードサイド店舗や住宅街がある。",
+   "en": "Naka-Fukawa Station is in Asakita Ward, Hiroshima, Hiroshima Prefecture, and is a station on the Geibi Line operated by JR West. Residential areas spread out on the station building side, and on the other side there are roadside stores and residential streets.",
+   "quotes": [
+    "中深川駅（なかふかわえき）は、広島県広島市安佐北区深川五丁目にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "駅舎側には住宅地が広がり、反対側（広島県道37号線側）にはロードサイド店舗や住宅街（深川台団地など）がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中深川駅",
+    112095984
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは、たたら製鉄の為の砂鉄採取で行なわれた作業である。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

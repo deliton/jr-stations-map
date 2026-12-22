@@ -2,7 +2,7 @@
  "town_id": "Q11426344",
  "name_ja": "埴生",
  "name_en": "Habu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -46,21 +46,21 @@
   {
    "year": 1948,
    "ja": "町制が施行され、埴生町と改称する",
-   "en": "Town status is enforced and the town is renamed Habu Town.",
+   "en": "Town status is put into effect and the village is renamed Habu Town.",
    "quote": "1948年6月1日に町制施行し埴生町（はぶちょう）と改称した。",
    "source": "S2"
   },
   {
    "year": 1956,
    "ja": "埴生町が厚狭町と合併し、山陽町の一部となる",
-   "en": "Habu Town merges with Asa Town and becomes part of a town.",
+   "en": "Habu Town merges with another town and becomes part of a newly formed town.",
    "quote": "いわゆる昭和の大合併により1956年9月30日に厚狭町と合併し、山陽町の一部となり、自治体としての埴生町はこのときに消滅した。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "山陽町が小野田市と合併し、山陽小野田市の一部となる",
-   "en": "The town merges with Onoda City and becomes part of Sanʼyō-Onoda City.",
+   "en": "The town of Sanyo merges with a city and becomes part of Sanʼyō-Onoda.",
    "quote": "さらに2005年3月22日には山陽町と小野田市が合併し、山陽小野田市の一部となった。",
    "source": "S2"
   }
@@ -68,11 +68,13 @@
  "highlights": [
   {
    "ja": "1171年に埴生荘が文献上で初めて記された。",
-   "en": "The Habu estate was first recorded in documents in 1171.",
+   "en": "In 1171, Habu Manor was first recorded in documents.",
    "quotes": [
     "文献上では埴生荘は承安元年（1171年）、津布田荘は仁治元年（1240年）がそれぞれ初見であり、埴生荘は文安2年（1445年）においても存続していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1600年の検地で埴生村の石高は約1,560石であった。",
@@ -80,7 +82,9 @@
    "quotes": [
     "慶長5年（1600年）の検地における石高は埴生村が約1,560石、津布田村が約785石であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1600年の埴生村の石高",
+   "title_en": "Habu Village rice yield in 1600"
   },
   {
    "ja": "1942年に周防灘台風が襲来し、高潮の被害を受けた。",
@@ -88,15 +92,19 @@
    "quotes": [
     "1942年8月27日には周防灘台風が襲来し、高潮の被害を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1942年の周防灘台風と高潮被害",
+   "title_en": "Bay typhoon storm surge damage in 1942"
   },
   {
    "ja": "1966年5月に埴生干拓で53.5ヘクタールの土地が完成した。",
-   "en": "In May 1966 the Habu reclamation project completed 53.5 hectares of land.",
+   "en": "In May 1966, the Habu reclamation project created 53.5 hectares of land.",
    "quotes": [
     "埴生干拓は1954年に「王喜干拓埴生工区」として造成が認められ、1962年に着工、総工費約5億2,000万円をかけて1966年5月に53.5ヘクタールの土地が完成した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1966年の埴生干拓完成",
+   "title_en": "Completion of the Habu reclamation project in 1966"
   }
  ],
  "dropped": [
@@ -122,7 +130,47 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Three villages, including Habu, merge to form Ikuta Village."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "生田村",
+    "en": "Ikuta Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "埴生村",
+    "en": "Habu Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Three villages, including Habu, merge to form Ikuta Village."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the 1600 land survey, Habu Village's assessed rice yield was about 1,560 koku."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Habu Village's assessed rice yield in 1600"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "埴生荘の初出記録"
+  }
+ ],
+ "retranslated": 2
 }

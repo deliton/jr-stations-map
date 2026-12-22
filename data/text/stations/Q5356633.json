@@ -2,7 +2,7 @@
  "station_id": "Q5356633",
  "name_ja": "西浦上駅",
  "town": "Q38234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -96,5 +96,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西浦上駅",
+  "kana": "にしうらかみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "臨時駅から昇格した駅",
+   "en": "Station Upgraded from a Temporary Station",
+   "quotes": [
+    "3月9日：日本国有鉄道が臨時駅として開設。当時はホーム有効長は90m。また、開業当時は無人駅であった。",
+    "4月1日：国鉄分割民営化によりJR九州に移管、同時に駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りには、長崎大学本部や長崎市西浦上支所などが集まる場所である。",
+   "en": "Around the station are places such as the headquarters of a university and the Nishi-Urakami branch office of Nagasaki.",
+   "quotes": [
+    "長崎大学本部",
+    "長崎市西浦上支所"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "長崎県長崎市にある、九州旅客鉄道（JR九州）長崎本線（長与支線）の駅である。",
+   "en": "It is a station in Nagasaki, Nagasaki Prefecture, on the Nagayo Branch Line of the Nagasaki Main Line, operated by JR Kyushu.",
+   "quotes": [
+    "西浦上駅（にしうらかみえき）は、長崎県長崎市音無町にある、九州旅客鉄道（JR九州）長崎本線（長与支線）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西浦上駅",
+    110318503
+   ],
+   [
+    "長崎市",
+    112227835
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B4%8E%E5%B8%82",
+    "revision": 112227835,
+    "revision_time": "2026-12-20T13:44:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 事始め",
+     "歴史 / 天領 長崎",
+     "歴史 / 2020年夏季オリンピック誘致関係"
+    ],
+    "qid": "Q38234",
+    "chars": 4342
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "郷",
+     "text": "天領長崎のうち、農村部を指す語である。",
+     "quotes": [
+      "長崎奉行の管理下にあった天領としての長崎は、「市中」という内町・外町と、「郷」という農村部から成っていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8081711",
  "name_ja": "大白川駅",
  "town": "Q850352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大白川駅",
+  "kana": "おおしらかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は入広瀬村時代に観光開発が盛んに進められたエリアの最寄駅のひとつである。かつては洞窟風呂が目玉のホテル大自然館やサイクリングターミナルなどもあったが、2000年代以降に廃止された。",
+   "en": "The area around the station is one of the nearest stations to an area where tourism development was actively pursued in the Irihirose Village era. In the past there was a hotel whose main attraction was a cave bath, and a cycling terminal, but they were abolished after the 2000s.",
+   "quotes": [
+    "ニュー浅草岳温泉や大原スキー場など入広瀬村時代に観光開発が盛んに進められたエリアの最寄駅のひとつである。",
+    "このほか、かつては洞窟風呂が目玉のホテル大自然館やサイクリングターミナル「サングリーンパーク」などもあったが、2000年代以降に廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大白川駅は新潟県魚沼市にある只見線の駅である。現駅舎は1988年12月6日に入広瀬村自然活用センターと合築されて竣工した。",
+   "en": "Ōshirakawa Station is a station on the Tadami Line in Uonuma, Niigata Prefecture. The current station building was completed on December 6, 1988, when it was combined with the Irihirose Village Natural Utilization Center.",
+   "quotes": [
+    "大白川駅（おおしらかわえき）は、新潟県魚沼市大白川にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "12月6日：入広瀬村自然活用センターと合築した現駅舎が竣工する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1988,
+   "quote": "12月6日：入広瀬村自然活用センターと合築した現駅舎が竣工する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大白川駅",
+    111532215
+   ],
+   [
+    "魚沼市",
+    112197927
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "魚沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B2%BC%E5%B8%82",
+    "revision": 112197927,
+    "revision_time": "2026-12-18T08:14:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 過去の市外局番・市内局番の桁数変更等",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 車庫証明"
+    ],
+    "qid": "Q850352",
+    "chars": 1656
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "只見線の終着駅として開業した駅",
+     "quotes": [
+      "1942年（昭和17年）11月1日に鉄道省只見線が小出駅から当駅まで開通したのに伴い開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

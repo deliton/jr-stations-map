@@ -2,7 +2,7 @@
  "station_id": "Q899005",
  "name_ja": "阿曽駅",
  "town": "Q1203189",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,7 +95,7 @@
  ],
  "about": {
   "ja": "阿曽駅は、三重県大紀町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。旧・大宮町にある唯一の鉄道駅であった。",
-  "en": null,
+  "en": "Aso Station is a station on the Kisei Main Line of JR Central in Taiki, Mie Prefecture. It was the only railway station in the former Ōmiya Town.",
   "quotes": [
    "阿曽駅（あそえき）は、三重県度会郡大紀町阿曽にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
    "旧・大宮町にある唯一の鉄道駅であった。"
@@ -188,5 +188,96 @@
    "item": "Aso Station is a station on the Kisei Main Line operated by JR Central in Taiki, Mie Prefecture. It was the only railway station in the former town of Ōmiya."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "阿曽駅",
+  "kana": "あそえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "阿曽駅は三重県度会郡大紀町にあり、JR東海紀勢本線の駅である。駅の周りには阿曽温泉、龍祥寺、阿曽郵便局などがある。",
+   "en": "Aso Station is in Taiki, Mie Prefecture, and is a station on JR Central's Kisei Main Line. Around the station are the Aso hot spring, a temple, the Aso post office and others.",
+   "quotes": [
+    "阿曽駅（あそえき）は、三重県度会郡大紀町阿曽にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "阿曽温泉：小学校跡を活用した温泉施設がある。",
+    "龍祥寺：しだれ桜の名所。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "無人駅とは、1983年12月21日に駅が無人化された状態を指す。",
+    "en": "An unstaffed station refers to a state in which the station was made unstaffed on December 21, 1983.",
+    "quotes": [
+     "1983年（昭和58年）12月21日：無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿曽駅",
+    109190072
+   ],
+   [
+    "大紀町",
+    112203483
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大紀町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%B4%80%E7%94%BA",
+    "revision": 112203483,
+    "revision_time": "2026-12-18T16:05:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%B4%80%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203189",
+    "chars": 151
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と紀勢本線への編入",
+     "quotes": [
+      "1928年11月、鉄道省紀勢東線（現・紀勢本線）滝原駅 - 伊勢柏崎駅間延伸の1年後に新設された。",
+      "1959年には今の紀勢本線が全通し亀山駅 - 和歌山駅（現・紀和駅）間が紀勢本線となったのを受け、同線の駅となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿曽駅は、旧・大宮町にある唯一の鉄道駅である。1928年11月に鉄道省紀勢東線の駅として新設され、1959年に紀勢本線の駅となった。",
+     "quotes": [
+      "旧・大宮町にある唯一の鉄道駅であった。",
+      "1928年11月、鉄道省紀勢東線（現・紀勢本線）滝原駅 - 伊勢柏崎駅間延伸の1年後に新設された。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

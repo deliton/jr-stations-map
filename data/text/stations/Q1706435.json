@@ -2,7 +2,7 @@
  "station_id": "Q1706435",
  "name_ja": "八木原駅",
  "town": "Q851492",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,115 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八木原駅",
+  "kana": "やぎはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三国街道の宿場町として発展した八木原の町",
+   "en": "Yagihara, a town grown as a post town on the Sankoku Highway",
+   "quotes": [
+    "駅周辺には三国街道の宿場町として発展した八木原の町が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "八木原は三国街道の宿場町として発展した町である。高崎から金古を経由する三国街道の宿場町で、加えて本庄から総社を経由する佐渡奉行街道が合流する交通の要衝として栄えた。",
+   "en": "Yagihara is a town that developed as a post town on the Sankoku Highway. It is a post town on the highway running from Takasaki via a nearby place, and in addition it flourished as a key traffic hub where the Sado Magistrate's road from Honjō via Sōja joined it.",
+   "quotes": [
+    "駅周辺には三国街道の宿場町として発展した八木原の町が広がっている。",
+    "高崎から金古を経由する三国街道の宿場町で、加えて本庄から総社を経由する佐渡奉行街道が合流する交通の要衝として栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "八木原駅は群馬県渋川市八木原にある、JR東日本・JR貨物上越線の駅である。渋川駅から乗り入れる吾妻線の列車も当駅に停車する。",
+   "en": "Yagihara Station is a station in Yagihara, Shibukawa, Gunma Prefecture, served by JR East and JR Freight on the Jōetsu Line. Agatsuma Line trains running from Shibukawa Station also stop at this station.",
+   "quotes": [
+    "八木原駅（やぎはらえき）は、群馬県渋川市八木原にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）上越線の駅である。",
+    "渋川駅から乗り入れる吾妻線の列車も当駅に停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三国街道",
+    "reading": null,
+    "term_en": "Three Provinces Highway",
+    "ja": "三国街道は高崎から金古を経由する宿場町の街道である。",
+    "en": "The Three Provinces Highway is the post-town road running from Takasaki via a nearby place.",
+    "quotes": [
+     "高崎から金古を経由する三国街道の宿場町で、加えて本庄から総社を経由する佐渡奉行街道が合流する交通の要衝として栄えた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "馬市",
+    "reading": null,
+    "term_en": "horse market",
+    "ja": "馬市は応永年間に始まったとされ、春・夏・冬の年3回開かれていた市である。",
+    "en": "The horse market is said to have begun in the early 15th century, and it was a market held three times a year, in spring, summer and winter.",
+    "quotes": [
+     "応永年間に始まったとされる馬市も有名で、春・夏・冬の年3回開かれていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八木原駅",
+    109955406
+   ],
+   [
+    "渋川市",
+    111873217
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "渋川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%8B%E5%B7%9D%E5%B8%82",
+    "revision": 111873217,
+    "revision_time": "2026-11-23T05:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%8B%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 合併後の住所表記"
+    ],
+    "qid": "Q851492",
+    "chars": 1087
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "六斎市",
+     "text": "六斎市は月に六回開かれる市場である。",
+     "quotes": [
+      "六斎市が開かれる市場町でもあり、上ノ町で2日と17日、中ノ町で7日と22日、下ノ町で12日と27日に開かれていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

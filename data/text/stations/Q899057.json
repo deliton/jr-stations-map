@@ -2,7 +2,7 @@
  "station_id": "Q899057",
  "name_ja": "日向長井駅",
  "town": "Q653389",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -210,5 +210,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日向長井駅",
+  "kana": "ひゅうがながいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "延岡の工業都市としての発展",
+   "en": "Industrial Growth in Nobeoka",
+   "quotes": [
+    "1923年（大正12年）に野口遵が日本窒素肥料（現チッソ）の工場を建設したのを機に、延岡は県内屈指の工業都市として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "日向長井駅は1922年に鉄道省により開設された。1962年には貨物取扱が廃止された。",
+   "en": "Hyūga-Nagai Station opened in 1922 under the Railway Ministry. In 1962, freight handling was discontinued.",
+   "quotes": [
+    "1922年（大正11年）10月29日：鉄道省により開設。",
+    "1962年（昭和37年）10月1日：貨物取扱廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日向長井駅",
+    110408424
+   ],
+   [
+    "延岡市",
+    112236363
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "延岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%B2%A1%E5%B8%82",
+    "revision": 112236363,
+    "revision_time": "2026-12-21T08:54:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%B6%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 平成の大合併に伴う住所表記の変更",
+     "歴史 / 市内の主な事件・事故・災害等"
+    ],
+    "qid": "Q653389",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "日向長井駅は宮崎県延岡市北川町長井にあり、九州旅客鉄道（JR九州）日豊本線の駅である。駅の周辺には長井郵便局、延岡市立長井保育所、東九州自動車道北川インターチェンジがある。",
+     "quotes": [
+      "日向長井駅（ひゅうがながいえき）は、宮崎県延岡市北川町長井にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+      "長井郵便局",
+      "延岡市立長井保育所",
+      "東九州自動車道北川インターチェンジ"
+     ]
+    }
+   }
+  ]
+ }
 }

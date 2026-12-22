@@ -2,7 +2,7 @@
  "station_id": "Q11584457",
  "name_ja": "矢野駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -351,5 +351,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "矢野駅",
+  "kana": "やのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "矢野駅は1903年に官設鉄道海田市駅 - 呉駅間の開通時に開設された。駅の周りは住宅地となっている。",
+   "en": "Yano Station opened in 1903, when the Kaitaichi Station–Kure Station section of the government railway opened. The area around the station is residential.",
+   "quotes": [
+    "1903年（明治36年）12月27日：官設鉄道海田市駅 - 呉駅間開通時に開設。",
+    "住宅地となっており、所々に商店が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）1月18日：橋上駅舎（3代目）及び駅前広場が全面的に完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "矢野駅",
+    111215185
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "海田市駅と呉軍港を結ぶ呉線の開通と駅の開設",
+     "quotes": [
+      "1903年（明治36年）12月27日：官設鉄道海田市駅 - 呉駅間開通時に開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "矢野駅は広島市安芸区矢野西一丁目にあるJR西日本呉線の駅である。現駅舎は橋上駅舎（3代目）で、駅南側の駅ビルアイスタ矢野の中にやの交流プラザがある。",
+     "quotes": [
+      "矢野駅（やのえき）は、広島県広島市安芸区矢野西一丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+      "橋上駅舎（部分）使用開始後に残工事を行い、未完成だった駅舎部分・駅前広場・やの交流プラザが2009年に完成し、使用が開始された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は駅舎が線路の上に架けられた形式の駅舎である。",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

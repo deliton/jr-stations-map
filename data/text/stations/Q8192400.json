@@ -2,7 +2,7 @@
  "station_id": "Q8192400",
  "name_ja": "西舞鶴駅",
  "town": "Q750573",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -410,5 +410,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西舞鶴駅",
+  "kana": "にしまいづるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西舞鶴市街地は、1889年に誕生した舞鶴町を前身とする地域である。1901年には舞鶴鎮守府が発足し、舞鶴は重要な軍事基地となった。",
+   "en": "The Nishi-Maizuru urban area traces its origins to the town of Maizuru, founded in 1889. In 1901 a naval district was established there, and Maizuru became an important military base.",
+   "quotes": [
+    "1889年（明治22年）4月1日の町村制施行時に誕生した「舞鶴町」（現在の西舞鶴市街地周辺）を前身とする自治体である。",
+    "1901年（明治34年）には正式に舞鶴鎮守府が発足し、日本海側唯一の軍港である舞鶴は重要な軍事基地となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は橋上駅舎であり、JR西日本の舞鶴線と京都丹後鉄道の宮津線の2路線が乗り入れている。",
+   "en": "The current station building is an elevated station building, and two lines run through it: the Maizuru Line of JR West and a line operated by a regional railway company.",
+   "quotes": [
+    "9月25日：旧駅舎での営業を終了し、現在の橋上駅舎の供用を開始。",
+    "JR西日本の舞鶴線と、京都丹後鉄道の宮津線の2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宮舞線",
+    "reading": null,
+    "term_en": "",
+    "ja": "当駅から宮津駅までの区間を旅客案内で呼ぶ愛称である。",
+    "en": "This is the nickname that passenger information uses for the section from this station to a station in another city.",
+    "quotes": [
+     "当駅〜宮津駅間は旅客案内においては「宮舞線」の愛称が用いられている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "引き揚げ港",
+    "reading": null,
+    "term_en": "repatriation port",
+    "ja": "戦後にソ連や満州などから邦人が帰還した際に受け入れた港である。",
+    "en": "A port that received Japanese nationals returning after the war from the Soviet Union, Manchuria and other places.",
+    "quotes": [
+     "戦後舞鶴は引き揚げ港に指定され、1958年（昭和33年）の引揚援護局閉局までにソ連や満州、朝鮮などから帰還した邦人66万4531人、遺骨1万6269柱を受け入れたほか、中国に3936人、朝鮮に2万9061人を送還している。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1999,
+   "quote": "9月25日：旧駅舎での営業を終了し、現在の橋上駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西舞鶴駅",
+    111706038
+   ],
+   [
+    "舞鶴市",
+    112203624
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "舞鶴市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E5%B8%82",
+    "revision": 112203624,
+    "revision_time": "2026-12-18T16:22:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%88%9E%E9%B6%B4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q750573",
+    "chars": 4791
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と舞鶴の発展",
+     "quotes": [
+      "1904年（明治37年）の鉄道開通により同市が陸海上交通の結節点となっていたこともあり、地域の人口は増え続けた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

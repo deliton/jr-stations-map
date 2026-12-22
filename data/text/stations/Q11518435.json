@@ -2,7 +2,7 @@
  "station_id": "Q11518435",
  "name_ja": "木戸駅",
  "town": "Q1354867",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -255,5 +255,103 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "木戸駅",
+  "kana": "きどえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "木戸駅の周辺は、明治中期に木戸駅と竜田駅が開設されたことで石炭、粘土、農林鉱産物の輸送により発展した地域である。",
+   "en": "The area around Kido Station developed in the mid-Meiji period, after Kido Station and Tatsuta Station opened, through the transport of coal, clay and agricultural, forestry and mineral products.",
+   "quotes": [
+    "明治中期に木戸駅、竜田駅の開設により、石炭、粘土の採掘、富岡営林署の官行事業、民間の木炭生産、木戸川発電所の運転など農林鉱産物の輸送で発展するが、戦争、農村恐慌などに襲われる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "木戸駅は福島県双葉郡楢葉町にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。駅は無人駅として営業しており、周辺には道の駅ならはや木戸郵便局などがある。",
+   "en": "Kido Station is in Naraha, Fukushima Prefecture, and is a station on the Jōban Line operated by JR East. The station is operated as an unstaffed station, and the nearby area includes a roadside station and the Kido post office.",
+   "quotes": [
+    "木戸駅（きどえき）は、福島県双葉郡楢葉町大字山田岡字一升平（いっしょうたいら）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "1984年（昭和59年）2月1日：荷物の扱いを廃止。無人駅（簡易委託駅）となる。",
+    "道の駅ならは"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "常磐線",
+    "reading": null,
+    "term_en": "Jōban Line",
+    "ja": "常磐線は、木戸駅が所属する東日本旅客鉄道（JR東日本）の路線である。",
+    "en": "The Jōban Line is the JR East line on which Kido Station is located.",
+    "quotes": [
+     "木戸駅（きどえき）は、福島県双葉郡楢葉町大字山田岡字一升平（いっしょうたいら）にある、東日本旅客鉄道（JR東日本）常磐線の駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "東京近郊区間",
+    "reading": null,
+    "term_en": "Tokyo commuter zone",
+    "ja": "東京近郊区間は、2020年3月14日に木戸駅が編入された区間である。",
+    "en": "The Tokyo commuter zone is the zone that Kido Station was added to on March 14, 2020.",
+    "quotes": [
+     "2020年（令和2年）3月14日：東京近郊区間に編入される。ICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木戸駅",
+    112014837
+   ],
+   [
+    "楢葉町",
+    112197491
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "楢葉町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A5%A2%E8%91%89%E7%94%BA",
+    "revision": 112197491,
+    "revision_time": "2026-12-18T07:44:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A5%A2%E8%91%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1354867",
+    "chars": 999
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "常磐線の駅として発展した歴史",
+     "quotes": [
+      "1898年（明治31年）8月23日：日本鉄道の駅として開業。",
+      "1909年（明治42年）10月12日：線路名称の制定により、常磐線の所属となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

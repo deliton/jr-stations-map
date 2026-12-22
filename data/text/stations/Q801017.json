@@ -2,7 +2,7 @@
  "station_id": "Q801017",
  "name_ja": "錦糸町駅",
  "town": "Q235135",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,7 +310,7 @@
   {
    "year": 1923,
    "ja": "関東大震災により壊滅状態となる。",
-   "en": null,
+   "en": "Devastated by the Great Kanto Earthquake.",
    "quote": "1923年（大正12年）9月1日：関東大震災により、壊滅状態となる。その後、工場と機関庫は新小岩操車場（現・新小岩信号場駅）に移転。",
    "source": "S1"
   },
@@ -387,5 +387,129 @@
    "item": "The Great Kantō Earthquake leaves the station in ruins."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "錦糸町駅",
+  "kana": "きんしちょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "錦糸町駅は東京都墨田区にあり、東日本旅客鉄道（JR東日本）と東京地下鉄（東京メトロ）の駅である。当駅周辺は東京都の副都心に指定されている。",
+   "en": "Kinshichō Station is in Sumida, Tokyo, and is a station of JR East and Tokyo Metro. The area around the station has been designated a sub-center of Tokyo.",
+   "quotes": [
+    "錦糸町駅（きんしちょうえき）は、東京都墨田区江東橋三丁目にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）の駅である。",
+    "当駅周辺は、東京都の副都心（錦糸町・亀戸副都心）に指定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "本所工場",
+    "reading": null,
+    "term_en": "",
+    "ja": "総武鉄道本所工場は、1895年に駅構内に開設された工場である。",
+    "en": "The workshop of a railway company, opened inside the station grounds in 1895, was a factory.",
+    "quotes": [
+     "1895年（明治28年）：総武鉄道本所工場および本所機関庫を駅構内に開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鉄道国有法",
+    "reading": null,
+    "term_en": "",
+    "ja": "鉄道国有法により、総武鉄道は1907年に買収され国有化された。",
+    "en": "Under the railway nationalization law, a railway company serving the station was bought and nationalized in 1907.",
+    "quotes": [
+     "1907年（明治40年）9月1日：鉄道国有法により買収され、国有化。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "東京大空襲",
+    "reading": null,
+    "term_en": "Great Tokyo Air Raid",
+    "ja": "東京大空襲により、1945年3月10日に錦糸町駅は全焼した。",
+    "en": "In the Great Tokyo Air Raid, Kinshichō Station was completely burned down on 10 March 1945.",
+    "quotes": [
+     "1945年（昭和20年）3月10日：東京大空襲により、全焼。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "副都心",
+    "reading": null,
+    "term_en": "Sub-center",
+    "ja": "当駅周辺は、東京都の副都心（錦糸町・亀戸副都心）に指定されている。",
+    "en": "The area around the station has been designated a sub-center of Tokyo (the Kinshichō–Kameido sub-center).",
+    "quotes": [
+     "当駅周辺は、東京都の副都心（錦糸町・亀戸副都心）に指定されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "錦糸町駅",
+    112177182
+   ],
+   [
+    "墨田区",
+    111689193
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "墨田区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%A8%E7%94%B0%E5%8C%BA",
+    "revision": 111689193,
+    "revision_time": "2026-11-08T06:56:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A2%A8%E7%94%B0%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q235135",
+    "chars": 1179
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "総武鉄道の開業と関東大震災・東京大空襲による焼失",
+     "quotes": [
+      "1894年（明治27年）12月9日：総武鉄道の本所駅（ほんじょえき）として本所区錦糸町に開業。",
+      "1923年（大正12年）9月1日：関東大震災により、壊滅状態となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "錦糸町駅の周辺は、明治期に総武鉄道の本所駅として開業した後、関東大震災と東京大空襲で大きな被害を受けた地域である。戦後は下町の代表的な街として復興が進んだ。",
+     "quotes": [
+      "1894年（明治27年）12月9日：総武鉄道の本所駅（ほんじょえき）として本所区錦糸町に開業。",
+      "1923年（大正12年）9月1日：関東大震災により、壊滅状態となる。",
+      "1945年（昭和20年）3月10日：東京大空襲により、全焼。",
+      "1963年（昭和38年）までは、町の復興および発展とともに人口が増加して昭和の下町の代表的な存在の街となった。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

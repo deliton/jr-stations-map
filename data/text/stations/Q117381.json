@@ -2,7 +2,7 @@
  "station_id": "Q117381",
  "name_ja": "宮川駅",
  "town": "Q328067",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,5 +256,114 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宮川駅",
+  "kana": "みやがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "参宮鉄道の終着駅から途中駅へ",
+   "en": "From terminus to midway station",
+   "quotes": [
+    "1893年（明治26年）12月31日：参宮鉄道の終着駅として開設。一般駅。",
+    "1897年（明治30年）11月11日：参宮鉄道当駅 - 山田駅（現・伊勢市駅）間延伸、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宮川駅は開設直後の4年間、終着駅として1日平均乗降者数が1,000人を超えるほど混雑していた。1897年11月に山田駅が開設されると、混雑は同駅へ移り、乗降者数は激減する。",
+   "en": "Miyagawa Station was crowded for the four years after it opened, when it served as a terminus, with average daily passengers exceeding 1,000. When another station opened in November 1897, the crowding moved there and passenger numbers fell sharply.",
+   "quotes": [
+    "終着駅であった開設直後の4年間（1893年 - 1896年）については、1日平均乗降者数が1,000人を超え、松阪駅の約2倍の人数で混雑していた。",
+    "しかし、1897年（明治30年）11月の山田駅（現・伊勢市駅）開設と共に、混雑は同駅へ移り、1898年（明治31年）の乗降者数は約10分の1に激減することとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宮川駅は三重県伊勢市小俣町にあり、東海旅客鉄道（JR東海）参宮線の駅である。快速「みえ」は、参宮線内各停となる夜間の伊勢市行、名古屋行2・4号のみ停車する。",
+   "en": "Miyagawa Station is in Omata Town, Ise, Mie Prefecture, and is a station on the JR Central Sangū Line. The rapid Mie stops here only on the nighttime Ise-bound train, which runs as a local on the Sangū Line, and on Nagoya-bound trains 2 and 4.",
+   "quotes": [
+    "宮川駅（みやがわえき）は、三重県伊勢市小俣町本町にある、東海旅客鉄道（JR東海）参宮線の駅である。",
+    "快速「みえ」は、参宮線内各停となる夜間の伊勢市行、名古屋行2・4号のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "離宮院跡",
+    "reading": null,
+    "term_en": "Ruins of a detached palace",
+    "ja": "斎王が伊勢神宮に参拝する際に立ち寄った離宮跡である。",
+    "en": "Ruins of a detached palace where the imperial princess serving at Ise Grand Shrine stopped on her visits to the shrine.",
+    "quotes": [
+     "離宮院跡 - 斎王が伊勢神宮に参拝する際に立ち寄った離宮跡。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "倉野屋旅館",
+    "reading": null,
+    "term_en": "Inn run by a former baseball player's family",
+    "ja": "倉野信次（元プロ野球選手）の親族が経営する旅館である。",
+    "en": "A traditional inn run by the family of a former professional baseball player.",
+    "quotes": [
+     "倉野屋旅館 - 倉野信次（元プロ野球選手）の親族が経営する旅館。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "山田奉行所",
+    "reading": null,
+    "term_en": "Shogunate magistrate's office in Ise",
+    "ja": "江戸幕府が伊勢神宮の管理を目的として設置した役所である。",
+    "en": "An office set up by the Edo shogunate to manage Ise Grand Shrine.",
+    "quotes": [
+     "江戸時代には江戸幕府が伊勢神宮の管理を目的とする山田奉行所を設置した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮川駅",
+    111167357
+   ],
+   [
+    "伊勢市",
+    112203383
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊勢市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B8%82",
+    "revision": 112203383,
+    "revision_time": "2026-12-18T15:57:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E5%8B%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 主な出来事",
+     "ゆかりの著名人 / 歴史上の人物"
+    ],
+    "qid": "Q328067",
+    "chars": 1767
+   }
+  ],
+  "dropped": []
+ }
 }

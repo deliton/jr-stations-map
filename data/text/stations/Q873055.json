@@ -2,7 +2,7 @@
  "station_id": "Q873055",
  "name_ja": "峰延駅",
  "town": "Q817271",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -239,5 +239,90 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "峰延駅",
+  "kana": "みねのぶえき"
+ },
+ "story": {
+  "title": {
+   "ja": "空知集治監や樺戸集治監の最寄り駅",
+   "en": "Nearest station to two former prisons",
+   "quotes": [
+    "当初は市来知（三笠）の空知集治監や月形の樺戸集治監の最寄り駅でもあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "峰延駅の周りは、当初は市来知（三笠）の空知集治監や月形の樺戸集治監の最寄り駅でもあった場所である。",
+   "en": "The area around Minenobu Station was originally also the nearest station to the Sorachi prison at Ichiki (Mikasa) and to the Kabato prison in a neighboring town.",
+   "quotes": [
+    "当初は市来知（三笠）の空知集治監や月形の樺戸集治監の最寄り駅でもあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "峰延駅は北海道美唄市にあり、北海道旅客鉄道（JR北海道）函館本線の駅である。駅周辺は美唄市の郊外で、すぐそばに三笠市との境界がある。",
+   "en": "Minenobu Station is in Bibai, Hokkaido, and is a station on the Hakodate Main Line of JR Hokkaido. The area around the station is on the outskirts of Bibai, and the boundary with Mikasa is nearby.",
+   "quotes": [
+    "峰延駅（みねのぶえき）は、北海道美唄市峰延峰樺（みねかば）にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "美唄市の郊外。すぐそばに三笠市との境界がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "峰延駅",
+    110063935
+   ],
+   [
+    "美唄市",
+    112163915
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美唄市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%94%84%E5%B8%82",
+    "revision": 112163915,
+    "revision_time": "2026-12-15T15:49:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E5%94%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域・町名の変遷",
+     "歴史 / 字名の変遷"
+    ],
+    "qid": "Q817271",
+    "chars": 1349
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "市来知",
+     "text": "市来知は三笠市にあたる地名である。",
+     "quotes": [
+      "当初は市来知（三笠）の空知集治監や月形の樺戸集治監の最寄り駅でもあった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

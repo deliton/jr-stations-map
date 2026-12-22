@@ -2,7 +2,7 @@
  "town_id": "Q407947",
  "name_ja": "姶良市",
  "name_en": "Aira",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "姶良市",
    "url": "https://ja.wikipedia.org/wiki/%E5%A7%B6%E8%89%AF%E5%B8%82",
-   "revision": 112173951,
-   "revision_time": "2026-12-16T12:31:52Z",
+   "revision": 112228577,
+   "revision_time": "2026-12-20T14:44:43Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%B6%E8%89%AF%E5%B8%82&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -34,18 +34,63 @@
  ],
  "rule_timeline": [],
  "timeline": [],
- "highlights": [],
+ "highlights": [
+  {
+   "ja": "1135年に「宮永社役支配状」に加治木郷の名前が現れ、これが加治木という地名の初見とされる。",
+   "en": "In 1135 the name Kajiki estate appeared in a shrine service document, which is considered the earliest record of the place name Kajiki.",
+   "quotes": [
+    "1135年（保延元年）2月1日の「宮永社役支配状」に「加治木郷」の名前が出たのが加治木という地名の初見とされる。"
+   ],
+   "source": "S2",
+   "title_ja": "加治木郷の初見",
+   "title_en": "First record of Kajiki district"
+  },
+  {
+   "ja": "1554年に島津氏が岩剣城の戦いで日本で初めて鉄砲を実戦で使用したと言われる。",
+   "en": "In 1554 a warrior family was said to have used firearms in actual battle for the first time in Japan, in a battle at a castle.",
+   "quotes": [
+    "島津氏が日本で初めて鉄砲を実戦で使用したと言われる（異説もある）。"
+   ],
+   "source": "S2",
+   "title_ja": "岩剣城の戦いと鉄砲",
+   "title_en": "Battle of the castle and firearms"
+  }
+ ],
  "dropped": [
   {
    "kind": "timeline",
-   "reason": "quote too short",
+   "reason": "year not in quote",
    "item": {
-    "year": 1713,
-    "text": "姶良市の前身となる大隅国桑原郡が設置されるが、この年は姶良市が成立した年ではない。",
-    "quote": "",
+    "year": 713,
+    "text": "大隅国が設置される。",
+    "quote": "713年（和銅6年）4月、日向国の一部を割いて大隅国が設置された。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1595,
+    "text": "島津義弘が鍋倉地区に御屋地を新築し、帖佐郷の中心として発展する。",
+    "quote": "1595年（文禄4年）、鍋倉地区に新築した御屋地（おやち）と呼ばれる館に入り居住した。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "1557年に蒲生範清が降伏し、蒲生氏は平安以来の領地を失う。",
+    "quotes": [
+     "援護の得られなくなった蒲生範清は、同年4月20日ついに降伏し、祁答院方面へ退去していった。",
+     "こうして蒲生氏は平安以来の領地を失い、この地域の島津氏の支配がほぼ確立した。"
+    ],
     "source": "S2"
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": []
 }

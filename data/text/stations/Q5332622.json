@@ -2,7 +2,7 @@
  "station_id": "Q5332622",
  "name_ja": "越前高田駅",
  "town": "Q201618",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,5 +130,83 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越前高田駅",
+  "kana": "えちぜんたかだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "勝原までの開通後に新設された請願駅",
+   "en": "Request Station Opened After Extension to Kadohara",
+   "quotes": [
+    "勝原までの開通後に新設された駅で、請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "越前高田駅は、勝原までの開通後に新設された請願駅である。2004年の豪雨で越美北線は全線運休し、2007年6月30日に一乗谷駅-当駅-美山駅間で3年振りに列車運行が再開した。",
+   "en": "Echizen-Takada Station is a request station newly built after the line was extended to Kadohara. In 2004, heavy rain suspended the entire Etsumi-Hoku Line, and on June 30, 2007, train service resumed between Ichijōdani Station, this station and Miyama Station after three years.",
+   "quotes": [
+    "勝原までの開通後に新設された駅で、請願駅である。",
+    "2004年（平成16年）7月18日：豪雨に伴い、越美北線全線運休。",
+    "2007年（平成19年）6月30日：最後まで不通だった、一乗谷駅 - 当駅 - 美山駅間で3年振りに列車運行再開。この間、代行バス乗り場は高田大橋対岸の袂付近に置かれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越前高田駅",
+    110888484
+   ],
+   [
+    "福井市",
+    112216787
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福井市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82",
+    "revision": 112216787,
+    "revision_time": "2026-12-19T17:35:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q201618",
+    "chars": 2799
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "越前高田駅は福井県福井市にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。駅の周辺には鳴滝、国道364号、高田大橋（国道158号交点）がある。",
+     "quotes": [
+      "越前高田駅（えちぜんたかだえき）は、福井県福井市高田町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+      "鳴滝",
+      "国道364号",
+      "高田大橋（国道158号交点）"
+     ]
+    }
+   }
+  ]
+ }
 }

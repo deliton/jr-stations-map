@@ -2,7 +2,7 @@
  "station_id": "Q11373502",
  "name_ja": "井川さくら駅",
  "town": "Q1205369",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -84,7 +84,7 @@
   {
    "year": 1995,
    "ja": "井川さくら駅が奥羽本線羽後飯塚 - 八郎潟間に新設開業する",
-   "en": "Ikawa-Sakura Station opens as a new station between Ugo-Iizuka and Hachirōgata on the Ōu Main Line.",
+   "en": "Ikawa-Sakura Station opens as a new station on the Ōu Main Line between two stations on either side of a large lake.",
    "quote": "1995年（平成7年）12月1日：奥羽本線羽後飯塚 - 八郎潟間に新設開業。",
    "source": "S1"
   },
@@ -113,5 +113,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "請願駅として開業した井川さくら駅の歴史",
+   "en": "The History of Ikawa-Sakura Station, Opened as a Petition Station",
+   "quotes": [
+    "1995年（平成7年）12月1日 - 請願駅である井川さくら駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "井川さくら駅は、1995年に奥羽本線の羽後飯塚 - 八郎潟間に新設開業した駅である。駅がある井川町は、鎌倉時代の『吾妻鏡』に「出羽国秋田郡湯河」とあり、これが井川にあたると考えられている地域である。",
+   "en": "Ikawa-Sakura Station is a new station that opened in 1995 on the Ōu Main Line between two stations on either side of a large lake. Ikawa Town, where the station is located, appears in a Kamakura-period chronicle as the old place name Yugawa in Dewa Province, Akita area, and this area is considered to correspond to Ikawa.",
+   "quotes": [
+    "1995年（平成7年）12月1日：奥羽本線羽後飯塚 - 八郎潟間に新設開業。",
+    "鎌倉時代の『吾妻鏡』に「出羽国秋田郡湯河」とあり、これが井川にあたると考えられている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "井川さくら駅は、東東日本旅客鉄道（JR東日本）奥羽本線の駅である。東口駅前は国道7号に面し、西口側は新興住宅地となっている。",
+   "en": "Ikawa-Sakura Station is a station on the Ōu Main Line operated by JR East. The east exit faces National Route 7 in front of the station, and the west exit side is a newly developed residential area.",
+   "quotes": [
+    "井川さくら駅（いかわさくらえき）は、秋田県南秋田郡井川町大字浜井川字新堰（しんぜき）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "東口駅前は国道7号に面する。西口側は新興住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "井川さくら駅",
+    109237846
+   ],
+   [
+    "井川町",
+    112196938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "井川町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E5%B7%9D%E7%94%BA",
+    "revision": 112196938,
+    "revision_time": "2026-12-18T06:58:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%95%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205369",
+    "chars": 697
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "請願駅",
+     "text": "請願駅とは、井川さくら駅のように地元の要望によって開業した駅のことである。",
+     "quotes": [
+      "1995年（平成7年）12月1日 - 請願駅である井川さくら駅が開業。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "オーバーラン",
+     "text": "オーバーランとは、列車が停止位置を越えて進んでしまうことである。",
+     "quotes": [
+      "2016年（平成28年）9月9日：午前8時ごろ、下り普通列車（4両編成）がホームの先から約430メートル超えてオーバーラン。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

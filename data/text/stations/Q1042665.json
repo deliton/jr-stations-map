@@ -2,7 +2,7 @@
  "station_id": "Q1042665",
  "name_ja": "佐賀駅",
  "town": "Q209766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,7 +244,7 @@
   {
    "year": 1961,
    "ja": "昭和天皇・香淳皇后乗車のお召し列車が基山駅から当駅間で運転される。",
-   "en": "The imperial train carrying the Shōwa Emperor and the Empress runs between Kiyama Station and this station.",
+   "en": "An imperial special train carrying the Emperor and the Empress runs between Kiyama Station and this station.",
    "quote": "1961年（昭和36年）4月19日：昭和天皇・香淳皇后乗車のお召し列車が基山駅から佐賀駅間で運転。翌日には佐賀駅から唐津駅間で運転。",
    "source": "S1"
   },
@@ -362,5 +362,118 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "佐賀駅",
+  "kana": "さがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "佐賀市は佐賀藩の本藩の城下町として発展し、商工業が大きく発達した。佐賀駅の周りは佐賀城の城下町だった中心市街地の北寄りに位置している。",
+   "en": "Saga City developed as the castle town of the main domain, and its commerce and industry grew greatly. The area around Saga Station lies on the north side of the central urban area, which was once the castle town of the former castle.",
+   "quotes": [
+    "佐賀城築城後に佐賀藩本藩の城下町として発展し、商工業が大きく発達した。",
+    "佐賀市の中心市街地の北寄りに位置している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "佐賀線",
+    "reading": null,
+    "term_en": "",
+    "ja": "佐賀線は、佐賀駅を起点として1987年まで乗入れていた路線である。",
+    "en": "The line ran from Saga Station until 1987.",
+    "quotes": [
+     "1987年までは当駅を起点とする佐賀線が乗入れていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "分岐駅通過特例",
+    "reading": null,
+    "term_en": "Branch station pass-through exception",
+    "ja": "分岐駅通過特例とは、当駅で途中下車をしなければ乗越区間運賃は不要となる取扱いである。",
+    "en": "This is a fare rule under which, if you do not get off at this station, no excess-section fare is required.",
+    "quotes": [
+     "分岐駅通過特例により、当駅で途中下車をしなければ乗越区間（当駅 - 久保田駅間往復）運賃は不要である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐賀駅",
+    112122257
+   ],
+   [
+    "佐賀市",
+    112227727
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%B8%82",
+    "revision": 112227727,
+    "revision_time": "2026-12-20T13:34:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 市町村合併",
+     "観光・文化 / 史跡・歴史遺産"
+    ],
+    "qid": "Q209766",
+    "chars": 6084
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "九州鉄道の開設から高架化・北口整備まで",
+     "quotes": [
+      "1891年（明治24年）8月20日：九州鉄道（初代）の駅として開設。",
+      "2021年（令和3年）"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "佐賀駅は佐賀県佐賀市駅前中央一丁目にあり、JR九州の長崎本線の駅である。唐津線列車が全て当駅まで乗入れており、長崎本線と唐津線の接続駅としての機能も有している。",
+     "quotes": [
+      "佐賀駅（さがえき）は、佐賀県佐賀市駅前中央一丁目にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+      "長崎本線久保田駅を起点とする唐津線列車が全て当駅まで乗入れており、長崎本線と唐津線の接続駅としての機能も有している。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2021,
+     "quote": "5月10日：佐賀駅北口広場（約2,800m2）の完成。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

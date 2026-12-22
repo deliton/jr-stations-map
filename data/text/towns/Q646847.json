@@ -2,7 +2,7 @@
  "town_id": "Q646847",
  "name_ja": "袖ケ浦市",
  "name_en": "Sodegaura",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -92,7 +92,9 @@
    "quotes": [
     "その妃の袖が海岸一帯に流れついたという伝説から、東京湾の千葉県側の海岸が「袖ヶ浦」の雅称で呼ばれるようになった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "飽富神社では毎年1月に、その年の農作物の出来を占う筒粥の儀式が執り行われてきた。",
@@ -100,9 +102,26 @@
    "quotes": [
     "延喜式にも飫富神社とその名の記載がある飽富神社では、現在でも毎年1月にその年の農作物の出来を占う筒粥の儀式が執り行われている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "飽富神社の筒粥神事",
+   "title_en": "Tube porridge rite at a shrine"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Sodegaura Town (first) is established when parts of Showa Town, Nagaura Village and Negata Village merge"
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "袖ヶ浦の由来"
+  }
+ ],
+ "retranslated": 2
 }

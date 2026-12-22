@@ -2,7 +2,7 @@
  "town_id": "Q985702",
  "name_ja": "住吉区",
  "name_en": "Sumiyoshi Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "住吉区",
    "url": "https://ja.wikipedia.org/wiki/%E4%BD%8F%E5%90%89%E5%8C%BA",
-   "revision": 111747743,
-   "revision_time": "2026-11-13T02:48:11Z",
+   "revision": 112229672,
+   "revision_time": "2026-12-20T16:48:58Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%8F%E5%90%89%E5%8C%BA&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -124,52 +124,67 @@
  "timeline": [
   {
    "year": 1925,
-   "ja": "12か町村が大阪市に編入され、第一次住吉区が発足する",
-   "en": "12 towns and villages are incorporated into Osaka City, and the First Sumiyoshi Ward is established.",
-   "quote": "1925年4月1日 - 12か町村が大阪市に編入、第一次住吉区発足。",
+   "ja": "12か町村の大阪市編入に伴い第一次住吉区が発足する",
+   "en": null,
+   "quote": "1925年4月1日 - 12か町村が大阪市に編入、第一次住吉区発足。阿倍野町の区役所本庁（現：阿倍野区）のほか、千躰町（現：住吉区）に第一出張所、平野宮町（現：平野区）に第二出張所を置く。",
    "source": "S2"
   },
   {
    "year": 1943,
-   "ja": "阿倍野区・東住吉区が分区され、第二次住吉区が発足する",
-   "en": "Two wards are divided, and the Second Sumiyoshi Ward is established.",
+   "ja": "阿倍野区・東住吉区の分区に伴い第二次住吉区が発足する",
+   "en": "The second Sumiyoshi Ward is established as two wards are divided.",
    "quote": "1943年4月1日 - 阿倍野区・東住吉区を分区。一部地域を西成区へ分離。粉浜を住吉区に編入。第二次住吉区発足。旧第一出張所庁舎を区役所とする。",
    "source": "S2"
   },
   {
    "year": 1974,
-   "ja": "住之江区が分区され、第三次住吉区が発足し現行区域となる",
-   "en": "A ward is divided, and the Third Sumiyoshi Ward is established, taking its current area.",
+   "ja": "住之江区の分区に伴い第三次住吉区が発足し、現行区域となる",
+   "en": "The third Sumiyoshi Ward is established as a ward is divided, and its current boundaries take effect.",
    "quote": "1974年7月22日 - 住之江区を分区。第三次住吉区が発足し、現行区域となる。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "古代には住吉津と住吉大社が栄えた。",
-   "en": "In ancient times, Suminoe no Tsu and a major shrine flourished.",
+   "ja": "古代には住吉津とそれを護る住吉大社が栄えた。",
+   "en": "In ancient times, Suminoe no tsu and a major shrine that protected it flourished.",
    "quotes": [
     "古代には住吉津（すみのえのつ）とそれを護る住吉大社が栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "古代の住吉津と住吉大社",
+   "title_en": "Ancient Suminoe no Tsu and a well-known shrine"
   },
   {
-   "ja": "中世には南朝の後村上天皇の御座所が約10年間置かれ、南朝の拠点となった。",
-   "en": "In the medieval period, the seat of a Southern Court emperor was set up for about 10 years, making the area a Southern Court base.",
+   "ja": "中世には住之江殿に南朝の後村上天皇の御座所が約10年間置かれ、南朝の拠点となった。",
+   "en": "In medieval times, a residence was used for about 10 years as the imperial seat of an emperor of the Southern Court, and it became a base of the Southern Court.",
    "quotes": [
     "中世には、住吉大社宮司の津守氏の館の住之江殿（正印殿）に南朝の後村上天皇の御座所（皇宮）が約10年間置かれ（住吉行宮）、南朝の拠点となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "中世の住之江殿と南朝の拠点",
+   "title_en": "Medieval residence and Southern Court base"
   },
   {
-   "ja": "中近世以降は沿岸部で新田開発が盛んに行われた。",
-   "en": "From the medieval and early modern periods onward, new rice field development was actively carried out along the coast.",
+   "ja": "1940年6月に万代池公園が開園した。",
+   "en": "A park opened in June 1940.",
    "quotes": [
-    "中近世以降は住吉郡東部の平野郷が栄え、住吉津の面影が消えた沿岸部では代わって新田開発が盛んに行われた。"
+    "1940年6月 - 万代池公園が開園。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1940年6月の万代池公園開園",
+   "title_en": "Park opening in June 1940"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The first Sumiyoshi Ward is established as 12 towns and villages are merged into Osaka City."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

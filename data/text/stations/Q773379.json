@@ -2,7 +2,7 @@
  "station_id": "Q773379",
  "name_ja": "長篠城駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -178,5 +178,81 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "長篠城駅",
+  "kana": "ながしのじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "長篠の戦いに関連する長篠城にちなむ駅",
+   "en": "Station Named for Nagashinojō and Its Battle",
+   "quotes": [
+    "駅名は、駅付近に位置し、長篠の戦いに関連する城・長篠城にちなむ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "戦国時代には山家三方衆の奥平氏や菅沼氏が長篠城を拠点に支配した。1575年の長篠の戦いでは、織田信長・徳川家康連合軍が武田勝頼軍を破った。",
+   "en": "During the Sengoku period, local clans of the Yamaga and Mikata groups ruled from Nagashinojō. In 1575, a combined force of two warlords defeated the army of a rival warlord in the 1575 battle.",
+   "quotes": [
+    "戦国時代、山家三方衆の奥平氏や菅沼氏が、亀山城や長篠城を拠点に支配した。",
+    "1575年（天正3年）の長篠の戦いでは、織田信長・徳川家康連合軍が武田勝頼軍を破った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長篠城駅",
+    108595733
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "愛知県新城市にある、東海旅客鉄道（JR東海）飯田線の駅である。駅周辺には長篠城址や国道151号、国道257号などがある。",
+     "quotes": [
+      "長篠城駅（ながしのじょうえき）は、愛知県新城市長篠字森下にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+      "長篠城址",
+      "国道151号",
+      "国道257号"
+     ]
+    }
+   }
+  ]
+ }
 }

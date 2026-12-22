@@ -2,7 +2,7 @@
  "station_id": "Q5510343",
  "name_ja": "福生駅",
  "town": "Q317813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -325,5 +325,78 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "福生駅",
+  "kana": "ふっさえき"
+ },
+ "story": {
+  "title": {
+   "ja": "福生市の中心街にある駅",
+   "en": "A station in central Fussa City",
+   "quotes": [
+    "駅周辺は福生市の中心街で"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "福生駅の周りは、近世期頃までにほぼ現在の市域と重なる福生村と熊川村があった地域である。両村は1940年に合併して町制を施行し、福生町となる。",
+   "en": "Around Fussa Station is the area where Fussa Village and Kumagawa Village existed until around the early modern period, and they largely overlap with the present city area. The two villages merged in 1940 and were given town status, becoming Fussa Town.",
+   "quotes": [
+    "近世期頃までにほぼ現在の市域と重なる2村が成立した。福生村と熊川村である。",
+    "福生村、熊川村が合併し、町制を施行。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "福生駅は東京都福生市にあるJR東日本青梅線の駅である。駅周辺は福生市の中心街で、東口ロータリー周辺は多くのファーストフード店と消費者金融店舗などが入るビルがある。",
+   "en": "Fussa Station is a station on the JR East Ōme Line in Fussa City, Tokyo. The station area is the center of Fussa City, and the area around the east exit rotary has many fast-food restaurants and a building housing consumer finance shops.",
+   "quotes": [
+    "東京都福生市本町にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "駅周辺は福生市の中心街で",
+    "東口ロータリー周辺は多くのファーストフード店と消費者金融店舗などが入るビルがある"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "福生駅",
+    111898523
+   ],
+   [
+    "福生市",
+    111760851
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福生市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%9F%E5%B8%82",
+    "revision": 111760851,
+    "revision_time": "2026-11-14T02:59:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E7%94%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表（明治以降）"
+    ],
+    "qid": "Q317813",
+    "chars": 3014
+   }
+  ],
+  "dropped": []
+ }
 }

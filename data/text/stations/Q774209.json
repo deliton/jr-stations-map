@@ -2,7 +2,7 @@
  "station_id": "Q774209",
  "name_ja": "三河槙原駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -191,5 +191,104 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三河槙原駅",
+  "kana": "みかわまきはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅があるドウデイは、駅ができた大正時代に集落が形成された場所である。",
+   "en": "The station stands in a settlement that formed in the early twentieth century, when the station was built.",
+   "quotes": [
+    "駅があるのはドウデイという集落である。",
+    "豊川の支流宇連川（三輪川）の右岸にあり、駅ができた大正時代に集落が形成された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三河槙原駅は愛知県新城市にある、JR東海飯田線の駅である。駅東側の道路を進んだ先に愛知県民の森がある。",
+   "en": "Mikawa-Makihara Station is a station on the JR Central Iida Line in Shinshiro, Aichi Prefecture. Past the road on the east side of the station is a prefectural forest park.",
+   "quotes": [
+    "三河槙原駅（みかわまきはらえき）は、愛知県新城市豊岡字ドウデイにある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "愛知県民の森は、駅東側の道路を進んでいった先にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三河槙原駅",
+    108712084
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鳳来寺鉄道による開設と国有化",
+     "quotes": [
+      "鳳来寺鉄道によって1923年（大正12年）に開設された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "中間駅",
+     "text": "中間駅は、飯田線の途中駅の一つを指す語である。",
+     "quotes": [
+      "豊橋駅（愛知県）と辰野駅（長野県）を結ぶ飯田線の途中駅（中間駅）の一つである。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "CTC",
+     "text": "CTCは列車集中制御装置の略称である。",
+     "quotes": [
+      "1984年（昭和59年）2月24日：飯田線南部への列車集中制御装置 (CTC) 導入に伴い、無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

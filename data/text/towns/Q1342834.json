@@ -2,7 +2,7 @@
  "town_id": "Q1342834",
  "name_ja": "東庄町",
  "name_en": "Tōnoshō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,7 @@
   {
    "year": 1955,
    "ja": "笹川町・橘村・神代村・東城村の1町3村が合併し、東庄町が発足する。",
-   "en": "Sasagawa Town and three villages, including Tōjō Village, merge to form Tōnoshō-machi.",
+   "en": null,
    "quote": "1955年（昭和30年）7月20日 - 笹川町・橘村・神代村・東城村の1町3村が合併し、東庄町が発足。",
    "source": "S2"
   }
@@ -69,7 +69,9 @@
    "quotes": [
     "平安時代中期、長元2年（1029年）の平忠常の乱で房総一帯が平忠常の支配下に入り、当町の中央部に残る大友城跡を忠常の居城に比定する説もある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "平忠常の乱と房総支配",
+   "title_en": "Taira no Tadatsune Rebellion and Boso Control"
   },
   {
    "ja": "平安時代末期以来、20年に1度の銚子外川浜までの神輿行列が渡御する神幸祭が今なお続けられている。",
@@ -77,15 +79,19 @@
    "quotes": [
     "この神社の沿革は古代に遡るもので、平安時代末期以来20年に1度の銚子外川浜までの神輿行列が渡御する神幸祭が今なお続けられている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "神幸祭の神輿行列",
+   "title_en": "Divine Procession of the Portable Shrine"
   },
   {
    "ja": "1971年（昭和46年）3月に、利根川河口堰が完成した。",
-   "en": "In 1971 (Shōwa 46), a weir at the mouth of a major river was completed.",
+   "en": "In March 1971, a barrage at the mouth of a major river is completed.",
    "quotes": [
     "1971年（昭和46年）3月に、当町と利根川対岸の神栖市にまたがる塩害防止と水資源確保を目的とした全長約1キロメートルの河口堰である利根川河口堰が完成した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "利根川河口堰の完成",
+   "title_en": "Completion of the Tone River Estuary Weir"
   }
  ],
  "dropped": [
@@ -99,7 +105,15 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "One town and three villages, Sasakawa, Tachibana, Kujiro and Tōjō, merge to form Tōnoshō."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

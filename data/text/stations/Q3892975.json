@@ -2,7 +2,7 @@
  "station_id": "Q3892975",
  "name_ja": "陸中大橋駅",
  "town": "Q329790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸中大橋駅",
+  "kana": "りくちゅうおおはしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "陸中大橋駅は、岩手県釜石市にある東日本旅客鉄道（JR東日本）釜石線の駅である。駅の周辺には民家が数軒、商店が1軒ある。",
+   "en": "Rikuchū-Ōhashi Station is a station on the Kamaishi Line of JR East in Kamaishi, Iwate Prefecture. The area around the station has a few houses and one shop.",
+   "quotes": [
+    "陸中大橋駅（りくちゅうおおはしえき）は、岩手県釜石市甲子町（かっしちょう）にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "民家が数軒、商店が1軒ある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "釜石艦砲射撃",
+    "reading": null,
+    "term_en": "Kamaishi naval bombardment",
+    "ja": "太平洋戦争末期に2度の艦砲射撃で市街地と製鐵所が壊滅的な被害を受けた出来事である。",
+    "en": "A bombardment in the final stage of the Pacific War, in which two naval shellings caused catastrophic damage to the urban area and the steel works.",
+    "quotes": [
+     "1945年（昭和20年）7月14日・8月9日 - 太平洋戦争末期に2度の艦砲射撃で市街地、製鐵所が壊滅的な被害を受ける（釜石艦砲射撃）。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "北の鉄人",
+    "reading": null,
+    "term_en": "Iron Men of the North",
+    "ja": "新日鉄釜石ラグビー部が、1978年から1984年にかけての日本選手権7連覇の強さから呼ばれた愛称である。",
+    "en": "A nickname for the Nippon Steel Kamaishi rugby team, given for its seven consecutive All-Japan Championship titles from 1978 to 1984.",
+    "quotes": [
+     "新日鉄釜石ラグビー部は、1978年から1984年にかけて日本選手権7連覇を達成し、その強さから「北の鉄人」と呼ばれ、日本ラグビー史に一時代を築いたチームとなった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸中大橋駅",
+    107521816
+   ],
+   [
+    "釜石市",
+    112228919
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "釜石市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%9C%E7%9F%B3%E5%B8%82",
+    "revision": 112228919,
+    "revision_time": "2026-12-20T15:14:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%9C%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q329790",
+    "chars": 2170
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄鉱石の積み出しで賑わった駅周辺の歴史",
+     "quotes": [
+      "かつては鉄鉱石の積み出しで賑わい、鉱山住宅が軒を連ねていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "陸中大橋駅の周辺は、かつて鉄鉱石の積み出しで賑わい、鉱山住宅が軒を連ねていた場所である。",
+     "quotes": [
+      "かつては鉄鉱石の積み出しで賑わい、鉱山住宅が軒を連ねていた。"
+     ]
+    }
+   }
+  ]
+ }
 }

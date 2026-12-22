@@ -2,7 +2,7 @@
  "station_id": "Q871556",
  "name_ja": "原駅",
  "town": "Q241037",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -210,7 +210,7 @@
   {
    "year": 2008,
    "ja": "ICカード「TOICA」の利用が可能となる。",
-   "en": null,
+   "en": "Use of the IC card TOICA becomes available.",
    "quote": "3月1日：ICカード「TOICA」の利用が可能となる。",
    "source": "S1"
   },
@@ -231,5 +231,104 @@
    "item": "IC card 「TOICA」 becomes usable."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "原駅",
+  "kana": "はらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "原駅は、かつて東海道の原宿として栄えた沼津市の原地区にある。かつての所在地は駅名と同名の原町であったが、原町は1968年（昭和43年）に沼津市に統合され消滅している。",
+   "en": "Hara Station is in the Hara area of Numazu, which once thrived as Harajuku on the old highway. Its former site was in Harumachi, which had the same name as the station, but Harumachi was merged into Numazu in 1968 and ceased to exist.",
+   "quotes": [
+    "駅は、かつて東海道の原宿として栄えた沼津市の原地区にある。",
+    "かつての所在地は駅名と同名の原町であったが、原町は1968年（昭和43年）に沼津市に統合され消滅している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "原駅は東海旅客鉄道（JR東海）と日本貨物鉄道（JR貨物）が共同で使用する東海道本線の駅である。2025年6月1日からは無人化されている。",
+   "en": "Hara Station is on the Tōkaidō Main Line and is shared by JR Central and JR Freight. It has been unstaffed since June 1, 2025.",
+   "quotes": [
+    "原駅（はらえき）は、静岡県沼津市原にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+    "2025年（令和7年）6月1日：お客様サポートサービスおよびサポートつき指定席券売機を導入し、無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1948,
+   "quote": "1948年（昭和23年）3月：2代目の現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "原駅 (静岡県)",
+    110536441
+   ],
+   [
+    "沼津市",
+    112200324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "沼津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B2%BC%E6%B4%A5%E5%B8%82",
+    "revision": 112200324,
+    "revision_time": "2026-12-18T11:29:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B2%BC%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害史",
+     "歴史 / 石油コンビナート反対運動",
+     "歴史 / 千本松原",
+     "歴史 / ディアナ号沈没",
+     "歴史 / 町興し",
+     "歴史 / 治安・風紀の維持"
+    ],
+    "qid": "Q241037",
+    "chars": 5642
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東海道の原宿と原町の歴史",
+     "quotes": [
+      "駅は、かつて東海道の原宿として栄えた沼津市の原地区にある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "原宿",
+     "text": "原宿は東海道の宿場として栄えた場所である。",
+     "quotes": [
+      "駅は、かつて東海道の原宿として栄えた沼津市の原地区にある。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

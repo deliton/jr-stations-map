@@ -2,7 +2,7 @@
  "station_id": "Q874047",
  "name_ja": "新白岡駅",
  "town": "Q1345322",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -115,7 +115,7 @@
   {
    "year": 1987,
    "ja": "駅名が「新白岡」と決定される。",
-   "en": "The station name is set as Shin-Shiraoka.",
+   "en": "The station name is decided as \"New Shiraoka.\"",
    "quote": "1月7日：駅名を「新白岡」と決定。なお、建設中当時の仮駅名は「北白岡」だった。",
    "source": "S1"
   },
@@ -150,7 +150,7 @@
   {
    "year": 2015,
    "ja": "所在地が野牛から新白岡七丁目に変更される。",
-   "en": "The address changes from a former local area to Shin-Shiraoka.",
+   "en": "The address changes from a former district to New Shiraoka.",
    "quote": "2015年（平成27年）10月17日：前日に野牛・高岩土地区画整理事業の換地処分が公告されたことに伴い、施行区域で町名地番変更が行われ、所在地が野牛から新白岡七丁目に変更される。",
    "source": "S1"
   }
@@ -192,5 +192,116 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新白岡駅",
+  "kana": "しんしらおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新白岡駅の開業",
+   "en": "Opening of Shin-Shiraoka Station",
+   "quotes": [
+    "1987年（昭和62年）4月13日 - 新白岡駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新白岡駅は埼玉県白岡市にある、東日本旅客鉄道（JR東日本）の駅である。線路名称上は東北本線であるが、宇都宮線として案内される路線が乗り入れている。東口・西口ともパークアンドライドを目的としたコインパーキングが多く立地する。",
+   "en": "Shin-Shiraoka Station is a station in Shiraoka, Saitama Prefecture, operated by JR East. Although its track designation is the Tōhoku Main Line, a service guided as the Utsunomiya Line runs through it. Both the east and west exits have many coin parking lots aimed at park-and-ride use.",
+   "quotes": [
+    "新白岡駅（しんしらおかえき）は、埼玉県白岡市新白岡七丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。",
+    "東口・西口ともパークアンドライドを目的としたコインパーキングが多く立地する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宇都宮線",
+    "reading": null,
+    "term_en": "Utsunomiya Line",
+    "ja": "東北本線の線路を、運転系統上・旅客案内上は宇都宮線として案内する。",
+    "en": "The Tōhoku Main Line tracks are guided as the Utsunomiya Line in terms of train operation and passenger information.",
+    "quotes": [
+     "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新白岡駅",
+    109407964
+   ],
+   [
+    "白岡市",
+    111600677
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B2%A1%E5%B8%82",
+    "revision": 111600677,
+    "revision_time": "2026-11-01T09:23:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1345322",
+    "chars": 991
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新白岡駅の周りは、明治の町村制施行後に南埼玉郡の村々が分かれていた地域である。1910年には東北本線白岡駅が開業している。",
+     "quotes": [
+      "1889年（明治22年）4月1日 - 町村制施行に伴い、南埼玉郡に以下の11村が成立。",
+      "1910年（明治43年）2月11日 - 白岡信号所が駅に改修され、東北本線白岡駅が開業する。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "新白岡駅",
+     "en": "Shin-Shiraoka Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "白岡市",
+     "en": "Shiraoka"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "宇都宮線",
+     "en": "Utsunomiya Line"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

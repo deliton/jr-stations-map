@@ -2,7 +2,7 @@
  "station_id": "Q899549",
  "name_ja": "八幡浜駅",
  "town": "Q200603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八幡浜駅",
+  "kana": "やわたはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "八幡浜は九州と四国を結ぶ連絡港として発展した。第二次大戦後は水産業が飛躍的な発展を遂げ、トロール漁業の基地として全国に名を広めた。",
+   "en": "Yawatahama developed as a link port connecting Kyushu and Shikoku. After World War II, its fishing industry grew dramatically, and it made its name nationwide as a base for trawl fishing.",
+   "quotes": [
+    "第二次大戦後、水産業は飛躍的な発展を遂げ、トロール漁業の基地として、その名を全国に広めた。",
+    "九州と四国を結ぶフェリー航路が新設され、連絡港として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "八幡浜駅は愛媛県八幡浜市にあり、予讃線の駅である。全特急列車が停車し、九州方面へのフェリー航路および佐田岬半島方面への路線バスの乗換駅でもある。",
+   "en": "Yawatahama Station is in Yawatahama, Ehime Prefecture, and is a station on the Yosan Line. All limited express trains stop here. It is also a transfer station for ferries to Kyushu and for local buses to the Sadamisaki Peninsula.",
+   "quotes": [
+    "八幡浜駅（やわたはまえき）は、愛媛県八幡浜市江戸岡にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "八幡浜市の代表駅で、全特急列車が停車する。また、観光列車・伊予灘ものがたりの1往復が発着する。九州方面へのフェリー航路および、佐田岬半島（三崎港）方面への路線バスの乗換駅でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八幡浜駅",
+    112059280
+   ],
+   [
+    "八幡浜市",
+    112225819
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82",
+    "revision": 112225819,
+    "revision_time": "2026-12-20T10:45:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名重複の問題",
+     "歴史 / 沿革 / 1950年代 - 1960年代",
+     "歴史 / 沿革 / 1970年代 - 1980年代"
+    ],
+    "qid": "Q200603",
+    "chars": 855
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と港町の発展",
+     "quotes": [
+      "1939年（昭和14年）2月6日：国鉄の駅として開業する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "貨物の取扱",
+     "text": "貨物の取扱とは、駅で貨物を扱う業務である。",
+     "quotes": [
+      "1987年（昭和62年）",
+      "3月31日：貨物の取扱を再開する。但し、蜜柑の出荷時期に限定した取扱で、臨時貨物列車のみの設定とされた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

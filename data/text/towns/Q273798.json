@@ -2,7 +2,7 @@
  "town_id": "Q273798",
  "name_ja": "成田市",
  "name_en": "Narita",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -69,12 +69,14 @@
  "highlights": [
   {
    "ja": "940年（天慶3年）に新勝寺が創建されたと同寺縁起では記される。成田の地名は1408年（応永15年）の銘に初めて見える。",
-   "en": null,
+   "en": "The temple's founding history records that the temple was established in 940. The place name Narita first appears in an inscription dated 1408.",
    "quotes": [
     "940年（天慶 3年） ： 成田山新勝寺開山（成田山縁起による）正式名称 成田山明王院新護新勝寺。",
     "1408年（応永15年）： 成田村安養寺の聖観音菩薩坐像胎内に「成田郷 応永十五年」の銘が見える。（成田の地名の初見。安養寺の火災により聖観音菩薩は寺台の永興寺に移される。）"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "新勝寺の創建と成田の地名",
+   "title_en": "Temple founding and the name Narita"
   },
   {
    "ja": "船塚古墳は成田ニュータウンに位置し、全国的に有名である。",
@@ -82,15 +84,19 @@
    "quotes": [
     "市域では、成田ニュータウンに位置する船塚古墳が全国的に有名であり、周堀と土堤をめぐらした完全な姿は偉容である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1978年（昭和53年）5月20日に成田国際空港が暫定開港する。",
-   "en": "On May 20, 1978 (Shōwa 53), Narita International Airport opened provisionally.",
+   "en": "On May 20, 1978, Narita International Airport opens provisionally.",
    "quotes": [
     "こうした混乱により予定から5年以上の遅れを経た1978年（昭和53年）5月20日、全国から約13,000人の機動隊員が動員された厳戒態勢の中、現在の成田国際空港が暫定開港した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "成田国際空港の暫定開港",
+   "title_en": "Provisional opening of Narita International Airport"
   }
  ],
  "dropped": [
@@ -147,5 +153,14 @@
    "item": "According to the temple's own history, Shinshō-ji was founded in 940 (Tengyō 3), though the Narita place name first appears in an inscription from 1408 (Ōei 15), the first time it is seen at this station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "船塚古墳の位置と知名度"
+  }
+ ],
+ "retranslated": 2
 }

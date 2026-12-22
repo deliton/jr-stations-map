@@ -2,7 +2,7 @@
  "station_id": "Q801229",
  "name_ja": "長津田駅",
  "town": "Q38283",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -513,6 +513,108 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Nagatsuta Station is a station in Midori Ward, Yokohama, Kanagawa Prefecture, operated by JR East, JR Freight and Tokyu Corporation. The reading of the station name is the same as the reading of the place name specified by Yokohama City."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The station is in Midori Ward, Yokohama, Kanagawa Prefecture, and is a station of JR East, JR Freight and Tokyu Corporation."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "長津田駅",
+  "kana": "ながつたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧宿場町から再開発が進む駅周辺",
+   "en": "A station area being redeveloped from a former post town",
+   "quotes": [
+    "南側は大山街道の旧宿場町、北側は住宅地と商業地が入り混じった地域で、2007年（平成19年）以降は駅周辺の再開発が進められている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の南側は大山街道の旧宿場町であり、北側は住宅地と商業地が入り混じった地域である。2007年以降は駅周辺の再開発が進められている。",
+   "en": "The south side of the station is a former post town on a historic highway, and the north side is an area where residential and commercial districts are mixed together. Since 2007, redevelopment around the station has been carried out.",
+   "quotes": [
+    "南側は大山街道の旧宿場町、北側は住宅地と商業地が入り混じった地域で、2007年（平成19年）以降は駅周辺の再開発が進められている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は神奈川県横浜市緑区にあり、JR東日本、JR貨物、東急電鉄の駅である。",
+   "en": "The station is in Midori Ward, Yokohama, Kanagawa Prefecture. It is a station of JR East, JR Freight and Tokyu Corporation.",
+   "quotes": [
+    "長津田駅（ながつたえき）は、神奈川県横浜市緑区長津田四丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・東急電鉄の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "授受線",
+    "reading": null,
+    "term_en": "delivery track",
+    "ja": "授受線は横浜線との新車搬入・搬出に使う線路である。",
+    "en": "The delivery track is the track used to bring new rolling stock in and out with the Yokohama Line.",
+    "quotes": [
+     "構内に横浜線との新車搬入・搬出用の授受線を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長津田駅",
+    111742427
+   ],
+   [
+    "横浜市",
+    112098785
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82",
+    "revision": 112098785,
+    "revision_time": "2026-12-10T13:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 現市域各地の前史",
+     "歴史 / 神奈川開港と都市横浜の誕生・発展",
+     "歴史 / 震災と戦災、接収の時代",
+     "歴史 / 戦後の発展"
+    ],
+    "qid": "Q38283",
+    "chars": 6078
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Redevelopment From a Former Post Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

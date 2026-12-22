@@ -12,8 +12,8 @@ struct HistoryDataTests {
         VALUES ('T1', 0, '1934年、台風が来た。', 'In 1934, a typhoon came.', 'S2');
         INSERT INTO town_highlight (town_id, seq, body_ja, body_en, source_id)
         VALUES ('T1', 1, '南は商人の町だった。', NULL, 'S2');
-        INSERT INTO story (id, title_ja, title_en, intro_ja, intro_en)
-        VALUES ('S1', '門のそば', 'Beside the gate', '寺に近い。', NULL);
+        INSERT INTO story (id, title_ja, title_en, intro_ja, intro_en, source_ids)
+        VALUES ('S1', '門のそば', 'Beside the gate', '寺に近い。', NULL, 'S1 S2');
         """
 
     static func make(latest: Bool) throws -> StationLibrary {

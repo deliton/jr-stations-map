@@ -2,7 +2,7 @@
  "station_id": "Q553855",
  "name_ja": "千倉駅",
  "town": "Q873521",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -247,5 +247,99 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "千倉駅",
+  "kana": "ちくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧千倉町の中心駅",
+   "en": "Central station of former Chikura Town",
+   "quotes": [
+    "旧千倉町の中心駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "千倉駅の周りは旧千倉町の中心駅である。千倉町は2006年（平成18年）3月20日に南房総市が発足した際に合併した町の一つである。",
+   "en": "Chikura Station is the central station of the former Chikura Town. Chikura Town was one of the towns that merged when Minamiboso City was founded on March 20, 2006.",
+   "quotes": [
+    "旧千倉町の中心駅である。",
+    "2006年（平成18年）3月20日に安房郡富浦町、富山町、三芳村、白浜町、千倉町、丸山町、和田町が合併し、南房総市が発足した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "千倉駅は千葉県南房総市にあり、東日本旅客鉄道（JR東日本）内房線の駅である。千葉県および関東地方の最南端に位置する駅である。",
+   "en": "Chikura Station is in Minamiboso, Chiba Prefecture, and is a station on the Uchibō Line operated by JR East. It is a station located at the southernmost point of Chiba Prefecture and the Kanto region.",
+   "quotes": [
+    "千倉駅（ちくらえき）は、千葉県南房総市千倉町瀬戸にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "千葉県および関東地方の最南端に位置する駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駆け込み公共事業",
+    "reading": null,
+    "term_en": "Rush public works projects",
+    "ja": "合併前に役場や小学校などの新築をする事業であり、「駆け込み公共事業」と呼ばれる。",
+    "en": "Public works projects, such as building new town offices or elementary schools before a merger, are called \"rush public works projects.\"",
+    "quotes": [
+     "合併前に役場や小学校などの新築をするいわゆる「駆け込み公共事業」についても、2003年9月30日に館山市議会が駆け込み事業の抑制促す決議をするなど、同市以外の8町村が対立した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千倉駅",
+    111927066
+   ],
+   [
+    "南房総市",
+    111861417
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南房総市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82",
+    "revision": 111861417,
+    "revision_time": "2026-11-22T08:34:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併の経緯"
+    ],
+    "qid": "Q873521",
+    "chars": 2128
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2007,
+     "quote": "8月9日：当駅の合築駅および観光案内所の一般供用開始。"
+    }
+   }
+  ]
+ }
 }

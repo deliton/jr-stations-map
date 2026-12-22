@@ -2,7 +2,7 @@
  "station_id": "Q844706",
  "name_ja": "古淵駅",
  "town": "Q11411427",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,5 +130,79 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "古淵駅",
+  "kana": "こぶちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "古淵は元は相模国高座郡淵野辺村の一部である。近隣に鉄道の駅が設けられなかったことから、それ以上の発展は見られなかった。",
+   "en": "Kobuchi was originally part of Fuchinobe Village in a former province of Japan. Because no railway station was built nearby, it saw no further development.",
+   "quotes": [
+    "元は相模国高座郡淵野辺村の一部。",
+    "しかし近隣に鉄道の駅が設けられなかったことから、それ以上の発展は見られなかった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "古淵駅は神奈川県相模原市南区にある、東日本旅客鉄道（JR東日本）横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
+   "en": "Kobuchi Station is a station on the Yokohama Line operated by JR East, in Minami Ward, Sagamihara, Kanagawa Prefecture. Services running to and from Higashi-Kanagawa Station, and trains that run through Yokohama Station onto the Negishi Line, stop here.",
+   "quotes": [
+    "神奈川県相模原市南区古淵二丁目にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
+    "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "古淵駅",
+    109916301
+   ],
+   [
+    "古淵",
+    108190309
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "古淵",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E6%B7%B5",
+    "revision": 108190309,
+    "revision_time": "2026-01-28T17:15:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%A4%E6%B7%B5&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11411427",
+    "chars": 715
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の駅が設けられなかった地域",
+     "quotes": [
+      "しかし近隣に鉄道の駅が設けられなかったことから、それ以上の発展は見られなかった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

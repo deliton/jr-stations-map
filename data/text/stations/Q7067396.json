@@ -2,7 +2,7 @@
  "station_id": "Q7067396",
  "name_ja": "野里駅",
  "town": "Q209801",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,7 +195,7 @@
  ],
  "about": {
   "ja": "野里駅は、兵庫県姫路市西中島にある、西日本旅客鉄道（JR西日本）播但線の駅である。1894年に播但鉄道の駅として開設された。",
-  "en": "Nozato Station is a station on the Bantan Line of JR West in Nishinakajima, Himeji, Hyōgo Prefecture. It opened in 1894 as a station of the Bantan Railway.",
+  "en": "Nozato Station is a station on the Bantan Line operated by JR West in Himeji, Hyōgo Prefecture. It opened in 1894 as a station of a former private railway.",
   "quotes": [
    "野里駅（のざとえき）は、兵庫県姫路市西中島にある、西日本旅客鉄道（JR西日本）播但線の駅である。",
    "1894年（明治27年）7月26日：播但鉄道の駅として姫路駅 - 寺前駅間開通時に開設。旅客・貨物取扱開始。"
@@ -350,7 +350,7 @@
    "reading": null,
    "term_en": "Nozato",
    "ja": "「野里」の指す範囲は広く姫路城から北北東方向を指す。",
-   "en": "The area covered by \"Nozato\" is broad, extending north-northeast from Himeji Castle.",
+   "en": "The area covered by the name 'Nozato' is wide, extending north-northeast from Himeji Castle.",
    "quotes": [
     "「野里」の指す範囲は広く姫路城から北北東方向を指す。"
    ],
@@ -368,6 +368,123 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From 'Ōno Hamlet' to 'Nozato'"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Nozato was called 'Ōno Hamlet' in the Harima Fudoki, an ancient regional gazetteer, and the 'ō' at its head was dropped, so it became 'Nozato,' it is said. Around the station, the former Toyobo spinning mill site was later redeveloped into an area with a well-known local nickname."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "野里駅",
+  "kana": "のざとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "「大野の里」から「野里」へ",
+   "en": "From Ōno Hamlet to Nozato",
+   "quotes": [
+    "野里の一帯は『播磨国風土記』においては「大野の里」と呼ばれていた。この頭の「大」が取れて「野里」となったと言う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "野里の一帯は『播磨国風土記』では「大野の里」と呼ばれ、その頭の「大」が取れて「野里」となったという。駅の周りは後に東洋紡績工場跡地が再開発され「花北」と通称される一帯となった。",
+   "en": null,
+   "quotes": [
+    "野里の一帯は『播磨国風土記』においては「大野の里」と呼ばれていた。この頭の「大」が取れて「野里」となったと言う。",
+    "後に現在地西方の東洋紡績工場跡地が再開発され「花北」と通称される一帯となり、高架化に際して花北東側に当たる現在地に移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は兵庫県姫路市西中島にあり、西日本旅客鉄道（JR西日本）播但線の駅である。",
+   "en": "The station is located in Himeji, Hyōgo Prefecture, and is a station on the Bantan Line operated by JR West.",
+   "quotes": [
+    "野里駅（のざとえき）は、兵庫県姫路市西中島にある、西日本旅客鉄道（JR西日本）播但線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "副核",
+    "reading": null,
+    "term_en": "sub-core",
+    "ja": "「副核」は、姫路市都市計画マスタープランにおいて、当駅周辺が主核たる姫路駅に対する姫路市北部地域での位置付けを示す語である。",
+    "en": "'Sub-core' is a term in the city's urban planning master plan for Himeji. It describes the position of the area around this station in the northern part of Himeji City, relative to Himeji Station, the main core.",
+    "quotes": [
+     "2015年（平成27年）3月に改定した「姫路市都市計画マスタープラン」において、当駅周辺は「主核」たる姫路駅に対する、姫路市北部地域における「副核」として位置付けられている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ラモート合併",
+    "reading": null,
+    "term_en": "1946 Himeji merger named after an American officer",
+    "ja": "1946年の姫路市の合併は、GHQ指揮下でアメリカ第31軍政部部長のニコラス・D・ラモート中佐が関与したことから「ラモート合併」と称される。",
+    "en": "The 1946 merger of Himeji City is called the 'Ramote merger' because an American lieutenant colonel who headed the 31st Military Government Section under the General Headquarters (GHQ) was involved in it.",
+    "quotes": [
+     "1946年の合併はGHQ指揮下でアメリカ第31軍政部部長のニコラス・D・ラモート中佐が関与したことから「ラモート合併」と称される（後述）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野里駅",
+    106950609
+   ],
+   [
+    "姫路市",
+    112203850
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姫路市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82",
+    "revision": 112203850,
+    "revision_time": "2026-12-18T16:52:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%AB%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 姫路市の「区」",
+     "歴史 / 行政区域の変遷 / 政令指定都市への移行",
+     "歴史 / 行政区域の変遷 / 本町68番地",
+     "景勝地・旧跡・文化・観光・温泉・娯楽 / その他歴史的建造物",
+     "出身者 / 歴史上の人物"
+    ],
+    "qid": "Q209801",
+    "chars": 4526
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "Japanese left in English",
+    "item": "The Nozato area was called Ōno Hamlet in the Harima Fudoki, and when its initial 大 was dropped it became Nozato. Around the station, the former Toyobo spinning mill site was later redeveloped into an area with a local nickname."
+   }
+  ]
+ },
+ "retranslated": 2
 }

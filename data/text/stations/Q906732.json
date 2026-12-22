@@ -2,7 +2,7 @@
  "station_id": "Q906732",
  "name_ja": "成田空港駅",
  "town": "Q47392891",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,5 +200,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "成田空港駅",
+  "kana": "なりたくうこうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当地は1875年に牧場が開設されて集落が形成された地域である。成田空港問題では、御料牧場が空港用地に供される一方、県の要望によって居住区は敷地から外された。",
+   "en": "This area is one where a settlement formed after a ranch was opened here in 1875. In the airport dispute, the Imperial Household Ranch was made available as airport land, while at the prefecture's request the residential area was excluded from the site.",
+   "quotes": [
+    "1875年に下総牧羊場・取香種畜場（後の宮内庁下総御料牧場）が開設されたことにより、次第に集落が形成されていった。",
+    "成田空港問題では、御料牧場が空港用地に供される一方、県の要望によって居住区は敷地から外された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は千葉県成田市にあるJR東日本と京成電鉄の駅で、成田国際空港第1ターミナル内に位置する。JR東日本の成田線（空港支線）と京成電鉄の本線・成田空港線が乗り入れており、いずれも当駅が終点となっている。",
+   "en": "This station is a JR East and Keisei Electric Railway station in Narita, Chiba Prefecture, located inside Terminal 1 of the airport. The JR East Narita Line (airport branch line) and the Keisei main line and airport line run into it, and all of them terminate at this station.",
+   "quotes": [
+    "成田空港駅（なりたくうこうえき）は、千葉県成田市三里塚御料牧場にある、東日本旅客鉄道（JR東日本）と京成電鉄の駅である。",
+    "成田国際空港第1ターミナル内に位置し、両社とも「成田第1ターミナル」の副名称を付与している。",
+    "当駅にはJR東日本の成田線（空港支線）と、京成電鉄の本線ならびに成田空港線（成田スカイアクセス線）が乗り入れており、いずれも当駅が終点となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "成田空港駅",
+    112162625
+   ],
+   [
+    "三里塚 (成田市)",
+    111551944
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三里塚 (成田市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E9%87%8C%E5%A1%9A_%28%E6%88%90%E7%94%B0%E5%B8%82%29",
+    "revision": 111551944,
+    "revision_time": "2026-10-28T10:53:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E9%87%8C%E5%A1%9A+%28%E6%88%90%E7%94%B0%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q47392891",
+    "chars": 532
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "御料牧場から広がった三里塚の集落",
+     "quotes": [
+      "1875年に下総牧羊場・取香種畜場（後の宮内庁下総御料牧場）が開設されたことにより、次第に集落が形成されていった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

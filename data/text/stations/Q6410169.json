@@ -2,7 +2,7 @@
  "station_id": "Q6410169",
  "name_ja": "欽明路駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -78,6 +78,110 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "玖珂町",
+    "en": "Kuga Town"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Kimmeiji Station was once a locality in Kuga Town, Yamaguchi Prefecture. Nearby is a community center built on the site of a former branch elementary school."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "欽明路駅",
+  "kana": "きんめいじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元の請願で新設された駅",
+   "en": "Station Newly Built on Local Petition",
+   "quotes": [
+    "地元の新駅設置期成同盟会が総工費2500万円を全額負担して建設された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "欽明路駅の周辺は、かつて山口県玖珂郡玖珂町中野口であった。周辺には玖珂小学校中野口分校の跡地を利用したコミュニティセンターがある。",
+   "en": null,
+   "quotes": [
+    "当時の所在地表示は山口県玖珂郡玖珂町（くがちょう）中野口であった。",
+    "玖珂東部コミュニティセンター - 玖珂小学校中野口分校跡（1972年廃校）に設けられたコミュニティセンター"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "欽明路駅",
+    110551819
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "欽明路駅は岩国市玖珂町にあり、西日本旅客鉄道（JR西日本）岩徳線の駅である。駅の周辺には「山賊」をコンセプトとしたいろり山賊 玖珂店があり、国道2号が通る。",
+     "quotes": [
+      "欽明路駅（きんめいじえき）は、山口県岩国市玖珂町（くがまち）中野口にある、西日本旅客鉄道（JR西日本）岩徳線の駅。",
+      "いろり山賊 玖珂店 - 「山賊」をコンセプトとしたレストラン",
+      "国道2号"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "くがちょう",
+     "en": "Kuga Town"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Kimmeiji Station was once a district of Kuga Town, Yamaguchi Prefecture."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6069716",
  "name_ja": "入広瀬駅",
  "town": "Q850352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "入広瀬駅",
+  "kana": "いりひろせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧入広瀬村時代からの地域の中心地",
+   "en": "Area's center since the former Irihirose Village days",
+   "quotes": [
+    "駅から徒歩数分のところに市の入広瀬庁舎や小学校があり、旧入広瀬村時代からの地域の中心地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は旧入広瀬村時代に村長のもとで観光開発が進められ、寿和温泉をはじめとする多くの観光施設や大都市住民向けのセカンドハウスが整備された地域である。",
+   "en": "Around the station, tourism development was pushed forward under the mayor of the former Irihirose Village, and many tourist facilities, including a hot spring, and second homes for residents of large cities were built.",
+   "quotes": [
+    "周辺エリアは入広瀬村時代に当時の村長によって観光開発が盛んに進められ、寿和温泉をはじめとする多くの観光施設や、大都市住民向けのセカンドハウスが整備された（詳細は入広瀬村#名所・旧跡・観光スポット・祭事・催事）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1988,
+   "quote": "12月6日：現駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "入広瀬駅",
+    106665303
+   ],
+   [
+    "魚沼市",
+    112197927
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "魚沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B2%BC%E5%B8%82",
+    "revision": 112197927,
+    "revision_time": "2026-12-18T08:14:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AD%9A%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 過去の市外局番・市内局番の桁数変更等",
+     "電話番号の市外局番及びMA、電話関連の歴史等 / 車庫証明"
+    ],
+    "qid": "Q850352",
+    "chars": 1656
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "入広瀬駅は新潟県魚沼市大栃山にあり、東日本旅客鉄道の只見線の駅である。現在の駅舎は1988年に竣工したものである。駅から徒歩数分のところには市の入広瀬庁舎や小学校がある。",
+     "quotes": [
+      "入広瀬駅（いりひろせえき）は、新潟県魚沼市大栃山にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+      "駅から徒歩数分のところに市の入広瀬庁舎や小学校があり、旧入広瀬村時代からの地域の中心地となっている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "流雪溝",
+     "text": "流雪溝は、雪を流すために灌漑用水を引き入れた施設である。",
+     "quotes": [
+      "1934年（昭和9年）冬、小出島の有志が雪を流すために佐梨川から灌漑用水を引き入れ、これが流雪溝の始まりとされている"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q243863",
  "name_ja": "東大阪市",
  "name_en": "Higashiōsaka",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -49,7 +49,7 @@
   {
    "year": 1967,
    "ja": "布施市、河内市、枚岡市が合併し、東大阪市が発足する。",
-   "en": "Kōchi City and other cities merge to form Higashiōsaka-shi.",
+   "en": "Three neighboring cities merge to form Higashiōsaka.",
    "quote": "1967年（昭和42年）2月1日 : 布施市、河内市、枚岡市が合併し、大阪府下31番目の市として東大阪市が発足。",
    "source": "S2"
   }
@@ -61,7 +61,9 @@
    "quotes": [
     "1934年（昭和9年）9月21日、室戸台風の暴風雨では、強風により楠根小学校、弥刀村小学校の木造校舎が倒壊。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "室戸台風による小学校倒壊",
+   "title_en": "Elementary school collapses in typhoon"
   },
   {
    "ja": "1976年に長堂のメッキ廃液処理場から塩素ガスが発生し、市街地で約100人が入院した。",
@@ -69,15 +71,19 @@
    "quotes": [
     "1976年（昭和51年）3月26日：長堂のメッキ廃液処理場から塩素ガスが発生。市街地に流出して約100人が入院。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "室町時代初期に畠山氏が若江城を築き、河内を統治する拠点とした。",
-   "en": "In the early Muromachi period, a local clan built a castle and made it a base for governing Kōchi.",
+   "en": "In the early Muromachi period, a warrior family builds a castle and uses it as a base to govern the region.",
    "quotes": [
     "室町時代初期、河内守護に任ぜられた畠山氏が若江城を築き、河内を統治する拠点とした。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "畠山氏の若江城築城",
+   "title_en": "Clan builds castle"
   },
   {
    "ja": "若江城付近は大坂夏の陣における若江の戦いの舞台となり、豊臣秀頼方の将木村重成の終焉の地である。",
@@ -85,9 +91,20 @@
    "quotes": [
     "また この付近は大坂夏の陣における若江の戦いの舞台としても知られ豊臣秀頼方の将木村重成の終焉の地でもあることで知られる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "若江の戦いと木村重成の終焉",
+   "title_en": "Battle and death of a samurai general"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "長堂の塩素ガス発生事故"
+  }
+ ],
+ "retranslated": 2
 }

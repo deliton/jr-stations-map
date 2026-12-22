@@ -2,7 +2,7 @@
  "station_id": "Q899349",
  "name_ja": "音別駅",
  "town": "Q271917",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -255,5 +255,100 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "音別駅",
+  "kana": "おんべつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大正年間に三菱商事が木材運搬のための馬車軌道を敷設運用した。1945年には空襲により構内が大破した。",
+   "en": "In the 1912–1926 period, Mitsubishi Corporation laid and operated a horse-drawn tramway to transport timber. In 1945, air raids severely damaged the station grounds.",
+   "quotes": [
+    "大正年間：川西地区の田部ノ沢から当駅西側土場の引込線まで、三菱商事が木材運搬のための馬車軌道を敷設運用。",
+    "1945年（昭和20年）7月14日：空襲により構内大破。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "音別駅は、北海道釧路市音別町にある北海道旅客鉄道（JR北海道）根室本線の駅である。2021年3月13日から終日無人駅となる。",
+   "en": "Onbetsu Station is a station on the Nemuro Main Line operated by JR Hokkaido in Onbetsu Town, Kushiro City, Hokkaido. From March 13, 2021, the station becomes unstaffed all day.",
+   "quotes": [
+    "音別駅（おんべつえき）は、北海道釧路市音別町本町（もとまち）1丁目にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）根室本線の駅である。",
+    "2021年（令和3年）3月13日：前日を持ってみどりの窓口の営業を終了し、この日より終日無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "炊事遠足",
+    "reading": null,
+    "term_en": "cooking excursion",
+    "ja": "炊事遠足は、遠足と調理実習を兼ねた学校行事である。",
+    "en": "A cooking excursion is a school event that combines a field trip with cooking practice.",
+    "quotes": [
+     "1965年（昭和40年）10月5日 :釧路市の新富士海岸で、炊事遠足（遠足と調理実習を兼ねた学校行事）で同海岸に来ていた釧路市立共栄小学校の6年生が不発弾の爆発に巻き込まれ、4名が死亡、31名が重軽傷を負った。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "音別駅",
+    112016781
+   ],
+   [
+    "釧路市",
+    112163616
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "釧路市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%B8%82",
+    "revision": 112163616,
+    "revision_time": "2026-12-15T15:20:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%A7%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 江戸時代",
+     "歴史 / 沿革 / 明治",
+     "歴史 / 沿革 / 大正",
+     "歴史 / 沿革 / 昭和（終戦まで）",
+     "歴史 / 沿革 / 昭和（戦後）",
+     "歴史 / 沿革 / 平成",
+     "歴史 / 沿革 / 令和",
+     "歴史 / 釧路市（1922年 - 2005年）"
+    ],
+    "qid": "Q271917",
+    "chars": 3386
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "馬車軌道の敷設と空襲による被害",
+     "quotes": [
+      "大正年間：川西地区の田部ノ沢から当駅西側土場の引込線まで、三菱商事が木材運搬のための馬車軌道を敷設運用。",
+      "1945年（昭和20年）7月14日：空襲により構内大破。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

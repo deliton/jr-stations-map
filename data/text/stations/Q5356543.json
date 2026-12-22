@@ -2,7 +2,7 @@
  "station_id": "Q5356543",
  "name_ja": "東諫早駅",
  "town": "Q596469",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,5 +161,109 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東諫早駅",
+  "kana": "ひがしいさはやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開設と西九州新幹線開業",
+   "en": "Railway Opening and Nishi Kyushu Shinkansen Opening",
+   "quotes": [
+    "1934年（昭和9年）3月24日：鉄道省が開設。",
+    "2022年（令和4年）9月23日 - 西九州新幹線が長崎駅-武雄温泉駅間で暫定開業。諫早駅が新幹線停車駅となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "東諫早駅は長崎県諫早市福田町にあり、JR九州長崎本線の駅である。駅の周りには国道207号や十八親和銀行東諫早支店があり、長崎県交通局の停留所が徒歩圏にある。",
+   "en": "Higashi-Isahaya Station is in Isahaya, Nagasaki Prefecture, and is a station on JR Kyushu's Nagasaki Main Line. Around the station are National Route 207 and the Higashi-Isahaya branch of a regional bank, and a stop of the Nagasaki Prefecture Transportation Bureau is within walking distance.",
+   "quotes": [
+    "東諫早駅（ひがしいさはやえき）は、長崎県諫早市福田町にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "国道207号",
+    "十八親和銀行東諫早支店",
+    "長崎県交通局（県営バス）中山入口停留所（徒歩3分）、東諌早停留所（徒歩4分）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "交通の要衝",
+    "reading": null,
+    "term_en": "crossroads of transport",
+    "ja": "諫早は長崎街道の宿場や番所があり、多良街道、島原街道の分岐点に位置する交通の要衝である。",
+    "en": "Isahaya had post towns and checkpoints on the old post road to Nagasaki and sits at the junction of the Tara road and the Shimabara road, making it a key transport hub.",
+    "quotes": [
+     "諫早領内には長崎街道の宿場や番所があり、多良街道、島原街道の分岐点に位置するなど、交通の要衝として重要な役割を果たしてきた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東諫早駅",
+    111759517
+   ],
+   [
+    "諫早市",
+    112227844
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "諫早市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%AB%AB%E6%97%A9%E5%B8%82",
+    "revision": 112227844,
+    "revision_time": "2026-12-20T13:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%AB%AB%E6%97%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q596469",
+    "chars": 2444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東諫早駅がある諫早市は、古くは伊佐早荘と呼ばれた。江戸時代には佐賀藩諫早領となり、長崎街道の宿場や番所があるなど、交通の要衝として重要な役割を果たしてきた。",
+     "quotes": [
+      "古くは伊佐早荘と呼ばれた。",
+      "諫早領内には長崎街道の宿場や番所があり、多良街道、島原街道の分岐点に位置するなど、交通の要衝として重要な役割を果たしてきた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "諫早領",
+     "text": "諫早領は、第2代直孝が姓を諫早と改めた後に佐賀藩の領地となった地域である。",
+     "quotes": [
+      "第2代直孝が姓を「諫早」と改め、佐賀藩諫早領となる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

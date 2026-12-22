@@ -2,7 +2,7 @@
  "town_id": "Q97181825",
  "name_ja": "安善町",
  "name_en": "Anzenchō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -45,7 +45,9 @@
    "quotes": [
     "1913年（大正2年）より橘樹郡町田村地先に埋立が行われた土地で、1922年（大正11年）に埋立が竣工し町田村安善町字1～2丁目が竣工した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1913年の埋立",
+   "title_en": "Land reclamation in 1913"
   },
   {
    "ja": "1924年に日本石油鶴見製油所が、1925年にライジングサン石油と紐育スタンダード石油の鶴見油槽所が進出し、1930年に東京ガスの鶴見製造所が開設される。",
@@ -53,7 +55,9 @@
    "quotes": [
     "1924年（大正13年）に日本石油鶴見製油所、1925年（大正14年）にライジングサン石油（のちのシェル石油）と紐育スタンダード石油（のちのエッソ・スタンダード石油）の鶴見油槽所が進出し、1930年（昭和5年）には東京ガスの鶴見製造所が開設されるなど石油化学系の工場立地として発展した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "石油施設と東京ガスの進出",
+   "title_en": "Oil facilities and Tokyo Gas move in"
   },
   {
    "ja": "町名は安田善次郎の「安」と「善」から採られた。",
@@ -61,7 +65,9 @@
    "quotes": [
     "町名は、安田善次郎の「安」と「善」から採られた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -86,5 +92,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "町名の由来"
+  }
+ ]
 }

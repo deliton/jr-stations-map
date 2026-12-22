@@ -2,7 +2,7 @@
  "station_id": "Q11520458",
  "name_ja": "本楯駅",
  "town": "Q504690",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,109 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "本楯駅",
+  "kana": "もとたてえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "本楯駅は酒田市にあるJR東日本羽越本線の駅である。2014年4月1日から無人化されている。",
+   "en": "Mototate Station is in Sakata on the Uetsu Main Line of JR East. It has been unstaffed since April 1, 2014.",
+   "quotes": [
+    "山形県酒田市大字本楯字通伝（つうでん）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "2014年（平成26年）4月1日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "お召し列車",
+    "reading": null,
+    "term_en": "Imperial train",
+    "ja": "お召し列車は、昭和天皇の戦後巡幸で秋田駅発 - 本楯駅着で運転された列車である。",
+    "en": "The Imperial train ran from Akita Station to Mototate Station during Emperor Shōwa's postwar tour.",
+    "quotes": [
+     "1947年（昭和47年）8月15日：昭和天皇の戦後巡幸があり、お召し列車が秋田駅発 - 本楯駅着で運転。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "管理駅",
+    "reading": null,
+    "term_en": "managing station",
+    "ja": "管理駅は、2010年4月1日に象潟駅から羽後本荘駅に変更となった、駅を管理する拠点の駅である。",
+    "en": "A managing station is the base station that manages a station; on April 1, 2010, the role changed from Kisakata Station to Ugo-Honjō Station.",
+    "quotes": [
+     "2010年（平成22年）4月1日：象潟駅から羽後本荘駅に管理駅が変更となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1982,
+   "quote": "1982年（昭和57年）12月：海上コンテナを改造した駅舎に改築される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本楯駅",
+    111322735
+   ],
+   [
+    "酒田市",
+    112196988
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒田市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E5%B8%82",
+    "revision": 112196988,
+    "revision_time": "2026-12-18T07:02:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q504690",
+    "chars": 1877
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "本楯村の編入と酒田の港町としての歴史",
+     "quotes": [
+      "1954年（昭和29年）",
+      "12月1日  - 飽海郡東平田村、北平田村、中平田村、上田村、本楯村、南遊佐村、東田川郡新堀村、広野村、西田川郡袖浦村を編入。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "本楯駅の周辺は、酒田市の歴史の中で港町の繁栄を支えた地域の一つである。酒田は1672年に河村瑞賢が西廻り航路を確立すると、北前船の寄港地としてますます栄えた。",
+     "quotes": [
+      "1672年に河村瑞賢が西廻り航路を確立すると、北前船の寄港地として酒田はますます栄えるようになった。"
+     ]
+    }
+   }
+  ]
+ }
 }

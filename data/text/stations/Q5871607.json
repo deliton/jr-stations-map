@@ -2,7 +2,7 @@
  "station_id": "Q5871607",
  "name_ja": "常陸大宮駅",
  "town": "Q838681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -275,7 +275,7 @@
   {
    "year": 2019,
    "ja": "当駅と常陸大子間で臨時バスの運行が開始される",
-   "en": "Temporary bus service between this station and Hitachi-Daigo begins.",
+   "en": "Temporary bus service between this station and the neighboring station begins operating.",
    "quote": "10月16日：当駅 - 常陸大子間で臨時バス運行開始。",
    "source": "S1"
   },
@@ -297,5 +297,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "常陸大宮駅",
+  "kana": "ひたちおおみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水戸鉄道の駅として開業した歴史",
+   "en": "Opening history as a local railway station",
+   "quotes": [
+    "1918年（大正7年）10月23日：水戸鉄道 (2代)の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "常陸大宮の中心である大宮は、南郷街道の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。",
+   "en": "Ōmiya, the center of Hitachi-Ōmiya, flourished as a post town on a highway and as a trading hub using river transport on the Kuji River.",
+   "quotes": [
+    "中心の大宮は南郷街道（南郷は現在の福島県塙町、道筋は水郡線にほぼ沿う）の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "常陸大宮駅は茨城県常陸大宮市南町にあり、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+   "en": "Hitachi-Ōmiya Station is in Hitachiōmiya, Ibaraki Prefecture, and is a station on the Suigun Line operated by JR East.",
+   "quotes": [
+    "常陸大宮駅（ひたちおおみやえき）は、茨城県常陸大宮市南町にある、東日本旅客鉄道（JR東日本）水郡線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2025,
+   "quote": "2025年（令和7年）2月1日：新駅舎の一部供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "常陸大宮駅",
+    111938443
+   ],
+   [
+    "常陸大宮市",
+    112044562
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "常陸大宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%E5%B8%82",
+    "revision": 112044562,
+    "revision_time": "2026-12-06T08:22:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 市制以前（旧・大宮町）",
+     "歴史 / 沿革 / 市制以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q838681",
+    "chars": 1377
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

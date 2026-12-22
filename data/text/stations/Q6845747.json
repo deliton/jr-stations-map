@@ -2,7 +2,7 @@
  "station_id": "Q6845747",
  "name_ja": "三川駅",
  "town": "Q1204671",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,5 +276,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三川駅",
+  "kana": "みかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "白崎駅から三川駅への改称",
+   "en": "Renaming from Shirosaki Station to Mikawa Station",
+   "quotes": [
+    "1913年（大正2年）6月1日：鉄道院信越線支線・馬下駅 - 津川駅間開業の際に白崎駅（しろさきえき）として開業。",
+    "1985年（昭和60年）3月14日：三川駅に改称。駅員無配置駅となる（簡易委託化）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの三川では、日産コンツェルンの日本鉱業が三川鉱山を経営していた。",
+   "en": "In Mikawa, around the station, Nippon Mining of the Nissan Konzern operated a mine.",
+   "quotes": [
+    "さらに三川では日産コンツェルンの日本鉱業が三川鉱山を経営していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三川駅 (新潟県)",
+    106702338
+   ],
+   [
+    "阿賀町",
+    112197981
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿賀町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E7%94%BA",
+    "revision": 112197981,
+    "revision_time": "2026-12-18T08:17:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%B3%80%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1204671",
+    "chars": 792
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "三川駅は、新潟県阿賀町にあるJR東日本磐越西線の駅である。周辺には三川郵便局や三川温泉などがある。",
+     "quotes": [
+      "三川駅（みかわえき）は、新潟県東蒲原郡阿賀町白崎にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+      "三川郵便局",
+      "三川温泉"
+     ]
+    }
+   }
+  ]
+ }
 }

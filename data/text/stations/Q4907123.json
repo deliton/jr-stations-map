@@ -2,7 +2,7 @@
  "station_id": "Q4907123",
  "name_ja": "美幌駅",
  "town": "Q1355074",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -333,7 +333,7 @@
   {
    "year": 1954,
    "ja": "昭和天皇、香淳皇后のお召し列車が停車し、駅前奉迎が行われる。",
-   "en": "The imperial train of Emperor Shōwa and Empress stops here, and a welcome ceremony is held in front of the station.",
+   "en": "The royal train carrying the Emperor and Empress stops here, and a welcome ceremony is held in front of the station.",
    "quote": "1954年（昭和29年）8月13日：北見市から網走市に向かう昭和天皇、香淳皇后のお召し列車が停車。駅前奉迎が行われた。",
    "source": "S1"
   },
@@ -394,5 +394,82 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美幌駅",
+  "kana": "びほろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "相生線の分岐駅でもあった美幌駅",
+   "en": "Bihoro Station, once a junction on the Aioi Line",
+   "quotes": [
+    "全定期旅客列車が停車し、かつては相生線の分岐駅でもあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "美幌駅は、松竹映画「君の名は（第3部）」のロケが当駅などで行われたことで、全国的に知名度が上がった場所である。1953年には町内大火により駅舎が半焼している。",
+   "en": "Bihoro Station became known across Japan after scenes for the third part of a Shochiku film were shot here and at other locations. In 1953, a fire in the town partly burned the station building.",
+   "quotes": [
+    "1954年（昭和29年）：前年に当駅他でロケが行われた、松竹映画「君の名は（第3部）」により、全国的に知名度が上がった。",
+    "1953年（昭和28年）6月24日：町内大火により駅舎を半焼。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "美幌駅は北海道網走郡美幌町にあり、全定期旅客列車が停車する。2016年に無人駅化され、簡易委託駅となっている。",
+   "en": "Bihoro Station is in Bihoro, Hokkaido, and all scheduled passenger trains stop here. It was made unstaffed in 2016 and is now a simple entrusted station.",
+   "quotes": [
+    "美幌駅（びほろえき）は、北海道網走郡美幌町字新町3丁目にある北海道旅客鉄道（JR北海道）石北本線の駅である。",
+    "全定期旅客列車が停車し、かつては相生線の分岐駅でもあった。",
+    "2016年（平成28年）5月1日：前日の営業をもってみどりの窓口を廃止し、無人駅化。簡易委託駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1985,
+   "quote": "12月1日：相生線転換交付金を活用し、3代目駅舎へ駅舎改築。「交通記念館」を併設する合同駅舎となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美幌駅",
+    112100530
+   ],
+   [
+    "美幌町",
+    112191272
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美幌町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%B9%8C%E7%94%BA",
+    "revision": 112191272,
+    "revision_time": "2026-12-17T19:23:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E5%B9%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1355074",
+    "chars": 3111
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

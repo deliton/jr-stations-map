@@ -2,7 +2,7 @@
  "station_id": "Q6393603",
  "name_ja": "小中野駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -132,7 +132,7 @@
   {
    "year": 2015,
    "ja": "小中野駅が本八戸駅の業務委託化に伴い、八戸駅長管理下となる",
-   "en": null,
+   "en": "With Hon-Hachinohe Station becoming a contract-operated station, Konakano Station comes under the control of the Hachinohe Station master",
    "quote": "2015年（平成27年）12月1日：本八戸駅の業務委託化による駅長・助役配置廃止に伴い、八戸駅長管理下となる。",
    "source": "S1"
   },
@@ -153,5 +153,94 @@
    "item": "Konakano Station comes under the管理 of Hachinohe Station's stationmaster as Hon-Hachinohe Station's operations are outsourced"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小中野駅",
+  "kana": "こなかのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八戸市の発足",
+   "en": "Formation of Hachinohe",
+   "quotes": [
+    "1929年（昭和04年）5月1日 - 三戸郡八戸町・小中野町・湊町・鮫村が合併、市制施行し八戸市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "小中野町は、1929年に三戸郡八戸町・小中野町・湊町・鮫村が合併して八戸市が発足した際の構成町村の一つである。",
+   "en": "Konakano Town was one of the constituent towns and villages when Hachinohe was formed in 1929 through the merger of Hachinohe Town, Konakano and other towns and villages.",
+   "quotes": [
+    "1929年（昭和04年）5月1日 - 三戸郡八戸町・小中野町・湊町・鮫村が合併、市制施行し八戸市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小中野駅は青森県八戸市にあり、東日本旅客鉄道八戸線の駅である。駅周辺には青森みちのく銀行小中野支店やユニバース小中野店などがある。",
+   "en": "Konakano Station is in Hachinohe, Aomori Prefecture, and is a station on JR East's Hachinohe Line. Nearby are a Konakano branch of a regional bank and a Universe supermarket.",
+   "quotes": [
+    "小中野駅（こなかのえき）は、青森県八戸市小中野4丁目にある、東日本旅客鉄道（JR東日本）八戸線の駅。",
+    "青森みちのく銀行小中野支店",
+    "ユニバース小中野店"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "八戸藩",
+    "reading": null,
+    "term_en": "Hachinohe Domain",
+    "ja": "八戸藩は、盛岡藩10万石を八戸2万石と盛岡8万石に分けた後、南部直房により八戸城が築かれて始まった藩である。",
+    "en": "Hachinohe Domain began when the 100,000 koku of Morioka Domain was divided into 20,000 koku for Hachinohe and 80,000 koku for Morioka, and a lord of the Nanbu family then built Hachinohe Castle.",
+    "quotes": [
+     "江戸幕府は盛岡藩10万石を八戸2万石と盛岡8万石に分け、八戸南部氏の祖となる南部直房により八戸城が築かれた。これが八戸藩の始まりである。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小中野駅",
+    110574243
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

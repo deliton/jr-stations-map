@@ -2,7 +2,7 @@
  "station_id": "Q4854335",
  "name_ja": "磐梯町駅",
  "town": "Q143208",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,7 +292,116 @@
     ],
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Bandai was apparently a place of mountain worship. In 807, the monk Tokuichi of the Hossō sect founded Enichiji, and in the late Heian period Enichiji controlled the whole of Aizu."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "磐梯町駅",
+  "kana": "ばんだいまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "慧日寺と大寺製錬所の歴史",
+   "en": "History of Enichiji and Ōtera Smelter",
+   "quotes": [
+    "慧日寺は平安時代の末期には寺僧300、僧兵3,000、寺領18万石という大寺院に発展し、会津一円を支配していた。",
+    "1916年（大正5年）に高田商会の大寺製錬所が開業し、亜鉛、カドミウムの精錬などの事業を行う。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "磐梯町は山岳信仰の地であったらしい。807年に法相宗の僧徳一が慧日寺を開基し、慧日寺は平安時代の末期に会津一円を支配していた。",
+   "en": null,
+   "quotes": [
+    "磐梯町は古くから磐梯山にまつわる山岳信仰の地であったらしい。",
+    "807年（大同2年）、法相宗の僧徳一がこの地に下り、慧日寺を開基する。",
+    "慧日寺は平安時代の末期には寺僧300、僧兵3,000、寺領18万石という大寺院に発展し、会津一円を支配していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "磐梯町駅は、東日本旅客鉄道（JR東日本）磐越西線の駅である。駅の周りは磐梯町中心部である。",
+   "en": "Bandaimachi Station is a station on the Ban'etsu West Line operated by JR East. The area around the station is the central part of Bandai.",
+   "quotes": [
+    "磐梯町駅（ばんだいまちえき）は、福島県耶麻郡磐梯町大字磐梯字東松山にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "駅周辺は磐梯町中心部である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大寺製錬所",
+    "reading": null,
+    "term_en": "Ōtera Smelter",
+    "ja": "高田商会が開業させ、亜鉛やカドミウムの精錬などを行った製錬所である。",
+    "en": "Opened by a trading firm, this smelter refined zinc, cadmium and other metals.",
+    "quotes": [
+     "1916年（大正5年）に高田商会の大寺製錬所が開業し、亜鉛、カドミウムの精錬などの事業を行う。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "猪苗代第一発電所",
+    "reading": null,
+    "term_en": "Inawashiro No. 1 Power Station",
+    "ja": "日橋川の急流を活用した発電所で、東京まで200キロメートル超の長距離送電を開始した。",
+    "en": "A power station using the rapid current of a river, which began long-distance transmission of over 200 kilometres to Tokyo.",
+    "quotes": [
+     "1914年（大正3年）、日橋川の急流を活用した猪苗代第一発電所が完成し、東京まで200キロメートル超の長距離送電を開始する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐梯町駅",
+    111944696
+   ],
+   [
+    "磐梯町",
+    112197324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "磐梯町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E6%A2%AF%E7%94%BA",
+    "revision": 112197324,
+    "revision_time": "2026-12-18T07:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A3%90%E6%A2%AF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q143208",
+    "chars": 1112
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Bandai appears to have been a place of mountain worship. In 807 a Hossō sect monk founded Enichiji, which in the late Heian period controlled the whole surrounding region."
+   }
+  ]
+ },
+ "retranslated": 2
 }

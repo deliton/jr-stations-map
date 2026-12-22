@@ -2,7 +2,7 @@
  "station_id": "Q2898336",
  "name_ja": "和佐駅",
  "town": "Q1345505",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,7 +199,127 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Wasa Station is a station on the JR West Kisei Main Line (Kinokuni Line) in Hidakagawa, Wakayama Prefecture. Wasa Station opened on December 14, 1930, as a station on the former JNR line."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Wasa Station is a station on the Kisei Main Line (Kinokuni Line) operated by JR West, located in Hidakagawa, Wakayama Prefecture. Wasa Station opens on December 14, 1930, as a station on the former line of JNR."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Wasa Station is in Hidakagawa, Wakayama Prefecture, and is a station on the Kisei Main Line (Kinokuni Line) of JR West. From March 14, 2020, the IC card ICOCA becomes usable."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "和佐駅",
+  "kana": "わさえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄紀勢西線の駅として開業した歴史",
+   "en": "History as a station on the former JNR line",
+   "quotes": [
+    "1930年（昭和5年）12月14日：国鉄紀勢西線の駅として開業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "和佐駅は1930年に国鉄紀勢西線の駅として開業した。1959年には現在の紀勢本線が全通し、紀勢本線所属となる。",
+   "en": "Wasa Station opened in 1930 as a station on the former JNR line. In 1959, the current Kisei Main Line was fully opened, and the station became part of the Kisei Main Line.",
+   "quotes": [
+    "1930年（昭和5年）12月14日：国鉄紀勢西線の駅として開業する。",
+    "1959年（昭和34年）7月15日：現在の紀勢本線が全通、紀勢本線所属となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "和佐駅は和歌山県日高郡日高川町にあり、西日本旅客鉄道紀勢本線（きのくに線）の駅である。2020年3月14日からICカード「ICOCA」が利用可能となる。",
+   "en": null,
+   "quotes": [
+    "和佐駅（わさえき）は、和歌山県日高郡日高川町大字和佐にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2020年（令和2年）3月14日：ICカード「ICOCA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2016,
+   "quote": "2016年（平成28年）10月1日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和佐駅",
+    109201738
+   ],
+   [
+    "日高川町",
+    112204293
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日高川町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E5%B7%9D%E7%94%BA",
+    "revision": 112204293,
+    "revision_time": "2026-12-18T17:47:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E9%AB%98%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1345505",
+    "chars": 80
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "日高川町",
+     "text": "日高川町は、2005年に川辺町・中津村・美山村が合併して発足した町である。",
+     "quotes": [
+      "2005年（平成17年）5月1日 - 川辺町・中津村・美山村が合併して発足。町名は、これらの町村を共通して流れる日高川（全長127 km）に由来する。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Wasa Station is in Hidakagawa, Wakayama Prefecture, and is a station on the JR West Kisei Main Line (Kinokuni Line). From March 14, 2020, the IC card ICOCA can be used."
+   }
+  ]
+ },
+ "retranslated": 2
 }

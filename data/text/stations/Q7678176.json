@@ -2,7 +2,7 @@
  "station_id": "Q7678176",
  "name_ja": "武豊駅",
  "town": "Q1203232",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,5 +276,90 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "武豊駅",
+  "kana": "たけとよえき"
+ },
+ "story": {
+  "title": {
+   "ja": "県内最初の鉄道の起点",
+   "en": "Starting point of the prefecture's first railway",
+   "quotes": [
+    "県内最初の鉄道の起点で、開業時は熱田駅まで完成しており岐阜駅を目指して延伸工事中だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "武豊駅は武豊町内でJR線唯一の駅であり、武豊線の終着駅である。",
+   "en": "Taketoyo Station is the only JR station in Taketoyo and the terminus of the Taketoyo Line.",
+   "quotes": [
+    "武豊町内ではJR線唯一の駅である。",
+    "東海旅客鉄道（JR東海）武豊線の駅。同線の終着駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "アンダーパス",
+    "reading": null,
+    "term_en": "underpass",
+    "ja": "名鉄河和線や南知多道路との立体交差を指す語である。",
+    "en": "Refers to the grade separation with a private railway line and a road.",
+    "quotes": [
+     "途中には、名鉄河和線や南知多道路との立体交差（アンダーパス）もあった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武豊駅",
+    108576459
+   ],
+   [
+    "武豊町",
+    112201108
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "武豊町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%B1%8A%E7%94%BA",
+    "revision": 112201108,
+    "revision_time": "2026-12-18T12:34:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%AD%A6%E8%B1%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203232",
+    "chars": 265
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "武豊駅付近は、明治時代に資材の陸揚げ基地とされていた。",
+     "quotes": [
+      "その起点である武豊駅付近には長さ約140 m・幅約5.5 mの木製桟橋が建設され、資材の陸揚げ基地とされていた。"
+     ]
+    }
+   }
+  ]
+ }
 }

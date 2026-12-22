@@ -2,7 +2,7 @@
  "town_id": "Q2749804",
  "name_ja": "高輪",
  "name_en": "Takanawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -59,7 +59,9 @@
    "quotes": [
     "1524年（大永4年） - 高輪原の戦い（高縄原の戦い）があり、北条氏綱と上杉朝興の両軍がこの地で衝突し、氏綱が江戸城を勝ち取った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "高輪原の戦い",
+   "title_en": "Battle of Takanawa Plain"
   },
   {
    "ja": "1810年頃、葛飾北斎が『阿蘭陀画鏡（おらんだえかがみ）江戸八景 高縄』に海岸線の景色を描いた。",
@@ -67,7 +69,9 @@
    "quotes": [
     "文化年間初期（1810年頃）葛飾北斎『阿蘭陀画鏡（おらんだえかがみ）江戸八景 高縄』に描かれる（海岸線の景色）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "葛飾北斎の描いた海岸線",
+   "title_en": "Coastline painted by a well-known artist"
   },
   {
    "ja": "2012年と2014年の調査で、上場企業の社長や会長が多く住む街ランキングの第1位になった。",
@@ -75,7 +79,9 @@
    "quotes": [
     "2012年と2014年に『週刊ダイヤモンド』誌が行った調査では、いずれも「上場企業の社長/会長が多く住む街ランキング」の第1位になっている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "江戸時代後期に、廿六夜待ちの月の名所として人気を集めた。",
@@ -83,7 +89,9 @@
    "quotes": [
     "江戸時代後期に「廿六夜待ち」の月の名所として人気を集める。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "廿六夜待ちの月の名所",
+   "title_en": "Famous spot for Twenty-Sixth Night moon viewing"
   }
  ],
  "dropped": [
@@ -98,5 +106,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "上場企業トップが多く住む街"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4739122",
  "name_ja": "天ケ瀬駅",
  "town": "Q386968",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,124 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "天ケ瀬駅",
+  "kana": "あまがせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "久大線の開通に伴い開業",
+   "en": "Opened with the opening of the line",
+   "quotes": [
+    "1933年（昭和8年）9月29日：久大線の北山田駅 - 当駅間の開通に伴い、開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある日田市は、江戸時代に京・大坂・江戸を手本に町人文化が繁栄した地である。現在でも小京都などと呼ばれる。",
+   "en": "Hita, where the station is, was a place where townspeople's culture flourished during the Edo period, modeled on Kyōto and two other major cities. Even today it is called a \"little Kyoto\" and similar names.",
+   "quotes": [
+    "江戸時代に京・大坂・江戸を手本に町人文化が繁栄し、現在でも小京都などと呼ばれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "天ケ瀬駅は大分県日田市にあり、九州旅客鉄道（JR九州）久大本線の駅である。特急「ゆふ」・「ゆふいんの森」の停車駅である。",
+   "en": "Amagase Station is in Hita, Ōita Prefecture, and is a station on the Kyūdai Main Line of JR Kyushu. It is a stop for the limited express trains Yufu and others.",
+   "quotes": [
+    "天ケ瀬駅（あまがせえき）は、大分県日田市天瀬町桜竹にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "特急「ゆふ」・「ゆふいんの森」の停車駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "支配所",
+    "reading": null,
+    "term_en": "Shogunate-administered territory",
+    "ja": "支配所とは、幕府直轄領のことである。",
+    "en": "Shogunate-administered territory refers to land directly ruled by the shogunate.",
+    "quotes": [
+     "1868年（慶応4年）より支配所（幕府直轄領）は天朝御料（天領）に編入され、西国郡代の支配下にあった支配所地方行政として日田県が置かれた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "日田金",
+    "reading": "ひたがね",
+    "term_en": "Hita money",
+    "ja": "日田金とは、代官・郡代により掛屋に指定された商人が大名貸の金利などで得た利益や蓄えを俗に呼んだものである。",
+    "en": null,
+    "quotes": [
+     "特に、代官・郡代により掛屋に指定された商人は大名貸の金利などにより利益を得ており、その利益や蓄えを俗に日田金（ひたがね）といった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "咸宜園",
+    "reading": null,
+    "term_en": "Private academy",
+    "ja": "咸宜園は、広瀬淡窓が開いた私塾であり、日本中から塾生が集まった。",
+    "en": "The private academy was founded by a scholar and drew students from all over Japan.",
+    "quotes": [
+     "幕末に広瀬淡窓の開いた私塾咸宜園には日本中から塾生が集まった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）8月2日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天ケ瀬駅",
+    109190087
+   ],
+   [
+    "日田市",
+    112228330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E5%B8%82",
+    "revision": 112228330,
+    "revision_time": "2026-12-20T14:21:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 先史・古代",
+     "歴史 / 古代 - 中世",
+     "歴史 / 近世",
+     "歴史 / 近世 / 文化",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q386968",
+    "chars": 2968
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Hita money refers to the profits and savings that merchants designated as kakeya by the magistrate or district governor earned from lending to daimyō, as the term is commonly used."
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6442347",
  "name_ja": "久慈駅",
  "town": "Q695911",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,7 +313,7 @@
   {
    "year": 2011,
    "ja": "東北地方太平洋沖地震と大津波により八戸線・北リアス線ともに不通となる",
-   "en": null,
+   "en": "Due to the Tohoku Pacific Ocean Earthquake and the great tsunami, both the Hachinohe Line and another local line are suspended.",
    "quote": "3月11日：東北地方太平洋沖地震とこれにより発生した大津波により八戸線・北リアス線ともに不通となる。",
    "source": "S1"
   },
@@ -355,5 +355,84 @@
    "item": "Both the Hachinohe Line and the North Rias Line are suspended due to the Tōhoku Pacific Coast Earthquake and the great tsunami"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久慈駅",
+  "kana": "くじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "砂鉄と鉄産地の歴史",
+   "en": "Iron Sand and the History of Iron Production",
+   "quotes": [
+    "久慈地方には大量の砂鉄があり中国地方と並ぶ二大鉄産地として藩の財政を支えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "久慈市域は縄文時代から琥珀が出土した地域であり、八戸藩領となってからは砂鉄の産地として藩の財政を支えた。",
+   "en": "The Kuji area was a place where amber was unearthed from the Jomon period onward, and after it became part of the Hachinohe domain, its iron sand production supported the domain's finances.",
+   "quotes": [
+    "縄文時代から平安時代の平沢Ⅰ遺跡、中長内遺跡から多くの琥珀が出土し、竪穴建物内からは玉の未成品や破片などが発見され、琥珀玉工房を含む集落であることが明らかになった。",
+    "寛文4年（1664年）に盛岡藩から八戸藩が分立され、久慈市域は八戸藩領となった。",
+    "久慈地方には大量の砂鉄があり中国地方と並ぶ二大鉄産地として藩の財政を支えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩手県久慈市にある駅で、JR東日本の八戸線と三陸鉄道のリアス線（北リアス線）が乗り入れ、両線とも当駅が終着駅である。",
+   "en": "This station is in Kuji, Iwate Prefecture, where the Hachinohe Line of JR East and the North Rias Line of the Sanriku Railway run through, and this station is the terminus of both lines.",
+   "quotes": [
+    "久慈駅（くじえき）は、岩手県久慈市中央三丁目にある、東日本旅客鉄道（JR東日本）・三陸鉄道の駅である。",
+    "JR東日本の八戸線と、三陸鉄道のリアス線（北リアス線）が乗り入れ、両線とも当駅が終着駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1978,
+   "quote": "1978年（昭和53年）3月：現在の駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久慈駅",
+    111076866
+   ],
+   [
+    "久慈市",
+    112191655
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久慈市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E6%85%88%E5%B8%82",
+    "revision": 112191655,
+    "revision_time": "2026-12-17T20:13:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E6%85%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 東日本大震災"
+    ],
+    "qid": "Q695911",
+    "chars": 2614
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

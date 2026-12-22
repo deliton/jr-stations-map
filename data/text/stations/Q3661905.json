@@ -2,7 +2,7 @@
  "station_id": "Q3661905",
  "name_ja": "西大寺駅",
  "town": "Q200078",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -243,5 +243,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西大寺駅",
+  "kana": "さいだいじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西大寺駅の周辺は岡山市東区西大寺地域（旧・西大寺市）の中心である。駅名は近傍の西大寺観音院にちなむ。",
+   "en": "The area around Saidaiji Station is the center of the Saidaiji area of Higashi Ward, Okayama (former Saidaiji City). The station name comes from a nearby temple.",
+   "quotes": [
+    "岡山市東区西大寺地域（旧・西大寺市）の中心駅。",
+    "駅名は近傍の西大寺観音院にちなむ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西大寺駅",
+    111836853
+   ],
+   [
+    "岡山市",
+    112224874
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112224874,
+    "revision_time": "2026-12-20T09:30:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から律令時代まで",
+     "歴史 / 戦国時代から天正期",
+     "歴史 / 江戸時代",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 終戦後"
+    ],
+    "qid": "Q200078",
+    "chars": 2644
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吉備の地から岡山の城下町へ",
+     "quotes": [
+      "宇喜多直家は1570年（元亀元年）に金光宗高を謀反の疑いありとして切腹させて、岡山城を奪った。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岡山市東区にある西日本旅客鉄道赤穂線の駅である。東岡山駅の被管理駅で、2025年6月1日から無人化された。ICカード「ICOCA」の利用が可能である。",
+     "quotes": [
+      "岡山市東区西大寺上二丁目にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
+      "東岡山駅（管理駅）の被管理駅で、窓口廃止後もしばらく地区駅長が配置されていたが、2025年6月1日から無人化された。"
+     ]
+    }
+   }
+  ]
+ }
 }

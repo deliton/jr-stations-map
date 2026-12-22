@@ -2,7 +2,7 @@
  "station_id": "Q5358048",
  "name_ja": "戸田駅",
  "town": "Q643929",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,134 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "戸田駅",
+  "kana": "へたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道院山陽本線福川駅 - 富海駅間に新設開業",
+   "en": "Newly opened between Fukugawa and Tonomi stations",
+   "quotes": [
+    "1911年（明治44年）3月1日：鉄道院山陽本線福川駅 - 富海駅間に新設開業。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "戸田駅は、1911年に鉄道院山陽本線の福川駅と富海駅の間に新設開業した駅である。",
+   "en": "In 1911, Heta Station was newly opened between Fukugawa Station and Tonomi Station on the San’yō Main Line by the Railway Bureau.",
+   "quotes": [
+    "1911年（明治44年）3月1日：鉄道院山陽本線福川駅 - 富海駅間に新設開業。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "戸田駅は山口県周南市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。2025年6月に簡素な駅舎に改築された。",
+   "en": "Heta Station is a station on the San’yō Main Line operated by JR West, located in Shūnan, Yamaguchi Prefecture. In June 2025, it was rebuilt with a simple station building.",
+   "quotes": [
+    "戸田駅（へたえき）は、山口県周南市大字夜市（やじ）字中村にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "2025年（令和7年）6月：簡素な駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "周南",
+    "reading": null,
+    "term_en": "Southern part of a former province",
+    "ja": "周南とは、周防国の南部という意味の方角地名である。",
+    "en": null,
+    "quotes": [
+     "「周南」とは周防国の南部という意味で（方角地名）"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "周南合併",
+    "reading": null,
+    "term_en": null,
+    "ja": "周南地区の市町合併を呼ぶ名称である。",
+    "en": null,
+    "quotes": [
+     "周南地区の市町合併は周南合併と呼ばれ"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2025,
+   "quote": "2025年（令和7年）6月：簡素な駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "戸田駅 (山口県)",
+    111945593
+   ],
+   [
+    "周南市",
+    112225324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "周南市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%B8%82",
+    "revision": 112225324,
+    "revision_time": "2026-12-20T10:07:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%A8%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世・近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 周南合併"
+    ],
+    "qid": "Q643929",
+    "chars": 2860
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shūnan is a directional place name meaning the southern part of a former province."
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shūnan merger"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A name for the merger of towns and cities in the Shūnan area."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Heta Station opened in 1911 as a new station between Fukugawa Station and Tonomi Station on the Railway Agency's San'yō Main Line."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Heta Station is a station on the San'yō Main Line, operated by JR West, in Shūnan-shi, Yamaguchi Prefecture. In June 2025 it was rebuilt with a simple station building."
+   }
+  ]
+ },
+ "retranslated": 2
 }

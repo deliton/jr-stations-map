@@ -2,7 +2,7 @@
  "station_id": "Q5753681",
  "name_ja": "東舞鶴駅",
  "town": "Q750573",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,7 +250,7 @@
   {
    "year": 1951,
    "ja": "昭和天皇のお召し列車が当駅に到着し、駅前奉迎が行われる。",
-   "en": "The imperial train of Emperor Shōwa arrives at the station, and a welcome gathering is held in front of the station.",
+   "en": "The emperor's special train arrives at this station, and a welcome ceremony is held in front of the station.",
    "quote": "1951年（昭和26年）11月13日：昭和天皇のお召し列車が到着（昭和天皇の戦後巡幸）。駅前奉迎が行われた。",
    "source": "S1"
   },
@@ -323,5 +323,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東舞鶴駅",
+  "kana": "ひがしまいづるえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍都として発展した東舞鶴",
+   "en": "Developed as a military city",
+   "quotes": [
+    "かつて新舞鶴町、後に東舞鶴市と呼ばれた舞鶴市東部（東舞鶴）は、1901年（明治34年）に日本海側唯一の軍事拠点として開府した舞鶴鎮守府を中心にして軍都として急速に発展した街であり、第二次世界大戦までは度々皇族が訪れたことから貴賓室が設置される程の大きな駅舎を有していたほか、戦後は大陸から舞鶴港への引揚者が当駅より各地へと帰還した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東舞鶴は、1901年（明治34年）に舞鶴鎮守府を中心に軍都として急速に発展した地域である。第二次世界大戦までは皇族が訪れ、戦後は大陸から舞鶴港への引揚者が当駅から各地へ帰還した。",
+   "en": "In 1901, this area rapidly develops as a military city centered on the naval base. Until World War II, members of the imperial family visit, and after the war, repatriates from the continent who arrive at the port return home to various places from this station.",
+   "quotes": [
+    "かつて新舞鶴町、後に東舞鶴市と呼ばれた舞鶴市東部（東舞鶴）は、1901年（明治34年）に日本海側唯一の軍事拠点として開府した舞鶴鎮守府を中心にして軍都として急速に発展した街であり、第二次世界大戦までは度々皇族が訪れたことから貴賓室が設置される程の大きな駅舎を有していたほか、戦後は大陸から舞鶴港への引揚者が当駅より各地へと帰還した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東舞鶴駅は舞鶴線と小浜線の終点であり、小浜線の初電・終電以外の全列車が当駅で折り返す。駅周辺は京都府北部の行政の中心都市として官公庁が集中し、出張利用が多い。",
+   "en": "Higashi-Maizuru Station is the terminus of the Maizuru Line and the Obama Line, and all trains except the first and last Obama Line trains turn back here. The area around the station is the administrative center of northern Kyoto Prefecture, with many government offices, and it has many business travelers.",
+   "quotes": [
+    "舞鶴線と小浜線の終点であり、小浜線の初電・終電以外の全列車が当駅で折返す。",
+    "現在は京都府北部における行政の中心都市として官公庁が集中することから、出張利用が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "軍港",
+    "reading": null,
+    "term_en": "naval port",
+    "ja": "軍港は、日本海軍の基地のことである。",
+    "en": "A naval port is a base of the Imperial Japanese Navy.",
+    "quotes": [
+     "1889年（明治22年）、舞鶴湾に日本海軍の基地（軍港）が設置されることが決定した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東舞鶴駅",
+    110885674
+   ],
+   [
+    "舞鶴市",
+    112203624
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "舞鶴市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E5%B8%82",
+    "revision": 112203624,
+    "revision_time": "2026-12-18T16:22:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%88%9E%E9%B6%B4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q750573",
+    "chars": 4791
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Higashi-Maizuru, Developed as a Military City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

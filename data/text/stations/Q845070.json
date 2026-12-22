@@ -2,7 +2,7 @@
  "station_id": "Q845070",
  "name_ja": "宮原駅",
  "town": "Q542542",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,90 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宮原駅",
+  "kana": "みやはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "加茂宮信号所から宮原駅までの歴史",
+   "en": "History from a signal station to Miyahara Station",
+   "quotes": [
+    "1908年（明治41年）5月1日：加茂宮信号所開設。",
+    "1948年（昭和23年）7月15日：旧加茂宮信号場の跡地に、宮原駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宮原駅は1908年に加茂宮信号所として開設された信号所が前身である。1948年に旧加茂宮信号場の跡地に宮原駅が開業した。",
+   "en": "Miyahara Station's predecessor was a signal station opened in 1908. In 1948, Miyahara Station opened on the former site of that signal station.",
+   "quotes": [
+    "1908年（明治41年）5月1日：加茂宮信号所開設。",
+    "1948年（昭和23年）7月15日：旧加茂宮信号場の跡地に、宮原駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宮原駅は埼玉県さいたま市北区にあり、東日本旅客鉄道（JR東日本）高崎線の駅である。現在は橋上駅舎で、東口階段前に川鍋秋蔵の銅像がある。",
+   "en": "Miyahara Station is in Kita Ward, Saitama, Saitama Prefecture, and is a station on the Takasaki Line of JR East. It now has an elevated station building, and in front of the east exit stairs is a bronze statue of a person.",
+   "quotes": [
+    "宮原駅（みやはらえき）は、埼玉県さいたま市北区宮原町三丁目にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "東口階段前に、地元出身でタクシー会社の日本交通創業者である川鍋秋蔵の銅像がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮原駅",
+    110561175
+   ],
+   [
+    "北区 (さいたま市)",
+    112229359
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (さいたま市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29",
+    "revision": 112229359,
+    "revision_time": "2026-12-20T16:05:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q542542",
+    "chars": 153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場は、旧加茂宮信号場のように列車の行き違いなどに使われる施設である。",
+     "quotes": [
+      "1922年（大正11年）4月1日：加茂宮信号場に変更。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

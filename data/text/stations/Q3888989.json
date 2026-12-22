@@ -2,7 +2,7 @@
  "station_id": "Q3888989",
  "name_ja": "宮守駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,5 +292,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宮守駅",
+  "kana": "みやもりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "宮守駅は遠野市にある東日本旅客鉄道釜石線の駅である。現在の駅舎は、2015年4月2日に供用を開始した新駅舎である。",
+   "en": "Miyamori Station is a station on the Kamaishi Line of JR East in Tono. The current station building is the new station building, which opened on April 2, 2015.",
+   "quotes": [
+    "宮守駅（みやもりえき）は、岩手県遠野市宮守町下宮守にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "2015年（平成27年）",
+    "4月2日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "軽便鉄道",
+    "reading": null,
+    "term_en": "light railway",
+    "ja": "当初の軌間が762ミリメートルで、特殊狭軌の鉄道である。",
+    "en": "A railway with an original track gauge of 762 millimeters, a special narrow gauge.",
+    "quotes": [
+     "当初の軌間は762ミリメートルで特殊狭軌の軽便鉄道であった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "老朽化に伴い、2015年（平成27年）1月19日から取り壊し工事が始まり、新たに待合室・保線休憩所・倉庫などを収容した駅舎が同年4月2日に完成した。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮守駅",
+    108746440
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道による開業と駅舎の変遷",
+     "quotes": [
+      "花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道により1915年（大正4年）11月23日に岩根橋 - 柏木平間延伸と共に開業した。",
+      "1943年（昭和18年）に完成した駅舎が長らく使われ、1952年（昭和27年）には映画『激流』のロケ地ともなった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宮守駅の周辺は、2005年に上閉伊郡宮守村が遠野市と合併して遠野市の一部となった地域である。",
+     "quotes": [
+      "2005年（平成17年）10月1日 - （旧）遠野市が上閉伊郡宮守村と合併し、新制の遠野市が発足。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "拾戸",
+     "text": "遠野南部氏時代に遠野を指していた別の呼び名である。",
+     "quotes": [
+      "遠野南部氏時代、遠野は拾戸（じゅうのへ）とも呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

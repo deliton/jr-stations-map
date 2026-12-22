@@ -2,7 +2,7 @@
  "station_id": "Q1058652",
  "name_ja": "松江駅",
  "town": "Q207321",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,5 +300,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松江駅",
+  "kana": "まつええき"
+ },
+ "story": {
+  "title": {
+   "ja": "県庁所在地・松江市の中心駅",
+   "en": "Central Station of Matsue, the Prefectural Capital",
+   "quotes": [
+    "島根県県庁所在地・松江市の中心駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、堀尾吉晴が松江城と城下町を建設して以降に本格的に開発が進んだ地域である。江戸時代中期以降は親藩越前松平家（松江藩）の城下町として栄える。",
+   "en": "The area around the station was developed in earnest after the local lord who built Matsue Castle and its castle town. From the mid-Edo period onward, it flourished as the castle town of a collateral branch family of Matsue Domain.",
+   "quotes": [
+    "本格的に開発が進んだのは、堀尾吉晴が1607年（慶長12年）- 1611年（慶長16年）に足かけ5年をかけて、松江城及びその城下町の建設を行って以降のことである。",
+    "江戸時代中期以降は親藩越前松平家（松江藩）の城下町として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "松江駅は島根県県庁所在地・松江市の中心駅で、特急や寝台列車を含めた全旅客列車が停車する。2023年（令和5年）3月11日から島根県で唯一のみどりの窓口設置駅となっている。",
+   "en": "Matsue Station is the central station of Matsue, the prefectural capital of Shimane Prefecture, and all passenger trains stop here, including limited express and sleeper trains. Since March 11, 2023, it has been the only station in Shimane Prefecture with a Green Window ticket office.",
+   "quotes": [
+    "島根県県庁所在地・松江市の中心駅。",
+    "特急や寝台列車を含めた全旅客列車が停車する。",
+    "2023年（令和5年）3月11日から島根県で唯一のみどりの窓口設置駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松江駅",
+    112054006
+   ],
+   [
+    "松江市",
+    112224760
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松江市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%B8%82",
+    "revision": 112224760,
+    "revision_time": "2026-12-20T09:23:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q207321",
+    "chars": 4438
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1978,
+     "quote": "11月22日：線路2次切替に伴い、2面4線の高架駅完成、使用開始。"
+    }
+   }
+  ]
+ }
 }

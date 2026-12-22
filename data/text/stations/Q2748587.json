@@ -2,7 +2,7 @@
  "station_id": "Q2748587",
  "name_ja": "見老津駅",
  "town": "Q1346937",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,7 +176,108 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Mirozu Station is a station on the JR West Kisei Main Line (Kinokuni Line) in Susami, Wakayama Prefecture."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Mirozu Station is a station in Susami, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "見老津駅",
+  "kana": "みろづえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省紀勢西線の駅として開業",
+   "en": "Opened as a station on a former Railway Ministry line",
+   "quotes": [
+    "鉄道省紀勢西線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "見老津駅のあるすさみ町は、6世紀ごろから長らく熊野地域の中心となっていたが、1657年に口熊野奉行所が置かれてからは名実ともに南紀支配の中心地となった。",
+   "en": "Susami, where Mirozu Station is located, had been the center of the Kumano area for a long time from the 6th century. After a magistrate's office was set up there in 1657, it became the center of control over southern Kii both in name and in fact.",
+   "quotes": [
+    "和歌山県西牟婁郡すさみ町見老津にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "6世紀ごろから長らく熊野地域（おおよそ紀南）の中心となっていたが、1657年に口熊野奉行所が置かれてからは名実ともに南紀支配の中心地となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "見老津駅は和歌山県すさみ町にあり、西日本旅客鉄道紀勢本線の駅である。国道42号沿いにあり、海も近い。",
+   "en": "Mirozu Station is in Susami, Wakayama Prefecture, and is on the Kisei Main Line operated by JR West. It stands along National Route 42, and the sea is also nearby.",
+   "quotes": [
+    "和歌山県西牟婁郡すさみ町見老津にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "国道42号沿いにあり、海も近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "見老津駅",
+    111195785
+   ],
+   [
+    "すさみ町",
+    112204298
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "すさみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%99%E3%81%95%E3%81%BF%E7%94%BA",
+    "revision": 112204298,
+    "revision_time": "2026-12-18T17:48:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%99%E3%81%95%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q1346937",
+    "chars": 330
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "枯木灘",
+     "text": "駅付近の海岸の呼び名である。",
+     "quotes": [
+      "附近の海岸は枯木灘と呼ばれる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

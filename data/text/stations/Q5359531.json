@@ -2,7 +2,7 @@
  "station_id": "Q5359531",
  "name_ja": "銀水駅",
  "town": "Q385623",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,7 +203,7 @@
    "reading": null,
    "term_en": "Silver water",
    "ja": "銀水は、この土地を流れる白銀川の水のことである。",
-   "en": "Ginsui is the water of the river flowing through this area.",
+   "en": "Ginsui refers to the water of the river that flows through this land.",
    "quotes": [
     "「銀水」とはこの土地を流れる「白銀川」の水のことである。"
    ],
@@ -211,5 +211,103 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "銀水駅",
+  "kana": "ぎんすいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧銀水村の中心部",
+   "en": "The center of the former Ginsui Village",
+   "quotes": [
+    "旧銀水村の中心部で、周囲は現在住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "銀水駅は、福岡県大牟田市にあり、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅の周囲は現在住宅地となっている。",
+   "en": "Ginsui Station is in Ōmuta, Fukuoka Prefecture, and is a station on the Kagoshima Main Line operated by JR Kyushu. The area around the station is now a residential district.",
+   "quotes": [
+    "銀水駅（ぎんすいえき）は、福岡県大牟田市大字草木にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "旧銀水村の中心部で、周囲は現在住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "白銀川",
+    "reading": null,
+    "term_en": "",
+    "ja": "この土地を流れる川で、その水が「銀水」と呼ばれる。",
+    "en": "A river that flows through this area, whose water is called \"Ginsui\".",
+    "quotes": [
+     "「銀水」とはこの土地を流れる「白銀川」の水のことである。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "銀水川",
+    "reading": null,
+    "term_en": "",
+    "ja": "白銀川の別名で、かつては白銀のような美しく澄み渡った名水が流れていたといわれている川である。",
+    "en": "Another name for the river described above, said to have once carried pure water as clear and silvery white as silver.",
+    "quotes": [
+     "この川は別名を「銀水川」と言い、かつては白銀のような美しく澄み渡った名水が流れていたといわれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "銀水駅",
+    111729103
+   ],
+   [
+    "大牟田市",
+    112226160
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大牟田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%89%9F%E7%94%B0%E5%B8%82",
+    "revision": 112226160,
+    "revision_time": "2026-12-20T11:13:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%89%9F%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q385623",
+    "chars": 1965
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、かつての銀水村の中心部であった。銀水村は1941年に大牟田市へ編入された。",
+     "quotes": [
+      "開業時の地名（三池郡銀水村）が由来。",
+      "旧銀水村の中心部で、周囲は現在住宅地となっている。",
+      "1941年（昭和16年）4月1日 - 三池郡三池町、駛馬町、玉川村、銀水村を編入。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

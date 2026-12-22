@@ -126,5 +126,114 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東小浜駅",
+  "kana": "ひがしおばまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東小浜駅がある小浜市は、古代に若狭国の遠敷郡と大飯郡の一部を占めた。京極家が小浜城を築いた後、小浜は小浜藩の城下町として盛えた。",
+   "en": "Obama City, where Higashi-Obama Station stands, covered part of two former districts in an ancient province. After a samurai family built Obama Castle, Obama flourished as the castle town of Obama Domain.",
+   "quotes": [
+    "若狭国の遠敷郡（おにゅうぐん）と大飯郡の一部を占め、延喜式名神大社で若狭国一宮の若狭彦神社、若狭国二宮の若狭姫神社が鎮座する。他にも延喜式内社は多い。",
+    "京極家はさらに小浜城（雲浜城）を築き、小浜は小浜藩の城下町として盛えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東小浜駅は福井県小浜市遠敷にあるJR西日本小浜線の駅である。駅北側は田畑が大きく広がり、駅南側は民家が多く、商店が点在する。",
+   "en": "Higashi-Obama Station is a station on the JR West Obama Line in Obama, Fukui Prefecture. Fields spread widely to the north of the station, while to the south there are many houses and shops scattered around.",
+   "quotes": [
+    "東小浜駅（ひがしおばまえき）は、福井県小浜市遠敷にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+    "駅北側は田畑が大きく広がる。",
+    "駅南側は民家が多く、商店が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "遠敷",
+    "reading": null,
+    "term_en": "",
+    "ja": "所在地で郡名にもなっている地名であり、読みは「おにゅう」である。",
+    "en": "A place name that is also the name of a former district, and its reading is Onyū.",
+    "quotes": [
+     "当初、地元では所在地で郡名にもなっている「遠敷」（おにゅう）を駅名にすることを要望したが、難読であるとして現在の駅名で開業することとした。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東小浜駅",
+    111465972
+   ],
+   [
+    "小浜市",
+    112198243
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E5%B8%82",
+    "revision": 112198243,
+    "revision_time": "2026-12-18T08:33:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q41773",
+    "chars": 2773
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅名をめぐる地元の要望と開業の経緯",
+     "quotes": [
+      "当初、地元では所在地で郡名にもなっている「遠敷」（おにゅう）を駅名にすることを要望したが、難読であるとして現在の駅名で開業することとした。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "日本国有鉄道の略称である。",
+     "quotes": [
+      "日本国有鉄道（国鉄）小浜線の新平野駅 - 小浜駅間に新設開業。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2001,
+     "quote": "2001年（平成13年）10月1日：東小浜駅を兼ねた小浜市総合福祉センターが開業。"
+    }
+   }
+  ]
+ }
 }

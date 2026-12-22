@@ -2,7 +2,7 @@
  "station_id": "Q6100271",
  "name_ja": "岩館駅",
  "town": "Q1205948",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -245,5 +245,103 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "岩館駅",
+  "kana": "いわだてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省の駅として開業した岩館駅の歴史",
+   "en": "History of Iwadate Station, Opened as a Railway Ministry Station",
+   "quotes": [
+    "1926年（大正15年）11月24日：鉄道省（→国鉄）の駅として山本郡岩館村に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岩館駅は、1926年に鉄道省の駅として山本郡岩館村に開業した。駅の周りは八峰町の一部であり、2006年に八森町と峰浜村が合併して八峰町が誕生した地域である。",
+   "en": "Iwadate Station opened in 1926 as a station of the Railway Ministry in Iwadate Village. The area around the station is part of Happo. In 2006, Hachimori Town and a neighboring village merged to form Happo.",
+   "quotes": [
+    "1926年（大正15年）11月24日：鉄道省（→国鉄）の駅として山本郡岩館村に開業。",
+    "2006年（平成18年）\n3月27日 - 八森町と峰浜村が合併して誕生。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "岩館駅は秋田県山本郡八峰町にあるJR東日本五能線の駅であり、秋田県最北端の鉄道駅である。すべての臨時快速「リゾートしらかみ」が停車する。",
+   "en": "Iwadate Station is a JR East station on the Gonō Line in Happo, Akita Prefecture, and is the northernmost railway station in Akita Prefecture. All special rapid trains of the scenic Resort service stop here.",
+   "quotes": [
+    "岩館駅（いわだてえき）は、秋田県山本郡八峰町八森字釜の上にある、東日本旅客鉄道（JR東日本）五能線の駅である。秋田県最北端の鉄道駅である。",
+    "すべての臨時快速「リゾートしらかみ」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩館駅",
+    111955666
+   ],
+   [
+    "八峰町",
+    112196917
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八峰町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B0%E7%94%BA",
+    "revision": 112196917,
+    "revision_time": "2026-12-18T06:57:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B3%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併の経緯",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205948",
+    "chars": 743
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託化",
+     "text": "業務委託化は、駅の業務を外部に委託することである。",
+     "quotes": [
+      "2003年（平成15年）4月1日：業務委託化。岩館駅長が廃止され、能代駅長管理下となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人化",
+     "text": "無人化は、駅に駅員を置かなくなることである。",
+     "quotes": [
+      "2018年（平成30年）4月1日：無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

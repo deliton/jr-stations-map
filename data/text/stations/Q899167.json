@@ -2,7 +2,7 @@
  "station_id": "Q899167",
  "name_ja": "下灘駅",
  "town": "Q838678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,84 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下灘駅",
+  "kana": "しもなだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は愛媛県伊予市にある、四国旅客鉄道（JR四国）予讃線の駅である。ホームから広い海を眺めることができ、若者を中心に「映える」スポットとして人気を集めている。",
+   "en": "The station is on the Yosan Line, operated by JR Shikoku, in Iyo, Ehime Prefecture. From the platform, you can enjoy a view of the wide sea, and it is popular, especially with young people, as a \"photogenic\" spot.",
+   "quotes": [
+    "下灘駅（しもなだえき）は、愛媛県伊予市双海町大久保にある、四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。",
+    "ホームから広い海（伊予灘）を眺めることができ、駅周辺は鉄道写真の撮影名所の一つとして鉄道ファンの間に知られている。",
+    "また近年は「映える」スポットとして若者を中心に人気を集めており、特に休日の日中は多くの人がホームに滞留しているのが見受けられる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下灘駅",
+    112153587
+   ],
+   [
+    "伊予市",
+    112225855
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊予市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%B8%82",
+    "revision": 112225855,
+    "revision_time": "2026-12-20T10:48:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%BA%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q838678",
+    "chars": 1346
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "「日本一海に近い駅」の歴史",
+     "quotes": [
+      "海岸を埋め立てる形で国道378号が開通するまでは、ホームの下にすぐ波が打ち寄せるほど線路と海岸が近接した「日本一海に近い駅」であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、海岸に線路が近接していた場所である。1935年10月6日に伊予長浜駅までの線路が開通したため、開業当初の終着駅から途中駅となった。",
+     "quotes": [
+      "海岸を埋め立てる形で国道378号が開通するまでは、ホームの下にすぐ波が打ち寄せるほど線路と海岸が近接した「日本一海に近い駅」であった。",
+      "当初は終着駅であったが、開業のおよそ4か月後の10月6日には当駅から伊予長浜駅までが開通したため、途中駅となった。"
+     ]
+    }
+   }
+  ]
+ }
 }

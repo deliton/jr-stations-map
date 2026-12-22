@@ -2,7 +2,7 @@
  "station_id": "Q8046421",
  "name_ja": "八千穂駅",
  "town": "Q1203700",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -237,5 +237,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八千穂駅",
+  "kana": "やちほえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "八千穂駅は、1919年に佐久穂積駅として開業した。駅の周りは旧八千穂村の中心で、駅東側に旧村役場、小中学校などがあった。",
+   "en": "Yachiho Station opened in 1919 as Saku Hozumi Station. The area around the station was the center of the former Yachiho village, and the former village office, elementary and junior high schools and others were on the east side of the station.",
+   "quotes": [
+    "1919年（大正8年）3月11日：佐久鉄道 羽黒下・小海間の開通と同時に、佐久穂積駅（さくほづみえき）として開業。旅客・貨物の取り扱いを開始。",
+    "旧八千穂村の中心で、駅東側に旧村役場、小中学校などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "八千穂駅は、長野県南佐久郡佐久穂町にあるJR東日本小海線の駅である。千曲バス白駒線が駅前に乗り入れる。",
+   "en": "Yachiho Station is a station on the JR East Koumi Line in Sakuho, Nagano Prefecture. A bus line operated by a local bus company runs into the station forecourt.",
+   "quotes": [
+    "八千穂駅（やちほえき）は、長野県南佐久郡佐久穂町大字穂積にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+    "千曲バス白駒線（佐久平駅 - 八千穂駅 - 麦草峠）が駅前に乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八千穂駅",
+    108063977
+   ],
+   [
+    "佐久穂町",
+    112198532
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐久穂町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E7%A9%82%E7%94%BA",
+    "revision": 112198532,
+    "revision_time": "2026-12-18T08:54:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B9%85%E7%A9%82%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1203700",
+    "chars": 140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "佐久鉄道の開通と駅舎の被害",
+     "quotes": [
+      "1919年（大正8年）3月11日：佐久鉄道 羽黒下・小海間の開通と同時に、佐久穂積駅（さくほづみえき）として開業。旅客・貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、駅の業務を外部に委託している駅である。",
+     "quotes": [
+      "1971年（昭和46年）2月5日：業務委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

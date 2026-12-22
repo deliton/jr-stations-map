@@ -2,7 +2,7 @@
  "station_id": "Q128164",
  "name_ja": "鶴見駅",
  "town": "Q30924832",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -422,5 +422,79 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鶴見駅",
+  "kana": "つるみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鶴見中央は1980年（昭和55年）7月28日に、鶴見区鶴見町・生麦町の全域と市場下町の一部から一丁目〜五丁目が新設された地域である。",
+   "en": "Tsurumi-Chūō was newly established on July 28, 1980, covering all of Tsurumi Town and the whole of another town in Tsurumi Ward, plus part of an Ichiba-area town.",
+   "quotes": [
+    "1980年（昭和55年）7月28日に、鶴見区鶴見町・生麦町の全域と、市場下町の一部から鶴見中央一丁目〜五丁目が新設され、同時に住居表示が実施された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鶴見駅は神奈川県横浜市鶴見区にある東日本旅客鉄道（JR東日本）の駅である。旅客営業を行っていない路線を含めると、線路名称上は東海道本線・鶴見線・武蔵野線・南武線（支線）の4路線が乗り入れている。",
+   "en": "Tsurumi Station is a station in Tsurumi Ward, Yokohama, operated by JR East. Including lines that do not carry passengers, four lines run through it by track name: the Tōkaidō Main Line, Tsurumi Line, Musashino Line, and the Nambu Line branch.",
+   "quotes": [
+    "鶴見駅（つるみえき）は、神奈川県横浜市鶴見区鶴見中央一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "乗り入れている路線は、旅客営業を行っていない路線を含めると、線路名称上は東海道本線・鶴見線・武蔵野線・南武線（支線）の4路線である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴見駅",
+    111878437
+   ],
+   [
+    "鶴見中央",
+    109298522
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鶴見中央",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%A6%8B%E4%B8%AD%E5%A4%AE",
+    "revision": 109298522,
+    "revision_time": "2026-04-27T04:06:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B6%B4%E8%A6%8B%E4%B8%AD%E5%A4%AE&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 治安・風紀の維持"
+    ],
+    "qid": "Q30924832",
+    "chars": 182
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の重要なジャンクション（結節駅）としての歩み",
+     "quotes": [
+      "列車運行上、当駅は重要なジャンクション（結節駅）である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

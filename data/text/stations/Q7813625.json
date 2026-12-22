@@ -2,7 +2,7 @@
  "station_id": "Q7813625",
  "name_ja": "常盤駅",
  "town": "Q468765",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,5 +179,71 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "常盤駅",
+  "kana": "ときわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "常盤駅 (山口県)",
+    110565936
+   ],
+   [
+    "宇部市",
+    112225258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇部市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%A8%E5%B8%82",
+    "revision": 112225258,
+    "revision_time": "2026-12-20T10:01:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E9%83%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q468765",
+    "chars": 4305
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "宇部線の駅と海辺の地域の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2020,
+     "quote": "2020年（令和2年）：駅舎と旧待合所が解体され、小型の待合所が設置される。"
+    }
+   }
+  ]
+ }
 }

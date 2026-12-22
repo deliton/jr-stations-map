@@ -2,7 +2,7 @@
  "station_id": "Q1131704",
  "name_ja": "鶴橋駅",
  "town": "Q490520",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -453,7 +453,7 @@
    "reading": null,
    "term_en": "",
    "ja": "鶴橋は、4世紀頃に架けられた「つるのはし」に由来する。",
-   "en": "Tsuruhashi derives from Tsuru no hashi, a bridge built around the 4th century.",
+   "en": "This station takes its name from Tsuru no Hashi, a bridge built around the 4th century.",
    "quotes": [
     "旧自治体名や現行町名の鶴橋は、4世紀頃に架けられた「つるのはし」に由来している。"
    ],
@@ -471,6 +471,100 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The station is located in Osaka City, Osaka Prefecture, and is served by Kintetsu Railway, JR West and Osaka Metro. The area in front of the station is centered on Korea Town, built by Zainichi Korean residents."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "鶴橋駅",
+  "kana": "つるはしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は、古くは日本最古の橋とされる猪甘津橋に由来する「鶴の橋」の地名で知られた地域である。鶴橋駅は、開業当初からこの地名を名乗る東成郡鶴橋町に由来する駅である。",
+   "en": "The area around the station is known for an old place name that comes from Ikanatsu Bridge, said to be the oldest bridge in Japan. Tsuruhashi Station is a station named after Tsuruhashi Town in Higashinari, which carried this place name from the time the station opened.",
+   "quotes": [
+    "文書に残る日本最古の橋である猪甘津橋は、現在の生野区に架かっており、周辺に鶴が群れていることからその後「鶴の橋」と呼ばれるようになったとされ、現在の「鶴橋」の地名となった。",
+    "駅名は開業時の自治体名の東成郡鶴橋町に由来する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴橋駅",
+    112094641
+   ],
+   [
+    "生野区",
+    112229664
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "生野区",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%9F%E9%87%8E%E5%8C%BA",
+    "revision": 112229664,
+    "revision_time": "2026-12-20T16:47:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%9F%E9%87%8E%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 故事",
+     "歴史 / 近世"
+    ],
+    "qid": "Q490520",
+    "chars": 695
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "近鉄・JR・地下鉄が交わる交通の要衝の歴史",
+     "quotes": [
+      "近鉄とJRが交わる交通の要衝で、乗り継ぎをする利用客が多く、大阪環状線の当駅と隣の玉造駅との間は線内で最も高い混雑率となっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "鶴橋駅は大阪府大阪市生野区鶴橋二丁目および天王寺区下味原町にあり、近鉄、JR西日本、Osaka Metroの駅である。近鉄の各線、大阪環状線、千日前線が乗り入れ、接続駅となっている。",
+     "quotes": [
+      "鶴橋駅（つるはしえき）は、大阪府大阪市生野区鶴橋二丁目および天王寺区下味原町にある、近畿日本鉄道（近鉄）・西日本旅客鉄道（JR西日本）・大阪市高速電気軌道 (Osaka Metro) の駅である。",
+      "近鉄の各線（後述）、JR西日本の大阪環状線、Osaka Metroの千日前線が乗り入れ、接続駅となっている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "高麗市場",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

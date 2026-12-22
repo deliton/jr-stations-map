@@ -2,7 +2,7 @@
  "station_id": "Q1064215",
  "name_ja": "軽井沢駅",
  "town": "Q1012064",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -375,7 +375,7 @@
  ],
  "about": {
   "ja": "軽井沢駅は、長野県軽井沢町にある、東日本旅客鉄道（JR東日本）・しなの鉄道の駅である。長野県内の鉄道駅では最東端に位置する。",
-  "en": "Karuizawa Station is a station in Karuizawa, Nagano Prefecture, operated by JR East and a local railway company. It is the easternmost railway station in Nagano Prefecture.",
+  "en": "Karuizawa Station is a station in Karuizawa, Nagano Prefecture, operated by JR East and a regional railway. It is the easternmost railway station in Nagano Prefecture.",
   "quotes": [
    "軽井沢駅（かるいざわえき）は、長野県北佐久郡軽井沢町大字軽井沢にある、東日本旅客鉄道（JR東日本）・しなの鉄道の駅。",
    "長野県内の鉄道駅では最東端に位置する。"
@@ -463,5 +463,122 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "軽井沢駅",
+  "kana": "かるいざわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "軽井沢駅は長野県北佐久郡軽井沢町にあり、長野県内の鉄道駅では最東端に位置する。JR東日本としなの鉄道の駅である。",
+   "en": "Karuizawa Station is in Karuizawa, Nagano Prefecture, and is the easternmost railway station in Nagano Prefecture. It is a station of JR East and a regional railway.",
+   "quotes": [
+    "軽井沢駅（かるいざわえき）は、長野県北佐久郡軽井沢町大字軽井沢にある、東日本旅客鉄道（JR東日本）・しなの鉄道の駅。",
+    "長野県内の鉄道駅では最東端に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "碓氷峠区間",
+    "reading": null,
+    "term_en": "mountain-pass section",
+    "ja": "旧信越本線の横川駅と軽井沢駅の間の区間であり、旧国鉄の最急勾配が存在した区間である。",
+    "en": "The section of the former Shin'etsu Main Line between the station on the Yokokawa side and Karuizawa Station, where the former JNR's steepest gradient was located.",
+    "quotes": [
+     "旧信越本線の横川駅 - 当駅間（碓氷峠区間）には旧国鉄の最急勾配（66.7‰）が存在し、これを越えるためにこの区間を通過する列車はすべて、当駅で補助機関車を連結し、横川駅（群馬県）まで走行していた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "浅間三宿",
+    "reading": null,
+    "term_en": "three Asama post towns",
+    "ja": "中山道の整備後に繁栄した軽井沢宿・沓掛宿・追分宿の総称である。",
+    "en": "The collective name for the post towns of Karuizawa, Oiwake and others, which prospered after the old highway was improved.",
+    "quotes": [
+     "1596年-1615年（慶長年間） - 中山道が整備され、これ以降、浅間三宿（軽井沢宿・沓掛宿・追分宿）が繁栄する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）10月27日：旧軽井沢駅舎記念館をしなの鉄道の駅舎として復元し、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "軽井沢駅",
+    112117218
+   ],
+   [
+    "軽井沢町",
+    112215768
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "軽井沢町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BB%BD%E4%BA%95%E6%B2%A2%E7%94%BA",
+    "revision": 112215768,
+    "revision_time": "2026-12-19T15:11:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BB%BD%E4%BA%95%E6%B2%A2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1012064",
+    "chars": 2417
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "碓氷峠と避暑地としての発展",
+     "quotes": [
+      "1888年（明治21年）",
+      "軽井沢はコクド（現・プリンスホテル）が堤康次郎・堤義明の二代に渡って長年開発してきたため、西武系の施設が多く点在している。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "軽井沢駅の周りは、碓氷峠を越える鉄道と馬車鉄道の拠点として開けた地である。明治期には外国人宣教師により避暑地として紹介され、別荘地として発展した。",
+     "quotes": [
+      "1888年9月5日：碓氷馬車鉄道 横川駅 - 当駅間が開通。",
+      "1886年 - カナダ人の宣教師アレクサンダー・クロフト・ショーと東京帝国大学英文科講師ジェームズ・メイン・ディクソンが軽井沢を避暑地として紹介。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "アプト式ラックレール",
+     "text": "横川駅と軽井沢駅の間の碓氷峠区間に1893年に採用された、急勾配を登るための方式である。",
+     "quotes": [
+      "1893年（明治26年）4月1日：官設鉄道 横川駅 - 当駅間（碓氷峠区間）に、アプト式ラックレールを採用し開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

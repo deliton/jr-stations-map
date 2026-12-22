@@ -2,7 +2,7 @@
  "station_id": "Q5097525",
  "name_ja": "筑前深江駅",
  "town": "Q1011145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -294,5 +294,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "筑前深江駅",
+  "kana": "ちくぜんふかええき"
+ },
+ "story": {
+  "title": {
+   "ja": "北九州鉄道の駅として開設",
+   "en": "Opened as a station of a former railway company",
+   "quotes": [
+    "1924年（大正13年）4月1日：北九州鉄道の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある深江は、1955年に一貴山村・深江村・福吉村が合併して二丈村となった地域である。駅は旧・二丈町の代表駅である。",
+   "en": "The station area was formed in 1955 when the villages of Ikisan, Fukuyoshi and others merged into a new village. The station is the main station of the former town.",
+   "quotes": [
+    "一貴山村・深江村・福吉村が新設合併し、二丈村が発足。",
+    "旧・二丈町の代表駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は糸島市にあるJR九州筑肥線の駅である。新駅舎は2018年に供用が開始された。",
+   "en": "The station is on the JR Kyushu Chikuhi Line in Itoshima. The new station building opened for use in 2018.",
+   "quotes": [
+    "福岡県糸島市二丈深江七丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "2018年（平成30年）3月26日：新駅舎及び駅自由通路を供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）3月26日：新駅舎及び駅自由通路を供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "筑前深江駅",
+    110328478
+   ],
+   [
+    "糸島市",
+    112226274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B3%B6%E5%B8%82",
+    "revision": 112226274,
+    "revision_time": "2026-12-20T11:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 合併までの経緯"
+    ],
+    "qid": "Q1011145",
+    "chars": 2379
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "新設合併",
+     "text": "対等の関係で、発足時に旧3市町を廃止して新しい市町を作る合併である。",
+     "quotes": [
+      "合併の方式は、周辺部となる旧2町に配慮し「新設合併」（対等合併、発足時に旧3市町を廃止）。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

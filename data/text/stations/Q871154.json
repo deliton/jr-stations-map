@@ -2,7 +2,7 @@
  "station_id": "Q871154",
  "name_ja": "長森駅",
  "town": "Q45798",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -84,7 +84,7 @@
  ],
  "about": {
   "ja": "長森駅は、岐阜県岐阜市にある、東海旅客鉄道（JR東海）高山本線の駅。駅番号はCG01。",
-  "en": "Nagamori Station is a station on the Takayama Main Line operated by JR Central in Gifu, Gifu Prefecture. Station number CG01.",
+  "en": "Nagamori Station is a station on the Takayama Main Line in Gifu, Gifu Prefecture, operated by JR Central. Station number CG01.",
   "quotes": [
    "長森駅（ながもりえき）は、岐阜県岐阜市蔵前二丁目にある、東海旅客鉄道（JR東海）高山本線の駅。駅番号はCG01。"
   ]
@@ -141,5 +141,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "長森駅",
+  "kana": "ながもりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長森駅",
+    111285584
+   ],
+   [
+    "岐阜市",
+    112198808
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岐阜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%B8%82",
+    "revision": 112198808,
+    "revision_time": "2026-12-18T09:13:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%90%E9%98%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q45798",
+    "chars": 2943
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "井ノ口と岐阜命名、近代の市域拡大",
+     "quotes": [
+      "戦国時代",
+      "「岐阜を制する者は、日本を制する」と言われるように、日本の中部に位置する岐阜は、日本を統一する人によって都合が良い立地の地域で、"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長森駅の周辺は、1940年に稲葉郡南長森村・北長森村が岐阜市に編入された地域である。",
+     "quotes": [
+      "1940年（昭和15年）",
+      "7月1日 - 稲葉郡南長森村・北長森村・木田村・常磐村を編入。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "長森駅は岐阜市蔵前二丁目にあるJR東海高山本線の駅である。2024年4月20日にロータリーや駐輪場を整備した北口交通広場の供用が開始された。",
+     "quotes": [
+      "長森駅（ながもりえき）は、岐阜県岐阜市蔵前二丁目にある、東海旅客鉄道（JR東海）高山本線の駅。駅番号はCG01。",
+      "2024年（令和6年）4月20日：ロータリーや駐輪場を整備した北口交通広場の供用を開始。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "高山本線",
+     "text": "高山本線は、長森駅が属する鉄道路線で、1934年に高山線から改称された。",
+     "quotes": [
+      "高山線（1934年に高山本線に改称）岐阜駅 - 各務ヶ原駅間開通と同時に開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2024,
+     "quote": "2024年（令和6年）4月20日：ロータリーや駐輪場を整備した北口交通広場の供用を開始。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

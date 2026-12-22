@@ -2,7 +2,7 @@
  "station_id": "Q7040435",
  "name_ja": "西燕駅",
  "town": "Q571051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -108,5 +108,128 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西燕駅",
+  "kana": "にしつばめえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西燕駅の周辺は、江戸時代に三条・燕地域の領民を救うため和釘製造が奨励されて燕鍛冶が始まった地域である。明治20年代に洋釘にほとんど取って替わられた後、和釘鍛冶業は他の金属加工業種への転業を余儀なくされた。",
+   "en": "The area around Nishi-Tsubame Station is where Tsubame smithing began in the Edo period, when wrought-nail making was encouraged to help the people of the Sanjō and Tsubame areas. After Western nails almost completely replaced them in the late 1880s and 1890s, wrought-nail smiths were forced to switch to other metalworking trades.",
+   "quotes": [
+    "17世紀初頭、毎年のように起こる風水害に疲弊した三条・燕地域の領民を救うため、三条城に在任していた出雲崎陣屋代官の大谷清兵衛が、江戸から和釘の鍛冶職人を招き、農民の副業として和釘製造を奨励した。",
+    "明治20年代には洋釘にほとんど取って替わられた。これによって、燕の主力産業であった和釘鍛冶業は、鈩、煙管、銅器、矢立、彫金など、他の金属加工業種への転業を余儀なくされた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西燕駅は新潟県燕市にある、JR東日本弥彦線の駅である。駅前には商店と理容店があり、周辺は住宅地となっている。",
+   "en": "Nishi-Tsubame Station is a station on the Yahiko Line operated by JR East, in Tsubame, Niigata Prefecture. There are shops and a barber shop in front of the station, and the surrounding area is residential.",
+   "quotes": [
+    "西燕駅（にしつばめえき）は、新潟県燕市花見富永分にある、東日本旅客鉄道（JR東日本）弥彦線の駅である。",
+    "駅前には商店と理容店があり、周辺は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鎚起銅器",
+    "reading": null,
+    "term_en": "hammered copperware",
+    "ja": "鎚起銅器は、玉川覚兵衛が営んだ製造業で、銅器を鎚で叩いて作る製法である。",
+    "en": "Hammered copperware is a method of making copper vessels by beating the metal with a hammer, as practised by a local copperware business run by a craftsman.",
+    "quotes": [
+     "1816年（文化13年）：玉川堂創業。玉川覚兵衛が鎚起銅器製造業を営む。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西燕駅",
+    109384132
+   ],
+   [
+    "燕市",
+    112197633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "燕市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%B8%82",
+    "revision": 112197633,
+    "revision_time": "2026-12-18T07:52:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%87%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 飛鳥時代",
+     "歴史 / 年表 / 奈良時代",
+     "歴史 / 年表 / 平安時代",
+     "歴史 / 年表 / 鎌倉時代",
+     "歴史 / 年表 / 室町時代",
+     "歴史 / 年表 / 安土桃山時代",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代",
+     "歴史 / 行政区域の変遷",
+     "経済 / 産業 / 燕市における金属加工業の歴史"
+    ],
+    "qid": "Q571051",
+    "chars": 3941
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "和釘鍛冶から始まる金属加工の町",
+     "quotes": [
+      "これが燕鍛冶の始まりである。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旅客扱い",
+     "text": "旅客扱いのみとは、旅客の取り扱いだけを行う駅であることを指す。",
+     "quotes": [
+      "国鉄弥彦線の駅（旅客扱いのみ）として西吉田 - 燕間に新設開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "燕銅物",
+     "text": "燕銅物は、燕の銅製品を指す呼び名である。",
+     "quotes": [
+      "銅製品は「燕銅物」と呼ばれ、もともと和釘とともに高い評価を受けており、明治後期には銅器・鈩・煙管業界は盛況を極めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

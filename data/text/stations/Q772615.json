@@ -2,7 +2,7 @@
  "station_id": "Q772615",
  "name_ja": "野田城駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,5 +165,104 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "野田城駅",
+  "kana": "のだじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "野田城駅の周辺は、室町時代に富永直郷が野田館を拠点に一帯を支配し、富永荘と呼ばれた地域である。戦国時代には野田城の戦いの舞台となり、菅沼氏の野田城が武田信玄に奪われた。",
+   "en": "The area around Nodajō Station was ruled in the Muromachi period by a local lord who held the Noda residence as his base, in an estate known as Tominaga. In the Sengoku period, Nodajō was the scene of the Battle of Nodajō, in which the castle of a local clan was seized by a powerful daimyo.",
+   "quotes": [
+    "室町時代に、富永直郷が野田館を拠点に一帯を支配をするようになり、富永荘と呼ばれるようになる。",
+    "1573年（元亀4年）には野田城の戦いで菅沼氏の野田城が武田信玄に奪われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅は愛知県新城市野田字東浄悦にあり、JR東海飯田線の駅である。2025年3月15日からICカード「TOICA」が利用可能となり、1984年2月24日からは無人駅である。",
+   "en": "The station is located in Noda, Shinshiro, Aichi Prefecture, and is a station on the Iida Line operated by JR Central. The TOICA IC card has been usable since March 15, 2025, and the station has been unmanned since February 24, 1984.",
+   "quotes": [
+    "野田城駅（のだじょうえき）は、愛知県新城市野田字東浄悦にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2025年（令和7年）3月15日：ICカード「TOICA」が利用可能となる。",
+    "1984年（昭和59年）2月24日：飯田線南部への列車集中制御装置 (CTC) 導入に伴い、無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "豊川鉄道",
+    "reading": null,
+    "term_en": "private railway company",
+    "ja": "豊川鉄道は、豊橋 - 大海間を運営していた私鉄である。",
+    "en": "A private railway company that operated the section between Toyohashi and Ōmi.",
+    "quotes": [
+     "野田城駅を開設した豊川鉄道は、現在のJR飯田線南部に当たる豊橋 - 大海間を運営していた私鉄である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "山湊馬浪",
+    "reading": "さんそうばろう",
+    "term_en": "land-sea transport meeting point",
+    "ja": "山湊馬浪は、伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となった新城の様子を称した言葉である。",
+    "en": "The term describes Shinshiro, where horse-borne land transport coming down an old highway from the Ina region met sea transport coming up the Toyokawa.",
+    "quotes": [
+     "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野田城駅",
+    108595826
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "野田城の戦いと菅沼氏・奥平氏の時代",
+     "quotes": [
+      "1573年（元亀4年）には野田城の戦いで菅沼氏の野田城が武田信玄に奪われた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

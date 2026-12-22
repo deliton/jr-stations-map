@@ -2,7 +2,7 @@
  "station_id": "Q7497729",
  "name_ja": "篠目駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,101 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "篠目駅",
+  "kana": "しのめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道院山口線の開設と延伸",
+   "en": "Opening and Extension of the Railway Bureau's Yamaguchi Line",
+   "quotes": [
+    "1917年（大正6年）7月1日：鉄道院山口線山口駅 - 当駅間延伸時に終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "篠目駅の周辺は阿東地区南西端近くの山間部に位置しており、駅前は小集落となっている。1917年に鉄道院山口線の終着駅として開設され、1918年に途中駅となる。",
+   "en": "Shinome Station is located in mountainous terrain near the southwest edge of the Ato district, and a small hamlet lies in front of the station. In 1917 it opened as the terminus of the Railway Bureau's Yamaguchi Line, and in 1918 it became an intermediate station.",
+   "quotes": [
+    "阿東地区南西端近くの山間部に位置しており、駅前は小集落となっている。",
+    "1917年（大正6年）7月1日：鉄道院山口線山口駅 - 当駅間延伸時に終着駅として開設。",
+    "1918年（大正7年）4月28日：山口線当駅 - 三谷駅間延伸、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "篠目駅は西日本旅客鉄道（JR西日本）山口線の駅である。1987年4月1日の国鉄分割民営化に伴い、JR西日本に移管された。",
+   "en": "Shinome Station is a station on the Yamaguchi Line operated by JR West. With the privatization and breakup of the JNR on April 1, 1987, it was transferred to JR West.",
+   "quotes": [
+    "篠目駅（しのめえき）は、山口県山口市阿東篠目字細野にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本に移管。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unmanned station",
+    "ja": "1984年2月1日に荷物扱いを廃止し、無人駅となる。",
+    "en": "On February 1, 1984, parcel handling was discontinued and it became an unmanned station.",
+    "quotes": [
+     "1984年（昭和59年）2月1日：荷物扱い廃止、無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "篠目駅",
+    111178521
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "篠目",
+     "en": "Shinome"
+    }
+   }
+  ]
+ }
 }

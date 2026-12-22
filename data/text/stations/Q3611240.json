@@ -2,7 +2,7 @@
  "station_id": "Q3611240",
  "name_ja": "丹治部駅",
  "town": "Q873596",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,5 +176,116 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "丹治部駅",
+  "kana": "たじべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "丹治部駅は岡山県新見市大佐田治部にある、西日本旅客鉄道（JR西日本）姫新線の駅である。2011年3月1日から完全無人駅となっている。",
+   "en": "Tajibe Station is a station on the Kishin Line operated by JR West, in Niimi, Okayama Prefecture. It has been a completely unstaffed station since March 1, 2011.",
+   "quotes": [
+    "丹治部駅（たじべえき）は、岡山県新見市大佐（おおさ）田治部にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
+    "2011年（平成23年）3月1日：簡易委託解除、完全無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新見荘",
+    "reading": null,
+    "term_en": "",
+    "ja": "新見荘は、平安期に置かれた荘園である。",
+    "en": "A manor estate established in the Heian period.",
+    "quotes": [
+     "平安期、新見荘（新見庄）が置かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "丹治部駅",
+    110618113
+   ],
+   [
+    "新見市",
+    112224928
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新見市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E8%A6%8B%E5%B8%82",
+    "revision": 112224928,
+    "revision_time": "2026-12-20T09:33:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E8%A6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史・沿革"
+    ],
+    "qid": "Q873596",
+    "chars": 1502
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "丹治部駅周辺の歴史",
+     "quotes": [
+      "1930年（昭和5年）12月11日：鉄道省作備線（現・姫新線）中国勝山 - 岩山間延伸時に開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "丹治部駅の周辺は、古くは新見荘の一部である田治部の地であった。駅は1930年に作備線の延伸に伴い開設された。",
+     "quotes": [
+      "1930年（昭和5年）12月11日：鉄道省作備線（現・姫新線）中国勝山 - 岩山間延伸時に開設。",
+      "当時の所在地表示は岡山県阿哲郡丹治部村田治部であった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "田治部",
+     "text": "田治部は、丹治部駅の所在地の地名である。",
+     "quotes": [
+      "丹治部駅（たじべえき）は、岡山県新見市大佐（おおさ）田治部にある、西日本旅客鉄道（JR西日本）姫新線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅は、1973年に荷物扱いを廃止して移行した駅の形態である。",
+     "quotes": [
+      "1973年（昭和48年）3月12日：荷物扱い廃止、簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

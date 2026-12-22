@@ -2,7 +2,7 @@
  "station_id": "Q899737",
  "name_ja": "由良駅",
  "town": "Q1205642",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,95 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "由良駅",
+  "kana": "ゆらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "年貢米等の番所として開発された由良宿",
+   "en": "Yura post town was developed as a checkpoint for annual rice tribute and other goods.",
+   "quotes": [
+    "鳥取藩が藩の倉庫と船着き場を設け、年貢米等の番所として開発し由良宿として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "由良は鳥取藩が年貢米等の番所として開発し、由良宿として栄えた場所である。1863年には由良川河口部に由良台場が築造された。",
+   "en": "Yura was developed by the Tottori Domain as a checkpoint for tribute rice and other goods, and it flourished as a post town. In 1863, a coastal battery was built at a river mouth in Yura.",
+   "quotes": [
+    "鳥取藩が藩の倉庫と船着き場を設け、年貢米等の番所として開発し由良宿として栄えた。",
+    "由良川河口部に由良台場（国の史跡）が築造され、計8門の大砲が設けられた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "由良駅は鳥取県北栄町にある山陰本線の駅である。北栄町の代表駅であり、コナン駅の愛称が設定されている。",
+   "en": "Yura Station is a station on the San'in Main Line in Hokuei, Tottori Prefecture. It is the representative station of Hokuei, and the nickname Conan Station has been set.",
+   "quotes": [
+    "由良駅（ゆらえき）は、鳥取県東伯郡北栄町由良宿にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "北栄町の代表駅。コナン駅の愛称が設定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "由良台場",
+    "reading": null,
+    "term_en": "coastal battery",
+    "ja": "由良台場は、由良川河口部に築造された国の史跡である。",
+    "en": "A coastal battery built at a river mouth, designated a national historic site.",
+    "quotes": [
+     "由良川河口部に由良台場（国の史跡）が築造され、計8門の大砲が設けられた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "由良駅",
+    110956673
+   ],
+   [
+    "北栄町",
+    112204365
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北栄町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%A0%84%E7%94%BA",
+    "revision": 112204365,
+    "revision_time": "2026-12-18T17:56:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E6%A0%84%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史・沿革"
+    ],
+    "qid": "Q1205642",
+    "chars": 217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Yura Post Town, Developed as a Checkpoint for Tribute Rice"
+   }
+  ]
+ },
+ "retranslated": 2
 }

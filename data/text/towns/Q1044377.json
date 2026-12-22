@@ -2,7 +2,7 @@
  "town_id": "Q1044377",
  "name_ja": "八幡西区",
  "name_en": "Yahatanishi Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "八幡西区",
    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E8%A5%BF%E5%8C%BA",
-   "revision": 112094292,
-   "revision_time": "2026-12-10T06:26:41Z",
+   "revision": 112229827,
+   "revision_time": "2026-12-20T17:08:48Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E8%A5%BF%E5%8C%BA&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -115,42 +115,53 @@
  ],
  "timeline": [
   {
+   "year": 1963,
+   "ja": "5市合併により北九州市が発足する",
+   "en": "Five cities merge to form a new city",
+   "quote": "1963年（昭和38年）2月10日 - 5市合併により北九州市発足。旧八幡市部分は八幡区、旧若松市は若松区になった。但し、政令指定都市となったのは同年4月1日であり、それまで区名は町名・大字の一部（接頭句）扱いであった。",
+   "source": "S2"
+  },
+  {
    "year": 1974,
-   "ja": "北九州市の行政区再編により八幡西区が誕生する。",
-   "en": "Yahatanishi-ku is established through the restructuring of Kitakyūshū's administrative wards.",
+   "ja": "八幡区が分区され八幡西区が誕生する",
+   "en": "The ward is divided and Yahatanishi Ward is born.",
    "quote": "1974年（昭和49年）4月1日 - 北九州市の行政区再編の一環として、八幡区が桃園公園西側の道路を境に分区され、八幡西区と八幡東区が誕生、区役所となる総合庁舎使用開始。同時に若松区から浅川および小敷の一部を移管、現在の区域が確定。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "江戸時代には長崎街道の整備により、黒崎と木屋瀬が宿場町として賑わった。",
-   "en": "During the Edo period, Kurosaki and one other post town prospered as the road to Nagasaki was developed.",
+   "ja": "1915年に安川電機製作所が操業を開始した。当時は合資会社であった。",
+   "en": "Yaskawa Electric's manufacturing works began operations in 1915. At that time it was a limited partnership company.",
    "quotes": [
-    "江戸時代 - 参勤交代に伴う長崎街道の整備により、黒崎、木屋瀬が宿場町として賑う"
+    "1915年（大正4年） - 安川電機製作所（当時は合資会社）が操業開始"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "安川電機製作所の操業開始",
+   "title_en": "Yasukawa Electric works begins operation"
   },
   {
-   "ja": "1978年4月に北九州市として初の医学部のある大学である産業医科大学が開学した。",
-   "en": "In April 1978, the University of Occupational and Environmental Health, Japan opened as the first university in Kitakyūshū with a medical faculty.",
+   "ja": "1978年に北九州市として初の医学部のある大学となる産業医科大学が開学した。",
+   "en": "In 1978 a university of industrial medicine opened, becoming the first university with a medical school in the city.",
    "quotes": [
     "1978年（昭和53年）4月 - 北九州市としても初の医学部のある大学となる産業医科大学開学"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "産業医科大学の開学",
+   "title_en": "University of Occupational and Environmental Health opens"
+  },
+  {
+   "ja": "2015年6月1日に黒崎駅北側の安川電機本社敷地に「ロボット村」がオープンした。",
+   "en": null,
+   "quotes": [
+    "2015年（平成25年）6月1日 - 黒崎駅北側にある安川電機本社敷地に「ロボット村」がオープン"
+   ],
+   "source": "S2",
+   "title_ja": "黒崎駅北側のロボット村",
+   "title_en": "Robot village north of Kurosaki Station"
   }
  ],
  "dropped": [
-  {
-   "kind": "timeline",
-   "reason": "text not supported by quote",
-   "item": {
-    "year": 1963,
-    "text": "北九州市の発足により八幡区が誕生する。",
-    "quote": "1963年（昭和38年）2月10日 - 5市合併により北九州市発足。旧八幡市部分は八幡区、旧若松市は若松区になった。但し、政令指定都市となったのは同年4月1日であり、それまで区名は町名・大字の一部（接頭句）扱いであった。",
-    "source": "S2"
-   }
-  },
   {
    "kind": "highlights",
    "reason": "routine local news",
@@ -164,15 +175,17 @@
   },
   {
    "kind": "highlights",
-   "reason": "routine local news",
-   "item": {
-    "text": "1891年に九州鉄道が黒崎と遠賀川の間の鉄道路線を開通した。",
-    "quotes": [
-     "1891年（明治24年）2月28日 - 九州鉄道、黒崎—遠賀川間の鉄道路線を開通。黒崎、折尾両駅開業（当時の折尾駅は現在より数百メートル東）"
-    ],
-    "source": "S2"
-   }
+   "reason": "place name not from a source",
+   "item": "On June 1, 2015, a Robot Village opened on the site of Yaskawa Electric's head office, north of Kurosaki Station."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "On June 1, 2015, Robot Village opens on the site of Yaskawa Electric's headquarters on the north side of Kurosaki Station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

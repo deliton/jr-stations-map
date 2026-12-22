@@ -2,7 +2,7 @@
  "station_id": "Q4873356",
  "name_ja": "坂越駅",
  "town": "Q424813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "坂越駅",
+  "kana": "さこしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "弾丸列車建設計画が進められた区間の駅",
+   "en": "Station on the section of the planned bullet train line",
+   "quotes": [
+    "駅前後の区間では、第二次世界大戦以前の弾丸列車建設計画が進められていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "坂越駅の前後の区間では、第二次世界大戦以前の弾丸列車建設計画が進められていた。",
+   "en": "The section around Sakoshi Station was where the pre-World War II bullet train construction plan was being carried out.",
+   "quotes": [
+    "駅前後の区間では、第二次世界大戦以前の弾丸列車建設計画が進められていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "坂越駅は、兵庫県赤穂市浜市にある西日本旅客鉄道（JR西日本）赤穂線の駅である。2024年12月1日から終日無人化されている。",
+   "en": "Sakoshi Station is a station on the Akō Line operated by JR West in Akō City, Hyōgo Prefecture. Since December 1, 2024, it has been unstaffed all day.",
+   "quotes": [
+    "坂越駅（さこしえき）は、兵庫県赤穂市浜市にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
+    "2024年（令和6年）",
+    "12月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "坂越駅",
+    111116812
+   ],
+   [
+    "赤穂市",
+    112203893
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "赤穂市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E5%B8%82",
+    "revision": 112203893,
+    "revision_time": "2026-12-18T16:57:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B5%A4%E7%A9%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治年間",
+     "歴史 / 昭和年間",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q424813",
+    "chars": 1831
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "浜市",
+     "en": "Hama-ichi"
+    }
+   }
+  ]
+ }
 }

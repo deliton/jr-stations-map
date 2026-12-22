@@ -2,7 +2,7 @@
  "station_id": "Q1130253",
  "name_ja": "下関駅",
  "town": "Q203308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -604,5 +604,86 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下関駅",
+  "kana": "しものせきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "本州と九州を結ぶ関門トンネルの起点",
+   "en": "Starting point of the tunnel linking Honshu and Kyushu",
+   "quotes": [
+    "下関市の中心駅であり、本州と九州を結ぶ関門トンネルの本州側の起点である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは古くから本州の玄関口として栄えた場所である。1889年の赤間関市発足時は、現在の駅周辺は純粋な港町であった。",
+   "en": "The area around the station has long prospered as the gateway to Honshu. When Akamagaseki City was founded in 1889, the area around the present station was a purely port town.",
+   "quotes": [
+    "古くより九州や中国・朝鮮半島といったアジア大陸からの本州の玄関口として栄え、江戸時代には「西の浪華」と呼ばれるほどの賑わいだった。",
+    "1889年の赤間関市発足時、当時の中心市街地は唐戸周辺に限定され、現在の駅周辺は純粋な港町であった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "今の駅舎はJR下関駅ビルで、2014年3月16日に使用が始まった。1駅隣の幡生駅を終点とする山陰本線の全列車が山陽本線経由で当駅に乗り入れている。",
+   "en": "The current station building is the JR Shimonoseki Station Building, which began use on 16 March 2014. All trains on the San'in Main Line, which ends at Hatabu Station one station away, run into this station via the San’yō Main Line.",
+   "quotes": [
+    "2014年（平成26年）3月16日：新駅舎（JR下関駅ビル）の使用開始。",
+    "1駅隣の幡生駅を終点とする山陰本線の全列車が山陽本線経由で当駅に乗り入れており、山陰本線の運転系統上の終点ともなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2014,
+   "quote": "2014年（平成26年）3月16日：新駅舎（JR下関駅ビル）の使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下関駅",
+    111615695
+   ],
+   [
+    "下関市",
+    112225253
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82",
+    "revision": 112225253,
+    "revision_time": "2026-12-20T10:00:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 戦国時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治から第二次大戦まで",
+     "歴史 / 戦後から昭和後期",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q203308",
+    "chars": 6088
+   }
+  ],
+  "dropped": []
+ }
 }

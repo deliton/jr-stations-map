@@ -2,7 +2,7 @@
  "station_id": "Q4670654",
  "name_ja": "油田駅",
  "town": "Q526760",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,5 +244,104 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "油田駅",
+  "kana": "あぶらでんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中越鉄道の駅として開業した油田駅",
+   "en": "Aburaden Station, opened by a former railway company",
+   "quotes": [
+    "1900年（明治33年）12月29日：中越鉄道の駅として開業。旅客および貨物を取り扱う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "油田駅は富山県砺波市にあり、西日本旅客鉄道（JR西日本）城端線の駅である。",
+   "en": "Aburaden Station is in Tonami, Toyama Prefecture, and is a station on the Jōhana Line of JR West.",
+   "quotes": [
+    "油田駅（あぶらでんえき）は、富山県砺波市三郎丸にある、西日本旅客鉄道（JR西日本）城端線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三郎丸蒸留所",
+    "reading": null,
+    "term_en": "",
+    "ja": "三郎丸蒸留所は、若鶴酒造内にあるウイスキー蒸留所である。",
+    "en": "A whisky distillery located within a sake brewery.",
+    "quotes": [
+     "三郎丸蒸留所（若鶴酒造内・ウイスキー蒸留所）"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1989,
+   "quote": "1989年（平成元年）12月25日：新駅舎の完成記念式典を挙行。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "油田駅",
+    109943198
+   ],
+   [
+    "砺波市",
+    112198058
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "砺波市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A0%BA%E6%B3%A2%E5%B8%82",
+    "revision": 112198058,
+    "revision_time": "2026-12-18T08:21:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A0%BA%E6%B3%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q526760",
+    "chars": 942
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "油田駅の周辺は、1952年に油田村などが合併して東礪波郡砺波町が発足した地域である。",
+     "quotes": [
+      "1952年（昭和27年）4月1日 - 東礪波郡出町、油田村、五鹿屋村、庄下村、中野村及び林村が合併して、東礪波郡砺波町が発足する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JAとなみ野",
+     "text": "JAとなみ野は、となみ野農業協同組合の通称である。",
+     "quotes": [
+      "となみ野農業協同組合（JAとなみ野）油田支店"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

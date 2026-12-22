@@ -2,7 +2,7 @@
  "station_id": "Q6381606",
  "name_ja": "鹿角花輪駅",
  "town": "Q496499",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,5 +309,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鹿角花輪駅",
+  "kana": "かづのはなわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "陸中花輪駅から鹿角花輪駅への歩み",
+   "en": "From Rikuchū Hanawa Station to Kazunohanawa Station",
+   "quotes": [
+    "1923年（大正12年）11月10日：秋田鉄道の陸中花輪駅（りくちゅうはなわえき）として鹿角郡花輪町に開業。",
+    "1995年（平成7年）12月1日：鹿角花輪駅に改称する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鹿角市付近は古くからヒトの住んでいた地域であり、縄文時代に作られた大湯環状列石も残る。戦国時代の鹿角一帯は鹿角四頭の支配下だったが、江戸時代は南部藩に属した。",
+   "en": "The Kazuno City area has long been home to people, and the ring-shaped stone arrangements built in the Jomon period also remain. In the Sengoku period, the Kazuno region was under the control of a group of four local clans, but in the Edo period it belonged to a feudal domain.",
+   "quotes": [
+    "鹿角市付近は古くからヒトの住んでいた地域であり、縄文時代に作られた大湯環状列石も残る。",
+    "戦国時代の鹿角一帯は鹿角四頭の支配下だったが、江戸時代は南部藩に属した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鹿角花輪駅は秋田県鹿角市にあり、東日本旅客鉄道（JR東日本）花輪線の駅である。鹿角市の代表駅である。",
+   "en": "Kazunohanawa Station is in Kazuno, Akita Prefecture, and is a station on the Hanawa Line operated by JR East. It is the main station of Kazuno.",
+   "quotes": [
+    "鹿角花輪駅（かづのはなわえき）は、秋田県鹿角市花輪字下中島にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "鹿角市の代表駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿角花輪駅",
+    111830518
+   ],
+   [
+    "鹿角市",
+    112196854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿角市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%A7%92%E5%B8%82",
+    "revision": 112196854,
+    "revision_time": "2026-12-18T06:53:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E8%A7%92%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q496499",
+    "chars": 636
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Kazuno has been home to people since ancient times, and the stone circles built in the Jōmon period still remain. In the Sengoku period, the Kazuno area was under the rule of a local alliance of four leaders, but in the Edo period it belonged to the Minabe domain."
+   }
+  ]
+ },
+ "retranslated": 2
 }

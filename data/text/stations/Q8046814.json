@@ -2,7 +2,7 @@
  "station_id": "Q8046814",
  "name_ja": "弥彦駅",
  "town": "Q1349667",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,5 +225,108 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "弥彦駅",
+  "kana": "やひこえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "弥彦駅の周りは彌彦神社門前の市街地である。高度成長期以降は交通網の発達により日帰り観光客が増加し、駅周辺では大型宿泊施設の撤退が相次いだ。",
+   "en": "The area around Yahiko Station is the built-up area in front of a well-known shrine. Since the high-growth period, improved transport networks increased day-trip visitors, and large accommodation facilities repeatedly pulled out of the area around the station.",
+   "quotes": [
+    "当駅は彌彦神社門前の市街地に位置する。",
+    "高度成長期を経て交通網が発達したことで『日帰り観光客』が増加、駅周辺からは大型宿泊施設の撤退が相次いだ一方、日帰り観光客を対象とした農産物直売所や公衆足湯のような施設が増加、更には「パンダ焼き」「カレー豆」といったご当地グルメが開発されるなど観光資源の変化がみられる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "弥彦駅は新潟県弥彦村にあり、JR東日本弥彦線の起点駅である。駅前には無料駐車場が整備されており、大型車の駐車にも対応している。",
+   "en": "Yahiko Station is in Yahiko, Niigata Prefecture, and is the starting station of the JR East Yahiko Line. Free parking is provided in front of the station, and it can also accommodate large vehicles.",
+   "quotes": [
+    "弥彦駅（やひこえき）は、新潟県西蒲原郡弥彦村大字弥彦にある、東日本旅客鉄道（JR東日本）弥彦線の駅。",
+    "弥彦線の起点駅である。",
+    "駅前には無料駐車場が整備されており、トレーラー等の大型車の駐車にも対応していることで車中泊や大型車を改造したキャンピングカーでの乗り入れができる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "弥彦温泉駅前広場",
+    "reading": null,
+    "term_en": "",
+    "ja": "無人の足湯施設などを備えた広場として整備された施設である。",
+    "en": "It is a plaza developed with an unstaffed foot bath facility and other amenities.",
+    "quotes": [
+     "施設跡は無人の足湯施設などを備えた「弥彦温泉駅前広場」として整備された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2013,
+   "quote": "2013年（平成25年）9月11日：駅舎リニューアル工事完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "弥彦駅",
+    110019114
+   ],
+   [
+    "弥彦村",
+    112197974
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "弥彦村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BC%A5%E5%BD%A6%E6%9D%91",
+    "revision": 112197974,
+    "revision_time": "2026-12-18T08:16:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BC%A5%E5%BD%A6%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1349667",
+    "chars": 1987
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "彌彦神社門前の市街地と駅の歴史",
+     "quotes": [
+      "当駅は彌彦神社門前の市街地に位置する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "おもてなし広場",
+     "text": "弥彦グランドホテルの跡地に整備された、飲食店や土産物品店が出店する観光施設である。",
+     "quotes": [
+      "2014年（平成26年）に閉館。跡地は飲食店や土産物品店が出店する観光施設「おもてなし広場」として整備され、日帰り観光需要の受け皿となっている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

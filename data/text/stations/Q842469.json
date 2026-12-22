@@ -2,7 +2,7 @@
  "station_id": "Q842469",
  "name_ja": "南越谷駅",
  "town": "Q497952",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -296,5 +296,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南越谷駅",
+  "kana": "みなみこしがやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある越谷市は、江戸時代に日光街道の宿場・越ヶ谷宿として栄えた。",
+   "en": "Koshigaya, the city where the station is located, prospered in the Edo period as a post town on the Nikkō Highway.",
+   "quotes": [
+    "江戸時代には、日光街道の宿場・越ヶ谷宿として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南越谷駅は埼玉県越谷市にあるJR東日本武蔵野線の駅で、駅番号はJM 22である。駅ビルはヴァリエである。",
+   "en": "Minami-Koshigaya Station is a station on the Musashino Line operated by JR East in Koshigaya, Saitama Prefecture. Its station number is JM 22. The station building has a proper name with no English form.",
+   "quotes": [
+    "南越谷駅（みなみこしがやえき）は、埼玉県越谷市南越谷一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅。駅番号はJM 22。",
+    "ヴァリエ（駅ビル）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南越谷駅",
+    109974459
+   ],
+   [
+    "越谷市",
+    111600048
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "越谷市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E8%B0%B7%E5%B8%82",
+    "revision": 111600048,
+    "revision_time": "2026-11-01T08:48:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%8A%E8%B0%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 「国民健康保険発祥」の地",
+     "歴史 / 年表 / 越谷町成立前",
+     "歴史 / 年表 / 越谷町への合併・市制施行後"
+    ],
+    "qid": "Q497952",
+    "chars": 3585
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄駅としての開業と乗換駅の誕生",
+     "quotes": [
+      "1973年（昭和48年）4月1日：日本国有鉄道（国鉄）の駅として開業。開業当初に自動改集札機が試験設置された12駅の一つ。",
+      "1974年（昭和49年）7月23日：東武伊勢崎線新越谷駅が開業し、乗換駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "準急",
+     "text": "準急は、現在の区間急行に相当する種別である。",
+     "quotes": [
+      "新越谷駅が準急（現在の区間急行に相当）停車駅となる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

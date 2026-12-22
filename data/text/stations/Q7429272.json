@@ -2,7 +2,7 @@
  "station_id": "Q7429272",
  "name_ja": "佐用駅",
  "town": "Q1184480",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,5 +304,77 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "佐用駅",
+  "kana": "さよえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐用町の代表駅",
+   "en": "Sayo's Main Station",
+   "quotes": [
+    "佐用町の代表駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "佐用は古代の播磨国佐用郡の地である。1349年に赤松氏一族の別所敦範が利神山に利神城を築く。",
+   "en": "Sayo was once part of an ancient province. In 1349, a member of a warrior family built a castle on a mountain.",
+   "quotes": [
+    "古代の播磨国佐用郡の地。",
+    "1349年（南朝：正平4年、北朝：貞和5年） - 赤松氏一族の別所敦範が利神山に利神城を築く。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "佐用駅は兵庫県佐用郡佐用町にある、JR西日本・智頭急行の駅である。姫新線と智頭線が乗り入れ、接続駅となっている。",
+   "en": "Sayo Station is in Sayo, Hyōgo Prefecture, and is run by JR West and a local railway company. The Kishin Line and the Chizu Line run through it, making it a connecting station.",
+   "quotes": [
+    "佐用駅（さよえき）は、兵庫県佐用郡佐用町佐用にある、西日本旅客鉄道（JR西日本）・智頭急行の駅である。",
+    "JR西日本の姫新線と、智頭急行の智頭線が乗り入れており、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐用駅",
+    110306611
+   ],
+   [
+    "佐用町",
+    112203978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐用町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E7%94%A8%E7%94%BA",
+    "revision": 112203978,
+    "revision_time": "2026-12-18T17:09:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E7%94%A8%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1184480",
+    "chars": 1676
+   }
+  ],
+  "dropped": []
+ }
 }

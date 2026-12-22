@@ -2,7 +2,7 @@
  "station_id": "Q852060",
  "name_ja": "久保田駅",
  "town": "Q209766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久保田駅",
+  "kana": "くぼたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州鉄道により開設された駅の歴史",
+   "en": "History of the station opened by Kyushu Railway",
+   "quotes": [
+    "1896年（明治29年）10月10日：九州鉄道（初代）により開設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "久保田駅には長崎本線と唐津線の2路線が乗り入れている。駅舎は2005年に改築された。",
+   "en": "Kubota Station is served by two lines, the Nagasaki Main Line and the Karatsu Line. The station building was rebuilt in 2005.",
+   "quotes": [
+    "当駅の所属線である長崎本線と、当駅を起点とする唐津線の2路線が乗入れている。",
+    "2005年（平成17年）：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特例市",
+    "reading": null,
+    "term_en": "special city",
+    "ja": "特例市は人口規模の要件が20万人とされる市の区分である。",
+    "en": "A special city is a category of city with a population requirement of 200,000 people.",
+    "quotes": [
+     "人口規模は特例市の要件（20万人）を満たし、2014年4月1日付けで移行された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久保田駅 (佐賀県)",
+    111736713
+   ],
+   [
+    "佐賀市",
+    112227727
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%B8%82",
+    "revision": 112227727,
+    "revision_time": "2026-12-20T13:34:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 市町村合併",
+     "観光・文化 / 史跡・歴史遺産"
+    ],
+    "qid": "Q209766",
+    "chars": 6084
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "久保田駅の周りは、2007年に久保田町が佐賀市と合併して佐賀市の一部となった地域である。",
+     "quotes": [
+      "2007年（平成19年）10月1日 - 佐賀市が川副町、東与賀町および久保田町と合併。",
+      "当駅自体は佐賀市に属している。"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1136550",
  "name_ja": "くりこま高原駅",
  "town": "Q469189",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -222,5 +222,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "新幹線駅の構想",
+   "en": "Shinkansen station plan",
+   "quotes": [
+    "駅の構想は東北新幹線開業前から始まった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "志波姫町は、新幹線駅の誘致運動の中で新駅の場所に選ばれた地域である。",
+   "en": "This town was chosen as the site for a new station during the campaign to attract a Shinkansen station.",
+   "quotes": [
+    "そこで、新駅の場所をそれらの中間の志波姫町に変更した上で、栗原郡や登米郡、さらには気仙沼市など宮城県北部一円を巻き込んだ広域的な新幹線駅誘致運動に移行し、1980年（昭和55年）に1市23町村が「東北新幹線停車駅促進期成同盟会」を結成した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "くりこま高原駅は宮城県栗原市にある東北新幹線の駅である。駅周辺には田園風景が広がる。",
+   "en": "Kurikoma-Kōgen Station is a Tōhoku Shinkansen station in Kurihara, Miyagi Prefecture. Rice-field scenery spreads around the station.",
+   "quotes": [
+    "宮城県栗原市志波姫新熊谷（しわひめしんくまや）にある、東日本旅客鉄道（JR東日本）東北新幹線の駅。",
+    "駅周辺には田園風景が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "requested station",
+    "ja": "請願駅とは、地元が建設費用を負担することになる駅である。",
+    "en": "A requested station is a station whose construction costs are paid for by the local community.",
+    "quotes": [
+     "もし建設するなら、請願駅として地元が建設費用を負担することになるという見解を表した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "くりこま高原駅",
+    112155072
+   ],
+   [
+    "栗原市",
+    112192282
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栗原市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E5%8E%9F%E5%B8%82",
+    "revision": 112192282,
+    "revision_time": "2026-12-17T22:13:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%97%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表 / 近世以前",
+     "歴史 / 年表 / 近代以降",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q469189",
+    "chars": 3028
+   }
+  ],
+  "dropped": []
+ }
 }

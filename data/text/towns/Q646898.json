@@ -2,7 +2,7 @@
  "town_id": "Q646898",
  "name_ja": "小松市",
  "name_en": "Komatsu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,9 @@
    "quotes": [
     "平安時代に花山天皇が巡幸した際、梯川のほとりにマツを植え、「園の小松原」と呼ばれたのが地名の由来とされる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "花山天皇と園の小松原",
+   "title_en": "Emperor Kazan and Komatsu-hara"
   },
   {
    "ja": "1639年に前田利常が隠居地として小松城に住み、城下町としての基礎が固められた。",
@@ -65,7 +67,9 @@
    "quotes": [
     "1639年（寛永16年） 前田利常が隠居地として小松城に住み、城下町としての基礎が固められた"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "前田利常と小松城",
+   "title_en": "Maeda Toshitsune and Komatsu Castle"
   },
   {
    "ja": "1930年3月28日に中町遠慶寺から出火した大火で、6万5千坪が焼け、被災は1000戸以上に及んだ。",
@@ -73,7 +77,9 @@
    "quotes": [
     "1930年（昭和5年）3月28日 中町遠慶寺より出火し、6万5千坪を焼く大火災。被災1000戸以上（小松大火・橋北の大火）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1930年の中町大火",
+   "title_en": "The 1930 Nakamachi fire"
   },
   {
    "ja": "2024年3月16日に北陸新幹線の金沢・敦賀間が延伸され、小松市内にある小松駅が停車駅となった。",
@@ -81,7 +87,9 @@
    "quotes": [
     "2024年（令和6年）3月16日 北陸新幹線の金沢・敦賀間が延伸。本市内にある小松駅が停車駅となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -96,5 +104,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "北陸新幹線小松駅の開業"
+  }
+ ]
 }

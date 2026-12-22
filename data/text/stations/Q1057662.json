@@ -2,7 +2,7 @@
  "station_id": "Q1057662",
  "name_ja": "花巻駅",
  "town": "Q317827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -459,5 +459,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "花巻駅",
+  "kana": "はなまきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅の周りの歴史",
+   "en": "History around the station",
+   "quotes": [
+    "1890年（明治23年）11月1日：当時の貴族院議員・伊藤儀兵衛が、自らの所有地から、現在の花巻駅周辺の土地を寄付。日本鉄道（現：東北本線）の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "花巻駅は岩手県花巻市にあるJR東日本の駅である。東北本線と釜石線が乗り入れており、東北本線を所属線としている。2023年5月27日からICカード「Suica」の利用が可能となっている。",
+   "en": "Hanamaki Station is a JR East station in Hanamaki, Iwate Prefecture. The Tōhoku Main Line and Kamaishi Line run through it, and the Tōhoku Main Line is its home line. Use of the Suica IC card has been available since May 27, 2023.",
+   "quotes": [
+    "花巻駅（はなまきえき）は、岩手県花巻市大通り1丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "東北本線と釜石線が乗り入れている。このうち東北本線を所属線としており、釜石線は当駅を起点としている。",
+    "2023年（令和5年）5月27日：ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "花巻駅",
+    111526602
+   ],
+   [
+    "花巻市",
+    112191652
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "花巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B7%BB%E5%B8%82",
+    "revision": 112191652,
+    "revision_time": "2026-12-17T20:13:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%B1%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q317827",
+    "chars": 1777
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "花巻駅の周辺は、1591年に花巻と名を改めた城下町として都市が成立した地域である。1890年の花巻駅開業は、その後の鉄道による発展の出発点となった。",
+     "quotes": [
+      "1591年（天正19年） - 奥州仕置で稗貫氏が没落、同年に南部氏の家臣である北秀愛がそれまでの「鳥谷ヶ崎」という名を「花巻」と改める。以降、盛岡藩南境防御の要塞として花巻城の城の改修や城下町の整備に着手し、稗貫・和賀2郡の行政の中心地となったことで都市として成立。",
+      "1890年（明治23年）11月1日 - 花巻駅開業。"
+     ]
+    }
+   }
+  ]
+ }
 }

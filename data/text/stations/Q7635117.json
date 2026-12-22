@@ -2,7 +2,7 @@
  "station_id": "Q7635117",
  "name_ja": "杉河内駅",
  "town": "Q386968",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,96 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "杉河内駅",
+  "kana": "すぎかわちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある天瀬町は、2005年に日田市へ編入された地域である。日田市は令制国としては豊後国に属した。",
+   "en": "The town where the station stands was merged into Hita in 2005. Hita was part of a former province.",
+   "quotes": [
+    "2005年（平成17年）3月22日 - 日田郡前津江村、中津江村、上津江村、大山町、天瀬町を編入。",
+    "令制国としては豊後国に属した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "杉河内駅は大分県日田市天瀬町にあり、九州旅客鉄道（JR九州）久大本線の駅である。",
+   "en": "Sugikawachi Station is in Hita, Ōita Prefecture, and is a station on the Kyūdai Main Line operated by JR Kyushu.",
+   "quotes": [
+    "杉河内駅（すぎかわちえき）は、大分県日田市天瀬町赤岩にある、九州旅客鉄道（JR九州）久大本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "日田金",
+    "reading": "ひたがね",
+    "term_en": "Hita money",
+    "ja": "代官・郡代により掛屋に指定された商人が大名貸の金利などで得た利益や蓄えを、俗に日田金という。",
+    "en": "Merchants designated by magistrates and regional magistrates as government money handlers earned profits and savings from interest on loans to daimyo, and these were popularly called Hita money.",
+    "quotes": [
+     "代官・郡代により掛屋に指定された商人は大名貸の金利などにより利益を得ており、その利益や蓄えを俗に日田金（ひたがね）といった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "杉河内駅",
+    101593254
+   ],
+   [
+    "日田市",
+    112228330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E5%B8%82",
+    "revision": 112228330,
+    "revision_time": "2026-12-20T14:21:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 先史・古代",
+     "歴史 / 古代 - 中世",
+     "歴史 / 近世",
+     "歴史 / 近世 / 文化",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q386968",
+    "chars": 2968
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄駅としての開業とJR九州への移行",
+     "quotes": [
+      "1957年（昭和32年）3月15日：日本国有鉄道の駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、九州旅客鉄道（JR九州）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

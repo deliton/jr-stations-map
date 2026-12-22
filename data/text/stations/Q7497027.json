@@ -2,7 +2,7 @@
  "station_id": "Q7497027",
  "name_ja": "下油井駅",
  "town": "Q1203350",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,57 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下油井駅",
+  "kana": "しもゆいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下油井駅",
+    112093345
+   ],
+   [
+    "白川町",
+    112199006
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白川町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D%E7%94%BA",
+    "revision": 112199006,
+    "revision_time": "2026-12-18T09:27:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1203350",
+    "chars": 480
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "国鉄分割民営化により東海旅客鉄道の駅となる",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

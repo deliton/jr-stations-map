@@ -2,7 +2,7 @@
  "station_id": "Q5097393",
  "name_ja": "近田駅",
  "town": "Q661038",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,7 +152,7 @@
   {
    "year": 1938,
    "ja": "福山 - 塩町間が全通し、福塩南線が福塩線の一部となり、この駅もその所属となる。",
-   "en": "Fukuyama to Shiomachi is completed, the Fukuen South Line becomes part of the Fukuen Line, and this station belongs to it.",
+   "en": "The section between Fukuyama and another station fully opens, the former south line becomes part of the Fukuen Line, and this station also belongs to it.",
    "quote": "7月28日：福山 - 塩町間全通。福塩南線が福塩線の一部となり、当駅もその所属となる。",
    "source": "S1"
   },
@@ -181,5 +181,124 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "近田駅",
+  "kana": "ちかたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "両備軽便鉄道の開通と駅の開設",
+   "en": "Light Railway Opening and the Station's Founding",
+   "quotes": [
+    "1914年（大正3年）7月21日：福塩線の前身である両備軽便鉄道開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "近田駅の周りは古代から山陽道の駅家（宿駅）の地として知られた地域である。近田駅は両備軽便鉄道の開通時に開設された。",
+   "en": "Chikata Station is in an area known since ancient times as the site of an ekiya (post station) on an ancient highway. Chikata Station was opened when a light railway opened.",
+   "quotes": [
+    "その名残が市北部地区の駅家町の地名で文字通り山陽道の駅家（宿駅）であったことを示している。",
+    "1914年（大正3年）7月21日：福塩線の前身である両備軽便鉄道開通時に開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "近田駅は広島県福山市にあるJR西日本福塩線の駅である。駅の周辺には国道486号やハローズ駅家モール店がある。",
+   "en": "Chikata Station is a station on the JR West Fukuen Line in Fukuyama, Hiroshima Prefecture. Nearby are National Route 486 and a supermarket branch in a shopping mall.",
+   "quotes": [
+    "近田駅（ちかたえき）は、広島県福山市駅家町大字近田にある、西日本旅客鉄道（JR西日本）福塩線の駅である。",
+    "国道486号",
+    "ハローズ駅家モール店"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近田駅",
+    106609327
+   ],
+   [
+    "福山市",
+    112225081
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%B8%82",
+    "revision": 112225081,
+    "revision_time": "2026-12-20T09:46:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 市制施行後",
+     "歴史 / （旧・福山市）",
+     "歴史 / 年表（現・福山市）",
+     "歴史 / 年表（現・福山市） / 越県合併の模索",
+     "歴史 / 年表（現・福山市） / 越県合併の模索 / 騒動の経緯"
+    ],
+    "qid": "Q661038",
+    "chars": 6163
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "駅家",
+     "text": "駅家は山陽道の宿駅を指す語である。",
+     "quotes": [
+      "その名残が市北部地区の駅家町の地名で文字通り山陽道の駅家（宿駅）であったことを示している。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "貨物取扱廃止",
+     "text": "貨物取扱廃止は近田駅で貨物を扱う業務が終わったことを指す。",
+     "quotes": [
+      "1952年（昭和27年）4月1日：貨物取扱廃止。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅は駅の業務を外部に委託している駅である。",
+     "quotes": [
+      "1970年（昭和45年）12月10日：荷物扱い廃止、簡易委託駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

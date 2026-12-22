@@ -2,7 +2,7 @@
  "station_id": "Q7850308",
  "name_ja": "鶴羽駅",
  "town": "Q857202",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,5 +162,78 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鶴羽駅",
+  "kana": "つるわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鶴羽駅は、1961年に日本国有鉄道の駅として開業した。開業時は気動車の旅客のみを取り扱う駅員無配置駅である。",
+   "en": "Tsuruwa Station opened in 1961 as a station of the JNR. When it opened, it was an unstaffed station handling only passengers on diesel railcars.",
+   "quotes": [
+    "1961年（昭和36年）10月1日：日本国有鉄道の駅として開業。気動車の旅客のみを取り扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鶴羽駅は香川県さぬき市津田町鶴羽にある、JR四国高徳線の駅である。",
+   "en": "Tsuruwa Station is in Tsuda Town, Sanuki, Kagawa Prefecture, and is a station on the Kōtoku Line operated by JR Shikoku.",
+   "quotes": [
+    "鶴羽駅（つるわえき）は、香川県さぬき市津田町鶴羽にある四国旅客鉄道（JR四国）高徳線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鶴羽駅",
+    111663261
+   ],
+   [
+    "さぬき市",
+    112225713
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さぬき市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82",
+    "revision": 112225713,
+    "revision_time": "2026-12-20T10:37:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q857202",
+    "chars": 182
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と国鉄分割民営化による変遷",
+     "quotes": [
+      "1961年（昭和36年）10月1日：日本国有鉄道の駅として開業。気動車の旅客のみを取り扱う駅員無配置駅。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR四国の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

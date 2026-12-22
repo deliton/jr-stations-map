@@ -2,7 +2,7 @@
  "station_id": "Q7040449",
  "name_ja": "西若松駅",
  "town": "Q237699",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,93 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西若松駅",
+  "kana": "にしわかまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "会津藩の城下町として栄えた若松",
+   "en": "Wakamatsu, which prospered as the castle town of the Aizu Domain",
+   "quotes": [
+    "以後若松は会津藩の城下町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "会津若松は会津藩の城下町として栄えた。西若松駅の周辺は、会津若松の市街地の周縁部にあたる。",
+   "en": "Aizu-Wakamatsu prospered as the castle town of the Aizu Domain. The area around Nishi-Wakamatsu Station lies on the outskirts of the Aizu-Wakamatsu urban area.",
+   "quotes": [
+    "以後若松は会津藩の城下町として栄えた。",
+    "会津若松の市街地の周縁部にあたる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西若松駅は、会津若松市にある、会津鉄道とJR東日本の駅である。会津鉄道の会津線とJR東日本の只見線が乗り入れる共同使用駅で、改札は両社で共用している。",
+   "en": "Nishi-Wakamatsu Station is a shared-use station in Aizuwakamatsu, served by a local railway company and JR East. The railway's line and the Tadami Line run through it, and the two companies share the ticket gates.",
+   "quotes": [
+    "西若松駅（にしわかまつえき）は、福島県会津若松市材木町（ざいもくまち）一丁目にある、会津鉄道・東日本旅客鉄道（JR東日本）の駅である。",
+    "会津鉄道の会津線とJR東日本の只見線が乗り入れる共同使用駅で、改札は両社で共用している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "9月18日：橋上駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西若松駅",
+    111316330
+   ],
+   [
+    "会津若松市",
+    112197187
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津若松市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82",
+    "revision": 112197187,
+    "revision_time": "2026-12-18T07:22:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 幕末から太平洋戦争まで",
+     "歴史 / 太平洋戦争後",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 住居表示後に消滅した町名",
+     "人物 / 著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q237699",
+    "chars": 3632
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Wakamatsu, a Prospering Castle Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q553871",
  "name_ja": "江見駅",
  "town": "Q387211",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,5 +216,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "江見駅",
+  "kana": "えみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江見駅は1922年12月20日に開業した。1962年10月1日に貨物取扱が廃止され、1972年8月21日に無人化された。",
+   "en": "Emi Station opened on 20 December 1922. Freight handling was discontinued on 1 October 1962, and the station became unmanned on 21 August 1972.",
+   "quotes": [
+    "1922年（大正11年）12月20日：開業。",
+    "1962年（昭和37年）10月1日：貨物取扱廃止。",
+    "1972年（昭和47年）8月21日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "江見駅は千葉県鴨川市西江見にあり、東日本旅客鉄道内房線の駅である。駅舎は郵便局と一体化している。駅前には中小商店、宿泊施設などが点在する。",
+   "en": "Emi Station is in Kamogawa, Chiba Prefecture, and is a station on the JR East Uchibō Line. The station building is integrated with a post office. Small and medium-sized shops, accommodation facilities and others are scattered in front of the station.",
+   "quotes": [
+    "江見駅（えみえき）は、千葉県鴨川市西江見にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "2020年（令和2年）8月31日：郵便局と一体化した駅舎に建て替えると共に、江見駅郵便局（日本郵便）に乗車券の販売や列車の案内業務等を委託（後述）。",
+    "駅前は中小商店、宿泊施設などが点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）8月31日：郵便局と一体化した駅舎に建て替えると共に、江見駅郵便局（日本郵便）に乗車券の販売や列車の案内業務等を委託（後述）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江見駅",
+    111927102
+   ],
+   [
+    "鴨川市",
+    111860872
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鴨川市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B4%A8%E5%B7%9D%E5%B8%82",
+    "revision": 111860872,
+    "revision_time": "2026-11-22T07:51:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B4%A8%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併の経緯"
+    ],
+    "qid": "Q387211",
+    "chars": 1393
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と無人化を経た江見駅の歩み",
+     "quotes": [
+      "1922年（大正11年）12月20日：開業。",
+      "1972年（昭和47年）8月21日：無人化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託は、乗車券類販売委託と同じ意味で用いられる語である。",
+     "quotes": [
+      "2019年（令和元年）7月1日：鴨川市への乗車券類販売委託（簡易委託）を解除し、終日無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

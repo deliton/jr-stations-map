@@ -2,7 +2,7 @@
  "station_id": "Q5769956",
  "name_ja": "広駅",
  "town": "Q223439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -361,6 +361,118 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In Kure, where the station is located, the Kure Naval District was established on July 1, 1889, and on July 1, 1945, American bombers raided the city center."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "広駅",
+  "kana": "ひろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省呉線の終着駅として開設",
+   "en": "Opened as the terminus of the Ministry of Railways' Kure Line",
+   "quotes": [
+    "3月24日：鉄道省呉線呉駅 - 当駅間延伸時に終着駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "広駅がある呉市は、1889年に呉鎮守府が開庁し、1903年に呉海軍工廠が設立された市である。",
+   "en": null,
+   "quotes": [
+    "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
+    "11月10日 - 呉海軍工廠設立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "広駅は広島県呉市にある西日本旅客鉄道（JR西日本）呉線の駅であり、呉線における広島シティネットワークの東端駅である。",
+   "en": "Hiro Station is a station on the JR West Kure Line in Kure, Hiroshima Prefecture, and is the eastern terminus of the Hiroshima area urban rail network on the Kure Line.",
+   "quotes": [
+    "広駅（ひろえき）は、広島県呉市広中町にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+    "呉線における広島シティネットワークの東端駅で、運転系統上の境界駅でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "電報略号",
+    "reading": null,
+    "term_en": "telegraph code",
+    "ja": "電報略号は「ヒロ」が広島駅で使われているため、「呉線の広」の意から「クヒ」である。",
+    "en": "The telegraph code is KUHI, meaning Hiro on the Kure Line, because HIRO is used for Hiroshima Station.",
+    "quotes": [
+     "電報略号は、「ヒロ」が広島駅で使われているため、「呉線の広」の意から「クヒ」である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "安芸路ライナー",
+    "reading": null,
+    "term_en": "non-stop rapid service",
+    "ja": "安芸路ライナーは、呉駅から広島駅までノンストップ運転の快速である。",
+    "en": "The Aki Liner is a rapid service that runs non-stop from Kure Station to Hiroshima Station.",
+    "quotes": [
+     "呉駅から広島駅までノンストップ運転の快速（現在の「安芸路ライナー」にあたる）新設に伴い、停車駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1987,
+   "quote": "3月3日：新駅舎に建替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "広駅",
+    111691754
+   ],
+   [
+    "呉市",
+    112245373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "呉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
+    "revision": 112245373,
+    "revision_time": "2026-12-22T05:30:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q223439",
+    "chars": 2508
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Kure, where Hiro Station is located, is a city where the Kure Naval District was established in 1889 and the Kure Naval Arsenal was founded in 1903."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6543331",
  "name_ja": "金浜駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,120 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "金浜駅",
+  "kana": "かねはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "金浜駅は青森県八戸市にあるJR東日本八戸線の駅である。駅員無配置駅で、近くの道路は国道45号につながっている。",
+   "en": "Kanehama Station is a station on the JR East Hachinohe Line in Hachinohe, Aomori Prefecture. It is an unstaffed station, and the nearby road connects to National Route 45.",
+   "quotes": [
+    "金浜駅（かねはまえき）は、青森県八戸市大字鮫町字金浜にある、東日本旅客鉄道（JR東日本）八戸線の駅。",
+    "小さな集落がある。近くの道路は国道45号（道の駅はしかみ付近）につながっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "駅員無配置駅とは、気動車の旅客のみを取り扱う駅である。",
+    "en": "An unstaffed station is a station that handles only passengers on diesel railcars.",
+    "quotes": [
+     "気動車の旅客のみを取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化により、JR東日本の駅となる。",
+    "en": "Through the JNR breakup and privatization, the station becomes a station of JR East.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "金浜駅",
+    110604801
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八戸藩の城下町と近代の歩み",
+     "quotes": [
+      "八戸城は寛永4年 （1627年）に築城され、現在の三八城公園にあった（したがって八戸公園は城跡ではない）。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "金浜駅の周辺は、八戸市鮫町の小さな集落である。八戸市は江戸時代に八戸藩の城下町として栄え、明治には八戸県を経て青森県となった。",
+     "quotes": [
+      "小さな集落がある。",
+      "八戸藩の始まりである。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "えきねっとQチケ",
+     "text": "えきねっとQチケは、駅で利用できるサービスである。",
+     "quotes": [
+      "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

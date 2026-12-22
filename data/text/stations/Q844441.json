@@ -2,7 +2,7 @@
  "station_id": "Q844441",
  "name_ja": "市川塩浜駅",
  "town": "Q209785",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,5 +154,107 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "市川塩浜駅",
+  "kana": "いちかわしおはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "行徳塩田が広がった塩浜の地",
+   "en": "Shiohama, Where the Gyotoku Salt Fields Spread",
+   "quotes": [
+    "江戸時代から明治にかけて、この地域には行徳塩田が広がっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は江戸時代から明治にかけて行徳塩田が広がっていた地域である。駅名の塩浜は、かつて塩を製していた浜という意味である。",
+   "en": "The area around the station was where the Gyotoku salt fields spread from the Edo period through the Meiji era. The station name Shiohama means a shore where salt was once produced.",
+   "quotes": [
+    "江戸時代から明治にかけて、この地域には行徳塩田が広がっていた。",
+    "駅名の塩浜の由来は、かつて塩を製していた浜という意味である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "市川塩浜駅は千葉県市川市にある、東日本旅客鉄道（JR東日本）京葉線の駅である。西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+   "en": "Ichikawashiohama Station is a station on the Keiyō Line operated by JR East, located in Ichikawa, Chiba Prefecture. Trains that run through from Nishi-Funabashi Station on the Musashino Line also stop here.",
+   "quotes": [
+    "市川塩浜駅（いちかわしおはまえき）は、千葉県市川市塩浜二丁目にある、東日本旅客鉄道（JR東日本）京葉線の駅である。",
+    "西船橋駅から武蔵野線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "行徳塩田",
+    "reading": null,
+    "term_en": "Salt fields",
+    "ja": "行徳塩田は、徳川家康の意向により整備された塩田である。",
+    "en": "The salt fields were developed under the direction of the founder of the Tokugawa shogunate.",
+    "quotes": [
+     "特に行徳地区では徳川家康の意向により塩田が整備された（行徳塩田）。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "工業専用地域",
+    "reading": null,
+    "term_en": "Exclusively industrial zone",
+    "ja": "工業専用地域は、住宅の建設が禁止されている地域である。",
+    "en": "An exclusively industrial zone is an area where construction of housing is prohibited.",
+    "quotes": [
+     "用途地域で見ると駅近辺の一部に商業地域や近隣商業地域があるが、大部分は工業専用地域で、住宅の建設が禁止されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市川塩浜駅",
+    112171137
+   ],
+   [
+    "市川市",
+    111847392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82",
+    "revision": 111847392,
+    "revision_time": "2026-11-21T07:33:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 下総国府",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 国府台周辺以外の地区",
+     "歴史 / 真間の手児奈伝説・江戸名所図会",
+     "歴史 / 年表",
+     "歴史 / 宿場",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q209785",
+    "chars": 4594
+   }
+  ],
+  "dropped": []
+ }
 }

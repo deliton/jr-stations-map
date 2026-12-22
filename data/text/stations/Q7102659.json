@@ -2,7 +2,7 @@
  "station_id": "Q7102659",
  "name_ja": "折居駅",
  "town": "Q432055",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "折居駅",
+  "kana": "おりいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大正期に新設開業した駅",
+   "en": "Station newly opened in the early 20th century",
+   "quotes": [
+    "1924年（大正13年）4月1日：鉄道省山陰本線周布駅 - 三保三隅駅間に新設開業。旅客・小手荷物のみ取扱。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "折居駅は、島根県浜田市西村町にあるJR西日本山陰本線の駅である。特急は全て通過する。",
+   "en": "Orii Station is a station on the San'in Main Line of JR West in Hamada, Shimane Prefecture. All limited express services pass through without stopping.",
+   "quotes": [
+    "折居駅（おりいえき）は、島根県浜田市西村町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "特急は全て通過するが、 以前は快速「アクアライナー」が全て停車していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "折居駅",
+    110969744
+   ],
+   [
+    "浜田市",
+    112224763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E5%B8%82",
+    "revision": 112224763,
+    "revision_time": "2026-12-20T09:24:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 郵便番号"
+    ],
+    "qid": "Q432055",
+    "chars": 2071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "折居は1955年に大麻村の一部として浜田市に編入された地域である。",
+     "quotes": [
+      "1955年（昭和30年）4月1日 - 那賀郡井野村の一部（大字井野および室谷のうち字羽原）・大麻村の一部（大字西村および折居・東平原の各一部）を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

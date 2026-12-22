@@ -2,7 +2,7 @@
  "station_id": "Q7079854",
  "name_ja": "緒川駅",
  "town": "Q677745",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,7 +309,107 @@
     "quote": "1887年（明治20年）9月10日：大府駅の開業と同時に初代駅廃止。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Nanboku-chō period, the Ogawa clan effectively ruled Ogawa Village (now the Ogawa district) as its lord, and in the Edo period the whole town was domain land of the Owari Domain, apart from some temple and shrine land."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "緒川駅",
+  "kana": "おがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "初代と2代目が存在する緒川駅",
+   "en": "Ogawa Station, with a first and second station",
+   "quotes": [
+    "緒川駅には初代と2代目が存在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "南北朝期には小河氏が小河村（現・緒川地区）の領主として実質的な支配を行っており、江戸時代には町域すべてが尾張藩の領地（一部寺社領）であった。",
+   "en": null,
+   "quotes": [
+    "南北朝期には、小河氏が小河村（現・緒川地区）の領主として実質的な支配を行っており",
+    "江戸時代には、町域すべてが尾張藩の領地（一部寺社領）であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "緒川駅は東浦町にある東海旅客鉄道（JR東海）武豊線の駅である。武豊線の各駅のうちで唯一高架化された駅となった。",
+   "en": "Ogawa Station is a station in Higashiura on the Taketoyo Line, operated by JR Central. It has become the only station on the Taketoyo Line to be elevated.",
+   "quotes": [
+    "愛知県知多郡東浦町大字緒川字竹塚にある、東海旅客鉄道（JR東海）武豊線の駅である。",
+    "1995年（平成7年）に高架化され、武豊線の各駅のうちで唯一高架化された駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "中間駅",
+    "reading": null,
+    "term_en": "intermediate station",
+    "ja": "中間駅とは、大府駅と武豊駅を結ぶ武豊線の途中駅の一つのことである。",
+    "en": "An intermediate station is one of the stations on the Taketoyo Line between Ōbu Station and Taketoyo Station.",
+    "quotes": [
+     "大府駅と武豊駅を結ぶ武豊線の中間駅（途中駅）の一つ。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "緒川駅",
+    111375026
+   ],
+   [
+    "東浦町",
+    112201100
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%A6%E7%94%BA",
+    "revision": 112201100,
+    "revision_time": "2026-12-18T12:34:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 年表",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q677745",
+    "chars": 3266
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "In the Nanboku-chō period, a local clan ruled the village (present-day Ogawa district) and held effective control, and in the Edo period the entire town area was Owari Domain territory, apart from some temple and shrine land."
+   }
+  ]
+ },
+ "retranslated": 2
 }

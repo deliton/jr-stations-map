@@ -2,7 +2,7 @@
  "station_id": "Q510674",
  "name_ja": "稲荷駅",
  "town": "Q1197771",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -323,5 +323,106 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "稲荷駅",
+  "kana": "いなりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "豊臣秀吉による伏見の中央政治都市",
+   "en": "the central political city built by Toyotomi Hideyoshi",
+   "quotes": [
+    "そして安土桃山時代、豊臣秀吉によって伏見には中央政治都市が確立する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "深草は京都盆地でいち早く水稲耕作が始まり、伏見稲荷大社が創建された地である。伏見は昭和初期まで京都とは独立した別の都市であった。",
+   "en": "This area was where wet-rice farming first began in the Kyoto Basin and where a well-known shrine was founded. The city was separate from Kyoto until around 1930.",
+   "quotes": [
+    "『日本書紀』に「深草屯倉」とその名前の現れる深草では、京都盆地の中でもいち早く水稲耕作が始まり、稲荷神社の総本社である伏見稲荷大社が渡来系豪族の秦氏によって創建される。",
+    "伏見城廃城後も上方郡代や伏見奉行が置かれ、淀川水運の重要な港町（伏見港）・東海道五十七次の宿場町（伏見宿）としても栄えるなど、昭和初期までは京都とは独立した別の都市であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "京都市伏見区にある、西日本旅客鉄道（JR西日本）奈良線の駅である。伏見稲荷大社への最寄り駅で、全ての列車が停車する。",
+   "en": "This station is located in Fushimi Ward, Kyoto, on the Nara Line operated by JR West. It is the nearest station to a well-known shrine, and all trains stop here.",
+   "quotes": [
+    "稲荷駅（いなりえき）は、京都府京都市伏見区深草稲荷御前町にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
+    "伏見稲荷大社への最寄り駅で、全ての列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "伏見宿",
+    "reading": null,
+    "term_en": "Post town",
+    "ja": "東海道五十七次の宿場町である。",
+    "en": "A post town on the fifty-seven stations of the old highway.",
+    "quotes": [
+     "淀川水運の重要な港町（伏見港）・東海道五十七次の宿場町（伏見宿）としても栄えるなど、昭和初期までは京都とは独立した別の都市であった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "伏見港",
+    "reading": null,
+    "term_en": "Port",
+    "ja": "淀川水運の重要な港町である。",
+    "en": "An important port town for river transport.",
+    "quotes": [
+     "淀川水運の重要な港町（伏見港）・東海道五十七次の宿場町（伏見宿）としても栄えるなど、昭和初期までは京都とは独立した別の都市であった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "稲荷駅",
+    112225623
+   ],
+   [
+    "伏見区",
+    112074953
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伏見区",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E5%8C%BA",
+    "revision": 112074953,
+    "revision_time": "2026-12-08T16:10:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8F%E8%A6%8B%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1197771",
+    "chars": 1159
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "A Central Political City Under a Famous Warlord"
+   }
+  ]
+ },
+ "retranslated": 2
 }

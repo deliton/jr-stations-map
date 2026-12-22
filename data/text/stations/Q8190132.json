@@ -2,7 +2,7 @@
  "station_id": "Q8190132",
  "name_ja": "人吉駅",
  "town": "Q861292",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,7 +273,7 @@
   {
    "year": 1909,
    "ja": "鹿児島本線の当駅 - 吉松間の延伸により全通となる。",
-   "en": "The Kagoshima Main Line is completed with the extension between this station and Yoshimatsu.",
+   "en": "The Kagoshima Main Line is completed with the extension between this station and the station at the other end.",
    "quote": "1909年（明治42年）11月21日：鹿児島本線（当駅 - 吉松）延伸により全通。",
    "source": "S1"
   },
@@ -418,5 +418,106 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "人吉駅",
+  "kana": "ひとよしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "陸の孤島といわれた人吉",
+   "en": "Hitoyoshi, Once Called a Landlocked Island",
+   "quotes": [
+    "かつて「陸の孤島」といわれた人吉は、1960年代以降人口減が続いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは慶長年間に城下町として整備され、明治以降も球磨地方の中心地としての地位を維持する。",
+   "en": "The area around the station was developed as a castle town around 1600 and keeps its position as the centre of the surrounding region after the Meiji period.",
+   "quotes": [
+    "慶長年間（1600年頃） -城下町として整備される。",
+    "明治以降も球磨郡役所が置かれるなど球磨地方の中心地としての地位を維持する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "人吉駅は熊本県人吉市にある九州旅客鉄道（JR九州）の駅である。JR九州の肥薩線とくま川鉄道の湯前線の2路線が乗り入れ、今の駅舎は1977年に完成した現3代目である。",
+   "en": "Hitoyoshi Station is a station of JR Kyushu (Kyushu Railway Company) in Hitoyoshi, Kumamoto Prefecture. Two lines run through it: the Hisatsu Line of JR Kyushu and a line operated by a local railway company. The current station building, the third generation on the site, was completed in 1977.",
+   "quotes": [
+    "人吉駅（ひとよしえき）は、熊本県人吉市中青井町にある、九州旅客鉄道（JR九州）の駅である。",
+    "JR九州の肥薩線と、くま川鉄道の湯前線の2路線が乗り入れており、湯前線は当駅が起点である。",
+    "1977年（昭和52年）3月：現3代目駅舎完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "七・三水害",
+    "reading": null,
+    "term_en": "July 3 flood disaster",
+    "ja": "1965年7月3日に前日からの大雨で球磨川が氾濫し、市街地の大部分が浸水した水害である。",
+    "en": "A flood disaster on July 3, 1965, in which heavy rain from the previous day made the river overflow and most of the urban area was flooded.",
+    "quotes": [
+     "1965年7月3日 前日からの大雨で球磨川が氾濫し、市街地の大部分が浸水。家屋の損壊および流出は1,281棟、床下浸水は2,751棟。最大浸水高2.1ｍを記録。いわゆる「七・三水害」"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "大村横穴群",
+    "reading": null,
+    "term_en": "horizontal-tomb group",
+    "ja": "古墳時代後期の横穴墓群で、20数基からなる。",
+    "en": "A group of horizontal tombs from the late Kofun period, consisting of some twenty-odd tombs.",
+    "quotes": [
+     "大村横穴群 - 国指定史跡。古墳時代後期（6世紀 - 7世紀代）の横穴墓群。20数基からなり、うち8基に浮彫による装飾がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1977,
+   "quote": "1977年（昭和52年）3月：現3代目駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "人吉駅",
+    111079205
+   ],
+   [
+    "人吉市",
+    112227952
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "人吉市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%BA%E5%90%89%E5%B8%82",
+    "revision": 112227952,
+    "revision_time": "2026-12-20T13:54:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%BA%E5%90%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q861292",
+    "chars": 1252
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

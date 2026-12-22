@@ -2,7 +2,7 @@
  "station_id": "Q7677090",
  "name_ja": "高岩駅",
  "town": "Q1203700",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高岩駅",
+  "kana": "たかいわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐久鉄道の停留所から始まった駅",
+   "en": "A station that began as a stop on a local railway",
+   "quotes": [
+    "1919年（大正8年）3月11日：佐久鉄道 羽黒下駅 - 小海駅間の開通と同時に、高岩停留所として開業。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "高岩駅は1919年に佐久鉄道の高岩停留所として開業した。1935年の小海線全通により、中央本線の駅への旅客も取り扱うようになった。",
+   "en": "Takaiwa Station opened in 1919 as a stop on a local railway. With the full opening of the Koumi Line in 1935, it also began handling passengers travelling to the Chūō Main Line station.",
+   "quotes": [
+    "1919年（大正8年）3月11日：佐久鉄道 羽黒下駅 - 小海駅間の開通と同時に、高岩停留所として開業。旅客営業のみ。",
+    "1935年（昭和10年）11月29日：小海線の全通に伴い、旅客を取り扱う区間に中央本線小淵沢・上諏訪・岡谷の各駅を追加。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高岩駅 (長野県)",
+    110950503
+   ],
+   [
+    "佐久穂町",
+    112198532
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐久穂町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E7%A9%82%E7%94%BA",
+    "revision": 112198532,
+    "revision_time": "2026-12-18T08:54:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B9%85%E7%A9%82%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1203700",
+    "chars": 140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "高岩駅は長野県南佐久郡佐久穂町にあり、東日本旅客鉄道の小海線の駅である。駅の周辺には千曲川、長野県小海高等学校、国道141号がある。",
+     "quotes": [
+      "高岩駅（たかいわえき）は、長野県南佐久郡佐久穂町大字穂積にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+      "千曲川",
+      "長野県小海高等学校",
+      "国道141号"
+     ]
+    }
+   }
+  ]
+ }
 }

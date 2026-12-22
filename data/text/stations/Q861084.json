@@ -2,7 +2,7 @@
  "station_id": "Q861084",
  "name_ja": "銚子駅",
  "town": "Q694317",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -353,5 +353,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "銚子駅",
+  "kana": "ちょうしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "銚子駅",
+    111838168
+   ],
+   [
+    "銚子市",
+    112211154
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "銚子市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%B8%82",
+    "revision": 112211154,
+    "revision_time": "2026-12-19T09:31:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8A%9A%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 原始 / 旧石器時代",
+     "歴史 / 原始 / 縄文時代",
+     "歴史 / 原始 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 奈良・平安時代",
+     "歴史 / 中世 / 鎌倉・室町時代",
+     "歴史 / 近世 / 江戸時代"
+    ],
+    "qid": "Q694317",
+    "chars": 6153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "総武鉄道の開業と銚子の発展",
+     "quotes": [
+      "1897年（明治30年）6月1日：総武鉄道（初代）の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "銚子は利根川河口に位置し、古くから漁業と水運で栄えた地である。江戸時代には利根川水運の要地として、東北地方との舟運の中継点となった。",
+     "quotes": [
+      "銚子は江戸の発展に伴い、東北廻船の要地として軍事・経済上の重要度を増し、明治に至るまで150年余り親藩の手に委ねられた。",
+      "利根川の治水は、江戸を水害から救うとともに、沿岸一帯に水田を開拓したが、最も大きな変化は、流路が太平洋に直結したため、江戸と常陸・下総から東北地方との舟運が開け、物資の交流や人々の交通に大きな利便を与えたことであった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅舎は2018年（平成30年）3月28日に完工した新駅舎である。JR東日本と銚子電気鉄道の共同使用駅で、駅前ロータリーには複数のバス路線が発着する。",
+     "quotes": [
+      "3月28日：新駅舎の建築工事完工。",
+      "当駅では2016年（平成28年）12月1日からNTTレゾナントが命名権を取得。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "命名権",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2018,
+     "quote": "3月28日：新駅舎の建築工事完工。"
+    }
+   }
+  ]
+ }
 }

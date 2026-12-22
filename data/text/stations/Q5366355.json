@@ -2,7 +2,7 @@
  "station_id": "Q5366355",
  "name_ja": "西国立駅",
  "town": "Q269634",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,5 +279,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西国立駅",
+  "kana": "にしくにたちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "基地の町として全国に知られた立川",
+   "en": "Tachikawa, known across the country as a military base town",
+   "quotes": [
+    "これにより立川は基地の町として全国に知られるようになる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "立川は江戸時代まで甲州街道および五日市街道沿いの村落に過ぎなかった。1922年に立川飛行場が設置されたことで、商業・工業の集積が進んだ。",
+   "en": "Until the Edo period, Tachikawa was only a village along two old highways. In 1922, the establishment of an airfield led to commerce and industry gathering in the area.",
+   "quotes": [
+    "江戸時代までは甲州街道および五日市街道沿いの村落に過ぎなかった。",
+    "1922年立川飛行場が設置されたことによって商業・工業の集積が進んだことが、今日の繁栄の礎となっている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西国立駅は東京都立川市にあるJR東日本南武線の駅である。1番線ホームではスマートホームドアを使用している。",
+   "en": "Nishi-Kunitachi Station is a station on the JR East Nambu Line in Tachikawa, Tokyo. Platform 1 uses smart platform doors.",
+   "quotes": [
+    "東京都立川市羽衣町一丁目にある、東日本旅客鉄道（JR東日本）南武線の駅である。",
+    "2025年（令和7年）2月10日：1番線（上り川崎方面）ホームにてスマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西国立駅",
+    111891711
+   ],
+   [
+    "立川市",
+    112153594
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "立川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AB%8B%E5%B7%9D%E5%B8%82",
+    "revision": 112153594,
+    "revision_time": "2026-12-14T22:40:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AB%8B%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 略史"
+    ],
+    "qid": "Q269634",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Tachikawa, Nationwide Known as a Base Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

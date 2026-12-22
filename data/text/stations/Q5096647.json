@@ -2,7 +2,7 @@
  "station_id": "Q5096647",
  "name_ja": "智恵文駅",
  "town": "Q820725",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,5 +244,101 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "智恵文駅",
+  "kana": "ちえぶんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "木造駅舎から貨車駅舎へ",
+   "en": "From Kizukuri Station Building to Freight Car Station",
+   "quotes": [
+    "完全無人化後、木造駅舎が解体され、貨車駅舎となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1920年に智恵文村が下名寄村から分村した。1954年に智恵文村が新設合併し名寄町となった。",
+   "en": "In 1920, Chiebun Village split off from a neighboring village. In 1954, Chiebun Village was consolidated into the newly formed Nayoro Town.",
+   "quotes": [
+    "1920年（大正9年） - 智恵文村が下名寄村（現在の美深町）から分村した。",
+    "1954年（昭和29年）8月1日 - 智恵文村と新設合併し名寄町となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "智恵文駅は名寄市にあるJR北海道宗谷本線の駅である。駅前にはレンタサイクルがあり、周辺には小さな集落がある。",
+   "en": "Chiebun Station is a station on the Sōya Main Line, operated by JR Hokkaido, in Nayoro City. Rental bicycles are available in front of the station, and a small settlement lies nearby.",
+   "quotes": [
+    "智恵文駅（ちえぶんえき）は、北海道（上川総合振興局）名寄市智恵文十一線にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+    "駅前にレンタサイクルがある。周辺には小さな集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "チェプウントゥ",
+    "reading": null,
+    "term_en": "",
+    "ja": "チェプウントゥは智恵文沼のアイヌ語名である。",
+    "en": "The Ainu name of the marsh.",
+    "quotes": [
+     "「智恵文」の名称は現在の智恵文沼のアイヌ語名「チェプウントゥ（ciep-un-to）」（魚・入る・沼）に由来し、後年大地名化して村名となり、現在でも字名として用いられている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "智恵文沼",
+    "reading": null,
+    "term_en": "",
+    "ja": "智恵文沼は地名由来の元となった沼とされている。",
+    "en": "The marsh is said to be the origin of the place name.",
+    "quotes": [
+     "智恵文沼 - 駅から北西に約1.0km。地名由来の元となった沼とされている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "智恵文駅",
+    112112098
+   ],
+   [
+    "名寄市",
+    112163999
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名寄市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%AF%84%E5%B8%82",
+    "revision": 112163999,
+    "revision_time": "2026-12-15T16:03:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%AF%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q820725",
+    "chars": 1186
+   }
+  ],
+  "dropped": []
+ }
 }

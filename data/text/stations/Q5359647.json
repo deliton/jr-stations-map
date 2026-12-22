@@ -2,7 +2,7 @@
  "station_id": "Q5359647",
  "name_ja": "佐志生駅",
  "town": "Q845792",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "佐志生駅",
+  "kana": "さしうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐志生仮乗降場から停車場化へ",
+   "en": "Sashiu: From Makeshift Halt to Station",
+   "quotes": [
+    "1947年（昭和22年）10月1日：佐志生仮乗降場として運輸省鉄道局大分管理部が開設。",
+    "1950年（昭和25年）1月10日：旅客業務取扱開始し停車場化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "佐志生駅は大分県臼杵市にあり、九州旅客鉄道の日豊本線が乗り入れる駅である。駅は山の中腹にあり、麓の港町までは坂道で結ばれている。",
+   "en": "Sashiu Station is in Usuki, Ōita Prefecture, and is a station where JR Kyushu's Nippō Main Line runs. The station sits halfway up a mountain, and a sloping road connects it to the harbor town at the foot of the mountain.",
+   "quotes": [
+    "佐志生駅（さしうえき）は、大分県臼杵市大字佐志生にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "山の中腹にある駅から麓の港町までは坂道で結ばれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐志生駅",
+    110407567
+   ],
+   [
+    "臼杵市",
+    112228335
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "臼杵市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%87%BC%E6%9D%B5%E5%B8%82",
+    "revision": 112228335,
+    "revision_time": "2026-12-20T14:22:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%87%BC%E6%9D%B5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q845792",
+    "chars": 310
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "佐志生駅は山の中腹にあり、麓の港町までは坂道で結ばれている。駅の周辺の佐志生村は、1954年に臼杵市へ編入合併された地域の一つである。",
+     "quotes": [
+      "山の中腹にある駅から麓の港町までは坂道で結ばれている。",
+      "1954年（昭和29年）3月31日 - 北海部郡佐志生村、下ノ江村、上北津留村、下北津留村、南津留村を編入合併。"
+     ]
+    }
+   }
+  ]
+ }
 }

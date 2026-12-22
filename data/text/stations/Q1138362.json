@@ -2,7 +2,7 @@
  "station_id": "Q1138362",
  "name_ja": "本庄早稲田駅",
  "town": "Q873565",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -217,5 +217,89 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "本庄早稲田駅",
+  "kana": "ほんじょうわせだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元請願駅として誕生した本庄早稲田駅の歴史",
+   "en": "History of Honjō-Waseda Station, Born as a Locally Requested Station",
+   "quotes": [
+    "地元請願駅のため、全額地元負担が条件だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は中世に本庄氏が館を築いた地であり、近世には中山道の宿場町として栄えた。明治以降は生糸・絹織物の産地として発展した。",
+   "en": "The area around the station was where the Honjō clan built a residence in the medieval period, and in the early modern period it flourished as a post town on the old highway. After the Meiji era began, it developed as a production area for raw silk and silk textiles.",
+   "quotes": [
+    "平安時代にこの地域を群雄割拠した武蔵七党の一つにして最大勢力を有した児玉党を構成する（かつ党首でもあった）庄氏本宗家が当地に館を築き、鎌倉時代に庄氏から派生した本庄氏がこの地に土着した事が地名の由来である。",
+    "18世紀には中山道で最大の宿場町となり、各地から人や物流が集中した。明治以降は生糸・絹織物の産地として栄え、工場も建てられるようになり、東諸井家など日本の近代化に貢献した一族も輩出した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は埼玉県本庄市にあり、上越新幹線の駅である。線路名称上は上越新幹線のみだが、高崎駅を起点とする北陸新幹線の列車も乗り入れている。",
+   "en": "The station is in Honjō, Saitama Prefecture, and is a station on the Jōetsu Shinkansen. Although only the Jōetsu Shinkansen is listed as its track name, Hokuriku Shinkansen trains that start from Takasaki Station also run into it.",
+   "quotes": [
+    "本庄早稲田駅（ほんじょうわせだえき）は、埼玉県本庄市早稲田の杜にある、東日本旅客鉄道（JR東日本）上越新幹線の駅である。",
+    "当駅に乗り入れる路線は線路名称上は上越新幹線のみであるが、高崎駅を起点とする北陸新幹線の列車も乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本庄早稲田駅",
+    111544876
+   ],
+   [
+    "本庄市",
+    111634471
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "本庄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%BA%84%E5%B8%82",
+    "revision": 111634471,
+    "revision_time": "2026-11-04T04:30:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AC%E5%BA%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q873565",
+    "chars": 1341
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "パークアンドライド",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

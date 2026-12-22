@@ -2,7 +2,7 @@
  "station_id": "Q857315",
  "name_ja": "分倍河原駅",
  "town": "Q208818",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -407,5 +407,122 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "分倍河原駅",
+  "kana": "ぶばいがわらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新田義貞と分倍河原の古戦場",
+   "en": "A medieval general's old battlefield at Bubaigawara",
+   "quotes": [
+    "1333年（元弘3年）5月に鎌倉幕府を倒すために挙兵した新田義貞と、幕府側の北条泰家が戦った「分梅古戦場」（分倍河原古戦場）という古戦場跡があり、駅前ロータリーには新田義貞の像がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "分倍河原",
+    "reading": null,
+    "term_en": "Bubaigawara",
+    "ja": "分倍河原は「分倍」と「河原」の複合地名で過去の歴史に基づく。",
+    "en": "Bubaigawara is a compound place name, combining Kawahara with a first element, and it is based on past history.",
+    "quotes": [
+     "改名された分倍河原は「分倍」と「河原」の複合地名で過去の歴史に基づく。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "屋敷分",
+    "reading": null,
+    "term_en": "Former village station name",
+    "ja": "屋敷分とは、当時の地名（屋敷分村）から名付けられた最初の駅名である。",
+    "en": "The name came from an old village name of the time, and it was the first station name taken from that village.",
+    "quotes": [
+     "最初の駅名となった「屋敷分」とは、当時の地名（屋敷分村）から名付けられたもの。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "分倍河原駅",
+    111891684
+   ],
+   [
+    "府中市 (東京都)",
+    111825691
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "府中市 (東京都)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E5%B8%82_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+    "revision": 111825691,
+    "revision_time": "2026-11-19T09:13:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%9C%E4%B8%AD%E5%B8%82+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 現代",
+     "歴史 / 年表 / 古代 - 明治以前",
+     "歴史 / 年表 / 明治時代 - 太平洋戦争終戦",
+     "歴史 / 年表 / 終戦 - 1990年代",
+     "歴史 / 年表 / 2000年代以降"
+    ],
+    "qid": "Q208818",
+    "chars": 3442
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "分倍河原駅の周辺は、鎌倉時代末期に新田義貞と幕府軍が争った分倍河原の戦いの舞台となった地である。江戸時代には甲州街道沿いの宿場町として栄えた府中市の一角にあたる。",
+     "quotes": [
+      "新田義貞と鎌倉幕府軍が争った戦場も残る（1333年、分倍河原の戦い）。",
+      "江戸時代には甲州街道沿いが整備されて鎌倉街道との交差点周辺を中心とした宿場町として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "京王電鉄京王線とJR東日本南武線が乗り入れる共同使用駅である。所在地は東京都府中市である。駅前ロータリーにはタクシー、路線バス、数社の送迎バスの乗り場がある。",
+     "quotes": [
+      "京王電鉄の京王線と、JR東日本の南武線が乗り入れており、計2社2路線の接続駅である。",
+      "ロータリーにはタクシー、路線バス、数社の送迎バスそれぞれの乗り場がある。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "武蔵国府",
+     "text": "武蔵国府は、大化の改新後に武蔵国の国府が府中に置かれたものである。",
+     "quotes": [
+      "645年：大化の改新に伴い、武蔵国の国府が府中に置かれる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

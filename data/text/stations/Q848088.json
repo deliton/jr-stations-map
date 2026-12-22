@@ -2,7 +2,7 @@
  "station_id": "Q848088",
  "name_ja": "東釧路駅",
  "town": "Q271917",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,7 +258,117 @@
     "quote": "1925年（大正14年）3月16日：鉄道省根室本線釧路駅 - 上別保駅（→別保駅）間に別保信号場（べっぽしんごうじょう）を開設し、以下のように取扱い。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "History of Beppo Shingōjō becoming a station"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東釧路駅",
+  "kana": "ひがしくしろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "別保信号場から始まる東釧路駅の歴史",
+   "en": "History of Higashi-Kushiro Station from Beppo Shingōjō",
+   "quotes": [
+    "1925年（大正14年）3月16日：鉄道省根室本線釧路駅 - 上別保駅（→別保駅）間に別保信号場（べっぽしんごうじょう）を開設し、以下のように取扱い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東釧路駅は、釧路臨港鉄道との接続点として貨物の受け渡しを担った駅である。1928年に東釧路駅として開業し、釧網本線の起点となった。",
+   "en": "Higashi-Kushiro Station was a station that handled the transfer of freight at a junction with a port railway. It opened as Higashi-Kushiro Station in 1928 and became the starting point of the Senmō Main Line.",
+   "quotes": [
+    "釧路臨港鉄道を当信号場で根室本線と接続させ、同日より当信号場 - 春採駅間で貨物運輸営業開始。",
+    "1928年（昭和3年）11月11日：東釧路駅として開業（一般駅）、釧網線の起点を釧路駅から当駅に変更する。駅舎を北側に設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "別保信号場",
+    "reading": "べっぽしんごうじょう",
+    "term_en": "Beppo Signal Station",
+    "ja": "別保信号場は、根室本線の釧路駅と上別保駅の間に1925年に開設された信号場である。",
+    "en": "Beppo Signal Station was a signal station opened in 1925 on the Nemuro Main Line, between Kushiro Station and the next station to the north.",
+    "quotes": [
+     "1925年（大正14年）3月16日：鉄道省根室本線釧路駅 - 上別保駅（→別保駅）間に別保信号場（べっぽしんごうじょう）を開設し、以下のように取扱い。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "釧路臨港鉄道",
+    "reading": null,
+    "term_en": "Port railway",
+    "ja": "釧路臨港鉄道は、太平洋炭砿の石炭を東釧路駅から国鉄へ引き渡すまで運んだ鉄道である。",
+    "en": "The port railway carried coal from a local coal mine from Higashi-Kushiro Station until JNR took it over.",
+    "quotes": [
+     "太平洋炭砿の石炭の多くは釧路臨港鉄道で知人駅まで運ばれたが、北海道内の各地へは東釧路駅から国鉄へ引き渡し輸送された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東釧路駅",
+    111941068
+   ],
+   [
+    "釧路市",
+    112163616
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "釧路市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%A7%E8%B7%AF%E5%B8%82",
+    "revision": 112163616,
+    "revision_time": "2026-12-15T15:20:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%A7%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 江戸時代",
+     "歴史 / 沿革 / 明治",
+     "歴史 / 沿革 / 大正",
+     "歴史 / 沿革 / 昭和（終戦まで）",
+     "歴史 / 沿革 / 昭和（戦後）",
+     "歴史 / 沿革 / 平成",
+     "歴史 / 沿革 / 令和",
+     "歴史 / 釧路市（1922年 - 2005年）"
+    ],
+    "qid": "Q271917",
+    "chars": 3386
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東釧路駅は北海道旅客鉄道（JR北海道）の駅で、根室本線と釧網本線が乗り入れる。複数の鉄道路線が接続する駅としては日本最東端にあたる。",
+     "quotes": [
+      "当駅の所属線である根室本線に、当駅を起点とする釧網本線が乗り入れ、さらにかつては釧路臨港鉄道の接続駅としての役割があった。",
+      "また現在、複数の鉄道路線が接続する駅としては日本最東端にあたる。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

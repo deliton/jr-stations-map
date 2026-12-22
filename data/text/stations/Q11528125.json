@@ -2,7 +2,7 @@
  "station_id": "Q11528125",
  "name_ja": "東石黒駅",
  "town": "Q646805",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,7 @@
  ],
  "about": {
   "ja": "東石黒駅は、富山県南砺市にある、西日本旅客鉄道（JR西日本）城端線の駅である。",
-  "en": "Higashi-Ishiguro Station is a station on the JR West Jōhana Line in Nanto, Toyama Prefecture.",
+  "en": "Higashi-Ishiguro Station is a station on the Jōhana Line of JR West in Nanto, Toyama Prefecture.",
   "quotes": [
    "東石黒駅（ひがしいしぐろえき）は、富山県南砺市下吉江にある、西日本旅客鉄道（JR西日本）城端線の駅である。"
   ]
@@ -111,6 +111,100 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Higashi-Ishiguro Station is a station on the Jōhana Line of JR West in Shimoyoshie, Nanto, Toyama Prefecture. Around the station are Toyama Prefectural Route 20 (Tonami-Fukuoka Line) and the Tōkai-Hokuriku Expressway."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "東石黒駅",
+  "kana": "ひがしいしぐろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "下吉江における停車場設置請願と開業",
+   "en": "Stop Request and Opening in a Village",
+   "quotes": [
+    "1931年（昭和6年）3月25日：第59回帝国議会衆議院本会議において中越線福野駅 - 福光駅間の下吉江における停車場設置請願が採択される。",
+    "1951年（昭和26年）8月10日：旅客駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "下吉江では1931年に、中越線福野駅 - 福光駅間の停車場設置請願が衆議院本会議で採択された。その後1951年に旅客駅として開業した。",
+   "en": "In this village, in 1931 the House of Representatives plenary session adopted a request for a stop between Fukuno Station and Fukumitsu Station on a line. Then in 1951 it opened as a passenger station.",
+   "quotes": [
+    "1931年（昭和6年）3月25日：第59回帝国議会衆議院本会議において中越線福野駅 - 福光駅間の下吉江における停車場設置請願が採択される。",
+    "1951年（昭和26年）8月10日：旅客駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東石黒駅は、富山県南砺市下吉江にある西日本旅客鉄道（JR西日本）城端線の駅である。駅の周りには富山県道20号砺波福光線や東海北陸自動車道がある。",
+   "en": "Higashi-Ishiguro Station is a station on the Jōhana Line, operated by JR West, in Nanto, Toyama Prefecture. Nearby are a prefectural road (Toyama Prefectural Route 20) and an expressway.",
+   "quotes": [
+    "東石黒駅（ひがしいしぐろえき）は、富山県南砺市下吉江にある、西日本旅客鉄道（JR西日本）城端線の駅である。",
+    "富山県道20号砺波福光線",
+    "東海北陸自動車道"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "旅川",
+    "reading": null,
+    "term_en": "river",
+    "ja": "福野駅と東石黒駅の間で渡る河川である。",
+    "en": "A river crossed between Fukuno Station and Higashi-Ishiguro Station.",
+    "quotes": [
+     "旅川 - 福野駅と東石黒駅の間で渡る河川"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東石黒駅",
+    111837764
+   ],
+   [
+    "南砺市",
+    112198072
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南砺市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E7%A0%BA%E5%B8%82",
+    "revision": 112198072,
+    "revision_time": "2026-12-18T08:22:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E7%A0%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "観光 / 歴史的建造物"
+    ],
+    "qid": "Q646805",
+    "chars": 3067
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

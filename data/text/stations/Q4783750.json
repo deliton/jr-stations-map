@@ -2,7 +2,7 @@
  "station_id": "Q4783750",
  "name_ja": "荒浜駅",
  "town": "Q1347334",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "荒浜駅",
+  "kana": "あらはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越後鉄道の停留場として始まった駅",
+   "en": "Station that began as a stop on a former private railway",
+   "quotes": [
+    "越後鉄道の停留場（旅客のみ扱い）として開業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は1915年に越後鉄道の停留場として開業した。周辺は桃の産地で、現在は住宅地となっている。",
+   "en": "The station opened in 1915 as a stop on a former private railway. The surrounding area is a peach-growing district and is now residential.",
+   "quotes": [
+    "越後鉄道の停留場（旅客のみ扱い）として開業する。",
+    "駅周辺は住宅地となっている。桃の産地で、それにちなんだ石碑が建立されているほか、郵便局がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は2008年に完成した。駅より北方面には商業施設や飲食店などが並んでいる。",
+   "en": "The current station building was completed in 2008. North of the station, commercial facilities and restaurants line the streets.",
+   "quotes": [
+    "前述の経緯で被災したため建て直し工事を実施し、現在の駅舎が完成する。",
+    "駅より北方面はPLANTなど商業施設や飲食店、クリニックや企業の営業所が並び、刈羽地域の生活の要所となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新荒浜駅",
+    "reading": "しんあらはまえき",
+    "term_en": "Shin-Arahama Station",
+    "ja": "新荒浜駅は1915年の開業時の駅名である。",
+    "en": "Shin-Arahama Station was the name of the station when it opened in 1915.",
+    "quotes": [
+     "当時の駅名は新荒浜駅（しんあらはまえき）で、当時の「荒浜駅」は隣の西中通駅だった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "前述の経緯で被災したため建て直し工事を実施し、現在の駅舎が完成する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "荒浜駅",
+    104711659
+   ],
+   [
+    "刈羽村",
+    112198006
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "刈羽村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%88%88%E7%BE%BD%E6%9D%91",
+    "revision": 112198006,
+    "revision_time": "2026-12-18T08:18:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%88%88%E7%BE%BD%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347334",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "停車場",
+     "text": "停車場は駅を指す語として使われている。",
+     "quotes": [
+      "停車場（駅）に昇格し、荒浜駅（2代）に改称する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

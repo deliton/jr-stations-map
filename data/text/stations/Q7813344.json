@@ -2,7 +2,7 @@
  "station_id": "Q7813344",
  "name_ja": "戸出駅",
  "town": "Q502988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,7 +184,7 @@
  ],
  "about": {
   "ja": "戸出駅は、富山県高岡市にある、西日本旅客鉄道（JR西日本）城端線の駅である。2001年に簡易委託駅となる。",
-  "en": "Toide Station is a station on the Jōhana Line of JR West in Takaoka, Toyama Prefecture. It becomes a simplified entrusted station in 2001.",
+  "en": "Toide Station is a station in Takaoka, Toyama Prefecture, on the Jōhana Line operated by JR West. In 2001, it becomes a simplified outsourced station.",
   "quotes": [
    "戸出駅（といでえき）は、富山県高岡市戸出町二丁目にある、西日本旅客鉄道（JR西日本）城端線の駅である。",
    "2001年（平成13年）7月1日：乗車券類簡易委託発売業務引渡し式が行われ、簡易委託駅となる。"
@@ -279,5 +279,102 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "戸出駅",
+  "kana": "といでえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中越鉄道の延伸に伴う開業から始まる駅の歴史",
+   "en": "Station History From an Extended Line's Opening",
+   "quotes": [
+    "1897年（明治30年）5月4日：中越鉄道黒田仮停車場 - 福野駅間の延伸に伴い開業。旅客および貨物を取り扱う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "戸出は、1966年に西礪波郡戸出町が高岡市へ編入されるまで戸出町だった地域である。高岡市は1609年9月13日に高岡城が完成し、町が開かれた城下町である。",
+   "en": "Toide is the area that was a town until 1966, when it was merged into Takaoka. Takaoka is a castle town: Takaoka Castle is completed on September 13, 1609, and the town opens.",
+   "quotes": [
+    "1966年（昭和41年）",
+    "2月10日 - 西礪波郡戸出町及び東礪波郡中田町を編入する。",
+    "1609年9月13日 - 高岡城が完成し、“高岡”の町が開かれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "戸出駅は富山県高岡市にあり、西日本旅客鉄道（JR西日本）城端線の駅である。2026年3月14日からICカード「ICOCA」の利用が可能となる。",
+   "en": "Toide Station is in Takaoka, Toyama Prefecture, and is a station on the Jōhana Line operated by JR West. From March 14, 2026, the IC card ICOCA can be used.",
+   "quotes": [
+    "戸出駅（といでえき）は、富山県高岡市戸出町二丁目にある、西日本旅客鉄道（JR西日本）城端線の駅である。",
+    "2026年（令和8年）3月14日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は西日本旅客鉄道の略称である。",
+    "en": "JR West is the short name of West Japan Railway Company.",
+    "quotes": [
+     "戸出駅（といでえき）は、富山県高岡市戸出町二丁目にある、西日本旅客鉄道（JR西日本）城端線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "戸出駅",
+    111784663
+   ],
+   [
+    "高岡市",
+    112198031
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82",
+    "revision": 112198031,
+    "revision_time": "2026-12-18T08:20:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷",
+     "観光 / 歴史的建造物"
+    ],
+    "qid": "Q502988",
+    "chars": 3309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "Japanese left in English",
+    "item": "Toide Station is in Takaoka, Toyama Prefecture, and is a station on the Jōhana Line of JR West. From March 14, 2026, the IC card 「ICOCA」 can be used."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5209522",
  "name_ja": "大入駅",
  "town": "Q1011145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -159,5 +159,61 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大入駅",
+  "kana": "だいにゅうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大入駅",
+    111876438
+   ],
+   [
+    "糸島市",
+    112226274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B3%B6%E5%B8%82",
+    "revision": 112226274,
+    "revision_time": "2026-12-20T11:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 合併までの経緯"
+    ],
+    "qid": "Q1011145",
+    "chars": 2379
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "北九州鉄道の駅として開設から国有化、JR移管まで",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

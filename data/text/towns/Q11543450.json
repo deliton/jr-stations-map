@@ -2,7 +2,7 @@
  "town_id": "Q11543450",
  "name_ja": "横網",
  "name_en": "Yokoami",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -51,7 +51,9 @@
    "quotes": [
     "1855年11月11日（安政2年10月2日） - 安政江戸地震により被災。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "安政江戸地震による被災",
+   "title_en": "Damage from a major Edo earthquake"
   },
   {
    "ja": "1875年12月17日、横網一丁目から出火し、約200戸が被害を受けた。",
@@ -59,16 +61,20 @@
    "quotes": [
     "1875年（明治8年）12月17日 - 横網一丁目から出火。被害約200戸。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1875年の横網一丁目からの出火",
+   "title_en": "Fire starting in Yokoami in 1875"
   },
   {
    "ja": "1923年9月1日の関東大震災では、陸軍被服廠跡地で火災旋風が発生し、3万4500人が死亡した。",
-   "en": null,
+   "en": "In the Great Kanto Earthquake of September 1, 1923, a fire whirlwind broke out at the former site of Hifukushō, and 34,500 people died.",
    "quotes": [
     "1923年（大正12年）9月1日 - 関東大震災発生。",
     "陸軍被服廠跡地では、16時ごろから17時30分ごろまで火災旋風が発生し、3万4500人が死亡。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "関東大震災と陸軍被服廠跡地の火災旋風",
+   "title_en": "The Great Kanto Earthquake and the fire whirlwind at the former Army Clothing Depot site"
   }
  ],
  "dropped": [
@@ -107,7 +113,18 @@
    "kind": "highlights",
    "reason": "romanized name not from a source reading",
    "item": "On September 1, 1923, during the Great Kantō Earthquake, a fire whirlwind occurred at the former site of Hifukushō, and 34,500 people died."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "陸軍被服廠",
+    "en": "Rikugun Hifukushō"
+   }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

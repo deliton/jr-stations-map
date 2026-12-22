@@ -2,7 +2,7 @@
  "station_id": "Q11401123",
  "name_ja": "北余目駅",
  "town": "Q1348827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -121,7 +121,7 @@
   {
    "year": 1964,
    "ja": "北余目駅が羽越本線余目 - 砂越間に新設開業する。",
-   "en": "Kita-Amarume Station opens as a new station on the Uetsu Main Line between Amarume and Sagoshi.",
+   "en": "Kita-Amarume Station opens as a new station on the Uetsu Main Line between Amarume and the next station along the line.",
    "quote": "1964年（昭和39年）2月1日：日本国有鉄道（国鉄）羽越本線余目 - 砂越間に新設開業。無人駅。",
    "source": "S1"
   },
@@ -195,5 +195,105 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北余目駅",
+  "kana": "きたあまるめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北余目信号場の開設から駅の開業まで",
+   "en": "From the establishment of the Kita-Amarume signal station to the opening of the station",
+   "quotes": [
+    "1943年（昭和18年）：北余目信号場が開設。",
+    "1964年（昭和39年）2月1日：日本国有鉄道（国鉄）羽越本線余目 - 砂越間に新設開業。無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北余目駅の周りでは、1943年に北余目信号場が開設された。1964年には羽越本線余目 - 砂越間に新設開業し、無人駅として開業した。",
+   "en": "Around Kita-Amarume Station, the Kita-Amarume signal station is established in 1943. In 1964, a new station opens on the Uetsu Main Line between Amarume and the next station along the line, as an unstaffed station.",
+   "quotes": [
+    "1943年（昭和18年）：北余目信号場が開設。",
+    "1964年（昭和39年）2月1日：日本国有鉄道（国鉄）羽越本線余目 - 砂越間に新設開業。無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北余目駅は山形県東田川郡庄内町にあるJR東日本羽越本線の駅で、余目駅から乗り入れる陸羽西線の列車も停車する。駅の周りは田んぼが広がっている。",
+   "en": "Kita-Amarume Station is a JR East station on the Uetsu Main Line in Shōnai, Yamagata Prefecture, where Rikuu West Line trains running through from Amarume Station also stop. Rice paddies spread out around the station.",
+   "quotes": [
+    "北余目駅（きたあまるめえき）は、山形県東田川郡庄内町平岡にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "余目駅から乗り入れる陸羽西線の列車も停車する。",
+    "周りは田んぼが広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北余目駅",
+    108021032
+   ],
+   [
+    "庄内町",
+    112197170
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄内町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%94%BA",
+    "revision": 112197170,
+    "revision_time": "2026-12-18T07:21:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%86%85%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の選定",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1348827",
+    "chars": 763
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "日本国有鉄道の略称として、国鉄と表記される。",
+     "quotes": [
+      "日本国有鉄道（国鉄）羽越本線余目 - 砂越間に新設開業。無人駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR東日本",
+     "text": "東日本旅客鉄道の略称として、JR東日本と表記される。",
+     "quotes": [
+      "北余目駅（きたあまるめえき）は、山形県東田川郡庄内町平岡にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6884271",
  "name_ja": "宮古駅",
  "town": "Q502981",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,7 +319,7 @@
   {
    "year": 2011,
    "ja": "東北地方太平洋沖地震により宮古駅の営業が休止される",
-   "en": null,
+   "en": "Service at Miyako Station is suspended due to the Great East Japan Earthquake.",
    "quote": "3月11日：東北地方太平洋沖地震（東日本大震災）により営業を休止。",
    "source": "S1"
   },
@@ -354,5 +354,97 @@
    "item": "Service at Miyako Station is suspended due to the Tōhoku Pacific Ocean Earthquake."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宮古駅",
+  "kana": "みやこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "盛岡藩の外港として開かれた港町",
+   "en": "Port town opened as the outer harbour of Morioka Domain",
+   "quotes": [
+    "盛岡藩主・南部利直によって盛岡藩（盛岡城下町）の外港として宮古の町が開かれたことに由来する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代の宮古は東廻海運の要港であり、奥州でも有数の商港として賑わった。",
+   "en": "In the Edo period, Miyako was a key port on the East-Side Coastal Shipping route and was bustling as one of the leading trading ports in Oshu.",
+   "quotes": [
+    "宮古は東廻海運の要港であり、海産物などの交易船や松前・東北諸藩が江戸へ参勤交代で必要な物資や米などを輸送するための廻船の重要な寄港地として、料亭や遊廓が軒を連ねる奥州でも有数の商港として賑わった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宮古駅は岩手県宮古市にある、三陸鉄道と JR東日本の駅である。JRグループの駅としては本州で最東端に位置する。",
+   "en": "Miyako Station is a station in Miyako, Iwate Prefecture, served by the Sanriku Railway and JR East. It is the easternmost station of the JR Group on Honshu.",
+   "quotes": [
+    "宮古駅（みやこえき）は、岩手県宮古市宮町にある、三陸鉄道・東日本旅客鉄道（JR東日本）の駅である。",
+    "JRグループの駅としては本州で最東端に位置し、JR東日本全体においても最東端に位置する駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "リアス式海岸",
+    "reading": null,
+    "term_en": "ria coast",
+    "ja": "リアス式海岸は、V字型の湾の両岸が奥に進むにつれて狭くなる地形である。",
+    "en": "A ria coast is a landform in which the two sides of a V-shaped bay become narrower the further they extend inland.",
+    "quotes": [
+     "V字型の湾の両岸が奥に進むにつれて狭くなるリアス式海岸地形の特殊性によって津波の被害も大きく、"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮古駅",
+    109302269
+   ],
+   [
+    "宮古市",
+    112191642
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮古市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%8F%A4%E5%B8%82",
+    "revision": 112191642,
+    "revision_time": "2026-12-17T20:11:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%8F%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 盛岡藩の外港",
+     "歴史 / 宮古湾海戦",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 縄文時代 - 中世",
+     "歴史 / 沿革 / 江戸時代",
+     "歴史 / 沿革 / 明治 - 大正時代",
+     "歴史 / 沿革 / 昭和戦前期",
+     "歴史 / 沿革 / 戦後",
+     "歴史 / 沿革 / 平成時代",
+     "歴史 / 沿革 / 令和"
+    ],
+    "qid": "Q502981",
+    "chars": 6181
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

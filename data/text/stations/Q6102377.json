@@ -2,7 +2,7 @@
  "station_id": "Q6102377",
  "name_ja": "泉田駅",
  "town": "Q840603",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "泉田駅",
+  "kana": "いずみたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "泉田駅は山形県新庄市にあり、JR東日本奥羽本線の駅である。",
+   "en": "Izumita Station is in Shinjō, Yamagata Prefecture, and is a station on the JR East Ōu Main Line.",
+   "quotes": [
+    "泉田駅（いずみたえき）は、山形県新庄市大字泉田にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "昭和開拓",
+    "reading": null,
+    "term_en": "National reclamation project",
+    "ja": "近代農業の実験場として原野を開墾し、最先端の農業技術で農耕を行う国家事業である。",
+    "en": "A national project that reclaimed wasteland as a testing ground for modern agriculture and farmed it with the latest agricultural techniques.",
+    "quotes": [
+     "昭和時代初頭には近代農業の実験場として新庄市北部の広大な原野を開墾し、当時の最先端の農業技術で農耕を行う国家事業、「昭和開拓」が行われた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）3月20日：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "泉田駅",
+    105482823
+   ],
+   [
+    "新庄市",
+    112196989
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新庄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BA%84%E5%B8%82",
+    "revision": 112196989,
+    "revision_time": "2026-12-18T07:02:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%BA%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域変遷",
+     "歴史 / 主な事件"
+    ],
+    "qid": "Q840603",
+    "chars": 1598
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の町としての発展",
+     "quotes": [
+      "明治時代に奥羽本線が開通し大正時代に陸羽西線、陸羽東線が開通すると「鉄道の町」として隆盛を極め物資の集積地、養蚕の町、大日本帝国陸軍軍馬も生産する馬産地、豊富な森林資源を活用した木材加工業・家具工業の町としても知られるようになった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新庄市は明治時代に奥羽本線が開通すると「鉄道の町」として隆盛を極めた。",
+     "quotes": [
+      "明治時代に奥羽本線が開通し大正時代に陸羽西線、陸羽東線が開通すると「鉄道の町」として隆盛を極め物資の集積地、養蚕の町、大日本帝国陸軍軍馬も生産する馬産地、豊富な森林資源を活用した木材加工業・家具工業の町としても知られるようになった。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

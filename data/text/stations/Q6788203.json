@@ -2,7 +2,7 @@
  "station_id": "Q6788203",
  "name_ja": "松島海岸駅",
  "town": "Q1349082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松島海岸駅",
+  "kana": "まつしまかいがんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本三景松島観光の玄関口",
+   "en": "Gateway to Matsushima, one of Japan's Three Views",
+   "quotes": [
+    "日本三景松島観光の玄関口である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "松島海岸駅は宮城県松島町にあるJR東日本仙石線の駅である。新駅舎の利用が開始されている。",
+   "en": "Matsushima-Kaigan Station is a JR East Senseki Line station in Matsushima, Miyagi Prefecture. The new station building is now in use.",
+   "quotes": [
+    "松島海岸駅（まつしまかいがんえき）は、宮城県宮城郡松島町松島字浪打浜（なみうちはま）にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "11月15日：新駅舎の利用を開始。仙台・あおば通方面のりばを（現1番線）を新設ホームに移動。話せる指定席券売機を導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松島海岸駅",
+    111576547
+   ],
+   [
+    "松島町",
+    112191796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松島町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6%E7%94%BA",
+    "revision": 112191796,
+    "revision_time": "2026-12-17T20:33:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q1349082",
+    "chars": 2419
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "松島は古くから和歌に詠まれ、景勝地として評価されてきた場所である。",
+     "quotes": [
+      "9世紀 ：源重之が「松島や 雄島（をじま）の磯にあさりせし あまの袖こそ かくは濡れしか」と和歌に詠む（後拾遺和歌集）。",
+      "寛永20年（1643年） ：儒学者・林鵞峰が『日本国事跡考』において、松島を天橋立・厳島と共に「三処奇観」と風景評価した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "夫婦町",
+     "text": "「夫婦町」は姉妹都市提携を指す語として用いられている。",
+     "quotes": [
+      "秋田県象潟町（現・にかほ市）と“夫婦町”（姉妹都市）提携。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2021,
+     "quote": "11月15日：新駅舎の利用を開始。仙台・あおば通方面のりばを（現1番線）を新設ホームに移動。話せる指定席券売機を導入。"
+    }
+   }
+  ]
+ }
 }

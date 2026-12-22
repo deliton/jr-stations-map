@@ -2,7 +2,7 @@
  "station_id": "Q6100366",
  "name_ja": "岩城みなと駅",
  "town": "Q602903",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,5 +105,84 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "旧・岩城町の中心地",
+   "en": "Center of the former town",
+   "quotes": [
+    "駅周辺は旧・岩城町の中心地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は旧・岩城町の中心地である。岩城みなと駅は2001年12月1日に旧・由利郡岩城町で開業した。",
+   "en": "The area around the station is the center of the former town. Iwaki-Minato Station opened on December 1, 2001 in the former town.",
+   "quotes": [
+    "駅周辺は旧・岩城町の中心地である。",
+    "2001年（平成13年）12月1日：東日本旅客鉄道の駅として、旧・由利郡岩城町に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "岩城みなと駅は、秋田県由利本荘市にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+   "en": "Iwaki-Minato Station is a station on the Uetsu Main Line, operated by JR East, in Yurihonjo, Akita Prefecture.",
+   "quotes": [
+    "秋田県由利本荘市岩城道川字水呑場（みずのみば）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "由理柵",
+    "reading": "ゆりのさく・ゆりのき",
+    "term_en": "",
+    "ja": "出羽国府の出先機関である由理柵は、子吉川河口付近に置かれた。",
+    "en": "An outpost of the provincial government of an ancient province, set near the mouth of a river.",
+    "quotes": [
+     "子吉川河口付近には、出羽国府の出先機関である「由理柵（ゆりのさく・ゆりのき）」が置かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩城みなと駅",
+    107442793
+   ],
+   [
+    "由利本荘市",
+    112196858
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由利本荘市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82",
+    "revision": 112196858,
+    "revision_time": "2026-12-18T06:53:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q602903",
+    "chars": 2038
+   }
+  ],
+  "dropped": []
+ }
 }

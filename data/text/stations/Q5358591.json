@@ -2,7 +2,7 @@
  "station_id": "Q5358591",
  "name_ja": "中野東駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中野東駅",
+  "kana": "なかのひがしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "JR発足後に開業した請願駅",
+   "en": "Request Station Opened After JR Launch",
+   "quotes": [
+    "JR発足後に開業した請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある中野は、平安時代には可部荘に含まれていた地域である。",
+   "en": "Nakano, where the station is located, was part of Kabe estate in the Heian period.",
+   "quotes": [
+    "平安時代には可部、中野、四日市、水落、大毛寺、今井田柳瀬、勝木などの地域が可部荘で、南原川と根之谷川の間が三入荘、三篠川の中流域に三田郷、戸坂あたりが田門荘があり、祇園近辺に佐東倉敷が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中野東駅は広島市安芸区中野にあり、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅員は常駐せず、インターホンでの遠隔対応に変更されている。",
+   "en": "Nakanohigashi Station is in Nakano, Aki Ward, Hiroshima. It is a station on the San’yō Main Line, operated by JR West. The station has no permanent staff, and assistance is now provided remotely through an intercom.",
+   "quotes": [
+    "中野東駅（なかのひがしえき）は、広島県広島市安芸区中野五丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "2024年（令和6年）8月1日：当駅での駅員の常駐を廃止し、インターホンでの遠隔対応に変更。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中野東駅",
+    111863594
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは、太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

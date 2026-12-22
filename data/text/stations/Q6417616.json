@@ -2,7 +2,7 @@
  "station_id": "Q6417616",
  "name_ja": "北山田駅",
  "town": "Q1184816",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,81 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北山田駅",
+  "kana": "きたやまだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "北山田駅は大分県玖珠郡玖珠町にあり、九州旅客鉄道（JR九州）久大本線の駅である。2015年6月24日に駅舎改装が行われた。",
+   "en": "Kita-Yamada Station is in Kusu, Ōita Prefecture, and is a station on the Kyūdai Main Line operated by JR Kyushu. The station building was renovated on June 24, 2015.",
+   "quotes": [
+    "北山田駅（きたやまだえき）は、大分県玖珠郡玖珠町大字戸畑にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "2015年（平成27年）6月24日：駅舎改装。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北山田駅 (大分県)",
+    109190455
+   ],
+   [
+    "玖珠町",
+    112228380
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玖珠町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%96%E7%8F%A0%E7%94%BA",
+    "revision": 112228380,
+    "revision_time": "2026-12-20T14:27:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%96%E7%8F%A0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1184816",
+    "chars": 338
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北山田駅の開業と駅舎の変遷",
+     "quotes": [
+      "1932年（昭和7年）9月16日：鉄道省（国有鉄道）の駅として開業。",
+      "1992年（平成4年）4月14日：玖珠町が駅舎改築（総工費2500万円）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは北山田村の区域であり、1955年に玖珠郡森町・八幡村と新設合併して玖珠町が発足した地域である。",
+     "quotes": [
+      "1955年（昭和30年）3月1日 - 玖珠郡森町・北山田村・八幡村と新設合併し、新町制による玖珠町が発足。"
+     ]
+    }
+   }
+  ]
+ }
 }

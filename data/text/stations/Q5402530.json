@@ -2,7 +2,7 @@
  "station_id": "Q5402530",
  "name_ja": "越中八尾駅",
  "town": "Q204266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,115 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越中八尾駅",
+  "kana": "えっちゅうやつおえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "越中八尾駅は富山県富山市八尾町福島にあるJR西日本高山本線の駅である。特急「ひだ」が4往復全て停車し、富山駅 - 当駅間の区間運転普通列車が設定されている。",
+   "en": "Etchū-Yatsuo Station is on the JR West Takayama Main Line in Toyama, Toyama Prefecture. All four round trips of the limited express Hida stop here, and local trains run between Toyama Station and this station.",
+   "quotes": [
+    "越中八尾駅（えっちゅうやつおえき）は、富山県富山市八尾町福島にある、西日本旅客鉄道（JR西日本）高山本線の駅である。",
+    "特急「ひだ」が4往復全て停車し（富山駅まで約17分、高山駅まで約1時間15分）、富山駅 - 当駅間の区間運転普通列車が設定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "跨線橋",
+    "reading": null,
+    "term_en": "footbridge over the tracks",
+    "ja": "跨線橋は、駅の西口と東口を結ぶ橋である。",
+    "en": "A footbridge over the tracks that links the west and east exits of the station.",
+    "quotes": [
+     "1993年（平成5年）8月20日：駅西口と東口を結ぶ跨線橋『町道八尾駅東西線』（延長84m）完成。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越中八尾駅",
+    110690458
+   ],
+   [
+    "富山市",
+    112198029
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112198029,
+    "revision_time": "2026-12-18T08:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古墳時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 戦前",
+     "歴史 / 戦後"
+    ],
+    "qid": "Q204266",
+    "chars": 6137
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と八尾町の陳情",
+     "quotes": [
+      "1910年（明治43年）",
+      "7月3日：鉄道院による路線調査を行っていた下呂温泉滞在中の技師を婦負郡八尾町長西田兵太郎が訪問、飛越線（現・高山本線）建設に際して八尾町に線路を敷設する旨を陳情する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "越中八尾駅の周りは、富山県の八尾町として発展してきた場所である。駅の位置は当初、八尾町中心から離れた黒田への建設が予定されていたが、八尾町長らの陳情により現在地に決まった。",
+     "quotes": [
+      "その場合八尾町中心より一里も離れることとなるので、これを憂慮した八尾町長橋爪秀太郎及び助役渡辺常太郎等が小長谷附近への変更を陳情した。",
+      "その後諸般の事情を調査した結果、当駅は現在地である婦負郡保内村大字福島に開業することとなった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "飛越線",
+     "text": "飛越線は、後に高山本線となる路線の当時の名称である。",
+     "quotes": [
+      "1910年（明治43年）",
+      "7月3日：鉄道院による路線調査を行っていた下呂温泉滞在中の技師を婦負郡八尾町長西田兵太郎が訪問、飛越線（現・高山本線）建設に際して八尾町に線路を敷設する旨を陳情する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

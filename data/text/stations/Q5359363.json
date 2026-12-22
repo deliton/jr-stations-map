@@ -2,7 +2,7 @@
  "station_id": "Q5359363",
  "name_ja": "肥前旭駅",
  "town": "Q860674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,95 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "肥前旭駅",
+  "kana": "ひぜんあさひえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旭信号所から肥前旭駅へ",
+   "en": "From a Signal Station to Hizen-Asahi Station",
+   "quotes": [
+    "1928年（昭和3年）12月23日：旭信号所として鉄道省が開設。",
+    "1934年（昭和9年）6月7日：肥前旭駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "肥前旭駅の周りは、鳥栖市が発足する以前の佐賀県三養基郡旭村であった。旭村は1954年に鳥栖町などと合併して鳥栖市となった。",
+   "en": "The area around Hizen-Asahi Station was once a village in Saga Prefecture. In 1954 the village merged with Tosu Town and others to become Tosu.",
+   "quotes": [
+    "駅名の由来は、鳥栖市が発足する以前に当駅があった村の村名（佐賀県三養基郡旭村）である。",
+    "1954年（昭和29年）4月1日 - 鳥栖町、田代町、基里村、麓村、旭村が対等合併して市制を施行し、鳥栖市が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "肥前旭駅は鳥栖市にあり、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅周辺は福岡市や久留米市に近いため、新しい住宅の建設が進められベッドタウン化が進行している。",
+   "en": "Hizen-Asahi Station is in Tosu and is a station on the Kagoshima Main Line operated by JR Kyushu. The area is close to the nearby major city and Kurume, so new housing is being built and the area is becoming a bedroom town.",
+   "quotes": [
+    "肥前旭駅（ひぜんあさひえき）は、佐賀県鳥栖市儀徳町（ぎとくまち）にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅周辺は国道や主要地方道から遠く離れているため大規模な商業施設もなく、田畑が広がっているが、福岡市や久留米市に近いため、近年では新しい住宅の建設が進められベッドタウン化が進行している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前旭駅",
+    111728982
+   ],
+   [
+    "鳥栖市",
+    112227743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥栖市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%A0%96%E5%B8%82",
+    "revision": 112227743,
+    "revision_time": "2026-12-20T13:37:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E6%A0%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から江戸時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治期から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q860674",
+    "chars": 2624
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ヤード",
+     "text": "鳥栖駅操車場（ヤード）は、鳥栖駅の操車場に付けられた別名である。",
+     "quotes": [
+      "1984年（昭和59年） - 鳥栖駅操車場（ヤード）廃止"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

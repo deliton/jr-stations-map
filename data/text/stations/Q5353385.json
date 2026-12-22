@@ -2,7 +2,7 @@
  "station_id": "Q5353385",
  "name_ja": "笠島駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,114 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "笠島駅",
+  "kana": "かさしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "笠島駅は1951年に仮乗降場として設置され、1952年に駅に昇格した。駅の周辺には笠島海水浴場があり、夏期には海水浴場の利用客に対応するため駅員が臨時で派遣されていた。",
+   "en": "Kasashima Station was set up in 1951 as a temporary stopping place and was upgraded to a full station in 1952. Near the station is Kasashima Beach, and in summer station staff were temporarily dispatched to serve the beach's visitors.",
+   "quotes": [
+    "1951年（昭和26年）3月1日：日本国有鉄道の仮乗降場として設置。",
+    "1952年（昭和27年）7月1日：駅に昇格。",
+    "夏期は海水浴場の利用客に対応するため駅員を臨時で派遣しており、国鉄時代の1986年（昭和61年）までは硬券の入場券や乗車券も発売されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "笠島駅は新潟県柏崎市にあり、JR東日本信越本線の駅である。駅の周辺には国道8号と北陸自動車道が通り、笠島海水浴場がある。",
+   "en": "Kasashima Station is in Kashiwazaki, Niigata Prefecture, and is a station on the JR East Shin'etsu Main Line. Route 8 and the Hokuriku Expressway run near the station, and there is Kasashima Beach.",
+   "quotes": [
+    "笠島駅（かさしまえき）は、新潟県柏崎市大字笠島にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "国道8号\n北陸自動車道\n笠島海水浴場"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "硬券",
+    "reading": null,
+    "term_en": "hard ticket",
+    "ja": "硬券は、笠島駅で1986年まで入場券や乗車券として発売されていた切符である。",
+    "en": "Hard tickets are tickets that were sold at Kasashima Station as admission tickets and fare tickets until 1986.",
+    "quotes": [
+     "国鉄時代の1986年（昭和61年）までは硬券の入場券や乗車券も発売されていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "笠島駅",
+    109199232
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "笠島駅周辺の鉄道と海水浴場の歴史",
+     "quotes": [
+      "1952年（昭和27年）7月1日：駅に昇格。",
+      "1987年（昭和62年）\n4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "仮乗降場",
+     "text": "仮乗降場は、笠島駅が1951年に設置された際の形態である。",
+     "quotes": [
+      "1951年（昭和26年）3月1日：日本国有鉄道の仮乗降場として設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

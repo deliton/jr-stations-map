@@ -2,7 +2,7 @@
  "town_id": "Q235130",
  "name_ja": "北区 (東京都)",
  "name_en": "Kita",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -83,7 +83,9 @@
    "quotes": [
     "1990年（平成2年）1月28日 に23区中22番目の区歌として制定された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "北区のうたの制定",
+   "title_en": "Adoption of the Kita Ward song"
   },
   {
    "ja": "1952年に「北」の字を図案化した紋章が制定された。",
@@ -91,7 +93,9 @@
    "quotes": [
     "1952年（昭和27年）7月1日 紋章制定。「北」の字を図案化して、円形に翼形を付し、力強くダイナミックで飛躍する北区の将来を表徴する、という。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -108,5 +112,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "北区の紋章の制定"
+  }
+ ]
 }

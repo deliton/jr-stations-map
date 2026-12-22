@@ -2,7 +2,7 @@
  "station_id": "Q5769513",
  "name_ja": "平滝駅",
  "town": "Q1204286",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,7 +124,7 @@
  ],
  "about": {
   "ja": "平滝駅は、長野県栄村にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
-  "en": "Hirataki Station is a station on the Iiyama Line of JR East in Sakae, Nagano Prefecture.",
+  "en": "Hirataki Station is a station on the Iiyama Line operated by JR East in Sakae, Nagano Prefecture.",
   "quotes": [
    "平滝駅（ひらたきえき）は、長野県下水内郡栄村大字豊栄にある、東日本旅客鉄道（JR東日本）飯山線の駅である。"
   ]
@@ -197,5 +197,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "平滝駅",
+  "kana": "ひらたきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "平滝駅の周りは、戦国期に北信国衆が越後国上杉氏と甲斐国武田氏、相模国後北条氏の抗争に翻弄された地域である。",
+   "en": "The area around Hirataki Station was caught up in the Sengoku period struggles between the local lords of northern Shinano and the powerful clans of the neighboring provinces of Echigo, Kai and Sagami.",
+   "quotes": [
+    "戦国期には北信国衆は越後国上杉氏と、北信へ進出を図る甲斐国武田氏、相模国後北条氏の抗争に翻弄される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）11月：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "平滝駅",
+    106599320
+   ],
+   [
+    "栄村",
+    112198799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栄村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E6%9D%91",
+    "revision": 112198799,
+    "revision_time": "2026-12-18T09:12:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%84%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 縄文時代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204286",
+    "chars": 980
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国境の地に続く歴史",
+     "quotes": [
+      "栄村は越後国・上野国との国境に位置し"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "平滝駅は栄村にあり、東日本旅客鉄道飯山線の駅である。駅の周りには平滝郵便局や千曲川、国道117号がある。",
+     "quotes": [
+      "平滝駅（ひらたきえき）は、長野県下水内郡栄村大字豊栄にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+      "平滝郵便局",
+      "千曲川",
+      "国道117号"
+     ]
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Hirataki Station was caught up in the conflicts of the Sengoku period between Kitashin Kunishū, the Uesugi family of Echigo Province, the Takeda family of Kai Province, and the later Hōjō family of Sagami Province."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q773025",
  "name_ja": "三河東郷駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,107 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三河東郷駅",
+  "kana": "みかわとうごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "川路駅から三河東郷駅への改称",
+   "en": "Renaming from Kawaji Station to Mikawa-Tōgō Station",
+   "quotes": [
+    "1943年（昭和18年）8月1日：豊川鉄道の国有化に伴い、国鉄飯田線の駅となる。同時に三河東郷駅（みかわとうごうえき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "三河東郷駅は愛知県新城市にあるJR東海飯田線の駅である。現在の駅舎は2007年頃に改築されたものである。",
+   "en": "Mikawa-Tōgō Station is a station on the JR Central Iida Line in Shinshiro, Aichi Prefecture. The current station building was rebuilt around 2007.",
+   "quotes": [
+    "三河東郷駅（みかわとうごうえき）は、愛知県新城市川路字夜燈にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2007年（平成19年）頃：現在の駅舎に改築"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "CTC",
+    "reading": null,
+    "term_en": "Centralized Traffic Control (CTC)",
+    "ja": "CTCは飯田線南部の列車集中制御装置のことである。",
+    "en": "CTC is the centralized train control device for the Minabe section of the Iida Line.",
+    "quotes": [
+     "1984年（昭和59年）2月24日：飯田線南部への列車集中制御装置 (CTC) 導入に伴い、無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）頃：現在の駅舎に改築",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三河東郷駅",
+    109946827
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは旧南設楽郡東郷村域である。江戸時代の新城は、陸運と海運が接合する場となり「山湊馬浪」と称された。",
+     "quotes": [
+      "新城市新城地区の北部地区（旧・南設楽郡東郷村域）に位置する。",
+      "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "山湊馬浪",
+     "text": "山湊馬浪は、新城が陸運と海運の接合する場であった様を表す言葉である。",
+     "quotes": [
+      "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

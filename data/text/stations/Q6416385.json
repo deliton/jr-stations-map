@@ -2,7 +2,7 @@
  "station_id": "Q6416385",
  "name_ja": "象潟駅",
  "town": "Q847550",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -312,5 +312,104 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "象潟駅",
+  "kana": "きさかたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "象潟駅はJR東日本羽越本線の駅で、特急「いなほ」が停車する。駅の北東方向は住宅地を抜けると景勝地の象潟が広がっている。",
+   "en": "Kisakata Station is a station on JR East's Uetsu Main Line, where the limited express Inaho stops. Northeast of the station, past residential areas, the scenic spot of Kisakata spreads out.",
+   "quotes": [
+    "象潟駅（きさかたえき）は、秋田県にかほ市象潟町字家の後（いえのうしろ）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "特急「いなほ」が停車する。",
+    "駅の北東方向は住宅地を抜けると景勝地の象潟が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "象潟駅",
+    110749801
+   ],
+   [
+    "にかほ市",
+    112196882
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "にかほ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82",
+    "revision": 112196882,
+    "revision_time": "2026-12-18T06:54:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町名",
+     "歴史 / 合併までのいきさつ",
+     "歴史 / 新住所表示"
+    ],
+    "qid": "Q847550",
+    "chars": 1001
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新市発足と象潟町の合併協議の経緯",
+     "quotes": [
+      "2005年（平成17年）10月1日:由利郡内の3町（仁賀保町、金浦町、象潟町）が新設合併して発足。同時に由利郡が消滅した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "象潟駅の周辺は、1921年に由利郡象潟町に新設された駅の周りである。1985年に荷物扱いを廃止するなど、鉄道の貨物輸送が縮小していった地域である。",
+     "quotes": [
+      "1921年（大正10年）11月15日：鉄道省（国鉄）陸羽西線・吹浦 - 象潟間開通の際、由利郡象潟町に新設。",
+      "1985年（昭和60年）3月14日：荷物扱いを廃止。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "専用線",
+     "text": "専用線とは、象潟駅から特定の施設へ向かう鉄道の線路である。",
+     "quotes": [
+      "東側の側線より南東にあった松田製線→キサカタ鋼業（サンロックオーヨドキサカタ工場）への専用線があり、岩手県釜石より鋼板や鉄鋼などの貨物輸送を行っていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2012,
+     "quote": "10月1日：プレ秋田デスティネーションキャンペーン開催に伴い、駅舎をリニューアル。"
+    }
+   }
+  ]
+ }
 }

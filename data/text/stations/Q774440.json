@@ -2,7 +2,7 @@
  "station_id": "Q774440",
  "name_ja": "三河川合駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,5 +205,104 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三河川合駅",
+  "kana": "みかわかわいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開通と物資集散地としての川合",
+   "en": "Railway Opening and Goods Distribution Hub at Kawai",
+   "quotes": [
+    "駅のある川合地区は元々、この街道の物資集積地であった。",
+    "1923年2月、豊川鉄道の姉妹会社鳳来寺鉄道が、大海駅を起点として当駅まで開通し、川合にも鉄道が開通した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅は新城市川合にあり、飯田線が乗り入れる。駅は無人駅である。",
+   "en": "The station is in a district of Shinshiro, where the Iida Line runs through. The station is unstaffed.",
+   "quotes": [
+    "三河川合駅（みかわかわいえき）は、愛知県新城市川合字コシにある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "1986年（昭和61年）11月1日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "別所街道",
+    "reading": null,
+    "term_en": "",
+    "ja": "別所街道は、豊橋から豊川左岸の旧八名郡域を通り、北設楽郡の本郷を経て新野峠を越え長野県へと至る街道である。",
+    "en": "This highway runs from Toyohashi along the left bank of the Toyokawa, through the former district area, through Hongō, over a mountain pass and on to Nagano Prefecture.",
+    "quotes": [
+     "別所街道は、豊橋から豊川左岸の旧八名郡域を通り、北設楽郡の本郷（現・東栄町本郷）を経て新野峠を越え長野県へと至る街道である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "宇連ダム",
+    "reading": null,
+    "term_en": "",
+    "ja": "宇連ダムは駅北方に建設されたダムで、1958年に完成した。",
+    "en": "The dam was built north of the station and completed in 1958.",
+    "quotes": [
+     "国有化後の大きな出来事は、駅北方に建設される宇連ダムへの資材輸送基地として活用されたことである。",
+     "このダムは1958年（昭和33年）に完成した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三河川合駅",
+    111645490
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "川合は別所街道の物資集積地であった。1923年に鳳来寺鉄道が開通すると、駅前には旅館や食堂、運送業者・問屋が集まり活況を呈した。",
+     "quotes": [
+      "駅のある川合地区は元々、この街道の物資集積地であった。",
+      "駅前一帯には旅館や食堂、物資を扱う運送業者・問屋が集まり活況を呈した。"
+     ]
+    }
+   }
+  ]
+ }
 }

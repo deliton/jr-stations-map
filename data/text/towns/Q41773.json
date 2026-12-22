@@ -2,7 +2,7 @@
  "town_id": "Q41773",
  "name_ja": "小浜市",
  "name_en": "Obama",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -120,7 +120,7 @@
   {
    "year": 1955,
    "ja": "宮川村及び加斗村が小浜市に編入され、現在の小浜市の区域となる。",
-   "en": "Miyagawa Village and Kato Village are annexed into Obama City and become the current area of Obama City.",
+   "en": "Two villages are annexed into Obama and become the current Obama area.",
    "quote": "2月21日：遠敷郡宮川村及び大飯郡加斗村が小浜市に編入する。現在の小浜市の区域となる。",
    "source": "S2"
   }
@@ -132,7 +132,9 @@
    "quotes": [
     "延喜式名神大社で若狭国一宮の若狭彦神社、若狭国二宮の若狭姫神社が鎮座する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "若狭国の一宮と二宮",
+   "title_en": "Wakasa Province's Top Shrine and Ninomiya"
   },
   {
    "ja": "関ヶ原の戦いの後、京極高次が若狭一国を賜って後瀬山城に入城した。",
@@ -140,7 +142,9 @@
    "quotes": [
     "関ヶ原の戦いの後、論功行賞により浅井三姉妹の次女・初の夫である京極高次が若狭一国8万5,000石を賜って後瀬山城に入城する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "京極高次の若狭入城",
+   "title_en": "A Daimyo's Entry into Wakasa"
   },
   {
    "ja": "1934年に蘇洞門が国名勝に指定された。",
@@ -148,17 +152,30 @@
    "quotes": [
     "1934年（昭和9年）1月22日：蘇洞門が国名勝に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "蘇洞門の国名勝指定",
+   "title_en": "National Scenic Designation of Sea Arches"
   },
   {
    "ja": "1953年9月25日の台風13号で死傷者755名が出て、南川と北川が氾濫した。",
-   "en": "On September 25, 1953, Typhoon No. 13 caused 755 dead and injured, and the Kitagawa and another river overflowed.",
+   "en": "Typhoon No. 13 on September 25, 1953 causes 755 casualties and two rivers to overflow.",
    "quotes": [
     "1953年（昭和28年）9月25日：台風13号襲来。死傷者755名。南川、北川が氾濫して川沿いの田畑がほとんど全滅に近い被害を受ける。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1953年の台風13号による被害"
+  }
+ ],
+ "retranslated": 2
 }

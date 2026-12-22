@@ -2,7 +2,7 @@
  "station_id": "Q283196",
  "name_ja": "東京駅",
  "town": "Q214051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,5 +114,87 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東京駅",
+  "kana": "とうきょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "皇居の正面に設定された東京駅",
+   "en": "Tokyo Station set opposite the Imperial Palace",
+   "quotes": [
+    "中央停車場は皇居の正面に設定され、東京駅と命名された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東京駅の周辺は、陸軍の練兵場跡地に駅舎が決められた地域である。皇居の正面と対峙し、国家の象徴的な位置付けであった。",
+   "en": "The area around Tokyo Station was a former army parade ground where the station building was decided. It faced the Imperial Palace and had a symbolic position for the nation.",
+   "quotes": [
+    "駅舎は繁華街のある東側（現在の八重洲側）ではなく、陸軍の練兵場跡地だった西側（現在の丸の内側）と決まった。",
+    "皇居の正面と対峙することになり、国家の象徴的な位置付けであった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東京駅は千代田区にあり、JR東日本・JR東海・東京メトロの駅である。JR東海の東海道新幹線やJR東日本の在来線と新幹線各路線などが発着するターミナル駅である。",
+   "en": "Tokyo Station is in Chiyoda and is a station of JR East, JR Central and Tokyo Metro. It is a terminal station where JR Central's Tōkaidō Shinkansen and JR East's conventional lines and Shinkansen lines and others arrive and depart.",
+   "quotes": [
+    "東京駅（とうきょうえき）は、東京都千代田区丸の内一丁目にある、東日本旅客鉄道（JR東日本）・東海旅客鉄道（JR東海）・東京地下鉄（東京メトロ）の駅。",
+    "JR東日本の在来線と新幹線各路線、JR東海の東海道新幹線、東京メトロの丸ノ内線が発着するターミナル駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東京駅",
+    112194538
+   ],
+   [
+    "千代田区",
+    111993296
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千代田区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA",
+    "revision": 111993296,
+    "revision_time": "2026-12-02T11:46:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 千代田区内で発生した主な事件・事故",
+     "歴史的建造物・名所・旧跡"
+    ],
+    "qid": "Q214051",
+    "chars": 915
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2012,
+     "quote": "復原工事自体は、2007年（平成19年）5月30日に起工 され、2012年（平成24年）10月1日に完成した。"
+    }
+   }
+  ]
+ }
 }

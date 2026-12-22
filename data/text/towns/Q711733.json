@@ -2,7 +2,7 @@
  "town_id": "Q711733",
  "name_ja": "秋葉区",
  "name_en": "Akiha Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "秋葉区",
    "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8C%BA",
-   "revision": 111854220,
-   "revision_time": "2026-11-21T20:01:28Z",
+   "revision": 112229527,
+   "revision_time": "2026-12-20T16:29:38Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A7%8B%E8%91%89%E5%8C%BA&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -43,33 +43,36 @@
  "timeline": [
   {
    "year": 2005,
-   "ja": "新津市と小須戸町が新潟市に編入される",
-   "en": "Niitsu City and Kosudo Town are incorporated into Niigata.",
+   "ja": "新潟市が新津市と小須戸町を編入する。",
+   "en": "Niigata City annexes another city and Kosudo Town.",
    "quote": "2005年（平成17年）3月21日 新津市と小須戸町を新潟市に編入。",
    "source": "S2"
   }
  ],
- "highlights": [
-  {
-   "ja": "2005年12月22日から23日にかけて新潟大停電が起きた。",
-   "en": "The Niigata blackout occurred from December 22 to 23, 2005.",
-   "quotes": [
-    "2005年（平成17年）12月22日 - 23日 新潟大停電。"
-   ],
-   "source": "S2"
-  }
- ],
+ "highlights": [],
  "dropped": [
   {
    "kind": "timeline",
    "reason": "town event that is not about the town's formation",
    "item": {
     "year": 2007,
-    "text": "新潟市の政令指定都市移行に伴い秋葉区が設置される",
+    "text": "新潟市の政令指定都市移行に伴い秋葉区が設置される。",
     "quote": "2007年（平成19年）4月1日 新潟市の政令指定都市移行に伴い秋葉区が設置される。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "2005年に新潟大停電が発生する。",
+    "quotes": [
+     "2005年（平成17年）12月22日 - 23日 新潟大停電。"
+    ],
     "source": "S2"
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "retranslated": 2
 }

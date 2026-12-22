@@ -2,7 +2,7 @@
  "station_id": "Q11636389",
  "name_ja": "越中島貨物駅",
  "town": "Q1490",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,7 +208,7 @@
   {
    "year": 2011,
    "ja": "東北地方太平洋沖地震により駅構内のレールが浮き上がり不通になる。",
-   "en": null,
+   "en": "The Great East Japan Earthquake lifts the rails inside the station grounds, and service is suspended.",
    "quote": "3月11日：東北地方太平洋沖地震により周辺が液状化。駅構内はレールが浮き上がり不通になり、復旧作業が行われる。",
    "source": "S1"
   },
@@ -229,5 +229,93 @@
    "item": "Following the Tōhoku Pacific Ocean Earthquake, rails within the station premises rise up and service is suspended."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越中島貨物駅",
+  "kana": "えっちゅうじまかもつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "戦後の復興と東京五輪大会",
+   "en": "Postwar Recovery and the Tokyo Olympics",
+   "quotes": [
+    "戦後の政府は首都たる東京の復興を最優先し、東京都戦災復興都市計画では放射状に延びる幹線道路34路線や環状線8路線および、都内の道路の整備が計画されたものの、結局は挫折したとされる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "越中島貨物駅の周辺は、かつて東京都港湾局専用線が豊洲・晴海方面へ伸びていた場所である。専用線は1989年に廃止され、一部の軌道跡や鉄橋が残っている。",
+   "en": "The area around Etchujima Freight Terminal is where the Tokyo Metropolitan Port Bureau's private line once extended toward two nearby districts. The private line was abolished in 1989, and some track beds and a steel bridge remain.",
+   "quotes": [
+    "かつては当駅より先、東京都港湾局所有の専用線（東京都港湾局専用線）が豊洲・晴海方面へ伸びていたが1989年に廃止された。一部軌道跡や鉄橋などが残っているが、近年では豊洲の一部地区の再開発などに伴い次第に消えつつある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "越中島貨物駅は東京都江東区にあり、JR東日本とJR貨物が使用する駅である。旅客設備はなく、旅客列車の発着もない。現在の敷地は全盛期の半分以下に縮小されている。",
+   "en": "Etchujima Freight Terminal is in Kōtō, Tokyo, and is used by JR East and JR Freight. It has no passenger facilities, and no passenger trains arrive or depart. Its current site has been reduced to less than half of its peak size.",
+   "quotes": [
+    "東京都江東区塩浜二丁目にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）総武本線（越中島支線）の駅である。",
+    "JR東日本の駅であるが旅客設備は無く、旅客列車の発着も無い。",
+    "取り扱い貨物の減少等により、現在の敷地面積は全盛期の半分以下にまで縮小されており、かつての貨物駅敷地はジェイアールバス関東の用地や住宅地、駐車場などに転用されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越中島貨物駅",
+    110812108
+   ],
+   [
+    "東京都",
+    112135908
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東京都",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E4%BA%AC%E9%83%BD",
+    "revision": 112135908,
+    "revision_time": "2026-12-13T10:26:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E4%BA%AC%E9%83%BD&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "概要 / 歴史",
+     "歴史 / 前史",
+     "歴史 / 都制施行",
+     "歴史 / 戦後の復興と東京五輪大会",
+     "歴史 / 高度経済成長",
+     "歴史 / 平成以降"
+    ],
+    "qid": "Q1490",
+    "chars": 3416
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "越中島貨物駅",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

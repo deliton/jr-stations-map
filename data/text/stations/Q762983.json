@@ -2,7 +2,7 @@
  "station_id": "Q762983",
  "name_ja": "放出駅",
  "town": "Q490526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -275,7 +275,7 @@
  ],
  "about": {
   "ja": "放出駅は、大阪府大阪市鶴見区にある、西日本旅客鉄道（JR西日本）の駅である。片町線（学研都市線）とおおさか東線の2路線が乗り入れ、両路線の接続駅となっている。",
-  "en": "Hanaten Station is a JR West station in Tsurumi Ward, Osaka, Osaka Prefecture. The Katamachi Line (Gakkentoshi Line) and the Osaka Higashi Line both run through it, making it a junction station between the two lines.",
+  "en": "Hanaten Station is in Tsurumi Ward, Osaka, Osaka Prefecture, and is operated by JR West. Two lines run through it, the former line (Gakkentoshi Line) and the Osaka Higashi Line, making it the connecting station for both lines.",
   "quotes": [
    "放出駅（はなてんえき）は、大阪府大阪市鶴見区放出東三丁目にある、西日本旅客鉄道（JR西日本）の駅である。",
    "当駅の所属線である片町線（学研都市線）とおおさか東線の2路線が乗り入れ、両路線の接続駅となっている。"
@@ -392,5 +392,89 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "放出駅",
+  "kana": "はなてんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧大和川の河川敷上に線路を建設",
+   "en": "Track built on former river bed",
+   "quotes": [
+    "旧大和川の河川敷上に線路を建設し、その中に当駅が設けられた"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "放出付近では鉄道建設の用地買収が順調にいかなかったため、線路が旧大和川の河川敷上に建設された。",
+   "en": "Land acquisition for the railway construction near Hanaten did not proceed smoothly, so the tracks were built on the former riverbed of an old river.",
+   "quotes": [
+    "放出付近での鉄道建設には「ゴヘラの火の粉で藁屋根や農作物が燃える」、「駅ができると若いものが大阪（市街）へ出て遊ぶようになる」等の理由で、用地買収が順調にいかなかったことから、旧大和川の河川敷上に線路を建設し、その中に当駅が設けられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "放出駅は大阪市鶴見区にある、西日本旅客鉄道（JR西日本）の駅である。片町線とおおさか東線の2路線が乗り入れ、両路線の接続駅となっている。",
+   "en": "Hanaten Station is in Tsurumi Ward, Osaka, and is operated by JR West. Two lines run through it, the former line and the Osaka Higashi Line, making it the connecting station for both lines.",
+   "quotes": [
+    "放出駅（はなてんえき）は、大阪府大阪市鶴見区放出東三丁目にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "当駅の所属線である片町線（学研都市線）とおおさか東線の2路線が乗り入れ、両路線の接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "八剣伝説",
+    "reading": null,
+    "term_en": "Legend of the Eight Swords",
+    "ja": "草薙の剣を盗み出した僧の船が難破し、盗賊が剣を放り投げたという古代の伝記である。",
+    "en": "An ancient legend in which a monk's ship was wrecked after he stole the Kusanagi sword, and bandits threw the sword away.",
+    "quotes": [
+     "一方、日本書紀にその名を残す草薙の剣を盗み出し、新羅の国に逃げようとしていた僧の船が難破してしまい、辿り付いた所で祟りを恐れた盗賊が草薙の剣を放り投げて逃げ出したという記述が古代の伝記（八剣伝説）があり、「ツルギ」が訛って「ツルミ」になったと言う説もある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "放出駅",
+    111220052
+   ],
+   [
+    "鶴見区 (大阪市)",
+    112229685
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鶴見区 (大阪市)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E8%A6%8B%E5%8C%BA_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+    "revision": 112229685,
+    "revision_time": "2026-12-20T16:50:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B6%B4%E8%A6%8B%E5%8C%BA+%28%E5%A4%A7%E9%98%AA%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q490526",
+    "chars": 822
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

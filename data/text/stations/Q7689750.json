@@ -2,7 +2,7 @@
  "station_id": "Q7689750",
  "name_ja": "田山駅",
  "town": "Q765884",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -232,5 +232,111 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田山駅",
+  "kana": "たやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開業と駅員派遣・無人化の歴史",
+   "en": "Opening, Staffing and Unstaffing History",
+   "quotes": [
+    "1929年（昭和4年）10月25日：鉄道省の駅として二戸郡田山村に開業。",
+    "1999年（平成11年）12月4日：荒屋新町駅の業務委託化により駅員派遣廃止、無人化。大更駅長管理下となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "田山駅は1929年に鉄道省の駅として二戸郡田山村に開業した。その後、貨物や荷物の取り扱いを廃止し、駅員無配置駅となった。",
+   "en": "Tayama Station opened in 1929 as a Ministry of Railways station in Tayama Village. It later abolished freight and parcel handling and became a station without staff.",
+   "quotes": [
+    "1929年（昭和4年）10月25日：鉄道省の駅として二戸郡田山村に開業。",
+    "1982年（昭和57年）11月15日：貨物の取り扱いを廃止。",
+    "1984年（昭和59年）2月1日：荷物の扱いを廃止。",
+    "1986年（昭和61年）11月1日：交換施設を撤去。駅員無配置駅となり、田山駅長を廃止し、荒屋新町駅長管理下となる（駅員は荒屋新町駅員派遣により継続）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "田山駅は岩手県八幡平市石名坂にあり、東日本旅客鉄道花輪線の駅である。2004年2月に簡素駅舎に改築され、2024年10月1日からえきねっとQチケのサービスを開始している。",
+   "en": "Tayama Station is located in Hachimantai, Iwate Prefecture, and is a station on the Hanawa Line operated by JR East. In February 2004, it was rebuilt with a simple station building, and since October 1, 2024, it has offered an electronic ticket service.",
+   "quotes": [
+    "田山駅（たやまえき）は、岩手県八幡平市石名坂（いしなざか）にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2004年（平成16年）2月：簡素駅舎に改築。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員無配置駅は、駅に駅員が配置されていない駅である。",
+    "en": "An unstaffed station is a station where no station staff are assigned.",
+    "quotes": [
+     "1986年（昭和61年）11月1日：交換施設を撤去。駅員無配置駅となり、田山駅長を廃止し、荒屋新町駅長管理下となる（駅員は荒屋新町駅員派遣により継続）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）2月：簡素駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田山駅",
+    111955243
+   ],
+   [
+    "八幡平市",
+    112191681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡平市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82",
+    "revision": 112191681,
+    "revision_time": "2026-12-17T20:16:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q765884",
+    "chars": 118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "いしなざか",
+     "en": "Ishinazaka"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Tayama Station is in Ishinazaka, Hachimantai, Iwate Prefecture, and is a station on JR East's Hanawa Line. It was rebuilt with a simple station building in February 2004, and since 1 October 2024 it has offered an online ticket service."
+   }
+  ]
+ },
+ "retranslated": 2
 }

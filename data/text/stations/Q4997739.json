@@ -2,7 +2,7 @@
  "station_id": "Q4997739",
  "name_ja": "文化の森駅",
  "town": "Q207309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -86,5 +86,91 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "文化の森総合公園の開園と同日に開業",
+   "en": "Opened on the Same Day as a Comprehensive Park",
+   "quotes": [
+    "11月3日 - 文化の森総合公園が開園。四国旅客鉄道牟岐線文化の森駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "文化の森駅は、徳島県徳島市にある四国旅客鉄道（JR四国）牟岐線の駅である。駅番号はM03である。",
+   "en": "Bunkanomori Station is a station on the Mugi Line operated by JR Shikoku in Tokushima, Tokushima Prefecture. Its station number is M03.",
+   "quotes": [
+    "文化の森駅 （ぶんかのもりえき）は、徳島県徳島市八万町二丈にある、四国旅客鉄道（JR四国）牟岐線の駅である。",
+    "駅番号はM03。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仮駅",
+    "reading": null,
+    "term_en": "temporary station",
+    "ja": "仮駅は、一時仮線上に設置された駅である。",
+    "en": "A temporary station is a station set up on a temporary track.",
+    "quotes": [
+     "駅の南側にかかる園瀬川橋梁の掛け替え工事の関係で、1998年（平成10年）11月27日から一時仮線上に設置された仮駅で営業していたが、2001年（平成13年）11月21日に元の位置に戻された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "文化の森駅",
+    110846864
+   ],
+   [
+    "徳島市",
+    112225528
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "徳島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%B8%82",
+    "revision": 112225528,
+    "revision_time": "2026-12-20T10:24:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%B3%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後（昭和戦後）",
+     "歴史 / 平成",
+     "歴史 / 令和以後"
+    ],
+    "qid": "Q207309",
+    "chars": 6042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1937年に八万村が徳島市に編入された地域である。",
+     "quotes": [
+      "1937年（昭和12年）",
+      "4月1日 - 名東郡加茂名町、八万村を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7701583",
  "name_ja": "寺尾駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,5 +231,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "寺尾駅",
+  "kana": "てらおえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越後鉄道の停留場として開業した駅",
+   "en": "Station opened as a stop on a former private railway",
+   "quotes": [
+    "1914年（大正3年）10月20日：越後鉄道の停留場として関屋 - 内野間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の西には、踏切の設置時に新潟遊園の前身である農園があった。",
+   "en": "West of the station, at the time the crossing was installed, there was a farm that was the predecessor of a local amusement park.",
+   "quotes": [
+    "踏切の設置時には新潟遊園（現在の寺尾中央公園）の前身である農園があったためで、往時の名残である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "寺尾駅は新潟市西区にある越後線の駅で、周辺は住宅地となっている。",
+   "en": "Terao Station is a station on the Echigo Line in Nishi Ward, Niigata, and the surrounding area is residential.",
+   "quotes": [
+    "寺尾駅（てらおえき）は、新潟県新潟市西区寺尾上二丁目にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "周辺は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "寺尾駅",
+    111964051
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "停車場",
+     "text": "停車場は、駅を指す語として使われている。",
+     "quotes": [
+      "1918年（大正7年）3月25日：停留場から停車場（駅）に昇格。一般駅？。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

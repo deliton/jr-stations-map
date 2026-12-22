@@ -2,7 +2,7 @@
  "station_id": "Q3698858",
  "name_ja": "越後滝谷駅",
  "town": "Q540312",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,14 +214,14 @@
   {
    "year": 2004,
    "ja": "新潟県中越地震により駅舎とホームが被災する。",
-   "en": null,
+   "en": "The station building and platforms are damaged in the Chuetsu Earthquake in Niigata Prefecture.",
    "quote": "10月23日：新潟県中越地震により駅舎とホームが被災する。",
    "source": "S1"
   },
   {
    "year": 2005,
    "ja": "中越地震に伴う被災により駅舎を新築する。",
-   "en": null,
+   "en": "The station building is rebuilt after damage from the Chuetsu Earthquake.",
    "quote": "月日不詳：中越地震に伴う被災により、駅舎を新築する。",
    "source": "S1"
   },
@@ -254,5 +254,93 @@
    "item": "Rebuilds the station building after damage from the Chūetsu Earthquake."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越後滝谷駅",
+  "kana": "えちごたきやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上越北線の開通と六日市駅の開業",
+   "en": "Opening of a Line and Muikaichi Station",
+   "quotes": [
+    "1920年（大正9年）11月1日：鉄道省の上越北線・宮内 - 東小千谷間開通の際に六日市駅（むいかいちえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は1920年に上越北線の宮内 - 東小千谷間開通の際に六日市駅として開業した。1925年に越後滝谷駅に改称された。",
+   "en": "The station opened as Muikaichi Station in 1920, when the Miyauchi to eastern Ojiya section of a line opened. In 1925 it was renamed Echigo-Takiya Station.",
+   "quotes": [
+    "1920年（大正9年）11月1日：鉄道省の上越北線・宮内 - 東小千谷間開通の際に六日市駅（むいかいちえき）として開業。",
+    "1925年（大正14年）10月1日：越後滝谷駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "越後滝谷駅は新潟県長岡市にあり、東日本旅客鉄道（JR東日本）上越線の駅である。",
+   "en": "Echigo-Takiya Station is in Nagaoka, Niigata Prefecture, and is a station on the Jōetsu Line of JR East.",
+   "quotes": [
+    "越後滝谷駅（えちごたきやえき）は、新潟県長岡市滝谷町にある、東日本旅客鉄道（JR東日本）上越線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "米百俵",
+    "reading": null,
+    "term_en": "one hundred bales of rice",
+    "ja": "米百俵は、長岡藩に支藩の三根山藩から送られた100俵の救援米である。",
+    "en": "The 100 bales of rice were relief rice sent to the Nagaoka domain from its branch domain.",
+    "quotes": [
+     "5月 長岡藩に支藩の三根山藩から100俵の救援米（米百俵）が送られる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越後滝谷駅",
+    111940862
+   ],
+   [
+    "長岡市",
+    112197567
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E5%B8%82",
+    "revision": 112197567,
+    "revision_time": "2026-12-18T07:48:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 縄文時代から安土桃山時代",
+     "歴史 / 明治時代",
+     "歴史 / 大正時代",
+     "歴史 / 昭和時代",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q540312",
+    "chars": 6083
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

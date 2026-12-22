@@ -2,7 +2,7 @@
  "station_id": "Q8009740",
  "name_ja": "久手駅",
  "town": "Q384796",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,5 +152,117 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久手駅",
+  "kana": "くてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陰本線の延伸時に開設された駅",
+   "en": "Station opened when the San'in Main Line was extended",
+   "quotes": [
+    "1915年（大正4年）7月11日：鉄道院山陰本線小田駅 - 石見大田駅（現・大田市駅）間延伸時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの久手町は、1954年1月1日に安濃郡などの村町が合併して発足した大田市の一部となった。",
+   "en": "Kute Town, around the station, became part of Ōda when Ōda was formed on January 1, 1954, by the merger of villages, towns and others.",
+   "quotes": [
+    "1954年（昭和29年）1月1日 - 安濃郡大田町・久手町・川合村・鳥井村・長久村・波根東村・邇摩郡久利村・静間村が合併して大田市が発足した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "久手駅は大田市にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+   "en": "Kute Station is in Ōda and is a station on the San'in Main Line, operated by JR West.",
+   "quotes": [
+    "久手駅（くてえき）は、島根県大田市久手町波根西にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": null,
+    "ja": "天領とは幕府直轄領のことである。",
+    "en": null,
+    "quotes": [
+     "江戸時代には幕府直轄領（天領）となり、石見銀山領が置かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2026,
+   "quote": "2026年（令和8年）10月19日：島根中央信用金庫 久手支店と併設した新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久手駅",
+    111445495
+   ],
+   [
+    "大田市",
+    112224778
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%B8%82",
+    "revision": 112224778,
+    "revision_time": "2026-12-20T09:25:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 神話の地",
+     "歴史 / 石見銀山",
+     "歴史 / 平成の大合併",
+     "歴史 / 年表",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q384796",
+    "chars": 1678
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Tenryō"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Tenryō refers to land directly controlled by the shogunate."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station, Kute town, became part of Ōda City on January 1, 1954, when several villages and towns merged to form the city."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kute Station is in Ōda City and is a station on the San'in Main Line operated by JR West."
+   }
+  ]
+ },
+ "retranslated": 2
 }

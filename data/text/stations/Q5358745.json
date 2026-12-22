@@ -2,7 +2,7 @@
  "station_id": "Q5358745",
  "name_ja": "みの駅",
  "town": "Q873578",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,74 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "本門寺境内の仮駅から始まった駅の歴史",
+   "en": "Station began as a temporary stop in temple grounds",
+   "quotes": [
+    "本門寺境内で開かれる大坊市の期間中、列車が臨時停車する仮駅が誕生。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "みの駅は、香川県三豊市三野町にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はY15である。",
+   "en": "Mino Station is a station on the Yosan Line of JR Shikoku in Mino Town, Mitoyo, Kagawa Prefecture. Its station number is Y15.",
+   "quotes": [
+    "みの駅（みのえき）は、香川県三豊市三野町下高瀬にある四国旅客鉄道（JR四国）予讃線の駅。駅番号はY15。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "みの駅",
+    111076858
+   ],
+   [
+    "三豊市",
+    111668071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三豊市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%B1%8A%E5%B8%82",
+    "revision": 111668071,
+    "revision_time": "2026-11-06T17:30:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E8%B1%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代自治体としての沿革"
+    ],
+    "qid": "Q873578",
+    "chars": 1759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは開業時には下高瀬村であり、近くの本門寺が大坊さんと呼ばれていた。1950年11月には本門寺境内で開かれる大坊市の期間中、列車が臨時停車する仮駅が誕生しており、本門寺が人の集まる場所であったことがうかがえる。",
+     "quotes": [
+      "本門寺境内で開かれる大坊市の期間中、列車が臨時停車する仮駅が誕生。",
+      "開業時の駅名「高瀬大坊（たかせだいぼう）」は開業時は下高瀬村であり、近くの本門寺が大坊さんと呼ばれていたことに由来する。"
+     ]
+    }
+   }
+  ]
+ }
 }

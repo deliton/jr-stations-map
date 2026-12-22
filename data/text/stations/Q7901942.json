@@ -2,7 +2,7 @@
  "station_id": "Q7901942",
  "name_ja": "牛浜駅",
  "town": "Q317813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -245,7 +245,7 @@
  ],
  "about": {
   "ja": "牛浜駅は、東京都福生市にある、東日本旅客鉄道（JR東日本）青梅線の駅である。駅周辺には米軍横田基地があり、関連の民間施設が並んでいる。",
-  "en": "Ushihama Station is a station on the Ōme Line of JR East in Fussa, Tokyo. Around the station is the Yokota US military base, and related private facilities line up nearby.",
+  "en": "Ushihama Station is a station on the Ōme Line operated by JR East, located in Fussa, Tokyo. Around the station is a US military base, and related private facilities line the area.",
   "quotes": [
    "牛浜駅（うしはまえき）は、東京都福生市牛浜にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
    "駅周辺は普通の住宅街だが、東側約600 mの国道16号線沿いに米軍横田基地があることから、この付近にはかつての米軍人向けの米国風貸家「米軍ハウス」やミリタリーショップ、アメリカンフードといった関連の民間施設が並んでいる。"
@@ -352,5 +352,81 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "牛浜駅",
+  "kana": "うしはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍関係施設が相次いで開設された地",
+   "en": "A place where military facilities were opened one after another",
+   "quotes": [
+    "周囲に軍関係施設が相次いで開設されたことから、軍の下命により停留場を新設することになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "牛浜駅の周りは、1940年に陸軍多摩飛行場が作られ、軍関係施設が相次いで開設された場所である。",
+   "en": "Around Ushihama Station, an army airfield was built in 1940, and military-related facilities were opened one after another in the area.",
+   "quotes": [
+    "1940年、立川飛行場の付属飛行場として陸軍多摩飛行場（現在の横田基地）が作られ、周囲に軍関係施設が相次いで開設されたことから、軍の下命により停留場を新設することになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "牛浜駅は東日本旅客鉄道青梅線の駅である。駅の東側約600 mの国道16号線沿いには米軍横田基地があり、この付近には関連の民間施設が並んでいる。",
+   "en": "Ushihama Station is a station on the JR East Ōme Line. About 600 m east of the station, along National Route 16, is a US military base, and related private facilities line the area nearby.",
+   "quotes": [
+    "牛浜駅（うしはまえき）は、東京都福生市牛浜にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+    "駅周辺は普通の住宅街だが、東側約600 mの国道16号線沿いに米軍横田基地があることから、この付近にはかつての米軍人向けの米国風貸家「米軍ハウス」やミリタリーショップ、アメリカンフードといった関連の民間施設が並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2012,
+   "quote": "10月21日：新駅舎の供用開始（駅舎内エスカレーターおよび自由通路西側エスカレータを除く）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "牛浜駅",
+    111898516
+   ],
+   [
+    "福生市",
+    111760851
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福生市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%9F%E5%B8%82",
+    "revision": 111760851,
+    "revision_time": "2026-11-14T02:59:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E7%94%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表（明治以降）"
+    ],
+    "qid": "Q317813",
+    "chars": 3014
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

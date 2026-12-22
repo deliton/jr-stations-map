@@ -2,7 +2,7 @@
  "station_id": "Q4388383",
  "name_ja": "松丸駅",
  "town": "Q1350180",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,129 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松丸駅",
+  "kana": "まつまるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松丸駅の周辺は松野町の中心部である。旧街道沿いには店舗の建ち並ぶ松丸商店街が広がり、役場や農協などの施設も集積している。",
+   "en": "The area around Matsumaru Station is the center of Matsuno. Along an old highway stretches a shopping street lined with shops, and the town hall, agricultural cooperative and other facilities are also concentrated here.",
+   "quotes": [
+    "松野町の中心部。駅周辺は旧街道沿いに店舗の建ち並ぶ松丸商店街となっており、役場、農協、伊予銀行松丸支店等の施設も集積している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松丸駅は愛媛県北宇和郡松野町にあり、予土線の駅である。駅舎内には松野町ふれあい交流館（森の国ぽっぽ温泉）がある。",
+   "en": "Matsumaru Station is in Matsuno, Ehime Prefecture, and is a station on the Yodo Line. Inside the station building is a town exchange center with a hot spring bath.",
+   "quotes": [
+    "松丸駅（まつまるえき）は、愛媛県北宇和郡松野町松丸にある、四国旅客鉄道（JR四国）予土線の駅である。",
+    "2002年（平成14年）10月20日：松野町により駅舎改築が行われ、駅舎内に松野町ふれあい交流館（森の国ぽっぽ温泉）が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宇和島鉄道",
+    "reading": null,
+    "term_en": "Uwajima Railway",
+    "ja": "宇和島鉄道は、1923年に松丸駅を開業させた鉄道会社である。",
+    "en": "The Uwajima Railway was the railway company that opened Matsumaru Station in 1923.",
+    "quotes": [
+     "1923年（大正12年）12月12日：宇和島鉄道の駅として開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "森の国ホテル",
+    "reading": null,
+    "term_en": "",
+    "ja": "森の国ホテルは、1991年4月にオープンした施設である。",
+    "en": "This facility opened in April 1991.",
+    "quotes": [
+     "1991年4月 - 森の国ホテルがオープン。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）10月20日：松野町により駅舎改築が行われ、駅舎内に松野町ふれあい交流館（森の国ぽっぽ温泉）が開業。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松丸駅",
+    110694415
+   ],
+   [
+    "松野町",
+    112225918
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松野町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%87%8E%E7%94%BA",
+    "revision": 112225918,
+    "revision_time": "2026-12-20T10:52:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1350180",
+    "chars": 333
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧街道沿いの商店街と松野町の中心部",
+     "quotes": [
+      "駅周辺は旧街道沿いに店舗の建ち並ぶ松丸商店街となっており、役場、農協、伊予銀行松丸支店等の施設も集積している。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "予土線",
+     "text": "予土線は、四国旅客鉄道（JR四国）が運営する鉄道路線である。",
+     "quotes": [
+      "松丸駅（まつまるえき）は、愛媛県北宇和郡松野町松丸にある、四国旅客鉄道（JR四国）予土線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鬼北地域",
+     "text": "鬼北地域は、吉野生村が大合併を志向していた地域である。",
+     "quotes": [
+      "当初、高知県境に接し、一番奥地である吉野生村は鬼北（きほく）地域全域の大合併を、街道町であり歴史もある松丸町は二町村の小合併をそれぞれ志向していた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

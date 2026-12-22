@@ -2,7 +2,7 @@
  "station_id": "Q2888525",
  "name_ja": "椿駅",
  "town": "Q1202728",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,7 +231,97 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Tsubaki Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Shirahama, Wakayama Prefecture. It is the gateway to a hot spring resort, but it is quite far from the center of the resort and sits in a quiet location."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tsubaki Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Shirahama, Wakayama Prefecture. It is the gateway to a nearby hot spring area, but it is quite far from the center of that hot spring town and sits in a quiet location."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "椿駅",
+  "kana": "つばきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "和歌山県白浜町にある西日本旅客鉄道紀勢本線の駅で、2003年11月1日から完全な無人駅となっている。2021年3月13日からはICカード「ICOCA」が利用可能となっている。",
+   "en": "Located in Shirahama, Wakayama Prefecture, on the Kisei Main Line operated by JR West, this station has been a fully unmanned station since November 1, 2003. Since March 13, 2021, the IC card ICOCA has been usable here.",
+   "quotes": [
+    "和歌山県西牟婁郡白浜町椿にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2003年（平成15年）11月1日：簡易委託解除、完全な無人駅となる。",
+    "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "椿駅",
+    111331099
+   ],
+   [
+    "白浜町",
+    112204295
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白浜町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B5%9C%E7%94%BA",
+    "revision": 112204295,
+    "revision_time": "2026-12-18T17:47:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E6%B5%9C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1202728",
+    "chars": 442
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "椿温泉の玄関口にある駅の歴史",
+     "quotes": [
+      "椿温泉の玄関口ではあるが、その温泉街の中心部とはかなり離れており、ひっそりとした場所に位置する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは椿温泉の玄関口にあたるが、温泉街の中心部からはかなり離れた内陸の山中である。1935年3月の開業時は紀伊椿駅として設けられた。",
+     "quotes": [
+      "椿温泉の玄関口ではあるが、その温泉街の中心部とはかなり離れており、ひっそりとした場所に位置する。",
+      "この駅は1935年（昭和10年）3月、国鉄紀勢西線の紀伊富田駅から当駅までの開通とともに、紀伊椿駅（きいつばきえき）として開業した。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

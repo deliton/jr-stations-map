@@ -2,7 +2,7 @@
  "station_id": "Q855755",
  "name_ja": "四条畷駅",
  "town": "Q386668",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -355,5 +355,107 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "四条畷駅",
+  "kana": "しじょうなわてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "浪速鉄道の終点として開業",
+   "en": "Opened as the terminus of a private railway",
+   "quotes": [
+    "浪速鉄道の終点として開業し、関西鉄道が買収した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "この地域は近世に農業生産が伸びて、大坂と奈良をつなぐ中継地として農産物の集散地となり、大きな賑わいを見せた場所である。",
+   "en": "In the early modern period, agricultural output grew in this area, and as a relay point between Ōsaka and Nara it became a hub for collecting and distributing farm produce, where it saw great bustle.",
+   "quotes": [
+    "また農業生産の伸びは地域を発展させ、大坂―奈良の中継地として農産物の集散地として貸客舟運の拠点（角堂浜、住吉神社）として大きな賑わいを見せた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "四条畷駅は大阪府大東市にあり、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。片町線の全列車が停車する主要駅の一つである。",
+   "en": "Shijōnawate Station is in Daitō, Osaka Prefecture, and is a station on the Gakkentoshi Line operated by JR West. It is one of the major stations where all trains on the former line stop.",
+   "quotes": [
+    "四条畷駅（しじょうなわてえき）は、大阪府大東市学園町にある、西日本旅客鉄道（JR西日本）片町線（学研都市線）の駅である。",
+    "片町線の全列車が停車する主要駅の一つである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "四条畷駅",
+    110729289
+   ],
+   [
+    "大東市",
+    112203765
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大東市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%B1%E5%B8%82",
+    "revision": 112203765,
+    "revision_time": "2026-12-18T16:41:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9D%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / ご当地キャラクター"
+    ],
+    "qid": "Q386668",
+    "chars": 2064
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICOCA",
+     "text": "ICOCAはICカードの名称である。",
+     "quotes": [
+      "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "カネボウ",
+     "text": "鐘淵紡績が後に名乗った社名である。",
+     "quotes": [
+      "1899年（明治32年）に同工場は鐘淵紡績（後のカネボウ）へ譲渡され、"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Shijōnawate Station is in Daitō City, Osaka Prefecture, and is a station on the Gakkentoshi Line of JR West. The Gakkentoshi Line, which was formerly known by another name, has all of its trains stop here, making it one of the line's main stations."
+   }
+  ]
+ },
+ "retranslated": 2
 }

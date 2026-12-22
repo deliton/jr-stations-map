@@ -233,7 +233,7 @@
   {
    "year": 2018,
    "ja": "加美駅のみどりの窓口の営業を終了する",
-   "en": null,
+   "en": "The ticket window at Kami Station closes.",
    "quote": "11月30日：みどりの窓口の営業を終了。",
    "source": "S1"
   },
@@ -269,5 +269,111 @@
    "item": "The Midori no Madoguchi ticket office at Kami Station closes."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "加美駅",
+  "kana": "かみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "加美駅は大阪府大阪市平野区にあるJR西日本関西本線の駅である。大和路線の愛称区間に含まれ、駅周辺には中小企業の工場が多い。",
+   "en": "Kami Station is a station on the JR West Kansai Main Line in Hirano Ward, Osaka, Osaka Prefecture. It is included in the nickname section of the Yamatoji Line, and there are many small and medium-sized enterprise factories around the station.",
+   "quotes": [
+    "加美駅（かみえき）は、大阪府大阪市平野区加美鞍作（かみくらつくり）一丁目にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+    "「大和路線」の愛称区間に含まれている。",
+    "駅周辺には中小企業の工場が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加美駅",
+    109880858
+   ],
+   [
+    "大阪市",
+    112203701
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82",
+    "revision": 112203701,
+    "revision_time": "2026-12-18T16:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "人口 / 人口推移の歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代"
+    ],
+    "qid": "Q35765",
+    "chars": 6077
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平野郷と大阪城下の歴史",
+     "quotes": [
+      "現在の平野区には、環濠を有する自治都市の平野（平野郷・摂津平野）があり、融通念仏宗総本山だった大念仏寺の門前町を中心として、商業都市が形成されていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、平野郷町の門前町と大坂城下の経済圏に関わる地域である。明治以降は工業都市として発展し、1925年の大阪市の第2次市域拡張で大阪市の一部となる。",
+     "quotes": [
+      "現在の平野区には、環濠を有する自治都市の平野（平野郷・摂津平野）があり、融通念仏宗総本山だった大念仏寺の門前町を中心として、商業都市が形成されていた。",
+      "大阪市と同様、平野郷町も工業都市として近代化を推し進め、繊維産業が隆盛したが、関東大震災後には、平野郷町含む東成郡・西成郡全域の一括編入が行われて大阪市の一部となり、相対的に地位が低下する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎とは、線路の上に設けられた駅舎のことである。",
+     "quotes": [
+      "1969年（昭和44年）3月6日：橋上駅舎化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "みどりの窓口とは、JRの出札業務を行う窓口のことである。",
+     "quotes": [
+      "11月30日：みどりの窓口の営業を終了。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -1,0 +1,135 @@
+{
+ "town_id": "Q1141068",
+ "name_ja": "中区 (横浜市)",
+ "name_en": "Naka Ward",
+ "generated_on": "2026-12-22",
+ "status": "ai",
+ "model": "claude-haiku-5-5",
+ "prompt_version": 8,
+ "notice": {
+  "ja": "この文章はウィキペディア日本語版の記事をもとに、要約・再構成したものです（CC BY-SA 4.0）。",
+  "en": "Summarized and rewritten from Japanese Wikipedia articles, translated from Japanese (CC BY-SA 4.0)."
+ },
+ "sources": [
+  {
+   "id": "S2",
+   "site": "ja.wikipedia.org",
+   "title": "中区 (横浜市)",
+   "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BA_%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29",
+   "revision": 112229425,
+   "revision_time": "2026-12-20T16:14:02Z",
+   "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%8C%BA+%28%E6%A8%AA%E6%B5%9C%E5%B8%82%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+   "sections": [
+    "歴史",
+    "歴史 / 沿革"
+   ],
+   "qid": "Q1141068",
+   "chars": 1082
+  }
+ ],
+ "rule_timeline": [
+  {
+   "year": 1936,
+   "month": 10,
+   "day": 1,
+   "era": null,
+   "era_ok": null,
+   "text": "鎌倉郡永野村を編入(後に南区として分区、現在の港南区西部)。",
+   "quote": "1936年10月1日 - 鎌倉郡永野村を編入（後に南区として分区、現在の港南区西部）。",
+   "source": "S2"
+  },
+  {
+   "year": 1943,
+   "month": 12,
+   "day": 1,
+   "era": null,
+   "era_ok": null,
+   "text": "南区を分区(寿・大岡両警察署管内)。神奈川区より戸部警察署管内の各町を編入。西久保町を保土ケ谷区へ編入。",
+   "quote": "1943年12月1日 - 南区を分区（寿・大岡両警察署管内）。神奈川区より戸部警察署管内の各町を編入。西久保町を保土ケ谷区へ編入。",
+   "source": "S2"
+  }
+ ],
+ "timeline": [
+  {
+   "year": 1936,
+   "ja": "鎌倉郡永野村が中区に編入となる。",
+   "en": null,
+   "quote": "1936年10月1日 - 鎌倉郡永野村を編入（後に南区として分区、現在の港南区西部）。",
+   "source": "S2"
+  }
+ ],
+ "highlights": [
+  {
+   "ja": "1859年に横浜港が開港し、関内地区が居留地として外国人で栄えた。",
+   "en": "In 1859, Yokohama Port opens, and the foreign settlement in the nearby district thrives with foreign residents.",
+   "quotes": [
+    "1859年、横浜港が開港する。",
+    "関内地区（旧：横浜村）を居留地として外国人で栄え、横浜市の市名のもととなった地域である。"
+   ],
+   "source": "S2",
+   "title_ja": "横浜港の開港と関内の居留地",
+   "title_en": "The opening of Yokohama Port and the foreign settlement in the nearby district"
+  },
+  {
+   "ja": "戦前は絹の貿易で栄え、多くの外国商社が軒を連ねていた。",
+   "en": "Before the war, it thrived on the silk trade, and many foreign trading companies lined its streets.",
+   "quotes": [
+    "戦前は絹の貿易で栄え、バルモン商会やシーベル・ブレンワルト商会など、多くの外国商社が軒を連ねていた。"
+   ],
+   "source": "S2",
+   "title_ja": "戦前の絹貿易と外国商社",
+   "title_en": "Prewar silk trade and foreign trading firms"
+  },
+  {
+   "ja": "第二次世界大戦後は区内の大半がアメリカ軍に接収され、復興に大きな支障を来した。",
+   "en": "After World War II, most of the ward was requisitioned by the US military, causing major obstacles to recovery.",
+   "quotes": [
+    "第二次世界大戦後は区内の大半がアメリカ軍に接収され、復興に大きな支障を来した。"
+   ],
+   "source": "S2",
+   "title_ja": "戦後のアメリカ軍接収と復興",
+   "title_en": "Postwar US military requisition and reconstruction"
+  },
+  {
+   "ja": "1945年5月29日に横浜大空襲があり、死傷者・行方不明者合わせて1万4157人が出た。",
+   "en": "On 29 May 1945, the Great Yokohama Air Raid took place, leaving a total of 14,157 people killed, injured or missing.",
+   "quotes": [
+    "1945年5月29日 - 横浜大空襲。死傷者・行方不明者合わせて1万4157人。"
+   ],
+   "source": "S2",
+   "title_ja": "1945年の横浜大空襲",
+   "title_en": "Great Yokohama air raid of 1945"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "timeline",
+   "reason": "town event that is not about the town's formation",
+   "item": {
+    "year": 1927,
+    "text": "横浜市の区制施行に伴い中区が誕生する。",
+    "quote": "1927年10月1日 - 横浜市の区制施行に伴い誕生。",
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "中",
+    "en": "Naka"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A village in Kamakura is absorbed into Naka Ward."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
+}

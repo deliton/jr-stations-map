@@ -2,7 +2,7 @@
  "station_id": "Q5097352",
  "name_ja": "近川駅",
  "town": "Q641992",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,5 +124,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "近川駅",
+  "kana": "ちかがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "むつ市では、大湊村が北前船の風待港として賑わった。田名部は藩政時代に南部藩の代官所が置かれ、下北地方の要の町として開けた。",
+   "en": "In Mutsu, Ōminato Village flourished as a port where trading ships of the Sea of Japan route waited for the wind. In the feudal domain era, Tanabu hosted a Minabe Domain magistrate's office and developed as a key town of the Shimokita region.",
+   "quotes": [
+    "大湊村は芦崎の良港を有して、北前船の風待港として賑わった。",
+    "田名部は藩政時代には南部藩（盛岡藩）の代官所が置かれていた。",
+    "当時より下北地方の要の町として開け、田名部川の水運で栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "近川駅は青森県むつ市にあり、東日本旅客鉄道（JR東日本）大湊線の駅である。近隣の浜奥内海水浴適地は、2024年度以降は海水浴場としては開設中止となっている。",
+   "en": "Chikagawa Station is in Mutsu, Aomori Prefecture, and is a station on the Ōminato Line of JR East. The nearby swimming spot has been closed as a swimming beach since fiscal 2024.",
+   "quotes": [
+    "近川駅（ちかがわえき）は、青森県むつ市大字奥内（おくない）字近川にある、東日本旅客鉄道（JR東日本）大湊線の駅。",
+    "なお、近隣に浜奥内海水浴適地があったが、利用者が減少し監視員の確保も困難になったことから、2024年度（令和6年度）以降は海水浴場としては開設中止（閉鎖）となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "斗南藩",
+    "reading": "となみはん",
+    "term_en": null,
+    "ja": "斗南藩は、会津藩が領地没収の引き換えに再興が許された藩である。",
+    "en": null,
+    "quotes": [
+     "1870年、戊辰戦争で賊軍とされた会津藩が領地没収の引き換えに斗南藩（となみはん）三万石として再興が許される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近川駅",
+    111868682
+   ],
+   [
+    "むつ市",
+    112191544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "むつ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%80%E3%81%A4%E5%B8%82",
+    "revision": 112191544,
+    "revision_time": "2026-12-17T19:59:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%82%80%E3%81%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q641992",
+    "chars": 1452
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北前船の風待港と下北の要の町",
+     "quotes": [
+      "大湊村は芦崎の良港を有して、北前船の風待港として賑わった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "斗南藩",
+     "en": "Tonami Domain"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Tonami Domain"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Tonami Domain was a domain whose revival was permitted in exchange for the surrender of territory held by another domain."
+   }
+  ]
+ }
 }

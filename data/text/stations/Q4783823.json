@@ -2,7 +2,7 @@
  "station_id": "Q4783823",
  "name_ja": "荒川沖駅",
  "town": "Q653446",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -294,5 +294,117 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "荒川沖駅",
+  "kana": "あらかわおきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧水戸街道荒川沖宿の市街地",
+   "en": null,
+   "quotes": [
+    "西側は旧水戸街道荒川沖宿の市街地に隣接する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の西側は旧水戸街道荒川沖宿の市街地に接している。戦前には東口近辺に荒川沖競馬場があり、賑わっていた。",
+   "en": "The west side of the station borders the urban area of the former Arakawaoki post town on the old Mito Road. Before the war, a racecourse near the east exit was busy.",
+   "quotes": [
+    "西側は旧水戸街道荒川沖宿の市街地に隣接する。",
+    "戦前には東口近辺に荒川沖競馬場があり、賑わっていたが、1938年に軍馬資源保護法が施行されたことで廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "荒川沖駅は茨城県土浦市にある東日本旅客鉄道・日本貨物鉄道常磐線の駅である。土浦市の南部に位置し、同市荒川沖地区の中心市街地と陸上自衛隊霞ヶ浦駐屯地の最寄駅である。",
+   "en": "Arakawaoki Station is a station in Tsuchiura, Ibaraki Prefecture, on the Jōban Line, operated by JR East and JR Freight. It is located in the south of Tsuchiura and is the nearest station to the central urban area of the Arakawaoki district and a Ground Self-Defense Force garrison.",
+   "quotes": [
+    "荒川沖駅（あらかわおきえき）は、茨城県土浦市荒川沖東2丁目にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）常磐線の駅である。",
+    "当駅は土浦市の南部に位置し、同市荒川沖地区の中心市街地、隣町の阿見町中心市街地と陸上自衛隊霞ヶ浦駐屯地の最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "予科練",
+    "reading": null,
+    "term_en": "Navy Pilot Preparatory Training Corps",
+    "ja": "予科練は、海軍飛行予科練習生の通称である。",
+    "en": "The Navy Pilot Preparatory Training Corps is the common name for navy aviation preparatory trainees.",
+    "quotes": [
+     "海軍航空兵（海軍飛行予科練習生、通称「予科練」）の教育機関「土浦海軍航空隊」（1940年（昭和15年）開設）が置かれたことで知られる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "荒川",
+    "reading": null,
+    "term_en": "Arakawa",
+    "ja": "荒川は、近くを流れる乙戸川のことである。",
+    "en": "Arakawa is the name for a nearby river.",
+    "quotes": [
+     "荒川とはかつてしばしば氾濫していた近くを流れる乙戸川のことである。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1978,
+   "quote": "2月15日：橋上駅舎落成。水戸鉄道管理局内で初の橋上駅となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "荒川沖駅",
+    111165899
+   ],
+   [
+    "土浦市",
+    112044018
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "土浦市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%B5%A6%E5%B8%82",
+    "revision": 112044018,
+    "revision_time": "2026-12-06T07:33:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9C%9F%E6%B5%A6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 土浦の由来",
+     "歴史 / 行政区域変遷",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q653446",
+    "chars": 2909
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Urban Area of the Former Mito Road Post Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

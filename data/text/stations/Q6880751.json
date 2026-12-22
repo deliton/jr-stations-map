@@ -2,7 +2,7 @@
  "station_id": "Q6880751",
  "name_ja": "御嶽駅",
  "town": "Q237683",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,7 +223,7 @@
   {
    "year": 1999,
    "ja": "関東の駅百選に選定される",
-   "en": null,
+   "en": "Is selected as one of the 100 Stations of the Kanto Region",
    "quote": "1999年（平成11年）：関東の駅百選に選定される。",
    "source": "S1"
   },
@@ -310,5 +310,99 @@
    "item": "Is selected as one of the 100 Stations of the Kantō Region."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "御嶽駅",
+  "kana": "みたけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "御嶽駅周辺の歴史と青梅電気鉄道の開業",
+   "en": "Mitake Station Area History and the Opening of Its Former Electric Railway",
+   "quotes": [
+    "1929年（昭和4年）9月1日：青梅電気鉄道 二俣尾駅 - 当駅間開通と同時に終着駅として開業。旅客・荷物および貨物の取扱を開始（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "御嶽駅は1929年に青梅電気鉄道の終着駅として開業した。1944年に国有化されて青梅線の駅となり、途中駅になった。",
+   "en": "Mitake Station opened in 1929 as the terminus of a former electric railway. In 1944 it was nationalized and became a station on the Ōme Line, and it became an intermediate station.",
+   "quotes": [
+    "1929年（昭和4年）9月1日：青梅電気鉄道 二俣尾駅 - 当駅間開通と同時に終着駅として開業。旅客・荷物および貨物の取扱を開始（一般駅）。",
+    "1944年（昭和19年）\n4月1日：青梅電気鉄道の戦時買収私鉄指定による国有化により、運輸通信省青梅線の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "ハイキング",
+    "reading": null,
+    "term_en": "hiking",
+    "ja": "武蔵御嶽神社や御岳山、高水三山などへのハイキングの入口である駅として、ハイキングが行われる地域である。",
+    "en": "A station at the entrance to hiking routes to a well-known shrine, a nearby mountain and the Takamizu Three Peaks, an area where hiking takes place.",
+    "quotes": [
+     "武蔵御嶽神社や御岳山、高水三山などへのハイキングの入口である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "御嶽駅",
+    111898603
+   ],
+   [
+    "青梅市",
+    112223635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青梅市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E5%B8%82",
+    "revision": 112223635,
+    "revision_time": "2026-12-20T07:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A2%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名由来"
+    ],
+    "qid": "Q237683",
+    "chars": 188
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "御嶽駅は東京都青梅市御岳本町にあり、JR東日本青梅線の駅である。駅舎は2019年にリニューアルされ、ホームは山の斜面に位置する。",
+     "quotes": [
+      "御嶽駅（みたけえき）は、東京都青梅市御岳本町にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+      "2019年（平成31年）2月15日：駅舎がリニューアルされる。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2019,
+     "quote": "2019年（平成31年）2月15日：駅舎がリニューアルされる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

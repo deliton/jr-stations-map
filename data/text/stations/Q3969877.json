@@ -2,7 +2,7 @@
  "station_id": "Q3969877",
  "name_ja": "久代駅",
  "town": "Q432055",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,98 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久代駅",
+  "kana": "くしろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "浜田藩の城下町から山陰を代表する軍都へ",
+   "en": "From a castle town of the Hamada Domain to a leading military city of the northern Chugoku region",
+   "quotes": [
+    "浜田藩の城下町が現在の浜田市街となっている。",
+    "当地は山陰を代表する軍都となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある浜田市は、江戸時代に浜田藩などが統治し、1898年に山陰を代表する軍都となった地域である。",
+   "en": "The city of Hamada, where the station is located, was ruled during the Edo period by a feudal domain and others, and in 1898 it became a leading military city of San'in.",
+   "quotes": [
+    "江戸時代は山間部の一部を津和野藩が、他地域を浜田藩が統治していた。",
+    "1898年（明治31年）7月24日には歩兵第21連隊の衛戍地が置かれ、当地は山陰を代表する軍都となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "久代駅は島根県浜田市にある、JR西日本山陰本線の駅である。",
+   "en": "Kushiro Station is a station on the San'in Main Line operated by JR West, located in Hamada, Shimane Prefecture.",
+   "quotes": [
+    "久代駅（くしろえき）は、島根県浜田市久代町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は西日本旅客鉄道の略称である。",
+    "en": "JR West is short for West Japan Railway Company.",
+    "quotes": [
+     "西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久代駅",
+    110969523
+   ],
+   [
+    "浜田市",
+    112224763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E5%B8%82",
+    "revision": 112224763,
+    "revision_time": "2026-12-20T09:24:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 郵便番号"
+    ],
+    "qid": "Q432055",
+    "chars": 2071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Castle Town to San'in's Leading Military City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

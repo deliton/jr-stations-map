@@ -2,7 +2,7 @@
  "station_id": "Q278876",
  "name_ja": "須佐駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -247,5 +247,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "須佐駅",
+  "kana": "すさえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "須佐駅の周りは、古代に鉱山があり古くから鉱業によって栄えたと見られる地域である。須佐は大内氏家臣の吉見氏の領地であり、津和野城の出丸が築かれていた。",
+   "en": "The area around Susa Station is believed to have had mines in ancient times and to have prospered from mining since long ago. Susa was the territory of the Yoshimi clan, retainers of the Ōuchi clan, and a sally fort (demaru) of Tsuwano Castle had been built there.",
+   "quotes": [
+    "古代神社があることからすればその一帯には鉱山があり、古くから鉱業によって栄えたと見られる。",
+    "古くは大内氏家臣であった吉見氏の領地であり、津和野城の出丸が築かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "須佐駅は山口県萩市にある西日本旅客鉄道（JR西日本）山陰本線の駅である。2004年4月に新駅舎「ふれあいステーション須佐」が落成しており、2021年4月18日からTWILIGHT EXPRESS 瑞風山陰コース（下り）が停車を開始した。",
+   "en": "Susa Station is a station on the San'in Main Line in Hagi, Yamaguchi Prefecture, operated by JR West. In April 2004, a new station building had been completed, and on April 18, 2021, the TWILIGHT EXPRESS San'in course (downbound) began stopping here.",
+   "quotes": [
+    "須佐駅（すさえき）は、山口県萩市大字須佐字水海にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2004年（平成16年）4月：新駅舎「ふれあいステーション須佐」落成。",
+    "2021年（令和3年）4月18日：この日からTWILIGHT EXPRESS 瑞風山陰コース（下り）が停車開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "貨物取扱廃止",
+    "reading": null,
+    "term_en": "Discontinuation of freight handling",
+    "ja": "貨物取扱廃止は、須佐駅で1978年3月1日に行われた貨物の取り扱いをやめることである。",
+    "en": "Discontinuation of freight handling was the end of freight handling at Susa Station, carried out on March 1, 1978.",
+    "quotes": [
+     "1978年（昭和53年）3月1日：貨物取扱廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）4月：新駅舎「ふれあいステーション須佐」落成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須佐駅",
+    110970104
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "萩城下町と鉱業の歴史",
+     "quotes": [
+      "7世紀には宇佐神宮の勧請により松崎八幡宮（650年、大化6年、須佐）が建立された。",
+      "古代神社があることからすればその一帯には鉱山があり、古くから鉱業によって栄えたと見られる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

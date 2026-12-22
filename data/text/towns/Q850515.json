@@ -2,7 +2,7 @@
  "town_id": "Q850515",
  "name_ja": "湖西市",
  "name_en": "Kosai",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,7 +91,9 @@
    "quotes": [
     "1962年（昭和37年）2月25日 - 東海道本線鷲津駅構内で貨物列車が脱線。タンク車から濃硫酸が流出して浜名湖へ流入、養殖ノリ約40万枚が全滅。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2010年に浜名湖の境界線が確定し、浜名湖の面積約65km2のうち約18km2が旧湖西市と新居町に組み込まれた。",
@@ -99,9 +101,19 @@
    "quotes": [
     "2010年（平成22年）3月16日 - 浜名湖の境界線が確定し、同湖面積約65km2のうち約18km2が旧・湖西市と新居町に組み込まれる（残りの約47km2は浜松市）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "浜名湖の境界線確定",
+   "title_en": "Lake Hamana boundary set"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "鷲津駅の脱線事故"
+  }
+ ]
 }

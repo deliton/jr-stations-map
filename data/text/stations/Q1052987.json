@@ -2,7 +2,7 @@
  "station_id": "Q1052987",
  "name_ja": "大曲駅",
  "town": "Q695920",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -481,5 +481,100 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大曲駅",
+  "kana": "おおまがりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大曲駅は1904年に奥羽北線の駅として開業した。1921年には生保内軽便線（現・田沢湖線）の接続駅となった。",
+   "en": "Ōmagari Station opened in 1904 as a station on a northern line in the Ou region. In 1921 it became the connecting station for the former light railway line, now the Tazawako Line.",
+   "quotes": [
+    "1904年（明治37年）12月21日：逓信省（のちに日本国有鉄道）奥羽北線の駅として仙北郡大曲町に開業（当時は地上駅）。",
+    "1921年（大正10年）7月30日：生保内軽便線（現・田沢湖線）が開業し、接続駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大曲駅は秋田県大仙市にあるJR東日本の駅である。大仙市の中心駅である。",
+   "en": "Ōmagari Station is a JR East station in Daisen, Akita Prefecture. It is the central station of Daisen.",
+   "quotes": [
+    "大曲駅（おおまがりえき）は、秋田県大仙市大曲通町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "大仙市の中心駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "地域共創オフィス",
+    "reading": null,
+    "term_en": "Regional Collaboration Office",
+    "ja": "地域共創オフィスは、地域と連携しながら施策を推進するものである。",
+    "en": "The Regional Collaboration Office promotes measures in cooperation with local communities.",
+    "quotes": [
+     "4月1日：地域と連携しながら施策を推進する「地域共創オフィス」を駅構内の事務室に設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大曲駅 (秋田県)",
+    112110934
+   ],
+   [
+    "大仙市",
+    112196873
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大仙市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%B8%82",
+    "revision": 112196873,
+    "revision_time": "2026-12-18T06:54:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E4%BB%99%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q695920",
+    "chars": 275
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大仙市の中心駅の歴史",
+     "quotes": [
+      "大仙市の中心駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1997,
+     "quote": "7月20日：橋上駅舎になる（鈴木エドワード設計）。"
+    }
+   }
+  ]
+ }
 }

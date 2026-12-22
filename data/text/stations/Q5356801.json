@@ -2,7 +2,7 @@
  "station_id": "Q5356801",
  "name_ja": "長里駅",
  "town": "Q596469",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -71,5 +71,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "長里駅",
+  "kana": "ながさとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長里駅",
+    111737898
+   ],
+   [
+    "諫早市",
+    112227844
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "諫早市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%AB%AB%E6%97%A9%E5%B8%82",
+    "revision": 112227844,
+    "revision_time": "2026-12-20T13:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%AB%AB%E6%97%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q596469",
+    "chars": 2444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "諫早市の歴史と長里駅の開業",
+     "quotes": [
+      "1990年（平成2年）3月10日：ダイヤ改正と同時に開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長里駅がある小長井町は、小長井村として明治期に発足した地域である。駅は長崎本線の駅として、諫早市の交通網の一部を担っている。",
+     "quotes": [
+      "小長井村（小川原浦村、長里村、井崎村が合併）",
+      "長崎県諫早市小長井町打越にある、九州旅客鉄道（JR九州）長崎本線の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "長里駅は長崎県諫早市にあり、九州旅客鉄道（JR九州）長崎本線の駅である。駅周辺には国道207号や長里川、諫早市立長里小学校などがある。",
+     "quotes": [
+      "長里駅（ながさとえき）は、長崎県諫早市小長井町打越にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+      "国道207号",
+      "長里川",
+      "諫早市立長里小学校"
+     ]
+    }
+   }
+  ]
+ }
 }

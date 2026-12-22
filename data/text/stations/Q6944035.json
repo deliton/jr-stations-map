@@ -2,7 +2,7 @@
  "station_id": "Q6944035",
  "name_ja": "陸奥白浜駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,5 +135,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸奥白浜駅",
+  "kana": "むつしらはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "特例市",
+    "reading": null,
+    "term_en": "Special City",
+    "ja": "特例市は、2001年4月1日に八戸市が移行した区分である。",
+    "en": "A Special City is a designation that Hachinohe City transitioned to on April 1, 2001.",
+    "quotes": [
+     "2001年（平成13年）4月1日 - 特例市へ移行。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "中核市",
+    "reading": null,
+    "term_en": "Core City",
+    "ja": "中核市は、2017年1月1日に八戸市が施行時特例市から移行した区分である。",
+    "en": "A Core City is a designation that Hachinohe City transitioned to from the former Special City status on January 1, 2017.",
+    "quotes": [
+     "2017年（平成29年）1月1日 - 施行時特例市から中核市へ移行。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸奥白浜駅",
+    110596612
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八戸藩と八戸市の歴史",
+     "quotes": [
+      "八戸城は寛永4年 （1627年）に築城され、現在の三八城公園にあった（したがって八戸公園は城跡ではない）。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "陸奥白浜駅がある鮫町は、八戸藩の城下町である八戸市の一部である。八戸藩は盛岡藩の支藩ではなく独立した藩であった。",
+     "quotes": [
+      "八戸藩は支藩ではなく独立した藩であった"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "陸奥白浜駅は青森県八戸市にある東日本旅客鉄道八戸線の駅である。駅の周辺には大須賀海岸や白浜海水浴場があり、海水浴シーズンには海の家が営業している。",
+     "quotes": [
+      "陸奥白浜駅（むつしらはまえき）は、青森県八戸市大字鮫町字横道通にある、東日本旅客鉄道（JR東日本）八戸線の駅である。",
+      "大須賀海岸",
+      "白浜海水浴場",
+      "海水浴シーズンには海の家を営業。"
+     ]
+    }
+   }
+  ]
+ }
 }

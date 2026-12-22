@@ -2,7 +2,7 @@
  "station_id": "Q899093",
  "name_ja": "新得駅",
  "town": "Q1210175",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -358,5 +358,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新得駅",
+  "kana": "しんとくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "帝国鉄道庁の駅として開業した新得駅",
+   "en": "Shintoku Station opens as a station of the imperial railway authority",
+   "quotes": [
+    "1907年（明治40年）9月8日：帝国鉄道庁の駅として開業。一般駅。新得機関庫設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新得は近世までの様子が知られていない地域である。1907年に狩勝トンネルが開通し、新得駅が開業した。",
+   "en": "Shintoku is an area whose history before the early modern period is not well known. In 1907 a tunnel opened and Shintoku Station opened.",
+   "quotes": [
+    "十勝地方の内陸部にある新得は、近世までの様子は知られていない。",
+    "1907年（明治40年）：狩勝トンネルが開通し、新得駅と新内駅（1966年廃止）が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新得駅は北海道上川郡新得町にあるJR北海道の駅である。根室本線を所属線とし、終点となる石勝線が乗り入れる。",
+   "en": "Shintoku Station is a JR Hokkaido station in Shintoku, Hokkaido. The Nemuro Main Line is its home line, and the Sekishō Line, which ends here, runs through the station.",
+   "quotes": [
+    "新得駅（しんとくえき）は、北海道上川郡新得町本通北1丁目にある北海道旅客鉄道（JR北海道）の駅である。",
+    "根室本線を所属線とし、当駅が終点となる石勝線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "重複区間",
+    "reading": null,
+    "term_en": "shared section",
+    "ja": "当駅から上落合信号場までの間で、根室本線と石勝線が重なる区間のことである。",
+    "en": "The section from this station to a nearby signal station where the Nemuro Main Line and the Sekishō Line overlap.",
+    "quotes": [
+     "当駅から約24km滝川方の上落合信号場の間は、根室本線と石勝線との重複区間となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新得駅",
+    111974550
+   ],
+   [
+    "新得町",
+    112191423
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新得町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%BE%97%E7%94%BA",
+    "revision": 112191423,
+    "revision_time": "2026-12-17T19:46:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%BE%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1210175",
+    "chars": 2992
+   }
+  ],
+  "dropped": []
+ }
 }

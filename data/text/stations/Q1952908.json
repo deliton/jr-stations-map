@@ -2,7 +2,7 @@
  "station_id": "Q1952908",
  "name_ja": "天王台駅",
  "town": "Q243859",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,7 +246,7 @@
  ],
  "about": {
   "ja": "天王台駅は、千葉県我孫子市にある、東日本旅客鉄道（JR東日本）常磐線の駅である。運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。",
-  "en": "Tennōdai Station is a station on the Jōban Line of JR East in Abiko, Chiba Prefecture. Two services stop here: the Jōban rapid service, which runs on the rapid-service tracks, and the Jōban Line (Local), which runs on the local tracks.",
+  "en": "Tennōdai Station is a station on the Jōban Line, operated by JR East, in Abiko, Chiba Prefecture. Two services stop here: the Jōban Rapid Line, which runs on the rapid track, and the Jōban Local Line, which runs on the local track.",
   "quotes": [
    "天王台駅（てんのうだいえき）は、千葉県我孫子市柴崎台一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
    "運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。"
@@ -320,5 +320,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "天王台駅",
+  "kana": "てんのうだいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "車両基地の東側に新駅を設置",
+   "en": "New station built east of the depot",
+   "quotes": [
+    "車両基地の東側に新駅を設置することとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "天王台駅は千葉県我孫子市にある、JR東日本常磐線の駅である。常磐快速線と常磐緩行線の2系統が停車する。周辺には戸建てが主流の新興住宅地が広がる。",
+   "en": "Tennōdai Station is a JR East Jōban Line station in Abiko, Chiba Prefecture. Trains on two tracks stop here: the rapid and the local services of the Jōban Line. The surrounding area is a newly developed residential district dominated by detached houses.",
+   "quotes": [
+    "天王台駅（てんのうだいえき）は、千葉県我孫子市柴崎台一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。",
+    "戸建てが主流の新興住宅地が広がる。駅前には雑居ビルもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天王台",
+    "reading": null,
+    "term_en": "Tennōdai",
+    "ja": "我孫子市柴崎の小字名「天王」に台地を示す「台」を付けた駅名である。",
+    "en": null,
+    "quotes": [
+     "当初は「新我孫子駅」の仮称で工事が進められたが、近隣にある成田線東我孫子駅との混同を避けるため、駅所在地（当時の我孫子市大字柴崎字天王裏）の小字名から採った「天王」に台地を示す「台」を付けた「天王台駅」として開業した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天王台駅",
+    111766294
+   ],
+   [
+    "我孫子市",
+    111860818
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "我孫子市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82",
+    "revision": 111860818,
+    "revision_time": "2026-11-22T07:47:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 自治体としての歴史"
+    ],
+    "qid": "Q243859",
+    "chars": 1556
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "天王台駅の周辺は、常磐線開業当時から長い間我孫子駅と取手駅の間に駅がない区間であったが、近隣の宅地化への対応などを理由に新駅が設置された場所である。",
+     "quotes": [
+      "常磐線開業当時より長い間、我孫子駅と取手駅の間（営業キロで6.1 km）に駅はなかったが、",
+      "車両基地の見返りや近隣の宅地化への対応、車両基地へ出入りする運転士の通勤手段の確保などの理由で、車両基地の東側に新駅を設置することとなった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The station name combines an old local field name, Tennō, with dai, meaning plateau or raised land, in the Abiko area."
+   }
+  ]
+ },
+ "retranslated": 2
 }

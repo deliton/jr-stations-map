@@ -2,7 +2,7 @@
  "town_id": "Q633945",
  "name_ja": "西条市",
  "name_en": "Saijo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -75,7 +75,9 @@
    "quotes": [
     "小松町明穂南方段丘の上に広さ6,000m2にも及ぶ広大な遺跡群がある。約2万年前になる後期旧石器時代のサヌカイト製ナイフ形石器などが発掘されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "八堂山山頂付近で昭和40年代に高地性集落が発見された。",
@@ -83,7 +85,9 @@
    "quotes": [
     "八堂山山頂付近にて昭和40年代に高地性集落が発見され、入母屋造の竪穴建物や円形倉庫が復元展示されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "八堂山の高地性集落",
+   "title_en": "Hilltop settlement on a mountain"
   },
   {
    "ja": "大同4年（809年）に神野郡が改名され、新居郡が誕生した。",
@@ -91,15 +95,19 @@
    "quotes": [
     "嵯峨天皇の諱が義母（賀美能宿禰）の出身地である神野郡より「賀美能（神野）」と名付けられ、これにより大同4年（809年）に神野郡は改名となり新居郡が誕生した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大同4年の郡名改称",
+   "title_en": "District name change in 809"
   },
   {
    "ja": "天正13年に天正の陣で、小早川隆景・吉川元長の軍が金子元宅と決戦した。",
-   "en": null,
+   "en": "In 1585, during that year's campaign, the armies of two commanders fought a decisive battle against a rival lord.",
    "quotes": [
     "天正13年に羽柴秀吉配下の小早川隆景・吉川元長による四国攻めの軍が瀬戸内海を渡って現在の新居浜市に上陸し、この地方を実質的に支配していた金子元宅との決戦の場となった（天正の陣）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "天正の陣と金子元宅",
+   "title_en": "Campaigns and Kaneko"
   }
  ],
  "dropped": [
@@ -119,5 +127,14 @@
    "item": "In 1585, during the Tenshō campaign, the army of one lord and Yoshikawa Motonaga fought a decisive battle against Kaneko."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "後期旧石器時代の遺物"
+  }
+ ],
+ "retranslated": 1
 }

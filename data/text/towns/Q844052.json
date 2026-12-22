@@ -2,7 +2,7 @@
  "town_id": "Q844052",
  "name_ja": "中津川市",
  "name_en": "Nakatsugawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,7 +192,9 @@
    "quotes": [
     "地名自体は平安期から確認でき、10世紀成立と推定される『美濃国内神名帳』恵奈郡条に「従四位 中津河明神」が見える。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "美濃国内神名帳と中津河明神",
+   "title_en": "Register of province deities and a local shrine god"
   },
   {
    "ja": "明徳元年（1390年）、中津河地頭職が瑞巌寺に与えられた。",
@@ -200,7 +202,9 @@
    "quotes": [
     "また、明徳元年（1390年）付『足利義満御教書』（瑞巌寺文書）に「中津河地頭職」が瑞巌寺に与えられた記録がある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "明徳元年の中津河地頭職",
+   "title_en": "Nakatsu area land steward post in 1390"
   },
   {
    "ja": "古代に「中川」を「なかつがわ」と読んだことに由来するという説がある。",
@@ -208,9 +212,19 @@
    "quotes": [
     "由来については不詳だが、平安期の『延喜式神名帳』に「中川神社」の記載があることから、古代に「中川」を「なかつがわ」と読んだことに由来するという説がある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "中津河の名の由来説"
+  }
+ ]
 }

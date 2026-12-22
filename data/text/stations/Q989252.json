@@ -2,7 +2,7 @@
  "station_id": "Q989252",
  "name_ja": "田切駅",
  "town": "Q522462",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,90 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田切駅",
+  "kana": "たぎりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "田切駅は、1918年に伊那電車軌道の田切停留場として開業した駅である。1943年に伊那電気鉄道線が国有化されて飯田線の一部となり、同日に駅へ昇格した。",
+   "en": "Tagiri Station opened in 1918 as the Tagiri stop of a local tramway company in Ina. In 1943 the former line was nationalized and became part of the Iida Line, and the stop was upgraded to a station on the same day.",
+   "quotes": [
+    "1918年（大正7年）2月11日：伊那電車軌道（1919年に伊那電気鉄道へ改称）伊那福岡終点 - 飯島間延伸時に田切停留場として開業。旅客駅。",
+    "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化され、鉄道省（後の日本国有鉄道）が継承。同時に田切駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "田切駅は、長野県上伊那郡飯島町田切にあるJR東海飯田線の駅である。1998年5月30日に現待合室が完成したと記されている。",
+   "en": "Tagiri Station is a station on the Iida Line of JR Central in Iijima, Nagano Prefecture. It is recorded that the current waiting room was completed on May 30, 1998.",
+   "quotes": [
+    "田切駅（たぎりえき）は、長野県上伊那郡飯島町田切にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "1998年（平成10年）5月30日：現待合室完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田切駅",
+    112033276
+   ],
+   [
+    "飯島町",
+    112198585
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯島町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B3%B6%E7%94%BA",
+    "revision": 112198585,
+    "revision_time": "2026-12-18T08:59:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q522462",
+    "chars": 334
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊那電気鉄道と国有化による田切駅の歴史",
+     "quotes": [
+      "1918年（大正7年）2月11日：伊那電車軌道（1919年に伊那電気鉄道へ改称）伊那福岡終点 - 飯島間延伸時に田切停留場として開業。旅客駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1998,
+     "quote": "1998年（平成10年）5月30日：現待合室完成。"
+    }
+   }
+  ]
+ }
 }

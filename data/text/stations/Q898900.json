@@ -531,5 +531,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "芦別駅",
+  "kana": "あしべつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "芦別市本町にある根室本線の駅である。定期旅客列車は各駅停車のみであるが、夏季に臨時特急「フラノラベンダーエクスプレス」も停車する。",
+   "en": "This station on the Nemuro Main Line is in Ashibetsu City. Regular passenger trains here are all local services, but in summer the temporary limited express, the Furano Lavender Express, also stops.",
+   "quotes": [
+    "北海道芦別市本町（ほんちょう）にある北海道旅客鉄道（JR北海道）根室本線の駅である。",
+    "当駅を通る定期旅客列車は各駅停車のみであるが、夏季に運転される臨時特急「フラノラベンダーエクスプレス」も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三井芦別鉄道",
+    "reading": null,
+    "term_en": "Former railway freight line",
+    "ja": "三井芦別鉄道は貨物線であり、1989年まで当駅に乗り入れていた鉄道である。",
+    "en": "This railway is a freight line that ran into this station until 1989.",
+    "quotes": [
+     "1989年までは貨物線である三井芦別鉄道が乗り入れており、1972年まで旅客輸送もおこなっていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芦別駅",
+    112082512
+   ],
+   [
+    "芦別市",
+    112163980
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "芦別市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%A6%E5%88%A5%E5%B8%82",
+    "revision": 112163980,
+    "revision_time": "2026-12-15T16:00:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%A6%E5%88%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q725311",
+    "chars": 870
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉱とともに歩んだ駅",
+     "quotes": [
+      "1924年 :三菱鉱業芦別鉱業所 開坑"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りでは炭鉱の開発が進み、石炭を運ぶための鉄道が敷かれた地域である。",
+     "quotes": [
+      "1920年（大正9年）4月：芦別炭鉱株式会社が盤の沢（ペンケ）-当駅間の運炭用に軽便鉄道を敷設し運用開始。",
+      "1924年 :三菱鉱業芦別鉱業所 開坑"
+     ]
+    }
+   }
+  ]
+ }
 }

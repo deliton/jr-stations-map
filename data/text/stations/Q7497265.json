@@ -2,7 +2,7 @@
  "station_id": "Q7497265",
  "name_ja": "信濃白鳥駅",
  "town": "Q1204286",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,7 +124,7 @@
  ],
  "about": {
   "ja": "信濃白鳥駅は、長野県栄村にある、東日本旅客鉄道（JR東日本）飯山線の駅である。1925年11月19日に飯山鉄道の停留場として開業した。",
-  "en": "Shinano-Shiratori Station is a station on the Iiyama Line of JR East, located in Sakae, Nagano Prefecture. It opened on November 19, 1925 as a stop on a private railway.",
+  "en": "Shinano-Shiratori Station is a station on the Iiyama Line in Sakae, Nagano Prefecture, operated by JR East. It opens as a stop on the Iiyama Railway, a private railway company, on 19 November 1925.",
   "quotes": [
    "信濃白鳥駅（しなのしらとりえき）は、長野県下水内郡栄村大字豊栄にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
    "1925年（大正14年）11月19日：飯山鉄道により、停留場として開業。"
@@ -212,7 +212,90 @@
     "quote": "1928年（昭和3年）10月23日：駅へ昇格。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Sakae, the area around the station, lies on the border between two former provinces, Echigo and Kōzuke, and during the Sengoku period it is an area caught up in conflicts between the Uesugi clan of Echigo and the Takeda clan of Kai and others."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "信濃白鳥駅",
+  "kana": "しなのしらとりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "飯山鉄道の停留場として開業",
+   "en": "Opened as a stop on a local railway",
+   "quotes": [
+    "1925年（大正14年）11月19日：飯山鉄道により、停留場として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺である栄村は、越後国と上野国の国境に位置し、戦国期には越後国上杉氏と甲斐国武田氏などの抗争に翻弄される地域であった。",
+   "en": null,
+   "quotes": [
+    "栄村は越後国・上野国との国境に位置し、戦国期には北信国衆は越後国上杉氏と、北信へ進出を図る甲斐国武田氏、相模国後北条氏の抗争に翻弄される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "信濃白鳥駅は、長野県栄村にある東日本旅客鉄道（JR東日本）の飯山線の駅である。",
+   "en": "Shinano-Shiratori Station is a station on the Iiyama Line, operated by JR East, in Sakae, Nagano Prefecture.",
+   "quotes": [
+    "信濃白鳥駅（しなのしらとりえき）は、長野県下水内郡栄村大字豊栄にある、東日本旅客鉄道（JR東日本）飯山線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）12月12日：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "信濃白鳥駅",
+    106599441
+   ],
+   [
+    "栄村",
+    112198799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栄村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E6%9D%91",
+    "revision": 112198799,
+    "revision_time": "2026-12-18T09:12:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%84%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 縄文時代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204286",
+    "chars": 980
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

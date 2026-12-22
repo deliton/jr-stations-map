@@ -2,7 +2,7 @@
  "station_id": "Q987632",
  "name_ja": "市田駅",
  "town": "Q1203136",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -288,5 +288,119 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "市田駅",
+  "kana": "いちだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "市田駅は1923年に伊那電気鉄道の駅として開設された。当時の行政区画は下伊那郡市田村であり、天竜川対岸の豊丘村への玄関駅である。",
+   "en": "Ichida Station opened in 1923 as a station of a private railway company. At the time, the area was in Ichida Village, and the station is the gateway to a neighboring village across the Tenryūgawa.",
+   "quotes": [
+    "1923年（大正12年）\n3月13日：伊那電気鉄道の駅として開設。一般駅。開設後5日間のみ、山吹駅からの延伸後の終着駅であった。当時の行政区画は長野県下伊那郡市田村である。",
+    "高森町だけでは無く、天竜川対岸の豊丘村への玄関駅。二つの町村を明神橋が結んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "市田駅は東海旅客鉄道（JR東海）飯田線の駅で、長野県下伊那郡高森町にある。2013年4月1日から自治体による簡易委託駅になる。駅の隣には出砂原商店街がある。",
+   "en": "Ichida Station is a station on the Iida Line, operated by JR Central, in Takamori, Nagano Prefecture. From April 1, 2013, it becomes a simplified consigned station run by a local government. Next to the station is Dasara Shopping Street.",
+   "quotes": [
+    "市田駅（いちだえき）は、長野県下伊那郡高森町下市田にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "2013年（平成25年）4月1日：自治体による簡易委託駅になる。",
+    "駅の隣には出砂原商店街があり、自治会等が整備する「市田駅バラ園」が近所に存在したが、2007年に撤去された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三六災害",
+    "reading": null,
+    "term_en": "June 1961 flood disaster",
+    "ja": "1961年6月に発生した大水害で、後に三六災害と呼ばれたものである。",
+    "en": "A major flood that occurred in June 1961, later called the Sanroku disaster.",
+    "quotes": [
+     "1961年（昭和36年）6月26日：後に「三六災害」と呼ばれた大水害が発生。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "車扱貨物",
+    "reading": null,
+    "term_en": "carload freight",
+    "ja": "1982年11月1日に取扱いが廃止された貨物である。",
+    "en": "Freight whose handling was discontinued on November 1, 1982.",
+    "quotes": [
+     "1982年（昭和57年）11月1日：車扱貨物取扱廃止（旅客駅化）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "business-contracted station",
+    "ja": "1983年2月24日に化された駅の区分である。",
+    "en": "A category of station that was converted on February 24, 1983.",
+    "quotes": [
+     "1983年（昭和58年）2月24日：業務委託駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1969,
+   "quote": "1969年（昭和44年）2月21日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市田駅",
+    107965723
+   ],
+   [
+    "高森町 (長野県)",
+    112198609
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高森町 (長野県)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A3%AE%E7%94%BA_%28%E9%95%B7%E9%87%8E%E7%9C%8C%29",
+    "revision": 112198609,
+    "revision_time": "2026-12-18T09:00:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E6%A3%AE%E7%94%BA+%28%E9%95%B7%E9%87%8E%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q1203136",
+    "chars": 345
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三六災害と市田村の合併",
+     "quotes": [
+      "1961年（昭和36年）6月26日：後に「三六災害」と呼ばれた大水害が発生。駅周辺の線路が天竜川より氾濫した土砂に埋没するなど被害を受ける。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

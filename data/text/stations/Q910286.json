@@ -2,7 +2,7 @@
  "station_id": "Q910286",
  "name_ja": "北鎌倉駅",
  "town": "Q200267",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,7 +196,7 @@
  ],
  "about": {
   "ja": "北鎌倉駅は、神奈川県鎌倉市にある東日本旅客鉄道横須賀線の駅である。1927年に国鉄横須賀線の北鎌倉仮停車場として開業し、1930年に駅へ昇格した。",
-  "en": "Kita-Kamakura Station is a JR East station on the Yokosuka Line in Kamakura, Kanagawa Prefecture. It opened in 1927 as a temporary stop on the JNR Yokosuka Line and was upgraded to a station in 1930.",
+  "en": "Kita-Kamakura Station is a station on the JR East Yokosuka Line in Kamakura City, in a prefecture. It opened in 1927 as the temporary stop Kita-Kamakura on the JNR Yokosuka Line and was upgraded to a station in 1930.",
   "quotes": [
    "北鎌倉駅（きたかまくらえき）は、神奈川県鎌倉市山ノ内にある、東日本旅客鉄道（JR東日本）横須賀線の駅である。",
    "鎌倉郡小坂村に国鉄横須賀線の北鎌倉仮停車場として開業。",
@@ -364,5 +364,110 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北鎌倉駅",
+  "kana": "きたかまくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "円覚寺と横須賀線開通の歴史",
+   "en": "Engakuji Temple and the Yokosuka Line's Opening",
+   "quotes": [
+    "北鎌倉駅は、1926年（大正15年）に円覚寺住職ほか附近住民の連名による請願を承けて、1889年（明治22年）の国鉄（現JR東日本）横須賀線開通から38年後の1927年（昭和2年）5月20日に設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "北鎌倉駅は神奈川県鎌倉市にあり、東日本旅客鉄道横須賀線の駅である。駅は円覚寺の境内に位置し、静かな住宅地に囲まれている。",
+   "en": "Kita-Kamakura Station is in Kamakura City, in a prefecture, and is a station on the JR East Yokosuka Line. The station is located within the grounds of a well-known Zen temple and is surrounded by a quiet residential area.",
+   "quotes": [
+    "北鎌倉駅（きたかまくらえき）は、神奈川県鎌倉市山ノ内にある、東日本旅客鉄道（JR東日本）横須賀線の駅である。",
+    "緑に包まれた山の谷間にある円覚寺の境内に位置し、静かな住宅地に囲まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北鎌倉仮停車場",
+    "reading": null,
+    "term_en": "Kita-Kamakura Temporary Stop",
+    "ja": "1927年に国鉄横須賀線に設けられた、5月から10月のみ営業した仮の停車場である。",
+    "en": "A temporary stop opened on the JNR Yokosuka Line in 1927, operating only from May to October.",
+    "quotes": [
+     "1927年（昭和2年）5月20日：鎌倉郡小坂村に国鉄横須賀線の北鎌倉仮停車場として開業。付近住民の請願により設置。5月 - 10月のみ営業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北鎌倉駅",
+    111880147
+   ],
+   [
+    "鎌倉市",
+    111950498
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鎌倉市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E5%B8%82",
+    "revision": 111950498,
+    "revision_time": "2026-11-29T06:56:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8E%8C%E5%80%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 / 旧石器～縄文",
+     "歴史 / 古代 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代 / 明治",
+     "歴史 / 近代 / 大正",
+     "歴史 / 近代 / 昭和（戦前）"
+    ],
+    "qid": "Q200267",
+    "chars": 6155
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北鎌倉駅がある一帯は、禅宗の寺が多い鎌倉の地である。1889年の横須賀線開通後、円覚寺など周辺地主の寄付によって線路が敷設された。",
+     "quotes": [
+      "禅宗の鎌倉五山を中心に多くの寺がある。",
+      "そもそも国鉄横須賀線は、来るべき大清国軍の襲来に備え、海軍鎮守府が置かれていた軍港都市横須賀に物資を輸送する為、陸海両軍の要請により建設された軍需路線であった。",
+      "線路工事の費用は、現在では当然となっている用地買収に伴う補償によるものではなく、円覚寺など周辺土地の地主からの寄付、即ち献納によって賄われたとされるが、後に仮停車場（現北鎌倉駅）が設置された背景には、上述のとおり、鉄道敷設が円覚寺を含む周辺地主の出資によるものであったことも関係しているとされる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "素掘りトンネル",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

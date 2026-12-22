@@ -2,7 +2,7 @@
  "station_id": "Q5365268",
  "name_ja": "藤代駅",
  "town": "Q638312",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -270,5 +270,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "藤代駅",
+  "kana": "ふじしろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "藤代駅は茨城県取手市宮和田にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。現在の駅舎は橋上駅舎で、駅南側にはヤオコー藤代店などが入居する南口がある。",
+   "en": "Fujishiro Station is located in Toride, Ibaraki Prefecture, and is a station on the Jōban Line operated by JR East. The current station building is an elevated station building, and on the south side of the station is the south exit, where a supermarket and others are located.",
+   "quotes": [
+    "藤代駅（ふじしろえき）は、茨城県取手市宮和田にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "ヤオコー藤代店（※下記3店舗がテナントとして入居）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1987,
+   "quote": "3月2日：現在の橋上駅舎に改築。南口を新設し、改札前の南北自由通路は町道として整備された。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤代駅",
+    110535539
+   ],
+   [
+    "取手市",
+    112150338
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "取手市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%96%E6%89%8B%E5%B8%82",
+    "revision": 112150338,
+    "revision_time": "2026-12-14T13:32:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%96%E6%89%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q638312",
+    "chars": 2951
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の開業と駅前の商店街",
+     "quotes": [
+      "1896年（明治29年）12月25日：日本鉄道の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "藤代駅は、旧藤代町の中心駅として1896年に開業した。駅北側には旧水戸街道藤代宿と重なる旧来の商店街が続く。",
+     "quotes": [
+      "当駅は取手市北部に位置し、旧藤代町の中心駅であり、当駅より土浦事業本部管内になる（後述）。",
+      "駅北口を出て北方向へ進む道が旧・藤代町の中心市街地であり、北へおよそ100m先の丁字路西方面は、片町を経て茨城県道208号長沖藤代線片町交差点を超えて相馬神社付近まで、小さな店が集まった旧来の商店街が続く。ほぼ旧・水戸街道藤代宿と重なる。"
+     ]
+    }
+   }
+  ]
+ }
 }

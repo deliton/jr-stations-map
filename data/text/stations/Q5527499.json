@@ -2,7 +2,7 @@
  "station_id": "Q5527499",
  "name_ja": "勝木駅",
  "town": "Q284503",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -166,5 +166,81 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "勝木駅",
+  "kana": "がつぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "村上 - 鼠ケ関間開業時に開設された勝木駅",
+   "en": "Gatsugi Station, opened with the Murakami–Nezugaseki section",
+   "quotes": [
+    "1924年（大正13年）7月31日：村上 - 鼠ケ関間開業時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "勝木駅は、新潟県村上市にあるJR東日本羽越本線の駅である。現駅舎は1988年（昭和63年）3月に改築されたものである。",
+   "en": "Gatsugi Station is a JR East station on the Uetsu Main Line in Murakami, Niigata Prefecture. The current station building was rebuilt in March 1988.",
+   "quotes": [
+    "勝木駅（がつぎえき）は、新潟県村上市勝木にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "1988年（昭和63年）3月：現駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1988,
+   "quote": "1988年（昭和63年）3月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "勝木駅",
+    102293445
+   ],
+   [
+    "村上市",
+    112197630
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "村上市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%91%E4%B8%8A%E5%B8%82",
+    "revision": 112197630,
+    "revision_time": "2026-12-18T07:52:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%91%E4%B8%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q284503",
+    "chars": 452
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "勝木駅の周辺は、観光列車「きらきらうえつ」が停車していた時期に周辺散策コースが設定された場所である。",
+     "quotes": [
+      "かつて観光列車「きらきらうえつ」が停車していた際は周辺散策コースが設定され、交流の館「八幡」の入浴料割引なども行われていた。"
+     ]
+    }
+   }
+  ]
+ }
 }

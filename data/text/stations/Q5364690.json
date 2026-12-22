@@ -2,7 +2,7 @@
  "station_id": "Q5364690",
  "name_ja": "北松戸駅",
  "town": "Q109365779",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -272,5 +272,116 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北松戸駅",
+  "kana": "きたまつどえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "北松戸駅の周辺は、かつて下谷耕地と呼ばれた田園地帯である。駅西側は低地で、田園地帯は現在の新松戸駅から当駅までの範囲に広がっていた。",
+   "en": "The area around Kita-Matsudo Station was once farmland known by an older local name. The land to the west of the station is low-lying, and the farmland stretched from Shin-Matsudo Station to this station.",
+   "quotes": [
+    "駅西側は低地で、かつて「下谷耕地」と呼ばれた田園地帯は現在の新松戸駅から当駅までの範囲に広がっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北松戸駅は千葉県松戸市上本郷にあるJR東日本常磐線の駅である。常磐緩行線の列車が停車する。駅西側には松戸競輪場と北松戸工業団地がある。",
+   "en": "Kita-Matsudo Station is a station on the JR East Jōban Line in Kamihongō, Matsudo, Chiba Prefecture. Jōban slow line trains stop here. West of the station are a keirin cycle racing venue and an industrial park.",
+   "quotes": [
+    "北松戸駅（きたまつどえき）は、千葉県松戸市上本郷にある、東日本旅客鉄道（JR東日本）常磐線の駅である。常磐緩行線の列車が停車する。",
+    "駅西側に松戸競輪場と北松戸工業団地がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "常磐緩行線",
+    "reading": null,
+    "term_en": "Jōban slow line",
+    "ja": "常磐緩行線は、北松戸駅に停車する営団地下鉄千代田線の列車が走る路線である。",
+    "en": "The Jōban slow line is the route on which trains of a subway line operated by the Teito Rapid Transit Authority stop at Kita-Matsudo Station.",
+    "quotes": [
+     "1971年（昭和46年）4月20日： 国鉄通勤五方面作戦の一環として北千住駅 - 我孫子駅間が複々線化され、北松戸駅は「常磐緩行線（営団地下鉄千代田線）」の停車駅に。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "風早郷",
+    "reading": null,
+    "term_en": "Kazahaya",
+    "ja": "風早郷は、現在の上本郷を含む付近一帯を表す名称である。",
+    "en": "Kazahaya is the name for the wider area that includes present-day Kamihongō.",
+    "quotes": [
+     "現在の上本郷を含む付近一帯を表す「風早郷」の名称は、鎌倉時代の『香取神宮造営記録』に登場するが、その中心地という意味で「本郷」といわれていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "上本郷",
+    "reading": "かみほんごう",
+    "term_en": "Kamihongō",
+    "ja": "上本郷は、江戸初期の検地で栗原の本郷と区別するために分けられた地名である。",
+    "en": "Kamihongō is a place name that was created in the early Edo period, when a land survey separated it from another Hongō area to tell the two apart.",
+    "quotes": [
+     "ところが、同じ葛飾郡内（現在の船橋市内）に栗原の本郷という地名があり、区別するために江戸初期の検地の際にこれを上・下に分け、上本郷・下本郷とした。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1969,
+   "quote": "1969年（昭和44年）10月：現在の橋上駅舎に建て替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北松戸駅",
+    109425611
+   ],
+   [
+    "上本郷 (松戸市)",
+    111751077
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上本郷 (松戸市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9C%AC%E9%83%B7_%28%E6%9D%BE%E6%88%B8%E5%B8%82%29",
+    "revision": 111751077,
+    "revision_time": "2026-11-13T08:48:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E6%9C%AC%E9%83%B7+%28%E6%9D%BE%E6%88%B8%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q109365779",
+    "chars": 185
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "松戸競輪場と工業団地のある駅周辺の歴史",
+     "quotes": [
+      "1952年（昭和27年）5月1日：日本国有鉄道により、松戸競輪場開催日のみの仮停車場として開設される。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

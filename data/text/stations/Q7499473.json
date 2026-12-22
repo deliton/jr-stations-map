@@ -2,7 +2,7 @@
  "station_id": "Q7499473",
  "name_ja": "静駅",
  "town": "Q633647",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -175,5 +175,88 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "静駅",
+  "kana": "しずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "静神社参拝客のための臨時停留場から始まった駅",
+   "en": "Station that began as a temporary stop for shrine visitors",
+   "quotes": [
+    "1918年（大正7年）11月20日 - 11月21日：静神社参拝客取扱いのため、臨時停留場を設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "静駅の周辺は、1918年に静神社参拝客の取扱いのため臨時停留場が設置された場所である。1919年には水戸鉄道の停留場として開業し、旅客のみを取り扱った。",
+   "en": "The area around Shizu Station was the site where a temporary stop was set up in 1918 to handle visitors to a nearby shrine. In 1919 it opened as a stop on a local railway company's line, handling passengers only.",
+   "quotes": [
+    "1918年（大正7年）11月20日 - 11月21日：静神社参拝客取扱いのため、臨時停留場を設置。",
+    "1919年（大正8年）2月1日：水戸鉄道 (2代)の停留場として開業。旅客のみ取扱い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "静駅は茨城県那珂市にある、JR東日本水郡線の駅である。駅の周辺には工業団地や高等学校があり、当駅が最寄り駅となる区域もある。",
+   "en": "Shizu Station is a station on the JR East Suigun Line in Naka, Ibaraki Prefecture. The area around the station has an industrial park and a high school, and there are areas for which this station is the nearest one.",
+   "quotes": [
+    "静駅（しずえき）は、茨城県那珂市下大賀（しもおおが）にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "また、常陸大宮市との境も近く、工業団地や高等学校など、当駅が最寄り駅となる区域もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "consigned-ticket station",
+    "ja": "乗車券の発売を個人商店に委託した駅のことである。",
+    "en": "A station where the sale of tickets was entrusted to a private shop.",
+    "quotes": [
+     "10月20日：個人商店に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "静駅",
+    111938435
+   ],
+   [
+    "那珂市",
+    112044582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那珂市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E7%8F%82%E5%B8%82",
+    "revision": 112044582,
+    "revision_time": "2026-12-06T08:24:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E7%8F%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q633647",
+    "chars": 521
+   }
+  ],
+  "dropped": []
+ }
 }

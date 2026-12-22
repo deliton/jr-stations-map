@@ -2,7 +2,7 @@
  "station_id": "Q8047626",
  "name_ja": "山方宿駅",
  "town": "Q838681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -172,13 +172,141 @@
   {
    "year": 2019,
    "ja": "11月1日に当駅を含む常陸大宮 - 西金間で運転を再開する",
-   "en": "Service resumes on November 1 between Hitachi-Ōmiya and Saigane, including this station.",
+   "en": "Service resumes on November 1 on the section that includes this station, between two stations.",
    "quote": "11月1日：当駅を含む常陸大宮 - 西金間で運転再開。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yamagatajuku, a post town on the former Nangō road"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is the center of the former town, from before Hitachiōmiya City was founded, and was once the post town of Yamagatajuku on the former Nangō road."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "山方宿駅",
+  "kana": "やまがたじゅくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南郷街道の宿場町・山方宿",
+   "en": null,
+   "quotes": [
+    "常陸大宮市発足以前の旧・山方町の中心部で、かつての南郷街道の宿場町・山方宿であった地域。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、常陸大宮市発足以前の旧・山方町の中心部で、かつての南郷街道の宿場町・山方宿であった地域である。",
+   "en": null,
+   "quotes": [
+    "常陸大宮市発足以前の旧・山方町の中心部で、かつての南郷街道の宿場町・山方宿であった地域。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山方宿駅は茨城県常陸大宮市山方にある、JR東日本水郡線の駅である。駅の周辺では、山方支所から当駅への道路沿いに集落が広がり、生活関連サービス施設が集積している。",
+   "en": "Yamagatajuku Station is a station on the JR East Suigun Line in Hitachiōmiya, Ibaraki Prefecture. Around the station, a settlement spreads along the road from the local municipal branch office to this station, and daily-life service facilities are concentrated there.",
+   "quotes": [
+    "山方宿駅（やまがたじゅくえき）は、茨城県常陸大宮市山方にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "山方支所から当駅への道路沿いには集落が広がり、生活関連サービス施設が集積している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Simple entrusted station",
+    "ja": "簡易委託駅は、駅舎内で地方公共団体に乗車券発売を委託した駅である。",
+    "en": "A simple entrusted station is a station where ticket sales are entrusted to a local government within the station building.",
+    "quotes": [
+     "水郡線CTC化により無人化。荷物扱い廃止（ただし新聞紙に限り到着特別扱小荷物として存続）。行き違い設備は存続し、駅舎内で地方公共団体に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "南郷",
+    "reading": null,
+    "term_en": "Nangō",
+    "ja": "南郷は現在の福島県塙町である。",
+    "en": "Nangō is present-day Hanawa Town in Fukushima Prefecture.",
+    "quotes": [
+     "中心の大宮は南郷街道（南郷は現在の福島県塙町、道筋は水郡線にほぼ沿う）の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1993,
+   "quote": "1993年（平成5年）8月20日：合築駅舎が完成し、使用開始する（ただし、竣工式はこの年の10月）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山方宿駅",
+    111938454
+   ],
+   [
+    "常陸大宮市",
+    112044562
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "常陸大宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%E5%B8%82",
+    "revision": 112044562,
+    "revision_time": "2026-12-06T08:22:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 市制以前（旧・大宮町）",
+     "歴史 / 沿革 / 市制以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q838681",
+    "chars": 1377
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Yamagatajuku: A Post Town on the Nangō Highway"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station is the central part of the former town that existed before Hitachiōmiya City was founded, and it was once the post town of Yamagatajuku on the Nangō Highway."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Yamagatajuku Station is a station on the JR East Suigun Line in Hitachiōmiya City, Ibaraki Prefecture. Around the station, a residential area spreads along the road from the local branch office to the station, where daily-life service facilities are concentrated."
+   }
+  ]
+ },
+ "retranslated": 2
 }

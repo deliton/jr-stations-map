@@ -2,7 +2,7 @@
  "station_id": "Q5297680",
  "name_ja": "木場茶屋駅",
  "town": "Q15720",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,85 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "木場茶屋駅",
+  "kana": "こばんちゃやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "良水の茶屋から生まれた木場茶屋の地名",
+   "en": "The place name Kobanchaya, born from a teahouse with good water",
+   "quotes": [
+    "「木場原」一帯では昔からよい水が摂れ、そこに良水を使った「御屋敷」と呼ばれる茶屋が建ち、この茶屋が「木場茶屋」という名前で親しまれたことから「木場茶屋」が地名になったという。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1978,
+   "quote": "1978年（昭和53年）3月：開設当時の木造駅舎から鉄骨平屋建ての駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木場茶屋駅",
+    111729387
+   ],
+   [
+    "薩摩川内市",
+    112228544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "薩摩川内市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9%E5%B7%9D%E5%86%85%E5%B8%82",
+    "revision": 112228544,
+    "revision_time": "2026-12-20T14:41:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%96%A9%E6%91%A9%E5%B7%9D%E5%86%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 薩摩川内市名称決定までの経緯とその後"
+    ],
+    "qid": "Q15720",
+    "chars": 2290
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "木場茶屋駅の周辺は、古くは焼畑農業が盛んな地域であり、「木場原」と呼ばれていた。",
+     "quotes": [
+      "この地域は古くは焼畑農業が盛んだったことから「焼畑で作られた畑」を意味する「木場原（こばはら）」と言われる地名だった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "木場茶屋駅は、鹿児島県薩摩川内市木場茶屋町にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅周辺には冠岳と筑豊ラーメン山小屋薩摩川内店がある。",
+     "quotes": [
+      "木場茶屋駅（こばんちゃやえき）は、鹿児島県薩摩川内市木場茶屋町にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+      "冠岳",
+      "筑豊ラーメン山小屋薩摩川内店"
+     ]
+    }
+   }
+  ]
+ }
 }

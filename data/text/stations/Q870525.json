@@ -2,7 +2,7 @@
  "station_id": "Q870525",
  "name_ja": "五位野駅",
  "town": "Q15674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,99 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "五位野駅",
+  "kana": "ごいのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "五位野駅の周辺は、鴨池動物園として開園した平川動物園がある場所である。駅は1930年に鉄道省指宿線の駅として開設された。",
+   "en": "Around Goino Station is the site of Hirakawa Zoo, which first opened as a zoo under a different name. The station opened in 1930 as a stop on the Ministry of Railways' Ibusuki Line.",
+   "quotes": [
+    "1930年（昭和5年）12月7日：鉄道省指宿線（現・指宿枕崎線）の駅として開設。",
+    "1916年（大正5年）10月14日 - 鹿児島電気軌道により日本で四番目である鴨池動物園（現・平川動物公園）が現在のイオン鹿児島鴨池店（旧ダイエー鹿児島店）敷地に開園。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "五位野駅は鹿児島県鹿児島市平川町にあり、九州旅客鉄道（JR九州）指宿枕崎線の駅である。駅は無人駅で、2020年5月30日に駅遠隔案内システム「ANSWER」が導入された。",
+   "en": "Goino Station is in Hirakawa Town, Kagoshima City, Kagoshima Prefecture, and is a station on the Ibusuki Makurazaki Line operated by JR Kyushu. The station is unstaffed. On May 30, 2020, a remote station guidance system, ANSWER, was introduced.",
+   "quotes": [
+    "五位野駅（ごいのえき）は、鹿児島県鹿児島市平川町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "1983年（昭和58年）3月8日：指宿枕崎線CTC化に伴い、無人駅化。荷物扱い廃止。",
+    "2020年（令和2年）5月30日：駅遠隔案内システム（Smart Support Station）「ANSWER」導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五位野駅",
+    110296717
+   ],
+   [
+    "鹿児島市",
+    112228508
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿児島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82",
+    "revision": 112228508,
+    "revision_time": "2026-12-20T14:38:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 発祥",
+     "歴史 / 中近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革 / 行政区域の変遷",
+     "歴史 / 沿革 / 行政区域の変遷 / 変遷表",
+     "名所・旧跡・観光スポット / 歴史的・学術的建造物"
+    ],
+    "qid": "Q15674",
+    "chars": 5276
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平川動物園と駅周辺の歴史",
+     "quotes": [
+      "周辺に平川動物園があることから、同動物園で飼育されているコアラが駅のマスコットキャラクターとなっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "指宿枕崎線",
+     "text": "指宿枕崎線は、鹿児島県内を走るJR九州の路線で、五位野駅が同線の駅である。",
+     "quotes": [
+      "五位野駅（ごいのえき）は、鹿児島県鹿児島市平川町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

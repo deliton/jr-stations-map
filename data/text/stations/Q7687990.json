@@ -2,7 +2,7 @@
  "station_id": "Q7687990",
  "name_ja": "立ケ花駅",
  "town": "Q128849",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -75,7 +75,7 @@
  ],
  "about": {
   "ja": "立ケ花駅は、長野県長野市にある東日本旅客鉄道（JR東日本）飯山線の駅である。中野市立ヶ花地区と旧豊野町の住民らの負担により設置された請願駅である。",
-  "en": "Tategahana Station is a station on the Iiyama Line of JR East in Nagano, Nagano Prefecture. It is a petition station, set up through cost-sharing by residents of the Tategahana district of Nakano and the former Toyono Town.",
+  "en": "Tategahana Station is a station on the Iiyama Line operated by JR East in Nagano, Nagano Prefecture. It is a request stop, established at the expense of residents of the Tategahana area of Nakano and the former town of the neighboring area.",
   "quotes": [
    "立ケ花駅（たてがはなえき）は、長野県長野市豊野町蟹沢にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
    "中野市立ヶ花地区と旧豊野町の住民らの負担により設置された請願駅である。"
@@ -121,5 +121,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "立ケ花駅",
+  "kana": "たてがはなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "住民負担により設置された請願駅",
+   "en": "Request station built at residents' expense",
+   "quotes": [
+    "中野市立ヶ花地区と旧豊野町の住民らの負担により設置された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "立ケ花駅は、千曲川の対岸にある中野市立ヶ花地区と旧豊野町の住民らの負担により設置された請願駅である。駅利用者の大半は、千曲川の対岸にある駅名の由来となった立ヶ花地区の住民である。",
+   "en": "Tategahana Station is a request stop established at the expense of residents of the Tategahana area of Nakano, on the opposite bank of the river, and of the former town next to it. Most station users are residents of the Tategahana area on the opposite bank of the river, the area that gave the station its name.",
+   "quotes": [
+    "中野市立ヶ花地区と旧豊野町の住民らの負担により設置された請願駅である。",
+    "駅利用者の大半は千曲川の対岸にある駅名の由来ともなった長野県中野市立ヶ花地区の住民である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "立ケ花駅は、長野県長野市豊野町にある東日本旅客鉄道飯山線の駅である。ホームは線路と国道117号の旧道を挟んで位置する。",
+   "en": "Tategahana Station is a station on the Iiyama Line operated by JR East in the former town area now within Nagano, Nagano Prefecture. Its platforms are located on either side of the tracks and the old alignment of National Route 117.",
+   "quotes": [
+    "立ケ花駅（たてがはなえき）は、長野県長野市豊野町蟹沢にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "ホームからは線路と国道117号の旧道を挟んで位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "request station",
+    "ja": "中野市立ヶ花地区と旧豊野町の住民らの負担により設置された駅である。",
+    "en": "A station built at the expense of residents of Tategahana district in Nakano and of the former Toyono Town.",
+    "quotes": [
+     "中野市立ヶ花地区と旧豊野町の住民らの負担により設置された請願駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "立ケ花駅",
+    111045664
+   ],
+   [
+    "長野市",
+    112198369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%B8%82",
+    "revision": 112198369,
+    "revision_time": "2026-12-18T08:45:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代 - シナノから信濃国へ",
+     "歴史 / 中世 - 門前町の発展と相次ぐ戦乱",
+     "歴史 / 近世 - 繁栄と災害",
+     "歴史 / 近代 - 長野市の誕生",
+     "歴史 / 現代",
+     "歴史 / 沿革",
+     "歴史 / 「長野」という地名の由来"
+    ],
+    "qid": "Q128849",
+    "chars": 6140
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

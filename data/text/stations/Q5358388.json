@@ -2,7 +2,7 @@
  "station_id": "Q5358388",
  "name_ja": "西広島駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -374,6 +374,138 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "己斐駅",
+    "en": "Koie Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From Koie Station to Nishi-Hiroshima Station"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Nishi-Hiroshima Station opened in 1897 as Koie Station. Before the war, the district in western Hiroshima City was planned to be newly built as a station under the bullet train plan."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "西広島駅",
+  "kana": "にしひろしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "己斐駅から西広島駅へ",
+   "en": null,
+   "quotes": [
+    "1897年（明治30年）9月25日：山陽鉄道広島駅 - 徳山駅間延伸時に己斐駅（こいえき）として開設。旅客・貨物取扱開始。",
+    "1969年（昭和44年）10月1日：西広島駅（にしひろしまえき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "西広島駅は、1897年に己斐駅として開設された。広島市の西部にあたる己斐の地は、戦前には弾丸列車計画で新広島駅として新設される予定であった。",
+   "en": null,
+   "quotes": [
+    "1897年（明治30年）9月25日：山陽鉄道広島駅 - 徳山駅間延伸時に己斐駅（こいえき）として開設。旅客・貨物取扱開始。",
+    "なお、戦前の高速鉄道敷設計画である通称「弾丸列車」計画では当駅を「新広島駅」として新設する予定であったが、実現することは無かった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西広島駅は広島市西区己斐本町にあるJR西日本山陽本線の駅である。2022年11月20日に新駅舎が完成し、駅の南側には広島電鉄本線・宮島線の広電西広島（己斐）駅がある。",
+   "en": "Nishi-Hiroshima Station is a JR West San’yō Main Line station in Nishi Ward, Hiroshima. A new station building was completed on November 20, 2022. South of the station is a streetcar station on the city's main and Miyajima lines.",
+   "quotes": [
+    "西広島駅（にしひろしまえき）は、広島県広島市西区己斐本町一丁目にある西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "2022年（令和4年）11月20日：新駅舎完成。",
+    "駅の南側に広島電鉄本線・宮島線の広電西広島（己斐）駅があり、2号線（紙屋町・土橋方面 - 高須・古江・草津方面）が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2022,
+   "quote": "2022年（令和4年）11月20日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西広島駅",
+    112082608
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎とは、線路の上を跨ぐ形で造られた駅舎のことである。",
+     "quotes": [
+      "2020年（令和2年）1月31日：橋上駅舎化工事着手。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "己斐駅",
+     "en": "Koie Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "From Koie Station to Nishi-Hiroshima Station"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Nishi-Hiroshima Station opened in 1897 as Koie Station. In the prewar years, the district in the west of Hiroshima City was planned as the site of a new station under the bullet train plan."
+   }
+  ]
+ },
+ "retranslated": 2
 }

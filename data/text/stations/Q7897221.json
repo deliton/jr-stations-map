@@ -2,7 +2,7 @@
  "station_id": "Q7897221",
  "name_ja": "宇野駅",
  "town": "Q850335",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -529,5 +529,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宇野駅",
+  "kana": "うのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宇野駅の周りは、1980年代まで海に面した終着駅であり、四国へ向かう乗客が連絡船やホーバークラフトに乗り換える場所だった。1988年に瀬戸大橋が開通すると、宇野は列車の直通ルートから外れた。",
+   "en": "Until the 1980s, the area around Uno Station was a seaside terminus where passengers bound for Shikoku changed to ferries and hovercraft. When the Seto Ohashi Bridge opened in 1988, Uno was taken off the main through-train routes.",
+   "quotes": [
+    "1980年代までは、新幹線の岡山から快速電車で30分ほどの終着駅で、海に面していた。",
+    "四国へ向かう乗客が、列車ホームからそのままJRの連絡船やホーバークラフトに乗り換え、対岸の高松へ渡った。",
+    "しかし1988年（昭和63年）に瀬戸大橋が開通し、岡山からの列車は直接四国へ乗り入れるようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宇野駅は岡山県玉野市にあり、西日本旅客鉄道（JR西日本）の宇野線（宇野みなと線）の駅である。現在は主に1時間に1本の茶屋町への普通列車が発着する。",
+   "en": "Uno Station is in Tamano, Okayama Prefecture, and is a station on the Uno Line, which also goes by a second name. It is operated by JR West. Today it is mainly served by ordinary trains to Chayamachi, which run once an hour.",
+   "quotes": [
+    "宇野駅（うのえき）は、岡山県玉野市築港一丁目にある西日本旅客鉄道（JR西日本）宇野線（宇野みなと線）の駅。",
+    "30年以上経った現在、主に発着するのは1時間に1本の茶屋町への普通列車である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1994,
+   "quote": "1994年（平成6年）12月3日：北側（内陸方向）に建設していた新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇野駅",
+    111856089
+   ],
+   [
+    "玉野市",
+    112224896
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E9%87%8E%E5%B8%82",
+    "revision": 112224896,
+    "revision_time": "2026-12-20T09:31:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市の沿革年表",
+     "玉野市出身の著名人 / 歴史上の人物"
+    ],
+    "qid": "Q850335",
+    "chars": 893
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "四国連絡船の発着駅から今の駅へ",
+     "quotes": [
+      "1980年代までは、新幹線の岡山から快速電車で30分ほどの終着駅で、海に面していた。",
+      "四国へ向かう乗客が、列車ホームからそのままJRの連絡船やホーバークラフトに乗り換え、対岸の高松へ渡った。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

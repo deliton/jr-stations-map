@@ -2,7 +2,7 @@
  "station_id": "Q17220566",
  "name_ja": "あき亀山駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,5 +124,104 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "あき亀山駅は広島県広島市安佐北区亀山南にあり、西日本旅客鉄道可部線の終点である。旧可部線廃線区間を活用した駅である。",
+   "en": "Aki-Kameyama Station is in Asakita Ward, Hiroshima, Hiroshima Prefecture, and is the terminus of JR West's Kabe Line. It is a station that makes use of the discontinued section of the former Kabe Line.",
+   "quotes": [
+    "あき亀山駅（あきかめやまえき）は、広島県広島市安佐北区亀山南一丁目にある西日本旅客鉄道（JR西日本）可部線の駅。同線の終点である。駅番号はJR-B16。",
+    "旧・可部線廃線区間を活用したものであり、旧・可部線時代は400 m程可部駅方向に河戸駅があった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "あき亀山駅",
+    109387672
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "可部線延伸と旧可部線跡地の駅",
+     "quotes": [
+      "旧・可部線廃線区間を活用したものであり、旧・可部線時代は400 m程可部駅方向に河戸駅があった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は古代には可部付近まで海が入り込み、中世には太田川デルタの形成が始まった地域である。近世には干拓が進み、広島城下の発展とともに変化した。",
+     "quotes": [
+      "古代には太田川デルタは未だ形成されておらず、可部付近まで海が入り込んでいたと考えられている。",
+      "室町時代中期（1400年ごろ）にデルタが形成され始め、戦国時代（1500年ごろ）には現在の平和大通りあたり（長束から約4km）までに広がっ た。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "デルタ",
+     "text": "太田川デルタは、川が運んだ土砂が堆積して形成された三角州である。",
+     "quotes": [
+      "室町時代中期（1400年ごろ）にデルタが形成され始め、戦国時代（1500年ごろ）には現在の平和大通りあたり（長束から約4km）までに広がっ た。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは、たたら製鉄のために砂鉄を採取する方法である。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

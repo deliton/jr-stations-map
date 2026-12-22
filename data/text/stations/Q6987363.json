@@ -2,7 +2,7 @@
  "station_id": "Q6987363",
  "name_ja": "根岸駅",
  "town": "Q1205357",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -141,5 +141,101 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "根岸駅",
+  "kana": "ねぎしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "根岸駅の周りはほとんどが水田に囲まれており、所々に集落が点在する。",
+   "en": "Negishi Station is surrounded mostly by rice paddies, with hamlets scattered here and there.",
+   "quotes": [
+    "ほとんどが水田に囲まれており、所々に集落が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "根岸駅は東日本旅客鉄道（JR東日本）只見線の駅である。駅の周りは水田に囲まれ、所々に集落が点在する。",
+   "en": "Negishi Station is a station on the Tadami Line of JR East. The station is surrounded by rice paddies, with hamlets scattered here and there.",
+   "quotes": [
+    "根岸駅（ねぎしえき）は、福島県大沼郡会津美里町米田（よねた）字南地中甲（みなみちちゅうこう）にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "ほとんどが水田に囲まれており、所々に集落が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "只見線",
+    "reading": null,
+    "term_en": "Tadami Line",
+    "ja": "只見線は、東日本旅客鉄道（JR東日本）の駅がある路線である。",
+    "en": "The Tadami Line is a line with stations operated by JR East.",
+    "quotes": [
+     "東日本旅客鉄道（JR東日本）只見線の駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "千歳桜",
+    "reading": null,
+    "term_en": "",
+    "ja": "千歳桜は、県指定天然記念物であるベニヒガンザクラである。",
+    "en": "A red Higan cherry tree designated as a prefectural natural monument.",
+    "quotes": [
+     "千歳桜（県指定天然記念物）- ベニヒガンザクラであり、樹齢700年くらい。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "根岸駅 (福島県)",
+    111944744
+   ],
+   [
+    "会津美里町",
+    112197379
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津美里町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E7%BE%8E%E9%87%8C%E7%94%BA",
+    "revision": 112197379,
+    "revision_time": "2026-12-18T07:36:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E7%BE%8E%E9%87%8C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205357",
+    "chars": 111
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "根岸駅の周りの歴史",
+     "quotes": [
+      "1934年（昭和9年）11月1日：開業。旅客のみ取り扱い。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

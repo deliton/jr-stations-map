@@ -2,7 +2,7 @@
  "town_id": "Q838681",
  "name_ja": "常陸大宮市",
  "name_en": "Hitachiōmiya",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -81,7 +81,7 @@
   {
    "year": 2004,
    "ja": "那珂郡大宮町が山方町などを編入して常陸大宮町に改称し、市制施行して常陸大宮市となる",
-   "en": null,
+   "en": "A town absorbed a neighboring town and others, was renamed Hitachiōmiya Town, and gained city status to become Hitachiōmiya City.",
    "quote": "2004年（平成16年）10月16日 - 那珂郡大宮町が同郡山方町、美和村、緒川村、東茨城郡御前山村を編入し常陸大宮町に改称。即日市制施行し常陸大宮市となる。",
    "source": "S2"
   }
@@ -93,7 +93,9 @@
    "quotes": [
     "佐竹支配下の16世紀には水墨画家・雪村がこの地で生まれている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "16世紀に部垂城を中心とした佐竹氏一族の内乱、部垂の乱の舞台となった。",
@@ -101,7 +103,9 @@
    "quotes": [
     "同じく16世紀には、部垂城（同市北町・下町付近）を中心として佐竹氏一族の内乱・部垂の乱の舞台となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "部垂の乱の舞台",
+   "title_en": "Stage of a rebellion"
   },
   {
    "ja": "2011年3月11日の東北地方太平洋沖地震で、市内では震度6強の揺れが観測された。",
@@ -110,15 +114,19 @@
     "2011年（平成23年）",
     "3月11日 - 東北地方太平洋沖地震（東日本大震災）により、市内では震度6強の揺れを観測。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2011年東北地方太平洋沖地震の揺れ",
+   "title_en": null
   },
   {
    "ja": "大宮は南郷街道の宿場町として、また久慈川の水運を利用した交易の拠点として栄えた。",
-   "en": "The area prospered as a post town on Nangō Road and as a trading hub using water transport on the Kuji River.",
+   "en": "The town prospered as a post town on a road to the south and as a trading hub using river transport on the Kuji River.",
    "quotes": [
     "中心の大宮は南郷街道（南郷は現在の福島県塙町、道筋は水郡線にほぼ沿う）の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大宮の宿場町と水運",
+   "title_en": "The post town and river transport of the town"
   }
  ],
  "dropped": [
@@ -126,7 +134,21 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "The town absorbs a neighboring town and others, is renamed Hitachi-Ōmiya Town, and gains city status as Hitachiōmiya City."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Shaking from the 2011 Tōhoku Pacific Ocean Earthquake"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "雪村の生誕地"
+  }
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7426430",
  "name_ja": "里白石駅",
  "town": "Q1205700",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "里白石駅",
+  "kana": "さとしらいしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "里白石駅は1934年（昭和9年）12月4日に開業した駅である。駅の周辺は、1889年に石川郡浅川村が発足した地域である。",
+   "en": "Satoshiraishi Station opened on 4 December 1934. The area around the station is where a village was established in 1889.",
+   "quotes": [
+    "1934年（昭和9年）12月4日：開業。",
+    "1889年（明治22年）4月1日 - 町村制施行に伴い、浅川村・滝輪村・染村・福貴作村・畑田村・東大畑村・里白石村・中里村・松野入村・大草村・根岸村・袖山村・蓑輪村の区域をもって石川郡浅川村が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "里白石駅は福島県石川郡浅川町にある、JR東日本水郡線の駅である。駅前には商店が数軒ある。",
+   "en": "Satoshiraishi Station is in Asakawa, Fukushima Prefecture. It is a station on the JR East Suigun Line. There are several shops in front of the station.",
+   "quotes": [
+    "里白石駅（さとしらいしえき）は、福島県石川郡浅川町大字里白石字宿裏（しゅくうら）にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "駅前に商店が数軒ある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "里白石駅",
+    111938584
+   ],
+   [
+    "浅川町",
+    112197460
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浅川町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E5%B7%9D%E7%94%BA",
+    "revision": 112197460,
+    "revision_time": "2026-12-18T07:42:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%85%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1205700",
+    "chars": 307
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の歴史",
+     "quotes": [
+      "1934年（昭和9年）12月4日：開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5373899",
  "name_ja": "重富駅",
  "town": "Q407947",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -238,5 +238,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "重富駅",
+  "kana": "しげとみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鹿児島県初の鉄道路線と重富村",
+   "en": "Kagoshima Prefecture's First Railway Line and Shigetomi Village",
+   "quotes": [
+    "1901年（明治34年）、鹿児島県初の鉄道路線として、鹿児島線（当時）の国分駅（現在の隼人駅） - 鹿児島駅間が開業した当時から存在する歴史ある駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "重富駅は1901年に鹿児島県初の鉄道路線の開業とともに存在する歴史ある駅である。開業当時は帖佐駅が開設されるまで、重富村のほか帖佐村や山田村など周辺の村々から広く利用される駅であった。",
+   "en": "Shigetomi Station is a historic station that has existed since 1901, when the first railway line in Kagoshima Prefecture opened. At the time of opening, until Chōsa Station was built, it was widely used by people from Shigetomi Village as well as Chōsa Village and other surrounding villages.",
+   "quotes": [
+    "1901年（明治34年）、鹿児島県初の鉄道路線として、鹿児島線（当時）の国分駅（現在の隼人駅） - 鹿児島駅間が開業した当時から存在する歴史ある駅である。",
+    "このため帖佐駅が開設されるまでは、駅の所在する重富村だけではなく、帖佐村、山田村（重富村を含めて合併して現在の姶良市の旧姶良町地域）、東佐多浦村・西佐多浦村（吉田町を経て現在の鹿児島市）、蒲生村（現在の姶良市の旧蒲生町）から広く利用される駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Contracted-operation station",
+    "ja": "JR九州鉄道営業が駅業務を行う駅である。",
+    "en": "A station where JR Kyushu's railway operations handle the station duties.",
+    "quotes": [
+     "2015年（平成27年）3月13日までJR九州鉄道営業が駅業務を行う業務委託駅であったが"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "重富駅",
+    111572338
+   ],
+   [
+    "姶良市",
+    112228577
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姶良市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%B6%E8%89%AF%E5%B8%82",
+    "revision": 112228577,
+    "revision_time": "2026-12-20T14:44:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%B6%E8%89%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史時代",
+     "歴史 / 律令制度の確立と崩壊",
+     "歴史 / 豪族の割拠",
+     "歴史 / 南北朝の争乱と豪族の勢力争い",
+     "歴史 / 島津氏の支配の確立"
+    ],
+    "qid": "Q407947",
+    "chars": 6090
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "重富駅は姶良市脇元にあるJR九州日豊本線の駅で、特急「きりしま」の一部列車が停車する。2015年3月14日からは終日無人駅となったが、同年5月1日から姶良市によりNPO法人に業務委託され、昼間のみ窓口での乗車券販売が再開された。",
+     "quotes": [
+      "重富駅（しげとみえき）は、鹿児島県姶良市脇元にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+      "特急「きりしま」の一部列車が停車する。",
+      "しかし、地元の姶良市の判断で、JR経験者の所属するNPO法人に業務を委託して、5月1日から昼間のみ窓口での乗車券販売を再開した。"
+     ]
+    }
+   }
+  ]
+ }
 }

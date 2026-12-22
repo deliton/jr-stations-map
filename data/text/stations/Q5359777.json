@@ -2,7 +2,7 @@
  "station_id": "Q5359777",
  "name_ja": "暘谷駅",
  "town": "Q1184795",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,120 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "暘谷駅",
+  "kana": "ようこくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "暘谷駅の周りは日出町の中心地である。江戸時代には日出城があり、日出藩3万石の城下町として栄えた。",
+   "en": "Yōkoku Station is in the center of Hiji. In the Edo period, Hiji Castle stood here, and Hiji Domain, with 30,000 koku, prospered as a castle town.",
+   "quotes": [
+    "駅前は日出町の中心地で金融機関も概ね揃う。",
+    "江戸時代には日出城があり、日出藩3万石の城下町として栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "暘谷駅は大分県速見郡日出町にある、九州旅客鉄道（JR九州）日豊本線の駅である。駅前は日出町の中心地で金融機関も概ね揃う。",
+   "en": "Yōkoku Station is in Hiji, Ōita Prefecture, and is a station on the JR Kyushu Nippō Main Line. The area in front of the station is the center of Hiji, and most financial institutions are present.",
+   "quotes": [
+    "暘谷駅（ようこくえき）は、大分県速見郡日出町字佐尾にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "駅前は日出町の中心地で金融機関も概ね揃う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICカードSUGOCA",
+    "reading": null,
+    "term_en": "IC card SUGOCA",
+    "ja": "ICカードSUGOCAは、暘谷駅で2012年12月1日から利用が始まったICカードである。",
+    "en": "SUGOCA is an IC card that began use at Yōkoku Station on December 1, 2012.",
+    "quotes": [
+     "2012年（平成24年）12月1日：ICカードSUGOCAの利用を開始。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Contracted-operation station",
+    "ja": "業務委託駅は、2022年4月1日に簡易委託駅へと変更される前の駅の区分である。",
+    "en": "A contracted-operation station was a category of station that was changed to a simplified contracted station on April 1, 2022.",
+    "quotes": [
+     "4月1日：業務委託駅から簡易委託駅へと変更。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2016,
+   "quote": "4月15日：新駅舎及び自由通路が完成し、供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "暘谷駅",
+    110399033
+   ],
+   [
+    "日出町",
+    112228377
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日出町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%87%BA%E7%94%BA",
+    "revision": 112228377,
+    "revision_time": "2026-12-20T14:26:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%87%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1184795",
+    "chars": 212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業から無人駅・駅員配置駅への移行",
+     "quotes": [
+      "開業当時は無人駅であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "駅員が配置されていない駅である。",
+     "quotes": [
+      "開業当時は無人駅であった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

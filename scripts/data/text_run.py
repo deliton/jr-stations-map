@@ -210,6 +210,11 @@ def unchanged(previous: dict | None, job: dict) -> bool:
     return old == [(s["title"], s["revision"]) for s in job["sources"]]
 
 
+def pending(jobs: list[dict], towns: list[dict], out: Path) -> list[dict]:
+    stations = [job for job in jobs if not unchanged(read_json(out / "stations" / f"{job['station']['id']}.json"), job)]
+    return stations + [job for job in towns if not unchanged(read_json(out / "towns" / f"{job['id']}.json"), job)]
+
+
 def translated(record: dict, ja: dict, en: dict, names: dict, sources: list[dict]) -> dict:
     problem = text_ai.translation_problem(ja, en)
     if problem:
@@ -262,6 +267,23 @@ def write_prompt(folder: Path, name: str, job: dict) -> None:
     request = job["rewrite"]
     text = f"# system\n{request['system']}\n\n# user\n{request['messages'][0]['content']}\n"
     (folder / f"{name}.txt").write_text(text, encoding="utf-8")
+
+
+def write_prompts(folder: Path | None, jobs: list[dict], towns: list[dict]) -> None:
+    if not folder:
+        return
+    for job in jobs:
+        write_prompt(folder, job["station"]["id"], job)
+    for job in towns:
+        write_prompt(folder, f"town-{job['id']}", job)
+
+
+def write_report(path: Path | None, text: str) -> None:
+    if path:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(text, encoding="utf-8")
+    else:
+        print(text)
 
 
 def report_row(job: dict, status: str) -> str:
@@ -426,7 +448,7 @@ def run(args: argparse.Namespace, request=None) -> int:
     )
     jobs = [job for job in prepared if job is not None]
     towns = town_jobs(jobs)
-    total = sum(job["estimate"]["usd"] for job in [*jobs, *towns])
+    total = sum(job["estimate"]["usd"] for job in pending(jobs, towns, args.out))
     if args.mode == "live" and total > args.max_usd:
         raise SystemExit(f"estimated ${total:.2f} is above --max-usd {args.max_usd:.2f}")
     model = make_model(args.mode, args.replies, args.save_replies)
@@ -445,11 +467,7 @@ def run(args: argparse.Namespace, request=None) -> int:
 
     statuses = parallel(guarded(station_step, errors, lambda job: job["station"]["id"]), jobs, args.workers, "stations")
     town_statuses = parallel(guarded(town_step, errors, lambda job: job["id"]), towns, args.workers, "towns")
-    if args.prompts:
-        for job in jobs:
-            write_prompt(args.prompts, job["station"]["id"], job)
-        for job in towns:
-            write_prompt(args.prompts, f"town-{job['id']}", job)
+    write_prompts(args.prompts, jobs, towns)
     text = report(
         jobs,
         [status or "error" for status in statuses],
@@ -457,12 +475,9 @@ def run(args: argparse.Namespace, request=None) -> int:
         args.mode,
         (towns, [status or "error" for status in town_statuses]),
     )
+    text += f"Estimated cost of the calls this run needs: ${total:.2f} (text that is current is not called again).\n"
     text += report_notes(settings["unmatched"], errors, model)
-    if args.report:
-        args.report.parent.mkdir(parents=True, exist_ok=True)
-        args.report.write_text(text, encoding="utf-8")
-    else:
-        print(text)
+    write_report(args.report, text)
     return 0
 
 

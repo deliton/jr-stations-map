@@ -2,7 +2,7 @@
  "station_id": "Q3611066",
  "name_ja": "玉造温泉駅",
  "town": "Q207321",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -254,5 +254,101 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "玉造温泉駅",
+  "kana": "たまつくりおんせんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "玉造温泉駅は、1909年に鉄道院山陰本線の松江駅から宍道駅までの延伸により湯町駅として開設された。山陰地方の屈指の温泉どころ、玉造温泉への玄関口の駅である。",
+   "en": "Tamatsukuri-Onsen Station opened in 1909 as Yumachi Station when the Railway Agency extended the San'in Main Line from Matsue Station to Shinji Station. It is the gateway station to Tamatsukuri Onsen, one of the foremost hot spring resorts in the San'in region.",
+   "quotes": [
+    "1909年（明治42年）11月7日：鉄道院山陰本線松江駅 - 宍道駅間延伸により、湯町駅（ゆまちえき）として開設。旅客・貨物取扱開始。",
+    "山陰地方の屈指の温泉どころ、玉造温泉への玄関口の駅であるため特急「やくも」・「スーパーまつかぜ」および「スーパーおき」は朝や日中を中心に一部が停車するが、寝台特急「サンライズ出雲」および平日朝の木次発松江行快速列車は通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "玉造温泉駅は島根県松江市玉湯町湯町にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。2023年4月1日から無人化されている。",
+   "en": "Tamatsukuri-Onsen Station is in Matsue, Shimane Prefecture, and is a station on the San'in Main Line operated by JR West. It has been unstaffed since April 1, 2023.",
+   "quotes": [
+    "玉造温泉駅（たまつくりおんせんえき）は、島根県松江市玉湯町湯町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。事務管コードは▲640736。",
+    "2023年（令和5年）\n3月31日：窓口の営業を終了。\n4月1日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "玉湯町",
+    "reading": null,
+    "term_en": "",
+    "ja": "玉湯町は、松江市の旧町であり、玉造温泉駅の所在地である。",
+    "en": "This former town is now part of Matsue and is the location of Tamatsukuri-Onsen Station.",
+    "quotes": [
+     "旧玉湯町の中心部であり旧玉湯町役場の松江市役所玉湯支所に近い位置にある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玉造温泉駅",
+    111360697
+   ],
+   [
+    "松江市",
+    112224760
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松江市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%B1%9F%E5%B8%82",
+    "revision": 112224760,
+    "revision_time": "2026-12-20T09:23:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q207321",
+    "chars": 4438
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開設と温泉の玄関口としての歴史",
+     "quotes": [
+      "1909年（明治42年）11月7日：鉄道院山陰本線松江駅 - 宍道駅間延伸により、湯町駅（ゆまちえき）として開設。旅客・貨物取扱開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2012,
+     "quote": "2012年（平成24年）9月26日：屋根が銅板ぶきの神社風駅舎にリニューアルされる。"
+    }
+   }
+  ]
+ }
 }

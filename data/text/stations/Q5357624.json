@@ -2,7 +2,7 @@
  "station_id": "Q5357624",
  "name_ja": "下土狩駅",
  "town": "Q1204459",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下土狩駅",
+  "kana": "しもとがりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "下土狩駅は、長泉町にあるJR東海御殿場線の駅である。2017年に減築建替のうえ新駅舎の供用が開始された。",
+   "en": "Shimo-Togari Station is a station on the Gotemba Line operated by JR Central, in Nagaizumi. In 2017, the station building was rebuilt at a reduced size, and the new station building began service.",
+   "quotes": [
+    "下土狩駅（しもとがりえき）は、静岡県駿東郡長泉町下土狩にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+    "2017年（平成29年）2月12日：減築建替のうえ新駅舎を供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）2月12日：減築建替のうえ新駅舎を供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下土狩駅",
+    112149271
+   ],
+   [
+    "長泉町",
+    112200538
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長泉町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B3%89%E7%94%BA",
+    "revision": 112200538,
+    "revision_time": "2026-12-18T11:48:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E6%B3%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204459",
+    "chars": 518
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三島駅から下土狩駅へ改称",
+     "quotes": [
+      "1934年（昭和9年）10月1日：下土狩駅に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1889年の東海道本線開通時、長泉村には駅が設置されなかった。1898年、東海道本線と豆相鉄道線の分岐駅として三島駅が開設された。",
+     "quotes": [
+      "1889年（明治22年）に御殿場線が東海道本線の一部として開通したとき、長泉村（長泉町の前身）に駅は設置されなかった。",
+      "東海道本線と豆相鉄道線の分岐駅が長泉村に開設されることになった。"
+     ]
+    }
+   }
+  ]
+ }
 }

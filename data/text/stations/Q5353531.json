@@ -2,7 +2,7 @@
  "station_id": "Q5353531",
  "name_ja": "東金駅",
  "town": "Q637913",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,5 +300,108 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東金駅",
+  "kana": "とうがねえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "東金駅は千葉県東金市にあり、東日本旅客鉄道（JR東日本）東金線の駅である。駅の東側には市役所や官庁などの公共施設が集中しており、東金市の商業中心地へ置き換わっている。",
+   "en": "Tōgane Station is located in Tōgane, Chiba Prefecture, and is a station on the Tōgane Line of JR East. On the east side of the station, public facilities such as the city hall and government offices are concentrated, and they have taken the place of Tōgane's commercial center.",
+   "quotes": [
+    "東金駅（とうがねえき）は、千葉県東金市東金にある、東日本旅客鉄道（JR東日本）東金線の駅である。",
+    "駅の東側には市役所や官庁などの公共施設が集中しているが、古くからある駅前商店街は西口側にあり、南東側に東金ショッピングセンター サンピアがある。",
+    "駅東側から国道126号バイパスまでの区域が東金市の商業中心地へ置き換わっており、特に国道126号バイパス沿いは大型商業施設（ロードサイド店舗）が年々増えている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "房総鉄道",
+    "reading": null,
+    "term_en": "Former railway company",
+    "ja": "房総鉄道は東金駅を開業させた鉄道会社であり、1907年に国に買収された。",
+    "en": "The railway company that opened Tōgane Station was nationalized by the state in 1907.",
+    "quotes": [
+     "1900年（明治33年）6月30日：房総鉄道の駅として開業。旅客・貨物取扱い。開業当初は終着駅であった。",
+     "1907年（明治40年）9月1日：房総鉄道が買収され、国有鉄道の駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "九十九里鉄道",
+    "reading": null,
+    "term_en": "Renamed former tramway company",
+    "ja": "九十九里鉄道は1926年に東金駅へ接続した九十九里軌道が、1932年に社名を変更したものである。",
+    "en": "The railway company was formed when a tramway company that connected to Tōgane Station in 1926 changed its name in 1932.",
+    "quotes": [
+     "1926年（大正15年）11月25日：九十九里軌道が当駅から片貝駅（のちの上総片貝駅）まで開通する。",
+     "1932年（昭和7年）3月24日：九十九里軌道が九十九里鉄道に社名を変更する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東金駅",
+    111838027
+   ],
+   [
+    "東金市",
+    111849979
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東金市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E9%87%91%E5%B8%82",
+    "revision": 111849979,
+    "revision_time": "2026-11-21T12:16:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E9%87%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表"
+    ],
+    "qid": "Q637913",
+    "chars": 998
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "房総鉄道の開業と九十九里鉄道の歴史",
+     "quotes": [
+      "1926年（大正15年）11月には当駅に九十九里軌道（のちの九十九里鉄道）が接続し、九十九里海岸沿いの片貝駅までを結んだ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東金駅の周辺は山武地域の中心都市である東金市の中心部である。明治時代に房総鉄道の駅として開業し、以後は東金線の駅として鉄道網の一角を担ってきた。",
+     "quotes": [
+      "山武地域一帯における中心都市の東金市中心部に位置する。",
+      "開業したのは1900年（明治33年）6月のことで、日本では早い部類に属している。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

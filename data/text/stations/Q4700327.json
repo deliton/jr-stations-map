@@ -2,7 +2,7 @@
  "station_id": "Q4700327",
  "name_ja": "赤瀬駅",
  "town": "Q861262",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,7 +190,114 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Akase Station is a station on the Misumi Line (Amakusa Misumi Line) of JR Kyushu in Uto, Kumamoto Prefecture. It stands in the mountains by the sea. Because the station is unstaffed all day, fares are collected on the train."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "あまくさみすみ線",
+    "en": "Amakusa Misumi Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Akase Station is a station on JR Kyushu's Misumi Line (Amakusa Misumi Line) in Uto, Kumamoto Prefecture. It stands in the mountains by the sea. Because it is unstaffed all day, fares are collected on the train."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Akase Station is a station on JR Kyushu's Misumi Line (Amakusa Misumi Line) in Uto, Kumamoto Prefecture. Because it is unstaffed all day, fares are collected on the train. Currently, few people use it throughout the year."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "赤瀬駅",
+  "kana": "あかせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "海水浴客のための停車場から始まった赤瀬駅",
+   "en": "Akase Station, which began as a stop for seaside bathers",
+   "quotes": [
+    "赤瀬簡易停車場として鉄道院が開設（海水浴客のための停車場。季節営業）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "赤瀬駅の周りは海ぎりぎりまで山が迫る山中である。かつて近隣の赤瀬海水浴場が賑わっていた頃は、夏季の乗降客が多かった。",
+   "en": "Akase Station sits in the mountains, where hills run right down almost to the sea. When the nearby Akase beach was busy, many passengers got on and off in summer.",
+   "quotes": [
+    "この辺りは海ぎりぎりまで山が迫っている。",
+    "海際の山中に存在し、かつて近隣の赤瀬海水浴場が賑わっていた頃は、夏季の乗降客は多かったが、現在は年間を通して利用者は少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "赤瀬駅は熊本県宇土市にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。終日無人駅のため、運賃は列車内で収受する。現在は年間を通して利用者は少ない。",
+   "en": null,
+   "quotes": [
+    "赤瀬駅（あかせえき）は、熊本県宇土市赤瀬町にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
+    "終日無人駅のため運賃収受は列車内で行う。",
+    "海際の山中に存在し、かつて近隣の赤瀬海水浴場が賑わっていた頃は、夏季の乗降客は多かったが、現在は年間を通して利用者は少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤瀬駅",
+    110266318
+   ],
+   [
+    "宇土市",
+    112228007
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇土市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%B8%82",
+    "revision": 112228007,
+    "revision_time": "2026-12-20T13:57:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9C%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 宇土市発足以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861262",
+    "chars": 1220
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "あまくさみすみ線",
+     "en": "Amakusa Misumi Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Akase Station is in Uto, Kumamoto Prefecture, and is served by the Misumi Line (Amakusa Misumi Line) of JR Kyushu. The station is unstaffed all day, so fares are paid on board the train. Few people use it throughout the year."
+   }
+  ]
+ },
+ "retranslated": 2
 }

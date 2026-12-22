@@ -2,7 +2,7 @@
  "station_id": "Q7069914",
  "name_ja": "布師田駅",
  "town": "Q200251",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "布師田駅",
+  "kana": "ぬのしだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国分川の橋梁架け替えと移転",
+   "en": "Bridge replacement over the Kokubu River and relocation",
+   "quotes": [
+    "2003年（平成15年）3月7日：国分川の橋梁架け替えと同時に移転、高架駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "布師田駅は高知県高知市布師田にある、JR四国土讃線の駅である。駅番号はD42である。",
+   "en": "Nunoshida Station is a station on the Dosan Line operated by JR Shikoku, located in Nunoshida, Kōchi, Kōchi Prefecture. Its station number is D42.",
+   "quotes": [
+    "布師田駅（ぬのしだえき）は、高知県高知市布師田にある、四国旅客鉄道（JR四国）土讃線の駅である。駅番号はD42。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "布師田駅",
+    111451096
+   ],
+   [
+    "高知市",
+    112225938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高知市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%B8%82",
+    "revision": 112225938,
+    "revision_time": "2026-12-20T10:53:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%9F%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q200251",
+    "chars": 2755
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅の周辺は、1942年に編入された布師田村の地域である。",
+     "quotes": [
+      "1942年（昭和17年）6月1日 - 長岡郡三里村・五台山村・高須村、土佐郡鴨田村・布師田村・一宮村・朝倉村、吾川郡長浜町・浦戸村・御畳瀬村を編入。面積133.12 km2となる。年末の人口141,619人（1,046人/km2）。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2003,
+     "quote": "2003年（平成15年）3月7日：国分川の橋梁架け替えと同時に移転、高架駅となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

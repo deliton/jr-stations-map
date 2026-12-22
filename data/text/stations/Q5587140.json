@@ -2,7 +2,7 @@
  "station_id": "Q5587140",
  "name_ja": "後三年駅",
  "town": "Q1349377",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -159,5 +159,84 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "後三年駅",
+  "kana": "ごさんねんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "後三年の役の古戦場に由来する駅",
+   "en": "Station named after a battlefield of the Gosannen War",
+   "quotes": [
+    "周辺一帯が後三年の役の古戦場であったことによる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "後三年駅は秋田県仙北郡美郷町にあり、JR東日本奥羽本線の駅である。",
+   "en": "Gosannen Station is located in Misato, Akita Prefecture, and is a station on the Ōu Main Line operated by JR East.",
+   "quotes": [
+    "後三年駅（ごさんねんえき）は、秋田県仙北郡美郷町飯詰字東山本にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2012,
+   "quote": "12月22日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "後三年駅",
+    109227858
+   ],
+   [
+    "美郷町 (秋田県)",
+    112196958
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美郷町 (秋田県)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E9%83%B7%E7%94%BA_%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29",
+    "revision": 112196958,
+    "revision_time": "2026-12-18T06:59:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E9%83%B7%E7%94%BA+%28%E7%A7%8B%E7%94%B0%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治期の沿革",
+     "歴史 / 昭和期の沿革",
+     "歴史 / 平成の大合併",
+     "出身・関連著名人 / 歴史上の人物"
+    ],
+    "qid": "Q1349377",
+    "chars": 1820
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺一帯は後三年の役の古戦場であり、駅名はこの戦乱に由来する。義家と清原氏が戦った舞台に近い場所である。",
+     "quotes": [
+      "周辺一帯が後三年の役の古戦場であったことによる。",
+      "義家と戦った清原氏の拠点・金沢柵は、当駅の東約3kmに位置する。"
+     ]
+    }
+   }
+  ]
+ }
 }

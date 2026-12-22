@@ -2,7 +2,7 @@
  "station_id": "Q5353428",
  "name_ja": "いわき駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -510,5 +510,53 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "いわき駅は旧平市の中心駅であり、1994年に平駅から現在の駅名に変更された。",
+   "en": "Iwaki Station is the central station of the former city, and in 1994 it changed its name from Taira Station to its current name.",
+   "quotes": [
+    "旧平市の中心駅であり、1994年に平駅から現在の駅名に変更した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "いわき駅は福島県いわき市にあるJR東日本の駅であり、いわき市の中心駅である。駅周辺はいわき市の中心地区として駅南側に繁華街が広がる。",
+   "en": "Iwaki Station is a station of JR East in Iwaki, Fukushima Prefecture, and the central station of Iwaki. The area around the station is Iwaki's central district, with a busy entertainment district spreading on the south side of the station.",
+   "quotes": [
+    "いわき駅（いわきえき）は、福島県いわき市平字田町（たいらあざたまち）にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅周辺はいわき市の中心地区として駅南側に繁華街が広がり、福島県浜通り最大のターミナル駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "いわき駅",
+    111828352
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平駅から現在の駅名へ改称",
+     "quotes": [
+      "旧平市の中心駅であり、1994年に平駅から現在の駅名に変更した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

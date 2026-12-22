@@ -2,7 +2,7 @@
  "station_id": "Q5618867",
  "name_ja": "群馬原町駅",
  "town": "Q1203419",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,7 +279,92 @@
     ],
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A barrier is located in a district of Higashiagatsuma Town. A well-known outlaw, familiar from kōdan storytelling, is captured at this barrier and crucified."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "群馬原町駅",
+  "kana": "ぐんまはらまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東吾妻町の坂上地区大字大戸には関所があった。講談などで知られる「国定忠治」が大戸の関所で捕らえられ、磔に処された。",
+   "en": "Sakakami district in Higashiagatsuma has a checkpoint in Ōto. A famous outlaw known from popular storytelling was captured at the Ōto checkpoint and executed by crucifixion.",
+   "quotes": [
+    "坂上地区の大字大戸には関所があった。",
+    "この大戸の関所で講談などで知られる「国定忠治」が捕らえられ、磔に処された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "群馬原町駅は群馬県吾妻郡東吾妻町にある、JR東日本吾妻線の駅である。現在の駅舎は2004年2月に供用が開始された。",
+   "en": "Gunma-Haramachi Station is a JR East station on the Agatsuma Line in Higashiagatsuma, Gunma Prefecture. The current station building opened in February 2004.",
+   "quotes": [
+    "群馬原町駅（ぐんまはらまちえき）は、群馬県吾妻郡東吾妻町大字原町にある、東日本旅客鉄道（JR東日本）吾妻線の駅である。",
+    "2004年（平成16年）2月：開業以来の木造駅舎を改築、現在の駅舎の供用が開始される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）2月：開業以来の木造駅舎を改築、現在の駅舎の供用が開始される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "群馬原町駅",
+    110002991
+   ],
+   [
+    "東吾妻町",
+    112085963
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東吾妻町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%BE%E5%A6%BB%E7%94%BA",
+    "revision": 112085963,
+    "revision_time": "2026-12-09T12:31:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%90%BE%E5%A6%BB%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203419",
+    "chars": 209
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東吾妻町の中心駅の歴史",
+     "quotes": [
+      "東吾妻町の中心駅で、特急「草津」のうち定期列車が停車していたが、2017年3月4日のダイヤ改正より、特急通過駅となった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

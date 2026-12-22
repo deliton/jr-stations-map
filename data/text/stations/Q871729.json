@@ -2,7 +2,7 @@
  "station_id": "Q871729",
  "name_ja": "上川口駅",
  "town": "Q3355306",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上川口駅",
+  "kana": "かみかわぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "播但線支線の開通時に開設された駅",
+   "en": "Station opened when the Bantan Line branch opened",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線支線福知山駅 - 和田山駅開通時に開設、客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "福知山市は古代から多数の古墳が出土する地であり、近代には京阪神と舞鶴港をつなぐ交通の中継地点となった。",
+   "en": "Fukuchiyama City has many ancient burial mounds unearthed since ancient times, and in modern times it became a transport hub connecting the Keihanshin area with a nearby port.",
+   "quotes": [
+    "綾部市や舞鶴市など周辺の地域を含め、この地では考古学上貴重な資料ともなる大小さまざまな多数の古墳や副葬品などが出土している。",
+    "このとき日本は日露戦争を控え、京阪神と日本有数の軍港である舞鶴港をつなぐ交通網の普及が急がれたことから、福知山はその中継地点として国鉄福知山線と山陰本線の敷設が行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "松平検地",
+    "reading": null,
+    "term_en": "land survey of the Fukuchiyama domain",
+    "ja": "慶安2年に福知山藩に入った松平忠房が行った検地で、地租改正まで福知山の土地制度の基準となった検地である。",
+    "en": "A land survey carried out in 1649 by the lord who entered Fukuchiyama Domain, which became the standard for land systems in Fukuchiyama until the land tax reform.",
+    "quotes": [
+     "その間、慶安2年（1649年）に福知山藩に入った松平忠房が行った検地は、地租改正が行われるまで福知山の土地制度の基準となったためこれを松平検地と呼ばれる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上川口駅",
+    110933959
+   ],
+   [
+    "福知山市",
+    112203622
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福知山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%B8%82",
+    "revision": 112203622,
+    "revision_time": "2026-12-18T16:22:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E7%9F%A5%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q3355306",
+    "chars": 6071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "上川口駅は京都府福知山市にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。駅周辺には立原郵便局、国道9号、姫髪山、長安寺がある。",
+     "quotes": [
+      "上川口駅（かみかわぐちえき）は、京都府福知山市字上小田にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "立原郵便局（ゆうちょ銀行ATM併設）",
+      "国道9号",
+      "姫髪山",
+      "長安寺"
+     ]
+    }
+   }
+  ]
+ }
 }

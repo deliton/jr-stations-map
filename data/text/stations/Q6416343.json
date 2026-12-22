@@ -2,7 +2,7 @@
  "station_id": "Q6416343",
  "name_ja": "桐生駅",
  "town": "Q634022",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -423,5 +423,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "桐生駅",
+  "kana": "きりゅうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "桐生の織物業と歩んだ駅",
+   "en": "The Station That Grew with Kiryū's Textile Industry",
+   "quotes": [
+    "織物業はその後の桐生の発展の基盤となり、現在に至っている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは桐生市の中心商業地であり、絹織物業が栄えた地域である。",
+   "en": "The area around the station is the central commercial district of Kiryū City and a region where the silk weaving industry flourished.",
+   "quotes": [
+    "桐生駅と西桐生駅の東側一帯が桐生市の中心商業地であり、末広町通り、新川橋通り、本町通りを中心として服飾専門店や飲食店が集積している。",
+    "養蚕業・絹織物業がこの地域において栄えた理由については諸説があるが、中央（大和地方）からその技術を持った人々が移り住んだ結果という説が最も有力である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "桐生駅は群馬県桐生市にある駅で、JR東日本の両毛線とわたらせ渓谷鐵道わたらせ渓谷線が乗り入れる。現在の駅舎は三代目である。",
+   "en": "Kiryū Station is a station in Kiryū City, Gunma Prefecture, where the Ryōmō Line of JR East and a line of a local railway company run through. The current station building is the third one.",
+   "quotes": [
+    "桐生駅（きりゅうえき）は、群馬県桐生市末広町にある、東日本旅客鉄道（JR東日本）・わたらせ渓谷鐵道の駅。",
+    "JR東日本の両毛線とわたらせ渓谷鐵道わたらせ渓谷線が乗り入れ、接続駅となっている。",
+    "10月16日：1・2番線高架化。三代目駅舎（現駅舎）完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "共同使用駅",
+    "reading": null,
+    "term_en": "Joint-use station",
+    "ja": "JR・わたらせ渓谷鐵道の共同使用駅（管轄はJR東日本）である。",
+    "en": "A station shared by JR and a local railway, managed by JR East.",
+    "quotes": [
+     "JR・わたらせ渓谷鐵道の共同使用駅（管轄はJR東日本）である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1985,
+   "quote": "10月16日：1・2番線高架化。三代目駅舎（現駅舎）完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桐生駅",
+    111544895
+   ],
+   [
+    "桐生市",
+    111873003
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桐生市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%90%E7%94%9F%E5%B8%82",
+    "revision": 111873003,
+    "revision_time": "2026-11-23T05:36:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%90%E7%94%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q634022",
+    "chars": 1649
+   }
+  ],
+  "dropped": []
+ }
 }

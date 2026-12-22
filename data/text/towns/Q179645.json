@@ -2,7 +2,7 @@
  "town_id": "Q179645",
  "name_ja": "新宿区",
  "name_en": "Shinjuku",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -133,11 +133,13 @@
  "highlights": [
   {
    "ja": "1698年に甲州街道の新たな宿場町として内藤新宿が開かれた。",
-   "en": null,
+   "en": "In 1698, Naito Shinjuku was opened as a new post town on the Koshu Kaido.",
    "quotes": [
     "その名前の由来は、1698年に甲州街道の新たな宿場町として、信州高遠藩内藤若狭守の下屋敷に「内藤新宿（四谷内藤新宿とも）」が開かれたことによる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1898年に淀橋浄水場が通水し、神田・日本橋地区への給水が始まる。",
@@ -145,7 +147,9 @@
    "quotes": [
     "1898年（明治31年）12月1日：淀橋浄水工場（淀橋浄水場）通水。神田・日本橋地区に給水開始。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "淀橋浄水場の通水",
+   "title_en": "Water flows through Yodobashi Water Purification Plant"
   },
   {
    "ja": "1967年に新宿駅構内で貨物列車が衝突し、中央線が丸1日ストップした。",
@@ -154,7 +158,9 @@
     "1967年（昭和42年）8月8日新宿駅構内で、渡り線を通過中の中央線立川行き貨物列車（米軍基地への燃料輸送列車）の側面に、中央線上りの浜川崎行き貨物列車が停止信号を盲進し衝突。",
     "中央線は丸1日ストップした。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "新宿駅の貨物列車衝突",
+   "title_en": "Freight train collision at Shinjuku Station"
   }
  ],
  "dropped": [
@@ -164,5 +170,14 @@
    "item": "In 1698, a new post town on the Kōshū highway opened."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "内藤新宿の開設"
+  }
+ ],
+ "retranslated": 1
 }

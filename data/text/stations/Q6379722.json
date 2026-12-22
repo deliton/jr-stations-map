@@ -2,7 +2,7 @@
  "station_id": "Q6379722",
  "name_ja": "川崎新町駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,107 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川崎新町駅",
+  "kana": "かわさきしんまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南武鉄道の貨物駅から旅客駅へ",
+   "en": "From Freight Station to Passenger Station",
+   "quotes": [
+    "3月25日：南武鉄道の貨物駅として開設。",
+    "4月10日：旅客取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "川崎新町駅の周辺は、多摩川沿いの低地が海底だった地域であり、二ヶ領用水の完成により水田が広がった地域である。",
+   "en": "The area around Kawasaki-Shimmachi Station is a lowland along the river that was once seabed, and it became rice paddies after the irrigation canal was completed.",
+   "quotes": [
+    "多摩川沿いや臨海部の低地はかつて海底だった場所が多く、多摩川の堆積作用や海面の低下により徐々に陸地化が進んだ。",
+    "慶長16年（1611年）には小泉次大夫の指揮により二ヶ領用水が完成、中野島から大師・大島に至る多摩川流域平野のほぼ全域を流れ、農業生産力の向上をもたらした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "川崎新町駅は、神奈川県川崎市川崎区にあるJR東日本南武線（南武支線）の駅である。2022年3月1日から無人駅となっている。",
+   "en": "Kawasaki-Shimmachi Station is a railway station in Kawasaki Ward, Kawasaki, Kanagawa Prefecture, on the Nambu Line of JR East, which runs as a branch line. Since 1 March 2022, it has been an unstaffed station.",
+   "quotes": [
+    "川崎新町駅（かわさきしんまちえき）は、神奈川県川崎市川崎区渡田山王町にある、東日本旅客鉄道（JR東日本）南武線（南武支線）の駅である。",
+    "3月1日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "小田操車場",
+    "reading": "おたそうしゃじょう",
+    "term_en": "marshalling yard",
+    "ja": "小田操車場は、1943年に並行する東海道本線貨物支線に開設された操車場である。",
+    "en": "The Ota Sōshajō was opened in 1943 on the freight branch of the Tōkaidō Main Line that runs alongside it.",
+    "quotes": [
+     "1943年（昭和18年）9月14日 : 並行する東海道本線貨物支線に小田操車場（おたそうしゃじょう）を開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "二ヶ領用水",
+    "reading": null,
+    "term_en": "irrigation canal",
+    "ja": "二ヶ領用水は、慶長16年に小泉次大夫の指揮により完成した用水である。",
+    "en": "The irrigation canal was completed in 1611 under the direction of a local leader.",
+    "quotes": [
+     "慶長16年（1611年）には小泉次大夫の指揮により二ヶ領用水が完成、中野島から大師・大島に至る多摩川流域平野のほぼ全域を流れ、農業生産力の向上をもたらした。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川崎新町駅",
+    110567322
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": []
+ }
 }

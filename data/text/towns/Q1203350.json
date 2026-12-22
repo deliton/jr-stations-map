@@ -2,7 +2,7 @@
  "town_id": "Q1203350",
  "name_ja": "白川町",
  "name_en": "Shirakawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -107,7 +107,9 @@
    "quotes": [
     "1570～1572年（元亀年間）苗木城では領主が遠山友勝・遠山友忠と一年の内に相次いで代わったため人心が乱れて一揆が勃発し、白川村の安江三内、赤河村の纐纈次左衛門らが反乱をおこしたが厳しく鎮圧された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "苗木城領主の交代と白川村の反乱",
+   "title_en": "Change of lord of Nagiso Castle and rebellion in Shirakawa Village"
   },
   {
    "ja": "1870年に苗木藩庁が廃仏毀釈により領内の寺院を廃寺とし、黒川村の正法寺などが廃寺となった。",
@@ -115,9 +117,41 @@
    "quotes": [
     "1870年（明治）3年　9月27日、苗木藩庁は、廃仏毀釈により、領内の寺院を廃寺とし、その寺僧たちに還俗を申し付け、黒川村の正法寺、赤河村の昌寿寺、犬地村の積善寺、切井村の龍気寺が廃寺となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "苗木藩庁の廃仏毀釈と寺院の廃寺",
+   "title_en": "Haibutsu kishaku and temple closures at the Nagiso domain office"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "加茂",
+    "en": "Kamo"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "白川町",
+    "en": "Shirakawa"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "With the enforcement of the town and village system, Nishishirakawa Village, Sohara Village, Kurokawa Village and Sami Village in Kamo, and Sakanohigashi Village in Mugi, are established."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Shirakawa Town merges Kurokawa Village, Sami Village and Sohara Village, and the new Shirakawa Town is launched."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

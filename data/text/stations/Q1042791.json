@@ -2,7 +2,7 @@
  "station_id": "Q1042791",
  "name_ja": "安治川口駅",
  "town": "Q86735396",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,7 +273,7 @@
  ],
  "about": {
   "ja": "安治川口駅は、大阪府大阪市此花区にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）桜島線（JRゆめ咲線）の駅である。駅番号はJR-P15である。",
-  "en": "Ajikawaguchi Station is a station of JR West and the Japan Freight Railway Company on the Sakurajima Line (JR Yumesaki Line) in Konohana Ward, Osaka, Osaka Prefecture. Its station number is JR-P15.",
+  "en": "Ajikawaguchi Station is located in Konohana Ward, Osaka, Osaka Prefecture, and is a station on the line operated by JR West and Japan Freight Railway (JR Freight), known as the JR Yumesaki Line. Its station number is JR-P15.",
   "quotes": [
    "安治川口駅（あじかわぐちえき）は、大阪府大阪市此花区島屋六丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）桜島線（JRゆめ咲線）の駅である。",
    "駅番号はJR-P15。"
@@ -379,5 +379,81 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安治川口駅",
+  "kana": "あじかわぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西成鉄道の開業と駅の設置",
+   "en": "Opening of a Railway Line and Station Setup",
+   "quotes": [
+    "1898年（明治31年）4月5日：西成鉄道が大阪駅 - 安治川口駅間で開業した際に設置。旅客および貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある島屋は、元は西成郡島屋新田・恩貴島新田・南新田のそれぞれ一部である。宝暦年間に島屋市兵衛によって新田開発が行われた。",
+   "en": "The station's Shimaya area was originally part of three former reclaimed fields in the area. Between 1751 and 1764, a local developer carried out the reclamation work.",
+   "quotes": [
+    "元は西成郡島屋新田・恩貴島新田・南新田のそれぞれ一部。",
+    "宝暦年間（1751年-1763年）に島屋市兵衛によって新田開発が行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は大阪府大阪市此花区にあり、西日本旅客鉄道と日本貨物鉄道の桜島線（JRゆめ咲線）の駅である。",
+   "en": "The station is located in Konohana Ward, Osaka, Osaka Prefecture, and is a station on the line operated by JR West and Japan Freight Railway (JR Freight), known as the JR Yumesaki Line.",
+   "quotes": [
+    "安治川口駅（あじかわぐちえき）は、大阪府大阪市此花区島屋六丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）桜島線（JRゆめ咲線）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）11月27日：自動改札機を設置し、供用開始。橋上駅舎化。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安治川口駅",
+    110716749
+   ],
+   [
+    "島屋",
+    109541586
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "島屋",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E5%B1%8B",
+    "revision": 109541586,
+    "revision_time": "2026-05-17T10:40:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B3%B6%E5%B1%8B&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q86735396",
+    "chars": 387
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

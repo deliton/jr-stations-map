@@ -2,7 +2,7 @@
  "station_id": "Q1053070",
  "name_ja": "富山駅",
  "town": "Q204266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1962,5 +1962,125 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "富山駅",
+  "kana": "とやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "富山駅停留場",
+    "reading": "とやまえきていりゅうじょう",
+    "term_en": "Toyama Station Tram Stop",
+    "ja": "富山駅停留場は、JR西日本・あいの風とやま鉄道の高架下に設けられた富山地方鉄道の停留場である。",
+    "en": null,
+    "quotes": [
+     "JR西日本・あいの風とやま鉄道の高架下には富山地方鉄道の富山駅停留場が設けられており、富山軌道線・富山港線が乗り入れる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "富山駅北停留場",
+    "reading": null,
+    "term_en": "Former North Toyama Station Tram Stop",
+    "ja": "富山駅北停留場は、2020年（令和2年）3月21日に富山駅停留場に統合され廃止となった停留場である。",
+    "en": "The stop was merged into the Toyama Station tram stop and abolished on March 21, 2020.",
+    "quotes": [
+     "2020年（令和2年）3月21日に線路を高架下に延長、富山駅北停留場は富山駅停留場に統合され廃止となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富山駅",
+    112139309
+   ],
+   [
+    "富山市",
+    112198029
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112198029,
+    "revision_time": "2026-12-18T08:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古墳時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 戦前",
+     "歴史 / 戦後"
+    ],
+    "qid": "Q204266",
+    "chars": 6137
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富山駅の開業と鉄道網の発展",
+     "quotes": [
+      "1899年（明治32年）3月20日：官設鉄道北陸線の高岡駅 - 当駅間の延伸に伴い、一般駅として富山駅が開業する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "富山駅の周辺は、神通川の流れの変化を受けて駅の位置が移された場所である。明治期に富山県の県庁所在地である富山市の中心として発展した。",
+     "quotes": [
+      "1908年（明治41年）11月16日：神通川改良（馳越線）工事の完成（1903年（明治36年））を受け、北陸線の経路を呉羽丘陵西側から変更するとともに馳越線への架橋（現在の高山本線新神通川橋梁）工事を行い、当駅を現在地に移転する。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富山駅は富山市明輪町にあり、JR西日本の北陸新幹線と高山本線、あいの風とやま鉄道線が乗り入れる。富山市の代表駅である。",
+     "quotes": [
+      "富山駅（とやまえき）は、富山県富山市明輪町にある、西日本旅客鉄道（JR西日本）・あいの風とやま鉄道の駅である。",
+      "当駅は富山県の県庁所在地である富山市の代表駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "富山駅停留場",
+     "en": "Toyama Station Teiryūjō"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Toyama Station tram stop is a stop of the local railway company Toyama Chihō, built under the elevated tracks of JR West and another railway company."
+   }
+  ]
+ }
 }

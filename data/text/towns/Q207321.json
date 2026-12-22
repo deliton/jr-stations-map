@@ -2,7 +2,7 @@
  "town_id": "Q207321",
  "name_ja": "松江市",
  "name_en": "Matsue",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,7 +167,7 @@
   {
    "year": 1950,
    "ja": "八束郡竹矢村と乃木村が松江市に編入される。",
-   "en": "A village and Nogi village are annexed to Matsue.",
+   "en": "Takeya and Nogi villages are merged into Matsue City.",
    "quote": "1950年（昭和25年）9月21日 - 八束郡竹矢村・乃木村を編入。",
    "source": "S2"
   },
@@ -207,7 +207,9 @@
    "quotes": [
     "1874年（明治7年）6月8日 - 雑賀町から出火。暴風に煽られて2000戸が焼亡。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "堀尾吉晴が1607年から1611年にかけて松江城と城下町を建設した。",
@@ -215,7 +217,9 @@
    "quotes": [
     "堀尾吉晴が1607年（慶長12年）- 1611年（慶長16年）に足かけ5年をかけて、松江城及びその城下町の建設を行って以降のことである。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "堀尾吉晴と松江城の建設",
+   "title_en": "Horio Yoshiharu and the building of Matsue Castle"
   },
   {
    "ja": "神魂神社は国宝の本殿を有し、出雲大社の元の地である。",
@@ -223,9 +227,20 @@
    "quotes": [
     "国宝の本殿を有する神魂神社は出雲大社の元の地である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "神魂神社と国宝の本殿",
+   "title_en": "Kamosu Shrine and its National Treasure main hall"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "雑賀町からの大火"
+  }
+ ],
+ "retranslated": 2
 }

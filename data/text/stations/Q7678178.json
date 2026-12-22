@@ -2,7 +2,7 @@
  "station_id": "Q7678178",
  "name_ja": "竹浦駅",
  "town": "Q1348760",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,6 +310,134 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "敷生駅",
+    "en": "Shikiu Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "敷生",
+    "en": "Shikiu"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Renaming from Shikiu to Takeura"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Takeura Station opens in 1897 as Shikiu Station on the Hokkaido Colliery and Railway Company line. In 1918, a dedicated mine line is laid nearby, and iron ore bound for an ironworks is transported along it."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "竹浦駅",
+  "kana": "たけうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "敷生から竹浦への改称",
+   "en": "Renamed from its former name to Takeura",
+   "quotes": [
+    "その後、敷生村は合併により白老村（白老町の前身）となり、敷生の名称は字名として用いられていたが、1939年（昭和14年）2月の字名改正で「ごろが悪い」ため「竹浦」に改称され、1942年（昭和17年）4月1日に駅名もこの名称となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "竹浦駅は1897年に北海道炭礦鉄道の敷生駅として開業した。周辺では1918年に敷生鉱山専用線が敷設され、輪西製鉄所向けの鉄鉱石が運搬された。",
+   "en": null,
+   "quotes": [
+    "1897年（明治30年）2月16日：北海道炭礦鉄道の敷生駅（しきう）として開業。一般駅。",
+    "1918年（大正7年）10月31日：北海道製鉄（後に日本製鋼所）敷生鉱山専用線が砂利専用線の敷生川と飛生川合流地点付近から分岐して飛生の架空索道原動所（「終点」と呼ばれた。）まで敷設（当駅からは4M24C、約6.9km）。輪西製鉄所向け鉄鉱石運搬。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竹浦駅",
+    111898438
+   ],
+   [
+    "白老町",
+    112191332
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白老町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E8%80%81%E7%94%BA",
+    "revision": 112191332,
+    "revision_time": "2026-12-17T19:33:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E8%80%81%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1348760",
+    "chars": 2793
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "竹浦駅は北海道白老郡白老町にあるJR北海道室蘭本線の駅である。2007年6月1日の簡易委託廃止後は無人駅となっている。駅の周辺には国道36号や白老カーランド（旧北海道スピードウェイ）がある。",
+     "quotes": [
+      "竹浦駅（たけうらえき）は、北海道白老郡白老町字竹浦にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+      "2007年（平成19年）6月1日：簡易委託廃止。無人駅となる。",
+      "国道36号",
+      "白老カーランド（旧北海道スピードウェイ）"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "シキウ",
+     "text": "シキウは、アイヌ語のシキウㇱ（鬼カヤ・群生するところ）がなまった形である。",
+     "quotes": [
+      "当地はもともとアイヌ語の「シキウㇱ（shiki-ush）」（鬼カヤ・群生する〔ところ〕）がなまった形である「シキウ（shiki-u）」と呼ばれており"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "敷生駅",
+     "en": "Shikiu Station"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Takeura Station opened in 1897 as Shikiu Station of the Hokkaido Colliery and Railway. In 1918, a dedicated mine line was laid in the area, and iron ore for the Wanishi Steelworks was transported along it."
+   }
+  ]
+ },
+ "retranslated": 2
 }

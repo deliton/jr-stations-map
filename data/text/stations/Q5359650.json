@@ -2,7 +2,7 @@
  "station_id": "Q5359650",
  "name_ja": "鹿島神宮駅",
  "town": "Q467471",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -298,5 +298,97 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鹿島神宮駅",
+  "kana": "かしまじんぐうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "鹿島神宮駅は茨城県鹿嶋市にあり、東日本旅客鉄道鹿島線の駅である。当駅から鹿島サッカースタジアム駅の間は、鹿島臨海鉄道大洗鹿島線からの乗り入れ列車が運行される。",
+   "en": "Kashima-Jingū Station is in Kashima, Ibaraki Prefecture, and is a station on the Kashima Line of JR East. Between Kashima-Jingū Station and Kashima Soccer Stadium Station, trains that run through from another railway company's line are operated.",
+   "quotes": [
+    "鹿島神宮駅（かしまじんぐうえき）は、茨城県鹿嶋市宮下四丁目にある、東日本旅客鉄道（JR東日本）鹿島線の駅である。",
+    "当駅から鹿島サッカースタジアム駅の間は、鹿島臨海鉄道大洗鹿島線からの乗り入れ列車が運行されるのみで、"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鹿島新当流",
+    "reading": null,
+    "term_en": "",
+    "ja": "鹿島新当流は戦国時代の剣豪である塚原卜伝が創始した剣術である。",
+    "en": "This swordsmanship school was founded by a famous swordsman of the Sengoku period.",
+    "quotes": [
+     "塚原卜伝 - 戦国時代の剣豪。剣術「鹿島新当流」創始者。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿島神宮駅",
+    111924212
+   ],
+   [
+    "鹿嶋市",
+    112044454
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿嶋市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B6%8B%E5%B8%82",
+    "revision": 112044454,
+    "revision_time": "2026-12-06T08:14:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%B6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 年表 / 鹿島郡鹿島町",
+     "歴史 / 年表 / 市制施行以後",
+     "歴史 / 行政区域変遷",
+     "出身有名人 / 歴史上の人物"
+    ],
+    "qid": "Q467471",
+    "chars": 1153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鹿島線の開業と鹿島臨海工業地帯の発展",
+     "quotes": [
+      "1970年（昭和45年）8月20日 - 鹿島線（鹿島神宮駅〜香取駅間）が開業。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鹿島神宮駅の周辺は、鹿島神宮の門前にあたる地域である。1970年に鹿島線が開業し、鹿島臨海工業地帯の造成計画が進められた。",
+     "quotes": [
+      "鹿島神宮の創建。",
+      "1970年（昭和45年）8月20日 - 鹿島線（鹿島神宮駅〜香取駅間）が開業。",
+      "1961年（昭和36年） - 鹿島臨海工業地帯造成計画（マスタープラン）策定"
+     ]
+    }
+   }
+  ]
+ }
 }

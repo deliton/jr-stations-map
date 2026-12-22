@@ -2,7 +2,7 @@
  "station_id": "Q3097828",
  "name_ja": "滝野駅",
  "town": "Q877164",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -270,5 +270,81 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "滝野駅",
+  "kana": "たきのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "滝野駅は1913年に播州鉄道の社口駅（現在の社町駅）と滝停留場（現在の滝駅）の間に新設開業した駅である。1943年には播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となった。",
+   "en": "Takino Station opened as a new station in 1913 between a station of a private railway (now Yashirochō Station) and Taki stop (now Taki Station). In 1943, during the war, a railway company was acquired and the station became part of the nationalized Kakogawa Line.",
+   "quotes": [
+    "1913年（大正2年）9月1日：播州鉄道の社口駅（現在の社町駅） - 滝停留場（現在の滝駅）間に新設開業。旅客・貨物の取扱を開始。",
+    "1943年（昭和18年）6月1日：播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となる。同時に駅名を滝野駅に戻す。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "滝野駅は兵庫県加東市上滝野にある、西日本旅客鉄道（JR西日本）加古川線の駅である。",
+   "en": "Takino Station is a station on the Kakogawa Line, operated by JR West, in Katō, Hyōgo Prefecture.",
+   "quotes": [
+    "滝野駅（たきのえき）は、兵庫県加東市上滝野にある、西日本旅客鉄道（JR西日本）加古川線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滝野駅",
+    110313726
+   ],
+   [
+    "加東市",
+    112203949
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "加東市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9D%B1%E5%B8%82",
+    "revision": 112203949,
+    "revision_time": "2026-12-18T17:05:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8A%A0%E6%9D%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "名所・旧跡・観光スポット / 兵庫の近代歴史遺産150"
+    ],
+    "qid": "Q877164",
+    "chars": 338
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "播州鉄道による開業と国鉄・JRへの移行",
+     "quotes": [
+      "1913年（大正2年）9月1日：播州鉄道の社口駅（現在の社町駅） - 滝停留場（現在の滝駅）間に新設開業。旅客・貨物の取扱を開始。",
+      "1943年（昭和18年）6月1日：播丹鉄道が戦中に買収され、国有鉄道加古川線の駅となる。同時に駅名を滝野駅に戻す。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

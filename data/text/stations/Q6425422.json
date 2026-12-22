@@ -2,7 +2,7 @@
  "station_id": "Q6425422",
  "name_ja": "子供の国駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,103 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは1923年に宮崎鉄道が青島温泉駅を開設した場所である。青島周辺地域は1955年に日南海岸国定公園に指定された。",
+   "en": "The area around the station is where a local railway company opened Aoshima Onsen Station in 1923. The Aoshima area was designated a quasi-national park on the Nichinan coast in 1955.",
+   "quotes": [
+    "1923年（大正12年）10月22日に宮崎鉄道（後の宮崎交通）が青島温泉駅（あおしまおんせんえき）として開設した。",
+    "1955年（昭和30年）",
+    "6月1日 - 青島周辺地域が日南海岸国定公園に指定される。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "子供の国駅は宮崎市にあるJR九州日南線の駅であり、レクリエーション施設「こどものくに」の前に位置する。",
+   "en": "Kodomonokuni Station is a station on the Nichinan Line operated by JR Kyushu in Miyazaki, located in front of the recreation facility Kodomonokuni.",
+   "quotes": [
+    "子供の国駅（こどものくにえき）は、宮崎県宮崎市大字加江田にある、九州旅客鉄道（JR九州）日南線の駅である。",
+    "レクリエーション施設「こどものくに」（こちらは平仮名）の前に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "こどものくに",
+    "reading": null,
+    "term_en": "Kodomonokuni",
+    "ja": "レクリエーション施設である。",
+    "en": "A recreation facility.",
+    "quotes": [
+     "レクリエーション施設「こどものくに」（こちらは平仮名）の前に位置する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "子供の国駅",
+    112002802
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "こどものくに開設と駅の移転",
+     "quotes": [
+      "1939年（昭和14年）3月21日に、宮崎鉄道と宮崎バスの出資で「こどものくに」が開設された際に、従来の青島温泉駅を廃止し、新たに子供の国駅が開設された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "宮崎交通",
+     "text": "宮崎鉄道の後の名称である。",
+     "quotes": [
+      "1923年（大正12年）10月22日に宮崎鉄道（後の宮崎交通）が青島温泉駅（あおしまおんせんえき）として開設した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q695911",
  "name_ja": "久慈市",
  "name_en": "Kuji",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -76,7 +76,7 @@
   {
    "year": 1889,
    "ja": "下大川目村・長久寺村・門前村と長内村の一部が合併し、南九戸郡久慈町が発足する。",
-   "en": null,
+   "en": "Three villages and part of another village merge to form Kuji Town.",
    "quote": "町村制施行にともない、下大川目村・長久寺村・門前村と長内村の一部（第1地割・第5地割）が合併して南九戸郡久慈町が発足。",
    "source": "S2"
   },
@@ -103,7 +103,9 @@
     "1896年明治三陸津波、1933年昭和三陸津波、1960年チリ地震津波など過去にも津波が襲来した。",
     "明治三陸津波は侍浜村で最大波高26メートルとされ、旧侍浜村100人、旧久慈町400人、旧長内村125人、旧宇部村169人の死者が出ている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1945年4月に950戸が焼失する大火が起きた。",
@@ -111,7 +113,9 @@
    "quotes": [
     "終戦直前の1945年（昭和20年）4月には950戸が焼失する大火が起きている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1945年4月の大火",
+   "title_en": "April 1945 great fire"
   },
   {
    "ja": "1983年4月に市内南部の山林から発生した火災が拡大し、海沿いの61世帯が焼け出された。",
@@ -119,7 +123,9 @@
    "quotes": [
     "1983年（昭和58年）4月には市内南部の山林から発生した火災が拡大、海沿いの61世帯が焼け出された（久慈4.27大火）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1983年4月の山林火災",
+   "title_en": "April 1983 forest fire"
   },
   {
    "ja": "2011年の東北地方太平洋沖地震では、巨大津波が海岸部と平地部を襲い、死者4名（うち1名は市外）と行方不明者2名が出た。",
@@ -127,7 +133,9 @@
    "quotes": [
     "2011年3月11日に発生した東北地方太平洋沖地震では久慈市内の震度は5弱だったが、この地震より波高8.6メートル、遡上高27.0メートル、河川遡上4キロメートルを記録した巨大津波に海岸部、平地部が襲われ、死者4名（うち1名は市外）、行方不明者2名が出た。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2011年東北地方太平洋沖地震の被害",
+   "title_en": "Damage from the 2011 Tohoku earthquake"
   }
  ],
  "dropped": [
@@ -137,5 +145,14 @@
    "item": "Three villages, Shimaōkawame, Chōkyūji and Monzen, and part of Naikai Village merge to form Kuji Town."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "明治三陸津波の被害"
+  }
+ ],
+ "retranslated": 1
 }

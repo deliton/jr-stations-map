@@ -2,7 +2,7 @@
  "station_id": "Q909499",
  "name_ja": "水戸駅",
  "town": "Q204249",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -538,5 +538,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "水戸駅",
+  "kana": "みとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水戸鉄道線の終点として開業",
+   "en": "Opened as the terminus of a local line",
+   "quotes": [
+    "1889年（明治22年）1月16日：水戸鉄道線（初代・現在のJR水戸線）の終点として開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "水戸は那珂川の舟運の河港として盛えた地である。幕末には水戸藩が政治的に重要な地域となった。",
+   "en": "Mito developed as a river port for boat transport. In the late Edo period, the local feudal domain became politically important.",
+   "quotes": [
+    "「水戸」の地名は、那珂川の舟運の河港として盛え、水運の戸口とされていた事に由来する。",
+    "1842年（天保13年）：徳川斉昭が藩主となり幕末に水戸藩が政治的に重要な地域になる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "水戸駅は茨城県水戸市にあり、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・鹿島臨海鉄道の駅である。南北両出口に駅ビルを有する。",
+   "en": "Mito Station is in Mito, Ibaraki Prefecture. It is a station of JR East, Japan Freight Railway and a local railway company. It has station buildings at both its north and south exits.",
+   "quotes": [
+    "水戸駅（みとえき）とは、茨城県水戸市宮町一丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・鹿島臨海鉄道の駅である。",
+    "南北両出口に駅ビルを有する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "水戸駅",
+    112080177
+   ],
+   [
+    "水戸市",
+    112126546
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "水戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E5%B8%82",
+    "revision": 112126546,
+    "revision_time": "2026-12-12T17:50:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B0%B4%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 古代から律令時代まで",
+     "歴史 / 年表 / 戦国時代から江戸時代まで",
+     "歴史 / 年表 / 明治から第二次世界大戦まで",
+     "歴史 / 年表 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷",
+     "歴史 / 発祥の事物"
+    ],
+    "qid": "Q204249",
+    "chars": 5565
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1985,
+     "quote": "3月24日：北口に初の水戸駅ビル「EXCEL（エクセル）」をオープン。"
+    }
+   }
+  ]
+ }
 }

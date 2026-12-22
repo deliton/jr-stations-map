@@ -2,7 +2,7 @@
  "station_id": "Q1066111",
  "name_ja": "西諫早駅",
  "town": "Q596469",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,5 +140,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西諫早駅",
+  "kana": "にしいさはやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元負担で建設された請願駅",
+   "en": "A petition station built with local funds",
+   "quotes": [
+    "総工費1億6000万円全額を地元が負担して建設された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "諫早領内には長崎街道の宿場や番所があり、多良街道、島原街道の分岐点に位置するなど、交通の要衝として重要な役割を果たしてきた。",
+   "en": "Isahaya domain had a post town and checkpoint on the Nagasaki Highway, and as the junction of the Tara Highway and the Shimabara Highway, it played an important role as a key transport hub.",
+   "quotes": [
+    "諫早領内には長崎街道の宿場や番所があり、多良街道、島原街道の分岐点に位置するなど、交通の要衝として重要な役割を果たしてきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "長崎県諫早市にある、九州旅客鉄道（JR九州）長崎本線の駅である。駅の北側には大規模なニュータウンが広がっている。",
+   "en": "This is a station on the Nagasaki Main Line, operated by JR Kyushu, in Isahaya, Nagasaki Prefecture. A large new town spreads out to the north of the station.",
+   "quotes": [
+    "長崎県諫早市馬渡町にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "駅の北側には大規模なニュータウンが広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西諫早駅",
+    110316002
+   ],
+   [
+    "諫早市",
+    112227844
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "諫早市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%AB%AB%E6%97%A9%E5%B8%82",
+    "revision": 112227844,
+    "revision_time": "2026-12-20T13:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%AB%AB%E6%97%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q596469",
+    "chars": 2444
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "多良",
+     "en": "Tara"
+    }
+   }
+  ]
+ }
 }

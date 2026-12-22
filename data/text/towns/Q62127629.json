@@ -2,7 +2,7 @@
  "town_id": "Q62127629",
  "name_ja": "尾頭橋",
  "name_en": "Otōbashi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -38,29 +38,35 @@
  "highlights": [
   {
    "ja": "大正期の尾頭橋では、1917年に八幡園の料理屋兼芸妓置屋が公許された。",
-   "en": "In the Taisho period, Otōbashi saw the licensing in 1917 of a restaurant and geisha house in Yahata-en.",
+   "en": "In 1917, in the Taishō period, a restaurant and geisha house in Otō Bashi is officially licensed.",
    "quotes": [
     "大正期の尾頭橋には、八幡園と呼ばれる花街が広がっていた。",
     "料理屋兼芸妓置屋が公許されたのは、1917年（大正6年）のことである。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大正期の尾頭橋と八幡園",
+   "title_en": null
   },
   {
    "ja": "1945年の名古屋空襲により八幡園が全焼した。",
-   "en": "Yahata-en was burned to the ground by the 1945 Nagoya air raid.",
+   "en": "In 1945, the Nagoya air raids burn down a restaurant and geisha house complex.",
    "quotes": [
     "1945年（昭和20年）の名古屋空襲により八幡園は全焼した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1945年の名古屋空襲と八幡園",
+   "title_en": "The 1945 Nagoya air raids and a restaurant and geisha house complex"
   },
   {
    "ja": "尾頭橋商店街は1949年に中日球場が完成して、にぎわいを取り戻した。",
-   "en": "The Otōbashi shopping street regained its liveliness in 1949 when Chunichi Stadium was completed.",
+   "en": "In 1949, a baseball stadium is completed, and the Otō Bashi shopping street regains its liveliness.",
    "quotes": [
     "尾頭橋商店街の歴史は明治にさかのぼり、農家が野菜市を開いたのが商店街としての始まりである。",
     "1949年（昭和24年）に中日球場（後のナゴヤ球場）が完成したことでにぎわいを取り戻した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "尾頭橋商店街と中日球場",
+   "title_en": "Otō Bashi shopping street and the baseball stadium"
   }
  ],
  "dropped": [
@@ -100,7 +106,15 @@
     "ja": "八幡",
     "en": "Yahata"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Taishō-period Otō Bashi and its restaurant and geisha house"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

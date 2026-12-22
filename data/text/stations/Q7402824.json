@@ -2,7 +2,7 @@
  "station_id": "Q7402824",
  "name_ja": "酒折駅",
  "town": "Q11644328",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,108 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "酒折駅",
+  "kana": "さかおりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "酒折駅の周りの歴史",
+   "en": "History around Sakaori Station",
+   "quotes": [
+    "1926年（大正15年）2月11日：国鉄の駅として開業。一般駅。現在も駅周辺で採掘されている石材輸送のために必要と請願されての設置であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "南北自由地下通路",
+    "reading": null,
+    "term_en": "North-south free underground passage",
+    "ja": "南北自由地下通路は、駅舎から西側の線路沿いの側道と踏切を通らずに駅の南北を行き来できる通路である。",
+    "en": "The north-south free underground passage is a passage that lets people move between the north and south sides of the station without using the access road along the tracks to the west of the station building or passing through a level crossing.",
+    "quotes": [
+     "なお、酒折宮や山梨学院中学高等学校など駅北側に行く際には、駅舎から西側の線路沿いに続く細い側道を通り、踏切を超える必要があったが、2009年（平成21年）3月に完成した南北自由地下通路により、アクセスの利便性や安全性が向上した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）2月：現駅舎が竣工し、旧駅舎から移転。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "酒折駅",
+    111036741
+   ],
+   [
+    "酒折",
+    111036823
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "酒折",
+    "url": "https://ja.wikipedia.org/wiki/%E9%85%92%E6%8A%98",
+    "revision": 111036823,
+    "revision_time": "2026-09-16T09:15:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%85%92%E6%8A%98&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11644328",
+    "chars": 649
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "酒折駅の周りは、日本武尊が東征の帰路に立ち寄ったと伝えられる地である。1926年に駅が開業し、1948年以降は山梨学院の学校が移転・開校して学校の街としての性格を強めた。",
+     "quotes": [
+      "伝承として日本武尊が東征の帰路、この地に立ち寄り行宮とし酒折宮の創祀を行う。",
+      "1948年（昭和23年） - 山梨高等学院（旧・山梨実践女子高等学院及び旧・山梨女子高等学院、山梨学院短期大学の前身）が甲府市桜町（現・同市中央）より移転。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "酒折駅は甲府市酒折一丁目にあるJR東日本中央本線の駅である。2006年2月に竣工した現駅舎が使われており、駅前には学生向けマンションがある。",
+     "quotes": [
+      "同駅は甲府市東部の住宅地にあり、駅東方にある山崎三差路は、東京・新宿で甲州街道と分かれた青梅街道（青梅・大菩薩峠を経由）が、再び甲州街道と合流する交差点である。",
+      "駅前には学生向けマンションがあり、その東側には同大学の駐車場や関連施設などがある。",
+      "2006年（平成18年）2月：現駅舎が竣工し、旧駅舎から移転。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "行宮",
+     "text": "行宮とは、天皇や皇族が旅の途中に滞在する仮の御所である。",
+     "quotes": [
+      "伝承として日本武尊が東征の帰路、この地に立ち寄り行宮とし酒折宮の創祀を行う。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

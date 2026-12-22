@@ -2,7 +2,7 @@
  "station_id": "Q7497266",
  "name_ja": "信濃平駅",
  "town": "Q851097",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -84,7 +84,7 @@
  ],
  "about": {
   "ja": "信濃平駅は、長野県飯山市にある、東日本旅客鉄道（JR東日本）飯山線の駅である。周辺は田園地帯となっている。",
-  "en": "Shinano-Taira Station is a station on the Iiyama Line of JR East located in Iiyama, Nagano Prefecture. The surrounding area is farmland.",
+  "en": "Shinano-Taira Station is a station on the Iiyama Line of JR East in Iiyama City, Nagano Prefecture. The surrounding area is farmland.",
   "quotes": [
    "信濃平駅（しなのたいらえき）は、長野県飯山市大字常盤にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
    "周辺は田園地帯となっている。"
@@ -153,5 +153,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "信濃平駅",
+  "kana": "しなのたいらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信州平駅から信濃平駅へ",
+   "en": "From Shinshū Taira Station to Shinano-Taira Station",
+   "quotes": [
+    "1923年（大正12年）7月6日：飯山鉄道の信州平駅（しんしゅうたいらえき）として開業。",
+    "1944年（昭和19年）6月1日：国有化により、運輸通信省（のちの日本国有鉄道）飯山線の駅となる。同時に信濃平駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "信濃平駅は長野県飯山市にあり、飯山鉄道の信州平駅として1923年に開業した。1944年の国有化で信濃平駅に改称された。",
+   "en": "Shinano-Taira Station is in Iiyama, Nagano Prefecture. It opened in 1923 as Shinshū Taira Station on a former private railway, the Iiyama Railway. It was renamed Shinano-Taira Station when the line was nationalized in 1944.",
+   "quotes": [
+    "信濃平駅（しなのたいらえき）は、長野県飯山市大字常盤にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "1923年（大正12年）7月6日：飯山鉄道の信州平駅（しんしゅうたいらえき）として開業。",
+    "1944年（昭和19年）6月1日：国有化により、運輸通信省（のちの日本国有鉄道）飯山線の駅となる。同時に信濃平駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "信濃平駅は東日本旅客鉄道飯山線の駅で、飯山市常盤にある。駅の周辺は田園地帯となっている。",
+   "en": "Shinano-Taira Station is a station on the Iiyama Line, operated by JR East, in Iiyama. The area around the station is farmland.",
+   "quotes": [
+    "信濃平駅（しなのたいらえき）は、長野県飯山市大字常盤にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "周辺は田園地帯となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "飯山線",
+    "reading": null,
+    "term_en": "Iiyama Line",
+    "ja": "飯山線は、東日本旅客鉄道の駅がある路線である。",
+    "en": "The Iiyama Line is a line with stations operated by JR East.",
+    "quotes": [
+     "信濃平駅（しなのたいらえき）は、長野県飯山市大字常盤にある、東日本旅客鉄道（JR東日本）飯山線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "信濃平駅",
+    110985018
+   ],
+   [
+    "飯山市",
+    112229197
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B1%B1%E5%B8%82",
+    "revision": 112229197,
+    "revision_time": "2026-12-20T15:43:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q851097",
+    "chars": 238
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "棒線化",
+     "text": "棒線化は、行き違い設備を廃止した状態を指す。",
+     "quotes": [
+      "行き違い設備を廃止し、棒線化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

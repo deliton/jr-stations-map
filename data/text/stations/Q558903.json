@@ -2,7 +2,7 @@
  "station_id": "Q558903",
  "name_ja": "大貫駅",
  "town": "Q498023",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,5 +176,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大貫駅",
+  "kana": "おおぬきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大貫駅の開業と駅の歴史",
+   "en": "Opening and History of Ōnuki Station",
+   "quotes": [
+    "1915年（大正4年）1月15日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの富津市は、律令制下では上総国天羽郡全域・周淮郡の一部に属していた。1971年9月1日に市制を施行し、富津市となる。",
+   "en": "Under the ancient legal code system, the area around the station, now Futtsu, belonged entirely to a former province and partly to another district. On September 1, 1971, it gains city status and becomes Futtsu.",
+   "quotes": [
+    "律令制下では上総国天羽郡全域・周淮郡の一部に属する。",
+    "9月1日 - 市制を施行し、富津市となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大貫駅は千葉県富津市にある内房線の駅で、富津市の中心に位置する。歩いてしばらくの所に大貫海水浴場がある。",
+   "en": "Ōnuki Station is a station on the Uchibō Line in Futtsu, Chiba Prefecture, located in the centre of Futtsu. A short walk from the station is a seaside swimming beach.",
+   "quotes": [
+    "大貫駅（おおぬきえき）は、千葉県富津市千種新田（ちくさしんでん）にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "当駅は富津市の中心に位置する（市役所最寄駅）。",
+    "歩いてしばらくの所に大貫海水浴場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大貫駅",
+    111926959
+   ],
+   [
+    "富津市",
+    111860984
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E6%B4%A5%E5%B8%82",
+    "revision": 111860984,
+    "revision_time": "2026-11-22T08:01:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q498023",
+    "chars": 1303
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Under the ritsuryō system, the area around the station belonged to all of an ancient province and part of a neighboring district. On 1 September 1971 it gained city status and became Futtsu."
+   }
+  ]
+ },
+ "retranslated": 2
 }

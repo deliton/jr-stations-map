@@ -2,7 +2,7 @@
  "station_id": "Q1136475",
  "name_ja": "新富士駅",
  "town": "Q328613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -416,5 +416,101 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新富士駅",
+  "kana": "しんふじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新富士駅は、静岡県富士市川成島にあるJR東海東海道新幹線の駅である。開業当初から各駅停車の「こだま」のみが停車し、東海道新幹線の駅では唯一、鉄道路線と接続していない。",
+   "en": "Shin-Fuji Station is a JR Central Tōkaidō Shinkansen station in Fuji, Shizuoka Prefecture. Since its opening, only the all-stations Kodama train has stopped here, and it is the only Tōkaidō Shinkansen station that is not connected to any railway line.",
+   "quotes": [
+    "新富士駅（しんふじえき）は、静岡県富士市川成島にある東海旅客鉄道（JR東海）東海道新幹線の駅。",
+    "開業当初から、各駅停車の「こだま」のみがおよそ30分毎に停車する（東京駅まで約1時間7分）。",
+    "新幹線単独駅で、東海道新幹線の駅では唯一、鉄道路線と接続していない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新富士駅 (静岡県)",
+    111772726
+   ],
+   [
+    "富士市",
+    112200399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82",
+    "revision": 112200399,
+    "revision_time": "2026-12-18T11:37:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 民俗学",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 旧・富士市",
+     "歴史 / 沿革 / 吉原市",
+     "歴史 / 沿革 / 鷹岡町",
+     "歴史 / 沿革 / 富士川町",
+     "歴史 / 沿革 / 岳南合併以降",
+     "歴史 / 沿革 / 新・富士市"
+    ],
+    "qid": "Q328613",
+    "chars": 2885
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新幹線富士駅設置運動と請願駅の成立",
+     "quotes": [
+      "1971年（昭和46年）",
+      "6月：「富士市町内会連合会理事会」で、新幹線富士駅設置運動を推進することを決定。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新富士駅の周辺は、1971年から地元が新幹線駅の設置を求めて運動を進めた場所である。1988年に地元の請願により設置された請願駅として開業した。",
+     "quotes": [
+      "1988年、地元の請願により設置された請願駅である。",
+      "1971年（昭和46年）",
+      "6月：「富士市町内会連合会理事会」で、新幹線富士駅設置運動を推進することを決定。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "請願駅",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

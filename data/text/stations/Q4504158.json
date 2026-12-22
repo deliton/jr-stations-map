@@ -2,7 +2,7 @@
  "station_id": "Q4504158",
  "name_ja": "比津駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -149,5 +149,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "比津駅",
+  "kana": "ひつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅員を配置しない簡易駅として設置",
+   "en": "Set up as a simple station with no station staff",
+   "quotes": [
+    "当時の八知村長や村の有力者は建設を所管する鉄道省岐阜建設事務所へ何度も陳情し、駅員を配置しない簡易駅として設置することが認められた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "家城駅 - 伊勢奥津駅間の設計画が立案された当初、当駅の開設予定はなかった。当時の八知村長や村の有力者が陳情し、簡易駅として設置された。第二次世界大戦中は乗車希望者が殺到する事態が発生した。",
+   "en": "When the planned route for the section between Ieki Station and Ise-Okitsu Station was drawn up, no station here was planned. The village head of the time and influential village residents petitioned for one, and it was set up as a simple station. During World War II, a situation arose in which a huge crowd of people wanting to board crowded in.",
+   "quotes": [
+    "家城駅 - 伊勢奥津駅間の設計画が立案された当初、当駅開設予定は無かった。",
+    "当時の八知村長や村の有力者は建設を所管する鉄道省岐阜建設事務所へ何度も陳情し、駅員を配置しない簡易駅として設置することが認められた。",
+    "第二次世界大戦中は、各駅からの乗車人数が1日数十人までに制限されたため、駅員のいない当駅に乗車希望者が殺到すると言う事態が発生した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "比津駅は三重県津市にある、東海旅客鉄道（JR東海）名松線の駅である。駅近くには小規模ながら比津集落がある。",
+   "en": "Hitsu Station is a station on the Meishō Line operated by JR Central in Tsu, Mie Prefecture. Near the station is the small Hitsu settlement.",
+   "quotes": [
+    "比津駅（ひつえき）は、三重県津市美杉町八知にある、東海旅客鉄道（JR東海）名松線の駅である。",
+    "駅近くには小規模ながら比津集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "津",
+    "reading": null,
+    "term_en": "harbor",
+    "ja": "津とは、船舶の碇泊する所、ふなつき、港の意味である。",
+    "en": "Tsu means a place where ships anchor, a landing place, or a harbor.",
+    "quotes": [
+     "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "比津駅",
+    111104607
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": []
+ }
 }

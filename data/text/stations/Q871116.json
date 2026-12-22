@@ -2,7 +2,7 @@
  "station_id": "Q871116",
  "name_ja": "金谷駅",
  "town": "Q605256",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,110 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "金谷駅",
+  "kana": "かなやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道本線と大井川本線の接続駅",
+   "en": "Junction of the Tōkaidō Main Line and a private railway line",
+   "quotes": [
+    "JR東海の東海道本線と、当駅を起点とする大井川鐵道の大井川本線との接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "金谷には1601年に東海道の24番目の宿場町として金谷宿が設置された。1590年に大井川の流路が変更されたことにより、平野部の開発が進んだ。",
+   "en": "Kanaya was designated the 24th post town on the old highway in 1601. After the course of the river was changed in 1590, development of the flatland advanced.",
+   "quotes": [
+    "1601年（慶長6年）：東海道の23番目の宿場町として嶋田宿、24番目の宿場町として金谷宿が設置される。",
+    "1590年（天正18年）：中村一氏、山内一豊らにより相賀（旧島田市）と牛尾（旧金谷町）間が掘削、牛尾と横岡の間に堤防が築かれ、大井川の流路が変更されたことにより平野部の開発が進む（天正の瀬替え）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "金谷駅は、静岡県島田市にある、東海旅客鉄道（JR東海）・大井川鐵道の駅である。JR東海の東海道本線と、当駅を起点とする大井川鐵道の大井川本線との接続駅となっている。駅のすぐ西側には牧之原台地を貫通する牧の原トンネルがある。",
+   "en": "Kanaya Station is a station in Shimada, Shizuoka Prefecture, operated by JR Central and a private railway company. It is a junction between the Tōkaidō Main Line of JR Central and a private line that starts at this station. Just west of the station is a tunnel that cuts through the Makinohara plateau.",
+   "quotes": [
+    "金谷駅（かなやえき）は、静岡県島田市金谷新町にある、東海旅客鉄道（JR東海）・大井川鐵道の駅である。",
+    "JR東海の東海道本線と、当駅を起点とする大井川鐵道の大井川本線との接続駅となっている。",
+    "駅のすぐ西側には牧之原台地を貫通する牧の原トンネルがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Shogunate-controlled land",
+    "ja": "天領は幕府直轄領である。",
+    "en": null,
+    "quotes": [
+     "天領（幕府直轄領）として島田陣屋（島田代官所）が設置される。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "金谷駅",
+    111272146
+   ],
+   [
+    "島田市",
+    112200395
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "島田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%B8%82",
+    "revision": 112200395,
+    "revision_time": "2026-12-18T11:36:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B3%B6%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "島田市出身の人物一覧 / 歴史的人物"
+    ],
+    "qid": "Q605256",
+    "chars": 917
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "天正の瀬替え",
+     "text": "天正の瀬替えは、大井川の流路が変更されたことにより平野部の開発が進んだ出来事を指す。",
+     "quotes": [
+      "1590年（天正18年）：中村一氏、山内一豊らにより相賀（旧島田市）と牛尾（旧金谷町）間が掘削、牛尾と横岡の間に堤防が築かれ、大井川の流路が変更されたことにより平野部の開発が進む（天正の瀬替え）。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Tenryō land is territory directly controlled by the shogunate."
+   }
+  ]
+ }
 }

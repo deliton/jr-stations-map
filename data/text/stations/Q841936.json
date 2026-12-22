@@ -2,7 +2,7 @@
  "station_id": "Q841936",
  "name_ja": "湯河原駅",
  "town": "Q532346",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "湯河原駅",
+  "kana": "ゆがわらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "湯河原駅の周りは、鎌倉時代に相模国土肥郷と呼ばれていた地域である。江戸時代には土肥6ケ村が置かれた。",
+   "en": "The area around Yugawara Station was a district called Doi, a former province's district, in the Kamakura period. In the Edo period, 6 Doi villages were established.",
+   "quotes": [
+    "鎌倉時代：相模国土肥郷と呼ばれていた。",
+    "江戸時代：宮上村・宮下村・門川村・城堀村・鍛冶屋村・（旧）吉浜村を土肥6ケ村とした。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "湯河原駅は神奈川県足柄下郡湯河原町宮下にある東日本旅客鉄道東海道本線の駅である。神奈川県最南端の駅であり、特急「踊り子」が一部停車する。",
+   "en": "Yugawara Station is a station on the JR East Tōkaidō Main Line in Yugawara, Kanagawa Prefecture. It is the southernmost station in Kanagawa Prefecture, and some limited express trains stop here.",
+   "quotes": [
+    "湯河原駅（ゆがわらえき）は、神奈川県足柄下郡湯河原町宮下にある、東日本旅客鉄道（JR東日本）東海道本線の駅である。",
+    "神奈川県最南端の駅である。湯河原温泉の最寄り駅となっており、特急「踊り子」が一部停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "土肥6ケ村",
+    "reading": null,
+    "term_en": "6 Doi villages",
+    "ja": "江戸時代に宮上村・宮下村・門川村・城堀村・鍛冶屋村・（旧）吉浜村を合わせて呼ばれた村の総称である。",
+    "en": "An Edo-period collective name for six villages: Miyakami, Miyashita, Kadogawa, Shirohori, Kajiya and the former Yoshihama.",
+    "quotes": [
+     "江戸時代：宮上村・宮下村・門川村・城堀村・鍛冶屋村・（旧）吉浜村を土肥6ケ村とした。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯河原駅",
+    111877921
+   ],
+   [
+    "湯河原町",
+    111778120
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湯河原町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B2%B3%E5%8E%9F%E7%94%BA",
+    "revision": 111778120,
+    "revision_time": "2026-11-15T08:36:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%AF%E6%B2%B3%E5%8E%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "関連する有名人 / ゆかりの歴史上の人物"
+    ],
+    "qid": "Q532346",
+    "chars": 698
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "湯河原温泉の最寄り駅としての歴史",
+     "quotes": [
+      "湯河原温泉の最寄り駅となっており、特急「踊り子」が一部停車する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1045506",
  "name_ja": "星置駅",
  "town": "Q11513010",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,78 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "星置駅",
+  "kana": "ほしおきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "手稲山口への山口県人の入植",
+   "en": "Settlers from Yamaguchi Prefecture in Teine Yamaguchi",
+   "quotes": [
+    "1882年（明治15年） - 手稲山口に山口県人が入植し山口村が開村。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "星置駅は札幌市手稲区にあるJR北海道函館本線の駅である。駅周辺は高層マンションが林立する新興住宅街である。",
+   "en": "Hoshioki Station is a station on the Hakodate Main Line of JR Hokkaido in Teine Ward, Sapporo. The area around the station is a newly developed residential district lined with high-rise condominiums.",
+   "quotes": [
+    "星置駅（ほしおきえき）は、北海道札幌市手稲区星置1条3丁目にある、北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "駅周辺は伊藤忠商事・伊藤忠都市開発などが開発した高層マンションが林立する新興住宅街であるほか、星置地区の北部はニュータウンの造成が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "星置駅",
+    111841037
+   ],
+   [
+    "星置",
+    109137584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "星置",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%BD%AE",
+    "revision": 109137584,
+    "revision_time": "2026-04-12T19:07:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%9F%E7%BD%AE&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11513010",
+    "chars": 754
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "明治期には山口県人や広島県佐伯郡からの人々が入植した地域である。",
+     "quotes": [
+      "1882年（明治15年） - 手稲山口に山口県人が入植し山口村が開村。",
+      "1884年（明治17年） - 広島県佐伯郡より約20戸が入植する。"
+     ]
+    }
+   }
+  ]
+ }
 }

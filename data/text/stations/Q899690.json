@@ -2,7 +2,7 @@
  "station_id": "Q899690",
  "name_ja": "鳥取大学前駅",
  "town": "Q200731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -235,5 +235,94 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鳥取大学前駅",
+  "kana": "とっとりだいがくまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "鳥取大学の最寄駅",
+   "en": "Nearest station to a national university",
+   "quotes": [
+    "駅名の由来である鳥取大学の最寄駅であると同時に、鳥取空港（愛称名：鳥取砂丘コナン空港）への最寄駅でもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "鳥取県鳥取市にある山陰本線の駅である。鳥取大学鳥取キャンパスの目の前に位置しており、快速「とっとりライナー」などが停車する。",
+   "en": "This is a station on the San'in Main Line in Tottori, Tottori Prefecture. It is located directly in front of a university campus, and rapid services and others stop here.",
+   "quotes": [
+    "鳥取大学前駅（とっとりだいがくまええき）は、鳥取県鳥取市湖山町南五丁目にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "駅名の通り、鳥取大学鳥取キャンパスの目の前に位置しており、特急「スーパーはくと」、観光列車「あめつち」、回送・臨時列車を除いた全ての特急・普通列車と、快速「とっとりライナー」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳥取大学前駅",
+    111078006
+   ],
+   [
+    "鳥取市",
+    112204328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82",
+    "revision": 112204328,
+    "revision_time": "2026-12-18T17:52:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q200731",
+    "chars": 2561
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、小・中・高校が5校ある住宅開発が進む地域である。",
+     "quotes": [
+      "当駅を中心とした半径1km圏内に小・中・高校が5校あり、住宅開発も進んでいることから鳥取県及び鳥取市の要望で設置された駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "ビクトリーいなば",
+     "text": "試験に勝つようにという意味を込めた愛称の臨時列車である。",
+     "quotes": [
+      "試験に勝つようにという意味を込めた愛称で、受験生向けとして全車指定席とし、"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

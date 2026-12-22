@@ -2,7 +2,7 @@
  "station_id": "Q8054868",
  "name_ja": "蓬田駅",
  "town": "Q1347692",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "蓬田駅",
+  "kana": "よもぎたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "蓬田駅の周りは、1889年に町村制の施行により蓬田村が設置された地域である。駅は1951年に国鉄の駅として開業した。",
+   "en": "The area around Yomogita Station is where Yomogita was established in 1889 with the enforcement of the town and village system. The station opened in 1951 as a JNR station.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制の施行により、東津軽郡蓬田村、長科村、中沢村、阿弥陀川村、郷沢村、瀬辺地村及び広瀬村を廃し、その区域をもって東津軽郡蓬田村を設置する。",
+    "1951年（昭和26年）12月5日：日本国有鉄道（国鉄）の駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）12月：新駅舎が竣工（待合室のみ）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蓬田駅",
+    109084603
+   ],
+   [
+    "蓬田村",
+    112191558
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蓬田村",
+    "url": "https://ja.wikipedia.org/wiki/%E8%93%AC%E7%94%B0%E6%9D%91",
+    "revision": 112191558,
+    "revision_time": "2026-12-17T20:01:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%93%AC%E7%94%B0%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347692",
+    "chars": 123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄駅開業から無人化・民営化までの歴史",
+     "quotes": [
+      "1951年（昭和26年）12月5日：日本国有鉄道（国鉄）の駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "蓬田駅は、東日本旅客鉄道（JR東日本）津軽線の駅である。駅の周りには国道280号、蓬田村役場、陸奥蓬田郵便局などがある。",
+     "quotes": [
+      "蓬田駅（よもぎたえき）は、青森県東津軽郡蓬田村大字阿弥陀川字塩千（あみだがわあざしおほし）にある、東日本旅客鉄道（JR東日本）津軽線の駅である。",
+      "国道280号",
+      "蓬田村役場",
+      "陸奥蓬田郵便局"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "管理駅",
+     "text": "管理駅とは、蟹田駅のように他の駅の業務を管理する駅のことである。",
+     "quotes": [
+      "2001年（平成13年）12月：管理駅である蟹田駅からの駅員派遣廃止により、無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q857378",
  "name_ja": "和泉砂川駅",
  "town": "Q838809",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -366,5 +366,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "和泉砂川駅",
+  "kana": "いずみすながわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "阪和電気鉄道の信達駅から始まった駅",
+   "en": "Station That Began as Shindachi Station of a Former Private Railway",
+   "quotes": [
+    "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸時に、信達駅（しんだちえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の東部には、阪和電気鉄道時代に開発された遊園地・砂川遊園があった。",
+   "en": "On the east side of the station there was Sunagawa Amusement Park, which was developed in the Hanwa Electric Railway era.",
+   "quotes": [
+    "かつて駅東部には阪和電気鉄道時代に開発した遊園地・砂川遊園が存在していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "和泉砂川駅は大阪府泉南市信達牧野にある、西日本旅客鉄道（JR西日本）阪和線の駅である。快速列車は全列車が停車する。",
+   "en": "Izumi-Sunagawa Station is a station on the Hanwa Line, operated by JR West, in Sennan, Osaka Prefecture. All rapid trains stop here.",
+   "quotes": [
+    "和泉砂川駅（いずみすながわえき）は、大阪府泉南市信達牧野にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+    "泉南市の代表駅で、快速列車は全列車が停車し、特急列車も一部列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和泉砂川駅",
+    111467829
+   ],
+   [
+    "泉南市",
+    112203796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "泉南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E5%8D%97%E5%B8%82",
+    "revision": 112203796,
+    "revision_time": "2026-12-18T16:45:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B3%89%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 市町村合併"
+    ],
+    "qid": "Q838809",
+    "chars": 688
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The eastern part of the station once had an amusement park, Sunagawa Yūen, developed during the era of a former private railway company."
+   }
+  ]
+ },
+ "retranslated": 2
 }

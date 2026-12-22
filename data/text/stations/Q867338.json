@@ -2,7 +2,7 @@
  "station_id": "Q867338",
  "name_ja": "豊田駅",
  "town": "Q236197",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,5 +300,102 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "豊田駅",
+  "kana": "とよだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "甲武鉄道の駅として開設",
+   "en": "Opened as a station of a former railway company",
+   "quotes": [
+    "1901年（明治34年）2月22日：甲武鉄道の駅として開設。旅客・貨物取扱開始。当時は、現在の南口に改札口のあるだけの小さな駅だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "豊田駅は1901年に甲武鉄道の駅として開設された。駅の所在地の日野市は、1605年に甲州街道が整備され日野宿が定まった地域である。",
+   "en": "Toyoda Station opened in 1901 as a station of a former railway company. Hino, where the station is located, is an area where a major road was developed in 1605 and the post town of Hino was established.",
+   "quotes": [
+    "1901年（明治34年）2月22日：甲武鉄道の駅として開設。旅客・貨物取扱開始。当時は、現在の南口に改札口のあるだけの小さな駅だった。",
+    "1605年（慶長10年） 甲州街道が整備され、日野宿定まる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "豊田駅は東京都日野市にあり、東日本旅客鉄道中央本線の駅である。駅前ロータリーがあり、ロータリー内および周辺に京王電鉄バスの発着場およびタクシー乗り場がある。",
+   "en": "Toyoda Station is in Hino, Tokyo, and is a station on the JR East Chūō Main Line. It has a station-front rotary, and in and around the rotary there are stops for a local bus company and taxi stands.",
+   "quotes": [
+    "豊田駅（とよだえき）は、東京都日野市豊田四丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "駅前ロータリーがあり、ロータリー内および周辺に京王電鉄バスの発着場およびタクシー乗り場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "中央線",
+    "reading": null,
+    "term_en": "Operating line name for the Chūō section",
+    "ja": "当駅を含む区間は、運行系統上は「中央線」と案内される。",
+    "en": "For operating purposes, the section that includes this station is announced as the Chūō Line.",
+    "quotes": [
+     "当駅を含む区間は、運行系統上は「中央線」と案内される。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "飛火野説",
+    "reading": null,
+    "term_en": "Beacon-fire theory",
+    "ja": "市名の由来について、府中にあった国府の烽火台が置かれたことによるという説が飛火野説である。",
+    "en": "According to one theory about the origin of the city's name, a beacon tower was set up because a provincial government office once stood nearby.",
+    "quotes": [
+     "府中にあった国府の烽火台が置かれたことによるという「飛火野説」をとっている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊田駅",
+    110537419
+   ],
+   [
+    "日野市",
+    111839491
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日野市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%87%8E%E5%B8%82",
+    "revision": 111839491,
+    "revision_time": "2026-11-20T13:29:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q236197",
+    "chars": 826
+   }
+  ],
+  "dropped": []
+ }
 }

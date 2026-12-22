@@ -2,7 +2,7 @@
  "station_id": "Q4919389",
  "name_ja": "備前一宮駅",
  "town": "Q855478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,5 +231,116 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "備前一宮駅",
+  "kana": "びぜんいちのみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "12月：2代目駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備前一宮駅",
+    110616218
+   ],
+   [
+    "北区 (岡山市)",
+    112229761
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229761,
+    "revision_time": "2026-12-20T17:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "沿革 / 歴史 / 古代以前",
+     "沿革 / 歴史 / 中世",
+     "沿革 / 歴史 / 近世",
+     "沿革 / 歴史 / 近現代"
+    ],
+    "qid": "Q855478",
+    "chars": 3804
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と駅名の変遷",
+     "quotes": [
+      "1904年（明治37年）11月15日：中国鉄道吉備線開通時に一ノ宮駅（いちのみやえき）として開設。",
+      "1916年（大正5年）2月1日：備前一宮駅（びぜんいちのみやえき）に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは古くから吉備国の一部であり、吉備中山や西部の総社市にかけての範囲は吉備の中枢であったとされる。江戸時代には岡山城下と津山城下を結ぶ津山往来が通り、陣屋町として栄えた。",
+     "quotes": [
+      "古くから大和国や出雲国などと並ぶ勢力を持ったといわれる吉備国の一部であり、当区域内にも5世紀ごろに築造されたとみられ全国第4位の規模をもつ造山古墳や現在の中井町にある神宮寺山古墳、吉備中山にある中山茶臼山古墳などを始めとする大小の古墳が数多く存在する。",
+      "当区西部の吉備中山から西部から総社市にかけての範囲は、吉備の中枢であったとされ、吉備津神社や葦守八幡神社などの古社が鎮座し、前述の造山古墳・茶臼山古墳もこの範囲内にある。",
+      "領地は岡山と津山を結ぶ津山往来の街道が通っていたこともあり、陣屋町として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅舎は2008年12月に使用が開始された2代目駅舎である。JR西日本吉備線（桃太郎線）の駅で、ICカード「ICOCA」が利用可能となっている。所在地は岡山県岡山市北区である。",
+     "quotes": [
+      "2008年（平成20年）",
+      "12月：2代目駅舎使用開始。",
+      "西日本旅客鉄道（JR西日本）吉備線（桃太郎線）の駅である。",
+      "2007年（平成19年）9月1日：ICカード「ICOCA」の利用が可能となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、業務を外部に委託している駅である。",
+     "quotes": [
+      "1989年（平成元年）3月1日：業務委託駅化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅とは、業務の一部を外部に委託している駅である。",
+     "quotes": [
+      "1971年（昭和46年）11月1日：荷物扱い廃止、簡易委託駅化（岡山一宮農協が駅舎を譲り受け業務を受託）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

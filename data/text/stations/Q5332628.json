@@ -2,7 +2,7 @@
  "station_id": "Q5332628",
  "name_ja": "越前大宮駅",
  "town": "Q201618",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,7 +125,7 @@
   {
    "year": 2004,
    "ja": "越前大宮駅の代行バス乗り場は京福バス大宮停留所であった。",
-   "en": null,
+   "en": "The replacement bus boarding point for Echizen-Ōmiya Station is the Ōmiya bus stop of a local bus company.",
    "quote": "2004年（平成16年）9月10日まで設置されていた代行バス乗り場は京福バス大宮停留所であった。",
    "source": "S1"
   },
@@ -153,5 +153,86 @@
    "item": "The replacement bus stop for Echizen-Ōmiya Station is the Ōmiya stop of a local bus company."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越前大宮駅",
+  "kana": "えちぜんおおみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越美北線の開設と豪雨による運休",
+   "en": "Opening of the Etsumi-Hoku Line and Suspension Due to Heavy Rain",
+   "quotes": [
+    "1960年（昭和35年）12月15日：国鉄越美北線越前花堂駅 - 勝原駅間開通時に開設。無人駅。",
+    "7月18日：豪雨に伴い、越美北線全線運休。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "越前大宮駅は1960年に国鉄越美北線の越前花堂駅 - 勝原駅間が開通した時に開設された駅である。2004年の豪雨では越美北線が全線運休し、2026年8月30日の集中豪雨でも全線運休となった。",
+   "en": "Echizen-Ōmiya Station was opened in 1960, when the JNR Etsumi-Hoku Line section between Echizen-Hanandō Station and Kadohara Station opened. In the 2004 heavy rain, the entire Etsumi-Hoku Line was suspended, and in the torrential rain of August 30, 2026, the entire line was again suspended.",
+   "quotes": [
+    "1960年（昭和35年）12月15日：国鉄越美北線越前花堂駅 - 勝原駅間開通時に開設。無人駅。",
+    "7月18日：豪雨に伴い、越美北線全線運休。",
+    "8月30日：集中豪雨があり全線運休。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越前大宮駅",
+    110944363
+   ],
+   [
+    "福井市",
+    112216787
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福井市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E4%BA%95%E5%B8%82",
+    "revision": 112216787,
+    "revision_time": "2026-12-19T17:35:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q201618",
+    "chars": 2799
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "越前大宮駅は福井県福井市大宮町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。駅周辺には大宮ふれあい会館、羽生郵便局、福井市羽生小学校、国道158号がある。",
+     "quotes": [
+      "越前大宮駅（えちぜんおおみやえき）は、福井県福井市大宮町にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+      "大宮ふれあい会館",
+      "羽生郵便局",
+      "福井市羽生小学校",
+      "国道158号"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

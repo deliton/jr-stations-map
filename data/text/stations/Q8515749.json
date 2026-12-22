@@ -2,7 +2,7 @@
  "station_id": "Q8515749",
  "name_ja": "鷲原信号場",
  "town": "Q1203350",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,5 +90,87 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鷲原信号場",
+  "kana": "わしばらしんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄開設と分割民営化による継承",
+   "en": "Opening by JNR and Inheritance Through Division and Privatization",
+   "quotes": [
+    "1967年（昭和42年）3月19日：国鉄により開設。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化によりJR東海が継承。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鷲原信号場は、平安時代に大部分が蘇原荘に属した白川町にある。江戸時代は苗木藩領であった。",
+   "en": "Washibara Signal Base is in Shirakawa, which was mostly part of the Sohara manor in the Heian period. In the Edo period it was part of a domain's territory.",
+   "quotes": [
+    "平安時代は、大部分が蘇原荘に属した。",
+    "江戸時代は、苗木藩領"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鷲原信号場は、岐阜県加茂郡白川町河東にある東海旅客鉄道（JR東海）高山本線の信号場である。",
+   "en": "Washibara Signal Base is a signal base on the Takayama Main Line, operated by JR Central, in Shirakawa, Gifu Prefecture.",
+   "quotes": [
+    "鷲原信号場（わしばらしんごうじょう）は、岐阜県加茂郡白川町河東にある、東海旅客鉄道（JR東海）高山本線の信号場である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鷲原信号場",
+    108113276
+   ],
+   [
+    "白川町",
+    112199006
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白川町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D%E7%94%BA",
+    "revision": 112199006,
+    "revision_time": "2026-12-18T09:27:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1203350",
+    "chars": 480
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場は、列車の行き違いや待避などに用いられる鉄道施設である。",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

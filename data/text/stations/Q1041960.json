@@ -2,7 +2,7 @@
  "station_id": "Q1041960",
  "name_ja": "さくら夙川駅",
  "town": "Q243853",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,87 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "県道拡幅工事の付帯事業として設置された駅",
+   "en": "Station built as part of a prefectural road widening project",
+   "quotes": [
+    "駅新設工事は「県道拡幅工事の付帯事業」とみなされるため、国から補助金が出ることになっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りには、えびす宮総本社の西宮神社が近くにある。十日戎や初詣では乗降客が多い。",
+   "en": "Near the station is the head shrine of Ebisu worship, a shrine known as Nishinomiya Shrine. Passenger numbers are high during the Ten-Day Ebisu festival and New Year shrine visits.",
+   "quotes": [
+    "駅名が「さくら夙川」に決まる前には、近隣にある大学の学識者からはえびす宮総本社の西宮神社が近くにあることから「戎前」という候補が挙げられた。",
+    "実際に十日戎や初詣では乗降客が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "さくら夙川駅は、西宮市にあるJR西日本東海道本線の駅である。JR神戸線の愛称区間に含まれている。",
+   "en": "Sakura Shukugawa Station is a station on the JR West Tōkaidō Main Line in Nishinomiya. It is included in the nicknamed section of the JR Kobe Line.",
+   "quotes": [
+    "さくら夙川駅（さくらしゅくがわえき）は、兵庫県西宮市神楽町（かぐらちょう）にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "「JR神戸線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "requested station",
+    "ja": "地元の自治体などから働きかけて設置となる駅である。",
+    "en": "A station that is set up after local governments and others make a request for it.",
+    "quotes": [
+     "当駅は、地元の自治体などから働きかけて設置となる請願駅ではなく、鉄道事業者であるJR西日本の主導により設置が決められており、また設置に至った経緯には特殊な事情がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "さくら夙川駅",
+    111115768
+   ],
+   [
+    "西宮市",
+    112238049
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%AE%AE%E5%B8%82",
+    "revision": 112238049,
+    "revision_time": "2026-12-21T11:40:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 行政区画の変遷",
+     "歴史 / 主な事件・事故・出来事"
+    ],
+    "qid": "Q243853",
+    "chars": 3901
+   }
+  ],
+  "dropped": []
+ }
 }

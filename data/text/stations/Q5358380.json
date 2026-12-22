@@ -2,7 +2,7 @@
  "station_id": "Q5358380",
  "name_ja": "渚駅",
  "town": "Q622594",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,5 +158,93 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "渚駅",
+  "kana": "なぎさえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "渚駅の周辺は、名称の由来となった「渚」集落が駅から岐阜方に約500m進んだ場所にある地域である。駅前には約10軒の建物があるのみである。",
+   "en": "The area around Nagisa Station is where the hamlet that gave the station its name lies, about 500 m from the station toward Gifu. There are only about 10 buildings in front of the station.",
+   "quotes": [
+    "名称の由来となった「渚」集落は当駅より岐阜方に500mほど進んだところにある。",
+    "当駅前には約10軒の建物があるのみとなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "渚駅は岐阜県高山市久々野町にあり、東海旅客鉄道（JR東海）高山本線の駅である。駅舎は1998年に簡易駅舎へ改築された。",
+   "en": "Nagisa Station is in Kuguno Town, Takayama, Gifu Prefecture, and is a station on the Takayama Main Line operated by JR Central. The station building was rebuilt as a simple station building in 1998.",
+   "quotes": [
+    "渚駅（なぎさえき）は、岐阜県高山市久々野町渚にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+    "1998年（平成10年）2月：簡易駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "渚駅 (岐阜県)",
+    112092644
+   ],
+   [
+    "高山市",
+    112198825
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82",
+    "revision": 112198825,
+    "revision_time": "2026-12-18T09:14:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治維新まで",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q622594",
+    "chars": 1024
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "飛騨川と国道沿いに広がる渚の集落",
+     "quotes": [
+      "名称の由来となった「渚」集落は当駅より岐阜方に500mほど進んだところにある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易駅舎",
+     "text": "簡易駅舎とは、駅舎の簡素な形態を指す語である。",
+     "quotes": [
+      "1998年（平成10年）2月：簡易駅舎に改築。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

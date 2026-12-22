@@ -2,7 +2,7 @@
  "station_id": "Q8081774",
  "name_ja": "大歳駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -178,5 +178,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大歳駅",
+  "kana": "おおとしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大歳村の玄関口としての駅の開設",
+   "en": "Opening of Ōtoshi Station as the Gateway to Ōtoshi Village",
+   "quotes": [
+    "1908年（明治41年）10月15日に大日本軌道山口支社（現・山口線の前身）新町駅（現・新山口駅付近） - 山口駅（現・亀山公園付近）間開通時に、当時の吉敷郡大歳村の玄関口となる大歳駅（おおとしえき）として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大歳駅は1908年に吉敷郡大歳村の玄関口として開設された。大歳村は1944年に山口市へ合併された。",
+   "en": "Ōtoshi Station opened in 1908 as the gateway to Ōtoshi Village. Ōtoshi Village merged into Yamaguchi in 1944.",
+   "quotes": [
+    "1908年（明治41年）10月15日に大日本軌道山口支社（現・山口線の前身）新町駅（現・新山口駅付近） - 山口駅（現・亀山公園付近）間開通時に、当時の吉敷郡大歳村の玄関口となる大歳駅（おおとしえき）として開設。",
+    "1944年（昭和19年）4月1日 - 山口市、吉敷郡大歳村、平川村、秋穂二島村、名田島村、陶村、小郡町、嘉川村、阿知須町及び佐山村が合併して、改めて山口市が発足する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大歳駅は山口県山口市朝田にあり、西日本旅客鉄道山口線の駅である。駅の周りは古くからの住宅と新興住宅が混在する地域である。",
+   "en": "Ōtoshi Station is in Yamaguchi, Yamaguchi Prefecture, and is a station on the Yamaguchi Line of JR West. The area around the station is a mix of long-established housing and newer residential developments.",
+   "quotes": [
+    "大歳駅（おおとしえき）は、山口県山口市朝田にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "旧大歳村の中心地区に当たり、古くからの住宅と都市化進展に伴い建設された新興住宅が混在する地域である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2011,
+   "quote": "2011年（平成23年）3月末：第66回国民体育大会「おいでませ!山口国体」に合わせて、駅舎改修。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大歳駅",
+    111782250
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅化は駅の運営形態が変わることを指す。",
+     "quotes": [
+      "1984年（昭和59年）2月1日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

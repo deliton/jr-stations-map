@@ -2,7 +2,7 @@
  "station_id": "Q1048325",
  "name_ja": "JR藤森駅",
  "town": "Q34600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,96 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "藤森神社に由来する「藤森」の地名",
+   "en": "Place Name Derived from a Shrine",
+   "quotes": [
+    "この地域は鎌倉時代ごろから藤森神社に由来して「藤森」と呼ばれていたことから、駅名に「藤森」が採用された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の近くには京都でも歴史の古い藤森神社がある。この地域は鎌倉時代ごろから藤森神社に由来して「藤森」と呼ばれていた。",
+   "en": "Near the station is one of Kyoto's oldest shrines. From around the Kamakura period, this area was called by a name derived from that shrine.",
+   "quotes": [
+    "当駅の近くには、京都でも歴史の古い藤森神社があり、この地域は鎌倉時代ごろから藤森神社に由来して「藤森」と呼ばれていたことから、駅名に「藤森」が採用された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "京都市伏見区にある西日本旅客鉄道（JR西日本）奈良線の駅である。京都市営バスの路線が「JR藤森駅前」停留所で発着する。",
+   "en": "It is a station on the JR West Nara Line in Fushimi Ward, Kyoto. Kyoto City Bus routes stop at the bus stop in front of JR Fujinomori Station.",
+   "quotes": [
+    "JR藤森駅（ジェイアールふじのもりえき）は、京都府京都市伏見区深草大亀谷大山町にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
+    "「JR藤森駅前」停留所にて、京都市営バスの路線が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御土居",
+    "reading": null,
+    "term_en": "earthen wall",
+    "ja": "御土居は、京都全体を囲む土塁である。",
+    "en": "An earthen wall enclosing all of Kyoto.",
+    "quotes": [
+     "天正19年（1591年）には京都全体を囲む土塁である御土居が築かれた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "辻子",
+    "reading": null,
+    "term_en": "unofficial lane",
+    "ja": "辻子は、条坊を突き抜けた非公式の道路である。",
+    "en": "An unofficial road that cut through the grid of streets.",
+    "quotes": [
+     "人口密集地では条坊を突き抜けた非公式の道路である辻子、官道を耕地や宅地とした巷所などもあらわれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "JR藤森駅",
+    111720201
+   ],
+   [
+    "京都市",
+    112220811
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "京都市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%AC%E9%83%BD%E5%B8%82",
+    "revision": 112220811,
+    "revision_time": "2026-12-20T03:38:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%AC%E9%83%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代"
+    ],
+    "qid": "Q34600",
+    "chars": 1964
+   }
+  ],
+  "dropped": []
+ }
 }

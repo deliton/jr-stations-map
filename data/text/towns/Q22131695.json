@@ -2,7 +2,7 @@
  "town_id": "Q22131695",
  "name_ja": "松井田町横川",
  "name_en": "Matsuida-machi Yokokawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -73,14 +73,14 @@
   {
    "year": 1954,
    "ja": "松井田町、臼井町、坂本町、西横野村、九十九村、細野村の6町村が合併して横川が碓氷郡松井田町横川となる。",
-   "en": "Matsuida, Sakamoto, Hosono and other towns and villages merge, and Yokokawa becomes Matsuida-machi Yokokawa.",
+   "en": null,
    "quote": "1954年 松井田町、臼井町、坂本町、西横野村、九十九村、細野村の6町村が合併して新たに碓氷郡松井田町横川となる。",
    "source": "S2"
   },
   {
    "year": 2006,
    "ja": "松井田町が安中市と合併して横川が安中市松井田町横川となる。",
-   "en": "Matsuida merges with Annaka, and Yokokawa becomes Annaka, Matsuida-machi Yokokawa.",
+   "en": null,
    "quote": "2006年3月18日 松井田町が安中市と合併し、安中市松井田町横川となる。",
    "source": "S2"
   }
@@ -92,7 +92,9 @@
    "quotes": [
     "1623年に碓氷関所が設置され交通の要所となり村が発展していった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "碓氷関所の設置",
+   "title_en": "Establishment of the checkpoint"
   },
   {
    "ja": "1885年10月15日に官設鉄道により高崎駅・横川駅間が開業し、横川駅が開業した。",
@@ -100,7 +102,9 @@
    "quotes": [
     "1885年10月15日 官設鉄道により高崎駅 - 横川駅間開業に伴い、横川駅が開業する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "横川駅の開業",
+   "title_en": "Opening of the station"
   },
   {
    "ja": "1997年10月1日に信越本線の横川駅から軽井沢駅までの区間が、北陸新幹線の先行開業によって廃止された。",
@@ -108,7 +112,9 @@
    "quotes": [
     "1997年10月1日 同町の横川駅から長野県軽井沢町の軽井沢駅まで11.2kmの信越本線が北陸新幹線の先行開業によって廃止される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "横川駅から軽井沢駅の区間廃止",
+   "title_en": "Station to Karuizawa Station section closed"
   },
   {
    "ja": "1999年4月18日に横川運転区跡地に碓氷峠鉄道文化むらが開業した。",
@@ -116,9 +122,33 @@
    "quotes": [
     "1999年4月18日 同町の横川運転区跡地に碓氷峠鉄道文化むらが開業する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "碓氷峠鉄道文化むらの開業",
+   "title_en": "Opening of the railway culture village"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "松井田町横川",
+    "en": "Matsuida Machi Yokogawa"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Six towns and villages merge, and Yokogawa becomes Matsuida Machi Yokogawa."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A town merges with Annaka, and Yokogawa becomes Annaka Matsuida Machi Yokogawa."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

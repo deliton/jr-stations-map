@@ -2,7 +2,7 @@
  "town_id": "Q633272",
  "name_ja": "湯沢市",
  "name_en": "Yuzawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,7 @@
   {
    "year": 1954,
    "ja": "湯沢町が岩崎町・山田村・三関村・弁天村・幡野村と合併し、湯沢市が発足する。",
-   "en": "Yuzawa Town merges with Mitsuseki and other towns and villages, and Yuzawa City is established.",
+   "en": "Yuzawa merges with Mitsuseki Village and other towns and villages to form the new city of Yuzawa.",
    "quote": "湯沢町が岩崎町・山田村・三関村・弁天村・幡野村と合併し、湯沢市が発足。",
    "source": "S2"
   },
@@ -100,7 +100,9 @@
    "quotes": [
     "1083年 - 雄勝郡が建郡される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "雄勝郡の建郡",
+   "title_en": "The establishment of the district"
   },
   {
    "ja": "1961年10月に第16回国民体育大会相撲競技が前森公園で開催される。",
@@ -108,7 +110,9 @@
    "quotes": [
     "1961年（昭和36年）10月 - 第16回国民体育大会相撲競技が前森公園で開催。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "前森公園での国体相撲競技",
+   "title_en": "Sumo at Maemori Park for the national sports festival"
   },
   {
    "ja": "1972年8月2日に集中豪雨により市内の側溝が溢れ、床上浸水11戸、床下浸水162戸となる。",
@@ -116,7 +120,9 @@
    "quotes": [
     "1972年（昭和47年）8月2日 - 集中豪雨により市内の側溝が溢れる。床上浸水11戸、床下浸水162戸。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2012年9月に日本ジオパークネットワークにより、ゆざわジオパークが認定される。",
@@ -124,9 +130,20 @@
    "quotes": [
     "2012年（平成24年）9月 - 日本ジオパークネットワークにより、ゆざわジオパークが認定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "ゆざわジオパークの認定",
+   "title_en": "Recognition of Yuzawa Geopark"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1972年8月の集中豪雨被害"
+  }
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q646766",
  "name_ja": "遠野市",
  "name_en": "Tono",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -65,21 +65,21 @@
   {
    "year": 1889,
    "ja": "横田村が単独で町制を施行し、西閉伊郡遠野町が発足する。",
-   "en": "Yokota Village independently becomes a town and Tōno Town is established.",
+   "en": "A village on its own adopts town status, and Tono Town is founded.",
    "quote": "町村制の施行に伴い、横田村が単独で町制施行して西閉伊郡遠野町が発足。",
    "source": "S2"
   },
   {
    "year": 1954,
    "ja": "青笹村・綾織村・小友村・上郷村・附馬牛村・土淵村・松崎村と合併して遠野市が発足する。",
-   "en": "Aozasa, Ayaori, Kamigō, Matsuzaki and other villages merge to form Tono.",
+   "en": "Tono City is founded by merging with seven villages.",
    "quote": "青笹村・綾織村・小友村・上郷村・附馬牛村・土淵村・松崎村と合併して遠野市が発足。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "旧遠野市が上閉伊郡宮守村と合併し、新制の遠野市が発足する。",
-   "en": "The former Tono merges with Miyamori Village and the new Tono is established.",
+   "en": "The former Tono City merges with a village, and the new-system Tono City is founded.",
    "quote": "（旧）遠野市が上閉伊郡宮守村と合併し、新制の遠野市が発足。",
    "source": "S2"
   }
@@ -87,29 +87,44 @@
  "highlights": [
   {
    "ja": "1627年に八戸直義が遠野鍋倉城主として12,500石を与えられた。",
-   "en": "In 1627, a samurai lord was given 12,500 koku as lord of Nabekura Castle in Tōno.",
+   "en": "In 1627, the Hachinohe lord is given 12,500 koku as lord of a castle in Tono.",
    "quotes": [
     "1627年（寛永4年）、直義は遠野鍋倉城主として12,500石を与えられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "八戸直義の遠野入り",
+   "title_en": "Hachinohe's entry into Tono"
   },
   {
    "ja": "遠野は遠野南部氏の城下町として約240年間存続した。",
-   "en": "Tōno existed for about 240 years as the castle town of the Tōno Minabe clan.",
+   "en": "Tono existed as a castle town for about 240 years.",
    "quotes": [
     "以後明治維新までの約240年間、遠野は遠野南部氏の城下町として存続した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "遠野南部氏の城下町",
+   "title_en": "Castle town of a local clan in Tono"
   },
   {
    "ja": "遠野南部氏の時代に、遠野は拾戸とも呼ばれた。",
-   "en": "In the period of the Tōno Minabe clan, Tōno was also called Jūnohe.",
+   "en": "During the period of the local clan, Tono was also called Jūnohe.",
    "quotes": [
     "遠野南部氏時代、遠野は拾戸（じゅうのへ）とも呼ばれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "遠野の別名「拾戸」"
+  }
+ ],
+ "retranslated": 2
 }

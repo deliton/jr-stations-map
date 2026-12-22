@@ -2,7 +2,7 @@
  "station_id": "Q14616729",
  "name_ja": "三ノ宮駅",
  "town": "Q686802",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -558,5 +558,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三ノ宮駅",
+  "kana": "さんのみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "三ノ宮駅の周辺は、1899年の居留地返還後に日本の商社や銀行が進出するビジネス街として発展した地域である。1945年の神戸大空襲や1957年の神戸市庁舎完成などにより、三ノ宮駅付近が中心市街地となった。",
+   "en": "Around Sannomiya Station is an area that developed as a business district where Japanese trading companies and banks moved in after the foreign settlement was returned in 1899. Due to the 1945 Kōbe air raids and the completion of Kōbe City Hall in 1957, the area around Sannomiya Station became the central urban area.",
+   "quotes": [
+    "1899年に居留地が返還された後も、日本の商社や銀行が多く進出するビジネス街として発展し、阪神電気鉄道（阪神電車）が1905年に現・三ノ宮駅付近に阪神本線のターミナル駅・三宮駅（現神戸三宮駅）を設けたことなどにより、中心市街地は東へ移り変わっていた。",
+    "1945年の神戸大空襲で旧市街地が甚大な影響を受けたことや、1957年神戸市庁舎が旧居留地東側に完成したことなどにより、兵庫駅でも神戸駅でもなく三ノ宮駅が中心市街地となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三ノ宮駅",
+    111156387
+   ],
+   [
+    "中央区 (神戸市)",
+    112229751
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央区 (神戸市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_%28%E7%A5%9E%E6%88%B8%E5%B8%82%29",
+    "revision": 112229751,
+    "revision_time": "2026-12-20T16:59:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE%E5%8C%BA+%28%E7%A5%9E%E6%88%B8%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q686802",
+    "chars": 273
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "神戸の中心市街地と三ノ宮駅の歴史",
+     "quotes": [
+      "神戸市の都心である「三宮」に位置しており、神戸を代表するターミナル駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "三ノ宮駅は神戸市中央区にあり、JR西日本東海道本線の駅である。阪神、阪急、神戸新交通、神戸市営地下鉄の各線と乗り換えができる。",
+     "quotes": [
+      "兵庫県神戸市中央区布引町四丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+      "当駅は下記の路線との乗り換えが可能となっている。",
+      "神戸新交通",
+      "神戸市交通局（神戸市営地下鉄）"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "ポーナル桁",
+     "text": "ポーナル桁とは、明治時代に来日した英国人技師C・Aポーナルが設計した鉄桁である。",
+     "quotes": [
+      "三ノ宮駅の上下線ホームには明治時代に来日した英国人技師C・Aポーナルが設計した鉄桁が転用されたが、製造時期やどこで使用されていたものかは分かっていない。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

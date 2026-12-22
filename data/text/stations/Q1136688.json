@@ -2,7 +2,7 @@
  "station_id": "Q1136688",
  "name_ja": "川内駅",
  "town": "Q15720",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -380,5 +380,113 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川内駅",
+  "kana": "せんだいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道院の川内町駅として開設された駅",
+   "en": "The station opens as Sendai Machi Station of the Railway Bureau.",
+   "quotes": [
+    "1914年（大正3年）6月1日：川内線（後の鹿児島本線）川内町駅 - 串木野駅間開通に伴い、鉄道院（国有鉄道）の川内町駅（せんだいまちえき）として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは1929年に隈之城村、平佐村、東水引村の合併で川内町が発足し、1940年に川内市となった地域である。",
+   "en": "The area around the station: in 1929, three villages merge to form Sendai Town, and in 1940 it becomes Sendai City.",
+   "quotes": [
+    "1929年（昭和4年）5月20日 【新設合併・町制施行】隈之城村、平佐村、東水引村→川内町",
+    "1940年（昭和15年）2月11日 【市制施行】川内町→川内市"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "川内駅は鹿児島県薩摩川内市にある駅で、九州新幹線、鹿児島本線、肥薩おれんじ鉄道線の3路線が乗り入れ、接続駅となっている。",
+   "en": "Sendai Station is a station in Satsumasendai, Kagoshima Prefecture, where the Kyushu Shinkansen, the Kagoshima Main Line and a local railway line run, making it a junction station.",
+   "quotes": [
+    "鹿児島県薩摩川内市にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）・肥薩おれんじ鉄道の駅。",
+    "JR九州の九州新幹線と鹿児島本線、肥薩おれんじ鉄道の肥薩おれんじ鉄道線の3路線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "共同使用駅",
+    "reading": null,
+    "term_en": "shared-use station",
+    "ja": "JR九州と肥薩おれんじ鉄道が駅構内を共用する駅である。",
+    "en": "A station where JR Kyushu and a local railway company share the station premises.",
+    "quotes": [
+     "現在はJR九州と肥薩おれんじ鉄道が駅構内を共用する共同使用駅となっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川内駅 (鹿児島県)",
+    111322110
+   ],
+   [
+    "薩摩川内市",
+    112228544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "薩摩川内市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9%E5%B7%9D%E5%86%85%E5%B8%82",
+    "revision": 112228544,
+    "revision_time": "2026-12-20T14:41:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%96%A9%E6%91%A9%E5%B7%9D%E5%86%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 薩摩川内市名称決定までの経緯とその後"
+    ],
+    "qid": "Q15720",
+    "chars": 2290
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2004,
+     "quote": "新幹線開業に伴い、新駅舎の使用が開始される。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "川内町駅",
+     "en": "Sendai Town Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Station opened as Sendai Town Station by the Railway Agency"
+   }
+  ]
+ },
+ "retranslated": 2
 }

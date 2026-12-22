@@ -2,7 +2,7 @@
  "station_id": "Q6347338",
  "name_ja": "甲斐大和駅",
  "town": "Q248723",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,5 +257,103 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "甲斐大和駅",
+  "kana": "かいやまとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "初鹿野駅から甲斐大和駅への改称",
+   "en": "Renaming of Hajikano Station to Kai-Yamato Station",
+   "quotes": [
+    "開業当初の駅名は初鹿野（はじかの）。",
+    "1993年（平成5年）4月1日：甲斐大和駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅一帯は国中地方と郡内地方との境に近い山間部である。駅周辺は旧大和村の中心部で、武田氏ゆかりの史跡もある。",
+   "en": "The station area is a mountainous area near the border between two regions. The area around the station is the center of the former Yamato village and has historic sites linked to the Takeda clan.",
+   "quotes": [
+    "駅一帯は国中地方と郡内地方との境に近い山間部であり、駅そのものは日川渓谷（ひかわ）によって出来た小さな平地にある。",
+    "あたりは旧大和村の中心部で、地名は初鹿野（はじかの）。",
+    "ほかに景徳院など、武田氏ゆかりの史跡がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "甲斐大和駅は山梨県甲州市にある、東日本旅客鉄道（JR東日本）中央本線の駅である。2020年12月1日に自動券売機の営業を終了した。",
+   "en": "Kai-Yamato Station is a station on the Chūō Main Line, operated by JR East, in Koshu, Yamanashi Prefecture. Its automatic ticket machines ended operation on December 1, 2020.",
+   "quotes": [
+    "甲斐大和駅（かいやまとえき）は、山梨県甲州市大和町初鹿野（はじかの）にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "2020年（令和2年）12月1日：自動券売機の営業を終了。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "甲斐大和駅",
+    111666615
+   ],
+   [
+    "甲州市",
+    112163784
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "甲州市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%B7%9E%E5%B8%82",
+    "revision": 112163784,
+    "revision_time": "2026-12-15T15:36:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B2%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q248723",
+    "chars": 232
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "甲州市",
+     "text": "2005年（平成17年）11月1日に塩山市、東山梨郡勝沼町・大和村が合併して発足した市である。",
+     "quotes": [
+      "2005年（平成17年）11月1日に塩山市、東山梨郡勝沼町・大和村が合併して発足。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "東山梨郡",
+     "text": "2005年（平成17年）の市町村合併により消滅した郡である。",
+     "quotes": [
+      "これにより東山梨郡が消滅。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

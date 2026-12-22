@@ -2,7 +2,7 @@
  "station_id": "Q5753886",
  "name_ja": "東所沢駅",
  "town": "Q11527044",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,5 +158,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東所沢駅",
+  "kana": "ひがしところざわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東所沢の地域は、1889年に坂之下村など六つの村が合併して柳瀬村となり、1955年に所沢市の一部となった。1986年の区画整理で町名が東所沢と定められた。",
+   "en": "This district was formed in 1889 when six villages, including Sakanoshita village, merged to form a new village, and in 1955 it became part of Tokorozawa. In a 1986 land readjustment project, the town name for this area was officially set.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行に伴い、坂之下村、城村、南永井村、亀ヶ谷村、日比田村、本郷村が合併し、柳瀬村の村域となる。",
+    "1955年（昭和30年）4月1日 - 柳瀬村が所沢市・三ヶ島村と合併し、所沢市大字本郷、大字新郷、大字城となる。",
+    "1986年（昭和61年）8月31日 - 区画整理に伴う町名・地番変更で大字亀ケ谷、大字下安松、大字城、大字新郷、大字本郷、大字松郷の各一部より東所沢が成立する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東所沢駅は埼玉県所沢市にあるJR東日本武蔵野線の駅である。駅周辺は閑静な住宅地である。",
+   "en": "Higashi-Tokorozawa Station is a JR East Musashino Line station in Tokorozawa, Saitama Prefecture. The surrounding area is a quiet residential neighborhood.",
+   "quotes": [
+    "東所沢駅（ひがしところざわえき）は、埼玉県所沢市東所沢5丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅である。",
+    "駅周辺は閑静な住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新所沢",
+    "reading": null,
+    "term_en": "",
+    "ja": "新所沢は、西武新宿線にすでに設置されていた駅の名前である。",
+    "en": "This name was already used by a station on a private railway line running to Shinjuku.",
+    "quotes": [
+     "西武新宿線に新所沢駅がすでに設置されていたため、建設段階での仮称であった「東所沢」がそのまま正式な駅名となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東所沢駅",
+    111818573
+   ],
+   [
+    "東所沢",
+    108550217
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東所沢",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%89%80%E6%B2%A2",
+    "revision": 108550217,
+    "revision_time": "2026-02-26T23:23:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%89%80%E6%B2%A2&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11527044",
+    "chars": 331
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新所沢との駅名の経緯と町名の成立",
+     "quotes": [
+      "計画では駅名を「新小平」や「新秋津」のように「新所沢」とする予定であった。",
+      "1986年（昭和61年）8月31日 - 区画整理に伴う町名・地番変更で大字亀ケ谷、大字下安松、大字城、大字新郷、大字本郷、大字松郷の各一部より東所沢が成立する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q872499",
  "name_ja": "島田駅",
  "town": "Q605256",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -298,5 +298,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "島田駅",
+  "kana": "しまだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道の宿場町・嶋田宿の歴史",
+   "en": "History of the Tōkaidō post town",
+   "quotes": [
+    "1601年（慶長6年）：東海道の23番目の宿場町として嶋田宿、24番目の宿場町として金谷宿が設置される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "島田駅の周りは、東海道の宿場町として嶋田宿が設置された地である。1889年には東海道本線の島田駅が開業する。",
+   "en": "The area around Shimada Station is the site where a post town on the Tōkaidō was set up. In 1889, Shimada Station on the Tōkaidō Main Line opens.",
+   "quotes": [
+    "1601年（慶長6年）：東海道の23番目の宿場町として嶋田宿、24番目の宿場町として金谷宿が設置される。",
+    "4月16日：東海道本線島田駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "島田駅は、静岡県島田市にある東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+   "en": "Shimada Station is a station on the Tōkaidō Main Line in Shimada, Shizuoka Prefecture, operated by JR Central and the Japan Freight Railway Company (JR Freight).",
+   "quotes": [
+    "島田駅（しまだえき）は、静岡県島田市日之出町にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2月28日：南北自由通路・橋上駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "島田駅 (静岡県)",
+    109921183
+   ],
+   [
+    "島田市",
+    112200395
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "島田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%B8%82",
+    "revision": 112200395,
+    "revision_time": "2026-12-18T11:36:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B3%B6%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "島田市出身の人物一覧 / 歴史的人物"
+    ],
+    "qid": "Q605256",
+    "chars": 917
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "天正の瀬替え",
+     "text": "1590年に大井川の流路を変えた掘削と堤防築造の工事を指す語である。",
+     "quotes": [
+      "1590年（天正18年）：中村一氏、山内一豊らにより相賀（旧島田市）と牛尾（旧金谷町）間が掘削、牛尾と横岡の間に堤防が築かれ、大井川の流路が変更されたことにより平野部の開発が進む（天正の瀬替え）。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5986324",
  "name_ja": "市城駅",
  "town": "Q967920",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,78 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "市城駅",
+  "kana": "いちしろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1889年（明治22年）に市城村は中之条町などと合併し、中之条町が誕生した。",
+   "en": "In 1889, Ichishiro Village merged with Nakanojō and other towns, and Nakanojō was established.",
+   "quotes": [
+    "この再編が明治22年（1889年）の新町村発足の基礎となり、中之条町、伊勢町、西中之条村、青山村、市城村が合併し中之条町が誕生した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "市城駅は群馬県吾妻郡中之条町にあり、JR東日本吾妻線の駅である。",
+   "en": "Ichishiro Station is in Nakanojō, Gunma Prefecture, and is a station on the JR East Agatsuma Line.",
+   "quotes": [
+    "市城駅（いちしろえき）は、群馬県吾妻郡中之条町大字市城にある、東日本旅客鉄道（JR東日本）吾妻線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市城駅",
+    110002903
+   ],
+   [
+    "中之条町",
+    111873561
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中之条町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B9%8B%E6%9D%A1%E7%94%BA",
+    "revision": 111873561,
+    "revision_time": "2026-11-23T06:32:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E4%B9%8B%E6%9D%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町域の変遷",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q967920",
+    "chars": 843
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中之条町の町域の変遷",
+     "quotes": [
+      "明治5年（1872年）に廃藩置県によって群馬県が誕生、同年施行の大区小区制では「第20大区」（概ね吾妻郡に相当）の一部となる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

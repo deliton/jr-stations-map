@@ -2,7 +2,7 @@
  "station_id": "Q2370433",
  "name_ja": "新習志野駅",
  "town": "Q318047",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,61 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新習志野駅",
+  "kana": "しんならしのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新習志野駅",
+    111901208
+   ],
+   [
+    "習志野市",
+    112206877
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "習志野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BF%92%E5%BF%97%E9%87%8E%E5%B8%82",
+    "revision": 112206877,
+    "revision_time": "2026-12-19T01:52:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BF%92%E5%BF%97%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代・中世",
+     "歴史 / 近世",
+     "歴史 / 明治 - 昭和",
+     "歴史 / 太平洋戦争後",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q318047",
+    "chars": 4398
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "鷺沼の開発と京葉線開業による新たな中心地",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

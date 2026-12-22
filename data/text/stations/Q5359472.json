@@ -2,7 +2,7 @@
  "station_id": "Q5359472",
  "name_ja": "瑞浪駅",
  "town": "Q853821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -235,5 +235,96 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "瑞浪駅",
+  "kana": "みずなみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅南側は瑞浪市の中心市街地である。駅は1902年12月21日に官設鉄道の延伸と同時に開業した。",
+   "en": "The area south of the station is the central business district of Mizunami. The station opened on December 21, 1902, at the same time the government railway was extended.",
+   "quotes": [
+    "駅南側は瑞浪市の中心市街地であるが、市役所や店舗・商業施設といった都市機能は、小里川・土岐川の南側にかけて広く分散している。",
+    "1902年（明治35年）12月21日：官設鉄道 多治見 - 中津（現在の中津川）間延伸と同時に開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "瑞浪駅は岐阜県瑞浪市にある東海旅客鉄道の中央本線の駅である。現在の駅舎は1980年8月に改築されたものである。",
+   "en": "Mizunami Station is a station on the JR Central Chūō Main Line in Mizunami, Gifu Prefecture. The current station building was rebuilt in August 1980.",
+   "quotes": [
+    "瑞浪駅（みずなみえき）は、岐阜県瑞浪市寺河戸町にある、東海旅客鉄道（JR東海）中央本線の駅である。",
+    "1980年（昭和55年）8月：現在の駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "green ticket window",
+    "ja": "みどりの窓口は、民営化後の「JR全線きっぷうりば」のことである。",
+    "en": "The green ticket window is what the JR all-lines ticket office was called after privatization.",
+    "quotes": [
+     "1986年（昭和61年）4月1日：みどりの窓口（民営化後の「JR全線きっぷうりば」）を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1980,
+   "quote": "1980年（昭和55年）8月：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瑞浪駅",
+    111843654
+   ],
+   [
+    "瑞浪市",
+    112198848
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "瑞浪市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E6%B5%AA%E5%B8%82",
+    "revision": 112198848,
+    "revision_time": "2026-12-18T09:15:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%91%9E%E6%B5%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町村制施行以降の沿革"
+    ],
+    "qid": "Q853821",
+    "chars": 1086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "瑞浪駅の開業と駅周辺の変遷",
+     "quotes": [
+      "1902年（明治35年）12月21日：官設鉄道 多治見 - 中津（現在の中津川）間延伸と同時に開業。一般駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

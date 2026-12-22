@@ -2,7 +2,7 @@
  "station_id": "Q5359990",
  "name_ja": "小松駅",
  "town": "Q646898",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -372,5 +372,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小松駅",
+  "kana": "こまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "石川県内初の鉄道駅として開業",
+   "en": "Opened as the First Railway Station in Ishikawa Prefecture",
+   "quotes": [
+    "官設鉄道北陸線（現在の北陸本線）が福井駅から当駅まで延伸開業したのに伴い、石川県内初の鉄道駅として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小松市に所在する当駅は、3代目の現駅舎、北陸新幹線の新幹線小松駅、IRいしかわ鉄道へ移管された在来線小松駅からなる。",
+   "en": "The station is located in Komatsu and consists of the current third-generation station building, the Hokuriku Shinkansen's Komatsu Station, and the conventional-line Komatsu Station that was transferred to a regional railway company.",
+   "quotes": [
+    "2002年（平成14年）11月18日：高架化事業が完成、3代目の現駅舎に改築。",
+    "2024年（令和6年）3月16日：北陸新幹線の金沢駅 - 敦賀駅間延伸開業に伴い、新幹線小松駅が開業。また北陸本線のIRいしかわ鉄道への移管に伴い、在来線小松駅を同社へ移管。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "小松侍従",
+    "reading": null,
+    "term_en": "Komatsu Chamberlain",
+    "ja": "丹羽長重が従三位と参議および加賀守に叙位任官されたことから、小松侍従（小松宰相）と称ばれた。",
+    "en": "Because a lord of the Niwa family was given the court rank of Junior Third Rank, appointed Sangi and governor of the province of Kaga, he was called the Komatsu Chamberlain, and was also called by another title.",
+    "quotes": [
+     "1590年（天正18年）2月 - 7月 小田原征伐に従軍した功によって、丹羽長重に加賀国小松12万石が加増移封された。このとき従三位と参議および加賀守に叙位任官されたことから小松侍従（小松宰相）と称ばれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）11月18日：高架化事業が完成、3代目の現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小松駅",
+    111878534
+   ],
+   [
+    "小松市",
+    112198133
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小松市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%BE%E5%B8%82",
+    "revision": 112198133,
+    "revision_time": "2026-12-18T08:26:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646898",
+    "chars": 1180
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小松は江戸時代に前田利常が隠居地として小松城に入り、城下町としての基礎が固められた地である。",
+     "quotes": [
+      "1639年（寛永16年） 前田利常が隠居地として小松城に住み、城下町としての基礎が固められた"
+     ]
+    }
+   }
+  ]
+ }
 }

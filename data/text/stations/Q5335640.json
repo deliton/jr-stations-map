@@ -2,7 +2,7 @@
  "station_id": "Q5335640",
  "name_ja": "江田駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -307,5 +307,71 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "江田駅",
+  "kana": "えだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江田周辺は、磐越東線の駅間距離が長く上り坂が続くボトルネック区間の中間地点であった。その中間地点に江田信号所が設置された。",
+   "en": "The area around Eda was the midpoint of a bottleneck section on the Ban'etsu East Line, where the distances between stations were long and the uphill climb continued. A signal station was installed at that midpoint, the Eda signal station.",
+   "quotes": [
+    "磐越東線の小川郷駅 - 川前駅間は本州以南としては駅間距離が長く（約16 km）、かつ夏井川渓谷に沿って川前駅へ向けて上り坂が続くボトルネック区間であった。",
+    "このため1917年（大正6）年10月10日の全線開通時より機関車の故障や不慮の事故に備えて中間地点に江田信号所（1922年〔大正11年〕の名称改正以降は「信号場」）が設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "江田駅は福島県いわき市小川町にあり、磐越東線の駅である。周囲に民家はあまりなく、商店が1軒あるのみである。紅葉のシーズンには夏井川渓谷を訪れる人々で賑わう。",
+   "en": "Eda Station is in Ogawa Town, Iwaki, Fukushima Prefecture, and is a station on the Ban'etsu East Line. There are few houses nearby, and only one shop. During the autumn leaves season, many people visit the Natsui River Valley.",
+   "quotes": [
+    "江田駅（えだえき）は、福島県いわき市小川町上小川字江田にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。",
+    "山に挟まれた渓谷沿いの駅で、周囲に民家はあまりなく、商店が1軒あるのみ。",
+    "普段は人気も少ないが、初夏や秋の紅葉のシーズンには夏井川渓谷を訪れる人々で賑わう。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "江田駅 (福島県)",
+    109140704
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "信号場から駅への昇格運動",
+     "quotes": [
+      "その後駅昇格が地元を中心に運動された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "スイッチバック",
+     "text": "下り勾配方に行き止まりの引上線を持つ形態である。",
+     "quotes": [
+      "下り勾配方（平〔現：いわき〕方）のみに行き止まりの引上線を持つ広義のスイッチバックの一つ"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

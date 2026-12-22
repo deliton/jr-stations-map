@@ -2,7 +2,7 @@
  "station_id": "Q1138087",
  "name_ja": "上毛高原駅",
  "town": "Q1345518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -251,7 +251,7 @@
   {
    "year": 2021,
    "ja": "越後湯沢方面でタッチでGo!新幹線のサービスが開始される",
-   "en": "Touch de Go! Shinkansen service begins in the Echigo-Yuzawa direction.",
+   "en": "Touch-and-Go! Shinkansen service begins toward Yuzawa.",
    "quote": "2021年（令和3年）3月13日：越後湯沢方面においてタッチでGo!新幹線のサービスを開始。",
    "source": "S1"
   },
@@ -272,7 +272,7 @@
   {
    "year": 2026,
    "ja": "えきねっとQチケのサービスが開始される",
-   "en": null,
+   "en": "The Q-ticket service of the online ticket reservation service starts",
    "quote": "2026年（令和8年）11月1日：えきねっとQチケのサービスを開始。",
    "source": "S1"
   }
@@ -294,5 +294,89 @@
    "item": "The Ekinetto Q-Ticket service begins."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上毛高原駅",
+  "kana": "じょうもうこうげんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名変更を求める声が続く歴史",
+   "en": "A history of calls to rename the station",
+   "quotes": [
+    "駅名について、「1982年に建設当時の仮称のままで開業してから40年近く、そのままになっているため『（駅が）どこにあるか分かりにくく、観光を主産業とする町と地域に不利な状況が続いている』」として、みなかみ町の商工会や観光協会などから町議会に対して、駅名変更を求める請願が何度も出される事態になっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、古くから関東と越後（佐渡国を含む）を結ぶ重要な交通路となる三国街道の地域である。1982年に上越新幹線が開業し、月夜野町に上毛高原駅が設置された。",
+   "en": "The area around the station has been along the Sankoku Road, an important route linking the Kanto region with Echigo (including the former province of Sado) since ancient times. In 1982 the Jōetsu Shinkansen opened, and Jōmō-Kōgen Station was set up in a former town.",
+   "quotes": [
+    "三国街道では旧月夜野町内に2つ、旧新治村内に7つの宿場が置かれ、参勤交代を含め関東と越後（佐渡国を含む）を結ぶ重要な交通路となる。",
+    "1982年（昭和57年） - 上越新幹線大宮駅 - 新潟駅間が開業。新清水トンネル・月夜野トンネルを通り、月夜野町に上毛高原駅が設置。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上毛高原駅は群馬県利根郡みなかみ町にある、東日本旅客鉄道（JR東日本）上越新幹線の駅である。関東の新幹線駅で唯一町に所在する。",
+   "en": "Jōmō-Kōgen Station is a station on the Jōetsu Shinkansen operated by JR East, located in Minakami, Gunma Prefecture. It is the only Shinkansen station in the Kanto region located in a town.",
+   "quotes": [
+    "上毛高原駅（じょうもうこうげんえき）は、群馬県利根郡みなかみ町月夜野字薮田にある、東日本旅客鉄道（JR東日本）上越新幹線の駅である。",
+    "また、関東の新幹線駅で唯一町に所在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上毛高原駅",
+    111532651
+   ],
+   [
+    "みなかみ町",
+    111874021
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなかみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA",
+    "revision": 111874021,
+    "revision_time": "2026-11-23T07:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1345518",
+    "chars": 2803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The station area lies along the Sankoku Kaidō, an old highway that has long been an important route linking Kantō and Echigo (including the neighboring former province). In 1982 the Jōetsu Shinkansen opened, and Jōmō-Kōgen Station was set up in Tsukiyono Town."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Jōmō-Kōgen Station is a station on the Jōetsu Shinkansen operated by JR East, located in Minakami, Gunma Prefecture. It is the only Shinkansen station in Kantō located in a town."
+   }
+  ]
+ },
+ "retranslated": 2
 }

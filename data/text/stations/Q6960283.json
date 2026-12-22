@@ -2,7 +2,7 @@
  "station_id": "Q6960283",
  "name_ja": "中野栄駅",
  "town": "Q1043355",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,7 +144,7 @@
  ],
  "about": {
   "ja": "中野栄駅は、宮城県仙台市宮城野区にある、東日本旅客鉄道（JR東日本）仙石線の駅である。JRの特定都区市内制度における「仙台市内」に含まれ、仙石線においては最も東の「仙台市内」の駅である。",
-  "en": "Nakanosakae Station is a station on the Senseki Line operated by JR East, located in Sendai, Miyagi Prefecture. It is included in the Sendai city area under JR's special urban-area fare system, and it is the easternmost station in the Sendai city area on the Senseki Line.",
+  "en": "Nakanosakae Station is a station on the Senseki Line operated by JR East, in Miyagino Ward, Sendai, Miyagi Prefecture. It is included in the Sendai urban fare zone under JR's specific city area fare system, and on the Senseki Line it is the easternmost station in that zone.",
   "quotes": [
    "中野栄駅（なかのさかええき）は、宮城県仙台市宮城野区栄4丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
    "JRの特定都区市内制度における「仙台市内」に含まれ、仙石線においては最も東の「仙台市内」の駅である。"
@@ -245,5 +245,61 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中野栄駅",
+  "kana": "なかのさかええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中野栄駅",
+    110856173
+   ],
+   [
+    "宮城野区",
+    112229343
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮城野区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%8C%BA",
+    "revision": 112229343,
+    "revision_time": "2026-12-20T16:03:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%9F%8E%E9%87%8E%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政区域の変遷",
+     "歴史 / 先史時代から中世まで",
+     "歴史 / 近世から近代まで",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1043355",
+    "chars": 4516
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "東仙台と中野栄の開発の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

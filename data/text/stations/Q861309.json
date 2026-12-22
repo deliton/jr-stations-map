@@ -2,7 +2,7 @@
  "station_id": "Q861309",
  "name_ja": "蘭島駅",
  "town": "Q242108",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -330,5 +330,118 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "蘭島駅",
+  "kana": "らんしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "蘭島駅の開業から無人化まで",
+   "en": "Ranshima Station from opening to unstaffing",
+   "quotes": [
+    "1902年（明治35年）12月10日：北海道鉄道 然別駅 - 当駅間の開通に伴い、同線の蘭島駅（らんしまえき）として開業。一般駅。",
+    "1984年（昭和59年）3月31日：無人化（簡易委託化）。旅客部門合理化に関しては市の同意がないまま実施となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "蘭島駅の周辺は、アイヌ語の「ラン・オシマク・ナイ」に由来する地名の場所である。周辺には忍路環状列石があり、史跡である。",
+   "en": "The area around Ranshima Station is a place whose name derives from an Ainu place name. Nearby is a stone circle site, which is a designated historic site.",
+   "quotes": [
+    "アイヌ語の「ラン・オシマク・ナイ」（下り坂の後ろの川）より。",
+    "忍路環状列石 - 史跡。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "忍路環状列石",
+    "reading": null,
+    "term_en": "",
+    "ja": "小樽市郊外の忍路にあり、ストーンサークルとも呼ばれる。",
+    "en": "Located in the outskirts of Otaru, in a district of the city, and also called a stone circle.",
+    "quotes": [
+     "市内の手宮洞窟の岩壁には古代文字（北海道異体文字）が描かれ、郊外の忍路には忍路環状列石（ストーンサークル）がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蘭島駅",
+    109818223
+   ],
+   [
+    "小樽市",
+    112163586
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小樽市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82",
+    "revision": 112163586,
+    "revision_time": "2026-12-15T15:17:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%A8%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q242108",
+    "chars": 4774
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "蘭島駅は、北海道小樽市にある北海道旅客鉄道（JR北海道）函館本線の駅である。駅の周辺には国道5号や蘭島海水浴場があり、北海道中央バスとニセコバスの「蘭島」停留所がある。",
+     "quotes": [
+      "蘭島駅（らんしまえき）は、北海道小樽市蘭島1丁目24にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+      "国道5号",
+      "蘭島海水浴場",
+      "北海道中央バス（余市営業所、札樽線）、ニセコバス「蘭島」停留所"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "札鉄局",
+     "text": "札幌鉄道管理局の略称である。",
+     "quotes": [
+      "1980年（昭和55年）7月3日：札幌鉄道管理局（以下、札鉄局）が函館本線等の営業体制近代化計画を発表し、沿線市町村に対し協力を要請。当駅についても停留所化が計画された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "日本国有鉄道の略称である。",
+     "quotes": [
+      "1949年（昭和24年）6月1日：日本国有鉄道法施行に伴い、日本国有鉄道（国鉄）に継承。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

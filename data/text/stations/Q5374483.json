@@ -2,7 +2,7 @@
  "station_id": "Q5374483",
  "name_ja": "薩摩板敷駅",
  "town": "Q548493",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,7 +105,7 @@
    "reading": null,
    "term_en": "Kokudō 226",
    "ja": "駅は国道226号との並行区間にある。",
-   "en": "The station is in a section running parallel to Kokudō 226.",
+   "en": "The station is located in a section running parallel to National Route 226.",
    "quotes": [
     "国道226号との並行区間にある。"
    ],
@@ -113,5 +113,95 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "薩摩板敷駅",
+  "kana": "さつまいたしきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "薩摩板敷駅は枕崎市にあり、JR九州指宿枕崎線の駅である。駅北側には民家が点在し、駅南側には鹿児島県立鹿児島水産高等学校がある。",
+   "en": "Satsuma-Itashiki Station is in Makurazaki, and is a station on the JR Kyushu Ibusuki Makurazaki Line. Houses are scattered on the north side of the station, and on the south side is a prefectural fisheries high school.",
+   "quotes": [
+    "薩摩板敷駅（さつまいたしきえき）は、鹿児島県枕崎市板敷南町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "駅北側には民家が点在する。",
+    "鹿児島県立鹿児島水産高等学校は駅南側にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "黒島流れ",
+    "reading": null,
+    "term_en": "",
+    "ja": "黒島流れは、1895年にカツオ漁業の帆船多数が黒島近海で難破した海難事故を指す。",
+    "en": "The 1895 maritime accident in which many bonito-fishing sailing boats were wrecked in the waters off a nearby island.",
+    "quotes": [
+     "1895年（明治28年）7月24日、カツオ漁業の帆船多数が黒島近海で難破、713名が死亡。枕崎だけで411名の死者が出る（黒島流れ）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "薩摩板敷駅",
+    110277828
+   ],
+   [
+    "枕崎市",
+    112228514
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "枕崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9E%95%E5%B4%8E%E5%B8%82",
+    "revision": 112228514,
+    "revision_time": "2026-12-20T14:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9E%95%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代年表",
+     "歴史 / 近現代年表 / 市町村合併"
+    ],
+    "qid": "Q548493",
+    "chars": 1042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "カツオ漁業によって発展した枕崎",
+     "quotes": [
+      "18世紀はじめまでは人口1000人に満たない寒村に過ぎなかったが、その後カツオ漁業によって発展した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "枕崎市の一帯は18世紀はじめまで人口1000人に満たない寒村だったが、その後カツオ漁業によって発展した。",
+     "quotes": [
+      "18世紀はじめまでは人口1000人に満たない寒村に過ぎなかったが、その後カツオ漁業によって発展した。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6938861",
  "name_ja": "室蘭駅",
  "town": "Q496667",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -424,14 +424,14 @@
   {
    "year": 1892,
    "ja": "初代・室蘭駅が輪西村字ベシボッケに開業する",
-   "en": "The first-generation Mororan Station opens in Wanishi Village.",
+   "en": "The first-generation Mororan Station opens in a village.",
    "quote": "8月1日：北海道炭礦鉄道室蘭線の初代・室蘭駅（もろらんえき）が輪西村字ベシボッケ（現在の室蘭市仲町）に開業。",
    "source": "S1"
   },
   {
    "year": 1903,
    "ja": "仏坂下の2代目・室蘭駅が旅客駅となる",
-   "en": "The second-generation Muroran Station in Sakashita becomes a passenger station.",
+   "en": "The second-generation Muroran Station, below a local hill, becomes a passenger station.",
    "quote": "1903年（明治36年）：同構内の海岸町に貨物駅が置かれ、仏坂下の2代目・室蘭駅が旅客駅となる。",
    "source": "S1"
   },
@@ -452,7 +452,7 @@
   {
    "year": 1936,
    "ja": "昭和天皇の北海道巡幸でお召し列車が室蘭駅から運行される",
-   "en": "The Emperor Shōwa's imperial train runs from Muroran Station during his tour of Hokkaido.",
+   "en": "The imperial train for the Emperor's tour of Hokkaido runs from Muroran Station.",
    "quote": "9月26日 - 昭和天皇の北海道巡幸（陸軍特別大演習統裁ならびに地方巡幸）。室蘭駅発 - 旭川駅行のお召し列車が運行。",
    "source": "S1"
   },
@@ -569,5 +569,100 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "室蘭駅",
+  "kana": "むろらんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "室蘭駅は北海道室蘭市にあり、北海道旅客鉄道（JR北海道）室蘭本線（支線）の終着駅である。駅舎は1997年10月1日に1.1キロメートル東側の現在地に移転新築された。駅周辺には室蘭市の行政機関や文化施設が集積している。",
+   "en": "Muroran Station is in Muroran, Hokkaido, and is the terminal station of the branch line of JR Hokkaido's Muroran Main Line. The station building was relocated and newly built on October 1, 1997, at its current site, 1.1 kilometers to the east. Municipal offices and cultural facilities of Muroran are concentrated around the station.",
+   "quotes": [
+    "室蘭駅（むろらんえき）は、北海道室蘭市中央町4丁目にある北海道旅客鉄道（JR北海道）室蘭本線（支線）の駅で、室蘭支線の終着駅。",
+    "1997年（平成9年）",
+    "10月1日：駅舎を1.1キロメートル東側の現在地（仏坂下の初代駅舎の置かれていた位置とほぼ同じ位置）に移転新築（4代目）。",
+    "室蘭市の行政機関や文化施設が集積している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "トランスポーター",
+    "reading": null,
+    "term_en": "transporter",
+    "ja": "トランスポーターは橋形クレーンである。",
+    "en": "A transporter is a gantry crane.",
+    "quotes": [
+     "陸上高架桟橋、1号・2号貯炭場、トランスポーター（橋形クレーン）、ローダー等石炭船積設備を設置。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1997,
+   "quote": "10月1日：駅舎を1.1キロメートル東側の現在地（仏坂下の初代駅舎の置かれていた位置とほぼ同じ位置）に移転新築（4代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "室蘭駅",
+    111901030
+   ],
+   [
+    "室蘭市",
+    112163613
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "室蘭市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%A4%E8%98%AD%E5%B8%82",
+    "revision": 112163613,
+    "revision_time": "2026-12-15T15:19:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%A4%E8%98%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q496667",
+    "chars": 4004
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅移転と石炭船積みの歴史",
+     "quotes": [
+      "1934年（昭和9年）12月7日：第1期水陸連絡設備工事が竣工。陸上高架桟橋、1号・2号貯炭場、トランスポーター（橋形クレーン）、ローダー等石炭船積設備を設置。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは石炭の積み出しに使われた港の近くにあった。駅付属の船車連絡待合所が置かれ、連絡船との連帯輸送が図られた。",
+     "quotes": [
+      "1911年（明治44年）11月：石炭船積用の高架桟橋（長さ579メートル、満潮水面高19メートル、幅上部17メートル）を設置。",
+      "1904年（明治37年）2月1日：同構内の海岸町に駅付属の船車連絡待合所が設置。乗船切符発売など、日本郵船の連絡船との連帯輸送強化を図る。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

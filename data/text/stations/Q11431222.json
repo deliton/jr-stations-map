@@ -2,7 +2,7 @@
  "station_id": "Q11431222",
  "name_ja": "夜ノ森駅",
  "town": "Q1023943",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,96 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "夜ノ森駅",
+  "kana": "よのもりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "夜ノ森駅の周辺は、川内村から産出される木材を富岡駅まで運ぶ必要があった地域である。上岡村周辺に住む但野芳蔵を中心とした有志が、1907年頃からおおよそ2年に渡り駅設置の請願を行ったことで駅が設けられた。",
+   "en": "The area around Yonomori Station was one where timber produced in a neighboring village had to be transported to Tomioka Station. Local residents led by a local figure, centred on the area around Kamioka Village, petitioned for a station from about 1907 for roughly two years, and the station was built as a result.",
+   "quotes": [
+    "当時川内村から産出される木材を輸送するために、富岡駅まで運ぶ必要があった。",
+    "このため、上岡村（現・富岡町夜ノ森）周辺に住む但野芳蔵を中心とした有志一同により、1907年（明治40年）頃からおおよそ2年に渡り、駅設置の請願がなされた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "夜ノ森駅は福島県双葉郡富岡町にあるJR東日本常磐線の駅である。駅の西側の避難指示は2017年4月までに全面解除された。",
+   "en": "Yonomori Station is a station on the JR East Jōban Line in Tomioka Town, Fukushima Prefecture. Evacuation orders for the area west of the station were fully lifted by April 2017.",
+   "quotes": [
+    "夜ノ森駅（よのもりえき）は、福島県双葉郡富岡町大字本岡字新夜ノ森にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "当駅および周辺の一帯は福島第一原子力発電所事故により避難指示が出されていたが、駅西側の避難指示については2017年（平成29年）4月までに全面解除された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定復興再生拠点区域",
+    "reading": null,
+    "term_en": "Special Reconstruction and Regeneration Base Area",
+    "ja": "帰還困難区域内に設けられる区域であり、駅構内と駅東側の区域が含まれる。",
+    "en": "An area set up within the Difficult-to-Return Zone, including the station premises and the area east of the station.",
+    "quotes": [
+     "駅構内と駅東側の区域は帰還困難区域内に設けられる特定復興再生拠点区域内であり、駅再開を前に2020年（令和2年）3月10日に先行措置として駅構内および駅前の避難指示が解除され、駅へのアクセス道路も通行可能となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "東西自由通路および新駅舎（橋上駅舎）の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "夜ノ森駅",
+    109645182
+   ],
+   [
+    "富岡町",
+    112197503
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富岡町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B2%A1%E7%94%BA",
+    "revision": 112197503,
+    "revision_time": "2026-12-18T07:44:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B2%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1023943",
+    "chars": 892
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の計画から駅設置までの経緯",
+     "quotes": [
+      "大正初め、日本鉄道の基本計画は富岡小良ケ浜から熊町（大熊町熊）を通って大野へ接続する路線が計画された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

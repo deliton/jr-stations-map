@@ -2,7 +2,7 @@
  "station_id": "Q3610977",
  "name_ja": "国英駅",
  "town": "Q200731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "国英駅",
+  "kana": "くにふさえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鳥取市の歴史と国英駅の開設",
+   "en": "History of Tottori City and the Opening of Kunifusa Station",
+   "quotes": [
+    "1919年（大正8年）12月20日：鉄道院因美軽便線（当時）鳥取 - 用瀬間開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "国英駅は1919年に鉄道院因美軽便線の鳥取 - 用瀬間開通時に開設された。駅の周りは、1928年に因美線が因美北線に改称されるなど、路線の再編とともに変化してきた。",
+   "en": "Kunifusa Station opened in 1919, when the Tottori to Mochigase section of the former light railway line opened under the Railway Agency. The area around the station changed as the lines were reorganized, including the 1928 renaming of the Inbi Line as a different line.",
+   "quotes": [
+    "1919年（大正8年）12月20日：鉄道院因美軽便線（当時）鳥取 - 用瀬間開通時に開設。",
+    "1928年（昭和3年）3月15日：因美南線開通に伴い、因美線が因美北線に改称、当駅もその所属となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国英駅",
+    111002077
+   ],
+   [
+    "鳥取市",
+    112204328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82",
+    "revision": 112204328,
+    "revision_time": "2026-12-18T17:52:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q200731",
+    "chars": 2561
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "国英駅は鳥取市河原町釜口にあり、西日本旅客鉄道（JR西日本）因美線の駅である。駅の周りには釜口簡易郵便局や国道53号などがある。",
+     "quotes": [
+      "国英駅（くにふさえき）は、鳥取県鳥取市河原町釜口にある西日本旅客鉄道（JR西日本）因美線の駅である。",
+      "釜口簡易郵便局",
+      "国道53号"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、駅の業務を外部に委託する駅のことである。",
+     "quotes": [
+      "1962年（昭和37年）",
+      "4月20日：業務委託駅化（日本交通観光社受託）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

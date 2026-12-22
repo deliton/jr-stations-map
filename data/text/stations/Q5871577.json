@@ -2,7 +2,7 @@
  "station_id": "Q5871577",
  "name_ja": "日田駅",
  "town": "Q386968",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,5 +279,107 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日田駅",
+  "kana": "ひたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "代官所と町人文化の日田",
+   "en": "Magistrate's Office and Townspeople's Culture in Hita",
+   "quotes": [
+    "1639年、江戸幕府直轄領となり、初代代官の小川藤左衛門、小川九左衛門は城を廃して麓に陣屋を置いた。",
+    "江戸時代に京・大坂・江戸を手本に町人文化が繁栄し、現在でも小京都などと呼ばれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸中期には日田代官が西国郡代に格上げされ、九州の支配所を治める拠点となった。江戸時代には町人文化も栄え、現在でも小京都などと呼ばれる。",
+   "en": "In the mid-Edo period, the Hita magistrate's office was upgraded to a regional magistrate post governing western provinces, becoming a base for administering Kyushu's administrative offices. Townspeople's culture also flourished in the Edo period, and today Hita is still called a little Kyōto.",
+   "quotes": [
+    "江戸中期の1767年、日田代官の揖斐政俊が西国郡代に格上げされ、それ以降は九州の支配所を治める郡代支配の拠点となった。",
+    "江戸時代に京・大坂・江戸を手本に町人文化が繁栄し、現在でも小京都などと呼ばれる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大分県日田市にあるJR九州久大本線の駅であり、JR九州バス日田彦山線BRTのバス停留所でもある。駅の周りは日田市の中心部であり、大型店や商店街などがある。",
+   "en": "It is a station on the Kyūdai Main Line of JR Kyushu in Ōita Prefecture, Hita, and also a bus stop for the JR Kyushu bus BRT on the Hitahikosan Line. The area around the station is the center of Hita, with large stores and shopping arcades.",
+   "quotes": [
+    "日田駅（ひたえき）は、大分県日田市元町にある、九州旅客鉄道（JR九州）久大本線の駅、およびJR九州バス日田彦山線BRT（BRTひこぼしライン）のバス停留所である。",
+    "日田市の中心部であり、大型店や商店街などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "日田金",
+    "reading": "ひたがね",
+    "term_en": "official money agent reserves",
+    "ja": "代官・郡代により掛屋に指定された商人が、大名貸の金利などで得た利益や蓄えを指す語である。",
+    "en": "The profits and savings that a merchant designated as an official money agent by a magistrate or regional magistrate earned, such as from interest on loans to daimyo.",
+    "quotes": [
+     "特に、代官・郡代により掛屋に指定された商人は大名貸の金利などにより利益を得ており、その利益や蓄えを俗に日田金（ひたがね）といった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日田駅",
+    110349833
+   ],
+   [
+    "日田市",
+    112228330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E5%B8%82",
+    "revision": 112228330,
+    "revision_time": "2026-12-20T14:21:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 先史・古代",
+     "歴史 / 古代 - 中世",
+     "歴史 / 近世",
+     "歴史 / 近世 / 文化",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q386968",
+    "chars": 2968
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "支配所",
+     "text": "幕府直轄領を指す語である。",
+     "quotes": [
+      "1868年（慶応4年）より支配所（幕府直轄領）は天朝御料（天領）に編入され、西国郡代の支配下にあった支配所地方行政として日田県が置かれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

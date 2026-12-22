@@ -2,7 +2,7 @@
  "station_id": "Q6394927",
  "name_ja": "気仙沼駅",
  "town": "Q235746",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -343,5 +343,106 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "気仙沼駅",
+  "kana": "けせんぬまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "気仙沼駅の周辺は、漁業の要衝である気仙沼市の中心市街地の外れに位置する。古くは仙台藩の支配下にあり、江戸時代には鴇田氏の支配や市街地の形成が進んだ。",
+   "en": "The area around Kesennuma Station lies on the edge of the central urban area of Kesennuma, a key fishing hub. In the past it was under the rule of the Sendai domain, and during the Edo period rule by a local family and the development of the urban area progressed.",
+   "quotes": [
+    "気仙沼市は日本でも有数の漁業の要衝であり、「潮の香りがする素朴な駅」として気仙沼駅は東北の駅百選に選定された。ただし、気仙沼駅は気仙沼市の中心市街地の外れに位置しているため、街の中心駅としての機能を南気仙沼駅に譲っていた。",
+    "江戸時代、仙台藩の支配下に置かれた気仙沼はまず鴇田治右衛門の支配下となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "気仙沼駅は宮城県気仙沼市にあり、JR東日本の駅ならびにバス停留所である。大船渡線の終着駅で、気仙沼線・大船渡線BRTが乗り入れている。",
+   "en": "Kesennuma Station is in Kesennuma, Miyagi Prefecture. It is a JR East station and bus stop. It is the terminus of the Ofunato Line, and the Kesennuma Line and Ofunato Line BRT run into it.",
+   "quotes": [
+    "気仙沼駅（けせんぬまえき）は、宮城県気仙沼市古町にある、東日本旅客鉄道（JR東日本）の駅ならびにバス停留所である。",
+    "鉄道駅としては大船渡線の終着駅である。バス停留所としては気仙沼線・大船渡線BRTが乗り入れている。本項ではこれらを一括して扱う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "気仙沼駅",
+    111884596
+   ],
+   [
+    "気仙沼市",
+    112191742
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "気仙沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B0%97%E4%BB%99%E6%B2%BC%E5%B8%82",
+    "revision": 112191742,
+    "revision_time": "2026-12-17T20:26:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B0%97%E4%BB%99%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代・現代",
+     "歴史 / 行政区画の変遷",
+     "歴史 / 主な出来事",
+     "歴史 / 東日本大震災"
+    ],
+    "qid": "Q235746",
+    "chars": 3700
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道駅としての開業と震災後の復旧",
+     "quotes": [
+      "1929年（昭和4年）7月31日：鉄道省大船渡線の駅として開業。",
+      "2011年（平成23年）",
+      "3月11日：東日本大震災により営業休止。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "BRT",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2012,
+     "quote": "12月2日：「漁港のまち」を象徴する駅舎にリニューアル。"
+    }
+   }
+  ]
+ }
 }

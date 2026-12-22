@@ -2,7 +2,7 @@
  "station_id": "Q6374316",
  "name_ja": "鹿島サッカースタジアム駅",
  "town": "Q467471",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -367,5 +367,102 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "鹿島臨海工業地帯の貨物駅から始まる歴史",
+   "en": "A history that starts at an industrial freight station",
+   "quotes": [
+    "鹿島臨海工業地帯で生産される貨物輸送を目的に、鹿島臨海鉄道臨港線から日本国有鉄道（国鉄）へ乗り入れる旧国鉄鹿島線の貨物駅「北鹿島駅」として1970年（昭和45年）に開業したのが始まりである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は田園地帯の中に設けられたカシマサッカースタジアムに隣接する。当駅は1970年に貨物駅の北鹿島駅として開業した。1994年から試合開催日に限り旅客営業を行う臨時駅となった。",
+   "en": "The station is built in farmland next to Kashima Soccer Stadium. It opened in 1970 as Kita Kashima Station, a freight station. From 1994 it became a temporary station that carried passengers only on match days.",
+   "quotes": [
+    "元々田園地帯の中にスタジアムが設けられたこともあり、駅から集落までは距離がある。",
+    "鹿島臨海工業地帯で生産される貨物輸送を目的に、鹿島臨海鉄道臨港線から日本国有鉄道（国鉄）へ乗り入れる旧国鉄鹿島線の貨物駅「北鹿島駅」として1970年（昭和45年）に開業したのが始まりである。",
+    "1994年（平成6年）3月12日：鹿島サッカースタジアム駅に改称。試合開催日のみ臨時駅として旅客営業開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は鹿嶋市にあり、JR東日本と鹿島臨海鉄道の会社境界駅である。JR鹿島線と鹿島臨海鉄道大洗鹿島線の終点で、鹿島臨港線の起点となっている。",
+   "en": "The station is in Kashima and is the boundary station between JR East and a local railway company. It is the terminus of the Kashima Line and of the local railway's Oarai-Kashima line, and the starting point of a port line.",
+   "quotes": [
+    "鹿島サッカースタジアム駅（かしまサッカースタジアムえき）は、茨城県鹿嶋市大字神向寺にある東日本旅客鉄道（JR東日本）・鹿島臨海鉄道の駅である。",
+    "JR東日本鹿島線・鹿島臨海鉄道大洗鹿島線の終点かつ、鹿島臨港線の起点となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北鹿島駅",
+    "reading": "きたかしまえき",
+    "term_en": "North Kashima Station",
+    "ja": "北鹿島駅は、鹿島臨海鉄道臨港線から国鉄へ乗り入れる旧国鉄鹿島線の貨物駅として1970年に開業した駅の旧名である。",
+    "en": "North Kashima Station was the former name of the station. It opened in 1970 as a freight station on the old JNR Kashima Line, where trains ran in from a local railway's port line.",
+    "quotes": [
+     "鹿島臨海工業地帯で生産される貨物輸送を目的に、鹿島臨海鉄道臨港線から日本国有鉄道（国鉄）へ乗り入れる旧国鉄鹿島線の貨物駅「北鹿島駅」として1970年（昭和45年）に開業したのが始まりである。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿島サッカースタジアム駅",
+    111924224
+   ],
+   [
+    "鹿嶋市",
+    112044454
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿嶋市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B6%8B%E5%B8%82",
+    "revision": 112044454,
+    "revision_time": "2026-12-06T08:14:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%B6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 年表 / 鹿島郡鹿島町",
+     "歴史 / 年表 / 市制施行以後",
+     "歴史 / 行政区域変遷",
+     "出身有名人 / 歴史上の人物"
+    ],
+    "qid": "Q467471",
+    "chars": 1153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "臨時駅",
+     "text": "臨時駅は、試合開催日に限り旅客ホームに臨時列車を停車させて旅客営業を行う駅の扱いである。",
+     "quotes": [
+      "1994年（平成6年）3月12日：鹿島サッカースタジアム駅に改称。試合開催日のみ臨時駅として旅客営業開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

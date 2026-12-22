@@ -2,7 +2,7 @@
  "station_id": "Q5359538",
  "name_ja": "吉野駅",
  "town": "Q385623",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -112,5 +112,72 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "大牟田市の北部にある住宅地の駅",
+   "en": "Residential station in northern Ōmuta",
+   "quotes": [
+    "大牟田市の北部にあり、周辺は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大牟田市は1917年に市制を施行した。1997年には三井三池炭鉱が閉山した。",
+   "en": "Ōmuta became a city in 1917. In 1997 a coal mine in the city closed.",
+   "quotes": [
+    "1917年（大正6年）3月1日 - 市制施行し大牟田市となる。",
+    "1997年（平成9年） - 三井三池炭鉱が閉山。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "吉野駅は大牟田市の北部にあり、九州旅客鉄道（JR九州）鹿児島本線の駅である。周辺は住宅地となっている。",
+   "en": "Yoshino Station is in northern Ōmuta and is a station on the Kagoshima Main Line of JR Kyushu. The surrounding area is residential.",
+   "quotes": [
+    "吉野駅 （よしのえき）は、福岡県大牟田市大字倉永にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅番号はJB25。",
+    "大牟田市の北部にあり、周辺は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉野駅 (福岡県)",
+    111993851
+   ],
+   [
+    "大牟田市",
+    112226160
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大牟田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%89%9F%E7%94%B0%E5%B8%82",
+    "revision": 112226160,
+    "revision_time": "2026-12-20T11:13:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%89%9F%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q385623",
+    "chars": 1965
+   }
+  ],
+  "dropped": []
+ }
 }

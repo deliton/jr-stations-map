@@ -2,7 +2,7 @@
  "station_id": "Q1048994",
  "name_ja": "山城青谷駅",
  "town": "Q817276",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,7 +155,7 @@
  ],
  "about": {
   "ja": "山城青谷駅は、京都府城陽市にある、西日本旅客鉄道（JR西日本）奈良線の駅である。1926年に青谷梅林仮停留場として開業し、1933年に正式な駅に昇格した。",
-  "en": "Yamashiro-Aodani Station is a station on the Nara Line of JR West (West Japan Railway Company) in Jōyō, Kyoto Prefecture. It opened in 1926 as a temporary stop for Aoya Bairin and was upgraded to a full station in 1933.",
+  "en": "Yamashiro-Aodani Station is a station on the Nara Line of JR West in Jōyō, Kyoto Prefecture. It opened in 1926 as a temporary stop near the Aoya plum grove, and was upgraded to a full station in 1933.",
   "quotes": [
    "山城青谷駅（やましろあおだにえき）は、京都府城陽市市辺五島にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
    "1926年（大正15年）2月13日：奈良線の長池駅 - 玉水駅間に、青谷梅林仮停留場として開業。",
@@ -166,7 +166,7 @@
   {
    "year": 1926,
    "ja": "奈良線の青谷梅林仮停留場として開業する",
-   "en": "Opens as a temporary stop for Aoya Bairin on the Nara Line",
+   "en": "Opens as a temporary stop on the Nara Line near the Aoya plum grove",
    "quote": "1926年（大正15年）2月13日：奈良線の長池駅 - 玉水駅間に、青谷梅林仮停留場として開業。",
    "source": "S1"
   },
@@ -274,5 +274,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山城青谷駅",
+  "kana": "やましろあおだにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "青谷梅林仮停留場から始まった駅の歴史",
+   "en": "The station's history began as a temporary stop near the Aoya plum grove",
+   "quotes": [
+    "1926年（大正15年）2月13日：奈良線の長池駅 - 玉水駅間に、青谷梅林仮停留場として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "山城青谷駅は京都府城陽市にあり、西日本旅客鉄道奈良線の駅である。2022年7月23日に橋上駅舎および自由通路の供用が開始された。",
+   "en": "Yamashiro-Aodani Station is in Jōyō, Kyoto Prefecture, and is a station on the JR West Nara Line. The elevated station building and free passage open for use on July 23, 2022.",
+   "quotes": [
+    "山城青谷駅（やましろあおだにえき）は、京都府城陽市市辺五島にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
+    "2022年（令和4年）7月23日：橋上駅舎および自由通路の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2022,
+   "quote": "2022年（令和4年）7月23日：橋上駅舎および自由通路の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山城青谷駅",
+    111569472
+   ],
+   [
+    "城陽市",
+    112203639
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "城陽市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E9%99%BD%E5%B8%82",
+    "revision": 112203639,
+    "revision_time": "2026-12-18T16:25:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9F%8E%E9%99%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q817276",
+    "chars": 120
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "駅の周辺には青谷梅林があり、駅は1926年に青谷梅林仮停留場として開業した。",
+     "quotes": [
+      "青谷梅林",
+      "1926年（大正15年）2月13日：奈良線の長池駅 - 玉水駅間に、青谷梅林仮停留場として開業。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

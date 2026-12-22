@@ -2,7 +2,7 @@
  "station_id": "Q5754099",
  "name_ja": "東根駅",
  "town": "Q823927",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -267,5 +267,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東根駅",
+  "kana": "ひがしねえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "奥羽本線が開通した当時、東根の中心部には駅がなかった。中心部に駅を作る要望から、東根温泉の湧出により温泉に近い場所に東根駅が開業した。",
+   "en": "When the Ōu Main Line opened, there was no station in the central part of Higashine. In response to requests for a station in the center, Higashine Station opened near a local hot spring, where hot spring water had welled up.",
+   "quotes": [
+    "奥羽本線が山形駅から楯岡駅（現・村山駅）まで開通した当時、現在の東根市にあたる地域には軍の基地の最寄り駅である神町駅しか設けられず、東根の中心部には駅がなかった。",
+    "東根温泉の湧出により東根の中心部よりも温泉により近い場所に駅を作ろうということになり、この東根駅が中心部とは少し離れた場所に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東根駅は山形県東根市にあり、JR東日本奥羽本線の駅である。山形新幹線の延伸に伴い、特急「つばさ」は市の中心部のさくらんぼ東根駅に停車するようになり、代表駅の地位を譲り渡すこととなった。",
+   "en": "Higashine Station is in Higashine, Yamagata Prefecture, and is a station on the JR East Ōu Main Line. With the extension of the Yamagata Shinkansen, the limited express \"Tsubasa\" now stops at Sakurambo-Higashine Station in the city center, and Higashine Station has handed over its role as the representative station.",
+   "quotes": [
+    "東根駅（ひがしねえき）は、山形県東根市宮崎三丁目にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "山形新幹線の延伸に伴い、市の中心部に開業したさくらんぼ東根駅に山形新幹線の列車である特急「つばさ」が停車するようになり、代表駅としての地位を譲り渡すこととなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICカード「Suica」",
+    "reading": null,
+    "term_en": "Suica IC card",
+    "ja": "ICカード「Suica」は、東根駅で利用可能となったICカードである。",
+    "en": "The Suica IC card is an IC card that became usable at Higashine Station.",
+    "quotes": [
+     "3月16日：ICカード「Suica」が利用可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東根駅",
+    112161467
+   ],
+   [
+    "東根市",
+    112197078
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東根市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%A0%B9%E5%B8%82",
+    "revision": 112197078,
+    "revision_time": "2026-12-18T07:12:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%A0%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来",
+     "観光 / 歴史・文化"
+    ],
+    "qid": "Q823927",
+    "chars": 2265
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "奥羽本線開通と東根温泉をめぐる駅の歴史",
+     "quotes": [
+      "奥羽本線が山形駅から楯岡駅（現・村山駅）まで開通した当時、現在の東根市にあたる地域には軍の基地の最寄り駅である神町駅しか設けられず、東根の中心部には駅がなかった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "東根温泉",
+     "text": "東根温泉は、東根駅の周辺にある温泉地である。",
+     "quotes": [
+      "東根温泉"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

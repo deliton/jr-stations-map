@@ -2,7 +2,7 @@
  "station_id": "Q932895",
  "name_ja": "鎌倉駅",
  "town": "Q200267",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -428,5 +428,104 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鎌倉駅",
+  "kana": "かまくらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鎌倉は源頼朝が鎌倉幕府を置いて武家政権を成立させた地である。明治の横須賀線開通後は観光地としての性格が急激に濃くなっていった。",
+   "en": "Kamakura is where a warlord founded the Kamakura shogunate and established samurai rule. After the Meiji-era opening of the Yokosuka Line, its character as a tourist destination grew rapidly.",
+   "quotes": [
+    "頼義の子で河内源氏三代目棟梁の八幡太郎義家の4代後の源頼朝が鎌倉幕府を置いて武家政権を成立させ、鎌倉街道も整備される。",
+    "1889年（明治22年）に東京と軍港のある横須賀を結ぶ目的で横須賀線が開通したが、その経由地となったことによって、観光地としての性格が急激に濃くなっていった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鎌倉駅は神奈川県鎌倉市にあり、JR東日本と江ノ島電鉄の駅である。西口の駅前にはタクシー用のロータリーがある。",
+   "en": "Kamakura Station is in Kamakura, Kanagawa Prefecture, and is a station of JR East and a local private railway. The west exit has a taxi rotary in front of the station.",
+   "quotes": [
+    "鎌倉駅（かまくらえき）は、神奈川県鎌倉市小町一丁目および御成町にある、東日本旅客鉄道（JR東日本）・江ノ島電鉄の駅である。",
+    "駅前にはタクシー用のロータリーがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三角公園",
+    "reading": null,
+    "term_en": "Misumi Park",
+    "ja": "駅前広場は三角形になっており、地元では「三角公園」と呼ばれる。",
+    "en": "The station plaza is triangular, and locals call it Misumi Park.",
+    "quotes": [
+     "駅前広場は三角形になっており、地元では「三角公園」と呼ばれる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1984,
+   "quote": "1984年（昭和59年）10月3日：国鉄の駅舎を現在のものに改築（三代目）し、駅舎落成記念乗車券が発売される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鎌倉駅",
+    111880143
+   ],
+   [
+    "鎌倉市",
+    111950498
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鎌倉市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E5%B8%82",
+    "revision": 111950498,
+    "revision_time": "2026-11-29T06:56:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8E%8C%E5%80%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 / 旧石器～縄文",
+     "歴史 / 古代 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代 / 明治",
+     "歴史 / 近代 / 大正",
+     "歴史 / 近代 / 昭和（戦前）"
+    ],
+    "qid": "Q200267",
+    "chars": 6155
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鎌倉駅の開業と駅舎の変遷",
+     "quotes": [
+      "1889年（明治22年）6月16日：官設鉄道大船駅 - 横須賀駅の開通時に、鎌倉駅が開業する。開業時は相対式ホーム2面2線である。",
+      "1916年（大正5年）11月23日：鉄道省鎌倉駅、二代目駅舎が落成する。この時に島式ホーム1面2線となり、西口および地下通路設置。時計塔のある駅舎として親しまれた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

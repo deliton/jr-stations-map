@@ -2,7 +2,7 @@
  "station_id": "Q5115394",
  "name_ja": "八十場駅",
  "town": "Q855059",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,5 +165,79 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八十場駅",
+  "kana": "やそばえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八十場駅の開業と国鉄分割民営化",
+   "en": "Opening of Yasoba Station and JNR Privatization",
+   "quotes": [
+    "1952年（昭和27年）1月27日：日本国有鉄道の駅として開業。旅客駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、四国旅客鉄道（JR四国）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "八十場駅は香川県坂出市西庄町にある、JR四国予讃線の駅である。普通列車以外は通過となるため、瀬戸大橋線系統の列車は停車しない。",
+   "en": "Yasoba Station is a JR Shikoku station on the Yosan Line in Sakaide, Kagawa Prefecture. Trains other than local trains pass through without stopping, so Seto-Ōhashi Line services do not stop here.",
+   "quotes": [
+    "八十場駅（やそばえき）は、香川県坂出市西庄町にある、四国旅客鉄道（JR四国）予讃線の駅。駅番号はY07。",
+    "普通列車以外は通過となるため、瀬戸大橋線系統の列車は停車しない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八十場駅",
+    110987014
+   ],
+   [
+    "坂出市",
+    112225698
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "坂出市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9D%82%E5%87%BA%E5%B8%82",
+    "revision": 112225698,
+    "revision_time": "2026-12-20T10:36:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9D%82%E5%87%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q855059",
+    "chars": 587
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "八十場駅の周辺には、雲井御所や白峰宮がある。",
+     "quotes": [
+      "雲井御所",
+      "白峰宮"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q1208839",
  "name_ja": "大空町",
  "name_en": "Ozora",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -119,7 +119,9 @@
     "石器時代より栄えた。",
     "石錘・石鏃などが発掘されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1808年に幕府の天領となった。",
@@ -127,7 +129,9 @@
    "quotes": [
     "1808年（文化4年） - 幕府の天領となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1808年の天領化",
+   "title_en": "Becomes Crown land in 1808"
   },
   {
    "ja": "1890年にマッチ軸木の伐採のため造材小屋が作られ、人が住み始めた。",
@@ -135,7 +139,9 @@
    "quotes": [
     "1890年（明治23年） - マッチ軸木材伐採のため造材小屋が作られ、人が居住しはじめる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -151,5 +157,18 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "石器時代からの繁栄"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1890年の入植と造材小屋"
+  }
+ ]
 }

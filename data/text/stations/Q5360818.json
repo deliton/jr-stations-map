@@ -2,7 +2,7 @@
  "station_id": "Q5360818",
  "name_ja": "小森江駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,7 +95,7 @@
  ],
  "about": {
   "ja": "小森江駅は、福岡県北九州市にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅の東側を国道3号、西側を国道199号が鹿児島本線に並行して通っている。",
-  "en": "Komorie Station is a station on the Kagoshima Main Line of JR Kyushu in Kitakyūshū, Fukuoka Prefecture. Kokudō 3 runs along the east side of the station and Kokudō 199 along the west side, both parallel to the Kagoshima Main Line.",
+  "en": "Komorie Station is a JR Kyushu station on the Kagoshima Main Line in a city in Fukuoka Prefecture. National Route 3 runs along the east side of the station and National Route 199 runs along the west side, both parallel to the Kagoshima Main Line.",
   "quotes": [
    "小森江駅（こもりええき）は、福岡県北九州市門司区小森江三丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
    "駅東側（駅舎側）を国道3号が、駅西側（関門海峡側）を国道199号がそれぞれ鹿児島本線に並行して通っており、当駅周辺は2つの国道に挟まれる形の立地となっている。"
@@ -193,5 +193,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小森江駅",
+  "kana": "こもりええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は、1911年に小森江桟橋が設置され、関森航路が開設された場所である。1942年の関門トンネル開通に伴い関森航路と小森江桟橋は廃止された。",
+   "en": "The area around the station is where, in 1911, Komorie Pier is built and a shipping route opens. With the opening of the tunnel in 1942, the shipping route and Komorie Pier are discontinued.",
+   "quotes": [
+    "1911年（明治44年）10月1日：当駅付近に桟橋（以下小森江桟橋）が設置され、小森江桟橋と下関駅とを結ぶ関森航路（鉄道連絡船の貨物航路）が開設された。",
+    "1942年（昭和17年）7月1日：関門トンネル開通に伴い、関森航路および小森江桟橋が廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小森江駅は、九州旅客鉄道鹿児島本線の駅である。2023年3月18日に終日無人化された。",
+   "en": "Komorie Station is a station on the Kagoshima Main Line of JR Kyushu. On March 18, 2023, it became unattended all day.",
+   "quotes": [
+    "小森江駅（こもりええき）は、福岡県北九州市門司区小森江三丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "2023年（令和5年）3月18日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "小森江桟橋",
+    "reading": null,
+    "term_en": "Komorie Pier",
+    "ja": "小森江桟橋は、1911年に当駅付近に設置された桟橋である。",
+    "en": "Komorie Pier is a pier that was installed near the station in 1911.",
+    "quotes": [
+     "1911年（明治44年）10月1日：当駅付近に桟橋（以下小森江桟橋）が設置され、小森江桟橋と下関駅とを結ぶ関森航路（鉄道連絡船の貨物航路）が開設された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小森江駅",
+    111993880
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "関門連絡船と小森江桟橋の時代",
+     "quotes": [
+      "1911年（明治44年）10月1日：当駅付近に桟橋（以下小森江桟橋）が設置され、小森江桟橋と下関駅とを結ぶ関森航路（鉄道連絡船の貨物航路）が開設された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

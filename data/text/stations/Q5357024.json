@@ -2,7 +2,7 @@
  "station_id": "Q5357024",
  "name_ja": "安来駅",
  "town": "Q851114",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,112 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安来駅",
+  "kana": "やすぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "たたら製鉄から鋼都へ",
+   "en": "From tatara iron-making to a steel city",
+   "quotes": [
+    "明治時代後期に入ると、たたら製鉄法は衰退の危機に直面する。",
+    "現在も鋼都としての存在をゆるぎないものにしている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "安来の港は古代から交易の拠点であり、江戸中期以降は山陰の和鉄・和鋼を扱う一大商都となった。",
+   "en": "Yasugi's port has been a trading hub since ancient times, and from the mid-Edo period it became a major commercial city handling Japanese iron and Japanese steel from the San'in region.",
+   "quotes": [
+    "古代より中海（錦海）に面した天然の良港、安来の港はふるくは朝鮮半島との交易も盛んであり、『万葉集』では於保の浦、時代が下ると金ヶ浦、錦ヶ浦という名などで登場している。",
+    "しかし江戸中期より日本の商品経済が発展し北前船による交易が盛んになり、鉄資源を求めて奥出雲側に移動していった製鉄地帯ではそれまでの野だたら法から量産型の永代たたらへ移行すると、安来湊が重要港となり山陰地区の和鉄・和鋼を一手に取り扱う一大商都と成長した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "安来駅は島根県安来市にある、JR西日本山陰本線の駅である。今の駅舎は観光交流プラザが合築された木造2階建てで、全列車が停車する。",
+   "en": "Yasugi Station is a station on the JR West San'in Main Line in Yasugi, Shimane Prefecture. The current station building is a two-story wooden building combined with a tourism exchange plaza, and all trains stop here.",
+   "quotes": [
+    "安来駅（やすぎえき）は、島根県安来市安来町にある、西日本旅客鉄道（JR西日本）山陰本線の駅。",
+    "2008年（平成20年）4月10日：観光交流プラザが合築された木造2階建て駅舎が完成。",
+    "2013年（平成25年）3月16日：ダイヤ改正に伴い、これまで通過していたやくも1・30号が新たに停車となり、全列車が停車するようになる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "たたら製鉄",
+    "reading": null,
+    "term_en": "Tatara ironmaking",
+    "ja": "古代の製鉄法で、たたら吹きとも呼ばれる。",
+    "en": "An ancient ironmaking method, also called tatara blowing.",
+    "quotes": [
+     "この当時より安来の山中や船通山周辺を源とするオロチ河川群の周辺ではたたら吹き（タタラ＝多多良、鈩、踏鞴、鞴韜）、たたら製鉄と呼ばれる古代製鉄法が盛んであったがためスサノオノミコトのヤマタノオロチ伝説が生まれたとされている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "安来鋼",
+    "reading": null,
+    "term_en": "Yasugi steel",
+    "ja": "安来の地で生産された鋼に付けられたブランド名である。",
+    "en": "A brand name given to steel produced in the Yasugi area.",
+    "quotes": [
+     "この地で生産された鋼は安来鋼というブランド名で株式会社プロテリアル（旧:日立金属株式会社）が製造を続けており、日本有数の鉄鋼開発拠点の一つとなっている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）4月10日：観光交流プラザが合築された木造2階建て駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安来駅",
+    111361047
+   ],
+   [
+    "安来市",
+    112224785
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "安来市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%9D%A5%E5%B8%82",
+    "revision": 112224785,
+    "revision_time": "2026-12-20T09:25:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E6%9D%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q851114",
+    "chars": 2169
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Tatara Ironmaking to Steel City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

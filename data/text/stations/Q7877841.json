@@ -2,7 +2,7 @@
  "station_id": "Q7877841",
  "name_ja": "羽後本荘駅",
  "town": "Q602903",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -425,5 +425,115 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "羽後本荘駅",
+  "kana": "うごほんじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "由利本荘市の中心駅",
+   "en": "Central station of Yurihonjo",
+   "quotes": [
+    "由利本荘市の中心駅であり、特急「いなほ」2往復が停車する（秋田駅まで約35分、新潟駅まで約3時間）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は古くから交通の要衝として栄えた地域である。西口側は由利本荘市（旧・本荘市）の中心部であり、東口側は国道105号線本荘東バイパスの開通以降に宅地や商業地の開発が進んだ地域である。",
+   "en": "The area around the station has prospered since long ago as an important transport hub. The west exit side is the city center of Yurihonjo, which includes the former city, while the east exit side is an area where residential and commercial development has progressed since the opening of the east bypass of National Route 105.",
+   "quotes": [
+    "由利本荘市中心部（旧・本荘市）は、出羽国が設置された8世紀から、交通の要衝飽海郡由理郷として栄え、子吉川河口付近には、出羽国府の出先機関である「由理柵（ゆりのさく・ゆりのき）」が置かれた。",
+    "西口側は由利本荘市（旧・本荘市）の中心部である一方、東口側は国道105号線本荘東バイパスの開通以降、宅地や商業地の開発が進んだ地域である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の羽後本荘駅は、JR東日本の羽越本線と由利高原鉄道の鳥海山ろく線が乗り入れる接続駅である。橋上駅舎が8月5日に供用開始された。",
+   "en": "Today Ugo-Honjō Station is a connecting station where the JR East Uetsu Main Line and a line of a local railway company run through. The elevated station building opened for service on August 5.",
+   "quotes": [
+    "JR東日本の羽越本線と、由利高原鉄道の鳥海山ろく線が乗り入れ、接続駅となっている。",
+    "8月5日：橋上駅舎が供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "由理柵",
+    "reading": "ゆりのさく・ゆりのき",
+    "term_en": "Yuri palisade",
+    "ja": "子吉川河口付近に置かれた、出羽国府の出先機関である。",
+    "en": "A palisade site near the mouth of the Koyoshi River, set up as an outpost of the provincial government of a former province.",
+    "quotes": [
+     "子吉川河口付近には、出羽国府の出先機関である「由理柵（ゆりのさく・ゆりのき）」が置かれた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "羽後本荘オフレールステーション",
+    "reading": null,
+    "term_en": "Off-Rail Station",
+    "ja": "駅周辺にある日本貨物鉄道（JR貨物）のコンテナ集配基地である。",
+    "en": "A container collection and distribution base of JR Freight near the station.",
+    "quotes": [
+     "本稿では、駅周辺にある日本貨物鉄道（JR貨物）のコンテナ集配基地、羽後本荘オフレールステーションについても記述する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2021,
+   "quote": "8月5日：橋上駅舎が供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽後本荘駅",
+    112110466
+   ],
+   [
+    "由利本荘市",
+    112196858
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由利本荘市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82",
+    "revision": 112196858,
+    "revision_time": "2026-12-18T06:53:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%88%A9%E6%9C%AC%E8%8D%98%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q602903",
+    "chars": 2038
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "由理柵",
+     "en": "Yurinosaku"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

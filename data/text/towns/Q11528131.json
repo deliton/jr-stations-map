@@ -2,7 +2,7 @@
  "town_id": "Q11528131",
  "name_ja": "東神奈川",
  "name_en": "Higashi-Kanagawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -38,7 +38,9 @@
    "quotes": [
     "1932年（昭和7年）1月1日 - 神奈川町の一部を分離し、稲荷町、御殿町、神明町、東神奈川町を新設。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1932年の町の新設",
+   "title_en": "Town founded in 1932"
   },
   {
    "ja": "1976年に土地区画整理事業に伴い東神奈川一丁目と東神奈川二丁目が新設され、稲荷町、御殿町、神明町、東神奈川町が廃止された。",
@@ -46,7 +48,9 @@
    "quotes": [
     "1976年（昭和51年）1月18日 - 土地区画整理事業に伴い、神奈川通、御殿町、神明町、東神奈川町、亀住町、稲荷町の各一部から東神奈川一丁目及び東神奈川二丁目を新設、稲荷町、御殿町、神明町、東神奈川町は廃止される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "東神奈川の町名は東神奈川駅から採られた。",
@@ -54,9 +58,24 @@
    "quotes": [
     "町名は東神奈川駅から採られている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1976年の町名変更と廃止"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東神奈川の町名の由来"
+  }
+ ]
 }

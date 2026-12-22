@@ -221,5 +221,124 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "利別駅",
+  "kana": "としべつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水運中継地として栄えた利別市街",
+   "en": "Toshibetsu, Once Thriving as a Waterway Relay Point",
+   "quotes": [
+    "利別市街（旧名：利別太）は十勝川と利別川の合流点にあたり、十勝地方の和人による開拓においては水運による物資輸送の中継地点として大きく栄えた場所であり、凋寒村（池田町の前身）の役場や学校も置かれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "利別市街は十勝川と利別川の合流点にあり、水運による物資輸送の中継地点として大きく栄えた。鉄道開通で水運が衰退したことなどから、利別市街は没落した。",
+   "en": "Toshibetsu's town center sits where two rivers meet and grew prosperous as a relay point for transporting goods by water. After the railway opened and waterway transport declined, the town center fell into decline.",
+   "quotes": [
+    "利別市街（旧名：利別太）は十勝川と利別川の合流点にあたり、十勝地方の和人による開拓においては水運による物資輸送の中継地点として大きく栄えた場所であり、凋寒村（池田町の前身）の役場や学校も置かれていた。",
+    "しかし、当初予定されていた網走線（のちの池北線→ふるさと銀河線）の分岐が着工時に利別から池田に変更となったことや、鉄道開通で水運が衰退してしまったことが影響し、現在の池田市街が急速に発展する一方で、利別市街は没落した経緯を持つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "利別駅は北海道中川郡池田町にあり、JR北海道根室本線の駅である。駅の南側には利別の市街地が広がり、住宅が多い。",
+   "en": "Toshibetsu Station is in Ikeda, Hokkaido, and is a station on the JR Hokkaido Nemuro Main Line. The Toshibetsu town area spreads to the south of the station and has many houses.",
+   "quotes": [
+    "利別駅（としべつえき）は、北海道中川郡池田町字利別西町にある北海道旅客鉄道（JR北海道）根室本線の駅である。",
+    "南側に利別の市街地が広がり、住宅が多い。北側は主に畑となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "プトゥ",
+    "reading": null,
+    "term_en": "river mouth",
+    "ja": "利別川の河口を意味するアイヌ語である。",
+    "en": "An Ainu word meaning the mouth of a river.",
+    "quotes": [
+     "アイヌ語で利別川の河口（アイヌ語で「プトゥ（putu）」）を意味する「トゥシペップトゥ（Tuspet-putu）」から「利別太」と命名され、それが後年短縮されたもの。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "凋寒村",
+    "reading": "しぼさむ",
+    "term_en": null,
+    "ja": "池田町の前身となる村である。",
+    "en": "A village that was the predecessor of Ikeda.",
+    "quotes": [
+     "凋寒村（池田町の前身）の役場や学校も置かれていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "利別太",
+    "reading": null,
+    "term_en": "",
+    "ja": "利別市街の旧名である。",
+    "en": "The former name of the Toshibetsu town center.",
+    "quotes": [
+     "利別市街（旧名：利別太）は十勝川と利別川の合流点にあたり、十勝地方の和人による開拓においては水運による物資輸送の中継地点として大きく栄えた場所であり、凋寒村（池田町の前身）の役場や学校も置かれていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "利別駅",
+    111118673
+   ],
+   [
+    "池田町 (北海道)",
+    112191453
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "池田町 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E7%94%BA_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112191453,
+    "revision_time": "2026-12-17T19:50:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%A0%E7%94%B0%E7%94%BA+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1357667",
+    "chars": 1009
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "凋寒村",
+     "en": "Shibosamu Village"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shibosamu Village"
+   }
+  ]
+ }
 }

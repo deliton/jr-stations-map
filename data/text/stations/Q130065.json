@@ -2,7 +2,7 @@
  "station_id": "Q130065",
  "name_ja": "直江津駅",
  "town": "Q582289",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -337,7 +337,7 @@
  ],
  "about": {
   "ja": "直江津駅は、新潟県上越市にある、えちごトキめき鉄道と東日本旅客鉄道（JR東日本）の駅である。日本海沿岸の路線と内陸側の路線が交わるターミナル駅となっている。",
-  "en": "Naoetsu Station is a station in Jōetsu, Niigata Prefecture, served by a local railway company and JR East. It is a terminal station where the coastal line along the Sea of Japan meets the inland line.",
+  "en": "Naoetsu Station is a station in Jōetsu, Niigata Prefecture, operated by a local railway company and JR East. It is a terminal station where coastal lines along the Sea of Japan meet inland lines.",
   "quotes": [
    "直江津駅（なおえつえき）は、新潟県上越市東町にある、えちごトキめき鉄道・東日本旅客鉄道（JR東日本）の駅である。",
    "上越市北部の港町・直江津の市街地（旧直江津市）に位置しており、日本海沿岸の路線（日本海縦貫線）と内陸側の路線が交わるターミナル駅となっている。"
@@ -441,5 +441,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "直江津駅",
+  "kana": "なおえつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "港町直江津の玄関",
+   "en": "Gateway to the port town of Naoetsu",
+   "quotes": [
+    "2000年（平成12年）4月7日：現駅舎の運用、自由通路の供用を開始（4代目）。地上3階建ての現駅舎は豪華客船を思わせる外観で、港町直江津の玄関を演出している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは古くからの市街地であり、北口では雁木造の風景が残る。",
+   "en": "The area around the station is an old urban district, and the north exit still retains a view of traditional gangi-style architecture.",
+   "quotes": [
+    "北口側は古くからの市街地であり、駅前通りや安国寺通り沿いの住宅や商店には、周辺地域の市街地に古くから残る雁木造の風景がとどめられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "直江津駅は新潟県上越市にある駅である。妙高はねうまライン、日本海ひすいライン、信越本線が乗り入れる。当駅は両社の共同使用駅である。",
+   "en": "Naoetsu Station is a station in Jōetsu, Niigata Prefecture. A local line, a coastal line and the Shin'etsu Main Line run into it. The station is shared by both companies.",
+   "quotes": [
+    "直江津駅（なおえつえき）は、新潟県上越市東町にある、えちごトキめき鉄道・東日本旅客鉄道（JR東日本）の駅である。",
+    "えちごトキめき鉄道の妙高はねうまラインと日本海ひすいライン、JR東日本の信越本線が乗り入れている。",
+    "当駅は両社の共同使用駅であり、えちごトキめき鉄道の管轄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）4月7日：現駅舎の運用、自由通路の供用を開始（4代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "直江津駅",
+    111143827
+   ],
+   [
+    "上越市",
+    112197911
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上越市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%B6%8A%E5%B8%82",
+    "revision": 112197911,
+    "revision_time": "2026-12-18T08:13:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E8%B6%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q582289",
+    "chars": 4909
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Gateway to the Port Town of Naoetsu"
+   }
+  ]
+ },
+ "retranslated": 2
 }

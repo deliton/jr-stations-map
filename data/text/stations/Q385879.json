@@ -2,7 +2,7 @@
  "station_id": "Q385879",
  "name_ja": "郡山駅",
  "town": "Q264206",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -588,5 +588,127 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "郡山駅",
+  "kana": "こおりやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "安積開拓と郡山の発展",
+   "en": "Frontier Reclamation and Kōriyama's Growth",
+   "quotes": [
+    "しかし、この原野が開墾に向いていると明治政府が注目し、1877年（明治10年）ごろから、明治政府の国費による開発事業の第一号として郡山が選ばれた。",
+    "農業水利として行われた安積疏水と安積開拓により郡山は肥沃な大地に生まれ変わった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "郡山駅は福島県郡山市にあり、東日本旅客鉄道と日本貨物鉄道の駅である。西口は郡山市の中心市街地を形成し、東口には保土谷化学工業の大規模な工場が立地している。",
+   "en": "Kōriyama Station is in Kōriyama, Fukushima Prefecture, and is a station of JR East and Japan Freight Railway. The west exit forms the city-center district of Kōriyama, and the east exit has a large factory run by a chemical company.",
+   "quotes": [
+    "郡山駅（こおりやまえき）は、福島県郡山市字燧田（ひうちだ）にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅。",
+    "西口方面は郡山市の中心市街地を形成しており、県内最大の繁華街・歓楽街が広がる。一方で、東口には保土谷化学工業の大規模な工場が立地している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1980,
+   "quote": "1980年（昭和55年）7月1日：現駅舎に改築（五代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "郡山駅 (福島県)",
+    112221414
+   ],
+   [
+    "郡山市",
+    112197194
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "郡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112197194,
+    "revision_time": "2026-12-18T07:23:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 現代 / 音楽都市・楽都郡山",
+     "歴史 / 現代 / 郡山市と県庁",
+     "歴史 / 年表（近代・現代）",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q264206",
+    "chars": 3918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "郡山は古代に郡衙が置かれた地である。江戸時代末期には奥州街道の宿場町となったが、周辺は原野が広がる地であった。明治に入り安積開拓が行われ、紡績工場が多数進出して近代化が加速された。",
+     "quotes": [
+      "江戸時代末期に奥州街道の宿場町（郡山宿）となり、人々が集い始めた郡山であったが、当時の人口はおよそ5,000人に過ぎず、周辺は農家のための秣場や荒れた原野が広がる、「安積三万石」の地であった。",
+      "郡山には信州を始めとする各地の資本により紡績工場が多数進出し、鉄道網の拡充とともに近代化が加速された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "郡衙",
+     "text": "郡衙とは、古代律令制度の下で郡の官人（郡司）が政務を執った役所のことである。",
+     "quotes": [
+      "郡の官人（郡司）が政務を執った役所のことを郡衙と言う"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "安積開拓",
+     "text": "安積開拓とは、明治政府が国費で行った郡山の開発事業である。",
+     "quotes": [
+      "これが世に言う「安積開拓」である。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "安積疏水",
+     "text": "安積疏水とは、猪苗代湖から山を越えて開削された疏水である。",
+     "quotes": [
+      "山を越えて猪苗代湖から疏水を開削して原野を開発し"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

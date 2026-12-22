@@ -2,7 +2,7 @@
  "town_id": "Q841309",
  "name_ja": "海南市",
  "name_en": "Kainan",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -66,7 +66,7 @@
   {
    "year": 1934,
    "ja": "海草郡の黒江町・内海町・日方町・大野村が合併して海南市が発足する",
-   "en": "Kuroe, Uchiumi and Ōno and other towns and villages merge to form Kainan City",
+   "en": "The towns of Kuroe, Uchiumi, and Hikata and the village of Ōno, all in Kainan District, merge to form Kainan City.",
    "quote": "1934年（昭和9年）5月1日 - 海草郡黒江町・内海町・日方町・大野村が合併して海南市が発足。",
    "source": "S2"
   },
@@ -88,11 +88,13 @@
  "highlights": [
   {
    "ja": "弥生土器や古墳など古くから人間が生活した痕跡が見られる。",
-   "en": "Traces of human life from ancient times, including Yayoi pottery and kofun burial mounds, were seen.",
+   "en": "Traces of human life since ancient times are seen, such as Yayoi pottery and burial mounds.",
    "quotes": [
     "弥生土器や古墳なども見られ古くから人間が生活した痕跡がうかがえる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "海南市は古くから都と白浜の湯治場の中継地として栄えていた。",
@@ -100,7 +102,9 @@
    "quotes": [
     "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "都と湯治場の中継地",
+   "title_en": "Relay stop between capital and spa town"
   },
   {
    "ja": "戦国時代に織田信長側と雑賀衆との合戦が行われた。",
@@ -108,17 +112,36 @@
    "quotes": [
     "戦国時代には全国を制覇しようと目論む織田信長側とこれを阻む雑賀衆との合戦も行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "戦国時代の合戦",
+   "title_en": "Battles of the Sengoku period"
   },
   {
    "ja": "江戸時代に紀州徳川家が黒江地区を紀州漆器の生産地として特別に保護し、同地区は大いに栄えた。",
-   "en": "During the Edo period, the Kishu branch of the Tokugawa family specially protected the Kuroe district as a production area for Kishu lacquerware, and the district flourished greatly.",
+   "en": "In the Edo period, the Kishu Tokugawa family specially protected the Kuroe area as a production center for Kishu lacquerware, and the area prospered greatly.",
    "quotes": [
     "江戸時代、紀州徳川家は黒江地区を紀州漆器の生産地として特別の保護を与え、大いに栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の黒江漆器",
+   "title_en": "Kuroe lacquerware of the Edo period"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kainan City and Shimotsu Town in Kainan District are newly merged, forming the second Kainan City."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "古代の生活の痕跡"
+  }
+ ],
+ "retranslated": 2
 }

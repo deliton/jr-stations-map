@@ -2,7 +2,7 @@
  "station_id": "Q7497007",
  "name_ja": "下野宮駅",
  "town": "Q1346817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -160,5 +160,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下野宮駅",
+  "kana": "しものみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "下野宮駅のある大子町は、戦国時代に佐竹氏の勢力下にあったが、秋田への国替え後は水戸藩に組み入れられた。1934年12月4日に水郡線が全線開通した。",
+   "en": "Daigo, where Shimonomiya Station is located, was under the influence of the Satake clan during the Sengoku period, but after the domain was transferred to Akita, it was incorporated into the Mito Domain. The entire Suigun Line fully opened on December 4, 1934.",
+   "quotes": [
+    "戦国時代に佐竹氏の勢力下にあったが秋田への国替え後水戸藩に組み入れられた。",
+    "1934年（昭和9年）12月4日 - 水郡線が全線開通。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下野宮駅は茨城県久慈郡大子町にある水郡線の駅である。茨城県最北端の水郡線の駅である。",
+   "en": "Shimonomiya Station is a station on the Suigun Line in Daigo, Ibaraki Prefecture. It is the northernmost Suigun Line station in Ibaraki Prefecture.",
+   "quotes": [
+    "下野宮駅（しものみやえき）は、茨城県久慈郡大子町大字下野宮にある東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "茨城県最北端の水郡線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1992,
+   "quote": "1992年（平成4年）2月20日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下野宮駅",
+    111938528
+   ],
+   [
+    "大子町",
+    112044993
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大子町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%AD%90%E7%94%BA",
+    "revision": 112044993,
+    "revision_time": "2026-12-06T08:59:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%AD%90%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1346817",
+    "chars": 495
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "水郡線の駅として開業した歴史",
+     "quotes": [
+      "下野宮駅（しものみやえき）は、茨城県久慈郡大子町大字下野宮にある東日本旅客鉄道（JR東日本）水郡線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

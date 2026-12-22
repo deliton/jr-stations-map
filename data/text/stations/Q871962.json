@@ -2,7 +2,7 @@
  "station_id": "Q871962",
  "name_ja": "蒲郡駅",
  "town": "Q694930",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -414,7 +414,7 @@
   {
    "year": 1979,
    "ja": "蒲郡駅に昭和天皇と香淳皇后のお召し列車が停車する。",
-   "en": null,
+   "en": "The imperial train carrying Emperor Shōwa and the Empress stops at Gamagōri Station.",
    "quote": "1979年（昭和54年）5月26日：昭和天皇、香淳皇后が第40回国民体育大会に合わせて県内を行幸啓。お召し列車が本長篠駅発、蒲郡駅着で運転。",
    "source": "S1"
   },
@@ -530,5 +530,85 @@
    "item": "Emperor Shōwa and Empress Kōjun's imperial special train stops at Gamagōri Station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "蒲郡駅",
+  "kana": "がまごおりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "観光の街「蒲郡」の玄関口",
+   "en": "Gateway to the sightseeing town of Gamagōri",
+   "quotes": [
+    "蒲郡市の中心駅で、「観光交流立市宣言」をした観光の街「蒲郡」の玄関口である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代には蒲形に町ができ、西郡の町と呼ばれた。1912年（明治45年）には竹島対岸部に料理旅館「常磐館」が創業し、当時の文豪や政治家からも人気を博した。",
+   "en": "During the Edo period a town developed in the area and was known as the western district town. In 1912, a ryokan restaurant inn opened on the shore across from an island and was popular with the literary greats and politicians of the day.",
+   "quotes": [
+    "江戸時代には蒲形に町ができ、西郡の町と呼ばれた。",
+    "1912年（明治45年）、三河湾の景勝地である「竹島」と桟橋で繋がる対岸部に名古屋の織物商 滝信四郎氏が料理旅館「常磐館」を創業すると、当時の文豪や政治家からも人気を博した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "12月26日：新駅舎使用開始によりJR東海・名鉄の改札口を分離。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "蒲郡駅",
+    111570804
+   ],
+   [
+    "蒲郡市",
+    112206606
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蒲郡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E9%83%A1%E5%B8%82",
+    "revision": 112206606,
+    "revision_time": "2026-12-19T01:22:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%92%B2%E9%83%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概要",
+     "歴史 / 年表"
+    ],
+    "qid": "Q694930",
+    "chars": 3026
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "蒲郡駅は愛知県蒲郡市にあり、JR東海の東海道本線と名鉄の蒲郡線が乗り入れる。両社の駅舎・改札は、鉄道高架化事業の完了により分離された。",
+     "quotes": [
+      "蒲郡駅は、愛知県蒲郡市元町および港町にある、東海旅客鉄道（JR東海）東海道本線および名古屋鉄道（名鉄）蒲郡線の駅である。",
+      "JR東海の東海道本線と、名鉄の蒲郡線が乗り入れ、接続駅となっている。",
+      "かつてはJR東海と名鉄の共同使用駅であったが、蒲郡駅付近連続立体交差事業（鉄道高架化）の完了により、駅舎・改札が分離された。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

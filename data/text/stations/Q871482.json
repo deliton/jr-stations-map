@@ -2,7 +2,7 @@
  "station_id": "Q871482",
  "name_ja": "豊田町駅",
  "town": "Q386651",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -133,5 +133,79 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "豊田町駅",
+  "kana": "とよだちょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市町村合併前の町名にちなむ駅",
+   "en": "Station named after a pre-merger town name",
+   "quotes": [
+    "駅名は市町村合併前の町名（豊田町）にちなんでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは開業時には磐田郡豊田町であり、2005年の合併で磐田市となった。",
+   "en": "When the station opened, the area around it was Toyodachō, and a 2005 merger made it part of Iwata.",
+   "quotes": [
+    "開業時の所在地は静岡県磐田郡豊田町であった。",
+    "2005年（平成17年）4月1日：豊田町が周辺市町村と合併し、駅所在地が磐田市となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は静岡県磐田市にあり、東海旅客鉄道（JR東海）の東海道本線の駅である。",
+   "en": "The station is in Iwata, Shizuoka Prefecture, and is a station on the Tōkaidō Main Line operated by JR Central.",
+   "quotes": [
+    "豊田町駅（とよだちょうえき）は、静岡県磐田市立野にある、東海旅客鉄道（JR東海）東海道本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊田町駅",
+    109003694
+   ],
+   [
+    "磐田市",
+    112200404
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "磐田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E7%94%B0%E5%B8%82",
+    "revision": 112200404,
+    "revision_time": "2026-12-18T11:37:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A3%90%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 律令時代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代以後"
+    ],
+    "qid": "Q386651",
+    "chars": 1689
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11388245",
  "name_ja": "光の森駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -131,5 +131,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "熊本県からの請願駅",
+   "en": "Request station from Kumamoto Prefecture",
+   "quotes": [
+    "熊本県からの請願駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "参勤交代道として整備された豊後街道には里数木が植えられ、菊陽町にある三里木は駅名にもなった。1970年代以降は長嶺や武蔵ヶ丘・楠方面に住宅地が拡大した。",
+   "en": "The road built for the alternate attendance system had distance-marker trees planted along it, and Sanrigi in Kikuyō also gave its name to a station. From the 1970s on, residential areas spread toward neighboring districts.",
+   "quotes": [
+    "参勤交代道として整備された豊後街道には里数木として黒髪に一里木が、龍田に二里木が植えられ、現在もバス停名として名残をとどめる（菊陽町にある三里木は駅名にもなった）。",
+    "さらに県庁が水前寺に移転し、長嶺・月出にあった熊本空港が高遊原に移転した1970年代以降は長嶺や武蔵ヶ丘・楠方面に住宅地が拡大した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "光の森駅は熊本市北区にある豊肥本線の駅である。北口側は商業施設や飲食店があり住宅街が広がっている。",
+   "en": "Hikarinomori Station is a station on the Hōhi Main Line in Kita Ward, Kumamoto. The north exit side has shopping facilities and restaurants, and residential streets spread out beyond them.",
+   "quotes": [
+    "光の森駅（ひかりのもりえき）は、熊本県熊本市北区武蔵ケ丘九丁目にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "北口側は光の森として商業施設や飲食店があり住宅街が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "武蔵塚",
+    "reading": null,
+    "term_en": "Musashizuka",
+    "ja": "宮本武蔵ゆかりの史跡である。",
+    "en": "A historic site associated with Miyamoto Musashi.",
+    "quotes": [
+     "二里木のすぐ東側には17世紀半ば、細川藩に招かれた宮本武蔵ゆかりの史跡である武蔵塚がある。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "古国府",
+    "reading": null,
+    "term_en": "Furugō",
+    "ja": "律令政治の崩壊後も大きな集落として続いた二本木が呼ばれる名である。",
+    "en": "A name for a large settlement, known by a local place name, that continued after the codified-law system of government collapsed.",
+    "quotes": [
+     "律令政治の崩壊とともに一時肥後の中心地としての機能は失うが、二本木はその後も大きな集落として継続し、古国府と呼ばれることになる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "光の森駅",
+    110361799
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": []
+ }
 }

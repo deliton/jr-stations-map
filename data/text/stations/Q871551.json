@@ -2,7 +2,7 @@
  "station_id": "Q871551",
  "name_ja": "日吉駅",
  "town": "Q170421",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日吉駅",
+  "kana": "ひよしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "日吉駅は1910年に殿田駅として開設された。旧日吉町の中心駅であった。",
+   "en": "Hiyoshi Station opened in 1910 as Tonoda Station. It was the central station of the former town.",
+   "quotes": [
+    "1910年（明治43年）8月25日：鉄道院京都線園部駅 - 綾部駅間延伸時に、殿田駅（とのだえき）として開設。客貨取扱開始。",
+    "旧日吉町の中心駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "日吉駅は京都府南丹市にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。2021年3月13日からICカード「ICOCA」の利用が可能となる。",
+   "en": "Hiyoshi Station is in Nantan, Kyoto Prefecture, and is a station on the San'in Main Line of JR West. Starting March 13, 2021, the IC card ICOCA can be used.",
+   "quotes": [
+    "日吉駅（ひよしえき）は、京都府南丹市日吉町保野田市野にある、西日本旅客鉄道（JR西日本）山陰本線の駅。",
+    "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "斎田",
+    "reading": null,
+    "term_en": "sacred rice field",
+    "ja": "斎田は神饌を収穫する水田である。",
+    "en": "A sacred rice field is a paddy where the offerings to the gods are harvested.",
+    "quotes": [
+     "2019年（令和元年）9月18日 - 第126代天皇徳仁即位に伴う令和の大嘗祭の際に使われる神饌を収穫する斎田「主基田」に南丹市八木町氷所新東畑の水田が選ばれる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日吉駅 (京都府)",
+    110913929
+   ],
+   [
+    "南丹市",
+    112203657
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南丹市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B8%B9%E5%B8%82",
+    "revision": 112203657,
+    "revision_time": "2026-12-18T16:27:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B8%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q170421",
+    "chars": 998
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧日吉町の中心駅の歴史",
+     "quotes": [
+      "旧日吉町の中心駅であった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

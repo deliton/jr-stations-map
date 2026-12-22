@@ -2,7 +2,7 @@
  "station_id": "Q6788015",
  "name_ja": "松原駅",
  "town": "Q385591",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,99 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松原駅",
+  "kana": "まつばらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "城下町から軍都へ",
+   "en": "From castle town to military city",
+   "quotes": [
+    "2万7千石の城下町として栄えた",
+    "大村は「軍都」として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "大村は大村藩の城下町として栄えた。1897年に歩兵連隊が駐屯し、その後に海軍航空隊や第21海軍航空廠が開設されると、大村は「軍都」として発展した。",
+   "en": "Ōmura prospered as the castle town of the Ōmura Domain. In 1897 an infantry regiment was stationed there, and after that a naval air corps and the 21st Naval Air Arsenal were established, and Ōmura developed as a \"military city.\"",
+   "quotes": [
+    "2万7千石の城下町として栄えた",
+    "1897年に熊本の歩兵第46連隊（日本陸軍）が放虎原（ほうこばる）に駐屯し、各種サービス業者が営業を開始したことにより状況は一変する。",
+    "1923年には海軍航空隊が、1941年にはアジア最大ともいわれた第21海軍航空廠が開設され、大村は「軍都」として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松原駅 (長崎県)",
+    111958407
+   ],
+   [
+    "大村市",
+    112227846
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大村市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%B8%82",
+    "revision": 112227846,
+    "revision_time": "2026-12-20T13:46:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 大村藩",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 教育史",
+     "歴史 / 主な災害"
+    ],
+    "qid": "Q385591",
+    "chars": 1923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "松原駅は長崎県大村市にある、JR九州大村線の駅である。駅の周辺には国道34号や野岳湖などがある。",
+     "quotes": [
+      "松原駅（まつばらえき）は、長崎県大村市松原本町にある、九州旅客鉄道（JR九州）大村線の駅である。",
+      "国道34号",
+      "野岳湖"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大村",
+     "en": "Ōmura"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Castle Town to Military City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

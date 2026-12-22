@@ -2,7 +2,7 @@
  "station_id": "Q8192092",
  "name_ja": "石垣駅",
  "town": "Q19701",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,5 +91,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石垣駅",
+  "kana": "いしかきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄駅として開設、JR九州の駅へ",
+   "en": "Opened as a JNR station, now a JR Kyushu station",
+   "quotes": [
+    "1963年（昭和38年）10月31日：国鉄指宿枕崎線の駅として開設。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "石垣駅がある頴娃町は、1896年の郡区画改正で揖宿郡に属する町となった。",
+   "en": "Ei Town, where Ishikaki Station is, became a town in 1896 when district boundaries were revised.",
+   "quotes": [
+    "1896年3月29日 - 郡区画改正により、以下のようになる。",
+    "頴娃郡が揖宿郡に編入、頴娃町が揖宿郡となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石垣駅",
+    110277781
+   ],
+   [
+    "南九州市",
+    112228570
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112228570,
+    "revision_time": "2026-12-20T14:43:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q19701",
+    "chars": 625
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "石垣駅は鹿児島県南九州市頴娃町別府にあるJR九州指宿枕崎線の駅である。駅の周辺には国道226号と石垣郵便局がある。",
+     "quotes": [
+      "石垣駅（いしかきえき）は、鹿児島県南九州市頴娃町別府にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+      "国道226号",
+      "石垣郵便局"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5986234",
  "name_ja": "市ノ川駅",
  "town": "Q733681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -112,5 +112,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "市ノ川駅",
+  "kana": "いちのかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petition station",
+    "ja": "請願駅とは、地元が建設費を負担して建設された駅である。",
+    "en": "A petition station is a station whose construction costs were paid by the local community.",
+    "quotes": [
+     "総工費1280万円全額を地元が負担して建設された請願駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員無配置駅とは、駅員を置かずに旅客のみを取り扱う駅である。",
+    "en": "An unstaffed station is a station where no station staff are assigned and which handles only passengers.",
+    "quotes": [
+     "旅客のみを取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市ノ川駅",
+    110372453
+   ],
+   [
+    "阿蘇市",
+    112228054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿蘇市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%98%87%E5%B8%82",
+    "revision": 112228054,
+    "revision_time": "2026-12-20T14:00:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%98%87%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q733681",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄時代の請願駅と地震による休止",
+     "quotes": [
+      "1960年（昭和35年）3月10日：日本国有鉄道（国鉄）豊肥本線の内牧 - 赤水間に新設開業。旅客のみを取り扱う駅員無配置駅。総工費1280万円全額を地元が負担して建設された請願駅である。",
+      "2016年（平成28年）4月14日：熊本地震によって発生した土砂災害により休止。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿蘇市は、古くは『日本書紀』に阿蘇国として記された地域である。律令制のもとでは阿蘇郡の一部であり、1889年に町村制が施行された後、市制施行により2005年に阿蘇市が誕生する。",
+     "quotes": [
+      "『日本書紀』に阿蘇国（あそのくに）という国として記される。",
+      "律令制のもとでは阿蘇郡の一部であった。",
+      "2005年2月11日 - 阿蘇町・一の宮町・波野村が新設合併・市制施行して阿蘇市が誕生する。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "市ノ川駅は熊本県阿蘇市にあり、九州旅客鉄道（JR九州）豊肥本線の駅である。周辺には国道57号、阿蘇市立阿蘇西小学校、KMバイオロジクス阿蘇支所、阿蘇リゾートグランヴィリオホテル・ゴルフクラブがある。",
+     "quotes": [
+      "市ノ川駅（いちのかわえき）は、熊本県阿蘇市的石にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+      "【駅周辺】"
+     ]
+    }
+   }
+  ]
+ }
 }

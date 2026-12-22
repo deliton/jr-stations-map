@@ -2,7 +2,7 @@
  "town_id": "Q1354276",
  "name_ja": "七飯町",
  "name_en": "Nanae",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,19 +144,23 @@
  "highlights": [
   {
    "ja": "1640年に北海道駒ヶ岳が大噴火である。",
-   "en": "In 1640, Hokkaido Komagatake erupted violently.",
+   "en": "In 1640, a volcano in Hokkaido has a major eruption.",
    "quotes": [
     "1640年（寛永17年）：北海道駒ヶ岳大噴火。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "駒ヶ岳の大噴火",
+   "title_en": "The major eruption of a Hokkaido volcano"
   },
   {
    "ja": "1958年に道立大沼公園が国立公園（大沼国定公園）に指定された。",
-   "en": "In 1958, the prefectural Ōnuma-Kōen was designated a national park (Ōnuma Kunisada Park).",
+   "en": "In 1958, a prefectural park is designated a national park (a quasi-national park designation).",
    "quotes": [
     "1958年（昭和33年）：道立大沼公園が国立公園（大沼国定公園）指定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大沼公園の国立公園指定",
+   "title_en": "The national park designation of the park"
   },
   {
    "ja": "1971年、東亜国内航空機「ばんだい号」が横津岳に墜落し、乗客・乗員68人全員が死亡した。",
@@ -164,15 +168,19 @@
    "quotes": [
     "1971年（昭和46年）：東亜国内航空機「ばんだい号」が横津岳に墜落。乗客・乗員68人全員が死亡（ばんだい号墜落事故）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2012年に大沼がラムサール条約登録湿地となる。",
-   "en": "In 2012, Ōnuma was registered as a Ramsar Convention wetland.",
+   "en": "In 2012, a lake becomes a Ramsar Convention registered wetland.",
    "quotes": [
     "2012年（平成24年）：大沼が「ラムサール条約」登録湿地となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大沼のラムサール条約登録",
+   "title_en": "The Ramsar Convention registration of a lake"
   }
  ],
  "dropped": [
@@ -185,7 +193,26 @@
    "kind": "timeline",
    "reason": "place name not from a source",
    "item": "The Hokkaido First-Class Village System comes into force."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "With the enforcement of the Hokkaido Second-Class Town and Village System, it becomes Nanae Village."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The Hokkaido First-Class Town and Village System is enforced."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "ばんだい号の墜落事故"
+  }
+ ],
+ "retranslated": 2
 }

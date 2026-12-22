@@ -2,7 +2,7 @@
  "station_id": "Q5358968",
  "name_ja": "西条駅",
  "town": "Q653372",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -454,5 +454,96 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西条駅",
+  "kana": "さいじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は山陽道宿場町として栄えた。江戸時代には東西条が西国街道の宿場町として栄え、四日市宿の本陣は藩内最大の規模を誇った。",
+   "en": "The area around the station flourished as a post town on an old highway. In the Edo period, Tōsai Jō flourished as a post town on an old western highway, and the head inn of Yokkaichi post town boasted the largest scale in the domain.",
+   "quotes": [
+    "駅周辺は山陽道宿場町として栄え、東広島市玄関口及び中心市街地として栄えて来た。",
+    "江戸時代になると東西条は西国街道の宿場町として栄え、四日市宿の本陣は藩内最大の規模を誇った。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西条駅 (広島県)",
+    111691581
+   ],
+   [
+    "東広島市",
+    112225181
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112225181,
+    "revision_time": "2026-12-20T09:55:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 前史 / 旧石器時代・縄文時代",
+     "歴史 / 前史 / 弥生時代 - 古墳時代",
+     "歴史 / 前史 / 奈良時代",
+     "歴史 / 前史 / 平安時代 - 鎌倉時代",
+     "歴史 / 前史 / 室町時代 - 江戸時代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q653372",
+    "chars": 2613
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陽道宿場町から学園都市の玄関口へ",
+     "quotes": [
+      "駅周辺は山陽道宿場町として栄え、東広島市玄関口及び中心市街地として栄えて来た。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "今の駅舎は橋上駅舎である。山陽本線が乗り入れ、駅の周辺は東広島市の中心市街地である。",
+     "quotes": [
+      "橋上駅舎（2015年1月25日全面使用）",
+      "西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+      "東広島市の中心駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "year not in quote",
+    "item": {
+     "year": 2015,
+     "quote": "2015年（平成27年）1月25日：北口駅前広場工事と駅舎東半分の工事完了に伴い、10時から南北自由通路が全面使用開始。"
+    }
+   }
+  ]
+ }
 }

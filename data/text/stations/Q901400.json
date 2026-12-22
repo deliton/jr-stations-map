@@ -2,7 +2,7 @@
  "station_id": "Q901400",
  "name_ja": "名寄高校駅",
  "town": "Q820725",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -160,6 +160,116 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Nayoro City is thought to have been inhabited by people since the Jōmon period. It is also an area where the Ainu people have lived, and where folk traditions about the spirit beings known as Koropokkur remain."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "名寄高校駅",
+  "kana": "なよろこうこうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東風連駅から名寄高校駅への改称",
+   "en": "Renaming from Higashi Fūren Station to Nayorokōkō Station",
+   "quotes": [
+    "1956年（昭和31年）9月20日：日本国有鉄道により東風連駅（ひがしふうれんえき）として旭川起点72.6km地点（上川郡風連町〔のちの名寄市風連町〕東風連地内）開業。旅客のみ取扱い。",
+    "2022年（令和4年）3月12日：稚内駅方面へ1.5 km 移設（旭川起点74.1 km地点、名寄市徳田地内）、名寄高校駅に改称。すべての普通・快速列車（上下計24本）を停車。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "名寄市付近は縄文時代からヒトが居住してきた地域であったと考えられている。アイヌ民族が居住してきた地域でもあり、精霊コロポックルの民俗伝承が残る地域である。",
+   "en": null,
+   "quotes": [
+    "名寄市付近は縄文時代からヒトが居住してきた地域であったと考えられている。",
+    "アイヌ民族が居住してきた地域でもあり、精霊コロポックルの民俗伝承が残る地域である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "名寄市にある北海道旅客鉄道宗谷本線の駅である。全ての普通列車と快速「なよろ」が停車する。",
+   "en": "It is a station of JR Hokkaido's Sōya Main Line in Nayoro. All local trains and the rapid Nayoro stop here.",
+   "quotes": [
+    "北海道名寄市徳田にある、北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+    "全ての普通列車と快速「なよろ」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ナイオㇿプトゥ",
+    "reading": null,
+    "term_en": "Ainu place name",
+    "ja": "ナイオㇿプトゥは、アイヌ語で現在の名寄川と天塩川の合流点を指していた名と考えられる。",
+    "en": "This name is thought to have referred to the point where two rivers meet.",
+    "quotes": [
+     "アイヌ語で現在の名寄川と天塩川の合流点を指していた名と考えられる「ナイオㇿプトゥ（nay-or-putu）」（川・の所・の口）に由来するとされる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "臨時停車場",
+    "reading": null,
+    "term_en": "temporary station",
+    "ja": "臨時停車場は、仮乗降場のことである。",
+    "en": "A temporary station is a temporary boarding and alighting point.",
+    "quotes": [
+     "開業以前に臨時停車場（仮乗降場、設置時期不明）として設置されていたことが確認されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "名寄高校駅",
+    110917514
+   ],
+   [
+    "名寄市",
+    112163999
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "名寄市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%AF%84%E5%B8%82",
+    "revision": 112163999,
+    "revision_time": "2026-12-15T16:03:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%8D%E5%AF%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q820725",
+    "chars": 1186
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The Nayoro area is thought to have been inhabited since the Jōmon period. It is also an area where the Ainu people have lived, and it retains folk traditions about tiny spirits from Ainu folklore."
+   }
+  ]
+ },
+ "retranslated": 2
 }

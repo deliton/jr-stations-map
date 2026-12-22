@@ -2,7 +2,7 @@
  "station_id": "Q874011",
  "name_ja": "松川駅",
  "town": "Q161176",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -284,5 +284,102 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松川駅",
+  "kana": "まつかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "松川事件と川俣線の歴史",
+   "en": "Matsukawa Incident and a Branch Line's History",
+   "quotes": [
+    "1949年（昭和24年）8月17日：駅北方3キロメートル地点で松川事件が発生。",
+    "1926年（大正15年）3月1日：川俣線が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "松川駅は福島市にある東北本線の駅である。2015年に駅舎建替工事が完了し、新駅舎の営業が始まった。",
+   "en": "Matsukawa Station is a station on the Tōhoku Main Line in Fukushima. In 2015 the station building reconstruction work was completed and the new station building began operating.",
+   "quotes": [
+    "松川駅（まつかわえき）は、福島県福島市松川町字原にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）東北本線の駅である。",
+    "2015年（平成27年）3月20日：駅舎建替工事が完了し、新駅舎の営業を開始。同年3月29日に完成式典を実施。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "松川事件",
+    "reading": null,
+    "term_en": "Matsukawa Incident",
+    "ja": "松川事件は、国鉄東北本線で起きた列車往来妨害事件であり、戦後最大の冤罪事件である。",
+    "en": "The Matsukawa Incident was a train traffic obstruction case on the JNR Tōhoku Main Line, and it is the largest wrongful conviction case since the war.",
+    "quotes": [
+     "松川事件 - 戦後最大の冤罪事件。国鉄東北本線で起きた列車往来妨害事件。国鉄三大ミステリー事件のひとつに数えられる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）3月20日：駅舎建替工事が完了し、新駅舎の営業を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松川駅",
+    111942392
+   ],
+   [
+    "福島市",
+    112197185
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E5%B8%82",
+    "revision": 112197185,
+    "revision_time": "2026-12-18T07:22:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革 / 前史",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世（江戸時代）",
+     "歴史 / 沿革 / 近代（戦前）",
+     "歴史 / 沿革 / 現代（戦後）",
+     "歴史 / 沿革 / 現代（2000年代以降）",
+     "歴史 / 事件"
+    ],
+    "qid": "Q161176",
+    "chars": 5524
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "松川駅の周辺は、古代の信夫郡で小倉郷に含まれた地域である。駅の北方3キロメートルでは1949年に松川事件が起きた。",
+     "quotes": [
+      "小倉郷とは、大森川の南で阿武隈川の西の地域 - 現在の大森、平田、松川、水原、荒井、土湯、金沢、関谷、浅川、下川崎など。",
+      "1949年（昭和24年）8月17日：駅北方3キロメートル地点で松川事件が発生。"
+     ]
+    }
+   }
+  ]
+ }
 }

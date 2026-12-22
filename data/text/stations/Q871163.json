@@ -2,7 +2,7 @@
  "station_id": "Q871163",
  "name_ja": "佐津駅",
  "town": "Q1155233",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "佐津駅",
+  "kana": "さつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "佐津駅は1911年に鉄道院播但線の延伸時に開設された駅である。1912年には線路名称の改定により山陰本線に編入された。",
+   "en": "Satsu Station opened in 1911 when the Bantan Line was extended by the Railway Bureau. In 1912, following a revision of line names, it was incorporated into the San'in Main Line.",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線城崎駅（現・城崎温泉駅） - 香住駅間延伸時に開設。客貨取扱開始。",
+    "1912年（明治45年）3月1日：線路名称改定。播但線福知山駅 - 和田山駅 - 香住駅間が山陰本線に編入され、当駅もその所属となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "佐津駅は兵庫県最北端の駅であり、JR西日本山陰本線の駅である。所在地は兵庫県美方郡香美町である。",
+   "en": "Satsu Station is the northernmost station in Hyōgo Prefecture and a station on the San'in Main Line operated by JR West. It is located in Kami, Hyōgo Prefecture.",
+   "quotes": [
+    "佐津駅（さつえき）は、兵庫県美方郡香美町香住区無南垣（むながい）字左近谷口にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。兵庫県最北端の駅であり、近畿統括本部管区でも最北端に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "無人駅とは、1984年10月1日に佐津駅が無人駅化されたことを指す語である。",
+    "en": "Unstaffed station refers to the change made at Satsu Station on October 1, 1984, when it became unstaffed.",
+    "quotes": [
+     "1984年（昭和59年）10月1日：無人駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐津駅",
+    112009296
+   ],
+   [
+    "香美町",
+    112203980
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "香美町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E7%BE%8E%E7%94%BA",
+    "revision": 112203980,
+    "revision_time": "2026-12-18T17:09:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A6%99%E7%BE%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155233",
+    "chars": 381
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開設と分割民営化による駅の変遷",
+     "quotes": [
+      "1911年（明治44年）10月25日：鉄道院播但線城崎駅（現・城崎温泉駅） - 香住駅間延伸時に開設。客貨取扱開始。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

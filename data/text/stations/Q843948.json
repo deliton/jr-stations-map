@@ -2,7 +2,7 @@
  "station_id": "Q843948",
  "name_ja": "川岸駅",
  "town": "Q838672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,5 +225,120 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川岸駅",
+  "kana": "かわぎしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "川岸駅の周辺は天竜川の左岸にあり、谷の底に位置する。1955年に川岸村が岡谷市に編入された。",
+   "en": "The area around Kawagishi Station lies on the left bank of the Tenryūgawa, at the bottom of a valley. In 1955, Kawagishi Village was merged into Okaya.",
+   "quotes": [
+    "駅舎は天竜川の左岸（東岸）にある。谷の底に位置し、東側には南アルプスの山地が川に迫っており、左岸側は平地は少ない。",
+    "1955年（昭和30年）2月1日 - 諏訪郡川岸村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "川岸駅は長野県岡谷市川岸東にあるJR東日本中央本線の駅である。2023年10月29日に新駅舎の使用が始まり、JR東海飯田線の列車も乗り入れている。",
+   "en": "Kawagishi Station is a station on JR East's Chūō Main Line in Okaya, Nagano Prefecture. The new station building started being used on October 29, 2023, and JR Central's Iida Line trains also run through the station.",
+   "quotes": [
+    "川岸駅（かわぎしえき）は、長野県岡谷市川岸東にある東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "辰野駅を終点とする東海旅客鉄道（JR東海）飯田線の列車も乗り入れている。",
+    "2023年（令和5年）10月29日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Contracted-operation station",
+    "ja": "業務委託駅は、1979年7月16日に駅が変わった駅の区分である。",
+    "en": "A contracted-operation station is a category of station whose status changed on July 16, 1979.",
+    "quotes": [
+     "1979年（昭和54年）7月16日：業務委託駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託化",
+    "reading": null,
+    "term_en": "Simplified outsourcing",
+    "ja": "簡易委託化は、1984年3月21日に駅員無配置と同時に行われた措置である。",
+    "en": "Simplified outsourcing is a measure taken on March 21, 1984, at the same time as stations were left without staff.",
+    "quotes": [
+     "1984年（昭和59年）3月21日：駅員無配置となり、同時に簡易委託化される。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "土砂災害警戒区域",
+    "reading": null,
+    "term_en": "Sediment disaster warning zone",
+    "ja": "土砂災害警戒区域は、駅東側の一部が土砂災害防止法6条に基づいて指定された区域である。",
+    "en": "A sediment disaster warning zone is an area on the east side of the station, partly designated under Article 6 of the Sediment Disaster Prevention Act.",
+    "quotes": [
+     "駅東側の一部が土砂災害警戒区域等における土砂災害防止対策の推進に関する法律（土砂災害防止法）6条に基づく土砂災害警戒区域に指定され、一部はさらに1ランク厳しい特別警戒区域（同法8条）に加えられた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2023,
+   "quote": "2023年（令和5年）10月29日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川岸駅",
+    111192744
+   ],
+   [
+    "岡谷市",
+    112198394
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岡谷市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E8%B0%B7%E5%B8%82",
+    "revision": 112198394,
+    "revision_time": "2026-12-18T08:46:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A1%E8%B0%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q838672",
+    "chars": 476
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と災害の歴史",
+     "quotes": [
+      "1923年（大正12年）10月28日：鉄道省中央本線の新駅として開業。旅客および貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

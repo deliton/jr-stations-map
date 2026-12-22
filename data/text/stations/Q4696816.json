@@ -2,7 +2,7 @@
  "station_id": "Q4696816",
  "name_ja": "相賀駅",
  "town": "Q1203791",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "相賀駅",
+  "kana": "あいがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "相賀駅の周辺は旧・海山町の中心地であり、市街地が広がる。付近では山が海岸線近くに迫っており、海山市街地は船津川、銚子川、白石湖に挟まれたごく狭い場所にある。",
+   "en": "The area around Aiga Station is the former town centre of Kaiyama, where a built-up area spreads. Nearby, mountains come close to the coastline, and the town centre lies in a very narrow strip of land between two rivers and a lake.",
+   "quotes": [
+    "周辺は旧・海山町の中心地であり、市街地が広がる。",
+    "付近では山が海岸線近くに迫っており、海山市街地はそれらの山と船津川、銚子川、白石湖に挟まれたごく狭い場所にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "相賀駅は三重県北牟婁郡紀北町相賀にある東海旅客鉄道（JR東海）紀勢本線の駅である。2005年4月1日から終日無人駅となっている。駅前には三重交通の相賀駅前バス停がある。",
+   "en": "Aiga Station is a station on the Kisei Main Line, operated by JR Central, in Aiga, Kihoku, Mie Prefecture. It has been an unstaffed station all day since April 1, 2005. In front of the station is a bus stop of a local bus company.",
+   "quotes": [
+    "相賀駅（あいがえき）は、三重県北牟婁郡紀北町相賀にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "2005年（平成17年）4月1日：簡易委託解除、終日無人駅化。",
+    "駅前に三重交通の相賀駅前バス停がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀勢本線",
+    "reading": null,
+    "term_en": "Kisei Main Line",
+    "ja": "紀勢本線は、紀勢東線が1959年の線路名称改定で編入された路線である。",
+    "en": "The Kisei Main Line is a route into which the former line was incorporated in the 1959 renaming of railway lines.",
+    "quotes": [
+     "1959年（昭和34年）7月15日：線路名称改定。紀勢東線が紀勢本線へ編入、同線の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "相賀駅",
+    109190038
+   ],
+   [
+    "紀北町",
+    112203487
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "紀北町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B4%80%E5%8C%97%E7%94%BA",
+    "revision": 112203487,
+    "revision_time": "2026-12-18T16:06:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B4%80%E5%8C%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 平成以降"
+    ],
+    "qid": "Q1203791",
+    "chars": 307
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "海山市街地の歴史と鉄道開設",
+     "quotes": [
+      "周辺は旧・海山町の中心地であり、市街地が広がる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅は、駅の業務を外部に委託している駅である。",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。同時に簡易委託駅化（海山町受託）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

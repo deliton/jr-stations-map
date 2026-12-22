@@ -2,7 +2,7 @@
  "station_id": "Q844906",
  "name_ja": "本庄駅",
  "town": "Q873565",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -268,5 +268,116 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "本庄駅",
+  "kana": "ほんじょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "本庄は中世に武家の領地として始まり、近世には中山道の宿場町として栄えた。明治以降は生糸・絹織物の産地として発展した。",
+   "en": null,
+   "quotes": [
+    "中世に武家の領地（城下町）として始まり、近世では幕府の政策の都合から宿場町として栄え、商人の町として発展し、戸谷半兵衛と言った豪商も輩出している。",
+    "明治以降は生糸・絹織物の産地として栄え、工場も建てられるようになり、東諸井家など日本の近代化に貢献した一族も輩出した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "本庄駅は埼玉県本庄市にあるJR東日本高崎線の駅である。上野駅発着系統や湘南新宿ライン、上野東京ラインが停車する。",
+   "en": null,
+   "quotes": [
+    "本庄駅（ほんじょうえき）は、埼玉県本庄市銀座三丁目にある、東日本旅客鉄道（JR東日本）高崎線の駅である。",
+    "上野駅発着系統と、新宿駅経由で東海道線に直通する湘南新宿ライン、上野駅・東京駅経由で東海道線に直通する上野東京ラインが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本庄駅",
+    112031151
+   ],
+   [
+    "本庄市",
+    111634471
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "本庄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%BA%84%E5%B8%82",
+    "revision": 111634471,
+    "revision_time": "2026-11-04T04:30:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AC%E5%BA%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q873565",
+    "chars": 1341
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "近世の宿場町から近代の繊維産地へ",
+     "quotes": [
+      "18世紀には中山道で最大の宿場町となり、各地から人や物流が集中した。",
+      "明治以降は生糸・絹織物の産地として栄え、工場も建てられるようになり、東諸井家など日本の近代化に貢献した一族も輩出した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "本庄宿",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Honjō Station",
+     "intro": "Honjō began in the medieval period as a samurai domain and flourished in the early modern period as a post town on the Nakasendō. From the Meiji period onward it developed as a center of raw silk and silk textile production.",
+     "today": "Honjō Station is a station on the Takasaki Line of JR East in Honjō, Saitama Prefecture. Services to and from Ueno Station, the Shōnan-Shinjuku Line and the Ueno-Tokyo Line stop here.",
+     "glossary": [],
+     "romanized": [
+      {
+       "ja": "本庄駅",
+       "en": "Honjō Station"
+      },
+      {
+       "ja": "本庄",
+       "en": "Honjō"
+      },
+      {
+       "ja": "本庄市",
+       "en": "Honjō"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

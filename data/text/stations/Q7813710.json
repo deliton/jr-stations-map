@@ -2,7 +2,7 @@
  "station_id": "Q7813710",
  "name_ja": "徳田駅",
  "town": "Q695892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -268,5 +268,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "徳田駅",
+  "kana": "とくだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "七尾鉄道の開通と同時に開設された駅",
+   "en": "Station opened with the opening of a local railway",
+   "quotes": [
+    "七尾鉄道 津幡仮停車場（現在の本津幡駅の前身） - 七尾駅 - 矢田新駅（後の七尾港駅）間開通と同時に駅開設（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは古代の能登国の中心部であり、戦国時代には能登畠山氏の七尾城下で畠山文化が栄えた地域である。",
+   "en": "The area around the station is the heartland of an ancient provincial region, and in the Sengoku period a distinctive regional culture flourished in the castle town of Nanao Castle, under a local warrior clan.",
+   "quotes": [
+    "古代の能登国能登郡の地で、能登国府や国分寺が所在する能登国の中心部であった。",
+    "戦国時代には能登畠山氏が七尾城を拠点とし、7代目当主畠山義総の代には、七尾城下に壮麗な「畠山文化」が栄え全盛期を迎える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1998,
+   "quote": "4月5日：現駅舎竣工（3代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "徳田駅 (石川県)",
+    111943623
+   ],
+   [
+    "七尾市",
+    112198124
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "七尾市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%83%E5%B0%BE%E5%B8%82",
+    "revision": 112198124,
+    "revision_time": "2026-12-18T08:26:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%83%E5%B0%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概要",
+     "歴史 / 沿革",
+     "歴史 / 行政地区の変遷"
+    ],
+    "qid": "Q695892",
+    "chars": 2298
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "徳田駅は石川県七尾市下町にある西日本旅客鉄道七尾線の駅である。現駅舎は3代目で、ICカード「ICOCA」の利用が可能となる。",
+     "quotes": [
+      "徳田駅は、石川県七尾市下町にある、西日本旅客鉄道（JR西日本）七尾線の駅である。",
+      "4月5日：現駅舎竣工（3代目）。",
+      "2021年（令和3年）3月13日：ICカード「ICOCA」の利用が可能となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q3888982",
  "name_ja": "柏木平駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,103 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "柏木平駅",
+  "kana": "かしわぎだいらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "柏木平駅は遠野市にあるJR東日本釜石線の駅である。",
+   "en": "Kashiwagidaira Station is a station on the JR East Kamaishi Line in Tono.",
+   "quotes": [
+    "柏木平駅（かしわぎだいらえき）は、岩手県遠野市宮守町下鱒沢にある、東日本旅客鉄道（JR東日本）釜石線の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "荷物の扱いを廃止し、旅客のみを取り扱う駅のことである。",
+    "en": "A station that has stopped handling parcels and only handles passengers.",
+    "quotes": [
+     "1962年（昭和37年）4月1日：荷物の扱いを廃止。旅客のみを取り扱う駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柏木平駅",
+    101675792
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道による開業と改軌",
+     "quotes": [
+      "花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道により1915年（大正4年）7月30日に柏木平 - 鱒沢間延伸と共に開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "柏木平駅がある遠野市は、江戸時代に遠野南部氏の城下町として存続した地域である。",
+     "quotes": [
+      "以後明治維新までの約240年間、遠野は遠野南部氏の城下町として存続した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "拾戸",
+     "text": "遠野南部氏時代に遠野が呼ばれた別名である。",
+     "quotes": [
+      "遠野南部氏時代、遠野は拾戸（じゅうのへ）とも呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

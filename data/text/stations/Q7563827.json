@@ -2,7 +2,7 @@
  "station_id": "Q7563827",
  "name_ja": "曽山寺駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "曽山寺駅",
+  "kana": "そさんじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄日南線の開設",
+   "en": "Opening of the JNR Nichinan Line",
+   "quotes": [
+    "1963年（昭和38年）5月8日：国鉄日南線の駅として開設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "曽山寺駅は、宮崎県宮崎市にあるJR九州日南線の駅である。2026年1月17日からICカード「SUGOCA」が利用可能である。",
+   "en": "Sosanji Station is a station on the JR Kyushu Nichinan Line in Miyazaki, Miyazaki Prefecture. From January 17, 2026, the SUGOCA IC card can be used.",
+   "quotes": [
+    "曽山寺駅（そさんじえき）は、宮崎県宮崎市大字加江田にある、九州旅客鉄道（JR九州）日南線の駅である。",
+    "2026年（令和8年）1月17日：ICカード「SUGOCA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "曽山寺駅",
+    110421264
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある宮崎市では、1963年に国鉄日南線が全通した。",
+     "quotes": [
+      "1963年（昭和38年）",
+      "5月8日 - 国鉄日南線が全通。"
+     ]
+    }
+   }
+  ]
+ }
 }

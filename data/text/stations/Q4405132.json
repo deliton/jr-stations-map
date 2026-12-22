@@ -2,7 +2,7 @@
  "station_id": "Q4405132",
  "name_ja": "御井駅",
  "town": "Q320934",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,5 +142,127 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "御井駅",
+  "kana": "みいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "御井駅は九州旅客鉄道久大本線の駅である。駅周辺には久留米市郊外の住宅地が広がり、近年、住宅が多く建てられ駅周辺の人口増加がみられる。",
+   "en": "Mii Station is a station on the Kyudai Main Line of JR Kyushu. Residential areas on the outskirts of Kurume spread around the station, and in recent years many houses have been built, showing population growth around the station.",
+   "quotes": [
+    "御井駅（みいえき）は、福岡県久留米市御井旗崎五丁目にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "駅周辺には久留米市郊外の住宅地が広がっている。近年、住宅が多く建てられ駅周辺の人口増加がみられる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "令制国",
+    "reading": null,
+    "term_en": null,
+    "ja": "令制国は律令制下で制定された国である。",
+    "en": null,
+    "quotes": [
+     "律令制下で制定された令制国の一つである筑後国の国府が置かれ、以後、筑後国の中心として栄えた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "無人駅は1971年に貨物および荷物の取り扱いを廃止し、無人駅となった駅である。",
+    "en": "An unstaffed station is a station that stopped handling freight and parcels in 1971 and became unstaffed.",
+    "quotes": [
+     "1971年（昭和46年）2月20日：貨物および荷物の取り扱い廃止。無人駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）：駅舎改築（3代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "御井駅",
+    111478355
+   ],
+   [
+    "久留米市",
+    112226163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久留米市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82",
+    "revision": 112226163,
+    "revision_time": "2026-12-20T11:13:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市政",
+     "歴史 / 行政区域の変遷",
+     "出身有名人 / 歴史",
+     "歴史的建造物・名所・旧跡 / 神社",
+     "歴史的建造物・名所・旧跡 / 寺院",
+     "歴史的建造物・名所・旧跡 / 美術館・博物館・動物園",
+     "歴史的建造物・名所・旧跡 / 公園",
+     "歴史的建造物・名所・旧跡 / スポーツ施設",
+     "歴史的建造物・名所・旧跡 / 旧跡・文化施設",
+     "歴史的建造物・名所・旧跡 / 祭事・催事"
+    ],
+    "qid": "Q320934",
+    "chars": 5487
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "筑後国の中心として栄えた久留米の歴史",
+     "quotes": [
+      "律令制下で制定された令制国の一つである筑後国の国府が置かれ、以後、筑後国の中心として栄えた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "駅がある久留米市は、律令制下で筑後国の国府が置かれ、筑後国の中心として栄えた。江戸時代には有馬氏の久留米藩の中心地となり、久留米絣など商業都市として発展した。",
+     "quotes": [
+      "律令制下で制定された令制国の一つである筑後国の国府が置かれ、以後、筑後国の中心として栄えた。",
+      "以後久留米は有馬氏の統治による久留米藩の中心地となり、江戸時代は藩の殖産興業策もあり久留米絣など、商業都市として発展する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Ritsuryō provinces"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Ritsuryō provinces are provinces established under the ritsuryō legal system."
+   }
+  ]
+ }
 }

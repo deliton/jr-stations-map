@@ -2,7 +2,7 @@
  "station_id": "Q846796",
  "name_ja": "栗橋駅",
  "town": "Q47535",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -442,7 +442,140 @@
     "quote": "3月19日：前日に栗橋駅西（栗橋地区）土地区画整理事業の換地処分が公告されたことに伴い、施行区域で町名地番変更が行われ、東武鉄道の駅所在地が伊坂字土取場1202-2から伊坂中央一丁目18となる。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Kurihashi Station is where Kurihashi post town, an old post town on the old highways to Nikkō and Ōshū, is located. In 1885 the station opens together with the Japan Railway Company's Ōmiya Station to Utsunomiya Station section, and with the opening of the bridge across the large river it becomes an important railway hub."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "栗橋駅",
+  "kana": "くりはしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧栗橋町の中心市街地と利根川橋梁",
+   "en": "Former Kurihashi Town Centre and River Bridge",
+   "quotes": [
+    "当駅は久喜市旧栗橋町の中心市街地に位置し、栗橋総合支所の最寄り駅である。",
+    "1886年（明治19年）",
+    "6月17日：当駅 - 中田仮駅間の利根川初の鉄道橋梁、利根川橋梁が開通。中田仮駅を中田信号所に変更。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "栗橋駅の周りは、日光街道・奥州街道の旧宿場町である栗橋宿があり、旧栗橋町の中心市街地を成している。1885年の開設時には利根川への架橋が完了しておらず、対岸に中田仮駅を置いて鉄道連絡船が運航された。",
+   "en": null,
+   "quotes": [
+    "日光街道・奥州街道の旧宿場町（栗橋宿）があり、歴史的建造物も存在する。旧栗橋町の中心市街地を成している。",
+    "1885年（明治18年）7月16日：日本鉄道（現・東北本線）大宮駅 - 宇都宮駅間の開業と同時に開設。当時次駅の古河駅との間に横たわる利根川への架橋が完了しておらず、当駅の対岸に中田仮駅を設置し、この間に鉄道連絡船が運航された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "中田信号場",
+    "reading": null,
+    "term_en": "",
+    "ja": "中田信号場は、1922年に中田信号所から改称された信号場である。",
+    "en": "The signal station was renamed from a signal post in 1922.",
+    "quotes": [
+     "1922年（大正11年）4月1日：中田信号所を中田信号場に改称。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "栗橋駅",
+    111544956
+   ],
+   [
+    "久喜市",
+    111845330
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "久喜市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E5%96%9C%E5%B8%82",
+    "revision": 111845330,
+    "revision_time": "2026-11-21T03:45:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%85%E5%96%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 平成の大合併における動向"
+    ],
+    "qid": "Q47535",
+    "chars": 4901
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "栗橋駅はJR東日本と東武鉄道の駅で、JR東日本の駅は栗橋北一丁目に、東武鉄道の駅は伊坂中央一丁目にある。西口は土地区画整理事業が完了してから日が浅く、駅前には暫定的な土地利用としてパークアンドライドを目的としたコインパーキングが多く立地する。",
+     "quotes": [
+      "栗橋駅（くりはしえき）は、埼玉県久喜市にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅。",
+      "JR東日本の駅は栗橋北一丁目に、東武鉄道の駅は伊坂中央一丁目にそれぞれ所在する。",
+      "近年開設された西口は土地区画整理事業が完了してから日が浅く、駅前には暫定的な土地利用としてパークアンドライドを目的としたコインパーキングが多く立地する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅舎",
+     "text": "橋上駅舎は、2000年に栗橋駅で導入された、線路をまたぐ形の駅舎である。",
+     "quotes": [
+      "2000年（平成12年）12月10日：橋上駅舎化・西口開設。JRと東武の駅舎・改札が分割される。多機能トイレにオストメイトを日本の鉄道駅では初めて設置。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "パークアンドライド",
+     "text": "パークアンドライドは、駅前の駐車場に車を停め、駅から鉄道を利用する形式である。",
+     "quotes": [
+      "駅前には暫定的な土地利用としてパークアンドライドを目的としたコインパーキングが多く立地する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2000,
+     "quote": "2000年（平成12年）12月10日：橋上駅舎化・西口開設。JRと東武の駅舎・改札が分割される。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Around Kurihashi Station is Kurihashi post town, a former post town on the Nikkō and Ōshū highways, which forms the central downtown of former Kurihashi Town. When the station opened in 1885, the bridge over the river was not yet complete, so a temporary station was set up on the opposite bank and a railway ferry ran to connect the trains."
+   }
+  ]
+ },
+ "retranslated": 2
 }

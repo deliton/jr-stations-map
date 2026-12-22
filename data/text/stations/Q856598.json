@@ -2,7 +2,7 @@
  "station_id": "Q856598",
  "name_ja": "平野駅",
  "town": "Q35765",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -432,5 +432,96 @@
    "item": "Megalo Town"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "平野駅",
+  "kana": "ひらのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "環濠自治都市と綿都として発展した平野旧市街",
+   "en": "Hirano Old Town, developed as a moated self-governing city and a cotton city",
+   "quotes": [
+    "当駅は、中世に堺と並ぶ環濠自治都市として、近世に「綿都」として発展した歴史都市である平野旧市街に近接する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "平野旧市街は、中世に堺と並ぶ環濠自治都市として、近世に「綿都」として発展した歴史都市である。当駅は、その北縁に位置する。",
+   "en": "Hirano Old Town was a historic city that developed as a moated self-governing city alongside Sakai in the medieval period, and as the \"cotton city\" in the early modern period. This station is located on its northern edge.",
+   "quotes": [
+    "当駅は、中世に堺と並ぶ環濠自治都市として、近世に「綿都」として発展した歴史都市である平野旧市街に近接する。",
+    "平野旧市街（旧平野郷町中心街）の北縁に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "平野駅は大阪市平野区平野元町にあるJR西日本の駅である。南口一帯にはショッピングセンターや高層マンション群が密集する。",
+   "en": "Hirano Station is a JR West station in Hirano Motomachi, Hirano Ward, Osaka. The area around the south exit is dense with shopping centers and clusters of high-rise condominiums.",
+   "quotes": [
+    "平野駅（ひらのえき）は、大阪市平野区平野元町にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "南口一帯には「元六（もとろく）」の通称があり、ショッピングセンターや高層マンション群が密集する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "平野駅 (JR西日本)",
+    112137868
+   ],
+   [
+    "大阪市",
+    112203701
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82",
+    "revision": 112203701,
+    "revision_time": "2026-12-18T16:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "人口 / 人口推移の歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代"
+    ],
+    "qid": "Q35765",
+    "chars": 6077
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1984,
+     "quote": "1984年（昭和59年）12月12日：橋上駅舎化。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Old Hirano Town: From Moated Self-Governing City to Cotton City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

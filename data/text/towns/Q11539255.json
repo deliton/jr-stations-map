@@ -2,7 +2,7 @@
  "town_id": "Q11539255",
  "name_ja": "森之宮",
  "name_en": "Morinomiya",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -65,19 +65,23 @@
  "highlights": [
   {
    "ja": "縄文時代中期から近世にかけての長期にわたる複合遺跡である森の宮遺跡が発掘された。",
-   "en": null,
+   "en": "Excavation revealed a long-running multi-period site, the site of an ancient settlement, spanning from the middle Jomon period to the early modern period.",
    "quotes": [
     "縄文時代中期から近世にかけての長期にわたる複合遺跡である森の宮遺跡が発掘されていることから、森之宮地域には縄文時代から人が居住していたと考えられる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "森の宮遺跡の発掘",
+   "title_en": "Excavation of an archaeological site"
   },
   {
    "ja": "森の宮遺跡の貝塚の分析で、縄文時代には海水性の貝、弥生時代〜古墳時代には淡水性の貝が食されていたことが判明した。",
-   "en": null,
+   "en": "Analysis of the shell midden at the site revealed that seawater shellfish were eaten in the Jomon period, while freshwater shellfish were eaten in the Yayoi and Kofun periods.",
    "quotes": [
     "森の宮遺跡の貝塚の分析を通じて縄文時代には海水性の貝、弥生時代〜古墳時代には淡水性の貝が食されていたことが判明している。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "上町台地東側に広がっていた海（河内湾）が淡水化して河内潟・河内湖へと変化し、大阪平野が形成されていく過程がうかがい知ることができた。",
@@ -85,7 +89,9 @@
    "quotes": [
     "このことにより、上町台地東側に広がっていた海（河内湾）が淡水化して河内潟・河内湖へと変化し、その後土砂が堆積して大阪平野が形成されていく過程を窺い知ることができる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "河内湾から大阪平野へ",
+   "title_en": "From Kōchi Bay to Ōsaka Hirano"
   }
  ],
  "dropped": [
@@ -113,5 +119,14 @@
    "item": "Analysis of shell middens at the site revealed that saltwater shellfish were eaten in the Jōmon period, and freshwater shellfish were eaten in the Yayoi and Kofun periods."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "貝塚から見る食生活の変化"
+  }
+ ],
+ "retranslated": 1
 }

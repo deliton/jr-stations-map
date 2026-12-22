@@ -2,7 +2,7 @@
  "town_id": "Q28685767",
  "name_ja": "港町 (横浜市)",
  "name_en": "Minatochō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -45,7 +45,9 @@
    "quotes": [
     "元は宗閑嶋と呼ばれる砂州に沿った沼地で、江戸時代に、三河国の太田屋源左衛門により太田屋新田として開墾された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1873年に相生町より出火し、1557棟を焼失する大火が起きた。港町もこの火災で延焼した。",
@@ -54,7 +56,9 @@
     "1873年、相生町より出火、1557棟を焼失する大火となった。",
     "この火災で港町も延焼し、火災後の区画整理で旧小松町の一部を編入するとともに1〜6丁目が設けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1874年に1丁目に高島嘉右衛門により魚市場が開設された。",
@@ -62,7 +66,9 @@
    "quotes": [
     "1874年には1丁目に、高島嘉右衛門により魚市場が開設された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -87,5 +93,19 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "港町の開墾",
+    "宗閑嶋の沼地",
+    "1873年の大火",
+    "港町の延焼",
+    "魚市場の開設"
+   ]
+  }
+ ]
 }

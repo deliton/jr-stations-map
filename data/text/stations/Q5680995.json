@@ -2,7 +2,7 @@
  "station_id": "Q5680995",
  "name_ja": "幡屋駅",
  "town": "Q877935",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -227,5 +227,97 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "幡屋駅",
+  "kana": "はたやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "簡易委託解除、完全無人駅化",
+   "en": "Simplified Outsourcing Ends, Station Fully Unmanned",
+   "quotes": [
+    "2015年（平成27年）3月：簡易委託解除、完全無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "幡屋駅は、簸上鉄道の停留場として新設された駅である。1954年には合理化に伴う廃止が取沙汰されたが、1年近い反対運動の結果、駅の存続が決定された。",
+   "en": "Hataya Station was newly opened as a stop on a former private railway. In 1954, its abolition was reported as part of rationalization measures, but after nearly a year of opposition, the station's continuation was decided.",
+   "quotes": [
+    "1918年（大正7年）2月11日：簸上鉄道加茂中駅 - 大東町駅（現・出雲大東駅）間に、停留場として新設。",
+    "1954年（昭和29年）：合理化に伴う当駅廃止が取沙汰され、1年近い反対運動の結果、駅存続が決定。1956年には貨車ホーム拡張が行われた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "幡屋駅は、島根県雲南市にあるJR西日本木次線の駅である。2015年3月に簡易委託が解除され、完全無人駅となっている。",
+   "en": "Hataya Station is a station on the JR West Kisuki Line in Unnan, Shimane Prefecture. In March 2015, its simplified outsourcing arrangement was ended, and it is now a fully unstaffed station.",
+   "quotes": [
+    "幡屋駅（はたやえき）は、島根県雲南市大東町仁和寺にある、西日本旅客鉄道（JR西日本）木次線の駅である。",
+    "2015年（平成27年）3月：簡易委託解除、完全無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "幡屋駅",
+    111119037
+   ],
+   [
+    "雲南市",
+    112224801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "雲南市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9B%B2%E5%8D%97%E5%B8%82",
+    "revision": 112224801,
+    "revision_time": "2026-12-20T09:26:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9B%B2%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q877935",
+    "chars": 525
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "町と乗車券類の発売に関する契約を結び、地元住民が委託販売者となる駅である。",
+     "quotes": [
+      "同年11月4日には駅舎などの建物を大東町へ無償譲渡され、町と乗車券類の発売に関する契約を締結し翌日に簡易委託所が開所され、地元住民が委託販売者となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1994,
+     "quote": "1994年（平成6年）：旧駅舎解体、現在の停車場を建設。"
+    }
+   }
+  ]
+ }
 }

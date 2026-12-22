@@ -2,7 +2,7 @@
  "station_id": "Q5359458",
  "name_ja": "竹下駅",
  "town": "Q26600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,133 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "竹下駅",
+  "kana": "たけしたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "竹下の地名は、駅西方の丘陵地帯の麓に築かれたことに由来する。駅の周辺は、博多区の南西端で博多区と南区の区境に近い場所である。",
+   "en": "The name Takeshita comes from the fact that it was built at the foot of the hills west of the station. The area around the station is at the southwest edge of Hakata Ward, close to the boundary between Hakata Ward and the neighboring ward.",
+   "quotes": [
+    "「竹下」は古くは「岳下」と書き、駅西方にある丘陵（岳）地帯の高宮地区の麓（下）に築かれたことが由来である。",
+    "博多区南西端であり、博多区と南区の区境に近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "竹下駅は福岡市博多区にあるJR九州鹿児島本線の駅である。駅の東口側では、鹿児島本線と並行して竹下通りが通り、その周辺は住宅地となっている。",
+   "en": "Takeshita Station is a station on the JR Kyushu Kagoshima Main Line in Hakata Ward, Fukuoka. On the east exit side, Takeshita Street runs parallel to the Kagoshima Main Line, and the surrounding area is residential.",
+   "quotes": [
+    "竹下駅（たけしたえき）は、福岡県福岡市博多区竹下四丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅番号はJB01。",
+    "東口側 - 鹿児島本線と並行して竹下通りが通る。駅前の竹下通り沿いには商店街があり、その周辺は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "太閤町割",
+    "reading": null,
+    "term_en": null,
+    "ja": "太閤町割は、豊臣秀吉により行われた博多の復興を指す。",
+    "en": null,
+    "quotes": [
+     "九州をすべて服属させた豊臣秀吉により博多の復興がなされた。これを太閤町割と呼ぶ。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "双子都市",
+    "reading": null,
+    "term_en": "twin city",
+    "ja": "双子都市は、町人の商業都市である博多と武士の行政都市である福岡が機能分担しつつ隣接する都市の形を指す。",
+    "en": "Twin city refers to a form of adjacent cities in which Hakata, a commercial city of townspeople, and Fukuoka, an administrative city of samurai, share functions while remaining neighbors.",
+    "quotes": [
+     "町人の商業都市・博多と武士の行政都市・福岡が機能分担しつつ隣接するという、全国的にあまり類例のない「双子都市」が誕生した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竹下駅",
+    111721288
+   ],
+   [
+    "福岡市",
+    112226156
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
+    "revision": 112226156,
+    "revision_time": "2026-12-20T11:12:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 原始",
+     "歴史 / 伝説時代・古代",
+     "歴史 / 中世前半",
+     "歴史 / 中世前半 / 元寇",
+     "歴史 / 中世後半",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表 / 原始 - 古墳時代",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q26600",
+    "chars": 6211
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "竹下の地名と開設までの歴史",
+     "quotes": [
+      "「竹下」は古くは「岳下」と書き、駅西方にある丘陵（岳）地帯の高宮地区の麓（下）に築かれたことが由来である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1973,
+     "quote": "1973年（昭和48年）3月：2代目現駅本屋完成。"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Taikō town layout"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Taikō town layout refers to the reconstruction of Hakata carried out under a warlord."
+   }
+  ]
+ }
 }

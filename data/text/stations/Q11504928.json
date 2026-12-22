@@ -2,7 +2,7 @@
  "station_id": "Q11504928",
  "name_ja": "日出谷駅",
  "town": "Q1204671",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,80 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日出谷駅",
+  "kana": "ひでやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "日出谷は、それまでは寒村であったが、鉄道の拠点として一種の鉄道の町に発展した。磐越西線の中間地点として、機関車駐泊所や転車台などが置かれた。",
+   "en": "Hideya was a small rural village until then, but as a railway hub it developed into a sort of railway town. As the midpoint of the Ban'etsu West Line, it had a locomotive stabling point and a turntable installed.",
+   "quotes": [
+    "日出谷はそれまでは寒村であり、一種の鉄道の町として発展することになった。",
+    "その付近の沿線には広い平地がなかったことから、若干の平地が存在する日出谷が中間地点としての鉄道の拠点に選ばれ、機関車駐泊所や転車台、給水施設、乗務員宿泊所などが置かれることになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "日出谷駅は新潟県東蒲原郡阿賀町にある、JR東日本磐越西線の駅である。駅前には竹村商店があり、食料品を販売している。",
+   "en": "Hideya Station is a JR East station on the Ban'etsu West Line in Aga, Niigata Prefecture. In front of the station is a local shop selling groceries.",
+   "quotes": [
+    "日出谷駅（ひでやえき）は、新潟県東蒲原郡阿賀町日出谷にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "駅前には竹村商店があり、食料品を販売している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日出谷駅",
+    109675064
+   ],
+   [
+    "阿賀町",
+    112197981
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿賀町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E7%94%BA",
+    "revision": 112197981,
+    "revision_time": "2026-12-18T08:17:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%B3%80%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1204671",
+    "chars": 792
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の拠点として発展した日出谷",
+     "quotes": [
+      "日出谷はそれまでは寒村であり、一種の鉄道の町として発展することになった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

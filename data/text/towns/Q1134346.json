@@ -2,7 +2,7 @@
  "town_id": "Q1134346",
  "name_ja": "厚別区",
  "name_en": "Atsubetsu Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "厚別区",
    "url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E5%88%A5%E5%8C%BA",
-   "revision": 110630233,
-   "revision_time": "2026-08-13T09:52:17Z",
+   "revision": 112229332,
+   "revision_time": "2026-12-20T16:01:12Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8E%9A%E5%88%A5%E5%8C%BA&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -54,45 +54,50 @@
  ],
  "timeline": [
   {
+   "year": 1902,
+   "ja": "白石村と上白石村が合併し、白石村となる。",
+   "en": "Shiroishi Village and another village merge to form Shiroishi Village.",
+   "quote": "白石村と上白石村が合併し、白石村となる。",
+   "source": "S2"
+  },
+  {
    "year": 1950,
    "ja": "白石村が札幌市と合併する。",
-   "en": "Shiroishi Village merges with Sapporo.",
-   "quote": "1950年（昭和25年）：白石村と札幌市が合併。札幌市役所白石支所厚別分室開設。",
+   "en": "Shiroishi Village merges with a city.",
+   "quote": "白石村と札幌市が合併。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "地名はアイヌ語の「ハシ・ペッ」などに由来した。",
-   "en": "The place name derived from an Ainu word and others.",
-   "quotes": [
-    "アイヌ語の「ハシ・ペッ」（カンボクの中を流れる川）、あるいは「アッ・ペッ」（オヒョウダモのある川、または魚のとれる豊かな川）に由来する。"
-   ],
-   "source": "S2"
-  },
-  {
    "ja": "1968年に野幌森林公園が道立公園に指定された。",
-   "en": "In 1968 a forest park in Nopporo was designated a prefectural park.",
+   "en": "In 1968, a forest park was designated a prefectural park.",
    "quotes": [
-    "1968年（昭和43年）：野幌森林公園が道立公園指定（道立自然公園野幌森林公園）。"
+    "野幌森林公園が道立公園指定（道立自然公園野幌森林公園）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "野幌森林公園の指定",
+   "title_en": "Designation of a forest park"
   },
   {
    "ja": "1970年に北海道百年記念塔が完成した。",
-   "en": "In 1970 a centennial tower in Hokkaido was completed.",
+   "en": "In 1970, the Hokkaido Centennial Monument was completed.",
    "quotes": [
-    "1970年（昭和45年）：北海道百年記念塔完成。"
+    "北海道百年記念塔完成。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "北海道百年記念塔の完成",
+   "title_en": "Completion of the Hokkaido centenary tower"
   },
   {
-   "ja": "1971年に北海道開拓記念館が開館した。",
-   "en": "In 1971 a memorial hall on Hokkaido's pioneers opened.",
+   "ja": "1983年に北海道開拓の村がオープンした。",
+   "en": "In 1983, the Hokkaido Kaitaku no Mura opened.",
    "quotes": [
-    "1971年（昭和46年）：北海道開拓記念館開館（2015年にリニューアルし、北海道博物館と改称）。"
+    "北海道開拓の村オープン。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "北海道開拓の村の開業",
+   "title_en": "Opening of the Hokkaido open-air museum"
   }
  ],
  "dropped": [
@@ -101,8 +106,8 @@
    "reason": "town event that is not about the town's formation",
    "item": {
     "year": 1972,
-    "text": "札幌市が政令指定都市に移行し、行政区制が施行されて白石区となる。",
-    "quote": "1972年（昭和47年）：札幌市が政令指定都市に移行し、行政区制施行。白石区となる。「厚別副都心開発基本計画」策定。",
+    "text": "札幌市が政令指定都市に移行し、行政区制が施行され白石区となる。",
+    "quote": "札幌市が政令指定都市に移行し、行政区制施行。白石区となる。",
     "source": "S2"
    }
   },
@@ -111,11 +116,75 @@
    "reason": "town event that is not about the town's formation",
    "item": {
     "year": 1989,
-    "text": "白石区から分区し、厚別区が発足する。",
-    "quote": "1989年（平成元年）：白石区から分区し、厚別区となる。",
+    "text": "白石区から分区し、厚別区となる。",
+    "quote": "白石区から分区し、厚別区となる。",
     "source": "S2"
    }
+  },
+  {
+   "kind": "highlights",
+   "reason": "text not supported by quote",
+   "item": {
+    "text": "1971年に北海道開拓記念館が開館した。",
+    "quotes": [
+     "北海道開拓記念館開館（2015年にリニューアルし、北海道博物館と改称）。"
+    ],
+    "source": "S2"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "森林公園",
+    "en": "Shinrin Kōen"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "札幌",
+    "en": "Sapporo"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "野幌",
+    "en": "Nopporo"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "白石",
+    "en": "Shiroishi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "北海道",
+    "en": "Hokkaido"
+   }
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "Shiraishi Village and Kami-Shiraishi Village merge to become Shiraishi Village."
+  },
+  {
+   "kind": "timeline",
+   "reason": "place name not from a source",
+   "item": "Shiraishi Village merges with Sapporo City."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

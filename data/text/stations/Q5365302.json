@@ -2,7 +2,7 @@
  "station_id": "Q5365302",
  "name_ja": "和邇駅",
  "town": "Q202907",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,7 +184,7 @@
   {
    "year": 2019,
    "ja": "堅田・京都方面に折り返し設備が新設される。",
-   "en": "Turnback facilities are newly built for trains toward Katata and Kyōto.",
+   "en": "Turnback facilities will be newly installed in the direction of the nearby district and the major city beyond it.",
    "quote": "2019年（平成31年）3月：堅田・京都方面に折り返し設備が新設され、使用を開始。",
    "source": "S1"
   },
@@ -211,5 +211,84 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "和邇駅",
+  "kana": "わにえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "和邇駅は1974年に日本国有鉄道湖西線の開通と同時に開業した駅である。",
+   "en": "Wani Station opened in 1974 at the same time as the Kosei Line of the Japanese National Railways opened.",
+   "quotes": [
+    "1974年（昭和49年）7月20日：日本国有鉄道湖西線の開通と同時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "和邇駅は滋賀県大津市にある、西日本旅客鉄道湖西線の駅である。駅前には商業施設があり、その付近には住宅地がある。",
+   "en": "Wani Station is a station on the Kosei Line of JR West in Ōtsu, Shiga Prefecture. There is a commercial facility in front of the station, and a residential area near it.",
+   "quotes": [
+    "和邇駅（わにえき）は、滋賀県大津市和邇中浜にある、西日本旅客鉄道（JR西日本）湖西線の駅である。",
+    "駅前には商業施設があり、その付近には住宅地がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "和邇駅",
+    110308752
+   ],
+   [
+    "大津市",
+    112203500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%B8%82",
+    "revision": 112203500,
+    "revision_time": "2026-12-18T16:07:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代から第二次世界大戦まで",
+     "歴史 / 終戦後",
+     "歴史 / 行政区域の変遷",
+     "出身関連著名人 / 出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q202907",
+    "chars": 2886
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "和邇駅の歴史",
+     "quotes": [
+      "和邇駅（わにえき）は、滋賀県大津市和邇中浜にある、西日本旅客鉄道（JR西日本）湖西線の駅である。駅番号はJR-B23。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

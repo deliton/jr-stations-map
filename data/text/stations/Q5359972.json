@@ -2,7 +2,7 @@
  "station_id": "Q5359972",
  "name_ja": "田川後藤寺駅",
  "town": "Q850332",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -175,7 +175,7 @@
  ],
  "about": {
   "ja": "田川後藤寺駅は、福岡県田川市にある、JR九州と平成筑豊鉄道の駅である。ミスターマックスがネーミングライツを取得し、2009年4月1日から愛称付きの駅名が「MrMax田川後藤寺駅」となっている。",
-  "en": "Tagawa-Gotōji Station is a station in Tagawa, Fukuoka Prefecture, served by JR Kyushu and a local railway company. A retail company acquired the naming rights, and since April 1, 2009, the station has carried the nickname-included name \"MrMax Tagawa-Gotōji Station\".",
+  "en": "Tagawa-Gotōji Station is a station in Tagawa, Fukuoka Prefecture, served by JR Kyushu and a local railway company. Mr. Max has acquired the naming rights, and since April 1, 2009, the station has carried the branded name \"MrMax Tagawa-Gotōji Station.\"",
   "quotes": [
    "田川後藤寺駅（たがわごとうじえき）は、福岡県田川市大字奈良にある、九州旅客鉄道（JR九州）・平成筑豊鉄道の駅である。",
    "平成筑豊鉄道の駅についてはディスカウントストア「MrMax」を運営するミスターマックスがネーミングライツを取得し、2009年（平成21年）4月1日より愛称付きの駅名が「MrMax田川後藤寺駅」となっている。"
@@ -263,5 +263,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田川後藤寺駅",
+  "kana": "たがわごとうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "筑豊最大の炭都として栄えた田川",
+   "en": "Tagawa, which prospered as the largest coal city of Chikuho, was once a major mining center.",
+   "quotes": [
+    "田川は筑豊最大の炭都として栄え"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、JTB大型時刻表で田川市の中心駅とされていた場所である。駅前は商店街となっており、田川は筑豊最大の炭都として栄えた。",
+   "en": "Around the station is an area that a large timetable from a travel company once listed as the central station of Tagawa. The area in front of the station is a shopping street, and Tagawa prospered as the largest coal city in the region.",
+   "quotes": [
+    "JTB大型時刻表では当駅が田川市の中心駅とされていた。",
+    "駅前は商店街となっている。",
+    "田川は筑豊最大の炭都として栄え"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "田川後藤寺駅は福岡県田川市にあるJR九州と平成筑豊鉄道の駅である。2009年4月1日より愛称付きの駅名が「MrMax田川後藤寺駅」となっている。",
+   "en": "Tagawa-Gotōji Station is a station in Tagawa, Fukuoka Prefecture, served by JR Kyushu and a local railway company. Since April 1, 2009, the station has carried the branded name \"MrMax Tagawa-Gotōji Station.\"",
+   "quotes": [
+    "田川後藤寺駅（たがわごとうじえき）は、福岡県田川市大字奈良にある、九州旅客鉄道（JR九州）・平成筑豊鉄道の駅である。",
+    "2009年（平成21年）4月1日より愛称付きの駅名が「MrMax田川後藤寺駅」となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "エネルギー革命",
+    "reading": null,
+    "term_en": "energy revolution",
+    "ja": "1960年代のエネルギー革命とは、エネルギー源が石炭から石油に転換することである。",
+    "en": "The energy revolution of the 1960s was the shift of the main energy source from coal to oil.",
+    "quotes": [
+     "1960年代のエネルギー革命でエネルギー源が石炭から石油に転換すると"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1997,
+   "quote": "1997年（平成9年）3月12日：鉄骨平屋建ての駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田川後藤寺駅",
+    111677415
+   ],
+   [
+    "田川市",
+    112226180
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B7%9D%E5%B8%82",
+    "revision": 112226180,
+    "revision_time": "2026-12-20T11:14:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治から1960年代にかけて",
+     "歴史 / 閉山から現在まで",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q850332",
+    "chars": 1164
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Tagawa, Prospering as the Largest Coal City in the Region"
+   }
+  ]
+ },
+ "retranslated": 2
 }

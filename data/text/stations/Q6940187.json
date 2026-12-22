@@ -2,7 +2,7 @@
  "station_id": "Q6940187",
  "name_ja": "武蔵塚駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -128,7 +128,7 @@
   {
    "year": 2004,
    "ja": "特急「有明」のうち10本が武蔵塚駅発着となる。",
-   "en": "Ten Ariake limited express services start and end at Musashizuka Station.",
+   "en": "Ten of the limited express Ariake services will start and end at Musashizuka Station.",
    "quote": "2004年（平成16年）3月13日：熊本、水前寺発着だった特急「有明」のうち10本が当駅発着となる。",
    "source": "S1"
   },
@@ -188,5 +188,103 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "武蔵塚駅",
+  "kana": "むさしづかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宮本武蔵の墓と住宅団地の街",
+   "en": "A town of residential housing estates and the grave of Miyamoto Musashi",
+   "quotes": [
+    "駅名は近くに所在する武蔵塚（宮本武蔵の墓とされる）による。",
+    "住宅団地が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "武蔵塚駅の周辺は、1970年代以降に武蔵ヶ丘・楠方面へ住宅地が拡大した地域である。駅名は近くにある宮本武蔵の墓とされる武蔵塚に由来する。",
+   "en": "Around Musashizuka Station, housing has spread since the 1970s toward neighboring residential areas. The station takes its name from Musashizuka, a mound nearby said to be the grave of a famous swordsman.",
+   "quotes": [
+    "さらに県庁が水前寺に移転し、長嶺・月出にあった熊本空港が高遊原に移転した1970年代以降は長嶺や武蔵ヶ丘・楠方面に住宅地が拡大した。",
+    "駅名は近くに所在する武蔵塚（宮本武蔵の墓とされる）による。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "武蔵塚駅は熊本県熊本市北区にあり、九州旅客鉄道豊肥本線の駅である。駅の周辺には住宅団地が広がっている。",
+   "en": "Musashizuka Station is in Kita Ward, Kumamoto, in Kumamoto Prefecture. It is a station on the Hōhi Main Line operated by JR Kyushu. Housing estates spread around the station.",
+   "quotes": [
+    "武蔵塚駅（むさしづかえき）は、熊本県熊本市北区龍田町弓削にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "住宅団地が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武蔵塚駅",
+    110361738
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "武蔵ヶ丘",
+     "text": "武蔵ヶ丘は、武蔵塚駅の周辺に広がる住宅地の一つである。",
+     "quotes": [
+      "武蔵ヶ丘",
+      "住宅団地が広がっている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "The Grave of a Famous Swordsman and a Housing Estate Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

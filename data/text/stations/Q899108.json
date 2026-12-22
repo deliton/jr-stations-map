@@ -2,7 +2,7 @@
  "station_id": "Q899108",
  "name_ja": "白石駅",
  "town": "Q823489",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -311,5 +311,97 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "白石駅",
+  "kana": "しろいしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通の要衝と片倉氏の城下町",
+   "en": "A transport hub and castle town of the Katakura family",
+   "quotes": [
+    "白石からは、山中七ヶ宿街道から二井宿峠・金山峠越え、あるいは蔵王町宮を経て四方峠、笹谷峠越えの出羽道、角田・丸森を経て大沢峠越えの相馬道があり、古来、交通の要衝であった。",
+    "白石は明治維新までの260余年間、片倉氏の城下町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの白石は、古くから交通の要衝であった。明治維新までの260余年間は片倉氏の城下町として栄えた。",
+   "en": "The area around the station, Shiroishi, has long been a transport hub. For more than 260 years until the Meiji Restoration, it flourished as a castle town of the Katakura family.",
+   "quotes": [
+    "白石からは、山中七ヶ宿街道から二井宿峠・金山峠越え、あるいは蔵王町宮を経て四方峠、笹谷峠越えの出羽道、角田・丸森を経て大沢峠越えの相馬道があり、古来、交通の要衝であった。",
+    "白石は明治維新までの260余年間、片倉氏の城下町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "白石駅は宮城県白石市にあるJR東日本東北本線の駅である。",
+   "en": "Shiroishi Station is a JR East station on the Tōhoku Main Line in Shiroishi, Miyagi Prefecture.",
+   "quotes": [
+    "白石駅（しろいしえき）は、宮城県白石市沢目にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白石駅 (宮城県)",
+    111574588
+   ],
+   [
+    "白石市",
+    112191743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白石市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B8%82",
+    "revision": 112191743,
+    "revision_time": "2026-12-17T20:26:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市制施行と戦後の市政",
+     "歴史 / 白石地震"
+    ],
+    "qid": "Q823489",
+    "chars": 1933
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "一国一城令",
+     "text": "徳川家康が発令し、日本全国の城を破却させたものである。",
+     "quotes": [
+      "戦後、家康は一国一城令を発令し日本全国の城を破却させた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Transport Hub and Katakura Castle Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

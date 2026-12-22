@@ -2,7 +2,7 @@
  "station_id": "Q5357074",
  "name_ja": "川中島駅",
  "town": "Q128849",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川中島駅",
+  "kana": "かわなかじまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "川中島駅は長野市川中島町にあり、東日本旅客鉄道と日本貨物鉄道の信越本線の駅である。駅の周辺には川中島古戦場が当駅から4 kmほど離れて位置する。",
+   "en": "Kawanakajima Station is a station on the Shin'etsu Main Line, operated by JR East and JR Freight, in Kawanakajima Town, Nagano City. Around the station, a historic battlefield lies about 4 km away.",
+   "quotes": [
+    "川中島駅（かわなかじまえき）は、長野県長野市川中島町上氷鉋（かみひがの）にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）信越本線の駅である。",
+    "川中島の戦いで有名な川中島古戦場は、当駅から4 kmほど離れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "犀川信号所",
+    "reading": null,
+    "term_en": "",
+    "ja": "犀川信号所は、1911年に国鉄・信越線に開設された信号所である。",
+    "en": "A signal station opened in 1911 on a JNR line.",
+    "quotes": [
+     "1911年（明治44年）5月1日：国鉄・信越線の犀川信号所を開設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川中島駅",
+    110010660
+   ],
+   [
+    "長野市",
+    112198369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%B8%82",
+    "revision": 112198369,
+    "revision_time": "2026-12-18T08:45:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代 - シナノから信濃国へ",
+     "歴史 / 中世 - 門前町の発展と相次ぐ戦乱",
+     "歴史 / 近世 - 繁栄と災害",
+     "歴史 / 近代 - 長野市の誕生",
+     "歴史 / 現代",
+     "歴史 / 沿革",
+     "歴史 / 「長野」という地名の由来"
+    ],
+    "qid": "Q128849",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "川中島の戦いと善光寺の門前町",
+     "quotes": [
+      "戦国時代になると武田信玄と上杉謙信が対立し、天文22年（1553年）に両軍は川中島で決戦することとなった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "川中島駅の周辺は、戦国時代に武田信玄と上杉謙信が川中島で戦った地域である。また善光寺の門前町として発展してきた地域でもある。",
+     "quotes": [
+      "戦国時代になると武田信玄と上杉謙信が対立し、天文22年（1553年）に両軍は川中島で決戦することとなった。",
+      "長野市は善光寺の門前町として発展してきた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "複線化",
+     "text": "複線化は、篠ノ井駅と川中島駅の間の線路を2本にすることである。",
+     "quotes": [
+      "11月：篠ノ井駅 - 川中島駅間が複線化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

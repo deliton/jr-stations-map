@@ -2,7 +2,7 @@
  "station_id": "Q6883371",
  "name_ja": "三関駅",
  "town": "Q633272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三関駅",
+  "kana": "みつせきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三関信号場から始まった駅",
+   "en": "The station that began as a signal station",
+   "quotes": [
+    "国鉄の三関信号場として雄勝郡三関村に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "三関駅の周りは、1923年に国鉄の三関信号場として雄勝郡三関村に開設された場所である。1962年に貨物の取り扱いが廃止され、かつては当駅からケーブルカー方式で蓬莱高松鉱山まで鉱石が運ばれていた。",
+   "en": "Mitsuseki Station began in 1923 as the JNR's Mitsuseki signal station, opened in Mitsuseki Village.",
+   "quotes": [
+    "1923年（大正12年）11月5日：国鉄の三関信号場として雄勝郡三関村に開設。",
+    "1962年（昭和37年）10月1日：貨物の取り扱いを廃止。同時期に蓬莱鉱業株式会社の専用線も廃止。かつては当駅からケーブルカー方式で蓬莱高松鉱山まで鉱石を運んでいた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三関駅は、秋田県湯沢市にあり、東日本旅客鉄道奥羽本線の駅である。駅舎は12月1日にリニューアルされた。",
+   "en": "Mitsuseki Station is in Yuzawa, Akita Prefecture, and is a station on the Ōu Main Line operated by JR East. The station building was renovated on December 1.",
+   "quotes": [
+    "三関駅（みつせきえき）は、秋田県湯沢市上関字二ツ橋にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "12月1日：駅舎がリニューアル。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三関駅",
+    109227961
+   ],
+   [
+    "湯沢市",
+    112196837
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湯沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B2%A2%E5%B8%82",
+    "revision": 112196837,
+    "revision_time": "2026-12-18T06:51:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%AF%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q633272",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2017,
+     "quote": "12月1日：駅舎がリニューアル。"
+    }
+   }
+  ]
+ }
 }

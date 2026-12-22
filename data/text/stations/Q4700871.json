@@ -2,7 +2,7 @@
  "station_id": "Q4700871",
  "name_ja": "安芸阿賀駅",
  "town": "Q223439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,5 +309,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安芸阿賀駅",
+  "kana": "あきあがえき"
+ },
+ "story": {
+  "title": {
+   "ja": "呉線の延伸で開業した駅",
+   "en": "Station opened with the Kure Line extension",
+   "quotes": [
+    "呉線の呉駅 - 広駅間延伸により開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "呉市阿賀中央にあるJR西日本呉線の駅である。駅員は常駐せず、インターホンでの遠隔対応となっている。",
+   "en": "Station in the central Aga area of Kure on the Kure Line operated by JR West. No station staff are stationed here; assistance is provided remotely by intercom.",
+   "quotes": [
+    "安芸阿賀駅（あきあがえき）は、広島県呉市阿賀中央六丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+    "2024年（令和6年）11月1日：当駅での駅員の常駐を廃止し、インターホンでの遠隔対応に変更。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "九嶺",
+    "reading": "きゅうれい",
+    "term_en": "Kyūrei",
+    "ja": "呉一帯を囲む連峰の呼び名である。",
+    "en": "The name for the range of mountains surrounding the Kure area.",
+    "quotes": [
+     "呉一帯を囲む連峰を「九嶺（きゅうれい）」と呼び、それが訛って「くれ」になったという説。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2006,
+   "quote": "2006年（平成18年）7月1日：橋上駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安芸阿賀駅",
+    110541212
+   ],
+   [
+    "呉市",
+    112234411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "呉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
+    "revision": 112234411,
+    "revision_time": "2026-12-21T05:47:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q223439",
+    "chars": 2508
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの阿賀町は、1928年に呉市へ編入された地域である。",
+     "quotes": [
+      "1928年（昭和03年）04月01日 - 安芸郡警固屋町、吉浦町、賀茂郡阿賀町を編入。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "くれ（榑）",
+     "text": "板材の意で、灰ヶ峰から伐採されたものを指す。",
+     "quotes": [
+      "灰ヶ峰から伐採したくれ（榑、板材の意）が特産品として有名になったことに由来する。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

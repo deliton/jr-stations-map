@@ -2,7 +2,7 @@
  "station_id": "Q3381832",
  "name_ja": "初島駅",
  "town": "Q657843",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -222,7 +222,7 @@
   {
    "year": 1970,
    "ja": "駅構内第二踏切で、新宮行きの急行「きのくに2号」とタンクローリーが衝突する",
-   "en": null,
+   "en": "At the second level crossing within the station grounds, the No. 2 express bound for Shingū collides with a tank lorry.",
    "quote": "駅構内第二踏切で新宮行きの急行「きのくに2号」とタンクローリーが衝突。",
    "source": "S1"
   },
@@ -293,5 +293,87 @@
    "item": "At the second level crossing within the station grounds, the express Kinokuni 2-gō bound for Shingū collides with a tank truck"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "初島駅",
+  "kana": "はつしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りには東亜燃料工業の専用線が置かれ、車扱貨物を扱っていた。1945年には東亜燃料の工場が空襲を受けた。",
+   "en": "The station's surroundings had a private siding of Toa Oil, which handled wagonload freight. In 1945, a Toa Oil factory was hit by an air raid.",
+   "quotes": [
+    "1942年（昭和17年）1月15日：東亜燃料工業株式会社（現・ENEOS）専用側線の工事が完成、同線に発着する車扱貨物の取り扱いを開始する。",
+    "1945年（昭和20年）7月28日-海草郡椒村（初島町）の東亜燃料和歌山工場が約80機のＢ29に空襲される。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "初島駅は有田市初島町にある紀勢本線の駅である。3Dプリンターで部材が製作された新駅舎が2025年に完成し、7月22日に供用が始まった。",
+   "en": "Hatsushima Station is a station on the Kisei Main Line in Hatsushima Town, Arida. A new station building, with components produced by a 3D printer, was completed in 2025 and began service on July 22.",
+   "quotes": [
+    "初島駅（はつしまえき）は、和歌山県有田市初島町浜にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "3月26日：3Dプリンターで部材が製作された新駅舎が完成。",
+    "7月22日：新駅舎供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2025,
+   "quote": "3月26日：3Dプリンターで部材が製作された新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "初島駅",
+    110395412
+   ],
+   [
+    "有田市",
+    112204195
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "有田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%94%B0%E5%B8%82",
+    "revision": 112204195,
+    "revision_time": "2026-12-18T17:38:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%89%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q657843",
+    "chars": 811
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "空襲による駅舎焼失と再建",
+     "quotes": [
+      "1945年（昭和20年）7月28日：空襲を受け、駅舎焼失。",
+      "1949年（昭和24年）3月14日：新駅舎竣工。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

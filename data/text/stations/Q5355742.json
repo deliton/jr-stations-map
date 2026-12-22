@@ -2,7 +2,7 @@
  "station_id": "Q5355742",
  "name_ja": "稲子駅",
  "town": "Q496072",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,5 +246,96 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "稲子駅",
+  "kana": "いなこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富士身延鉄道の駅として開設",
+   "en": "Opened as a station of a former private railway",
+   "quotes": [
+    "1929年（昭和4年）8月15日：富士身延鉄道の駅として開設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は下稲子の集落であり、稲子川が富士川に注ぐ地点が近い。駅は1929年に富士身延鉄道の駅として開設された。",
+   "en": "The area around the station is a hamlet, and a point where a nearby river flows into the Fujikawa is close by. The station opened in 1929 as a station of a former private railway.",
+   "quotes": [
+    "下稲子の集落にある静かな駅で、周辺には商店や食堂が数軒ある。",
+    "稲子川が富士川に注ぐ地点が近く、十島駅付近から身延線に沿って来た国道469号は当駅近くで進路を変え、以後は稲子川を遡って行く。",
+    "1929年（昭和4年）8月15日：富士身延鉄道の駅として開設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "稲子駅は静岡県富士宮市にある、JR東海身延線の駅である。周辺には商店や食堂が数軒ある。",
+   "en": "Inako Station is a station on the Minobu Line of JR Central in Fujinomiya, Shizuoka Prefecture. There are several shops and restaurants nearby.",
+   "quotes": [
+    "稲子駅（いなこえき）は、静岡県富士宮市下稲子にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "下稲子の集落にある静かな駅で、周辺には商店や食堂が数軒ある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "稲子駅",
+    111808006
+   ],
+   [
+    "富士宮市",
+    112200329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82",
+    "revision": 112200329,
+    "revision_time": "2026-12-18T11:30:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世以降",
+     "行政 / 行政の歴史",
+     "行政 / 現代の歴史",
+     "出身人物 / 歴史人物"
+    ],
+    "qid": "Q496072",
+    "chars": 3144
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "鉄道省の後身にあたる。",
+     "quotes": [
+      "1938年（昭和13年）10月1日：富士身延鉄道を鉄道省（国鉄の前身）が借上げ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

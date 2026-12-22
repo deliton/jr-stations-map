@@ -2,7 +2,7 @@
  "station_id": "Q871495",
  "name_ja": "尾張一宮駅",
  "town": "Q126488745",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -425,5 +425,125 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "尾張一宮駅",
+  "kana": "おわりいちのみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "尾張一宮駅の周りは一宮市の中心市街地である。1886年に官設鉄道の一ノ宮駅として開業した。",
+   "en": "The area around Owari-Ichinomiya Station is the central urban district of Ichinomiya City. It opened in 1886 as a station on the state-run railway.",
+   "quotes": [
+    "一宮市の中心市街地に位置している。",
+    "5月1日：官設鉄道が清洲駅（現在の枇杷島駅）から当駅まで延伸し、一ノ宮駅として開業する（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "尾張一宮駅は愛知県一宮市にある東海旅客鉄道（JR東海）東海道本線の駅である。駅正面には「i-ビル」があり、商業施設「アスティ一宮」などが入居している。",
+   "en": "Owari-Ichinomiya Station is a station on the Tōkaidō Main Line, operated by JR Central, in Ichinomiya City, Aichi Prefecture. In front of the station is the i-Building, and a commercial facility is also located there.",
+   "quotes": [
+    "尾張一宮駅（おわりいちのみやえき）は、愛知県一宮市栄三丁目にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "駅正面に「i-ビル」があり、高架化の一部とともに商業施設「アスティ一宮」などが入居している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "一駅",
+    "reading": null,
+    "term_en": "One Station",
+    "ja": "尾張一宮駅の通称である。",
+    "en": "The common nickname for Owari-Ichinomiya Station.",
+    "quotes": [
+     "通称は一駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "i-ビル",
+    "reading": null,
+    "term_en": "i-Building",
+    "ja": "尾張一宮駅の高架下に隣接する複合ビルである。",
+    "en": "A complex building adjacent to the elevated tracks of Owari-Ichinomiya Station.",
+    "quotes": [
+     "駅前ビルi-ビル（尾張一宮駅の高架下に隣接する複合ビル。商業施設や一宮市立中央図書館などが入る。）"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "アスティ一宮",
+    "reading": null,
+    "term_en": "Commercial facility",
+    "ja": "1994年に駅高架下に開業した商業施設である。",
+    "en": "A commercial facility that opened in 1994 under the elevated tracks at the station.",
+    "quotes": [
+     "1994年（平成6年）3月24日：駅高架下に商業施設「アスティ一宮」が開業する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "TOICA",
+    "reading": null,
+    "term_en": "TOICA",
+    "ja": "ICカードの一つであり、2006年から尾張一宮駅で利用が可能となった。",
+    "en": "One of the IC cards, usable at Owari-Ichinomiya Station since 2006.",
+    "quotes": [
+     "2006年（平成18年）11月25日：ICカード「TOICA」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "尾張一宮駅",
+    111846589
+   ],
+   [
+    "栄 (一宮市)",
+    111774710
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栄 (一宮市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%84_%28%E4%B8%80%E5%AE%AE%E5%B8%82%29",
+    "revision": 111774710,
+    "revision_time": "2026-11-15T03:15:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%84+%28%E4%B8%80%E5%AE%AE%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 人口の変遷"
+    ],
+    "qid": "Q126488745",
+    "chars": 32
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "官設鉄道の開業と駅名の変遷",
+     "quotes": [
+      "5月1日：官設鉄道が清洲駅（現在の枇杷島駅）から当駅まで延伸し、一ノ宮駅として開業する（一般駅）。",
+      "1916年（大正5年）1月1日：尾張一ノ宮駅に改称する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

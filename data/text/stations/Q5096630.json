@@ -2,7 +2,7 @@
  "station_id": "Q5096630",
  "name_ja": "千鳥駅",
  "town": "Q768356",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,13 +165,138 @@
    "reading": null,
    "term_en": "Chidori place name",
    "ja": "千鳥は近隣にある千鳥ヶ池に因んで名付けられた地名である。",
-   "en": "Chidori is a place name taken from a nearby pond.",
+   "en": "Chidori is a place name taken from the nearby Chidori Pond.",
    "quotes": [
     "「千鳥」は近隣にある千鳥ヶ池に因んで名付けられた地名である。"
    ],
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Opening of Chidori Station with the development of Chidori Park Town"
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The Mai no Sato area east of Chidori Station was developed on a large scale by the Housing and Urban Development Corporation as \"Chidori Park Town.\" Chidori Station was newly built as part of that development."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "千鳥駅",
+  "kana": "ちどりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千鳥パークタウンの開発に伴う千鳥駅の新設",
+   "en": null,
+   "quotes": [
+    "当駅から東側の地区（舞の里）が住宅都市整備公団によって「千鳥パークタウン」として大規模に開発されたことに伴い新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "千鳥駅の東側の舞の里地区は、住宅都市整備公団により「千鳥パークタウン」として大規模に開発された。千鳥駅はその開発に伴い新設された。",
+   "en": null,
+   "quotes": [
+    "当駅から東側の地区（舞の里）が住宅都市整備公団によって「千鳥パークタウン」として大規模に開発されたことに伴い新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "千鳥駅は福岡県古賀市にある、九州旅客鉄道鹿児島本線の駅である。駅番号はJA10である。",
+   "en": "Chidori Station is a station on the Kagoshima Main Line, operated by JR Kyushu, in Koga, Fukuoka Prefecture. Its station number is JA10.",
+   "quotes": [
+    "千鳥駅（ちどりえき）は、福岡県古賀市千鳥五丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅番号はJA10。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "舞の里",
+    "reading": null,
+    "term_en": "",
+    "ja": "千鳥駅から東側の地区である。",
+    "en": "The district to the east of Chidori Station.",
+    "quotes": [
+     "当駅から東側の地区（舞の里）が住宅都市整備公団によって「千鳥パークタウン」として大規模に開発されたことに伴い新設された。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "JR九州サービスサポートに駅業務を受託させていた駅である。",
+    "en": "A station whose station duties were entrusted to a JR Kyushu service support company.",
+    "quotes": [
+     "駅体制の見直しに伴い、これまでJR九州サービスサポートによる駅業務受託となっていた業務委託駅から、九州旅客鉄道本体による直営駅へと変更される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千鳥駅",
+    111721081
+   ],
+   [
+    "古賀市",
+    112226250
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "古賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E8%B3%80%E5%B8%82",
+    "revision": 112226250,
+    "revision_time": "2026-12-20T11:19:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%A4%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代",
+     "歴史 / 合併構想"
+    ],
+    "qid": "Q768356",
+    "chars": 337
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "バリアフリー化を目的とした駅舎改装及び東口増設完了。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Opening of Chidori Station with the Development of Chidori Park Town"
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The district to the east of Chidori Station was developed on a large scale as \"Chidori Park Town\" by the Housing and Urban Development Corporation. Chidori Station was newly built with that development."
+   }
+  ]
+ },
+ "retranslated": 2
 }

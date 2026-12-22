@@ -2,7 +2,7 @@
  "station_id": "Q8081555",
  "name_ja": "大河内駅",
  "town": "Q643929",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,5 +91,112 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大河内駅",
+  "kana": "おおかわちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元の請願により新設開業",
+   "en": "New station opened after local petition",
+   "quotes": [
+    "3月27日：地元の請願により、国鉄岩徳線勝間駅 - 周防久保駅間に請願駅として新設開業。旅客のみ取扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大河内駅は、1987年（昭和62年）に地元の請願により新設開業した駅である。開業当時の所在地表示は山口県熊毛郡熊毛町大字大河内であった。",
+   "en": "Ōkawachi Station is a station newly opened in 1987 following a local petition. When it opened, its listed address was Ōkawachi in a town in Yamaguchi Prefecture.",
+   "quotes": [
+    "1987年（昭和62年）",
+    "3月27日：地元の請願により、国鉄岩徳線勝間駅 - 周防久保駅間に請願駅として新設開業。旅客のみ取扱う駅員無配置駅。",
+    "当時の所在地表示は山口県熊毛郡熊毛町大字大河内であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大河内駅は、山口県周南市にある西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+   "en": "Ōkawachi Station is a station on the Gantoku Line of JR West in Shūnan, Yamaguchi Prefecture.",
+   "quotes": [
+    "大河内駅（おおかわちえき）は、山口県周南市大字大河内（旧・熊毛町）にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "周南",
+    "reading": null,
+    "term_en": "",
+    "ja": "周防国の南部という意味の方角地名であり、山口県の瀬戸内海沿岸の広い地域を指す名称である。",
+    "en": "A directional place name meaning the south part of an old province, referring to a wide area along the Seto Inland Sea coast of Yamaguchi Prefecture.",
+    "quotes": [
+     "「周南」とは周防国の南部という意味で（方角地名）、山口県の瀬戸内海沿岸の広い地域を指す名称（広域地名）として使用されてきた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大河内駅",
+    110555797
+   ],
+   [
+    "周南市",
+    112225324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "周南市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%A8%E5%8D%97%E5%B8%82",
+    "revision": 112225324,
+    "revision_time": "2026-12-20T10:07:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%A8%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世・近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 周南合併"
+    ],
+    "qid": "Q643929",
+    "chars": 2860
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "周南合併",
+     "text": "4市4町を中心とした周南地区の市町合併の呼称で、主に4市4町を指す呼称として浸透した。",
+     "quotes": [
+      "この合併構想が「周南合併」と呼称されるようになり、主に4市4町を指す呼称として浸透していった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōkawachi Station is a station on the Gantoku Line, operated by JR West, in Shūnan City, Yamaguchi Prefecture."
+   }
+  ]
+ },
+ "retranslated": 2
 }

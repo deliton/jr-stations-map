@@ -2,7 +2,7 @@
  "station_id": "Q873003",
  "name_ja": "白坂駅",
  "town": "Q750587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,5 +201,87 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "白坂駅",
+  "kana": "しらさかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、白坂村が1954年（昭和29年）3月31日に白河市へ編入された地域である。駅は1917年（大正6年）2月20日に鉄道院の駅として開業した。",
+   "en": "The area around the station is the former Shirasaka Village, which was merged into Shirakawa on March 31, 1954. The station opened on February 20, 1917, as a station of the Railway Agency.",
+   "quotes": [
+    "1954年（昭和29年）3月31日 - 白坂村を編入",
+    "1917年（大正6年）2月20日：鉄道院の駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は2002年（平成14年）3月に改築されたものである。駅は福島県白河市にある東北本線の駅である。",
+   "en": "The current station building was rebuilt in March 2002. The station is a station on the Tōhoku Main Line in Shirakawa, Fukushima Prefecture.",
+   "quotes": [
+    "2002年（平成14年）3月：現駅舎に改築。",
+    "白坂駅（しらさかえき）は、福島県白河市白坂字大倉矢見にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）3月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白坂駅",
+    111396538
+   ],
+   [
+    "白河市",
+    112197203
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白河市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E5%B8%82",
+    "revision": 112197203,
+    "revision_time": "2026-12-18T07:24:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E6%B2%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治時代以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q750587",
+    "chars": 2205
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "白坂駅の歴史",
+     "quotes": [
+      "白坂駅（しらさかえき）は、福島県白河市白坂字大倉矢見にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

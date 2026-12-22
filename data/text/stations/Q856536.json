@@ -2,7 +2,7 @@
  "station_id": "Q856536",
  "name_ja": "南矢代駅",
  "town": "Q877169",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南矢代駅",
+  "kana": "みなみやしろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "南矢代駅は、1955年に福知山線の古市駅と篠山口駅の間に新設開業した駅である。駅の周辺は、西側を中心に住宅街が形成されているが、他はおおむね田園地帯である。",
+   "en": "Minami-Yashiro Station is a station that opened in 1955 as a new station between Furuichi Station and Sasayamaguchi Station on the Fukuchiyama Line. Residential areas have formed mainly on the west side of the station, while the rest is mostly rural farmland.",
+   "quotes": [
+    "1955年（昭和30年）10月24日：日本国有鉄道福知山線の古市駅 - 篠山口駅間に新設開業。旅客営業開始。気動車の旅客のみを取り扱う駅員無配置駅。",
+    "西側を中心に住宅街が形成されているが、他はおおむね田園地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南矢代駅は、兵庫県丹波篠山市にあり、西日本旅客鉄道（JR西日本）福知山線の駅である。駅は「JR宝塚線」の愛称区間に含まれている。駅の周辺は西側を中心に住宅街が形成されているが、他はおおむね田園地帯である。",
+   "en": "Minami-Yashiro Station is in Tamba-Sasayama, Hyōgo Prefecture, and is a station on the Fukuchiyama Line of JR West. The station is included in the section nicknamed the JR Takarazuka Line. Residential areas have formed mainly on the west side of the station, while the rest is mostly rural farmland.",
+   "quotes": [
+    "南矢代駅（みなみやしろえき）は、兵庫県丹波篠山市南矢代字辻ノ下ノ坪にある、西日本旅客鉄道（JR西日本）福知山線の駅である。",
+    "アーバンネットワークおよび「JR宝塚線」の愛称区間に含まれている。",
+    "西側を中心に住宅街が形成されているが、他はおおむね田園地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員無配置駅は、気動車の旅客のみを取り扱う駅である。",
+    "en": "An unstaffed station is a station that handles only passengers on diesel railcars.",
+    "quotes": [
+     "気動車の旅客のみを取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "被管理駅",
+    "reading": null,
+    "term_en": "managed station",
+    "ja": "被管理駅は、ほかの駅の管理を受ける駅である。",
+    "en": "A managed station is a station that is managed by another station.",
+    "quotes": [
+     "2009年（平成21年）6月1日：篠山口鉄道部廃止に伴い福知山支社直轄に戻され、篠山口駅の被管理駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南矢代駅",
+    112106496
+   ],
+   [
+    "丹波篠山市",
+    112203931
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丹波篠山市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82",
+    "revision": 112203931,
+    "revision_time": "2026-12-18T17:03:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B9%E6%B3%A2%E7%AF%A0%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 現代"
+    ],
+    "qid": "Q877169",
+    "chars": 703
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "篠山盆地と合併で変わった駅周辺の歴史",
+     "quotes": [
+      "兵庫県多紀郡は、篠山市誕生の1999年（平成11年）3月31日以前は、篠山町・今田町・丹南町・西紀町の4町があった。",
+      "篠山盆地を中心とする多紀郡は、近世篠山藩の支配を受けていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

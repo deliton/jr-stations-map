@@ -2,7 +2,7 @@
  "station_id": "Q5357596",
  "name_ja": "富士岡駅",
  "town": "Q735175",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,5 +257,88 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "富士岡駅",
+  "kana": "ふじおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富士岡信号所から駅へ",
+   "en": "From Fujioka Signal Box to the Station",
+   "quotes": [
+    "御殿場線がまだ東海道本線の一部であった1911年（明治44年）5月に開設された富士岡信号所（信号場）が当駅の前身である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "富士岡駅は御殿場市南部の富士岡地区に位置し、かつては富士岡村内唯一の鉄道駅であった。",
+   "en": "Fujioka Station is located in the Fujioka district of southern Gotemba and was once the only railway station in Fujioka Village.",
+   "quotes": [
+    "御殿場市南部の富士岡地区に位置する駅。",
+    "かつては富士岡村内唯一の鉄道駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "富士岡駅は静岡県御殿場市中山にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+   "en": "Fujioka Station is a station on the Gotemba Line, operated by JR Central, in Gotemba, Shizuoka Prefecture.",
+   "quotes": [
+    "富士岡駅（ふじおかえき）は、静岡県御殿場市中山にある、東海旅客鉄道（JR東海）御殿場線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北駿地方",
+    "reading": null,
+    "term_en": "",
+    "ja": "御殿場市と小山町、場合によっては裾野市も合わせて北駿地方と呼ぶこともある。",
+    "en": "Gotemba, Oyama and, in some cases, Susono are together sometimes called by this name.",
+    "quotes": [
+     "他に、御殿場市と小山町、場合によっては裾野市も合わせて「北駿地方」（ほくすん）と呼ぶこともある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富士岡駅",
+    112149238
+   ],
+   [
+    "御殿場市",
+    112200423
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "御殿場市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%AE%BF%E5%A0%B4%E5%B8%82",
+    "revision": 112200423,
+    "revision_time": "2026-12-18T11:38:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%A1%E6%AE%BF%E5%A0%B4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q735175",
+    "chars": 1621
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6202081",
  "name_ja": "神代駅",
  "town": "Q846877",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,87 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "神代駅",
+  "kana": "じんだいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "生保内線の終着駅として開業した駅の歴史",
+   "en": "History of the station that opened as the end of a light railway line",
+   "quotes": [
+    "1921年（大正10年）12月11日：鉄道省（のちに日本国有鉄道）生保内軽便線が角館駅から延伸された際の終着駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "神代駅は1921年に生保内軽便線の終着駅として開業し、1923年に生保内線が生保内駅まで延伸されて途中駅となった。1966年には生保内線が田沢湖線に編入され、田沢湖線の駅となった。",
+   "en": "Jindai Station opened in 1921 as the terminus of a light railway line, and in 1923 that line was extended to Honai Station, making Jindai an intermediate station. In 1966 the line was merged into the Tazawako Line, and Jindai became a station on the Tazawako Line.",
+   "quotes": [
+    "1921年（大正10年）12月11日：鉄道省（のちに日本国有鉄道）生保内軽便線が角館駅から延伸された際の終着駅として開業。",
+    "1923年（大正12年）8月31日：生保内線が生保内駅（現・田沢湖駅）まで延伸され、途中駅となる。",
+    "1966年（昭和41年）10月20日：生保内線が田沢湖線に編入し、田沢湖線の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）：駅舎を建て替え。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神代駅 (秋田県)",
+    106721373
+   ],
+   [
+    "仙北市",
+    112196889
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙北市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8C%97%E5%B8%82",
+    "revision": 112196889,
+    "revision_time": "2026-12-18T06:54:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8C%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 名称決定までの経緯",
+     "歴史 / 合併後の地名"
+    ],
+    "qid": "Q846877",
+    "chars": 906
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "神代駅は秋田県仙北市にあり、JR東日本田沢湖線の駅である。周辺には国道46号、抱返り渓谷、あきた芸術村などがある。",
+     "quotes": [
+      "神代駅（じんだいえき）は、秋田県仙北市田沢湖卒田字白籏にある、東日本旅客鉄道（JR東日本）田沢湖線の駅である。",
+      "国道46号",
+      "抱返り渓谷",
+      "あきた芸術村"
+     ]
+    }
+   }
+  ]
+ }
 }

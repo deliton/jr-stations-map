@@ -2,7 +2,7 @@
  "station_id": "Q1581531",
  "name_ja": "武蔵白石駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -264,5 +264,86 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "武蔵白石駅",
+  "kana": "むさししらいしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大川支線の始点・分岐駅",
+   "en": "Start and junction station of the Ōkawa branch line",
+   "quotes": [
+    "大川支線の始点・分岐駅で、駅の南側で大川駅へ向かう路線が分かれて行く。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "川崎市の臨海部では、1912年に日本鋼管の川崎製鉄所が設立され、工業化が開始された。",
+   "en": "In the coastal area of Kawasaki, the steel company Nippon Kokan established its Kawasaki Works in 1912, starting industrialization.",
+   "quotes": [
+    "1912年（明治45年） - 日本鋼管（後にNKK、現在はJFEスチール）川崎製鉄所が設立。臨海部の工業化が開始される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は神奈川県川崎市川崎区にある鶴見線の駅である。現在の駅舎は2020年に供用が開始された新駅舎である。",
+   "en": "This station is a station on the Tsurumi Line in Kawasaki Ward, Kawasaki, Kanagawa Prefecture. The current station building is a new one that opened in 2020.",
+   "quotes": [
+    "武蔵白石駅（むさししらいしえき）は、神奈川県川崎市川崎区白石町にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。",
+    "2020年（令和2年）4月12日：新駅舎供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）4月12日：新駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武蔵白石駅",
+    109981593
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": []
+ }
 }

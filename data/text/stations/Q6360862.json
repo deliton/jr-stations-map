@@ -2,7 +2,7 @@
  "station_id": "Q6360862",
  "name_ja": "金谷沢駅",
  "town": "Q641992",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,5 +105,116 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "金谷沢駅",
+  "kana": "かなやさわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宇曽利郷と呼ばれた地域の歴史",
+   "en": "History of the Mutsu area",
+   "quotes": [
+    "かつてこの地域一帯は宇曽利郷と呼ばれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "むつ市一帯は、かつて宇曽利郷と呼ばれていた。藩政時代には南部藩の代官所が置かれた田名部が、下北地方の要の町として開けた。",
+   "en": "The area around Mutsu was once known as a former district. In the domain era, Tanabu, where the Minabe Domain's magistrate's office was placed, developed as the key town of the Shimokita region.",
+   "quotes": [
+    "かつてこの地域一帯は宇曽利郷と呼ばれていた。",
+    "田名部は藩政時代には南部藩（盛岡藩）の代官所が置かれていた。",
+    "当時より下北地方の要の町として開け、田名部川の水運で栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "斗南藩",
+    "reading": "となみはん",
+    "term_en": null,
+    "ja": "戊辰戦争で賊軍とされた会津藩が、領地没収の引き換えに再興が許された藩である。",
+    "en": "A domain that was allowed to be re-established in exchange for the confiscation of its territory, after the domain deemed a rebel force in the Boshin War.",
+    "quotes": [
+     "1870年、戊辰戦争で賊軍とされた会津藩が領地没収の引き換えに斗南藩（となみはん）三万石として再興が許される。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "大湊田名部市",
+    "reading": "おおみなとたなぶし",
+    "term_en": "Ōminato Tanabu City",
+    "ja": "下北郡田名部町と大湊町が合併して誕生した市の名である。",
+    "en": "The name of the city created when the towns of Tanabu and Ōminato merged.",
+    "quotes": [
+     "1959年（昭和34年）9月1日 - 下北郡田名部町と大湊町が合併、青森県8番目の大湊田名部市（おおみなとたなぶし）が誕生。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "金谷沢駅",
+    110542123
+   ],
+   [
+    "むつ市",
+    112191544
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "むつ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%80%E3%81%A4%E5%B8%82",
+    "revision": 112191544,
+    "revision_time": "2026-12-17T19:59:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%82%80%E3%81%A4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q641992",
+    "chars": 1452
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "金谷沢駅は、青森県むつ市にあるJR東日本大湊線の駅である。駅の周辺には国道279号と陸奥湾がある。",
+     "quotes": [
+      "金谷沢駅（かなやさわえき）は、青森県むつ市大字奥内（おくない）字金谷沢にある、東日本旅客鉄道（JR東日本）大湊線の駅。",
+      "国道279号",
+      "陸奥湾"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "斗南藩",
+     "en": "Tonami Domain"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Tonami Domain"
+   }
+  ]
+ }
 }

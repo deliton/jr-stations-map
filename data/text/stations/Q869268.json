@@ -2,7 +2,7 @@
  "station_id": "Q869268",
  "name_ja": "慈眼寺駅",
  "town": "Q11495034",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,5 +167,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "慈眼寺駅",
+  "kana": "じげんじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅が出来る以前は、鹿児島市内では珍しく田圃も目立つのどかな新興住宅地であった。現在は駅の東側を中心に市街地化している。",
+   "en": "Before the station was built, it was a quiet new residential area with rice paddies, unusual for Kagoshima City. Now it has become urbanized, mainly on the east side of the station.",
+   "quotes": [
+    "駅が出来る以前は、鹿児島市内では珍しく田圃も目立つのどかな新興住宅地であったが、現在は、駅の東側を中心にすっかり市街地化した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鹿児島県鹿児島市慈眼寺町にある駅であり、JR九州指宿枕崎線が乗り入れる。駅は高架駅で、2020年5月30日からは朝・夕の一部時間帯以外無人化されている。",
+   "en": "The station is in a town in Kagoshima City, Kagoshima Prefecture, and is served by JR Kyushu's Ibusuki Makurazaki Line. It is an elevated station, and since May 30, 2020, it is unstaffed except during some morning and evening hours.",
+   "quotes": [
+    "慈眼寺駅（じげんじえき）は、鹿児島県鹿児島市慈眼寺町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "2016年（平成28年）3月26日：高架駅での営業を開始。慈眼寺駅発着の普通列車が設定される。",
+    "2020年（令和2年）5月30日：駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い、朝・夕の一部時間帯以外無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "慈眼寺駅",
+    110297084
+   ],
+   [
+    "慈眼寺町",
+    103282244
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "慈眼寺町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%85%88%E7%9C%BC%E5%AF%BA%E7%94%BA",
+    "revision": 103282244,
+    "revision_time": "2025-01-12T01:36:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%85%88%E7%9C%BC%E5%AF%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11495034",
+    "chars": 190
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業前は田圃の目立つ新興住宅地",
+     "quotes": [
+      "駅が出来る以前は、鹿児島市内では珍しく田圃も目立つのどかな新興住宅地であったが、現在は、駅の東側を中心にすっかり市街地化した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅",
+     "text": "橋上駅は、線路の上に駅舎を架けた駅である。",
+     "quotes": [
+      "比較的早期に交換可能な2面2線の相対式ホームを持つ橋上駅舎に改良され"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

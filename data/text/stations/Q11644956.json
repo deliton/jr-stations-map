@@ -2,7 +2,7 @@
  "station_id": "Q11644956",
  "name_ja": "野上原駅",
  "town": "Q838681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -89,6 +89,113 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大宮",
+    "en": "Ōmiya"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "久慈川",
+    "en": "Kuji River"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōmiya, which prospered as a post town on the Nangō Highway"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The central Ōmiya area prospered as a post town on the Nangō Highway and also as a trading hub that made use of water transport on the Kuji River."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "野上原駅",
+  "kana": "のがみはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南郷街道の宿場町として栄えた大宮",
+   "en": null,
+   "quotes": [
+    "中心の大宮は南郷街道（南郷は現在の福島県塙町、道筋は水郡線にほぼ沿う）の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "中心の大宮は南郷街道の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。",
+   "en": "Central Ōmiya prospered as a post town on the Nangō Highway and also as a trading hub using water transport on the Kuji River.",
+   "quotes": [
+    "中心の大宮は南郷街道（南郷は現在の福島県塙町、道筋は水郡線にほぼ沿う）の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "野上原駅は茨城県常陸大宮市にある、JR東日本水郡線の駅である。駅前にはロータリーがある。",
+   "en": "Nogamihara Station is a station on the Suigun Line operated by JR East, located in Hitachiōmiya, Ibaraki Prefecture. There is a roundabout in front of the station.",
+   "quotes": [
+    "野上原駅（のがみはらえき）は、茨城県常陸大宮市野上字下町にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "駅前にはロータリーがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野上原駅",
+    111838089
+   ],
+   [
+    "常陸大宮市",
+    112044562
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "常陸大宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%E5%B8%82",
+    "revision": 112044562,
+    "revision_time": "2026-12-06T08:22:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%B8%E9%99%B8%E5%A4%A7%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 市制以前（旧・大宮町）",
+     "歴史 / 沿革 / 市制以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q838681",
+    "chars": 1377
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ōmiya, Prosperous as a Post Town on the Nangō Highway"
+   }
+  ]
+ },
+ "retranslated": 2
 }

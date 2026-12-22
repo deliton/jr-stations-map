@@ -2,7 +2,7 @@
  "station_id": "Q4833081",
  "name_ja": "安曇沓掛駅",
  "town": "Q385375",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,7 +104,7 @@
  ],
  "about": {
   "ja": "安曇沓掛駅は、長野県大町市にある、東日本旅客鉄道（JR東日本）大糸線の駅である。国営アルプスあづみの公園の最寄り駅だが、当駅から向かう直行バスはない。",
-  "en": "Azumi-Kutsukake Station is a station on the JR East Ōito Line in Ōmachi, Nagano Prefecture. It is the nearest station to a large national alpine park, but there are no direct buses from this station to the park.",
+  "en": "Azumi-Kutsukake Station is a station on the Ōito Line of JR East in Ōmachi City, Nagano Prefecture. It is the nearest station to a national park, but there are no direct buses from this station.",
   "quotes": [
    "安曇沓掛駅（あずみくつかけえき）は、長野県大町市常盤須沼にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
    "国営アルプスあづみの公園（大町・松川地区）の最寄り駅だが当駅から向かう直行バスはない。"
@@ -161,6 +161,94 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "常盤沓掛",
+    "en": "Tokiwa-Kutsukake"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Opens as Tokiwa-Kutsukake Station"
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "安曇沓掛駅",
+  "kana": "あずみくつかけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市場町から大町市街の原型へ",
+   "en": "From market town to the origins of Ōmachi's urban area",
+   "quotes": [
+    "鎌倉時代になると、仁科氏の城館「天正寺館」を中心に京に倣った都市計画が進められ市場町が形成され、現在の大町市街の原型となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "大町は鎌倉時代に市場町が形成され、現在の大町市街の原型となった。江戸時代には千国街道の宿場・大町宿として整備され、物流の中継地点として栄えた。",
+   "en": "Ōmachi formed as a market town in the Kamakura period, which became the basis of today's urban Ōmachi. In the Edo period it was developed as a post town on the old highway and prospered as a relay point for distribution.",
+   "quotes": [
+    "鎌倉時代になると、仁科氏の城館「天正寺館」を中心に京に倣った都市計画が進められ市場町が形成され、現在の大町市街の原型となった。",
+    "江戸時代は千国街道の宿場・大町宿として整備され物流の中継地点として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "安曇沓掛駅は、長野県大町市にある東日本旅客鉄道（JR東日本）大糸線の駅である。駅の周辺では、国営アルプスあづみの公園（大町・松川地区）の最寄り駅だが当駅から向かう直行バスはない。",
+   "en": "Azumi-Kutsukake Station is a station on the Ōito Line of JR East in Ōmachi City, Nagano Prefecture. Near the station, it is the nearest station to the Ōmachi and Matsukawa areas of a national park, but there are no direct buses from this station.",
+   "quotes": [
+    "安曇沓掛駅（あずみくつかけえき）は、長野県大町市常盤須沼にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "国営アルプスあづみの公園（大町・松川地区）の最寄り駅だが当駅から向かう直行バスはない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安曇沓掛駅",
+    110941610
+   ],
+   [
+    "大町市",
+    112198460
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大町市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%BA%E5%B8%82",
+    "revision": 112198460,
+    "revision_time": "2026-12-18T08:50:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近現代以降"
+    ],
+    "qid": "Q385375",
+    "chars": 574
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

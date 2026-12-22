@@ -2,7 +2,7 @@
  "station_id": "Q5359545",
  "name_ja": "ししぶ駅",
  "town": "Q768356",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "鹿部集落から住宅地へ、新駅建設と区画整理",
+   "en": "From Shikabe Hamlet to Housing, New Station and Land Readjustment",
+   "quotes": [
+    "もとは鹿部（ししぶ）という集落であったが、新駅建設工事と並行して鹿部土地区画整理事業が実施され住宅地の開発が進められており、町名も現在の町名に変更された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りはもと鹿部（ししぶ）という集落であった。新駅建設と並行して鹿部土地区画整理事業が実施され、住宅地の開発が進められた。",
+   "en": "The area around the station was formerly a settlement called Shikabe (Shishibu). Alongside the construction of the new station, a land readjustment project in the Shikabe area was carried out, and residential development was promoted.",
+   "quotes": [
+    "もとは鹿部（ししぶ）という集落であったが、新駅建設工事と並行して鹿部土地区画整理事業が実施され住宅地の開発が進められており、町名も現在の町名に変更された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "ししぶ駅は古賀市にあるJR九州鹿児島本線の駅である。西口・東口ともに降りてすぐに住宅地が広がっている。",
+   "en": "Shishibu Station is a station on the Kagoshima Main Line of JR Kyushu in Koga. Residential areas spread out right beside the station on both the west and east exits.",
+   "quotes": [
+    "ししぶ駅（ししぶえき）は、福岡県古賀市美明二丁目にある九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "西口・東口共に降りてすぐに住宅地が広がっており、南西方向に進むと新宮町に入る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "直営駅",
+    "reading": null,
+    "term_en": "directly operated station",
+    "ja": "九州旅客鉄道本体が駅業務を行う駅である。",
+    "en": "A station where JR Kyushu itself handles station operations.",
+    "quotes": [
+     "2023年（令和5年）10月1日：駅体制の見直しに伴い、これまでJR九州サービスサポートによる駅業務受託となっていた業務委託駅から、九州旅客鉄道本体による直営駅へと変更される。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "outsourced station",
+    "ja": "JR九州サービスサポートに駅業務を受託させていた駅である。",
+    "en": "A station whose station operations were entrusted to a JR Kyushu service company.",
+    "quotes": [
+     "2023年（令和5年）10月1日：駅体制の見直しに伴い、これまでJR九州サービスサポートによる駅業務受託となっていた業務委託駅から、九州旅客鉄道本体による直営駅へと変更される。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "ししぶ駅",
+    111721092
+   ],
+   [
+    "古賀市",
+    112226250
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "古賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E8%B3%80%E5%B8%82",
+    "revision": 112226250,
+    "revision_time": "2026-12-20T11:19:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%A4%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代",
+     "歴史 / 合併構想"
+    ],
+    "qid": "Q768356",
+    "chars": 337
+   }
+  ],
+  "dropped": []
+ }
 }

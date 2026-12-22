@@ -2,7 +2,7 @@
  "station_id": "Q8056189",
  "name_ja": "吉成駅",
  "town": "Q207309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -188,5 +188,90 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "吉成駅",
+  "kana": "よしなりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "吉成駅は1916年に阿波電気軌道（後の阿波鉄道）の駅として開業した。1933年には阿波鉄道国有化により鉄道省阿波線の駅となり、1935年には高徳本線当駅 - 佐古駅間の開業に伴い、当駅 - 古川駅間が廃止された。",
+   "en": "Yoshinari Station opened in 1916 as a station of a local electric railway company, which later became the Awa Railway. In 1933, when the Awa Railway was nationalized, it became a station on a line of the Railway Ministry. In 1935, with the opening of the line between this station and Sako Station, the section between this station and Furukawa Station was abolished.",
+   "quotes": [
+    "1916年（大正5年）7月1日：阿波電気軌道（後の阿波鉄道）の駅として開業。",
+    "1933年（昭和8年）7月1日：阿波鉄道国有化により、鉄道省阿波線の駅となる。",
+    "1935年（昭和10年）3月20日：高徳本線当駅 - 佐古駅間開業。同時に当駅 - 古川駅間廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "吉成駅は徳島県徳島市応神町吉成轟にあるJR四国高徳線の駅である。池谷駅から乗り入れる鳴門線の列車も利用可能である。",
+   "en": "Yoshinari Station is a station on the Kōtoku Line of JR Shikoku in Tokushima, Tokushima Prefecture. Trains of the Naruto Line from Ikenotani Station can also be used.",
+   "quotes": [
+    "吉成駅（よしなりえき）は、徳島県徳島市応神町吉成轟にある、四国旅客鉄道（JR四国）高徳線の駅である。",
+    "池谷駅から乗り入れる鳴門線の列車も利用可能である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）2月末：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉成駅",
+    111911883
+   ],
+   [
+    "徳島市",
+    112225528
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "徳島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B3%B6%E5%B8%82",
+    "revision": 112225528,
+    "revision_time": "2026-12-20T10:24:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%B3%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市域の変遷",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治維新から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後（昭和戦後）",
+     "歴史 / 平成",
+     "歴史 / 令和以後"
+    ],
+    "qid": "Q207309",
+    "chars": 6042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "阿波電気軌道から高徳線の駅へ",
+     "quotes": [
+      "1916年（大正5年）7月1日：阿波電気軌道（後の阿波鉄道）の駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化によりJR四国の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4670656",
  "name_ja": "油日駅",
  "town": "Q847584",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,5 +154,84 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "油日駅",
+  "kana": "あぶらひえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "油日駅の周辺は民家が多い場所である。駅西側には教育施設があり、駅付近から少し離れると田畑が広がる。",
+   "en": "Around Aburahi Station there are many houses. On the west side of the station there are educational facilities, and fields spread out a short distance from the station area.",
+   "quotes": [
+    "駅付近は民家が多く、駅西側には教育施設がある。",
+    "駅付近から少し離れると田畑が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "油日駅は滋賀県甲賀市甲賀町上野にある、西日本旅客鉄道（JR西日本）草津線の駅である。駅付近は民家が多く、駅西側には教育施設がある。",
+   "en": "Aburahi Station is a station on the Kusatsu Line operated by JR West, located in Kōka, Shiga Prefecture. Many houses are near the station, and there is an educational facility on the west side of the station.",
+   "quotes": [
+    "油日駅（あぶらひえき）は、滋賀県甲賀市甲賀町上野にある、西日本旅客鉄道（JR西日本）草津線の駅である。",
+    "駅付近は民家が多く、駅西側には教育施設がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）3月23日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "油日駅",
+    111726561
+   ],
+   [
+    "甲賀市",
+    112203560
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "甲賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E8%B3%80%E5%B8%82",
+    "revision": 112203560,
+    "revision_time": "2026-12-18T16:15:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B2%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q847584",
+    "chars": 656
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新設開業と駅の変遷",
+     "quotes": [
+      "1959年（昭和34年）12月15日：日本国有鉄道草津線の柘植駅 - 甲賀駅間に新設開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

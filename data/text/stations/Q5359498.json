@@ -2,7 +2,7 @@
  "station_id": "Q5359498",
  "name_ja": "洗馬駅",
  "town": "Q857272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,81 @@
    "item": "A settlement site from the Jōmon period to the Heian period."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "洗馬駅",
+  "kana": "せばえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅は長野県塩尻市にある、JR東海中央本線の駅である。",
+   "en": "The station is in Shiojiri, Nagano Prefecture, on the Chūō Main Line operated by JR Central.",
+   "quotes": [
+    "長野県塩尻市大字宗賀洗馬にある、東海旅客鉄道（JR東海）中央本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "洗馬駅",
+    111164496
+   ],
+   [
+    "塩尻市",
+    112198474
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塩尻市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B0%BB%E5%B8%82",
+    "revision": 112198474,
+    "revision_time": "2026-12-18T08:51:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%A9%E5%B0%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q857272",
+    "chars": 598
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "洗馬宿として繁栄した土地",
+     "quotes": [
+      "江戸時代には洗馬宿として繁栄したため、中央本線が開業した際に駅名を洗馬駅としたといわれている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは江戸時代に洗馬宿として繁栄した場所である。",
+     "quotes": [
+      "江戸時代には洗馬宿として繁栄したため、中央本線が開業した際に駅名を洗馬駅としたといわれている。"
+     ]
+    }
+   }
+  ]
+ }
 }

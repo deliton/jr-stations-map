@@ -2,7 +2,7 @@
  "station_id": "Q7081554",
  "name_ja": "置賜駅",
  "town": "Q734378",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,59 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "置賜駅",
+  "kana": "おいたまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "置賜駅",
+    110994165
+   ],
+   [
+    "米沢市",
+    112196977
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E6%B2%A2%E5%B8%82",
+    "revision": 112196977,
+    "revision_time": "2026-12-18T07:00:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q734378",
+    "chars": 1177
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "置賜駅の周りの歴史",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

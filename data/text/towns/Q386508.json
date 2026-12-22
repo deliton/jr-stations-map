@@ -2,7 +2,7 @@
  "town_id": "Q386508",
  "name_ja": "大月市",
  "name_en": "Ōtsuki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -60,7 +60,7 @@
   {
    "year": 1954,
    "ja": "北都留郡の大月町、猿橋町などが合併して大月市が発足する",
-   "en": "The towns of Ōtsuki and Saruhashi merge to form Ōtsuki City",
+   "en": "Ōtsuki is established through the merger of two towns and others.",
    "quote": "8月8日 - 北都留郡大月町、猿橋町、七保町、笹子村、賑岡村、初狩村及び梁川村が合併して、大月市が発足する。",
    "source": "S2"
   },
@@ -79,7 +79,9 @@
    "quotes": [
     "1945年8月13日、終戦の2日前に市内の工場への空襲があり勤労動員されていた生徒らが被害を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1945年の空襲被害",
+   "title_en": "Air raid damage in 1945"
   },
   {
    "ja": "江戸時代には甲州街道の宿場が整備され、街道の45の宿場のうち12宿が市内にあった。",
@@ -87,7 +89,9 @@
    "quotes": [
     "江戸時代には甲州街道の宿場が整備され、街道の45の宿場のうち12宿が現在の大月市内にあった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の甲州街道宿場",
+   "title_en": "An Edo-period post town on a major highway"
   },
   {
    "ja": "岩殿山は修験者からの信仰を集めた霊山であった。",
@@ -95,15 +99,19 @@
    "quotes": [
     "岩殿山は修験者からの信仰を集めた霊山で、小山田氏や国中地方の武田氏、江戸期には谷村藩主秋元氏らの保護をうけた円通寺があった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "岩殿山の信仰",
+   "title_en": "Faith in Iwadono Mountain"
   },
   {
    "ja": "市域で縄文時代の遺跡は80か所以上が確認された。",
-   "en": null,
+   "en": "More than 80 Jomon period sites have been confirmed within the city limits.",
    "quotes": [
     "市域でも縄文時代の遺跡は80か所以上が確認されており、定住痕跡もみられる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "市域の縄文時代遺跡",
+   "title_en": null
   }
  ],
  "dropped": [
@@ -111,7 +119,15 @@
    "kind": "highlights",
    "reason": "romanized name not from a source reading",
    "item": "More than 80 Jōmon period sites were confirmed in the city area."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Jōmon-period ruins within the city's area"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

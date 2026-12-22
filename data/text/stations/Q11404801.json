@@ -2,7 +2,7 @@
  "station_id": "Q11404801",
  "name_ja": "十二所駅",
  "town": "Q329996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,86 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "十二所駅",
+  "kana": "じゅうにしょえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "十二所駅は秋田県大館市十二所にあるJR東日本花輪線の駅である。2005年11月に簡素駅舎に改築され、現在の駅舎となっている。",
+   "en": "Jūnisho Station is a station on the JR East Hanawa Line in Odate, Akita Prefecture. In November 2005 it was rebuilt with a simple station building, which is the current station building.",
+   "quotes": [
+    "十二所駅（じゅうにしょえき）は、秋田県大館市十二所字荒町（あらまち）にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2005年（平成17年）11月：簡素駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "2005年（平成17年）11月：簡素駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "十二所駅",
+    111955330
+   ],
+   [
+    "大館市",
+    112196830
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大館市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8%E5%B8%82",
+    "revision": 112196830,
+    "revision_time": "2026-12-18T06:50:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%A4%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 明治時代以降",
+     "歴史 / 市町村合併の経緯"
+    ],
+    "qid": "Q329996",
+    "chars": 3957
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と十二所町の発展",
+     "quotes": [
+      "1915年（大正4年）12月25日：北秋田郡十二所町に秋田鉄道の貨物駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "十二所駅の周辺は、古くから大館地方の一部として歴史が積み重ねられてきた地域である。1915年に秋田鉄道の鉄道網が整備されるなど、鉄道開業を機に発展が進んだ。",
+     "quotes": [
+      "1915年（大正4年）12月25日：北秋田郡十二所町に秋田鉄道の貨物駅として開業。",
+      "大館地方が文献に初めて登場するのは『日本三代実録』元慶2年（878年）条の元慶の乱の記事で、秋田城下の村の一つとして「火内」と記され、大館地方は古来から比内郡の一部であった。"
+     ]
+    }
+   }
+  ]
+ }
 }

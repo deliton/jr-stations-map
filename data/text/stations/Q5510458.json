@@ -2,7 +2,7 @@
  "station_id": "Q5510458",
  "name_ja": "二島駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,5 +205,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "二島駅",
+  "kana": "ふたじまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄分割民営化に伴うJR九州の駅",
+   "en": "JR Kyushu station from the JNR breakup and privatization",
+   "quotes": [
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、九州旅客鉄道（JR九州）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "ANSWER",
+    "reading": null,
+    "term_en": "ANSWER",
+    "ja": "駅遠隔案内システム「ANSWER」は、若松駅から新入駅間の駅などの無人化に伴い導入されたシステムである。",
+    "en": "The ANSWER remote station guidance system was introduced when the stations between Wakamatsu Station and Shinnyū Station were made unstaffed.",
+    "quotes": [
+     "2017年（平成29年）3月4日：若松駅 - 新入駅間（折尾駅を除く）の10駅と共に駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二島駅",
+    111761467
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "二島駅のある若松区二島は、1970年に合同庁舎が開業した地域である。",
+     "quotes": [
+      "1970年",
+      "4月20日 - 若松区二島に、同区役所島郷出張所、若松農政事務所、若松消防署島郷出張所が入居する合同庁舎開業。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "二島駅は北九州市若松区にある、JR九州筑豊本線（若松線）の駅である。周辺には国道199号や二島郵便局がある。",
+     "quotes": [
+      "二島駅（ふたじまえき）は、福岡県北九州市若松区二島一丁目にある、九州旅客鉄道（JR九州）筑豊本線（若松線）の駅である。",
+      "国道199号",
+      "二島郵便局"
+     ]
+    }
+   }
+  ]
+ }
 }

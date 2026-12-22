@@ -2,7 +2,7 @@
  "station_id": "Q872074",
  "name_ja": "柴山駅",
  "town": "Q1155233",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,93 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "柴山駅",
+  "kana": "しばやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "柴山港の海産物出荷を機に開設された駅",
+   "en": "Station Opened to Ship Seafood from Shibayama Port",
+   "quotes": [
+    "戦後直後の食糧難の時代に、柴山港で水揚げされた海産物を京阪神へ出荷する目的で、1946年（昭和21年）に貨物専用線路を引いたことがきっかけとなり、翌1947年（昭和22年）6月に開設された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "戦後直後の食糧難の時代に、柴山港で水揚げされた海産物を京阪神へ出荷する目的で、1946年に貨物専用線路が引かれたことがきっかけとなり、1947年6月に開設された駅である。",
+   "en": "Opened in June 1947, this station came about after a freight-only track was laid in 1946 to ship seafood landed at Shibayama Port to the Kyoto, Osaka and Kobe area during the food shortages just after the war.",
+   "quotes": [
+    "戦後直後の食糧難の時代に、柴山港で水揚げされた海産物を京阪神へ出荷する目的で、1946年（昭和21年）に貨物専用線路を引いたことがきっかけとなり、翌1947年（昭和22年）6月に開設された駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "兵庫県美方郡香美町にある西日本旅客鉄道（JR西日本）山陰本線の駅である。2020年1月からコンクリート製の駅舎が使用されている。通常は普通列車のみ停車する。",
+   "en": "This station in Kami, Hyōgo Prefecture, is on the San'in Main Line operated by JR West. Since January 2020 it has used a concrete station building. Usually only local trains stop here.",
+   "quotes": [
+    "柴山駅（しばやまえき）は、兵庫県美方郡香美町香住区浦上字小畑にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2020年（令和2年）1月：コンクリート製駅舎使用開始。",
+    "通常は普通列車のみ停車するが、松葉蟹の季節に特急「はまかぜ」が臨時停車する場合がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）1月：コンクリート製駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柴山駅",
+    110934928
+   ],
+   [
+    "香美町",
+    112203980
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "香美町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E7%BE%8E%E7%94%BA",
+    "revision": 112203980,
+    "revision_time": "2026-12-18T17:09:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A6%99%E7%BE%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155233",
+    "chars": 381
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "香美町",
+     "text": "香住町の「香」と美方町などの「美」を合わせた町名である。",
+     "quotes": [
+      "町名は「香住町」の「香」と「美方町」「七美郡」「美含郡」などの「美」を合わせたもので、高知県の旧香美郡および合併後の香美市とは一切無関係。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

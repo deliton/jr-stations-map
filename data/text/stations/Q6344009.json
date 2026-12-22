@@ -2,7 +2,7 @@
  "station_id": "Q6344009",
  "name_ja": "可部駅",
  "town": "Q63444",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -340,7 +340,7 @@
   {
    "year": 1936,
    "ja": "可部線が安芸飯室駅まで開通し、途中駅となる",
-   "en": "The Kabe Line opens through to Aki-Imuro Station and becomes an intermediate station.",
+   "en": "The Kabe Line opens to Aki-Imuro Station, which becomes an intermediate station.",
    "quote": "10月13日：可部線が安芸飯室駅まで開通。途中駅となる。",
    "source": "S1"
   },
@@ -408,5 +408,110 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "可部駅",
+  "kana": "かべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは複数の河川が土砂を運び堆積させた沖積平野にあり、旧市街地は駅東側にある。駅西側は1960年代まで水田が多かったが、その後開発が進み鉄工・鋳造メーカー工場が立地するようになった。",
+   "en": null,
+   "quotes": [
+    "駅舎は複数の河川が山からの土砂を運び堆積させた沖積平野にあり、西側を太田川、東側を大田川支流の根谷川に挟まれている。",
+    "旧市街地は駅東側にあり歴史ある醸造所、石州街道、県道に格下げされた以前の国道も皆東側にある。",
+    "駅西側は1960年代までは水田が多かったが、その後開発が進み可部鋳物の関係で大和重工本社工場を始めとする鉄工・鋳造メーカー工場が立地するようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "可部駅は広島市安佐北区にあり、西日本旅客鉄道可部線の駅である。2025年9月1日より当駅での駅員の常駐は廃止され、インターホンでの遠隔対応となっている。",
+   "en": null,
+   "quotes": [
+    "広島県広島市安佐北区可部二丁目にある、西日本旅客鉄道（JR西日本）可部線の駅である。",
+    "2025年（令和7年）9月1日：当駅での駅員の常駐を廃止し、インターホンでの遠隔対応に変更。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "沖積平野",
+    "reading": null,
+    "term_en": null,
+    "ja": "複数の河川が山からの土砂を運び堆積させた平野のことである。",
+    "en": null,
+    "quotes": [
+     "駅舎は複数の河川が山からの土砂を運び堆積させた沖積平野にあり、西側を太田川、東側を大田川支流の根谷川に挟まれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "可部駅",
+    111590915
+   ],
+   [
+    "安佐北区",
+    112229797
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "安佐北区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E4%BD%90%E5%8C%97%E5%8C%BA",
+    "revision": 112229797,
+    "revision_time": "2026-12-20T17:04:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E4%BD%90%E5%8C%97%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "史跡・歴史的建造物"
+    ],
+    "qid": "Q63444",
+    "chars": 549
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "沖積平野にある可部駅の歴史",
+     "quotes": [
+      "駅舎は複数の河川が山からの土砂を運び堆積させた沖積平野にあり、西側を太田川、東側を大田川支流の根谷川に挟まれている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Kabe Station",
+     "intro": "The station sits on an alluvial plain formed by sediment carried down and deposited by several rivers. The old town centre lies on the east side of the station. Until the 1960s the west side was mostly rice paddies, but since then development has brought iron-working and casting manufacturers' factories.",
+     "today": "Kabe Station is in Asakita Ward, Hiroshima, and is a station on the JR West Kabe Line. From 1 September 2025 the station no longer has staff on duty; assistance is provided remotely by intercom.",
+     "glossary": [
+      {
+       "term": "alluvial plain",
+       "text": "A plain formed when several rivers carry sediment down from the mountains and deposit it."
+      }
+     ],
+     "romanized": []
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q949815",
  "name_ja": "南小樽駅",
  "town": "Q242108",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -444,7 +444,7 @@
   {
    "year": 1880,
    "ja": "開運町駅として正式開業する。",
-   "en": null,
+   "en": "Officially opens as Kaiun Chō Station.",
    "quote": "11月28日：官営幌内鉄道手宮駅 - 札幌駅間の仮開業に伴い、開運町駅（かいうんちょうえき）として正式開業。",
    "source": "S1"
   },
@@ -458,7 +458,7 @@
   {
    "year": 1881,
    "ja": "小樽大火で焼失し、住吉町に移転する。",
-   "en": "Is destroyed in the Otaru Great Fire and relocates to Sumiyoshi Town.",
+   "en": "Burns down in the Otaru Fire and relocates to a different town district.",
    "quote": "5月：開運町駅が小樽大火によって焼失。第2住吉隧道を挟んだ反対側（手宮方）、入舟町陸橋（当時）手前の住吉町に移転。",
    "source": "S1"
   },
@@ -566,5 +566,101 @@
    "item": "Officially opens as Kaiun Town Station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南小樽駅",
+  "kana": "みなみおたるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "南小樽駅は快速「エアポート」「ニセコライナー」の停車駅である。駅構内のサクラは小樽市の桜の名所の1つになっている。",
+   "en": "Minami-Otaru Station is a stop for the rapid Airport and Niseko Liner trains. The cherry trees on the station grounds are one of Otaru's cherry blossom spots.",
+   "quotes": [
+    "快速「エアポート」「ニセコライナー」の停車駅であり、「南樽」（なんたる）の愛称で親しまれ、駅構内のサクラは小樽市の桜の名所の1つになっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "南樽",
+    "reading": null,
+    "term_en": "South Otaru",
+    "ja": "「南樽」は南小樽駅の愛称である。",
+    "en": "A nickname for Minami-Otaru Station.",
+    "quotes": [
+     "「南樽」（なんたる）の愛称で親しまれ"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南小樽駅",
+    112096515
+   ],
+   [
+    "小樽市",
+    112163586
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小樽市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%A8%BD%E5%B8%82",
+    "revision": 112163586,
+    "revision_time": "2026-12-15T15:17:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%A8%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q242108",
+    "chars": 4774
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開運町駅として始まった駅",
+     "quotes": [
+      "11月28日：官営幌内鉄道手宮駅 - 札幌駅間の仮開業に伴い、開運町駅（かいうんちょうえき）として正式開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "小樽市は北海道では古い歴史を有しており、古くは北前船の拠点でもあった。南小樽駅は1880年に開運町駅として開業した。",
+     "quotes": [
+      "小樽市は北海道では古い歴史を有しており、古くは北前船の拠点でもあった。",
+      "1880年（明治13年）11月28日：官営幌内鉄道手宮駅 - 当駅間の仮開業に伴い、開運町駅（かいうんちょうえき）として正式開業。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1958,
+     "quote": "1958年（昭和33年）4月15日：現駅舎となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

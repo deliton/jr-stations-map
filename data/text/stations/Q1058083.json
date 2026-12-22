@@ -2,7 +2,7 @@
  "station_id": "Q1058083",
  "name_ja": "石越駅",
  "town": "Q696401",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -290,5 +290,82 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石越駅",
+  "kana": "いしこしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業した歴史",
+   "en": "Opened as a station on the Nippon Railway",
+   "quotes": [
+    "1890年（明治23年）4月16日：日本鉄道（のちの東北本線）の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "石越駅がある地域は、鎌倉から戦国時代にかけて葛西氏一族が領有していた地域である。",
+   "en": "The area where Ishikoshi Station stands was ruled by a warrior family and its branches from Kamakura through the Sengoku period.",
+   "quotes": [
+    "鎌倉から戦国時代には葛西氏一族がこの地域を領有。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "石越駅は宮城県登米市石越町にある、JR東日本東北本線の駅である。今の駅舎は2011年7月31日に使用を開始した新駅舎である。",
+   "en": "Ishikoshi Station is a JR East station on the Tōhoku Main Line, located in Tome, Miyagi Prefecture. The current station building is a new one that came into use on July 31, 2011.",
+   "quotes": [
+    "石越駅（いしこしえき）は、宮城県登米市石越町南郷（みなみごう）字西門沖（にしもんおき）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2011年（平成23年）7月31日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2011,
+   "quote": "2011年（平成23年）7月31日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石越駅",
+    111570923
+   ],
+   [
+    "登米市",
+    112193445
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "登米市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BB%E7%B1%B3%E5%B8%82",
+    "revision": 112193445,
+    "revision_time": "2026-12-18T00:47:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BB%E7%B1%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 昭和",
+     "歴史 / 平成",
+     "歴史 / 令和"
+    ],
+    "qid": "Q696401",
+    "chars": 2224
+   }
+  ],
+  "dropped": []
+ }
 }

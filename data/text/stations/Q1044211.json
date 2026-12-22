@@ -2,7 +2,7 @@
  "station_id": "Q1044211",
  "name_ja": "並河駅",
  "town": "Q633996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -212,7 +212,7 @@
   {
    "year": 1989,
    "ja": "並河駅が千代川駅寄りに200メートル移転し、1面1線から2面2線に拡張される",
-   "en": "Namikawa Station moves 200 meters closer to Chiyokawa Station and expands from one platform with one track to two platforms with two tracks.",
+   "en": "Namikawa Station moves 200 meters toward Chiyokawa Station and is expanded from one platform with one track to two platforms with two tracks.",
    "quote": "1989年（平成元年）3月5日：千代川駅寄りに200メートル移転し、駅構造が1面1線から2面2線に拡張。",
    "source": "S1"
   },
@@ -274,5 +274,108 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "並河駅",
+  "kana": "なみかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道歴史公園と旧駅舎跡地",
+   "en": "Railway History Park and Former Station Site",
+   "quotes": [
+    "旧駅舎跡地は鉄道歴史公園として整備され、DD51形ディーゼル機関車1040号機と新幹線0系電車22形1003号の先頭車両運転台部のカットボディが設置、展示されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "並河駅の周辺は、古代に大堰川沿いの船待ち場として発展した地域である。1935年の開業時は旅客のみを取り扱う駅であった。",
+   "en": "The area around Namikawa Station is one that developed in ancient times as a boat-waiting place along the river. At its opening in 1935, the station handles only passengers.",
+   "quotes": [
+    "7 - 8世紀ころには山陰道各国府を結ぶ山陰道が設けられ、また現在の京都市右京区の京北地域にあたる弓削郷・山国郷などの木材が桂川に乗って京都へ運ばれるようになると、亀岡周辺は保津峡直前の船待ち場として発展した。",
+    "1935年（昭和10年）7月20日：鉄道省山陰本線亀岡駅 - 八木駅間に千代川駅と共に新設開業。京都 - 福知山間の各駅と大阪駅に発着する旅客のみ取扱い。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "並河駅は京都府亀岡市にあり、西日本旅客鉄道山陰本線の駅である。駅番号はJR-E12で、嵯峨野線の愛称区間に含まれている。",
+   "en": "Namikawa Station is in Kameoka, Kyoto Prefecture, and is a station on the San'in Main Line operated by JR West. Its station number is JR-E12, and it is included in the Sagano Line's nicknamed section.",
+   "quotes": [
+    "並河駅（なみかわえき）は、京都府亀岡市大井町土田二丁目にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。駅番号はJR-E12。「嵯峨野線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "並河駅",
+    110988205
+   ],
+   [
+    "亀岡市",
+    112203635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "亀岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E5%B2%A1%E5%B8%82",
+    "revision": 112203635,
+    "revision_time": "2026-12-18T16:25:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%80%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633996",
+    "chars": 2988
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "嵯峨野線",
+     "text": "嵯峨野線は、山陰本線の一部区間に使われる路線愛称である。",
+     "quotes": [
+      "1988年（平成元年）3月5日：千代川駅寄りに200メートル移転し、駅構造が1面1線から2面2線に拡張。",
+      "1988年（昭和63年）3月13日：路線愛称の制定により、「嵯峨野線」の愛称を使用開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大堰川",
+     "en": "Ōi River"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Namikawa Station developed in ancient times as a boat-waiting place along the Ōi River. When it opened in 1935, the station handled passengers only."
+   }
+  ]
+ },
+ "retranslated": 2
 }

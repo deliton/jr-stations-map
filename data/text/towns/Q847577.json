@@ -2,7 +2,7 @@
  "town_id": "Q847577",
  "name_ja": "裾野市",
  "name_en": "Susono",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,7 +158,9 @@
    "quotes": [
     "江戸時代には御殿場市・小山町と同様に、主に相模小田原藩の領地だった（一部に旗本領が存在）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の領地",
+   "title_en": "Domain during the Edo period"
   },
   {
    "ja": "1982年にオーストラリア・フランクストン市と姉妹都市提携を結んだ。",
@@ -166,7 +168,9 @@
    "quotes": [
     "1982年（昭和57年）2月22日：オーストラリア・フランクストン市と姉妹都市提携。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "フランクストン市と姉妹都市",
+   "title_en": "Sister city relationship with Frankston"
   },
   {
    "ja": "1992年に人口が5万人を達成した。",
@@ -174,7 +178,9 @@
    "quotes": [
     "1992年（平成4年）11月26日：人口5万人達成。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "人口5万人の達成",
+   "title_en": "Reaching a population of 50,000"
   },
   {
    "ja": "2025年に税収の増加により、地方交付税を受け取らずに財政運営できる不交付団体となった。",
@@ -182,9 +188,19 @@
    "quotes": [
     "2025年（令和7年）：税収の増加により、国から地方交付税（普通交付税）を受け取らずに財政運営できる不交付団体となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "不交付団体への移行"
+  }
+ ]
 }

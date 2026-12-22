@@ -2,7 +2,7 @@
  "station_id": "Q844330",
  "name_ja": "東福生駅",
  "town": "Q317813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -260,5 +260,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東福生駅",
+  "kana": "ひがしふっさえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "東福生駅は福生市にあるJR東日本八高線の駅である。周辺一帯は主に住宅地となっている。",
+   "en": "Higashi-Fussa Station is in Fussa on the Hachikō Line operated by JR East. The surrounding area is mainly residential.",
+   "quotes": [
+    "東京都福生市武蔵野台一丁目にある、東日本旅客鉄道（JR東日本）八高線の駅である。",
+    "当駅は福生市の北部に位置しており、周辺一帯は主に住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東福生駅",
+    111910337
+   ],
+   [
+    "福生市",
+    111760851
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福生市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%9F%E5%B8%82",
+    "revision": 111760851,
+    "revision_time": "2026-11-14T02:59:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E7%94%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表（明治以降）"
+    ],
+    "qid": "Q317813",
+    "chars": 3014
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "横田基地に面する住宅地の駅",
+     "quotes": [
+      "東口側は国道16号及び在日アメリカ空軍横田基地に面しており"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは近世に福生村と熊川村が成立した地域であり、両村は後に合併して町制を施行した。",
+     "quotes": [
+      "近世期頃までにほぼ現在の市域と重なる2村が成立した。",
+      "11月10日 - 福生村、熊川村が合併し、町制を施行。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "相給地",
+     "text": "旗本領と幕領が混在する状態の土地を指す語である。",
+     "quotes": [
+      "両村とも旗本領と幕領の混在する相給地であった"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

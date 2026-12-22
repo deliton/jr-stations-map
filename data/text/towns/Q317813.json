@@ -2,7 +2,7 @@
  "town_id": "Q317813",
  "name_ja": "福生市",
  "name_en": "Fussa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,14 +95,14 @@
   {
    "year": 1875,
    "ja": "熊川村と福生村などが合併して多摩村となる。",
-   "en": "Kumagawa Village and Fussa Village and others merge to form a new village.",
+   "en": "A village, Fussa Village and others merge to form a new village.",
    "quote": "1875年（明治8年）6月 - 熊川村、福生村、川崎村（現羽村市）、羽村（同）、五ノ神村（同）が合併して、「多摩村」となる。",
    "source": "S2"
   },
   {
    "year": 1940,
    "ja": "福生村と熊川村が合併して福生町となる。",
-   "en": "Fussa Village and Kumagawa Village merge to form Fussa Town.",
+   "en": "Fussa Village and another village merge to form Fussa Town.",
    "quote": "11月10日 - 福生村、熊川村が合併し、町制を施行。「東京府西多摩郡福生町」となる。",
    "source": "S2"
   },
@@ -122,23 +122,29 @@
     "近世後期になると農業生産高の増大に伴い、酒造などの農間余業が営まれるようになる。",
     "福生村名主の田村家による酒造業は代々引き継がれ、現在も「嘉泉」の銘柄で知られる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1873年に森田浪吉が熊川村で森田製糸所を創業した。現東京都で初めての製糸所だった。",
-   "en": "In 1873, a local man founded a silk reeling works in Kumagawa Village. It was the first silk reeling works in present-day Tokyo.",
+   "en": "In 1873, a man founds a silk mill in a village. It is the first silk mill in what is now Tokyo.",
    "quotes": [
     "1873年（明治6年） - 森田浪吉が、森田製糸所を熊川村で創業する（現東京都では初めての製糸所）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1945年にB29の爆撃により熊川で死者4名が出た。",
-   "en": "In 1945, a B29 bombing raid killed four people in Kumagawa.",
+   "en": "In 1945, a B29 bombing kills 4 people in the village.",
    "quotes": [
     "1945年（昭和20年）- B29の爆撃により、4月と8月に熊川で死者4名発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1951年に第1回福生七夕まつりが開催された。",
@@ -146,9 +152,27 @@
    "quotes": [
     "1951年（昭和26年）7月 - 第1回福生七夕まつり開催。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "近世後期の農間余業と酒造",
+    "田村家の酒造業「嘉泉」",
+    "森田製糸所の創業",
+    "都内初の製糸所",
+    "熊川の爆撃被害",
+    "第1回福生七夕まつり"
+   ]
+  }
+ ],
+ "retranslated": 2
 }

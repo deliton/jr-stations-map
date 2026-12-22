@@ -2,7 +2,7 @@
  "station_id": "Q1195539",
  "name_ja": "東淀川駅",
  "town": "Q35765",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,101 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東淀川駅",
+  "kana": "ひがしよどがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東淀川駅の周辺は、沿線の工業発展による人口増加を受けて1940年に設置された駅である。戦前は弾丸列車計画で新大阪駅になる予定の駅であった。",
+   "en": "The area around Higashi-Yodogawa Station is a station set up in 1940 in response to population growth from industrial development along the line. Before the war, it was a station planned to become Shin-Ōsaka Station under a bullet train plan.",
+   "quotes": [
+    "駅そのものは、1940年4月1日、沿線の工業発展による人口増加を受け、東海道本線上に先行して設置された。",
+    "戦前の新幹線計画である「弾丸列車計画」において、弾丸列車線の「新大阪駅」になる予定であった駅が、この東淀川駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "Station building above the tracks",
+    "ja": "橋上駅舎は線路の上に設けられた駅舎である。",
+    "en": "A station building set up above the tracks.",
+    "quotes": [
+     "2018年に橋上駅舎が建設された（後述）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2018,
+   "quote": "橋上駅舎・自由通路は2018年11月11日に供用を開始し、同時に北宮原踏切・南宮原踏切および駅構内の地下道は廃止された。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東淀川駅",
+    109968746
+   ],
+   [
+    "大阪市",
+    112203701
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82",
+    "revision": 112203701,
+    "revision_time": "2026-12-18T16:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "人口 / 人口推移の歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代"
+    ],
+    "qid": "Q35765",
+    "chars": 6077
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "弾丸列車計画と開かずの踏切",
+     "quotes": [
+      "戦前の新幹線計画である「弾丸列車計画」において、弾丸列車線の「新大阪駅」になる予定であった駅が、この東淀川駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "今の駅舎は2018年11月11日に供用を開始した橋上駅舎である。駅は西日本旅客鉄道（JR西日本）東海道本線の駅で、周辺は やや古いアパートなどが多い住宅街である。",
+     "quotes": [
+      "東西自由通路と橋上駅舎の供用を開始、同時に東西の地上駅舎と地下通路、駅北側および南側の踏切が閉鎖。",
+      "やや古いアパートなどが多い住宅街。駅前には商店街がある。"
+     ]
+    }
+   }
+  ]
+ }
 }

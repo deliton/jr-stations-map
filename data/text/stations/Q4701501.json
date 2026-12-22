@@ -2,7 +2,7 @@
  "station_id": "Q4701501",
  "name_ja": "安子ケ島駅",
  "town": "Q264206",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,114 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安子ケ島駅",
+  "kana": "あこがしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩越鉄道の開業と国有化",
+   "en": "Opening and Nationalization of a Former Railway",
+   "quotes": [
+    "1898年（明治31年）7月26日：岩越鉄道の駅として開業。",
+    "1906年（明治39年）11月1日：岩越鉄道が国有化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "安子ケ島駅は福島県郡山市にあるJR東日本磐越西線の駅である。1972年に無人駅となり、1981年に駅舎を改築した。2024年10月1日からえきねっとQチケのサービスを開始している。",
+   "en": "Akogashima Station is a station in Kōriyama, Fukushima Prefecture, on the JR East Ban'etsu West Line. It becomes an unstaffed station in 1972 and rebuilds its station building in 1981. From October 1, 2024, it offers a mobile ticket service.",
+   "quotes": [
+    "安子ケ島駅（あこがしまえき）は、福島県郡山市熱海町安子島字出シにある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "1972年（昭和47年）11月1日：荷物の扱いを廃止。無人駅となる。跨線橋を設置。",
+    "1981年（昭和56年）：駅舎を改築。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "RC化",
+    "reading": null,
+    "term_en": "Remote-control conversion",
+    "ja": "運転扱いを磐梯熱海駅からの遠隔操作に切り替えることである。",
+    "en": "Switching train operation handling to remote control from Bandai-Atami Station.",
+    "quotes": [
+     "1968年（昭和43年）2月1日：運転扱いが磐梯熱海駅からの遠隔操作となる（RC化）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "安積開拓",
+    "reading": null,
+    "term_en": "Land reclamation project",
+    "ja": "明治政府の国費による開発事業として、猪苗代湖から疏水を開削して原野を開発し、失業士族を入植させた事業である。",
+    "en": "A development project funded by the Meiji government that developed Harano by digging a canal from Lake Inawashiro and settled unemployed former samurai there.",
+    "quotes": [
+     "これが世に言う「安積開拓」である。",
+     "明治政府の士族授産と殖産興業の方針のもと決まった国営安積開拓事業は、もともと水利が悪かったこの地に、山を越えて猪苗代湖から疏水を開削して原野を開発し、封建制度の廃止により職を失った失業士族を入植させようというものであった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安子ケ島駅",
+    105579571
+   ],
+   [
+    "郡山市",
+    112197194
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "郡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112197194,
+    "revision_time": "2026-12-18T07:23:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 現代 / 音楽都市・楽都郡山",
+     "歴史 / 現代 / 郡山市と県庁",
+     "歴史 / 年表（近代・現代）",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q264206",
+    "chars": 3918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "安積疏水の開削により開拓が進んだ郡山市の一帯は、近代に入り農業と工業の発展を遂げた地域である。駅は1898年に岩越鉄道の駅として開業した。",
+     "quotes": [
+      "明治政府の国費による開発事業の第一号として郡山が選ばれた。",
+      "農業水利として行われた安積疏水と安積開拓により郡山は肥沃な大地に生まれ変わった。",
+      "1898年（明治31年）7月26日：岩越鉄道の駅として開業。"
+     ]
+    }
+   }
+  ]
+ }
 }

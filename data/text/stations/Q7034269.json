@@ -2,7 +2,7 @@
  "station_id": "Q7034269",
  "name_ja": "仁保駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,82 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "仁保駅",
+  "kana": "にほえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "仁保駅は、仁保地域の西端で宮野地域との境となる仁保地峠の頂上近くに位置する。周辺の人家は比較的少ない。",
+   "en": "Niho Station is located near the summit of a mountain pass at the western edge of the Niho area, on the border with the Miyano area. There are relatively few houses nearby.",
+   "quotes": [
+    "駅はいわゆる「仁保地域」西端に位置しており、宮野地域との地域境となる峠（仁保地峠）の頂上に近く、周辺の人家等は比較的少ない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "仁保駅",
+    111178481
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仁保地域の西端に位置する駅の歴史",
+     "quotes": [
+      "駅はいわゆる「仁保地域」西端に位置しており、宮野地域との地域境となる峠（仁保地峠）の頂上に近く、周辺の人家等は比較的少ない。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "仁保駅は山口市仁保中郷にあり、JR西日本山口線の駅である。周辺には山口市仁保地域交流センターや道の駅仁保の郷などがある。",
+     "quotes": [
+      "仁保駅（にほえき）は、山口県山口市仁保中郷にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+      "道の駅仁保の郷"
+     ]
+    }
+   }
+  ]
+ }
 }

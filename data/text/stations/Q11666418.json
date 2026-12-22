@@ -2,7 +2,7 @@
  "station_id": "Q11666418",
  "name_ja": "飯森駅",
  "town": "Q1011157",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,7 +104,7 @@
  ],
  "about": {
   "ja": "飯森駅は、長野県白馬村にある、東日本旅客鉄道（JR東日本）大糸線の駅である。駅番号は「14」である。",
-  "en": "Iimori Station is a station on the Ōito Line operated by JR East in Hakuba, Nagano Prefecture. Its station number is \"14\".",
+  "en": "Iimori Station is a station on the JR East Ōito Line in Hakuba, Nagano Prefecture. Its station number is \"14\".",
   "quotes": [
    "飯森駅（いいもりえき）は、長野県北安曇郡白馬村大字神城字飯森にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
    "駅番号は「14」。"
@@ -135,7 +135,7 @@
   {
    "year": 2014,
    "ja": "長野県神城断層地震により、信濃大町駅 - 糸魚川駅間が23日まで運休する。",
-   "en": "Due to the Nagano Prefecture Kamishiro Fault Earthquake, train service between Shinano-Ōmachi Station and Itoigawa Station is suspended until the 23rd.",
+   "en": "Due to the earthquake on a nearby fault in Nagano Prefecture, service between Shinano-Ōmachi Station and Itoigawa Station is suspended until the 23rd.",
    "quote": "11月22日：長野県神城断層地震により、信濃大町駅 - 糸魚川駅間を23日まで運休。",
    "source": "S1"
   },
@@ -184,5 +184,111 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "飯森駅",
+  "kana": "いいもりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "四ヶ庄から糸魚川街道の宿場町へ",
+   "en": "From a local village to a post town on the old Itoigawa road",
+   "quotes": [
+    "江戸時代には沢渡、佐野、飯田、飯森からなる四ヶ庄（四ヶ条）と呼ばれた。",
+    "糸魚川街道の開通が契機となり、街道に沿った新たな宿場町の設立を希望する有志が集まり、1888年（明治21年）末には31戸を数えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "旅客のみを取り扱い、駅員を置かない駅である。",
+    "en": "A station that handles only passengers and has no station staff.",
+    "quotes": [
+     "旅客のみを取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯森駅",
+    111031437
+   ],
+   [
+    "白馬村",
+    112198746
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白馬村",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E9%A6%AC%E6%9D%91",
+    "revision": 112198746,
+    "revision_time": "2026-12-18T09:09:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E9%A6%AC%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1011157",
+    "chars": 1510
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "江戸時代の飯森は、沢渡、佐野、飯田とともに四ヶ庄と呼ばれた地域の一つである。",
+     "quotes": [
+      "江戸時代には沢渡、佐野、飯田、飯森からなる四ヶ庄（四ヶ条）と呼ばれた。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "飯森駅は長野県北安曇郡白馬村にある、東日本旅客鉄道（JR東日本）大糸線の駅である。駅の周りには白馬五竜スキー場、飯森神社、飯森民宿街などがある。",
+     "quotes": [
+      "飯森駅（いいもりえき）は、長野県北安曇郡白馬村大字神城字飯森にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+      "白馬五竜スキー場",
+      "飯森神社",
+      "飯森民宿街"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "四ヶ庄",
+     "text": "沢渡、佐野、飯田、飯森からなる地域の呼び名である。",
+     "quotes": [
+      "江戸時代には沢渡、佐野、飯田、飯森からなる四ヶ庄（四ヶ条）と呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Shikaisho to a Post Town on the Itoigawa Highway"
+   }
+  ]
+ },
+ "retranslated": 2
 }

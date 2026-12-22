@@ -2,7 +2,7 @@
  "station_id": "Q801503",
  "name_ja": "田端駅",
  "town": "Q11528082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -345,6 +345,96 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "This area was part of Tabata Village and is the lowland area below Kami-Tabata on the plateau. After the Great Kanto Earthquake, it developed as an industrial zone centered on private industry."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "田端駅",
+  "kana": "たばたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "工業地帯として発展した東田端",
+   "en": "Higashi-Tabata Developed as an Industrial Zone",
+   "quotes": [
+    "関東大震災後は軍用地が多くを占めた田端町台地部に対して当地及び田端新町によって形成される低地部は民間工業を中心とする工業地帯として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "東田端は田端村の一部で、台地上の上田端に対する低地部の下田端の西部にあたっていた。関東大震災後は民間工業を中心とする工業地帯として発展した。",
+   "en": "Higashi-Tabata was part of a former village and covered the western section of the low-lying area below the plateau-top section. After the Great Kanto Earthquake, it developed into an industrial zone centered on private industry.",
+   "quotes": [
+    "当地域は田端村の一部であり、小名は村を二分した小名のうち下田端の西部にあたっていた。",
+    "もう一方の台地上の上田端に対して呼ばれた名で低地部は下田端と呼ばれていた。",
+    "関東大震災後は軍用地が多くを占めた田端町台地部に対して当地及び田端新町によって形成される低地部は民間工業を中心とする工業地帯として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田端駅",
+    112169430
+   ],
+   [
+    "東田端",
+    106152253
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東田端",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E7%94%B0%E7%AB%AF",
+    "revision": 106152253,
+    "revision_time": "2025-08-24T03:26:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E7%94%B0%E7%AB%AF&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q11528082",
+    "chars": 1534
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "田端駅は東京都北区東田端一丁目にあるJR東日本の駅である。特定都区市内制度における東京都区内および東京山手線内に属する。",
+     "quotes": [
+      "田端駅（たばたえき）は、東京都北区東田端一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+      "特定都区市内制度における「東京都区内」および「東京山手線内」に属する。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "7月30日：駅ビル「アトレヴィ田端」が開業。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

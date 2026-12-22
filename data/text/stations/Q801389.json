@@ -2,7 +2,7 @@
  "station_id": "Q801389",
  "name_ja": "両国駅",
  "town": "Q11543450",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -392,7 +392,7 @@
   {
    "year": 1923,
    "ja": "関東大震災で被災し、駅舎が焼失する。",
-   "en": null,
+   "en": "The station building is destroyed by fire in the Great Kanto Earthquake.",
    "quote": "9月1日：関東大震災で被災し、駅舎が焼失。",
    "source": "S1"
   },
@@ -505,7 +505,7 @@
    "reading": null,
    "term_en": "Both Provinces",
    "ja": "両国橋を挟んだ隅田川の両岸を指す地名である。",
-   "en": "The name of the area on both banks of the Sumidagawa River, on either side of the bridge.",
+   "en": "This is a place name for both banks of the river, which a bridge spans.",
    "quotes": [
     "元来、両国とは両国橋を挟んだ隅田川の両岸を指す地名であった（隅田川西岸は旧・日本橋両国）。"
    ],
@@ -529,5 +529,106 @@
    "item": "Is damaged in the Great Kantō Earthquake and the station building burns down."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "両国駅",
+  "kana": "りょうごくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "総武鉄道の両国橋駅から始まる歴史",
+   "en": "A history beginning with the former railway company's station at the bridge",
+   "quotes": [
+    "当駅は、千葉県方面への鉄道を建設した私鉄であった総武鉄道が1904年（明治37年）4月5日に「両国橋駅」として開業させた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "両国は隅田川の両岸を指す地名であった。総武鉄道の両国橋駅は千葉県方面への都心側のターミナルとして機能し、房総方面への乗換駅としても栄えた。",
+   "en": "The area was a place name for both banks of the river. The former railway company's station at the bridge served as the city-side terminal for travel toward Chiba Prefecture and thrived as a transfer station for the southeastern peninsula region.",
+   "quotes": [
+    "元来、両国とは両国橋を挟んだ隅田川の両岸を指す地名であった（隅田川西岸は旧・日本橋両国）。",
+    "当駅は、千葉県方面への鉄道を建設した私鉄であった総武鉄道が1904年（明治37年）4月5日に「両国橋駅」として開業させた。",
+    "総武鉄道の力では隅田川を渡る橋を建設することが難しかったこともあり、両国橋駅は総武鉄道の都心側のターミナルとして機能するようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東京都墨田区にある駅で、東日本旅客鉄道と東京都交通局の駅である。現在は総武線各駅停車のみが停車する駅である。",
+   "en": "A station in Sumida, Tokyo, served by JR East and the Tokyo Metropolitan Bureau of Transportation. Currently only Sobu Line local trains stop at this station.",
+   "quotes": [
+    "両国駅（りょうごくえき）は、東京都墨田区横網一丁目にある、東日本旅客鉄道（JR東日本）・東京都交通局（都営地下鉄）の駅である。",
+    "1991年（平成3年）3月16日のダイヤ改正であやめの発着も終了し、当駅は総武線各駅停車のみが停車する駅となって、現在に至っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "両国駅",
+    112018145
+   ],
+   [
+    "横網",
+    111099355
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横網",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E7%B6%B2",
+    "revision": 111099355,
+    "revision_time": "2026-09-21T13:40:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E7%B6%B2&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 第二次世界大戦",
+     "歴史 / 年表",
+     "歴史 / 町名の変遷"
+    ],
+    "qid": "Q11543450",
+    "chars": 899
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ターミナル",
+     "text": "ターミナルは、鉄道の列車が始発・終着する駅を指す。",
+     "quotes": [
+      "総武鉄道の力では隅田川を渡る橋を建設することが難しかったこともあり、両国橋駅は総武鉄道の都心側のターミナルとして機能するようになった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "横網",
+     "text": "横網は、江戸時代初期に海苔干場があり、海苔採り網を干す風景からついた説がある町名である。",
+     "quotes": [
+      "江戸時代初期に海苔干場があり、海苔採り網を干す風景からついた説がある。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1136520",
  "name_ja": "古川駅",
  "town": "Q385892",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -393,5 +393,118 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "古川駅",
+  "kana": "ふるかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "古川駅の周辺は、奈良時代に朝廷の拠点が置かれ、室町時代には大崎氏の居城があった地域である。駅の周りは大崎市の中心市街地古川の街並みが広がる場所である。",
+   "en": "The area around Furukawa Station was the site of an imperial court base in the Nara period, and was home to the castle of the Ōsaki clan in the Muromachi period. Around the station spreads the streetscape of Furukawa, the central urban area of Osaki.",
+   "quotes": [
+    "奈良時代、大崎地方に朝廷の役所がつくられた（名生館官衙遺跡）。",
+    "室町時代、奥州探題の大崎氏が現在の大崎市古川地区の名生城を居城とした。",
+    "周辺には大崎市の中心市街地古川の街並みが広がる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "古川駅は宮城県大崎市古川にあり、東日本旅客鉄道の駅である。東北新幹線と在来線の陸羽東線が乗り入れ、接続駅となっている。",
+   "en": "Furukawa Station is in Furukawa, Osaki, Miyagi Prefecture, and is a station of JR East. The Tōhoku Shinkansen and the conventional Rikuu East Line run through it, making it a connecting station.",
+   "quotes": [
+    "古川駅（ふるかわえき）は、宮城県大崎市古川（旧・古川市）駅前大通1丁目にある、東日本旅客鉄道（JR東日本）の駅。",
+    "東北新幹線と、在来線の陸羽東線が乗り入れ、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "古川オフレールステーション",
+    "reading": null,
+    "term_en": "",
+    "ja": "駅の周辺にある日本貨物鉄道のコンテナ集配基地である。",
+    "en": "A container collection and distribution base of JR Freight near the station.",
+    "quotes": [
+     "本稿では、周辺にある日本貨物鉄道（JR貨物）のコンテナ集配基地である古川オフレールステーションについても記述する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "古川駅",
+    112219853
+   ],
+   [
+    "大崎市",
+    112219943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B4%8E%E5%B8%82",
+    "revision": 112219943,
+    "revision_time": "2026-12-20T02:24:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代"
+    ],
+    "qid": "Q385892",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新幹線開業と駅名の変遷",
+     "quotes": [
+      "1982年（昭和57年）に大宮駅 - 盛岡駅間で部分開業し、これをもって古川駅は新幹線停車駅となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "陸前古川駅",
+     "text": "1915年に古川駅から改名された駅名で、古河駅との混同を避けるための名称である。",
+     "quotes": [
+      "結果として古川駅は1915年（大正4年）、陸前古川駅（りくぜんふるかわえき）に改名されることになった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "奥州探題",
+     "text": "大崎氏が室町時代に任ぜられた職である。",
+     "quotes": [
+      "室町時代、奥州探題の大崎氏が現在の大崎市古川地区の名生城を居城とした。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

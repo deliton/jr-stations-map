@@ -2,7 +2,7 @@
  "station_id": "Q872034",
  "name_ja": "関ケ原駅",
  "town": "Q427600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -374,5 +374,90 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "関ケ原駅",
+  "kana": "せきがはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "関ケ原古戦場と東海道線の駅",
+   "en": "Sekigahara Battlefield and Tōkaidō Line Station",
+   "quotes": [
+    "東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "関ヶ原古戦場"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺には関ヶ原合戦後の陣地跡が点在しており、古戦場を観光する拠点が置かれている。",
+   "en": "Around the station, field fortification sites from after the Battle of Sekigahara are scattered, and a base for sightseeing the old battlefield is set up.",
+   "quotes": [
+    "関ヶ原合戦後の陣地跡も駅周辺にも点在している。",
+    "点在する観光資源を有効活用できるよう拠点として2015年に関ケ原駅前観光交流館が開館した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は岐阜県不破郡関ケ原町にあり、東海道本線の駅である。出入口は南側のみで、駅の周辺には小規模ながら関ケ原町の市街地が広がっている。",
+   "en": "The station is in Sekigahara, Gifu Prefecture, and is a station on the Tōkaidō Main Line. It has an exit only on the south side, and around the station a small built-up area of Sekigahara spreads out.",
+   "quotes": [
+    "岐阜県不破郡関ケ原町大字関ケ原にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "出入口は南側にしかなく、小規模ながら関ケ原町の市街地が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "関ケ原駅",
+    109562487
+   ],
+   [
+    "関ケ原町",
+    112198944
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "関ケ原町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E3%82%B1%E5%8E%9F%E7%94%BA",
+    "revision": 112198944,
+    "revision_time": "2026-12-18T09:22:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%96%A2%E3%82%B1%E5%8E%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q427600",
+    "chars": 340
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR東海",
+     "text": "東海旅客鉄道の略称がJR東海である。",
+     "quotes": [
+      "東海旅客鉄道（JR東海）東海道本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

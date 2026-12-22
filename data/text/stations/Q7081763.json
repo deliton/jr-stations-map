@@ -2,7 +2,7 @@
  "station_id": "Q7081763",
  "name_ja": "岡見駅",
  "town": "Q432055",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,81 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "岡見駅",
+  "kana": "おかみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陰本線の一般駅として新設",
+   "en": "Opened as an ordinary San'in Main Line station",
+   "quotes": [
+    "1926年（大正15年）4月1日：鉄道省山陰本線三保三隅駅 - 鎌手駅間に新設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "島根県浜田市三隅町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+   "en": "A station on the San'in Main Line operated by JR West, located in a town in Hamada, Shimane Prefecture.",
+   "quotes": [
+    "岡見駅（おかみえき）は、島根県浜田市三隅町岡見にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岡見駅",
+    110969776
+   ],
+   [
+    "浜田市",
+    112224763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浜田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%9C%E7%94%B0%E5%B8%82",
+    "revision": 112224763,
+    "revision_time": "2026-12-20T09:24:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%9C%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 郵便番号"
+    ],
+    "qid": "Q432055",
+    "chars": 2071
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "1926年に山陰本線の一般駅として新設された駅である。周辺には中国電力三隅発電所（火力発電所）や須津漁港がある。",
+     "quotes": [
+      "1926年（大正15年）4月1日：鉄道省山陰本線三保三隅駅 - 鎌手駅間に新設。一般駅。",
+      "中国電力三隅発電所（火力発電所）",
+      "須津漁港"
+     ]
+    }
+   }
+  ]
+ }
 }

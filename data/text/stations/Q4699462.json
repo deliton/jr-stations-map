@@ -2,7 +2,7 @@
  "station_id": "Q4699462",
  "name_ja": "会津若松駅",
  "town": "Q237699",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -475,5 +475,82 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "会津若松駅",
+  "kana": "あいづわかまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "若松駅として開業した駅",
+   "en": "Station Opened as Wakamatsu Station",
+   "quotes": [
+    "開業時の駅名は若松駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "若松は会津藩の城下町として栄えた。駅は開業時の市街地の北端に設置された。",
+   "en": "Wakamatsu prospered as a castle town of a feudal domain. The station was built at the northern edge of the urban area when it opened.",
+   "quotes": [
+    "以後若松は会津藩の城下町として栄えた。",
+    "開業時の同市市街地の北端に設置された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "福島県会津若松市にある、JR東日本・JR貨物の駅である。磐越西線と只見線が乗り入れている。",
+   "en": "The station is in Aizuwakamatsu, Fukushima Prefecture, and is a station of JR East and JR Freight. The Ban'etsu West Line and Tadami Line run into it.",
+   "quotes": [
+    "会津若松駅（あいづわかまつえき）は、福島県会津若松市駅前通りにある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "当駅には磐越西線と只見線が乗り入れており、このうち磐越西線を所属線としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "会津若松駅",
+    111818645
+   ],
+   [
+    "会津若松市",
+    112197187
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "会津若松市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82",
+    "revision": 112197187,
+    "revision_time": "2026-12-18T07:22:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 幕末から太平洋戦争まで",
+     "歴史 / 太平洋戦争後",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 住居表示後に消滅した町名",
+     "人物 / 著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q237699",
+    "chars": 3632
+   }
+  ],
+  "dropped": []
+ }
 }

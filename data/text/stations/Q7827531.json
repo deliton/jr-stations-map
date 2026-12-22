@@ -2,7 +2,7 @@
  "station_id": "Q7827531",
  "name_ja": "土佐新荘駅",
  "town": "Q751154",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -126,5 +126,93 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "土佐新荘駅",
+  "kana": "とさしんじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "無人駅化と国鉄分割民営化による駅の変化",
+   "en": "Unstaffing and JNR Privatization Changes at the Station",
+   "quotes": [
+    "1970年（昭和45年）10月1日：無人駅化（簡易委託駅化）。同時に手荷物及び小荷物の取り扱いを廃止。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "土佐新荘駅は1939年に開業した駅である。開業後、1970年に無人駅化され、1987年に四国旅客鉄道の駅となった。",
+   "en": "Tosa-Shinjō Station is a station that opened in 1939. After it opened, in 1970 it became an unstaffed station, and in 1987 it became a station of JR Shikoku.",
+   "quotes": [
+    "1939年（昭和14年）11月15日：開業。",
+    "1970年（昭和45年）10月1日：無人駅化（簡易委託駅化）。同時に手荷物及び小荷物の取り扱いを廃止。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土佐新荘駅",
+    110693442
+   ],
+   [
+    "須崎市",
+    112233795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E5%B4%8E%E5%B8%82",
+    "revision": 112233795,
+    "revision_time": "2026-12-21T04:43:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q751154",
+    "chars": 210
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "土佐新荘駅は高知県須崎市にあり、四国旅客鉄道土讃線の駅である。駅の周辺には須崎市立須崎中学校やフジ須崎店がある。",
+     "quotes": [
+      "土佐新荘駅（とさしんじょうえき）は、高知県須崎市西町二丁目にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+      "須崎市立須崎中学校",
+      "フジ須崎店"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅とは、無人駅化の際に示された駅の運営形態である。",
+     "quotes": [
+      "1970年（昭和45年）10月1日：無人駅化（簡易委託駅化）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

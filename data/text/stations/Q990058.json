@@ -2,7 +2,7 @@
  "station_id": "Q990058",
  "name_ja": "大田切駅",
  "town": "Q838684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,110 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大田切駅",
+  "kana": "おおたぎりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電車軌道の延伸と大田切駅の開設",
+   "en": "Extension of a local electric railway and opening of Ōtagiri Station",
+   "quotes": [
+    "1914年（大正3年）10月31日：伊那電車軌道（1919年に伊那電気鉄道へ改称）赤穂（現・駒ケ根） - 宮田間延伸時に大田切停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大田切駅の周辺は、江戸時代に三州街道（飯田街道）沿いの宿場町として赤須上穂宿が栄えた場所である。1954年には上伊那郡の赤穂町などが合併して駒ヶ根市が発足した。",
+   "en": "The area around Ōtagiri Station is a former post town on an old highway. In 1954, several neighboring towns merged to form Komagane.",
+   "quotes": [
+    "江戸時代\n三州街道（飯田街道）が整備され、宿場町として赤須上穂宿が栄える。",
+    "1954年（昭和29年）7月1日 - 上伊那郡赤穂町・宮田町・中沢村・伊那村が新設合併し、駒ヶ根市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大田切駅は長野県駒ヶ根市大田切にあり、東海旅客鉄道（JR東海）飯田線の駅である。駅から徒歩約3分の所に自動車教習所（駒ヶ根自動車学校）がある。",
+   "en": "Ōtagiri Station is in Ōtagiri, Komagane, Nagano Prefecture, and is a station on the Iida Line operated by JR Central. About a three-minute walk from the station is a driving school.",
+   "quotes": [
+    "大田切駅（おおたぎりえき）は、長野県駒ヶ根市大田切にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "駅から徒歩約3分の所に自動車教習所（駒ヶ根自動車学校）がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "停留場",
+    "reading": null,
+    "term_en": "Tramway stop",
+    "ja": "停留場は、大田切駅が1914年に伊那電車軌道の延伸時に開設された際の名称である。",
+    "en": "The tramway stop was the name Ōtagiri Station had when it opened in 1914, during the extension of the local electric railway.",
+    "quotes": [
+     "1914年（大正3年）10月31日：伊那電車軌道（1919年に伊那電気鉄道へ改称）赤穂（現・駒ケ根） - 宮田間延伸時に大田切停留場として開設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大田切駅",
+    111044880
+   ],
+   [
+    "駒ヶ根市",
+    112198414
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "駒ヶ根市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E3%83%B6%E6%A0%B9%E5%B8%82",
+    "revision": 112198414,
+    "revision_time": "2026-12-18T08:48:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A7%92%E3%83%B6%E6%A0%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q838684",
+    "chars": 157
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅とは、1971年12月1日に大田切駅が移行した駅の形態である。",
+     "quotes": [
+      "12月1日：無人駅化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1999,
+     "quote": "1999年（平成11年）9月1日：現待合所に改築。"
+    }
+   }
+  ]
+ }
 }

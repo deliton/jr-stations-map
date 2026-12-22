@@ -2,7 +2,7 @@
  "station_id": "Q871424",
  "name_ja": "大高駅",
  "town": "Q1155209",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,7 +256,7 @@
  ],
  "about": {
   "ja": "大高駅は、愛知県名古屋市緑区にある、東海旅客鉄道（JR東海）東海道本線の駅である。1886年（明治19年）に開業し、名古屋市内では熱田駅とともに最も長い歴史を有する。",
-  "en": "Ōdaka Station is a station on the Tōkaidō Main Line operated by JR Central in Nagoya, Aichi Prefecture. It opened in 1886 and, together with Atsuta Station, has the longest history of any station in Nagoya.",
+  "en": "Ōdaka Station is a station on the Tōkaidō Main Line operated by JR Central in Midori Ward, Nagoya, Aichi Prefecture. It opened in 1886 and, within Nagoya city, has the longest history along with Atsuta Station.",
   "quotes": [
    "大高駅（おおだかえき）は、愛知県名古屋市緑区大高町字鶴田にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
    "駅の開業は1886年（明治19年）で、名古屋市内では熱田駅とともに最も長い歴史を有する。"
@@ -378,5 +378,116 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大高駅",
+  "kana": "おおだかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "大高駅は高架駅であり、東海道本線の普通列車が停車する旅客駅である。駅周辺は住宅街である。",
+   "en": "Ōdaka Station is an elevated station and a passenger station where local trains on the Tōkaidō Main Line stop. The area around the station is a residential district.",
+   "quotes": [
+    "1978年（昭和53年）には高架下の現駅舎となった。",
+    "停車する列車は東海道本線を走る（一部は武豊線に直通する）普通列車のみである。",
+    "駅周辺は住宅街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "station building over the tracks",
+    "ja": "橋上駅舎は駅の東側を通る東海道新幹線の建設工事に伴って建設された駅舎である。",
+    "en": "The station building over the tracks is a station building that was built along with the construction of the Tōkaidō Shinkansen, which runs past the east side of the station.",
+    "quotes": [
+     "橋上駅舎への改築は駅の東側を通る東海道新幹線の建設工事に伴うもので、名古屋鉄道管理局管内では初めての橋上駅舎であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "仮駅舎",
+    "reading": null,
+    "term_en": "temporary station building",
+    "ja": "仮駅舎は高架化工事に伴い1974年から大高駅が移転した駅舎である。",
+    "en": "The temporary station building is the station building to which Ōdaka Station moved in 1974 during the elevation work.",
+    "quotes": [
+     "なお現駅舎の改築前に、高架化工事に伴って1974年（昭和49年）から仮駅舎に移転していた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大高駅",
+    109459603
+   ],
+   [
+    "緑区 (名古屋市)",
+    112229619
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "緑区 (名古屋市)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B7%91%E5%8C%BA_%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29",
+    "revision": 112229619,
+    "revision_time": "2026-12-20T16:41:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B7%91%E5%8C%BA+%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1155209",
+    "chars": 1889
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業以来の鉄道と幹線鉄道の歴史",
+     "quotes": [
+      "1886年（明治19年）3月、武豊駅と熱田駅を結ぶ鉄道路線の中間駅として開設された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "大高駅の周辺は、開業時には民家がなく山林・田畑が広がる場所であったと言われる。駅の周囲は桶狭間の戦いに関連する城や砦の跡が残る地域である。",
+     "quotes": [
+      "駅の周囲には、今川義元軍と織田信長軍が衝突した桶狭間の戦いに関連する城や砦の跡が3か所ある。",
+      "駅の周囲に民家がなく山林・田畑が広がる場所であったと言われる。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1978,
+     "quote": "1978年（昭和53年）には高架下の現駅舎となった。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

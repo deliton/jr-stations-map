@@ -2,7 +2,7 @@
  "station_id": "Q841454",
  "name_ja": "空港第2ビル駅",
  "town": "Q47392918",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -271,7 +271,121 @@
    "kind": "timeline",
    "reason": "Japanese left in English",
    "item": "Narita Airport Terminal 2･3 Station opens."
+  },
+  {
+   "kind": "translation",
+   "reason": "Japanese left in English",
+   "item": "Narita Airport Terminal 2･3 Station is a station of JR East and Keisei Electric Railway located in Narita, Chiba Prefecture. It is situated inside Terminal 2 of Narita International Airport, and both companies give it a secondary name, Narita Terminals 2 and 3."
+  },
+  {
+   "kind": "translation",
+   "reason": "Japanese left in English",
+   "item": "Narita Airport Terminal 2･3 Station opens."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "空港建設と三里塚闘争の歴史",
+   "en": "Airport Construction and the Local Land Struggle",
+   "quotes": [
+    "空港建設決定時は周辺地域とともに三里塚闘争（成田空港問題）が発生したが、古込の住民らは早期に絶対反対から転じて条件交渉を行うことを決定し、周辺地域の部落がこれに続いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "古込は戦後開拓を中心とした地区であった。空港建設に伴い全域が予定敷地となり、第二旅客ターミナル等空港関連施設の敷地となった。",
+   "en": "Furugome was an area centered on postwar reclamation farming. With airport construction, the whole area was designated as planned land and became the site of airport-related facilities, including the Second Passenger Terminal and other airport facilities.",
+   "quotes": [
+    "古込は戦後開拓を中心とした地区であった。",
+    "空港建設に伴い、全域が予定敷地となり、第二旅客ターミナル等空港関連施設の敷地となった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は千葉県成田市古込にあり、成田国際空港第2ターミナル内に位置する。JR東日本と京成電鉄の駅で、JR東日本の成田線（空港支線）と京成電鉄の本線ならびに成田空港線（成田スカイアクセス線）が乗り入れる。",
+   "en": "This station is in Furugome, Narita, Chiba Prefecture, and is located within the airport's Terminal 2. It is a station of JR East and Keisei Electric Railway, where the JR East Narita Line (airport branch) and the Keisei Main Line and the airport line to Narita run through.",
+   "quotes": [
+    "空港第2ビル駅（くうこうだいにビルえき）は、千葉県成田市古込にある、東日本旅客鉄道（JR東日本）・京成電鉄の駅である。成田国際空港第2ターミナル内に位置し、両社とも「成田第2・第3ターミナル」の副名称を付与している。",
+    "当駅にはJR東日本の成田線（空港支線）と、京成電鉄の本線ならびに成田空港線（成田スカイアクセス線）が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "第三種鉄道事業者",
+    "reading": null,
+    "term_en": "Third-category railway operator",
+    "ja": "線路・設備を保有している鉄道事業者で、当駅では成田空港高速鉄道がこれにあたる。",
+    "en": "A railway operator that owns the tracks and facilities. At this station, Narita Airport High-Speed Railway fills this role.",
+    "quotes": [
+     "ただし、JR・京成とも線路を保有しない第二種鉄道事業者で、線路・設備を保有している第三種鉄道事業者は成田空港高速鉄道である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "JR東日本ステーションサービスが駅業務を受託する駅である。",
+    "en": "A station whose station duties are entrusted to JR East Station Service.",
+    "quotes": [
+     "JR東日本の駅はJR東日本ステーションサービスが駅業務を受託する成田空港駅管理の業務委託駅（2020年11月30日までびゅうトラベルサービスが受託）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "空港第2ビル駅",
+    111964253
+   ],
+   [
+    "古込",
+    108155815
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "古込",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E8%BE%BC",
+    "revision": 108155815,
+    "revision_time": "2026-01-26T03:32:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%A4%E8%BE%BC&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q47392918",
+    "chars": 233
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "副名称",
+     "text": "JR東日本と京成電鉄が駅に付与している「成田第2・第3ターミナル」という名称である。",
+     "quotes": [
+      "成田国際空港第2ターミナル内に位置し、両社とも「成田第2・第3ターミナル」の副名称を付与している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

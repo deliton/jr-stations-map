@@ -2,7 +2,7 @@
  "station_id": "Q5507606",
  "name_ja": "吹越駅",
  "town": "Q1205910",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -107,5 +107,104 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "吹越駅",
+  "kana": "ふっこしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "半農半漁の生活と菜の花栽培の始まり",
+   "en": "Half-Farming, Half-Fishing Life and the Start of Rape Flower Growing",
+   "quotes": [
+    "農業は女性中心の半農半漁の生活であったため、昭和に入っても自家用作物を確保するのが精一杯で農業の技術進歩がみられなかった。",
+    "このときにナタネを導入したのが今の菜の花栽培の始まりである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "吹越駅は青森県上北郡横浜町にある、東日本旅客鉄道（JR東日本）大湊線の駅である。駅東側には、大湊線に沿って通る道路の愛称である菜の花ロードがある。",
+   "en": "Fukkoshi Station is a station on the Ōminato Line operated by JR East, located in Yokohama, Aomori Prefecture. On the east side of the station is a road that runs along the Ōminato Line, nicknamed the rape blossom road.",
+   "quotes": [
+    "吹越駅（ふっこしえき）は、青森県上北郡横浜町字吹越にある、東日本旅客鉄道（JR東日本）大湊線の駅。",
+    "菜の花ロード - 駅東側、大湊線に沿って通る道路の愛称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吹越駅",
+    110529203
+   ],
+   [
+    "横浜町",
+    112191606
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横浜町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E7%94%BA",
+    "revision": 112191606,
+    "revision_time": "2026-12-17T20:06:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E6%B5%9C%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 伝説"
+    ],
+    "qid": "Q1205910",
+    "chars": 2224
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "横浜町は江戸時代より天然桧や海産物の上方貿易により繁栄を迎えた町である。昭和初期には農業経済更生指定村として農業の効率改善が進められ、菜の花栽培が始まった。",
+     "quotes": [
+      "江戸時代より天然桧、また煎りナマコを中心とした海産物の上方貿易により繁栄を迎える。",
+      "昭和の大凶作の後の1932年（昭和7年）に農業経済更生指定村に指定され、村長自ら指揮を執り農業の効率改善に努めた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "寸模",
+     "text": "地元で大阪木綿を指す語である。",
+     "quotes": [
+      "地元のものはこの規定サイズのヒノキ板を「寸法」と呼び、大阪木綿を「寸模（すんぽ）」と呼んでいる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "寸法",
+     "text": "地元で規定サイズのヒノキ板を指す語である。",
+     "quotes": [
+      "地元のものはこの規定サイズのヒノキ板を「寸法」と呼び、大阪木綿を「寸模（すんぽ）」と呼んでいる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

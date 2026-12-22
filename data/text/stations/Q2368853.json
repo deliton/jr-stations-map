@@ -2,7 +2,7 @@
  "station_id": "Q2368853",
  "name_ja": "下条駅",
  "town": "Q858369",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下条駅",
+  "kana": "げじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "十日町線の開業に際し新設された下条駅",
+   "en": "Gejō Station, newly built when a line opened",
+   "quotes": [
+    "1927年（昭和2年）11月25日：十日町線・越後岩沢 - 十日町間開業の際に新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "下条駅は新潟県十日町市にある、東日本旅客鉄道（JR東日本）飯山線の駅である。現在の駅舎は1997年1月に完成している。",
+   "en": "Gejō Station is a station on the Iiyama Line operated by JR East in Tōkamachi, Niigata Prefecture. The current station building was completed in January 1997.",
+   "quotes": [
+    "下条駅（げじょうえき）は、新潟県十日町市下条四丁目にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "1997年（平成9年）1月：現在の駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1997,
+   "quote": "1997年（平成9年）1月：現在の駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下条駅",
+    104764691
+   ],
+   [
+    "十日町市",
+    112197620
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "十日町市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%97%A5%E7%94%BA%E5%B8%82",
+    "revision": 112197620,
+    "revision_time": "2026-12-18T07:51:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%81%E6%97%A5%E7%94%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 縄文時代",
+     "歴史 / 弥生時代",
+     "歴史 / 飛鳥時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治期",
+     "歴史 / 大正期",
+     "歴史 / 昭和・戦前戦中期",
+     "歴史 / 昭和・戦後期",
+     "歴史 / 平成期"
+    ],
+    "qid": "Q858369",
+    "chars": 2722
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "十日町市では縄文時代中期に大規模な集落を営むようになり、この頃火焔型土器が作られる。",
+     "quotes": [
+      "紀元前3000年頃（縄文時代中期）- 大規模な集落を営むようになる。この頃、火焔型土器が作られる。（笹山遺跡、池ノ端遺跡、麻畑原A遺跡など）"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

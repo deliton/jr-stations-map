@@ -2,7 +2,7 @@
  "station_id": "Q5357138",
  "name_ja": "今井駅",
  "town": "Q128849",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -64,7 +64,7 @@
  ],
  "about": {
   "ja": "今井駅は、長野県長野市にある東日本旅客鉄道（JR東日本）信越本線の駅である。",
-  "en": "Imai Station is a station on the Shin'etsu Main Line operated by JR East in Nagano, Nagano Prefecture.",
+  "en": "Imai Station is a station on the Shin'etsu Main Line of JR East in Nagano, Nagano Prefecture.",
   "quotes": [
    "今井駅（いまいえき）は、長野県長野市川中島町今井にある、東日本旅客鉄道（JR東日本）信越本線の駅である。"
   ]
@@ -111,7 +111,7 @@
    "reading": null,
    "term_en": "",
    "ja": "今井ニュータウンは、駅東側にある旧長野オリンピック選手村である。",
-   "en": null,
+   "en": "Imai New Town is the former Nagano Olympic athletes' village on the east side of the station.",
    "quotes": [
     "駅東側に今井ニュータウンがある一方、駅西側は果樹園が広がっている。",
     "今井ニュータウン（今井団地） - 旧長野オリンピック選手村であり、現在は市営住宅や、長野県職員宿舎などとなっている。"
@@ -131,5 +131,88 @@
    "item": "The former Nagano Olympic Village on the east side of the station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "今井駅",
+  "kana": "いまいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "善光寺の門前町として発展した長野市",
+   "en": "Nagano, developed as the temple-approach town of a famous temple",
+   "quotes": [
+    "長野市は善光寺の門前町として発展してきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "今井駅がある長野市は、善光寺の門前町として発展してきた。",
+   "en": "Nagano, where Imai Station is located, has developed as the temple-approach town of a famous temple.",
+   "quotes": [
+    "長野市は善光寺の門前町として発展してきた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "今井駅は長野県長野市にある、JR東日本信越本線の駅である。駅東側に今井ニュータウンがあり、駅西側は果樹園が広がっている。",
+   "en": "Imai Station is a station on the Shin'etsu Main Line of JR East in Nagano Prefecture. Imai New Town is on the east side of the station, and orchards spread on the west side.",
+   "quotes": [
+    "今井駅（いまいえき）は、長野県長野市川中島町今井にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "駅東側に今井ニュータウンがある一方、駅西側は果樹園が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "今井駅",
+    108894502
+   ],
+   [
+    "長野市",
+    112198369
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E9%87%8E%E5%B8%82",
+    "revision": 112198369,
+    "revision_time": "2026-12-18T08:45:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代 - シナノから信濃国へ",
+     "歴史 / 中世 - 門前町の発展と相次ぐ戦乱",
+     "歴史 / 近世 - 繁栄と災害",
+     "歴史 / 近代 - 長野市の誕生",
+     "歴史 / 現代",
+     "歴史 / 沿革",
+     "歴史 / 「長野」という地名の由来"
+    ],
+    "qid": "Q128849",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Nagano City, Grown as a Temple Town of Zenkōji"
+   }
+  ]
+ },
+ "retranslated": 2
 }

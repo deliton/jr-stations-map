@@ -2,7 +2,7 @@
  "station_id": "Q6379603",
  "name_ja": "川前駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,58 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川前駅",
+  "kana": "かわまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "川前駅の周りは、駅を中心に小さな集落が形成されている場所である。かつては夏井川を挟んだ対岸に、いわき市役所川前支所が設置されていた。",
+   "en": "Around Kawamae Station is a place where a small settlement has formed centered on the station. In the past, Iwaki city hall's Kawamae branch office was located on the opposite bank of a river.",
+   "quotes": [
+    "駅を中心に小さな集落が形成されている。",
+    "かつて夏井川を挟んだ対岸にいわき市役所川前支所が設置されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "川前駅は、福島県いわき市川前町にある東日本旅客鉄道（JR東日本）磐越東線の駅である。駅前すぐのところを夏井川が流れている。",
+   "en": "Kawamae Station is a station on the Ban'etsu East Line of JR East, located in Iwaki, Fukushima Prefecture. A river flows right in front of the station.",
+   "quotes": [
+    "川前駅（かわまええき）は、福島県いわき市川前町川前字中ノ萱（なかのかや）にある、東日本旅客鉄道（JR東日本）磐越東線の駅である。",
+    "駅前すぐのところを、夏井川が流れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川前駅",
+    108095693
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小さな集落に立つ駅",
+     "quotes": [
+      "駅を中心に小さな集落が形成されている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

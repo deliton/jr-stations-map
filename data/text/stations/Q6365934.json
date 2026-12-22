@@ -2,7 +2,7 @@
  "station_id": "Q6365934",
  "name_ja": "神前駅",
  "town": "Q857202",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "神前駅",
+  "kana": "かんざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄高徳本線の駅として開業",
+   "en": "Opened as a JNR line station",
+   "quotes": [
+    "1952年（昭和27年）1月27日：日本国有鉄道高徳本線の駅として開業。駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "神前駅は1952年に日本国有鉄道高徳本線の駅として開業した。1963年には有人駅となり、1972年に再び駅員無配置駅となった。",
+   "en": "Kanzaki Station opened in 1952 as a station on a JNR main line. In 1963 it became a staffed station, and in 1972 it became unstaffed again.",
+   "quotes": [
+    "1952年（昭和27年）1月27日：日本国有鉄道高徳本線の駅として開業。駅員無配置駅。",
+    "1963年（昭和38年）5月29日：有人駅となる。",
+    "1972年（昭和47年）10月1日：再び駅員無配置駅となる（簡易委託化）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "神前駅は香川県さぬき市にあるJR四国高徳線の駅である。神前駅西側にさぬき市コミュニティバスの停留所があり、志度・鴨部・寒川循環線が経由する。",
+   "en": "Kanzaki Station is a station on the Kōtoku Line of JR Shikoku in Sanuki, Kagawa Prefecture. On the west side of Kanzaki Station is a stop for the Sanuki community bus, whose loop route passes through Shido, Samukawa and others.",
+   "quotes": [
+    "神前駅（かんざきえき）は、香川県さぬき市寒川町神前にある四国旅客鉄道（JR四国）高徳線の駅である。",
+    "さぬき市コミュニティバス「JR神前駅西側」停留所があり、志度・鴨部・寒川循環線が経由する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神前駅 (香川県)",
+    111663121
+   ],
+   [
+    "さぬき市",
+    112225713
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さぬき市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82",
+    "revision": 112225713,
+    "revision_time": "2026-12-20T10:37:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q857202",
+    "chars": 182
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "市",
+     "en": "shi"
+    }
+   }
+  ]
+ }
 }

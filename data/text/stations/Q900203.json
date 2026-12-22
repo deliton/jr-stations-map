@@ -2,7 +2,7 @@
  "station_id": "Q900203",
  "name_ja": "黒川駅",
  "town": "Q1350204",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -143,5 +143,79 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "黒川駅",
+  "kana": "くろかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "黒川駅は1961年10月1日に日本国有鉄道の駅として開業した。開業時は気動車の旅客のみを取り扱う駅員無配置駅である。",
+   "en": "Kurokawa Station opened on 1 October 1961 as a JNR station. At opening, it was an unstaffed station handling passengers on diesel railcars only.",
+   "quotes": [
+    "1961年（昭和36年）10月1日：日本国有鉄道の駅として開業。気動車の旅客のみを取り扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "黒川駅はまんのう町新目にあり、JR四国土讃線の駅である。駅の周りは田畑が広がっている。",
+   "en": "Kurokawa Station is in Mannō and is a station on the JR Shikoku Dosan Line. Rice paddies and fields spread around the station.",
+   "quotes": [
+    "香川県仲多度郡まんのう町新目にある四国旅客鉄道（JR四国）土讃線の駅である。",
+    "田畑が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "黒川駅 (香川県)",
+    110665859
+   ],
+   [
+    "まんのう町",
+    112225795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "まんのう町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BE%E3%82%93%E3%81%AE%E3%81%86%E7%94%BA",
+    "revision": 112225795,
+    "revision_time": "2026-12-20T10:43:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BE%E3%82%93%E3%81%AE%E3%81%86%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1350204",
+    "chars": 213
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの歴史と地名の由来",
+     "quotes": [
+      "黒川の名前は三豊市の地名を取っている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5638286",
  "name_ja": "南風崎駅",
  "town": "Q328000",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南風崎駅",
+  "kana": "はえのさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "南風崎駅の周辺は、針尾島西岸に浦頭港があり接続駅になっていた場所である。太平洋戦争後の1945年から1950年にかけて、中国・東南アジア方面からの復員者・引揚者がこの駅から専用列車に乗り込んでいた。",
+   "en": "The area around Haenosaki Station, on the west coast of an island, had a port that served as a connecting station. From 1945 to 1950, after the Pacific War, returnees and repatriates from China and Southeast Asia boarded special trains at this station.",
+   "quotes": [
+    "針尾島西岸に浦頭港と言う港があり、接続駅になっていた。",
+    "太平洋戦争後、1945年（昭和20年）10月 - 1950年（昭和25年）4月まで、中国・東南アジア方面各地からの復員者・引揚者がこの駅より専用列車に乗込んでいた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "南風崎駅は佐世保市南風崎町にあり、大村線が乗り入れる九州旅客鉄道（JR九州）の駅である。駅の北側を国道205号が大村線に並行して通っている。",
+   "en": "Haenosaki Station is in Haenosaki Town, Sasebo, and is a JR Kyushu station where the Ōmura Line runs through. On the north side of the station, National Route 205 runs parallel to the Ōmura Line.",
+   "quotes": [
+    "南風崎駅（はえのさきえき）は、長崎県佐世保市南風崎町にある、九州旅客鉄道（JR九州）大村線の駅である。",
+    "駅の北側を大村線に並行する形で国道205号が通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南風崎駅",
+    110340462
+   ],
+   [
+    "佐世保市",
+    112227838
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐世保市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82",
+    "revision": 112227838,
+    "revision_time": "2026-12-20T13:44:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%B8%96%E4%BF%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷 / 明治",
+     "歴史 / 行政区域の変遷 / 大正",
+     "歴史 / 行政区域の変遷 / 昭和",
+     "歴史 / 行政区域の変遷 / 平成"
+    ],
+    "qid": "Q328000",
+    "chars": 1727
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "復員・引揚者を送り出した駅",
+     "quotes": [
+      "1945年（昭和20年）10月 - 1950年（昭和25年）4月まで、中国・東南アジア方面各地からの復員者・引揚者がこの駅より専用列車に乗込んでいた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "引揚援護局",
+     "text": "引揚援護局は、復員・引揚者の援護を行う施設である。",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1131039",
  "name_ja": "玉造駅",
  "town": "Q490592",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -381,5 +381,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "玉造駅",
+  "kana": "たまつくりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大阪鉄道の終着駅として始まった駅の歴史",
+   "en": "The history of a station that began as the terminus of an Ōsaka railway",
+   "quotes": [
+    "5月28日：大阪鉄道が天王寺駅 - 当駅間を開業した際に、その終着として設置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "玉造駅は、JR西日本の大阪環状線とOsaka Metroの長堀鶴見緑地線が乗り入れる接続駅である。駅舎は2019年にリニューアルが完了している。",
+   "en": "Tamatsukuri Station is a connecting station where the JR West Osaka Loop Line and an Osaka Metro subway line run through. The station building's renovation was completed in 2019.",
+   "quotes": [
+    "JR西日本の大阪環状線と、Osaka Metroの長堀鶴見緑地線が乗り入れ、接続駅となっている。",
+    "2019年（令和元年）",
+    "8月31日：駅舎リニューアル完了。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玉造駅",
+    111369780
+   ],
+   [
+    "天王寺区",
+    112229649
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "天王寺区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%8C%BA",
+    "revision": 112229649,
+    "revision_time": "2026-12-20T16:45:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A9%E7%8E%8B%E5%AF%BA%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q490592",
+    "chars": 907
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある天王寺区は、交通の要衝として門前町が形成された地域である。",
+     "quotes": [
+      "以降も四天王寺は京・堺・平野・奈良方面を結ぶ熊野街道や奈良街道が交わる交通の要衝だったこともあり、門前町が形成されていった。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2019,
+     "quote": "8月31日：駅舎リニューアル完了。"
+    }
+   }
+  ]
+ }
 }

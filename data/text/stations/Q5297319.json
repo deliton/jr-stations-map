@@ -2,7 +2,7 @@
  "station_id": "Q5297319",
  "name_ja": "湯之元駅",
  "town": "Q15716",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,5 +228,108 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "湯之元駅",
+  "kana": "ゆのもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開設と駅舎改築の歩み",
+   "en": "History of the Railway and Station Building Renovation",
+   "quotes": [
+    "1913年（大正2年）12月15日：鉄道院の駅として開設。",
+    "1976年（昭和51年）4月3日：吹上浜をイメージした駅舎に改築し、跨線橋を新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "湯之元駅は鹿児島県日置市東市来町湯田にあり、九州旅客鉄道鹿児島本線の駅である。1976年に吹上浜をイメージした駅舎に改築された。",
+   "en": "Yunomoto Station is in Higashi-Ichiki Town, Hioki, Kagoshima Prefecture. It is a station on the Kagoshima Main Line, operated by JR Kyushu. In 1976 the station was rebuilt with a station building inspired by Fukiage Beach.",
+   "quotes": [
+    "湯之元駅（ゆのもとえき）は、鹿児島県日置市東市来町湯田にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "1976年（昭和51年）4月3日：吹上浜をイメージした駅舎に改築し、跨線橋を新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Conversion to unmanned station",
+    "ja": "2004年4月1日に合理化により無人駅化されたことを指す。",
+    "en": "Refers to the station being made unmanned on April 1, 2004, as part of cost-cutting rationalization.",
+    "quotes": [
+     "4月1日：合理化により無人駅化。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託駅化",
+    "reading": null,
+    "term_en": "Conversion to simplified outsourced station",
+    "ja": "2004年8月11日に簡易委託駅化されたことを指す。",
+    "en": "Refers to the station being converted to a simplified outsourced station on August 11, 2004.",
+    "quotes": [
+     "8月11日：簡易委託駅化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1976,
+   "quote": "1976年（昭和51年）4月3日：吹上浜をイメージした駅舎に改築し、跨線橋を新設。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯之元駅",
+    111729417
+   ],
+   [
+    "日置市",
+    112228545
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日置市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%BD%AE%E5%B8%82",
+    "revision": 112228545,
+    "revision_time": "2026-12-20T14:41:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E7%BD%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q15716",
+    "chars": 999
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "湯之元駅の周りは、1913年に鉄道院の駅として開設された地である。1889年に東市来村が発足し、1937年に東市来町となった。",
+     "quotes": [
+      "1913年（大正2年）12月15日：鉄道院の駅として開設。",
+      "1937年4月1日 東市来村が町制施行、東市来町となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

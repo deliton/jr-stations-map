@@ -2,7 +2,7 @@
  "station_id": "Q7080305",
  "name_ja": "小串郷駅",
  "town": "Q784698",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,7 +95,7 @@
  ],
  "about": {
   "ja": "小串郷駅は、長崎県川棚町にある九州旅客鉄道（JR九州）大村線の駅である。大日本帝国海軍が小串港に魚雷艇訓練所を開発したことにより、訓練生の利便を図るために駅を設置した。",
-  "en": "Ogushigō Station is a station on the Ōmura Line of JR Kyushu in Kawatana, Nagasaki Prefecture. After the Imperial Japanese Navy developed a torpedo boat training school at Kogushi Port, the station was set up to serve the trainees.",
+  "en": "Ogushigō Station is a station on the Ōmura Line operated by JR Kyushu in Kawatana, Nagasaki Prefecture. When the Imperial Japanese Navy developed a torpedo boat training school at a nearby port, the station was set up for the convenience of trainees.",
   "quotes": [
    "小串郷駅（おぐしごうえき）は、長崎県東彼杵郡川棚町小串郷にある、九州旅客鉄道（JR九州）大村線の駅である。",
    "大日本帝国海軍が小串港に魚雷艇訓練所を開発したことにより、訓練生の利便を図るために駅を設置した。"
@@ -166,6 +166,94 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is in the northern part of Kawatana, which has a history as a farming and fishing village. During the Pacific War, the torpedo boat training school at the port was converted into a training facility for the suicide boat Shinyō."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "小串郷駅",
+  "kana": "おぐしごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "海軍の魚雷艇訓練所と駅",
+   "en": "Navy Torpedo Boat Training Base and Station",
+   "quotes": [
+    "大日本帝国海軍が小串港に魚雷艇訓練所を開発したことにより、訓練生の利便を図るために駅を設置した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、一農漁村として歴史を歩んできた川棚町の北部にあたる。太平洋戦争中は、小串港の魚雷艇訓練所が特攻ボート「震洋」の訓練施設に転換された。",
+   "en": "The station area lies in the northern part of Kawatana Town, which has developed as one farming and fishing village. During the Pacific War, the torpedo boat training base at Kogushi Port was converted into a training facility for suicide boats.",
+   "quotes": [
+    "一農漁村としての歴史を歩んでいるが、太平洋戦争中は川棚海軍工廠が建設され、一時的に人口が急増した。",
+    "川棚町の北部にあたる。",
+    "設立当初は純然たる魚雷艇乗組員の養成施設だったが、後に特攻ボート「震洋」の訓練施設に転換されており、震洋隊員の多くが小串郷駅を利用した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小串郷駅は、長崎県東彼杵郡川棚町小串郷にあるJR九州大村線の駅である。駅の東側を大村線に並行する形で国道205号が通っている。",
+   "en": "Ogushigō Station is located in Ogushigō, Kawatana, Nagasaki Prefecture. It is a station on the Ōmura Line operated by JR Kyushu. On the east side of the station, National Route 205 runs parallel to the Ōmura Line.",
+   "quotes": [
+    "小串郷駅（おぐしごうえき）は、長崎県東彼杵郡川棚町小串郷にある、九州旅客鉄道（JR九州）大村線の駅である。",
+    "駅の東側を大村線に並行する形で国道205号が通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1985,
+   "quote": "1985年（昭和60年）4月1日：川棚町の負担で現駅舎に改築される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小串郷駅",
+    110341904
+   ],
+   [
+    "川棚町",
+    112227902
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川棚町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E6%A3%9A%E7%94%BA",
+    "revision": 112227902,
+    "revision_time": "2026-12-20T13:50:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E6%A3%9A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 中世",
+     "歴史 / 近現代 / 昭和",
+     "歴史 / 近現代 / 平成",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q784698",
+    "chars": 1681
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

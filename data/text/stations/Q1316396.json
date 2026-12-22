@@ -2,7 +2,7 @@
  "station_id": "Q1316396",
  "name_ja": "秋田駅",
  "town": "Q17139",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1040,5 +1040,123 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "秋田駅",
+  "kana": "あきたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西口は秋田市の旧市街であり、古くからの商業地・官庁街である。東口は1988年（昭和63年）の秋田駅東西連絡歩道橋「Weロード」開通をきっかけに宅地化・商業地化が進行したものであり、それ以前は一部に新興住宅街が形成された農業地帯であった。",
+   "en": "The west exit is the old downtown of Akita, a long-established commercial district and government office area. The east exit became residential and commercial after the east-west footbridge at Akita Station opened in 1988; before that, part of it was a farming area with some newly built housing.",
+   "quotes": [
+    "西口は秋田市の旧市街であり、古くからの商業地・官庁街である。東口は1988年（昭和63年）の秋田駅東西連絡歩道橋「Weロード」開通をきっかけに宅地化・商業地化が進行したものであり、それ以前は一部に新興住宅街が形成された農業地帯であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "ぽぽろーど",
+    "reading": null,
+    "term_en": "",
+    "ja": "秋田駅の東西を結ぶ自由通路である。",
+    "en": "A free passage connecting the east and west sides of Akita Station.",
+    "quotes": [
+     "2000年（平成12年）7月29日：秋田駅東西連絡自由通路「ぽぽろーど」が開通。",
+     "ぽぽろーどは、橋上駅舎が完成後の1999年（平成11年）8月に事業費39億円（国11億、県15億、市13億）を投じて着工され、翌年7月29日に供用を開始した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "トピコ",
+    "reading": null,
+    "term_en": "",
+    "ja": "秋田駅の駅ビルである。",
+    "en": "The station building of Akita Station.",
+    "quotes": [
+     "11月には、秋田市が事業主体の橋上駅舎と秋田駅東西連絡自由通路「ぽぽろーど」およびJR東日本と秋田ステーションデパートが事業主体の駅ビル「トピコ」が整備着手に入った。",
+     "トピコは、事業費20億円を投じ、ぽぽろーどと同時にオープンした。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "秋田駅",
+    111818503
+   ],
+   [
+    "秋田市",
+    112196802
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "秋田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E7%94%B0%E5%B8%82",
+    "revision": 112196802,
+    "revision_time": "2026-12-18T06:48:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A7%8B%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近代 / 大正時代",
+     "歴史 / 近現代 / 昭和時代（戦前）",
+     "歴史 / 近現代 / 昭和時代（戦後）",
+     "歴史 / 現代 / 平成時代"
+    ],
+    "qid": "Q17139",
+    "chars": 6217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "秋田駅の開業から現在の駅舎まで",
+     "quotes": [
+      "秋田駅は、1902年（明治35年）10月21日に、官設鉄道・奥羽北線の五城目 - 秋田間の開通によって設置された。",
+      "橋上駅舎は事業費30億円（JRは8.5億円を負担）を投じ、「光と風の駅」をメインコンセプトとして、さらに緩やかにうねる大屋根などをデザイン要素として織り込み、秋田新幹線開業に先立つ1997年（平成9年）3月16日にオープンした（4代目）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "秋田駅は秋田県秋田市にあるJR東日本の駅である。秋田県内最大のターミナル駅で、全ての旅客列車が停車する。",
+     "quotes": [
+      "秋田駅は、秋田県秋田市中通7丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+      "秋田県内最大のターミナル駅。全ての旅客列車が停車し、多くの列車が当駅を始発・終着駅とする。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1997,
+     "quote": "橋上駅舎は事業費30億円（JRは8.5億円を負担）を投じ、「光と風の駅」をメインコンセプトとして、さらに緩やかにうねる大屋根などをデザイン要素として織り込み、秋田新幹線開業に先立つ1997年（平成9年）3月16日にオープンした（4代目）。"
+    }
+   }
+  ]
+ }
 }

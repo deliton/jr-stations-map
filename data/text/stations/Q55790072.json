@@ -2,7 +2,7 @@
  "station_id": "Q55790072",
  "name_ja": "南吹田駅",
  "town": "Q653510",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,5 +90,99 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南吹田駅",
+  "kana": "みなみすいたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南吹田駅",
+    110523310
+   ],
+   [
+    "吹田市",
+    112203728
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吹田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%B9%E7%94%B0%E5%B8%82",
+    "revision": 112203728,
+    "revision_time": "2026-12-18T16:36:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%B9%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 有史以前",
+     "歴史 / 近世以前",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q653510",
+    "chars": 4199
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吹田操車場と神崎川の交通要衝",
+     "quotes": [
+      "延暦4年（785年）：和気清麻呂により、神崎川と淀川を直結させる工事が行われ、西国から船で大阪湾、神崎川をとおり京都へ向かう河港として発達した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは神崎川が淀川と直結された後、西国と京都を結ぶ交通の要衝として発達した地域である。1923年には吹田操車場が操業を開始し、「ビールと操車場の町」と呼ばれた。",
+     "quotes": [
+      "延暦4年（785年）：和気清麻呂により、神崎川と淀川を直結させる工事が行われ、西国から船で大阪湾、神崎川をとおり京都へ向かう河港として発達した。",
+      "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "駅は大阪府吹田市南吹田二丁目にあるJR西日本おおさか東線の駅である。駅舎は高架駅で、線路は東西方向に位置する。",
+     "quotes": [
+      "大阪府吹田市南吹田二丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。",
+      "駅が立地する部分は、おおさか東線の路線が、⋂の字のように方向を転換する部分であるため、高架駅の線路は東西方向に位置している。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "おおさか東線",
+     "text": "おおさか東線は、城東貨物線を転用した線路の大半を使う西日本旅客鉄道の路線である。",
+     "quotes": [
+      "おおさか東線の線路は大半が城東貨物線を転用したものであるが、当駅前後の軌道は新大阪駅へ接続するため新設されたものである。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

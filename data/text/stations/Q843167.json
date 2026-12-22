@@ -2,7 +2,7 @@
  "station_id": "Q843167",
  "name_ja": "松本駅",
  "town": "Q213324",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -571,5 +571,117 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松本駅",
+  "kana": "まつもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "篠ノ井線の終着駅として開業",
+   "en": "Opened as the terminus of the Shinonoi Line",
+   "quotes": [
+    "6月15日：官設鉄道（のちの日本国有鉄道）篠ノ井線が西条駅から延伸した際の終着駅として開業。旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "松本駅は松本市の中心駅であり、1902年に篠ノ井線の終着駅として開業した。",
+   "en": "Matsumoto Station is the central station of Matsumoto, and it opened in 1902 as the terminus of the Shinonoi Line.",
+   "quotes": [
+    "松本市の中心駅で、駅周辺には繁華街が広がり多くの企業、また、信州大学をはじめとする各種学校の最寄駅でもある。",
+    "6月15日：官設鉄道（のちの日本国有鉄道）篠ノ井線が西条駅から延伸した際の終着駅として開業。旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松本駅は長野県松本市にある、JR東日本・アルピコ交通の駅である。大半の特急「あずさ」の始発・終着であり、一部の臨時列車・貨物列車を除き全ての列車が停車する。",
+   "en": "Matsumoto Station is a station in Matsumoto, Nagano Prefecture, operated by JR East and a regional transport company. Most limited express Azusa services start and end here, and all trains stop here except some temporary trains and freight trains.",
+   "quotes": [
+    "松本駅（まつもとえき）は、長野県松本市深志一丁目にある、東日本旅客鉄道（JR東日本）・アルピコ交通の駅である。",
+    "当駅は篠ノ井線の途中駅ではあるが、大半の特急「あずさ」の始発・終着であるほか、多くの普通列車の運行が当駅で分断されており、篠ノ井線は当駅を境に運行形態が大きく変わる。一部の臨時列車・貨物列車を除き全ての列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信州ダービー",
+    "reading": null,
+    "term_en": "Nagano derby",
+    "ja": "信州ダービーは、松本山雅FCとAC長野パルセイロの対戦に用いられる呼称である。",
+    "en": "The Nagano derby is the name used for matches between two local football clubs, one from Matsumoto and one from Nagano.",
+    "quotes": [
+     "松本市を本拠地とする松本山雅FCと長野市を本拠地とするAC長野パルセイロの対戦は信州ダービーとして大きな盛り上がりを見せる。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "浅間線",
+    "reading": null,
+    "term_en": "",
+    "ja": "浅間線は1924年に開業し、1964年に廃止された松本電気鉄道の路線である。",
+    "en": "This line opened in 1924 and closed in 1964. It was a line run by a Matsumoto electric railway company.",
+    "quotes": [
+     "1924年（大正13年）4月19日：浅間線開業。",
+     "1964年（昭和39年）4月1日：松本電気鉄道浅間線が廃止。のちに駅前広場を改良。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）9月1日：駅舎の改築が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松本駅",
+    112184659
+   ],
+   [
+    "松本市",
+    112198377
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松本市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%B8%82",
+    "revision": 112198377,
+    "revision_time": "2026-12-18T08:45:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 松本市と長野市の対立関係"
+    ],
+    "qid": "Q213324",
+    "chars": 364
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "上高地線",
+     "text": "上高地線は、1921年に開業した島々線の現在の名称である。",
+     "quotes": [
+      "1921年（大正10年）10月2日：筑摩鉄道（後の松本電気鉄道、現・アルピコ交通）島々線（現・上高地線）が開業し、当駅で接続。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

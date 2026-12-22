@@ -2,7 +2,7 @@
  "station_id": "Q7034489",
  "name_ja": "新津駅",
  "town": "Q711733",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -404,7 +404,7 @@
   {
    "year": 1947,
    "ja": "昭和天皇の戦後巡幸で、新津駅を発つお召し列車が運行される",
-   "en": "Emperor Shōwa's postwar tour: an imperial train departs from Niitsu Station",
+   "en": "The Emperor's postwar tour: an imperial train departing from Niitsu Station operates",
    "quote": "1947年（昭和22年）10月9日：新潟県に昭和天皇の戦後巡幸。新津駅発、村上駅着のお召し列車が運行。",
    "source": "S1"
   },
@@ -482,5 +482,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新津駅",
+  "kana": "にいつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の街として栄えた新津の歴史",
+   "en": "The history of Niitsu, a town that prospers as a railway town",
+   "quotes": [
+    "かつては駅機能のほか、機関区、工場、そして東西南北の4つに分かれた操車場を有し、新潟県下越地方の鉄道の要衝として機能する「鉄道の街」であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新津駅の周りは、かつて駅機能のほか機関区、工場、操車場を有する、新潟県下越地方の鉄道の要衝である。新潟県下越地方の鉄道の要衝として機能する「鉄道の街」であった。",
+   "en": "Around Niitsu Station, which once had station functions plus a locomotive depot, factories and a marshalling yard, is a key railway hub for the surrounding region of Niigata Prefecture. It functioned as a railway hub for the region of Niigata Prefecture, a railway town.",
+   "quotes": [
+    "かつては駅機能のほか、機関区、工場、そして東西南北の4つに分かれた操車場を有し、新潟県下越地方の鉄道の要衝として機能する「鉄道の街」であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新津駅は新潟市秋葉区にあり、JR東日本とJR貨物の駅である。西口は新興住宅地となっており、区役所や公共施設などが集中する。",
+   "en": "Niitsu Station is in Akiha Ward, Niigata, and is a station of JR East and JR Freight. The west exit is a new residential area, where the ward office and public facilities are concentrated.",
+   "quotes": [
+    "新津駅（にいつえき）は、新潟県新潟市秋葉区新津本町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "西口は新興住宅地となっており、南北方向に走る国道403号新津バイパス沿いやその東側には郊外型商業施設のほか、区役所や公共施設などが集中する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2003,
+   "quote": "2003年（平成15年）12月6日：東西自由通路の東口側および橋上駅舎（3代目の現：駅舎）が竣工し、営業を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新津駅",
+    112173191
+   ],
+   [
+    "秋葉区",
+    112229527
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "秋葉区",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%8C%BA",
+    "revision": 112229527,
+    "revision_time": "2026-12-20T16:29:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A7%8B%E8%91%89%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q711733",
+    "chars": 155
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "操車場",
+     "text": "操車場は、列車の編成や車両の入れ替えを行う施設である。",
+     "quotes": [
+      "かつては駅機能のほか、機関区、工場、そして東西南北の4つに分かれた操車場を有し、新潟県下越地方の鉄道の要衝として機能する「鉄道の街」であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Niitsu's History as a Railway Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

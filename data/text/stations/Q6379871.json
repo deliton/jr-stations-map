@@ -2,7 +2,7 @@
  "station_id": "Q6379871",
  "name_ja": "川島駅",
  "town": "Q694322",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川島駅",
+  "kana": "かわしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "明治期には、当駅から大子方面へ至る常野鉄道の計画があった。資金不足により工事は中止となり、免許は失効した。",
+   "en": "In the Meiji period, a planned railway ran from this station toward Daigo. Construction was halted due to a lack of funds, and the license lapsed.",
+   "quotes": [
+    "明治期には、当駅から真岡・益子・烏山・馬頭を経由し大子（常陸大子）へ至る常野鉄道の計画があり、1896年（明治29年）1月28日に仮免許が下りて着工されたが、資金不足により1902年（明治35年）5月に工事中止を決定し翌年には免許が失効した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "川島駅は茨城県筑西市にあるJR東日本・JR貨物水戸線の駅である。2015年1月17日に供用を開始した新駅舎が使われている。",
+   "en": "Kawashima Station is a JR East and JR Freight station on the Mito Line in Chikusei, Ibaraki Prefecture. The new station building, which opened for use on January 17, 2015, is in use.",
+   "quotes": [
+    "川島駅（かわしまえき）は、茨城県筑西市伊佐山にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）水戸線の駅である。",
+    "2015年（平成27年）1月17日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "常野鉄道",
+    "reading": null,
+    "term_en": "planned railway company",
+    "ja": "常野鉄道は、川島駅から真岡・益子・烏山・馬頭を経由し大子へ至る計画であった。",
+    "en": "The planned railway company's line would have run from Kawashima Station through Karasuyama and other towns to a town farther on.",
+    "quotes": [
+     "明治期には、当駅から真岡・益子・烏山・馬頭を経由し大子（常陸大子）へ至る常野鉄道の計画があり"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）1月17日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川島駅",
+    111938344
+   ],
+   [
+    "筑西市",
+    112044620
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "筑西市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E8%A5%BF%E5%B8%82",
+    "revision": 112044620,
+    "revision_time": "2026-12-06T08:27:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 年表 / 筑西市発足後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q694322",
+    "chars": 422
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "常野鉄道計画と駅の開業",
+     "quotes": [
+      "明治期には、当駅から真岡・益子・烏山・馬頭を経由し大子（常陸大子）へ至る常野鉄道の計画があり、1896年（明治29年）1月28日に仮免許が下りて着工されたが、資金不足により1902年（明治35年）5月に工事中止を決定し翌年には免許が失効した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

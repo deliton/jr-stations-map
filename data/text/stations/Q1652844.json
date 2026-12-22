@@ -2,7 +2,7 @@
  "station_id": "Q1652844",
  "name_ja": "新前橋駅",
  "town": "Q201613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -371,5 +371,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新前橋駅",
+  "kana": "しんまえばしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は東日本旅客鉄道（JR東日本）の駅である。駅舎は橋上駅舎で、周囲は主に住宅地となっている。",
+   "en": "The station is operated by JR East. The station building is an elevated station building, and the surrounding area is mainly residential.",
+   "quotes": [
+    "新前橋駅（しんまえばしえき）は、群馬県前橋市古市町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "1983年（昭和58年）",
+    "8月19日：橋上駅舎化。この時点では高崎寄りの階段は通行不可であった。",
+    "駅周囲は主に住宅地となっていて、特に東口側は専門学校が、西口側は工場も多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "両毛線",
+    "reading": null,
+    "term_en": "Ryōmō Line",
+    "ja": "両毛線は、新前橋駅が上越南線との分岐駅として設置された路線である。",
+    "en": "The Ryōmō Line is a line on which Shin-Maebashi Station was set up as a junction station for a branch to another line.",
+    "quotes": [
+     "このとき両毛線との分岐駅として設置が決定したのが当駅であり、1921年（大正10年）、上越南線（後の上越線）開通とともに両毛線の駅として開業した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新前橋駅",
+    111923125
+   ],
+   [
+    "前橋市",
+    112205211
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "前橋市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E6%A9%8B%E5%B8%82",
+    "revision": 112205211,
+    "revision_time": "2026-12-18T21:57:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%89%8D%E6%A9%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q201613",
+    "chars": 6059
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の開業と両毛線・上越線の分岐駅",
+     "quotes": [
+      "1921年（大正10年）、上越南線（後の上越線）開通とともに両毛線の駅として開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅付近は1884年に日本鉄道が高崎 - 前橋間を開業させた際、途中駅がなかった地域である。1921年に上越南線が渋川まで開業し、両毛線との分岐駅として当駅が設置された。",
+     "quotes": [
+      "1884年（明治17年）8月20日に日本鉄道が鉄道路線を開業（高崎 - 前橋）させたが、この間に途中駅は設置されていなかった。",
+      "1921年（大正10年）、上越南線（後の上越線）開通とともに両毛線の駅として開業した。"
+     ]
+    }
+   }
+  ]
+ }
 }

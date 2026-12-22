@@ -2,7 +2,7 @@
  "station_id": "Q899752",
  "name_ja": "赤碕駅",
  "town": "Q1204853",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -154,5 +154,57 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "赤碕駅",
+  "kana": "あかさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤碕駅",
+    110956758
+   ],
+   [
+    "琴浦町",
+    112204359
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "琴浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%90%B4%E6%B5%A6%E7%94%BA",
+    "revision": 112204359,
+    "revision_time": "2026-12-18T17:55:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%90%B4%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204853",
+    "chars": 241
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "官設鉄道の開設から現在までの赤碕駅の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

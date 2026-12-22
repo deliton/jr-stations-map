@@ -2,7 +2,7 @@
  "town_id": "Q1206102",
  "name_ja": "岡垣町",
  "name_en": "Okagaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "岡垣町",
    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%9E%A3%E7%94%BA",
-   "revision": 109411555,
-   "revision_time": "2026-05-06T09:28:07Z",
+   "revision": 112227655,
+   "revision_time": "2026-12-20T13:27:24Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A1%E5%9E%A3%E7%94%BA&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -55,46 +55,57 @@
  "timeline": [
   {
    "year": 1907,
-   "ja": "岡垣町は、遠賀郡の岡県村と矢矧村が合併して岡垣村として発足する。",
-   "en": "Okagaki Village is established as two villages merge to form it.",
+   "ja": "岡県村と矢矧村の合併により岡垣村が発足する。",
+   "en": "Two villages merge to form Okagaki Village.",
    "quote": "1907年10月1日 遠賀郡岡県村及び矢矧村が合併して、遠賀郡岡垣村が発足する。",
    "source": "S2"
   },
   {
    "year": 1962,
-   "ja": "岡垣町は、町制施行して岡垣町となる。",
-   "en": "Okagaki Village is granted town status and becomes Okagaki Town.",
+   "ja": "岡垣村が町制を施行し、岡垣町となる。",
+   "en": "Okagaki Village adopts town status and becomes Okagaki Town.",
    "quote": "1962年10月1日 町制施行して、岡垣町となる。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "1907年（明治40年）に岡県村と矢矧村が対等合併して岡垣村が発足する。両村は地理や風俗に共通点が多く、鉄道駅誘致のために協力したこともあった。",
-   "en": "In 1907, the two villages of Okakken and Yahagi merged on equal terms to form Okagaki Village. The two villages shared many similarities in geography and customs, and they had cooperated to attract a railway station.",
+   "ja": "1907年に岡県村と矢矧村が対等合併して岡垣村が発足したことである。両村は鉄道駅誘致のために協力したこともあった。",
+   "en": "In 1907, two villages merged on equal terms to form Okagaki Village. The two villages had also cooperated to attract a railway station.",
    "quotes": [
     "1907年（明治40年）に両者の対等合併によって岡垣村として発足した。",
     "両村は地理や風俗に共通点が多く、また鉄道駅誘致のために協力したこともあり（1910年に海老津駅として結実する）合併の機運が高まり、1907年（明治40年）に両者の対等合併によって岡垣村として発足した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "岡垣村の発足",
+   "title_en": null
   },
   {
-   "ja": "岡垣という村名は、古代に由来する地名「岡」と「垣崎」の「垣」を折衷したものである。新村名について意見がまとまらなかったため、遠賀郡長が決定したという逸話がある。",
-   "en": null,
+   "ja": "「岡垣」という村名は、古い地名「岡」と「垣崎」の「垣」を折衷したものである。",
+   "en": "The village name Okagaki blended the old place name Oka with the gaki character from another place name.",
    "quotes": [
-    "「岡垣」という村名は、両村の合併に際して新たに採用されたものである。",
-    "いずれも古代に由来する、この地域の古い地名「岡」（岡県村もこれに由来していた）と、「垣崎」（垣前郷）の「垣」を折衷したものである。",
-    "新村名について意見がまとまらなかったため、遠賀郡長が決定したという逸話がある。"
+    "いずれも古代に由来する、この地域の古い地名「岡」（岡県村もこれに由来していた）と、「垣崎」（垣前郷）の「垣」を折衷したものである。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
   {
-   "kind": "highlights",
-   "reason": "Japanese left in English",
-   "item": "The name Okagaki combined 岡, a place name dating back to ancient times, with 垣 from a local place name. There is an anecdote that the head of the district made the decision, as opinions on the new village name had not converged."
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Okagaki Village is established"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "村名の由来"
+  }
+ ],
+ "retranslated": 2
 }

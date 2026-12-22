@@ -2,7 +2,7 @@
  "station_id": "Q7090804",
  "name_ja": "小村神社前駅",
  "town": "Q1156151",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -87,5 +87,80 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小村神社前駅",
+  "kana": "おむらじんじゃまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "小村神社前駅がある日高村は、1954年に日下村・能津村および加茂村の一部が合併して発足した村である。2014年8月には日下川が氾濫し、大規模な浸水被害を受けた。",
+   "en": "Omura-Jinja-Mae Station is in Hidaka, a village formed in 1954 when parts of Kusaka, Kamo and other villages merged. In August 2014, a local river overflowed and caused extensive flood damage.",
+   "quotes": [
+    "1954年（昭和29年）10月15日 - 日下村・能津村および加茂村の一部（大字岩目地・九頭）が合併して発足。",
+    "2014年（平成26年）8月 - 平成26年台風第12号の集中豪雨により日下川が氾濫して大規模な浸水被害。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小村神社前駅は、高知県高岡郡日高村下分にある四国旅客鉄道（JR四国）土讃線の駅である。駅名標には愛称として「土佐二の宮」が付けられている。",
+   "en": "Omura-Jinja-Mae Station is in Hidaka, Kōchi Prefecture, and is a station on the Dosan Line operated by JR Shikoku. The station sign also shows a nickname.",
+   "quotes": [
+    "小村神社前駅（おむらじんじゃまええき）は、高知県高岡郡日高村下分にある四国旅客鉄道（JR四国）土讃線の駅である。",
+    "駅名標には愛称として、小村神社の別名である「土佐二の宮」が付けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小村神社前駅",
+    100403828
+   ],
+   [
+    "日高村",
+    112226057
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日高村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%AB%98%E6%9D%91",
+    "revision": 112226057,
+    "revision_time": "2026-12-20T11:05:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E9%AB%98%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 災害"
+    ],
+    "qid": "Q1156151",
+    "chars": 217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日高村の沿革",
+     "quotes": [
+      "1954年（昭和29年）10月15日 - 日下村・能津村および加茂村の一部（大字岩目地・九頭）が合併して発足。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

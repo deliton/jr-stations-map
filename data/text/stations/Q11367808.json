@@ -2,7 +2,7 @@
  "station_id": "Q11367808",
  "name_ja": "中間駅",
  "town": "Q847601",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -312,5 +312,95 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中間駅",
+  "kana": "なかまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鉄道による大量輸送が可能になった中間は、炭鉱の町として全盛を誇った。",
+   "en": "With the arrival of mass rail transport, Nakama thrived as a coal-mining town.",
+   "quotes": [
+    "1891年（明治24年）に筑豊本線、1912年（明治45年）に香月線が開通すると鉄道による大量輸送が可能になり、中間は炭鉱の町として全盛を誇った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中間駅は福岡県中間市にある、JR九州筑豊本線（福北ゆたか線）の駅である。駅の南方向に伸びる「もやい通り」の旧香月線跡地には、世界各地の石像のレプリカが立ち並ぶ。",
+   "en": "Nakama Station is a JR Kyushu station on the Chikuhō Main Line (Fukuhoku Yutaka Line) in Nakama, Fukuoka Prefecture. A street extending south from the station, on the site of a former line, is lined with replicas of stone statues from around the world.",
+   "quotes": [
+    "中間駅（なかまえき）は、福岡県中間市中央二丁目にある、九州旅客鉄道（JR九州）筑豊本線（福北ゆたか線）の駅である。",
+    "一方、駅の南方向に伸びる道は「もやい通り」と呼ばれ、道沿いの旧香月線跡地には世界各地の石像のレプリカが立ち並ぶ珍しい遊歩道（屋根の無い博物館）が人々の目を楽しませている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "川ひらた",
+    "reading": null,
+    "term_en": "river barge",
+    "ja": "川ひらた（五平太船）は、遠賀川や堀川を往き来する小型の舟である。",
+    "en": "A river barge is a small boat that travels back and forth on the Ongagawa and another river.",
+    "quotes": [
+     "筑豊炭田から産出される石炭は遠賀川や堀川を往き来する「川ひらた（五平太船）」という小型の舟を使って輸送されていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中間駅",
+    111761491
+   ],
+   [
+    "中間市",
+    112226218
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中間市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%96%93%E5%B8%82",
+    "revision": 112226218,
+    "revision_time": "2026-12-20T11:17:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E9%96%93%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中間市の成り立ち",
+     "歴史 / 市制施行",
+     "歴史 / 炭鉱の町から住宅都市へ",
+     "歴史 / ダイエーグループの進出",
+     "歴史 / ふるさと・中間の創造",
+     "歴史 / 人にやさしいまちづくり"
+    ],
+    "qid": "Q847601",
+    "chars": 6113
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "炭鉱の町から住宅都市への転換",
+     "quotes": [
+      "昭和30年代後半から40年代にかけて、中間市は炭鉱の町から脱却して北九州経済圏の住宅都市としての再生を目指し、「通谷周辺の住宅団地化」「大正鉱業跡地の再開発」「川西地域の工業団地化」を3つの柱に掲げた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

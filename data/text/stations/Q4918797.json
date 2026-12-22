@@ -2,7 +2,7 @@
  "station_id": "Q4918797",
  "name_ja": "備中高松駅",
  "town": "Q855478",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,7 +171,7 @@
   {
    "year": 1911,
    "ja": "中国鉄道稲荷山線の接続駅となる。",
-   "en": "Becomes the junction station for the Inariyama Line.",
+   "en": "Becomes the connecting station for the Inariyama Line of a former private railway.",
    "quote": "1911年（明治44年）5月1日：中国鉄道稲荷山線開通、接続駅となる。",
    "source": "S1"
   },
@@ -192,7 +192,7 @@
   {
    "year": 1944,
    "ja": "中国鉄道稲荷山線が休止となる。",
-   "en": "The Inariyama Line is suspended.",
+   "en": "The Inariyama Line of a former private railway is suspended.",
    "quote": "1月10日：中国鉄道稲荷山線休止。",
    "source": "S1"
   },
@@ -249,5 +249,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "備中高松駅",
+  "kana": "びっちゅうたかまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "稲荷駅から備中高松駅へ",
+   "en": "Inari Station to Bitchū-Takamatsu Station",
+   "quotes": [
+    "1904年（明治37年）11月15日：中国鉄道吉備線開通時に稲荷駅（いなりえき）として開設。",
+    "1931年（昭和6年）2月9日：備中高松駅（びっちゅうたかまつえき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある高松地域は、古代に備中国の賀陽郡と都宇郡に分かれて属していた。",
+   "en": "The Takamatsu area where the station stands was, in ancient times, part of an old province, split between two districts.",
+   "quotes": [
+    "備中国域にあたるのは、西部の足守地域・高松地域・吉備地域で、足守地域と高松地域北半分（庄内・真金）および吉備地域東半分（旧庭瀬町域）が賀陽郡（賀陽郡）、高松地域南半分（加茂）と吉備地域の西半分（旧撫川町域）が都宇郡に属していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "備中高松駅は岡山県岡山市北区高松にある、西日本旅客鉄道（JR西日本）吉備線（桃太郎線）の駅である。2021年（令和3年）の6月1日から終日無人駅となっている。",
+   "en": "Bitchū-Takamatsu Station is a station on the Kibi Line (also known by a nickname) operated by JR West, located in Kita Ward, Okayama, Okayama Prefecture. Since June 1, 2021, it has been an unstaffed station all day.",
+   "quotes": [
+    "備中高松駅（びっちゅうたかまつえき）は、岡山県岡山市北区高松にある、西日本旅客鉄道（JR西日本）吉備線（桃太郎線）の駅である。駅番号はJR-U06。",
+    "2021年（令和3年）",
+    "6月1日：この日より終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備中高松駅",
+    110773822
+   ],
+   [
+    "北区 (岡山市)",
+    112229761
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229761,
+    "revision_time": "2026-12-20T17:00:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "沿革 / 歴史 / 古代以前",
+     "沿革 / 歴史 / 中世",
+     "沿革 / 歴史 / 近世",
+     "沿革 / 歴史 / 近現代"
+    ],
+    "qid": "Q855478",
+    "chars": 3804
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Bitchū-Takamatsu Station is located in Takamatsu, Kita Ward, Okayama City, Okayama Prefecture. It is a station on the Kibi Line, operated by JR West, which is also known by a nickname based on the folk tale of Momotarō. Since June 1, 2021, the station has been unstaffed all day."
+   }
+  ]
+ },
+ "retranslated": 2
 }

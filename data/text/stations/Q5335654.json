@@ -2,7 +2,7 @@
  "station_id": "Q5335654",
  "name_ja": "枝川駅",
  "town": "Q1206590",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -64,7 +64,7 @@
   {
    "year": 1986,
    "ja": "日本国有鉄道の枝川臨時乗降場として開設され、無人駅である。",
-   "en": "Is established as the Edagawa temporary stop of the Japanese National Railways and is an unstaffed station.",
+   "en": "Opened as the temporary halt at Edagawa of the Japanese National Railways, it is an unstaffed station.",
    "quote": "1986年（昭和61年）11月1日：日本国有鉄道の枝川臨時乗降場として開設。無人駅。",
    "source": "S1"
   },
@@ -79,5 +79,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "枝川駅",
+  "kana": "えだがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "枝川臨時乗降場から常設駅への昇格",
+   "en": "Upgrade from Edagawa temporary halt to permanent station",
+   "quotes": [
+    "1986年（昭和61年）11月1日：日本国有鉄道の枝川臨時乗降場として開設。無人駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR四国に承継。常設駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "枝川駅は1986年に日本国有鉄道の枝川臨時乗降場として開設された無人駅である。1987年の国鉄分割民営化によりJR四国に承継され、常設駅に昇格した。",
+   "en": "Edagawa Station opened in 1986 as the Edagawa temporary platform of the Japanese National Railways and was an unstaffed station. With the 1987 breakup and privatization of JNR, it was passed on to JR Shikoku and became a permanent station.",
+   "quotes": [
+    "1986年（昭和61年）11月1日：日本国有鉄道の枝川臨時乗降場として開設。無人駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR四国に承継。常設駅に昇格。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "枝川駅は高知県吾川郡いの町枝川にあり、四国旅客鉄道土讃線の駅である。駅の周辺には国道194号、高知県運転免許センター、高知県立伊野商業高等学校などがある。",
+   "en": "Edagawa Station is in Ino, Kōchi Prefecture, and is a station on the Dosan Line of JR Shikoku. Nearby are National Route 194, the Kōchi Prefecture driver's license center, a prefectural commercial high school and others.",
+   "quotes": [
+    "枝川駅（えだがわえき）は、高知県吾川郡いの町枝川にある、四国旅客鉄道（JR四国）土讃線の駅である。駅番号はK06。",
+    "国道194号",
+    "高知県運転免許センター",
+    "高知県立伊野商業高等学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "breakup and privatization of JNR",
+    "ja": "国鉄分割民営化により、枝川駅はJR四国に承継された。",
+    "en": "Due to the breakup and privatization of JNR, Edagawa Station was passed on to JR Shikoku.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、JR四国に承継。常設駅に昇格。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "枝川駅",
+    110995993
+   ],
+   [
+    "いの町",
+    112226037
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "いの町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%AE%E7%94%BA",
+    "revision": 112226037,
+    "revision_time": "2026-12-20T11:03:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%84%E3%81%AE%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 災害"
+    ],
+    "qid": "Q1206590",
+    "chars": 234
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "臨時乗降場",
+     "text": "臨時乗降場は、枝川駅が1986年に開設された時の正式な扱いを示す語である。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：日本国有鉄道の枝川臨時乗降場として開設。無人駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

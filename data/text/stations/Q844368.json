@@ -2,7 +2,7 @@
  "station_id": "Q844368",
  "name_ja": "南与野駅",
  "town": "Q17994407",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南与野駅",
+  "kana": "みなみよのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道建設前の駅西側は農耕地",
+   "en": "Farmland to the west of the station before the railway was built",
+   "quotes": [
+    "かつては鉄道が建設されるまで、駅西側一面は農耕地であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは江戸期に鈴谷村に属していた。鉄道建設前は駅西側一面が農耕地であり、1990年代までに小規模な工場や駐車場・休耕地に変わっていった。",
+   "en": "The area around the station belonged to Suzuya Village in the Edo period. Before the railway was built, the entire west side of the station was farmland, and by the 1990s it had given way to small factories, car parks and fallow fields.",
+   "quotes": [
+    "もとは江戸期より存在した武蔵国足立郡与野領に属する鈴谷村であった。",
+    "かつては鉄道が建設されるまで、駅西側一面は農耕地であった。",
+    "1990年代までには、小規模な工場や駐車場・休耕地に変わっていったが、与野本町駅や中浦和駅と異なり、駅前から住宅地が広がる地域ではなかった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南与野駅は、埼玉県さいたま市中央区にある東日本旅客鉄道（JR東日本）の駅である。乗り入れる路線は、運転系統上、埼京線として案内される。",
+   "en": "Minami-Yono Station is a JR East station in Chūō Ward, Saitama, Saitama Prefecture. For operational purposes, the lines it serves are listed as the Saikyō Line.",
+   "quotes": [
+    "南与野駅（みなみよのえき）は、埼玉県さいたま市中央区鈴谷二丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線（支線）であるが、運転系統上は埼京線として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南与野駅",
+    111901028
+   ],
+   [
+    "鈴谷 (さいたま市)",
+    111806013
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鈴谷 (さいたま市)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%88%B4%E8%B0%B7_%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29",
+    "revision": 111806013,
+    "revision_time": "2026-11-17T14:14:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%88%B4%E8%B0%B7+%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q17994407",
+    "chars": 1010
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2000,
+     "quote": "2000年（平成12年）に、駅前高架下にジェイアール東日本都市開発により富士ガーデンが入居する「南与野駅ビル」が、2006年（平成18年）には東口隣接の高架下に埼京線の駅としては初となる「南与野駅医療モール」が開業している。"
+    }
+   }
+  ]
+ }
 }

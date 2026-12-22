@@ -2,7 +2,7 @@
  "station_id": "Q4829648",
  "name_ja": "安和駅",
  "town": "Q751154",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,5 +125,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安和駅",
+  "kana": "あわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "安和駅は1939年に開業した駅である。1970年に無人駅化され、1987年に国鉄分割民営化により四国旅客鉄道の駅となる。",
+   "en": "Awa Station opened in 1939. It became an unstaffed station in 1970, and in 1987, through the JNR breakup and privatization, it became a station of JR Shikoku.",
+   "quotes": [
+    "1939年（昭和14年）11月15日：開業。",
+    "1970年（昭和45年）10月1日：無人駅化（簡易委託駅化）。同時に手荷物の取り扱いを廃止し小荷物の取り扱いを到着小荷物（特別扱新聞紙に限る。）に限定。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "安和駅は高知県須崎市安和にある、四国旅客鉄道土讃線の駅である。駅は安和海岸に近く、ホームから太平洋の眺めを楽しむことができる。",
+   "en": "Awa Station is in Awa, Susaki, Kōchi Prefecture, and is a JR Shikoku station on the Dosan Line. The station is close to a nearby beach, and from the platform you can enjoy views of the Pacific Ocean.",
+   "quotes": [
+    "安和駅（あわえき）は、高知県須崎市安和にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "当駅は安和海岸に近い場所にありホームから太平洋の雄大な眺めを楽しむことができる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安和駅",
+    110693494
+   ],
+   [
+    "須崎市",
+    112233795
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E5%B4%8E%E5%B8%82",
+    "revision": 112233795,
+    "revision_time": "2026-12-21T04:43:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q751154",
+    "chars": 210
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "安和駅周辺の歴史",
+     "quotes": [
+      "1939年（昭和14年）11月15日：開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

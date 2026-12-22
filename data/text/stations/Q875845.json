@@ -2,7 +2,7 @@
  "station_id": "Q875845",
  "name_ja": "波止浜駅",
  "town": "Q461020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,7 +140,95 @@
     "quote": "1987（昭和62）年4月1日：国鉄分割民営化により、四国旅客鉄道の駅となる。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The Shioda District and Its History of Train Derailments"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "波止浜駅",
+  "kana": "はしはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "塩田地区と列車転覆事故の歴史",
+   "en": null,
+   "quotes": [
+    "予讃線（旧：讃予線）の敷設時には、波止浜地区を経由せずに大井地区へ直通するはずだったが、当時は塩田開発で富豪が多く住んでいたため、今治駅 - 大西駅間を遠回りするルートになった。",
+    "1924年（大正13年）9月7日：当駅構内にて列車転覆事故が発生。詳細は後述。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "塩田開発で富豪が多く住んでいた地域に予讃線が敷設された。塩田を横切らせないため、駅は波止浜・波方両地区の中心地から離れた所に決定された。",
+   "en": "Salt-field development brought many wealthy residents to the area, and the Yosan Line was laid there. To keep the line from cutting across the salt fields, the station was sited away from the centers of the Hatatsu and Namikata districts.",
+   "quotes": [
+    "予讃線（旧：讃予線）の敷設時には、波止浜地区を経由せずに大井地区へ直通するはずだったが、当時は塩田開発で富豪が多く住んでいたため、今治駅 - 大西駅間を遠回りするルートになった。",
+    "さらに、塩田を横切らせないため、当駅は波止浜、波方両地区の中心地から離れた所に決定された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "波止浜駅は愛媛県今治市高部にある四国旅客鉄道（JR四国）予讃線の駅である。愛媛県では最北端の駅である。",
+   "en": "Hashihama Station is a station on the Yosan Line operated by JR Shikoku in Takabe, Imabari, Ehime Prefecture. It is the northernmost station in Ehime Prefecture.",
+   "quotes": [
+    "波止浜駅（はしはまえき）は、愛媛県今治市高部にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "愛媛県では最北端の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "波止浜駅",
+    111706811
+   ],
+   [
+    "今治市",
+    112225806
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "今治市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B2%BB%E5%B8%82",
+    "revision": 112225806,
+    "revision_time": "2026-12-20T10:44:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%8A%E6%B2%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略史 / 藩政期",
+     "歴史 / 略史 / 今治町時代",
+     "歴史 / 略史 / 旧・今治市時代",
+     "歴史 / 略史 / 新市発足以降"
+    ],
+    "qid": "Q461020",
+    "chars": 6086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Shioda District and Train Derailment History"
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q87064803",
  "name_ja": "幕張豊砂駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,98 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "幕張豊砂駅",
+  "kana": "まくはりとよすなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "幕張豊砂駅の周辺は、千葉県企業庁が主導して造成・開発を進めてきた幕張新都心の一角である。最寄り駅が海浜幕張駅しかなく混雑が悪化したため、新駅設置が長く検討されてきた。",
+   "en": "Makuhari-Toyosuna Station stands in an area that is part of the new Makuhari city centre, whose land has been prepared and developed under the lead of the Chiba Prefectural Enterprise Agency. Because Kaihimmakuhari Station was the only nearby station and crowding had worsened, a new station has long been under consideration.",
+   "quotes": [
+    "千葉市美浜区から習志野市にかけての京葉線沿線に広がる幕張新都心は千葉県企業庁（現・千葉県企業局）が主導して造成・開発を行ってきた新都心・ニュータウン地区であるが、最寄り駅が地区の東側にある海浜幕張駅しかなく、加えて同駅の周辺に幕張メッセや千葉マリンスタジアムなどの大規模集客施設が建設され、混雑は年々悪化している状態であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "幕張豊砂駅は京葉線の駅で、西船橋駅から武蔵野線に乗り入れる列車も停車する。千葉市の鉄道駅では最も西に位置する。駅の南側にはイオンモールやコストコホールセールなどの商業施設がある。",
+   "en": "Makuhari-Toyosuna Station is a station on the Keiyō Line, and trains that run onto the Musashino Line from Nishi-Funabashi Station also stop here. It is the westernmost railway station in Chiba. On the south side of the station are commercial facilities such as AEON Mall and Costco Wholesale.",
+   "quotes": [
+    "西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+    "千葉市の鉄道駅では最も西に位置する。",
+    "駅舎の南側にはイオンモールやコストコホールセールなどといった商業施設の他、日本通運千葉中央支店、UDトラックス千葉カスタマーセンターなどの物流や大型自動車の拠点がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "幕張豊砂駅",
+    112074631
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "千葉郡千葉町と幕張新都心の開発",
+     "quotes": [
+      "千葉市美浜区から習志野市にかけての京葉線沿線に広がる幕張新都心は千葉県企業庁（現・千葉県企業局）が主導して造成・開発を行ってきた新都心・ニュータウン地区であるが"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "幕張新都心拡大地区新駅設置協議会",
+     "text": "千葉県、千葉市、イオンモールで構成され、新駅設置の費用負担割合などを検討する組織である。",
+     "quotes": [
+      "2017年12月25日：千葉県と千葉市、イオンモールで構成する「幕張新都心拡大地区新駅設置協議会」（以下「協議会」）を設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

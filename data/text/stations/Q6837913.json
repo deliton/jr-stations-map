@@ -2,7 +2,7 @@
  "station_id": "Q6837913",
  "name_ja": "道上駅",
  "town": "Q661038",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -199,5 +199,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "道上駅",
+  "kana": "みちのうええき"
+ },
+ "story": {
+  "title": {
+   "ja": "両備軽便鉄道の道上停留場として開設",
+   "en": "Opened as a Stop on a Light Railway",
+   "quotes": [
+    "1914年（大正3年）に両備軽便鉄道の道上停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "道上駅のある神辺町では、備後国分寺が発見されている。",
+   "en": "Michinoue Station is in Kannabe Town, where the remains of a provincial temple have been found.",
+   "quotes": [
+    "福山市神辺町に備後国分寺が発見されている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "道上駅は福山市神辺町にあるJR西日本福塩線の駅である。1971年（昭和46年）2月25日に完全無人駅化された。",
+   "en": "Michinoue Station is a JR West station on the Fukuen Line in Kannabe Town, Fukuyama City. On February 25, 1971, it became a fully unstaffed station.",
+   "quotes": [
+    "道上駅（みちのうええき）は、広島県福山市神辺町字道上にある西日本旅客鉄道（JR西日本）福塩線の駅である。",
+    "1971年（昭和46年）2月25日：完全無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Shogunate-controlled land",
+    "ja": "天領は幕府直轄領のことである。",
+    "en": "Shogunate-controlled land refers to land directly governed by the shogunate.",
+    "quotes": [
+     "一時的に福山藩領全域が天領（幕府直轄領）とされるが"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "道上駅",
+    110618142
+   ],
+   [
+    "福山市",
+    112225081
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%B8%82",
+    "revision": 112225081,
+    "revision_time": "2026-12-20T09:46:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 市制施行後",
+     "歴史 / （旧・福山市）",
+     "歴史 / 年表（現・福山市）",
+     "歴史 / 年表（現・福山市） / 越県合併の模索",
+     "歴史 / 年表（現・福山市） / 越県合併の模索 / 騒動の経緯"
+    ],
+    "qid": "Q661038",
+    "chars": 6163
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q785390",
  "name_ja": "盛岡駅",
  "town": "Q200077",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -652,5 +652,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "盛岡駅",
+  "kana": "もりおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "岩手県盛岡市にあり、JR東日本とIGRいわて銀河鉄道の駅である。岩手県内最大のターミナル駅で、東北新幹線など全ての旅客列車が停車する。",
+   "en": "It is located in Morioka, Iwate Prefecture, and is a station of JR East and the IGR railway. It is the largest terminal station in Iwate Prefecture, and all passenger trains, including the Tōhoku Shinkansen, stop here.",
+   "quotes": [
+    "盛岡駅（もりおかえき）は、岩手県盛岡市盛岡駅前通にある、東日本旅客鉄道（JR東日本）・IGRいわて銀河鉄道の駅である。",
+    "岩手県内最大のターミナル駅。東北新幹線（秋田新幹線・北海道新幹線直通を含む）を含め、全ての旅客列車が停車する、他の路線も含め多くの列車が始発・終着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "盛岡藩",
+    "reading": null,
+    "term_en": "Morioka domain",
+    "ja": "盛岡藩は旧南部藩であり、戊辰戦争で幕府側に与した藩である。",
+    "en": "The Morioka domain was the former Minabe domain, which sided with the shogunate in the Boshin War.",
+    "quotes": [
+     "戊辰戦争で藩政が幕府側に与したことから、今の盛岡市域は政府直轄地となり、岩手郡は松代藩、紫波郡は松本藩の取締を受けるなど、薩長側に与した旧藩に支配された。",
+     "盛岡藩（旧南部藩）は盛岡県を経て岩手県となり、盛岡市はその県庁所在地となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1981,
+   "quote": "1981年（昭和56年）4月10日：現在の4代目駅舎が完成し、駅ビル「フェザン」が開業。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "盛岡駅",
+    112206928
+   ],
+   [
+    "盛岡市",
+    112191640
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "盛岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%B8%82",
+    "revision": 112191640,
+    "revision_time": "2026-12-17T20:11:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%9B%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 旧石器時代 - 縄文時代",
+     "歴史 / 弥生時代 - 奈良時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 明治維新以降"
+    ],
+    "qid": "Q200077",
+    "chars": 6122
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道から官設鉄道、国鉄を経てJRへ",
+     "quotes": [
+      "1890年（明治23年）11月1日：日本鉄道の駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東日本旅客鉄道（JR東日本）の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "盛岡は南部氏が不来方城を基に盛岡城を築き、城下町を整備して以来の都市である。駅は明治期に東北本線の開通によって鉄道の拠点となった。",
+     "quotes": [
+      "南部氏は斯波氏を滅ぼし「斯波郡（紫波郡）」を領有すると不来方城を礎に盛岡城を築き、城下町を整備。",
+      "1890年 ‐ 東北本線盛岡駅開通。"
+     ]
+    }
+   }
+  ]
+ }
 }

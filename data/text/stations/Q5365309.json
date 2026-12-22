@@ -2,7 +2,7 @@
  "station_id": "Q5365309",
  "name_ja": "松岸駅",
  "town": "Q694317",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松岸駅",
+  "kana": "まつぎしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "総武鉄道の開業と銚子の歴史",
+   "en": "Sōbu Railway's Opening and Chōshi's History",
+   "quotes": [
+    "1897年（明治30年）6月1日：総武鉄道の成東駅 - 銚子駅間の延伸に伴い開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "松岸駅は千葉県銚子市にある東日本旅客鉄道の駅である。総武本線と成田線の2路線が乗り入れている。駅の北側には駅前広場が整備されている。",
+   "en": "Matsugishi Station is a JR East station in Chōshi, Chiba Prefecture. Two lines, the Sōbu Main Line and the Narita Line, run through it. A station plaza has been developed on the north side of the station.",
+   "quotes": [
+    "松岸駅（まつぎしえき）は、千葉県銚子市長塚町五丁目にある、東日本旅客鉄道（JR東日本）の駅である。総武本線を所属線としており、成田線を加えた2路線が乗り入れている。",
+    "駅の北側に駅前広場が整備されており、タクシー会社や商店、食堂などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松岸駅",
+    111923720
+   ],
+   [
+    "銚子市",
+    112211154
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "銚子市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%8A%9A%E5%AD%90%E5%B8%82",
+    "revision": 112211154,
+    "revision_time": "2026-12-19T09:31:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%8A%9A%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 原始 / 旧石器時代",
+     "歴史 / 原始 / 縄文時代",
+     "歴史 / 原始 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 奈良・平安時代",
+     "歴史 / 中世 / 鎌倉・室町時代",
+     "歴史 / 近世 / 江戸時代"
+    ],
+    "qid": "Q694317",
+    "chars": 6153
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "松岸駅の周辺は、江戸時代に外洋往来の五百石船が碇泊した松岸として栄えた場所である。",
+     "quotes": [
+      "外洋往来の五百石船が碇泊した本城・松岸には遊廓が発達し、遊女屋・引手茶屋が軒を連ねるようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "旧暦",
+     "text": "1872年以前の月日は旧暦であることを示す語である。",
+     "quotes": [
+      "※ 以下、1872年（明治5年）以前の月日は旧暦"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

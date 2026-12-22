@@ -2,7 +2,7 @@
  "station_id": "Q8009824",
  "name_ja": "大曽根浦駅",
  "town": "Q847554",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,5 +125,89 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大曽根浦駅",
+  "kana": "おおそねうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "紀勢東線の延伸時に開設された駅",
+   "en": "Station opened during the extension of the former line",
+   "quotes": [
+    "1957年（昭和32年）1月12日：国鉄紀勢東線（現・紀勢本線）尾鷲駅 - 九鬼駅間延伸時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "大曽根浦駅は、三重県尾鷲市にあるJR東海紀勢本線の駅である。尾鷲湾が近い。",
+   "en": "Ōsoneura Station is a station on the JR Central Kisei Main Line in Owase, Mie Prefecture. A bay lies nearby.",
+   "quotes": [
+    "大曽根浦駅（おおそねうらえき）は、三重県尾鷲市大字大曽根浦にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "尾鷲湾が近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀勢東線",
+    "reading": null,
+    "term_en": "",
+    "ja": "紀勢東線は、1959年に線路名称が改定され紀勢本線へ編入された路線である。",
+    "en": "This former line was renamed in 1959 and merged into the Kisei Main Line.",
+    "quotes": [
+     "1959年（昭和34年）7月15日：線路名称改定。紀勢東線が紀勢本線へ編入、同線の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大曽根浦駅",
+    105812019
+   ],
+   [
+    "尾鷲市",
+    112203410
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "尾鷲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%B7%B2%E5%B8%82",
+    "revision": 112203410,
+    "revision_time": "2026-12-18T15:59:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BE%E9%B7%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q847554",
+    "chars": 616
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大曽根浦駅がある尾鷲市は、1954年に複数の町村が合併して成立した。",
+     "quotes": [
+      "1954年（昭和29年）6月20日 -  北牟婁郡尾鷲町、須賀利村、九鬼村、南牟婁郡北輪内村、南輪内村が合併し、尾鷲市となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

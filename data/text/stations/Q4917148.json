@@ -2,7 +2,7 @@
  "station_id": "Q4917148",
  "name_ja": "美留和駅",
  "town": "Q1186104",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -241,7 +241,7 @@
   {
    "year": 2016,
    "ja": "快速「しれとこ」（現・しれとこ摩周号）が美留和駅に停車を開始する",
-   "en": "The express Shiretoko (now the Shiretoko Mashū) begins stopping at Biruwa Station.",
+   "en": "The express Shiretoko (now a renamed train) begins stopping at Biruwa Station",
    "quote": "2016年（平成28年）3月26日：快速「しれとこ」（現・しれとこ摩周号）が当駅に停車開始。",
    "source": "S1"
   },
@@ -263,5 +263,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美留和駅",
+  "kana": "びるわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "アイヌ語に由来する美留和の地名",
+   "en": "The place name Biruwa, which comes from Ainu",
+   "quotes": [
+    "所在地名より。アイヌ語に由来するが諸説あり特定しがたい。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "美留和駅は1930年に国有鉄道の駅として開業した。駅名は所在地名に由来する。",
+   "en": "Biruwa Station opened in 1930 as a station of the national railway. The station takes its name from the name of its location.",
+   "quotes": [
+    "1930年（昭和5年）8月20日：国有鉄道の駅として開業。一般駅。",
+    "所在地名より。アイヌ語に由来するが諸説あり特定しがたい。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "美留和駅は弟子屈町にある北海道旅客鉄道（JR北海道）釧網本線の駅である。駅から国道391号沿いにかけて美留和の集落がある。",
+   "en": "Biruwa Station is a station on the Senmō Main Line operated by JR Hokkaido in Teshikaga. From the station along National Route 391 is the Biruwa settlement.",
+   "quotes": [
+    "美留和駅（びるわえき）は、北海道川上郡弟子屈町字美留和にある北海道旅客鉄道（JR北海道）釧網本線の駅である。",
+    "駅から国道391号沿いにかけて美留和の集落がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美留和駅",
+    112123757
+   ],
+   [
+    "弟子屈町",
+    112191507
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "弟子屈町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA",
+    "revision": 112191507,
+    "revision_time": "2026-12-17T19:53:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BC%9F%E5%AD%90%E5%B1%88%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1186104",
+    "chars": 1104
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ペㇾケヌプリ",
+     "text": "美留和山を呼んだアイヌ語で、「裂けた・山」を意味する語である。",
+     "quotes": [
+      "現在の美留和山を「裂けた・山」を意味する「ペㇾケヌプリ（perke-nupri）」あるいは「ペㇾケイワ（perke-iwa）」と呼んでいた"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ペルア",
+     "text": "岩中から清水が湧出していたことに由来するアイヌ語で、「泉」を意味する語である。",
+     "quotes": [
+      "このほか、岩中より清水が湧出していたことによる「ペルア（pe-rua）」（泉）や、「ペルワアンペッ」（泉がある川）などとする記述もある。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

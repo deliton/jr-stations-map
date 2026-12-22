@@ -2,7 +2,7 @@
  "station_id": "Q874116",
  "name_ja": "丸亀駅",
  "town": "Q460835",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,5 +283,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "丸亀駅",
+  "kana": "まるがめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "讃岐鉄道の駅として開設された丸亀駅",
+   "en": "Marugame Station, opened by a former private railway",
+   "quotes": [
+    "讃岐鉄道の駅として、 琴平駅 - 当駅間開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは丸亀藩の城下町であり、金刀比羅宮への参拝口でもあった。",
+   "en": "The area around the station was a castle town of the Marugame domain and also a gateway for visits to a well-known shrine.",
+   "quotes": [
+    "中心市街は丸亀藩の城下町、また金刀比羅宮への参拝口であり、金毘羅参りの土産物としてうちわの製造が盛んとなった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "丸亀駅は香川県丸亀市新町にある予讃線の駅であり、臨時列車を除き、特急を含めた全旅客列車が停車する。",
+   "en": "Marugame Station is a station on the Yosan Line in Shinmachi, Marugame, Kagawa Prefecture, where all passenger trains stop, including limited express trains, except temporary trains.",
+   "quotes": [
+    "丸亀駅（まるがめえき）は、香川県丸亀市新町にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "臨時列車を除き、特急を含めた全旅客列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "立鼓",
+    "reading": null,
+    "term_en": "standing drum",
+    "ja": "立鼓は京極氏の馬印である。",
+    "en": "The standing drum was the horse banner of a samurai family.",
+    "quotes": [
+     "旧丸亀市の市章には京極氏の馬印である「立鼓」が用いられたり、丸亀港をまたぎ架けられた橋が京極大橋と名付けられるなどの名残がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "丸亀駅",
+    111336701
+   ],
+   [
+    "丸亀市",
+    112225688
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丸亀市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B8%E4%BA%80%E5%B8%82",
+    "revision": 112225688,
+    "revision_time": "2026-12-20T10:35:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B8%E4%BA%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 旧丸亀市"
+    ],
+    "qid": "Q460835",
+    "chars": 1492
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "さだまさし",
+     "en": "Sada Masashi"
+    }
+   }
+  ]
+ }
 }

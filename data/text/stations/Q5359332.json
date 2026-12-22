@@ -2,7 +2,7 @@
  "station_id": "Q5359332",
  "name_ja": "瀬高駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -337,5 +337,86 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "瀬高駅",
+  "kana": "せたかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "瀬高駅の周りは矢部川に沿って栄えた町である。駅前には山鹿温泉行きのバス路線の始発バス停があり、廃止された佐賀線等の発着駅でもあった。",
+   "en": "The area around Setaka Station is a town that prospered along the nearby river. In front of the station is the starting bus stop of a bus route to a hot-spring resort, and it was also a stop for a discontinued former line and others.",
+   "quotes": [
+    "瀬高地区が矢部川に沿って栄えた町であることから「矢部川駅」と命名された。",
+    "旧・瀬高町の代表駅で、廃止された佐賀線等の発着駅でもあったほか、駅前には山鹿温泉行きの国鉄バス（後にJR九州バス）のバス路線（山鹿線）の始発バス停があった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "瀬高駅は福岡県みやま市瀬高町下庄にあり、JR九州鹿児島本線の駅である。現駅舎は1979年に改築されたものである。",
+   "en": "Setaka Station is in Miyama, Fukuoka Prefecture, and is a station on the Kagoshima Main Line of JR Kyushu. The current station building was rebuilt in 1979.",
+   "quotes": [
+    "瀬高駅（せたかえき）は、福岡県みやま市瀬高町下庄にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "1979年（昭和54年）6月：現駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "staffed ticket office",
+    "ja": "みどりの窓口は2022年3月11日に営業を終了した駅の窓口である。",
+    "en": "A staffed ticket office was a station window that ended operations on March 11, 2022.",
+    "quotes": [
+     "2022年（令和4年）3月11日：みどりの窓口の営業を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1979,
+   "quote": "1979年（昭和54年）6月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬高駅",
+    111729059
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "矢部川と佐賀線が交わる駅の歴史",
+     "quotes": [
+      "瀬高地区が矢部川に沿って栄えた町であることから「矢部川駅」と命名された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "矢部川",
+     "text": "瀬高駅の開業当初の名称である矢部川は、駅周辺を流れる川の名である。",
+     "quotes": [
+      "「瀬高」は「この地を流れる矢部川が瀬に阻まれて非常に川の水が溢れやすい地形」だったことから付いた地名である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

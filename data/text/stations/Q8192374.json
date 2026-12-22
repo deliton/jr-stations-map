@@ -2,7 +2,7 @@
  "station_id": "Q8192374",
  "name_ja": "山口駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -338,5 +338,117 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山口駅",
+  "kana": "やまぐちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "現在の駅舎は1978年4月10日に完成した。山口県庁および山口市役所の最寄駅であり、山口線の駅として特急「スーパーおき」と観光列車「SLやまぐち号」が停車する。",
+   "en": "The current station building was completed on April 10, 1978. It is the nearest station to the Yamaguchi Prefectural Government Office and Yamaguchi City Hall. As a station on the Yamaguchi Line, it is a stop for a limited express train and a sightseeing steam train.",
+   "quotes": [
+    "1978年（昭和53年）4月10日：現駅舎完成。駅舎改築落成記念急行券発売。",
+    "山口県庁および山口市役所の最寄駅である。",
+    "特急「スーパーおき」3往復（新山口 - 益田・米子方面、新山口駅まで約14分、松江駅まで約3時間40分）と観光列車「SLやまぐち号」（新山口 - 津和野方面）が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大内氏",
+    "reading": null,
+    "term_en": "Ōuchi clan",
+    "ja": "大内氏は、大内弘世が本拠地を山口市中心部に移したのがルーツとされている一族である。",
+    "en": "The Ōuchi clan is a family said to have originated when its head moved the clan's base to central Yamaguchi.",
+    "quotes": [
+     "南北朝時代の延文5年/正平15年（1360年）に周防国を平定した大内弘世が大内氏の本拠地を吉敷郡御堀氷上（現在の山口市大内御堀）から現在の山口市中心部に移したのがルーツとされている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "山口政事堂",
+    "reading": null,
+    "term_en": "",
+    "ja": "山口政事堂は、幕末に山口へ移された長州藩の藩庁の呼び名である。",
+    "en": null,
+    "quotes": [
+     "山口に移された藩庁は山口政事堂と呼ばれ、長州藩における討幕運動の拠点となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1978,
+   "quote": "1978年（昭和53年）4月10日：現駅舎完成。駅舎改築落成記念急行券発売。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山口駅 (山口県)",
+    111178375
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大内氏の本拠地から県政の中心地へ",
+     "quotes": [
+      "南北朝時代の延文5年/正平15年（1360年）に周防国を平定した大内弘世が大内氏の本拠地を吉敷郡御堀氷上（現在の山口市大内御堀）から現在の山口市中心部に移したのがルーツとされている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは大内氏の本拠地として栄えた土地である。幕末には長州藩の藩庁が置かれ、明治以降は山口県の県政の中心地であり続けている。",
+     "quotes": [
+      "室町時代には大内館が築かれ、日明貿易が行われる。",
+      "幕末になると、長州藩は藩庁を萩から山口へ移す（この経緯については山口移鎮の項目を参照）。",
+      "山口は山口県成立から現在に至るまで、そのまま県政の中心地であり続けている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A domain government office of the Chōshū domain, moved to Yamaguchi at the end of the Edo period."
+   }
+  ]
+ }
 }

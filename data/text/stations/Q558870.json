@@ -2,7 +2,7 @@
  "station_id": "Q558870",
  "name_ja": "佐貫町駅",
  "town": "Q498023",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "佐貫町駅",
+  "kana": "さぬきまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "佐貫町駅は1915年に当時の君津郡佐貫町に開業した。かつては特急「さざなみ」の館山・千倉方面行きの列車が停車していた。",
+   "en": "Sanukimachi Station opened in 1915 in what was then Sanukimachi. Limited express trains called Sazanami used to stop here on their way to Tateyama and Chikura.",
+   "quotes": [
+    "1915年（大正4年）1月15日：当時の君津郡佐貫町に開業。",
+    "かつては特急「さざなみ」の館山・千倉方面行きの列車が設定当初から約半数が停車していた"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "佐貫町駅は千葉県富津市にあり、東日本旅客鉄道（JR東日本）内房線の駅である。2018年ダイヤ改正で特急は通過となった。",
+   "en": "Sanukimachi Station is in Futtsu, Chiba Prefecture, and is a station on the Uchibō Line operated by JR East. After the 2018 timetable revision, limited express trains pass through without stopping.",
+   "quotes": [
+    "佐貫町駅（さぬきまちえき）は、千葉県富津市亀田にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "2018年ダイヤ改正で特急は通過となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐貫町駅",
+    111926965
+   ],
+   [
+    "富津市",
+    111860984
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E6%B4%A5%E5%B8%82",
+    "revision": 111860984,
+    "revision_time": "2026-11-22T08:01:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q498023",
+    "chars": 1303
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "特急停車の変遷と東日本旅客鉄道の駅",
+     "quotes": [
+      "かつては特急「さざなみ」の館山・千倉方面行きの列車が設定当初から約半数が停車していた"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

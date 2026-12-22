@@ -2,7 +2,7 @@
  "station_id": "Q5358342",
  "name_ja": "富合駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -131,13 +131,115 @@
    "reading": null,
    "term_en": "composite place name",
    "ja": "「富合」は、かつてこの地にあった守富村と杉合村が合併した際に「富」と「合」が合わさって出来た合成地名である。",
-   "en": "Tomiai is a composite place name, made when two former villages merged and combined a character from each village name.",
+   "en": "\"Tomiai\" is a composite place name created when two former villages merged, combining the characters meaning \"rich\" and \"join\".",
    "quotes": [
     "「富合」はかつてこの地にあった守富村と杉合村が合併した際に「富」と「合」が合わさって出来た合成地名である。"
    ],
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "あまくさみすみ線",
+    "en": "Amakusa Misumi Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tomiai Station is a station on the Kagoshima Main Line operated by JR Kyushu, located in Tomiai Town, Minami Ward, Kumamoto, Kumamoto Prefecture. Services from Uto Station also run onto the Misumi Line as part of the Amakusa Misumi Line service, which can be used."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tomiai Station is in Tomiai Town, Minami Ward, Kumamoto, and is a station on JR Kyushu's Kagoshima Main Line. Services from Uto Station also run through onto the Misumi Line as part of the Amakusa Misumi Line service."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "富合駅",
+  "kana": "とみあいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富合の町名と合成地名",
+   "en": "Tomiai town name and composite place name",
+   "quotes": [
+    "町名（熊本市富合町）から命名された。「富合」はかつてこの地にあった守富村と杉合村が合併した際に「富」と「合」が合わさって出来た合成地名である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "富合駅は熊本市南区富合町志々水にあり、JR九州鹿児島本線の駅である。宇土駅から三角線に入る「あまくさみすみ線」系統も乗り入れている。",
+   "en": "Tomiai Station is in Minami Ward, Kumamoto, and is a station on the Kagoshima Main Line operated by JR Kyushu. A through service from Uto Station onto the Misumi Line also stops here.",
+   "quotes": [
+    "富合駅（とみあいえき）は、熊本県熊本市南区富合町志々水にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "宇土駅から三角線に入る「あまくさみすみ線」系統も乗入れており、利用が可能である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富合駅",
+    111003818
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富合駅の周辺は、かつて守富村と杉合村が合併して富合となった地域である。",
+     "quotes": [
+      "「富合」はかつてこの地にあった守富村と杉合村が合併した際に「富」と「合」が合わさって出来た合成地名である。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Tomiai's Town Names and Compound Place Names"
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5359700",
  "name_ja": "けやき台駅",
  "town": "Q1206602",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,5 +184,93 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "平成初期に住宅開発が進められた駅周辺",
+   "en": "Residential development around the station in the early 1990s",
+   "quotes": [
+    "駅周辺では旭化成が開発した「サンシティけやき台」など平成初期には住宅開発が進められた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "けやき台駅の周辺は、平成初期に住宅開発が進められた場所である。かつてこの地には筑前国、筑後国、肥前国の3国の境界点があった。",
+   "en": "The area around Keyakidai Station was developed for housing in the early 1990s. Once, this land was where the borders of three former provinces met.",
+   "quotes": [
+    "駅周辺では旭化成が開発した「サンシティけやき台」など平成初期には住宅開発が進められた。",
+    "この名はかつてこの地に筑前国（現・福岡県筑紫野市域）・筑後国（福岡県小郡市域）・肥前国（基山町域）の3国の境界点があったことにちなむ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "けやき台駅は基山町にある、JR九州鹿児島本線の駅である。駅番号はJB11である。",
+   "en": "Keyakidai Station is a JR Kyushu station on the Kagoshima Main Line in Kiyama. Its station number is JB11.",
+   "quotes": [
+    "けやき台駅（けやきだいえき）は、佐賀県三養基郡基山町大字小倉にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅番号はJB11。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "三国境",
+    "reading": null,
+    "term_en": "Three-province border",
+    "ja": "国道3号を約700m北上した場所にある交差点で、名は3国の境界点があったことにちなむ。",
+    "en": "An intersection about 700 m north along Kokudō 3, named after the point where the borders of three provinces met.",
+    "quotes": [
+     "この国道3号を約700m北上した場所に「三国境」という交差点があるが、この名はかつてこの地に筑前国（現・福岡県筑紫野市域）・筑後国（福岡県小郡市域）・肥前国（基山町域）の3国の境界点があったことにちなむ。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "けやき台駅",
+    111721380
+   ],
+   [
+    "基山町",
+    112227796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "基山町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9F%BA%E5%B1%B1%E7%94%BA",
+    "revision": 112227796,
+    "revision_time": "2026-12-20T13:41:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9F%BA%E5%B1%B1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1206602",
+    "chars": 408
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "台駅",
+     "en": "Dai Station"
+    }
+   }
+  ]
+ }
 }

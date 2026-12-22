@@ -2,7 +2,7 @@
  "station_id": "Q11400191",
  "name_ja": "勝原駅",
  "town": "Q385684",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -217,5 +217,109 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "勝原駅",
+  "kana": "かどはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "勝原駅は福井県大野市にあり、JR西日本越美北線（九頭竜線）の駅である。線路脇の「勝原駅のハナモモ」が有名で、春には白やピンクの花が咲く。",
+   "en": "Kadohara Station is in Ōno, Fukui Prefecture, and is a station on the JR West Etsumi-Hoku Line (under another name). The flowering peach trees beside the tracks at the station are famous, and in spring they bloom with white and pink flowers.",
+   "quotes": [
+    "勝原駅（かどはらえき）は、福井県大野市西勝原にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
+    "線路脇の「勝原駅のハナモモ」が有名で、春には白やピンクの花が咲き、「桃源郷」とも称されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "貨物取扱",
+    "reading": null,
+    "term_en": "freight handling",
+    "ja": "貨物取扱とは、駅で貨物を取り扱うことである。",
+    "en": "Freight handling means handling freight at a station.",
+    "quotes": [
+     "1965年（昭和40年）10月15日：貨物取扱開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "勝原駅",
+    110888749
+   ],
+   [
+    "大野市",
+    112198258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%B8%82",
+    "revision": 112198258,
+    "revision_time": "2026-12-18T08:34:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q385684",
+    "chars": 1058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "越美北線の終着駅から中間駅への変遷",
+     "quotes": [
+      "1972年まで越美北線の終着駅であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "勝原駅は1960年に越美北線の終着駅として開設された。1972年に延伸されて途中駅となり、周辺は豪雨による運休などの影響を受けてきた。",
+     "quotes": [
+      "1960年（昭和35年）12月15日：国鉄越美北線越前花堂駅 - 当駅間開通時に終着駅として開設。無人駅。",
+      "1972年（昭和47年）12月15日：越美北線当駅 - 九頭竜湖駅間延伸、途中駅となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "終着駅",
+     "text": "終着駅とは、路線の終点にあたる駅である。",
+     "quotes": [
+      "1972年まで越美北線の終着駅であった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

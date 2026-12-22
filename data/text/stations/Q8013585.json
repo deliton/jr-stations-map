@@ -2,7 +2,7 @@
  "station_id": "Q8013585",
  "name_ja": "みどり湖駅",
  "town": "Q857272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,86 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "塩嶺トンネル開通に伴い設置された駅",
+   "en": "Station Built for the Opening of the Tunnel",
+   "quotes": [
+    "塩嶺トンネル開通による中央本線・岡谷駅 - 塩尻駅間の短絡ルート開業に伴い設置された 。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺には旧中山道の塩尻宿があり、1906年に中央線が延伸開業した際、駅は約3km西に設けられた。",
+   "en": "Near the station is the Shiojiri post town on the former highway, and when the line was extended and opened in 1906, the station was set up about 3 km west.",
+   "quotes": [
+    "付近には旧中山道（中仙道）の塩尻宿があり、1906年（明治39年）6月11日に中央線が延伸開業したが駅は約3km西に設けられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "みどり湖駅は長野県塩尻市にあり、JR東日本中央本線の駅である。開業以来無人駅である。",
+   "en": "Midoriko Station is in Shiojiri, Nagano Prefecture, and is a station on the Chūō Main Line of JR East. It has been an unstaffed station since it opened.",
+   "quotes": [
+    "みどり湖駅（みどりこえき）は、長野県塩尻市大字上西条道畑にある、東日本旅客鉄道（JR東日本）中央本線の駅である 。",
+    "開業以来無人駅であるが、毎年8月15日の諏訪湖祭湖上花火大会、および9月第一土曜日の全国新作花火競技大会開催時のみJR東日本社員による臨時出札がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "AI予約バス",
+    "reading": null,
+    "term_en": "AI-booked bus",
+    "ja": "「のるーと塩尻」は塩尻市地域振興バスのAI予約バスである。",
+    "en": "A community transport bus service run by Shiojiri City that operates as an AI-booked bus.",
+    "quotes": [
+     "当駅近くに塩尻市地域振興バスのAI予約バス「のるーと塩尻」のみどり湖駅バス停（同じ塩尻市地域振興バス「すてっぷくん」の「塩尻東保育園」バス停と同一）があり、"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "みどり湖駅",
+    109952449
+   ],
+   [
+    "塩尻市",
+    112198474
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塩尻市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E5%B0%BB%E5%B8%82",
+    "revision": 112198474,
+    "revision_time": "2026-12-18T08:51:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%A9%E5%B0%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q857272",
+    "chars": 598
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6346384",
  "name_ja": "香登駅",
  "town": "Q863741",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,5 +114,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "香登駅",
+  "kana": "かがとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄赤穂線の開設と無人駅としての歴史",
+   "en": "JNR Akō Line opening and the station's unstaffed history",
+   "quotes": [
+    "1962年（昭和37年）9月1日：国鉄赤穂線伊部駅 - 東岡山駅間延伸時に開設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "香登駅は1962年の国鉄赤穂線の延伸時に開設された無人駅である。1987年の国鉄分割民営化に伴いJR西日本の駅となる。",
+   "en": "Kagato Station is an unstaffed station that opened in 1962 when the JNR Akō Line was extended. With the 1987 breakup and privatization of JNR, it became a station of JR West.",
+   "quotes": [
+    "1962年（昭和37年）9月1日：国鉄赤穂線伊部駅 - 東岡山駅間延伸時に開設。旅客のみ取扱う無人駅。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR西日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "香登駅は駅前広場にバリアフリー公衆トイレがあり、ロータリーもある。駅周辺は住宅地である。",
+   "en": "Kagato Station has a barrier-free public toilet in front of the station plaza, and there is also a rotary. The area around the station is residential.",
+   "quotes": [
+    "小さいながら駅前広場（バリアフリー公衆トイレ有）、ロータリーがある。住宅地である。商店等は無い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "香登駅",
+    110529329
+   ],
+   [
+    "備前市",
+    112224929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "備前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%B8%82",
+    "revision": 112224929,
+    "revision_time": "2026-12-20T09:33:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%82%99%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q863741",
+    "chars": 414
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "香登駅",
+     "en": "Kagato Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "香登",
+     "en": "Kagato"
+    }
+   }
+  ]
+ }
 }

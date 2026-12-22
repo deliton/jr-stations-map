@@ -2,7 +2,7 @@
  "station_id": "Q844049",
  "name_ja": "上諏訪駅",
  "town": "Q846338",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -376,5 +376,125 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上諏訪駅",
+  "kana": "かみすわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "上諏訪温泉と機関区の駅の歴史",
+   "en": "Kami-Suwa Hot Spring and the History of the Station",
+   "quotes": [
+    "駅周辺には上諏訪温泉が湧出し温泉宿が軒を連ねることから、多くの観光客が訪れる。",
+    "古くは上諏訪機関区が設置され、蒸気機関車の石炭・水などの補給が行われた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代には下諏訪宿のひとつ手前の宿場として上諏訪宿が栄えた。近世には高島藩領であった。",
+   "en": "In the Edo period, Kami-Suwa flourished as a post town just before Shimo-Suwa on the road. In the early modern period it was part of Takashima Domain.",
+   "quotes": [
+    "江戸時代に整備された甲州街道の終着の宿場町である下諏訪宿のひとつ手前の宿場として上諏訪宿が栄える。",
+    "近世には高島藩領であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上諏訪駅は長野県諏訪市にあるJR東日本中央本線の駅である。当駅の1番線ホームにも足湯があり、列車を眺めながら浸かることができる。",
+   "en": "Kami-Suwa Station is a station on the Chūō Main Line operated by JR East, located in Suwa, Nagano Prefecture. The Track 1 platform of this station also has a foot bath, where you can soak while watching the trains.",
+   "quotes": [
+    "上諏訪駅（かみすわえき）は、長野県諏訪市諏訪一丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "当駅の1番線ホームにも足湯があり、列車を眺めながら浸かることができる（後述）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "足湯",
+    "reading": null,
+    "term_en": "foot bath",
+    "ja": "列車を眺めながら浸かることができるものである。",
+    "en": "A foot bath where you can soak while watching the trains.",
+    "quotes": [
+     "当駅の1番線ホームにも足湯があり、列車を眺めながら浸かることができる（後述）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "上諏訪機関区",
+    "reading": null,
+    "term_en": "Kami-Suwa Locomotive Depot",
+    "ja": "蒸気機関車の石炭・水などの補給が行われた機関区である。",
+    "en": "A locomotive depot where steam locomotives were supplied with coal and water.",
+    "quotes": [
+     "古くは上諏訪機関区が設置され、蒸気機関車の石炭・水などの補給が行われた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1950,
+   "quote": "1950年（昭和25年）3月：現駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上諏訪駅",
+    111666453
+   ],
+   [
+    "諏訪市",
+    112198400
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "諏訪市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%AB%8F%E8%A8%AA%E5%B8%82",
+    "revision": 112198400,
+    "revision_time": "2026-12-18T08:46:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%AB%8F%E8%A8%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q846338",
+    "chars": 1428
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "上諏訪駅",
+     "en": "Kami-Suwa Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "高島",
+     "en": "Takashima"
+    }
+   }
+  ]
+ }
 }

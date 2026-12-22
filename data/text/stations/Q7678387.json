@@ -2,7 +2,7 @@
  "station_id": "Q7678387",
  "name_ja": "滝ノ間駅",
  "town": "Q1205948",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,77 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "滝ノ間駅",
+  "kana": "たきのまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元負担で建設された請願駅",
+   "en": "A request stop built with local funding",
+   "quotes": [
+    "開業当初から無人駅で、地元の負担で建設された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "滝ノ間駅は秋田県山本郡八峰町にある、JR東日本五能線の駅である。",
+   "en": "Takinoma Station is a station on the Gonō Line of JR East, in Happo, Akita Prefecture.",
+   "quotes": [
+    "滝ノ間駅（たきのまえき）は、秋田県山本郡八峰町八森滝の間家向にある、東日本旅客鉄道（JR東日本）五能線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滝ノ間駅",
+    111955652
+   ],
+   [
+    "八峰町",
+    112196917
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八峰町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B0%E7%94%BA",
+    "revision": 112196917,
+    "revision_time": "2026-12-18T06:57:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B3%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併の経緯",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205948",
+    "chars": 743
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "滝ノ間駅の周辺は、五能線にディーゼル車が運行するのに伴い、簡易停車場の設置を望む声が高まった滝の間地区である。",
+     "quotes": [
+      "滝の間地区に簡易停車場の設置を望む声が高まり"
+     ]
+    }
+   }
+  ]
+ }
 }

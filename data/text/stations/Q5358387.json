@@ -2,7 +2,7 @@
  "station_id": "Q5358387",
  "name_ja": "岩国駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -445,5 +445,101 @@
    "item": "Rayon Town"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "岩国駅",
+  "kana": "いわくにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍事都市と岩国駅の歴史",
+   "en": "The military city and the history of Iwakuni Station",
+   "quotes": [
+    "昭和に入り、近隣の広島や呉や江田島と並んで、日本陸軍燃料廠や海軍潜水艦訓練基地や海軍岩国航空隊などが設置され、軍事都市としての色が濃くなり、別々の町だった岩国と麻里布が合併して市制を敷いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の東側には帝國人造絹糸の工場が建設された後、軽工業の工場が進出して工業地区が発展した。駅周辺は昭和に入り、日本陸軍燃料廠や海軍岩国航空隊などが設置され、軍事都市としての色が濃くなった。",
+   "en": "East of the station, a rayon company built a factory, and then light-industry factories moved in and developed an industrial district. From 1926 on, the Japanese Army fuel depot and the Navy air group at Iwakuni were set up around the station, and the area took on a stronger character as a military city.",
+   "quotes": [
+    "1925年（大正14年）、現岩国駅周辺の麻里布地区に帝國人造絹糸（帝人）の工場が建設された。",
+    "以降岩国港を基盤にして山陽パルプ工業（現・日本製紙）、東洋紡績などの軽工業の工場が進出し、「人絹町」と呼ばれる工業地区が発展した。",
+    "昭和に入り、近隣の広島や呉や江田島と並んで、日本陸軍燃料廠や海軍潜水艦訓練基地や海軍岩国航空隊などが設置され、軍事都市としての色が濃くなり、別々の町だった岩国と麻里布が合併して市制を敷いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）11月26日：東西自由通路の新設と橋上駅舎化工事が終了し、使用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岩国駅",
+    112051629
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩国市にある西日本旅客鉄道と日本貨物鉄道の駅である。1987年に国鉄分割民営化により両社の駅となり、2017年11月26日から四代目駅舎（現行）が使用されている。",
+     "quotes": [
+      "山口県岩国市麻里布町一丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）の駅である。",
+      "2017年（平成29年）11月26日：東西自由通路の新設と橋上駅舎化工事が終了し、使用を開始する。当初は2018年春を予定していたが前倒しとなった。これに伴い全面バリアフリー化。四代目駅舎（現行）使用開始。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "人絹町",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Military City and Iwakuni Station History"
+   }
+  ]
+ },
+ "retranslated": 2
 }

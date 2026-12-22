@@ -2,7 +2,7 @@
  "station_id": "Q11627685",
  "name_ja": "西寒河江駅",
  "town": "Q823955",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -141,5 +141,95 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西寒河江駅",
+  "kana": "にしさがええき"
+ },
+ "story": {
+  "title": {
+   "ja": "寒河江市の歴史と左沢線の開通",
+   "en": "History of Sagae and the opening of the Aterazawa Line",
+   "quotes": [
+    "1921年（大正10年）に左沢線寒河江駅が新設され、大正11年（1922年）以降は山形市に至る左沢線の全線開通によって西村山郡一帯の行政・経済の中心地として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "当駅は山形県寒河江市にあり、東日本旅客鉄道左沢線の駅である。駅の周りは寒河江の市街である。",
+   "en": "This station is in Sagae, Yamagata Prefecture, and is a station on the Aterazawa Line operated by JR East. The area around the station is the urban area of Sagae.",
+   "quotes": [
+    "西寒河江駅（にしさがええき）は、山形県寒河江市六供町（ろっくまち）1丁目にある、東日本旅客鉄道（JR東日本）左沢線の駅である。",
+    "あたりは寒河江の市街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "左沢線",
+    "reading": null,
+    "term_en": "Aterazawa Line",
+    "ja": "左沢線は、山形市に至る路線である。",
+    "en": "The Aterazawa Line is a line that leads to Yamagata.",
+    "quotes": [
+     "大正11年（1922年）以降は山形市に至る左沢線の全線開通によって西村山郡一帯の行政・経済の中心地として発展した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西寒河江駅",
+    111835231
+   ],
+   [
+    "寒河江市",
+    112196994
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "寒河江市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B8%82",
+    "revision": 112196994,
+    "revision_time": "2026-12-18T07:02:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 - 近世",
+     "歴史 / 戊辰戦争",
+     "歴史 / 明治以降",
+     "歴史 / 市制施行以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q823955",
+    "chars": 5177
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅が新設された1951年当時、駅の周りは寒河江の市街である。左沢線の旧来の駅の間に駅が増えた。",
+     "quotes": [
+      "あたりは寒河江の市街である。",
+      "当駅は1951年（昭和26年）に新設された駅である。"
+     ]
+    }
+   }
+  ]
+ }
 }

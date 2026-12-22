@@ -2,7 +2,7 @@
  "station_id": "Q3455733",
  "name_ja": "紀三井寺駅",
  "town": "Q200747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -265,6 +265,127 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kimiidera Station is a station in Wakayama, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. Its current elevated station building came into use on September 1, 2004."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "紀三井寺駅",
+  "kana": "きみいでらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "紀勢西線の開通に伴う開業",
+   "en": "Opening With the Former Line",
+   "quotes": [
+    "1924年（大正13年）2月28日：紀勢西線の和歌山駅（現在の紀和駅）から東和歌山駅（現在の和歌山駅）を経て箕島駅までの開通に伴い開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "紀三井寺の周辺には、唐僧・為光により護国院（紀三井寺）が開創されたと伝える古い寺の歴史がある。1940年（昭和15年）4月1日に紀三井寺町が和歌山市に編入された。",
+   "en": "The area around Kimiidera has an old temple history: an ancient temple, known as Kimiidera, is said to have been founded by a Tang Chinese monk. On April 1, 1940, Kimiidera Town was merged into Wakayama.",
+   "quotes": [
+    "宝亀元年（770年） - 唐僧・為光により護国院（紀三井寺）が開創されたと伝える。",
+    "1940年（昭和15年）4月1日 - 紀三井寺町を編入。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "紀三井寺駅は和歌山県和歌山市にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。現在の橋上駅舎は2004年（平成16年）9月1日に使用開始となった。",
+   "en": null,
+   "quotes": [
+    "紀三井寺駅（きみいでらえき）は、和歌山県和歌山市三葛（みかずら）にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2004年（平成16年）9月1日：現在の橋上駅舎が使用開始となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "和歌浦",
+    "reading": null,
+    "term_en": "",
+    "ja": "和歌浦は古代からの名勝地である。",
+    "en": "Wakanoura has been a famous scenic spot since ancient times.",
+    "quotes": [
+     "天正13年（1585年） - 豊臣秀吉の命を受けた豊臣秀長による和歌山城築城開始。古代からの名勝地「和歌浦」に対して、秀吉が「和歌山」と命名したことに由来する。「紀州征伐」も参照。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）9月1日：現在の橋上駅舎が使用開始となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀三井寺駅",
+    108460028
+   ],
+   [
+    "和歌山市",
+    112204173
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "和歌山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112204173,
+    "revision_time": "2026-12-18T17:36:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%92%8C%E6%AD%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q200747",
+    "chars": 1932
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kimiidera Station is a station in Wakayama, Wakayama Prefecture, on the JR West Kisei Main Line (Kinokuni Line). The current elevated station building began use on September 1, 2004."
+   }
+  ]
+ },
+ "retranslated": 2
 }

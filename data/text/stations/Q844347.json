@@ -2,7 +2,7 @@
  "station_id": "Q844347",
  "name_ja": "北八王子駅",
  "town": "Q208863",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,7 +200,7 @@
   {
    "year": 2009,
    "ja": "北八王子駅の下りホーム拝島方60 mが2 m拡幅され、拡幅部分にも屋根が設置される。",
-   "en": "The down platform on the Haijima side of Kita-Hachiōji Station is widened by 2 m over a length of 60 m, and a roof is also installed over the widened section.",
+   "en": "The 60 m section of the down platform on the side toward the adjacent station is widened by 2 m at Kita-Hachiōji Station, and a roof is also installed over the widened section.",
    "quote": "2009年（平成21年）3月中旬：混雑緩和のため、下りホーム拝島方60 mを2 m拡幅するとともに、拡幅部分にも屋根を設置。",
    "source": "S1"
   },
@@ -221,6 +221,112 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The fifteen post towns of Hachiōji are the largest post towns on the old highway to Kōshū and serve as a hub for goods in the surrounding area. After the country opens at the end of the Edo period, the textile industry thrives from the Meiji Restoration onward, and the town develops around the Edo-period post towns."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "北八王子駅",
+  "kana": "きたはちおうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "多摩地域有数の工場が集積する地帯から宅地造成へ",
+   "en": "From a major factory belt to housing development",
+   "quotes": [
+    "八王子市の北部に立地する当駅の周辺は多摩地域有数の工場が集積する地帯になっていたが、宅地造成も進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "八王子横山十五宿は甲州街道中で最大の宿場町として、また多摩地域の物資の集散地として栄えた。幕末の開国後、明治維新期以降は織物産業が繁栄し、江戸時代からの宿場町を中心に街も発展した。",
+   "en": "The fifteen post towns of Yokoyama in Hachiōji were the largest post town along an old highway, and they also flourished as a center where goods were gathered and distributed for the surrounding region. After the opening of the country at the end of the shogunate, the textile industry prospered from the Meiji Restoration onward, and the town developed around the post towns founded in the Edo period.",
+   "quotes": [
+    "八王子横山十五宿は甲州街道中で最大の宿場町として、また多摩地域の物資の集散地として栄えた。",
+    "幕末の開国後、明治維新期以降は織物産業が繁栄し、江戸時代からの宿場町を中心に街も発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北八王子駅は東京都八王子市石川町にある、JR東日本八高線の駅である。西口側は主に住宅地である。",
+   "en": "Kita-Hachiōji Station is a JR East station on the Hachikō Line, located in Ishikawa Town, Hachiōji, Tokyo. The west exit side is mainly residential.",
+   "quotes": [
+    "北八王子駅（きたはちおうじえき）は、東京都八王子市石川町にある、東日本旅客鉄道（JR東日本）八高線の駅である。",
+    "西口側は主に住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "request station",
+    "ja": "地元が建設費を全額負担して建設された駅である。",
+    "en": "A station that was built with its construction costs fully paid by the local community.",
+    "quotes": [
+     "建設費200万円全額を地元が負担して建設された請願駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北八王子駅",
+    111910319
+   ],
+   [
+    "八王子市",
+    112232140
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八王子市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82",
+    "revision": 112232140,
+    "revision_time": "2026-12-21T01:34:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治",
+     "歴史 / 近代 / 大正",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 近代 / 平成",
+     "歴史 / 沿革 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q208863",
+    "chars": 2604
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1996,
+     "quote": "八王子 - 高麗川間の電化開業に伴い、相対式ホーム2面2線になり、橋上駅舎が設けられて正式に有人駅となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

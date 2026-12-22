@@ -2,7 +2,7 @@
  "station_id": "Q11658111",
  "name_ja": "院内駅",
  "town": "Q633272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -174,7 +174,7 @@
   {
    "year": 1904,
    "ja": "鉄道作業局の駅として院内町に開業する",
-   "en": "Opens as a Railway Works Bureau station in Innai Town",
+   "en": "Opens as a station of the Railway Works Bureau in the town",
    "quote": "1904年（明治37年）10月21日：鉄道作業局（国鉄）の駅として雄勝郡院内町（現在は同郡雄勝町を経て湯沢市）に開業。",
    "source": "S1"
   },
@@ -271,5 +271,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "院内駅",
+  "kana": "いんないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄駅としての開業と合築駅舎",
+   "en": "Opening as a JNR Station and Combined Station Building",
+   "quotes": [
+    "1904年（明治37年）10月21日：鉄道作業局（国鉄）の駅として雄勝郡院内町（現在は同郡雄勝町を経て湯沢市）に開業。",
+    "4月8日：「院内銀山異人館」が開業し、合築駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "院内駅は、雄勝郡院内町に1904年に開業した鉄道作業局の駅である。1988年に木造旧駅舎が火事で焼失し、1989年に合築駅舎が完成した。",
+   "en": "Innai Station is a station of the state railway agency that opened in Innai Town in 1904. In 1988 the old wooden station building burned down in a fire, and in 1989 a combined station building was completed.",
+   "quotes": [
+    "1904年（明治37年）10月21日：鉄道作業局（国鉄）の駅として雄勝郡院内町（現在は同郡雄勝町を経て湯沢市）に開業。",
+    "2月2日：火事で木造旧駅舎が焼失。",
+    "4月8日：「院内銀山異人館」が開業し、合築駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "院内駅は秋田県湯沢市にある東日本旅客鉄道奥羽本線の駅であり、秋田県内の駅としては最も南に位置する。",
+   "en": "Innai Station is a station on the Ōu Main Line of JR East in Yuzawa, Akita Prefecture, and is the southernmost station in Akita Prefecture.",
+   "quotes": [
+    "院内駅（いんないえき）は、秋田県湯沢市上院内字小沢にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "秋田県内の駅としては最も南に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1989,
+   "quote": "4月8日：「院内銀山異人館」が開業し、合築駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "院内駅",
+    111322694
+   ],
+   [
+    "湯沢市",
+    112196837
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湯沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%AF%E6%B2%A2%E5%B8%82",
+    "revision": 112196837,
+    "revision_time": "2026-12-18T06:51:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%AF%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q633272",
+    "chars": 521
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

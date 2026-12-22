@@ -2,7 +2,7 @@
  "station_id": "Q1049000",
  "name_ja": "宇治駅",
  "town": "Q326956",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,5 +279,81 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宇治駅",
+  "kana": "うじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奈良鉄道の延伸で開業した宇治駅の歴史",
+   "en": "The history of Uji Station, opened by a railway extension",
+   "quotes": [
+    "1896年（明治29年）1月25日：奈良鉄道の桃山駅 - 玉水駅間延伸時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宇治には646年に宇治橋が架けられ、1052年には平等院が建立された。1183年には宇治川の戦いがおこり、源義経が木曾義仲軍を破った。",
+   "en": "A bridge was built at Uji in 646, and a famous temple was built there in 1052. In 1183, the Battle of the Uji River was fought, and a warrior defeated a rival warrior's army.",
+   "quotes": [
+    "大化2年（646年） - 元興寺の僧道登が宇治橋を架ける。",
+    "永承7年（1052年） - 藤原頼通が平等院を建立する。",
+    "治承7年/寿永2年（1183年） - 宇治川の戦いがおこる。源義経が木曾義仲軍を破る。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宇治駅は京都府宇治市にあるJR西日本奈良線の駅である。駅の南口には休憩施設を備えた宇治市観光協会の案内所がある。",
+   "en": "Uji Station is a station in Uji, Kyoto Prefecture, on the Nara Line operated by JR West. The south exit has an information office with a rest area, run by the local tourist association.",
+   "quotes": [
+    "宇治駅（うじえき）は、京都府宇治市宇治宇文字にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
+    "駅の南口には、休憩施設を備えた宇治市観光協会の案内所がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）8月7日：橋上駅舎の使用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇治駅 (JR西日本)",
+    111880224
+   ],
+   [
+    "宇治市",
+    112203632
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇治市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E6%B2%BB%E5%B8%82",
+    "revision": 112203632,
+    "revision_time": "2026-12-18T16:24:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E6%B2%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q326956",
+    "chars": 1060
+   }
+  ],
+  "dropped": []
+ }
 }

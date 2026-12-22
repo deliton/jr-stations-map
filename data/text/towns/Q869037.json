@@ -2,7 +2,7 @@
  "town_id": "Q869037",
  "name_ja": "高砂市",
  "name_en": "Takasago",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -67,14 +67,14 @@
   {
    "year": 1954,
    "ja": "加古郡高砂町・荒井村・印南郡曽根町・伊保村が合併して高砂市が発足する",
-   "en": "Takasago Town, Sone Town and others merge to form Takasago.",
+   "en": "Takasago Town, a village, a town and a village merge to form Takasago City",
    "quote": "1954年7月1日 - 加古郡高砂町・荒井村・印南郡曽根町・伊保村が合併して発足。",
    "source": "S2"
   },
   {
    "year": 1957,
    "ja": "印南郡北浜村が高砂市に編入される",
-   "en": "Kitahama Village is annexed into Takasago.",
+   "en": "A village is incorporated into Takasago City",
    "quote": "1957年3月10日 - 印南郡北浜村を編入。",
    "source": "S2"
   }
@@ -82,11 +82,13 @@
  "highlights": [
   {
    "ja": "縄文時代の貝塚遺跡である日笠山貝塚が曽根地区の山麓にある。",
-   "en": "A Jomon-period shell mound site, the Hikasayama shell mound, was located at the foot of the hills in the Sone district.",
+   "en": "A Jomon-period shell mound lies at the foot of the mountain in a local area of Sone.",
    "quotes": [
     "高砂市の南西部・曽根地区の山麓には、縄文時代の貝塚遺跡である日笠山貝塚がある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "室町時代に梶原氏が代々城主を務めた高砂城は、戦国時代の三木合戦の際に別所氏側の兵糧供給拠点として機能した。その後、羽柴秀吉によって落城させられた。",
@@ -94,7 +96,9 @@
    "quotes": [
     "室町時代より梶原氏が代々城主を務めた高砂城は、戦国時代の三木合戦の際に別所氏側の兵糧供給拠点として機能したが、羽柴秀吉によって落城させられた（高砂城の戦い）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "江戸時代に高砂町出身の工楽松右衛門が、高砂を拠点に海運業や港湾改修などを広く手掛けた。",
@@ -102,7 +106,9 @@
    "quotes": [
     "江戸時代には、同町出身の工楽松右衛門が高砂を拠点に海運業や港湾改修などを広く手掛けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "工楽松右衛門の事業",
+   "title_en": "The enterprise of a local man"
   },
   {
    "ja": "1961年から1974年にかけて、海岸が県の事業によって計約280万平方メートルにわたって埋め立てられた。",
@@ -110,7 +116,9 @@
    "quotes": [
     "海岸は1961年から1974年にかけて、県の事業によって計約280万平方メートルにわたって埋め立てられ、播磨臨海工業地帯の中核のひとつとして財政的発展をとげるに至った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "海岸の埋め立て",
+   "title_en": "Coastal Land Reclamation"
   }
  ],
  "dropped": [
@@ -121,7 +129,29 @@
     "ja": "古",
     "en": "Inishie"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "古",
+    "en": "inishie"
+   }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "日笠山貝塚の所在"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "高砂城の歴史"
+  }
+ ],
+ "retranslated": 2
 }

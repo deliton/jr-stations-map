@@ -2,7 +2,7 @@
  "station_id": "Q55530499",
  "name_ja": "Jヴィレッジ駅",
  "town": "Q1354867",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -234,5 +234,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "事故後の拠点から新駅へ",
+   "en": "From post-accident base to new station",
+   "quotes": [
+    "Jヴィレッジは、東京電力の出資により広野町と楢葉町にまたがって設置された日本初のサッカー向けナショナルトレーニングセンターであったが、福島第一原子力発電所事故を受けてその収束に向けた作業のための拠点として使われていた。",
+    "従来は駅から距離があるために、Jヴィレッジへはバスを利用していたが、利便性を向上させる目的でJヴィレッジ付近への駅の新設を双葉地方町村会から福島県に対して2017年（平成29年）11月に要望し、駅設置へ向けて動き出した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "Jヴィレッジは、事故後の収束作業の拠点として使われていた。広野町と楢葉町は事故により全町避難となっていたが、避難指示が解除されたのち、Jヴィレッジの周辺に駅が設けられることになった。",
+   "en": "J-Village was used as a base for the cleanup work after the accident. Hirono and Naraha towns had been fully evacuated due to the accident, but after the evacuation orders were lifted, a station was set up near J-Village.",
+   "quotes": [
+    "Jヴィレッジは、東京電力の出資により広野町と楢葉町にまたがって設置された日本初のサッカー向けナショナルトレーニングセンターであったが、福島第一原子力発電所事故を受けてその収束に向けた作業のための拠点として使われていた。",
+    "広野町、楢葉町ともに事故により全町避難となっていたが、広野町は2012年（平成24年）4月に、楢葉町は2015年（平成27年）9月に避難指示が解除された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "Jヴィレッジ駅は福島県双葉郡楢葉町にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。2020年3月14日に常設駅に昇格し、ICカード「Suica」の利用が可能である。",
+   "en": "J-Village Station is in Naraha, Fukushima Prefecture, and is a station on the Jōban Line of JR East. On March 14, 2020, it was upgraded to a permanent station, and the IC card Suica can be used there.",
+   "quotes": [
+    "Jヴィレッジ駅（ジェイビレッジえき）は、福島県双葉郡楢葉町大字山田岡字下岩沢にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "2020年（令和2年）3月14日：常設駅に昇格。東京近郊区間に編入され、ICカード「Suica」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "警戒区域",
+    "reading": null,
+    "term_en": "Restricted zone",
+    "ja": "警戒区域は、半径20km以内に指定され、区域内の立ち入りができなくなる区域である。",
+    "en": "A restricted zone is designated within a radius of 20 km, and entry into the area is no longer possible.",
+    "quotes": [
+     "地震に伴う津波による福島第一原子力発電所事故の影響で町の大部分が半径20km以内の警戒区域に指定され、区域内の立ち入りが出来なくなる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "Jヴィレッジ駅",
+    111938205
+   ],
+   [
+    "楢葉町",
+    112197491
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "楢葉町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A5%A2%E8%91%89%E7%94%BA",
+    "revision": 112197491,
+    "revision_time": "2026-12-18T07:44:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A5%A2%E8%91%89%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1354867",
+    "chars": 999
+   }
+  ],
+  "dropped": []
+ }
 }

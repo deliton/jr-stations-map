@@ -2,7 +2,7 @@
  "station_id": "Q899541",
  "name_ja": "内子駅",
  "town": "Q1018717",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,137 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "内子駅",
+  "kana": "うちこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大洲街道の交通の要衝",
+   "en": "A key transport hub on the old road to Ozu.",
+   "quotes": [
+    "古くから大洲街道の交通の要衝として、また四国遍路の通過地として栄えた町である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある町は古くから大洲街道の交通の要衝として栄えた。江戸時代から明治時代にかけて和紙と木蝋の生産で栄え、木蝋は最盛期に全国生産の約30パーセントを占めた。",
+   "en": "The town where the station stands has long thrived as a key transport hub on the old road to Ozu. From the Edo period to the Meiji period, it prospers from producing Japanese paper and wax from sumac. Its wax accounts for about 30 percent of national output at its peak.",
+   "quotes": [
+    "古くから大洲街道の交通の要衝として、また四国遍路の通過地として栄えた町である。",
+    "江戸時代から明治時代にかけ、和紙と木蝋の生産で栄え、特に木蝋は品質の高さで海外でも評価されるほど名を馳せ、最盛期には全国生産の約30パーセントを占めた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "内子駅は愛媛県喜多郡内子町にある高架駅で、全特急列車が停車する。内子線と予讃線（新線）の2路線が乗り入れている。",
+   "en": "Uchiko Station is an elevated station in Uchiko, Ehime Prefecture, where all express trains stop. Two lines run through it: the Uchiko Line and the new section of the Yosan Line.",
+   "quotes": [
+    "内子駅（うちこえき）は、愛媛県喜多郡内子町内子にある、四国旅客鉄道（JR四国）の駅。高架駅となっており、全特急列車が停車する。",
+    "内子線を所属線とし、予讃線（新線）を加えた2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "内子駅",
+    112057683
+   ],
+   [
+    "内子町",
+    112225909
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "内子町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%AD%90%E7%94%BA",
+    "revision": 112225909,
+    "revision_time": "2026-12-20T10:51:44Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%86%85%E5%AD%90%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1018717",
+    "chars": 2458
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "内子駅",
+     "en": "Uchiko Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "内子",
+     "en": "Uchiko"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "愛媛県",
+     "en": "Ehime Prefecture"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "内子町",
+     "en": "Uchiko-chō"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "予讃線",
+     "en": "Yosan Line"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "内子線",
+     "en": "Uchiko Line"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "A key transport hub on the Ōzu Highway"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The town where the station stands has long thrived as a key transport hub on the Ōzu Highway. From the Edo to the Meiji period it prospered through the production of washi paper and wood wax, and at its peak wood wax made up about 30 percent of national production."
+   }
+  ]
+ },
+ "retranslated": 2
 }

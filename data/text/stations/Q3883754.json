@@ -2,7 +2,7 @@
  "station_id": "Q3883754",
  "name_ja": "冠着駅",
  "town": "Q1072656",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,5 +190,113 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "冠着駅",
+  "kana": "かむりきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "冠着駅は、旧・坂井村で唯一の旅客駅だった。当駅は旅客を対象としない信号場として設置された経緯から、旧坂井村の中心地から離れた場所にある。",
+   "en": "Kamuriki Station was the only passenger station in the former village. Because it was set up as a signal station not meant for passengers, it is located away from the center of the former village.",
+   "quotes": [
+    "旧・坂井村で唯一の旅客駅だったが、当駅は旅客を対象としない信号場として設置された経緯から旧坂井村の中心地から離れた場所にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "冠着駅は長野県東筑摩郡筑北村坂井にあり、JR東日本篠ノ井線の駅である。駅裏にはマレットゴルフ場、駅前には通勤用の月極駐車場と自転車置き場がある。",
+   "en": "Kamuriki Station is in Chikuhoku, Nagano Prefecture, and is a station on the JR East Shinonoi Line. Behind the station is a mallet golf course, and in front of the station there are a monthly parking lot for commuters and a bicycle parking area.",
+   "quotes": [
+    "冠着駅（かむりきえき）は、長野県東筑摩郡筑北村坂井にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。",
+    "駅裏にはマレットゴルフ場、駅前には通勤用の月極駐車場と自転車置き場がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信号場",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "信号場は、旅客を対象としない施設として設置された場所である。",
+    "en": "A signal station is a facility set up not for passengers.",
+    "quotes": [
+     "当駅は旅客を対象としない信号場として設置された経緯から旧坂井村の中心地から離れた場所にある。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "彦左エ門駅",
+    "reading": null,
+    "term_en": "alternative station name",
+    "ja": "彦左エ門駅は、駅開設を働きかけた村長の名を取って近隣で呼ばれていた駅の別名である。",
+    "en": "A nickname for the station used locally, taken from the name of the village head who urged that the station be opened.",
+    "quotes": [
+     "近隣では当時、駅開設を働きかけた村長の名を取り、「彦左エ門駅」とも呼ばれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "冠着駅",
+    111532438
+   ],
+   [
+    "筑北村",
+    112198715
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "筑北村",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%8C%97%E6%9D%91",
+    "revision": 112198715,
+    "revision_time": "2026-12-18T09:07:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E5%8C%97%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1072656",
+    "chars": 299
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "冠着信号場から駅への格上げ",
+     "quotes": [
+      "1945年（昭和20年）4月1日：駅に格上げし、冠着駅となる。旅客営業のみ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅は、1972年に冠着駅が移行した駅の種類である。",
+     "quotes": [
+      "4月25日：簡易委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

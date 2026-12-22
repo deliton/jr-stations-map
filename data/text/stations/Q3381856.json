@@ -2,7 +2,7 @@
  "station_id": "Q3381856",
  "name_ja": "海南駅",
  "town": "Q841309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,7 +256,7 @@
   {
    "year": 1924,
    "ja": "この駅は国鉄紀勢西線の日方町駅として開業する。",
-   "en": null,
+   "en": "This station opens as Hikatamachi Station on the former line of JNR.",
    "quote": "国鉄紀勢西線の日方町駅（ひかたまちえき）が日方駅の南西に開業する。",
    "source": "S1"
   },
@@ -378,7 +378,111 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "This station opens as Hikata Town Station on a former JNR line."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kainan Station is a station in Kainan, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. It is the representative station of Kainan. All regular trains, including the limited express Kuroshio, stop here."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "海南駅",
+  "kana": "かいなんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日方町駅として開業し海南駅に改称",
+   "en": "Opens as Hikatamachi Station and is renamed Kainan Station.",
+   "quotes": [
+    "当駅は1924年（大正13年）2月、国鉄・紀勢西線の最初の開通区間として和歌山駅（現在の紀和駅）から東和歌山駅（現在の和歌山駅）を経て箕島駅までが開通したと同時に、紀勢西線の日方町駅（ひかたまちえき）として開業した。",
+    "1934年（昭和9年）に海南市が発足したことを受け、1936年（昭和11年）に日方町駅が海南駅（かいなんえき）に改称した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは古くから都と白浜の湯治場の中継地として栄えた海南市の中心部である。",
+   "en": "The area around the station is the central part of Kainan, which has long been a stopover between the capital and the Shirahama hot-spring retreat.",
+   "quotes": [
+    "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。",
+    "海南市中心部のやや東側にある。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "海南駅は和歌山県海南市にある西日本旅客鉄道紀勢本線の駅である。海南市の代表駅であり、特急「くろしお」を含むすべての定期列車が停車する。",
+   "en": "Kainan Station is a station on the Kisei Main Line, operated by JR West, in Kainan, Wakayama Prefecture. It is the representative station of Kainan, and all regular trains, including the limited express Kuroshio, stop there.",
+   "quotes": [
+    "海南駅（かいなんえき）は、和歌山県海南市名高にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "海南市の代表駅である。",
+    "特急「くろしお」を含むすべての定期列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "海南駅",
+    112021576
+   ],
+   [
+    "海南市",
+    112204179
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E5%B8%82",
+    "revision": 112204179,
+    "revision_time": "2026-12-18T17:37:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q841309",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "日方町駅",
+     "en": "Hikata Town Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Opened as Hikata Town Station, renamed Kainan Station"
+   }
+  ]
+ },
+ "retranslated": 2
 }

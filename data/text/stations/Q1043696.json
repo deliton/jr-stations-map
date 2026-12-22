@@ -2,7 +2,7 @@
  "station_id": "Q1043696",
  "name_ja": "亀岡駅",
  "town": "Q633996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -298,5 +298,65 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "亀岡駅",
+  "kana": "かめおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "4月12日：橋上駅舎が完成し、供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "亀岡駅",
+    110988173
+   ],
+   [
+    "亀岡市",
+    112203635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "亀岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%80%E5%B2%A1%E5%B8%82",
+    "revision": 112203635,
+    "revision_time": "2026-12-18T16:25:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%80%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633996",
+    "chars": 2988
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "亀岡駅の周りの歴史",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q874020",
  "name_ja": "高山駅",
  "town": "Q622594",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -399,5 +399,63 @@
    "item": "is an Important Preservation District for Groups of Traditional Buildings."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高山駅",
+  "kana": "たかやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2016,
+   "quote": "2016年（平成28年）秋までに東西をつなぐ自由通路を備えた駅舎を完成させることになった。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高山駅",
+    111838444
+   ],
+   [
+    "高山市",
+    112198825
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82",
+    "revision": 112198825,
+    "revision_time": "2026-12-18T09:14:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治維新まで",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q622594",
+    "chars": 1024
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "昭和初期の開業から現在まで続く駅の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

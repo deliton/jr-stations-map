@@ -2,7 +2,7 @@
  "town_id": "Q11557298",
  "name_ja": "浅野 (北九州市)",
  "name_en": "Asano",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -33,11 +33,13 @@
  "highlights": [
   {
    "ja": "1931年に小倉築港が未竣工の埋立免許権を譲り受け、埋立を開始した。",
-   "en": "In 1931, Kokura Chikkō took over the unfinished reclamation license and began reclaiming the land.",
+   "en": "In 1931, Kokura Chikko acquires the unfinished reclamation license and starts reclaiming land.",
    "quotes": [
     "1931年（昭和6年）7月 - 浅野財閥創始者浅野総一郎により設立された小倉築港（後の小倉興産）が、小倉地先公有水面埋立竣工地の所有権とともに未竣工の385,002m2の埋立免許権を浅野小倉製鋼所（後の住友金属工業、現・日本製鉄）から譲り受け、埋立を開始。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "小倉築港による埋立の開始",
+   "title_en": "Kokura Chikko begins land reclamation"
   },
   {
    "ja": "1948年に小倉豊楽園球場が開設された。",
@@ -45,7 +47,9 @@
    "quotes": [
     "1948年（昭和23年）7月 - 小倉豊楽園球場が開設される（1957年（昭和32年）10月閉鎖）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "小倉豊楽園球場の開設",
+   "title_en": null
   },
   {
    "ja": "1977年に西日本総合展示場が開設された。",
@@ -53,7 +57,9 @@
    "quotes": [
     "1977年（昭和52年）5月 - 西日本総合展示場が開設される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "西日本総合展示場の開設",
+   "title_en": "Opening of the West Japan General Exhibition Center"
   }
  ],
  "dropped": [
@@ -67,7 +73,15 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Opening of Kokura Hōraku-en Baseball Stadium"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

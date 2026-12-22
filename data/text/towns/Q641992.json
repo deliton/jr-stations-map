@@ -2,7 +2,7 @@
  "town_id": "Q641992",
  "name_ja": "むつ市",
  "name_en": "Mutsu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -64,7 +64,7 @@
   {
    "year": 1959,
    "ja": "下北郡田名部町と大湊町が合併し、大湊田名部市が誕生する",
-   "en": "Tanabu Town and Ōminato Town merge to form Ōminato Tanabu City.",
+   "en": "Tanabu Town and a neighboring town merge to form Ōminato Tanabu City.",
    "quote": "下北郡田名部町と大湊町が合併、青森県8番目の大湊田名部市（おおみなとたなぶし）が誕生。",
    "source": "S2"
   },
@@ -84,23 +84,29 @@
     "1870年、戊辰戦争で賊軍とされた会津藩が領地没収の引き換えに斗南藩（となみはん）三万石として再興が許される。",
     "斗南藩士たちは北辺の地で、薩長政府への復仇を誓い斗南「南、すなわち薩長と斗（戦）う」と名乗り開墾作業に従事したが、火山灰台地の痩せた土地で農業は振るわず、"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "斗南藩の再興と開墾",
+   "title_en": "Revival and reclamation of Tonami Han"
   },
   {
    "ja": "大湊は下北七湊の一つであり、明治以降は帝国海軍の軍港となった。",
-   "en": "Ōminato was one of the Shimokita Seven Ports, and after the Meiji era it became an Imperial Navy military port.",
+   "en": "The town is one of the Shimokita Seven Ports and became an Imperial Japanese Navy base after the Meiji era.",
    "quotes": [
     "大湊は下北七湊の一つであり、明治以降は帝国海軍の軍港となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大湊と下北七湊",
+   "title_en": "The town and the Shimokita Seven Ports"
   },
   {
    "ja": "太平洋戦争の末期に大湊町は海軍の基地があったため空襲を受けた。",
-   "en": "Near the end of the Pacific War, Ōminato Town was hit by air raids because it had a naval base.",
+   "en": "Near the end of the Pacific War, the town was bombed because it had a naval base.",
    "quotes": [
     "太平洋戦争の末期は、大湊町であり、市制施行していなかったが、海軍の基地があるということもあり空襲を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大湊町への空襲",
+   "title_en": "Air raid on the town"
   },
   {
    "ja": "2022年5月にアツギ東北の撤退により500人が失業した。",
@@ -108,7 +114,9 @@
    "quotes": [
     "2022年（令和4年）5月 - アツギ東北の撤退により500人が失業する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "アツギ東北の撤退",
+   "title_en": "Withdrawal of the Tohoku company"
   }
  ],
  "dropped": [
@@ -121,7 +129,15 @@
     "quote": "市名をむつ市に改め、日本初のひらがな名の市となる。",
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Two towns and one village in Shimokita District are annexed."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

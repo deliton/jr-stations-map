@@ -2,7 +2,7 @@
  "station_id": "Q5356141",
  "name_ja": "芝川駅",
  "town": "Q496072",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -218,5 +218,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "芝川駅",
+  "kana": "しばかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "急行「富士川」の停車駅から普通列車の駅へ",
+   "en": "From Fujikawa Express Stop to Local Train Station",
+   "quotes": [
+    "当駅は、かつては急行「富士川」の停車駅であったが、1995年（平成7年）、「富士川」が特急に格上げされると通過駅（客扱いが無い）とされ、普通列車のみの停車駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "芝川駅はかつて急行「富士川」の停車駅であった。1995年に「富士川」が特急に格上げされると、普通列車のみが停車する駅となった。",
+   "en": "Shibakawa Station was once a stop for the Fujikawa express. In 1995, when the Fujikawa was upgraded to a limited express, it became a station where only local trains stop.",
+   "quotes": [
+    "当駅は、かつては急行「富士川」の停車駅であったが、1995年（平成7年）、「富士川」が特急に格上げされると通過駅（客扱いが無い）とされ、普通列車のみの停車駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "芝川駅は静岡県富士宮市羽鮒にあり、東海旅客鉄道（JR東海）身延線の駅である。普通列車のみが停車する。",
+   "en": "Shibakawa Station is in Fujinomiya, Shizuoka Prefecture, and is a station on the Minobu Line operated by JR Central. Only local trains stop here.",
+   "quotes": [
+    "芝川駅（しばかわえき）は、静岡県富士宮市羽鮒にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "普通列車のみが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2012,
+   "quote": "2012年（平成24年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芝川駅",
+    111605670
+   ],
+   [
+    "富士宮市",
+    112200329
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82",
+    "revision": 112200329,
+    "revision_time": "2026-12-18T11:30:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世以降",
+     "行政 / 行政の歴史",
+     "行政 / 現代の歴史",
+     "出身人物 / 歴史人物"
+    ],
+    "qid": "Q496072",
+    "chars": 3144
+   }
+  ],
+  "dropped": []
+ }
 }

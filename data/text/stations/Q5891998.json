@@ -2,7 +2,7 @@
  "station_id": "Q5891998",
  "name_ja": "保内駅",
  "town": "Q817273",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,7 +105,7 @@
  ],
  "about": {
   "ja": "保内駅は、新潟県三条市にある、JR東日本信越本線の駅である。駅の周辺では植木の生産が盛んである。",
-  "en": "Honai Station is a station on the JR East Shin'etsu Main Line in Sanjō, Niigata Prefecture. Ueki production is thriving around the station.",
+  "en": "Honai Station is a station on the Shin'etsu Main Line of JR East in Sanjō, Niigata Prefecture. Ornamental tree nursery production is thriving around the station.",
   "quotes": [
    "保内駅（ほないえき）は、新潟県三条市上保内にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
    "保内では植木の生産が盛んであり、「オープンガーデン」として見学できる日本庭園が多く点在する。"
@@ -115,7 +115,7 @@
   {
    "year": 1943,
    "ja": "鉄道省の保内信号場として開設される。",
-   "en": "The Railway Ministry's Honai Signal Station opens.",
+   "en": "The Railway Ministry opens it as Honai Signal Station.",
    "quote": "1943年（昭和18年）9月20日：鉄道省（国有鉄道）の保内信号場として開設。",
    "source": "S1"
   },
@@ -188,5 +188,107 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "保内駅",
+  "kana": "ほないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旗本小浜民部の支配下にあった保内",
+   "en": "Honai, under the control of a bannerman",
+   "quotes": [
+    "保内地区はもともと幕領であり、旗本小浜民部の支配下にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "保内地区はもともと幕領であり、旗本小浜民部の支配下にあった。低湿地で水田としては不向きであったため、「穂が無い」土地として地名「保内」の由来となったと伝わる。",
+   "en": "The Honai area is originally shogunate territory and under the control of a bannerman. Its low, wet ground was unsuitable for paddy fields, and tradition holds that the name Honai came from land where no rice ears grew.",
+   "quotes": [
+    "保内地区はもともと幕領であり、旗本小浜民部の支配下にあった。",
+    "低湿地で水田としては不向きであったため、「穂が無い」土地として地名「保内」の由来となったと伝わる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "保内駅は新潟県三条市上保内にある、JR東日本信越本線の駅である。現駅舎は2000年2月29日に改築された。",
+   "en": "Honai Station is a station on the Shin'etsu Main Line of JR East in Sanjō, Niigata Prefecture. The current station building is rebuilt on February 29, 2000.",
+   "quotes": [
+    "保内駅（ほないえき）は、新潟県三条市上保内にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "2000年（平成12年）2月29日：現駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）2月29日：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "保内駅",
+    110012887
+   ],
+   [
+    "三条市",
+    112207026
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三条市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9D%A1%E5%B8%82",
+    "revision": 112207026,
+    "revision_time": "2026-12-19T02:08:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 年表 / 江戸時代以前",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代（旧三条市）",
+     "歴史 / 年表 / 平成時代（新市）",
+     "歴史 / 年表 / 令和時代",
+     "経済 / 三条市における金物業の歴史"
+    ],
+    "qid": "Q817273",
+    "chars": 6197
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "保内",
+     "en": "Honai"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "小浜",
+     "en": "Obama"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }
