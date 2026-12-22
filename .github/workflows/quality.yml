@@ -96,8 +96,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/quality/evidence.py --out build/evidence/coverage.json --github-output "$GITHUB_OUTPUT" \
-            same-tree --tree "$(git rev-parse 'HEAD^{tree}')"
-          echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+            same-tree --commit "$GITHUB_SHA"
       - name: Hand the proven coverage to the coverage gate
         if: steps.evidence.outputs.unit_evidence != ''
         uses: actions/upload-artifact@v7
@@ -349,7 +348,7 @@ jobs:
     needs: [plan, changes]
     if: needs.changes.outputs.base_sha != '' && needs.plan.outputs.recording != 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 110
     permissions:
       actions: read
       contents: read
@@ -382,13 +381,26 @@ jobs:
     if: needs.baseline.outputs.found == 'false'
     runs-on: macos-15
     timeout-minutes: 45
+    permissions:
+      actions: read
+      contents: read
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+      - name: See if another run measured it while this job was queued
+        id: again
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ needs.changes.outputs.base_sha }}
+        run: |
+          python3 scripts/quality/evidence.py --out build/baseline/coverage.json --github-output "$GITHUB_OUTPUT" \
+            base --commit "$BASE_SHA" --wait-minutes 0
       - name: Select Xcode
+        if: steps.again.outputs.found != 'true'
         run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
       - name: Swift packages
+        if: steps.again.outputs.found != 'true'
         uses: actions/cache/restore@v6
         with:
           path: ${{ env.SOURCE_PACKAGES }}
@@ -396,12 +408,14 @@ jobs:
           restore-keys: spm-xcode-${{ env.XCODE_VERSION }}-
       - name: Measure the base commit
         id: measure
+        if: steps.again.outputs.found != 'true'
         env:
           BASE_SHA: ${{ needs.changes.outputs.base_sha }}
         run: |
           mkdir -p build/baseline
           SOURCE_PACKAGES="$PWD/$SOURCE_PACKAGES" scripts/quality/base_coverage.sh "$BASE_SHA" build/baseline/coverage.json
-          echo "tree=$(git rev-parse "$BASE_SHA^{tree}")" >> "$GITHUB_OUTPUT"
+          python3 scripts/quality/evidence.py --github-output "$GITHUB_OUTPUT" \
+            base-name --tree "$(git rev-parse "$BASE_SHA^{tree}")"
       - name: Hand the baseline to the coverage gate
         uses: actions/upload-artifact@v7
         timeout-minutes: 5
@@ -410,10 +424,11 @@ jobs:
           path: build/baseline/coverage.json
           retention-days: 1
       - name: Keep the measured baseline for every pull request on this base
+        if: steps.measure.outcome == 'success'
         uses: actions/upload-artifact@v7
         timeout-minutes: 5
         with:
-          name: base-coverage-${{ steps.measure.outputs.tree }}
+          name: ${{ steps.measure.outputs.name }}
           path: build/baseline/coverage.json
           retention-days: 30
 
