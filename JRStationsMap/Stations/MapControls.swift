@@ -21,10 +21,13 @@ struct MapControls: View {
                 .padding(.horizontal, Space.pt16)
             }
             .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
-            if let town {
-                AreaChip(town: town, isOn: showsArea, action: onArea)
-                    .padding(.horizontal, Space.pt16)
+            ZStack {
+                if let town {
+                    AreaChip(town: town, isOn: showsArea, action: onArea)
+                        .padding(.horizontal, Space.pt16)
+                }
             }
+            .frame(minHeight: Size.hit)
         }
         .padding(.top, Space.pt8)
     }

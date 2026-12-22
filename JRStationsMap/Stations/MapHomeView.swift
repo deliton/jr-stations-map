@@ -28,16 +28,14 @@ struct MapHomeView: View {
     var body: some View {
         MapReader { proxy in
             stationMap(proxy)
-                .overlay(alignment: .bottomTrailing) { locateButton }
-                .overlay { callout }
+                .overlay { callout.ignoresSafeArea(edges: .bottom) }
                 .onChange(of: places.layers) { arrange(proxy) }
                 .onChange(of: showsStations) { arrange(proxy) }
                 .onChange(of: picker.marked) { arrange(proxy) }
         }
         .safeAreaInset(edge: .top) { controls }
-        .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
-        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
-        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
+        .safeAreaInset(edge: .bottom, spacing: 0) { StationSheetReserve() }
+        .overlay(alignment: .bottom) { panel }
         .modifier(LocationAlert(notice: $locator.notice, openURL: openURL))
         .onAppear(perform: appear)
         .onDisappear(perform: disappear)
@@ -103,6 +101,17 @@ struct MapHomeView: View {
             showsStations: $showsStations, places: places, town: picker.selection?.fact?.town,
             showsArea: picker.showsArea, onArea: picker.toggleArea
         )
+        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
+    }
+
+    private var panel: some View {
+        VStack(spacing: 0) {
+            locateButton
+                .frame(maxWidth: .infinity, alignment: .trailing)
+            sheet
+        }
+        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
+        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
     }
 
     private func stationMap(_ proxy: MapProxy) -> some View {

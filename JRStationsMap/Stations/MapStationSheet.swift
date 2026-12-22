@@ -26,7 +26,7 @@ struct MapStationSheet: View {
                 }
             }
             if !detail.lines.isEmpty {
-                LineBadgeGroup(lines: detail.lines.map { RailLine($0.line) })
+                StationSheetLines(lines: detail.lines.map { RailLine($0.line) })
                     .accessibilityElement(children: .contain)
                     .accessibilityIdentifier("map.sheet.lines")
             }
@@ -96,6 +96,48 @@ struct MapStationSheet: View {
         } else if let city = detail.summary.city {
             Text(city.resolved(for: locale))
         }
+    }
+}
+
+struct StationSheetLines: View {
+    let lines: [RailLine]
+
+    var body: some View {
+        ViewThatFits(in: .horizontal) {
+            row(lines)
+            rows
+            ScrollView(.horizontal, showsIndicators: false) {
+                rows
+                    .padding(.horizontal, Space.pt20)
+            }
+            .padding(.horizontal, -Space.pt20)
+        }
+    }
+
+    static func halves(of lines: [RailLine]) -> [[RailLine]] {
+        let first = (lines.count + 1) / 2
+        return [Array(lines.prefix(first)), Array(lines.dropFirst(first))].filter { !$0.isEmpty }
+    }
+
+    private var rows: some View {
+        VStack(alignment: .leading, spacing: Space.pt6) {
+            ForEach(Self.halves(of: lines), id: \.self) { row($0) }
+        }
+    }
+
+    private func row(_ lines: [RailLine]) -> some View {
+        HStack(spacing: Space.pt6) {
+            ForEach(lines) { LineBadge(line: $0).fixedSize() }
+        }
+    }
+}
+
+struct StationSheetReserve: View {
+    var body: some View {
+        MapStationSheet(selection: StationSample.tallest, isNearest: true, trip: StationSample.trip) { _ in }
+            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
+            .hidden()
+            .allowsHitTesting(false)
     }
 }
 
@@ -188,6 +230,20 @@ struct AreaChip: View {
 #Preview("Map · Station sheet with a long name", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map, inset: 0) {
         MapStationSheet(selection: StationSample.longName, trip: StationSample.trip) { _ in }
+            .padding(.top, Space.pt40)
+    }
+}
+
+#Preview("Map · Station sheet with many lines", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        MapStationSheet(selection: StationSample.manyLines) { _ in }
+            .padding(.top, Space.pt40)
+    }
+}
+
+#Preview("Map · Station sheet at the height kept free", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        MapStationSheet(selection: StationSample.tallest, isNearest: true, trip: StationSample.trip) { _ in }
             .padding(.top, Space.pt40)
     }
 }

@@ -166,6 +166,32 @@ struct MapHomeTests {
         window.isHidden = true
     }
 
+    @Test func aSecondRowOfLinesKeepsTheirOrder() {
+        #expect(StationSheetLines.halves(of: RailLine.kyotoStation).map(\.count) == [3, 2])
+        #expect(StationSheetLines.halves(of: RailLine.kyotoStation).flatMap(\.self) == RailLine.kyotoStation)
+        #expect(StationSheetLines.halves(of: [.nara]) == [[.nara]])
+    }
+
+    @Test(arguments: [
+        "Q801046", "Q283196", "Q801692", "Q801551", "Q801293", "Q385879", "Q701753", "Q801442", "Q4981057", "Q801505",
+        "Q3660507",
+    ])
+    func theSheetKeepsToTheHeightTheMapLeavesFree(id: String) async throws {
+        let detail = try #require(try await StationLibrary.bundled().station(id: id))
+        let selection = MapSelection(detail: detail, fact: nil, hasPlaces: true)
+        for language in ["ja_JP", "en_US"] {
+            let locale = Locale(identifier: language)
+            let sheet = MapStationSheet(selection: selection, isNearest: true, trip: StationSample.trip) { _ in }
+            #expect(Self.height(sheet, locale) <= Self.height(StationSheetReserve(), locale), "\(language)")
+        }
+    }
+
+    static func height(_ view: some View, _ locale: Locale) -> CGFloat {
+        let host = UIHostingController(rootView: view.environment(\.locale, locale))
+        host.safeAreaRegions = []
+        return host.sizeThatFits(in: CGSize(width: 393, height: 852)).height
+    }
+
     @Test func sheetsRender() async throws {
         let window = try Host.show(
             VStack {
