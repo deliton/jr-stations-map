@@ -45,7 +45,7 @@ final class MapDensityUITests: XCTestCase {
             RunLoop.current.run(until: Date(timeIntervalSinceNow: 0.3))
         }
         XCTAssertGreaterThan(stationsInView(status.label), count, status.label)
-        XCTAssertNotNil(status.label.range(of: "^[0-9]+ of [0-9]+ JR stations$", options: .regularExpression))
+        XCTAssertNotNil(status.label.range(of: "^[0-9,]+ of [0-9,]+ JR stations$", options: .regularExpression))
     }
 
     private static func checkSpacing(of pins: [CGRect]) {
@@ -59,7 +59,7 @@ final class MapDensityUITests: XCTestCase {
     }
 
     private static func stationsInView(_ label: String) -> Int {
-        label.split(separator: " ").compactMap { Int($0) }.max() ?? 0
+        label.replacingOccurrences(of: ",", with: "").split(separator: " ").compactMap { Int($0) }.max() ?? 0
     }
 
     @MainActor
