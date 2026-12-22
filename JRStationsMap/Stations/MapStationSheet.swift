@@ -26,7 +26,7 @@ struct MapStationSheet: View {
                 }
             }
             if !detail.lines.isEmpty {
-                StationSheetLines(lines: detail.lines.map { RailLine($0.line) })
+                StationSheetLines(lines: SearchMeta.chips(detail.lines.map(\.line)))
                     .accessibilityElement(children: .contain)
                     .accessibilityIdentifier("map.sheet.lines")
             }

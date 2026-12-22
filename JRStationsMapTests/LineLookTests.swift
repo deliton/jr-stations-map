@@ -122,15 +122,14 @@ struct LineLookTests {
 
     @Test(arguments: [
         (CGPoint(x: 50, y: 100), true),
-        (CGPoint(x: 50, y: 50), true),
-        (CGPoint(x: 90, y: 140), true),
+        (CGPoint(x: 58, y: 108), true),
+        (CGPoint(x: 50, y: 67), false),
+        (CGPoint(x: 50, y: 140), false),
+        (CGPoint(x: 76, y: 51), false),
         (CGPoint(x: 90, y: 100), false),
-        (CGPoint(x: 90, y: 20), false),
-        (CGPoint(x: 10, y: 60), false),
     ])
-    func theHubTakesTouchesOnlyWhereItIsDrawn(touch: CGPoint, isInside: Bool) {
-        let area = HubTouchArea(label: CGRect(x: -45, y: 28, width: 90, height: 20))
-        #expect(area.path(in: CGRect(x: 0, y: 0, width: 100, height: 200)).contains(touch) == isInside)
+    func theHubTakesTouchesOnlyAtTheStationItself(touch: CGPoint, isInside: Bool) {
+        #expect(HubTouchArea().path(in: CGRect(x: 0, y: 0, width: 100, height: 200)).contains(touch) == isInside)
     }
 
     @Test func theHubNamesTheStationWithoutTheWordStation() {

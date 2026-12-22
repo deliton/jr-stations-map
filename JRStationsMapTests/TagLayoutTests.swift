@@ -6,6 +6,14 @@ import Testing
 @MainActor
 struct TagLayoutTests {
     nonisolated static let museum = "京都国立博物館"
+    nonisolated static let crowds: [([CGPoint], TagSide?)] = [
+        ([], .right),
+        ([CGPoint(x: 40, y: -10)], .left),
+        ([CGPoint(x: -40, y: -10)], .right),
+        ([CGPoint(x: 40, y: -40)], .right),
+        ([CGPoint(x: 40, y: -10), CGPoint(x: -40, y: -10)], nil),
+    ]
+    nonisolated static let neighbours: [(Double, TagSide?)] = [(40, nil), (85, .right)]
 
     static func place(_ point: CGPoint) -> Coordinate {
         Coordinate(latitude: -point.y / 1000, longitude: point.x / 1000)
@@ -22,13 +30,7 @@ struct TagLayoutTests {
         TagLayout(scale: 360_000, heading: heading, hubID: hub, dot: 12, places: pins.map(place)).sides(of: stops)
     }
 
-    @Test(arguments: [
-        ([], TagSide.right),
-        ([CGPoint(x: 40, y: -10)], .left),
-        ([CGPoint(x: -40, y: -10)], .right),
-        ([CGPoint(x: 40, y: -40)], .right),
-        ([CGPoint(x: 40, y: -10), CGPoint(x: -40, y: -10)], nil),
-    ])
+    @Test(arguments: crowds)
     func aTagLeavesItsSideToAPlace(pins: [CGPoint], side: TagSide?) {
         #expect(Self.sides([Self.stop("a")], pins: pins)["a"] == side)
     }
@@ -51,7 +53,7 @@ struct TagLayoutTests {
         #expect(abs(east.y - middle.y + 10) < 0.01)
     }
 
-    @Test(arguments: [(40.0, nil), (85, TagSide.right)])
+    @Test(arguments: neighbours)
     func twoTagsNeverOverlap(apart: Double, second: TagSide?) {
         let sides = Self.sides([Self.stop("a"), Self.stop("b", at: CGPoint(x: apart, y: 0))])
         #expect(sides["a"] == .right)
@@ -71,7 +73,8 @@ struct TagLayoutTests {
         let space = map.marks(keeping: [kyoto.id], selected: kyoto).hubSpace
         places.arrange(around: [], hub: kyoto.coordinate, space: space, project: project)
         #expect(!places.pins.isEmpty)
-        #expect(places.pins.contains { $0.name.japanese == Self.museum } == (span < 0.06))
+        let showsMuseum = places.pins.contains { $0.name.japanese == Self.museum }
+        #expect(showsMuseum == (span < 0.06))
         let marks = map.marks(keeping: [kyoto.id], selected: kyoto, places: places.pins)
         #expect(marks.tagged[kyoto.id] != nil)
         for tag in marks.tags.compactMap({ $0.placed(project) }) {

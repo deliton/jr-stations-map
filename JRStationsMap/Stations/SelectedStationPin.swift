@@ -16,7 +16,7 @@ struct SelectedStation: Equatable {
     init(_ detail: StationDetail) {
         self.init(
             id: detail.id, name: detail.summary.name.withoutStation, coordinate: detail.summary.coordinate,
-            lines: detail.lines.map { RailLine($0.line) }
+            lines: SearchMeta.chips(detail.lines.map(\.line))
         )
     }
 
@@ -41,16 +41,9 @@ struct HubPointer: Shape {
 }
 
 struct HubTouchArea: Shape {
-    let label: CGRect
-
     func path(in rect: CGRect) -> Path {
         let station = CGRect(x: rect.midX, y: rect.midY, width: 0, height: 0)
-        let ring = station.offsetBy(dx: 0, dy: -StationHub.lift).insetBy(dx: -Size.hub / 2, dy: -Size.hub / 2)
-        return Path { path in
-            path.addEllipse(in: ring)
-            path.addEllipse(in: station.insetBy(dx: -Size.hit / 2, dy: -Size.hit / 2))
-            path.addRect(label.offsetBy(dx: rect.midX, dy: rect.midY))
-        }
+        return Path(ellipseIn: station.insetBy(dx: -Size.stationDot / 2, dy: -Size.stationDot / 2))
     }
 }
 
@@ -79,14 +72,8 @@ struct StationHub: View {
                 .offset(y: Self.labelBox(for: station, above: labelIsAbove).midY)
         }
         .frame(width: Size.hub, height: Self.height)
-        .contentShape(.interaction, HubTouchArea(label: touchedLabel))
-        .contentShape(.accessibility, Rectangle())
-    }
-
-    private var touchedLabel: CGRect {
-        let box = Self.labelBox(for: station, above: labelIsAbove)
-        let reach = max(0, MapPinLayout.nameSize.width - box.width) / 2
-        return box.insetBy(dx: -reach, dy: 0)
+        .allowsHitTesting(false)
+        .overlay { Color.clear.contentShape(.interaction, HubTouchArea()) }
     }
 
     nonisolated static func labelBox(for station: SelectedStation, above: Bool) -> CGRect {

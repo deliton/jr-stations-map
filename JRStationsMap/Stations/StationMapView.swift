@@ -145,7 +145,7 @@ struct StationMapMarker: View {
         }
         .onTapGesture(perform: select)
         .accessibilityElement(children: .ignore)
-        .contentShape(.accessibility, Rectangle())
+        .contentShape(.accessibility, Ellipse())
         .accessibilityLabel(station.title)
         .accessibilityValue(station.isShinkansenStop ? Text("新幹線停車駅") : Text(verbatim: ""))
         .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
