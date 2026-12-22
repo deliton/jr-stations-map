@@ -110,7 +110,7 @@ struct StationPin<Dot: View>: View {
 
 #Preview("Map · Selected station pin", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map) {
-        HStack(spacing: Space.pt10) {
+        HStack(spacing: Space.pt28) {
             StationPin(hub: nil) { StationDot(color: RailLine.kyoto.color) }
             ForEach([1, 3, 5], id: \.self) { count in
                 StationPin(hub: StationSample.hub(lines: count)) { StationDot(color: RailLine.kyoto.color) }

@@ -10,7 +10,6 @@ struct StationMapView: View {
     let showsStations: Bool
     let places: MapPlacePins
     let onSelect: (String) -> Void
-    let onTap: (CGPoint) -> Void
     let onSettle: (MKCoordinateRegion) -> Void
     let onMove: () -> Void
     var proxy: MapProxy?
@@ -35,7 +34,6 @@ struct StationMapView: View {
             UserMapContent(fix: fix)
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
-        .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region, scale: scale)
             onSettle(context.region)
