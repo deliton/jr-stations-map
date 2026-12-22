@@ -16,7 +16,7 @@ struct ComponentBehaviorTests {
 
     @Test func segmentSelectsItsOption() {
         let selection = Box(Segment.overview.id)
-        SegmentedControlSegment(option: .history, selection: selection.binding).select()
+        SegmentedControlSegment(option: .history, slide: nil, selection: selection.binding).select()
         #expect(selection.value == "history")
     }
 
