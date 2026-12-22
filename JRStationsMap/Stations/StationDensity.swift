@@ -26,18 +26,43 @@ enum StationDensity {
     static func clearances(_ ranked: [Coordinate]) -> [Double] {
         let points = ranked.map(position)
         var squares: [Double] = []
-        squares.reserveCapacity(points.count)
+        var westToEast: [Int] = []
         for (index, point) in points.enumerated() {
-            var nearest = Double.infinity
-            for other in 0..<index {
-                let offset = point - points[other]
-                let square = offset.x * offset.x + offset.y * offset.y
-                if square < nearest, square < squares[other] {
-                    nearest = square
-                }
-            }
-            squares.append(nearest)
+            let place = slot(for: point.x, in: westToEast, points)
+            let east = nearest(to: point, westToEast[place...], points, squares, limit: .infinity)
+            squares.append(nearest(to: point, westToEast[..<place].reversed(), points, squares, limit: east))
+            westToEast.insert(index, at: place)
         }
         return squares.map { $0.squareRoot() }
+    }
+
+    private static func slot(for longitude: Double, in order: [Int], _ points: [SIMD2<Double>]) -> Int {
+        var low = 0
+        var high = order.count
+        while low < high {
+            let middle = (low + high) / 2
+            if points[order[middle]].x < longitude {
+                low = middle + 1
+            } else {
+                high = middle
+            }
+        }
+        return low
+    }
+
+    private static func nearest(
+        to point: SIMD2<Double>, _ others: some Sequence<Int>, _ points: [SIMD2<Double>], _ squares: [Double],
+        limit: Double
+    ) -> Double {
+        var nearest = limit
+        for other in others {
+            let offset = points[other] - point
+            guard offset.x * offset.x < nearest else { break }
+            let square = offset.x * offset.x + offset.y * offset.y
+            if square < nearest, square < squares[other] {
+                nearest = square
+            }
+        }
+        return nearest
     }
 }
