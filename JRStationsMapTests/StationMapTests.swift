@@ -57,12 +57,28 @@ struct StationMapTests {
     static func map(_ model: StationMapModel, fix: UserFix) -> StationMapView {
         StationMapView(
             model: model, locator: MapLocator(), fix: fix, selectedID: nil, showsStations: true, onSelect: { _ in },
-            onSettle: { _ in }
+            onTap: { _ in }, onSettle: { _ in }
         )
     }
 
     static func read(_ status: MapStatus, _ language: String) throws -> String {
         String(localized: status.text, bundle: try AppStrings.bundle(language), locale: Locale(identifier: language))
+    }
+
+    @Test func aTapReachesTheNearestStationWithinAFingertip() throws {
+        let model = StationMapModel.bundled()
+        model.show(StationMapDefaults.start)
+        let kyoto = try #require(model.stations.first { $0.id == "Q801046" })
+        let dot = CGPoint(x: 200, y: 400)
+        let project = { (place: Coordinate) -> CGPoint? in
+            CGPoint(
+                x: dot.x + (place.longitude - kyoto.longitude) * 3000,
+                y: dot.y - (place.latitude - kyoto.latitude) * 3000)
+        }
+        #expect(model.station(at: dot, project: project) == "Q801046")
+        #expect(model.station(at: CGPoint(x: 205, y: 404), project: project) == "Q801046")
+        #expect(model.station(at: CGPoint(x: -4000, y: -4000), project: project) == nil)
+        #expect(model.station(at: dot) { _ in nil } == nil)
     }
 
     @Test func hostedMapLoadsStationsWhenTheCameraSettles() async throws {

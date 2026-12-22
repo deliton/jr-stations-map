@@ -73,6 +73,7 @@ final class LocationUITests: XCTestCase {
         XCTAssertTrue(home.waitForExistence(timeout: 15))
         drag(app, across: 0.2)
         pause(2)
+        XCTAssertEqual(name.label, "Yūrakuchō Station", "the drag selected a station")
         let before = place(of: home)
         let other = app.buttons[try otherStation(in: app)]
         other.tap()

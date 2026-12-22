@@ -71,6 +71,15 @@ final class StationMapModel {
         return loaded
     }
 
+    func station(at tap: CGPoint, project: (Coordinate) -> CGPoint?) -> String? {
+        let reached = stations.compactMap { station -> (id: String, distance: CGFloat)? in
+            guard let point = project(Coordinate(station.coordinate)) else { return nil }
+            let distance = hypot(point.x - tap.x, point.y - tap.y)
+            return distance <= Size.hit / 2 ? (station.id, distance) : nil
+        }
+        return reached.min { $0.distance < $1.distance }?.id
+    }
+
     static func describe(_ page: StationPage) -> MapStatus {
         switch page.total {
         case 0: .empty

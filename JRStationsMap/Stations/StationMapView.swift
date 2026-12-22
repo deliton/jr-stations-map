@@ -11,6 +11,7 @@ struct StationMapView: View {
     let selectedID: String?
     let showsStations: Bool
     let onSelect: (String) -> Void
+    let onTap: (CGPoint) -> Void
     let onSettle: (Coordinate) -> Void
 
     var body: some View {
@@ -29,6 +30,7 @@ struct StationMapView: View {
             UserMapContent(fix: fix)
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
+        .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
             onSettle(Coordinate(context.region.center))
@@ -74,17 +76,16 @@ struct StationMapMarker: View {
     let onSelect: (String) -> Void
 
     var body: some View {
-        Button(action: select) {
-            StationDot(line: StationMapView.marker)
-                .scaleEffect(isSelected ? 1.4 : 1)
-                .frame(width: Size.hit, height: Size.hit)
-                .contentShape(Circle())
-        }
-        .buttonStyle(.plain)
-        .animation(.snappy, value: isSelected)
-        .accessibilityLabel(station.title)
-        .accessibilityAddTraits(isSelected ? .isSelected : [])
-        .accessibilityIdentifier("map.station.\(station.id)")
+        StationDot(line: StationMapView.marker)
+            .scaleEffect(isSelected ? 1.4 : 1)
+            .frame(width: Size.hit, height: Size.hit)
+            .contentShape(Circle())
+            .animation(.snappy, value: isSelected)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(station.title)
+            .accessibilityAddTraits(isSelected ? [.isButton, .isSelected] : .isButton)
+            .accessibilityAction(.default, select)
+            .accessibilityIdentifier("map.station.\(station.id)")
     }
 
     func select() {

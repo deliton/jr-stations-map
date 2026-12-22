@@ -101,6 +101,27 @@ struct MapHomeTests {
         #expect(!model.showsArea)
     }
 
+    @Test func aTapOnTheMapChoosesTheStationUnderItAndNothingElsewhere() async throws {
+        let library = try StationLibrary.bundled()
+        let picker = MapSelectionModel(store: library)
+        let map = StationMapModel.bundled()
+        map.show(StationMapDefaults.start)
+        let kyoto = try #require(map.stations.first { $0.id == "Q801046" })
+        let home = MapHomeView(map: map, store: library, picker: picker) { _ in }
+        let project = { (place: Coordinate) -> CGPoint? in
+            place == Coordinate(kyoto.coordinate) ? CGPoint(x: 200, y: 400) : nil
+        }
+        home.choose(at: CGPoint(x: 260, y: 400), project: project)
+        try await Task.sleep(for: .milliseconds(200))
+        #expect(picker.selectedID == nil)
+        home.choose(at: CGPoint(x: 210, y: 395), project: project)
+        for _ in 0..<20 where picker.selection == nil {
+            try await Task.sleep(for: .milliseconds(100))
+        }
+        #expect(picker.selection?.detail.id == "Q801046")
+        #expect(picker.isTapped)
+    }
+
     @Test func theHomeShowsTheAreaSheetWhenAsked() async throws {
         let picker = MapSelectionModel(store: try StationLibrary.bundled())
         await picker.pick("Q801046")
