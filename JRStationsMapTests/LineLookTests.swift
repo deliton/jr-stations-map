@@ -138,7 +138,7 @@ struct LineLookTests {
         model.show(StationDatabaseTests.japan)
         let local = model.lines.filter { $0.kind == .conventional }
         #expect(!local.isEmpty)
-        #expect(local.allSatisfy(\.shades.isEmpty))
+        #expect(local.allSatisfy { $0.shades.isEmpty })
         let settled = Box(false)
         let map = Map(initialPosition: .region(StationDatabaseTests.japan)) {
             RailLines(lines: model.lines, weight: model.weight)
