@@ -68,10 +68,12 @@ struct LineShapeTests {
         #expect(!model.lines.isEmpty)
         #expect(model.lines.allSatisfy { $0.meets(area) })
         #expect(model.lines.contains { $0.lineID == "Q1195820-jr-west" })
+        let near = Set(model.lines.map(\.id))
         let shown = model.lines.count
         model.show(StationMapDefaults.start)
         #expect(model.lines.count == shown)
         model.show(StationDatabaseTests.japan)
         #expect(model.lines.count > shown)
+        #expect(near.isDisjoint(with: model.lines.map(\.id)))
     }
 }

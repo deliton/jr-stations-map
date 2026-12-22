@@ -30,6 +30,7 @@ struct MapHomeView: View {
             locator: locator,
             fix: location?.fix,
             selectedID: picker.pinnedID,
+            keptIDs: keptIDs,
             showsStations: showsStations,
             onSelect: picker.select,
             onSettle: picker.settle
@@ -70,6 +71,10 @@ struct MapHomeView: View {
             .padding(Space.pt16)
             .accessibilityIdentifier("map.locate")
         }
+    }
+
+    private var keptIDs: Set<String> {
+        Set([picker.pinnedID, picker.selection?.detail.id].compactMap(\.self))
     }
 
     private var controls: some View {

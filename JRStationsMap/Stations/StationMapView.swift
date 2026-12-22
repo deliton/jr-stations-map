@@ -2,13 +2,13 @@ import MapKit
 import SwiftUI
 
 struct StationMapView: View {
-    static let marker = RailLine(name: LocalizedText(japanese: "JR", english: "JR"), color: Color(.lineKyoto))
     static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
     @Bindable var locator: MapLocator
     let fix: UserFix?
     let selectedID: String?
+    var keptIDs: Set<String> = []
     let showsStations: Bool
     let onSelect: (String) -> Void
     let onSettle: (Coordinate, Bool) -> Void
@@ -20,7 +20,7 @@ struct StationMapView: View {
                     .stroke(path.color, style: Self.stroke)
             }
             if showsStations {
-                ForEach(model.stations) { station in
+                ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(station: station, isSelected: station.id == selectedID, onSelect: onSelect)
                     }
@@ -32,6 +32,14 @@ struct StationMapView: View {
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
             onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
+        }
+        .onMapCameraChange(frequency: .continuous) { context in
+            model.thin(context.region)
+        }
+        .onGeometryChange(for: Double.self) {
+            Double($0.size.width)
+        } action: {
+            model.width = $0
         }
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
@@ -75,7 +83,7 @@ struct StationMapMarker: View {
 
     var body: some View {
         Button(action: select) {
-            StationDot(line: StationMapView.marker)
+            StationDot(color: station.pinColor)
                 .scaleEffect(isSelected ? 1.4 : 1)
                 .frame(width: Size.hit, height: Size.hit)
                 .contentShape(Circle())
