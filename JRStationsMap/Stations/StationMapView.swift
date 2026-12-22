@@ -28,6 +28,7 @@ struct StationMapView: View {
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
+            model.heading = context.camera.heading
             model.show(context.region, scale: scale)
             motion.widen(to: model.weight.expressStroke.lineWidth)
             motion.show(model.express, detail: LineDetail.fitting(context.region), in: frame(context.camera))
@@ -52,7 +53,7 @@ struct StationMapView: View {
 
     private var currentMarks: MapMarks {
         guard showsStations else {
-            return MapMarks(stations: [], selected: nil, tagged: [], dot: model.weight.dot, places: places.places)
+            return MapMarks(stations: [], selected: nil, tagged: [:], dot: model.weight.dot, places: places.places)
         }
         return model.marks(
             keeping: keptIDs, selected: selected, places: places.places,
@@ -121,7 +122,7 @@ struct StationMarkers: MapContent {
             Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                 StationMapMarker(
                     station: station, hub: marks.selected?.hub(at: station.id), dot: marks.dot,
-                    labelIsAbove: marks.labelIsAbove, isTagged: marks.tagged.contains(station.id), onSelect: onSelect
+                    labelIsAbove: marks.labelIsAbove, tag: marks.tagged[station.id], onSelect: onSelect
                 )
             }
             .annotationTitles(marks.selected?.id == station.id ? .hidden : .automatic)
@@ -134,13 +135,13 @@ struct StationMapMarker: View {
     let hub: SelectedStation?
     var dot = Size.stationDot
     var labelIsAbove = false
-    var isTagged = false
+    var tag: TagSide?
     let onSelect: (String) -> Void
 
     var body: some View {
-        StationPin(hub: hub, labelIsAbove: labelIsAbove) {
+        StationPin(hub: hub, labelIsAbove: labelIsAbove, tag: tag) {
             StationDot(color: station.pinColor, diameter: dot)
-                .shinkansenStop(station.isShinkansenStop, isTagged: isTagged, radius: dot / 2)
+                .shinkansenStop(station.isShinkansenStop, tag: tag, radius: dot / 2)
         }
         .onTapGesture(perform: select)
         .accessibilityElement(children: .ignore)

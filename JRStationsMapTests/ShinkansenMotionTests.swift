@@ -284,7 +284,7 @@ struct ShinkansenViewTests {
         let window = try Host.show(
             VStack {
                 StationMapMarker(station: stop, hub: nil) { _ in }
-                StationMapMarker(station: stop, hub: nil, isTagged: true) { _ in }
+                StationMapMarker(station: stop, hub: nil, tag: .right) { _ in }
                 StationMapMarker(station: local, hub: nil) { _ in }
             }
         )

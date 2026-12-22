@@ -73,6 +73,10 @@ struct ShinkansenLookTests {
         let dot = ShinkansenTag.box(radius: Size.hub / 4)
         #expect(dot.minX == 2.5)
         #expect(dot.maxY == -7)
+        let left = ShinkansenTag.box(radius: Size.hub / 2, on: .left)
+        #expect(left.maxX == -hub.minX)
+        #expect(left.size == hub.size)
+        #expect(left.minY == hub.minY)
     }
 
     @MainActor

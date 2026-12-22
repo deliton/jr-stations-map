@@ -73,7 +73,7 @@ struct MapHomeView: View {
         let marks = map.marks(keeping: keptIDs, selected: picker.marked)
         places.arrange(
             around: stationPoints, hub: hub, labelIsAbove: marks.labelIsAbove,
-            tags: showsStations ? marks.reserved : [],
+            space: showsStations ? marks.hubSpace : HubSpace(),
             project: Self.projection(proxy)
         )
     }

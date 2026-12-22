@@ -7,7 +7,7 @@ extension EnvironmentValues {
 
 struct ShinkansenStop: ViewModifier {
     let isOn: Bool
-    let isTagged: Bool
+    let tag: TagSide?
     let radius: CGFloat
 
     func body(content: Content) -> some View {
@@ -18,25 +18,25 @@ struct ShinkansenStop: ViewModifier {
                 }
             }
             .overlay {
-                if isOn, isTagged {
-                    tag
+                if isOn, let tag {
+                    label(on: tag)
                 }
             }
     }
 
-    private var tag: some View {
+    private func label(on side: TagSide) -> some View {
         let corner = ShinkansenTag.corner(radius: radius)
         return Color.clear
             .frame(width: 0, height: 0)
-            .overlay(alignment: .bottomLeading) { ShinkansenTag().fixedSize() }
-            .offset(x: corner.x, y: corner.y)
+            .overlay(alignment: side == .right ? .bottomLeading : .bottomTrailing) { ShinkansenTag().fixedSize() }
+            .offset(x: side == .right ? corner.x : -corner.x, y: corner.y)
             .allowsHitTesting(false)
     }
 }
 
 extension View {
-    func shinkansenStop(_ isOn: Bool, isTagged: Bool = true, radius: CGFloat) -> some View {
-        modifier(ShinkansenStop(isOn: isOn, isTagged: isTagged, radius: radius))
+    func shinkansenStop(_ isOn: Bool, tag: TagSide? = .right, radius: CGFloat) -> some View {
+        modifier(ShinkansenStop(isOn: isOn, tag: tag, radius: radius))
     }
 }
 
@@ -220,7 +220,7 @@ extension CAAnimation {
     PreviewPair(ground: .map) {
         HStack(spacing: 80) {
             StationDot(color: Color(.shinkansenBeam))
-                .shinkansenStop(true, isTagged: false, radius: Size.stationDot / 2)
+                .shinkansenStop(true, tag: nil, radius: Size.stationDot / 2)
             StationDot(color: StationDot.interchange)
                 .shinkansenStop(true, radius: Size.stationDot / 2)
             InterchangeHub(lines: RailLine.kyotoStation)

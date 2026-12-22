@@ -116,7 +116,7 @@ struct LineLookTests {
         #expect(StationHub.labelBox(for: kyoto, above: true).maxY < tag.minY)
         #expect(StationHub.labelBox(for: StationSample.hub(lines: 1), above: true).maxY == -StationHub.top)
         let marks = model.marks(keeping: [kyoto.id], selected: kyoto)
-        #expect(marks.reserved.count == marks.tags.count + (isCrowded ? 1 : 0))
+        #expect((marks.hubSpace.raisedLabel != nil) == isCrowded)
         #expect(abs(StationHubLabel.width(of: kyoto.name) - 68) < 4)
     }
 

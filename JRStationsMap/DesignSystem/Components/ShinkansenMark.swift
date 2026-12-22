@@ -94,9 +94,10 @@ struct ShinkansenTag: View {
         return CGPoint(x: 5 * share, y: -14 * share)
     }
 
-    nonisolated static func box(radius: CGFloat) -> CGRect {
+    nonisolated static func box(radius: CGFloat, on side: TagSide = .right) -> CGRect {
         let place = corner(radius: radius)
-        return CGRect(x: place.x, y: place.y - size.height, width: size.width, height: size.height)
+        let left = side == .right ? place.x : -place.x - size.width
+        return CGRect(x: left, y: place.y - size.height, width: size.width, height: size.height)
     }
 }
 

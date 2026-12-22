@@ -64,6 +64,7 @@ struct StationHub: View {
 
     let station: SelectedStation
     var labelIsAbove = false
+    var tag: TagSide? = .right
 
     var body: some View {
         ZStack {
@@ -72,7 +73,7 @@ struct StationHub: View {
                 .frame(width: Self.pointer.width, height: Self.pointer.height)
                 .offset(y: -Self.pointer.height / 2)
             InterchangeHub(lines: station.lines)
-                .shinkansenStop(station.isShinkansenStop, radius: Size.hub / 2)
+                .shinkansenStop(station.isShinkansenStop, tag: tag, radius: Size.hub / 2)
                 .offset(y: -Self.lift)
             StationHubLabel(name: station.name)
                 .offset(y: Self.labelBox(for: station, above: labelIsAbove).midY)
@@ -106,13 +107,14 @@ struct StationPin<Dot: View>: View {
 
     let hub: SelectedStation?
     var labelIsAbove = false
+    var tag: TagSide? = .right
     @ViewBuilder let dot: () -> Dot
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         ZStack {
             if let hub {
-                StationHub(station: hub, labelIsAbove: labelIsAbove)
+                StationHub(station: hub, labelIsAbove: labelIsAbove, tag: tag)
                     .transition(reduceMotion ? AnyTransition.opacity : Self.grow)
             } else {
                 dot()

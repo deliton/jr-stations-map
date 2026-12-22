@@ -50,6 +50,7 @@ final class StationMapModel {
     private(set) var showsLinks = false
     private(set) var weight = LineWeight(line: LineWeight.opening.line)
     private(set) var status: MapStatus
+    var heading = 0.0
     @ObservationIgnored var size = StationMapDefaults.size
     @ObservationIgnored private var tracks: [String: LinePath] = [:]
     @ObservationIgnored private var spreadTracks: [String: LinePath] = [:]
@@ -134,20 +135,25 @@ final class StationMapModel {
         keeping kept: Set<String>, selected: SelectedStation?, places: [MapPlaceRecord] = [], user: Coordinate? = nil
     ) -> MapMarks {
         let shown = pins(keeping: kept)
+        let layout = TagLayout(
+            scale: shownScale, heading: heading, hubID: selected?.id, dot: weight.dot,
+            places: places.map(\.coordinate)
+        )
         return MapMarks(
-            stations: shown, selected: selected, tagged: tagged(shown, selectedID: selected?.id), dot: weight.dot,
+            stations: shown, selected: selected,
+            tagged: layout.sides(of: tagged(shown, selectedID: selected?.id)), dot: weight.dot,
             labelIsAbove: crowdsLabel(of: selected, keeping: kept), places: places, user: user
         )
     }
 
-    private func tagged(_ pins: [StationRecord], selectedID: String?) -> Set<String> {
+    private func tagged(_ pins: [StationRecord], selectedID: String?) -> [StationRecord] {
         let stops = pins.filter(\.isShinkansenStop)
         let chosen = stops.filter { $0.id == selectedID }
         let others = stops.filter { station in
             station.tagClearance * shownScale >= StationDensity.tagSpacing
                 && Self.isClear(station, of: chosen, at: shownScale, by: StationDensity.tagSpacing)
         }
-        return Set((chosen + others).map(\.id))
+        return chosen + others
     }
 
     static func isClear(
