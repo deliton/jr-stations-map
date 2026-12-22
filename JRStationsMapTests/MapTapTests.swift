@@ -95,18 +95,28 @@ struct MapTapTests {
         await model.load(MapPlacesTests.close)
         model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
         let layer = MapCalloutLayer(places: model) { _ in }.frame(width: 393, height: 852)
-        let bare = try #require(ImageRenderer(content: layer).uiImage?.pngData())
+        let window = try Host.show(layer)
+        let bare = try await Self.picture(of: window)
         let pin = try #require(model.pins.first)
         model.toggle(pin.id) { _ in CGPoint(x: 196, y: 400) }
-        let shown = try #require(ImageRenderer(content: layer).uiImage?.pngData())
+        let shown = try await Self.picture(of: window)
         #expect(shown != bare)
         model.follow { _ in CGPoint(x: 196, y: -400) }
-        let past = try #require(ImageRenderer(content: layer).uiImage?.pngData())
+        let past = try await Self.picture(of: window)
         #expect(past == bare)
         model.follow { _ in CGPoint(x: 196, y: 100) }
-        let window = try Host.show(layer)
-        try await Host.settle()
+        let below = try await Self.picture(of: window)
+        #expect(below != bare)
+        #expect(below != shown)
         window.isHidden = true
+    }
+
+    static func picture(of window: UIWindow) async throws -> Data {
+        try await Host.settle()
+        let image = UIGraphicsImageRenderer(bounds: window.bounds).image { _ in
+            window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
+        }
+        return try #require(image.pngData())
     }
 
     @Test func theMovingViewsAreOnlyMadeInCode() {
