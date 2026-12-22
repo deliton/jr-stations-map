@@ -6,7 +6,7 @@ struct ExpressPath: Identifiable {
     let coordinates: [CLLocationCoordinate2D]
 
     static func unshared(_ lines: [LinePath]) -> [ExpressPath] {
-        var drawn: Set<TrackLeg> = []
+        var drawn: Set<SIMD4<Double>> = []
         return lines.filter { $0.kind == .shinkansen }.flatMap { line in
             fresh(line.coordinates, drawn: &drawn).enumerated().map { index, stretch in
                 ExpressPath(id: "\(line.id) \(index)", lineID: line.lineID, coordinates: stretch)
@@ -15,12 +15,12 @@ struct ExpressPath: Identifiable {
     }
 
     private static func fresh(
-        _ track: [CLLocationCoordinate2D], drawn: inout Set<TrackLeg>
+        _ track: [CLLocationCoordinate2D], drawn: inout Set<SIMD4<Double>>
     ) -> [[CLLocationCoordinate2D]] {
         var stretches: [[CLLocationCoordinate2D]] = []
         var isOpen = false
         for (start, end) in zip(track, track.dropFirst()) {
-            guard drawn.insert(TrackLeg(start, end)).inserted else {
+            guard drawn.insert(leg(start, end)).inserted else {
                 isOpen = false
                 continue
             }
@@ -33,17 +33,11 @@ struct ExpressPath: Identifiable {
         }
         return stretches
     }
-}
 
-struct TrackLeg: Hashable {
-    let west: SIMD2<Double>
-    let east: SIMD2<Double>
-
-    init(_ start: CLLocationCoordinate2D, _ end: CLLocationCoordinate2D) {
+    static func leg(_ start: CLLocationCoordinate2D, _ end: CLLocationCoordinate2D) -> SIMD4<Double> {
         let first = SIMD2(start.longitude, start.latitude)
         let last = SIMD2(end.longitude, end.latitude)
         let isEastward = first.x == last.x ? first.y <= last.y : first.x < last.x
-        west = isEastward ? first : last
-        east = isEastward ? last : first
+        return isEastward ? SIMD4(lowHalf: first, highHalf: last) : SIMD4(lowHalf: last, highHalf: first)
     }
 }

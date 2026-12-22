@@ -95,7 +95,7 @@ struct ShinkansenRouteTests {
         model.show(
             MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: 35.63, longitude: 139.68), span: span))
         let legs = model.express.flatMap { path in
-            zip(path.coordinates, path.coordinates.dropFirst()).map { TrackLeg($0, $1) }
+            zip(path.coordinates, path.coordinates.dropFirst()).map { ExpressPath.leg($0, $1) }
         }
         let all = model.lines.filter { $0.kind == .shinkansen }.reduce(0) { $0 + $1.coordinates.count - 1 }
         #expect(Set(legs).count == legs.count)
