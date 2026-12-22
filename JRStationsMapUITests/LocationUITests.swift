@@ -187,6 +187,26 @@ final class LocationUITests: XCTestCase {
 
 extension LocationUITests {
     @MainActor
+    func testAStationBesideTheLargePinTakesItsOwnTap() throws {
+        let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
+        let name = app.staticTexts["map.sheet.name"]
+        let yurakucho = app.buttons["map.station.Q801655"]
+        let shimbashi = app.buttons["map.station.Q801436"]
+        expect(name, label: "Yūrakuchō Station")
+        XCTAssertTrue(shimbashi.waitForExistence(timeout: 15))
+        pause(3)
+        for (pin, label) in [(shimbashi, "Shimbashi Station"), (yurakucho, "Yūrakuchō Station")] {
+            let pins = "Yūrakuchō \(yurakucho.frame), Shimbashi \(shimbashi.frame)"
+            XCTAssertTrue(yurakucho.frame.intersects(shimbashi.frame), "the pins are too far apart: \(pins)")
+            pin.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+            expect(name, label: label)
+            XCTAssertTrue(pin.isSelected, pins)
+            pause(2)
+            AppLaunch.attach(app, named: "\(label) tapped", to: self)
+        }
+    }
+
+    @MainActor
     private func launch(latitude: Double, longitude: Double, answer: String) -> XCUIApplication {
         XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: latitude, longitude: longitude))
         let app = AppLaunch.app(onboarding: .pending)

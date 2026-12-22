@@ -63,6 +63,12 @@ struct MapHomeTests {
         #expect(model.marked?.id == "Q283196")
     }
 
+    @Test func aLineRunByTwoOperatorsIsNamedOnce() async throws {
+        let inotani = try #require(try await StationLibrary.bundled().station(id: "Q5357888"))
+        #expect(inotani.lines.map(\.line.name.japanese) == ["高山本線", "高山本線"])
+        #expect(SelectedStation(inotani).lines.map(\.name.japanese) == ["高山本線"])
+    }
+
     @Test func theSheetKnowsWhetherAStationHasPlacesNearby() async throws {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
         await model.pick("Q801046")
