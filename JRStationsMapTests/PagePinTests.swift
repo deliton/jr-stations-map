@@ -20,9 +20,7 @@ struct PagePinTests {
         pin.tops["line"] = 300
         await pin.align("line", to: 100)
         #expect(pin.filler == 200)
-        if #available(iOS 26.0, *) {
-            #expect(pin.scroll.y == CGFloat(200 * PagePin.patience))
-        }
+        #expect(pin.target == CGFloat(200 * PagePin.patience))
     }
 
     @Test func thePlanStretchesThePhotoOrFillsTheEndWhenThePageIsShort() {

@@ -28,6 +28,7 @@ final class PagePin {
     private(set) var filler: CGFloat = 0
     var scroll = ScrollPosition(edge: .top)
     @ObservationIgnored var tops: [String: CGFloat] = [:]
+    @ObservationIgnored private(set) var target: CGFloat = 0
     @ObservationIgnored private var landing: String?
     @ObservationIgnored var heights = PageHeights(content: 0, view: 0)
 
@@ -43,11 +44,12 @@ final class PagePin {
         let plan = PinPlan(gap: first - anchor, heights: heights)
         stretch = plan.stretch
         filler = plan.filler
-        var target = plan.offset
+        var next = plan.offset
         for _ in 0..<Self.patience {
+            target = next
             scroll.scrollTo(y: target)
             guard let top = await steadyTop(of: id), abs(top - anchor) >= Self.tolerance else { return }
-            target += top - anchor
+            next += top - anchor
         }
     }
 
