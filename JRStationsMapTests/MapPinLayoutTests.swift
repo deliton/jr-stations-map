@@ -34,12 +34,18 @@ struct MapPinLayoutTests {
         #expect(Self.ids([station], [Self.record("a", across: 100)]) == (fits ? ["a"] : []))
     }
 
+    @Test(arguments: [(false, 164.0, true), (true, 164, false), (true, 184, true), (true, 30, true), (false, 30, false)])
+    func onlyTheSideWithTheNameIsKeptFree(labelIsAbove: Bool, down: Double, fits: Bool) {
+        let layout = MapPinLayout(stations: [], hub: CGPoint(x: 100, y: down), labelIsAbove: labelIsAbove)
+        let chosen = layout.fitting([Self.record("a", across: 100)], project: Self.flat)
+        #expect(chosen.count == (fits ? 1 : 0))
+    }
+
     @Test(arguments: [
         (CGPoint(x: 150, y: 100), false),
         (CGPoint(x: 153, y: 100), true),
         (CGPoint(x: 100, y: 162), false),
-        (CGPoint(x: 100, y: 182), false),
-        (CGPoint(x: 100, y: 184), true),
+        (CGPoint(x: 100, y: 164), true),
         (CGPoint(x: 100, y: 8), false),
         (CGPoint(x: 100, y: 5), true),
     ])

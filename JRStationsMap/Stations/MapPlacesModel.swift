@@ -42,8 +42,12 @@ final class MapPlacesModel {
         loads += 1
     }
 
-    func arrange(around stations: [Coordinate], hub: Coordinate? = nil, project: Projection) {
-        let layout = MapPinLayout(stations: stations.compactMap(project), hub: hub.flatMap(project))
+    func arrange(
+        around stations: [Coordinate], hub: Coordinate? = nil, labelIsAbove: Bool = false, project: Projection
+    ) {
+        let layout = MapPinLayout(
+            stations: stations.compactMap(project), hub: hub.flatMap(project), labelIsAbove: labelIsAbove
+        )
         pins = layout.fitting(ranked, project: project)
         if let selected, !pins.contains(selected) {
             deselect()
