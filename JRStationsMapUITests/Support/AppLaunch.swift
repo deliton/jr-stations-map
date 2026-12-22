@@ -27,6 +27,7 @@ enum AppLaunch {
             arguments += ["-route", route]
         }
         app.launchArguments = arguments
+        app.resetAuthorizationStatus(for: .location)
         return app
     }
 
@@ -60,10 +61,10 @@ enum AppLaunch {
         for _ in 0..<12 where scrolling && !toggle.isHittable {
             app.swipeUp()
         }
-        XCTAssertEqual(toggle.value as? String, "Closed")
+        XCTAssertEqual(toggle.value as? String, "Collapsed")
         XCTAssertFalse(element(in: app, "screenCredits.list").exists, "credits start closed")
         toggle.tap()
-        XCTAssertEqual(toggle.value as? String, "Open")
+        XCTAssertEqual(toggle.value as? String, "Expanded")
         let list = element(in: app, "screenCredits.list")
         XCTAssertTrue(list.waitForExistence(timeout: 5), "credit list")
         if scrolling {

@@ -192,8 +192,8 @@ struct PresentCard: View {
                     .jrTextStyle(.badge)
                     .foregroundStyle(Color(.onColored))
                     .padding(.horizontal, Space.pt10)
-                    .frame(height: 24)
-                    .background(Color(.accent), in: Capsule())
+                    .frame(minHeight: 24)
+                    .background(Color(.accentStrong), in: Capsule())
             }
             Text(moment.text.resolved(for: locale))
                 .jrTextStyle(.body)

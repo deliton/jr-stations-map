@@ -21,6 +21,7 @@ struct PlaceSearchHit: Identifiable, Hashable, Sendable {
     let category: String
     let name: LocalizedText
     let city: LocalizedText?
+    var coordinate: Coordinate?
 }
 
 struct DatasetInfo: Hashable, Sendable {

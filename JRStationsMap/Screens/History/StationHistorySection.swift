@@ -81,7 +81,7 @@ struct CuriosityCard: View {
                     CuriosityTitle(title: title.resolved(for: locale), isOpen: isOpen)
                 }
                 .buttonStyle(.plain)
-                .accessibilityValue(Text(isOpen ? "開いています" : "閉じています"))
+                .accessibilityValue(Text(isOpen ? "展開" : "折りたたみ"))
                 .accessibilityIdentifier("history.curiosity.\(curiosity.id)")
             }
             if isOpen || curiosity.title == nil {

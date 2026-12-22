@@ -18,6 +18,7 @@ struct ScreenChrome: ViewModifier {
             .overlayPreferenceValue(DarkHeaderKey.self, alignment: .topLeading) { isDark in
                 JRIconButton(icon: .back, label: "戻る", kind: isDark ? .dark : kind, action: router.back)
                     .padding(.horizontal, Space.pt16)
+                    .accessibilitySortPriority(1)
                     .accessibilityIdentifier("screen.back")
                     .background {
                         if isDark {

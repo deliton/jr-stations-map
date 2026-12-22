@@ -14,7 +14,7 @@ struct RootView: View {
             case .splash:
                 SplashView().transition(.opacity)
             case .onboarding:
-                LocationPermissionScreen(onDone: model.finishOnboarding, permission: model.location)
+                LocationPermissionScreen(onDone: model.finishOnboarding, location: model.location)
                     .transition(.screen)
             case .ready:
                 AppNavigation(router: model.router, recents: model.recents).transition(.screen)
@@ -28,6 +28,7 @@ struct RootView: View {
         .animation(Motion.respecting(reduceMotion, Motion.screen), value: model.phase)
         .environment(\.stationStore, model.store)
         .environment(\.photoStore, model.photos)
+        .environment(model.location)
         .task { await model.start() }
     }
 }

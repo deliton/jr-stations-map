@@ -58,6 +58,15 @@ struct SearchPresentationTests {
         #expect(ScreenCredits.openStreetMapCopyright?.host() == "www.openstreetmap.org")
     }
 
+    @Test func resultsShowTheDistanceOnlyWhenThePositionIsKnown() {
+        let near = SearchGroup.groups(for: SearchSample.kyoto, from: SearchSample.nearKyoto)
+        #expect(near.first { $0.id == "stations" }?.results.first?.trailing == .meters(420))
+        #expect(near.first { $0.id == "places" }?.results.first?.trailing == .meters(210))
+        #expect(near.first { $0.id == "lines" }?.results.first?.trailing == nil)
+        let unknown = SearchGroup.groups(for: SearchSample.kyoto).flatMap(\.results)
+        #expect(unknown.allSatisfy { $0.trailing == nil })
+    }
+
     @Test func stationGroupsUseTheLinesFoundWithTheResults() {
         var results = SearchResults(query: "kyo", stations: [PreviewData.kyotoSummary], lines: [], places: [])
         results.stationLines = [PreviewData.kyotoSummary.id: [LineSample.kyotoLine]]

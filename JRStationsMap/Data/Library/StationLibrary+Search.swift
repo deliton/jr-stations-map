@@ -75,7 +75,7 @@ extension StationLibrary {
 
     func searchPlaces(_ query: SearchQuery) throws -> [PlaceSearchHit] {
         let sql = """
-            SELECT p.id, p.category, p.name_ja, p.name_en, \(try cityColumns()) FROM place p
+            SELECT p.id, p.category, p.name_ja, p.name_en, \(try cityColumns()), p.lat, p.lon FROM place p
             WHERE p.id IN (SELECT place_id FROM place_search WHERE place_search MATCH ?1)
                 OR p.name_ja LIKE '%' || ?2 || '%' OR p.name_formal LIKE '%' || ?2 || '%'
                 OR p.name_ja LIKE '%' || ?3 || '%'
@@ -89,7 +89,8 @@ extension StationLibrary {
                 id: row.text(0),
                 category: row.text(1),
                 name: LocalizedText(japanese: row.text(2), translation: row.optionalText(3)),
-                city: .either(japanese: row.optionalText(4), english: row.optionalText(5))
+                city: .either(japanese: row.optionalText(4), english: row.optionalText(5)),
+                coordinate: Coordinate(latitude: row.real(6), longitude: row.real(7))
             )
         }
     }

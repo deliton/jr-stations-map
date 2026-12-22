@@ -54,6 +54,16 @@ struct StationLibraryTests {
         #expect(tokaido.map(\.line.operatorName.japanese) == ["東海旅客鉄道"])
     }
 
+    @Test(arguments: [
+        ("Q800894", "山手線"), ("Q801447", "山手線"), ("Q1131139", "JRゆめ咲線"), ("Q855755", "学研都市線"),
+    ])
+    func aLineWithItsOwnOfficialSectionIsShownAtItsStations(id: String, line: String) async throws {
+        let library = try StationLibrary.bundled()
+        let station = try #require(try await library.station(id: id))
+        let found = try #require(station.lines.first { $0.line.name.japanese == line })
+        #expect(try await library.line(id: found.id)?.covering.isEmpty == true)
+    }
+
     @Test func unknownIDsFindNothing() async throws {
         let library = try StationLibrary.bundled()
         #expect(try await library.station(id: "none") == nil)
@@ -84,6 +94,13 @@ struct StationLibraryTests {
         #expect(profile.stops.first?.station.id == Self.kyoto)
         #expect(profile.stops.map(\.sequence) == profile.stops.map(\.sequence).sorted())
         #expect(profile.stops.count > 10)
+    }
+
+    @Test func aStationJustOutsideTheFirstBoxCanBeTheNearest() async throws {
+        let library = try StationLibrary.bundled()
+        let near = try await library.nearestStations(to: Coordinate(latitude: 35.216, longitude: 139.924), limit: 1)
+        #expect(near.first?.station.name.japanese == "上総湊駅")
+        #expect(near.first.map { $0.meters < 5000 } == true)
     }
 
     @Test func nearestStationsAreSortedByDistance() async throws {
