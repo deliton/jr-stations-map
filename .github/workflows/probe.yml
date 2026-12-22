@@ -1,0 +1,35 @@
+name: Map probe
+on:
+  push:
+    branches: [feature/line-alignment-gag5dh]
+    paths: ["probe/**"]
+permissions:
+  contents: read
+jobs:
+  app:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      SOURCE_PACKAGES: build/SourcePackages
+    steps:
+      - uses: actions/checkout@v7
+      - run: git apply probe/app.patch
+      - run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
+      - uses: actions/cache/restore@v6
+        with:
+          path: build/SourcePackages
+          key: none
+          restore-keys: spm-xcode-16.4-
+      - name: Pictures
+        run: |
+          udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "iPhone 16")"
+          xcrun simctl bootstatus "$udid" -b
+          xcrun simctl ui "$udid" appearance dark
+          scripts/quality/xcode.sh ui build/ui.xcresult JRStationsMapUITests/MapProbeUITests
+      - if: always()
+        run: xcrun xcresulttool export attachments --path build/ui.xcresult --output-path build/pictures
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: pictures
+          path: build/pictures
