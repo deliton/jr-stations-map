@@ -17,8 +17,8 @@ extension LineColor {
     }
 
     static func readable(_ color: SRGB) -> SRGB {
-        (0...mapSteps)
-            .map { color.mixed(with: .white, amount: Double($0) / Double(mapSteps)) }
-            .first { $0.contrast(with: mapBackground) >= mapContrast } ?? .white
+        let mixes = (0...mapSteps).map { color.mixed(with: .white, amount: Double($0) / Double(mapSteps)) }
+        let tooDark = mixes.prefix { $0.contrast(with: mapBackground) < mapContrast }.count
+        return mixes[min(tooDark, mapSteps)]
     }
 }

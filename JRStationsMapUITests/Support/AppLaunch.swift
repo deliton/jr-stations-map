@@ -27,6 +27,7 @@ enum AppLaunch {
             arguments += ["-route", route]
         }
         app.launchArguments = arguments
+        app.resetAuthorizationStatus(for: .location)
         return app
     }
 
@@ -46,5 +47,29 @@ enum AppLaunch {
     @MainActor
     static func element(in app: XCUIApplication, _ identifier: String) -> XCUIElement {
         app.descendants(matching: .any)[identifier]
+    }
+
+    @MainActor
+    static func labels(in element: XCUIElement, _ identifier: String) -> [String] {
+        element.descendants(matching: .any).matching(identifier: identifier).allElementsBoundByIndex.map(\.label)
+    }
+
+    @MainActor
+    static func openCredits(in app: XCUIApplication, scrolling: Bool = true) -> XCUIElement {
+        let toggle = app.buttons["screenCredits.toggle"]
+        XCTAssertTrue(toggle.waitForExistence(timeout: 5), "credits toggle")
+        for _ in 0..<12 where scrolling && !toggle.isHittable {
+            app.swipeUp()
+        }
+        XCTAssertEqual(toggle.value as? String, "Collapsed")
+        XCTAssertFalse(element(in: app, "screenCredits.list").exists, "credits start closed")
+        toggle.tap()
+        XCTAssertEqual(toggle.value as? String, "Expanded")
+        let list = element(in: app, "screenCredits.list")
+        XCTAssertTrue(list.waitForExistence(timeout: 5), "credit list")
+        if scrolling {
+            app.swipeUp()
+        }
+        return list
     }
 }

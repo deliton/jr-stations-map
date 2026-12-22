@@ -69,7 +69,8 @@ struct JRButtonLabel: View {
                     .foregroundStyle(Color(kind.iconTint ?? kind.foreground))
             }
             Text(title)
-                .lineLimit(1)
+                .lineLimit(2)
+                .multilineTextAlignment(.center)
         }
     }
 }
@@ -96,7 +97,7 @@ struct JRButtonChrome<Label: View>: View {
             .foregroundStyle(Color(kind.foreground))
             .padding(.horizontal, kind.padding)
             .frame(maxWidth: kind.fillsWidth ? .infinity : nil)
-            .frame(height: kind.height)
+            .frame(minHeight: kind.height)
             .background(background)
             .overlay(border)
             .contentShape(shape)

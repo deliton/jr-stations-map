@@ -401,22 +401,6 @@
         }
       }
     },
-    "© OpenStreetMap contributors" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© OpenStreetMap contributors"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "© OpenStreetMap contributors"
-          }
-        }
-      }
-    },
     "← %@方面" : {
       "localizations" : {
         "en" : {
@@ -499,6 +483,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "「%@」を検索中…"
+          }
+        }
+      }
+    },
+    "いちばん近いJRの駅まで150 km以上あります。駅名で検索するか、地図から探してください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The nearest JR station is more than 150 km away. Search for a station by name or browse the map."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "いちばん近いJRの駅まで150 km以上あります。駅名で検索するか、地図から探してください。"
           }
         }
       }
@@ -647,6 +647,22 @@
         }
       }
     },
+    "しばらくしてからもう一度お試しください。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Try again in a moment."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "しばらくしてからもう一度お試しください。"
+          }
+        }
+      }
+    },
     "すべて" : {
       "localizations" : {
         "en" : {
@@ -743,6 +759,22 @@
         }
       }
     },
+    "位置情報がオフになっています" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location is off"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "位置情報がオフになっています"
+          }
+        }
+      }
+    },
     "位置情報を共有すると、地図はいちばん近いJRの駅から始まり、路線や歴史、訪れたい場所が見られます。アカウントは不要で、位置情報はこの端末の外に出ません。" : {
       "localizations" : {
         "en" : {
@@ -807,34 +839,18 @@
         }
       }
     },
-    "写真と文章の出典" : {
+    "写真：%@ · %@" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Photo and text credits"
+            "value" : "Photo: %1$@ · %2$@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "写真と文章の出典"
-          }
-        }
-      }
-    },
-    "写真：%@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Photo: %@"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "写真：%@"
+            "value" : "写真：%1$@ · %2$@"
           }
         }
       }
@@ -1127,34 +1143,18 @@
         }
       }
     },
-    "執筆者" : {
+    "場所のデータ：%@（%@）" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Authors"
+            "value" : "Place data: %1$@ (%2$@)"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "執筆者"
-          }
-        }
-      }
-    },
-    "場所のデータ：© OpenStreetMap contributors（ODbL）" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Place data: © OpenStreetMap contributors (ODbL)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "場所のデータ：© OpenStreetMap contributors（ODbL）"
+            "value" : "場所のデータ：%1$@（%2$@）"
           }
         }
       }
@@ -1187,6 +1187,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "展望"
+          }
+        }
+      }
+    },
+    "展開" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expanded"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "展開"
           }
         }
       }
@@ -1287,6 +1303,22 @@
         }
       }
     },
+    "折りたたみ" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collapsed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "折りたたみ"
+          }
+        }
+      }
+    },
     "拡大するとこの範囲のJRの駅%lld件を表示します" : {
       "localizations" : {
         "en" : {
@@ -1327,6 +1359,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "支線"
+          }
+        }
+      }
+    },
+    "文章：ウィキペディア「%@」の要約 · %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Text: adapted from Wikipedia “%1$@” · %2$@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "文章：ウィキペディア「%1$@」の要約 · %2$@"
           }
         }
       }
@@ -1539,6 +1587,22 @@
         }
       }
     },
+    "現在地を取得できませんでした" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Could not find your location"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "現在地を取得できませんでした"
+          }
+        }
+      }
+    },
     "環状運転" : {
       "localizations" : {
         "en" : {
@@ -1699,6 +1763,38 @@
         }
       }
     },
+    "設定で位置情報を許可すると、いちばん近いJRの駅を表示します。" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allow location in Settings to see your nearest JR station."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定で位置情報を許可すると、いちばん近いJRの駅を表示します。"
+          }
+        }
+      }
+    },
+    "設定を開く" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Settings"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定を開く"
+          }
+        }
+      }
+    },
     "読み込み中" : {
       "localizations" : {
         "en" : {
@@ -1779,18 +1875,34 @@
         }
       }
     },
-    "路線の形：「国土数値情報（鉄道データ）」（国土交通省）、CC BY 4.0、加工して作成" : {
+    "路線の形：国土数値情報（鉄道データ）（国土交通省）を加工 · %@" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Line shapes: National Land Numerical Information (Railway Data), MLIT Japan, CC BY 4.0, processed"
+            "value" : "Line shapes: MLIT 国土数値情報, processed · %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "路線の形：「国土数値情報（鉄道データ）」（国土交通省）、CC BY 4.0、加工して作成"
+            "value" : "路線の形：国土数値情報（鉄道データ）（国土交通省）を加工 · %@"
+          }
+        }
+      }
+    },
+    "近くにJRの駅がありません" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No JR station near you"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "近くにJRの駅がありません"
           }
         }
       }
@@ -1827,22 +1939,6 @@
         }
       }
     },
-    "閉じています" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Closed"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "閉じています"
-          }
-        }
-      }
-    },
     "閉じる" : {
       "localizations" : {
         "en" : {
@@ -1855,22 +1951,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "閉じる"
-          }
-        }
-      }
-    },
-    "開いています" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開いています"
           }
         }
       }

@@ -71,39 +71,14 @@ struct HistoryScreenTests {
     ])
     func historyTextHasEnoughContrast(text: String, ground: String) {
         for style in [UIUserInterfaceStyle.light, .dark] {
-            let traits = UITraitCollection(userInterfaceStyle: style)
-            let ratio = Contrast.ratio(
-                UIColor(resource: ColorResource(name: text, bundle: .main)).resolvedColor(with: traits),
-                UIColor(resource: ColorResource(name: ground, bundle: .main)).resolvedColor(with: traits)
-            )
+            let foreground = ContrastTests.rgb(ColorResource(name: text, bundle: .main), style)
+            let ratio = foreground.contrast(with: ContrastTests.rgb(ColorResource(name: ground, bundle: .main), style))
             #expect(ratio >= 4.5, "\(text) on \(ground) in \(style == .dark ? "dark" : "light"): \(ratio)")
         }
     }
 
     @Test func contrastOfBlackOnWhiteIsTwentyOne() {
-        #expect(abs(Contrast.ratio(.black, .white) - 21) < 0.01)
-        #expect(abs(Contrast.ratio(.white, .white) - 1) < 0.01)
-    }
-}
-
-enum Contrast {
-    static func ratio(_ first: UIColor, _ second: UIColor) -> Double {
-        let lighter = max(luminance(first), luminance(second))
-        let darker = min(luminance(first), luminance(second))
-        return (lighter + 0.05) / (darker + 0.05)
-    }
-
-    static func luminance(_ color: UIColor) -> Double {
-        var red: CGFloat = 0
-        var green: CGFloat = 0
-        var blue: CGFloat = 0
-        var alpha: CGFloat = 0
-        color.getRed(&red, green: &green, blue: &blue, alpha: &alpha)
-        return 0.2126 * linear(red) + 0.7152 * linear(green) + 0.0722 * linear(blue)
-    }
-
-    static func linear(_ value: CGFloat) -> Double {
-        let channel = Double(value)
-        return channel <= 0.03928 ? channel / 12.92 : pow((channel + 0.055) / 1.055, 2.4)
+        #expect(abs(SRGB(hex: 0x000000).contrast(with: .white) - 21) < 0.01)
+        #expect(abs(SRGB.white.contrast(with: .white) - 1) < 0.01)
     }
 }

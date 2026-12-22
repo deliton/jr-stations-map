@@ -121,6 +121,13 @@ struct TraceSketchTests {
         #expect(trace.ends.count == 3)
         #expect(try sketch(trace).marks.count == 2)
     }
+
+    @Test func aLineWithoutStationsDrawsNothing() throws {
+        let area = try #require(LineSample.nara.trace.area)
+        let empty = TraceSketch(trace: LineTrace(), frame: TraceFrame(area: area, width: 361))
+        #expect(empty.paths.isEmpty && empty.dots.isEmpty && empty.marks.isEmpty)
+        #expect(empty.dotRadius == nil)
+    }
 }
 
 struct TraceColorTests {
@@ -130,6 +137,8 @@ struct TraceColorTests {
         #expect(shinkansen.contrast(with: LineColor.mapBackground) < 2)
         #expect(readable.contrast(with: LineColor.mapBackground) >= LineColor.mapContrast)
         #expect(readable.blue > readable.red)
+        let darkest = LineColor.readable(LineColor.mapBackground)
+        #expect(darkest.contrast(with: LineColor.mapBackground) >= LineColor.mapContrast)
     }
 
     @Test func linesThatAlreadyShowKeepTheirColor() throws {

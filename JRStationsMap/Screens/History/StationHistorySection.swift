@@ -76,10 +76,6 @@ struct HistoryTimelineSection: View {
             HistoryTimeline(events: page.events, today: page.today, isAnimated: isAnimated, onNearby: onNearby)
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("history.timeline")
-            ForEach(page.sources, id: \.self) { source in
-                SourceCredit(source: source)
-                    .padding(.horizontal, Space.pt4)
-            }
         }
     }
 }
@@ -121,7 +117,7 @@ struct CuriosityCard: View {
                     CuriosityTitle(title: title.resolved(for: locale), isOpen: isOpen)
                 }
                 .buttonStyle(.plain)
-                .accessibilityValue(Text(isOpen ? "開いています" : "閉じています"))
+                .accessibilityValue(Text(isOpen ? "展開" : "折りたたみ"))
                 .accessibilityIdentifier("history.curiosity.\(curiosity.id)")
             }
             if isOpen || curiosity.title == nil {
@@ -167,18 +163,12 @@ struct CuriosityBody: View {
     @Environment(\.locale) private var locale
 
     var body: some View {
-        VStack(alignment: .leading, spacing: Space.pt6) {
-            Text(curiosity.text.resolved(for: locale))
-                .jrTextStyle(.bodyCompact)
-                .foregroundStyle(Color(.textBody))
-                .fixedSize(horizontal: false, vertical: true)
-            if let source = curiosity.source {
-                SourceCredit(source: source)
-            }
-        }
-        .padding(.horizontal, Space.pt16)
-        .padding(.bottom, Space.pt16)
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("history.curiosity.\(curiosity.id).text")
+        Text(curiosity.text.resolved(for: locale))
+            .jrTextStyle(.bodyCompact)
+            .foregroundStyle(Color(.textBody))
+            .fixedSize(horizontal: false, vertical: true)
+            .padding(.horizontal, Space.pt16)
+            .padding(.bottom, Space.pt16)
+            .accessibilityIdentifier("history.curiosity.\(curiosity.id).text")
     }
 }

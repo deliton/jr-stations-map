@@ -15,8 +15,8 @@ enum SearchMeta {
         )
     }
 
-    static func credits(for results: SearchResults) -> [ScreenCredit] {
-        results.places.contains { $0.id.hasPrefix("osm:") } ? [.openStreetMap] : []
+    static func credits(for results: SearchResults) -> ScreenCredits {
+        ScreenCredits(openStreetMap: results.places.contains { $0.id.hasPrefix(ScreenCredits.openStreetMapPrefix) })
     }
 
     static func chips(_ lines: [LineSummary]) -> [RailLine] {
@@ -47,12 +47,13 @@ enum SearchMeta {
 }
 
 extension SearchResult {
-    init(station: StationSummary, lines: [LineSummary] = []) {
+    init(station: StationSummary, lines: [LineSummary] = [], from fix: UserFix? = nil) {
         self.init(
             name: station.name,
             meta: SearchMeta.lines(lines) ?? station.city ?? LocalizedText(japanese: "JRの駅", english: "JR station"),
             tile: .station,
             lines: SearchMeta.chips(lines),
+            trailing: TravelDistance.from(fix, to: station.coordinate),
             route: .station(station.id)
         )
     }
@@ -61,24 +62,28 @@ extension SearchResult {
         self.init(name: line.name, meta: line.direction, tile: .line(RailLine(line)), route: .line(line.id))
     }
 
-    init(place: PlaceSearchHit) {
+    init(place: PlaceSearchHit, from fix: UserFix? = nil) {
         let kind = PlaceKind(place.category)
         self.init(
             name: place.name,
             meta: SearchMeta.place(place),
             tile: .place(kind.icon, layer: kind.layer),
+            trailing: TravelDistance.from(fix, to: place.coordinate),
             route: .place(place.id)
         )
     }
 }
 
 extension SearchGroup {
-    static func groups(for results: SearchResults) -> [SearchGroup] {
-        let stations = results.stations.map { SearchResult(station: $0, lines: results.stationLines[$0.id] ?? []) }
+    static func groups(for results: SearchResults, from fix: UserFix? = nil) -> [SearchGroup] {
+        let stations = results.stations.map {
+            SearchResult(station: $0, lines: results.stationLines[$0.id] ?? [], from: fix)
+        }
+        let places = results.places.map { SearchResult(place: $0, from: fix) }
         return [
             SearchGroup(id: "stations", title: "駅", results: stations),
             SearchGroup(id: "lines", title: "路線", results: results.lines.map(SearchResult.init(line:))),
-            SearchGroup(id: "places", title: "スポット", results: results.places.map(SearchResult.init(place:))),
+            SearchGroup(id: "places", title: "スポット", results: places),
         ]
         .filter { !$0.results.isEmpty }
     }
@@ -94,7 +99,8 @@ enum SearchSample {
                 PlaceSearchHit(
                     id: "Q1201304", category: "view",
                     name: LocalizedText(japanese: "京都タワー", english: "Kyoto Tower"),
-                    city: LocalizedText(japanese: "京都市下京区", english: "Shimogyō-ku, Kyoto")
+                    city: LocalizedText(japanese: "京都市下京区", english: "Shimogyō-ku, Kyoto"),
+                    coordinate: Coordinate(latitude: 34.98750, longitude: 135.75944)
                 )
             ]
         )
@@ -105,11 +111,22 @@ enum SearchSample {
         ]
         return results
     }()
+
+    static let nearKyoto = UserFix(coordinate: Coordinate(latitude: 34.9893, longitude: 135.7586), accuracyMeters: 10)
 }
 
 #Preview("Search · Results") {
     ScrollView {
         SearchResultsList(query: "Kyo", groups: SearchGroup.groups(for: SearchSample.kyoto)) { _ in }
+    }
+    .background(Color(.surface))
+}
+
+#Preview("Search · Results with distance") {
+    ScrollView {
+        SearchResultsList(
+            query: "Kyo", groups: SearchGroup.groups(for: SearchSample.kyoto, from: SearchSample.nearKyoto)
+        ) { _ in }
     }
     .background(Color(.surface))
 }

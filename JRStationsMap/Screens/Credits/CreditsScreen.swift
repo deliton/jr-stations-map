@@ -46,12 +46,20 @@ struct CreditsShell: View {
             )
         }
         let fetched = dataset.fetchedOn.map { date in
-            KeyValue(
-                key: LocalizedText(japanese: "データ取得日", english: "Data fetched"),
-                value: LocalizedText(japanese: date, english: date)
-            )
+            KeyValue(key: LocalizedText(japanese: "データ取得日", english: "Data fetched"), value: Self.day(date))
         }
         return credits + [fetched].compactMap { $0 }
+    }
+
+    nonisolated static func day(_ text: String) -> LocalizedText {
+        guard let date = try? Date(text, strategy: .iso8601.year().month().day()) else {
+            return LocalizedText(japanese: text, english: text)
+        }
+        let style = Date.FormatStyle(date: .long, time: .omitted, timeZone: .gmt)
+        return LocalizedText(
+            japanese: date.formatted(style.locale(Locale(identifier: "ja_JP"))),
+            english: date.formatted(style.locale(Locale(identifier: "en_GB")))
+        )
     }
 }
 

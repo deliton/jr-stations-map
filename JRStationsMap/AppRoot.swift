@@ -8,10 +8,13 @@ struct AppRoot: View {
     }
 
     var body: some View {
-        if options.showsPlaybook {
-            ComponentCatalog()
-        } else {
-            RootView(model: .live(options: options))
+        Group {
+            if options.showsPlaybook {
+                ComponentCatalog()
+            } else {
+                RootView(model: .live(options: options))
+            }
         }
+        .environment(\.locale, AppLanguage.locale())
     }
 }
