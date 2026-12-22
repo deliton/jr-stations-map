@@ -36,9 +36,12 @@ final class StationMapModel {
     private let database: StationDatabase?
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
+    private(set) var links: [StationRecord] = []
     private(set) var status: MapStatus
     @ObservationIgnored var width = StationMapDefaults.width
-    @ObservationIgnored private var loadedLines: [LineDetail: [LinePath]] = [:]
+    @ObservationIgnored private var tracks: [String: LinePath] = [:]
+    @ObservationIgnored private var spreadTracks: [String: LinePath] = [:]
+    @ObservationIgnored private var spread = LaneSpread(spacing: 0)
     @ObservationIgnored private var ranked: [StationRecord] = []
     @ObservationIgnored private var shownScale = 0.0
 
@@ -64,10 +67,12 @@ final class StationMapModel {
             status = Self.describe(
                 shown: Self.count(stations, in: area), total: Self.count(ranked, in: area)
             )
-            lines = try paths(LineDetail.fitting(region), from: database).filter { $0.meets(area) }
+            lines = try paths(region, around: around, from: database)
+            links = LineDetail.fitting(region) == .near ? stations.filter { !$0.link.isEmpty } : []
         } catch {
             stations = []
             lines = []
+            links = []
             status = .unreadable
         }
     }
@@ -92,13 +97,28 @@ final class StationMapModel {
         stations.filter { area.contains($0.place) }.count
     }
 
-    func paths(_ detail: LineDetail, from database: StationDatabase) throws -> [LinePath] {
-        if let loaded = loadedLines[detail] {
-            return loaded
+    func paths(
+        _ region: MKCoordinateRegion, around area: StationArea, from database: StationDatabase
+    ) throws -> [LinePath] {
+        let detail = LineDetail.fitting(region)
+        let found = try database.linePaths(detail, in: area, known: tracks)
+        tracks.merge(found.map { ($0.id, $0) }) { known, _ in known }
+        guard detail == .near else { return found }
+        let fitting = LaneSpread(region: region, width: width)
+        if fitting != spread {
+            spread = fitting
+            spreadTracks = [:]
         }
-        let loaded = try database.linePaths(detail)
-        loadedLines[detail] = loaded
-        return loaded
+        return found.map(sideBySide)
+    }
+
+    private func sideBySide(_ track: LinePath) -> LinePath {
+        if let known = spreadTracks[track.id] {
+            return known
+        }
+        let moved = track.spread(spread)
+        spreadTracks[track.id] = moved
+        return moved
     }
 
     static func describe(shown: Int, total: Int) -> MapStatus {

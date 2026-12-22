@@ -41,17 +41,41 @@ def network(lines: list[dict], stations: list[dict], sections: list[dict], featu
     for line in lines:
         finder = routes.Finder(track, by_id, routes.names_of(line, known), line["kind"] == "shinkansen")
         found[line["id"]] = routes.trace(line, finder)
-    seen = visible(lines, found)
+    seen = visible(track, lines, found)
     return Network(track, found, seen, lanes.lanes(track, seen))
 
 
-def visible(lines: list[dict], found: dict[str, Route]) -> dict[str, set[int]]:
+def visible(track: Rails, lines: list[dict], found: dict[str, Route]) -> dict[str, set[int]]:
     result = {}
     for line in lines:
+        route = found[line["id"]]
         covers = {row.get("covered_by") for row in line["stations"]} if line["name_kind"] == "official" else set()
         hidden = {index for cover in covers if cover in found for index in found[cover].edges}
-        result[line["id"]] = found[line["id"]].edges - hidden
+        own = {row["station"] for row in line["stations"] if not row.get("covered_by")}
+        nodes = {node for station in own for node in route.stops.get(station, ())}
+        parts = pieces(track, route.edges - hidden)
+        kept = [part for part in parts if not hidden or nodes & ends(track, part)]
+        result[line["id"]] = set().union(*kept)
     return result
+
+
+def ends(track: Rails, edges: set[int]) -> set[Node]:
+    return {node for index in edges for node in track.edges[index].ends}
+
+
+def pieces(track: Rails, edges: set[int]) -> list[set[int]]:
+    left = set(edges)
+    found = []
+    while left:
+        part = {left.pop()}
+        queue = list(part)
+        while queue:
+            near = {other for node in track.edges[queue.pop()].ends for other, _ in track.graph[node]} & left
+            left -= near
+            part |= near
+            queue += near
+        found.append(part)
+    return found
 
 
 def stops(net: Network) -> dict[str, set[Platform]]:
@@ -166,7 +190,8 @@ def track_rows(net: Network, ends: dict[str, dict[Node, Point]]) -> list[dict]:
         for level, tolerance in LEVELS.items():
             parts = []
             for corner in found:
-                points, marks = simplified(corner, tolerance)
+                laned = corner if level == NEAR else [(point, 0.0) for point, _ in corner]
+                points, marks = simplified(laned, tolerance)
                 spans = chunks(points, marks) if level == NEAR else [(0, len(points) - 1)]
                 parts += [piece(points, marks, *span) for span in spans]
             rows += [

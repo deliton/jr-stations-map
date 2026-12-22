@@ -8,6 +8,7 @@ struct StationRecord: Identifiable {
     let latitude: Double
     let longitude: Double
     var lineColors: [String] = []
+    var link: [CLLocationCoordinate2D] = []
     var clearance = Double.infinity
 
     var coordinate: CLLocationCoordinate2D {
@@ -52,12 +53,6 @@ struct StationArea {
     func contains(_ point: Coordinate) -> Bool {
         (south...north).contains(point.latitude) && (west...east).contains(point.longitude)
     }
-}
-
-struct ShapeRow {
-    let lineID: String
-    let hex: String?
-    let polylines: String
 }
 
 enum StationLanguage: Equatable {
@@ -112,15 +107,18 @@ final class StationDatabase {
             ), shared AS (
                 SELECT station_id AS station, COUNT(*) AS others FROM station_other_line GROUP BY station_id
             )
-            SELECT id, \(language.title), lat, lon, served.colors
+            SELECT id, \(language.title), IFNULL(pin.lat, station.lat), IFNULL(pin.lon, station.lon),
+            served.colors, pin.link
             FROM station LEFT JOIN served ON served.station = id LEFT JOIN shared ON shared.station = id
+            LEFT JOIN station_pin pin ON pin.station_id = id
             WHERE status = 'open' AND parent_id IS NULL
             ORDER BY IFNULL(served.lines, 0) DESC, IFNULL(shared.others, 0) DESC, id
             """
         let ranked = try connection.rows(sql) { row in
             StationRecord(
                 id: row.text(0), title: row.text(1), latitude: row.real(2), longitude: row.real(3),
-                lineColors: row.text(4).split(separator: ",").map(String.init).sorted()
+                lineColors: row.text(4).split(separator: ",").map(String.init).sorted(),
+                link: EncodedPolyline.decode(row.text(5))
             )
         }
         let clearances = StationDensity.clearances(ranked.map(\.place))
@@ -131,24 +129,26 @@ final class StationDatabase {
         }
     }
 
-    func linePaths(_ detail: LineDetail) throws -> [LinePath] {
+    func linePaths(
+        _ detail: LineDetail, in area: StationArea, known: [String: LinePath] = [:]
+    ) throws -> [LinePath] {
         let sql = """
-            SELECT line.id, line.color, line_shape.polyline FROM line_shape
-            JOIN line ON line.id = line_shape.line_id WHERE line_shape.zoom = ?1
-            ORDER BY line.name_kind, line.id
+            SELECT track.id, line.id, line.color, track.polyline, track.lanes
+            FROM line_track track JOIN line ON line.id = track.line_id
+            WHERE track.level = ?1 AND track.south <= ?2 AND track.north >= ?3 AND track.west <= ?4 AND track.east >= ?5
+            ORDER BY line.name_kind, line.id, track.id
             """
-        return try connection.rows(sql, [.real(detail.zoom)]) { row in
-            ShapeRow(lineID: row.text(0), hex: row.optionalText(1), polylines: row.text(2))
-        }
-        .flatMap { row in
-            row.polylines.split(separator: " ").enumerated().map { index, piece in
-                LinePath(
-                    id: "\(row.lineID) \(detail.rawValue) \(index)",
-                    lineID: row.lineID,
-                    color: LineColor.color(row.hex),
-                    coordinates: EncodedPolyline.decode(String(piece))
+        let bounds = [area.north, area.south, area.east, area.west].map(SQLiteValue.real)
+        return try connection.rows(sql, [.integer(detail.level)] + bounds) { row in
+            let id = row.text(0)
+            return known[id]
+                ?? LinePath(
+                    id: id,
+                    lineID: row.text(1),
+                    color: LineColor.color(row.optionalText(2)),
+                    coordinates: EncodedPolyline.decode(row.text(3)),
+                    lanes: LaneMark.parse(row.optionalText(4))
                 )
-            }
         }
     }
 }

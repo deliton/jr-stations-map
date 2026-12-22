@@ -41,39 +41,74 @@ struct LineShapeTests {
     }
 
     @Test func detailFollowsTheZoom() {
-        #expect(LineDetail.fitting(StationMapDefaults.start) == .close)
+        #expect(LineDetail.fitting(StationMapDefaults.start) == .near)
+        #expect(LineDetail.fitting(StationMapTests.region(span: 0.5)) == .close)
         #expect(LineDetail.fitting(StationDatabaseTests.japan) == .overview)
-        #expect(LineDetail.overview.zoom == 0)
-        #expect(LineDetail.close.zoom == 10)
+        #expect(LineDetail.overview.level < LineDetail.close.level)
+        #expect(LineDetail.close.level < LineDetail.near.level)
     }
 
-    @Test func bundledDatabaseHasColouredShapesAtBothDetails() throws {
+    @Test func bundledDatabaseHasColouredTracksAtEveryDetail() throws {
         let database = try StationDatabase.bundled()
+        let japan = StationArea(region: StationDatabaseTests.japan)
         let start = ContinuousClock.now
-        let close = try database.linePaths(.close)
-        let overview = try database.linePaths(.overview)
+        let near = try database.linePaths(.near, in: japan)
+        let close = try database.linePaths(.close, in: japan)
+        let overview = try database.linePaths(.overview, in: japan)
         let elapsed = ContinuousClock.now - start
-        let points = close.reduce(0) { $0 + $1.coordinates.count } + overview.reduce(0) { $0 + $1.coordinates.count }
-        print("line shapes: \(close.count) close and \(overview.count) overview paths, \(points) points, \(elapsed)")
-        #expect(close.contains { $0.lineID == "Q1195820-jr-west" && $0.color == LineColor.color("0072BC") })
-        #expect(close.contains { $0.color == LineColor.fallback })
-        #expect(overview.count > 100)
+        let points = [near, close, overview].map { paths in paths.reduce(0) { $0 + $1.coordinates.count } }
+        print("line tracks: \(near.count) near, \(close.count) close, \(overview.count) overview, \(points), \(elapsed)")
+        for paths in [near, close, overview] {
+            #expect(paths.contains { $0.lineID == "Q1195820-jr-west" && $0.color == LineColor.color("0072BC") })
+            #expect(Set(paths.map(\.lineID)) == Set(near.map(\.lineID)))
+        }
+        #expect(points[0] > points[1] && points[1] > points[2])
+        #expect(near.contains { !$0.lanes.isEmpty })
+        #expect(close.allSatisfy(\.lanes.isEmpty))
         #expect(elapsed < .seconds(2))
+    }
+
+    @Test func nearTracksAreReadOnlyAroundTheScreen() throws {
+        let database = try StationDatabase.bundled()
+        let area = StationArea(region: StationMapDefaults.start)
+        let shown = try database.linePaths(.near, in: area)
+        let all = try database.linePaths(.near, in: StationArea(region: StationDatabaseTests.japan))
+        #expect(!shown.isEmpty)
+        #expect(shown.count * 20 < all.count)
+        #expect(shown.allSatisfy { $0.meets(area) })
+        let first = try #require(shown.first)
+        let marked = LinePath(id: first.id, lineID: "kept", color: .red, coordinates: [])
+        #expect(try database.linePaths(.near, in: area, known: [first.id: marked]).first?.lineID == "kept")
     }
 
     @Test func modelShowsOnlyTheLinesInView() {
         let model = StationMapModel.bundled()
         model.show(StationMapDefaults.start)
-        let area = StationArea(region: StationMapDefaults.start)
+        let area = StationArea(region: StationMapDefaults.start).widened(by: 2 * StationMapDefaults.margin)
         #expect(!model.lines.isEmpty)
         #expect(model.lines.allSatisfy { $0.meets(area) })
         #expect(model.lines.contains { $0.lineID == "Q1195820-jr-west" })
         let near = Set(model.lines.map(\.id))
-        let shown = model.lines.count
         model.show(StationMapDefaults.start)
-        #expect(model.lines.count == shown)
+        #expect(Set(model.lines.map(\.id)) == near)
+        model.show(StationMapTests.region(span: 0.5))
+        let close = Set(model.lines.map(\.id))
+        #expect(near.isDisjoint(with: close))
         model.show(StationDatabaseTests.japan)
-        #expect(model.lines.count > shown)
-        #expect(near.isDisjoint(with: model.lines.map(\.id)))
+        #expect(model.lines.count > close.count)
+        #expect(close.isDisjoint(with: model.lines.map(\.id)))
+    }
+
+    @Test func linesOnOneTrackMoveApartAgainAfterAZoom() throws {
+        let model = StationMapModel.bundled()
+        let tokyo = CLLocationCoordinate2D(latitude: 35.6868, longitude: 139.7699)
+        let wide = MKCoordinateSpan(latitudeDelta: 0.04, longitudeDelta: 0.04)
+        let tight = MKCoordinateSpan(latitudeDelta: 0.01, longitudeDelta: 0.01)
+        model.show(MKCoordinateRegion(center: tokyo, span: wide))
+        let before = Set(model.lines.map(\.id))
+        model.show(MKCoordinateRegion(center: tokyo, span: tight))
+        let after = Set(model.lines.map(\.id))
+        #expect(!after.isSubset(of: before))
+        #expect(!after.isDisjoint(with: before))
     }
 }

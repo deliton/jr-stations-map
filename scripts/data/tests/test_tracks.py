@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from collections import defaultdict
 from pathlib import Path
 from unittest import mock
 
@@ -239,6 +240,16 @@ class LaneTests(TrackCase):
         self.assertEqual(sorted(rows), ["快速"])
         self.assertIsNone(rows["快速"]["lanes"])
 
+    def test_a_side_track_of_a_covered_line_is_not_left_behind(self) -> None:
+        official = line("東線", "WHE")
+        for row in official["stations"][1:]:
+            row["covered_by"] = "快速"
+        popular = line("快速", "HE", name_kind="popular", sections=[{"line": "東線", "from": "H", "to": "E"}])
+        side = section("東線", (10, 0), (15, 1), (29, 0))
+        found = tracks.network([official, popular], STATIONS, [*MAIN, side], PLATFORMS)
+        self.assertEqual({found.rails.edges[index].points[0][0] < 135 for index in found.seen["東線"]}, {True})
+        self.assertEqual(len(found.seen["東線"]), 3)
+
     def test_a_path_does_not_turn_back_on_itself(self) -> None:
         zigzag = [section("東線", (0, 0), (10, 0)), section("東線", (10, 0), (0, 2))]
         track = rails.build(zigzag, [])
@@ -290,3 +301,61 @@ class CommandTests(unittest.TestCase):
                 self.assertEqual(tracks.main(["--data", folder, "--n02", str(archive)]), 0)
             self.assertEqual(len(json.loads((data / "station_pins.json").read_text(encoding="utf-8"))), 4)
             self.assertEqual(len(json.loads((data / "line_tracks.json").read_text(encoding="utf-8"))), 6)
+
+
+class BundledTrackTests(unittest.TestCase):
+    DATA = Path(__file__).resolve().parents[3] / "data"
+    CELL = 0.0002
+    CROSSING = [(143.54931, 43.83951)]
+
+    @classmethod
+    def read(cls, name: str) -> list[dict]:
+        return json.loads((cls.DATA / f"{name}.json").read_text(encoding="utf-8"))
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.tracks = {row["id"]: decode(row["polyline"]) for row in near(cls.read("line_tracks"))}
+        cls.pins = {row["id"]: row for row in cls.read("station_pins")}
+        cls.cells = defaultdict(set)
+        for name, points in cls.tracks.items():
+            for point in cls.dense(points):
+                cls.cells[cls.cell(point)].add(name)
+
+    @classmethod
+    def cell(cls, point: tuple[float, float]) -> tuple[int, int]:
+        return round(point[0] / cls.CELL), round(point[1] / cls.CELL)
+
+    @staticmethod
+    def dense(points: list[tuple[float, float]]) -> list[tuple[float, float]]:
+        found = [points[0]]
+        for a, b in zip(points, points[1:], strict=False):
+            steps = max(1, int(rails.metres(a, b) / 10))
+            found += [(a[0] + (b[0] - a[0]) * i / steps, a[1] + (b[1] - a[1]) * i / steps) for i in range(1, steps + 1)]
+        return found
+
+    def around(self, point: tuple[float, float]) -> set[str]:
+        x, y = self.cell(point)
+        return {name for dx in (-1, 0, 1) for dy in (-1, 0, 1) for name in self.cells.get((x + dx, y + dy), ())}
+
+    def test_no_line_ends_loose_around_a_station(self) -> None:
+        stops = defaultdict(set)
+        for row in self.pins.values():
+            for point in self.dense([(row["lon"], row["lat"]), *decode(row["link"] or "")]):
+                stops[self.cell(point)].add(row["id"])
+        loose = []
+        for name, points in self.tracks.items():
+            for end in (points[0], points[-1]):
+                x, y = self.cell(end)
+                at_stop = any((x + dx, y + dy) in stops for dx in (-1, 0, 1) for dy in (-1, 0, 1))
+                if not at_stop and not self.around(end) - {name}:
+                    loose.append(end)
+        self.assertEqual(sorted(loose), self.CROSSING)
+
+    def test_every_open_station_of_a_line_has_a_pin(self) -> None:
+        status = {row["id"]: row["status"] for row in self.read("stations")}
+        served = {row["station"] for one in self.read("lines") for row in one["stations"]}
+        self.assertEqual([sid for sid in sorted(served) if status[sid] == "open" and sid not in self.pins], [])
+
+    def test_every_pin_stands_by_a_track(self) -> None:
+        far = [row["id"] for row in self.pins.values() if not row["link"] and not self.around((row["lon"], row["lat"]))]
+        self.assertEqual(far, [])

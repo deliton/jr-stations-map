@@ -69,6 +69,20 @@ struct StationDatabaseTests {
         #expect(StationRecord(id: "a", title: "A", latitude: 35, longitude: 135).pinColor == LineColor.fallback)
     }
 
+    @Test func everyPinStandsOnATrack() throws {
+        let database = try StationDatabase.bundled()
+        let area = StationArea(region: StationMapTests.region(span: 0.1))
+        let tracks = try database.linePaths(.near, in: area.widened(by: 1)).map { path in
+            path.coordinates.map { Coordinate(latitude: $0.latitude, longitude: $0.longitude) }
+        }
+        let single = try database.stations().filter { area.contains($0.place) && $0.lineColors.count == 1 }
+        #expect(single.count > 5)
+        for station in single {
+            let away = tracks.map { TraceGeometry.project(station.place, on: $0).distance }.min() ?? .infinity
+            #expect(away < 15, "\(station.title) is \(away) m from its track")
+        }
+    }
+
     @Test func areaSpansTheRegion() {
         let area = StationArea(region: StationMapDefaults.start)
         #expect(abs(area.north - area.south - StationMapDefaults.start.span.latitudeDelta) < 1e-9)

@@ -2,7 +2,9 @@ import MapKit
 import SwiftUI
 
 struct StationMapView: View {
-    static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
+    static let stroke = StrokeStyle(lineWidth: LaneSpread.lineWidth, lineCap: .round, lineJoin: .round)
+    static let linkEdge = StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round)
+    static let linkCore = StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
     let selectedID: String?
@@ -32,6 +34,12 @@ struct StationMapView: View {
                     .stroke(path.color, style: Self.stroke)
             }
             if showsStations {
+                ForEach(model.links) { station in
+                    MapPolyline(coordinates: station.link)
+                        .stroke(StationDot.interchange, style: Self.linkEdge)
+                    MapPolyline(coordinates: station.link)
+                        .stroke(Color(.onColored), style: Self.linkCore)
+                }
                 ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(station: station, isSelected: station.id == selectedID, onSelect: onSelect)
