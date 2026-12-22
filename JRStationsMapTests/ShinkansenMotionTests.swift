@@ -4,7 +4,7 @@ import Testing
 
 @testable import JRStationsMap
 
-struct FlatMap {
+struct SampleMap {
     var center = CGPoint(x: 878_000, y: 397_000)
     var pointsPerUnit = 10.0
     var angle = 0.0
@@ -29,7 +29,7 @@ struct FlatMap {
 
 @MainActor
 struct ShinkansenMotionTests {
-    static func line(_ id: String, _ map: FlatMap, from start: CGPoint, to end: CGPoint) -> ExpressPath {
+    static func line(_ id: String, _ map: SampleMap, from start: CGPoint, to end: CGPoint) -> ExpressPath {
         ExpressPath(id: id, lineID: id, coordinates: [start, end].map { map.place($0).point })
     }
 
@@ -39,7 +39,7 @@ struct ShinkansenMotionTests {
 
     @Test(arguments: [0.0, 0.7, .pi])
     func theFramePutsAPlaceWhereTheMapShowsIt(angle: Double) throws {
-        let map = FlatMap(angle: angle)
+        let map = SampleMap(angle: angle)
         let frame = try #require(map.frame)
         for point in [CGPoint(x: 10, y: 20), CGPoint(x: 380, y: 790)] {
             #expect(Self.isClose(frame.point(map.place(point)), point))
@@ -53,7 +53,7 @@ struct ShinkansenMotionTests {
     }
 
     @Test func aShortDragMovesTheLightAndALongOneDrawsItAgain() throws {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         let lines = [Self.line("a", map, from: CGPoint(x: -500, y: 300), to: CGPoint(x: 900, y: 420))]
         motion.show(lines, detail: .near, in: map.frame)
@@ -61,31 +61,31 @@ struct ShinkansenMotionTests {
         #expect(drawn.routes.count == 1)
         #expect(motion.drift.isIdentity)
 
-        let near = FlatMap(center: CGPoint(x: 878_002, y: 397_000))
+        let near = SampleMap(center: CGPoint(x: 878_002, y: 397_000))
         motion.follow(lines, in: near.frame)
         #expect(motion.scene == drawn)
         #expect(Self.isClose(CGPoint.zero.applying(motion.drift), CGPoint(x: -20, y: 0)))
 
-        let far = FlatMap(center: CGPoint(x: 878_020, y: 397_000))
+        let far = SampleMap(center: CGPoint(x: 878_020, y: 397_000))
         motion.follow(lines, in: far.frame)
         #expect(motion.drift.isIdentity)
         #expect(motion.scene.routes[0][0].x < drawn.routes[0][0].x - 190)
     }
 
     @Test func aPinchDrawsTheLightAgainAtItsOwnWidth() {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         let lines = [Self.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 420))]
         motion.show(lines, detail: .near, in: map.frame)
-        motion.follow(lines, in: FlatMap(pointsPerUnit: 10.5).frame)
+        motion.follow(lines, in: SampleMap(pointsPerUnit: 10.5).frame)
         #expect(!motion.drift.isIdentity)
-        motion.follow(lines, in: FlatMap(pointsPerUnit: 14).frame)
+        motion.follow(lines, in: SampleMap(pointsPerUnit: 14).frame)
         #expect(motion.drift.isIdentity)
         #expect(ShinkansenRoute.length(motion.scene.routes[0]) > 540)
     }
 
     @Test func aMapWithoutTheShinkansenHasNothingToDraw() {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         let line = Self.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 420))
         var asked = 0
@@ -112,7 +112,7 @@ struct ShinkansenMotionTests {
     }
 
     @Test func onlyMarksOnTheLineAreCutOutOfTheLight() {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         let line = Self.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 300))
         motion.show([line], detail: .near, in: map.frame)
@@ -127,7 +127,7 @@ struct ShinkansenMotionTests {
     }
 
     @Test func aNewSizeDrawsTheLinesAcrossIt() {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         motion.show(
             [Self.line("a", map, from: CGPoint(x: 0, y: 1000), to: CGPoint(x: 390, y: 1000))], detail: .near,
@@ -212,7 +212,7 @@ struct ShinkansenViewTests {
     }
 
     @Test func theScreenFollowsTheMapWithoutWaitingForSwiftUI() throws {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         let view = ShinkansenMotionView()
         motion.attach(view)
@@ -227,7 +227,7 @@ struct ShinkansenViewTests {
         #expect(view.rails.allSatisfy { $0.lineWidth == 4 })
         motion.cover([MapCover.circle(map.place(CGPoint(x: 100, y: 300)), radius: 10)])
         #expect(stage.mask != nil)
-        motion.follow([line], in: FlatMap(center: CGPoint(x: 878_002, y: 397_000)).frame)
+        motion.follow([line], in: SampleMap(center: CGPoint(x: 878_002, y: 397_000)).frame)
         #expect(abs(stage.affineTransform().tx + 20) < 0.01)
         motion.widen(to: 3)
         motion.follow([line], in: map.frame)
@@ -263,7 +263,7 @@ struct ShinkansenViewTests {
     }
 
     @Test func theLayerShowsTheMotionOnTheScreen() async throws {
-        let map = FlatMap()
+        let map = SampleMap()
         let motion = ShinkansenMotion()
         let window = try Host.show(ShinkansenMotionLayer(motion: motion).ignoresSafeArea())
         try await Host.settle()

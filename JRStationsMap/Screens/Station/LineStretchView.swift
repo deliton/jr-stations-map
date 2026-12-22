@@ -9,7 +9,7 @@ struct LineStretchView: View {
     @AccessibilityFocusState private var focusedStop: Int?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.isFrontPage) private var isFrontPage
-    @Environment(\.stationPin) private var pin
+    @Environment(\.pagePin) private var pin
 
     var body: some View {
         VStack(spacing: Space.pt10) {

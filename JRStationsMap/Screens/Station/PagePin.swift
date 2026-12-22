@@ -19,7 +19,7 @@ struct PinPlan: Equatable {
 
 @MainActor
 @Observable
-final class StationPin {
+final class PagePin {
     static let tolerance: CGFloat = 0.5
     static let frame: Duration = .milliseconds(17)
     static let patience = 40
@@ -65,12 +65,12 @@ final class StationPin {
 }
 
 extension EnvironmentValues {
-    @Entry var stationPin: StationPin?
+    @Entry var pagePin: PagePin?
     @Entry var isFrontPage = true
 }
 
 struct PinnedPage: ViewModifier {
-    let pin: StationPin
+    let pin: PagePin
 
     func body(content: Content) -> some View {
         content
@@ -80,6 +80,6 @@ struct PinnedPage: ViewModifier {
             } action: { _, heights in
                 pin.heights = heights
             }
-            .environment(\.stationPin, pin)
+            .environment(\.pagePin, pin)
     }
 }

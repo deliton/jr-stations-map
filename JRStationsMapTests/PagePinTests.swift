@@ -4,9 +4,9 @@ import Testing
 @testable import JRStationsMap
 
 @MainActor
-struct StationPinTests {
+struct PagePinTests {
     @Test func aPageThatNeverPlacesTheLineKeepsItsPosition() async {
-        let pin = StationPin()
+        let pin = PagePin()
         await pin.align("line", to: 300)
         #expect(pin.stretch == 0)
         #expect(pin.filler == 0)
@@ -16,11 +16,11 @@ struct StationPinTests {
     }
 
     @Test func aPageThatDoesNotFollowTheScrollStopsTrying() async {
-        let pin = StationPin()
+        let pin = PagePin()
         pin.tops["line"] = 300
         await pin.align("line", to: 100)
         #expect(pin.filler == 200)
-        #expect(pin.scroll.y == CGFloat(200 * StationPin.patience))
+        #expect(pin.scroll.y == CGFloat(200 * PagePin.patience))
     }
 
     @Test func thePlanStretchesThePhotoOrFillsTheEndWhenThePageIsShort() {

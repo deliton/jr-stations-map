@@ -18,7 +18,7 @@ struct JourneyPage: Identifiable {
     let id: Int
     let content: StationContent
     let arrival: StationArrival?
-    let pin: StationPin
+    let pin: PagePin
 }
 
 @MainActor
@@ -31,7 +31,7 @@ final class StationJourney {
     private let load: Load
 
     init(content: StationContent, load: @escaping Load) {
-        pages = [JourneyPage(id: 0, content: content, arrival: nil, pin: StationPin())]
+        pages = [JourneyPage(id: 0, content: content, arrival: nil, pin: PagePin())]
         self.load = load
     }
 
@@ -65,7 +65,7 @@ final class StationJourney {
         )
         pages.append(
             JourneyPage(
-                id: last.id + 1, content: content.arriving(by: departure), arrival: arrival, pin: StationPin()
+                id: last.id + 1, content: content.arriving(by: departure), arrival: arrival, pin: PagePin()
             )
         )
     }
@@ -104,7 +104,7 @@ struct StationWalk {
     static func alone(_ content: StationContent) -> StationWalk {
         StationWalk(
             journey: StationJourney(content: content, store: nil),
-            page: JourneyPage(id: 0, content: content, arrival: nil, pin: StationPin())
+            page: JourneyPage(id: 0, content: content, arrival: nil, pin: PagePin())
         )
     }
 
