@@ -4,7 +4,7 @@ One file per station in `stations/<Wikidata ID>.json` and one per municipality i
 
 ## License
 
-Everything in this folder except this README is derived from Japanese Wikipedia articles and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja), not under the MIT license of the code. Each file lists its articles in `sources` with the article URL, the revision it was read at, the history page (the list of authors) and the license. Wherever the app shows this text it must show:
+Everything in this folder except this README is derived from Japanese Wikipedia articles and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja), not under the PolyForm Strict license of the code. Each file lists its articles in `sources` with the article URL, the revision it was read at, the history page (the list of authors) and the license. Wherever the app shows this text it must show:
 
 - the `notice` of the file (the text was summarized and rewritten, and translated from Japanese),
 - a link to each source article (`url`) and its authors (`history_url`),
