@@ -49,9 +49,17 @@ final class AppModel {
         phase = .splash
         location.start()
         let open = open
-        async let opened = Self.check(open)
-        try? await Task.sleep(for: splashHold)
-        store = await opened
+        let clock = ContinuousClock()
+        let drawn = clock.now + min(splashHold, .seconds(Motion.drawSeconds))
+        let held = clock.now + splashHold
+        async let opened = Self.read(open)
+        try? await clock.sleep(until: drawn)
+        let found = await opened
+        if let sample = found?.sample {
+            StationWarmUp.layOut(sample)
+        }
+        try? await clock.sleep(until: held)
+        store = found?.store
         phase = store == nil ? .failed : (settings.hasChosenLocation ? .ready : .onboarding)
         await photos.purge()
     }
@@ -63,6 +71,15 @@ final class AppModel {
     func finishOnboarding() {
         settings.hasChosenLocation = true
         phase = .ready
+    }
+
+    nonisolated static func read(_ open: Open) async -> (store: any StationStore, sample: StationContent?)? {
+        guard let store = await check(open) else { return nil }
+        let sample = await StationWarmUp.sample(from: store)
+        if let sample {
+            StationWarmUp.measureText(of: sample)
+        }
+        return (store, sample)
     }
 
     nonisolated static func check(_ open: Open) async -> (any StationStore)? {

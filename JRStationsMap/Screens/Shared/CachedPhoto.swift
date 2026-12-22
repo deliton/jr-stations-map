@@ -38,7 +38,7 @@ struct CachedPhoto: View {
 
     private func load() async {
         guard let url = photo?.url, let store, let data = try? await store.data(for: url),
-            let loaded = UIImage(data: data)
+            let loaded = await UIImage(data: data)?.byPreparingForDisplay(), !Task.isCancelled
         else { return }
         withAnimation(Motion.respecting(reduceMotion, Motion.fade)) {
             image = loaded

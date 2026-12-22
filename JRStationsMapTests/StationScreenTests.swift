@@ -13,6 +13,7 @@ struct FakeStationStore: StationStore {
         LineProfile(line: StationSample.kyotoLine, stops: StationSample.stops(StationSample.kyotoLineStops))
     ]
     var fails = false
+    var onStation: @Sendable () async -> Void = {}
 
     func dataset() async throws -> DatasetInfo {
         DatasetInfo(schemaVersion: 3, fetchedOn: nil, attribution: nil, stationCount: 1, placeCount: 0)
@@ -20,6 +21,7 @@ struct FakeStationStore: StationStore {
 
     func station(id: String) async throws -> StationDetail? {
         if fails { throw FakeStoreError() }
+        await onStation()
         return detail
     }
 
