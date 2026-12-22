@@ -17,17 +17,22 @@ struct MapPinLayout {
     }
 
     static func taken(by station: CGPoint) -> [CGRect] {
-        taken(around: station, reach: dotReach, nameTop: Size.hit / 2)
+        [
+            CGRect(origin: station, size: .zero).insetBy(dx: -dotReach, dy: -dotReach),
+            name(under: station, top: Size.hit / 2),
+        ]
     }
 
     static func taken(byHub station: CGPoint) -> [CGRect] {
-        taken(around: station, reach: hubReach, nameTop: hubReach)
+        let top = station.y - StationHub.lift - hubReach
+        return [
+            CGRect(x: station.x - hubReach, y: top, width: 2 * hubReach, height: station.y - top),
+            name(under: station, top: StationHub.labelTop + StationHubLabel.height - nameSize.height),
+        ]
     }
 
-    private static func taken(around station: CGPoint, reach: CGFloat, nameTop: CGFloat) -> [CGRect] {
-        let mark = CGRect(origin: station, size: .zero).insetBy(dx: -reach, dy: -reach)
-        let corner = CGPoint(x: station.x - nameSize.width / 2, y: station.y + nameTop)
-        return [mark, CGRect(origin: corner, size: nameSize)]
+    private static func name(under station: CGPoint, top: CGFloat) -> CGRect {
+        CGRect(origin: CGPoint(x: station.x - nameSize.width / 2, y: station.y + top), size: nameSize)
     }
 
     static func alternating<Item>(_ first: [Item], _ second: [Item]) -> [Item] {

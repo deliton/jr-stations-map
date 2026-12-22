@@ -7,6 +7,8 @@ struct LinePath: Identifiable {
     let color: Color
     let coordinates: [CLLocationCoordinate2D]
     var lanes: [LaneMark] = []
+    var kind = LineKind.conventional
+    var shades: [Gradient.Stop] = []
 
     func spread(_ spread: LaneSpread) -> LinePath {
         guard !lanes.isEmpty else { return self }
@@ -14,7 +16,9 @@ struct LinePath: Identifiable {
             id: "\(id) \(spread.spacing)",
             lineID: lineID,
             color: color,
-            coordinates: spread.apply(coordinates, lanes: lanes)
+            coordinates: spread.apply(coordinates, lanes: lanes),
+            kind: kind,
+            shades: shades
         )
     }
 }

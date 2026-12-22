@@ -19,11 +19,11 @@ struct LaneSpread: Equatable {
         let lane: Double
     }
 
-    static let lineWidth = 4.0
     static let reach = 10.0
     static let tightest = 0.5
     static let shortest = 0.5
-    static let slack = 0.35
+    static let slack = 0.2
+    static let steps = 4.0
 
     let spacing: Double
 
@@ -32,11 +32,13 @@ struct LaneSpread: Equatable {
     }
 
     init(scale: Double, latitude: Double) {
-        spacing = exp2((log2(Self.exactSpacing(scale: scale, latitude: latitude)) * 2).rounded() / 2)
+        spacing = exp2(
+            (log2(Self.exactSpacing(scale: scale, latitude: latitude)) * Self.steps).rounded() / Self.steps)
     }
 
     static func exactSpacing(scale: Double, latitude: Double) -> Double {
-        360 * TraceGeometry.metersPerDegree * cos(latitude * .pi / 180) / scale * lineWidth
+        360 * TraceGeometry.metersPerDegree * cos(latitude * .pi / 180) / scale
+            * LineWeight(scale: scale, latitude: latitude).lane
     }
 
     func following(scale: Double, latitude: Double) -> LaneSpread {

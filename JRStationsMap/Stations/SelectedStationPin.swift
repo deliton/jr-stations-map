@@ -2,41 +2,81 @@ import SwiftUI
 
 struct SelectedStation: Equatable {
     let id: String
+    let name: LocalizedText
     let coordinate: Coordinate
     let lines: [RailLine]
 
-    init(_ detail: StationDetail) {
-        id = detail.id
-        coordinate = detail.summary.coordinate
-        lines = detail.lines.map { RailLine($0.line) }
+    init(id: String, name: LocalizedText, coordinate: Coordinate, lines: [RailLine]) {
+        self.id = id
+        self.name = name
+        self.coordinate = coordinate
+        self.lines = lines
     }
 
-    func hub(at stationID: String) -> [RailLine]? {
-        id == stationID ? lines : nil
+    init(_ detail: StationDetail) {
+        self.init(
+            id: detail.id, name: detail.summary.name.withoutStation, coordinate: detail.summary.coordinate,
+            lines: detail.lines.map { RailLine($0.line) }
+        )
+    }
+
+    func hub(at stationID: String) -> SelectedStation? {
+        id == stationID ? self : nil
+    }
+}
+
+struct HubPointer: Shape {
+    func path(in rect: CGRect) -> Path {
+        Path { path in
+            path.move(to: CGPoint(x: rect.minX, y: rect.minY))
+            path.addLine(to: CGPoint(x: rect.maxX, y: rect.minY))
+            path.addLine(to: CGPoint(x: rect.midX, y: rect.maxY))
+            path.closeSubpath()
+        }
+    }
+}
+
+struct StationHub: View {
+    nonisolated static let lift: CGFloat = 33
+    static let pointer = CGSize(width: 14, height: 9)
+    nonisolated static let labelTop: CGFloat = 28
+    static let height = 2 * (lift + Size.hub / 2 + 3)
+
+    let station: SelectedStation
+
+    var body: some View {
+        ZStack {
+            HubPointer()
+                .fill(Color(.onColored))
+                .frame(width: Self.pointer.width, height: Self.pointer.height)
+                .offset(y: -Self.pointer.height / 2)
+            InterchangeHub(lines: station.lines)
+                .offset(y: -Self.lift)
+            StationHubLabel(name: station.name)
+                .offset(y: Self.labelTop + StationHubLabel.height / 2)
+        }
+        .frame(height: Self.height)
     }
 }
 
 struct StationPin<Dot: View>: View {
-    static var hubSize: CGFloat { MapPinLayout.hubReach * 2 }
     static var grow: AnyTransition { .scale(scale: 0.4).combined(with: .opacity) }
 
-    let hub: [RailLine]?
+    let hub: SelectedStation?
     @ViewBuilder let dot: () -> Dot
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
-        let size = hub == nil ? Size.hit : Self.hubSize
         ZStack {
             if let hub {
-                InterchangeHub(lines: hub)
+                StationHub(station: hub)
                     .transition(reduceMotion ? AnyTransition.opacity : Self.grow)
             } else {
                 dot()
+                    .frame(width: Size.hit, height: Size.hit)
                     .transition(.opacity)
             }
         }
-        .frame(width: size, height: size)
-        .contentShape(Circle())
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: hub == nil)
     }
 }
@@ -45,8 +85,8 @@ struct StationPin<Dot: View>: View {
     PreviewPair(ground: .map) {
         HStack(spacing: Space.pt10) {
             StationPin(hub: nil) { StationDot(color: RailLine.kyoto.color) }
-            ForEach([1, 2, 3, 5], id: \.self) { count in
-                StationPin(hub: Array(RailLine.kyotoStation.prefix(count))) { StationDot(color: RailLine.kyoto.color) }
+            ForEach([1, 3, 5], id: \.self) { count in
+                StationPin(hub: StationSample.hub(lines: count)) { StationDot(color: RailLine.kyoto.color) }
             }
         }
     }

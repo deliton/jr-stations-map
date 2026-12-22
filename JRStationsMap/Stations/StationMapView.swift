@@ -2,8 +2,6 @@ import MapKit
 import SwiftUI
 
 struct StationMapView: View {
-    static let stroke = StrokeStyle(lineWidth: LaneSpread.lineWidth, lineCap: .round, lineJoin: .round)
-
     let model: StationMapModel
     @Bindable var locator: MapLocator
     let fix: UserFix?
@@ -19,17 +17,18 @@ struct StationMapView: View {
 
     var body: some View {
         Map(position: $locator.position) {
-            ForEach(model.lines) { path in
-                MapPolyline(coordinates: path.coordinates)
-                    .stroke(path.color, style: Self.stroke)
-            }
+            RailLines(lines: model.lines, weight: model.weight)
             places
             if showsStations {
-                PlatformLinks(stations: model.links(keeping: keptIDs))
+                PlatformLinks(stations: model.links(keeping: keptIDs), weight: model.weight)
                 ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
-                        StationMapMarker(station: station, hub: selected?.hub(at: station.id), onSelect: onSelect)
+                        StationMapMarker(
+                            station: station, hub: selected?.hub(at: station.id), dot: model.weight.dot,
+                            onSelect: onSelect
+                        )
                     }
+                    .annotationTitles(selected?.id == station.id ? .hidden : .automatic)
                 }
             }
             UserMapContent(fix: fix)
@@ -98,27 +97,14 @@ struct UserMapContent: MapContent {
     }
 }
 
-struct PlatformLinks: MapContent {
-    static let edge = StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round)
-    static let core = StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round)
-
-    let stations: [StationRecord]
-
-    var body: some MapContent {
-        ForEach(stations) { station in
-            MapPolyline(coordinates: station.link).stroke(StationDot.interchange, style: Self.edge)
-            MapPolyline(coordinates: station.link).stroke(Color(.onColored), style: Self.core)
-        }
-    }
-}
-
 struct StationMapMarker: View {
     let station: StationRecord
-    let hub: [RailLine]?
+    let hub: SelectedStation?
+    var dot = Size.stationDot
     let onSelect: (String) -> Void
 
     var body: some View {
-        StationPin(hub: hub) { StationDot(color: station.pinColor) }
+        StationPin(hub: hub) { StationDot(color: station.pinColor, diameter: dot) }
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(station.title)
             .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)

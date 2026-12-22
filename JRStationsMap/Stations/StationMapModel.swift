@@ -47,6 +47,7 @@ final class StationMapModel {
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
     private(set) var showsLinks = false
+    private(set) var weight = LineWeight(line: LineWeight.opening.line)
     private(set) var status: MapStatus
     @ObservationIgnored var size = StationMapDefaults.size
     @ObservationIgnored private var tracks: [String: LinePath] = [:]
@@ -73,6 +74,7 @@ final class StationMapModel {
                 ranked = try database.stations()
             }
             shownScale = scale ?? StationDensity.scale(of: region, width: size.width)
+            weigh(region)
             let around = area.widened(by: StationMapDefaults.margin)
             stations = Self.spaced(ranked.filter { around.contains($0.place) }, at: shownScale)
             status = Self.describe(
@@ -104,7 +106,15 @@ final class StationMapModel {
         let scale = scale ?? StationDensity.scale(of: region, width: size.width)
         guard scale * StationDensity.step < shownScale else { return }
         shownScale = scale
+        weigh(region)
         stations = Self.spaced(stations, at: scale)
+    }
+
+    private func weigh(_ region: MKCoordinateRegion) {
+        let fitting = LineWeight(scale: shownScale, latitude: region.center.latitude)
+        if fitting != weight {
+            weight = fitting
+        }
     }
 
     func pins(keeping kept: Set<String>) -> [StationRecord] {

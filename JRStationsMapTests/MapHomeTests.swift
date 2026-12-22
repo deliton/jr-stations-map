@@ -54,7 +54,7 @@ struct MapHomeTests {
         await model.start(near: Self.kyotoCentre)
         let marked = try #require(model.marked)
         #expect(marked.id == "Q801046")
-        #expect(marked.hub(at: "Q801046")?.count == 5)
+        #expect(marked.hub(at: "Q801046")?.lines.count == 5)
         #expect(marked.hub(at: "Q283196") == nil)
         #expect(marked.coordinate == model.selection?.detail.summary.coordinate)
         await model.pick("Q283196")
@@ -210,7 +210,8 @@ struct MapHomeTests {
                 }
                 AreaChip(town: StationSample.town.name, isOn: true) {}
                 StationMapMarker(
-                    station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), hub: [.kyoto]
+                    station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135),
+                    hub: StationSample.hub(lines: 1)
                 ) { _ in }
             }
         )

@@ -136,7 +136,7 @@ final class StationDatabase {
         _ detail: LineDetail, in area: StationArea, known: [String: LinePath] = [:]
     ) throws -> [LinePath] {
         let sql = """
-            SELECT track.id, line.id, line.color, track.polyline, track.lanes
+            SELECT track.id, line.id, line.color, track.polyline, track.lanes, line.kind
             FROM line_track track JOIN line ON line.id = track.line_id
             WHERE track.level = ?1 AND track.south <= ?2 AND track.north >= ?3 AND track.west <= ?4 AND track.east >= ?5
             ORDER BY line.name_kind, line.id, track.id
@@ -144,14 +144,22 @@ final class StationDatabase {
         let bounds = [area.north, area.south, area.east, area.west].map(SQLiteValue.real)
         return try connection.rows(sql, [.integer(detail.level)] + bounds) { row in
             let id = row.text(0)
-            return known[id]
-                ?? LinePath(
-                    id: id,
-                    lineID: row.text(1),
-                    color: LineColor.color(row.optionalText(2)),
-                    coordinates: EncodedPolyline.decode(row.text(3)),
-                    lanes: LaneMark.parse(row.optionalText(4))
-                )
+            return known[id] ?? Self.path(row, id: id, wave: LineWave.fitting(detail))
         }
+    }
+
+    private static func path(_ row: SQLiteRow, id: String, wave: LineWave?) -> LinePath {
+        let hex = row.optionalText(2)
+        let track = EncodedPolyline.decode(row.text(3))
+        let kind = LineKind(data: row.text(5))
+        return LinePath(
+            id: id,
+            lineID: row.text(1),
+            color: LineColor.color(hex),
+            coordinates: track,
+            lanes: LaneMark.parse(row.optionalText(4)),
+            kind: kind,
+            shades: kind == .shinkansen ? [] : wave?.stops(along: track, tint: LineColor.tint(hex)) ?? []
+        )
     }
 }

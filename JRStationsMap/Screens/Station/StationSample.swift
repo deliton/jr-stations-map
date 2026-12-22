@@ -134,6 +134,13 @@ enum StationSample {
         photos: []
     )
 
+    static func hub(lines count: Int) -> SelectedStation {
+        SelectedStation(
+            id: kyoto.id, name: kyotoSummary.name.withoutStation, coordinate: kyotoSummary.coordinate,
+            lines: Array(RailLine.kyotoStation.prefix(count))
+        )
+    }
+
     static var content: StationContent {
         StationContent(
             detail: kyoto, lines: lines, fact: TownFact(town: town), history: HistorySample.kyoto, places: []

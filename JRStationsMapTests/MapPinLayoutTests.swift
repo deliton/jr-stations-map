@@ -23,8 +23,8 @@ struct MapPinLayoutTests {
         (CGPoint(x: 100, y: 80), false),
         (CGPoint(x: 100, y: 100), false),
         (CGPoint(x: 130, y: 100), false),
-        (CGPoint(x: 135, y: 100), true),
-        (CGPoint(x: 100, y: 113), true),
+        (CGPoint(x: 136, y: 100), true),
+        (CGPoint(x: 100, y: 114), true),
         (CGPoint(x: 100, y: 30), false),
         (CGPoint(x: 100, y: 18), true),
         (CGPoint(x: 150, y: 45), false),
@@ -35,12 +35,12 @@ struct MapPinLayoutTests {
     }
 
     @Test(arguments: [
-        (CGPoint(x: 145, y: 80), false),
-        (CGPoint(x: 152, y: 80), true),
-        (CGPoint(x: 100, y: 125), false),
-        (CGPoint(x: 100, y: 130), true),
-        (CGPoint(x: 100, y: 14), false),
-        (CGPoint(x: 100, y: 12), true),
+        (CGPoint(x: 150, y: 100), false),
+        (CGPoint(x: 153, y: 100), true),
+        (CGPoint(x: 100, y: 162), false),
+        (CGPoint(x: 100, y: 164), true),
+        (CGPoint(x: 100, y: 8), false),
+        (CGPoint(x: 100, y: 5), true),
     ])
     func aPinStaysClearOfTheSelectedStation(hub: CGPoint, fits: Bool) {
         let layout = MapPinLayout(stations: [], hub: hub)

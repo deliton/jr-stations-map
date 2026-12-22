@@ -93,9 +93,10 @@ struct LaneSpreadTests {
         let kyoto = StationMapDefaults.start.center
         for span in [0.005, 0.02, 0.026, 0.1] {
             let onScreen = span * Self.degree * cos(kyoto.latitude * .pi / 180) / 400
-            let spread = LaneSpread(scale: 400 * 360 / span, latitude: kyoto.latitude)
-            let share = spread.spacing / (onScreen * LaneSpread.lineWidth)
-            #expect(share > 0.84 && share < 1.19)
+            let scale = 400 * 360 / span
+            let spread = LaneSpread(scale: scale, latitude: kyoto.latitude)
+            let share = spread.spacing / (onScreen * LineWeight(scale: scale, latitude: kyoto.latitude).lane)
+            #expect(share > 0.91 && share < 1.1)
         }
         let close = LaneSpread(scale: 400 * 360 / 0.02, latitude: kyoto.latitude)
         #expect(close == LaneSpread(scale: 400 * 360 / 0.0205, latitude: kyoto.latitude))
