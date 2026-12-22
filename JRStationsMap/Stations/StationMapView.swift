@@ -31,8 +31,10 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
-            onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
+            onSettle(Coordinate(context.region.center), locator.isMovedByUser)
         }
+        .simultaneousGesture(DragGesture().onChanged { _ in locator.moveByHand() })
+        .simultaneousGesture(MagnifyGesture().onChanged { _ in locator.moveByHand() })
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
                 .jrTextStyle(.status)

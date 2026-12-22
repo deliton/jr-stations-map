@@ -71,6 +71,24 @@ struct MapLocatorTests {
         #expect(locator.nearest?.stationID == "Q801655")
     }
 
+    @Test func aHandOnTheMapCountsAsTheUserUntilTheAppMovesItAgain() async {
+        await locator.update(LocationFixtures.nara, store: library, picker: picker)
+        #expect(!locator.isMovedByUser)
+        locator.moveByHand()
+        #expect(locator.isMovedByUser)
+        await locator.locate(allowed(LocationFixtures.yurakucho), store: library, picker: picker, animation: nil)
+        #expect(!locator.isMovedByUser)
+    }
+
+    @Test func aMapMovedByHandIsNotPulledBackByABetterPosition() async throws {
+        await locator.update(LocationFixtures.approximate, store: library, picker: picker)
+        let rough = try #require(locator.position.region)
+        locator.moveByHand()
+        await locator.update(LocationFixtures.yurakucho, store: library, picker: picker)
+        #expect(locator.position.region?.center.latitude == rough.center.latitude)
+        #expect(picker.selection?.detail.id != "Q801655")
+    }
+
     @Test func theButtonGoesBackToThePerson() async throws {
         let location = allowed(LocationFixtures.yurakucho)
         await picker.pick("Q801046")
