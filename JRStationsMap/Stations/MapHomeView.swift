@@ -1,4 +1,3 @@
-import MapKit
 import SwiftUI
 
 struct MapHomeView: View {
@@ -26,18 +25,15 @@ struct MapHomeView: View {
     }
 
     var body: some View {
-        MapReader { proxy in
-            StationMapView(
-                model: map,
-                locator: locator,
-                fix: location?.fix,
-                selectedID: picker.selectedID,
-                showsStations: showsStations,
-                onSelect: picker.select,
-                onTap: { tap in choose(at: tap) { proxy.convert($0.point, to: .global) } },
-                onSettle: picker.settle
-            )
-        }
+        StationMapView(
+            model: map,
+            locator: locator,
+            fix: location?.fix,
+            selectedID: picker.selectedID,
+            showsStations: showsStations,
+            onSelect: picker.select,
+            onSettle: picker.settle
+        )
         .overlay(alignment: .bottomTrailing) { locateButton }
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
@@ -57,11 +53,6 @@ struct MapHomeView: View {
 
     func disappear() {
         location?.stop()
-    }
-
-    func choose(at tap: CGPoint, project: (Coordinate) -> CGPoint?) {
-        guard showsStations, let id = map.station(at: tap, project: project) else { return }
-        picker.select(id)
     }
 
     func locate() {

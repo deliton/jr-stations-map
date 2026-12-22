@@ -11,7 +11,6 @@ struct StationMapView: View {
     let selectedID: String?
     let showsStations: Bool
     let onSelect: (String) -> Void
-    let onTap: (CGPoint) -> Void
     let onSettle: (Coordinate) -> Void
 
     var body: some View {
@@ -30,7 +29,6 @@ struct StationMapView: View {
             UserMapContent(fix: fix)
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
-        .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
             onSettle(Coordinate(context.region.center))
@@ -57,7 +55,7 @@ struct UserMapContent: MapContent {
                 Annotation("現在地", coordinate: fix.coordinate.point, anchor: .center) {
                     UserLocationMarker()
                         .frame(width: Size.icon, height: Size.icon)
-                        .contentShape(Circle())
+                        .allowsHitTesting(false)
                         .accessibilityIdentifier("map.user")
                 }
                 .annotationTitles(.hidden)
@@ -80,6 +78,7 @@ struct StationMapMarker: View {
             .scaleEffect(isSelected ? 1.4 : 1)
             .frame(width: Size.hit, height: Size.hit)
             .contentShape(Circle())
+            .onTapGesture(perform: select)
             .animation(.snappy, value: isSelected)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(station.title)
