@@ -22,6 +22,17 @@ struct FlowLayoutTests {
         #expect(image.size == CGSize(width: 60, height: 28))
     }
 
+    @Test func aNameLongerThanTheRowWrapsInsteadOfWideningThePage() throws {
+        let name = FlowLayout(spacing: 8) {
+            Text(verbatim: "Higashi-Komoro Station").font(.system(size: 38))
+            Text(verbatim: "東小諸駅").font(.system(size: 24))
+        }
+        let renderer = ImageRenderer(content: name)
+        renderer.proposedSize = ProposedViewSize(width: 200, height: nil)
+        let image = try #require(renderer.uiImage)
+        #expect(image.size.width <= 200)
+    }
+
     @Test func takesNoSpaceWhenEmpty() throws {
         let content = HStack(spacing: 0) {
             FlowLayout(spacing: 8) {}

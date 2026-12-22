@@ -1,9 +1,9 @@
 import UIKit
 
 enum DrawnPhoto {
-    static let tall = CGSize(width: 450, height: 900)
-    static let landscape = CGSize(width: 800, height: 600)
-    static let wide = CGSize(width: 1200, height: 240)
+    static let tall = CGSize(width: 300, height: 600)
+    static let landscape = CGSize(width: 400, height: 300)
+    static let wide = CGSize(width: 600, height: 120)
     static let shapes = [tall, landscape, wide]
 
     static let store = PhotoStore(

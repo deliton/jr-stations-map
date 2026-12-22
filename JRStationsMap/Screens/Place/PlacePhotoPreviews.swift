@@ -17,15 +17,23 @@ enum PlacePhotoSample {
         }
     }
 
-    static func content(_ sizes: [CGSize]) -> PlaceContent {
-        var place = PlaceSample.place
-        place.photos = photos(sizes)
-        return PlaceContent(place: place, stations: PlaceSample.toji.stations)
+    static var fivePhotosAndALongName: PlaceContent {
+        let sample = PlaceSample.place
+        let place = PlaceDetail(
+            id: "Q5771293", category: "museum",
+            name: LocalizedText(japanese: "広島県立歴史博物館", english: "Hiroshima Prefectural Museum of History"),
+            formalName: nil, city: LocalizedText(japanese: "福山市", english: "Fukuyama"),
+            coordinate: sample.coordinate, founded: "1989", heightMeters: nil, heritage: nil,
+            summary: LocalizedText(
+                japanese: "広島県福山市の福山城公園にある博物館", english: "Museum in the park of Fukuyama Castle"),
+            history: nil, notes: nil, website: sample.website, photos: photos(Array(mixed.prefix(5)))
+        )
+        return PlaceContent(place: place, stations: [])
     }
 }
 
 #Preview("Place · Photo shapes") {
-    PlaceOverview(content: PlacePhotoSample.content(PlacePhotoSample.mixed), isAnimated: false, showsMap: false)
+    PlaceOverview(content: PlacePhotoSample.fivePhotosAndALongName, isAnimated: false, showsMap: false)
         .screenChrome()
         .environment(Router())
         .environment(\.photoStore, DrawnPhoto.store)
@@ -34,11 +42,11 @@ enum PlacePhotoSample {
 }
 
 #Preview("Place · Last of many photos", traits: .sizeThatFitsLayout) {
-    PreviewPair(inset: 0) {
-        PlacePhotoCarousel(photos: PlacePhotoSample.photos(PlacePhotoSample.mixed), selected: 7)
-            .padding(.bottom, Space.pt16)
-    }
-    .environment(\.photoStore, DrawnPhoto.store)
-    .snapshot(delay: 0.5)
-    .snapshot(waitForIdle: true, timeout: 15)
+    PlacePhotoCarousel(photos: PlacePhotoSample.photos(PlacePhotoSample.mixed), selected: 7)
+        .padding(.bottom, Space.pt16)
+        .background(Color(.bgPage))
+        .frame(width: 375)
+        .environment(\.photoStore, DrawnPhoto.store)
+        .snapshot(delay: 0.5)
+        .snapshot(waitForIdle: true, timeout: 15)
 }

@@ -120,12 +120,14 @@ struct PlacePhotoLayoutTests {
         #expect(Self.isClose(pages.size, Self.screenWidth, Self.bigPhotoHeight), "\(shown.scrollFrames)")
     }
 
-    @Test(arguments: ["Q11592098", "Q5771293"])
-    func theWholePlaceScreenStaysInsideTheWindow(id: String) async throws {
+    @Test(arguments: ["Q11592098", "Q5771293"], ["en_US", "ja_JP"])
+    func aPlaceWithFivePhotosAndALongNameStaysInsideTheWindow(id: String, language: String) async throws {
         let library = try StationLibrary.bundled()
         let photos = try #require(try await library.place(id: id)?.photos)
         #expect(photos.count == 5)
-        let page = NavigationStack { PlaceScreen(id: id, isAnimated: false) }.environment(\.stationStore, library)
+        let page = NavigationStack { PlaceScreen(id: id, isAnimated: false) }
+            .environment(\.stationStore, library)
+            .environment(\.locale, Locale(identifier: language))
         let shown = try await show(page, loading: photos)
         let screen = try #require(shown.scrollFrames.first)
         #expect(abs(screen.minX) < 0.5, "\(shown.scrollFrames)")
