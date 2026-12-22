@@ -15,12 +15,11 @@ struct BottomSheet<Content: View>: View {
         .padding(.top, Space.pt10)
         .padding(.horizontal, Space.pt20)
         .padding(.bottom, Space.pt28)
-        .background(
-            Color(.surface),
-            in: UnevenRoundedRectangle(
-                topLeadingRadius: Radius.pt24, topTrailingRadius: Radius.pt24, style: .continuous
-            )
-        )
+        .background {
+            UnevenRoundedRectangle(topLeadingRadius: Radius.pt24, topTrailingRadius: Radius.pt24, style: .continuous)
+                .fill(Color(.surface))
+                .ignoresSafeArea(edges: .bottom)
+        }
     }
 }
 

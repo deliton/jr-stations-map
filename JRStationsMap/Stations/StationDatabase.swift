@@ -1,14 +1,25 @@
 import Foundation
 import MapKit
+import SwiftUI
 
 struct StationRecord: Identifiable {
     let id: String
     let title: String
     let latitude: Double
     let longitude: Double
+    var lineColors: [String] = []
+    var clearance = Double.infinity
 
     var coordinate: CLLocationCoordinate2D {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+    }
+
+    var place: Coordinate {
+        Coordinate(latitude: latitude, longitude: longitude)
+    }
+
+    var pinColor: Color {
+        lineColors.count > 1 ? StationDot.interchange : LineColor.color(lineColors.first)
     }
 }
 
@@ -24,17 +35,29 @@ struct StationArea {
         west = region.center.longitude - region.span.longitudeDelta / 2
         east = region.center.longitude + region.span.longitudeDelta / 2
     }
+
+    init(south: Double, north: Double, west: Double, east: Double) {
+        self.south = south
+        self.north = north
+        self.west = west
+        self.east = east
+    }
+
+    func widened(by share: Double) -> StationArea {
+        let height = (north - south) * share
+        let width = (east - west) * share
+        return StationArea(south: south - height, north: north + height, west: west - width, east: east + width)
+    }
+
+    func contains(_ point: Coordinate) -> Bool {
+        (south...north).contains(point.latitude) && (west...east).contains(point.longitude)
+    }
 }
 
 struct ShapeRow {
     let lineID: String
     let hex: String?
     let polylines: String
-}
-
-struct StationPage {
-    let total: Int
-    let stations: [StationRecord]
 }
 
 enum StationLanguage: Equatable {
@@ -61,11 +84,6 @@ enum StationDatabaseError: Error, Equatable {
 
 final class StationDatabase {
     static let resourceName = "jr-stations"
-    static let openStationsInArea = """
-        FROM station WHERE status = 'open' AND parent_id IS NULL
-        AND lat BETWEEN ?1 AND ?2 AND lon BETWEEN ?3 AND ?4
-        """
-
     private let connection: SQLiteConnection
 
     init(url: URL) throws {
@@ -83,20 +101,34 @@ final class StationDatabase {
         try StationDatabase(url: bundledURL(in: bundle))
     }
 
-    func stations(
-        in area: StationArea,
-        limit: Int,
-        language: StationLanguage = .preferred()
-    ) throws -> StationPage {
-        let bounds = [area.south, area.north, area.west, area.east].map(SQLiteValue.real)
-        let filter = Self.openStationsInArea
-        let total = try connection.rows("SELECT COUNT(*) " + filter, bounds) { $0.integer(0) }.reduce(0, +)
-        guard total <= limit else { return StationPage(total: total, stations: []) }
-        let sql = "SELECT id, \(language.title), lat, lon " + filter + " ORDER BY id"
-        let stations = try connection.rows(sql, bounds) { row in
-            StationRecord(id: row.text(0), title: row.text(1), latitude: row.real(2), longitude: row.real(3))
+    func stations(language: StationLanguage = .preferred()) throws -> [StationRecord] {
+        let sql = """
+            WITH served AS (
+                SELECT line_station.station_id AS station, COUNT(DISTINCT line.id) AS lines,
+                GROUP_CONCAT(DISTINCT line.color) AS colors
+                FROM line_station JOIN line ON line.id = line_station.line_id
+                WHERE line_station.covered_by IS NULL OR line_station.covered_by = line_station.line_id
+                GROUP BY line_station.station_id
+            ), shared AS (
+                SELECT station_id AS station, COUNT(*) AS others FROM station_other_line GROUP BY station_id
+            )
+            SELECT id, \(language.title), lat, lon, served.colors
+            FROM station LEFT JOIN served ON served.station = id LEFT JOIN shared ON shared.station = id
+            WHERE status = 'open' AND parent_id IS NULL
+            ORDER BY IFNULL(served.lines, 0) DESC, IFNULL(shared.others, 0) DESC, id
+            """
+        let ranked = try connection.rows(sql) { row in
+            StationRecord(
+                id: row.text(0), title: row.text(1), latitude: row.real(2), longitude: row.real(3),
+                lineColors: row.text(4).split(separator: ",").map(String.init).sorted()
+            )
         }
-        return StationPage(total: total, stations: stations)
+        let clearances = StationDensity.clearances(ranked.map(\.place))
+        return zip(ranked, clearances).map { station, clearance in
+            var placed = station
+            placed.clearance = clearance
+            return placed
+        }
     }
 
     func linePaths(_ detail: LineDetail) throws -> [LinePath] {
@@ -111,7 +143,7 @@ final class StationDatabase {
         .flatMap { row in
             row.polylines.split(separator: " ").enumerated().map { index, piece in
                 LinePath(
-                    id: "\(row.lineID) \(index)",
+                    id: "\(row.lineID) \(detail.rawValue) \(index)",
                     lineID: row.lineID,
                     color: LineColor.color(row.hex),
                     coordinates: EncodedPolyline.decode(String(piece))
