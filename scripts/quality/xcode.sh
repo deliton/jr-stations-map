@@ -82,19 +82,15 @@ xcodebuild_phase() {
     sed -n '/Build Timing Summary/,/SUCCEEDED/p' "$raw_log" | grep ' seconds' || true
 }
 
-boot_log="$(mktemp)"
-xcrun simctl bootstatus "$udid" -b >"$boot_log" 2>&1 &
-boot_pid=$!
-
 xcodebuild_phase build-for-testing "${common[@]}" -showBuildTimingSummary
 
-boot_wait="$SECONDS"
-if ! wait "$boot_pid"; then
+boot_started="$SECONDS"
+if ! boot_log="$(xcrun simctl bootstatus "$udid" -b 2>&1)"; then
     echo "error: simulator $device ($udid) did not boot" >&2
-    cat "$boot_log" >&2
+    echo "$boot_log" >&2
     exit 1
 fi
-echo "==> waited $((SECONDS - boot_wait))s for the simulator after the build"
+echo "==> simulator booted in $((SECONDS - boot_started))s"
 
 rm -rf "$result"
 xcodebuild_phase test-without-building "${common[@]}" "${test_args[@]}"
