@@ -21,6 +21,7 @@ Names and descriptions of stations, lines, places and history are data, not inte
 - `counterpart(for:)` gives the other one. Station and place titles show the resolved name large and the counterpart small: `京都 Kyoto` in Japanese, `Kyoto 京都` in English.
 - The map reads station names straight from the database with `StationLanguage`: `name_ja` when the first supported preferred language is Japanese, `name_en` otherwise, each falling back to the other when it is empty.
 - Views read the locale from `@Environment(\.locale)`, so previews and tests can switch language with `.environment(\.locale, ...)`.
+- `AppRoot` sets that locale to `AppLanguage.locale()`: the language the app shows (Japanese or English, from the bundle) with the phone's region. Lists, numbers and dates are then in the same language as the screen, also on a phone in a third language.
 
 ## Fallback
 

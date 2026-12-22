@@ -32,14 +32,22 @@ actor PhotoStore {
 
     func data(for url: URL) async throws -> Data {
         let name = PhotoCacheKey.fileName(for: url)
-        if let entry = entries[name], entry.isFresh(at: now(), policy: policy),
-            let data = try? Data(contentsOf: file(name))
-        {
-            entries[name]?.lastUsed = now()
-            saveIndex()
-            return data
+        let saved = entries[name].flatMap { _ in try? Data(contentsOf: file(name)) }
+        if let saved, entries[name]?.isFresh(at: now(), policy: policy) == true {
+            return used(saved, name: name)
         }
-        return try await download(url, name: name)
+        do {
+            return try await download(url, name: name)
+        } catch {
+            guard let saved else { throw error }
+            return used(saved, name: name)
+        }
+    }
+
+    private func used(_ data: Data, name: String) -> Data {
+        entries[name]?.lastUsed = now()
+        saveIndex()
+        return data
     }
 
     func entry(for url: URL) -> PhotoCacheEntry? {

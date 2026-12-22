@@ -4,6 +4,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import captions
 import dataset
 import line_checks
 import line_rules
@@ -100,8 +101,8 @@ def photo_row(photo: dict, checked_at: str, owner_type: str = "station") -> tupl
         owner_type,
         photo["owner_id"],
         photo["position"],
-        photo["caption_ja"],
-        photo["caption_en"],
+        captions.japanese(photo["caption_ja"]),
+        captions.plain(photo["caption_en"]),
         photo["url_960"],
         photo["url_1920"],
         photo["width"],

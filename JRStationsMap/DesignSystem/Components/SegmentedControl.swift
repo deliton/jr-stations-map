@@ -23,6 +23,8 @@ struct SegmentedControl: View {
         }
         .padding(Space.pt4)
         .background(Color(.surfaceSunken), in: RoundedRectangle(cornerRadius: Radius.pt14, style: .continuous))
+        .accessibilityElement(children: .contain)
+        .accessibilityAddTraits(.isTabBar)
     }
 
 }
@@ -38,8 +40,10 @@ struct SegmentedControlSegment: View {
             Text(option.title)
                 .jrTextStyle(.segment)
                 .foregroundStyle(Color(isActive ? .onPrimary : .textLabel))
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
                 .frame(maxWidth: .infinity)
-                .frame(height: Size.hit)
+                .frame(minHeight: Size.hit)
                 .background(isActive ? Color(.primaryFill) : Color.clear, in: shape)
                 .contentShape(shape)
         }

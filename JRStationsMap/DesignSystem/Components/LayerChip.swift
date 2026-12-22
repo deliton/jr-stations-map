@@ -3,7 +3,7 @@ import SwiftUI
 struct MapLayer: Identifiable {
     enum Marker {
         case dot
-        case badge(ImageResource, ColorResource)
+        case badge(ImageResource, PinLayer)
     }
 
     let id: String
@@ -30,13 +30,13 @@ struct LayerChip: View {
             }
             .foregroundStyle(Color(isOn ? .onFloating : .onDarkSecondary))
             .padding(.horizontal, Space.pt14)
-            .frame(height: Size.hit)
+            .frame(minHeight: Size.hit)
             .background(Color(isOn ? .floating : .chromeOverlay), in: shape)
             .overlay(shape.strokeBorder(Color(isOn ? .floating : .chromeBorder), lineWidth: 1))
             .contentShape(shape)
         }
         .buttonStyle(.plain)
-        .accessibilityAddTraits(isOn ? .isSelected : [])
+        .accessibilityAddTraits(isOn ? [.isToggle, .isSelected] : .isToggle)
     }
 
     func toggle() {
@@ -58,11 +58,11 @@ struct LayerChipMarker: View {
                 .fill(Color(.onColored))
                 .overlay(Circle().strokeBorder(Color(.lineKyoto), lineWidth: 2))
                 .frame(width: 10, height: 10)
-        case .badge(let icon, let color):
+        case .badge(let icon, let layer):
             JRIcon(resource: icon, size: Size.icon2XS)
-                .foregroundStyle(Color(.onColored))
+                .foregroundStyle(Color(layer.onTint))
                 .frame(width: Size.icon, height: Size.icon)
-                .background(Color(color), in: Circle())
+                .background(Color(layer.tint), in: Circle())
         }
     }
 }

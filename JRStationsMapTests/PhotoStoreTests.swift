@@ -19,15 +19,23 @@ final class Clock: @unchecked Sendable {
 final class Server: @unchecked Sendable {
     private let lock = NSLock()
     private var counts: [URL: Int] = [:]
+    private var offline = false
+
+    func goOffline() {
+        lock.withLock { offline = true }
+    }
 
     func downloads(of url: URL) -> Int {
         lock.withLock { counts[url] ?? 0 }
     }
 
     func fetch(_ url: URL) async throws -> Data {
-        let count = lock.withLock {
+        let (count, isOffline) = lock.withLock {
             counts[url, default: 0] += 1
-            return counts[url, default: 0]
+            return (counts[url, default: 0], offline)
+        }
+        if isOffline {
+            throw URLError(.notConnectedToInternet)
         }
         if url.lastPathComponent == "missing.jpg" {
             throw PhotoStoreError.badResponse(404)
@@ -122,6 +130,26 @@ struct PhotoStoreTests {
         _ = try await store.data(for: Self.other)
         #expect(await store.entry(for: Self.photo)?.isPermanent == false)
         #expect(await store.entry(for: Self.other)?.isPermanent == true)
+    }
+
+    @Test func offlineAnOutOfDatePhotoStillShowsFromTheDevice() async throws {
+        let store = store()
+        let first = try await store.data(for: Self.photo)
+        clock.advance(days: 3.1)
+        server.goOffline()
+        let offline = try await store.data(for: Self.photo)
+        #expect(offline == first)
+        #expect(server.downloads(of: Self.photo) == 2)
+        #expect(await store.entry(for: Self.photo)?.lastUsed == clock.now)
+    }
+
+    @Test func offlineAPhotoNeverSavedFailsWithTheNetworkError() async throws {
+        let store = store()
+        server.goOffline()
+        await #expect(throws: URLError(.notConnectedToInternet)) {
+            try await store.data(for: Self.photo)
+        }
+        #expect(await store.entry(for: Self.photo) == nil)
     }
 
     @Test func aFailedDownloadStoresNothing() async throws {
