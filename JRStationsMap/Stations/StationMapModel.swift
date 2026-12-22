@@ -140,6 +140,16 @@ final class StationMapModel {
         }
     }
 
+    func station(at offset: CGPoint, from place: Coordinate, keeping kept: Set<String>) -> StationRecord? {
+        let touch = StationDensity.position(place) * shownScale + SIMD2(offset.x, offset.y)
+        let found = pins(keeping: kept).map { station in
+            let way = StationDensity.position(station.place) * shownScale - touch
+            return (station: station, away: hypot(way.x, way.y))
+        }
+        guard let nearest = found.min(by: { $0.away < $1.away }), nearest.away <= Size.hit / 2 else { return nil }
+        return nearest.station
+    }
+
     func links(keeping kept: Set<String>) -> [StationRecord] {
         showsLinks ? pins(keeping: kept).filter { !$0.link.isEmpty } : []
     }

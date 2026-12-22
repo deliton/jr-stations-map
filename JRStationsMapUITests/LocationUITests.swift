@@ -148,7 +148,7 @@ final class LocationUITests: XCTestCase {
         pause(3)
         XCTAssertFalse(other.exists && other.isSelected)
         let first = place(of: home)
-        drag(app, across: 0.3)
+        drag(app, across: 0.2)
         pause(2)
         XCTAssertGreaterThan(place(of: home).x - first.x, 40, "the drag did not move the map")
         locate.tap()
@@ -196,10 +196,11 @@ extension LocationUITests {
         XCTAssertTrue(shimbashi.waitForExistence(timeout: 15))
         pause(3)
         for (pin, label) in [(shimbashi, "Shimbashi Station"), (yurakucho, "Yūrakuchō Station")] {
-            let pins = "Yūrakuchō \(yurakucho.frame), Shimbashi \(shimbashi.frame)"
+            let dot = AppLaunch.element(in: app, "map.user").frame
+            let pins = "Yūrakuchō \(yurakucho.frame), Shimbashi \(shimbashi.frame), position dot \(dot)"
             XCTAssertTrue(yurakucho.frame.intersects(shimbashi.frame), "the pins are too far apart: \(pins)")
             pin.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
-            expect(name, label: label)
+            expect(name, label: label, "Tapped \(label), still on the other one. \(pins)")
             XCTAssertTrue(pin.isSelected, pins)
             pause(2)
             AppLaunch.attach(app, named: "\(label) tapped", to: self)
@@ -280,8 +281,9 @@ extension LocationUITests {
     }
 
     @MainActor
-    private func expect(_ element: XCUIElement, label: String) {
+    private func expect(_ element: XCUIElement, label: String, _ detail: String = "", line: UInt = #line) {
         let matches = expectation(for: NSPredicate(format: "label == %@", label), evaluatedWith: element)
-        XCTAssertEqual(XCTWaiter().wait(for: [matches], timeout: 30), .completed)
+        let result = XCTWaiter().wait(for: [matches], timeout: 30)
+        XCTAssertEqual(result, .completed, "wanted \(label), found \(element.label). \(detail)", line: line)
     }
 }

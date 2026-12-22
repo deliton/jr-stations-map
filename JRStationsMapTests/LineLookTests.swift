@@ -114,16 +114,25 @@ struct LineLookTests {
         #expect(abs(StationHubLabel.width(of: kyoto.name) - 68) < 4)
     }
 
-    @Test(arguments: [
-        (CGPoint(x: 50, y: 100), true),
-        (CGPoint(x: 58, y: 108), true),
-        (CGPoint(x: 50, y: 67), false),
-        (CGPoint(x: 50, y: 140), false),
-        (CGPoint(x: 76, y: 51), false),
-        (CGPoint(x: 90, y: 100), false),
-    ])
-    func theHubTakesTouchesOnlyAtTheStationItself(touch: CGPoint, isInside: Bool) {
-        #expect(HubTouchArea().path(in: CGRect(x: 0, y: 0, width: 100, height: 200)).contains(touch) == isInside)
+    @MainActor
+    @Test func aTouchChoosesTheStationNearestToIt() throws {
+        let model = StationMapModel.bundled()
+        let ginza = Coordinate(latitude: 35.671, longitude: 139.761)
+        let span = MKCoordinateSpan(latitudeDelta: 0.05, longitudeDelta: 0.05)
+        let scale = 1_750_000.0
+        model.show(MKCoordinateRegion(center: ginza.point, span: span), scale: scale)
+        let shimbashi = try #require(model.stations.first { $0.id == "Q801436" }).place
+        let yurakucho = try #require(model.stations.first { $0.id == "Q801655" }).place
+        let way = (StationDensity.position(yurakucho) - StationDensity.position(shimbashi)) * scale
+        let offset = CGPoint(x: way.x, y: way.y)
+        #expect(model.station(at: offset, from: shimbashi, keeping: [])?.id == "Q801655")
+        #expect(model.station(at: .zero, from: shimbashi, keeping: [])?.id == "Q801436")
+        #expect(model.station(at: CGPoint(x: 35, y: 15), from: yurakucho, keeping: []) == nil)
+        let marker = StationMapMarker(
+            station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), hub: nil,
+            nearest: { $0.x > 0 ? "b" : nil }
+        ) { #expect($0 == "b") }
+        marker.touch(CGPoint(x: 5, y: 0))
     }
 
     @Test func theHubNamesTheStationWithoutTheWordStation() {

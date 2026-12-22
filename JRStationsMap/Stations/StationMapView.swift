@@ -25,13 +25,14 @@ struct StationMapView: View {
                         StationMapMarker(
                             station: station, hub: selected?.hub(at: station.id), dot: model.weight.dot,
                             labelIsAbove: model.crowdsLabel(of: selected, keeping: keptIDs),
+                            nearest: { model.station(at: $0, from: station.place, keeping: keptIDs)?.id },
                             onSelect: onSelect
                         )
                     }
                     .annotationTitles(selected?.id == station.id ? .hidden : .automatic)
                 }
             }
-            UserMapContent(fix: fix)
+            UserMapContent(fix: fix, onTap: selectStation(underPositionAt:))
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
@@ -48,6 +49,12 @@ struct StationMapView: View {
             model.size = $0
         }
         .overlay(alignment: .top) { statusLabel }
+    }
+
+    private func selectStation(underPositionAt offset: CGPoint) {
+        guard showsStations, let place = fix?.coordinate else { return }
+        guard let station = model.station(at: offset, from: place, keeping: keptIDs) else { return }
+        onSelect(station.id)
     }
 
     private var statusLabel: some View {
@@ -77,6 +84,7 @@ struct StationMapView: View {
 
 struct UserMapContent: MapContent {
     let fix: UserFix?
+    let onTap: (CGPoint) -> Void
 
     var body: some MapContent {
         if let fix {
@@ -84,7 +92,8 @@ struct UserMapContent: MapContent {
                 Annotation("現在地", coordinate: fix.coordinate.point, anchor: .center) {
                     UserLocationMarker()
                         .frame(width: Size.icon, height: Size.icon)
-                        .allowsHitTesting(false)
+                        .contentShape(.interaction, Rectangle())
+                        .onTapGesture { onTap(CGPoint(x: $0.x - Size.icon / 2, y: $0.y - Size.icon / 2)) }
                         .accessibilityIdentifier("map.user")
                 }
                 .annotationTitles(.hidden)
@@ -102,19 +111,28 @@ struct StationMapMarker: View {
     let hub: SelectedStation?
     var dot = Size.stationDot
     var labelIsAbove = false
+    var nearest: (CGPoint) -> String? = { _ in nil }
     let onSelect: (String) -> Void
+
+    private var frame: CGSize {
+        hub == nil ? CGSize(width: Size.hit, height: Size.hit) : CGSize(width: Size.hub, height: StationHub.height)
+    }
 
     var body: some View {
         StationPin(hub: hub, labelIsAbove: labelIsAbove) {
             StationDot(color: station.pinColor, diameter: dot)
         }
-        .onTapGesture(perform: select)
+        .onTapGesture { touch(CGPoint(x: $0.x - frame.width / 2, y: $0.y - frame.height / 2)) }
         .accessibilityElement(children: .ignore)
         .contentShape(.accessibility, Ellipse())
         .accessibilityLabel(station.title)
         .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
         .accessibilityAction(.default, select)
         .accessibilityIdentifier("map.station.\(station.id)")
+    }
+
+    func touch(_ offset: CGPoint) {
+        onSelect(nearest(offset) ?? station.id)
     }
 
     func select() {
