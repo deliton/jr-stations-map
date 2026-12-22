@@ -24,17 +24,21 @@ struct CalloutSpot: Equatable {
 }
 
 struct MapCalloutLayer: View {
-    let place: MapPlaceRecord
-    let tip: CGPoint
+    let places: MapPlacesModel
     let onOpen: (String) -> Void
+    @AccessibilityFocusState private var isFocused: Bool
 
     var body: some View {
-        GeometryReader { geometry in
-            let origin = geometry.frame(in: .global).origin
-            let local = CGPoint(x: tip.x - origin.x, y: tip.y - origin.y)
-            if let spot = CalloutSpot(tip: local, in: geometry.size) {
-                MapPlaceCallout(place: place, spot: spot, onOpen: onOpen)
+        if let place = places.selected, let tip = places.calloutTip {
+            GeometryReader { geometry in
+                let origin = geometry.frame(in: .global).origin
+                let local = CGPoint(x: tip.x - origin.x, y: tip.y - origin.y)
+                if let spot = CalloutSpot(tip: local, in: geometry.size) {
+                    MapPlaceCallout(place: place, spot: spot, onOpen: onOpen)
+                        .accessibilityFocused($isFocused)
+                }
             }
+            .onChange(of: place.id, initial: true) { isFocused = true }
         }
     }
 }
@@ -118,6 +122,7 @@ struct CalloutPreviewRow: View {
             CalloutPreviewRow(tip: CGPoint(x: 34, y: 180))
             CalloutPreviewRow(tip: CGPoint(x: 340, y: 180))
             CalloutPreviewRow(tip: CGPoint(x: 187, y: 60))
+            CalloutPreviewRow(tip: CGPoint(x: 34, y: 60))
         }
     }
 }

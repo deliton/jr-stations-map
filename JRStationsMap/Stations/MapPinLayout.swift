@@ -3,7 +3,7 @@ import CoreGraphics
 struct MapPinLayout {
     static let pinBox = CGSize(width: Size.hit, height: 46)
     static let dotReach: CGFloat = Size.stationDot / 2 + 2
-    static let nameBox = CGRect(x: -28, y: Size.hit / 2, width: 56, height: 12)
+    static let nameBox = CGRect(x: -45, y: Size.hit / 2, width: 90, height: 12)
     static let limit = 24
 
     let stations: [CGPoint]

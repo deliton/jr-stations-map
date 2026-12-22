@@ -35,7 +35,8 @@ struct MapPlacesTests {
 
     static func shown(_ area: StationArea) async throws -> MapPlacesModel {
         let model = MapPlacesModel(store: try StationLibrary.bundled())
-        await model.show(area, around: try stations(in: area), project: projection(area))
+        let around = try stations(in: area)
+        await model.show(area, around: { around }, project: projection(area))
         return model
     }
 
@@ -105,11 +106,11 @@ struct MapPlacesTests {
         let pin = try #require(model.pins.last)
         model.toggle(pin.id, project: Self.projection(Self.close))
         let moved = Self.area(latitude: 34.9860, span: 0.05)
-        await model.show(moved, around: [], project: Self.projection(moved))
+        await model.show(moved, around: { [] }, project: Self.projection(moved))
         #expect(model.pins.first == pin)
         #expect(model.selected == pin)
         let away = Self.area(latitude: 35.68, longitude: 139.76, span: 0.05)
-        await model.show(away, around: [], project: Self.projection(away))
+        await model.show(away, around: { [] }, project: Self.projection(away))
         #expect(model.selected == nil)
         #expect(!model.pins.isEmpty)
     }
@@ -128,10 +129,10 @@ struct MapPlacesTests {
         #expect(model.selected == nil)
     }
 
-    @Test func aPlaceAStationAndTheAreaAreNeverChosenTogether() async throws {
+    @Test func aPlaceClosesTheAreaAndAStationClosesThePlace() async throws {
         let picker = MapSelectionModel(store: try StationLibrary.bundled())
         let project = Self.projection(Self.close)
-        await picker.places.show(Self.close, around: [], project: project)
+        await picker.places.show(Self.close, around: { [] }, project: project)
         let pin = try #require(picker.places.pins.first)
         picker.showsArea = true
         picker.togglePlace(pin.id, project: project)
@@ -145,39 +146,15 @@ struct MapPlacesTests {
         #expect(picker.showsArea)
     }
 
-    @Test func aTapOnTheMapChoosesTheStationOrThePlaceUnderIt() async throws {
-        let picker = MapSelectionModel(store: try StationLibrary.bundled())
-        let map = StationMapModel.bundled()
-        map.show(StationMapDefaults.start)
-        let project = Self.projection(Self.wide)
-        await picker.places.show(Self.wide, around: try Self.stations(in: Self.wide), project: project)
-        let home = MapHomeView(map: map, store: nil, picker: picker) { _ in }
-        let pin = try #require(picker.places.pins.first)
-        let tip = try #require(project(pin.coordinate))
-        let onPin = home.target(at: CGPoint(x: tip.x, y: tip.y - 23), project: project)
-        #expect(onPin == .place(pin.id))
-        home.choose(onPin, project: project)
-        #expect(picker.places.selected == pin)
-        home.choose(nil, project: project)
-        #expect(picker.places.selected == pin)
-        let kyoto = try #require(map.stations.first { $0.id == "Q801046" })
-        let dot = try #require(project(Coordinate(kyoto.coordinate)))
-        let onStation = home.target(at: dot, project: project)
-        #expect(onStation == .station("Q801046"))
-        home.choose(onStation, project: project)
-        #expect(picker.places.selected == nil)
-        #expect(home.target(at: CGPoint(x: -100, y: -100), project: project) == nil)
-    }
-
     @Test func withoutAnAreaOrDataThereAreNoPins() async throws {
         let model = try await Self.shown(Self.close)
-        await model.show(nil, around: [], project: Self.projection(Self.close))
+        await model.show(nil, around: { [] }, project: Self.projection(Self.close))
         #expect(model.pins.isEmpty)
         let failing = MapPlacesModel(store: nil)
-        await failing.show(Self.close, around: [], project: Self.projection(Self.close))
+        await failing.show(Self.close, around: { [] }, project: Self.projection(Self.close))
         failing.attach(FailingStore())
         failing.attach(nil)
-        await failing.show(Self.close, around: [], project: Self.projection(Self.close))
+        await failing.show(Self.close, around: { [] }, project: Self.projection(Self.close))
         #expect(failing.pins.isEmpty)
     }
 

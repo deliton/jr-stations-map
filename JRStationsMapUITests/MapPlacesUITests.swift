@@ -58,7 +58,7 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    func testEveryStationStaysTappableBetweenThePins() throws {
+    func testNoStationIsUnderAPinAndKyotoAnswersATap() throws {
         let app = launch()
         _ = try reachablePin(in: app)
         let kyoto = app.buttons["map.station.Q801046"]
@@ -97,33 +97,29 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    func testMovingTheMapWithThePins() throws {
+    func testMovingTheMapTakesNoLongerWithPinsAndACallout() throws {
         let app = launch()
-        _ = try reachablePin(in: app)
-        measureMoving(app)
-    }
-
-    @MainActor
-    func testMovingTheMapWithoutThePins() throws {
-        let app = launch()
-        _ = try reachablePin(in: app)
+        try reachablePin(in: app).tap()
+        XCTAssertTrue(app.buttons["map.callout"].waitForExistence(timeout: 5))
+        let withPins = timeToMove(app)
         app.buttons["map.layer.sights"].tap()
         app.buttons["map.layer.history"].tap()
         waitUntil { Self.pins(in: app).isEmpty }
-        measureMoving(app)
+        let without = timeToMove(app)
+        print("moving the map: \(withPins) with pins and a callout, \(without) without")
+        XCTAssertLessThan(withPins, without * 1.5)
     }
 
     @MainActor
-    private func measureMoving(_ app: XCUIApplication) {
+    private func timeToMove(_ app: XCUIApplication) -> Duration {
         let map = app.maps.firstMatch
-        let options = XCTMeasureOptions()
-        options.iterationCount = 3
-        let metrics: [XCTMetric] = [XCTCPUMetric(application: app), XCTMemoryMetric(application: app)]
-        measure(metrics: metrics, options: options) {
-            map.swipeLeft()
-            map.swipeRight()
-            map.pinch(withScale: 0.5, velocity: -1)
-            map.pinch(withScale: 2, velocity: 1)
+        return ContinuousClock().measure {
+            for _ in 0..<3 {
+                map.swipeLeft()
+                map.swipeRight()
+                map.pinch(withScale: 0.5, velocity: -1)
+                map.pinch(withScale: 2, velocity: 1)
+            }
         }
     }
 

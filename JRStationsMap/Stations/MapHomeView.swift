@@ -29,7 +29,7 @@ struct MapHomeView: View {
         MapReader { proxy in
             stationMap(proxy)
                 .overlay(alignment: .bottomTrailing) { locateButton }
-                .overlay { callout }
+                .overlay { MapCalloutLayer(places: places, onOpen: openPlace) }
                 .onChange(of: places.layers) { arrange(proxy) }
                 .onChange(of: showsStations) { arrange(proxy) }
         }
@@ -69,7 +69,7 @@ struct MapHomeView: View {
 
     func showPlaces(in region: MKCoordinateRegion, project: MapPlacesModel.Projection) async {
         let area = map.status.showsPlaces ? StationArea(region: region) : nil
-        await places.show(area, around: stationPoints, project: project)
+        await places.show(area, around: { stationPoints }, project: project)
     }
 
     func arrange(_ proxy: MapProxy) {
@@ -145,12 +145,6 @@ struct MapHomeView: View {
             },
             onMove: { places.follow(project) }
         )
-    }
-
-    @ViewBuilder private var callout: some View {
-        if let place = places.selected, let tip = places.calloutTip {
-            MapCalloutLayer(place: place, tip: tip, onOpen: openPlace)
-        }
     }
 
     @ViewBuilder private var sheet: some View {

@@ -31,14 +31,14 @@ final class MapPlacesModel {
         Set([showsHistory ? .history : nil, showsSights ? .sights : nil].compactMap { $0 })
     }
 
-    func show(_ area: StationArea?, around stations: [Coordinate], project: Projection) async {
+    func show(_ area: StationArea?, around stations: () -> [Coordinate], project: Projection) async {
         loads += 1
         let ticket = loads
         let loaded = await load(area)
         guard ticket == loads else { return }
         self.area = area
         found = loaded
-        arrange(around: stations, project: project)
+        arrange(around: stations(), project: project)
     }
 
     func arrange(around stations: [Coordinate], project: Projection) {

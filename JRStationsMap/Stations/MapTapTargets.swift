@@ -21,14 +21,18 @@ struct MapTapTargets {
     let pins: [MapTapSpot]
 
     func target(at tap: CGPoint) -> MapTapTarget? {
-        let nearest = stations.min { $0.distance(to: tap) < $1.distance(to: tap) }
-        if let nearest, nearest.distance(to: tap) <= MapPinLayout.dotReach {
-            return .station(nearest.id)
+        let pin = pins.first { MapPinLayout.box(at: $0.point).contains(tap) }
+        let station = stations.min { $0.distance(to: tap) < $1.distance(to: tap) }
+        guard let station, station.distance(to: tap) <= Self.reach else {
+            return pin.map { .place($0.id) }
         }
-        if let pin = pins.first(where: { MapPinLayout.box(at: $0.point).contains(tap) }) {
-            return .place(pin.id)
-        }
-        guard let nearest, nearest.distance(to: tap) <= Self.reach else { return nil }
-        return .station(nearest.id)
+        guard let pin, Self.isCloser(pin, than: station, to: tap) else { return .station(station.id) }
+        return .place(pin.id)
+    }
+
+    private static func isCloser(_ pin: MapTapSpot, than station: MapTapSpot, to tap: CGPoint) -> Bool {
+        let away = station.distance(to: tap)
+        let head = CGPoint(x: pin.point.x, y: pin.point.y - MapPinLayout.pinBox.height / 2)
+        return away > MapPinLayout.dotReach && hypot(head.x - tap.x, head.y - tap.y) < away
     }
 }

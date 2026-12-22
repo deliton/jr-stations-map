@@ -15,13 +15,14 @@ struct MapTapTargetsTests {
     @Test(arguments: [
         (CGPoint(x: 100, y: 100), MapTapTarget.station("kyoto")),
         (CGPoint(x: 100, y: 90), .station("kyoto")),
-        (CGPoint(x: 100, y: 84), .place("temple")),
+        (CGPoint(x: 100, y: 84), .station("kyoto")),
+        (CGPoint(x: 100, y: 80), .place("temple")),
         (CGPoint(x: 80, y: 45), .place("temple")),
         (CGPoint(x: 114, y: 104), .station("kyoto")),
         (CGPoint(x: 117, y: 104), .station("tofukuji")),
         (CGPoint(x: 130, y: 121), .station("tofukuji")),
     ])
-    func aTapChoosesTheDotThenThePinThenTheNearestStation(tap: CGPoint, target: MapTapTarget) {
+    func aTapChoosesTheDotOrWhatIsCloser(tap: CGPoint, target: MapTapTarget) {
         #expect(Self.targets.target(at: tap) == target)
     }
 
