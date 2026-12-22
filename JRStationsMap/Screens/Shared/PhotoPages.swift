@@ -8,7 +8,11 @@ struct PhotoPages: View {
         if photos.count > 1 {
             TabView(selection: $selection) {
                 ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
-                    CachedPhoto(photo: photo).tag(index)
+                    CachedPhoto(photo: photo)
+                        .accessibilityElement()
+                        .accessibilityLabel(Text("写真\(index + 1)枚目（全\(photos.count)枚）"))
+                        .accessibilityAddTraits(.isImage)
+                        .tag(index)
                 }
             }
             .tabViewStyle(.page(indexDisplayMode: .never))

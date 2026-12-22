@@ -122,6 +122,7 @@ struct StretchSlotView: View {
             Text(StopName.short(stop.station.name.counterpart(for: locale)))
                 .jrTextStyle(.jpCaption)
                 .foregroundStyle(Color(.textSecondary))
+                .accessibilityHidden(true)
         }
         .padding(.horizontal, Space.pt4)
         .padding(.bottom, Space.pt6)

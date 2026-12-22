@@ -31,15 +31,21 @@ struct KeyValue: Identifiable, Hashable {
 struct KeyValueList: View {
     let rows: [KeyValue]
     @Environment(\.locale) private var locale
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     var body: some View {
+        let stacks = dynamicTypeSize.isAccessibilitySize
+        let layout =
+            stacks
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.pt4))
+            : AnyLayout(HStackLayout(alignment: .top, spacing: Space.pt14))
         VStack(spacing: 0) {
             ForEach(rows) { row in
-                HStack(alignment: .top, spacing: Space.pt14) {
+                layout {
                     Text(row.key.resolved(for: locale))
                         .jrTextStyle(.captionStrong)
                         .foregroundStyle(Color(.textSecondary))
-                        .frame(width: 88, alignment: .leading)
+                        .frame(width: stacks ? nil : 88, alignment: .leading)
                     Text(row.value.resolved(for: locale))
                         .jrTextStyle(.bodyCompact)
                         .foregroundStyle(Color(.ink))
