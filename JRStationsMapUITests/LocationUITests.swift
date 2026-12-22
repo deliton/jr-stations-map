@@ -47,20 +47,13 @@ final class LocationUITests: XCTestCase {
         var log = ["opened: \(name.label), selected \(station.isSelected)"]
         var problems = station.isSelected ? [] : ["the nearest station is not selected on opening"]
         for (index, width) in [0.3, -0.6, 0.6, -0.6].enumerated() {
-            let start = marker(in: app)
+            let start = place(of: station)
             drag(app, across: width)
-            let dropped = marker(in: app)
-            let rest = (0..<8).map { _ in
-                pause(0.4)
-                return marker(in: app)
-            }
-            log.append("drag \(index + 1): \(start) to \(dropped), then \(rest), sheet \(name.label)")
-            if abs(dropped.x - start.x) < abs(width) * app.frame.width / 2 {
-                problems.append("drag \(index + 1) did not move the map")
-            }
-            if rest.contains(where: { hypot($0.x - dropped.x, $0.y - dropped.y) > 4 }) {
-                problems.append("the map moved by itself after drag \(index + 1)")
-            }
+            let coast = watch(station, for: 2)
+            let rest = watch(station, for: 2)
+            log.append("drag \(index + 1): \(start), coast \(coast), rest \(rest), sheet \(name.label)")
+            problems += faults(from: start, across: width * app.frame.width, coast: coast, rest: rest)
+                .map { "drag \(index + 1) \($0)" }
             if name.label != "Yūrakuchō Station" { problems.append("drag \(index + 1) selected \(name.label)") }
         }
         let status = app.staticTexts["map.status"]
@@ -86,7 +79,7 @@ final class LocationUITests: XCTestCase {
         XCTAssertTrue(home.waitForExistence(timeout: 15))
         drag(app, across: 0.2)
         pause(2)
-        let before = marker(in: app)
+        let before = place(of: home)
         let other = app.buttons[try otherStation(in: app)]
         other.tap()
         let changed = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)
@@ -95,14 +88,14 @@ final class LocationUITests: XCTestCase {
         pause(2)
         XCTAssertTrue(other.isSelected)
         XCTAssertFalse(home.isSelected)
-        let after = marker(in: app)
+        let after = place(of: home)
         print("MAP LOG tap on \(tapped): \(before) to \(after)")
         XCTAssertLessThan(abs(after.x - before.x), 4, "the tap moved the map from \(before) to \(after)")
         AppLaunch.attach(app, named: "Tapped station", to: self)
 
         drag(app, across: -0.3)
         pause(3)
-        XCTAssertGreaterThan(after.x - marker(in: app).x, 40, "the drag did not move the map")
+        XCTAssertGreaterThan(after.x - place(of: home).x, 40, "the drag did not move the map")
         XCTAssertEqual(name.label, tapped)
         home.tap()
         expect(name, label: "Yūrakuchō Station")
@@ -114,6 +107,7 @@ final class LocationUITests: XCTestCase {
         let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
         let name = app.staticTexts["map.sheet.name"]
         let locate = app.buttons["map.locate"]
+        let home = app.buttons["map.station.Q801655"]
         expect(name, label: "Yūrakuchō Station")
         drag(app, across: 0.2)
         pause(2)
@@ -125,13 +119,13 @@ final class LocationUITests: XCTestCase {
         expect(name, label: "Yūrakuchō Station")
         pause(3)
         XCTAssertFalse(other.isSelected)
-        let first = marker(in: app)
+        let first = place(of: home)
         drag(app, across: 0.3)
         pause(2)
-        XCTAssertGreaterThan(marker(in: app).x - first.x, 40, "the drag did not move the map")
+        XCTAssertGreaterThan(place(of: home).x - first.x, 40, "the drag did not move the map")
         locate.tap()
         pause(3)
-        let second = marker(in: app)
+        let second = place(of: home)
         AppLaunch.attach(app, named: "Map back on the position", to: self)
         XCTAssertLessThan(hypot(second.x - first.x, second.y - first.y), 10, "\(first) and then \(second)")
     }
@@ -161,7 +155,9 @@ final class LocationUITests: XCTestCase {
         app.alerts.buttons["Close"].tap()
         XCTAssertEqual(app.staticTexts["map.sheet.name"].label, "Kyōto Station")
     }
+}
 
+extension LocationUITests {
     @MainActor
     private func launch(latitude: Double, longitude: Double, answer: String) -> XCUIApplication {
         XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: latitude, longitude: longitude))
@@ -186,9 +182,32 @@ final class LocationUITests: XCTestCase {
     }
 
     @MainActor
-    private func marker(in app: XCUIApplication) -> CGPoint {
-        let frame = AppLaunch.element(in: app, "map.user").frame
+    private func place(of pin: XCUIElement) -> CGPoint {
+        let frame = pin.frame
         return CGPoint(x: frame.midX.rounded(), y: frame.midY.rounded())
+    }
+
+    @MainActor
+    private func watch(_ pin: XCUIElement, for seconds: TimeInterval) -> [CGPoint] {
+        var path = [place(of: pin)]
+        let end = Date(timeIntervalSinceNow: seconds)
+        while Date.now < end {
+            pause(0.1)
+            path.append(place(of: pin))
+        }
+        return path
+    }
+
+    private func faults(from start: CGPoint, across width: CGFloat, coast: [CGPoint], rest: [CGPoint]) -> [String] {
+        let path = coast + rest
+        let steps = zip(path, path.dropFirst()).map { ($1.x - $0.x) * (width > 0 ? 1 : -1) }
+        let checks = [
+            (abs(rest[0].x - start.x) < abs(width) / 2, "did not move the map"),
+            (path.contains { abs($0.y - start.y) > 4 }, "left the map shifting up or down"),
+            (steps.contains { $0 < -4 }, "ended with the map pulled back"),
+            (rest.contains { abs($0.x - rest[0].x) > 2 }, "left the map moving after 2 seconds"),
+        ]
+        return checks.filter(\.0).map(\.1)
     }
 
     @MainActor
@@ -201,11 +220,11 @@ final class LocationUITests: XCTestCase {
         let floor = AppLaunch.element(in: app, "map.sheet").frame.minY - 80
         let ceiling = app.staticTexts["map.status"].frame.maxY + 20
         let visible = CGRect(x: 10, y: ceiling, width: app.frame.width - 20, height: floor - ceiling)
-        let person = marker(in: app)
+        let home = place(of: app.buttons["map.station.Q801655"])
         let pins = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'"))
         let found = pins.allElementsBoundByIndex.first { pin in
             let frame = pin.frame
-            let isClear = visible.contains(frame) && hypot(frame.midX - person.x, frame.midY - person.y) > 50
+            let isClear = visible.contains(frame) && hypot(frame.midX - home.x, frame.midY - home.y) > 50
             return isClear && pin.identifier != "map.station.Q801655" && pin.isHittable
         }
         return try XCTUnwrap(found).identifier
