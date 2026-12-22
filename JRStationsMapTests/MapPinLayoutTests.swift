@@ -65,7 +65,9 @@ struct MapPinLayoutTests {
     }
 
     @Test(arguments: [
-        (["right", "left", "far"], ["right", "far"]), (["left", "right"], ["left"]), (["far", "left"], ["far", "left"]),
+        (["right", "left", "far"], ["right", "far"]),
+        (["left", "right"], ["left"]),
+        (["far", "left"], ["far", "left"]),
     ])
     func placesLeaveOneSideForTheTagOfTheSelectedStation(asked: [String], shown: [String]) {
         let sides = [CGRect(x: 105, y: 30, width: 76, height: 26), CGRect(x: 19, y: 30, width: 76, height: 26)]
