@@ -99,7 +99,9 @@ final class ShinkansenPulseView: UIView {
     func show(isMoving: Bool, isDark: Bool) {
         self.isMoving = isMoving
         let traits = UITraitCollection(userInterfaceStyle: isDark ? .dark : .light)
-        rings.forEach { $0.paint(traits) }
+        for ring in rings {
+            ring.paint(traits)
+        }
         move()
     }
 
@@ -120,7 +122,9 @@ final class ShinkansenPulseView: UIView {
 
     private func move() {
         guard isMoving, window != nil else {
-            rings.forEach { $0.removeAnimation(forKey: Self.key) }
+            for ring in rings {
+                ring.removeAnimation(forKey: Self.key)
+            }
             return
         }
         for (ring, rest) in zip(rings, Self.rests) where ring.animation(forKey: Self.key) == nil {
