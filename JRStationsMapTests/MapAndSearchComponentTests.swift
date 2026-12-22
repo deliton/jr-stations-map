@@ -65,7 +65,7 @@ struct MapAndSearchComponentTests {
     }
 
     @Test func interchangeRingUsesOneColorOnceAndNeverStaysEmpty() {
-        let twin = RailLine(name: LocalizedText(japanese: "別", english: "Other"), color: RailLine.kyoto.color)
+        let twin = RailLine(name: LocalizedText(japanese: "別", english: "Other"), hex: "1E88FF")
         #expect(InterchangeHub.ringColors(for: [.kyoto, twin]) == [RailLine.kyoto.color])
         #expect(InterchangeHub.ringStops(for: [.kyoto]).map(\.location) == [0, 1])
         #expect(InterchangeHub.ringColors(for: []) == [LineColor.fallback])

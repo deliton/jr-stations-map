@@ -13,7 +13,8 @@ struct LineLookTests {
     }
 
     static func distance(_ color: SIMD3<Double>, _ hex: String) throws -> Double {
-        let offset = color - (try #require(LineColor.channels(hex)))
+        let target = try #require(SRGB(hex: hex))
+        let offset = color - SIMD3(target.red, target.green, target.blue)
         return max(offset.max(), -offset.min())
     }
 

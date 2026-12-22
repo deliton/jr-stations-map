@@ -60,6 +60,7 @@ struct StationMapView: View {
             .padding(.horizontal, Space.pt14)
             .background(Color(.floating), in: Capsule())
             .padding(.top, Space.pt8)
+            .accessibilityAddTraits(.updatesFrequently)
             .accessibilityIdentifier("map.status")
     }
 

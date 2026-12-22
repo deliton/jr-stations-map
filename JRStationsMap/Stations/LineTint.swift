@@ -14,8 +14,8 @@ struct LineTint: Equatable {
     let light: SIMD3<Double>
     let dark: SIMD3<Double>
 
-    init(_ base: SIMD3<Double>) {
-        let tone = Self.tone(of: base)
+    init(_ base: SRGB) {
+        let tone = Self.tone(of: SIMD3(base.red, base.green, base.blue))
         light = Self.channels(
             Tone(
                 hue: Self.turn(tone.hue, toward: Self.brightHues, by: 6),
