@@ -46,6 +46,12 @@ final class HomeScreenUITests: XCTestCase {
         }.count
     }
 
+    static func row(in image: UIImage, fromBottom offset: Int) -> [[UInt8]] {
+        guard let bytes = rgba(image), let width = image.cgImage?.width else { return [] }
+        let start = bytes.count - (offset + 1) * width * 4
+        return stride(from: start, to: start + width * 4, by: 4).map { Array(bytes[$0..<($0 + 3)]) }
+    }
+
     static func rgba(_ image: UIImage) -> [UInt8]? {
         guard let cgImage = image.cgImage else { return nil }
         let width = cgImage.width

@@ -19,6 +19,12 @@ final class LocationUITests: XCTestCase {
         XCTAssertGreaterThan(drawn, 1000, "pixels in the colour of the position marker: \(drawn)")
         AppLaunch.attach(app, named: "Map opened on the nearest station", to: self)
 
+        let trip = AppLaunch.element(in: app, "map.sheet.trip")
+        XCTAssertTrue(trip.label.contains("min walk"), trip.label)
+        let locate = app.buttons["map.locate"].frame
+        XCTAssertLessThanOrEqual(locate.maxY, AppLaunch.element(in: app, "map.sheet").frame.minY)
+        XCTAssertLessThan(locate.maxX, app.frame.maxX)
+
         app.buttons["home.search"].tap()
         let field = app.textFields.firstMatch
         XCTAssertTrue(field.waitForExistence(timeout: 5))
@@ -40,9 +46,10 @@ final class LocationUITests: XCTestCase {
         pause(3)
         var log = ["opened: \(name.label), selected \(station.isSelected)"]
         var problems = station.isSelected ? [] : ["the nearest station is not selected on opening"]
-        for (index, width) in [0.3, -0.6, 0.6, -0.6].enumerated() {
+        for (index, width) in [0.2, -0.4, 0.4, -0.4].enumerated() {
             let start = place(of: station)
             drag(app, across: width)
+            XCTAssertTrue(station.waitForExistence(timeout: 5), "gone after a drag from \(start), \(log)")
             let coast = watch(station, for: 2)
             let rest = watch(station, for: 2)
             log.append("drag \(index + 1): \(start), coast \(coast), rest \(rest), sheet \(name.label)")
@@ -140,10 +147,11 @@ final class LocationUITests: XCTestCase {
         locate.tap()
         expect(name, label: "Yūrakuchō Station")
         pause(3)
-        XCTAssertFalse(other.isSelected)
+        XCTAssertFalse(other.exists && other.isSelected)
         let first = place(of: home)
-        drag(app, across: 0.3)
+        drag(app, across: 0.2)
         pause(2)
+        XCTAssertTrue(home.waitForExistence(timeout: 5), "gone after a drag from \(first)")
         XCTAssertGreaterThan(place(of: home).x - first.x, 40, "the drag did not move the map")
         locate.tap()
         pause(3)
@@ -181,6 +189,27 @@ final class LocationUITests: XCTestCase {
 
 extension LocationUITests {
     @MainActor
+    func testAStationBesideTheLargePinTakesItsOwnTap() throws {
+        let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
+        let name = app.staticTexts["map.sheet.name"]
+        let yurakucho = app.buttons["map.station.Q801655"]
+        let shimbashi = app.buttons["map.station.Q801436"]
+        expect(name, label: "Yūrakuchō Station")
+        XCTAssertTrue(shimbashi.waitForExistence(timeout: 15))
+        pause(3)
+        for (pin, label) in [(shimbashi, "Shimbashi Station"), (yurakucho, "Yūrakuchō Station")] {
+            let dot = AppLaunch.element(in: app, "map.user").frame
+            let pins = "Yūrakuchō \(yurakucho.frame), Shimbashi \(shimbashi.frame), position dot \(dot)"
+            XCTAssertTrue(yurakucho.frame.intersects(shimbashi.frame), "the pins are too far apart: \(pins)")
+            pin.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+            expect(name, label: label, "Tapped \(label), still on the other one. \(pins)")
+            XCTAssertTrue(pin.isSelected, pins)
+            pause(2)
+            AppLaunch.attach(app, named: "\(label) tapped", to: self)
+        }
+    }
+
+    @MainActor
     private func launch(latitude: Double, longitude: Double, answer: String) -> XCUIApplication {
         XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: latitude, longitude: longitude))
         let app = AppLaunch.app(onboarding: .pending)
@@ -200,11 +229,12 @@ extension LocationUITests {
         let edge = width > 0 ? 0.15 : 0.85
         let start = map.coordinate(withNormalizedOffset: CGVector(dx: edge, dy: 0.3))
         let end = map.coordinate(withNormalizedOffset: CGVector(dx: edge + width, dy: 0.3))
-        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .default, thenHoldForDuration: 0.3)
+        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 1)
     }
 
     @MainActor
     private func place(of pin: XCUIElement) -> CGPoint {
+        XCTAssertTrue(pin.waitForExistence(timeout: 5), "\(pin) left the map")
         let frame = pin.frame
         return CGPoint(x: frame.midX.rounded(), y: frame.midY.rounded())
     }
@@ -253,8 +283,9 @@ extension LocationUITests {
     }
 
     @MainActor
-    private func expect(_ element: XCUIElement, label: String) {
+    private func expect(_ element: XCUIElement, label: String, _ detail: String = "", line: UInt = #line) {
         let matches = expectation(for: NSPredicate(format: "label == %@", label), evaluatedWith: element)
-        XCTAssertEqual(XCTWaiter().wait(for: [matches], timeout: 30), .completed)
+        let result = XCTWaiter().wait(for: [matches], timeout: 30)
+        XCTAssertEqual(result, .completed, "wanted \(label), found \(element.label). \(detail)", line: line)
     }
 }

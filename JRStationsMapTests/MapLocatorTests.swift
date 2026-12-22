@@ -19,8 +19,7 @@ struct MapLocatorTests {
     @Test func theMapOpensOnTheNearestStation() async throws {
         await locator.update(LocationFixtures.nara, store: library, picker: picker)
         #expect(picker.selection?.detail.summary.name.japanese == "奈良駅")
-        #expect(locator.nearest?.stationID == picker.selection?.detail.id)
-        #expect(locator.nearest?.distance == .meters(40))
+        #expect(locator.nearestID == picker.selection?.detail.id)
         let region = try #require(locator.position.region)
         #expect(abs(region.center.latitude - 34.680661) < 0.0001)
         #expect(region.span.latitudeDelta == MapFraming.closest)
@@ -32,7 +31,7 @@ struct MapLocatorTests {
         await locator.update(LocationFixtures.nara, store: nil, picker: picker)
         await locator.update(LocationFixtures.nara, store: FailingStore(), picker: picker)
         #expect(isOnKyoto)
-        #expect(locator.nearest == nil)
+        #expect(locator.nearestID == nil)
         #expect(picker.selection == nil)
     }
 
@@ -41,7 +40,7 @@ struct MapLocatorTests {
         await locator.update(fix, store: library, picker: picker)
         #expect(isOnKyoto)
         #expect(locator.notice == nil)
-        #expect(locator.nearest == nil)
+        #expect(locator.nearestID == nil)
         await locator.locate(allowed(fix), store: library, picker: picker, animation: nil)
         #expect(isOnKyoto)
         #expect(locator.notice == .far)
@@ -76,7 +75,7 @@ struct MapLocatorTests {
         #expect(picker.selection?.detail.summary.name.japanese == "奈良駅")
         await locator.update(LocationFixtures.yurakucho, store: library, picker: picker)
         #expect(picker.selection?.detail.summary.name.japanese == "奈良駅")
-        #expect(locator.nearest?.stationID == "Q801655")
+        #expect(locator.nearestID == "Q801655")
     }
 
     @Test func theButtonGoesBackToThePerson() async throws {
@@ -131,7 +130,7 @@ struct MapLocatorTests {
         let source = FakeLocationSource(.allowed)
         let location = LocationModel(source: source)
         let map = StationMapModel.bundled()
-        let view = MapHomeView(map: map, store: library, location: location, picker: picker, openStation: { _ in })
+        let view = MapHomeView(map: map, store: library, location: location, picker: picker, open: { _ in })
         let window = try Host.show(view)
         #expect(source.starts == 1)
         source.onEvent?(.fix(LocationFixtures.nara))
@@ -148,10 +147,10 @@ struct MapLocatorTests {
 
         let undecided = FakeLocationSource()
         let asking = LocationModel(source: undecided)
-        MapHomeView(map: map, store: library, location: asking, openStation: { _ in }).locate()
+        MapHomeView(map: map, store: library, location: asking, open: { _ in }).locate()
         try await Host.settle()
         #expect(undecided.asks == 1)
-        MapHomeView(map: map, store: library, openStation: { _ in }).locate()
+        MapHomeView(map: map, store: library, open: { _ in }).locate()
     }
 
     private var isOnKyoto: Bool {

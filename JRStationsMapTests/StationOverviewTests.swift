@@ -38,7 +38,7 @@ struct StationOverviewTests {
 
     @Test func theRouterOpensStationsFromIdsAndStops() throws {
         let router = Router()
-        router.openStation("Q801046")
+        router.open(.station("Q801046"))
         let stop = try #require(StationSample.lines.first?.stretch.stops.last)
         router.open(stop: stop)
         #expect(router.path == [.station("Q801046"), .station(stop.station.id)])

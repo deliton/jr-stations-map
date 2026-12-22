@@ -31,6 +31,8 @@ struct FakeStationStore: StationStore {
         []
     }
 
+    func mapPlaces(_ layer: PinLayer, in area: StationArea, limit: Int) async throws -> [MapPlaceRecord] { [] }
+
     func place(id: String) async throws -> PlaceDetail? {
         nil
     }

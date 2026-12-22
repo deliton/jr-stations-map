@@ -7,17 +7,19 @@ final class LocalizationUITests: XCTestCase {
 
     @MainActor
     func testHomeMapInJapanese() throws {
-        try assertHomeMap(language: "ja", locale: "ja_JP", status: "JRの駅 [0-9]+件", station: "京都駅")
+        try assertHomeMap(language: "ja", locale: "ja_JP", status: "JRの駅 [0-9]+件(中[0-9]+件)?", station: "京都駅")
     }
 
     @MainActor
     func testHomeMapInEnglish() throws {
-        try assertHomeMap(language: "en", locale: "en_US", status: "[0-9]+ JR stations", station: "Kyōto Station")
+        try assertHomeMap(
+            language: "en", locale: "en_US", status: "([0-9]+ of )?[0-9]+ JR stations", station: "Kyōto Station")
     }
 
     @MainActor
     func testUnsupportedLanguageFallsBackToEnglish() throws {
-        try assertHomeMap(language: "fr", locale: "fr_FR", status: "[0-9]+ JR stations", station: "Kyōto Station")
+        try assertHomeMap(
+            language: "fr", locale: "fr_FR", status: "([0-9]+ of )?[0-9]+ JR stations", station: "Kyōto Station")
     }
 
     @MainActor

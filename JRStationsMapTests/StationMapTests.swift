@@ -1,4 +1,5 @@
 import Foundation
+import MapKit
 import SwiftUI
 import Testing
 
@@ -18,8 +19,104 @@ struct StationMapTests {
         let model = StationMapModel.bundled()
         #expect(model.status == .loading)
         model.show(StationMapDefaults.start)
-        #expect(!model.stations.isEmpty)
-        #expect(model.status == .stations(model.stations.count))
+        #expect(model.stations.contains { $0.id == "Q801046" })
+        guard case .part(let shown, let total) = model.status else {
+            Issue.record("around Kyoto the map says \(model.status)")
+            return
+        }
+        #expect(shown > 5)
+        #expect(shown < total)
+    }
+
+    @Test func aCloseViewShowsEveryStation() {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.05))
+        guard case .stations(let total) = model.status else {
+            Issue.record("a close view says \(model.status)")
+            return
+        }
+        #expect(total > 3)
+    }
+
+    @Test func zoomingOutThinsTheStationsBeforeTheGestureEnds() {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.2))
+        let near = Set(model.stations.map(\.id))
+        model.thin(Self.region(span: 0.25))
+        #expect(Set(model.stations.map(\.id)) == near)
+        model.thin(Self.region(span: 0.8))
+        let far = Set(model.stations.map(\.id))
+        #expect(!far.isEmpty)
+        #expect(far.isStrictSubset(of: near))
+        model.thin(Self.region(span: 0.2))
+        #expect(Set(model.stations.map(\.id)) == far)
+    }
+
+    @Test func aKeptStationStaysOnTheMapHoweverFarOut() throws {
+        let model = StationMapModel.bundled()
+        model.show(StationDatabaseTests.japan)
+        #expect(!model.stations.contains { $0.id == "Q800953" })
+        let pins = model.pins(keeping: ["Q800953", "Q283196"])
+        #expect(pins.count == model.stations.count + 1)
+        #expect(pins.last?.id == "Q800953")
+        #expect(model.pins(keeping: []).count == model.stations.count)
+    }
+
+    @Test func aHubIsLinkedToItsPlatformsOnlyUpClose() throws {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.05))
+        let kyoto = try #require(model.links(keeping: []).first { $0.id == "Q801046" })
+        #expect(kyoto.link.count > 2)
+        let farthest = kyoto.link.map {
+            kyoto.place.meters(to: Coordinate(latitude: $0.latitude, longitude: $0.longitude))
+        }
+        #expect((farthest.max() ?? 0) < 100)
+        model.show(Self.region(span: 0.5))
+        #expect(model.links(keeping: []).isEmpty)
+    }
+
+    @Test func linksLeaveWithTheirPinsWhileZoomingOut() {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.05))
+        #expect(!model.links(keeping: []).isEmpty)
+        model.follow(Self.region(span: 0.19))
+        let shown = Set(model.stations.map(\.id))
+        #expect(model.links(keeping: []).allSatisfy { shown.contains($0.id) })
+        #expect(model.links(keeping: ["Q801046"]).contains { $0.id == "Q801046" })
+        model.follow(Self.region(span: 0.8))
+        #expect(model.links(keeping: ["Q801046"]).isEmpty)
+    }
+
+    @Test func aKeptStationTakesThePlaceOfTheOnesItWouldCover() {
+        let model = StationMapModel.bundled()
+        model.show(StationDatabaseTests.japan)
+        #expect(model.stations.contains { $0.id == "Q283196" })
+        let pins = model.pins(keeping: ["Q800953"])
+        #expect(pins.last?.id == "Q800953")
+        #expect(!pins.contains { $0.id == "Q283196" })
+        #expect(pins.count > 1)
+    }
+
+    @Test func theMeasuredScaleWinsOverTheSpanOfATurnedMap() {
+        let model = StationMapModel.bundled()
+        let level = Self.region(span: 0.2)
+        model.show(level)
+        let shown = model.stations.map(\.id)
+        let turned = Self.region(span: 0.4)
+        let scale = StationDensity.scale(of: level, width: StationMapDefaults.size.width)
+        model.thin(turned, scale: scale)
+        #expect(model.stations.map(\.id) == shown)
+        model.show(turned, scale: scale)
+        #expect(Set(model.stations.map(\.id)).isSuperset(of: shown))
+        model.show(turned)
+        #expect(!Set(model.stations.map(\.id)).isSuperset(of: shown))
+    }
+
+    nonisolated static func region(span: Double) -> MKCoordinateRegion {
+        MKCoordinateRegion(
+            center: StationMapDefaults.start.center,
+            span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span)
+        )
     }
 
     @Test func unreadableDataShowsAnError() throws {
@@ -31,13 +128,13 @@ struct StationMapTests {
     }
 
     @Test(arguments: [
-        (0, MapStatus.empty),
-        (1, MapStatus.stations(1)),
-        (StationMapDefaults.limit, MapStatus.stations(StationMapDefaults.limit)),
-        (StationMapDefaults.limit + 1, MapStatus.tooMany(StationMapDefaults.limit + 1)),
+        (0, 0, MapStatus.empty),
+        (1, 1, MapStatus.stations(1)),
+        (47, 262, MapStatus.part(47, total: 262)),
+        (0, 2, MapStatus.part(0, total: 2)),
     ])
-    func statusDescribesThePage(total: Int, status: MapStatus) {
-        #expect(StationMapModel.describe(StationPage(total: total, stations: [])) == status)
+    func statusSaysHowManyStationsAreShown(shown: Int, total: Int, status: MapStatus) {
+        #expect(StationMapModel.describe(shown: shown, total: total) == status)
     }
 
     @Test(arguments: [
@@ -47,7 +144,7 @@ struct StationMapTests {
         (MapStatus.empty, "この範囲にJRの駅はありません", "No JR stations here"),
         (MapStatus.stations(1), "JRの駅 1件", "1 JR station"),
         (MapStatus.stations(42), "JRの駅 42件", "42 JR stations"),
-        (MapStatus.tooMany(301), "拡大するとこの範囲のJRの駅301件を表示します", "Zoom in to see the 301 JR stations here"),
+        (MapStatus.part(47, total: 262), "JRの駅 262件中47件", "47 of 262 JR stations"),
     ])
     func statusIsJapaneseWithAnEnglishTranslation(status: MapStatus, japanese: String, english: String) throws {
         #expect(try Self.read(status, "ja") == japanese)
@@ -56,8 +153,10 @@ struct StationMapTests {
 
     static func map(_ model: StationMapModel, fix: UserFix) -> StationMapView {
         StationMapView(
-            model: model, locator: MapLocator(), fix: fix, selectedID: nil, showsStations: true, onSelect: { _ in },
-            onSettle: { _ in }
+            model: model, locator: MapLocator(), fix: fix, selected: SelectedStation(StationSample.kyoto),
+            showsStations: true,
+            places: MapPlacePins(places: MapPlaceSample.all, selectedID: MapPlaceSample.toji.id) { _ in },
+            onSelect: { _ in }, onSettle: { _ in }, onMove: {}
         )
     }
 
@@ -77,7 +176,7 @@ struct StationMapTests {
             try await Host.settle()
         }
         try await Host.settle()
-        #expect(model.status == .stations(model.stations.count))
+        #expect(model.status != .loading)
         #expect(!model.stations.isEmpty)
         window.isHidden = true
     }
