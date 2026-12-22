@@ -1,4 +1,4 @@
-PRAGMA user_version = 7;
+PRAGMA user_version = 8;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -94,6 +94,29 @@ CREATE TABLE line_shape (
     source TEXT NOT NULL,
     license TEXT NOT NULL,
     PRIMARY KEY (line_id, zoom)
+);
+
+CREATE TABLE line_track (
+    id INTEGER PRIMARY KEY,
+    line_id TEXT NOT NULL REFERENCES line (id),
+    level INTEGER NOT NULL,
+    south REAL NOT NULL,
+    north REAL NOT NULL,
+    west REAL NOT NULL,
+    east REAL NOT NULL,
+    polyline TEXT NOT NULL,
+    lanes TEXT,
+    source TEXT NOT NULL,
+    license TEXT NOT NULL
+);
+
+CREATE INDEX line_track_area ON line_track (level, south, north, west, east);
+
+CREATE TABLE station_pin (
+    station_id TEXT PRIMARY KEY REFERENCES station (id),
+    lat REAL NOT NULL,
+    lon REAL NOT NULL,
+    link TEXT
 );
 
 CREATE TABLE station_other_line (

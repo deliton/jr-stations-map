@@ -2,7 +2,7 @@ import MapKit
 import SwiftUI
 
 struct StationMapView: View {
-    static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
+    static let stroke = StrokeStyle(lineWidth: LaneSpread.lineWidth, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
     @Bindable var locator: MapLocator
@@ -25,6 +25,7 @@ struct StationMapView: View {
             }
             places
             if showsStations {
+                PlatformLinks(stations: model.links(keeping: keptIDs))
                 ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(station: station, hub: selected?.hub(at: station.id), onSelect: onSelect)
@@ -40,7 +41,7 @@ struct StationMapView: View {
             onSettle(context.region)
         }
         .onMapCameraChange(frequency: .continuous) { context in
-            model.thin(context.region, scale: scale)
+            model.follow(context.region, scale: scale)
             onMove()
         }
         .onGeometryChange(for: CGSize.self) {
@@ -93,6 +94,20 @@ struct UserMapContent: MapContent {
                     .foregroundStyle(Color(.accent).opacity(0.15))
                     .stroke(Color(.accent), lineWidth: 1)
             }
+        }
+    }
+}
+
+struct PlatformLinks: MapContent {
+    static let edge = StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round)
+    static let core = StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round)
+
+    let stations: [StationRecord]
+
+    var body: some MapContent {
+        ForEach(stations) { station in
+            MapPolyline(coordinates: station.link).stroke(StationDot.interchange, style: Self.edge)
+            MapPolyline(coordinates: station.link).stroke(Color(.onColored), style: Self.core)
         }
     }
 }

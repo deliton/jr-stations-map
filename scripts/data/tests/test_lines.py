@@ -572,11 +572,11 @@ class TrackOrderTests(unittest.TestCase):
         buffer = io.BytesIO()
         with zipfile.ZipFile(buffer, "w") as archive:
             archive.writestr("N02-25_GML/UTF-8/N02-25_Station.geojson", json.dumps({"features": found}))
-        point = (34.001, 135.001)
+        place = {"operator": "jr-west", "point": (34.001, 135.001), "track": [(135.0, 34.0), (135.002, 34.002)]}
         self.assertEqual(
             mlit.jr_stations(buffer.getvalue()),
             [
-                {"operator": "jr-west", "shinkansen": False, "line": "片町線", "name": "京橋", "point": point},
-                {"operator": "jr-west", "shinkansen": True, "line": "山陽新幹線", "name": "新神戸", "point": point},
+                {**place, "shinkansen": False, "line": "片町線", "name": "京橋"},
+                {**place, "shinkansen": True, "line": "山陽新幹線", "name": "新神戸"},
             ],
         )

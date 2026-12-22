@@ -62,6 +62,31 @@ struct StationMapTests {
         #expect(model.pins(keeping: []).count == model.stations.count)
     }
 
+    @Test func aHubIsLinkedToItsPlatformsOnlyUpClose() throws {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.05))
+        let kyoto = try #require(model.links(keeping: []).first { $0.id == "Q801046" })
+        #expect(kyoto.link.count > 2)
+        let farthest = kyoto.link.map {
+            kyoto.place.meters(to: Coordinate(latitude: $0.latitude, longitude: $0.longitude))
+        }
+        #expect((farthest.max() ?? 0) < 100)
+        model.show(Self.region(span: 0.5))
+        #expect(model.links(keeping: []).isEmpty)
+    }
+
+    @Test func linksLeaveWithTheirPinsWhileZoomingOut() {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.05))
+        #expect(!model.links(keeping: []).isEmpty)
+        model.follow(Self.region(span: 0.19))
+        let shown = Set(model.stations.map(\.id))
+        #expect(model.links(keeping: []).allSatisfy { shown.contains($0.id) })
+        #expect(model.links(keeping: ["Q801046"]).contains { $0.id == "Q801046" })
+        model.follow(Self.region(span: 0.8))
+        #expect(model.links(keeping: ["Q801046"]).isEmpty)
+    }
+
     @Test func aKeptStationTakesThePlaceOfTheOnesItWouldCover() {
         let model = StationMapModel.bundled()
         model.show(StationDatabaseTests.japan)
@@ -87,7 +112,7 @@ struct StationMapTests {
         #expect(!Set(model.stations.map(\.id)).isSuperset(of: shown))
     }
 
-    static func region(span: Double) -> MKCoordinateRegion {
+    nonisolated static func region(span: Double) -> MKCoordinateRegion {
         MKCoordinateRegion(
             center: StationMapDefaults.start.center,
             span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span)

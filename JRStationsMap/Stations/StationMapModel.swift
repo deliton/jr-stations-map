@@ -46,9 +46,13 @@ final class StationMapModel {
     private let database: StationDatabase?
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
+    private(set) var showsLinks = false
     private(set) var status: MapStatus
     @ObservationIgnored var size = StationMapDefaults.size
-    @ObservationIgnored private var loadedLines: [LineDetail: [LinePath]] = [:]
+    @ObservationIgnored private var tracks: [String: LinePath] = [:]
+    @ObservationIgnored private var spreadTracks: [String: LinePath] = [:]
+    @ObservationIgnored private var spread = LaneSpread(spacing: 0)
+    @ObservationIgnored private var laned: [LinePath] = []
     @ObservationIgnored private var ranked: [StationRecord] = []
     @ObservationIgnored private var shownScale = 0.0
 
@@ -74,11 +78,25 @@ final class StationMapModel {
             status = Self.describe(
                 shown: Self.count(stations, in: area), total: Self.count(ranked, in: area)
             )
-            lines = try paths(LineDetail.fitting(region), from: database).filter { $0.meets(area) }
+            lines = try paths(region, around: around, from: database)
+            showsLinks = LineDetail.fitting(region) == .near
         } catch {
             stations = []
             lines = []
+            laned = []
+            showsLinks = false
             status = .unreadable
+        }
+    }
+
+    func follow(_ region: MKCoordinateRegion, scale: Double? = nil) {
+        let scale = scale ?? StationDensity.scale(of: region, width: size.width)
+        thin(region, scale: scale)
+        if showsLinks, LineDetail.fitting(region) != .near {
+            showsLinks = false
+        }
+        if respread(region, scale: scale) {
+            lines = laned.map(sideBySide)
         }
     }
 
@@ -100,6 +118,10 @@ final class StationMapModel {
         others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= StationDensity.spacing }
     }
 
+    func links(keeping kept: Set<String>) -> [StationRecord] {
+        showsLinks ? pins(keeping: kept).filter { !$0.link.isEmpty } : []
+    }
+
     static func spaced(_ stations: [StationRecord], at scale: Double) -> [StationRecord] {
         stations.filter { $0.clearance * scale >= StationDensity.spacing }
     }
@@ -108,13 +130,33 @@ final class StationMapModel {
         stations.filter { area.contains($0.place) }.count
     }
 
-    func paths(_ detail: LineDetail, from database: StationDatabase) throws -> [LinePath] {
-        if let loaded = loadedLines[detail] {
-            return loaded
+    func paths(
+        _ region: MKCoordinateRegion, around area: StationArea, from database: StationDatabase
+    ) throws -> [LinePath] {
+        let detail = LineDetail.fitting(region)
+        let found = try database.linePaths(detail, in: area, known: tracks)
+        tracks.merge(found.map { ($0.id, $0) }) { known, _ in known }
+        laned = detail == .near ? found : []
+        guard detail == .near else { return found }
+        _ = respread(region, scale: shownScale)
+        return laned.map(sideBySide)
+    }
+
+    private func respread(_ region: MKCoordinateRegion, scale: Double) -> Bool {
+        let fitting = spread.following(scale: scale, latitude: region.center.latitude)
+        guard !laned.isEmpty, fitting != spread else { return false }
+        spread = fitting
+        spreadTracks = [:]
+        return true
+    }
+
+    private func sideBySide(_ track: LinePath) -> LinePath {
+        if let known = spreadTracks[track.id] {
+            return known
         }
-        let loaded = try database.linePaths(detail)
-        loadedLines[detail] = loaded
-        return loaded
+        let moved = track.spread(spread)
+        spreadTracks[track.id] = moved
+        return moved
     }
 
     static func describe(shown: Int, total: Int) -> MapStatus {
