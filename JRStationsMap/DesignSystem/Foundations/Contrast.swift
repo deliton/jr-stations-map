@@ -2,7 +2,6 @@ import SwiftUI
 
 struct SRGB: Hashable {
     static let white = SRGB(red: 1, green: 1, blue: 1)
-    static let ink = SRGB(hex: 0x0B1220)
 
     let red: Double
     let green: Double
@@ -49,36 +48,5 @@ struct SRGB: Hashable {
 
     private static func linear(_ channel: Double) -> Double {
         channel <= 0.03928 ? channel / 12.92 : pow((channel + 0.055) / 1.055, 2.4)
-    }
-}
-
-enum Contrast {
-    static let text = 4.5
-}
-
-struct LineSwatch: Hashable {
-    let fill: SRGB
-    let label: SRGB
-
-    static let mixSteps = 20
-    static let closeMix = 6
-
-    init(_ color: SRGB) {
-        if let close = Self.darkened(color) {
-            self.init(fill: close, label: .white)
-        } else {
-            self.init(fill: color, label: .ink)
-        }
-    }
-
-    private init(fill: SRGB, label: SRGB) {
-        self.fill = fill
-        self.label = label
-    }
-
-    static func darkened(_ color: SRGB) -> SRGB? {
-        (0...closeMix)
-            .map { color.mixed(with: .ink, amount: Double($0) / Double(mixSteps)) }
-            .first { SRGB.white.contrast(with: $0) >= Contrast.text }
     }
 }
