@@ -1,4 +1,4 @@
-import CoreGraphics
+import SwiftUI
 import Testing
 
 @testable import JRStationsMap
@@ -102,5 +102,16 @@ struct MapPinLayoutTests {
 
     @Test func aPinOffTheMapHasNoCallout() {
         #expect(CalloutSpot(tip: CGPoint(x: -4, y: 100), in: CGSize(width: 360, height: 500)) == nil)
+    }
+
+    @MainActor
+    @Test func aPinTakesTheSpaceOfItsDrawing() {
+        for size in [MapPinSize.large, .small] {
+            let pin = UIHostingController(rootView: MapPin(place: .toji, size: size))
+            let drawing = UIHostingController(rootView: MapPinDrawing(place: .toji, size: size))
+            let room = CGSize(width: 200, height: 200)
+            #expect(pin.sizeThatFits(in: room) == drawing.sizeThatFits(in: room))
+            #expect(pin.sizeThatFits(in: room) == CGSize(width: size.diameter, height: size.height))
+        }
     }
 }

@@ -209,7 +209,9 @@ final class MapPlacesUITests: XCTestCase {
         }
         XCTAssertTrue(condition(), goal(), line: line)
     }
+}
 
+extension MapPlacesUITests {
     @MainActor
     private static func elements(in app: XCUIApplication, prefix: String) -> [XCUIElement] {
         app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", prefix)).allElementsBoundByIndex

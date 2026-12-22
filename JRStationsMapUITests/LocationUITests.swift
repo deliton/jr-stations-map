@@ -182,7 +182,10 @@ final class LocationUITests: XCTestCase {
         let app = launch(latitude: -23.55, longitude: -46.63, answer: "Allow While Using App")
         expect(app.staticTexts["map.sheet.name"], label: "Kyōto Station")
         app.buttons["map.locate"].tap()
-        XCTAssertTrue(app.alerts["No JR station near you"].waitForExistence(timeout: 15))
+        let alerts = app.alerts
+        XCTAssertTrue(
+            alerts["No JR station near you"].waitForExistence(timeout: 15),
+            "alerts shown: \(alerts.allElementsBoundByIndex.map(\.label))")
         AppLaunch.attach(app, named: "No JR station near you", to: self)
         app.alerts.buttons["Close"].tap()
         XCTAssertEqual(app.staticTexts["map.sheet.name"].label, "Kyōto Station")
@@ -220,10 +223,10 @@ extension LocationUITests {
         let app = AppLaunch.app(onboarding: .pending)
         app.launch()
         let use = app.buttons["onboarding.useLocation"]
-        XCTAssertTrue(use.waitForExistence(timeout: 15))
+        XCTAssertTrue(use.waitForExistence(timeout: 15), "no location button on the first screen")
         use.tap()
         let prompt = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons[answer]
-        XCTAssertTrue(prompt.waitForExistence(timeout: 15))
+        XCTAssertTrue(prompt.waitForExistence(timeout: 15), "no location prompt with \(answer)")
         prompt.tap()
         return app
     }

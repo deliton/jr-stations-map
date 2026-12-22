@@ -34,6 +34,11 @@ struct MapPinSize {
     let diameter: CGFloat
     let icon: CGFloat
 
+    static let tail = CGSize(width: 12, height: 8)
+    static let overlap: CGFloat = 1
+
+    var height: CGFloat { diameter + Self.tail.height - Self.overlap }
+
     static let large = MapPinSize(diameter: Size.pinLarge, icon: Size.icon)
     static let small = MapPinSize(diameter: Size.pin, icon: Size.iconSM)
 }
@@ -69,12 +74,35 @@ struct MapPlace: Identifiable {
 }
 
 struct MapPin: View {
+    static let shadowReach: CGFloat = 20
+
     let place: MapPlace
     let size: MapPinSize
     @Environment(\.locale) private var locale
 
     var body: some View {
-        VStack(spacing: -1) {
+        Canvas { context, area in
+            if let pin = context.resolveSymbol(id: place.id) {
+                context.draw(pin, in: CGRect(origin: .zero, size: area))
+            }
+        } symbols: {
+            MapPinDrawing(place: place, size: size)
+                .padding(Self.shadowReach)
+                .tag(place.id)
+        }
+        .frame(width: size.diameter + 2 * Self.shadowReach, height: size.height + 2 * Self.shadowReach)
+        .padding(-Self.shadowReach)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(place.name.resolved(for: locale))
+    }
+}
+
+struct MapPinDrawing: View {
+    let place: MapPlace
+    let size: MapPinSize
+
+    var body: some View {
+        VStack(spacing: -MapPinSize.overlap) {
             JRIcon(resource: place.icon, size: size.icon)
                 .foregroundStyle(Color(place.layer.onTint))
                 .frame(width: size.diameter, height: size.diameter)
@@ -82,11 +110,9 @@ struct MapPin: View {
                 .overlay(Circle().strokeBorder(Color(.onColored), lineWidth: 2.5))
             PinTail()
                 .fill(Color(.onColored))
-                .frame(width: 12, height: 8)
+                .frame(width: MapPinSize.tail.width, height: MapPinSize.tail.height)
         }
         .jrShadow(.pin)
-        .accessibilityElement(children: .ignore)
-        .accessibilityLabel(place.name.resolved(for: locale))
     }
 }
 
