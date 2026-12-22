@@ -13,7 +13,11 @@ final class MapSheetUITests: XCTestCase {
         let name = app.staticTexts["map.sheet.name"]
         XCTAssertTrue(name.waitForExistence(timeout: 30))
         XCTAssertEqual(name.label, "Kyōto Station")
+        let shot = app.screenshot()
         AppLaunch.attach(app, named: "Map with the Kyoto sheet", to: self)
+        let strip = HomeScreenUITests.row(in: shot.image, fromBottom: 6)
+        XCTAssertGreaterThan(strip.count, 100)
+        XCTAssertEqual(Set(strip).count, 1, "the map shows under the sheet")
 
         app.buttons["map.sheet.open"].tap()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))

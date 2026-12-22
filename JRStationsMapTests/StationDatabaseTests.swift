@@ -24,18 +24,16 @@ struct StationDatabaseTests {
     @Test func bundledDatabaseListsTheStationsAroundKyoto() throws {
         let database = try StationDatabase.bundled()
         let area = StationArea(region: StationMapDefaults.start)
-        let page = try database.stations(in: area, limit: StationMapDefaults.limit, language: .japanese)
-        #expect(page.total == page.stations.count)
-        #expect(page.stations.contains { $0.title == "京都駅" })
-        let first = try #require(page.stations.first)
-        #expect(abs(first.coordinate.latitude - StationMapDefaults.start.center.latitude) < 0.07)
+        let stations = try database.stations(language: .japanese)
+        let around = stations.filter { area.contains($0.place) }
+        #expect(stations.count > 4000)
+        #expect(around.count > 10)
+        #expect(around.first?.title == "京都駅")
     }
 
     @Test func englishTitlesAreTheTranslation() throws {
-        let database = try StationDatabase.bundled()
-        let area = StationArea(region: StationMapDefaults.start)
-        let page = try database.stations(in: area, limit: StationMapDefaults.limit, language: .english)
-        #expect(page.stations.contains { $0.title == "Kyōto Station" })
+        let stations = try StationDatabase.bundled().stations(language: .english)
+        #expect(stations.contains { $0.title == "Kyōto Station" })
     }
 
     @Test func japaneseOnlyForJapanesePhones() {
@@ -47,11 +45,28 @@ struct StationDatabaseTests {
         #expect(StationLanguage.preferred([]) == .english)
     }
 
-    @Test func aCrowdedAreaReturnsOnlyTheCount() throws {
-        let database = try StationDatabase.bundled()
-        let page = try database.stations(in: StationArea(region: Self.japan), limit: StationMapDefaults.limit)
-        #expect(page.total > StationMapDefaults.limit)
-        #expect(page.stations.isEmpty)
+    @Test func theBusiestInterchangeComesFirstAndIsNeverHidden() throws {
+        let stations = try StationDatabase.bundled().stations(language: .japanese)
+        let first = try #require(stations.first)
+        #expect(first.title == "東京駅")
+        #expect(first.clearance == .infinity)
+        #expect(stations.dropFirst().allSatisfy { $0.clearance < .infinity })
+    }
+
+    @Test(arguments: [
+        ("Q800953", ["FFD700"]),
+        ("Q375154", ["9ACD32"]),
+        ("Q801447", ["2E8B57", "E21F26", "FE642E", "FFD700"]),
+        ("Q801046", ["0000CD", "0072BC", "878DDC", "B67C2B"]),
+    ])
+    func aStationCarriesTheColoursOfItsLines(id: String, colors: [String]) throws {
+        let station = try #require(try StationDatabase.bundled().stations().first { $0.id == id })
+        #expect(station.lineColors == colors)
+        #expect(station.pinColor == (colors.count == 1 ? LineColor.color(colors[0]) : StationDot.interchange))
+    }
+
+    @Test func aStationWithoutAColourUsesTheFallback() {
+        #expect(StationRecord(id: "a", title: "A", latitude: 35, longitude: 135).pinColor == LineColor.fallback)
     }
 
     @Test func areaSpansTheRegion() {
@@ -77,7 +92,7 @@ struct StationDatabaseTests {
     @Test func databaseWithoutTablesFailsToQuery() throws {
         let database = try StationDatabase(url: Self.emptyFile())
         #expect(throws: StationDatabaseError.query("no such table: station")) {
-            try database.stations(in: StationArea(region: StationMapDefaults.start), limit: 1)
+            try database.stations()
         }
     }
 }

@@ -1,6 +1,6 @@
 import MapKit
 
-enum LineDetail {
+enum LineDetail: String {
     case overview
     case close
 

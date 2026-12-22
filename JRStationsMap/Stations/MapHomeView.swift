@@ -23,6 +23,7 @@ struct MapHomeView: View {
         StationMapView(
             model: map,
             selectedID: picker.pinnedID,
+            keptIDs: keptIDs,
             showsStations: showsStations,
             onSelect: picker.select,
             onSettle: picker.settle
@@ -32,6 +33,10 @@ struct MapHomeView: View {
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
         .onAppear { picker.attach(store) }
+    }
+
+    private var keptIDs: Set<String> {
+        Set([picker.pinnedID, picker.selection?.detail.id].compactMap(\.self))
     }
 
     private var controls: some View {
