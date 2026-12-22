@@ -1,7 +1,7 @@
 {
  "place_id": "Q11558746",
  "name_ja": "海会寺跡",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -53,5 +53,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "海会寺跡",
+    "en": "Kaieji Ruins"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "It is confirmed that the Kaieji Ruins was a temple with a Horyu-ji-style temple building layout."
+  }
+ ],
+ "retranslated": 2
 }

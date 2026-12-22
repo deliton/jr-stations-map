@@ -1,7 +1,7 @@
 {
  "place_id": "Q245731",
  "name_ja": "大和神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "崇神天皇7年11月、市磯長尾市を祭主として当社が創建された。",
-   "en": "In November of the 7th year of Emperor Sujin's reign, the shrine is founded with Ichishi no Nagaochi as its chief priest.",
+   "en": null,
    "quotes": [
     "崇神天皇7年2月、倭迹迹日百襲姫命が夢で「市磯長尾市をもって、倭大国魂神を祭る主とせば、必ず天下太平ぎなむ」との神託を受け、また同年8月7日にも倭迹迹日百襲姫命・大水口宿禰・伊勢麻績君らが同じ夢を見た。",
     "そのため、同年11月に神武天皇の臣・椎根津彦の子孫で大倭直の祖である市磯長尾市（いちしのながおち）を祭主として、新たに神地が定められ当社が創建された。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "平安時代初期までに諸国に神封327戸の社領を得て隆盛したが、天正11年（1583年）の火災で神領の書類をすべて焼失した。",
-   "en": "By the early Heian period, the shrine has grown prosperous, holding shrine estates of 327 households across the provinces, but a fire in 1583 destroys all documents concerning its Jinryō.",
+   "en": "By the early Heian period, the shrine gains a shrine estate of 327 households across the provinces and prospers, but a fire in 1583 burns all of its documents on the shrine lands.",
    "quotes": [
     "平安時代初期までには諸国に神封327戸という天照大神を祀る伊勢神宮に次ぐ広大な社領を得、朝廷の崇敬を受けて隆盛した。",
     "しかし、平安京への遷都や藤原氏の隆盛、永久6年（1118年）の火災などにより衰微していき、天正11年（1583年）の火災によって神領の書類をすべて焼失した。"
@@ -56,5 +56,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "市磯長尾市",
+    "en": "Ichishi no Naganochi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In November of the seventh year of Emperor Sujin's reign, the shrine is founded with Ichishi no Naganochi as chief priest."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q65248889",
  "name_ja": "倉敷市立自然史博物館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -48,7 +48,7 @@
   },
   {
    "ja": "現建物は建物の老朽化に伴い、倉敷市福田町古新田のライフパーク倉敷敷地内への新築移転の方針が示されている。移転に係る基本計画を2023年度に策定する予定である。",
-   "en": "Because the current building is aging, a policy is shown to newly build it at a new site within a park facility in Fukudamachi, Kurashiki. A basic plan for the relocation is scheduled to be formulated in fiscal 2023.",
+   "en": null,
    "quotes": [
     "現建物は1983年に改造のうえ開館してから40年を経過しており、建物の老朽化に伴って、倉敷市福田町古新田にあるライフパーク倉敷敷地内への新築移転の方針が示されている。",
     "移転に係る基本計画（「ライフパーク倉敷リニューアル及び新自然史博物館整備基本計画」）を2023年度に策定する予定である。"
@@ -56,5 +56,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "The current building is due to be newly built at a new site within Life Park Kurashiki in Fukuda-cho, Kurashiki City, as the building has aged. A basic plan for the relocation is scheduled to be drawn up in fiscal 2023."
+  }
+ ],
+ "retranslated": 2
 }

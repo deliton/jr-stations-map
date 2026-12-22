@@ -1,7 +1,7 @@
 {
  "place_id": "Q95745373",
  "name_ja": "八雲神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -40,7 +40,7 @@
   },
   {
    "ja": "明治時代の神仏分離政策により、八雲神社は須佐之男尊を祀る「八雲神社」に改称された。それまでの旧称は「牛頭天王社」である。",
-   "en": "Under the Meiji-era separation of Buddhism and Shinto policy, the shrine was renamed Yakumo Shrine, dedicated to Susanoo. Its former name was the shrine to Gozu Tennō.",
+   "en": null,
    "quotes": [
     "明治時代の神仏分離政策により、須佐之男尊を祀る「八雲神社」に改称された。",
     "旧称が牛頭天王を祀る「牛頭天王社」で、岩淵宿の鎮守で、旧別当寺が正光寺であることが判明している。"
@@ -68,5 +68,33 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "八雲",
+    "en": "Yakumo"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "八雲神社",
+    "en": "Yakumo Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The founding date of Yakumo Shrine is unknown. The Shinpen Musashi Fudoki Kō, compiled by the Edo shogunate's Shōheizaka Gakumonjo, records that its former name was Gozu Tennō Shrine, enshrining Gozu Tennō, that it was the guardian shrine of Iwabuchi-juku, and that its former bettō temple was Shōkō-ji."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Under the Meiji-era policy separating Shinto from Buddhism, Yakumo Shrine was renamed Yakumo Shrine, enshrining Susanoo-no-Mikoto. Its name until then was Gozu Tennō Shrine."
+  }
+ ],
+ "retranslated": 2
 }

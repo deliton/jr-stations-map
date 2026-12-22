@@ -1,7 +1,7 @@
 {
  "place_id": "Q3472342",
  "name_ja": "三光神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -57,7 +57,7 @@
   },
   {
    "ja": "かつてこの一帯には真田丸があったため、三光神社は真田信繁ゆかりの地とされている。三光神社は1945年（昭和20年）6月1日の第2回大阪大空襲により全焼するが、後に再建された。",
-   "en": "Because a fortification built by a samurai general stood in this area, Sankō Shrine is considered to have a connection with him. Sankō Shrine was burned down completely in the second Ōsaka air raid on June 1, 1945, but was later rebuilt.",
+   "en": null,
    "quotes": [
     "かつてこの一帯には真田丸があったため、真田信繁ゆかりの地とされている。",
     "1945年（昭和20年）6月1日の第2回大阪大空襲により全焼するが、後に再建された。"
@@ -65,5 +65,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "Because the Sanada Maru once stood in this area, Sankō Shrine is considered a place connected to Sanada Nobushige. Sankō Shrine was burned down in the Second Great Osaka Air Raid on June 1, 1945 (Shōwa 20), but was later rebuilt."
+  }
+ ],
+ "retranslated": 2
 }

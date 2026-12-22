@@ -1,7 +1,7 @@
 {
  "place_id": "Q11391001",
  "name_ja": "八幡朝見神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "建久7年（1196年）に大友能直が鎌倉の鶴岡八幡宮を勧請して創建されたものと伝えられ、以来大友氏の崇敬を受けた。",
-   "en": "It is traditionally said that in 1196 a warlord establishes the shrine by enshrining the Tsuruoka Yahata shrine in Kamakura, and from then on it receives the patronage of the Otomo clan.",
+   "en": null,
    "quotes": [
     "建久7年（1196年）、大友能直が豊前・豊後の守護となり豊後に入国したときに、鎌倉の鶴岡八幡宮を勧請して創建されたものと伝えられ、以来、大友氏の崇敬を受けた。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "当初は龍ヶ岡に社地があったが、鶴見岳の噴火により社地が崩壊したため、現在地に遷座したとされる。遷座は1348年（正平3年/貞和4年）のこととされるが、史料は不詳である。",
-   "en": "It is said that the shrine originally stands on a nearby hill, but an eruption of Mount Tsurumi destroys its grounds, so it moves to its present site. The move is said to take place in 1348, though the historical records are unclear.",
+   "en": "Originally the shrine had grounds on a hill, but when an eruption of a nearby volcano destroyed those grounds, it is said to have moved to its current site. The move is said to have taken place in 1348, but the historical records are unclear.",
    "quotes": [
     "当初は龍ヶ岡（現在の別府市上原町一の出）に社地があったが、鶴見岳の噴火により社地が崩壊したため、現在地に遷座した。",
     "遷座は正平3年/貞和4年（1348年）のこととされるが、史料不詳である。"
@@ -63,5 +63,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "It is said that in 1196 a member of the Ōtomo clan founded the shrine by inviting the deities of a shrine in Kamakura, and it has since received the patronage of the Ōtomo clan."
+  }
+ ],
+ "retranslated": 2
 }

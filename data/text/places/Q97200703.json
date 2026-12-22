@@ -1,7 +1,7 @@
 {
  "place_id": "Q97200703",
  "name_ja": "長善寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -61,5 +61,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "長善寺",
+    "en": "Chōzen-ji Temple"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Chōzen-ji Temple was initially called \"Jitsuzōbō\" and was located in Yanaka, Edo."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Chōzen-ji Temple was renamed \"Chōzen-ji\" in the time of its second abbot, Nichigyō, and moved to Yanaka Honmachi in the time of its fifth abbot, Nichisei."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11519847",
  "name_ja": "本住吉神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "「大津渟中倉之長峡」の地は現在の住吉大社であるとする説が有力であるが、当社では住吉大社も当社からの勧請であるとされている。本居宣長も本住吉神社の主張を支持している。",
-   "en": null,
+   "en": "The view that Ōtsu no Nunakura no Nagao is the present main Sumiyoshi shrine is the leading one, but this shrine holds that the main Sumiyoshi shrine was also enshrined from here. A well-known scholar of Japanese classics also supports the claim of Moto-Sumiyoshi Shrine.",
    "quotes": [
     "「大津渟中倉之長峡」の地は現在の住吉大社であるとする説が有力であるが、当社では住吉大社も当社からの勧請であるとしている。本居宣長も本住吉神社の主張を支持している。"
    ],
@@ -46,7 +46,7 @@
   },
   {
    "ja": "明治初年の『神社調査明細書』には「住吉神社」と記載される。1908年（明治38年）に神社側の申請により「本住吉神社」に復称である。",
-   "en": "In the early Meiji period, the 'Detailed Shrine Survey' records it as 'Sumiyoshi Shrine'. In 1908, at the shrine's request, it was restored to the name 'Moto-Sumiyoshi Shrine'.",
+   "en": null,
    "quotes": [
     "古くから「本住吉」と称してきたが、明治初年の『神社調査明細書』には「住吉神社」と記載された。神社側からの申請により、1908年（明治38年）に「本住吉神社」に復称した。"
    ],
@@ -61,5 +61,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to shrine tradition, when Empress Jingū's boat could not move on her return from the campaign against the Three Han, the three Sumiyoshi deities were enshrined at the place recorded as Ōtsu no Nunakura no Nagao, and this site is said to be that place, long called Moto-Sumiyoshi."
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "The early Meiji Detailed Shrine Survey lists it as Sumiyoshi Shrine. In 1908 (Meiji 38), at the shrine's request, it reverted to the name Moto-Sumiyoshi Shrine."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11447437",
  "name_ja": "姫田城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "姫田城は、築城年が不明であり、姫田佐渡守藤家が勝瑞城の外城のために創建した城である。",
-   "en": "Himeda Castle's construction year is unknown. A local lord built it as an outer castle for Shōzui Castle.",
+   "en": null,
    "quotes": [
     "築城年は不明であり、姫田佐渡守藤家が勝瑞城の外城のために創建した。"
    ],
@@ -53,5 +53,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Himeda Castle was built by the Himeda Sado-no-kami Fujiie as an outer castle of Shōzui Castle, though the year of its construction is unknown."
+  }
+ ],
+ "retranslated": 2
 }

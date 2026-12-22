@@ -1,7 +1,7 @@
 {
  "place_id": "Q11664679",
  "name_ja": "須磨寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "須磨寺は平安時代の初めに漁師が和田岬の沖で引き上げた聖観音像を安置するために淳和天皇の勅命で建立された北峰寺に始まるとされる。",
-   "en": "Suma Temple is said to trace its origins to Hokuho-ji, a temple founded at the beginning of the Heian period by order of Emperor Junna to enshrine a sacred Kannon statue that fishermen pulled up off Wadamisaki.",
+   "en": null,
    "quotes": [
     "当寺に伝わる「須磨寺略歴縁起」によると、平安時代の初めに漁師が和田岬の沖で聖観音像を引き上げた。",
     "その聖観音像を安置するために淳和天皇の勅命によって恵偈山北峰寺が建立された。"
@@ -57,12 +57,24 @@
   },
   {
    "ja": "明治24年（1891年）に若木の桜にちなんで寺内が桜の名所となり、須磨寺を中心とした大遊園地ができる。",
-   "en": "In 1891, the temple grounds become a famous cherry-blossom spot named after a young cherry tree, and a large amusement park centered on Suma Temple is built.",
+   "en": "In 1891, the temple grounds became famous for cherry blossoms, named after the young cherry tree, and a large amusement park centered on Suma Temple was created.",
    "quotes": [
     "1891年（明治24年）に若木の桜にちなんで寺内桜の名所となり、当寺を中心とした大遊園地ができる。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Suma Temple is said to have begun as Hokuhō Temple, founded by imperial decree of Emperor Junna to enshrine a holy Kannon statue that fishermen had hauled up off Wada Cape in the early Heian period."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 886, by imperial decree of Emperor Kōkō, the priest Monkyō founded Fukushō Temple on its present site."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11523763",
  "name_ja": "杭全神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -32,7 +32,7 @@
  "history": [
   {
    "ja": "杭全神社は貞観4年（862年）に坂上当道が牛頭天王を勧請し、祇園社を創建したのが始まりと伝えられている。",
-   "en": "Kumata Shrine is said to have begun when a man of the Sakakami family enshrined Tennō and founded the Gion Shrine in 862.",
+   "en": null,
    "quotes": [
     "貞観4年（862年）、征夷大将軍坂上田村麻呂の孫にあたる坂上当道が牛頭天王（素盞嗚尊）を勧請し、現在の第一本殿である祇園社を創建したのが当社の始まりと伝えられている。"
    ],
@@ -56,12 +56,19 @@
   },
   {
    "ja": "明治3年（1870年）に社名が平野熊野三所権現から杭全神社に改められる。",
-   "en": "In 1870, the shrine's name changes from Hirano Kumano Sanshogongen to Kumata Shrine.",
+   "en": "In 1870, the shrine's name is changed from Hirano Kumano Sanshō Gongen to Kumata Shrine.",
    "quotes": [
     "明治3年（1870年）、熊野権現社の総社とされていた体制を改め、本来の祇園社を本社、熊野三所権現を雑社熊野神社、證誠殿を摂社、田村堂を別社として、社名を平野熊野三所権現から杭全神社と改めた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to tradition, Kumata Shrine began in 862, when a man invited the deity Gozu Tennō and founded a Gion-type shrine."
+  }
+ ],
+ "retranslated": 2
 }

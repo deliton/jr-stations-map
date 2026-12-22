@@ -1,7 +1,7 @@
 {
  "place_id": "Q110817940",
  "name_ja": "長谷寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "康永元年（1342年）に源誠が再興したと伝わるが、後に荒廃した。寛永年間（1624年～1644年）に龍澤山禅昌寺7世の香道三興が中興した。",
-   "en": "According to tradition, it was revived in 1342 by a man, but it later fell into ruin. Between 1624 and 1644, the seventh abbot of Zenshōji revived it again.",
+   "en": null,
    "quotes": [
     "康永元年（1342年）に源誠が再興したと伝わるが、後に荒廃し、寛永年間（1624年～1644年）に龍澤山禅昌寺7世の香道三興が中興した。"
    ],
@@ -54,5 +54,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to legend, the temple was founded by Gyōki Bosatsu during the Tenpyō era (729–749)."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to tradition, it was revived by a man named in the records as Genseī in 1342, but it later fell into ruin. During 1624–1644, a man who was the seventh abbot of a temple restored it."
+  }
+ ],
+ "retranslated": 2
 }

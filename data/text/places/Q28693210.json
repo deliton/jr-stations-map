@@ -1,7 +1,7 @@
 {
  "place_id": "Q28693210",
  "name_ja": "中山町立歴史民俗資料館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,12 +30,19 @@
  "history": [
   {
    "ja": "中山町立歴史民俗資料館は1980年に開館する。",
-   "en": "Nakayama-machi Historical Folklore Material Hall opens in 1980.",
+   "en": null,
    "quotes": [
     "1979年度に着工し、翌年の1980年に開館した。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "The Nakayama-machi Historical Folklore Material Hall opens in 1980."
+  }
+ ],
+ "retranslated": 2
 }

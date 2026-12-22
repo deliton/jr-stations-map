@@ -1,7 +1,7 @@
 {
  "place_id": "Q54153268",
  "name_ja": "熊野神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "社伝では、今から1500年ほど前に若一王子を祭ったのが始まりであるとされる。のちに雄略天皇が紀伊国熊野権現の分霊を勧請奉祀したのが初めだとされる。",
-   "en": "According to shrine tradition, the shrine began about 1500 years ago when Nyakuichi Ōji was enshrined. Later, an ancient emperor is said to have enshrined a divided spirit of the Kumano deity of Kii Province, which is considered the origin.",
+   "en": null,
    "quotes": [
     "社伝には、今から1500年ほど前に若一王子を祭ったのが始まりで、のちに雄略天皇が紀伊国熊野権現の分霊を勧請奉祀したのが初めだとある。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "熊野神社は、元々は若一王子社あるいは若一権現と呼ばれていた。1870年(明治3年)に熊野神社に改称された。",
-   "en": "Kumano Shrine was originally called the Nyakuichi Ōji Shrine or by another deity title. In 1870, it was renamed Kumano Shrine.",
+   "en": "Kumano Shrine was originally known as Nyakuichi Ōji Shrine or by another deity title. In 1870 it changes its name to Kumano Shrine.",
    "quotes": [
     "元々は、若一王子社、あるいは若一権現と呼ばれていた。",
     "1870年(明治3年)に熊野神社に改称された。"
@@ -54,5 +54,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Shrine records say that it began about 1500 years ago when Nyakuichi Ōji was enshrined here. Later, it is said that the practice started when Emperor Yūryaku enshrined a branch spirit of the Kumano deity of Kii Province."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11401505",
  "name_ja": "北岡神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "社伝では934年（承平4年）に藤原保昌が京都の祇園社の分霊を湯ノ原に勧請したのが創祀であるという。ただし、史実とすることはできない。",
-   "en": "According to shrine tradition, in 934 a court noble enshrined a branch spirit of the Gion Shrine of Kyōto at a local site called Yunohara, which marks the shrine's founding. However, this cannot be established as historical fact.",
+   "en": null,
    "quotes": [
     "社伝によれば、934年（承平4年）、藤原保昌が肥後守として下向したおり、京都の祇園社（八坂神社）の分霊を、国府（現熊本市西区二本木周辺）の湯ノ原(現二本木5丁目)に鎮護のため勧請したのが創祀であるという。",
     "ただし、藤原保昌は958年（天徳2年）の生まれで肥後守の任期もかなり後のことなので、そのまま史実とすることはできない。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "祇園宮と称された社は937年（承平7年）に車屋敷へ遷座され、979年（天元2年）に朝日山へ遷宮した。",
-   "en": "The shrine, called Gion Gū, is moved in 937 to a nearby site, and in 979 it is relocated to Mount Asahi.",
+   "en": "A shrine called Gion Gū is moved to Kurayashiki in 937 and to Asahi Mountain in 979.",
    "quotes": [
     "はじめ祇園宮と称した。",
     "937年（承平7年）には車屋敷（現二本木2丁目）に遷座され、さらに979年（天元2年）に朝日山へ遷宮した。"
@@ -63,5 +63,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to shrine tradition, in 934 (Jōhei 4) a court noble enshrined a branch spirit of a shrine in Kyoto at Yunohara, which is taken as the founding of the shrine. However, this cannot be established as historical fact."
+  }
+ ],
+ "retranslated": 2
 }

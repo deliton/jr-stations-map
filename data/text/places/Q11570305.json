@@ -1,7 +1,7 @@
 {
  "place_id": "Q11570305",
  "name_ja": "牟禮神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "『古事記』に記された大中津日子命を元は祀っていたという説が牟礼神社にある。織田信長の社寺焼き払いを免れるため、祭神を牛頭天王と春日神と偽ったのがそのままとなったという。",
-   "en": "The shrine is said to have originally enshrined a deity recorded in the Kojiki. To keep it from being burned down by Oda Nobunaga's campaign against shrines and temples, its enshrined deities were falsely given as Ox-Head Tennō and a Kasuga deity, and this has remained so.",
+   "en": null,
    "quotes": [
     "『古事記』垂仁天皇の段に「御子大中津日子命者牟礼之別祖也」とあり、元は牟礼豪族の祖・大中津日子命（おおなかつひこのみこと）を祀っていたという説がある。",
     "しかしながら織田信長の社寺焼き払いを免れるため、祭神を信長の敬う牛頭天王と春日神であると偽ったのがそのままとなったという。"
@@ -56,7 +56,7 @@
   },
   {
    "ja": "昭和14年（1939年）、牟礼神社は安威川の改修で現在地に移転した。昭和15年（1940年）、慶長11年（1606年）に片桐且元が建築した生國魂神社の末社・北向八幡宮の建物を譲り受け、社殿とした。昭和54年（1979年）には本殿が修復された。",
-   "en": "In 1939, the shrine was moved to its present site because of the improvement works on a river. In 1940, it received the building of a sub-shrine of a shrine, the north-facing Yahata shrine, which had been built in 1606 by a samurai retainer, and used it as its main sanctuary. In 1979, the main hall was repaired.",
+   "en": "In 1939, Mure Shrine was moved to its current site due to river improvements on the Ai River. In 1940, it took over the building of Kitamuki Hachiman Shrine, a branch shrine of Ikukunitama Shrine built by Katagiri Katsumoto in 1606, and used it as its main sanctuary. In 1979, the main hall was restored.",
    "quotes": [
     "昭和14年（1939年）、安威川の改修で現在地に移転。",
     "昭和15年（1940年）、慶長11年（1606年）に片桐且元の建築した生國魂神社の末社・北向八幡宮の建物を譲り受け、社殿とした。",
@@ -65,5 +65,28 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "春日",
+    "en": "Kasuga"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "中津",
+    "en": "Nakatsu"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The shrine is said to have originally enshrined Ōnakatsuhiko no Mikoto, recorded in the Kojiki. To avoid the burning of shrines and temples by Oda Nobunaga, the enshrined deities were falsely given as Gozu Tennō and Kasuga-no-kami, and this stayed in place."
+  }
+ ],
+ "retranslated": 2
 }

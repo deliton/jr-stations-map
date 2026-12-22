@@ -1,7 +1,7 @@
 {
  "place_id": "Q11440688",
  "name_ja": "大阪市立自然史博物館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "前身は自然科学博物館である。1950年に大阪市立美術館二階廊下で展示が開設される。1957年に大阪市西区の元靱小学校の校舎を改造した建物へ移転し、1958年に開館する。",
-   "en": "It was previously a natural science museum. In 1950, an exhibition opens in the second-floor corridor of a municipal art museum in Ōsaka City. In 1957, it moves to a building converted from a former elementary school in Ōsaka City, and in 1958 it opens to the public.",
+   "en": null,
    "quotes": [
     "自然科学博物館を前身としており、1949年（昭和24年）に自然科学博物館開設準備委員会が設置され、1950年（昭和25年）に大阪市立美術館二階廊下に展示開設された。",
     "1957年（昭和32年）に大阪市西区の元靱小学校の校舎を改造した建物に移転し、1958年（昭和33年）に開館。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "1967年に長居公園内に新館の敷地が確定される。1973年に新館が竣工し、旧館は閉館する。1974年に自然史博物館として開館式が挙行される。",
-   "en": "In 1967, the site for a new building within Nagai Park is confirmed. In 1973, the new building is completed and the old building closes. In 1974, an opening ceremony for the museum as a natural history museum is held.",
+   "en": "In 1967, the site for a new building within a park is confirmed. In 1973, the new building is completed and the old building closes. In 1974, an opening ceremony is held for the museum as a natural history museum.",
    "quotes": [
     "1967年（昭和42年）には長居公園内に新館の敷地を確定した。",
     "1973年（昭和48年）に新館が竣工するとともに旧館は閉館し、1974年（昭和49年）に自然史博物館として開館式が挙行された。"
@@ -56,5 +56,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Its predecessor is a natural science museum. In 1950, an exhibition is opened on the second-floor corridor of the Osaka city art museum. In 1957, it moves to a building converted from the former school building of a former elementary school in Osaka City, and in 1958 the museum opens."
+  }
+ ],
+ "retranslated": 2
 }

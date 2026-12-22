@@ -1,7 +1,7 @@
 {
  "place_id": "Q11458557",
  "name_ja": "射水神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "射水神社の創建は奈良時代以前とされる。社伝では養老元年（717年）に行基が二上山麓に別当寺を建立し、二上神を二上権現と称して祀ったとされる。",
-   "en": null,
+   "en": "The founding of Imizu Shrine is thought to date from before the Nara period. According to shrine tradition, in 717 a Buddhist monk built a temple at the foot of Futagami yama to oversee the shrine, and enshrined Futagami no kami under a Buddhist-style title.",
    "quotes": [
     "創建は奈良時代以前のこととされる。",
     "社伝によれば、当神社は二上山を神奈備とし、太古よりその麓に鎮座していたが、養老元年（717年）に行基が勅を受けて二上山麓に別当寺を建立し、二上神を二上権現と称して祀ったのだと言う。"
@@ -68,5 +68,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Imizu Shrine appears in the Six National Histories under the name Futagami no kami and received promotions in court rank. Its shrine buildings were destroyed by fire from warfare in the 930s, and according to tradition they were rebuilt in 1475 with a house levy collected in Etchū Province."
+  }
+ ],
+ "retranslated": 2
 }

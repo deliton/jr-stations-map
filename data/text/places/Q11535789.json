@@ -1,7 +1,7 @@
 {
  "place_id": "Q11535789",
  "name_ja": "栗ケ沢城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "「本土寺過去帳」には、永享9年（1437年）に栗ケ沢で高城四郎右衛門清高という人物が没したことが記されている。",
-   "en": "The temple necrology register records that a man of the Takajō family died at Kurigasawa in 1437.",
+   "en": null,
    "quotes": [
     "ただし、「本土寺過去帳」には、永享9年（1437年）に「クリカサワ」において高城四郎右衛門清高という人物が没した事が記されており、15世紀前期には原氏の代官としての高城氏の居館が栗ケ沢にあったとも考えられる。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "栗ケ沢城は、寛正元年（1460年）に高城胤忠の築城とされている。ただし、永正3年（1506年）に高城胤吉が栗ケ沢に陣を構えたのを由来とする説もある。",
-   "en": "Kurigasawa Castle is said to have been built by a Takajō lord in 1460. However, some theories trace its origin to 1506, when Takajō Tanetsugu camped at Kurigasawa.",
+   "en": "Kurigasawa Castle is said to have been built in 1460 by a lord of the local clan. However, some accounts say it takes its origin from a 1506 event, when another lord of the same clan set up camp at Kurigasawa.",
    "quotes": [
     "寛正元年（1460年）高城胤忠の築城とされている（「高城家由来書」）が、永正3年（1506年）に高城胤吉が栗ケ沢に陣を構えたのを由来とする説もある（「万満寺記」）。"
    ],
@@ -46,12 +46,19 @@
   },
   {
    "ja": "高城氏の拠点は後に根木内城・小金城に移るが、高城胤則の代には重臣田島時定が栗ケ沢の城代を務めていた。",
-   "en": "The Takajō family later moved its base to two other castles, but in the time of Takajō Tanenori, its senior retainer Tajima Tokisada served as castellan of Kurigasawa Castle.",
+   "en": "The clan's base later moved to two other castles, but during the time of a later clan head, a senior retainer served as castellan of Kurigasawa.",
    "quotes": [
     "高城氏の拠点は後に根木内城・小金城に移るが、高城胤則の代には重臣田島時定が栗ヶ沢の城代を務めていた（「東葛飾郡誌」）という。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The temple necrology records that a man named Takagi Shirōemon Kiyotaka, whose name is not in the name table, died at Kurigasawa in 1437."
+  }
+ ],
+ "retranslated": 2
 }

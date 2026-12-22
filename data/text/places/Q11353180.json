@@ -1,7 +1,7 @@
 {
  "place_id": "Q11353180",
  "name_ja": "一蓮寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -58,12 +58,24 @@
   },
   {
    "ja": "甲府城が一条小山に築城され、一蓮寺は現在の甲府市太田町に移転する。",
-   "en": "Kōfu Castle is built on that hill, and Ichiren-ji Temple moves to Kofu.",
+   "en": null,
    "quotes": [
     "近世には武田氏の滅亡後、甲斐を統治した徳川氏や豊臣系大名により一条小山に甲府城が築城され、一蓮寺は現在の甲府市太田町に移転する。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1524 (Daiei 4), Ichiren-ji Temple was relocated to the foot of Ichijō Oyama."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kofu Castle was built on Ichijō Oyama, and Ichiren-ji Temple moves to present-day Ota-cho, Kofu."
+  }
+ ],
+ "retranslated": 2
 }

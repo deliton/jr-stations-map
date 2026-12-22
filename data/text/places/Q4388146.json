@@ -1,7 +1,7 @@
 {
  "place_id": "Q4388146",
  "name_ja": "清澄庭園",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -37,7 +37,7 @@
  "history": [
   {
    "ja": "清澄庭園の一帯は、江戸時代以前には隅田川の三角州に広がる低湿地帯である。寛永年代以降は猟師町から商業中心の町屋に変わり、仙台掘が深川木場への流通水路として発展する。",
-   "en": "The area of Kiyosumi Garden is a low-lying marshland spreading over the delta of the Sumida River before the Edo period. From the Kan'ei years onward, it changes from a fishermen's town into a merchant-centered townhouse district, and the Sendai canal, a waterway, develops as a transport route to the Fukagawa timber yards.",
+   "en": "The area of Kiyosumi Garden was, before the Edo period, a low-lying marshland spreading over the delta of the Sumida River. From the Kan'ei era onward it changed from a hunters' town into a merchant town centered on commerce, and the Sendai-bori developed as a distribution waterway to the Fukagawa lumber yards.",
    "quotes": [
     "清澄庭園のある清澄は旧深川区に当たる深川地域内にあり、深川は江戸府内の中では発展が遅く、江戸時代以前のこの一帯は隅田川の三角州に蘆荻の茂る低湿地帯で、海上には幾つかの浮洲が形成されていた。",
     "寛永年代（1624〜1644年）から元禄年代（1688〜1704年）頃、江戸の繁栄に伴い猟師町から商業中心の町屋に変貌し、清住町には仙台蔵が出来、仙台掘が深川木場への重要な流通水路として発展した。"
@@ -73,5 +73,28 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "深川",
+    "en": "Fukagawa"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊勢崎",
+    "en": "Isesaki"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "In 1878, Iwasaki Yataro, founder of the Mitsubishi zaibatsu, bought about 30,000 tsubo of land in Fukagawa Kiyosumi-cho and Isesaki-cho. Yanosuke drew up a construction plan and advanced the repair work, and completed the garden in 1891."
+  }
+ ],
+ "retranslated": 2
 }

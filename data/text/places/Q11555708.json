@@ -1,7 +1,7 @@
 {
  "place_id": "Q11555708",
  "name_ja": "泰岳寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "文明18年（1486年）に上条城主の林重緒が仁済宗恕を招いて開山する。",
-   "en": "The lord of Kamijō Castle invites a monk to found the temple in 1486.",
+   "en": null,
    "quotes": [
     "文明18年（1486年）にこの地域の豪族で、上条城主であった林重緒（林家11代目）が現在の岐阜県美濃加茂市出身の仁済宗恕を招いて開山した。"
    ],
@@ -39,7 +39,7 @@
   },
   {
    "ja": "15代目住職の雍山宗粛のときに名古屋城の赤門を寺の山門として貰い受ける。",
-   "en": "At the time of the 15th abbot, the temple receives the Red Gate of Nagoya Castle as its main gate.",
+   "en": null,
    "quotes": [
     "15代目の住職である雍山宗粛のときに名古屋城の赤門を寺の山門として貰い受けた。"
    ],
@@ -54,5 +54,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1486, Hayashi Shigeo, lord of Kamijo Castle, invites Jinsai Sōshuku to found the temple."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the time of the 15th abbot, Yōzan Sōshuku, the temple receives the red gate of Nagoya Castle to serve as its main gate."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11440200",
  "name_ja": "大阪市下水道科学館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "大阪市は1894年に太閤下水の改良に始まる近代下水道事業に着手する。",
-   "en": "Ōsaka City begins its modern sewerage project in 1894, starting with the improvement of an old drainage system.",
+   "en": null,
    "quotes": [
     "1894年（明治27年）に大阪市が太閤下水の改良に始まる近代下水道事業に着手してから100周年になる記念事業のひとつとして、1995年4月29日に開設された。"
    ],
@@ -53,5 +53,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Osaka City begins its modern sewerage project in 1894, starting with the improvement of a historic sewer."
+  }
+ ],
+ "retranslated": 2
 }

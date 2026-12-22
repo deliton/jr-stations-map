@@ -1,7 +1,7 @@
 {
  "place_id": "Q11641228",
  "name_ja": "道の駅大歩危",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -48,7 +48,7 @@
   },
   {
    "ja": "2015年（平成27年）1月30日に、道の駅大歩危が重点「道の駅」候補に選定される。道の駅大歩危は、国道32号沿いにある道の駅である。",
-   "en": "On January 30, 2015, Roadside station Oboke is selected as a priority Roadside station candidate. Roadside station Oboke is a roadside station along Kokudō 32.",
+   "en": null,
    "quotes": [
     "2015年（平成27年）1月30日 - 重点「道の駅」候補 に選定",
     "道の駅大歩危（みちのえき おおぼけ）は、徳島県三好市山城町上名にある国道32号の道の駅である。"
@@ -56,5 +56,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "駅大歩危",
+    "en": "Oboke Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In 2015 (Heisei 27), on January 30, Roadside station Oboke is selected as a candidate for a priority roadside station. Roadside station Oboke is a roadside station along National Route 32."
+  }
+ ],
+ "retranslated": 2
 }

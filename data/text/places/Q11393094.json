@@ -1,7 +1,7 @@
 {
  "place_id": "Q11393094",
  "name_ja": "兵庫県立美術館 原田の森ギャラリー",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -41,7 +41,7 @@
   },
   {
    "ja": "1982年9月に西館が開館し、1988年8月には東館が開館する。",
-   "en": "The West Building opens in September 1982, and the Higashidate building opens in August 1988.",
+   "en": "The West Wing opens in September 1982, and the East Wing opens in August 1988.",
    "quotes": [
     "1982年（昭和57年）9月 - 西館の開館",
     "1988年（昭和63年）8月 - 東館の開館"
@@ -50,7 +50,7 @@
   },
   {
    "ja": "1995年の阪神・淡路大震災では本館1階のガラスが大破し、外壁や柱などにも損傷を受ける。2001年9月25日に新美術館への移転準備のため休館し、2002年10月1日に兵庫県立美術館王子分館原田の森ギャラリーとしてリニューアルオープンする。",
-   "en": "In the 1995 Great Hanshin-Awaji Earthquake, the glass on the first floor of the main building is badly broken, and the exterior walls and pillars are also damaged. On September 25, 2001 the museum closes to prepare for its move to a new museum, and on October 1, 2002 it reopens as the Ōji Branch Haruda no Mori Gallery of the Hyōgo Prefectural Museum of Art.",
+   "en": null,
    "quotes": [
     "1995年（平成7年） - 阪神・淡路大震災で本館1階のガラスが大破、外壁、柱などに損傷を受ける。復旧工事後に再開。",
     "2001年（平成13年）9月25日 - 新美術館への移転準備のため休館",
@@ -69,5 +69,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "ひょうごけんりつびじゅつかんはらだのもりぎゃらりー",
+    "en": "Hyōgo Kenritsu Bijutsukan Harada no Mori Gallery"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the 1995 Great Hanshin-Awaji Earthquake, the glass on the first floor of the main building is badly broken, and the exterior walls and pillars are also damaged. On September 25, 2001, it closes to prepare for the move to a new art museum, and on October 1, 2002, it reopens as a branch gallery, the Hyōgo Kenritsu Bijutsukan Harada no Mori Gallery, in Hyōgo Prefecture."
+  }
+ ],
+ "retranslated": 2
 }

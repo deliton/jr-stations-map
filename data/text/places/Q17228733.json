@@ -1,7 +1,7 @@
 {
  "place_id": "Q17228733",
  "name_ja": "科野大宮社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "社伝によれば、第10代崇神天皇7年（BC90年）に神八井耳命の孫・建五百建命による創建という。当社は古来「総社大宮」「科野国魂神」と称したといわれる。",
-   "en": "According to shrine tradition, it was founded in the seventh year of the reign of the 10th emperor (90 BC) by Takeiho Take no Mikoto, a grandson of a legendary prince. The shrine has been known since ancient times as Sōja Ōmiya and as a guardian deity of the former province.",
+   "en": null,
    "quotes": [
     "社伝によれば、第10代崇神天皇7年（BC90年）に神八井耳命の孫・建五百建命（たけいほたけのみこと）による創建という。",
     "当社は古来「総社大宮」「科野国魂神」と称したといわれ、中世には常田荘の中心に位置し、「大宮諏訪大明神」と称したと伝える。"
@@ -65,5 +65,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "建五百建命",
+    "en": "Takeiho take no mikoto"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to shrine tradition, it was founded in the seventh year of the reign of the tenth emperor (BC 90) by the grandson of a prince, Takeiho take no mikoto. In ancient times the shrine was known as Sōja Ōmiya and as the deity of the ancient province of Shinano."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q107025699",
  "name_ja": "金勝寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -50,7 +50,7 @@
   },
   {
    "ja": "太平洋戦争時の1943年（昭和18年）には、名古屋市立呼続国民学校から医王寺や金勝寺に学童疎開が行われた。",
-   "en": "In 1943, during the Pacific War, schoolchildren from a public national school in Nagoya City are evacuated to another temple and to Konsho-ji Temple.",
+   "en": null,
    "quotes": [
     "太平洋戦争時の1943年（昭和18年）には、名古屋市立呼続国民学校から医王寺や金勝寺に学童疎開が行われた。"
    ],
@@ -66,5 +66,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Konsho-ji Temple is said to have begun in 1484, when the monk Keisō converted to the teachings of a Buddhist leader and opened it as a Buddhist training hall."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "During the Pacific War, in 1943, schoolchildren from a public elementary school in Nagoya City are evacuated to another temple and to Konsho-ji Temple."
+  }
+ ],
+ "retranslated": 2
 }

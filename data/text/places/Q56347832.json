@@ -1,7 +1,7 @@
 {
  "place_id": "Q56347832",
  "name_ja": "永照寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "1533年に照光が光照寺として伊勢国桑名郡長島郷の杉江村に開創したと伝わる。",
-   "en": "In 1533, a priest is said to have founded a temple under an earlier name in a village in Nagashima, in the former Ise Province.",
+   "en": null,
    "quotes": [
     "天文2年(1533年)、伊勢国桑名郡長島郷の杉江村に照光が光照寺として開創した。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "長島一向一揆の兵火に罹ったことを契機に、門徒と共に現在地へ移転し、寺号を永照寺に改めたである。",
-   "en": null,
+   "en": "Fires of war from a religious uprising in the area prompted the temple to move with its followers to its present site, where it changed its temple name to Eisho-ji Temple.",
    "quotes": [
     "長島一向一揆により兵火に罹ったのを契機として門徒と共に現在地に移転し、寺号を永照寺に改めた。"
    ],
@@ -61,5 +61,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "According to tradition, in 1533 a priest founded a temple under a different name in Sugie Village, in the former Ise Province."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11492472",
  "name_ja": "悟真寺 (豊橋市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -33,7 +33,7 @@
  "history": [
   {
    "ja": "悟真寺は、南北朝時代の1366年に善忠寂翁が開山した寺院である。永正2年（1505年）に牧野古白が今橋城を築城する際、関屋の現在地へ移転した。",
-   "en": "Goshinji is a temple founded by a priest in 1366, during the Northern and Southern Courts period. In 1505, when a local lord built a castle, the temple moved to its current site in Sekiya.",
+   "en": null,
    "quotes": [
     "開山は南北朝時代の正平21年 / 貞治5年（1366年）であり、法然の浄土宗藤田派4代唱名の高弟の善忠寂翁である。",
     "永正2年（1505年）に牧野古白が今橋城を築城する際、関屋（せきや）の現在地へ移転した。"
@@ -42,7 +42,7 @@
   },
   {
    "ja": "悟真寺は、慶長7年（1602年）に徳川家康から朱印80石を受けた。元和元年（1615年）には京都の知恩院の直末となり、宗派の名僧を住持とした。",
-   "en": "Goshinji received 80 koku of land under a vermilion seal from a powerful warlord in 1602. In 1615 it became a direct branch temple of a major temple in Kyōto, and a famous monk of the sect became its abbot.",
+   "en": null,
    "quotes": [
     "慶長7年（1602年）、徳川家康より朱印80石を受けた。",
     "元和元年（1615年）には京都の知恩院の直末となり、宗派の名僧を住持とした。"
@@ -68,5 +68,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "悟真寺",
+    "en": "Goshin Temple"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Goshin Temple is a temple that a priest founded in 1366, during the Northern and Southern Courts period. In 1505, when a local lord builds a castle, the temple moves to its present site in Sekiya."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1602, Goshin Temple receives an 80-koku red-seal land grant from a leading daimyo. In 1615, it becomes a direct branch temple of a major temple in Kyoto and takes a famous priest of its sect as its abbot."
+  }
+ ],
+ "retranslated": 2
 }

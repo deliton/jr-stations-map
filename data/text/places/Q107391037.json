@@ -1,7 +1,7 @@
 {
  "place_id": "Q107391037",
  "name_ja": "高乗寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "永正年間に上野国の最興寺の通庵浩達によって再興され、その際に曹洞宗に転宗する。",
-   "en": "It was revived under the Eiki era by a priest from a temple in Ueno Province, and at that time it converted to the Soto Zen school.",
+   "en": null,
    "quotes": [
     "永正年間（1504年 - 1521年）、上野国（現・群馬県）の最興寺の通庵浩達によって再興された。",
     "その際に曹洞宗に転宗した。"
@@ -63,5 +63,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During 1504–1521, it was revived by a monk from a temple in a former province, and at that time it converted to the Sōtō Zen sect."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q843638",
  "name_ja": "MOA美術館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "創立者の岡田茂吉は、戦後に東洋美術の優品を収集し、1952年に神奈川県箱根町強羅に箱根美術館を開館する。",
-   "en": "The founder, Okada Mokichi, collects fine pieces of Eastern art after the war, and in 1952 opens a museum in a town in Kanagawa Prefecture.",
+   "en": null,
    "quotes": [
     "創立者岡田茂吉は、「優れた美術品には、人々の魂を浄化し、心に安らぎを与え、幸福に誘（いざな）う力がある」と考えていた。",
     "戦後、東洋美術の優品の蒐集につとめ、海外への流出を防ぎ、1952年（昭和27年）6月15日に神奈川県箱根町強羅に箱根美術館を開館、9月15日に財団法人東明美術保存会（現在は公益財団法人岡田茂吉美術文化財団）を設立した。"
@@ -63,5 +63,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The founder, Okada Mokichi, collects fine Eastern art after the war and in 1952 opens an art museum in a town in Kanagawa Prefecture."
+  }
+ ],
+ "retranslated": 2
 }

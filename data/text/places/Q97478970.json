@@ -1,7 +1,7 @@
 {
  "place_id": "Q97478970",
  "name_ja": "東福寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "東福寺は元々、現在の文京区大塚に位置していたが、1691年（元禄4年）に現在地に移転した。",
-   "en": "Tōfuku-ji Temple (Toshima) was originally located in Ōtsuka, Tokyo, but it moved to its present site in 1691.",
+   "en": null,
    "quotes": [
     "元々は現在の文京区大塚に位置していたが、1691年（元禄4年）に現在地に移転した。"
    ],
@@ -47,7 +47,7 @@
   },
   {
    "ja": "東福寺は明治初期に、大塚天祖神社の別当寺だった福蔵寺を合併した。",
-   "en": "In the early Meiji period, Tōfuku-ji Temple (Toshima) merged with a temple that served as the administrative temple of a shrine in Ōtsuka.",
+   "en": "Early in the Meiji period, Tofuku-ji Temple merged with Fukuzo-ji Temple, which served as the temple attached to Otsuka Tenso Shrine.",
    "quotes": [
     "明治初期に、大塚天祖神社の別当寺だった「福蔵寺」を合併した。"
    ],
@@ -55,7 +55,7 @@
   },
   {
    "ja": "山門脇の十羅刹女堂は、元々は大塚天祖神社にあった小堂である。明治初期の神仏分離で福蔵寺に移され、福蔵寺の合併で東福寺に移された。",
-   "en": "The hall of the Ten Rakshasa Women beside the main gate was originally a small hall at a shrine in Ōtsuka. In the early Meiji period, during the separation of Buddhism and Shinto, it was moved to a temple. When that temple merged, it was moved to Tōfuku-ji Temple (Toshima).",
+   "en": "The Ten Rasetsunyo Hall beside the main gate was originally a small hall at Otsuka Tenso Shrine. During the separation of Shinto and Buddhism in the early Meiji period it was moved to Fukuzo-ji Temple, and when Fukuzo-ji merged with Tofuku-ji it was moved to Tofuku-ji.",
    "quotes": [
     "山門脇に、十羅刹女を祀る「十羅刹女堂」がある。",
     "これは元々、大塚天祖神社にあった小堂であったが、明治初期の神仏分離で別当寺の福蔵寺に移され、福蔵寺の合併で東福寺に移されたものである。"
@@ -63,5 +63,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "東福寺",
+    "en": "Tōfuku-ji"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Tofuku-ji Temple was originally located in Otsuka, Bunkyo Ward, but moved to its current site in 1691 (Genroku 4)."
+  }
+ ],
+ "retranslated": 2
 }

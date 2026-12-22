@@ -1,7 +1,7 @@
 {
  "place_id": "Q11532402",
  "name_ja": "松阪神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -65,5 +65,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "意悲神社",
+    "en": "Oiji Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "It is said to be a branch shrine of Oiji Shrine, which is recorded in the Engishiki shrine register. The founding date is unknown, but it has long been enshrined on this site, and a provincial governor's clan worshipped it as their tutelary deity."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the first year of Keichō, when a local lord repaired the castle, he enshrined a food deity at this shrine. In the early Meiji period, it changed its name from its earlier name as a shrine linked to the castle to Oiji Shrine."
+  }
+ ],
+ "retranslated": 2
 }

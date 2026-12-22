@@ -1,7 +1,7 @@
 {
  "place_id": "Q11646841",
  "name_ja": "金子神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "この神社はもともと天王社と呼ばれ、建立時期は不詳である。江戸中期の古文書『林山畑名寄帳』には「天王山の社」と記され、天王様として西三ツ木村（現在の入間市西三ツ木）の村民の信仰となった。",
-   "en": "This shrine was originally called Tennō Shrine, and the date it was built is unknown. An old document from the mid-Edo period, a land register of a mountain, describes it as a shrine on a mountain, and it became a Tennō shrine worshipped by villagers of a village that is now part of Iruma.",
+   "en": null,
    "quotes": [
     "もともとは天王社と呼ばれ、その建立時期については不詳である。",
     "江戸中期の古文書『林山畑名寄帳』には「天王山の社」と記され、天王様として西三ツ木村（現在の入間市西三ツ木）の村民の信仰となった。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "1791年（寛政3年）の『村鑑明細帳』には、祭神は牛頭天王であったと記される。1872年（明治5年）の神仏分離により、祭神は素盞嗚尊に改められ、社名も「金子神社」に改められた。",
-   "en": "The 1791 (Kansei 3) village register records that the enshrined deity was an ox-headed Tennō deity. In 1872 (Meiji 5), during the separation of Shinto and Buddhism, the enshrined deity was changed to a storm god, and the shrine was renamed Kaneko Shrine.",
+   "en": null,
    "quotes": [
     "1791年（寛政3年）6月に代官所に提出した『村鑑明細帳』（むらかがみめいさいちょう）には「林山畑の間、牛頭天王の社一ヶ所御座候、毎年六月十五日御領私領の百姓ども寄り合い、少々奉り掴まり申し候」と記され、その頃の祭神は牛頭天王であった。",
     "1872年（明治5年）神仏分離により、祭神を素盞嗚尊と改め、社名も現在の「金子神社」と改められた。"
@@ -48,7 +48,7 @@
   },
   {
    "ja": "1948年（昭和23年）4月3日に、金子神社氏子会が現在の社殿を再建した。1968年（昭和43年）には、市村家の敷地内に祀られていた「三峰神社」と、西三ツ木出身の戦没者16名を祀る「三ツ木神社」を合祀した。",
-   "en": "On April 3, 1948, the parishioners' group of Kaneko Shrine rebuilt the current main sanctuary. In 1968, the shrine enshrined in one site on the grounds of a local family's property was merged in, together with a shrine honoring 16 war dead from the village.",
+   "en": "On April 3, 1948, the parishioners' association of Kaneko Shrine rebuilt the current shrine buildings. In 1968, it enshrined together a small shrine that had stood on a local family's grounds and a shrine honoring 16 war dead from the local area.",
    "quotes": [
     "現在の社殿は旧社殿の老朽化に伴い、1948年（昭和23年）4月3日に金子神社氏子会が地元の用材を工面し再建した。",
     "1968年（昭和43年）には、地元市村家の敷地内に文化年間より祀られていた「三峰神社」、日清戦争から大東亜戦争までの西三ツ木出身の戦没者16名を「三ツ木神社」として合祀し、現在に至っている。"
@@ -56,5 +56,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "This shrine was originally called a Tennō shrine, and the date of its founding is unknown. An old mid-Edo document, a records book kept by a local family, describes it as a shrine on a mountain, and it became a Tennō deity worshipped by villagers of a village now part of Iruma."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "An 1791 village register states that the enshrined deity was a Buddhist-linked Tennō deity. In 1872, during the separation of Shinto and Buddhism, the enshrined deity was changed to a Shinto kami, and the shrine was renamed Kaneko Shrine."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11436877",
  "name_ja": "大江神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "大江神社は、四天王寺の鎮守社である四天王寺七宮のひとつとして聖徳太子によって創建されたという。当初の祭神は天王寺北村の産土神である豊受大神である。",
-   "en": "Ōe Shrine is said to have been founded by a prince as one of the seven shrines of a temple's guardian shrine system. Its original enshrined deity was a Shinto deity, the tutelary deity of a local community in Tennōji.",
+   "en": "Ōe Shrine was founded by a legendary prince as one of the seven shrines of the temple's guardian shrine, a temple in Osaka. Its original enshrined deity was a Shinto deity worshipped as the guardian deity of a nearby village.",
    "quotes": [
     "当社は四天王寺の鎮守社である四天王寺七宮のひとつとして聖徳太子によって創建されたという。",
     "当初の祭神は天王寺北村の産土神である豊受大神である。"
@@ -48,7 +48,7 @@
   },
   {
    "ja": "明治時代になると神宮寺が廃寺とされ、毘沙門堂も廃された。大江神社は1871年（明治4年）に郷社に列せられている。",
-   "en": "In the Meiji period, Jingūji was abolished as a temple, and the Bishamon hall was also abolished. Ōe Shrine was ranked as a village shrine in 1871.",
+   "en": null,
    "quotes": [
     "明治時代になるとついに神宮寺を廃寺とし、毘沙門堂も廃された。",
     "1871年（明治4年）に郷社に列せられている。"
@@ -57,12 +57,24 @@
   },
   {
    "ja": "1945年（昭和20年）3月13日・14日の第1回大阪大空襲で、絵馬堂と神器庫以外のすべての建物が焼失した。1963年（昭和38年）に本殿が再建された。",
-   "en": "During the first Great Ōsaka Air Raid on March 13 and 14, 1945, all buildings except the votive picture hall and the sacred treasure storehouse burned down. The main hall was rebuilt in 1963.",
+   "en": null,
    "quotes": [
     "太平洋戦争中の1945年（昭和20年）3月13日・14日に行われた第1回大阪大空襲によって絵馬堂と神器庫以外のすべての建物が焼失するが、1963年（昭和38年）に本殿が再建された。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In the Meiji period, the temple attached to the shrine was abolished, and a hall dedicated to a guardian deity was also abolished. In 1871 (Meiji 4), Ōe Shrine was placed in the village shrine rank."
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In the first air raid on Osaka on March 13 and 14, 1945 (Showa 20), all buildings except the votive picture hall and the sacred treasure storehouse were burned down. In 1963, the main hall was rebuilt."
+  }
+ ],
+ "retranslated": 2
 }

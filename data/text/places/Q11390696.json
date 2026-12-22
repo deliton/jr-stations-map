@@ -1,7 +1,7 @@
 {
  "place_id": "Q11390696",
  "name_ja": "八坂神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "この神社の例大祭である小倉祇園太鼓は、1618年（元和4年）にはじまり、約390年の歴史を有する。",
-   "en": "The Kokura Gion Taiko, the main festival of this shrine, begins in 1618 and has a history of about 390 years.",
+   "en": "The annual festival of this shrine, the Kokura Gion Taiko, began in 1618 (Genna 4) and has a history of about 390 years.",
    "quotes": [
     "阪東妻三郎（1943年版）や三船敏郎（1958年版）らが主演した映画『無法松の一生』に登場する小倉祇園太鼓はこの神社の例大祭である。",
     "祭は1618年（元和4年）にはじまり、約390年の歴史を有する。"
@@ -39,12 +39,19 @@
   },
   {
    "ja": "八坂神社は、もと小倉藩内にあった祇園社を移したことから、当初は「祇園社」と呼ばれていた。1868年（慶応4年）の神仏分離令を受け、1871年（明治4年）に「八坂神社」へと改められた。",
-   "en": "Yasaka Shrine was moved from the Gion Shrine within the former Kokura domain, so it was initially called the \"Gion Shrine.\" Following the 1868 edict separating Shinto and Buddhism, it was renamed \"Yasaka Shrine\" in 1871.",
+   "en": null,
    "quotes": [
     "もともと小倉藩内にあった祇園社を移した経緯から、当初は単に「祇園社」と呼ばれていたが、1868年（慶応4年）の神仏分離令（廃仏毀釈運動）を受け、1871年（明治4年）に「八坂神社」へと改められた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "Yasaka Shrine was originally called the \"Gion-sha\" because it was moved from the Gion shrine that had been within the Kokura Domain. Following the 1868 (Keio 4) Shinbutsu Bunri edict, it was renamed \"Yasaka Shrine\" in 1871 (Meiji 4)."
+  }
+ ],
+ "retranslated": 2
 }

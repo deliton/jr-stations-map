@@ -1,7 +1,7 @@
 {
  "place_id": "Q11388213",
  "name_ja": "光と緑の美術館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "鈴木正彦が1994年11月26日に光と緑の美術館を設立した。相模原市内で初めての個人美術館である。",
-   "en": "Masahiko Suzuki founded the Light and Greenery Art Museum on November 26, 1994. It is the first private art museum in Sagamihara City.",
+   "en": null,
    "quotes": [
     "神奈川県相模原市中央区上溝在住の鈴木正彦が、1994年（平成6年）11月26日に設立した相模原市内で初めての個人美術館。"
    ],
@@ -46,5 +46,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "A man founded the Light and Greenery Art Museum on November 26, 1994. It is the first private art museum in Sagamihara City."
+  }
+ ],
+ "retranslated": 2
 }

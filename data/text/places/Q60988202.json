@@ -1,7 +1,7 @@
 {
  "place_id": "Q60988202",
  "name_ja": "釜石製鐡所山神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -47,7 +47,7 @@
   },
   {
    "ja": "平山に遷座したが火災で焼失し、大高炉沢を経て1919年（大正8年）5月に鈴子公園の一角へ遷座する。1963年（昭和38年）7月に小川町へ遷座し、令和現在は桜木町一丁目に存在する。",
-   "en": null,
+   "en": "The shrine moves to Hirayama but is lost in a fire, passes through a nearby valley, and in May 1919 moves to a corner of a park. In July 1963 it moves to a town district, and it currently stands in another town district.",
    "quotes": [
     "次に平山（官営製鉄所時代には西洋館があった場所で、後に変電所ができた山）に遷ったところ火災で焼失。",
     "そこで大高炉沢（大渡川、別名甲子川を挟んで大渡町3丁目の向かい側。昔は高炉があった）に遷ったが、相次ぐ工場の拡張もあり1919年（大正8年）5月の鈴子公園落成と共にその一角に遷る。",
@@ -57,5 +57,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "釜石製鐵所山神社",
+    "en": "Kamaishi Seitetsusho Sanjin Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the government-run steelworks period, the shrine of a former inn is moved to a district, and the Kamaishi Seitetsusho Sanjin Shrine begins with its founding on the former site."
+  }
+ ],
+ "retranslated": 2
 }

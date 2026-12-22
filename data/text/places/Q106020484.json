@@ -1,7 +1,7 @@
 {
  "place_id": "Q106020484",
  "name_ja": "神田寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "神田寺は、1947年（昭和22年）に友松円諦によって開山された。1945年（昭和20年）の空襲で焼失した法禅寺と安民寺を合併したものである。",
-   "en": "Kanda Dera is founded in 1947 by a Buddhist priest through the merger of two temples that were destroyed in air raids in 1945.",
+   "en": null,
    "quotes": [
     "1947年（昭和22年）、友松円諦によって開山された。",
     "1945年（昭和20年）の空襲で焼失した「法禅寺」と「安民寺」を合併したものである。"
@@ -56,5 +56,30 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "神田寺",
+    "en": "Kanda Temple"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kanda Temple was founded in 1947 by a Buddhist priest. It was formed by merging two temples that had been destroyed by fire in an air raid in 1945."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1948 the priest left the Jodo sect to make the temple a base for a non-sectarian Buddhist truth movement. At that time, Kanda Temple's principal object of worship was a scroll titled \"Writings on the Treasures of the Buddha, Dharma and Sangha.\""
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1973 the priest died, and in 1982 Kanda Temple rejoined the Jodo sect. Its principal image also became Amida Buddha, as is typical of the Jodo sect."
+  }
+ ],
+ "retranslated": 2
 }

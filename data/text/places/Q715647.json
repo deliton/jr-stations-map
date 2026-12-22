@@ -1,7 +1,7 @@
 {
  "place_id": "Q715647",
  "name_ja": "高良大社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -60,5 +60,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "高牟礼山",
+    "en": "Takamure Mountain"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kōra Taisha is enshrined in the 55th or 78th year of Emperor Nintoku's reign, and is said to have been founded in the first year of Emperor Richū. Originally a kami was enshrined on the mountain, which was called Takamure Mountain."
+  }
+ ],
+ "retranslated": 2
 }

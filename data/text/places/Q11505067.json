@@ -1,7 +1,7 @@
 {
  "place_id": "Q11505067",
  "name_ja": "日吉神社 (東金市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "日吉神社は、嘉慶元年（1387年）に現在地へ遷祀されたが、一時期他所へ遷座したこともあるという。",
-   "en": "Hiyoshi Shrine was moved to its present site in 1387, though it is said to have been relocated elsewhere for a time.",
+   "en": "Hiyoshi Shrine was moved to its present site in 1387, though it is said to have been temporarily relocated elsewhere at one point.",
    "quotes": [
     "その後嘉慶元年（1387年）現在地に遷祀したが、一時期他所へ遷座したこともあるという。"
    ],
@@ -46,12 +46,24 @@
   },
   {
    "ja": "日吉神社は、かつて山王大権現と称していたが、明治初年の神仏分離で日吉神社と改められる。明治6年（1873年）に郷社に列せられた。",
-   "en": "Hiyoshi Shrine was once known by an earlier Buddhist-style title, but during the early Meiji separation of Shinto and Buddhism it was renamed Hiyoshi Shrine. In 1873 it was ranked as a village shrine.",
+   "en": null,
    "quotes": [
     "かつては山王大権現と称したが、明治初年の神仏分離で日吉神社と改め、明治6年（1873年）郷社に列した。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to shrine tradition, the shrine's founding dates from 807, when the founder of the Japanese Tendai sect enshrined a branch spirit of a major shrine in the former Ōmi Province on a hill called Tokigamine, now the site of a park."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hiyoshi Shrine was once known by a Buddhist-derived title, but during the separation of Shinto and Buddhism in the early Meiji period it was renamed Hiyoshi Shrine. In 1873 it was designated a village shrine (gōsha)."
+  }
+ ],
+ "retranslated": 2
 }

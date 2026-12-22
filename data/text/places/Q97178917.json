@@ -1,7 +1,7 @@
 {
  "place_id": "Q97178917",
  "name_ja": "西願寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -42,7 +42,7 @@
   },
   {
    "ja": "1837年（天保8年）以来無住となる。1849年（嘉永2年）9月、有隣弘徳禅師が晋山して8代となり、庫裏兼本堂と鎮守八幡社を再建して中興となる。",
-   "en": "The temple was unoccupied from 1837. In September 1849, a Zen master took up the abbacy as the eighth abbot and rebuilt the kuri with the main hall and the Yahata Shrine that guards the temple, reviving it.",
+   "en": null,
    "quotes": [
     "以来7代まで師資継承したが、1837年(天保8年)以来無住になる。",
     "1849年（嘉永2年）9月、萬福寺管長の特命により有隣弘徳禅師が晋山して8代となり、庫裏兼本堂、鎮守八幡社を再建し中興となる。"
@@ -68,5 +68,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "有隣弘徳禅師",
+    "en": "Yūrin Gutoku Zenji"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Uninhabited from 1837 (Tenpō 8). In September 1849 (Kaei 2), Priest Yūrin Gutoku took up residence as the eighth abbot and rebuilt the kuri-cum-main hall and the guardian Hachiman shrine, restoring the temple's fortunes."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "After World War II, a large-scale transformation took place, including the complete release of about five chō of temple land under the land reform, and the present precincts were roughly determined. In 1977 (Shōwa 52), the surviving main hall was built as a wooden two-story roofed structure."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q56822933",
  "name_ja": "せんまや街角資料館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,12 +30,27 @@
  "history": [
   {
    "ja": "せんまや街角資料館は1897年に旧専売局千厩葉煙草専売所として完成する。",
-   "en": "Senmaya Machikado Shiryōkan is completed in 1897 as the former Monopoly Bureau Senmaya leaf tobacco monopoly office.",
+   "en": null,
    "quotes": [
     "1897年（明治30年）に大蔵省臨時葉煙草取扱所建築部の標準設計として旧専売局千厩葉煙草専売所として完成。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "街角資料館",
+    "en": "Machikado Shiryōkan"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Senmaya Machikado Shiryōkan was completed in 1897 as a former tobacco monopoly office of the Monopoly Bureau."
+  }
+ ],
+ "retranslated": 2
 }

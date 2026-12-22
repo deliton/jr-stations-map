@@ -1,7 +1,7 @@
 {
  "place_id": "Q11346041",
  "name_ja": "ヨコハマ猫の美術館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "ヨコハマ猫の美術館は1996年に開館し、2005年に同じ山手町内の現在の場所に移転した。",
-   "en": "The Yokohama Cat Museum opens in 1996 and in 2005 moves to its current site within the same Yamate Town.",
+   "en": null,
    "quotes": [
     "1996年に開館後、2005年に同じ山手町内の現在の場所に移転した。"
    ],
@@ -45,5 +45,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The Yokohama Cat Museum opened in 1996 and moved in 2005 to its current location in the same Yamate Town."
+  }
+ ],
+ "retranslated": 2
 }

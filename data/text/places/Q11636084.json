@@ -1,7 +1,7 @@
 {
  "place_id": "Q11636084",
  "name_ja": "走落神社 (長浜市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -55,5 +55,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "走落神社",
+    "en": "Hashiriochi Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hashiriochi Shrine is a shrine located in Nagahama, Shiga Prefecture. It is said to have been founded between 724 and 729."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to tradition, in 1583 a warlord on his way to a battle dismounted in front of the torii of Hashiriochi Shrine and prayed for victory. In 1787 a great fire struck, and the main hall and all the documents it held were completely burned."
+  }
+ ],
+ "retranslated": 2
 }

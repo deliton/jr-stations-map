@@ -1,7 +1,7 @@
 {
  "place_id": "Q717682",
  "name_ja": "神田明神",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "社伝によれば、天平2年（730年）に出雲系の氏族が大己貴命を祖神として祀ったのに始まる。神田はもと伊勢神宮の御田があった土地で、神田の鎮めのために創建され、神田ノ宮と称した。",
-   "en": "According to shrine tradition, in 730 a clan with roots in Izumo began enshrining a principal local deity as its ancestral god. Kanda was originally land that held the rice fields of the Ise Grand Shrine, and the shrine was founded to calm the Kanda land. It was then called by an older name.",
+   "en": null,
    "quotes": [
     "社伝によれば、天平2年（730年）、武蔵国豊島郡芝崎村に入植した出雲系の氏族が、大己貴命を祖神として祀ったのに始まる。",
     "神田はもと伊勢神宮の御田（おみた=神田）があった土地で、神田の鎮めのために創建され、神田ノ宮と称した。"
@@ -65,5 +65,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to shrine tradition, the shrine began in 730 when a clan with Izumo ties enshrined Ōkuninushi-no-mikoto as its ancestral deity. The land of Kanda was once a rice field belonging to Ise Grand Shrine, and the shrine was founded to pacify the rice fields; it was called Kanda-no-miya."
+  }
+ ],
+ "retranslated": 2
 }

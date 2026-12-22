@@ -1,7 +1,7 @@
 {
  "place_id": "Q11465461",
  "name_ja": "尾道城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "尾道城は、付近にあった杉原氏の千光寺山城とは関連性がなく、歴史上存在しなかった城である。歴史的な価値は無いが、外観は城であるためにこの名になった。",
-   "en": "Onomichi Castle has no connection to the Sugihara clan's castle that once stood nearby, and it is a castle that never existed in history. It has no historical value, but it was given this name because its appearance is that of a castle.",
+   "en": null,
    "quotes": [
     "付近には戦国時代末期に築城途中で放棄された杉原氏の千光寺山城があったが関連性はなく、歴史上存在しなかった城である。",
     "近世の城の天守を模した建築物であり、歴史的な価値は無いが、外観は城であるためにこの名になった。"
@@ -55,5 +55,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Onomichi Castle has no connection to the Sugihara clan's Senkōji-san Castle nearby, and it never existed historically. It has no historical value, but because its appearance is that of a castle, it received this name."
+  }
+ ],
+ "retranslated": 2
 }

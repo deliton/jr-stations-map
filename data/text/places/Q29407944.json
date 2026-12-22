@@ -1,7 +1,7 @@
 {
  "place_id": "Q29407944",
  "name_ja": "万代寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -48,12 +48,19 @@
   },
   {
    "ja": "明治時代の神仏分離の際、万代寺は残ったが、同じく神宮寺であった重楽院は廃寺とされた。",
-   "en": "During the Meiji period separation of Shinto and Buddhism, Mandai-ji Temple survived, but another temple that was also a Jingūji was closed.",
+   "en": null,
    "quotes": [
     "明治時代の神仏分離の際、百舌鳥八幡宮の神宮寺・万代寺は残ったが、同じく神宮寺であった重楽院は廃寺とされた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Meiji-era separation of Shinto and Buddhism, Mandai-ji Temple survived, while Jūraku-in, which was also a shrine temple, was abolished."
+  }
+ ],
+ "retranslated": 2
 }

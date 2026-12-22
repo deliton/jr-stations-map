@@ -1,7 +1,7 @@
 {
  "place_id": "Q109605190",
  "name_ja": "宗三寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "宗三寺は鎌倉時代初期に玄統によって開山された。当初は建長寺を本山とする臨済宗の寺院である。",
-   "en": null,
+   "en": "Sosanji Temple was founded by Gentou in the early Kamakura period. Originally it was a Rinzai temple whose head temple was Kenchoji.",
    "quotes": [
     "鎌倉時代初期、玄統によって開山された。",
     "当初は建長寺を本山とする臨済宗の寺院であった。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "後に当地は佐々木高綱の所領となったため、佐々木家の菩提寺となったが、次第に寺運が衰微した。",
-   "en": "Later the land became the fief of a Sasaki clan warrior, so the temple became the family temple of the Sasaki family, but its fortunes gradually declined.",
+   "en": "Later the land came under the control of Sasaki Takatsuna, so the temple became the family temple of the Sasaki family, but gradually the temple's fortunes declined.",
    "quotes": [
     "後に当地は佐々木高綱の所領となったため、佐々木家の菩提寺となったが、次第に寺運衰微してしまった。"
    ],
@@ -63,5 +63,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Tenshō era (1573 to 1592), the temple was revived by Mayama Nobumori, a retainer of the later Hojo clan. At this revival, the temple switched to the Soto sect."
+  }
+ ],
+ "retranslated": 2
 }

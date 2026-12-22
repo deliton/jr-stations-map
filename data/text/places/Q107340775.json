@@ -1,7 +1,7 @@
 {
  "place_id": "Q107340775",
  "name_ja": "川崎浮世絵ギャラリー",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -29,7 +29,7 @@
  "history": [
   {
    "ja": "川崎・砂子の里資料館は2001年に開館した私立美術館である。旧東海道沿いの神奈川県川崎市川崎区砂子にあり、2016年9月17日に閉館である。",
-   "en": "This private art museum opened in 2001. It stood along the old Tōkai Road in Kawasaki Ward, Kawasaki, Kanagawa Prefecture, and closed on September 17, 2016.",
+   "en": null,
    "quotes": [
     "かつて神奈川県川崎市川崎区砂子の、旧東海道沿いにあった私立美術館川崎・砂子の里資料館（2001年開館、2016年9月17日閉館）のコレクションを引き継いで2019年12月3日に川崎市川崎区駅前本町12－1の川崎駅前タワー・リバーク３階に新たに開館したギャラリー。"
    ],
@@ -44,5 +44,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "This private art museum opens in 2001. It is located along the old highway in Kawasaki Ward, Kawasaki, Kanagawa Prefecture, and closes on September 17, 2016."
+  }
+ ],
+ "retranslated": 2
 }

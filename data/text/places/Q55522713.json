@@ -1,7 +1,7 @@
 {
  "place_id": "Q55522713",
  "name_ja": "嶽林寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "嶽林寺は、永正2年（1505年）に雙林寺七世在天宗奝禅師が開山した寺院である。小川城二代小川次郎景裕を開基として開創された。嶽林寺は双林寺の末寺にして双林寺近門七カ寺の棟梁寺である。",
-   "en": "Gakurinji was founded in 1505 by Zen master Zaiten Shūchō, seventh-generation abbot of another temple, with the second lord of Ogawa Castle as its patron. Gakurinji is a branch temple of that other temple and the head temple of the seven temples near it.",
+   "en": null,
    "quotes": [
     "永正2年（1505年）、雙林寺七世在天宗奝（ざいてんしゅうちょう）禅師が開山。",
     "小川城二代小川次郎景裕公（嶽林院殿奇厳清俊庵主）を開基に開創された。",
@@ -47,5 +47,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "嶽林寺",
+    "en": "Gakurin Temple"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Gakurin Temple is a temple founded in 1505 by Zen Master Zaiten Shūchō, seventh abbot of the parent temple. It was established with the second lord of a castle as its founder. Gakurin Temple is a branch temple of the parent temple and the head temple of seven nearby temples."
+  }
+ ],
+ "retranslated": 2
 }

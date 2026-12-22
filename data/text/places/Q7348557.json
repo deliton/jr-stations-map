@@ -1,7 +1,7 @@
 {
  "place_id": "Q7348557",
  "name_ja": "山科本願寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -33,7 +33,7 @@
  "history": [
   {
    "ja": "山科本願寺は、本願寺第8世法主蓮如により文明15年（1483年）に完成・建立された。周囲には堀と土塁を築いて寺内町を形成していた。",
-   "en": "Yamashina Hongan-ji is completed and built in 1483 by the eighth chief abbot of the temple. Moats and earthen walls are built around it, forming a walled temple town.",
+   "en": "Yamashina Hongan-ji was completed and built in 1483 by Rennyo, the eighth head abbot of Hongan-ji. A moat and earthen walls were built around it, forming a temple town.",
    "quotes": [
     "本願寺第8世法主蓮如により、文明15年8月22日（1483年9月23日）に完成・建立。",
     "周囲には堀と土塁を築いて、寺内町を形成していた。"
@@ -42,7 +42,7 @@
   },
   {
    "ja": "本願寺の最初は大谷の地にあったが、寛正6年（1465年）に延暦寺宗徒の攻撃を受けて破壊された。蓮如は京都に近いこの地を選んだと考えられている。",
-   "en": "The first Hongan-ji temple is located in Ōtani, but in 1465 it is attacked by monks of a major Tendai temple on Mount Hiei and destroyed. The chief abbot is believed to have chosen this site, close to Kyōto.",
+   "en": null,
    "quotes": [
     "本願寺の最初は親鸞の墓所である大谷の地にあったが、寛正6年（1465年）に延暦寺宗徒の攻撃をうけ破壊されると（寛正の法難）、蓮如は越前吉崎御坊に移り、大谷本願寺の再建を願い京都に近いこの地を選んだのではと考えられている。",
     "文明10年（1478年）に造営が開始され、「向所」「寝殿」「御影堂」、そして文明13年（1481年）の「阿弥陀堂」の落成をもって中心部「御本寺」が完成する。"
@@ -51,12 +51,27 @@
   },
   {
    "ja": "山科本願寺は、天文元年（1532年）8月24日に六角氏と法華宗徒により焼き討ちされた。",
-   "en": "Yamashina Hongan-ji is attacked and burned on August 24, 1532, by a warrior clan and followers of the Lotus sect.",
+   "en": "Yamashina Hongan-ji was set on fire and attacked on August 24, 1532, by the Rokkaku clan and followers of the Hokke sect.",
    "quotes": [
     "天文元年8月24日（1532年9月23日）、六角氏と法華宗徒により焼き討ちされた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "山科本願寺",
+    "en": "Yamashina Hongan-ji"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hongan-ji first stood in the Ōtani area, but in 1465 it was attacked by monks of Enryaku-ji and destroyed. Rennyo is thought to have chosen this place because it was close to Kyoto."
+  }
+ ],
+ "retranslated": 2
 }

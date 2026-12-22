@@ -1,7 +1,7 @@
 {
  "place_id": "Q21653501",
  "name_ja": "竹村家",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -32,7 +32,7 @@
  "history": [
   {
    "ja": "竹村家は1902年（明治35年）、尾道の久保町に西洋料理屋として開店する。尾道に初めて出来た洋食屋である。",
-   "en": "Takemuraya opens as a Western-style restaurant in 1902 (Meiji 35) in a district of Onomichi. It is the first Western-style restaurant to open in Onomichi.",
+   "en": null,
    "quotes": [
     "その時代の尾道で、中心街に近い久保町”渡瀬橋”東詰に1902年（明治35年）西洋料理屋「竹村家」として開店した。",
     "尾道に初めて出来た洋食屋だった。"
@@ -59,7 +59,7 @@
   },
   {
    "ja": "1962年（昭和37年）、養老温泉郷に竹村家別館がオープンする。2004年、本館の主屋、門、塀が国の登録有形文化財に登録される。",
-   "en": "In 1962 (Shōwa 37), the Takemuraya annex opens at a hot-spring resort. In 2004, the main house, gate and wall of the main building are registered as Registered Tangible Cultural Properties of the nation.",
+   "en": null,
    "quotes": [
     "1962年（昭和37年）養老温泉郷に新たに竹村家別館をオープンする。",
     "2004年、本館の主屋、門、塀が国の登録有形文化財に登録された。"
@@ -67,5 +67,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1962, the Takemuraya annex opens at Yōrō Onsenkyō. In 2004, the main building's main house, gate and wall are registered as tangible cultural properties of Japan."
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "In 1902, Takemuraya opens as a Western-style restaurant in Kubo-machi, Onomichi. It is the first Western-style restaurant to appear in Onomichi."
+  }
+ ],
+ "retranslated": 2
 }

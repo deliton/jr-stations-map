@@ -1,7 +1,7 @@
 {
  "place_id": "Q96479984",
  "name_ja": "宗清寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "1907年（明治40年）、松雲寺と浄泉寺が合併し、松雲寺と改称して現在地に移転した。両寺はそれぞれ牛込区原町と牛込区喜久井町にあった寺院である。",
-   "en": "In 1907, two temples merged, and the merged temple was renamed and moved to its current site. The two temples were located in Harumachi and in another district.",
+   "en": null,
    "quotes": [
     "1907年（明治40年）、東京府東京市牛込区原町（現・東京都新宿区原町）にあった「松雲寺」と牛込区喜久井町（現・新宿区喜久井町）にあった「浄泉寺」が合併し、「松雲寺」と改称して現在地に移転した。"
    ],
@@ -54,5 +54,28 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "松雲寺",
+    "en": "Shōunji"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "浄泉寺",
+    "en": "Jōsenji"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1907, Shōunji and Jōsenji merged and were renamed Shōunji, and the temple moved to its present site. The two temples had been located in Hara-machi and Kikuichō in Ushigome Ward."
+  }
+ ],
+ "retranslated": 2
 }

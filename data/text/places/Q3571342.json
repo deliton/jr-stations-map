@@ -1,7 +1,7 @@
 {
  "place_id": "Q3571342",
  "name_ja": "焼津神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -48,7 +48,7 @@
   },
   {
    "ja": "中世には今川氏から崇敬を受け、今川氏親から社領として500石が寄進されたという。江戸時代の慶長7年（1602年）には徳川家康から70石の朱印領が寄進され、幕末まで継承される。",
-   "en": "In the medieval period, the Imagawa clan venerates the shrine, and an Imagawa clan lord is said to have donated 500 koku of estate land to it. In 1602, the head of the Tokugawa clan donates a 70-koku red-seal land grant, which continues until the late Edo period.",
+   "en": null,
    "quotes": [
     "中世期には今川氏からの崇敬を受け、今川氏親からは社領として500石が寄進されたという。",
     "慶長7年（1602年）には徳川家康から「入江大明神社領」として70石の朱印領が寄進され、これを幕末まで継承した。"
@@ -64,5 +64,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the medieval period it received veneration from the Imagawa clan, and it is said that Imagawa Ujichika donated 500 koku of shrine land to it. In the Edo period, in the 7th year of Keichō (1602), Tokugawa Ieyasu donated a 70-koku shuin land grant, which was passed down until the end of the Edo period."
+  }
+ ],
+ "retranslated": 2
 }

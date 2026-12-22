@@ -1,7 +1,7 @@
 {
  "place_id": "Q11377550",
  "name_ja": "仏母院",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "仏母院は空海の母である玉依御前の屋敷跡と言われる。玉依御前は産土神熊手八幡宮の八幡神に祈り、ここで空海を出産したと言われている。",
-   "en": null,
+   "en": "Butsumo-in Temple is said to be the site of the residence of Tamayori Gozen, the mother of a famous Buddhist monk. Tamayori Gozen prayed to the Hachiman deity of a local guardian shrine and is said to have given birth to the monk here.",
    "quotes": [
     "空海（弘法大師）の母、玉依御前（たまよりごぜん）の屋敷跡と言われる。",
     "玉依御前がこの地の産土神熊手八幡宮の八幡神に祈りここで空海を出産したと言われている。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "唐から帰国した空海がこの地に寺院を整備し、三角寺と名付けたと言われる。この寺は熊手八幡宮の別当寺院となり、山号を八幡山とした。",
-   "en": "After returning from Tang China, the priest is said to have developed a temple on this site and named it Misumi Temple. This temple became the supervisory temple of the shrine, and its mountain name was Yahata Mountain.",
+   "en": null,
    "quotes": [
     "この地に唐から帰国した空海が寺院を整備し三角寺と名付けたと言われる。熊手八幡宮の別当寺院となり山号を八幡山とした。"
    ],
@@ -62,5 +62,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "It is said that a monk who had returned from Tang China developed a temple on this site and named it Misumi Temple. This temple became the Bettō temple of a local Hachiman shrine, and its mountain name was set to refer to Hachiman."
+  }
+ ],
+ "retranslated": 2
 }

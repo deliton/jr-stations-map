@@ -1,7 +1,7 @@
 {
  "place_id": "Q11391097",
  "name_ja": "八幡神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "八幡神社は原町・前田両町内会の鎮守として、明治5年（1872年）に村社に列せられた。",
-   "en": "Hachiman Shrine was designated a village shrine in 1872, serving as the guardian shrine of the Harumachi and Maeda neighborhood associations.",
+   "en": null,
    "quotes": [
     "原町・前田両町内会の鎮守として明治5年（1872年）村社に列す。"
    ],
@@ -47,12 +47,19 @@
   },
   {
    "ja": "八幡神社は明治40年（1907年）に無格社・神明社を合祀した。",
-   "en": "In 1907, Hachiman Shrine enshrined Shinmei Shrine, an unranked shrine.",
+   "en": "Hachiman Shrine merged the unranked Shinmei Shrine into itself in 1907.",
    "quotes": [
     "明治40年（1907年）無格社・神明社を合祀。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "Hachiman Shrine was ranked as a village shrine in 1872 (Meiji 5), serving as the guardian shrine of the Haramachi and Maeda neighborhood associations."
+  }
+ ],
+ "retranslated": 2
 }

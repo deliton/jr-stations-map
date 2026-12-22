@@ -1,7 +1,7 @@
 {
  "place_id": "Q11248611",
  "name_ja": "埼玉県立歴史と民俗の博物館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "埼玉県立博物館の建設以前、この地には埼玉県立文化会館があった。1966年に建設地が大宮と決定される。",
-   "en": "Before the prefectural museum is built, the prefectural cultural hall stands on this site. In 1966, the construction site is decided as Ōmiya.",
+   "en": null,
    "quotes": [
     "埼玉県立博物館が建設される以前は、埼玉県立文化会館がこの地にあった。",
     "協議の末、1966年（昭和41年）に、建設地が大宮と決定した。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "埼玉県立博物館は1970年に竣工し、1971年11月1日に開館する。設計は前川國男である。",
-   "en": "The prefectural museum is completed in 1970 and opens on November 1, 1971. The design is by Maekawa.",
+   "en": null,
    "quotes": [
     "前身である埼玉県立博物館は、埼玉県の設置100周年を祝う「埼玉百年」記念事業のメインプロジェクトとして1970年に竣工し、翌1971年（昭和46年）11月1日に開館し、6日に公開を開始した。",
     "設計は前川國男。"
@@ -65,5 +65,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "博物館",
+    "en": "Saitama Kenritsu Rekishi to Minzoku no Museum"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Before the Saitama Kenritsu Rekishi to Minzoku no Museum was built, a prefectural cultural hall stood on this site. In 1966, the site was decided to be in another city."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The Saitama Kenritsu Rekishi to Minzoku no Museum is completed in 1970 and opens on November 1, 1971. The design is by a noted architect."
+  }
+ ],
+ "retranslated": 2
 }

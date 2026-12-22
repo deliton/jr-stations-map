@@ -1,7 +1,7 @@
 {
  "place_id": "Q50375431",
  "name_ja": "大阪中之島美術館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "1983年に山本發次郎の遺族が佐伯祐三の作品などを大阪市に一括して寄贈する。1988年には市制100年を記念して大阪市立近代美術館の建設計画が発表される。",
-   "en": "In 1983, the surviving family of a collector named Yamamoto donates a batch of works, including those by a Japanese painter, to Ōsaka City. In 1988, to mark the 100th anniversary of city status, a plan to build the city's modern art museum is announced.",
+   "en": null,
    "quotes": [
     "1983年、佐伯祐三の絵を多数蒐集したコレクターで、山発産業2代目社長の山本發次郎の遺族が大阪市に佐伯の作品をはじめ、原勝四郎などの洋画家、白隠ら禅僧の墨蹟、インドネシア更紗などからなるコレクションを一括して寄贈した。",
     "1988年、市制100年を記念して大阪市立近代美術館建設計画が発表され、"
@@ -50,7 +50,7 @@
   },
   {
    "ja": "2013年には大阪市の戦略会議が中之島への新たな美術館の建設を決定する。2016年8月には大阪新美術館の建築設計競技が実施され、2017年2月9日に遠藤克彦建築研究所の設計案が最優秀案となる。",
-   "en": "In 2013, the Ōsaka City strategy council decides to build a new art museum in a district in central Osaka. In August 2016, an architectural design competition for the new Ōsaka art museum is held, and on February 9, 2017, the design by an architecture firm is selected as the top-ranked design.",
+   "en": null,
    "quotes": [
     "2013年には大阪市の戦略会議が中之島への新たな美術館の建設を決定し、",
     "2016年8月には大阪新美術館の建築設計競技を実施し、2017年2月9日、集まった案の中から遠藤克彦建築研究所の設計案を最優秀案とし、設計と建設を開始した。"
@@ -67,5 +67,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1983, the family of a collector donates a batch of works by a painter, including works by that painter, to Osaka City. In 1988, to mark the 100th anniversary of city status, a plan to build a municipal modern art museum is announced."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 2013, Osaka City's strategy council decides to build a new art museum on an island district in central Osaka. In August 2016, a design competition for the new Osaka art museum is held, and on February 9, 2017, an architecture firm's design proposal is selected as the top entry."
+  }
+ ],
+ "retranslated": 2
 }

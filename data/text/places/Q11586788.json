@@ -1,7 +1,7 @@
 {
  "place_id": "Q11586788",
  "name_ja": "石津神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -62,5 +62,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "式内社石津太神社",
+    "en": "Iwatsu no Ōji Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ishizu Shrine is identified with the Engishiki-listed Iwatsu no Ōji Shrine, said to have been founded by imperial decree on August 10 of the 7th year of Emperor Kōshō's reign."
+  }
+ ],
+ "retranslated": 2
 }

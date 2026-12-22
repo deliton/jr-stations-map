@@ -1,7 +1,7 @@
 {
  "place_id": "Q28689448",
  "name_ja": "高倉城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -57,5 +57,28 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "郡山",
+    "en": "Kōriyama"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊達",
+    "en": "Date"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the 1590 Battle of Kōriyama, Takakura Castle is seized by the Date lord, and stone walls and other works are built. In the Ōshū land reassignment, the castle's lord is moved to Date territory, and Takakura Castle is thought to have been abandoned."
+  }
+ ],
+ "retranslated": 2
 }

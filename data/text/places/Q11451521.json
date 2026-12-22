@@ -1,7 +1,7 @@
 {
  "place_id": "Q11451521",
  "name_ja": "安達太良神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "安達太良神社は近隣地域に点在する安達太良神社の総本宮であったとされる。そのため鎮座地の名前が本目村から本宮村となり、「本宮」という地名の由来になったとされる。",
-   "en": null,
+   "en": "Adatara Shrine was said to be the head shrine of the many Adatara shrines scattered across the surrounding area. For this reason, the name of its site changed from the former village to Motomiya Village, which is said to be the origin of the place name Motomiya.",
    "quotes": [
     "近隣地域に点在する安達太良神社の総本宮であることから、鎮座地の名前が「本目村」から本宮村となったとされ「本宮」という地名の由来になったとされる。"
    ],
@@ -46,12 +46,30 @@
   },
   {
    "ja": "江戸時代の天和八年、二本松熊野宮の神官・鈴木安芸守が、祭神は安達太郎という人物の霊であるとして郡の総鎮守にふさわしくないと主張する。宮司の高橋治部少輔は注連頭の役職を解かれ、安達太良神社は安達郡総鎮守の称号を剥奪された。",
-   "en": null,
+   "en": "In 1688, a priest of the shrine in Nihonmatsu argued that the enshrined deity was the spirit of a man and therefore unfit to be the head shrine of the district. The chief priest was removed from his post as head of the sacred-rope office, and Adatara Shrine was stripped of its title as the district's head shrine.",
    "quotes": [
     "江戸時代の天和八年に二本松熊野宮（現在の二本松神社）の神官・鈴木安芸守が「安達太良神社の祭神は安達太郎という人物の霊であり、安達太良山の神々ではないので、郡の総鎮守に相応しくない。」と主張し、当時の宮司・高橋治部少輔が郡の神官の取り纏め役「注連頭」の役職を解かれ、安達太良神社は安達郡総鎮守の称号を剥奪されたことがあった。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "本宮",
+    "en": "Motomiya"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "二本松",
+    "en": "Nihonmatsu"
+   }
+  }
+ ],
+ "retranslated": 2
 }

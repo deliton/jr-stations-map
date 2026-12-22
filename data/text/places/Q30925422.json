@@ -1,7 +1,7 @@
 {
  "place_id": "Q30925422",
  "name_ja": "巨福寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "巨福寺は、文和4年（1355年）に大僧正大覚妙実の開基で創建された。",
-   "en": null,
+   "en": "Kōfukuji was founded in 1355 by a great archbishop who served as its founder.",
    "quotes": [
     "文和4年（1355年）、大僧正大覚妙実の開基で創建された。"
    ],
@@ -45,5 +45,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kōfukuji was revived around 1617 by Ikeda, lord of Matsuyama Domain in Bitchū."
+  }
+ ],
+ "retranslated": 2
 }

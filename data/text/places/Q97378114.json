@@ -1,7 +1,7 @@
 {
  "place_id": "Q97378114",
  "name_ja": "吾嬬神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -55,5 +55,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "吾嬬の森連理の樟",
+    "en": "Azuma no mori renri no kusu"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Azuma Shrine formerly has a camphor tree called Azuma no mori renri no kusu. The tree was famous enough to be the subject of an Edo-period woodblock print series, but it has since died, and only its base is preserved."
+  }
+ ],
+ "retranslated": 2
 }

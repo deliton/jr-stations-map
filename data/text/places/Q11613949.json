@@ -1,7 +1,7 @@
 {
  "place_id": "Q11613949",
  "name_ja": "般若寺跡",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "般若寺は筑紫大宰帥蘇我日向が、甲寅年（白雉5年・654年）に孝徳天皇の病気平癒を祈願して建立したのが始まりと言われている。",
-   "en": "The temple is said to have been founded by Soga Hyūga, Governor-General of Tsukushi, in 654 to pray for the recovery of the emperor from illness.",
+   "en": null,
    "quotes": [
     "般若寺は筑紫大宰帥蘇我日向が、「甲寅年」（白雉5年・654年）に、孝徳天皇の病気平癒に祈願し建立したのが始まりと言われている。"
    ],
@@ -38,12 +38,19 @@
   },
   {
    "ja": "般若寺は奈良にある般若寺と大宰府のそれのどちらかであると考えられている。蘇我日向が筑紫大宰という官職にあったことから、この地が般若寺の跡とする説がある。",
-   "en": "The temple is thought to be either the one in Nara or the one near the Dazai government headquarters. Because Soga Hyūga held the post of Governor-General of Tsukushi, there is a theory that this site is the former location of the temple.",
+   "en": "The temple is thought to be either the one in Nara or the one in the Dazaifu administrative center. Because the official held the post of Dazai governor, one theory holds that this site was the temple's former location.",
    "quotes": [
     "その般若寺は奈良にある般若寺と大宰府のそれのどちらかであると考えられているが、蘇我日向が筑紫大宰という官職にあったことから、この地が般若寺の跡とする説がある。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The temple is said to have been founded in 654 (the kōin year, Hakuchi 5) by the Dazaifu governor-general, who prayed for the Emperor's recovery from illness."
+  }
+ ],
+ "retranslated": 2
 }

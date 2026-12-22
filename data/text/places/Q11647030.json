@@ -1,7 +1,7 @@
 {
  "place_id": "Q11647030",
  "name_ja": "金峯神社 (長岡市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -57,7 +57,7 @@
   },
   {
    "ja": "明治維新の神仏分離により蔵王堂は金峯神社と改名し、新潟県最初の県社に列せられる。明治40年に社殿が炎上し、大正2年（1913年）に再建される。",
-   "en": "During the Meiji Restoration, the separation of Shinto and Buddhism renames Zaō Hall as Kinpu Shrine, and it is listed as the first prefectural shrine in Niigata Prefecture. In 1907 the shrine buildings burn down, and in 1913 they are rebuilt.",
+   "en": null,
    "quotes": [
     "明治維新に神仏分離令により神祇と決して別当寺の安禅寺は分離・廃寺となり、蔵王堂は金峯神社と改名。",
     "新潟県最初の県社に列す。",
@@ -66,5 +66,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "金峯神社",
+    "en": "Kimpu Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kimpu Shrine is said to have been founded in 709 by imperial decree of an empress, at a site that is now part of Niigata Prefecture. It is said to have had the strength of several thousand monks, mountain ascetics and shugendō practitioners."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Meiji Restoration, the separation of Shinto and Buddhism leads the former temple hall to be renamed Kimpu Shrine, and it is designated the first prefectural shrine in Niigata Prefecture. In 1907 the shrine's main buildings burn down, and in 1913 they are rebuilt."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11385306",
  "name_ja": "佛土寺 (伊賀市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "伝承では、建長5年（1253年）の藤原道家の家領処分状案に「伊賀国仏土院」と記されており、佛土寺は当初京都の東福寺の末寺であったという。",
-   "en": "According to tradition, a draft of a family estate disposition document by a Fujiwara noble, dated 1253, records a temple in Iga Province, and Buttoji is said to have originally been a branch temple of Tōfukuji in Kyōto.",
+   "en": null,
    "quotes": [
     "また別の伝承では、建長5年（1253年）藤原道家の家領処分状案に、「伊賀国仏土院」と記されており、当初は京都東福寺の末寺であったという。"
    ],
@@ -61,5 +61,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "佛土寺",
+    "en": "Butto"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to tradition, a draft land disposition document of 1253 by a court noble recorded a Buddhist hall in Iga Province, and Butto Temple was originally a branch temple of a major temple in Kyoto."
+  }
+ ],
+ "retranslated": 2
 }

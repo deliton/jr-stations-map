@@ -1,7 +1,7 @@
 {
  "place_id": "Q11642725",
  "name_ja": "那売佐神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "『出雲国風土記』神門郡条には「奈賣佐社」と「那賣佐社」の2社が記載されている。『延喜式神名帳』出雲国神門郡には「那賣佐神社」と「同社坐和加須西利比売神社」の2社が記載され、この時点ですでに2つの「ナメサ社」が合祀されていたと考えられる。",
-   "en": null,
+   "en": "The ancient gazetteer of Izumo Province lists two shrines bearing the same name, and the Engishiki shrine register lists two shrines in Izumo, the same-named shrine and a second shrine enshrined alongside it. This suggests that two shrines of the same name had already been enshrined together by then.",
    "quotes": [
     "『出雲国風土記』神門郡条に在神祇官社の「奈賣佐社」と「那賣佐社」の2社が記載されている。",
     "『延喜式神名帳』出雲国神門郡には「那賣佐神社」と「同社坐和加須西利比売神社」の2社の記載があり、この時点ですでに2つの「ナメサ社」が合祀されていたと考えられる。"
@@ -57,12 +57,24 @@
   },
   {
    "ja": "明治5年（1872年）に近代社格制度における郷社に認定された。",
-   "en": null,
+   "en": "In 1872 it was certified as a village shrine under the modern shrine ranking system.",
    "quotes": [
     "明治5年（1872年）に近代社格制度における郷社に認定された。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A roof-beam inscription dated 1562 suggests that by the late Muromachi period the shrine had already moved from its old site to its present location. The 1683 Izumo Fūdoki-shō records that it was popularly called the Great Deity of the old site."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The 1717 Unyōshi records the shrine under the name High Storehouse Deity, and says it was popularly called the Deity of the old site. Because the same book notes shrines named Hakasa and Namesa, it is thought the shrine also enshrined one of the other shrines named there."
+  }
+ ],
+ "retranslated": 2
 }

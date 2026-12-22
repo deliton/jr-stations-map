@@ -1,7 +1,7 @@
 {
  "place_id": "Q11398475",
  "name_ja": "加佐登神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -56,7 +56,7 @@
   },
   {
    "ja": "加佐登神社は明治6年（1873年）に「笠殿」から現社名へ改めた。明治41年（1908年）に近隣の神社16社を合祀し、現在の姿となった。村社に列格した。",
-   "en": "In 1873 Kasado Shrine changed its name from its former name to its current one. In 1908 it merged 16 nearby shrines, taking its present form. It was ranked as a village shrine.",
+   "en": "In 1873 the shrine changed its name from its former name to its current name. In 1908 it enshrined 16 nearby shrines, taking its present form. It was ranked as a village shrine.",
    "quotes": [
     "明治6年（1873年）に「笠殿」（かさどの）から現社名へ改め、明治41年（1908年）に近隣の神社16社を合祀し、現在の姿となった。",
     "また同年、村社に列格した。"
@@ -64,5 +64,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "御笠殿社",
+    "en": "Mikasadono Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The main deity is the legendary Prince Yamatotakeru, and in ancient times the shrine was called Mikasadono Shrine. Kasado Shrine sits beside an ancient burial mound that was traditionally held to be the Nobono mausoleum of the prince. It enshrines as its sacred object the sedge hat and staff that the prince is said to have carried until just before his death."
+  }
+ ],
+ "retranslated": 2
 }

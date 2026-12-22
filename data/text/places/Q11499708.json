@@ -1,7 +1,7 @@
 {
  "place_id": "Q11499708",
  "name_ja": "敷津松之宮",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -46,7 +46,7 @@
   },
   {
    "ja": "西成郡木津村の北部が大阪市へ編入された後、勘助に由来する「木津勘助町」が誕生し、1980年に現行町名に変更されるまで存在した。",
-   "en": "After the northern part of Kizu Village was annexed to Ōsaka City, a town named after a person came into being, and it existed until 1980, when its name was changed to the current town name.",
+   "en": null,
    "quotes": [
     "西成郡木津村の北部（関西本線以北）が大阪市へ編入された後、当社由来の「木津大国町」のほか、勘助由来の「木津勘助町」という町名も誕生している。",
     "1980年（昭和55年）に現行町名に変更されるまで存在した。"
@@ -54,5 +54,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "After the northern part of the village was merged into Osaka City, a town named after a local person comes into being, and it exists until 1980, when it is renamed to its current name."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q28693475",
  "name_ja": "東福寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "天禄3年（972年）、天台宗の僧・護妙法印が比叡山から行基作の薬師如来像を背負い、当地に妙法寺一乗寺を創建した。",
-   "en": "In 972, a Tendai monk carries a Healing Buddha statue made by a famous monk on his back from a mountain temple and founds Myōhōji and another temple here.",
+   "en": null,
    "quotes": [
     "天禄3年（972年）天台宗の僧・護妙法印が比叡山より行基作の「薬師如来像」を背負い、当地で「妙法寺一乗寺」を創建。"
    ],
@@ -55,12 +55,24 @@
   },
   {
    "ja": "杉本という地名に居住した北見掃部により中興される。北見掃部の居住地が山号となり、寺名は北見掃部の法名から東福寺と改められる。",
-   "en": "Kitami Kamon, who lives in a nearby hamlet, revives the temple. His place of residence becomes the temple's mountain name, and the temple name is changed from his Buddhist name to Tōfuku-ji Temple (Kōnan-ku, Yokohama).",
+   "en": null,
    "quotes": [
     "杉本山の由来である杉本という地名に居住した北見掃部（きたみかもん）により中興。その居住地を山号とし、寺名は北見掃部の法名「春光院東福寿元居士」より東福寺と改める。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 972, a Tendai monk carries a Medicine Buddha statue carved by a famous monk down from the nearby mountain and founds Myōhōji Ichijōji on this site."
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Kitami Kamon, who lives in a local area, revives the temple. His residence becomes the temple's mountain name, and the temple is renamed Tōfuku-ji Temple (Kōnan-ku, Yokohama) after his Buddhist name."
+  }
+ ],
+ "retranslated": 2
 }

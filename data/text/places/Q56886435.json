@@ -1,7 +1,7 @@
 {
  "place_id": "Q56886435",
  "name_ja": "郊戸八幡宮",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "伝承では、860年（貞観2年）に京都の石清水八幡宮から祭神をむかえて創建されたといわれている。一方、「飯田記」では1188年（文治4年）創建とされている。",
-   "en": "According to tradition, the shrine was founded in 860 by enshrining a deity from a shrine in Kyōto. Meanwhile, an Iida record dates its founding to 1188.",
+   "en": null,
    "quotes": [
     "伝承では、860年（貞観2年）に、京都の石清水八幡宮から祭神をむかえて創建されたといわれている。",
     "「飯田記」では1188年（文治4年）創建とされている。"
@@ -48,7 +48,7 @@
   },
   {
    "ja": "近世に入ると、京極氏、小笠原氏、脇坂氏、堀氏の歴代領主に厚く保護を加えられ、神社が保たれるようになった。1841年（天保12年）には吉田家より神社号を受け、「郊戸神社」となる。",
-   "en": "In the early modern period, successive lords of several feudal families gave the shrine strong protection, so it was kept going. In 1841, the Yoshida family granted it the title of shrine, and it was renamed with a shorter name.",
+   "en": "In the early modern period, successive feudal lords of the domain give the shrine strong protection, so it is maintained. In 1841, it receives the shrine title from a noble family and becomes a shrine under a new name.",
    "quotes": [
     "近世に入ると京極氏、小笠原氏、脇坂氏、堀氏の歴代領主に厚く保護を加えられ神社が保たれるようになった。",
     "1841年（天保12年）吉田家より神社号を受け、「郊戸神社」となる。"
@@ -65,5 +65,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to tradition, the shrine was founded in 860 (Jōgan 2) by inviting a deity from a major shrine in Kyoto. Meanwhile, a local record states that it was founded in 1188."
+  }
+ ],
+ "retranslated": 2
 }

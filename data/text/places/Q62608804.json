@@ -1,7 +1,7 @@
 {
  "place_id": "Q62608804",
  "name_ja": "阿波池田うだつの家・たばこ資料館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "阿波池田は葉たばこの集積地として栄える。",
-   "en": "Awa-Ikeda serves as a collection hub for leaf tobacco.",
+   "en": "This town prospers as a hub for collecting leaf tobacco.",
    "quotes": [
     "三好郡における行政や経済の中心である阿波池田は葉たばこの集積地として栄えた。"
    ],
@@ -61,5 +61,15 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "資料館",
+    "en": "Shiryōkan"
+   }
+  }
+ ],
+ "retranslated": 2
 }

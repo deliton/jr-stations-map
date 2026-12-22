@@ -1,7 +1,7 @@
 {
  "place_id": "Q11371509",
  "name_ja": "二宮神社 (成田市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "二宮神社は古くは二ノ宮埴生大明神と称した。松崎村、大竹村、宝田村、上福田村、下福田村など5ヵ村の郷社であった。",
-   "en": "Ninomiya Shrine was once known by an older name. It is the village shrine of five villages, including Matsuzaki, Ōtake and other villages.",
+   "en": null,
    "quotes": [
     "古くは二ノ宮埴生大明神と称した。",
     "松崎村、大竹村、宝田村、上福田村、下福田村の5ヵ村の郷社であった。"
@@ -47,12 +47,19 @@
   },
   {
    "ja": "明治元年（1868年）に二宮神社は二ノ宮埴生神社と改称される。",
-   "en": "In 1868, Ninomiya Shrine was renamed Ninomiya Habu Shrine.",
+   "en": "In 1868, Ninomiya Shrine is renamed to another name.",
    "quotes": [
     "明治元年（1868年）、二ノ宮埴生神社と改称された。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ninomiya Shrine was formerly known by an older name. It was a gōsha-ranked shrine for five villages, including Ōtake and others."
+  }
+ ],
+ "retranslated": 2
 }

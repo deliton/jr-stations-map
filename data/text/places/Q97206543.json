@@ -1,7 +1,7 @@
 {
  "place_id": "Q97206543",
  "name_ja": "天祖神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "天祖神社は創建年代が不明であるが、葛西御厨の成立（1165年）以降に創建されたと推測される。天祖神社は上平井村の鎮守であった。",
-   "en": "Tenso Shrine's founding date is unknown, but it is presumed to have been founded after the Mikuriya estate was established in 1165. Tenso Shrine was the guardian shrine of Upper Hirai village.",
+   "en": null,
    "quotes": [
     "創建年代は不明であるが、葛西御厨の成立（1165年）以降に創建されたと推測される。",
     "上平井村の鎮守であった。"
@@ -39,12 +39,19 @@
   },
   {
    "ja": "天祖神社では戦前に観音菩薩像が出土しており、現在は別当寺であった東光寺に安置されている。",
-   "en": "Before the war, a statue of the Kannon Bodhisattva was unearthed at Tenso Shrine, and it is now enshrined at Tōkōji, the temple that once administered the shrine.",
+   "en": "A statue of the Bodhisattva Kannon was unearthed at Tenso Shrine before the war, and it is now enshrined at Tokko-ji, which was once its administering temple.",
    "quotes": [
     "また戦前に観音菩薩像が出土しており、現在は別当寺であった東光寺に安置されている。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Tenso Shrine's founding date is unknown, but it is presumed to have been founded after the establishment of Kasai Mikuriya in 1165. Tenso Shrine was the guardian shrine of Kamihirai Village."
+  }
+ ],
+ "retranslated": 2
 }

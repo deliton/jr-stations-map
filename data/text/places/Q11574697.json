@@ -1,7 +1,7 @@
 {
  "place_id": "Q11574697",
  "name_ja": "生瀬皇太神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "生瀬皇太神社は寛元元年（1243年）の創立と伝えられる。文明5年（1473年）に兵火にあうが、天文16年（1547年）、細川時元により再建される。",
-   "en": "Namaze Kōtai Shrine is said to have been founded in 1243. It was destroyed by fire in 1473 during warfare, and was rebuilt in 1547 by Hosokawa Tokitoshi.",
+   "en": "Namaze Kōtai Shrine is said to have been founded in 1243 (Kangen 1). It was destroyed by fire in war in 1473 (Bunmei 5), but was rebuilt by Hosokawa Tokitoshi in 1547 (Tenbun 16).",
    "quotes": [
     "寛元元年（1243年）の創立と伝えられる。",
     "文明5年（1473年）兵火にあうが、天文16年（1547年）、細川時元により再建される。"
@@ -47,5 +47,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "生瀬皇太神社",
+    "en": "Namaze Kōtai Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In the Tensho period (late 16th century), it was burned again during Hashiba Hideyoshi's attack on Bessho Nagaharu, but was rebuilt in 1626 (Kan'ei 3). Before the Taisho era it was called \"Kōtai Shrine,\" but in 1927 (Shōwa 2) it was renamed to its current name."
+  }
+ ],
+ "retranslated": 2
 }

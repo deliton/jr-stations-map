@@ -1,7 +1,7 @@
 {
  "place_id": "Q97165484",
  "name_ja": "本立寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -46,12 +46,24 @@
   },
   {
    "ja": "1687年（貞享4年）、江戸幕府の寺院整理政策により、本立寺は恵性寺を廃寺にする代わりに移転して当地で寺院を維持することになった。",
-   "en": null,
+   "en": "In 1687, under the Edo shogunate's temple consolidation policy, Honryū-ji Temple relocated to this site and maintained its temple here in exchange for abolishing Keisei-ji Temple.",
    "quotes": [
     "1687年（貞享4年）、江戸幕府の寺院整理政策により、恵性寺を廃寺にする代わりに、本立寺を移転させて引き続き当地で寺院を維持することになった。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Honryū-ji Temple was founded by Nisshō in 1597."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Honryū-ji Temple was originally located in Kamimeguro Village, but as the temple's fortunes declined, it was concurrently managed by the head priest of Keisei-ji Temple, which was at its present location."
+  }
+ ],
+ "retranslated": 2
 }

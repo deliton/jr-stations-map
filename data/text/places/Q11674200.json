@@ -1,7 +1,7 @@
 {
  "place_id": "Q11674200",
  "name_ja": "鮫洲八幡神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "当地は古くは御林町と呼ばれた漁師町である。当神社は古くは御林八幡宮と称せられた。",
-   "en": "The area was once a fishing town called Ohayashi Town. This shrine was once called Yahata Shrine of Ohayashi Town.",
+   "en": null,
    "quotes": [
     "当地は古くは御林町（おはやしまち）と呼ばれた漁師町だった。",
     "当神社は古くは御林八幡宮と称せられた。"
@@ -62,5 +62,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "This area was once called Ohayashi-machi, a fishing town. The shrine was once known as Ohayashi Hachiman-gū."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11568951",
  "name_ja": "熊野神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "熊野神社は江戸時代には熊野十二所権現社と呼ばれていた。",
-   "en": "During the Edo period, Kumano Shrine was called Kumano Jūnisho Gongen Shrine.",
+   "en": "During the Edo period, Kumano Shrine was called by an older name meaning the Twelve Gongen of Kumano.",
    "quotes": [
     "江戸時代には熊野十二所権現社と呼ばれていた。"
    ],
@@ -54,5 +54,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊邪那美大神",
+    "en": "Izanami no Ōkami"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kumano Shrine is said to have been founded between 1394 and 1428 by Suzuki Kurō, a merchant from Kii in the Muromachi period. One theory gives 1403 as the founding year, when Suzuki Kurō is said to have enshrined all twelve Gongen of the three Kumano shrines."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "After the Meiji Restoration, Kumano Shrine enshrined a second kami and Izanami no Ōkami as its main deities, and its name was changed to Kumano Shrine."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11651666",
  "name_ja": "長存寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "長存寺は1445年に新潟県三条市の本成寺3世である日存により創建されたとされる。",
-   "en": null,
+   "en": "Chōson-ji Temple is said to have been founded in 1445 by Nichizon, the third abbot of Honsei-ji Temple in Sanjō, Niigata Prefecture.",
    "quotes": [
     "1445年（文安5年）新潟県三条市の本成寺3世である日存により創建されたとされる。"
    ],
@@ -53,5 +53,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Chōson-ji Temple was originally a Tendai temple called Jisshō-bō, and in 1445 it converted to the Hokke sect."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Chōson-ji Temple was renamed after Udono Chōson, of the Udono family of Shimo-no-Gō, who took faith in the temple in 1518 and passed away."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11355522",
  "name_ja": "三明寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "寺伝によれば、702年（大宝2年）に文武天皇が三河国に行幸した折、この地で病にかかったが弁財天の霊験で全快した。その後、大和の僧・覚淵に命じて堂宇を建立したのが始まりである。",
-   "en": "According to temple tradition, in 702 an emperor visits the former province of Mikawa and falls ill there, then recovers fully through the miraculous power of Benzaiten. He then orders a monk from Yamato to build the first hall, which marks the start of the temple.",
+   "en": null,
    "quotes": [
     "寺伝によれば、702年（大宝2年）、文武天皇が三河国に行幸の折、この地で病にかかったが、弁財天の霊験で全快したことから、大和の僧・覚淵に命じて堂宇を建立したのが始まりという。"
    ],
@@ -64,5 +64,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to temple tradition, in 702 (the second year of Taihō), when Emperor Monmu visited Mikawa Province, he fell ill here and was fully cured through the miraculous power of Benzaiten. Afterward, he ordered the monk Kakuen of Yamato to build the hall, which marked the beginning of the temple."
+  }
+ ],
+ "retranslated": 2
 }

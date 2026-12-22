@@ -1,7 +1,7 @@
 {
  "place_id": "Q11552243",
  "name_ja": "池袋氷川神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "池袋氷川神社の鎮座した年代は不詳である。",
-   "en": "The year Ikebukuro Hikawa Shrine was established is unknown.",
+   "en": "The year the Ikebukuro Hikawa Shrine was established is unknown.",
    "quotes": [
     "鎮座した年代は不詳だが、天保元年（1830年）に発行された『新編武蔵風土記稿』の池袋村の項に「氷川社 村の鎮守」の記述があり、それ以前の創建であるとみられる。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "天保元年（1830年）に発行された『新編武蔵風土記稿』に池袋村の鎮守として記述がある。",
-   "en": "In the Tenpo 1 (1830) Shinpen Musashi Fudoki Ko, it is described as the guardian shrine of Ikebukuro Village.",
+   "en": null,
    "quotes": [
     "天保元年（1830年）に発行された『新編武蔵風土記稿』の池袋村の項に「氷川社 村の鎮守」の記述があり、それ以前の創建であるとみられる。"
    ],
@@ -61,5 +61,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The 1830 edition of the Shinpen Musashi Fudoki Kō records it as the guardian shrine of Ikebukuro Village."
+  }
+ ],
+ "retranslated": 2
 }

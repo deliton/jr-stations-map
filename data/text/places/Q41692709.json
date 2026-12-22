@@ -1,7 +1,7 @@
 {
  "place_id": "Q41692709",
  "name_ja": "久昌寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -29,7 +29,7 @@
  "history": [
   {
    "ja": "久昌寺は創建が不詳である。巣納谷白山神社の神宮寺として真言宗の寺院であったが、江戸時代に入って無住となり衰微した。",
-   "en": "The founding date of Kyūshō-ji Temple is unknown. It was a Shingon temple serving as the Jingūji of a local shrine, but it became unattended in the Edo period and declined.",
+   "en": null,
    "quotes": [
     "創建については不詳であるが、巣納谷白山神社の神宮寺として真言宗の寺院であったものが、江戸時代に入って無住となり衰微した。"
    ],
@@ -54,5 +54,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kyūshō-ji Temple's founding date is unknown. It was a Shingon sect temple serving as the jingūji of a local shrine, but after entering the Edo period it lost its resident priest and declined."
+  }
+ ],
+ "retranslated": 2
 }

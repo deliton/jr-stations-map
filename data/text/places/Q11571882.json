@@ -1,7 +1,7 @@
 {
  "place_id": "Q11571882",
  "name_ja": "猪名野神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "猪名野神社は、言い伝えによれば孝徳天皇の時代に猪名寺に創建され、延喜4年（904年）に現在地に遷座したという。",
-   "en": "According to tradition, Inano Shrine was founded at Inadera in the reign of an emperor and moved to its present site in 904.",
+   "en": null,
    "quotes": [
     "言い伝えによれば、孝徳天皇の時代に猪名寺（現・尼崎市猪名寺）に創建されていたものが、延喜4年（904年）に現在地に遷座したという。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "戦国時代に荒木村重が伊丹城を有岡城に大改造し、猪名野神社は有岡城の総構えの一部として取り込まれる。境内には「岸の砦」が築かれ、有岡城の戦いの際には渡辺勘大夫が守っていたが、最後は陥落している。",
-   "en": "In the Sengoku period, the warlord Araki greatly remodels Itami Castle into a larger castle, and Inano Shrine is incorporated into its outer defenses. Within the shrine grounds a fort is built, which a retainer defends during the battle of the castle, though it finally falls.",
+   "en": "In the Sengoku period, a warlord greatly rebuilds Itami Castle into the castle, and the shrine is taken in as part of the castle's outer defenses. A fort is built within the shrine grounds, and during the battle of the castle a samurai defends it, but it finally falls.",
    "quotes": [
     "戦国時代には荒木村重が居城である伊丹城を総構えを持った有岡城に大改造したが、その際当社は有岡城の総構えの一部として取り込まれた。",
     "当社の境内に有岡城最北端の砦である「岸の砦」が築かれ、有岡城の戦いの際には渡辺勘大夫が守っていたが、最後は陥落している。"
@@ -63,5 +63,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to legend, the shrine is founded at an earlier temple, Inadera, during the reign of Emperor Kōtoku, and it moves to its present site in 904."
+  }
+ ],
+ "retranslated": 2
 }

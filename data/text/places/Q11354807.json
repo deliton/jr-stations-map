@@ -1,7 +1,7 @@
 {
  "place_id": "Q11354807",
  "name_ja": "三城城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "1564年、大村氏は大村館から三城城に移る。キリシタン大名の大村純忠が本格的な城郭を造営し、築城が成った。",
-   "en": null,
+   "en": "In 1564 the Ōmura clan moves from Ōmura Palace to Sanjō Castle. The Christian daimyo Ōmura Sumitada builds a full-scale castle fortress, and the castle is completed.",
    "quotes": [
     "大村氏はそれまで中世からの大村館（城の北西、乾馬場町付近）に居していたが、キリシタン大名としても知られる大村純忠がこの地に本格的な城郭を造営することとし、1564年（永禄7年）に築城成った三城城に移った。"
    ],
@@ -39,7 +39,7 @@
   },
   {
    "ja": "1572年、後藤貴明や西郷氏、松浦氏らに城が包囲される。大村純忠らは寡兵ながら持ちこたえ、援軍を待って包囲を解かせる。",
-   "en": "In 1572, the castle is surrounded by a Gotō lord and other clans. The Ōmura lord and his allies hold out with a small force and wait for reinforcements, which force the siege to be lifted.",
+   "en": null,
    "quotes": [
     "1572年（元亀3年）には純忠と対立していた武雄領主の後藤貴明、諫早の西郷氏、平戸の松浦氏らに城を包囲されたが純忠以下寡兵ながら持ちこたえ、援軍を待って包囲を解かせたことがあった。"
    ],
@@ -55,5 +55,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大村",
+    "en": "Ōmura"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1572 the castle is besieged by Gotō Takaaki, the Saigō clan, the Matsura clan and others. Ōmura Sumitada and his men hold out despite being outnumbered, wait for reinforcements, and force the besiegers to lift the siege."
+  }
+ ],
+ "retranslated": 2
 }

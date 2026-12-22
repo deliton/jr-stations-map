@@ -1,7 +1,7 @@
 {
  "place_id": "Q30929439",
  "name_ja": "真宗寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -37,7 +37,7 @@
   },
   {
    "ja": "真宗寺は1542年（天文11年）に古川町へ移転した。その後、金森氏が飛騨の領主になると、新しく作られた町である現在地に移転した。",
-   "en": "Shinshū-ji Temple moved to Furukawa Town in 1542. Afterward, when a local clan became the lord of the region, it moved to its present site, a newly created town.",
+   "en": null,
    "quotes": [
     "天文11年（1542年）には古川町に移転したが、金森氏が飛騨の領主になると新しく作られた町である現在地に移転した。"
    ],
@@ -45,7 +45,7 @@
   },
   {
    "ja": "真宗寺は1706年（宝永3年）に大谷派から本願寺派に転派した。1904年（明治37年）の古川大火では、輪転蔵を遺して伽藍が焼失した。",
-   "en": "Shinshū-ji Temple switched from the Ōtani school to the Hongan-ji school in 1706. In the 1904 Furukawa fire, the revolving sutra repository survived while the main temple buildings burned down.",
+   "en": null,
    "quotes": [
     "浄土真宗の東西分立において大谷派に属していたが、宝永3年（1706年）転派して本願寺派となった。",
     "明治37年（1904年）に起きた古川大火によって輪転蔵を遺して伽藍が焼失する。"
@@ -61,5 +61,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Shinshū-ji Temple moved to Furukawa Town in 1542. Later, when the Kanamori clan became lords of Hida, it moved to its present site, a newly built town."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Shinshū-ji Temple switched from the Ōtani branch to the Hongwanji branch in 1706. In the Furukawa great fire of 1904, the main temple buildings burned down, but the revolving sutra repository survived."
+  }
+ ],
+ "retranslated": 2
 }

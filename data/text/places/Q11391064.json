@@ -1,7 +1,7 @@
 {
  "place_id": "Q11391064",
  "name_ja": "八幡神社 (かほく市森)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,12 +38,27 @@
   },
   {
    "ja": "八幡神社はかほく市横山の賀茂神社の末社であるという。",
-   "en": "Hachiman Shrine is said to be a branch shrine of a shrine in Yokoyama, Kahoku.",
+   "en": null,
    "quotes": [
     "かほく市横山の賀茂神社の末社だという。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "八幡神社",
+    "en": "Hachiman"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hachiman Shrine is said to be a branch shrine of a shrine in a district of Kahoku."
+  }
+ ],
+ "retranslated": 2
 }

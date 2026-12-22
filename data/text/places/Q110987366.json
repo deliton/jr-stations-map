@@ -1,7 +1,7 @@
 {
  "place_id": "Q110987366",
  "name_ja": "熊野神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "熊野神社は鶴見川や六郷川の洪水により社殿がたびたび毀損し、街道整備で幾度か遷座した。明治5年（1872年）に東海道線敷設のため元宮付近から八幡神社のあった当地へ遷座した。",
-   "en": "Kumano Shrine was often damaged by floods from nearby rivers, and it was moved several times when the highways were improved. In 1872, it was moved from near its original site to this site, where Yahata Shrine had stood, because the Tōkaidō Line was being built.",
+   "en": null,
    "quotes": [
     "鶴見川や六郷川の洪水によりたびたび社殿が毀損、街道整備で幾度か遷座し、明治5年（1872年）に東海道線敷設のため元宮付近から八幡神社のあった当地へ遷座、現在に至る。"
    ],
@@ -55,5 +55,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kumano Shrine was repeatedly damaged by floods of the Tsurumi and Rokugō rivers, and was moved several times during road improvements. In 1872, the shrine was moved from near its former site to the present location, where Hachiman Shrine had stood, to make way for the Tōkaidō Line."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kumano Shrine was designated a shrine receiving offerings of food and cloth from the state in 1919. The main shrine building collapsed in the Great Kantō Earthquake, but it was rebuilt."
+  }
+ ],
+ "retranslated": 2
 }

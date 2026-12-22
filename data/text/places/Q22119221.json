@@ -1,7 +1,7 @@
 {
  "place_id": "Q22119221",
  "name_ja": "大神宮神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "大神宮神社は平安時代に創建された。岩村田の寺社としては最古とされる。",
-   "en": "Daijingu Shrine is founded in the Heian period. It is regarded as the oldest temple or shrine in Iwamurada.",
+   "en": "Daijingu Shrine was founded in the Heian period. It is said to be the oldest temple or shrine in Iwamurata.",
    "quotes": [
     "平安時代創建。",
     "岩村田の寺社としては最古とされる。"
@@ -47,12 +47,19 @@
   },
   {
    "ja": "境内社の「天神宮」は、稲荷町天神堂地籍にあった仏堂の「天神堂」が明治初め頃に神式の「天神宮」としてまつられるようになったものである。",
-   "en": "The subsidiary shrine on the grounds is a Shinto-style shrine dedicated to Tenjin. It originates from a Buddhist hall in the Inari Town area that began to be enshrined in Shinto style in the early Meiji period.",
+   "en": null,
    "quotes": [
     "境内社「天神宮」については稲荷町天神堂地籍にあった仏堂の「天神堂」が明治初め頃に神式の「天神宮」としてまつられるようになったものである。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The subordinate shrine Tenjingu began as the Buddhist hall Tenjindō, which stood on the Inarimachi Tenjindō site; in the early Meiji period it came to be enshrined as Tenjingu in the Shinto style."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11568939",
  "name_ja": "熊野社 (名古屋市中村区)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -54,5 +54,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "熊野社",
+    "en": "Kumano Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kumano Shrine is a shrine said to have been founded in September 1712. Its main enshrined deity is Izanami no Kami."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kumano Shrine was ranked as a village shrine in 1871. Kumano Shrine was designated as a shrine receiving offerings of sacred food and cloth in October 1928, but in November 1946 it became a religious corporation."
+  }
+ ],
+ "retranslated": 2
 }

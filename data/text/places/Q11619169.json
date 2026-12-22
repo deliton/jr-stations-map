@@ -1,7 +1,7 @@
 {
  "place_id": "Q11619169",
  "name_ja": "菅原天満宮 (大阪市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -48,7 +48,7 @@
   },
   {
    "ja": "明治5年（1872年）に村社となる。明治21年（1888年）には新家村が菅原村に改称である。明治35年（1902年）に淀川改良工事のため現在地に移転した。",
-   "en": "Became a village shrine in 1872. In 1888, Shinge Village was renamed as another village. In 1902, it moved to its present site for river improvement works on the Yodo River.",
+   "en": "It became a village shrine in 1872. In 1888 the village was renamed. In 1902 the shrine moved to its present site because of river improvement works on a major river.",
    "quotes": [
     "明治5年（1872年）村社。",
     "明治21年（1888年）には新家村が菅原村に改称。",
@@ -65,5 +65,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "菅原天満宮",
+    "en": "Sugawara Tenmangū"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Sugawara Tenmangū was enshrined in the 1600s, when a village was established on land reclaimed from an old waterway. The waterway had been dug to carry water from a major river to another river, but it was later filled in with earth dredged from Nakatsugawa, a river also known by a second name."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11589483",
  "name_ja": "神宮寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "かつて三河国吉田の地には荒廃した禅寺の長禅寺があった。慶長元年（1596年）に羽頭神社別当の重信法印が長禅寺を再建して神宮寺と改名し、天台宗に改めた。",
-   "en": "A dilapidated Zen temple stands at the site of Yoshida in the former province of Mikawa. In 1596, a senior priest of Hazu Shrine rebuilds the temple, renames it Jingu-ji (Toyohashi), and changes it to the Tendai sect.",
+   "en": null,
    "quotes": [
     "かつて三河国吉田の地に長禅寺という荒廃した禅寺があったという。",
     "ここに尾張国知多郡師崎（現在の同県知多郡南知多町で、かつて廃藩置県後に額田県に所属）の羽頭（はず）神社別当の重信法印が荒れ寺の長禅寺を再建して神宮寺と改名し妙法蓮華経を根本経典とする天台宗に改めた。",
@@ -40,7 +40,7 @@
   },
   {
    "ja": "近世に入り、神宮寺は東叡山寛永寺の末寺となる。三河吉田藩主の小笠原山城守長矩が、神宮寺を吉田三ヶ寺に列した。",
-   "en": "In the early modern period, Jingu-ji becomes a branch temple of a major temple in Edo. The lord of the Yoshida domain in Mikawa includes Jingu-ji among the three temples of Yoshida.",
+   "en": "In the early modern period, Jingu-ji (Toyohashi) became a branch temple of a major temple in Ueno. The lord of the Mikawa Yoshida domain, Ogasawara Yamashiro-no-kami Naganori, placed Jingu-ji (Toyohashi) among the three temples of Yoshida.",
    "quotes": [
     "近世に至り、江戸城の鬼門鎮護のために建立され徳川将軍家菩提寺となった東叡山寛永寺（東京都台東区上野）の末寺となる。",
     "三河吉田藩主小笠原山城守長矩（幕府の寺社奉行）は当寺院を吉田三ヶ寺に列した。"
@@ -56,5 +56,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Formerly, a ruined Zen temple stood on the land of Yoshida in Mikawa Province. In 1596, a priest who held the rank of Hōin and served as superintendent of Hazu Shrine rebuilt the temple, renamed it Jingu-ji (Toyohashi), and changed its affiliation to the Tendai sect."
+  }
+ ],
+ "retranslated": 2
 }

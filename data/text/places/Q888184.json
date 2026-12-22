@@ -1,7 +1,7 @@
 {
  "place_id": "Q888184",
  "name_ja": "日前神宮・國懸神宮",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -49,7 +49,7 @@
   },
   {
    "ja": "『延喜式神名帳』では名神大社に列し、紀伊国一宮とされた。1585年（天正13年）に豊臣秀吉に攻め込まれ、社領が没収された。",
-   "en": "It was listed as a named great shrine in the shrine register of an early classical law code and was counted as the first-ranked shrine of Kii Province. In 1585 it was attacked by a major warlord, and its shrine lands were confiscated.",
+   "en": null,
    "quotes": [
     "『延喜式神名帳』では名神大社に列し、紀伊国一宮とされた。",
     "天正13年（1585年）に豊臣秀吉に攻め込まれ、社領が没収された。"
@@ -68,5 +68,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the Engishiki Shinmeichō it was ranked among the named major shrines and designated the ichinomiya of Kii Province. In 1585 (Tenshō 13) it was attacked by Toyotomi Hideyoshi, and its shrine lands were confiscated."
+  }
+ ],
+ "retranslated": 2
 }

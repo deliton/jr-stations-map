@@ -1,7 +1,7 @@
 {
  "place_id": "Q85880647",
  "name_ja": "日吉神社石祠",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "日吉神社石祠の屋根の正面には「永正十七」の文字が刻まれており、16世紀にはすでに津知村があったと考えられている。",
-   "en": "The front of the roof of the Hiyoshi Shrine Stone Hokora bears an inscription dated 1520, and it is believed that a village already existed here in the 16th century.",
+   "en": null,
    "quotes": [
     "石祠の屋根の正面には、「永正十七」の文字が刻まれており、16世紀にはすでに津知村があったと考えられている。"
    ],
@@ -38,12 +38,19 @@
   },
   {
    "ja": "日吉神社石祠は芦屋市指定文化財第6号に指定されている。",
-   "en": "The Hiyoshi Shrine Stone Hokora is designated as Cultural Property No. 6 of Ashiya.",
+   "en": "The Hiyoshi Shrine Stone Hokora is designated as Ashiya City Designated Cultural Property No. 6.",
    "quotes": [
     "芦屋市指定文化財第6号に指定されている。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "Japanese left in English",
+   "item": "The front of the roof of the Hiyoshi Shrine Stone Hokora bears the inscription 永正十七, and it is thought that Tsuchi Village already existed in the 16th century."
+  }
+ ],
+ "retranslated": 2
 }

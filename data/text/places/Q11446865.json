@@ -1,7 +1,7 @@
 {
  "place_id": "Q11446865",
  "name_ja": "妙喜庵",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -29,7 +29,7 @@
  "history": [
   {
    "ja": "妙喜庵は室町時代の明応年間（1492年 - 1501年）に開創された。開山は東福寺開創聖一国師法嗣・春嶽士芳である。",
-   "en": "Myōki-an Temple was founded during the Muromachi period, between 1492 and 1501. Its founding abbot was a Dharma heir of the founder of Tōfukuji.",
+   "en": null,
    "quotes": [
     "室町時代の明応年間（1492年 - 1501年）の開創。開山は東福寺開創聖一国師法嗣・春嶽士芳。"
    ],
@@ -37,7 +37,7 @@
   },
   {
    "ja": "江戸時代には一時地蔵寺の塔頭であったが、現在は臨済宗東福寺派に属する。連歌師山崎宗鑑の屋敷を寺庵に改めたとの伝えもあるが、開山の春嶽は永正6年（1510年）にすでに没している。",
-   "en": "During the Edo period, it was for a time a subtemple of another temple, but it now belongs to the Tōfukuji branch of the Rinzai sect. There is also a tradition that it was converted from the residence of a renga poet into a temple, but its founding abbot had already died by 1510.",
+   "en": null,
    "quotes": [
     "江戸時代一時地蔵寺の塔頭であったが、現在は臨済宗東福寺派に属する。",
     "連歌師の山崎宗鑑の屋敷（對月庵）を宗鑑が退去した（大永3年（1524年）ごろ）後寺庵に改めたとの伝えもあるが、春嶽は永正6年（1510年）にすでに没している。"
@@ -53,5 +53,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "妙喜庵",
+    "en": "Myōki-an"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Myōki-an Temple was founded during the Meiō era of the Muromachi period (1492–1501). Its founder was Shungaku Shiho, a Dharma heir of Shōichi Kokushi, who founded Tōfuku-ji."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the Edo period it was for a time a subtemple of Jizō-ji, but it now belongs to the Tōfuku-ji branch of the Rinzai school. There is also a tradition that it was converted from the residence of the renga poet Yamazaki Sōkan into a temple, but the founder Shungaku had already died in 1510 (Eishō 6)."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11400953",
  "name_ja": "北九州市立いのちのたび博物館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "1975年に北九州市立歴史博物館が開館する。1981年には北九州市立自然史博物館が八幡駅ビルの仮施設で開館し、1983年には北九州市立考古博物館が小倉北区金田一丁目に開館する。",
-   "en": "In 1975, a city-run history museum opens. In 1981, a city-run natural history museum opens in a temporary facility in the Yahata Station building, and in 1983, a city-run archaeology museum opens in Kita Ward, Kokura.",
+   "en": "A city history museum opens in 1975. In 1981, a city natural history museum opens in temporary facilities in the Yahata Station building, and in 1983 a city archaeology museum opens in Kitakyushu.",
    "quotes": [
     "1975年（昭和50年）8月1日 - 北九州市立歴史博物館開館",
     "1981年（昭和56年）5月2日 - 北九州市立自然史博物館が八幡駅ビルの 2・3・4 階を仮施設として開館",
@@ -59,5 +59,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "北九州市立自然史・歴史博物館",
+    "en": "Kitakyūshū Shiritsu Shizenshi Rekishi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1996, a city committee reviewing a cultural facilities plan for a former steelworks district reports the Shine Museum concept. Based on this concept, three museums are consolidated, and a new museum is built on part of a former Nippon Steel steelworks site. On November 3, 2002, the Kitakyūshū Shiritsu Shizenshi Rekishi Museum opens."
+  }
+ ],
+ "retranslated": 2
 }

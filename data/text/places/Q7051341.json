@@ -1,7 +1,7 @@
 {
  "place_id": "Q7051341",
  "name_ja": "ノリタケの森",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "ノリタケの前身である日本陶器合名会社が1904年に設立される。名古屋市西区則武新町の工場で食器の製造が行なわれる。",
-   "en": "Noritake's predecessor, a partnership company, is founded in 1904. Tableware production takes place at its factory in Shinmachi, Nagoya.",
+   "en": null,
    "quotes": [
     "ノリタケの前身である日本陶器合名会社は、1904年（明治37年）に森村市左衛門らによって設立された。",
     "名古屋市西区則武新町にある工場で食器の製造が行なわれた。"
@@ -40,7 +40,7 @@
   },
   {
    "ja": "製造体制の変化により当地での食器製造が終わり、赤レンガ製の工場の建物群が残る。1970年代後半には当地に日本初のドーム球場を建設する計画が持ち上がるが、資金や騒音などの課題や名古屋五輪招致失敗による採算の問題から立ち消えとなる。",
-   "en": "Changes in the production system end tableware manufacturing on the site, and a group of red-brick factory buildings remains. In the late 1970s, a plan to build Japan's first dome stadium on the site emerges, but it falls through due to problems with funding, noise, and profitability after the failed bid to host the Nagoya Olympics.",
+   "en": "Due to changes in the production system, tableware production here ends, and a group of red-brick factory buildings remains. In the late 1970s, a plan to build Japan's first domed stadium here emerges, but it is dropped due to issues such as funding and noise, and profitability problems after the failed bid to host the Nagoya Olympics.",
    "quotes": [
     "やがて製造体制の変化とともに当地での食器製造が終わり、赤レンガ製の工場の建物群が残っていた。",
     "1970年代後半、当地に日本初のドーム球場としてノリタケドームを建設する計画が持ち上がったことがあったが、資金や騒音といった課題に加え、名古屋五輪招致失敗により採算も課題となり、計画は立ち消えとなった（ナゴヤドーム#備考も参照）。"
@@ -66,5 +66,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Noritake's predecessor, a partnership company, is established in 1904. Tableware is produced at a factory in Nagoya City."
+  }
+ ],
+ "retranslated": 2
 }

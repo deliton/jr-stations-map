@@ -1,7 +1,7 @@
 {
  "place_id": "Q11665162",
  "name_ja": "願泉寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "寺伝では、推古天皇11年（603年）に小野妹子の8男、多嘉麿義持（永証）により創建されたという。鎌倉時代には天台宗に属し、木津山 無量寿寺と号した。",
-   "en": "According to temple tradition, it was founded in 603 by the eighth son of a court envoy. During the Kamakura period it belonged to the Tendai sect and was known as Mount Kizu, under a second temple name.",
+   "en": null,
    "quotes": [
     "寺伝では、推古天皇11年（603年）に小野妹子の8男、多嘉麿義持（永証）により創建されたという。",
     "鎌倉時代には天台宗に属し、木津山 無量寿寺と号した。"
@@ -56,7 +56,7 @@
   },
   {
    "ja": "定龍は千利休門下であり、豊臣秀吉からも厚遇され、伊達政宗が弟子となった。第二次大戦前には伊達政宗が寄進した書院や茶室があったが、1945年戦災で焼失した。相阿弥作と言われる枯山水の庭園は、戦災を免れ、現在大阪府の名勝となっている。",
-   "en": null,
+   "en": "The chief priest was a disciple of a famed tea master and was highly favored by a powerful ruler of the time, and a feudal lord of the Date clan became his disciple. Before World War II there was a study hall and tea room donated by the Date lord, but they burned in the wartime bombing in 1945. The dry landscape garden, said to be by an artist of the time, escaped the war and is now a Place of Scenic Beauty in Osaka Prefecture.",
    "quotes": [
     "定龍は千利休門下でもあり、豊臣秀吉からも厚遇され、伊達政宗が弟子となった。",
     "第二次大戦前には、当時国宝に指定されていた伊達政宗の寄進した書院や茶室があったが、1945年戦災で焼失した。",
@@ -65,5 +65,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to temple tradition, it was founded in 603 by the eighth son of an ancient diplomat, the Ono family's Imoko, and was then known as Mokuzan Muryōju-ji under a temple name during the Kamakura period when it belonged to the Tendai sect."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "At that time it stood several hundred meters northwest of its present site, but it was reduced to ashes in the Ōnin War, and in 1507 the chief priest of the time moved it to its current location."
+  }
+ ],
+ "retranslated": 2
 }

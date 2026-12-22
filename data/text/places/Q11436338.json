@@ -1,7 +1,7 @@
 {
  "place_id": "Q11436338",
  "name_ja": "大森城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "大森城は三間盆地の西端にある大森城山山頂に位置する城である。",
-   "en": "Ōmori Castle is located on the summit of the castle mountain at the western end of a basin.",
+   "en": null,
    "quotes": [
     "三間盆地の西端にある標高316mの大森城山山頂に位置する。"
    ],
@@ -46,7 +46,7 @@
   },
   {
    "ja": "大森城は永禄3年以降の大友氏および土佐一条氏の侵攻を防いだ。",
-   "en": "From 1560 onward, Ōmori Castle held off invasions by a rival clan and a clan from Tosa Province.",
+   "en": null,
    "quotes": [
     "伊予西園寺氏の旗下で奮闘し、永禄3年（1560年）以降の大友氏および同氏と結んだ土佐一条氏の侵攻を当城で防いだという。"
    ],
@@ -54,12 +54,24 @@
   },
   {
    "ja": "天正15年に戸田勝隆が伊予国に移封されるまで土居清良は大森城にいた。",
-   "en": "The castellan remained at Ōmori Castle until 1587, when a lord was transferred to another province.",
+   "en": "Doi Kiyoyoshi was at Ōmori Castle until 1587, when Toda Katsutaka was transferred to Iyo Province.",
    "quotes": [
     "天正15年（1587年）に戸田勝隆が伊予国に移封されるまで清良は当城にいた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōmori Castle is located on the summit of Ōmorijō Mountain at the western end of the Sanma Basin."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōmori Castle held off invasions by the Ōtomo clan and the Tosa Ichijō clan from 1560 onward."
+  }
+ ],
+ "retranslated": 2
 }

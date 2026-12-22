@@ -1,7 +1,7 @@
 {
  "place_id": "Q85883642",
  "name_ja": "西光寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -40,7 +40,7 @@
   },
   {
    "ja": "西光寺は青ノ山山麓で鍋屋道場と称されたが、細川頼之によって移転され、のちに荒廃したといわれている。",
-   "en": null,
+   "en": "Saikō-ji Temple was known locally by another name, a training-hall name, at the foot of a nearby mountain, but a regional military governor had it relocated, and it is said to have later fallen into ruin.",
    "quotes": [
     "その後、青ノ山山麓で鍋屋道場と称されたが、細川頼之によって移転され、のちに荒廃したといわれている。"
    ],
@@ -56,12 +56,19 @@
   },
   {
    "ja": "大阪石山合戦では多くの兵糧を本願寺に送ったとされる。",
-   "en": "During the Ishiyama War in Ōsaka, large amounts of military provisions were said to have been sent to the temple.",
+   "en": null,
    "quotes": [
     "大阪石山合戦では多くの兵糧を本願寺に送ったとされる。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Osaka battles, it is said to have sent large amounts of provisions to the head temple of the Jōdo Shinshu sect."
+  }
+ ],
+ "retranslated": 2
 }

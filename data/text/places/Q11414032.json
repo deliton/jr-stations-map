@@ -1,7 +1,7 @@
 {
  "place_id": "Q11414032",
  "name_ja": "吉田神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -42,7 +42,7 @@
   },
   {
    "ja": "国史での初見は承和13年（846年）である。吉田神が名神に列したと記されている。",
-   "en": "The earliest record in the national histories is from 846. It records that a Yoshida deity was ranked among the named shrines.",
+   "en": null,
    "quotes": [
     "国史での初見は承和13年（846年）で、従五位下勲八等の神階にある「吉田神」が名神に列したと記されている。"
    ],
@@ -58,7 +58,7 @@
   },
   {
    "ja": "吉田神社は明治6年（1873年）4月に県社に列した。昭和20年（1945年）には空襲で社殿全てが焼失した。昭和23年（1948年）に社殿が再建された。",
-   "en": "Yoshida Shrine was ranked as a prefectural shrine in April 1873. In 1945, all of its shrine buildings were destroyed by fire in an air raid. The shrine buildings were rebuilt in 1948.",
+   "en": "Yoshida Shrine was ranked as a prefectural shrine in April 1873, the 6th year of Meiji. In 1945, the 20th year of Shōwa, all of the shrine buildings were destroyed by air raids. In 1948, the 23rd year of Shōwa, the shrine buildings were rebuilt.",
    "quotes": [
     "明治維新後、明治6年（1873年）4月に近代社格制度において県社に列した。",
     "昭和20年（1945年）には、空襲で社殿全てが焼失した。昭和23年（1948年）に社殿が再建され、その後の改築・修理を経て現在に至っている。"
@@ -66,5 +66,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The first appearance in national history is in 846, the 13th year of Jōwa. It is recorded that Yoshida-no-kami was placed among the Myōjin shrines."
+  }
+ ],
+ "retranslated": 2
 }

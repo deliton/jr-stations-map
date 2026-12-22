@@ -1,7 +1,7 @@
 {
  "place_id": "Q17191791",
  "name_ja": "天津神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "天津神社は、江戸時代までは「天神宮」と呼ばれていたが、明治2年に現在の「天津神社」と改称した。",
-   "en": "Up to the Edo period, Amatsu Shrine is known by a different name, and in 1869 it is renamed Amatsu Shrine.",
+   "en": null,
    "quotes": [
     "江戸時代までは「天神宮」と呼ばれていたが、明治2年に現在の「天津神社」と改称した。"
    ],
@@ -46,7 +46,7 @@
   },
   {
    "ja": "天津神社は、領主の池田家から除地社領として1反8畝を賜ったといい、近代社格制度では村社に列した。",
-   "en": "Amatsu Shrine is said to have received 1 tan 8 se of exempt shrine land from its lord, the Ikeda family, and under the modern shrine rank system it is ranked as a village shrine.",
+   "en": "Amatsu Shrine is said to have received 1 tan 8 se of tax-exempt shrine land from the Ikeda family, its lords, and under the modern shrine rank system it was ranked as a village shrine.",
    "quotes": [
     "領主の池田家からは除地社領として1反8畝を賜ったという。",
     "また、近代社格制度では村社に列した。"
@@ -54,5 +54,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "天神社",
+    "en": "Tenjin Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Amatsu Shrine is considered to be the candidate for the shrine recorded as \"Tenjin Shrine\" in the mid-Heian register of shrines, where it is listed as a shrine of a former province."
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "Until the Edo period, Amatsu Shrine was known by a different name, and in 1869 (Meiji 2) it was renamed \"Amatsu Shrine\"."
+  }
+ ],
+ "retranslated": 2
 }

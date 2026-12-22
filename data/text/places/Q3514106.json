@@ -1,7 +1,7 @@
 {
  "place_id": "Q3514106",
  "name_ja": "退蔵院",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "応永11年（1404年）に越前国の国人・波多野重通が妙心寺3世・無因宗因を開山として千本通松原に創建する。",
-   "en": "In 1404, a local lord from a province, Hatano Shigemichi, founds a temple at Matsubara on Sembon Street, with Muin Sōin, the third abbot of a major Zen temple, as founding abbot.",
+   "en": null,
    "quotes": [
     "応永11年（1404年）に越前国の国人・波多野重通（はたのしげみち）が妙心寺3世・無因宗因（むいんそういん）を開山として千本通松原に創建する。"
    ],
@@ -53,5 +53,33 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "波多野重通",
+    "en": "Hatano Shigemichi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "無因宗因",
+    "en": "Muin Sōin"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1404, a local lord from a province, Hatano Shigemichi, founded Taizō-in at a site on a major street, with the third abbot of a major Zen temple, Muin Sōin, as its founding abbot."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Taizō-in, which burned down in the Ōnin War along with a major Zen temple, was revived by Kinen Zen'yu in 1597."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q1033333",
  "name_ja": "浜離宮恩賜庭園",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -36,7 +36,7 @@
  "history": [
   {
    "ja": "承応3年（1654年）8月が賜邸の通説の時期であり、徳川家光の三男綱重に海を埋め立てた土地が与えられる。綱重の邸地は甲府藩の下屋敷として整えられ、延宝年間に現在の地形と面積となる。",
-   "en": "The commonly accepted date for the grant is August 1654, when the third son of the shogun is given land reclaimed from the sea. His residence grounds are developed as the lower residence of the Kōfu Domain, and by around 1673 to 1681 they take their present shape and area.",
+   "en": null,
    "quotes": [
     "賜邸の時期には諸説があるが、通説では『御府内備考』の承応3年（1654年）8月が妥当とされている。",
     "これらから、3代将軍徳川家光の三男綱重が与えられた土地は、陸地ではなく海を埋立てた土地が与えられたことがわかる。",
@@ -46,7 +46,7 @@
   },
   {
    "ja": "宝永元年（1704年）12月、5代将軍綱吉が甲府宰相の綱豊を将軍の世子に迎える。甲府浜屋敷は御浜御殿と呼ばれるようになり、幕末まで徳川将軍家の庭となる。",
-   "en": "In December 1704, the fifth shogun welcomes the Lord of Kōfu as heir to the shogunate. The Kōfu seaside residence comes to be called the seaside palace and remains the garden of the Tokugawa shogunal family until the end of the shogunate.",
+   "en": null,
    "quotes": [
     "5代将軍綱吉には男子がいなかったので、綱吉は宝永元年（1704年）12月5日、甲府宰相の綱豊を将軍の世子にと江戸城に迎えた。",
     "甲府浜屋敷は「西之丸御用屋敷」と呼ばれ、その後御浜御殿（おまはごてん）と呼ばれるようになった。"
@@ -71,5 +71,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to the common account, the time when the land was granted was August 1654 (Jōō 3), when Tokugawa Ietsuna's third son Tsunashige received land reclaimed from the sea. Tsunashige's residence site was developed as a lower villa of the Kofu Domain, and by the Enpō era it took its present shape and area."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In December 1704 (Hōei 1), Tokugawa Tsunayoshi, the fifth shogun, welcomed Tsunatoyo, lord of Kofu, as heir to the shogunate. The Kofu seaside residence came to be called Onahama Gogoten and remained a garden of the Tokugawa shogun family until the end of the Edo period."
+  }
+ ],
+ "retranslated": 2
 }

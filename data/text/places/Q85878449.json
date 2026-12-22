@@ -1,7 +1,7 @@
 {
  "place_id": "Q85878449",
  "name_ja": "塩尻短歌館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "本館の建物は、郷原宿の旧家柳沢家から寄贈された明治元年（1868年）築の本棟造の二階建てである。",
-   "en": "The main building is a two-story structure in the traditional main-ridge style, built in 1868, and was donated by a long-established family of Gōbara post town.",
+   "en": null,
    "quotes": [
     "本館の建物は郷原宿の旧家柳沢家から寄贈された、明治元年（1868年）築の本棟造の二階建てで、平成21年（2009年）に国の登録有形文化財に登録された。"
    ],
@@ -54,5 +54,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The main building is a two-story honmune-style structure built in 1868 (Meiji 1), donated by the Yanagisawa family, an old household of Gōhara post town."
+  }
+ ],
+ "retranslated": 2
 }

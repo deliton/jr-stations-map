@@ -1,7 +1,7 @@
 {
  "place_id": "Q11660828",
  "name_ja": "霞城館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "霞城館の開館日は1978年（昭和53年）4月15日である。矢野勘治記念館の開館日は1992年（平成4年）10月22日である。",
-   "en": "Kajōkan's opening day is April 15, 1978. Yano Kanjikinenkan's opening day is October 22, 1992.",
+   "en": null,
    "quotes": [
     "開館日は霞城館が1978年（昭和53年）4月15日で、矢野勘治記念館が1992年（平成4年）10月22日。"
    ],
@@ -45,5 +45,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "矢野勘治記念館",
+    "en": "Yano Kanji Memorial Hall"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The opening date of Kajōkan is April 15, 1978. The opening date of Yano Kanji Memorial Hall is October 22, 1992."
+  }
+ ],
+ "retranslated": 2
 }

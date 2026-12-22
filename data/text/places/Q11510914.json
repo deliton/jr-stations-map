@@ -1,7 +1,7 @@
 {
  "place_id": "Q11510914",
  "name_ja": "旧伊庭家住宅",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "1978年に土地建物が安土町の所有となる。建物は老朽化のため取り壊される予定であったが、ヴォーリズ初期の作品で文化的価値が高いことが判明し、1979年に町指定文化財として保存処置が講じられることになった。保存時の修繕は個人の寄付金で行われた。",
-   "en": "In 1978 the land and buildings came under the ownership of Azuchi Town. The buildings were due to be demolished because of age, but were found to be an early work of the architect and of high cultural value, so in 1979 they were preserved as a town-designated cultural property. Repairs during preservation were carried out with private donations.",
+   "en": null,
    "quotes": [
     "1978年に土地建物が安土町の所有となり、建物については老朽化のため取り壊される予定であったがヴォーリズ初期の作品で文化的価値の高いものであることが判明したため、1979年に町指定文化財として保存処置が講じられることになった。",
     "なお、その際の修繕は個人の寄付金で行われた。"
@@ -47,12 +47,24 @@
   },
   {
    "ja": "旧伊庭家住宅は、安土町郷土館として活用、一般公開されている。",
-   "en": "The Former Iba Residence is used as the Azuchi Town Local History Hall and is open to the public.",
+   "en": null,
    "quotes": [
     "現在は安土町郷土館として活用、一般公開されている。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1978 the land and buildings became owned by Azuchi Town. The buildings were scheduled for demolition due to deterioration, but it was found that they were an early work by Vories with high cultural value, and in 1979 they were designated as a town cultural property and preservation measures were taken. Repairs during preservation were funded by private donations."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The Former Iba Residence is used as the Azuchi Town Folk Museum and is open to the public."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11625202",
  "name_ja": "蘇我比咩神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -40,7 +40,7 @@
   },
   {
    "ja": "村人たちは蘇我比咩の霊魂を感じ、蘇我比咩神社を創建したという。応神天皇は蘇我一族をこの周辺の国造として派遣したとされる。",
-   "en": "Villagers sense the goddess's spirit and found Sogahime Shrine. According to tradition, the emperor sends the Soga clan as regional chieftains to this area.",
+   "en": null,
    "quotes": [
     "応神天皇はその比咩の計り知れない逞しさに感激するとともに、比咩を助けた村への感謝を込めて蘇我一族をこの周辺の国造として派遣した。",
     "それを受け村人たちは蘇我比咩の惹き寄せの強さに霊魂を感じ、蘇我比咩神社を創建したという。"
@@ -64,5 +64,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "蘇",
+    "en": "Yomigaeru"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Villagers sensed the spirit of a local goddess and are said to have founded Sogahime Shrine. Emperor Ōjin is said to have sent the Soga clan to this area as regional leaders (kuni no miyatsuko)."
+  }
+ ],
+ "retranslated": 2
 }

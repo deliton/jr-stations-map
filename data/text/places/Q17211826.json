@@ -1,7 +1,7 @@
 {
  "place_id": "Q17211826",
  "name_ja": "木花神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "創建は不詳だが、伊東義祐が永禄5年（1562年）に記した『飫肥紀行』に木花神社の記述が見えることから、このころには既に神社として存在していたとみられる。",
-   "en": "Although its founding date is unknown, Kibana Shrine is mentioned in the Obi Travel Record, written in 1562 by a regional lord, so it appears to have already existed as a shrine by then.",
+   "en": null,
    "quotes": [
     "創建は不詳だが、飫肥（現在の日南市）の領主となった伊東義祐が永禄5年（1562年）に記した『飫肥紀行』の中に木花神社の記述が見えることから、このころには既に神社として存在していたとみられる。"
    ],
@@ -55,7 +55,7 @@
   },
   {
    "ja": "神社は「木花権現」とも呼ばれ、宝暦5年（1755年）の棟札には「開耶姫大権現」と記されている。終戦までは、木花の婦人会などが出征軍人の武運長久や安産祈願のために参篭する風習があった。",
-   "en": "The shrine is also called the Kibana Avatar Deity, and a ridge-beam inscription from 1755 records a longer title for the deity. Until the end of the war, the Kibana women's association holds overnight prayers for soldiers' good fortune in battle and for safe childbirth.",
+   "en": null,
    "quotes": [
     "また神社は「木花権現」とも呼ばれ、境内には「開耶姫大権現」（さくやひめだいごんげん）と記された宝暦5年（1755年）の棟札も残っており、神仏習合の痕跡を留めている。",
     "終戦までは、木花の婦人会などが、出征軍人の武運長久や安産祈願のために参篭する風習があった。"
@@ -63,5 +63,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "木花神社",
+    "en": "Kibana Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The founding date is unknown, but the Hyūga Kikō written by Itō Yoshisuke in 1562 (Eiroku 5) mentions Kibana Shrine, so it is thought to have already existed as a shrine by then."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The shrine is also called \"Kibana Gongen,\" and the 1755 (Hōreki 5) ridge beam tag records it as \"Konohanasakuya-hime Daigongen.\" Until the end of the war, the women's association of Kibana had a custom of holding overnight prayer retreats for the good fortune of soldiers going to war and for safe childbirth."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11582863",
  "name_ja": "真光寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -63,5 +63,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "奈良",
+    "en": "Nara"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "According to temple tradition, Shinkō-ji Temple was founded in the Nara period, in the 11th year of Tenpyō (739), by Gyōki. It is said that a Yakushi Nyorai statue that Gyōki made was enshrined there."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Tenpyō-shōhō era (749 to 757), the monk Hōō Daishi, by imperial order of Emperor Kōken, added the temple to the group of forty-eight temples of Bizen. In the Nanboku-chō period it declined from war damage, but in the Ōei era of the Muromachi period (1394 to 1428), Hōin Ryōsō revived it."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11679428",
  "name_ja": "龍雲寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -62,5 +62,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "龍雲寺",
+    "en": "Ryūun-ji Temple"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ryūun-ji Temple began in 1312 as a Rinzai sect temple, built with a founding patron and a founding abbot who were both local figures. Later it declined after a fire of war, but in 1469–1487 a Sōtō monk restored it and it became a Sōtō sect temple."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the Warring States period, a warlord expelled the monk Seidon to bring the Sōtō temples in his domain under his control, and invited a monk from a northern province to revive the temple. The revival is thought to have taken place in 1558–1570."
+  }
+ ],
+ "retranslated": 2
 }

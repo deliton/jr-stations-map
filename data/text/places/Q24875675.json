@@ -1,7 +1,7 @@
 {
  "place_id": "Q24875675",
  "name_ja": "宝泉寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "宝泉寺は古くは辻御堂と称されていた。辻堂の地名の由来ともされる。",
-   "en": "The temple was once known by an older name meaning crossroads hall. It is also said to be the origin of the place name Tsujidō.",
+   "en": null,
    "quotes": [
     "古くは辻御堂と称し、辻堂の地名の由来ともされる。"
    ],
@@ -55,5 +55,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hōsen-ji Temple was once called Tsuji-mido. It is also said to be the origin of the place name Tsujidō."
+  }
+ ],
+ "retranslated": 2
 }

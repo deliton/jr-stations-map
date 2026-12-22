@@ -1,7 +1,7 @@
 {
  "place_id": "Q106852455",
  "name_ja": "日高見神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -40,7 +40,7 @@
   },
   {
    "ja": "1604年（慶長9年）には平岡帯刀が当村を巡視した際に、日高見神社へ社領一石を寄進したという。",
-   "en": "In 1604, a retainer surnamed Hiraoka inspected the village and is said to have donated one koku of land to Hidakami Shrine.",
+   "en": null,
    "quotes": [
     "1604年（慶長9年）平岡帯刀が当村巡視のとき、社領一石を寄進したという。"
    ],
@@ -48,7 +48,7 @@
   },
   {
    "ja": "文化・文政時代には、京都の吉田家が村社・御社などの格式を下賜するようになった。1855年（安政2年）に吉田家へ願い出て、1873年（明治6年）に日高見神社の社号を許可された。",
-   "en": "In the early nineteenth century, the Yoshida family of Kyōto began granting shrine ranks such as village shrine. In 1855, the shrine applied to the Yoshida family, and in 1873 it was permitted to use the name Hidakami Shrine.",
+   "en": "During the Bunka and Bunsei periods, the Yoshida family of Kyoto began granting village-shrine and other shrine ranks to the village.",
    "quotes": [
     "文化・文政時代、神祇管領（現在でいう神社庁の役務）をつかさどっていた京都の吉田家が村社・御社などの格式を下賜するようになり、1855年（安政2年）に吉田家へ願い出、1873年（明治6年）日高見神社の社号を許可された。"
    ],
@@ -56,7 +56,7 @@
   },
   {
    "ja": "日高見神社の拝殿は修築が行われ、現在のものになった。1929年（昭和4年）には昭和天皇御大典記念事業として、神社の北東に宝蔵庫が建築された。",
-   "en": "The worship hall of Hidakami Shrine was repaired and took its present form. In 1929, as a memorial project for the imperial enthronement ceremony of Emperor Shōwa, a treasure storehouse was built northeast of the shrine.",
+   "en": null,
    "quotes": [
     "その後、拝殿の修築が行われ、現在のものになった。",
     "1929年（昭和4年）昭和天皇御大典記念事業として、神社の北東に宝蔵庫を建築した。"
@@ -64,5 +64,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "日高見神社",
+    "en": "Hidakami Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1604 (Keichō 9), Heiokas Taitō inspected this village and reportedly donated one koku of shrine land to Hidakami Shrine."
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In 1855 (Ansei 2), the village petitioned the Yoshida family, and in 1873 (Meiji 6), Hidakami Shrine was permitted to use the shrine name."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q11418909",
  "name_ja": "善國寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "善國寺は文禄4年（1595年）に、池上本門寺第12代貫主の日惺上人により馬喰町に創建された。",
-   "en": "Zenkoku-ji Temple was founded in 1595 in Bakurochō by a priest who was the 12th chief priest of a major temple.",
+   "en": null,
    "quotes": [
     "安土桃山時代の文禄4年（1595年）、池上本門寺第12代貫主である日惺上人により、馬喰町に創建される。"
    ],
@@ -54,5 +54,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Zenkoku-ji Temple was founded in Bakuro-cho in 1595 by Nissei Shonin, the 12th chief priest of Ikegami Honmon-ji Temple."
+  }
+ ],
+ "retranslated": 2
 }

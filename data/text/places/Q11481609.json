@@ -1,7 +1,7 @@
 {
  "place_id": "Q11481609",
  "name_ja": "常福寺 (那珂市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -53,5 +53,30 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "常福寺",
+    "en": "Jōfuku"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Jōfuku Temple is said to have been founded in 1338 by a priest in Hitachi Province."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Jōfuku Temple is said to have been moved in 1405 to its present site, the ruins of a castle."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Edo period, Jōfuku Temple houses a Jōdo sect danrin, a Buddhist seminary."
+  }
+ ],
+ "retranslated": 2
 }

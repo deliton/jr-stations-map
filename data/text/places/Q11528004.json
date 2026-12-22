@@ -1,7 +1,7 @@
 {
  "place_id": "Q11528004",
  "name_ja": "東湖八坂神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -50,7 +50,7 @@
   },
   {
    "ja": "江戸時代中期には、久保田藩主の佐竹氏の崇敬を受け、牛頭天王社の名で秋田十二社に列せられる。1881年に県社に列せられ、1884年には東湖八坂神社が正式名称となる。",
-   "en": "In the mid-Edo period, the shrine received the patronage of a local daimyo family, lords of Kubota Domain, and was listed among the Akita Twelve Shrines under the name Gozu Tennō Sha. It was ranked as a prefectural shrine in 1881, and in 1884 Tōko Yasaka Shrine became its official name.",
+   "en": null,
    "quotes": [
     "江戸時代中期には、当社は久保田藩主（秋田藩主）・佐竹氏の崇敬を受け、「牛頭天王社」の名で秋田十二社（秋田藩の全12を数える崇敬社）に列せられた（幕末まで続く）。",
     "1881年（明治14年）、県社に列せられた。",
@@ -60,7 +60,7 @@
   },
   {
    "ja": "1889年4月1日、天王村の旧称が復活し、新生の天王村が発足する。これが現在の潟上市天王字天王の前身である。",
-   "en": "On April 1, 1889, the former name of Tennō Village was revived, and the new Tennō Village was established. This is the predecessor of the present-day Tennō area in Katagami.",
+   "en": "On April 1, 1889, the former name of Tennō Village is revived, and the newly formed Tennō Village is launched. This is the predecessor of the present-day Tennō area of Katagami City.",
    "quotes": [
     "全国一斉に町村制が施行された1889年（明治22年）4月1日、旧称復活を当局に認められ、新生の「天王村」を発足させている。",
     "これはのちの天王町字天王、現在の潟上市天王字天王の前身である。"
@@ -68,5 +68,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "牛頭天王社",
+    "en": "Gozu Tennō Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the mid-Edo period, it receives the patronage of the local ruling family and is ranked among the Twelve Shrines of Akita under the name Gozu Tennō Shrine. In 1881 it is ranked as a prefectural shrine, and in 1884 its official name becomes Tōko Yasaka Shrine."
+  }
+ ],
+ "retranslated": 2
 }

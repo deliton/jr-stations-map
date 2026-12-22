@@ -1,7 +1,7 @@
 {
  "place_id": "Q22120889",
  "name_ja": "若宮八幡神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,7 +38,7 @@
   },
   {
    "ja": "1398年（応永5年）には、伝染病の流行を鎮めるため、尾張国の津島神社より祇園の神が勧請された。",
-   "en": "In 1398, to calm an epidemic of infectious disease, the Gion deity is enshrined from a major shrine in the former Owari Province.",
+   "en": null,
    "quotes": [
     "応永5年（1398年、室町時代） - 伝染病（疫病）の流行を鎮めるため、尾張国の津島神社（愛知県津島市）より祇園の神を勧請。"
    ],
@@ -55,12 +55,19 @@
   },
   {
    "ja": "若宮八幡神社は、本陣・脇本陣としての役割も有していた。",
-   "en": "Wakamiya Hachiman Shrine also serves as a main and secondary lodge for feudal lords.",
+   "en": "Wakamiya Hachiman Shrine also served as a honjin and wakihonjin.",
    "quotes": [
     "本陣・脇本陣としての役割も有していた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1398 (Ōei 5), the deity of Gion was enshrined here from Tsushima Shrine in Owari Province to calm an epidemic."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q87504364",
  "name_ja": "安芸国分寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -43,7 +43,7 @@
   },
   {
    "ja": "1932年（昭和7年）に聖武天皇の歯塚伝承地の発掘調査で塔跡が確認される。1936年（昭和11年）に「安芸国分寺塔跡」として国の史跡に指定される。",
-   "en": "In 1932, excavation of the traditional site of an emperor's tooth mound confirms pagoda remains. In 1936, the Aki Kokubun-ji Temple pagoda site is designated a national historic site.",
+   "en": null,
    "quotes": [
     "1932年（昭和7年）、聖武天皇の歯塚伝承地の発掘調査。塔跡と確認（広島県教育委員会）。",
     "1936年（昭和11年）9月3日、「安芸国分寺塔跡」として国の史跡に指定。"
@@ -68,5 +68,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In 1932 (Showa 7), excavation of the site of a tooth mound tradition of Emperor Shomu confirms the ruins of a pagoda."
+  },
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "In 1936 (Showa 11), the ruins are designated a national historic site as the Aki Kokubun-ji Temple Pagoda Ruins."
+  }
+ ],
+ "retranslated": 2
 }

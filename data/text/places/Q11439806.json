@@ -1,7 +1,7 @@
 {
  "place_id": "Q11439806",
  "name_ja": "大長寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "大長寺は1548年（天文17年）、玉縄城城主の北条氏繁が母の供養のために建立した寺である。開山は北条綱成が尊崇していた感誉存貞が勤めた。",
-   "en": "Daichō-ji Temple was founded in 1548 by a Kitajō lord, the lord of a castle, as a memorial temple for his mother. The founding abbot was a priest whom a Kitajō general had revered.",
+   "en": null,
    "quotes": [
     "この寺は1548年（天文17年）、時の玉縄城城主の北条氏繁が、母の供養のために北条綱成の開基により建立された。なお開山は綱成が兼ねてから尊崇していた感誉存貞が勤めた。"
    ],
@@ -38,7 +38,7 @@
   },
   {
    "ja": "豊臣秀吉による小田原征伐の際、大長寺の時の住職暁誉源栄は、徳川家康の名を受けて玉縄城主北条氏勝を説得し、開城につなげた。",
-   "en": "During the Odawara campaign led by the warlord, the temple's abbot at the time, acting on the order of a powerful warlord, persuaded a Kitajō lord, the castle's master, to surrender the castle, which led to its surrender.",
+   "en": null,
    "quotes": [
     "豊臣秀吉による小田原征伐においては、徳川家康の名を受け、時の住職暁誉源栄が植木村の龍宝寺住職、良達とともに玉縄城主北条氏勝を説得し、開城につなげた。"
    ],
@@ -54,5 +54,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Daichō-ji Temple was founded in 1548 (Tenbun 17) by Hōjō Ujishige, lord of Tamanawa Castle, to hold memorial services for his mother. Kanyo Sonjō, whom Hōjō Tsunashige had revered, served as its founding abbot."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During Toyotomi Hideyoshi's campaign against Odawara, the abbot of Daichō-ji at that time, Gyōyo Genei, received an order in the name of Tokugawa Ieyasu and persuaded Hōjō Ujikatsu, lord of Tamanawa Castle, to surrender the castle."
+  }
+ ],
+ "retranslated": 2
 }

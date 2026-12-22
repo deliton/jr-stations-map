@@ -1,7 +1,7 @@
 {
  "place_id": "Q28693174",
  "name_ja": "舟形町歴史民俗資料館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,12 +30,19 @@
  "history": [
   {
    "ja": "舟形町歴史民俗資料館の建物は江戸時代末期に長沢集落に存在した農家を移設したものである。",
-   "en": "The building of the Funagata-machi Folk Historical Material Hall is a farmhouse that was relocated from the Nagasawa settlement, where it stood in the late Edo period.",
+   "en": null,
    "quotes": [
     "建物は江戸時代末期、長沢集落に存在した農家を移設したものであり、昔の農家の作りや部屋の間取りをそのまま復元したものである。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "The building of the Funagata-machi Folk Historical Material Hall is a farmhouse that stood in a hamlet in the late Edo period and was moved here."
+  }
+ ],
+ "retranslated": 2
 }

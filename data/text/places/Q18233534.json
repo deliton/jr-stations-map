@@ -1,7 +1,7 @@
 {
  "place_id": "Q18233534",
  "name_ja": "高牟神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "高牟神社は成務天皇の時代に創建され、清和天皇の時代に応神天皇が配祀されたと伝えられる古社である。近世まで八幡宮と称していた。",
-   "en": "Takamu Shrine, Chikusa, Nagoya is said to have been founded in the reign of an ancient emperor, and in a later emperor's reign, another ancient emperor was enshrined alongside it. Until the early modern period it was called Yahata Shrine.",
+   "en": null,
    "quotes": [
     "成務天皇の時代に創建され、清和天皇の時代に応神天皇が配祀されたと伝えられる古社である。",
     "近世まで八幡宮と称していた。"
@@ -64,5 +64,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Takamu Shrine is an old shrine said to have been founded in the reign of Emperor Seimu, with Emperor Ōjin enshrined alongside it in the reign of Emperor Seiwa. Until the early modern period it was called Hachiman-gū."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Before the Keichō era it stood at Hakusan in Genkai village, west of its present site, but it is said to have been moved to its current location when the Kiyosu move accompanied the construction of Nagoya Castle. Records show that Tokugawa Mitsutomo, lord of the Owari domain, repaired the shrine buildings in 1683."
+  }
+ ],
+ "retranslated": 2
 }

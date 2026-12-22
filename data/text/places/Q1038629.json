@@ -1,7 +1,7 @@
 {
  "place_id": "Q1038629",
  "name_ja": "駿府城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -37,7 +37,7 @@
  "history": [
   {
    "ja": "14世紀に今川氏によって今川館が築かれ、今川領国支配の中心地となっていた。1568年（永禄11年）には武田信玄の駿河侵攻により今川氏真の今川館が焼失する。",
-   "en": "In the 14th century, the Imagawa clan builds the Imagawa residence, which becomes the center of its territorial control. In 1568, when a rival warlord invades Suruga, the residence of an Imagawa clan leader burns down.",
+   "en": "In the 14th century the Imagawa clan built the Imagawa-kan, which became the center of their control over the Imagawa domain. In 1568 the Imagawa-kan of Imagawa Ujichika was destroyed by fire when Takeda Shingen invaded Suruga.",
    "quotes": [
     "14世紀に室町幕府の駿河守護に任じられた今川氏によって、この地には今川館が築かれ今川領国支配の中心地となっていた。",
     "永禄11年（1568年）、武田信玄の駿河侵攻にて、今川氏真の今川館は焼失。"
@@ -46,7 +46,7 @@
   },
   {
    "ja": "1585年（天正13年）から徳川家康により駿府城が近世城郭として築城し直される。翌1586年（天正14年）には家康が遠江国浜松城から駿府城に移る。",
-   "en": "From 1585, a powerful warlord rebuilds Sunpu Castle as an early-modern castle. In 1586, he moves from Hamamatsu Castle in a former province to Sunpu Castle.",
+   "en": null,
    "quotes": [
     "天正13年（1585年）から徳川家康により、駿府城は近世城郭として築城し直された。",
     "そして翌天正14年(1586年)に家康が、自身が17年過ごした遠江国浜松城から駿府城に移った。"
@@ -72,5 +72,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "駿府城",
+    "en": "Sunpu Castle"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From 1585 Tokugawa Ieyasu rebuilt the castle as an early modern castle, and in 1586 Ieyasu moved from Hamamatsu Castle in Tōtōmi Province to Sunpu Castle."
+  }
+ ],
+ "retranslated": 2
 }

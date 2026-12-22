@@ -1,7 +1,7 @@
 {
  "place_id": "Q11410905",
  "name_ja": "古代史博物館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -29,12 +29,22 @@
  "history": [
   {
    "ja": "古代史博物館は1997年に開設された。",
-   "en": null,
+   "en": "The Ancient History Museum opened in 1997.",
    "quotes": [
     "1997年に開設された。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "古代史博物館",
+    "en": "Kodai Shihaku Bukan"
+   }
+  }
+ ],
+ "retranslated": 2
 }

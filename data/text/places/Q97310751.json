@@ -1,7 +1,7 @@
 {
  "place_id": "Q97310751",
  "name_ja": "髙德寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "髙德寺は1201年（建仁元年）に了智（俗名：佐々木高綱）によって開山された。元々は信濃国筑摩郡栗林郷に位置し、「正行寺」という名称だった。",
-   "en": "Kōtoku-ji Temple was founded in 1201 by a priest whose secular name was a member of the Sasaki family. Originally it was located in Ritsurin district of a former province and was called by a different temple name.",
+   "en": "Kōtoku-ji Temple was founded in 1201 by a priest known by his secular name. Originally it was located in a village in Shinano Province and was called by a different name.",
    "quotes": [
     "1201年（建仁元年）、了智（俗名：佐々木高綱）によって開山された。",
     "元々は信濃国筑摩郡栗林郷（現・長野県松本市島立）に位置し、「正行寺」という名称だった。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "髙德寺は上野国新田郡荒居（現・群馬県太田市新井町）に移り、「高徳寺」に改称した。続いて下総国、江戸を転々とし、最終的に同宗派の報恩寺近くに落ち着いた。",
-   "en": "Kōtoku-ji Temple moved to Nii Town in a former province, now part of a city in Gunma Prefecture, and was renamed to a similar name. It then moved through other former provinces and to Edo, and finally settled near a temple of the same sect.",
+   "en": null,
    "quotes": [
     "その後、上野国新田郡荒居（現・群馬県太田市新井町）に移り、「高徳寺」に改称した。",
     "続いて下総国、江戸を転々とし、最終的に同宗派の報恩寺近くに落ち着いた。"
@@ -56,5 +56,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kōtoku-ji Temple moved to a place in Kōzuke Province, now part of a city in Gunma Prefecture, and was renamed with a different character form of its name. It then moved between another province and Edo, and finally settled near a temple of the same sect."
+  }
+ ],
+ "retranslated": 2
 }

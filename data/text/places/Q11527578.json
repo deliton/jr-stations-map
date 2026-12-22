@@ -1,7 +1,7 @@
 {
  "place_id": "Q11527578",
  "name_ja": "東沢寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -55,5 +55,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "東沢寺",
+    "en": "Tōtaku Temple"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1637, the 34th abbot of a temple received a dream oracle. A priest of a hermitage within the same temple had the same dream. So when they dug at the old site of a former priest, a thousand-armed Kannon Bodhisattva appeared, and the hermitage was moved and made into Tōtaku Temple, it is said."
+  }
+ ],
+ "retranslated": 2
 }

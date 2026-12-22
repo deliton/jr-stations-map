@@ -1,7 +1,7 @@
 {
  "place_id": "Q24872505",
  "name_ja": "白瀑神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -55,12 +55,24 @@
   },
   {
    "ja": "明治43年には旧八森町の30社が白瀑神社に合祀されている。",
-   "en": "In 1910, thirty shrines of the former Hachimori Town are enshrined together at Shirataki Shrine.",
+   "en": null,
    "quotes": [
     "また明治43年には旧八森町の30社が白瀑神社に合祀されている。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "Japanese left in English",
+   "item": "Shirataki Shrine is said to have been founded by Ennin, and in 仁寿3年... "
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1910 thirty shrines of the former Hachimori Town were enshrined together at Shirataki Shrine."
+  }
+ ],
+ "retranslated": 2
 }

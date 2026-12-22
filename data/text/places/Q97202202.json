@@ -1,7 +1,7 @@
 {
  "place_id": "Q97202202",
  "name_ja": "善応寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "善応寺は1583年（天正11年）に開山した。浄土宗の寺院である。",
-   "en": null,
+   "en": "Zennō-ji was founded in 1583. It is a Pure Land Buddhist temple.",
    "quotes": [
     "善応寺（ぜんのうじ）は、東京都足立区にある浄土宗の寺院。",
     "1583年（天正11年）に開山した。"
@@ -49,7 +49,7 @@
   },
   {
    "ja": "正憶院は1622年（元和8年）に開山した寺で、吉原遊廓の創設者である庄司甚右衛門が開基である。度々発生する地震や火災などの災害で現在の台東区内を転々とし、昭和時代に至って、ついに善応寺に合併された。",
-   "en": "The temple was founded in 1622 by the founder of the Yoshiwara pleasure quarter. Repeated disasters such as earthquakes and fires moved it around what is now Taitō Ward, and in the twentieth century it was finally merged into Zennō-ji Temple.",
+   "en": "The absorbed temple was founded in 1622. Its founder was the founder of the licensed pleasure quarter. Repeated disasters such as earthquakes and fires moved it around what is now Taitō Ward, and in the twentieth century it was finally merged into Zennō-ji.",
    "quotes": [
     "正憶院は、1622年（元和8年）に開山した寺で、吉原遊廓の創設者である庄司甚右衛門の開基である。",
     "度々発生する地震や火災などの災害で現在の台東区内を転々とし、昭和時代に至って、ついに善応寺に合併された。"
@@ -57,5 +57,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1929, Zennō-ji absorbed a temple in Tokyo. The temple's ingō, the name of the absorbed temple, comes from that temple."
+  }
+ ],
+ "retranslated": 2
 }

@@ -1,7 +1,7 @@
 {
  "place_id": "Q48758295",
  "name_ja": "川島神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "川島神社は、川島城の二の丸跡に鎮守する神社である。創建年は不詳である。",
-   "en": "Kawashima Shrine is a shrine that guards the site of the second bailey of Kawashima Castle. Its founding year is unknown.",
+   "en": "Kawashima Shrine is a shrine enshrining the guardian deity on the site of the second bailey of Kawashima Castle. Its founding year is unknown.",
    "quotes": [
     "創建年は不詳。川島城の二の丸跡に鎮守する。"
    ],
@@ -38,12 +38,19 @@
   },
   {
    "ja": "1915年に吉野川の改修が行われ、善入寺島の浮島八幡宮を中心に神社43社を合祀した川島神社が、1916年10月20日に創建される。",
-   "en": "In 1915 the Yoshino River is improved, and Kawashima Shrine, which enshrines 43 shrines centered on the Yahata shrine on an island, is founded on October 20, 1916.",
+   "en": null,
    "quotes": [
     "1915年（大正4年）に行われた吉野川の改修により、善入寺島の浮島八幡宮を中心に神社43社と合祀し、1916年（大正5年）10月20日に新たに川島神社として創建。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1915, river works on the Yoshino River were carried out, and Kawashima Shrine was founded on October 20, 1916, enshrining 43 shrines centered on the Ukishima Hachimangū on Zennyūji Island."
+  }
+ ],
+ "retranslated": 2
 }

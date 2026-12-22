@@ -1,7 +1,7 @@
 {
  "place_id": "Q105000881",
  "name_ja": "伝吉田寺跡",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -42,7 +42,7 @@
   },
   {
    "ja": "1942年（昭和17年）に発掘調査が行われ、法起寺式伽藍配置と推定される。1943年（昭和18年）3月26日には伝吉田寺跡の一部が広島県指定史跡に指定される。",
-   "en": "Excavations were carried out in 1942, and the layout is presumed to follow the style of a well-known temple's layout. On March 26, 1943, part of Den-Yoshidadera was designated a historic site of Hiroshima Prefecture.",
+   "en": null,
    "quotes": [
     "1942年（昭和17年）、発掘調査。礎石の検出・瓦の出土、法起寺式伽藍配置と推定（豊元国ら）。",
     "1943年（昭和18年）3月26日、一部が広島県指定史跡に指定。"
@@ -51,12 +51,24 @@
   },
   {
    "ja": "2019年（令和元年）に伝吉田寺跡の寺域が国の史跡に指定され、既指定の史跡「備後国府跡」に追加指定される。",
-   "en": "In 2019, the temple precinct of Den-Yoshidadera was designated a national historic site and was added to the already designated provincial capital site.",
+   "en": "In 2019, the temple precinct of Den-Yoshidadera was designated a national historic site, and it was added to the previously designated historic site of a provincial government office.",
    "quotes": [
     "寺域は2019年（令和元年）に国の史跡に指定されている（既指定の史跡「備後国府跡」に追加指定）。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Den-Yoshidadera is presumed to have been founded in the latter half of the 7th century, in the Hakuhō period. It is thought to have become a temple with a full temple complex from the late 7th to early 8th century. Its existence is confirmed until around the latter half of the 12th century, after which it is presumed to have been abandoned."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "An excavation was carried out in 1942, and the layout is presumed to be the Hōkiji-style temple complex arrangement. On March 26, 1943, part of Den-Yoshidadera was designated a historic site of Hiroshima Prefecture."
+  }
+ ],
+ "retranslated": 2
 }

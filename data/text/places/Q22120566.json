@@ -1,7 +1,7 @@
 {
  "place_id": "Q22120566",
  "name_ja": "妙源寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "妙源寺は、文暦2年（1235年）に親鸞が関東から帰郷する途中で当地に立ち寄ったことが始まりとされる寺院である。",
-   "en": null,
+   "en": "Myōgen-ji Temple is said to have begun when a Buddhist priest stopped here on his way home from the Kanto region in 1235.",
    "quotes": [
     "文暦2年（1235年）、親鸞が関東より帰郷する途中、当地に立ち寄ったことが始まりとされる。"
    ],
@@ -64,5 +64,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Mikawa Ikkō Uprising (1563 to 1564), a powerful warlord took refuge at the temple and escaped danger there, and in return he gave it a character meaning 'source', and the temple was renamed Myōgen-ji."
+  }
+ ],
+ "retranslated": 2
 }

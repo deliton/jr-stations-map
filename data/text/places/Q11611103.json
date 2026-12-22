@@ -1,7 +1,7 @@
 {
  "place_id": "Q11611103",
  "name_ja": "聖神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "鎌倉時代には信太氏が代々神主職を務めたが、南北朝時代に南朝方に付いた信太氏は神主職の地位を失う。延文5年（1360年）には和田蔵人が神主職に就いている。",
-   "en": null,
+   "en": "In the Kamakura period, the Shinoda family serves as chief priests for generations, but in the Northern and Southern Courts period, the Shinoda family that sides with the Southern Court loses the post of chief priest. In 1360, a court official holds the post of chief priest.",
    "quotes": [
     "鎌倉時代には信太氏が代々神主職となっていたが、南北朝時代に南朝方に付いたために、その後信太氏は神主職の地位を失い、替わって延文5年（1360年）には和田蔵人が神主職に就いている。"
    ],
@@ -56,7 +56,7 @@
   },
   {
    "ja": "明治になると神仏分離により神宮寺の万松院は廃寺となる。1872年（明治5年）に郷社に列格し、1943年（昭和18年）3月に府社に昇格する。",
-   "en": null,
+   "en": "With the separation of Shinto and Buddhism in the Meiji period, the temple attached to the shrine is abolished. In 1872 the shrine is ranked as a village shrine, and in March 1943 it is promoted to prefectural shrine.",
    "quotes": [
     "明治になると神仏分離により神宮寺の万松院は廃寺となった。",
     "1872年（明治5年）に郷社に列格し、1943年（昭和18年）3月に府社に昇格している。"
@@ -64,5 +64,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "聖大神",
+    "en": "Hijiri no Ōkami"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hijiri Shrine is said to have begun in 675, when, by an imperial command of an emperor, a man of an immigrant clan, Shinoda no Obito, enshrined Hijiri no Ōkami. In 859 it is designated an official shrine."
+  }
+ ],
+ "retranslated": 2
 }

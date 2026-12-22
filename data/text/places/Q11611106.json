@@ -1,7 +1,7 @@
 {
  "place_id": "Q11611106",
  "name_ja": "聖福寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -38,5 +38,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "一株祖典",
+    "en": "Icchū Soten"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the early Edo period, between 1624 and 1643, Zen master Icchū Soten arrives here during his travels across the country, sets up a training hall, and founds Shōfuku-ji Temple. However, Icchū Soten does not become the founding abbot; he names his own teacher, Kassan Tōkan, as the founding abbot."
+  }
+ ],
+ "retranslated": 2
 }

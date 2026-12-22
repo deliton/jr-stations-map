@@ -1,7 +1,7 @@
 {
  "place_id": "Q1055037",
  "name_ja": "国立国際美術館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -49,7 +49,7 @@
   },
   {
    "ja": "1994年4月20日、新築移転先が大阪市中之島の大阪市立科学館地下に決定される。1999年1月19日に新館の着工となる。",
-   "en": "On April 20, 1994, the new building relocation site is decided as the basement of the city science museum in the central district of Ōsaka City. On January 19, 1999, construction of the new wing begins.",
+   "en": null,
    "quotes": [
     "1994年4月20日 - 新築移転先を大阪市中之島の大阪市立科学館地下に決定。",
     "1999年1月19日 - 新館着工。"
@@ -65,5 +65,12 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "On April 20, 1994, the new relocation site is decided to be in the basement of the Osaka City Science Museum in Nakanoshima, Osaka. On January 19, 1999, construction of the new building begins."
+  }
+ ],
+ "retranslated": 2
 }

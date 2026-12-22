@@ -1,7 +1,7 @@
 {
  "place_id": "Q11255713",
  "name_ja": "敦賀城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "1582年（天正11年）の本能寺の変後、羽柴秀吉の家臣蜂屋頼隆が敦賀に入り、三層の天守を持つ敦賀城を築城する。",
-   "en": null,
+   "en": "After the Honnoji Incident in 1582, Hachiya Yoritaka, a retainer of Hashiba Hideyoshi, enters Tsuruga and builds Tsuruga Castle, which has a three-story keep.",
    "quotes": [
     "1575年（天正3年）に織田信長により越前は平定され、1582年（天正11年）に本能寺の変によって信長が明智光秀に討たれると、羽柴秀吉が台頭。",
     "その家臣だった蜂屋頼隆が敦賀の地に入り三層の天守を持つ敦賀城を築城したが、まもなく頼隆は九州平定中に病死したため、代りに1589年（天正17年）大谷吉継が5万石で敦賀城に入城した説、また大谷吉継の前に秀吉の甥である豊臣秀勝が城主となったという説がある。"
@@ -39,7 +39,7 @@
   },
   {
    "ja": "大谷吉継が敦賀城を水城として大改修する。吉継は石田三成に加担して西軍に加わり、関ヶ原の戦いで敗北して自刃する。",
-   "en": "Ōtani, a retainer, renovates Tsuruga Castle into a water castle. He sides with Ishida, joins the Western army, and after his defeat at the Battle of Sekigahara, takes his own life.",
+   "en": null,
    "quotes": [
     "吉継は敦賀城を水城として大改修した。",
     "しかし三成の堅い決心を知り、熱意に感じ入ると、敗戦を覚悟して西軍に加担した。",
@@ -66,5 +66,28 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "敦賀",
+    "en": "Tsuruga"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "敦賀城",
+    "en": "Tsuruga Castle"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōtani Yoshitsugu greatly renovates Tsuruga Castle as a water castle. Yoshitsugu sides with Ishida Mitsunari, joins the Western Army, and after defeat at the Battle of Sekigahara takes his own life."
+  }
+ ],
+ "retranslated": 2
 }

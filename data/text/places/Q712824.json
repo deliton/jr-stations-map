@@ -1,7 +1,7 @@
 {
  "place_id": "Q712824",
  "name_ja": "吉備津神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -42,7 +42,7 @@
   },
   {
    "ja": "吉備津神社は、承和14年（847年）に朝廷から従四位下の神階を受け、翌年には従四位上に進む。延長5年（927年）成立の『延喜式』神名帳では名神大社に列している。",
-   "en": "In 847, Kibitsu Shrine receives the divine rank of Junior Fourth Rank, Lower Grade, and the following year it advances to Junior Fourth Rank, Upper Grade. The Procedures of the Engi Era, completed in 927, lists it among the famous great shrines in its register of deities.",
+   "en": null,
    "quotes": [
     "国史では承和14年（847年）に従四位下の神階を受けた記載が最初で、翌年には従四位上に進んだ。",
     "延長5年（927年）成立の『延喜式』神名帳では備中国賀夜郡に「吉備津彦神社 名神大」と記載され、名神大社に列している。"
@@ -51,7 +51,7 @@
   },
   {
    "ja": "享保期以降、吉備津神社の境内から三重塔などの仏教建築物がなくなり、この時期に神仏分離が完成したとみられている。",
-   "en": "From the 1716–1736 period onward, Buddhist buildings such as a three-storied pagoda disappear from the grounds of Kibitsu Shrine, and the separation of Shinto and Buddhism is thought to have been completed in this period.",
+   "en": "From the Kyoho period onward, Buddhist buildings such as a three-story pagoda disappeared from the precincts of Kibitsu Shrine, and it is believed that the separation of Shinto and Buddhism was completed during this period.",
    "quotes": [
     "享保期以降の境内図からは三重塔などの仏教建築物がなくなっており、この時期に神仏分離が完成したとみられている。"
    ],
@@ -59,7 +59,7 @@
   },
   {
    "ja": "明治4年（1871年）に吉備津神社は国幣中社に列し、公称を現在の「吉備津神社」に定める。1914年（大正3年）には官幣中社に昇格する。",
-   "en": "In 1871, Kibitsu Shrine is ranked as a National Shrine of the Middle Rank, and its official name is set as the current name, \"Kibitsu Shrine.\" In 1914, it is promoted to an Imperial Shrine of the Middle Rank.",
+   "en": "In 1871, Kibitsu Shrine was ranked as a Kokuhei Chusha and its official name was set to the present \"Kibitsu Shrine.\" In 1914 it was promoted to a Kanpei Chusha.",
    "quotes": [
     "明治維新後、明治4年（1871年）に近代社格制度において国幣中社に列し、公称を現在の「吉備津神社」に定めた。",
     "1914年（大正3年）には官幣中社に昇格した。"
@@ -67,5 +67,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "吉備津神社",
+    "en": "Kibitsu Shrine"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Kibitsu Shrine received the court rank of Junior Fourth Rank, Lower Grade in 847 and advanced to Junior Fourth Rank, Upper Grade the following year. In the Engishiki Shinmei-cho compiled in 927, it is listed among the Myojin Taisha."
+  }
+ ],
+ "retranslated": 2
 }

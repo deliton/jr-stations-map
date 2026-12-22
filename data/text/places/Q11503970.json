@@ -1,7 +1,7 @@
 {
  "place_id": "Q11503970",
  "name_ja": "新聞屋さん博物館",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "新聞屋さん博物館の建物である小林新聞舗は、1889年に新聞販売店として創業した。大阪市で最も古い新聞販売店である。",
-   "en": "The Kobayashi newspaper shop, whose building now houses the Shinbunyasan Hakubutsukan, was founded in 1889 as a newspaper distributor. It is the oldest newspaper distributor in Ōsaka City.",
+   "en": null,
    "quotes": [
     "創業： 1889年（新聞販売店として）",
     "通常は、大阪市で最も古い新聞販売店（朝日新聞販売所）「小林新聞舗」であり、月に1日だけ「博物館」として見学できる。"
@@ -46,5 +46,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "新聞屋さん博物館",
+    "en": "Shinbunyasan Hakubutsukan"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The building of the Kobayashi newspaper shop, which is part of Shinbunyasan Hakubutsukan, was founded as a newspaper dealer in 1889. It is the oldest newspaper dealer in Osaka City."
+  }
+ ],
+ "retranslated": 2
 }
