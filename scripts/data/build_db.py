@@ -5,6 +5,7 @@ import tempfile
 from pathlib import Path
 
 import dataset
+import line_checks
 import line_rules
 import places_db
 import search_db
@@ -283,7 +284,16 @@ def check(data_dir: Path, database: Path) -> list[str]:
     with tempfile.TemporaryDirectory() as folder:
         fresh = Path(folder) / "fresh.sqlite"
         build(data_dir, fresh)
-        return [f"{database}: {name} differs from data/" for name in differences(snapshot(fresh), snapshot(database))]
+        drifted = differences(snapshot(fresh), snapshot(database))
+        return [f"{database}: {name} differs from data/" for name in drifted] + line_problems(fresh)
+
+
+def line_problems(database: Path) -> list[str]:
+    connection = sqlite3.connect(f"file:{database}?mode=ro", uri=True)
+    try:
+        return line_checks.problems(connection)
+    finally:
+        connection.close()
 
 
 def main(argv: list[str] | None = None) -> int:
