@@ -121,7 +121,7 @@ struct CreditsFooter: View {
                     CreditsToggleLabel(isOpen: isOpen)
                 }
                 .buttonStyle(.plain)
-                .accessibilityValue(Text(isOpen ? "開いています" : "閉じています"))
+                .accessibilityValue(Text(isOpen ? "展開" : "折りたたみ"))
                 .accessibilityIdentifier("screenCredits.toggle")
                 if isOpen {
                     CreditList(lines: credits.lines)

@@ -15,7 +15,7 @@ struct SearchBar: View {
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, Space.pt16)
-            .frame(height: Size.buttonLarge)
+            .frame(minHeight: Size.buttonLarge)
             .background(Color(.floating), in: RoundedRectangle(cornerRadius: Radius.pt16, style: .continuous))
             .contentShape(RoundedRectangle(cornerRadius: Radius.pt16, style: .continuous))
         }
@@ -46,7 +46,7 @@ struct SearchField: View {
         }
         .padding(.leading, Space.pt14)
         .padding(.trailing, Space.pt8)
-        .frame(height: Size.searchField)
+        .frame(minHeight: Size.searchField)
         .background(Color(.bgPage), in: shape)
         .overlay(shape.strokeBorder(Color(isEditing ? .accent : .surfaceSunken), lineWidth: isEditing ? 2 : 1))
         .onChange(of: isFocused, focusChanged)

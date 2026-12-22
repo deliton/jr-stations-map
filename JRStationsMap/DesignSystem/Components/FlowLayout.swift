@@ -26,8 +26,9 @@ struct FlowLayout: Layout {
     private func arrange(_ subviews: Subviews, width: CGFloat) -> [FlowRow] {
         var rows: [FlowRow] = []
         var current = FlowRow()
+        let proposal = ProposedViewSize(width: width.isFinite ? width : nil, height: nil)
         for index in subviews.indices {
-            let dimensions = subviews[index].dimensions(in: .unspecified)
+            let dimensions = subviews[index].dimensions(in: proposal)
             let item = FlowItem(
                 index: index,
                 size: CGSize(width: dimensions.width, height: dimensions.height),

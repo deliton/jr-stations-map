@@ -47,15 +47,20 @@ struct StationMapView: View {
             model.size = $0
         }
         .overlay(alignment: .top) {
-            Text(String(localized: model.status.text))
-                .jrTextStyle(.status)
-                .foregroundStyle(Color(.onFloating))
-                .padding(.vertical, Space.pt8)
-                .padding(.horizontal, Space.pt14)
-                .background(Color(.floating), in: Capsule())
-                .padding(.top, Space.pt8)
-                .accessibilityIdentifier("map.status")
+            status
         }
+    }
+
+    private var status: some View {
+        Text(String(localized: model.status.text))
+            .jrTextStyle(.status)
+            .foregroundStyle(Color(.onFloating))
+            .padding(.vertical, Space.pt8)
+            .padding(.horizontal, Space.pt14)
+            .background(Color(.floating), in: Capsule())
+            .padding(.top, Space.pt8)
+            .accessibilityAddTraits(.updatesFrequently)
+            .accessibilityIdentifier("map.status")
     }
 
     func scale(_ proxy: MapProxy) -> Double? {
