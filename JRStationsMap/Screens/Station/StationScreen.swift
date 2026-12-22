@@ -96,8 +96,9 @@ struct StationOverview: View {
                     lines: $lines,
                     otherLines: StationFacts.otherLines(detail.otherLines),
                     open: walk.openLines,
-                    onDepart: walk.journey.prepare,
-                    onLeave: leave
+                    actions: StationLineActions(
+                        onDepart: walk.journey.prepare, onLeave: leave, onOpenPage: router.openLine
+                    )
                 )
             }
             StationAboutSection(about: detail.about, fact: content.fact)
@@ -188,6 +189,10 @@ extension Router {
 
     func openStation(_ id: String) {
         open(.station(id))
+    }
+
+    func openLine(_ id: String) {
+        open(.line(id))
     }
 }
 

@@ -153,11 +153,15 @@ struct StationJourneyTests {
     @Test func theLinesSectionTellsWhichLineYouLeaveBy() async throws {
         let left = Box<[StationDeparture]>([])
         let section = StationLinesSection(
-            lines: .constant(StationSample.lines), otherLines: nil, open: ["nara"], onDepart: { _ in },
-            onLeave: { departure in
-                left.value.append(departure)
-                return true
-            }
+            lines: .constant(StationSample.lines), otherLines: nil, open: ["nara"],
+            actions: StationLineActions(
+                onDepart: { _ in },
+                onLeave: { departure in
+                    left.value.append(departure)
+                    return true
+                },
+                onOpenPage: { _ in }
+            )
         )
         let stop = try #require(StationSample.lines.last?.stretch.stops.last)
         let known = await section.leave("nara", for: stop)

@@ -139,6 +139,39 @@ final class StationStepperUITests: XCTestCase {
     }
 
     @MainActor
+    private func openPage(of line: String, andComeBackIn app: XCUIApplication) {
+        let page = app.buttons["station.line.\(line).page"].firstMatch
+        bring(page, intoViewOf: app)
+        page.tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "line.\(line)").waitForExistence(timeout: 10))
+        XCTAssertTrue(AppLaunch.element(in: app, "line.trace").waitForExistence(timeout: 10))
+        AppLaunch.attach(app, named: "Line page from the station", to: self)
+        app.buttons["screen.back"].firstMatch.tap()
+        XCTAssertTrue(position(of: line, in: app).waitForExistence(timeout: 10))
+        XCTAssertFalse(AppLaunch.element(in: app, "line.\(line)").exists)
+    }
+
+    @MainActor
+    func testALineOpensItsPageAndBackKeepsTheStationAndTheLineOpen() throws {
+        let app = openLine(Self.kyotoLine, at: Self.kyoto)
+        let page = app.buttons["station.line.\(Self.kyotoLine).page"].firstMatch
+        XCTAssertEqual(page.label, "See all stations and map, JR Kyoto Line")
+        AppLaunch.attach(app, named: "Line page button", to: self)
+        arrow("next", of: Self.kyotoLine, in: app).tap()
+        assertDotReaches(stop: 2, of: Self.kyotoLine, in: app)
+
+        openPage(of: Self.kyotoLine, andComeBackIn: app)
+        XCTAssertTrue(AppLaunch.element(in: app, "station.\(Self.kyoto)").exists)
+        XCTAssertTrue(position(of: Self.kyotoLine, in: app).label.hasPrefix("Stop 2 of"))
+
+        tapDot(Self.katsuragawa, in: app)
+        XCTAssertTrue(AppLaunch.element(in: app, "station.\(Self.katsuragawa)").waitForExistence(timeout: 10))
+        openPage(of: Self.kyotoLine, andComeBackIn: app)
+        XCTAssertTrue(AppLaunch.element(in: app, "station.\(Self.katsuragawa)").exists)
+        XCTAssertTrue(position(of: Self.kyotoLine, in: app).label.hasPrefix("Stop 3 of"))
+    }
+
+    @MainActor
     func testADoubleTapOnADotMovesOneStation() throws {
         let app = openLine(Self.kyotoLine, at: Self.kyoto)
         let stop = app.buttons["station.stop.\(Self.nishioji)"]

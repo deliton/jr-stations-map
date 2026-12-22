@@ -36,17 +36,18 @@ struct StationOverviewTests {
         #expect(section.value == Segment.history.id)
     }
 
-    @Test func theRouterOpensStationsFromIdsAndStops() throws {
+    @Test func theRouterOpensStationsAndLines() throws {
         let router = Router()
         router.openStation("Q801046")
         let stop = try #require(StationSample.lines.first?.stretch.stops.last)
         router.open(stop: stop)
-        #expect(router.path == [.station("Q801046"), .station(stop.station.id)])
+        router.openLine("jr-kyoto")
+        #expect(router.path == [.station("Q801046"), .station(stop.station.id), .line("jr-kyoto")])
     }
 
     @Test func linesSectionOpensAndClosesRows() {
         let section = StationLinesSection(
-            lines: .constant(StationSample.lines), otherLines: nil, onDepart: { _ in }, onLeave: { _ in true }
+            lines: .constant(StationSample.lines), otherLines: nil, actions: .none
         )
         section.setOpen("jr-kyoto", true)
         section.setOpen("jr-kyoto", false)

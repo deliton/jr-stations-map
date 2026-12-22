@@ -149,18 +149,24 @@ struct StationScreenTests {
     @Test func lineRowsOpenAndStepAlongTheLine() async throws {
         let lines = Box(StationSample.lines)
         let isOpen = Box(false)
+        let opened = Box(0)
         let row = StationLineRow(
             line: lines.binding[0], isOpen: isOpen.binding, showsDivider: true, onDepart: { _ in },
-            onLeave: { _ in true }
+            onLeave: { _ in true }, onOpenPage: { opened.value += 1 }
         )
         row.toggle()
         #expect(isOpen.value)
+        row.openPage()
+        #expect(opened.value == 1)
+        lines.value[0].stretch.depart(to: 2, leaving: true)
+        row.openPage()
+        #expect(opened.value == 1)
+        lines.value[0].stretch.returnHere()
         let window = try Host.show(
             VStack {
                 row
                 StationLinesSection(
-                    lines: lines.binding, otherLines: nil, open: ["jr-kyoto"], onDepart: { _ in },
-                    onLeave: { _ in true }
+                    lines: lines.binding, otherLines: nil, open: ["jr-kyoto"], actions: .none
                 )
                 LineDirections(start: nil, end: nil)
                 LineEnd(stop: nil, arrow: .leading)
