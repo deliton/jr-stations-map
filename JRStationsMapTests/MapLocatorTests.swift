@@ -51,10 +51,18 @@ struct MapLocatorTests {
         await picker.pick("Q801046")
         await locator.update(LocationFixtures.nara, store: library, picker: picker)
         #expect(isOnKyoto)
-        #expect(picker.pinnedID == "Q801046")
-        picker.release()
+        #expect(picker.selectedID == "Q801046")
         await locator.update(LocationFixtures.yurakucho, store: library, picker: picker)
         #expect(isOnKyoto)
+        #expect(picker.selectedID == "Q801046")
+    }
+
+    @Test func anotherRoughPositionDoesNotMoveTheMapAgain() async throws {
+        await locator.update(LocationFixtures.approximate, store: library, picker: picker)
+        let opened = try #require(picker.selectedID)
+        let rough = UserFix(coordinate: LocationFixtures.yurakucho.coordinate, accuracyMeters: 3000)
+        await locator.update(rough, store: library, picker: picker)
+        #expect(picker.selectedID == opened)
     }
 
     @Test func aRoughFirstPositionIsCorrectedOnceAndThenTheMapStays() async throws {
@@ -75,7 +83,7 @@ struct MapLocatorTests {
         let location = allowed(LocationFixtures.yurakucho)
         await picker.pick("Q801046")
         await locator.locate(location, store: library, picker: picker, animation: .default)
-        #expect(!picker.isPinned)
+        #expect(!picker.isTapped)
         #expect(picker.selection?.detail.id == "Q801655")
         let region = try #require(locator.position.region)
         #expect(abs(region.center.latitude - LocationFixtures.yurakucho.coordinate.latitude) < 0.0001)

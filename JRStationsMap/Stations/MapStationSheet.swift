@@ -5,8 +5,15 @@ struct MapStationSheet: View {
     var nearest: NearestStationLabel?
     let onOpen: (String) -> Void
     @Environment(\.locale) private var locale
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     private var detail: StationDetail { selection.detail }
+
+    private var nameLayout: AnyLayout {
+        dynamicTypeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.pt4))
+            : AnyLayout(HStackLayout(alignment: .firstTextBaseline, spacing: Space.pt10))
+    }
 
     var body: some View {
         BottomSheet {
@@ -14,7 +21,7 @@ struct MapStationSheet: View {
                 eyebrow
                     .jrTextStyle(.eyebrow)
                     .foregroundStyle(Color(.textSecondary))
-                HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
+                nameLayout {
                     Text(detail.summary.name.resolved(for: locale))
                         .jrTextStyle(.titleSheet)
                         .accessibilityAddTraits(.isHeader)
@@ -24,7 +31,7 @@ struct MapStationSheet: View {
                         .accessibilityHidden(true)
                 }
                 .foregroundStyle(Color(.ink))
-                .lineLimit(1)
+                .lineLimit(dynamicTypeSize.isAccessibilitySize ? 2 : 1)
                 .minimumScaleFactor(0.6)
             }
             if !lines.isEmpty {
@@ -59,13 +66,7 @@ struct MapStationSheet: View {
     }
 
     private var lines: [RailLine] {
-        detail.lines.map { entry in
-            RailLine(
-                name: entry.line.name,
-                color: LineColor.color(entry.line.colorHex),
-                isShinkansen: entry.line.kind == .shinkansen
-            )
-        }
+        detail.lines.map { RailLine($0.line) }
     }
 }
 

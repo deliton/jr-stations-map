@@ -4,7 +4,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+import captions
 import dataset
+import line_checks
 import line_rules
 import places_db
 import search_db
@@ -99,8 +101,8 @@ def photo_row(photo: dict, checked_at: str, owner_type: str = "station") -> tupl
         owner_type,
         photo["owner_id"],
         photo["position"],
-        photo["caption_ja"],
-        photo["caption_en"],
+        captions.japanese(photo["caption_ja"]),
+        captions.plain(photo["caption_en"]),
         photo["url_960"],
         photo["url_1920"],
         photo["width"],
@@ -283,7 +285,16 @@ def check(data_dir: Path, database: Path) -> list[str]:
     with tempfile.TemporaryDirectory() as folder:
         fresh = Path(folder) / "fresh.sqlite"
         build(data_dir, fresh)
-        return [f"{database}: {name} differs from data/" for name in differences(snapshot(fresh), snapshot(database))]
+        drifted = differences(snapshot(fresh), snapshot(database))
+        return [f"{database}: {name} differs from data/" for name in drifted] + line_problems(fresh)
+
+
+def line_problems(database: Path) -> list[str]:
+    connection = sqlite3.connect(f"file:{database}?mode=ro", uri=True)
+    try:
+        return line_checks.problems(connection)
+    finally:
+        connection.close()
 
 
 def main(argv: list[str] | None = None) -> int:

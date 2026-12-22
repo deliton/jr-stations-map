@@ -78,12 +78,12 @@ final class MapLocator {
     }
 
     private func open(on station: NearbyStation?, fix: UserFix, picker: MapSelectionModel) async {
-        guard !position.positionedByUser, !picker.isPinned else {
+        guard !position.positionedByUser, !picker.isTapped else {
             isOpening = false
             return
         }
         isOpening = !fix.isExact
-        guard let station, station.id != openedID else { return }
+        guard let station, station.id != openedID, openedID == nil || fix.isExact else { return }
         openedID = station.id
         position = .region(
             MapFraming.region(

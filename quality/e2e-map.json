@@ -34,7 +34,8 @@
       ],
       "uiTests": [
         "HomeScreenUITests",
-        "MapSheetUITests"
+        "MapSheetUITests",
+        "MapPerformanceUITests"
       ]
     },
     "playbook": {
@@ -162,6 +163,7 @@
     ".shellcheckrc",
     "data/**",
     "scripts/data/**",
+    "fonts/**",
     "JRStationsMap/PrivacyInfo.xcprivacy"
   ]
 }
