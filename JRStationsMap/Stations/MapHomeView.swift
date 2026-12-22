@@ -32,6 +32,7 @@ struct MapHomeView: View {
                 .overlay { callout }
                 .onChange(of: places.layers) { arrange(proxy) }
                 .onChange(of: showsStations) { arrange(proxy) }
+                .onChange(of: picker.marked) { arrange(proxy) }
         }
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
@@ -57,10 +58,6 @@ struct MapHomeView: View {
         { proxy.convert($0.point, to: .global) }
     }
 
-    func openStation(_ id: String) {
-        open(.station(id))
-    }
-
     func openPlace(_ id: String) {
         open(.place(id))
     }
@@ -69,15 +66,19 @@ struct MapHomeView: View {
 
     func showPlaces(in region: MKCoordinateRegion, project: MapPlacesModel.Projection) async {
         let area = map.status.showsPlaces ? StationArea(region: region) : nil
-        await places.show(area, around: stationPoints, project: project)
+        await places.show(area, around: stationPoints, hub: hub, project: project)
     }
 
     func arrange(_ proxy: MapProxy) {
-        places.arrange(around: stationPoints, project: Self.projection(proxy))
+        places.arrange(around: stationPoints, hub: hub, project: Self.projection(proxy))
     }
 
     private var stationPoints: [Coordinate] {
         showsStations ? map.stations.map { Coordinate($0.coordinate) } : []
+    }
+
+    private var hub: Coordinate? {
+        showsStations ? picker.marked?.coordinate : nil
     }
 
     func locate() {
@@ -110,7 +111,7 @@ struct MapHomeView: View {
             model: map,
             locator: locator,
             fix: location?.fix,
-            selectedID: picker.pinnedID,
+            selected: picker.marked,
             showsStations: showsStations,
             places: MapPlacePins(places: places.pins, selectedID: places.selected?.id) { id in
                 picker.togglePlace(id, project: project)
@@ -136,8 +137,13 @@ struct MapHomeView: View {
                 MapAreaSheet(fact: fact, onClose: picker.closeArea)
                     .transition(.rise)
             } else {
-                MapStationSheet(selection: selection, nearest: locator.nearest, onOpen: openStation)
-                    .transition(.rise)
+                MapStationSheet(
+                    selection: selection,
+                    isNearest: selection.detail.id == locator.nearestID,
+                    trip: StationTrip(from: location?.fix, to: selection.detail.summary.coordinate),
+                    onOpen: open
+                )
+                .transition(.rise)
             }
         }
     }

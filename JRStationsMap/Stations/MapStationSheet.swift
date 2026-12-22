@@ -2,69 +2,98 @@ import SwiftUI
 
 struct MapStationSheet: View {
     let selection: MapSelection
-    var nearest: NearestStationLabel?
-    let onOpen: (String) -> Void
+    var isNearest = false
+    var trip: StationTrip?
+    let onOpen: (Route) -> Void
     @Environment(\.locale) private var locale
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
     private var detail: StationDetail { selection.detail }
 
     var body: some View {
         BottomSheet {
-            VStack(alignment: .leading, spacing: Space.pt4) {
-                eyebrow
-                    .jrTextStyle(.eyebrow)
-                    .foregroundStyle(Color(.textSecondary))
-                HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
-                    Text(detail.summary.name.resolved(for: locale))
-                        .jrTextStyle(.titleSheet)
-                        .accessibilityAddTraits(.isHeader)
-                        .accessibilityIdentifier("map.sheet.name")
-                    Text(detail.summary.name.counterpart(for: locale))
-                        .jrTextStyle(.jpSheet)
-                        .accessibilityHidden(true)
+            headerLayout {
+                title
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                if let trip {
+                    TripSummary(
+                        distance: trip.distance, walkMinutes: trip.walkMinutes,
+                        alignment: isLargeText ? .leading : .trailing
+                    )
+                    .fixedSize()
+                    .accessibilityIdentifier("map.sheet.trip")
                 }
-                .foregroundStyle(Color(.ink))
-                .lineLimit(1)
-                .minimumScaleFactor(0.6)
             }
-            if !lines.isEmpty {
-                LineBadgeGroup(lines: lines)
+            if !detail.lines.isEmpty {
+                LineBadgeGroup(lines: detail.lines.map { RailLine($0.line) })
+                    .accessibilityElement(children: .contain)
+                    .accessibilityIdentifier("map.sheet.lines")
             }
-            JRButton(title: "駅の詳細", kind: .primary, action: open)
-                .accessibilityIdentifier("map.sheet.open")
+            buttonLayout {
+                JRButton(title: "駅の詳細", kind: .primary, action: open)
+                    .accessibilityIdentifier("map.sheet.open")
+                if selection.hasPlaces {
+                    JRButton(title: "周辺スポット", kind: .secondary, action: openNearby)
+                        .accessibilityIdentifier("map.sheet.nearby")
+                }
+            }
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("map.sheet")
     }
 
     func open() {
-        onOpen(detail.id)
+        onOpen(.station(detail.id))
     }
 
-    @ViewBuilder private var eyebrow: some View {
-        if let nearest, nearest.stationID == detail.id {
-            HStack(spacing: Space.pt6) {
-                Text("最寄り駅")
-                    .textCase(.uppercase)
-                if let distance = nearest.distance {
-                    distance.text
-                }
-            }
-            .accessibilityElement(children: .combine)
-            .accessibilityIdentifier("map.sheet.nearest")
-        } else if let city = detail.summary.city {
-            Text(city.resolved(for: locale))
+    func openNearby() {
+        onOpen(.nearby(detail.id))
+    }
+
+    private var isLargeText: Bool { dynamicTypeSize.isAccessibilitySize }
+
+    private var headerLayout: AnyLayout {
+        isLargeText
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.pt8))
+            : AnyLayout(HStackLayout(alignment: .bottom, spacing: Space.pt12))
+    }
+
+    private var buttonLayout: AnyLayout {
+        isLargeText ? AnyLayout(VStackLayout(spacing: Space.pt10)) : AnyLayout(HStackLayout(spacing: Space.pt10))
+    }
+
+    private var title: some View {
+        VStack(alignment: .leading, spacing: Space.pt4) {
+            eyebrow
                 .textCase(.uppercase)
+                .jrTextStyle(.eyebrow)
+                .foregroundStyle(Color(.textSecondary))
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline, spacing: Space.pt10) { names }
+                VStack(alignment: .leading, spacing: 0) { names }
+            }
+            .foregroundStyle(Color(.ink))
+            .lineLimit(1)
+            .minimumScaleFactor(0.6)
         }
     }
 
-    private var lines: [RailLine] {
-        detail.lines.map { entry in
-            RailLine(
-                name: entry.line.name,
-                color: LineColor.color(entry.line.colorHex),
-                isShinkansen: entry.line.kind == .shinkansen
-            )
+    @ViewBuilder private var names: some View {
+        Text(detail.summary.name.resolved(for: locale))
+            .jrTextStyle(.titleSheet)
+            .accessibilityAddTraits(.isHeader)
+            .accessibilityIdentifier("map.sheet.name")
+        Text(detail.summary.name.counterpart(for: locale))
+            .jrTextStyle(.jpSheet)
+            .accessibilityHidden(true)
+    }
+
+    @ViewBuilder private var eyebrow: some View {
+        if isNearest {
+            Text("最寄り駅")
+                .accessibilityIdentifier("map.sheet.nearest")
+        } else if let city = detail.summary.city {
+            Text(city.resolved(for: locale))
         }
     }
 }
@@ -142,11 +171,31 @@ struct AreaChip: View {
 
 #Preview("Map · Nearest station sheet", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map, inset: 0) {
-        MapStationSheet(
-            selection: StationSample.selection,
-            nearest: NearestStationLabel(stationID: StationSample.kyoto.id, distance: .meters(420))
-        ) { _ in }
-        .padding(.top, Space.pt40)
+        MapStationSheet(selection: StationSample.nearby, isNearest: true, trip: StationSample.trip) { _ in }
+            .padding(.top, Space.pt40)
+    }
+}
+
+#Preview("Map · Nearest station sheet in Japanese", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        MapStationSheet(selection: StationSample.nearby, isNearest: true, trip: StationSample.trip) { _ in }
+            .padding(.top, Space.pt40)
+            .japanese()
+    }
+}
+
+#Preview("Map · Station sheet with a long name", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        MapStationSheet(selection: StationSample.longName, trip: StationSample.trip) { _ in }
+            .padding(.top, Space.pt40)
+    }
+}
+
+#Preview("Map · Station sheet in large text", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        MapStationSheet(selection: StationSample.nearby, isNearest: true, trip: StationSample.trip) { _ in }
+            .padding(.top, Space.pt40)
+            .dynamicTypeSize(.accessibility3)
     }
 }
 

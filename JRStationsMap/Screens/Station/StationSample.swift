@@ -141,4 +141,15 @@ enum StationSample {
     }
 
     static let selection = MapSelection(detail: kyoto, fact: TownFact(town: town))
+    static let nearby = MapSelection(detail: kyoto, fact: nil, hasPlaces: true)
+    static let longName = MapSelection(
+        detail: StationDetail(
+            summary: summary(
+                "Q3660507", "上越国際スキー場前駅", "Jōetsu International Skiing Ground Station"),
+            prefecture: nil, opened: nil, buildingYear: nil, about: nil, codes: [], operators: [],
+            lines: [StationLine(line: naraLine, code: nil)], otherLines: [], photos: []
+        ),
+        fact: nil
+    )
+    static let trip = StationTrip(distance: .meters(420), walkMinutes: 7)
 }

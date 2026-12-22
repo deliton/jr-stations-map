@@ -12,14 +12,20 @@ final class LocationUITests: XCTestCase {
         let name = app.staticTexts["map.sheet.name"]
         expect(name, label: "Yūrakuchō Station")
         XCTAssertTrue(AppLaunch.element(in: app, "map.sheet.nearest").exists)
+        let trip = AppLaunch.element(in: app, "map.sheet.trip")
+        XCTAssertTrue(trip.label.contains("min walk"), trip.label)
         XCTAssertTrue(AppLaunch.element(in: app, "map.user").exists)
         AppLaunch.attach(app, named: "Map opened on the nearest station", to: self)
 
         let station = app.buttons["map.station.Q801655"]
         XCTAssertTrue(station.waitForExistence(timeout: 15))
         station.tap()
-        XCTAssertTrue(station.isSelected, "the station under the position marker could not be tapped")
-        station.tap()
+        app.maps.firstMatch.swipeRight()
+        RunLoop.current.run(until: Date(timeIntervalSinceNow: 3))
+        XCTAssertEqual(name.label, "Yūrakuchō Station", "the tapped station did not keep the sheet")
+        app.buttons["map.locate"].tap()
+        RunLoop.current.run(until: Date(timeIntervalSinceNow: 3))
+        XCTAssertTrue(station.isSelected)
 
         app.maps.firstMatch.swipeRight()
         let moved = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)

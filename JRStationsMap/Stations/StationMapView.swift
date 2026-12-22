@@ -8,7 +8,7 @@ struct StationMapView: View {
     let model: StationMapModel
     @Bindable var locator: MapLocator
     let fix: UserFix?
-    let selectedID: String?
+    let selected: SelectedStation?
     let showsStations: Bool
     let places: MapPlacePins
     let onSelect: (String) -> Void
@@ -25,7 +25,7 @@ struct StationMapView: View {
             if showsStations {
                 ForEach(model.stations) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
-                        StationMapMarker(station: station, isSelected: station.id == selectedID, onSelect: onSelect)
+                        StationMapMarker(station: station, hub: selected?.hub(at: station.id), onSelect: onSelect)
                     }
                 }
             }
@@ -74,20 +74,16 @@ struct UserMapContent: MapContent {
 
 struct StationMapMarker: View {
     let station: StationRecord
-    let isSelected: Bool
+    let hub: [RailLine]?
     let onSelect: (String) -> Void
 
     var body: some View {
         Button(action: select) {
-            StationDot(line: StationMapView.marker)
-                .scaleEffect(isSelected ? 1.4 : 1)
-                .frame(width: Size.hit, height: Size.hit)
-                .contentShape(Circle())
+            StationPin(hub: hub) { StationDot(line: StationMapView.marker) }
         }
         .buttonStyle(.plain)
-        .animation(.snappy, value: isSelected)
         .accessibilityLabel(station.title)
-        .accessibilityAddTraits(isSelected ? .isSelected : [])
+        .accessibilityAddTraits(hub != nil ? .isSelected : [])
         .accessibilityIdentifier("map.station.\(station.id)")
     }
 

@@ -4,6 +4,7 @@ import Observation
 struct MapSelection: Hashable {
     let detail: StationDetail
     let fact: TownFact?
+    var hasPlaces = false
 }
 
 @MainActor
@@ -26,6 +27,10 @@ final class MapSelectionModel {
         places.attach(store)
         guard self.store == nil else { return }
         self.store = store
+    }
+
+    var marked: SelectedStation? {
+        selection.map { SelectedStation($0.detail) }
     }
 
     var isPinned: Bool {
@@ -94,8 +99,11 @@ final class MapSelectionModel {
         let ticket = loads
         guard let store, let detail = try? await store.station(id: id) else { return }
         let history = try? await store.history(stationID: id)
+        let nearby = try? await store.places(near: id)
         guard ticket == loads else { return }
-        selection = MapSelection(detail: detail, fact: TownFact(town: history?.town))
+        selection = MapSelection(
+            detail: detail, fact: TownFact(town: history?.town), hasPlaces: nearby?.isEmpty == false
+        )
         if selection?.fact == nil {
             showsArea = false
         }

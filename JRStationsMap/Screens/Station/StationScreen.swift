@@ -3,13 +3,14 @@ import SwiftUI
 struct StationScreen: View {
     let id: String
     var isAnimated = true
+    var section = Segment.overview.id
     @Environment(\.stationStore) private var store
 
     var body: some View {
         LoadingView(
             load: { [store, id] in try await StationContent.load(id: id, from: store) },
             isAnimated: isAnimated,
-            content: { StationOverview(content: $0, isAnimated: isAnimated) },
+            content: { StationOverview(content: $0, isAnimated: isAnimated, section: section) },
             placeholder: { StationSkeleton() }
         )
         .background(Color(.bgPage))

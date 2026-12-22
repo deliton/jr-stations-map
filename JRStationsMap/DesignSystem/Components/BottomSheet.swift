@@ -15,12 +15,31 @@ struct BottomSheet<Content: View>: View {
         .padding(.top, Space.pt10)
         .padding(.horizontal, Space.pt20)
         .padding(.bottom, Space.pt28)
-        .background(
-            Color(.surface),
-            in: UnevenRoundedRectangle(
-                topLeadingRadius: Radius.pt24, topTrailingRadius: Radius.pt24, style: .continuous
-            )
-        )
+        .background {
+            UnevenRoundedRectangle(topLeadingRadius: Radius.pt24, topTrailingRadius: Radius.pt24, style: .continuous)
+                .fill(Color(.surface))
+                .ignoresSafeArea(edges: .bottom)
+        }
+    }
+}
+
+struct TripSummary: View {
+    let distance: TravelDistance
+    let walkMinutes: Int?
+    var alignment = HorizontalAlignment.trailing
+
+    var body: some View {
+        VStack(alignment: alignment, spacing: 0) {
+            distance.text
+                .jrTextStyle(.heading)
+                .foregroundStyle(Color(.ink))
+            if let walkMinutes {
+                Text("徒歩\(walkMinutes)分")
+                    .jrTextStyle(.caption)
+                    .foregroundStyle(Color(.textSecondary))
+            }
+        }
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -47,14 +66,7 @@ struct NearestStationSheet: View {
             HStack(alignment: .bottom, spacing: Space.pt12) {
                 title
                 Spacer(minLength: 0)
-                VStack(alignment: .trailing, spacing: 0) {
-                    station.distance.text
-                        .jrTextStyle(.heading)
-                        .foregroundStyle(Color(.ink))
-                    Text("徒歩\(station.walkMinutes)分")
-                        .jrTextStyle(.caption)
-                        .foregroundStyle(Color(.textSecondary))
-                }
+                TripSummary(distance: station.distance, walkMinutes: station.walkMinutes)
             }
             LineBadgeGroup(lines: station.lines)
             HStack(spacing: Space.pt10) {

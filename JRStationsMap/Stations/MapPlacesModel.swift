@@ -31,18 +31,20 @@ final class MapPlacesModel {
         Set([showsHistory ? .history : nil, showsSights ? .sights : nil].compactMap { $0 })
     }
 
-    func show(_ area: StationArea?, around stations: [Coordinate], project: Projection) async {
+    func show(
+        _ area: StationArea?, around stations: [Coordinate], hub: Coordinate? = nil, project: Projection
+    ) async {
         loads += 1
         let ticket = loads
         let loaded = await load(area)
         guard ticket == loads else { return }
         self.area = area
         found = loaded
-        arrange(around: stations, project: project)
+        arrange(around: stations, hub: hub, project: project)
     }
 
-    func arrange(around stations: [Coordinate], project: Projection) {
-        let layout = MapPinLayout(stations: stations.compactMap(project))
+    func arrange(around stations: [Coordinate], hub: Coordinate? = nil, project: Projection) {
+        let layout = MapPinLayout(stations: stations.compactMap(project), hub: hub.flatMap(project))
         pins = layout.fitting(ranked, project: project)
         if let selected, !pins.contains(selected) {
             deselect()

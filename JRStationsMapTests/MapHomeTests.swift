@@ -43,6 +43,39 @@ struct MapHomeTests {
         #expect(model.selection?.detail.id == "Q283196")
     }
 
+    @Test func theMarkedStationIsTheOneOnTheSheetWithItsLines() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        #expect(model.marked == nil)
+        await model.follow(Self.kyotoCentre)
+        let marked = try #require(model.marked)
+        #expect(marked.id == "Q801046")
+        #expect(marked.hub(at: "Q801046")?.count == 5)
+        #expect(marked.hub(at: "Q283196") == nil)
+        #expect(marked.coordinate == model.selection?.detail.summary.coordinate)
+        await model.pick("Q283196")
+        #expect(model.marked?.id == "Q283196")
+        await model.follow(Self.kyotoCentre)
+        #expect(model.marked?.id == "Q283196")
+    }
+
+    @Test(arguments: ["Q678461", "Q800894", "Q855831", "Q1042687"])
+    func stationsServedOnlyByAPopularLineShowThatLine(id: String) async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        await model.pick(id)
+        #expect(model.marked?.lines.count == 1)
+    }
+
+    @Test func theSheetKnowsWhetherAStationHasPlacesNearby() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        await model.pick("Q801046")
+        #expect(model.selection?.hasPlaces == true)
+        await model.pick("Q1042474")
+        #expect(model.selection?.hasPlaces == false)
+        let empty = MapSelectionModel(store: FakeStationStore(town: nil))
+        await empty.pick("Q801046")
+        #expect(empty.selection?.hasPlaces == false)
+    }
+
     @Test func withoutDataNothingIsSelected() async {
         let model = MapSelectionModel(store: nil)
         await model.follow(Self.kyotoCentre)
@@ -112,11 +145,15 @@ struct MapHomeTests {
     }
 
     @Test func sheetAndMarkerButtonsPassTheStation() {
+        var routes: [Route] = []
+        let sheet = MapStationSheet(selection: StationSample.nearby) { routes.append($0) }
+        sheet.open()
+        sheet.openNearby()
+        #expect(routes == [.station("Q801046"), .nearby("Q801046")])
         var opened: [String] = []
-        MapStationSheet(selection: StationSample.selection) { opened.append($0) }.open()
         let record = StationRecord(id: "Q1", title: "A", latitude: 35, longitude: 135)
-        StationMapMarker(station: record, isSelected: false) { opened.append($0) }.select()
-        #expect(opened == ["Q801046", "Q1"])
+        StationMapMarker(station: record, hub: nil) { opened.append($0) }.select()
+        #expect(opened == ["Q1"])
     }
 
     @Test func homeShowsTheMapWithItsSheet() async throws {
@@ -140,16 +177,17 @@ struct MapHomeTests {
         let window = try Host.show(
             VStack {
                 MapStationSheet(
-                    selection: StationSample.selection,
-                    nearest: NearestStationLabel(stationID: StationSample.kyoto.id, distance: .meters(420))
+                    selection: StationSample.nearby, isNearest: true, trip: StationSample.trip
                 ) { _ in }
+                MapStationSheet(selection: StationSample.nearby, trip: StationSample.trip) { _ in }
+                    .dynamicTypeSize(.accessibility3)
                 MapStationSheet(selection: MapSelection(detail: StationScreenTests.bare, fact: nil)) { _ in }
                 if let fact = StationSample.selection.fact {
                     MapAreaSheet(fact: fact, onClose: {})
                 }
                 AreaChip(town: StationSample.town.name, isOn: true) {}
                 StationMapMarker(
-                    station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), isSelected: true
+                    station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), hub: [.kyoto]
                 ) { _ in }
             }
         )

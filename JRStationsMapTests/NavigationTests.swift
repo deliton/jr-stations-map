@@ -5,6 +5,7 @@ import Testing
 struct RouteTests {
     @Test(arguments: [
         ("station/Q801046", Route.station("Q801046")),
+        ("nearby/Q801046", Route.nearby("Q801046")),
         ("place/Q1", Route.place("Q1")),
         ("line/Q1157044-jr-west", Route.line("Q1157044-jr-west")),
         ("credits", Route.credits),

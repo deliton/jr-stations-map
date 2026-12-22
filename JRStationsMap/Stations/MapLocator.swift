@@ -2,11 +2,6 @@ import MapKit
 import Observation
 import SwiftUI
 
-struct NearestStationLabel: Equatable {
-    let stationID: String
-    let distance: TravelDistance?
-}
-
 @MainActor
 @Observable
 final class MapLocator {
@@ -14,7 +9,7 @@ final class MapLocator {
 
     var position: MapCameraPosition
     var notice: LocationNotice?
-    private(set) var nearest: NearestStationLabel?
+    private(set) var nearestID: String?
     private var openedID: String?
     private var isOpening = true
     private var isWaiting = false
@@ -26,16 +21,14 @@ final class MapLocator {
 
     func update(_ fix: UserFix?, store: (any StationStore)?, picker: MapSelectionModel) async {
         guard let fix, let store else {
-            nearest = nil
+            nearestID = nil
             return
         }
         guard let found = try? await store.nearestStations(to: fix.coordinate, limit: 1), !Task.isCancelled else {
             return
         }
         let station = found.first { $0.meters <= Self.reachMeters }
-        nearest = station.map {
-            NearestStationLabel(stationID: $0.id, distance: TravelDistance.from(fix, to: $0.station.coordinate))
-        }
+        nearestID = station?.id
         if isWaiting {
             await recenter(on: fix, station: station, picker: picker)
         } else if isOpening {

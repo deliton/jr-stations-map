@@ -32,6 +32,20 @@ struct MapPinLayoutTests {
         #expect(Self.ids([station], [Self.record("a", across: 100)]) == (fits ? ["a"] : []))
     }
 
+    @Test(arguments: [
+        (CGPoint(x: 145, y: 80), false),
+        (CGPoint(x: 152, y: 80), true),
+        (CGPoint(x: 100, y: 125), false),
+        (CGPoint(x: 100, y: 130), true),
+        (CGPoint(x: 100, y: 14), false),
+        (CGPoint(x: 100, y: 12), true),
+    ])
+    func aPinStaysClearOfTheSelectedStation(hub: CGPoint, fits: Bool) {
+        let layout = MapPinLayout(stations: [], hub: hub)
+        let chosen = layout.fitting([Self.record("a", across: 100)], project: Self.flat)
+        #expect(chosen.count == (fits ? 1 : 0))
+    }
+
     @Test func theFirstPlaceKeepsTheSpotAndCrowdedOnesWait() {
         let places = [
             Self.record("first", across: 100),
