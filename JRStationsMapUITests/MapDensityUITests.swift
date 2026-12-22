@@ -26,7 +26,8 @@ final class MapDensityUITests: XCTestCase {
                 (top...bottom).contains($0.frame.midY) && (80...280).contains($0.frame.midX) && $0.isHittable
             })
         let identifier = grabbed.identifier
-        grabbed.tap()
+        app.buttons[identifier].tap()
+        Self.wait { app.buttons[identifier].isSelected }
         XCTAssertTrue(app.buttons[identifier].isSelected)
         RunLoop.current.run(until: Date(timeIntervalSinceNow: 1))
         let before = app.buttons[identifier].frame
@@ -40,12 +41,17 @@ final class MapDensityUITests: XCTestCase {
 
     @MainActor
     private static func waitForStations(moreThan count: Int, in status: XCUIElement) {
-        let deadline = Date(timeIntervalSinceNow: 15)
-        while stationsInView(status.label) <= count, Date() < deadline {
-            RunLoop.current.run(until: Date(timeIntervalSinceNow: 0.3))
-        }
+        wait { stationsInView(status.label) > count }
         XCTAssertGreaterThan(stationsInView(status.label), count, status.label)
         XCTAssertNotNil(status.label.range(of: "^[0-9,]+ of [0-9,]+ JR stations$", options: .regularExpression))
+    }
+
+    @MainActor
+    private static func wait(until isTrue: () -> Bool) {
+        let deadline = Date(timeIntervalSinceNow: 15)
+        while !isTrue(), Date() < deadline {
+            RunLoop.current.run(until: Date(timeIntervalSinceNow: 0.3))
+        }
     }
 
     private static func checkSpacing(of pins: [CGRect]) {
