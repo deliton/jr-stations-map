@@ -1,0 +1,58 @@
+diff --git a/JRStationsMap/Stations/MapLocator.swift b/JRStationsMap/Stations/MapLocator.swift
+index fcd9f97f..060d2c55 100644
+--- a/JRStationsMap/Stations/MapLocator.swift
++++ b/JRStationsMap/Stations/MapLocator.swift
+@@ -16,7 +16,7 @@ final class MapLocator {
+     private var glide: Animation?
+ 
+     init() {
+-        position = .region(StationMapDefaults.start)
++        position = .region(MapProbe.start ?? StationMapDefaults.start)
+     }
+ 
+     func update(_ fix: UserFix?, store: (any StationStore)?, picker: MapSelectionModel) async {
+diff --git a/JRStationsMap/Stations/MapProbe.swift b/JRStationsMap/Stations/MapProbe.swift
+new file mode 100644
+index 00000000..bfc9bad7
+--- /dev/null
++++ b/JRStationsMap/Stations/MapProbe.swift
+@@ -0,0 +1,12 @@
++import MapKit
++
++enum MapProbe {
++    static let start: MKCoordinateRegion? = UserDefaults.standard.string(forKey: "probeRegion").flatMap { text in
++        let numbers = text.split(separator: ",").compactMap { Double($0) }
++        guard numbers.count == 3 else { return nil }
++        return MKCoordinateRegion(
++            center: CLLocationCoordinate2D(latitude: numbers[0], longitude: numbers[1]),
++            span: MKCoordinateSpan(latitudeDelta: numbers[2], longitudeDelta: numbers[2])
++        )
++    }
++}
+diff --git a/JRStationsMapUITests/MapProbeUITests.swift b/JRStationsMapUITests/MapProbeUITests.swift
+new file mode 100644
+index 00000000..907c601c
+--- /dev/null
++++ b/JRStationsMapUITests/MapProbeUITests.swift
+@@ -0,0 +1,21 @@
++import XCTest
++
++final class MapProbeUITests: XCTestCase {
++    @MainActor
++    func testPictures() throws {
++        for (name, region) in [
++            ("close", "34.9858,135.7588,0.06"), ("opening", "34.9858,135.7588,0.14"),
++            ("far", "34.9858,135.7588,0.6"), ("tokyo", "35.6812,139.7671,0.06"),
++        ] {
++            for look in [XCUIDevice.Appearance.dark, .light] {
++                XCUIDevice.shared.appearance = look
++                let app = AppLaunch.app()
++                app.launchArguments += ["-probeRegion", region]
++                app.launch()
++                XCTAssertTrue(app.staticTexts["map.status"].waitForExistence(timeout: 30))
++                RunLoop.current.run(until: Date(timeIntervalSinceNow: 5))
++                AppLaunch.attach(app, named: "\(name)-\(look == .dark ? "dark" : "light")", to: self)
++            }
++        }
++    }
++}
