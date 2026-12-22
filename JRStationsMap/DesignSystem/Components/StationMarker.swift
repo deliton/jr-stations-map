@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct StationDot: View {
-    static let interchange = Color(.inkSurface)
+    nonisolated static let interchange = Color(.inkSurface)
 
     let color: Color
 

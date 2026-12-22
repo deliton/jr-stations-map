@@ -2,6 +2,7 @@ import SwiftUI
 
 struct MapStationSheet: View {
     let selection: MapSelection
+    var nearest: NearestStationLabel?
     let onOpen: (String) -> Void
     @Environment(\.locale) private var locale
 
@@ -10,12 +11,9 @@ struct MapStationSheet: View {
     var body: some View {
         BottomSheet {
             VStack(alignment: .leading, spacing: Space.pt4) {
-                if let city = detail.summary.city {
-                    Text(city.resolved(for: locale))
-                        .textCase(.uppercase)
-                        .jrTextStyle(.eyebrow)
-                        .foregroundStyle(Color(.textSecondary))
-                }
+                eyebrow
+                    .jrTextStyle(.eyebrow)
+                    .foregroundStyle(Color(.textSecondary))
                 HStack(alignment: .firstTextBaseline, spacing: Space.pt10) {
                     Text(detail.summary.name.resolved(for: locale))
                         .jrTextStyle(.titleSheet)
@@ -41,6 +39,23 @@ struct MapStationSheet: View {
 
     func open() {
         onOpen(detail.id)
+    }
+
+    @ViewBuilder private var eyebrow: some View {
+        if let nearest, nearest.stationID == detail.id {
+            HStack(spacing: Space.pt6) {
+                Text("最寄り駅")
+                    .textCase(.uppercase)
+                if let distance = nearest.distance {
+                    distance.text
+                }
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityIdentifier("map.sheet.nearest")
+        } else if let city = detail.summary.city {
+            Text(city.resolved(for: locale))
+                .textCase(.uppercase)
+        }
     }
 
     private var lines: [RailLine] {
@@ -122,6 +137,16 @@ struct AreaChip: View {
     PreviewPair(ground: .map, inset: 0) {
         MapStationSheet(selection: StationSample.selection) { _ in }
             .padding(.top, Space.pt40)
+    }
+}
+
+#Preview("Map · Nearest station sheet", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        MapStationSheet(
+            selection: StationSample.selection,
+            nearest: NearestStationLabel(stationID: StationSample.kyoto.id, distance: .meters(420))
+        ) { _ in }
+        .padding(.top, Space.pt40)
     }
 }
 

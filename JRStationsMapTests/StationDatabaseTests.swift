@@ -56,7 +56,7 @@ struct StationDatabaseTests {
     @Test(arguments: [
         ("Q800953", ["FFD700"]),
         ("Q375154", ["9ACD32"]),
-        ("Q801447", ["2E8B57", "E21F26", "FE642E", "FFD700"]),
+        ("Q80562", ["00BFFF", "F68B1E", "FFD400"]),
         ("Q801046", ["0000CD", "0072BC", "878DDC", "B67C2B"]),
     ])
     func aStationCarriesTheColoursOfItsLines(id: String, colors: [String]) throws {

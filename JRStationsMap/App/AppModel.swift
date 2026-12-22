@@ -19,15 +19,18 @@ final class AppModel {
     let photos: PhotoStore
     let settings: AppSettings
     let splashHold: Duration
-    let location: LocationPermission
+    let location: LocationModel
     let recents: RecentSearchStore
     private let open: Open
 
-    init(options: LaunchOptions, settings: AppSettings, photos: PhotoStore, open: @escaping Open) {
+    init(
+        options: LaunchOptions, settings: AppSettings, photos: PhotoStore, location: LocationModel = LocationModel(),
+        open: @escaping Open
+    ) {
         self.settings = settings
         self.photos = photos
         self.open = open
-        location = LocationPermission()
+        self.location = location
         recents = RecentSearchStore(defaults: settings.defaults)
         splashHold = options.splashHold
         router = Router(path: options.route.map { [$0] } ?? [])
@@ -44,6 +47,7 @@ final class AppModel {
 
     func start() async {
         phase = .splash
+        location.start()
         let open = open
         async let opened = Self.check(open)
         try? await Task.sleep(for: splashHold)

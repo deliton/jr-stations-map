@@ -5,28 +5,16 @@ struct StationMapView: View {
     static let stroke = StrokeStyle(lineWidth: LaneSpread.lineWidth, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
+    @Bindable var locator: MapLocator
+    let fix: UserFix?
     let selectedID: String?
-    let keptIDs: Set<String>
+    var keptIDs: Set<String> = []
     let showsStations: Bool
     let onSelect: (String) -> Void
-    let onSettle: (Coordinate) -> Void
-    @State private var position: MapCameraPosition
-
-    init(
-        model: StationMapModel, selectedID: String? = nil, keptIDs: Set<String> = [], showsStations: Bool = true,
-        onSelect: @escaping (String) -> Void, onSettle: @escaping (Coordinate) -> Void
-    ) {
-        self.model = model
-        self.selectedID = selectedID
-        self.keptIDs = keptIDs
-        self.showsStations = showsStations
-        self.onSelect = onSelect
-        self.onSettle = onSettle
-        _position = State(initialValue: .region(StationMapDefaults.start))
-    }
+    let onSettle: (Coordinate, Bool) -> Void
 
     var body: some View {
-        Map(position: $position) {
+        Map(position: $locator.position) {
             ForEach(model.lines) { path in
                 MapPolyline(coordinates: path.coordinates)
                     .stroke(path.color, style: Self.stroke)
@@ -39,11 +27,12 @@ struct StationMapView: View {
                     }
                 }
             }
+            UserMapContent(fix: fix)
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
-            onSettle(Coordinate(latitude: context.region.center.latitude, longitude: context.region.center.longitude))
+            onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
         }
         .onMapCameraChange(frequency: .continuous) { context in
             model.thin(context.region)
@@ -62,6 +51,28 @@ struct StationMapView: View {
                 .background(Color(.floating), in: Capsule())
                 .padding(.top, Space.pt8)
                 .accessibilityIdentifier("map.status")
+        }
+    }
+}
+
+struct UserMapContent: MapContent {
+    let fix: UserFix?
+
+    var body: some MapContent {
+        if let fix {
+            if fix.isExact {
+                Annotation("現在地", coordinate: fix.coordinate.point, anchor: .center) {
+                    UserLocationMarker()
+                        .frame(width: Size.icon, height: Size.icon)
+                        .allowsHitTesting(false)
+                        .accessibilityIdentifier("map.user")
+                }
+                .annotationTitles(.hidden)
+            } else {
+                MapCircle(center: fix.coordinate.point, radius: fix.accuracyMeters)
+                    .foregroundStyle(Color(.accent).opacity(0.15))
+                    .stroke(Color(.accent), lineWidth: 1)
+            }
         }
     }
 }

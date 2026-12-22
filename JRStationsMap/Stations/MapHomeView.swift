@@ -3,36 +3,74 @@ import SwiftUI
 struct MapHomeView: View {
     let map: StationMapModel
     let store: (any StationStore)?
+    let location: LocationModel?
     let openStation: (String) -> Void
     @State private var picker: MapSelectionModel
+    @State private var locator: MapLocator
     @State private var showsStations: Bool
+    @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(
-        map: StationMapModel, store: (any StationStore)?, picker: MapSelectionModel = MapSelectionModel(store: nil),
-        openStation: @escaping (String) -> Void
+        map: StationMapModel, store: (any StationStore)?, location: LocationModel? = nil,
+        picker: MapSelectionModel = MapSelectionModel(store: nil), openStation: @escaping (String) -> Void
     ) {
         self.map = map
         self.store = store
+        self.location = location
         self.openStation = openStation
         _picker = State(initialValue: picker)
+        _locator = State(initialValue: MapLocator())
         _showsStations = State(initialValue: true)
     }
 
     var body: some View {
         StationMapView(
             model: map,
+            locator: locator,
+            fix: location?.fix,
             selectedID: picker.pinnedID,
             keptIDs: keptIDs,
             showsStations: showsStations,
             onSelect: picker.select,
             onSettle: picker.settle
         )
+        .overlay(alignment: .bottomTrailing) { locateButton }
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
         .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
-        .onAppear { picker.attach(store) }
+        .modifier(LocationAlert(notice: $locator.notice, openURL: openURL))
+        .onAppear(perform: appear)
+        .onDisappear(perform: disappear)
+        .onChange(of: location?.failures, locator.fail)
+        .task(id: location?.fix) { await locator.update(location?.fix, store: store, picker: picker) }
+    }
+
+    func appear() {
+        picker.attach(store)
+        location?.start()
+    }
+
+    func disappear() {
+        location?.stop()
+    }
+
+    func locate() {
+        guard let location else { return }
+        let animation = Motion.respecting(reduceMotion, Motion.screen)
+        Task { await locator.locate(location, store: store, picker: picker, animation: animation) }
+    }
+
+    @ViewBuilder private var locateButton: some View {
+        if let location {
+            JRIconButton(
+                icon: .navigate, label: location.access == .allowed ? "現在地に戻る" : "現在地を使う", kind: .fab,
+                action: locate
+            )
+            .padding(Space.pt16)
+            .accessibilityIdentifier("map.locate")
+        }
     }
 
     private var keptIDs: Set<String> {
@@ -58,7 +96,7 @@ struct MapHomeView: View {
                 MapAreaSheet(fact: fact, onClose: picker.closeArea)
                     .transition(.rise)
             } else {
-                MapStationSheet(selection: selection, onOpen: openStation)
+                MapStationSheet(selection: selection, nearest: locator.nearest, onOpen: openStation)
                     .transition(.rise)
             }
         }

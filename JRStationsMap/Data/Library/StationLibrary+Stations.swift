@@ -127,7 +127,8 @@ extension StationLibrary {
             found = try stations(around: coordinate, span: span)
                 .map { NearbyStation(station: $0, meters: coordinate.meters(to: $0.coordinate)) }
                 .sorted { $0.meters < $1.meters }
-            if found.count >= limit {
+            let reach = coordinate.reach(ofDegrees: span)
+            if found.count >= limit, found.prefix(limit).allSatisfy({ $0.meters <= reach }) {
                 break
             }
         }

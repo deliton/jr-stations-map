@@ -4,23 +4,15 @@ import Testing
 
 @testable import JRStationsMap
 
-final class FakeAuthorizer: LocationAuthorizing {
-    private(set) var requests = 0
-
-    func requestWhenInUseAuthorization() {
-        requests += 1
-    }
-}
-
 @MainActor
 struct ScreenActionTests {
     @Test func usingTheLocationAsksAndMovesOn() {
-        let authorizer = FakeAuthorizer()
+        let source = FakeLocationSource()
         let done = Box(false)
         let screen = LocationPermissionScreen(
-            onDone: { done.value = true }, permission: LocationPermission(manager: authorizer))
+            onDone: { done.value = true }, location: LocationModel(source: source))
         screen.useLocation()
-        #expect(authorizer.requests == 1)
+        #expect(source.asks == 1)
         #expect(done.value)
     }
 
