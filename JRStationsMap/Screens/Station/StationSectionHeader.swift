@@ -28,7 +28,7 @@ struct StationSectionHeader: View {
             .onScrollVisibilityChange(threshold: Self.mostlyHidden) { isInView = $0 }
             .preference(key: ScreenChromeKey.self, value: isDark && isInView ? .dark : nil)
             .background {
-                if isDark && isInView && !UserDefaults.standard.bool(forKey: "probe.noCover") { LightStatusBar() }
+                if isDark && isInView { LightStatusBar() }
             }
             .toolbarColorScheme(isDark && isInView ? .dark : nil, for: .navigationBar)
     }
