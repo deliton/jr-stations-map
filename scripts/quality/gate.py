@@ -2,21 +2,29 @@ import json
 import os
 import sys
 
-OPTIONAL_WHEN_NO_UI_CHANGES = {"ui"}
+RECORDING = "snapshots are being recorded, the checks start again when Record snapshots finishes"
+
+
+def skip_is_proven(job: str, needs: dict) -> bool:
+    proven = needs.get("plan", {}).get("outputs", {})
+    if job == "unit":
+        return bool(proven.get("unit_evidence"))
+    if job == "ui":
+        mode = needs.get("changes", {}).get("outputs", {}).get("e2e_mode", "")
+        return mode == "none" or bool(proven.get("ui_evidence"))
+    return False
 
 
 def gate_errors(needs: dict) -> list[str]:
     errors = []
-    mode = needs.get("changes", {}).get("outputs", {}).get("e2e_mode", "")
+    if needs.get("plan", {}).get("outputs", {}).get("recording") == "true":
+        errors.append(RECORDING)
     for job, info in sorted(needs.items()):
         result = info.get("result")
-        if result == "success":
-            continue
-        if result == "skipped" and job in OPTIONAL_WHEN_NO_UI_CHANGES and mode == "none":
+        if result == "success" or (result == "skipped" and skip_is_proven(job, needs)):
             continue
         errors.append(f"{job}: {result}")
-    if "changes" not in needs:
-        errors.append("changes: missing")
+    errors += [f"{job}: missing" for job in ("changes", "plan") if job not in needs]
     return errors
 
 
@@ -25,6 +33,10 @@ def main() -> int:
     errors = gate_errors(needs)
     for job, info in sorted(needs.items()):
         print(f"{job}: {info.get('result')}")
+    for kind in ("unit", "ui"):
+        run = needs.get("plan", {}).get("outputs", {}).get(f"{kind}_evidence")
+        if run:
+            print(f"{kind}: passed on exactly this code in run {run}")
     for error in errors:
         print(f"error: {error}", file=sys.stderr)
     print("quality gate passed" if not errors else "quality gate failed")
