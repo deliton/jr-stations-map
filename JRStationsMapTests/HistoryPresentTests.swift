@@ -3,6 +3,7 @@ import Testing
 
 @testable import JRStationsMap
 
+@MainActor
 struct HistoryPresentTests {
     static let english = Locale(identifier: "en_US")
     static let japanese = Locale(identifier: "ja_JP")

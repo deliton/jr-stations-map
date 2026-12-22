@@ -14,6 +14,7 @@ extension StationLibrary {
     }
 }
 
+@MainActor
 struct StationHeaderDataTests {
     static let frame = ExploreMapFrame(width: 393, topInset: 59)
 
