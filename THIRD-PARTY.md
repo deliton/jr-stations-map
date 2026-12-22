@@ -1,0 +1,47 @@
+# Third-party material
+
+The [PolyForm Strict License](LICENSE) covers the app's own code and design. It does not cover the material on this page, which belongs to others or is derived from their work. That material keeps the license of its source, and nothing in LICENSE limits what that license lets anyone do with it.
+
+## Data and texts
+
+| Where | What | Source | License |
+| --- | --- | --- | --- |
+| `data/*.json`, except the rows below | Stations, lines, codes and places | Wikidata | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| `data/admin.json`, `data/line_shapes.json`, `data/other_lines.json` | Municipalities, track geometry, other companies' lines | 国土数値情報（国土交通省）, processed | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `data/places.json` (rows with `source` `openstreetmap`), `data/station_places.json` | Food, viewpoints and the list of places near each station | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| `data/photos.json`, `data/place_photos.json` | Links, authors and captions of photos. The image files are not in this repository | Wikimedia Commons | per photo, in each entry's `license` |
+| `data/text/`, except its README | Station and town texts, summarized and translated | Japanese Wikipedia, articles listed in each file | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) |
+| Sample texts in the previews and tests (Swift and Python) that name a Wikipedia article as their source | Short station and town texts | Japanese Wikipedia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) |
+
+[data/README.md](data/README.md) and [data/text/README.md](data/text/README.md) list every file with its source, license and the credit it needs.
+
+## The bundled database
+
+`JRStationsMap/Stations/jr-stations.sqlite`, and the copies published under Releases, are built from the files above. No part of the database is under the PolyForm Strict License. Each table keeps the license of the data in it:
+
+| Tables | License |
+| --- | --- |
+| `place`, `station_place`, `place_search` | ODbL 1.0 where they hold or are built with OpenStreetMap data, CC0 1.0 for the rows with `source` `wikidata` |
+| `line_shape`, `station_other_line`, and the prefecture and city of each `station` | CC BY 4.0 |
+| Every text written from Wikipedia articles: `station_event`, `station_glossary_term`, `story`, `story_event`, `glossary_term`, `town`, `town_event`, `town_highlight`, and `about_ja` and `about_en` of `station` | CC BY-SA 4.0, with the articles in `text_source` |
+| `photo` | per photo, in its `license` column |
+| Everything else | the license [data/README.md](data/README.md) gives for its file, mostly CC0 1.0 |
+
+Anyone may reuse this data under those licenses. The scripts that build it, in `scripts/`, are part of the app's own code.
+
+## Fonts
+
+| Files in `JRStationsMap/Resources/Fonts` | License |
+| --- | --- |
+| Inter | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/Inter-OFL.txt) |
+| Noto Sans JP | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
+| Space Grotesk | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/SpaceGrotesk-OFL.txt) |
+
+## Swift packages
+
+Xcode downloads these when it builds the project. Their code is not in this repository.
+
+| Package | License |
+| --- | --- |
+| [Prefire](https://github.com/BarredEwe/Prefire) | Apache License 2.0 |
+| [swift-snapshot-testing](https://github.com/pointfreeco/swift-snapshot-testing) | MIT |
