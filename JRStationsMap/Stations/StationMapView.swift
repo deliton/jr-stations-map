@@ -11,7 +11,7 @@ struct StationMapView: View {
     let selectedID: String?
     let showsStations: Bool
     let onSelect: (String) -> Void
-    let onSettle: (Coordinate, Bool) -> Void
+    let onSettle: (Coordinate) -> Void
 
     var body: some View {
         Map(position: $locator.position) {
@@ -31,8 +31,10 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
-            onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
+            onSettle(Coordinate(context.region.center))
         }
+        .simultaneousGesture(DragGesture().onChanged { _ in locator.moveByHand() })
+        .simultaneousGesture(MagnifyGesture().onChanged { _ in locator.moveByHand() })
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
                 .jrTextStyle(.status)
