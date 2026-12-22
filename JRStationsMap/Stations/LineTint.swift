@@ -70,27 +70,31 @@ struct LineTint: Equatable {
 
 struct LineWave {
     static let latitudeScale = cos(36 * Double.pi / 180)
+    static let lightest = kilometers(CLLocationCoordinate2D(latitude: 34.9858, longitude: 135.7588))
     static let steps = 4.0
 
     let halfKilometers: Double
 
     static func fitting(_ detail: LineDetail) -> LineWave? {
         switch detail {
-        case .near: LineWave(halfKilometers: 7)
-        case .close: LineWave(halfKilometers: 80)
+        case .near: LineWave(halfKilometers: 6)
+        case .close: LineWave(halfKilometers: 40)
         case .overview: nil
         }
     }
 
     func share(at place: SIMD2<Double>) -> Double {
-        let turn = place * (Double.pi / halfKilometers)
-        return min(1, max(0, 0.5 + 0.35 * (sin(turn.x) + sin(turn.y))))
+        let turn = (place - Self.lightest) * (Double.pi / halfKilometers)
+        return 0.5 - 0.5 * cos(turn.x) * cos(turn.y)
+    }
+
+    static func kilometers(_ place: CLLocationCoordinate2D) -> SIMD2<Double> {
+        SIMD2(place.longitude * latitudeScale, place.latitude) * (TraceGeometry.metersPerDegree / 1000)
     }
 
     func stops(along track: [CLLocationCoordinate2D], tint: LineTint) -> [Gradient.Stop] {
         guard track.count > 1 else { return [] }
-        let degree = TraceGeometry.metersPerDegree / 1000
-        let points = track.map { SIMD2($0.longitude * Self.latitudeScale, $0.latitude) * degree }
+        let points = track.map(Self.kilometers)
         let along = LaneSpread.distances(points)
         let total = along[along.count - 1]
         guard total > 0 else { return [] }

@@ -59,6 +59,16 @@ struct LineLookTests {
         #expect(LineTint.turn(282, toward: [60, 180, 300], by: 6) == 288)
     }
 
+    @Test func aLineIsLightAtKyotoAndDarkSixKilometresAway() throws {
+        let wave = try #require(LineWave.fitting(.near))
+        let kyoto = LineWave.lightest
+        #expect(abs(wave.share(at: kyoto)) < 0.001)
+        #expect(abs(wave.share(at: kyoto + SIMD2(6, 0)) - 1) < 0.001)
+        #expect(abs(wave.share(at: kyoto + SIMD2(0, -6)) - 1) < 0.001)
+        #expect(abs(wave.share(at: kyoto + SIMD2(12, 0))) < 0.001)
+        #expect(LineWave.kilometers(StationMapDefaults.start.center) == kyoto)
+    }
+
     @Test func twoPiecesOfALineMeetInTheSameColour() throws {
         let track = [
             CLLocationCoordinate2D(latitude: 34.98, longitude: 135.70),
