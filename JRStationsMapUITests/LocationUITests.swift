@@ -82,7 +82,8 @@ final class LocationUITests: XCTestCase {
         pause(2)
         XCTAssertEqual(name.label, "Yūrakuchō Station", "the drag selected a station")
         let before = place(of: home)
-        let other = app.buttons[try otherStation(in: app)]
+        let other = app.buttons["map.station.Q801436"]
+        XCTAssertTrue(other.waitForExistence(timeout: 5))
         other.tap()
         let changed = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)
         XCTAssertEqual(XCTWaiter().wait(for: [changed], timeout: 10), .completed, name.label)

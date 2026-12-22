@@ -28,8 +28,12 @@ final class MapPlacesUITests: XCTestCase {
         try dragDown(app)
         XCTAssertTrue(callout.exists, "the callout closed when the map moved")
         XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it moved")
-        let after = app.buttons[identifier].frame
-        XCTAssertGreaterThan(after.midY - before.midY, 10)
+        var after = before
+        waitUntil("the drag moved the pin from \(before) to \(after)") {
+            let last = after
+            after = app.buttons[identifier].frame
+            return after == last && after.midY - before.midY > 10
+        }
         checkCallout(callout.frame, pointsAt: after)
         AppLaunch.attach(app, named: "Callout after moving the map", to: self)
 
@@ -94,7 +98,9 @@ final class MapPlacesUITests: XCTestCase {
             forDuration: 0.1, thenDragTo: dot.withOffset(CGVector(dx: 40, dy: 40)), withVelocity: .slow,
             thenHoldForDuration: 0.3
         )
-        XCTAssertGreaterThan(kyoto.frame.midX - before.midX, 10, "the drag from the station moved the map")
+        waitUntil("the drag from the station moved the map from \(before) to \(kyoto.frame)") {
+            kyoto.frame.midX - before.midX > 10
+        }
         XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
 
         let apart = kyoto.frame.midX - nishioji.frame.midX
