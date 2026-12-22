@@ -44,6 +44,36 @@ final class LocationUITests: XCTestCase {
     }
 
     @MainActor
+    func testDraggingTheMapAwayReleasesTheStationItOpenedOn() throws {
+        let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
+        let name = app.staticTexts["map.sheet.name"]
+        expect(name, label: "Yūrakuchō Station")
+        drag(app, across: 0.6)
+        let moved = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)
+        XCTAssertEqual(XCTWaiter().wait(for: [moved], timeout: 15), .completed, name.label)
+        AppLaunch.attach(app, named: "Sheet after dragging the map away", to: self)
+    }
+
+    @MainActor
+    func testATappedStationStaysWhenTheMapIsDraggedAway() throws {
+        let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
+        let name = app.staticTexts["map.sheet.name"]
+        expect(name, label: "Yūrakuchō Station")
+        let station = app.buttons["map.station.Q801655"]
+        XCTAssertTrue(station.waitForExistence(timeout: 15))
+        station.tap()
+        XCTAssertTrue(station.isSelected)
+        let person = AppLaunch.element(in: app, "map.user")
+        XCTAssertTrue(person.waitForExistence(timeout: 10))
+        let before = person.frame.midX
+        drag(app, across: 0.3)
+        let left = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)
+        XCTAssertEqual(XCTWaiter().wait(for: [left], timeout: 5), .timedOut, name.label)
+        XCTAssertGreaterThan(person.frame.midX - before, 40, "the drag did not move the map")
+        AppLaunch.attach(app, named: "Tapped station after dragging the map away", to: self)
+    }
+
+    @MainActor
     func testWithoutPermissionTheMapStaysOnKyotoAndTheButtonExplains() throws {
         let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Don’t Allow")
         expect(app.staticTexts["map.sheet.name"], label: "Kyōto Station")
@@ -78,6 +108,14 @@ final class LocationUITests: XCTestCase {
         XCTAssertTrue(prompt.waitForExistence(timeout: 15))
         prompt.tap()
         return app
+    }
+
+    @MainActor
+    private func drag(_ app: XCUIApplication, across width: CGFloat) {
+        let map = app.maps.firstMatch
+        let start = map.coordinate(withNormalizedOffset: CGVector(dx: 0.15, dy: 0.3))
+        let end = map.coordinate(withNormalizedOffset: CGVector(dx: 0.15 + width, dy: 0.3))
+        start.press(forDuration: 0.05, thenDragTo: end)
     }
 
     @MainActor
