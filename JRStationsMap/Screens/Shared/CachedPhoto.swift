@@ -27,8 +27,10 @@ struct CachedPhoto: View {
         guard let url = photo?.url, let store, let data = try? await store.data(for: url),
             let loaded = UIImage(data: data)
         else { return }
+        let decoded = await loaded.byPreparingForDisplay() ?? loaded
+        guard !Task.isCancelled else { return }
         withAnimation(Motion.respecting(reduceMotion, Motion.fade)) {
-            image = loaded
+            image = decoded
         }
     }
 }
