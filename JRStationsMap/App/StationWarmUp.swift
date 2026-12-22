@@ -30,7 +30,7 @@ enum StationWarmUp {
     static func height(of text: String, style: JRTextStyle) -> CGFloat {
         let paragraph = NSMutableParagraphStyle()
         paragraph.lineBreakStrategy = .standard
-        let font = UIFont(name: style.fontName, size: style.size) ?? .systemFont(ofSize: style.size)
+        let font = UIFont(descriptor: UIFontDescriptor(name: style.fontName, size: style.size), size: style.size)
         let string = NSAttributedString(string: text, attributes: [.font: font, .paragraphStyle: paragraph])
         let room = CGSize(width: textWidth, height: .greatestFiniteMagnitude)
         return string.boundingRect(with: room, options: .usesLineFragmentOrigin, context: nil).height
@@ -40,7 +40,11 @@ enum StationWarmUp {
     @discardableResult
     static func layOut(_ content: StationContent, locale: Locale = AppLanguage.locale()) -> UIWindow? {
         let scene = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first
-        guard let scene else { return nil }
+        return scene.map { layOut(content, locale: locale, in: $0) }
+    }
+
+    @MainActor
+    private static func layOut(_ content: StationContent, locale: Locale, in scene: UIWindowScene) -> UIWindow {
         let window = UIWindow(windowScene: scene)
         window.frame = page
         window.windowLevel = UIWindow.Level(rawValue: UIWindow.Level.normal.rawValue - 1)

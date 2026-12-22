@@ -45,6 +45,12 @@ struct StationWarmUpTests {
         #expect(StationWarmUp.oneStylePerFont().count == fonts.count)
     }
 
+    @Test(arguments: StationWarmUp.oneStylePerFont().map(\.fontName))
+    func aBundledFontIsFoundByItsName(name: String) {
+        let font = UIFont(descriptor: UIFontDescriptor(name: name, size: 14), size: 14)
+        #expect(font.fontName == name)
+    }
+
     @Test func longTextWrapsInTheMeasuredWidth() throws {
         let about = try #require(StationSample.kyoto.about).japanese
         let one = StationWarmUp.height(of: "駅", style: .body)
