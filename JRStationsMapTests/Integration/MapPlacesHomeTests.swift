@@ -6,24 +6,25 @@ import Testing
 @MainActor
 @Suite(.serialized)
 struct MapPlacesHomeTests {
-    @Test func stationsShownDuringALoadStayFreeOfPins() async throws {
+    @Test func aLoadLeavesThePinsForTheViewToPlace() async throws {
+        let model = MapPlacesModel(store: try StationLibrary.bundled())
+        await model.load(MapPlacesTests.close)
+        #expect(model.loads == 1)
+        #expect(model.pins.isEmpty)
+        model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
+        #expect(!model.pins.isEmpty)
+    }
+
+    @Test func onlyTheNewestLoadCounts() async throws {
         let store = SlowStationStore(base: try StationLibrary.bundled(), slowID: "", placesDelay: .milliseconds(300))
         let model = MapPlacesModel(store: store)
-        let around = Box<[Coordinate]>([])
-        let load = Task {
-            let project = MapPlacesTests.projection(MapPlacesTests.wide)
-            await model.show(MapPlacesTests.wide, around: { around.value }, project: project)
-        }
+        let first = Task { await model.load(MapPlacesTests.close) }
         try await Task.sleep(for: .milliseconds(100))
+        await model.load(nil)
+        await first.value
+        #expect(model.loads == 1)
+        model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
         #expect(model.pins.isEmpty)
-        around.value = try MapPlacesTests.stations(in: MapPlacesTests.wide)
-        await load.value
-        let project = MapPlacesTests.projection(MapPlacesTests.wide)
-        let boxes = model.pins.compactMap { project($0.coordinate) }.map(MapPinLayout.box)
-        #expect(!boxes.isEmpty)
-        for dot in around.value.compactMap(project) {
-            #expect(!boxes.contains { $0.contains(dot) })
-        }
     }
 
     @Test func aTapOnTheMapChoosesTheStationOrThePlaceUnderIt() async throws {
@@ -32,7 +33,7 @@ struct MapPlacesHomeTests {
         map.show(StationMapDefaults.start)
         let project = MapPlacesTests.projection(MapPlacesTests.wide)
         let around = map.stations.map { Coordinate($0.coordinate) }
-        await picker.places.show(MapPlacesTests.wide, around: { around }, project: project)
+        await picker.places.show(MapPlacesTests.wide, around: around, project: project)
         let home = MapHomeView(map: map, store: nil, picker: picker) { _ in }
         let pin = try #require(picker.places.pins.first)
         let tip = try #require(project(pin.coordinate))

@@ -11,7 +11,8 @@ final class MapPlacesModel {
     private var store: (any StationStore)?
     private var area: StationArea?
     private var found: [PinLayer: [MapPlaceRecord]] = [:]
-    private var loads = 0
+    private var requests = 0
+    private(set) var loads = 0
     private(set) var pins: [MapPlaceRecord] = []
     private(set) var selected: MapPlaceRecord?
     private(set) var calloutTip: CGPoint?
@@ -31,17 +32,14 @@ final class MapPlacesModel {
         Set([showsHistory ? .history : nil, showsSights ? .sights : nil].compactMap { $0 })
     }
 
-    func show(
-        _ area: StationArea?, around stations: () -> [Coordinate], hub: () -> Coordinate? = { nil },
-        project: Projection
-    ) async {
-        loads += 1
-        let ticket = loads
-        let loaded = await load(area)
-        guard ticket == loads else { return }
+    func load(_ area: StationArea?) async {
+        requests += 1
+        let request = requests
+        let places = await fetch(area)
+        guard request == requests else { return }
         self.area = area
-        found = loaded
-        arrange(around: stations(), hub: hub(), project: project)
+        found = places
+        loads += 1
     }
 
     func arrange(around stations: [Coordinate], hub: Coordinate? = nil, project: Projection) {
@@ -78,7 +76,7 @@ final class MapPlacesModel {
         return [selected] + others.filter { $0.id != selected.id }
     }
 
-    private func load(_ area: StationArea?) async -> [PinLayer: [MapPlaceRecord]] {
+    private func fetch(_ area: StationArea?) async -> [PinLayer: [MapPlaceRecord]] {
         guard let area, let store else { return [:] }
         let history = try? await store.mapPlaces(.history, in: area, limit: Self.candidates)
         let sights = try? await store.mapPlaces(.sights, in: area, limit: Self.candidates)

@@ -23,14 +23,14 @@ final class MapPlacesUITests: XCTestCase {
         AppLaunch.attach(app, named: "Place callout", to: self)
 
         XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it was chosen")
-        let before = callout.frame
         let pinBefore = app.buttons[identifier].frame
+        Self.checkCallout(callout.frame, touches: pinBefore)
         try dragDown(app)
         XCTAssertTrue(callout.exists, "the callout closed when the map moved")
         XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it moved")
-        let pinMove = app.buttons[identifier].frame.midY - pinBefore.midY
-        XCTAssertGreaterThan(pinMove, 10)
-        XCTAssertEqual(callout.frame.midY - before.midY, pinMove, accuracy: 4)
+        let pinAfter = app.buttons[identifier].frame
+        XCTAssertGreaterThan(pinAfter.midY - pinBefore.midY, 10)
+        Self.checkCallout(callout.frame, touches: pinAfter)
         AppLaunch.attach(app, named: "Callout after moving the map", to: self)
 
         callout.tap()
@@ -58,15 +58,16 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    func testNoStationIsUnderAPinAndKyotoAnswersATap() throws {
+    func testNoStationIsUnderAPinAndAStationAnswersATap() throws {
         let app = launch()
         _ = try reachablePin(in: app)
         let kyoto = app.buttons["map.station.Q801046"]
-        let other = app.buttons[try MapStations.other(in: app)]
-        other.tap()
-        waitUntil { other.isSelected && !kyoto.isSelected }
+        let tofukuji = app.buttons["map.station.Q1044897"]
+        XCTAssertTrue(kyoto.isSelected)
+        tofukuji.tap()
+        waitUntil { tofukuji.isSelected && !kyoto.isSelected }
         kyoto.tap()
-        waitUntil { kyoto.isSelected && !other.isSelected }
+        waitUntil { kyoto.isSelected && !tofukuji.isSelected }
         let pins = Self.pins(in: app).map(\.frame)
         for station in Self.elements(in: app, prefix: "map.station.") {
             let dot = CGPoint(x: station.frame.midX, y: station.frame.midY)
@@ -75,12 +76,11 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    func testDraggingAndPinchingFromAStationMoveTheMapAndChooseNothing() throws {
+    func testDraggingAndPinchingFromAStationMoveTheMapAndKeepTheChoice() throws {
         let app = launch()
         let kyoto = app.buttons["map.station.Q801046"]
         let nishioji = app.buttons["map.station.Q1071821"]
-        let opened = [kyoto.label]
-        XCTAssertEqual(Self.chosen(in: app), opened)
+        XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
 
         let before = kyoto.frame
         let dot = kyoto.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
@@ -89,13 +89,13 @@ final class MapPlacesUITests: XCTestCase {
             thenHoldForDuration: 0.3
         )
         XCTAssertGreaterThan(kyoto.frame.midX - before.midX, 10, "the drag from the station moved the map")
-        XCTAssertEqual(Self.chosen(in: app), opened)
+        XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
 
         let apart = kyoto.frame.midX - nishioji.frame.midX
-        app.maps.firstMatch.pinch(withScale: 0.6, velocity: -1)
-        waitUntil { kyoto.frame.midX - nishioji.frame.midX < apart * 0.9 }
+        app.maps.firstMatch.pinch(withScale: 1.4, velocity: 1)
+        waitUntil { kyoto.frame.midX - nishioji.frame.midX > apart * 1.1 }
         Thread.sleep(forTimeInterval: 3)
-        XCTAssertEqual(Self.chosen(in: app), opened)
+        XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
         AppLaunch.attach(app, named: "Map after a drag and a pinch", to: self)
     }
 
@@ -111,6 +111,12 @@ final class MapPlacesUITests: XCTestCase {
         let without = timeToMove(app)
         print("moving the map: \(withPins) with pins and a callout, \(without) without")
         XCTAssertLessThan(withPins, without * 1.5)
+    }
+
+    private static func checkCallout(_ callout: CGRect, touches pin: CGRect) {
+        let gap = callout.midY < pin.midY ? pin.minY - callout.maxY : callout.minY - pin.maxY
+        XCTAssertEqual(gap, 4, accuracy: 4, "\(callout) is away from the pin at \(pin)")
+        XCTAssertTrue((callout.minX...callout.maxX).contains(pin.midX), "\(callout) is beside the pin at \(pin)")
     }
 
     @MainActor
@@ -192,7 +198,7 @@ final class MapPlacesUITests: XCTestCase {
 
     @MainActor
     private static func chosen(in app: XCUIApplication) -> [String] {
-        (elements(in: app, prefix: "map.station.") + pins(in: app)).filter(\.isSelected).map(\.label)
+        (elements(in: app, prefix: "map.station.") + pins(in: app)).filter(\.isSelected).map(\.identifier)
     }
 
     @MainActor

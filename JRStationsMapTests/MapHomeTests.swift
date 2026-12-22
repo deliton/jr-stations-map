@@ -158,12 +158,10 @@ struct MapHomeTests {
     @Test func homeShowsTheMapWithItsSheet() async throws {
         let library = try StationLibrary.bundled()
         let map = StationMapModel.bundled()
-        let window = try Host.show(
-            VStack {
-                HostedScreenTests.screen(ContentView(), store: library)
-                MapHomeView(map: map, store: library) { _ in }
-            }
-        )
+        let content = try Host.show(HostedScreenTests.screen(ContentView(), store: library))
+        try await Host.settle()
+        content.isHidden = true
+        let window = try Host.show(MapHomeView(map: map, store: library) { _ in })
         for _ in 0..<40 where map.status == .loading {
             try await Host.settle()
         }

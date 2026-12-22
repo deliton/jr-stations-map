@@ -49,18 +49,11 @@ final class SelectedStationUITests: XCTestCase {
     @MainActor
     func testTheSheetReachesTheBottomOfTheScreen() throws {
         let app = launch()
-        let image = try XCTUnwrap(app.screenshot().image.cgImage)
-        let strip = CGRect(x: 0, y: image.height - 6, width: image.width, height: 3)
-        let row = try XCTUnwrap(image.cropping(to: strip))
-        let size = CGSize(width: 64, height: 1)
-        let pixels = UIGraphicsImageRenderer(size: size).image { _ in
-            UIImage(cgImage: row).draw(in: CGRect(origin: .zero, size: size))
+        let shot = app.screenshot().image
+        for offset in [0, 6, 12] {
+            let row = Set(HomeScreenUITests.row(in: shot, fromBottom: offset))
+            XCTAssertEqual(row, [[255, 255, 255]], "something other than the sheet shows \(offset) pixels up")
         }
-        let blank = UIGraphicsImageRenderer(size: size).image { context in
-            UIColor.white.setFill()
-            context.fill(CGRect(origin: .zero, size: size))
-        }
-        XCTAssertEqual(pixels.pngData(), blank.pngData(), "something other than the sheet shows at the bottom")
     }
 
     @MainActor

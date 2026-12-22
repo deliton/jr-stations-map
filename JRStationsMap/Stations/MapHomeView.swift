@@ -29,6 +29,7 @@ struct MapHomeView: View {
         MapReader { proxy in
             stationMap(proxy)
                 .overlay { MapCalloutLayer(places: places, onOpen: openPlace).ignoresSafeArea(edges: .bottom) }
+                .onChange(of: places.loads) { arrange(proxy) }
                 .onChange(of: places.layers) { arrange(proxy) }
                 .onChange(of: showsStations) { arrange(proxy) }
                 .onChange(of: picker.marked) { arrange(proxy) }
@@ -62,9 +63,8 @@ struct MapHomeView: View {
 
     private var places: MapPlacesModel { picker.places }
 
-    func showPlaces(in region: MKCoordinateRegion, project: MapPlacesModel.Projection) async {
-        let area = map.status.showsPlaces ? StationArea(region: region) : nil
-        await places.show(area, around: { stationPoints }, hub: { hub }, project: project)
+    func loadPlaces(in region: MKCoordinateRegion) async {
+        await places.load(map.status.showsPlaces ? StationArea(region: region) : nil)
     }
 
     func arrange(_ proxy: MapProxy) {
@@ -156,7 +156,7 @@ struct MapHomeView: View {
             onTap: { choose(target(at: $0, project: project), project: project) },
             onSettle: { region in
                 picker.settle(Coordinate(region.center))
-                Task { await showPlaces(in: region, project: project) }
+                Task { await loadPlaces(in: region) }
             },
             onMove: { places.follow(project) },
             proxy: proxy
