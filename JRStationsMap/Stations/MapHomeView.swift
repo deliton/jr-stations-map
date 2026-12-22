@@ -28,7 +28,7 @@ struct MapHomeView: View {
     var body: some View {
         MapReader { proxy in
             stationMap(proxy)
-                .overlay { callout.ignoresSafeArea(edges: .bottom) }
+                .overlay { MapCalloutLayer(places: places, onOpen: openPlace).ignoresSafeArea(edges: .bottom) }
                 .onChange(of: places.layers) { arrange(proxy) }
                 .onChange(of: showsStations) { arrange(proxy) }
                 .onChange(of: picker.marked) { arrange(proxy) }
@@ -64,15 +64,37 @@ struct MapHomeView: View {
 
     func showPlaces(in region: MKCoordinateRegion, project: MapPlacesModel.Projection) async {
         let area = map.status.showsPlaces ? StationArea(region: region) : nil
-        await places.show(area, around: stationPoints, hub: hub, project: project)
+        await places.show(area, around: { stationPoints }, hub: { hub }, project: project)
     }
 
     func arrange(_ proxy: MapProxy) {
         places.arrange(around: stationPoints, hub: hub, project: Self.projection(proxy))
     }
 
+    func target(at tap: CGPoint, project: MapPlacesModel.Projection) -> MapTapTarget? {
+        let stations = shownStations.compactMap { station in
+            project(Coordinate(station.coordinate)).map { MapTapSpot(id: station.id, point: $0) }
+        }
+        let pins = places.pins.compactMap { place in
+            project(place.coordinate).map { MapTapSpot(id: place.id, point: $0) }
+        }
+        return MapTapTargets(stations: stations, pins: pins).target(at: tap)
+    }
+
+    func choose(_ target: MapTapTarget?, project: MapPlacesModel.Projection) {
+        switch target {
+        case .station(let id): picker.select(id)
+        case .place(let id): picker.togglePlace(id, project: project)
+        case nil: break
+        }
+    }
+
+    private var shownStations: [StationRecord] {
+        showsStations ? map.stations : []
+    }
+
     private var stationPoints: [Coordinate] {
-        showsStations ? map.stations.map { Coordinate($0.coordinate) } : []
+        shownStations.map { Coordinate($0.coordinate) }
     }
 
     private var hub: Coordinate? {
@@ -126,18 +148,13 @@ struct MapHomeView: View {
                 picker.togglePlace(id, project: project)
             },
             onSelect: picker.select,
+            onTap: { choose(target(at: $0, project: project), project: project) },
             onSettle: { region, movedByUser in
                 picker.settle(Coordinate(region.center), movedByUser: movedByUser)
                 Task { await showPlaces(in: region, project: project) }
             },
             onMove: { places.follow(project) }
         )
-    }
-
-    @ViewBuilder private var callout: some View {
-        if let place = places.selected, let tip = places.calloutTip {
-            MapCalloutLayer(place: place, tip: tip, onOpen: openPlace)
-        }
     }
 
     @ViewBuilder private var sheet: some View {

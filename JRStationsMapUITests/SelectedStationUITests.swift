@@ -15,8 +15,7 @@ final class SelectedStationUITests: XCTestCase {
         XCTAssertGreaterThan(kyoto.frame.width, 50)
         AppLaunch.attach(app, named: "Kyoto selected", to: self)
 
-        let other = try otherStation(in: app)
-        let id = other.identifier
+        let other = app.buttons[try MapStations.other(in: app)]
         let name = other.label
         XCTAssertLessThan(other.frame.width, 50)
         let before = kyoto.frame
@@ -25,8 +24,8 @@ final class SelectedStationUITests: XCTestCase {
         let sheet = expectation(
             for: NSPredicate(format: "label == %@", name), evaluatedWith: app.staticTexts["map.sheet.name"])
         XCTAssertEqual(XCTWaiter().wait(for: [sheet], timeout: 10), .completed, name)
-        XCTAssertTrue(app.buttons[id].isSelected)
-        XCTAssertGreaterThan(app.buttons[id].frame.width, 50)
+        XCTAssertTrue(other.isSelected)
+        XCTAssertGreaterThan(other.frame.width, 50)
         XCTAssertFalse(kyoto.isSelected)
         RunLoop.current.run(until: Date(timeIntervalSinceNow: 2))
         XCTAssertEqual(kyoto.frame.midX, before.midX, accuracy: 2, "the map moved sideways")
@@ -71,20 +70,5 @@ final class SelectedStationUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
         XCTAssertTrue(app.buttons[Self.kyoto].waitForExistence(timeout: 15))
         return app
-    }
-
-    @MainActor
-    private func otherStation(in app: XCUIApplication) throws -> XCUIElement {
-        let floor = AppLaunch.element(in: app, "map.sheet").frame.minY - 60
-        let ceiling = app.staticTexts["map.status"].frame.maxY + 20
-        let stations = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'"))
-            .allElementsBoundByIndex
-        let frames = stations.map(\.frame)
-        let found = zip(stations, frames).first { station, frame in
-            let centre = CGPoint(x: frame.midX, y: frame.midY)
-            return frame.minY > ceiling && frame.maxY < floor && frames.filter { $0.contains(centre) }.count == 1
-                && station.isHittable && !station.isSelected
-        }?.0
-        return try XCTUnwrap(found)
     }
 }

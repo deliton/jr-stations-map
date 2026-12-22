@@ -20,11 +20,11 @@ struct MapCallout: View {
         Button(action: action) {
             VStack(spacing: 0) {
                 if placement == .belowPin {
-                    tail.rotationEffect(.degrees(180))
+                    tail(turned: 180)
                 }
                 box
                 if placement == .abovePin {
-                    tail
+                    tail(turned: 0)
                 }
             }
             .frame(width: Self.width)
@@ -41,10 +41,11 @@ struct MapCallout: View {
         return Text("\(Text(category.title)) · 徒歩\(walkMinutes)分")
     }
 
-    private var tail: some View {
+    private func tail(turned degrees: Double) -> some View {
         PinTail()
             .fill(Color(place.layer.tint))
             .frame(width: 14, height: 8)
+            .rotationEffect(.degrees(degrees))
             .offset(x: tailOffset)
     }
 

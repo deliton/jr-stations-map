@@ -22,15 +22,14 @@ struct MapPlaceButton: View {
     let onSelect: (String) -> Void
 
     var body: some View {
-        Button(action: select) {
-            MapPin(place: MapPlace(place), size: isSelected || place.isLandmark ? .large : .small)
-                .frame(width: MapPinLayout.pinBox.width, height: MapPinLayout.pinBox.height, alignment: .bottom)
-                .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-        .accessibilityValue(Text(place.kind.category.title))
-        .accessibilityAddTraits(isSelected ? .isSelected : [])
-        .accessibilityIdentifier("map.place.\(place.id)")
+        MapPin(place: MapPlace(place), size: isSelected || place.isLandmark ? .large : .small)
+            .frame(width: MapPinLayout.pinBox.width, height: MapPinLayout.pinBox.height, alignment: .bottom)
+            .contentShape(Rectangle())
+            .accessibilityElement(children: .combine)
+            .accessibilityValue(Text(place.kind.category.title))
+            .accessibilityAddTraits(isSelected ? [.isButton, .isSelected] : .isButton)
+            .accessibilityAction(.default, select)
+            .accessibilityIdentifier("map.place.\(place.id)")
     }
 
     func select() {

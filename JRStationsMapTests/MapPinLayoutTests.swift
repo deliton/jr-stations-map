@@ -27,6 +27,8 @@ struct MapPinLayoutTests {
         (CGPoint(x: 100, y: 113), true),
         (CGPoint(x: 100, y: 30), false),
         (CGPoint(x: 100, y: 18), true),
+        (CGPoint(x: 150, y: 45), false),
+        (CGPoint(x: 168, y: 45), true),
     ])
     func aPinNeverCoversAStationOrItsName(station: CGPoint, fits: Bool) {
         #expect(Self.ids([station], [Self.record("a", across: 100)]) == (fits ? ["a"] : []))

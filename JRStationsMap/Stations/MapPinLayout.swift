@@ -4,7 +4,7 @@ struct MapPinLayout {
     static let pinBox = CGSize(width: Size.hit, height: 46)
     static let dotReach: CGFloat = Size.stationDot / 2 + 2
     static let hubReach: CGFloat = Size.hub / 2 + 3
-    static let nameSize = CGSize(width: 56, height: 12)
+    static let nameSize = CGSize(width: 90, height: 12)
     static let limit = 24
 
     let stations: [CGPoint]

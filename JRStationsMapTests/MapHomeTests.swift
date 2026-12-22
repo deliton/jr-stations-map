@@ -218,6 +218,7 @@ struct MapHomeTests {
 struct SlowStationStore: StationStore {
     let base: any StationStore
     let slowID: String
+    var placesDelay = Duration.zero
 
     func dataset() async throws -> DatasetInfo { try await base.dataset() }
 
@@ -235,7 +236,8 @@ struct SlowStationStore: StationStore {
     func place(id: String) async throws -> PlaceDetail? { try await base.place(id: id) }
 
     func mapPlaces(_ layer: PinLayer, in area: StationArea, limit: Int) async throws -> [MapPlaceRecord] {
-        try await base.mapPlaces(layer, in: area, limit: limit)
+        try await Task.sleep(for: placesDelay)
+        return try await base.mapPlaces(layer, in: area, limit: limit)
     }
 
     func line(id: String) async throws -> LineProfile? { try await base.line(id: id) }
