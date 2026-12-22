@@ -51,11 +51,6 @@ final class MapLocator {
         }
     }
 
-    func moveByHand() {
-        isOpening = false
-        isWaiting = false
-    }
-
     func fail() {
         guard isWaiting else { return }
         isWaiting = false

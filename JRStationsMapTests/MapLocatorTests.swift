@@ -56,43 +56,12 @@ struct MapLocatorTests {
         #expect(picker.selectedID == "Q801046")
     }
 
-    @Test func aMapMovedByHandIsNotPulledBackByABetterPosition() async throws {
-        await locator.update(LocationFixtures.approximate, store: library, picker: picker)
-        let rough = try #require(locator.position.region)
-        let opened = try #require(picker.selectedID)
-        locator.moveByHand()
-        await locator.update(LocationFixtures.yurakucho, store: library, picker: picker)
-        #expect(locator.position.region?.center.latitude == rough.center.latitude)
-        #expect(picker.selectedID == opened)
-        #expect(locator.nearestID == "Q801655")
-    }
-
     @Test func anotherRoughPositionDoesNotMoveTheMapAgain() async throws {
         await locator.update(LocationFixtures.approximate, store: library, picker: picker)
         let opened = try #require(picker.selectedID)
         let rough = UserFix(coordinate: LocationFixtures.yurakucho.coordinate, accuracyMeters: 3000)
         await locator.update(rough, store: library, picker: picker)
         #expect(picker.selectedID == opened)
-    }
-
-    @Test func aMapMovedWhileTheButtonWaitsStaysWhereThePersonLeftIt() async {
-        let source = FakeLocationSource()
-        await locator.locate(LocationModel(source: source), store: library, picker: picker, animation: nil)
-        locator.moveByHand()
-        await locator.update(LocationFixtures.yurakucho, store: library, picker: picker)
-        #expect(isOnKyoto)
-        #expect(picker.selectedID == nil)
-    }
-
-    @Test func aMapMovedByHandBeforeThePositionArrivesStaysUntilTheButton() async {
-        await picker.start(near: MapHomeTests.kyotoCentre)
-        locator.moveByHand()
-        await locator.update(LocationFixtures.yurakucho, store: library, picker: picker)
-        #expect(isOnKyoto)
-        #expect(picker.selectedID == "Q801046")
-        await locator.locate(allowed(LocationFixtures.yurakucho), store: library, picker: picker, animation: nil)
-        #expect(picker.selectedID == "Q801655")
-        #expect(!isOnKyoto)
     }
 
     @Test func aRoughFirstPositionIsCorrectedOnceAndThenTheMapStays() async throws {

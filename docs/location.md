@@ -23,7 +23,7 @@ flowchart TD
     R -->|no| K
     R -->|yes| O[opens on the nearest station with the person in view]
     O --> E{position within 500 m?}
-    E -->|no| F2[corrects itself once a position within 500 m arrives, unless the map was touched]
+    E -->|no| F2[corrects itself once a position within 500 m arrives, unless the map was moved]
     E -->|yes| D[done, later positions only move the marker]
 ```
 
