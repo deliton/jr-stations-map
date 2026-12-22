@@ -52,6 +52,12 @@ struct AppModelTests {
         #expect(model.splashHold == Motion.splashHold)
     }
 
+    @Test func aLaunchFlagDrawsThePhotosInsteadOfDownloadingThem() {
+        let drawn = AppModel.live(options: LaunchOptions(arguments: ["-drawnPhotos"]))
+        #expect(drawn.photos === DrawnPhoto.store)
+        #expect(AppModel.live(options: Self.quick).photos !== DrawnPhoto.store)
+    }
+
     @Test func liveModelUsesTheBundledData() async {
         let model = AppModel.live(options: Self.quick)
         await model.start()

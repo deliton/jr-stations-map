@@ -5,13 +5,16 @@ struct LaunchOptions: Equatable, Sendable {
     static let routeFlag = "-route"
     static let skipSplashFlag = "-skipSplash"
     static let splashSecondsFlag = "-splashSeconds"
+    static let drawnPhotosFlag = "-drawnPhotos"
 
     let showsPlaybook: Bool
+    let drawsPhotos: Bool
     let splashHold: Duration
     let route: Route?
 
     init(arguments: [String]) {
         showsPlaybook = arguments.contains(Self.playbookFlag)
+        drawsPhotos = arguments.contains(Self.drawnPhotosFlag)
         let seconds = Self.value(after: Self.splashSecondsFlag, in: arguments).flatMap(Double.init)
         if arguments.contains(Self.skipSplashFlag) {
             splashHold = .zero
