@@ -2,7 +2,6 @@ import MapKit
 
 enum StationDensity {
     static let spacing: Double = 30
-    static let tagSpacing: Double = 90
     static let step = 2.0.squareRoot()
 
     static func scale(of region: MKCoordinateRegion, width: Double) -> Double {

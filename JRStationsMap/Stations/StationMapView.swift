@@ -12,17 +12,19 @@ struct StationMapView: View {
     let onSelect: (String) -> Void
     let onSettle: (SettledCamera) -> Void
     let onMove: () -> Void
-    let motion: ShinkansenMotion
     var proxy: MapProxy?
 
     var body: some View {
-        let marks = currentMarks
         Map(position: $locator.position) {
-            RailLines(lines: model.lines, lit: model.express, weight: model.weight)
+            RailLines(lines: model.lines, weight: model.weight)
             places
             if showsStations {
                 PlatformLinks(stations: model.links(keeping: keptIDs), weight: model.weight)
-                StationMarkers(marks: marks, nearest: nearest(to:at:), onSelect: onSelect)
+                StationMarkers(
+                    stations: model.pins(keeping: keptIDs), selected: selected, dot: model.weight.dot,
+                    labelIsAbove: model.crowdsLabel(of: selected, keeping: keptIDs, user: fix?.spot),
+                    nearest: nearest(to:at:), onSelect: onSelect
+                )
             }
             UserMapContent(fix: fix, onTap: selectStation(underPositionAt:))
         }
@@ -30,15 +32,10 @@ struct StationMapView: View {
         .onMapCameraChange(frequency: .onEnd) { context in
             model.heading = context.camera.heading
             model.show(context.region, scale: scale)
-            motion.widen(to: model.weight.expressStroke.lineWidth)
-            motion.show(model.express, detail: LineDetail.fitting(context.region), in: frame(context.camera))
             onSettle(SettledCamera(context))
         }
         .onMapCameraChange(frequency: .continuous) { context in
-            let seen = motion.isRunning ? frame(context.camera) : nil
-            model.follow(context.region, scale: seen?.scale ?? scale)
-            motion.widen(to: model.weight.expressStroke.lineWidth)
-            motion.follow(model.express, in: seen ?? frame(context.camera))
+            model.follow(context.region, scale: scale)
             onMove()
         }
         .onGeometryChange(for: CGSize.self) {
@@ -46,8 +43,6 @@ struct StationMapView: View {
         } action: {
             model.size = $0
         }
-        .onChange(of: marks.covers, initial: true) { motion.cover(marks.covers) }
-        .overlay { ShinkansenMotionLayer(motion: motion).ignoresSafeArea() }
         .overlay(alignment: .top) { statusLabel }
     }
 
@@ -59,21 +54,6 @@ struct StationMapView: View {
         guard showsStations, let place = fix?.coordinate else { return }
         guard let station = model.station(at: offset, from: place, keeping: keptIDs) else { return }
         onSelect(station.id)
-    }
-
-    private var currentMarks: MapMarks {
-        guard showsStations else {
-            return MapMarks(stations: [], selected: nil, tagged: [:], dot: model.weight.dot, places: places.places)
-        }
-        return model.marks(
-            keeping: keptIDs, selected: selected, places: places.places,
-            user: fix?.spot
-        )
-    }
-
-    private func frame(_ camera: MapCamera) -> MapFrame? {
-        guard let proxy, camera.pitch < 1 else { return nil }
-        return MapFrame(around: motion.middle) { proxy.convert($0, from: .global).map { Coordinate($0) } }
     }
 
     private var statusLabel: some View {
@@ -99,6 +79,8 @@ struct StationMapView: View {
 }
 
 struct UserMapContent: MapContent {
+    static let radius: CGFloat = 14
+
     let fix: UserFix?
     let onTap: (CGPoint) -> Void
 
@@ -127,20 +109,22 @@ struct UserMapContent: MapContent {
 }
 
 struct StationMarkers: MapContent {
-    let marks: MapMarks
+    let stations: [StationRecord]
+    let selected: SelectedStation?
+    let dot: CGFloat
+    let labelIsAbove: Bool
     let nearest: (StationRecord, CGPoint) -> String?
     let onSelect: (String) -> Void
 
     var body: some MapContent {
-        ForEach(marks.stations) { station in
+        ForEach(stations) { station in
             Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                 StationMapMarker(
-                    station: station, hub: marks.selected?.hub(at: station.id), dot: marks.dot,
-                    labelIsAbove: marks.labelIsAbove, tag: marks.tagged[station.id],
+                    station: station, hub: selected?.hub(at: station.id), dot: dot, labelIsAbove: labelIsAbove,
                     nearest: nearest, onSelect: onSelect
                 )
             }
-            .annotationTitles(marks.selected?.id == station.id ? .hidden : .automatic)
+            .annotationTitles(selected?.id == station.id ? .hidden : .automatic)
         }
     }
 }
@@ -150,7 +134,6 @@ struct StationMapMarker: View {
     let hub: SelectedStation?
     var dot = Size.stationDot
     var labelIsAbove = false
-    var tag: TagSide?
     var nearest: ((StationRecord, CGPoint) -> String?)?
     let onSelect: (String) -> Void
 
@@ -159,15 +142,13 @@ struct StationMapMarker: View {
     }
 
     var body: some View {
-        StationPin(hub: hub, labelIsAbove: labelIsAbove, tag: tag) {
+        StationPin(hub: hub, labelIsAbove: labelIsAbove) {
             StationDot(color: station.pinColor, diameter: dot)
-                .shinkansenStop(station.isShinkansenStop, tag: tag, radius: dot / 2)
         }
         .onTapGesture(perform: tap)
         .accessibilityElement(children: .ignore)
         .contentShape(.accessibility, Ellipse())
         .accessibilityLabel(station.title)
-        .accessibilityValue(station.isShinkansenStop ? Text("新幹線停車駅") : Text(verbatim: ""))
         .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
         .accessibilityAction(.default, select)
         .accessibilityIdentifier("map.station.\(station.id)")

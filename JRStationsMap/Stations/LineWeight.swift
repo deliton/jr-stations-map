@@ -9,7 +9,7 @@ struct LineWeight: Equatable {
     static let gap = 1.0
     static let smallestDot = 0.6
     static let close = LineWeight(line: widest)
-    static let farthestExpress = 0.75
+    static let express = 4.0
 
     let line: Double
 
@@ -28,20 +28,8 @@ struct LineWeight: Equatable {
         line = (min(Self.widest, max(Self.thinnest, fitting)) * 2).rounded() / 2
     }
 
-    var express: Double {
-        max(Self.farthestExpress, min(1, line / Self.opening.line))
-    }
-
-    var expressStroke: StrokeStyle {
-        Self.round(ShinkansenLook.core * express)
-    }
-
-    var expressCasing: StrokeStyle {
-        Self.round(ShinkansenLook.casing * express)
-    }
-
-    func expressGlow(_ glow: SoftStroke) -> StrokeStyle {
-        StrokeStyle(lineWidth: glow.width * express, lineCap: .butt, lineJoin: .round)
+    static var expressStroke: StrokeStyle {
+        round(express)
     }
 
     var hasCasing: Bool {

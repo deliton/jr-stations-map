@@ -60,8 +60,6 @@ struct JRTextStyle {
     static let jpEyebrow = JRTextStyle(token: "jp-eyebrow", fontName: "NotoSansJP-Bold", size: 14, scale: .subheadline)
     static let jpResult = JRTextStyle(token: "jp-result", fontName: "NotoSansJP-Bold", size: 12, scale: .caption2)
     static let jpLabel = JRTextStyle(token: "jp-label", fontName: "NotoSansJP-Bold", size: 11, scale: .caption2)
-    static let jpTag = JRTextStyle(
-        token: "jp-tag", fontName: "NotoSansJP-Bold", size: 10, tracking: 0.3, scale: .caption2)
     static let jpCaption = JRTextStyle(token: "jp-caption", fontName: "NotoSansJP-Medium", size: 11, scale: .caption2)
 
     static let all: [JRTextStyle] = [
@@ -69,7 +67,7 @@ struct JRTextStyle {
         .term, .resultName, .cardTitle, .mapStation, .bodyLong, .bodyIntro, .body, .bodyCompact, .subtitle, .input,
         .cta, .button, .placeholder, .segment, .chip, .caption, .captionStrong, .status, .label, .eyebrow,
         .eyebrowStrong, .meta, .smallLabel, .badge, .jpTitle, .jpSheet, .jpTerm, .jpEyebrow, .jpResult, .jpLabel,
-        .jpTag, .jpCaption,
+        .jpCaption,
     ]
 
     var font: Font { .custom(fontName, size: size, relativeTo: scale.font) }

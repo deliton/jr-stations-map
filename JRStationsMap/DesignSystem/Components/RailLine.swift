@@ -29,23 +29,25 @@ extension RailLine {
 
 struct LineBadge: View {
     let line: RailLine
+    @Environment(\.colorScheme) private var colorScheme
     @Environment(\.locale) private var locale
 
     var body: some View {
-        if line.isShinkansen {
-            ShinkansenBadge(name: name)
-        } else {
-            Text(name)
-                .jrTextStyle(.label)
-                .foregroundStyle(line.badge.label.color)
-                .padding(.vertical, Space.pt5)
-                .padding(.horizontal, Space.pt10)
-                .background(line.badge.fill.color, in: RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous))
-        }
+        Text(line.name.resolved(for: locale))
+            .jrTextStyle(.label)
+            .foregroundStyle(line.badge.label.color)
+            .padding(.vertical, Space.pt5)
+            .padding(.horizontal, Space.pt10)
+            .background(line.badge.fill.color, in: shape)
+            .overlay {
+                if line.isShinkansen && colorScheme == .dark {
+                    shape.strokeBorder(Color(.chromeBorder), lineWidth: 1)
+                }
+            }
     }
 
-    private var name: String {
-        line.name.resolved(for: locale)
+    private var shape: RoundedRectangle {
+        RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous)
     }
 }
 

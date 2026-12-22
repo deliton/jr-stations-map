@@ -65,7 +65,7 @@ struct InterchangeHub: View {
 
     static func ringColors(for lines: [RailLine]) -> [Color] {
         var seen = Set<Color>()
-        let colors = lines.map { $0.isShinkansen ? Color(.onColored) : $0.color }.filter { seen.insert($0).inserted }
+        let colors = lines.map(\.color).filter { seen.insert($0).inserted }
         return colors.isEmpty ? [LineColor.fallback] : colors
     }
 

@@ -46,11 +46,9 @@ final class StationMapModel {
     private let database: StationDatabase?
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
-    private(set) var express: [ExpressPath] = []
     private(set) var showsLinks = false
     private(set) var weight = LineWeight(line: LineWeight.opening.line)
     private(set) var status: MapStatus
-    var heading = 0.0
     @ObservationIgnored var size = StationMapDefaults.size
     @ObservationIgnored private var tracks: [String: LinePath] = [:]
     @ObservationIgnored private var spreadTracks: [String: LinePath] = [:]
@@ -82,11 +80,11 @@ final class StationMapModel {
             status = Self.describe(
                 shown: Self.count(stations, in: area), total: Self.count(ranked, in: area)
             )
-            draw(try paths(region, around: around, from: database))
+            lines = try paths(region, around: around, from: database)
             showsLinks = LineDetail.fitting(region) == .near
         } catch {
             stations = []
-            draw([])
+            lines = []
             laned = []
             showsLinks = false
             status = .unreadable
@@ -100,13 +98,8 @@ final class StationMapModel {
             showsLinks = false
         }
         if respread(region, scale: scale) {
-            draw(laned.map(sideBySide))
+            lines = laned.map(sideBySide)
         }
-    }
-
-    private func draw(_ paths: [LinePath]) {
-        lines = paths
-        express = ExpressPath.unshared(paths)
     }
 
     func thin(_ region: MKCoordinateRegion, scale: Double? = nil) {
@@ -131,36 +124,8 @@ final class StationMapModel {
         return stations.filter { kept.contains($0.id) || Self.isClear($0, of: added, at: shownScale) } + added
     }
 
-    func marks(
-        keeping kept: Set<String>, selected: SelectedStation?, places: [MapPlaceRecord] = [], user: Coordinate? = nil
-    ) -> MapMarks {
-        let shown = pins(keeping: kept)
-        let layout = TagLayout(
-            scale: shownScale, heading: heading, hubID: selected?.id, dot: weight.dot,
-            places: places.map(\.coordinate)
-        )
-        return MapMarks(
-            stations: shown, selected: selected,
-            tagged: layout.sides(of: tagged(shown, selectedID: selected?.id)), dot: weight.dot,
-            labelIsAbove: crowdsLabel(of: selected, keeping: kept, user: user), places: places, user: user
-        )
-    }
-
-    private func tagged(_ pins: [StationRecord], selectedID: String?) -> [StationRecord] {
-        let stops = pins.filter(\.isShinkansenStop)
-        let chosen = stops.filter { $0.id == selectedID }
-        let others = stops.filter { station in
-            station.tagClearance * shownScale >= StationDensity.tagSpacing
-                && Self.isClear(station, of: chosen, at: shownScale, by: StationDensity.tagSpacing)
-        }
-        return chosen + others
-    }
-
-    static func isClear(
-        _ station: StationRecord, of others: [StationRecord], at scale: Double,
-        by spacing: Double = StationDensity.spacing
-    ) -> Bool {
-        others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= spacing }
+    static func isClear(_ station: StationRecord, of others: [StationRecord], at scale: Double) -> Bool {
+        others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= StationDensity.spacing }
     }
 
     func crowdsLabel(of hub: SelectedStation?, keeping kept: Set<String>, user: Coordinate? = nil) -> Bool {
@@ -171,7 +136,7 @@ final class StationMapModel {
             let offset = self.screenOffset(to: place, from: middle)
             return label.insetBy(dx: -reach, dy: -reach).contains(CGPoint(x: offset.x, y: offset.y))
         }
-        return user.map { covers($0, MapMarks.userRadius) } == true
+        return user.map { covers($0, UserMapContent.radius) } == true
             || pins(keeping: kept).contains { $0.id != hub.id && covers($0.place, weight.dot / 2 - 2) }
     }
 
