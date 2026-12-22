@@ -35,8 +35,7 @@ struct MapPlacesTests {
 
     static func shown(_ area: StationArea) async throws -> MapPlacesModel {
         let model = MapPlacesModel(store: try StationLibrary.bundled())
-        let around = try stations(in: area)
-        await model.show(area, around: { around }, project: projection(area))
+        await model.show(area, around: try stations(in: area), project: projection(area))
         return model
     }
 
@@ -106,11 +105,11 @@ struct MapPlacesTests {
         let pin = try #require(model.pins.last)
         model.toggle(pin.id, project: Self.projection(Self.close))
         let moved = Self.area(latitude: 34.9860, span: 0.05)
-        await model.show(moved, around: { [] }, project: Self.projection(moved))
+        await model.show(moved, around: [], project: Self.projection(moved))
         #expect(model.pins.first == pin)
         #expect(model.selected == pin)
         let away = Self.area(latitude: 35.68, longitude: 139.76, span: 0.05)
-        await model.show(away, around: { [] }, project: Self.projection(away))
+        await model.show(away, around: [], project: Self.projection(away))
         #expect(model.selected == nil)
         #expect(!model.pins.isEmpty)
     }
@@ -132,7 +131,7 @@ struct MapPlacesTests {
     @Test func aPlaceClosesTheAreaAndAStationClosesThePlace() async throws {
         let picker = MapSelectionModel(store: try StationLibrary.bundled())
         let project = Self.projection(Self.close)
-        await picker.places.show(Self.close, around: { [] }, project: project)
+        await picker.places.show(Self.close, around: [], project: project)
         let pin = try #require(picker.places.pins.first)
         picker.showsArea = true
         picker.togglePlace(pin.id, project: project)
@@ -148,13 +147,13 @@ struct MapPlacesTests {
 
     @Test func withoutAnAreaOrDataThereAreNoPins() async throws {
         let model = try await Self.shown(Self.close)
-        await model.show(nil, around: { [] }, project: Self.projection(Self.close))
+        await model.show(nil, around: [], project: Self.projection(Self.close))
         #expect(model.pins.isEmpty)
         let failing = MapPlacesModel(store: nil)
-        await failing.show(Self.close, around: { [] }, project: Self.projection(Self.close))
+        await failing.show(Self.close, around: [], project: Self.projection(Self.close))
         failing.attach(FailingStore())
         failing.attach(nil)
-        await failing.show(Self.close, around: { [] }, project: Self.projection(Self.close))
+        await failing.show(Self.close, around: [], project: Self.projection(Self.close))
         #expect(failing.pins.isEmpty)
     }
 
@@ -194,5 +193,12 @@ struct MapPlacesTests {
         MapPlaceButton(place: MapPlaceSample.toji, isSelected: true) { opened.append($0) }.select()
         MapPlaceCallout(place: MapPlaceSample.tower, spot: spot) { opened.append($0) }.open()
         #expect(opened == [Self.toji, Self.tower])
+    }
+}
+
+extension MapPlacesModel {
+    func show(_ area: StationArea?, around stations: [Coordinate], project: Projection) async {
+        await load(area)
+        arrange(around: stations, project: project)
     }
 }

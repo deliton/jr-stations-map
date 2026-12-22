@@ -18,8 +18,13 @@ final class LocationUITests: XCTestCase {
         let station = app.buttons["map.station.Q801655"]
         XCTAssertTrue(station.waitForExistence(timeout: 15))
         station.tap()
-        XCTAssertTrue(station.isSelected, "the station under the position marker could not be tapped")
+        let chosen = expectation(for: NSPredicate(format: "isSelected == true"), evaluatedWith: station)
+        XCTAssertEqual(
+            XCTWaiter().wait(for: [chosen], timeout: 5), .completed,
+            "the station under the position marker could not be tapped")
         station.tap()
+        let released = expectation(for: NSPredicate(format: "isSelected == false"), evaluatedWith: station)
+        XCTAssertEqual(XCTWaiter().wait(for: [released], timeout: 5), .completed, "a second tap did not release it")
 
         app.maps.firstMatch.swipeRight()
         let moved = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)

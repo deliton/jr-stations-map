@@ -9,7 +9,7 @@ final class MapPlacesPerformanceTests: XCTestCase {
         let project = MapPlacesTests.projection(area)
         let stations = try MapPlacesTests.stations(in: area)
         let model = MapPlacesModel(store: try StationLibrary.bundled())
-        await model.show(area, around: { stations }, project: project)
+        await model.show(area, around: stations, project: project)
         XCTAssertGreaterThan(stations.count, 30)
         XCTAssertFalse(model.pins.isEmpty)
         measure(metrics: [XCTClockMetric(), XCTCPUMetric()]) {
