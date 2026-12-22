@@ -58,6 +58,7 @@ struct StationHub: View {
                 .offset(y: Self.labelBox(above: labelIsAbove).midY)
         }
         .frame(height: Self.height)
+        .contentShape(.accessibility, Rectangle())
     }
 
     nonisolated static func labelBox(width: CGFloat = MapPinLayout.nameSize.width, above: Bool) -> CGRect {

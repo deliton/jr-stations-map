@@ -110,6 +110,7 @@ struct StationMapMarker: View {
             StationDot(color: station.pinColor, diameter: dot)
         }
         .accessibilityElement(children: .ignore)
+        .contentShape(.accessibility, Rectangle())
         .accessibilityLabel(station.title)
         .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
         .accessibilityAction(.default, select)
