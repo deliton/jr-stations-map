@@ -69,4 +69,29 @@ final class HistoryScreenUITests: XCTestCase {
         XCTAssertTrue(text.waitForExistence(timeout: 5))
         AppLaunch.attach(app, named: "Kyoto curiosities", to: self)
     }
+
+    @MainActor
+    func testTheClockIsReadableOverTheDarkHeaderAndTheLightPage() throws {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        app.buttons["History"].tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "history.timeline").waitForExistence(timeout: 5))
+        let settled = expectation(description: "header settles")
+        settled.isInverted = true
+        wait(for: [settled], timeout: 1)
+        let header = try StatusBarPixels.onScreen()
+        XCTAssertGreaterThan(header.dark, 0.8, "dark header \(header)")
+        XCTAssertGreaterThan(header.light, 0.01, "light clock \(header)")
+        AppLaunch.attach(app, named: "Clock over the History header", to: self)
+
+        app.swipeUp()
+        app.swipeUp()
+        let moved = expectation(description: "scroll settles")
+        moved.isInverted = true
+        wait(for: [moved], timeout: 1)
+        let page = try StatusBarPixels.onScreen()
+        XCTAssertGreaterThan(page.light, 0.5, "light page \(page)")
+        XCTAssertGreaterThan(page.dark, 0.01, "dark clock \(page)")
+    }
 }

@@ -199,7 +199,6 @@ struct StationSkeleton: View {
 
 #Preview("Station · History") {
     StationOverview(content: StationSample.content, isAnimated: false, section: Segment.history.id)
-        .screenChrome()
         .environment(Router())
 }
 
@@ -207,7 +206,6 @@ struct StationSkeleton: View {
     StationOverview(
         content: StationSample.exploring, isAnimated: false, section: Segment.explore.id, showsMap: false
     )
-    .screenChrome()
     .environment(Router())
 }
 
