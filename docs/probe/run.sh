@@ -13,7 +13,7 @@ for mode in base nothing nolayer still nomask nowind noglow nopulse fps30 base; 
     SIMCTL_CHILD_PROBE=$mode xcrun simctl launch "$UDID" "$id" -AppleLanguages "(en)" -AppleLocale en_US -skipSplash -onboarding.locationChosen YES >/dev/null
     sleep 15
     busy > a.txt; sleep 8; busy > b.txt
-    python3 probe/diff.py "$mode" 8
+    python3 docs/probe/diff.py "$mode" 8
     for k in 1 2 3 4; do xcrun simctl io "$UDID" screenshot "s$k.png" >/dev/null 2>&1; md5 -q "s$k.png" | cut -c1-8; done | tr '\n' ' '
     echo
     if [ "$mode" = base ] || [ "$mode" = still ]; then

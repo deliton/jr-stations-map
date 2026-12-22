@@ -2,26 +2,32 @@ name: Map probe
 on:
   push:
     branches: [feature/all-open-work-3opydi]
-    paths: ["probe/**"]
+    paths: ["docs/probe/**"]
 permissions:
   contents: read
 jobs:
   app:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     env:
       SOURCE_PACKAGES: build/SourcePackages
+      DEVICE: ${{ matrix.os == 'macos-15' && 'iPhone 16' || 'iPhone 17' }}
     steps:
       - uses: actions/checkout@v7
-      - run: git apply probe/app.patch
-      - run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
+      - run: git apply docs/probe/app.patch
+      - if: matrix.os == 'macos-15'
+        run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
       - uses: actions/cache/restore@v6
         with:
           path: build/SourcePackages
           key: none
           restore-keys: spm-xcode-16.4-
       - run: |
-          udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "iPhone 16")"
+          udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "$DEVICE")"
           echo "UDID=$udid" >> "$GITHUB_ENV"
           xcodebuild build -project JRStationsMap.xcodeproj -scheme JRStationsMap -destination "platform=iOS Simulator,id=$udid" -derivedDataPath build/DerivedData -clonedSourcePackagesDirPath build/SourcePackages -skipPackagePluginValidation -skipMacroValidation CODE_SIGNING_ALLOWED=NO -quiet
-      - run: bash probe/run.sh
+      - run: bash docs/probe/run.sh
