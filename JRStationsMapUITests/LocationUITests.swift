@@ -140,7 +140,7 @@ final class LocationUITests: XCTestCase {
         locate.tap()
         expect(name, label: "Yūrakuchō Station")
         pause(3)
-        XCTAssertFalse(other.isSelected)
+        XCTAssertFalse(other.exists && other.isSelected)
         let first = place(of: home)
         drag(app, across: 0.3)
         pause(2)
@@ -205,6 +205,7 @@ extension LocationUITests {
 
     @MainActor
     private func place(of pin: XCUIElement) -> CGPoint {
+        XCTAssertTrue(pin.waitForExistence(timeout: 5), "\(pin) left the map")
         let frame = pin.frame
         return CGPoint(x: frame.midX.rounded(), y: frame.midY.rounded())
     }
