@@ -2,7 +2,7 @@
  "station_id": "Q77872",
  "name_ja": "国道駅",
  "town": "Q38283",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,7 +95,7 @@
  ],
  "about": {
   "ja": "国道駅は、神奈川県横浜市鶴見区にあるJR東日本の鶴見線の駅である。",
-  "en": "Kokudō Station is a station on the Tsurumi Line of JR East in Yokohama, Kanagawa Prefecture.",
+  "en": null,
   "quotes": [
    "国道駅（こくどうえき）は、神奈川県横浜市鶴見区生麦五丁目にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。"
   ]
@@ -111,7 +111,7 @@
   {
    "year": 1943,
    "ja": "鉄道省鶴見線の駅となる",
-   "en": "Becomes a station on the Tsurumi Line under the Ministry of Railways",
+   "en": "Becomes a station on the Tsurumi Line of the Ministry of Railways",
    "quote": "1943年（昭和18年）7月1日：鶴見臨港鉄道線の国有化により、鉄道省鶴見線の駅となる。",
    "source": "S1"
   },
@@ -158,7 +158,18 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kokudō Station is a station on the Tsurumi Line of JR East in Tsurumi Ward, Yokohama, Kanagawa Prefecture."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kokudō Station is a station on the Tsurumi Line operated by JR East in Tsurumi Ward, Yokohama, Kanagawa Prefecture. From the station platform, a steel bridge over a nearby river can be seen."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "国道駅",
@@ -167,7 +178,7 @@
  "story": {
   "title": {
    "ja": "鶴見線と京浜国道との交点",
-   "en": "Crossing of the Tsurumi Line and an old highway",
+   "en": "Intersection of the Tsurumi Line and the Keihin national highway",
    "quotes": [
     "鶴見線と京浜国道との交点にあることから命名された。"
    ],
@@ -177,7 +188,7 @@
   },
   "intro": {
    "ja": "駅は鶴見線と京浜国道との交点にあることから命名された。京浜国道は駅開業当時の国道1号のことで、現在の国道15号（第一京浜国道）の前身にあたる。",
-   "en": "The station is named after its location at the intersection of the Tsurumi Line and the former national highway, which was National Route 1 when the station opened. It is the predecessor of present-day National Route 15.",
+   "en": "The station was named after its location at the intersection of the Tsurumi Line and the Keihin national highway. The Keihin national highway was National Route 1 when the station opened, and it is the predecessor of the current National Route 15, which is a road of the same corridor.",
    "quotes": [
     "鶴見線と京浜国道との交点にあることから命名された。",
     "京浜国道とは駅開業当時の国道1号のことで、現在の国道15号（第一京浜国道）の前身にあたる。"
@@ -188,7 +199,7 @@
   },
   "today": {
    "ja": "国道駅は神奈川県横浜市鶴見区にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。駅のホームから鶴見川の鉄橋が見える。",
-   "en": "Kokudō Station is a JR East station on the Tsurumi Line in Tsurumi Ward, Yokohama, Kanagawa Prefecture. From the platform, you can see a railway bridge over a river.",
+   "en": null,
    "quotes": [
     "国道駅（こくどうえき）は、神奈川県横浜市鶴見区生麦五丁目にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。",
     "駅のホームから鶴見川の鉄橋が見える。"
@@ -245,5 +256,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

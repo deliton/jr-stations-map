@@ -1,7 +1,7 @@
 {
  "place_id": "Q124482335",
  "name_ja": "稲荷社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -39,7 +39,7 @@
   },
   {
    "ja": "稲荷社は1791年（寛政3年）に創建された。五穀豊穣と村の発展を願って創建されたものと推測される。",
-   "en": "Inari Shrine (Midori-ku) is established in 1791. It is presumed to have been founded to pray for bountiful harvests of the five grains and for the village's development.",
+   "en": null,
    "quotes": [
     "1791年（寛政3年）に創建された。",
     "ようやく開発が成功した1791年（寛政3年）に五穀豊穣・村の発展を願って創建されたものと推測される。"
@@ -48,12 +48,24 @@
   },
   {
    "ja": "1873年（明治6年）、稲荷社は近代社格制度に基づく「村社」に列せられた。",
-   "en": "In 1873, Inari Shrine (Midori-ku) is ranked as a \"village shrine\" under the modern shrine rank system.",
+   "en": null,
    "quotes": [
     "1873年（明治6年）、近代社格制度に基づく「村社」に列せられた。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Inari Shrine (Midori-ku) was founded in 1791. It is presumed to have been founded to pray for bountiful harvests of the five grains and for the prosperity of the village."
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "In 1873, Inari Shrine (Midori-ku) was ranked as a village shrine under the modern shrine rank system."
+  }
+ ],
+ "retranslated": 2
 }

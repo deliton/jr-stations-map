@@ -2,7 +2,7 @@
  "town_id": "Q873521",
  "name_ja": "南房総市",
  "name_en": "Minamiboso",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -34,7 +34,7 @@
   {
    "year": 2006,
    "ja": "富浦町など安房郡の町村が合併し、南房総市が発足する。",
-   "en": "Tomiura Town and other towns and villages merge to form Minamiboso City.",
+   "en": null,
    "quote": "2006年（平成18年）3月20日に安房郡富浦町、富山町、三芳村、白浜町、千倉町、丸山町、和田町が合併し、南房総市が発足した。",
    "source": "S2"
   }
@@ -52,13 +52,13 @@
   },
   {
    "ja": "国府が旧三芳村に置かれ、条里制の遺構も見られる。",
-   "en": "Kokufu was placed in a former village, and remains of the ancient grid-pattern land division system can also be seen.",
+   "en": null,
    "quotes": [
     "国府は旧三芳村に置かれ、条里制の遺構も見られる。"
    ],
    "source": "S2",
    "title_ja": "国府と条里制の遺構",
-   "title_en": "Kokufu and land grid remains"
+   "title_en": "Provincial capital and remains of the jori land division system"
   },
   {
    "ja": "里見氏は1614年（慶長19年）に江戸幕府により改易され、以降この地は旗本領や天領、小大名の領地として分割統治された。",
@@ -81,8 +81,20 @@
    "title_en": "Province unification and Tateyama Castle"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Towns and villages of Awa District, including Tomiura Town, merge to form Minamiboso City."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The provincial capital is placed in the former Miyoshi Village, and remains of the jori land division system can also be seen."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

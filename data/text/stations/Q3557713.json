@@ -2,7 +2,7 @@
  "station_id": "Q3557713",
  "name_ja": "隅田駅",
  "town": "Q842098",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -174,14 +174,14 @@
   {
    "year": 1898,
    "ja": "紀和鉄道が五条駅 - 南和鉄道接続点 - 橋本駅間で開業した際に設置される。",
-   "en": "The station is set up when the Kiwa Railway opens between Gojō Station and Hashimoto Station, with a connection point to another railway company.",
+   "en": "Set up when the line of a railway company opens between Gojō Station and a junction with another railway, and Hashimoto Station.",
    "quote": "1898年（明治31年）4月11日：紀和鉄道が五条駅 - 南和鉄道接続点（現・大和二見駅） - 橋本駅間で開業した際に設置。",
    "source": "S1"
   },
   {
    "year": 1904,
    "ja": "紀和鉄道の路線が関西鉄道に買収され、この駅は同鉄道の駅となる。",
-   "en": "The Kiwa Railway line is bought by the Kansai Railway, and this station becomes a station of that railway.",
+   "en": "The line of a railway company is acquired by the Kansai Railway, and this station becomes a station of that railway.",
    "quote": "1904年（明治37年）8月27日：紀和鉄道の路線が関西鉄道に買収され、同鉄道の駅となる。",
    "source": "S1"
   },
@@ -258,7 +258,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Suda Station is in Hashimoto, a town where commerce developed from the Edo period, supported by river transport on the river and traffic on the old roads to Mount Kōya and Yamato. Around the station, a few shops stand in front of the station, and larger shops line National Route 24, which runs parallel to the north, some distance away."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "隅田駅",
@@ -267,7 +273,7 @@
  "story": {
   "title": {
    "ja": "紀和鉄道の開業から新駅舎完成まで",
-   "en": "From the Kiwa Railway's opening to the new station building",
+   "en": "Covers the period from the opening of a railway company to the completion of the new station building.",
    "quotes": [
     "1898年（明治31年）4月11日：紀和鉄道が五条駅 - 南和鉄道接続点（現・大和二見駅） - 橋本駅間で開業した際に設置。",
     "2022年（令和4年）\n9月：新駅舎が完成し、使用を開始する。"
@@ -278,7 +284,7 @@
   },
   "intro": {
    "ja": "隅田駅の周りは、江戸時代から紀の川の水運や高野街道・大和街道の交通を背景に商業が発展した橋本の地域にある。駅の周辺には、駅前に若干の商店があり、大きな商店は北に離れて並行する国道24号沿いに並んでいる。",
-   "en": "Suda Station is in the Hashimoto area, where commerce grew from the Edo period, supported by water transport on a river and traffic on the old Takano and Yamato highways. Around the station, a few shops stand in front of it, while larger shops line Kokudō 24, which runs parallel further north.",
+   "en": null,
    "quotes": [
     "江戸時代には紀州藩領として、街道交通と紀の川の水運を背景に商業が発展した。",
     "商店そのものは駅前に若干あるが、大きな商店は北に離れて並行する国道24号沿いに並んでいる。"
@@ -352,5 +358,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

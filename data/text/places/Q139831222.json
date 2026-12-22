@@ -1,7 +1,7 @@
 {
  "place_id": "Q139831222",
  "name_ja": "竹谷城",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -48,7 +48,7 @@
   },
   {
    "ja": "天正18年（1590年）、家康の関東移封により六代家清が武蔵国八幡山へ移る。これにより、天正19年（1591年）に竹谷城は廃城となる。",
-   "en": "In 1590, following the warlord's transfer to the Kanto region, the sixth head of the family moves to Yahata Mountain in a province in the Kanto region. As a result, in 1591 Takenoya Castle is abandoned.",
+   "en": null,
    "quotes": [
     "天正18年（1590年）、家康の関東移封により、六代家清は一万石を領して武蔵国八幡山へ移った。",
     "これにより、天正19年（1591年）、竹谷城は廃城となった。"
@@ -56,5 +56,20 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "竹谷城",
+    "en": "Takeno Castle"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1590, the lord's transfer to the Kanto region sees the sixth head of the family, Ieyasu's vassal, move to a mountain site in Musashi Province. As a result, Takeno Castle is abandoned in 1591."
+  }
+ ],
+ "retranslated": 2
 }

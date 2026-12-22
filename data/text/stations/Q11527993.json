@@ -2,7 +2,7 @@
  "station_id": "Q11527993",
  "name_ja": "東清川駅",
  "town": "Q335427",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -64,7 +64,7 @@
  ],
  "about": {
   "ja": "東清川駅は、千葉県木更津市にある、東日本旅客鉄道（JR東日本）久留里線の駅である。",
-  "en": "Higashi-Kiyokawa Station is a station on the Kururi Line of JR East in Kisarazu, Chiba Prefecture.",
+  "en": "Higashi-Kiyokawa Station is a station on the Kururi Line of JR East, located in Kisarazu, Chiba Prefecture.",
   "quotes": [
    "東清川駅（ひがしきよかわえき）は、千葉県木更津市笹子にある、東日本旅客鉄道（JR東日本）久留里線の駅である。"
   ]
@@ -106,7 +106,13 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Higashi-Kiyokawa Station is located in Sasako, Kisarazu, Chiba Prefecture, and is a station on the JR East Kururi Line. The area around the station is farmland, and residential areas are scattered along National Route 409, including Hinode-chō."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "東清川駅",
@@ -135,7 +141,7 @@
   },
   "today": {
    "ja": "東清川駅は千葉県木更津市笹子にあり、JR東日本久留里線の駅である。駅周辺は田園地帯が広がり、国道409号沿いの日の出町などに住宅地が点在する。",
-   "en": "Higashi-Kiyokawa Station is in Sasago, Kisarazu, Chiba Prefecture, and is a station on the JR East Kururi Line. The area around the station is farmland, and residential areas are scattered along Kokudō 409 and in places such as one nearby town.",
+   "en": null,
    "quotes": [
     "東清川駅（ひがしきよかわえき）は、千葉県木更津市笹子にある、東日本旅客鉄道（JR東日本）久留里線の駅である。",
     "駅周辺は田園地帯が広がり、国道409号沿いの日の出町（地名）などに住宅地が点在する。"
@@ -205,5 +211,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

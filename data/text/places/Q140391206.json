@@ -1,7 +1,7 @@
 {
  "place_id": "Q140391206",
  "name_ja": "長延寺 (横浜市)",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -31,7 +31,7 @@
  "history": [
   {
    "ja": "長延寺は1615年（元和元年）に顕如に帰依した笠原越前守嫡子・玄栄が故郷の小机吉田村に創立した寺院である。1624年（寛永8年）には神奈川宿の江戸方入口に移転し、江戸見附とされる。",
-   "en": "Chōenji was founded in 1615 in Kozukue Yoshida Village by a monk, the eldest son of a local lord who had devoted himself to a prominent Buddhist leader. In 1624 it moves to the Edo-side entrance of the post town and becomes the Mitsuke temple on the Edo side.",
+   "en": null,
    "quotes": [
     "1615年（元和元年） - 顕如に帰依した笠原越前守嫡子・玄栄が故郷の小机吉田村に創立",
     "1624年（寛永8年） - 神奈川宿の江戸方入口にへ移転、江戸見附とされる"
@@ -57,7 +57,7 @@
   },
   {
    "ja": "長延寺は1945年（昭和20年）の横浜大空襲で山門と経蔵のみを残して焼失する。1966年（昭和41年）には国道15号拡幅に伴う区画整理により当地へ移転する。",
-   "en": "In 1945 Chōenji is destroyed in the great air raid on Yokohama, leaving only its gate and sutra repository standing. In 1966, with the district readjustment that accompanied the widening of Kokudō 15, it moves to its present site.",
+   "en": null,
    "quotes": [
     "1945年（昭和20年） - 横浜大空襲で山門・経蔵のみを残して焼失、残った経蔵を仮本殿として1947年（昭和22年）に復興",
     "1966年（昭和41年） - 国道15号拡幅に伴う区画整理により当地へ移転。跡地の一部は神奈川通東公園となり、オランダ領事館跡の石碑が残る"
@@ -65,5 +65,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "長延寺",
+    "en": "Chōen"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1615, Chōen Temple is founded in his home village by the eldest son of a samurai lord, who had become a devotee of a Buddhist leader. In 1624, the temple moves to the Edo side entrance of a post town, where it becomes known as Edo Mitsuke."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1945, the Yokohama air raid burns Chōen Temple down, leaving only its main gate and sutra repository. In 1966, a land readjustment linked to the widening of National Route 15 moves the temple to its present site."
+  }
+ ],
+ "retranslated": 2
 }

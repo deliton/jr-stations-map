@@ -2,7 +2,7 @@
  "station_id": "Q5209814",
  "name_ja": "大塔駅",
  "town": "Q328000",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,7 @@
   {
    "year": 1942,
    "ja": "大塔信号場として開設される。",
-   "en": "Opens as Daitō Shingōjō, a signal station.",
+   "en": null,
    "quote": "1942年（昭和17年）9月30日：鉄道省の大塔信号場（だいとうしんごうじょう）として開設。永尾駅の前身、永尾信号場と同時に設置された。",
    "source": "S1"
   },
@@ -129,7 +129,21 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大塔信号場",
+    "en": "Daitō Signal Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Opens as Daitō Signal Station."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "大塔駅",
@@ -148,7 +162,7 @@
   },
   "intro": {
    "ja": "大塔駅の周辺は、かつては田畑が広がるのみであった。その後、国道沿いに郊外型大型店舗が数多く進出するようになった。",
-   "en": "Around Daitō Station, there were once only fields. Afterward, many large suburban stores opened along the Kokudō.",
+   "en": "Around Daitō Station, only fields and paddies spread. Afterward, many large suburban-type stores come to line the national highway.",
    "quotes": [
     "かつては、周辺は田畑が広がるのみであったが、国道沿いに郊外型大型店舗が数多く進出するようになった。"
    ],
@@ -204,5 +218,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

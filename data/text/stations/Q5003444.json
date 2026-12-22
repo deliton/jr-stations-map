@@ -2,7 +2,7 @@
  "station_id": "Q5003444",
  "name_ja": "豊前松江駅",
  "town": "Q633601",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,7 +249,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Buzen-Shōe Station is in Buzen, Fukuoka Prefecture, and is a station on the Nippō Main Line of JR Kyushu. Behind the down platform lies the Suō Sea, and National Route 10 runs in front of the station."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "豊前松江駅",
@@ -272,7 +278,7 @@
   },
   "today": {
    "ja": "豊前松江駅は福岡県豊前市にあり、九州旅客鉄道日豊本線の駅である。下りホーム背後は周防灘であり、駅前に国道10号が通る。",
-   "en": "Buzen-Shōe Station is in Buzen, Fukuoka Prefecture, and is a JR Kyushu station on the Nippō Main Line. Behind the down platform is a bay, and Kokudō 10 runs in front of the station.",
+   "en": null,
    "quotes": [
     "豊前松江駅（ぶぜんしょうええき）は、福岡県豊前市大字松江横園にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
     "下りホーム背後は周防灘であり駅前に国道10号が通る。"
@@ -400,5 +406,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

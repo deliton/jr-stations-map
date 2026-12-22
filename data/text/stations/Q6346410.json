@@ -2,7 +2,7 @@
  "station_id": "Q6346410",
  "name_ja": "香川駅",
  "town": "Q633911",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,7 @@
  ],
  "about": {
   "ja": "香川駅は、神奈川県茅ヶ崎市にある、JR東日本相模線の駅である。茅ヶ崎市北部の交通拠点となる駅である。",
-  "en": "Kagawa Station is a station on the JR East Sagami Line in Chigasaki, Kanagawa Prefecture. It serves as a transport hub in northern Chigasaki.",
+  "en": null,
   "quotes": [
    "香川駅（かがわえき）は、神奈川県茅ヶ崎市香川五丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
    "茅ヶ崎市北部の交通拠点となる駅である。"
@@ -181,7 +181,18 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kagawa Station is a station on the JR East Sagami Line in Chigasaki, Kanagawa Prefecture. It is a transportation hub in the northern part of Chigasaki."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kagawa Station is a station on the JR East Sagami Line in Chigasaki, Kanagawa Prefecture. The area around the station is basically residential."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "香川駅",
@@ -212,7 +223,7 @@
   },
   "today": {
    "ja": "香川駅は神奈川県茅ヶ崎市にあるJR東日本相模線の駅である。駅周辺は基本的に住宅街である。",
-   "en": "Kagawa Station is a JR East Sagami Line station in Chigasaki, Kanagawa Prefecture. The area around the station is mainly residential.",
+   "en": null,
    "quotes": [
     "香川駅（かがわえき）は、神奈川県茅ヶ崎市香川五丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
     "駅周辺は基本的に住宅街である。"
@@ -289,5 +300,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q899115",
  "name_ja": "伊予北条駅",
  "town": "Q200022",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,7 +162,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Before the merger with Matsuyama City, this was the main station of Hōjō City"
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "伊予北条駅",
@@ -171,7 +177,7 @@
  "story": {
   "title": {
    "ja": "松山市との合併前は北条市の代表駅",
-   "en": "Main station of former Kitajō City before merger with Matsuyama",
+   "en": null,
    "quotes": [
     "2005年1月1日に松山市と合併するまでは、北条市の代表駅であった。"
    ],
@@ -234,5 +240,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

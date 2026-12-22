@@ -1,7 +1,7 @@
 {
  "place_id": "Q114950306",
  "name_ja": "氷川神社",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "氷川神社は応永年間（1394年 - 1428年）に創建された。さいたま市大宮区にある氷川神社から分霊を勧請したものである。",
-   "en": "Hikawa Shrine (Sakura-ku) was founded between 1394 and 1428. It was established by enshrining a branch spirit from the shrine in Ōmiya Ward, Saitama.",
+   "en": null,
    "quotes": [
     "氷川神社（ひかわじんじゃ）は、埼玉県さいたま市桜区の神社。",
     "応永年間（1394年 - 1428年）に創建された。",
@@ -48,7 +48,7 @@
   },
   {
    "ja": "さいたま市桜区田島の田島氷川社は「下の宮」と称されていたのに対し、氷川神社は「上の宮」と称されていた。",
-   "en": "A shrine in Sakura Ward, Saitama was called the Lower Shrine, whereas Hikawa Shrine (Sakura-ku) was called the Upper Shrine.",
+   "en": null,
    "quotes": [
     "氷川神社（ひかわじんじゃ）は、埼玉県さいたま市桜区の神社。",
     "同区田島の田島氷川社のことを「下の宮」と称していたのに対し、当社は「上の宮」と称していた。"
@@ -57,7 +57,7 @@
   },
   {
    "ja": "氷川神社の本殿は覆堂の中に入っている。江戸時代中期のもので、さいたま市の文化財に指定されている。",
-   "en": "The main sanctuary building of Hikawa Shrine (Sakura-ku) is enclosed in a protective shelter. It dates from the mid-Edo period and is designated a cultural property of Saitama City.",
+   "en": null,
    "quotes": [
     "当社の本殿は覆堂の中に入っている。",
     "江戸時代中期のもので「二間社流造」の杮葺の建築物である。",
@@ -66,5 +66,22 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Hikawa Shrine (Sakura-ku) was founded between 1394 and 1428. It was established by enshrining a branch spirit from a shrine in Ōmiya Ward, Saitama."
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "A shrine in Sakura Ward, Saitama was called the \"Lower Shrine,\" whereas Hikawa Shrine (Sakura-ku) was called the \"Upper Shrine.\""
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "The main hall of Hikawa Shrine (Sakura-ku) is enclosed in a covering building. It dates from the mid-Edo period and is designated a cultural property of Saitama."
+  }
+ ],
+ "retranslated": 2
 }

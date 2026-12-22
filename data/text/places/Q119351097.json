@@ -1,7 +1,7 @@
 {
  "place_id": "Q119351097",
  "name_ja": "安養寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -32,7 +32,7 @@
  "history": [
   {
    "ja": "文亀3年（1503年）に僧の養厳が八幡山に一宇を建立して専光坊と称した。もとは天台宗の寺院であり、熊野三社大権現を本尊としていた。",
-   "en": "In 1503, a monk builds a single hall on Mount Yahata and names it a sub-temple. It is originally a Tendai temple, and its main object of worship is the great deities of the three Kumano shrines.",
+   "en": null,
    "quotes": [
     "文亀3年（1503年）に僧の養厳が八幡山に一宇を建立して専光坊と称した。",
     "もとは天台宗の寺院であり、熊野三社大権現を本尊としていた。"
@@ -67,5 +67,17 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1503 (Bunki 3), the monk Yogen built a temple hall on Mt. Hachiman and called it Senkō-bō. Originally it was a Tendai temple, and its principal image was the Kumano Sansha Daigongen."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1604, Hōchin was converted to Jōdo Shinshū by Kyōnyo of Higashi Hongan-ji, moved the temple to its present site, and renamed it Anyo-ji. Hōchin is regarded as the temple's restorer."
+  }
+ ],
+ "retranslated": 2
 }

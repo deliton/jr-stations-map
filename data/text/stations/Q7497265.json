@@ -2,7 +2,7 @@
  "station_id": "Q7497265",
  "name_ja": "信濃白鳥駅",
  "town": "Q1204286",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,7 +124,7 @@
  ],
  "about": {
   "ja": "信濃白鳥駅は、長野県栄村にある、東日本旅客鉄道（JR東日本）飯山線の駅である。1925年11月19日に飯山鉄道の停留場として開業した。",
-  "en": "Shinano-Shiratori Station is a station on the Iiyama Line of JR East, located in Sakae, Nagano Prefecture. It opened on November 19, 1925 as a stop on a private railway.",
+  "en": "Shinano-Shiratori Station is a station on the Iiyama Line in Sakae, Nagano Prefecture, operated by JR East. It opens as a stop on the Iiyama Railway, a private railway company, on 19 November 1925.",
   "quotes": [
    "信濃白鳥駅（しなのしらとりえき）は、長野県下水内郡栄村大字豊栄にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
    "1925年（大正14年）11月19日：飯山鉄道により、停留場として開業。"
@@ -212,6 +212,11 @@
     "quote": "1928年（昭和3年）10月23日：駅へ昇格。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Sakae, the area around the station, lies on the border between two former provinces, Echigo and Kōzuke, and during the Sengoku period it is an area caught up in conflicts between the Uesugi clan of Echigo and the Takeda clan of Kai and others."
   }
  ],
  "corrected": [],
@@ -232,7 +237,7 @@
   },
   "intro": {
    "ja": "駅の周辺である栄村は、越後国と上野国の国境に位置し、戦国期には越後国上杉氏と甲斐国武田氏などの抗争に翻弄される地域であった。",
-   "en": "The village of Sakae, where the station is located, sits on the border between Ueno Province and a neighboring former province, and in the Sengoku period it was caught up in the rivalries between a clan of that province and a clan from another province.",
+   "en": null,
    "quotes": [
     "栄村は越後国・上野国との国境に位置し、戦国期には北信国衆は越後国上杉氏と、北信へ進出を図る甲斐国武田氏、相模国後北条氏の抗争に翻弄される。"
    ],
@@ -291,5 +296,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

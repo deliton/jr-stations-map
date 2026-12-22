@@ -1,7 +1,7 @@
 {
  "place_id": "Q128866005",
  "name_ja": "西方寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "西方寺は、天和年間に廃寺となった善性寺の跡を受けて、貞享2年（1685年）4月に開山した。桜井教西、寺沢教信らの門徒が協力して開山した。",
-   "en": "Saiho-ji Temple was founded in April 1685 (Jokyo 2) on the site of Zensho-ji Temple, which had been abandoned during the Tenwa era. Its parishioners Sakurai Kyosai and Terasawa Kyoshin cooperated in founding it.",
+   "en": null,
    "quotes": [
     "これより以前に同じ上之段町にある大通寺の近くに、善性寺という浄土真宗本願寺派の寺院があったが、天和年間（1681～1684年）に故あって廃寺となった。",
     "そこで信仰心が篤かった桜井教西、寺沢教信らの門徒が協力して貞享2年（1685年）4月に順應を講じて開山した。"
@@ -56,12 +56,19 @@
   },
   {
    "ja": "1884年（明治17年）の八沢川の氾濫で、西方寺の庫裏が再び流出する。",
-   "en": "In 1884 (Meiji 17), the flooding of the Yasawa River washed away the temple kitchen of Saiho-ji Temple again.",
+   "en": "In 1884, a flood of the Yasawa River washed away the Saiho-ji Temple kuri again.",
    "quotes": [
     "1884年（明治17年）の八沢川の氾濫で、またも庫裏が流出した。"
    ],
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Saiho-ji Temple was founded in April 1685, on the site of Zenshō-ji Temple, which had closed during the Tenna era."
+  }
+ ],
+ "retranslated": 2
 }

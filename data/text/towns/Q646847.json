@@ -2,7 +2,7 @@
  "town_id": "Q646847",
  "name_ja": "袖ケ浦市",
  "name_en": "Sodegaura",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -66,7 +66,7 @@
   {
    "year": 1955,
    "ja": "君津郡の昭和町、長浦村、根形村の一部が合併して袖ヶ浦町（初代）が新設される",
-   "en": "Shōwa Town, Nagaura Village and part of another village merge to form the first Sodegaura Town",
+   "en": null,
    "quote": "1955年（昭和30年）3月31日 - 君津郡昭和町、長浦村、根形村の一部（大字岩井、大字谷中、大字三黒）が合併して袖ヶ浦町（初代）を新設。",
    "source": "S2"
   },
@@ -107,7 +107,13 @@
    "title_en": "Tube porridge rite at a shrine"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Sodegaura Town (first) is established when parts of Showa Town, Nagaura Village and Negata Village merge"
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -116,5 +122,6 @@
    "reason": "title not supported by its text",
    "item": "袖ヶ浦の由来"
   }
- ]
+ ],
+ "retranslated": 2
 }

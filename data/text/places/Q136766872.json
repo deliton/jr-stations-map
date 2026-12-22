@@ -1,7 +1,7 @@
 {
  "place_id": "Q136766872",
  "name_ja": "東林寺",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 1,
@@ -30,7 +30,7 @@
  "history": [
   {
    "ja": "東林寺は1275年（建治元年）に創建され、当初は真言宗の寺院「會下寺」と称した。北条氏の帰依により寺領83石の寄進を受けるなど繁栄したが、1383年（永徳3年）の火災で諸堂・什宝と寄進状を失い衰退した。",
-   "en": "Tōrin-ji Temple is founded in 1275 as a Shingon temple originally called by another name. It receives an endowment of 83 koku of temple land from the Kitajō clan and prospers, but a fire in 1383 destroys its halls, sacred treasures and donation deed, and it declines.",
+   "en": null,
    "quotes": [
     "建治元年（1275年）に創建され、当初は真言宗の寺院「會下寺」と称した。",
     "鎌倉幕府執権の北条氏の帰依により篠原村内に寺領83石の寄進を受けるなど繁栄したが、永徳3年（1383年）の火災で諸堂・什宝と寄進状を失い衰退した。"
@@ -62,5 +62,25 @@
    "source": "S1"
   }
  ],
- "dropped": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "東林寺",
+    "en": "Tōrin-ji"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tōrin-ji Temple was founded in 1275 (Kenji 1). Originally it was called Eka-ji, a Shingon temple. It prospered after receiving an endowment of 83 koku of temple land from the Hōjō family's devotion, but in a fire in 1383 (Eikyō 3) it lost its many halls, treasures and endowment documents, and declined."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tōrin-ji Temple was revived in 1496 (Meiō 5) by Rōzan Shūgon, the second head of Sōken-in, and was changed to the Sōtō sect. Its mountain name and temple name also took their present forms."
+  }
+ ],
+ "retranslated": 2
 }
