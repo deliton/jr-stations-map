@@ -12,6 +12,7 @@ struct ExploreMapFrame: Hashable {
 
     let width: CGFloat
     let topInset: CGFloat
+    var openMapWidth = Self.openMapWidth
 
     var size: CGSize { CGSize(width: width, height: topInset + Self.bodyHeight) }
 
@@ -27,9 +28,7 @@ struct ExploreMapFrame: Hashable {
         let half = Self.stationBox / 2
         return [
             CGRect(x: Space.pt16, y: topInset, width: Size.hit, height: Size.hit),
-            CGRect(
-                x: width - Space.pt16 - Self.openMapWidth, y: topInset, width: Self.openMapWidth, height: Size.hit
-            ),
+            CGRect(x: width - Space.pt16 - openMapWidth, y: topInset, width: openMapWidth, height: Size.hit),
             CGRect(
                 x: 0, y: size.height - Self.legalBox.height, width: Self.legalBox.width, height: Self.legalBox.height
             ),

@@ -4,13 +4,14 @@ import SwiftUI
 struct ExploreHeader: View {
     let content: StationContent
     let topInset: CGFloat
+    var openMapWidth = ExploreMapFrame.openMapWidth
     var showsMap = true
     @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt20) {
             GeometryReader { proxy in
-                map(ExploreMapFrame(width: proxy.size.width, topInset: topInset))
+                map(ExploreMapFrame(width: proxy.size.width, topInset: topInset, openMapWidth: openMapWidth))
             }
             .frame(height: topInset + ExploreMapFrame.bodyHeight)
             VStack(alignment: .leading, spacing: Space.pt4) {

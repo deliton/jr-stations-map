@@ -58,8 +58,14 @@ struct InterchangeHub: View {
         .list(type: .and)
     }
 
+    static func ringColors(for lines: [RailLine]) -> [Color] {
+        var seen = Set<Color>()
+        let colors = lines.map(\.color).filter { seen.insert($0).inserted }
+        return colors.isEmpty ? [LineColor.fallback] : colors
+    }
+
     static func ringStops(for lines: [RailLine]) -> [Gradient.Stop] {
-        let colors = lines.map(\.color) + [Color(.onColored)]
+        let colors = ringColors(for: lines)
         let share = 1 / CGFloat(colors.count)
         return colors.enumerated().flatMap { index, color in
             [

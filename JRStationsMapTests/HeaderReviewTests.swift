@@ -29,7 +29,7 @@ struct HeaderReviewTests {
             sections.map { HeaderReview(name: "\(name)-\($0)", id: id, section: $0) }
         }
         let long = stations.map { name, id in
-            HeaderReview(name: "\(name)-history-long", id: id, section: "history", height: 5_200)
+            HeaderReview(name: "\(name)-history-long", id: id, section: "history", height: 2_600)
         }
         let variants = sections.dropFirst().flatMap { section in
             [
@@ -98,7 +98,7 @@ struct HeaderReviewTests {
         window.layoutIfNeeded()
         try await Task.sleep(for: .seconds(shot.section == "history" ? 1 : 6))
         let format = UIGraphicsImageRendererFormat()
-        format.scale = shot.height > 900 ? 1 : 2
+        format.scale = 2
         let image = UIGraphicsImageRenderer(bounds: window.bounds, format: format).image { _ in
             window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
         }

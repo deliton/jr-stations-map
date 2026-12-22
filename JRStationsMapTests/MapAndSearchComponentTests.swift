@@ -57,13 +57,18 @@ struct MapAndSearchComponentTests {
         #expect(TimelineEra.index(of: 0, count: 1) == 0)
     }
 
-    @Test func interchangeRingGivesEachLineASliceAndEndsWhite() {
+    @Test func interchangeRingGivesEachLineAnEqualSlice() {
         let stops = InterchangeHub.ringStops(for: [.kyoto, .nara])
-        #expect(stops.count == 6)
-        #expect(stops.first?.location == 0)
-        #expect(stops.last?.location == 1)
-        #expect(stops[1].location == stops[2].location)
-        #expect(stops[3].location == stops[4].location)
+        #expect(stops.map(\.location) == [0, 0.5, 0.5, 1])
+        let colors = [RailLine.kyoto, .kyoto, .nara, .nara].map(\.color)
+        #expect(stops.map(\.color) == colors)
+    }
+
+    @Test func interchangeRingUsesOneColorOnceAndNeverStaysEmpty() {
+        let twin = RailLine(name: LocalizedText(japanese: "別", english: "Other"), color: RailLine.kyoto.color)
+        #expect(InterchangeHub.ringColors(for: [.kyoto, twin]) == [RailLine.kyoto.color])
+        #expect(InterchangeHub.ringStops(for: [.kyoto]).map(\.location) == [0, 1])
+        #expect(InterchangeHub.ringColors(for: []) == [LineColor.fallback])
     }
 
     @Test func placeGridPairsCards() {

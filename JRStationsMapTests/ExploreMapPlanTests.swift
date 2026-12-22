@@ -67,6 +67,14 @@ struct ExploreMapPlanTests {
         }
     }
 
+    @Test func pinsMakeRoomForAButtonThatGrowsWithLargeText() {
+        let regular = Self.frame.occupied[1]
+        let large = ExploreMapFrame(width: 393, topInset: 59, openMapWidth: 190).occupied[1]
+        #expect(regular.width == ExploreMapFrame.openMapWidth)
+        #expect(large.width == 190)
+        #expect(large.maxX == regular.maxX)
+    }
+
     @Test func placesReachedByTrainStayOffTheMap() {
         #expect(Self.plan([Self.place("ride", east: 200, north: -100, stops: 2)]).places.isEmpty)
     }
