@@ -19,6 +19,7 @@ ADDRESS = re.compile(r"丁目|番地|大字")
 ERA_EN = re.compile(r"\b(?:Meiji|Taish[oō]|Sh[oō]wa|Heisei|Reiwa)\s+(?:\d|gannen\b)")
 TOWN_SUFFIX_EN = re.compile(r"[A-Za-zĀĒĪŌŪāēīōū]+-(?:shi|chō|cho|machi|mura|son|ku)\b")
 TOWN_SOURCE = "S2"
+AREA_SUFFIXES = ("都", "道", "府", "県", "市", "町", "村", "区")
 
 STORY_SYSTEM = (
     """あなたは駅案内アプリの編集者です。渡された駅の記事（S1）と、駅がある市区町村の記事（S2）だけを読み、\
@@ -111,8 +112,17 @@ def translate(content: dict, schema: dict, note: str) -> dict:
     return text_ai.request(text_ai.TRANSLATE_SYSTEM + note, json.dumps(content, ensure_ascii=False, indent=1), schema)
 
 
+def area_english(labels: dict[str, str], name: str) -> set[str]:
+    found = (labels.get(f"{name}{suffix}") for suffix in AREA_SUFFIXES)
+    return {text_names.place_en(english).removesuffix(" Prefecture") for english in found if english}
+
+
 def short_labels(labels: dict[str, str]) -> dict[str, str]:
-    return {name: english for name, english in labels.items() if labels.get(f"{name}駅") == f"{english} Station"}
+    return {
+        name: english
+        for name, english in labels.items()
+        if labels.get(f"{name}駅") == f"{english} Station" and english not in area_english(labels, name)
+    }
 
 
 def contextual_labels(texts: list[str], labels: dict[str, str]) -> dict[str, str]:
@@ -137,14 +147,20 @@ def wrong_station_name(ja: str, english: str, shorts: dict[str, str]) -> bool:
     return any(name in ja and f"{name}駅" not in ja and short in english for name, short in shorts.items())
 
 
-def english_problem(ja: str, english: str, shorts: dict[str, str] | None = None) -> str | None:
+def english_problem(ja: str, english: str) -> str | None:
     if ERA_EN.search(english):
         return "era name in English"
     if TOWN_SUFFIX_EN.search(english):
         return "municipality suffix in English"
-    if shorts and wrong_station_name(ja, english, shorts):
-        return "station name used for another place"
     return None
+
+
+def retry_reason(ja: str | None, english: str | None, shorts: dict[str, str]) -> str | None:
+    if not ja or english is None:
+        return None
+    if wrong_station_name(ja, english, shorts):
+        return "station name used for another place"
+    return english_problem(ja, english)
 
 
 def visible_names(names: dict[str, dict]) -> list[dict]:
@@ -355,7 +371,7 @@ def checked_list(
 
 
 def stale(ja: str | None, english: str | None, shorts: dict[str, str]) -> bool:
-    return bool(ja) and (english is None or english_problem(ja, english, shorts) is not None)
+    return bool(ja) and (english is None or retry_reason(ja, english, shorts) is not None)
 
 
 def story_items(record: dict) -> list[tuple[dict, str, str]]:
@@ -373,6 +389,11 @@ def record_items(record: dict) -> list[tuple[dict, str, str]]:
 
 def missing_items(record: dict, shorts: dict[str, str] | None = None) -> list[tuple[dict, str, str]]:
     return [(item, key, ja) for item, key, ja in record_items(record) if stale(ja, item.get(key), shorts or {})]
+
+
+def retry_reasons(items: list[tuple[dict, str, str]], shorts: dict[str, str]) -> list[str]:
+    found = (retry_reason(ja, item.get(key), shorts) for item, key, ja in items)
+    return [reason for reason in found if reason]
 
 
 def rejected_reasons(record: dict) -> list[str]:

@@ -55,12 +55,14 @@ def labels_for(station: dict, labels: dict[str, str]) -> dict[str, str]:
 def retranslation(record: dict, sources: list[dict], labels: dict[str, str]) -> dict | None:
     if record.get("retranslated") == text_story.RETRANSLATE_VERSION:
         return None
-    items = text_story.missing_items(record, text_story.short_labels(labels))
+    shorts = text_story.short_labels(labels)
+    items = text_story.missing_items(record, shorts)
     if not items:
         return None
     texts = [ja for _, _, ja in items]
     names = text_story.name_table(texts, sources, labels)
-    request = text_story.list_translate_request(texts, names, text_story.rejected_reasons(record))
+    reasons = text_story.rejected_reasons(record) + text_story.retry_reasons(items, shorts)
+    request = text_story.list_translate_request(texts, names, reasons)
     return {"items": items, "texts": texts, "names": names, "request": request}
 
 

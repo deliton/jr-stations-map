@@ -271,16 +271,18 @@ class StoryCheckTests(unittest.TestCase):
         self.assertEqual(self.checker.today(item), "address below the municipality")
 
     def test_english_with_era_names_suffixes_or_a_station_name_is_rejected(self) -> None:
-        shorts = text_story.short_labels({"北条駅": "Kitajō Station", "北条": "Kitajō", "西市": "Nishi"})
+        labels = {"北条駅": "Kitajō Station", "北条": "Kitajō", "西市": "Nishi", "西駅": "Nishi Station", "西": "Nishi"}
+        shorts = text_story.short_labels(labels)
         self.assertEqual(shorts, {"北条": "Kitajō"})
         self.assertEqual(text_story.english_problem("明治22年", "In Meiji 22 it opened."), "era name in English")
         self.assertEqual(text_story.english_problem("西市", "Nishi-shi grew."), "municipality suffix in English")
-        self.assertEqual(
-            text_story.english_problem("北条氏の城", "The Kitajō clan castle", shorts),
-            "station name used for another place",
-        )
-        self.assertIsNone(text_story.english_problem("北条駅が開業", "Kitajō Station opened", shorts))
-        self.assertIsNone(text_story.english_problem("1889年", "In 1889 (Meiji era) it opened.", shorts))
+        self.assertIsNone(text_story.english_problem("1889年", "In 1889 (Meiji era) it opened."))
+        clan = [({"ja": "北条氏の城", "en": "The Kitajō clan castle"}, "en", "北条氏の城")]
+        self.assertEqual(text_story.retry_reasons(clan, shorts), ["station name used for another place"])
+        self.assertIsNone(text_story.retry_reason("北条駅が開業", "Kitajō Station opened", shorts))
+        self.assertIsNone(text_story.retry_reason("北条氏", None, shorts))
+        self.assertEqual(text_story.missing_items({"about": clan[0][0]}, shorts), clan)
+        self.assertEqual(text_story.missing_items({"about": clan[0][0]}), [])
 
     def test_names_for_translation_skip_station_labels_and_suffixes(self) -> None:
         labels = {"北条駅": "Kitajō Station", "北条": "Kitajō", "西": "Nishi"}
