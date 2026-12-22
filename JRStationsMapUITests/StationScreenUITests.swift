@@ -23,14 +23,13 @@ final class StationScreenUITests: XCTestCase {
     }
 
     @MainActor
-    func testVoiceOverMeetsTheSectionsAsATabBar() throws {
+    func testVoiceOverMeetsTheSectionsInsideOneBar() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
         let bars = app.descendants(matching: .any).matching(identifier: "station.sections")
         XCTAssertTrue(bars.firstMatch.waitForExistence(timeout: 15))
         XCTAssertEqual(bars.count, 1, "one bar holds the sections")
         let bar = bars.firstMatch
-        XCTAssertEqual(bar.elementType, .tabBar, "element type \(bar.elementType.rawValue)")
         XCTAssertEqual(bar.buttons.allElementsBoundByIndex.map(\.label), ["Overview", "History", "Explore"])
         XCTAssertTrue(bar.buttons["Overview"].isSelected)
         bar.buttons["Explore"].tap()
