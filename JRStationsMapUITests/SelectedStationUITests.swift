@@ -8,18 +8,18 @@ final class SelectedStationUITests: XCTestCase {
     }
 
     @MainActor
-    func testTheTappedStationTakesTheLargePinAndTheSheet() throws {
+    func testTheTappedStationTakesTheLargePinAndTheMapStaysStill() throws {
         let app = launch()
         let kyoto = app.buttons[Self.kyoto]
         XCTAssertTrue(kyoto.isSelected)
         XCTAssertGreaterThan(kyoto.frame.width, 50)
         AppLaunch.attach(app, named: "Kyoto selected", to: self)
 
-        app.maps.firstMatch.pinch(withScale: 2, velocity: 1.5)
         let other = try otherStation(in: app)
         let id = other.identifier
         let name = other.label
         XCTAssertLessThan(other.frame.width, 50)
+        let before = kyoto.frame
         other.tap()
 
         let sheet = expectation(
@@ -28,6 +28,9 @@ final class SelectedStationUITests: XCTestCase {
         XCTAssertTrue(app.buttons[id].isSelected)
         XCTAssertGreaterThan(app.buttons[id].frame.width, 50)
         XCTAssertFalse(kyoto.isSelected)
+        RunLoop.current.run(until: Date(timeIntervalSinceNow: 2))
+        XCTAssertEqual(kyoto.frame.midX, before.midX, accuracy: 2, "the map moved sideways")
+        XCTAssertEqual(kyoto.frame.midY, before.midY, accuracy: 2, "the map moved up or down")
         AppLaunch.attach(app, named: "Another station selected", to: self)
     }
 
@@ -75,10 +78,13 @@ final class SelectedStationUITests: XCTestCase {
         let floor = AppLaunch.element(in: app, "map.sheet").frame.minY - 60
         let ceiling = app.staticTexts["map.status"].frame.maxY + 20
         let stations = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'"))
-        let found = stations.allElementsBoundByIndex.first { station in
-            station.identifier != Self.kyoto && station.frame.minY > ceiling && station.frame.maxY < floor
-                && station.isHittable
-        }
+            .allElementsBoundByIndex
+        let frames = stations.map(\.frame)
+        let found = zip(stations, frames).first { station, frame in
+            let centre = CGPoint(x: frame.midX, y: frame.midY)
+            return frame.minY > ceiling && frame.maxY < floor && frames.filter { $0.contains(centre) }.count == 1
+                && station.isHittable && !station.isSelected
+        }?.0
         return try XCTUnwrap(found)
     }
 }

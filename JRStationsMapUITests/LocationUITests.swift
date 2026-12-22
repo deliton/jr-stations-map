@@ -38,7 +38,7 @@ final class LocationUITests: XCTestCase {
     }
 
     @MainActor
-    func testATappedStationKeepsTheSheetUntilTheLocationButtonIsPressed() throws {
+    func testATappedStationKeepsTheSheetAndTheLocationButtonComesBack() throws {
         let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
         let name = app.staticTexts["map.sheet.name"]
         expect(name, label: "Yūrakuchō Station")
@@ -54,12 +54,11 @@ final class LocationUITests: XCTestCase {
         app.maps.firstMatch.swipeRight()
         RunLoop.current.run(until: Date(timeIntervalSinceNow: 3))
         XCTAssertEqual(name.label, "Yūrakuchō Station", "the station under the position marker could not be tapped")
+        XCTAssertFalse(station.exists && abs(station.frame.midX - app.frame.midX) < 40, "the map did not move")
         locate.tap()
         RunLoop.current.run(until: Date(timeIntervalSinceNow: 3))
         XCTAssertTrue(station.isSelected)
-        app.maps.firstMatch.swipeRight()
-        let moved = expectation(for: NSPredicate(format: "label != 'Yūrakuchō Station'"), evaluatedWith: name)
-        XCTAssertEqual(XCTWaiter().wait(for: [moved], timeout: 15), .completed, name.label)
+        XCTAssertEqual(station.frame.midX, app.frame.midX, accuracy: 40)
     }
 
     @MainActor
