@@ -282,6 +282,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT zoom, match, source, license FROM line_shape ORDER BY zoom"),
             [
+                (0, "name", "mlit-N02-26", "CC-BY-4.0"),
                 (10, "name", "mlit-N02-26", "CC-BY-4.0"),
             ],
         )

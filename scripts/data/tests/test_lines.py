@@ -345,7 +345,7 @@ class ShapeTests(unittest.TestCase):
         outside = {"operator": "jr-east", "shinkansen": False, "name": "x", "points": [(130.0, 30.0), (130.1, 30.0)]}
         other = {"operator": "jr-west", "shinkansen": False, "name": "埼京線", "points": [(139.0, 35.0), (138.9, 35.0)]}
         result = shapes.match([line], [near, far, outside, other], COORDS)
-        self.assertEqual([(s["zoom"], s["match"]) for s in result], [(10, "nearby")])
+        self.assertEqual([(s["zoom"], s["match"]) for s in result], [(0, "nearby"), (10, "nearby")])
         self.assertEqual(shapes.along({**line, "stations": line["stations"][:1]}, [near], COORDS), [])
         self.assertEqual(shapes.match([{**line, "operator": "jr-kyushu"}], [near], COORDS), [])
         short = {**near, "points": [(139.0, 35.0), (138.999, 35.0)]}
@@ -372,8 +372,8 @@ class ShapeTests(unittest.TestCase):
             "points": [(138.5, 35.0), (138.4, 35.0)],
         }
         result = shapes.match([line], [along, beyond], COORDS)
-        self.assertEqual(result[0]["match"], "name")
-        self.assertEqual(result[0]["polylines"], [shapes.encode(along["points"])])
+        self.assertEqual(result[1]["match"], "name")
+        self.assertEqual(result[1]["polylines"], [shapes.encode(along["points"])])
 
 
 class MlitTests(unittest.TestCase):

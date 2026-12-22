@@ -2,7 +2,7 @@ from collections import defaultdict
 
 from geo import distance_km
 
-ZOOMS = {10: 0.0002}
+ZOOMS = {0: 0.002, 10: 0.0002}
 SNAP = 4
 MIN_COVERAGE = 0.5
 JOIN_GAP = 0.001
