@@ -32,7 +32,11 @@ struct MapHomeView: View {
             stationMap(proxy)
                 .overlay(alignment: .bottomTrailing) { locateButton }
                 .overlay { MapCalloutLayer(places: places, onOpen: openPlace) }
-                .onGeometryChange(for: CGSize.self, of: Self.fullSize) { size = $0 }
+                .onGeometryChange(for: CGSize.self) {
+                    Self.fullSize($0)
+                } action: {
+                    size = $0
+                }
         }
         .onChange(of: size, arrange)
         .onChange(of: places.layers, arrange)
