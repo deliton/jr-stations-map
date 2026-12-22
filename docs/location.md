@@ -29,6 +29,7 @@ flowchart TD
 
 - The button above the sheet asks for permission the first time, goes back to the person when allowed, points to Settings when denied, and says so when the nearest station is over 150 km away or no position can be found.
 - A station is selected once on opening: the nearest one, or Kyoto without a usable position. After that only a tap on a station or the button above the sheet selects another. Moving or zooming the map selects nothing, and the sheet stays on the last selected station.
+- Pulling the sheet down leaves no station selected. It stays that way while the map moves, and also when a better position arrives, until a tap on a station or the button above the sheet.
 - With approximate location the map shows a circle instead of a dot, and distances shorter than the uncertainty are left out.
 - Distances over 3,000 km are left out.
 - The walk is the straight line times 1.2 at 80 m a minute, the same rule as the walks in the data. It is left out over 60 minutes and with approximate location.

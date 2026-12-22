@@ -172,6 +172,13 @@ extension Router {
 
 struct StationSkeleton: View {
     var body: some View {
+        StationSkeletonPage()
+            .ignoresSafeArea(edges: .top)
+    }
+}
+
+struct StationSkeletonPage: View {
+    var body: some View {
         VStack(alignment: .leading, spacing: Space.pt16) {
             SkeletonBlock(height: 260, radius: 0)
             SkeletonLines(first: 0.4, second: 0.7).padding(.horizontal, Space.pt20)
@@ -179,7 +186,6 @@ struct StationSkeleton: View {
             SkeletonListCard(rows: 3).padding(.horizontal, Space.pt16)
             Spacer(minLength: 0)
         }
-        .ignoresSafeArea(edges: .top)
     }
 }
 
