@@ -147,6 +147,12 @@ enum StationSample {
         )
     }
 
+    static var exploring: StationContent {
+        StationContent(
+            detail: kyoto, lines: lines, fact: nil, history: HistorySample.kyoto, places: ExploreSample.kyoto
+        )
+    }
+
     static let selection = MapSelection(detail: kyoto, fact: TownFact(town: town))
     static let nearby = MapSelection(detail: kyoto, fact: nil, hasPlaces: true)
     static let longName = sheet(

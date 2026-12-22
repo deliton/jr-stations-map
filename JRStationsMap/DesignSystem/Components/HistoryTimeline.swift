@@ -164,7 +164,7 @@ struct NowMarker: View {
                 )
                 .overlay(Circle().strokeBorder(Color(.onColored), lineWidth: 3))
                 .overlay {
-                    JRIcon(resource: .train, size: Size.iconSM)
+                    JRIcon(resource: .clockRecent, size: Size.iconSM)
                         .foregroundStyle(Color(.onColored))
                 }
                 .padding(Space.pt2)
@@ -175,27 +175,27 @@ struct NowMarker: View {
     }
 }
 
-struct TodayCard: View {
-    let text: LocalizedText
+struct PresentCard: View {
+    let moment: PresentMoment
     let onNearby: (() -> Void)?
     @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt10) {
             HStack {
-                Text("現在")
+                title
                     .jrTextStyle(.titleToday)
                     .foregroundStyle(Color(.onDark))
                     .accessibilityAddTraits(.isHeader)
                 Spacer(minLength: 0)
-                Text("いま")
+                Text(moment.isNow ? "いま" : "最新")
                     .jrTextStyle(.badge)
                     .foregroundStyle(Color(.onColored))
                     .padding(.horizontal, Space.pt10)
                     .frame(minHeight: 24)
                     .background(Color(.accentStrong), in: Capsule())
             }
-            Text(text.resolved(for: locale))
+            Text(moment.text.resolved(for: locale))
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.onDarkBody))
                 .fixedSize(horizontal: false, vertical: true)
@@ -207,27 +207,38 @@ struct TodayCard: View {
         .padding(Space.pt16)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(Color(.inkSurface), in: RoundedRectangle(cornerRadius: Radius.pt16, style: .continuous))
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("history.present")
+    }
+
+    private var title: Text {
+        switch moment {
+        case .today: Text("現在")
+        case .latest(let event): event.years.text
+        }
     }
 }
 
 struct HistoryTimeline: View {
-    let events: [TimelineEvent]
-    let today: LocalizedText?
+    let moments: HistoryMoments
     let isAnimated: Bool
     let onNearby: (() -> Void)?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            ForEach(Array(events.enumerated()), id: \.offset) { index, event in
-                TimelineEventRow(event: event, era: TimelineEra.index(of: index, count: events.count))
+            ForEach(Array(moments.past.enumerated()), id: \.offset) { index, event in
+                TimelineEventRow(event: event, era: TimelineEra.index(of: index, count: moments.past.count))
             }
-            if let today {
+            if let present = moments.present {
                 HStack(alignment: .top, spacing: Space.pt18) {
-                    NowMarker(isAnimated: isAnimated)
+                    NowMarker(isAnimated: isAnimated && present.isNow)
                         .padding(.leading, -9)
-                    TodayCard(text: today, onNearby: onNearby)
+                    PresentCard(moment: present, onNearby: onNearby)
                 }
-                .padding(.bottom, Space.pt16)
+                .padding(.bottom, moments.upcoming.isEmpty ? Space.pt16 : Space.pt28)
+            }
+            ForEach(Array(moments.upcoming.enumerated()), id: \.offset) { _, event in
+                TimelineEventRow(event: event, era: TimelineEra.dots.count - 1)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
@@ -247,14 +258,12 @@ struct HistoryTimeline: View {
 
 #Preview("Timeline · Kyoto", traits: .sizeThatFitsLayout) {
     PreviewPair {
-        HistoryTimeline(events: TimelineEvent.kyoto, today: TimelineEvent.kyotoToday, isAnimated: false) {}
+        HistoryTimeline(moments: .kyoto, isAnimated: false) {}
     }
 }
 
-#Preview("Timeline · Three events", traits: .sizeThatFitsLayout) {
+#Preview("Timeline · Latest event as the present", traits: .sizeThatFitsLayout) {
     PreviewPair {
-        HistoryTimeline(
-            events: Array(TimelineEvent.kyoto.prefix(3)), today: TimelineEvent.kyotoToday, isAnimated: false
-        ) {}
+        HistoryTimeline(moments: .latest, isAnimated: false) {}
     }
 }

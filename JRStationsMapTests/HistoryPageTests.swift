@@ -4,8 +4,6 @@ import Testing
 @testable import JRStationsMap
 
 struct HistoryPageTests {
-    static let kyoto = StationSample.kyotoSummary.name
-
     @Test(arguments: [
         ("1934年、室戸台風で区役所が倒壊した。", 1934),
         ("794年に都が移る。", 794),
@@ -51,30 +49,13 @@ struct HistoryPageTests {
         #expect(HistoryPage.sources(of: HistorySample.plain) == [HistorySample.stationSource])
     }
 
-    @Test func theHeaderComesFromTheStoryAndNamesTheStation() throws {
-        let header = try #require(HistorySample.page.header)
-        #expect(header.kicker == LocalizedText(japanese: "京都駅周辺", english: "Around Kyōto Station"))
-        #expect(header.title?.english == "Twelve centuries south of the palace")
-        #expect(header.intro != nil)
-        #expect(HistorySample.page.today?.english.contains("1997") == true)
-    }
-
-    @Test func aStoryWithOnlyTheTodayTextHasNoHeader() {
-        let today = LocalizedText(japanese: "現在", english: "Today")
-        let story = StationStory(title: nil, intro: nil, today: today)
-        #expect(HistoryPage.header(story: story, station: Self.kyoto) == nil)
-        #expect(HistoryPage.header(story: nil, station: Self.kyoto) == nil)
-        #expect(StationStory(title: nil, intro: nil, today: nil) == nil)
-    }
-
     @Test func missingPartsLeaveTheirSectionsOut() {
-        let page = HistoryPage(history: HistorySample.plain, station: Self.kyoto)
-        #expect(page.header == nil)
+        let page = HistoryPage(history: HistorySample.plain)
         #expect(page.today == nil)
         #expect(page.glossary.isEmpty)
         #expect(page.curiosities.isEmpty)
         #expect(page.events.count == 3)
-        let empty = HistoryPage(history: HistorySample.empty, station: Self.kyoto)
+        let empty = HistoryPage(history: HistorySample.empty)
         #expect(!empty.hasTimeline)
         #expect(HistorySample.empty.isEmpty)
     }

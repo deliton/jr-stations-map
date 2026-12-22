@@ -5,6 +5,7 @@ extension Motion {
     static let snappy = Animation.spring(duration: 0.3, bounce: 0.2)
     static let follow = Animation.spring(duration: 0.35, bounce: 0)
     static let fade = Animation.easeInOut(duration: 0.25)
+    static let slide = Animation.smooth(duration: 0.3)
     static let draw = Animation.easeInOut(duration: 1.1)
     static let stagger: Double = 0.05
     static let splashHold: Duration = .milliseconds(1400)
