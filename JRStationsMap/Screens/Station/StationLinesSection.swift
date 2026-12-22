@@ -67,8 +67,8 @@ struct StationLinesSection: View {
                         isOpen: openBinding(line.id),
                         showsDivider: line.id != lines.last?.id,
                         onDepart: actions.onDepart,
-                        onLeave: { stop in await leave(line.id, for: stop) },
-                        onOpenPage: { actions.onOpenPage(line.id) }
+                        onLeave: leave,
+                        onOpenPage: actions.onOpenPage
                     )
                 }
             }
@@ -106,8 +106,8 @@ struct StationLineRow: View {
     @Binding var isOpen: Bool
     let showsDivider: Bool
     let onDepart: @MainActor (LineStop) -> Void
-    let onLeave: @MainActor (LineStop) async -> Bool
-    let onOpenPage: @MainActor () -> Void
+    let onLeave: @MainActor (String, LineStop) async -> Bool
+    let onOpenPage: @MainActor (String) -> Void
     @Environment(\.locale) private var locale
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -120,7 +120,7 @@ struct StationLineRow: View {
                         towards
                     }
                     LineStretchView(
-                        lineID: line.id, color: line.color, stretch: $line.stretch, onDepart: onDepart, onLeave: onLeave
+                        lineID: line.id, color: line.color, stretch: $line.stretch, onDepart: onDepart, onLeave: leave
                     )
                     JRButton(title: "全駅と地図を見る", icon: .line, kind: .secondary, action: openPage)
                         .accessibilityLabel(Text("全駅と地図を見る、\(name)"))
@@ -193,7 +193,11 @@ struct StationLineRow: View {
 
     func openPage() {
         guard !line.stretch.isLeaving else { return }
-        onOpenPage()
+        onOpenPage(line.id)
+    }
+
+    func leave(for stop: LineStop) async -> Bool {
+        await onLeave(line.id, stop)
     }
 }
 

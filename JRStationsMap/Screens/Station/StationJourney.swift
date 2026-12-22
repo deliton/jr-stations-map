@@ -114,4 +114,14 @@ struct StationWalk {
         journey.enter(content, by: departure, top: top)
         return true
     }
+
+    func leaving(orOpen open: @escaping @MainActor (LineStop) -> Void) -> @MainActor (StationDeparture) async -> Bool {
+        { departure in
+            let left = await leave(by: departure)
+            if !left {
+                open(departure.stop)
+            }
+            return left
+        }
+    }
 }

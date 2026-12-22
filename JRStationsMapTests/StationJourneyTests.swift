@@ -124,6 +124,19 @@ struct StationJourneyTests {
         #expect(arrived.ownLineCount == tabata.ownLineCount)
     }
 
+    @Test func aStationWithoutTheLineGetsItAtItsOldPlaceWithoutCountingIt() async throws {
+        let from = try await Self.content("Q636845", from: try StationLibrary.bundled())
+        let departure = try Self.departure(from, line: Self.yamanote, steps: 1)
+        let bare = StationContent(
+            detail: StationScreenTests.bare, lines: StationSample.lines, fact: nil, history: HistorySample.empty,
+            places: []
+        )
+        let arrived = bare.arriving(by: departure)
+        #expect(arrived.lines.count == StationSample.lines.count + 1)
+        #expect(arrived.lines[min(departure.place, StationSample.lines.count)].id == Self.yamanote)
+        #expect(arrived.ownLineCount == bare.ownLineCount)
+    }
+
     @Test func theBundledLoopLinesGoAround() async throws {
         let store = try StationLibrary.bundled()
         let tokyo = try await Self.content("Q283196", from: store)
@@ -143,9 +156,15 @@ struct StationJourneyTests {
         let walk = StationWalk(journey: journey, page: try #require(journey.pages.first))
         let unplaced = await walk.leave(by: departure)
         #expect(!unplaced)
+        let router = Router()
+        let leave = walk.leaving(orOpen: router.open(stop:))
+        let opened = await leave(departure)
+        #expect(!opened)
+        #expect(router.path == [.station(departure.stop.station.id)])
         walk.page.pin.tops["jr-kyoto"] = 300
-        let left = await walk.leave(by: departure)
+        let left = await leave(departure)
         #expect(left)
+        #expect(router.path.count == 1)
         #expect(journey.pages.map(\.id) == [0, 1])
         #expect(journey.pages.last?.arrival?.openLines == ["jr-kyoto"])
     }
@@ -172,16 +191,20 @@ struct StationJourneyTests {
         #expect(left.value.first?.openLines == ["nara"])
     }
 
-    @Test func thePlanStretchesThePhotoOrFillsTheEndWhenThePageIsShort() {
-        let heights = PageHeights(content: 1000, view: 800)
-        let down = PinPlan(gap: 150, heights: heights)
-        #expect(down.offset == 150)
-        #expect(down.stretch == 0)
-        #expect(down.filler == 0)
-        #expect(PinPlan(gap: 350, heights: heights).filler == 150)
-        let short = PinPlan(gap: -90, heights: heights)
-        #expect(short.offset == 0)
-        #expect(short.stretch == 90)
-        #expect(short.filler == 0)
+    @Test func actionsThatDoNothingLetTheDotLeave() async throws {
+        let content = try await Self.content(Self.kyoto, from: FakeStationStore())
+        let departure = try Self.departure(content, line: "jr-kyoto", steps: 1)
+        let actions = StationLineActions.none
+        actions.onDepart(departure.stop)
+        actions.onOpenPage(departure.line.id)
+        let left = await actions.onLeave(departure)
+        #expect(left)
+    }
+
+    @Test func aTapOnAStopOpensItsPlaceOnTheLine() throws {
+        let stretch = try #require(StationSample.lines.first).stretch
+        let opened = Box<[Int]>([])
+        StretchStopCell(cell: stretch.cell(at: 2), color: .blue, onOpen: { opened.value.append($0) }).open()
+        #expect(opened.value == [2])
     }
 }

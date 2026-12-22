@@ -97,7 +97,8 @@ struct StationOverview: View {
                     otherLines: StationFacts.otherLines(detail.otherLines),
                     open: walk.openLines,
                     actions: StationLineActions(
-                        onDepart: walk.journey.prepare, onLeave: leave, onOpenPage: router.openLine
+                        onDepart: walk.journey.prepare, onLeave: walk.leaving(orOpen: router.open(stop:)),
+                        onOpenPage: router.openLine
                     )
                 )
             }
@@ -161,14 +162,6 @@ extension StationOverview {
 
     func showExplore() {
         section = Segment.explore.id
-    }
-
-    func leave(by departure: StationDeparture) async -> Bool {
-        if await walk.leave(by: departure) {
-            return true
-        }
-        router.open(stop: departure.stop)
-        return false
     }
 }
 
