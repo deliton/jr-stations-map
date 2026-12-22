@@ -126,7 +126,7 @@ struct MapHomeView: View {
 
     @ViewBuilder private var callout: some View {
         if let place = places.selected, let tip = places.calloutTip {
-            MapPlaceCallout(place: place, tip: tip, onOpen: openPlace)
+            MapCalloutLayer(place: place, tip: tip, onOpen: openPlace)
         }
     }
 

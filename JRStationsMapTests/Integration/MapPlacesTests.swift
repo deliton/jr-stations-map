@@ -187,10 +187,11 @@ struct MapPlacesTests {
         window.isHidden = true
     }
 
-    @Test func pinAndCalloutButtonsPassThePlace() {
+    @Test func pinAndCalloutButtonsPassThePlace() throws {
+        let spot = try #require(CalloutSpot(tip: CGPoint(x: 180, y: 300), in: CGSize(width: 360, height: 500)))
         var opened: [String] = []
         MapPlaceButton(place: MapPlaceSample.toji, isSelected: true) { opened.append($0) }.select()
-        MapPlaceCallout(place: MapPlaceSample.tower, tip: .zero) { opened.append($0) }.open()
+        MapPlaceCallout(place: MapPlaceSample.tower, spot: spot) { opened.append($0) }.open()
         #expect(opened == [Self.toji, Self.tower])
     }
 }
