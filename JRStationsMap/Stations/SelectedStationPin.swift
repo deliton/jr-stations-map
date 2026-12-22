@@ -20,6 +20,10 @@ struct SelectedStation: Equatable {
         )
     }
 
+    var isShinkansenStop: Bool {
+        lines.contains(where: \.isShinkansen)
+    }
+
     func hub(at stationID: String) -> SelectedStation? {
         id == stationID ? self : nil
     }
@@ -51,6 +55,7 @@ struct StationHub: View {
                 .frame(width: Self.pointer.width, height: Self.pointer.height)
                 .offset(y: -Self.pointer.height / 2)
             InterchangeHub(lines: station.lines)
+                .shinkansenStop(station.isShinkansenStop, radius: Size.hub / 2)
                 .offset(y: -Self.lift)
             StationHubLabel(name: station.name)
                 .offset(y: Self.labelTop + StationHubLabel.height / 2)

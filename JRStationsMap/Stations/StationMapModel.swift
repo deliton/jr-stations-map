@@ -124,8 +124,31 @@ final class StationMapModel {
         return stations.filter { kept.contains($0.id) || Self.isClear($0, of: added, at: shownScale) } + added
     }
 
-    static func isClear(_ station: StationRecord, of others: [StationRecord], at scale: Double) -> Bool {
-        others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= StationDensity.spacing }
+    func marks(
+        keeping kept: Set<String>, selected: SelectedStation?, places: [MapPlaceRecord] = [], user: Coordinate? = nil
+    ) -> MapMarks {
+        let shown = pins(keeping: kept)
+        return MapMarks(
+            stations: shown, selected: selected, tagged: tagged(shown, selectedID: selected?.id), dot: weight.dot,
+            places: places, user: user
+        )
+    }
+
+    private func tagged(_ pins: [StationRecord], selectedID: String?) -> Set<String> {
+        let stops = pins.filter(\.isShinkansenStop)
+        let chosen = stops.filter { $0.id == selectedID }
+        let others = stops.filter { station in
+            station.tagClearance * shownScale >= StationDensity.tagSpacing
+                && Self.isClear(station, of: chosen, at: shownScale, by: StationDensity.tagSpacing)
+        }
+        return Set((chosen + others).map(\.id))
+    }
+
+    static func isClear(
+        _ station: StationRecord, of others: [StationRecord], at scale: Double,
+        by spacing: Double = StationDensity.spacing
+    ) -> Bool {
+        others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= spacing }
     }
 
     func links(keeping kept: Set<String>) -> [StationRecord] {

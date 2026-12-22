@@ -8,6 +8,7 @@ struct MapHomeView: View {
     let open: (Route) -> Void
     @State private var picker: MapSelectionModel
     @State private var locator: MapLocator
+    @State private var motion: ShinkansenMotion
     @State private var showsStations: Bool
     @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -22,6 +23,7 @@ struct MapHomeView: View {
         self.open = open
         _picker = State(initialValue: picker)
         _locator = State(initialValue: MapLocator())
+        _motion = State(initialValue: ShinkansenMotion())
         _showsStations = State(initialValue: true)
     }
 
@@ -68,7 +70,11 @@ struct MapHomeView: View {
     }
 
     func arrange(_ proxy: MapProxy) {
-        places.arrange(around: stationPoints, hub: hub, project: Self.projection(proxy))
+        places.arrange(
+            around: stationPoints, hub: hub,
+            tags: showsStations ? map.marks(keeping: keptIDs, selected: picker.marked).tags : [],
+            project: Self.projection(proxy)
+        )
     }
 
     func target(at tap: CGPoint, project: MapPlacesModel.Projection) -> MapTapTarget? {
@@ -159,6 +165,7 @@ struct MapHomeView: View {
                 Task { await loadPlaces(in: region) }
             },
             onMove: { places.follow(project) },
+            motion: motion,
             proxy: proxy
         )
     }

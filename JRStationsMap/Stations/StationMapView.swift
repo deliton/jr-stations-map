@@ -13,19 +13,21 @@ struct StationMapView: View {
     let onTap: (CGPoint) -> Void
     let onSettle: (MKCoordinateRegion) -> Void
     let onMove: () -> Void
+    let motion: ShinkansenMotion
     var proxy: MapProxy?
 
     var body: some View {
+        let marks = currentMarks
         Map(position: $locator.position) {
             RailLines(lines: model.lines, weight: model.weight)
             places
             if showsStations {
                 PlatformLinks(stations: model.links(keeping: keptIDs), weight: model.weight)
-                ForEach(model.pins(keeping: keptIDs)) { station in
+                ForEach(marks.stations) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(
-                            station: station, hub: selected?.hub(at: station.id), dot: model.weight.dot,
-                            onSelect: onSelect
+                            station: station, hub: selected?.hub(at: station.id), dot: marks.dot,
+                            isTagged: marks.tagged.contains(station.id), onSelect: onSelect
                         )
                     }
                     .annotationTitles(selected?.id == station.id ? .hidden : .automatic)
@@ -37,10 +39,12 @@ struct StationMapView: View {
         .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region, scale: scale)
+            motion.show(model.lines, detail: LineDetail.fitting(context.region), in: frame(context.camera))
             onSettle(context.region)
         }
         .onMapCameraChange(frequency: .continuous) { context in
             model.follow(context.region, scale: scale)
+            motion.follow(model.lines, in: frame(context.camera))
             onMove()
         }
         .onGeometryChange(for: CGSize.self) {
@@ -48,7 +52,24 @@ struct StationMapView: View {
         } action: {
             model.size = $0
         }
+        .onChange(of: marks.covers, initial: true) { motion.cover(marks.covers) }
+        .overlay { ShinkansenMotionLayer(motion: motion).ignoresSafeArea() }
         .overlay(alignment: .top) { statusLabel }
+    }
+
+    private var currentMarks: MapMarks {
+        guard showsStations else {
+            return MapMarks(stations: [], selected: nil, tagged: [], dot: model.weight.dot, places: places.places)
+        }
+        return model.marks(
+            keeping: keptIDs, selected: selected, places: places.places,
+            user: fix.flatMap { $0.isExact ? $0.coordinate : nil }
+        )
+    }
+
+    private func frame(_ camera: MapCamera) -> MapFrame? {
+        guard let proxy, camera.pitch < 1 else { return nil }
+        return MapFrame(around: motion.middle) { proxy.convert($0, from: .global).map { Coordinate($0) } }
     }
 
     private var statusLabel: some View {
@@ -101,15 +122,20 @@ struct StationMapMarker: View {
     let station: StationRecord
     let hub: SelectedStation?
     var dot = Size.stationDot
+    var isTagged = false
     let onSelect: (String) -> Void
 
     var body: some View {
-        StationPin(hub: hub) { StationDot(color: station.pinColor, diameter: dot) }
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(station.title)
-            .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
-            .accessibilityAction(.default, select)
-            .accessibilityIdentifier("map.station.\(station.id)")
+        StationPin(hub: hub) {
+            StationDot(color: station.pinColor, diameter: dot)
+                .shinkansenStop(isTagged, radius: dot / 2)
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(station.title)
+        .accessibilityValue(station.isShinkansenStop ? Text("新幹線停車駅") : Text(verbatim: ""))
+        .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
+        .accessibilityAction(.default, select)
+        .accessibilityIdentifier("map.station.\(station.id)")
     }
 
     func select() {

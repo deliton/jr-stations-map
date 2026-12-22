@@ -23,25 +23,23 @@ struct RailLine: Identifiable, Hashable {
 
 struct LineBadge: View {
     let line: RailLine
-    @Environment(\.colorScheme) private var colorScheme
     @Environment(\.locale) private var locale
 
     var body: some View {
-        Text(line.name.resolved(for: locale))
-            .jrTextStyle(.label)
-            .foregroundStyle(Color(.onColored))
-            .padding(.vertical, Space.pt5)
-            .padding(.horizontal, Space.pt10)
-            .background(line.color, in: shape)
-            .overlay {
-                if line.isShinkansen && colorScheme == .dark {
-                    shape.strokeBorder(Color(.chromeBorder), lineWidth: 1)
-                }
-            }
+        if line.isShinkansen {
+            ShinkansenBadge(name: name)
+        } else {
+            Text(name)
+                .jrTextStyle(.label)
+                .foregroundStyle(Color(.onColored))
+                .padding(.vertical, Space.pt5)
+                .padding(.horizontal, Space.pt10)
+                .background(line.color, in: RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous))
+        }
     }
 
-    private var shape: RoundedRectangle {
-        RoundedRectangle(cornerRadius: Radius.pt8, style: .continuous)
+    private var name: String {
+        line.name.resolved(for: locale)
     }
 }
 

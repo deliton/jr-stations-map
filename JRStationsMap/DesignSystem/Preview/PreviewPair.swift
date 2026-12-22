@@ -33,5 +33,6 @@ struct PreviewPair<Content: View>: View {
             }
         }
         .frame(width: width)
+        .environment(\.holdsMotion, true)
     }
 }

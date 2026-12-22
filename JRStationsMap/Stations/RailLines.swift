@@ -6,10 +6,7 @@ struct RailLines: MapContent {
     let weight: LineWeight
 
     var body: some MapContent {
-        ForEach(lines.filter { $0.kind == .shinkansen }) { path in
-            MapPolyline(coordinates: path.coordinates)
-                .stroke(path.color, style: LineWeight.expressStroke)
-        }
+        ShinkansenGlow(lines: express, weight: weight)
         if weight.hasCasing {
             ForEach(local) { path in
                 MapPolyline(coordinates: path.coordinates)
@@ -17,21 +14,52 @@ struct RailLines: MapContent {
             }
         }
         ForEach(local) { path in
-            if path.shades.isEmpty {
-                MapPolyline(coordinates: path.coordinates)
-                    .stroke(path.color, style: weight.stroke)
-            } else {
-                MapPolyline(coordinates: path.coordinates)
-                    .stroke(
-                        LinearGradient(stops: path.shades, startPoint: .leading, endPoint: .trailing),
-                        style: weight.stroke
-                    )
-            }
+            ShadedLine(path: path, stroke: weight.stroke)
+        }
+        ForEach(express) { path in
+            MapPolyline(coordinates: path.coordinates)
+                .stroke(Color(.lineCasing), style: weight.expressCasing)
+        }
+        ForEach(express) { path in
+            ShadedLine(path: path, stroke: weight.expressStroke)
         }
     }
 
     private var local: [LinePath] {
         lines.filter { $0.kind == .conventional }
+    }
+
+    private var express: [LinePath] {
+        lines.filter { $0.kind == .shinkansen }
+    }
+}
+
+struct ShadedLine: MapContent {
+    let path: LinePath
+    let stroke: StrokeStyle
+
+    var body: some MapContent {
+        if path.shades.isEmpty {
+            MapPolyline(coordinates: path.coordinates)
+                .stroke(path.color, style: stroke)
+        } else {
+            MapPolyline(coordinates: path.coordinates)
+                .stroke(LinearGradient(stops: path.shades, startPoint: .leading, endPoint: .trailing), style: stroke)
+        }
+    }
+}
+
+struct ShinkansenGlow: MapContent {
+    let lines: [LinePath]
+    let weight: LineWeight
+
+    var body: some MapContent {
+        ForEach(ShinkansenLook.glow, id: \.width) { glow in
+            ForEach(lines) { path in
+                MapPolyline(coordinates: path.coordinates)
+                    .stroke(Color(.shinkansenGlow).opacity(glow.opacity), style: weight.expressGlow(glow))
+            }
+        }
     }
 }
 

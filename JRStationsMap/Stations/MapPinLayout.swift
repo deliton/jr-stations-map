@@ -9,6 +9,7 @@ struct MapPinLayout {
 
     let stations: [CGPoint]
     var hub: CGPoint?
+    var tags: [CGRect] = []
 
     static func box(at tip: CGPoint) -> CGRect {
         CGRect(
@@ -42,7 +43,7 @@ struct MapPinLayout {
     }
 
     func fitting(_ places: [MapPlaceRecord], project: (Coordinate) -> CGPoint?) -> [MapPlaceRecord] {
-        var taken = stations.flatMap(Self.taken(by:)) + (hub.map(Self.taken(byHub:)) ?? [])
+        var taken = stations.flatMap(Self.taken(by:)) + (hub.map(Self.taken(byHub:)) ?? []) + tags
         var chosen: [MapPlaceRecord] = []
         for place in places where chosen.count < Self.limit {
             guard let tip = project(place.coordinate) else { continue }

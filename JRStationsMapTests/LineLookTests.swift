@@ -79,13 +79,14 @@ struct LineLookTests {
         #expect(LineWave.fitting(.overview) == nil)
     }
 
-    @Test func onlyConventionalLinesAreShadedAndOnlyUpClose() throws {
+    @Test func everyLineIsShadedAndOnlyUpClose() throws {
         let database = try StationDatabase.bundled()
         let japan = StationArea(region: StationDatabaseTests.japan)
         for detail in [LineDetail.near, .close] {
             let paths = try database.linePaths(detail, in: japan)
             #expect(paths.contains { $0.kind == .shinkansen })
-            #expect(paths.allSatisfy { ($0.kind == .shinkansen) == $0.shades.isEmpty })
+            #expect(paths.allSatisfy { !$0.shades.isEmpty })
+            #expect(paths.allSatisfy { ($0.color == ShinkansenSilver.color) == ($0.kind == .shinkansen) })
         }
         #expect(try database.linePaths(.overview, in: japan).allSatisfy(\.shades.isEmpty))
     }

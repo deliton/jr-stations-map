@@ -48,6 +48,13 @@ struct MapPinLayoutTests {
         #expect(chosen.count == (fits ? 1 : 0))
     }
 
+    @Test func aPinStaysClearOfAShinkansenTag() {
+        let tag = CGRect(x: 110, y: 60, width: 76, height: 26)
+        let layout = MapPinLayout(stations: [], tags: [tag])
+        let places = [Self.record("under", across: 100), Self.record("away", across: 60)]
+        #expect(layout.fitting(places, project: Self.flat).map(\.id) == ["away"])
+    }
+
     @Test func theFirstPlaceKeepsTheSpotAndCrowdedOnesWait() {
         let places = [
             Self.record("first", across: 100),
