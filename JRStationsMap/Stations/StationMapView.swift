@@ -109,11 +109,11 @@ struct StationMapMarker: View {
         StationPin(hub: hub, labelIsAbove: labelIsAbove) {
             StationDot(color: station.pinColor, diameter: dot)
         }
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(station.title)
-            .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
-            .accessibilityAction(.default, select)
-            .accessibilityIdentifier("map.station.\(station.id)")
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(station.title)
+        .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)
+        .accessibilityAction(.default, select)
+        .accessibilityIdentifier("map.station.\(station.id)")
     }
 
     func select() {
