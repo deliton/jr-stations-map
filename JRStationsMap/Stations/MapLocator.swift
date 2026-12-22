@@ -15,7 +15,6 @@ final class MapLocator {
     var position: MapCameraPosition
     var notice: LocationNotice?
     private(set) var nearest: NearestStationLabel?
-    private var isMovedByHand = false
     private var openedID: String?
     private var isOpening = true
     private var isWaiting = false
@@ -23,14 +22,6 @@ final class MapLocator {
 
     init() {
         position = .region(StationMapDefaults.start)
-    }
-
-    var isMovedByUser: Bool {
-        isMovedByHand || position.positionedByUser
-    }
-
-    func moveByHand() {
-        isMovedByHand = true
     }
 
     func update(_ fix: UserFix?, store: (any StationStore)?, picker: MapSelectionModel) async {
@@ -82,26 +73,21 @@ final class MapLocator {
         }
         let region = MapFraming.region(
             around: fix.coordinate, showing: station.station.coordinate, accuracy: fix.accuracyMeters)
-        withAnimation(glide) { aim(at: region) }
+        withAnimation(glide) { position = .region(region) }
         await picker.arrive(at: station.id)
     }
 
     private func open(on station: NearbyStation?, fix: UserFix, picker: MapSelectionModel) async {
-        guard !isMovedByUser, !picker.isPinned else {
+        guard !position.positionedByUser, !picker.isPinned else {
             isOpening = false
             return
         }
         isOpening = !fix.isExact
         guard let station, station.id != openedID else { return }
         openedID = station.id
-        aim(
-            at: MapFraming.region(
+        position = .region(
+            MapFraming.region(
                 around: station.station.coordinate, showing: fix.coordinate, accuracy: fix.accuracyMeters))
         await picker.arrive(at: station.id)
-    }
-
-    private func aim(at region: MKCoordinateRegion) {
-        isMovedByHand = false
-        position = .region(region)
     }
 }
