@@ -90,7 +90,7 @@ struct MapHomeView: View {
     }
 
     private var shownStations: [StationRecord] {
-        showsStations ? map.stations : []
+        showsStations ? map.pins(keeping: keptIDs) : []
     }
 
     private var stationPoints: [Coordinate] {
@@ -118,6 +118,10 @@ struct MapHomeView: View {
         }
     }
 
+    private var keptIDs: Set<String> {
+        Set([picker.selectedID, picker.selection?.detail.id].compactMap(\.self))
+    }
+
     private var controls: some View {
         MapControls(
             showsStations: $showsStations, places: places, town: picker.selection?.fact?.town,
@@ -143,6 +147,7 @@ struct MapHomeView: View {
             locator: locator,
             fix: location?.fix,
             selected: picker.marked,
+            keptIDs: keptIDs,
             showsStations: showsStations,
             places: MapPlacePins(places: places.pins, selectedID: places.selected?.id) { id in
                 picker.togglePlace(id, project: project)
@@ -153,7 +158,8 @@ struct MapHomeView: View {
                 picker.settle(Coordinate(region.center))
                 Task { await showPlaces(in: region, project: project) }
             },
-            onMove: { places.follow(project) }
+            onMove: { places.follow(project) },
+            proxy: proxy
         )
     }
 

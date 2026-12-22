@@ -2,19 +2,20 @@ import MapKit
 import SwiftUI
 
 struct StationMapView: View {
-    static let marker = RailLine(name: LocalizedText(japanese: "JR", english: "JR"), color: Color(.lineKyoto))
     static let stroke = StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
     @Bindable var locator: MapLocator
     let fix: UserFix?
     let selected: SelectedStation?
+    var keptIDs: Set<String> = []
     let showsStations: Bool
     let places: MapPlacePins
     let onSelect: (String) -> Void
     let onTap: (CGPoint) -> Void
     let onSettle: (MKCoordinateRegion) -> Void
     let onMove: () -> Void
+    var proxy: MapProxy?
 
     var body: some View {
         Map(position: $locator.position) {
@@ -24,7 +25,7 @@ struct StationMapView: View {
             }
             places
             if showsStations {
-                ForEach(model.stations) { station in
+                ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(station: station, hub: selected?.hub(at: station.id), onSelect: onSelect)
                     }
@@ -35,10 +36,18 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
-            model.show(context.region)
+            model.show(context.region, scale: scale)
             onSettle(context.region)
         }
-        .onMapCameraChange(frequency: .continuous) { _ in onMove() }
+        .onMapCameraChange(frequency: .continuous) { context in
+            model.thin(context.region, scale: scale)
+            onMove()
+        }
+        .onGeometryChange(for: CGSize.self) {
+            $0.size
+        } action: {
+            model.size = $0
+        }
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
                 .jrTextStyle(.status)
@@ -49,6 +58,18 @@ struct StationMapView: View {
                 .padding(.top, Space.pt8)
                 .accessibilityIdentifier("map.status")
         }
+    }
+
+    private var scale: Double? {
+        guard let proxy else { return nil }
+        let middle = CGPoint(x: model.size.width / 2, y: model.size.height / 2)
+        let side = CGPoint(x: middle.x + StationMapDefaults.ruler, y: middle.y)
+        guard let start = proxy.convert(middle, from: .local), let end = proxy.convert(side, from: .local) else {
+            return nil
+        }
+        return StationDensity.scale(
+            from: Coordinate(start), to: Coordinate(end), apart: StationMapDefaults.ruler
+        )
     }
 }
 
@@ -80,7 +101,7 @@ struct StationMapMarker: View {
     let onSelect: (String) -> Void
 
     var body: some View {
-        StationPin(hub: hub) { StationDot(line: StationMapView.marker) }
+        StationPin(hub: hub) { StationDot(color: station.pinColor) }
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(station.title)
             .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)

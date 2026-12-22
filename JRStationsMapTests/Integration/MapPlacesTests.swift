@@ -29,8 +29,7 @@ struct MapPlacesTests {
     }
 
     static func stations(in area: StationArea) throws -> [Coordinate] {
-        try StationDatabase.bundled().stations(in: area, limit: StationMapDefaults.limit).stations
-            .map { Coordinate($0.coordinate) }
+        try StationDatabase.bundled().stations().map(\.place).filter(area.contains)
     }
 
     static func shown(_ area: StationArea) async throws -> MapPlacesModel {
@@ -159,7 +158,7 @@ struct MapPlacesTests {
     }
 
     @Test(arguments: [
-        (MapStatus.empty, true), (.stations(3), true), (.tooMany(301), false), (.missing, false),
+        (MapStatus.empty, true), (.stations(3), true), (.part(9, total: 300), true), (.part(9, total: 301), false), (.missing, false),
         (.loading, false), (.unreadable, false),
     ])
     func placesShowAtTheSameZoomAsStations(status: MapStatus, shows: Bool) {

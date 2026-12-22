@@ -1,12 +1,14 @@
 import SwiftUI
 
 struct StationDot: View {
-    let line: RailLine
+    nonisolated static let interchange = Color(.inkSurface)
+
+    let color: Color
 
     var body: some View {
         Circle()
             .fill(Color(.onColored))
-            .overlay(Circle().strokeBorder(line.color, lineWidth: 4))
+            .overlay(Circle().strokeBorder(color, lineWidth: 4))
             .frame(width: Size.stationDot, height: Size.stationDot)
             .accessibilityHidden(true)
     }
@@ -19,7 +21,7 @@ struct StationDotLabel: View {
 
     var body: some View {
         HStack(spacing: Space.pt8) {
-            StationDot(line: line)
+            StationDot(color: line.color)
             Text(name.resolved(for: locale))
                 .jrTextStyle(.smallLabel)
                 .foregroundStyle(Color(.mapLabel))
@@ -100,9 +102,10 @@ struct StationHubLabel: View {
         HStack(spacing: Space.pt28) {
             StationDotLabel(line: .kyoto, name: LocalizedText(japanese: "東福寺", english: "Tōfukuji"))
             HStack(spacing: Space.pt10) {
-                StationDot(line: .biwako)
-                StationDot(line: .sagano)
-                StationDot(line: .nara)
+                StationDot(color: RailLine.biwako.color)
+                StationDot(color: RailLine.sagano.color)
+                StationDot(color: RailLine.nara.color)
+                StationDot(color: StationDot.interchange)
             }
         }
     }
