@@ -179,7 +179,7 @@ struct ShinkansenViewTests {
         let strand = try #require(view.strands.first)
         #expect(Self.moving(strand.wind + strand.light) == 0)
         #expect(strand.wind.allSatisfy { !$0.isHidden })
-        #expect(strand.light.allSatisfy(\.isHidden))
+        #expect(strand.light.allSatisfy { $0.isHidden })
         window.isHidden = true
     }
 
@@ -189,7 +189,7 @@ struct ShinkansenViewTests {
         window.addSubview(view)
         view.show(Self.canvas([Self.route], isClose: false))
         let strand = try #require(view.strands.first)
-        #expect(strand.wind.allSatisfy(\.isHidden))
+        #expect(strand.wind.allSatisfy { $0.isHidden })
         #expect(Self.moving(strand.light) == 4)
         window.isHidden = true
     }

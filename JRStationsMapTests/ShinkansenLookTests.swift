@@ -48,6 +48,7 @@ struct ShinkansenLookTests {
         }
     }
 
+    @MainActor
     @Test func theAnimationsLoopUntilTheyAreRemoved() {
         let run = ShinkansenRun(beam: ShinkansenLook.beams[0], distance: 400).animation(from: 5)
         #expect(run.repeatCount == .infinity)

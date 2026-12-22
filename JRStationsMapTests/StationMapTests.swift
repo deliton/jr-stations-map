@@ -72,7 +72,7 @@ struct StationMapTests {
             let tagged = marks.stations.filter { marks.tagged.contains($0.id) }
             let scale = StationDensity.scale(of: region, width: StationMapDefaults.size.width)
             #expect(tagged.contains { $0.id == kyoto.id })
-            #expect(tagged.allSatisfy(\.isShinkansenStop))
+            #expect(tagged.allSatisfy { $0.isShinkansenStop })
             #expect(tagged.count == marks.tags.count)
             for station in tagged {
                 let others = tagged.filter { $0.id != station.id }
