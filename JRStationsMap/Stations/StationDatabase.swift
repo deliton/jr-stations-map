@@ -11,6 +11,8 @@ struct StationRecord: Identifiable {
     var lineCount = 0
     var link: [CLLocationCoordinate2D] = []
     var clearance = Double.infinity
+    var isShinkansenStop = false
+    var tagClearance = 0.0
 
     var coordinate: CLLocationCoordinate2D {
         CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
@@ -21,7 +23,8 @@ struct StationRecord: Identifiable {
     }
 
     var pinColor: Color {
-        lineCount > 1 ? StationDot.interchange : LineColor.color(lineColors.first)
+        guard lineCount <= 1 else { return StationDot.interchange }
+        return isShinkansenStop ? Color(.shinkansenBeam) : LineColor.color(lineColors.first)
     }
 }
 
@@ -102,7 +105,8 @@ final class StationDatabase {
             WITH served AS (
                 SELECT line_station.station_id AS station,
                 MAX(COUNT(DISTINCT line.name_ja), COUNT(DISTINCT line.color)) AS lines,
-                GROUP_CONCAT(DISTINCT line.color) AS colors
+                GROUP_CONCAT(DISTINCT line.color) AS colors,
+                MAX(line.kind = 'shinkansen') AS express
                 FROM line_station JOIN line ON line.id = line_station.line_id
                 WHERE line_station.covered_by IS NULL OR line_station.covered_by = line_station.line_id
                 GROUP BY line_station.station_id
@@ -110,7 +114,7 @@ final class StationDatabase {
                 SELECT station_id AS station, COUNT(*) AS others FROM station_other_line GROUP BY station_id
             )
             SELECT id, \(language.title), IFNULL(pin.lat, station.lat), IFNULL(pin.lon, station.lon),
-            served.colors, IFNULL(served.lines, 0), pin.link
+            served.colors, IFNULL(served.lines, 0), pin.link, IFNULL(served.express, 0)
             FROM station LEFT JOIN served ON served.station = id LEFT JOIN shared ON shared.station = id
             LEFT JOIN station_pin pin ON pin.station_id = id
             WHERE status = 'open' AND parent_id IS NULL
@@ -121,13 +125,23 @@ final class StationDatabase {
                 id: row.text(0), title: row.text(1), latitude: row.real(2), longitude: row.real(3),
                 lineColors: row.text(4).split(separator: ",").map(String.init).sorted(),
                 lineCount: row.integer(5),
-                link: EncodedPolyline.decode(row.text(6))
+                link: EncodedPolyline.decode(row.text(6)),
+                isShinkansenStop: row.integer(7) == 1
             )
         }
+        return Self.spread(ranked)
+    }
+
+    private static func spread(_ ranked: [StationRecord]) -> [StationRecord] {
         let clearances = StationDensity.clearances(ranked.map(\.place))
+        let stops = ranked.filter(\.isShinkansenStop)
+        let tags = Dictionary(
+            zip(stops.map(\.id), StationDensity.clearances(stops.map(\.place)))
+        ) { first, _ in first }
         return zip(ranked, clearances).map { station, clearance in
             var placed = station
             placed.clearance = clearance
+            placed.tagClearance = tags[station.id] ?? 0
             return placed
         }
     }
@@ -152,14 +166,15 @@ final class StationDatabase {
         let hex = row.optionalText(2)
         let track = EncodedPolyline.decode(row.text(3))
         let kind = LineKind(data: row.text(5))
+        let tint = LineColor.tint(hex)
         return LinePath(
             id: id,
             lineID: row.text(1),
-            color: LineColor.color(hex),
+            color: kind == .shinkansen ? ShinkansenSilver.color : LineColor.color(hex),
             coordinates: track,
             lanes: LaneMark.parse(row.optionalText(4)),
             kind: kind,
-            shades: kind == .shinkansen ? [] : wave?.stops(along: track, tint: LineColor.tint(hex)) ?? []
+            shades: wave?.stops(along: track, tone: kind == .shinkansen ? ShinkansenSilver.shade : tint.color) ?? []
         )
     }
 }

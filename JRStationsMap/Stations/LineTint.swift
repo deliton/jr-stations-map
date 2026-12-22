@@ -93,6 +93,10 @@ struct LineWave {
     }
 
     func stops(along track: [CLLocationCoordinate2D], tint: LineTint) -> [Gradient.Stop] {
+        stops(along: track, tone: tint.color)
+    }
+
+    func stops(along track: [CLLocationCoordinate2D], tone: (Double) -> Color) -> [Gradient.Stop] {
         guard track.count > 1 else { return [] }
         let points = track.map(Self.kilometers)
         let along = LaneSpread.distances(points)
@@ -102,7 +106,7 @@ struct LineWave {
         let cuts = stride(from: 0, through: count, by: 1).map { $0 / count * total }
         let places = LaneSpread.blend(cuts, along: along) { points[$0] + (points[$0 + 1] - points[$0]) * $1 }
         return zip(cuts, places).map { cut, place in
-            Gradient.Stop(color: tint.color(share(at: place)), location: cut / total)
+            Gradient.Stop(color: tone(share(at: place)), location: cut / total)
         }
     }
 }

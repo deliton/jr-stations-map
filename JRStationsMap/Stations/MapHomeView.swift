@@ -8,6 +8,7 @@ struct MapHomeView: View {
     let open: (Route) -> Void
     @State private var picker: MapSelectionModel
     @State private var locator: MapLocator
+    @State private var motion: ShinkansenMotion
     @State private var showsStations: Bool
     @State private var camera: SettledCamera?
     @State private var size = CGSize.zero
@@ -24,6 +25,7 @@ struct MapHomeView: View {
         self.open = open
         _picker = State(initialValue: picker)
         _locator = State(initialValue: MapLocator())
+        _motion = State(initialValue: ShinkansenMotion())
         _showsStations = State(initialValue: true)
     }
 
@@ -85,8 +87,10 @@ struct MapHomeView: View {
 
     func arrange() {
         guard let camera, let flat = FlatMap(camera, size: size) else { return }
+        let marks = map.marks(keeping: keptIDs, selected: picker.marked)
         places.arrange(
-            around: stationPoints, hub: hub, labelIsAbove: map.crowdsLabel(of: picker.marked, keeping: keptIDs),
+            around: stationPoints, hub: hub, labelIsAbove: marks.labelIsAbove,
+            space: showsStations ? marks.hubSpace : HubSpace(),
             project: flat.place
         )
     }
@@ -157,6 +161,7 @@ struct MapHomeView: View {
                 Task { await loadPlaces(in: settled.region) }
             },
             onMove: { places.follow(project) },
+            motion: motion,
             proxy: proxy
         )
     }
