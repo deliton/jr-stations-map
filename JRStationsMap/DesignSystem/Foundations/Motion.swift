@@ -33,14 +33,14 @@ struct Looping: ViewModifier {
     func body(content: Content) -> some View {
         content
             .environment(\.loopProgress, isAnimated && !reduceMotion ? progress : nil)
+            .animation(animation.repeatForever(autoreverses: false), value: progress)
+            .geometryGroup()
             .onAppear(perform: start)
     }
 
     private func start() {
         guard isAnimated, !reduceMotion else { return }
-        withAnimation(animation.repeatForever(autoreverses: false)) {
-            progress = 1
-        }
+        progress = 1
     }
 }
 
