@@ -54,8 +54,10 @@ struct StationWarmUpTests {
 
     @Test func theStationPageIsLaidOutOffScreen() async throws {
         let sample = try #require(await StationWarmUp.sample(from: try StationLibrary.bundled()))
-        let view = try #require(StationWarmUp.layOut(sample))
-        let photos = try #require(Self.pages(in: view).first)
+        let window = try #require(StationWarmUp.layOut(sample))
+        #expect(window.isHidden)
+        #expect(!window.isKeyWindow)
+        let photos = try #require(Self.pages(in: window).first)
         #expect(photos.frame.width == StationWarmUp.page.width)
     }
 }

@@ -38,19 +38,21 @@ enum StationWarmUp {
 
     @MainActor
     @discardableResult
-    static func layOut(_ content: StationContent, locale: Locale = AppLanguage.locale()) -> UIView? {
+    static func layOut(_ content: StationContent, locale: Locale = AppLanguage.locale()) -> UIWindow? {
         let scene = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first
         guard let scene else { return nil }
         let window = UIWindow(windowScene: scene)
         window.frame = page
-        let host = UIHostingController(
+        window.windowLevel = UIWindow.Level(rawValue: UIWindow.Level.normal.rawValue - 1)
+        window.accessibilityElementsHidden = true
+        window.rootViewController = UIHostingController(
             rootView: StationOverview(content: content)
                 .environment(Router())
                 .environment(\.locale, locale)
         )
-        window.rootViewController = host
-        host.view.frame = page
-        host.view.layoutIfNeeded()
-        return host.view
+        window.isHidden = false
+        window.layoutIfNeeded()
+        window.isHidden = true
+        return window
     }
 }
