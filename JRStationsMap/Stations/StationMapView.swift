@@ -110,6 +110,7 @@ struct StationMapMarker: View {
         StationPin(hub: hub, labelIsAbove: labelIsAbove) {
             StationDot(color: station.pinColor, diameter: dot)
         }
+        .onTapGesture(perform: select)
         .accessibilityElement(children: .ignore)
         .contentShape(.accessibility, Rectangle())
         .accessibilityLabel(station.title)

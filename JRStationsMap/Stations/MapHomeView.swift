@@ -74,7 +74,10 @@ struct MapHomeView: View {
     }
 
     func arrange(_ proxy: MapProxy) {
-        places.arrange(around: stationPoints, hub: hub, project: Self.projection(proxy))
+        places.arrange(
+            around: stationPoints, hub: hub, labelIsAbove: map.crowdsLabel(of: picker.marked, keeping: keptIDs),
+            project: Self.projection(proxy)
+        )
     }
 
     func target(at tap: CGPoint, project: MapPlacesModel.Projection) -> MapTapTarget? {
