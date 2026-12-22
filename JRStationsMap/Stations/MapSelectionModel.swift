@@ -12,6 +12,7 @@ final class MapSelectionModel {
     private var store: (any StationStore)?
     private(set) var selection: MapSelection?
     private(set) var pinnedID: String?
+    private var arrivedID: String?
     private var loads = 0
     var showsArea = false
 
@@ -32,8 +33,8 @@ final class MapSelectionModel {
         Task { await pick(id) }
     }
 
-    func settle(_ center: Coordinate) {
-        Task { await follow(center) }
+    func settle(_ center: Coordinate, movedByUser: Bool) {
+        Task { await follow(center, movedByUser: movedByUser) }
     }
 
     func toggleArea() {
@@ -53,12 +54,25 @@ final class MapSelectionModel {
         await load(id)
     }
 
-    func follow(_ center: Coordinate) async {
-        guard !isPinned, let store else { return }
-        guard let nearest = try? await store.nearestStations(to: center, limit: 1).first, !isPinned else { return }
+    func arrive(at id: String) async {
+        pinnedID = nil
+        arrivedID = id
+        await load(id)
+    }
+
+    func follow(_ center: Coordinate, movedByUser: Bool = true) async {
+        if movedByUser {
+            arrivedID = nil
+        }
+        guard isFree, let store else { return }
+        guard let nearest = try? await store.nearestStations(to: center, limit: 1).first, isFree else { return }
         if nearest.id != selection?.detail.id {
             await load(nearest.id)
         }
+    }
+
+    private var isFree: Bool {
+        !isPinned && arrivedID == nil
     }
 
     func release() {
