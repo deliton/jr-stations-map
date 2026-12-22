@@ -62,8 +62,8 @@ final class SheetPullUITests: XCTestCase {
 
         let start = app.maps.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.2, dy: 0.35))
         start.press(
-            forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 100, dy: 0)), withVelocity: .default,
-            thenHoldForDuration: 0.3
+            forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 80, dy: 0)), withVelocity: .slow,
+            thenHoldForDuration: 1
         )
         pause(3)
         XCTAssertGreaterThan(kyoto.frame.midX - map.midX, 40, "the drag did not move the map")

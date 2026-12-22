@@ -40,7 +40,7 @@ final class MapDensityUITests: XCTestCase {
         let start = app.buttons[identifier].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
         start.press(
             forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 60, dy: 0)), withVelocity: .slow,
-            thenHoldForDuration: 0.3
+            thenHoldForDuration: 1
         )
         XCTAssertEqual(app.buttons[identifier].frame.midX - before.midX, 60, accuracy: 25)
     }
