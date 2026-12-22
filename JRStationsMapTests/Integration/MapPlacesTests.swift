@@ -145,6 +145,30 @@ struct MapPlacesTests {
         #expect(picker.showsArea)
     }
 
+    @Test func aTapOnTheMapChoosesTheStationOrThePlaceUnderIt() async throws {
+        let picker = MapSelectionModel(store: try StationLibrary.bundled())
+        let map = StationMapModel.bundled()
+        map.show(StationMapDefaults.start)
+        let project = Self.projection(Self.wide)
+        await picker.places.show(Self.wide, around: try Self.stations(in: Self.wide), project: project)
+        let home = MapHomeView(map: map, store: nil, picker: picker) { _ in }
+        let pin = try #require(picker.places.pins.first)
+        let tip = try #require(project(pin.coordinate))
+        let onPin = home.target(at: CGPoint(x: tip.x, y: tip.y - 23), project: project)
+        #expect(onPin == .place(pin.id))
+        home.choose(onPin, project: project)
+        #expect(picker.places.selected == pin)
+        home.choose(nil, project: project)
+        #expect(picker.places.selected == pin)
+        let kyoto = try #require(map.stations.first { $0.id == "Q801046" })
+        let dot = try #require(project(Coordinate(kyoto.coordinate)))
+        let onStation = home.target(at: dot, project: project)
+        #expect(onStation == .station("Q801046"))
+        home.choose(onStation, project: project)
+        #expect(picker.places.selected == nil)
+        #expect(home.target(at: CGPoint(x: -100, y: -100), project: project) == nil)
+    }
+
     @Test func withoutAnAreaOrDataThereAreNoPins() async throws {
         let model = try await Self.shown(Self.close)
         await model.show(nil, around: [], project: Self.projection(Self.close))

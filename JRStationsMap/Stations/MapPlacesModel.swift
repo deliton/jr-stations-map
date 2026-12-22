@@ -6,7 +6,7 @@ import Observation
 final class MapPlacesModel {
     typealias Projection = (Coordinate) -> CGPoint?
 
-    static let candidates = 120
+    nonisolated static let candidates = 120
 
     private var store: (any StationStore)?
     private var area: StationArea?
