@@ -54,6 +54,16 @@ struct StationLibraryTests {
         #expect(tokaido.map(\.line.operatorName.japanese) == ["東海旅客鉄道"])
     }
 
+    @Test(arguments: [
+        ("Q800894", "山手線"), ("Q801447", "山手線"), ("Q1131139", "JRゆめ咲線"), ("Q855755", "学研都市線"),
+    ])
+    func aLineWithItsOwnOfficialSectionIsShownAtItsStations(id: String, line: String) async throws {
+        let library = try StationLibrary.bundled()
+        let station = try #require(try await library.station(id: id))
+        let found = try #require(station.lines.first { $0.line.name.japanese == line })
+        #expect(try await library.line(id: found.id)?.covering.isEmpty == true)
+    }
+
     @Test func unknownIDsFindNothing() async throws {
         let library = try StationLibrary.bundled()
         #expect(try await library.station(id: "none") == nil)
