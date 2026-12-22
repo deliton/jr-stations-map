@@ -11,6 +11,7 @@ DATABASE = ROOT / "JRStationsMap" / "Stations" / "jr-stations.sqlite"
 CATALOGS = sorted((ROOT / "JRStationsMap" / "Localization").glob("*.xcstrings"))
 SWIFT = ROOT / "JRStationsMap"
 SUBSET_FONTS = ("NotoSansJP-Bold.ttf", "NotoSansJP-Medium.ttf")
+COVERAGE = SOURCE / "NotoSansJP-coverage.txt"
 
 
 def jis_x_0208() -> set[str]:
@@ -80,10 +81,29 @@ def subset(source: Path, target: Path, codepoints: set[int]) -> int:
     return target.stat().st_size
 
 
+def coverage_ranges(codepoints: set[int]) -> list[str]:
+    ranges = []
+    for codepoint in sorted(codepoints):
+        if ranges and ranges[-1][1] == codepoint - 1:
+            ranges[-1][1] = codepoint
+        else:
+            ranges.append([codepoint, codepoint])
+    return [f"{first:04X}" if first == last else f"{first:04X}-{last:04X}" for first, last in ranges]
+
+
+def write_coverage(target: Path = COVERAGE) -> int:
+    from fontTools.ttLib import TTFont
+
+    shared = set.intersection(*(set(TTFont(SOURCE / name).getBestCmap()) for name in SUBSET_FONTS))
+    target.write_text("\n".join(coverage_ranges(shared)) + "\n", encoding="utf-8")
+    return len(shared)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Subset Noto Sans JP to the characters the app can show.")
     parser.add_argument("--database", type=Path, default=DATABASE)
     arguments = parser.parse_args()
+    print(f"{COVERAGE.name}: {write_coverage()} characters")
     codepoints = characters(arguments.database)
     for name in SUBSET_FONTS:
         size = subset(SOURCE / name, TARGET / name, codepoints)

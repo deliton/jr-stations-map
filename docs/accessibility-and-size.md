@@ -45,8 +45,8 @@ Noto Sans JP ships cut down to the characters the app can show. The full fonts l
 
 | Font | Before | After |
 | --- | --- | --- |
-| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,633,864 bytes |
-| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,632,980 bytes |
+| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,640,220 bytes |
+| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,639,356 bytes |
 
 The glyphs, metrics and features of the kept characters are unchanged, so text looks the same. A character outside the cut would fall back to the system Japanese font. `FontCoverageTests` fails if the bundled data has a character the cut fonts don't draw: then run
 
@@ -56,6 +56,8 @@ python3 scripts/data/fonts.py
 ```
 
 and commit the two fonts. The script is deterministic: the same inputs give the same bytes.
+
+The script also writes `fonts/NotoSansJP-coverage.txt`, the code points both full fonts draw. `scripts/data/build_db.py` uses it for photo captions from Wikimedia Commons: it removes MediaWiki strip markers (`UNIQ--…-QINU`) and invisible format characters from both captions, and leaves out a Japanese caption that still has a character Noto Sans JP can't draw, such as Korean text or a stray sign. The app then falls back to the English caption. If the fonts are not the problem, the caption is: fix the data, not the test.
 
 ## Offline
 

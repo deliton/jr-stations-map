@@ -38,6 +38,9 @@ class FontCharacterTests(unittest.TestCase):
         self.assertNotIn(ord("\n"), codepoints)
         self.assertNotIn(0x7F, codepoints)
 
+    def test_coverage_ranges_join_neighbouring_code_points(self):
+        self.assertEqual(fonts.coverage_ranges({0x41, 0x42, 0x43, 0x3042, 0x3044}), ["0041-0043", "3042", "3044"])
+
 
 if __name__ == "__main__":
     unittest.main()
