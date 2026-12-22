@@ -20,15 +20,16 @@ final class ShinkansenMapUITests: XCTestCase {
         RunLoop.current.run(until: Date(timeIntervalSinceNow: 3))
         let line = CGRect(
             x: kyoto.frame.maxX + 40, y: kyoto.frame.midY - 40,
-            width: app.frame.maxX - kyoto.frame.maxX - 40, height: 80
+            width: app.frame.maxX - kyoto.frame.maxX - 40, height: 160
         )
+        XCTAssertLessThan(line.maxY, app.staticTexts["map.sheet.name"].frame.minY)
         let film = (0..<6).map { _ in app.screenshot().image }
         AppLaunch.attach(app, named: "Shinkansen at Kyoto", to: self)
         let frames = try film.map { try XCTUnwrap(Self.bytes(of: $0, in: line, width: app.frame.width)) }
         let changes = zip(frames, frames.dropFirst()).map { before, after in
             zip(before, after).filter { abs(Int($0) - Int($1)) > 24 }.count
         }
-        XCTAssertGreaterThan(changes.max() ?? 0, 200, "nothing moves along the line: \(changes)")
+        XCTAssertGreaterThan(changes.max() ?? 0, 200, "nothing moves in \(line) beside \(kyoto.frame): \(changes)")
     }
 
     @MainActor
