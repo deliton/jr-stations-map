@@ -9,6 +9,12 @@ enum DrawnPhoto {
     static let store = PhotoStore(
         directory: FileManager.default.temporaryDirectory.appendingPathComponent("DrawnPhotos"), fetch: fetch)
 
+    static let images: [URL: UIImage] = Dictionary(
+        uniqueKeysWithValues: shapes.compactMap { size in
+            Self.drawing(size).map { (Self.url(size), UIImage(cgImage: $0)) }
+        }
+    )
+
     static func url(_ size: CGSize) -> URL {
         URL(filePath: "/drawn/\(Int(size.width))x\(Int(size.height)).png")
     }
@@ -27,17 +33,18 @@ enum DrawnPhoto {
     }
 
     static func png(_ size: CGSize) throws -> Data {
-        let context = CGContext(
-            data: nil, width: Int(size.width), height: Int(size.height), bitsPerComponent: 8, bytesPerRow: 0,
-            space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
-        )
-        guard let context, let data = drawing(size, in: context).flatMap({ UIImage(cgImage: $0).pngData() }) else {
+        guard let data = drawing(size).flatMap({ UIImage(cgImage: $0).pngData() }) else {
             throw CocoaError(.fileReadCorruptFile)
         }
         return data
     }
 
-    private static func drawing(_ size: CGSize, in context: CGContext) -> CGImage? {
+    private static func drawing(_ size: CGSize) -> CGImage? {
+        let context = CGContext(
+            data: nil, width: Int(size.width), height: Int(size.height), bitsPerComponent: 8, bytesPerRow: 0,
+            space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+        )
+        guard let context else { return nil }
         let bounds = CGRect(origin: .zero, size: size)
         let side = min(size.width, size.height)
         context.setFillColor(red: 0.29, green: 0.45, blue: 0.62, alpha: 1)

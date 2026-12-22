@@ -1,16 +1,28 @@
 import SwiftUI
 import UIKit
 
+struct LoadedPhotosKey: EnvironmentKey {
+    static let defaultValue: [URL: UIImage] = [:]
+}
+
+extension EnvironmentValues {
+    var loadedPhotos: [URL: UIImage] {
+        get { self[LoadedPhotosKey.self] }
+        set { self[LoadedPhotosKey.self] = newValue }
+    }
+}
+
 struct CachedPhoto: View {
     let photo: Photo?
     @Environment(\.photoStore) private var store
+    @Environment(\.loadedPhotos) private var loadedPhotos
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var image: UIImage?
 
     var body: some View {
         PhotoPlaceholder()
             .overlay {
-                if let image {
+                if let image = image ?? photo.flatMap({ loadedPhotos[$0.url] }) {
                     Image(uiImage: image)
                         .resizable()
                         .scaledToFill()

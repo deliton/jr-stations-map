@@ -1,4 +1,3 @@
-import Prefire
 import SwiftUI
 
 enum PlacePhotoSample {
@@ -39,9 +38,7 @@ enum PlacePhotoSample {
                 .padding(.horizontal, Space.pt16)
         }
         .environment(Router())
-        .environment(\.photoStore, DrawnPhoto.store)
-        .snapshot(delay: 0.5)
-        .snapshot(waitForIdle: true, timeout: 15)
+        .environment(\.loadedPhotos, DrawnPhoto.images)
 }
 
 #Preview("Place · Last of many photos", traits: .sizeThatFitsLayout) {
@@ -49,7 +46,5 @@ enum PlacePhotoSample {
         .padding(.bottom, Space.pt16)
         .background(Color(.bgPage))
         .frame(width: 375)
-        .environment(\.photoStore, DrawnPhoto.store)
-        .snapshot(delay: 0.5)
-        .snapshot(waitForIdle: true, timeout: 15)
+        .environment(\.loadedPhotos, DrawnPhoto.images)
 }

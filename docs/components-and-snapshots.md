@@ -26,7 +26,7 @@ Launch the app with the argument `-playbook` (Edit Scheme, Run, Arguments). The 
 1. Build the view from the tokens in `Foundations`.
 2. Add a `#Preview("Component · State")` for each variant and state, wrapped in `PreviewPair` so it renders in light and dark at a fixed width.
 3. Keep previews deterministic: no animation, no current date, no network. Animated views take a switch to turn the animation off, as `Skeleton` does with `.shimmering(false)` and `UserLocationMarker`, `HistoryTimeline` and `SearchLoadingState` do with `isAnimated: false`.
-   Photos load after the view appears. A preview or test that needs a loaded photo uses `DrawnPhoto.store`, which draws a tall, landscape or wide picture instead of downloading one, and the preview ends with `.snapshot(delay: 0.5).snapshot(waitForIdle: true)`. UI tests launch the app with `-drawnPhotos` for the same pictures.
+   Photos load after the view appears, and a snapshot is taken before that, so a preview shows only placeholders. To show photos, set `.environment(\.loadedPhotos, DrawnPhoto.images)` and give the photos `DrawnPhoto.url(_:)` addresses: tall, landscape or very wide drawings appear at once. UI tests launch the app with `-drawnPhotos`, which draws a picture for every photo instead of downloading it.
 4. Build. Prefire adds the preview to the Playbook and generates its snapshot test.
 5. Record its reference image as below.
 
