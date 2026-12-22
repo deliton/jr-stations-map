@@ -31,12 +31,14 @@ struct StationMapView: View {
         .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region, scale: scale)
+            motion.widen(to: model.weight.expressStroke.lineWidth)
             motion.show(model.express, detail: LineDetail.fitting(context.region), in: frame(context.camera))
             onSettle(context.region)
         }
         .onMapCameraChange(frequency: .continuous) { context in
             let seen = motion.isRunning ? frame(context.camera) : nil
             model.follow(context.region, scale: seen?.scale ?? scale)
+            motion.widen(to: model.weight.expressStroke.lineWidth)
             motion.follow(model.express, in: seen ?? frame(context.camera))
             onMove()
         }

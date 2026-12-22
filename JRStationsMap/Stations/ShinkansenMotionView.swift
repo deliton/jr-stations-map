@@ -51,6 +51,7 @@ struct ShinkansenCanvas: UIViewRepresentable {
 final class ShinkansenMotionView: UIView {
     private let stage = CALayer()
     private let shade = CAShapeLayer()
+    let rails = (0..<ShinkansenRail.tones).map { _ in ShinkansenStrand.line(ShinkansenLook.core, opacity: 1) }
     private let started = CACurrentMediaTime()
     private(set) var strands: [ShinkansenStrand] = []
     private var canvas: ShinkansenCanvas?
@@ -62,6 +63,10 @@ final class ShinkansenMotionView: UIView {
         stage.anchorPoint = .zero
         shade.fillRule = .evenOdd
         layer.addSublayer(stage)
+        for (tone, rail) in rails.enumerated() {
+            rail.strokeColor = ShinkansenRail.color(tone)
+            stage.addSublayer(rail)
+        }
     }
 
     required init?(coder: NSCoder) {
@@ -105,6 +110,9 @@ final class ShinkansenMotionView: UIView {
         if scene.routes != drawn?.routes || scene.isClose != drawn?.isClose {
             draw(scene.routes, isClose: scene.isClose, canvas)
         }
+        if scene.bands != drawn?.bands || scene.width != drawn?.width {
+            lay(scene)
+        }
         if scene.holes != drawn?.holes || scene.area != drawn?.area {
             cut(scene)
         }
@@ -125,6 +133,17 @@ final class ShinkansenMotionView: UIView {
             strand.paint(traits)
             strand.draw(route, isClose: isClose)
             strand.move(at: pace(canvas), since: started)
+        }
+    }
+
+    private func lay(_ scene: ShinkansenScene) {
+        for (tone, rail) in rails.enumerated() {
+            let path = CGMutablePath()
+            for stretch in scene.bands.isEmpty ? [] : scene.bands[tone] {
+                path.addLines(between: stretch)
+            }
+            rail.path = path
+            rail.lineWidth = scene.width
         }
     }
 

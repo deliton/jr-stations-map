@@ -25,6 +25,8 @@ struct ShinkansenScene: Equatable {
     var holes: [ShinkansenHole] = []
     var area = CGRect.zero
     var isClose = true
+    var bands: [[[CGPoint]]] = []
+    var width: CGFloat = 0
 }
 
 @MainActor
@@ -39,7 +41,8 @@ final class ShinkansenMotion {
     private var area = CGRect(origin: .zero, size: StationMapDefaults.size)
     private var tracks: [ShinkansenPiece] = []
     private var trackIDs: [String] = []
-    private var isClose = true
+    private var detail = LineDetail.near
+    private var width: CGFloat = 0
     private var covers: [MapCover] = []
     private var frame: MapFrame?
 
@@ -55,13 +58,17 @@ final class ShinkansenMotion {
 
     var isRunning: Bool { !tracks.isEmpty }
 
+    func widen(to width: CGFloat) {
+        self.width = width
+    }
+
     func attach(_ screen: ShinkansenMotionView) {
         self.screen = screen
     }
 
     func show(_ lines: [ExpressPath], detail: LineDetail, in frame: @autoclosure () -> MapFrame?) {
         load(lines)
-        isClose = detail != .overview
+        self.detail = detail
         self.frame = isRunning ? frame() : nil
         draw()
     }
@@ -79,7 +86,7 @@ final class ShinkansenMotion {
             return
         }
         let drift = drawn.drift(to: frame)
-        if Self.isWorn(drift, around: middle) {
+        if width != scene.width || Self.isWorn(drift, around: middle) {
             self.frame = frame
             draw()
         } else if drift != self.drift {
@@ -122,7 +129,22 @@ final class ShinkansenMotion {
         }
         let seen = area.insetBy(dx: -Self.margin, dy: -Self.margin)
         let routes = ShinkansenRoute.routes(pieces(in: seen, frame), in: seen)
-        present(ShinkansenScene(routes: routes, holes: holes(near: routes), area: area, isClose: isClose))
+        present(
+            ShinkansenScene(
+                routes: routes, holes: holes(near: routes), area: area, isClose: detail != .overview,
+                bands: bands(routes, frame), width: width
+            )
+        )
+    }
+
+    private func bands(_ routes: [[CGPoint]], _ frame: MapFrame) -> [[[CGPoint]]] {
+        guard let wave = LineWave.fitting(detail) else {
+            return ShinkansenRail.bands(routes) { _ in ShinkansenSilver.turn }
+        }
+        return ShinkansenRail.bands(routes) { point in
+            let place = MapFrame.place(point.applying(frame.toWorld))
+            return wave.share(at: LineWave.spot(place.longitude, place.latitude))
+        }
     }
 
     private func pieces(in seen: CGRect, _ frame: MapFrame) -> [ShinkansenPiece] {

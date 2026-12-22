@@ -70,6 +70,7 @@ struct LineTint: Equatable {
 
 struct LineWave {
     static let latitudeScale = cos(36 * Double.pi / 180)
+    static let degree = TraceGeometry.metersPerDegree / 1000
     static let steps = 4.0
 
     let halfKilometers: Double
@@ -80,6 +81,10 @@ struct LineWave {
         case .close: LineWave(halfKilometers: 80)
         case .overview: nil
         }
+    }
+
+    static func spot(_ longitude: Double, _ latitude: Double) -> SIMD2<Double> {
+        SIMD2(longitude * latitudeScale, latitude) * degree
     }
 
     func share(at place: SIMD2<Double>) -> Double {
@@ -93,8 +98,7 @@ struct LineWave {
 
     func stops(along track: [CLLocationCoordinate2D], tone: (Double) -> Color) -> [Gradient.Stop] {
         guard track.count > 1 else { return [] }
-        let degree = TraceGeometry.metersPerDegree / 1000
-        let points = track.map { SIMD2($0.longitude * Self.latitudeScale, $0.latitude) * degree }
+        let points = track.map { Self.spot($0.longitude, $0.latitude) }
         let along = LaneSpread.distances(points)
         let total = along[along.count - 1]
         guard total > 0 else { return [] }

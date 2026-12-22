@@ -1,4 +1,5 @@
 import CoreGraphics
+import Foundation
 
 struct MapFrame: Equatable {
     static let ruler: CGFloat = 100
@@ -30,6 +31,11 @@ struct MapFrame: Equatable {
     static func spot(_ place: Coordinate) -> CGPoint {
         let position = StationDensity.position(place) * world
         return CGPoint(x: position.x, y: position.y)
+    }
+
+    static func place(_ spot: CGPoint) -> Coordinate {
+        let latitude = atan(sinh((0.5 - Double(spot.y) / world) * 2 * .pi)) * 180 / .pi
+        return Coordinate(latitude: latitude, longitude: (Double(spot.x) / world - 0.5) * 360)
     }
 
     func point(_ place: Coordinate) -> CGPoint {
