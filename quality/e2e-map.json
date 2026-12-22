@@ -60,6 +60,17 @@
         "LocalizationUITests"
       ]
     },
+    "location": {
+      "description": "The person's position: opening on the nearest station, the marker, going back to it, distances",
+      "sources": [
+        "JRStationsMap/Location/**",
+        "JRStationsMap/Stations/**",
+        "JRStationsMap/Screens/Onboarding/**"
+      ],
+      "uiTests": [
+        "LocationUITests"
+      ]
+    },
     "onboarding": {
       "description": "Splash, the location permission screen and remembering the choice",
       "sources": [
@@ -150,6 +161,7 @@
     ".periphery.yml",
     ".shellcheckrc",
     "data/**",
-    "scripts/data/**"
+    "scripts/data/**",
+    "JRStationsMap/PrivacyInfo.xcprivacy"
   ]
 }

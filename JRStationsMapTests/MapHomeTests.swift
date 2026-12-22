@@ -32,6 +32,17 @@ struct MapHomeTests {
         #expect(model.selection?.detail.summary.name.japanese == "東京駅")
     }
 
+    @Test func theStationTheMapOpenedOnStaysUntilThePersonMovesTheMap() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        await model.pick("Q801046")
+        await model.arrive(at: "Q801655")
+        #expect(!model.isPinned)
+        await model.follow(Self.tokyoCentre, movedByUser: false)
+        #expect(model.selection?.detail.id == "Q801655")
+        await model.follow(Self.tokyoCentre)
+        #expect(model.selection?.detail.id == "Q283196")
+    }
+
     @Test func withoutDataNothingIsSelected() async {
         let model = MapSelectionModel(store: nil)
         await model.follow(Self.kyotoCentre)
@@ -68,7 +79,7 @@ struct MapHomeTests {
 
     @Test func mapCallbacksDriveTheSelection() async throws {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
-        model.settle(Self.kyotoCentre)
+        model.settle(Self.kyotoCentre, movedByUser: false)
         for _ in 0..<20 where model.selection == nil {
             try await Task.sleep(for: .milliseconds(100))
         }
@@ -128,7 +139,10 @@ struct MapHomeTests {
     @Test func sheetsRender() async throws {
         let window = try Host.show(
             VStack {
-                MapStationSheet(selection: StationSample.selection) { _ in }
+                MapStationSheet(
+                    selection: StationSample.selection,
+                    nearest: NearestStationLabel(stationID: StationSample.kyoto.id, distance: .meters(420))
+                ) { _ in }
                 MapStationSheet(selection: MapSelection(detail: StationScreenTests.bare, fact: nil)) { _ in }
                 if let fact = StationSample.selection.fact {
                     MapAreaSheet(fact: fact, onClose: {})

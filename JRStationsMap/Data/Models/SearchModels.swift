@@ -5,6 +5,7 @@ struct SearchResults: Hashable, Sendable {
     let stations: [StationSummary]
     let lines: [LineSummary]
     let places: [PlaceSearchHit]
+    var stationLines: [String: [LineSummary]] = [:]
 
     var isEmpty: Bool {
         stations.isEmpty && lines.isEmpty && places.isEmpty
@@ -20,6 +21,7 @@ struct PlaceSearchHit: Identifiable, Hashable, Sendable {
     let category: String
     let name: LocalizedText
     let city: LocalizedText?
+    var coordinate: Coordinate?
 }
 
 struct DatasetInfo: Hashable, Sendable {
