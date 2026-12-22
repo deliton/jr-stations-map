@@ -7,7 +7,6 @@ import Testing
 @Suite(.serialized)
 struct StationJourneyTests {
     static let kyoto = "Q801046"
-    static let nishioji = "Q1071821"
     static let kyotoLine = "Q1195820-jr-west"
     static let yamanote = "Q693036-jr-east"
 
