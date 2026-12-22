@@ -20,13 +20,12 @@ final class MapPlacesUITests: XCTestCase {
         XCTAssertTrue(callout.label.contains("min walk"), callout.label)
         AppLaunch.attach(app, named: "Place callout", to: self)
 
+        XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it was chosen")
         let before = callout.frame
         let pinBefore = app.buttons[identifier].frame
-        let start = app.maps.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-        start.press(
-            forDuration: 0.1, thenDragTo: start.withOffset(CGVector(dx: 0, dy: 40)), withVelocity: .slow,
-            thenHoldForDuration: 0.3
-        )
+        try dragDown(app)
+        XCTAssertTrue(callout.exists, "the callout closed when the map moved")
+        XCTAssertTrue(app.buttons[identifier].exists, "\(name) left the map when it moved")
         let pinMove = app.buttons[identifier].frame.midY - pinBefore.midY
         XCTAssertGreaterThan(pinMove, 10)
         XCTAssertEqual(callout.frame.midY - before.midY, pinMove, accuracy: 4)
@@ -71,12 +70,66 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
+    func testMovingTheMapWithThePins() throws {
+        let app = launch()
+        _ = try reachablePin(in: app)
+        measureMoving(app)
+    }
+
+    @MainActor
+    func testMovingTheMapWithoutThePins() throws {
+        let app = launch()
+        _ = try reachablePin(in: app)
+        app.buttons["map.layer.sights"].tap()
+        app.buttons["map.layer.history"].tap()
+        waitUntil { Self.pins(in: app).isEmpty }
+        measureMoving(app)
+    }
+
+    @MainActor
+    private func measureMoving(_ app: XCUIApplication) {
+        let map = app.maps.firstMatch
+        let options = XCTMeasureOptions()
+        options.iterationCount = 3
+        let metrics: [XCTMetric] = [XCTCPUMetric(application: app), XCTMemoryMetric(application: app)]
+        measure(metrics: metrics, options: options) {
+            map.swipeLeft()
+            map.swipeRight()
+            map.pinch(withScale: 0.5, velocity: -1)
+            map.pinch(withScale: 2, velocity: 1)
+        }
+    }
+
+    @MainActor
     private func launch() -> XCUIApplication {
         let app = AppLaunch.app()
         app.launch()
         XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
         app.maps.firstMatch.pinch(withScale: 2.5, velocity: 1.5)
+        var last: [CGRect] = []
+        waitUntil {
+            let now = Self.pins(in: app).map(\.frame)
+            defer { last = now }
+            return !now.isEmpty && now == last
+        }
         return app
+    }
+
+    @MainActor
+    private func dragDown(_ app: XCUIApplication) throws {
+        let taken = Self.elements(in: app, prefix: "map.").map { $0.frame.insetBy(dx: -8, dy: -8) }
+        let top = app.staticTexts["map.status"].frame.maxY + 10
+        let bottom = AppLaunch.element(in: app, "map.sheet").frame.minY - 60
+        let spots = stride(from: top, to: bottom, by: 12).flatMap { down in
+            stride(from: 40, to: app.frame.width - 40, by: 12).map { CGPoint(x: $0, y: down) }
+        }
+        let free = try XCTUnwrap(spots.first { spot in !taken.contains { $0.contains(spot) } })
+        let corner = app.coordinate(withNormalizedOffset: .zero)
+        let start = corner.withOffset(CGVector(dx: free.x, dy: free.y))
+        start.press(
+            forDuration: 0.1, thenDragTo: start.withOffset(CGVector(dx: 0, dy: 40)), withVelocity: .slow,
+            thenHoldForDuration: 0.3
+        )
     }
 
     @MainActor
