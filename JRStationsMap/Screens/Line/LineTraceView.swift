@@ -1,73 +1,99 @@
-import MapKit
 import SwiftUI
 
-struct TraceProjection {
-    let west: Double
-    let east: Double
-    let south: Double
-    let north: Double
-    let widthScale: Double
+struct TraceCard: Layout {
+    let area: TraceArea
 
-    init?(_ points: [Coordinate]) {
-        guard let first = points.first else { return nil }
-        west = points.map(\.longitude).reduce(first.longitude, min)
-        east = points.map(\.longitude).reduce(first.longitude, max)
-        south = points.map(\.latitude).reduce(first.latitude, min)
-        north = points.map(\.latitude).reduce(first.latitude, max)
-        widthScale = cos((south + north) / 2 * .pi / 180)
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        TraceFrame(area: area, width: proposal.replacingUnspecifiedDimensions().width).size
     }
 
-    var spanX: Double { max((east - west) * widthScale, 1e-6) }
-    var spanY: Double { max(north - south, 1e-6) }
-
-    func point(_ coordinate: Coordinate, in size: CGSize, inset: CGFloat) -> CGPoint {
-        let width = Double(size.width - inset * 2)
-        let height = Double(size.height - inset * 2)
-        let scale = min(width / spanX, height / spanY)
-        let centerX = Double(size.width) / 2
-        let centerY = Double(size.height) / 2
-        return CGPoint(
-            x: centerX + (coordinate.longitude - (west + east) / 2) * widthScale * scale,
-            y: centerY - (coordinate.latitude - (south + north) / 2) * scale
-        )
-    }
-}
-
-extension LineTrace {
-    var projection: TraceProjection? {
-        TraceProjection(paths.flatMap { $0 } + stations)
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        for subview in subviews {
+            subview.place(at: bounds.origin, proposal: ProposedViewSize(bounds.size))
+        }
     }
 }
 
 struct LineTraceView: View {
-    static let inset: CGFloat = 18
     let trace: LineTrace
-    let projection: TraceProjection
+    let area: TraceArea
     let color: Color
+    let beadColor: Color
     let name: String
+    @Environment(\.locale) private var locale
 
     var body: some View {
-        Canvas { context, size in
-            let place: (Coordinate) -> CGPoint = { projection.point($0, in: size, inset: Self.inset) }
-            for path in trace.paths {
-                let line = Path { $0.addLines(path.map(place)) }
-                context.stroke(line, with: .color(Color(.lineCasing)), style: Self.stroke(9))
-                context.stroke(line, with: .color(color), style: Self.stroke(5))
-            }
-            for station in trace.stations {
-                context.fill(Self.dot(at: place(station), radius: 3.5), with: .color(Color(.surface)))
-            }
-            for end in trace.ends {
-                let dot = Self.dot(at: place(end), radius: 6)
-                context.fill(dot, with: .color(Color(.surface)))
-                context.stroke(dot, with: .color(color), lineWidth: 3)
+        TraceCard(area: area) {
+            Canvas { context, size in
+                let frame = TraceFrame(area: area, width: size.width)
+                let sketch = TraceSketch(trace: trace, frame: frame)
+                drawLines(of: sketch, in: context)
+                drawDots(of: sketch, in: context)
+                drawNames(of: sketch, size: size, in: context)
             }
         }
-        .frame(height: 190)
-        .background(Color(.mapBg), in: RoundedRectangle(cornerRadius: Radius.pt18, style: .continuous))
+        .background(Color(.mapBg))
+        .clipShape(RoundedRectangle(cornerRadius: Radius.pt18, style: .continuous))
+        .dynamicTypeSize(...DynamicTypeSize.xLarge)
         .accessibilityElement()
         .accessibilityLabel(Text("\(name)の路線図"))
         .accessibilityIdentifier("line.trace")
+    }
+
+    private func drawLines(of sketch: TraceSketch, in context: GraphicsContext) {
+        let network = Path { path in
+            for line in sketch.nearby {
+                path.addLines(line)
+            }
+        }
+        context.stroke(network, with: .color(Color(.mapLabel).opacity(0.13)), style: Self.stroke(1.5))
+        let curves = sketch.paths.map(TraceCurve.path)
+        for curve in curves {
+            context.stroke(curve, with: .color(Color(.mapBg)), style: Self.stroke(TraceSketch.lineWidth + 4))
+        }
+        for curve in curves {
+            context.stroke(curve, with: .color(color), style: Self.stroke(TraceSketch.lineWidth))
+        }
+    }
+
+    private func drawDots(of sketch: TraceSketch, in context: GraphicsContext) {
+        if let radius = sketch.dotRadius {
+            for dot in sketch.dots {
+                context.fill(Self.dot(at: dot, radius: radius), with: .color(beadColor))
+            }
+        }
+        for mark in sketch.marks {
+            let ring = Self.dot(at: mark.point, radius: mark.radius)
+            context.fill(ring, with: .color(.white))
+            context.stroke(ring, with: .color(color), lineWidth: TraceSketch.ringWidth)
+        }
+    }
+
+    private func drawNames(of sketch: TraceSketch, size: CGSize, in context: GraphicsContext) {
+        let texts = sketch.marks.map { mark in
+            Text(verbatim: StopName.short(mark.name.resolved(for: locale)))
+                .font((mark.isMain ? JRTextStyle.mapStation : JRTextStyle.smallLabel).font)
+        }
+        let labels = TraceLabels(
+            size: size,
+            line: sketch.paths.flatMap { TraceCurve.samples(along: $0, every: 3) },
+            rings: sketch.marks.map(\.ring)
+        )
+        let sizes = zip(texts, sketch.marks).map { text, mark in
+            (size: context.resolve(text).measure(in: size), isMain: mark.isMain)
+        }
+        for (text, box) in zip(texts, labels.place(sizes)) {
+            guard let box else { continue }
+            let halo = context.resolve(text.foregroundStyle(Color(.mapBg)))
+            for offset in Self.haloOffsets {
+                context.draw(halo, in: box.offsetBy(dx: offset.width, dy: offset.height))
+            }
+            context.draw(context.resolve(text.foregroundStyle(Color(.onDark))), in: box)
+        }
+    }
+
+    static let haloOffsets: [CGSize] = stride(from: 0.0, to: 2 * .pi, by: .pi / 4).map { angle in
+        CGSize(width: cos(angle) * 2, height: sin(angle) * 2)
     }
 
     static func stroke(_ width: CGFloat) -> StrokeStyle {

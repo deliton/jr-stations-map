@@ -75,7 +75,7 @@ enum LineSample {
 
     static let nara = traced(
         LineProfile(line: naraLine, stops: naraStops, symbol: "D", shape: pieces(naraShape)),
-        borrowing: pieces(naraBorrowed)
+        borrowing: pieces(naraBorrowed), near: TraceGeometry.pieces(pieces(kansaiNetwork))
     )
 
     static let kyoto = traced(
@@ -90,7 +90,7 @@ enum LineSample {
             ],
             shape: pieces(kyotoShape)
         ),
-        borrowing: pieces(kyotoBorrowed)
+        borrowing: pieces(kyotoBorrowed), near: TraceGeometry.pieces(pieces(kansaiNetwork))
     )
 
     static let tokaido = traced(
@@ -110,11 +110,14 @@ enum LineSample {
         chunks.joined().split(separator: " ").map(String.init)
     }
 
-    static func traced(_ profile: LineProfile, borrowing borrowed: [String] = []) -> LineProfile {
+    static func traced(
+        _ profile: LineProfile, borrowing borrowed: [String] = [], near network: [[Coordinate]] = []
+    ) -> LineProfile {
         var traced = profile
         traced.trace = LineTrace.plan(profile, own: TraceGeometry.pieces(profile.shape)) { _, _ in
             TraceGeometry.pieces(borrowed)
         }
+        traced.trace.nearby = network
         return traced
     }
 

@@ -23,10 +23,6 @@ struct LineShell: View {
     @Environment(Router.self) private var router
     @Environment(\.locale) private var locale
 
-    private var color: Color {
-        RailLine(profile.line).color
-    }
-
     var body: some View {
         let shape = profile.trace
         ScrollView {
@@ -51,9 +47,10 @@ struct LineShell: View {
     }
 
     @ViewBuilder private func trace(_ shape: LineTrace) -> some View {
-        if let projection = shape.projection {
+        if let area = shape.area {
             LineTraceView(
-                trace: shape, projection: projection, color: color, name: profile.line.name.resolved(for: locale)
+                trace: shape, area: area, color: LineColor.onMap(profile.line.colorHex),
+                beadColor: LineColor.beadOnMap(profile.line.colorHex), name: profile.line.name.resolved(for: locale)
             )
         }
     }

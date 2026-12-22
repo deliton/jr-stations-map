@@ -1,3 +1,4 @@
+import CoreGraphics
 import Foundation
 
 struct LineTraits {
@@ -6,8 +7,17 @@ struct LineTraits {
     let isPopularName: Bool
 }
 
+struct NetworkShape: Sendable {
+    let line: String
+    let points: [Coordinate]
+    let area: TraceArea
+}
+
 extension StationLibrary {
     static let traceZoom = 10
+    static let overviewSpan = 2.0
+    static let widestCard: CGFloat = 408
+    static let cardMargin = 0.25
 
     func profile(of line: LineTraits, stops: [LineStop]) throws -> LineProfile {
         var profile = LineProfile(
@@ -21,6 +31,7 @@ extension StationLibrary {
             shape: try shape(of: line.summary.id)
         )
         profile.trace = try trace(of: profile)
+        profile.trace.nearby = try network(around: profile.trace, besides: line.summary.id)
         return profile
     }
 
@@ -74,6 +85,24 @@ extension StationLibrary {
         try LineTrace.plan(profile, own: TraceGeometry.pieces(profile.shape)) { start, end in
             try sharingLines(start.id, end.id, besides: profile.line.id).flatMap { line in
                 try TraceGeometry.pieces(shape(of: line))
+            }
+        }
+    }
+
+    func network(around trace: LineTrace, besides line: String) throws -> [[Coordinate]] {
+        guard let area = trace.area else { return [] }
+        let visible = TraceFrame(area: area, width: Self.widestCard).visible.grown(by: Self.cardMargin)
+        let zoom = max(area.spanX, area.spanY) > Self.overviewSpan ? 0 : Self.traceZoom
+        return try shapes(zoom: zoom).filter { $0.line != line && $0.area.meets(visible) }.map(\.points)
+    }
+
+    func shapes(zoom: Int) throws -> [NetworkShape] {
+        try cached(.network(zoom)) {
+            let sql = "SELECT line_id, polyline FROM line_shape WHERE zoom = ?1 ORDER BY line_id"
+            return try database.rows(sql, [.integer(zoom)]) { ($0.text(0), $0.text(1)) }.flatMap { line, encoded in
+                TraceGeometry.pieces(encoded.split(separator: " ").map(String.init)).compactMap { points in
+                    TraceArea(points).map { NetworkShape(line: line, points: points, area: $0) }
+                }
             }
         }
     }

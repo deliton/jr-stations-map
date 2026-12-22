@@ -67,12 +67,13 @@ struct TracePlannerTests {
 
     @Test func aSingleStationIsADotAndNoStationsIsNothing() {
         let single = TracePlanner.run([start], own: [track]) { _, _ in [] }
-        #expect(single == TraceRun(legs: [], dots: [start.coordinate]))
+        #expect(single == TraceRun(stations: [start], legs: []))
+        #expect(single.dots == [start.coordinate])
         #expect(TracePlanner.run([], own: [track]) { _, _ in [] }.dots.isEmpty)
     }
 
     @Test func aBranchRunStartsAtItsJunction() {
-        let runs = TracePlanner.stationRuns(of: LineSample.suigun)
+        let runs = TracePlanner.stationRuns(of: LineSample.suigun).flatMap { $0 }
         #expect(runs.map(\.count) == [6, 6])
         #expect(runs[1].first?.id == LineSample.junction)
         #expect(runs[0].first?.id == LineSample.suigunMain.first?.station.id)
