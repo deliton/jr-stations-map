@@ -56,7 +56,8 @@ struct StationMapTests {
 
     static func map(_ model: StationMapModel, fix: UserFix) -> StationMapView {
         StationMapView(
-            model: model, locator: MapLocator(), fix: fix, selectedID: nil, showsStations: true,
+            model: model, locator: MapLocator(), fix: fix, selected: SelectedStation(StationSample.kyoto),
+            showsStations: true,
             places: MapPlacePins(places: MapPlaceSample.all, selectedID: MapPlaceSample.toji.id) { _ in },
             onSelect: { _ in }, onSettle: { _, _ in }, onMove: {}
         )

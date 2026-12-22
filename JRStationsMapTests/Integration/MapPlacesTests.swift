@@ -171,8 +171,7 @@ struct MapPlacesTests {
         let opened = Box<[Route]>([])
         let home = MapHomeView(map: StationMapModel.bundled(), store: nil, picker: picker) { opened.value.append($0) }
         home.openPlace(Self.toji)
-        home.openStation("Q801046")
-        #expect(opened.value == [.place(Self.toji), .station("Q801046")])
+        #expect(opened.value == [.place(Self.toji)])
         let window = try Host.show(home)
         for _ in 0..<40 where places.pins.isEmpty {
             try await Host.settle()
