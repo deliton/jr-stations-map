@@ -67,7 +67,9 @@ struct StationMapTests {
         model.show(Self.region(span: 0.05))
         let kyoto = try #require(model.links.first { $0.id == "Q801046" })
         #expect(kyoto.link.count > 2)
-        let farthest = kyoto.link.map { kyoto.place.meters(to: Coordinate(latitude: $0.latitude, longitude: $0.longitude)) }
+        let farthest = kyoto.link.map {
+            kyoto.place.meters(to: Coordinate(latitude: $0.latitude, longitude: $0.longitude))
+        }
         #expect((farthest.max() ?? 0) < 100)
         model.show(Self.region(span: 0.5))
         #expect(model.links.isEmpty)

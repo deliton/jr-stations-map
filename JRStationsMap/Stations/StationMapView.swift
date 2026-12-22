@@ -3,8 +3,6 @@ import SwiftUI
 
 struct StationMapView: View {
     static let stroke = StrokeStyle(lineWidth: LaneSpread.lineWidth, lineCap: .round, lineJoin: .round)
-    static let linkEdge = StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round)
-    static let linkCore = StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round)
 
     let model: StationMapModel
     let selectedID: String?
@@ -34,12 +32,7 @@ struct StationMapView: View {
                     .stroke(path.color, style: Self.stroke)
             }
             if showsStations {
-                ForEach(model.links) { station in
-                    MapPolyline(coordinates: station.link)
-                        .stroke(StationDot.interchange, style: Self.linkEdge)
-                    MapPolyline(coordinates: station.link)
-                        .stroke(Color(.onColored), style: Self.linkCore)
-                }
+                PlatformLinks(stations: model.links)
                 ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(station: station, isSelected: station.id == selectedID, onSelect: onSelect)
@@ -69,6 +62,20 @@ struct StationMapView: View {
                 .background(Color(.floating), in: Capsule())
                 .padding(.top, Space.pt8)
                 .accessibilityIdentifier("map.status")
+        }
+    }
+}
+
+struct PlatformLinks: MapContent {
+    static let edge = StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round)
+    static let core = StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round)
+
+    let stations: [StationRecord]
+
+    var body: some MapContent {
+        ForEach(stations) { station in
+            MapPolyline(coordinates: station.link).stroke(StationDot.interchange, style: Self.edge)
+            MapPolyline(coordinates: station.link).stroke(Color(.onColored), style: Self.core)
         }
     }
 }

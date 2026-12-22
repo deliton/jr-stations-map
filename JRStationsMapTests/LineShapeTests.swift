@@ -57,7 +57,7 @@ struct LineShapeTests {
         let overview = try database.linePaths(.overview, in: japan)
         let elapsed = ContinuousClock.now - start
         let points = [near, close, overview].map { paths in paths.reduce(0) { $0 + $1.coordinates.count } }
-        print("line tracks: \(near.count) near, \(close.count) close, \(overview.count) overview, \(points), \(elapsed)")
+        print("line tracks: \([near, close, overview].map(\.count)) paths, \(points) points, \(elapsed)")
         for paths in [near, close, overview] {
             #expect(paths.contains { $0.lineID == "Q1195820-jr-west" && $0.color == LineColor.color("0072BC") })
             #expect(Set(paths.map(\.lineID)) == Set(near.map(\.lineID)))

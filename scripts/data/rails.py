@@ -7,7 +7,8 @@ import transfers
 from geo import distance_km
 
 GAP_KM = 0.11
-JOINED = 4.0
+DETOUR = 3.0
+TOUCH_M = 60.0
 CELL = 0.0015
 
 Point = tuple[float, float]
@@ -125,15 +126,30 @@ def gaps(rails: Rails) -> list[tuple[Node, Node, frozenset[Name]]]:
         if len(neighbours) != 1:
             continue
         edge = rails.edges[neighbours[0][0]]
-        joined = within(rails, node, GAP_KM * JOINED)
-        near = [other for other in around(node, cells) if other not in joined]
+        reached = within(rails, node, GAP_KM * DETOUR)
+        away = edge.points[-2] if edge.ends[1] == node else edge.points[1]
+        near = [
+            other
+            for other in around(node, cells)
+            if reached.get(other, math.inf) * 1000 > DETOUR * metres(node[1], other[1])
+            and onward(away, node[1], other[1])
+        ]
         other = min(near, key=lambda other: metres(node[1], other[1]), default=None)
         if other and metres(node[1], other[1]) <= GAP_KM * 1000:
             found[frozenset((node, other))] = (node, other, edge.names)
     return list(found.values())
 
 
-def within(rails: Rails, start: Node, reach_km: float) -> set[Node]:
+def onward(before: Point, end: Point, after: Point) -> bool:
+    if metres(end, after) <= TOUCH_M:
+        return True
+    scale = math.cos(math.radians(end[1]))
+    came = (end[0] - before[0]) * scale, end[1] - before[1]
+    goes = (after[0] - end[0]) * scale, after[1] - end[1]
+    return came[0] * goes[0] + came[1] * goes[1] > 0
+
+
+def within(rails: Rails, start: Node, reach_km: float) -> dict[Node, float]:
     reached = {start: 0.0}
     queue = [start]
     while queue:
@@ -143,7 +159,7 @@ def within(rails: Rails, start: Node, reach_km: float) -> set[Node]:
             if total <= reach_km and total < reached.get(neighbour, math.inf):
                 reached[neighbour] = total
                 queue.append(neighbour)
-    return set(reached)
+    return reached
 
 
 def around(node: Node, cells: dict[tuple[bool, int, int], list[Node]]) -> list[Node]:
