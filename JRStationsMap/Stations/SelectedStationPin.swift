@@ -40,9 +40,11 @@ struct StationHub: View {
     nonisolated static let lift: CGFloat = 33
     static let pointer = CGSize(width: 14, height: 9)
     nonisolated static let labelTop: CGFloat = 28
-    static let height = 2 * (lift + Size.hub / 2 + 3)
+    nonisolated static let top = lift + Size.hub / 2 + 3
+    static let height = 2 * (top + StationHubLabel.height)
 
     let station: SelectedStation
+    var labelIsAbove = false
 
     var body: some View {
         ZStack {
@@ -53,9 +55,16 @@ struct StationHub: View {
             InterchangeHub(lines: station.lines)
                 .offset(y: -Self.lift)
             StationHubLabel(name: station.name)
-                .offset(y: Self.labelTop + StationHubLabel.height / 2)
+                .offset(y: Self.labelBox(above: labelIsAbove).midY)
         }
         .frame(height: Self.height)
+    }
+
+    nonisolated static func labelBox(width: CGFloat = MapPinLayout.nameSize.width, above: Bool) -> CGRect {
+        CGRect(
+            x: -width / 2, y: above ? -top - StationHubLabel.height : labelTop, width: width,
+            height: StationHubLabel.height
+        )
     }
 }
 
@@ -63,13 +72,14 @@ struct StationPin<Dot: View>: View {
     static var grow: AnyTransition { .scale(scale: 0.4).combined(with: .opacity) }
 
     let hub: SelectedStation?
+    var labelIsAbove = false
     @ViewBuilder let dot: () -> Dot
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         ZStack {
             if let hub {
-                StationHub(station: hub)
+                StationHub(station: hub, labelIsAbove: labelIsAbove)
                     .transition(reduceMotion ? AnyTransition.opacity : Self.grow)
             } else {
                 dot()

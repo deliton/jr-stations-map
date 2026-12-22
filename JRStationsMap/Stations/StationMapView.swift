@@ -25,6 +25,7 @@ struct StationMapView: View {
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(
                             station: station, hub: selected?.hub(at: station.id), dot: model.weight.dot,
+                            labelIsAbove: model.crowdsLabel(of: selected, keeping: keptIDs),
                             onSelect: onSelect
                         )
                     }
@@ -101,10 +102,13 @@ struct StationMapMarker: View {
     let station: StationRecord
     let hub: SelectedStation?
     var dot = Size.stationDot
+    var labelIsAbove = false
     let onSelect: (String) -> Void
 
     var body: some View {
-        StationPin(hub: hub) { StationDot(color: station.pinColor, diameter: dot) }
+        StationPin(hub: hub, labelIsAbove: labelIsAbove) {
+            StationDot(color: station.pinColor, diameter: dot)
+        }
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(station.title)
             .accessibilityAddTraits(hub != nil ? [.isButton, .isSelected] : .isButton)

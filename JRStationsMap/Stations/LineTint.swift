@@ -76,7 +76,7 @@ struct LineWave {
 
     static func fitting(_ detail: LineDetail) -> LineWave? {
         switch detail {
-        case .near: LineWave(halfKilometers: 16)
+        case .near: LineWave(halfKilometers: 7)
         case .close: LineWave(halfKilometers: 80)
         case .overview: nil
         }
