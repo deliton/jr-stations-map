@@ -23,6 +23,7 @@ struct LaneSpread: Equatable {
     static let reach = 10.0
     static let tightest = 0.5
     static let shortest = 0.5
+    static let slack = 0.35
 
     let spacing: Double
 
@@ -31,9 +32,18 @@ struct LaneSpread: Equatable {
     }
 
     init(region: MKCoordinateRegion, width: Double) {
+        spacing = exp2((log2(Self.exactSpacing(region, width: width)) * 2).rounded() / 2)
+    }
+
+    static func exactSpacing(_ region: MKCoordinateRegion, width: Double) -> Double {
         let across = region.span.longitudeDelta * cos(region.center.latitude * .pi / 180)
-        let metersPerPoint = across * TraceGeometry.metersPerDegree / width
-        spacing = exp2((log2(metersPerPoint) * 2).rounded() / 2) * Self.lineWidth
+        return across * TraceGeometry.metersPerDegree / width * lineWidth
+    }
+
+    func following(_ region: MKCoordinateRegion, width: Double) -> LaneSpread {
+        guard width > 0 else { return self }
+        let drift = abs(log2(Self.exactSpacing(region, width: width) / spacing))
+        return drift < Self.slack ? self : LaneSpread(region: region, width: width)
     }
 
     func apply(_ track: [CLLocationCoordinate2D], lanes: [LaneMark]) -> [CLLocationCoordinate2D] {

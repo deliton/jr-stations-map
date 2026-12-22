@@ -20,7 +20,7 @@ struct StationMapView: View {
                     .stroke(path.color, style: Self.stroke)
             }
             if showsStations {
-                PlatformLinks(stations: model.links)
+                PlatformLinks(stations: model.links(keeping: keptIDs))
                 ForEach(model.pins(keeping: keptIDs)) { station in
                     Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
                         StationMapMarker(station: station, isSelected: station.id == selectedID, onSelect: onSelect)
@@ -35,7 +35,7 @@ struct StationMapView: View {
             onSettle(Coordinate(context.region.center), locator.position.positionedByUser)
         }
         .onMapCameraChange(frequency: .continuous) { context in
-            model.thin(context.region)
+            model.follow(context.region)
         }
         .onGeometryChange(for: Double.self) {
             Double($0.size.width)

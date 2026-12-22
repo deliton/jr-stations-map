@@ -52,6 +52,7 @@ struct LineShapeTests {
         }
         #expect(points[0] > points[1] && points[1] > points[2])
         #expect(near.contains { !$0.lanes.isEmpty })
+        #expect(near.contains { $0.color == LineColor.fallback })
         #expect(close.allSatisfy { $0.lanes.isEmpty })
         #expect(elapsed < .seconds(2))
     }
@@ -98,6 +99,23 @@ struct LineShapeTests {
         let after = Set(model.lines.map(\.id))
         #expect(!after.isSubset(of: before))
         #expect(!after.isDisjoint(with: before))
+    }
+
+    @Test func lanesFollowTheFingersDuringAPinch() {
+        let tokyo = CLLocationCoordinate2D(latitude: 35.6868, longitude: 139.7699)
+        let region = { (span: Double) in
+            MKCoordinateRegion(center: tokyo, span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span))
+        }
+        let pinched = StationMapModel.bundled()
+        pinched.show(region(0.04))
+        let wide = Set(pinched.lines.map(\.id))
+        pinched.follow(region(0.041))
+        #expect(Set(pinched.lines.map(\.id)) == wide)
+        pinched.follow(region(0.01))
+        let settled = StationMapModel.bundled()
+        settled.show(region(0.01))
+        #expect(Set(settled.lines.map(\.id)).isSubset(of: Set(pinched.lines.map(\.id))))
+        #expect(!Set(settled.lines.map(\.id)).isSubset(of: wide))
     }
 }
 

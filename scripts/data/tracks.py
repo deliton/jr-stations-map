@@ -123,7 +123,8 @@ def paths(net: Network, line: str, ends: dict[Node, Point]) -> list[list[Corner]
         for _ in range(2):
             corner = stopped(corner, net.rails, next(iter(kind)), ends)
             corner = [(point, -lane) for point, lane in reversed(corner)]
-        found.append(corner)
+        if len({point for point, _ in corner}) > 1:
+            found.append(corner)
     return found
 
 
@@ -225,8 +226,19 @@ def ends_of(net: Network, places: dict[str, Pin]) -> dict[str, dict[Node, Point]
     return result
 
 
+def faults(net: Network) -> list[str]:
+    return [
+        f"{line}: {kind} {start} to {end}"
+        for line, route in net.routes.items()
+        for kind, found in (("no track from", route.breaks), ("no branch from", route.unreached))
+        for start, end in found
+    ]
+
+
 def derive(lines: list[dict], stations: list[dict], sections: list[dict], features: list[dict]) -> dict:
     net = network(lines, stations, sections, features)
+    for fault in faults(net):
+        print(f"track fault: {fault}")
     places = {station: pins.pin(platforms) for station, platforms in stops(net).items()}
     places |= unmatched(net, lines, stations, places)
     return {"line_tracks": track_rows(net, ends_of(net, places)), "station_pins": pin_rows(places)}

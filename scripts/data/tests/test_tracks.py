@@ -281,6 +281,36 @@ class PieceTests(TrackCase):
         self.assertPoint(place.point, 0, 0)
         self.assertPoint(decode(shapes.encode(pins.link(place)))[1], 0, 5)
 
+    def test_a_platform_the_line_only_touches_leaves_no_empty_piece(self) -> None:
+        fork = [
+            section("東線", (0, 30), (0, 28)),
+            section("東線", (0, 28), (0, 0)),
+            section("東線", (0, 0), (2, 0)),
+            section("東線", (0, 0), (0, -28)),
+            section("東線", (0, -28), (0, -30)),
+            section("北線", (-1.2, 0.2), (-0.2, 0.2)),
+            section("北線", (-1.2, 0.2), (-30, 0.2)),
+            section("北線", (-30, 0.2), (-32, 0.2)),
+        ]
+        stands = [
+            platform("A", "東線", (0, 30), (0, 28)),
+            platform("H", "東線", (0, 0), (2, 0)),
+            platform("B", "東線", (0, -28), (0, -30)),
+            platform("H", "北線", (-1.2, 0.2), (-0.2, 0.2)),
+            platform("C", "北線", (-30, 0.2), (-32, 0.2)),
+        ]
+        places = [station("A", 0, 29), station("H", 0, 0), station("B", 0, -29), station("C", -31, 0.2)]
+        data = tracks.derive([line("東線", "AHB"), line("北線", "HC")], places, fork, stands)
+        self.assertTrue(near(data["line_tracks"]))
+        self.assertTrue(all(len(set(decode(row["polyline"]))) > 1 for row in data["line_tracks"]))
+
+    def test_the_stretches_the_source_lacks_are_listed(self) -> None:
+        route = routes.Route()
+        route.breaks.append(("A", "B"))
+        route.unreached.append(("B", "C"))
+        net = tracks.Network(rails.build([], []), {"東線": route}, {}, {})
+        self.assertEqual(tracks.faults(net), ["東線: no track from A to B", "東線: no branch from B to C"])
+
     def test_an_end_that_is_not_on_the_platform_stays(self) -> None:
         track = rails.build([MAIN[2]], [PLATFORMS[1]])
         points = [(135.5, 35.0), (135.6, 35.0)]

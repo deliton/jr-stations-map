@@ -61,6 +61,33 @@ struct LaneSpreadTests {
         #expect(path.spread(LaneSpread(spacing: 10)).id == "a")
     }
 
+    @Test func linesOnOneTrackAreDrawnApart() {
+        let track = Self.track([(0, 0), (1000, 0)])
+        let drawn = [-0.5, 0.5].map { lane in
+            LinePath(
+                id: "\(lane)", lineID: "a", color: .blue, coordinates: track, lanes: [LaneMark(start: 0, lane: lane)]
+            ).spread(LaneSpread(spacing: 10))
+        }
+        #expect(Set(drawn.map(\.id)).isDisjoint(with: ["-0.5", "0.5"]))
+        let sides = drawn.map { Self.metres($0.coordinates).map(\.y) }
+        #expect(sides[0].allSatisfy { abs($0 - 5) < 0.01 })
+        #expect(sides[1].allSatisfy { abs($0 + 5) < 0.01 })
+    }
+
+    @Test func spacingHoldsUntilTheZoomHasReallyChanged() {
+        let region = { (span: Double) in
+            MKCoordinateRegion(
+                center: StationMapDefaults.start.center,
+                span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span)
+            )
+        }
+        let first = LaneSpread(spacing: 0).following(region(0.02), width: 400)
+        #expect(first == LaneSpread(region: region(0.02), width: 400))
+        #expect(first.following(region(0.0205), width: 400) == first)
+        #expect(first.following(region(0.06), width: 400) == LaneSpread(region: region(0.06), width: 400))
+        #expect(first.following(region(0.06), width: 0) == first)
+    }
+
     @Test func aRepeatedPointDoesNotBreakTheLine() {
         let track = Self.track([(0, 0), (500, 0), (500, 0), (1000, 0)])
         let moved = Self.metres(LaneSpread(spacing: 10).apply(track, lanes: [LaneMark(start: 0, lane: 1)]))
