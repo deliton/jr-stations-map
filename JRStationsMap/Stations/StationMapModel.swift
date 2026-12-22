@@ -49,6 +49,7 @@ final class StationMapModel {
     private(set) var showsLinks = false
     private(set) var weight = LineWeight(line: LineWeight.opening.line)
     private(set) var status: MapStatus
+    var heading = 0.0
     @ObservationIgnored var size = StationMapDefaults.size
     @ObservationIgnored private var tracks: [String: LinePath] = [:]
     @ObservationIgnored private var spreadTracks: [String: LinePath] = [:]
