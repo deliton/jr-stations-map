@@ -9,7 +9,9 @@ struct StationScreen: View {
         LoadingView(
             load: { [store, id] in try await StationContent.load(id: id, from: store) },
             isAnimated: isAnimated,
-            content: { StationOverview(content: $0, isAnimated: isAnimated) },
+            content: { content in
+                StationJourneyView(journey: StationJourney(content: content, store: store), isAnimated: isAnimated)
+            },
             placeholder: { StationSkeleton() }
         )
         .background(Color(.bgPage))
@@ -22,13 +24,18 @@ struct StationOverview: View {
     var isAnimated = true
     @State private var lines: [StationLineItem]
     @State private var section: String
+    @State private var walk: StationWalk
     @Environment(Router.self) private var router
 
-    init(content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id) {
+    init(
+        content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id,
+        walk: StationWalk? = nil
+    ) {
         self.content = content
         self.isAnimated = isAnimated
         _lines = State(initialValue: content.lines)
         _section = State(initialValue: section)
+        _walk = State(initialValue: walk ?? .alone(content))
     }
 
     private var detail: StationDetail { content.detail }
@@ -36,7 +43,7 @@ struct StationOverview: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
-                StationPhotoHero(photos: detail.photos)
+                StationPhotoHero(photos: detail.photos, stretch: walk.page.pin.stretch)
                 TitleBlock(
                     eyebrow: StationFacts.eyebrow(for: detail),
                     name: detail.summary.name,
@@ -50,8 +57,9 @@ struct StationOverview: View {
                     .padding(.horizontal, Space.pt16)
                     .reveal(order: 3, isAnimated: isAnimated)
             }
-            .padding(.bottom, Space.pt40)
+            .padding(.bottom, Space.pt40 + walk.page.pin.filler)
         }
+        .modifier(PinnedPage(pin: walk.page.pin))
         .background(Color(.bgPage))
         .ignoresSafeArea(edges: .top)
         .accessibilityIdentifier("station.\(detail.id)")
@@ -74,7 +82,7 @@ struct StationOverview: View {
 
     private var overview: some View {
         VStack(alignment: .leading, spacing: Space.pt24) {
-            let stats = StationFacts.stats(for: detail, lineCount: lines.count)
+            let stats = StationFacts.stats(for: detail, lineCount: content.ownLineCount)
             if !stats.isEmpty {
                 StatGrid(stats: stats)
                     .accessibilityElement(children: .contain)
@@ -84,7 +92,9 @@ struct StationOverview: View {
                 StationLinesSection(
                     lines: $lines,
                     otherLines: StationFacts.otherLines(detail.otherLines),
-                    onOpen: router.open(stop:)
+                    open: walk.openLines,
+                    onDepart: walk.journey.prepare,
+                    onLeave: leave
                 )
             }
             StationAboutSection(about: detail.about, fact: content.fact)
@@ -147,6 +157,14 @@ extension StationOverview {
 
     func showExplore() {
         section = Segment.explore.id
+    }
+
+    func leave(by departure: StationDeparture) async -> Bool {
+        if await walk.leave(by: departure) {
+            return true
+        }
+        router.open(stop: departure.stop)
+        return false
     }
 }
 

@@ -44,45 +44,10 @@ struct StationOverviewTests {
         #expect(router.path == [.station("Q801046"), .station(stop.station.id)])
     }
 
-    @Test func stepButtonsAndStopsAct() throws {
-        let item = try #require(StationSample.lines.first)
-        let stretch = Box(item.stretch)
-        let view = LineStretchView(lineID: item.id, color: item.color, stretch: stretch.binding, onOpen: { _ in })
-        view.forward()
-        #expect(stretch.value.focus == 2)
-        view.back()
-        #expect(stretch.value.focus == 1)
-        var opened: [String] = []
-        let slot = try #require(item.stretch.slots.last)
-        StretchSlotView(slot: slot, color: item.color) { opened.append($0.station.id) }.open()
-        let empty = StretchSlotView(
-            slot: StretchSlot(role: .next, stop: nil, hasLineBefore: false, hasLineAfter: false, isHere: false),
-            color: item.color
-        ) { opened.append($0.station.id) }
-        empty.open()
-        #expect(opened == [slot.stop?.station.id])
-    }
-
-    @Test func stretchesAtBothEndsRender() async throws {
-        let item = try #require(StationSample.lines.first)
-        var end = item.stretch
-        for _ in 0..<5 {
-            end.stepForward()
-        }
-        var start = item.stretch
-        start.stepBack()
-        let window = try Host.show(
-            VStack {
-                LineStretchView(lineID: "end", color: item.color, stretch: .constant(end)) { _ in }
-                LineStretchView(lineID: "start", color: item.color, stretch: .constant(start)) { _ in }
-            }
-        )
-        try await Host.settle()
-        window.isHidden = true
-    }
-
     @Test func linesSectionOpensAndClosesRows() {
-        let section = StationLinesSection(lines: .constant(StationSample.lines), otherLines: nil) { _ in }
+        let section = StationLinesSection(
+            lines: .constant(StationSample.lines), otherLines: nil, onDepart: { _ in }, onLeave: { _ in true }
+        )
         section.setOpen("jr-kyoto", true)
         section.setOpen("jr-kyoto", false)
         let binding = section.openBinding("nara")

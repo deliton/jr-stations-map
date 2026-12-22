@@ -2,17 +2,19 @@ import SwiftUI
 
 struct StationPhotoHero: View {
     let photos: [Photo]
+    let stretch: CGFloat
     @State private var current: Int
 
-    init(photos: [Photo]) {
+    init(photos: [Photo], stretch: CGFloat = 0) {
         self.photos = photos
+        self.stretch = stretch
         _current = State(initialValue: 0)
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt8) {
             PhotoPages(photos: photos, selection: $current)
-                .frame(height: 260)
+                .frame(height: 260 + stretch)
                 .frame(maxWidth: .infinity)
                 .clipped()
                 .overlay(alignment: .bottomTrailing) {
