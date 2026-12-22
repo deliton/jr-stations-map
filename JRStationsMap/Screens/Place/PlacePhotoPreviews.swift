@@ -34,7 +34,10 @@ enum PlacePhotoSample {
 
 #Preview("Place · Photo shapes") {
     PlaceOverview(content: PlacePhotoSample.fivePhotosAndALongName, isAnimated: false, showsMap: false)
-        .screenChrome()
+        .overlay(alignment: .topLeading) {
+            JRIconButton(icon: .back, label: "戻る", kind: .floating) {}
+                .padding(.horizontal, Space.pt16)
+        }
         .environment(Router())
         .environment(\.photoStore, DrawnPhoto.store)
         .snapshot(delay: 0.5)
