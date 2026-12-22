@@ -1,0 +1,20 @@
+name: Map probe
+on:
+  push:
+    branches: [feature/line-alignment-gag5dh]
+    paths: ["probe/**"]
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: probe
+      - run: swiftc -O probe/shots.swift -o /tmp/shots && /tmp/shots
+      - uses: actions/upload-artifact@v7
+        with:
+          name: shots
+          path: build/shots
