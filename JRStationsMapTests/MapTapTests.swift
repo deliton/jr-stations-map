@@ -1,0 +1,65 @@
+import MapKit
+import SwiftUI
+import Testing
+
+@testable import JRStationsMap
+
+@MainActor
+struct MapTapTests {
+    static let yurakucho = "Q801655"
+
+    static func model() -> StationMapModel {
+        let model = StationMapModel.bundled()
+        let span = MKCoordinateSpan(latitudeDelta: 0.05, longitudeDelta: 0.05)
+        let center = LocationFixtures.yurakucho.coordinate.point
+        model.show(MKCoordinateRegion(center: center, span: span), scale: 1_750_000)
+        return model
+    }
+
+    static func map(
+        _ model: StationMapModel, fix: UserFix?, showsStations: Bool = true, chosen: Box<[String]>
+    ) -> StationMapView {
+        StationMapView(
+            model: model, locator: MapLocator(), fix: fix, selected: nil, showsStations: showsStations,
+            places: MapPlacePins(places: [], selectedID: nil) { _ in },
+            onSelect: { chosen.value.append($0) }, onSettle: { _ in }, onMove: {}, motion: ShinkansenMotion()
+        )
+    }
+
+    @Test func aTapOnThePositionDotSelectsTheStationUnderIt() throws {
+        let model = Self.model()
+        let station = try #require(model.stations.first { $0.id == Self.yurakucho })
+        let fix = UserFix(coordinate: station.place, accuracyMeters: 10)
+        let chosen = Box<[String]>([])
+        Self.map(model, fix: fix, showsStations: false, chosen: chosen).selectStation(underPositionAt: .zero)
+        Self.map(model, fix: nil, chosen: chosen).selectStation(underPositionAt: .zero)
+        #expect(chosen.value.isEmpty)
+        let map = Self.map(model, fix: fix, chosen: chosen)
+        map.selectStation(underPositionAt: CGPoint(x: 0, y: 5000))
+        #expect(chosen.value.isEmpty)
+        map.selectStation(underPositionAt: .zero)
+        #expect(chosen.value == [Self.yurakucho])
+        #expect(map.nearest(to: station, at: CGPoint(x: 2, y: 2)) == Self.yurakucho)
+        #expect(map.nearest(to: station, at: CGPoint(x: 0, y: 5000)) == nil)
+    }
+
+    @Test func aTapIsMeasuredFromTheMiddleOfWhatWasTouched() {
+        let touched = Box<[CGPoint]>([])
+        let dot = UserMapContent(fix: nil) { touched.value.append($0) }
+        dot.tap(CGPoint(x: Size.icon / 2 + 3, y: Size.icon / 2))
+        let station = StationRecord(id: "a", title: "A", latitude: 35, longitude: 135)
+        let nearest: (StationRecord, CGPoint) -> String? = { _, offset in
+            touched.value.append(offset)
+            return "b"
+        }
+        let chosen = Box<[String]>([])
+        let choose: (String) -> Void = { chosen.value.append($0) }
+        StationMapMarker(station: station, hub: nil, nearest: nearest, onSelect: choose)
+            .tap(CGPoint(x: Size.hit / 2, y: Size.hit / 2 - 4))
+        StationMapMarker(station: station, hub: StationSample.hub(lines: 1), nearest: nearest, onSelect: choose)
+            .tap(CGPoint(x: Size.hub / 2, y: StationHub.height / 2))
+        StationMapMarker(station: station, hub: nil, onSelect: choose).tap(.zero)
+        #expect(touched.value == [CGPoint(x: 3, y: 0), CGPoint(x: 0, y: -4), .zero])
+        #expect(chosen.value == ["b", "b", "a"])
+    }
+}

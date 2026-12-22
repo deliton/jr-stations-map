@@ -139,7 +139,7 @@ struct LineLookTests {
         #expect(model.station(at: offset, from: shimbashi, keeping: [])?.id != "Q801655")
         let marker = StationMapMarker(
             station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), hub: nil,
-            nearest: { $0.x > 0 ? "b" : nil }, onSelect: { #expect($0 == "b") }
+            nearest: { $1.x > 0 ? "b" : nil }, onSelect: { #expect($0 == "b") }
         )
         marker.touch(CGPoint(x: 5, y: 0))
     }

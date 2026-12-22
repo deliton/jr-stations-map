@@ -133,7 +133,7 @@ struct MapPlacesTests {
         await picker.places.show(Self.close, around: [], project: project)
         let pin = try #require(picker.places.pins.first)
         picker.showsArea = true
-        picker.togglePlace(pin.id, project: project)
+        picker.placeToggle(by: project)(pin.id)
         #expect(!picker.showsArea)
         #expect(picker.places.selected == pin)
         picker.select("Q801046")

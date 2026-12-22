@@ -162,9 +162,9 @@ struct MapHomeView: View {
             selected: picker.marked,
             keptIDs: keptIDs,
             showsStations: showsStations,
-            places: MapPlacePins(places: places.pins, selectedID: places.selected?.id) { id in
-                picker.togglePlace(id, project: project)
-            },
+            places: MapPlacePins(
+                places: places.pins, selectedID: places.selected?.id, onSelect: picker.placeToggle(by: project)
+            ),
             onSelect: picker.select,
             onSettle: { settled in
                 camera = settled

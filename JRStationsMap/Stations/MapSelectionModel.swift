@@ -48,6 +48,10 @@ final class MapSelectionModel {
         closeArea()
     }
 
+    func placeToggle(by project: @escaping MapPlacesModel.Projection) -> (String) -> Void {
+        { self.togglePlace($0, project: project) }
+    }
+
     func toggleArea() {
         places.deselect()
         showsArea.toggle()

@@ -51,11 +51,11 @@ struct StationMapView: View {
         .overlay(alignment: .top) { statusLabel }
     }
 
-    private func nearest(to station: StationRecord, at offset: CGPoint) -> String? {
+    func nearest(to station: StationRecord, at offset: CGPoint) -> String? {
         model.station(at: offset, from: station.place, keeping: keptIDs)?.id
     }
 
-    private func selectStation(underPositionAt offset: CGPoint) {
+    func selectStation(underPositionAt offset: CGPoint) {
         guard showsStations, let place = fix?.coordinate else { return }
         guard let station = model.station(at: offset, from: place, keeping: keptIDs) else { return }
         onSelect(station.id)
@@ -112,7 +112,7 @@ struct UserMapContent: MapContent {
                     UserLocationMarker()
                         .frame(width: Size.icon, height: Size.icon)
                         .contentShape(.interaction, Rectangle())
-                        .onTapGesture { onTap(CGPoint(x: $0.x - Size.icon / 2, y: $0.y - Size.icon / 2)) }
+                        .onTapGesture(perform: tap)
                         .accessibilityIdentifier("map.user")
                 }
                 .annotationTitles(.hidden)
@@ -122,6 +122,10 @@ struct UserMapContent: MapContent {
                     .stroke(Color(.accent), lineWidth: 1)
             }
         }
+    }
+
+    func tap(_ point: CGPoint) {
+        onTap(CGPoint(x: point.x - Size.icon / 2, y: point.y - Size.icon / 2))
     }
 }
 
@@ -136,7 +140,7 @@ struct StationMarkers: MapContent {
                 StationMapMarker(
                     station: station, hub: marks.selected?.hub(at: station.id), dot: marks.dot,
                     labelIsAbove: marks.labelIsAbove, tag: marks.tagged[station.id],
-                    nearest: { nearest(station, $0) }, onSelect: onSelect
+                    nearest: nearest, onSelect: onSelect
                 )
             }
             .annotationTitles(marks.selected?.id == station.id ? .hidden : .automatic)
@@ -150,7 +154,7 @@ struct StationMapMarker: View {
     var dot = Size.stationDot
     var labelIsAbove = false
     var tag: TagSide?
-    var nearest: (CGPoint) -> String? = { _ in nil }
+    var nearest: ((StationRecord, CGPoint) -> String?)?
     let onSelect: (String) -> Void
 
     private var frame: CGSize {
@@ -162,7 +166,7 @@ struct StationMapMarker: View {
             StationDot(color: station.pinColor, diameter: dot)
                 .shinkansenStop(station.isShinkansenStop, tag: tag, radius: dot / 2)
         }
-        .onTapGesture { touch(CGPoint(x: $0.x - frame.width / 2, y: $0.y - frame.height / 2)) }
+        .onTapGesture(perform: tap)
         .accessibilityElement(children: .ignore)
         .contentShape(.accessibility, Ellipse())
         .accessibilityLabel(station.title)
@@ -172,8 +176,12 @@ struct StationMapMarker: View {
         .accessibilityIdentifier("map.station.\(station.id)")
     }
 
+    func tap(_ point: CGPoint) {
+        touch(CGPoint(x: point.x - frame.width / 2, y: point.y - frame.height / 2))
+    }
+
     func touch(_ offset: CGPoint) {
-        onSelect(nearest(offset) ?? station.id)
+        onSelect(nearest?(station, offset) ?? station.id)
     }
 
     func select() {
