@@ -16,7 +16,7 @@ struct SelectedStation: Equatable {
     init(_ detail: StationDetail) {
         self.init(
             id: detail.id, name: detail.summary.name.withoutStation, coordinate: detail.summary.coordinate,
-            lines: detail.lines.map { RailLine($0.line) }
+            lines: SearchMeta.chips(detail.lines.map(\.line))
         )
     }
 
