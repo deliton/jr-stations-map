@@ -48,16 +48,18 @@ struct StationMapView: View {
         } action: {
             model.size = $0
         }
-        .overlay(alignment: .top) {
-            Text(String(localized: model.status.text))
-                .jrTextStyle(.status)
-                .foregroundStyle(Color(.onFloating))
-                .padding(.vertical, Space.pt8)
-                .padding(.horizontal, Space.pt14)
-                .background(Color(.floating), in: Capsule())
-                .padding(.top, Space.pt8)
-                .accessibilityIdentifier("map.status")
-        }
+        .overlay(alignment: .top) { statusLabel }
+    }
+
+    private var statusLabel: some View {
+        Text(String(localized: model.status.text))
+            .jrTextStyle(.status)
+            .foregroundStyle(Color(.onFloating))
+            .padding(.vertical, Space.pt8)
+            .padding(.horizontal, Space.pt14)
+            .background(Color(.floating), in: Capsule())
+            .padding(.top, Space.pt8)
+            .accessibilityIdentifier("map.status")
     }
 
     private var scale: Double? {
