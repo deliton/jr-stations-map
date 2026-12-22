@@ -7,16 +7,33 @@ import SwiftUI
 final class MapLocator {
     static let reachMeters: Double = 150_000
 
-    var position: MapCameraPosition
+    var position: MapCameraPosition {
+        get {
+            access(keyPath: \.position)
+            return latest
+        }
+        set {
+            latest = newValue
+            isAhead = true
+        }
+    }
     var notice: LocationNotice?
     private(set) var nearestID: String?
     private var openedID: String?
     private var isOpening = true
     private var isWaiting = false
     private var glide: Animation?
+    @ObservationIgnored private var latest = MapCameraPosition.region(StationMapDefaults.start)
+    @ObservationIgnored private var isAhead = false
 
-    init() {
-        position = .region(StationMapDefaults.start)
+    func settle() {
+        guard isAhead else { return }
+        move(to: latest)
+    }
+
+    private func move(to next: MapCameraPosition) {
+        withMutation(keyPath: \.position) { latest = next }
+        isAhead = false
     }
 
     func update(_ fix: UserFix?, store: (any StationStore)?, picker: MapSelectionModel) async {
@@ -66,7 +83,7 @@ final class MapLocator {
         }
         let region = MapFraming.region(
             around: fix.coordinate, showing: station.station.coordinate, accuracy: fix.accuracyMeters)
-        withAnimation(glide) { position = .region(region) }
+        withAnimation(glide) { move(to: .region(region)) }
         await picker.arrive(at: station.id)
     }
 
@@ -78,9 +95,9 @@ final class MapLocator {
         isOpening = !fix.isExact
         guard let station, station.id != openedID, openedID == nil || fix.isExact else { return }
         openedID = station.id
-        position = .region(
-            MapFraming.region(
-                around: station.station.coordinate, showing: fix.coordinate, accuracy: fix.accuracyMeters))
+        let region = MapFraming.region(
+            around: station.station.coordinate, showing: fix.coordinate, accuracy: fix.accuracyMeters)
+        move(to: .region(region))
         await picker.arrive(at: station.id)
     }
 }

@@ -44,7 +44,7 @@ struct StationHub: View {
     static let height = 2 * (top + StationHubLabel.height)
 
     let station: SelectedStation
-    var labelIsAbove = false
+    let labelIsAbove: Bool
 
     var body: some View {
         ZStack {

@@ -60,7 +60,7 @@ final class LocationUITests: XCTestCase {
         let status = app.staticTexts["map.status"]
         for (scale, velocity) in [(0.6, -1.0), (1.6, 1.0)] {
             let count = status.label
-            app.maps.firstMatch.pinch(withScale: scale, velocity: velocity)
+            station.pinch(withScale: scale, velocity: velocity)
             pause(3)
             log.append("zoom \(scale): sheet \(name.label), \(count) to \(status.label)")
             if status.label == count { problems.append("zoom \(scale) did not move the map") }

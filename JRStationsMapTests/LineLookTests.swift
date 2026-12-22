@@ -115,6 +115,44 @@ struct LineLookTests {
     }
 
     @MainActor
+    @Test func aTouchWithinReachOfTwoStationsChoosesTheNearer() throws {
+        let model = StationMapModel.bundled()
+        let ginza = Coordinate(latitude: 35.671, longitude: 139.761)
+        let span = MKCoordinateSpan(latitudeDelta: 0.05, longitudeDelta: 0.05)
+        let scale = 1_100_000.0
+        model.show(MKCoordinateRegion(center: ginza.point, span: span), scale: scale)
+        let both: Set = ["Q801436", "Q801655"]
+        let pins = model.pins(keeping: both)
+        let shimbashi = try #require(pins.first { $0.id == "Q801436" }).place
+        let yurakucho = try #require(pins.first { $0.id == "Q801655" }).place
+        let way = (StationDensity.position(yurakucho) - StationDensity.position(shimbashi)) * scale
+        for (share, nearer) in [(0.45, "Q801436"), (0.55, "Q801655")] {
+            let touch = CGPoint(x: way.x * share, y: way.y * share)
+            #expect(model.station(at: touch, from: shimbashi, keeping: both)?.id == nearer)
+        }
+    }
+
+    @MainActor
+    @Test func farOutTheMapDrawsItsLinesInOneColorEach() async throws {
+        let model = StationMapModel.bundled()
+        model.show(StationDatabaseTests.japan)
+        let local = model.lines.filter { $0.kind == .conventional }
+        #expect(!local.isEmpty)
+        #expect(local.allSatisfy(\.shades.isEmpty))
+        let settled = Box(false)
+        let map = Map(initialPosition: .region(StationDatabaseTests.japan)) {
+            RailLines(lines: model.lines, weight: model.weight)
+        }
+        .onMapCameraChange(frequency: .onEnd) { _ in settled.value = true }
+        let window = try Host.show(map)
+        for _ in 0..<20 where !settled.value {
+            try await Host.settle()
+        }
+        #expect(settled.value)
+        window.isHidden = true
+    }
+
+    @MainActor
     @Test func aTouchChoosesTheStationNearestToIt() throws {
         let model = StationMapModel.bundled()
         let ginza = Coordinate(latitude: 35.671, longitude: 139.761)

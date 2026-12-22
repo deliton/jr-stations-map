@@ -192,7 +192,7 @@ struct MapHomeTests {
         for language in ["ja_JP", "en_US"] {
             let locale = Locale(identifier: language)
             let sheet = MapStationSheet(selection: selection, isNearest: true, trip: StationSample.trip) { _ in }
-            #expect(Self.height(sheet, locale) <= Self.height(StationSheetReserve(), locale), "\(language)")
+            #expect(Self.height(sheet, locale) <= Self.height(StationSheetReserve { _ in }, locale), "\(language)")
         }
     }
 

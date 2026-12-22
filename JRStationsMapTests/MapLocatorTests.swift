@@ -163,6 +163,32 @@ struct MapLocatorTests {
         MapHomeView(map: map, store: library, open: { _ in }).locate()
     }
 
+    @Test func aGestureDoesNotRedrawTheMapUntilItEnds() async throws {
+        let redraws = Box(0)
+        let watch = {
+            withObservationTracking {
+                _ = locator.position
+            } onChange: {
+                MainActor.assumeIsolated { redraws.value += 1 }
+            }
+        }
+        watch()
+        locator.settle()
+        #expect(redraws.value == 0)
+        locator.position = .automatic
+        #expect(locator.position == .automatic)
+        #expect(redraws.value == 0)
+        locator.settle()
+        #expect(redraws.value == 1)
+        #expect(locator.position == .automatic)
+        watch()
+        locator.settle()
+        #expect(redraws.value == 1)
+        await locator.update(LocationFixtures.nara, store: library, picker: picker)
+        #expect(redraws.value == 2)
+        #expect(locator.position.region != nil)
+    }
+
     private var isOnKyoto: Bool {
         locator.position.region?.center.latitude == StationMapDefaults.start.center.latitude
     }

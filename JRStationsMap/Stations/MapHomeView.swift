@@ -44,7 +44,7 @@ struct MapHomeView: View {
         .onChange(of: picker.marked, arrange)
         .onChange(of: location?.fix, arrange)
         .safeAreaInset(edge: .top) { controls }
-        .safeAreaInset(edge: .bottom, spacing: 0) { StationSheetReserve() }
+        .safeAreaInset(edge: .bottom, spacing: 0) { StationSheetReserve(onOpen: open) }
         .overlay(alignment: .bottom) { panel }
         .onGeometryChange(for: CGFloat.self) {
             $0.size.height + $0.safeAreaInsets.top

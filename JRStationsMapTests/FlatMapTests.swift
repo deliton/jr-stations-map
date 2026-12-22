@@ -96,7 +96,7 @@ struct FlatMapTests {
         #expect(abs(camera.heading - heading) < 1)
         let flat = try #require(FlatMap(camera, size: size.value))
         try Self.compare(
-            flat, with: { proxy.convert($0.point, to: .global) }, "rect \(camera.rect.size), size \(size.value)"
+            flat, with: MapHomeView.projection(proxy), "rect \(camera.rect.size), size \(size.value)"
         )
         window.isHidden = true
     }

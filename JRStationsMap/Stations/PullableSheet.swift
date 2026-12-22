@@ -26,8 +26,8 @@ struct PullableSheet: ViewModifier {
             }
             .opacity(1 - pull.reveal)
             .padding(.bottom, pull.lift)
+            .background { SheetPan(onDrag: follow).ignoresSafeArea(edges: .bottom) }
             .background { ground }
-            .gesture(SheetPan(onDrag: follow))
             .padding(.top, -pull.lift)
             .padding(.bottom, -pull.drop)
             .onChange(of: full, initial: true) { pull.full = full }
@@ -70,28 +70,47 @@ struct PullableSheet: ViewModifier {
     }
 }
 
-struct SheetPan: UIGestureRecognizerRepresentable {
+struct SheetPan: UIViewRepresentable {
     let onDrag: (SheetDrag) -> Void
 
-    func makeCoordinator(converter: CoordinateSpaceConverter) -> SheetPanTracker {
+    func makeCoordinator() -> SheetPanTracker {
         SheetPanTracker(onDrag: onDrag)
     }
 
-    func makeUIGestureRecognizer(context: Context) -> UIPanGestureRecognizer {
-        let pan = UIPanGestureRecognizer(target: context.coordinator, action: #selector(SheetPanTracker.track))
-        pan.maximumNumberOfTouches = 1
-        pan.delegate = context.coordinator
-        return pan
+    func makeUIView(context: Context) -> SheetPanArea {
+        let area = SheetPanArea()
+        area.pan.addTarget(context.coordinator, action: #selector(SheetPanTracker.track))
+        area.pan.maximumNumberOfTouches = 1
+        area.pan.delegate = context.coordinator
+        context.coordinator.area = area
+        return area
     }
 
-    func updateUIGestureRecognizer(_ recognizer: UIPanGestureRecognizer, context: Context) {
+    func updateUIView(_ area: SheetPanArea, context: Context) {
         context.coordinator.onDrag = onDrag
+    }
+}
+
+final class SheetPanArea: UIView {
+    let pan = UIPanGestureRecognizer()
+
+    override func didMoveToWindow() {
+        super.didMoveToWindow()
+        pan.view?.removeGestureRecognizer(pan)
+        screen?.addGestureRecognizer(pan)
+    }
+
+    private var screen: UIView? {
+        guard window != nil else { return nil }
+        let above = sequence(first: self as UIResponder) { $0.next }
+        return above.lazy.compactMap { $0 as? UIViewController }.first?.view
     }
 }
 
 @MainActor
 final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
     var onDrag: (SheetDrag) -> Void
+    weak var area: UIView?
 
     init(onDrag: @escaping (SheetDrag) -> Void) {
         self.onDrag = onDrag
@@ -104,6 +123,11 @@ final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
         case .ended: onDrag(.ended(-pan.translation(in: nil).y, speed: -pan.velocity(in: nil).y))
         default: onDrag(.cancelled)
         }
+    }
+
+    func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+        guard let area else { return false }
+        return area.bounds.contains(touch.location(in: area))
     }
 
     func gestureRecognizerShouldBegin(_ recognizer: UIGestureRecognizer) -> Bool {

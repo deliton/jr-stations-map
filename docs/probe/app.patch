@@ -1,13 +1,34 @@
+diff --git a/JRStationsMap/Stations/MapLocator.swift b/JRStationsMap/Stations/MapLocator.swift
+index 684ce029..c64bdf2e 100644
+--- a/JRStationsMap/Stations/MapLocator.swift
++++ b/JRStationsMap/Stations/MapLocator.swift
+@@ -14,6 +14,7 @@ final class MapLocator {
+         }
+         set {
+             latest = newValue
++            TouchProbe.say("position set byUser \(newValue.positionedByUser)")
+             isAhead = true
+         }
+     }
 diff --git a/JRStationsMap/Stations/StationMapView.swift b/JRStationsMap/Stations/StationMapView.swift
-index 25afd6e2..7901d16f 100644
+index 75c13d83..f4404624 100644
 --- a/JRStationsMap/Stations/StationMapView.swift
 +++ b/JRStationsMap/Stations/StationMapView.swift
-@@ -31,11 +31,14 @@ struct StationMapView: View {
+@@ -15,6 +15,7 @@ struct StationMapView: View {
+     var proxy: MapProxy?
+ 
+     var body: some View {
++        let _ = TouchProbe.say("map body")
+         Map(position: $locator.position) {
+             RailLines(lines: model.lines, weight: model.weight)
+             places
+@@ -31,12 +32,15 @@ struct StationMapView: View {
          .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
          .onMapCameraChange(frequency: .onEnd) { context in
-             model.heading = context.camera.heading
+             locator.settle()
 +            TouchProbe.start()
 +            TouchProbe.say("camera end \(context.region.center.latitude), \(context.region.center.longitude) span \(context.region.span.longitudeDelta) byUser \(locator.position.positionedByUser)")
+             model.heading = context.camera.heading
              model.show(context.region, scale: scale)
              onSettle(SettledCamera(context))
          }
@@ -100,7 +121,7 @@ index 00000000..bfbbe734
 +    }
 +}
 diff --git a/JRStationsMapUITests/LocationUITests.swift b/JRStationsMapUITests/LocationUITests.swift
-index a8100135..1be9d6ad 100644
+index 951fdc95..600f10b6 100644
 --- a/JRStationsMapUITests/LocationUITests.swift
 +++ b/JRStationsMapUITests/LocationUITests.swift
 @@ -48,6 +48,7 @@ final class LocationUITests: XCTestCase {
@@ -116,7 +137,7 @@ index a8100135..1be9d6ad 100644
          for (scale, velocity) in [(0.6, -1.0), (1.6, 1.0)] {
              let count = status.label
 +            NSLog("%@", "JRPROBE test pinch \(scale)")
-             app.maps.firstMatch.pinch(withScale: scale, velocity: velocity)
+             station.pinch(withScale: scale, velocity: velocity)
              pause(3)
              log.append("zoom \(scale): sheet \(name.label), \(count) to \(status.label)")
 diff --git a/JRStationsMapUITests/MapPlacesUITests.swift b/JRStationsMapUITests/MapPlacesUITests.swift

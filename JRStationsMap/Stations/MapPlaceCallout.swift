@@ -103,13 +103,14 @@ struct CalloutPreviewRow: View {
     static let size = CGSize(width: 375, height: 200)
 
     let tip: CGPoint
+    let onOpen: (String) -> Void
 
     var body: some View {
         ZStack(alignment: .topLeading) {
-            MapPlaceButton(place: MapPlaceSample.toji, isSelected: true) { _ in }
+            MapPlaceButton(place: MapPlaceSample.toji, isSelected: true, onSelect: onOpen)
                 .offset(x: tip.x - MapPinLayout.pinBox.width / 2, y: tip.y - MapPinLayout.pinBox.height)
             if let spot = CalloutSpot(tip: tip, in: Self.size) {
-                MapPlaceCallout(place: MapPlaceSample.toji, spot: spot) { _ in }
+                MapPlaceCallout(place: MapPlaceSample.toji, spot: spot, onOpen: onOpen)
             }
         }
         .frame(width: Self.size.width, height: Self.size.height)
@@ -119,10 +120,10 @@ struct CalloutPreviewRow: View {
 #Preview("Map · Place callout at the edges", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map, inset: 0) {
         VStack(spacing: 0) {
-            CalloutPreviewRow(tip: CGPoint(x: 34, y: 180))
-            CalloutPreviewRow(tip: CGPoint(x: 340, y: 180))
-            CalloutPreviewRow(tip: CGPoint(x: 187, y: 60))
-            CalloutPreviewRow(tip: CGPoint(x: 34, y: 60))
+            CalloutPreviewRow(tip: CGPoint(x: 34, y: 180)) { _ in }
+            CalloutPreviewRow(tip: CGPoint(x: 340, y: 180)) { _ in }
+            CalloutPreviewRow(tip: CGPoint(x: 187, y: 60)) { _ in }
+            CalloutPreviewRow(tip: CGPoint(x: 34, y: 60)) { _ in }
         }
     }
 }

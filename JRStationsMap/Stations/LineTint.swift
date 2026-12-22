@@ -63,7 +63,7 @@ struct LineTint: Equatable {
 
     static func turn(_ hue: Double, toward targets: [Double], by limit: Double) -> Double {
         let ways = targets.map { ($0 - hue).remainder(dividingBy: 360) }
-        let nearest = ways.min { abs($0) < abs($1) } ?? 0
+        let nearest = ways.reduce(.infinity) { abs($1) < abs($0) ? $1 : $0 }
         return hue + max(-limit, min(limit, nearest))
     }
 }

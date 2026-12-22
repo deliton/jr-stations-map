@@ -30,6 +30,7 @@ struct StationMapView: View {
         }
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
+            locator.settle()
             model.heading = context.camera.heading
             model.show(context.region, scale: scale)
             onSettle(SettledCamera(context))

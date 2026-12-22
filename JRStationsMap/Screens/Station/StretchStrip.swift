@@ -10,7 +10,7 @@ struct StripLayout: Layout {
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) -> CGSize {
         let width = proposal.replacingUnspecifiedDimensions().width
         let slot = ProposedViewSize(width: width / Self.slots, height: nil)
-        return CGSize(width: width, height: subviews.map { $0.sizeThatFits(slot).height }.max() ?? 0)
+        return CGSize(width: width, height: subviews.map { $0.sizeThatFits(slot).height }.reduce(0, max))
     }
 
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout Void) {

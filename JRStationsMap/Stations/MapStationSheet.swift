@@ -138,8 +138,10 @@ struct StationSheetLines: View {
 }
 
 struct StationSheetReserve: View {
+    let onOpen: (Route) -> Void
+
     var body: some View {
-        MapStationSheet(selection: StationSample.tallest, isNearest: true, trip: StationSample.trip) { _ in }
+        MapStationSheet(selection: StationSample.tallest, isNearest: true, trip: StationSample.trip, onOpen: onOpen)
             .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
             .hidden()
             .allowsHitTesting(false)
