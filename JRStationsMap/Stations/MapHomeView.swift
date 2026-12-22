@@ -29,7 +29,7 @@ struct MapHomeView: View {
             model: map,
             locator: locator,
             fix: location?.fix,
-            selectedID: picker.pinnedID,
+            selectedID: picker.selectedID,
             showsStations: showsStations,
             onSelect: picker.select,
             onSettle: picker.settle
