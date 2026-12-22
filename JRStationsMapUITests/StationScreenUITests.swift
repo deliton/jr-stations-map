@@ -28,10 +28,11 @@ final class StationScreenUITests: XCTestCase {
         app.launch()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
         XCTAssertTrue(app.buttons["screen.back"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.buttons["screen.back.first"].label, app.buttons["screen.back"].label)
 
-        let either = NSPredicate(format: "identifier IN %@", ["screen.back", "station.Q801046"])
+        let either = NSPredicate(format: "identifier IN %@", ["screen.back.first", "station.Q801046", "screen.back"])
         let read = app.descendants(matching: .any).matching(either).allElementsBoundByIndex.map(\.identifier)
-        XCTAssertEqual(read.first, "screen.back", "read in this order: \(read)")
+        XCTAssertEqual(read.first, "screen.back.first", "read in this order: \(read)")
         XCTAssertTrue(read.contains("station.Q801046"))
     }
 

@@ -6,11 +6,19 @@ struct ScreenChrome: ViewModifier {
 
     func body(content: Content) -> some View {
         ZStack(alignment: .topLeading) {
+            Color.clear
+                .frame(width: kind.size, height: kind.size)
+                .accessibilityElement()
+                .accessibilityLabel("戻る")
+                .accessibilityAddTraits(.isButton)
+                .accessibilityAction(.default, router.back)
+                .accessibilitySortPriority(1)
+                .accessibilityIdentifier("screen.back.first")
+                .padding(.horizontal, Space.pt16)
+            content
             JRIconButton(icon: .back, label: "戻る", kind: kind, action: router.back)
                 .padding(.horizontal, Space.pt16)
                 .accessibilityIdentifier("screen.back")
-                .zIndex(1)
-            content
         }
         .toolbar(.hidden, for: .navigationBar)
     }
