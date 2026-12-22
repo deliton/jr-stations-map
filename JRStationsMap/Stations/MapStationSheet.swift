@@ -143,6 +143,7 @@ struct StationSheetReserve: View {
 
 struct MapAreaSheet: View {
     let fact: TownFact
+    var creditsOpen = false
     let onClose: () -> Void
     @Environment(\.locale) private var locale
 
@@ -166,9 +167,7 @@ struct MapAreaSheet: View {
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.textBody))
                 .fixedSize(horizontal: false, vertical: true)
-            if let source = fact.source {
-                SourceCredit(source: source)
-            }
+            CreditsFooter(credits: ScreenCredits(sources: [fact.source].compactMap { $0 }), isOpen: creditsOpen)
         }
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("map.area")
@@ -260,6 +259,15 @@ struct AreaChip: View {
     PreviewPair(ground: .map, inset: 0) {
         if let fact = StationSample.selection.fact {
             MapAreaSheet(fact: fact, onClose: {})
+                .padding(.top, Space.pt40)
+        }
+    }
+}
+
+#Preview("Map · Area sheet, credits open", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map, inset: 0) {
+        if let fact = StationSample.selection.fact {
+            MapAreaSheet(fact: fact, creditsOpen: true, onClose: {})
                 .padding(.top, Space.pt40)
         }
     }

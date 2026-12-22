@@ -13,7 +13,7 @@ struct StationMapView: View {
     let places: MapPlacePins
     let onSelect: (String) -> Void
     let onTap: (CGPoint) -> Void
-    let onSettle: (MKCoordinateRegion, Bool) -> Void
+    let onSettle: (MKCoordinateRegion) -> Void
     let onMove: () -> Void
 
     var body: some View {
@@ -36,9 +36,11 @@ struct StationMapView: View {
         .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region)
-            onSettle(context.region, locator.position.positionedByUser)
+            onSettle(context.region)
         }
         .onMapCameraChange(frequency: .continuous) { _ in onMove() }
+        .simultaneousGesture(DragGesture().onChanged { _ in locator.moveByHand() })
+        .simultaneousGesture(MagnifyGesture().onChanged { _ in locator.moveByHand() })
         .overlay(alignment: .top) {
             Text(String(localized: model.status.text))
                 .jrTextStyle(.status)

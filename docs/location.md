@@ -23,12 +23,12 @@ flowchart TD
     R -->|no| K
     R -->|yes| O[opens on the nearest station with the person in view]
     O --> E{position within 500 m?}
-    E -->|no| F2[corrects itself with a better position]
+    E -->|no| F2[corrects itself once a position within 500 m arrives, unless the map was touched]
     E -->|yes| D[done, later positions only move the marker]
 ```
 
 - The button above the sheet asks for permission the first time, goes back to the person when allowed, points to Settings when denied, and says so when the nearest station is over 150 km away or no position can be found.
-- The station the map opened on stays on the sheet until the person moves the map.
+- A station is selected once on opening: the nearest one, or Kyoto without a usable position. After that only a tap on a station or the button above the sheet selects another. Moving or zooming the map selects nothing, and the sheet stays on the last selected station.
 - With approximate location the map shows a circle instead of a dot, and distances shorter than the uncertainty are left out.
 - Distances over 3,000 km are left out.
 - The walk is the straight line times 1.2 at 80 m a minute, the same rule as the walks in the data. It is left out over 60 minutes and with approximate location.
@@ -38,4 +38,4 @@ Apple Maps downloads the map of the area on screen, as in any app that uses MapK
 
 ## Testing it
 
-`FakeLocationSource` drives `LocationModel` in unit tests. `LocationUITests` answers the real system prompt in the simulator with a simulated position: near a station, denied, and far from Japan. Every other UI test starts with the permission not asked (`AppLaunch.app` resets it), so the map starts on Kyoto.
+`FakeLocationSource` drives `LocationModel` in unit tests. `LocationUITests` drags and pinches the map to prove that nothing gets selected, and answers the real system prompt in the simulator with a simulated position: near a station, denied, and far from Japan. Every other UI test starts with the permission not asked (`AppLaunch.app` resets it), so the map starts on Kyoto.

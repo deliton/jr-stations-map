@@ -41,9 +41,7 @@ struct LineShell: View {
                     LineStopList(group: group, profile: profile, onOpen: router.open)
                 }
                 .reveal(order: 4, isAnimated: isAnimated)
-                if shape.usesShape {
-                    ScreenCreditsFooter(credits: [.lineShapes])
-                }
+                CreditsFooter(credits: ScreenCredits(lineShapes: shape.usesShape))
             }
             .padding(.horizontal, Space.pt16)
             .padding(.top, 64)

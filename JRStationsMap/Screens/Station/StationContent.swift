@@ -23,6 +23,18 @@ struct StationContent: Hashable, Sendable {
         )
     }
 
+    func credits(for section: String) -> ScreenCredits {
+        switch section {
+        case Segment.history.id:
+            return ScreenCredits(photos: detail.photos, sources: HistoryPage.sources(of: history))
+        case Segment.explore.id:
+            return ScreenCredits(photos: detail.photos, places: places)
+        default:
+            let about = detail.about == nil ? [] : history.sources
+            return ScreenCredits(photos: detail.photos, sources: about + [fact?.source].compactMap { $0 })
+        }
+    }
+
     static func lineItems(for detail: StationDetail, from store: any StationStore) async throws -> [StationLineItem] {
         var found: [StationLineItem] = []
         for entry in detail.lines {

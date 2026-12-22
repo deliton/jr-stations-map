@@ -149,8 +149,8 @@ struct MapHomeView: View {
             },
             onSelect: picker.select,
             onTap: { choose(target(at: $0, project: project), project: project) },
-            onSettle: { region, movedByUser in
-                picker.settle(Coordinate(region.center), movedByUser: movedByUser)
+            onSettle: { region in
+                picker.settle(Coordinate(region.center))
                 Task { await showPlaces(in: region, project: project) }
             },
             onMove: { places.follow(project) }

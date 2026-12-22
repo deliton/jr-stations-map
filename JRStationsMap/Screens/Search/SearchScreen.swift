@@ -55,7 +55,7 @@ struct SearchScreen: View {
             )
             .accessibilityIdentifier("search.results")
             if !SearchMeta.credits(for: results).isEmpty {
-                ScreenCreditsFooter(credits: SearchMeta.credits(for: results))
+                CreditsFooter(credits: SearchMeta.credits(for: results))
                     .padding(.horizontal, Space.pt16)
                     .padding(.bottom, Space.pt24)
             }

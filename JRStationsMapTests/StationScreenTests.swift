@@ -181,7 +181,7 @@ struct StationScreenTests {
                 VStack {
                     StationPhotoHero(photos: [photo, bare])
                     StationPhotoHero(photos: [photo])
-                    PhotoCredit(photo: bare)
+                    CreditsFooter(credits: ScreenCredits(photos: [photo, bare]))
                 },
                 store: nil,
                 photos: Fresh.photos()
