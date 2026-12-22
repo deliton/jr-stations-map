@@ -1,6 +1,11 @@
 import XCTest
 
 final class MapDensityUITests: XCTestCase {
+    private struct Pin: Equatable {
+        let identifier: String
+        let frame: CGRect
+    }
+
     override func setUpWithError() throws {
         continueAfterFailure = false
     }
@@ -17,15 +22,16 @@ final class MapDensityUITests: XCTestCase {
         app.maps.firstMatch.pinch(withScale: 0.2, velocity: -1.5)
         Self.waitForStations(moreThan: near * 2, in: status)
         AppLaunch.attach(app, named: "Stations far out", to: self)
-        Self.checkSpacing(of: Self.pins(in: app).map(\.frame).filter { app.frame.contains($0) })
+        let pins = try Self.settledPins(in: app)
+        Self.checkSpacing(of: pins.map(\.frame).filter { app.frame.contains($0) })
 
         let top = status.frame.maxY + 40
         let bottom = AppLaunch.element(in: app, "map.sheet").frame.minY - 60
-        let grabbed = try XCTUnwrap(
-            Self.pins(in: app).first {
-                (top...bottom).contains($0.frame.midY) && (80...280).contains($0.frame.midX) && $0.isHittable
-            })
-        let identifier = grabbed.identifier
+        let grabbed = pins.first {
+            (top...bottom).contains($0.frame.midY) && (80...280).contains($0.frame.midX)
+                && app.buttons[$0.identifier].isHittable
+        }
+        let identifier = try XCTUnwrap(grabbed).identifier
         app.buttons[identifier].tap()
         Self.wait { app.buttons[identifier].isSelected }
         XCTAssertTrue(app.buttons[identifier].isSelected)
@@ -69,7 +75,22 @@ final class MapDensityUITests: XCTestCase {
     }
 
     @MainActor
-    private static func pins(in app: XCUIApplication) -> [XCUIElement] {
-        app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'map.station.'")).allElementsBoundByIndex
+    private static func settledPins(in app: XCUIApplication) throws -> [Pin] {
+        var seen = pins(under: try app.snapshot())
+        for _ in 0..<20 {
+            RunLoop.current.run(until: Date(timeIntervalSinceNow: 0.5))
+            let now = pins(under: try app.snapshot())
+            if now == seen { return now }
+            seen = now
+        }
+        XCTFail("the stations did not come to rest")
+        return seen
+    }
+
+    @MainActor
+    private static func pins(under element: any XCUIElementSnapshot) -> [Pin] {
+        let isPin = element.elementType == .button && element.identifier.hasPrefix("map.station.")
+        let own = isPin ? [Pin(identifier: element.identifier, frame: element.frame)] : []
+        return own + element.children.flatMap { pins(under: $0) }
     }
 }
