@@ -10,44 +10,50 @@ struct MapHomeTests {
     static let kyotoCentre = Coordinate(latitude: 34.9858, longitude: 135.7588)
     static let tokyoCentre = Coordinate(latitude: 35.6812, longitude: 139.7671)
 
-    @Test func theSheetFollowsTheStationNearestTheMapCentre() async throws {
+    @Test func theFirstStationIsTheOneNearestTheMapCentre() async throws {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
-        await model.follow(Self.kyotoCentre)
+        await model.start(near: Self.kyotoCentre)
         #expect(model.selection?.detail.summary.name.japanese == "京都駅")
         #expect(model.selection?.fact != nil)
-        #expect(!model.isPinned)
+        #expect(model.selectedID == "Q801046")
+        #expect(!model.isTapped)
     }
 
-    @Test func aTappedStationStaysUntilTappedAgain() async throws {
+    @Test func movingTheMapNeverSelectsAnotherStation() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        await model.start(near: Self.kyotoCentre)
+        let opened = model.selection
+        for center in [Self.tokyoCentre, Self.kyotoCentre, Self.tokyoCentre] {
+            await model.start(near: center)
+            #expect(model.selection == opened)
+            #expect(model.selectedID == "Q801046")
+        }
+    }
+
+    @Test func onlyATapOrThePositionReplacesTheSelection() async throws {
         let model = MapSelectionModel(store: nil)
         model.attach(try StationLibrary.bundled())
         model.attach(nil)
         await model.pick("Q801046")
-        await model.follow(Self.tokyoCentre)
+        await model.start(near: Self.tokyoCentre)
         #expect(model.selection?.detail.id == "Q801046")
-        #expect(model.isPinned)
         await model.pick("Q801046")
-        #expect(!model.isPinned)
-        await model.follow(Self.tokyoCentre)
-        #expect(model.selection?.detail.summary.name.japanese == "東京駅")
-    }
-
-    @Test func theStationTheMapOpenedOnStaysUntilThePersonMovesTheMap() async throws {
-        let model = MapSelectionModel(store: try StationLibrary.bundled())
-        await model.pick("Q801046")
-        await model.arrive(at: "Q801655")
-        #expect(!model.isPinned)
-        await model.follow(Self.tokyoCentre, movedByUser: false)
-        #expect(model.selection?.detail.id == "Q801655")
-        await model.follow(Self.tokyoCentre)
+        #expect(model.selectedID == "Q801046")
+        await model.pick("Q283196")
         #expect(model.selection?.detail.id == "Q283196")
+        #expect(model.isTapped)
+        await model.arrive(at: "Q801655")
+        #expect(!model.isTapped)
+        await model.start(near: Self.tokyoCentre)
+        #expect(model.selection?.detail.id == "Q801655")
     }
 
     @Test func withoutDataNothingIsSelected() async {
         let model = MapSelectionModel(store: nil)
-        await model.follow(Self.kyotoCentre)
+        await model.start(near: Self.kyotoCentre)
         await model.pick("Q801046")
         #expect(model.selection == nil)
+        #expect(model.selectedID == nil)
     }
 
     @Test func aStationWithoutATownFactClosesTheAreaSheet() async {
@@ -58,37 +64,37 @@ struct MapHomeTests {
         #expect(!model.showsArea)
     }
 
-    @Test func aTappedStationIsPinnedWhileItLoads() async throws {
+    @Test func aTappedStationIsSelectedWhileItLoads() async throws {
         let model = MapSelectionModel(store: SlowStationStore(base: try StationLibrary.bundled(), slowID: "Q283196"))
         let tap = Task { await model.pick("Q283196") }
         try await Task.sleep(for: .milliseconds(100))
-        #expect(model.pinnedID == "Q283196")
+        #expect(model.selectedID == "Q283196")
         await tap.value
         #expect(model.selection?.detail.id == "Q283196")
     }
 
-    @Test func aMapMoveStillLoadingDoesNotReplaceATappedStation() async throws {
+    @Test func theFirstStationStillLoadingDoesNotReplaceATappedOne() async throws {
         let model = MapSelectionModel(store: SlowStationStore(base: try StationLibrary.bundled(), slowID: "Q801046"))
-        let move = Task { await model.follow(Self.kyotoCentre) }
+        let opening = Task { await model.start(near: Self.kyotoCentre) }
         try await Task.sleep(for: .milliseconds(100))
         await model.pick("Q283196")
-        await move.value
-        #expect(model.pinnedID == "Q283196")
+        await opening.value
+        #expect(model.selectedID == "Q283196")
         #expect(model.selection?.detail.id == "Q283196")
     }
 
     @Test func mapCallbacksDriveTheSelection() async throws {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
-        model.settle(Self.kyotoCentre, movedByUser: false)
+        model.settle(Self.kyotoCentre)
         for _ in 0..<20 where model.selection == nil {
             try await Task.sleep(for: .milliseconds(100))
         }
-        #expect(model.pinnedID == nil)
+        #expect(model.selectedID == "Q801046")
         model.select("Q283196")
-        for _ in 0..<20 where model.pinnedID == nil {
+        for _ in 0..<20 where model.selectedID != "Q283196" {
             try await Task.sleep(for: .milliseconds(100))
         }
-        #expect(model.pinnedID == "Q283196")
+        #expect(model.selectedID == "Q283196")
         model.toggleArea()
         #expect(model.showsArea)
         model.closeArea()

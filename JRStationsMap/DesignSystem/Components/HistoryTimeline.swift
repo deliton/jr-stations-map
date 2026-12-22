@@ -3,7 +3,6 @@ import SwiftUI
 struct TimelineEvent: Hashable {
     let years: YearSpan
     let text: LocalizedText
-    var source: TextSource?
 
     static let kyoto: [TimelineEvent] = [
         TimelineEvent(
@@ -141,14 +140,10 @@ struct TimelineEventRow: View {
                     .jrTextStyle(.body)
                     .foregroundStyle(Color(.textBody))
                     .fixedSize(horizontal: false, vertical: true)
-                if let source = event.source {
-                    SourceCredit(source: source)
-                        .padding(.top, Space.pt4)
-                }
             }
         }
         .padding(.bottom, Space.pt28)
-        .accessibilityElement(children: event.source == nil ? .combine : .contain)
+        .accessibilityElement(children: .combine)
     }
 }
 

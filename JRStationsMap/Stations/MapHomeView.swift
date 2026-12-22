@@ -132,15 +132,15 @@ struct MapHomeView: View {
             model: map,
             locator: locator,
             fix: location?.fix,
-            selectedID: picker.pinnedID,
+            selectedID: picker.selectedID,
             showsStations: showsStations,
             places: MapPlacePins(places: places.pins, selectedID: places.selected?.id) { id in
                 picker.togglePlace(id, project: project)
             },
             onSelect: picker.select,
             onTap: { choose(target(at: $0, project: project), project: project) },
-            onSettle: { region, movedByUser in
-                picker.settle(Coordinate(region.center), movedByUser: movedByUser)
+            onSettle: { region in
+                picker.settle(Coordinate(region.center))
                 Task { await loadPlaces(in: region) }
             },
             onMove: { places.follow(project) }

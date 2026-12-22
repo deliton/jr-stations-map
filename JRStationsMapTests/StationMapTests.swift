@@ -58,7 +58,7 @@ struct StationMapTests {
         StationMapView(
             model: model, locator: MapLocator(), fix: fix, selectedID: nil, showsStations: true,
             places: MapPlacePins(places: MapPlaceSample.all, selectedID: MapPlaceSample.toji.id) { _ in },
-            onSelect: { _ in }, onTap: { _ in }, onSettle: { _, _ in }, onMove: {}
+            onSelect: { _ in }, onTap: { _ in }, onSettle: { _ in }, onMove: {}
         )
     }
 

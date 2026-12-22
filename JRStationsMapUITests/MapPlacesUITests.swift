@@ -58,13 +58,14 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    func testNoStationIsUnderAPinAndKyotoAnswersATap() throws {
+    func testNoStationIsUnderAPinAndAStationAnswersATap() throws {
         let app = launch()
         _ = try reachablePin(in: app)
         let kyoto = app.buttons["map.station.Q801046"]
-        XCTAssertFalse(kyoto.isSelected, "Kyoto was chosen before anyone tapped it")
-        kyoto.tap()
-        waitUntil { kyoto.isSelected }
+        let tofukuji = app.buttons["map.station.Q1044897"]
+        XCTAssertTrue(kyoto.isSelected)
+        tofukuji.tap()
+        waitUntil { tofukuji.isSelected && !kyoto.isSelected }
         let pins = Self.pins(in: app).map(\.frame)
         for station in Self.elements(in: app, prefix: "map.station.") {
             let dot = CGPoint(x: station.frame.midX, y: station.frame.midY)
@@ -73,11 +74,11 @@ final class MapPlacesUITests: XCTestCase {
     }
 
     @MainActor
-    func testDraggingAndPinchingFromAStationMoveTheMapAndChooseNothing() throws {
+    func testDraggingAndPinchingFromAStationMoveTheMapAndKeepTheChoice() throws {
         let app = launch()
         let kyoto = app.buttons["map.station.Q801046"]
         let nishioji = app.buttons["map.station.Q1071821"]
-        XCTAssertEqual(Self.chosen(in: app), [])
+        XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
 
         let before = kyoto.frame
         let dot = kyoto.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
@@ -86,13 +87,13 @@ final class MapPlacesUITests: XCTestCase {
             thenHoldForDuration: 0.3
         )
         XCTAssertGreaterThan(kyoto.frame.midX - before.midX, 10, "the drag from the station moved the map")
-        XCTAssertEqual(Self.chosen(in: app), [])
+        XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
 
         let apart = kyoto.frame.midX - nishioji.frame.midX
         app.maps.firstMatch.pinch(withScale: 0.6, velocity: -1)
         waitUntil { kyoto.frame.midX - nishioji.frame.midX < apart * 0.9 }
         Thread.sleep(forTimeInterval: 3)
-        XCTAssertEqual(Self.chosen(in: app), [])
+        XCTAssertEqual(Self.chosen(in: app), [kyoto.identifier])
         AppLaunch.attach(app, named: "Map after a drag and a pinch", to: self)
     }
 
@@ -189,7 +190,7 @@ final class MapPlacesUITests: XCTestCase {
 
     @MainActor
     private static func chosen(in app: XCUIApplication) -> [String] {
-        (elements(in: app, prefix: "map.station.") + pins(in: app)).filter(\.isSelected).map(\.label)
+        (elements(in: app, prefix: "map.station.") + pins(in: app)).filter(\.isSelected).map(\.identifier)
     }
 
     @MainActor

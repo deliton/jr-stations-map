@@ -12,8 +12,8 @@ final class MapSelectionModel {
     let places: MapPlacesModel
     private var store: (any StationStore)?
     private(set) var selection: MapSelection?
-    private(set) var pinnedID: String?
-    private var arrivedID: String?
+    private(set) var selectedID: String?
+    private(set) var isTapped = false
     private var loads = 0
     var showsArea = false
 
@@ -28,17 +28,13 @@ final class MapSelectionModel {
         self.store = store
     }
 
-    var isPinned: Bool {
-        pinnedID != nil
-    }
-
     func select(_ id: String) {
         places.deselect()
         Task { await pick(id) }
     }
 
-    func settle(_ center: Coordinate, movedByUser: Bool) {
-        Task { await follow(center, movedByUser: movedByUser) }
+    func settle(_ center: Coordinate) {
+        Task { await start(near: center) }
     }
 
     func togglePlace(_ id: String, project: MapPlacesModel.Projection) {
@@ -56,43 +52,33 @@ final class MapSelectionModel {
     }
 
     func pick(_ id: String) async {
-        if pinnedID == id {
-            release()
-            return
-        }
-        pinnedID = id
+        isTapped = true
         await load(id)
     }
 
     func arrive(at id: String) async {
-        pinnedID = nil
-        arrivedID = id
+        isTapped = false
         await load(id)
     }
 
-    func follow(_ center: Coordinate, movedByUser: Bool = true) async {
-        if movedByUser {
-            arrivedID = nil
+    func start(near center: Coordinate) async {
+        guard selectedID == nil, let store else { return }
+        guard let nearest = try? await store.nearestStations(to: center, limit: 1).first, selectedID == nil else {
+            return
         }
-        guard isFree, let store else { return }
-        guard let nearest = try? await store.nearestStations(to: center, limit: 1).first, isFree else { return }
-        if nearest.id != selection?.detail.id {
-            await load(nearest.id)
-        }
-    }
-
-    private var isFree: Bool {
-        !isPinned && arrivedID == nil
-    }
-
-    func release() {
-        pinnedID = nil
+        await load(nearest.id)
     }
 
     private func load(_ id: String) async {
+        selectedID = id
         loads += 1
         let ticket = loads
-        guard let store, let detail = try? await store.station(id: id) else { return }
+        guard let store, let detail = try? await store.station(id: id) else {
+            if ticket == loads {
+                selectedID = selection?.detail.id
+            }
+            return
+        }
         let history = try? await store.history(stationID: id)
         guard ticket == loads else { return }
         selection = MapSelection(detail: detail, fact: TownFact(town: history?.town))

@@ -49,6 +49,9 @@ struct StationOverview: View {
                 sectionContent
                     .padding(.horizontal, Space.pt16)
                     .reveal(order: 3, isAnimated: isAnimated)
+                CreditsFooter(credits: content.credits(for: section))
+                    .padding(.horizontal, Space.pt16)
+                    .padding(.top, Space.pt16)
             }
             .padding(.bottom, Space.pt40)
         }
