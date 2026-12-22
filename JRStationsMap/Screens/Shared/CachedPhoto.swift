@@ -8,19 +8,20 @@ struct CachedPhoto: View {
     @State private var image: UIImage?
 
     var body: some View {
-        ZStack {
-            PhotoPlaceholder()
-            if let image {
-                Image(uiImage: image)
-                    .resizable()
-                    .scaledToFill()
-                    .accessibilityHidden(true)
-                    .transition(.opacity)
+        PhotoPlaceholder()
+            .overlay {
+                if let image {
+                    Image(uiImage: image)
+                        .resizable()
+                        .scaledToFill()
+                        .allowsHitTesting(false)
+                        .accessibilityHidden(true)
+                        .transition(.opacity)
+                }
             }
-        }
-        .clipped()
-        .accessibilityIdentifier("photo")
-        .task(id: photo?.url) { await load() }
+            .clipped()
+            .accessibilityIdentifier("photo")
+            .task(id: photo?.url) { await load() }
     }
 
     private func load() async {

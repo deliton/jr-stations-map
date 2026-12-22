@@ -54,7 +54,6 @@ struct PlacePhotoCarousel: View {
                 .accessibilityIdentifier("place.photos")
             if photos.count > 1 {
                 PlacePhotoThumbs(photos: photos, selection: pageBinding)
-                    .padding(.horizontal, Space.pt16)
             }
         }
     }
@@ -84,14 +83,29 @@ struct PlacePhotoCarousel: View {
 struct PlacePhotoThumbs: View {
     let photos: [Photo]
     @Binding var selection: Int
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
-        HStack(spacing: Space.pt8) {
-            ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
-                PlacePhotoThumb(photo: photo, index: index, total: photos.count, selection: $selection)
+        ScrollViewReader { row in
+            ScrollView(.horizontal) {
+                HStack(spacing: Space.pt8) {
+                    ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
+                        PlacePhotoThumb(photo: photo, index: index, total: photos.count, selection: $selection)
+                            .id(index)
+                    }
+                }
+                .padding(.horizontal, Space.pt16)
+            }
+            .scrollIndicators(.hidden)
+            .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
+            .scrollClipDisabled()
+            .onAppear { row.scrollTo(selection, anchor: .center) }
+            .onChange(of: selection) { _, index in
+                withAnimation(Motion.respecting(reduceMotion, Motion.snappy)) {
+                    row.scrollTo(index, anchor: .center)
+                }
             }
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 
@@ -101,13 +115,14 @@ struct PlacePhotoThumb: View {
     let total: Int
     @Binding var selection: Int
 
+    static let size = CGSize(width: 82, height: 61.5)
+
     var body: some View {
         Button(action: select) {
             CachedPhoto(photo: photo)
-                .aspectRatio(4 / 3, contentMode: .fit)
+                .frame(width: Self.size.width, height: Self.size.height)
                 .clipShape(RoundedRectangle(cornerRadius: Radius.pt10, style: .continuous))
                 .selectionRing(isSelected)
-                .frame(maxWidth: 82)
         }
         .buttonStyle(.plain)
         .accessibilityLabel(Text("写真\(index + 1)枚目（全\(total)枚）"))
