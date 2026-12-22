@@ -41,6 +41,22 @@ struct HostedComponentTests {
         window.isHidden = true
     }
 
+    @Test func theLoopAnimatesOnlyWhatItWraps() async throws {
+        let inside = Box(false)
+        let outside = Box(false)
+        let window = try Host.show(
+            PulseHalo(color: .accent, fromScale: 0.5, toScale: 2, fromOpacity: 0.5)
+                .frame(width: 20, height: 20)
+                .transaction { inside.value = inside.value || $0.animation != nil }
+                .pulsing(true)
+                .transaction { outside.value = outside.value || $0.animation != nil }
+        )
+        try await Host.settle()
+        #expect(inside.value)
+        #expect(!outside.value)
+        window.isHidden = true
+    }
+
     @Test func searchFieldKeepsFocusAndEditingInStep() async throws {
         let model = SearchModel()
         let window = try Host.show(SearchHarness(model: model))

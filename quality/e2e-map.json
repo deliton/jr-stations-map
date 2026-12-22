@@ -66,10 +66,13 @@
       "sources": [
         "JRStationsMap/Location/**",
         "JRStationsMap/Stations/**",
-        "JRStationsMap/Screens/Onboarding/**"
+        "JRStationsMap/Screens/Onboarding/**",
+        "JRStationsMap/DesignSystem/Components/UserLocation.swift",
+        "JRStationsMap/DesignSystem/Foundations/Motion.swift"
       ],
       "uiTests": [
-        "LocationUITests"
+        "LocationUITests",
+        "UserLocationDotUITests"
       ]
     },
     "onboarding": {
