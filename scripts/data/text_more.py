@@ -55,10 +55,10 @@ def labels_for(station: dict, labels: dict[str, str]) -> dict[str, str]:
 def retranslation(record: dict, sources: list[dict], labels: dict[str, str]) -> dict | None:
     if record.get("retranslated") == text_story.RETRANSLATE_VERSION:
         return None
-    items = text_story.missing_items(record)
+    items = text_story.missing_items(record, text_story.short_labels(labels))
     if not items:
         return None
-    texts = [item["ja"] for _, _, item in items]
+    texts = [ja for _, _, ja in items]
     names = text_story.name_table(texts, sources, labels)
     request = text_story.list_translate_request(texts, names, text_story.rejected_reasons(record))
     return {"items": items, "texts": texts, "names": names, "request": request}
@@ -82,7 +82,9 @@ def station_job(station: dict, settings: dict, fetch) -> dict | None:
 
 def story_plan(station: dict, record: dict, sources: list[dict]) -> dict | None:
     story = record.get("story") or {}
-    if story.get("version") == text_story.STORY_VERSION and story.get("revisions") == revisions(sources):
+    today = (story.get("today") or {}).get("ja") or ""
+    current = story.get("version") == text_story.STORY_VERSION and story.get("revisions") == revisions(sources)
+    if current and not text_story.ADDRESS.search(today):
         return None
     named = text_run.article_station(station, own_source(sources, "S1"))
     return {"named": named, "request": text_story.story_request(named["name_ja"], sources, record["glossary"])}
@@ -130,9 +132,9 @@ def place_job(place: dict, settings: dict, fetch) -> dict | None:
     path = settings["out"] / "places" / f"{place['id']}.json"
     previous = text_run.read_json(path)
     job = {"kind": "place", "id": place["id"], "path": path, "record": previous, "sources": sources, "costs": []}
-    if unchanged_place(previous, sources):
-        return job
     labels = settings["labels"] | place_text.labels_for(place)
+    if unchanged_place(previous, sources):
+        return with_costs(job | {"retranslate": retranslation(previous, sources, labels)})
     return with_costs(
         job | {"item": place, "labels": labels, "place": place_text.place_request(place["name_ja"], sources)}
     )
@@ -146,10 +148,9 @@ def unchanged_place(previous: dict | None, sources: list[dict]) -> bool:
 
 def apply_retranslation(record: dict, plan: dict, model, settings: dict, sources: list[dict]) -> None:
     reply = model.complete(f"{record_id(record)}-retranslate", plan["request"])
-    english = text_story.checked_list(plan["texts"], reply, plan["names"], sources)
-    for (_, _, item), text in zip(plan["items"], english, strict=True):
-        if text:
-            item["en"] = text
+    english = text_story.checked_list(plan["texts"], reply, plan["names"], sources, record.setdefault("dropped", []))
+    for (item, key, _), text in zip(plan["items"], english, strict=True):
+        item[key] = text
     record["retranslated"] = text_story.RETRANSLATE_VERSION
     record["generated_on"] = settings["today"]
 
@@ -228,6 +229,10 @@ def apply_titles(job: dict, model, settings: dict) -> None:
 def place_step(job: dict, model, settings: dict) -> str:
     if model is None or not job["costs"]:
         return outcome(job, model)
+    if job.get("retranslate"):
+        apply_retranslation(job["record"], job["retranslate"], model, settings, job["sources"])
+        text_run.write_json(job["path"], job["record"])
+        return outcome(job, model)
     place, sources = job["item"], job["sources"]
     reply = model.complete(f"{place['id']}-place", job["place"])
     history, dropped = place_text.validate(reply, sources, place["name_ja"])
@@ -236,7 +241,7 @@ def place_step(job: dict, model, settings: dict) -> str:
         names = place_text.names_for(history, sources, job["labels"])
         texts = [item["text"] for item in history]
         en = model.complete(f"{place['id']}-place-en", text_story.list_translate_request(texts, names))
-        english = text_story.checked_list(texts, en, names, sources)
+        english = text_story.checked_list(texts, en, names, sources, dropped)
     text_run.write_json(
         job["path"], place_record(place, sources, place_text.merged(history, english), dropped, settings)
     )
@@ -272,6 +277,25 @@ def spent(model) -> float:
     return text_model.cost(model.usage["input_tokens"], model.usage["output_tokens"])
 
 
+class BudgetReached(RuntimeError):
+    pass
+
+
+class Budget:
+    def __init__(self, model, limit: float) -> None:
+        self.model = model
+        self.limit = limit
+
+    @property
+    def usage(self) -> dict:
+        return self.model.usage
+
+    def complete(self, name: str, request: dict) -> dict:
+        if spent(self.model) >= self.limit:
+            raise BudgetReached(name)
+        return self.model.complete(name, request)
+
+
 STEPS = {"station": station_step, "town": town_step, "place": place_step}
 
 
@@ -282,7 +306,7 @@ def plan(args: argparse.Namespace, settings: dict, fetch, errors: list[str]) -> 
     if "towns" in args.parts:
         makers += [(town_job, path, path.stem) for path in town_paths(args)]
     if "places" in args.parts:
-        makers += [(place_job, place, place["id"]) for place in pick_places(args.data, args.place_ids)]
+        makers += [(place_job, place, place["id"]) for place in pick_places(args.data, place_filter(args))]
 
     def make(entry: tuple) -> dict | None:
         maker, item, _ = entry
@@ -301,30 +325,39 @@ def town_paths(args: argparse.Namespace) -> list[Path]:
     return [path for path in paths if path.stem in wanted]
 
 
+def place_filter(args: argparse.Namespace) -> list[str] | None:
+    if args.place_ids or not args.stations:
+        return args.place_ids
+    links = text_run.optional_json(args.data / "station_places.json")
+    wanted = set(args.stations)
+    return sorted({link["place_id"] for link in links if link["station_id"] in wanted})
+
+
 def pick_places(data_dir: Path, ids: list[str] | None) -> list[dict]:
     places = json.loads((data_dir / "places.json").read_text(encoding="utf-8"))
     by_qid: dict[str, dict] = {}
+    wanted = None if ids is None else set(ids)
     for place in places:
-        if place.get("qid") and (not ids or place["qid"] in ids):
+        if place.get("qid") and (wanted is None or {place["id"], place["qid"]} & wanted):
             by_qid.setdefault(place["qid"], place | {"id": place["qid"]})
     return list(by_qid.values())
 
 
+def summary_row(kind: str, chosen: list[tuple[dict, str | None]]) -> str:
+    cost = total([cost for job, _ in chosen for cost in job["costs"]])
+    calls = sum(len(job["costs"]) for job, _ in chosen)
+    counts = collections.Counter(status or "error" for _, status in chosen)
+    states = ", ".join(f"{name} {count}" for name, count in sorted(counts.items()))
+    return (
+        f"| {kind} | {len(chosen)} | {calls} | {cost['input_tokens']:,} | {cost['output_tokens']:,} "
+        f"| ${cost['usd']:.2f} | {states} |"
+    )
+
+
 def summary(jobs: list[dict], statuses: list[str | None]) -> list[str]:
-    rows = []
-    for kind in ("station", "town", "place"):
-        chosen = [(job, status) for job, status in zip(jobs, statuses, strict=True) if job["kind"] == kind]
-        if not chosen:
-            continue
-        cost = total([cost for job, _ in chosen for cost in job["costs"]])
-        calls = sum(len(job["costs"]) for job, _ in chosen)
-        counts = collections.Counter(status or "error" for _, status in chosen)
-        states = ", ".join(f"{name} {count}" for name, count in sorted(counts.items()))
-        rows.append(
-            f"| {kind} | {len(chosen)} | {calls} | {cost['input_tokens']:,} | {cost['output_tokens']:,} "
-            f"| ${cost['usd']:.2f} | {states} |"
-        )
-    return rows
+    paired = list(zip(jobs, statuses, strict=True))
+    groups = {kind: [pair for pair in paired if pair[0]["kind"] == kind] for kind in ("station", "town", "place")}
+    return [summary_row(kind, chosen) for kind, chosen in groups.items() if chosen]
 
 
 def report(jobs: list[dict], statuses: list[str | None], mode: str, model, errors: list[str]) -> str:
@@ -352,10 +385,13 @@ def run(args: argparse.Namespace, request=None) -> int:
         raise SystemExit(f"estimated ${estimate['usd']:.2f} is above --max-usd {args.max_usd:.2f}")
     model = text_run.make_model(args.mode, args.replies, args.save_replies)
 
+    budget = Budget(model, args.max_usd) if model is not None else None
+
     def step(job: dict) -> str:
-        if job["costs"] and spent(model) >= args.max_usd:
+        try:
+            return STEPS[job["kind"]](job, budget, settings)
+        except BudgetReached:
             return BUDGET
-        return STEPS[job["kind"]](job, model, settings)
 
     statuses = text_run.parallel(text_run.guarded(step, errors, lambda job: job["id"]), jobs, args.workers, "text")
     text = report(jobs, statuses, args.mode, model, errors)

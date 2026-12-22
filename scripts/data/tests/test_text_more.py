@@ -90,6 +90,8 @@ class MoreTextRunTests(unittest.TestCase):
         (data / "stations.json").write_text(json.dumps(fx.STATIONS), encoding="utf-8")
         (data / "lines.json").write_text(json.dumps(fx.LINES), encoding="utf-8")
         (data / "places.json").write_text(json.dumps(PLACES, ensure_ascii=False), encoding="utf-8")
+        links = [{"station_id": "Q7", "place_id": place_id} for place_id in ("osm:node/1", "Q92")]
+        (data / "station_places.json").write_text(json.dumps(links), encoding="utf-8")
         self.replies = self.root / "replies"
         fx.write_replies(self.replies)
         write_replies(self.replies, REPLIES)
@@ -210,6 +212,39 @@ class MoreTextRunTests(unittest.TestCase):
         text_more.run(self.args("--stations", "Q8", "--parts", "towns"), fx.fake_request)
         self.assertNotIn("| town |", self.report())
 
+    def test_station_ids_limit_the_places_to_their_links(self) -> None:
+        self.assertEqual(text_more.place_filter(text_more.parse(["--stations", "Q7"])), [])
+        args = text_more.parse([*self.common(), "--stations", "Q7"])
+        self.assertEqual(text_more.place_filter(args), ["Q92", "osm:node/1"])
+        self.assertEqual([place["id"] for place in text_more.pick_places(args.data, ["osm:node/1"])], ["Q93"])
+        self.assertIsNone(text_more.place_filter(text_more.parse(self.common())))
+
+    def test_a_place_with_bad_english_is_translated_again(self) -> None:
+        self.replay()
+        path = self.root / "out" / "places" / "Q93.json"
+        record = json.loads(path.read_text(encoding="utf-8"))
+        record["history"][0]["en"] = "Nishi-shi is formed."
+        record.pop("retranslated", None)
+        path.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+        text_more.run(self.args("--parts", "places", "--place-ids", "Q93"), fx.fake_request)
+        self.assertIn("| place | 1 | 1 |", self.report())
+        write_replies(self.replies, {"Q93-retranslate": {"items": ["Nishi is formed."], "romanized": []}})
+        text_more.run(
+            self.args("--parts", "places", "--place-ids", "Q93", "--mode", "replay", "--replies", str(self.replies)),
+            fx.fake_request,
+        )
+        self.assertEqual(self.read("places", "Q93")["history"][0]["en"], "Nishi is formed.")
+
+    def test_the_budget_stops_before_the_next_call(self) -> None:
+        model = mock.Mock(usage={"input_tokens": 0, "output_tokens": 0})
+        model.complete.return_value = {"ok": True}
+        budget = text_more.Budget(model, 1.0)
+        self.assertEqual(budget.complete("a", {}), {"ok": True})
+        model.usage = {"input_tokens": 10_000_000, "output_tokens": 0}
+        with self.assertRaises(text_more.BudgetReached):
+            budget.complete("b", {})
+        self.assertEqual(model.complete.call_count, 1)
+
     def test_a_failing_job_is_reported(self) -> None:
         with mock.patch.object(place_text, "collect", side_effect=OSError("offline")):
             text_more.run(self.args("--parts", "places"), fx.fake_request)
@@ -230,6 +265,33 @@ class StoryCheckTests(unittest.TestCase):
             "text starts with a reference to a subject it does not name",
         )
         self.assertEqual(self.checker.title({"text": "長" * 31, "quotes": [CITY]}), "text empty or too long")
+
+    def test_today_stops_at_the_municipality(self) -> None:
+        item = {"text": "駅は西市大字西2丁目にある。", "quotes": [CITY]}
+        self.assertEqual(self.checker.today(item), "address below the municipality")
+
+    def test_english_with_era_names_suffixes_or_a_station_name_is_rejected(self) -> None:
+        shorts = text_story.short_labels({"北条駅": "Kitajō Station", "北条": "Kitajō", "西市": "Nishi"})
+        self.assertEqual(shorts, {"北条": "Kitajō"})
+        self.assertEqual(text_story.english_problem("明治22年", "In Meiji 22 it opened."), "era name in English")
+        self.assertEqual(text_story.english_problem("西市", "Nishi-shi grew."), "municipality suffix in English")
+        self.assertEqual(
+            text_story.english_problem("北条氏の城", "The Kitajō clan castle", shorts),
+            "station name used for another place",
+        )
+        self.assertIsNone(text_story.english_problem("北条駅が開業", "Kitajō Station opened", shorts))
+        self.assertIsNone(text_story.english_problem("1889年", "In 1889 (Meiji era) it opened.", shorts))
+
+    def test_names_for_translation_skip_station_labels_and_suffixes(self) -> None:
+        labels = {"北条駅": "Kitajō Station", "北条": "Kitajō", "西": "Nishi"}
+        self.assertEqual(
+            text_story.contextual_labels(["北条氏の城"], labels), {"北条駅": "Kitajō Station", "西": "Nishi"}
+        )
+        self.assertEqual(text_story.contextual_labels(["北条駅の前"], labels), labels)
+        area = {"id": "S2", "labels": {"西市": "Nishi-shi", "東区": "Higashi-ku"}}
+        self.assertEqual(text_story.plain_area_labels(area)["labels"], {"西市": "Nishi", "東区": "Higashi Ward"})
+        station = {"id": "S1", "labels": {"西市": "Nishi-shi"}}
+        self.assertEqual(text_story.plain_area_labels(station), station)
 
     def test_building_year_needs_a_building_quote_with_that_year(self) -> None:
         self.assertEqual(self.checker.building({"year": 0, "quote": ""}), "no year")
@@ -308,9 +370,11 @@ class TitleAndReadingTests(unittest.TestCase):
                 {"kind": "places", "reason": "romanized name not from a source reading"},
             ],
         }
-        self.assertEqual(
-            [(kind, index) for kind, index, _ in text_story.missing_items(record)], [("about", 0), ("timeline", 1)]
-        )
+        self.assertEqual([ja for _, _, ja in text_story.missing_items(record)], ["紹介", "b"])
+        record["timeline"][0]["en"] = "In Meiji 22 the line opens."
+        record["highlights"] = [{"ja": "祭り", "en": "Festival", "title_ja": "祭", "title_en": None}]
+        found = [(key, ja) for _, key, ja in text_story.missing_items(record)]
+        self.assertEqual(found, [("en", "紹介"), ("en", "a"), ("en", "b"), ("title_en", "祭")])
         self.assertEqual(text_story.rejected_reasons(record), ["Japanese left in English"])
         request = text_story.list_translate_request(["紹介"], {}, text_story.rejected_reasons(record))
         self.assertIn("Japanese left in English", request["system"])

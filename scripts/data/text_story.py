@@ -7,7 +7,7 @@ import text_names
 
 STORY_VERSION = 2
 TITLES_VERSION = 2
-RETRANSLATE_VERSION = 1
+RETRANSLATE_VERSION = 2
 TITLE_CHARS = 30
 STORY_CHARS = 200
 HIGHLIGHT_TITLE_CHARS = 24
@@ -15,6 +15,10 @@ BUILDING = re.compile(r"駅舎|駅ビル")
 BUILT = re.compile(r"完成|竣工|落成|供用|使用(?:を)?開始|新築|改築|建て替え|建替|改修")
 DISAMBIGUATION = re.compile(r" \(.*\)$")
 KANA_ONLY = re.compile(r"^[\u3041-\u3096ー]+$")
+ADDRESS = re.compile(r"丁目|番地|大字")
+ERA_EN = re.compile(r"\b(?:Meiji|Taish[oō]|Sh[oō]wa|Heisei|Reiwa)\s+(?:\d|gannen\b)")
+TOWN_SUFFIX_EN = re.compile(r"[A-Za-zĀĒĪŌŪāēīōū]+-(?:shi|chō|cho|machi|mura|son|ku)\b")
+TOWN_SOURCE = "S2"
 
 STORY_SYSTEM = (
     """あなたは駅案内アプリの編集者です。渡された駅の記事（S1）と、駅がある市区町村の記事（S2）だけを読み、\
@@ -107,8 +111,40 @@ def translate(content: dict, schema: dict, note: str) -> dict:
     return text_ai.request(text_ai.TRANSLATE_SYSTEM + note, json.dumps(content, ensure_ascii=False, indent=1), schema)
 
 
+def short_labels(labels: dict[str, str]) -> dict[str, str]:
+    return {name: english for name, english in labels.items() if labels.get(f"{name}駅") == f"{english} Station"}
+
+
+def contextual_labels(texts: list[str], labels: dict[str, str]) -> dict[str, str]:
+    shorts = short_labels(labels)
+    joined = "\n".join(texts)
+    return {name: english for name, english in labels.items() if name not in shorts or f"{name}駅" in joined}
+
+
+def plain_area_labels(source: dict) -> dict:
+    if source.get("id") != TOWN_SOURCE:
+        return source
+    labels = {name: text_names.place_en(english) for name, english in source.get("labels", {}).items()}
+    return source | {"labels": labels}
+
+
 def name_table(texts: list[str], sources: list[dict], labels: dict[str, str]) -> dict[str, dict]:
-    return text_names.table(texts, sources, labels)
+    plain = [plain_area_labels(source) for source in sources]
+    return text_names.table(texts, plain, contextual_labels(texts, labels))
+
+
+def wrong_station_name(ja: str, english: str, shorts: dict[str, str]) -> bool:
+    return any(name in ja and f"{name}駅" not in ja and short in english for name, short in shorts.items())
+
+
+def english_problem(ja: str, english: str, shorts: dict[str, str] | None = None) -> str | None:
+    if ERA_EN.search(english):
+        return "era name in English"
+    if TOWN_SUFFIX_EN.search(english):
+        return "municipality suffix in English"
+    if shorts and wrong_station_name(ja, english, shorts):
+        return "station name used for another place"
+    return None
 
 
 def visible_names(names: dict[str, dict]) -> list[dict]:
@@ -162,6 +198,8 @@ class StoryChecker(text_ai.Checker):
         return self.short(item, STORY_CHARS)
 
     def today(self, item: dict) -> str | None:
+        if ADDRESS.search(item.get("text", "")):
+            return "address below the municipality"
         return self.short(item, STORY_CHARS, text_ai.STATION_SOURCE)
 
     def new_term(self, item: dict) -> str | None:
@@ -248,7 +286,11 @@ def story_part(item: dict | None, text: str, merger: text_ai.Merger, kind: str) 
     if not item:
         return None
     sources = sorted({source for quote in item["quotes"] for source in quote_sources(quote, merger.sources)})
-    return {"ja": item["text"], "en": merger.text(text, kind, item["text"]) if text else None} | {
+    english = merger.text(text, kind, item["text"]) if text else None
+    if english and english_problem(item["text"], english):
+        merger.dropped.append({"kind": kind, "reason": english_problem(item["text"], english), "item": english})
+        english = None
+    return {"ja": item["text"], "en": english} | {
         "quotes": item["quotes"],
         "sources": sources,
     }
@@ -292,27 +334,45 @@ def title_problem(title: str, text: str) -> str | None:
     return None if text_ai.well_supported(title, [text], "") else "title not supported by its text"
 
 
-def checked_list(items: list[str], en: dict, names: dict[str, dict], sources: list[dict]) -> list[str | None]:
+def checked_list(
+    items: list[str], en: dict, names: dict[str, dict], sources: list[dict], dropped: list[dict] | None = None
+) -> list[str | None]:
     translations = en.get("items", [])
     if len(translations) != len(items):
         return [None] * len(items)
     merger = text_ai.Merger(en, names, sources)
-    return [
+    kept = [
         merger.text(text, "translation", ja) if text.strip() else None
         for ja, text in zip(items, translations, strict=True)
     ]
+    for index, (ja, text) in enumerate(zip(items, kept, strict=True)):
+        if text and (problem := english_problem(ja, text)):
+            merger.dropped.append({"kind": "translation", "reason": problem, "item": text})
+            kept[index] = None
+    if dropped is not None:
+        dropped += merger.dropped
+    return kept
 
 
-def missing_items(record: dict) -> list[tuple[str, int, dict]]:
-    found: list[tuple[str, int, dict]] = []
-    about = record.get("about")
-    if about and about.get("ja") and about.get("en") is None:
-        found.append(("about", 0, about))
-    for kind in ("timeline", "highlights", "glossary"):
-        for index, item in enumerate(record.get(kind, [])):
-            if item.get("ja") and item.get("en") is None:
-                found.append((kind, index, item))
-    return found
+def stale(ja: str | None, english: str | None, shorts: dict[str, str]) -> bool:
+    return bool(ja) and (english is None or english_problem(ja, english, shorts) is not None)
+
+
+def story_items(record: dict) -> list[tuple[dict, str, str]]:
+    story = record.get("story") or {}
+    return [(story[key], "en", story[key]["ja"]) for key in ("title", "intro", "today") if story.get(key)]
+
+
+def record_items(record: dict) -> list[tuple[dict, str, str]]:
+    found = [(record["about"], "en", record["about"].get("ja"))] if record.get("about") else []
+    for kind in ("timeline", "highlights", "glossary", "history"):
+        found += [(item, "en", item.get("ja")) for item in record.get(kind, [])]
+    found += [(item, "title_en", item.get("title_ja")) for item in record.get("highlights", []) if item.get("title_ja")]
+    return found + story_items(record)
+
+
+def missing_items(record: dict, shorts: dict[str, str] | None = None) -> list[tuple[dict, str, str]]:
+    return [(item, key, ja) for item, key, ja in record_items(record) if stale(ja, item.get(key), shorts or {})]
 
 
 def rejected_reasons(record: dict) -> list[str]:
