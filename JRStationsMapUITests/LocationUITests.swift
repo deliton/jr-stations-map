@@ -73,6 +73,7 @@ final class LocationUITests: XCTestCase {
         XCTAssertTrue(home.waitForExistence(timeout: 15))
         drag(app, across: 0.2)
         pause(2)
+        XCTAssertEqual(name.label, "Yūrakuchō Station", "the drag selected a station")
         let before = place(of: home)
         let other = app.buttons[try otherStation(in: app)]
         other.tap()
@@ -94,6 +95,33 @@ final class LocationUITests: XCTestCase {
         home.tap()
         expect(name, label: "Yūrakuchō Station")
         XCTAssertTrue(home.isSelected, "the station under the position marker could not be tapped")
+    }
+
+    @MainActor
+    func testADragOrAPinchThatStartsOnAStationMovesTheMapAndSelectsNothing() throws {
+        let app = launch(latitude: 35.6745, longitude: 139.7628, answer: "Allow While Using App")
+        let name = app.staticTexts["map.sheet.name"]
+        expect(name, label: "Yūrakuchō Station")
+        XCTAssertTrue(app.buttons["map.station.Q801655"].waitForExistence(timeout: 15))
+        drag(app, across: 0.2)
+        pause(3)
+        let other = app.buttons[try otherStation(in: app)]
+        let start = place(of: other)
+        let toCentre: CGFloat = start.x < app.frame.midX ? 80 : -80
+        let pin = other.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        pin.press(
+            forDuration: 0.05, thenDragTo: pin.withOffset(CGVector(dx: toCentre, dy: 0)), withVelocity: .default,
+            thenHoldForDuration: 0.3)
+        pause(3)
+        XCTAssertGreaterThan(abs(place(of: other).x - start.x), 40, "the drag from a station did not move the map")
+        XCTAssertEqual(name.label, "Yūrakuchō Station", "the drag selected the station it started on")
+        let status = app.staticTexts["map.status"]
+        let count = status.label
+        other.pinch(withScale: 0.6, velocity: -1)
+        pause(3)
+        AppLaunch.attach(app, named: "Map after a drag and a pinch from a station", to: self)
+        XCTAssertNotEqual(status.label, count, "the pinch from a station did not zoom the map")
+        XCTAssertEqual(name.label, "Yūrakuchō Station", "the pinch selected the station it started on")
     }
 
     @MainActor
