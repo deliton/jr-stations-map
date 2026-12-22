@@ -6,6 +6,7 @@ struct SearchScreen: View {
     @State private var model: SearchModel
     @Environment(Router.self) private var router
     @Environment(\.stationStore) private var store
+    @Environment(LocationModel.self) private var location: LocationModel?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(recents: RecentSearchStore, model: SearchModel = SearchModel(), isAnimated: Bool = true) {
@@ -49,12 +50,12 @@ struct SearchScreen: View {
         case .results(let results):
             SearchResultsList(
                 query: results.query,
-                groups: SearchGroup.groups(for: results),
+                groups: SearchGroup.groups(for: results, from: location?.fix),
                 onSelect: SearchOpener(model: model, recents: recents, router: router).open
             )
             .accessibilityIdentifier("search.results")
             if !SearchMeta.credits(for: results).isEmpty {
-                ScreenCreditsFooter(credits: SearchMeta.credits(for: results))
+                CreditsFooter(credits: SearchMeta.credits(for: results))
                     .padding(.horizontal, Space.pt16)
                     .padding(.bottom, Space.pt24)
             }

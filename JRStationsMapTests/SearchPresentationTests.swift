@@ -52,10 +52,19 @@ struct SearchPresentationTests {
         let osm = PlaceSearchHit(id: "osm:node/1", category: "food", name: PreviewData.kyotoSummary.name, city: nil)
         let wikidata = PlaceSearchHit(id: "Q1", category: "view", name: PreviewData.kyotoSummary.name, city: nil)
         let mixed = SearchResults(query: "x", stations: [], lines: [], places: [osm, wikidata, osm])
-        #expect(SearchMeta.credits(for: mixed).map(\.id) == ["osm"])
+        #expect(SearchMeta.credits(for: mixed).lines.map(\.kind) == [.openStreetMap])
         let plain = SearchResults(query: "x", stations: [], lines: [], places: [wikidata])
         #expect(SearchMeta.credits(for: plain).isEmpty)
-        #expect(ScreenCredit.openStreetMap.url?.host() == "www.openstreetmap.org")
+        #expect(ScreenCredits.openStreetMapCopyright?.host() == "www.openstreetmap.org")
+    }
+
+    @Test func resultsShowTheDistanceOnlyWhenThePositionIsKnown() {
+        let near = SearchGroup.groups(for: SearchSample.kyoto, from: SearchSample.nearKyoto)
+        #expect(near.first { $0.id == "stations" }?.results.first?.trailing == .meters(420))
+        #expect(near.first { $0.id == "places" }?.results.first?.trailing == .meters(210))
+        #expect(near.first { $0.id == "lines" }?.results.first?.trailing == nil)
+        let unknown = SearchGroup.groups(for: SearchSample.kyoto).flatMap(\.results)
+        #expect(unknown.allSatisfy { $0.trailing == nil })
     }
 
     @Test func stationGroupsUseTheLinesFoundWithTheResults() {

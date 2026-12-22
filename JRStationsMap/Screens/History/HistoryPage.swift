@@ -4,7 +4,6 @@ struct Curiosity: Identifiable, Hashable {
     let id: Int
     let title: LocalizedText?
     let text: LocalizedText
-    let source: TextSource?
 }
 
 struct HistoryHeader: Hashable {
@@ -17,7 +16,6 @@ struct HistoryPage: Hashable {
     let header: HistoryHeader?
     let events: [TimelineEvent]
     let today: LocalizedText?
-    let sources: [TextSource]
     let glossary: [GlossaryTerm]
     let curiosities: [Curiosity]
 
@@ -29,7 +27,6 @@ struct HistoryPage: Hashable {
         let town = HistoryPage.townFacts(history.town)
         events = HistoryPage.timeline(station: history.events, town: town.dated)
         today = story?.today
-        sources = history.sources
         glossary = history.glossary.map(HistoryPage.term)
         curiosities = town.undated
     }
@@ -50,23 +47,21 @@ struct HistoryPage: Hashable {
             .map(\.element)
     }
 
+    static func sources(of history: StationHistory) -> [TextSource] {
+        guard let town = history.town else { return history.sources }
+        let cited = Set(town.events.map(\.sourceID) + town.highlights.map(\.sourceID))
+        return history.sources + town.sources.filter { cited.contains($0.id) }
+    }
+
     static func townFacts(_ town: TownHistory?) -> (dated: [TimelineEvent], undated: [Curiosity]) {
         guard let town else { return ([], []) }
-        let source = { (id: String) in town.sources.first { $0.id == id } }
-        var dated = town.events.map {
-            TimelineEvent(years: YearSpan(start: $0.year), text: $0.text, source: source($0.sourceID))
-        }
+        var dated = town.events.map { TimelineEvent(years: YearSpan(start: $0.year), text: $0.text) }
         var undated: [Curiosity] = []
         for (index, highlight) in town.highlights.enumerated() {
             if let year = leadingYear(highlight.text.japanese) {
-                dated.append(
-                    TimelineEvent(
-                        years: YearSpan(start: year), text: highlight.text, source: source(highlight.sourceID)))
+                dated.append(TimelineEvent(years: YearSpan(start: year), text: highlight.text))
             } else {
-                undated.append(
-                    Curiosity(
-                        id: index, title: highlight.title, text: highlight.text, source: source(highlight.sourceID))
-                )
+                undated.append(Curiosity(id: index, title: highlight.title, text: highlight.text))
             }
         }
         return (dated, undated)

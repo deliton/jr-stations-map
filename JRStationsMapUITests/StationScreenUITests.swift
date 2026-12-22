@@ -23,17 +23,19 @@ final class StationScreenUITests: XCTestCase {
     }
 
     @MainActor
-    func testKyotoShowsItsTownFactWithTheWikipediaCredit() throws {
+    func testKyotoCreditsItsPhotosAndArticlesOnceAtTheEnd() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
-        let authors = AppLaunch.element(in: app, "credit.authors")
-        for _ in 0..<8 where !(authors.exists && authors.isHittable) {
-            app.swipeUp()
-        }
-        XCTAssertTrue(authors.isHittable)
-        XCTAssertTrue(AppLaunch.element(in: app, "credit.license").exists)
-        AppLaunch.attach(app, named: "Kyoto town fact", to: self)
+        let fact = AppLaunch.element(in: app, "station.fact")
+        XCTAssertTrue(AppLaunch.labels(in: fact, "credit.text").isEmpty, "no credit inside the fact card")
+        let list = AppLaunch.openCredits(in: app)
+        let texts = AppLaunch.labels(in: list, "credit.text")
+        XCTAssertTrue(texts.contains { $0.contains("下京区") }, "town fact article: \(texts)")
+        XCTAssertTrue(texts.contains { $0.contains("京都駅") }, "station article: \(texts)")
+        let photos = AppLaunch.labels(in: list, "credit.photo")
+        XCTAssertTrue(photos.contains { $0.contains("663highland") }, "hero photo author: \(photos)")
+        AppLaunch.attach(app, named: "Kyoto credits", to: self)
     }
 
     @MainActor
