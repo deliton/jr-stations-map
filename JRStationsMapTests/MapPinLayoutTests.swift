@@ -34,7 +34,9 @@ struct MapPinLayoutTests {
         #expect(Self.ids([station], [Self.record("a", across: 100)]) == (fits ? ["a"] : []))
     }
 
-    @Test(arguments: [(false, 164.0, true), (true, 164, false), (true, 184, true), (true, 30, true), (false, 30, false)])
+    @Test(arguments: [
+        (false, 164.0, true), (true, 164, false), (true, 184, true), (true, 30, true), (false, 30, false),
+    ])
     func onlyTheSideWithTheNameIsKeptFree(labelIsAbove: Bool, down: Double, fits: Bool) {
         let layout = MapPinLayout(stations: [], hub: CGPoint(x: 100, y: down), labelIsAbove: labelIsAbove)
         let chosen = layout.fitting([Self.record("a", across: 100)], project: Self.flat)
