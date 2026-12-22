@@ -22,8 +22,8 @@ struct MapsLink: Hashable {
 
     @MainActor
     func opening(with openURL: OpenURLAction) -> () -> Void {
-        let choices = [defaultApp, appleMaps].compactMap { $0 }
-        return { Self.open(choices[...], with: openURL) }
+        let choices = ArraySlice([defaultApp, appleMaps].compactMap { $0 })
+        return { Self.open(choices, with: openURL) }
     }
 
     @MainActor
