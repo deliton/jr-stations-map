@@ -112,7 +112,7 @@ final class StationDatabase {
             SELECT id, \(language.title), IFNULL(pin.lat, station.lat), IFNULL(pin.lon, station.lon),
             served.colors, IFNULL(served.lines, 0), pin.link
             FROM station LEFT JOIN served ON served.station = id LEFT JOIN shared ON shared.station = id
-            LEFT JOIN station_pin pin ON pin.station_id = id
+            LEFT JOIN station_pin pin ON pin.station_id = id \(MapProbe.isOld ? "AND 0" : "")
             WHERE status = 'open' AND parent_id IS NULL
             ORDER BY 6 DESC, IFNULL(shared.others, 0) DESC, id
             """
@@ -135,6 +135,7 @@ final class StationDatabase {
     func linePaths(
         _ detail: LineDetail, in area: StationArea, known: [String: LinePath] = [:]
     ) throws -> [LinePath] {
+        if MapProbe.isOld { return try oldPaths(connection).filter { $0.crosses(area) } }
         let sql = """
             SELECT track.id, line.id, line.color, track.polyline, track.lanes
             FROM line_track track JOIN line ON line.id = track.line_id
