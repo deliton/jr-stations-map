@@ -5,14 +5,14 @@ struct ScreenChrome: ViewModifier {
     @Environment(Router.self) private var router
 
     func body(content: Content) -> some View {
-        content
-            .toolbar(.hidden, for: .navigationBar)
-            .overlay(alignment: .topLeading) {
-                JRIconButton(icon: .back, label: "戻る", kind: kind, action: router.back)
-                    .padding(.horizontal, Space.pt16)
-                    .accessibilitySortPriority(1)
-                    .accessibilityIdentifier("screen.back")
-            }
+        ZStack(alignment: .topLeading) {
+            JRIconButton(icon: .back, label: "戻る", kind: kind, action: router.back)
+                .padding(.horizontal, Space.pt16)
+                .accessibilityIdentifier("screen.back")
+                .zIndex(1)
+            content
+        }
+        .toolbar(.hidden, for: .navigationBar)
     }
 }
 

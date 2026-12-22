@@ -23,6 +23,19 @@ final class StationScreenUITests: XCTestCase {
     }
 
     @MainActor
+    func testTheBackButtonIsReadBeforeThePage() throws {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        XCTAssertTrue(app.buttons["screen.back"].waitForExistence(timeout: 5))
+
+        let either = NSPredicate(format: "identifier IN %@", ["screen.back", "station.Q801046"])
+        let read = app.descendants(matching: .any).matching(either).allElementsBoundByIndex.map(\.identifier)
+        XCTAssertEqual(read.first, "screen.back", "read in this order: \(read)")
+        XCTAssertTrue(read.contains("station.Q801046"))
+    }
+
+    @MainActor
     func testKyotoCreditsItsPhotosAndArticlesOnceAtTheEnd() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
