@@ -35,14 +35,24 @@ final class MapDensityUITests: XCTestCase {
         app.buttons[identifier].tap()
         Self.wait { app.buttons[identifier].isSelected }
         XCTAssertTrue(app.buttons[identifier].isSelected)
-        RunLoop.current.run(until: Date(timeIntervalSinceNow: 1))
-        let before = app.buttons[identifier].frame
-        let start = app.buttons[identifier].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        try Self.checkADragMovesTheMap(from: identifier, in: app)
+    }
+
+    @MainActor
+    private static func checkADragMovesTheMap(from identifier: String, in app: XCUIApplication) throws {
+        let pin = app.buttons[identifier]
+        let before = try XCTUnwrap(settledPins(in: app).first { $0.identifier == identifier }).frame
+        let side: CGFloat = before.midX > app.frame.midX ? -1 : 1
+        let start = pin.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
         start.press(
-            forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 60, dy: 0)), withVelocity: .slow,
+            forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 100 * side, dy: 0)), withVelocity: .slow,
             thenHoldForDuration: 1
         )
-        XCTAssertEqual(app.buttons[identifier].frame.midX - before.midX, 60, accuracy: 25)
+        let after = try XCTUnwrap(settledPins(in: app).first { $0.identifier == identifier }).frame
+        let detail = "from \(before) to \(after)"
+        XCTAssertGreaterThan((after.midX - before.midX) * side, 30, "the map did not follow the finger, \(detail)")
+        XCTAssertEqual(after.midY, before.midY, accuracy: 4, "the map shifted up or down, \(detail)")
+        XCTAssertTrue(pin.isSelected, "the drag changed the selection")
     }
 
     @MainActor

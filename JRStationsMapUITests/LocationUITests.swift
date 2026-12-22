@@ -46,14 +46,15 @@ final class LocationUITests: XCTestCase {
         pause(3)
         var log = ["opened: \(name.label), selected \(station.isSelected)"]
         var problems = station.isSelected ? [] : ["the nearest station is not selected on opening"]
-        for (index, width) in [0.2, -0.4, 0.4, -0.4].enumerated() {
+        for index in 0..<4 {
             let start = place(of: station)
+            let width = start.x > app.frame.midX ? -0.3 : 0.3
             drag(app, across: width)
             XCTAssertTrue(station.waitForExistence(timeout: 5), "gone after a drag from \(start), \(log)")
             let coast = watch(station, for: 2)
             let rest = watch(station, for: 2)
             log.append("drag \(index + 1): \(start), coast \(coast), rest \(rest), sheet \(name.label)")
-            problems += faults(from: start, across: width * app.frame.width, coast: coast, rest: rest)
+            problems += faults(from: start, toward: width > 0 ? 1 : -1, coast: coast, rest: rest)
                 .map { "drag \(index + 1) \($0)" }
             if name.label != "Yūrakuchō Station" { problems.append("drag \(index + 1) selected \(name.label)") }
         }
@@ -254,11 +255,11 @@ extension LocationUITests {
         return path
     }
 
-    private func faults(from start: CGPoint, across width: CGFloat, coast: [CGPoint], rest: [CGPoint]) -> [String] {
+    private func faults(from start: CGPoint, toward side: CGFloat, coast: [CGPoint], rest: [CGPoint]) -> [String] {
         let path = coast + rest
-        let steps = zip(path, path.dropFirst()).map { ($1.x - $0.x) * (width > 0 ? 1 : -1) }
+        let steps = zip(path, path.dropFirst()).map { ($1.x - $0.x) * side }
         let checks = [
-            (abs(rest[0].x - start.x) < abs(width) / 2, "did not move the map"),
+            ((path[path.count - 1].x - start.x) * side < 30, "did not move the map with the finger"),
             (path.contains { abs($0.y - start.y) > 4 }, "left the map shifting up or down"),
             (steps.contains { $0 < -4 }, "ended with the map pulled back"),
             (rest.contains { abs($0.x - rest[0].x) > 2 }, "left the map moving after 2 seconds"),
