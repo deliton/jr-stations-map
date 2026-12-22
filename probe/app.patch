@@ -1,0 +1,296 @@
+diff --git a/JRStationsMap/Stations/LineWeight.swift b/JRStationsMap/Stations/LineWeight.swift
+index 1421bd33..78b20032 100644
+--- a/JRStationsMap/Stations/LineWeight.swift
++++ b/JRStationsMap/Stations/LineWeight.swift
+@@ -33,19 +33,19 @@ struct LineWeight: Equatable {
+     }
+ 
+     var hasCasing: Bool {
+-        line > Self.thinnest
++        line > Self.thinnest && !MapProbe.isOld
+     }
+ 
+     var lane: Double {
+-        line + Self.gap
++        MapProbe.isOld ? 4 : line + Self.gap
+     }
+ 
+     var dot: CGFloat {
+-        Size.stationDot * max(Self.smallestDot, line / Self.widest)
++        MapProbe.isOld ? 20 : Size.stationDot * max(Self.smallestDot, line / Self.widest)
+     }
+ 
+     var stroke: StrokeStyle {
+-        Self.round(line)
++        Self.round(MapProbe.isOld ? 4 : line)
+     }
+ 
+     var casing: StrokeStyle {
+diff --git a/JRStationsMap/Stations/MapLocator.swift b/JRStationsMap/Stations/MapLocator.swift
+index fcd9f97f..060d2c55 100644
+--- a/JRStationsMap/Stations/MapLocator.swift
++++ b/JRStationsMap/Stations/MapLocator.swift
+@@ -16,7 +16,7 @@ final class MapLocator {
+     private var glide: Animation?
+ 
+     init() {
+-        position = .region(StationMapDefaults.start)
++        position = .region(MapProbe.start ?? StationMapDefaults.start)
+     }
+ 
+     func update(_ fix: UserFix?, store: (any StationStore)?, picker: MapSelectionModel) async {
+diff --git a/JRStationsMap/Stations/MapProbe.swift b/JRStationsMap/Stations/MapProbe.swift
+new file mode 100644
+index 00000000..e19febff
+--- /dev/null
++++ b/JRStationsMap/Stations/MapProbe.swift
+@@ -0,0 +1,19 @@
++import MapKit
++
++enum MapProbe {
++    nonisolated(unsafe) static var style = UserDefaults.standard.string(forKey: "probeStyle") ?? "new"
++    static var isOld: Bool { style == "old" }
++
++    static let start: MKCoordinateRegion? = UserDefaults.standard.string(forKey: "probeRegion").flatMap { text in
++        let numbers = text.split(separator: ",").compactMap { Double($0) }
++        guard numbers.count == 3 else { return nil }
++        return region(numbers[0], numbers[1], numbers[2])
++    }
++
++    static func region(_ latitude: Double, _ longitude: Double, _ span: Double) -> MKCoordinateRegion {
++        MKCoordinateRegion(
++            center: CLLocationCoordinate2D(latitude: latitude, longitude: longitude),
++            span: MKCoordinateSpan(latitudeDelta: span, longitudeDelta: span)
++        )
++    }
++}
+diff --git a/JRStationsMap/Stations/RailLines.swift b/JRStationsMap/Stations/RailLines.swift
+index 66641bb0..99570e10 100644
+--- a/JRStationsMap/Stations/RailLines.swift
++++ b/JRStationsMap/Stations/RailLines.swift
+@@ -11,7 +11,7 @@ struct RailLines: MapContent {
+                 .stroke(path.color, style: LineWeight.expressStroke)
+                 .mapOverlayLevel(level: .aboveRoads)
+         }
+-        if weight.hasCasing {
++        if weight.hasCasing, MapProbe.style != "bare" {
+             ForEach(local) { path in
+                 MapPolyline(coordinates: path.coordinates)
+                     .stroke(Color(.lineCasing), style: weight.casing)
+@@ -19,17 +19,17 @@ struct RailLines: MapContent {
+             }
+         }
+         ForEach(local) { path in
+-            if path.shades.isEmpty {
++            if path.shades.isEmpty || MapProbe.isOld || MapProbe.style == "flat" {
+                 MapPolyline(coordinates: path.coordinates)
+                     .stroke(path.color, style: weight.stroke)
+-                    .mapOverlayLevel(level: .aboveLabels)
++                    .mapOverlayLevel(level: MapProbe.style == "plain" ? .aboveRoads : .aboveLabels)
+             } else {
+                 MapPolyline(coordinates: path.coordinates)
+                     .stroke(
+                         LinearGradient(stops: path.shades, startPoint: .leading, endPoint: .trailing),
+                         style: weight.stroke
+                     )
+-                    .mapOverlayLevel(level: .aboveLabels)
++                    .mapOverlayLevel(level: MapProbe.style == "plain" ? .aboveRoads : .aboveLabels)
+             }
+         }
+     }
+diff --git a/JRStationsMap/Stations/SelectedStationPin.swift b/JRStationsMap/Stations/SelectedStationPin.swift
+index ba3821f0..c5340ffd 100644
+--- a/JRStationsMap/Stations/SelectedStationPin.swift
++++ b/JRStationsMap/Stations/SelectedStationPin.swift
+@@ -78,7 +78,9 @@ struct StationPin<Dot: View>: View {
+ 
+     var body: some View {
+         ZStack {
+-            if let hub {
++            if let hub, MapProbe.isOld {
++                InterchangeHub(lines: hub.lines)
++            } else if let hub {
+                 StationHub(station: hub, labelIsAbove: labelIsAbove)
+                     .transition(reduceMotion ? AnyTransition.opacity : Self.grow)
+             } else {
+diff --git a/JRStationsMapTests/MapProbeTests.swift b/JRStationsMapTests/MapProbeTests.swift
+new file mode 100644
+index 00000000..ec619bb0
+--- /dev/null
++++ b/JRStationsMapTests/MapProbeTests.swift
+@@ -0,0 +1,116 @@
++import MapKit
++import QuartzCore
++import SwiftUI
++import Testing
++
++@testable import JRStationsMap
++
++@MainActor
++final class FrameMeter: NSObject {
++    private var link: CADisplayLink?
++    private var stamps: [CFTimeInterval] = []
++    private var processor = 0.0
++
++    static func processorSeconds() -> Double {
++        var usage = rusage()
++        getrusage(RUSAGE_SELF, &usage)
++        let whole = Double(usage.ru_utime.tv_sec + usage.ru_stime.tv_sec)
++        return whole + Double(usage.ru_utime.tv_usec + usage.ru_stime.tv_usec) / 1e6
++    }
++
++    func start() {
++        processor = Self.processorSeconds()
++        let link = CADisplayLink(target: self, selector: #selector(tick))
++        link.add(to: .main, forMode: .common)
++        self.link = link
++    }
++
++    @objc func tick() {
++        stamps.append(CACurrentMediaTime())
++    }
++
++    func stop() -> String {
++        link?.invalidate()
++        let spent = Self.processorSeconds() - processor
++        let gaps = zip(stamps, stamps.dropFirst()).map { ($1 - $0) * 1000 }.sorted()
++        guard let worst = gaps.last else { return "no frames" }
++        let total = gaps.reduce(0, +) / 1000
++        let late = gaps.reduce(0) { $0 + max(0, $1 - 25) } / total
++        let slow = gaps.filter { $0 > 50 }.count
++        let middle = gaps[gaps.count / 2]
++        let high = gaps[gaps.count * 95 / 100]
++        return String(
++            format: "fps %.1f p50 %.1f p95 %.1f worst %.0f ms, late %.0f ms/s, over50ms %d, cpu %.2f s in %.1f s",
++            Double(gaps.count) / total, middle, high, worst, late, slow, spent, total
++        )
++    }
++}
++
++struct ProbeMap: View {
++    let model: StationMapModel
++    let locator: MapLocator
++
++    var body: some View {
++        MapReader { proxy in
++            StationMapView(
++                model: model, locator: locator, fix: nil, selected: nil, showsStations: true,
++                places: MapPlacePins(places: [], selectedID: nil, onSelect: { _ in }), onSelect: { _ in },
++                onTap: { _ in }, onSettle: { _ in }, onMove: {}, proxy: proxy
++            )
++        }
++    }
++}
++
++@MainActor
++@Suite(.serialized)
++struct MapProbeTests {
++    static let tours: [(String, [MKCoordinateRegion])] = [
++        ("tokyo wide", tour(35.63, 139.68, 0.43)),
++        ("tokyo near", tour(35.68, 139.75, 0.12)),
++    ]
++
++    static func tour(_ latitude: Double, _ longitude: Double, _ span: Double) -> [MKCoordinateRegion] {
++        let home = MapProbe.region(latitude, longitude, span)
++        return [
++            home, MapProbe.region(latitude, longitude + span * 0.28, span), home,
++            MapProbe.region(latitude, longitude, span * 1.44), home, MapProbe.region(latitude, longitude, span * 0.47),
++            home,
++        ]
++    }
++
++    static func run(_ name: String, style: String, stops: [MKCoordinateRegion]) async throws -> String {
++        MapProbe.style = style
++        let model = StationMapModel.bundled()
++        let locator = MapLocator()
++        locator.position = .region(stops[0])
++        let window = try Host.show(ProbeMap(model: model, locator: locator))
++        try await Task.sleep(for: .seconds(4))
++        let points = model.lines.reduce(0) { $0 + $1.coordinates.count }
++        let stops = Array(stops.dropFirst())
++        let meter = FrameMeter()
++        meter.start()
++        for stop in stops {
++            withAnimation(.easeInOut(duration: 1)) { locator.position = .region(stop) }
++            try await Task.sleep(for: .milliseconds(1300))
++        }
++        let result = meter.stop()
++        window.isHidden = true
++        window.rootViewController = nil
++        try await Task.sleep(for: .milliseconds(500))
++        MapProbe.style = "new"
++        return "PROBE \(name) \(style) [\(model.lines.count) lines, \(points) pts] \(result)"
++    }
++
++    @Test(arguments: [1, 2, 3])
++    func frames(round: Int) async throws {
++        var report: [String] = []
++        for (name, stops) in Self.tours {
++            for style in round.isMultiple(of: 2) ? ["new", "flat", "old"] : ["old", "flat", "new"] {
++                report.append(try await Self.run("round \(round) \(name)", style: style, stops: stops))
++            }
++        }
++        let text = report.joined(separator: "\n")
++        print(text)
++        Issue.record("\(text)")
++    }
++}
+diff --git a/JRStationsMapUITests/MapProbeUITests.swift b/JRStationsMapUITests/MapProbeUITests.swift
+new file mode 100644
+index 00000000..7cb10fea
+--- /dev/null
++++ b/JRStationsMapUITests/MapProbeUITests.swift
+@@ -0,0 +1,53 @@
++import XCTest
++
++final class MapProbeUITests: XCTestCase {
++    @MainActor
++    func testPictures() throws {
++        XCUIDevice.shared.appearance = .dark
++        for (name, region, styles) in [
++            ("far", "34.9858,135.7588,0.6", ["old", "new", "flat", "plain", "bare"]),
++            ("close", "34.9858,135.7588,0.06", ["old", "new"]),
++            ("opening", "34.9858,135.7588,0.14", ["old", "new"]),
++            ("wide", "34.9858,135.7588,0.3", ["new"]), ("wider", "34.9858,135.7588,1.5", ["new"]),
++            ("tokyo", "35.6812,139.7671,0.06", ["old", "new"]),
++        ] {
++            for style in styles {
++                _ = shoot("\(name)-\(style)", region: region, style: style)
++            }
++        }
++    }
++
++    @MainActor
++    func testMoving() throws {
++        XCUIDevice.shared.appearance = .dark
++        for style in ["new", "plain"] {
++            let app = shoot("move-\(style)-0", region: "34.9858,135.7588,0.14", style: style)
++            let map = app.maps.firstMatch
++            for (step, scale) in [0.4, 0.5, 2.5, 3].enumerated() {
++                map.pinch(withScale: scale, velocity: scale < 1 ? -1.5 : 1.5)
++                pause(3)
++                AppLaunch.attach(app, named: "move-\(style)-\(step + 1)", to: self)
++            }
++            let from = map.coordinate(withNormalizedOffset: CGVector(dx: 0.7, dy: 0.45))
++            from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: -220, dy: 60)))
++            pause(3)
++            AppLaunch.attach(app, named: "move-\(style)-5", to: self)
++        }
++    }
++
++    @MainActor
++    private func pause(_ seconds: Double) {
++        RunLoop.current.run(until: Date(timeIntervalSinceNow: seconds))
++    }
++
++    @MainActor
++    private func shoot(_ name: String, region: String, style: String) -> XCUIApplication {
++        let app = AppLaunch.app(language: "ja", locale: "ja_JP")
++        app.launchArguments += ["-probeStyle", style, "-probeRegion", region]
++        app.launch()
++        XCTAssertTrue(app.staticTexts["map.status"].waitForExistence(timeout: 30))
++        pause(5)
++        AppLaunch.attach(app, named: name, to: self)
++        return app
++    }
++}
