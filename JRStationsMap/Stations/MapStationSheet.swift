@@ -21,6 +21,7 @@ struct MapStationSheet: View {
                         alignment: isLargeText ? .leading : .trailing
                     )
                     .fixedSize()
+                    .padding(.top, Space.pt4)
                     .accessibilityIdentifier("map.sheet.trip")
                 }
             }
@@ -55,7 +56,7 @@ struct MapStationSheet: View {
     private var headerLayout: AnyLayout {
         isLargeText
             ? AnyLayout(VStackLayout(alignment: .leading, spacing: Space.pt8))
-            : AnyLayout(HStackLayout(alignment: .bottom, spacing: Space.pt12))
+            : AnyLayout(HStackLayout(alignment: .top, spacing: Space.pt12))
     }
 
     private var buttonLayout: AnyLayout {
