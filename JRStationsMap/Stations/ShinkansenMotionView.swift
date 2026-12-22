@@ -16,8 +16,8 @@ struct ShinkansenMotionLayer: View {
         GeometryReader { geometry in
             let area = geometry.frame(in: .global)
             ShinkansenCanvas(
-                scene: motion.scene, drift: motion.drift, origin: area.origin,
-                pace: reduceMotion ? .still : .running, isDark: colorScheme == .dark
+                motion: motion, origin: area.origin, pace: reduceMotion ? .still : .running,
+                isDark: colorScheme == .dark
             )
             .onChange(of: area, initial: true) { motion.fit(area) }
         }
@@ -27,14 +27,20 @@ struct ShinkansenMotionLayer: View {
 }
 
 struct ShinkansenCanvas: UIViewRepresentable {
-    let scene: ShinkansenScene
-    var drift = CGAffineTransform.identity
+    var scene = ShinkansenScene()
+    var motion: ShinkansenMotion?
     var origin = CGPoint.zero
     let pace: ShinkansenPace
     let isDark: Bool
 
+    var current: ShinkansenScene { motion?.scene ?? scene }
+
+    var drift: CGAffineTransform { motion?.drift ?? .identity }
+
     func makeUIView(context: Context) -> ShinkansenMotionView {
-        ShinkansenMotionView()
+        let view = ShinkansenMotionView()
+        motion?.attach(view)
+        return view
     }
 
     func updateUIView(_ view: ShinkansenMotionView, context: Context) {
@@ -48,6 +54,7 @@ final class ShinkansenMotionView: UIView {
     private let started = CACurrentMediaTime()
     private(set) var strands: [ShinkansenStrand] = []
     private var canvas: ShinkansenCanvas?
+    private var drawn: ShinkansenScene?
 
     override init(frame: CGRect) {
         super.init(frame: frame)
@@ -62,13 +69,18 @@ final class ShinkansenMotionView: UIView {
     }
 
     func show(_ canvas: ShinkansenCanvas) {
-        let last = self.canvas
+        if canvas.isDark != self.canvas?.isDark || canvas.pace != self.canvas?.pace {
+            drawn = nil
+        }
         self.canvas = canvas
+        refresh()
+    }
+
+    func refresh() {
+        guard let canvas else { return }
         CATransaction.begin()
         CATransaction.setDisableActions(true)
-        if canvas.scene != last?.scene || canvas.isDark != last?.isDark || canvas.pace != last?.pace {
-            draw(canvas)
-        }
+        draw(canvas.current, canvas)
         stage.setAffineTransform(canvas.drift)
         stage.position = CGPoint(x: -canvas.origin.x, y: -canvas.origin.y)
         CATransaction.commit()
@@ -89,8 +101,17 @@ final class ShinkansenMotionView: UIView {
         window == nil && canvas.pace == .running ? .still : canvas.pace
     }
 
-    private func draw(_ canvas: ShinkansenCanvas) {
-        let routes = canvas.scene.routes
+    private func draw(_ scene: ShinkansenScene, _ canvas: ShinkansenCanvas) {
+        if scene.routes != drawn?.routes || scene.isClose != drawn?.isClose {
+            draw(scene.routes, isClose: scene.isClose, canvas)
+        }
+        if scene.holes != drawn?.holes || scene.area != drawn?.area {
+            cut(scene)
+        }
+        drawn = scene
+    }
+
+    private func draw(_ routes: [[CGPoint]], isClose: Bool, _ canvas: ShinkansenCanvas) {
         while strands.count > routes.count {
             strands.removeLast().layer.removeFromSuperlayer()
         }
@@ -101,10 +122,10 @@ final class ShinkansenMotionView: UIView {
         }
         let traits = UITraitCollection(userInterfaceStyle: canvas.isDark ? .dark : .light)
         for (strand, route) in zip(strands, routes) {
-            strand.draw(route, isClose: canvas.scene.isClose, traits: traits)
+            strand.paint(traits)
+            strand.draw(route, isClose: isClose)
             strand.move(at: pace(canvas), since: started)
         }
-        cut(canvas.scene)
     }
 
     private func cut(_ scene: ShinkansenScene) {

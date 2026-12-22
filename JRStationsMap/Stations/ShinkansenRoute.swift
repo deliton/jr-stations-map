@@ -59,16 +59,22 @@ enum ShinkansenRoute {
     }
 
     static func touches(_ start: CGPoint, _ end: CGPoint, _ area: CGRect) -> Bool {
-        max(start.x, end.x) >= area.minX && min(start.x, end.x) <= area.maxX
-            && max(start.y, end.y) >= area.minY && min(start.y, end.y) <= area.maxY
+        meets(start.x, end.x, area.minX, area.maxX) && meets(start.y, end.y, area.minY, area.maxY)
     }
 
-    static func beside(_ path: [CGPoint], by offset: Double) -> [CGPoint] {
-        guard path.count > 1 else { return path }
+    private static func meets(_ start: CGFloat, _ end: CGFloat, _ low: CGFloat, _ high: CGFloat) -> Bool {
+        (start >= low || end >= low) && (start <= high || end <= high)
+    }
+
+    static func beside(_ path: [CGPoint], by offsets: [Double]) -> [[CGPoint]] {
+        guard path.count > 1 else { return offsets.map { _ in path } }
         let points = path.map { SIMD2(Double($0.x), Double($0.y)) }
-        return zip(points, LaneSpread.sides(points)).map { point, side in
-            let moved = point - side * offset
-            return CGPoint(x: moved.x, y: moved.y)
+        let sides = LaneSpread.sides(points)
+        return offsets.map { offset in
+            points.indices.map { index in
+                let moved = points[index] - sides[index] * offset
+                return CGPoint(x: moved.x, y: moved.y)
+            }
         }
     }
 
@@ -80,8 +86,18 @@ enum ShinkansenRoute {
         hypot(end.x - start.x, end.y - start.y)
     }
 
-    static func distance(from point: CGPoint, to path: [CGPoint]) -> CGFloat {
-        zip(path, path.dropFirst()).reduce(.infinity) { min($0, distance(from: point, start: $1.0, end: $1.1)) }
+    static func passes(_ path: [CGPoint], within reach: CGFloat, of point: CGPoint) -> Bool {
+        let (left, right) = (point.x - reach, point.x + reach)
+        let (top, bottom) = (point.y - reach, point.y + reach)
+        for index in path.indices.dropFirst() {
+            let (start, end) = (path[index - 1], path[index])
+            if meets(start.x, end.x, left, right), meets(start.y, end.y, top, bottom),
+                distance(from: point, start: start, end: end) < reach
+            {
+                return true
+            }
+        }
+        return false
     }
 
     private static func distance(from point: CGPoint, start: CGPoint, end: CGPoint) -> CGFloat {

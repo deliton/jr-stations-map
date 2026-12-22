@@ -3,10 +3,11 @@ import SwiftUI
 
 struct RailLines: MapContent {
     let lines: [LinePath]
+    let lit: [ExpressPath]
     let weight: LineWeight
 
     var body: some MapContent {
-        ShinkansenGlow(lines: express, weight: weight)
+        ShinkansenGlow(lines: lit, weight: weight)
         if weight.hasCasing {
             ForEach(local) { CasedLine(path: $0, stroke: weight.casing) }
         }
@@ -53,7 +54,7 @@ struct ShadedLine: MapContent {
 }
 
 struct ShinkansenGlow: MapContent {
-    let lines: [LinePath]
+    let lines: [ExpressPath]
     let weight: LineWeight
 
     var body: some MapContent {

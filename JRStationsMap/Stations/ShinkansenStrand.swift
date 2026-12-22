@@ -13,6 +13,7 @@ final class ShinkansenStrand {
     }
     private var distance = 0.0
     private var isClose = true
+    private var style: UIUserInterfaceStyle?
 
     init() {
         (wind + light).forEach(layer.addSublayer)
@@ -35,17 +36,28 @@ final class ShinkansenStrand {
         return line
     }
 
-    func draw(_ route: [CGPoint], isClose: Bool, traits: UITraitCollection) {
+    func paint(_ traits: UITraitCollection) {
+        guard traits.userInterfaceStyle != style else { return }
+        style = traits.userInterfaceStyle
+        let breeze = UIColor(resource: .shinkansenWind).resolvedColor(with: traits).cgColor
+        for line in wind {
+            line.strokeColor = breeze
+        }
+        for (line, part) in zip(light, Self.beams) {
+            line.strokeColor = UIColor(resource: part.beam.color).cgColor
+        }
+    }
+
+    func draw(_ route: [CGPoint], isClose: Bool) {
         distance = Double(ShinkansenRoute.length(route))
-        for (line, streak) in zip(wind, ShinkansenLook.wind) {
+        let paths = isClose ? ShinkansenRoute.beside(route, by: ShinkansenLook.wind.map(\.offset)).map(Self.path) : []
+        for (index, line) in wind.enumerated() {
             line.isHidden = !isClose
-            line.path = isClose ? Self.path(ShinkansenRoute.beside(route, by: streak.offset)) : nil
-            line.strokeColor = UIColor(resource: .shinkansenWind).resolvedColor(with: traits).cgColor
+            line.path = isClose ? paths[index] : nil
         }
         let path = Self.path(route)
         for (line, part) in zip(light, Self.beams) {
             line.path = path
-            line.strokeColor = UIColor(resource: part.beam.color).cgColor
             line.lineDashPattern = ShinkansenRun(beam: part.beam, distance: distance).pattern
         }
         self.isClose = isClose

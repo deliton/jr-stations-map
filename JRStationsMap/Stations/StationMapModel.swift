@@ -46,6 +46,7 @@ final class StationMapModel {
     private let database: StationDatabase?
     private(set) var stations: [StationRecord] = []
     private(set) var lines: [LinePath] = []
+    private(set) var express: [ExpressPath] = []
     private(set) var showsLinks = false
     private(set) var weight = LineWeight(line: LineWeight.opening.line)
     private(set) var status: MapStatus
@@ -80,11 +81,11 @@ final class StationMapModel {
             status = Self.describe(
                 shown: Self.count(stations, in: area), total: Self.count(ranked, in: area)
             )
-            lines = try paths(region, around: around, from: database)
+            draw(try paths(region, around: around, from: database))
             showsLinks = LineDetail.fitting(region) == .near
         } catch {
             stations = []
-            lines = []
+            draw([])
             laned = []
             showsLinks = false
             status = .unreadable
@@ -98,8 +99,13 @@ final class StationMapModel {
             showsLinks = false
         }
         if respread(region, scale: scale) {
-            lines = laned.map(sideBySide)
+            draw(laned.map(sideBySide))
         }
+    }
+
+    private func draw(_ paths: [LinePath]) {
+        lines = paths
+        express = ExpressPath.unshared(paths)
     }
 
     func thin(_ region: MKCoordinateRegion, scale: Double? = nil) {

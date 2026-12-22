@@ -23,6 +23,10 @@ struct MapFrame: Equatable {
         toScreen = toWorld.inverted()
     }
 
+    var scale: Double {
+        Self.world / Double(hypot(toWorld.a, toWorld.b))
+    }
+
     static func spot(_ place: Coordinate) -> CGPoint {
         let position = StationDensity.position(place) * world
         return CGPoint(x: position.x, y: position.y)

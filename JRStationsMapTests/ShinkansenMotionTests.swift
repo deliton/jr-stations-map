@@ -29,13 +29,8 @@ struct FlatMap {
 
 @MainActor
 struct ShinkansenMotionTests {
-    static func line(_ id: String, _ map: FlatMap, from start: CGPoint, to end: CGPoint) -> LinePath {
-        let track = [start, end].map(map.place)
-        return LinePath(
-            id: id, lineID: id, color: .white,
-            coordinates: track.map { CLLocationCoordinate2D(latitude: $0.latitude, longitude: $0.longitude) },
-            kind: .shinkansen
-        )
+    static func line(_ id: String, _ map: FlatMap, from start: CGPoint, to end: CGPoint) -> ExpressPath {
+        ExpressPath(id: id, lineID: id, coordinates: [start, end].map { map.place($0).point })
     }
 
     static func isClose(_ first: CGPoint, _ second: CGPoint) -> Bool {
@@ -49,6 +44,7 @@ struct ShinkansenMotionTests {
         for point in [CGPoint(x: 10, y: 20), CGPoint(x: 380, y: 790)] {
             #expect(Self.isClose(frame.point(map.place(point)), point))
         }
+        #expect(abs(frame.scale / (map.pointsPerUnit * MapFrame.world) - 1) < 0.001)
     }
 
     @Test func aMapThatCannotSayWhereItIsHasNoFrame() {
@@ -92,18 +88,26 @@ struct ShinkansenMotionTests {
         let map = FlatMap()
         let motion = ShinkansenMotion()
         let line = Self.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 420))
-        let local = LinePath(id: "b", lineID: "b", color: .red, coordinates: line.coordinates)
-        motion.show([local], detail: .near, in: map.frame)
-        motion.follow([local], in: map.frame)
+        var asked = 0
+        let place = {
+            asked += 1
+            return map.frame
+        }
+        motion.show([], detail: .near, in: place())
+        motion.follow([], in: place())
         #expect(motion.scene == ShinkansenScene())
-        motion.follow([line, local], in: map.frame)
+        #expect(!motion.isRunning)
+        #expect(asked == 0)
+        motion.follow([line], in: place())
         #expect(motion.scene.routes.count == 1)
+        #expect(motion.isRunning)
+        #expect(asked == 1)
         motion.show([line], detail: .overview, in: map.frame)
         #expect(!motion.scene.isClose)
         motion.follow([line], in: nil)
         #expect(motion.scene.routes.isEmpty)
         motion.show([line], detail: .near, in: map.frame)
-        motion.show([local], detail: .near, in: map.frame)
+        motion.follow([], in: map.frame)
         #expect(motion.scene.routes.isEmpty)
     }
 
@@ -205,6 +209,27 @@ struct ShinkansenViewTests {
         #expect(view.layer.sublayers?.first?.position == CGPoint(x: 0, y: -40))
         view.show(Self.canvas([]))
         #expect(view.strands.isEmpty)
+    }
+
+    @Test func theScreenFollowsTheMapWithoutWaitingForSwiftUI() throws {
+        let map = FlatMap()
+        let motion = ShinkansenMotion()
+        let view = ShinkansenMotionView()
+        motion.attach(view)
+        view.show(ShinkansenCanvas(motion: motion, pace: .running, isDark: true))
+        let line = ShinkansenMotionTests.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 300))
+        motion.show([line], detail: .near, in: map.frame)
+        let stage = try #require(view.layer.sublayers?.first)
+        #expect(view.strands.count == 1)
+        #expect(stage.mask == nil)
+        motion.cover([MapCover.circle(map.place(CGPoint(x: 100, y: 300)), radius: 10)])
+        #expect(stage.mask != nil)
+        motion.follow([line], in: FlatMap(center: CGPoint(x: 878_002, y: 397_000)).frame)
+        #expect(abs(stage.affineTransform().tx + 20) < 0.01)
+        motion.follow([], in: map.frame)
+        #expect(view.strands.isEmpty)
+        #expect(stage.mask == nil)
+        #expect(stage.affineTransform().isIdentity)
     }
 
     @Test func overlappingMarksStayCutOut() {

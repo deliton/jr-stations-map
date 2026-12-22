@@ -19,7 +19,7 @@ struct StationMapView: View {
     var body: some View {
         let marks = currentMarks
         Map(position: $locator.position) {
-            RailLines(lines: model.lines, weight: model.weight)
+            RailLines(lines: model.lines, lit: model.express, weight: model.weight)
             places
             if showsStations {
                 PlatformLinks(stations: model.links(keeping: keptIDs), weight: model.weight)
@@ -31,12 +31,13 @@ struct StationMapView: View {
         .gesture(SpatialTapGesture(coordinateSpace: .global).onEnded { onTap($0.location) })
         .onMapCameraChange(frequency: .onEnd) { context in
             model.show(context.region, scale: scale)
-            motion.show(model.lines, detail: LineDetail.fitting(context.region), in: frame(context.camera))
+            motion.show(model.express, detail: LineDetail.fitting(context.region), in: frame(context.camera))
             onSettle(context.region)
         }
         .onMapCameraChange(frequency: .continuous) { context in
-            model.follow(context.region, scale: scale)
-            motion.follow(model.lines, in: frame(context.camera))
+            let seen = motion.isRunning ? frame(context.camera) : nil
+            model.follow(context.region, scale: seen?.scale ?? scale)
+            motion.follow(model.express, in: seen ?? frame(context.camera))
             onMove()
         }
         .onGeometryChange(for: CGSize.self) {
