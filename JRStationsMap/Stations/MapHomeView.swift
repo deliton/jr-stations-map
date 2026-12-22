@@ -74,30 +74,8 @@ struct MapHomeView: View {
         )
     }
 
-    func target(at tap: CGPoint, project: MapPlacesModel.Projection) -> MapTapTarget? {
-        let stations = shownStations.compactMap { station in
-            project(Coordinate(station.coordinate)).map { MapTapSpot(id: station.id, point: $0) }
-        }
-        let pins = places.pins.compactMap { place in
-            project(place.coordinate).map { MapTapSpot(id: place.id, point: $0) }
-        }
-        return MapTapTargets(stations: stations, pins: pins).target(at: tap)
-    }
-
-    func choose(_ target: MapTapTarget?, project: MapPlacesModel.Projection) {
-        switch target {
-        case .station(let id): picker.select(id)
-        case .place(let id): picker.togglePlace(id, project: project)
-        case nil: break
-        }
-    }
-
-    private var shownStations: [StationRecord] {
-        showsStations ? map.pins(keeping: keptIDs) : []
-    }
-
     private var stationPoints: [Coordinate] {
-        shownStations.map { Coordinate($0.coordinate) }
+        showsStations ? map.pins(keeping: keptIDs).map { Coordinate($0.coordinate) } : []
     }
 
     private var hub: Coordinate? {
@@ -156,7 +134,6 @@ struct MapHomeView: View {
                 picker.togglePlace(id, project: project)
             },
             onSelect: picker.select,
-            onTap: { choose(target(at: $0, project: project), project: project) },
             onSettle: { region in
                 picker.settle(Coordinate(region.center))
                 Task { await loadPlaces(in: region) }
