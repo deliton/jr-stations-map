@@ -13,10 +13,10 @@ struct HistoryScreenTests {
                 VStack {
                     StationHistorySection(page: HistorySample.page, isAnimated: false, onNearby: {})
                     StationHistorySection(
-                        page: HistoryPage(history: HistorySample.plain, station: HistoryPageTests.kyoto)
+                        page: HistoryPage(history: HistorySample.plain)
                     )
                     StationHistorySection(
-                        page: HistoryPage(history: HistorySample.empty, station: HistoryPageTests.kyoto)
+                        page: HistoryPage(history: HistorySample.empty)
                     )
                 }
             }

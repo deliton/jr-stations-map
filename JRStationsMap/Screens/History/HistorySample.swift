@@ -114,7 +114,7 @@ enum HistorySample {
     static let plain = StationHistory(events: events, glossary: [], sources: [stationSource], town: nil)
 
     static var page: HistoryPage {
-        HistoryPage(history: kyoto, station: StationSample.kyotoSummary.name)
+        HistoryPage(history: kyoto)
     }
 }
 
@@ -127,7 +127,7 @@ enum HistorySample {
 #Preview("History · Story still missing", traits: .sizeThatFitsLayout) {
     PreviewPair {
         StationHistorySection(
-            page: HistoryPage(history: HistorySample.plain, station: StationSample.kyotoSummary.name),
+            page: HistoryPage(history: HistorySample.plain),
             isAnimated: false
         )
     }

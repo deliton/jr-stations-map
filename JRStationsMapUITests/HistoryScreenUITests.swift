@@ -28,12 +28,29 @@ final class HistoryScreenUITests: XCTestCase {
     }
 
     @MainActor
-    func testKyotoCuriositiesComeAfterTheTimeline() throws {
+    func testHistoryOpensOnTheDescriptionAndEndsInThePresent() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
         app.buttons["History"].tap()
-        XCTAssertTrue(AppLaunch.element(in: app, "history.timeline").waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["history.title"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts["history.title"].isHittable)
+        XCTAssertFalse(app.staticTexts["history.intro"].label.isEmpty)
+        AppLaunch.attach(app, named: "Kyoto history header", to: self)
+
+        let nearby = app.buttons["history.nearby"]
+        for _ in 0..<20 where !(nearby.exists && nearby.isHittable) {
+            app.swipeUp()
+        }
+        XCTAssertTrue(AppLaunch.element(in: app, "history.present").exists)
+        AppLaunch.attach(app, named: "Kyoto present card", to: self)
+        nearby.tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "explore.header").waitForExistence(timeout: 5))
+    }
+
+    @MainActor
+    func testKyotoCuriositiesComeAfterTheTimeline() throws {
+        let app = kyotoHistory()
 
         let curiosities = app.staticTexts["Curiosities"]
         for _ in 0..<12 where !(curiosities.exists && curiosities.isHittable) {
@@ -47,5 +64,43 @@ final class HistoryScreenUITests: XCTestCase {
         let text = AppLaunch.element(in: app, "history.curiosity.0.text")
         XCTAssertTrue(text.waitForExistence(timeout: 5))
         AppLaunch.attach(app, named: "Kyoto curiosities", to: self)
+    }
+
+    @MainActor
+    func testTheClockStaysReadableWhileTheDarkHeaderIsUnderIt() throws {
+        let app = kyotoHistory()
+        settle()
+        let whole = try StatusBarPixels.onScreen()
+        XCTAssertGreaterThan(whole.dark, 0.8, "dark header \(whole)")
+        XCTAssertGreaterThan(whole.light, 0.01, "light clock \(whole)")
+        AppLaunch.attach(app, named: "Clock over the History header", to: self)
+
+        let sections = app.buttons["History"]
+        let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.8))
+        let end = start.withOffset(CGVector(dx: 0, dy: 120 - sections.frame.minY))
+        start.press(forDuration: 0.1, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 0.3)
+        settle()
+        XCTAssertTrue((80...180).contains(sections.frame.minY), "header bottom at \(sections.frame.minY)")
+        let last = try StatusBarPixels.onScreen()
+        XCTAssertGreaterThan(last.dark, 0.8, "dark header \(last)")
+        XCTAssertGreaterThan(last.light, 0.01, "light clock \(last)")
+        AppLaunch.attach(app, named: "Clock over the end of the History header", to: self)
+    }
+
+    @MainActor
+    private func kyotoHistory() -> XCUIApplication {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        app.buttons["History"].tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "history.timeline").waitForExistence(timeout: 5))
+        return app
+    }
+
+    @MainActor
+    private func settle() {
+        let pause = expectation(description: "movement ends")
+        pause.isInverted = true
+        wait(for: [pause], timeout: 1)
     }
 }

@@ -13,11 +13,6 @@ struct ExploreSection: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt16) {
-            Text("周辺の見どころ")
-                .jrTextStyle(.heading)
-                .foregroundStyle(Color(.ink))
-                .accessibilityAddTraits(.isHeader)
-                .padding(.horizontal, Space.pt4)
             if catalog.places.isEmpty {
                 ExploreEmpty()
             } else {

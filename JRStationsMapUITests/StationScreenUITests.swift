@@ -23,6 +23,21 @@ final class StationScreenUITests: XCTestCase {
     }
 
     @MainActor
+    func testVoiceOverMeetsTheSectionsInsideOneBar() throws {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        let bars = app.descendants(matching: .any).matching(identifier: "station.sections")
+        XCTAssertTrue(bars.firstMatch.waitForExistence(timeout: 15))
+        XCTAssertEqual(bars.count, 1, "one bar holds the sections")
+        let bar = bars.firstMatch
+        XCTAssertEqual(bar.buttons.allElementsBoundByIndex.map(\.label), ["Overview", "History", "Explore"])
+        XCTAssertTrue(bar.buttons["Overview"].isSelected)
+        bar.buttons["Explore"].tap()
+        XCTAssertTrue(bar.buttons["Explore"].isSelected)
+        XCTAssertFalse(bar.buttons["Overview"].isSelected)
+    }
+
+    @MainActor
     func testLinesFromHereStepAlongTheLineAndOpenTheNextStation() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
@@ -65,6 +80,26 @@ final class StationScreenUITests: XCTestCase {
         let photos = AppLaunch.labels(in: list, "credit.photo")
         XCTAssertTrue(photos.contains { $0.contains("663highland") }, "hero photo author: \(photos)")
         AppLaunch.attach(app, named: "Kyoto credits", to: self)
+    }
+
+    @MainActor
+    func testOpenMapIsInEverySectionAndHandsTheStationToAMapsApp() throws {
+        let app = AppLaunch.app(route: "station/Q801046")
+        app.launch()
+        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        let open = app.buttons["station.openMap"]
+        for section in ["History", "Explore", "Overview"] {
+            app.buttons[section].tap()
+            XCTAssertTrue(open.waitForExistence(timeout: 5), section)
+            XCTAssertTrue(open.isHittable, section)
+            XCTAssertTrue(app.buttons["screen.back"].isHittable, section)
+            XCTAssertFalse(open.frame.intersects(app.buttons["screen.back"].frame), section)
+        }
+        open.tap()
+        let maps = XCUIApplication(bundleIdentifier: "com.apple.Maps")
+        XCTAssertTrue(maps.wait(for: .runningForeground, timeout: 20), "maps state \(maps.state.rawValue)")
+        AppLaunch.attach(maps, named: "Kyoto station in the maps app", to: self)
+        maps.terminate()
     }
 
     @MainActor

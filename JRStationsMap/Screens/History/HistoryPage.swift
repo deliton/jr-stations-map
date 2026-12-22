@@ -6,14 +6,7 @@ struct Curiosity: Identifiable, Hashable {
     let text: LocalizedText
 }
 
-struct HistoryHeader: Hashable {
-    let kicker: LocalizedText
-    let title: LocalizedText?
-    let intro: LocalizedText?
-}
-
 struct HistoryPage: Hashable {
-    let header: HistoryHeader?
     let events: [TimelineEvent]
     let today: LocalizedText?
     let glossary: [GlossaryTerm]
@@ -21,23 +14,27 @@ struct HistoryPage: Hashable {
 
     var hasTimeline: Bool { !events.isEmpty || today != nil }
 
-    init(history: StationHistory, station: LocalizedText) {
-        let story = history.story
-        header = HistoryPage.header(story: story, station: station)
+    init(history: StationHistory) {
         let town = HistoryPage.townFacts(history.town)
         events = HistoryPage.timeline(station: history.events, town: town.dated)
-        today = story?.today
+        today = history.story?.today
         glossary = history.glossary.map(HistoryPage.term)
         curiosities = town.undated
     }
 
-    static func header(story: StationStory?, station: LocalizedText) -> HistoryHeader? {
-        guard let story, story.title != nil || story.intro != nil else { return nil }
-        return HistoryHeader(kicker: kicker(for: station), title: story.title, intro: story.intro)
+    func timeline(for locale: Locale, in year: Int = HistoryPage.currentYear) -> HistoryMoments {
+        let past = events.filter { $0.years.start <= year }
+        let upcoming = events.filter { $0.years.start > year }
+        if let today, past.isEmpty || today.isWritten(in: locale) {
+            return HistoryMoments(past: past, present: .today(today), upcoming: upcoming)
+        }
+        return HistoryMoments(
+            past: Array(past.dropLast()), present: past.last.map(PresentMoment.latest), upcoming: upcoming
+        )
     }
 
-    static func kicker(for station: LocalizedText) -> LocalizedText {
-        LocalizedText(japanese: station.japanese + "周辺", english: "Around " + station.english)
+    static var currentYear: Int {
+        Calendar(identifier: .gregorian).component(.year, from: .now)
     }
 
     static func timeline(station: [HistoryEvent], town: [TimelineEvent]) -> [TimelineEvent] {

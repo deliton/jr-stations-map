@@ -14,38 +14,65 @@ struct Segment: Identifiable {
 struct SegmentedControl: View {
     let options: [Segment]
     @Binding var selection: String
+    var motion = Motion.slide
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
+        let slide = reduceMotion ? nil : motion
         HStack(spacing: Space.pt6) {
             ForEach(options) { option in
-                SegmentedControlSegment(option: option, selection: $selection)
+                SegmentedControlSegment(option: option, slide: slide, selection: $selection)
+            }
+        }
+        .background {
+            if let index = options.firstIndex(where: { $0.id == selection }) {
+                SegmentHighlight(position: CGFloat(index), count: options.count)
+                    .fill(Color(.primaryFill))
+                    .animation(slide, value: index)
             }
         }
         .padding(Space.pt4)
         .background(Color(.surfaceSunken), in: RoundedRectangle(cornerRadius: Radius.pt14, style: .continuous))
+        .geometryGroup()
         .accessibilityElement(children: .contain)
         .accessibilityAddTraits(.isTabBar)
     }
+}
 
+struct SegmentHighlight: Shape {
+    var position: CGFloat
+    let count: Int
+
+    var animatableData: CGFloat {
+        get { position }
+        set { position = newValue }
+    }
+
+    func path(in rect: CGRect) -> Path {
+        let width = (rect.width - Space.pt6 * CGFloat(count - 1)) / CGFloat(count)
+        let start = rect.minX + position * (width + Space.pt6)
+        let frame = CGRect(x: start, y: rect.minY, width: width, height: rect.height)
+        return Path(roundedRect: frame, cornerRadius: Radius.pt11, style: .continuous)
+    }
 }
 
 struct SegmentedControlSegment: View {
     let option: Segment
+    let slide: Animation?
     @Binding var selection: String
 
     var body: some View {
         let isActive = option.id == selection
-        let shape = RoundedRectangle(cornerRadius: Radius.pt11, style: .continuous)
-        return Button(action: select) {
+        Button(action: select) {
             Text(option.title)
                 .jrTextStyle(.segment)
                 .foregroundStyle(Color(isActive ? .onPrimary : .textLabel))
+                .animation(slide, value: isActive)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
                 .frame(maxWidth: .infinity)
                 .frame(minHeight: Size.hit)
-                .background(isActive ? Color(.primaryFill) : Color.clear, in: shape)
-                .contentShape(shape)
+                .contentShape(RoundedRectangle(cornerRadius: Radius.pt11, style: .continuous))
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(isActive ? .isSelected : [])

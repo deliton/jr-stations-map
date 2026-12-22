@@ -7,9 +7,6 @@ struct StationHistorySection: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt28) {
-            if let header = page.header {
-                HistoryHeaderCard(header: header)
-            }
             if page.hasTimeline {
                 HistoryTimelineSection(page: page, isAnimated: isAnimated, onNearby: onNearby)
             }
@@ -27,44 +24,11 @@ struct StationHistorySection: View {
     }
 }
 
-struct HistoryHeaderCard: View {
-    let header: HistoryHeader
-    @Environment(\.locale) private var locale
-
-    var body: some View {
-        VStack(alignment: .leading, spacing: Space.pt6) {
-            Text(header.kicker.resolved(for: locale))
-                .textCase(.uppercase)
-                .jrTextStyle(.eyebrow)
-                .foregroundStyle(Color(.historyOnDark))
-            if let title = header.title {
-                Text(title.resolved(for: locale))
-                    .jrTextStyle(.titleStory)
-                    .foregroundStyle(Color(.onDark))
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityAddTraits(.isHeader)
-                    .accessibilityIdentifier("history.title")
-            }
-            if let intro = header.intro {
-                Text(intro.resolved(for: locale))
-                    .jrTextStyle(.bodyIntro)
-                    .foregroundStyle(Color(.onDarkSecondary))
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("history.intro")
-            }
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(Space.pt20)
-        .background(Color(.inkSurface), in: RoundedRectangle(cornerRadius: Radius.pt18, style: .continuous))
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("history.header")
-    }
-}
-
 struct HistoryTimelineSection: View {
     let page: HistoryPage
     let isAnimated: Bool
     let onNearby: (() -> Void)?
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt14) {
@@ -73,7 +37,7 @@ struct HistoryTimelineSection: View {
                 .foregroundStyle(Color(.ink))
                 .accessibilityAddTraits(.isHeader)
                 .padding(.horizontal, Space.pt4)
-            HistoryTimeline(events: page.events, today: page.today, isAnimated: isAnimated, onNearby: onNearby)
+            HistoryTimeline(moments: page.timeline(for: locale), isAnimated: isAnimated, onNearby: onNearby)
                 .accessibilityElement(children: .contain)
                 .accessibilityIdentifier("history.timeline")
         }
