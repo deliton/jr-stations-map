@@ -92,12 +92,9 @@ struct StationMapView: View {
         guard let proxy else { return nil }
         let middle = CGPoint(x: model.size.width / 2, y: model.size.height / 2)
         let side = CGPoint(x: middle.x + StationMapDefaults.ruler, y: middle.y)
-        guard let start = proxy.convert(middle, from: .local), let end = proxy.convert(side, from: .local) else {
-            return nil
-        }
-        return StationDensity.scale(
-            from: Coordinate(start), to: Coordinate(end), apart: StationMapDefaults.ruler
-        )
+        let ends = [middle, side].compactMap { proxy.convert($0, from: .local) }.map { Coordinate($0) }
+        guard ends.count == 2 else { return nil }
+        return StationDensity.scale(from: ends[0], to: ends[1], apart: StationMapDefaults.ruler)
     }
 }
 

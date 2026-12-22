@@ -262,6 +262,20 @@ struct ShinkansenViewTests {
         window.isHidden = true
     }
 
+    @Test func aPulsingRingGrowsAndFadesOnTheScreen() async throws {
+        let window = try Host.show(Color.clear)
+        let view = ShinkansenPulseView(frame: CGRect(x: 100, y: 100, width: 60, height: 60))
+        view.show(isMoving: true, isDark: true)
+        window.addSubview(view)
+        view.layoutIfNeeded()
+        try await Host.settle()
+        let ring = try #require(view.rings.first)
+        let shown = try #require(ring.presentation())
+        #expect(shown.opacity != ring.opacity)
+        #expect(shown.transform.m11 != ring.transform.m11)
+        window.isHidden = true
+    }
+
     @Test func theLayerShowsTheMotionOnTheScreen() async throws {
         let map = SampleMap()
         let motion = ShinkansenMotion()

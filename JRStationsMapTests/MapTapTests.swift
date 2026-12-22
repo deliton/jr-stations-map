@@ -62,4 +62,40 @@ struct MapTapTests {
         #expect(touched.value == [CGPoint(x: 3, y: 0), CGPoint(x: 0, y: -4), .zero])
         #expect(chosen.value == ["b", "b", "a"])
     }
+
+    @Test func aMapWithItsStationsHiddenHasNoMarks() async throws {
+        let model = StationMapModel.bundled()
+        let window = try Host.show(Self.map(model, fix: nil, showsStations: false, chosen: Box([])))
+        for _ in 0..<40 where model.status == .loading {
+            try await Host.settle()
+        }
+        #expect(!model.stations.isEmpty)
+        #expect(ShinkansenViewTests.views(ShinkansenPulseView.self, in: window).isEmpty)
+        window.isHidden = true
+    }
+
+    @Test func aSelectedPlaceHasItsCalloutOverTheMap() async throws {
+        let model = MapPlacesModel(store: try StationLibrary.bundled())
+        await model.load(MapPlacesTests.close)
+        model.arrange(around: [], project: MapPlacesTests.projection(MapPlacesTests.close))
+        let layer = MapCalloutLayer(places: model) { _ in }.frame(width: 393, height: 852)
+        let bare = try #require(ImageRenderer(content: layer).uiImage?.pngData())
+        let pin = try #require(model.pins.first)
+        model.toggle(pin.id) { _ in CGPoint(x: 196, y: 400) }
+        let shown = try #require(ImageRenderer(content: layer).uiImage?.pngData())
+        #expect(shown != bare)
+        model.follow { _ in CGPoint(x: 196, y: -400) }
+        let past = try #require(ImageRenderer(content: layer).uiImage?.pngData())
+        #expect(past == bare)
+        model.follow { _ in CGPoint(x: 196, y: 100) }
+        let window = try Host.show(layer)
+        try await Host.settle()
+        window.isHidden = true
+    }
+
+    @Test func theMovingViewsAreOnlyMadeInCode() {
+        #expect(ShinkansenMotionView(coder: NSCoder()) == nil)
+        #expect(ShinkansenPulseView(coder: NSCoder()) == nil)
+        #expect(PulseRing(coder: NSCoder()) == nil)
+    }
 }
