@@ -22,7 +22,7 @@ struct StationMapView: View {
         self.showsStations = showsStations
         self.onSelect = onSelect
         self.onSettle = onSettle
-        _position = State(initialValue: .region(MapProbe.start ?? StationMapDefaults.start))
+        _position = State(initialValue: .region(StationMapDefaults.start))
     }
 
     var body: some View {
