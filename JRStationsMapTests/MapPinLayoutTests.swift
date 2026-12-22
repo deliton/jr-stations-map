@@ -38,7 +38,8 @@ struct MapPinLayoutTests {
         (CGPoint(x: 150, y: 100), false),
         (CGPoint(x: 153, y: 100), true),
         (CGPoint(x: 100, y: 162), false),
-        (CGPoint(x: 100, y: 164), true),
+        (CGPoint(x: 100, y: 182), false),
+        (CGPoint(x: 100, y: 184), true),
         (CGPoint(x: 100, y: 8), false),
         (CGPoint(x: 100, y: 5), true),
     ])

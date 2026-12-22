@@ -8,6 +8,7 @@ struct MapMarks {
     let selected: SelectedStation?
     let tagged: Set<String>
     let dot: CGFloat
+    var labelIsAbove = false
     var places: [MapPlaceRecord] = []
     var user: Coordinate?
 
@@ -22,6 +23,16 @@ struct MapMarks {
         }
     }
 
+    var reserved: [MapCover] {
+        tags + (labelIsAbove ? label : [])
+    }
+
+    private var label: [MapCover] {
+        guard let selected, let station = stations.first(where: { $0.id == selected.id }) else { return [] }
+        let box = StationHub.labelBox(for: selected, above: labelIsAbove)
+        return [MapCover(place: station.place, box: box, corner: Radius.pt6)]
+    }
+
     var covers: [MapCover] {
         let pins = places.map { MapCover(place: $0.coordinate, box: Self.pinHead, corner: 15) }
         let person = user.map { [MapCover.circle($0, radius: Self.userRadius)] } ?? []
@@ -29,14 +40,7 @@ struct MapMarks {
     }
 
     private func marks(_ station: StationRecord) -> [MapCover] {
-        guard selected?.id == station.id else { return [.circle(station.place, radius: dot / 2)] }
-        let name = CGRect(
-            x: -MapPinLayout.nameSize.width / 2, y: StationHub.labelTop, width: MapPinLayout.nameSize.width,
-            height: StationHubLabel.height
-        )
-        return [
-            .circle(station.place, radius: Size.hub / 2, lift: StationHub.lift),
-            MapCover(place: station.place, box: name, corner: Radius.pt6),
-        ]
+        guard station.id == selected?.id else { return [.circle(station.place, radius: dot / 2)] }
+        return [.circle(station.place, radius: Size.hub / 2, lift: StationHub.lift)] + label
     }
 }

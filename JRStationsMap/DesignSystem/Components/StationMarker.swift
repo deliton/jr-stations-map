@@ -109,6 +109,12 @@ struct StationHubLabel: View {
         .accessibilityElement(children: .combine)
     }
 
+    nonisolated static func width(of name: LocalizedText) -> CGFloat {
+        let japanese = CGFloat(name.japanese.count) * 11
+        let english = CGFloat(name.english.count) * 6.5
+        return (showsBoth(name) ? japanese + english : max(japanese, english)) + 15
+    }
+
     nonisolated static func showsBoth(_ name: LocalizedText) -> Bool {
         name.japanese.count + name.english.count <= longest
     }

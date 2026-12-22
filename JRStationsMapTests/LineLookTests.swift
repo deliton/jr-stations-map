@@ -91,6 +91,24 @@ struct LineLookTests {
         #expect(try database.linePaths(.overview, in: japan).allSatisfy(\.shades.isEmpty))
     }
 
+    @MainActor
+    @Test(arguments: [(626_000.0, true), (1_600_000, false), (3_000_000, false)])
+    func theNameMovesAboveTheHubWhenAStationWouldCoverIt(scale: Double, isCrowded: Bool) throws {
+        let model = StationMapModel.bundled()
+        let kyoto = StationSample.hub(lines: 5)
+        model.show(StationMapDefaults.start, scale: scale)
+        #expect(model.stations.contains { $0.id == kyoto.id })
+        #expect(model.crowdsLabel(of: kyoto, keeping: [kyoto.id]) == isCrowded)
+        #expect(!model.crowdsLabel(of: nil, keeping: []))
+        #expect(StationHub.labelBox(above: true).maxY < StationHub.labelBox(above: false).minY)
+        let tag = ShinkansenTag.box(radius: Size.hub / 2).offsetBy(dx: 0, dy: -StationHub.lift)
+        #expect(StationHub.labelBox(for: kyoto, above: true).maxY < tag.minY)
+        #expect(StationHub.labelBox(for: StationSample.hub(lines: 1), above: true).maxY == -StationHub.top)
+        let marks = model.marks(keeping: [kyoto.id], selected: kyoto)
+        #expect(marks.reserved.count == marks.tags.count + (isCrowded ? 1 : 0))
+        #expect(abs(StationHubLabel.width(of: kyoto.name) - 68) < 4)
+    }
+
     @Test func theHubNamesTheStationWithoutTheWordStation() {
         let name = LocalizedText(japanese: "京都駅", english: "Kyōto Station")
         #expect(name.withoutStation == LocalizedText(japanese: "京都", english: "Kyōto"))

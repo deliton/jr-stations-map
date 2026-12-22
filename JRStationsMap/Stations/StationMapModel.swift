@@ -130,7 +130,7 @@ final class StationMapModel {
         let shown = pins(keeping: kept)
         return MapMarks(
             stations: shown, selected: selected, tagged: tagged(shown, selectedID: selected?.id), dot: weight.dot,
-            places: places, user: user
+            labelIsAbove: crowdsLabel(of: selected, keeping: kept), places: places, user: user
         )
     }
 
@@ -149,6 +149,18 @@ final class StationMapModel {
         by spacing: Double = StationDensity.spacing
     ) -> Bool {
         others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= spacing }
+    }
+
+    func crowdsLabel(of hub: SelectedStation?, keeping kept: Set<String>) -> Bool {
+        guard let hub else { return false }
+        let middle = StationDensity.position(hub.coordinate)
+        let reach = weight.dot / 2 - 2
+        let label = StationHub.labelBox(width: StationHubLabel.width(of: hub.name), above: false)
+        let box = label.insetBy(dx: -reach, dy: -reach)
+        return pins(keeping: kept).contains { station in
+            let offset = (StationDensity.position(station.place) - middle) * shownScale
+            return station.id != hub.id && box.contains(CGPoint(x: offset.x, y: offset.y))
+        }
     }
 
     func links(keeping kept: Set<String>) -> [StationRecord] {

@@ -23,15 +23,7 @@ struct StationMapView: View {
             places
             if showsStations {
                 PlatformLinks(stations: model.links(keeping: keptIDs), weight: model.weight)
-                ForEach(marks.stations) { station in
-                    Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
-                        StationMapMarker(
-                            station: station, hub: selected?.hub(at: station.id), dot: marks.dot,
-                            isTagged: marks.tagged.contains(station.id), onSelect: onSelect
-                        )
-                    }
-                    .annotationTitles(selected?.id == station.id ? .hidden : .automatic)
-                }
+                StationMarkers(marks: marks, onSelect: onSelect)
             }
             UserMapContent(fix: fix)
         }
@@ -118,15 +110,33 @@ struct UserMapContent: MapContent {
     }
 }
 
+struct StationMarkers: MapContent {
+    let marks: MapMarks
+    let onSelect: (String) -> Void
+
+    var body: some MapContent {
+        ForEach(marks.stations) { station in
+            Annotation(station.title, coordinate: station.coordinate, anchor: .center) {
+                StationMapMarker(
+                    station: station, hub: marks.selected?.hub(at: station.id), dot: marks.dot,
+                    labelIsAbove: marks.labelIsAbove, isTagged: marks.tagged.contains(station.id), onSelect: onSelect
+                )
+            }
+            .annotationTitles(marks.selected?.id == station.id ? .hidden : .automatic)
+        }
+    }
+}
+
 struct StationMapMarker: View {
     let station: StationRecord
     let hub: SelectedStation?
     var dot = Size.stationDot
+    var labelIsAbove = false
     var isTagged = false
     let onSelect: (String) -> Void
 
     var body: some View {
-        StationPin(hub: hub) {
+        StationPin(hub: hub, labelIsAbove: labelIsAbove) {
             StationDot(color: station.pinColor, diameter: dot)
                 .shinkansenStop(station.isShinkansenStop, isTagged: isTagged, radius: dot / 2)
         }

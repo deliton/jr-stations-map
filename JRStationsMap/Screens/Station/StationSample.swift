@@ -26,7 +26,7 @@ enum StationSample {
             id: id,
             name: name,
             colorHex: hex,
-            kind: .conventional,
+            kind: name.japanese.hasSuffix("新幹線") ? .shinkansen : .conventional,
             operatorName: LocalizedText(japanese: "西日本旅客鉄道", english: "JR West"),
             towardStart: ends.0,
             towardEnd: ends.1
@@ -155,7 +155,7 @@ enum StationSample {
     )
     static let tallest = sheet(
         LocalizedText(japanese: "京都鉄道博物館", english: "Railway Museum"),
-        lines: ["横須賀・総武快速線・湘南新宿ライン", "中央・総武線各駅停車・京浜東北線"], hasPlaces: true
+        lines: ["横須賀・総武快速線・湘南新宿・東北新幹線", "中央・総武線各駅停車・東海道・山陽新幹線"], hasPlaces: true
     )
     static let manyLines = sheet(
         LocalizedText(japanese: "東京駅", english: "Tokyo Station"),

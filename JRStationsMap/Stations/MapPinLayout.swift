@@ -25,10 +25,12 @@ struct MapPinLayout {
     }
 
     static func taken(byHub station: CGPoint) -> [CGRect] {
-        let top = station.y - StationHub.lift - hubReach
-        return [
-            CGRect(x: station.x - hubReach, y: top, width: 2 * hubReach, height: station.y - top),
-            name(under: station, top: StationHub.labelTop + StationHubLabel.height - nameSize.height),
+        [
+            CGRect(
+                x: station.x - hubReach, y: station.y - StationHub.top, width: 2 * hubReach, height: StationHub.top
+            ),
+            StationHub.labelBox(above: false).offsetBy(dx: station.x, dy: station.y),
+            StationHub.labelBox(above: true).offsetBy(dx: station.x, dy: station.y),
         ]
     }
 
