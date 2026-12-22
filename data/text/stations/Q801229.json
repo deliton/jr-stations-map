@@ -2,7 +2,7 @@
  "station_id": "Q801229",
  "name_ja": "長津田駅",
  "town": "Q38283",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -426,7 +426,7 @@
  ],
  "about": {
   "ja": "長津田駅は、神奈川県横浜市緑区にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・東急電鉄の駅である。駅名の読みは横浜市が規定している地名の読みと同じである。",
-  "en": "Nagatsuta Station is a station in Yokohama, Kanagawa Prefecture, operated by JR East, Japan Freight Railway (JR Freight) and Tokyu Corporation. The station name's reading is the same as the reading of the place name that Yokohama specifies.",
+  "en": null,
   "quotes": [
    "長津田駅（ながつたえき）は、神奈川県横浜市緑区長津田四丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・東急電鉄の駅である。",
    "当駅の由来となる地名には複数の読み方があるが、駅名の読みは横浜市が規定している地名の読みと同じである。"
@@ -513,7 +513,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Nagatsuta Station is a station in Midori Ward, Yokohama, Kanagawa Prefecture, operated by JR East, JR Freight and Tokyu Corporation. The reading of the station name is the same as the reading of the place name specified by Yokohama City."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The station is in Midori Ward, Yokohama, Kanagawa Prefecture, and is a station of JR East, JR Freight and Tokyu Corporation."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "長津田駅",
@@ -522,7 +533,7 @@
  "story": {
   "title": {
    "ja": "旧宿場町から再開発が進む駅周辺",
-   "en": null,
+   "en": "A station area being redeveloped from a former post town",
    "quotes": [
     "南側は大山街道の旧宿場町、北側は住宅地と商業地が入り混じった地域で、2007年（平成19年）以降は駅周辺の再開発が進められている。"
    ],
@@ -532,7 +543,7 @@
   },
   "intro": {
    "ja": "駅の南側は大山街道の旧宿場町であり、北側は住宅地と商業地が入り混じった地域である。2007年以降は駅周辺の再開発が進められている。",
-   "en": "The south side of the station is the former post town on the old road to Ōyama, and the north side is an area where residential and commercial districts are mixed together. Since 2007, redevelopment around the station has been under way.",
+   "en": "The south side of the station is a former post town on a historic highway, and the north side is an area where residential and commercial districts are mixed together. Since 2007, redevelopment around the station has been carried out.",
    "quotes": [
     "南側は大山街道の旧宿場町、北側は住宅地と商業地が入り混じった地域で、2007年（平成19年）以降は駅周辺の再開発が進められている。"
    ],
@@ -542,7 +553,7 @@
   },
   "today": {
    "ja": "駅は神奈川県横浜市緑区にあり、JR東日本、JR貨物、東急電鉄の駅である。",
-   "en": "The station is in Midori Ward, Yokohama, Kanagawa Prefecture. It is a station of JR East, JR Freight and Tokyu Corporation.",
+   "en": null,
    "quotes": [
     "長津田駅（ながつたえき）は、神奈川県横浜市緑区長津田四丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・東急電鉄の駅である。"
    ],
@@ -604,5 +615,6 @@
     "item": "Redevelopment From a Former Post Town"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

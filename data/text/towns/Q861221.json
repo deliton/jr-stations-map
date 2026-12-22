@@ -2,7 +2,7 @@
  "town_id": "Q861221",
  "name_ja": "中津市",
  "name_en": "Nakatsu",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -173,7 +173,7 @@
   {
    "year": 1925,
    "ja": "大江村と豊田村が編入される。",
-   "en": "Two villages, including Toyoda, are incorporated.",
+   "en": null,
    "quote": "1925年（大正14年）4月1日 - 大江村、豊田村を編入。",
    "source": "S2"
   },
@@ -187,7 +187,7 @@
   {
    "year": 1943,
    "ja": "鶴居村、大幡村、如水村が編入される。",
-   "en": "Tsurui and other villages are incorporated.",
+   "en": null,
    "quote": "1943年（昭和18年）8月8日 - 鶴居村、大幡村、如水村を編入。",
    "source": "S2"
   },
@@ -201,14 +201,14 @@
   {
    "year": 1954,
    "ja": "和田村が編入される。",
-   "en": "Wada Village is incorporated.",
+   "en": null,
    "quote": "1954年（昭和29年）10月1日 - 和田村を編入。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "今津町が編入される。",
-   "en": "Imazu Town is incorporated.",
+   "en": null,
    "quote": "1955年（昭和30年）2月1日 - 今津町を編入。",
    "source": "S2"
   },
@@ -252,8 +252,30 @@
    "title_en": "Landslide in a district of a town"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōe and Toyoda villages are annexed."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tsurui, Ōhata and Josui villages are annexed."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Wada Village is annexed."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Imatsu Town is annexed."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

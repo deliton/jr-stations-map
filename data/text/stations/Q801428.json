@@ -2,7 +2,7 @@
  "station_id": "Q801428",
  "name_ja": "千駄ケ谷駅",
  "town": "Q263347",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -423,54 +423,57 @@
  "story": {
   "title": null,
   "intro": {
-   "ja": "千駄ヶ谷は、現在の新宿御苑内を水源とした渋谷川上流地区に位置し、たくさんの萱が生えていたことから千駄ヶ谷となった地域である。戦前は千駄ヶ谷大通りに芝居小屋もあるなど大いに賑わい、1960年代前半までは連れ込み宿が多く立ち並んでいた。",
-   "en": "Sendagaya is an area in the upper reaches of a river that rises in a large park, and it takes its name from the many thatching grasses that once grew here. Before the war it thrived with theaters on the main avenue, and until the early 1960s it had many love hotels.",
+   "ja": "千駄ヶ谷は、現在の新宿御苑内を水源とした渋谷川上流地区に位置し、たくさんの萱が生えていたことから千駄ヶ谷となった地域である。維新後は徳川宗家が住し、天璋院も居住した。",
+   "en": "Sendagaya lies in the upper reaches of a river that rises within the grounds of the national garden, and the area took its name from the abundant silver grass that grew there. After the Meiji Restoration, the main Tokugawa family lived here, and a shogun's consort also resided here.",
    "quotes": [
     "現在の新宿御苑内を水源とした渋谷川上流地区に位置し、たくさんの萱が生えていたこと、それを一日に「千駄(駄は馬に積む荷物の重さの単位)の萱」を積むことから千駄ヶ谷となった。",
-    "戦前には『豊栄亭』という芝居小屋もあるなど大いに賑わい、また1932年（昭和7年）に千駄ヶ谷町が渋谷区となるまでは「大通」という小字があった。",
-    "千駄ヶ谷は1960年代前半までは東京都内でも有数の温泉マーク「連れ込み宿」（別名として連れ込み旅館、現在のラブホテルに該当）街であった。"
+    "維新後、徳川宗家が住し天璋院も居住した。"
    ],
    "sources": [
     "S2"
    ]
   },
-  "today": {
-   "ja": "千駄ヶ谷駅は東京都渋谷区千駄ヶ谷一丁目にあり、中央・総武線各駅停車のみが停車する。2019年10月27日に新駅舎の供用が開始された。",
-   "en": "Sendagaya Station is located in Sendagaya, Shibuya, Tokyo. Only Chūō-Sōbu Line local trains stop here. The new station building opened for use on October 27, 2019.",
-   "quotes": [
-    "千駄ケ谷駅（せんだがやえき） は、東京都渋谷区千駄ヶ谷一丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅。駅番号はJB 12。渋谷区内の鉄道駅では最も東に位置する。",
-    "当駅には中央・総武線各駅停車のみが停車する。",
-    "10月27日：新駅舎の供用を開始。"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
+  "today": null,
   "glossary": [
-   {
-    "term_ja": "新宿御苑仮停車場",
-    "reading": "しんじゅくぎょえんかりていしゃじょう",
-    "term_en": "",
-    "ja": "新宿御苑仮停車場は、1927年の大正天皇の大喪の礼に際し、当駅の付近に開設された仮の停車場である。",
-    "en": "This temporary station was opened near this station in 1927 for the Great Funeral Rite of Emperor Taishō.",
-    "quotes": [
-     "1927年（昭和2年）2月7日より2日間に渡って行われた大正天皇の大喪の礼に際し、当駅の付近に新宿御苑仮停車場（しんじゅくぎょえんかりていしゃじょう）が開設されている。"
-    ],
-    "source": "S1"
-   },
    {
     "term_ja": "連れ込み宿",
     "reading": null,
-    "term_en": "love hotel",
-    "ja": "連れ込み宿は、別名を連れ込み旅館といい、現在のラブホテルに該当する施設である。",
-    "en": "Also known as a rendezvous inn, this is the equivalent of today's love hotel.",
+    "term_en": "Love hotel",
+    "ja": "連れ込み宿は、千駄ヶ谷で1960年代前半まで多く見られた温泉マーク（連れ込み旅館、現在のラブホテルに該当）の施設である。",
+    "en": "Establishments marked with a hot spring symbol, known as rental inns, were common in Sendagaya until the early 1960s. They correspond to today's love hotels.",
     "quotes": [
      "千駄ヶ谷は1960年代前半までは東京都内でも有数の温泉マーク「連れ込み宿」（別名として連れ込み旅館、現在のラブホテルに該当）街であった。"
     ],
     "source": "S2"
+   },
+   {
+    "term_ja": "文教地区",
+    "reading": null,
+    "term_en": "Education and culture zone",
+    "ja": "文教地区は、1957年（昭和32年）に千駄ヶ谷が隣接する原宿地区と共に指定を受けた地区である。",
+    "en": "In 1957, Sendagaya was designated an education and culture zone together with the neighboring Harajuku district.",
+    "quotes": [
+     "その結果、千駄ヶ谷は1957年（昭和32年）、隣接する原宿地区と共に文教地区としての指定を受け、現在までには本地区において風俗営業法に準拠する同様の施設はみられなくなった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "新宿御苑仮停車場",
+    "reading": "しんじゅくぎょえんかりていしゃじょう",
+    "term_en": "Shinjuku Gyoen Temporary Station",
+    "ja": "新宿御苑仮停車場は、1927年に大正天皇の大喪の礼に際し当駅の付近に開設された仮の停車場である。",
+    "en": "Shinjuku Gyoen Temporary Station was a temporary station opened near this station in 1927 for the state funeral of the late emperor.",
+    "quotes": [
+     "1927年（昭和2年）2月7日より2日間に渡って行われた大正天皇の大喪の礼に際し、当駅の付近に新宿御苑仮停車場（しんじゅくぎょえんかりていしゃじょう）が開設されている。"
+    ],
+    "source": "S1"
    }
   ],
-  "building": null,
+  "building": {
+   "year": 2019,
+   "quote": "10月27日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
   "version": 2,
   "model": "claude-haiku-5-5",
   "revisions": [
@@ -506,20 +509,24 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "甲武鉄道の駅として開設、東京大空襲と駅舎改築を経て今の姿へ",
+     "text": "徳川宗家と千駄ヶ谷の町",
      "quotes": [
-      "1904年（明治37年）8月21日：甲武鉄道の駅として開設。当初は旅客営業のみ。",
-      "5月18日：東京大空襲により駅舎が全焼。"
+      "維新後、徳川宗家が住し天璋院も居住した。"
      ],
-     "source": "S1"
+     "source": "S2"
     }
    },
    {
-    "kind": "building",
-    "reason": "quote is not about the station building",
+    "kind": "today",
+    "reason": "address below the municipality",
     "item": {
-     "year": 2019,
-     "quote": "2019年（平成31年・令和元年）"
+     "text": "駅は東京都渋谷区千駄ヶ谷一丁目にあり、中央・総武線各駅停車のみが停車する。2019年10月27日に供用を開始した新駅舎が使われている。",
+     "quotes": [
+      "千駄ケ谷駅（せんだがやえき） は、東京都渋谷区千駄ヶ谷一丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅。",
+      "当駅には中央・総武線各駅停車のみが停車する。",
+      "2019年（平成31年・令和元年）",
+      "10月27日：新駅舎の供用を開始。"
+     ]
     }
    }
   ]

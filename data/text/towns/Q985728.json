@@ -2,7 +2,7 @@
  "town_id": "Q985728",
  "name_ja": "福島区",
  "name_en": "Fukushima Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -34,7 +34,7 @@
   {
    "year": 1943,
    "ja": "1943年に大阪市の分増区により福島区が誕生する。",
-   "en": "In 1943, Fukushima-ku is created through a ward division of Ōsaka City.",
+   "en": null,
    "quote": "1943年（昭和18年）4月1日に大阪市を13区から22区にする分増区が行われたときに、西淀川区の海老江・鷺洲と此花区の福島・野田地区に北区の一部（堂島浜）が加わり福島区が誕生した。",
    "source": "S2"
   }
@@ -52,37 +52,44 @@
   },
   {
    "ja": "1364年、足利義詮が野田の玉川の藤を見て歌を詠んだ。",
-   "en": "In 1364, a member of the Ashikaga clan viewed the wisteria at Tamagawa in Noda and composed a poem.",
+   "en": "In 1364, a member of the Ashikaga family views the wisteria at a riverside spot in the area and composes a poem.",
    "quotes": [
     "室町時代の1364年には、足利義詮が住吉詣の途中、野田に立ち寄り、玉川の藤を見て「いにしえの ゆかりを今も 紫の ふし浪かかる 野田の玉川」と詠んだ。"
    ],
    "source": "S2",
    "title_ja": "足利義詮、玉川の藤を詠む",
-   "title_en": "Ashikaga shogun writes poem on Tamagawa wisteria"
+   "title_en": "A member of the Ashikaga family composed a poem on the wisteria at a riverside spot."
   },
   {
    "ja": "1594年、豊臣秀吉が野田藤を訪ね茶会を開いた。",
-   "en": "In 1594, a samurai ruler visited the Noda wisteria and held a tea gathering.",
+   "en": "In 1594, Toyotomi Hideyoshi visits the local wisteria and holds a tea ceremony.",
    "quotes": [
     "安土桃山時代の1594年、豊臣秀吉は野田藤を訪ね茶会を開いた。"
    ],
    "source": "S2",
    "title_ja": "豊臣秀吉、野田藤で茶会",
-   "title_en": "Warlord holds tea party at Noda wisteria"
+   "title_en": "Toyotomi Hideyoshi held a tea ceremony at the local wisteria."
   },
   {
    "ja": "1918年に大開2丁目で松下電気器具製作所が創立された。",
-   "en": "In 1918, Matsushita Electric Appliance Manufacturing Works was founded.",
+   "en": "In 1918, Matsushita Electric Appliance Manufacturing Works is founded in the local area.",
    "quotes": [
     "1918年には、大開2丁目でパナソニック（旧：松下電気器具製作所）が創立。"
    ],
    "source": "S2",
    "title_ja": "大開2丁目に松下電気器具製作所創立",
-   "title_en": "Matsushita electrical appliance works founded"
+   "title_en": "Matsushita Electric Appliance Manufacturing Works was founded in the local area."
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1943, Fukushima Ward is created in Osaka City through a ward reorganization."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

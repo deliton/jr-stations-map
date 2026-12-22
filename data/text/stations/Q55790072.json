@@ -2,7 +2,7 @@
  "station_id": "Q55790072",
  "name_ja": "南吹田駅",
  "town": "Q653510",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -96,52 +96,10 @@
   "kana": "みなみすいたえき"
  },
  "story": {
-  "title": {
-   "ja": "吹田操車場とビールの町の歴史",
-   "en": null,
-   "quotes": [
-    "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
-   ],
-   "sources": [
-    "S2"
-   ]
-  },
+  "title": null,
   "intro": null,
-  "today": {
-   "ja": "南吹田駅は、大阪府吹田市南吹田二丁目にある西日本旅客鉄道おおさか東線の駅である。駅は高架駅で、駅の下を大阪府道・京都府道14号大阪高槻京都線が南北に走っている。",
-   "en": "Minami-Suita Station is a station on the Osaka Higashi Line operated by JR West in Minami-Suita, Suita, Osaka Prefecture. The station is an elevated station, and a prefectural road (Route 14) runs north to south beneath it.",
-   "quotes": [
-    "大阪府吹田市南吹田二丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。",
-    "駅が立地する部分は、おおさか東線の路線が、⋂の字のように方向を転換する部分であるため、高架駅の線路は東西方向に位置している。その高架駅の下を、南北方向に大阪府道・京都府道14号大阪高槻京都線が走っている。"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
-  "glossary": [
-   {
-    "term_ja": "城東貨物線",
-    "reading": null,
-    "term_en": "former freight line",
-    "ja": "城東貨物線は、おおさか東線の線路の大半を転用した元の線路である。",
-    "en": "The former freight line, most of whose track was reused for the Osaka Higashi Line.",
-    "quotes": [
-     "おおさか東線の線路は大半が城東貨物線を転用したものであるが、当駅前後の軌道は新大阪駅へ接続するため新設されたものである。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "吹田操車場",
-    "reading": null,
-    "term_en": "marshalling yard",
-    "ja": "吹田操車場は、1923年に操業を開始した操車場で、「ビールと操車場の町」と呼ばれる要因となった。",
-    "en": "The Suita Marshalling Yard began operations in 1923 and was a factor behind the town being known as the town of beer and marshalling yards.",
-    "quotes": [
-     "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
-    ],
-    "source": "S2"
-   }
-  ],
+  "today": null,
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -180,13 +138,35 @@
   ],
   "dropped": [
    {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吹田操車場と神崎川の交通要衝",
+     "quotes": [
+      "延暦4年（785年）：和気清麻呂により、神崎川と淀川を直結させる工事が行われ、西国から船で大阪湾、神崎川をとおり京都へ向かう河港として発達した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
     "kind": "intro",
     "reason": "text not supported by quote",
     "item": {
-     "text": "南吹田駅の周辺は、古くから西国と京都を結ぶ交通の要衝として発達した地域である。その後、吹田操車場が操業を開始し、「ビールと操車場の町」と呼ばれるようになった。",
+     "text": "駅の周りは神崎川が淀川と直結された後、西国と京都を結ぶ交通の要衝として発達した地域である。1923年には吹田操車場が操業を開始し、「ビールと操車場の町」と呼ばれた。",
      "quotes": [
-      "延暦4年（785年）：和気清麻呂により、神崎川と淀川を直結させる工事が行われ、西国から船で大阪湾、神崎川をとおり京都へ向かう河港として発達した。もともと、西国街道・亀岡街道なども通っており、陸路・水路とも西国と京都を結ぶ交通の要衝として発達した。",
+      "延暦4年（785年）：和気清麻呂により、神崎川と淀川を直結させる工事が行われ、西国から船で大阪湾、神崎川をとおり京都へ向かう河港として発達した。",
       "1923年（大正12年）：吹田操車場が操業を開始。「ビールと操車場の町」と呼ばれる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "駅は大阪府吹田市南吹田二丁目にあるJR西日本おおさか東線の駅である。駅舎は高架駅で、線路は東西方向に位置する。",
+     "quotes": [
+      "大阪府吹田市南吹田二丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。",
+      "駅が立地する部分は、おおさか東線の路線が、⋂の字のように方向を転換する部分であるため、高架駅の線路は東西方向に位置している。"
      ]
     }
    },
@@ -195,18 +175,14 @@
     "reason": "text not supported by quote",
     "item": {
      "term": "おおさか東線",
-     "text": "おおさか東線は、西日本旅客鉄道の路線で、南吹田駅が属する路線である。",
+     "text": "おおさか東線は、城東貨物線を転用した線路の大半を使う西日本旅客鉄道の路線である。",
      "quotes": [
-      "大阪府吹田市南吹田二丁目にある、西日本旅客鉄道（JR西日本）おおさか東線の駅である。"
+      "おおさか東線の線路は大半が城東貨物線を転用したものであるが、当駅前後の軌道は新大阪駅へ接続するため新設されたものである。"
      ],
      "source": "S1"
     }
-   },
-   {
-    "kind": "title",
-    "reason": "place name not from a source",
-    "item": "History of the Suita Marshalling Yard and Beer Town"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

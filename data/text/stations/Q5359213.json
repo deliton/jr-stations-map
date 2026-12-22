@@ -2,7 +2,7 @@
  "station_id": "Q5359213",
  "name_ja": "長島駅",
  "town": "Q496472",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,7 +155,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Nagashima Station was the site of a major Ikkō sect stronghold centered on Ganshō Temple in the Sengoku period. Afterward, in 1571, Tado Taisha and other buildings were destroyed by fire during the Nagashima Ikkō Ikki uprising."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "長島駅",
@@ -259,5 +265,6 @@
     "item": "The area around Nagashima Station became a major stronghold of the Ikkō sect in the Sengoku period, centered on a temple in Nagashima. In 1571, during the Ikkō uprising at Nagashima, a major shrine and other buildings were burned down."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

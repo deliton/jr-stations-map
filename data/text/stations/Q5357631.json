@@ -2,7 +2,7 @@
  "station_id": "Q5357631",
  "name_ja": "防府駅",
  "town": "Q502209",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -485,19 +485,10 @@
   "kana": "ほうふえき"
  },
  "story": {
-  "title": {
-   "ja": "周防の国の中心都市として発展",
-   "en": "Developed as the central city of the former province",
-   "quotes": [
-    "奈良時代 - 周防国の国府や国分寺が設置される。以来、周防の国の中心都市として発展することになる。"
-   ],
-   "sources": [
-    "S2"
-   ]
-  },
+  "title": null,
   "intro": {
-   "ja": "奈良時代に周防国の国府や国分寺が設置され、以来、周防の国の中心都市として発展することになる。",
-   "en": "In the Nara period, Kokufu and Kokubunji were set up in the former province, and since then the area has developed as its central city.",
+   "ja": "駅の周りは奈良時代に周防国の国府や国分寺が置かれ、周防の国の中心都市として発展した地域である。",
+   "en": null,
    "quotes": [
     "奈良時代 - 周防国の国府や国分寺が設置される。以来、周防の国の中心都市として発展することになる。"
    ],
@@ -506,11 +497,11 @@
    ]
   },
   "today": {
-   "ja": "防府駅は山口県防府市にある西日本旅客鉄道（JR西日本）山陽本線の駅である。駅周辺は、みなとぐち西側の区画整理が完了し、開発が進んでいる。",
-   "en": "Hōfu Station is a station on the San’yō Main Line operated by JR West in Hōfu-shi, Yamaguchi Prefecture. Around the station, land readjustment on the west side of the harbor-side exit has been completed, and development is progressing.",
+   "ja": "山口県防府市にある、JR西日本山陽本線の駅である。ICカード「ICOCA」の利用が可能となる。",
+   "en": "A station on JR West's San’yō Main Line in Hōfu, Yamaguchi Prefecture. The ICOCA IC card can be used here.",
    "quotes": [
     "防府駅（ほうふえき）は、山口県防府市戎町一丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
-    "元々の出入口のあったてんじんぐち周辺が古くからの市街地であるが、連続立体交差事業に併せたみなとぐち西側の区画整理が完了し、開発が進んでいる。"
+    "2023年（令和5年）4月1日：ICカード「ICOCA」の利用が可能となる。"
    ],
    "sources": [
     "S1"
@@ -521,8 +512,8 @@
     "term_ja": "防府",
     "reading": "ほうふ",
     "term_en": "Hōfu",
-    "ja": "防府は周防府中の略である。",
-    "en": "Hōfu is short for the name of the former province's central city.",
+    "ja": "周防国の府中の略である。",
+    "en": null,
     "quotes": [
      "防府（ほうふ、周防国）：周防府中の略。(「国府」より)"
     ],
@@ -543,7 +534,7 @@
    ],
    [
     "防府市",
-    112225273
+    112239373
    ]
   ],
   "extra_sources": [
@@ -552,8 +543,8 @@
     "site": "ja.wikipedia.org",
     "title": "防府市",
     "url": "https://ja.wikipedia.org/wiki/%E9%98%B2%E5%BA%9C%E5%B8%82",
-    "revision": 112225273,
-    "revision_time": "2026-12-20T10:02:43Z",
+    "revision": 112239373,
+    "revision_time": "2026-12-21T13:42:53Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%B2%E5%BA%9C%E5%B8%82&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -569,6 +560,29 @@
     "chars": 2859
    }
   ],
-  "dropped": []
- }
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陽鉄道の終着駅・三田尻駅としての始まり",
+     "quotes": [
+      "1898年（明治31年）3月17日：山陽鉄道が徳山駅から延伸し、その終着駅の三田尻駅（みたじりえき）として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "An abbreviation of the provincial seat of the former province of Suō."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station developed as the central city of the former province of Suō during the Nara period, when the provincial government office and Kokubunji were established there."
+   }
+  ]
+ },
+ "retranslated": 2
 }

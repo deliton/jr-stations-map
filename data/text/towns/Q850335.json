@@ -2,7 +2,7 @@
  "town_id": "Q850335",
  "name_ja": "玉野市",
  "name_en": "Tamano",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -137,7 +137,7 @@
   {
    "year": 1940,
    "ja": "宇野町と日比町が合併し市制施行となる",
-   "en": "Uno Town and another town merge and become a city.",
+   "en": null,
    "quote": "1940年（昭和15年）8月3日 児島郡宇野町・日比町が合併し市制施行。",
    "source": "S2"
   },
@@ -193,7 +193,7 @@
   },
   {
    "ja": "1917年に児島郡日比町の玉地区で三井物産造船部が創業し、人口が急増した。",
-   "en": "In 1917, the shipbuilding division of Mitsui & Co. was founded in the Tama area of a town in Kojima, and the population rapidly increased.",
+   "en": "In 1917, Mitsui & Co.'s shipbuilding department was founded in an area of the town, and the population grew rapidly.",
    "quotes": [
     "1917年（大正6年）、児島郡日比町の玉地区において三井物産造船部（三井E&Sの前身）が創業し、人口が急増する。"
    ],
@@ -203,13 +203,13 @@
   },
   {
    "ja": "1945年4月8日、太平洋戦争下で市内和田の三井造船和田社宅に空襲があり、死傷者20人以上が出た。",
-   "en": "On April 8, 1945, during the Pacific War, an air raid hit Mitsui Shipbuilding's Wada company housing in the city, and more than 20 people were killed or injured.",
+   "en": "On April 8, 1945, during the Pacific War, an air raid hit Mitsui Engineering & Shipbuilding company housing in the city, leaving more than 20 dead or injured.",
    "quotes": [
     "1945年（昭和20年）4月8日、太平洋戦争下で市内和田の三井造船和田社宅に空襲があり、死傷者20人以上。"
    ],
    "source": "S2",
    "title_ja": "和田社宅の空襲",
-   "title_en": "Air raid on Wada company housing"
+   "title_en": "Air raid on company housing"
   }
  ],
  "dropped": [
@@ -235,10 +235,38 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Uno Village becomes Uno Town."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "宇野村",
+    "en": "Uno Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Uno Village and another village merge to form a new village."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The new village splits into the former Uno Village and the former other village."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Uno Village becomes Uno Town upon gaining town status."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Uno Town merges with another town and gains city status."
   }
  ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [],
- "retranslated": 1
+ "retranslated": 2
 }

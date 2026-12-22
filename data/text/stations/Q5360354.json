@@ -2,7 +2,7 @@
  "station_id": "Q5360354",
  "name_ja": "スペースワールド駅",
  "town": "Q188806",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -212,31 +212,19 @@
  "corrected": [],
  "story": {
   "title": null,
-  "intro": null,
-  "today": {
-   "ja": "駅は北九州市八幡東区東田二丁目にあり、JR九州鹿児島本線の駅である。駅周辺は幅の広い道路と区画の整った土地が広がる現代的な街並みで、大規模施設が立地している。",
-   "en": "The station is in Yahatahigashi Ward, Kitakyūshū, and is a station on the JR Kyushu Kagoshima Main Line. The area around the station is a modern townscape of wide roads and well-planned land, and large-scale facilities are located here.",
+  "intro": {
+   "ja": "駅の周りは八幡製鐵所の敷地として栄えた東田地区である。1970年代以降に粗鋼生産の主力が移管されて遊休地となり、その一部を利用してテーマパーク「スペースワールド」が開園した。",
+   "en": "The area around the station is a district that prospered as the site of a steelworks. From the 1970s onward, main crude steel production was transferred elsewhere, leaving idle land, and part of it was used to open the theme park Space World.",
    "quotes": [
-    "スペースワールド駅（スペースワールドえき）は、福岡県北九州市八幡東区東田二丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
-    "駅周辺地区は幅の広い道路と区画の整った土地のあり電線が埋設された現代的な街並みで、大規模施設が立地している。"
+    "1970年代以降、粗鋼生産の主力を君津製鐵所等へ移管したことや、戸畑地区への集約、第三技術研究所の千葉県富津市への移転等により、東田地区は遊休地となる。",
+    "その遊休地の一部を利用する形で、1990年（平成2年）4月にテーマパーク「スペースワールド」が開園した。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "遊休地",
-    "reading": null,
-    "term_en": "idle land",
-    "ja": "東田地区は粗鋼生産の主力の移管などにより遊休地となった。",
-    "en": "The Higashida area became idle land after the transfer of its main crude steel production and other operations.",
-    "quotes": [
-     "1970年代以降、粗鋼生産の主力を君津製鐵所等へ移管したことや、戸畑地区への集約、第三技術研究所の千葉県富津市への移転等により、東田地区は遊休地となる。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "today": null,
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -278,7 +266,7 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "八幡製鐵所と東田地区の再開発",
+     "text": "八幡製鐵所と東田地区の変遷",
      "quotes": [
       "東田地区が遊休地化したことに伴い、東田地区再開発計画が策定され、その際に最短経路に変更された。"
      ],
@@ -286,15 +274,41 @@
     }
    },
    {
-    "kind": "intro",
+    "kind": "today",
     "reason": "text not supported by quote",
     "item": {
-     "text": "駅の周辺は、八幡製鐵所の敷地に沿って迂回する鉄道経路が通っていた地区である。1970年代以降、粗鋼生産の主力の移管などにより東田地区は遊休地となった。",
+     "text": "当駅は福岡県北九州市八幡東区にある九州旅客鉄道（JR九州）鹿児島本線の駅である。駅の周りは幅の広い道路と区画の整った土地があり、大規模施設が立地している。",
+     "quotes": [
+      "当駅は日本製鉄（旧:新日本製鐵→新日鐵住金）八幡製鉄所の遊休地を利用した再開発地域に立地している。",
+      "そのため駅周辺地区は幅の広い道路と区画の整った土地のあり電線が埋設された現代的な街並みで、大規模施設が立地している。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "遊休地",
+     "text": "遊休地とは、八幡製鐵所の東田地区のように、製鉄の主力が移管されて使われなくなった土地である。",
      "quotes": [
       "1970年代以降、粗鋼生産の主力を君津製鐵所等へ移管したことや、戸畑地区への集約、第三技術研究所の千葉県富津市への移転等により、東田地区は遊休地となる。"
-     ]
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "快速停車駅",
+     "text": "快速停車駅とは、快速列車が停車する駅である。当駅は2018年3月17日のダイヤ改正をもって快速停車駅から外れる。",
+     "quotes": [
+      "2018年（平成30年）3月17日：快速停車駅から外れる。"
+     ],
+     "source": "S1"
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

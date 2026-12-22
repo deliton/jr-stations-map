@@ -2,7 +2,7 @@
  "station_id": "Q801021",
  "name_ja": "北浦和駅",
  "town": "Q1154583",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -227,7 +227,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Urawa Ward flourished as a temple-approach town in ancient times, and during the Edo period it developed as a post town with the Urawa post station on the Nakasendo. After the Great Kanto Earthquake, its popularity as a residential area grew."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "北浦和駅",
@@ -236,7 +242,7 @@
  "story": {
   "title": {
    "ja": "門前町・宿場町として栄えた浦和",
-   "en": null,
+   "en": "Urawa, which prospered as a temple-approach town and post town",
    "quotes": [
     "古くは調神社や玉蔵院の門前町として栄え、六斎市が開かれた。",
     "江戸時代になると中山道浦和宿が置かれ宿場町として発展した。"
@@ -323,5 +329,6 @@
     "item": "Urawa-ku once prospered as a temple-approach town, and in the Edo period a post town was established on the old Nakasendō highway, developing as a post town. After the Great Kantō Earthquake, its popularity as a residential area grew."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

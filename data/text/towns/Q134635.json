@@ -2,7 +2,7 @@
  "town_id": "Q134635",
  "name_ja": "さいたま市",
  "name_en": "Saitama",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -39,7 +39,7 @@
   {
    "year": 1934,
    "ja": "浦和市が市制施行により発足する。",
-   "en": "Urawa City is established through the enforcement of the city system.",
+   "en": "A city is established with the granting of city status.",
    "quote": "1934年（昭和9年）、市制施行により浦和市が発足。",
    "source": "S2"
   },
@@ -53,7 +53,7 @@
   {
    "year": 2001,
    "ja": "浦和市・大宮市・与野市の合併によりさいたま市が発足する。",
-   "en": "Saitama is established through the merger of Urawa City, Yono City and another city.",
+   "en": null,
    "quote": "2001年に戦前（1927年）から数度浮上した合併構想が結実し、浦和市・大宮市・与野市の合併によりさいたま市が発足した。",
    "source": "S2"
   },
@@ -68,7 +68,7 @@
  "highlights": [
   {
    "ja": "1731年（享保16年）に見沼通船堀が開削された。日本で最古級の閘門式運河であり、見沼代用水と芝川をつなぐ内陸水運路となった。",
-   "en": "In 1731, a water-transport canal was dug. It was one of the oldest lock-gate canals in Japan and became an inland waterway linking an irrigation canal with the Shibakawa.",
+   "en": "In 1731 a canal-lock waterway is excavated. It is among the oldest lock-type canals in Japan and becomes an inland waterway connecting an irrigation canal and a river.",
    "quotes": [
     "1731年（享保16年）には、もとの八丁堤があった付近に日本で最古級の閘門式運河である見沼通船堀が開削され、見沼代用水東縁・見沼代用水西縁と芝川をつなぐ内陸水運路となった。"
    ],
@@ -88,9 +88,23 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "さいたま",
+    "en": "Saitama"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Three cities merge to form Saitama City."
   }
  ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q801293",
  "name_ja": "岡山駅",
  "town": "Q855478",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -746,7 +746,13 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A station of JR West located in Kita Ward, Okayama City. All trains on the Shinkansen line running east toward Tokyo and all San'yō Shinkansen trains stop here, along with all limited express trains bound for Shikoku and San'in. It is the largest terminal station in the Chūgoku and Shikoku regions, where eight conventional lines and two streetcar lines converge."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "岡山駅",
@@ -855,5 +861,6 @@
     "item": "A station in Kita Ward, Okayama, operated by JR West. All Tōkai and San'yō Shinkansen services stop here, as do all limited express trains to Shikoku and the San'in region. It is the largest terminal station in Chūgoku and Shikoku, where eight directions of conventional lines and two directions of tram lines connect."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

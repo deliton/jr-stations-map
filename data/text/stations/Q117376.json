@@ -2,7 +2,7 @@
  "station_id": "Q117376",
  "name_ja": "二見浦駅",
  "town": "Q328067",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,7 +244,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The area around Futaminoura Station is part of Ise City, which developed from ancient times as a torii-mae town for Ise Grand Shrine. On November 1, 2005, Futami Town merged into Ise City."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "二見浦駅",
@@ -368,5 +374,6 @@
     "item": "Futaminoura Station is in the part of Ise City that developed from ancient times as a town in front of a major shrine's gate. On November 1, 2005, Futami Town, a former municipality, merged with Ise City."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

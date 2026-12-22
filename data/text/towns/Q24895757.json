@@ -2,7 +2,7 @@
  "town_id": "Q24895757",
  "name_ja": "鹿島区",
  "name_en": "Kashima Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,7 +105,7 @@
   {
    "year": 2006,
    "ja": "鹿島町が原町市と合併し、南相馬市となる。鹿島区が設置される。",
-   "en": "Kashima Town merges with Harumachi City to become Minamisōma City. Kashima-ku is established.",
+   "en": "Kashima Town merges with a city and becomes Minamisōma. Kashima Ward is established.",
    "quote": "鹿島町が原町市と合併し、南相馬市となる。鹿島区設置。",
    "source": "S2"
   }
@@ -113,7 +113,7 @@
  "highlights": [
   {
    "ja": "2011年3月11日に発生した東北地方太平洋沖地震で、鹿島区は震度6弱を観測し甚大な被害を受けた。",
-   "en": "On March 11, 2011, the Great East Japan Earthquake struck, and Kashima-ku recorded a lower 6 seismic intensity and suffered massive damage.",
+   "en": null,
    "quotes": [
     "2011年（平成23年）3月11日 - マグニチュード9.0の東北地方太平洋沖地震が発生。鹿島区で震度6弱を観測、甚大な被害を受ける。"
    ],
@@ -122,8 +122,15 @@
    "title_en": "Lower 6 shaking in Tohoku earthquake"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "On March 11, 2011, the Tōhoku Pacific Coast Earthquake strikes, and Kashima Ward records a lower 6 seismic intensity and suffers severe damage."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

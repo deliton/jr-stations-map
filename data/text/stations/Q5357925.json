@@ -2,7 +2,7 @@
  "station_id": "Q5357925",
  "name_ja": "福川駅",
  "town": "Q643929",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,7 +164,7 @@
   {
    "year": 1984,
    "ja": "福川駅の貨物取扱が新南陽の側線扱に変更される",
-   "en": "Fukugawa Station's freight handling is changed to siding handling under Shinnan-yō.",
+   "en": null,
    "quote": "1984年（昭和59年）1月21日：貨物（専用線発着車扱貨物）の取扱を新南陽の側線扱に変更（平塚駅と同形態）。",
    "source": "S1"
   },
@@ -213,7 +213,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Freight handling at Fukugawa Station is changed to be handled by the siding at Shin-Nanyō."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "福川駅",
@@ -242,7 +248,7 @@
   },
   "today": {
    "ja": "福川駅は山口県周南市にあるJR西日本山陽本線の駅である。2005年に無人駅となり、2023年4月1日からICカード「ICOCA」の利用が可能となった。",
-   "en": "Fukugawa Station is a JR West San’yō Main Line station in Shūnan-shi, Yamaguchi Prefecture. It became an unstaffed station in 2005, and from April 1, 2023, the IC card ICOCA could be used there.",
+   "en": "Fukugawa Station is a station on JR West's San’yō Main Line in Shūnan, Yamaguchi Prefecture. It became an unstaffed station in 2005, and from April 1, 2023, the IC card ICOCA became usable there.",
    "quotes": [
     "福川駅（ふくがわえき）は、山口県周南市社地町にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
     "2005年（平成17年）：無人駅となる。",
@@ -313,5 +319,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

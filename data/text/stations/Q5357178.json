@@ -2,7 +2,7 @@
  "station_id": "Q5357178",
  "name_ja": "肥前七浦駅",
  "town": "Q684494",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,34 +130,32 @@
  },
  "story": {
   "title": {
-   "ja": "国鉄分割民営化とJR九州への移管",
-   "en": "JNR breakup and privatization and transfer to JR Kyushu",
+   "ja": "貨物取扱廃止と無人駅化",
+   "en": "Freight Handling Ended and Conversion to an Unstaffed Station",
    "quotes": [
-    "1987年（昭和62年）4月1日：国鉄分割民営化によりJR九州に移管。"
+    "1962年（昭和37年）2月15日：貨物取扱廃止。",
+    "1972年（昭和47年）2月10日：荷物扱い廃止。無人駅化。"
    ],
    "sources": [
     "S1"
    ]
   },
   "intro": {
-   "ja": "肥前七浦駅の周辺は、1889年に七浦村が発足した地域である。1934年に鉄道省の駅として開設され、1955年に七浦村の一部が鹿島市に編入された。",
-   "en": "The area around Hizen-Nanaura Station is where a village was established in 1889. It opened as a Railway Ministry station in 1934, and in 1955 part of the village was merged into Kashima.",
+   "ja": "駅の周りの七浦村は1889年に町村制の施行により発足した。1955年には七浦村の一部が鹿島市に編入された。",
+   "en": null,
    "quotes": [
     "1889年（明治22年）4月1日 - 町村制施行により、 藤津郡南鹿島村・北鹿島村・八本木村・古枝村・能古見村・七浦村が発足する。",
-    "1934年（昭和9年）4月16日：鉄道省の駅として開設。",
     "1955年（昭和30年）3月1日 - 七浦村の一部を編入する。（同村の残りの地域は太良町に編入される）"
    ],
    "sources": [
-    "S1",
     "S2"
    ]
   },
   "today": {
-   "ja": "肥前七浦駅は佐賀県鹿島市大字音成にあり、JR九州長崎本線の駅である。駅の東側には祐徳バスの「音成」バス停があり、駅から約200mの位置にある。",
-   "en": "Hizen-Nanaura Station is in Kashima, Saga Prefecture. It is a station on the Nagasaki Main Line operated by JR Kyushu. On the east side of the station is a bus stop for a local bus company, about 200 m from the station.",
+   "ja": "肥前七浦駅は佐賀県鹿島市にあり、九州旅客鉄道（JR九州）長崎本線の駅である。",
+   "en": "Hizen-Nanaura Station is in Kashima, Saga Prefecture, and is a station on the Nagasaki Main Line of JR Kyushu.",
    "quotes": [
-    "肥前七浦駅（ひぜんななうらえき）は、佐賀県鹿島市大字音成にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
-    "祐徳バス「音成」バス停 - 駅東側、国道207号上の県道肥前七浦停車場線との交点付近にある。駅から約200m。鹿島バスセンター - 竹崎港間の運行。"
+    "肥前七浦駅（ひぜんななうらえき）は、佐賀県鹿島市大字音成にある、九州旅客鉄道（JR九州）長崎本線の駅である。"
    ],
    "sources": [
     "S1"
@@ -197,28 +195,9 @@
   ],
   "dropped": [
    {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "無人駅",
-     "text": "無人駅とは、1972年の荷物扱い廃止後に駅となった状態を指す。",
-     "quotes": [
-      "1972年（昭和47年）2月10日：荷物扱い廃止。無人駅化。"
-     ],
-     "source": "S1"
-    }
-   },
-   {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "非電化",
-     "text": "非電化とは、2022年に肥前浜駅と長崎駅の間で当駅を含めて電気を使わない状態になったことを指す。",
-     "quotes": [
-      "2022年（令和4年）9月23日：当駅を含め、肥前浜駅 - 長崎駅間が非電化となる。"
-     ],
-     "source": "S1"
-    }
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The village around the station, Nanaura Village, was established in 1889 with the enforcement of the town and village system. In 1955, part of Nanaura Village was merged into Kashima."
    }
   ]
  }

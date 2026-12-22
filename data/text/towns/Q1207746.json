@@ -2,7 +2,7 @@
  "town_id": "Q1207746",
  "name_ja": "北区 (大阪市)",
  "name_en": "Kita Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -64,7 +64,7 @@
   {
    "year": 1889,
    "ja": "市制施行により、大阪市の行政区へ移行する",
-   "en": "Upon the enactment of city status, it becomes a ward of Ōsaka City.",
+   "en": null,
    "quote": "1889年（明治22年） - 市制施行により、大阪市の行政区へ移行。",
    "source": "S2"
   }
@@ -92,7 +92,7 @@
   },
   {
    "ja": "1945年の大阪大空襲でほとんどの地区は焼け野原となった。その後、戦後数十年をかけて区画整理された結果、高層ビル街となる。",
-   "en": "In the 1945 Ōsaka air raids, most districts were burned to a wasteland. Afterward, over several decades of postwar land readjustment, it became a district of high-rise buildings.",
+   "en": "In the 1945 Osaka air raids, most of the area was burned to ruins. Afterward, over several decades of postwar land readjustment, it becomes a district of high-rise buildings.",
    "quotes": [
     "1945年（昭和20年）の大阪大空襲でほとんどの地区は焼け野原となり大阪駅前は闇市になったが、戦後数十年をかけて区画整理された結果高層ビル街となった。"
    ],
@@ -121,6 +121,11 @@
     "quote": "1879年（明治12年） - 郡区町村編制法施行により、第4大区が北区となる。区役所を樽屋町に設置。",
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Upon the city's establishment, it becomes a ward of Osaka City."
   }
  ],
  "corrected": [],
@@ -131,5 +136,6 @@
    "reason": "title not supported by its text",
    "item": "北の大火と焼失被害"
   }
- ]
+ ],
+ "retranslated": 2
 }

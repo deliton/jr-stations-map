@@ -2,7 +2,7 @@
  "station_id": "Q1038106",
  "name_ja": "須磨駅",
  "town": "Q1155010",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -355,20 +355,19 @@
  },
  "story": {
   "title": {
-   "ja": "須磨の歴史と別荘地の開発",
-   "en": "Suma's History and the Development of Villas",
+   "ja": "歌枕として名高い須磨",
+   "en": "Suma, a Famed Poetic Place Name",
    "quotes": [
-    "明治時代～大正時代 - 華族、財界人の別荘地として開発が進む。"
+    "須磨は歌枕として名高く、区内にはさまざまな句碑・歌碑がある。"
    ],
    "sources": [
     "S2"
    ]
   },
   "intro": {
-   "ja": "須磨は平安時代に流刑の地として知られた場所である。明治時代から大正時代にかけては華族や財界人の別荘地として開発が進んだ。",
-   "en": "Suma is known as a place of exile in the Heian period. From the Meiji period to the Taishō period, it was developed as a villa area for members of the peerage and business leaders.",
+   "ja": "須磨は明治時代から大正時代にかけて、華族や財界人の別荘地として開発が進んだ場所である。",
+   "en": "Suma developed as a villa area for nobles and business leaders from the Meiji to the Taishō era.",
    "quotes": [
-    "平安時代 - 平安京に住む人々のわび住まいの場所、もしくは流刑のうちで最も軽い場所、近流の場所として散見される。",
     "明治時代～大正時代 - 華族、財界人の別荘地として開発が進む。"
    ],
    "sources": [
@@ -376,8 +375,8 @@
    ]
   },
   "today": {
-   "ja": "須磨駅は兵庫県神戸市須磨区須磨浦通四丁目に所在する西日本旅客鉄道山陽本線の駅である。普通と電車線経由の快速列車が停車する。",
-   "en": "Suma Station is a station on the San’yō Main Line of JR West, located in Suma Ward, Kobe, Hyōgo Prefecture. Local trains and rapid trains that run via the electric line stop here.",
+   "ja": "須磨駅は兵庫県神戸市須磨区に所在する、西日本旅客鉄道（JR西日本）山陽本線の駅である。普通と電車線経由の快速列車停車駅である。",
+   "en": "Suma Station is a station on the San’yō Main Line operated by JR West, located in Suma Ward, Kobe, Hyōgo Prefecture. It is a stop for local trains and rapid trains running via the electric line.",
    "quotes": [
     "須磨駅（すまえき）は、兵庫県神戸市須磨区須磨浦通四丁目に所在する、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
     "普通と電車線経由の快速列車停車駅である。"
@@ -386,19 +385,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "須磨離宮公園",
-    "reading": null,
-    "term_en": "",
-    "ja": "天皇の宿泊を主目的として1914年に武庫離宮として建築された施設である。",
-    "en": "A facility built in 1914 as the Muko Detached Palace, mainly for the Emperor's overnight stays.",
-    "quotes": [
-     "1914年（大正3年） - 天皇の宿泊を主目的に武庫離宮（現在の須磨離宮公園）を建築。"
-    ],
-    "source": "S2"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -438,14 +425,41 @@
     "reason": "quote too short",
     "item": {
      "term": "飛松",
-     "text": "菅原道真が大宰府へ左遷される際に立ち寄った場所で、慕っていた松が京から飛んできたという伝説に由来する地名である。",
+     "text": "菅原道真が大宰府へ左遷される際に立ち寄った際、京で慕っていた松が飛んできたという伝説から名付けられた地名である。",
      "quotes": [
       "飛松",
-      "菅原道真が大宰府へ左遷されるとき、ここに立ち寄ったとき、京にいたとき慕っていた松が飛んできたという伝説から。"
+      "菅原道真が大宰府へ左遷されるとき、ここに立ち寄ったとき、京にいたとき慕っていた松が飛んできたという伝説から。または、下記の「板の宿」への返礼として大宰府から飛来したという説もある。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "板宿",
+     "text": "左遷途上の菅原道真一行が宿に困った際、近隣住民が板で臨時の宿を作って助けたという伝説により名付けられた地名である。",
+     "quotes": [
+      "板宿",
+      "左遷途上の菅原道真一行が当地で宿に困り、近隣住民が有り合わせの板で臨時の宿を作って助けたという伝説による。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "月見山",
+     "text": "在原行平が稲葉山の高台から月見をした伝承から名付けられた地名である。",
+     "quotes": [
+      "月見山",
+      "須磨に滞在した在原行平が稲葉山の高台から月見をした伝承から。"
      ],
      "source": "S2"
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7061813",
  "name_ja": "能代駅",
  "town": "Q819587",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,7 +213,7 @@
   {
    "year": 1908,
    "ja": "帝国鉄道庁の能代町駅として開業する（貨物取扱所）。",
-   "en": "Opens as Noshiro-machi Station of the Imperial Railways Agency (freight handling office).",
+   "en": null,
    "quote": "7月1日：帝国鉄道庁（→国鉄）能代町駅（のしろまちえき、貨物取扱所）として山本郡能代港町に開業。",
    "source": "S1"
   },
@@ -227,7 +227,7 @@
   {
    "year": 1909,
    "ja": "能代町駅から能代駅に改称する。",
-   "en": "Renamed from Noshiro-machi Station to Noshiro Station.",
+   "en": null,
    "quote": "1909年（明治42年）11月1日：能代駅に改称。",
    "source": "S1"
   },
@@ -297,7 +297,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Opens as Noshiro-machi Station of the Imperial Railways Agency (freight handling office)."
+  },
+  {
+   "kind": "translation",
+   "reason": "municipality suffix in English",
+   "item": "Is renamed from Noshiro-machi Station to Noshiro Station."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "能代駅",
@@ -306,7 +317,7 @@
  "story": {
   "title": {
    "ja": "港の交易を中心として発展した能代",
-   "en": "Noshiro, developed around port trade",
+   "en": "Noshiro, a port trade hub",
    "quotes": [
     "その後は中世に檜山安東氏が檜山城を築き、明治には材木の加工が活性化するなどして港の交易を中心として発展した。"
    ],
@@ -315,10 +326,9 @@
    ]
   },
   "intro": {
-   "ja": "能代は658年に文献に登場し、港の交易を中心として発展した地域である。",
-   "en": "Noshiro first appears in historical records in 658 and is an area that developed centred on port trade.",
+   "ja": "能代は中世に檜山安東氏が檜山城を築き、明治には材木の加工が活性化するなどして港の交易を中心として発展した場所である。",
+   "en": "Noshiro developed mainly around harbor trade. In the medieval period a local clan built a castle there, and in the Meiji era timber processing became active.",
    "quotes": [
-    "能代が初めて文献に登場したのは斉明天皇4年（658年）、阿倍比羅夫が蝦夷征伐のために「渟代」（ぬしろ）に上陸したことで、これは日本書紀に記されている。",
     "その後は中世に檜山安東氏が檜山城を築き、明治には材木の加工が活性化するなどして港の交易を中心として発展した。"
    ],
    "sources": [
@@ -326,8 +336,8 @@
    ]
   },
   "today": {
-   "ja": "能代駅は秋田県能代市にある五能線の駅である。臨時快速列車「リゾートしらかみ」が停車する。",
-   "en": "Noshiro Station is a station on the Gonō Line in Noshiro, Akita Prefecture. A temporary rapid train stops here.",
+   "ja": "能代駅は秋田県能代市にあり、五能線の駅である。臨時快速列車「リゾートしらかみ」が停車する。",
+   "en": "Noshiro Station is in Noshiro, Akita Prefecture, and is a station on the Gonō Line. A temporary rapid train stops at the station.",
    "quotes": [
     "能代駅（のしろえき）は、秋田県能代市元町にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
     "臨時快速列車（観光列車）「リゾートしらかみ」（秋田駅 - 深浦駅・青森駅方面）が停車する。"
@@ -340,9 +350,9 @@
    {
     "term_ja": "渟代",
     "reading": null,
-    "term_en": "Old place name for the coast north of Lake Hachirōgata",
-    "ja": "渟代は八郎潟湖以北の主に海岸部を指したものと考えられている地名である。",
-    "en": "This old place name is thought to have mainly referred to the coastal area north of Lake Hachirōgata.",
+    "term_en": "",
+    "ja": "渟代は八郎潟湖以北の主に海岸部を指したものであったと考えられている地名である。",
+    "en": "This was a former place name, thought to have mainly referred to the coastal area north of a lake.",
     "quotes": [
      "ただし、厳密にはこれらの地名は現在の能代周辺を指すのではなく、渟代は八郎潟湖以北の主に海岸部を、野代は米代川流域を指したものであったと考えられている。"
     ],
@@ -351,22 +361,11 @@
    {
     "term_ja": "野代",
     "reading": null,
-    "term_en": "Old place name for a river basin",
-    "ja": "野代は米代川流域を指したものと考えられている地名である。",
-    "en": "This old place name is thought to have referred to the basin of a local river.",
+    "term_en": "",
+    "ja": "野代は米代川流域を指したものであったと考えられている地名である。",
+    "en": "This was a former place name, thought to have referred to the basin of a river.",
     "quotes": [
      "ただし、厳密にはこれらの地名は現在の能代周辺を指すのではなく、渟代は八郎潟湖以北の主に海岸部を、野代は米代川流域を指したものであったと考えられている。"
-    ],
-    "source": "S2"
-   },
-   {
-    "term_ja": "渟城",
-    "reading": "ていじょう",
-    "term_en": "Teijō Castle",
-    "ja": "渟城は渟代という地名に当てる字で、小学校の校名など一部で使われている。",
-    "en": "This is the kanji spelling used for the old place name, and it is used in some places such as an elementary school name.",
-    "quotes": [
-     "なお、渟代という地名は現在も渟城（ていじょう）という字をあて小学校の校名など一部で使われている。"
     ],
     "source": "S2"
    }
@@ -381,7 +380,7 @@
    ],
    [
     "能代市",
-    112196813
+    112239977
    ]
   ],
   "extra_sources": [
@@ -390,8 +389,8 @@
     "site": "ja.wikipedia.org",
     "title": "能代市",
     "url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82",
-    "revision": 112196813,
-    "revision_time": "2026-12-18T06:49:45Z",
+    "revision": 112239977,
+    "revision_time": "2026-12-21T14:40:35Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%83%BD%E4%BB%A3%E5%B8%82&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -404,6 +403,16 @@
     "chars": 1242
    }
   ],
-  "dropped": []
- }
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2013,
+     "quote": "2013年（平成25年）9月1日：同年10月開催の秋田デスティネーションキャンペーンに向けて、駅舎がリニューアルされる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

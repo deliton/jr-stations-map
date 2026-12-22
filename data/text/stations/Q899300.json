@@ -2,7 +2,7 @@
  "station_id": "Q899300",
  "name_ja": "青井岳駅",
  "town": "Q638301",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,7 +214,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "There is a small settlement near the station. Miyakonojō City, where the station is located, is an area that from the Muromachi period was ruled by the Kitagō family, a branch family of a powerful samurai clan."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "青井岳駅",
@@ -236,7 +242,7 @@
   },
   "today": {
    "ja": "青井岳駅は都城市にある、JR九州日豊本線の駅である。一部時間帯の普通列車は当駅を通過する。",
-   "en": null,
+   "en": "Aoidake Station is a station on the Nippō Main Line operated by JR Kyushu, located in Miyakonojō City. Local trains during some time periods pass through this station without stopping.",
    "quotes": [
     "青井岳駅（あおいだけえき）は、宮崎県都城市山之口町山之口にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
     "一部時間帯の普通列車は当駅を通過する。"
@@ -326,5 +332,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

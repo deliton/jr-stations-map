@@ -2,7 +2,7 @@
  "station_id": "Q873122",
  "name_ja": "安芸中野駅",
  "town": "Q34664",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,21 +321,29 @@
  },
  "story": {
   "title": {
-   "ja": "鉄道開通と軍都の発展",
-   "en": null,
+   "ja": "鉄道院の信号場から始まった駅の歴史",
+   "en": "Station history that began as a Railway Agency signal point",
    "quotes": [
-    "1894年（明治27年）",
-    "6月10日：山陽鉄道（現・山陽本線）が広島まで開通。",
-    "9月15日：日清戦争に伴い、大本営が臨時に広島に移る。以来、広島は軍都として発展する（→広島大本営）。"
+    "1917年（大正7年）7月13日：鉄道院山陽本線の瀬野駅 - 海田市駅間に中野信号場として設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "安芸中野駅の周辺は、古代には海が入り込んでいた太田川デルタの北側に位置し、平安時代には可部荘の一部である中野が置かれていた。",
+   "en": "Aki-Nakano Station lies north of a river delta where the sea once reached inland in ancient times. In the Heian period, Nakano, part of a manor, was established here.",
+   "quotes": [
+    "古代には太田川デルタは未だ形成されておらず、可部付近まで海が入り込んでいたと考えられている。",
+    "平安時代には可部、中野、四日市、水落、大毛寺、今井田柳瀬、勝木などの地域が可部荘で、南原川と根之谷川の間が三入荘、三篠川の中流域に三田郷、戸坂あたりが田門荘があり、祇園近辺に佐東倉敷が置かれていた。"
    ],
    "sources": [
     "S2"
    ]
   },
-  "intro": null,
   "today": {
-   "ja": "駅は広島市安芸区中野二丁目にあり、JR西日本山陽本線の駅である。駅番号はJR-G05である。",
-   "en": null,
+   "ja": "安芸中野駅は広島県広島市安芸区にあるJR西日本山陽本線の駅である。駅番号はJR-G05である。",
+   "en": "Aki-Nakano Station is a station on the San’yō Main Line operated by JR West, in Aki Ward, Hiroshima, Hiroshima Prefecture. Its station number is JR-G05.",
    "quotes": [
     "安芸中野駅（あきなかのえき）は、広島県広島市安芸区中野二丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-G05。"
    ],
@@ -343,41 +351,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "信号場",
-    "reading": null,
-    "term_en": "signal station",
-    "ja": "信号場は、鉄道院山陽本線の瀬野駅と海田市駅の間に中野信号場として設置された施設である。",
-    "en": null,
-    "quotes": [
-     "1917年（大正7年）7月13日：鉄道院山陽本線の瀬野駅 - 海田市駅間に中野信号場として設置。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "ICOCA",
-    "reading": null,
-    "term_en": "ICOCA",
-    "ja": "ICOCAは、2007年9月1日から安芸中野駅で利用が可能となったICカードである。",
-    "en": "ICOCA is an IC card that became usable at Aki-Nakano Station from September 1, 2007.",
-    "quotes": [
-     "9月1日：ICカード「ICOCA」の利用が可能となる。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "特定都区市内制度",
-    "reading": null,
-    "term_en": "specific urban-area fare system",
-    "ja": "特定都区市内制度は、国鉄（→JR）の制度で、1973年5月1日から当駅が「広島市内」の駅となった制度である。",
-    "en": "The specific urban-area fare system is a JNR (now JR) system under which this station became a station in the Hiroshima city area from May 1, 1973.",
-    "quotes": [
-     "1973年（昭和48年）5月1日：国鉄（→JR）の特定都区市内制度における「広島市内」の駅となる。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": {
    "year": 1982,
    "quote": "1982年（昭和57年）5月12日：駅舎改築。",
@@ -419,31 +393,18 @@
   ],
   "dropped": [
    {
-    "kind": "intro",
+    "kind": "glossary",
     "reason": "text not supported by quote",
     "item": {
-     "text": "駅の周りは太田川デルタの形成とともに変化した地域である。江戸時代には可部付近の中野が可部荘に含まれていた。",
+     "term": "信号場",
+     "text": "信号場は、駅に昇格する前の中野が鉄道院山陽本線の瀬野駅 - 海田市駅間に設置された施設を指す。",
      "quotes": [
-      "平安時代には可部、中野、四日市、水落、大毛寺、今井田柳瀬、勝木などの地域が可部荘で、南原川と根之谷川の間が三入荘、三篠川の中流域に三田郷、戸坂あたりが田門荘があり、祇園近辺に佐東倉敷が置かれていた。"
-     ]
+      "1917年（大正7年）7月13日：鉄道院山陽本線の瀬野駅 - 海田市駅間に中野信号場として設置。"
+     ],
+     "source": "S1"
     }
-   },
-   {
-    "kind": "glossary",
-    "reason": "romanized name not from a source reading",
-    "item": "A signal station was set up between Seno Station and Kaitaichi Station on the San'yō Main Line of the Railway Agency."
-   },
-   {
-    "kind": "title",
-    "reason": "place name not from a source",
-    "item": "Railway Opening and the Military City's Growth"
-   },
-   {
-    "kind": "today",
-    "reason": "romanized name not from a source reading",
-    "item": "The station is in Aki Ward, Hiroshima, and is a station on the San'yō Main Line of JR West. Its station number is JR-G05."
    }
   ]
  },
- "retranslated": 1
+ "retranslated": 2
 }

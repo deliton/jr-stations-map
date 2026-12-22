@@ -2,7 +2,7 @@
  "station_id": "Q873068",
  "name_ja": "浅海井駅",
  "town": "Q847546",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,11 +203,31 @@
   "kana": "あざむいえき"
  },
  "story": {
-  "title": null,
-  "intro": null,
+  "title": {
+   "ja": "1916年開業の九州最東端の駅",
+   "en": "Kyushu's Easternmost Station Opened in 1916",
+   "quotes": [
+    "1916年（大正5年）10月25日：開業。",
+    "当駅は九州最東端の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅は旧上浦町にある唯一の鉄道駅でもあった。1984年に荷物扱いが廃止され、駅員無配置駅となった。",
+   "en": "This station was also the only railway station in the former town. In 1984, parcel handling was discontinued and the station became unstaffed.",
+   "quotes": [
+    "また、旧上浦町にある唯一の鉄道駅でもあった。",
+    "1984年（昭和59年）11月1日：荷物扱い廃止。駅員無配置駅となる（簡易委託駅化）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
   "today": {
-   "ja": "浅海井駅は大分県佐伯市上浦大字浅海井浦にあり、九州旅客鉄道日豊本線の駅である。周辺の豊後二見ヶ浦や暁嵐の滝などの景勝地はJR九州ウォーキングの定番コースとなっている。",
-   "en": "Azamui Station is in Saiki, Ōita Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. Nearby scenic spots, including a famous coastal bay and a waterfall, are standard courses on JR Kyushu walking routes.",
+   "ja": "浅海井駅は大分県佐伯市にあり、九州旅客鉄道（JR九州）日豊本線の駅である。周辺には豊後二見ヶ浦や暁嵐の滝などの景勝地があり、JR九州ウォーキングの定番コースとなっている。",
+   "en": "Azamui Station is in Saiki, Ōita Prefecture, and is a station on the Nippō Main Line of JR Kyushu. Nearby are scenic spots such as a coastal bay and a waterfall, and the area is a standard course on JR Kyushu walking routes.",
    "quotes": [
     "浅海井駅（あざむいえき）は、大分県佐伯市上浦大字浅海井浦にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
     "周辺に豊後二見ヶ浦や暁嵐の滝などの景勝地があることから、JR九州ウォーキングの定番コースとなっており、当日には特急にちりんの臨時停車が設定される場合がある。"
@@ -216,19 +236,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "簡易委託",
-    "reading": null,
-    "term_en": "Simplified consignment station",
-    "ja": "簡易委託駅化とは、1984年に駅員無配置駅となった駅が位置づけられた形態である。",
-    "en": "A simplified consignment station is a form given to stations that became unstaffed in 1984.",
-    "quotes": [
-     "1984年（昭和59年）11月1日：荷物扱い廃止。駅員無配置駅となる（簡易委託駅化）。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -263,26 +271,6 @@
     "chars": 1183
    }
   ],
-  "dropped": [
-   {
-    "kind": "title",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "九州最東端の駅としての歴史",
-     "quotes": [
-      "当駅は九州最東端の駅である。"
-     ],
-     "source": "S1"
-    }
-   },
-   {
-    "kind": "intro",
-    "reason": "no quote",
-    "item": {
-     "text": "浅海井駅の周辺は、1916年に駅が開業する以前から景勝地として知られていた場所である。",
-     "quotes": []
-    }
-   }
-  ]
+  "dropped": []
  }
 }

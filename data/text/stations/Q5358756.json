@@ -2,7 +2,7 @@
  "station_id": "Q5358756",
  "name_ja": "富田駅",
  "town": "Q26410",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,11 +248,20 @@
   "kana": "とみだえき"
  },
  "story": {
-  "title": null,
+  "title": {
+   "ja": "関西鉄道の延伸で開業",
+   "en": "Opened with the extension of a former railway",
+   "quotes": [
+    "1894年（明治27年）7月5日：関西鉄道桑名仮停車場 - 四日市間延伸時に開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
   "intro": null,
   "today": {
-   "ja": "富田駅は三重県四日市市富田三丁目にあり、JR東海と三岐鉄道の駅である。駅の東口周辺には郵便局などの公共施設が多く点在している。",
-   "en": "Tomida Station is located in Yokkaichi, Mie Prefecture, and is a station of JR Central and a private railway company. Around the station's east exit, there are many public facilities such as post offices.",
+   "ja": "富田駅は三重県四日市市にあり、JR東海と三岐鉄道の駅である。周辺施設は近鉄富田駅と概ね重複するが、郵便局などの公共施設は当駅東口の周辺に多く点在している。",
+   "en": "Tomida Station is in Yokkaichi, Mie Prefecture, and is a station of JR Central and a private railway. Its surrounding facilities mostly overlap with those of the nearby station of another railway, but public facilities such as the post office are scattered in large numbers around the east exit of this station.",
    "quotes": [
     "富田駅（とみだえき）は、三重県四日市市富田三丁目にある、東海旅客鉄道（JR東海）・三岐鉄道の駅である。",
     "周辺施設は近鉄富田駅と概ね重複するが、郵便局などの公共施設は当駅東口の周辺に多く点在している。"
@@ -261,19 +270,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "無人化",
-    "reading": null,
-    "term_en": "Unmanned station",
-    "ja": "無人化とは、簡易委託の終了により駅が無人になることを指す語である。",
-    "en": "The term refers to a station becoming unmanned when simplified outsourcing ends.",
-    "quotes": [
-     "2011年（平成23年）4月1日：簡易委託終了により無人化。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -309,38 +306,13 @@
   ],
   "dropped": [
    {
-    "kind": "title",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "関西鉄道開業と四日市市の発展",
-     "quotes": [
-      "1894年（明治27年）7月5日 - 関西鉄道の四日市⇔桑名仮停車場間が開通。東海道本線の草津駅までが繋がる。"
-     ],
-     "source": "S2"
-    }
-   },
-   {
     "kind": "intro",
     "reason": "text not supported by quote",
     "item": {
-     "text": "四日市は古くから市場と港町が形成され、東海道の宿場町として栄えた地域である。港の整備や鉄道の開通により、北勢地方の中心として発展していく。",
+     "text": "富田駅の周辺は、1941年に富田町が四日市市に編入された地域である。",
      "quotes": [
-      "室町時代：『氏経卿引付』の中で、1473年（文明5年）に「四箇市庭浦」と見え、市場と港町がすでに形成されていたと考えられる。",
-      "江戸時代：1601年（慶長6年）に徳川家康が東海道に伝馬制（東海道五十三次）を定めると、四日市宿として本陣や宿駅が設置された。",
-      "また、1603年（慶長8年）には代官の水谷光勝によって四日市陣屋（代官所）が造営され、商業や廻船業のみならず北勢地方の行政の中心地となった。"
+      "1941年（昭和16年）2月11日 - 三重郡日永村・常磐村・羽津村・富田町・富洲原町を編入。"
      ]
-    }
-   },
-   {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "国有化",
-     "text": "国有化とは、関西鉄道が国の所有になったことを指す語である。",
-     "quotes": [
-      "1907年（明治40年）10月1日：国有化。"
-     ],
-     "source": "S1"
     }
    }
   ]

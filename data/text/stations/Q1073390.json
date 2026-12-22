@@ -2,7 +2,7 @@
  "station_id": "Q1073390",
  "name_ja": "北新地駅",
  "town": "Q1207746",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -118,7 +118,7 @@
  ],
  "about": {
   "ja": "北新地駅は、大阪府大阪市北区にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。曽根崎通（国道2号）の地下に位置する。",
-  "en": "Kitashinchi Station is a station on the JR Tōzai Line operated by JR West, located in Kita Ward, Osaka, Osaka Prefecture. It is underground, beneath a major street (Kokudō 2).",
+  "en": "Kitashinchi Station is a station on the JR Tōzai Line, operated by JR West, in Kita Ward, Osaka, Osaka Prefecture. It is located underground beneath a major street, National Route 2.",
   "quotes": [
    "北新地駅（きたしんちえき）は、大阪府大阪市北区梅田1丁目にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。",
    "曽根崎通（国道2号）の地下に位置し、梅田1丁目のオフィス街「ダイヤモンド地区」が北側に、駅南側には大阪キタを代表する歓楽街「北新地」が広がる。"
@@ -182,7 +182,7 @@
    "reading": null,
    "term_en": "station symbol",
    "ja": "駅シンボルは、堂島に近接していることに因み、「稲穂」である。",
-   "en": "The station symbol is Inaho, referring to its proximity to Dōjima.",
+   "en": "The station symbol is ears of rice, chosen because the station is close to a historic rice exchange district.",
    "quotes": [
     "駅シンボルは、江戸時代に米市場が置かれていた堂島に近接していることに因み、「稲穂」である。"
    ],
@@ -200,7 +200,13 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kitashinchi Station is a station on the JR Tōzai Line in Kita Ward, Osaka, Osaka Prefecture. It is located underground beneath National Route 2. To the north lies the Diamond District, an office district in Umeda 1-chome, and to the south spreads Kitashinchi, an entertainment district."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "北新地駅",
@@ -208,21 +214,10 @@
  },
  "story": {
   "title": null,
-  "intro": {
-   "ja": "北新地駅の周辺は、江戸時代に米市場が置かれた堂島に近接する地域である。近代以降は中之島や堂島にオフィスビルが並び、梅田は繁華街として形成された。",
-   "en": "The area around Kitashinchi Station lies next to Dōjima, where a rice market was set up in the Edo period. In modern times, office buildings lined up on the nearby island and on Dōjima, and the downtown district of Umeda took shape as a busy commercial area.",
-   "quotes": [
-    "駅シンボルは、江戸時代に米市場が置かれていた堂島に近接していることに因み、「稲穂」である。",
-    "昭和初期には中之島・堂島に大阪ビルヂングや大阪朝日新聞・大阪毎日新聞などのオフィスビルが並び、梅田には阪急や阪神など電鉄会社のターミナルには百貨店が併設され、映画館や劇場も立ち並ぶ繁華街が形成された。"
-   ],
-   "sources": [
-    "S1",
-    "S2"
-   ]
-  },
+  "intro": null,
   "today": {
-   "ja": "北新地駅は大阪府大阪市北区にあるJR東西線の駅である。曽根崎通（国道2号）の地下に位置し、北側には梅田1丁目のオフィス街「ダイヤモンド地区」、南側には歓楽街「北新地」が広がる。",
-   "en": null,
+   "ja": "当駅は大阪市北区にあり、JR東西線の駅である。曽根崎通の地下に位置し、北側にはダイヤモンド地区のオフィス街、南側には歓楽街の北新地が広がる。",
+   "en": "This station is in Kita Ward, Osaka, and is a station on the JR Tōzai Line. It is located underground beneath a major street, with an office district to the north and the Shinchi entertainment district to the south.",
    "quotes": [
     "北新地駅（きたしんちえき）は、大阪府大阪市北区梅田1丁目にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。",
     "曽根崎通（国道2号）の地下に位置し、梅田1丁目のオフィス街「ダイヤモンド地区」が北側に、駅南側には大阪キタを代表する歓楽街「北新地」が広がる。"
@@ -233,13 +228,24 @@
   },
   "glossary": [
    {
-    "term_ja": "Jスルー",
+    "term_ja": "ダイヤモンド地区",
     "reading": null,
-    "term_en": "J-Through",
-    "ja": "Jスルーは、1997年の開業時に導入された仕組みである。",
-    "en": "J-Through was introduced when the line opened in 1997.",
+    "term_en": "",
+    "ja": "梅田1丁目にあるオフィス街である。",
+    "en": "An office district in the first chome of the Umeda area.",
     "quotes": [
-     "1997年（平成9年）3月8日：JR東西線の尼崎駅 - 京橋駅間の全線開通と同時に開業。Jスルーが導入される。"
+     "梅田1丁目のオフィス街「ダイヤモンド地区」が北側に"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "北新地",
+    "reading": null,
+    "term_en": "",
+    "ja": "大阪キタを代表する歓楽街である。",
+    "en": "A major entertainment district in the Kita area of Osaka.",
+    "quotes": [
+     "大阪キタを代表する歓楽街「北新地」が広がる。"
     ],
     "source": "S1"
    }
@@ -280,30 +286,38 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "焼け跡から高層ビル街へと変わった梅田の歴史",
+     "text": "焼け跡から高層ビル街へ",
      "quotes": [
-      "1945年（昭和20年）の大阪大空襲でほとんどの地区は焼け野原となり大阪駅前は闇市になったが、戦後数十年をかけて区画整理された結果高層ビル街となった。"
+      "戦後数十年をかけて区画整理された結果高層ビル街となった。"
      ],
      "source": "S2"
     }
    },
    {
-    "kind": "glossary",
-    "reason": "term already in the glossary",
+    "kind": "intro",
+    "reason": "text not supported by quote",
     "item": {
-     "term": "桜橋",
-     "text": "桜橋は、計画時の仮称であった駅名である。",
+     "text": "北新地駅の周辺は、江戸時代に米市場が置かれていた堂島に近い地域である。戦後は大阪駅前の闇市から区画整理を経て高層ビル街となり、梅田は大阪の表玄関として変貌した。",
      "quotes": [
-      "計画時の仮称は桜橋駅であった。"
-     ],
-     "source": "S1"
+      "駅シンボルは、江戸時代に米市場が置かれていた堂島に近接していることに因み、「稲穂」である。",
+      "戦後数十年をかけて区画整理された結果高層ビル街となった。",
+      "大阪駅前は闇市になったが"
+     ]
     }
    },
    {
-    "kind": "today",
-    "reason": "place name not from a source",
-    "item": "Kitashinchi Station is a station of the JR Tōzai Line in Kita Ward, Osaka. It lies underground beneath the street, Kokudō 2, with the office district Diamond District to the north and the entertainment district Kitashinchi spreading to the south."
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ドーチカ",
+     "text": "ドージマ地下センターの通称である。",
+     "quotes": [
+      "ドージマ地下センター（ドーチカ）"
+     ],
+     "source": "S1"
+    }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

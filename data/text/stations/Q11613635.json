@@ -2,7 +2,7 @@
  "station_id": "Q11613635",
  "name_ja": "舞松原駅",
  "town": "Q26600",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,7 @@
  ],
  "about": {
   "ja": "舞松原駅は、福岡県福岡市東区にある九州旅客鉄道（JR九州）香椎線の駅である。駅番号はJD08である。",
-  "en": "Maimatsubara Station is a station on the Kashii Line of JR Kyushu (Kyushu Passenger Railway Company) in Higashi Ward, Fukuoka, Fukuoka Prefecture. The station number is JD08.",
+  "en": "Maimatsubara Station is a station on the Kashii Line operated by JR Kyushu in Higashi Ward, Fukuoka, Fukuoka Prefecture. Its station number is JD08.",
   "quotes": [
    "舞松原駅（まいまつばらえき）は、福岡県福岡市東区青葉二丁目と舞松原五丁目の間に位置する、九州旅客鉄道（JR九州）香椎線の駅である。駅番号はJD08。"
   ]
@@ -130,10 +130,19 @@
   "kana": "まいまつばらえき"
  },
  "story": {
-  "title": null,
+  "title": {
+   "ja": "最初開発された住宅地の駅",
+   "en": "Station in the First Developed Residential Area",
+   "quotes": [
+    "周囲はJR九州と他2社で最初開発された住宅地でマンションが多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
   "intro": {
-   "ja": "舞松原駅の周囲は、JR九州と他2社が最初に開発した住宅地である。マンションが多い住宅地として整えられてきた。",
-   "en": "The area around Maimatsubara Station is the first residential area developed by JR Kyushu and two other companies. It has been developed as a residential area with many condominiums.",
+   "ja": "舞松原駅の周辺は、JR九州と他2社によって最初に開発された住宅地である。",
+   "en": "The area around Maimatsubara Station is the residential area first developed by JR Kyushu and two other companies.",
    "quotes": [
     "周囲はJR九州と他2社で最初開発された住宅地でマンションが多い。"
    ],
@@ -142,11 +151,11 @@
    ]
   },
   "today": {
-   "ja": "舞松原駅は福岡市東区の青葉二丁目と舞松原五丁目の間に位置する、JR九州香椎線の駅である。周囲はマンションが多い住宅地である。",
-   "en": "Maimatsubara Station is a JR Kyushu Kashii Line station located between Aoba and Maimatsubara in Higashi Ward, Fukuoka. The surrounding area is a residential area with many condominiums.",
+   "ja": "舞松原駅は福岡市にあり、JR九州の香椎線の駅である。駅遠隔案内システム「ANSWER」の導入に伴い無人化されている。",
+   "en": "Maimatsubara Station is in Fukuoka and is a station on the JR Kyushu Kashii Line. With the introduction of the ANSWER station remote guidance system, the station has become unstaffed.",
    "quotes": [
     "舞松原駅（まいまつばらえき）は、福岡県福岡市東区青葉二丁目と舞松原五丁目の間に位置する、九州旅客鉄道（JR九州）香椎線の駅である。駅番号はJD08。",
-    "周囲はJR九州と他2社で最初開発された住宅地でマンションが多い。"
+    "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人化。"
    ],
    "sources": [
     "S1"
@@ -154,25 +163,13 @@
   },
   "glossary": [
    {
-    "term_ja": "太閤町割",
-    "reading": null,
-    "term_en": "Taiko-style town layout",
-    "ja": "豊臣秀吉が博多を復興させた取り組みを太閤町割と呼ぶ。",
-    "en": "The town layout that a warlord used to rebuild Hakata is called the Taiko-style town layout.",
-    "quotes": [
-     "九州をすべて服属させた豊臣秀吉により博多の復興がなされた。",
-     "これを太閤町割と呼ぶ。"
-    ],
-    "source": "S2"
-   },
-   {
     "term_ja": "綱首",
     "reading": null,
-    "term_en": "ship captain title",
-    "ja": "綱首は船長の意の尊称である。",
-    "en": "The title meaning ship captain is an honorific.",
+    "term_en": "Ship captain (honorific)",
+    "ja": "綱首は、船長の意の尊称である。",
+    "en": "An honorific title meaning ship captain.",
     "quotes": [
-     "「綱首」とは「船長」の意の尊称"
+     "（「綱首」とは「船長」の意の尊称）"
     ],
     "source": "S2"
    }
@@ -221,18 +218,7 @@
     "chars": 6211
    }
   ],
-  "dropped": [
-   {
-    "kind": "title",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "住宅地として開発された駅の歴史",
-     "quotes": [
-      "周囲はJR九州と他2社で最初開発された住宅地でマンションが多い。"
-     ],
-     "source": "S1"
-    }
-   }
-  ]
- }
+  "dropped": []
+ },
+ "retranslated": 2
 }

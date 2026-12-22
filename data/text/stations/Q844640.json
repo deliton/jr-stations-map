@@ -2,7 +2,7 @@
  "station_id": "Q844640",
  "name_ja": "十日市場駅",
  "town": "Q48765441",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,7 +186,7 @@
  ],
  "about": {
   "ja": "十日市場駅は、神奈川県横浜市緑区にある、東日本旅客鉄道（JR東日本）横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
-  "en": "Tōkaichiba Station is a station on the JR East Yokohama Line in Yokohama, Kanagawa Prefecture. Services to and from Higashi-Kanagawa Station and trains that run through to the Negishi Line via a major nearby station stop here.",
+  "en": null,
   "quotes": [
    "十日市場駅（とおかいちばえき）は、神奈川県横浜市緑区十日市場町にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
    "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。"
@@ -292,7 +292,18 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Tōkaichiba Station is a station on the Yokohama Line of JR East, located in Midori Ward, Yokohama, Kanagawa Prefecture. Services running to and from Higashi-Kanagawa Station and trains running through to the Negishi Line via Yokohama Station stop here."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Tōkaichiba Station is located in Tōkaichiba Town, Midori Ward, Yokohama, Kanagawa Prefecture, and is a station on the Yokohama Line of JR East. Services running to and from Higashi-Kanagawa Station and trains running through to the Negishi Line via Yokohama Station stop here."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "十日市場駅",
@@ -311,7 +322,7 @@
   },
   "intro": {
    "ja": "十日市場町は、中世の頃から毎月10日に市場が開催されていた地である。1939年に都筑郡新治村が横浜市に編入され、港北区十日市場町が設置された。",
-   "en": "Tōka-ichiba-chō is a place where a market was held on the 10th of every month from medieval times. In 1939, Niihari Village was absorbed into Yokohama City, and Tōka-ichiba-chō was established.",
+   "en": "Tōkaichiba Town has been a place where a market was held on the 10th of every month since medieval times. In 1939, a village was merged into Yokohama City, and Tōkaichiba Town was established.",
    "quotes": [
     "地名の由来は、中世の頃から、毎月10日に市場が開催されていたことと言われている。",
     "1939年（昭和14年）4月1日 - 都筑郡新治村が横浜市に編入し、港北区十日市場町を設置。"
@@ -323,7 +334,7 @@
   },
   "today": {
    "ja": "十日市場駅は、神奈川県横浜市緑区十日市場町にあり、東日本旅客鉄道（JR東日本）横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
-   "en": "Tōkaichiba Station is in Tōka-ichiba-chō, Midori Ward, Yokohama, Kanagawa Prefecture, and is a station on the Yokohama Line operated by JR East. Services running to and from Higashi-Kanagawa Station, and trains that run through to the Negishi Line via Yokohama Station, stop here.",
+   "en": null,
    "quotes": [
     "十日市場駅（とおかいちばえき）は、神奈川県横浜市緑区十日市場町にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
     "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。"
@@ -365,5 +376,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

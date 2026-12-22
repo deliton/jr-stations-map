@@ -2,7 +2,7 @@
  "station_id": "Q6417515",
  "name_ja": "北朝霞駅",
  "town": "Q646834",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,19 +171,29 @@
  },
  "story": {
   "title": {
-   "ja": "朝霞台駅との乗換駅としての歴史",
-   "en": "History as a Transfer Station with a Tobu Railway Station",
+   "ja": "川越街道の第4の宿場・膝折宿",
+   "en": "The fourth post town on the Kawagoe Road, Hizaori-juku",
    "quotes": [
-    "東武鉄道の東上本線に朝霞台駅が開業し、乗換駅となる。"
+    "江戸時代、膝折宿は川越街道の第4の宿場として栄えた。"
    ],
    "sources": [
-    "S1"
+    "S2"
    ]
   },
-  "intro": null,
+  "intro": {
+   "ja": "江戸時代には膝折宿が川越街道の第4の宿場として栄えた。戦時期にはゴルフ場跡地に陸軍予科士官学校が置かれ、陸軍被服廠も進出した。",
+   "en": "In the Edo period, Hizaori-juku prospered as the fourth post town on the Kawagoe Road. During the war, the Army Preparatory Officer School was set up on the site of a former golf course, and the Army Clothing Depot also moved in.",
+   "quotes": [
+    "江戸時代、膝折宿は川越街道の第4の宿場として栄えた。",
+    "戦時期にはゴルフ場跡地に陸軍予科士官学校が置かれ、陸軍被服廠も進出した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
   "today": {
-   "ja": "北朝霞駅は埼玉県朝霞市浜崎一丁目にあり、東日本旅客鉄道（JR東日本）武蔵野線の駅である。東武鉄道東上本線の朝霞台駅と乗換駅となっており、駅前の広場を共有している。",
-   "en": "Kita-Asaka Station is in Hamasaki, Asaka, Saitama Prefecture, and is a station on JR East's Musashino Line. It is a transfer station with a Tobu Railway station on the Tōjō Main Line, and the two stations share the plaza in front of them.",
+   "ja": "北朝霞駅は埼玉県朝霞市にある、JR東日本武蔵野線の駅である。東武鉄道の朝霞台駅と乗換駅となっており、駅前の広場を共有している。",
+   "en": "Kita-Asaka Station is a JR East Musashino Line station in Asaka, Saitama Prefecture. It is a transfer station for a nearby Tobu Railway station and shares the plaza in front of the station with it.",
    "quotes": [
     "北朝霞駅（きたあさかえき）は、埼玉県朝霞市浜崎一丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅。",
     "朝霞台駅：当駅と乗換駅となっており、駅前の広場を共有している。"
@@ -192,7 +202,19 @@
     "S1"
    ]
   },
-  "glossary": [],
+  "glossary": [
+   {
+    "term_ja": "有鉤銅釧",
+    "reading": null,
+    "term_en": "Bronze armlet with hook",
+    "ja": "有鉤銅釧は腕輪形の青銅製品である。",
+    "en": "A bronze armlet with hook is a bracelet-shaped bronze object.",
+    "quotes": [
+     "根岸台の宮台・宮原遺跡では弥生時代末から古墳時代前期初頭のものとみられる有鉤銅釧（腕輪形の青銅製品）の破片6点も出土した。"
+    ],
+    "source": "S2"
+   }
+  ],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -227,30 +249,7 @@
     "chars": 6049
    }
   ],
-  "dropped": [
-   {
-    "kind": "intro",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "北朝霞駅の周辺は、江戸時代に川越街道の宿場町として栄えた膝折宿の近くにある。大正期に東上鉄道の膝折駅（現・朝霞駅）が設けられ、旧村の地域は鉄道沿線として変化した。",
-     "quotes": [
-      "江戸時代、膝折宿は川越街道の第4の宿場として栄えた。",
-      "東上鉄道の池袋―田面沢間は1913年（大正2年）11月に着工した。"
-     ]
-    }
-   },
-   {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "乗換駅",
-     "text": "乗換駅とは、複数の鉄道路線が乗り換えできる駅のことである。",
-     "quotes": [
-      "朝霞台駅：当駅と乗換駅となっており、駅前の広場を共有している。"
-     ],
-     "source": "S1"
-    }
-   }
-  ]
- }
+  "dropped": []
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7497068",
  "name_ja": "下総豊里駅",
  "town": "Q694317",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -84,7 +84,7 @@
  ],
  "about": {
   "ja": "下総豊里駅は、千葉県銚子市にある、東日本旅客鉄道（JR東日本）成田線の駅である。駅出入口は南西側に位置し、駅の北側を国道356号（利根水郷ライン）が走っている。",
-  "en": "Shimōsa-Toyosato Station is a station on the Narita Line of JR East in Chōshi, Chiba Prefecture. The station exit is located on the southwest side, and Kokudō 356 (a scenic road) runs along the north side of the station.",
+  "en": "Shimōsa-Toyosato Station is a station on the Narita Line operated by JR East, located in Chōshi, Chiba Prefecture. The station exit is on the southwest side, and National Route 356 (the Tone Suigo road) runs along the north side of the station.",
   "quotes": [
    "下総豊里駅（しもうさとよさとえき）は、千葉県銚子市笹本町にある、東日本旅客鉄道（JR東日本）成田線の駅である。",
    "駅出入口は南西側に位置し、駅の北側を国道356号（利根水郷ライン）が走っている。"
@@ -136,7 +136,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Chōshi grew in importance during the Edo period as a key port for Tōhoku shipping. The Tone River's course, which connected directly to the Pacific Ocean, opened up shipping with the Tōhoku region."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "下総豊里駅",
@@ -166,7 +172,7 @@
   },
   "today": {
    "ja": "駅は千葉県銚子市にあり、JR東日本成田線の駅である。駅の北側を国道356号が走っている。",
-   "en": "The station is in Chōshi, Chiba Prefecture, and is a station on the JR East Narita Line. Kokudō 356 runs along the north side of the station.",
+   "en": "The station is in Chōshi, Chiba Prefecture, and is a station on the JR East Narita Line. National Route 356 runs north of the station.",
    "quotes": [
     "下総豊里駅（しもうさとよさとえき）は、千葉県銚子市笹本町にある、東日本旅客鉄道（JR東日本）成田線の駅である。",
     "駅出入口は南西側に位置し、駅の北側を国道356号（利根水郷ライン）が走っている。"
@@ -244,5 +250,6 @@
     "item": "Chōshi grew in importance during the Edo period as a key port on the Tōhoku coastal shipping route. With the river now flowing directly into the Pacific, boat transport with the Tohoku region opened up."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6746761",
  "name_ja": "万能倉駅",
  "town": "Q661038",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -221,7 +221,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The former post station on the San'yō road, a town whose name still recalls its post station role"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is a town whose name still recalls that it was a post station on the San'yō road."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "万能倉駅",
@@ -240,7 +251,7 @@
   },
   "intro": {
    "ja": "駅の周りは、山陽道の宿駅であったことが地名に残る駅家町である。",
-   "en": "Around the station is Ekiya Town, whose name remembers that it was a post station on the Sanyo Road.",
+   "en": null,
    "quotes": [
     "万能倉駅（まなぐらえき）は、広島県福山市駅家町大字万能倉にある、西日本旅客鉄道（JR西日本）福塩線の駅である。",
     "その名残が市北部地区の駅家町の地名で文字通り山陽道の駅家（宿駅）であったことを示している。"
@@ -252,7 +263,7 @@
   },
   "today": {
    "ja": "万能倉駅は、広島県福山市駅家町にある、西日本旅客鉄道（JR西日本）福塩線の駅である。駅北側の県道沿いの「万能倉駅北」バス停に、井笠バスカンパニーの路線バスが発着する。",
-   "en": "Managura Station is a station on the Fukuen Line of JR West in Ekiya Town, Fukuyama, Hiroshima Prefecture. At the bus stop on the north side of the station, along the prefectural road, route buses of a local bus company stop.",
+   "en": "Managura Station is a station on the Fukuen Line, operated by JR West, in a town in Fukuyama, Hiroshima Prefecture. On the prefectural road along the north side of the station, route buses run by a local bus company stop at the Managura Station North bus stop.",
    "quotes": [
     "万能倉駅（まなぐらえき）は、広島県福山市駅家町大字万能倉にある、西日本旅客鉄道（JR西日本）福塩線の駅である。",
     "駅北側の県道沿いに「万能倉駅北」バス停があり、井笠バスカンパニーの路線バスが発着する。"
@@ -320,5 +331,6 @@
     "item": "Ekiya, a Former Post Town on the Sanyo Road"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

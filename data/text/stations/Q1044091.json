@@ -2,7 +2,7 @@
  "station_id": "Q1044091",
  "name_ja": "太秦駅",
  "town": "Q580186",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,7 +213,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is thought to have been a base of the Hata clan in ancient times. In the Heian-kyō period, building temples within the capital was prohibited, so many temples and shrines were built in the present-day Ukyō area."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "太秦駅",
@@ -303,5 +309,6 @@
     "item": "The area around the station is thought to have been a base of the Hata clan in ancient times. In the Heian-kyō period, building temples within the capital was prohibited, so many temples and shrines were built in what is now Ukyō Ward."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

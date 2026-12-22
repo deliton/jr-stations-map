@@ -2,7 +2,7 @@
  "station_id": "Q774631",
  "name_ja": "東栄駅",
  "town": "Q1354877",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -157,7 +157,7 @@
   {
    "year": 1933,
    "ja": "三信鉄道の終着駅の三輪村駅として開設される",
-   "en": "Opens as Miwamura Station, the terminus of a railway line.",
+   "en": "Opens as the terminus of a railway company's line, under the name Miwamura Station.",
    "quote": "1933年（昭和8年）12月21日：三信鉄道が三河川合駅から当駅まで開業し、終着駅の三輪村駅（みわむらえき）として開設。。",
    "source": "S1"
   },
@@ -279,12 +279,11 @@
   "title": null,
   "intro": null,
   "today": {
-   "ja": "東栄駅は愛知県北設楽郡東栄町にあり、東海旅客鉄道飯田線の駅である。1992年に鬼面をイメージした駅舎に改築され、無人駅として営業している。",
-   "en": "Tōei Station is in Tōei-chō, Aichi Prefecture, and is a station on the JR Central Iida Line. In 1992 it was rebuilt with a station building designed to resemble a demon mask, and it operates as an unstaffed station.",
+   "ja": "東栄駅は東海旅客鉄道（JR東海）飯田線の駅である。1992年に鬼面をイメージした駅舎に改築され、東栄町南部の三輪地区に位置する。",
+   "en": "Tōei Station is a station on the Iida Line operated by JR Central. It was rebuilt in 1992 with a station building designed after an oni demon mask, and it is located in a district in the southern part of Tōei.",
    "quotes": [
     "東栄駅（とうえいえき）は、愛知県北設楽郡東栄町大字三輪字平栗にある、東海旅客鉄道（JR東海）飯田線の駅である。",
-    "1992年（平成4年）2月28日：鬼面をイメージした駅舎に改築。",
-    "1985年（昭和60年）4月1日：無人駅化。"
+    "1992年（平成4年）2月28日：鬼面をイメージした駅舎に改築。"
    ],
    "sources": [
     "S1"
@@ -294,11 +293,22 @@
    {
     "term_ja": "三信鉄道",
     "reading": null,
-    "term_en": "Former private railway",
-    "ja": "三信鉄道は、三河川合から天竜峡までの間を運営していた私鉄である。",
-    "en": "The private railway company operated the section from Mikawa-Kawai to Tenryūkyō.",
+    "term_en": "Sanshin private railway",
+    "ja": "三信鉄道は現在のJR飯田線中部に当たる三河川合 - 天竜峡間を運営していた私鉄である。",
+    "en": "The former private railway company that operated the central section of today's Iida Line, between two stations.",
     "quotes": [
      "当駅を開設した三信鉄道は、現在のJR飯田線中部に当たる三河川合 - 天竜峡間を運営していた私鉄である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "conversion to unstaffed station",
+    "ja": "無人駅化は1985年4月1日に駅が無人化された出来事である。",
+    "en": "The station became unstaffed on April 1, 1985.",
+    "quotes": [
+     "1985年（昭和60年）4月1日：無人駅化。"
     ],
     "source": "S1"
    }
@@ -317,7 +327,7 @@
    ],
    [
     "東栄町",
-    112201127
+    112239347
    ]
   ],
   "extra_sources": [
@@ -326,8 +336,8 @@
     "site": "ja.wikipedia.org",
     "title": "東栄町",
     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%A0%84%E7%94%BA",
-    "revision": 112201127,
-    "revision_time": "2026-12-18T12:36:20Z",
+    "revision": 112239347,
+    "revision_time": "2026-12-21T13:40:30Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%A0%84%E7%94%BA&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -344,9 +354,9 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "三信鉄道による開設と国有化、駅名の変遷",
+     "text": "三信鉄道の開通と駅名の変遷",
      "quotes": [
-      "当駅を開設した三信鉄道は、現在のJR飯田線中部に当たる三河川合 - 天竜峡間を運営していた私鉄である。"
+      "1933年（昭和8年）12月、三河川合を起点として三信鉄道が開通した際に、終着駅の三輪村駅として開設された。"
      ],
      "source": "S1"
     }
@@ -355,14 +365,14 @@
     "kind": "intro",
     "reason": "text not supported by quote",
     "item": {
-     "text": "東栄駅は1933年に三信鉄道の終着駅として開設された。当時の所在地は北設楽郡三輪村であり、1956年に東栄町が三輪村の一部を編入して現在の町域となった。",
+     "text": "東栄駅は1933年に三信鉄道の終着駅として開設された。開設後まもなく途中駅となり、その後も駅名や所在地が変わっている。",
      "quotes": [
       "1933年（昭和8年）12月、三河川合を起点として三信鉄道が開通した際に、終着駅の三輪村駅として開設された。",
-      "1956年（昭和31年）7月1日 - 東栄町が三輪村の一部（奈根、長岡）を、大字三輪として編入。"
+      "ただし終着駅であった期間は短く、1934年（昭和9年）11月には三信鉄道が中部天竜駅まで延伸して途中駅に変わった。"
      ]
     }
    }
   ]
  },
- "retranslated": 1
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4699447",
  "name_ja": "会津川口駅",
  "town": "Q1205033",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,14 +256,14 @@
   {
    "year": 2011,
    "ja": "会津宮下 - 会津大塩間で、会津川口駅を含むバス代行が開始する。",
-   "en": "Bus substitute service including Aizu-Kawaguchi Station starts between Aizu-Miyashita and Aizu-Ōshio.",
+   "en": "Replacement bus service starts between two stations, including Aizu-Kawaguchi Station.",
    "quote": "8月26日：会津宮下 - 当駅 - 会津大塩間でバス代行を開始。",
    "source": "S1"
   },
   {
    "year": 2011,
    "ja": "会津宮下 - 会津川口駅間の復旧に伴い、会津若松方面の運転が再開する。",
-   "en": "With the restoration of the Aizu-Miyashita to Aizu-Kawaguchi section, service toward Aizu-Wakamatsu resumes.",
+   "en": "Following restoration of the section between a station and Aizu-Kawaguchi Station, service toward Aizu-Wakamatsu resumes.",
    "quote": "12月3日：会津宮下 - 当駅間の復旧に伴い、会津若松方面の運転を再開（バス代行終了）。",
    "source": "S1"
   },
@@ -277,7 +277,7 @@
   {
    "year": 2022,
    "ja": "只見線の全線運転再開に伴い、会津川口駅で小出方面の営業が再開する。",
-   "en": "With the full resumption of Tadami Line service, operations toward Koide resume at Aizu-Kawaguchi Station.",
+   "en": "Following full restoration of the Tadami Line, service toward the other end of the line resumes at Aizu-Kawaguchi Station.",
    "quote": "10月1日：只見線の全線運転再開に伴い、小出方面の営業を再開。",
    "source": "S1"
   },
@@ -310,7 +310,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is a region where people have lived since prehistoric times. In the Edo period it was a tenryō, a territory directly ruled by the shogunate."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "会津川口駅",
@@ -394,5 +400,6 @@
     "item": "The area around the station has been home to people since prehistoric times. In the Edo period it was known as a tenryō, a domain held directly by the shogunate."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

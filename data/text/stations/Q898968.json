@@ -2,7 +2,7 @@
  "station_id": "Q898968",
  "name_ja": "伊予大洲駅",
  "town": "Q386655",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -174,7 +174,7 @@
  ],
  "about": {
   "ja": "伊予大洲駅は、愛媛県大洲市にある四国旅客鉄道（JR四国）予讃線の駅である。大洲市の中心駅で、全特急列車及び観光列車「伊予灘ものがたり」が停車する。「愛ある伊予灘線」の愛称が付けられた伊予長浜経由の本線と、内子線経由の新線の分岐駅である。",
-  "en": "Iyo-Ōzu Station is a station on the Yosan Line of JR Shikoku in Ōzu, Ehime Prefecture. It is the central station of Ōzu, and all limited express trains and the sightseeing train stop here. It is the junction station between the main line via Iyo-Nagahama, which has a nickname for the line, and the new line via Uchiko Line.",
+  "en": "Iyo-Ōzu Station is a station on the Yosan Line of JR Shikoku in Ōzu, Ehime Prefecture. It is the central station of Ōzu, where all limited express trains and a sightseeing train stop. It is the junction where the main line, which has a nickname for the line, runs via Nagahama, and a new line runs via the Uchiko Line.",
   "quotes": [
    "伊予大洲駅（いよおおずえき）は、愛媛県大洲市中村にある、四国旅客鉄道（JR四国）予讃線の駅である。",
    "大洲市の中心駅で、全特急列車及び観光列車「伊予灘ものがたり」が停車する。",
@@ -206,7 +206,7 @@
   {
    "year": 1950,
    "ja": "昭和天皇のお召し列車が5分間停車する",
-   "en": "Emperor Shōwa's special train stops for five minutes.",
+   "en": "The imperial special train stops here for five minutes.",
    "quote": "1950年（昭和25年）3月20日：昭和天皇のお召し列車が5分間停車。駅前奉迎が行われた（昭和天皇の戦後巡幸）。",
    "source": "S1"
   },
@@ -269,7 +269,40 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊予大洲駅",
+    "en": "Iyo-Ōzu Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊予大洲",
+    "en": "Iyo-Ōzu"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "愛媛県",
+    "en": "Ehime Prefecture"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大洲市",
+    "en": "Ōzu"
+   }
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "伊予大洲駅",
@@ -289,7 +322,7 @@
   },
   "intro": {
    "ja": "駅がある大洲市は、藩政期は大洲藩に属していた。大洲駅は1918年に愛媛鉄道の駅として開設され、1935年に現在地へ移転した。",
-   "en": "Ōzu-shi, where the station is located, belonged to a feudal domain during the feudal era. Ōzu Station opened in 1918 as a station of a local railway company and moved to its current location in 1935.",
+   "en": "Ōzu, where the station stands, belongs to a feudal domain during the feudal period. Ōzu Station opens in 1918 as a station of a former private railway and moves to its current site in 1935.",
    "quotes": [
     "藩政期は大洲藩に属した。",
     "1918年（大正7年）2月14日：愛媛鉄道の大洲駅（おおずえき）として開設。当時の大洲駅は現在より東寄りの位置にあった。",
@@ -302,7 +335,7 @@
   },
   "today": {
    "ja": "伊予大洲駅は愛媛県大洲市中村にあり、JR四国予讃線の駅である。大洲市の中心駅で、全特急列車及び観光列車「伊予灘ものがたり」が停車する。",
-   "en": "Iyo-Ōzu Station is in Ōzu-shi, Ehime Prefecture, and is a station on the Yosan Line of JR Shikoku. It is the central station of Ōzu-shi, and all limited express trains and a sightseeing train stop there.",
+   "en": "Iyo-Ōzu Station is in Ōzu, Ehime Prefecture, and is a station on the Yosan Line of JR Shikoku. It is the central station of Ōzu, where all limited express trains and a sightseeing train stop.",
    "quotes": [
     "伊予大洲駅（いよおおずえき）は、愛媛県大洲市中村にある、四国旅客鉄道（JR四国）予讃線の駅である。",
     "大洲市の中心駅で、全特急列車及び観光列車「伊予灘ものがたり」が停車する。"
@@ -372,5 +405,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

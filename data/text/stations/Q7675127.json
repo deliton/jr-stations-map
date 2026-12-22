@@ -2,7 +2,7 @@
  "station_id": "Q7675127",
  "name_ja": "多賀城駅",
  "town": "Q653355",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,7 +309,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "The city of Tagajo, where the station is located, was a political and military center of the Tohoku region in the 8th century, when Tagajo Castle was built. The station opened on June 5, 1925 (Taisho 14) as a station of the Miyagi Electric Railway."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "多賀城駅",
@@ -410,5 +416,6 @@
     "item": "The city of Tagajo, where the station is located, was the site of Tagajō, built in the 8th century, and was a political and military center of the Tōhoku region. The station opened on June 5, 1925, as a station on a local electric railway company."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

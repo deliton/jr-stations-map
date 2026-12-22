@@ -2,7 +2,7 @@
  "station_id": "Q8047626",
  "name_ja": "山方宿駅",
  "town": "Q838681",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -172,14 +172,25 @@
   {
    "year": 2019,
    "ja": "11月1日に当駅を含む常陸大宮 - 西金間で運転を再開する",
-   "en": "Service resumes on November 1 between Hitachi-Ōmiya and Saigane, including this station.",
+   "en": "Service resumes on November 1 on the section that includes this station, between two stations.",
    "quote": "11月1日：当駅を含む常陸大宮 - 西金間で運転再開。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yamagatajuku, a post town on the former Nangō road"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is the center of the former town, from before Hitachiōmiya City was founded, and was once the post town of Yamagatajuku on the former Nangō road."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "山方宿駅",
@@ -208,7 +219,7 @@
   },
   "today": {
    "ja": "山方宿駅は茨城県常陸大宮市山方にある、JR東日本水郡線の駅である。駅の周辺では、山方支所から当駅への道路沿いに集落が広がり、生活関連サービス施設が集積している。",
-   "en": null,
+   "en": "Yamagatajuku Station is a station on the JR East Suigun Line in Hitachiōmiya, Ibaraki Prefecture. Around the station, a settlement spreads along the road from the local municipal branch office to this station, and daily-life service facilities are concentrated there.",
    "quotes": [
     "山方宿駅（やまがたじゅくえき）は、茨城県常陸大宮市山方にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
     "山方支所から当駅への道路沿いには集落が広がり、生活関連サービス施設が集積している。"
@@ -296,5 +307,6 @@
     "item": "Yamagatajuku Station is a station on the JR East Suigun Line in Hitachiōmiya City, Ibaraki Prefecture. Around the station, a residential area spreads along the road from the local branch office to the station, where daily-life service facilities are concentrated."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

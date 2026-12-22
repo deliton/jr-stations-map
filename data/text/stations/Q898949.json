@@ -2,7 +2,7 @@
  "station_id": "Q898949",
  "name_ja": "春賀駅",
  "town": "Q386655",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -88,14 +88,20 @@
   {
    "year": 2014,
    "ja": "予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる",
-   "en": "The nickname of the Yosan Line between a station in a neighboring city, Iyo-Nagahama and Iyo-Ōzu becomes a local nickname.",
+   "en": null,
    "quote": "2014年（平成26年）3月15日：予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "On the Yosan Line, the section between two stations in Iyo City and Ōzu will take a nickname meaning \"full of love\" and become a line with that name."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "春賀駅",
@@ -124,7 +130,7 @@
   },
   "today": {
    "ja": "春賀駅は愛媛県大洲市春賀にある四国旅客鉄道（JR四国）予讃線の駅である。駅の周辺には大洲市三善連絡所や大洲市立三善小学校がある。",
-   "en": "Haruka Station is a station on the Yosan Line of JR Shikoku, located in Haruka, Ōzu-shi, Ehime Prefecture. Near the station are an Ōzu-shi branch office and a municipal elementary school.",
+   "en": "Haruka Station is a station on the Yosan Line of JR Shikoku in Haruka, Ōzu, Ehime Prefecture. Near the station are the Mizen liaison office of Ōzu and an Ōzu municipal elementary school.",
    "quotes": [
     "春賀駅（はるかえき）は、愛媛県大洲市春賀にある四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。駅番号はS16。",
     "大洲市三善連絡所",
@@ -170,5 +176,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

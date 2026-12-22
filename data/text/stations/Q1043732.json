@@ -2,7 +2,7 @@
  "station_id": "Q1043732",
  "name_ja": "三国ヶ丘駅",
  "town": "Q1042008",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,7 +228,7 @@
  ],
  "about": {
   "ja": "三国ヶ丘駅は、大阪府堺市にある、南海電気鉄道と西日本旅客鉄道の駅である。南海電気鉄道の高野線とJR西日本の阪和線が接続する。乗り継ぎ客が多い。",
-  "en": "Mikunigaoka Station is a station in a city in Osaka Prefecture, shared by a private railway company and JR West. The private railway's Takano Line connects with JR West's Hanwa Line. It has many passengers changing trains.",
+  "en": "Mikunigaoka Station is a station in a city in Osaka Prefecture, operated by Nankai Electric Railway and JR West. The Nankai line and the Hanwa Line of JR West connect here. Many passengers transfer at this station.",
   "quotes": [
    "三国ヶ丘駅および三国ケ丘駅（みくにがおかえき）は、大阪府堺市堺区向陵中町二丁にある、南海電気鉄道（南海）・西日本旅客鉄道（JR西日本）の駅である。",
    "南海電気鉄道の高野線とJR西日本の阪和線が接続する。",
@@ -239,14 +239,14 @@
   {
    "year": 1942,
    "ja": "南海鉄道の高野線と山手線の乗換駅として開業する",
-   "en": "Opens as a transfer station between the private railway's Takano Line and the Yamanote Line.",
+   "en": "Opened as a transfer station between the Nankai railway's line and the Yamanote Line.",
    "quote": "1942年（昭和17年）2月15日：南海鉄道の高野線と山手線（旧阪和電気鉄道、現在のJR阪和線）の乗換駅として開業。改札口は現在の西口のみで、阪和線へは高野線の線路を踏切で渡ってから階段に続いていた。",
    "source": "S1"
   },
   {
    "year": 1944,
    "ja": "南海山手線が戦時買収により国有化され、運輸通信省（国鉄）阪和線所属となる",
-   "en": "The private railway's Yamate Line is nationalized through wartime purchase and becomes part of the Hanwa Line under the Ministry of Transport and Communications (JNR).",
+   "en": "The Nankai line of that name was nationalized under wartime acquisition and became part of the Hanwa Line, operated by the Ministry of Transportation and Communications (JNR).",
    "quote": "5月1日：南海山手線が戦時買収により国有化され、運輸通信省（国鉄）阪和線所属となる。",
    "source": "S1"
   },
@@ -309,14 +309,14 @@
   {
    "year": 2013,
    "ja": "南海高野線の駅舎を橋上化し、JRの駅舎と分離する",
-   "en": "The station building of the private railway's Takano Line is moved onto an elevated concourse and separated from the JR station building.",
+   "en": "The Nankai line station building was elevated above the tracks and separated from the JR station building.",
    "quote": "9月7日：南海高野線の駅舎を橋上化し、JRの駅舎と分離。併せて北口を東口に改称。南海高野線のホームにある地下道が閉鎖され、南海とJRの乗換改札口を廃止。JR西日本の駅がJR西日本交通サービスへの業務委託駅から直営駅に変更となる。",
    "source": "S1"
   },
   {
    "year": 2014,
    "ja": "駅ナカ商業施設の「N.KLASS三国ヶ丘」が開業する",
-   "en": "A commercial facility inside the station, N.KLASS Mikunigaoka, opens.",
+   "en": "The station-based commercial facility N.KLASS Mikunigaoka opens.",
    "quote": "2014年（平成26年）5月29日：駅ナカ商業施設の「N.KLASS三国ヶ丘」が開業。",
    "source": "S1"
   }
@@ -346,7 +346,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The station name comes from an old provincial border in Mikuni. A shrine just north of the station, Hōchigai Shrine, marked that former border. The station lies just northeast of the large keyhole-shaped burial mound known as the tomb of Emperor Nintoku."
+  }
+ ],
  "corrected": [],
  "story": {
   "title": {
@@ -361,7 +367,7 @@
   },
   "intro": {
    "ja": "駅名は三国の国境に由来し、当駅北方の方違神社がかつての国境だった。当駅は大仙陵古墳（仁徳天皇陵）の北東に近接する。",
-   "en": "The station name derives from the border of three former provinces, and a shrine in Kitagata north of the station marked the former border. The station lies just northeast of a large ancient burial mound, the mausoleum of an emperor.",
+   "en": null,
    "quotes": [
     "駅名は摂津国・河内国・和泉国三国の国境の丘の意で、当駅北方に鎮座する方違神社がかつての国境だった。",
     "当駅は大仙陵古墳（仁徳天皇陵）の北東に近接する。"
@@ -372,7 +378,7 @@
   },
   "today": {
    "ja": "南海電気鉄道の高野線とJR西日本の阪和線が接続する。南海高野線の駅舎は橋上化され、JRの駅舎と分離されている。",
-   "en": "The Nankai Electric Railway's Takano Line and JR West's Hanwa Line connect here. The Takano Line station building has been moved onto an elevated concourse and separated from the JR station building.",
+   "en": "The Nankai line and the Hanwa Line of JR West connect here. The Nankai line station building has been elevated and separated from the JR station building.",
    "quotes": [
     "南海電気鉄道の高野線とJR西日本の阪和線が接続する。",
     "2013年（平成25年）",
@@ -420,5 +426,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

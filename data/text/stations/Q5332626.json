@@ -2,7 +2,7 @@
  "station_id": "Q5332626",
  "name_ja": "越前富田駅",
  "town": "Q385684",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Echizen-Tomida Station is a station on the Etsumi-Hoku Line (Kuzuryū Line) of JR West, located in Ōno City, Fukui Prefecture."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "越前富田駅",
@@ -155,7 +161,7 @@
   "title": null,
   "intro": {
    "ja": "大野市は奥越地方の中心地として栄えてきた。",
-   "en": "Ōno-shi has long served as the central city of the inland mountain region of Fukui Prefecture.",
+   "en": "Ōno City has thrived as the center of the Okuetsu region.",
    "quotes": [
     "以後今日まで、大野市は奥越地方の中心地として栄えてきた。"
    ],
@@ -165,7 +171,7 @@
   },
   "today": {
    "ja": "越前富田駅は福井県大野市にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。",
-   "en": "Echizen-Tomida Station is a station in Ōno-shi, Fukui Prefecture, on the Etsumi-Hoku Line, which is operated by JR West and is also known by a second local name.",
+   "en": null,
    "quotes": [
     "越前富田駅（えちぜんとみだえき）は、福井県大野市上野にある、西日本旅客鉄道（JR西日本）越美北線（九頭竜線）の駅である。"
    ],
@@ -222,5 +228,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

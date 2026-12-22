@@ -2,7 +2,7 @@
  "station_id": "Q991125",
  "name_ja": "木ノ下駅",
  "town": "Q1346975",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,7 @@
  ],
  "about": {
   "ja": "木ノ下駅は、長野県箕輪町にあり、東海旅客鉄道（JR東海）飯田線の駅である。",
-  "en": "Kinoshita Station is in Minowa, Nagano Prefecture, and is a station on the Iida Line of JR Central.",
+  "en": "Kinoshita Station is in Minowa, Nagano Prefecture, and is a station on the Iida Line operated by JR Central.",
   "quotes": [
    "木ノ下駅（きのしたえき）は、長野県上伊那郡箕輪町大字中箕輪にある、東海旅客鉄道（JR東海）飯田線の駅である。"
   ]
@@ -164,13 +164,23 @@
   "kana": "きのしたえき"
  },
  "story": {
-  "title": null,
-  "intro": {
-   "ja": "木ノ下駅の周辺は、1911年に伊那電車軌道の終着駅として開設された後、途中駅となった地域である。1943年に伊那電気鉄道線が国有化され、飯田線の一部として鉄道省の駅となった。",
-   "en": "Kinoshita Station's surroundings were opened in 1911 as the terminus of a local tramway company's line, and later became an area with an intermediate station. In 1943 the former private line was nationalized and became a Ministry of Railways station as part of the Iida Line.",
+  "title": {
+   "ja": "伊那電車軌道による開設から国有化まで",
+   "en": "From Opening by a Tramway Company to Nationalization",
    "quotes": [
+    "伊那電車軌道（1919年に伊那電気鉄道へ改称）が松島駅（現・伊那松島駅） - 当駅間延伸時に終着駅として開設。一般駅。",
+    "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "木ノ下駅の周辺は、1911年に伊那電車軌道が松島駅からの延伸で終着駅として開設した場所である。その後、伊那電気鉄道線が1943年に国有化され、飯田線の一部となった。",
+   "en": "The area around Kinoshita Station was opened in 1911 as the terminus of an extension from Matsushima Station by a tramway company. Afterwards, the former line was nationalized in 1943 and became part of the Iida Line.",
+   "quotes": [
+    "1911年（明治44年）",
     "2月22日：伊那電車軌道（1919年に伊那電気鉄道へ改称）が松島駅（現・伊那松島駅） - 当駅間延伸時に終着駅として開設。一般駅。",
-    "11月3日：伊那電車軌道が田畑停留場（現・田畑駅）を経て御園停留場（現存せず）まで延伸、途中駅となる。",
     "1943年（昭和18年）8月1日：伊那電気鉄道線が飯田線の一部として国有化、鉄道省（後の日本国有鉄道）の駅となる。"
    ],
    "sources": [
@@ -178,8 +188,8 @@
    ]
   },
   "today": {
-   "ja": "木ノ下駅は長野県上伊那郡箕輪町大字中箕輪にあり、東海旅客鉄道（JR東海）飯田線の駅である。駅前には南宮神社の荘厳なケヤキの大木がある。",
-   "en": "Kinoshita Station is in Minowa, Nagano Prefecture, and is a station on the Iida Line operated by JR Central. In front of the station stands a majestic old zelkova tree at a nearby shrine.",
+   "ja": "木ノ下駅は長野県箕輪町にあり、東海旅客鉄道（JR東海）の飯田線の駅である。駅前には南宮神社の荘厳なケヤキの大木がある。",
+   "en": "Kinoshita Station is in Minowa, Nagano Prefecture, and is a station on the Iida Line operated by JR Central. In front of the station stands a majestic large zelkova tree belonging to a local shrine.",
    "quotes": [
     "木ノ下駅（きのしたえき）は、長野県上伊那郡箕輪町大字中箕輪にある、東海旅客鉄道（JR東海）飯田線の駅である。",
     "駅前に、南宮神社の荘厳なケヤキの大木がある。"
@@ -188,30 +198,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "業務委託駅",
-    "reading": null,
-    "term_en": "Contract-operated station",
-    "ja": "業務委託駅とは、1971年12月1日に貨物・荷物扱いを廃止して旅客駅化した後の駅の状態である。",
-    "en": "A contract-operated station is a station whose operations were contracted out after it stopped handling freight and parcels on December 1, 1971 and became a passenger station.",
-    "quotes": [
-     "1971年（昭和46年）12月1日：貨物・荷物扱い廃止（旅客駅化）。業務委託駅となる。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "無人駅",
-    "reading": null,
-    "term_en": "Unstaffed station",
-    "ja": "無人駅とは、1987年4月1日の国鉄分割民営化で業務委託が終了した後の駅の状態である。",
-    "en": "An unstaffed station is a station whose operations were contracted out and which had no staff after the division and privatization of JNR on April 1, 1987.",
-    "quotes": [
-     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、東海旅客鉄道（JR東海）の駅となる。同時に業務委託終了、無人駅化。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -244,27 +231,7 @@
     "chars": 247
    }
   ],
-  "dropped": [
-   {
-    "kind": "title",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "伊那電車軌道の開設と飯田線への編入",
-     "quotes": [
-      "1911年（明治44年）",
-      "2月22日：伊那電車軌道（1919年に伊那電気鉄道へ改称）が松島駅（現・伊那松島駅） - 当駅間延伸時に終着駅として開設。一般駅。"
-     ],
-     "source": "S1"
-    }
-   },
-   {
-    "kind": "building",
-    "reason": "quote is not about the station building",
-    "item": {
-     "year": 1997,
-     "quote": "1997年（平成9年）2月1日：駅舎解体、待合所新設。"
-    }
-   }
-  ]
- }
+  "dropped": []
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q801207",
  "name_ja": "武蔵小杉駅",
  "town": "Q17991319",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -566,7 +566,7 @@
  ],
  "about": {
   "ja": "武蔵小杉駅は、神奈川県川崎市中原区にある、東日本旅客鉄道（JR東日本）・東急電鉄の駅である。当駅は2010年3月13日に仮開業した。",
-  "en": "Musashi-Kosugi Station is a station of JR East and Tokyu Railways in Nakabaru Ward, Kawasaki, Kanagawa Prefecture. The station provisionally opened on March 13, 2010.",
+  "en": null,
   "quotes": [
    "武蔵小杉駅（むさしこすぎえき）は、神奈川県川崎市中原区にある、東日本旅客鉄道（JR東日本）・東急電鉄の駅。",
    "南武線と東急電鉄の駅は小杉町三丁目に、横須賀線の駅は新丸子東三丁目に、それぞれ所在する。",
@@ -661,7 +661,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Musashi-Kosugi Station is in Nakahara Ward, Kawasaki, Kanagawa Prefecture, and is operated by JR East and Tokyu Corporation. The station is provisionally opened on March 13, 2010."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Musashi-Kosugi Station is in Nakahara Ward, Kawasaki, Kanagawa Prefecture, and is served by JR East and Tokyu Corporation. After opening, the Yokosuka Line and Shōnan-Shinjuku Line stop at the station, and the Narita Express limited express also stops here."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "武蔵小杉駅",
@@ -680,7 +691,7 @@
   },
   "intro": {
    "ja": "駅の周りは江戸時代に中原街道の小杉宿として栄えた地である。1943年に小杉町一-三丁目が成立した。",
-   "en": "The area around the station flourished in the Edo period as a post town on an old highway. In 1943, Kosugi-chō was established.",
+   "en": "In the Edo period, the area around the station prospered as a post town on a highway. In 1943, the first to third chome districts of a town here are established.",
    "quotes": [
     "小杉は、江戸時代には中原街道の小杉宿として栄えていた。",
     "1943年（昭和18年） - 川崎市小杉・上丸子・市ノ坪の一部より小杉町一-三丁目が成立。"
@@ -692,7 +703,7 @@
   },
   "today": {
    "ja": "武蔵小杉駅は神奈川県川崎市中原区にある、JR東日本と東急電鉄の駅である。開業後は横須賀線・湘南新宿ライン、特急「成田エクスプレス」などが停車している。",
-   "en": "Musashi-Kosugi Station is a station in Nakahara Ward, Kawasaki, Kanagawa Prefecture, operated by JR East and Tokyu Corporation. Since its opening, the Yokosuka Line, the Shōnan-Shinjuku Line, and the limited express Narita Express have stopped here.",
+   "en": null,
    "quotes": [
     "武蔵小杉駅（むさしこすぎえき）は、神奈川県川崎市中原区にある、東日本旅客鉄道（JR東日本）・東急電鉄の駅。",
     "開業後は横須賀線・湘南新宿ライン、および横浜方面発着の特急「成田エクスプレス」全列車と新宿方面発着の特急「踊り子」系統が停車している。"
@@ -789,5 +800,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q900981",
  "name_ja": "後免駅",
  "town": "Q861621",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,7 +162,7 @@
   {
    "year": 1926,
    "ja": "高知鉄道後免町 - 後免間が開業し、安芸方面への連絡駅となる",
-   "en": "A private railway company's Gomen Town to Gomen section opens, making the station a connection toward the eastern coast",
+   "en": "A railway company opens the section between two stops, making this station a connecting point toward the neighboring area.",
    "quote": "1926年（大正15年）4月11日：高知鉄道後免町 - 後免間が開業、安芸方面への連絡駅となる。",
    "source": "S1"
   },
@@ -232,7 +232,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "During the Edo period, a famous official built a new town. Because the settlers were exempted from annual rice tax and labor duties, the town was called the Exemption Town and later the Later Exemption Town, and it formed the central urban area."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "後免駅",
@@ -241,7 +247,7 @@
  "story": {
   "title": {
    "ja": "諸役御免の町「御免町」から続く歴史",
-   "en": null,
+   "en": "History from a town of duty exemption",
    "quotes": [
     "江戸時代には、土佐藩第2代藩主山内忠義のもとで、家老として活躍した野中兼山は物部川を改修して新田開発を行うとともに、舟入川の水運を交通手段として商業圏を拓くなど開発事業を進め、新しい町を作ったた。",
     "その町作りに関わった入植者には年貢・役務を免除（御免）したことから、この町は諸役御免の町「御免町」、のちに「後免町」として、現在に至る町の中心市街地を形成することとなる。"
@@ -344,5 +350,6 @@
     "item": "In the Edo period, a samurai official named Nonaka built a new town. Because settlers were exempted from annual rice tax and labor service, the town was called the Exemption Town, later Gomen Town, and it formed the central urban area."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

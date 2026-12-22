@@ -2,7 +2,7 @@
  "station_id": "Q589599",
  "name_ja": "新大久保駅",
  "town": "Q11580682",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,30 +289,29 @@
   "kana": "しんおおくぼえき"
  },
  "story": {
-  "title": null,
-  "intro": {
-   "ja": "新大久保駅周辺は江戸時代に伊賀組百人鉄砲隊の屋敷があった地域である。戦後は楽器店が集まる音楽の町として知られ、1950年代には朝鮮半島から逃れてきた朝鮮人の流入によりコリア・タウンが成立した。",
-   "en": "The area around Shin-Ōkubo Station was once the residence of a hundred-man musketeer unit in the Edo period. After the war it is known as a music town where instrument shops gather, and in the 1950s an influx of Koreans who had fled the Korean Peninsula formed Koreatown.",
+  "title": {
+   "ja": "コリア・タウンへと変わった百人町の歴史",
+   "en": null,
    "quotes": [
-    "江戸時代には伊賀組百人鉄砲隊の屋敷があった。",
-    "終戦直後、今度は戦地から復員した人々が新大久保駅付近に楽器修理店を出したことが契機となり楽器店が増加。音楽関係者が集まる町となっていった。",
-    "1950年代には済州島四・三事件や朝鮮戦争の影響で朝鮮半島から逃れてきた朝鮮人が流入。現在のようなコリア・タウンが成立した。"
+    "大久保と共にコリア・タウンとなる前は、百人町は新宿界隈とともに「音楽の町」「楽器の町」として知られていた。"
    ],
    "sources": [
     "S2"
    ]
   },
-  "today": {
-   "ja": "新大久保駅は東京都新宿区百人町一丁目にあるJR東日本山手線の駅である。当駅には環状線としての山手線電車のみが停車する。",
-   "en": "Shin-Ōkubo Station is a station on the JR East Yamanote Line in Hyakuninchō, Shinjuku Ward, Tokyo. Only Yamanote Line trains, which run as a loop line, stop at this station.",
+  "intro": {
+   "ja": "新大久保駅の周辺は、江戸時代に伊賀組百人鉄砲隊の屋敷があった百人町に当たる。維新後に宅地化され、戦前は音楽家や映画撮影所が集まる町であった。",
+   "en": "The area around Shin-Ōkubo Station corresponds to Hyakuninchō, where in the Edo period the residences of the Iga hundred-musketeer corps stood. After the Meiji Restoration it was developed into residential land, and before the war it was a town where musicians and film studios gathered.",
    "quotes": [
-    "新大久保駅（しんおおくぼえき）は、東京都新宿区百人町一丁目にある、東日本旅客鉄道（JR東日本）山手線の駅である。",
-    "当駅には環状線としての山手線電車のみが停車し、山手貨物線を走行する埼京線・湘南新宿ラインやその他の列車は停車しない。"
+    "江戸時代には伊賀組百人鉄砲隊の屋敷があった。",
+    "維新後払い下げとなり、百人組が副業に育てていたツツジ園も衰退、売却され、一帯は宅地化された。",
+    "戦前にはドイツ人の音楽家などや日本のクラシック音楽家が多く住み着き、また梅屋庄吉は邸宅と「百人町撮影所」を所有し、片岡松燕プロダクションとしても稼動させているほか、M・パテー商会/M・カシー商会などもあった映画撮影所の町でもあった。"
    ],
    "sources": [
-    "S1"
+    "S2"
    ]
   },
+  "today": null,
   "glossary": [],
   "building": null,
   "version": 2,
@@ -349,14 +348,16 @@
   ],
   "dropped": [
    {
-    "kind": "title",
-    "reason": "text not supported by quote",
+    "kind": "today",
+    "reason": "address below the municipality",
     "item": {
-     "text": "音楽の町から多国籍の町へ",
+     "text": "新大久保駅は東京都新宿区百人町一丁目にあり、東日本旅客鉄道（JR東日本）の山手線の駅である。当駅には山手線電車のみが停車する。駅前には大久保通りが通り、駅東側は東京のコリア・タウンとして有名である。",
      "quotes": [
-      "終戦直後、今度は戦地から復員した人々が新大久保駅付近に楽器修理店を出したことが契機となり楽器店が増加。音楽関係者が集まる町となっていった。"
-     ],
-     "source": "S2"
+      "新大久保駅（しんおおくぼえき）は、東京都新宿区百人町一丁目にある、東日本旅客鉄道（JR東日本）山手線の駅である。",
+      "当駅には環状線としての山手線電車のみが停車し、山手貨物線を走行する埼京線・湘南新宿ラインやその他の列車は停車しない。",
+      "駅前には大久保通り（東京都道433号神楽坂高円寺線）が通り、大久保駅まで約300メートル。",
+      "駅東側は韓国コスメ、料理店や韓流グッズ店が連なる東京のコリア・タウンとして有名である。。"
+     ]
     }
    },
    {
@@ -364,9 +365,21 @@
     "reason": "text not supported by quote",
     "item": {
      "term": "百人町",
-     "text": "百人町は、江戸時代に伊賀組百人鉄砲隊の屋敷があったことに由来する地名である。",
+     "text": "百人町は、江戸時代に伊賀組百人鉄砲隊の屋敷があった地名である。",
      "quotes": [
       "百人町の地名は、内藤清成が率いていた伊賀組百人鉄砲隊の屋敷があったことに由来する。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "伊賀組百人鉄砲隊",
+     "text": "伊賀組百人鉄砲隊は、江戸の街の警護を担当した鉄砲隊である。",
+     "quotes": [
+      "百人組と呼ばれた江戸の街の警護を担当する鉄砲隊は、その鉄砲術が江戸でも一二を争うほどの腕前であったという。"
      ],
      "source": "S2"
     }
@@ -376,7 +389,7 @@
     "reason": "text not supported by quote",
     "item": {
      "term": "ジャパゆきさん",
-     "text": "ジャパゆきさんは、バブル期に東南アジア出身の女性が日本で働いた人々を指す語である。",
+     "text": "ジャパゆきさんは、バブル期に日本で働いた東南アジア出身の女性を指す語である。",
      "quotes": [
       "バブル期には東南アジア出身の「ジャパゆきさん」や出稼ぎのイラン人の姿もよく見られた。"
      ],
@@ -388,7 +401,7 @@
     "reason": "text not supported by quote",
     "item": {
      "term": "ドヤ街",
-     "text": "ドヤ街は、簡易宿所が集まり日雇い労働者が多く住む地域を指す語である。",
+     "text": "ドヤ街は、簡易宿所が集まり日雇い労働者が多く住む地域である。",
      "quotes": [
       "1990年代以降のドヤ街の労働力需要の低下により大久保の日雇い労働者・ホームレスは減りつつあるが、現在も簡易宿所は複数存在している。"
      ],
@@ -396,16 +409,9 @@
     }
    },
    {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "広域避難場所",
-     "text": "広域避難場所は、東京都が指定した大規模な災害時に避難する場所である。",
-     "quotes": [
-      "1972年に百人町三丁目・四丁目地区が東京都から広域避難場所指定を受けたことから1984年、新宿区は「百人町三丁目・四丁目地区整備計画」の構想を発表し1990年に計画決定。"
-     ],
-     "source": "S2"
-    }
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "History of Hyakuninchō, Now Korea Town"
    }
   ]
  }

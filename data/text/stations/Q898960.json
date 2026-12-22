@@ -2,7 +2,7 @@
  "station_id": "Q898960",
  "name_ja": "伊予出石駅",
  "town": "Q386655",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,7 +186,7 @@
   {
    "year": 1986,
    "ja": "向井原 - 内子間の新線が開通し、当駅を優等列車が通過しないようになる。",
-   "en": "A new line between Mukaibara and Uchiko opens, and express trains no longer stop at this station.",
+   "en": "A new line between a nearby station and Uchiko opens, and express trains no longer pass through this station.",
    "quote": "1986年（昭和61年）3月3日：向井原 - 内子間の新線が開通する。当駅を優等列車が通過しないようになる。",
    "source": "S1"
   },
@@ -207,7 +207,7 @@
   {
    "year": 2014,
    "ja": "予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。",
-   "en": "The Yosan Line section from a city station through Iyo-Nagahama to Iyo-Ōzu receives a nickname.",
+   "en": null,
    "quote": "2014年（平成26年）3月15日：予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。",
    "source": "S1"
   }
@@ -238,7 +238,13 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The nickname of the Yosan Line section between Iyoichi and Iyo-Ōzu, via Iyo-Nagahama, changes to the Lovely Iyonada Line."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "伊予出石駅",
@@ -259,7 +265,7 @@
   },
   "today": {
    "ja": "駅は愛媛県大洲市長浜町上老松にあり、四国旅客鉄道予讃線が乗り入れる。1971年に無人駅化された。",
-   "en": "The station is in Nagahama Town, Ōzu-shi, Ehime Prefecture, and is served by JR Shikoku's Yosan Line. It was made unstaffed in 1971.",
+   "en": "The station is in Nagahama, Ōzu, Ehime Prefecture, and the JR Shikoku Yosan Line runs through it. It became unstaffed in 1971.",
    "quotes": [
     "伊予出石駅（いよいずしえき）は、愛媛県大洲市長浜町上老松にある四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。",
     "1971年（昭和46年）11月8日：荷物扱い廃止。無人駅化。"
@@ -375,5 +381,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

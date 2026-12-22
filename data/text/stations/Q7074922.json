@@ -2,7 +2,7 @@
  "station_id": "Q7074922",
  "name_ja": "飫肥駅",
  "town": "Q860669",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -166,6 +166,11 @@
     "quote": "1941年（昭和16年）10月28日：鉄道省志布志線（現・日南線）油津駅 - 北郷駅間延伸時に開設。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station prospered throughout the Edo period as the castle town of the Itō clan's Obi Domain, with 57,000 koku."
   }
  ],
  "corrected": [],
@@ -176,7 +181,7 @@
  "story": {
   "title": {
    "ja": "飫肥城の城下町",
-   "en": null,
+   "en": "Castle town of Obi Castle",
    "quotes": [
     "飫肥城の城下町、日南市飫肥地区の中心駅であるが、駅は市街地からは約500m程離れた酒谷川対岸に立地している。"
    ],
@@ -186,7 +191,7 @@
   },
   "intro": {
    "ja": "駅の周りは江戸時代は一貫して伊東氏飫肥藩5万7千石の城下町として繁栄した地域である。",
-   "en": "The area around the station was a castle town of the Itō clan's Obi Domain, with 57,000 koku, and it thrived throughout the Edo period.",
+   "en": null,
    "quotes": [
     "江戸時代は一貫して伊東氏飫肥藩5万7千石の城下町として繁栄した。"
    ],
@@ -257,5 +262,6 @@
     "item": "Obi Castle Town"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

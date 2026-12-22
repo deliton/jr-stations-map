@@ -2,7 +2,7 @@
  "station_id": "Q899389",
  "name_ja": "幕別駅",
  "town": "Q1210509",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,7 +219,7 @@
   {
    "year": 1954,
    "ja": "昭和天皇、香淳皇后のお召し列車が停車する。",
-   "en": "The train carrying Emperor Shōwa and the Empress consort stops at the station.",
+   "en": null,
    "quote": "1954年（昭和29年）8月17日：釧路市から帯広市に向かう昭和天皇、香淳皇后のお召し列車が停車。駅前奉迎が行われた。",
    "source": "S1"
   },
@@ -301,7 +301,13 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The train carrying Emperor Shōwa and Empress Kōjun stops here."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "幕別駅",
@@ -377,5 +383,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

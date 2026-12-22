@@ -2,7 +2,7 @@
  "station_id": "Q3661731",
  "name_ja": "西勝間田駅",
  "town": "Q1156223",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -54,7 +54,7 @@
  ],
  "about": {
   "ja": "西勝間田駅は、岡山県勝央町にある、西日本旅客鉄道（JR西日本）姫新線の駅である。請願駅として建設され、建設費全額を地元が負担した。",
-  "en": "Nishi-Katsumada Station is a station on the Kishin Line of JR West (West Japan Railway Company) in Shōō, Okayama Prefecture. It was built as a petition station, and the local community bore the full construction cost.",
+  "en": "Nishi-Katsumada Station is a station on the JR West Kishin Line in Shōō, Okayama Prefecture. It was built at the request of local residents, and the local community covered the entire construction cost.",
   "quotes": [
    "西勝間田駅（にしかつまだえき）は、岡山県勝田郡勝央町黒坂にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
    "請願駅として建設され、建設費全額を地元が負担した。"
@@ -64,7 +64,7 @@
   {
    "year": 1963,
    "ja": "国鉄姫新線の勝間田 - 美作大崎間に新設され、旅客のみ取り扱いの無人駅となる",
-   "en": "The station is newly built on the JNR Kishin Line between Katsumada and Mimasaka-Ōsaki and becomes an unstaffed station handling passengers only.",
+   "en": "Is newly built on the JNR Kishin Line between Katsumada and the next station along the line, becoming an unstaffed station that handles passengers only.",
    "quote": "1963年（昭和38年）10月1日：国鉄姫新線勝間田 - 美作大崎間に新設。旅客のみ取り扱いの無人駅。",
    "source": "S1"
   },
@@ -78,7 +78,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1954, Katsumada and others merge to form Shōō. Evidence shows that people have lived in Shōō since the earliest part of the Jōmon period."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "西勝間田駅",
@@ -97,7 +103,7 @@
   },
   "intro": {
    "ja": "勝央町は1954年に勝間田町・植月村・高取村・古吉野村などが合併して誕生した町である。勝央町では縄文時代草創期から人が住んでいたことが明らかになっている。",
-   "en": "Shōō-chō was formed in 1954 when Katsumada Town and other towns and villages merged. It is clear that people have lived in Shōō-chō since the earliest phase of the Jomon period.",
+   "en": null,
    "quotes": [
     "1954年（昭和29年）3月、勝間田町・植月村 ・高取村・古吉野村の1町3村および吉野村の一部が合併し勝央町が誕生。",
     "これにより、縄文時代草創期からこの土地に人が住んでいたことが明らかになった。"
@@ -108,7 +114,7 @@
   },
   "today": {
    "ja": "西日本旅客鉄道（JR西日本）の姫新線の駅であり、岡山県勝田郡勝央町にある。駅の周辺には中国自動車道の勝央サービスエリアがある。",
-   "en": "It is a station on the Kishin Line operated by JR West, located in Shōō-chō, Okayama Prefecture. Near the station is a service area on an expressway.",
+   "en": "It is a station on the JR West Kishin Line, located in Shōō, Okayama Prefecture. Around the station is the Shōō Service Area on an expressway.",
    "quotes": [
     "西勝間田駅（にしかつまだえき）は、岡山県勝田郡勝央町黒坂にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
     "中国自動車道 勝央サービスエリア"
@@ -150,5 +156,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

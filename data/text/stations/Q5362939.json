@@ -2,7 +2,7 @@
  "station_id": "Q5362939",
  "name_ja": "寺庄駅",
  "town": "Q847584",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Terashō Station is in Kōka, Shiga Prefecture, and is a station on the JR West Kusatsu Line. To the south of the station are a high school, a kindergarten, a Jizō hall and a police box, and beyond them flows a river."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "寺庄駅",
@@ -165,7 +171,7 @@
   },
   "intro": {
    "ja": "寺庄駅の周りは杣川の近くにあり、細い路地に沿って住宅が多く建つ地域である。1959年に日本国有鉄道草津線の駅として新設開業され、2004年には甲賀市が発足した。",
-   "en": "Terashō Station is near a river, in an area where houses are built close together along narrow alleys. It opened as a new station on the Japanese National Railways Kusatsu Line in 1959, and in 2004 Kōka-shi was established.",
+   "en": "Terashō Station is near a river, and many houses stand along its narrow alleys. The station was newly opened in 1959 as a stop on the JNR Kusatsu Line, and in 2004 Kōka was established.",
    "quotes": [
     "杣川の近くにある駅の1つ。駅付近は細い路地が多く、それに沿って住宅が多く建つ。",
     "1959年（昭和34年）12月25日：日本国有鉄道草津線の甲賀駅 - 甲南駅間に新設開業。",
@@ -242,5 +248,6 @@
     "item": "Terashō Station is in Kōka-shi, Shiga Prefecture, and is a station on the JR West Kusatsu Line. On the south side of the station are a high school, a kindergarten, a Jizō hall and a police box, and beyond them to the south flows a river."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

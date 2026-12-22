@@ -2,7 +2,7 @@
  "station_id": "Q2681936",
  "name_ja": "古座駅",
  "town": "Q1343733",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,7 +225,21 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Koza Station is a station on the Kisei Main Line (Kinokuni Line) of JR West, located in Kushimoto, Wakayama Prefecture. The limited express Kuroshio stops here."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "古座駅",
@@ -234,7 +248,7 @@
  "story": {
   "title": {
    "ja": "古座町の代表駅",
-   "en": "Koza Town's main station",
+   "en": "The main station of Koza Town",
    "quotes": [
     "串本町との合併まで当駅は古座町に属しており、同町の代表駅であった。"
    ],
@@ -244,7 +258,7 @@
   },
   "intro": {
    "ja": "駅の周りは、串本町との合併前に古座町の中心部だった西向にあり、古来より製材業が盛んな岩淵に立地する。",
-   "en": null,
+   "en": "The station area is in the former center of Koza Town before its merger with Kushimoto, in a district where the lumber industry has flourished since ancient times.",
    "quotes": [
     "この駅は西向のうちの岩淵（後述）に立地している。",
     "西向は串本町と合併する前に存在していた古座町の中心部で、駅周辺には串本町役場古座分庁舎（旧古座町役場）をはじめとする各施設もある。",
@@ -327,5 +341,6 @@
     "item": "Koza Station is a station in Kushimoto, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. The limited express Kuroshio stops here."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

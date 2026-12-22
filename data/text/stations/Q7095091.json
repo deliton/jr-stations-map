@@ -2,7 +2,7 @@
  "station_id": "Q7095091",
  "name_ja": "小奴可駅",
  "town": "Q857234",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,7 +167,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Onuka Station is a station on the Geibi Line operated by JR West, located in Onuka, Tōjō Town, Shōbara, Hiroshima Prefecture. The station building is used by a taxi company as an office and garage."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "小奴可駅",
@@ -199,7 +205,7 @@
   },
   "today": {
    "ja": "小奴可駅は西日本旅客鉄道芸備線の駅で、広島県庄原市東城町小奴可にある。駅舎は道後タクシーが事務所・車庫として使用している。",
-   "en": "Onuka Station is a station on the JR West Geibi Line, in Onuka, Tōjō Town, Shōbara-shi, Hiroshima Prefecture. The station building is used by a taxi company as its office and garage.",
+   "en": null,
    "quotes": [
     "小奴可駅（おぬかえき）は、広島県庄原市東城町小奴可にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
     "道後タクシー（当駅の駅舎を事務所・車庫として使用）"
@@ -243,5 +249,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

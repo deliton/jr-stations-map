@@ -2,7 +2,7 @@
  "station_id": "Q801651",
  "name_ja": "山手駅",
  "town": "Q28686647",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -115,7 +115,7 @@
  ],
  "about": {
   "ja": "山手駅は、神奈川県横浜市中区にある、JR東日本根岸線の駅である。周辺は住宅地である。",
-  "en": "Yamate Station is a station on the JR East Negishi Line in Yokohama, Kanagawa Prefecture. The surrounding area is residential.",
+  "en": null,
   "quotes": [
    "山手駅（やまてえき）は、神奈川県横浜市中区大和町二丁目にある、東日本旅客鉄道（JR東日本）根岸線の駅。",
    "周辺は住宅地。"
@@ -125,7 +125,7 @@
   {
    "year": 1964,
    "ja": "国鉄根岸線の桜木町駅 - 磯子駅間の開通時に、山手駅が開業する。",
-   "en": "Yamate Station opens when the JNR Negishi Line section between Sakuragichō Station and Isogo Station opens.",
+   "en": "Yamate Station opens when the Sakuragichō Station – Isogo Station section of the JNR Negishi Line opens.",
    "quote": "1964年（昭和39年）5月19日：国鉄根岸線 桜木町駅 - 磯子駅間の開通時に開業。",
    "source": "S1"
   },
@@ -215,7 +215,18 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Yamate Station is a station on the JR East Negishi Line in Naka Ward, Yokohama, Kanagawa Prefecture. The surrounding area is residential."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Yamate Station is in Naka Ward, Yokohama, Kanagawa Prefecture, and is a station on the JR East Negishi Line. The surrounding area is residential."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "山手駅",
@@ -225,7 +236,7 @@
   "title": null,
   "intro": {
    "ja": "駅の周辺は、かつての久良岐郡根岸村の一部である。開港時の外国人居留地である山手町とは別の地区であり、横浜市街の山手となった地区の最寄り駅である。",
-   "en": "The area around the station was part of the former Negishi Village. It is a different area from the foreign settlement established when the port opened, and is the nearest station to the area of Yokohama's city center that became Yamate.",
+   "en": "The area around the station was part of a former village. It is a separate area from the foreign settlement established when the port opened, and it is the nearest station to the Yamate district of Yokohama city.",
    "quotes": [
     "当駅所在地はかつての久良岐郡根岸村であり、周辺の町名は、立野・竹之丸・仲尾台・矢口台・豆口台など多くは根岸村字（あざな）に由来する。",
     "開港時における外国人居留地としての歴史と伝統を持つ山手町の最寄り駅ではなく、むしろかつての根岸の一部ではあるが、横浜市街の山手（やまのて）となった地区の最寄り駅である。"
@@ -236,7 +247,7 @@
   },
   "today": {
    "ja": "山手駅は神奈川県横浜市中区にあり、JR東日本根岸線の駅である。周辺は住宅地である。",
-   "en": "Yamate Station is in Naka Ward, Yokohama, Kanagawa Prefecture, and is a station on the Negishi Line of JR East. The surrounding area is residential.",
+   "en": null,
    "quotes": [
     "山手駅（やまてえき）は、神奈川県横浜市中区大和町二丁目にある、東日本旅客鉄道（JR東日本）根岸線の駅。駅番号はJK 08。",
     "周辺は住宅地。横浜の山手地区は港の見える丘公園や外国人墓地などを有する観光スポットだが、これらの最寄り駅はJR石川町駅とみなとみらい線元町・中華街駅である。"
@@ -311,5 +322,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

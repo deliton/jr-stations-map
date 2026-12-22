@@ -2,7 +2,7 @@
  "station_id": "Q5358133",
  "name_ja": "一身田駅",
  "town": "Q203027",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -241,8 +241,8 @@
  },
  "story": {
   "title": {
-   "ja": "真宗高田派総本山専修寺の寺内町・一身田",
-   "en": null,
+   "ja": "寺内町・一身田地区の駅",
+   "en": "Station in the Isshinden district",
    "quotes": [
     "東側に真宗高田派総本山専修寺の所在する寺内町・一身田（いっしんでん）地区が広がる。"
    ],
@@ -251,25 +251,35 @@
    ]
   },
   "intro": {
-   "ja": "駅の東側には真宗高田派総本山専修寺の所在する寺内町・一身田地区が広がる。当駅は1891年（明治24年）8月21日に関西鉄道津支線の終着駅として開設された。",
-   "en": "East of the station spreads the Isshinden temple-town district, home to the head temple of the Takada branch of Shin Buddhism. The station opened on 21 August 1891 as the terminus of a branch line of the Kansai Railway.",
+   "ja": "駅の東側には、真宗高田派総本山専修寺の所在する寺内町・一身田地区が広がる。一身田町は1954年に津市へ編入された。",
+   "en": "The Isshinden district, a temple town, lies to the east of the station and is home to the head temple of the Takada branch of Shin Buddhism. The district's former town was merged into Tsu in 1954.",
    "quotes": [
     "東側に真宗高田派総本山専修寺の所在する寺内町・一身田（いっしんでん）地区が広がる。",
-    "1891年（明治24年）",
-    "8月21日：関西鉄道津支線亀山駅 - 当駅間開通時に終着駅として開設。"
+    "1954年（昭和29年） 1月15日 - 河芸郡一身田町を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "三重県津市にあるJR東海紀勢本線の駅である。2011年10月1日から終日無人駅となっている。",
+   "en": "It is a station on the JR Central Kisei Main Line in Tsu, Mie Prefecture. Since October 1, 2011, it has been an unstaffed station all day.",
+   "quotes": [
+    "一身田駅（いしんでんえき）は、三重県津市大里窪田町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "2011年（平成23年）10月1日：簡易委託解除、終日無人駅化。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "today": null,
   "glossary": [
    {
     "term_ja": "津",
     "reading": null,
-    "term_en": "Tsu",
-    "ja": "津とは、船舶の碇泊する所、ふなつき、港の意味である。",
-    "en": "Tsu means a place where ships anchor, a landing place, or a harbor.",
+    "term_en": "Harbor",
+    "ja": "「津」は船舶の碇泊する所、ふなつき、港の意味である。",
+    "en": "The kanji in the name of Tsu means a place where ships anchor, a harbor or port.",
     "quotes": [
      "「津」とは、「船舶の碇泊する所。ふなつき。港」の意味である。"
     ],
@@ -286,7 +296,7 @@
    ],
    [
     "津市",
-    112203373
+    112241203
    ]
   ],
   "extra_sources": [
@@ -295,8 +305,8 @@
     "site": "ja.wikipedia.org",
     "title": "津市",
     "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
-    "revision": 112203373,
-    "revision_time": "2026-12-18T15:56:28Z",
+    "revision": 112241203,
+    "revision_time": "2026-12-21T18:52:10Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -309,22 +319,7 @@
     "chars": 1945
    }
   ],
-  "dropped": [
-   {
-    "kind": "today",
-    "reason": "quote not in source",
-    "item": {
-     "text": "一身田駅は三重県津市大里窪田町にあり、東海旅客鉄道（JR東海）紀勢本線の駅である。",
-     "quotes": [
-      "一身田駅は、三重県津市大里窪田町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。"
-     ]
-    }
-   },
-   {
-    "kind": "title",
-    "reason": "place name not from a source",
-    "item": "Isshinden Temple Town"
-   }
-  ]
- }
+  "dropped": []
+ },
+ "retranslated": 2
 }

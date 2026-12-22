@@ -2,7 +2,7 @@
  "station_id": "Q5769956",
  "name_ja": "広駅",
  "town": "Q223439",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -361,7 +361,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In Kure, where the station is located, the Kure Naval District was established on July 1, 1889, and on July 1, 1945, American bombers raided the city center."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "広駅",
@@ -370,7 +376,7 @@
  "story": {
   "title": {
    "ja": "鉄道省呉線の終着駅として開設",
-   "en": "Opened as the Kure Line Terminus Under the Ministry of Railways",
+   "en": "Opened as the terminus of the Ministry of Railways' Kure Line",
    "quotes": [
     "3月24日：鉄道省呉線呉駅 - 当駅間延伸時に終着駅として開設。"
    ],
@@ -379,19 +385,19 @@
    ]
   },
   "intro": {
-   "ja": "駅がある呉市では、1889年7月1日に呉鎮守府が開庁し、1945年7月1日には米軍の爆撃機が市街地を空襲した。",
+   "ja": "広駅がある呉市は、1889年に呉鎮守府が開庁し、1903年に呉海軍工廠が設立された市である。",
    "en": null,
    "quotes": [
     "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
-    "1945年（昭和20年）07月01日 - 米軍の爆撃機が市街地を空襲（呉市街空襲）。"
+    "11月10日 - 呉海軍工廠設立。"
    ],
    "sources": [
     "S2"
    ]
   },
   "today": {
-   "ja": "広駅は呉市にある呉線の駅で、呉線における広島シティネットワークの東端駅である。運転系統上の境界駅でもある。",
-   "en": "Hiro Station is a station on the Kure Line in Kure. It is the eastern end of the Hiroshima urban network on the Kure Line and also a boundary station in the operating system.",
+   "ja": "広駅は広島県呉市にある西日本旅客鉄道（JR西日本）呉線の駅であり、呉線における広島シティネットワークの東端駅である。",
+   "en": "Hiro Station is a station on the JR West Kure Line in Kure, Hiroshima Prefecture, and is the eastern terminus of the Hiroshima area urban rail network on the Kure Line.",
    "quotes": [
     "広駅（ひろえき）は、広島県呉市広中町にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
     "呉線における広島シティネットワークの東端駅で、運転系統上の境界駅でもある。"
@@ -405,8 +411,8 @@
     "term_ja": "電報略号",
     "reading": null,
     "term_en": "telegraph code",
-    "ja": "電報略号は「呉線の広」の意から「クヒ」である。",
-    "en": "The telegraph code is kuhi, meaning 'Hiro on the Kure Line.'",
+    "ja": "電報略号は「ヒロ」が広島駅で使われているため、「呉線の広」の意から「クヒ」である。",
+    "en": "The telegraph code is KUHI, meaning Hiro on the Kure Line, because HIRO is used for Hiroshima Station.",
     "quotes": [
      "電報略号は、「ヒロ」が広島駅で使われているため、「呉線の広」の意から「クヒ」である。"
     ],
@@ -415,9 +421,9 @@
    {
     "term_ja": "安芸路ライナー",
     "reading": null,
-    "term_en": "",
-    "ja": "呉駅から広島駅までノンストップ運転の快速である。",
-    "en": "A non-stop rapid train from Kure Station to Hiroshima Station.",
+    "term_en": "non-stop rapid service",
+    "ja": "安芸路ライナーは、呉駅から広島駅までノンストップ運転の快速である。",
+    "en": "The Aki Liner is a rapid service that runs non-stop from Kure Station to Hiroshima Station.",
     "quotes": [
      "呉駅から広島駅までノンストップ運転の快速（現在の「安芸路ライナー」にあたる）新設に伴い、停車駅となる。"
     ],
@@ -438,7 +444,7 @@
    ],
    [
     "呉市",
-    112234411
+    112245373
    ]
   ],
   "extra_sources": [
@@ -447,8 +453,8 @@
     "site": "ja.wikipedia.org",
     "title": "呉市",
     "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
-    "revision": 112234411,
-    "revision_time": "2026-12-21T05:47:08Z",
+    "revision": 112245373,
+    "revision_time": "2026-12-22T05:30:20Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -464,8 +470,9 @@
    {
     "kind": "intro",
     "reason": "place name not from a source",
-    "item": "In Kure, where the station is located, the Kure Naval District was established on July 1, 1889, and on July 1, 1945, US bombers raided the urban area."
+    "item": "Kure, where Hiro Station is located, is a city where the Kure Naval District was established in 1889 and the Kure Naval Arsenal was founded in 1903."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

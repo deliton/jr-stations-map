@@ -2,7 +2,7 @@
  "station_id": "Q800374",
  "name_ja": "秋葉原駅",
  "town": "Q214051",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -438,7 +438,7 @@
  ],
  "about": {
   "ja": "秋葉原駅は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・首都圏新都市鉄道の駅である。JR東日本の駅は外神田一丁目に、東京メトロと首都圏新都市鉄道の駅は神田佐久間町一丁目に、それぞれ所在する。",
-  "en": "Akihabara Station is a station in Chiyoda, Tokyo, operated by JR East, Tokyo Metro and a metropolitan rail company. The JR East station is in one district and the Tokyo Metro and metropolitan rail station is in another district of Chiyoda.",
+  "en": "Akihabara Station is a station in Chiyoda, Tokyo, served by JR East, Tokyo Metro and a new urban rapid transit railway. The JR East station is in one district of Chiyoda, and the Tokyo Metro and rapid transit station is in another district.",
   "quotes": [
    "秋葉原駅（あきはばらえき）は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・首都圏新都市鉄道の駅。",
    "JR東日本の駅は外神田一丁目に、東京メトロと首都圏新都市鉄道の駅は神田佐久間町一丁目に、それぞれ所在する。"
@@ -448,7 +448,7 @@
   {
    "year": 1890,
    "ja": "日本鉄道の秋葉原貨物取扱所として開業する",
-   "en": "Opens as the Akihabara freight handling office of the Nippon Railway",
+   "en": "Opens as the freight handling office at Akihabara of a private railway company.",
    "quote": "1890年（明治23年）11月1日：日本鉄道の秋葉原貨物取扱所として開業。",
    "source": "S1"
   },
@@ -561,8 +561,8 @@
  },
  "story": {
   "title": {
-   "ja": "貨物駅としての開業と火除地",
-   "en": "Freight station opening and firebreak land",
+   "ja": "火除地と貨物駅としての開業",
+   "en": "Firebreak Ground and Opening as a Freight Station",
    "quotes": [
     "当駅の存在する辺りは火災対策として設けられた火除地となっており、空き地になっていた。"
    ],
@@ -570,28 +570,8 @@
     "S1"
    ]
   },
-  "intro": {
-   "ja": "秋葉原駅の周辺は、明治時代に火災対策として設けられた火除地であり、空き地になっていた。1890年（明治23年）に日本鉄道の貨物駅として開設された。",
-   "en": "The area around Akihabara Station was a firebreak space set up as a fire-prevention measure in the Meiji era, and it had been vacant land. In 1890 it was opened as a freight station of Nippon Railway.",
-   "quotes": [
-    "当駅の存在する辺りは火災対策として設けられた火除地となっており、空き地になっていた。",
-    "1890年（明治23年）11月1日に秋葉原駅が開設された時点では、敷地面積は15,009坪（約49,500平方メートル）あり、東西に長い敷地に北から本線が突っ込み、分岐して貨物上屋のある線路が設けられ、列車着発線1本ずつ、貨物積卸線2本、補助線1本、陸運貨物の積卸場2か所を備えていた。"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
-  "today": {
-   "ja": "秋葉原駅は東京都千代田区にあり、JR東日本・東京メトロ・首都圏新都市鉄道の駅である。JR東日本の駅は外神田一丁目に所在する。",
-   "en": "Akihabara Station is in Chiyoda, Tokyo, and is a station of JR East, Tokyo Metro and the Metropolitan Intercity Railway Company. The JR East station is in Chiyoda.",
-   "quotes": [
-    "秋葉原駅（あきはばらえき）は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・首都圏新都市鉄道の駅。",
-    "JR東日本の駅は外神田一丁目に、東京メトロと首都圏新都市鉄道の駅は神田佐久間町一丁目に、それぞれ所在する。"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
+  "intro": null,
+  "today": null,
   "glossary": [],
   "building": null,
   "version": 2,
@@ -628,18 +608,28 @@
   ],
   "dropped": [
    {
-    "kind": "glossary",
-    "reason": "term already in the glossary",
+    "kind": "intro",
+    "reason": "quote not in source",
     "item": {
-     "term": "火除地",
-     "text": "火除地は火災対策として設けられた空き地である。",
+     "text": "秋葉原駅の周辺は、火災対策の火除地が空き地となっていた場所である。1890年（明治23年）に日本鉄道の貨物駅として開設された。",
      "quotes": [
-      "当駅の存在する辺りは火災対策として設けられた火除地となっており、空き地になっていた。"
-     ],
-     "source": "S1"
+      "当駅の存在する辺りは火災対策として設けられた火除地となっており、空き地になっていた。",
+      "1890年（明治23年）に貨物駅として開設されることになった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "秋葉原駅はJR東日本・東京メトロ・首都圏新都市鉄道の駅で、東京都千代田区にある。JR東日本の駅は外神田一丁目に所在する。",
+     "quotes": [
+      "秋葉原駅（あきはばらえき）は、東京都千代田区にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）・首都圏新都市鉄道の駅。",
+      "JR東日本の駅は外神田一丁目に、東京メトロと首都圏新都市鉄道の駅は神田佐久間町一丁目に、それぞれ所在する。"
+     ]
     }
    }
   ]
  },
- "retranslated": 1
+ "retranslated": 2
 }

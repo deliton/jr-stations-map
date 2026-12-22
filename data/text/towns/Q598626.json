@@ -2,7 +2,7 @@
  "town_id": "Q598626",
  "name_ja": "奥多摩町",
  "name_en": "Okutama",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,7 +135,7 @@
   {
    "year": 1889,
    "ja": "町村制施行により氷川村・古里村・小河内村が発足する",
-   "en": "With the enforcement of the town and village system, Hikawa Village, Kori Village and others are established.",
+   "en": null,
    "quote": "4月1日：町村制施行により、氷川村、古里村、小河内村が発足。",
    "source": "S2"
   },
@@ -149,7 +149,7 @@
   {
    "year": 1955,
    "ja": "氷川町・古里村・小河内村が合併し奥多摩町が誕生する",
-   "en": "Hikawa Town, Kori Village and others merge to form Okutama.",
+   "en": null,
    "quote": "4月1日：氷川町、古里村、小河内村が合併し、奥多摩町が誕生。町名は多摩川の上流、奥多摩渓谷に由来する。",
    "source": "S2"
   }
@@ -179,9 +179,20 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1889, with the enforcement of the town and village system, Hikawa Village, Furusato Village and Ogōchi Village are established."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hikawa Town, Furusato Village and Ogōchi Village merge to create Okutama Town."
   }
  ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5331862",
  "name_ja": "えびの上江駅",
  "town": "Q374701",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,12 +94,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ebino Uwae Station is in Ebino, which in 1966 merged with the three towns of Iino, Kakutō and Masaki as equals to form the town of Ebino, and in 1970 gained city status."
+  }
+ ],
  "corrected": [],
  "story": {
   "title": {
    "ja": "上江駅の開業からえびの上江駅への改称",
-   "en": null,
+   "en": "From the station's opening to its renaming as Ebino Uwae Station.",
    "quotes": [
     "1957年（昭和32年）7月5日：上江駅（うわええき）として開業。",
     "1990年（平成2年）11月1日：えびの上江駅に改称。"
@@ -110,7 +116,7 @@
   },
   "intro": {
    "ja": "えびの上江駅があるえびの市は、1966年に飯野町・加久藤町・真幸町が対等合併してえびの町となり、1970年に市制施行した。",
-   "en": "Ebino Uwae Station is in Ebino, which was formed in 1966 when Masaki Town and other towns merged as equals to create Ebino Town, and which gained city status in 1970.",
+   "en": null,
    "quotes": [
     "えびの上江駅（えびのうわええき）は、宮崎県えびの市大字上江にある、九州旅客鉄道（JR九州）吉都線の駅である。",
     "1966年（昭和41年）11月3日 飯野町・加久藤町・真幸町が対等合併し、えびの町が発足。",
@@ -182,5 +188,6 @@
     "item": "Opening of Uwaē Station and its renaming to Ebino Uwae Station"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

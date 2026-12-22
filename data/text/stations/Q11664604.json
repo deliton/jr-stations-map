@@ -2,7 +2,7 @@
  "station_id": "Q11664604",
  "name_ja": "須波駅",
  "town": "Q820760",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -371,48 +371,15 @@
  },
  "story": {
   "title": null,
-  "intro": {
-   "ja": "須波駅は三原市須波一丁目にあり、1930年に三呉線の終着駅として開設された。1936年に須波村が三原市に合併された。",
-   "en": "Sunami Station is in Sunami, Mihara, and opened in 1930 as the terminus of the former line. In 1936 a village merged into Mihara.",
-   "quotes": [
-    "1930年（昭和5年）3月19日：鉄道省三呉線（現・呉線）三原駅 - 当駅間開通時に終着駅として開設。",
-    "1936年11月15日：御調郡三原町、糸崎町、山中村、西野村、豊田郡田野浦村、須波村が合併し、三原市（初代）誕生。"
-   ],
-   "sources": [
-    "S1",
-    "S2"
-   ]
-  },
-  "today": {
-   "ja": "須波駅は三原市須波一丁目にあるJR西日本呉線の駅である。2018年に駅舎が解体された後、2018年12月15日に営業を再開した。",
-   "en": "Sunami Station is in Sunami, Mihara, and is a station on the Kure Line operated by JR West. The station building was demolished in 2018, and service resumed on December 15, 2018.",
-   "quotes": [
-    "広島県三原市須波一丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
-    "11月：駅舎解体。",
-    "12月15日：三原駅 - 安浦駅間復旧に伴い、営業再開。"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
+  "intro": null,
+  "today": null,
   "glossary": [
-   {
-    "term_ja": "三原派",
-    "reading": null,
-    "term_en": "Mihara school",
-    "ja": "刀工正家が創始した刀の流派である。",
-    "en": "A sword school founded by a swordsmith.",
-    "quotes": [
-     "文和2年（1353年）ごろ：刀工正家が三原派を創始し、鍛冶町として栄える。"
-    ],
-    "source": "S2"
-   },
    {
     "term_ja": "ICOCA",
     "reading": null,
     "term_en": "ICOCA",
-    "ja": "ICカード「ICOCA」は、2007年9月1日から須波駅で利用可能となった。",
-    "en": "The IC card ICOCA became usable at Sunami Station from September 1, 2007.",
+    "ja": "ICカード「ICOCA」は、須波駅で2007年9月1日から利用可能となったICカードである。",
+    "en": "ICOCA is an IC card that became usable at Sunami Station on September 1, 2007.",
     "quotes": [
      "9月1日：ICカード「ICOCA」が利用可能となる。"
     ],
@@ -455,11 +422,33 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "須波駅の周りの歴史",
+     "text": "三原城と鉄道の歴史",
      "quotes": [
-      "1930年（昭和5年）3月19日：鉄道省三呉線（現・呉線）三原駅 - 当駅間開通時に終着駅として開設。"
+      "天正8年（1580年）：10年、小早川隆景の修築で三原の地の小島を繋ぐ近世海城である三原城の姿が完成。"
      ],
-     "source": "S1"
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "須波駅の周辺は、旧三原城下を中心とする三原の一部として、江戸時代には広島藩の支城である三原城の城下であった。",
+     "quotes": [
+      "1619年：福島氏改易後にその領地は備後福山藩領と安芸広島藩領に二分され、三原城は安芸広島藩主浅野長晟の筆頭家老で石高3万石の浅野忠吉を城代とする広島藩の支城となる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "須波駅は広島県三原市須波一丁目にある西日本旅客鉄道呉線の駅である。2012年に無人駅化され、2018年に駅舎が解体された。",
+     "quotes": [
+      "須波駅（すなみえき）は、広島県三原市須波一丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+      "2012年（平成24年）：無人駅化。",
+      "11月：駅舎解体。"
+     ]
     }
    }
   ]

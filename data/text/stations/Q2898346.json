@@ -2,7 +2,7 @@
  "station_id": "Q2898346",
  "name_ja": "印南駅",
  "town": "Q1203734",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,7 +197,21 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Inami Station is a station on the Kisei Main Line of JR West (Kinokuni Line). In front of the station is the taxi depot of a local transport company."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "印南駅",
@@ -206,7 +220,7 @@
  "story": {
   "title": {
    "ja": "漁業の盛んな港町印南",
-   "en": null,
+   "en": "Inami, a port town with a thriving fishing industry",
    "quotes": [
     "印南町の中心集落印南は印南港に面した港町であり、印南港は古くは印南浦とも呼ばれる漁業の盛んなところだった。"
    ],
@@ -311,5 +325,6 @@
     "item": "Inami Station is a station on the Kisei Main Line of JR West (Kinokuni Line). In front of the station is a taxi office run by a local transport company."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

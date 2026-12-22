@@ -2,7 +2,7 @@
  "station_id": "Q871702",
  "name_ja": "富士川駅",
  "town": "Q328613",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,7 +192,16 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "官設鉄道岩淵駅",
+    "en": "Kansetsu Tetsudō Iwabuchi Station"
+   }
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "富士川駅",
@@ -201,7 +210,7 @@
  "story": {
   "title": {
    "ja": "官設鉄道岩淵駅の設置と蒲原宿の代替",
-   "en": null,
+   "en": "Establishment of Iwabuchi Station on the government railway and replacement of the former post town",
    "quotes": [
     "現在の東海道本線にあたる官設鉄道線の建設が決定した際、駅に関しては当初宿場町単位でおく予定であったため、吉原宿の隣は蒲原宿のあったところに置くことになっていた。",
     "しかし岩淵村では地元の有力者が発起し、隣村であり官設鉄道線が通っていた中之郷村へ「岩淵駅」を設置するよう直接陳情を行い、最終的に土地提供を行うことを条件にして、蒲原宿に代わってこの地に駅が設けられることになったのである。"
@@ -325,5 +334,6 @@
     "item": "Opening of Iwabuchi Station and Kambara Post Town's Replacement"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

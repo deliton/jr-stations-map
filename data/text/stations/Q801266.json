@@ -2,7 +2,7 @@
  "station_id": "Q801266",
  "name_ja": "登戸駅",
  "town": "Q1076769",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -397,7 +397,7 @@
  ],
  "about": {
   "ja": "登戸駅は、神奈川県川崎市多摩区登戸にある、東日本旅客鉄道（JR東日本）・小田急電鉄の駅である。JR東日本の南武線と小田急小田原線が乗り入れており、相互間の接続駅となっている。",
-  "en": "Noborito Station is a station in Tama Ward, Kawasaki, Kanagawa Prefecture, operated by JR East and Odakyu Electric Railway. The Nambu Line of JR East and the Odakyu Odawara Line run through the station, which serves as a connecting station between them.",
+  "en": null,
   "quotes": [
    "登戸駅（のぼりとえき）は、神奈川県川崎市多摩区登戸にある、東日本旅客鉄道（JR東日本）・小田急電鉄の駅である。",
    "JR東日本の南武線と小田急小田原線が乗り入れており、相互間の接続駅となっている。"
@@ -428,14 +428,14 @@
   {
    "year": 1955,
    "ja": "小田急電鉄の駅名が登戸多摩川駅に改称される。",
-   "en": "Odakyu Electric Railway renames the station to a new former name.",
+   "en": "The Odakyu Electric Railway station name is changed to a new name that includes Noborito.",
    "quote": "1955年（昭和30年）4月1日：登戸多摩川駅に改称。",
    "source": "S1"
   },
   {
    "year": 1958,
    "ja": "小田急電鉄の駅名が登戸駅に改称される。",
-   "en": "Odakyu Electric Railway renames the station Noborito Station.",
+   "en": "The Odakyu Electric Railway station name is changed to Noborito Station.",
    "quote": "1958年（昭和33年）4月1日：登戸駅に改称。",
    "source": "S1"
   },
@@ -470,7 +470,7 @@
   {
    "year": 2006,
    "ja": "新設橋上駅舎へ移行し、小田急線との連絡橋も使用開始となる。",
-   "en": "Moves to a newly built elevated station building, and the connecting bridge to the Odakyu Line also begins use.",
+   "en": "A new elevated station building opens, and the connecting bridge to the Odakyu Line also begins use.",
    "quote": "6月17日：新設橋上駅舎へ移行し、小田急線との連絡橋も使用開始となる。",
    "source": "S1"
   },
@@ -484,14 +484,25 @@
   {
    "year": 2018,
    "ja": "小田急電鉄が新宿寄りに降車専用の北口改札を新設する。",
-   "en": "Odakyu Electric Railway opens a north exit ticket gate for alighting only on the Shinjuku side.",
+   "en": "Odakyu Electric Railway installs a north exit ticket gate for alighting only, on the Shinjuku side.",
    "quote": "3月3日：1番線（下りの緩行線ホーム）使用開始（配線が2面4線になる）。新宿寄りに降車専用の北口改札を新設。",
    "source": "S1"
   }
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Noborito Station is a station in Tama Ward, Kawasaki, Kanagawa Prefecture, operated by JR East and Odakyu Electric Railway. The Nambu Line of JR East and the Odakyu Odawara Line run through it, making it a connecting station between the two."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Noborito Station is a station in Tama Ward, Kawasaki, Kanagawa Prefecture, operated by JR East and Odakyu Electric Railway. The Nambu Line of JR East and the Odakyu Odawara Line run through it, making it a connecting station between the two."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "登戸駅",
@@ -510,7 +521,7 @@
   },
   "intro": {
    "ja": "駅の周りは、武蔵国橘樹郡登戸村が1889年の町村制施行で稲田村大字登戸となり、1938年に川崎市へ合併した地域である。",
-   "en": "The area around the station was Noborito Village in Musashi Province. With the 1889 town and village system coming into force, it became part of Inada Village, Noborito, and in 1938 it merged into Kawasaki.",
+   "en": "The area around the station was Noborito Village, which became part of a neighboring village under the 1889 town and village system and merged into Kawasaki City in 1938.",
    "quotes": [
     "武蔵国橘樹郡登戸村が、1889年の町村制施行による合併で稲田村大字登戸となり、1938年川崎市に合併してその大字となる。"
    ],
@@ -520,7 +531,7 @@
   },
   "today": {
    "ja": "登戸駅は、川崎市多摩区登戸にあるJR東日本と小田急電鉄の駅である。JR東日本の南武線と小田急小田原線が乗り入れ、相互間の接続駅となっている。",
-   "en": "Noborito Station is in Noborito, Tama Ward, Kawasaki. It is a station of JR East and the Odakyu Electric Railway. The JR East Nambu Line and the Odakyu Odawara Line run through it, making it a connecting station between the two.",
+   "en": null,
    "quotes": [
     "登戸駅（のぼりとえき）は、神奈川県川崎市多摩区登戸にある、東日本旅客鉄道（JR東日本）・小田急電鉄の駅である。",
     "JR東日本の南武線と小田急小田原線が乗り入れており、相互間の接続駅となっている。"
@@ -572,5 +583,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

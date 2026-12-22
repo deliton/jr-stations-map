@@ -2,7 +2,7 @@
  "town_id": "Q1206102",
  "name_ja": "岡垣町",
  "name_en": "Okagaki",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,7 +91,13 @@
    "title_en": null
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Okagaki Village is established"
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -100,5 +106,6 @@
    "reason": "title not supported by its text",
    "item": "村名の由来"
   }
- ]
+ ],
+ "retranslated": 2
 }

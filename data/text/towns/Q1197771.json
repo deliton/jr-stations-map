@@ -2,7 +2,7 @@
  "town_id": "Q1197771",
  "name_ja": "伏見区",
  "name_en": "Fushimi Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -33,7 +33,7 @@
   {
    "year": 1931,
    "ja": "伏見区は1931年に京都市へ編入されて誕生する。",
-   "en": "Fushimi-ku is formed in 1931 when it is annexed to Kyoto.",
+   "en": null,
    "quote": "1931年（昭和6年）に京都市に編入されて誕生した伏見区には、深草・伏見以外にも、淀藩の城下町として栄えた淀や、醍醐寺が建つ醍醐などの地区が含まれ、以後は周囲も市街地化が進む。",
    "source": "S2"
   }
@@ -41,7 +41,7 @@
  "highlights": [
   {
    "ja": "安土桃山時代に豊臣秀吉によって伏見に中央政治都市が確立する。秀吉が生涯を閉じるまでに伏見城と大名屋敷群が整備される。",
-   "en": "In the Azuchi-Momoyama period, a military leader established Fushimi as a central political city. Fushimi Castle and a group of daimyo residences were built before his death.",
+   "en": null,
    "quotes": [
     "そして安土桃山時代、豊臣秀吉によって伏見には中央政治都市が確立する。",
     "秀吉がこの地で生涯を閉じるまでの間に伏見城と大名屋敷群が整備され、淀川沿いに西に広がる傾斜地の大手筋を軸として、東の六地蔵から西の三栖、北は深草の七瀬川付近、南は宇治川対岸の向島までも城下に取り込み、大きさは東西に約4km、南北に約6kmという広範囲に城下町・伏見が形成される。"
@@ -72,7 +72,7 @@
   },
   {
    "ja": "伏見区の桃山の地名は、江戸時代の『伏見鑑』が発行されたころから固定・広まったとされる。",
-   "en": "The name Momoyama for the Fushimi-ku area was said to have become fixed and spread when a Fushimi publication appeared in the Edo period.",
+   "en": null,
    "quotes": [
     "伏見城のあった桃山の地名は、織田・豊臣政権期の時代区分「安土桃山時代」や、その文化「桃山文化」などの呼称の元となっているが、江戸時代の『伏見鑑』が発行されたころから固定・広まったとされている。"
    ],
@@ -81,7 +81,31 @@
    "title_en": null
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伏見区",
+    "en": "Fushimi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Fushimi Ward is created in 1931 when it is annexed into Kyoto City."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the Azuchi-Momoyama period, Toyotomi Hideyoshi establishes a central political city in Fushimi. By the time Hideyoshi dies, a castle and a cluster of daimyo residences are developed."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The place name Momoyama in Fushimi Ward is said to have become fixed and widespread around the time an Edo-period guidebook was published."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -90,5 +114,6 @@
    "reason": "title not supported by its text",
    "item": "桃山の地名の由来"
   }
- ]
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q870921",
  "name_ja": "幸田駅",
  "town": "Q1345954",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,6 +257,19 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Ashino Shingōsho is set up on the national railway between Gamagōri and Okazaki."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "芦谷信号所",
+    "en": "Ashinoya Signal Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ashinoya Signal Station is set up between Gamagōri and Okazaki on the JNR line."
   }
  ],
  "corrected": [],
@@ -278,7 +291,7 @@
   },
   "intro": {
    "ja": "幸田駅の周辺は、1906年に相見村・坂崎村・深溝村が合併して広田村となった地域である。駅は同年6月1日に起工され、1908年4月1日に幸田駅として開業した。",
-   "en": "The area around Kōda Station became Hirota Village in 1906, when the villages of Aimi, Fukamizo and others merged. Construction of the station began on June 1 of that year, and Kōda Station opened on April 1, 1908.",
+   "en": "In 1906, three villages merge to form one village, and the area around Kōda Station is that village. Construction begins on June 1 of the same year, and the station opens as Kōda Station on April 1, 1908.",
    "quotes": [
     "1906年5月1日に相見村・坂崎村・深溝村の3村が合併して広田村が発足。",
     "1906年6月1日に起工し1908年4月1日に幸田駅として開業した。"
@@ -359,5 +372,5 @@
   ],
   "dropped": []
  },
- "retranslated": 1
+ "retranslated": 2
 }

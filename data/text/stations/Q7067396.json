@@ -2,7 +2,7 @@
  "station_id": "Q7067396",
  "name_ja": "野里駅",
  "town": "Q209801",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,7 +195,7 @@
  ],
  "about": {
   "ja": "野里駅は、兵庫県姫路市西中島にある、西日本旅客鉄道（JR西日本）播但線の駅である。1894年に播但鉄道の駅として開設された。",
-  "en": "Nozato Station is a station on the Bantan Line of JR West in Nishinakajima, Himeji, Hyōgo Prefecture. It opened in 1894 as a station of the Bantan Railway.",
+  "en": "Nozato Station is a station on the Bantan Line operated by JR West in Himeji, Hyōgo Prefecture. It opened in 1894 as a station of a former private railway.",
   "quotes": [
    "野里駅（のざとえき）は、兵庫県姫路市西中島にある、西日本旅客鉄道（JR西日本）播但線の駅である。",
    "1894年（明治27年）7月26日：播但鉄道の駅として姫路駅 - 寺前駅間開通時に開設。旅客・貨物取扱開始。"
@@ -350,7 +350,7 @@
    "reading": null,
    "term_en": "Nozato",
    "ja": "「野里」の指す範囲は広く姫路城から北北東方向を指す。",
-   "en": "The area covered by \"Nozato\" is broad, extending north-northeast from Himeji Castle.",
+   "en": "The area covered by the name 'Nozato' is wide, extending north-northeast from Himeji Castle.",
    "quotes": [
     "「野里」の指す範囲は広く姫路城から北北東方向を指す。"
    ],
@@ -368,7 +368,18 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From 'Ōno Hamlet' to 'Nozato'"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Nozato was called 'Ōno Hamlet' in the Harima Fudoki, an ancient regional gazetteer, and the 'ō' at its head was dropped, so it became 'Nozato,' it is said. Around the station, the former Toyobo spinning mill site was later redeveloped into an area with a well-known local nickname."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "野里駅",
@@ -377,7 +388,7 @@
  "story": {
   "title": {
    "ja": "「大野の里」から「野里」へ",
-   "en": "From Ōno Hamlet to Nozato",
+   "en": null,
    "quotes": [
     "野里の一帯は『播磨国風土記』においては「大野の里」と呼ばれていた。この頭の「大」が取れて「野里」となったと言う。"
    ],
@@ -474,5 +485,6 @@
     "item": "The Nozato area was called Ōno Hamlet in the Harima Fudoki, and when its initial 大 was dropped it became Nozato. Around the station, the former Toyobo spinning mill site was later redeveloped into an area with a local nickname."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

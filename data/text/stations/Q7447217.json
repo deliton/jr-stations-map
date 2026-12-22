@@ -2,7 +2,7 @@
  "station_id": "Q7447217",
  "name_ja": "関屋駅",
  "town": "Q179691",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,7 +292,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "The area around Sekiya Station was once known as a \"racecourse town\" because Niigata Racecourse was there. The racecourse opened in 1906 (Meiji 39 in the original; written here as 1906), and it is said that many people rode the Echigo Line to visit on weekends."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "関屋駅",
@@ -420,5 +426,6 @@
     "item": "The area around Sekiya Station was once called Racing Town, because Niigata Racecourse was there. The racecourse opened in 1906, and it is said that many people rode the Echigo Line to visit on weekends."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

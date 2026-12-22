@@ -2,7 +2,7 @@
  "station_id": "Q7497092",
  "name_ja": "新広駅",
  "town": "Q223439",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,7 +248,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Opening of the Kure Naval District and establishment of the Kure Naval Arsenal"
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "新広駅",
@@ -256,23 +262,22 @@
  },
  "story": {
   "title": {
-   "ja": "呉鎮守府の開庁と呉海軍工廠の設立",
-   "en": null,
+   "ja": "JR新広駅整備事業",
+   "en": "JR Shin-Hiro Station Improvement Project",
    "quotes": [
-    "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
-    "11月10日 - 呉海軍工廠設立。"
+    "7月：JR新広駅整備事業に着手。"
    ],
    "sources": [
-    "S2"
+    "S1"
    ]
   },
   "intro": null,
   "today": {
-   "ja": "新広駅は、広島県呉市にあるJR西日本呉線の駅である。2025年5月1日からは当駅での駅員の常駐が廃止され、インターホンでの遠隔対応となっている。",
-   "en": "Shin-Hiro Station is a station on the JR West Kure Line in Kure, Hiroshima Prefecture. From May 1, 2025, staff are no longer stationed at the station, and assistance is provided remotely through an intercom.",
+   "ja": "新広駅は広島県呉市にある、西日本旅客鉄道（JR西日本）呉線の駅である。駅前ロータリー付近に停留所があり、呉市生活バス路線が発着する。",
+   "en": "Shin-Hiro Station is a station on the Kure Line in Kure, Hiroshima Prefecture, operated by JR West. A bus stop is located near the rotary in front of the station, where Kure community bus routes arrive and depart.",
    "quotes": [
     "新広駅（しんひろえき）は、広島県呉市広古新開二丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
-    "5月1日：当駅での駅員の常駐を廃止し、インターホンでの遠隔対応に変更。"
+    "駅前ロータリー付近に「新広駅」停留所があり、呉市生活バス路線が発着する。"
    ],
    "sources": [
     "S1"
@@ -289,7 +294,7 @@
    ],
    [
     "呉市",
-    112234411
+    112245373
    ]
   ],
   "extra_sources": [
@@ -298,8 +303,8 @@
     "site": "ja.wikipedia.org",
     "title": "呉市",
     "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
-    "revision": 112234411,
-    "revision_time": "2026-12-21T05:47:08Z",
+    "revision": 112245373,
+    "revision_time": "2026-12-22T05:30:20Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -316,18 +321,22 @@
     "kind": "intro",
     "reason": "text not supported by quote",
     "item": {
-     "text": "新広駅の所在地である呉市では、呉鎮守府が開庁され、呉海軍工廠が設立された。",
+     "text": "新広駅は2002年（平成14年）3月23日に呉線広駅 - 安芸阿賀駅間に新設された駅である。2017年（平成29年）3月にJR新広駅整備事業が完了した。",
      "quotes": [
-      "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
-      "11月10日 - 呉海軍工廠設立。"
+      "2002年（平成14年）3月23日：呉線広駅 - 安芸阿賀駅間に新設（簡易委託駅）。快速「安芸路ライナー」、「通勤ライナー」の停車駅となる。",
+      "3月：JR新広駅整備事業完了。"
      ]
     }
    },
    {
-    "kind": "title",
-    "reason": "place name not from a source",
-    "item": "Opening of Kure Naval District and Establishment of Kure Naval Arsenal"
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2017,
+     "quote": "3月：JR新広駅整備事業完了。"
+    }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

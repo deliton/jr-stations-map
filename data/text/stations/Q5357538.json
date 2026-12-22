@@ -2,7 +2,7 @@
  "station_id": "Q5357538",
  "name_ja": "山北駅",
  "town": "Q370478",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,7 +195,7 @@
  ],
  "about": {
   "ja": "山北駅は、神奈川県山北町にある東海旅客鉄道（JR東海）御殿場線の駅である。1889年に開業し、1987年に運営事業者が国鉄からJR東海に代わった。かつては山北機関区を擁する山越えの拠点駅であった。",
-  "en": "Yamakita Station is a station on the Gotemba Line of JR Central in Yamakita, Kanagawa Prefecture. It opened in 1889, and in 1987 its operator changed from JNR to JR Central. It was once a base station for crossing the mountains, with a locomotive depot.",
+  "en": null,
   "quotes": [
    "山北駅（やまきたえき）は、神奈川県足柄上郡山北町山北にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
    "開業は1889年（明治22年）2月で、1987年（昭和62年）4月の国鉄分割民営化により運営事業者は日本国有鉄道（国鉄）からJR東海に代わった。",
@@ -314,7 +314,13 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Yamakita Station is a station on the Gotemba Line operated by JR Central in Yamakita, Kanagawa Prefecture. It opened in 1889, and in 1987 its operator changed from JNR to JR Central. It is known as a base station for mountain crossings, with a locomotive depot."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "山北駅",
@@ -323,7 +329,7 @@
  "story": {
   "title": {
    "ja": "鉄道の町として栄えた山北",
-   "en": null,
+   "en": "Yamakita, which prospered as a railway town",
    "quotes": [
     "山間部にありながらも山北は鉄道の町として栄えた。"
    ],
@@ -428,5 +434,6 @@
     "item": "Yamakita, a Town That Prospered as a Railway Town"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

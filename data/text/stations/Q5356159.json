@@ -2,7 +2,7 @@
  "station_id": "Q5356159",
  "name_ja": "乃木駅",
  "town": "Q207321",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,21 +135,11 @@
   "kana": "のぎえき"
  },
  "story": {
-  "title": {
-   "ja": "乃木村の編入",
-   "en": "Nogi Village Annexed",
-   "quotes": [
-    "1950年（昭和25年）9月21日 - 八束郡竹矢村・乃木村を編入。"
-   ],
-   "sources": [
-    "S2"
-   ]
-  },
+  "title": null,
   "intro": {
-   "ja": "乃木村は1889年に松江市が発足した際、その区域の一部に含まれた。1950年に八束郡の乃木村は松江市へ編入された。駅は1937年に鉄道省山陰本線の駅として新設された。",
-   "en": "Nogi Village was included in part of the area when Matsue City was founded in 1889. In 1950, Nogi Village was annexed into Matsue City. The station was opened in 1937 as a station on the San'in Main Line of the Railway Ministry.",
+   "ja": "乃木駅の周辺は、1950年に八束郡の乃木村が松江市に編入されるまで乃木村の区域だった。駅は1937年に鉄道省山陰本線の駅として新設され、旅客営業のみを行った。",
+   "en": "The area around Nogi Station was part of Nogi Village until 1950, when Nogi Village was merged into Matsue. The station opened in 1937 as a new San'in Main Line station of the Railway Ministry and handled passenger services only.",
    "quotes": [
-    "1889年（明治22年）4月1日 - 市制の施行により松江城下町および意宇郡松江分の一部、意宇郡西津田村の一部、意宇郡乃木村の一部と島根郡末次村の一部、島根郡奥谷村の一部、島根郡西川津村の一部の区域をもって松江市が発足。全国で最初に市制を施行した31市のうちの1市である。",
     "1950年（昭和25年）9月21日 - 八束郡竹矢村・乃木村を編入。",
     "1937年（昭和12年）4月10日：鉄道省山陰本線松江駅 - 湯町駅（現・玉造温泉駅）間に新設。旅客営業のみ。"
    ],
@@ -159,8 +149,8 @@
    ]
   },
   "today": {
-   "ja": "乃木駅は松江市浜乃木二丁目にあるJR西日本山陰本線の駅である。2022年4月1日から無人駅となっている。",
-   "en": "Nogi Station is a station on JR West's San'in Main Line, located in Matsue. It has been unstaffed since April 1, 2022.",
+   "ja": "乃木駅は、島根県松江市にある西日本旅客鉄道（JR西日本）山陰本線の駅である。2022年4月1日から無人駅である。",
+   "en": "Nogi Station is a station on the San'in Main Line, operated by JR West in Matsue, Shimane Prefecture. It has been an unstaffed station since April 1, 2022.",
    "quotes": [
     "乃木駅（のぎえき）は、島根県松江市浜乃木二丁目にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
     "2022年（令和4年）4月1日：無人駅化。"
@@ -203,6 +193,19 @@
     "chars": 4438
    }
   ],
-  "dropped": []
- }
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "乃木村から松江市へ",
+     "quotes": [
+      "1950年（昭和25年）9月21日 - 八束郡竹矢村・乃木村を編入。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

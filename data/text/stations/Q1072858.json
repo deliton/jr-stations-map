@@ -2,7 +2,7 @@
  "station_id": "Q1072858",
  "name_ja": "塚本駅",
  "town": "Q35765",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -388,9 +388,10 @@
  "story": {
   "title": {
    "ja": "歌島信号場から塚本駅へ",
-   "en": "From a signal station to Tsukamoto Station",
+   "en": "From a former signal station to Tsukamoto Station",
    "quotes": [
-    "1922年（大正11年）4月1日：歌島聯絡所が歌島信号場（初代）に改称される。",
+    "1918年（大正7年）",
+    "5月15日：国有鉄道東海道本線の大阪駅 - 神崎駅（現・尼崎駅）間に歌島仮信号所を開設。",
     "1934年（昭和9年）",
     "7月20日：歌島信号場の東側800mの位置に旅客ホームが設置され、塚本駅として開業。旅客および荷物扱いのみ。歌島信号場は同駅に統合される。開業時の駅舎は、三角屋根の洋風建築であった。"
    ],
@@ -399,8 +400,8 @@
    ]
   },
   "intro": {
-   "ja": "明治時代までは一面が農村地帯であった。その後民家や工場が立ち並ぶようになったため、駅が設置された。",
-   "en": "Until the early modern period, the whole area was farmland. Afterwards, houses and factories lined the streets, so a station was set up.",
+   "ja": "この辺りは明治時代までは一面が農村地帯であった。その後民家や工場が立ち並ぶようになったため、駅が設置された。",
+   "en": "This area was entirely farmland until the early twentieth century. Afterward, houses and factories lined up, so a station was set up.",
    "quotes": [
     "この辺りは、鉄道唱歌にも「大阪いでて右左 菜種ならざる畑もなし」と歌われたように、明治時代までは一面が農村地帯であった。その後民家や工場が立ち並ぶようになったため、駅が設置された。"
    ],
@@ -409,10 +410,11 @@
    ]
   },
   "today": {
-   "ja": "塚本駅は大阪府大阪市淀川区塚本二丁目にあり、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
-   "en": "Tsukamoto Station is in Yodogawa Ward, Osaka, Osaka Prefecture, and is a station on the Tōkaidō Main Line operated by JR West.",
+   "ja": "塚本駅は大阪府大阪市淀川区にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。東海道本線の列車の他、尼崎駅から分岐する福知山線（JR宝塚線）に直通する一部列車が停車する。",
+   "en": "Tsukamoto Station is in Yodogawa Ward, Osaka, Osaka Prefecture, and is a station on the Tōkaidō Main Line operated by JR West. In addition to Tōkaidō Main Line trains, some trains that run through to the Fukuchiyama Line (JR Takarazuka Line), which branches off at Amagasaki Station, stop here.",
    "quotes": [
-    "塚本駅（つかもとえき）は、大阪府大阪市淀川区塚本二丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。"
+    "塚本駅（つかもとえき）は、大阪府大阪市淀川区塚本二丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。駅番号はJR-A48・JR-G48。",
+    "東海道本線については「JR神戸線」の愛称区間に含まれている。また東海道本線の列車の他、尼崎駅から分岐する福知山線（JR宝塚線）に直通する一部列車が停車する。"
    ],
    "sources": [
     "S1"
@@ -420,22 +422,22 @@
   },
   "glossary": [
    {
-    "term_ja": "北方貨物線",
+    "term_ja": "歌島信号場",
     "reading": null,
-    "term_en": "Kitagata Freight Line",
-    "ja": "北方貨物線は、歌島仮信号所が分岐点となった貨物線である。",
-    "en": "The Kitagata freight line is a freight line that branches off at a temporary signal station.",
+    "term_en": "Former signal station",
+    "ja": "歌島信号場は、塚本駅の前身となった信号場である。",
+    "en": "The former signal station was the predecessor of Tsukamoto Station.",
     "quotes": [
-     "8月1日：北方貨物線開業により歌島仮信号所が同貨物線の分岐点となり、歌島聯絡所に改称される。"
+     "ここでは前身である歌島信号場についても述べる。"
     ],
     "source": "S1"
    },
    {
-    "term_ja": "デルタ線",
+    "term_ja": "北方貨物線",
     "reading": null,
-    "term_en": "Delta line",
-    "ja": "デルタ線は、当駅の尼崎方で北方貨物線が分岐・合流する線路であり、当駅の構内として含まれている。",
-    "en": "The delta line is a track on the Amagasaki direction side of this station where the Kitagata freight line branches off and rejoins, and it is included as part of the station premises.",
+    "term_en": "Freight branch line",
+    "ja": "北方貨物線は、当駅の尼崎方で分岐・合流する貨物線である。",
+    "en": "The freight branch line splits from and rejoins the main line on the Amagasaki side of this station.",
     "quotes": [
      "当駅の尼崎方には北方貨物線が分岐・合流するデルタ線があり、デルタ線自体も当駅の構内として含まれている。"
     ],

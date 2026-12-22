@@ -2,7 +2,7 @@
  "station_id": "Q1042692",
  "name_ja": "膳所駅",
  "town": "Q202907",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -529,20 +529,21 @@
   "kana": "ぜぜえき"
  },
  "story": {
-  "title": {
-   "ja": "馬場駅から膳所駅へ、駅の歴史",
-   "en": "From Baba Station to Zeze Station",
+  "title": null,
+  "intro": {
+   "ja": "膳所駅は1880年に馬場駅として開業した駅である。京都方面からの区間は両側とも25‰の急勾配が連続する区間である。",
+   "en": "Zeze Station opened in 1880 as Baba Station. The section from the Kyoto direction has continuous steep grades of 25‰ on both sides.",
    "quotes": [
-    "1880年（明治13年）に京都駅 - 大津駅（初代。後の浜大津駅）間全通とともに馬場駅（ばばえき）として開業した。"
+    "1880年（明治13年）7月15日：官設鉄道の大津（初代、後の浜大津駅）- 当駅 - 大谷間延伸時に馬場駅（初代）として開業。旅客・貨物の取り扱いを開始。",
+    "京都駅 - 馬場駅間は両側とも25‰の急勾配が連続する区間であり、補助機関車解結のため付近に大津機関区を設置。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "intro": null,
   "today": {
-   "ja": "膳所駅は大津市馬場二丁目にあり、JR西日本とJR貨物の東海道本線の駅である。2017年6月24日から橋上駅舎および南北自由通路が使用を開始している。",
-   "en": "Zeze Station is located in Ōtsu-shi and is a station of JR West and JR Freight on the Tōkaidō Main Line. Since June 24, 2017, the elevated station building and north-south free passageway have been in use.",
+   "ja": "膳所駅は大津市馬場にあるJR東海道本線の駅である。2017年に橋上駅舎と南北自由通路が使用を開始し、南口が開設された。",
+   "en": "Zeze Station is located in Baba, Ōtsu, and is a station on the JR Tōkaidō Main Line. In 2017, the elevated station building and the north-south free passage began operation, and the south exit opened.",
    "quotes": [
     "膳所駅（ぜぜえき）は、滋賀県大津市馬場二丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
     "6月24日：橋上駅舎および南北自由通路が使用を開始。南口開設。"
@@ -551,7 +552,19 @@
     "S1"
    ]
   },
-  "glossary": [],
+  "glossary": [
+   {
+    "term_ja": "三線軌条",
+    "reading": null,
+    "term_en": "three-rail track",
+    "ja": "大津電気軌道と国鉄で軌間が異なるため、湖側が三線、山側は通常の標準軌となっている線路である。",
+    "en": "Track with three rails because the former local electric railway and JNR use different gauges. The lake side has three rails, and the mountain side has the usual standard gauge.",
+    "quotes": [
+     "ただし、大津電気軌道と国鉄で軌間が異なるため三線軌条（湖側が三線、山側は通常の標準軌）となっていた。"
+    ],
+    "source": "S1"
+   }
+  ],
   "building": {
    "year": 2017,
    "quote": "2017年6月24日に橋上駅舎が全面的に使用開始となり、同時に南口も開設された。",
@@ -594,28 +607,17 @@
   ],
   "dropped": [
    {
-    "kind": "intro",
+    "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "膳所駅の周辺は、1880年に馬場駅として開業し、逢坂山の勾配を越える列車の補助機関車や、浜大津線との連絡で発展した地域である。",
+     "text": "馬場駅から膳所駅への改称",
      "quotes": [
-      "1880年（明治13年）に京都駅 - 大津駅（初代。後の浜大津駅）間全通とともに馬場駅（ばばえき）として開業した。",
-      "京都駅 - 馬場駅間は両側とも25‰の急勾配が連続する区間であり、補助機関車解結のため付近に大津機関区を設置。"
-     ]
-    }
-   },
-   {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "スイッチバック",
-     "text": "列車が進行方向を変えて勾配を登り降りする方式を指す語である。",
-     "quotes": [
-      "馬場駅は日本最古のスイッチバック駅であり、当初は逢坂山の勾配を克服するためのものであったが"
+      "1934年（昭和9年）9月15日：膳所駅に改称して旅客営業再開。"
      ],
      "source": "S1"
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

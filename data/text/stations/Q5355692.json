@@ -2,7 +2,7 @@
  "station_id": "Q5355692",
  "name_ja": "五十猛駅",
  "town": "Q384796",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,7 +158,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The former village of Isotake was merged into Ōda on September 30, 1956, together with Ōmori and other towns."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "五十猛駅",
@@ -177,7 +183,7 @@
   },
   "intro": {
    "ja": "五十猛村は1956年9月30日に大森町などとともに大田市へ編入された村である。",
-   "en": "Isotake Village was merged into Ōda-shi along with Ōmori Town and others on September 30, 1956.",
+   "en": null,
    "quotes": [
     "1956年（昭和31年）9月30日 - 邇摩郡大森町・五十猛村・大屋村および邑智郡祖式村の一部（大字祖式）を編入。"
    ],
@@ -187,7 +193,7 @@
   },
   "today": {
    "ja": "五十猛駅は島根県大田市五十猛町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。周辺は民家がほとんどで商店はない。",
-   "en": "Isotake Station is a station on the JR West San'in Main Line in Isotake Town, Ōda-shi, Shimane Prefecture. The surroundings are mostly houses, and there are no shops.",
+   "en": "Isotake Station is a station on the San'in Main Line, operated by JR West, in Ōda, Shimane Prefecture. The area around it is mostly private homes, and there are no shops.",
    "quotes": [
     "五十猛駅（いそたけえき）は、島根県大田市五十猛町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
     "周辺は民家がほとんどで商店はない。"
@@ -246,5 +252,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q3381856",
  "name_ja": "海南駅",
  "town": "Q841309",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,7 +256,7 @@
   {
    "year": 1924,
    "ja": "この駅は国鉄紀勢西線の日方町駅として開業する。",
-   "en": null,
+   "en": "This station opens as Hikatamachi Station on the former line of JNR.",
    "quote": "国鉄紀勢西線の日方町駅（ひかたまちえき）が日方駅の南西に開業する。",
    "source": "S1"
   },
@@ -378,6 +378,19 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "This station opens as Hikata Town Station on a former JNR line."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kainan Station is a station in Kainan, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. It is the representative station of Kainan. All regular trains, including the limited express Kuroshio, stop here."
   }
  ],
  "corrected": [],
@@ -388,7 +401,7 @@
  "story": {
   "title": {
    "ja": "日方町駅として開業し海南駅に改称",
-   "en": null,
+   "en": "Opens as Hikatamachi Station and is renamed Kainan Station.",
    "quotes": [
     "当駅は1924年（大正13年）2月、国鉄・紀勢西線の最初の開通区間として和歌山駅（現在の紀和駅）から東和歌山駅（現在の和歌山駅）を経て箕島駅までが開通したと同時に、紀勢西線の日方町駅（ひかたまちえき）として開業した。",
     "1934年（昭和9年）に海南市が発足したことを受け、1936年（昭和11年）に日方町駅が海南駅（かいなんえき）に改称した。"
@@ -471,5 +484,5 @@
    }
   ]
  },
- "retranslated": 1
+ "retranslated": 2
 }

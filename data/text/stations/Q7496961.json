@@ -2,7 +2,7 @@
  "station_id": "Q7496961",
  "name_ja": "下切駅",
  "town": "Q853805",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -123,7 +123,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station was a military stronghold where castles were built after the Ōnin War. Several castles, including one not named here, were built, and a post town on the ancient highway had formed."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "下切駅",
@@ -132,7 +138,7 @@
  "story": {
   "title": {
    "ja": "東山道の宿場と木曽川の渡し場",
-   "en": "Post towns on an ancient highway and Kisogawa ferry crossings",
+   "en": "A post town on an ancient highway and a ferry crossing on a river",
    "quotes": [
     "またこの頃には東山道の宿場として土田宿が成立しており、木曽川の渡し場が置かれていた。"
    ],
@@ -154,7 +160,7 @@
   },
   "today": {
    "ja": "下切駅は岐阜県可児市にある、東海旅客鉄道（JR東海）太多線の駅である。2010年3月13日よりICカード「TOICA」の利用が可能となった。",
-   "en": "Shimogiri Station is a station on the Taita Line, operated by JR Central, in Kani, Gifu Prefecture. Since March 13, 2010, the TOICA IC card has been usable at the station.",
+   "en": "Shimogiri Station is a station on the Taita Line operated by JR Central in Kani, Gifu Prefecture. Since March 13, 2010, the TOICA IC card is usable.",
    "quotes": [
     "下切駅（しもぎりえき）は、岐阜県可児市下切にある、東海旅客鉄道（JR東海）太多線の駅である。",
     "2010年（平成22年）3月13日：ICカード「TOICA」の利用が可能となる。"
@@ -208,5 +214,6 @@
     "item": "The area around the station was a military base where castles were built after the Ōnin War. Ōmori Castle and other castles were built, and a post town on the ancient highway had been established."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11644956",
  "name_ja": "野上原駅",
  "town": "Q838681",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -89,7 +89,34 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大宮",
+    "en": "Ōmiya"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "久慈川",
+    "en": "Kuji River"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōmiya, which prospered as a post town on the Nangō Highway"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The central Ōmiya area prospered as a post town on the Nangō Highway and also as a trading hub that made use of water transport on the Kuji River."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "野上原駅",
@@ -108,7 +135,7 @@
   },
   "intro": {
    "ja": "中心の大宮は南郷街道の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。",
-   "en": "Central Ōmiya prospered as a post town on the Nangō Highway and also as a trading hub using water transport on the Kuji River.",
+   "en": null,
    "quotes": [
     "中心の大宮は南郷街道（南郷は現在の福島県塙町、道筋は水郡線にほぼ沿う）の宿場町として、また久慈川の水運を利用した交易の拠点としても栄えた。"
    ],
@@ -118,7 +145,7 @@
   },
   "today": {
    "ja": "野上原駅は茨城県常陸大宮市にある、JR東日本水郡線の駅である。駅前にはロータリーがある。",
-   "en": "Nogamihara Station is a JR East Suigun Line station in Hitachiōmiya-shi, Ibaraki Prefecture. There is a rotary in front of the station.",
+   "en": "Nogamihara Station is a station on the Suigun Line operated by JR East, located in Hitachiōmiya, Ibaraki Prefecture. There is a roundabout in front of the station.",
    "quotes": [
     "野上原駅（のがみはらえき）は、茨城県常陸大宮市野上字下町にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
     "駅前にはロータリーがある。"
@@ -169,5 +196,6 @@
     "item": "Ōmiya, Prosperous as a Post Town on the Nangō Highway"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

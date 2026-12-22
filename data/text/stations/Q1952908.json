@@ -2,7 +2,7 @@
  "station_id": "Q1952908",
  "name_ja": "天王台駅",
  "town": "Q243859",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,7 +246,7 @@
  ],
  "about": {
   "ja": "天王台駅は、千葉県我孫子市にある、東日本旅客鉄道（JR東日本）常磐線の駅である。運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。",
-  "en": "Tennōdai Station is a station on the Jōban Line of JR East in Abiko, Chiba Prefecture. Two services stop here: the Jōban rapid service, which runs on the rapid-service tracks, and the Jōban Line (Local), which runs on the local tracks.",
+  "en": "Tennōdai Station is a station on the Jōban Line, operated by JR East, in Abiko, Chiba Prefecture. Two services stop here: the Jōban Rapid Line, which runs on the rapid track, and the Jōban Local Line, which runs on the local track.",
   "quotes": [
    "天王台駅（てんのうだいえき）は、千葉県我孫子市柴崎台一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
    "運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。"
@@ -326,23 +326,23 @@
   "kana": "てんのうだいえき"
  },
  "story": {
-  "title": null,
-  "intro": {
-   "ja": "天王台駅の周辺は、江戸時代には交通の要衝である我孫子宿があった地域である。明治後期から大正時代にかけては多くの文化人が移り住み、白樺派の拠点にもなった。",
-   "en": "The area around Tennōdai Station was the site of Abiko-juku, a key transport hub, in the Edo period. From around 1900 through the 1910s and 1920s, many cultural figures moved here, and it became a base of the White Birch School.",
+  "title": {
+   "ja": "車両基地の東側に新駅を設置",
+   "en": "New station built east of the depot",
    "quotes": [
-    "江戸時代には利根川の水運が隆盛したこと、水戸街道沿いに我孫子宿ができたことで、交通の要衝として大きく発展した。",
-    "明治後期から大正時代にかけて多くの文化人が移り住み、白樺派の拠点にもなる。"
+    "車両基地の東側に新駅を設置することとなった。"
    ],
    "sources": [
-    "S2"
+    "S1"
    ]
   },
+  "intro": null,
   "today": {
-   "ja": "天王台駅は千葉県我孫子市柴崎台一丁目にあるJR東日本常磐線の駅である。快速線を走る常磐快速線と緩行線を走る常磐緩行線の2系統が停車する。駅周辺は戸建てが主流の新興住宅地である。",
-   "en": "Tennōdai Station is a station on the Jōban Line operated by JR East, located in 1-chome Shibazakidai, Abiko, Chiba Prefecture. Both the rapid-service tracks and the local tracks of the Jōban Line stop here. The area around the station is a new residential district dominated by detached houses.",
+   "ja": "天王台駅は千葉県我孫子市にある、JR東日本常磐線の駅である。常磐快速線と常磐緩行線の2系統が停車する。周辺には戸建てが主流の新興住宅地が広がる。",
+   "en": "Tennōdai Station is a JR East Jōban Line station in Abiko, Chiba Prefecture. Trains on two tracks stop here: the rapid and the local services of the Jōban Line. The surrounding area is a newly developed residential district dominated by detached houses.",
    "quotes": [
-    "天王台駅（てんのうだいえき）は、千葉県我孫子市柴崎台一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。",
+    "天王台駅（てんのうだいえき）は、千葉県我孫子市柴崎台一丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "運行系統としては快速線を走行する常磐快速線、緩行線を走行する常磐緩行線の2系統が停車する。",
     "戸建てが主流の新興住宅地が広がる。駅前には雑居ビルもある。"
    ],
    "sources": [
@@ -353,11 +353,11 @@
    {
     "term_ja": "天王台",
     "reading": null,
-    "term_en": "Tennō plateau",
-    "ja": "天王台は、駅所在地の小字名から採った「天王」に台地を示す「台」を付けた名称である。",
-    "en": "Tennōdai is named from Tennō, taken from the local subdivision name of the station site, with dai, meaning plateau, added.",
+    "term_en": "Tennōdai",
+    "ja": "我孫子市柴崎の小字名「天王」に台地を示す「台」を付けた駅名である。",
+    "en": null,
     "quotes": [
-     "駅所在地（当時の我孫子市大字柴崎字天王裏）の小字名から採った「天王」に台地を示す「台」を付けた「天王台駅」として開業した。"
+     "当初は「新我孫子駅」の仮称で工事が進められたが、近隣にある成田線東我孫子駅との混同を避けるため、駅所在地（当時の我孫子市大字柴崎字天王裏）の小字名から採った「天王」に台地を示す「台」を付けた「天王台駅」として開業した。"
     ],
     "source": "S1"
    }
@@ -396,16 +396,22 @@
   ],
   "dropped": [
    {
-    "kind": "title",
-    "reason": "text not supported by quote",
+    "kind": "intro",
+    "reason": "quote not in source",
     "item": {
-     "text": "新興住宅地と駅開業の経緯",
+     "text": "天王台駅の周辺は、常磐線開業当時から長い間我孫子駅と取手駅の間に駅がない区間であったが、近隣の宅地化への対応などを理由に新駅が設置された場所である。",
      "quotes": [
-      "常磐線開業当時より長い間、我孫子駅と取手駅の間（営業キロで6.1 km）に駅はなかったが、通勤五方面作戦として常磐線の取手以南を複々線化するに際し、我孫子駅東方に車両基地（松戸電車区（現・松戸車両センター）我孫子派出所）を設置することとなり、車両基地設置の見返りや近隣の宅地化への対応、車両基地へ出入りする運転士の通勤手段の確保などの理由で、車両基地の東側に新駅を設置することとなった。"
-     ],
-     "source": "S1"
+      "常磐線開業当時より長い間、我孫子駅と取手駅の間（営業キロで6.1 km）に駅はなかったが、",
+      "車両基地の見返りや近隣の宅地化への対応、車両基地へ出入りする運転士の通勤手段の確保などの理由で、車両基地の東側に新駅を設置することとなった。"
+     ]
     }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The station name combines an old local field name, Tennō, with dai, meaning plateau or raised land, in the Abiko area."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

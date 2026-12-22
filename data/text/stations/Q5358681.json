@@ -2,7 +2,7 @@
  "station_id": "Q5358681",
  "name_ja": "亀山駅",
  "town": "Q646858",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -564,7 +564,7 @@
   {
    "year": 1973,
    "ja": "伊勢線の開通に伴い、名古屋発着の当駅停車の紀勢本線直通特急が消滅する。",
-   "en": "With the opening of a new line, the through express services to and from Nagoya that stop at this station end.",
+   "en": "With the opening of the new line, the Kisei Main Line through services to and from Nagoya that stop at this station disappear.",
    "quote": "10月1日：前月の伊勢線（現在の伊勢鉄道）開通に伴い特急「くろしお」が同線経由となり、名古屋発着当駅停車の紀勢本線直通特急が消滅する。",
    "source": "S1"
   },
@@ -613,7 +613,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kameyama is a castle town of a 60,000-koku domain and the 46th post town on the Tōkaidō. Since this station opened, it has become a railway town."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "亀山駅",
@@ -622,7 +628,7 @@
  "story": {
   "title": {
    "ja": "城下町・宿場町から鉄道の町へ",
-   "en": null,
+   "en": "From castle town and post town to railway town",
    "quotes": [
     "亀山は伊勢亀山藩6万石の城下町かつ東海道の46番目の宿場町であったが、当駅開設以後、鉄道の町となった。"
    ],
@@ -723,5 +729,6 @@
     "item": "Kameyama was the castle town of a 60,000-koku domain and the 46th post town on the Tōkaidō. Since this station opened, it has become a railway town."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

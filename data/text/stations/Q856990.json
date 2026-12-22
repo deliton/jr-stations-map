@@ -2,7 +2,7 @@
  "station_id": "Q856990",
  "name_ja": "りんくうタウン駅",
  "town": "Q852018",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,13 +228,18 @@
     "ja": "りんくう公園",
     "en": "Rinkū Park"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Izumisano City was a thriving port town known by its former local name. The station is in the center of the Rinku Town development area, which was built to coincide with the opening of Kansai International Airport."
   }
  ],
  "corrected": [],
  "story": {
   "title": {
    "ja": "佐野浦と呼ばれた港町の歴史",
-   "en": null,
+   "en": "The history of the port town once known by its former local name",
    "quotes": [
     "漁業や廻船業が発展し「佐野浦」と呼ばれる港町として活況を呈した佐野村は、集落のおよそ3分の2が浦方で、その規模も岸和田藩浦奉行支配の9ヶ浦のなかで突出していた。"
    ],
@@ -244,7 +249,7 @@
   },
   "intro": {
    "ja": "泉佐野市は、「佐野浦」と呼ばれる港町として活況を呈した地域である。駅は関西国際空港の開港に合わせて開発されたりんくうタウンの中心部にある。",
-   "en": "Izumisano City is an area that once thrived as a port town known by an older local name. The station is in the center of Rinkū Town, developed to coincide with the opening of Kansai International Airport.",
+   "en": null,
    "quotes": [
     "漁業や廻船業が発展し「佐野浦」と呼ばれる港町として活況を呈した佐野村は、集落のおよそ3分の2が浦方で、その規模も岸和田藩浦奉行支配の9ヶ浦のなかで突出していた。",
     "関西国際空港の対岸にあり、同港の開港に合わせて開発されたりんくうタウンの中心部に位置している。"
@@ -256,7 +261,7 @@
   },
   "today": {
    "ja": "当駅は大阪府泉佐野市にあり、南海電気鉄道とJR西日本の駅である。南海の空港線とJR西日本の関西空港線が乗り入れている。",
-   "en": "The station is in Izumisano, Osaka Prefecture, and is a station of Nankai Electric Railway and JR West. Nankai's airport line and JR West's Kansai Airport Line run through it.",
+   "en": "This station is in Izumisano, Osaka Prefecture, and is served by Nankai Electric Railway and JR West. Nankai's Airport Line and JR West's Kansai Airport Line run through it.",
    "quotes": [
     "りんくうタウン駅（りんくうタウンえき）は、大阪府泉佐野市りんくう往来北にある、南海電気鉄道・西日本旅客鉄道（JR西日本）の駅である。",
     "南海の空港線と、JR西日本の関西空港線が乗り入れているが、両路線は当駅から関西空港駅まで施設を共用している。"
@@ -334,5 +339,6 @@
     "item": "History of a Former Port Town"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

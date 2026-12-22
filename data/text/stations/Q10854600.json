@@ -2,7 +2,7 @@
  "station_id": "Q10854600",
  "name_ja": "JR俊徳道駅",
  "town": "Q243863",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -139,7 +139,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The central part of Higashiōsaka City was a marshland for a long time, so development tended to lag behind. On the other hand, the Yamato River basin and the area along the Kōya Highway were settled early."
+  }
+ ],
  "corrected": [],
  "story": {
   "title": {
@@ -154,7 +160,7 @@
   },
   "intro": {
    "ja": "東大阪市の中央部は長く湿地帯で、開発は遅れがちであった。一方、大和川の流域と高野街道沿いは早くに開けた地域である。",
-   "en": "The central part of Higashiōsaka-shi has long been wetland, so development tended to lag. Meanwhile, the river basin and the area along the Takano highway were settled early.",
+   "en": null,
    "quotes": [
     "東大阪市の中央部は長い間、北にある深野池や西にある新開池、そこに注いでいる付け替え前の大和川のため長らく湿地帯で、東大阪市の市域で早くに開けたのは、確かにこれら大和川の流域と高野街道沿いの地域ではあるが、開発は遅れがちであった。"
    ],
@@ -164,7 +170,7 @@
   },
   "today": {
    "ja": "大阪府東大阪市にある西日本旅客鉄道（JR西日本）おおさか東線の駅である。駅のすぐ隣に俊徳道駅（近鉄大阪線）がある。",
-   "en": "This is a station of JR West's Osaka Higashi Line in Higashiōsaka-shi, Osaka Prefecture. Right next to the station is a Kintetsu Railway station on its Osaka Line.",
+   "en": "This is a station on the Osaka Higashi Line operated by JR West in Higashiōsaka City, Osaka Prefecture. Right next to the station is Shuntokumichi Station on the Kintetsu Osaka Line.",
    "quotes": [
     "JR俊徳道駅（ジェイアールしゅんとくみちえき）は、大阪府東大阪市永和一丁目にある西日本旅客鉄道（JR西日本）おおさか東線の駅。",
     "駅のすぐ隣に俊徳道駅（近鉄大阪線）がある。"
@@ -223,5 +229,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

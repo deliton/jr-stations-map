@@ -2,7 +2,7 @@
  "town_id": "Q199609",
  "name_ja": "大分市",
  "name_en": "Ōita",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -53,7 +53,7 @@
   {
    "year": 1963,
    "ja": "大分市が鶴崎市や大南町などと合併し新設される。",
-   "en": "Ōita City merges with Tsurusaki City and others to form a new city.",
+   "en": null,
    "quote": "人口要件を満たすために1963年（昭和38年）に鶴崎市や大南町などとの大合併（新設）に踏みきり",
    "source": "S2"
   },
@@ -118,6 +118,11 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōita City is set to be newly formed through a merger with Tsurusaki City, Ōminami Town and others."
   }
  ],
  "corrected": [],
@@ -128,5 +133,6 @@
    "reason": "title not supported by its text",
    "item": "大分交通別大線の電車事故"
   }
- ]
+ ],
+ "retranslated": 2
 }

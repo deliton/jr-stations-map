@@ -2,7 +2,7 @@
  "station_id": "Q1073400",
  "name_ja": "京橋駅",
  "town": "Q35765",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -822,7 +822,7 @@
  ],
  "about": {
   "ja": "京橋駅は、大阪府大阪市にあり、西日本旅客鉄道（JR西日本）・京阪電気鉄道・大阪市高速電気軌道（Osaka Metro）の駅である。大阪市北東部・北河内方面の玄関口・ターミナル駅である。",
-  "en": "Kyōbashi Station is located in Osaka City, Osaka Prefecture, and is a station of JR West, Keihan Electric Railway, and Osaka Metro. It is the gateway and terminal station for the northeastern part of Osaka City and the Kitagawachi area.",
+  "en": "Kyōbashi Station is in a city in Osaka Prefecture. It is a station of JR West, a private railway company and Osaka Metro. It is the gateway and terminal station for the northeastern part of the city and the northern Kawachi area.",
   "quotes": [
    "京橋駅（きょうばしえき）は、大阪府大阪市城東区新喜多一丁目及び都島区東野田町二丁目にある、西日本旅客鉄道（JR西日本）・京阪電気鉄道・大阪市高速電気軌道（Osaka Metro）の駅である。",
    "大阪市の繁華街にある乗換駅としては、キタ（大阪駅・梅田駅周辺）やミナミ（難波駅周辺）および天王寺（天王寺駅・大阪阿部野橋駅周辺）に次ぐ規模がある大阪市北東部・北河内方面の玄関口・ターミナル駅である。"
@@ -909,7 +909,7 @@
   {
    "year": 2024,
    "ja": "管理駅再編に伴い、京橋統括駅となる。",
-   "en": "With the reorganization of station management, it becomes the Kyōbashi supervisory station.",
+   "en": "With the reorganization of managed stations, it becomes the Kyōbashi supervising station.",
    "quote": "2024年（令和6年）6月1日：管理駅再編に伴い、北新地駅管区・鶴橋駅管区と合併し京橋統括駅となる。",
    "source": "S1"
   }
@@ -928,7 +928,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The area around Kyōbashi Station is where a town forms along the road to Kyoto in the Edo period, prospering as the gateway to the city. On the west side of the station, Aioi West Town, Aioi East Town and another town form."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "京橋駅",
@@ -1024,5 +1030,6 @@
     "item": "Around the Edo period, towns formed along an old highway, making the area around Kyōbashi Station a busy gateway to Osaka. On the west side of the station, towns such as Aioi West Town, Aioi East Town and Noda Town were formed."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

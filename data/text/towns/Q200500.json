@@ -2,7 +2,7 @@
  "town_id": "Q200500",
  "name_ja": "竹原市",
  "name_en": "Takehara",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -80,7 +80,7 @@
   {
    "year": 1958,
    "ja": "竹原町と忠海町が合併して竹原市が発足し、市制を施行する",
-   "en": "Takehara Town and Tadanoumi Town merge to form Takehara, which adopts city status.",
+   "en": null,
    "quote": "1958年（昭和33年）11月3日 - 豊田郡竹原町、忠海町が合併し市制施行。竹原市が発足。",
    "source": "S2"
   }
@@ -118,8 +118,15 @@
    "title_en": "July 2018 torrential rain disaster and Kamo River flooding"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Takehara Town and Tadanoumi Town merge to form Takehara City, which begins operating as a city"
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

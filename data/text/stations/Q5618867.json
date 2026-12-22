@@ -2,7 +2,7 @@
  "station_id": "Q5618867",
  "name_ja": "群馬原町駅",
  "town": "Q1203419",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,6 +279,11 @@
     ],
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A barrier is located in a district of Higashiagatsuma Town. A well-known outlaw, familiar from kōdan storytelling, is captured at this barrier and crucified."
   }
  ],
  "corrected": [],
@@ -290,7 +295,7 @@
   "title": null,
   "intro": {
    "ja": "東吾妻町の坂上地区大字大戸には関所があった。講談などで知られる「国定忠治」が大戸の関所で捕らえられ、磔に処された。",
-   "en": "Sakakami district in Higashiagatsuma has a checkpoint in Ōto. A famous outlaw known from popular storytelling was captured at the Ōto checkpoint and executed by crucifixion.",
+   "en": null,
    "quotes": [
     "坂上地区の大字大戸には関所があった。",
     "この大戸の関所で講談などで知られる「国定忠治」が捕らえられ、磔に処された。"
@@ -360,5 +365,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6958688",
  "name_ja": "長門大井駅",
  "town": "Q378225",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -235,7 +235,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The Oi area, where the station is located, was incorporated into Hagi City in 1955 when Oi Village was merged into it. Hagi City developed as a castle town of the Chōshū Domain after Hagi Castle was built following the Battle of Sekigahara."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "長門大井駅",
@@ -319,5 +325,6 @@
     "item": "The station is in Ōi, an area where Ōi Village was incorporated into Hagi City in 1955. Hagi developed as a castle town of the Chōshū domain after Hagi Castle was built following the Battle of Sekigahara."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5350076",
  "name_ja": "永和駅",
  "town": "Q269644",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,7 +198,26 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "善太信号場",
+    "en": "Zenta Signal Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The station's history begins at Zenta Signal Station"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The station opens as Zenta Signal Station in 1927, is upgraded to a station in 1929 and becomes Eiwa Station. The surroundings are farmland."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "永和駅",
@@ -291,5 +310,6 @@
     "item": "The station opened in 1927 as Zenta Signal Station, and in 1929 it was upgraded to a station and became Eiwa Station. The surroundings are farmland."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

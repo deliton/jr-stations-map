@@ -2,7 +2,7 @@
  "town_id": "Q990371",
  "name_ja": "三好市",
  "name_en": "Miyoshi",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -53,7 +53,7 @@
  "highlights": [
   {
    "ja": "12世紀後半の屋島の戦いに敗れた平家の落人伝説が残る。",
-   "en": "The legend of Heike fugitives defeated at the Battle of Yashima in the late 12th century survived.",
+   "en": "A legend of Heike fugitives who fled after losing the Battle of Yashima in the latter half of the 12th century survives here.",
    "quotes": [
     "12世紀後半の屋島の戦いに敗れた平家の落人伝説が残る。"
    ],
@@ -82,8 +82,20 @@
    "title_en": null
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Farmers of Yamashirodani Village flee their lands in protest."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "A movement to smash and wreck property breaks out in Yamashirodani Village."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

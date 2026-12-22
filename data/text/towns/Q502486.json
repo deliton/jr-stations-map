@@ -2,7 +2,7 @@
  "town_id": "Q502486",
  "name_ja": "茂原市",
  "name_en": "Mobara",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -65,14 +65,14 @@
   {
    "year": 1952,
    "ja": "長生郡茂原町、東郷村などが合併し、茂原市が誕生する。",
-   "en": "Mobara Town, Tōgō Village and others merge to form Mobara City.",
+   "en": null,
    "quote": "1952年（昭和27年）4月1日 - 長生郡茂原町、東郷村、豊田村、二宮本郷村、鶴枝村、五郷村が合併し、人口3万3,217人の茂原市（初代）が誕生する（千葉県下で10番目の市制施行）。",
    "source": "S2"
   },
   {
    "year": 1972,
    "ja": "茂原市が長生郡本納町と合併し、改めて新設される。",
-   "en": "Mobara City merges with Honnō Town and is newly established again.",
+   "en": null,
    "quote": "1972年（昭和47年）5月1日 - 長生郡本納町と合併し、改めて茂原市を新設。",
    "source": "S2"
   }
@@ -91,7 +91,7 @@
   },
   {
    "ja": "2019年10月25日に豪雨により市内の豊田川、一宮川、阿久川が氾濫した。",
-   "en": "On October 25, 2019, heavy rain caused the Toyoda River and other rivers within the city to overflow.",
+   "en": "On October 25, 2019, heavy rain caused the Toyoda, Ichinomiya and Aku Rivers to overflow within the city.",
    "quotes": [
     "2019年（令和元年）10月25日 - 千葉県内を襲った豪雨により市内を流れる豊田川、一宮川、阿久川が氾濫。"
    ],
@@ -120,7 +120,18 @@
    "title_en": "Origin of the Name Mobara"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Mobara Town in Chōsei District, Tōgō Village and others merge to form Mobara City."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Mobara City merges with Honō Town and is newly established."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -129,5 +140,6 @@
    "reason": "title not supported by its text",
    "item": "茂原市の竜巻被害"
   }
- ]
+ ],
+ "retranslated": 2
 }

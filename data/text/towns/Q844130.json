@@ -2,7 +2,7 @@
  "town_id": "Q844130",
  "name_ja": "長浜市",
  "name_en": "Nagahama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -88,12 +88,19 @@
   {
    "year": 2010,
    "ja": "長浜市が東浅井郡虎姫町・湖北町などを編入する",
-   "en": "Nagahama City absorbs Kohoku Town and other towns.",
+   "en": null,
    "quote": "東浅井郡虎姫町・湖北町・伊香郡高月町・木之本町・余呉町・西浅井町を編入。",
    "source": "S2"
   }
  ],
  "highlights": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Nagahama City annexes Torahime Town and Kohoku Town"
+  }
+ ],
+ "corrected": [],
+ "retranslated": 2
 }

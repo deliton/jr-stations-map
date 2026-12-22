@@ -2,7 +2,7 @@
  "town_id": "Q985695",
  "name_ja": "西成区",
  "name_en": "Nishinari Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -98,35 +98,35 @@
   {
    "year": 1889,
    "ja": "西成郡今宮村・勝間村・木津村・川南村および東成郡天王寺村が発足する。",
-   "en": "Imamiya Village, Katsuma Village, Kizu Village, Kawaminami Village and Tennōji Village are established.",
+   "en": "Five villages, including Kotsuma Village and Kawaminami Village, are established.",
    "quote": "1889年 - 町村制に基づく西成郡今宮村・勝間村・木津村・川南村および東成郡天王寺村が発足。",
    "source": "S2"
   },
   {
    "year": 1897,
    "ja": "今宮村（新）および津守村が発足する。",
-   "en": "New Imamiya Village and another village are established.",
+   "en": "A new village and one other village are established.",
    "quote": "1897年4月1日 - 大阪市第一次市域拡張。今宮村（新）および津守村が発足。",
    "source": "S2"
   },
   {
    "year": 1915,
    "ja": "勝間村が町制を施行し、玉出町となる。",
-   "en": "Katsuma Village is granted town status and becomes a town under a new name.",
+   "en": "Kotsuma Village is granted town status and becomes a town.",
    "quote": "1915年11月1日 - 勝間村が町制を施行。玉出町となる。",
    "source": "S2"
   },
   {
    "year": 1917,
    "ja": "今宮村が町制を施行し、今宮町となる。",
-   "en": "Imamiya Village is granted town status and becomes Imamiya Town.",
+   "en": null,
    "quote": "1917年9月1日 - 今宮村が町制を施行。今宮町となる。",
    "source": "S2"
   },
   {
    "year": 1925,
    "ja": "旧西成郡の今宮町・玉出町・津守村・粉浜村が大阪市に編入され、西成区として区制施行となる。",
-   "en": "Imamiya Town, another town, and two villages are incorporated into Ōsaka and become Nishinari-ku, which is established as a ward.",
+   "en": null,
    "quote": "1925年の大阪市第二次市域拡張の際、旧西成郡今宮町・玉出町・津守村・粉浜村が大阪市に編入されて、西成区として区制施行した。",
    "source": "S2"
   }
@@ -134,13 +134,13 @@
  "highlights": [
   {
    "ja": "1557年4月、後奈良天皇が今宮村に感謝の文書を出した。",
-   "en": "In April 1557, an emperor issued a document of thanks to Imamiya Village.",
+   "en": null,
    "quotes": [
     "後奈良天皇は1557年4月、宮中への大鯛献納に対する感謝の意を示す文書を、今宮村に対して出した。"
    ],
    "source": "S2",
    "title_ja": "後奈良天皇が今宮村へ感謝の文書",
-   "title_en": "Emperor Gonara's letter of thanks to Imamiya village"
+   "title_en": null
   },
   {
    "ja": "天下茶屋の地名は、豊臣秀吉が岸里東2丁目にあった茶屋で休憩したことに由来すると伝えられる。",
@@ -164,7 +164,7 @@
   },
   {
    "ja": "1945年の大阪大空襲で、天下茶屋の由来となった茶屋が焼失した。",
-   "en": "In the 1945 Ōsaka air raids, the teahouse that gave the area its name was destroyed by fire.",
+   "en": "In the 1945 Osaka air raids, the teahouse that gave the area its name burns down.",
    "quotes": [
     "天下茶屋の地名の由来となった茶屋は1945年の大阪大空襲で焼失したが、敷地跡の一部は史跡天下茶屋跡となっている。"
    ],
@@ -173,8 +173,30 @@
    "title_en": "Teahouse burned down in the Osaka air raids"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Imamiya Village is granted town status and becomes a town."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Two towns and two villages of the former district are annexed to Osaka City and form Nishinari Ward under the new ward system."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In April 1557, an emperor sends a document of thanks to Imamiya Village."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "An emperor sends a document of thanks to Imamiya Village."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

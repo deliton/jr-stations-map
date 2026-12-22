@@ -2,7 +2,7 @@
  "station_id": "Q862970",
  "name_ja": "磐田駅",
  "town": "Q386651",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,7 +300,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The era of the post town on the Tōkaidō, when it was known by its former name"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Under the ritsuryō legal system, the provincial capital of a former province was established there, and Kokubunji was built. In the Edo period, it was the post town of one of the fifty-three stations of the Tōkaidō, a post station on the road."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "磐田駅",
@@ -391,5 +402,6 @@
     "item": "Under the ritsuryō legal system, the Kokufu of an ancient province was established, and Kokubunji temple was built. In the Edo period, it was a post town on the Tōkaidō's Fifty-three Stations."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

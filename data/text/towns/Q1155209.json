@@ -2,7 +2,7 @@
  "town_id": "Q1155209",
  "name_ja": "緑区 (名古屋市)",
  "name_en": "Midori Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -77,14 +77,14 @@
   {
    "year": 1963,
    "ja": "愛知郡鳴海町が名古屋市に編入され、名古屋市の14番目の区である緑区となる。",
-   "en": "A town is merged into Nagoya and becomes Midori-ku, the city's 14th ward.",
+   "en": "A town is annexed to Nagoya City and becomes Midori Ward, Nagoya, the city's 14th ward.",
    "quote": "1963年（昭和38年）4月1日 合併に向けての3度目の動きが高まり、先行して愛知郡鳴海町が名古屋市に編入され、14番目の区として緑区となる。旧鳴海町役場がそのまま緑区役所となる。区名候補には他に「愛知区」「緑丘区」などがあった。",
    "source": "S2"
   },
   {
    "year": 1964,
    "ja": "知多郡有松町および大高町が名古屋市緑区に編入される。",
-   "en": "A town and Ōdaka Town are merged into Midori-ku, Nagoya.",
+   "en": "Two towns are annexed to Midori Ward, Nagoya.",
    "quote": "1964年（昭和39年）12月1日 一部に合併反対の動きが残っていた知多郡有松町および大高町が名古屋市緑区に編入される。",
    "source": "S2"
   }
@@ -102,7 +102,7 @@
   },
   {
    "ja": "1984年、有松町の旧東海道沿いの町並みが名古屋市の「有松町並み保存地区」に指定された。",
-   "en": "In 1984, the townscape along an old highway in a former town was designated as a Nagoya townscape preservation district.",
+   "en": "In 1984, the townscape along the old highway in one of these towns was designated by the city as a preservation district.",
    "quotes": [
     "1984年（昭和59年）有松町の旧東海道沿いの町並みが名古屋市の「有松町並み保存地区」に指定される。"
    ],
@@ -112,17 +112,17 @@
   },
   {
    "ja": "2004年、緑区は名古屋市内で最も人口の多い区になった。",
-   "en": "In 2004, Midori-ku became the most populous ward in Nagoya.",
+   "en": "In 2004, Midori Ward became the most populous ward in Nagoya City.",
    "quotes": [
     "2004年（平成16年）名古屋市内で最も人口の多い区になる。"
    ],
    "source": "S2",
    "title_ja": "緑区が名古屋市で最も人口の多い区に",
-   "title_en": null
+   "title_en": "Midori Ward, Nagoya, becomes the most populous ward in Nagoya City."
   },
   {
    "ja": "2016年、「名古屋市有松伝統的建造物群保存地区」が国の重要伝統的建造物群保存地区として選定された。",
-   "en": "In 2016, the Nagoya traditional building group preservation district of a former town was selected as a national important traditional building group preservation district.",
+   "en": null,
    "quotes": [
     "2016年（平成28年）7月25日 「名古屋市有松伝統的建造物群保存地区」が国の重要伝統的建造物群保存地区として選定される。"
    ],
@@ -131,7 +131,13 @@
    "title_en": null
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 2016, a preservation district of traditional buildings in Nagoya City was selected by the national government as an Important Preservation District for Groups of Traditional Buildings."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -140,5 +146,6 @@
    "reason": "title empty or too long",
    "item": "有松伝統的建造物群保存地区が重要伝統的建造物群保存地区に選定"
   }
- ]
+ ],
+ "retranslated": 2
 }

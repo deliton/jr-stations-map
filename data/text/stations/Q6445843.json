@@ -2,7 +2,7 @@
  "station_id": "Q6445843",
  "name_ja": "呉駅",
  "town": "Q223439",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -503,29 +503,27 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kure Station is the central station of Kure. In Kure, the Kure Naval District opened on July 1, 1889."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "呉駅",
   "kana": "くれえき"
  },
  "story": {
-  "title": {
-   "ja": "終着駅として始まった呉駅の歴史",
-   "en": "Kure Station's History Began as a Terminus",
-   "quotes": [
-    "1903年（明治36年）12月27日：官設鉄道海田市駅 - 当駅間開通時に終着駅として開設。"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
+  "title": null,
   "intro": {
-   "ja": "呉駅は呉市の中心駅である。呉市では1889年（明治22年）07月01日に呉鎮守府が開庁した。",
+   "ja": "呉駅がある呉市では、1889年（明治22年）07月01日に呉鎮守府が開庁された。1945年の呉空襲により駅舎は全焼した。",
    "en": null,
    "quotes": [
-    "呉市の中心駅であり、1981年（昭和56年）に開業した駅ビルには商業施設「クレスト（CREST）」が入居する。",
-    "1889年（明治22年）07月01日 - 呉鎮守府開庁。"
+    "1889年（明治22年）07月01日 - 呉鎮守府開庁。",
+    "1945年（昭和20年）",
+    "7月1日：同日夜から始まった空襲（呉空襲）に伴い全焼。"
    ],
    "sources": [
     "S1",
@@ -533,8 +531,8 @@
    ]
   },
   "today": {
-   "ja": "呉駅は広島県呉市にあり、西日本旅客鉄道呉線の駅である。駅ビルには商業施設「クレスト（CREST）」が入居する。",
-   "en": "Kure Station is in Kure, Hiroshima Prefecture, and is a station on the JR West Kure Line. The station building houses a commercial facility called CREST.",
+   "ja": "呉駅は広島県呉市にある西日本旅客鉄道（JR西日本）呉線の駅である。駅ビルには商業施設「クレスト（CREST）」が入居する。",
+   "en": "Kure Station is a station on the Kure Line of JR West in Kure, Hiroshima Prefecture. The station building houses a shopping facility called CREST.",
    "quotes": [
     "呉駅（くれえき）は、広島県呉市宝町にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
     "呉市の中心駅であり、1981年（昭和56年）に開業した駅ビルには商業施設「クレスト（CREST）」が入居する。"
@@ -558,7 +556,7 @@
    ],
    [
     "呉市",
-    112234411
+    112245373
    ]
   ],
   "extra_sources": [
@@ -567,8 +565,8 @@
     "site": "ja.wikipedia.org",
     "title": "呉市",
     "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
-    "revision": 112234411,
-    "revision_time": "2026-12-21T05:47:08Z",
+    "revision": 112245373,
+    "revision_time": "2026-12-22T05:30:20Z",
     "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -582,10 +580,22 @@
   ],
   "dropped": [
    {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "呉市の中心駅の歴史",
+     "quotes": [
+      "呉市の中心駅であり、1981年（昭和56年）に開業した駅ビルには商業施設「クレスト（CREST）」が入居する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
     "kind": "intro",
     "reason": "place name not from a source",
-    "item": "Kure Station is the central station of Kure City. The Kure Naval District opened for business in Kure on July 1, 1889."
+    "item": "Kure, where Kure Station is located, saw the Kure Naval District established on July 1, 1889. In the 1945 Kure air raids, the station building was completely burned down."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q734378",
  "name_ja": "米沢市",
  "name_en": "Yonezawa",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,7 +151,7 @@
   {
    "year": 1955,
    "ja": "米沢市が東置賜郡上郷村を編入する。",
-   "en": "Yonezawa annexes Kamigō Village.",
+   "en": null,
    "quote": "2月1日 - 東置賜郡上郷村を編入。",
    "source": "S2"
   },
@@ -166,7 +166,7 @@
  "highlights": [
   {
    "ja": "伊達政宗は米沢城で生まれた。豊臣政権下で岩出山城へ移封となるまで米沢を支配した。",
-   "en": "A warlord was born at Yonezawa Castle. He ruled Yonezawa until he was transferred to Iwadeyama Castle under the central government then in power.",
+   "en": "Date Masamune was born at Yonezawa Castle. He ruled Yonezawa until he was transferred to Iwadeyama Castle under the Toyotomi regime.",
    "quotes": [
     "「独眼竜」こと伊達政宗は米沢城で生まれ、豊臣政権下で岩出山城（現在の宮城県大崎市）へ移封となるまで米沢を支配した。"
    ],
@@ -206,8 +206,15 @@
    "title_en": "Closure of a local mine"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yonezawa City annexes Kamigō Village."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

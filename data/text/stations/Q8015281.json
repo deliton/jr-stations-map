@@ -2,7 +2,7 @@
  "station_id": "Q8015281",
  "name_ja": "東川口駅",
  "town": "Q387136",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,6 +207,11 @@
    "kind": "timeline",
    "reason": "place name not from a source",
    "item": "The Saitama Rapid Railway station is given a secondary name, Pure Village Higashi-Kawaguchi Nearest Station."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "A secondary station name, meaning the nearest station to the Pure Village development, is set for the Saitama Rapid Railway station."
   }
  ],
  "corrected": [],
@@ -216,51 +221,38 @@
  },
  "story": {
   "title": {
-   "ja": "美園村の仮称から東川口駅へ",
-   "en": "From a Village's Provisional Name to Higashi-Kawaguchi Station",
+   "ja": "武蔵野線の開通と東川口駅の開業",
+   "en": "Opening of the Musashino Line and Higashi-Kawaguchi Station",
    "quotes": [
-    "開業前の仮称は、それ以前の旧村名である美園村や、浦和市下での地区名である「美園」（みその）だった。"
+    "1973年（昭和48年）4月1日 - 武蔵野線が開通し、東川口駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "東川口駅の開業前の仮称は、旧村名の美園村や浦和市下の地区名「美園」（みその）だった。周辺はベッドタウンとして住宅地が開発され、中心街とは別の独立した市街地を形成している。",
+   "en": "Before the station opened, its provisional name came from a former village name and a district name in a former city. The surrounding area is a bedroom community where housing was developed, and it forms an independent urban area separate from the town centre.",
+   "quotes": [
+    "開業前の仮称は、それ以前の旧村名である美園村や、浦和市下での地区名である「美園」（みその）だった。",
+    "周辺はベッドタウンとして住宅地が開発され、中心街とは別の独立した市街地を形成しており、北はさいたま市内に広がる。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "intro": null,
   "today": {
-   "ja": "駅はJR東日本と埼玉高速鉄道の駅で、JR東日本の駅は戸塚一丁目に所在する。駅前には埼玉高速鉄道線のトンネル掘削に用いられたシールドマシンのカッターヘッド（レプリカ）が展示されている。",
-   "en": "The station is shared by JR East and the Saitama Rapid Railway. The JR East station is in Totsuka. In front of the station, a replica cutterhead of the shield machine used to excavate tunnels for the Saitama Rapid Railway Line is on display.",
+   "ja": "東川口駅は埼玉県川口市にある、JR東日本と埼玉高速鉄道の駅である。駅前には、埼玉高速鉄道線のトンネルを掘削する時に用いられたシールドマシンのカッターヘッド（レプリカ）が展示されている。",
+   "en": "Higashi-Kawaguchi Station is in Kawaguchi, Saitama Prefecture, and is served by JR East and a local railway company. In front of the station, a replica of the cutter head of the shield machine used to dig tunnels for the line of that railway company is on display.",
    "quotes": [
-    "JR東日本の駅は戸塚一丁目に、埼玉高速鉄道の駅は東川口一丁目に所在する。",
+    "東川口駅（ひがしかわぐちえき）は、埼玉県川口市にある、東日本旅客鉄道（JR東日本）・埼玉高速鉄道の駅である。",
     "駅前には、埼玉高速鉄道線のトンネルを掘削する時に用いられたシールドマシンのカッターヘッド（レプリカ）が展示されている。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "業務委託駅",
-    "reading": null,
-    "term_en": "Contracted-operation station",
-    "ja": "業務委託駅とは、開業当初の東川口駅が該当した、駅の業務を委託して運営する駅のことである。",
-    "en": "A contracted-operation station is a station whose operations are outsourced to another party. At its opening, Higashi-Kawaguchi Station was one such station.",
-    "quotes": [
-     "開業当初に自動改集札機が試験設置された12駅の一つ。業務委託駅。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "被管理駅",
-    "reading": null,
-    "term_en": "Managed station",
-    "ja": "被管理駅とは、2022年8月1日にJR東日本の東川口駅が移行した駅の区分である。",
-    "en": "A managed station is a category of station that JR East's Higashi-Kawaguchi Station moved into on August 1, 2022.",
-    "quotes": [
-     "8月1日：JR東日本の駅が被管理駅化。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -296,18 +288,7 @@
     "chars": 5744
    }
   ],
-  "dropped": [
-   {
-    "kind": "intro",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "駅の周りは、1962年に旧戸塚村全域と旧大門村の一部の区域が川口市に編入されて以降、川口市の一部となった地域である。",
-     "quotes": [
-      "1962年（昭和37年）5月1日 - 美園村のうち、旧戸塚村全域と旧大門村の一部の区域（差間と行衛）を編入。"
-     ]
-    }
-   }
-  ]
+  "dropped": []
  },
- "retranslated": 1
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q502988",
  "name_ja": "高岡市",
  "name_en": "Takaoka",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -254,7 +254,7 @@
   {
    "year": 1966,
    "ja": "戸出町及び中田町が高岡市に編入される。",
-   "en": "Toide Town and Nakada Town are annexed into Takaoka.",
+   "en": null,
    "quote": "2月10日 - 西礪波郡戸出町及び東礪波郡中田町を編入する。",
    "source": "S2"
   },
@@ -269,7 +269,7 @@
  "highlights": [
   {
    "ja": "2024年1月1日の能登半島地震で、伏木地区を中心に液状化現象や建物の倒壊といった被害が発生した。",
-   "en": "In the Noto Peninsula Earthquake on January 1, 2024, damage such as soil liquefaction and building collapses occurred, mainly in the Fushiki area.",
+   "en": "The Noto Peninsula earthquake of January 1, 2024 causes liquefaction and building collapses, mainly in the Fushiki area.",
    "quotes": [
     "2024年（令和6年）1月1日 - 能登半島地震で富山県では観測史上初めて震度5強を観測。伏木地区を中心に液状化現象や建物の倒壊といった被害が発生。市内各地で断水も発生した。"
    ],
@@ -309,8 +309,23 @@
    "title_en": "Start of Takaoka copperware and lacquerware"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "戸出",
+    "en": "Tode"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tode Town and Nakada Town are annexed into Takaoka."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7862703",
  "name_ja": "東名駅",
  "town": "Q511872",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -206,22 +206,33 @@
   "kana": "とうなえき"
  },
  "story": {
-  "title": null,
-  "intro": {
-   "ja": "東名駅は1931年に宮城電気鉄道の駅として開業した。1958年に無人駅化された後、2011年の東日本大震災で激しく被災した。",
-   "en": "Tōna Station opened in 1931 as a station of a local private railway. It became unstaffed in 1958, and was severely damaged in the 2011 Great East Japan Earthquake.",
+  "title": {
+   "ja": "津波被害と内陸への移設",
+   "en": "Tsunami damage and relocation inland",
    "quotes": [
-    "1931年（昭和6年）12月1日：宮城電気鉄道の駅として開業。",
-    "1958年（昭和33年）10月1日：無人駅化。",
-    "2011年（平成23年）3月11日に発生した東日本大震災（津波）によって激しく被災した。"
+    "2011年（平成23年）3月11日に発生した東日本大震災（津波）によって激しく被災した。",
+    "2015年（平成27年）5月30日に内陸側に移設した新線上へ移転のうえ、営業を再開した。"
    ],
    "sources": [
     "S1"
    ]
   },
+  "intro": {
+   "ja": "東名駅がある野蒜地区は、2011年の津波で壊滅的被害を受けた。",
+   "en": "The district where Tōna Station stands, Nobiru, was devastated by the 2011 tsunami.",
+   "quotes": [
+    "東名駅（とうなえき）は、宮城県東松島市野蒜ケ丘三丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "2011年（平成23年）3月11日に発生した東日本大震災（津波）によって激しく被災した。",
+    "野蒜地区や大曲地区が壊滅的被害を受け、約1,100人が犠牲となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
   "today": {
-   "ja": "東名駅は宮城県東松島市野蒜ケ丘三丁目にあるJR東日本仙石線の駅である。2015年5月30日に内陸に移設した新線上で営業を再開した。",
-   "en": "Tōna Station is a station on the JR East Senseki Line, located in Higashimatsushima City, Miyagi Prefecture.",
+   "ja": "東名駅は宮城県東松島市にあり、東日本旅客鉄道仙石線の駅である。2015年5月30日に内陸側に移設した新線上へ移転して営業を再開した。",
+   "en": "Tōna Station is in Higashimatsushima, Miyagi Prefecture, and is a station on the Senseki Line operated by JR East. On 30 May 2015 it moved onto the new line built on the inland side and resumed operations.",
    "quotes": [
     "東名駅（とうなえき）は、宮城県東松島市野蒜ケ丘三丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
     "2015年（平成27年）5月30日に内陸側に移設した新線上へ移転のうえ、営業を再開した。"
@@ -230,41 +241,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "無人駅",
-    "reading": null,
-    "term_en": "Unstaffed station",
-    "ja": "無人駅とは、1958年に駅が無人駅化されたことを指す語である。",
-    "en": "Unstaffed station refers to a station that was made unstaffed in 1958.",
-    "quotes": [
-     "1958年（昭和33年）10月1日：無人駅化。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "Suica",
-    "reading": null,
-    "term_en": "Suica",
-    "ja": "Suicaは、ICカードの名称であり、東名駅では2003年10月26日から利用が可能となった。",
-    "en": "Suica is the name of an IC card, and it became usable at Tōna Station from October 26, 2003.",
-    "quotes": [
-     "2003年（平成15年）10月26日：ICカード「Suica」の利用が可能となる。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "えきねっとQチケ",
-    "reading": null,
-    "term_en": "Quick-ticket service",
-    "ja": "えきねっとQチケは、東名駅で2024年10月1日からサービスが開始されたサービスである。",
-    "en": "This ticketing service began at Tōna Station on October 1, 2024.",
-    "quotes": [
-     "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -296,19 +273,6 @@
     "chars": 745
    }
   ],
-  "dropped": [
-   {
-    "kind": "title",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "東日本大震災からの復旧と内陸移設",
-     "quotes": [
-      "2011年（平成23年）3月11日に発生した東日本大震災（津波）によって激しく被災した。",
-      "2015年（平成27年）5月30日に内陸側に移設した新線上へ移転のうえ、営業を再開した。"
-     ],
-     "source": "S1"
-    }
-   }
-  ]
+  "dropped": []
  }
 }

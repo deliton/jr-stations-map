@@ -2,7 +2,7 @@
  "town_id": "Q1207921",
  "name_ja": "中区 (名古屋市)",
  "name_en": "Naka Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -41,7 +41,7 @@
   {
    "year": 1921,
    "ja": "隣接する16カ町村が名古屋市に編入される。",
-   "en": "Sixteen neighboring towns and villages are annexed into Nagoya City.",
+   "en": null,
    "quote": "1921年（大正10年）隣接16カ町村を本市に編入",
    "source": "S2"
   }
@@ -69,13 +69,13 @@
   },
   {
    "ja": "1945年に名古屋城天守閣と本丸御殿が空襲により焼失した。",
-   "en": "In 1945, the main tower and Honmaru Palace of Nagoya Castle were destroyed by air raids.",
+   "en": "In 1945, the main keep and Honmaru Palace of Nagoya Castle were destroyed by fire in an air raid.",
    "quotes": [
     "1945年（昭和20年）名古屋城天守閣、本丸御殿等空襲により焼失"
    ],
    "source": "S2",
    "title_ja": "名古屋城の空襲による焼失",
-   "title_en": "Nagoya Castle burned down in air raid"
+   "title_en": "Destruction of Nagoya Castle by air raid"
   },
   {
    "ja": "2026年9月8日の集中豪雨で、区内の道路が多数冠水した。",
@@ -116,6 +116,11 @@
     "ja": "名古屋",
     "en": "Nagoya"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Sixteen neighboring towns and villages are annexed into Nagoya City."
   }
  ],
  "corrected": [],
@@ -131,5 +136,6 @@
    "reason": "title not supported by its text",
    "item": "濃尾大震災の発生"
   }
- ]
+ ],
+ "retranslated": 2
 }

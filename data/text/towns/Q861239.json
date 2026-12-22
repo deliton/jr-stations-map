@@ -2,7 +2,7 @@
  "town_id": "Q861239",
  "name_ja": "山陽小野田市",
  "name_en": "Sanʼyō-Onoda",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,14 +161,14 @@
   {
    "year": 1918,
    "ja": "厚西村が町制を施行して、厚狭町となる。",
-   "en": "One village adopts town status and becomes Asa Town.",
+   "en": "A village is granted town status and becomes a town.",
    "quote": "1918年（大正7年）10月1日 - 厚西村が町制を施行して、厚狭町となる。",
    "source": "S2"
   },
   {
    "year": 1920,
    "ja": "須恵村が町制を施行して、小野田町となる。",
-   "en": "Sue Village adopts town status and becomes Onoda Town.",
+   "en": "Sue village is granted town status and becomes a town.",
    "quote": "1920年（大正9年）4月3日 - 須恵村が町制を施行して、小野田町となる。",
    "source": "S2"
   },
@@ -182,28 +182,28 @@
   {
    "year": 1940,
    "ja": "小野田町と高千帆町が合併し、市制を施行して、小野田市となる。",
-   "en": "Onoda Town and a town merge, adopt city status, and become Onoda City.",
+   "en": "A town and another town merge, gain city status, and become a city.",
    "quote": "1940年（昭和15年）11月3日 - 小野田町と高千帆町が合併し、市制を施行して、小野田市となる。",
    "source": "S2"
   },
   {
    "year": 1948,
    "ja": "生田村が町制を施行して、埴生町となる。",
-   "en": "Shōden Village adopts town status and becomes Habu Town.",
+   "en": "A village is granted town status and becomes a town.",
    "quote": "1948年（昭和23年）6月1日 - 生田村が町制を施行して、埴生町となる。",
    "source": "S2"
   },
   {
    "year": 1956,
    "ja": "厚狭町と埴生町が合併して、山陽町となる。",
-   "en": "Asa Town and Habu Town merge and become a town.",
+   "en": "Two towns merge to form a town.",
    "quote": "1956年（昭和31年）9月30日 - 厚狭町と埴生町が合併して、山陽町となる。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "小野田市と山陽町が合併して、山陽小野田市となる。",
-   "en": "Onoda City and a town merge and become Sanʼyō-Onoda City.",
+   "en": null,
    "quote": "2005年（平成17年）3月22日 - 小野田市と山陽町が合併して、山陽小野田市となる。",
    "source": "S2"
   }
@@ -221,13 +221,13 @@
   },
   {
    "ja": "1943年に宇部市大字東須恵の一部が小野田市へ編入された。",
-   "en": "In 1943, part of Ube City was merged into Onoda City.",
+   "en": "In 1943, part of an area of Ube City was annexed to a city.",
    "quotes": [
     "1943年（昭和18年）9月15日 - 宇部市大字東須恵の一部を小野田市へ編入（丸河内）。"
    ],
    "source": "S2",
    "title_ja": "1943年の東須恵の小野田市編入",
-   "title_en": "Annexation of East Sue to Onoda City in 1943"
+   "title_en": "1943 annexation of part of an area to a city"
   },
   {
    "ja": "1950年に旧高千帆町の分離賛否を問う住民投票が実施された。結果は反対多数であった。",
@@ -237,21 +237,28 @@
    ],
    "source": "S2",
    "title_ja": "1950年の高千帆町分離住民投票",
-   "title_en": null
+   "title_en": "1950 residents' vote on separating a town"
   },
   {
    "ja": "1989年に宇部市大字東須恵の一部が小野田市へ編入された。",
-   "en": "In 1989, part of Ube City was merged into Onoda City.",
+   "en": "In 1989, part of an area of Ube City was annexed to a city.",
    "quotes": [
     "1989年（平成元年）9月1日 - 宇部市大字東須恵の一部を小野田市へ編入（自由ヶ丘）。"
    ],
    "source": "S2",
    "title_ja": "1989年の東須恵の小野田市編入",
-   "title_en": "Annexation of East Sue to Onoda City in 1989"
+   "title_en": "1989 annexation of part of an area to a city"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "A city and a town merge to form Sanʼyō-Onoda City."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7677035",
  "name_ja": "高橋駅",
  "town": "Q877220",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In Takeo, where Takahashi Station is located, the ceramics industry develops after the Bunroku and Keichō Campaigns. From the Meiji period onward, transportation develops with the opening of railways."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "高橋駅",
@@ -238,5 +244,6 @@
     "item": "Takahashi Station is in Takeo, where the ceramics industry developed after the Bunroku-Keichō campaigns. After 1868, the opening of railways developed transportation."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q1203350",
  "name_ja": "白川町",
  "name_en": "Shirakawa",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,7 @@
   {
    "year": 1889,
    "ja": "町村制の施行により加茂郡西白川村、蘇原村、黒川村、佐見村、武儀郡坂ノ東村が成立する。",
-   "en": "With the enforcement of the town and village system, five villages are established, including Sohara Village.",
+   "en": null,
    "quote": "1889年（明治22年）7月1日 - 町村制の施行により加茂郡西白川村、蘇原村、黒川村、佐見村、武儀郡坂ノ東村が成立する。",
    "source": "S2"
   },
@@ -95,7 +95,7 @@
   {
    "year": 1956,
    "ja": "白川町が黒川村、佐見村、蘇原村を合併し、新たに白川町が発足する。",
-   "en": "Shirakawa merges Sohara Village and two other villages, and a new Shirakawa is founded.",
+   "en": null,
    "quote": "1956年（昭和31年）9月30日 - 白川町が黒川村、佐見村、蘇原村を合併し、新たに白川町が発足する。",
    "source": "S2"
   }
@@ -109,7 +109,7 @@
    ],
    "source": "S2",
    "title_ja": "苗木城領主の交代と白川村の反乱",
-   "title_en": null
+   "title_en": "Change of lord of Nagiso Castle and rebellion in Shirakawa Village"
   },
   {
    "ja": "1870年に苗木藩庁が廃仏毀釈により領内の寺院を廃寺とし、黒川村の正法寺などが廃寺となった。",
@@ -122,8 +122,36 @@
    "title_en": "Haibutsu kishaku and temple closures at the Nagiso domain office"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "加茂",
+    "en": "Kamo"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "白川町",
+    "en": "Shirakawa"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "With the enforcement of the town and village system, Nishishirakawa Village, Sohara Village, Kurokawa Village and Sami Village in Kamo, and Sakanohigashi Village in Mugi, are established."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Shirakawa Town merges Kurokawa Village, Sami Village and Sohara Village, and the new Shirakawa Town is launched."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

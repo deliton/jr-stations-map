@@ -2,7 +2,7 @@
  "station_id": "Q7830938",
  "name_ja": "豊浦駅",
  "town": "Q1354284",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,6 +274,19 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "This station opens as Benbe Station."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "弁辺駅",
+    "en": "Benbe Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Opened as Benbe Station and renamed Toyoura Station"
   }
  ],
  "corrected": [],
@@ -305,7 +318,7 @@
   },
   "today": {
    "ja": "豊浦駅は北海道虻田郡豊浦町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。駅周辺は国道からやや離れているため閑散としている。",
-   "en": "Toyoura Station is a station on the Muroran Main Line operated by JR Hokkaido in Toyoura, Hokkaido. The area around the station is somewhat away from the Kokudō, so it is quiet.",
+   "en": "Toyoura Station is a station on the Muroran Main Line of JR Hokkaido in Toyoura Town, Hokkaido. The area around the station is quiet because it is somewhat away from the national highway.",
    "quotes": [
     "豊浦駅（とようらえき）は、北海道虻田郡豊浦町字旭町にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
     "国道からやや離れているため、駅周辺は閑散としている。"
@@ -367,5 +380,5 @@
    }
   ]
  },
- "retranslated": 1
+ "retranslated": 2
 }

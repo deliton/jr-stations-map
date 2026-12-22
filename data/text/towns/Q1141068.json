@@ -2,7 +2,7 @@
  "town_id": "Q1141068",
  "name_ja": "中区 (横浜市)",
  "name_en": "Naka Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -55,7 +55,7 @@
   {
    "year": 1936,
    "ja": "鎌倉郡永野村が中区に編入となる。",
-   "en": "A village is incorporated into Naka-ku.",
+   "en": null,
    "quote": "1936年10月1日 - 鎌倉郡永野村を編入（後に南区として分区、現在の港南区西部）。",
    "source": "S2"
   }
@@ -63,14 +63,14 @@
  "highlights": [
   {
    "ja": "1859年に横浜港が開港し、関内地区が居留地として外国人で栄えた。",
-   "en": "In 1859, the Port of Yokohama opened, and the Kannai area flourished as a foreign settlement filled with foreigners.",
+   "en": "In 1859, Yokohama Port opens, and the foreign settlement in the nearby district thrives with foreign residents.",
    "quotes": [
     "1859年、横浜港が開港する。",
     "関内地区（旧：横浜村）を居留地として外国人で栄え、横浜市の市名のもととなった地域である。"
    ],
    "source": "S2",
    "title_ja": "横浜港の開港と関内の居留地",
-   "title_en": "Yokohama Port opening and Kannai foreign settlement"
+   "title_en": "The opening of Yokohama Port and the foreign settlement in the nearby district"
   },
   {
    "ja": "戦前は絹の貿易で栄え、多くの外国商社が軒を連ねていた。",
@@ -113,9 +113,23 @@
     "quote": "1927年10月1日 - 横浜市の区制施行に伴い誕生。",
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "中",
+    "en": "Naka"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A village in Kamakura is absorbed into Naka Ward."
   }
  ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

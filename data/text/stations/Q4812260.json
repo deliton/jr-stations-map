@@ -2,7 +2,7 @@
  "station_id": "Q4812260",
  "name_ja": "吾桑駅",
  "town": "Q751154",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,14 +140,28 @@
    "reading": null,
    "term_en": "",
    "ja": "吾桑村は、当駅の所在地「吾井郷」と温泉のある「桑田山」を合成して名付けられた、開業当時の村名である。",
-   "en": "Asō Village was the village name at the time the station opened, coined by combining the name of the station's location and the name of a hot spring mountain.",
+   "en": null,
    "quotes": [
     "当駅の所在地「吾井郷」と、温泉のある「桑田山」を合成した開業当時の村名「吾桑村」に由来する。"
    ],
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "吾井郷",
+    "en": "Aigō"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Asō Village was named by combining Aigō, the location of this station, with the mountain with a hot spring, and was the village name at the time the station opened."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "吾桑駅",
@@ -156,7 +170,7 @@
  "story": {
   "title": {
    "ja": "吾桑村から続く駅の歴史",
-   "en": "History of the station from Asō Village",
+   "en": "The station's history continues from Asō Village.",
    "quotes": [
     "当駅の所在地「吾井郷」と、温泉のある「桑田山」を合成した開業当時の村名「吾桑村」に由来する。"
    ],
@@ -177,7 +191,7 @@
   },
   "today": {
    "ja": "吾桑駅は高知県須崎市吾井郷にあり、JR四国土讃線の駅である。駅番号はK16である。",
-   "en": null,
+   "en": "Asō Station is in Susaki City, Kōchi Prefecture, and is a station on the JR Shikoku Dosan Line. Its station number is K16.",
    "quotes": [
     "吾桑駅（あそうえき）は、高知県須崎市吾井郷（あいごう）にある四国旅客鉄道（JR四国）土讃線の駅。駅番号はK16。標高25.8 m。"
    ],
@@ -244,5 +258,6 @@
     "item": "Asō Station is in Aigō, Susaki, Kōchi Prefecture, and is a station on the JR Shikoku Dosan Line. Its station number is K16."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q2584973",
  "name_ja": "紀伊佐野駅",
  "town": "Q823526",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,7 +164,7 @@
  ],
  "about": {
   "ja": "紀伊佐野駅は、和歌山県新宮市にあり、西日本旅客鉄道（JR西日本）紀勢本線の駅である。",
-  "en": "Kii-Sano Station is in Shingu, Wakayama Prefecture, and is a station on the Kisei Main Line of JR West.",
+  "en": "Kii-Sano Station is in Shingu, Wakayama Prefecture, and is a station on the JR West Kisei Main Line.",
   "quotes": [
    "紀伊佐野駅（きいさのえき）は、和歌山県新宮市佐野三丁目にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。"
   ]
@@ -194,7 +194,7 @@
   {
    "year": 1942,
    "ja": "紀伊佐野駅に改称される",
-   "en": "It is renamed Kii-Sano Station.",
+   "en": "Is renamed Kii-Sano Station.",
    "quote": "1942年（昭和17年）4月1日：紀伊佐野駅に改称。",
    "source": "S1"
   },
@@ -272,6 +272,19 @@
     "quote": "この頃、当駅から工場までの専用線が運用開始。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kii-Sano Station is in Shingu, Wakayama Prefecture, on the JR West Kisei Main Line (Kinokuni Line). In the station area, where a paper company's Shingu plant once stood, a supercenter store of a regional supermarket chain now stands."
   }
  ],
  "corrected": [],
@@ -292,7 +305,7 @@
   },
   "intro": {
    "ja": "紀伊佐野駅の周辺は、1913年に佐野村停留場として設置された後、1945年に巴川製紙所新宮工場が操業を開始し、当駅から工場までの専用線が運用された場所である。",
-   "en": "The area around Kii-Sano Station was set up in 1913 as Sano Village Halt. In 1945 the Shingu plant of a paper company began operations, and a dedicated line ran from this station to the plant.",
+   "en": "The area around Kii-Sano Station is where Sano Village halt was set up in 1913. In 1945 a paper company's Shingu plant begins operating, and a private siding runs from this station to the plant.",
    "quotes": [
     "3月1日：新宮鉄道三輪崎 - 勝浦（現・紀伊勝浦）間開業と同時に、佐野村停留場として設置。",
     "1945年（昭和20年）8月：巴川製紙所新宮工場が操業開始。この頃、当駅から工場までの専用線が運用開始。"
@@ -365,5 +378,6 @@
     "item": "Kii-Sano Station is in Shingu, Wakayama Prefecture, and is a JR West station on the Kisei Main Line (Kinokuni Line). Around the station, a supercenter store now stands on the site where the Shingu plant once was."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

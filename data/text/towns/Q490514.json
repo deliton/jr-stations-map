@@ -2,7 +2,7 @@
  "town_id": "Q490514",
  "name_ja": "東淀川区",
  "name_en": "Higashiyodogawa Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -75,7 +75,7 @@
   {
    "year": 1925,
    "ja": "大阪市第二次市域拡張により東淀川区が設置される。",
-   "en": "Higashiyodogawa-ku is established through the second expansion of Ōsaka City's municipal area.",
+   "en": null,
    "quote": "1925年（大正14年）4月1日 大阪市第二次市域拡張により、西成郡中島村・大道村・豊里村・新庄村・西中島町・北中島村・神津町・中津町・豊崎町が大阪市へ編入され、東淀川区を設置（後の分増区などによって、神津町・中津町・豊崎町域は東淀川区域ではなくなっている）。",
    "source": "S2"
   }
@@ -83,23 +83,23 @@
  "highlights": [
   {
    "ja": "中世には江口が神崎川と淀川を経て京都へ向かう川港として栄えていた。",
-   "en": "In the Middle Ages, Eguchi flourished as a river port linking Kyōto through a tributary and a major river.",
+   "en": "In the Middle Ages, a river port in this area flourished as a route by river to Kyoto.",
    "quotes": [
     "中世から江口は、渡辺津などの影響から神崎川 〜 淀川を経て京都へ向かう川港として栄えていた。"
    ],
    "source": "S2",
    "title_ja": "中世の江口の川港",
-   "title_en": "Medieval river port of Eguchi"
+   "title_en": "Medieval river port"
   },
   {
    "ja": "三好政長が建てた江口城がある。",
-   "en": "There was Eguchi Castle, built by a samurai lord.",
+   "en": "A castle built by a warlord stands here.",
    "quotes": [
     "また、三好政長が建てた江口城がある。"
    ],
    "source": "S2",
    "title_ja": "江口城",
-   "title_en": "Eguchi Castle"
+   "title_en": "Castle"
   },
   {
    "ja": "1914年に柴島浄水場が通水を開始した。",
@@ -122,8 +122,23 @@
    "title_en": "Opening of a subway line"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "東淀川区",
+    "en": "Higashi Yodogawa"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Higashi Yodogawa Ward was established through the city's second territorial expansion."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

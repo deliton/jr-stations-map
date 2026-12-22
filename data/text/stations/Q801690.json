@@ -2,7 +2,7 @@
  "station_id": "Q801690",
  "name_ja": "大井町駅",
  "town": "Q11432118",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -482,7 +482,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the Engi-era code, the post station on the Tōkai Road was a place where the Ōi clan settled during the Kamakura period, and the area was called Ōi district. In the Edo period, an execution ground was set up there."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "大井町駅",
@@ -491,23 +497,23 @@
  "story": {
   "title": null,
   "intro": {
-   "ja": "延喜式に東海道の宿駅名として見える大井は、鎌倉時代には大井氏が土着して大井郷と呼ばれた地域である。江戸時代には鈴ヶ森刑場が置かれた。",
-   "en": null,
+   "ja": "大井町は延喜式に東海道の宿駅名として見える地域である。江戸時代には鈴ヶ森刑場が置かれ、1908年に町制を施行して大井町となった。",
+   "en": "Ōi Town is an area that appears in the Engishiki as a post-station name on the old Tōkai road. In the Edo period an execution ground was located there, and in 1908 it gained town status and became Ōi Town.",
    "quotes": [
     "延喜式に東海道の宿駅名として見える。",
-    "鎌倉時代には紀実春が土着して大井氏を名乗り、大井郷と呼ばれた。江戸時代には鈴ヶ森刑場（南大井）が置かれた。"
+    "江戸時代には鈴ヶ森刑場（南大井）が置かれた。",
+    "1908年（明治41年） - 町制を施行して大井町となり、これが駅名に残る。"
    ],
    "sources": [
     "S2"
    ]
   },
   "today": {
-   "ja": "駅は東京都品川区大井一丁目にあり、JR東日本・東急電鉄・東京臨海高速鉄道（TWR）の駅である。JR東日本の駅ビル「アトレ大井町」と「アトレ大井町2」が併設され、駅周辺には品川区の公共施設が集中している。",
-   "en": "The station is in Shinagawa, Tokyo, and serves JR East, Tokyu Railways and Tokyo Waterfront Area Rapid Transit (TWR). Two JR East station buildings are attached to the station, and many Shinagawa public facilities are concentrated around it.",
+   "ja": "駅は品川区大井の東日本旅客鉄道、東急電鉄、東京臨海高速鉄道の駅である。駅周辺には小規模の飲食店が多く立地する。",
+   "en": "The station in Ōi, Shinagawa Ward, is served by JR East, Tokyu, and a rapid transit railway company. Many small restaurants and eateries are located around the station.",
    "quotes": [
-    "大井町駅（おおいまちえき）は、東京都品川区大井一丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京臨海高速鉄道（TWR）の駅である。",
-    "駅周辺には、品川区の公共施設が集中している。",
-    "JR大井町駅中央口に駅ビルの「アトレ大井町」、JR大井町駅東口駅舎に「アトレ大井町2」がそれぞれ併設されている。"
+    "東京都品川区大井一丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京臨海高速鉄道（TWR）の駅である。",
+    "駅周辺には小規模の飲食店が多く立地する。"
    ],
    "sources": [
     "S1"
@@ -515,27 +521,26 @@
   },
   "glossary": [
    {
+    "term_ja": "駅家郷",
+    "reading": null,
+    "term_en": "post-station district",
+    "ja": "和名類聚抄では荏原郡内に駅家郷が存在し、当地に比定される。",
+    "en": "A classical dictionary lists a post-station district here, which is identified with this area.",
+    "quotes": [
+     "和名類聚抄では荏原郡内に駅家郷が存在し、当地に比定される。"
+    ],
+    "source": "S2"
+   },
+   {
     "term_ja": "大井聯絡所",
     "reading": null,
     "term_en": "Ōi liaison office",
-    "ja": "1901年に国鉄東海道本線に開設された大井聯絡所は、1914年に駅に格上げされて大井町駅が開業する前身の施設である。",
-    "en": "The Ōi liaison office was opened on the JNR Tōkaidō Main Line in 1901. In 1914 it was upgraded to a station, and this predecessor facility became Ōimachi Station.",
+    "ja": "1901年3月15日に国鉄東海道本線に開設された施設である。",
+    "en": "A liaison office was opened on the JNR Tōkaidō Main Line on March 15, 1901.",
     "quotes": [
-     "3月15日：国鉄東海道本線に大井聯絡所を開設。",
-     "1914年（大正3年）12月20日：京浜線（京浜東北線の前身）運行開始に伴い、大井聯絡所を駅に格上げし大井町駅が開業する（旅客駅）。"
+     "3月15日：国鉄東海道本線に大井聯絡所を開設。"
     ],
     "source": "S1"
-   },
-   {
-    "term_ja": "大井郷",
-    "reading": null,
-    "term_en": "Ōi district",
-    "ja": "鎌倉時代に紀実春が土着して大井氏を名乗った際に呼ばれた地名である。",
-    "en": "The place name used when a man who settled there in the Kamakura period took the name of the Ōi clan.",
-    "quotes": [
-     "鎌倉時代には紀実春が土着して大井氏を名乗り、大井郷と呼ばれた。"
-    ],
-    "source": "S2"
    }
   ],
   "building": null,
@@ -576,18 +581,22 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "駅周辺の歴史と駅の変遷",
+     "text": "駅の開業と鉄道網の拡大",
      "quotes": [
-      "大井町駅（おおいまちえき）は、東京都品川区大井一丁目にある、東日本旅客鉄道（JR東日本）・東急電鉄・東京臨海高速鉄道（TWR）の駅である。"
+      "1914年（大正3年）12月20日：京浜線（京浜東北線の前身）運行開始に伴い、大井聯絡所を駅に格上げし大井町駅が開業する（旅客駅）。"
      ],
      "source": "S1"
     }
    },
    {
-    "kind": "intro",
-    "reason": "romanized name not from a source reading",
-    "item": "The Ōi, which appears as a post-station name on the old highway in the Engi-era code of laws, was an area where a local clan settled in the Kamakura period and was known as Ōi-gō. In the Edo period, an execution ground was set up there."
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2026,
+     "quote": "2026年（令和8年）3月28日：OIMACHI TRACKSが開業。これに伴いJR東日本の新改札口「トラックス口」が開設される。"
+    }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

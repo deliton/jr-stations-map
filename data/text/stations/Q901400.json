@@ -2,7 +2,7 @@
  "station_id": "Q901400",
  "name_ja": "名寄高校駅",
  "town": "Q820725",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -160,7 +160,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Nayoro City is thought to have been inhabited by people since the Jōmon period. It is also an area where the Ainu people have lived, and where folk traditions about the spirit beings known as Koropokkur remain."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "名寄高校駅",
@@ -264,5 +270,6 @@
     "item": "The Nayoro area is thought to have been inhabited since the Jōmon period. It is also an area where the Ainu people have lived, and it retains folk traditions about tiny spirits from Ainu folklore."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

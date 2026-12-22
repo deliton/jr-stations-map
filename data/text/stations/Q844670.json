@@ -2,7 +2,7 @@
  "station_id": "Q844670",
  "name_ja": "中山駅",
  "town": "Q1203373",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,7 +244,7 @@
  ],
  "about": {
   "ja": "中山駅は、神奈川県横浜市緑区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅である。JR東日本の駅は寺山町に、横浜市営地下鉄の駅は中山に、それぞれ所在する。",
-  "en": "Nakayama Station is a station in Yokohama, Kanagawa Prefecture, operated by JR East and by the Yokohama City Transportation Bureau (Yokohama Municipal Subway). The JR East station is in a nearby town, and the municipal subway station is in Nakayama.",
+  "en": null,
   "quotes": [
    "中山駅（なかやまえき）は、神奈川県横浜市緑区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅。",
    "JR東日本の駅は寺山町に、横浜市営地下鉄の駅は中山に、それぞれ所在する。"
@@ -254,7 +254,7 @@
   {
    "year": 1908,
    "ja": "横浜鉄道の東神奈川 - 八王子間の開通時に中山駅が開業する。",
-   "en": "Nakayama Station opens when the Higashi-Kanagawa - Hachiōji section of a private railway company opens.",
+   "en": "Nakayama Station opens when the section of the Yokohama Railway, a private railway company, between a station in eastern Yokohama and Hachiōji opens.",
    "quote": "横浜鉄道の東神奈川 - 八王子間の開通時に開業。",
    "source": "S1"
   },
@@ -365,7 +365,18 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Nakayama Station is a station of JR East and the Yokohama Municipal Subway in Midori Ward, Yokohama, Kanagawa Prefecture. The JR East station is located in a nearby town, while the Yokohama Municipal Subway station is located in Nakayama."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Nakayama Station is a station of JR East and the Yokohama Municipal Subway in Midori Ward, Yokohama, Kanagawa Prefecture. On JR East's Platform 2, smart platform doors began operation on December 17, 2025."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "中山駅",
@@ -384,7 +395,7 @@
   },
   "intro": {
    "ja": "中山駅がある緑区は、1969年に港北区から分区して成立した区である。",
-   "en": "Midori-ku, where Nakayama Station is located, is a ward that was formed in 1969 when it split off from another ward.",
+   "en": "Midori Ward, where Nakayama Station is located, was established in 1969 when it was split from another Yokohama ward.",
    "quotes": [
     "1969年（昭和44年）10月1日 - 港北区川和支所管内（新治・田奈・川和・中里・山内地区）を緑区とし、港北区より分区して成立。区庁舎は旧港北区川和支所を使用。"
    ],
@@ -394,7 +405,7 @@
   },
   "today": {
    "ja": "中山駅は神奈川県横浜市緑区にあるJR東日本と横浜市営地下鉄の駅である。JR東日本の2番線ホームでは2025年12月17日にスマートホームドアの使用が開始された。",
-   "en": "Nakayama Station is a station of JR East and the Yokohama Municipal Subway in Midori Ward, Yokohama, Kanagawa Prefecture. Smart platform doors began operation on Platform 2 of JR East on December 17, 2025.",
+   "en": null,
    "quotes": [
     "中山駅（なかやまえき）は、神奈川県横浜市緑区にある、東日本旅客鉄道（JR東日本）・横浜市交通局（横浜市営地下鉄）の駅。",
     "2025年（令和7年）12月17日：JR東日本の2番線（横浜線）ホームでスマートホームドアの使用を開始。"
@@ -446,5 +457,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

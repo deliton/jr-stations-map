@@ -2,7 +2,7 @@
  "station_id": "Q6100339",
  "name_ja": "岩宿駅",
  "town": "Q576556",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,7 @@
  ],
  "about": {
   "ja": "岩宿駅は、群馬県みどり市にある、東日本旅客鉄道（JR東日本）両毛線の駅である。開業当時は大間々駅と称した。",
-  "en": "Iwajuku Station is a station on the Ryōmō Line of JR East in Midori, Gunma Prefecture. It was called Ōma Station when it opened.",
+  "en": "Iwajuku Station is a station on the Ryōmō Line operated by JR East in Midori, Gunma Prefecture. When it opened, it was called Ōmama Station.",
   "quotes": [
    "岩宿駅（いわじゅくえき）は、群馬県みどり市笠懸町阿左美にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
    "開業当時は大間々駅（おおままえき）と称した。"
@@ -155,7 +155,7 @@
   {
    "year": 1889,
    "ja": "両毛鉄道の大間々駅として開業する",
-   "en": "Opens as Ōma Station of a private railway company",
+   "en": "Opens as Ōmama Station of a private railway company",
    "quote": "1889年（明治22年）11月20日：両毛鉄道の大間々駅として開業。",
    "source": "S1"
   },
@@ -240,6 +240,11 @@
     "ja": "大間々駅",
     "en": "Ōma Station"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The station site was in a village, about 30 chō away from a town."
   }
  ],
  "corrected": [],
@@ -250,7 +255,7 @@
  "story": {
   "title": {
    "ja": "大間々駅から岩宿駅へ",
-   "en": null,
+   "en": "From Ōmama Station to Iwajuku Station",
    "quotes": [
     "開業当時は大間々駅（おおままえき）と称した。",
     "1911年（明治44年）5月1日：岩宿駅（いわじゅくえき）に改称。"
@@ -355,5 +360,6 @@
     "item": "The station was built in a village about 30 chō from Ōmama Town."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6960220",
  "name_ja": "中三田駅",
  "town": "Q34664",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,33 +205,28 @@
   "kana": "なかみたえき"
  },
  "story": {
-  "title": null,
-  "intro": null,
-  "today": {
-   "ja": "中三田駅は広島市安佐北区白木町大字三田にあるJR西日本芸備線の駅である。駅の周辺には安芸三田郵便局や広島市立三田小学校などがある。",
-   "en": "Nakamita Station is in Asakita Ward, Hiroshima, on the JR West Geibi Line. Nearby are a post office and a city elementary school, among others.",
+  "title": {
+   "ja": "芸備鉄道開業時に開設された駅",
+   "en": "Station opened with the Geibi Railway",
    "quotes": [
-    "中三田駅（なかみたえき）は、広島県広島市安佐北区白木町大字三田にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
-    "安芸三田郵便局",
-    "広島市立三田小学校"
+    "1915年（大正4年）4月28日：芸備鉄道開業時に同路線上に開設。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "特定都区市内制度",
-    "reading": null,
-    "term_en": null,
-    "ja": "特定都区市内制度とは、国鉄（→JR）の制度である。",
-    "en": null,
-    "quotes": [
-     "国鉄（→JR）の特定都区市内制度における「広島市内」の駅となる。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "intro": {
+   "ja": "平安時代には三篠川の中流域に三田郷があった。",
+   "en": "In the Heian period, there was the Sanda district along the middle reaches of the Mitsunoe River.",
+   "quotes": [
+    "平安時代には可部、中野、四日市、水落、大毛寺、今井田柳瀬、勝木などの地域が可部荘で、南原川と根之谷川の間が三入荘、三篠川の中流域に三田郷、戸坂あたりが田門荘があり、祇園近辺に佐東倉敷が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -269,23 +264,16 @@
   ],
   "dropped": [
    {
-    "kind": "title",
-    "reason": "text not supported by quote",
+    "kind": "today",
+    "reason": "quote too short",
     "item": {
-     "text": "芸備線と豪雨災害による運休",
+     "text": "中三田駅は広島市安佐北区白木町にある、西日本旅客鉄道（JR西日本）芸備線の駅である。駅の周辺には安芸三田郵便局、広島市立三田小学校、三田保育所、三篠川がある。",
      "quotes": [
-      "2018年（平成30年）7月6日：豪雨災害により営業休止。"
-     ],
-     "source": "S1"
-    }
-   },
-   {
-    "kind": "intro",
-    "reason": "text not supported by quote",
-    "item": {
-     "text": "中三田駅の周辺は、太田川下流域の山陽道沿いに形成された地域である。",
-     "quotes": [
-      "古代には太田川デルタは未だ形成されておらず、可部付近まで海が入り込んでいたと考えられている。"
+      "中三田駅（なかみたえき）は、広島県広島市安佐北区白木町大字三田にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+      "安芸三田郵便局",
+      "広島市立三田小学校",
+      "三田保育所",
+      "三篠川"
      ]
     }
    },
@@ -294,22 +282,12 @@
     "reason": "term not in quote",
     "item": {
      "term": "鉄穴流し",
-     "text": "鉄穴流しは、たたら製鉄のための砂鉄採取で行なわれた方法である。",
+     "text": "砂鉄採取で行なわれた鉄穴流しは、太田川中流域で盛んであったたたら製鉄のための作業である。",
      "quotes": [
       "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
      ],
      "source": "S2"
     }
-   },
-   {
-    "kind": "glossary",
-    "reason": "place name not from a source",
-    "item": "Special Metropolitan District System"
-   },
-   {
-    "kind": "glossary",
-    "reason": "place name not from a source",
-    "item": "The Special Metropolitan District System is a JNR (now JR) system."
    }
   ]
  }

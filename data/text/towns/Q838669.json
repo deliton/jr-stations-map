@@ -2,7 +2,7 @@
  "town_id": "Q838669",
  "name_ja": "大和高田市",
  "name_en": "Yamatotakada",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,21 +147,21 @@
   {
    "year": 1948,
    "ja": "北葛城郡高田町が市制を施行して大和高田市となる。",
-   "en": "The town becomes the city of Yamatotakada after gaining city status.",
+   "en": null,
    "quote": "1948年（昭和23年）1月1日 - 北葛城郡高田町が市制施行して大和高田市となる。（人口3万1.334人、面積9.9km2、6.395世帯、県内2番目）",
    "source": "S2"
   },
   {
    "year": 1956,
    "ja": "大和高田市が陵西村を編入する。",
-   "en": "Yamatotakada annexes a village.",
+   "en": null,
    "quote": "1956年（昭和31年）9月30日 - 北葛城郡陵西村を編入。",
    "source": "S2"
   },
   {
    "year": 1957,
    "ja": "大和高田市が天満村を編入する。",
-   "en": "Yamatotakada annexes Temma Village.",
+   "en": null,
    "quote": "1957年（昭和32年）3月1日 - 高市郡天満村を編入。",
    "source": "S2"
   }
@@ -179,7 +179,7 @@
   },
   {
    "ja": "1432年に高田城が築城され、当麻為秀が初代高田城主となった。",
-   "en": "In 1432 a castle was built, and a member of the Tōma family became its first lord.",
+   "en": "In 1432, Takada Castle is built, and Taima Tamehide becomes the first lord of Takada Castle.",
    "quotes": [
     "1432年（永享3年）- 高田城築城、当麻為秀が初代高田城主となる。"
    ],
@@ -208,8 +208,33 @@
    "title_en": "Shizuka Gozen and Isono"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大和高田市",
+    "en": "Yamatotakada City"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Takada Town in Kitakatsuragi District becomes Yamatotakada City upon gaining city status."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yamatotakada City annexes Ryōsei Village."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yamatotakada City annexes Tenman Village."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

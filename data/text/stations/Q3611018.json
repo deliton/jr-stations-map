@@ -2,7 +2,7 @@
  "station_id": "Q3611018",
  "name_ja": "備後西城駅",
  "town": "Q857234",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -317,7 +317,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Bingo-Saijō Station is a station on the Geibi Line of West Japan Railway Company (JR West), located in Taisa, Saijō Town, Shōbara City, Hiroshima Prefecture."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "備後西城駅",
@@ -347,7 +353,7 @@
   },
   "today": {
    "ja": "備後西城駅は、広島県庄原市西城町大佐にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
-   "en": "Bingo-Saijō Station is a station on the Geibi Line, operated by JR West, in a town of Shōbara-shi, Hiroshima Prefecture.",
+   "en": null,
    "quotes": [
     "備後西城駅（びんごさいじょうえき）は、広島県庄原市西城町大佐にある、西日本旅客鉄道（JR西日本）芸備線の駅である。"
    ],
@@ -390,5 +396,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

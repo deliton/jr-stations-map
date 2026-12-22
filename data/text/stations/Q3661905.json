@@ -2,7 +2,7 @@
  "station_id": "Q3661905",
  "name_ja": "西大寺駅",
  "town": "Q200078",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,42 +250,19 @@
  },
  "story": {
   "title": null,
-  "intro": null,
-  "today": {
-   "ja": "西大寺駅は岡山市東区西大寺上二丁目にあるJR西日本赤穂線の駅である。2025年6月1日から無人化されている。",
-   "en": "Saidaiji Station is a station on the JR West Akō Line in Higashi Ward, Okayama. It has been unmanned since June 1, 2025.",
+  "intro": {
+   "ja": "西大寺駅の周辺は岡山市東区西大寺地域（旧・西大寺市）の中心である。駅名は近傍の西大寺観音院にちなむ。",
+   "en": "The area around Saidaiji Station is the center of the Saidaiji area of Higashi Ward, Okayama (former Saidaiji City). The station name comes from a nearby temple.",
    "quotes": [
-    "西大寺駅（さいだいじえき）は、岡山県岡山市東区西大寺上二丁目にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
-    "2025年6月1日から無人化された。"
+    "岡山市東区西大寺地域（旧・西大寺市）の中心駅。",
+    "駅名は近傍の西大寺観音院にちなむ。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "被管理駅",
-    "reading": null,
-    "term_en": "managed station",
-    "ja": "東岡山駅（管理駅）の被管理駅である西大寺駅は、管理駅の管理を受ける駅である。",
-    "en": "Saidaiji Station is a managed station under the management of Higashi-Okayama Station (managing station), meaning it is run under the managing station's supervision.",
-    "quotes": [
-     "東岡山駅（管理駅）の被管理駅で、窓口廃止後もしばらく地区駅長が配置されていたが、2025年6月1日から無人化された。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "業務委託駅",
-    "reading": null,
-    "term_en": "contracted-out station",
-    "ja": "業務委託駅とは、1983年に西大寺駅が業務委託駅となったことを指す語である。",
-    "en": "Contracted-out station refers to the status Saidaiji Station gained in 1983, when it became a contracted-out station.",
-    "quotes": [
-     "1983年（昭和58年）7月29日：業務委託駅化。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "today": null,
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -326,34 +303,22 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "岡山市東区西大寺地域の歴史",
+     "text": "吉備の地から岡山の城下町へ",
      "quotes": [
-      "岡山市東区西大寺地域（旧・西大寺市）の中心駅。"
+      "宇喜多直家は1570年（元亀元年）に金光宗高を謀反の疑いありとして切腹させて、岡山城を奪った。"
      ],
-     "source": "S1"
+     "source": "S2"
     }
    },
    {
-    "kind": "intro",
+    "kind": "today",
     "reason": "text not supported by quote",
     "item": {
-     "text": "西大寺駅の周辺は、岡山周辺が農村地帯であった室町時代までを経て、戦国時代以降は岡山の城下町の発展とともに変わってきた地域である。",
+     "text": "岡山市東区にある西日本旅客鉄道赤穂線の駅である。東岡山駅の被管理駅で、2025年6月1日から無人化された。ICカード「ICOCA」の利用が可能である。",
      "quotes": [
-      "岡山周辺は室町時代までは農村地帯で、16世紀には金光氏が小規模な城を築いて拠点にしていた。",
-      "戦国時代に岡山の地の交通の便と土地の広さに目を付けた宇喜多直家は1570年（元亀元年）に金光宗高を謀反の疑いありとして切腹させて、岡山城を奪った。"
+      "岡山市東区西大寺上二丁目にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。",
+      "東岡山駅（管理駅）の被管理駅で、窓口廃止後もしばらく地区駅長が配置されていたが、2025年6月1日から無人化された。"
      ]
-    }
-   },
-   {
-    "kind": "glossary",
-    "reason": "text not supported by quote",
-    "item": {
-     "term": "CTC化",
-     "text": "CTC化とは、2016年に西大寺駅の改札口とホームにLED式発車標が設置された際に行われた工事を指す語である。",
-     "quotes": [
-      "2016年（平成28年）：CTC化に伴い、改札口とホームに設置されたLED式発車標使用開始。"
-     ],
-     "source": "S1"
     }
    }
   ]

@@ -2,7 +2,7 @@
  "station_id": "Q3324370",
  "name_ja": "紀伊宮原駅",
  "town": "Q657843",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,7 +113,7 @@
  ],
  "about": {
   "ja": "紀伊宮原駅は、和歌山県有田市にある、西日本旅客鉄道（JR西日本）紀勢本線の駅である。1925年（大正14年）12月11日に国鉄紀勢西線の駅として開業した。",
-  "en": "Kii-Miyahara Station is a station on the Kisei Main Line operated by JR West, located in Arida, Wakayama Prefecture. It opened on December 11, 1925, as a station on the former JNR line.",
+  "en": "Kii-Miyahara Station is a station on the Kisei Main Line of JR West in Arida, Wakayama Prefecture. On December 11, 1925, it opens as a station on a former JNR line.",
   "quotes": [
    "紀伊宮原駅（きいみやはらえき）は、和歌山県有田市宮原町滝川原にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
    "1925年（大正14年）12月11日：国鉄紀勢西線の駅として開業。"
@@ -172,7 +172,21 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kii-Miyahara Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Arida, Wakayama Prefecture. From June 1, 2021, it becomes an unstaffed station all day."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "紀伊宮原駅",
@@ -258,5 +272,6 @@
     "item": "Kii-Miyahara Station is a station in Arida, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. From June 1, 2021, it becomes an unstaffed station all day."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

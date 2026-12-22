@@ -2,7 +2,7 @@
  "town_id": "Q461020",
  "name_ja": "今治市",
  "name_en": "Imabari",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,7 +125,7 @@
   {
    "year": 1920,
    "ja": "今治町と日吉村が合併して市制施行し、今治市となる",
-   "en": "Imabari Town and Hiyoshi Village merge, gain city status, and become Imabari.",
+   "en": null,
    "quote": "2月11日 - 今治町と日吉村が合併して市制施行、今治市となる。",
    "source": "S2"
   },
@@ -160,7 +160,7 @@
   },
   {
    "ja": "1950年に近見山・糸山などが瀬戸内海国立公園に編入された。",
-   "en": "In 1950, two mountains and other areas were incorporated into Seto Uchiumi National Park.",
+   "en": "In 1950, Chikamiyama and Itoyama and others are incorporated into Setonaikai National Park.",
    "quotes": [
     "5月18日 - 近見山・糸山などが瀬戸内海国立公園に編入される。"
    ],
@@ -179,7 +179,13 @@
    "title_en": "2001 earthquake and upper-5 shaking"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Imabari Town and Hiyoshi Village merge to become Imabari City, which gains city status."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -188,5 +194,6 @@
    "reason": "title not supported by its text",
    "item": "1945年の空襲と市街地の被害"
   }
- ]
+ ],
+ "retranslated": 2
 }

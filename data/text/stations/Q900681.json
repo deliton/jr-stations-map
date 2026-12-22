@@ -2,7 +2,7 @@
  "station_id": "Q900681",
  "name_ja": "大歩危駅",
  "town": "Q990371",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,14 +310,20 @@
    "reading": null,
    "term_en": "Ōboke and Koboke",
    "ja": "大歩危駅と上り方の次駅・小歩危を合わせて呼ぶ名称である。",
-   "en": "The name for Ōboke Station together with Koboke, the next station up-line.",
+   "en": "This is a name that refers to Ōboke Station together with the next station in the up direction, Koboke.",
    "quotes": [
     "その名称から上り方の次駅・小歩危とともに「オオボケ・コボケ」と呼び親しまれており"
    ],
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Gateway to Heike Ochūdo no Sato, Iya Valley"
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "大歩危駅",
@@ -336,7 +342,7 @@
   },
   "intro": {
    "ja": "駅周辺は、平家の落人伝説が残る場所であり、祖谷渓への入口でもある。12世紀後半の屋島の戦いに敗れた平家の落人伝説が残る。",
-   "en": "The area around the station is where legends of Heike refugees remain, and it is also the entrance to a gorge. Legends remain of Heike fugitives who were defeated at the Battle of Yashima in the late 12th century.",
+   "en": "The area around the station is a place where legends of Heike fugitives remain, and it is also the entrance to Iya Valley. Legends of Heike fugitives who lost the Battle of Yashima in the late 12th century remain.",
    "quotes": [
     "当駅周辺は吉野川の渓谷美で知られる大歩危・小歩危があり、平家落人の里やかずら橋のある（秘境）祖谷渓への入口でもある。",
     "12世紀後半の屋島の戦いに敗れた平家の落人伝説が残る。"
@@ -397,5 +403,6 @@
     "item": "Gateway to a Heike Refugee Village and a Mountain Gorge"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

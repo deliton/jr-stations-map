@@ -2,7 +2,7 @@
  "station_id": "Q857446",
  "name_ja": "杉本町駅",
  "town": "Q985702",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,7 +246,7 @@
  ],
  "about": {
   "ja": "杉本町駅は、大阪府大阪市住吉区にある、JR西日本阪和線の駅である。大阪市最南端の鉄道駅である。",
-  "en": "Sugimotochō Station is a station on the Hanwa Line of JR West, located in Sumiyoshi Ward, Osaka, Osaka Prefecture. It is the southernmost railway station in Osaka City.",
+  "en": "Sugimotochō Station is a station on the Hanwa Line of JR West in Sumiyoshi Ward, Osaka, Osaka Prefecture. It is the southernmost railway station in Osaka city.",
   "quotes": [
    "杉本町駅（すぎもとちょうえき）は、大阪府大阪市住吉区杉本三丁目にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
    "大阪市最南端の鉄道駅。"
@@ -270,7 +270,7 @@
   {
    "year": 1940,
    "ja": "南海鉄道の吸収合併により、南海山手線の駅となる。",
-   "en": "Becomes a station on the Nankai Yamate Line following the absorption merger of Nankai Railway.",
+   "en": "Following the absorption merger of a railway company, it becomes a station on a former line.",
    "quote": "1940年（昭和15年）12月1日：南海鉄道への吸収合併により、南海山手線の駅となる。",
    "source": "S1"
   },
@@ -340,7 +340,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In ancient times the area was read Suminoe, it appears in the Man'yōshū, and its history is old. In ancient times the harbor and the shrine that protects it flourished."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "杉本町駅",
@@ -359,7 +365,7 @@
   },
   "intro": {
    "ja": "住吉は古代では「すみのえ」と訓み、万葉集にも登場し、歴史は古い。古代には住吉津とそれを護る住吉大社が栄えた。",
-   "en": "In ancient times Sumiyoshi was read as Suminoe and appears in an ancient poetry anthology, so its history is long. In ancient times Suminoenotsu and the nearby shrine that guarded it flourished.",
+   "en": null,
    "quotes": [
     "住吉は古代では「すみのえ」と訓み、万葉集にも登場し、歴史は古い。",
     "古代には住吉津（すみのえのつ）とそれを護る住吉大社が栄えた。"
@@ -370,7 +376,7 @@
   },
   "today": {
    "ja": "杉本町駅は、大阪府大阪市住吉区にある、西日本旅客鉄道（JR西日本）阪和線の駅である。大阪市最南端の鉄道駅である。",
-   "en": "Sugimotochō Station is a railway station on the Hanwa Line of JR West in Sumiyoshi Ward, Osaka, Osaka Prefecture. It is the southernmost railway station in Osaka City.",
+   "en": "Sugimotochō Station is a station on the Hanwa Line of JR West in Sumiyoshi Ward, Osaka, Osaka Prefecture. It is the southernmost railway station in Osaka city.",
    "quotes": [
     "大阪府大阪市住吉区杉本三丁目にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
     "大阪市最南端の鉄道駅。"
@@ -429,5 +435,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

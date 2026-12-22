@@ -2,7 +2,7 @@
  "station_id": "Q7850300",
  "name_ja": "鶴岡駅",
  "town": "Q734416",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -297,7 +297,7 @@
   {
    "year": 1918,
    "ja": "赤川を挟んだ藤島町大半田に仮駅が開設される",
-   "en": "A temporary station is opened at Handa in Fujishima Town, across the Akagawa.",
+   "en": null,
    "quote": "1918年（大正7年）9月21日：陸羽西線の余目 - 当駅間の開通時に、赤川を挟んだ藤島町大半田に仮駅を開設。",
    "source": "S1"
   },
@@ -367,7 +367,7 @@
   {
    "year": 2024,
    "ja": "余目方面でえきねっとQチケのサービスが開始される",
-   "en": "A mobile ticket service begins for trips toward Amarume.",
+   "en": "In the direction of a nearby station, the online reserved-ticket service starts",
    "quote": "2024年（令和6年）10月1日：余目方面でえきねっとQチケのサービスを開始。",
    "source": "S1"
   },
@@ -381,7 +381,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Across the river, a temporary station opens in Handa, Fujishima Town"
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "鶴岡駅",
@@ -390,7 +396,7 @@
  "story": {
   "title": {
    "ja": "鶴岡駅前地区の再開発",
-   "en": null,
+   "en": "Redevelopment of the area in front of Tsuruoka Station",
    "quotes": [
     "鶴岡駅前再開発事業とは、駅前地区の区域約2.8ヘクタールを3つの施行地区・4つの街区に分け、市施行・民間施行の地区別事業施行とし、1983年（昭和58年）2月に都市計画の決定が告示され、翌年5月には事業計画も告示された。"
    ],
@@ -474,5 +480,6 @@
     "item": "Tsuruoka Station Front District Redevelopment"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

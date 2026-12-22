@@ -2,7 +2,7 @@
  "town_id": "Q22131695",
  "name_ja": "松井田町横川",
  "name_en": "Matsuida-machi Yokokawa",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -73,14 +73,14 @@
   {
    "year": 1954,
    "ja": "松井田町、臼井町、坂本町、西横野村、九十九村、細野村の6町村が合併して横川が碓氷郡松井田町横川となる。",
-   "en": "Matsuida, Sakamoto, Hosono and other towns and villages merge, and Yokokawa becomes Matsuida-machi Yokokawa.",
+   "en": null,
    "quote": "1954年 松井田町、臼井町、坂本町、西横野村、九十九村、細野村の6町村が合併して新たに碓氷郡松井田町横川となる。",
    "source": "S2"
   },
   {
    "year": 2006,
    "ja": "松井田町が安中市と合併して横川が安中市松井田町横川となる。",
-   "en": "Matsuida merges with Annaka, and Yokokawa becomes Annaka, Matsuida-machi Yokokawa.",
+   "en": null,
    "quote": "2006年3月18日 松井田町が安中市と合併し、安中市松井田町横川となる。",
    "source": "S2"
   }
@@ -127,8 +127,28 @@
    "title_en": "Opening of the railway culture village"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "松井田町横川",
+    "en": "Matsuida Machi Yokogawa"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Six towns and villages merge, and Yokogawa becomes Matsuida Machi Yokogawa."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "A town merges with Annaka, and Yokogawa becomes Annaka Matsuida Machi Yokogawa."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

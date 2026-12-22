@@ -2,7 +2,7 @@
  "station_id": "Q6962163",
  "name_ja": "越前たけふ駅",
  "town": "Q877941",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,7 +184,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is made up of fields, farmland and vacant lots. Further east, the district there became the scene of a massacre during the Echizen Ikkō uprising."
+  }
+ ],
  "corrected": [],
  "story": {
   "title": {
@@ -295,5 +301,6 @@
     "item": "The area around the station is a district of fields and vacant lots. Further east, the district of Ajimano became the scene of the Echizen Ikkō-ikki massacre."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

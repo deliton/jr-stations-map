@@ -2,7 +2,7 @@
  "town_id": "Q328067",
  "name_ja": "伊勢市",
  "name_en": "Ise",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -128,21 +128,21 @@
   {
    "year": 1943,
    "ja": "宇治山田市が度会郡大湊町・宮本村・浜郷村を編入する",
-   "en": "The city annexes Ōminato Town and two villages.",
+   "en": "The city absorbs a town and two villages.",
    "quote": "1943年（昭和18年）12月1日 - 宇治山田市が度会郡大湊町・宮本村・浜郷村を編入。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "宇治山田市が度会郡豊浜村・北浜村・城田村・四郷村を編入し、伊勢市に名称を変更する",
-   "en": "The city annexes Toyohama Village, Kitahama Village, and two other villages, and changes its name to Ise City.",
+   "en": null,
    "quote": "1955年（昭和30年）1月1日 - 宇治山田市が度会郡豊浜村・北浜村・城田村・四郷村を編入。宇治山田市の名称を伊勢市に変更する。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "度会郡二見町・小俣町・御薗村と合併し、伊勢市が発足する",
-   "en": "Ise City forms when it merges with Omata Town and two others.",
+   "en": null,
    "quote": "2005年（平成17年）11月1日 - 度会郡二見町・小俣町・御薗村と合併し、改めて伊勢市が発足。",
    "source": "S2"
   }
@@ -189,7 +189,26 @@
    "title_en": "Designated as a national park"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊勢市",
+    "en": "Ise"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The city absorbs four villages and is renamed Ise City."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Merges with two towns and a village to form Ise City."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -198,5 +217,6 @@
    "reason": "title not supported by its text",
    "item": "1940年の参宮者数"
   }
- ]
+ ],
+ "retranslated": 2
 }

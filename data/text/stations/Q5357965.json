@@ -2,7 +2,7 @@
  "station_id": "Q5357965",
  "name_ja": "柳井駅",
  "town": "Q819678",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,7 +310,7 @@
   {
    "year": 1947,
    "ja": "昭和天皇の戦後巡幸で、お召し列車が5分間停車する",
-   "en": "The imperial train stops for five minutes during Emperor Shōwa's postwar tour",
+   "en": "During Emperor Showa's postwar tour, the imperial train stops for five minutes.",
    "quote": "1947年（昭和22年）12月5日：昭和天皇の戦後巡幸。お召し列車が5分間停車し、駅前奉迎が行われる。",
    "source": "S1"
   },
@@ -390,20 +390,10 @@
  },
  "story": {
   "title": null,
-  "intro": {
-   "ja": "柳井駅の周辺は、室町時代に瀬戸内海交易の港町として栄えた場所である。明治維新後も商業都市として発展した。",
-   "en": "The area around Yanai Station flourished as a port town for trade on the nearby inland sea during the Muromachi period. It also developed as a commercial city after the Meiji Restoration.",
-   "quotes": [
-    "室町時代、瀬戸内海交易の港町として栄えた（柳井川沿いの柳井湊）。",
-    "明治維新後も商業都市として発展した。"
-   ],
-   "sources": [
-    "S2"
-   ]
-  },
+  "intro": null,
   "today": {
-   "ja": "柳井駅は山口県柳井市中央二丁目にあり、西日本旅客鉄道（JR西日本）山陽本線の駅である。出口は北側にあり、南側へは地下道で連絡している。",
-   "en": "Yanai Station is in Yanai, Yamaguchi Prefecture, and is a station on the San’yō Main Line of JR West. The exit is on the north side, and the south side is connected by an underground passage.",
+   "ja": "柳井駅は西日本旅客鉄道（JR西日本）山陽本線の駅であり、山口県柳井市にある。出口は北側にあり、南側へは地下道で連絡している。",
+   "en": "Yanai Station is a station on the San’yō Main Line operated by JR West, located in Yanai, Yamaguchi Prefecture. The exit is on the north side, and it connects to the south side by an underground passage.",
    "quotes": [
     "柳井駅（やないえき）は、山口県柳井市中央二丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
     "出口は北側にある。南側へは地下道で連絡している。"
@@ -412,30 +402,7 @@
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "業務委託駅",
-    "reading": null,
-    "term_en": "Outsourced station",
-    "ja": "2022年4月1日に業務委託駅となったことを示す語である。",
-    "en": "A term indicating that the station became an outsourced station on April 1, 2022.",
-    "quotes": [
-     "4月1日：業務委託駅化。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "みどりの窓口",
-    "reading": null,
-    "term_en": "Green Window ticket office",
-    "ja": "2019年2月28日をもって営業を終了したみどりの窓口である。",
-    "en": "The Green Window ticket office that ended operations on February 28, 2019.",
-    "quotes": [
-     "2月28日：この日をもってみどりの窓口の営業を終了。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -474,13 +441,25 @@
     "kind": "title",
     "reason": "text not supported by quote",
     "item": {
-     "text": "柳井駅周辺の歴史と町並み",
+     "text": "柳井駅周辺の歴史",
      "quotes": [
-      "柳井津駅（やないつえき）として開設。"
+      "1897年（明治30年）9月25日：山陽鉄道広島駅 - 徳山駅間開通時に、柳井津駅（やないつえき）として開設。"
      ],
      "source": "S1"
     }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "柳井駅の周辺は、室町時代に瀬戸内海交易の港町として栄えた場所である。明治以降は商業都市として発展した。",
+     "quotes": [
+      "室町時代、瀬戸内海交易の港町として栄えた（柳井川沿いの柳井湊）。",
+      "明治維新後も商業都市として発展した。"
+     ]
+    }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

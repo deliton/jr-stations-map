@@ -2,7 +2,7 @@
  "station_id": "Q10957027",
  "name_ja": "上三緒駅",
  "town": "Q328605",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,7 +125,7 @@
  ],
  "about": {
   "ja": "上三緒駅は、福岡県飯塚市にある、九州旅客鉄道（JR九州）後藤寺線の駅である。駅周辺には住宅地や田畑が広がる。",
-  "en": "Kami-Mio Station is a station on the Gotōji Line of JR Kyushu, in Iizuka, Fukuoka Prefecture. Residential areas and fields spread around the station.",
+  "en": "Kami-Mio Station is a station on the Gotōji Line of JR Kyushu in Iizuka, Fukuoka Prefecture. Residential areas and fields spread around the station.",
   "quotes": [
    "上三緒駅（かみみおえき）は、福岡県飯塚市上三緒にある、九州旅客鉄道（JR九州）後藤寺線の駅である。",
    "県道側には住宅地が、遠賀川側には田や畑が大きく広がる。"
@@ -184,7 +184,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Coal mines were once located near the station. Iizuka became the center of the Chikuhō region, and many coal miners moved there, causing the population to grow rapidly."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "上三緒駅",
@@ -215,7 +221,7 @@
   },
   "today": {
    "ja": "上三緒駅は飯塚市にあるJR九州後藤寺線の駅である。県道側には住宅地が、遠賀川側には田や畑が大きく広がり、住宅地の奥には太陽光発電所がある。",
-   "en": "Kami-Mio Station is a station on the JR Kyushu Gotōji Line in Iizuka City. On the prefectural road side there are residential areas, and on the Ongagawa side rice paddies and fields spread widely. Behind the residential area there is a solar power plant.",
+   "en": "Kami-Mio Station is a station on the Gotōji Line of JR Kyushu in Iizuka. Residential areas spread on the prefectural road side, while rice paddies and fields spread widely on the river side, and a solar power plant lies behind the residential area.",
    "quotes": [
     "上三緒駅（かみみおえき）は、福岡県飯塚市上三緒にある、九州旅客鉄道（JR九州）後藤寺線の駅である。",
     "県道側には住宅地が、遠賀川側には田や畑が大きく広がる。",
@@ -282,5 +288,6 @@
     "item": "The area around the station once had coal mines. Iizuka City became the center of the Chikuhō region, and many coal miners moved in, causing the population to surge."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

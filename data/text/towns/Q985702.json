@@ -2,7 +2,7 @@
  "town_id": "Q985702",
  "name_ja": "住吉区",
  "name_en": "Sumiyoshi Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,21 +125,21 @@
   {
    "year": 1925,
    "ja": "12か町村の大阪市編入に伴い第一次住吉区が発足する",
-   "en": "The First Sumiyoshi-ku is established with the merger of 12 towns and villages into Ōsaka City.",
+   "en": null,
    "quote": "1925年4月1日 - 12か町村が大阪市に編入、第一次住吉区発足。阿倍野町の区役所本庁（現：阿倍野区）のほか、千躰町（現：住吉区）に第一出張所、平野宮町（現：平野区）に第二出張所を置く。",
    "source": "S2"
   },
   {
    "year": 1943,
    "ja": "阿倍野区・東住吉区の分区に伴い第二次住吉区が発足する",
-   "en": "The Second Sumiyoshi-ku is established with the division of two wards.",
+   "en": "The second Sumiyoshi Ward is established as two wards are divided.",
    "quote": "1943年4月1日 - 阿倍野区・東住吉区を分区。一部地域を西成区へ分離。粉浜を住吉区に編入。第二次住吉区発足。旧第一出張所庁舎を区役所とする。",
    "source": "S2"
   },
   {
    "year": 1974,
    "ja": "住之江区の分区に伴い第三次住吉区が発足し、現行区域となる",
-   "en": "The Third Sumiyoshi-ku is established with the division of another ward, and it becomes the current area.",
+   "en": "The third Sumiyoshi Ward is established as a ward is divided, and its current boundaries take effect.",
    "quote": "1974年7月22日 - 住之江区を分区。第三次住吉区が発足し、現行区域となる。",
    "source": "S2"
   }
@@ -153,7 +153,7 @@
    ],
    "source": "S2",
    "title_ja": "古代の住吉津と住吉大社",
-   "title_en": "Ancient Suminoe no Tsu and Sumiyoshi Shrine"
+   "title_en": "Ancient Suminoe no Tsu and a well-known shrine"
   },
   {
    "ja": "中世には住之江殿に南朝の後村上天皇の御座所が約10年間置かれ、南朝の拠点となった。",
@@ -176,8 +176,15 @@
    "title_en": "Park opening in June 1940"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The first Sumiyoshi Ward is established as 12 towns and villages are merged into Osaka City."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

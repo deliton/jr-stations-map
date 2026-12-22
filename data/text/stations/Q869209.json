@@ -2,7 +2,7 @@
  "station_id": "Q869209",
  "name_ja": "上郡駅",
  "town": "Q1155179",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,7 +295,7 @@
   {
    "year": 1893,
    "ja": "上郡村への新停車場設置が兵庫県知事に請願される",
-   "en": "A petition for a new stop in Kamigōri Village is submitted to the governor of Hyōgo Prefecture.",
+   "en": "A request is submitted to the Hyōgo Prefecture governor for a new stop in Kamigōri Village.",
    "quote": "1893年（明治26年）9月18日：大鳥圭介が兵庫県知事に上郡村への新停車場設置を請願。",
    "source": "S1"
   },
@@ -379,7 +379,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is where two post stations were built along an ancient highway. It was newly built as a station on the San'yō Railway during the period from 1868 to 1912."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kamigōri Station is a station in Kamigori, Hyōgo Prefecture, operated by JR West and a local railway company. The San'yō Main Line and the Chizu Line connect at the station."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "上郡駅",
@@ -400,7 +411,7 @@
   },
   "intro": {
    "ja": "駅の周辺は古代山陽道沿いに高田駅家と野磨駅家が造営された地である。明治期には山陽鉄道の駅として新設された。",
-   "en": "The area around the station is where two Ekiya relay stations were built along an ancient highway. In the Meiji period it was newly opened as a station on a former railway company's line.",
+   "en": null,
    "quotes": [
     "白鳳期の7世紀後半には、赤穂郡唯一の古代寺院である與井廃寺が創建される。また、古代山陽道沿いに、掘立柱建物を中心とした初期の形態の駅家である高田駅家と野磨駅家が造営される。",
     "1895年（明治28年）4月4日：山陽鉄道の有年駅 - 三石駅間に当駅が新設され、旅客・貨物の取り扱いを開始。"
@@ -493,5 +504,6 @@
     "item": "Kamigōri Station is a station of JR West and a local private railway in Kamigori, Hyōgo Prefecture. The San'yō Main Line and the Chizu Line connect here."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

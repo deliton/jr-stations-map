@@ -2,7 +2,7 @@
  "town_id": "Q1348675",
  "name_ja": "当別町",
  "name_en": "Tobetsu",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -66,21 +66,21 @@
   {
    "year": 1902,
    "ja": "1902年に石狩郡当別村が発足する。",
-   "en": "1902: Tōbetsu Village is established.",
+   "en": "In 1902, a village is established.",
    "quote": "1902年（明治35年）- 二級町村制施行に伴い石狩郡当別村が発足。",
    "source": "S2"
   },
   {
    "year": 1907,
    "ja": "1907年に一級町村制の施行により石狩郡当別村へ移行する。",
-   "en": "1907: With the enforcement of the first-class town and village system, the area moves to Tōbetsu Village.",
+   "en": null,
    "quote": "1907年（明治40年）- 一級町村制による石狩郡当別村へ移行する。",
    "source": "S2"
   },
   {
    "year": 1947,
    "ja": "1947年に当別村が町制を施行し、当別町となる。",
-   "en": "1947: Tōbetsu Village adopts town status and becomes Tobetsu Town.",
+   "en": "In 1947, the village adopts town status and becomes Tobetsu.",
    "quote": "1947年（昭和22年）5月3日 - 北海道庁が地方公共団体の北海道へ変更。7月1日、当別村が町制を施行し、当別町となる。",
    "source": "S2"
   }
@@ -108,7 +108,7 @@
   },
   {
    "ja": "1872年に伊達邦直が元家臣などとともに当別での開拓を開始した。",
-   "en": "In 1872, Date and his former retainers began development at Tōbetsu.",
+   "en": "In 1872, Date and his former retainers and others begin reclaiming land in the area.",
    "quotes": [
     "1872年（明治05年）- 仙台藩の岩出山領主だった伊達邦直が元家臣などとともに当別での開拓を開始。"
    ],
@@ -127,7 +127,13 @@
    "title_en": "Dam completion in 2012"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1907, under the enforcement of the First-Class Town and Village System, it becomes a village."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -136,5 +142,6 @@
    "reason": "title not supported by its text",
    "item": "1869年の管轄変更"
   }
- ]
+ ],
+ "retranslated": 2
 }

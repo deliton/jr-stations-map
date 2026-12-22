@@ -2,7 +2,7 @@
  "station_id": "Q6345663",
  "name_ja": "門沢橋駅",
  "town": "Q734390",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,7 +104,7 @@
  ],
  "about": {
   "ja": "門沢橋駅は、神奈川県海老名市にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
-  "en": "Kadosawabashi Station is a station on the Sagami Line operated by JR East, located in Ebina, Kanagawa Prefecture.",
+  "en": null,
   "quotes": [
    "門沢橋駅（かどさわばしえき）は、神奈川県海老名市門沢橋二丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。"
   ]
@@ -113,7 +113,7 @@
   {
    "year": 1931,
    "ja": "相模鉄道の門沢橋停留場として開業する。",
-   "en": "Opens as Kadosawabashi Stop of the Sagami Railway.",
+   "en": "Opened as the Kadosawabashi Stop of the Sagami Railway.",
    "quote": "1931年（昭和6年）7月1日：相模鉄道の門沢橋停留場として開業。",
    "source": "S1"
   },
@@ -162,7 +162,18 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kadosawabashi Station is a station on the Sagami Line of JR East in Ebina City, Kanagawa Prefecture."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kadosawabashi Station is located in Ebina City, Kanagawa Prefecture, and is a station on the Sagami Line of JR East. On March 13, 2016, it was made unmanned under the remote management of Hashimoto Station."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "門沢橋駅",
@@ -173,7 +184,7 @@
   "intro": null,
   "today": {
    "ja": "門沢橋駅は神奈川県海老名市にあり、東日本旅客鉄道（JR東日本）相模線の駅である。2016年3月13日に橋本駅の遠隔管理の下で無人化が実施された。",
-   "en": "Kadosawabashi Station is in Ebina, Kanagawa Prefecture, and is a station on the Sagami Line of JR East. On March 13, 2016, it was made unattended under the remote management of Hashimoto Station.",
+   "en": null,
    "quotes": [
     "門沢橋駅（かどさわばしえき）は、神奈川県海老名市門沢橋二丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。",
     "2016年（平成28年）3月13日：橋本駅の遠隔管理の下で無人化を実施。"
@@ -265,5 +276,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

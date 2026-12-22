@@ -2,7 +2,7 @@
  "station_id": "Q5358388",
  "name_ja": "西広島駅",
  "town": "Q34664",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -374,7 +374,26 @@
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "己斐駅",
+    "en": "Koie Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From Koie Station to Nishi-Hiroshima Station"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Nishi-Hiroshima Station opened in 1897 as Koie Station. Before the war, the district in western Hiroshima City was planned to be newly built as a station under the bullet train plan."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "西広島駅",
@@ -487,5 +506,6 @@
     "item": "Nishi-Hiroshima Station opened in 1897 as Koie Station. In the prewar years, the district in the west of Hiroshima City was planned as the site of a new station under the bullet train plan."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

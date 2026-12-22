@@ -2,7 +2,7 @@
  "town_id": "Q374477",
  "name_ja": "足利市",
  "name_en": "Ashikaga",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -153,14 +153,14 @@
   {
    "year": 1954,
    "ja": "足利市が三重村・山前村を編入する",
-   "en": "Ashikaga City annexes Yamamae Village and others.",
+   "en": null,
    "quote": "8月1日 - 三重村・山前村を編入する。",
    "source": "S2"
   },
   {
    "year": 1954,
    "ja": "足利市が北郷村・名草村を編入する",
-   "en": "Ashikaga City annexes Kitagō Village and Nagusa Village.",
+   "en": null,
    "quote": "11月1日 - 北郷村・名草村を編入する。",
    "source": "S2"
   },
@@ -174,7 +174,7 @@
   {
    "year": 1962,
    "ja": "足利市が御厨町・坂西町を編入し、現在の市域が完成する",
-   "en": "Ashikaga City annexes Mikuriya Town and others, and its current city area is completed.",
+   "en": null,
    "quote": "1962年（昭和37年）10月1日 - 御厨町・坂西町を編入。これにより足利郡が消滅。現在の市域が完成する。",
    "source": "S2"
   }
@@ -223,6 +223,21 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Ashikaga City annexes Mie Village and Yamamae Village"
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Ashikaga City annexes Kitago Village and Nagusa Village"
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Ashikaga City annexes Mikuriya Town and Sakanishi Town, completing its present city area"
   }
  ],
  "corrected": [],
@@ -233,5 +248,6 @@
    "reason": "title not supported by its text",
    "item": "足利尊氏と室町幕府の成立"
   }
- ]
+ ],
+ "retranslated": 2
 }

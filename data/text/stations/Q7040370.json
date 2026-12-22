@@ -2,7 +2,7 @@
  "station_id": "Q7040370",
  "name_ja": "西栗栖駅",
  "town": "Q877190",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,7 +193,21 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "てくてく",
+    "en": "Tekuteku"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Nishi-Kurisu Station is located in Shingū, Tatsuno, Hyōgo Prefecture, and is a station on the JR West Kishin Line. At the Nishi-Kurisu Station bus stop, the Tekuteku Bus runs to and from Kamigōri Station and Harima-Shingū Station."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "西栗栖駅",
@@ -284,5 +298,6 @@
     "item": "Nishi-Kurisu Station is in Shingū, Tatsuno City, Hyōgo Prefecture, and is a station on the JR West Kishin Line. The bus stop at Nishi-Kurisu Station serves the local bus service that runs to Kamigōri Station and Harima-Shingū Station."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

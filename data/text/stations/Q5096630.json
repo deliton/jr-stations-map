@@ -2,7 +2,7 @@
  "station_id": "Q5096630",
  "name_ja": "千鳥駅",
  "town": "Q768356",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,14 +165,25 @@
    "reading": null,
    "term_en": "Chidori place name",
    "ja": "千鳥は近隣にある千鳥ヶ池に因んで名付けられた地名である。",
-   "en": "Chidori is a place name taken from a nearby pond.",
+   "en": "Chidori is a place name taken from the nearby Chidori Pond.",
    "quotes": [
     "「千鳥」は近隣にある千鳥ヶ池に因んで名付けられた地名である。"
    ],
    "source": "S1"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Opening of Chidori Station with the development of Chidori Park Town"
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The Mai no Sato area east of Chidori Station was developed on a large scale by the Housing and Urban Development Corporation as \"Chidori Park Town.\" Chidori Station was newly built as part of that development."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "千鳥駅",
@@ -286,5 +297,6 @@
     "item": "The district to the east of Chidori Station was developed on a large scale as \"Chidori Park Town\" by the Housing and Urban Development Corporation. Chidori Station was newly built with that development."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

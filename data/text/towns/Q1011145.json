@@ -2,7 +2,7 @@
  "town_id": "Q1011145",
  "name_ja": "糸島市",
  "name_en": "Itoshima",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,7 +142,7 @@
   {
    "year": 1931,
    "ja": "前原町・波多江村・加布里村が新設合併し、前原町が発足する。",
-   "en": "A town, Hatae Village and Kafuri Village merge to form a new town.",
+   "en": null,
    "quote": "前原町・波多江村・加布里村が新設合併し、改めて前原町が発足。",
    "source": "S2"
   },
@@ -218,9 +218,15 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Maebara Town is established through the merger of Maebara Town, Hatae Village and Kabari Village."
   }
  ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q850359",
  "name_ja": "杵築市",
  "name_en": "Kitsuki",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -142,28 +142,28 @@
   {
    "year": 1898,
    "ja": "立石村が町制施行により立石町となる",
-   "en": "Tateishi Village becomes Tateishi Town upon the implementation of town status.",
+   "en": "A village becomes a town after gaining town status.",
    "quote": "1898年9月27日 【町制施行】立石村 → 立石町",
    "source": "S2"
   },
   {
    "year": 1933,
    "ja": "大内村が杵築町に新設合併する",
-   "en": "Ōuchi Village is newly merged into Kitsuki Town.",
+   "en": "A village is merged with Kitsuki Town in a newly established merger.",
    "quote": "1933年4月1日 【新設合併】大内村 → 杵築町",
    "source": "S2"
   },
   {
    "year": 1938,
    "ja": "中山香村が町制施行により中山香町となる",
-   "en": "Naka-Yamaga Village becomes Naka-Yamaga Town upon the implementation of town status.",
+   "en": "A village becomes a town after gaining town status.",
    "quote": "1938年10月1日 【町制施行】中山香村 → 中山香町",
    "source": "S2"
   },
   {
    "year": 1951,
    "ja": "中山香町・東山香村・上村が新設合併し、山香町となる",
-   "en": "Naka-Yamaga Town and two villages newly merge to form a new town.",
+   "en": null,
    "quote": "1951年4月1日 【新設合併】中山香町・東山香村・上村 → 山香町",
    "source": "S2"
   },
@@ -202,17 +202,29 @@
   },
   {
    "ja": "日出藩の分家、交代寄合旗本木下氏の陣屋が山香町の立石陣屋に置かれた。",
-   "en": "The Kioroshi family, a branch of the Hiji domain and a bannerman of the rotating attendance type, had its government office at Tateishi in the town.",
+   "en": null,
    "quotes": [
     "日出藩の分家、交代寄合旗本木下氏の陣屋が山香町の立石陣屋に置かれた。"
    ],
    "source": "S2",
    "title_ja": "立石陣屋の木下氏",
-   "title_en": "Kioroshi clan at Tateishi magistrate's office"
+   "title_en": "The family of the Tateishi jin'ya"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "A town and two villages merge to form a new town, Yamaka Town."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "A branch family of the Hiji domain, a hatamoto family under rotating attendance, had its jin'ya placed at the Tateishi jin'ya in Yamaka Town."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

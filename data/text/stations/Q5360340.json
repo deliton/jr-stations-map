@@ -2,7 +2,7 @@
  "station_id": "Q5360340",
  "name_ja": "大神駅",
  "town": "Q1184795",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,10 +200,19 @@
   "kana": "おおがえき"
  },
  "story": {
-  "title": null,
+  "title": {
+   "ja": "住民の悲願から開業まで",
+   "en": "From Residents' Long Wish to Opening",
+   "quotes": [
+    "駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
   "intro": {
-   "ja": "大神駅の周辺は、江戸時代には日出藩3万石の城下町として栄えた日出町に含まれる地域である。駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。",
-   "en": "The area around Ōga Station is included in Hiji, which flourished in the Edo period as the castle town of the 30,000-koku Hiji Domain. Requests to build a station began about 30 years before it opened, and it was a long-held wish of residents.",
+   "ja": "大神駅の周辺は、江戸時代に日出藩3万石の城下町として栄えた日出町の大字大神にある。駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。",
+   "en": null,
    "quotes": [
     "江戸時代には日出城があり、日出藩3万石の城下町として栄えた。",
     "駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。"
@@ -213,25 +222,14 @@
     "S2"
    ]
   },
-  "today": {
-   "ja": "大神駅は大分県速見郡日出町大字大神にある、九州旅客鉄道（JR九州）日豊本線の駅である。駅の周辺には大分県立日出養護学校や大分県立日出暘谷高等学校などがある。",
-   "en": "Ōga Station is a station on the Nippō Main Line operated by JR Kyushu, located in Ōga, Hiji, Ōita Prefecture. Around the station are a prefectural special needs school and a prefectural high school.",
-   "quotes": [
-    "大神駅（おおがえき）は、大分県速見郡日出町大字大神にある、九州旅客鉄道（JR九州）日豊本線の駅。",
-    "大分県立日出養護学校",
-    "大分県立日出暘谷高等学校"
-   ],
-   "sources": [
-    "S1"
-   ]
-  },
+  "today": null,
   "glossary": [
    {
     "term_ja": "駅員無配置駅",
     "reading": null,
-    "term_en": "unstaffed station",
-    "ja": "駅員無配置駅とは、駅員が配置されていない駅である。",
-    "en": "An unstaffed station is a station with no station staff assigned.",
+    "term_en": "Unstaffed station",
+    "ja": "駅員無配置駅とは、1986年に駅員が置かれなくなった駅のことである。",
+    "en": "An unstaffed station is a station where no station staff have been posted since 1986.",
     "quotes": [
      "1986年（昭和61年）11月1日：駅員無配置駅となる。"
     ],
@@ -240,22 +238,11 @@
    {
     "term_ja": "簡易委託駅",
     "reading": null,
-    "term_en": "simplified contract station",
-    "ja": "簡易委託駅は、業務委託駅から変更された駅の区分である。",
-    "en": "A simplified contract station is a station category changed from a contracted-service station.",
+    "term_en": "Simplified outsourced station",
+    "ja": "簡易委託駅とは、2022年4月1日に業務委託駅から変更された駅の区分である。",
+    "en": "A simplified outsourced station is a station category that was changed from an outsourced station on April 1, 2022.",
     "quotes": [
      "4月1日：業務委託駅から簡易委託駅へと変更。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "SUGOCA",
-    "reading": null,
-    "term_en": "SUGOCA",
-    "ja": "SUGOCAはICカードの名称であり、2012年12月1日から大神駅で利用が可能となる。",
-    "en": "SUGOCA is the name of an IC card, and it can be used at Ōga Station from December 1, 2012.",
-    "quotes": [
-     "2012年（平成24年）12月1日：ICカード「SUGOCA」の利用が可能となる。"
     ],
     "source": "S1"
    }
@@ -294,15 +281,54 @@
   ],
   "dropped": [
    {
-    "kind": "title",
-    "reason": "text not supported by quote",
+    "kind": "today",
+    "reason": "address below the municipality",
     "item": {
-     "text": "大神基地と駅設置の要請",
+     "text": "大神駅は大分県速見郡日出町大字大神にあり、JR九州日豊本線の駅である。駅の周りには大分県立日出養護学校や大分県立日出暘谷高等学校、大分県立日出総合高等学校などがある。",
      "quotes": [
-      "駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。"
-     ],
-     "source": "S1"
+      "大神駅（おおがえき）は、大分県速見郡日出町大字大神にある、九州旅客鉄道（JR九州）日豊本線の駅。",
+      "大分県立日出養護学校",
+      "大分県立日出暘谷高等学校",
+      "大分県立日出総合高等学校"
+     ]
     }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大神駅",
+     "en": "Ōga Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "日出",
+     "en": "Hiji"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大神",
+     "en": "Ōga"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "日出町",
+     "en": "Hiji Town"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōga Station stands in Ōga, an aza of Hiji Town, which flourished as the castle town of the Hiji domain, worth 30,000 koku, in the Edo period. Requests for a station were made for about 30 years before it opened, and it was a long-held wish of the residents."
    }
   ]
  }

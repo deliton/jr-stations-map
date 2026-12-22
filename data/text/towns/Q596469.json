@@ -2,7 +2,7 @@
  "town_id": "Q596469",
  "name_ja": "諫早市",
  "name_en": "Isahaya",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,7 +180,7 @@
   {
    "year": 1940,
    "ja": "湯江村が町制施行して湯江町となる",
-   "en": "Yue Village becomes Yue Town.",
+   "en": null,
    "quote": "1940年（昭和15年）11月3日 - 【町制施行】湯江村 → 湯江町",
    "source": "S2"
   },
@@ -201,7 +201,7 @@
   {
    "year": 1966,
    "ja": "小長井村が町制施行して小長井町となる",
-   "en": "Konagai Village becomes Konagai Town.",
+   "en": null,
    "quote": "1966年（昭和41年）11月1日 - 【町制施行】小長井村 → 小長井町",
    "source": "S2"
   },
@@ -215,7 +215,7 @@
   {
    "year": 2005,
    "ja": "諫早市と飯盛町、森山町、高来町、小長井町、多良見町が新設合併して諫早市となる",
-   "en": "Isahaya City, Konagai Town and other towns merge to form the new Isahaya City.",
+   "en": "Isahaya City merges with Iimori, Moriyama, Takara, Konagai and Tarami towns to form the new Isahaya City",
    "quote": "2005年（平成17年）3月1日 - 【新設合併】諫早市・飯盛町・森山町・高来町・小長井町・多良見町 → 諫早市（現行）",
    "source": "S2"
   }
@@ -262,7 +262,18 @@
    "title_en": "Nagasaki Highway and a transport hub"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Yue Village becomes Yue Town upon becoming a town"
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Konagai Village becomes Konagai Town upon becoming a town"
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
  "titles_dropped": [
@@ -276,5 +287,6 @@
    "reason": "title not supported by its text",
    "item": "龍造寺家晴の新領主就任"
   }
- ]
+ ],
+ "retranslated": 2
 }

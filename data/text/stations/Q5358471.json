@@ -2,7 +2,7 @@
  "station_id": "Q5358471",
  "name_ja": "天神川駅",
  "town": "Q34664",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,7 +201,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Development of the Ōta River delta and the new construction of Tenjingawa Station"
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "天神川駅",
@@ -286,5 +292,6 @@
     "item": "Development of the Ōta River Delta and the New Tenjingawa Station"
    }
   ]
- }
+ },
+ "retranslated": 2
 }

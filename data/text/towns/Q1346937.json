@@ -2,7 +2,7 @@
  "town_id": "Q1346937",
  "name_ja": "すさみ町",
  "name_en": "Susami",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -56,14 +56,14 @@
   {
    "year": 1955,
    "ja": "周参見町・大都河村・佐本村が合併して、すさみ町が発足する。",
-   "en": "Susami and two other municipalities merge to form Susami.",
+   "en": "A town and two villages merge to form Susami.",
    "quote": "1955年（昭和30年）3月31日 - 周参見町（同日三舞村大字太間川を編入）・大都河村・佐本村が合併して発足。",
    "source": "S2"
   },
   {
    "year": 1959,
    "ja": "江住村が、すさみ町に編入される。",
-   "en": "Esumi Village is absorbed into Susami.",
+   "en": "A village is annexed into Susami.",
    "quote": "1959年（昭和34年）3月25日 - 江住村を編入。",
    "source": "S2"
   }
@@ -90,8 +90,18 @@
    "title_en": "Nankai Trough earthquake information and facility closures"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "すさみちょう",
+    "en": "Susami Town"
+   }
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

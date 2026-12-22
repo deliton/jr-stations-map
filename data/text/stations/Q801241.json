@@ -2,7 +2,7 @@
  "station_id": "Q801241",
  "name_ja": "根岸駅",
  "town": "Q11528091",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -135,7 +135,7 @@
  ],
  "about": {
   "ja": "根岸駅は、神奈川県横浜市磯子区にある駅である。JRの根岸線と、神奈川臨海鉄道の貨物線である本牧線が乗り入れている。",
-  "en": "Negishi Station is a station in Isogo Ward, Yokohama, Kanagawa Prefecture. The JR Negishi Line and a freight line of a local railway company run through it.",
+  "en": null,
   "quotes": [
    "根岸駅（ねぎしえき）は、神奈川県横浜市磯子区東町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・神奈川臨海鉄道の駅である。",
    "JRの根岸線と、神奈川臨海鉄道の貨物線である本牧線が乗り入れている。"
@@ -201,7 +201,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Negishi Station is a station in Isogo Ward, Yokohama, Kanagawa Prefecture. The JR Negishi Line and a freight line operated by another railway company run through it."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "根岸駅",
@@ -212,7 +218,7 @@
   "intro": null,
   "today": {
    "ja": "根岸駅は横浜市磯子区東町にあり、JR東日本・JR貨物・神奈川臨海鉄道の駅である。JR根岸線と神奈川臨海鉄道の本牧線が乗り入れている。2025年4月11日からスマートホームドアの使用を開始している。",
-   "en": "Negishi Station is in Higashi-chō, Isogo Ward, Yokohama, and is a station of JR East, JR Freight and a Kanagawa port railway company. The Negishi Line and another line of the Kanagawa port railway company run into the station. Since April 11, 2025, the station has been using smart platform doors.",
+   "en": "Negishi Station is in Isogo Ward, Yokohama. It is a station of JR East, JR Freight and a freight railway company. The JR Negishi Line and a freight line operated by another railway company run through it. The station is using smart platform doors from April 11, 2025.",
    "quotes": [
     "根岸駅（ねぎしえき）は、神奈川県横浜市磯子区東町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・神奈川臨海鉄道の駅である。",
     "JRの根岸線と、神奈川臨海鉄道の貨物線である本牧線が乗り入れている。根岸線の駅番号はJK 07。",
@@ -301,5 +307,6 @@
     }
    }
   ]
- }
+ },
+ "retranslated": 2
 }

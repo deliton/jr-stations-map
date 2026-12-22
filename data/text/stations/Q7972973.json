@@ -2,7 +2,7 @@
  "station_id": "Q7972973",
  "name_ja": "和多田駅",
  "town": "Q738275",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -141,7 +141,21 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "からつ号",
+    "en": "Karatsugō"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Watada Station is a station on the Chikuhi Line of JR Kyushu in Karatsu, Saga Prefecture. Since March 14, 2015, the station is unstaffed. In front of the station is a bus stop for a local bus company, where a local bus route and the Karatsugō express bus arrive and depart."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "和多田駅",
@@ -315,5 +329,6 @@
     "item": "Watada Station is a station on the JR Kyushu Chikuhi Line in Karatsu City, Saga Prefecture. It has been an unstaffed station since March 14, 2015. In front of the station is a Shōwa Bus stop, where a local bus line and the Karatsu-gō express bus depart and arrive."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

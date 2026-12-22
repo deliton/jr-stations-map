@@ -2,7 +2,7 @@
  "station_id": "Q5332418",
  "name_ja": "越後水沢駅",
  "town": "Q858369",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,7 +196,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area including Tōkamachi has large settlements from the middle Jōmon period and makes flame-pattern pottery."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "越後水沢駅",
@@ -226,7 +232,7 @@
   },
   "today": {
    "ja": "越後水沢駅は、新潟県十日町市にあるJR東日本飯山線の駅である。",
-   "en": "Echigo-Mizusawa Station is a station on the Iiyama Line operated by JR East in Tōkamachi-shi, Niigata Prefecture.",
+   "en": "Echigo-Mizusawa Station is a station on the JR East Iiyama Line in Tōkamachi, Niigata Prefecture.",
    "quotes": [
     "新潟県十日町市馬場甲にある、東日本旅客鉄道（JR東日本）飯山線の駅である。"
    ],
@@ -285,5 +291,6 @@
     "item": "In this region, which includes Tōkamachi, large settlements were built in the middle Jōmon period, and flame-style pottery was made."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

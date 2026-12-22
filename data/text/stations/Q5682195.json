@@ -2,7 +2,7 @@
  "station_id": "Q5682195",
  "name_ja": "服部駅",
  "town": "Q873536",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,7 +158,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hattori Station is in Sōja, Okayama Prefecture, and is a station on the JR West Kibi Line (also known by a nickname based on the folk tale hero Momotarō). A prefectural university is located on the east side of the station, and the station is its nearest one."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "服部駅",
@@ -187,7 +193,7 @@
   },
   "today": {
    "ja": "服部駅は岡山県総社市北溝手にあり、JR西日本吉備線（桃太郎線）の駅である。駅東側には岡山県立大学が位置し、その最寄駅となる。",
-   "en": "Hattori Station is in Sōja-shi, Okayama Prefecture, and is a station on JR West's Kibi Line, which is also known by a nickname. A prefectural university lies to the east of the station, and the station is its nearest station.",
+   "en": null,
    "quotes": [
     "服部駅（はっとりえき）は、岡山県総社市北溝手にある、西日本旅客鉄道（JR西日本）吉備線（桃太郎線）の駅である。",
     "岡山県立大学が駅東側に位置し、その最寄駅となる。"
@@ -232,5 +238,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

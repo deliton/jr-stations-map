@@ -2,7 +2,7 @@
  "station_id": "Q1044085",
  "name_ja": "吉富駅",
  "town": "Q170421",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,7 +216,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yagi District of Yagi Town, where the station is located, was the site of the ancient Tamba provincial capital and has long had close ties to the central government of the ritsuryō state."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "吉富駅",
@@ -320,5 +326,6 @@
     "item": "The station is in Yagi Town, in the Yagi area, which in ancient times was home to the Tamba provincial government office and has long had close ties to the central ritsuryō government."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

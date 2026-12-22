@@ -2,7 +2,7 @@
  "station_id": "Q6862932",
  "name_ja": "南熊本駅",
  "town": "Q199889",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -257,7 +257,21 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "南熊本駅前停留場",
+    "en": "Minami-Kumamoto-ekimae Stop"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From this station, a private railway line once extended. A Kumamoto City tram line's Minami-Kumamoto-ekimae Stop also stood nearby."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "南熊本駅",
@@ -382,5 +396,6 @@
     "item": "The Kumaen Railway had extended from this station. A tram stop, Minami kumamoto ekimae Stop, on a city tram line was also located nearby."
    }
   ]
- }
+ },
+ "retranslated": 2
 }

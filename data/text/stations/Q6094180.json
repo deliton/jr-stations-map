@@ -2,7 +2,7 @@
  "station_id": "Q6094180",
  "name_ja": "板谷駅",
  "town": "Q734378",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,7 +269,13 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "Itaya Station is in a section of Itaya Pass. It opened on May 15, 1899 (Meiji 32) together with the opening of the Ou Minami Line between Fukushima and Yonezawa."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "板谷駅",
@@ -288,7 +294,7 @@
   },
   "intro": {
    "ja": "板谷駅は板谷峠の一区間にある。1899年（明治32年）5月15日に奥羽南線福島 - 米沢間の開通と共に開業した駅である。",
-   "en": "Itaya Station is located in a section of Itaya Pass. It is a station that opened in 1899 (Meiji 32) on May 15, together with the opening of the Fukushima–Yonezawa section of a former railway line.",
+   "en": null,
    "quotes": [
     "板谷峠の一区間であり、当駅から峠駅（米沢方面）にかけて上り坂となっている。",
     "1899年（明治32年）5月15日：奥羽南線福島 - 米沢間開通と共に開業。"
@@ -343,5 +349,6 @@
    }
   ],
   "dropped": []
- }
+ },
+ "retranslated": 2
 }

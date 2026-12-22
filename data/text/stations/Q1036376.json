@@ -2,7 +2,7 @@
  "station_id": "Q1036376",
  "name_ja": "亀戸駅",
  "town": "Q215175",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -385,55 +385,41 @@
   "kana": "かめいどえき"
  },
  "story": {
-  "title": null,
-  "intro": {
-   "ja": "亀戸駅の周辺は、1889年に亀戸村などが発足した南葛飾郡の一角である。1945年の東京大空襲で全焼した。",
-   "en": "The area around Kameido Station was part of a district where Kameido Village and others were established in 1889. It burned down in the Great Tokyo Air Raid of 1945.",
+  "title": {
+   "ja": "下町から都心近くの住宅地へ変貌した駅周辺",
+   "en": "Station area transformed from old downtown into residential area near city center",
    "quotes": [
-    "1889年（明治22年）5月1日 - 市制・町村制施行により、次の市区町村が発足。",
-    "南葛飾郡の中に、亀戸村・大島村・砂村などが（町村制に基づく村として）発足。",
-    "1945年（昭和20年）3月10日：東京大空襲により、全焼。"
-   ],
-   "sources": [
-    "S1",
-    "S2"
-   ]
-  },
-  "today": {
-   "ja": "亀戸駅は東京都江東区亀戸五丁目にあり、JR東日本と東武鉄道の駅である。駅ビル「アトレ亀戸」が併設されている。",
-   "en": "Kameido Station is in Kōtō, Tokyo, and is a station of JR East and Tobu Railway. A station building is attached.",
-   "quotes": [
-    "亀戸駅（かめいどえき）は、東京都江東区亀戸五丁目にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅。",
-    "駅ビル「アトレ亀戸」（2006年〈平成18年〉3月に「エルナード」より改名）が併設されている。"
+    "周辺はいわゆる下町として知られ、また、高度経済成長時代には京浜工業地帯の一翼を担っていた。",
+    "昭和40年代に大工場が広い敷地を求めて郊外へと移転した後、その跡地に住宅団地や学校が整備され、都心に近い住宅地として変貌を遂げた。"
    ],
    "sources": [
     "S1"
    ]
   },
-  "glossary": [
-   {
-    "term_ja": "副都心",
-    "reading": null,
-    "term_en": "sub-center",
-    "ja": "亀戸は、隣町の錦糸町と合わせて「錦糸町・亀戸副都心」として東京都から副都心指定を受けている。",
-    "en": null,
-    "quotes": [
-     "亀戸は、隣町の錦糸町（墨田区錦糸・太平・江東橋）と合わせて「錦糸町・亀戸副都心」として東京都から副都心指定を受けている。"
-    ],
-    "source": "S1"
-   },
-   {
-    "term_ja": "業務委託駅",
-    "reading": null,
-    "term_en": "contracted-out station",
-    "ja": "2020年4月1日にJR東日本の北口が業務委託化され、これに伴い業務委託駅となる。",
-    "en": "On April 1, 2020, the north exit of the JR East station was contracted out, and as a result it became a contracted-out station.",
-    "quotes": [
-     "4月1日：JR東日本の北口が業務委託化。これに伴い、業務委託駅となる。"
-    ],
-    "source": "S1"
-   }
-  ],
+  "intro": {
+   "ja": "周辺は下町として知られ、高度経済成長時代には京浜工業地帯の一翼を担っていた。昭和40年代に大工場が郊外へ移転した後、跡地に住宅団地や学校が整備された。",
+   "en": "The area is known as an old downtown and in the high-growth era it played a part in the Keihin Industrial Zone. After large factories moved to the suburbs in the 1965–1974 period, housing complexes and schools were built on the former sites.",
+   "quotes": [
+    "周辺はいわゆる下町として知られ、また、高度経済成長時代には京浜工業地帯の一翼を担っていた。",
+    "昭和40年代に大工場が広い敷地を求めて郊外へと移転した後、その跡地に住宅団地や学校が整備され、都心に近い住宅地として変貌を遂げた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "亀戸駅はJR東日本と東武鉄道の駅であり、江東区にある。駅ビル「アトレ亀戸」が併設され、北口改札はその1階コンコースに直結している。",
+   "en": "Kameido Station is a station of JR East and Tobu Railway, located in Kōtō. A station building with a shopping complex is attached, and the North Exit ticket gates open directly onto its first-floor concourse.",
+   "quotes": [
+    "亀戸駅（かめいどえき）は、東京都江東区亀戸五丁目にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅。",
+    "駅ビル「アトレ亀戸」（2006年〈平成18年〉3月に「エルナード」より改名）が併設されている。",
+    "2か所あるJRの改札のうち、北口改札はアトレ亀戸の1階コンコースに直結している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
   "building": null,
   "version": 2,
   "model": "claude-haiku-5-5",
@@ -467,21 +453,12 @@
   ],
   "dropped": [
    {
-    "kind": "title",
-    "reason": "text not supported by quote",
+    "kind": "building",
+    "reason": "quote is not about the station building",
     "item": {
-     "text": "亀戸駅の開業と戦災による損壊",
-     "quotes": [
-      "1904年（明治37年）",
-      "3月29日：総武鉄道（現・総武本線）の駅が開業。"
-     ],
-     "source": "S1"
+     "year": 2011,
+     "quote": "10月25日：駅ビル「アトレ亀戸」の第2期リニューアルに伴い、グランドオープン。"
     }
-   },
-   {
-    "kind": "glossary",
-    "reason": "romanized name not from a source reading",
-    "item": "Kameido, together with neighboring Kinshichō, is designated by Tokyo as a sub-center under the name \"Kinshichō-Kameido Subcenter.\""
    }
   ]
  },

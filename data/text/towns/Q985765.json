@@ -2,7 +2,7 @@
  "town_id": "Q985765",
  "name_ja": "西淀川区",
  "name_en": "Nishiyodogawa Ward",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -65,14 +65,14 @@
   {
    "year": 1889,
    "ja": "現在の西淀川区の区域に千船村・稗島村・歌島村・鷺洲村・福村・川北村が発足する",
-   "en": "Kawakita and other villages are established in the area of present-day Nishiyodogawa-ku.",
+   "en": "Several villages are established within the area of the present-day Nishiyodogawa Ward.",
    "quote": "1889年 - 町村制に基づき、現：西淀川区の区域に千船村・稗島村・歌島村・鷺洲村・福村・川北村が発足。",
    "source": "S2"
   },
   {
    "year": 1925,
    "ja": "西成郡の鷺洲町・千船町・稗島町・伝法町・歌島村・福村・川北村が大阪市に編入され、西淀川区が新設発足する",
-   "en": "Kawakita and other towns and villages are incorporated into Ōsaka City, and Nishiyodogawa-ku is newly established.",
+   "en": null,
    "quote": "1925年4月1日の大阪市第二次市域拡張により、西成郡鷺洲町・千船町・稗島町・伝法町・歌島村・福村・川北村が大阪市に編入され、西淀川区が新設発足した。",
    "source": "S2"
   }
@@ -119,8 +119,15 @@
    "title_en": "Number of certified pollution victims"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Several towns and villages are incorporated into Osaka City, and Nishiyodogawa Ward is newly established."
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

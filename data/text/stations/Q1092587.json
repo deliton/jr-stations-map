@@ -2,7 +2,7 @@
  "station_id": "Q1092587",
  "name_ja": "鳴子御殿湯駅",
  "town": "Q385892",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -204,6 +204,19 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "This station opens as Higashi Naruko Station of JNR."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "東鳴子駅",
+    "en": "Higashi Narugoe Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "This station opens as Higashi Narugoe Station of the Japanese National Railways."
   }
  ],
  "corrected": [],
@@ -214,7 +227,7 @@
  "story": {
   "title": {
    "ja": "仙台藩藩主専用の風呂（御殿湯）が置かれた温泉",
-   "en": "Hot spring with a bath reserved for the lord of Sendai Domain",
+   "en": "A hot spring where a bath reserved for the lord of the Sendai domain was placed",
    "quotes": [
     "東鳴子温泉 - 駅名の由来でもある、仙台藩藩主専用の風呂（御殿湯）が置かれた。"
    ],
@@ -319,5 +332,5 @@
    }
   ]
  },
- "retranslated": 1
+ "retranslated": 2
 }

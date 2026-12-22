@@ -2,7 +2,7 @@
  "town_id": "Q847546",
  "name_ja": "佐伯市",
  "name_en": "Saiki",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -97,7 +97,7 @@
   {
    "year": 1875,
    "ja": "塩屋村と大船繋村が合併して佐伯村が成立する。",
-   "en": "Shioya Village and another village merge to form Saeki Village.",
+   "en": "Two villages merge to form Saeki Village.",
    "quote": "明治8年（1875年）3月13日 - 大分県による村落統合にともない、塩屋村と大船繋村が合併して佐伯村（さえきむら）が成立。",
    "source": "S2"
   },
@@ -118,21 +118,21 @@
   {
    "year": 1941,
    "ja": "佐伯町・八幡村・大入島村・西上浦村が合併し、佐伯市が発足する。",
-   "en": "Saiki Town, Yahata Village and two other villages merge, and Saiki City is established.",
+   "en": "Saiki Town and others merge to form the new Saiki City.",
    "quote": "昭和16年（1941年）4月29日 - 佐伯町・八幡村・大入島村・西上浦村が合併し、佐伯市（さいきし）が発足。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "青山村・木立村・下堅田村が編入される。",
-   "en": "Aoyama Village and others are annexed.",
+   "en": "Three villages are annexed.",
    "quote": "昭和30年（1955年）3月31日 - 青山村・木立村・下堅田村を編入。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "宇目町・蒲江町・上浦町・鶴見町・弥生町・直川村・本匠村・米水津村と合併し、新制の佐伯市が発足する。",
-   "en": "Saiki City merges with Tsurumi Town, Yayoi Town, Naokawa Village and others, and the new Saiki City is established.",
+   "en": "Eight towns and villages merge to form the new Saiki City.",
    "quote": "平成17年（2005年）3月3日 - 宇目町・蒲江町・上浦町・鶴見町・弥生町・直川村・本匠村・米水津村と合併し、新制の佐伯市が発足。同時に、南海部郡が消滅した。",
    "source": "S2"
   }
@@ -140,13 +140,13 @@
  "highlights": [
   {
    "ja": "原田理三郎が1805年に日本で初めて椎茸をクヌギに変えた。",
-   "en": "Haruda switched shiitake mushroom cultivation to sawtooth oak for the first time in Japan in 1805.",
+   "en": "In 1805, a local man becomes the first in Japan to switch shiitake cultivation to kunugi.",
    "quotes": [
     "1805年に原田理三郎が日本で初めて椎茸をクヌギに変えたとして資料に残っている。"
    ],
    "source": "S2",
    "title_ja": "原田理三郎と椎茸",
-   "title_en": "A Man Named Haruda and Shiitake"
+   "title_en": "A local man and shiitake"
   },
   {
    "ja": "1934年2月15日に佐伯海軍航空隊の開隊式が行われた。",
@@ -156,17 +156,17 @@
    ],
    "source": "S2",
    "title_ja": "佐伯海軍航空隊の開隊",
-   "title_en": null
+   "title_en": "Opening of Saeki Kaigun Kōkūtai"
   },
   {
    "ja": "1949年に昭和天皇の戦後巡幸があり、佐伯駅にお召し列車が停車した。",
-   "en": "In 1949, Emperor Shōwa made a postwar tour, and the imperial train stopped at Saiki Station.",
+   "en": "In 1949, the Emperor's postwar tour takes place, and the imperial train stops at Saiki Station.",
    "quotes": [
     "1949年（昭和24年）6月7日：昭和天皇の戦後巡幸があり、佐伯駅にお召し列車が停車。"
    ],
    "source": "S2",
    "title_ja": "昭和天皇の戦後巡幸",
-   "title_en": "Emperor Shōwa's Postwar Tours"
+   "title_en": "The Emperor's postwar tour"
   },
   {
    "ja": "1966年に第21回国民体育大会が開催された。",
@@ -179,8 +179,26 @@
    "title_en": "21st National Sports Festival"
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "佐伯村",
+    "en": "Saeki"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "佐伯町",
+    "en": "Saiki"
+   }
+  }
+ ],
  "corrected": [],
  "titles_version": 2,
- "titles_dropped": []
+ "titles_dropped": [],
+ "retranslated": 2
 }

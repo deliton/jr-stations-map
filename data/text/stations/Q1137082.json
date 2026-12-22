@@ -2,7 +2,7 @@
  "station_id": "Q1137082",
  "name_ja": "天童駅",
  "town": "Q385779",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -365,7 +365,13 @@
   }
  ],
  "glossary": [],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tendō was the site where a warrior established a residence in the Nanboku-chō period. In 1831, the domain lord Oda Nobuyoshi entered Tendō, and a domain based in Tendō was established."
+  }
+ ],
  "corrected": [],
  "kana": {
   "name_ja": "天童駅",
@@ -395,7 +401,7 @@
   },
   "today": {
    "ja": "天童駅は山形県天童市にある、JR東日本奥羽本線（山形線）の駅である。山形新幹線の停車駅でもある。",
-   "en": "Tendō Station is in Tendō-shi, Yamagata Prefecture. It is a station on the Ōu Main Line operated by JR East, in the section known locally by another name. It is also a stop for the Shinkansen line that runs to Yamagata.",
+   "en": "Tendō Station is in Tendō, Yamagata Prefecture, and is a station on the Ōu Main Line operated by JR East, including the Yamagata section of the line. It is also a stop for the Shinkansen line to Yamagata.",
    "quotes": [
     "天童駅（てんどうえき）は、山形県天童市本町にある、東日本旅客鉄道（JR東日本）奥羽本線（山形線）の駅である。",
     "山形新幹線の停車駅である。"
@@ -464,5 +470,6 @@
     "item": "Tendō was the site where a person of the Nanboku-chō period built a residence. In 1831, a lord entered Tendō, and a domain based there was established."
    }
   ]
- }
+ },
+ "retranslated": 2
 }
