@@ -1,8 +1,6 @@
 import SwiftUI
 
 struct StationSectionHeader: View {
-    static let mostlyHidden = 0.35
-
     let content: StationContent
     let section: String
     let topInset: CGFloat
@@ -25,12 +23,12 @@ struct StationSectionHeader: View {
                     .padding(.top, topInset)
                     .padding(.trailing, Space.pt16)
             }
-            .onScrollVisibilityChange(threshold: Self.mostlyHidden) { isInView = $0 }
-            .preference(key: ScreenChromeKey.self, value: isDark && isInView ? .dark : nil)
-            .background {
-                if isDark && isInView { LightStatusBar() }
+            .onGeometryChange(for: Bool.self) { [topInset] in
+                $0.frame(in: .global).maxY > topInset / 2
+            } action: {
+                isInView = $0
             }
-            .toolbarColorScheme(isDark && isInView ? .dark : nil, for: .navigationBar)
+            .preference(key: DarkHeaderKey.self, value: isDark && isInView)
     }
 
     @ViewBuilder private var header: some View {

@@ -1,10 +1,10 @@
 import SwiftUI
 
-struct ScreenChromeKey: PreferenceKey {
-    static let defaultValue: JRIconButtonKind? = nil
+struct DarkHeaderKey: PreferenceKey {
+    static let defaultValue = false
 
-    static func reduce(value: inout JRIconButtonKind?, nextValue: () -> JRIconButtonKind?) {
-        value = nextValue() ?? value
+    static func reduce(value: inout Bool, nextValue: () -> Bool) {
+        value = value || nextValue()
     }
 }
 
@@ -15,10 +15,15 @@ struct ScreenChrome: ViewModifier {
     func body(content: Content) -> some View {
         content
             .toolbar(.hidden, for: .navigationBar)
-            .overlayPreferenceValue(ScreenChromeKey.self, alignment: .topLeading) { preferred in
-                JRIconButton(icon: .back, label: "戻る", kind: preferred ?? kind, action: router.back)
+            .overlayPreferenceValue(DarkHeaderKey.self, alignment: .topLeading) { isDark in
+                JRIconButton(icon: .back, label: "戻る", kind: isDark ? .dark : kind, action: router.back)
                     .padding(.horizontal, Space.pt16)
                     .accessibilityIdentifier("screen.back")
+                    .background {
+                        if isDark {
+                            LightStatusBar()
+                        }
+                    }
             }
     }
 }

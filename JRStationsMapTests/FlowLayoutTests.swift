@@ -27,7 +27,9 @@ struct FlowLayoutTests {
             Text(verbatim: "Higashi-Komoro Station").font(.system(size: 38))
             Text(verbatim: "東小諸駅").font(.system(size: 24))
         }
-        let image = try #require(ImageRenderer(content: name.frame(maxWidth: 200)).uiImage)
+        let renderer = ImageRenderer(content: name)
+        renderer.proposedSize = ProposedViewSize(width: 200, height: nil)
+        let image = try #require(renderer.uiImage)
         #expect(image.size.width <= 200)
     }
 

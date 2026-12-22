@@ -67,20 +67,24 @@ final class HistoryScreenUITests: XCTestCase {
     }
 
     @MainActor
-    func testTheClockIsReadableOverTheDarkHeaderAndTheLightPage() throws {
+    func testTheClockStaysReadableWhileTheDarkHeaderIsUnderIt() throws {
         let app = kyotoHistory()
         settle()
-        let header = try StatusBarPixels.onScreen()
-        XCTAssertGreaterThan(header.dark, 0.8, "dark header \(header)")
-        XCTAssertGreaterThan(header.light, 0.01, "light clock \(header)")
+        let whole = try StatusBarPixels.onScreen()
+        XCTAssertGreaterThan(whole.dark, 0.8, "dark header \(whole)")
+        XCTAssertGreaterThan(whole.light, 0.01, "light clock \(whole)")
         AppLaunch.attach(app, named: "Clock over the History header", to: self)
 
-        app.swipeUp()
-        app.swipeUp()
+        let sections = app.buttons["History"]
+        let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.8))
+        let end = start.withOffset(CGVector(dx: 0, dy: 120 - sections.frame.minY))
+        start.press(forDuration: 0.1, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 0.3)
         settle()
-        let page = try StatusBarPixels.onScreen()
-        XCTAssertGreaterThan(page.light, 0.5, "light page \(page)")
-        XCTAssertGreaterThan(page.dark, 0.01, "dark clock \(page)")
+        XCTAssertTrue((80...180).contains(sections.frame.minY), "header bottom at \(sections.frame.minY)")
+        let last = try StatusBarPixels.onScreen()
+        XCTAssertGreaterThan(last.dark, 0.8, "dark header \(last)")
+        XCTAssertGreaterThan(last.light, 0.01, "light clock \(last)")
+        AppLaunch.attach(app, named: "Clock over the end of the History header", to: self)
     }
 
     @MainActor

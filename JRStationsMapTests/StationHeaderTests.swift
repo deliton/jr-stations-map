@@ -28,13 +28,16 @@ struct StationHeaderTests {
     }
 
     @Test(arguments: [Segment.overview.id, Segment.history.id, Segment.explore.id])
-    func everySectionRendersItsHeaderUnderTheButtons(section: String) async throws {
+    func theClockTurnsLightOnlyOverTheHistoryHeader(section: String) async throws {
         let store = try StationLibrary.bundled()
         let content = try #require(try await StationContent.load(id: StationScreenTests.kyoto, from: store))
         let window = try Host.show(
             StationOverview(content: content, isAnimated: false, section: section).screenChrome().environment(Router())
         )
         try await Host.settle()
+        let covers = window.windowScene?.windows.filter { $0.rootViewController is LightStatusBarController } ?? []
+        #expect(covers.contains { !$0.isHidden } == (section == Segment.history.id))
+        window.rootViewController = nil
         window.isHidden = true
     }
 
