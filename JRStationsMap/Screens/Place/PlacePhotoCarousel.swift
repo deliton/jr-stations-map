@@ -52,6 +52,7 @@ struct PlacePhotoCarousel: View {
                 .accessibilityLabel(Text(label))
                 .accessibilityAdjustableAction(adjust)
                 .accessibilityIdentifier("place.photos")
+                .contentShape(.accessibility, Rectangle())
             if photos.count > 1 {
                 PlacePhotoThumbs(photos: photos, selection: pageBinding)
             }
@@ -128,6 +129,7 @@ struct PlacePhotoThumb: View {
         .accessibilityLabel(Text("写真\(index + 1)枚目（全\(total)枚）"))
         .accessibilityAddTraits(isSelected ? .isSelected : [])
         .accessibilityIdentifier("place.photo.\(index)")
+        .contentShape(.accessibility, Rectangle())
     }
 
     private var isSelected: Bool { index == selection }

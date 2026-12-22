@@ -19,6 +19,7 @@ struct PlacePhotoLayoutTests {
     struct Shown {
         let size: CGSize
         let row: Row?
+        let scrollFrames: [CGRect]
     }
 
     static func scrollViews(in view: UIView) -> [UIScrollView] {
@@ -58,7 +59,8 @@ struct PlacePhotoLayoutTests {
         try await waitForDownloads(Set(photos.map(\.url)).count, in: store)
         try await Host.settle()
         let root = try #require(window.rootViewController?.view)
-        let shown = Shown(size: size.value, row: Self.row(in: root))
+        let frames = Self.scrollViews(in: root).map { $0.convert($0.bounds, to: nil) }
+        let shown = Shown(size: size.value, row: Self.row(in: root), scrollFrames: frames.filter { !$0.isEmpty })
         window.isHidden = true
         return shown
     }
@@ -93,12 +95,26 @@ struct PlacePhotoLayoutTests {
         #expect(Self.isClose(shown.size, Self.screenWidth, height), "\(shown.size)")
     }
 
-    @Test(arguments: [1, 5, 8])
-    func thePlacePageStaysAsWideAsTheScreen(count: Int) async throws {
-        let content = PlacePhotoSample.content(Array(PlacePhotoSample.mixed.prefix(count)))
-        let shown = try await show(
-            PlaceOverview(content: content, isAnimated: false, showsMap: false), loading: content.place.photos)
-        #expect(abs(shown.size.width - Self.screenWidth) < 0.5, "\(shown.size)")
+    @Test(arguments: [2, 5])
+    func everyPageOfTheBigPhotoFillsItsBoxAndNoMore(count: Int) async throws {
+        let photos = PlacePhotoSample.photos(Array(PlacePhotoSample.mixed.prefix(count)))
+        let shown = try await show(PlacePhotoCarousel(photos: photos), loading: photos)
+        let pages = try #require(shown.scrollFrames.first { $0.height > 100 }, "\(shown.scrollFrames)")
+        #expect(Self.isClose(pages.size, Self.screenWidth, Self.bigPhotoHeight), "\(shown.scrollFrames)")
+    }
+
+    @Test(arguments: ["Q11592098", "Q5771293"])
+    func theWholePlaceScreenStaysInsideTheWindow(id: String) async throws {
+        let library = try StationLibrary.bundled()
+        let photos = try #require(try await library.place(id: id)?.photos)
+        #expect(photos.count == 5)
+        let page = NavigationStack { PlaceScreen(id: id, isAnimated: false) }.environment(\.stationStore, library)
+        let shown = try await show(page, loading: photos)
+        let screen = try #require(shown.scrollFrames.first)
+        #expect(abs(screen.minX) < 0.5, "\(shown.scrollFrames)")
+        for frame in shown.scrollFrames {
+            #expect(frame.width < Self.screenWidth + 0.5, "\(shown.scrollFrames)")
+        }
     }
 
     @Test(arguments: [(0, 0.0), (3, 130.5), (7, 351.0)])

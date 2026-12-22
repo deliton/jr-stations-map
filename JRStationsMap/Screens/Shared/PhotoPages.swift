@@ -5,6 +5,10 @@ struct PhotoPages: View {
     @Binding var selection: Int
 
     var body: some View {
+        Color.clear.overlay { pages }
+    }
+
+    @ViewBuilder private var pages: some View {
         if photos.count > 1 {
             TabView(selection: $selection) {
                 ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
