@@ -21,7 +21,7 @@ final class MapLocator {
     private var glide: Animation?
 
     init() {
-        position = .region(MapProbe.start ?? StationMapDefaults.start)
+        position = .region(StationMapDefaults.start)
     }
 
     func update(_ fix: UserFix?, store: (any StationStore)?, picker: MapSelectionModel) async {
