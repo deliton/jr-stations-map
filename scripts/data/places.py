@@ -1,5 +1,5 @@
 import admin
-import commons
+import gallery
 import nearby
 import osm
 import place_rules
@@ -95,7 +95,7 @@ def places_query(
     return f"""SELECT ?p (SAMPLE(?ja) AS ?nameJa) (SAMPLE(?en) AS ?nameEn) (SAMPLE(?formal) AS ?formalJa)
   (SAMPLE(?kana) AS ?nameKana) (SAMPLE(?descJa) AS ?summaryJa) (SAMPLE(?descEn) AS ?summaryEn)
   (SAMPLE(?coord) AS ?location) (SAMPLE(?site) AS ?website)
-  (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo)
+  (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo) (SAMPLE(?commons) AS ?commonsCategory)
   (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage) (COUNT(?treasure) AS ?nationalTreasure)
   (GROUP_CONCAT(DISTINCT STRAFTER(STR(?part), "entity/"); separator=" ") AS ?parts)
 WHERE {{
@@ -125,6 +125,7 @@ WHERE {{
   }}
   OPTIONAL {{ ?p p:P2048/psn:P2048/wikibase:quantityAmount ?height }}
   OPTIONAL {{ ?p wdt:P18 ?image }}
+  OPTIONAL {{ ?p wdt:P373 ?commons }}
   OPTIONAL {{ ?p wdt:P856 ?site }}
   {structure_parts(groups.get("structures"))}
   {heritage_filter("world", heritage["world_heritage"], heritage["world_heritage"][:1])}
@@ -166,6 +167,7 @@ def parse_place(binding: dict, category: str) -> dict:
         "summary_ja": value(binding, "summaryJa"),
         "summary_en": value(binding, "summaryEn"),
         "photo": photo_file(value(binding, "photo")),
+        "commons_category": value(binding, "commonsCategory"),
         "sitelinks": int(number(binding, "sitelinks") or 0),
         "website": osm.web_address(value(binding, "website")),
         "parts": (value(binding, "parts") or "").split(),
@@ -211,7 +213,7 @@ def with_city(places: list[dict], request=request_json) -> list[dict]:
 
 
 def kept(place: dict) -> dict:
-    return {key: item for key, item in place.items() if key not in ("photo", "sitelinks", "parts")}
+    return {key: item for key, item in place.items() if key not in ("photo", "commons_category", "sitelinks", "parts")}
 
 
 def candidates_of(request, osm_request) -> list[dict]:
@@ -219,14 +221,11 @@ def candidates_of(request, osm_request) -> list[dict]:
     return found + osm.places(found, osm_request)
 
 
-def collect(shown: list[dict], lines: list[dict], request=None) -> dict[str, list[dict]]:
+def collect(shown: list[dict], lines: list[dict], request=None, previous: list[dict] = ()) -> dict[str, list[dict]]:
     wikidata_request = request or request_json
     candidates = candidates_of(wikidata_request, request)
     links = nearby.link(shown, lines, candidates)
     linked = {row["place_id"] for row in links}
     places = with_city([place for place in candidates if place["id"] in linked], wikidata_request)
-    found = commons.fetch_photos([place["photo"] for place in places if place["photo"]], request=wikidata_request)
-    photos = [
-        {**found[place["photo"]], "owner_id": place["id"], "position": 0} for place in places if place["photo"] in found
-    ]
+    photos = gallery.collect(places, gallery.PLACE, request, previous)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}

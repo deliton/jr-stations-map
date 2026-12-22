@@ -1,4 +1,5 @@
 import argparse
+import collections
 import datetime
 import os
 import sys
@@ -9,6 +10,7 @@ import build_db
 import commons
 import dataset
 import diff
+import gallery
 import history
 import line_rules
 import lines
@@ -57,11 +59,26 @@ def photo_rows(stations: list[dict], found: dict[str, dict]) -> list[dict]:
     return rows
 
 
-def counts(stations: list[dict], with_photo: set[str], on_line: set[str], with_others: set[str]) -> dict[str, int]:
+def station_photos(stations: list[dict], request=None, previous: list[dict] = ()) -> list[dict]:
+    hidden = [station for station in stations if not is_shown(station)]
+    found = commons.fetch_photos(
+        [station["photo"] for station in hidden if station["photo"]], request or commons.throttled
+    )
+    shown = gallery.collect([station for station in stations if is_shown(station)], gallery.STATION, request, previous)
+    by_owner: dict[str, list[dict]] = {}
+    for row in photo_rows(hidden, found) + shown:
+        by_owner.setdefault(row["owner_id"], []).append(row)
+    return [row for station in stations for row in by_owner.get(station["id"], [])]
+
+
+def counts(
+    stations: list[dict], with_photo: dict[str, int], on_line: set[str], with_others: set[str]
+) -> dict[str, int]:
     result = {"stations": len(stations), "open": sum(s["status"] == "open" for s in stations)}
     for name, test in COVERAGE_FIELDS.items():
         result[name] = sum(1 for s in stations if test(s))
     result["photo"] = sum(1 for s in stations if s["id"] in with_photo)
+    result["photos"] = sum(with_photo.get(s["id"], 0) for s in stations)
     result["shown_on_a_line"] = sum(1 for s in stations if is_shown(s) and s["id"] in on_line)
     result["shown_with_other_lines"] = sum(1 for s in stations if is_shown(s) and s["id"] in with_others)
     return result
@@ -86,13 +103,13 @@ def place_counts(stations: list[dict], links: list[dict], categories: dict[str, 
     return result
 
 
-def with_places(new: dict, request) -> dict:
+def with_places(new: dict, request, previous: list[dict]) -> dict:
     shown = [station for station in new["stations"] if is_shown(station)]
-    return new | places.collect(shown, new["lines"], request)
+    return new | places.collect(shown, new["lines"], request, previous)
 
 
 def coverage(new: dict) -> dict[str, dict[str, int]]:
-    with_photo = {p["owner_id"] for p in new["photos"]}
+    with_photo = collections.Counter(p["owner_id"] for p in new["photos"])
     with_others = {row["station"] for row in new["other_lines"]}
     shaped = {shape["line"] for shape in new["line_shapes"]}
     categories = {place["id"]: place["category"] for place in new["places"]}
@@ -131,8 +148,15 @@ def located(stations: list[dict], locate: n03.Locate | None) -> list[dict]:
 
 
 def collect(
-    sections: list[dict], others: list[dict] = (), request=None, features: list[dict] = (), locate=None
+    sections: list[dict],
+    others: list[dict] = (),
+    request=None,
+    features: list[dict] = (),
+    locate=None,
+    *,
+    previous: dict | None = None,
 ) -> dict:
+    previous = previous or {}
     options = {"request": request} if request else {}
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
@@ -151,8 +175,8 @@ def collect(
     raw["admin"] = located(stations, locate)
     names = n03.fetch_names(request or request_json) if raw["admin"] else {}
     stations = with_place(lines.with_codes(stations, raw["codes"]), raw["admin"], names)
-    found = commons.fetch_photos([s["photo"] for s in stations if s["photo"]], **options)
-    new = {"operators": operators, "stations": stations, "photos": photo_rows(stations, found), **raw}
+    photos = station_photos(stations, request, previous.get("photos", []))
+    new = {"operators": operators, "stations": stations, "photos": photos, **raw}
     known = {s["id"] for s in stations}
     moved = history.redirects(popular.endpoints(definitions) - known, request or request_json)
     new["lines"], new["popular_missing"] = lines.derive(
@@ -162,7 +186,7 @@ def collect(
     new["line_shapes"] = shapes.match(new["lines"], sections, coords)
     found = transfers.other_lines(stations, list(others), new["interchanges"])
     new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
-    new = with_places(new, request)
+    new = with_places(new, request, previous.get("place_photos", []))
     new["coverage"] = coverage(new)
     return new
 
@@ -244,8 +268,10 @@ def main(argv: list[str] | None = None) -> int:
     edition, content = mlit.latest(int(args.today[:4]))
     areas, locate = n03.locator(int(args.today[:4]))
     features = mlit.jr_stations(content)
-    new = collect(mlit.jr_sections(content), mlit.other_stations(content), features=features, locate=timed(locate))
-    old = dataset.load(args.data)["stations"]
+    loaded = dataset.load(args.data)
+    sections, others = mlit.jr_sections(content), mlit.other_stations(content)
+    new = collect(sections, others, features=features, locate=timed(locate), previous=loaded)
+    old = loaded["stations"]
     new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
     new["areas_edition"] = areas
     changed, text = refresh(args.data, args.database, args.today, new, edition)

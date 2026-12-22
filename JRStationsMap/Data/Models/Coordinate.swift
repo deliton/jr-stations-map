@@ -4,6 +4,10 @@ struct Coordinate: Hashable, Sendable {
     let latitude: Double
     let longitude: Double
 
+    func reach(ofDegrees span: Double) -> Double {
+        meters(to: Coordinate(latitude: latitude, longitude: longitude + span))
+    }
+
     func meters(to other: Coordinate) -> Double {
         let radius = 6_371_000.0
         let lat1 = latitude * .pi / 180

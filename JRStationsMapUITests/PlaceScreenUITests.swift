@@ -42,14 +42,12 @@ final class PlaceScreenUITests: XCTestCase {
         XCTAssertTrue(app.buttons["place.website"].exists)
         XCTAssertTrue(AppLaunch.element(in: app, "place.stats").exists)
         AppLaunch.attach(app, named: "Tō-ji", to: self)
-        let credits = app.buttons["place.credits"]
-        for _ in 0..<5 where !credits.isHittable {
-            app.swipeUp()
-        }
-        XCTAssertTrue(credits.isHittable)
+        let list = AppLaunch.openCredits(in: app)
         XCTAssertTrue(AppLaunch.element(in: app, "place.map").exists)
-        XCTAssertTrue(AppLaunch.element(in: app, "place.creditsSection").exists)
-        XCTAssertTrue(AppLaunch.element(in: app, "station.photoCredit").exists)
+        let photos = AppLaunch.labels(in: list, "credit.photo")
+        XCTAssertFalse(photos.isEmpty, "photo credit")
+        XCTAssertEqual(Set(photos).count, photos.count, "each photo credited once: \(photos)")
+        XCTAssertTrue(photos.allSatisfy { $0.hasPrefix("Photo: ") && $0.contains(" · ") }, "\(photos)")
         XCTAssertTrue(app.buttons["place.station.Q55670097"].exists)
         AppLaunch.attach(app, named: "Tō-ji, stations and map", to: self)
     }

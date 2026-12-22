@@ -86,6 +86,13 @@ struct StationLibraryTests {
         #expect(profile.stops.count > 10)
     }
 
+    @Test func aStationJustOutsideTheFirstBoxCanBeTheNearest() async throws {
+        let library = try StationLibrary.bundled()
+        let near = try await library.nearestStations(to: Coordinate(latitude: 35.216, longitude: 139.924), limit: 1)
+        #expect(near.first?.station.name.japanese == "上総湊駅")
+        #expect(near.first.map { $0.meters < 5000 } == true)
+    }
+
     @Test func nearestStationsAreSortedByDistance() async throws {
         let library = try StationLibrary.bundled()
         let akashi = Coordinate(latitude: 34.69, longitude: 135.0)

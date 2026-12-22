@@ -1,24 +1,4 @@
-import CoreLocation
 import SwiftUI
-
-protocol LocationAuthorizing {
-    func requestWhenInUseAuthorization()
-}
-
-extension CLLocationManager: LocationAuthorizing {}
-
-@MainActor
-final class LocationPermission {
-    private let manager: LocationAuthorizing
-
-    init(manager: LocationAuthorizing = CLLocationManager()) {
-        self.manager = manager
-    }
-
-    func request() {
-        manager.requestWhenInUseAuthorization()
-    }
-}
 
 struct OnboardingMap: View {
     static let columns = 15
@@ -48,7 +28,7 @@ struct OnboardingMap: View {
 
 struct LocationPermissionScreen: View {
     let onDone: () -> Void
-    var permission: LocationPermission?
+    var location: LocationModel?
     var isAnimated = true
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
@@ -97,7 +77,7 @@ struct LocationPermissionScreen: View {
     }
 
     func useLocation() {
-        permission?.request()
+        location?.request()
         onDone()
     }
 }

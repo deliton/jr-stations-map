@@ -1,4 +1,5 @@
 import Foundation
+import SwiftUI
 import Testing
 
 @testable import JRStationsMap
@@ -53,13 +54,25 @@ struct StationMapTests {
         #expect(try Self.read(status, "en") == english)
     }
 
+    static func map(_ model: StationMapModel, fix: UserFix) -> StationMapView {
+        StationMapView(
+            model: model, locator: MapLocator(), fix: fix, selectedID: nil, showsStations: true, onSelect: { _ in },
+            onSettle: { _, _ in }
+        )
+    }
+
     static func read(_ status: MapStatus, _ language: String) throws -> String {
         String(localized: status.text, bundle: try AppStrings.bundle(language), locale: Locale(identifier: language))
     }
 
     @Test func hostedMapLoadsStationsWhenTheCameraSettles() async throws {
         let model = StationMapModel.bundled()
-        let window = try Host.show(StationMapView(model: model, onSelect: { _ in }, onSettle: { _ in }))
+        let window = try Host.show(
+            VStack {
+                Self.map(model, fix: LocationFixtures.yurakucho)
+                Self.map(model, fix: LocationFixtures.approximate)
+            }
+        )
         for _ in 0..<40 where model.status == .loading {
             try await Host.settle()
         }

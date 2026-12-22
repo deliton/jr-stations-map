@@ -1,5 +1,6 @@
 import http.client
 import json
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -50,3 +51,22 @@ def request_json(
                 raise
             sleep(float(2**attempt))
     raise RuntimeError("unreachable")
+
+
+class Throttle:
+    def __init__(self, request, interval: float, clock=time.monotonic, sleep=time.sleep) -> None:
+        self.request = request
+        self.interval = interval
+        self.clock = clock
+        self.sleep = sleep
+        self.lock = threading.Lock()
+        self.next_slot = 0.0
+
+    def __call__(self, url: str, data: dict[str, str] | None = None) -> dict:
+        with self.lock:
+            now = self.clock()
+            wait = self.next_slot - now
+            self.next_slot = max(now, self.next_slot) + self.interval
+        if wait > 0:
+            self.sleep(wait)
+        return self.request(url, data)
