@@ -1,10 +1,17 @@
 import CoreGraphics
 import MapKit
+import SwiftUI
 
 struct SettledCamera {
     let region: MKCoordinateRegion
     let rect: MKMapRect
     let heading: Double
+}
+
+extension SettledCamera {
+    init(_ context: MapCameraUpdateContext) {
+        self.init(region: context.region, rect: context.rect, heading: context.camera.heading)
+    }
 }
 
 struct FlatMap {

@@ -134,6 +134,9 @@ struct LineLookTests {
         #expect(model.station(at: offset, from: shimbashi, keeping: [])?.id == "Q801655")
         #expect(model.station(at: .zero, from: shimbashi, keeping: [])?.id == "Q801436")
         #expect(model.station(at: CGPoint(x: 35, y: 15), from: yurakucho, keeping: []) == nil)
+        model.heading = 90
+        #expect(model.station(at: CGPoint(x: way.y, y: -way.x), from: shimbashi, keeping: [])?.id == "Q801655")
+        #expect(model.station(at: offset, from: shimbashi, keeping: [])?.id != "Q801655")
         let marker = StationMapMarker(
             station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), hub: nil,
             nearest: { $0.x > 0 ? "b" : nil }, onSelect: { #expect($0 == "b") }

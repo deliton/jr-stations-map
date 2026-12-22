@@ -35,7 +35,7 @@ struct MapHomeView: View {
             stationMap(proxy)
                 .overlay { MapCalloutLayer(places: places, onOpen: openPlace).ignoresSafeArea(edges: .bottom) }
                 .onGeometryChange(for: CGSize.self) {
-                    Self.fullSize($0)
+                    $0.size
                 } action: {
                     size = $0
                 }
@@ -77,14 +77,6 @@ struct MapHomeView: View {
     }
 
     private var places: MapPlacesModel { picker.places }
-
-    nonisolated static func fullSize(_ map: GeometryProxy) -> CGSize {
-        let hidden = map.safeAreaInsets
-        return CGSize(
-            width: map.size.width + hidden.leading + hidden.trailing,
-            height: map.size.height + hidden.top + hidden.bottom
-        )
-    }
 
     func loadPlaces(in region: MKCoordinateRegion) async {
         await places.load(map.status.showsPlaces ? StationArea(region: region) : nil)

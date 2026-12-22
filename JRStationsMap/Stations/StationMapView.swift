@@ -32,7 +32,7 @@ struct StationMapView: View {
             model.show(context.region, scale: scale)
             motion.widen(to: model.weight.expressStroke.lineWidth)
             motion.show(model.express, detail: LineDetail.fitting(context.region), in: frame(context.camera))
-            onSettle(SettledCamera(region: context.region, rect: context.rect, heading: context.camera.heading))
+            onSettle(SettledCamera(context))
         }
         .onMapCameraChange(frequency: .continuous) { context in
             let seen = motion.isRunning ? frame(context.camera) : nil

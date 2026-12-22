@@ -42,6 +42,18 @@ struct FlatMapTests {
         #expect(FlatMap(Self.camera(across: 0), size: Self.screen) == nil)
     }
 
+    static func compare(_ flat: FlatMap, with drawn: (Coordinate) -> CGPoint?, _ detail: String) throws {
+        let middle = try #require(drawn(kyoto))
+        for place in [north, east] {
+            let shown = apart(middle, try #require(drawn(place)))
+            let computed = apart(flat.place(kyoto), flat.place(place))
+            #expect(hypot(shown.dx, shown.dy) > 40)
+            #expect(
+                hypot(shown.dx - computed.dx, shown.dy - computed.dy) < 3, "\(shown) and \(computed), \(detail)"
+            )
+        }
+    }
+
     @Test(arguments: [0.0, 40.0])
     func placesAreAsFarApartAsMapKitDrawsThem(heading: Double) async throws {
         let window = try Host.show(Color.clear)
@@ -53,15 +65,39 @@ struct FlatMapTests {
         try await Host.settle()
         let camera = SettledCamera(region: map.region, rect: map.visibleMapRect, heading: map.camera.heading)
         #expect(abs(camera.heading - heading) < 1)
-        let flat = try #require(FlatMap(camera, size: Self.screen))
-        for place in [Self.north, Self.east] {
-            let drawn = Self.apart(
-                map.convert(Self.kyoto.point, toPointTo: map), map.convert(place.point, toPointTo: map)
-            )
-            let computed = Self.apart(flat.place(Self.kyoto), flat.place(place))
-            #expect(hypot(drawn.dx, drawn.dy) > 40)
-            #expect(hypot(drawn.dx - computed.dx, drawn.dy - computed.dy) < 3, "\(drawn) and \(computed)")
+        let size = map.bounds.inset(by: map.safeAreaInsets).size
+        let flat = try #require(FlatMap(camera, size: size))
+        try Self.compare(
+            flat, with: { map.convert($0.point, toPointTo: map) }, "rect \(camera.rect.size), size \(size)"
+        )
+        window.isHidden = true
+    }
+
+    @Test(arguments: [0.0, 40.0])
+    func placesAreAsFarApartAsTheHomeMapDrawsThem(heading: Double) async throws {
+        let seen = Box<(camera: SettledCamera, proxy: MapProxy)?>(nil)
+        let size = Box(CGSize.zero)
+        let start = MapCamera(centerCoordinate: Self.kyoto.point, distance: 10_000, heading: heading)
+        let map = MapReader { proxy in
+            Map(initialPosition: .camera(start))
+                .onMapCameraChange(frequency: .onEnd) { seen.value = (SettledCamera($0), proxy) }
+                .onGeometryChange(for: CGSize.self) {
+                    $0.size
+                } action: {
+                    size.value = $0
+                }
         }
+        let window = try Host.show(map.safeAreaInset(edge: .bottom) { Color.clear.frame(height: 200) })
+        for _ in 0..<20 where seen.value == nil {
+            try await Host.settle()
+        }
+        try await Host.settle()
+        let (camera, proxy) = try #require(seen.value)
+        #expect(abs(camera.heading - heading) < 1)
+        let flat = try #require(FlatMap(camera, size: size.value))
+        try Self.compare(
+            flat, with: { proxy.convert($0.point, to: .global) }, "rect \(camera.rect.size), size \(size.value)"
+        )
         window.isHidden = true
     }
 }

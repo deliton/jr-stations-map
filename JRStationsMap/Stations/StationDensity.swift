@@ -24,6 +24,11 @@ enum StationDensity {
         return SIMD2(place.longitude / 360 + 0.5, 0.5 - asinh(tan(latitude)) / (2 * .pi))
     }
 
+    static func turned(_ way: SIMD2<Double>, by heading: Double) -> SIMD2<Double> {
+        let turn = heading * .pi / 180
+        return SIMD2(way.x * cos(turn) + way.y * sin(turn), way.y * cos(turn) - way.x * sin(turn))
+    }
+
     static func clearances(_ ranked: [Coordinate]) -> [Double] {
         let points = ranked.map(position)
         var squares: [Double] = []

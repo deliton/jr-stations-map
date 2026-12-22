@@ -34,9 +34,8 @@ struct TagLayout {
     }
 
     func spot(_ place: Coordinate) -> CGPoint {
-        let north = StationDensity.position(place) * scale
-        let turn = heading * .pi / 180
-        return CGPoint(x: north.x * cos(turn) + north.y * sin(turn), y: north.y * cos(turn) - north.x * sin(turn))
+        let spot = StationDensity.turned(StationDensity.position(place) * scale, by: heading)
+        return CGPoint(x: spot.x, y: spot.y)
     }
 }
 

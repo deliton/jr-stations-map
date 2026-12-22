@@ -170,19 +170,23 @@ final class StationMapModel {
         let label = StationHub.labelBox(width: StationHubLabel.width(of: hub.name), above: false)
         let box = label.insetBy(dx: -reach, dy: -reach)
         return pins(keeping: kept).contains { station in
-            let offset = (StationDensity.position(station.place) - middle) * shownScale
+            let offset = screenOffset(to: station.place, from: middle)
             return station.id != hub.id && box.contains(CGPoint(x: offset.x, y: offset.y))
         }
     }
 
     func station(at offset: CGPoint, from place: Coordinate, keeping kept: Set<String>) -> StationRecord? {
-        let touch = StationDensity.position(place) * shownScale + SIMD2(offset.x, offset.y)
+        let middle = StationDensity.position(place)
         let found = pins(keeping: kept).map { station in
-            let way = StationDensity.position(station.place) * shownScale - touch
-            return (station: station, away: hypot(way.x, way.y))
+            let way = screenOffset(to: station.place, from: middle)
+            return (station: station, away: hypot(way.x - offset.x, way.y - offset.y))
         }
         guard let nearest = found.min(by: { $0.away < $1.away }), nearest.away <= Size.hit / 2 else { return nil }
         return nearest.station
+    }
+
+    private func screenOffset(to place: Coordinate, from middle: SIMD2<Double>) -> SIMD2<Double> {
+        StationDensity.turned((StationDensity.position(place) - middle) * shownScale, by: heading)
     }
 
     func links(keeping kept: Set<String>) -> [StationRecord] {
