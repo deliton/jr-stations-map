@@ -132,7 +132,7 @@ final class StationDatabase {
     func linePaths(
         _ detail: LineDetail, in area: StationArea, known: [String: LinePath] = [:]
     ) throws -> [LinePath] {
-        if MapProbe.isOld { return try oldPaths(connection).filter { $0.meets(area) } }
+        if MapProbe.isOld { return try oldPaths(connection).filter { $0.crosses(area) } }
         let sql = """
             SELECT track.id, line.id, line.color, track.polyline, track.lanes
             FROM line_track track JOIN line ON line.id = track.line_id

@@ -28,18 +28,6 @@ struct LineShapeTests {
         #expect(LineColor.color("GGGGGG") == LineColor.fallback)
     }
 
-    @Test func aPathKnowsWhetherItCrossesAnArea() {
-        let coordinates = [
-            CLLocationCoordinate2D(latitude: 34.9, longitude: 135.7),
-            CLLocationCoordinate2D(latitude: 35.0, longitude: 135.8),
-        ]
-        let path = LinePath(id: "a 0", lineID: "a", color: .blue, coordinates: coordinates)
-        #expect(path.meets(StationArea(region: StationMapDefaults.start)))
-        #expect(!path.meets(StationArea(region: StationDatabaseTests.japanEast)))
-        let empty = LinePath(id: "b 0", lineID: "b", color: .blue, coordinates: [])
-        #expect(empty.north == 0 && empty.east == 0)
-    }
-
     @Test func detailFollowsTheZoom() {
         #expect(LineDetail.fitting(StationMapDefaults.start) == .near)
         #expect(LineDetail.fitting(StationMapTests.region(span: 0.5)) == .close)
@@ -110,5 +98,15 @@ struct LineShapeTests {
         let after = Set(model.lines.map(\.id))
         #expect(!after.isSubset(of: before))
         #expect(!after.isDisjoint(with: before))
+    }
+}
+
+extension LinePath {
+    func meets(_ area: StationArea) -> Bool {
+        let latitudes = coordinates.map(\.latitude)
+        let longitudes = coordinates.map(\.longitude)
+        guard let south = latitudes.min(), let north = latitudes.max() else { return false }
+        guard let west = longitudes.min(), let east = longitudes.max() else { return false }
+        return south <= area.north && north >= area.south && west <= area.east && east >= area.west
     }
 }

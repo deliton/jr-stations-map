@@ -30,3 +30,13 @@ extension StationDatabase {
         }.flatMap(\.self)
     }
 }
+
+extension LinePath {
+    func crosses(_ area: StationArea) -> Bool {
+        let latitudes = coordinates.map(\.latitude)
+        let longitudes = coordinates.map(\.longitude)
+        guard let south = latitudes.min(), let north = latitudes.max() else { return false }
+        guard let west = longitudes.min(), let east = longitudes.max() else { return false }
+        return south <= area.north && north >= area.south && west <= area.east && east >= area.west
+    }
+}
