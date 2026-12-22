@@ -36,7 +36,9 @@ final class MapSheetUITests: XCTestCase {
         XCTAssertTrue(chip.waitForExistence(timeout: 30))
         chip.tap()
         XCTAssertTrue(AppLaunch.element(in: app, "map.area").waitForExistence(timeout: 5))
-        XCTAssertTrue(AppLaunch.element(in: app, "credit.license").waitForExistence(timeout: 5))
+        let list = AppLaunch.openCredits(in: app, scrolling: false)
+        let texts = AppLaunch.labels(in: list, "credit.text")
+        XCTAssertEqual(texts.count, 1, "\(texts)")
         AppLaunch.attach(app, named: "Area fact sheet", to: self)
 
         app.buttons["map.area.close"].tap()

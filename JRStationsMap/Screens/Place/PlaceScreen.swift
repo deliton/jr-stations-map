@@ -67,7 +67,7 @@ struct PlaceOverview: View {
             if showsMap {
                 PlaceMapCard(place: place, stations: content.stations)
             }
-            PlaceCredits(place: place, onOpen: router.open)
+            CreditsFooter(credits: place.credits)
         }
     }
 
@@ -92,7 +92,7 @@ struct PlaceOverview: View {
             PlaceStory(place: PlaceSample.place)
             PlaceGoodToKnow(content: PlaceSample.toji)
             PlaceStationsSection(stations: PlaceSample.toji.stations) { _ in }
-            PlaceCredits(place: PlaceSample.place) { _ in }
+            CreditsFooter(credits: PlaceSample.place.credits)
         }
     }
 }

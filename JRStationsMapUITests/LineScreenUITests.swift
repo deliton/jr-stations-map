@@ -13,10 +13,17 @@ final class LineScreenUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, "line.Q1157044-jr-west").waitForExistence(timeout: 15))
         XCTAssertTrue(app.staticTexts["Kyōto → Nara"].exists)
         XCTAssertTrue(AppLaunch.element(in: app, "line.trace").exists)
-        XCTAssertTrue(AppLaunch.element(in: app, "screen.credits").exists)
         let kyoto = app.buttons["line.stop.Q801046"]
         XCTAssertTrue(kyoto.label.contains("D01"))
         AppLaunch.attach(app, named: "Nara Line", to: self)
+        let list = AppLaunch.openCredits(in: app)
+        let shapes = AppLaunch.labels(in: list, "credit.lineShapes")
+        XCTAssertEqual(shapes.count, 1, "\(shapes)")
+        XCTAssertTrue(shapes.first?.contains("国土数値情報") == true, "\(shapes)")
+        AppLaunch.attach(app, named: "Nara Line credits", to: self)
+        for _ in 0..<12 where !kyoto.isHittable {
+            app.swipeDown()
+        }
 
         kyoto.tap()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 10))

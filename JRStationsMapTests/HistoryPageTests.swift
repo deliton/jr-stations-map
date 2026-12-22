@@ -23,29 +23,32 @@ struct HistoryPageTests {
     @Test func theTimelineMixesStationAndCityEventsByYear() {
         let page = HistorySample.page
         #expect(page.events.map(\.years.start) == [1877, 1889, 1934, 1964, 1997])
-        #expect(page.events.map { $0.source?.id } == [nil, "S2", "S2", nil, nil])
         #expect(page.events[2].text.japanese.hasPrefix("1934年"))
         #expect(page.hasTimeline)
     }
 
     @Test func aStationEventComesBeforeACityEventOfTheSameYear() {
         let station = [HistoryEvent(year: 1889, text: LocalizedText(japanese: "駅", english: "Station"), sourceID: "S1")]
-        let town = [
-            TimelineEvent(
-                years: YearSpan(start: 1889), text: LocalizedText(japanese: "町", english: "Town"),
-                source: StationSample.source
-            )
-        ]
+        let town = [TimelineEvent(years: YearSpan(start: 1889), text: LocalizedText(japanese: "町", english: "Town"))]
         let events = HistoryPage.timeline(station: station, town: town)
         #expect(events.map(\.text.japanese) == ["駅", "町"])
     }
 
-    @Test func undatedHighlightsBecomeCuriositiesWithTheirSource() {
+    @Test func undatedHighlightsBecomeCuriosities() {
         let curiosities = HistorySample.page.curiosities
         #expect(curiosities.map(\.id) == [0, 2])
         #expect(curiosities.first?.title?.english == "The lower side of the capital")
         #expect(curiosities.last?.title == nil)
-        #expect(curiosities.allSatisfy { $0.source?.license == "CC BY-SA 4.0" })
+    }
+
+    @Test func thePageCreditsTheStationArticleAndTheCitedTownArticles() {
+        #expect(HistoryPage.sources(of: HistorySample.kyoto).map(\.title) == ["京都駅", "下京区"])
+        let uncited = TownHistory(
+            id: "t", name: StationSample.town.name, events: [], highlights: [], sources: [StationSample.source]
+        )
+        let history = StationHistory(events: [], glossary: [], sources: [], town: uncited)
+        #expect(HistoryPage.sources(of: history).isEmpty)
+        #expect(HistoryPage.sources(of: HistorySample.plain) == [HistorySample.stationSource])
     }
 
     @Test func theHeaderComesFromTheStoryAndNamesTheStation() throws {
