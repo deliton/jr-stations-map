@@ -342,10 +342,16 @@ def covered(lines: list[dict]) -> list[dict]:
     return [
         {
             **line,
-            "stations": [{**row, "covered_by": cover.get((line["id"], row["station"]))} for row in line["stations"]],
+            "stations": [{**row, "covered_by": covering(line, row["station"], cover)} for row in line["stations"]],
         }
         for line in lines
     ]
+
+
+def covering(line: dict, station: str, cover: dict[tuple[str, str], str]) -> str | None:
+    if line["name_kind"] == "popular":
+        return None
+    return cover.get((line["id"], station))
 
 
 def is_loop(line: dict, graph: dict[str, set[str]]) -> bool:

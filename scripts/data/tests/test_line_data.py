@@ -3,6 +3,7 @@ import sqlite3
 import unittest
 from pathlib import Path
 
+import line_checks
 import line_rules
 import lines
 import other_names
@@ -87,10 +88,21 @@ class SymbolTests(unittest.TestCase):
 
 class CoverTests(unittest.TestCase):
     def test_the_popular_line_covers_the_official_line_only_on_its_own_section(self) -> None:
-        official = {"id": "Q1-jr-west", "sections": [], "stations": [{"station": s} for s in "ABCDE"]}
-        other = {"id": "Q1-jr-central", "sections": [], "stations": [{"station": s} for s in "XA"]}
+        official = {
+            "id": "Q1-jr-west",
+            "name_kind": "official",
+            "sections": [],
+            "stations": [{"station": s} for s in "ABCDE"],
+        }
+        other = {
+            "id": "Q1-jr-central",
+            "name_kind": "official",
+            "sections": [],
+            "stations": [{"station": s} for s in "XA"],
+        }
         popular = {
             "id": "P-jr-west",
+            "name_kind": "popular",
             "sections": [{"line": "Q1-jr-west", "from": "A", "to": "C"}],
             "stations": [{"station": s} for s in "ABC"],
         }
@@ -101,12 +113,72 @@ class CoverTests(unittest.TestCase):
         )
         self.assertEqual([row["covered_by"] for row in result["Q1-jr-central"]["stations"]], [None, None])
 
+    def popular(self, line_id: str, official: str, names: str) -> dict:
+        section = {"line": official, "from": names[0], "to": names[-1]}
+        stations = [{"station": s} for s in names]
+        return {"id": line_id, "name_kind": "popular", "sections": [section], "stations": stations}
+
+    def test_a_popular_line_with_the_id_of_its_official_line_is_never_covered(self) -> None:
+        yamanote = self.popular("Q9-jr-east", "Q9-jr-east", "ABCDE")
+        saikyo = self.popular("Q1-jr-east", "Q9-jr-east", "BCD")
+        for line in lines.covered([yamanote, saikyo]):
+            self.assertEqual({row["covered_by"] for row in line["stations"]}, {None}, line["id"])
+
     def test_the_last_section_of_a_loop_runs_back_to_its_start(self) -> None:
         loop = {
             "sections": [{"line": "L1", "from": "A", "to": "C"}, {"line": "L2", "from": "C", "to": "A"}],
             "stations": [{"station": s} for s in "ABCD"],
         }
         self.assertEqual(lines.section_stops(loop), {"L1": {"A", "B", "C"}, "L2": {"C", "D", "A"}})
+
+
+class LineCheckTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.connection = sqlite3.connect(":memory:")
+        self.connection.executescript((ROOT / "scripts" / "data" / "schema.sql").read_text(encoding="utf-8"))
+        self.connection.execute("INSERT INTO operator (id, qid, name_ja) VALUES ('jr-west', 'Q1', '西日本旅客鉄道')")
+        for sid in "AB":
+            self.connection.execute(
+                "INSERT INTO station (id, name_ja, status, source, license) VALUES (?, ?, 'open', 'wikidata', 'CC0')",
+                (sid, f"{sid}駅"),
+            )
+
+    def tearDown(self) -> None:
+        self.connection.close()
+
+    def add(self, line_id: str, name_kind: str, stops: dict[str, str | None]) -> None:
+        columns = "id, operator_id, name_kind, official_line_ja, name_ja, kind"
+        values = (line_id, "jr-west", name_kind, line_id, line_id, "conventional")
+        self.connection.execute(f"INSERT INTO line ({columns}) VALUES (?, ?, ?, ?, ?, ?)", values)
+        for seq, (sid, cover) in enumerate(stops.items(), start=1):
+            row = (line_id, sid, seq, cover)
+            self.connection.execute(
+                "INSERT INTO line_station (line_id, station_id, seq, covered_by) VALUES (?, ?, ?, ?)", row
+            )
+
+    def test_an_official_line_under_a_popular_one_is_fine(self) -> None:
+        self.add("O", "official", {"A": "P", "B": None})
+        self.add("P", "popular", {"A": None})
+        self.assertEqual(line_checks.problems(self.connection), [])
+        self.assertEqual(line_checks.without_line(self.connection), [])
+
+    def test_a_line_that_covers_itself_is_reported_and_leaves_the_station_without_a_line(self) -> None:
+        self.add("O", "official", {"A": "O", "B": None})
+        self.assertEqual(
+            line_checks.problems(self.connection), ["line O is hidden at A駅 by O, which is not shown there"]
+        )
+        self.assertEqual(line_checks.without_line(self.connection), [("A駅", "A")])
+
+    def test_two_lines_that_cover_each_other_are_reported(self) -> None:
+        self.add("O", "official", {"A": "R", "B": None})
+        self.add("R", "official", {"A": "O"})
+        self.assertEqual(len(line_checks.problems(self.connection)), 2)
+        self.assertEqual(line_checks.without_line(self.connection), [("A駅", "A")])
+
+    def test_a_popular_line_hidden_by_another_popular_line_is_reported(self) -> None:
+        self.add("P", "popular", {"A": "R", "B": None})
+        self.add("R", "popular", {"A": None})
+        self.assertEqual(line_checks.problems(self.connection), ["popular line P is hidden at A駅 by R"])
 
 
 class OtherNameTests(unittest.TestCase):
@@ -285,6 +357,20 @@ class BundledLineDataTests(unittest.TestCase):
             connection.close()
         self.assertEqual(symbol, ("O",))
         self.assertGreater(covered[0], 0)
+
+    def test_every_open_station_shows_a_line(self) -> None:
+        connection = sqlite3.connect(f"file:{DATABASE}?mode=ro", uri=True)
+        try:
+            found = line_checks.problems(connection), line_checks.without_line(connection)
+        finally:
+            connection.close()
+        self.assertEqual(found, ([], []))
+
+    def test_lines_known_by_their_own_official_id_are_shown(self) -> None:
+        self.assertEqual(self.shown_lines("Q800894"), ["山手線"])
+        self.assertEqual(self.shown_lines("Q1131139"), ["JRゆめ咲線"])
+        self.assertEqual(self.shown_lines("Q855755"), ["学研都市線"])
+        self.assertIn("山手線", self.shown_lines("Q801447"))
 
     def test_no_line_rule_names_a_line_that_is_gone(self) -> None:
         qids = {line["qid"] for line in self.lines.values()}
