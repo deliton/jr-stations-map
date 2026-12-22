@@ -28,7 +28,13 @@ jobs:
         env:
           SIMULATOR: Probe iPhone
         run: |
-          scripts/quality/xcode.sh ui build/probe.xcresult JRStationsMapUITests/StationStepperUITests
+          scripts/quality/xcode.sh ui build/probe.xcresult \
+            JRStationsMapUITests/StationStepperUITests/testProbeChromeSort \
+            JRStationsMapUITests/StationStepperUITests/testProbeChromePlain \
+            JRStationsMapUITests/StationStepperUITests/testProbeChromeStack \
+            JRStationsMapUITests/StationStepperUITests/testProbeChromeStackContain \
+            JRStationsMapUITests/StationStepperUITests/testProbeChromeContain \
+            JRStationsMapUITests/StationStepperUITests/testProbeChromeBelow
       - name: Lines
         if: always()
         run: |
