@@ -38,7 +38,7 @@ struct PlacePhotoLayoutTests {
 
     func waitForDownloads(_ count: Int, in store: PhotoStore) async throws {
         for _ in 0..<50 {
-            if await store.entries.count == count { return }
+            if await store.entries.count >= count { return }
             try await Task.sleep(for: .milliseconds(100))
         }
         Issue.record("the photos did not load")
@@ -66,6 +66,14 @@ struct PlacePhotoLayoutTests {
     }
 
     @Test(arguments: DrawnPhoto.shapes)
+    func aLoadedPhotoTakesOnlyTheRoomItIsOffered(shape: CGSize) async throws {
+        let photos = PlacePhotoSample.photos([shape])
+        let shown = try await show(
+            CachedPhoto(photo: photos[0]).aspectRatio(4 / 3, contentMode: .fit), loading: photos)
+        #expect(Self.isClose(shown.size, Self.screenWidth, Self.bigPhotoHeight), "\(shown.size)")
+    }
+
+    @Test(arguments: DrawnPhoto.shapes)
     func aThumbnailKeepsItsSizeWhateverThePhoto(shape: CGSize) async throws {
         let photos = PlacePhotoSample.photos([shape])
         let shown = try await show(
@@ -85,6 +93,15 @@ struct PlacePhotoLayoutTests {
         let photos = PlacePhotoSample.photos([shape])
         let shown = try await show(StationPhotoHero(photos: photos), loading: photos)
         #expect(Self.isClose(shown.size, Self.screenWidth, 260), "\(shown.size)")
+    }
+
+    @Test(arguments: [2, 5])
+    func thePagedStationPhotosFillTheirBoxAndNoMore(count: Int) async throws {
+        let photos = PlacePhotoSample.photos(Array(PlacePhotoSample.mixed.prefix(count)))
+        let shown = try await show(StationPhotoHero(photos: photos), loading: Array(photos.prefix(1)))
+        #expect(Self.isClose(shown.size, Self.screenWidth, 260), "\(shown.size)")
+        let pages = try #require(shown.scrollFrames.first { $0.height > 100 }, "\(shown.scrollFrames)")
+        #expect(Self.isClose(pages.size, Self.screenWidth, 260), "\(shown.scrollFrames)")
     }
 
     @Test(arguments: [2, 4, 5, 8])

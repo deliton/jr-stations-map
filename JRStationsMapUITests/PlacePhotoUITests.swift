@@ -78,7 +78,8 @@ final class PlacePhotoUITests: XCTestCase {
         XCTAssertLessThan(first.frame.minX, screen.minX, "the first thumbnail scrolled out")
         AppLaunch.attach(app, named: "Row at the last photo", to: self)
 
-        thumb(2, in: app).swipeRight()
+        let row = thumb(2, in: app).coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+        row.press(forDuration: 0.05, thenDragTo: row.withOffset(CGVector(dx: 200, dy: 0)))
         wait("the first thumbnail is back") { first.frame.minX >= screen.minX }
         XCTAssertTrue(last.isSelected, "scrolling the row keeps the photo")
     }
