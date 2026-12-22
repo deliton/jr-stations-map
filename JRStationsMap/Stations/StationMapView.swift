@@ -57,7 +57,7 @@ struct UserMapContent: MapContent {
                 Annotation("現在地", coordinate: fix.coordinate.point, anchor: .center) {
                     UserLocationMarker()
                         .frame(width: Size.icon, height: Size.icon)
-                        .allowsHitTesting(false)
+                        .contentShape(Circle())
                         .accessibilityIdentifier("map.user")
                 }
                 .annotationTitles(.hidden)
