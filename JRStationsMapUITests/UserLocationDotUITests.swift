@@ -111,7 +111,7 @@ struct MarkerFrame {
     init?(screen: UIImage, width: CGFloat, area: CGRect) {
         guard let whole = screen.cgImage else { return nil }
         let scale = CGFloat(whole.width) / width
-        let pixels = area.applying(CGAffineTransform(scaleX: scale, y: scale))
+        let pixels = area.applying(CGAffineTransform(scaleX: scale, y: scale)).integral
         guard let crop = whole.cropping(to: pixels),
             crop.width == Int(pixels.width), crop.height == Int(pixels.height),
             let bytes = HomeScreenUITests.rgba(UIImage(cgImage: crop))
