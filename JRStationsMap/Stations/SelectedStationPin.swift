@@ -40,6 +40,20 @@ struct HubPointer: Shape {
     }
 }
 
+struct HubTouchArea: Shape {
+    let label: CGRect
+
+    func path(in rect: CGRect) -> Path {
+        let station = CGRect(x: rect.midX, y: rect.midY, width: 0, height: 0)
+        let ring = station.offsetBy(dx: 0, dy: -StationHub.lift).insetBy(dx: -Size.hub / 2, dy: -Size.hub / 2)
+        return Path { path in
+            path.addEllipse(in: ring)
+            path.addEllipse(in: station.insetBy(dx: -Size.hit / 2, dy: -Size.hit / 2))
+            path.addRect(label.offsetBy(dx: rect.midX, dy: rect.midY))
+        }
+    }
+}
+
 struct StationHub: View {
     nonisolated static let lift: CGFloat = 33
     static let pointer = CGSize(width: 14, height: 9)
@@ -63,8 +77,15 @@ struct StationHub: View {
             StationHubLabel(name: station.name)
                 .offset(y: Self.labelBox(for: station, above: labelIsAbove).midY)
         }
-        .frame(height: Self.height)
+        .frame(width: Size.hub, height: Self.height)
+        .contentShape(.interaction, HubTouchArea(label: touchedLabel))
         .contentShape(.accessibility, Rectangle())
+    }
+
+    private var touchedLabel: CGRect {
+        let box = Self.labelBox(for: station, above: labelIsAbove)
+        let reach = max(0, MapPinLayout.nameSize.width - box.width) / 2
+        return box.insetBy(dx: -reach, dy: 0)
     }
 
     nonisolated static func labelBox(for station: SelectedStation, above: Bool) -> CGRect {
@@ -96,6 +117,7 @@ struct StationPin<Dot: View>: View {
             } else {
                 dot()
                     .frame(width: Size.hit, height: Size.hit)
+                    .contentShape(Circle())
                     .transition(.opacity)
             }
         }

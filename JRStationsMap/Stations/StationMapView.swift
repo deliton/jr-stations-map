@@ -144,6 +144,7 @@ struct StationMapMarker: View {
             StationDot(color: station.pinColor, diameter: dot)
                 .shinkansenStop(station.isShinkansenStop, isTagged: isTagged, radius: dot / 2)
         }
+        .onTapGesture(perform: select)
         .accessibilityElement(children: .ignore)
         .contentShape(.accessibility, Rectangle())
         .accessibilityLabel(station.title)

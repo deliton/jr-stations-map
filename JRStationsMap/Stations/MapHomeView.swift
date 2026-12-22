@@ -70,9 +70,10 @@ struct MapHomeView: View {
     }
 
     func arrange(_ proxy: MapProxy) {
+        let marks = map.marks(keeping: keptIDs, selected: picker.marked)
         places.arrange(
-            around: stationPoints, hub: hub,
-            tags: showsStations ? map.marks(keeping: keptIDs, selected: picker.marked).reserved : [],
+            around: stationPoints, hub: hub, labelIsAbove: marks.labelIsAbove,
+            tags: showsStations ? marks.reserved : [],
             project: Self.projection(proxy)
         )
     }

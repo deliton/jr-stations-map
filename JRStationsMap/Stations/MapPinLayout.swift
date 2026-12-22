@@ -9,6 +9,7 @@ struct MapPinLayout {
 
     let stations: [CGPoint]
     var hub: CGPoint?
+    var labelIsAbove = false
     var tags: [CGRect] = []
 
     static func box(at tip: CGPoint) -> CGRect {
@@ -24,13 +25,12 @@ struct MapPinLayout {
         ]
     }
 
-    static func taken(byHub station: CGPoint) -> [CGRect] {
+    static func taken(byHub station: CGPoint, labelIsAbove: Bool) -> [CGRect] {
         [
             CGRect(
                 x: station.x - hubReach, y: station.y - StationHub.top, width: 2 * hubReach, height: StationHub.top
             ),
-            StationHub.labelBox(above: false).offsetBy(dx: station.x, dy: station.y),
-            StationHub.labelBox(above: true).offsetBy(dx: station.x, dy: station.y),
+            StationHub.labelBox(above: labelIsAbove).offsetBy(dx: station.x, dy: station.y),
         ]
     }
 
@@ -45,7 +45,8 @@ struct MapPinLayout {
     }
 
     func fitting(_ places: [MapPlaceRecord], project: (Coordinate) -> CGPoint?) -> [MapPlaceRecord] {
-        var taken = stations.flatMap(Self.taken(by:)) + (hub.map(Self.taken(byHub:)) ?? []) + tags
+        let marked = hub.map { Self.taken(byHub: $0, labelIsAbove: labelIsAbove) } ?? []
+        var taken = stations.flatMap(Self.taken(by:)) + marked + tags
         var chosen: [MapPlaceRecord] = []
         for place in places where chosen.count < Self.limit {
             guard let tip = project(place.coordinate) else { continue }

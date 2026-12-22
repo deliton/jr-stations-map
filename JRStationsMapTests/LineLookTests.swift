@@ -120,6 +120,19 @@ struct LineLookTests {
         #expect(abs(StationHubLabel.width(of: kyoto.name) - 68) < 4)
     }
 
+    @Test(arguments: [
+        (CGPoint(x: 50, y: 100), true),
+        (CGPoint(x: 50, y: 50), true),
+        (CGPoint(x: 90, y: 140), true),
+        (CGPoint(x: 90, y: 100), false),
+        (CGPoint(x: 90, y: 20), false),
+        (CGPoint(x: 10, y: 60), false),
+    ])
+    func theHubTakesTouchesOnlyWhereItIsDrawn(touch: CGPoint, isInside: Bool) {
+        let area = HubTouchArea(label: CGRect(x: -45, y: 28, width: 90, height: 20))
+        #expect(area.path(in: CGRect(x: 0, y: 0, width: 100, height: 200)).contains(touch) == isInside)
+    }
+
     @Test func theHubNamesTheStationWithoutTheWordStation() {
         let name = LocalizedText(japanese: "京都駅", english: "Kyōto Station")
         #expect(name.withoutStation == LocalizedText(japanese: "京都", english: "Kyōto"))
