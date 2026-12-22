@@ -67,7 +67,7 @@ struct StationMapView: View {
         }
         return model.marks(
             keeping: keptIDs, selected: selected, places: places.places,
-            user: fix.flatMap { $0.isExact ? $0.coordinate : nil }
+            user: fix?.spot
         )
     }
 

@@ -142,7 +142,7 @@ final class StationMapModel {
         return MapMarks(
             stations: shown, selected: selected,
             tagged: layout.sides(of: tagged(shown, selectedID: selected?.id)), dot: weight.dot,
-            labelIsAbove: crowdsLabel(of: selected, keeping: kept), places: places, user: user
+            labelIsAbove: crowdsLabel(of: selected, keeping: kept, user: user), places: places, user: user
         )
     }
 
@@ -163,26 +163,26 @@ final class StationMapModel {
         others.allSatisfy { StationDensity.distance(station.place, $0.place) * scale >= spacing }
     }
 
-    func crowdsLabel(of hub: SelectedStation?, keeping kept: Set<String>) -> Bool {
+    func crowdsLabel(of hub: SelectedStation?, keeping kept: Set<String>, user: Coordinate? = nil) -> Bool {
         guard let hub else { return false }
         let middle = StationDensity.position(hub.coordinate)
-        let reach = weight.dot / 2 - 2
         let label = StationHub.labelBox(width: StationHubLabel.width(of: hub.name), above: false)
-        let box = label.insetBy(dx: -reach, dy: -reach)
-        return pins(keeping: kept).contains { station in
-            let offset = screenOffset(to: station.place, from: middle)
-            return station.id != hub.id && box.contains(CGPoint(x: offset.x, y: offset.y))
+        let covers = { (place: Coordinate, reach: CGFloat) in
+            let offset = self.screenOffset(to: place, from: middle)
+            return label.insetBy(dx: -reach, dy: -reach).contains(CGPoint(x: offset.x, y: offset.y))
         }
+        return user.map { covers($0, MapMarks.userRadius) } == true
+            || pins(keeping: kept).contains { $0.id != hub.id && covers($0.place, weight.dot / 2 - 2) }
     }
 
     func station(at offset: CGPoint, from place: Coordinate, keeping kept: Set<String>) -> StationRecord? {
         let middle = StationDensity.position(place)
+        let touch = SIMD2<Double>(offset.x, offset.y)
         let found = pins(keeping: kept).map { station in
-            let way = screenOffset(to: station.place, from: middle)
-            return (station: station, away: hypot(way.x - offset.x, way.y - offset.y))
+            (station: station, away: screenOffset(to: station.place, from: middle) - touch)
         }
-        guard let nearest = found.min(by: { $0.away < $1.away }), nearest.away <= Size.hit / 2 else { return nil }
-        return nearest.station
+        let touched = found.filter { max(abs($0.away.x), abs($0.away.y)) <= Size.hit / 2 }
+        return touched.min { hypot($0.away.x, $0.away.y) < hypot($1.away.x, $1.away.y) }?.station
     }
 
     private func screenOffset(to place: Coordinate, from middle: SIMD2<Double>) -> SIMD2<Double> {

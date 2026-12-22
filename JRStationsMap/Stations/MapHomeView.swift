@@ -44,6 +44,7 @@ struct MapHomeView: View {
         .onChange(of: places.layers, arrange)
         .onChange(of: showsStations, arrange)
         .onChange(of: picker.marked, arrange)
+        .onChange(of: location?.fix, arrange)
         .safeAreaInset(edge: .top) { controls }
         .safeAreaInset(edge: .bottom, spacing: 0) { StationSheetReserve() }
         .overlay(alignment: .bottom) { panel }
@@ -85,7 +86,7 @@ struct MapHomeView: View {
 
     func arrange() {
         guard let camera, let flat = FlatMap(camera, size: size) else { return }
-        let marks = map.marks(keeping: keptIDs, selected: picker.marked)
+        let marks = map.marks(keeping: keptIDs, selected: picker.marked, user: location?.fix?.spot)
         places.arrange(
             around: stationPoints, hub: hub, labelIsAbove: marks.labelIsAbove,
             space: showsStations ? marks.hubSpace : HubSpace(),

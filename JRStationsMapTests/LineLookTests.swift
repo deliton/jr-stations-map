@@ -134,6 +134,8 @@ struct LineLookTests {
         #expect(model.station(at: offset, from: shimbashi, keeping: [])?.id == "Q801655")
         #expect(model.station(at: .zero, from: shimbashi, keeping: [])?.id == "Q801436")
         #expect(model.station(at: CGPoint(x: 35, y: 15), from: yurakucho, keeping: []) == nil)
+        let corner = CGPoint(x: offset.x - 20, y: offset.y - 20)
+        #expect(model.station(at: corner, from: shimbashi, keeping: [])?.id == "Q801655")
         model.heading = 90
         #expect(model.station(at: CGPoint(x: way.y, y: -way.x), from: shimbashi, keeping: [])?.id == "Q801655")
         #expect(model.station(at: offset, from: shimbashi, keeping: [])?.id != "Q801655")

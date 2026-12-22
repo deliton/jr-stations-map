@@ -8,11 +8,11 @@ import Testing
 struct MapTapTests {
     static let yurakucho = "Q801655"
 
-    static func model() -> StationMapModel {
+    static func model(scale: Double = 1_750_000) -> StationMapModel {
         let model = StationMapModel.bundled()
         let span = MKCoordinateSpan(latitudeDelta: 0.05, longitudeDelta: 0.05)
         let center = LocationFixtures.yurakucho.coordinate.point
-        model.show(MKCoordinateRegion(center: center, span: span), scale: 1_750_000)
+        model.show(MKCoordinateRegion(center: center, span: span), scale: scale)
         return model
     }
 
@@ -61,6 +61,22 @@ struct MapTapTests {
         StationMapMarker(station: station, hub: nil, onSelect: choose).tap(.zero)
         #expect(touched.value == [CGPoint(x: 3, y: 0), CGPoint(x: 0, y: -4), .zero])
         #expect(chosen.value == ["b", "b", "a"])
+    }
+
+    @Test(arguments: [(38.0, true), (58, true), (90, false), (-20, false)])
+    func theNameLeavesThePositionDotFree(south: Double, isAbove: Bool) throws {
+        let scale = 3_000_000.0
+        let model = Self.model(scale: scale)
+        let station = try #require(model.stations.first { $0.id == Self.yurakucho })
+        let name = StationSample.kyoto.summary.name.withoutStation
+        let hub = SelectedStation(id: station.id, name: name, coordinate: station.place, lines: [])
+        let latitude = station.place.latitude - south * 360 * cos(station.place.latitude * .pi / 180) / scale
+        let user = Coordinate(latitude: latitude, longitude: station.place.longitude)
+        #expect(!model.crowdsLabel(of: hub, keeping: []))
+        #expect(model.crowdsLabel(of: hub, keeping: [], user: user) == isAbove)
+        #expect(model.marks(keeping: [], selected: hub, user: user).labelIsAbove == isAbove)
+        #expect(UserFix(coordinate: user, accuracyMeters: 10).spot == user)
+        #expect(LocationFixtures.approximate.spot == nil)
     }
 
     @Test func aMapWithItsStationsHiddenHasNoMarks() async throws {
