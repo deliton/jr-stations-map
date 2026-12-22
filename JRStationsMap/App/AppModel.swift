@@ -40,7 +40,7 @@ final class AppModel {
         AppModel(
             options: options,
             settings: AppSettings(defaults: .standard),
-            photos: PhotoDownload.liveStore(),
+            photos: options.drawsPhotos ? DrawnPhoto.store : PhotoDownload.liveStore(),
             open: { try StationLibrary.bundled() }
         )
     }
