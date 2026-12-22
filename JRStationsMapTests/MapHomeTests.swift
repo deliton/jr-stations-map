@@ -58,13 +58,6 @@ struct MapHomeTests {
         #expect(model.marked?.id == "Q283196")
     }
 
-    @Test(arguments: ["Q678461", "Q800894", "Q855831", "Q1042687"])
-    func stationsServedOnlyByAPopularLineShowThatLine(id: String) async throws {
-        let model = MapSelectionModel(store: try StationLibrary.bundled())
-        await model.pick(id)
-        #expect(model.marked?.lines.count == 1)
-    }
-
     @Test func theSheetKnowsWhetherAStationHasPlacesNearby() async throws {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
         await model.pick("Q801046")

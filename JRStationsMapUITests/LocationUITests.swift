@@ -14,7 +14,14 @@ final class LocationUITests: XCTestCase {
         XCTAssertTrue(AppLaunch.element(in: app, "map.sheet.nearest").exists)
         let trip = AppLaunch.element(in: app, "map.sheet.trip")
         XCTAssertTrue(trip.label.contains("min walk"), trip.label)
-        XCTAssertTrue(AppLaunch.element(in: app, "map.user").exists)
+        let person = AppLaunch.element(in: app, "map.user")
+        XCTAssertTrue(person.waitForExistence(timeout: 10))
+        let accent = HomeScreenUITests.RGB(red: 0x2F, green: 0x80, blue: 0xFF)
+        let drawn = HomeScreenUITests.pixels(in: person.screenshot().image, near: accent)
+        XCTAssertGreaterThan(drawn, 1000, "pixels in the colour of the position marker: \(drawn)")
+        let locate = app.buttons["map.locate"].frame
+        XCTAssertLessThanOrEqual(locate.maxY, AppLaunch.element(in: app, "map.sheet").frame.minY)
+        XCTAssertLessThan(locate.maxX, app.frame.maxX)
         AppLaunch.attach(app, named: "Map opened on the nearest station", to: self)
 
         let station = app.buttons["map.station.Q801655"]

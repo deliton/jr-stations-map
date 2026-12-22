@@ -24,8 +24,7 @@ extension StationLibrary {
         let sql = """
             SELECT \(Self.lineColumns), ls.station_code FROM \(Self.lineTables)
             JOIN line_station ls ON ls.line_id = l.id
-            WHERE ls.station_id IN (\(Self.placeholders(family.count)))
-            AND (ls.covered_by IS NULL OR ls.covered_by = ls.line_id)
+            WHERE ls.station_id IN (\(Self.placeholders(family.count))) AND ls.covered_by IS NULL
             ORDER BY l.kind = 'shinkansen', l.name_kind = 'official', l.rowid
             """
         let found = try database.rows(sql, family) { row in

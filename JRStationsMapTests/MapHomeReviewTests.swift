@@ -24,7 +24,7 @@ struct MapHomeReviewTests {
         Shot(name: "kyoto-no-location", fix: nil),
         Shot(name: "tokyo-ja", fix: Coordinate(latitude: 35.6785, longitude: 139.7660), locale: "ja_JP"),
         Shot(name: "iidabashi-ja", fix: Coordinate(latitude: 35.7000, longitude: 139.7440), locale: "ja_JP"),
-        Shot(name: "harajuku-en", fix: Coordinate(latitude: 35.6712, longitude: 139.7040)),
+        Shot(name: "yurakucho-at-the-station", fix: Coordinate(latitude: 35.6745, longitude: 139.7628)),
         Shot(name: "kyoto-dark", fix: Coordinate(latitude: 34.9822, longitude: 135.7580), isDark: true),
         Shot(
             name: "kyoto-large-text", fix: Coordinate(latitude: 34.9822, longitude: 135.7580), size: .accessibility2),
