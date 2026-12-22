@@ -18,6 +18,13 @@ struct TraceRun: Hashable {
     let dots: [Coordinate]
     var closing: TraceLeg?
 
+    init(stations: [StationSummary], legs: [TraceLeg]) {
+        self.stations = stations
+        self.legs = legs
+        let last = [legs.last?.points.last].compactMap { $0 }
+        dots = legs.isEmpty ? stations.map(\.coordinate) : legs.compactMap(\.points.first) + last
+    }
+
     var points: [Coordinate] {
         (legs + [closing].compactMap { $0 }).flatMap(\.points)
     }
@@ -60,10 +67,7 @@ enum TracePlanner {
 
     static func run(_ stations: [StationSummary], own: [[Coordinate]], borrow: Borrow) rethrows -> TraceRun {
         let legs = try zip(stations, stations.dropFirst()).map { try leg(from: $0, to: $1, own: own, borrow: borrow) }
-        guard let last = legs.last?.points.last else {
-            return TraceRun(stations: stations, legs: [], dots: stations.map(\.coordinate))
-        }
-        var run = TraceRun(stations: stations, legs: legs, dots: legs.compactMap(\.points.first) + [last])
+        var run = TraceRun(stations: stations, legs: legs)
         if isLoop(run), let start = stations.first, let end = stations.last {
             run.closing = try leg(from: end, to: start, own: own, borrow: borrow)
         }
@@ -78,9 +82,9 @@ enum TracePlanner {
         return start.coordinate.meters(to: end.coordinate) <= longest
     }
 
-    static func stationRuns(of profile: LineProfile) -> [[StationSummary]] {
+    static func stationRuns(of profile: LineProfile) -> [[[StationSummary]]] {
         let stations = profile.stops.map(\.station)
-        return LineLayout.groups(of: profile).flatMap { group in
+        return LineLayout.groups(of: profile).map { group in
             let junction = stations.first { $0.id == group.id }.map { [$0] } ?? []
             let reach = junction.isEmpty ? mainReach : branchReach
             return chains(junction + group.stops.map(\.station), reach: reach)

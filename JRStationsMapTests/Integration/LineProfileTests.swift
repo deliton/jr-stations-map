@@ -73,14 +73,15 @@ struct LineProfileTests {
         var loops: Set<String> = []
         for id in ids {
             let profile = try #require(try await library.line(id: id))
-            let runs = TracePlanner.stationRuns(of: profile)
+            let runs = TracePlanner.stationRuns(of: profile).flatMap { $0 }
             #expect(profile.trace.runs.count == runs.count)
             #expect(Self.isReadable(profile.trace))
             if profile.trace.runs.contains(where: { $0.closing != nil }) {
                 loops.insert(id)
             }
             for (run, stations) in zip(profile.trace.runs, runs) {
-                #expect(Self.dots(of: run, sitOn: stations))
+                #expect(run.stations.starts(with: stations))
+                #expect(Self.dots(of: run, sitOn: run.stations))
                 #expect(run.legs.allSatisfy { Self.ratio(of: $0) < 4 })
                 straight += run.legs.filter { $0.kind == .straight }.count
             }
@@ -138,9 +139,19 @@ struct LineProfileTests {
 
     @Test func scatteredBranchesLeaveFromTheNearestStation() async throws {
         let profile = try #require(try await StationLibrary.bundled().line(id: "Q1070027-jr-east"))
-        let runs = TracePlanner.stationRuns(of: profile).dropFirst().map { $0.map(\.name.japanese) }
+        let runs = TracePlanner.stationRuns(of: profile)[1].map { $0.map(\.name.japanese) }
         #expect(runs == [["成田駅", "酒々井駅"], ["成田駅", "空港第2ビル駅"], ["酒々井駅", "佐倉駅"], ["空港第2ビル駅", "成田空港駅"]])
         #expect(profile.trace.ends.map(\.station.name.japanese) == ["我孫子駅", "松岸駅", "佐倉駅", "成田空港駅"])
+    }
+
+    @Test(arguments: [
+        ("Q1078117-jr-kyushu", ["鳥栖駅", "道ノ尾駅", "長崎駅"]),
+        ("Q1151119-jr-hokkaido", ["函館駅", "旭川駅"]),
+        ("Q1190152-jr-east", ["東京駅", "熱海駅", "大崎駅", "羽沢横浜国大駅"]),
+    ])
+    func branchesThatReachForEachOtherAreJoined(id: String, ends: [String]) async throws {
+        let profile = try #require(try await StationLibrary.bundled().line(id: id))
+        #expect(profile.trace.ends.map(\.station.name.japanese) == ends)
     }
 
     static func ratio(of leg: TraceLeg) -> Double {

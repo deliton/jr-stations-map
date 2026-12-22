@@ -18,6 +18,7 @@ struct LineTraceView: View {
     let trace: LineTrace
     let area: TraceArea
     let color: Color
+    let beadColor: Color
     let name: String
     @Environment(\.locale) private var locale
 
@@ -58,7 +59,7 @@ struct LineTraceView: View {
     private func drawDots(of sketch: TraceSketch, in context: GraphicsContext) {
         if let radius = sketch.dotRadius {
             for dot in sketch.dots {
-                context.fill(Self.dot(at: dot, radius: radius), with: .color(.white))
+                context.fill(Self.dot(at: dot, radius: radius), with: .color(beadColor))
             }
         }
         for mark in sketch.marks {

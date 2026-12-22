@@ -52,7 +52,7 @@ struct LineShell: View {
         if let area = shape.area {
             LineTraceView(
                 trace: shape, area: area, color: LineColor.onMap(profile.line.colorHex),
-                name: profile.line.name.resolved(for: locale)
+                beadColor: LineColor.beadOnMap(profile.line.colorHex), name: profile.line.name.resolved(for: locale)
             )
         }
     }

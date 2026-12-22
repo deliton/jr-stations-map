@@ -11,7 +11,10 @@ struct LineTrace: Hashable {
     var nearby: [[Coordinate]] = []
 
     static func plan(_ profile: LineProfile, own: [[Coordinate]], borrow: TracePlanner.Borrow) rethrows -> LineTrace {
-        let runs = try TracePlanner.stationRuns(of: profile).map { try TracePlanner.run($0, own: own, borrow: borrow) }
+        let groups = try TracePlanner.stationRuns(of: profile).map { group in
+            try group.map { try TracePlanner.run($0, own: own, borrow: borrow) }
+        }
+        let runs = try TraceLinker.linked(groups) { try TracePlanner.leg(from: $0, to: $1, own: own, borrow: borrow) }
         return LineTrace(runs: runs)
     }
 
@@ -30,14 +33,14 @@ struct LineTrace: Hashable {
     var ends: [TraceEnd] {
         runs.indices.flatMap { index in
             let run = runs[index]
-            let before = runs[..<index].flatMap(\.stations).map(\.id)
-            let onward = runs[(index + 1)...].compactMap(\.stations.first?.id)
+            let others = runs.indices.filter { $0 != index }.flatMap { runs[$0].stations }.map(\.id)
+            let isOpen = { (station: StationSummary) in index == 0 || !others.contains(station.id) }
             var ends: [TraceEnd] = []
-            if let station = run.stations.first, let point = run.dots.first, !before.contains(station.id) {
+            if let station = run.stations.first, let point = run.dots.first, isOpen(station) {
                 ends.append(TraceEnd(station: station, point: point, isMain: index == 0))
             }
             guard run.closing == nil, run.stations.count > 1 else { return ends }
-            if let station = run.stations.last, let point = run.dots.last, index == 0 || !onward.contains(station.id) {
+            if let station = run.stations.last, let point = run.dots.last, isOpen(station) {
                 ends.append(TraceEnd(station: station, point: point, isMain: index == 0))
             }
             return ends

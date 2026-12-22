@@ -175,11 +175,55 @@ struct TracePlannerChainTests {
     }
 }
 
+struct TraceLinkerTests {
+    typealias Chain = TracePlannerChainTests
+
+    let main = TraceLinkerTests.run([Chain.station("A", 0), Chain.station("J", 5_000), Chain.station("K", 20_000)])
+    let first = TraceLinkerTests.run([Chain.station("J", 5_000), Chain.station("B", 8_000, 3_000)])
+    let second = TraceLinkerTests.run([Chain.station("K", 20_000), Chain.station("C", 14_000, 3_000)])
+
+    static func run(_ stations: [StationSummary]) -> TraceRun {
+        TracePlanner.run(stations, own: []) { _, _ in [] }
+    }
+
+    static func leg(
+        _ kind: TraceLegKind, _ start: StationSummary, _ end: StationSummary, by way: Coordinate?
+    ) -> TraceLeg {
+        TraceLeg(kind: kind, points: [start.coordinate, way, end.coordinate].compactMap { $0 })
+    }
+
+    @Test func twoBranchesOnOneTrackAreJoinedOnce() {
+        let runs = TraceLinker.linked([[main], [first], [second]]) { Self.leg(.own, $0, $1, by: nil) }
+        #expect(runs.map { $0.stations.map(\.id) } == [["A", "J", "K"], ["J", "B", "C"], ["K", "C"]])
+        #expect(runs[1].dots.last == Grid.at(14_000, 3_000))
+        #expect(LineTrace(runs: runs).ends.map(\.station.id) == ["A", "K"])
+    }
+
+    @Test func branchesWithoutTrackOrWithADetourStayApart() {
+        let straight = TraceLinker.linked([[main], [first], [second]]) { Self.leg(.straight, $0, $1, by: nil) }
+        #expect(straight == [main, first, second])
+        let detour = TraceLinker.linked([[main], [first], [second]]) {
+            Self.leg(.own, $0, $1, by: Grid.at(11_000, 9_000))
+        }
+        #expect(detour == [main, first, second])
+    }
+
+    @Test func branchesOfOneJunctionAndFarOnesStayApart() {
+        let together = TraceLinker.linked([[main], [first, second]]) { Self.leg(.own, $0, $1, by: nil) }
+        #expect(together == [main, first, second])
+        let far = Self.run([
+            Chain.station("K", 20_000), Chain.station("D", 59_000, 3_000), Chain.station("C", 60_000, 3_000),
+        ])
+        let apart = TraceLinker.linked([[main], [first], [far]]) { Self.leg(.own, $0, $1, by: nil) }
+        #expect(apart == [main, first, far])
+    }
+}
+
 struct TraceSpikeTests {
     @Test func aTrackThatRunsPastTheStationAndBackIsCut() {
         let path = [Grid.at(0), Grid.at(1_000), Grid.at(1_400, 5), Grid.at(900, 10), Grid.at(900, 2_000)]
         let clean = TraceGeometry.withoutSpikes(path)
-        #expect(clean == [path[0], path[3], path[4]] || clean == [path[0], path[1], path[3], path[4]])
+        #expect(clean == [path[0], path[3], path[4]])
         #expect(TraceGeometry.length(clean) < TraceGeometry.length(path) - 700)
     }
 

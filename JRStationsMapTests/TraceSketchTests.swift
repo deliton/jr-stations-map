@@ -139,6 +139,16 @@ struct TraceColorTests {
         #expect(LineColor.onMap(nil) == LineColor.fallback)
     }
 
+    @Test func beadsAreDarkOnlyOnLinesTooPaleForWhite() {
+        for pale in ["FFFF00", "FFD700", "FFCC00", "FFC0CB"] {
+            #expect(LineColor.beadOnMap(pale) == LineColor.mapBackground.color)
+        }
+        for strong in ["B67C2B", "0000CD", "9ACD32", "FFA500"] {
+            #expect(LineColor.beadOnMap(strong) == .white)
+        }
+        #expect(LineColor.beadOnMap(nil) == .white)
+    }
+
     @Test func theCardIsTheColorTheContrastIsMeasuredAgainst() {
         let card = Color(.mapBg).resolve(in: EnvironmentValues())
         let expected = LineColor.mapBackground
