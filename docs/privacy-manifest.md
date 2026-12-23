@@ -41,3 +41,9 @@ App Store Connect asks for these separately, and the account holder gives them.
 | Privacy policy URL | Required even with that answer |
 
 Apple counts data as collected when it leaves the device and the developer, or a partner whose code is in the app, can keep it. Wikimedia Commons sees the IP address of a photo request, like any web server, but it is not such a partner and the project never receives that address. The privacy policy is the place to say so.
+
+## Export compliance
+
+`Info.plist` sets `ITSAppUsesNonExemptEncryption` to `false`, so App Store Connect does not ask about encryption with each build. The app has no encryption code of its own and no package that brings any: photos download over HTTPS with `URLSession`, and MapKit does its own requests, both with the encryption inside iOS. Apple asks for no documents in that case.
+
+A change that adds its own encryption, or a package that does, has to review that value.
