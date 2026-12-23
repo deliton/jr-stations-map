@@ -13,15 +13,19 @@ shift 2
 
 project_dir="${PROJECT_DIR:-.}"
 device="${SIMULATOR:-iPhone 16}"
+release="${SIMULATOR_OS:-}"
 derived_data="${DERIVED_DATA:-build/DerivedData}"
 source_packages="${SOURCE_PACKAGES:-$derived_data/SourcePackages}"
 script_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-if ! udid="$(xcrun simctl list devices available --json | python3 "$script_dir/simulator.py" "$device")"; then
-    echo "error: simulator '$device' is not available on this machine. Available:" >&2
+if ! udid="$(xcrun simctl list devices available --json | python3 "$script_dir/simulator.py" "$device" "$release")"; then
+    echo "error: simulator '$device'${release:+ with iOS $release} is not available on this machine. Available:" >&2
     xcrun simctl list devices available >&2
     exit 1
 fi
+
+runtime="$(xcrun simctl list devices | awk -v udid="$udid" '/^-- /{name=$0} index($0, udid){gsub(/^-- | --$/, "", name); print name}')"
+echo "==> $device ($udid) runs $runtime"
 
 scheme=JRStationsMapUITests
 [ "$mode" != "unit" ] || scheme=JRStationsMap
