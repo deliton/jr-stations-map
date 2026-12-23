@@ -147,7 +147,7 @@ struct LineLookTests {
         #expect(local.allSatisfy { $0.shades.isEmpty })
         let settled = Box(false)
         let map = Map(initialPosition: .region(StationDatabaseTests.japan)) {
-            RailLines(lines: model.lines, weight: model.weight)
+            RailLines(lines: model.lines, lit: model.express, weight: model.weight)
         }
         .onMapCameraChange(frequency: .onEnd) { _ in settled.value = true }
         let window = try Host.show(map)
