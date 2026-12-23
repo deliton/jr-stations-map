@@ -4,7 +4,7 @@ enum AppPage: String, CaseIterable, Identifiable {
     case privacy
     case support
 
-    static let site = "https://eki-maps.sakurabit.net/"
+    static let site = "https://japanstationmap.sakurabit.net/"
 
     var id: String { rawValue }
 
@@ -16,7 +16,7 @@ enum AppPage: String, CaseIterable, Identifiable {
     }
 
     func path(for locale: Locale) -> String {
-        LocalizedText(japanese: "ja/\(rawValue)/", english: "en/\(rawValue)/").resolved(for: locale)
+        LocalizedText(japanese: "ja/\(rawValue)", english: "en/\(rawValue)").resolved(for: locale)
     }
 
     func url(for locale: Locale) -> URL? {

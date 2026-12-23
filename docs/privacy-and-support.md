@@ -6,10 +6,10 @@ In the app, the button beside the search bar on the map opens "About this app" (
 
 | Page | Japanese | English |
 | --- | --- | --- |
-| Privacy policy | `https://eki-maps.sakurabit.net/ja/privacy/` | `https://eki-maps.sakurabit.net/en/privacy/` |
-| Support | `https://eki-maps.sakurabit.net/ja/support/` | `https://eki-maps.sakurabit.net/en/support/` |
+| Privacy policy | `https://japanstationmap.sakurabit.net/ja/privacy` | `https://japanstationmap.sakurabit.net/en/privacy` |
+| Support | `https://japanstationmap.sakurabit.net/ja/support` | `https://japanstationmap.sakurabit.net/en/support` |
 
-The pages themselves live with the site, in another repository. The site has to keep these four addresses: released versions of the app open them. `AppPage` in `Screens/Credits/AppPage.swift` is the only place in the app that holds them.
+The pages themselves live with the site of the app, in another repository. The site has to keep these four addresses: released versions of the app open them. `AppPage` in `Screens/Credits/AppPage.swift` is the only place in the app that holds them.
 
 ## When the pages have to change
 

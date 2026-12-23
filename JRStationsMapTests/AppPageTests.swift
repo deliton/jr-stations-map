@@ -6,10 +6,10 @@ import Testing
 @MainActor
 struct AppPageTests {
     @Test(arguments: [
-        (AppPage.privacy, "ja_JP", "https://eki-maps.sakurabit.net/ja/privacy/"),
-        (.support, "ja_JP", "https://eki-maps.sakurabit.net/ja/support/"),
-        (.privacy, "en_US", "https://eki-maps.sakurabit.net/en/privacy/"),
-        (.support, "pt_BR", "https://eki-maps.sakurabit.net/en/support/"),
+        (AppPage.privacy, "ja_JP", "https://japanstationmap.sakurabit.net/ja/privacy"),
+        (.support, "ja_JP", "https://japanstationmap.sakurabit.net/ja/support"),
+        (.privacy, "en_US", "https://japanstationmap.sakurabit.net/en/privacy"),
+        (.support, "pt_BR", "https://japanstationmap.sakurabit.net/en/support"),
     ])
     func aRowOpensThePageInTheLanguageOfTheApp(page: AppPage, language: String, address: String) {
         let opened = Box<URL?>(nil)
