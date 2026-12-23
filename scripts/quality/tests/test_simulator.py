@@ -47,6 +47,15 @@ class PickDeviceTests(unittest.TestCase):
         data["devices"][IOS_18_5][0]["isAvailable"] = False
         self.assertEqual(pick_device(data, "iPhone 16"), "OLD")
 
+    def test_a_release_limits_the_runtimes(self):
+        self.assertEqual(pick_device(listing(), "iPhone 16", (17,)), "OLDEST")
+        self.assertEqual(pick_device(listing(), "iPhone 16", (18, 2)), "OLD")
+        self.assertEqual(pick_device(listing(), "iPhone 16", (18,)), "NEW")
+
+    def test_a_release_without_a_runtime_has_no_device(self):
+        self.assertIsNone(pick_device(listing(), "iPhone 16", (1,)))
+        self.assertIsNone(pick_device(listing(), "iPhone 16", (18, 4)))
+
     def test_unknown_name_has_no_device(self):
         self.assertIsNone(pick_device(listing(), "iPhone 3G"))
         self.assertIsNone(pick_device({}, "iPhone 16"))
@@ -71,10 +80,23 @@ class MainTests(unittest.TestCase):
         self.assertEqual((code, out), (1, ""))
         self.assertIn("iPhone 3G", err)
 
-    def test_needs_exactly_one_name(self):
-        code, _, err = self.run_main([])
-        self.assertEqual(code, 2)
-        self.assertIn("usage", err)
+    def test_prints_the_udid_on_the_asked_release(self):
+        self.assertEqual(self.run_main(["iPhone 16", "18.2"]), (0, "OLD\n", ""))
+
+    def test_an_empty_release_means_the_newest(self):
+        self.assertEqual(self.run_main(["iPhone 16", ""]), (0, "NEW\n", ""))
+
+    def test_a_missing_release_fails_and_is_named(self):
+        code, out, err = self.run_main(["iPhone 16", "16"])
+        self.assertEqual((code, out), (1, ""))
+        self.assertIn("on iOS 16", err)
+
+    def test_wrong_arguments_show_the_usage(self):
+        for args in ([], ["iPhone 16", "newest"], ["iPhone 16", "18.5.x"], ["iPhone 16", "18", "5"]):
+            with self.subTest(args=args):
+                code, _, err = self.run_main(args)
+                self.assertEqual(code, 2)
+                self.assertIn("usage", err)
 
 
 if __name__ == "__main__":
