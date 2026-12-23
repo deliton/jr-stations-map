@@ -10,7 +10,11 @@ struct HeightLimit: Layout {
     }
 
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
-        subviews.first?.sizeThatFits(limited(proposal)) ?? .zero
+        var size = CGSize.zero
+        for view in subviews {
+            size = view.sizeThatFits(limited(proposal))
+        }
+        return size
     }
 
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
@@ -26,7 +30,10 @@ struct HeightLimit: Layout {
 struct ContentHeight: Layout {
     func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
         let whole = ProposedViewSize(width: proposal.width, height: nil)
-        guard let content = subviews.first?.sizeThatFits(whole) else { return .zero }
+        var content = CGSize.zero
+        for view in subviews {
+            content = view.sizeThatFits(whole)
+        }
         return CGSize(width: content.width, height: min(content.height, proposal.height ?? .infinity))
     }
 

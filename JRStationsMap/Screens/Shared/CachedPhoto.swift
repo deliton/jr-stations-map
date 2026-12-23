@@ -19,7 +19,13 @@ struct CachedPhoto: View {
     @Environment(\.loadedPhotos) private var loadedPhotos
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(PhotoRetry.self) private var retry: PhotoRetry?
-    @State private var loader = PhotoLoader()
+    @State private var loader: PhotoLoader
+
+    init(photo: Photo?, fallback: EmptyPhoto) {
+        self.photo = photo
+        self.fallback = fallback
+        _loader = State(initialValue: PhotoLoader())
+    }
 
     var body: some View {
         PhotoPlaceholder()

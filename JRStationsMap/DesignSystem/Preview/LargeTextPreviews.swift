@@ -34,14 +34,11 @@ struct LargeTextFrame<Content: View>: View {
 }
 
 struct LargeTextMap<Sheet: View>: View {
-    static var height: CGFloat { 780 }
     @ViewBuilder let sheet: () -> Sheet
 
     var body: some View {
         Color.clear
-            .overlay(alignment: .bottom) {
-                sheet().modifier(PullableSheet(full: Self.height, onClose: {}))
-            }
+            .overlay(alignment: .bottom, content: sheet)
             .background(Color(.mapBg))
     }
 }
@@ -50,6 +47,7 @@ struct LargeTextMap<Sheet: View>: View {
     LargeTextMap {
         if let fact = StationSample.selection.fact {
             MapAreaSheet(fact: fact, creditsOpen: true, onClose: {})
+                .modifier(PullableSheet(full: 780, onClose: {}))
         }
     }
     .dynamicTypeSize(.accessibility3)
@@ -59,6 +57,7 @@ struct LargeTextMap<Sheet: View>: View {
     LargeTextMap {
         if let fact = StationSample.selection.fact {
             MapAreaSheet(fact: fact, onClose: {})
+                .modifier(PullableSheet(full: 780, onClose: {}))
         }
     }
     .dynamicTypeSize(.accessibility5)
@@ -67,6 +66,7 @@ struct LargeTextMap<Sheet: View>: View {
 #Preview("Large text · Station sheet at the largest size") {
     LargeTextMap {
         MapStationSheet(selection: StationSample.nearby, isNearest: true, trip: StationSample.trip) { _ in }
+            .modifier(PullableSheet(full: 780, onClose: {}))
     }
     .dynamicTypeSize(.accessibility5)
 }
