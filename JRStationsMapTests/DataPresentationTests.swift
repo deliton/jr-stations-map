@@ -68,7 +68,7 @@ struct DataPresentationTests {
     func everySourceIsNamedInBothLanguages(source: DataSource) {
         let credit = source.credit
         #expect(credit.key.japanese.contains { !$0.isASCII })
-        #expect(credit.key.english.allSatisfy(\.isASCII))
+        #expect(credit.key.english.allSatisfy { $0.isASCII })
         #expect(credit.value.japanese != credit.value.english)
     }
 
