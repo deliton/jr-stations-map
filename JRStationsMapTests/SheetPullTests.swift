@@ -146,6 +146,41 @@ struct SheetPullTests {
         #expect(calls.opened == 1)
     }
 
+    @Test func theScreenWatchesForPullsOnlyWhileTheSheetIsThere() async throws {
+        let sheet = Color.clear.frame(height: 210)
+            .modifier(PullableSheet(full: 810, pull: Self.pull(), onOpen: actions.open, onClose: actions.close))
+        let window = try Host.show(sheet)
+        try await Host.settle()
+        let screen = try #require(window.rootViewController?.view)
+        let area = try #require(Self.areas(in: screen).first)
+        #expect(area.pan.view === screen)
+        #expect(area.pan.delegate is SheetPanTracker)
+        #expect(area.bounds.height >= 210)
+        window.rootViewController = nil
+        window.isHidden = true
+        try await Host.settle()
+        #expect(area.pan.view == nil)
+    }
+
+    static func areas(in view: UIView) -> [SheetPanArea] {
+        let own = (view as? SheetPanArea).map { [$0] } ?? []
+        return own + view.subviews.flatMap { areas(in: $0) }
+    }
+
+    @Test func theHandleDeselectsForVoiceOver() async throws {
+        let sheet = MapStationSheet(selection: StationSample.nearby, onOpen: { _ in }, onDeselect: actions.close)
+        let handle = try #require(sheet.handle)
+        #expect(handle.identifier == "map.sheet.deselect")
+        handle.action()
+        #expect(calls.closed == 1)
+        #expect(MapStationSheet(selection: StationSample.nearby) { _ in }.handle == nil)
+        let window = try Host.show(sheet)
+        try await Host.settle()
+        window.isHidden = true
+    }
+}
+
+extension SheetPullTests {
     @Test func thePanReportsUpwardTravelAndIgnoresSidewaysOnes() {
         var drags: [SheetDrag] = []
         let tracker = SheetPanTracker { drags.append($0) }
@@ -195,39 +230,6 @@ struct SheetPullTests {
         #expect(tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
         touch.spot = CGPoint(x: 100, y: -1)
         #expect(!tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
-    }
-
-    @Test func theScreenWatchesForPullsOnlyWhileTheSheetIsThere() async throws {
-        let sheet = Color.clear.frame(height: 210)
-            .modifier(PullableSheet(full: 810, pull: Self.pull(), onOpen: actions.open, onClose: actions.close))
-        let window = try Host.show(sheet)
-        try await Host.settle()
-        let screen = try #require(window.rootViewController?.view)
-        let area = try #require(Self.areas(in: screen).first)
-        #expect(area.pan.view === screen)
-        #expect(area.pan.delegate is SheetPanTracker)
-        #expect(area.bounds.height >= 210)
-        window.rootViewController = nil
-        window.isHidden = true
-        try await Host.settle()
-        #expect(area.pan.view == nil)
-    }
-
-    static func areas(in view: UIView) -> [SheetPanArea] {
-        let own = (view as? SheetPanArea).map { [$0] } ?? []
-        return own + view.subviews.flatMap { areas(in: $0) }
-    }
-
-    @Test func theHandleDeselectsForVoiceOver() async throws {
-        let sheet = MapStationSheet(selection: StationSample.nearby, onOpen: { _ in }, onDeselect: actions.close)
-        let handle = try #require(sheet.handle)
-        #expect(handle.identifier == "map.sheet.deselect")
-        handle.action()
-        #expect(calls.closed == 1)
-        #expect(MapStationSheet(selection: StationSample.nearby) { _ in }.handle == nil)
-        let window = try Host.show(sheet)
-        try await Host.settle()
-        window.isHidden = true
     }
 }
 
