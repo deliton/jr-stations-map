@@ -15,7 +15,7 @@ enum DataSource: CaseIterable {
         switch self {
         case .stations: LocalizedText(japanese: "駅のデータ", english: "Station data")
         case .places: LocalizedText(japanese: "場所のデータ", english: "Places")
-        case .openStreetMap: LocalizedText(japanese: "場所のデータ（OSM）", english: "Places marked OpenStreetMap")
+        case .openStreetMap: LocalizedText(japanese: "場所のデータ（OSM）", english: "Places (OSM)")
         case .photos: LocalizedText(japanese: "写真", english: "Photos")
         case .texts: LocalizedText(japanese: "駅と町の文章", english: "Station and town texts")
         case .lineShapes: LocalizedText(japanese: "路線の形", english: "Line shapes")
