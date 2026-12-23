@@ -18,9 +18,12 @@ In the app, the button beside the search bar on the map opens "About this app" (
 
 ## Publishing
 
-`.github/workflows/pages.yml` puts `docs/site` on GitHub Pages at `https://deliton.github.io/jr-stations-map/`. It runs only when someone starts it, never by itself.
+`.github/workflows/pages.yml` puts `docs/site` on GitHub Pages at `https://eki-maps.sakurabit.net/`. It runs only when someone starts it, never by itself.
 
-1. In the repository settings, under Pages, set the source to GitHub Actions. This is needed once.
-2. Under Actions, open "Publish pages" and run it on `main`.
+These steps are needed once, in this order. GitHub asks for the domain in the settings before the DNS record exists, so that nobody else can put a site on it.
 
-Run it again after a change to the pages. The address follows the name of the repository, and GitHub does not redirect it after a rename. If the app gets a new name, rename the repository first, update `AppPage.site` and the names in the pages, and publish after that.
+1. In the repository settings, under Pages, set the source to GitHub Actions, write `eki-maps.sakurabit.net` under Custom domain and save.
+2. In the DNS of `sakurabit.net`, add a `CNAME` record from `eki-maps` to `deliton.github.io`, with no repository name.
+3. When GitHub offers it, which can take up to 24 hours, turn on Enforce HTTPS.
+
+To publish, open "Publish pages" under Actions and run it on `main`. Run it again after a change to the pages. With a workflow, GitHub needs no `CNAME` file in the repository, and the address stays the same if the repository is renamed.

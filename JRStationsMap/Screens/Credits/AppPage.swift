@@ -4,7 +4,7 @@ enum AppPage: String, CaseIterable, Identifiable {
     case privacy
     case support
 
-    static let site = "https://deliton.github.io/jr-stations-map/"
+    static let site = "https://eki-maps.sakurabit.net/"
 
     var id: String { rawValue }
 
