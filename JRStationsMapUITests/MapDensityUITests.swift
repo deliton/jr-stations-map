@@ -44,10 +44,7 @@ final class MapDensityUITests: XCTestCase {
         let before = try XCTUnwrap(settledPins(in: app).first { $0.identifier == identifier }).frame
         let side: CGFloat = before.midX > app.frame.midX ? -1 : 1
         let start = pin.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-        start.press(
-            forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 100 * side, dy: 0)), withVelocity: .slow,
-            thenHoldForDuration: 1
-        )
+        AppLaunch.drag(from: start, by: CGVector(dx: 100 * side, dy: 0))
         let after = try XCTUnwrap(settledPins(in: app).first { $0.identifier == identifier }).frame
         let detail = "from \(before) to \(after)"
         XCTAssertGreaterThan((after.midX - before.midX) * side, 30, "the map did not follow the finger, \(detail)")

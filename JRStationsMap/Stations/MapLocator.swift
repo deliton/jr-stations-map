@@ -17,6 +17,7 @@ final class MapLocator {
             isAhead = true
         }
     }
+    let hold = MapHold()
     var notice: LocationNotice?
     private(set) var nearestID: String?
     private var openedID: String?

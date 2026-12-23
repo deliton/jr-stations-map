@@ -109,8 +109,12 @@ final class SheetPanArea: UIView {
 
 @MainActor
 final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
+    static let slack: CGFloat = 10
+
     var onDrag: (SheetDrag) -> Void
     weak var area: UIView?
+    private var start: CGFloat = 0
+    private var lead: CGFloat = 0
 
     init(onDrag: @escaping (SheetDrag) -> Void) {
         self.onDrag = onDrag
@@ -118,16 +122,23 @@ final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
 
     @objc func track(_ pan: UIPanGestureRecognizer) {
         switch pan.state {
-        case .began: pan.setTranslation(.zero, in: nil)
-        case .changed: onDrag(.moved(-pan.translation(in: nil).y))
-        case .ended: onDrag(.ended(-pan.translation(in: nil).y, speed: -pan.velocity(in: nil).y))
+        case .began: lead = min(max(pan.location(in: nil).y - start, -Self.slack), Self.slack)
+        case .changed: onDrag(.moved(travel(pan)))
+        case .ended: onDrag(.ended(travel(pan), speed: -pan.velocity(in: nil).y))
         default: onDrag(.cancelled)
         }
     }
 
+    private func travel(_ pan: UIPanGestureRecognizer) -> CGFloat {
+        start + lead - pan.location(in: nil).y
+    }
+
     func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
-        guard let area else { return false }
-        return area.bounds.contains(touch.location(in: area))
+        guard let area, area.bounds.contains(touch.location(in: area)) else { return false }
+        if recognizer.numberOfTouches == 0 {
+            start = touch.location(in: nil).y
+        }
+        return true
     }
 
     func gestureRecognizerShouldBegin(_ recognizer: UIGestureRecognizer) -> Bool {
