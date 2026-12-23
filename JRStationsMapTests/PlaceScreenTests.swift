@@ -53,9 +53,14 @@ struct PlaceScreenTests {
     @Test func aPlaceAcrossTheWaterSaysFerryAndNotWalk() {
         let ferry = PlaceStation(station: StationSample.kyotoSummary, walkMinutes: 0, ferryMinutes: 10)
         #expect(PlaceFacts.trip(from: ferry).id == "ferry")
+        let line = LocalizedText(japanese: "山陽本線", english: "San'yō Line")
+        #expect(PlaceFacts.approach(ferry, lines: line).japanese == "山陽本線 · フェリー10分")
+        #expect(PlaceFacts.approach(ferry, lines: line).english == "San'yō Line · 10 min by ferry")
         #expect(PlaceFacts.access(ferry).english == "About 10 min by ferry from the pier near Kyōto Station.")
         let walk = PlaceStation(station: StationSample.kyotoSummary, walkMinutes: 15)
         #expect(PlaceFacts.trip(from: walk).id == "walk")
+        #expect(PlaceFacts.approach(walk, lines: line).japanese == "山陽本線 · 徒歩15分")
+        #expect(PlaceFacts.approach(walk, lines: line).english == "San'yō Line · 15 min walk")
         #expect(PlaceFacts.access(walk).english == "About 15 min walk from Kyōto Station.")
     }
 

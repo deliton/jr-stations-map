@@ -82,6 +82,19 @@ enum PlaceFacts {
         return Stat(id: "walk", label: "駅から徒歩", value: .distance(.walk(minutes: link.walkMinutes)))
     }
 
+    static func approach(_ link: PlaceStation, lines: LocalizedText) -> LocalizedText {
+        if let minutes = link.ferryMinutes {
+            return LocalizedText(
+                japanese: "\(lines.japanese) · フェリー\(minutes)分",
+                english: "\(lines.english) · \(minutes) min by ferry"
+            )
+        }
+        return LocalizedText(
+            japanese: "\(lines.japanese) · 徒歩\(link.walkMinutes)分",
+            english: "\(lines.english) · \(link.walkMinutes) min walk"
+        )
+    }
+
     static func paragraphs(of text: LocalizedText) -> [LocalizedText] {
         let japanese = split(text.japanese)
         let english = split(text.english)
