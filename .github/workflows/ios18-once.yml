@@ -33,7 +33,9 @@ jobs:
       - name: Runtimes on this Mac
         run: xcrun simctl list runtimes
       - name: Let the snapshot tests run on iOS 18
-        run: sed -i '' 's/required_os: 26/required_os: 18/' .prefire.yml
+        run: |
+          sed -i '' 's/required_os: 26/required_os: 18/' .prefire.yml
+          grep required_os .prefire.yml
       - name: Test
         env:
           SOURCE_PACKAGES: build/SourcePackages
