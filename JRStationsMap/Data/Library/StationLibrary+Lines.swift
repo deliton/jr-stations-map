@@ -43,13 +43,16 @@ extension StationLibrary {
         }
         guard let line = found else { return nil }
         let sql = """
-            SELECT \(Self.stationColumns), ls.seq, ls.station_code, ls.branch, ls.covered_by FROM line_station ls
-            JOIN station s ON s.id = ls.station_id WHERE ls.line_id = ?1 ORDER BY ls.seq, s.id
+            SELECT \(Self.stationColumns), ls.seq, ls.station_code, ls.branch, ls.covered_by,
+            b.from_station_id, b.to_station_id FROM line_station ls JOIN station s ON s.id = ls.station_id
+            LEFT JOIN line_branch b ON b.line_id = ls.line_id AND b.id = ls.branch
+            WHERE ls.line_id = ?1 ORDER BY ls.seq, s.id
             """
         let stops = try database.rows(sql, [.text(id)]) { row in
             LineStop(
                 station: Self.summary(row, from: 0), sequence: row.integer(8), code: row.optionalText(9),
-                branch: row.optionalText(10), coveredBy: row.optionalText(11)
+                branch: row.optionalText(10), coveredBy: row.optionalText(11),
+                junction: row.optionalText(12), rejoins: row.optionalText(13)
             )
         }
         return try profile(of: line, stops: stops)

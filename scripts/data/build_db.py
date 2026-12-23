@@ -14,7 +14,7 @@ import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 9
+SCHEMA_VERSION = 10
 SKIPPED_TABLES = ("sqlite_", *search_db.TABLES)
 
 STATION_COLUMNS = (
@@ -146,6 +146,14 @@ def line_station_rows(data: dict) -> list[tuple]:
     ]
 
 
+def line_branch_rows(data: dict) -> list[tuple]:
+    return [
+        (line["id"], branch["id"], branch["from"], branch["to"])
+        for line in data["lines"]
+        for branch in line["branches"]
+    ]
+
+
 def other_line_rows(data: dict) -> list[tuple]:
     return [
         (row["station"], row["operator_ja"], row.get("operator_en"), row["line_ja"], row.get("line_en"))
@@ -198,6 +206,13 @@ def meta_rows(data: dict) -> list[tuple[str, str]]:
     ]
 
 
+def fill_line_stations(connection: sqlite3.Connection, data: dict) -> None:
+    station_columns = ("line_id", "station_id", "seq", "station_code", "branch", "covered_by")
+    insert(connection, "line_station", station_columns, line_station_rows(data))
+    branch_columns = ("line_id", "id", "from_station_id", "to_station_id")
+    insert(connection, "line_branch", branch_columns, line_branch_rows(data))
+
+
 def fill(connection: sqlite3.Connection, data: dict) -> None:
     operators = [(o["id"], o["qid"], o["name_ja"], o["name_en"], o["is_jr"]) for o in data["operators"]]
     insert(connection, "operator", ("id", "qid", "name_ja", "name_en", "is_jr"), operators)
@@ -223,8 +238,7 @@ def fill(connection: sqlite3.Connection, data: dict) -> None:
         "qid",
     )
     insert(connection, "line", line_columns, line_rows(data))
-    station_columns = ("line_id", "station_id", "seq", "station_code", "branch", "covered_by")
-    insert(connection, "line_station", station_columns, line_station_rows(data))
+    fill_line_stations(connection, data)
     other_columns = ("station_id", "operator_name_ja", "operator_name_en", "line_name_ja", "line_name_en")
     insert(connection, "station_other_line", other_columns, other_line_rows(data))
     section_columns = ("line_id", "seq", "official_line_id", "from_station_id", "to_station_id")

@@ -30,6 +30,15 @@ def spellings(name: str | None) -> set[str]:
     return {text, text.replace("ヶ", "ケ"), text.replace("ケ", "ヶ")} - {""}
 
 
+STOP_IN_FRONT = re.compile(r"駅(前|東口|西口|南口|北口)$")
+OTHER_PREFIXES = re.compile(r"^(京阪|京成|西鉄|山陽|津軽|近鉄|阪急|阪神|名鉄|南海|東武|西武|京急|相鉄)(?=.)")
+
+
+def other_names(name: str) -> set[str]:
+    text = STOP_IN_FRONT.sub("", name)
+    return {match_name(found) for found in (name, text, OTHER_PREFIXES.sub("", text))}
+
+
 EN_PREFIXES = ("JR Hokkaido ", "JR East ", "JR Central ", "JR West ", "JR Shikoku ", "JR Kyushu ")
 
 
@@ -51,7 +60,8 @@ def interchange_names(interchanges: list[dict]) -> dict[str, set[str]]:
 def other_lines(stations: list[dict], others: list[dict], interchanges: list[dict] = ()) -> list[dict]:
     by_name: dict[str, list[dict]] = defaultdict(list)
     for other in others:
-        by_name[match_name(other["name"])].append(other)
+        for name in sorted(other_names(other["name"])):
+            by_name[name].append(other)
     linked = interchange_names(list(interchanges))
     rows = {}
     for station in stations:

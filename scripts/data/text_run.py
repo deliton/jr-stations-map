@@ -365,7 +365,8 @@ def process(job: dict, model, path: Path, kind: dict, settings: dict) -> str:
 def corrected(record: dict, path: Path, settings: dict, status: str, always: bool = False) -> str:
     changed, unmatched = text_fix.apply(record, settings["corrections"])
     settings["unmatched"] += unmatched
-    if changed or always:
+    translated = text_fix.translate(record, settings.get("english", {}))
+    if changed or translated or always:
         write_json(path, record)
     return status
 
@@ -439,6 +440,16 @@ def report_notes(unmatched: list[str], errors: list[str], model) -> str:
     return text
 
 
+def run_settings(args: argparse.Namespace) -> dict:
+    return {
+        "today": args.today,
+        "labels": name_labels(args.data),
+        "corrections": text_fix.load(args.out / "corrections.json"),
+        "english": text_fix.load_english(args.out / "english.json"),
+        "unmatched": [],
+    }
+
+
 def run(args: argparse.Namespace, request=None) -> int:
     fetch = cached(request or text_sources.request_json)
     errors: list[str] = []
@@ -452,12 +463,7 @@ def run(args: argparse.Namespace, request=None) -> int:
     if args.mode == "live" and total > args.max_usd:
         raise SystemExit(f"estimated ${total:.2f} is above --max-usd {args.max_usd:.2f}")
     model = make_model(args.mode, args.replies, args.save_replies)
-    settings = {
-        "today": args.today,
-        "labels": name_labels(args.data),
-        "corrections": text_fix.load(args.out / "corrections.json"),
-        "unmatched": [],
-    }
+    settings = run_settings(args)
 
     def station_step(job: dict) -> str:
         return process(job, model, args.out / "stations" / f"{job['station']['id']}.json", STATION_KIND, settings)

@@ -7,6 +7,7 @@ from pathlib import Path
 
 import place_text
 import text_ai
+import text_fix
 import text_model
 import text_names
 import text_run
@@ -159,6 +160,11 @@ def apply_retranslation(record: dict, plan: dict, model, settings: dict, sources
     record["generated_on"] = settings["today"]
 
 
+def save(path: Path, record: dict, settings: dict) -> None:
+    text_fix.translate(record, settings.get("english", {}))
+    text_run.write_json(path, record)
+
+
 def record_id(record: dict) -> str:
     return record.get("station_id") or record.get("town_id") or record.get("place_id") or "record"
 
@@ -197,7 +203,7 @@ def station_step(job: dict, model, settings: dict) -> str:
         apply_story(job, model, settings)
     if model is not None and job.get("retranslate"):
         apply_retranslation(record, job["retranslate"], model, settings, own_source(job["sources"], "S1"))
-    text_run.write_json(job["path"], record)
+    save(job["path"], record, settings)
     return outcome(job, model)
 
 
@@ -208,7 +214,7 @@ def town_step(job: dict, model, settings: dict) -> str:
     if model is not None and job.get("retranslate"):
         apply_retranslation(record, job["retranslate"], model, settings, job["sources"])
     if model is not None and job["costs"]:
-        text_run.write_json(job["path"], record)
+        save(job["path"], record, settings)
     return outcome(job, model)
 
 
@@ -235,7 +241,7 @@ def place_step(job: dict, model, settings: dict) -> str:
         return outcome(job, model)
     if job.get("retranslate"):
         apply_retranslation(job["record"], job["retranslate"], model, settings, job["sources"])
-        text_run.write_json(job["path"], job["record"])
+        save(job["path"], job["record"], settings)
         return outcome(job, model)
     place, sources = job["item"], job["sources"]
     reply = model.complete(f"{place['id']}-place", job["place"])
@@ -246,9 +252,7 @@ def place_step(job: dict, model, settings: dict) -> str:
         texts = [item["text"] for item in history]
         en = model.complete(f"{place['id']}-place-en", text_story.list_translate_request(texts, names))
         english = text_story.checked_list(texts, en, names, sources, dropped)
-    text_run.write_json(
-        job["path"], place_record(place, sources, place_text.merged(history, english), dropped, settings)
-    )
+    save(job["path"], place_record(place, sources, place_text.merged(history, english), dropped, settings), settings)
     return outcome(job, model)
 
 
@@ -382,7 +386,12 @@ def report(jobs: list[dict], statuses: list[str | None], mode: str, model, error
 def run(args: argparse.Namespace, request=None) -> int:
     fetch = text_run.cached(request or text_sources.request_json)
     errors: list[str] = []
-    settings = {"out": args.out, "today": args.today, "labels": text_run.name_labels(args.data)}
+    settings = {
+        "out": args.out,
+        "today": args.today,
+        "labels": text_run.name_labels(args.data),
+        "english": text_fix.load_english(args.out / "english.json"),
+    }
     jobs = plan(args, settings, fetch, errors)
     estimate = total([cost for job in jobs for cost in job["costs"]])
     if args.mode == "live" and estimate["usd"] > args.max_usd:

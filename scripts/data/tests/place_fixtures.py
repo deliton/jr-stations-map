@@ -62,16 +62,6 @@ PLACES = {
     "museum": [TOJI, HOKKAIDO],
 }
 
-PLACE_ADMIN = {
-    "s": entity("Q70001"),
-    "a1Ja": {"value": "南区"},
-    "a1En": {"value": "Minami-ku"},
-    "a2Ja": {"value": "京都市"},
-    "a2En": {"value": "Kyoto"},
-    "a3Ja": {"value": "京都府"},
-}
-
-
 ARTICLES = {
     "山崎温泉 (京都府)": {
         "categories": [{"title": "Category:京都府の温泉"}],

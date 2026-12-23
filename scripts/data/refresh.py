@@ -110,9 +110,9 @@ def place_counts(stations: list[dict], links: list[dict], categories: dict[str, 
     return result
 
 
-def with_places(new: dict, request, previous: list[dict], land=None) -> dict:
+def with_places(new: dict, request, previous: list[dict], areas: places.Areas | None = None) -> dict:
     shown = [station for station in new["stations"] if is_shown(station)]
-    return new | places.collect(shown, new["lines"], request, previous, land)
+    return new | places.collect(shown, new["lines"], request, previous, areas)
 
 
 def coverage(new: dict) -> dict[str, dict[str, int]]:
@@ -169,10 +169,9 @@ def collect(
     operators, stations = wikidata.fetch(**options)
     qids = {operator["id"]: operator["qid"] for operator in operators}
     fixes = station_rules.load()
-    stations = station_rules.with_closures(
-        missing.add(stations, list(features), set(qids.values()), request or request_json), fixes["closed"]
-    )
-    stations = service.mark(stations, list(features), request or request_json)
+    stations = missing.add(stations, list(features), set(qids.values()), request or request_json)
+    stations = station_rules.corrected(stations, fixes)
+    stations = station_rules.with_buses(service.mark(stations, list(features), request or request_json), fixes["brt"])
     definitions = popular.load()
     named = {definition["qid"] for definition in definitions if definition.get("qid")}
     raw = wikidata_lines.fetch(qids, {s["id"] for s in stations}, request or request_json, named)
@@ -195,7 +194,8 @@ def collect(
     new |= tracks.derive(new["lines"], stations, sections, list(features))
     found = transfers.other_lines(stations, list(others), new["interchanges"])
     new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
-    new = with_places(new, request, previous.get("place_photos", []), land)
+    around = places.Areas(land, lambda points: n03.by_station(locate(points), names)) if locate else None
+    new = with_places(new, request, previous.get("place_photos", []), around)
     new["coverage"] = coverage(new)
     return new
 

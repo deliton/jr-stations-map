@@ -41,15 +41,32 @@
   "Q7456750": {"name_ja": "瀬戸大橋線", "color": "1678C7", "source": "https://www.westjr.co.jp/global/en/howto/howtosign/ubn_okayama.pdf"},
   "wakamatsu-jr-kyushu": {"name_ja": "若松線", "color": "0994DC", "source": "https://www.jrkyushu.co.jp/railway/routemap/rootmap_num.pdf"},
   "Q124178776": {"name_ja": "原田線", "color": "40BA4E", "source": "https://www.jrkyushu.co.jp/railway/routemap/rootmap_num.pdf"},
-  "Q898907": {"name_ja": "美祢線", "color": "E50C91", "source": "https://www.westjr.co.jp/global/en/howto/howtosign/ubn_hiroshima.pdf"}
+  "Q898907": {"name_ja": "美祢線", "color": "E50C91", "source": "https://www.westjr.co.jp/global/en/howto/howtosign/ubn_hiroshima.pdf"},
+  "Q1188357-jr-central": {"name_ja": "高山本線", "color": "9C1618", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"},
+  "Q1078110-jr-central": {"name_ja": "中央本線", "color": "3B6C9C", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"},
+  "Q1199703-jr-central": {"name_ja": "関西本線", "color": "3DBC87", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"},
+  "Q871587": {"name_ja": "武豊線", "color": "83502F", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"},
+  "Q582803-jr-central": {"name_ja": "紀勢本線", "color": "58595B", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"},
+  "Q872023": {"name_ja": "参宮線", "color": "58595B", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"},
+  "Q5359442": {"name_ja": "名松線", "color": "58595B", "source": "https://global.jr-central.co.jp/en/info/railwaymap/_pdf/railwaymap.pdf"}
  },
  "no_official_color": {
-  "Q871587": "武豊線: JR Central gives its lines no colour of their own",
   "Q872540": "筑豊本線: JR Kyushu gives each of its three sections its own colour (若松線 JE blue, 福北ゆたか線 JC orange, 原田線 JG green) and the whole line none; Wikidata's FF0000 is not one of them",
   "Q5357535": "氷見線: outside JR West's numbered areas, so no line colour"
  },
  "off_line": {
-  "Q1190152": {"Q855584": "福島 has platforms only on 大阪環状線; MLIT N02 lists it on 東海道線 because the 梅田貨物線 runs past it"},
+  "Q5360616": {
+   "Q5760676": "彦山: the track past 添田 is the 日田彦山線BRT bus road since 2023-08-28; trains end at 添田 (https://ja.wikipedia.org/wiki/添田駅)",
+   "Q4898235": "夜明: the track past 添田 is the 日田彦山線BRT bus road since 2023-08-28; trains end at 添田 (https://ja.wikipedia.org/wiki/添田駅)",
+   "Q7705341": "光岡: the track past 添田 is the 日田彦山線BRT bus road since 2023-08-28; trains end at 添田 (https://ja.wikipedia.org/wiki/添田駅)",
+   "Q5871577": "日田: the track past 添田 is the 日田彦山線BRT bus road since 2023-08-28; trains end at 添田 (https://ja.wikipedia.org/wiki/添田駅)"
+  },
+  "Q1190152": {
+   "Q855584": "福島 has platforms only on 大阪環状線; MLIT N02 lists it on 東海道線 because the 梅田貨物線 runs past it",
+   "Q801695": "大崎 is on 山手線; 湘南新宿ライン trains reach it over a link from 西大井",
+   "Q871805": "荒尾 (岐阜県) is on the branch to 美濃赤坂, which has its own line item",
+   "Q841558": "美濃赤坂 is the end of the branch that has its own line item"
+  },
   "Q861091": {
    "Q8190586": "鳴門線 runs from 池谷 to 鳴門; Wikidata ties 勝瑞 to it because its trains run on to 徳島 over 高徳線",
    "Q8056189": "鳴門線 runs from 池谷 to 鳴門; Wikidata ties 吉成 to it because its trains run on to 徳島 over 高徳線",
@@ -59,6 +76,26 @@
   "Q871096": {
    "Q899171": "宮崎空港線 runs from 田吉 to 宮崎空港; Wikidata ties 南宮崎 to it because its trains run on to 宮崎 over 日豊本線",
    "Q899703": "宮崎空港線 runs from 田吉 to 宮崎空港; Wikidata ties 宮崎 to it because its trains run on to 宮崎 over 日豊本線"
+  },
+  "Q681190": {
+   "Q173919": "池袋 is on 赤羽線, not on 東北本線; 湘南新宿ライン trains run through",
+   "Q7497017": "下野花岡 is on 烏山線; its trains start at 宇都宮"
+  },
+  "Q1134623": {"Q899153": "塩釜 is on 東北本線; the 仙石東北ライン joins the 仙石線 at 高城町"},
+  "Q1191364": {"Q7499126": "酒々井 is on 成田線"},
+  "Q1191671": {
+   "Q5364850": "北小金 is on 常磐線; only freight trains use the link",
+   "Q865196": "馬橋 is on 常磐線; only freight trains use the link",
+   "Q474512": "国立 is on 中央本線; the link carries no regular 武蔵野線 stop"
+  },
+  "Q1366263": {"Q128164": "鶴見 is on 東海道本線; only freight trains use the link from 尻手"},
+  "Q1369263": {"Q801503": "田端 is on 東北本線; only freight trains use the link from 三河島"},
+  "Q575016": {"Q4981057": "児島 is on 本四備讃線, which leaves 予讃線 at 宇多津"},
+  "Q1049803": {
+   "Q857465": "英賀保 is on 山陽本線; 赤穂線 starts at 相生 and its trains run on to 姫路",
+   "Q5366569": "はりま勝原 is on 山陽本線; 赤穂線 starts at 相生 and its trains run on to 姫路",
+   "Q3611088": "網干 is on 山陽本線; 赤穂線 starts at 相生 and its trains run on to 姫路",
+   "Q5366259": "竜野 is on 山陽本線; 赤穂線 starts at 相生 and its trains run on to 姫路"
   }
  },
  "main_only": {
@@ -68,5 +105,75 @@
   "Q1038051": "信越本線: 横川–軽井沢 closed in 1997 and 軽井沢–篠ノ井, 長野–直江津 went to third-sector railways",
   "Q1151791": "根室本線: 富良野–新得 closed on 2024-04-01",
   "Q1187520": "鹿児島本線: 八代–川内 is 肥薩おれんじ鉄道 since 2004"
+ },
+ "routes": {
+  "Q1070027-jr-east": {
+   "reason": "成田線 runs from 佐倉 to 松岸 with two branches from 成田; Wikidata's shortcuts mixed the airport branch with 酒々井",
+   "main": ["Q7403176", "Q845243", "Q5365309"],
+   "branches": [["Q845243", "Q841454", "Q906732"], ["Q845243", "Q5363815", "Q1043787"]]
+  },
+  "Q681190-jr-east": {
+   "reason": "東北本線: 尾久 lies between 上野 and 赤羽, the 埼京線 track leaves at 赤羽 and comes back at 大宮, and the link to the 仙石線 leaves after 塩釜",
+   "main": ["Q283196", "Q801551", "Q800369", "Q801692", "Q785390"],
+   "branches": [["Q801551", "Q845113", "Q800369"], ["Q800369", "Q844401", "Q801208", "Q801692"], ["Q898930", "Q899730", "Q899744"], ["Q899153", "Q7677017"]]
+  },
+  "Q741145-jr-east": {
+   "reason": "京葉線: 西船橋 is joined to both 市川塩浜 and 南船橋",
+   "main": ["Q283196", "Q844441", "Q2258179", "Q2259071", "Q844422"],
+   "branches": [["Q844441", "Q128803", "Q2259071"]]
+  },
+  "Q807038-jr-east": {
+   "reason": "磐越西線: trains turn round at 会津若松, which lies at the end of a spur",
+   "main": ["Q385879", "Q5771333", "Q4699462", "Q5321255", "Q701753"],
+   "branches": []
+  },
+  "Q947589-jr-hokkaido": {
+   "reason": "石北本線: trains turn round at 遠軽, which lies at the end of a spur",
+   "main": ["Q1073617", "Q7456827", "Q5377447", "Q8050034", "Q848265"],
+   "branches": []
+  },
+  "Q1078110-jr-east": {
+   "reason": "中央本線: the old route through 辰野 leaves at 岡谷 and comes back at 塩尻",
+   "main": ["Q283196", "Q843826", "Q8013585", "Q842897"],
+   "branches": [["Q843826", "Q843948", "Q843973", "Q7497262", "Q7094422", "Q842897"]]
+  },
+  "Q1078117-jr-kyushu": {
+   "reason": "長崎本線: the new route through 現川 leaves at 喜々津 and comes back at 浦上",
+   "main": ["Q840544", "Q5356036", "Q6958730", "Q5356132", "Q1076315"],
+   "branches": [["Q5356036", "Q5356149", "Q5355514", "Q5356132"]]
+  },
+  "Q1151119-jr-hokkaido": {
+   "reason": "函館本線: the 砂原 route leaves at 大沼 and comes back at 森",
+   "main": ["Q1151274", "Q1049310", "Q1049391", "Q1049269", "Q864617", "Q864405", "Q1073617"],
+   "branches": [["Q1049310", "Q898599", "Q898620", "Q898571", "Q898787", "Q898613", "Q898576", "Q864405"]]
+  },
+  "Q1190152-jr-east": {
+   "reason": "東海道本線 runs through 川崎; the 品鶴線 through 武蔵小杉 leaves at 品川 and comes back at 鶴見",
+   "main": ["Q283196", "Q801442", "Q801690", "Q80420", "Q800981", "Q80562", "Q128164", "Q800412"],
+   "branches": [["Q801442", "Q844193", "Q801207", "Q801434", "Q128164"], ["Q801207", "Q48755701"]]
+  },
+  "Q1191364-jr-east": {
+   "reason": "総武本線 starts at 東京; the track from 御茶ノ水 joins it at 錦糸町",
+   "main": ["Q283196", "Q844148", "Q844182", "Q801017", "Q800625", "Q861084"],
+   "branches": [["Q801017", "Q801389", "Q800404", "Q800374", "Q801289"]]
+  },
+  "Q1366263-jr-east": {
+   "reason": "南武線 runs from 川崎 to 立川, with a branch from 尻手 to 浜川崎",
+   "main": ["Q80562", "Q5367537", "Q801501"],
+   "branches": [["Q5367537", "Q5366338", "Q6379722", "Q21020014", "Q1581467"]]
+  },
+  "Q575016-jr-shikoku": {
+   "reason": "予讃線: the route through 内子 leaves at 向井原 and comes back at 伊予大洲 over the 内子線",
+   "main": ["Q860503", "Q944990", "Q898941", "Q899112", "Q898968", "Q1057654"],
+   "branches": [["Q944990", "Q267402", "Q899541"], ["Q898968", "Q900418"]]
+  },
+  "Q1195170-jr-east": {
+   "reason": "鶴見線: trains to 大川 leave from 安善, they no longer stop at 武蔵白石",
+   "main": ["Q1581492", "Q1581479", "Q4803534", "Q128164"],
+   "branches": [["Q1581479", "Q1581453"], ["Q4803534", "Q1581516", "Q1052602"]]
+  }
+ },
+ "names_en": {
+  "Q11609262": {"name_ja": "美濃赤坂線", "name_en": "Mino-Akasaka Line", "source": "https://ja.wikipedia.org/wiki/美濃赤坂線"}
  }
 }

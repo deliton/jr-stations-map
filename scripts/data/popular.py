@@ -128,6 +128,7 @@ def record(definition: dict, stations: list[str], network: Network) -> dict:
         "sections": sections,
         "stations": rows,
         "links": [],
+        "branches": [],
         "loop": definition["sections"][0]["from"] == definition["sections"][-1]["to"],
     }
 

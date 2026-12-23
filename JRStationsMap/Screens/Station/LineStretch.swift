@@ -122,10 +122,30 @@ struct LineStretch: Hashable, Sendable {
 
 enum StretchPath {
     static func stops(through stationID: String, in stops: [LineStop]) -> [LineStop] {
-        let main = stops.filter { $0.branch == nil }
-        guard let branch = stops.first(where: { $0.station.id == stationID })?.branch else { return main }
+        let branch = stops.first { $0.station.id == stationID }?.branch
         let own = stops.filter { $0.branch == branch }
-        guard let junction = main.firstIndex(where: { $0.station.id == branch }) else { return own }
-        return Array(main[...junction]) + own
+        return before(own, in: stops) + own + after(own, in: stops)
+    }
+
+    private static func before(_ own: [LineStop], in stops: [LineStop]) -> [LineStop] {
+        guard let first = own.first, first.branch != nil, let junction = first.leaves,
+            let main = trunk(of: junction, in: stops, besides: first.branch)
+        else { return [] }
+        return before(main.stops, in: stops) + main.stops[...main.index]
+    }
+
+    private static func after(_ own: [LineStop], in stops: [LineStop]) -> [LineStop] {
+        guard let last = own.last, let rejoined = last.rejoins,
+            let main = trunk(of: rejoined, in: stops, besides: last.branch)
+        else { return [] }
+        return main.stops[main.index...] + after(main.stops, in: stops)
+    }
+
+    private static func trunk(
+        of stationID: String, in stops: [LineStop], besides branch: String?
+    ) -> (stops: [LineStop], index: Int)? {
+        guard let stop = stops.first(where: { $0.station.id == stationID && $0.branch != branch }) else { return nil }
+        let own = stops.filter { $0.branch == stop.branch }
+        return own.firstIndex { $0.station.id == stationID }.map { (own, $0) }
     }
 }

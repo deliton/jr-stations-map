@@ -134,6 +134,36 @@ struct LineStretchTests {
         #expect(item.directions.end?.english == "uji")
     }
 
+    static func side(
+        _ ids: [String], from sequence: Int, key: String, junction: String, to end: String?
+    ) -> [LineStop] {
+        ids.enumerated().map { index, id in
+            LineStop(
+                station: StationSample.summary(id, id, id), sequence: sequence + index, code: nil, branch: key,
+                junction: junction, rejoins: end
+            )
+        }
+    }
+
+    @Test func aTrackThatComesBackGoesOnAlongTheMainLine() throws {
+        let track = Self.side(["tofukuji", "inari"], from: 5, key: "kyoto", junction: "kyoto", to: "katsuragawa")
+        let stretch = try #require(LineStretch(stops: Self.stops + track, stationID: "inari"))
+        #expect(stretch.stops.map(\.station.id) == ["yamashina", "kyoto", "tofukuji", "inari", "katsuragawa"])
+        #expect(!stretch.isOnBranch)
+    }
+
+    @Test func twoBranchesOfOneStationAndABranchOfABranchKeepTheirOwnWay() throws {
+        let stops =
+            Self.stops + Self.side(["fushimi", "uji"], from: 5, key: "kyoto", junction: "kyoto", to: nil)
+            + Self.side(["saiin"], from: 7, key: "kyoto-2", junction: "kyoto", to: nil)
+            + Self.side(["nara"], from: 8, key: "fushimi", junction: "fushimi", to: nil)
+        let second = try #require(LineStretch(stops: stops, stationID: "saiin"))
+        #expect(second.stops.map(\.station.id) == ["yamashina", "kyoto", "saiin"])
+        let deep = try #require(LineStretch(stops: stops, stationID: "nara"))
+        #expect(deep.stops.map(\.station.id) == ["yamashina", "kyoto", "fushimi", "nara"])
+        #expect(deep.isOnBranch)
+    }
+
     @Test func stopNamesDropTheStationWord() {
         #expect(StopName.short("Yamashina Station") == "Yamashina")
         #expect(StopName.short("山科駅") == "山科")

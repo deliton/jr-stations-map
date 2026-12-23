@@ -1,5 +1,6 @@
 [
  {
+  "branches": [],
   "color": "00B2E5",
   "id": "Q59514-jr-east",
   "kind": "conventional",
@@ -147,6 +148,7 @@
   "toward_start_ja": "青森"
  },
  {
+  "branches": [],
   "color": "6F2D98",
   "id": "Q162747-jr-central",
   "kind": "conventional",
@@ -441,6 +443,7 @@
   "toward_start_ja": "甲府"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q188250-jr-east",
   "kind": "conventional",
@@ -693,6 +696,7 @@
   "toward_start_ja": "柏崎"
  },
  {
+  "branches": [],
   "color": "FFD400",
   "id": "Q253391-jr-east",
   "kind": "conventional",
@@ -847,6 +851,7 @@
   "toward_start_ja": "小山"
  },
  {
+  "branches": [],
   "color": "0000FF",
   "id": "Q302388-jr-east",
   "kind": "conventional",
@@ -980,6 +985,7 @@
   "toward_start_ja": "小山"
  },
  {
+  "branches": [],
   "color": "9370DB",
   "id": "Q385051-jr-east",
   "kind": "conventional",
@@ -1232,6 +1238,7 @@
   "toward_start_ja": "松本"
  },
  {
+  "branches": [],
   "color": "9370DB",
   "id": "Q385051-jr-west",
   "kind": "conventional",
@@ -1316,6 +1323,7 @@
   "toward_start_ja": "南小谷"
  },
  {
+  "branches": [],
   "color": "F15A22",
   "id": "Q385398-jr-east",
   "kind": "conventional",
@@ -1464,7 +1472,7 @@
    },
    {
     "branch": null,
-    "code": "JC59",
+    "code": "JC69",
     "covered_by": null,
     "seq": 20,
     "station": "Q6880751"
@@ -1512,6 +1520,7 @@
   "toward_start_ja": "立川"
  },
  {
+  "branches": [],
   "color": "EE7B28",
   "id": "Q386495-jr-east",
   "kind": "conventional",
@@ -2240,6 +2249,7 @@
   "toward_start_ja": "福島"
  },
  {
+  "branches": [],
   "color": "0F5474",
   "id": "Q391568-jr-east",
   "kind": "conventional",
@@ -2387,6 +2397,7 @@
   "toward_start_ja": "渋川"
  },
  {
+  "branches": [],
   "color": "00AC9A",
   "id": "Q413735-jr-east",
   "kind": "conventional",
@@ -2436,6 +2447,7 @@
   "toward_start_ja": "池袋"
  },
  {
+  "branches": [],
   "color": "00CED1",
   "id": "Q498157-jr-east",
   "kind": "conventional",
@@ -2555,6 +2567,7 @@
   "toward_start_ja": "木更津"
  },
  {
+  "branches": [],
   "color": "F8ABA6",
   "id": "Q511543-jr-west",
   "kind": "conventional",
@@ -2828,6 +2841,7 @@
   "toward_start_ja": "王寺"
  },
  {
+  "branches": [],
   "color": "EF59A1",
   "id": "Q550432-jr-hokkaido",
   "kind": "conventional",
@@ -3024,6 +3038,18 @@
   "toward_start_ja": "釧路"
  },
  {
+  "branches": [
+   {
+    "from": "Q944990",
+    "id": "Q944990",
+    "to": null
+   },
+   {
+    "from": "Q898968",
+    "id": "Q898968",
+    "to": null
+   }
+  ],
   "color": "FBAF18",
   "id": "Q575016-jr-shikoku",
   "kind": "conventional",
@@ -3668,45 +3694,38 @@
     "station": "Q1057654"
    },
    {
-    "branch": "Q873215",
-    "code": null,
-    "covered_by": null,
-    "seq": 91,
-    "station": "Q4981057"
-   },
-   {
     "branch": "Q944990",
     "code": "U07",
     "covered_by": null,
-    "seq": 92,
+    "seq": 91,
     "station": "Q267402"
    },
    {
     "branch": "Q944990",
     "code": "U08",
     "covered_by": null,
-    "seq": 93,
+    "seq": 92,
     "station": "Q899520"
    },
    {
     "branch": "Q944990",
     "code": "U09",
     "covered_by": null,
-    "seq": 94,
+    "seq": 93,
     "station": "Q899589"
    },
    {
     "branch": "Q944990",
     "code": "U10",
     "covered_by": null,
-    "seq": 95,
+    "seq": 94,
     "station": "Q899541"
    },
    {
-    "branch": "Q899112",
+    "branch": "Q898968",
     "code": "U13",
     "covered_by": null,
-    "seq": 96,
+    "seq": 95,
     "station": "Q900418"
    }
   ],
@@ -3717,7 +3736,8 @@
   "toward_start_ja": "高松"
  },
  {
-  "color": "F77321",
+  "branches": [],
+  "color": "58595B",
   "id": "Q582803-jr-central",
   "kind": "conventional",
   "links": [],
@@ -4025,6 +4045,7 @@
   "toward_start_ja": "亀山"
  },
  {
+  "branches": [],
   "color": "F77321",
   "id": "Q582803-jr-west",
   "kind": "conventional",
@@ -4438,6 +4459,7 @@
   "toward_start_ja": "新宮"
  },
  {
+  "branches": [],
   "color": "00BFFF",
   "id": "Q599974-jr-west",
   "kind": "conventional",
@@ -4453,159 +4475,160 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B10",
     "covered_by": null,
     "seq": 1,
     "station": "Q3611081"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B11",
     "covered_by": null,
     "seq": 2,
     "station": "Q5363118"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B12",
     "covered_by": null,
     "seq": 3,
     "station": "Q5363830"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B13",
     "covered_by": null,
     "seq": 4,
     "station": "Q5364773"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B14",
     "covered_by": null,
     "seq": 5,
     "station": "Q1590429"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B15",
     "covered_by": null,
     "seq": 6,
     "station": "Q5364336"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B16",
     "covered_by": null,
     "seq": 7,
     "station": "Q4684027"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B17",
     "covered_by": null,
     "seq": 8,
     "station": "Q5363194"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B18",
     "covered_by": null,
     "seq": 9,
     "station": "Q5364845"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B19",
     "covered_by": null,
     "seq": 10,
     "station": "Q5363235"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B20",
     "covered_by": null,
     "seq": 11,
     "station": "Q5365241"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B21",
     "covered_by": null,
     "seq": 12,
     "station": "Q86873"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B22",
     "covered_by": null,
     "seq": 13,
     "station": "Q5364181"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B23",
     "covered_by": null,
     "seq": 14,
     "station": "Q5365302"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B24",
     "covered_by": null,
     "seq": 15,
     "station": "Q5364270"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B25",
     "covered_by": null,
     "seq": 16,
     "station": "Q5363573"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B26",
     "covered_by": null,
     "seq": 17,
     "station": "Q5367599"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B27",
     "covered_by": null,
     "seq": 18,
     "station": "Q5367380"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B28",
     "covered_by": null,
     "seq": 19,
     "station": "Q5367629"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B29",
     "covered_by": null,
     "seq": 20,
     "station": "Q5367242"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-B30",
     "covered_by": null,
     "seq": 21,
     "station": "Q1073287"
    }
   ],
-  "symbol": null,
+  "symbol": "B",
   "toward_end_en": "Yamashina",
   "toward_end_ja": "山科",
   "toward_start_en": "Ōmi-Shiotsu",
   "toward_start_ja": "近江塩津"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q615964-jr-west",
   "kind": "shinkansen",
@@ -4760,6 +4783,7 @@
   "toward_start_ja": "新大阪"
  },
  {
+  "branches": [],
   "color": "DA70D6",
   "id": "Q648763-jr-east",
   "kind": "conventional",
@@ -4907,6 +4931,7 @@
   "toward_start_ja": "大曲"
  },
  {
+  "branches": [],
   "color": "0000CD",
   "id": "Q660895-jr-central",
   "kind": "shinkansen",
@@ -5047,6 +5072,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "40743C",
   "id": "Q667927-jr-central",
   "kind": "conventional",
@@ -5201,6 +5227,7 @@
   "toward_start_ja": "国府津"
  },
  {
+  "branches": [],
   "color": "FF4500",
   "id": "Q670656-jr-east",
   "kind": "conventional",
@@ -5411,6 +5438,7 @@
   "toward_start_ja": "千葉"
  },
  {
+  "branches": [],
   "color": "2CB431",
   "id": "Q673965-jr-hokkaido",
   "kind": "conventional",
@@ -5460,17 +5488,39 @@
   "toward_start_ja": "鵡川"
  },
  {
+  "branches": [
+   {
+    "from": "Q801551",
+    "id": "Q801551",
+    "to": "Q800369"
+   },
+   {
+    "from": "Q800369",
+    "id": "Q800369",
+    "to": "Q801692"
+   },
+   {
+    "from": "Q898930",
+    "id": "Q898930",
+    "to": null
+   },
+   {
+    "from": "Q899153",
+    "id": "Q899153",
+    "to": null
+   }
+  ],
   "color": "3CB371",
   "id": "Q681190-jr-east",
   "kind": "conventional",
   "links": [
    [
     "Q800369",
-    "Q844401"
+    "Q845113"
    ],
    [
-    "Q801208",
-    "Q844358"
+    "Q801692",
+    "Q844444"
    ]
   ],
   "loop": false,
@@ -6400,7 +6450,7 @@
     "station": "Q785390"
    },
    {
-    "branch": "Q910858",
+    "branch": "Q801551",
     "code": null,
     "covered_by": "Q1144130-jr-east",
     "seq": 132,
@@ -6408,107 +6458,93 @@
    },
    {
     "branch": "Q800369",
-    "code": "JA12",
-    "covered_by": null,
-    "seq": 133,
-    "station": "Q173919"
-   },
-   {
-    "branch": "Q800369",
     "code": "JA16",
     "covered_by": "Q1372061-jr-east",
-    "seq": 134,
+    "seq": 133,
     "station": "Q844401"
    },
    {
     "branch": "Q800369",
     "code": "JA17",
     "covered_by": "Q1372061-jr-east",
-    "seq": 135,
+    "seq": 134,
     "station": "Q844434"
    },
    {
     "branch": "Q800369",
     "code": "JA18",
     "covered_by": "Q1372061-jr-east",
-    "seq": 136,
+    "seq": 135,
     "station": "Q844571"
    },
    {
     "branch": "Q800369",
     "code": "JA19",
     "covered_by": "Q1372061-jr-east",
-    "seq": 137,
+    "seq": 136,
     "station": "Q844437"
    },
    {
     "branch": "Q800369",
     "code": "JA20",
     "covered_by": "Q1372061-jr-east",
-    "seq": 138,
+    "seq": 137,
     "station": "Q844358"
    },
    {
-    "branch": "Q801692",
-    "code": "JA25",
-    "covered_by": "Q1372061-jr-east",
-    "seq": 139,
-    "station": "Q844444"
-   },
-   {
-    "branch": "Q801692",
-    "code": "JA24",
-    "covered_by": "Q1372061-jr-east",
-    "seq": 140,
-    "station": "Q844390"
-   },
-   {
-    "branch": "Q801692",
-    "code": "JA23",
-    "covered_by": "Q1372061-jr-east",
-    "seq": 141,
-    "station": "Q844368"
-   },
-   {
-    "branch": "Q801692",
-    "code": "JA22",
-    "covered_by": "Q1372061-jr-east",
-    "seq": 142,
-    "station": "Q844419"
-   },
-   {
-    "branch": "Q801692",
+    "branch": "Q800369",
     "code": "JA21",
     "covered_by": "Q1372061-jr-east",
-    "seq": 143,
+    "seq": 138,
     "station": "Q801208"
    },
    {
-    "branch": "Q872554",
-    "code": null,
-    "covered_by": null,
-    "seq": 144,
-    "station": "Q7497017"
+    "branch": "Q800369",
+    "code": "JA22",
+    "covered_by": "Q1372061-jr-east",
+    "seq": 139,
+    "station": "Q844419"
+   },
+   {
+    "branch": "Q800369",
+    "code": "JA23",
+    "covered_by": "Q1372061-jr-east",
+    "seq": 140,
+    "station": "Q844368"
+   },
+   {
+    "branch": "Q800369",
+    "code": "JA24",
+    "covered_by": "Q1372061-jr-east",
+    "seq": 141,
+    "station": "Q844390"
+   },
+   {
+    "branch": "Q800369",
+    "code": "JA25",
+    "covered_by": "Q1372061-jr-east",
+    "seq": 142,
+    "station": "Q844444"
    },
    {
     "branch": "Q898930",
     "code": null,
     "covered_by": null,
-    "seq": 145,
+    "seq": 143,
     "station": "Q899730"
    },
    {
     "branch": "Q898930",
     "code": null,
     "covered_by": null,
-    "seq": 146,
+    "seq": 144,
     "station": "Q899744"
    },
    {
-    "branch": "Q898773",
+    "branch": "Q899153",
     "code": null,
     "covered_by": null,
-    "seq": 147,
+    "seq": 145,
     "station": "Q7677017"
    }
   ],
@@ -6519,10 +6555,22 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [
+   {
+    "from": "Q844441",
+    "id": "Q844441",
+    "to": "Q2259071"
+   }
+  ],
   "color": "DC143C",
   "id": "Q741145-jr-east",
   "kind": "conventional",
-  "links": [],
+  "links": [
+   [
+    "Q128803",
+    "Q2259071"
+   ]
+  ],
   "loop": false,
   "name_en": "Keiyō Line",
   "name_ja": "京葉線",
@@ -6659,7 +6707,7 @@
     "station": "Q844422"
    },
    {
-    "branch": "Q2258179",
+    "branch": "Q844441",
     "code": null,
     "covered_by": null,
     "seq": 19,
@@ -6673,6 +6721,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "75A2DB",
   "id": "Q771305-jr-central",
   "kind": "conventional",
@@ -7352,6 +7401,7 @@
   "toward_start_ja": "辰野"
  },
  {
+  "branches": [],
   "color": "800080",
   "id": "Q807037-jr-east",
   "kind": "conventional",
@@ -7485,6 +7535,7 @@
   "toward_start_ja": "いわき"
  },
  {
+  "branches": [],
   "color": "A0522D",
   "id": "Q807038-jr-east",
   "kind": "conventional",
@@ -7608,231 +7659,231 @@
     "code": null,
     "covered_by": null,
     "seq": 16,
-    "station": "Q5321255"
+    "station": "Q4699462"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 17,
-    "station": "Q7081260"
+    "station": "Q5321255"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 18,
-    "station": "Q7497875"
+    "station": "Q7081260"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 19,
-    "station": "Q7876380"
+    "station": "Q7497875"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 20,
-    "station": "Q4699460"
+    "station": "Q7876380"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 21,
-    "station": "Q6417758"
+    "station": "Q4699460"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 22,
-    "station": "Q13579106"
+    "station": "Q6417758"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 23,
-    "station": "Q7080068"
+    "station": "Q13579106"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 24,
-    "station": "Q7094439"
+    "station": "Q7080068"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 25,
-    "station": "Q11645780"
+    "station": "Q7094439"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 26,
-    "station": "Q6357180"
+    "station": "Q11645780"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 27,
-    "station": "Q7813757"
+    "station": "Q6357180"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 28,
-    "station": "Q7830688"
+    "station": "Q7813757"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 29,
-    "station": "Q11504928"
+    "station": "Q7830688"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 30,
-    "station": "Q6364290"
+    "station": "Q11504928"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 31,
-    "station": "Q7849990"
+    "station": "Q6364290"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 32,
-    "station": "Q6845747"
+    "station": "Q7849990"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 33,
-    "station": "Q5991525"
+    "station": "Q6845747"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 34,
-    "station": "Q11523874"
+    "station": "Q5991525"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 35,
-    "station": "Q11418295"
+    "station": "Q11523874"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 36,
-    "station": "Q6753692"
+    "station": "Q11418295"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 37,
-    "station": "Q7424750"
+    "station": "Q6753692"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 38,
-    "station": "Q5587162"
+    "station": "Q7424750"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 39,
-    "station": "Q11401076"
+    "station": "Q5587162"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 40,
-    "station": "Q7497755"
+    "station": "Q11401076"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 41,
-    "station": "Q5753777"
+    "station": "Q7497755"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 42,
-    "station": "Q7034489"
+    "station": "Q5753777"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 43,
-    "station": "Q7426493"
+    "station": "Q7034489"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 44,
-    "station": "Q7080040"
+    "station": "Q7426493"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 45,
-    "station": "Q3701529"
+    "station": "Q7080040"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 46,
-    "station": "Q11636520"
+    "station": "Q3701529"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 47,
-    "station": "Q701753"
+    "station": "Q11636520"
    },
    {
-    "branch": "Q5771333",
+    "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 48,
-    "station": "Q4699462"
+    "station": "Q701753"
    }
   ],
   "symbol": null,
@@ -7842,6 +7893,7 @@
   "toward_start_ja": "郡山"
  },
  {
+  "branches": [],
   "color": "8F7DB9",
   "id": "Q841404-jr-west",
   "kind": "conventional",
@@ -8185,6 +8237,7 @@
   "toward_start_ja": "新見"
  },
  {
+  "branches": [],
   "color": "F15A22",
   "id": "Q843201-jr-east",
   "kind": "conventional",
@@ -8200,35 +8253,35 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "SN01",
     "covered_by": null,
     "seq": 1,
     "station": "Q842897"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN02",
     "covered_by": null,
     "seq": 2,
     "station": "Q3797740"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN03",
     "covered_by": null,
     "seq": 3,
     "station": "Q3797730"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN04",
     "covered_by": null,
     "seq": 4,
     "station": "Q3797724"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN05",
     "covered_by": null,
     "seq": 5,
     "station": "Q3797513"
@@ -8242,63 +8295,63 @@
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN07",
     "covered_by": null,
     "seq": 7,
     "station": "Q3883191"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN08",
     "covered_by": null,
     "seq": 8,
     "station": "Q3883758"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN09",
     "covered_by": null,
     "seq": 9,
     "station": "Q371933"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN10",
     "covered_by": null,
     "seq": 10,
     "station": "Q3883765"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN11",
     "covered_by": null,
     "seq": 11,
     "station": "Q3883270"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN12",
     "covered_by": null,
     "seq": 12,
     "station": "Q3883754"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN13",
     "covered_by": null,
     "seq": 13,
     "station": "Q3883282"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN14",
     "covered_by": null,
     "seq": 14,
     "station": "Q981519"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "SN15",
     "covered_by": null,
     "seq": 15,
     "station": "Q5357193"
@@ -8332,13 +8385,14 @@
     "station": "Q374916"
    }
   ],
-  "symbol": null,
+  "symbol": "SN",
   "toward_end_en": "Nagano",
   "toward_end_ja": "長野",
   "toward_start_en": "Shiojiri",
   "toward_start_ja": "塩尻"
  },
  {
+  "branches": [],
   "color": "009933",
   "id": "Q844666-jr-west",
   "kind": "conventional",
@@ -8570,6 +8624,7 @@
   "toward_start_ja": "倉敷"
  },
  {
+  "branches": [],
   "color": "FFC0CB",
   "id": "Q844682-jr-west",
   "kind": "conventional",
@@ -8661,6 +8716,7 @@
   "toward_start_ja": "岡山"
  },
  {
+  "branches": [],
   "color": "F37052",
   "id": "Q851226-jr-west",
   "kind": "conventional",
@@ -8878,6 +8934,7 @@
   "toward_start_ja": "益田"
  },
  {
+  "branches": [],
   "color": "0994DC",
   "id": "Q851961-jr-kyushu",
   "kind": "conventional",
@@ -8990,6 +9047,7 @@
   "toward_start_ja": "久保田"
  },
  {
+  "branches": [],
   "color": "0095D9",
   "id": "Q852064-jr-kyushu",
   "kind": "conventional",
@@ -9116,6 +9174,7 @@
   "toward_start_ja": "諫早"
  },
  {
+  "branches": [],
   "color": "40BA4E",
   "id": "Q852097-jr-kyushu",
   "kind": "conventional",
@@ -9235,6 +9294,7 @@
   "toward_start_ja": "江北"
  },
  {
+  "branches": [],
   "color": "9ACD32",
   "id": "Q859984-jr-shikoku",
   "kind": "conventional",
@@ -9432,7 +9492,7 @@
    },
    {
     "branch": null,
-    "code": "T27",
+    "code": "T26",
     "covered_by": null,
     "seq": 27,
     "station": "Q7336802"
@@ -9459,6 +9519,7 @@
   "toward_start_ja": "徳島"
  },
  {
+  "branches": [],
   "color": "00B5AD",
   "id": "Q860478-jr-shikoku",
   "kind": "conventional",
@@ -9683,6 +9744,7 @@
   "toward_start_ja": "徳島"
  },
  {
+  "branches": [],
   "color": "E25885",
   "id": "Q861077-jr-shikoku",
   "kind": "conventional",
@@ -10131,6 +10193,7 @@
   "toward_start_ja": "多度津"
  },
  {
+  "branches": [],
   "color": "B51E82",
   "id": "Q861091-jr-shikoku",
   "kind": "conventional",
@@ -10201,6 +10264,7 @@
   "toward_start_ja": "鳴門"
  },
  {
+  "branches": [],
   "color": "5A9934",
   "id": "Q865516-jr-west",
   "kind": "conventional",
@@ -10299,6 +10363,7 @@
   "toward_start_ja": "柘植"
  },
  {
+  "branches": [],
   "color": "B11E52",
   "id": "Q865801-jr-west",
   "kind": "conventional",
@@ -10418,6 +10483,7 @@
   "toward_start_ja": "奈良"
  },
  {
+  "branches": [],
   "color": "E9451B",
   "id": "Q869221-jr-west",
   "kind": "conventional",
@@ -10691,6 +10757,7 @@
   "toward_start_ja": "姫路"
  },
  {
+  "branches": [],
   "color": "33B887",
   "id": "Q869325-jr-kyushu",
   "kind": "conventional",
@@ -10964,6 +11031,7 @@
   "toward_start_ja": "鹿児島中央"
  },
  {
+  "branches": [],
   "color": "40BA4E",
   "id": "Q870569-jr-kyushu",
   "kind": "conventional",
@@ -11244,6 +11312,7 @@
   "toward_start_ja": "大分"
  },
  {
+  "branches": [],
   "color": "B56424",
   "id": "Q870826-jr-kyushu",
   "kind": "conventional",
@@ -11524,6 +11593,7 @@
   "toward_start_ja": "大分"
  },
  {
+  "branches": [],
   "color": "BFBA2F",
   "id": "Q870995-jr-central",
   "kind": "conventional",
@@ -11601,6 +11671,7 @@
   "toward_start_ja": "多治見"
  },
  {
+  "branches": [],
   "color": "33B887",
   "id": "Q871096-jr-kyushu",
   "kind": "conventional",
@@ -11636,6 +11707,7 @@
   "toward_start_ja": "宮崎空港"
  },
  {
+  "branches": [],
   "color": "33B887",
   "id": "Q871157-jr-kyushu",
   "kind": "conventional",
@@ -11748,7 +11820,8 @@
   "toward_start_ja": "熊本"
  },
  {
-  "color": null,
+  "branches": [],
+  "color": "83502F",
   "id": "Q871587-jr-central",
   "kind": "conventional",
   "links": [],
@@ -11839,6 +11912,7 @@
   "toward_start_ja": "大府"
  },
  {
+  "branches": [],
   "color": "33B887",
   "id": "Q871676-jr-kyushu",
   "kind": "conventional",
@@ -12063,6 +12137,7 @@
   "toward_start_ja": "宮崎"
  },
  {
+  "branches": [],
   "color": "33B887",
   "id": "Q871999-jr-kyushu",
   "kind": "conventional",
@@ -12203,7 +12278,8 @@
   "toward_start_ja": "都城"
  },
  {
-  "color": "F77321",
+  "branches": [],
+  "color": "58595B",
   "id": "Q872023-jr-central",
   "kind": "conventional",
   "links": [],
@@ -12294,6 +12370,7 @@
   "toward_start_ja": "鳥羽"
  },
  {
+  "branches": [],
   "color": "3B459B",
   "id": "Q872533-jr-east",
   "kind": "conventional",
@@ -12378,6 +12455,7 @@
   "toward_start_ja": "小牛田"
  },
  {
+  "branches": [],
   "color": null,
   "id": "Q872540-jr-kyushu",
   "kind": "conventional",
@@ -12574,6 +12652,7 @@
   "toward_start_ja": "若松"
  },
  {
+  "branches": [],
   "color": "003399",
   "id": "Q872902-jr-east",
   "kind": "conventional",
@@ -12910,6 +12989,7 @@
   "toward_start_ja": "東能代"
  },
  {
+  "branches": [],
   "color": "808080",
   "id": "Q872935-jr-east",
   "kind": "conventional",
@@ -13120,6 +13200,7 @@
   "toward_start_ja": "小牛田"
  },
  {
+  "branches": [],
   "color": "9966FF",
   "id": "Q873082-jr-east",
   "kind": "conventional",
@@ -13246,6 +13327,7 @@
   "toward_start_ja": "横手"
  },
  {
+  "branches": [],
   "color": "33DD66",
   "id": "Q874056-jr-east",
   "kind": "conventional",
@@ -13365,6 +13447,7 @@
   "toward_start_ja": "新庄"
  },
  {
+  "branches": [],
   "color": "00A497",
   "id": "Q874467-jr-west",
   "kind": "conventional",
@@ -13533,6 +13616,7 @@
   "toward_start_ja": "谷川"
  },
  {
+  "branches": [],
   "color": "808080",
   "id": "Q874503-jr-east",
   "kind": "conventional",
@@ -13631,6 +13715,7 @@
   "toward_start_ja": "野辺地"
  },
  {
+  "branches": [],
   "color": "0073BF",
   "id": "Q877009-jr-east",
   "kind": "conventional",
@@ -13736,6 +13821,7 @@
   "toward_start_ja": "山形"
  },
  {
+  "branches": [],
   "color": "7BC24B",
   "id": "Q898592-jr-east",
   "kind": "conventional",
@@ -13974,6 +14060,7 @@
   "toward_start_ja": "豊野"
  },
  {
+  "branches": [],
   "color": "FF8E1F",
   "id": "Q898812-jr-west",
   "kind": "conventional",
@@ -14037,6 +14124,7 @@
   "toward_start_ja": "東舞鶴"
  },
  {
+  "branches": [],
   "color": "E50C91",
   "id": "Q898907-jr-west",
   "kind": "conventional",
@@ -14142,6 +14230,7 @@
   "toward_start_ja": "長門市"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q898921-jr-west",
   "kind": "conventional",
@@ -14275,6 +14364,7 @@
   "toward_start_ja": "米子"
  },
  {
+  "branches": [],
   "color": "FF0000",
   "id": "Q899009-jr-east",
   "kind": "conventional",
@@ -14485,6 +14575,7 @@
   "toward_start_ja": "好摩"
  },
  {
+  "branches": [],
   "color": "00A663",
   "id": "Q899085-jr-west",
   "kind": "conventional",
@@ -14618,6 +14709,7 @@
   "toward_start_ja": "岩国"
  },
  {
+  "branches": [],
   "color": "FF0000",
   "id": "Q899160-jr-east",
   "kind": "conventional",
@@ -14807,6 +14899,7 @@
   "toward_start_ja": "久慈"
  },
  {
+  "branches": [],
   "color": "2B4B65",
   "id": "Q899310-jr-shikoku",
   "kind": "conventional",
@@ -15010,6 +15103,13 @@
   "toward_start_ja": "徳島"
  },
  {
+  "branches": [
+   {
+    "from": "Q7651388",
+    "id": "Q7651388",
+    "to": null
+   }
+  ],
   "color": "695FAA",
   "id": "Q899331-jr-west",
   "kind": "conventional",
@@ -15115,6 +15215,7 @@
   "toward_start_ja": "宇部新川"
  },
  {
+  "branches": [],
   "color": "49479E",
   "id": "Q899394-jr-west",
   "kind": "conventional",
@@ -15346,6 +15447,7 @@
   "toward_start_ja": "福山"
  },
  {
+  "branches": [],
   "color": "009257",
   "id": "Q899418-jr-shikoku",
   "kind": "conventional",
@@ -15368,7 +15470,7 @@
    },
    {
     "branch": null,
-    "code": null,
+    "code": "G27",
     "covered_by": null,
     "seq": 2,
     "station": "Q7960771"
@@ -15521,6 +15623,7 @@
   "toward_start_ja": "窪川"
  },
  {
+  "branches": [],
   "color": "FBAF18",
   "id": "Q899464-jr-shikoku",
   "kind": "conventional",
@@ -15570,6 +15673,7 @@
   "toward_start_ja": "内子"
  },
  {
+  "branches": [],
   "color": "BB641D",
   "id": "Q899509-jr-west",
   "kind": "conventional",
@@ -15724,6 +15828,7 @@
   "toward_start_ja": "鳥取"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q900665-jr-east",
   "kind": "shinkansen",
@@ -15906,6 +16011,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "2CB431",
   "id": "Q907716-jr-hokkaido",
   "kind": "conventional",
@@ -15948,6 +16054,7 @@
   "toward_start_ja": "中小国"
  },
  {
+  "branches": [],
   "color": "B11E52",
   "id": "Q910359-jr-west",
   "kind": "conventional",
@@ -16095,6 +16202,7 @@
   "toward_start_ja": "和田山"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q912219-jr-east",
   "kind": "shinkansen",
@@ -16200,6 +16308,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q942761-jr-west",
   "kind": "conventional",
@@ -16215,42 +16324,38 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JR-S45",
     "covered_by": null,
     "seq": 1,
     "station": "Q856937"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-S46",
     "covered_by": null,
     "seq": 2,
     "station": "Q856990"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-S47",
     "covered_by": null,
     "seq": 3,
     "station": "Q844023"
    }
   ],
-  "symbol": null,
+  "symbol": "S",
   "toward_end_en": "Kansai Airport",
   "toward_end_ja": "関西空港",
   "toward_start_en": "Hineno",
   "toward_start_ja": "日根野"
  },
  {
+  "branches": [],
   "color": "FFA500",
   "id": "Q947589-jr-hokkaido",
   "kind": "conventional",
-  "links": [
-   [
-    "Q5377447",
-    "Q8050034"
-   ]
-  ],
+  "links": [],
   "loop": false,
   "name_en": "Sekihoku Main Line",
   "name_ja": "石北本線",
@@ -16276,7 +16381,7 @@
    },
    {
     "branch": null,
-    "code": "A39",
+    "code": "A30",
     "covered_by": null,
     "seq": 3,
     "station": "Q873131"
@@ -16367,129 +16472,129 @@
    },
    {
     "branch": null,
-    "code": "A51",
+    "code": "A50",
     "covered_by": null,
     "seq": 16,
+    "station": "Q5377447"
+   },
+   {
+    "branch": null,
+    "code": "A51",
+    "covered_by": null,
+    "seq": 17,
     "station": "Q8050034"
    },
    {
     "branch": null,
     "code": "A53",
     "covered_by": null,
-    "seq": 17,
+    "seq": 18,
     "station": "Q5996420"
    },
    {
     "branch": null,
     "code": "A55",
     "covered_by": null,
-    "seq": 18,
+    "seq": 19,
     "station": "Q8190231"
    },
    {
     "branch": null,
     "code": "A56",
     "covered_by": null,
-    "seq": 19,
+    "seq": 20,
     "station": "Q8189517"
    },
    {
     "branch": null,
     "code": "A57",
     "covered_by": null,
-    "seq": 20,
+    "seq": 21,
     "station": "Q4697471"
    },
    {
     "branch": null,
     "code": "A58",
     "covered_by": null,
-    "seq": 21,
+    "seq": 22,
     "station": "Q8191279"
    },
    {
     "branch": null,
     "code": "A59",
     "covered_by": null,
-    "seq": 22,
+    "seq": 23,
     "station": "Q7040368"
    },
    {
     "branch": null,
     "code": "A60",
     "covered_by": null,
-    "seq": 23,
+    "seq": 24,
     "station": "Q6417815"
    },
    {
     "branch": null,
     "code": "A61",
     "covered_by": null,
-    "seq": 24,
+    "seq": 25,
     "station": "Q5640680"
    },
    {
     "branch": null,
     "code": "A62",
     "covered_by": null,
-    "seq": 25,
+    "seq": 26,
     "station": "Q6094867"
    },
    {
     "branch": null,
     "code": "A63",
     "covered_by": null,
-    "seq": 26,
+    "seq": 27,
     "station": "Q7683701"
    },
    {
     "branch": null,
     "code": "A64",
     "covered_by": null,
-    "seq": 27,
+    "seq": 28,
     "station": "Q8191108"
    },
    {
     "branch": null,
     "code": "A65",
     "covered_by": null,
-    "seq": 28,
+    "seq": 29,
     "station": "Q4907123"
    },
    {
     "branch": null,
     "code": "A66",
     "covered_by": null,
-    "seq": 29,
+    "seq": 30,
     "station": "Q7040377"
    },
    {
     "branch": null,
     "code": "A67",
     "covered_by": null,
-    "seq": 30,
+    "seq": 31,
     "station": "Q6814192"
    },
    {
     "branch": null,
     "code": "A68",
     "covered_by": null,
-    "seq": 31,
+    "seq": 32,
     "station": "Q8054236"
    },
    {
     "branch": null,
     "code": "A69",
     "covered_by": null,
-    "seq": 32,
-    "station": "Q848265"
-   },
-   {
-    "branch": "Q7456827",
-    "code": "A50",
-    "covered_by": null,
     "seq": 33,
-    "station": "Q5377447"
+    "station": "Q848265"
    }
   ],
   "symbol": "A",
@@ -16499,6 +16604,7 @@
   "toward_start_ja": "旭川"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q1037409-jr-east",
   "kind": "shinkansen",
@@ -16611,6 +16717,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q1037409-jr-west",
   "kind": "shinkansen",
@@ -16716,6 +16823,7 @@
   "toward_start_ja": "上越妙高"
  },
  {
+  "branches": [],
   "color": "9ACD32",
   "id": "Q1038051-jr-east",
   "kind": "conventional",
@@ -17122,6 +17230,7 @@
   "toward_start_ja": "直江津"
  },
  {
+  "branches": [],
   "color": "AA5EA6",
   "id": "Q1039041-jr-hokkaido",
   "kind": "conventional",
@@ -17262,6 +17371,13 @@
   "toward_start_ja": "富良野"
  },
  {
+  "branches": [
+   {
+    "from": "Q852147",
+    "id": "Q852147",
+    "to": null
+   }
+  ],
   "color": "8C2B99",
   "id": "Q1042132-jr-kyushu",
   "kind": "conventional",
@@ -17514,6 +17630,7 @@
   "toward_start_ja": "姪浜"
  },
  {
+  "branches": [],
   "color": "4B0082",
   "id": "Q1043958-jr-east",
   "kind": "conventional",
@@ -17591,6 +17708,7 @@
   "toward_start_ja": "東三条"
  },
  {
+  "branches": [],
   "color": "3399FF",
   "id": "Q1045420-jr-east",
   "kind": "conventional",
@@ -17780,6 +17898,7 @@
   "toward_start_ja": "花巻"
  },
  {
+  "branches": [],
   "color": "22AA33",
   "id": "Q1049129-jr-east",
   "kind": "conventional",
@@ -17843,6 +17962,7 @@
   "toward_start_ja": "熱海"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q1049803-jr-west",
   "kind": "conventional",
@@ -17861,191 +17981,164 @@
     "code": null,
     "covered_by": null,
     "seq": 1,
-    "station": "Q857465"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 2,
-    "station": "Q5366569"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 3,
-    "station": "Q3611088"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 4,
-    "station": "Q5366259"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 5,
     "station": "Q1132350"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 6,
+    "seq": 2,
     "station": "Q5366842"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 7,
+    "seq": 3,
     "station": "Q4873356"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 8,
+    "seq": 4,
     "station": "Q4857136"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 9,
+    "seq": 5,
     "station": "Q7700951"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 10,
+    "seq": 6,
     "station": "Q11387340"
    },
    {
     "branch": null,
     "code": "JR-N16",
     "covered_by": null,
-    "seq": 11,
+    "seq": 7,
     "station": "Q7667571"
    },
    {
     "branch": null,
     "code": "JR-N15",
     "covered_by": null,
-    "seq": 12,
+    "seq": 8,
     "station": "Q11509707"
    },
    {
     "branch": null,
     "code": "JR-N14",
     "covered_by": null,
-    "seq": 13,
+    "seq": 9,
     "station": "Q6069511"
    },
    {
     "branch": null,
     "code": "JR-N13",
     "covered_by": null,
-    "seq": 14,
+    "seq": 10,
     "station": "Q3661660"
    },
    {
     "branch": null,
     "code": "JR-N12",
     "covered_by": null,
-    "seq": 15,
+    "seq": 11,
     "station": "Q7040361"
    },
    {
     "branch": null,
     "code": "JR-N11",
     "covered_by": null,
-    "seq": 16,
+    "seq": 12,
     "station": "Q6003510"
    },
    {
     "branch": null,
     "code": "JR-N10",
     "covered_by": null,
-    "seq": 17,
+    "seq": 13,
     "station": "Q6346384"
    },
    {
     "branch": null,
     "code": "JR-N09",
     "covered_by": null,
-    "seq": 18,
+    "seq": 14,
     "station": "Q7105507"
    },
    {
     "branch": null,
     "code": "JR-N08",
     "covered_by": null,
-    "seq": 19,
+    "seq": 15,
     "station": "Q3610957"
    },
    {
     "branch": null,
     "code": "JR-N07",
     "covered_by": null,
-    "seq": 20,
+    "seq": 16,
     "station": "Q3661630"
    },
    {
     "branch": null,
     "code": "JR-N06",
     "covered_by": null,
-    "seq": 21,
+    "seq": 17,
     "station": "Q3661905"
    },
    {
     "branch": null,
     "code": "JR-N05",
     "covered_by": null,
-    "seq": 22,
+    "seq": 18,
     "station": "Q3610905"
    },
    {
     "branch": null,
     "code": "JR-N04",
     "covered_by": null,
-    "seq": 23,
+    "seq": 19,
     "station": "Q3661769"
    },
    {
     "branch": null,
     "code": "JR-N03",
     "covered_by": null,
-    "seq": 24,
+    "seq": 20,
     "station": "Q5360396"
    },
    {
     "branch": null,
     "code": "JR-N02",
     "covered_by": null,
-    "seq": 25,
+    "seq": 21,
     "station": "Q6148910"
    },
    {
     "branch": null,
     "code": "JR-N01",
     "covered_by": null,
-    "seq": 26,
+    "seq": 22,
     "station": "Q801293"
    }
   ],
   "symbol": "N",
   "toward_end_en": "Okayama",
   "toward_end_ja": "岡山",
-  "toward_start_en": "Agaho",
-  "toward_start_ja": "英賀保"
+  "toward_start_en": "Aioi",
+  "toward_start_ja": "相生"
  },
  {
+  "branches": [],
   "color": "72BC4A",
   "id": "Q1051995-jr-east",
   "kind": "conventional",
@@ -18207,6 +18300,7 @@
   "toward_start_ja": "山形"
  },
  {
+  "branches": [],
   "color": "0994DC",
   "id": "Q1052288-jr-kyushu",
   "kind": "conventional",
@@ -19012,6 +19106,7 @@
   "toward_start_ja": "小倉"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q1052671-jr-west",
   "kind": "conventional",
@@ -19047,6 +19142,7 @@
   "toward_start_ja": "和田岬"
  },
  {
+  "branches": [],
   "color": "1E90FF",
   "id": "Q1054717-jr-east",
   "kind": "conventional",
@@ -19320,6 +19416,7 @@
   "toward_start_ja": "小出"
  },
  {
+  "branches": [],
   "color": "33B887",
   "id": "Q1055960-jr-kyushu",
   "kind": "conventional",
@@ -19537,6 +19634,7 @@
   "toward_start_ja": "八代"
  },
  {
+  "branches": [],
   "color": "A52A2A",
   "id": "Q1056040-jr-east",
   "kind": "conventional",
@@ -19663,6 +19761,13 @@
   "toward_start_ja": "盛岡"
  },
  {
+  "branches": [
+   {
+    "from": "Q6357196",
+    "id": "Q6357196",
+    "to": null
+   }
+  ],
   "color": "008000",
   "id": "Q1056202-jr-east",
   "kind": "conventional",
@@ -20006,6 +20111,7 @@
   "toward_start_ja": "水戸"
  },
  {
+  "branches": [],
   "color": "16C0E9",
   "id": "Q1056211-jr-east",
   "kind": "conventional",
@@ -20447,6 +20553,7 @@
   "toward_start_ja": "新津"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q1056228-jr-east",
   "kind": "conventional",
@@ -20685,6 +20792,7 @@
   "toward_start_ja": "小淵沢"
  },
  {
+  "branches": [],
   "color": "9370DB",
   "id": "Q1057090-jr-east",
   "kind": "conventional",
@@ -20846,6 +20954,7 @@
   "toward_start_ja": "米沢"
  },
  {
+  "branches": [],
   "color": "FF69B4",
   "id": "Q1057102-jr-east",
   "kind": "conventional",
@@ -20937,6 +21046,7 @@
   "toward_start_ja": "新発田"
  },
  {
+  "branches": [],
   "color": "FF6600",
   "id": "Q1057758-jr-east",
   "kind": "conventional",
@@ -21056,6 +21166,7 @@
   "toward_start_ja": "一ノ関"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q1058227-jr-west",
   "kind": "conventional",
@@ -21245,6 +21356,7 @@
   "toward_start_ja": "敦賀"
  },
  {
+  "branches": [],
   "color": "FFA0C0",
   "id": "Q1058854-jr-east",
   "kind": "conventional",
@@ -21364,6 +21476,7 @@
   "toward_start_ja": "小牛田"
  },
  {
+  "branches": [],
   "color": "954A35",
   "id": "Q1064077-jr-hokkaido",
   "kind": "conventional",
@@ -21393,7 +21506,7 @@
    },
    {
     "branch": null,
-    "code": "A39",
+    "code": "A30",
     "covered_by": null,
     "seq": 3,
     "station": "Q873131"
@@ -21442,7 +21555,7 @@
    },
    {
     "branch": null,
-    "code": "W39",
+    "code": "W40",
     "covered_by": null,
     "seq": 10,
     "station": "Q901066"
@@ -21630,6 +21743,7 @@
   "toward_start_ja": "旭川"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q1064188-jr-west",
   "kind": "conventional",
@@ -21665,6 +21779,7 @@
   "toward_start_ja": "博多"
  },
  {
+  "branches": [],
   "color": "347293",
   "id": "Q1067370-jr-west",
   "kind": "conventional",
@@ -21784,6 +21899,7 @@
   "toward_start_ja": "久宝寺"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q1067927-jr-east",
   "kind": "conventional",
@@ -21861,27 +21977,22 @@
   "toward_start_ja": "宝積寺"
  },
  {
+  "branches": [
+   {
+    "from": "Q845243",
+    "id": "Q845243",
+    "to": null
+   },
+   {
+    "from": "Q845243",
+    "id": "Q845243-2",
+    "to": null
+   }
+  ],
   "color": "2E8B57",
   "id": "Q1070027-jr-east",
   "kind": "conventional",
-  "links": [
-   [
-    "Q6449307",
-    "Q841454"
-   ],
-   [
-    "Q7403176",
-    "Q7499126"
-   ],
-   [
-    "Q841454",
-    "Q845243"
-   ],
-   [
-    "Q841454",
-    "Q906732"
-   ]
-  ],
+  "links": [],
   "loop": false,
   "name_en": "Narita Line",
   "name_ja": "成田線",
@@ -21893,201 +22004,202 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JO33",
     "covered_by": null,
     "seq": 1,
-    "station": "Q1043787"
+    "station": "Q7403176"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JO34",
     "covered_by": null,
     "seq": 2,
-    "station": "Q5753445"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 3,
-    "station": "Q5366305"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 4,
-    "station": "Q4783839"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 5,
-    "station": "Q5366552"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 6,
-    "station": "Q6414520"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 7,
-    "station": "Q5363656"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 8,
-    "station": "Q864215"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 9,
-    "station": "Q5363815"
+    "station": "Q7499126"
    },
    {
     "branch": null,
     "code": "JO35",
     "covered_by": null,
-    "seq": 10,
+    "seq": 3,
     "station": "Q845243"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 11,
+    "seq": 4,
     "station": "Q6449307"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 12,
+    "seq": 5,
     "station": "Q6961565"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 13,
+    "seq": 6,
     "station": "Q7497064"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 14,
+    "seq": 7,
     "station": "Q8081763"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 15,
+    "seq": 8,
     "station": "Q5359841"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 16,
+    "seq": 9,
     "station": "Q6377809"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 17,
+    "seq": 10,
     "station": "Q7635422"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 18,
+    "seq": 11,
     "station": "Q7090185"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 19,
+    "seq": 12,
     "station": "Q7424969"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 20,
+    "seq": 13,
     "station": "Q7497065"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 21,
+    "seq": 14,
     "station": "Q7497068"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 22,
+    "seq": 15,
     "station": "Q7496496"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 23,
+    "seq": 16,
     "station": "Q5365309"
-   },
-   {
-    "branch": "Q845243",
-    "code": "JO34",
-    "covered_by": null,
-    "seq": 24,
-    "station": "Q7499126"
    },
    {
     "branch": "Q845243",
     "code": "JO36",
     "covered_by": null,
-    "seq": 25,
+    "seq": 17,
     "station": "Q841454"
-   },
-   {
-    "branch": "Q845243",
-    "code": "JO33",
-    "covered_by": null,
-    "seq": 26,
-    "station": "Q7403176"
    },
    {
     "branch": "Q845243",
     "code": "JO37",
     "covered_by": null,
-    "seq": 27,
+    "seq": 18,
     "station": "Q906732"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 19,
+    "station": "Q5363815"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 20,
+    "station": "Q864215"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 21,
+    "station": "Q5363656"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 22,
+    "station": "Q6414520"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 23,
+    "station": "Q5366552"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 24,
+    "station": "Q4783839"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 25,
+    "station": "Q5366305"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 26,
+    "station": "Q5753445"
+   },
+   {
+    "branch": "Q845243-2",
+    "code": null,
+    "covered_by": null,
+    "seq": 27,
+    "station": "Q1043787"
    }
   ],
   "symbol": null,
   "toward_end_en": "Matsugishi",
   "toward_end_ja": "松岸",
-  "toward_start_en": "Abiko",
-  "toward_start_ja": "我孫子"
+  "toward_start_en": "Sakura",
+  "toward_start_ja": "佐倉"
  },
  {
+  "branches": [],
   "color": "FF1493",
   "id": "Q1072835-jr-west",
   "kind": "conventional",
@@ -22172,6 +22284,7 @@
   "toward_start_ja": "京橋"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q1074233-jr-hokkaido",
   "kind": "conventional",
@@ -22291,6 +22404,13 @@
   "toward_start_ja": "桑園"
  },
  {
+  "branches": [
+   {
+    "from": "Q5753732",
+    "id": "Q5753732",
+    "to": null
+   }
+  ],
   "color": "2CB431",
   "id": "Q1074252-jr-hokkaido",
   "kind": "conventional",
@@ -22641,6 +22761,13 @@
   "toward_start_ja": "長万部"
  },
  {
+  "branches": [
+   {
+    "from": "Q3601198",
+    "id": "Q3601198",
+    "to": null
+   }
+  ],
   "color": "0072BC",
   "id": "Q1074266-jr-hokkaido",
   "kind": "conventional",
@@ -22767,7 +22894,8 @@
   "toward_start_ja": "沼ノ端"
  },
  {
-  "color": "0B8E0E",
+  "branches": [],
+  "color": "3B6C9C",
   "id": "Q1078110-jr-central",
   "kind": "conventional",
   "links": [],
@@ -23068,13 +23196,20 @@
   "toward_start_ja": "塩尻"
  },
  {
+  "branches": [
+   {
+    "from": "Q843826",
+    "id": "Q843826",
+    "to": "Q842897"
+   }
+  ],
   "color": "0B8E0E",
   "id": "Q1078110-jr-east",
   "kind": "conventional",
   "links": [
    [
-    "Q7497262",
-    "Q843973"
+    "Q7094422",
+    "Q842897"
    ]
   ],
   "loop": false,
@@ -23396,7 +23531,7 @@
    },
    {
     "branch": null,
-    "code": "CO36",
+    "code": "CO37",
     "covered_by": null,
     "seq": 45,
     "station": "Q5381477"
@@ -23501,110 +23636,117 @@
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO52",
     "covered_by": null,
     "seq": 60,
     "station": "Q7497268"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO53",
     "covered_by": null,
     "seq": 61,
     "station": "Q5507439"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO54",
     "covered_by": null,
     "seq": 62,
     "station": "Q7651399"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO55",
     "covered_by": null,
     "seq": 63,
     "station": "Q844053"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO56",
     "covered_by": null,
     "seq": 64,
     "station": "Q844063"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO57",
     "covered_by": null,
     "seq": 65,
     "station": "Q844049"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO58",
     "covered_by": null,
     "seq": 66,
     "station": "Q7496937"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO59",
     "covered_by": null,
     "seq": 67,
     "station": "Q843826"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO60",
     "covered_by": null,
     "seq": 68,
     "station": "Q8013585"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "CO61",
     "covered_by": null,
     "seq": 69,
     "station": "Q842897"
    },
    {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 70,
-    "station": "Q7094422"
-   },
-   {
     "branch": "Q843826",
     "code": null,
     "covered_by": null,
-    "seq": 71,
+    "seq": 70,
     "station": "Q843948"
    },
    {
     "branch": "Q843826",
     "code": null,
     "covered_by": null,
-    "seq": 72,
+    "seq": 71,
     "station": "Q843973"
    },
    {
-    "branch": "Q7094422",
+    "branch": "Q843826",
+    "code": null,
+    "covered_by": null,
+    "seq": 72,
+    "station": "Q7497262"
+   },
+   {
+    "branch": "Q843826",
     "code": null,
     "covered_by": null,
     "seq": 73,
-    "station": "Q7497262"
+    "station": "Q7094422"
    }
   ],
   "symbol": null,
-  "toward_end_en": "Ono",
-  "toward_end_ja": "小野",
+  "toward_end_en": "Shiojiri",
+  "toward_end_ja": "塩尻",
   "toward_start_en": "Tokyo",
   "toward_start_ja": "東京"
  },
  {
+  "branches": [
+   {
+    "from": "Q5356036",
+    "id": "Q5356036",
+    "to": "Q5356132"
+   }
+  ],
   "color": "F9A70D",
   "id": "Q1078117-jr-kyushu",
   "kind": "conventional",
@@ -23876,55 +24018,56 @@
     "station": "Q5356492"
    },
    {
-    "branch": "Q5356036",
+    "branch": null,
     "code": null,
     "covered_by": null,
     "seq": 37,
+    "station": "Q5356633"
+   },
+   {
+    "branch": null,
+    "code": null,
+    "covered_by": null,
+    "seq": 38,
+    "station": "Q5356132"
+   },
+   {
+    "branch": null,
+    "code": null,
+    "covered_by": null,
+    "seq": 39,
+    "station": "Q1076315"
+   },
+   {
+    "branch": "Q5356036",
+    "code": null,
+    "covered_by": null,
+    "seq": 40,
     "station": "Q5356149"
    },
    {
     "branch": "Q5356036",
     "code": null,
     "covered_by": null,
-    "seq": 38,
+    "seq": 41,
     "station": "Q5356000"
    },
    {
     "branch": "Q5356036",
     "code": null,
     "covered_by": null,
-    "seq": 39,
-    "station": "Q5355514"
-   },
-   {
-    "branch": "Q5356492",
-    "code": null,
-    "covered_by": null,
-    "seq": 40,
-    "station": "Q5356633"
-   },
-   {
-    "branch": "Q5356492",
-    "code": null,
-    "covered_by": null,
-    "seq": 41,
-    "station": "Q5356132"
-   },
-   {
-    "branch": "Q5356492",
-    "code": null,
-    "covered_by": null,
     "seq": 42,
-    "station": "Q1076315"
+    "station": "Q5355514"
    }
   ],
   "symbol": null,
-  "toward_end_en": "Michinoo",
-  "toward_end_ja": "道ノ尾",
+  "toward_end_en": "Nagasaki",
+  "toward_end_ja": "長崎",
   "toward_start_en": "Tosu",
   "toward_start_ja": "鳥栖"
  },
  {
+  "branches": [],
   "color": "00BFFF",
   "id": "Q1134623-jr-east",
   "kind": "conventional",
@@ -24161,13 +24304,6 @@
     "covered_by": null,
     "seq": 32,
     "station": "Q11586500"
-   },
-   {
-    "branch": "Q7677017",
-    "code": null,
-    "covered_by": null,
-    "seq": 33,
-    "station": "Q899153"
    }
   ],
   "symbol": null,
@@ -24177,6 +24313,13 @@
   "toward_start_ja": "あおば通"
  },
  {
+  "branches": [
+   {
+    "from": "Q1188630",
+    "id": "Q1188630",
+    "to": null
+   }
+  ],
   "color": "00BFFF",
   "id": "Q1135061-jr-east",
   "kind": "conventional",
@@ -24450,6 +24593,13 @@
   "toward_start_ja": "高崎"
  },
  {
+  "branches": [
+   {
+    "from": "Q6958700",
+    "id": "Q6958700",
+    "to": null
+   }
+  ],
   "color": "878DDC",
   "id": "Q1135170-jr-west",
   "kind": "conventional",
@@ -25598,6 +25748,7 @@
   "toward_start_ja": "京都"
  },
  {
+  "branches": [],
   "color": "9ACD32",
   "id": "Q1136178-jr-hokkaido",
   "kind": "conventional",
@@ -25668,6 +25819,7 @@
   "toward_start_ja": "南千歳"
  },
  {
+  "branches": [],
   "color": "E80000",
   "id": "Q1142127-jr-west",
   "kind": "conventional",
@@ -25822,6 +25974,7 @@
   "toward_start_ja": null
  },
  {
+  "branches": [],
   "color": "00BFFF",
   "id": "Q1142964-jr-east",
   "kind": "conventional",
@@ -26053,6 +26206,7 @@
   "toward_start_ja": "蘇我"
  },
  {
+  "branches": [],
   "color": "FF8C00",
   "id": "Q1150161-jr-east",
   "kind": "conventional",
@@ -26109,13 +26263,20 @@
   "toward_start_ja": "大網"
  },
  {
+  "branches": [
+   {
+    "from": "Q1049310",
+    "id": "Q1049310",
+    "to": "Q864405"
+   }
+  ],
   "color": "2CB431",
   "id": "Q1151119-jr-hokkaido",
   "kind": "conventional",
   "links": [
    [
-    "Q898571",
-    "Q898787"
+    "Q864405",
+    "Q898576"
    ]
   ],
   "loop": false,
@@ -26199,507 +26360,507 @@
    },
    {
     "branch": null,
-    "code": "N63",
-    "covered_by": null,
-    "seq": 11,
-    "station": "Q898576"
-   },
-   {
-    "branch": null,
     "code": "H62",
     "covered_by": null,
-    "seq": 12,
+    "seq": 11,
     "station": "Q864405"
    },
    {
     "branch": null,
     "code": "H58",
     "covered_by": null,
-    "seq": 13,
+    "seq": 12,
     "station": "Q864253"
    },
    {
     "branch": null,
     "code": "H57",
     "covered_by": null,
-    "seq": 14,
+    "seq": 13,
     "station": "Q864383"
    },
    {
     "branch": null,
     "code": "H56",
     "covered_by": null,
-    "seq": 15,
+    "seq": 14,
     "station": "Q864357"
    },
    {
     "branch": null,
     "code": "H55",
     "covered_by": null,
-    "seq": 16,
+    "seq": 15,
     "station": "Q863029"
    },
    {
     "branch": null,
     "code": "H54",
     "covered_by": null,
-    "seq": 17,
+    "seq": 16,
     "station": "Q848309"
    },
    {
     "branch": null,
     "code": "H52",
     "covered_by": null,
-    "seq": 18,
+    "seq": 17,
     "station": "Q864227"
    },
    {
     "branch": null,
     "code": "H51",
     "covered_by": null,
-    "seq": 19,
+    "seq": 18,
     "station": "Q864270"
    },
    {
     "branch": null,
     "code": "H49",
     "covered_by": null,
-    "seq": 20,
+    "seq": 19,
     "station": "Q864210"
    },
    {
     "branch": null,
     "code": "H47",
     "covered_by": null,
-    "seq": 21,
+    "seq": 20,
     "station": "Q848232"
    },
    {
     "branch": null,
     "code": "S30",
     "covered_by": null,
-    "seq": 22,
+    "seq": 21,
     "station": "Q864218"
    },
    {
     "branch": null,
     "code": "S29",
     "covered_by": null,
-    "seq": 23,
+    "seq": 22,
     "station": "Q864353"
    },
    {
     "branch": null,
     "code": "S28",
     "covered_by": null,
-    "seq": 24,
+    "seq": 23,
     "station": "Q848093"
    },
    {
     "branch": null,
     "code": "S27",
     "covered_by": null,
-    "seq": 25,
+    "seq": 24,
     "station": "Q864415"
    },
    {
     "branch": null,
     "code": "S26",
     "covered_by": null,
-    "seq": 26,
+    "seq": 25,
     "station": "Q864378"
    },
    {
     "branch": null,
     "code": "S25",
     "covered_by": null,
-    "seq": 27,
+    "seq": 26,
     "station": "Q848242"
    },
    {
     "branch": null,
     "code": "S24",
     "covered_by": null,
-    "seq": 28,
+    "seq": 27,
     "station": "Q848238"
    },
    {
     "branch": null,
     "code": "S23",
     "covered_by": null,
-    "seq": 29,
+    "seq": 28,
     "station": "Q848139"
    },
    {
     "branch": null,
     "code": "S22",
     "covered_by": null,
-    "seq": 30,
+    "seq": 29,
     "station": "Q864238"
    },
    {
     "branch": null,
     "code": "S21",
     "covered_by": null,
-    "seq": 31,
+    "seq": 30,
     "station": "Q861896"
    },
    {
     "branch": null,
     "code": "S20",
     "covered_by": null,
-    "seq": 32,
+    "seq": 31,
     "station": "Q861440"
    },
    {
     "branch": null,
     "code": "S19",
     "covered_by": null,
-    "seq": 33,
+    "seq": 32,
     "station": "Q861460"
    },
    {
     "branch": null,
     "code": "S18",
     "covered_by": null,
-    "seq": 34,
+    "seq": 33,
     "station": "Q861366"
    },
    {
     "branch": null,
     "code": "S17",
     "covered_by": null,
-    "seq": 35,
+    "seq": 34,
     "station": "Q861309"
    },
    {
     "branch": null,
     "code": "S16",
     "covered_by": null,
-    "seq": 36,
+    "seq": 35,
     "station": "Q861067"
    },
    {
     "branch": null,
     "code": "S15",
     "covered_by": null,
-    "seq": 37,
+    "seq": 36,
     "station": "Q1152093"
    },
    {
     "branch": null,
     "code": "S14",
     "covered_by": null,
-    "seq": 38,
+    "seq": 37,
     "station": "Q949815"
    },
    {
     "branch": null,
     "code": "S13",
     "covered_by": null,
-    "seq": 39,
+    "seq": 38,
     "station": "Q1045805"
    },
    {
     "branch": null,
     "code": "S12",
     "covered_by": null,
-    "seq": 40,
+    "seq": 39,
     "station": "Q1044939"
    },
    {
     "branch": null,
     "code": "S11",
     "covered_by": null,
-    "seq": 41,
+    "seq": 40,
     "station": "Q1044908"
    },
    {
     "branch": null,
     "code": "S10",
     "covered_by": null,
-    "seq": 42,
+    "seq": 41,
     "station": "Q1044979"
    },
    {
     "branch": null,
     "code": "S09",
     "covered_by": null,
-    "seq": 43,
+    "seq": 42,
     "station": "Q1045506"
    },
    {
     "branch": null,
     "code": "S08",
     "covered_by": null,
-    "seq": 44,
+    "seq": 43,
     "station": "Q1044946"
    },
    {
     "branch": null,
     "code": "S07",
     "covered_by": null,
-    "seq": 45,
+    "seq": 44,
     "station": "Q1039025"
    },
    {
     "branch": null,
     "code": "S06",
     "covered_by": null,
-    "seq": 46,
+    "seq": 45,
     "station": "Q1045473"
    },
    {
     "branch": null,
     "code": "S05",
     "covered_by": null,
-    "seq": 47,
+    "seq": 46,
     "station": "Q1044922"
    },
    {
     "branch": null,
     "code": "S04",
     "covered_by": null,
-    "seq": 48,
+    "seq": 47,
     "station": "Q1044918"
    },
    {
     "branch": null,
     "code": "S03",
     "covered_by": null,
-    "seq": 49,
+    "seq": 48,
     "station": "Q859789"
    },
    {
     "branch": null,
     "code": "S02",
     "covered_by": null,
-    "seq": 50,
+    "seq": 49,
     "station": "Q589441"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 51,
+    "seq": 50,
     "station": "Q801404"
    },
    {
     "branch": null,
     "code": "H02",
     "covered_by": null,
-    "seq": 52,
+    "seq": 51,
     "station": "Q1055345"
    },
    {
     "branch": null,
     "code": "H03",
     "covered_by": null,
-    "seq": 53,
+    "seq": 52,
     "station": "Q1055580"
    },
    {
     "branch": null,
     "code": "A04",
     "covered_by": null,
-    "seq": 54,
+    "seq": 53,
     "station": "Q128528"
    },
    {
     "branch": null,
     "code": "A05",
     "covered_by": null,
-    "seq": 55,
+    "seq": 54,
     "station": "Q128527"
    },
    {
     "branch": null,
     "code": "A06",
     "covered_by": null,
-    "seq": 56,
+    "seq": 55,
     "station": "Q872634"
    },
    {
     "branch": null,
     "code": "A07",
     "covered_by": null,
-    "seq": 57,
+    "seq": 56,
     "station": "Q872593"
    },
    {
     "branch": null,
     "code": "A08",
     "covered_by": null,
-    "seq": 58,
+    "seq": 57,
     "station": "Q872616"
    },
    {
     "branch": null,
     "code": "A09",
     "covered_by": null,
-    "seq": 59,
+    "seq": 58,
     "station": "Q872626"
    },
    {
     "branch": null,
     "code": "A10",
     "covered_by": null,
-    "seq": 60,
+    "seq": 59,
     "station": "Q872671"
    },
    {
     "branch": null,
     "code": "A11",
     "covered_by": null,
-    "seq": 61,
+    "seq": 60,
     "station": "Q872850"
    },
    {
     "branch": null,
     "code": "A12",
     "covered_by": null,
-    "seq": 62,
+    "seq": 61,
     "station": "Q872837"
    },
    {
     "branch": null,
     "code": "A13",
     "covered_by": null,
-    "seq": 63,
+    "seq": 62,
     "station": "Q1056071"
    },
    {
     "branch": null,
     "code": "A14",
     "covered_by": null,
-    "seq": 64,
+    "seq": 63,
     "station": "Q873055"
    },
    {
     "branch": null,
     "code": "A15",
     "covered_by": null,
-    "seq": 65,
+    "seq": 64,
     "station": "Q872961"
    },
    {
     "branch": null,
     "code": "A16",
     "covered_by": null,
-    "seq": 66,
+    "seq": 65,
     "station": "Q872917"
    },
    {
     "branch": null,
     "code": "A17",
     "covered_by": null,
-    "seq": 67,
+    "seq": 66,
     "station": "Q872781"
    },
    {
     "branch": null,
     "code": "A18",
     "covered_by": null,
-    "seq": 68,
+    "seq": 67,
     "station": "Q873231"
    },
    {
     "branch": null,
     "code": "A19",
     "covered_by": null,
-    "seq": 69,
+    "seq": 68,
     "station": "Q873291"
    },
    {
     "branch": null,
     "code": "A20",
     "covered_by": null,
-    "seq": 70,
+    "seq": 69,
     "station": "Q872776"
    },
    {
     "branch": null,
     "code": "A21",
     "covered_by": null,
-    "seq": 71,
+    "seq": 70,
     "station": "Q1057763"
    },
    {
     "branch": null,
     "code": "A22",
     "covered_by": null,
-    "seq": 72,
+    "seq": 71,
     "station": "Q875460"
    },
    {
     "branch": null,
     "code": "A23",
     "covered_by": null,
-    "seq": 73,
+    "seq": 72,
     "station": "Q875565"
    },
    {
     "branch": null,
     "code": "A24",
     "covered_by": null,
-    "seq": 74,
+    "seq": 73,
     "station": "Q1057370"
    },
    {
     "branch": null,
     "code": "A25",
     "covered_by": null,
-    "seq": 75,
+    "seq": 74,
     "station": "Q874180"
    },
    {
     "branch": null,
     "code": "A27",
     "covered_by": null,
-    "seq": 76,
+    "seq": 75,
     "station": "Q876953"
    },
    {
     "branch": null,
     "code": "A28",
     "covered_by": null,
-    "seq": 77,
+    "seq": 76,
     "station": "Q1073617"
    },
    {
-    "branch": "Q1049391",
+    "branch": "Q1049310",
     "code": "N68",
     "covered_by": null,
-    "seq": 78,
+    "seq": 77,
     "station": "Q898599"
    },
    {
-    "branch": "Q1049391",
+    "branch": "Q1049310",
     "code": "N67",
     "covered_by": null,
-    "seq": 79,
+    "seq": 78,
     "station": "Q898620"
    },
    {
-    "branch": "Q1049391",
+    "branch": "Q1049310",
     "code": "N66",
     "covered_by": null,
-    "seq": 80,
+    "seq": 79,
     "station": "Q898571"
    },
    {
-    "branch": "Q898576",
+    "branch": "Q1049310",
+    "code": "N65",
+    "covered_by": null,
+    "seq": 80,
+    "station": "Q898787"
+   },
+   {
+    "branch": "Q1049310",
     "code": "N64",
     "covered_by": null,
     "seq": 81,
     "station": "Q898613"
    },
    {
-    "branch": "Q898576",
-    "code": "N65",
+    "branch": "Q1049310",
+    "code": "N63",
     "covered_by": null,
     "seq": 82,
-    "station": "Q898787"
+    "station": "Q898576"
    }
   ],
   "symbol": null,
@@ -26709,6 +26870,7 @@
   "toward_start_ja": "函館"
  },
  {
+  "branches": [],
   "color": "8CC63E",
   "id": "Q1151791-jr-hokkaido",
   "kind": "conventional",
@@ -27073,6 +27235,7 @@
   "toward_start_ja": "新得"
  },
  {
+  "branches": [],
   "color": "FFCC00",
   "id": "Q1154538-jr-west",
   "kind": "conventional",
@@ -27304,6 +27467,13 @@
   "toward_start_ja": "尼崎"
  },
  {
+  "branches": [
+   {
+    "from": "Q857394",
+    "id": "Q857394",
+    "to": null
+   }
+  ],
   "color": "FF6600",
   "id": "Q1154800-jr-west",
   "kind": "conventional",
@@ -27319,245 +27489,245 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R20",
     "covered_by": null,
     "seq": 1,
     "station": "Q1132328"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R21",
     "covered_by": null,
     "seq": 2,
     "station": "Q2728956"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R22",
     "covered_by": null,
     "seq": 3,
     "station": "Q856538"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R23",
     "covered_by": null,
     "seq": 4,
     "station": "Q856981"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R24",
     "covered_by": null,
     "seq": 5,
     "station": "Q1044114"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R25",
     "covered_by": null,
     "seq": 6,
     "station": "Q857356"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R26",
     "covered_by": null,
     "seq": 7,
     "station": "Q857446"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R27",
     "covered_by": null,
     "seq": 8,
     "station": "Q1043687"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R28",
     "covered_by": null,
     "seq": 9,
     "station": "Q615003"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R29",
     "covered_by": null,
     "seq": 10,
     "station": "Q1043732"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R30",
     "covered_by": null,
     "seq": 11,
     "station": "Q856909"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R31",
     "covered_by": null,
     "seq": 12,
     "station": "Q856750"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R32",
     "covered_by": null,
     "seq": 13,
     "station": "Q856917"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R33",
     "covered_by": null,
     "seq": 14,
     "station": "Q857394"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R34",
     "covered_by": null,
     "seq": 15,
     "station": "Q857450"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R35",
     "covered_by": null,
     "seq": 16,
     "station": "Q856975"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R36",
     "covered_by": null,
     "seq": 17,
     "station": "Q856945"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R37",
     "covered_by": null,
     "seq": 18,
     "station": "Q856928"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R38",
     "covered_by": null,
     "seq": 19,
     "station": "Q857003"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R39",
     "covered_by": null,
     "seq": 20,
     "station": "Q522214"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R40",
     "covered_by": null,
     "seq": 21,
     "station": "Q857440"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R41",
     "covered_by": null,
     "seq": 22,
     "station": "Q857412"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R42",
     "covered_by": null,
     "seq": 23,
     "station": "Q898395"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R43",
     "covered_by": null,
     "seq": 24,
     "station": "Q856969"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R44",
     "covered_by": null,
     "seq": 25,
     "station": "Q857013"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R45",
     "covered_by": null,
     "seq": 26,
     "station": "Q856937"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R46",
     "covered_by": null,
     "seq": 27,
     "station": "Q857423"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R47",
     "covered_by": null,
     "seq": 28,
     "station": "Q857033"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R48",
     "covered_by": null,
     "seq": 29,
     "station": "Q857378"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R49",
     "covered_by": null,
     "seq": 30,
     "station": "Q856960"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R50",
     "covered_by": null,
     "seq": 31,
     "station": "Q857428"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R51",
     "covered_by": null,
     "seq": 32,
     "station": "Q857023"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R52",
     "covered_by": null,
     "seq": 33,
     "station": "Q857433"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R53",
     "covered_by": null,
     "seq": 34,
     "station": "Q857454"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-R54",
     "covered_by": null,
     "seq": 35,
     "station": "Q1044107"
@@ -27570,13 +27740,14 @@
     "station": "Q857404"
    }
   ],
-  "symbol": null,
+  "symbol": "R",
   "toward_end_en": "Wakayama",
   "toward_end_ja": "和歌山",
   "toward_start_en": "Tennōji",
   "toward_start_ja": "天王寺"
  },
  {
+  "branches": [],
   "color": "B67C2B",
   "id": "Q1157044-jr-west",
   "kind": "conventional",
@@ -27745,6 +27916,7 @@
   "toward_start_ja": "京都"
  },
  {
+  "branches": [],
   "color": "EF2A44",
   "id": "Q1187520-jr-kyushu",
   "kind": "conventional",
@@ -28443,7 +28615,8 @@
   "toward_start_ja": "門司港"
  },
  {
-  "color": "F77321",
+  "branches": [],
+  "color": "9C1618",
   "id": "Q1188357-jr-central",
   "kind": "conventional",
   "links": [],
@@ -28716,6 +28889,7 @@
   "toward_start_ja": "猪谷"
  },
  {
+  "branches": [],
   "color": "F77321",
   "id": "Q1188357-jr-west",
   "kind": "conventional",
@@ -28807,6 +28981,7 @@
   "toward_start_ja": "猪谷"
  },
  {
+  "branches": [],
   "color": "FFA500",
   "id": "Q1190152-jr-central",
   "kind": "conventional",
@@ -29368,59 +29543,45 @@
    },
    {
     "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 79,
-    "station": "Q871805"
-   },
-   {
-    "branch": null,
     "code": "CA78",
     "covered_by": null,
-    "seq": 80,
+    "seq": 79,
     "station": "Q771019"
    },
    {
     "branch": null,
     "code": "CA79",
     "covered_by": null,
-    "seq": 81,
+    "seq": 80,
     "station": "Q872034"
    },
    {
     "branch": null,
     "code": "CA80",
     "covered_by": null,
-    "seq": 82,
+    "seq": 81,
     "station": "Q871139"
    },
    {
     "branch": null,
     "code": "CA81",
     "covered_by": null,
-    "seq": 83,
+    "seq": 82,
     "station": "Q872483"
    },
    {
     "branch": null,
     "code": "CA82",
     "covered_by": null,
-    "seq": 84,
+    "seq": 83,
     "station": "Q870959"
    },
    {
     "branch": null,
     "code": "CA83",
     "covered_by": null,
-    "seq": 85,
+    "seq": 84,
     "station": "Q801158"
-   },
-   {
-    "branch": "Q871805",
-    "code": null,
-    "covered_by": null,
-    "seq": 86,
-    "station": "Q841558"
    }
   ],
   "symbol": "CA",
@@ -29430,17 +29591,25 @@
   "toward_start_ja": "熱海"
  },
  {
+  "branches": [
+   {
+    "from": "Q801442",
+    "id": "Q801442",
+    "to": "Q128164"
+   },
+   {
+    "from": "Q801207",
+    "id": "Q801207",
+    "to": null
+   }
+  ],
   "color": "FFA500",
   "id": "Q1190152-jr-east",
   "kind": "conventional",
   "links": [
    [
     "Q128164",
-    "Q80562"
-   ],
-   [
-    "Q800981",
-    "Q80420"
+    "Q801434"
    ]
   ],
   "loop": false,
@@ -29475,7 +29644,7 @@
    },
    {
     "branch": null,
-    "code": "JK28",
+    "code": "JK23",
     "covered_by": "Q1197028-jr-east",
     "seq": 4,
     "station": "Q800873"
@@ -29503,220 +29672,213 @@
    },
    {
     "branch": null,
-    "code": "JO16",
-    "covered_by": "Q11543512-jr-east",
+    "code": "JK19",
+    "covered_by": "Q1197028-jr-east",
     "seq": 8,
-    "station": "Q844193"
+    "station": "Q801690"
    },
    {
     "branch": null,
-    "code": "JO15",
-    "covered_by": "Q11543512-jr-east",
+    "code": "JK18",
+    "covered_by": "Q1197028-jr-east",
     "seq": 9,
-    "station": "Q801207"
+    "station": "Q80420"
    },
    {
     "branch": null,
-    "code": "JO14",
-    "covered_by": "Q11543512-jr-east",
+    "code": "JK17",
+    "covered_by": "Q1197028-jr-east",
     "seq": 10,
-    "station": "Q801434"
+    "station": "Q800981"
+   },
+   {
+    "branch": null,
+    "code": "JT04",
+    "covered_by": "Q11176477-jr-east",
+    "seq": 11,
+    "station": "Q80562"
    },
    {
     "branch": null,
     "code": "JK15",
     "covered_by": "Q1197028-jr-east",
-    "seq": 11,
+    "seq": 12,
     "station": "Q128164"
    },
    {
     "branch": null,
     "code": "JK14",
     "covered_by": "Q1197028-jr-east",
-    "seq": 12,
+    "seq": 13,
     "station": "Q128314"
    },
    {
     "branch": null,
     "code": "JK13",
     "covered_by": "Q1197028-jr-east",
-    "seq": 13,
+    "seq": 14,
     "station": "Q128205"
    },
    {
     "branch": null,
     "code": "JT05",
     "covered_by": "Q11176477-jr-east",
-    "seq": 14,
+    "seq": 15,
     "station": "Q801658"
    },
    {
     "branch": null,
     "code": "JO12",
     "covered_by": "Q11543512-jr-east",
-    "seq": 15,
+    "seq": 16,
     "station": "Q844185"
    },
    {
     "branch": null,
     "code": "JO11",
     "covered_by": "Q11543512-jr-east",
-    "seq": 16,
+    "seq": 17,
     "station": "Q844252"
    },
    {
     "branch": null,
     "code": "JT06",
     "covered_by": "Q11176477-jr-east",
-    "seq": 17,
+    "seq": 18,
     "station": "Q801522"
    },
    {
     "branch": null,
     "code": "JT07",
     "covered_by": "Q11176477-jr-east",
-    "seq": 18,
+    "seq": 19,
     "station": "Q1143863"
    },
    {
     "branch": null,
     "code": "JT08",
     "covered_by": "Q11176477-jr-east",
-    "seq": 19,
+    "seq": 20,
     "station": "Q1133110"
    },
    {
     "branch": null,
     "code": "JT09",
     "covered_by": "Q11176477-jr-east",
-    "seq": 20,
+    "seq": 21,
     "station": "Q1049779"
    },
    {
     "branch": null,
     "code": "JT10",
     "covered_by": "Q11176477-jr-east",
-    "seq": 21,
+    "seq": 22,
     "station": "Q800622"
    },
    {
     "branch": null,
     "code": "JT11",
     "covered_by": "Q11176477-jr-east",
-    "seq": 22,
+    "seq": 23,
     "station": "Q372513"
    },
    {
     "branch": null,
     "code": "JT12",
     "covered_by": "Q11176477-jr-east",
-    "seq": 23,
+    "seq": 24,
     "station": "Q865175"
    },
    {
     "branch": null,
     "code": "JT13",
     "covered_by": "Q11176477-jr-east",
-    "seq": 24,
+    "seq": 25,
     "station": "Q511262"
    },
    {
     "branch": null,
     "code": "JT14",
     "covered_by": "Q11176477-jr-east",
-    "seq": 25,
+    "seq": 26,
     "station": "Q865280"
    },
    {
     "branch": null,
     "code": "JT15",
     "covered_by": "Q11176477-jr-east",
-    "seq": 26,
+    "seq": 27,
     "station": "Q865791"
    },
    {
     "branch": null,
     "code": "JT16",
     "covered_by": "Q11176477-jr-east",
-    "seq": 27,
+    "seq": 28,
     "station": "Q801290"
    },
    {
     "branch": null,
     "code": "JT17",
     "covered_by": "Q11176477-jr-east",
-    "seq": 28,
+    "seq": 29,
     "station": "Q865781"
    },
    {
     "branch": null,
     "code": "JT18",
     "covered_by": "Q11176477-jr-east",
-    "seq": 29,
+    "seq": 30,
     "station": "Q865785"
    },
    {
     "branch": null,
     "code": "JT19",
     "covered_by": "Q11176477-jr-east",
-    "seq": 30,
+    "seq": 31,
     "station": "Q865802"
    },
    {
     "branch": null,
     "code": "JT20",
     "covered_by": "Q11176477-jr-east",
-    "seq": 31,
+    "seq": 32,
     "station": "Q841936"
    },
    {
     "branch": null,
     "code": "JT21",
     "covered_by": "Q11176477-jr-east",
-    "seq": 32,
+    "seq": 33,
     "station": "Q800412"
    },
    {
     "branch": "Q801442",
-    "code": "JK19",
-    "covered_by": "Q1197028-jr-east",
-    "seq": 33,
-    "station": "Q801690"
+    "code": "JO16",
+    "covered_by": "Q11543512-jr-east",
+    "seq": 34,
+    "station": "Q844193"
    },
    {
     "branch": "Q801442",
-    "code": "JK18",
-    "covered_by": "Q1197028-jr-east",
-    "seq": 34,
-    "station": "Q80420"
-   },
-   {
-    "branch": "Q844193",
-    "code": "JS17",
-    "covered_by": null,
+    "code": "JO15",
+    "covered_by": "Q11543512-jr-east",
     "seq": 35,
-    "station": "Q801695"
+    "station": "Q801207"
    },
    {
-    "branch": "Q128164",
+    "branch": "Q801442",
+    "code": "JO14",
+    "covered_by": "Q11543512-jr-east",
+    "seq": 36,
+    "station": "Q801434"
+   },
+   {
+    "branch": "Q801207",
     "code": null,
     "covered_by": null,
-    "seq": 36,
-    "station": "Q48755701"
-   },
-   {
-    "branch": "Q128164",
-    "code": "JT04",
-    "covered_by": "Q11176477-jr-east",
     "seq": 37,
-    "station": "Q80562"
-   },
-   {
-    "branch": "Q128164",
-    "code": "JK17",
-    "covered_by": "Q1197028-jr-east",
-    "seq": 38,
-    "station": "Q800981"
+    "station": "Q48755701"
    }
   ],
   "symbol": null,
@@ -29726,6 +29888,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "FFA500",
   "id": "Q1190152-jr-west",
   "kind": "conventional",
@@ -30111,6 +30274,13 @@
   "toward_start_ja": "米原"
  },
  {
+  "branches": [
+   {
+    "from": "Q801017",
+    "id": "Q801017",
+    "to": null
+   }
+  ],
   "color": "FFC20D",
   "id": "Q1191364-jr-east",
   "kind": "conventional",
@@ -30147,311 +30317,304 @@
    },
    {
     "branch": null,
-    "code": "JB20",
-    "covered_by": "Q1091295-jr-east",
-    "seq": 4,
-    "station": "Q800404"
-   },
-   {
-    "branch": null,
-    "code": "JB21",
-    "covered_by": "Q1091295-jr-east",
-    "seq": 5,
-    "station": "Q801389"
-   },
-   {
-    "branch": null,
     "code": "JB22",
     "covered_by": "Q1091295-jr-east",
-    "seq": 6,
+    "seq": 4,
     "station": "Q801017"
    },
    {
     "branch": null,
     "code": "JB23",
     "covered_by": "Q1091295-jr-east",
-    "seq": 7,
+    "seq": 5,
     "station": "Q1036376"
    },
    {
     "branch": null,
     "code": "JB24",
     "covered_by": "Q1091295-jr-east",
-    "seq": 8,
+    "seq": 6,
     "station": "Q909531"
    },
    {
     "branch": null,
     "code": "JB25",
     "covered_by": "Q1091295-jr-east",
-    "seq": 9,
+    "seq": 7,
     "station": "Q1063750"
    },
    {
     "branch": null,
     "code": "JB26",
     "covered_by": "Q1091295-jr-east",
-    "seq": 10,
+    "seq": 8,
     "station": "Q1067969"
    },
    {
     "branch": null,
     "code": "JB27",
     "covered_by": "Q1091295-jr-east",
-    "seq": 11,
+    "seq": 9,
     "station": "Q1067608"
    },
    {
     "branch": null,
     "code": "JB28",
     "covered_by": "Q1091295-jr-east",
-    "seq": 12,
+    "seq": 10,
     "station": "Q1142065"
    },
    {
     "branch": null,
     "code": "JB29",
     "covered_by": "Q1091295-jr-east",
-    "seq": 13,
+    "seq": 11,
     "station": "Q1067586"
    },
    {
     "branch": null,
     "code": "JB30",
     "covered_by": "Q1091295-jr-east",
-    "seq": 14,
+    "seq": 12,
     "station": "Q128803"
    },
    {
     "branch": null,
     "code": "JB31",
     "covered_by": "Q1091295-jr-east",
-    "seq": 15,
+    "seq": 13,
     "station": "Q800795"
    },
    {
     "branch": null,
     "code": "JB32",
     "covered_by": "Q1091295-jr-east",
-    "seq": 16,
+    "seq": 14,
     "station": "Q908788"
    },
    {
     "branch": null,
     "code": "JB33",
     "covered_by": "Q1091295-jr-east",
-    "seq": 17,
+    "seq": 15,
     "station": "Q801534"
    },
    {
     "branch": null,
     "code": "JB34",
     "covered_by": "Q1091295-jr-east",
-    "seq": 18,
+    "seq": 16,
     "station": "Q906124"
    },
    {
     "branch": null,
     "code": "JB35",
     "covered_by": "Q1091295-jr-east",
-    "seq": 19,
+    "seq": 17,
     "station": "Q908755"
    },
    {
     "branch": null,
     "code": "JB36",
     "covered_by": "Q1091295-jr-east",
-    "seq": 20,
+    "seq": 18,
     "station": "Q908760"
    },
    {
     "branch": null,
     "code": "JB37",
     "covered_by": "Q1091295-jr-east",
-    "seq": 21,
+    "seq": 19,
     "station": "Q909403"
    },
    {
     "branch": null,
     "code": "JB38",
     "covered_by": "Q1091295-jr-east",
-    "seq": 22,
+    "seq": 20,
     "station": "Q1067240"
    },
    {
     "branch": null,
     "code": "JB39",
     "covered_by": "Q1091295-jr-east",
-    "seq": 23,
+    "seq": 21,
     "station": "Q800625"
    },
    {
     "branch": null,
     "code": "JO29",
     "covered_by": null,
-    "seq": 24,
+    "seq": 22,
     "station": "Q8013045"
    },
    {
     "branch": null,
     "code": "JO30",
     "covered_by": null,
-    "seq": 25,
+    "seq": 23,
     "station": "Q7849953"
    },
    {
     "branch": null,
     "code": "JO31",
     "covered_by": null,
-    "seq": 26,
+    "seq": 24,
     "station": "Q8013017"
    },
    {
     "branch": null,
     "code": "JO32",
     "covered_by": null,
-    "seq": 27,
+    "seq": 25,
     "station": "Q6901635"
    },
    {
     "branch": null,
     "code": "JO33",
     "covered_by": null,
-    "seq": 28,
+    "seq": 26,
     "station": "Q7403176"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 29,
+    "seq": 27,
     "station": "Q5364222"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 30,
+    "seq": 28,
     "station": "Q5364697"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 31,
+    "seq": 29,
     "station": "Q5364855"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 32,
+    "seq": 30,
     "station": "Q5363469"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 33,
+    "seq": 31,
     "station": "Q6966490"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 34,
+    "seq": 32,
     "station": "Q5365257"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 35,
+    "seq": 33,
     "station": "Q5363081"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 36,
+    "seq": 34,
     "station": "Q5363230"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 37,
+    "seq": 35,
     "station": "Q5363766"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 38,
+    "seq": 36,
     "station": "Q5363793"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 39,
+    "seq": 37,
     "station": "Q863457"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 40,
+    "seq": 38,
     "station": "Q5364920"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 41,
+    "seq": 39,
     "station": "Q5364298"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 42,
+    "seq": 40,
     "station": "Q5364199"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 43,
+    "seq": 41,
     "station": "Q5365309"
    },
    {
     "branch": null,
     "code": null,
     "covered_by": null,
-    "seq": 44,
+    "seq": 42,
     "station": "Q861084"
    },
    {
-    "branch": "Q800404",
+    "branch": "Q801017",
+    "code": "JB21",
+    "covered_by": "Q1091295-jr-east",
+    "seq": 43,
+    "station": "Q801389"
+   },
+   {
+    "branch": "Q801017",
+    "code": "JB20",
+    "covered_by": "Q1091295-jr-east",
+    "seq": 44,
+    "station": "Q800404"
+   },
+   {
+    "branch": "Q801017",
     "code": "JB19",
     "covered_by": "Q1091295-jr-east",
     "seq": 45,
     "station": "Q800374"
    },
    {
-    "branch": "Q800404",
+    "branch": "Q801017",
     "code": "JB18",
     "covered_by": "Q1091295-jr-east",
     "seq": 46,
     "station": "Q801289"
-   },
-   {
-    "branch": "Q7403176",
-    "code": "JO34",
-    "covered_by": null,
-    "seq": 47,
-    "station": "Q7499126"
    }
   ],
   "symbol": null,
@@ -30461,15 +30624,11 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "FF4500",
   "id": "Q1191671-jr-east",
   "kind": "conventional",
-  "links": [
-   [
-    "Q267770",
-    "Q865196"
-   ]
-  ],
+  "links": [],
   "loop": false,
   "name_en": "Musashino Line",
   "name_ja": "武蔵野線",
@@ -30660,27 +30819,6 @@
     "covered_by": null,
     "seq": 26,
     "station": "Q800794"
-   },
-   {
-    "branch": "Q267770",
-    "code": "JL26",
-    "covered_by": null,
-    "seq": 27,
-    "station": "Q5364850"
-   },
-   {
-    "branch": "Q267770",
-    "code": "JL24",
-    "covered_by": null,
-    "seq": 28,
-    "station": "Q865196"
-   },
-   {
-    "branch": "Q7497112",
-    "code": null,
-    "covered_by": null,
-    "seq": 29,
-    "station": "Q474512"
    }
   ],
   "symbol": "JM",
@@ -30690,6 +30828,7 @@
   "toward_start_ja": "西船橋"
  },
  {
+  "branches": [],
   "color": "EF2A44",
   "id": "Q1193436-jr-kyushu",
   "kind": "conventional",
@@ -30725,6 +30864,13 @@
   "toward_start_ja": "下関"
  },
  {
+  "branches": [
+   {
+    "from": "Q59517",
+    "id": "Q59517",
+    "to": null
+   }
+  ],
   "color": "0073BC",
   "id": "Q1193436-jr-west",
   "kind": "conventional",
@@ -31635,6 +31781,7 @@
   "toward_start_ja": "神戸"
  },
  {
+  "branches": [],
   "color": "00BFFF",
   "id": "Q1194511-jr-east",
   "kind": "conventional",
@@ -31740,6 +31887,18 @@
   "toward_start_ja": "横浜"
  },
  {
+  "branches": [
+   {
+    "from": "Q1581479",
+    "id": "Q1581479",
+    "to": null
+   },
+   {
+    "from": "Q4803534",
+    "id": "Q4803534",
+    "to": null
+   }
+  ],
   "color": "FFFF00",
   "id": "Q1195170-jr-east",
   "kind": "conventional",
@@ -31824,7 +31983,7 @@
     "station": "Q128164"
    },
    {
-    "branch": "Q1581531",
+    "branch": "Q1581479",
     "code": "JI61",
     "covered_by": null,
     "seq": 11,
@@ -31852,6 +32011,7 @@
   "toward_start_ja": "扇町"
  },
  {
+  "branches": [],
   "color": "2E8B57",
   "id": "Q1195907-jr-east",
   "kind": "conventional",
@@ -31950,7 +32110,8 @@
   "toward_start_ja": "大宮"
  },
  {
-  "color": "F77321",
+  "branches": [],
+  "color": "3DBC87",
   "id": "Q1199703-jr-central",
   "kind": "conventional",
   "links": [],
@@ -32097,6 +32258,7 @@
   "toward_start_ja": "名古屋"
  },
  {
+  "branches": [],
   "color": "F77321",
   "id": "Q1199703-jr-west",
   "kind": "conventional",
@@ -32349,6 +32511,7 @@
   "toward_start_ja": "亀山"
  },
  {
+  "branches": [],
   "color": "339999",
   "id": "Q1208633-jr-east",
   "kind": "conventional",
@@ -32496,6 +32659,7 @@
   "toward_start_ja": "橋本"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q1318747-jr-west",
   "kind": "conventional",
@@ -32539,68 +32703,69 @@
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A08",
     "covered_by": null,
     "seq": 5,
     "station": "Q8009862"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A07",
     "covered_by": null,
     "seq": 6,
     "station": "Q5365887"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A06",
     "covered_by": null,
     "seq": 7,
     "station": "Q5365710"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A05",
     "covered_by": null,
     "seq": 8,
     "station": "Q5366594"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A04",
     "covered_by": null,
     "seq": 9,
     "station": "Q5365698"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A03",
     "covered_by": null,
     "seq": 10,
     "station": "Q3611081"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A02",
     "covered_by": null,
     "seq": 11,
     "station": "Q5364073"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-A01",
     "covered_by": null,
     "seq": 12,
     "station": "Q5364670"
    }
   ],
-  "symbol": null,
+  "symbol": "A",
   "toward_end_en": "Tsuruga",
   "toward_end_ja": "敦賀",
   "toward_start_en": "Maibara",
   "toward_start_ja": "米原"
  },
  {
+  "branches": [],
   "color": "F15A22",
   "id": "Q1323839-jr-east",
   "kind": "conventional",
@@ -32671,6 +32836,7 @@
   "toward_start_ja": "拝島"
  },
  {
+  "branches": [],
   "color": "A52A2A",
   "id": "Q1325668-jr-east",
   "kind": "conventional",
@@ -32741,6 +32907,7 @@
   "toward_start_ja": "宇都宮"
  },
  {
+  "branches": [],
   "color": "000080",
   "id": "Q1332317-jr-east",
   "kind": "conventional",
@@ -32825,6 +32992,7 @@
   "toward_start_ja": "大船"
  },
  {
+  "branches": [],
   "color": "FF8C00",
   "id": "Q1346657-jr-east",
   "kind": "conventional",
@@ -32979,6 +33147,7 @@
   "toward_start_ja": "大宮"
  },
  {
+  "branches": [],
   "color": "2CB431",
   "id": "Q1364115-jr-hokkaido",
   "kind": "shinkansen",
@@ -33028,15 +33197,17 @@
   "toward_start_ja": "新青森"
  },
  {
+  "branches": [
+   {
+    "from": "Q5367537",
+    "id": "Q5367537",
+    "to": null
+   }
+  ],
   "color": "FFD400",
   "id": "Q1366263-jr-east",
   "kind": "conventional",
-  "links": [
-   [
-    "Q5367537",
-    "Q80562"
-   ]
-  ],
+  "links": [],
   "loop": false,
   "name_en": "Nambu Line",
   "name_ja": "南武線",
@@ -33048,229 +33219,223 @@
   "stations": [
    {
     "branch": null,
-    "code": "JN54",
+    "code": "JN01",
     "covered_by": null,
     "seq": 1,
-    "station": "Q1581467"
-   },
-   {
-    "branch": null,
-    "code": "JN53",
-    "covered_by": null,
-    "seq": 2,
-    "station": "Q21020014"
-   },
-   {
-    "branch": null,
-    "code": "JN52",
-    "covered_by": null,
-    "seq": 3,
-    "station": "Q6379722"
-   },
-   {
-    "branch": null,
-    "code": "JN51",
-    "covered_by": null,
-    "seq": 4,
-    "station": "Q5366338"
+    "station": "Q80562"
    },
    {
     "branch": null,
     "code": "JN02",
     "covered_by": null,
-    "seq": 5,
+    "seq": 2,
     "station": "Q5367537"
    },
    {
     "branch": null,
     "code": "JN03",
     "covered_by": null,
-    "seq": 6,
+    "seq": 3,
     "station": "Q5367593"
    },
    {
     "branch": null,
     "code": "JN04",
     "covered_by": null,
-    "seq": 7,
+    "seq": 4,
     "station": "Q5367917"
    },
    {
     "branch": null,
     "code": "JN05",
     "covered_by": null,
-    "seq": 8,
+    "seq": 5,
     "station": "Q5366557"
    },
    {
     "branch": null,
     "code": "JN06",
     "covered_by": null,
-    "seq": 9,
+    "seq": 6,
     "station": "Q5366346"
    },
    {
     "branch": null,
     "code": "JN07",
     "covered_by": null,
-    "seq": 10,
+    "seq": 7,
     "station": "Q801207"
    },
    {
     "branch": null,
     "code": "JN08",
     "covered_by": null,
-    "seq": 11,
+    "seq": 8,
     "station": "Q5367238"
    },
    {
     "branch": null,
     "code": "JN09",
     "covered_by": null,
-    "seq": 12,
+    "seq": 9,
     "station": "Q5366887"
    },
    {
     "branch": null,
     "code": "JN10",
     "covered_by": null,
-    "seq": 13,
+    "seq": 10,
     "station": "Q5367854"
    },
    {
     "branch": null,
     "code": "JN11",
     "covered_by": null,
-    "seq": 14,
+    "seq": 11,
     "station": "Q211015"
    },
    {
     "branch": null,
     "code": "JN12",
     "covered_by": null,
-    "seq": 15,
+    "seq": 12,
     "station": "Q5366826"
    },
    {
     "branch": null,
     "code": "JN13",
     "covered_by": null,
-    "seq": 16,
+    "seq": 13,
     "station": "Q5366653"
    },
    {
     "branch": null,
     "code": "JN14",
     "covered_by": null,
-    "seq": 17,
+    "seq": 14,
     "station": "Q801266"
    },
    {
     "branch": null,
     "code": "JN15",
     "covered_by": null,
-    "seq": 18,
+    "seq": 15,
     "station": "Q5366675"
    },
    {
     "branch": null,
     "code": "JN16",
     "covered_by": null,
-    "seq": 19,
+    "seq": 16,
     "station": "Q5368291"
    },
    {
     "branch": null,
     "code": "JN17",
     "covered_by": null,
-    "seq": 20,
+    "seq": 17,
     "station": "Q5366316"
    },
    {
     "branch": null,
     "code": "JN18",
     "covered_by": null,
-    "seq": 21,
+    "seq": 18,
     "station": "Q5366278"
    },
    {
     "branch": null,
     "code": "JN19",
     "covered_by": null,
-    "seq": 22,
+    "seq": 19,
     "station": "Q5366901"
    },
    {
     "branch": null,
     "code": "JN20",
     "covered_by": null,
-    "seq": 23,
+    "seq": 20,
     "station": "Q800794"
    },
    {
     "branch": null,
     "code": "JN21",
     "covered_by": null,
-    "seq": 24,
+    "seq": 21,
     "station": "Q857315"
    },
    {
     "branch": null,
     "code": "JN22",
     "covered_by": null,
-    "seq": 25,
+    "seq": 22,
     "station": "Q5366323"
    },
    {
     "branch": null,
     "code": "JN23",
     "covered_by": null,
-    "seq": 26,
+    "seq": 23,
     "station": "Q5366778"
    },
    {
     "branch": null,
     "code": "JN24",
     "covered_by": null,
-    "seq": 27,
+    "seq": 24,
     "station": "Q5366364"
    },
    {
     "branch": null,
     "code": "JN25",
     "covered_by": null,
-    "seq": 28,
+    "seq": 25,
     "station": "Q5366355"
    },
    {
     "branch": null,
     "code": "JN26",
     "covered_by": null,
-    "seq": 29,
+    "seq": 26,
     "station": "Q801501"
    },
    {
     "branch": "Q5367537",
-    "code": null,
+    "code": "JN51",
     "covered_by": null,
-    "seq": 30,
-    "station": "Q128164"
+    "seq": 27,
+    "station": "Q5366338"
    },
    {
     "branch": "Q5367537",
-    "code": "JN01",
+    "code": "JN52",
     "covered_by": null,
-    "seq": 31,
-    "station": "Q80562"
+    "seq": 28,
+    "station": "Q6379722"
+   },
+   {
+    "branch": "Q5367537",
+    "code": "JN53",
+    "covered_by": null,
+    "seq": 29,
+    "station": "Q21020014"
+   },
+   {
+    "branch": "Q5367537",
+    "code": "JN54",
+    "covered_by": null,
+    "seq": 30,
+    "station": "Q1581467"
    }
   ],
   "symbol": "JN",
   "toward_end_en": "Tachikawa",
   "toward_end_ja": "立川",
-  "toward_start_en": "Hama-Kawasaki",
-  "toward_start_ja": "浜川崎"
+  "toward_start_en": "Kawasaki",
+  "toward_start_ja": "川崎"
  },
  {
+  "branches": [],
   "color": "7FC342",
   "id": "Q1369102-jr-east",
   "kind": "conventional",
@@ -33432,6 +33597,7 @@
   "toward_start_ja": "東神奈川"
  },
  {
+  "branches": [],
   "color": "0000FF",
   "id": "Q1369263-jr-east",
   "kind": "conventional",
@@ -34004,13 +34170,6 @@
     "covered_by": null,
     "seq": 80,
     "station": "Q899186"
-   },
-   {
-    "branch": "Q865170",
-    "code": null,
-    "covered_by": null,
-    "seq": 81,
-    "station": "Q801503"
    }
   ],
   "symbol": null,
@@ -34020,6 +34179,7 @@
   "toward_start_ja": "日暮里"
  },
  {
+  "branches": [],
   "color": "A9A9A9",
   "id": "Q1372071-jr-east",
   "kind": "conventional",
@@ -34202,6 +34362,7 @@
   "toward_start_ja": "八王子"
  },
  {
+  "branches": [],
   "color": "0A8C0D",
   "id": "Q1548228-jr-east",
   "kind": "conventional",
@@ -34237,6 +34398,7 @@
   "toward_start_ja": "越後湯沢"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q4980774-jr-shikoku",
   "kind": "conventional",
@@ -34279,6 +34441,7 @@
   "toward_start_ja": "坂出"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q4980774-jr-west",
   "kind": "conventional",
@@ -34294,47 +34457,48 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M08",
     "covered_by": null,
     "seq": 1,
     "station": "Q5088619"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M09",
     "covered_by": null,
     "seq": 2,
     "station": "Q7877451"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M10",
     "covered_by": null,
     "seq": 3,
     "station": "Q6410088"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M11",
     "covered_by": null,
     "seq": 4,
     "station": "Q6799185"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M12",
     "covered_by": null,
     "seq": 5,
     "station": "Q4981057"
    }
   ],
-  "symbol": null,
+  "symbol": "M",
   "toward_end_en": "Kojima",
   "toward_end_ja": "児島",
   "toward_start_en": "Chayamachi",
   "toward_start_ja": "茶屋町"
  },
  {
+  "branches": [],
   "color": "1E90FF",
   "id": "Q5357291-jr-west",
   "kind": "conventional",
@@ -34454,6 +34618,7 @@
   "toward_start_ja": "高岡"
  },
  {
+  "branches": [],
   "color": "0073BC",
   "id": "Q5357471-jr-west",
   "kind": "conventional",
@@ -34615,6 +34780,7 @@
   "toward_start_ja": "津幡"
  },
  {
+  "branches": [],
   "color": null,
   "id": "Q5357535-jr-west",
   "kind": "conventional",
@@ -34692,6 +34858,7 @@
   "toward_start_ja": "高岡"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q5357982-jr-west",
   "kind": "conventional",
@@ -34867,6 +35034,7 @@
   "toward_start_ja": "九頭竜湖"
  },
  {
+  "branches": [],
   "color": "FFD700",
   "id": "Q5358021-jr-west",
   "kind": "conventional",
@@ -35014,6 +35182,7 @@
   "toward_start_ja": "備後落合"
  },
  {
+  "branches": [],
   "color": "008000",
   "id": "Q5358422-jr-east",
   "kind": "conventional",
@@ -35126,6 +35295,7 @@
   "toward_start_ja": "秋田"
  },
  {
+  "branches": [],
   "color": "F9A70D",
   "id": "Q5359259-jr-kyushu",
   "kind": "conventional",
@@ -35224,7 +35394,8 @@
   "toward_start_ja": "桂川"
  },
  {
-  "color": "FF7F00",
+  "branches": [],
+  "color": "58595B",
   "id": "Q5359442-jr-central",
   "kind": "conventional",
   "links": [],
@@ -35350,6 +35521,7 @@
   "toward_start_ja": "松阪"
  },
  {
+  "branches": [],
   "color": "0994DC",
   "id": "Q5359548-jr-kyushu",
   "kind": "conventional",
@@ -35483,6 +35655,7 @@
   "toward_start_ja": "宇美"
  },
  {
+  "branches": [],
   "color": "8C2B99",
   "id": "Q5359712-jr-kyushu",
   "kind": "conventional",
@@ -35546,6 +35719,7 @@
   "toward_start_ja": "田川後藤寺"
  },
  {
+  "branches": [],
   "color": "B56424",
   "id": "Q5360616-jr-kyushu",
   "kind": "conventional",
@@ -35684,78 +35858,16 @@
     "covered_by": null,
     "seq": 18,
     "station": "Q7553477"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 19,
-    "station": "Q6365906"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 20,
-    "station": "Q5760676"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 21,
-    "station": "Q5209120"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 22,
-    "station": "Q5965251"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 23,
-    "station": "Q8081780"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 24,
-    "station": "Q337862"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 25,
-    "station": "Q4898235"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 26,
-    "station": "Q7705341"
-   },
-   {
-    "branch": null,
-    "code": null,
-    "covered_by": null,
-    "seq": 27,
-    "station": "Q5871577"
    }
   ],
   "symbol": "JI",
-  "toward_end_en": "Hita",
-  "toward_end_ja": "日田",
+  "toward_end_en": "Soeda",
+  "toward_end_ja": "添田",
   "toward_start_en": "Kokura",
   "toward_start_ja": "小倉"
  },
  {
+  "branches": [],
   "color": "B02857",
   "id": "Q5360699-jr-west",
   "kind": "conventional",
@@ -35903,6 +36015,7 @@
   "toward_start_ja": "新山口"
  },
  {
+  "branches": [],
   "color": "09C0B0",
   "id": "Q5368210-jr-west",
   "kind": "conventional",
@@ -36036,6 +36149,7 @@
   "toward_start_ja": "あき亀山"
  },
  {
+  "branches": [],
   "color": "FF8C00",
   "id": "Q5368697-jr-west",
   "kind": "conventional",
@@ -36253,6 +36367,7 @@
   "toward_start_ja": "三原"
  },
  {
+  "branches": [],
   "color": "C56E2E",
   "id": "Q5370725-jr-east",
   "kind": "conventional",
@@ -36323,6 +36438,7 @@
   "toward_start_ja": "佐原"
  },
  {
+  "branches": [],
   "color": "1678C7",
   "id": "Q7456750-jr-shikoku",
   "kind": "conventional",
@@ -36365,6 +36481,7 @@
   "toward_start_ja": "坂出"
  },
  {
+  "branches": [],
   "color": "1678C7",
   "id": "Q7456750-jr-west",
   "kind": "conventional",
@@ -36380,96 +36497,97 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M01",
     "covered_by": null,
     "seq": 1,
     "station": "Q801293"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M02",
     "covered_by": null,
     "seq": 2,
     "station": "Q8081633"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M03",
     "covered_by": null,
     "seq": 3,
     "station": "Q11387344"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M04",
     "covered_by": null,
     "seq": 4,
     "station": "Q7450901"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M05",
     "covered_by": null,
     "seq": 5,
     "station": "Q4918794"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M06",
     "covered_by": null,
     "seq": 6,
     "station": "Q11511252"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M07",
     "covered_by": null,
     "seq": 7,
     "station": "Q6441996"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M08",
     "covered_by": null,
     "seq": 8,
     "station": "Q5088619"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M09",
     "covered_by": null,
     "seq": 9,
     "station": "Q7877451"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M10",
     "covered_by": null,
     "seq": 10,
     "station": "Q6410088"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M11",
     "covered_by": null,
     "seq": 11,
     "station": "Q6799185"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-M12",
     "covered_by": null,
     "seq": 12,
     "station": "Q4981057"
    }
   ],
-  "symbol": null,
+  "symbol": "M",
   "toward_end_en": "Kojima",
   "toward_end_ja": "児島",
   "toward_start_en": "Okayama",
   "toward_start_ja": "岡山"
  },
  {
+  "branches": [],
   "color": "FFD700",
   "id": "Q7850362-jr-west",
   "kind": "conventional",
@@ -36610,6 +36728,7 @@
   "toward_start_ja": "津山"
  },
  {
+  "branches": [],
   "color": "7CCCD0",
   "id": "Q7897215-jr-west",
   "kind": "conventional",
@@ -36625,117 +36744,118 @@
   "stations": [
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L01",
     "covered_by": null,
     "seq": 1,
     "station": "Q801293"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L02",
     "covered_by": null,
     "seq": 2,
     "station": "Q8081633"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L03",
     "covered_by": null,
     "seq": 3,
     "station": "Q11387344"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L04",
     "covered_by": null,
     "seq": 4,
     "station": "Q7450901"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L05",
     "covered_by": null,
     "seq": 5,
     "station": "Q4918794"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L06",
     "covered_by": null,
     "seq": 6,
     "station": "Q11511252"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L07",
     "covered_by": null,
     "seq": 7,
     "station": "Q6441996"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L08",
     "covered_by": null,
     "seq": 8,
     "station": "Q5088619"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L09",
     "covered_by": null,
     "seq": 9,
     "station": "Q5760674"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L10",
     "covered_by": null,
     "seq": 10,
     "station": "Q4919392"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L11",
     "covered_by": null,
     "seq": 11,
     "station": "Q5687538"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L12",
     "covered_by": null,
     "seq": 12,
     "station": "Q7850217"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L13",
     "covered_by": null,
     "seq": 13,
     "station": "Q775058"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L14",
     "covered_by": null,
     "seq": 14,
     "station": "Q4919398"
    },
    {
     "branch": null,
-    "code": null,
+    "code": "JR-L15",
     "covered_by": null,
     "seq": 15,
     "station": "Q7897221"
    }
   ],
-  "symbol": null,
+  "symbol": "L",
   "toward_end_en": "Uno",
   "toward_end_ja": "宇野",
   "toward_start_en": "Okayama",
   "toward_start_ja": "岡山"
  },
  {
+  "branches": [],
   "color": "EF2F2C",
   "id": "Q11370252-jr-kyushu",
   "kind": "shinkansen",
@@ -36792,6 +36912,7 @@
   "toward_start_ja": "武雄温泉"
  },
  {
+  "branches": [],
   "color": "EF2F2C",
   "id": "Q11370254-jr-kyushu",
   "kind": "shinkansen",
@@ -36897,12 +37018,13 @@
   "toward_start_ja": "博多"
  },
  {
+  "branches": [],
   "color": "F77321",
   "id": "Q11609262-jr-central",
   "kind": "conventional",
   "links": [],
   "loop": false,
-  "name_en": null,
+  "name_en": "Mino-Akasaka Line",
   "name_ja": "美濃赤坂線",
   "name_kind": "official",
   "official_ja": "美濃赤坂線",
@@ -36939,6 +37061,7 @@
   "toward_start_ja": "大垣"
  },
  {
+  "branches": [],
   "color": "414FA3",
   "id": "Q1066239-jr-west",
   "kind": "conventional",
@@ -36995,6 +37118,7 @@
   "toward_start_ja": "西九条"
  },
  {
+  "branches": [],
   "color": "878DDC",
   "id": "Q1073011-jr-west",
   "kind": "conventional",
@@ -37135,6 +37259,7 @@
   "toward_start_ja": "京都"
  },
  {
+  "branches": [],
   "color": "FF1493",
   "id": "Q1073379-jr-west",
   "kind": "conventional",
@@ -37331,6 +37456,7 @@
   "toward_start_ja": "木津"
  },
  {
+  "branches": [],
   "color": "FFD700",
   "id": "Q1091295-jr-east",
   "kind": "conventional",
@@ -37387,7 +37513,7 @@
    },
    {
     "branch": null,
-    "code": "JB06",
+    "code": "JB05",
     "covered_by": null,
     "seq": 5,
     "station": "Q800402"
@@ -37638,6 +37764,7 @@
   "toward_start_ja": "三鷹"
  },
  {
+  "branches": [],
   "color": "F68B1E",
   "id": "Q11176477-jr-east",
   "kind": "conventional",
@@ -37831,6 +37958,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "F68B1E",
   "id": "Q1144130-jr-east",
   "kind": "conventional",
@@ -38127,6 +38255,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "02AD73",
   "id": "Q1151659-jr-west",
   "kind": "conventional",
@@ -38309,6 +38438,7 @@
   "toward_start_ja": "加茂"
  },
  {
+  "branches": [],
   "color": "0067C0",
   "id": "Q11543512-jr-east",
   "kind": "conventional",
@@ -38557,6 +38687,7 @@
   "toward_start_ja": "久里浜"
  },
  {
+  "branches": [],
   "color": "FE642E",
   "id": "Q1191297-jr-east",
   "kind": "conventional",
@@ -38753,6 +38884,7 @@
   "toward_start_ja": "東京"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q1195820-jr-west",
   "kind": "conventional",
@@ -38900,6 +39032,7 @@
   "toward_start_ja": "京都"
  },
  {
+  "branches": [],
   "color": "00BFFF",
   "id": "Q1197028-jr-east",
   "kind": "conventional",
@@ -39106,7 +39239,7 @@
    },
    {
     "branch": null,
-    "code": "JK28",
+    "code": "JK23",
     "covered_by": null,
     "seq": 23,
     "station": "Q800873"
@@ -39287,6 +39420,7 @@
   "toward_start_ja": "大船"
  },
  {
+  "branches": [],
   "color": "40BA4E",
   "id": "Q124178776-jr-kyushu",
   "kind": "conventional",
@@ -39350,6 +39484,7 @@
   "toward_start_ja": "桂川"
  },
  {
+  "branches": [],
   "color": "E21F26",
   "id": "Q1323851-jr-east",
   "kind": "conventional",
@@ -39553,6 +39688,7 @@
   "toward_start_ja": "逗子"
  },
  {
+  "branches": [],
   "color": "2E8B57",
   "id": "Q1372061-jr-east",
   "kind": "conventional",
@@ -39732,6 +39868,7 @@
   "toward_start_ja": "大崎"
  },
  {
+  "branches": [],
   "color": "339A99",
   "id": "Q1952889-jr-east",
   "kind": "conventional",
@@ -39836,6 +39973,7 @@
   "toward_start_ja": "上野"
  },
  {
+  "branches": [],
   "color": "FFCC00",
   "id": "Q3239120-jr-west",
   "kind": "conventional",
@@ -40031,6 +40169,7 @@
   "toward_start_ja": "大阪"
  },
  {
+  "branches": [],
   "color": "808080",
   "id": "Q5365768-jr-east",
   "kind": "conventional",
@@ -40157,6 +40296,7 @@
   "toward_start_ja": "綾瀬"
  },
  {
+  "branches": [],
   "color": "F9A70D",
   "id": "Q5507634-jr-kyushu",
   "kind": "conventional",
@@ -40386,6 +40526,7 @@
   "toward_start_ja": "博多"
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q613302-jr-west",
   "kind": "conventional",
@@ -40693,6 +40834,7 @@
   "toward_start_ja": "大阪"
  },
  {
+  "branches": [],
   "color": "9ACD32",
   "id": "Q693036-jr-east",
   "kind": "conventional",
@@ -40922,7 +41064,7 @@
    },
    {
     "branch": null,
-    "code": "JY23",
+    "code": "JY28",
     "covered_by": null,
     "seq": 28,
     "station": "Q800873"
@@ -40949,6 +41091,7 @@
   "toward_start_ja": null
  },
  {
+  "branches": [],
   "color": "0072BC",
   "id": "Q804135-jr-west",
   "kind": "conventional",
@@ -41144,6 +41287,7 @@
   "toward_start_ja": "長浜"
  },
  {
+  "branches": [],
   "color": "0994DC",
   "id": "wakamatsu-jr-kyushu",
   "kind": "conventional",

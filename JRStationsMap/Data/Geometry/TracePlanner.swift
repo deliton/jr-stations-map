@@ -85,9 +85,10 @@ enum TracePlanner {
     static func stationRuns(of profile: LineProfile) -> [[[StationSummary]]] {
         let stations = profile.stops.map(\.station)
         return LineLayout.groups(of: profile).map { group in
-            let junction = stations.first { $0.id == group.id }.map { [$0] } ?? []
+            let junction = stations.filter { $0.id == group.stops.first?.leaves }.prefix(1)
+            let rejoined = stations.filter { $0.id == group.stops.first?.rejoins }.prefix(1)
             let reach = junction.isEmpty ? mainReach : branchReach
-            return chains(junction + group.stops.map(\.station), reach: reach)
+            return chains(junction + group.stops.map(\.station) + rejoined, reach: reach)
         }
     }
 

@@ -24,8 +24,7 @@ def without_numbers(codes: list[dict], wrong: list[dict]) -> list[dict]:
 
 
 def with_closures(stations: list[dict], closed: list[dict]) -> list[dict]:
-    ids = {entry["station"] for entry in closed}
-    return [{**s, "status": "closed"} if s["id"] in ids and s["status"] == "open" else s for s in stations]
+    return with_status(stations, closed, "closed")
 
 
 def with_interchanges(interchanges: list[dict], extra: list[dict], known: set[str]) -> list[dict]:
@@ -36,3 +35,26 @@ def with_interchanges(interchanges: list[dict], extra: list[dict], known: set[st
         if entry["station"] in known and (entry["station"], entry["name_ja"]) not in have
     ]
     return sorted(interchanges + added, key=lambda row: (row["station"], row["other"] or "", row["name_ja"]))
+
+
+def with_status(stations: list[dict], entries: list[dict], status: str) -> list[dict]:
+    ids = {entry["station"] for entry in entries}
+    return [{**s, "status": status} if s["id"] in ids and s["status"] == "open" else s for s in stations]
+
+
+def with_buses(stations: list[dict], entries: list[dict]) -> list[dict]:
+    ids = {entry["station"] for entry in entries}
+    return [{**s, "service": "brt"} if s["id"] in ids else s for s in stations]
+
+
+def with_fields(stations: list[dict], corrections: list[dict]) -> list[dict]:
+    fixes: dict[str, dict] = {}
+    for entry in corrections:
+        fixes.setdefault(entry["station"], {}).update(entry["set"])
+    return [{**s, **fixes.get(s["id"], {})} for s in stations]
+
+
+def corrected(stations: list[dict], rules: dict) -> list[dict]:
+    stations = with_fields(stations, rules["corrections"])
+    stations = with_status(stations, rules["suspended"], "suspended")
+    return with_closures(stations, rules["closed"])

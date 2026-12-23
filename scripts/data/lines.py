@@ -6,6 +6,7 @@ from itertools import pairwise
 import line_rules
 import popular
 import service
+import stretches
 import track
 import transfers
 from geo import distance_km
@@ -290,6 +291,28 @@ def main_piece(graph: dict[str, set[str]]) -> dict[str, set[str]]:
     return {node: graph[node] & nodes for node in nodes}
 
 
+def own_items(route: stretches.Route, graph: dict[str, set[str]], stations: dict[str, dict]) -> stretches.Route:
+    parent_of = {sid: s["parent_id"] for sid, s in stations.items() if s["parent_id"]}
+    items = {root(node, parent_of): node for node in graph} | {node: node for node in graph}
+    main, sides = route
+    return [items[s] for s in main if s in items], [[items[s] for s in side if s in items] for side in sides]
+
+
+def laid_out(line_id: str, graph: dict[str, set[str]], stations: dict[str, dict], rules) -> stretches.Layout:
+    coords = {sid: (stations[sid]["lat"], stations[sid]["lon"]) for sid in graph}
+    if line_id in rules.routes:
+        return stretches.along(own_items(rules.routes[line_id], graph, stations), graph, coords)
+    rows = order_graph(graph, coords)
+    main = [row["station"] for row in rows if row["branch"] is None]
+    loop = len(main) > 2 and main[-1] in graph[main[0]]
+    return stretches.Layout(rows, stretches.junctions(rows), links(rows, graph, loop), loop)
+
+
+def official(item: dict, operator: str, layout: stretches.Layout, codes: dict[str, dict]) -> dict:
+    line = line_record(item, operator, layout.rows, codes)
+    return {**line, "loop": layout.loop, "links": layout.links, "branches": layout.branches}
+
+
 def derive(
     data: dict,
     definitions: list[dict] = (),
@@ -306,9 +329,12 @@ def derive(
     items = {item["id"]: item for item in data["line_items"]}
     combined = combined_edges(data, usable, sections, features)
     signals = {sid for sid, s in stations.items() if line_rules.is_signal(s) or not service.is_passenger(s)}
+    parent_of = {sid: s["parent_id"] for sid, s in stations.items() if s["parent_id"]}
     graphs = {}
     for key in sorted(combined, key=lambda key: (int(key[0][1:]), key[1])):
-        pairs = line_rules.contract(combined[key], signals | rules.off_line.get(key[0], frozenset()))
+        passed = rules.off_line.get(key[0], frozenset())
+        passed = {sid for pair in combined[key] for sid in pair if passed & {sid, root(sid, parent_of)}}
+        pairs = line_rules.contract(combined[key], signals | passed)
         if pairs:
             graphs[key] = graph_of(pairs, coords)
     lines = []
@@ -316,11 +342,14 @@ def derive(
         if line_id in rules.main_only:
             graph = main_piece(graph)
         if line_id in items:
-            line = line_record(items[line_id], operator, order_graph(graph, coords), codes)
-            loops = is_loop(line, graph)
-            lines.append({**line, "loop": loops, "links": links(line["stations"], graph, loops)})
+            layout = laid_out(f"{line_id}-{operator}", graph, stations, rules)
+            lines.append(official(items[line_id], operator, layout, codes))
     lines, missing = popular.apply(lines, definitions, popular.Network(graphs, coords, codes, items))
-    lines = [line_rules.colored(line, rules) for line in lines if line_rules.keep(line, items, rules)]
+    lines = [
+        line_rules.colored(line_rules.named(line, rules), rules)
+        for line in lines
+        if line_rules.keep(line, items, rules)
+    ]
     lines = covered(with_symbols(under_parents(lines, stations, usable)))
     return with_towards(lines, stations), missing
 
@@ -371,11 +400,6 @@ def covering(line: dict, station: str, cover: dict[tuple[str, str], str]) -> str
     if line["name_kind"] == "popular":
         return None
     return cover.get((line["id"], station))
-
-
-def is_loop(line: dict, graph: dict[str, set[str]]) -> bool:
-    main = [row["station"] for row in line["stations"] if row["branch"] is None]
-    return len(main) > 2 and main[-1] in graph[main[0]]
 
 
 def end_names(station: dict) -> dict[str, str | None]:
@@ -435,7 +459,14 @@ def moved(line: dict, parent_of: dict[str, str]) -> dict:
         for section in line["sections"]
     ]
     pairs = [sorted(parent_of.get(station, station) for station in pair) for pair in line.get("links", ())]
-    return {"stations": rows, "sections": sections, "links": pairs}
+    branches = moved_branches(line, rows, parent_of)
+    return {"stations": rows, "sections": sections, "links": pairs, "branches": branches}
+
+
+def moved_branches(line: dict, rows: list[dict], parent_of: dict[str, str]) -> list[dict]:
+    used = {row["branch"] for row in rows}
+    found = [{key: parent_of.get(value, value) for key, value in one.items()} for one in line.get("branches", ())]
+    return [branch for branch in found if branch["id"] in used]
 
 
 def line_record(item: dict, operator: str, ordered: list[dict], codes: dict[str, dict]) -> dict:

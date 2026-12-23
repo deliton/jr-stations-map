@@ -217,6 +217,15 @@ struct TraceLinkerTests {
         let apart = TraceLinker.linked([[main], [first], [far]]) { Self.leg(.own, $0, $1, by: nil) }
         #expect(apart == [main, first, far])
     }
+
+    @Test func aBranchThatCameBackToTheMainLineIsNotJoinedToAnother() {
+        let round = Self.run([
+            Chain.station("J", 5_000), Chain.station("B", 8_000, 3_000), Chain.station("K", 20_000),
+        ])
+        let other = Self.run([Chain.station("A", 0), Chain.station("D", 21_000, 3_000)])
+        let runs = TraceLinker.linked([[main], [round], [other]]) { Self.leg(.own, $0, $1, by: nil) }
+        #expect(runs[1] == round)
+    }
 }
 
 struct TraceSpikeTests {

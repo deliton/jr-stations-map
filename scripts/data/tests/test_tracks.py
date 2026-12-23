@@ -380,7 +380,7 @@ class BundledTrackTests(unittest.TestCase):
     DETOUR = 2.0
     SLACK_M = 1000
     BETWEEN_BRANCHES = [("Q898571", "Q898787"), ("Q7497262", "Q843973"), ("Q5355514", "Q5356132")]
-    NOT_JOINED = {frozenset(("堂島", "広田")), frozenset(("三井野原", "出雲坂根")), frozenset(("若井", "窪川"))}
+    NOT_JOINED = {frozenset(("三井野原", "出雲坂根")), frozenset(("若井", "窪川"))}
 
     @classmethod
     def read(cls, name: str) -> list[dict]:

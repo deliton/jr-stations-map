@@ -137,17 +137,42 @@ struct LineProfileTests {
         #expect(coarse.isSuperset(of: sanin.trace.nearby))
     }
 
-    @Test func scatteredBranchesLeaveFromTheNearestStation() async throws {
+    @Test func bothBranchesOfTheNaritaLineLeaveFromNarita() async throws {
         let profile = try #require(try await StationLibrary.bundled().line(id: "Q1070027-jr-east"))
-        let runs = TracePlanner.stationRuns(of: profile)[1].map { $0.map(\.name.japanese) }
-        #expect(runs == [["成田駅", "酒々井駅"], ["成田駅", "空港第2ビル駅"], ["酒々井駅", "佐倉駅"], ["空港第2ビル駅", "成田空港駅"]])
-        #expect(profile.trace.ends.map(\.station.name.japanese) == ["我孫子駅", "松岸駅", "佐倉駅", "成田空港駅"])
+        let groups = TracePlanner.stationRuns(of: profile)
+        #expect(groups.count == 3)
+        #expect(groups[1].map { $0.map(\.name.japanese) } == [["成田駅", "空港第2ビル駅", "成田空港駅"]])
+        #expect(groups[2].first?.first?.name.japanese == "成田駅")
+        #expect(profile.trace.ends.map(\.station.name.japanese) == ["佐倉駅", "松岸駅", "成田空港駅", "我孫子駅"])
+        #expect(Set(profile.branchNames.values.map(\.japanese)) == ["成田駅"])
+        #expect(profile.branchNames.count == 2)
     }
 
     @Test(arguments: [
-        ("Q1078117-jr-kyushu", ["鳥栖駅", "道ノ尾駅", "長崎駅"]),
+        ("Q1070027-jr-east", "成田空港駅", ["佐倉駅", "酒々井駅", "成田駅", "空港第2ビル駅", "成田空港駅"]),
+        ("Q1366263-jr-east", "浜川崎駅", ["川崎駅", "尻手駅", "八丁畷駅", "川崎新町駅", "小田栄駅", "浜川崎駅"]),
+    ])
+    func aStationOnABranchShowsTheWayThere(id: String, name: String, way: [String]) async throws {
+        let profile = try #require(try await StationLibrary.bundled().line(id: id))
+        let stop = try #require(profile.stops.first { $0.station.name.japanese == name })
+        let stretch = try #require(LineStretch(stops: profile.stops, stationID: stop.station.id))
+        #expect(stretch.stops.map(\.station.name.japanese) == way)
+    }
+
+    @Test func aStationOnATrackThatComesBackIsBetweenItsNeighbours() async throws {
+        let profile = try #require(try await StationLibrary.bundled().line(id: "Q1190152-jr-east"))
+        let stop = try #require(profile.stops.first { $0.station.name.japanese == "武蔵小杉駅" })
+        let stretch = try #require(LineStretch(stops: profile.stops, stationID: stop.station.id))
+        let names = stretch.stops.map(\.station.name.japanese)
+        #expect(names.first == "東京駅")
+        #expect(names.last == "熱海駅")
+        #expect(!names.contains("川崎駅"))
+    }
+
+    @Test(arguments: [
+        ("Q1078117-jr-kyushu", ["鳥栖駅", "長崎駅"]),
         ("Q1151119-jr-hokkaido", ["函館駅", "旭川駅"]),
-        ("Q1190152-jr-east", ["東京駅", "熱海駅", "大崎駅", "羽沢横浜国大駅"]),
+        ("Q1190152-jr-east", ["東京駅", "熱海駅", "羽沢横浜国大駅"]),
     ])
     func branchesThatReachForEachOtherAreJoined(id: String, ends: [String]) async throws {
         let profile = try #require(try await StationLibrary.bundled().line(id: id))
