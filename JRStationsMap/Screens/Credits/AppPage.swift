@@ -26,13 +26,11 @@ enum AppPage: String, CaseIterable, Identifiable {
 
 struct AppPageRow: View {
     let page: AppPage
+    let url: URL?
     let onOpen: (URL) -> Void
-    @Environment(\.locale) private var locale
 
     var body: some View {
-        Button {
-            open(in: locale)
-        } label: {
+        Button(action: open) {
             HStack(spacing: Space.pt14) {
                 Text(page.title)
                     .jrTextStyle(.button)
@@ -49,19 +47,19 @@ struct AppPageRow: View {
         .accessibilityIdentifier("about.\(page.rawValue)")
     }
 
-    func open(in locale: Locale) {
-        guard let url = page.url(for: locale) else { return }
-        onOpen(url)
+    func open() {
+        url.map(onOpen)
     }
 }
 
 struct AppPageList: View {
     let onOpen: (URL) -> Void
+    @Environment(\.locale) private var locale
 
     var body: some View {
         VStack(spacing: 0) {
             ForEach(AppPage.allCases) { page in
-                AppPageRow(page: page, onOpen: onOpen)
+                AppPageRow(page: page, url: page.url(for: locale), onOpen: onOpen)
                     .overlay(alignment: .bottom) {
                         if page != AppPage.allCases.last {
                             Rectangle().fill(Color(.divider)).frame(height: 1)

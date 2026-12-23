@@ -18,7 +18,8 @@ struct AppPageTests {
     ])
     func aRowOpensThePageInTheLanguageOfTheApp(page: AppPage, language: String, path: String) {
         let opened = Box<URL?>(nil)
-        AppPageRow(page: page) { opened.value = $0 }.open(in: Locale(identifier: language))
+        let url = page.url(for: Locale(identifier: language))
+        AppPageRow(page: page, url: url) { opened.value = $0 }.open()
         #expect(opened.value?.absoluteString == AppPage.site + path)
     }
 
