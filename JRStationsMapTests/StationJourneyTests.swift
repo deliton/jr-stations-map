@@ -85,13 +85,13 @@ struct StationJourneyTests {
         #expect(arrived.value)
     }
 
-    @Test(arguments: [180, 420, 700] as [CGFloat])
-    func theNextStationShowsTheLineAtTheSameHeight(top: CGFloat) async throws {
+    @Test(arguments: zip([180, 420, 700, 420] as [CGFloat], [false, false, false, true]))
+    func theNextStationShowsTheLineAtTheSameHeight(top: CGFloat, isAnimated: Bool) async throws {
         let store = try StationLibrary.bundled()
         let content = try await Self.content(Self.kyoto, from: store)
         let journey = StationJourney(content: content, store: store)
         let window = try Host.show(
-            HostedScreenTests.screen(StationJourneyView(journey: journey, isAnimated: false), store: store)
+            HostedScreenTests.screen(StationJourneyView(journey: journey, isAnimated: isAnimated), store: store)
         )
         try await Host.settle()
         for steps in [1, 1, -1] {
