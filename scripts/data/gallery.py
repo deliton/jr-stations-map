@@ -46,22 +46,31 @@ def usable(candidate: dict, kind: Kind) -> bool:
     return not kind.skip.search(candidate["file"])
 
 
-def ordered(first: str | None, candidates: list[dict]) -> list[str]:
+def leading(owner: dict) -> list[str]:
+    first = [owner["photo"]] if owner.get("photo") else []
+    return list(dict.fromkeys(first + owner.get("added_photos", [])))
+
+
+def allowed(owner: dict, names: list[str]) -> list[str]:
+    return [name for name in names if name not in owner.get("dropped_photos", ())]
+
+
+def ordered(first: list[str], candidates: list[dict]) -> list[str]:
     seen: set[str] = set()
     fresh: list[str] = []
     repeated: list[str] = []
     for item in candidates:
-        if item["file"] == first:
+        if item["file"] in first:
             continue
         (repeated if item["user"] in seen else fresh).append(item["file"])
         seen.add(item["user"])
-    return ([first] if first else []) + fresh + repeated
+    return first + fresh + repeated
 
 
 def shortlist(owner: dict, files: list[dict], kind: Kind) -> list[str]:
     good = [item for item in files if usable(item, kind)]
     unique = list({item["file"]: item for item in reversed(good)}.values())[::-1]
-    return ordered(owner.get("photo"), unique)[: kind.count + SPARES]
+    return allowed(owner, ordered(leading(owner), unique))[: kind.count + SPARES]
 
 
 def listed(categories: list[str], request, workers: int) -> dict[str, dict]:
@@ -113,7 +122,8 @@ def previous_files(previous: list[dict]) -> dict[str, list[str]]:
 
 
 def settled(owner: dict, files: list[str], kind: Kind) -> bool:
-    return len(files) >= kind.count and files[0] == (owner.get("photo") or files[0])
+    first = leading(owner)[: kind.count]
+    return len(files) >= kind.count and files[: len(first)] == first
 
 
 def to_list(fresh: list[dict], before: dict[str, list[str]], limit: int) -> list[str]:
@@ -126,7 +136,9 @@ def to_list(fresh: list[dict], before: dict[str, list[str]], limit: int) -> list
 
 
 def waiting(owner: dict, before: dict[str, list[str]]) -> list[str]:
-    return before.get(owner["id"]) or ([owner["photo"]] if owner.get("photo") else [])
+    names = before.get(owner["id"], [])
+    first = leading(owner) if owner.get("added_photos") or not names else []
+    return list(dict.fromkeys(first + names))
 
 
 def pick(owner: dict, files: dict[str, list[dict]], before: dict[str, list[str]], kind: Kind) -> list[str]:
@@ -141,6 +153,7 @@ def collect(
 ) -> list[dict]:
     request = request or commons.throttled
     before = previous_files(list(previous))
+    before |= {owner["id"]: allowed(owner, before[owner["id"]]) for owner in owners if owner["id"] in before}
     kept = {owner["id"]: before[owner["id"]] for owner in owners if settled(owner, before.get(owner["id"], []), kind)}
     fresh = [owner for owner in owners if owner["id"] not in kept]
     listing = listed(to_list(fresh, before, kind.budget - kind.budget // 5), request, workers)

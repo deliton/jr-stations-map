@@ -18,6 +18,7 @@ import missing
 import mlit
 import n03
 import other_names
+import photo_rules
 import places
 import popular
 import romaji
@@ -65,7 +66,8 @@ def station_photos(stations: list[dict], request=None, previous: list[dict] = ()
     found = commons.fetch_photos(
         [station["photo"] for station in hidden if station["photo"]], request or commons.throttled
     )
-    shown = gallery.collect([station for station in stations if is_shown(station)], gallery.STATION, request, previous)
+    shown_stations = photo_rules.apply([station for station in stations if is_shown(station)], photo_rules.load())
+    shown = gallery.collect(shown_stations, gallery.STATION, request, previous)
     by_owner: dict[str, list[dict]] = {}
     for row in photo_rows(hidden, found) + shown:
         by_owner.setdefault(row["owner_id"], []).append(row)
