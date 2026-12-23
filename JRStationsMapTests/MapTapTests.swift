@@ -109,6 +109,27 @@ struct MapTapTests {
         window.isHidden = true
     }
 
+    @Test func aPlacePinIsDrawnOnceWhileTheMapMoves() async throws {
+        let place = MapPlaceSample.toji
+        let start = MapCamera(centerCoordinate: place.coordinate.point, distance: 3000)
+        let map = Map(initialPosition: .camera(start)) {
+            MapPlacePins(places: [place], selectedID: nil) { _ in }
+        }
+        let window = try Host.show(map)
+        for _ in 0..<20 where Self.annotations(in: window).isEmpty {
+            try await Host.settle()
+        }
+        let layers = Self.annotations(in: window).map(\.layer)
+        #expect(layers.map(\.shouldRasterize) == [true])
+        #expect(layers.map(\.rasterizationScale) == [window.traitCollection.displayScale])
+        window.isHidden = true
+    }
+
+    static func annotations(in view: UIView) -> [MKAnnotationView] {
+        let own = (view as? MKAnnotationView).map { [$0] } ?? []
+        return own + view.subviews.flatMap { annotations(in: $0) }
+    }
+
     static func picture(of window: UIWindow) async throws -> Data {
         try await Host.settle()
         let image = UIGraphicsImageRenderer(bounds: window.bounds).image { _ in

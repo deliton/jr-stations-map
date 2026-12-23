@@ -24,6 +24,7 @@ struct MapPlaceButton: View {
     var body: some View {
         MapPin(place: MapPlace(place), size: isSelected || place.isLandmark ? .large : .small)
             .frame(width: MapPinLayout.pinBox.width, height: MapPinLayout.pinBox.height, alignment: .bottom)
+            .background { DrawnOnce().allowsHitTesting(false).accessibilityHidden(true) }
             .contentShape(Rectangle())
             .onTapGesture(perform: select)
             .accessibilityElement(children: .combine)
@@ -35,6 +36,24 @@ struct MapPlaceButton: View {
 
     func select() {
         onSelect(place.id)
+    }
+}
+
+struct DrawnOnce: UIViewRepresentable {
+    func makeUIView(context: Context) -> DrawnOnceAnchor {
+        DrawnOnceAnchor()
+    }
+
+    func updateUIView(_ anchor: DrawnOnceAnchor, context: Context) {}
+}
+
+final class DrawnOnceAnchor: UIView {
+    override func didMoveToWindow() {
+        super.didMoveToWindow()
+        let above = sequence(first: self as UIView) { $0.superview }
+        let pin = above.first { $0 is MKAnnotationView }
+        pin?.layer.rasterizationScale = traitCollection.displayScale
+        pin?.layer.shouldRasterize = true
     }
 }
 
