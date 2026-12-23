@@ -3,6 +3,7 @@ import json
 import unittest
 import urllib.error
 import zipfile
+from itertools import pairwise
 
 import admin
 import lines
@@ -99,6 +100,22 @@ class OrderTests(unittest.TestCase):
         edges = pairs("A", "B", "C", "E", "A")
         self.assertEqual(sorted(s for s, _, _ in self.order(edges)), ["A", "B", "C", "E"])
         self.assertEqual(self.order(edges)[0][0], "A")
+
+    def test_neighbours_the_order_cannot_hold_are_kept_as_links(self) -> None:
+        ring = pairs("A", "B", "C", "D") | pairs("B", "E", "F", "D")
+        graph = lines.graph_of(ring, COORDS)
+        rows = lines.order_graph(graph, COORDS)
+        held = {frozenset((a["station"], b["station"])) for a, b in pairwise(rows) if a["branch"] == b["branch"]}
+        held |= {frozenset((row["branch"], row["station"])) for row in rows if row["branch"]}
+        found = lines.links(rows, graph)
+        self.assertEqual({frozenset(pair) for pair in found}, ring - held)
+        self.assertEqual(len(found), 1)
+
+    def test_a_loop_and_a_plain_branch_leave_no_link(self) -> None:
+        ring = lines.graph_of(pairs("A", "B", "C", "E", "A"), COORDS)
+        self.assertEqual(lines.links(lines.order_graph(ring, COORDS), ring, loop=True), [])
+        fork = lines.graph_of(pairs("A", "B", "C", "D") | pairs("C", "E", "F") | pairs("G", "H"), COORDS)
+        self.assertEqual(lines.links(lines.order_graph(fork, COORDS), fork), [])
 
     def test_separate_pieces_are_numbered_as_parts(self) -> None:
         result = self.order(pairs("A", "B", "C") | pairs("G", "H"))
@@ -374,6 +391,29 @@ class ShapeTests(unittest.TestCase):
         result = shapes.match([line], [along, beyond], COORDS)
         self.assertEqual(result[1]["match"], "name")
         self.assertEqual(result[1]["polylines"], [shapes.encode(along["points"])])
+
+    def test_a_section_between_two_branches_is_kept_as_its_own_piece(self) -> None:
+        line = {
+            "id": "L-jr-east",
+            "operator": "jr-east",
+            "kind": "conventional",
+            "name_ja": "函館本線",
+            "stations": [
+                *({"station": sid, "branch": None} for sid in "AD"),
+                *({"station": sid, "branch": "A"} for sid in "GH"),
+            ],
+            "links": [["D", "G"]],
+        }
+        coords = {"A": (35.0, 139.0), "D": (35.0, 138.7), "G": (35.2, 138.7), "H": (35.2, 139.0)}
+        section = {"operator": "jr-east", "shinkansen": False, "name": "函館線"}
+        main = {**section, "points": [(139.0, 35.0), (138.7, 35.0)]}
+        upper = {**section, "points": [(138.7, 35.2), (139.0, 35.2)]}
+        between = {**section, "points": [(138.7, 35.0), (138.7, 35.2)]}
+        away = {**section, "points": [(138.7, 35.0), (138.9, 35.1)]}
+        result = shapes.match([line], [main, upper, between, away], coords)[1]["polylines"]
+        self.assertIn(shapes.encode(between["points"]), result)
+        self.assertEqual(shapes.across(line, [main, upper, between, away], coords), [between["points"]])
+        self.assertEqual(shapes.across({**line, "stations": []}, [between], coords), [])
 
 
 class MlitTests(unittest.TestCase):

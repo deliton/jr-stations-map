@@ -14,7 +14,9 @@ import refresh
 from tests import fixtures, place_fixtures
 
 
-def spot(identifier: str, point: tuple[float, float], sitelinks: int = 1, **fields: str | None) -> dict:
+def spot(
+    identifier: str, point: tuple[float, float], sitelinks: int = 1, tier: int = 0, **fields: str | bool | None
+) -> dict:
     return {
         "id": identifier,
         "lat": point[0],
@@ -22,6 +24,9 @@ def spot(identifier: str, point: tuple[float, float], sitelinks: int = 1, **fiel
         "sitelinks": sitelinks,
         "heritage": fields.get("heritage"),
         "category": fields.get("category", "temple"),
+        "tier": tier,
+        "qid": fields.get("qid"),
+        "close_only": fields.get("close_only", False),
     }
 
 
@@ -67,7 +72,7 @@ class PlaceSourceTests(unittest.TestCase):
     def test_only_places_near_a_shown_station_are_kept(self) -> None:
         self.assertEqual(
             sorted(self.places),
-            ["Q70001", "Q70002", "Q70003", "Q70004", "Q70006", "Q70009", "osm:node/503", "osm:way/501"],
+            ["Q70001", "Q70002", "Q70003", "Q70004", "Q70006", "Q70009", "Q70010", "osm:node/503", "osm:way/501"],
         )
 
     def test_place_in_two_categories_keeps_the_first(self) -> None:
@@ -104,7 +109,8 @@ class PlaceSourceTests(unittest.TestCase):
                 ("osm:node/503", 3, None, None, 4),
                 ("Q70002", 4, None, None, 5),
                 ("Q70001", 18, None, None, 6),
-                ("Q70003", 3, "Q8", 2, 7),
+                ("Q70010", 20, None, None, 7),
+                ("Q70003", 3, "Q8", 2, 8),
             ],
         )
 
@@ -210,6 +216,8 @@ class OsmFilterTests(unittest.TestCase):
             self.element(1, amenity="marketplace", name="AMU PLAZA"),
             self.element(2, amenity="marketplace", name="明石卸売市場"),
             self.element(3, amenity="marketplace", name="いきいき畑直売所"),
+            self.element(7, amenity="marketplace", name="みやぎ総合家畜市場"),
+            self.element(8, amenity="marketplace", name="池袋木材市場"),
             self.element(4, amenity="marketplace", name="近江町市場"),
             self.element(5, amenity="food_court", name="Food Court"),
             self.element(6, amenity="food_court", name="新梅田食堂街"),
@@ -329,7 +337,7 @@ class OverpassTests(unittest.TestCase):
 
 class PlaceRuleTests(unittest.TestCase):
     def test_toji_was_founded_in_796(self) -> None:
-        rule = place_rules.load()["Q1046403"]
+        rule = place_rules.load()["corrections"]["Q1046403"]
         self.assertEqual(rule["founded"], "796")
         self.assertTrue(rule["source"].startswith("https://"))
 
@@ -418,9 +426,9 @@ class PlaceDatabaseTests(unittest.TestCase):
         self.assertEqual(
             place, [("temple", "Tō-ji", "教王護国寺", "Minami-ku, Kyoto", "796", "world_heritage", "Q70001", "CC0-1.0")]
         )
-        self.assertEqual(ride, [("Q8", 2, 7)])
+        self.assertEqual(ride, [("Q8", 2, 8)])
         self.assertEqual(photo, [("place", "Q70001")])
-        self.assertEqual(count, [("8",)])
+        self.assertEqual(count, [("9",)])
 
     def test_openstreetmap_places_carry_their_licence_and_credit(self) -> None:
         new = refresh.collect(fixtures.SECTIONS, fixtures.OTHER_STATIONS, request=fixtures.fake_request)

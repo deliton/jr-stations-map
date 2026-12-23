@@ -7,7 +7,7 @@ struct StationTrack: Identifiable, Hashable, Sendable {
 }
 
 enum StationTracks {
-    static let reach: Double = 6_000
+    static let reach: Double = 10_500
 
     static func near(_ station: Coordinate, line: LineSummary, shape: [[Coordinate]]) -> [StationTrack] {
         shape.flatMap { clipped($0, around: station) }.enumerated().map { index, points in

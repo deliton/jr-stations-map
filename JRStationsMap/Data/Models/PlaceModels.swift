@@ -9,12 +9,14 @@ struct PlaceSummary: Identifiable, Hashable, Sendable {
     let walkMinutes: Int
     let stops: Int?
     var via: LocalizedText?
+    var ferryMinutes: Int?
     var photo: Photo?
 }
 
 struct PlaceStation: Identifiable, Hashable, Sendable {
     let station: StationSummary
     let walkMinutes: Int
+    var ferryMinutes: Int?
 
     var id: String { station.id }
 }

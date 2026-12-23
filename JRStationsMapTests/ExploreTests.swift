@@ -33,8 +33,25 @@ struct ExploreTests {
         #expect(!PlaceFilter.view.matches(.museum))
     }
 
+    @Test func outingsHaveTheirOwnFilterAndRoadsideStationsCountAsFood() {
+        for category in [PlaceCategory.park, .nature, .onsen, .leisure] {
+            #expect(PlaceFilter.allCases.filter { $0.matches(category) } == [.all, .leisure])
+            #expect(category.tint == .sights)
+        }
+        #expect(PlaceFilter.allCases.filter { $0.matches(.roadside) } == [.all, .food])
+        #expect(PlaceFilter.allCases.filter { $0.matches(.historic) } == [.all, .temple])
+    }
+
+    @Test func aStationWithOutingsShowsTheLeisureFilter() {
+        let catalog = ExploreCatalog(places: ExploreSample.outings)
+        #expect(catalog.filters == [.all, .leisure, .food])
+        #expect(catalog.places(for: .leisure).map(\.id) == ["Q11528535", "Q5375437", "Q3070802"])
+        #expect(catalog.places(for: .food).map(\.id) == ["Q126123721"])
+    }
+
     @Test func everyCategoryHasItsOwnTag() async throws {
-        let categories: [PlaceCategory] = [.temple, .shrine, .castle, .garden, .view, .food, .museum]
+        let known: [PlaceCategory] = [.temple, .shrine, .castle, .garden, .view, .food, .museum]
+        let categories = known + PlaceCategory.outings
         let window = try Host.show(VStack { ForEach(categories, id: \.self) { CategoryTag(category: $0) } })
         try await Host.settle()
         window.isHidden = true
@@ -61,7 +78,16 @@ struct ExploreTests {
         #expect(Place.note(for: ExploreSample.place(ExploreSample.tofukuji, stops: 1)) == nil)
     }
 
+    @Test func aFerryShowsTheCrossingAndNoWalk() throws {
+        let shrine = try #require(ExploreCatalog(places: ExploreSample.byFerry).places.first)
+        #expect(shrine.distances == [.ferry(minutes: 10)])
+        #expect(shrine.note == nil)
+        #expect(shrine.icon == .ferry)
+    }
+
     @Test func onlyStopsCountAsARide() {
+        #expect(!TravelDistance.ferry(minutes: 10).isRide)
+        #expect(!TravelDistance.stops(1).isFerry)
         #expect(TravelDistance.stops(1).isRide)
         #expect(!TravelDistance.walk(minutes: 3).isRide)
         #expect(!TravelDistance.inStation.isRide)

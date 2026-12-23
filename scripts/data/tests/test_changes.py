@@ -153,7 +153,7 @@ class ChangesTests(unittest.TestCase):
             mock.patch.object(refresh, "collect", return_value=copy.deepcopy(new)),
             mock.patch.object(refresh, "request_json", world(stations=self.without_nishi())),
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
-            mock.patch.object(refresh.n03, "locator", return_value=("N03-2027", fixtures.locate)),
+            mock.patch.object(refresh.n03, "Areas", return_value=fixtures.MAPS),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=[]),
             mock.patch.object(refresh.mlit, "other_stations", return_value=[]),
             mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),

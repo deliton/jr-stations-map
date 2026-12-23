@@ -53,6 +53,12 @@ struct ExploreMapPlanTests {
         #expect(ExploreMapPlan.far.contains(plan.scale.metersPerPoint))
     }
 
+    @Test(arguments: [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6])
+    func aLongWalkStillFitsOnTheMap(angle: Double) {
+        let plan = Self.plan([Self.place("walk", east: cos(angle) * 2_990, north: sin(angle) * 2_990)])
+        #expect(plan.places.map(\.id) == ["walk"])
+    }
+
     @Test func pinsNeverCoverTheStationTheButtonsOrEachOther() {
         let places = (0..<40).map { index in
             let angle = Double(index) * 0.7
@@ -81,7 +87,7 @@ struct ExploreMapPlanTests {
 
     @Test func aTrackIsCutToTheAreaAroundTheStation() {
         let scale = MapScale(origin: Self.station, metersPerPoint: 1)
-        let line = [-20_000.0, -7_000, -1_000, 1_000, 7_000, 20_000].map {
+        let line = [-30_000.0, -12_000, -1_000, 1_000, 12_000, 30_000].map {
             scale.coordinate(at: CGSize(width: $0, height: 0))
         }
         let runs = StationTracks.clipped(line, around: Self.station)

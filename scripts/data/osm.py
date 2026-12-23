@@ -47,7 +47,8 @@ FOOD_WORDS = re.compile(
     re.IGNORECASE,
 )
 NOT_A_VIEW = re.compile(r"火の見")
-WHOLESALE = re.compile(r"卸|即売|直売|販売所|青果|水産棟")
+WHOLESALE = re.compile(r"卸|家畜|木材|市場部|即売|直売|販売所|青果|水産棟")
+UNNAMED = re.compile(r"^(第?[0-9０-９]*(展望|見晴|眺望)(デッキ|台|所|広場|台広場)?)$|[PS]A(展望|$)")
 DECK_WORDS = re.compile(r"展望室|展望台|展望デッキ|展望所|\s")
 RESTAURANTS = frozenset({"restaurant", "cafe", "fast_food", "ice_cream"})
 SAME_PLACE_M = 150
@@ -99,6 +100,10 @@ def generic(name: str) -> bool:
     return name.strip().lower() in GENERIC_NAMES
 
 
+def only_when_close(name: str, category: str) -> bool:
+    return category == "food" or bool(UNNAMED.search(name.strip()))
+
+
 def worth_a_view(tags: dict, name: str) -> bool:
     if NOT_A_VIEW.search(name):
         return False
@@ -148,6 +153,9 @@ def parse_element(element: dict, category: str) -> dict | None:
         "sitelinks": 0,
         "website": web_address(tags.get("website") or tags.get("contact:website") or tags.get("url")),
         "parts": [],
+        "article": None,
+        "tier": 0,
+        "close_only": only_when_close(name, category),
         "source": SOURCE,
         "osm_id": reference,
         "qid": wikidata if wikidata and QID.match(wikidata) else None,

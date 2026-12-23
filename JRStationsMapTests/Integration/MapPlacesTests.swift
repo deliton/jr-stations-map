@@ -54,7 +54,7 @@ struct MapPlacesTests {
     }
 
     @Test func everyCategoryInTheDataBelongsToTheLayerItsPinShows() throws {
-        for category in ["temple", "shrine", "castle", "garden", "museum", "food", "view"] {
+        for category in Array(PlaceKind.history.keys) + Array(PlaceKind.sights.keys) {
             let isSight = PlaceKind.sightCategories.contains(category)
             #expect(PlaceKind(category).layer == (isSight ? .sights : .history))
         }

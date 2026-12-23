@@ -57,7 +57,7 @@ What the checks cannot catch: a rewrite that uses the quote's own words but chan
 ]
 ```
 
-`target` is a station or town ID, `kind` is `about`, `timeline`, `places`, `glossary` or `highlights`, and `match` is the item's whole Japanese text (not needed for `about`). A fix is applied once and its `id` is added to the file's `corrected`. When a re-run rewrites the item so `match` no longer fits, the run report lists the fix under "Corrections that matched nothing", so it can be rewritten or removed.
+`target` is a station or town ID, `kind` is `about`, `timeline`, `places`, `glossary` or `highlights`, and `match` is the item's whole Japanese text (not needed for `about`). A fix is applied once and its `id` is added to the file's `corrected`. A timeline event always needs its English: a unit test lists the events without one, and their translation goes in this file. When a re-run rewrites the item so `match` no longer fits, the run report lists the fix under "Corrections that matched nothing", so it can be rewritten or removed.
 
 ## Weakest stations
 

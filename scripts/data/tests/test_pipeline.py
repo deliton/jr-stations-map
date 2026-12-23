@@ -72,7 +72,7 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(8,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(9,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_search_finds_lines_by_reading_and_english(self) -> None:
@@ -102,7 +102,11 @@ class PipelineTests(unittest.TestCase):
                 "SELECT place_id, name_kana, name_romaji FROM place_search "
                 "WHERE name_kana IS NOT NULL ORDER BY place_id"
             ),
-            [("Q70001", "とうじ", "Tōji"), ("osm:way/501", "きょうとらーめんこうじ", "Kyōtorāmenkōji")],
+            [
+                ("Q70001", "とうじ", "Tōji"),
+                ("Q70010", "やまざきおんせん", "Yamazakionsen"),
+                ("osm:way/501", "きょうとらーめんこうじ", "Kyōtorāmenkōji"),
+            ],
         )
         self.assertEqual(
             self.query("SELECT place_id FROM place_search WHERE place_search MATCH 'name_en:toji'"),
@@ -257,7 +261,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(8,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(9,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:
@@ -439,7 +443,7 @@ class PipelineTests(unittest.TestCase):
         with (
             mock.patch.object(refresh, "collect", return_value=self.new),
             mock.patch.object(refresh.mlit, "latest", return_value=("N02-26", b"")),
-            mock.patch.object(refresh.n03, "locator", return_value=("N03-2027", fixtures.locate)),
+            mock.patch.object(refresh.n03, "Areas", return_value=fixtures.MAPS),
             mock.patch.object(refresh.mlit, "jr_sections", return_value=fixtures.SECTIONS),
             mock.patch.object(refresh.mlit, "other_stations", return_value=fixtures.OTHER_STATIONS),
             mock.patch.object(refresh.mlit, "jr_stations", return_value=[]),

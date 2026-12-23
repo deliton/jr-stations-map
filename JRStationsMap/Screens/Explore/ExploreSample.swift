@@ -10,7 +10,7 @@ enum ExploreSample {
         let walk: Int
     }
 
-    static func place(_ entry: Entry, stops: Int? = nil, via: LocalizedText? = nil) -> PlaceSummary {
+    static func place(_ entry: Entry, stops: Int? = nil, via: LocalizedText? = nil, ferry: Int? = nil) -> PlaceSummary {
         PlaceSummary(
             id: entry.id,
             category: entry.category,
@@ -19,7 +19,8 @@ enum ExploreSample {
             meters: entry.meters,
             walkMinutes: entry.walk,
             stops: stops,
-            via: via
+            via: via,
+            ferryMinutes: ferry
         )
     }
 
@@ -57,6 +58,34 @@ enum ExploreSample {
             place(tofukuji, stops: 1, via: LocalizedText(japanese: "東福寺駅", english: "Tōfukuji Station")),
             place(fushimiInari, stops: 2, via: LocalizedText(japanese: "稲荷駅", english: "Inari Station")),
         ]
+    }
+
+    static let matsuzaki = [
+        Entry(id: "Q11528535", category: "onsen", japanese: "東郷温泉", english: "Tōgō Onsen", meters: 308, walk: 5),
+        Entry(id: "Q5375437", category: "leisure", japanese: "燕趙園", english: "Enchō-en", meters: 876, walk: 14),
+        Entry(
+            id: "Q126123721", category: "roadside", japanese: "道の駅燕趙園", english: "Roadside station Enchō-en",
+            meters: 968, walk: 15
+        ),
+        Entry(id: "Q3070802", category: "nature", japanese: "東郷池", english: "Lake Tōgō", meters: 1121, walk: 17),
+    ]
+
+    static var outings: [PlaceSummary] {
+        matsuzaki.map { place($0) }
+    }
+
+    static let miyajima = [
+        Entry(
+            id: "Q191763", category: "shrine", japanese: "厳島神社", english: "Itsukushima Shrine", meters: 2398, walk: 0
+        ),
+        Entry(
+            id: "Q6764196", category: "leisure", japanese: "宮島水族館", english: "Miyajima Public Aquarium",
+            meters: 2745, walk: 0
+        ),
+    ]
+
+    static var byFerry: [PlaceSummary] {
+        miyajima.map { place($0, ferry: 10) }
     }
 
     static var oneCategory: [PlaceSummary] {

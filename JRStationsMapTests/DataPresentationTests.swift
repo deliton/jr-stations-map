@@ -12,6 +12,12 @@ struct DataPresentationTests {
         ("view", .view, .sights),
         ("museum", .museum, .sights),
         ("food", .food, .sights),
+        ("park", .park, .sights),
+        ("nature", .nature, .sights),
+        ("onsen", .onsen, .sights),
+        ("leisure", .leisure, .sights),
+        ("roadside", .roadside, .sights),
+        ("historic", .historic, .history),
         ("other", .temple, .history),
     ])
     func placeKindsFollowTheDataCategory(data: String, category: PlaceCategory, layer: PinLayer) {
@@ -22,7 +28,8 @@ struct DataPresentationTests {
 
     @Test(arguments: [
         ("temple", ImageResource.temple), ("shrine", .toriiAlt), ("castle", .pagoda), ("garden", .pagoda),
-        ("view", .tower), ("museum", .museum), ("food", .ramen),
+        ("view", .tower), ("museum", .museum), ("food", .ramen), ("park", .tree),
+        ("nature", .tree), ("onsen", .onsen), ("leisure", .ferrisWheel), ("roadside", .signpost), ("historic", .pagoda),
     ])
     func placeKindsHaveTheIconOfTheirCategory(data: String, icon: ImageResource) {
         #expect(PlaceKind(data).icon == icon)

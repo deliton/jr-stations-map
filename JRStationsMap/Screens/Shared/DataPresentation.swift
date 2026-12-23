@@ -4,20 +4,31 @@ struct PlaceKind {
     let category: PlaceCategory
     let layer: PinLayer
 
-    static let sightCategories = ["view", "food", "museum"]
+    static let history: [String: PlaceKind] = [
+        "temple": PlaceKind(category: .temple, layer: .history),
+        "shrine": PlaceKind(category: .shrine, layer: .history),
+        "castle": PlaceKind(category: .castle, layer: .history),
+        "garden": PlaceKind(category: .garden, layer: .history),
+        "historic": PlaceKind(category: .historic, layer: .history),
+    ]
+
+    static let sights: [String: PlaceKind] = [
+        "view": PlaceKind(category: .view, layer: .sights),
+        "food": PlaceKind(category: .food, layer: .sights),
+        "museum": PlaceKind(category: .museum, layer: .sights),
+        "park": PlaceKind(category: .park, layer: .sights),
+        "nature": PlaceKind(category: .nature, layer: .sights),
+        "onsen": PlaceKind(category: .onsen, layer: .sights),
+        "leisure": PlaceKind(category: .leisure, layer: .sights),
+        "roadside": PlaceKind(category: .roadside, layer: .sights),
+    ]
+
+    static let sightCategories = sights.keys.sorted()
 
     var icon: ImageResource { category.icon }
 
     init(_ data: String) {
-        switch data {
-        case "view": self.init(category: .view, layer: .sights)
-        case "food": self.init(category: .food, layer: .sights)
-        case "museum": self.init(category: .museum, layer: .sights)
-        case "shrine": self.init(category: .shrine, layer: .history)
-        case "castle": self.init(category: .castle, layer: .history)
-        case "garden": self.init(category: .garden, layer: .history)
-        default: self.init(category: .temple, layer: .history)
-        }
+        self = Self.sights[data] ?? Self.history[data] ?? PlaceKind(category: .temple, layer: .history)
     }
 
     private init(category: PlaceCategory, layer: PinLayer) {

@@ -96,19 +96,23 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
     }
 
 
+def on_foot(row: dict) -> bool:
+    return not row["stops"] and row["walk_min"] is not None
+
+
 def place_counts(stations: list[dict], links: list[dict], categories: dict[str, str]) -> dict[str, int]:
     shown = {s["id"] for s in stations if is_shown(s)}
     linked = {row["station_id"] for row in links} & shown
     result = {"shown_with_places": len(linked)}
     for category in ("food", "view"):
-        near = {row["station_id"] for row in links if categories[row["place_id"]] == category and not row["stops"]}
+        near = {row["station_id"] for row in links if categories[row["place_id"]] == category and on_foot(row)}
         result[f"shown_with_{category}_walk"] = len(near & shown)
     return result
 
 
-def with_places(new: dict, request, previous: list[dict]) -> dict:
+def with_places(new: dict, request, previous: list[dict], land=None) -> dict:
     shown = [station for station in new["stations"] if is_shown(station)]
-    return new | places.collect(shown, new["lines"], request, previous)
+    return new | places.collect(shown, new["lines"], request, previous, land)
 
 
 def coverage(new: dict) -> dict[str, dict[str, int]]:
@@ -158,6 +162,7 @@ def collect(
     locate=None,
     *,
     previous: dict | None = None,
+    land=None,
 ) -> dict:
     previous = previous or {}
     options = {"request": request} if request else {}
@@ -190,7 +195,7 @@ def collect(
     new |= tracks.derive(new["lines"], stations, sections, list(features))
     found = transfers.other_lines(stations, list(others), new["interchanges"])
     new["other_lines"] = other_names.named(found, other_names.fetch(request or request_json))
-    new = with_places(new, request, previous.get("place_photos", []))
+    new = with_places(new, request, previous.get("place_photos", []), land)
     new["coverage"] = coverage(new)
     return new
 
@@ -198,7 +203,7 @@ def collect(
 def save(data_dir: Path, new: dict, today: str, edition: str) -> None:
     for name in (*dataset.TABLES, "coverage"):
         dataset.write(data_dir, name, new[name])
-    sources = ["wikidata", "wikimedia-commons", "mlit-n02", "mlit-n03", "openstreetmap"]
+    sources = ["wikidata", "wikimedia-commons", "mlit-n02", "mlit-n03", "openstreetmap", "wikipedia-ja"]
     meta = {"fetched_on": today, "sources": sources, "mlit_edition": edition}
     meta["mlit_areas_edition"] = new.get("areas_edition")
     dataset.write(data_dir, "meta", meta)
@@ -221,8 +226,8 @@ def pr_body(report: str, today: str) -> str:
             "",
             "## After",
             "",
-            "`data/` and the bundled database hold the Wikidata, Commons, MLIT N02, MLIT N03 and OpenStreetMap "
-            f"snapshot of {today}.",
+            "`data/` and the bundled database hold the Wikidata, Commons, MLIT N02, MLIT N03, OpenStreetMap "
+            f"and Japanese Wikipedia snapshot of {today}.",
             "",
             "## How",
             "",
@@ -270,14 +275,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--max-loss", type=float, default=history.MAX_LOSS)
     args = parser.parse_args(argv)
     edition, content = mlit.latest(int(args.today[:4]))
-    areas, locate = n03.locator(int(args.today[:4]))
+    areas = n03.Areas(int(args.today[:4]))
     features = mlit.jr_stations(content)
     loaded = dataset.load(args.data)
     sections, others = mlit.jr_sections(content), mlit.other_stations(content)
-    new = collect(sections, others, features=features, locate=timed(locate), previous=loaded)
+    new = collect(sections, others, features=features, locate=timed(areas.locate), previous=loaded, land=areas.archives)
     old = loaded["stations"]
     new["stations"] = history.carry(old, new, args.today, request_json, args.max_loss)
-    new["areas_edition"] = areas
+    new["areas_edition"] = areas.name
     changed, text = refresh(args.data, args.database, args.today, new, edition)
     args.report.parent.mkdir(parents=True, exist_ok=True)
     args.report.write_text(text + "\n", encoding="utf-8")

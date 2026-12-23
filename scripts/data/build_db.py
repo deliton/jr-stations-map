@@ -14,7 +14,7 @@ import service
 import text_db
 
 SCHEMA = Path(__file__).with_name("schema.sql")
-SCHEMA_VERSION = 8
+SCHEMA_VERSION = 9
 SKIPPED_TABLES = ("sqlite_", *search_db.TABLES)
 
 STATION_COLUMNS = (

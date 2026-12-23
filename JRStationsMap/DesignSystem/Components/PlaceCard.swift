@@ -28,48 +28,6 @@ struct EmptyPhoto: View {
     }
 }
 
-enum PlaceCategory: CaseIterable {
-    case temple
-    case shrine
-    case castle
-    case garden
-    case view
-    case food
-    case museum
-
-    var title: LocalizedStringKey {
-        switch self {
-        case .temple: "寺院"
-        case .shrine: "神社"
-        case .castle: "城"
-        case .garden: "庭園"
-        case .view: "展望"
-        case .food: "グルメ"
-        case .museum: "博物館"
-        }
-    }
-
-    var icon: ImageResource {
-        switch self {
-        case .temple: .temple
-        case .shrine: .toriiAlt
-        case .castle, .garden: .pagoda
-        case .view: .tower
-        case .food: .ramen
-        case .museum: .museum
-        }
-    }
-
-    var tint: ColorResource {
-        switch self {
-        case .temple, .shrine, .castle, .garden: .history
-        case .view: .sights
-        case .food: .categoryFood
-        case .museum: .categoryMuseum
-        }
-    }
-}
-
 struct Place: Identifiable, Hashable {
     let id: String
     let name: LocalizedText
@@ -79,7 +37,8 @@ struct Place: Identifiable, Hashable {
     var photo: Photo?
 
     var icon: ImageResource {
-        distances.contains(where: \.isRide) ? .train : .walker
+        if distances.contains(where: \.isFerry) { return .ferry }
+        return distances.contains(where: \.isRide) ? .train : .walker
     }
 
     static let nearKyoto: [Place] = [
@@ -232,6 +191,19 @@ struct PlaceGrid: View {
 
 #Preview("PlaceCard · Single", traits: .sizeThatFitsLayout) {
     PreviewPair { PlaceGrid(places: [Place.nearKyoto[0]]) { _ in } }
+}
+
+#Preview("PlaceCard · Outing tags", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map) {
+        VStack(alignment: .leading, spacing: Space.pt8) {
+            HStack(spacing: Space.pt8) {
+                ForEach(PlaceCategory.outings.prefix(3), id: \.self) { CategoryTag(category: $0) }
+            }
+            HStack(spacing: Space.pt8) {
+                ForEach(PlaceCategory.outings.suffix(3), id: \.self) { CategoryTag(category: $0) }
+            }
+        }
+    }
 }
 
 #Preview("PlaceCard · Tags", traits: .sizeThatFitsLayout) {

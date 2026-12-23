@@ -1,3 +1,5 @@
+import urllib.parse
+
 from places import LABELS
 from wikidata import ENTITY_PREFIX
 
@@ -46,7 +48,14 @@ NO_COORDINATES = {"p": entity("Q70007"), "nameJa": {"value": "場所不明"}, "s
 TEMPLE_GROUP = place("Q70008", "東寺周辺の建造物", (34.9806, 135.7478), parts="Q70001 Q99999", sitelinks="30")
 BUILDINGS_ALONE = place("Q70009", "単独の社殿群", (34.9856, 135.7589), parts="Q99998", sitelinks="1")
 
+ONSEN = place(
+    "Q70010", "山崎温泉 (京都府)", (34.9735, 135.7588), articleTitle="山崎温泉 (京都府)", sitelinks="1", founded="1990"
+)
+CLOSED_PARK = place("Q70011", "閉園ランド", (34.9736, 135.7588), articleTitle="閉園ランド", sitelinks="1")
+
 PLACES = {
+    "onsen": [ONSEN],
+    "amusement park": [CLOSED_PARK],
     "Buddhist temple": [TOJI, FAR_TEMPLE, SAME_NAME, NO_COORDINATES, TEMPLE_GROUP, BUILDINGS_ALONE],
     "Shinto shrine": [SMALL_SHRINE],
     "observation tower": [KYOTO_TOWER],
@@ -61,6 +70,20 @@ PLACE_ADMIN = {
     "a2En": {"value": "Kyoto"},
     "a3Ja": {"value": "京都府"},
 }
+
+
+ARTICLES = {
+    "山崎温泉 (京都府)": {
+        "categories": [{"title": "Category:京都府の温泉"}],
+        "extract": "山崎温泉（やまざきおんせん）は、京都府にある温泉。",
+    },
+    "閉園ランド": {"categories": [{"title": "Category:日本の遊園地 (閉園)"}], "extract": "閉園ランドは遊園地。"},
+}
+
+
+def wikipedia(url: str) -> dict:
+    asked = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)["titles"][0].split("|")
+    return {"query": {"pages": [{"title": title} | ARTICLES.get(title, {"missing": True}) for title in asked]}}
 
 
 def class_bindings() -> list[dict]:
@@ -131,6 +154,10 @@ TOWER_ITEM = {
 }
 
 OSM = {"view": [TOWER_DECK, RIVER_VIEW, NAMELESS_VIEW, PLAIN_VIEW, TOWER_ITEM], "food": [RAMEN_ALLEY]}
+
+
+def outside(url: str, data: dict[str, str] | None) -> dict:
+    return overpass((data or {})["data"]) if "overpass" in url else wikipedia(url)
 
 
 def overpass(query: str) -> dict:

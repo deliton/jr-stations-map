@@ -64,12 +64,29 @@ def along(line: dict, candidates: list[dict], coords: dict[str, Point]) -> list[
     bounds = box(paths)
     found = []
     for section in candidates:
-        ends = (section["points"][0], section["points"][-1])
-        if not inside(ends[0], bounds):
+        if not inside(section["points"][0], bounds):
             continue
-        if any(all(near_chain(end, chain) for end in ends) for chain in paths):
+        if any(follows(section["points"], chain) for chain in paths):
             found.append(section["points"])
     return found
+
+
+def follows(points: list[Point], chain: list[Point]) -> bool:
+    return near_chain(points[0], chain) and near_chain(points[-1], chain)
+
+
+def reaches(points: list[Point], paths: list[list[Point]]) -> bool:
+    return all(any(near_chain(end, chain) for chain in paths) for end in (points[0], points[-1]))
+
+
+def across(line: dict, candidates: list[dict], coords: dict[str, Point]) -> list[list[Point]]:
+    paths = chains(line, coords)
+    if not paths:
+        return []
+    bounds = box(paths)
+    every = paths + [[coords[station] for station in pair] for pair in line.get("links", ())]
+    near = [section["points"] for section in candidates if inside(section["points"][0], bounds)]
+    return [points for points in near if not any(follows(points, chain) for chain in paths) and reaches(points, every)]
 
 
 def same_kind(line: dict, sections: list[dict]) -> list[dict]:
@@ -228,12 +245,10 @@ def encode(points: list[Point]) -> str:
     return "".join(result)
 
 
-def shape(line: dict, index: dict, sections: list[dict], coords: dict[str, Point]) -> tuple[str, list[list[Point]]]:
+def shape(line: dict, index: dict, sections: list[dict]) -> tuple[str, list[dict]]:
     key = (line["operator"], line["kind"] == "shinkansen", normalized(line["name_ja"]))
     named = [{"points": points} for points in index.get(key, [])]
-    if named:
-        return "name", along(line, named, coords)
-    return "nearby", along(line, same_kind(line, sections), coords)
+    return ("name", named) if named else ("nearby", same_kind(line, sections))
 
 
 def covers(pieces: list[list[Point]], line: dict, coords: dict[str, Point]) -> bool:
@@ -244,10 +259,12 @@ def match(lines: list[dict], sections: list[dict], coords: dict[str, Point]) -> 
     index = by_name(sections)
     shapes = []
     for line in lines:
-        method, pieces = shape(line, index, sections, coords)
+        method, candidates = shape(line, index, sections)
+        pieces = along(line, candidates, coords)
         if not covers(pieces, line, coords):
             continue
-        merged = join(merge(pieces))
+        links = across(line, candidates, coords) if method == "name" else []
+        merged = join(merge(pieces)) + join(merge(links))
         for zoom, tolerance in ZOOMS.items():
             encoded = [encode(simplify(path, tolerance)) for path in merged]
             row = {"id": f"{line['id']} {zoom}", "line": line["id"], "zoom": zoom, "match": method}

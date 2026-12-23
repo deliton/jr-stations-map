@@ -51,6 +51,14 @@ struct ExploreEmpty: View {
     ExplorePreview(filter: .food) { _ in }
 }
 
+#Preview("Explore · Outings") {
+    ExplorePreview(places: ExploreSample.outings) { _ in }
+}
+
+#Preview("Explore · By ferry") {
+    ExplorePreview(places: ExploreSample.byFerry) { _ in }
+}
+
 #Preview("Explore · Japanese") {
     ExplorePreview(filter: .temple) { _ in }.japanese()
 }

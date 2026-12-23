@@ -1,9 +1,13 @@
 import admin
+import coast
+import ferries
 import gallery
 import nearby
 import osm
+import outings
 import photo_rules
 import place_rules
+import wikipedia
 from web import request_json
 from wikidata import parse_point, photo_file, qid, run_query, sort_key, value
 
@@ -16,7 +20,8 @@ CATEGORIES = {
     "museum": ("museum",),
     "food": ("restaurant", "marketplace"),
 }
-EXCLUDED = {"food": ("inn", "restaurant chain")}
+EXCLUDED = {"food": ("inn", "restaurant chain")} | outings.EXCLUDED
+KINDS = CATEGORIES | outings.CATEGORIES
 HERITAGE = {
     "world_heritage": ("World Heritage Site", "part of UNESCO World Heritage Site"),
     "national_treasure": ("National Treasure of Japan",),
@@ -25,10 +30,17 @@ GROUPINGS = ("religious school", "decad")
 STRUCTURES = "group of structures or buildings"
 JAPAN = "Q17"
 LABELS = sorted(
-    {label for names in (*CATEGORIES.values(), *EXCLUDED.values(), *HERITAGE.values()) for label in names}
+    {label for names in (*KINDS.values(), *EXCLUDED.values(), *HERITAGE.values()) for label in names}
     | {*GROUPINGS, STRUCTURES}
 )
 YEAR_PRECISION = 9
+IN_WIKIPEDIA = """?article schema:about ?p ;
+           schema:isPartOf <https://ja.wikipedia.org/> ;
+           schema:name ?title ."""
+DESIGNATED = "FILTER EXISTS { ?p wdt:P1435 ?designation }"
+OFFICIAL_SITE_ONLY = """FILTER EXISTS { ?p wdt:P856 ?official }
+  FILTER NOT EXISTS { ?article schema:about ?p ; schema:isPartOf <https://ja.wikipedia.org/> }"""
+INTERNAL = ("photo", "commons_category", "sitelinks", "parts", "article", "tier", "close_only")
 
 
 class PlacesError(RuntimeError):
@@ -89,7 +101,11 @@ def structure_parts(structures: str | None) -> str:
 
 
 def places_query(
-    roots: list[str], heritage: dict[str, list[str]], excluded: list[str], groups: dict | None = None
+    roots: list[str],
+    heritage: dict[str, list[str]],
+    excluded: list[str],
+    groups: dict | None = None,
+    bar: str = IN_WIKIPEDIA,
 ) -> str:
     values = " ".join(f"wd:{root}" for root in roots)
     groups = groups or {}
@@ -99,6 +115,7 @@ def places_query(
   (MIN(?year) AS ?founded) (MAX(?height) AS ?heightM) (SAMPLE(?image) AS ?photo) (SAMPLE(?commons) AS ?commonsCategory)
   (MAX(?links) AS ?sitelinks) (COUNT(?world) AS ?worldHeritage) (COUNT(?treasure) AS ?nationalTreasure)
   (GROUP_CONCAT(DISTINCT STRAFTER(STR(?part), "entity/"); separator=" ") AS ?parts)
+  (SAMPLE(?title) AS ?articleTitle)
 WHERE {{
   hint:Query hint:optimizer "None" .
   VALUES ?root {{ {values} }}
@@ -108,8 +125,7 @@ WHERE {{
      wdt:P17 wd:{JAPAN} ;
      wdt:P625 ?coord ;
      wikibase:sitelinks ?links .
-  ?article schema:about ?p ;
-           schema:isPartOf <https://ja.wikipedia.org/> .
+  {bar}
   ?p rdfs:label ?ja . FILTER(LANG(?ja) = "ja")
   FILTER NOT EXISTS {{ ?p wdt:P576|wdt:P3999 ?gone }}
   {grouping_filter(groups.get("groupings", []))}
@@ -148,7 +164,7 @@ def heritage_mark(binding: dict) -> str | None:
     return None
 
 
-def parse_place(binding: dict, category: str) -> dict:
+def parse_place(binding: dict, category: str, tier: int = 0) -> dict:
     lat, lon = parse_point(value(binding, "location"))
     founded, height = number(binding, "founded"), number(binding, "heightM")
     name_ja, formal = value(binding, "nameJa"), value(binding, "formalJa")
@@ -172,6 +188,8 @@ def parse_place(binding: dict, category: str) -> dict:
         "sitelinks": int(number(binding, "sitelinks") or 0),
         "website": osm.web_address(value(binding, "website")),
         "parts": (value(binding, "parts") or "").split(),
+        "article": value(binding, "articleTitle"),
+        "tier": tier,
         "source": "wikidata",
         "osm_id": None,
         "qid": qid(binding["p"]["value"]),
@@ -182,25 +200,47 @@ def groups_of(classes: dict[str, str]) -> dict:
     return {"groupings": [classes[name] for name in GROUPINGS], "structures": classes[STRUCTURES]}
 
 
-def category_places(category: str, classes: dict[str, str], heritage: dict[str, list[str]], request) -> list[dict]:
-    roots = [classes[name] for name in CATEGORIES[category]]
+def bar_of(category: str, tier: int) -> str:
+    if tier == outings.LAST_RESORT:
+        return OFFICIAL_SITE_ONLY
+    return f"{IN_WIKIPEDIA}\n  {DESIGNATED}" if category in outings.DESIGNATED else IN_WIKIPEDIA
+
+
+def category_places(category: str, tier: int, marks: dict, request) -> list[dict]:
+    classes, heritage = marks["classes"], marks["heritage"]
+    roots = [classes[name] for name in KINDS[category]]
     excluded = [classes[name] for name in EXCLUDED.get(category, ())]
-    query = places_query(roots, heritage, excluded, groups_of(classes))
-    found = [parse_place(binding, category) for binding in run_query(query, request)]
+    query = places_query(roots, heritage, excluded, groups_of(classes), bar_of(category, tier))
+    found = [parse_place(binding, category, tier) for binding in run_query(query, request)]
     found = [place for place in found if place["lat"] is not None]
     if not found:
         raise PlacesError(f"Wikidata answered no {category} places")
     return found
 
 
+def rounds() -> list[tuple[str, int]]:
+    return [
+        *((category, 0) for category in CATEGORIES),
+        *((category, outings.NEARBY_KIND) for category in outings.CATEGORIES),
+        (outings.SMALL_MUSEUM, outings.LAST_RESORT),
+    ]
+
+
 def fetch(request=request_json) -> list[dict]:
     classes = resolve_classes(run_query(classes_query(LABELS), request), LABELS)
-    heritage = {mark: [classes[name] for name in names] for mark, names in HERITAGE.items()}
+    marks = {
+        "classes": classes,
+        "heritage": {mark: [classes[name] for name in names] for mark, names in HERITAGE.items()},
+    }
     found: dict[str, dict] = {}
-    for category in CATEGORIES:
-        for place in category_places(category, classes, heritage, request):
+    for category, tier in rounds():
+        for place in category_places(category, tier, marks, request):
             found.setdefault(place["id"], place)
-    return [found[key] for key in sorted(found, key=sort_key) if not set(found[key]["parts"]) & found.keys()]
+    return [found[key] for key in sorted(found, key=sort_key) if not holds_another(found[key], found)]
+
+
+def holds_another(place: dict, found: dict[str, dict]) -> bool:
+    return any(part in found and found[part]["tier"] <= place["tier"] for part in place["parts"])
 
 
 def with_city(places: list[dict], request=request_json) -> list[dict]:
@@ -214,20 +254,34 @@ def with_city(places: list[dict], request=request_json) -> list[dict]:
 
 
 def kept(place: dict) -> dict:
-    return {key: item for key, item in place.items() if key not in ("photo", "commons_category", "sitelinks", "parts")}
+    return {key: item for key, item in place.items() if key not in INTERNAL}
 
 
-def candidates_of(request, osm_request) -> list[dict]:
-    found = place_rules.apply(fetch(request), place_rules.load())
-    return found + osm.places(found, osm_request)
+def outings_near(found: list[dict], shown: list[dict], known: list[dict], request) -> list[dict]:
+    taken = {place["qid"] for place in known if not place.get("close_only")}
+    more = [place for place in found if place["tier"] and place["id"] not in taken]
+    near = nearby.in_reach([*shown, *ferries.landings(ferries.load())], more, known)
+    articles = wikipedia.articles({place["article"] for place in near if place["article"]}, request)
+    return outings.checked(near, articles, [place for place in known if place["category"] == "castle"])
 
 
-def collect(shown: list[dict], lines: list[dict], request=None, previous: list[dict] = ()) -> dict[str, list[dict]]:
-    wikidata_request = request or request_json
-    candidates = candidates_of(wikidata_request, request)
-    links = nearby.link(shown, lines, candidates)
+def candidates_of(shown: list[dict], request=None) -> list[dict]:
+    rules = place_rules.load()
+    found = [place for place in fetch(request or request_json) if place["id"] not in rules["left_out"]]
+    known = place_rules.apply([place for place in found if place["tier"] == 0], rules["corrections"])
+    known += [place for place in osm.places(known, request) if place["qid"] not in rules["left_out"]]
+    more = outings_near(found, shown, known, request)
+    return known + place_rules.apply(more, rules["corrections"])
+
+
+def collect(
+    shown: list[dict], lines: list[dict], request=None, previous: list[dict] = (), land=None
+) -> dict[str, list[dict]]:
+    candidates = candidates_of(shown, request)
+    over_water = coast.over_water(nearby.new_walks(shown, candidates), land()) if land else frozenset()
+    links = nearby.link(shown, lines, candidates, over_water, ferries.load())
     linked = {row["place_id"] for row in links}
-    places = with_city([place for place in candidates if place["id"] in linked], wikidata_request)
+    places = with_city([place for place in candidates if place["id"] in linked], request or request_json)
     pictured = photo_rules.apply(places, photo_rules.load())
     photos = gallery.collect(pictured, gallery.PLACE, request, previous)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}

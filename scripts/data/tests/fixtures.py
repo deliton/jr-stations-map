@@ -1,3 +1,5 @@
+import types
+
 from wikidata import ENTITY_PREFIX, OPERATORS
 
 from tests import place_fixtures
@@ -208,6 +210,9 @@ def locate(points: dict) -> list[dict]:
     return [row for row in AREAS if row["station"] in points]
 
 
+MAPS = types.SimpleNamespace(name="N03-2027", locate=locate, archives=lambda: iter(()))
+
+
 OTHER_STATIONS = [
     {"operator": "近畿日本鉄道", "line": "京都線", "name": "京都", "point": (34.9850, 135.7590)},
     {"operator": "京都市", "line": "烏丸線", "name": "京都", "point": (34.9862, 135.7596)},
@@ -295,8 +300,8 @@ def extra_answer(query: str) -> list[dict] | None:
 
 
 def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
-    if "overpass" in url:
-        return place_fixtures.overpass((data or {})["data"])
+    if "overpass" in url or "ja.wikipedia.org" in url:
+        return place_fixtures.outside(url, data)
     if "commons" in url:
         return {
             "query": {
