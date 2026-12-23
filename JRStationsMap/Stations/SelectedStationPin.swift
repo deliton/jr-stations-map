@@ -20,6 +20,10 @@ struct SelectedStation: Equatable {
         )
     }
 
+    var isShinkansenStop: Bool {
+        lines.contains(where: \.isShinkansen)
+    }
+
     func hub(at stationID: String) -> SelectedStation? {
         id == stationID ? self : nil
     }
@@ -41,10 +45,12 @@ struct StationHub: View {
     static let pointer = CGSize(width: 14, height: 9)
     nonisolated static let labelTop: CGFloat = 28
     nonisolated static let top = lift + Size.hub / 2 + 3
+    nonisolated static let tagRise = lift - ShinkansenTag.box(radius: Size.hub / 2).minY + 2 - top
     static let height = 2 * (top + StationHubLabel.height)
 
     let station: SelectedStation
     let labelIsAbove: Bool
+    let tag: TagSide?
 
     var body: some View {
         ZStack {
@@ -53,12 +59,18 @@ struct StationHub: View {
                 .frame(width: Self.pointer.width, height: Self.pointer.height)
                 .offset(y: -Self.pointer.height / 2)
             InterchangeHub(lines: station.lines)
+                .shinkansenStop(station.isShinkansenStop, tag: tag, radius: Size.hub / 2)
                 .offset(y: -Self.lift)
             StationHubLabel(name: station.name)
-                .offset(y: Self.labelBox(above: labelIsAbove).midY)
+                .offset(y: Self.labelBox(for: station, above: labelIsAbove).midY)
         }
         .frame(width: Size.hub, height: Self.height)
         .contentShape(.interaction, Rectangle())
+    }
+
+    nonisolated static func labelBox(for station: SelectedStation, above: Bool) -> CGRect {
+        let box = labelBox(width: StationHubLabel.width(of: station.name), above: above)
+        return above && station.isShinkansenStop ? box.offsetBy(dx: 0, dy: -tagRise) : box
     }
 
     nonisolated static func labelBox(width: CGFloat = MapPinLayout.nameSize.width, above: Bool) -> CGRect {
@@ -74,13 +86,14 @@ struct StationPin<Dot: View>: View {
 
     let hub: SelectedStation?
     var labelIsAbove = false
+    var tag: TagSide? = .right
     @ViewBuilder let dot: () -> Dot
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         ZStack {
             if let hub {
-                StationHub(station: hub, labelIsAbove: labelIsAbove)
+                StationHub(station: hub, labelIsAbove: labelIsAbove, tag: tag)
                     .transition(reduceMotion ? AnyTransition.opacity : Self.grow)
             } else {
                 dot()

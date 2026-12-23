@@ -57,6 +57,26 @@ struct MapPinLayoutTests {
         #expect(chosen.count == (fits ? 1 : 0))
     }
 
+    @Test func aPinStaysClearOfARaisedName() {
+        let label = CGRect(x: 110, y: 60, width: 76, height: 26)
+        let layout = MapPinLayout(stations: [], raisedLabel: label)
+        let places = [Self.record("under", across: 100), Self.record("away", across: 60)]
+        #expect(layout.fitting(places, project: Self.flat).map(\.id) == ["away"])
+    }
+
+    @Test(arguments: [
+        (["right", "left", "far"], ["right", "far"]),
+        (["left", "right"], ["left"]),
+        (["far", "left"], ["far", "left"]),
+    ])
+    func placesLeaveOneSideForTheTagOfTheSelectedStation(asked: [String], shown: [String]) {
+        let sides = [CGRect(x: 105, y: 30, width: 76, height: 26), CGRect(x: 19, y: 30, width: 76, height: 26)]
+        let spots = ["right": 150.0, "left": 50, "far": 260]
+        let places = asked.map { Self.record($0, across: spots[$0] ?? 0, down: 60) }
+        let layout = MapPinLayout(stations: [], tagSides: sides)
+        #expect(layout.fitting(places, project: Self.flat).map(\.id) == shown)
+    }
+
     @Test func theFirstPlaceKeepsTheSpotAndCrowdedOnesWait() {
         let places = [
             Self.record("first", across: 100),

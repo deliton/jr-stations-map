@@ -22,7 +22,7 @@ struct MapTapTests {
         StationMapView(
             model: model, locator: MapLocator(), fix: fix, selected: nil, showsStations: showsStations,
             places: MapPlacePins(places: [], selectedID: nil) { _ in },
-            onSelect: { chosen.value.append($0) }, onSettle: { _ in }, onMove: {}
+            onSelect: { chosen.value.append($0) }, onSettle: { _ in }, onMove: {}, motion: ShinkansenMotion()
         )
     }
 
@@ -74,17 +74,19 @@ struct MapTapTests {
         let user = Coordinate(latitude: latitude, longitude: station.place.longitude)
         #expect(!model.crowdsLabel(of: hub, keeping: []))
         #expect(model.crowdsLabel(of: hub, keeping: [], user: user) == isAbove)
+        #expect(model.marks(keeping: [], selected: hub, user: user).labelIsAbove == isAbove)
         #expect(UserFix(coordinate: user, accuracyMeters: 10).spot == user)
         #expect(LocationFixtures.approximate.spot == nil)
     }
 
-    @Test func aMapWithItsStationsHiddenStillLoadsThem() async throws {
+    @Test func aMapWithItsStationsHiddenHasNoMarks() async throws {
         let model = StationMapModel.bundled()
         let window = try Host.show(Self.map(model, fix: nil, showsStations: false, chosen: Box([])))
         for _ in 0..<40 where model.status == .loading {
             try await Host.settle()
         }
         #expect(!model.stations.isEmpty)
+        #expect(ShinkansenViewTests.views(ShinkansenPulseView.self, in: window).isEmpty)
         window.isHidden = true
     }
 
@@ -136,5 +138,11 @@ struct MapTapTests {
             window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
         }
         return try #require(image.pngData())
+    }
+
+    @Test func theMovingViewsAreOnlyMadeInCode() {
+        #expect(ShinkansenMotionView(coder: NSCoder()) == nil)
+        #expect(ShinkansenPulseView(coder: NSCoder()) == nil)
+        #expect(PulseRing(coder: NSCoder()) == nil)
     }
 }
