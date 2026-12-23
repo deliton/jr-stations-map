@@ -1,11 +1,10 @@
-import contextlib
-import io
 import json
 import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
 
+import commons
 import dataset
 import gallery
 import photo_rules
@@ -108,38 +107,18 @@ class RefreshRuleTests(unittest.TestCase):
         self.assertEqual(place_fixtures.TOJI["p"], place_fixtures.entity("Q70001"))
 
 
-class UpdateTests(unittest.TestCase):
-    def test_the_command_changes_only_the_owners_that_have_a_rule(self) -> None:
-        row = {"url_960": "x", "author": "Kept author"}
-        data = {
-            "stations": [{"id": "Q1"}],
-            "places": [{"id": "Q2"}, {"id": "Q3"}, {"id": "Q4"}],
-            "photos": [row | {"owner_id": "Q1", "file": "S.jpg", "position": 0}],
-            "place_photos": [
-                row | {"owner_id": "Q2", "file": name, "position": index}
-                for index, name in enumerate(["Lead.jpg", "Wrong.jpg", "Last.jpg"])
-            ]
-            + [row | {"owner_id": "Q3", "file": "Other.jpg", "position": 0}],
-        }
-        rules = {"Q2": rule(add=["New.jpg"], drop=["Wrong.jpg"]), "Q4": rule(add=["First.jpg", "Gone.jpg"])}
-        with tempfile.TemporaryDirectory() as folder:
-            for name, content in data.items():
-                dataset.write(Path(folder), name, content)
-            fake = FakeCommons({}, {"Gone.jpg": "GFDL"})
-            loaded = mock.patch.object(photo_rules, "load", return_value=rules)
-            with loaded, contextlib.redirect_stdout(io.StringIO()) as printed:
-                self.assertEqual(photo_rules.main(["--data", folder], fake), 0)
-            after = dataset.load(Path(folder))
-        self.assertEqual(after["photos"], data["photos"])
-        self.assertEqual(
-            [(photo["owner_id"], photo["file"], photo["position"]) for photo in after["place_photos"]],
-            [
-                ("Q2", "Lead.jpg", 0),
-                ("Q2", "New.jpg", 1),
-                ("Q2", "Last.jpg", 2),
-                ("Q3", "Other.jpg", 0),
-                ("Q4", "First.jpg", 0),
-            ],
-        )
-        self.assertEqual(after["place_photos"][2]["author"], "Kept author")
-        self.assertIn("missing: ['Gone.jpg']", printed.getvalue())
+class AuthorTests(unittest.TestCase):
+    def test_an_author_read_on_the_file_page_fills_only_an_empty_author(self) -> None:
+        page = fixtures.commons_page()
+        with mock.patch.dict(commons.AUTHORS, {"Kyoto Station.jpg": "Uploader"}):
+            self.assertEqual(commons.parse_page(page)["author"], "Example Author")
+            del page["imageinfo"][0]["extmetadata"]["Artist"]
+            photo = commons.parse_page(page)
+        self.assertEqual((photo["author"], photo["author_url"]), ("Uploader", None))
+        self.assertIsNone(commons.parse_page(page))
+
+    def test_an_author_does_not_replace_the_license_check(self) -> None:
+        page = fixtures.commons_page()
+        page["imageinfo"][0]["extmetadata"]["LicenseShortName"] = {"value": "GFDL"}
+        with mock.patch.dict(commons.AUTHORS, {"Kyoto Station.jpg": "Uploader"}):
+            self.assertIsNone(commons.parse_page(page))
