@@ -23,6 +23,7 @@ OTHER_COMPANIES = (
     r"Hanshin|Hankyu|Kintetsu|Nankai|Keihan|Keikyu|Keio|Odakyu|Tokyu|Seibu|Tobu|Meitetsu|Metro\b|Subway"
 )
 MACHINES = r"精算機|券売機|自動改札機|[Mm]achine"
+MINIATURES = r"[Ll][Ee][Gg][Oo][Ll][Aa][Nn][Dd]|[Mm]iniland|[Tt]obu World Square|レゴランド|ワールドスクウェア"
 VEHICLES = r"\d\s*(系|形|[Ss]eries)|\b[EDM]C\d|\bEMU\b|\bDMU\b"
 
 
@@ -34,7 +35,7 @@ class Kind:
 
 
 STATION = Kind(4, re.compile(f"{DRAWINGS}|{NOTICES}|{VEHICLES}|{OTHER_COMPANIES}|{MACHINES}"), 2000)
-PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}"), 2000)
+PLACE = Kind(5, re.compile(f"{DRAWINGS}|{NOTICES}|{MINIATURES}"), 2000)
 
 
 def usable(candidate: dict, kind: Kind) -> bool:

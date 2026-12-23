@@ -178,6 +178,11 @@ class SelectionTests(unittest.TestCase):
         self.assertTrue(gallery.usable(self.candidate("Home Door at JR Nishi-Kujo Station.jpg"), gallery.STATION))
         self.assertTrue(gallery.usable(self.candidate("阪神タイガース.jpg"), gallery.PLACE))
 
+    def test_theme_park_miniatures_are_left_out_of_places(self) -> None:
+        for name in ("LEGOLAND Japan - 53401098644.jpg", "Miniland Kyoto.jpg", "東武ワールドスクウェア 東寺.jpg"):
+            self.assertFalse(gallery.usable(self.candidate(name), gallery.PLACE), name)
+        self.assertTrue(gallery.usable(self.candidate("Toji 2015.jpg"), gallery.PLACE))
+
     def test_trains_are_left_out_of_stations_but_not_places(self) -> None:
         for name in ("223系 西明石駅.jpg", "JR West 225 series at Kyoto.jpg", "キハ40形.jpg", "E233 EMU.jpg"):
             self.assertFalse(gallery.usable(self.candidate(name), gallery.STATION), name)
