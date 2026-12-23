@@ -15,6 +15,12 @@ struct PlaceScreenTests {
         ("food", "グルメ", "Food"),
         ("view", "展望", "Viewpoint"),
         ("garden", "庭園", "Garden"),
+        ("park", "公園", "Park"),
+        ("nature", "自然", "Nature"),
+        ("onsen", "温泉", "Onsen"),
+        ("leisure", "レジャー", "Leisure"),
+        ("roadside", "道の駅", "Roadside station"),
+        ("historic", "史跡", "Historic site"),
         ("other", "スポット", "Place"),
     ])
     func categoriesReadInBothLanguages(data: String, japanese: String, english: String) {
@@ -38,6 +44,7 @@ struct PlaceScreenTests {
 
     @Test(arguments: [
         ("castle", "築城"), ("museum", "開館"), ("view", "開業"), ("food", "創業"), ("temple", "創建"),
+        ("roadside", "開業"), ("onsen", "開業"), ("park", "開園"), ("leisure", "開園"), ("historic", "建築"),
     ])
     func theFoundingYearIsNamedForTheKindOfPlace(category: String, label: String) {
         #expect(PlaceFacts.foundedLabel(category) == LocalizedStringKey(label))

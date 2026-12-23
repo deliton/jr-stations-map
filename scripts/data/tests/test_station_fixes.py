@@ -257,10 +257,13 @@ class AreaTests(unittest.TestCase):
                 raise urllib.error.HTTPError(url, 404, "Not Found", None, None)
             return url.encode()
 
-        edition, locate = n03.locator(2027, get)
-        self.assertEqual(edition, "N03-2026")
+        areas = n03.Areas(2027, get)
+        self.assertEqual(areas.name, "N03-2026")
         self.assertEqual(asked[-1], "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_01_GML.zip")
-        self.assertEqual(len(list(n03.archives(2026, b"first", get))), 47)
+        self.assertEqual(len(list(areas.archives())), 47)
+        downloads = len(asked)
+        self.assertEqual(len(list(areas.archives())), 47)
+        self.assertEqual(len(asked), downloads)
 
 
 class BundledStationTests(unittest.TestCase):

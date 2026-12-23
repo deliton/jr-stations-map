@@ -5,18 +5,29 @@ struct PlaceKind {
     let icon: ImageResource
     let layer: PinLayer
 
-    static let sightCategories = ["view", "food", "museum"]
+    static let history: [String: PlaceKind] = [
+        "temple": PlaceKind(category: .temple, icon: .temple, layer: .history),
+        "shrine": PlaceKind(category: .shrine, icon: .toriiAlt, layer: .history),
+        "castle": PlaceKind(category: .castle, icon: .pagoda, layer: .history),
+        "garden": PlaceKind(category: .garden, icon: .pagoda, layer: .history),
+        "historic": PlaceKind(category: .historic, icon: .pagoda, layer: .history),
+    ]
+
+    static let sights: [String: PlaceKind] = [
+        "view": PlaceKind(category: .view, icon: .tower, layer: .sights),
+        "food": PlaceKind(category: .food, icon: .ramen, layer: .sights),
+        "museum": PlaceKind(category: .museum, icon: .museum, layer: .sights),
+        "park": PlaceKind(category: .park, icon: .tree, layer: .sights),
+        "nature": PlaceKind(category: .nature, icon: .tree, layer: .sights),
+        "onsen": PlaceKind(category: .onsen, icon: .onsen, layer: .sights),
+        "leisure": PlaceKind(category: .leisure, icon: .ferrisWheel, layer: .sights),
+        "roadside": PlaceKind(category: .roadside, icon: .signpost, layer: .sights),
+    ]
+
+    static let sightCategories = sights.keys.sorted()
 
     init(_ data: String) {
-        switch data {
-        case "view": self.init(category: .view, icon: .tower, layer: .sights)
-        case "food": self.init(category: .food, icon: .ramen, layer: .sights)
-        case "museum": self.init(category: .museum, icon: .museum, layer: .sights)
-        case "shrine": self.init(category: .shrine, icon: .toriiAlt, layer: .history)
-        case "castle": self.init(category: .castle, icon: .pagoda, layer: .history)
-        case "garden": self.init(category: .garden, icon: .pagoda, layer: .history)
-        default: self.init(category: .temple, icon: .temple, layer: .history)
-        }
+        self = Self.sights[data] ?? Self.history[data] ?? PlaceKind(category: .temple, icon: .temple, layer: .history)
     }
 
     private init(category: PlaceCategory, icon: ImageResource, layer: PinLayer) {

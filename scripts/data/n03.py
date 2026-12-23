@@ -158,13 +158,28 @@ def locate(points: dict[str, Point], contents: Iterator[bytes]) -> list[dict]:
     return matches.rows()
 
 
-def locator(first_year: int, get: Downloader = download) -> tuple[str, Locate]:
-    year, first = edition(first_year, get)
+class Areas:
+    def __init__(self, first_year: int, get: Downloader = download) -> None:
+        self.year, self.first = edition(first_year, get)
+        self.get = get
+        self.contents: list[bytes] = []
 
-    def run(points: dict[str, Point]) -> list[dict]:
-        return locate(points, archives(year, first, get))
+    @property
+    def name(self) -> str:
+        return f"N03-{self.year}"
 
-    return f"N03-{year}", run
+    def archives(self) -> Iterator[bytes]:
+        if self.contents:
+            yield from self.contents
+            return
+        read = []
+        for content in archives(self.year, self.first, self.get):
+            read.append(content)
+            yield content
+        self.contents = read
+
+    def locate(self, points: dict[str, Point]) -> list[dict]:
+        return locate(points, self.archives())
 
 
 def names_query() -> str:

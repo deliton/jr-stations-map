@@ -1,16 +1,20 @@
 import math
 from collections import defaultdict
 
+import outings
 from geo import distance_km
 
 WALK_RADIUS_M = 1500
+FAR_WALK_M = 3000
 RIDE_WALK_M = 800
 WALK_M_PER_MIN = 80
 DETOUR = 1.2
 MAX_WALK = 12
 PER_CATEGORY = 2
 MAX_RIDE = 3
+MAX_FAR = 6
 MAX_STOPS = 2
+NEXT_STATION = 1
 RIDE_MIN_SITELINKS = 10
 CELL_DEG = 0.02
 
@@ -36,7 +40,8 @@ def grid(places: list[dict]) -> dict[tuple[int, int], list[dict]]:
 
 def within(point: Point, cells: dict, radius_m: int) -> list[tuple[int, dict]]:
     row, col = cell(point)
-    nearby = [place for dr in (-1, 0, 1) for dc in (-1, 0, 1) for place in cells.get((row + dr, col + dc), ())]
+    reach = range(-2, 3) if radius_m > WALK_RADIUS_M else range(-1, 2)
+    nearby = [place for dr in reach for dc in reach for place in cells.get((row + dr, col + dc), ())]
     found = [(round(distance_km(point, (place["lat"], place["lon"])) * 1000), place) for place in nearby]
     return [(metres, place) for metres, place in found if metres <= radius_m]
 
@@ -62,9 +67,53 @@ def mixed(ranked: list[tuple[int, dict]]) -> list[tuple[int, dict]]:
     return chosen + [found for found in ranked if found[1]["id"] not in picked][: MAX_WALK - len(chosen)]
 
 
-def walkable(point: Point, cells: dict) -> list[tuple[int, dict]]:
-    chosen = mixed(sorted(within(point, cells, WALK_RADIUS_M), key=importance))
-    return sorted(chosen, key=lambda found: (found[0], found[1]["id"]))
+def of_tier(found: list[tuple[int, dict]], tier: int) -> list[tuple[int, dict]]:
+    return mixed(sorted((item for item in found if item[1]["tier"] == tier), key=importance))
+
+
+def by_distance(found: list[tuple[int, dict]]) -> list[tuple[int, dict]]:
+    return sorted(found, key=lambda item: (item[0], item[1]["id"]))
+
+
+def filled(found: list[tuple[int, dict]], limit: int) -> list[tuple[int, dict]]:
+    first = of_tier(found, 0)[:limit]
+    return first + of_tier(found, outings.NEARBY_KIND)[: limit - len(first)]
+
+
+def on_foot(station: str, context: dict, radius_m: int) -> list[tuple[int, dict]]:
+    found = within(context["coords"][station], context["cells"], radius_m)
+    return [(metres, place) for metres, place in found if (station, place["id"]) not in context["over_water"]]
+
+
+def walkable(station: str, context: dict) -> list[tuple[int, dict]]:
+    found = on_foot(station, context, WALK_RADIUS_M)
+    return by_distance(filled(found, MAX_WALK) or of_tier(found, outings.LAST_RESORT))
+
+
+def far_walks(station: str, context: dict) -> list[tuple[int, dict]]:
+    return by_distance(filled(on_foot(station, context, FAR_WALK_M), MAX_FAR))
+
+
+def search_radius(point: Point, known: dict) -> int:
+    return WALK_RADIUS_M if within(point, known, WALK_RADIUS_M) else FAR_WALK_M
+
+
+def in_reach(stations: list[dict], places: list[dict], known: list[dict]) -> list[dict]:
+    cells, known_cells = grid(places), grid(known)
+    points = [(station["lat"], station["lon"]) for station in stations]
+    near = {place["id"] for point in points for _, place in within(point, cells, search_radius(point, known_cells))}
+    return [place for place in places if place["id"] in near]
+
+
+def new_walks(stations: list[dict], places: list[dict]) -> dict[tuple[str, str], tuple[Point, Point]]:
+    cells, known = grid(places), grid([place for place in places if place["tier"] == 0])
+    walks = {}
+    for station in stations:
+        point = (station["lat"], station["lon"])
+        for metres, place in within(point, cells, search_radius(point, known)):
+            if place["tier"] or metres > WALK_RADIUS_M:
+                walks[station["id"], place["id"]] = (point, (place["lat"], place["lon"]))
+    return walks
 
 
 def neighbours(lines: list[dict]) -> dict[str, set[str]]:
@@ -81,10 +130,10 @@ def neighbours(lines: list[dict]) -> dict[str, set[str]]:
     return graph
 
 
-def reachable(graph: dict[str, set[str]], start: str) -> dict[str, int]:
+def reachable(graph: dict[str, set[str]], start: str, furthest: int = MAX_STOPS) -> dict[str, int]:
     stops = {start: 0}
     frontier = [start]
-    for hop in range(1, MAX_STOPS + 1):
+    for hop in range(1, furthest + 1):
         frontier = sorted({n for station in frontier for n in graph.get(station, ()) if n not in stops})
         stops.update({station: hop for station in frontier})
     del stops[start]
@@ -95,26 +144,30 @@ def notable(place: dict) -> bool:
     return place["heritage"] is not None or place["sitelinks"] >= RIDE_MIN_SITELINKS
 
 
-def ride_candidates(stops: dict[str, int], coords: dict[str, Point], cells: dict, taken: set[str]) -> dict:
+def listed_at_a_stop(place: dict) -> bool:
+    return place["tier"] != outings.LAST_RESORT
+
+
+def ride_candidates(stops: dict[str, int], context: dict, taken: set[str], wanted) -> dict:
     best: dict[str, tuple] = {}
     for via in sorted(stops):
-        if via not in coords:
+        if via not in context["coords"]:
             continue
-        for metres, place in within(coords[via], cells, RIDE_WALK_M):
+        for metres, place in on_foot(via, context, RIDE_WALK_M):
             candidate = (stops[via], metres, via, place)
-            if place["id"] not in taken and notable(place) and candidate[:3] < best.get(place["id"], (99,))[:3]:
+            if place["id"] not in taken and wanted(place) and candidate[:3] < best.get(place["id"], (99,))[:3]:
                 best[place["id"]] = candidate
     return best
 
 
 def by_ride_importance(candidate: tuple) -> tuple:
     hops, metres, _, place = candidate
-    return (heritage_order(place), -place["sitelinks"], hops, metres, place["id"])
+    return (place["tier"], heritage_order(place), -place["sitelinks"], hops, metres, place["id"])
 
 
-def rides(station: str, context: dict, taken: set[str]) -> list[tuple]:
-    stops = reachable(context["graph"], station)
-    best = ride_candidates(stops, context["coords"], context["cells"], taken)
+def rides(station: str, context: dict, taken: set[str], furthest: int = MAX_STOPS, wanted=notable) -> list[tuple]:
+    stops = reachable(context["graph"], station, furthest)
+    best = ride_candidates(stops, context, taken, wanted)
     chosen = sorted(best.values(), key=by_ride_importance)[:MAX_RIDE]
     return sorted(chosen, key=lambda candidate: (candidate[0], candidate[1], candidate[3]["id"]))
 
@@ -133,17 +186,31 @@ def link_row(station: str, place: dict, metres: int, ride: tuple[str | None, int
     }
 
 
+def ids(walks: list[tuple[int, dict]]) -> set[str]:
+    return {place["id"] for _, place in walks}
+
+
+def chosen_for(station: str, context: dict) -> tuple[list[tuple[int, dict]], list[tuple]]:
+    walks = walkable(station, context)
+    trips = rides(station, context, ids(walks))
+    if walks or trips:
+        return walks, trips
+    walks = far_walks(station, context)
+    return walks, rides(station, context, ids(walks), NEXT_STATION, listed_at_a_stop)
+
+
 def station_links(station: str, context: dict) -> list[dict]:
-    walks = walkable(context["coords"][station], context["cells"])
+    walks, trips = chosen_for(station, context)
     rows = [link_row(station, place, metres, (None, None), rank) for rank, (metres, place) in enumerate(walks, 1)]
-    taken = {place["id"] for _, place in walks}
-    for hops, metres, via, place in rides(station, context, taken):
+    for hops, metres, via, place in trips:
         rows.append(link_row(station, place, metres, (via, hops), len(rows) + 1))
     return rows
 
 
-def link(stations: list[dict], lines: list[dict], places: list[dict]) -> list[dict]:
+def link(
+    stations: list[dict], lines: list[dict], places: list[dict], over_water: frozenset[tuple[str, str]] = frozenset()
+) -> list[dict]:
     coords = {station["id"]: (station["lat"], station["lon"]) for station in stations}
-    context = {"coords": coords, "cells": grid(places), "graph": neighbours(lines)}
+    context = {"coords": coords, "cells": grid(places), "graph": neighbours(lines), "over_water": over_water}
     rows = [row for station in sorted(coords) for row in station_links(station, context)]
     return sorted(rows, key=lambda row: (row["station_id"], row["rank"]))

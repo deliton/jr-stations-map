@@ -47,7 +47,7 @@ FOOD_WORDS = re.compile(
     re.IGNORECASE,
 )
 NOT_A_VIEW = re.compile(r"火の見")
-WHOLESALE = re.compile(r"卸|即売|直売|販売所|青果|水産棟")
+WHOLESALE = re.compile(r"卸|家畜|即売|直売|販売所|青果|水産棟")
 DECK_WORDS = re.compile(r"展望室|展望台|展望デッキ|展望所|\s")
 RESTAURANTS = frozenset({"restaurant", "cafe", "fast_food", "ice_cream"})
 SAME_PLACE_M = 150
@@ -148,6 +148,8 @@ def parse_element(element: dict, category: str) -> dict | None:
         "sitelinks": 0,
         "website": web_address(tags.get("website") or tags.get("contact:website") or tags.get("url")),
         "parts": [],
+        "article": None,
+        "tier": 0,
         "source": SOURCE,
         "osm_id": reference,
         "qid": wikidata if wikidata and QID.match(wikidata) else None,

@@ -59,6 +59,20 @@ enum ExploreSample {
         ]
     }
 
+    static let matsuzaki = [
+        Entry(id: "Q11528535", category: "onsen", japanese: "東郷温泉", english: "Tōgō Onsen", meters: 308, walk: 5),
+        Entry(id: "Q5375437", category: "leisure", japanese: "燕趙園", english: "Enchō-en", meters: 876, walk: 14),
+        Entry(
+            id: "Q126123721", category: "roadside", japanese: "道の駅燕趙園", english: "Roadside station Enchō-en",
+            meters: 968, walk: 15
+        ),
+        Entry(id: "Q3070802", category: "nature", japanese: "東郷池", english: "Lake Tōgō", meters: 1121, walk: 17),
+    ]
+
+    static var outings: [PlaceSummary] {
+        matsuzaki.map { place($0) }
+    }
+
     static var oneCategory: [PlaceSummary] {
         walking.filter { $0.category == "view" }.map { place($0) }
     }

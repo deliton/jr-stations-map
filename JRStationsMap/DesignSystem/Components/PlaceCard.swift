@@ -23,6 +23,14 @@ enum PlaceCategory {
     case view
     case food
     case museum
+    case park
+    case nature
+    case onsen
+    case leisure
+    case roadside
+    case historic
+
+    static let outings: [PlaceCategory] = [.park, .nature, .onsen, .leisure, .roadside, .historic]
 
     var title: LocalizedStringKey {
         switch self {
@@ -33,15 +41,27 @@ enum PlaceCategory {
         case .view: "展望"
         case .food: "グルメ"
         case .museum: "博物館"
+        default: outingTitle
+        }
+    }
+
+    private var outingTitle: LocalizedStringKey {
+        switch self {
+        case .park: "公園"
+        case .nature: "自然"
+        case .onsen: "温泉"
+        case .leisure: "レジャー"
+        case .roadside: "道の駅"
+        default: "史跡"
         }
     }
 
     var tint: ColorResource {
         switch self {
-        case .temple, .shrine, .castle, .garden: .history
-        case .view: .sights
-        case .food: .categoryFood
+        case .temple, .shrine, .castle, .garden, .historic: .history
+        case .food, .roadside: .categoryFood
         case .museum: .categoryMuseum
+        default: .sights
         }
     }
 }
@@ -199,6 +219,15 @@ struct PlaceGrid: View {
 
 #Preview("PlaceCard · Single", traits: .sizeThatFitsLayout) {
     PreviewPair { PlaceGrid(places: [Place.nearKyoto[0]]) { _ in } }
+}
+
+#Preview("PlaceCard · Outing tags", traits: .sizeThatFitsLayout) {
+    PreviewPair(ground: .map) {
+        Grid(alignment: .leading, horizontalSpacing: Space.pt8, verticalSpacing: Space.pt8) {
+            GridRow { ForEach(PlaceCategory.outings.prefix(3), id: \.self) { CategoryTag(category: $0) } }
+            GridRow { ForEach(PlaceCategory.outings.suffix(3), id: \.self) { CategoryTag(category: $0) } }
+        }
+    }
 }
 
 #Preview("PlaceCard · Tags", traits: .sizeThatFitsLayout) {

@@ -1,17 +1,24 @@
 import SwiftUI
 
 enum PlaceFacts {
+    static let categories: [String: LocalizedText] = [
+        "temple": LocalizedText(japanese: "寺院", english: "Temple"),
+        "shrine": LocalizedText(japanese: "神社", english: "Shrine"),
+        "museum": LocalizedText(japanese: "博物館", english: "Museum"),
+        "castle": LocalizedText(japanese: "城", english: "Castle"),
+        "food": LocalizedText(japanese: "グルメ", english: "Food"),
+        "view": LocalizedText(japanese: "展望", english: "Viewpoint"),
+        "garden": LocalizedText(japanese: "庭園", english: "Garden"),
+        "park": LocalizedText(japanese: "公園", english: "Park"),
+        "nature": LocalizedText(japanese: "自然", english: "Nature"),
+        "onsen": LocalizedText(japanese: "温泉", english: "Onsen"),
+        "leisure": LocalizedText(japanese: "レジャー", english: "Leisure"),
+        "roadside": LocalizedText(japanese: "道の駅", english: "Roadside station"),
+        "historic": LocalizedText(japanese: "史跡", english: "Historic site"),
+    ]
+
     static func category(_ data: String) -> LocalizedText {
-        switch data {
-        case "temple": LocalizedText(japanese: "寺院", english: "Temple")
-        case "shrine": LocalizedText(japanese: "神社", english: "Shrine")
-        case "museum": LocalizedText(japanese: "博物館", english: "Museum")
-        case "castle": LocalizedText(japanese: "城", english: "Castle")
-        case "food": LocalizedText(japanese: "グルメ", english: "Food")
-        case "view": LocalizedText(japanese: "展望", english: "Viewpoint")
-        case "garden": LocalizedText(japanese: "庭園", english: "Garden")
-        default: LocalizedText(japanese: "スポット", english: "Place")
-        }
+        categories[data] ?? LocalizedText(japanese: "スポット", english: "Place")
     }
 
     static func heritage(_ data: String?) -> LocalizedText? {
@@ -45,7 +52,9 @@ enum PlaceFacts {
         switch category {
         case "castle": "築城"
         case "museum": "開館"
-        case "view": "開業"
+        case "view", "roadside", "onsen": "開業"
+        case "park", "leisure": "開園"
+        case "historic": "建築"
         case "food": "創業"
         default: "創建"
         }

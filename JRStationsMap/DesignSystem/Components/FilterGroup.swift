@@ -3,6 +3,7 @@ import SwiftUI
 enum PlaceFilter: CaseIterable, Identifiable {
     case all
     case temple
+    case leisure
     case view
     case museum
     case food
@@ -13,6 +14,7 @@ enum PlaceFilter: CaseIterable, Identifiable {
         switch self {
         case .all: "すべて"
         case .temple: "史跡"
+        case .leisure: "レジャー"
         case .view: "展望"
         case .museum: "博物館"
         case .food: "グルメ"
@@ -20,11 +22,13 @@ enum PlaceFilter: CaseIterable, Identifiable {
     }
 
     func matches(_ category: PlaceCategory) -> Bool {
-        switch (self, category) {
-        case (.all, _): true
-        case (.temple, .temple), (.temple, .shrine), (.temple, .castle), (.temple, .garden): true
-        case (.view, .view), (.museum, .museum), (.food, .food): true
-        default: false
+        switch self {
+        case .all: true
+        case .temple: [.temple, .shrine, .castle, .garden, .historic].contains(category)
+        case .leisure: [.park, .nature, .onsen, .leisure].contains(category)
+        case .view: category == .view
+        case .museum: category == .museum
+        case .food: [.food, .roadside].contains(category)
         }
     }
 
@@ -32,6 +36,7 @@ enum PlaceFilter: CaseIterable, Identifiable {
         switch self {
         case .all: .grid
         case .temple: .toriiAlt
+        case .leisure: .tree
         case .view: .eye
         case .museum: .museum
         case .food: .food
