@@ -184,7 +184,7 @@ flowchart TD
     L --> S
     N[every day 18:00 UTC, 03:00 JST, or by hand] --> Q2[Quality workflow, full UI suite]
     N --> M[UI suite on iPhone 16, iPhone 16 Pro Max, iPhone SE 3rd generation]
-    N --> O[UI suite once on iOS 18.5, the oldest iOS on the runners that the app supports]
+    N --> O[UI suite once on iOS 18.5, built with Xcode 26.3: the oldest iOS on the runners, with an SDK the App Store accepts]
     M --> R[each device runs the suite up to 3 times and stops at the first failure]
     R --> F[a test that fails once in three runs shows up as flaky]
 ```
