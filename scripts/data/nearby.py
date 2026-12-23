@@ -80,9 +80,14 @@ def filled(found: list[tuple[int, dict]], limit: int) -> list[tuple[int, dict]]:
     return first + of_tier(found, outings.NEARBY_KIND)[: limit - len(first)]
 
 
-def on_foot(station: str, context: dict, radius_m: int) -> list[tuple[int, dict]]:
+def any_place(place: dict) -> bool:
+    return True
+
+
+def on_foot(station: str, context: dict, radius_m: int, wanted=any_place) -> list[tuple[int, dict]]:
     found = within(context["coords"][station], context["cells"], radius_m)
-    dry = [(metres, place) for metres, place in found if (station, place["id"]) not in context["over_water"]]
+    wet = context["over_water"]
+    dry = [(metres, place) for metres, place in found if (station, place["id"]) not in wet and wanted(place)]
     listed = {place.get("qid") for _, place in dry if place["tier"] == 0} - {None}
     return [(metres, place) for metres, place in dry if place["tier"] == 0 or place.get("qid") not in listed]
 
@@ -97,8 +102,7 @@ def worth_a_long_way(place: dict) -> bool:
 
 
 def far_walks(station: str, context: dict) -> list[tuple[int, dict]]:
-    found = [item for item in on_foot(station, context, FAR_WALK_M) if worth_a_long_way(item[1])]
-    return by_distance(filled(found, MAX_FAR))
+    return by_distance(filled(on_foot(station, context, FAR_WALK_M, worth_a_long_way), MAX_FAR))
 
 
 def search_radius(point: Point, known: dict) -> int:
@@ -156,9 +160,9 @@ def ride_candidates(stops: dict[str, int], context: dict, taken: set[str], wante
     for via in sorted(stops):
         if via not in context["coords"]:
             continue
-        for metres, place in on_foot(via, context, RIDE_WALK_M):
+        for metres, place in on_foot(via, context, RIDE_WALK_M, wanted):
             candidate = (stops[via], metres, via, place)
-            if place["id"] not in taken and wanted(place) and candidate[:3] < best.get(place["id"], (99,))[:3]:
+            if place["id"] not in taken and candidate[:3] < best.get(place["id"], (99,))[:3]:
                 best[place["id"]] = candidate
     return best
 
