@@ -65,10 +65,12 @@ enum TracePlanner {
         TraceLeg(kind: kind, points: TraceGeometry.withoutSpikes(path))
     }
 
-    static func run(_ stations: [StationSummary], own: [[Coordinate]], borrow: Borrow) rethrows -> TraceRun {
+    static func run(
+        _ stations: [StationSummary], own: [[Coordinate]], canClose: Bool = true, borrow: Borrow
+    ) rethrows -> TraceRun {
         let legs = try zip(stations, stations.dropFirst()).map { try leg(from: $0, to: $1, own: own, borrow: borrow) }
         var run = TraceRun(stations: stations, legs: legs)
-        if isLoop(run), let start = stations.first, let end = stations.last {
+        if canClose, isLoop(run), let start = stations.first, let end = stations.last {
             run.closing = try leg(from: end, to: start, own: own, borrow: borrow)
         }
         return run

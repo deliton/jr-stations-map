@@ -11,8 +11,8 @@ struct LineTrace: Hashable {
     var nearby: [[Coordinate]] = []
 
     static func plan(_ profile: LineProfile, own: [[Coordinate]], borrow: TracePlanner.Borrow) rethrows -> LineTrace {
-        let groups = try TracePlanner.stationRuns(of: profile).map { group in
-            try group.map { try TracePlanner.run($0, own: own, borrow: borrow) }
+        let groups = try TracePlanner.stationRuns(of: profile).enumerated().map { index, group in
+            try group.map { try TracePlanner.run($0, own: own, canClose: index == 0, borrow: borrow) }
         }
         let runs = try TraceLinker.linked(groups) { try TracePlanner.leg(from: $0, to: $1, own: own, borrow: borrow) }
         return LineTrace(runs: runs)

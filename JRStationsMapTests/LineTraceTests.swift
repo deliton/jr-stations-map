@@ -159,6 +159,8 @@ struct TracePlannerChainTests {
         #expect(LineTrace(runs: [run]).ends.map(\.station.id) == ["0"])
         let arc = TracePlanner.run(Array(ring.prefix(8)), own: []) { _, _ in [] }
         #expect(arc.closing == nil)
+        let branch = TracePlanner.run(ring, own: [], canClose: false) { _, _ in [] }
+        #expect(branch.closing == nil)
         let few = TracePlanner.run([ring[0], ring[1], ring[2]], own: []) { _, _ in [] }
         #expect(few.closing == nil)
     }
