@@ -12,7 +12,9 @@ final class OnboardingUITests: XCTestCase {
         app.launchArguments += ["-splashSeconds", "6"]
         app.launch()
 
-        XCTAssertTrue(AppLaunch.element(in: app, "splash").waitForExistence(timeout: 4))
+        let splash = AppLaunch.element(in: app, "splash")
+        XCTAssertTrue(splash.waitForExistence(timeout: 4))
+        XCTAssertTrue(splash.label.contains("Japan Station Map"), splash.label)
         AppLaunch.attach(app, named: "Splash", to: self)
 
         let browse = app.buttons["onboarding.browse"]

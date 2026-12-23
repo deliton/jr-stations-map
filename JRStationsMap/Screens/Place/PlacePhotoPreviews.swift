@@ -10,7 +10,7 @@ enum PlacePhotoSample {
         sizes.enumerated().map { index, size in
             Photo(
                 id: "Drawn-\(index).png", caption: nil, url: DrawnPhoto.url(size), largeURL: nil,
-                width: Int(size.width), height: Int(size.height), author: "JR Stations Map", license: "CC0",
+                width: Int(size.width), height: Int(size.height), author: "Japan Station Map", license: "CC0",
                 sourceURL: nil
             )
         }

@@ -1,4 +1,4 @@
-# JR Stations Map
+# 日本駅マップ · Japan Station Map
 
 An iPhone app with an interactive map of every JR station in Japan. Pick a station to see photos, a bit of its history, and things to do nearby.
 
