@@ -267,9 +267,13 @@ struct PlaceGrid: View {
 
 #Preview("PlaceCard · Outing tags", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map) {
-        Grid(alignment: .leading, horizontalSpacing: Space.pt8, verticalSpacing: Space.pt8) {
-            GridRow { ForEach(PlaceCategory.outings.prefix(3), id: \.self) { CategoryTag(category: $0) } }
-            GridRow { ForEach(PlaceCategory.outings.suffix(3), id: \.self) { CategoryTag(category: $0) } }
+        VStack(alignment: .leading, spacing: Space.pt8) {
+            HStack(spacing: Space.pt8) {
+                ForEach(PlaceCategory.outings.prefix(3), id: \.self) { CategoryTag(category: $0) }
+            }
+            HStack(spacing: Space.pt8) {
+                ForEach(PlaceCategory.outings.suffix(3), id: \.self) { CategoryTag(category: $0) }
+            }
         }
     }
 }
