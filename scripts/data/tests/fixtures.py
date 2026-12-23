@@ -172,21 +172,6 @@ SECTIONS = [
 ]
 
 
-ADMIN = [
-    {
-        "s": entity("Q801551"),
-        "a1": entity("Q1"),
-        "a1Ja": {"value": "下京区"},
-        "a1En": {"value": "Shimogyō-ku"},
-        "a2Ja": {"value": "京都市"},
-        "a2En": {"value": "Kyoto"},
-        "a3Ja": {"value": "京都府"},
-        "a3En": {"value": "Kyoto Prefecture"},
-    },
-    {"s": entity("Q7"), "a1Ja": {"value": "向日市"}, "a2Ja": {"value": "京都府"}},
-    place_fixtures.PLACE_ADMIN,
-]
-
 AREAS = [
     {
         "station": "Q801551",
@@ -195,6 +180,13 @@ AREAS = [
         "municipality_ja": "京都市",
         "ward_ja": "下京区",
     },
+    {
+        "station": "Q70001",
+        "code": "26107",
+        "prefecture_ja": "京都府",
+        "municipality_ja": "京都市",
+        "ward_ja": "南区",
+    },
     {"station": "Q7", "code": "26208", "prefecture_ja": "京都府", "municipality_ja": "向日市", "ward_ja": None},
 ]
 
@@ -202,6 +194,7 @@ AREA_NAMES = [
     {"code": {"value": "260002"}, "ja": {"value": "京都府"}, "en": {"value": "Kyoto Prefecture"}},
     {"code": {"value": "261009"}, "ja": {"value": "京都市"}, "en": {"value": "Kyoto"}},
     {"code": {"value": "261068"}, "ja": {"value": "下京区"}, "en": {"value": "Shimogyō-ku"}},
+    {"code": {"value": "261076"}, "ja": {"value": "南区"}, "en": {"value": "Minami-ku"}},
     {"code": {"value": "262081"}, "ja": {"value": "向日市"}},
 ]
 
@@ -322,8 +315,6 @@ def fake_request(url: str, data: dict[str, str] | None = None) -> dict:
         return {"results": {"bindings": operator_bindings()}}
     if "VALUES ?line" in query:
         return {"results": {"bindings": [LINE_ITEM]}}
-    if "wdt:P131" in query:
-        return {"results": {"bindings": ADMIN}}
     if "p:P197" in query or "p:P296" in query or "ps:P81 ?line" in query:
         return {"results": {"bindings": west_lines(query)}}
     return {"results": {"bindings": station_bindings(query)}}

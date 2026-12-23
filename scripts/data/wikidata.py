@@ -74,7 +74,12 @@ STATION_DETAILS = """  OPTIONAL { ?s rdfs:label ?ja . FILTER(LANG(?ja) = "ja") }
   OPTIONAL { ?s wdt:P18 ?image }
   OPTIONAL { ?s wdt:P373 ?commons }
   OPTIONAL { ?s wdt:P361 ?part }
-  OPTIONAL { ?s wdt:P5817 ?state . OPTIONAL { ?state rdfs:label ?stateName . FILTER(LANG(?stateName) = "en") } }"""
+  OPTIONAL {
+    ?s p:P5817 ?stateStatement .
+    ?stateStatement ps:P5817 ?state ; a wikibase:BestRank .
+    CURRENT_STATE
+    OPTIONAL { ?state rdfs:label ?stateName . FILTER(LANG(?stateName) = "en") }
+  }""".replace("CURRENT_STATE", current("?stateStatement"))
 
 
 def stations_query(operator_qid: str) -> str:

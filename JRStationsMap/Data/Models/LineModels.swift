@@ -32,8 +32,11 @@ struct LineStop: Identifiable, Hashable, Sendable {
     let code: String?
     var branch: String?
     var coveredBy: String?
+    var junction: String?
+    var rejoins: String?
 
     var id: String { "\(sequence) \(station.id)" }
+    var leaves: String? { junction ?? branch }
 }
 
 struct LineSection: Identifiable, Hashable, Sendable {

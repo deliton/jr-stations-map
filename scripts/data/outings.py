@@ -21,6 +21,8 @@ SMALL_MUSEUM = "museum"
 NEARBY_KIND = 1
 LAST_RESORT = 2
 LONGEST_STEM = 8
+CHECKED_OPEN = frozenset({"museum", "food", "view", "garden"})
+NO_ARTICLE = {"categories": [], "intro": ""}
 
 CASTLE_PARK_M = 300
 
@@ -62,6 +64,19 @@ ENDINGS = (
     ("緑地", "りょくち", "{} Green Space"),
     ("の滝", "のたき", "{} Falls"),
     ("湖", "こ", "Lake {}"),
+    ("稲荷神社", "いなりじんじゃ", "{} Inari Shrine"),
+    ("八幡神社", "はちまんじんじゃ", "{} Hachiman Shrine"),
+    ("神社", "じんじゃ", "{} Shrine"),
+    ("天満宮", "てんまんぐう", "{} Tenmangū"),
+    ("八幡宮", "はちまんぐう", "{} Hachimangū"),
+    ("大社", "たいしゃ", "{} Taisha"),
+    ("廃寺", "はいじ", "{} Temple Site"),
+    ("寺", "でら", "{}-dera Temple"),
+    ("寺", "じ", "{}-ji Temple"),
+    ("院", "いん", "{}-in Temple"),
+    ("庵", "あん", "{}-an Temple"),
+    ("城", "じょう", "{} Castle"),
+    ("庭園", "ていえん", "{} Garden"),
 )
 ROADSIDE = ("道の駅", "みちのえき", "Roadside Station {}")
 
@@ -104,10 +119,14 @@ def without_qualifier(name: str | None) -> str | None:
     return (transfers.QUALIFIER.sub("", name).strip() or name) if name else name
 
 
+def latin(name: str) -> str | None:
+    return name if name.isascii() else None
+
+
 def described(place: dict, article: dict) -> dict:
     name = without_qualifier(place["name_ja"])
     kana = place["name_kana"] or reading(name, article["intro"])
-    english = without_qualifier(place["name_en"]) or english_name(name, kana)
+    english = without_qualifier(place["name_en"]) or english_name(name, kana) or latin(name)
     founded = None if place["category"] == "nature" else place["founded"]
     return place | {"name_ja": name, "name_kana": kana, "name_en": english, "founded": founded}
 
@@ -136,3 +155,17 @@ def worth_a_trip(place: dict, articles: dict[str, dict]) -> bool:
 def checked(places: list[dict], articles: dict[str, dict], castles: list[dict] = ()) -> list[dict]:
     kept = [place for place in places if worth_a_trip(place, articles) and not castle_park(place, castles)]
     return [described(place, articles[place["article"]]) if place["article"] else place for place in kept]
+
+
+def needs_article(place: dict) -> bool:
+    return place["category"] in CHECKED_OPEN or not (place["name_en"] or place["name_kana"])
+
+
+def known(places: list[dict], articles: dict[str, dict], still_open: frozenset[str] = frozenset()) -> list[dict]:
+    result = []
+    for place in places:
+        article = articles.get(place["article"], NO_ARTICLE)
+        checked_open = place["category"] in CHECKED_OPEN and place["id"] not in still_open
+        if not (checked_open and ended(article["categories"], article["intro"])):
+            result.append(described(place, article))
+    return result

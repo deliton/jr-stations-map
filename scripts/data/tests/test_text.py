@@ -742,6 +742,41 @@ class TownCorrectionAndWeakTests(unittest.TestCase):
         self.assertIsNone(empty["about"])
         self.assertEqual(text_fix.load(self.root / "missing.json"), [])
 
+    def test_an_english_text_written_by_hand_replaces_only_the_english(self) -> None:
+        path = self.root / "english.json"
+        entries = [
+            {"target": "Q7", "kind": "timeline", "match": "駅が開業する。", "en": "Kunikane Station opens."},
+            {
+                "target": "Q7",
+                "kind": "glossary",
+                "match": "鉄道である。",
+                "en": "A railway.",
+                "term_en": "Banshū Railway",
+            },
+            {"target": "Q7", "kind": "title", "match": "歴史", "en": "History"},
+            {"target": "Q93", "kind": "town_name", "match": "八軒", "en": "Hachiken"},
+        ]
+        path.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
+        english = text_fix.load_english(path)
+        record = {
+            "station_id": "Q7",
+            "about": None,
+            "timeline": [{"ja": "駅が開業する。", "en": "A station opens."}, {"ja": "別の文。", "en": "Other."}],
+            "story": {
+                "title": {"ja": "歴史", "en": None},
+                "glossary": [{"ja": "鉄道である。", "en": "x", "term_en": ""}],
+            },
+        }
+        self.assertTrue(text_fix.translate(record, english))
+        self.assertEqual([event["en"] for event in record["timeline"]], ["Kunikane Station opens.", "Other."])
+        self.assertEqual(record["story"]["title"]["en"], "History")
+        self.assertEqual(record["story"]["glossary"][0]["term_en"], "Banshū Railway")
+        self.assertFalse(text_fix.translate(record, english))
+        town = {"town_id": "Q93", "name_ja": "八軒", "name_en": None}
+        self.assertTrue(text_fix.translate(town, english))
+        self.assertEqual(town["name_en"], "Hachiken")
+        self.assertFalse(text_fix.translate({"place_id": "Q5", "history": []}, english))
+
     def test_a_run_applies_corrections_to_kept_text_without_a_model_call(self) -> None:
         data = self.root / "data"
         data.mkdir()

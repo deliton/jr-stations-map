@@ -12,7 +12,7 @@ enum TraceLinker {
         var met: Set<Set<Int>> = []
         let main = Set((groups.first ?? []).flatMap(\.stations).map(\.id))
         for index in groups.indices.dropFirst() {
-            for position in openRuns(of: groups[index]) {
+            for position in openRuns(of: groups[index]) where !ends(groups[index][position], in: main) {
                 let others = groups.indices.dropFirst().filter { $0 != index && !met.contains([index, $0]) }
                 let targets: [Target] = others.flatMap { other in
                     let free = groups[other].flatMap(\.stations).filter { !main.contains($0.id) }
@@ -25,6 +25,10 @@ enum TraceLinker {
             }
         }
         return groups.flatMap { $0 }
+    }
+
+    static func ends(_ run: TraceRun, in stations: Set<String>) -> Bool {
+        run.stations.count > 1 && run.stations.last.map { stations.contains($0.id) } == true
     }
 
     static func openRuns(of runs: [TraceRun]) -> [Int] {

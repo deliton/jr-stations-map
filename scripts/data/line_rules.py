@@ -14,10 +14,12 @@ class Rules:
     jr_lines: frozenset[str] = frozenset()
     excluded: frozenset[str] = frozenset()
     colors: dict[str, str] = field(default_factory=dict)
+    names_en: dict[str, str] = field(default_factory=dict)
     real_gaps: frozenset[str] = frozenset()
     main_only: frozenset[str] = frozenset()
     no_official_color: frozenset[str] = frozenset()
     off_line: dict[str, frozenset[str]] = field(default_factory=dict)
+    routes: dict[str, tuple[list[str], list[list[str]]]] = field(default_factory=dict)
 
 
 def load(path: Path = RULES) -> Rules:
@@ -28,10 +30,12 @@ def load(path: Path = RULES) -> Rules:
         jr_lines=frozenset(raw["jr_lines"]),
         excluded=frozenset(raw["excluded"]),
         colors={item: entry["color"] for item, entry in raw["colors"].items()},
+        names_en={item: entry["name_en"] for item, entry in raw["names_en"].items()},
         real_gaps=frozenset(raw["real_gaps"]),
         main_only=frozenset(raw["main_only"]),
         no_official_color=frozenset(raw["no_official_color"]),
         off_line={line: frozenset(stations) for line, stations in raw["off_line"].items()},
+        routes={line: (entry["main"], entry["branches"]) for line, entry in raw["routes"].items()},
     )
 
 
@@ -83,6 +87,10 @@ def keep(line: dict, items: dict[str, dict], rules: Rules) -> bool:
     if line["name_kind"] == "popular" or item is None or line["qid"] in rules.jr_lines:
         return True
     return line["operator"] in item["operators"]
+
+
+def named(line: dict, rules: Rules) -> dict:
+    return {**line, "name_en": line["name_en"] or rules.names_en.get(line["qid"] or "")}
 
 
 def colored(line: dict, rules: Rules) -> dict:

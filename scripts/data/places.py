@@ -1,4 +1,6 @@
-import admin
+from collections.abc import Callable, Iterable
+from typing import NamedTuple
+
 import coast
 import ferries
 import gallery
@@ -6,6 +8,7 @@ import nearby
 import osm
 import outings
 import photo_rules
+import place_english
 import place_rules
 import wikipedia
 from web import request_json
@@ -41,6 +44,15 @@ DESIGNATED = "FILTER EXISTS { ?p wdt:P1435 ?designation }"
 OFFICIAL_SITE_ONLY = """FILTER EXISTS { ?p wdt:P856 ?official }
   FILTER NOT EXISTS { ?article schema:about ?p ; schema:isPartOf <https://ja.wikipedia.org/> }"""
 INTERNAL = ("photo", "commons_category", "sitelinks", "parts", "article", "tier", "close_only")
+
+
+NO_CITY = {"prefecture_ja": None, "prefecture_en": None, "city_ja": None, "city_en": None}
+Cities = Callable[[dict[str, tuple[float, float]]], dict[str, dict]]
+
+
+class Areas(NamedTuple):
+    land: Callable[[], Iterable[bytes]] | None
+    cities: Cities
 
 
 class PlacesError(RuntimeError):
@@ -243,13 +255,14 @@ def holds_another(place: dict, found: dict[str, dict]) -> bool:
     return any(part in found and found[part]["tier"] <= place["tier"] for part in place["parts"])
 
 
-def with_city(places: list[dict], request=request_json) -> list[dict]:
-    cities = admin.by_station(admin.fetch({place["qid"] for place in places if place["qid"]}, request))
-    empty = {"city_ja": None, "city_en": None}
+def with_city(places: list[dict], cities: Cities | None = None) -> list[dict]:
+    points = {place["id"]: (place["lat"], place["lon"]) for place in places}
+    found = cities(points) if cities else {}
     result = []
     for place in places:
-        found = cities.get(place["qid"], empty)
-        result.append({**place, "city_ja": found["city_ja"], "city_en": found["city_en"]})
+        city = found.get(place["id"], NO_CITY)
+        placed = place | {"city_ja": city["city_ja"], "city_en": city["city_en"]}
+        result.append(placed | {"summary_en": place_english.summary(placed, city["prefecture_en"])})
     return result
 
 
@@ -265,23 +278,32 @@ def outings_near(found: list[dict], shown: list[dict], known: list[dict], reques
     return outings.checked(near, articles, [place for place in known if place["category"] == "castle"])
 
 
+def verified(found: list[dict], rules: dict[str, dict], request) -> list[dict]:
+    titles = {place["article"] for place in found if place["article"] and outings.needs_article(place)}
+    articles = wikipedia.articles(titles, request)
+    return outings.known(found, articles, frozenset(rules["still_open"]))
+
+
 def candidates_of(shown: list[dict], request=None) -> list[dict]:
     rules = place_rules.load()
-    found = [place for place in fetch(request or request_json) if place["id"] not in rules["left_out"]]
-    known = place_rules.apply([place for place in found if place["tier"] == 0], rules["corrections"])
-    known += [place for place in osm.places(known, request) if place["qid"] not in rules["left_out"]]
-    more = outings_near(found, shown, known, request)
-    return known + place_rules.apply(more, rules["corrections"])
+    fixes, left_out = rules["corrections"], rules["left_out"]
+    found = place_rules.apply([place for place in fetch(request or request_json) if place["id"] not in left_out], fixes)
+    known = verified([place for place in found if place["tier"] == 0], rules, request)
+    mapped = [place for place in osm.places(known, request) if not {place["id"], place["qid"]} & set(left_out)]
+    known += outings.known(place_rules.apply(mapped, fixes), {}, frozenset(rules["still_open"]))
+    return place_rules.named(known + outings_near(found, shown, known, request), place_rules.names())
 
 
 def collect(
-    shown: list[dict], lines: list[dict], request=None, previous: list[dict] = (), land=None
+    shown: list[dict], lines: list[dict], request=None, previous: list[dict] = (), areas: Areas | None = None
 ) -> dict[str, list[dict]]:
     candidates = candidates_of(shown, request)
-    over_water = coast.over_water(nearby.new_walks(shown, candidates), land()) if land else frozenset()
+    over_water = (
+        coast.over_water(nearby.new_walks(shown, candidates), areas.land()) if areas and areas.land else frozenset()
+    )
     links = nearby.link(shown, lines, candidates, over_water, ferries.load())
     linked = {row["place_id"] for row in links}
-    places = with_city([place for place in candidates if place["id"] in linked], request or request_json)
+    places = with_city([place for place in candidates if place["id"] in linked], areas.cities if areas else None)
     pictured = photo_rules.apply(places, photo_rules.load())
     photos = gallery.collect(pictured, gallery.PLACE, request, previous)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}

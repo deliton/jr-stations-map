@@ -5,7 +5,6 @@ import urllib.error
 import zipfile
 from itertools import pairwise
 
-import admin
 import lines
 import mlit
 import popular
@@ -231,28 +230,6 @@ class StationDetailTests(unittest.TestCase):
         self.assertIsNone(romaji.romanize("京都"))
         self.assertIsNone(romaji.romanize("   "))
 
-    def test_a_ward_is_written_with_its_city_and_the_prefecture_is_found_by_its_suffix(self) -> None:
-        ward = {"station": "Q1", "a1_ja": "下京区", "a1_en": "Shimogyō-ku", "a2_ja": "京都市", "a2_en": None}
-        ward |= {"a3_ja": "京都府", "a3_en": "Kyoto Prefecture"}
-        self.assertEqual(
-            admin.place(ward),
-            {
-                "prefecture_ja": "京都府",
-                "prefecture_en": "Kyoto Prefecture",
-                "city_ja": "京都市下京区",
-                "city_en": "Shimogyō-ku",
-            },
-        )
-        only_prefecture = {"station": "Q2", "a1_ja": "北海道", "a1_en": "Hokkaido"}
-        only_prefecture |= {"a2_ja": None, "a2_en": None, "a3_ja": None, "a3_en": None}
-        self.assertEqual(admin.place(only_prefecture)["city_ja"], None)
-        self.assertEqual(admin.place(only_prefecture)["prefecture_en"], "Hokkaido")
-        tokyo_ward = {"station": "Q3", "a1_ja": "千代田区", "a1_en": None, "a2_ja": "東京都", "a2_en": "Tokyo"}
-        tokyo_ward |= {"a3_ja": None, "a3_en": None}
-        self.assertEqual(admin.place(tokyo_ward)["city_ja"], "千代田区")
-        best = admin.by_station([only_prefecture | {"station": "Q9"}, ward | {"station": "Q9"}])
-        self.assertEqual(best["Q9"]["city_ja"], "京都市下京区")
-
     def test_company_prefixes_are_dropped_from_station_names(self) -> None:
         self.assertEqual(transfers.base_name("JR東日本神田駅"), "神田")
         self.assertEqual(transfers.base_name(None), "")
@@ -288,13 +265,6 @@ class StationDetailTests(unittest.TestCase):
         )
         self.assertIsNone(straight["toward_end_en"])
         self.assertIsNone(loop["toward_start_ja"])
-        self.assertTrue(
-            lines.is_loop(
-                {"stations": [{"station": s, "branch": None} for s in "ABCE"]},
-                lines.graph_of(pairs("A", "B", "C", "E", "A"), COORDS),
-            )
-        )
-        self.assertFalse(lines.is_loop({"stations": rows}, {"A": {"D"}}))
 
 
 class ParentStationTests(unittest.TestCase):

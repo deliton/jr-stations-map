@@ -169,10 +169,11 @@ def trace(line: dict, finder: Finder) -> Route:
     for branch, chain in groups.items():
         if branch is None or branch.startswith("part-"):
             follow(chain + chain[:1] if line["loop"] and branch is None else chain, finder, route)
+    ends = {one["id"]: one["from"] for one in line.get("branches", ())}
     for branch, chain in groups.items():
         if branch is not None and not branch.startswith("part-"):
             for station in chain:
-                attach(station, branch, finder, route)
+                attach(station, ends.get(branch, branch), finder, route)
     connect(line, finder, route)
     if line["name_kind"] == "official":
         route.edges |= loops(line, finder, route)

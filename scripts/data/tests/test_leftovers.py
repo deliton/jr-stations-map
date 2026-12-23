@@ -238,6 +238,25 @@ class BundledDataTests(unittest.TestCase):
             )
             self.assertIn(correction["id"], record["corrected"])
 
+    def test_every_english_text_written_by_hand_reached_its_file(self) -> None:
+        english = text_fix.load_english(DATA / "text" / "english.json")
+        stale = []
+        for path in sorted((DATA / "text").glob("*/*.json")):
+            if path.stem in english:
+                record = json.loads(path.read_text(encoding="utf-8"))
+                stale += [path.stem] if text_fix.translate(record, english) else []
+        self.assertEqual(stale, [])
+
+    def test_every_story_text_in_a_shown_file_has_its_english(self) -> None:
+        untranslated = []
+        for path in sorted((DATA / "text").glob("*/*.json")):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            if record["status"] == "ai":
+                untranslated += [
+                    (path.stem, kind) for kind, item in text_fix.translatable(record) if not item.get("en")
+                ]
+        self.assertEqual(untranslated, [])
+
     def test_the_database_holds_no_signal_station(self) -> None:
         connection = sqlite3.connect(f"file:{DATABASE}?mode=ro", uri=True)
         try:

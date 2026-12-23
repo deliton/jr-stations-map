@@ -65,10 +65,12 @@ enum TracePlanner {
         TraceLeg(kind: kind, points: TraceGeometry.withoutSpikes(path))
     }
 
-    static func run(_ stations: [StationSummary], own: [[Coordinate]], borrow: Borrow) rethrows -> TraceRun {
+    static func run(
+        _ stations: [StationSummary], own: [[Coordinate]], canClose: Bool = true, borrow: Borrow
+    ) rethrows -> TraceRun {
         let legs = try zip(stations, stations.dropFirst()).map { try leg(from: $0, to: $1, own: own, borrow: borrow) }
         var run = TraceRun(stations: stations, legs: legs)
-        if isLoop(run), let start = stations.first, let end = stations.last {
+        if canClose, isLoop(run), let start = stations.first, let end = stations.last {
             run.closing = try leg(from: end, to: start, own: own, borrow: borrow)
         }
         return run
@@ -85,9 +87,10 @@ enum TracePlanner {
     static func stationRuns(of profile: LineProfile) -> [[[StationSummary]]] {
         let stations = profile.stops.map(\.station)
         return LineLayout.groups(of: profile).map { group in
-            let junction = stations.first { $0.id == group.id }.map { [$0] } ?? []
+            let junction = stations.filter { $0.id == group.stops.first?.leaves }.prefix(1)
+            let rejoined = stations.filter { $0.id == group.stops.first?.rejoins }.prefix(1)
             let reach = junction.isEmpty ? mainReach : branchReach
-            return chains(junction + group.stops.map(\.station), reach: reach)
+            return chains(junction + group.stops.map(\.station) + rejoined, reach: reach)
         }
     }
 

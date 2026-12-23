@@ -1,4 +1,4 @@
-PRAGMA user_version = 9;
+PRAGMA user_version = 10;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -76,6 +76,14 @@ CREATE TABLE line_station (
 );
 
 CREATE INDEX line_station_by_station ON line_station (station_id);
+
+CREATE TABLE line_branch (
+    line_id TEXT NOT NULL REFERENCES line (id),
+    id TEXT NOT NULL,
+    from_station_id TEXT NOT NULL REFERENCES station (id),
+    to_station_id TEXT REFERENCES station (id),
+    PRIMARY KEY (line_id, id)
+);
 
 CREATE TABLE line_section (
     line_id TEXT NOT NULL REFERENCES line (id),

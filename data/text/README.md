@@ -59,6 +59,19 @@ What the checks cannot catch: a rewrite that uses the quote's own words but chan
 
 `target` is a station or town ID, `kind` is `about`, `timeline`, `places`, `glossary` or `highlights`, and `match` is the item's whole Japanese text (not needed for `about`). A fix is applied once and its `id` is added to the file's `corrected`. A timeline event always needs its English: a unit test lists the events without one, and their translation goes in this file. When a re-run rewrites the item so `match` no longer fits, the run report lists the fix under "Corrections that matched nothing", so it can be rewritten or removed.
 
+## English written by hand
+
+`english.json` is a list of English texts a person translated from the Japanese, for items whose English was missing, did not say what the Japanese says, or left out a name the Japanese gives ("a private railway" for 播州鉄道).
+
+```json
+[
+  {"target": "<station ID>", "kind": "timeline", "match": "<the exact ja text>", "en": "<its translation>"},
+  {"target": "<station ID>", "kind": "glossary", "match": "<the exact ja text>", "en": "<its translation>", "term_en": "<the term>"}
+]
+```
+
+`target` is a station, town or place ID. `kind` is `about`, `timeline`, `glossary`, `highlights` (with `title_en`), `title`, `intro` or `today` (the parts of a story), `history` (a paragraph of a place) or `town_name` (`match` is then the town's Japanese name). Every run of `text_run.py` and `text_more.py` puts these texts back while the Japanese is the same, so a later run cannot undo them; when the Japanese changes, the entry no longer applies and the new text gets its own translation. The monthly data refresh does not touch `data/text`.
+
 ## Weakest stations
 
 ```sh

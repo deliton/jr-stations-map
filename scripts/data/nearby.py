@@ -133,8 +133,11 @@ def neighbours(lines: list[dict]) -> dict[str, set[str]]:
         pieces: dict[str | None, list[dict]] = defaultdict(list)
         for row in line["stations"]:
             pieces[row["branch"]].append(row)
-        for rows in pieces.values():
-            ordered = [row["station"] for row in sorted(rows, key=lambda row: row["seq"])]
+        ends = {branch["id"]: branch for branch in line.get("branches", [])}
+        for piece, rows in pieces.items():
+            branch = ends.get(piece, {"from": None, "to": None})
+            own = [row["station"] for row in sorted(rows, key=lambda row: row["seq"])]
+            ordered = [station for station in (branch["from"], *own, branch["to"]) if station]
             for first, second in zip(ordered, ordered[1:], strict=False):
                 graph[first].add(second)
                 graph[second].add(first)

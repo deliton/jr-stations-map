@@ -65,14 +65,19 @@ extension StationLibrary {
     }
 
     func branchNames(_ stops: [LineStop]) throws -> [String: LocalizedText] {
-        var seen = Set<String>()
-        let junctions = stops.compactMap(\.branch).filter { !$0.hasPrefix("part-") && seen.insert($0).inserted }
+        var junctionOf: [String: String] = [:]
+        for stop in stops {
+            guard let branch = stop.branch, !branch.hasPrefix("part-") else { continue }
+            junctionOf[branch] = stop.leaves
+        }
+        let junctions = Set(junctionOf.values).sorted()
         guard !junctions.isEmpty else { return [:] }
         let sql = "SELECT id, name_ja, name_en FROM station WHERE id IN (\(Self.placeholders(junctions.count)))"
         let rows = try database.rows(sql, junctions.map(SQLiteValue.text)) { row in
             (row.text(0), LocalizedText(japanese: row.text(1), translation: row.optionalText(2)))
         }
-        return Dictionary(uniqueKeysWithValues: rows)
+        let names = Dictionary(uniqueKeysWithValues: rows)
+        return junctionOf.compactMapValues { names[$0] }
     }
 
     func shape(of id: String) throws -> [String] {
