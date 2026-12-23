@@ -71,7 +71,6 @@ enum JRPalette {
         ("shinkansen-wind", .shinkansenWind),
         ("shinkansen-beam", .shinkansenBeam),
         ("shinkansen-bright", .shinkansenBright),
-        ("shinkansen-head", .shinkansenHead),
         ("shinkansen-ring", .shinkansenRing),
         ("shinkansen-ring-glow", .shinkansenRingGlow),
         ("shinkansen-navy", .shinkansenNavy),

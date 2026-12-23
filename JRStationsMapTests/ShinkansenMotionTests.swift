@@ -52,7 +52,7 @@ struct ShinkansenMotionTests {
         #expect(MapFrame(around: .zero) { _ in Coordinate(latitude: 35, longitude: 135) } == nil)
     }
 
-    @Test func aShortDragMovesTheLightAndALongOneDrawsItAgain() throws {
+    @Test func aShortDragMovesTheLinesAndALongOneDrawsThemAgain() throws {
         let map = SampleMap()
         let motion = ShinkansenMotion()
         let lines = [Self.line("a", map, from: CGPoint(x: -500, y: 300), to: CGPoint(x: 900, y: 420))]
@@ -72,7 +72,7 @@ struct ShinkansenMotionTests {
         #expect(motion.scene.routes[0][0].x < drawn.routes[0][0].x - 190)
     }
 
-    @Test func aPinchDrawsTheLightAgainAtItsOwnWidth() {
+    @Test func aPinchDrawsTheLinesAgainAtTheirOwnWidth() {
         let map = SampleMap()
         let motion = ShinkansenMotion()
         let lines = [Self.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 420))]
@@ -127,7 +127,7 @@ struct ShinkansenMotionTests {
         #expect(asked == 3)
     }
 
-    @Test func onlyMarksOnTheLineAreCutOutOfTheLight() {
+    @Test func onlyMarksOnTheLineAreCutOutOfIt() {
         let map = SampleMap()
         let motion = ShinkansenMotion()
         let line = Self.line("a", map, from: CGPoint(x: 0, y: 300), to: CGPoint(x: 390, y: 300))
@@ -171,46 +171,44 @@ struct ShinkansenViewTests {
         )
     }
 
-    static func moving(_ lines: [CAShapeLayer]) -> Int {
-        lines.filter { $0.animation(forKey: ShinkansenStrand.key) != nil }.count
+    static func isMoving(_ strand: ShinkansenStrand) -> Bool {
+        strand.wind.animation(forKey: ShinkansenStrand.key) != nil
     }
 
     @Test func theLinesMoveOnlyWhileTheyAreOnAWindow() throws {
         let view = ShinkansenMotionView()
         view.show(Self.canvas([Self.route]))
         let strand = try #require(view.strands.first)
-        #expect(Self.moving(strand.wind + strand.light) == 0)
+        #expect(!Self.isMoving(strand))
 
         let window = try Host.show(Color.clear)
         window.addSubview(view)
-        #expect(Self.moving(strand.wind) == 3)
-        #expect(Self.moving(strand.light) == strand.light.count)
+        #expect(Self.isMoving(strand))
         view.removeFromSuperview()
-        #expect(Self.moving(strand.wind + strand.light) == 0)
+        #expect(!Self.isMoving(strand))
         window.isHidden = true
     }
 
-    @Test func reduceMotionStopsTheWindAndHidesTheLight() throws {
+    @Test func reduceMotionStopsTheWind() throws {
         let window = try Host.show(Color.clear)
         let view = ShinkansenMotionView()
         window.addSubview(view)
         view.show(Self.canvas([Self.route]))
         view.show(Self.canvas([Self.route], pace: .still))
         let strand = try #require(view.strands.first)
-        #expect(Self.moving(strand.wind + strand.light) == 0)
-        #expect(strand.wind.allSatisfy { !$0.isHidden })
-        #expect(strand.light.allSatisfy { $0.isHidden })
+        #expect(!Self.isMoving(strand))
+        #expect(!strand.wind.isHidden)
         window.isHidden = true
     }
 
-    @Test func farOutOnlyTheCoreOfTheLightRuns() throws {
+    @Test func farOutThereIsNoWind() throws {
         let window = try Host.show(Color.clear)
         let view = ShinkansenMotionView()
         window.addSubview(view)
         view.show(Self.canvas([Self.route], isClose: false))
         let strand = try #require(view.strands.first)
-        #expect(strand.wind.allSatisfy { $0.isHidden })
-        #expect(Self.moving(strand.light) == 4)
+        #expect(strand.wind.isHidden)
+        #expect(!Self.isMoving(strand))
         window.isHidden = true
     }
 

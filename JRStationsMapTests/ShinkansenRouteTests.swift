@@ -42,18 +42,18 @@ struct ShinkansenRouteTests {
         #expect(ShinkansenRoute.visible(Self.points((500, 0), (600, 800)), in: Self.screen).isEmpty)
     }
 
-    @Test func aStubTooShortForTheLightIsLeftOut() {
+    @Test func aStubTooShortForTheWindIsLeftOut() {
         let stub = Self.piece("a", (0, 0), (20, 0))
         let line = Self.piece("b", (0, 100), (200, 100))
         #expect(ShinkansenRoute.routes([stub, line], in: Self.screen) == [line.points])
     }
 
     @Test func theWindBlowsOnTheRightOfTheLine() {
-        let east = ShinkansenRoute.beside(Self.points((0, 10), (50, 10), (100, 10)), by: [7.5, 10])
-        #expect(east == [Self.points((0, 17.5), (50, 17.5), (100, 17.5)), Self.points((0, 20), (50, 20), (100, 20))])
-        let south = ShinkansenRoute.beside(Self.points((10, 0), (10, 90)), by: [7.5])
-        #expect(south == [Self.points((2.5, 0), (2.5, 90))])
-        #expect(ShinkansenRoute.beside(Self.points((1, 1)), by: [5, 6]).map(\.count) == [1, 1])
+        let east = ShinkansenRoute.beside(Self.points((0, 10), (50, 10), (100, 10)), by: 7.5)
+        #expect(east == Self.points((0, 17.5), (50, 17.5), (100, 17.5)))
+        let south = ShinkansenRoute.beside(Self.points((10, 0), (10, 90)), by: 7.5)
+        #expect(south == Self.points((2.5, 0), (2.5, 90)))
+        #expect(ShinkansenRoute.beside(Self.points((1, 1)), by: 5) == Self.points((1, 1)))
     }
 
     @Test func distancesAreMeasuredToTheSegments() {

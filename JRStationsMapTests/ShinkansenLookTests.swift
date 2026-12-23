@@ -16,11 +16,14 @@ struct ShinkansenLookTests {
     }
 
     @Test func theWindRepeatsWithoutAJump() {
-        for (streak, units) in zip(ShinkansenLook.wind, [400.0, 470, 450]) {
-            #expect(abs(streak.period - units * ShinkansenLook.unit) < 0.001)
-            #expect(streak.pattern.count.isMultiple(of: 2))
-        }
-        #expect(ShinkansenLook.wind.map(\.seconds) == [0.8, 1.1, 1.5])
+        #expect(abs(ShinkansenWind.period - 520 * ShinkansenLook.unit) < 0.001)
+        #expect(ShinkansenWind.pattern.count.isMultiple(of: 2))
+    }
+
+    @Test func theWindIsThinnerThanTheLineAndOutsideItsCasing() {
+        let near = ShinkansenWind.offset - ShinkansenWind.width / 2
+        #expect(ShinkansenWind.width < ShinkansenLook.core / 3)
+        #expect(near > ShinkansenLook.casing / 2)
     }
 
     @Test func silverGoesFromDullToWhite() {
@@ -30,32 +33,15 @@ struct ShinkansenLookTests {
         #expect(ShinkansenSilver.tone(-1) == ShinkansenSilver.tone(0))
     }
 
-    @Test(arguments: ShinkansenLook.beams.indices, [40.0, 413, 1200])
-    func theLightEntersAtOneEndLeavesAtTheOtherAndRests(index: Int, distance: Double) {
-        let run = ShinkansenRun(beam: ShinkansenLook.beams[index], distance: distance)
-        #expect(Self.lit(run, at: 0) < 0.001)
-        #expect(Self.lit(run, at: 0.31) > 0)
-        #expect(Self.lit(run, at: ShinkansenLook.runShare) < 0.001)
-        #expect(Self.lit(run, at: 1) < 0.001)
-        #expect(run.phase(at: 1) > 0)
-    }
-
-    static func lit(_ run: ShinkansenRun, at cycle: Double) -> Double {
-        let phase = run.phase(at: cycle)
-        return (0...3).reduce(0) { total, turn in
-            let start = Double(turn) * run.period - phase
-            return total + max(0, min(run.distance, start + run.length) - max(0, start))
-        }
-    }
-
     @MainActor
-    @Test func theAnimationsLoopUntilTheyAreRemoved() {
-        let run = ShinkansenRun(beam: ShinkansenLook.beams[0], distance: 400).animation(from: 5)
-        #expect(run.repeatCount == .infinity)
-        #expect(!run.isRemovedOnCompletion)
-        #expect(run.beginTime == 5)
-        #expect(run.values?.count == run.keyTimes?.count)
-        #expect(run.timingFunctions?.count == 2)
+    @Test func theAnimationsLoopUntilTheyAreRemoved() throws {
+        let strand = ShinkansenStrand()
+        strand.move(at: .running, since: 5)
+        let flow = try #require(strand.wind.animation(forKey: ShinkansenStrand.key) as? CABasicAnimation)
+        #expect(flow.repeatCount == .infinity)
+        #expect(!flow.isRemovedOnCompletion)
+        #expect(flow.beginTime == 5)
+        #expect(flow.fromValue as? Double == ShinkansenWind.period)
         #expect(ShinkansenPulseView.pulse(delay: 1).duration == ShinkansenPulseView.seconds)
     }
 

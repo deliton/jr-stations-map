@@ -66,15 +66,12 @@ enum ShinkansenRoute {
         (start >= low || end >= low) && (start <= high || end <= high)
     }
 
-    static func beside(_ path: [CGPoint], by offsets: [Double]) -> [[CGPoint]] {
-        guard path.count > 1 else { return offsets.map { _ in path } }
+    static func beside(_ path: [CGPoint], by offset: Double) -> [CGPoint] {
+        guard path.count > 1 else { return path }
         let points = path.map { SIMD2(Double($0.x), Double($0.y)) }
-        let sides = LaneSpread.sides(points)
-        return offsets.map { offset in
-            points.indices.map { index in
-                let moved = points[index] - sides[index] * offset
-                return CGPoint(x: moved.x, y: moved.y)
-            }
+        return zip(points, LaneSpread.sides(points)).map { point, side in
+            let moved = point - side * offset
+            return CGPoint(x: moved.x, y: moved.y)
         }
     }
 

@@ -4,7 +4,6 @@ import UIKit
 enum ShinkansenPace: Equatable {
     case running
     case still
-    case held(Double)
 }
 
 struct ShinkansenMotionLayer: View {
@@ -121,11 +120,11 @@ final class ShinkansenMotionView: UIView {
 
     private func draw(_ routes: [[CGPoint]], isClose: Bool, _ canvas: ShinkansenCanvas) {
         while strands.count > routes.count {
-            strands.removeLast().layer.removeFromSuperlayer()
+            strands.removeLast().wind.removeFromSuperlayer()
         }
         while strands.count < routes.count {
             let strand = ShinkansenStrand()
-            stage.addSublayer(strand.layer)
+            stage.addSublayer(strand.wind)
             strands.append(strand)
         }
         let traits = UITraitCollection(userInterfaceStyle: canvas.isDark ? .dark : .light)

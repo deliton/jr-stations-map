@@ -22,56 +22,20 @@ struct SoftStroke: Equatable {
 }
 
 enum ShinkansenLook {
-    struct Streak {
-        let offset: Double
-        let width: Double
-        let opacity: Double
-        let dashes: [Double]
-        let seconds: Double
-        let delay: Double
-
-        var pattern: [Double] { dashes.map { $0 * ShinkansenLook.unit } }
-        var period: Double { pattern.reduce(0, +) }
-    }
-
-    struct Beam {
-        let color: ColorResource
-        let stroke: SoftStroke
-        let length: Double
-        let isGlow: Bool
-
-        var reach: Double { length * ShinkansenLook.unit }
-    }
-
     static let unit = 0.4133
     static let core = 4.0
     static let casing = 9.0
     static let glow = SoftStroke.blurred(width: 16, blur: 5, opacity: 0.55, steps: 3)
+}
 
-    static let wind = [
-        Streak(offset: 7.5, width: 1.6, opacity: 0.8, dashes: [70, 130, 30, 170], seconds: 0.8, delay: 0),
-        Streak(offset: 12.5, width: 1.2, opacity: 0.55, dashes: [40, 190, 90, 150], seconds: 1.1, delay: 0.4),
-        Streak(offset: 17, width: 1, opacity: 0.35, dashes: [25, 140, 55, 230], seconds: 1.5, delay: 0.9),
-    ]
-
-    static let beams =
-        glowing(.shinkansenBeam, width: 7, opacity: 0.2, length: 260)
-        + glowing(.shinkansenBright, width: 5, opacity: 0.4, length: 150)
-        + [
-            Beam(
-                color: .shinkansenHead, stroke: SoftStroke(width: 3.5, opacity: 0.8), length: 70, isGlow: false),
-            Beam(color: .onColored, stroke: SoftStroke(width: 3.4, opacity: 1), length: 18, isGlow: false),
-        ]
-
-    static let runSeconds = 2.2
-    static let runShare = 0.62
-    static let runDelays = [0, 1.1]
-
-    private static func glowing(_ color: ColorResource, width: Double, opacity: Double, length: Double) -> [Beam] {
-        SoftStroke.blurred(width: width, blur: 2.2, opacity: opacity, steps: 2).map {
-            Beam(color: color, stroke: $0, length: length, isGlow: true)
-        }
-    }
+enum ShinkansenWind {
+    static let offset = 7.5
+    static let width = 1.1
+    static let opacity = 0.7
+    static let dashes = [70.0, 210, 30, 210]
+    static let seconds = 1.4
+    static let pattern = dashes.map { $0 * ShinkansenLook.unit }
+    static let period = pattern.reduce(0, +)
 }
 
 enum ShinkansenSilver {
