@@ -17,8 +17,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - suite: unit
-            xcode: "16.4"
           - suite: ui-full
             xcode: "26.3"
     env:
