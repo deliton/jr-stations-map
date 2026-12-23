@@ -28,17 +28,19 @@ struct PhotoPager: Hashable {
 
 struct PlacePhotoCarousel: View {
     let photos: [Photo]
+    let emptyIcon: ImageResource
     @State private var pager: PhotoPager
     @Environment(\.locale) private var locale
 
-    init(photos: [Photo], selected: Int = 0) {
+    init(photos: [Photo], emptyIcon: ImageResource = .temple, selected: Int = 0) {
         self.photos = photos
+        self.emptyIcon = emptyIcon
         _pager = State(initialValue: PhotoPager(count: photos.count, index: selected))
     }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt12) {
-            PhotoPages(photos: photos, selection: pageBinding)
+            pages
                 .aspectRatio(4 / 3, contentMode: .fit)
                 .frame(maxWidth: .infinity)
                 .clipped()
@@ -59,12 +61,21 @@ struct PlacePhotoCarousel: View {
         }
     }
 
+    @ViewBuilder private var pages: some View {
+        if photos.isEmpty {
+            EmptyPhoto(icon: emptyIcon, size: Size.emptyPhotoIcon)
+        } else {
+            PhotoPages(photos: photos, selection: pageBinding)
+        }
+    }
+
     private var shown: Photo? {
         photos.indices.contains(pager.index) ? photos[pager.index] : nil
     }
 
-    private var label: String {
-        shown?.caption?.resolved(for: locale) ?? String(localized: "写真")
+    var label: String {
+        if photos.isEmpty { return String(localized: "写真はありません") }
+        return shown?.caption?.resolved(for: locale) ?? String(localized: "写真")
     }
 
     var pageBinding: Binding<Int> {

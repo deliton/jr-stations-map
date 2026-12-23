@@ -1,7 +1,9 @@
 import concurrent.futures
+import json
 import re
 import time
 from html.parser import HTMLParser
+from pathlib import Path
 
 from web import Throttle, request_json
 
@@ -14,6 +16,7 @@ CATEGORY_NAMESPACE = 14
 FREE_LICENSE = re.compile(r"^(CC0|Public domain|CC BY(-SA)? \d)")
 MAXLAG_WAITS = (5.0, 10.0, 20.0, 40.0)
 SKIPPED_CATEGORY_ERRORS = {"invalidtitle", "invalidcategory"}
+AUTHORS = json.loads(Path(__file__).with_name("photo_authors.json").read_text(encoding="utf-8"))["authors"]
 pause = time.sleep
 REQUESTS_PER_MINUTE = 170
 throttled = Throttle(request_json, 60 / REQUESTS_PER_MINUTE)
@@ -86,6 +89,11 @@ def larger_thumb(url: str, width: int) -> str | None:
     return url.replace(marker, f"/{FULL_WIDTH}px-")
 
 
+def credited(file: str, extmetadata: dict) -> tuple[str | None, str | None]:
+    author, author_url = text_and_link(meta(extmetadata, "Artist"))
+    return (author, author_url) if author else (AUTHORS.get(file), None)
+
+
 def parse_page(page: dict) -> dict | None:
     infos = page.get("imageinfo") or []
     if page.get("missing") or not infos:
@@ -93,13 +101,14 @@ def parse_page(page: dict) -> dict | None:
     info = infos[0]
     extmetadata = info.get("extmetadata") or {}
     license_name = meta(extmetadata, "LicenseShortName")
-    author, author_url = text_and_link(meta(extmetadata, "Artist"))
+    file = page["title"].removeprefix("File:")
+    author, author_url = credited(file, extmetadata)
     caption_ja, caption_en = captions(raw(extmetadata, "ImageDescription"))
     if not license_name or not author or "thumburl" not in info or not is_free(extmetadata):
         return None
     thumb = clean_url(info["thumburl"])
     return {
-        "file": page["title"].removeprefix("File:"),
+        "file": file,
         "url_960": thumb,
         "url_1920": larger_thumb(thumb, int(info["width"])),
         "width": int(info["width"]),

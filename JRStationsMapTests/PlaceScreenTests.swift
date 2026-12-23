@@ -198,6 +198,11 @@ struct PlaceScreenTests {
         window.isHidden = true
     }
 
+    @Test func aPlaceWithoutPhotosSaysSo() {
+        #expect(PlacePhotoCarousel(photos: []).label == String(localized: "写真はありません"))
+        #expect(PlacePhotoCarousel(photos: PlaceSample.photos).label != String(localized: "写真はありません"))
+    }
+
     @Test func voiceOverSwipesMoveThroughThePhotos() {
         let carousel = PlacePhotoCarousel(photos: PlaceSample.photos)
         carousel.adjust(.increment)

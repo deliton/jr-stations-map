@@ -69,6 +69,7 @@ enum Size {
     static let pinLarge: CGFloat = 38
     static let stationDot: CGFloat = 23
     static let hub: CGFloat = 54
+    static let emptyPhotoIcon: CGFloat = 88
 
     static let scale: [(name: String, value: CGFloat)] = [
         ("size-hit", hit), ("size-button", button), ("size-button-lg", buttonLarge), ("size-button-xl", buttonXL),
@@ -76,5 +77,6 @@ enum Size {
         ("size-tile-lg", tileLarge), ("icon-2xs", icon2XS), ("icon-xs", iconXS), ("icon-sm", iconSM),
         ("icon-md", iconMD), ("icon", icon), ("icon-lg", iconLG), ("size-filter", filter), ("size-pin", pin),
         ("size-pin-lg", pinLarge), ("size-station-dot", stationDot), ("size-hub", hub),
+        ("size-empty-photo-icon", emptyPhotoIcon),
     ]
 }

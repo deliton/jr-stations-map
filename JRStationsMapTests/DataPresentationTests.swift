@@ -26,6 +26,16 @@ struct DataPresentationTests {
         #expect(kind.layer == layer)
     }
 
+    @Test(arguments: [
+        ("temple", ImageResource.temple), ("shrine", .toriiAlt), ("castle", .pagoda), ("garden", .pagoda),
+        ("view", .tower), ("museum", .museum), ("food", .ramen), ("park", .tree),
+        ("nature", .tree), ("onsen", .onsen), ("leisure", .ferrisWheel), ("roadside", .signpost), ("historic", .pagoda),
+    ])
+    func placeKindsHaveTheIconOfTheirCategory(data: String, icon: ImageResource) {
+        #expect(PlaceKind(data).icon == icon)
+        #expect(PlaceKind(data).category.icon == icon)
+    }
+
     @Test func linesKeepTheirColourAndKind() {
         let line = RailLine(PreviewData.naraLineSummary)
         #expect(line.color == LineColor.color("B67C2B"))

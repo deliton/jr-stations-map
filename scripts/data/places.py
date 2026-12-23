@@ -5,6 +5,7 @@ import gallery
 import nearby
 import osm
 import outings
+import photo_rules
 import place_rules
 import wikipedia
 from web import request_json
@@ -281,5 +282,6 @@ def collect(
     links = nearby.link(shown, lines, candidates, over_water, ferries.load())
     linked = {row["place_id"] for row in links}
     places = with_city([place for place in candidates if place["id"] in linked], request or request_json)
-    photos = gallery.collect(places, gallery.PLACE, request, previous)
+    pictured = photo_rules.apply(places, photo_rules.load())
+    photos = gallery.collect(pictured, gallery.PLACE, request, previous)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}

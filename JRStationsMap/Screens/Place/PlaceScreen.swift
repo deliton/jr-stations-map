@@ -35,7 +35,7 @@ struct PlaceOverview: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
-                PlacePhotoCarousel(photos: place.photos)
+                PlacePhotoCarousel(photos: place.photos, emptyIcon: PlaceKind(place.category).icon)
                 TitleBlock(
                     eyebrow: PlaceFacts.eyebrow(for: place),
                     name: place.name,
