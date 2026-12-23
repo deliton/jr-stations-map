@@ -18,7 +18,12 @@ jobs:
       DEVICE: ${{ matrix.os == 'macos-15' && 'iPhone 16' || 'iPhone 17' }}
     steps:
       - uses: actions/checkout@v7
-      - run: git apply docs/probe/app.patch
+        with:
+          ref: bug/lost-gestures
+      - uses: actions/checkout@v7
+        with:
+          path: probe
+      - run: git apply probe/docs/probe/app.patch
       - if: matrix.os == 'macos-15'
         run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
       - uses: actions/cache/restore@v6
@@ -29,4 +34,4 @@ jobs:
       - run: |
           udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "$DEVICE")"
           echo "UDID=$udid" >> "$GITHUB_ENV"
-      - run: bash docs/probe/run.sh
+      - run: bash probe/docs/probe/run.sh
