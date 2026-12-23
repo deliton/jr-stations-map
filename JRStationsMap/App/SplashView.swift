@@ -58,7 +58,7 @@ struct SplashView: View {
         VStack(spacing: Space.pt24) {
             SplashMark(progress: isAnimated && !reduceMotion ? progress : 1)
             VStack(spacing: Space.pt6) {
-                Text("JR駅マップ")
+                Text("日本駅マップ")
                     .jrTextStyle(.titlePage)
                     .foregroundStyle(Color(.onDark))
                 Text("駅と歴史と、まちの物語")

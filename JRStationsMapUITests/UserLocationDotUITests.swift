@@ -44,7 +44,8 @@ final class UserLocationDotUITests: XCTestCase {
         let app = AppLaunch.app()
         app.launch()
         let locate = app.buttons["map.locate"]
-        XCTAssertTrue(locate.waitForExistence(timeout: 20))
+        XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
+        waitUntilStill(locate)
         locate.tap()
         AppLaunch.answerLocationPrompt("Allow While Using App")
         return app

@@ -94,10 +94,7 @@ final class MapPlacesUITests: XCTestCase {
 
         let before = kyoto.frame
         let dot = kyoto.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-        dot.press(
-            forDuration: 0.1, thenDragTo: dot.withOffset(CGVector(dx: 40, dy: 40)), withVelocity: .slow,
-            thenHoldForDuration: 0.3
-        )
+        AppLaunch.drag(from: dot, by: CGVector(dx: 40, dy: 40))
         waitUntil("the drag from the station moved the map from \(before) to \(kyoto.frame)") {
             kyoto.frame.midX - before.midX > 10
         }
@@ -182,10 +179,7 @@ final class MapPlacesUITests: XCTestCase {
         let free = try XCTUnwrap(spots.first { spot in !taken.contains { $0.contains(spot) } })
         let corner = app.coordinate(withNormalizedOffset: .zero)
         let start = corner.withOffset(CGVector(dx: free.x, dy: free.y))
-        start.press(
-            forDuration: 0.1, thenDragTo: start.withOffset(CGVector(dx: 0, dy: 40)), withVelocity: .slow,
-            thenHoldForDuration: 0.3
-        )
+        AppLaunch.drag(from: start, by: CGVector(dx: 0, dy: 40))
     }
 
     @MainActor

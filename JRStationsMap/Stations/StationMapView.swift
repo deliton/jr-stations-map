@@ -29,6 +29,7 @@ struct StationMapView: View {
         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
         .onMapCameraChange(frequency: .onEnd) { context in
             locator.settle()
+            locator.hold.letGo()
             model.heading = context.camera.heading
             model.show(context.region, scale: scale)
             motion.widen(to: model.weight.expressStroke.lineWidth)
@@ -48,6 +49,7 @@ struct StationMapView: View {
         } action: {
             model.size = $0
         }
+        .background { MapHoldAnchor(hold: locator.hold) }
         .onChange(of: marks.covers, initial: true) { motion.cover(marks.covers) }
         .overlay { ShinkansenMotionLayer(motion: motion).ignoresSafeArea() }
         .overlay(alignment: .top) { statusLabel }

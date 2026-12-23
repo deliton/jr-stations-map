@@ -146,35 +146,6 @@ struct SheetPullTests {
         #expect(calls.opened == 1)
     }
 
-    @Test func thePanReportsUpwardTravelAndIgnoresSidewaysOnes() {
-        var drags: [SheetDrag] = []
-        let tracker = SheetPanTracker { drags.append($0) }
-        let pan = FakePan()
-        pan.offset = CGPoint(x: 3, y: -40)
-        pan.speed = CGPoint(x: 10, y: -900)
-        for state in [UIGestureRecognizer.State.began, .changed, .ended, .cancelled] {
-            pan.now = state
-            tracker.track(pan)
-        }
-        #expect(drags == [.moved(40), .ended(40, speed: 900), .cancelled])
-        #expect(tracker.gestureRecognizerShouldBegin(pan))
-        pan.speed = CGPoint(x: -500, y: 90)
-        #expect(!tracker.gestureRecognizerShouldBegin(pan))
-        #expect(!tracker.gestureRecognizerShouldBegin(UITapGestureRecognizer()))
-    }
-
-    @Test func thePanTakesOnlyTheTouchesOnTheSheet() {
-        let tracker = SheetPanTracker { _ in }
-        let touch = FakeTouch()
-        touch.spot = CGPoint(x: 100, y: 20)
-        #expect(!tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
-        let area = UIView(frame: CGRect(x: 0, y: 500, width: 393, height: 210))
-        tracker.area = area
-        #expect(tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
-        touch.spot = CGPoint(x: 100, y: -1)
-        #expect(!tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
-    }
-
     @Test func theScreenWatchesForPullsOnlyWhileTheSheetIsThere() async throws {
         let sheet = Color.clear.frame(height: 210)
             .modifier(PullableSheet(full: 810, pull: Self.pull(), onOpen: actions.open, onClose: actions.close))
@@ -209,17 +180,73 @@ struct SheetPullTests {
     }
 }
 
+extension SheetPullTests {
+    @Test func thePanReportsUpwardTravelAndIgnoresSidewaysOnes() {
+        var drags: [SheetDrag] = []
+        let tracker = SheetPanTracker { drags.append($0) }
+        let pan = FakePan()
+        pan.offset = CGPoint(x: 3, y: -40)
+        pan.speed = CGPoint(x: 10, y: -900)
+        for state in [UIGestureRecognizer.State.began, .changed, .ended, .cancelled] {
+            pan.now = state
+            tracker.track(pan)
+        }
+        #expect(drags == [.moved(30), .ended(30, speed: 900), .cancelled])
+        #expect(tracker.gestureRecognizerShouldBegin(pan))
+        pan.speed = CGPoint(x: -500, y: 90)
+        #expect(!tracker.gestureRecognizerShouldBegin(pan))
+        #expect(!tracker.gestureRecognizerShouldBegin(UITapGestureRecognizer()))
+    }
+
+    @Test(arguments: [(-6.0, 34.0), (-10, 30), (-40, 30), (10, 50)])
+    func aPullThatIsNoticedLateKeepsItsTravel(noticed: Double, travel: Double) {
+        var drags: [SheetDrag] = []
+        let tracker = SheetPanTracker { drags.append($0) }
+        let area = UIView(frame: CGRect(x: 0, y: 0, width: 393, height: 210))
+        tracker.area = area
+        let touch = FakeTouch()
+        touch.spot = CGPoint(x: 0, y: 100)
+        let pan = FakePan()
+        #expect(tracker.gestureRecognizer(pan, shouldReceive: touch))
+        pan.now = .began
+        pan.offset = CGPoint(x: 0, y: 100 + noticed)
+        tracker.track(pan)
+        pan.touches = 1
+        touch.spot = CGPoint(x: 0, y: 200)
+        #expect(tracker.gestureRecognizer(pan, shouldReceive: touch))
+        pan.now = .ended
+        pan.offset = CGPoint(x: 0, y: 60)
+        tracker.track(pan)
+        #expect(drags == [.ended(travel, speed: 0)])
+    }
+
+    @Test func thePanTakesOnlyTheTouchesOnTheSheet() {
+        let tracker = SheetPanTracker { _ in }
+        let touch = FakeTouch()
+        touch.spot = CGPoint(x: 100, y: 20)
+        #expect(!tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
+        let area = UIView(frame: CGRect(x: 0, y: 500, width: 393, height: 210))
+        tracker.area = area
+        #expect(tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
+        touch.spot = CGPoint(x: 100, y: -1)
+        #expect(!tracker.gestureRecognizer(FakePan(), shouldReceive: touch))
+    }
+}
+
 final class FakePan: UIPanGestureRecognizer {
     var now = UIGestureRecognizer.State.possible
     var offset = CGPoint.zero
     var speed = CGPoint.zero
+    var touches = 0
+
+    override var numberOfTouches: Int { touches }
 
     override var state: UIGestureRecognizer.State {
         get { now }
         set { now = newValue }
     }
 
-    override func translation(in view: UIView?) -> CGPoint { offset }
+    override func location(in view: UIView?) -> CGPoint { offset }
 
     override func velocity(in view: UIView?) -> CGPoint { speed }
 }

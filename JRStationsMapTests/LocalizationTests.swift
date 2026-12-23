@@ -55,6 +55,17 @@ struct LocalizationTests {
         #expect(Set(Bundle.main.localizations).isSuperset(of: ["ja", "en"]))
     }
 
+    @Test(arguments: [
+        ("ja", "日本駅マップ", "日本駅マップ"),
+        ("en", "Station Map", "Japan Station Map"),
+    ])
+    func theHomeScreenAndTheSplashShowTheAppsName(language: String, homeScreen: String, splash: String) throws {
+        let bundle = try AppStrings.bundle(language)
+        let label = bundle.localizedString(forKey: "CFBundleDisplayName", value: "missing", table: "InfoPlist")
+        #expect(label == homeScreen)
+        #expect(bundle.localizedString(forKey: "日本駅マップ", value: "missing", table: nil) == splash)
+    }
+
     @Test(arguments: [(1, "1 term"), (6, "6 terms")])
     func glossaryCountIsPluralInEnglish(count: Int, expected: String) throws {
         #expect(try AppStrings.format("%lld語", language: "en", count) == expected)
