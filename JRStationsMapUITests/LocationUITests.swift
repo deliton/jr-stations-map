@@ -118,9 +118,7 @@ final class LocationUITests: XCTestCase {
         let start = place(of: other)
         let toCentre: CGFloat = start.x < app.frame.midX ? 80 : -80
         let pin = other.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-        pin.press(
-            forDuration: 0.05, thenDragTo: pin.withOffset(CGVector(dx: toCentre, dy: 0)), withVelocity: .default,
-            thenHoldForDuration: 0.3)
+        AppLaunch.drag(from: pin, by: CGVector(dx: toCentre, dy: 0))
         pause(3)
         XCTAssertGreaterThan(abs(place(of: other).x - start.x), 40, "the drag from a station did not move the map")
         XCTAssertEqual(name.label, "Yūrakuchō Station", "the drag selected the station it started on")
@@ -234,8 +232,7 @@ extension LocationUITests {
         let map = app.maps.firstMatch
         let edge = width > 0 ? 0.15 : 0.85
         let start = map.coordinate(withNormalizedOffset: CGVector(dx: edge, dy: 0.3))
-        let end = map.coordinate(withNormalizedOffset: CGVector(dx: edge + width, dy: 0.3))
-        start.press(forDuration: 0.05, thenDragTo: end, withVelocity: .slow, thenHoldForDuration: 1)
+        AppLaunch.drag(from: start, by: CGVector(dx: map.frame.width * width, dy: 0))
     }
 
     @MainActor

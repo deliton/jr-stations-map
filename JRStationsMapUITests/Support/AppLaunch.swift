@@ -40,6 +40,12 @@ enum AppLaunch {
     }
 
     @MainActor
+    static func drag(from start: XCUICoordinate, by offset: CGVector) {
+        start.press(
+            forDuration: 0.8, thenDragTo: start.withOffset(offset), withVelocity: .slow, thenHoldForDuration: 1)
+    }
+
+    @MainActor
     static func answerLocationPrompt(_ answer: String) {
         let choice = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons[answer]
         XCTAssertTrue(choice.waitForExistence(timeout: 15), "no location prompt with \(answer)")

@@ -9,7 +9,7 @@ Japanese is the base of the data, the sources and the code: every text is writte
 - Components take `LocalizedStringKey` for their labels, so a literal passed to them goes through the catalog.
 - Counts use the catalog's plural variations in English (`%lld語`, `%lld駅先`, and the search summary, which uses a substitution for its count).
 - Numbers, years and distances are formatted for the view's locale: `YearSpan` for years and year ranges, `TravelDistance` for metres, kilometres, walking minutes and stops.
-- `InfoPlist.xcstrings` translates the home screen name (`CFBundleDisplayName`, `JR駅マップ` in Japanese, `JR Stations` in English).
+- The app is called 日本駅マップ in Japanese and Japan Station Map in English. The splash shows that name. `InfoPlist.xcstrings` translates the name under the icon (`CFBundleDisplayName`): `日本駅マップ` in Japanese, and `Station Map` in English, because the full English name is too wide for that space and iOS would cut it. The bundle ID is `com.delitonjunior.JapanStationMap`, which can no longer change once a build is uploaded to App Store Connect. The project, the targets and the repository keep `JRStationsMap`.
 - The home screen is the station map. Its status line comes from `MapStatus.text`, a `String.LocalizationValue` with a Japanese key, so the model's tests can read it from the Japanese and English bundles.
 - Accessibility identifiers (`map.status`, `map.station.<id>`) are never localized.
 

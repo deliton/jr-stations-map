@@ -15,6 +15,12 @@ final class CreditsUITests: XCTestCase {
         credits.tap()
         XCTAssertTrue(AppLaunch.element(in: app, "credits").waitForExistence(timeout: 10))
         XCTAssertTrue(app.staticTexts["Line shapes"].exists)
+        for page in ["Privacy policy": "about.privacy", "Support": "about.support"] {
+            let link = AppLaunch.element(in: app, page.value)
+            XCTAssertTrue(link.isHittable, page.value)
+            XCTAssertEqual(link.label, page.key)
+        }
+        XCTAssertTrue(app.staticTexts["about.unofficial"].exists)
         AppLaunch.attach(app, named: "Credits", to: self)
 
         app.buttons["screen.back"].tap()

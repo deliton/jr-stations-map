@@ -1,12 +1,23 @@
-# JR Stations Map
+# 日本駅マップ · Japan Station Map
 
-An iPhone app with an interactive map of every JR station in Japan. Pick a station to see photos, a bit of its history, and things to do nearby.
+An iPhone app with an interactive map of the JR stations in Japan, in Japanese and English. Pick a station to see photos, the lines that stop there, its history, and places to visit nearby.
 
-> Status: early boilerplate. The app currently opens a placeholder screen.
+> Status: version 1.0, being prepared for the App Store.
+
+## What it does
+
+- **Map:** the JR stations and lines on Apple Maps, in the lines' own colors, with temples, shrines, castles, museums, gardens, viewpoints and food around them. It opens on the nearest station when the location is allowed, and on Kyoto when it is not.
+- **Station:** photos, opening year, and each line with its previous and next stops.
+- **History:** a timeline of the station and its town, with a glossary.
+- **Explore:** places near the station, with the walk or the ride to each one.
+- **Line:** the route drawn from the real track, and all its stops.
+- **Search:** stations, lines and places, in Japanese or romaji.
+
+There is no account, no ads and no analytics, and the location stays on the phone. The station database ships inside the app. The map and the photos need a connection, and photos already seen are kept on the phone for a while.
 
 ## Requirements
 
-- Xcode 16 or later
+- Xcode 16 or later to build and run. Uploads to App Store Connect need Xcode 26 or later
 - iOS 18.0 or later
 
 ## Getting started
@@ -31,11 +42,13 @@ xcodebuild -project JRStationsMap.xcodeproj -scheme JRStationsMap \
 
 ```
 JRStationsMap.xcodeproj   Xcode project
-JRStationsMap/            App sources and asset catalog
+JRStationsMap/            App sources, asset catalog and the station database
 JRStationsMapTests/       Unit and integration tests (Swift Testing)
 JRStationsMapUITests/     UI tests (XCUITest)
+data/                     The station, line and place data the database is built from
+fonts/                    The complete fonts the bundled ones are cut from
 quality/                  Quality thresholds and the file to UI test map
-scripts/                  Local and CI quality scripts
+scripts/                  Data scripts, and local and CI quality scripts
 docs/                     Project documentation
 ```
 
