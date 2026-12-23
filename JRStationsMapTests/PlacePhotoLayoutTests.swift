@@ -97,6 +97,13 @@ struct PlacePhotoLayoutTests {
         #expect(Self.isClose(shown.size, Self.screenWidth, Self.bigPhotoHeight), "\(shown.size)")
     }
 
+    @Test(arguments: PlaceCategory.allCases)
+    func aPlaceWithoutPhotosKeepsTheSameRoom(category: PlaceCategory) async throws {
+        let shown = try await show(PlacePhotoCarousel(photos: [], emptyIcon: category.icon), loading: [])
+        #expect(Self.isClose(shown.size, Self.screenWidth, Self.bigPhotoHeight), "\(shown.size)")
+        #expect(shown.scrollFrames.isEmpty, "\(shown.scrollFrames)")
+    }
+
     @Test(arguments: DrawnPhoto.shapes)
     func theStationPhotoStaysInsideTheScreen(shape: CGSize) async throws {
         let photos = PlacePhotoSample.photos([shape])

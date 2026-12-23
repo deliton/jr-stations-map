@@ -2,6 +2,7 @@ import admin
 import gallery
 import nearby
 import osm
+import photo_rules
 import place_rules
 from web import request_json
 from wikidata import parse_point, photo_file, qid, run_query, sort_key, value
@@ -227,5 +228,6 @@ def collect(shown: list[dict], lines: list[dict], request=None, previous: list[d
     links = nearby.link(shown, lines, candidates)
     linked = {row["place_id"] for row in links}
     places = with_city([place for place in candidates if place["id"] in linked], wikidata_request)
-    photos = gallery.collect(places, gallery.PLACE, request, previous)
+    pictured = photo_rules.apply(places, photo_rules.load())
+    photos = gallery.collect(pictured, gallery.PLACE, request, previous)
     return {"places": [kept(place) for place in places], "place_photos": photos, "station_places": links}

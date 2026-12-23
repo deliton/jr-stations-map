@@ -15,7 +15,20 @@ struct PhotoPlaceholder: View {
     }
 }
 
-enum PlaceCategory {
+struct EmptyPhoto: View {
+    let icon: ImageResource
+    let size: CGFloat
+
+    var body: some View {
+        PhotoPlaceholder()
+            .overlay {
+                JRIcon(resource: icon, size: size)
+                    .foregroundStyle(Color(.onDarkSecondary))
+            }
+    }
+}
+
+enum PlaceCategory: CaseIterable {
     case temple
     case shrine
     case castle
@@ -33,6 +46,17 @@ enum PlaceCategory {
         case .view: "展望"
         case .food: "グルメ"
         case .museum: "博物館"
+        }
+    }
+
+    var icon: ImageResource {
+        switch self {
+        case .temple: .temple
+        case .shrine: .toriiAlt
+        case .castle, .garden: .pagoda
+        case .view: .tower
+        case .food: .ramen
+        case .museum: .museum
         }
     }
 
@@ -110,7 +134,7 @@ struct PlaceCard: View {
             VStack(alignment: .leading, spacing: 0) {
                 Color.clear
                     .aspectRatio(1, contentMode: .fit)
-                    .overlay { CachedPhoto(photo: place.photo) }
+                    .overlay { picture }
                     .clipped()
                     .overlay(alignment: .topLeading) {
                         CategoryTag(category: place.category)
@@ -125,6 +149,14 @@ struct PlaceCard: View {
         }
         .buttonStyle(.plain)
         .accessibilityIdentifier("placeCard.\(place.id)")
+    }
+
+    @ViewBuilder private var picture: some View {
+        if let photo = place.photo {
+            CachedPhoto(photo: photo)
+        } else {
+            EmptyPhoto(icon: place.category.icon, size: Size.hub)
+        }
     }
 
     private var shape: RoundedRectangle {
@@ -208,6 +240,18 @@ struct PlaceGrid: View {
             CategoryTag(category: .view)
             CategoryTag(category: .food)
             CategoryTag(category: .museum)
+        }
+    }
+}
+
+#Preview("EmptyPhoto · Categories", traits: .sizeThatFitsLayout) {
+    PreviewPair {
+        LazyVGrid(columns: Array(repeating: GridItem(.fixed(90), spacing: Space.pt8), count: 3), spacing: Space.pt8) {
+            ForEach(PlaceCategory.allCases, id: \.self) { category in
+                EmptyPhoto(icon: category.icon, size: Size.hub)
+                    .frame(width: 90, height: 90)
+                    .clipShape(RoundedRectangle(cornerRadius: Radius.pt12, style: .continuous))
+            }
         }
     }
 }
