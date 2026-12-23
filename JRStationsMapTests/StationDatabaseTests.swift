@@ -1,5 +1,6 @@
 import Foundation
 import MapKit
+import SwiftUI
 import Testing
 
 @testable import JRStationsMap
@@ -71,7 +72,17 @@ struct StationDatabaseTests {
     @Test func aLineSplitBetweenTwoCompaniesIsOneLine() throws {
         let station = try #require(try StationDatabase.bundled().stations().first { $0.id == "Q15629351" })
         #expect(station.lineCount == 1)
-        #expect(station.pinColor == LineColor.color("008000"))
+        #expect(station.pinColor == Color(.shinkansenBeam))
+    }
+
+    @Test func theStopsOfTheShinkansenAreMarked() throws {
+        let stations = try StationDatabase.bundled().stations()
+        let stops = stations.filter(\.isShinkansenStop)
+        #expect(stops.count > 90 && stops.count < 120)
+        #expect(stops.contains { $0.id == "Q801046" })
+        #expect(!stops.contains { $0.id == "Q800953" })
+        #expect(stops.allSatisfy { $0.tagClearance > 0 })
+        #expect(stations.allSatisfy { $0.isShinkansenStop || $0.tagClearance == 0 })
     }
 
     @Test func aStationWithoutAColourUsesTheFallback() {
