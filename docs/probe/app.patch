@@ -1,0 +1,224 @@
+diff --git a/JRStationsMap/Stations/PullableSheet.swift b/JRStationsMap/Stations/PullableSheet.swift
+index 191eae68..cf405cdd 100644
+--- a/JRStationsMap/Stations/PullableSheet.swift
++++ b/JRStationsMap/Stations/PullableSheet.swift
+@@ -109,8 +109,11 @@ final class SheetPanArea: UIView {
+ 
+ @MainActor
+ final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
++    static let slack: CGFloat = 10
++
+     var onDrag: (SheetDrag) -> Void
+     weak var area: UIView?
++    private var lead: CGFloat = 0
+ 
+     init(onDrag: @escaping (SheetDrag) -> Void) {
+         self.onDrag = onDrag
+@@ -118,13 +121,17 @@ final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
+ 
+     @objc func track(_ pan: UIPanGestureRecognizer) {
+         switch pan.state {
+-        case .began: pan.setTranslation(.zero, in: nil)
+-        case .changed: onDrag(.moved(-pan.translation(in: nil).y))
+-        case .ended: onDrag(.ended(-pan.translation(in: nil).y, speed: -pan.velocity(in: nil).y))
++        case .began: lead = StallProbe.isOld ? pan.translation(in: nil).y : min(max(pan.translation(in: nil).y, -Self.slack), Self.slack)
++        case .changed: onDrag(.moved(travel(pan)))
++        case .ended: onDrag(.ended(travel(pan), speed: -pan.velocity(in: nil).y))
+         default: onDrag(.cancelled)
+         }
+     }
+ 
++    private func travel(_ pan: UIPanGestureRecognizer) -> CGFloat {
++        lead - pan.translation(in: nil).y
++    }
++
+     func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {
+         guard let area else { return false }
+         return area.bounds.contains(touch.location(in: area))
+diff --git a/JRStationsMap/Stations/StallProbe.swift b/JRStationsMap/Stations/StallProbe.swift
+new file mode 100644
+index 00000000..94a2b59f
+--- /dev/null
++++ b/JRStationsMap/Stations/StallProbe.swift
+@@ -0,0 +1,46 @@
++import UIKit
++import UIKit.UIGestureRecognizerSubclass
++
++final class StallProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
++    static let shared = StallProbe(target: nil, action: nil)
++    static let stall = Double(ProcessInfo.processInfo.environment["STALL"] ?? "0") ?? 0
++    static let isOld = ProcessInfo.processInfo.environment["OLDSHEET"] == "1"
++
++    static func start() {
++        guard shared.view == nil else { return }
++        let scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
++        guard let window = scenes.first?.windows.first else { return }
++        shared.cancelsTouchesInView = false
++        shared.delaysTouchesEnded = false
++        shared.delegate = shared
++        window.addGestureRecognizer(shared)
++        look(window)
++    }
++
++    static func look(_ view: UIView) {
++        for press in (view.gestureRecognizers ?? []).compactMap({ $0 as? UILongPressGestureRecognizer }) {
++            let about = "touches \(press.numberOfTouchesRequired) after \(press.minimumPressDuration)"
++            NSLog("%@", "JRPROBE RESULT press on \(type(of: view)) \(about) \(press)")
++            if ProcessInfo.processInfo.environment["NOLONG"] == "1", press.numberOfTouchesRequired == 1,
++                String(describing: type(of: view)).contains("MKMap")
++            {
++                press.isEnabled = false
++            }
++        }
++        view.subviews.forEach(look)
++    }
++
++    func gestureRecognizer(
++        _ first: UIGestureRecognizer, shouldRecognizeSimultaneouslyWith second: UIGestureRecognizer
++    ) -> Bool { true }
++    override func canPrevent(_ other: UIGestureRecognizer) -> Bool { false }
++    override func canBePrevented(by other: UIGestureRecognizer) -> Bool { false }
++
++    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
++        guard Self.stall > 0 else { return }
++        DispatchQueue.main.async { Thread.sleep(forTimeInterval: Self.stall / 1000) }
++    }
++
++    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent) { state = .failed }
++    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent) { state = .failed }
++}
+diff --git a/JRStationsMap/Stations/StationMapView.swift b/JRStationsMap/Stations/StationMapView.swift
+index 1e53235d..5e55e7dc 100644
+--- a/JRStationsMap/Stations/StationMapView.swift
++++ b/JRStationsMap/Stations/StationMapView.swift
+@@ -29,6 +29,7 @@ struct StationMapView: View {
+         .mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll))
+         .onMapCameraChange(frequency: .onEnd) { context in
+             locator.settle()
++            StallProbe.start()
+             model.heading = context.camera.heading
+             model.show(context.region, scale: scale)
+             motion.widen(to: model.weight.expressStroke.lineWidth)
+diff --git a/JRStationsMapTests/SheetPullTests.swift b/JRStationsMapTests/SheetPullTests.swift
+index 7ac10360..4b661639 100644
+--- a/JRStationsMapTests/SheetPullTests.swift
++++ b/JRStationsMapTests/SheetPullTests.swift
+@@ -156,13 +156,27 @@ struct SheetPullTests {
+             pan.now = state
+             tracker.track(pan)
+         }
+-        #expect(drags == [.moved(40), .ended(40, speed: 900), .cancelled])
++        #expect(drags == [.moved(30), .ended(30, speed: 900), .cancelled])
+         #expect(tracker.gestureRecognizerShouldBegin(pan))
+         pan.speed = CGPoint(x: -500, y: 90)
+         #expect(!tracker.gestureRecognizerShouldBegin(pan))
+         #expect(!tracker.gestureRecognizerShouldBegin(UITapGestureRecognizer()))
+     }
+ 
++    @Test(arguments: [(-6.0, 34.0), (-10, 30), (-40, 30), (10, 50)])
++    func aPullThatIsNoticedLateKeepsItsTravel(noticed: Double, travel: Double) {
++        var drags: [SheetDrag] = []
++        let tracker = SheetPanTracker { drags.append($0) }
++        let pan = FakePan()
++        pan.now = .began
++        pan.offset = CGPoint(x: 0, y: noticed)
++        tracker.track(pan)
++        pan.now = .ended
++        pan.offset = CGPoint(x: 0, y: -40)
++        tracker.track(pan)
++        #expect(drags == [.ended(travel, speed: 0)])
++    }
++
+     @Test func thePanTakesOnlyTheTouchesOnTheSheet() {
+         let tracker = SheetPanTracker { _ in }
+         let touch = FakeTouch()
+diff --git a/JRStationsMapUITests/StallProbeUITests.swift b/JRStationsMapUITests/StallProbeUITests.swift
+new file mode 100644
+index 00000000..1f97c255
+--- /dev/null
++++ b/JRStationsMapUITests/StallProbeUITests.swift
+@@ -0,0 +1,70 @@
++import XCTest
++
++final class StallProbeUITests: XCTestCase {
++    @MainActor
++    func testProbe() throws {
++        continueAfterFailure = true
++        let ways: [(String, TimeInterval, XCUIGestureVelocity)] = [
++            ("0.05 slow", 0.05, .slow), ("0.05 default", 0.05, .default), ("1.0 slow", 1, .slow),
++        ]
++        for noLong in [false, true] {
++            for stall in [0, 300, 450, 700] {
++                let app = open(stall: stall, old: false, noLong: noLong)
++                let kyoto = app.buttons["map.station.Q801046"]
++                for (name, wait, speed) in ways {
++                    var moved: [Int] = []
++                    for index in 0..<4 {
++                        let before = kyoto.frame.midX
++                        let side: CGFloat = index.isMultiple(of: 2) ? 80 : -80
++                        let start = kyoto.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
++                        start.press(
++                            forDuration: wait, thenDragTo: start.withOffset(CGVector(dx: side, dy: 0)),
++                            withVelocity: speed, thenHoldForDuration: 0.5)
++                        pause(1)
++                        moved.append(Int((kyoto.frame.midX - before) * (side > 0 ? 1 : -1)))
++                    }
++                    let kept = kyoto.isSelected
++                    NSLog("%@", "JRPROBE RESULT map noLong \(noLong) stall \(stall) \(name) moved \(moved) of 80 kept \(kept)")
++                }
++            }
++        }
++        for old in [true, false] {
++            for stall in [0, 300, 450] {
++                let app = open(stall: stall, old: old, noLong: true)
++                let kyoto = app.buttons["map.station.Q801046"]
++                let sheet = app.descendants(matching: .any)["map.sheet"]
++                var closed: [Bool] = []
++                let height = Int(sheet.frame.height)
++                for _ in 0..<4 {
++                    if !sheet.exists {
++                        kyoto.tap()
++                        _ = sheet.waitForExistence(timeout: 5)
++                        pause(1)
++                    }
++                    let start = app.staticTexts["map.sheet.name"].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
++                    start.press(
++                        forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: 130)), withVelocity: .slow,
++                        thenHoldForDuration: 0.3)
++                    closed.append(sheet.waitForNonExistence(timeout: 3))
++                }
++                NSLog("%@", "JRPROBE RESULT sheet \(old ? "old" : "new") stall \(stall) height \(height) closed \(closed)")
++            }
++        }
++    }
++
++    @MainActor
++    private func open(stall: Int, old: Bool, noLong: Bool) -> XCUIApplication {
++        let app = AppLaunch.app()
++        app.launchEnvironment = ["STALL": "\(stall)", "OLDSHEET": old ? "1" : "0", "NOLONG": noLong ? "1" : "0"]
++        app.launch()
++        XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
++        XCTAssertTrue(app.buttons["map.station.Q801046"].waitForExistence(timeout: 15))
++        pause(3)
++        return app
++    }
++
++    @MainActor
++    private func pause(_ seconds: TimeInterval) {
++        RunLoop.current.run(until: Date(timeIntervalSinceNow: seconds))
++    }
++}
+diff --git a/JRStationsMapUITests/UserLocationDotUITests.swift b/JRStationsMapUITests/UserLocationDotUITests.swift
+index 15eb520f..eeaf1ab8 100644
+--- a/JRStationsMapUITests/UserLocationDotUITests.swift
++++ b/JRStationsMapUITests/UserLocationDotUITests.swift
+@@ -44,7 +44,8 @@ final class UserLocationDotUITests: XCTestCase {
+         let app = AppLaunch.app()
+         app.launch()
+         let locate = app.buttons["map.locate"]
+-        XCTAssertTrue(locate.waitForExistence(timeout: 20))
++        XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
++        waitUntilStill(locate)
+         locate.tap()
+         AppLaunch.answerLocationPrompt("Allow While Using App")
+         return app
