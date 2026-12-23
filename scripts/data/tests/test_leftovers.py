@@ -1,5 +1,4 @@
 import json
-import re
 import sqlite3
 import unittest
 from pathlib import Path
@@ -217,7 +216,8 @@ class BundledDataTests(unittest.TestCase):
 
     def test_no_place_shows_a_theme_park_miniature(self) -> None:
         photos = json.loads((DATA / "place_photos.json").read_text(encoding="utf-8"))
-        found = [(row["owner_id"], row["file"]) for row in photos if re.search(gallery.MINIATURES, row["file"])]
+        places = {row["id"]: row for row in json.loads((DATA / "places.json").read_text(encoding="utf-8"))}
+        found = [row["file"] for row in photos if gallery.miniature(places[row["owner_id"]], row["file"])]
         self.assertEqual(found, [])
 
     def test_every_timeline_event_has_an_english_text(self) -> None:
