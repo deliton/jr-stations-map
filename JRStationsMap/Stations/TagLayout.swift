@@ -7,7 +7,7 @@ enum TagSide: CaseIterable {
 
 struct TagLayout {
     let scale: Double
-    var heading = 0.0
+    let heading: Double
     let hubID: String?
     let dot: CGFloat
     let places: [Coordinate]

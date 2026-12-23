@@ -14,7 +14,7 @@ struct MapMarks {
     let tagged: [String: TagSide]
     let dot: CGFloat
     var labelIsAbove = false
-    var places: [MapPlaceRecord] = []
+    let places: [MapPlaceRecord]
     var user: Coordinate?
 
     var tags: [MapCover] {
@@ -22,10 +22,11 @@ struct MapMarks {
     }
 
     var hubSpace: HubSpace {
-        let hub = stations.first { $0.id == selected?.id && $0.isShinkansenStop }
+        let hub = stations.filter { $0.id == selected?.id }
+        let stop = hub.filter(\.isShinkansenStop)
         return HubSpace(
-            raisedLabel: labelIsAbove ? label.first : nil,
-            tagSides: hub.map { station in TagSide.allCases.map { tag(of: station, on: $0) } } ?? []
+            raisedLabel: labelIsAbove ? hub.compactMap(label(of:)).first : nil,
+            tagSides: stop.flatMap { station in TagSide.allCases.map { tag(of: station, on: $0) } }
         )
     }
 
@@ -34,10 +35,11 @@ struct MapMarks {
         return MapCover(place: station.place, box: box, corner: Radius.pt11)
     }
 
-    private var label: [MapCover] {
-        guard let selected, let station = stations.first(where: { $0.id == selected.id }) else { return [] }
-        let box = StationHub.labelBox(for: selected, above: labelIsAbove)
-        return [MapCover(place: station.place, box: box, corner: Radius.pt6)]
+    private func label(of station: StationRecord) -> MapCover? {
+        selected.map { selected in
+            let box = StationHub.labelBox(for: selected, above: labelIsAbove)
+            return MapCover(place: station.place, box: box, corner: Radius.pt6)
+        }
     }
 
     var covers: [MapCover] {
@@ -48,6 +50,7 @@ struct MapMarks {
 
     private func marks(_ station: StationRecord) -> [MapCover] {
         guard station.id == selected?.id else { return [.circle(station.place, radius: dot / 2)] }
-        return [.circle(station.place, radius: Size.hub / 2, lift: StationHub.lift)] + label
+        let hub = MapCover.circle(station.place, radius: Size.hub / 2, lift: StationHub.lift)
+        return [hub, label(of: station)].compactMap(\.self)
     }
 }

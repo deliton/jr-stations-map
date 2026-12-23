@@ -135,9 +135,8 @@ final class StationDatabase {
     private static func spread(_ ranked: [StationRecord]) -> [StationRecord] {
         let clearances = StationDensity.clearances(ranked.map(\.place))
         let stops = ranked.filter(\.isShinkansenStop)
-        let tags = Dictionary(
-            zip(stops.map(\.id), StationDensity.clearances(stops.map(\.place)))
-        ) { first, _ in first }
+        let spaces = StationDensity.clearances(stops.map(\.place))
+        let tags = Dictionary(uniqueKeysWithValues: zip(stops.map(\.id), spaces))
         return zip(ranked, clearances).map { station, clearance in
             var placed = station
             placed.clearance = clearance
