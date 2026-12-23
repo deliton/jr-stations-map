@@ -246,7 +246,7 @@ struct PlaceGrid: View {
 
 #Preview("EmptyPhoto · Categories", traits: .sizeThatFitsLayout) {
     PreviewPair {
-        HStack(spacing: Space.pt8) {
+        LazyVGrid(columns: Array(repeating: GridItem(.fixed(90), spacing: Space.pt8), count: 3), spacing: Space.pt8) {
             ForEach(PlaceCategory.allCases, id: \.self) { category in
                 EmptyPhoto(icon: category.icon, size: Size.hub)
                     .frame(width: 90, height: 90)
