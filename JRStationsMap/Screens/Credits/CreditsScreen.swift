@@ -18,18 +18,31 @@ struct CreditsScreen: View {
 
 struct CreditsShell: View {
     let dataset: DatasetInfo
+    @Environment(\.openURL) private var openURL
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt12) {
-                Text("データの出典")
+                Text("このアプリについて")
                     .jrTextStyle(.titlePage)
                     .foregroundStyle(Color(.ink))
+                    .accessibilityAddTraits(.isHeader)
+                AppPageList(onOpen: openURL.callAsFunction)
+                Text("データの出典")
+                    .jrTextStyle(.heading)
+                    .foregroundStyle(Color(.ink))
+                    .padding(.top, Space.pt20)
                     .accessibilityAddTraits(.isHeader)
                 Text("駅・路線・名所・写真のデータは、次の提供元によるものです。")
                     .jrTextStyle(.body)
                     .foregroundStyle(Color(.textSecondary))
                 KeyValueList(rows: Self.rows(for: dataset))
+                Text("本アプリは個人が開発した非公式アプリです。JR各社とは関係ありません。")
+                    .jrTextStyle(.caption)
+                    .foregroundStyle(Color(.textSecondary))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, Space.pt8)
+                    .accessibilityIdentifier("about.unofficial")
             }
             .padding(.horizontal, Space.pt16)
             .padding(.top, 64)
@@ -68,7 +81,7 @@ struct CreditsButton: View {
     let onOpen: (Route) -> Void
 
     var body: some View {
-        JRButton(title: "出典", kind: kind, action: select)
+        JRButton(title: "情報", kind: kind, action: select)
     }
 
     func select() {
@@ -79,4 +92,10 @@ struct CreditsButton: View {
 #Preview("Credits") {
     CreditsShell(dataset: PreviewData.dataset)
         .background(Color(.bgPage))
+}
+
+#Preview("Credits · Japanese") {
+    CreditsShell(dataset: PreviewData.dataset)
+        .background(Color(.bgPage))
+        .japanese()
 }

@@ -40,7 +40,7 @@ App Store Connect asks for these separately, and the account holder gives them.
 | Do you or your third-party partners collect data from this app? | No, we do not collect data from this app |
 | Privacy policy URL | Required even with that answer |
 
-Apple counts data as collected when it leaves the device and the developer, or a partner whose code is in the app, can keep it. Wikimedia Commons sees the IP address of a photo request, like any web server, but it is not such a partner and the project never receives that address. The privacy policy is the place to say so.
+Apple counts data as collected when it leaves the device and the developer, or a partner whose code is in the app, can keep it. Wikimedia Commons sees the IP address of a photo request, like any web server, but it is not such a partner and the project never receives that address. The [privacy policy](privacy-and-support.md) says so.
 
 ## Export compliance
 
