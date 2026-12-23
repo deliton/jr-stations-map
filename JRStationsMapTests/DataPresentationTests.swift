@@ -58,11 +58,24 @@ struct DataPresentationTests {
     @MainActor @Test func creditRowsAddTheFetchDate() async throws {
         let dataset = try await StationLibrary.bundled().dataset()
         let rows = CreditsShell.rows(for: dataset)
-        #expect(rows.count == dataset.credits.count + 1)
+        #expect(rows.count == DataSource.allCases.count + 1)
         #expect(rows.last?.value == CreditsShell.day(try #require(dataset.fetchedOn)))
-        let undated = DatasetInfo(
-            schemaVersion: 4, fetchedOn: nil, attribution: "A: B.", stationCount: 0, placeCount: 0)
-        #expect(CreditsShell.rows(for: undated).map(\.key.english) == ["A"])
+        let undated = DatasetInfo(schemaVersion: 4, fetchedOn: nil, stationCount: 0, placeCount: 0)
+        #expect(CreditsShell.rows(for: undated) == DataSource.allCases.map(\.credit))
+    }
+
+    @Test(arguments: DataSource.allCases)
+    func everySourceIsNamedInBothLanguages(source: DataSource) {
+        let credit = source.credit
+        #expect(credit.key.japanese.contains { !$0.isASCII })
+        #expect(credit.key.english.allSatisfy { $0.isASCII })
+        #expect(credit.value.japanese != credit.value.english)
+    }
+
+    @Test func theSourcesCreditWikipedia() {
+        let texts = DataSource.texts.credit.value
+        #expect(texts.japanese.contains("ウィキペディア"))
+        #expect(texts.english.contains("Wikipedia") && texts.english.contains("CC BY-SA 4.0"))
     }
 
     @Test func theFetchDateIsWrittenOutInEachLanguage() {

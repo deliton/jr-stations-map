@@ -152,10 +152,11 @@ struct PlaceCard: View {
     }
 
     @ViewBuilder private var picture: some View {
+        let empty = EmptyPhoto(icon: place.category.icon, size: Size.hub)
         if let photo = place.photo {
-            CachedPhoto(photo: photo)
+            CachedPhoto(photo: photo, fallback: empty)
         } else {
-            EmptyPhoto(icon: place.category.icon, size: Size.hub)
+            empty
         }
     }
 

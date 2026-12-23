@@ -127,7 +127,9 @@ struct HostedScreenTests {
             sourceURL: nil
         )
         let window = try Host.show(
-            Self.screen(CachedPhoto(photo: photo).frame(width: 100, height: 100), store: nil, photos: photos))
+            Self.screen(
+                CachedPhoto(photo: photo, fallback: EmptyPhoto(icon: .train, size: 20)).frame(width: 100, height: 100),
+                store: nil, photos: photos))
         try await Host.settle()
         #expect(await photos.entry(for: url)?.downloads == 1)
         window.isHidden = true

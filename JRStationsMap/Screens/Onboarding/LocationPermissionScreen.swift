@@ -64,19 +64,15 @@ struct LocationPermissionScreen: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             .reveal(order: 1, isAnimated: isAnimated)
-            VStack(spacing: Space.pt10) {
-                JRButton(title: "現在地を使う", icon: .navigate, kind: .ctaLight, action: useLocation)
-                    .accessibilityIdentifier("onboarding.useLocation")
-                JRButton(title: "地図だけ見る", kind: .ctaOutline, action: onDone)
-                    .accessibilityIdentifier("onboarding.browse")
-            }
-            .reveal(order: 2, isAnimated: isAnimated)
+            JRButton(title: "つづける", kind: .ctaLight, action: askForLocation)
+                .accessibilityIdentifier("onboarding.continue")
+                .reveal(order: 2, isAnimated: isAnimated)
         }
         .padding(.horizontal, Space.pt24)
         .padding(.bottom, Space.pt40)
     }
 
-    func useLocation() {
+    func askForLocation() {
         location?.request()
         onDone()
     }

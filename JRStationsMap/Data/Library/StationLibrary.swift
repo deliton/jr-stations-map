@@ -52,7 +52,6 @@ actor StationLibrary: StationStore {
             return DatasetInfo(
                 schemaVersion: try database.userVersion,
                 fetchedOn: meta["fetched_on"],
-                attribution: meta["attribution"],
                 stationCount: try count("SELECT COUNT(*) FROM station WHERE status = 'open' AND parent_id IS NULL"),
                 placeCount: try count("SELECT COUNT(*) FROM place")
             )

@@ -108,20 +108,18 @@ struct PlaceDataTests {
         #expect((PlaceDetail.website(text) != nil) == isSite)
     }
 
-    @Test func creditsComeFromTheBundledAttribution() async throws {
-        let dataset = try await StationLibrary.bundled().dataset()
-        #expect(dataset.credits.map(\.subject).contains("Line shapes"))
-        #expect(dataset.credits.allSatisfy { !$0.source.isEmpty && !$0.source.hasSuffix(".") })
-    }
-
-    @Test func creditsKeepSentencesWithoutASubject() {
-        let info = DatasetInfo(
-            schemaVersion: 4, fetchedOn: nil, attribution: "Maps: OpenStreetMap contributors, ODbL. Thanks to all. ",
-            stationCount: 0, placeCount: 0
-        )
-        #expect(info.credits.map(\.subject) == ["Maps", ""])
-        #expect(info.credits.map(\.source) == ["OpenStreetMap contributors, ODbL", "Thanks to all"])
-        let empty = DatasetInfo(schemaVersion: 4, fetchedOn: nil, attribution: nil, stationCount: 0, placeCount: 0)
-        #expect(empty.credits.isEmpty)
+    @Test func theAboutScreenNamesEverySourceOfTheBundledData() throws {
+        let database = try SQLiteConnection(url: StationDatabase.bundledURL(in: .main))
+        let attribution = try database.rows(
+            "SELECT value FROM dataset_meta WHERE key = 'attribution'", row: { $0.text(0) }
+        ).joined()
+        let licenses = try database.rows("SELECT DISTINCT license FROM text_source", row: { $0.text(0) })
+        let sentences = attribution.components(separatedBy: ". ").compactMap { $0.components(separatedBy: ": ").first }
+        let credits = DataSource.allCases.map(\.credit)
+        #expect(!sentences.isEmpty && !licenses.isEmpty)
+        for license in licenses {
+            #expect(credits.contains { $0.value.english.contains(license) }, "\(license)")
+        }
+        #expect(sentences.count == credits.count - 1, "\(sentences)")
     }
 }

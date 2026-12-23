@@ -12,7 +12,6 @@ struct StationLibraryTests {
         #expect(info.schemaVersion >= 3)
         #expect(info.stationCount > 4000)
         #expect(info.fetchedOn != nil)
-        #expect(info.attribution?.contains("Wikidata") == true)
         #expect(info.schemaVersion >= 4)
         #expect(info.hasPlaces)
     }

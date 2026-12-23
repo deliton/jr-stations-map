@@ -17,7 +17,8 @@ Rules every screen follows. The tests named here enforce them where a test can.
 - Fixed heights are minimum heights: `.frame(minHeight:)`, never `.frame(height:)`, on anything that holds text. Buttons wrap to two lines instead of truncating.
 - At accessibility sizes (`dynamicTypeSize.isAccessibilitySize`) side-by-side layouts stack: `StatGrid`, `KeyValueList`, and the onboarding screen, which drops its decorative map and scrolls. Use `AnyLayout(VStackLayout(...))` against `AnyLayout(HStackLayout(...))` so the children keep their identity.
 - `FlowLayout` proposes the row width to each item, so a long name wraps instead of running off the screen.
-- `LargeTextPreviews.swift` renders components, the map sheet, onboarding and the station screen at `.accessibility3`. Its snapshot references show how they lay out. Add a `Large text · ...` preview for each new screen.
+- The sheets over the map take at most three quarters of the screen (`SheetPull.tallest`). At accessibility sizes their content scrolls (`SheetScroll`), and the town sheet keeps its title and close button above the part that scrolls. A pull down inside that text closes the sheet only when the text is at its top; anywhere else it scrolls. The bar at the top always pulls the sheet.
+- `LargeTextPreviews.swift` renders components, the map sheets, onboarding and the station screen at `.accessibility3`, and the map sheets also at the largest size. Its snapshot references show how they lay out. Add a `Large text · ...` preview for each new screen.
 
 ## VoiceOver
 
@@ -63,4 +64,4 @@ The script also writes `fonts/NotoSansJP-coverage.txt`, the code points both ful
 ## Offline
 
 - Stations, lines, places, history and search come from the bundled SQLite database and work with no network.
-- Photos come from Wikimedia Commons through `PhotoStore`. A saved photo shows straight from the device while it is fresh. When it is out of date and the download fails (offline), the saved copy still shows. A photo never downloaded shows the placeholder.
+- Photos come from Wikimedia Commons through `PhotoStore`. A saved photo shows straight from the device while it is fresh. When it is out of date and the download fails (offline), the saved copy still shows. A photo never downloaded shows the placeholder with the icon of its place, and is tried again when the connection comes back or the person returns to the app (`PhotoRetry`).

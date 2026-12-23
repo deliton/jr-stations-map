@@ -14,34 +14,42 @@ extension EnvironmentValues {
 
 struct CachedPhoto: View {
     let photo: Photo?
+    let fallback: EmptyPhoto
     @Environment(\.photoStore) private var store
     @Environment(\.loadedPhotos) private var loadedPhotos
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var image: UIImage?
+    @Environment(PhotoRetry.self) private var retry: PhotoRetry?
+    @State private var loader: PhotoLoader
+
+    init(photo: Photo?, fallback: EmptyPhoto) {
+        self.photo = photo
+        self.fallback = fallback
+        _loader = State(initialValue: PhotoLoader())
+    }
 
     var body: some View {
         PhotoPlaceholder()
             .overlay {
-                if let image = image ?? photo.flatMap({ loadedPhotos[$0.url] }) {
+                if let image = loader.image ?? photo.flatMap({ loadedPhotos[$0.url] }) {
                     Image(uiImage: image)
                         .resizable()
                         .scaledToFill()
                         .allowsHitTesting(false)
                         .accessibilityHidden(true)
                         .transition(.opacity)
+                } else if loader.hasFailed {
+                    fallback.transition(.opacity)
                 }
             }
             .clipped()
             .accessibilityIdentifier("photo")
-            .task(id: photo?.url) { await load() }
+            .task(id: attempt) {
+                await loader.load(
+                    photo?.url, from: store, animation: Motion.respecting(reduceMotion, Motion.fade))
+            }
     }
 
-    private func load() async {
-        guard let url = photo?.url, let store, let data = try? await store.data(for: url),
-            let loaded = await UIImage(data: data)?.byPreparingForDisplay(), !Task.isCancelled
-        else { return }
-        withAnimation(Motion.respecting(reduceMotion, Motion.fade)) {
-            image = loaded
-        }
+    private var attempt: String {
+        "\(retry?.round ?? 0) \(photo?.url.absoluteString ?? "")"
     }
 }

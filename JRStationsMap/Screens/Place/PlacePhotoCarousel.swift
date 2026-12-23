@@ -56,7 +56,7 @@ struct PlacePhotoCarousel: View {
                 .accessibilityIdentifier("place.photos")
                 .contentShape(.accessibility, Rectangle())
             if photos.count > 1 {
-                PlacePhotoThumbs(photos: photos, selection: pageBinding)
+                PlacePhotoThumbs(photos: photos, icon: emptyIcon, selection: pageBinding)
             }
         }
     }
@@ -65,7 +65,7 @@ struct PlacePhotoCarousel: View {
         if photos.isEmpty {
             EmptyPhoto(icon: emptyIcon, size: Size.emptyPhotoIcon)
         } else {
-            PhotoPages(photos: photos, selection: pageBinding)
+            PhotoPages(photos: photos, selection: pageBinding, icon: emptyIcon)
         }
     }
 
@@ -94,6 +94,7 @@ struct PlacePhotoCarousel: View {
 
 struct PlacePhotoThumbs: View {
     let photos: [Photo]
+    let icon: ImageResource
     @Binding var selection: Int
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -102,8 +103,10 @@ struct PlacePhotoThumbs: View {
             ScrollView(.horizontal) {
                 HStack(spacing: Space.pt8) {
                     ForEach(Array(photos.enumerated()), id: \.element.id) { index, photo in
-                        PlacePhotoThumb(photo: photo, index: index, total: photos.count, selection: $selection)
-                            .id(index)
+                        PlacePhotoThumb(
+                            photo: photo, icon: icon, index: index, total: photos.count, selection: $selection
+                        )
+                        .id(index)
                     }
                 }
                 .padding(.horizontal, Space.pt16)
@@ -123,6 +126,7 @@ struct PlacePhotoThumbs: View {
 
 struct PlacePhotoThumb: View {
     let photo: Photo
+    let icon: ImageResource
     let index: Int
     let total: Int
     @Binding var selection: Int
@@ -131,7 +135,7 @@ struct PlacePhotoThumb: View {
 
     var body: some View {
         Button(action: select) {
-            CachedPhoto(photo: photo)
+            CachedPhoto(photo: photo, fallback: EmptyPhoto(icon: icon, size: Size.iconLG))
                 .frame(width: Self.size.width, height: Self.size.height)
                 .clipShape(RoundedRectangle(cornerRadius: Radius.pt10, style: .continuous))
                 .selectionRing(isSelected)

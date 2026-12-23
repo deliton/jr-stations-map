@@ -44,4 +44,35 @@ final class MapSheetUITests: XCTestCase {
         app.buttons["map.area.close"].tap()
         XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 5))
     }
+
+    @MainActor
+    func testWithLargeTextTheTownFactScrollsUnderItsCloseButton() throws {
+        let app = AppLaunch.app()
+        app.launchArguments += ["-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXL"]
+        app.launch()
+
+        let chip = app.buttons["map.area.chip"]
+        XCTAssertTrue(chip.waitForExistence(timeout: 30))
+        chip.tap()
+        let area = AppLaunch.element(in: app, "map.area")
+        XCTAssertTrue(area.waitForExistence(timeout: 5))
+        let toggle = app.buttons["screenCredits.toggle"]
+        for _ in 0..<5 where !toggle.isHittable {
+            area.swipeUp()
+        }
+        toggle.tap()
+        let source = AppLaunch.element(in: app, "credit.text")
+        XCTAssertTrue(source.waitForExistence(timeout: 5))
+        for _ in 0..<5 where source.frame.maxY > area.frame.maxY {
+            area.swipeUp()
+        }
+        XCTAssertLessThanOrEqual(source.frame.maxY, area.frame.maxY)
+        XCTAssertLessThan(area.frame.height, app.frame.height * 0.8)
+        AppLaunch.attach(app, named: "Area fact sheet with large text", to: self)
+
+        let close = app.buttons["map.area.close"]
+        XCTAssertTrue(close.isHittable)
+        close.tap()
+        XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 5))
+    }
 }

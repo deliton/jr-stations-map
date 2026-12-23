@@ -24,6 +24,7 @@ final class SheetPull {
     static let flick: CGFloat = 800
     static let flickTravel: CGFloat = 24
     static let fade: CGFloat = 160
+    static let tallest: CGFloat = 0.75
 
     private(set) var travel: CGFloat
     private(set) var isOpening = false
@@ -34,6 +35,7 @@ final class SheetPull {
         self.travel = travel
     }
 
+    var ceiling: CGFloat { full > 0 ? full * Self.tallest : .infinity }
     var room: CGFloat { max(full - rest, 0) }
     var lift: CGFloat { min(max(travel, 0), room) }
     var drop: CGFloat { min(max(-travel, 0), rest) }
