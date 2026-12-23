@@ -1,6 +1,7 @@
 import math
 import re
 from collections import Counter, defaultdict, deque
+from itertools import pairwise
 
 import line_rules
 import popular
@@ -204,6 +205,23 @@ def order_graph(graph: dict[str, set[str]], coords: dict[str, tuple[float, float
     return [{**row, "seq": seq} for seq, row in enumerate(rows, start=1)]
 
 
+def held(rows: list[dict]) -> set[frozenset]:
+    groups: dict[str | None, list[str]] = defaultdict(list)
+    for row in rows:
+        groups[row["branch"]].append(row["station"])
+    junctions = [key for key in groups if key and not key.startswith("part-")]
+    inside = {frozenset(pair) for chain in groups.values() for pair in pairwise(chain)}
+    return inside | {frozenset((key, groups[key][0])) for key in junctions}
+
+
+def links(rows: list[dict], graph: dict[str, set[str]], loop: bool = False) -> list[list[str]]:
+    pairs = {frozenset((a, b)) for a, neighbours in graph.items() for b in neighbours} - held(rows)
+    if loop:
+        main = [row["station"] for row in rows if row["branch"] is None]
+        pairs.discard(frozenset((main[0], main[-1])))
+    return sorted(sorted(pair) for pair in pairs)
+
+
 def longest_run(numbers: list[list[str]], wanted: str) -> int:
     best = run = 0
     for station in numbers:
@@ -299,7 +317,8 @@ def derive(
             graph = main_piece(graph)
         if line_id in items:
             line = line_record(items[line_id], operator, order_graph(graph, coords), codes)
-            lines.append({**line, "loop": is_loop(line, graph)})
+            loops = is_loop(line, graph)
+            lines.append({**line, "loop": loops, "links": links(line["stations"], graph, loops)})
     lines, missing = popular.apply(lines, definitions, popular.Network(graphs, coords, codes, items))
     lines = [line_rules.colored(line, rules) for line in lines if line_rules.keep(line, items, rules)]
     lines = covered(with_symbols(under_parents(lines, stations, usable)))
@@ -415,7 +434,8 @@ def moved(line: dict, parent_of: dict[str, str]) -> dict:
         }
         for section in line["sections"]
     ]
-    return {"stations": rows, "sections": sections}
+    pairs = [sorted(parent_of.get(station, station) for station in pair) for pair in line.get("links", ())]
+    return {"stations": rows, "sections": sections, "links": pairs}
 
 
 def line_record(item: dict, operator: str, ordered: list[dict], codes: dict[str, dict]) -> dict:
