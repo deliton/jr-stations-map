@@ -73,7 +73,7 @@ struct MapHomeTests {
         let model = MapSelectionModel(store: try StationLibrary.bundled())
         await model.pick("Q801046")
         #expect(model.selection?.hasPlaces == true)
-        await model.pick("Q1042474")
+        await model.pick("Q7813757")
         #expect(model.selection?.hasPlaces == false)
         let empty = MapSelectionModel(store: FakeStationStore(town: nil))
         await empty.pick("Q801046")
