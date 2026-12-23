@@ -66,6 +66,10 @@ struct LocalizationTests {
         #expect(bundle.localizedString(forKey: "日本駅マップ", value: "missing", table: nil) == splash)
     }
 
+    @Test func theAppHasTheIdentifierTheStoreWillKeep() {
+        #expect(Bundle.main.bundleIdentifier == "com.delitonjunior.JapanStationMap")
+    }
+
     @Test(arguments: [(1, "1 term"), (6, "6 terms")])
     func glossaryCountIsPluralInEnglish(count: Int, expected: String) throws {
         #expect(try AppStrings.format("%lld語", language: "en", count) == expected)
