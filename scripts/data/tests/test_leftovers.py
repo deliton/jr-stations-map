@@ -1,14 +1,17 @@
 import json
+import re
 import sqlite3
 import unittest
 from pathlib import Path
 
 import build_db
+import gallery
 import line_rules
 import lines
 import missing
 import refresh
 import station_rules
+import text_fix
 import transfers
 import wikidata
 
@@ -211,6 +214,26 @@ class BundledDataTests(unittest.TestCase):
         used = {row["station_id"] for row in links} | {row["via_station_id"] for row in links if row["via_station_id"]}
         hidden = sorted(self.stations[sid]["name_ja"] for sid in used if not refresh.is_shown(self.stations[sid]))
         self.assertEqual(hidden, [])
+
+    def test_no_place_shows_a_theme_park_miniature(self) -> None:
+        photos = json.loads((DATA / "place_photos.json").read_text(encoding="utf-8"))
+        found = [(row["owner_id"], row["file"]) for row in photos if re.search(gallery.MINIATURES, row["file"])]
+        self.assertEqual(found, [])
+
+    def test_every_timeline_event_has_an_english_text(self) -> None:
+        untranslated = []
+        for path in sorted((DATA / "text").glob("*/*.json")):
+            record = json.loads(path.read_text(encoding="utf-8"))
+            events = record.get("timeline") or [] if record["status"] == "ai" else []
+            untranslated += [(path.stem, event["year"]) for event in events if not event["en"]]
+        self.assertEqual(untranslated, [])
+
+    def test_every_text_correction_reached_its_file(self) -> None:
+        for correction in text_fix.load(DATA / "text" / "corrections.json"):
+            record = json.loads(
+                next((DATA / "text").glob(f"*/{correction['target']}.json")).read_text(encoding="utf-8")
+            )
+            self.assertIn(correction["id"], record["corrected"])
 
     def test_the_database_holds_no_signal_station(self) -> None:
         connection = sqlite3.connect(f"file:{DATABASE}?mode=ro", uri=True)
