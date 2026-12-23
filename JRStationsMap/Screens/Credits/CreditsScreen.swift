@@ -37,6 +37,12 @@ struct CreditsShell: View {
                     .jrTextStyle(.body)
                     .foregroundStyle(Color(.textSecondary))
                 KeyValueList(rows: Self.rows(for: dataset))
+                Text("本アプリは個人が開発した非公式アプリです。JR各社とは関係ありません。")
+                    .jrTextStyle(.caption)
+                    .foregroundStyle(Color(.textSecondary))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.top, Space.pt8)
+                    .accessibilityIdentifier("about.unofficial")
             }
             .padding(.horizontal, Space.pt16)
             .padding(.top, 64)

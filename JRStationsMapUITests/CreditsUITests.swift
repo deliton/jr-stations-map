@@ -20,6 +20,7 @@ final class CreditsUITests: XCTestCase {
             XCTAssertTrue(link.isHittable, page.value)
             XCTAssertEqual(link.label, page.key)
         }
+        XCTAssertTrue(app.staticTexts["about.unofficial"].exists)
         AppLaunch.attach(app, named: "Credits", to: self)
 
         app.buttons["screen.back"].tap()

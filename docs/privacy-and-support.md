@@ -23,4 +23,4 @@ In the app, the button beside the search bar on the map opens "About this app" (
 1. In the repository settings, under Pages, set the source to GitHub Actions. This is needed once.
 2. Under Actions, open "Publish pages" and run it on `main`.
 
-Run it again after a change to the pages. Renaming the repository changes the address, and GitHub does not redirect the old one: publish after the name of the app is settled, or put a custom domain on Pages.
+Run it again after a change to the pages. The address follows the name of the repository, and GitHub does not redirect it after a rename. If the app gets a new name, rename the repository first, update `AppPage.site` and the names in the pages, and publish after that.
