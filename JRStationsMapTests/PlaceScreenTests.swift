@@ -50,6 +50,15 @@ struct PlaceScreenTests {
         #expect(PlaceFacts.foundedLabel(category) == LocalizedStringKey(label))
     }
 
+    @Test func aPlaceAcrossTheWaterSaysFerryAndNotWalk() {
+        let ferry = PlaceStation(station: StationSample.kyotoSummary, walkMinutes: 0, ferryMinutes: 10)
+        #expect(PlaceFacts.trip(from: ferry).id == "ferry")
+        #expect(PlaceFacts.access(ferry).english == "About 10 min by ferry from the pier near Kyōto Station.")
+        let walk = PlaceStation(station: StationSample.kyotoSummary, walkMinutes: 15)
+        #expect(PlaceFacts.trip(from: walk).id == "walk")
+        #expect(PlaceFacts.access(walk).english == "About 15 min walk from Kyōto Station.")
+    }
+
     @Test func statsShowTheYearTheHeightAndTheWalk() {
         let stats = PlaceFacts.stats(for: PlaceSample.toji)
         #expect(stats.map(\.id) == ["founded", "height", "walk"])

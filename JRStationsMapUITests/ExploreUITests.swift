@@ -109,6 +109,21 @@ final class ExploreUITests: XCTestCase {
     }
 
     @MainActor
+    func testAnIslandIsAFerryAwayAndNotAWalk() throws {
+        let app = openExplore(of: "Q875417")
+        let shrine = app.buttons["placeCard.Q191763"]
+        XCTAssertTrue(shrine.waitForExistence(timeout: 5))
+        reveal(shrine, in: app)
+        XCTAssertTrue(shrine.label.contains("10 min by ferry"), shrine.label)
+        AppLaunch.attach(app, named: "Miyajimaguchi by ferry", to: self)
+        shrine.tap()
+        XCTAssertTrue(AppLaunch.element(in: app, "place.Q191763").waitForExistence(timeout: 10))
+        let station = app.buttons["place.station.Q875417"]
+        reveal(station, in: app)
+        XCTAssertTrue(station.label.contains("10 min by ferry"), station.label)
+    }
+
+    @MainActor
     func testAStationWithNothingInReachSaysSo() throws {
         let app = openExplore(of: "Q7813757")
         XCTAssertTrue(AppLaunch.element(in: app, "explore.empty").waitForExistence(timeout: 5))

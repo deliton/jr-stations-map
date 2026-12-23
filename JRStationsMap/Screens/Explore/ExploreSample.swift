@@ -10,7 +10,7 @@ enum ExploreSample {
         let walk: Int
     }
 
-    static func place(_ entry: Entry, stops: Int? = nil, via: LocalizedText? = nil) -> PlaceSummary {
+    static func place(_ entry: Entry, stops: Int? = nil, via: LocalizedText? = nil, ferry: Int? = nil) -> PlaceSummary {
         PlaceSummary(
             id: entry.id,
             category: entry.category,
@@ -19,7 +19,8 @@ enum ExploreSample {
             meters: entry.meters,
             walkMinutes: entry.walk,
             stops: stops,
-            via: via
+            via: via,
+            ferryMinutes: ferry
         )
     }
 
@@ -71,6 +72,20 @@ enum ExploreSample {
 
     static var outings: [PlaceSummary] {
         matsuzaki.map { place($0) }
+    }
+
+    static let miyajima = [
+        Entry(
+            id: "Q191763", category: "shrine", japanese: "厳島神社", english: "Itsukushima Shrine", meters: 2398, walk: 0
+        ),
+        Entry(
+            id: "Q6764196", category: "leisure", japanese: "宮島水族館", english: "Miyajima Public Aquarium",
+            meters: 2745, walk: 0
+        ),
+    ]
+
+    static var byFerry: [PlaceSummary] {
+        miyajima.map { place($0, ferry: 10) }
     }
 
     static var oneCategory: [PlaceSummary] {

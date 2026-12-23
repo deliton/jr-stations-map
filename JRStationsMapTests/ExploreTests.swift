@@ -78,7 +78,16 @@ struct ExploreTests {
         #expect(Place.note(for: ExploreSample.place(ExploreSample.tofukuji, stops: 1)) == nil)
     }
 
+    @Test func aFerryShowsTheCrossingAndNoWalk() throws {
+        let shrine = try #require(ExploreCatalog(places: ExploreSample.byFerry).places.first)
+        #expect(shrine.distances == [.ferry(minutes: 10)])
+        #expect(shrine.note == nil)
+        #expect(shrine.icon == .ferry)
+    }
+
     @Test func onlyStopsCountAsARide() {
+        #expect(!TravelDistance.ferry(minutes: 10).isRide)
+        #expect(!TravelDistance.stops(1).isFerry)
         #expect(TravelDistance.stops(1).isRide)
         #expect(!TravelDistance.walk(minutes: 3).isRide)
         #expect(!TravelDistance.inStation.isRide)

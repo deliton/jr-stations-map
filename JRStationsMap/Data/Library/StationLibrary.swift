@@ -9,6 +9,7 @@ enum LibraryKey: Hashable {
     case line(String)
     case network(Int)
     case placeColumns
+    case nearbyColumns
     case search(String)
     case nearest(Coordinate, Int)
 }

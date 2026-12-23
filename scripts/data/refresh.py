@@ -94,12 +94,16 @@ def line_counts(lines_of_operator: list[dict], shaped: set[str]) -> dict[str, in
     }
 
 
+def on_foot(row: dict) -> bool:
+    return not row["stops"] and row["walk_min"] is not None
+
+
 def place_counts(stations: list[dict], links: list[dict], categories: dict[str, str]) -> dict[str, int]:
     shown = {s["id"] for s in stations if is_shown(s)}
     linked = {row["station_id"] for row in links} & shown
     result = {"shown_with_places": len(linked)}
     for category in ("food", "view"):
-        near = {row["station_id"] for row in links if categories[row["place_id"]] == category and not row["stops"]}
+        near = {row["station_id"] for row in links if categories[row["place_id"]] == category and on_foot(row)}
         result[f"shown_with_{category}_walk"] = len(near & shown)
     return result
 

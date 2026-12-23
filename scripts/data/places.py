@@ -1,5 +1,6 @@
 import admin
 import coast
+import ferries
 import gallery
 import nearby
 import osm
@@ -258,7 +259,7 @@ def kept(place: dict) -> dict:
 def outings_near(found: list[dict], shown: list[dict], known: list[dict], request) -> list[dict]:
     taken = {place["qid"] for place in known}
     more = [place for place in found if place["tier"] and place["id"] not in taken]
-    near = nearby.in_reach(shown, more, known)
+    near = nearby.in_reach([*shown, *ferries.landings(ferries.load())], more, known)
     articles = wikipedia.articles({place["article"] for place in near if place["article"]}, request)
     return outings.checked(near, articles, [place for place in known if place["category"] == "castle"])
 
@@ -277,7 +278,7 @@ def collect(
 ) -> dict[str, list[dict]]:
     candidates = candidates_of(shown, request)
     over_water = coast.over_water(nearby.new_walks(shown, candidates), land()) if land else frozenset()
-    links = nearby.link(shown, lines, candidates, over_water)
+    links = nearby.link(shown, lines, candidates, over_water, ferries.load())
     linked = {row["place_id"] for row in links}
     places = with_city([place for place in candidates if place["id"] in linked], request or request_json)
     photos = gallery.collect(places, gallery.PLACE, request, previous)

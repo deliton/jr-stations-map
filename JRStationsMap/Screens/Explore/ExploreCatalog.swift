@@ -35,6 +35,9 @@ extension Place {
         if let stops = summary.stops {
             return [.stops(stops)]
         }
+        if let minutes = summary.ferryMinutes {
+            return [.ferry(minutes: minutes)]
+        }
         return [.walk(minutes: summary.walkMinutes), .meters(Double(summary.meters))]
     }
 

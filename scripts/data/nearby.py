@@ -186,31 +186,52 @@ def link_row(station: str, place: dict, metres: int, ride: tuple[str | None, int
     }
 
 
+def ferry_row(station: str, place: dict, ferry: dict, context: dict, rank: int) -> dict:
+    metres = round(distance_km(context["coords"][station], (place["lat"], place["lon"])) * 1000)
+    return link_row(station, place, metres, (None, None), rank) | {"walk_min": None, "ferry_min": ferry["minutes"]}
+
+
+def crossings(station: str, context: dict) -> list[dict]:
+    ferry = context["ferries"].get(station)
+    if ferry is None:
+        return []
+    found = within((ferry["lat"], ferry["lon"]), context["cells"], ferry["radius_m"])
+    return [place for _, place in filled(found, MAX_WALK)]
+
+
 def ids(walks: list[tuple[int, dict]]) -> set[str]:
     return {place["id"] for _, place in walks}
 
 
-def chosen_for(station: str, context: dict) -> tuple[list[tuple[int, dict]], list[tuple]]:
-    walks = walkable(station, context)
-    trips = rides(station, context, ids(walks))
-    if walks or trips:
+def chosen_for(station: str, context: dict, across: set[str]) -> tuple[list[tuple[int, dict]], list[tuple]]:
+    walks = [found for found in walkable(station, context) if found[1]["id"] not in across]
+    trips = rides(station, context, ids(walks) | across)
+    if walks or trips or across:
         return walks, trips
     walks = far_walks(station, context)
     return walks, rides(station, context, ids(walks), NEXT_STATION, listed_at_a_stop)
 
 
 def station_links(station: str, context: dict) -> list[dict]:
-    walks, trips = chosen_for(station, context)
+    across = crossings(station, context)
+    walks, trips = chosen_for(station, context, {place["id"] for place in across})
     rows = [link_row(station, place, metres, (None, None), rank) for rank, (metres, place) in enumerate(walks, 1)]
+    for place in across:
+        rows.append(ferry_row(station, place, context["ferries"][station], context, len(rows) + 1))
     for hops, metres, via, place in trips:
         rows.append(link_row(station, place, metres, (via, hops), len(rows) + 1))
     return rows
 
 
 def link(
-    stations: list[dict], lines: list[dict], places: list[dict], over_water: frozenset[tuple[str, str]] = frozenset()
+    stations: list[dict],
+    lines: list[dict],
+    places: list[dict],
+    over_water: frozenset[tuple[str, str]] = frozenset(),
+    ferries: dict[str, dict] | None = None,
 ) -> list[dict]:
     coords = {station["id"]: (station["lat"], station["lon"]) for station in stations}
     context = {"coords": coords, "cells": grid(places), "graph": neighbours(lines), "over_water": over_water}
+    context["ferries"] = ferries or {}
     rows = [row for station in sorted(coords) for row in station_links(station, context)]
     return sorted(rows, key=lambda row: (row["station_id"], row["rank"]))

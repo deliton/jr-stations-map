@@ -15,6 +15,7 @@ struct PlaceDataTests {
         #expect(place.meters == 1200)
         #expect(place.walkMinutes == 15)
         #expect(place.stops == nil)
+        #expect(place.ferryMinutes == nil)
         #expect(try await library.dataset().placeCount == 1)
     }
 
@@ -39,6 +40,15 @@ struct PlaceDataTests {
         let inari = try #require(nearby.first { $0.id == "Q714828" })
         #expect(inari.stops == 2)
         #expect(inari.via?.english == "Inari Station")
+    }
+
+    @Test func miyajimaIsAFerryAwayFromItsStation() async throws {
+        let library = try StationLibrary.bundled()
+        let shrine = try #require(try await library.places(near: "Q875417").first { $0.id == "Q191763" })
+        #expect(shrine.ferryMinutes == 10)
+        #expect(shrine.stops == nil)
+        let place = try #require(try await library.place(id: "Q191763"))
+        #expect(place.stations.map(\.ferryMinutes) == [10])
     }
 
     @Test(arguments: [true, false])

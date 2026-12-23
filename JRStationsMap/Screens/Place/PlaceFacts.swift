@@ -70,9 +70,16 @@ enum PlaceFacts {
             stats.append(Stat(id: "height", label: "高さ", value: .distance(.meters(height))))
         }
         if let nearest = content.stations.first?.link {
-            stats.append(Stat(id: "walk", label: "駅から徒歩", value: .distance(.walk(minutes: nearest.walkMinutes))))
+            stats.append(trip(from: nearest))
         }
         return stats
+    }
+
+    static func trip(from link: PlaceStation) -> Stat {
+        if let minutes = link.ferryMinutes {
+            return Stat(id: "ferry", label: "駅からフェリー", value: .distance(.walk(minutes: minutes)))
+        }
+        return Stat(id: "walk", label: "駅から徒歩", value: .distance(.walk(minutes: link.walkMinutes)))
     }
 
     static func paragraphs(of text: LocalizedText) -> [LocalizedText] {
@@ -102,6 +109,12 @@ enum PlaceFacts {
 
     static func access(_ link: PlaceStation) -> LocalizedText {
         let name = link.station.name
+        if let minutes = link.ferryMinutes {
+            return LocalizedText(
+                japanese: "\(name.japanese)近くの桟橋からフェリーで約\(minutes)分。",
+                english: "About \(minutes) min by ferry from the pier near \(name.english)."
+            )
+        }
         return LocalizedText(
             japanese: "\(name.japanese)から徒歩約\(link.walkMinutes)分。",
             english: "About \(link.walkMinutes) min walk from \(name.english)."

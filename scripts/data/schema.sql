@@ -1,4 +1,4 @@
-PRAGMA user_version = 8;
+PRAGMA user_version = 9;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -162,10 +162,12 @@ CREATE TABLE station_place (
     station_id TEXT NOT NULL REFERENCES station (id),
     place_id TEXT NOT NULL REFERENCES place (id),
     distance_m INTEGER NOT NULL,
-    walk_min INTEGER NOT NULL,
+    walk_min INTEGER,
     via_station_id TEXT REFERENCES station (id),
     stops INTEGER,
     rank INTEGER NOT NULL,
+    ferry_min INTEGER,
+    CHECK (walk_min IS NOT NULL OR ferry_min IS NOT NULL),
     PRIMARY KEY (station_id, place_id)
 );
 

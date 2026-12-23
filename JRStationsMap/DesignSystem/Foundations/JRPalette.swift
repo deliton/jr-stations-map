@@ -97,6 +97,7 @@ enum JRPalette {
         ("close", .close),
         ("eye", .eye),
         ("ferris-wheel", .ferrisWheel),
+        ("ferry", .ferry),
         ("food", .food),
         ("grid", .grid),
         ("line", .line),

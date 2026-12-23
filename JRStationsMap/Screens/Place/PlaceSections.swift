@@ -116,7 +116,7 @@ struct PlaceStationRow: View {
                         Text(name.counterpart(for: locale)).jrTextStyle(.jpResult).accessibilityHidden(true)
                     }
                     .foregroundStyle(Color(.ink))
-                    Text("\(PlaceFacts.lineSummary(item.lines).resolved(for: locale)) · 徒歩\(item.link.walkMinutes)分")
+                    trip
                         .jrTextStyle(.caption)
                         .foregroundStyle(Color(.textSecondary))
                 }
@@ -135,6 +135,14 @@ struct PlaceStationRow: View {
     }
 
     private var name: LocalizedText { item.link.station.name }
+
+    private var trip: Text {
+        let lines = PlaceFacts.lineSummary(item.lines).resolved(for: locale)
+        if let minutes = item.link.ferryMinutes {
+            return Text("\(lines) · フェリー\(minutes)分")
+        }
+        return Text("\(lines) · 徒歩\(item.link.walkMinutes)分")
+    }
 
     private var color: Color {
         item.lines.first.map { RailLine($0).color } ?? Color(.lineKyoto)

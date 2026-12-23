@@ -5,11 +5,16 @@ extension StationLibrary {
         try cached(.placeColumns) { try database.columns(of: "place") }
     }
 
+    func ferryColumn() throws -> String {
+        let columns = try cached(.nearbyColumns) { try database.columns(of: "station_place") }
+        return columns.contains("ferry_min") ? "sp.ferry_min" : "NULL"
+    }
+
     func loadPlaces(near stationID: String) throws -> [PlaceSummary] {
         let sql = """
             SELECT p.id, p.category, p.name_ja, p.name_en, p.lat, p.lon, sp.distance_m, sp.walk_min, sp.stops,
             v.name_ja, v.name_en, ph.id, ph.caption_ja, ph.caption_en, ph.url_960, ph.url_1920, ph.width, ph.height,
-            ph.author, ph.license, ph.source_url
+            ph.author, ph.license, ph.source_url, \(try ferryColumn())
             FROM station_place sp JOIN place p ON p.id = sp.place_id
             LEFT JOIN station v ON v.id = sp.via_station_id
             LEFT JOIN photo ph ON ph.owner_type = 'place' AND ph.owner_id = p.id
@@ -29,6 +34,7 @@ extension StationLibrary {
             walkMinutes: row.integer(7),
             stops: row.optionalInteger(8),
             via: row.optionalText(9).map { LocalizedText(japanese: $0, translation: row.optionalText(10)) },
+            ferryMinutes: row.optionalInteger(21),
             photo: photo(in: row, from: 11)
         )
     }
@@ -83,12 +89,14 @@ extension StationLibrary {
 
     func stations(nearPlace id: String) throws -> [PlaceStation] {
         let sql = """
-            SELECT \(Self.stationColumns), sp.walk_min FROM station_place sp
+            SELECT \(Self.stationColumns), sp.walk_min, \(try ferryColumn()) FROM station_place sp
             JOIN station s ON s.id = sp.station_id WHERE sp.place_id = ?1 AND sp.via_station_id IS NULL
             ORDER BY sp.distance_m, s.id LIMIT 3
             """
         return try database.rows(sql, [.text(id)]) { row in
-            PlaceStation(station: Self.summary(row, from: 0), walkMinutes: row.integer(8))
+            PlaceStation(
+                station: Self.summary(row, from: 0), walkMinutes: row.integer(8), ferryMinutes: row.optionalInteger(9)
+            )
         }
     }
 }

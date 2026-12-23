@@ -72,7 +72,7 @@ class PipelineTests(unittest.TestCase):
                 ("Q801551",),
             ],
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(8,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(9,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_search_finds_lines_by_reading_and_english(self) -> None:
@@ -261,7 +261,7 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(
             self.query("SELECT * FROM text_notice"), [(1, text_fixtures.NOTICE["ja"], text_fixtures.NOTICE["en"])]
         )
-        self.assertEqual(self.query("PRAGMA user_version"), [(8,)])
+        self.assertEqual(self.query("PRAGMA user_version"), [(9,)])
         self.assertEqual(build_db.check(self.data, self.database), [])
 
     def test_a_station_without_text_takes_the_text_of_its_company_item(self) -> None:

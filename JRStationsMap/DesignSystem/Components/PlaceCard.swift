@@ -75,7 +75,8 @@ struct Place: Identifiable, Hashable {
     var photo: Photo?
 
     var icon: ImageResource {
-        distances.contains(where: \.isRide) ? .train : .walker
+        if distances.contains(where: \.isFerry) { return .ferry }
+        return distances.contains(where: \.isRide) ? .train : .walker
     }
 
     static let nearKyoto: [Place] = [
