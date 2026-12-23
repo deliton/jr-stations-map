@@ -63,6 +63,9 @@ PLACE_ADMIN = {
 }
 
 
+COMMONS_ITEMS: list[dict] = []
+
+
 def class_bindings() -> list[dict]:
     rows = [
         {"class": entity(q), "name": {"value": label}, "links": {"value": "100"}} for label, q in CLASS_QIDS.items()
@@ -80,6 +83,8 @@ def answer(query: str) -> list[dict] | None:
         return class_bindings()
     if "hint:Query hint:optimizer" in query:
         return place_bindings(query)
+    if "?commonsPage" in query:
+        return COMMONS_ITEMS
     return None
 
 

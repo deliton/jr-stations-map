@@ -190,8 +190,8 @@ class SelectionTests(unittest.TestCase):
             {"file": "lead.jpg", "user": "bob"},
             {"file": "old.jpg", "user": "cy"},
         ]
-        self.assertEqual(gallery.ordered("lead.jpg", candidates), ["lead.jpg", "new1.jpg", "old.jpg", "new2.jpg"])
-        self.assertEqual(gallery.ordered(None, candidates[:2]), ["new1.jpg", "new2.jpg"])
+        self.assertEqual(gallery.ordered(["lead.jpg"], candidates), ["lead.jpg", "new1.jpg", "old.jpg", "new2.jpg"])
+        self.assertEqual(gallery.ordered([], candidates[:2]), ["new1.jpg", "new2.jpg"])
 
 
 class CollectTests(unittest.TestCase):
