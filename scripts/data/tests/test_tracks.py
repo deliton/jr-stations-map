@@ -1,7 +1,9 @@
 import json
+import math
 import tempfile
 import unittest
 from collections import defaultdict
+from itertools import pairwise
 from pathlib import Path
 from unittest import mock
 
@@ -185,6 +187,32 @@ class RouteTests(TrackCase):
         found = self.route(one, [*MAIN, section("東線", (19, 20), (21, 20))], alone)
         self.assertEqual(found.unreached, [("H", "N")])
 
+    def test_the_track_between_the_ends_of_two_branches_is_drawn(self) -> None:
+        sides = [
+            section("東線", (-1, 0), (-1, 10)),
+            section("東線", (-1, 10), (-1, 12)),
+            section("東線", (29, 0), (29, 10)),
+            section("東線", (29, 10), (29, 12)),
+        ]
+        top = section("東線", (-1, 12), (29, 12))
+        stands = [platform("P", "東線", (-1, 10), (-1, 12)), platform("Q", "東線", (29, 10), (29, 12))]
+        one = line("東線", "WHE", links=[["P", "Q"]])
+        one["stations"] += [{"station": "P", "branch": "H"}, {"station": "Q", "branch": "E"}]
+        places = [*STATIONS, station("P", -1, 11), station("Q", 29, 11)]
+        with_top, without = (
+            tracks.network([one], places, sections, [*PLATFORMS, *stands])
+            for sections in ([*MAIN, *sides, top], [*MAIN[:3], MAIN[5], *sides])
+        )
+        drawn = [with_top.rails.edges[index].points for index in with_top.seen["東線"]]
+        self.assertIn(tuple(top["points"]), drawn)
+        self.assertEqual(with_top.routes["東線"].unreached, [])
+        self.assertIn(("P", "Q"), without.routes["東線"].unreached)
+
+    def test_a_link_to_a_station_without_a_platform_draws_nothing(self) -> None:
+        plain, linked = (self.route(line("東線", "WHE", links=links), MAIN) for links in ([], [["E", "N"]]))
+        self.assertEqual(linked.edges, plain.edges)
+        self.assertEqual(linked.unreached, [])
+
     def test_a_loop_closes(self) -> None:
         ring = [section("東線", (31, 0), (31, 9), (-31, 9), (-31, 0))]
         found = tracks.network([line("東線", "WHE", loop=True)], STATIONS, MAIN + ring, PLATFORMS)
@@ -348,6 +376,11 @@ class BundledTrackTests(unittest.TestCase):
     DATA = Path(__file__).resolve().parents[3] / "data"
     CELL = 0.0002
     CROSSING = [(143.54931, 43.83951)]
+    STEP_M = 18
+    DETOUR = 2.0
+    SLACK_M = 1000
+    BETWEEN_BRANCHES = [("Q898571", "Q898787"), ("Q7497262", "Q843973"), ("Q5355514", "Q5356132")]
+    NOT_JOINED = {frozenset(("堂島", "広田")), frozenset(("三井野原", "出雲坂根")), frozenset(("若井", "窪川"))}
 
     @classmethod
     def read(cls, name: str) -> list[dict]:
@@ -370,9 +403,46 @@ class BundledTrackTests(unittest.TestCase):
     def dense(points: list[tuple[float, float]]) -> list[tuple[float, float]]:
         found = [points[0]]
         for a, b in zip(points, points[1:], strict=False):
-            steps = max(1, int(rails.metres(a, b) / 10))
+            steps = max(1, math.ceil(rails.metres(a, b) / 10))
             found += [(a[0] + (b[0] - a[0]) * i / steps, a[1] + (b[1] - a[1]) * i / steps) for i in range(1, steps + 1)]
         return found
+
+    def joined(self, start: dict, end: dict) -> bool:
+        first, last = ((row["lon"], row["lat"]) for row in (start, end))
+        goals, start_cells = ({cell for cell in self.beside(row) if cell in self.cells} for row in (end, start))
+        steps = (rails.metres(first, last) * self.DETOUR + self.SLACK_M) / self.STEP_M
+        seen, frontier = set(start_cells), start_cells
+        while frontier and steps > 0 and not seen & goals:
+            frontier = {cell for x, y in frontier for cell in self.square(x, y) if cell in self.cells} - seen
+            seen |= frontier
+            steps -= 1
+        return bool(seen & goals)
+
+    def beside(self, pin: dict) -> set[tuple[int, int]]:
+        points = self.dense([(pin["lon"], pin["lat"]), *decode(pin["link"] or "")])
+        return {cell for point in points for cell in self.square(*self.cell(point))}
+
+    @staticmethod
+    def square(x: int, y: int) -> set[tuple[int, int]]:
+        return {(x + dx, y + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1)}
+
+    def neighbours(self) -> set[tuple[str, str]]:
+        pairs = {tuple(pair) for one in self.read("lines") for pair in one.get("links", ())}
+        for one in self.read("lines"):
+            groups = defaultdict(list)
+            for row in one["stations"]:
+                groups[row["branch"]].append(row["station"])
+            pairs |= {tuple(sorted(pair)) for chain in groups.values() for pair in pairwise(chain)}
+        return {pair for pair in pairs if set(pair) <= set(self.pins)}
+
+    def test_neighbouring_stations_are_joined_by_track(self) -> None:
+        names = {row["id"]: row["name_ja"].removesuffix("駅") for row in self.read("stations")}
+        apart = {
+            frozenset((names[a], names[b]))
+            for a, b in self.neighbours() | set(self.BETWEEN_BRANCHES)
+            if not self.joined(self.pins[a], self.pins[b])
+        }
+        self.assertEqual(apart, self.NOT_JOINED)
 
     def around(self, point: tuple[float, float]) -> set[str]:
         x, y = self.cell(point)

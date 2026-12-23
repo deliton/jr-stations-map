@@ -147,6 +147,20 @@ def attach(station: str, junction: str, finder: Finder, route: Route) -> None:
     route.edges.update(found[node][2])
 
 
+def connect(line: dict, finder: Finder, route: Route) -> None:
+    for a, b in line.get("links", ()):
+        starts, goals = finder.platforms(a), finder.platforms(b)
+        if not starts or not goals:
+            continue
+        cap = distance_km(finder.point(a), finder.point(b)) + DETOUR_KM
+        found = finder.flood(dict.fromkeys(starts, 0.0), goals, cap)
+        if not found:
+            route.unreached.append((a, b))
+            continue
+        node = min(found, key=lambda goal: (found[goal][0], goal))
+        route.edges.update(found[node][2])
+
+
 def trace(line: dict, finder: Finder) -> Route:
     route = Route()
     groups: dict[str | None, list[str]] = defaultdict(list)
@@ -159,6 +173,7 @@ def trace(line: dict, finder: Finder) -> Route:
         if branch is not None and not branch.startswith("part-"):
             for station in chain:
                 attach(station, branch, finder, route)
+    connect(line, finder, route)
     if line["name_kind"] == "official":
         route.edges |= loops(line, finder, route)
     return route

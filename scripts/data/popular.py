@@ -127,6 +127,7 @@ def record(definition: dict, stations: list[str], network: Network) -> dict:
         "color": network.items.get(qid, {}).get("color"),
         "sections": sections,
         "stations": rows,
+        "links": [],
         "loop": definition["sections"][0]["from"] == definition["sections"][-1]["to"],
     }
 
