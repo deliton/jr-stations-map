@@ -31,9 +31,14 @@ struct PhotoRetryTests {
         #expect(retry.round == 1)
         retry.again()
         #expect(retry.round == 2)
+    }
+
+    @Test func watchingTheConnectionDoesNotAskForATryByItself() async throws {
+        let retry = PhotoRetry()
         retry.watch()
         retry.watch()
-        #expect(retry.round == 2)
+        try await Host.settle()
+        #expect(retry.round == 0)
     }
 
     @Test func comingBackToTheAppTriesTheMissingPhotosAgain() {

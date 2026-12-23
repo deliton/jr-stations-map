@@ -12,11 +12,6 @@ extension EnvironmentValues {
     }
 }
 
-struct PhotoRequest: Hashable {
-    let url: URL?
-    let round: Int
-}
-
 struct CachedPhoto: View {
     let photo: Photo?
     let fallback: EmptyPhoto
@@ -42,9 +37,13 @@ struct CachedPhoto: View {
             }
             .clipped()
             .accessibilityIdentifier("photo")
-            .task(id: PhotoRequest(url: photo?.url, round: retry?.round ?? 0)) {
+            .task(id: attempt) {
                 await loader.load(
                     photo?.url, from: store, animation: Motion.respecting(reduceMotion, Motion.fade))
             }
+    }
+
+    private var attempt: String {
+        "\(retry?.round ?? 0) \(photo?.url.absoluteString ?? "")"
     }
 }

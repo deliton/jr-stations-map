@@ -12,7 +12,9 @@ struct SheetHeightTests {
         #expect(pull.ceiling == .infinity)
         pull.full = 800
         #expect(pull.ceiling == 600)
-        let limit = HeightLimit(limit: 600, extra: 50)
+        var limit = HeightLimit(limit: 600)
+        limit.animatableData = 50
+        #expect(limit.animatableData == 50)
         #expect(limit.limited(ProposedViewSize(width: 393, height: 500)).height == 450)
         #expect(limit.limited(ProposedViewSize(width: 393, height: 800)).height == 600)
         #expect(limit.limited(ProposedViewSize(width: 393, height: nil)).height == 600)
