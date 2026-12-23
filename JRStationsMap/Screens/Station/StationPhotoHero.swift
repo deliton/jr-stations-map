@@ -12,7 +12,7 @@ struct StationPhotoHero: View {
     }
 
     var body: some View {
-        PhotoPages(photos: photos, selection: $current)
+        PhotoPages(photos: photos, selection: $current, icon: .train)
             .frame(height: 260 + stretch)
             .frame(maxWidth: .infinity)
             .clipped()

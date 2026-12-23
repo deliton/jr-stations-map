@@ -118,7 +118,7 @@ struct PlaceScreenTests {
     @Test func aThumbnailSelectsItsPhoto() {
         let selection = Box(0)
         let thumb = PlacePhotoThumb(
-            photo: PlaceSample.photos[3], index: 3, total: 5, selection: selection.binding)
+            photo: PlaceSample.photos[3], icon: .temple, index: 3, total: 5, selection: selection.binding)
         thumb.select()
         #expect(selection.value == 3)
     }

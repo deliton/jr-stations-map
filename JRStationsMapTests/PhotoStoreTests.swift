@@ -25,6 +25,10 @@ final class Server: @unchecked Sendable {
         lock.withLock { offline = true }
     }
 
+    func goOnline() {
+        lock.withLock { offline = false }
+    }
+
     func downloads(of url: URL) -> Int {
         lock.withLock { counts[url] ?? 0 }
     }

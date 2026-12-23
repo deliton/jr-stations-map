@@ -17,6 +17,7 @@ final class AppModel {
     private(set) var store: (any StationStore)?
     let router: Router
     let photos: PhotoStore
+    let photoRetry = PhotoRetry()
     let settings: AppSettings
     let splashHold: Duration
     let location: LocationModel

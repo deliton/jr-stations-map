@@ -16,7 +16,7 @@ struct FakeStationStore: StationStore {
     var onStation: @Sendable () async -> Void = {}
 
     func dataset() async throws -> DatasetInfo {
-        DatasetInfo(schemaVersion: 3, fetchedOn: nil, attribution: nil, stationCount: 1, placeCount: 0)
+        DatasetInfo(schemaVersion: 3, fetchedOn: nil, stationCount: 1, placeCount: 0)
     }
 
     func station(id: String) async throws -> StationDetail? {

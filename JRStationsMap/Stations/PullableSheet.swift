@@ -18,7 +18,7 @@ struct PullableSheet: ViewModifier {
     }
 
     func body(content: Content) -> some View {
-        content
+        HeightLimit(limit: pull.ceiling, extra: pull.drop) { content }
             .onGeometryChange(for: CGFloat.self) {
                 $0.size.height
             } action: {
@@ -115,6 +115,7 @@ final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
     weak var area: UIView?
     private var start: CGFloat = 0
     private var lead: CGFloat = 0
+    private weak var scroll: UIScrollView?
 
     init(onDrag: @escaping (SheetDrag) -> Void) {
         self.onDrag = onDrag
@@ -137,13 +138,30 @@ final class SheetPanTracker: NSObject, UIGestureRecognizerDelegate {
         guard let area, area.bounds.contains(touch.location(in: area)) else { return false }
         if recognizer.numberOfTouches == 0 {
             start = touch.location(in: nil).y
+            scroll = Self.scroll(under: touch.view)
         }
         return true
     }
 
     func gestureRecognizerShouldBegin(_ recognizer: UIGestureRecognizer) -> Bool {
         let velocity = (recognizer as? UIPanGestureRecognizer)?.velocity(in: nil) ?? .zero
-        return abs(velocity.y) > abs(velocity.x)
+        guard abs(velocity.y) > abs(velocity.x) else { return false }
+        return scroll.map { velocity.y > 0 && $0.contentOffset.y <= -$0.adjustedContentInset.top } ?? true
+    }
+
+    func gestureRecognizer(
+        _ recognizer: UIGestureRecognizer, shouldBeRequiredToFailBy other: UIGestureRecognizer
+    ) -> Bool {
+        other === scroll?.panGestureRecognizer
+    }
+
+    static func scroll(under view: UIView?) -> UIScrollView? {
+        guard let view else { return nil }
+        let scrolls = sequence(first: view) { $0.superview }.compactMap { $0 as? UIScrollView }
+        return scrolls.first { scroll in
+            let inset = scroll.adjustedContentInset
+            return scroll.contentSize.height + inset.top + inset.bottom > scroll.bounds.height + 1
+        }
     }
 }
 

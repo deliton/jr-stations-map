@@ -31,23 +31,37 @@ struct SheetGrabber: View {
     }
 }
 
-struct BottomSheet<Content: View>: View {
+struct BottomSheet<Header: View, Content: View>: View {
     var handle: SheetHandle?
+    @ViewBuilder let header: () -> Header
     @ViewBuilder let content: () -> Content
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt14) {
-            SheetGrabber(handle: handle)
-            content()
+            VStack(alignment: .leading, spacing: Space.pt14) {
+                SheetGrabber(handle: handle)
+                header()
+            }
+            .padding(.horizontal, Space.pt20)
+            SheetScroll {
+                VStack(alignment: .leading, spacing: Space.pt14, content: content)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(.horizontal, Space.pt20)
+                    .padding(.bottom, Space.pt28)
+            }
         }
         .padding(.top, Space.pt10)
-        .padding(.horizontal, Space.pt20)
-        .padding(.bottom, Space.pt28)
         .background {
             UnevenRoundedRectangle(topLeadingRadius: Radius.pt24, topTrailingRadius: Radius.pt24, style: .continuous)
                 .fill(Color(.surface))
                 .ignoresSafeArea(edges: .bottom)
         }
+    }
+}
+
+extension BottomSheet where Header == EmptyView {
+    init(handle: SheetHandle? = nil, @ViewBuilder content: @escaping () -> Content) {
+        self.init(handle: handle, header: { EmptyView() }, content: content)
     }
 }
 

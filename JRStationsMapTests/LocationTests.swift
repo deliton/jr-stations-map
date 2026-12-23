@@ -33,6 +33,7 @@ struct LocationTests {
         source.locationManager(manager, didUpdateLocations: [])
         source.locationManager(manager, didUpdateLocations: [Self.location(accuracy: 12)])
         source.locationManager(manager, didFailWithError: CLError(.locationUnknown))
+        source.locationManager(manager, didFailWithError: CLError(.network))
         let fix = UserFix(coordinate: Coordinate(latitude: 35, longitude: 135), accuracyMeters: 12)
         #expect(events == [.access(.allowed), .fix(fix), .failure])
     }
@@ -73,6 +74,40 @@ struct LocationTests {
         #expect(model.fix == LocationFixtures.nara)
         model.stop()
         #expect(source.stops == 1)
+    }
+
+    @Test func aPositionThatTakesTooLongCountsAsAFailure() async throws {
+        let source = FakeLocationSource()
+        let model = LocationModel(source: source, patience: .milliseconds(100))
+        model.request()
+        try await Task.sleep(for: .milliseconds(300))
+        #expect(model.failures == 0)
+        source.onEvent?(.access(.allowed))
+        #expect(model.failures == 0)
+        try await Task.sleep(for: .milliseconds(300))
+        #expect(model.failures == 1)
+        source.onEvent?(.fix(LocationFixtures.nara))
+        model.request()
+        try await Task.sleep(for: .milliseconds(300))
+        #expect(model.failures == 1)
+    }
+
+    @Test(arguments: [LocationEvent.fix(LocationFixtures.nara), .access(.denied)])
+    func anAnswerInTimeIsNotAFailure(event: LocationEvent) async throws {
+        let source = FakeLocationSource(.allowed)
+        let model = LocationModel(source: source, patience: .milliseconds(100))
+        model.request()
+        source.onEvent?(event)
+        try await Task.sleep(for: .milliseconds(300))
+        #expect(model.failures == 0)
+    }
+
+    @Test func leavingTheMapStopsWaitingForThePosition() async throws {
+        let model = LocationModel(source: FakeLocationSource(.allowed), patience: .milliseconds(100))
+        model.start()
+        model.stop()
+        try await Task.sleep(for: .milliseconds(300))
+        #expect(model.failures == 0)
     }
 
     @Test func takingThePermissionBackForgetsThePosition() {

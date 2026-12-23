@@ -28,6 +28,8 @@ flowchart TD
 ```
 
 - The button above the sheet asks for permission the first time, goes back to the person when allowed, points to Settings when denied, and says so when the nearest station is over 150 km away or no position can be found.
+- "No position can be found" means 10 seconds without one while access is allowed, or an error that ends the search. Core Location's `locationUnknown` is not one: it means "not yet", the system keeps looking, and the app ignores it. The time the person takes to answer the permission alert does not count.
+- The first screen has one button, "Continue", and it always opens the system's permission alert. Apple does not allow a second button there that goes around the alert. Someone who does not allow access gets the map on Kyoto.
 - A station is selected once on opening: the nearest one, or Kyoto without a usable position. After that only a tap on a station or the button above the sheet selects another. Moving or zooming the map selects nothing, and the sheet stays on the last selected station.
 - Pulling the sheet down leaves no station selected. It stays that way while the map moves, and also when a better position arrives, until a tap on a station or the button above the sheet.
 - With approximate location the map shows a circle instead of a dot, and distances shorter than the uncertainty are left out.

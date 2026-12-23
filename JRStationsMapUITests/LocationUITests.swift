@@ -220,9 +220,9 @@ extension LocationUITests {
         XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: latitude, longitude: longitude))
         let app = AppLaunch.app(onboarding: .pending)
         app.launch()
-        let use = app.buttons["onboarding.useLocation"]
-        XCTAssertTrue(use.waitForExistence(timeout: 15), "no location button on the first screen")
-        use.tap()
+        let next = app.buttons["onboarding.continue"]
+        XCTAssertTrue(next.waitForExistence(timeout: 15), "no button on the first screen")
+        next.tap()
         AppLaunch.answerLocationPrompt(answer)
         return app
     }

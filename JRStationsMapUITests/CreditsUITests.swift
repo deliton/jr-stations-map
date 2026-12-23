@@ -26,4 +26,19 @@ final class CreditsUITests: XCTestCase {
         app.buttons["screen.back"].tap()
         XCTAssertTrue(app.buttons["home.search"].waitForExistence(timeout: 10))
     }
+
+    @MainActor
+    func testTheSourcesAreInJapaneseOnAJapanesePhone() throws {
+        let app = AppLaunch.app(language: "ja", locale: "ja_JP")
+        app.launch()
+
+        let credits = app.buttons["home.credits"]
+        XCTAssertTrue(credits.waitForExistence(timeout: 15))
+        credits.tap()
+        XCTAssertTrue(app.staticTexts["路線の形"].waitForExistence(timeout: 10))
+        for source in ["駅のデータ", "写真", "駅と町の文章", "都道府県と市区町村"] {
+            XCTAssertTrue(app.staticTexts[source].exists, source)
+        }
+        AppLaunch.attach(app, named: "Credits in Japanese", to: self)
+    }
 }

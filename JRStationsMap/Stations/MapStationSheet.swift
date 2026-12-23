@@ -170,6 +170,7 @@ struct MapAreaSheet: View {
             .foregroundStyle(Color(.ink))
             .lineLimit(1)
             .minimumScaleFactor(0.6)
+        } content: {
             Text(fact.text.resolved(for: locale))
                 .jrTextStyle(.body)
                 .foregroundStyle(Color(.textBody))
@@ -257,6 +258,7 @@ struct AreaChip: View {
 #Preview("Map · Station sheet in large text", traits: .sizeThatFitsLayout) {
     PreviewPair(ground: .map, inset: 0) {
         MapStationSheet(selection: StationSample.nearby, isNearest: true, trip: StationSample.trip) { _ in }
+            .fixedSize(horizontal: false, vertical: true)
             .padding(.top, Space.pt40)
             .dynamicTypeSize(.accessibility3)
     }

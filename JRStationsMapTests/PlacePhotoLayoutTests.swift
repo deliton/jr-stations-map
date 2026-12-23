@@ -78,7 +78,9 @@ struct PlacePhotoLayoutTests {
     func aLoadedPhotoTakesOnlyTheRoomItIsOffered(shape: CGSize) async throws {
         let photos = PlacePhotoSample.photos([shape])
         let shown = try await show(
-            CachedPhoto(photo: photos[0]).aspectRatio(4 / 3, contentMode: .fit), loading: photos)
+            CachedPhoto(photo: photos[0], fallback: EmptyPhoto(icon: .train, size: 88))
+                .aspectRatio(4 / 3, contentMode: .fit),
+            loading: photos)
         #expect(Self.isClose(shown.size, Self.screenWidth, Self.bigPhotoHeight), "\(shown.size)")
     }
 
@@ -86,7 +88,8 @@ struct PlacePhotoLayoutTests {
     func aThumbnailKeepsItsSizeWhateverThePhoto(shape: CGSize) async throws {
         let photos = PlacePhotoSample.photos([shape])
         let shown = try await show(
-            PlacePhotoThumb(photo: photos[0], index: 0, total: 1, selection: .constant(0)), loading: photos)
+            PlacePhotoThumb(photo: photos[0], icon: .temple, index: 0, total: 1, selection: .constant(0)),
+            loading: photos)
         #expect(Self.isClose(shown.size, Self.thumb.width, Self.thumb.height), "\(shown.size)")
     }
 
@@ -199,6 +202,6 @@ private struct ThumbHarness: View {
     @Bindable var selection: ThumbSelection
 
     var body: some View {
-        PlacePhotoThumbs(photos: photos, selection: $selection.index)
+        PlacePhotoThumbs(photos: photos, icon: .temple, selection: $selection.index)
     }
 }

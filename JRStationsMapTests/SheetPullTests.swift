@@ -253,6 +253,9 @@ final class FakePan: UIPanGestureRecognizer {
 
 final class FakeTouch: UITouch {
     var spot = CGPoint.zero
+    var home: UIView?
+
+    override var view: UIView? { home }
 
     override func location(in view: UIView?) -> CGPoint { spot }
 }

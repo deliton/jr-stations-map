@@ -73,6 +73,7 @@ extension CoreLocationSource: CLLocationManagerDelegate {
     }
 
     nonisolated func locationManager(_ manager: CLLocationManager, didFailWithError error: any Error) {
+        guard (error as? CLError)?.code != .locationUnknown else { return }
         send(.failure)
     }
 }

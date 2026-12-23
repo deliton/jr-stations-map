@@ -29,7 +29,46 @@ struct LargeTextFrame<Content: View>: View {
 #Preview("Large text · Map sheet", traits: .sizeThatFitsLayout) {
     LargeTextFrame {
         MapStationSheet(selection: StationSample.selection) { _ in }
+            .fixedSize(horizontal: false, vertical: true)
     }
+}
+
+struct LargeTextMap<Sheet: View>: View {
+    static var height: CGFloat { 780 }
+    @ViewBuilder let sheet: () -> Sheet
+
+    var body: some View {
+        Color.clear
+            .overlay(alignment: .bottom) {
+                sheet().modifier(PullableSheet(full: Self.height, onClose: {}))
+            }
+            .background(Color(.mapBg))
+    }
+}
+
+#Preview("Large text · Area sheet") {
+    LargeTextMap {
+        if let fact = StationSample.selection.fact {
+            MapAreaSheet(fact: fact, creditsOpen: true, onClose: {})
+        }
+    }
+    .dynamicTypeSize(.accessibility3)
+}
+
+#Preview("Large text · Area sheet at the largest size") {
+    LargeTextMap {
+        if let fact = StationSample.selection.fact {
+            MapAreaSheet(fact: fact, onClose: {})
+        }
+    }
+    .dynamicTypeSize(.accessibility5)
+}
+
+#Preview("Large text · Station sheet at the largest size") {
+    LargeTextMap {
+        MapStationSheet(selection: StationSample.nearby, isNearest: true, trip: StationSample.trip) { _ in }
+    }
+    .dynamicTypeSize(.accessibility5)
 }
 
 #Preview("Large text · Onboarding") {

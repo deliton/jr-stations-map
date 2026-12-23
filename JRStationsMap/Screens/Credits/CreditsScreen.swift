@@ -52,16 +52,10 @@ struct CreditsShell: View {
     }
 
     static func rows(for dataset: DatasetInfo) -> [KeyValue] {
-        let credits = dataset.credits.map { credit in
-            KeyValue(
-                key: LocalizedText(japanese: credit.subject, english: credit.subject),
-                value: LocalizedText(japanese: credit.source, english: credit.source)
-            )
-        }
         let fetched = dataset.fetchedOn.map { date in
             KeyValue(key: LocalizedText(japanese: "データ取得日", english: "Data fetched"), value: Self.day(date))
         }
-        return credits + [fetched].compactMap { $0 }
+        return DataSource.allCases.map(\.credit) + [fetched].compactMap { $0 }
     }
 
     nonisolated static func day(_ text: String) -> LocalizedText {

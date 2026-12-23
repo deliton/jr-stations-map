@@ -6,12 +6,12 @@ import Testing
 
 @MainActor
 struct ScreenActionTests {
-    @Test func usingTheLocationAsksAndMovesOn() {
+    @Test func continuingAsksForTheLocationAndMovesOn() {
         let source = FakeLocationSource()
         let done = Box(false)
         let screen = LocationPermissionScreen(
             onDone: { done.value = true }, location: LocationModel(source: source))
-        screen.useLocation()
+        screen.askForLocation()
         #expect(source.asks == 1)
         #expect(done.value)
     }
