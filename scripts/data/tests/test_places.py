@@ -14,7 +14,9 @@ import refresh
 from tests import fixtures, place_fixtures
 
 
-def spot(identifier: str, point: tuple[float, float], sitelinks: int = 1, tier: int = 0, **fields: str | None) -> dict:
+def spot(
+    identifier: str, point: tuple[float, float], sitelinks: int = 1, tier: int = 0, **fields: str | bool | None
+) -> dict:
     return {
         "id": identifier,
         "lat": point[0],
@@ -23,6 +25,8 @@ def spot(identifier: str, point: tuple[float, float], sitelinks: int = 1, tier: 
         "heritage": fields.get("heritage"),
         "category": fields.get("category", "temple"),
         "tier": tier,
+        "qid": fields.get("qid"),
+        "close_only": fields.get("close_only", False),
     }
 
 
@@ -213,6 +217,7 @@ class OsmFilterTests(unittest.TestCase):
             self.element(2, amenity="marketplace", name="明石卸売市場"),
             self.element(3, amenity="marketplace", name="いきいき畑直売所"),
             self.element(7, amenity="marketplace", name="みやぎ総合家畜市場"),
+            self.element(8, amenity="marketplace", name="池袋木材市場"),
             self.element(4, amenity="marketplace", name="近江町市場"),
             self.element(5, amenity="food_court", name="Food Court"),
             self.element(6, amenity="food_court", name="新梅田食堂街"),

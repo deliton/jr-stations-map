@@ -5,6 +5,7 @@ import urllib.parse
 from pathlib import Path
 
 import nearby
+import osm
 import outings
 import place_rules
 import places
@@ -214,6 +215,27 @@ class FillTests(unittest.TestCase):
         rows = self.rows([far, beyond])
         self.assertEqual([(row["place_id"], row["walk_min"], row["stops"]) for row in rows], [("Q1", 44, None)])
         self.assertEqual([row["place_id"] for row in self.rows([far, close])], ["Q3"])
+
+    def test_a_market_or_an_unnamed_deck_is_not_worth_a_long_walk(self) -> None:
+        for name, category, close_only in (
+            ("玉名魚市場", "food", True),
+            ("展望デッキ", "view", True),
+            ("第2展望台", "view", True),
+            ("佐原PA展望台", "view", True),
+            ("地球岬展望台", "view", False),
+        ):
+            self.assertEqual(osm.only_when_close(name, category), close_only, name)
+        market = spot("Q1", (35.0 + 2 * KM_NORTH, 135.0), close_only=True)
+        self.assertEqual(self.rows([market]), [])
+        near = spot("Q1", (35.0 + KM_NORTH, 135.0), close_only=True)
+        self.assertEqual([row["place_id"] for row in self.rows([near])], ["Q1"])
+
+    def test_a_place_in_both_sources_is_listed_once(self) -> None:
+        shop = spot("osm:way/1", (35.0 + KM_NORTH, 135.0), close_only=True, qid="Q9", category="food")
+        roadside = spot("Q9", (35.0 + KM_NORTH, 135.0), tier=1, qid="Q9", category="roadside")
+        self.assertEqual([row["place_id"] for row in self.rows([shop, roadside])], ["osm:way/1"])
+        away = [place | {"lat": 35.0 + 2 * KM_NORTH} for place in (shop, roadside)]
+        self.assertEqual([row["place_id"] for row in self.rows(away)], ["Q9"])
 
     def test_the_next_station_helps_a_station_with_nothing_close(self) -> None:
         stations = [HOME, {"id": "N", "lat": 35.1, "lon": 135.0}, {"id": "M", "lat": 35.2, "lon": 135.0}]

@@ -82,7 +82,9 @@ def filled(found: list[tuple[int, dict]], limit: int) -> list[tuple[int, dict]]:
 
 def on_foot(station: str, context: dict, radius_m: int) -> list[tuple[int, dict]]:
     found = within(context["coords"][station], context["cells"], radius_m)
-    return [(metres, place) for metres, place in found if (station, place["id"]) not in context["over_water"]]
+    dry = [(metres, place) for metres, place in found if (station, place["id"]) not in context["over_water"]]
+    listed = {place.get("qid") for _, place in dry if place["tier"] == 0} - {None}
+    return [(metres, place) for metres, place in dry if place["tier"] == 0 or place.get("qid") not in listed]
 
 
 def walkable(station: str, context: dict) -> list[tuple[int, dict]]:
@@ -90,8 +92,13 @@ def walkable(station: str, context: dict) -> list[tuple[int, dict]]:
     return by_distance(filled(found, MAX_WALK) or of_tier(found, outings.LAST_RESORT))
 
 
+def worth_a_long_way(place: dict) -> bool:
+    return place["tier"] != outings.LAST_RESORT and not place.get("close_only")
+
+
 def far_walks(station: str, context: dict) -> list[tuple[int, dict]]:
-    return by_distance(filled(on_foot(station, context, FAR_WALK_M), MAX_FAR))
+    found = [item for item in on_foot(station, context, FAR_WALK_M) if worth_a_long_way(item[1])]
+    return by_distance(filled(found, MAX_FAR))
 
 
 def search_radius(point: Point, known: dict) -> int:
@@ -142,10 +149,6 @@ def reachable(graph: dict[str, set[str]], start: str, furthest: int = MAX_STOPS)
 
 def notable(place: dict) -> bool:
     return place["heritage"] is not None or place["sitelinks"] >= RIDE_MIN_SITELINKS
-
-
-def listed_at_a_stop(place: dict) -> bool:
-    return place["tier"] != outings.LAST_RESORT
 
 
 def ride_candidates(stops: dict[str, int], context: dict, taken: set[str], wanted) -> dict:
@@ -209,7 +212,7 @@ def chosen_for(station: str, context: dict, across: set[str]) -> tuple[list[tupl
     if walks or trips or across:
         return walks, trips
     walks = far_walks(station, context)
-    return walks, rides(station, context, ids(walks), NEXT_STATION, listed_at_a_stop)
+    return walks, rides(station, context, ids(walks), NEXT_STATION, worth_a_long_way)
 
 
 def station_links(station: str, context: dict) -> list[dict]:

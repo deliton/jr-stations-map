@@ -39,7 +39,7 @@ IN_WIKIPEDIA = """?article schema:about ?p ;
 DESIGNATED = "FILTER EXISTS { ?p wdt:P1435 ?designation }"
 OFFICIAL_SITE_ONLY = """FILTER EXISTS { ?p wdt:P856 ?official }
   FILTER NOT EXISTS { ?article schema:about ?p ; schema:isPartOf <https://ja.wikipedia.org/> }"""
-INTERNAL = ("photo", "commons_category", "sitelinks", "parts", "article", "tier")
+INTERNAL = ("photo", "commons_category", "sitelinks", "parts", "article", "tier", "close_only")
 
 
 class PlacesError(RuntimeError):
@@ -257,7 +257,7 @@ def kept(place: dict) -> dict:
 
 
 def outings_near(found: list[dict], shown: list[dict], known: list[dict], request) -> list[dict]:
-    taken = {place["qid"] for place in known}
+    taken = {place["qid"] for place in known if not place.get("close_only")}
     more = [place for place in found if place["tier"] and place["id"] not in taken]
     near = nearby.in_reach([*shown, *ferries.landings(ferries.load())], more, known)
     articles = wikipedia.articles({place["article"] for place in near if place["article"]}, request)
@@ -268,7 +268,7 @@ def candidates_of(shown: list[dict], request=None) -> list[dict]:
     rules = place_rules.load()
     found = [place for place in fetch(request or request_json) if place["id"] not in rules["left_out"]]
     known = place_rules.apply([place for place in found if place["tier"] == 0], rules["corrections"])
-    known += osm.places(known, request)
+    known += [place for place in osm.places(known, request) if place["qid"] not in rules["left_out"]]
     more = outings_near(found, shown, known, request)
     return known + place_rules.apply(more, rules["corrections"])
 
