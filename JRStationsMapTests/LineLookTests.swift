@@ -90,13 +90,14 @@ struct LineLookTests {
         #expect(LineWave.fitting(.overview) == nil)
     }
 
-    @Test func onlyConventionalLinesAreShadedAndOnlyUpClose() throws {
+    @Test func everyLineIsShadedAndOnlyUpClose() throws {
         let database = try StationDatabase.bundled()
         let japan = StationArea(region: StationDatabaseTests.japan)
         for detail in [LineDetail.near, .close] {
             let paths = try database.linePaths(detail, in: japan)
             #expect(paths.contains { $0.kind == .shinkansen })
-            #expect(paths.allSatisfy { ($0.kind == .shinkansen) == $0.shades.isEmpty })
+            #expect(paths.allSatisfy { !$0.shades.isEmpty })
+            #expect(paths.allSatisfy { ($0.color == ShinkansenSilver.color) == ($0.kind == .shinkansen) })
         }
         #expect(try database.linePaths(.overview, in: japan).allSatisfy(\.shades.isEmpty))
     }
@@ -111,6 +112,11 @@ struct LineLookTests {
         #expect(model.crowdsLabel(of: kyoto, keeping: [kyoto.id]) == isCrowded)
         #expect(!model.crowdsLabel(of: nil, keeping: []))
         #expect(StationHub.labelBox(above: true).maxY < StationHub.labelBox(above: false).minY)
+        let tag = ShinkansenTag.box(radius: Size.hub / 2).offsetBy(dx: 0, dy: -StationHub.lift)
+        #expect(StationHub.labelBox(for: kyoto, above: true).maxY < tag.minY)
+        #expect(StationHub.labelBox(for: StationSample.hub(lines: 1), above: true).maxY == -StationHub.top)
+        let marks = model.marks(keeping: [kyoto.id], selected: kyoto)
+        #expect((marks.hubSpace.raisedLabel != nil) == isCrowded)
         #expect(abs(StationHubLabel.width(of: kyoto.name) - 68) < 4)
     }
 
@@ -141,7 +147,7 @@ struct LineLookTests {
         #expect(local.allSatisfy { $0.shades.isEmpty })
         let settled = Box(false)
         let map = Map(initialPosition: .region(StationDatabaseTests.japan)) {
-            RailLines(lines: model.lines, weight: model.weight)
+            RailLines(lines: model.lines, lit: model.express, weight: model.weight)
         }
         .onMapCameraChange(frequency: .onEnd) { _ in settled.value = true }
         let window = try Host.show(map)

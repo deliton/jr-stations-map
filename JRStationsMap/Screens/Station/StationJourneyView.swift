@@ -34,7 +34,7 @@ struct StationJourneyPage: View {
     var body: some View {
         StationOverview(
             content: page.content,
-            isAnimated: isAnimated && page.arrival == nil,
+            isAnimated: page.arrival == nil && isAnimated,
             section: page.arrival == nil ? section : Segment.overview.id,
             walk: StationWalk(journey: journey, page: page)
         )

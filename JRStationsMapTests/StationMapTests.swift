@@ -62,6 +62,37 @@ struct StationMapTests {
         #expect(model.pins(keeping: []).count == model.stations.count)
     }
 
+    @Test func theShinkansenTagsNeverCrowdTheMap() throws {
+        let model = StationMapModel.bundled()
+        let kyoto = SelectedStation(StationSample.kyoto)
+        for span in [0.2, 1, 4, 22] {
+            let region = Self.region(span: span)
+            model.show(region)
+            let marks = model.marks(keeping: [kyoto.id], selected: kyoto)
+            let tagged = marks.stations.filter { marks.tagged[$0.id] != nil }
+            let scale = StationDensity.scale(of: region, width: StationMapDefaults.size.width)
+            #expect(tagged.contains { $0.id == kyoto.id })
+            #expect(tagged.allSatisfy { $0.isShinkansenStop })
+            #expect(tagged.count == marks.tags.count)
+            for station in tagged {
+                let others = tagged.filter { $0.id != station.id }
+                #expect(StationMapModel.isClear(station, of: others, at: scale, by: 90))
+            }
+        }
+    }
+
+    @Test func everyMarkOnTheMapCoversTheLight() {
+        let model = StationMapModel.bundled()
+        model.show(Self.region(span: 0.05))
+        let kyoto = SelectedStation(StationSample.kyoto)
+        let place = MapPlaceSample.all[0]
+        let marks = model.marks(keeping: [], selected: kyoto, places: [place], user: place.coordinate)
+        #expect(marks.covers.count == marks.stations.count + 1 + marks.tags.count + 2)
+        let tag = marks.tags.first { $0.place == marks.stations.first { $0.id == kyoto.id }?.place }
+        #expect(tag?.box.maxY == -14 - StationHub.lift)
+        #expect(tag?.placed { _ in nil } == nil)
+    }
+
     @Test func aHubIsLinkedToItsPlatformsOnlyUpClose() throws {
         let model = StationMapModel.bundled()
         model.show(Self.region(span: 0.05))
@@ -156,7 +187,7 @@ struct StationMapTests {
             model: model, locator: MapLocator(), fix: fix, selected: SelectedStation(StationSample.kyoto),
             showsStations: true,
             places: MapPlacePins(places: MapPlaceSample.all, selectedID: MapPlaceSample.toji.id) { _ in },
-            onSelect: { _ in }, onSettle: { _ in }, onMove: {}
+            onSelect: { _ in }, onSettle: { _ in }, onMove: {}, motion: ShinkansenMotion()
         )
     }
 
