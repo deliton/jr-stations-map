@@ -2,7 +2,7 @@
  "station_id": "Q1137108",
  "name_ja": "大石田駅",
  "town": "Q1347263",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,5 +310,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大石田駅",
+  "kana": "おおいしだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "最上川の舟運で栄えた大石田",
+   "en": "Ōishida Thrived on Mogami River Shipping",
+   "quotes": [
+    "かつては最上川の舟運で栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "大石田は最上川の港としては最大の物資の集積地として繁栄した。天領であり、大石田川船役所が置かれた。",
+   "en": "Ōishida prospered as the largest collection point for goods on the river's ports. It was shogunate-held territory, and a river boat office was set up there.",
+   "quotes": [
+    "大石田は最上川の港としては最大の物資の集積地として繁栄した。",
+    "天領であり、大石田川船役所が置かれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大石田駅は山形県大石田町にある、東日本旅客鉄道奥羽本線（山形線）の駅である。駅の周辺には大石田町役場や大石田町立大石田中学校がある。",
+   "en": "Ōishida Station is in Ōishida, Yamagata Prefecture, and is a station on JR East's Ōu Main Line (Yamagata section). The area around the station includes the town hall and the town's public junior high school.",
+   "quotes": [
+    "大石田駅（おおいしだえき）は、山形県北村山郡大石田町大石田番乙にある、東日本旅客鉄道（JR東日本）奥羽本線（山形線）の駅である。",
+    "大石田町役場",
+    "大石田町立大石田中学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1999,
+   "quote": "現駅舎も使用開始となる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大石田駅",
+    111501105
+   ],
+   [
+    "大石田町",
+    112197117
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大石田町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%9F%B3%E7%94%B0%E7%94%BA",
+    "revision": 112197117,
+    "revision_time": "2026-12-18T07:16:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%9F%B3%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347263",
+    "chars": 795
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōishida prospered as the largest collection point for goods among the ports on the Mogami River. It was a tenryō, a domain under direct shogunate control, and a river-boat office was set up there."
+   }
+  ]
+ },
+ "retranslated": 2
 }

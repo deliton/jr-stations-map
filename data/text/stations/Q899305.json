@@ -2,7 +2,7 @@
  "station_id": "Q899305",
  "name_ja": "宝木駅",
  "town": "Q200731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宝木駅",
+  "kana": "ほうぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "延伸時の開設と客貨取扱開始",
+   "en": "Opening with the Extension and Start of Passenger and Freight Service",
+   "quotes": [
+    "1907年（明治40年）4月28日：帝国鉄道庁鳥取仮停車場 - 青谷駅間延伸時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "宝木駅は鳥取県鳥取市気高町宝木にある西日本旅客鉄道（JR西日本）山陰本線の駅である。2025年（令和7年）3月15日にICカード「ICOCA」の利用が可能となる。",
+   "en": "Hōgi Station is a station on the San'in Main Line, operated by JR West, in Tottori, Tottori Prefecture. From March 15, 2025, the IC card ICOCA can be used at the station.",
+   "quotes": [
+    "宝木駅（ほうぎえき）は、鳥取県鳥取市気高町宝木にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2025年（令和7年）3月15日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宝木駅",
+    111081056
+   ],
+   [
+    "鳥取市",
+    112204328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82",
+    "revision": 112204328,
+    "revision_time": "2026-12-18T17:52:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q200731",
+    "chars": 2561
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宝木駅が位置する気高町は、2004年11月1日に鳥取市へ編入された。",
+     "quotes": [
+      "2004年（平成16年）11月1日 - 岩美郡国府町・福部村、気高郡気高町・鹿野町・青谷町、八頭郡河原町・用瀬町・佐治村の8町村を編入。気高郡が同日消滅。"
+     ]
+    }
+   }
+  ]
+ }
 }

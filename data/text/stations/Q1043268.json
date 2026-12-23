@@ -2,7 +2,7 @@
  "station_id": "Q1043268",
  "name_ja": "黒井駅",
  "town": "Q877196",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -290,5 +290,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "黒井駅",
+  "kana": "くろいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧・春日町の玄関口",
+   "en": "Gateway to Former Kasuga Town",
+   "quotes": [
+    "当駅は旧・春日町の玄関口である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "黒井駅は旧・春日町の玄関口である。旧・春日町の中心地にもほど近い。",
+   "en": "Kuroi Station is the gateway to former Kasuga Town. It is also a short distance from the town's center.",
+   "quotes": [
+    "当駅は旧・春日町の玄関口である。",
+    "旧・春日町の中心地にもほど近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "黒井駅は兵庫県丹波市春日町にある、西日本旅客鉄道（JR西日本）福知山線の駅である。駅前にはウイング神姫の路線が発着している。駅より北側では住宅街が続く一方、南側では田園地帯が広がっており、所々に工場もある。",
+   "en": "Kuroi Station is a station on the Fukuchiyama Line operated by JR West, located in Kasuga, Tamba City, Hyōgo Prefecture. Bus routes run by a local company arrive and depart in front of the station. North of the station, residential areas continue, while south of it farmland spreads, with some factories here and there.",
+   "quotes": [
+    "黒井駅（くろいえき）は、兵庫県丹波市春日町黒井にある、西日本旅客鉄道（JR西日本）福知山線の駅である。",
+    "駅前にウイング神姫（旧神姫グリーンバス）の以下の路線が発着している（バス停の名称は「黒井駅」）。",
+    "駅よりも北側では住宅街が続く一方、南側では田園地帯が広がっており、所々に工場もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北由良藩",
+    "reading": null,
+    "term_en": "North Yura Domain",
+    "ja": "別所吉治が北由良陣屋を築き立てた藩である。",
+    "en": "A lord founded this domain by building its local administrative office, the jinya.",
+    "quotes": [
+     "江戸時代の氷上地域は、別所吉治が但馬八木領より丹波北由良領一万五千石に国替えになり、北由良陣屋を築き北由良藩を立てた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "黒井駅 (兵庫県)",
+    109104637
+   ],
+   [
+    "丹波市",
+    112203935
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丹波市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E5%B8%82",
+    "revision": 112203935,
+    "revision_time": "2026-12-18T17:03:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B9%E6%B3%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q877196",
+    "chars": 1039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "赤井直正",
+     "text": "「丹波の赤鬼」として知られた荻野直正の別名である。",
+     "quotes": [
+      "戦国時代には「丹波の赤鬼」として知られた荻野直正（赤井直正）が春日地区の黒井城に拠って三丹に武威を轟かしている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

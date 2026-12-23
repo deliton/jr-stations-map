@@ -2,7 +2,7 @@
  "station_id": "Q5507417",
  "name_ja": "藤井駅",
  "town": "Q1349039",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -92,5 +92,82 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "藤井駅",
+  "kana": "ふじいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "藤井駅の周りは田畑が大きく広がる土地である。若狭国の中心は奈良時代から平安時代は小浜市に置かれた国府であり、鎌倉時代には堤が若狭の中心となった。",
+   "en": "The area around Fujii Station is a land of wide rice paddies and fields. The center of Wakasa Province was the provincial capital at Obama from the Nara period to the Heian period, and in the Kamakura period the center of Wakasa moved to a nearby settlement.",
+   "quotes": [
+    "田畑が大きく広がる。",
+    "若狭国の国府は奈良時代から平安時代は隣接する小浜市に置かれたが、鎌倉時代の武士の時代になると若狭町の堤に若狭守護である惟宗忠季が入部し堤を名字とした、これにより堤が若狭の中心となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "藤井駅は福井県三方上中郡若狭町にあり、西日本旅客鉄道小浜線の駅である。駅の東側を通る国道27号付近に民家が集約されている。",
+   "en": "Fujii Station is in Wakasa, Fukui Prefecture, and is a station on the JR West Obama Line. Houses are concentrated near National Route 27, which runs along the east side of the station.",
+   "quotes": [
+    "藤井駅（ふじいえき）は、福井県三方上中郡若狭町藤井にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+    "民家は駅東側を通る国道27号付近に集約されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤井駅",
+    110904100
+   ],
+   [
+    "若狭町",
+    112198317
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "若狭町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8B%A5%E7%8B%AD%E7%94%BA",
+    "revision": 112198317,
+    "revision_time": "2026-12-18T08:39:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8B%A5%E7%8B%AD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1349039",
+    "chars": 273
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "田畑が広がる駅周辺の変遷",
+     "quotes": [
+      "田畑が大きく広がる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

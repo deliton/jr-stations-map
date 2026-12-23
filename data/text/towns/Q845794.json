@@ -2,7 +2,7 @@
  "town_id": "Q845794",
  "name_ja": "高島市",
  "name_en": "Takashima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -59,7 +59,9 @@
    "quotes": [
     "飛鳥時代の672年、壬申の乱では高島の三尾が戦場となり、三尾城が陥落する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "壬申の乱と三尾城の陥落",
+   "title_en": "Jinshin War and the castle's fall"
   },
   {
    "ja": "高島地域では、古墳時代の450年頃に継体天皇が近江国高嶋郷三尾野で誕生したとされる。",
@@ -67,26 +69,46 @@
    "quotes": [
     "古墳時代の450年頃、記紀によれば、応神天皇の5世子孫の第26代天皇である継体天皇は近江国高嶋郷三尾野（滋賀県高島市近辺）で誕生した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1619年に分部光信が伊勢上野より入封して大溝藩が成立した。分部氏は明治維新まで大溝藩を治めた。",
-   "en": "In 1619, a lord moved in from Ueno in Ise and a domain was established. The clan ruled the domain until the Meiji Restoration.",
+   "en": "In 1619, a lord who entered the fief from a domain in Ise took over and established the domain. His family governed the domain until the Meiji Restoration.",
    "quotes": [
     "江戸時代の元和5年（1619年）に分部光信が伊勢上野より入封して大溝藩が成立し、以後、明治維新まで分部氏が治めた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大溝藩の成立と分部氏",
+   "title_en": "Domain formation and its ruling clan"
   },
   {
    "ja": "鎌倉時代初期、佐々木高信が高島郡の所領を与えられて高島氏を称した。高島氏は戦国時代まで栄えた。",
-   "en": "In the early Kamakura period, a member of the Sasaki family was given estates in Takashima and took the name of the Takashima clan. The Takashima clan prospered until the Sengoku period.",
+   "en": "In the early Kamakura period, a member of the Sasaki family was granted the Takashima estate and took the name Takashima clan. The Takashima clan prospered until the Sengoku period.",
    "quotes": [
     "鎌倉時代初期、近江源氏である佐々木信綱の子の佐々木高信が、父信綱より高島郡に所領を分与されて高島氏を称し、高島高信と名乗った。",
     "高島氏は後に数流に分かれたが、それぞれ高島郡の各所に居城を構え、戦国時代まで栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "継体天皇の誕生伝承"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "鎌倉時代の高島氏の成立"
+  }
+ ],
+ "retranslated": 2
 }

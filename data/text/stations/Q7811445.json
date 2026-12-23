@@ -2,7 +2,7 @@
  "station_id": "Q7811445",
  "name_ja": "鳥羽駅",
  "town": "Q819629",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -490,5 +490,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鳥羽駅",
+  "kana": "とばえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鳥羽駅の周りは、近世以降に志摩国の政治・経済・文化の中心地、鳥羽藩の城下町として発展した場所である。明治以降も志摩地方の行政・経済の中心として栄えた。",
+   "en": "The area around Toba Station developed from the early modern period as the political, economic and cultural center of Shima Province and the castle town of the Toba Domain. It continued to thrive after the Meiji era as the administrative and economic hub of the Shima region.",
+   "quotes": [
+    "近世以降、志摩国の政治・経済・文化の中心地、鳥羽藩の城下町として発展してきた。明治以降も志摩地方の行政・経済の中心として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鳥羽駅は三重県鳥羽市鳥羽一丁目にあるJR東海と近鉄の駅である。近鉄の新駅舎は1999年に竣工している。",
+   "en": "Toba Station is a station of JR Central and Kintetsu in Toba, Mie Prefecture. The new Kintetsu station building was completed in 1999.",
+   "quotes": [
+    "鳥羽駅（とばえき）は、三重県鳥羽市鳥羽一丁目にある、東海旅客鉄道（JR東海）・近畿日本鉄道（近鉄）の駅である。",
+    "1999年（平成11年）7月23日：近鉄新駅舎竣工。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1975,
+   "quote": "1975年（昭和50年）10月14日：国鉄駅舎完成、営業を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳥羽駅",
+    112154158
+   ],
+   [
+    "鳥羽市",
+    112203419
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥羽市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E7%BE%BD%E5%B8%82",
+    "revision": 112203419,
+    "revision_time": "2026-12-18T16:00:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E7%BE%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q819629",
+    "chars": 339
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鳥羽駅の周りの歴史",
+     "quotes": [
+      "1911年（明治44年）7月21日：参宮線山田（現在の伊勢市） - 鳥羽間延伸により、その終着駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "近鉄志摩線",
+     "text": "近鉄志摩線は、志摩電気鉄道の路線が標準軌化などを経て近鉄の路線となったものである。",
+     "quotes": [
+      "1965年（昭和40年）4月1日：近畿日本鉄道が三重電気鉄道を合併。旧志摩電の路線は近鉄志摩線となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

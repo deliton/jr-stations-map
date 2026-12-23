@@ -2,7 +2,7 @@
  "station_id": "Q4817155",
  "name_ja": "安登駅",
  "town": "Q223439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -292,5 +292,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安登駅",
+  "kana": "あとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "呉線延伸時に開設された安登駅",
+   "en": "Ato Station Opened With the Kure Line Extension",
+   "quotes": [
+    "1935年（昭和10年）11月24日：鉄道省呉線三津内海駅（現・安浦駅） - 広駅間延伸時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "安登駅は、1935年に呉線の延伸時に開設された駅である。1960年に貨物取扱が廃止され、1970年には簡易委託駅化されて荷物扱いも廃止された。",
+   "en": "Ato Station is a station that opened in 1935 when the Kure Line was extended. In 1960 freight handling was abolished, and in 1970 the station became a simplified commissioned station and parcel handling was also abolished.",
+   "quotes": [
+    "1935年（昭和10年）11月24日：鉄道省呉線三津内海駅（現・安浦駅） - 広駅間延伸時に開設。",
+    "1960年（昭和35年）6月1日：貨物取扱廃止。",
+    "1970年（昭和45年）10月1日：簡易委託駅化。荷物扱いを廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "広島県道204号安登停車場線",
+    "reading": null,
+    "term_en": "",
+    "ja": "広島県道204号安登停車場線は、日本一短い都道府県道である。",
+    "en": "This prefectural route is the shortest prefectural route in Japan.",
+    "quotes": [
+     "広島県道204号安登停車場線：日本一短い都道府県道。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安登駅",
+    110540867
+   ],
+   [
+    "呉市",
+    112234411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "呉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
+    "revision": 112234411,
+    "revision_time": "2026-12-21T05:47:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q223439",
+    "chars": 2508
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "安登駅は、広島県呉市安浦町にあるJR西日本呉線の駅である。駅の周辺には安登郵便局や呉市立安登小学校などがある。",
+     "quotes": [
+      "広島県呉市安浦町安登西五丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+      "安登郵便局",
+      "呉市立安登小学校"
+     ]
+    }
+   }
+  ]
+ }
 }

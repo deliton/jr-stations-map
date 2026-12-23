@@ -2,7 +2,7 @@
  "station_id": "Q1042802",
  "name_ja": "大久保駅",
  "town": "Q26406",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -370,5 +370,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大久保駅",
+  "kana": "おおくぼえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の開業と駅の歩み",
+   "en": "The opening of the former railway and the station's history",
+   "quotes": [
+    "1888年（明治21年）12月23日：山陽鉄道の明石駅 - 姫路駅間の開通と同時に開業。旅客・貨物の取り扱いを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "大久保駅は兵庫県明石市にある西日本旅客鉄道（JR西日本）山陽本線の駅である。現在の橋上駅舎は1996年8月8日に改築された。",
+   "en": "Ōkubo Station is a station on the San’yō Main Line, operated by JR West, in Akashi, Hyōgo Prefecture. The current elevated station building was rebuilt on August 8, 1996.",
+   "quotes": [
+    "大久保駅（おおくぼえき）は、兵庫県明石市大久保町大久保町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "1996年（平成8年）8月8日：現在の橋上駅舎に改築。エレベーター、エスカレーター設置。電光掲示板導入。2面3線を2面4線に拡張。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）8月8日：現在の橋上駅舎に改築。エレベーター、エスカレーター設置。電光掲示板導入。2面3線を2面4線に拡張。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大久保駅 (兵庫県)",
+    111836993
+   ],
+   [
+    "明石市",
+    112223643
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "明石市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E5%B8%82",
+    "revision": 112223643,
+    "revision_time": "2026-12-20T07:39:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%8E%E7%9F%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q26406",
+    "chars": 1202
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の南側は工場跡地を再開発したショッピングセンターが広がる場所である。駅の北側は工場が立ち並ぶ片田舎の町だったが、ニュータウン的な様相へと変貌をとげた。",
+     "quotes": [
+      "工場跡地を再開発したもので、明石市内外から来る買い物客によって賑わっている。",
+      "かつての田園風景の中に工場が立ち並ぶ片田舎の町の光景が、高層マンションやそれらの周辺で新たに整備された公園なども多数あるニュータウン的な様相へと劇的に変貌をとげた。"
+     ]
+    }
+   }
+  ]
+ }
 }

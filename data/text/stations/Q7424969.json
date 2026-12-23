@@ -2,7 +2,7 @@
  "station_id": "Q7424969",
  "name_ja": "笹川駅",
  "town": "Q1342834",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -174,5 +174,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "笹川駅",
+  "kana": "ささがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "香取海に面した重要な地",
+   "en": "Important site on the former inland sea",
+   "quotes": [
+    "古くは、香取海に面した重要な地であり、古代においては陸奥国へ通じる交通の要衝であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "笹川駅は、千葉県香取郡東庄町笹川にある東日本旅客鉄道（JR東日本）成田線の駅である。2026年4月11日に駅務室の改装を経て、笹川駅舎交流センターが開設された。",
+   "en": "Sasagawa Station is a station on the Narita Line operated by JR East in Sasagawa, Tōnoshō, Chiba Prefecture. On April 11, 2026, a community exchange center was opened in the station building after the station office was renovated.",
+   "quotes": [
+    "笹川駅（ささがわえき）は、千葉県香取郡東庄町笹川にある、東日本旅客鉄道（JR東日本）成田線の駅である。",
+    "2026年（令和8年）4月11日：駅務室の改装を経て、笹川駅舎交流センターが開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "河口堰",
+    "reading": null,
+    "term_en": "estuary weir",
+    "ja": "塩害防止と水資源確保を目的とした、全長約1キロメートルの堰である。",
+    "en": "A weir about 1 kilometer long, built to prevent salt damage and secure water supply.",
+    "quotes": [
+     "当町と利根川対岸の神栖市にまたがる塩害防止と水資源確保を目的とした全長約1キロメートルの河口堰である利根川河口堰が完成した。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "神幸祭",
+    "reading": null,
+    "term_en": "divine procession festival",
+    "ja": "20年に1度、銚子外川浜までの神輿行列が渡御する祭礼である。",
+    "en": "A festival held once every 20 years, in which a portable shrine procession travels to a beach in Chōshi.",
+    "quotes": [
+     "平安時代末期以来20年に1度の銚子外川浜までの神輿行列が渡御する神幸祭が今なお続けられている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "笹川駅",
+    111924036
+   ],
+   [
+    "東庄町",
+    112125443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東庄町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BA%84%E7%94%BA",
+    "revision": 112125443,
+    "revision_time": "2026-12-12T15:38:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BA%84%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 郷土史",
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1342834",
+    "chars": 1968
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東庄町は古くは香取海に面した重要な地であり、古代には陸奥国へ通じる交通の要衝であった。平安時代中期の平忠常の乱の後も、千葉氏の一族が房総一帯で繁栄した。",
+     "quotes": [
+      "古くは、香取海に面した重要な地であり、古代においては陸奥国へ通じる交通の要衝であった。",
+      "その重要な根拠地として東庄があり、源頼朝に重臣として仕えた千葉常胤の第六子胤頼は、東氏を称して東庄を根拠地とし戦国期に至るまで歴代にわたって繁栄し"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

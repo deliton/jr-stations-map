@@ -2,7 +2,7 @@
  "town_id": "Q1205018",
  "name_ja": "矢祭町",
  "name_en": "Yamatsuri",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -84,7 +84,9 @@
    "quotes": [
     "戦国時代には、常陸国北部（現在の茨城県）を本拠地とした佐竹氏の領土であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "戦国時代の佐竹氏領",
+   "title_en": "Sengoku-period Satake clan domain"
   },
   {
    "ja": "1729年には矢祭町の地域が棚倉藩領から江戸幕府直轄地（天領）に代わった。",
@@ -92,9 +94,19 @@
    "quotes": [
     "1729年（享保14年）には棚倉藩領から江戸幕府直轄地（天領）に代わり、1868年（明治元年）の戊辰戦争終結まで塙代官所の統治下に入れられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1729年の天領編入"
+  }
+ ]
 }

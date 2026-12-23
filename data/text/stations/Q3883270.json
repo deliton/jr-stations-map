@@ -2,7 +2,7 @@
  "station_id": "Q3883270",
  "name_ja": "聖高原駅",
  "town": "Q1349060",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,102 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "聖高原駅",
+  "kana": "ひじりこうげんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名改称と観光開発の歴史",
+   "en": "History of station renaming and tourism development",
+   "quotes": [
+    "現在の駅名は、難読であった当時の駅名を駅周辺の観光開発のため改称するよう、村議会で決議され変更したものである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "聖高原駅の周辺は、1900年に麻績駅として開業した当時、駅名が難読であった。1976年に周辺の聖高原にちなんで聖高原駅に改称された。",
+   "en": "Hijiri-Kōgen Station's surroundings had a hard-to-read station name when the station opened as Omi Station in 1900. In 1976 it was renamed Hijiri-Kōgen Station after the nearby Hijiri-Kōgen plateau.",
+   "quotes": [
+    "1900年（明治33年）11月1日：官設鉄道（のちに日本国有鉄道）篠ノ井線・篠ノ井 - 西条間の開通と同時に、麻績駅（おみえき）として開業。旅客・貨物の取り扱いを開始。",
+    "1976年（昭和51年）4月1日：周辺の聖高原にちなんで、聖高原駅（ひじりこうげんえき）に改称。",
+    "現在の駅名は、難読であった当時の駅名を駅周辺の観光開発のため改称するよう、村議会で決議され変更したものである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "聖高原駅は長野県東筑摩郡麻績村にあるJR東日本篠ノ井線の駅である。特急「しなの」の一部と快速が停車する。",
+   "en": "Hijiri-Kōgen Station is a JR East Shinonoi Line station in Omi, Nagano Prefecture. A few Shinano limited express services and rapid trains stop here.",
+   "quotes": [
+    "聖高原駅（ひじりこうげんえき）は、長野県東筑摩郡麻績村漆田にある、東日本旅客鉄道（JR東日本）篠ノ井線の駅である。",
+    "特急「しなの」の一部と快速が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "麻績御厨",
+    "reading": null,
+    "term_en": "",
+    "ja": "麻績御厨は、吾妻鏡に記載が見える麻績村の地名である。",
+    "en": "This place name in Omi appears in the Azuma Kagami.",
+    "quotes": [
+     "1186年（文治2年）3月 - 吾妻鏡に「麻績御厨（大神宮御領）」との記載が見える。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "聖高原駅",
+    110115441
+   ],
+   [
+    "麻績村",
+    112198702
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "麻績村",
+    "url": "https://ja.wikipedia.org/wiki/%E9%BA%BB%E7%B8%BE%E6%9D%91",
+    "revision": 112198702,
+    "revision_time": "2026-12-18T09:06:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%BA%BB%E7%B8%BE%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1349060",
+    "chars": 382
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "管理駅",
+     "text": "管理駅は、周辺の駅を管理する拠点となる駅である。",
+     "quotes": [
+      "2016年（平成28年）6月1日：管理駅が明科駅から松本駅に変更。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

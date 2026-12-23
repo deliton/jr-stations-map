@@ -2,7 +2,7 @@
  "station_id": "Q6732545",
  "name_ja": "真倉駅",
  "town": "Q750573",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "真倉駅",
+  "kana": "まぐらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "真倉駅は京都府舞鶴市にあり、西日本旅客鉄道舞鶴線の駅である。駅は無人駅で、駅前広場は国道27号の反対側にある。",
+   "en": "Magura Station is in Maizuru, Kyoto Prefecture, and is a station on the Maizuru Line of JR West. The station is unstaffed, and the station forecourt is on the opposite side of National Route 27.",
+   "quotes": [
+    "真倉駅（まぐらえき）は、京都府舞鶴市真倉にある、西日本旅客鉄道（JR西日本）舞鶴線の駅である。",
+    "1979年（昭和54年）",
+    "3月8日：運転扱い要員の配置が無くなり、完全に無人化される。",
+    "駅に沿って国道27号が通る。国道側にはコンクリート圧送業の事業所があり、国道沿いの所々に商店がある。駅前広場はその反対側にあり、駅前を通る道路に沿って伊佐津川が流れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "真倉駅",
+    110913651
+   ],
+   [
+    "舞鶴市",
+    112203624
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "舞鶴市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%9E%E9%B6%B4%E5%B8%82",
+    "revision": 112203624,
+    "revision_time": "2026-12-18T16:22:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%88%9E%E9%B6%B4%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q750573",
+    "chars": 4791
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と軍港都市の発展",
+     "quotes": [
+      "1904年（明治37年）の鉄道開通により同市が陸海上交通の結節点となっていたこともあり、地域の人口は増え続けた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "真倉駅の周りは、舞鶴市の中で古くから人が住んだ地域である。駅は1951年（昭和26年）に中筋信号場から駅に格上げされて開業した。",
+     "quotes": [
+      "真倉駅（まぐらえき）は、京都府舞鶴市真倉にある、西日本旅客鉄道（JR西日本）舞鶴線の駅である。",
+      "1951年（昭和26年）9月1日：中筋信号場を駅に格上げし、真倉駅として開業する（貨物扱いの無い旅客駅）。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

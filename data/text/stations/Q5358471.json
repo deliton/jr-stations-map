@@ -2,7 +2,7 @@
  "station_id": "Q5358471",
  "name_ja": "天神川駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -201,6 +201,97 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Development of the Ōta River delta and the new construction of Tenjingawa Station"
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "天神川駅",
+  "kana": "てんじんがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "太田川デルタの開発と天神川駅の新設",
+   "en": null,
+   "quotes": [
+    "広島デルタの開発は1589年に毛利輝元が開始し、1601年に福島正則が入城したが、城内の建物やその周辺の補修や普請は継続し福島氏改易の原因となる1617年の普請まで城下の整備が継続された。",
+    "当駅は、ダイヤモンドシティ（現 イオンモール）が設置費用4億4千万円を負担し、ダイヤモンドシティソレイユ（現 イオンモール広島府中）の開業に合わせて新設された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "天神川駅は広島市南区の北東端に位置する。広島デルタの開発は1589年に毛利輝元が開始した。",
+   "en": "Tenjingawa Station is located at the northeastern end of Minami Ward, Hiroshima. Development of the Hiroshima delta began in 1589, started by a feudal lord.",
+   "quotes": [
+    "当駅は広島市南区の北東端に位置しており、すぐ北側は広島市東区および安芸郡府中町である。",
+    "広島デルタの開発は1589年に毛利輝元が開始し、1601年に福島正則が入城したが、城内の建物やその周辺の補修や普請は継続し福島氏改易の原因となる1617年の普請まで城下の整備が継続された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "天神川駅は広島市南区にある西日本旅客鉄道（JR西日本）山陽本線の駅である。線路名称上では山陽本線単独駅であるが、運転系統上呉線の列車も乗り入れる。",
+   "en": "Tenjingawa Station is a station of JR West’s San’yō Main Line in Minami Ward, Hiroshima. Although it is a single station on the San’yō Main Line by track designation, Kure Line trains also run through it on the operating system.",
+   "quotes": [
+    "天神川駅（てんじんがわえき）は、広島県広島市南区東駅町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "線路名称上では山陽本線単独駅であるが、運転系統上呉線の列車も乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天神川駅",
+    111693117
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Development of the Ōta River Delta and the New Tenjingawa Station"
+   }
+  ]
+ },
+ "retranslated": 2
 }

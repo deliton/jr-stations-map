@@ -2,7 +2,7 @@
  "station_id": "Q3661912",
  "name_ja": "美作大崎駅",
  "town": "Q841125",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -103,14 +103,14 @@
   {
    "year": 1934,
    "ja": "鉄道省姫津西線の美作江見 - 東津山間の開通時に開設される",
-   "en": "The station opens when the Mimasaka-Emi – Higashi-Tsuyama section of the Railway Ministry's former line opens.",
+   "en": "Opens when the section between two stations on the Ministry of Railways' western line opens",
    "quote": "1934年（昭和9年）11月28日：鉄道省姫津西線（現・姫新線）美作江見 - 東津山間開通時に開設。",
    "source": "S1"
   },
   {
    "year": 1936,
    "ja": "姫路 - 東津山間の全通により、姫津西線が姫津線の一部となり、当駅もその所属となる",
-   "en": "With the full opening between Himeji and Higashi-Tsuyama, the former line becomes part of the Himeji–Tsuyama route, and the station belongs to it.",
+   "en": "With the full opening between Himeji and an eastern Tsuyama station, the western line becomes part of the main line, and this station also belongs to it",
    "quote": "4月8日：姫路 - 東津山間全通。姫津西線が姫津線の一部となり、当駅もその所属となる。",
    "source": "S1"
   },
@@ -167,7 +167,124 @@
     "quotes": [],
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大崎村",
+    "en": "Ōsaki Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Mimasaka-Ōsaki Station opened on November 28, 1934, when the Ministry of Railways' western line opened. At the time it was located in Ōsaki Village, Okayama Prefecture."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美作大崎駅",
+  "kana": "みまさかおおさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省姫津西線の開通時に開設された駅",
+   "en": "Station opened with a Railway Ministry line",
+   "quotes": [
+    "1934年（昭和9年）11月28日：鉄道省姫津西線（現・姫新線）美作江見 - 東津山間開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "美作大崎駅は1934年11月28日の鉄道省姫津西線開通時に開設された駅である。開設当時の所在地は岡山県勝田郡大崎村福力であった。",
+   "en": null,
+   "quotes": [
+    "1934年（昭和9年）11月28日：鉄道省姫津西線（現・姫新線）美作江見 - 東津山間開通時に開設。",
+    "当時の所在地表示は岡山県勝田郡大崎村（おおざきそん）福力であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美作大崎駅",
+    110626201
+   ],
+   [
+    "津山市",
+    112224893
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津山市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%B1%E5%B8%82",
+    "revision": 112224893,
+    "revision_time": "2026-12-20T09:31:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 - 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市町村合併",
+     "歴史 / 平成の合併"
+    ],
+    "qid": "Q841125",
+    "chars": 2610
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "美作大崎駅は岡山県津山市福力にあり、西日本旅客鉄道（JR西日本）姫新線の駅である。駅の周辺には大崎郵便局や津山市立大崎小学校がある。",
+     "quotes": [
+      "美作大崎駅（みまさかおおさきえき）は、岡山県津山市福力にある、西日本旅客鉄道（JR西日本）姫新線の駅である。",
+      "大崎郵便局",
+      "津山市立大崎小学校"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR西日本",
+     "text": "西日本旅客鉄道の略称である。",
+     "quotes": [
+      "美作大崎駅（みまさかおおさきえき）は、岡山県津山市福力にある、西日本旅客鉄道（JR西日本）姫新線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大崎村",
+     "en": "Ōsaki Village"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Mimasaka-Ōsaki Station is a station that opened on November 28, 1934, when a Railway Ministry line opened. At its opening, its location was in Ōsaki Village, Okayama Prefecture."
+   }
+  ]
+ },
+ "retranslated": 2
 }

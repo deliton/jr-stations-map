@@ -2,7 +2,7 @@
  "station_id": "Q844657",
  "name_ja": "総社駅",
  "town": "Q873536",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -297,5 +297,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "総社駅",
+  "kana": "そうじゃえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "総社駅は岡山県総社市にあり、西日本旅客鉄道（JR西日本）と井原鉄道の駅である。",
+   "en": "Sōja Station is in Sōja, Okayama Prefecture, and is a station of JR West and a local railway.",
+   "quotes": [
+    "総社駅（そうじゃえき）は、岡山県総社市駅前一丁目にある、西日本旅客鉄道（JR西日本）および井原鉄道の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "備中売薬",
+    "reading": null,
+    "term_en": "Bitchu patent medicine",
+    "ja": "備中売薬は、日本五大売薬に挙げられる置き薬である。",
+    "en": "Bitchu patent medicine is a medicine kept in homes and replaced as used, counted among Japan's five major patent medicines.",
+    "quotes": [
+     "総社村を中心に清音村・山手村などの地域は、日本五大売薬に挙げられる「備中売薬」という置き薬の地として栄えた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "総社駅",
+    112016316
+   ],
+   [
+    "総社市",
+    112224918
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "総社市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B7%8F%E7%A4%BE%E5%B8%82",
+    "revision": 112224918,
+    "revision_time": "2026-12-20T09:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B7%8F%E7%A4%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 歴史",
+     "歴史 / 沿革 / 総社市（初代）",
+     "歴史 / 沿革 / 総社市（2代）",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q873536",
+    "chars": 1980
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "古代吉備国の中心地とされた総社",
+     "quotes": [
+      "その中心地が総社にあったとされている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "総社市は古代吉備国の中心地とされた。総社宮周辺は門前町、宿場町として栄えた。",
+     "quotes": [
+      "その中心地が総社にあったとされている。",
+      "総社宮周辺は門前町として、さらには宿場町として栄える。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1998,
+     "quote": "1998年（平成10年）12月2日：橋上駅舎化。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

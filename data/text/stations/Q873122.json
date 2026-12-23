@@ -2,7 +2,7 @@
  "station_id": "Q873122",
  "name_ja": "安芸中野駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,7 +213,7 @@
  ],
  "about": {
   "ja": "安芸中野駅は、広島県広島市安芸区にあるJR西日本山陽本線の駅である。1920年に安芸中野駅として開業した。",
-  "en": null,
+  "en": "Aki-Nakano Station is a station on the San’yō Main Line operated by JR West in Aki Ward, Hiroshima, Hiroshima Prefecture. In 1920 it opens as Aki-Nakano Station.",
   "quotes": [
    "安芸中野駅（あきなかのえき）は、広島県広島市安芸区中野二丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
    "1920年（大正9年）8月15日：駅に昇格、安芸中野駅として開業。旅客・貨物の取扱を開始。"
@@ -314,5 +314,97 @@
    "item": "Aki-Nakano Station is a station on the JR West San'yō Main Line in Hiroshima City, Hiroshima Prefecture. It opened in 1920 as Aki-Nakano Station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安芸中野駅",
+  "kana": "あきなかのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道院の信号場から始まった駅の歴史",
+   "en": "Station history that began as a Railway Agency signal point",
+   "quotes": [
+    "1917年（大正7年）7月13日：鉄道院山陽本線の瀬野駅 - 海田市駅間に中野信号場として設置。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "安芸中野駅の周辺は、古代には海が入り込んでいた太田川デルタの北側に位置し、平安時代には可部荘の一部である中野が置かれていた。",
+   "en": "Aki-Nakano Station lies north of a river delta where the sea once reached inland in ancient times. In the Heian period, Nakano, part of a manor, was established here.",
+   "quotes": [
+    "古代には太田川デルタは未だ形成されておらず、可部付近まで海が入り込んでいたと考えられている。",
+    "平安時代には可部、中野、四日市、水落、大毛寺、今井田柳瀬、勝木などの地域が可部荘で、南原川と根之谷川の間が三入荘、三篠川の中流域に三田郷、戸坂あたりが田門荘があり、祇園近辺に佐東倉敷が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "安芸中野駅は広島県広島市安芸区にあるJR西日本山陽本線の駅である。駅番号はJR-G05である。",
+   "en": "Aki-Nakano Station is a station on the San’yō Main Line operated by JR West, in Aki Ward, Hiroshima, Hiroshima Prefecture. Its station number is JR-G05.",
+   "quotes": [
+    "安芸中野駅（あきなかのえき）は、広島県広島市安芸区中野二丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-G05。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1982,
+   "quote": "1982年（昭和57年）5月12日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安芸中野駅",
+    111863574
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場は、駅に昇格する前の中野が鉄道院山陽本線の瀬野駅 - 海田市駅間に設置された施設を指す。",
+     "quotes": [
+      "1917年（大正7年）7月13日：鉄道院山陽本線の瀬野駅 - 海田市駅間に中野信号場として設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

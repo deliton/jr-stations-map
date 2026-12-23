@@ -2,7 +2,7 @@
  "station_id": "Q89525862",
  "name_ja": "龍ケ崎市駅",
  "town": "Q844138",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,7 +248,7 @@
   {
    "year": 1965,
    "ja": "鹿島参宮鉄道と常総筑波鉄道が合併し関東鉄道が発足する",
-   "en": null,
+   "en": "The Kashima Sangu Railway and the Joso Tsukuba Railway merge to form the Kantetsu Railway.",
    "quote": "1965年（昭和40年）6月1日：鹿島参宮鉄道と常総筑波鉄道が合併して関東鉄道（関鉄）となる。",
    "source": "S1"
   },
@@ -327,5 +327,90 @@
    "item": "The Kashima railway company merges with the Jōsō Tsukuba Railway to form the Kantō Railway."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "龍ケ崎市駅",
+  "kana": "りゅうがさきしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "馴柴村佐貫から龍ケ崎市の駅へ",
+   "en": "From a former village to Ryugasakishi Station",
+   "quotes": [
+    "駅が開業した1900年当時は馴柴村佐貫となっており、旧龍ケ崎町域ではなかった。",
+    "その後、1954年に馴柴村ほか5村が龍ケ崎町に編入され、龍ケ崎町が市制を施行し龍ケ崎市となり、駅所在地も龍ケ崎市内となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "龍ケ崎市は江戸時代以前から地域の商業都市として栄え、水運もあって交通の要衝・物資の集積地であった。",
+   "en": "Ryūgasaki has long been a regional commercial city since before the Edo period, and thanks in part to waterways it was a transport hub and a gathering place for goods.",
+   "quotes": [
+    "江戸時代以前から地域の商業都市として栄えた。",
+    "また小貝川・利根川・江戸川の水運もあって、交通の要衝・物資の集積地であることに変わりなかった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "龍ケ崎市駅は、茨城県龍ケ崎市にあるJR東日本常磐線の駅である。駅周辺には商店やスーパーマーケット、居酒屋が何軒か立地するが、商店街と呼べるほど密集はしていない。",
+   "en": "Ryūgasaki Station is a station on the JR East Jōban Line in Ryūgasaki, Ibaraki Prefecture. Around the station there are several shops, supermarkets and izakaya, but they are not dense enough to be called a shopping street.",
+   "quotes": [
+    "龍ケ崎市駅（りゅうがさきしえき）は、茨城県龍ケ崎市佐貫町にある東日本旅客鉄道（JR東日本）常磐線の駅。",
+    "駅周辺には商店やスーパーマーケット、居酒屋が何軒か立地するが商店街と呼べるほど密集はしていない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "龍ケ崎市駅",
+    112143253
+   ],
+   [
+    "龍ケ崎市",
+    112090432
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "龍ケ崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%BE%8D%E3%82%B1%E5%B4%8E%E5%B8%82",
+    "revision": 112090432,
+    "revision_time": "2026-12-09T22:48:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%BE%8D%E3%82%B1%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 常陸と下総",
+     "歴史 / 市街",
+     "歴史 / 旧水戸街道"
+    ],
+    "qid": "Q844138",
+    "chars": 991
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1985,
+     "quote": "1985年（昭和60年）3月10日：橋上駅舎化。関鉄は別駅舎となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q990164",
  "name_ja": "赤木駅",
  "town": "Q840888",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,78 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "赤木駅",
+  "kana": "あかぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "移転を重ねた赤木駅の歴史",
+   "en": "A history of relocations at Akagi Station",
+   "quotes": [
+    "1923年（大正12年）12月6日：北へ約0.8km移転。",
+    "1934年（昭和9年）12月以降：南へ約0.8kmの現在地に再移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "赤木駅の周りは小集落がある水田地帯である。1934年に県道との交差点へ移転したのは、県道の交通量が増加し踏切事故が多発したためと言われている。",
+   "en": "The area around Akagi Station is a paddy-field district with small hamlets. It is said that the station was moved in 1934 to an intersection with a prefectural road because traffic on that road had increased and level-crossing accidents occurred frequently.",
+   "quotes": [
+    "周囲は小集落がある水田地帯である。",
+    "県道（長野県道221号宮田沢渡線）の交通量が増加し、踏切事故が多発したため、県道との交差点に移転したと言われている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "赤木駅は長野県伊那市にある、JR東海飯田線の駅である。駅の周りは小集落がある水田地帯である。",
+   "en": "Akagi Station is a station on the JR Central Iida Line in Ina, Nagano Prefecture. The area around the station is a paddy-field district with small hamlets.",
+   "quotes": [
+    "赤木駅（あかぎえき）は、長野県伊那市西春近赤木にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "周囲は小集落がある水田地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "赤木駅",
+    108865899
+   ],
+   [
+    "伊那市",
+    112198412
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊那市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E9%82%A3%E5%B8%82",
+    "revision": 112198412,
+    "revision_time": "2026-12-18T08:47:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E9%82%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 現代"
+    ],
+    "qid": "Q840888",
+    "chars": 404
+   }
+  ],
+  "dropped": []
+ }
 }

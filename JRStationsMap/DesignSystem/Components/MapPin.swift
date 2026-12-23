@@ -39,11 +39,17 @@ struct MapPinSize {
 }
 
 struct MapPlace: Identifiable {
+    let id: String
     let name: LocalizedText
     let icon: ImageResource
     let layer: PinLayer
 
-    var id: String { name.japanese }
+    init(id: String? = nil, name: LocalizedText, icon: ImageResource, layer: PinLayer) {
+        self.id = id ?? name.japanese
+        self.name = name
+        self.icon = icon
+        self.layer = layer
+    }
 
     static let toji = MapPlace(name: LocalizedText(japanese: "東寺", english: "Tō-ji"), icon: .pagoda, layer: .history)
     static let honganji = MapPlace(

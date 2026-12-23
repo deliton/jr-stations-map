@@ -2,7 +2,7 @@
  "station_id": "Q7549897",
  "name_ja": "曽波神駅",
  "town": "Q270814",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -112,5 +112,110 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "曽波神駅",
+  "kana": "そばのかみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "旅客のみを取り扱う駅員無配置駅である。",
+    "en": "An unstaffed station that handles passengers only.",
+    "quotes": [
+     "旅客のみを取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "藩米輸送機構",
+    "reading": null,
+    "term_en": "domain rice transport system",
+    "ja": "石巻は北上川流域から集荷される藩米を保管し千石船で江戸や仙台城下へと米を供給する藩米輸送機構の拠点として機能するようになった。",
+    "en": "Ishinomaki stores domain rice collected from the Kitakami River basin and functions as a hub of the domain rice transport system, supplying rice by thousand-koku cargo ships to the shogun's capital and to the Sendai castle town.",
+    "quotes": [
+     "石巻は北上川流域から集荷される藩米を保管し千石船で江戸や仙台城下へと米を供給する藩米輸送機構の拠点として機能するようになった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "曽波神駅",
+    111954670
+   ],
+   [
+    "石巻市",
+    112191737
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%BB%E5%B8%82",
+    "revision": 112191737,
+    "revision_time": "2026-12-17T20:24:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 中世・近世 / サン・ファン・バウティスタ号と石巻",
+     "歴史 / 中世・近世 / 若宮丸の漂流と日本人世界一周",
+     "歴史 / 近代 / 明治維新",
+     "歴史 / 近代 / 町制施行から戦時期まで",
+     "歴史 / 近代 / 戦時下における石巻"
+    ],
+    "qid": "Q270814",
+    "chars": 6164
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石巻地方の歴史と北上川の舟運",
+     "quotes": [
+      "北上川の河岸沿いに本町、中町、住吉町本町が続き"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "曽波神駅の周りは、古くは蝦夷征討の拠点となった地域である。江戸時代には北上川の舟運により米の集積港として発展し、石巻は交易都市として繁栄した。",
+     "quotes": [
+      "朝廷は海道蝦夷経営の拠点として牡鹿柵と桃生城を造営、当地に牡鹿郡・桃生郡を設置し律令制に石巻地方を組み込んだ。",
+      "石巻港は「奥州最大の米の集積港」として発展し、石巻は交易都市として繁栄した。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "曽波神駅は宮城県石巻市にあるJR東日本石巻線の駅である。1956年に国鉄石巻線の駅として開業し、1987年の国鉄分割民営化によりJR東日本の駅となった。",
+     "quotes": [
+      "曽波神駅（そばのかみえき）は、宮城県石巻市鹿又字曽波神前にある、東日本旅客鉄道（JR東日本）石巻線の駅である。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道（JR東日本）の駅となる。"
+     ]
+    }
+   }
+  ]
+ }
 }

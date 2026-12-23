@@ -2,7 +2,7 @@
  "station_id": "Q7667571",
  "name_ja": "寒河駅",
  "town": "Q863741",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,5 +130,88 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "寒河駅",
+  "kana": "そうごえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として建設された駅",
+   "en": "Station built by petition",
+   "quotes": [
+    "請願駅として建設され、建設費全額を地元が負担した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "寒河駅は、1962年に国鉄赤穂線の備前福河駅と日生駅の間に新設された。建設費は全額を地元が負担した請願駅である。",
+   "en": "Sōgo Station opened in 1962 between Bizen-Fukukawa Station and Hinase Station on the JNR Akō Line. It is a petition station whose construction costs were fully borne by the local community.",
+   "quotes": [
+    "請願駅として建設され、建設費全額を地元が負担した。",
+    "1962年（昭和37年）4月1日：国鉄赤穂線備前福河駅 - 日生駅間に新設。気動車の旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "寒河駅は、岡山県備前市日生町寒河にある西日本旅客鉄道赤穂線の駅である。片側は山に面し、反対側は山間の集落となっている。",
+   "en": "Sōgo Station is a station on the JR West Akō Line in Bizen City, Okayama Prefecture. One side faces a mountain, and the other side is a settlement in the mountains.",
+   "quotes": [
+    "寒河駅（そうごえき）は、岡山県備前市日生町寒河にある、西日本旅客鉄道（JR西日本）赤穂線の駅である。駅番号はJR-N16。",
+    "片側は山に面する。その反対側は山間の集落となっており、農地や八幡宮がある。駅から南西に進むと日生運動公園に至る。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petition station",
+    "ja": "請願駅は、地元が建設費を負担して建設された駅である。",
+    "en": "A petition station is a station built with construction costs paid by the local community.",
+    "quotes": [
+     "請願駅として建設され、建設費全額を地元が負担した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "寒河駅",
+    110522062
+   ],
+   [
+    "備前市",
+    112224929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "備前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%B8%82",
+    "revision": 112224929,
+    "revision_time": "2026-12-20T09:33:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%82%99%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q863741",
+    "chars": 414
+   }
+  ],
+  "dropped": []
+ }
 }

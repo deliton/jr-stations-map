@@ -2,7 +2,7 @@
  "station_id": "Q872979",
  "name_ja": "美濃太田駅",
  "town": "Q857305",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -335,5 +335,123 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美濃太田駅",
+  "kana": "みのおおたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "美濃太田駅は、1921年に高山線の終着駅として開業した。1923年には越美南線、1928年には太多線が乗り入れ、鉄道の結節点となった。",
+   "en": "Mino-Ōta Station opened in 1921 as the terminus of the Takayama Main Line. In 1923 a line now run by a local railway company began running through it, and in 1928 the Taita Line joined, making it a rail junction.",
+   "quotes": [
+    "1921年（大正10年）11月12日：高山線（1934年に高山本線に改称）が各務ヶ原駅から延伸した際に、その終着駅として開業。一般駅。",
+    "1923年（大正12年）10月5日：越美南線が美濃町駅（現在の美濃市駅）まで開業し、当駅に乗り入れ。",
+    "1928年（昭和3年）10月1日：太多線が広見駅（現在の可児駅）から当駅まで延伸し、当駅に乗り入れ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "美濃太田駅は岐阜県美濃加茂市太田町にあり、JR東海の高山本線と太多線、長良川鉄道の越美南線が乗り入れる。1998年3月28日に完成した新駅舎が使われている。",
+   "en": "Mino-Ōta Station is in Minokamo, Gifu Prefecture, where JR Central's Takayama Main Line and Taita Line run through it, along with a line operated by a local railway company. The new station building completed on March 28, 1998 is in use.",
+   "quotes": [
+    "美濃太田駅（みのおおたえき）は、岐阜県美濃加茂市太田町にある、東海旅客鉄道（JR東海）・長良川鉄道の駅である。",
+    "JR東海の高山本線と太多線、長良川鉄道の越美南線の3路線が乗り入れ、接続駅となっている。",
+    "1998年（平成10年）3月28日：新駅舎が完成し、使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "越美南線",
+    "reading": null,
+    "term_en": "Local railway line",
+    "ja": "越美南線は、1986年までは日本国有鉄道の路線であった長良川鉄道の路線である。",
+    "en": "The line was run by JNR until 1986 and is now a line of a local railway company.",
+    "quotes": [
+     "なお、越美南線は1986年までは高山本線・太多線同様に日本国有鉄道（国鉄）の路線であったため、長良川鉄道への転換以前は国鉄単独駅であった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）3月28日：新駅舎が完成し、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美濃太田駅",
+    111980253
+   ],
+   [
+    "美濃加茂市",
+    112198864
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美濃加茂市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%BF%83%E5%8A%A0%E8%8C%82%E5%B8%82",
+    "revision": 112198864,
+    "revision_time": "2026-12-18T09:16:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E6%BF%83%E5%8A%A0%E8%8C%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 変遷表 / 昭和",
+     "歴史 / 変遷表 / 平成",
+     "歴史 / 外国人の町"
+    ],
+    "qid": "Q857305",
+    "chars": 1871
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "美濃加茂市の代表駅と国鉄・JRの歴史",
+     "quotes": [
+      "美濃加茂市の代表駅である。駅名の由来は、開業当時の町名である加茂郡太田町による。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "太多線",
+     "text": "太多線は、当駅が終点となるJR東海の路線である。",
+     "quotes": [
+      "太多線は当駅が終点、越美南線は当駅が起点である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "特急「ひだ」",
+     "text": "特急「ひだ」は、名古屋駅で東海道新幹線と接続する特急列車である。",
+     "quotes": [
+      "「ひだ」は名古屋駅で東海道新幹線（東京駅方面・新大阪駅方面）と接続する（東京駅から約2時間30分）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

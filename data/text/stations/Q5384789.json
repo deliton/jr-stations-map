@@ -2,7 +2,7 @@
  "station_id": "Q5384789",
  "name_ja": "恵良駅",
  "town": "Q1184672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,83 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "恵良駅",
+  "kana": "えらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "恵良駅は1937年に宮原線の分岐駅となり、1984年までは当駅から宮原線が分岐していた。",
+   "en": "Era Station became a junction station of the Miyahara Line in 1937, and until 1984 the Miyahara Line branched off from this station.",
+   "quotes": [
+    "1937年（昭和12年）6月27日：宮原線の当駅 - 宝泉寺間が開業、分岐駅となる。",
+    "1984年までは当駅から宮原線が分岐していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "恵良駅は九重町にあり、九州旅客鉄道（JR九州）久大本線の駅である。駅舎は「先哲史料館」を併設した新駅舎である。",
+   "en": "Era Station is in Kokonoe Town and is a station on the Kyūdai Main Line operated by JR Kyushu. The station building is a new building that houses a historical materials museum.",
+   "quotes": [
+    "恵良駅（えらえき）は、大分県玖珠郡九重町大字右田にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "2015年（平成27年）3月31日：「先哲史料館」を併設した新駅舎が落成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）3月31日：「先哲史料館」を併設した新駅舎が落成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "恵良駅",
+    110350168
+   ],
+   [
+    "九重町",
+    112228379
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "九重町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%E7%94%BA",
+    "revision": 112228379,
+    "revision_time": "2026-12-20T14:27:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B9%9D%E9%87%8D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1184672",
+    "chars": 70
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宮原線の分岐駅としての歴史",
+     "quotes": [
+      "1984年までは当駅から宮原線が分岐していた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

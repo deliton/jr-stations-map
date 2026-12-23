@@ -2,7 +2,7 @@
  "town_id": "Q212704",
  "name_ja": "中央区 (東京都)",
  "name_en": "Chūō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -34,7 +34,7 @@
   {
    "year": 1878,
    "ja": "東京15区のうち日本橋区と京橋区が誕生する。",
-   "en": "Two of Tokyo's 15 wards, including Kyōbashi Ward, come into being.",
+   "en": "Two of Tokyo's 15 wards come into being.",
    "quote": "1878年11月2日施行の郡区町村編制法に基づく東京15区のうち、日本橋区と京橋区が誕生。",
    "source": "S2"
   }
@@ -46,7 +46,9 @@
    "quotes": [
     "1603年4月14日 - 日本橋（初代）が架橋される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "日本橋の架橋（1603年）",
+   "title_en": "Bridge is built over the river (1603)"
   },
   {
    "ja": "1869年に築地鉄砲洲に外国人居留地が設置された。",
@@ -54,7 +56,9 @@
    "quotes": [
     "1869年 - 築地鉄砲洲（今日の明石町付近）に外国人居留地設置（〜1899年）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "築地鉄砲洲の外国人居留地（1869年）",
+   "title_en": "Foreign settlement opens in the district (1869)"
   },
   {
    "ja": "寛政の改革で石川島に人足寄場が設置された。",
@@ -62,7 +66,9 @@
    "quotes": [
     "寛政の改革では雇用政策として石川島（現在の大川端）に人足寄場が設置された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "石川島の人足寄場（寛政の改革）",
+   "title_en": "Island relief workhouse opens during reforms"
   },
   {
    "ja": "東京市の地理的中央に位置することなどから区名が名付けられた。",
@@ -70,7 +76,9 @@
    "quotes": [
     "東京市（現在の東京都区部）の地理的中央に位置すること点、経済文化の中心地であることから名付けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -103,5 +111,14 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "区名の由来：東京市の地理的中央"
+  }
+ ],
+ "retranslated": 2
 }

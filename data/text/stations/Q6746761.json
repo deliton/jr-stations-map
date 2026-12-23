@@ -2,7 +2,7 @@
  "station_id": "Q6746761",
  "name_ja": "万能倉駅",
  "town": "Q661038",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -221,6 +221,116 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The former post station on the San'yō road, a town whose name still recalls its post station role"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around the station is a town whose name still recalls that it was a post station on the San'yō road."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "万能倉駅",
+  "kana": "まなぐらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽道の駅家（宿駅）であった駅家町",
+   "en": null,
+   "quotes": [
+    "その名残が市北部地区の駅家町の地名で文字通り山陽道の駅家（宿駅）であったことを示している。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、山陽道の宿駅であったことが地名に残る駅家町である。",
+   "en": "Around the station is Ekiya Town, whose name remembers that it was a post station on the Sanyo Road.",
+   "quotes": [
+    "万能倉駅（まなぐらえき）は、広島県福山市駅家町大字万能倉にある、西日本旅客鉄道（JR西日本）福塩線の駅である。",
+    "その名残が市北部地区の駅家町の地名で文字通り山陽道の駅家（宿駅）であったことを示している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "万能倉駅は、広島県福山市駅家町にある、西日本旅客鉄道（JR西日本）福塩線の駅である。駅北側の県道沿いの「万能倉駅北」バス停に、井笠バスカンパニーの路線バスが発着する。",
+   "en": "Managura Station is a station on the Fukuen Line, operated by JR West, in a town in Fukuyama, Hiroshima Prefecture. On the prefectural road along the north side of the station, route buses run by a local bus company stop at the Managura Station North bus stop.",
+   "quotes": [
+    "万能倉駅（まなぐらえき）は、広島県福山市駅家町大字万能倉にある、西日本旅客鉄道（JR西日本）福塩線の駅である。",
+    "駅北側の県道沿いに「万能倉駅北」バス停があり、井笠バスカンパニーの路線バスが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "万能倉駅",
+    112027398
+   ],
+   [
+    "福山市",
+    112225081
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福山市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B1%B1%E5%B8%82",
+    "revision": 112225081,
+    "revision_time": "2026-12-20T09:46:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 市制施行後",
+     "歴史 / （旧・福山市）",
+     "歴史 / 年表（現・福山市）",
+     "歴史 / 年表（現・福山市） / 越県合併の模索",
+     "歴史 / 年表（現・福山市） / 越県合併の模索 / 騒動の経緯"
+    ],
+    "qid": "Q661038",
+    "chars": 6163
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "駅家",
+     "text": "駅家は、山陽道の宿駅を意味する語である。",
+     "quotes": [
+      "その名残が市北部地区の駅家町の地名で文字通り山陽道の駅家（宿駅）であったことを示している。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ekiya, a Former Post Town on the Sanyo Road"
+   }
+  ]
+ },
+ "retranslated": 2
 }

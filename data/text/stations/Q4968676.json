@@ -2,7 +2,7 @@
  "station_id": "Q4968676",
  "name_ja": "似内駅",
  "town": "Q317827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "似内駅",
+  "kana": "にたないえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "似内は1889年の町村制施行で発足した宮野目村の一部となった地域である。",
+   "en": "Nitanai became part of a village formed under the town and village system in 1889.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制の施行により、現在の花巻市域に以下の町村が発足。",
+    "宮野目村 ← 東宮野目村、西宮野目村、葛村、田力村、庫理村、柏葉村、上似内村、下似内村、北飯豊村"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "似内駅は岩手県花巻市上似内にある、東日本旅客鉄道釜石線の駅である。駅は花巻市の郊外にある。",
+   "en": "Nitanai Station is a JR East station on the Kamaishi Line, located in Hanamaki, Iwate Prefecture. The station is on the outskirts of Hanamaki.",
+   "quotes": [
+    "似内駅（にたないえき）は、岩手県花巻市上似内にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "花巻市の郊外にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "似内駅",
+    111657470
+   ],
+   [
+    "花巻市",
+    112191652
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "花巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B7%BB%E5%B8%82",
+    "revision": 112191652,
+    "revision_time": "2026-12-17T20:13:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%B1%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q317827",
+    "chars": 1777
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道の開業と国有化",
+     "quotes": [
+      "岩手軽便鉄道により、その最初の開業区間の一部として1913年（大正2年）10月25日に開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

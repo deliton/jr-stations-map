@@ -2,7 +2,7 @@
  "town_id": "Q1203580",
  "name_ja": "鋸南町",
  "name_en": "Kyonan",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -68,7 +68,9 @@
     "1180年（治承4年）、石橋山の戦いに敗れた源頼朝は箱根別当にかくまわれた後、現在の神奈川県足柄下郡真鶴町から出航。",
     "安房国平北郡猟島（現在の竜島付近）に到着。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "醍醐新兵衛定明により、関東初の商業捕鯨が行われた。",
@@ -76,7 +78,9 @@
    "quotes": [
     "醍醐新兵衛定明により、関東初の商業捕鯨が行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "関東初の商業捕鯨",
+   "title_en": "First commercial whaling in the Kanto region"
   },
   {
    "ja": "保田は浮世絵師菱川師宣の出身地としても知られた。",
@@ -84,7 +88,9 @@
    "quotes": [
     "鋸南町の保田は浮世絵師菱川師宣の出身地としても知られる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "菱川師宣の出身地",
+   "title_en": "Birthplace of Hishikawa Moronobu"
   },
   {
    "ja": "明治時代に夏目漱石なども訪れた保田海岸は、房州海水浴発祥地であった。",
@@ -92,9 +98,19 @@
    "quotes": [
     "風光明媚な保田海岸は明治時代に夏目漱石なども訪れた房州海水浴発祥地であり、小林一茶、徳富蘆花、若山牧水、獅子文六らが愛した文化人の里でもあった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "保田海岸と房州海水浴発祥地",
+   "title_en": "Hota Beach and birthplace of seaside bathing in Boshu"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "源頼朝の安房上陸"
+  }
+ ]
 }

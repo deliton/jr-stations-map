@@ -2,7 +2,7 @@
  "station_id": "Q5509828",
  "name_ja": "古高松南駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,5 +104,70 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "古高松南駅",
+  "kana": "ふるたかまつみなみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅前の平田池は、香川用水が完成するまで付近の住民の飲料用水であったという。池の北端の森は「王墓」と呼ばれる遺跡である。",
+   "en": "Hirata Pond in front of the station was the drinking water for nearby residents until the regional irrigation canal was completed, it is said. The forest at the north end of the pond is a ruin called Ōhaka.",
+   "quotes": [
+    "国道をはさんで駅前に広がる大きな池。香川用水が完成するまでは付近の住民の飲料用水であったという。",
+    "その北端にある森は「王墓（おうはか）」と呼ばれる遺跡であり、「景行天皇の王子で讃岐国の国造の始祖神櫛王の墓所」という看板（旧牟礼町教育委員会）がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "古高松南駅は、香川県高松市にあるJR四国高徳線の駅である。駅番号はT22である。",
+   "en": "Furutakamatsu-Minami Station is a station on the Kōtoku Line of JR Shikoku in Takamatsu, Kagawa Prefecture. Its station number is T22.",
+   "quotes": [
+    "古高松南駅（ふるたかまつみなみえき）は、香川県高松市高松町にある四国旅客鉄道（JR四国）高徳線の駅である。駅番号はT22。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "古高松南駅",
+    112003646
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "平田池と王墓の遺跡",
+     "quotes": [
+      "平田池",
+      "その北端にある森は「王墓（おうはか）」と呼ばれる遺跡であり、「景行天皇の王子で讃岐国の国造の始祖神櫛王の墓所」という看板（旧牟礼町教育委員会）がある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "平田池",
+     "text": "平田池は、国道をはさんで駅前に広がる大きな池である。",
+     "quotes": [
+      "国道をはさんで駅前に広がる大きな池。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

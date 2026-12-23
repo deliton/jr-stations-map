@@ -2,7 +2,7 @@
  "station_id": "Q5366364",
  "name_ja": "矢川駅",
  "town": "Q330007",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -273,5 +273,106 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "矢川駅",
+  "kana": "やがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元住民の寄付で開設された矢川停留場",
+   "en": "Yagawa Stop was opened with donations from local residents",
+   "quotes": [
+    "1932年（昭和7年）5月20日：地元住民の寄付により南武鉄道の矢川停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "矢川駅の周辺は、1926年に箱根土地が学園都市構想に基づき国立学園町地区を開発した地域である。駅は1932年に地元住民の寄付により南武鉄道の矢川停留場として開設された。",
+   "en": "The area around Yagawa Station is where a land company developed a residential district in 1926 under a campus-town concept. The station opened in 1932 as the Yagawa stop of a private railway company, funded by donations from local residents.",
+   "quotes": [
+    "1926年：箱根土地（後のコクド）により、東京商科大学（現・一橋大学）を中心に据えた学園都市構想に基づき、国立学園町地区開発。分譲開始。鉄道省中央線国分寺駅 - 立川駅に国立駅開設。",
+    "1932年（昭和7年）5月20日：地元住民の寄付により南武鉄道の矢川停留場として開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "矢川駅は東京都国立市にあり、東日本旅客鉄道（JR東日本）南武線の駅である。駅舎は新駅舎で、2024年11月5日からスマートホームドアの使用を開始している。",
+   "en": "Yagawa Station is in Kunitachi, Tokyo, and is a station on the Nambu Line of JR East. The station building is new, and smart platform doors have been in use since November 5, 2024.",
+   "quotes": [
+    "矢川駅（やがわえき）は、東京都国立市大字石田字鶉久保にある、東日本旅客鉄道（JR東日本）南武線の駅である。",
+    "3月21日：新駅舎使用開始。これに伴いエレベーターとエスカレーターも使用開始。",
+    "2024年（令和6年）11月5日：スマートホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "矢川",
+    "reading": null,
+    "term_en": "Yagawa",
+    "ja": "近くを流れる小川の名である。",
+    "en": "The name of a stream that flows nearby.",
+    "quotes": [
+     "駅名は、近くを流れる「矢川」と言う名の小川に由来する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国立",
+    "reading": null,
+    "term_en": "Kunitachi",
+    "ja": "国分寺駅と立川駅の両駅から1字ずつ取って名付けられた名前である。",
+    "en": "The name was made by taking one character from each of Kokubunji Station and Tachikawa Station.",
+    "quotes": [
+     "中央線国分寺駅と立川駅の中間（西国分寺駅は後から開設）にできる新しい駅とこの地区に、両駅から1字ずつ取って「国立」と名付けたことによる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2011,
+   "quote": "3月21日：新駅舎使用開始。これに伴いエレベーターとエスカレーターも使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "矢川駅",
+    111891708
+   ],
+   [
+    "国立市",
+    112044712
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "国立市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%B8%82",
+    "revision": 112044712,
+    "revision_time": "2026-12-06T08:34:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%BD%E7%AB%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q330007",
+    "chars": 960
+   }
+  ],
+  "dropped": []
+ }
 }

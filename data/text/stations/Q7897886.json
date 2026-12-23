@@ -2,7 +2,7 @@
  "station_id": "Q7897886",
  "name_ja": "魚沼中条駅",
  "town": "Q858369",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -105,7 +105,7 @@
   {
    "year": 1927,
    "ja": "十日町線の越後岩沢－十日町間の開業とともに、この駅が開設される。",
-   "en": "The station opens together with the Echigo-Iwasawa–Tōkamachi section of the line.",
+   "en": "This station opens along with the opening of the Tōkamachi Line section between the nearby station and Tōkamachi.",
    "quote": "1927年（昭和2年）11月15日：十日町線・越後岩沢 - 十日町間開業と共に開設。",
    "source": "S1"
   },
@@ -175,5 +175,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "魚沼中条駅",
+  "kana": "うおぬまなかじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "「魚沼」を冠した駅",
+   "en": "A Station Named After a Local Region",
+   "quotes": [
+    "開業当時既に新潟県内に中条駅があったために、（旧国名の「越後」は付けず）「魚沼」を冠した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "魚沼中条駅は、新潟県十日町市中条にある東日本旅客鉄道（JR東日本）飯山線の駅である。駅の周辺には魚沼中条郵便局や十日町市立中条中学校がある。",
+   "en": "Uonuma-Nakajō Station is a station on the Iiyama Line of JR East, located in Nakajō, Tōkamachi, Niigata Prefecture. Around the station are the Uonuma-Nakajō Post Office and a municipal junior high school in Nakajō.",
+   "quotes": [
+    "魚沼中条駅（うおぬまなかじょうえき）は、新潟県十日町市中条にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+    "魚沼中条郵便局",
+    "十日町市立中条中学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "魚沼中条駅",
+    104764713
+   ],
+   [
+    "十日町市",
+    112197620
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "十日町市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%97%A5%E7%94%BA%E5%B8%82",
+    "revision": 112197620,
+    "revision_time": "2026-12-18T07:51:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%81%E6%97%A5%E7%94%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 縄文時代",
+     "歴史 / 弥生時代",
+     "歴史 / 飛鳥時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治期",
+     "歴史 / 大正期",
+     "歴史 / 昭和・戦前戦中期",
+     "歴史 / 昭和・戦後期",
+     "歴史 / 平成期"
+    ],
+    "qid": "Q858369",
+    "chars": 2722
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "魚沼中条駅の周辺は、縄文時代に大規模な集落が営まれた笹山遺跡がある地域である。",
+     "quotes": [
+      "紀元前3000年頃（縄文時代中期）- 大規模な集落を営むようになる。この頃、火焔型土器が作られる。（笹山遺跡、池ノ端遺跡、麻畑原A遺跡など）",
+      "笹山遺跡"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

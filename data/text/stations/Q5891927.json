@@ -2,7 +2,7 @@
  "station_id": "Q5891927",
  "name_ja": "本塩釜駅",
  "town": "Q496448",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,7 +321,7 @@
   {
    "year": 2018,
    "ja": "駅構内に商業施設「tekute ほんしおがま」が開業する。",
-   "en": null,
+   "en": "A commercial facility whose name begins with \"tekute\" opens inside the station premises.",
    "quote": "11月27日：駅構内に商業施設「tekute ほんしおがま」が開業。",
    "source": "S1"
   }
@@ -343,5 +343,87 @@
    "item": "Opens a commercial facility called tekute Hon shiogama inside the station premises."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "本塩釜駅",
+  "kana": "ほんしおがまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "古代に陸奥国府の港である国府津が塩竃市に造られた。明治時代には埠頭と直結する鉄道が敷かれ、陸海の物流の結節点となった。",
+   "en": "In ancient times, Kōzu, the port of the provincial capital, was built in Shiogama. In the Meiji period, a railway connecting to the wharf was laid, making it a hub for land and sea logistics.",
+   "quotes": [
+    "陸奥国府の国府の港である国府津が塩竃市に造られた。",
+    "1887年（明治20年）に、今の東北本線の前身にあたる日本鉄道は、埠頭と直結する塩竈駅（現在の塩釜駅とは別）まで線路を敷いた。",
+    "このことで、宮城県、あるいは東北地方における陸海の物流の結節点となり、流通業が大きく発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "本塩釜駅は宮城県塩竈市海岸通にあるJR東日本仙石線の駅である。駅構内には商業施設「tekute ほんしおがま」があり、駅は塩竈市の中心部に位置する。",
+   "en": "Hon-Shiogama Station is a station on the Senseki Line of JR East in Shiogama, Miyagi Prefecture. The station building houses a commercial facility called tekute Hon-Shiogama, and the station is located in the centre of Shiogama.",
+   "quotes": [
+    "本塩釜駅（ほんしおがまえき）は、宮城県塩竈市海岸通にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "2018年（平成30年）11月27日：駅構内に商業施設「tekute ほんしおがま」が開業。塩竈市観光案内所が同駅構内へ移転。",
+    "駅は塩竈市の中心部に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本塩釜駅",
+    111569778
+   ],
+   [
+    "塩竈市",
+    112191741
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塩竈市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%A9%E7%AB%88%E5%B8%82",
+    "revision": 112191741,
+    "revision_time": "2026-12-17T20:25:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%A9%E7%AB%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q496448",
+    "chars": 2304
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "港町の中心駅として発展",
+     "quotes": [
+      "入り船・出船に賑わう、県下屈指の港町の中心駅"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

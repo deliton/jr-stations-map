@@ -2,7 +2,7 @@
  "station_id": "Q1441270",
  "name_ja": "オレンジタウン駅",
  "town": "Q857202",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -112,5 +112,53 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "オレンジタウン駅",
+    111929738
+   ],
+   [
+    "さぬき市",
+    112225713
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さぬき市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82",
+    "revision": 112225713,
+    "revision_time": "2026-12-20T10:37:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q857202",
+    "chars": 182
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "住宅団地と高速道路に囲まれた駅の周り",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

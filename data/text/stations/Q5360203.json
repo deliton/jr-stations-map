@@ -2,7 +2,7 @@
  "station_id": "Q5360203",
  "name_ja": "杵築駅",
  "town": "Q850359",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -301,5 +301,58 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "杵築駅",
+  "kana": "きつきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "杵築駅",
+    111006949
+   ],
+   [
+    "杵築市",
+    112228351
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "杵築市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B5%E7%AF%89%E5%B8%82",
+    "revision": 112228351,
+    "revision_time": "2026-12-20T14:23:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B5%E7%AF%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q850359",
+    "chars": 749
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "旧杵築藩城下町と国鉄・国東鉄道の駅",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q335427",
  "name_ja": "木更津市",
  "name_en": "Kisarazu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -71,7 +71,9 @@
    "quotes": [
     "1614年（慶長19年）大坂冬の陣に木更津の水夫24名が徳川幕府方について戦功を上げる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "木更津水夫の大坂冬の陣戦功",
+   "title_en": "Kisarazu Sailors' Merit at Osaka Winter Siege"
   },
   {
    "ja": "1950年に金鈴塚古墳の発掘調査が行われた。この古墳から純金製の5つの金鈴などが出土された。",
@@ -80,7 +82,9 @@
     "1950年（昭和25年）市内長須賀の金鈴塚古墳（二子塚古墳）の発掘調査が行われる。",
     "この古墳からは大刀や銅容器・武具・古墳名称の元となる純金製の5つの金鈴などが出土されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "金鈴塚古墳の発掘調査と出土品",
+   "title_en": "Ancient burial mound excavation and finds"
   },
   {
    "ja": "1994年にDNA専門の研究所としては世界初となるかずさDNA研究所が開設された。",
@@ -88,7 +92,9 @@
    "quotes": [
     "1994年（平成6年）にはDNA専門の研究所としては世界初となるかずさDNA研究所が開設する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "かずさDNA研究所の開設",
+   "title_en": "Opening of a DNA research institute"
   },
   {
    "ja": "1976年9月10日に市の人口が10万人を超えた。",
@@ -96,7 +102,9 @@
    "quotes": [
     "1976年（昭和51年）9月10日 — 市の人口が10万人を超す。千葉県で9番目の10万人都市となる"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -111,5 +119,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "市の人口10万人突破"
+  }
+ ]
 }

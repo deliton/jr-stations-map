@@ -2,7 +2,7 @@
  "station_id": "Q38277538",
  "name_ja": "糸島高校前駅",
  "town": "Q1011145",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -119,5 +119,108 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "糸島高校前駅",
+  "kana": "いとしまこうこうまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "糸島中学校前駅と浦志駅の歴史",
+   "en": "History of Two Stations in Itoshima",
+   "quotes": [
+    "筑肥線が北九州鉄道だった時代の1932年（昭和7年）に、当駅より筑前前原寄り（姪浜から11.6km地点）に糸島中学校前駅が設置され、1937年（昭和12年）の国有化と同時に浦志駅と改称されたが、戦時体制下の1941年（昭和16年）に廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある伊都の杜は、弥生時代に栄えた伊都国と推定する研究者が多い糸島地方にある。",
+   "en": "The station is in Ito-no-Mori, in the Itoshima area, which many researchers believe was the site of the ancient Ito kingdom that flourished in the Yayoi period.",
+   "quotes": [
+    "糸島高校前駅（いとしまこうこうまええき）は、福岡県糸島市伊都の杜一丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "中国の歴史書である「魏志倭人伝」には、弥生時代に栄えた「伊都国」の記述があり、糸島地方を伊都国と推定する研究者が多い。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "糸島市にある九州旅客鉄道（JR九州）筑肥線の駅である。北口側と南口側に糸島市コミュニティバス（はまぼう号）の路線が乗り入れる。",
+   "en": "The station, on the Chikuhi Line operated by JR Kyushu, is in Itoshima City. Routes of the Itoshima City community bus serve both the north and south exits.",
+   "quotes": [
+    "糸島高校前駅（いとしまこうこうまええき）は、福岡県糸島市伊都の杜一丁目にある、九州旅客鉄道（JR九州）筑肥線の駅である。",
+    "北口側に「糸島高校前駅北口」停留所、南口側に「糸島高校前駅南口」停留所があり、糸島市コミュニティバス（はまぼう号）の路線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新設合併",
+    "reading": null,
+    "term_en": "consolidation merger",
+    "ja": "旧市町を廃止し、新たな市町を発足させる対等な合併である。",
+    "en": "A merger of equals in which the former cities and towns are abolished and a new city or town is formed.",
+    "quotes": [
+     "合併の方式は、周辺部となる旧2町に配慮し「新設合併」（対等合併、発足時に旧3市町を廃止）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "糸島高校前駅",
+    111005170
+   ],
+   [
+    "糸島市",
+    112226274
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸島市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E5%B3%B6%E5%B8%82",
+    "revision": 112226274,
+    "revision_time": "2026-12-20T11:21:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 合併までの経緯"
+    ],
+    "qid": "Q1011145",
+    "chars": 2379
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "はまぼう号",
+     "en": "Hamabō Gō"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "The station is in Itoshima City, on the Chikuhi Line operated by JR Kyushu. Routes of the Itoshima City community bus (Hamabō Gō) run to the north and south exits."
+   }
+  ]
+ },
+ "retranslated": 2
 }

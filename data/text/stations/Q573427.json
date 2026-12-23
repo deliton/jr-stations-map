@@ -2,7 +2,7 @@
  "station_id": "Q573427",
  "name_ja": "五井駅",
  "town": "Q207881",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -312,5 +312,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "五井駅",
+  "kana": "ごいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名改称運動が何度も起こった五井駅",
+   "en": "Goi Station, Site of Repeated Renaming Campaigns",
+   "quotes": [
+    "五井駅を「市原駅」「市原中央駅」「市原五井駅」のいずれかに改称しようという運動が何度も起こっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "市原市の中心部・五井地区に位置する五井駅には、JR東日本の内房線と小湊鉄道の小湊鉄道線が乗り入れており、接続駅となっている。",
+   "en": "Located in the central Goi area of Ichihara, Goi Station is where JR East's Uchibō Line and a local private railway's line both run, making it a connecting station.",
+   "quotes": [
+    "市原市の中心部・五井地区に位置し、市原市の代表駅ともなっている。",
+    "JR東日本の内房線と小湊鉄道の小湊鉄道線が乗り入れており、接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1978,
+   "quote": "1978年（昭和53年）8月26日：橋上駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五井駅",
+    111926739
+   ],
+   [
+    "市原市",
+    111860541
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%8E%9F%E5%B8%82",
+    "revision": 111860541,
+    "revision_time": "2026-11-22T07:28:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 - 近現代",
+     "歴史 / 市制施行に際して",
+     "歴史 / 市制施行後",
+     "歴史 / 年表"
+    ],
+    "qid": "Q207881",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅のある市原市は、中世においては千葉氏の勢力下にあったが、千葉氏の勢力が次第に衰えると、里見氏などの新興勢力の伸張を許した地域である。",
+     "quotes": [
+      "中世においては千葉氏の勢力下にあったが、千葉氏の勢力が次第に衰えると、里見氏などの新興勢力の伸張を許した。"
+     ]
+    }
+   }
+  ]
+ }
 }

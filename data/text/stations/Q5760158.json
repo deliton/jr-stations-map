@@ -2,7 +2,7 @@
  "station_id": "Q5760158",
  "name_ja": "肥後長浜駅",
  "town": "Q861262",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -179,7 +179,114 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Higo-Nagahama Station is a station on the Misumi Line (Amakusa Misumi Line) of JR Kyushu, located in Uto, Kumamoto Prefecture. The sea is nearby, and there are several beach houses in the area."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "あまくさみすみ線",
+    "en": "Amakusa Misumi Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Higo-Nagahama Station is a station on the JR Kyushu Misumi Line (Amakusa Misumi Line) in Uto, Kumamoto Prefecture. The sea is close by, and there are several beach huts nearby."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Station in Uto, Kumamoto Prefecture, on the JR Kyushu Misumi Line (Amakusa Misumi Line). The sea is close to the area around the station, and there are several beach huts nearby."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "肥後長浜駅",
+  "kana": "ひごながはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮停留所から始まった肥後長浜駅",
+   "en": "Higo-Nagahama Station began as a temporary stop",
+   "quotes": [
+    "肥後長浜仮停留所として、鉄道省が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある宇土市は、中世に宇土城が築かれた地である。1646年には細川行孝を藩主とする宇土支藩が置かれ、近代に入ってからも商工業の中心であり続けた。",
+   "en": "The city of Uto, where the station is located, was the site of a castle built in the medieval period. In 1646 a branch domain was established under a feudal lord, and after entering the modern era the city remained a center of commerce and industry.",
+   "quotes": [
+    "中世宇土城は1048年に築城されたと考えられている。",
+    "加藤家が改易となった後、細川家が肥後国に入り1646年、細川行孝を藩主とする宇土支藩（3万石）が置かれた。",
+    "近代に入ってからも九州商業銀行（肥後銀行の前身）や火力発電所・マッチ工場などが建設され、商工業の中心であり続けた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "熊本県宇土市にある九州旅客鉄道三角線（あまくさみすみ線）の駅である。駅の周りは海が近く、周辺には海の家が数軒ある。",
+   "en": null,
+   "quotes": [
+    "肥後長浜駅（ひごながはまえき）は、熊本県宇土市長浜町西の二にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
+    "海が近く、周辺には海の家が数軒ある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥後長浜駅",
+    104738435
+   ],
+   [
+    "宇土市",
+    112228007
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇土市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%B8%82",
+    "revision": 112228007,
+    "revision_time": "2026-12-20T13:57:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9C%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 宇土市発足以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861262",
+    "chars": 1220
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "あまくさみすみ線",
+     "en": "Amakusa Misumi Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "It is a station on the Misumi Line of JR Kyushu in Uto, Kumamoto Prefecture, also known as the Amakusa Misumi Line. The sea is close to the station area, and there are several beach houses nearby."
+   }
+  ]
+ },
+ "retranslated": 2
 }

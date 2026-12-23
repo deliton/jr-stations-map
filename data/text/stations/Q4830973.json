@@ -2,7 +2,7 @@
  "station_id": "Q4830973",
  "name_ja": "愛子駅",
  "town": "Q46747",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -318,5 +318,125 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "愛子駅",
+  "kana": "あやしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仙山線の終点として始まった駅の歴史",
+   "en": "The history of a station that began as the terminus of the Senzan Line",
+   "quotes": [
+    "1929年（昭和4年）に仙山東線の終点駅として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "愛子駅の周りは、関山街道の愛子宿の近くに駅ができたことで広瀬村の中心駅となり、合併後は宮城村（後に宮城町）の中心駅となった場所である。",
+   "en": "Ayashi Station sits near the Ayashi post town on the Sekiyama Kaido, a historic road. Because the station was built there, it became the central station of a village, and after the merger it became the central station of a town.",
+   "quotes": [
+    "関山街道の愛子宿の近くにできた駅で、当時の広瀬村の中心駅であり、合併して宮城村（後に宮城町）ができるとその中心駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "愛子駅は仙台市青葉区にあり、東日本旅客鉄道仙山線の駅である。仙台方面からの列車は大部分が当駅で折り返しとなる。",
+   "en": "Ayashi Station is in Aoba Ward, Sendai, and is a station on the JR East Senzan Line. Most trains from the Sendai direction turn back at this station.",
+   "quotes": [
+    "愛子駅（あやしえき）は、宮城県仙台市青葉区愛子中央1丁目にある、東日本旅客鉄道（JR東日本）仙山線の駅である。",
+    "仙台方面からの列車は大部分が当駅で折り返しとなる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "Suicaは、ICカードの名称であり、愛子駅では2003年10月26日から仙台方面のみで利用が可能となった。",
+    "en": "Suica is the name of an IC card, and at Ayashi Station it has been usable only in the Sendai direction since October 26, 2003.",
+    "quotes": [
+     "10月26日：ICカード「Suica」の利用が可能となる（仙台方面のみ）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "市街化調整区域",
+    "reading": null,
+    "term_en": "urban development control zone",
+    "ja": "市街化調整区域は、駅の南側の水田が残されている区域である。",
+    "en": "An urban development control zone is the area south of the station where rice paddies remain.",
+    "quotes": [
+     "この周辺から南側は市街化調整区域として水田が残されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）1月20日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "愛子駅",
+    111954294
+   ],
+   [
+    "仙台市",
+    112220063
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "仙台市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%99%E5%8F%B0%E5%B8%82",
+    "revision": 112220063,
+    "revision_time": "2026-12-20T02:34:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%99%E5%8F%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 仙台市域の仙台と他の町村",
+     "歴史 / 先史",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 古代 / 飛鳥時代",
+     "歴史 / 古代 / 奈良時代",
+     "歴史 / 古代 / 平安時代",
+     "歴史 / 中世 / 鎌倉時代",
+     "歴史 / 中世 / 室町時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代"
+    ],
+    "qid": "Q46747",
+    "chars": 6193
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "転車台",
+     "text": "転車台は、機関車の向きを変えるための設備である。",
+     "quotes": [
+      "西に路線が延長されるまでは、機関車の転車台を備えていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

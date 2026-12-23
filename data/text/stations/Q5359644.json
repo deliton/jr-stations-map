@@ -2,7 +2,7 @@
  "station_id": "Q5359644",
  "name_ja": "大野城駅",
  "town": "Q385762",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,116 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大野城駅",
+  "kana": "おおのじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "春日信号場から始まった駅の歴史",
+   "en": "A Station History Begun at Kasuga Signal Station",
+   "quotes": [
+    "1946年（昭和21年）6月10日：春日信号場として運輸省が開設。",
+    "1989年（平成元年）3月11日：地元の駅名改名運動により大野城駅（おおのじょうえき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある白木原は、博多から日田へ至る日田街道の経由地であった。",
+   "en": "The station is in Shirakibaru, which was a stopover on the Hita Highway running from a major city to Hita.",
+   "quotes": [
+    "一方、筑前の日田街道は、博多から太宰府・二日市・甘木などの宿を経て日田へ至る街道で、別名代官道とも称されていた。",
+    "2023年現在の当市内の経由地は、山田・雑餉隈・筒井・瓦田・白木原・東大利で、中でも雑餉隈は間の宿としてにぎわっていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大野城駅は福岡県大野城市にあるJR九州鹿児島本線の駅である。現在は快速列車も停車する。",
+   "en": "Ōnojō Station is on the Kagoshima Main Line operated by JR Kyushu, in Ōnojō, Fukuoka Prefecture. It is also served by rapid trains.",
+   "quotes": [
+    "大野城駅（おおのじょうえき）は、福岡県大野城市白木原一丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "国鉄時代には、博多 - 鳥栖間で当駅だけ通過する普通列車が存在したが、その後利用客が急増し、現在は快速列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "日田街道",
+    "reading": null,
+    "term_en": "Hita Road",
+    "ja": "日田街道は、博多から太宰府などを経て日田へ至る街道である。",
+    "en": "The Hita Road ran from Hakata, past several other towns, to Hita.",
+    "quotes": [
+     "一方、筑前の日田街道は、博多から太宰府・二日市・甘木などの宿を経て日田へ至る街道で、別名代官道とも称されていた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "新川",
+    "reading": null,
+    "term_en": "Shinkawa",
+    "ja": "新川は、朝倉地域の年貢米などを福岡に運ぶための運河である。",
+    "en": "The Shinkawa was a canal that carried annual rice tribute and other goods from the Asakura area to a nearby city.",
+    "quotes": [
+     "1750年（寛永3年）には、当郡朝倉地域で作られた年貢米、麦などの諸物資を福岡に運ぶための運河「新川」が開かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大野城駅",
+    111721328
+   ],
+   [
+    "大野城市",
+    112226238
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大野城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E%E5%B8%82",
+    "revision": 112226238,
+    "revision_time": "2026-12-20T11:18:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%87%8E%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始、古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代（平成、令和時代）",
+     "歴史 / 年表",
+     "歴史 / 発祥"
+    ],
+    "qid": "Q385762",
+    "chars": 3916
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1990,
+     "quote": "1990年（平成2年） 8月20日：現在の橋上駅となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1073324",
  "name_ja": "大阪天満宮駅",
  "town": "Q1207746",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,7 +116,7 @@
  ],
  "about": {
   "ja": "大阪天満宮駅は、大阪府大阪市北区にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。駅シンボルは、大阪天満宮の神紋に因み、「梅」である。駅カラーは薄藍である。",
-  "en": "Ōsakatemmangū Station is a station on the JR Tōzai Line, operated by JR West, in Kita Ward, Osaka, Osaka Prefecture. The station symbol is the plum blossom, taken from the sacred crest of Ōsakatemmangū. The station color is pale indigo.",
+  "en": "Ōsakatemmangū Station is a station on the JR Tōzai Line operated by JR West, in Kita Ward, Osaka, Osaka Prefecture. The station symbol is the plum blossom, drawn from the crest of Ōsakatemmangū shrine. The station color is light indigo.",
   "quotes": [
    "大阪天満宮駅（おおさかてんまんぐうえき）は、大阪府大阪市北区東天満二丁目にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。",
    "駅シンボルは、大阪天満宮の神紋に因み、「梅」である。",
@@ -127,7 +127,7 @@
   {
    "year": 1996,
    "ja": "駅名が「大阪天満宮駅」に決定される。",
-   "en": "The station name is decided as \"Ōsakatemmangū Station.\"",
+   "en": "The station name is decided as Ōsakatemmangū Station.",
    "quote": "1996年（平成8年）5月16日：駅名を「大阪天満宮駅」に決定。仮駅名は「南森町駅」であった。",
    "source": "S1"
   },
@@ -240,5 +240,136 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大阪天満宮駅",
+  "kana": "おおさかてんまんぐうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りの天満は、商業が盛んな一方で閑静な文化地区でもあった地域である。近代以降は国の造幣局の建設を皮切りに金属工業が栄えた。",
+   "en": "The surrounding district is a region where commerce thrives while also being a quiet cultural area. Since the modern era, the metal industry has flourished, beginning with the construction of the Japan Mint.",
+   "quotes": [
+    "商業が盛んな一方大阪天満宮や寺町があるなど閑静な文化地区でもあった天満などからなっていた",
+    "近代以降、天満には国の造幣局の建設を皮切りに金属工業が栄え"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大阪天満宮駅は大阪府大阪市北区にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。駅の上を走る曽根崎通の歩道には無料の駐輪場が設置されている。",
+   "en": "Ōsakatemmangū Station is a station on the JR Tōzai Line operated by JR West, in Kita Ward, Osaka, Osaka Prefecture. A free bicycle parking area is installed on the sidewalk of the road running above the station.",
+   "quotes": [
+    "大阪天満宮駅（おおさかてんまんぐうえき）は、大阪府大阪市北区東天満二丁目にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。",
+    "駅の上を走る曽根崎通の歩道には無料の駐輪場が設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大阪天満宮駅",
+    109856313
+   ],
+   [
+    "北区 (大阪市)",
+    112229690
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (大阪市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
+    "revision": 112229690,
+    "revision_time": "2026-12-20T16:51:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E5%A4%A7%E9%98%AA%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1207746",
+    "chars": 1655
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "近代の天満と金属工業の発展",
+     "quotes": [
+      "近代以降、天満には国の造幣局の建設を皮切りに金属工業が栄え"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Ōsakatemmangū Station",
+     "intro": "The Temma area around the station is a commercial hub, yet it is also a quiet cultural district. Since the modern era, metal industries have flourished, beginning with the construction of the national Mint.",
+     "today": "Ōsakatemmangū Station is a station on the JR Tōzai Line, operated by JR West, in Kita Ward, Osaka, Osaka Prefecture. A free bicycle parking area is installed on the sidewalk of the Sonezaki-dōri road that runs above the station.",
+     "glossary": [],
+     "romanized": [
+      {
+       "ja": "大阪天満宮駅",
+       "en": "Ōsakatemmangū Station"
+      },
+      {
+       "ja": "天満",
+       "en": "Temma"
+      },
+      {
+       "ja": "曽根",
+       "en": "Sone"
+      },
+      {
+       "ja": "大阪",
+       "en": "Ōsaka"
+      },
+      {
+       "ja": "大阪天満宮",
+       "en": "Ōsakatemmangū"
+      },
+      {
+       "ja": "大阪府",
+       "en": "Osaka Prefecture"
+      },
+      {
+       "ja": "大阪市北区",
+       "en": "Kita Ward, Osaka"
+      },
+      {
+       "ja": "北区",
+       "en": "Kita-ku"
+      },
+      {
+       "ja": "JR東西線",
+       "en": "JR Tōzai Line"
+      },
+      {
+       "ja": "西日本旅客鉄道",
+       "en": "JR West"
+      },
+      {
+       "ja": "JR西日本",
+       "en": "JR West"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

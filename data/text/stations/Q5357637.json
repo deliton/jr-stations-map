@@ -2,7 +2,7 @@
  "station_id": "Q5357637",
  "name_ja": "旭ケ丘駅",
  "town": "Q653389",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -97,5 +97,94 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "旭ケ丘駅",
+  "kana": "あさひがおかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "延岡は1923年に野口遵が日本窒素肥料の工場を建設したことを機に、県内屈指の工業都市として発展する。",
+   "en": "Nobeoka becomes one of the leading industrial cities in the prefecture after an industrialist builds a nitrogen fertilizer plant there in 1923.",
+   "quotes": [
+    "1923年（大正12年）に野口遵が日本窒素肥料（現チッソ）の工場を建設したのを機に、延岡は県内屈指の工業都市として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "旭ケ丘駅は、宮崎県延岡市にあるJR九州日豊本線の駅である。西側には新興住宅街「旭ヶ丘」「一ヶ岡」が控え、東側は国道10号と防潮林で海が近い。",
+   "en": "Asahigaoka Station is a station on the Nippō Main Line operated by JR Kyushu, located in Nobeoka, Miyazaki Prefecture. To the west lie the newly developed residential areas of Asahigaoka and Ichigaoka, and to the east, National Route 10 and a windbreak forest separate it from the nearby sea.",
+   "quotes": [
+    "旭ケ丘駅（あさひがおかえき）は、宮崎県延岡市旭ヶ丘にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "西側には新興住宅街「旭ヶ丘」「一ヶ岡」が控え、東側は国道10号と防潮林で海が近く当駅は延岡新港の入口付近にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "レッドゾーン",
+    "reading": null,
+    "term_en": "Red zone",
+    "ja": "レッドゾーンは、県が市内を指定した「感染状況が厳しい圏域」を指す語である。",
+    "en": "Red zone refers to the \"area with severe infection conditions\" that the prefecture designated within the city.",
+    "quotes": [
+     "2020年（令和2年） - 新型コロナウイルス感染症が拡大。同年8月、県は市内を「感染状況が厳しい圏域」（レッドゾーン）に指定、外出自粛やイベント等の中止・延期等が呼びかけられた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "旭ケ丘駅 (宮崎県)",
+    110408597
+   ],
+   [
+    "延岡市",
+    112236363
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "延岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%B2%A1%E5%B8%82",
+    "revision": 112236363,
+    "revision_time": "2026-12-21T08:54:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%B6%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 平成の大合併に伴う住所表記の変更",
+     "歴史 / 市内の主な事件・事故・災害等"
+    ],
+    "qid": "Q653389",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "企業城下町として栄えた延岡市",
+     "quotes": [
+      "文字通り「企業城下町」として栄えた"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

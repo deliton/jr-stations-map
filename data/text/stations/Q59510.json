@@ -2,7 +2,7 @@
  "station_id": "Q59510",
  "name_ja": "木古内駅",
  "town": "Q1354308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -425,7 +425,7 @@
   {
    "year": 1980,
    "ja": "急行「えさし」「松前」の廃止により、優等列車が停車しなくなる。",
-   "en": "The discontinuation of the express trains Esashi and Matsumae means express-class trains no longer stop.",
+   "en": "Due to the abolition of the Esashi express and another express train, premium trains no longer stop here.",
    "quote": "1980年（昭和55年）10月1日：急行「えさし」「松前」廃止により、後の海峡線開業までの間優等列車の停車がなくなる。",
    "source": "S1"
   },
@@ -553,5 +553,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "木古内駅",
+  "kana": "きこないえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官設鉄道江差線の終着駅として開業",
+   "en": "Opened as the terminus of the state-run Esashi Line",
+   "quotes": [
+    "官設鉄道江差線の終着駅として、1930年（昭和5年）10月25日に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1930年に官設鉄道江差線の終着駅として開業し、1937年の松前線開業後は江差線と松前線の分岐駅となった。",
+   "en": "Opens in 1930 as the terminus of the former government railway Esashi Line; after another line opens in 1937, it becomes the junction station of the Esashi Line and that line.",
+   "quotes": [
+    "官設鉄道江差線の終着駅として、1930年（昭和5年）10月25日に開業した。",
+    "1937年（昭和12年）10月12日の松前線開業に伴い、江差線と松前線の分岐駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "木古内町にある駅で、北海道新幹線、道南いさりび鉄道線、海峡線の3路線が乗り入れる。",
+   "en": "A station in Kikonai Town where three lines run through: the Hokkaido Shinkansen, a local railway line and the Kaikyō Line.",
+   "quotes": [
+    "木古内駅（きこないえき）は、北海道上磯郡木古内町にある北海道旅客鉄道（JR北海道）・道南いさりび鉄道の駅である。",
+    "在来線は道南いさりび鉄道線、新幹線は北海道新幹線を所属線としており、これらに海峡線を加えた3路線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "7月24日：新幹線の駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "木古内駅",
+    110850476
+   ],
+   [
+    "木古内町",
+    112190391
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "木古内町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%8F%A4%E5%86%85%E7%94%BA",
+    "revision": 112190391,
+    "revision_time": "2026-12-17T17:11:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%A8%E5%8F%A4%E5%86%85%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1354308",
+    "chars": 904
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "三線軌条",
+     "text": "標準軌と狭軌の2種類の軌間で、新幹線と在来線が共用する線路である。",
+     "quotes": [
+      "新中小国信号場 - 当駅間の82.1 km区間は三線軌条（標準軌 1,435 mm・狭軌 1,067 mm）による新幹線・在来線の共用区間となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

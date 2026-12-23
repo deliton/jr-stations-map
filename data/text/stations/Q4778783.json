@@ -2,7 +2,7 @@
  "station_id": "Q4778783",
  "name_ja": "青島駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -237,5 +237,106 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "青島駅",
+  "kana": "あおしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄日南線の駅として開設",
+   "en": "Opened as a station on the JNR Nichinan Line",
+   "quotes": [
+    "1963年（昭和38年）5月8日：国鉄日南線の駅として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "リゾート法",
+    "reading": null,
+    "term_en": "Resort Act",
+    "ja": "リゾート法は、総合保養地域整備法の通称である。",
+    "en": "The Resort Act is the common name of the Comprehensive Resort Area Development Act.",
+    "quotes": [
+     "7月9日 - 宮崎・日南海岸リゾート構想が総合保養地域整備法（リゾート法）による承認を全国で最初に受ける。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "青島駅",
+    112093672
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "駅の周りは1951年に青島村が宮崎市に編入された地域である。青島周辺地域は日南海岸国定公園に指定された。",
+     "quotes": [
+      "1951年（昭和26年）3月25日 - 瓜生野村・木花村・青島村・倉岡村を編入する。",
+      "6月1日 - 青島周辺地域が日南海岸国定公園に指定される。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "青島駅は宮崎県宮崎市にある、九州旅客鉄道（JR九州）日南線の駅である。駅の周りには青島神社や青島温泉などがある。",
+     "quotes": [
+      "青島駅（あおしまえき）は、宮崎県宮崎市青島一丁目にある、九州旅客鉄道（JR九州）日南線の駅である。",
+      "青島神社",
+      "青島温泉"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "別符",
+     "text": "別符は、豊前宇佐宮領の荘園を指す呼び名である。",
+     "quotes": [
+      "平安時代の頃、別符と呼ばれる豊前宇佐宮領の荘園が大淀川下流域に複数置かれていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

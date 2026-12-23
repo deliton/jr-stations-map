@@ -2,7 +2,7 @@
  "station_id": "Q6426396",
  "name_ja": "小泉駅",
  "town": "Q819689",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -150,5 +150,87 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小泉駅",
+  "kana": "こいずみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東濃鉄道の開業から現在地への移転",
+   "en": "Opening of a local railway and its move to the current site",
+   "quotes": [
+    "1918年（大正7年）12月28日：東濃鉄道（初代）新多治見駅 - 広見駅間の開通と同時に開業。旅客営業のみ。",
+    "1928年（昭和3年）10月1日：改軌新線開業により現在地に移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小泉駅は岐阜県多治見市にある、東海旅客鉄道（JR東海）太多線の駅である。駅の周りには多治見市立小泉小学校や多治見インターモールなどがある。",
+   "en": "Koizumi Station is a station on the Taita Line of JR Central in Tajimi, Gifu Prefecture. Around the station are a municipal elementary school and a shopping mall, among others.",
+   "quotes": [
+    "小泉駅（こいずみえき）は、岐阜県多治見市小泉町一丁目にある、東海旅客鉄道（JR東海）太多線の駅である。",
+    "多治見市立小泉小学校",
+    "多治見インターモール"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小泉駅",
+    110115945
+   ],
+   [
+    "多治見市",
+    112198828
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多治見市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%B2%BB%E8%A6%8B%E5%B8%82",
+    "revision": 112198828,
+    "revision_time": "2026-12-18T09:14:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E6%B2%BB%E8%A6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治元年",
+     "歴史 / 明治8年6月",
+     "歴史 / 郡区町村編制法の施行",
+     "歴史 / 明治17年（1884年）",
+     "歴史 / 明治18年（1885年）",
+     "歴史 / 町村制の施行",
+     "歴史 / 以降の変革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q819689",
+    "chars": 1411
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、明治22年の町村制施行で可児郡小泉村となった地域である。小泉村は昭和19年に多治見市へ編入された。",
+     "quotes": [
+      "可児郡小泉村 ← 大原村、根本村、野中村、北村",
+      "昭和19年（1944年）2月11日 - 可児郡 小泉村・池田村を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

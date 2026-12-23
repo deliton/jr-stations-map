@@ -2,7 +2,7 @@
  "station_id": "Q3455712",
  "name_ja": "黒江駅",
  "town": "Q841309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,7 +182,138 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Kuroe Station is a station on the Kisei Main Line (Kinokuni Line) operated by JR West in Kainan, Wakayama Prefecture. Kuroe Station opened in 1966 as a request station whose construction cost was fully borne by local residents."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kuroe Station is a station in Kainan, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) of JR West. Kuroe Station opened in 1966 as a petition station whose construction costs were fully borne by the local community."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kuroe Station is in Kainan, Wakayama Prefecture, and is a station on the Kisei Main Line (Kinokuni Line) of JR West. Around the station are the elementary, junior high and senior high schools of a private school, and a park, among others."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "黒江駅",
+  "kana": "くろええき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として開業した黒江駅の歴史",
+   "en": "History of Kuroe Station, Opened as a Petition Station",
+   "quotes": [
+    "1966年（昭和41年）11月1日：国鉄紀勢本線の海南駅 - 紀三井寺駅間に開業。建設費4000万円全額を地元が負担して設置された請願駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "黒江は紀州徳川家の保護のもと紀州漆器の生産地として栄えた地区である。駅は1966年に地元負担で設置された請願駅として開業した。",
+   "en": "Kuroe is an area that prospered as a production center for lacquerware under the protection of the ruling family of the former Kii domain. The station opened in 1966 as a petition station set up at local expense.",
+   "quotes": [
+    "江戸時代、紀州徳川家は黒江地区を紀州漆器の生産地として特別の保護を与え、大いに栄えた。",
+    "1966年（昭和41年）11月1日：国鉄紀勢本線の海南駅 - 紀三井寺駅間に開業。建設費4000万円全額を地元が負担して設置された請願駅。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "黒江駅は和歌山県海南市にあり、西日本旅客鉄道紀勢本線（きのくに線）の駅である。駅の周りには智辯学園和歌山小学校・中学校・高等学校や紀三井寺公園などがある。",
+   "en": null,
+   "quotes": [
+    "黒江駅（くろええき）は、和歌山県海南市岡田横山にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "智辯学園和歌山小学校・中学校・高等学校",
+    "紀三井寺公園"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petition station",
+    "ja": "請願駅とは、建設費を地元が負担して設置された駅である。",
+    "en": "A petition station is a station set up with its construction costs borne by the local community.",
+    "quotes": [
+     "建設費4000万円全額を地元が負担して設置された請願駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "出札窓口",
+    "reading": null,
+    "term_en": "ticket window",
+    "ja": "出札窓口は、2021年3月12日をもって営業を終了した窓口である。",
+    "en": "The ticket window ceased operations on March 12, 2021.",
+    "quotes": [
+     "3月12日：この日をもって出札窓口の営業を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "黒江駅",
+    111634544
+   ],
+   [
+    "海南市",
+    112204179
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E5%B8%82",
+    "revision": 112204179,
+    "revision_time": "2026-12-18T17:37:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q841309",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "きのくに線",
+     "en": "Kinokuni Line"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kuroe Station is in Kainan, Wakayama Prefecture, and is a station on the JR West Kisei Main Line (Kinokuni Line). Around the station are a private elementary, junior high and high school, and Kimiidera Park."
+   }
+  ]
+ },
+ "retranslated": 2
 }

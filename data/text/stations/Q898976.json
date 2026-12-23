@@ -2,7 +2,7 @@
  "station_id": "Q898976",
  "name_ja": "喜多灘駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,5 +144,118 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "喜多灘駅",
+  "kana": "きたなだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "この駅は1935年に国鉄の駅として開業した。伊予市と大洲市の境にあり、合併前は伊予郡と喜多郡の郡境であった。",
+   "en": "The station opens in 1935 as a JNR station. It sits on the border between a neighboring city and Ōzu, and before the merger it lay on the boundary between two districts.",
+   "quotes": [
+    "この駅は1935年（昭和10年）の10月6日に国鉄の下灘駅から伊予長浜駅までの開通と共に新通区間内唯一の中間駅として開業した。",
+    "この駅は伊予市と大洲市の境にありホームの中ほどに市境が走っている。合併前にはこれが伊予郡（双海町）と喜多郡（長浜町）の境であり、かつてその位置には郡境であることを示す標柱が立っていたのだが撤去されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅は愛媛県大洲市長浜町にあり、JR四国予讃線の駅である。ホームからは海がよく見え、海岸へは駅から数分歩いて到達できる。",
+   "en": "The current station is in Nagahama Town, Ōzu, Ehime Prefecture, and is a station on the JR Shikoku Yosan Line. From the platform you can see the sea well, and the shore can be reached on foot in a few minutes from the station.",
+   "quotes": [
+    "喜多灘駅（きたなだえき）は、愛媛県大洲市長浜町今坊にある四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。",
+    "ホームからも海がよく見えるがその海岸へは駅からものの数分歩き防波堤を越すだけで到達でき、駅から横松郷川の河口もほど近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "貨物取扱廃止",
+    "reading": null,
+    "term_en": "freight handling discontinued",
+    "ja": "1970年6月1日に貨物の取扱いを廃止したことを指す。",
+    "en": "Refers to the discontinuation of freight handling on June 1, 1970.",
+    "quotes": [
+     "1970年（昭和45年）6月1日：貨物取扱廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託化",
+    "reading": null,
+    "term_en": "simplified outsourcing",
+    "ja": "1971年11月8日の荷物扱い廃止後に駅員無配置駅となり、簡易委託化されたことを指す。",
+    "en": "Refers to the station becoming unstaffed after parcel handling ended on November 8, 1971, and being placed under simplified contracting.",
+    "quotes": [
+     "1971年（昭和46年）11月8日：荷物扱い廃止。駅員無配置駅となり、簡易委託化。運転要員のみ継続として配置。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "愛ある伊予灘線",
+    "reading": null,
+    "term_en": "nickname for a Yosan Line section",
+    "ja": "2014年3月15日に予讃線伊予市から伊予大洲間に付けられた愛称である。",
+    "en": "A nickname given on March 15, 2014 to the section of the Yosan Line from a neighboring city to Iyo-Ōzu.",
+    "quotes": [
+     "2014年（平成26年）3月15日：予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "喜多灘駅",
+    111834755
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と国鉄からJR四国への移行",
+     "quotes": [
+      "この駅は1935年（昭和10年）の10月6日に国鉄の下灘駅から伊予長浜駅までの開通と共に新通区間内唯一の中間駅として開業した。",
+      "この駅はその後1987年（昭和62年）4月には国鉄の分割民営化により四国旅客鉄道の駅になって現在に至っている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

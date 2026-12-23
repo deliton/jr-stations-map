@@ -2,7 +2,7 @@
  "station_id": "Q898960",
  "name_ja": "伊予出石駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,7 +186,7 @@
   {
    "year": 1986,
    "ja": "向井原 - 内子間の新線が開通し、当駅を優等列車が通過しないようになる。",
-   "en": "A new line between Mukaibara and Uchiko opens, and express trains no longer stop at this station.",
+   "en": "A new line between a nearby station and Uchiko opens, and express trains no longer pass through this station.",
    "quote": "1986年（昭和61年）3月3日：向井原 - 内子間の新線が開通する。当駅を優等列車が通過しないようになる。",
    "source": "S1"
   },
@@ -238,6 +238,149 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The nickname of the Yosan Line section between Iyoichi and Iyo-Ōzu, via Iyo-Nagahama, changes to the Lovely Iyonada Line."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊予出石駅",
+  "kana": "いよいずしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは肱川と大和川の合流点に小さな集落が点在する地域である。駅の南東にある出石山には金山出石寺があり、この駅は出石山への登山口である。",
+   "en": "The area around the station is a region where small settlements are scattered at the confluence of two rivers. Southeast of the station is a mountain with a temple on it, and this station is the climbing entrance to that mountain.",
+   "quotes": [
+    "駅の近くでは肱川に大和川が合流している。このあたりでは肱川やこの大和川に沿って小さな集落が点在している。",
+    "駅から南東に5km程行った大洲市・八幡浜市・旧長浜町三者の境の出石山には養老年間の開基という金山出石寺がありこの駅は出石山への登山口であるため伊予出石駅という名前になった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は愛媛県大洲市長浜町上老松にあり、四国旅客鉄道予讃線が乗り入れる。1971年に無人駅化された。",
+   "en": "The station is in Nagahama, Ōzu, Ehime Prefecture, and the JR Shikoku Yosan Line runs through it. It became unstaffed in 1971.",
+   "quotes": [
+    "伊予出石駅（いよいずしえき）は、愛媛県大洲市長浜町上老松にある四国旅客鉄道（JR四国）予讃線（愛ある伊予灘線）の駅である。",
+    "1971年（昭和46年）11月8日：荷物扱い廃止。無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "愛ある伊予灘線",
+    "reading": null,
+    "term_en": "",
+    "ja": "愛ある伊予灘線は、予讃線伊予市・伊予長浜・伊予大洲間に2014年3月15日に付けられた愛称である。",
+    "en": "The nickname given on March 15, 2014 to the Yosan Line between a city, Iyo-Nagahama and Iyo-Ōzu.",
+    "quotes": [
+     "2014年（平成26年）3月15日：予讃線伊予市 - 伊予長浜 - 伊予大洲間の愛称が愛ある伊予灘線となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "金山出石寺",
+    "reading": null,
+    "term_en": "",
+    "ja": "金山出石寺は、出石山にある養老年間開基の寺院である。",
+    "en": "A temple on the mountain southeast of the station, founded in the 717–724 period.",
+    "quotes": [
+     "出石山には養老年間の開基という金山出石寺がありこの駅は出石山への登山口であるため伊予出石駅という名前になった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大和川",
+    "reading": null,
+    "term_en": "",
+    "ja": "大和川は、駅の近くで肱川に合流する川である。",
+    "en": "A river that joins another river near the station.",
+    "quotes": [
+     "駅の近くでは肱川に大和川が合流している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予出石駅",
+    111807997
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "愛媛鉄道の開業と予讃本線への編入",
+     "quotes": [
+      "1918年（大正7年）2月14日に愛媛鉄道が長浜町駅（現・伊予長浜駅）から大洲駅（現・伊予大洲駅）までを開通させたのに伴い愛媛鉄道の途中駅、上老松駅（じょろまつえき）としてこの駅は開業した。",
+      "1935年（昭和10年）10月、下灘駅から伊予長浜駅までの路線開通に合わせて1067mmに改められ、この時高松駅から下灘駅まで既に延びていた予讃本線が愛媛線を含めて伊予大洲駅までが繋がったため高松駅から伊予大洲駅までが予讃本線とされたので当駅も予讃本線の駅となった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "愛媛鉄道",
+     "text": "愛媛鉄道は、この駅を開業させた鉄道会社である。",
+     "quotes": [
+      "この駅を開業させたのは愛媛鉄道である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "予讃本線",
+     "text": "予讃本線は、1935年10月に高松駅から伊予大洲駅までが改められて成立した路線である。",
+     "quotes": [
+      "この時高松駅から下灘駅まで既に延びていた予讃本線が愛媛線を含めて伊予大洲駅までが繋がったため高松駅から伊予大洲駅までが予讃本線とされたので当駅も予讃本線の駅となった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

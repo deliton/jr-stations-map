@@ -2,7 +2,7 @@
  "station_id": "Q11526440",
  "name_ja": "東多久駅",
  "town": "Q877177",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東多久駅",
+  "kana": "ひがしたくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東多久駅の周辺は、1940年から小城炭鉱の石炭積出しが行われた場所である。炭鉱から駅までは索道による輸送が行われた。",
+   "en": "The area around Higashi-Taku Station was where coal from a nearby coal mine was shipped out starting in 1940. Coal was carried from the mine to the station by aerial cableway.",
+   "quotes": [
+    "1940年（昭和15年）：小城炭鉱から産出される石炭積出しが開始。炭鉱から駅までは索道による輸送が行われた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東多久駅は佐賀県多久市東多久町にあるJR九州唐津線の駅である。駅前には月極の駐車場が整備され、住宅もやや多い。",
+   "en": "Higashi-Taku Station is a station on the JR Kyushu Karatsu Line in Higashi-Taku Town, Taku City, Saga Prefecture. Monthly parking lots have been set up in front of the station, and there are somewhat many houses nearby.",
+   "quotes": [
+    "東多久駅（ひがしたくえき）は、佐賀県多久市東多久町大字別府にある、九州旅客鉄道（JR九州）唐津線の駅である。",
+    "駅前には月極の駐車場が整備されている。住宅もやや多く、佐賀銀行のATMが設置されたスーパーマーケットもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "駅員無配置駅とは、駅に駅員が置かれていない駅のことである。",
+    "en": "An unstaffed station is a station where no station staff are posted.",
+    "quotes": [
+     "1973年（昭和48年）2月1日：荷物扱い廃止。駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東多久駅",
+    110336680
+   ],
+   [
+    "多久市",
+    112227745
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多久市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E4%B9%85%E5%B8%82",
+    "revision": 112227745,
+    "revision_time": "2026-12-20T13:37:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q877177",
+    "chars": 130
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "九州鉄道による開設と駅名の変遷",
+     "quotes": [
+      "1903年（明治36年）12月14日：九州鉄道により別府駅（べふえき）として開設。",
+      "1911年（明治44年）6月1日：東多久駅（ひがしたくえき）に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2001,
+     "quote": "2001年（平成13年）10月10日：東多久交流プラザ建築。"
+    }
+   }
+  ]
+ }
 }

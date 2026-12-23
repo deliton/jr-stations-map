@@ -2,7 +2,7 @@
  "station_id": "Q7678413",
  "name_ja": "滝谷駅",
  "town": "Q1205525",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,5 +152,82 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "滝谷駅",
+  "kana": "たきやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "滝谷駅の周りは、只見線の線路が只見川の支流である滝谷川をさかのぼる地点にある。当駅から先の線路は滝谷川橋梁と原谷トンネルで山中を抜ける。",
+   "en": "Around Takiya Station, the Tadami Line tracks follow a small river, a tributary of a larger river. Beyond this station, the tracks pass through the mountains via a bridge and a tunnel.",
+   "quotes": [
+    "会津柳津方面から只見川に沿ってきた只見線の線路は郷戸駅附近からその支流である滝谷川をさかのぼるが、当駅から先、小出方面の線路は滝谷川橋梁と原谷トンネルで山中を抜け、ふたたび只見川に沿う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "滝谷駅は福島県柳津町にあり、東日本旅客鉄道（JR東日本）只見線の駅である。2001年（平成13年）3月に現在の駅舎に改築された。",
+   "en": "Takiya Station is in Yanaizu, Fukushima Prefecture, and is a station on the Tadami Line run by JR East. In March 2001 it was rebuilt with its current station building.",
+   "quotes": [
+    "滝谷駅（たきやえき）は、福島県河沼郡柳津町大字郷戸字居平丁（いだいらてい）にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "2001年（平成13年）3月：現在の駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2001,
+   "quote": "2001年（平成13年）3月：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滝谷駅 (福島県)",
+    111318532
+   ],
+   [
+    "柳津町",
+    112197356
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柳津町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E6%B4%A5%E7%94%BA",
+    "revision": 112197356,
+    "revision_time": "2026-12-18T07:34:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%B3%E6%B4%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1205525",
+    "chars": 177
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの歴史と滝谷川",
+     "quotes": [
+      "会津柳津方面から只見川に沿ってきた只見線の線路は郷戸駅附近からその支流である滝谷川をさかのぼるが、当駅から先、小出方面の線路は滝谷川橋梁と原谷トンネルで山中を抜け、ふたたび只見川に沿う。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q3096704",
  "name_ja": "久下村駅",
  "town": "Q877196",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,108 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久下村駅",
+  "kana": "くげむらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは昭和30年代までパルプ工場の原料搬入や製品積み出しで賑わった。貨物取扱廃止後は利用客が激減した。",
+   "en": "The area around the station was busy until the 1955–64 period, with raw materials delivered to and products shipped from a pulp mill. After freight handling ended, ridership plummeted.",
+   "quotes": [
+    "昭和30年代までは近隣のパルプ工場の原料搬入や製品積み出しで賑わっていたが、貨物取扱廃止後に利用客が激減した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現在の駅舎は2019年に建て替えられた。駅は兵庫県丹波市山南町にあり、JR西日本加古川線の駅である。駅付近は工場が密集する。",
+   "en": "The current station building was rebuilt in 2019. The station is in Tamba, Hyōgo Prefecture, and it is a station on the Kakogawa Line of JR West. Factories cluster around the station.",
+   "quotes": [
+    "開業当時からの駅舎が長らく使われていたが、利用者が減少したことから2019年に現在の駅舎に建て替えられた。",
+    "久下村駅（くげむらえき）は、兵庫県丹波市山南町谷川字弓貫にある、西日本旅客鉄道（JR西日本）加古川線の駅である。",
+    "駅付近は工場が密集する。駅西側を篠山川が流れ、その対岸には円応教本部がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "加古川線",
+    "reading": null,
+    "term_en": "Kakogawa Line",
+    "ja": "加古川線は、久下村駅が属する西日本旅客鉄道の路線である。",
+    "en": "The Kakogawa Line is a JR West line that Kugemura Station belongs to.",
+    "quotes": [
+     "久下村駅（くげむらえき）は、兵庫県丹波市山南町谷川字弓貫にある、西日本旅客鉄道（JR西日本）加古川線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2019,
+   "quote": "2019年（平成31年）3月：現駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久下村駅",
+    109674004
+   ],
+   [
+    "丹波市",
+    112203935
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "丹波市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%B9%E6%B3%A2%E5%B8%82",
+    "revision": 112203935,
+    "revision_time": "2026-12-18T17:03:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%B9%E6%B3%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q877196",
+    "chars": 1039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "播丹鉄道開業と旧山南町の中心駅",
+     "quotes": [
+      "1924年（大正13年）12月27日：播丹鉄道の野村駅（現在の西脇市駅） - 谷川駅間開通と同時に開業。旅客・貨物の取扱を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人化",
+     "text": "無人化は、駅で係員を置かない状態にすることである。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

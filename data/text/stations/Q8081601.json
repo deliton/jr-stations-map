@@ -2,7 +2,7 @@
  "station_id": "Q8081601",
  "name_ja": "大町駅",
  "town": "Q1206025",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,116 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大町駅",
+  "kana": "おおまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大町信号所の開設から駅への昇格まで",
+   "en": "From Ōmachi Signal Station Opening to Station Upgrade",
+   "quotes": [
+    "1919年（大正8年）12月11日：大町信号所開設。",
+    "1928年（昭和3年）9月1日：駅に昇格。大町駅開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大町駅は、大町町で1919年に大町信号所として開設された。1922年に大町信号場に改称され、1928年に駅に昇格して大町駅が開業した。",
+   "en": "Ōmachi Station in Omachi opened in 1919 as Ōmachi Signal Station. It was renamed Ōmachi Signal Point in 1922, and in 1928 it was upgraded to a station and opened as Ōmachi Station.",
+   "quotes": [
+    "1919年（大正8年）12月11日：大町信号所開設。",
+    "1922年（大正11年）4月1日：大町信号場に改称。",
+    "1928年（昭和3年）9月1日：駅に昇格。大町駅開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大町駅は、佐賀県杵島郡大町町にある九州旅客鉄道（JR九州）佐世保線の駅である。駅の東側にはおおまち情報プラザが隣接し、駅前を国道34号が佐世保線に並行して通っている。",
+   "en": "Ōmachi Station is a station on the Sasebo Line of JR Kyushu, located in Omachi, Saga Prefecture. An information plaza adjoins the station on its east side, and National Route 34 runs in front of the station, parallel to the Sasebo Line.",
+   "quotes": [
+    "大町駅（おおまちえき）は、佐賀県杵島郡大町町大字福母にある、九州旅客鉄道（JR九州）佐世保線の駅である。",
+    "おおまち情報プラザ - 駅の東側に隣接している。9600形蒸気機関車29611号が静態保存されている。",
+    "国道34号 - 駅前を佐世保線に並行して通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信号所",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "大町信号所は、1919年に開設された施設である。",
+    "en": "Ōmachi Signal Station was a facility opened in 1919.",
+    "quotes": [
+     "1919年（大正8年）12月11日：大町信号所開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "大町駅は、1985年に一時的に無人駅となる。",
+    "en": "Ōmachi Station briefly became an unstaffed station in 1985.",
+    "quotes": [
+     "1985年（昭和60年）1月20日：一時的に無人駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大町駅 (佐賀県)",
+    110321855
+   ],
+   [
+    "大町町",
+    112227816
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大町町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%BA%E7%94%BA",
+    "revision": 112227816,
+    "revision_time": "2026-12-20T13:43:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1206025",
+    "chars": 140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "大町信号場は、1922年に大町信号所から改称された施設である。",
+     "quotes": [
+      "1922年（大正11年）4月1日：大町信号場に改称。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

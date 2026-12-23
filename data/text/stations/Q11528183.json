@@ -2,7 +2,7 @@
  "station_id": "Q11528183",
  "name_ja": "東結城駅",
  "town": "Q847569",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東結城駅",
+  "kana": "ひがしゆうきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "結城氏の城下町としての歴史",
+   "en": "Castle-Town History Under the Yūki Clan",
+   "quotes": [
+    "鎌倉時代には小山氏から分かれた結城朝光が館を構え、以後、鎌倉以来の名家結城氏(関八家)の城下町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "結城市は奈良時代頃から結城紬の特産地として発展してきた。鎌倉時代には結城朝光が館を構え、以後、結城氏の城下町となる。",
+   "en": "Yūki has developed since around the Nara period as a production area for the local silk textile known as Yūki tsumugi. In the Kamakura period, a warrior built a residence there, and the area later became the castle town of the local Yūki clan.",
+   "quotes": [
+    "奈良時代頃から結城紬の特産地として発展してきた。",
+    "鎌倉時代には小山氏から分かれた結城朝光が館を構え、以後、鎌倉以来の名家結城氏(関八家)の城下町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東結城駅は茨城県結城市にあるJR東日本水戸線の駅である。2014年3月15日のダイヤ改正以降、全ての普通列車が停車となる。",
+   "en": "Higashi-Yūki Station is a station on the Mito Line operated by JR East in Yūki, Ibaraki Prefecture. Since the timetable revision of March 15, 2014, all local trains stop here.",
+   "quotes": [
+    "東結城駅（ひがしゆうきえき）は、茨城県結城市大字結城にある、東日本旅客鉄道（JR東日本）水戸線の駅である。",
+    "2014年（平成26年）3月15日：ダイヤ改正に伴い、全ての普通列車が停車となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東結城駅",
+    111938346
+   ],
+   [
+    "結城市",
+    112168523
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "結城市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E5%9F%8E%E5%B8%82",
+    "revision": 112168523,
+    "revision_time": "2026-12-16T04:03:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B5%90%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q847569",
+    "chars": 760
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Higher-Yūki Station is a station on the Mito Line of JR East in Yūki-shi, Ibaraki Prefecture. Since the timetable revision of 15 March 2014, all local trains stop here."
+   }
+  ]
+ },
+ "retranslated": 2
 }

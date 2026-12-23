@@ -2,7 +2,7 @@
  "station_id": "Q801004",
  "name_ja": "吉祥寺駅",
  "town": "Q11414195",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -513,5 +513,66 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "吉祥寺駅",
+  "kana": "きちじょうじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉祥寺駅",
+    111930713
+   ],
+   [
+    "吉祥寺南町",
+    108793071
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吉祥寺南町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E5%8D%97%E7%94%BA",
+    "revision": 108793071,
+    "revision_time": "2026-03-17T12:14:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%89%E7%A5%A5%E5%AF%BA%E5%8D%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 治安・風紀の維持"
+    ],
+    "qid": "Q11414195",
+    "chars": 345
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "甲武鉄道の開設から国有化までの駅",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1969,
+     "quote": "12月3日：北口に吉祥寺ステーションビル「吉祥寺ロンロン」開業。"
+    }
+   }
+  ]
+ }
 }

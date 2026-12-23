@@ -2,7 +2,7 @@
  "station_id": "Q6080197",
  "name_ja": "石浜駅",
  "town": "Q677745",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -132,5 +132,109 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石浜駅",
+  "kana": "いしはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "武豊線開通から70年以上経て開業",
+   "en": "Opened more than 70 years after the Taketoyo Line opened",
+   "quotes": [
+    "石浜駅は、1886年（明治19年）の武豊線開通から70年以上経った1957年（昭和32年）4月に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東浦町は戦国時代に徳川家康の母（於大）方の家系に当たる水野氏の居城があった地域である。江戸時代には町域すべてが尾張藩の領地（一部寺社領）であった。",
+   "en": "Higashiura Town was the site of the castle of a clan whose head was related through his mother's family to a warlord of the Sengoku period. In the Edo period, the whole town area was Owari Domain land, partly temple and shrine land.",
+   "quotes": [
+    "戦国時代には徳川家康の母（於大）方の家系に当たる水野氏の居城があった。",
+    "江戸時代には、町域すべてが尾張藩の領地（一部寺社領）であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "石浜駅は東海旅客鉄道（JR東海）武豊線の駅で、東浦町東部の石浜地区に位置する。周辺には東浦町中央図書館や東浦町立東浦中学校などがある。",
+   "en": "Ishihama Station is a station on the Taketoyo Line operated by JR Central, located in the Ishihama district in eastern Higashiura Town. Nearby are the Higashiura Town Central Library and Higashiura Town Junior High School.",
+   "quotes": [
+    "石浜駅（いしはまえき）は、愛知県知多郡東浦町大字石浜字なかねにある、東海旅客鉄道（JR東海）武豊線の駅である。",
+    "東浦町東部の石浜地区に位置する。",
+    "東浦町中央図書館",
+    "東浦町立東浦中学校"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "途中駅",
+    "reading": null,
+    "term_en": "intermediate station",
+    "ja": "武豊線の中間駅のことである。",
+    "en": "Another name for Nakama Station on the Taketoyo Line.",
+    "quotes": [
+     "大府駅と武豊駅を結ぶ武豊線の中間駅（途中駅）の一つで、東浦町東部の石浜地区に位置する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石浜駅",
+    108929821
+   ],
+   [
+    "東浦町",
+    112201100
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%B5%A6%E7%94%BA",
+    "revision": 112201100,
+    "revision_time": "2026-12-18T12:34:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 年表",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q677745",
+    "chars": 3266
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "於大の方",
+     "text": "徳川家康の母である。",
+     "quotes": [
+      "於大の方 - 徳川家康の母。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

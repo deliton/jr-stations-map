@@ -2,7 +2,7 @@
  "station_id": "Q4848638",
  "name_ja": "梅林駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -329,5 +329,118 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "梅林駅",
+  "kana": "ばいりんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "梅林駅の周辺は太田川の右岸に位置し、西側には山地が迫っており平野部は少ない。駅西側の住宅地は過去の土石流による土砂の堆積が繰返されて形成された扇状地の上に立ち並んでいる。",
+   "en": "The area around Bairin Station lies on the right bank of a river, with mountains pressing in on the west side and little flatland. The residential areas on the west side of the station stand on an alluvial fan formed by repeated deposits of sediment from past debris flows.",
+   "quotes": [
+    "駅舎は太田川の右岸（西岸）に位置する。西側には権現山（標高397 m）から阿武山（標高586 m）へと続く山地が迫っており駅周辺に平野部は少ない。",
+    "駅西側の住宅地は山に向かって斜面上に立ち並んでいるが、この斜面は過去の土石流による土砂の堆積が繰返されて形成された扇状地だと見られている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "梅林駅は広島県広島市安佐南区にあり、西日本旅客鉄道（JR西日本）可部線の駅である。2020年10月1日に無人駅化された。",
+   "en": "Bairin Station is in Asaminami Ward, Hiroshima, Hiroshima Prefecture. It is a station on the JR West Kabe Line. It became an unstaffed station on October 1, 2020.",
+   "quotes": [
+    "梅林駅（ばいりんえき）は、広島県広島市安佐南区八木三丁目にある、西日本旅客鉄道（JR西日本）可部線の駅である。",
+    "2020年（令和2年）10月1日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "扇状地",
+    "reading": null,
+    "term_en": "alluvial fan",
+    "ja": "扇状地は過去の土石流による土砂の堆積が繰返されて形成された地形である。",
+    "en": "An alluvial fan is a landform formed by repeated deposits of sediment from past debris flows.",
+    "quotes": [
+     "この斜面は過去の土石流による土砂の堆積が繰返されて形成された扇状地だと見られている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "特別警戒区域",
+    "reading": null,
+    "term_en": "special alert zone",
+    "ja": "特別警戒区域は土砂災害防止法における土砂災害警戒区域のうち、山際の一部がさらに厳しく指定された区域である。",
+    "en": "A special alert zone is an area within a sediment disaster alert zone under the Sediment Disaster Prevention Act where parts at the foot of mountains are designated more strictly.",
+    "quotes": [
+     "この災害を受けて見直された広島市のハザードマップでは可部線より西側ほぼすべての地域が「土砂災害防止法における土砂災害警戒区域」に指定され、山際の一部はさらに厳しい特別警戒区域に指定された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "梅林駅 (広島県)",
+    109503404
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "八木梅林と太田川の土地の歴史",
+     "quotes": [
+      "駅名は、以前「八木梅林」があったことに由来する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは砂鉄採取の方法で、太田川デルタの急速な土砂堆積の影響が考えられている。",
+     "quotes": [
+      "この急速な土砂堆積は当時太田川中流域で盛んであったたたら製鉄の為の砂鉄採取で行なわれた鉄穴（かんな） 流しの影響が考えられている。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

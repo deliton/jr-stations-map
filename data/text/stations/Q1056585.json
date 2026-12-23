@@ -2,7 +2,7 @@
  "station_id": "Q1056585",
  "name_ja": "西岐阜駅",
  "town": "Q45798",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,59 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西岐阜駅",
+  "kana": "にしぎふえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西岐阜駅",
+    108259751
+   ],
+   [
+    "岐阜市",
+    112198808
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岐阜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%B8%82",
+    "revision": 112198808,
+    "revision_time": "2026-12-18T09:13:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%90%E9%98%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q45798",
+    "chars": 2943
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "国鉄東海道本線の新設駅から始まる駅の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

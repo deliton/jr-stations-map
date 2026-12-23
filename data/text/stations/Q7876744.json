@@ -2,7 +2,7 @@
  "station_id": "Q7876744",
  "name_ja": "内海駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "内海駅",
+  "kana": "うちうみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄日南線の駅として開設",
+   "en": "Opened as a station on the JNR Nichinan Line",
+   "quotes": [
+    "5月8日：国鉄日南線の駅として開設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "内海駅がある宮崎市は、県の中心部に位置し広い宮崎平野を後背地とする地域である。",
+   "en": "Uchiumi Station is in Miyazaki, located in the central part of the prefecture, an area whose hinterland is a wide plain.",
+   "quotes": [
+    "地理的に県の中心部に位置し、広い宮崎平野を後背地とする宮崎市は、県庁を中心として発展していくこととなった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "内海駅 (宮崎県)",
+    110421322
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "内海駅は九州旅客鉄道（JR九州）日南線の駅であり、宮崎県宮崎市にある。駅周辺には宮崎市立内海小学校、内海郵便局、内海港がある。",
+     "quotes": [
+      "宮崎県宮崎市大字内海にある、九州旅客鉄道（JR九州）日南線の駅である。",
+      "宮崎市立内海小学校",
+      "内海郵便局",
+      "内海港"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "別符",
+     "text": "別符は豊前宇佐宮領の荘園を指す語である。",
+     "quotes": [
+      "平安時代の頃、別符と呼ばれる豊前宇佐宮領の荘園が大淀川下流域に複数置かれていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1055345",
  "name_ja": "苗穂駅",
  "town": "Q11400768",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -514,5 +514,65 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "苗穂駅",
+  "kana": "なえぼえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "苗穂駅",
+    112021552
+   ],
+   [
+    "北○条東 (札幌市)",
+    110395238
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北○条東 (札幌市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E2%97%8B%E6%9D%A1%E6%9D%B1_%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29",
+    "revision": 110395238,
+    "revision_time": "2026-07-24T16:45:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E2%97%8B%E6%9D%A1%E6%9D%B1+%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11400768",
+    "chars": 2536
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "鉄道の要衝として発展した苗穂駅周辺の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2018,
+     "quote": "2018年（平成30年）11月17日：函館方に約300 m移転し、3代目駅舎開業。"
+    }
+   }
+  ]
+ }
 }

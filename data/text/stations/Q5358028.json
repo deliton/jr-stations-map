@@ -2,7 +2,7 @@
  "station_id": "Q5358028",
  "name_ja": "四辻駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,7 +104,7 @@
  ],
  "about": {
   "ja": "四辻駅は、山口県山口市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
-  "en": null,
+  "en": "Yotsutsuji Station is a station on the San’yō Main Line, operated by JR West, in Yamaguchi City, Yamaguchi Prefecture.",
   "quotes": [
    "四辻駅（よつつじえき）は、山口県山口市鋳銭司にある、西日本旅客鉄道（JR西日本）山陽本線の駅。"
   ]
@@ -113,7 +113,7 @@
   {
    "year": 1920,
    "ja": "鉄道省山陽本線の大道駅 - 小郡駅（現・新山口駅）間に新設開業し、旅客・貨物の取扱を開始する",
-   "en": null,
+   "en": "A new station opens on the Ministry of Railways’ San’yō Main Line between Daidō Station and the former station now called Shin-Yamaguchi Station, handling passengers and freight.",
    "quote": "1920年（大正9年）5月16日：鉄道省山陽本線の大道駅 - 小郡駅（現・新山口駅）間に新設開業。旅客・貨物の取扱を開始。",
    "source": "S1"
   },
@@ -174,5 +174,88 @@
    "item": "Opens as a new station between Daidō Station and a station now named Shin-Yamaguchi Station on the San'yō Main Line of the Railway Ministry, handling passengers and freight."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "四辻駅",
+  "kana": "よつつじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "四辻駅の周辺には周防鋳銭司跡がある。鋳銭司村は1956年11月3日に山口市へ編入された。",
+   "en": "Near Yotsutsuji Station are the ruins of a historic coin-minting office. On November 3, 1956, the former village of Zenisenji was merged into Yamaguchi.",
+   "quotes": [
+    "周防鋳銭司跡",
+    "1956年（昭和31年）11月3日 - 吉敷郡鋳銭司村を編入する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "四辻駅は山口県山口市鋳銭司にあり、西日本旅客鉄道（JR西日本）山陽本線の駅である。2021年1月28日から簡易駅舎が供用されている。",
+   "en": "Yotsutsuji Station is in Zenisenji, Yamaguchi, Yamaguchi Prefecture, and is a station on the San’yō Main Line operated by JR West. A simple station building has been in use since January 28, 2021.",
+   "quotes": [
+    "山口県山口市鋳銭司にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "2021年（令和3年）1月28日：簡易駅舎供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "2021年（令和3年）1月28日：簡易駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "四辻駅",
+    110313847
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大内氏の本拠地と「西の京」",
+     "quotes": [
+      "応仁の乱以後には京から乱を逃れてきた文化人を歓迎したので大内文化、「西の京」として栄え、戦国時代には大内義興、大内義隆が市街を整備し栄華を極めた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

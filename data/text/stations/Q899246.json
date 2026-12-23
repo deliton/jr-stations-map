@@ -2,7 +2,7 @@
  "station_id": "Q899246",
  "name_ja": "浜村駅",
  "town": "Q200731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "浜村駅",
+  "kana": "はまむらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "浜村駅の周りは、旧・気高町の中心地である。駅前には温泉街が広がっている。",
+   "en": "The area around Hamamura Station is the center of a former town. In front of the station, a hot spring district spreads out.",
+   "quotes": [
+    "当駅は旧・気高町の中心駅である。",
+    "駅前が温泉街となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "浜村駅は鳥取県鳥取市気高町勝見にあるJR西日本山陰本線の駅である。2020年3月14日から無人駅となっている。",
+   "en": "Hamamura Station is a station on the San'in Main Line operated by JR West in Tottori, Tottori Prefecture. Since March 14, 2020, it has been an unmanned station.",
+   "quotes": [
+    "浜村駅（はまむらえき）は、鳥取県鳥取市気高町勝見にある西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2020年（令和2年）3月14日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜村駅",
+    111081119
+   ],
+   [
+    "鳥取市",
+    112204328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82",
+    "revision": 112204328,
+    "revision_time": "2026-12-18T17:52:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q200731",
+    "chars": 2561
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "鳥取城下の町と千代川の氾濫",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

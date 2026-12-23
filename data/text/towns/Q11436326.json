@@ -2,7 +2,7 @@
  "town_id": "Q11436326",
  "name_ja": "大森北",
  "name_en": "Ōmori-Kita",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -37,7 +37,9 @@
    "quotes": [
     "大森北の呼称は、住居表示施行時に定められたものである。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "大森北の大部分は、旧入新井町に属していた。大森駅の存在や、大森の北という位置関係から名付けられた。",
@@ -45,15 +47,19 @@
    "quotes": [
     "大部分は旧入新井町に属していたが、大森駅が存在していたことや、相対的位置関係を考慮し大森の北ということから名付けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "住居表示施行当時、商業は現在の大森本町 - 大森中を中心として栄えていた。",
-   "en": null,
+   "en": "When the residential address display system was implemented, commerce was thriving, centered on the present-day central districts of Ōmori.",
    "quotes": [
     "住居表示施行当時の産業である商業は、現在の大森本町 - 大森中を中心として栄えていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "住居表示施行当時の商業の中心",
+   "title_en": "Commercial center at the time of residential address designation"
   }
  ],
  "dropped": [
@@ -127,5 +133,19 @@
    "item": "When residential address numbering was implemented, commerce flourished centered on present-day Ōmori-Honchō and the neighboring district."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "大森北の呼称の由来"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "大森北の旧所属と命名理由"
+  }
+ ],
+ "retranslated": 1
 }

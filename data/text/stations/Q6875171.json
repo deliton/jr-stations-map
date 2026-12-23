@@ -2,7 +2,7 @@
  "station_id": "Q6875171",
  "name_ja": "美里駅",
  "town": "Q838657",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -70,5 +70,78 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美里駅",
+  "kana": "みさとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "工業団地の通勤の便を図るため設置された駅",
+   "en": "Station built to ease commuting to an industrial park",
+   "quotes": [
+    "近くの工業団地の通勤の便を図るため、地元からの要望を受けて設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "美里駅は、長野県小諸市にあり、東日本旅客鉄道小海線の駅である。駅前広場が設置されている。",
+   "en": "Misato Station is located in Komoro, Nagano Prefecture, and is a station on the JR East Koumi Line. A station forecourt has been set up.",
+   "quotes": [
+    "美里駅（みさとえき）は、長野県小諸市大字市字土橋にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+    "駅前広場が設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美里駅",
+    111900805
+   ],
+   [
+    "小諸市",
+    112198410
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小諸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%AB%B8%E5%B8%82",
+    "revision": 112198410,
+    "revision_time": "2026-12-18T08:47:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E8%AB%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q838657",
+    "chars": 217
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "美里駅は、近くの工業団地の通勤の便を図るため、地元からの要望を受けて設置された駅である。駅の周辺には和田工業団地があり、国道141号や長野県小諸養護学校も近くにある。",
+     "quotes": [
+      "近くの工業団地の通勤の便を図るため、地元からの要望を受けて設置された。",
+      "和田工業団地"
+     ]
+    }
+   }
+  ]
+ }
 }

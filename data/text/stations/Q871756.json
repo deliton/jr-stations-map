@@ -2,7 +2,7 @@
  "station_id": "Q871756",
  "name_ja": "香住駅",
  "town": "Q1155233",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,89 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "香住駅",
+  "kana": "かすみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "終着駅として開設された香住駅の歴史",
+   "en": "The history of Kasumi Station, opened as a terminus",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線城崎駅（現・城崎温泉駅） - 当駅間延伸時に終着駅として開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "香住駅は1911年に播但線城崎駅（現・城崎温泉駅）からの延伸時に終着駅として開設された。1912年には山陰本線浜坂駅までの延伸により山陰本線単独駅となる。",
+   "en": "Kasumi Station opened in 1911 as the terminus when the Bantan Line was extended from the earlier station that is now Kinosaki Onsen Station. In 1912, the extension to Hamasaka Station on the San'in Main Line made it a stand-alone station on the San'in Main Line.",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線城崎駅（現・城崎温泉駅） - 当駅間延伸時に終着駅として開設。客貨取扱開始。",
+    "1912年（明治45年）3月1日：山陰本線浜坂駅 - 当駅間延伸。同時に播但線福知山駅 - 和田山駅 - 当駅間が山陰本線に編入され、山陰本線単独駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "香住駅は兵庫県美方郡香美町にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。特急「はまかぜ」が全列車停車する。",
+   "en": "Kasumi Station is in Kami, Hyōgo Prefecture, and is a station on the San'in Main Line operated by JR West. All Hamakaze limited express trains stop here.",
+   "quotes": [
+    "香住駅（かすみえき）は、兵庫県美方郡香美町香住区七日市字クゴにある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "特急「はまかぜ」が全列車停車し、通常期は1往復ここで折返す。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "香住駅",
+    109088604
+   ],
+   [
+    "香美町",
+    112203980
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "香美町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E7%BE%8E%E7%94%BA",
+    "revision": 112203980,
+    "revision_time": "2026-12-18T17:09:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A6%99%E7%BE%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1155233",
+    "chars": 381
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "香美町",
+     "text": "香美町の町名は、香住町の「香」と美方町などの「美」を合わせたものである。",
+     "quotes": [
+      "町名は「香住町」の「香」と「美方町」「七美郡」「美含郡」などの「美」を合わせたもので、高知県の旧香美郡および合併後の香美市とは一切無関係。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4898188",
  "name_ja": "うきは駅",
  "town": "Q850373",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,5 +205,75 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "旧町名に合わせた駅名の改称",
+   "en": "Station Name Changed to Match Former Town Name",
+   "quotes": [
+    "国鉄時代は筑後千足（ちくごせんぞく）駅を名乗っていたが、民営化後の1990年に旧町名（浮羽町）に合わせて「うきは駅」に改称した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "うきは駅は福岡県うきは市にあり、九州旅客鉄道（JR九州）久大本線の駅である。2025年4月1日から終日無人化されている。",
+   "en": "Ukiha Station is in Ukiha, Fukuoka Prefecture, and is a station on the Kyūdai Main Line of JR Kyushu. It has been unstaffed all day since April 1, 2025.",
+   "quotes": [
+    "うきは駅（うきはえき）は、福岡県うきは市浮羽町朝田にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "4月1日：簡易委託を解除し、終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "うきは駅",
+    111677301
+   ],
+   [
+    "うきは市",
+    112226252
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "うきは市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%8D%E3%81%AF%E5%B8%82",
+    "revision": 112226252,
+    "revision_time": "2026-12-20T11:19:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%86%E3%81%8D%E3%81%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "うきは市出身の有名人 / 歴史・政治・学者など"
+    ],
+    "qid": "Q850373",
+    "chars": 715
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは的邑、生葉郡、浮羽郡と名称を変えてきた地域で、現在はうきは市となっている。",
+     "quotes": [
+      "的邑（いくはのむら）→ 生葉郡 → 浮羽郡 → うきは市　と変遷してきた。"
+     ]
+    }
+   }
+  ]
+ }
 }

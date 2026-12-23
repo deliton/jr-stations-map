@@ -2,7 +2,7 @@
  "station_id": "Q5745295",
  "name_ja": "戸坂駅",
  "town": "Q73724",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,5 +216,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "戸坂駅",
+  "kana": "へさかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "戸坂村の有志の寄付で設置された駅",
+   "en": "A station installed with donations from volunteers of a village",
+   "quotes": [
+    "当時の村長ら戸坂村の有志十数名が芸備鉄道と交渉し、土地100坪と建物工事費600円を寄付することを条件に戸坂駅が設置されることとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "戸坂駅は、広島市東区にあるJR西日本の芸備線の駅である。駅の周辺には住宅街や団地群が立ち並び、典型的なベッドタウンとなっている。",
+   "en": "Hesaka Station is a JR West station on the Geibi Line in Higashi Ward, Hiroshima. Residential areas and housing complexes line the area around the station, making it a typical bedroom town.",
+   "quotes": [
+    "広島県広島市東区戸坂山根二丁目にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "住宅街や団地群が立ち並ぶ典型的なベッドタウンであり、東側には松笠山が聳え、西側に流れる太田川を見下ろす高台となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "戸坂駅",
+    111994593
+   ],
+   [
+    "東区 (広島市)",
+    112229782
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東区 (広島市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%8C%BA_%28%E5%BA%83%E5%B3%B6%E5%B8%82%29",
+    "revision": 112229782,
+    "revision_time": "2026-12-20T17:02:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%8C%BA+%28%E5%BA%83%E5%B3%B6%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "史跡・歴史的建造物"
+    ],
+    "qid": "Q73724",
+    "chars": 521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戸坂駅の周辺は、開業当時は戸坂村であった。芸備鉄道の開業時には戸坂村内に駅が設置されず、村の有志が寄付を条件に駅の設置を実現した。",
+     "quotes": [
+      "当時の戸坂村内には駅が設置されなかった。",
+      "当時の村長ら戸坂村の有志十数名が芸備鉄道と交渉し、土地100坪と建物工事費600円を寄付することを条件に戸坂駅が設置されることとなった。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

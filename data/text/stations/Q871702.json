@@ -2,7 +2,7 @@
  "station_id": "Q871702",
  "name_ja": "富士川駅",
  "town": "Q328613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,6 +192,148 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "官設鉄道岩淵駅",
+    "en": "Kansetsu Tetsudō Iwabuchi Station"
+   }
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "富士川駅",
+  "kana": "ふじかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官設鉄道岩淵駅の設置と蒲原宿の代替",
+   "en": "Establishment of Iwabuchi Station on the government railway and replacement of the former post town",
+   "quotes": [
+    "現在の東海道本線にあたる官設鉄道線の建設が決定した際、駅に関しては当初宿場町単位でおく予定であったため、吉原宿の隣は蒲原宿のあったところに置くことになっていた。",
+    "しかし岩淵村では地元の有力者が発起し、隣村であり官設鉄道線が通っていた中之郷村へ「岩淵駅」を設置するよう直接陳情を行い、最終的に土地提供を行うことを条件にして、蒲原宿に代わってこの地に駅が設けられることになったのである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "富士川駅は静岡県富士市中之郷にあり、東海旅客鉄道（JR東海）東海道本線の駅である。駅の周りには富士市役所富士川まちづくりセンターや富士川郵便局などがある。",
+   "en": "Fujikawa Station is in Fuji, Shizuoka Prefecture, and is a station on the Tōkaidō Main Line operated by JR Central. Nearby are a community development center run by Fuji City Hall and a post office.",
+   "quotes": [
+    "富士川駅（ふじかわえき）は、静岡県富士市中之郷にある、東海旅客鉄道（JR東海）東海道本線の駅である。駅番号はCA09。",
+    "【駅周辺】\n富士市役所富士川まちづくりセンター\n富士川郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "身延道",
+    "reading": null,
+    "term_en": "Minobu Road",
+    "ja": "身延道は東海道から分岐して身延山久遠寺へ向かう道である。",
+    "en": "The Minobu Road branches off the Tōkaidō and leads to a temple in the Minobu mountains.",
+    "quotes": [
+     "その間にある岩淵村（現富士市）は身延山久遠寺への身延道が東海道から分岐する間の宿であり、正式な宿場ではなかったために駅設置の予定されていなかった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "中道往還",
+    "reading": null,
+    "term_en": "Nakamichi route",
+    "ja": "中道往還は吉原宿が起点となる道である。",
+    "en": "The Nakamichi route starts at Yoshiwara post town.",
+    "quotes": [
+     "東海道の宿であり中道往還や村山道（近世後期に成立）の起点でもある吉原宿が位置していた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "村山道",
+    "reading": null,
+    "term_en": "Murayama Road",
+    "ja": "村山道は近世後期に成立し、吉原宿が起点となる道である。",
+    "en": "The Murayama Road took shape in the late Edo period and starts at Yoshiwara post town.",
+    "quotes": [
+     "東海道の宿であり中道往還や村山道（近世後期に成立）の起点でもある吉原宿が位置していた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "専用鉄道",
+    "reading": null,
+    "term_en": "dedicated railway",
+    "ja": "専用鉄道は日本軽金属蒲原工場への製品の搬出及び工員の輸送を目的として免許を得た鉄道である。",
+    "en": "A dedicated railway is a railway licensed to carry products out of the Nippon Light Metal Kambara plant and to transport its workers.",
+    "quotes": [
+     "日本軽金属が蒲原工場（1940年操業）への製品の搬出及び工員の輸送を目的として1942年2月27日に岩渕駅-日本軽金属蒲原工場間（2.295m）の専用鉄道免許を得たものである。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富士川駅",
+    109909635
+   ],
+   [
+    "富士市",
+    112200399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82",
+    "revision": 112200399,
+    "revision_time": "2026-12-18T11:37:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 民俗学",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 旧・富士市",
+     "歴史 / 沿革 / 吉原市",
+     "歴史 / 沿革 / 鷹岡町",
+     "歴史 / 沿革 / 富士川町",
+     "歴史 / 沿革 / 岳南合併以降",
+     "歴史 / 沿革 / 新・富士市"
+    ],
+    "qid": "Q328613",
+    "chars": 2885
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは東海道の宿場の間にあり、正式な宿場ではない岩淵村が駅設置を求めて実現させた場所である。富士川流域は水害に見舞われてきた地でもある。",
+     "quotes": [
+      "しかし岩淵村では地元の有力者が発起し、隣村であり官設鉄道線が通っていた中之郷村へ「岩淵駅」を設置するよう直接陳情を行い、最終的に土地提供を行うことを条件にして、蒲原宿に代わってこの地に駅が設けられることになったのである。",
+      "一方で常に水害に見舞われてきた地でもあり、吉原宿は近世に複数回の移転を強いられた。"
+     ]
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Opening of Iwabuchi Station and Kambara Post Town's Replacement"
+   }
+  ]
+ },
+ "retranslated": 2
 }

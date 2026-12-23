@@ -2,7 +2,7 @@
  "station_id": "Q872774",
  "name_ja": "白河駅",
  "town": "Q750587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -339,5 +339,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "白河駅",
+  "kana": "しらかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の開業と白棚鉄道の開業による鉄道の歴史",
+   "en": "Railway history through two railway openings",
+   "quotes": [
+    "1887年（明治20年）7月16日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "白河は古代に白河の関が置かれ、奥州の要として重要視された地である。江戸時代には白河藩の城下町として栄えた。",
+   "en": "Shirakawa had a barrier gate in ancient times and was valued as a key point of the northern region. In the Edo period it prospered as the castle town of the Shirakawa Domain.",
+   "quotes": [
+    "古代、白河は奥州の要として重要視され文献にも登場していた。",
+    "江戸時代最初期、丹羽氏によって城下町が整備され、それ以降は、譜代中藩（一時期親藩）で老中を輩出した名門白河藩の城下町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "白河駅は福島県白河市にある東日本旅客鉄道東北本線の駅である。駅周辺は城下町として栄えた白河市の中心部であり、古い建物が多く残っている。",
+   "en": "Shirakawa Station is a station on the Tōhoku Main Line operated by JR East in Shirakawa City, Fukushima Prefecture. The area around the station is the center of Shirakawa City, which prospered as a castle town, and many old buildings remain.",
+   "quotes": [
+    "白河駅（しらかわえき）は、福島県白河市郭内（かくない）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "駅周辺は城下町として栄えた白河市の中心部であり、古い建物が多く残っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "白棚鉄道",
+    "reading": null,
+    "term_en": "Private railway",
+    "ja": "白棚鉄道は1916年に開業した鉄道である。",
+    "en": "The private railway opened in 1916.",
+    "quotes": [
+     "1916年（大正5年）10月8日：白棚鉄道が開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鉄道国有法",
+    "reading": null,
+    "term_en": "Railway Nationalization Act",
+    "ja": "鉄道国有法により日本鉄道が1906年に国有化された。",
+    "en": "Under the Railway Nationalization Act, a private railway company was nationalized in 1906.",
+    "quotes": [
+     "1906年（明治39年）11月1日：日本鉄道が鉄道国有法により国有化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1921,
+   "quote": "1921年（大正10年）6月10日：現在の駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白河駅",
+    111495132
+   ],
+   [
+    "白河市",
+    112197203
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白河市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E5%B8%82",
+    "revision": 112197203,
+    "revision_time": "2026-12-18T07:24:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E6%B2%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治時代以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q750587",
+    "chars": 2205
+   }
+  ],
+  "dropped": []
+ }
 }

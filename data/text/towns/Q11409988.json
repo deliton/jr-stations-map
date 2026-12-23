@@ -2,7 +2,7 @@
  "town_id": "Q11409988",
  "name_ja": "原町田",
  "name_en": "Hara-Machida",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -112,7 +112,9 @@
     "1582年（天正10年）",
     "北条氏照に市開設が認可され、この年から定期市が開催される（六齋市）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "六齋市の開設",
+   "title_en": "Opening of the Rokusai Market"
   },
   {
    "ja": "江戸時代後期には、八王子から横浜へ生糸を運ぶ絹の道が通り、この地域は物資の中継地として生糸取引や宿場で栄えた。",
@@ -120,7 +122,9 @@
    "quotes": [
     "江戸時代後期頃、八王子から横浜へ生糸を運ぶための絹の道や、東海道・大山街道の脇往還がこの地を通り物資の中継地となったため、次第に生糸取引や宿場として栄えるようになり、製糸・織物・乾物を中心とした商業も盛んに行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "絹の道と中継地の繁栄",
+   "title_en": "Silk Road and the prosperity of the relay town"
   },
   {
    "ja": "1964年4月5日、アメリカ海軍の戦闘機が原町田1丁目付近に墜落し、一般市民4名が死亡した。",
@@ -131,9 +135,19 @@
     "アメリカ海軍の戦闘機が現在の原町田1丁目付近に墜落。",
     "一般市民4名が死亡、32名の重軽傷者を出す事故となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "米軍機の墜落事故"
+  }
+ ]
 }

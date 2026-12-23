@@ -2,7 +2,7 @@
  "station_id": "Q871596",
  "name_ja": "糸魚川駅",
  "town": "Q857208",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -549,5 +549,109 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "糸魚川駅",
+  "kana": "いといがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "糸魚川市の中心駅・代表駅",
+   "en": "Central and Main Station of Itoigawa",
+   "quotes": [
+    "新潟県西部にある糸魚川市の中心駅・代表駅で、えちごトキめき鉄道と、JR西日本金沢支社 北陸広域鉄道部の大糸線の運行拠点が配置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は糸魚川市の中心部であり、市街地が広がっている。1912年に終着駅として開設され、1957年には大糸線が全通した。",
+   "en": "The area around the station is the center of Itoigawa, where an urban area spreads. It opened in 1912 as a terminus, and in 1957 the Ōito Line was fully opened.",
+   "quotes": [
+    "駅周辺は糸魚川市の中心部であり、市街地が広がっている。",
+    "1912年（大正元年）12月16日：国有鉄道信越線 名立駅 - 当駅間延伸開業に伴い、終着駅として開設（一般駅）。",
+    "1957年（昭和32年）8月15日：中土駅 - 小滝駅間の延伸開業により大糸線が全通。大糸北線と大糸南線が統合され、路線名を大糸線に改称。同日より3代目新駅舎の運用を開始（完成は8月10日、落成式は8月20日）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "糸魚川駅は新潟県糸魚川市にあり、JR西日本・えちごトキめき鉄道・JR貨物の駅である。北陸新幹線・大糸線・日本海ひすいラインが乗り入れている。",
+   "en": "Itoigawa Station is in Itoigawa, Niigata Prefecture, and is a station of JR West, JR Freight and a regional railway company. The Hokuriku Shinkansen, the Ōito Line and another regional line run through it.",
+   "quotes": [
+    "糸魚川駅（いといがわえき）は、新潟県糸魚川市大町一丁目にある、西日本旅客鉄道（JR西日本）・えちごトキめき鉄道・日本貨物鉄道（JR貨物）の駅である。",
+    "JR西日本の北陸新幹線・大糸線、えちごトキめき鉄道の日本海ひすいラインが乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "発車標",
+    "reading": null,
+    "term_en": "departure board",
+    "ja": "列車の発車時刻を表示する電光掲示板である。",
+    "en": "An electronic display that shows train departure times.",
+    "quotes": [
+     "2017年（平成29年）3月：日本海ひすいライン・大糸線改札口に列車発車時刻を表示する電光掲示板（発車標）が設置される。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "特定特急料金",
+    "reading": null,
+    "term_en": "special limited express fare",
+    "ja": "糸魚川駅と黒部宇奈月温泉駅・上越妙高駅との区間で自由席を利用する場合に適用される、割安な料金である。",
+    "en": "A discounted fare that applies when using unreserved seats in the section between Itoigawa Station and Kurobe-Unazukionsen Station and Jōetsumyōkō Station.",
+    "quotes": [
+     "糸魚川駅と黒部宇奈月温泉駅・上越妙高駅との区間において自由席を利用する場合には割安な特定特急料金が適用される（上越妙高駅まで約13分）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "糸魚川駅",
+    111842187
+   ],
+   [
+    "糸魚川市",
+    112197879
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "糸魚川市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B3%B8%E9%AD%9A%E5%B7%9D%E5%B8%82",
+    "revision": 112197879,
+    "revision_time": "2026-12-18T08:11:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B3%B8%E9%AD%9A%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q857208",
+    "chars": 549
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2013,
+     "quote": "2013年（平成25年）12月1日：日本海口駅舎の運用を開始（4代目）。"
+    }
+   }
+  ]
+ }
 }

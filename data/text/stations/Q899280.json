@@ -2,7 +2,7 @@
  "station_id": "Q899280",
  "name_ja": "湖山駅",
  "town": "Q200731",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -235,5 +235,121 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "湖山駅",
+  "kana": "こやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "湖山駅の周辺は、1907年に帝国鉄道庁鳥取仮停車場 - 青谷駅間の延伸時に駅が開設された場所である。1953年には湖山村が鳥取市に編入された。",
+   "en": "The area around Koyama Station is where the station opened in 1907, when the line was extended from the temporary Tottori station to Aoya Station. In 1953, Koyama Village was merged into Tottori City.",
+   "quotes": [
+    "1907年（明治40年）4月28日：帝国鉄道庁鳥取仮停車場 - 青谷駅間延伸時に開設。客貨取扱開始。",
+    "1953年（昭和28年）7月1日 - 岩美郡倉田村・面影村、気高郡湖山村・千代水村・松保村・大郷村・末恒村・吉岡村・大正村・豊実村・明治村・東郷村・美穂村・大和村・神戸村の15ヶ村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "湖山駅は鳥取県鳥取市にあるJR西日本山陰本線の駅である。2022年3月31日から無人駅となり、2025年3月15日からICカード「ICOCA」が利用可能となっている。",
+   "en": "Koyama Station is a station on the San'in Main Line operated by JR West, in Tottori City, Tottori Prefecture. It became an unstaffed station on March 31, 2022, and since March 15, 2025, the IC card ICOCA has been usable there.",
+   "quotes": [
+    "湖山駅（こやまえき）は、鳥取県鳥取市湖山町東一丁目にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2022年（令和4年）3月31日：有人窓口での切符発売終了。翌日より無人駅化。",
+    "2025年（令和7年）3月15日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "湖山オフレールステーション",
+    "reading": null,
+    "term_en": "Koyama Off-Rail Station",
+    "ja": "湖山オフレールステーションは、2006年4月1日に湖山コンテナセンターが改称した施設である。",
+    "en": "Koyama Off-Rail Station is a facility that was renamed from Koyama Container Center on April 1, 2006.",
+    "quotes": [
+     "2006年（平成18年）4月1日：湖山コンテナセンターが湖山オフレールステーションに改称。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "自動車代行駅",
+    "reading": null,
+    "term_en": "road-transport substitute station",
+    "ja": "自動車代行駅は、1997年10月1日に貨物列車設定廃止により湖山駅となった駅の区分である。",
+    "en": "A road-transport substitute station is a station category that Koyama Station became on October 1, 1997, when freight train service was discontinued.",
+    "quotes": [
+     "1997年（平成9年）10月1日：貨物列車設定廃止、自動車代行駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湖山駅",
+    111081283
+   ],
+   [
+    "鳥取市",
+    112204328
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%B8%82",
+    "revision": 112204328,
+    "revision_time": "2026-12-18T17:52:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q200731",
+    "chars": 2561
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鳥取市の湖山と駅の開業",
+     "quotes": [
+      "1953年（昭和28年）7月1日 - 岩美郡倉田村・面影村、気高郡湖山村・千代水村・松保村・大郷村・末恒村・吉岡村・大正村・豊実村・明治村・東郷村・美穂村・大和村・神戸村の15ヶ村を編入。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR貨物",
+     "text": "日本貨物鉄道（JR貨物）は、駅周辺の湖山オフレールステーションを運営する鉄道事業者である。",
+     "quotes": [
+      "本項では、駅周辺にある日本貨物鉄道（JR貨物）の施設、湖山オフレールステーション（湖山ORS）についても記述する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

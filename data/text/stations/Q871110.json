@@ -2,7 +2,7 @@
  "station_id": "Q871110",
  "name_ja": "由比駅",
  "town": "Q174691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "由比駅",
+  "kana": "ゆいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道の宿場町から鉄道駅へ",
+   "en": "From a post town on the old highway to a railway station",
+   "quotes": [
+    "元々由比は東海道五十三次16番目の宿場町であり、現在の東海道本線に当たる官設鉄道線の開業時から駅設置の請願が出されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "由比は東海道五十三次16番目の宿場町であり、鉄道の開業時から駅設置の請願が出されていた。",
+   "en": "The town is the 16th post town on the old highway's fifty-three stations, and petitions for a station are submitted from the railway's opening onward.",
+   "quotes": [
+    "元々由比は東海道五十三次16番目の宿場町であり、現在の東海道本線に当たる官設鉄道線の開業時から駅設置の請願が出されていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "由比駅は静岡市清水区由比今宿にある東海道本線の駅である。",
+   "en": "Yui Station is a station on the Tōkaidō Main Line in Shimizu Ward, Shizuoka.",
+   "quotes": [
+    "由比駅（ゆいえき）は、静岡県静岡市清水区由比今宿にある、東海旅客鉄道（JR東海）東海道本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "由比駅",
+    109916141
+   ],
+   [
+    "静岡市",
+    112200314
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "静岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%99%E5%B2%A1%E5%B8%82",
+    "revision": 112200314,
+    "revision_time": "2026-12-18T11:28:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%99%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 静清地域（古代〜江戸時代）",
+     "歴史 / 静岡市（先代）（2003年清水市と合併前）",
+     "歴史 / 現在の静岡市（合併後）"
+    ],
+    "qid": "Q174691",
+    "chars": 6073
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Tōkaidō Post Town to Railway Station"
+   }
+  ]
+ },
+ "retranslated": 2
 }

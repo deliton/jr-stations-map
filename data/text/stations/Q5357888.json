@@ -2,7 +2,7 @@
  "station_id": "Q5357888",
  "name_ja": "猪谷駅",
  "town": "Q204266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -364,5 +364,101 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "猪谷駅",
+  "kana": "いのたにえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "猪谷駅の周辺は神通川と高原川の合流部近傍の峡谷沿いに位置する小集落である。開設は神岡鉱山の物資搬入の中継点として意図されたものであり、鉱山の移出品は当駅で列車に組み替えられた。",
+   "en": "Inotani Station's surroundings are a small settlement lying along a gorge near the confluence of two rivers. The station was intended as a relay point for supplies bound for a nearby mine, and the mine's outbound products were transferred to trains here.",
+   "quotes": [
+    "駅周辺は神通川（宮川）・高原川合流部近傍の峡谷（神通峡）沿いに位置する小集落となっている。",
+    "これは元来当駅開設が神岡鉱山物資搬入中継点として意図されたものであったからであると言う。",
+    "鉱山の移出品は当駅において高山本線の列車に組替えられ、その主たる品目は亜鉛板、粉末亜鉛鉱、濃硫酸、鉛、銅等であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "猪谷駅は富山県富山市にあり、西日本旅客鉄道（JR西日本）と東海旅客鉄道（JR東海）の高山本線の駅である。特急停車駅であるが、駅前には郵便局と商店が点在するのみである。",
+   "en": "Inotani Station is located in Toyama, Toyama Prefecture, and is a station on the Takayama Main Line operated by JR West and JR Central. It is a limited express stop, but only a post office and shops are scattered in front of the station.",
+   "quotes": [
+    "猪谷駅（いのたにえき）は、富山県富山市猪谷字旦暮にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）高山本線の駅である。",
+    "特急停車駅であるが、駅前には郵便局と商店が点在するのみである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "洗掘",
+    "reading": null,
+    "term_en": "scouring",
+    "ja": "洗掘とは、橋脚周辺の地盤が掘られ橋脚の安定性が低下することである。",
+    "en": "Scouring is when the ground around a bridge pier is dug away, reducing the stability of the pier.",
+    "quotes": [
+     "3月18日 - 当駅 - 杉原駅間にある第2宮川橋梁（富山市）で橋脚周辺の地盤が掘られ橋脚の安定性が低下する「洗掘」が進んでいることが確認されたため、同日以降同区間が不通となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "猪谷駅",
+    110690438
+   ],
+   [
+    "富山市",
+    112198029
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112198029,
+    "revision_time": "2026-12-18T08:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古墳時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 戦前",
+     "歴史 / 戦後"
+    ],
+    "qid": "Q204266",
+    "chars": 6137
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "神岡鉱山の貨物で殷賑を極めた猪谷",
+     "quotes": [
+      "山間の猪谷は漸く殷賑を極めるようになった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q844256",
  "name_ja": "新浦安駅",
  "town": "Q319729",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,101 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新浦安駅",
+  "kana": "しんうらやすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "浦安の新しい玄関口",
+   "en": "Urayasu's New Gateway",
+   "quotes": [
+    "旧来からの中心であった東京メトロ東西線の浦安駅周辺地区に代わる浦安の新しい玄関口として、市民の日常生活のみならず、ビジネスの中心ともなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "この一帯は1964年に海面埋立事業が開始された地域である。新浦安駅は1988年12月1日に開業し、旧来の中心であった東京メトロ東西線の浦安駅周辺地区に代わる浦安の新しい玄関口となった。",
+   "en": "This area is where a sea reclamation project began in 1964. Shin-Urayasu Station opened on December 1, 1988, becoming a new gateway to Urayasu in place of the area around Urayasu Station on a Tokyo Metro subway line, which had long been the center of the town.",
+   "quotes": [
+    "1964年（昭和39年） - 海面埋立事業が開始。",
+    "1988年（昭和63年）12月1日：開業。",
+    "旧来からの中心であった東京メトロ東西線の浦安駅周辺地区に代わる浦安の新しい玄関口として、市民の日常生活のみならず、ビジネスの中心ともなっている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新浦安駅は千葉県浦安市にあるJR東日本京葉線の駅である。京葉線の列車のほか、西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+   "en": "Shin-Urayasu Station is a JR East station on the Keiyō Line in Urayasu, Chiba Prefecture. In addition to Keiyō Line trains, trains that run onto the Musashino Line from Nishi-Funabashi Station also stop here.",
+   "quotes": [
+    "新浦安駅（しんうらやすえき）は、千葉県浦安市入船一丁目にある、東日本旅客鉄道（JR東日本）京葉線の駅である。",
+    "京葉線の列車のほか、西船橋駅から武蔵野線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "都市再生機構",
+    "reading": null,
+    "term_en": "Urban Renaissance Agency",
+    "ja": "都市再生機構はUR都市機構とも呼ばれ、旧称は都市基盤整備公団である。",
+    "en": "The Urban Renaissance Agency is also known as UR Urban Organization, and its former name was the Urban Infrastructure Development Corporation.",
+    "quotes": [
+     "都市再生機構（UR都市機構、旧：都市基盤整備公団）"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新浦安駅",
+    111901163
+   ],
+   [
+    "浦安市",
+    112237582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浦安市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82",
+    "revision": 112237582,
+    "revision_time": "2026-12-21T10:49:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%A6%E5%AE%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q319729",
+    "chars": 3734
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1993,
+     "quote": "1993年（平成5年）2月26日：駅ビル「アトレ新浦安」オープン。"
+    }
+   }
+  ]
+ }
 }

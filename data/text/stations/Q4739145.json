@@ -2,7 +2,7 @@
  "station_id": "Q4739145",
  "name_ja": "雨晴駅",
  "town": "Q502988",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -275,5 +275,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "雨晴駅",
+  "kana": "あまはらしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中越鉄道の開通と同時に開業した駅",
+   "en": "A station that opened together with the opening of the Chuetsu Railway",
+   "quotes": [
+    "中越鉄道 伏木駅 - 島尾駅間開通と同時に開業し、旅客及び貨物の取扱を開始する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "雨晴駅",
+    111191488
+   ],
+   [
+    "高岡市",
+    112198031
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B2%A1%E5%B8%82",
+    "revision": 112198031,
+    "revision_time": "2026-12-18T08:20:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷",
+     "観光 / 歴史的建造物"
+    ],
+    "qid": "Q502988",
+    "chars": 3309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅のある高岡市は、8世紀頃に越中国の国府が置かれた地域である。",
+     "quotes": [
+      "8世紀頃 - 越中国が成立し、現在の高岡市伏木が国府となる。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "雨晴駅は富山県高岡市渋谷にある、JR西日本氷見線の駅である。駅の周辺には雨晴海岸や雨晴海水浴場がある。",
+     "quotes": [
+      "雨晴駅（あまはらしえき）は、富山県高岡市渋谷にある西日本旅客鉄道（JR西日本）氷見線の駅である。",
+      "雨晴海岸",
+      "雨晴海水浴場"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6944026",
  "name_ja": "陸奥沢辺駅",
  "town": "Q1347642",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸奥沢辺駅",
+  "kana": "むつさわべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "陸奥沢辺駅は1936年に国鉄の駅として西津軽郡岩崎村に開業した。岩崎村は2005年に深浦町と合併した。",
+   "en": "Mutsu-Sawabe Station opened in 1936 as a JNR station in a village, which merged with Fukaura in 2005.",
+   "quotes": [
+    "1936年（昭和11年）7月30日：国鉄の駅として西津軽郡岩崎村に開業。",
+    "2005年（平成17年）3月31日 - 西津軽郡岩崎村と合併し、改めて深浦町が発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "陸奥沢辺駅は、青森県西津軽郡深浦町にあるJR東日本五能線の駅である。",
+   "en": "Mutsu-Sawabe Station is a station on the Gonō Line operated by JR East in Fukaura, Aomori Prefecture.",
+   "quotes": [
+    "陸奥沢辺駅（むつさわべえき）は、青森県西津軽郡深浦町大字沢辺字吉花（よしはな）にある、東日本旅客鉄道（JR東日本）五能線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸奥沢辺駅",
+    111955693
+   ],
+   [
+    "深浦町",
+    112191565
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "深浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%B5%A6%E7%94%BA",
+    "revision": 112191565,
+    "revision_time": "2026-12-17T20:02:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B7%B1%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347642",
+    "chars": 525
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄の駅からJR東日本の駅へ",
+     "quotes": [
+      "1936年（昭和11年）7月30日：国鉄の駅として西津軽郡岩崎村に開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

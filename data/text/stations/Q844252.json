@@ -2,7 +2,7 @@
  "station_id": "Q844252",
  "name_ja": "東戸塚駅",
  "town": "Q38283",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -302,7 +302,7 @@
   {
    "year": 1923,
    "ja": "ほぼ現在の東戸塚駅の場所に「武蔵駅」の設置が決定するが、関東大震災で計画が頓挫する。",
-   "en": null,
+   "en": "The site of today's Higashi-Totsuka Station was decided for a station called Musashi Station, but the plan fell through after the Great Kanto Earthquake.",
    "quote": "1923年（大正12年）：ほぼ現在の東戸塚駅の場所に「武蔵駅」設置が決定するが、同年9月1日の関東大震災で計画頓挫。",
    "source": "S1"
   },
@@ -449,7 +449,110 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "The plan for a station at nearly the current site of Higashi-Totsuka Station is decided, but the plan falls through because of the Great Kantō Earthquake."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Higashi-Totsuka Station is a station in Totsuka Ward, Yokohama, Kanagawa Prefecture, operated by JR East. It is a requested station built new in response to demands from local residents, and it opened together with Shin-Kawasaki Station at the time of the SM separation."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Higashi-Totsuka Station is a JR East station in a town in Totsuka Ward, Yokohama, Kanagawa Prefecture. In recent years, redevelopment in front of the station has greatly expanded its commercial facilities and residential areas."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東戸塚駅",
+  "kana": "ひがしとつかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願運動の末に開業した駅",
+   "en": "Station Opened After Petition Campaign",
+   "quotes": [
+    "地元住民の1世紀を越える請願運動の末に、新一開発興業社長の福原政二郎が中心となって設置された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大正期に「武蔵駅」として一旦開業が決まったが、関東大震災により頓挫した。戦後、地元住民による10万人超の署名運動が行政を動かし、官民一体となった運動が結実して開業した。",
+   "en": "Its opening as a station under a provisional name was approved in the early 20th century, but the plan fell through because of the Great Kanto Earthquake. After the war, a petition with over 100,000 signatures from local residents moved the authorities, and a campaign by government and citizens together led to the station opening.",
+   "quotes": [
+    "大正期に「武蔵駅」として一旦開業が決まったが、関東大震災により頓挫した。",
+    "戦後、地元住民による10万人超の署名運動が行政を動かし、官民一体となった運動が結実して開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東戸塚駅は、神奈川県横浜市戸塚区品濃町にある東日本旅客鉄道（JR東日本）の駅である。近年は駅前再開発により、商業施設や住宅地の充実で大きく発展している。",
+   "en": "Higashi-Totsuka Station is a JR East station in Totsuka Ward, Yokohama, Kanagawa Prefecture. In recent years, redevelopment in front of the station has greatly expanded its commercial facilities and residential areas.",
+   "quotes": [
+    "東戸塚駅（ひがしとつかえき）は、神奈川県横浜市戸塚区品濃町にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "近年は駅前再開発により、商業施設や住宅地の充実で大きく発展している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東戸塚駅",
+    111878256
+   ],
+   [
+    "横浜市",
+    112098785
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82",
+    "revision": 112098785,
+    "revision_time": "2026-12-10T13:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 現市域各地の前史",
+     "歴史 / 神奈川開港と都市横浜の誕生・発展",
+     "歴史 / 震災と戦災、接収の時代",
+     "歴史 / 戦後の発展"
+    ],
+    "qid": "Q38283",
+    "chars": 6078
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "谷戸",
+     "text": "谷戸は、駅から少し離れた場所に残る小さな山々を指す語として示されている。",
+     "quotes": [
+      "駅から少し離れると、農地や果樹園、草原や小さな山々（谷戸）等、未開発の田園風景が残り、開業が比較的新しい駅の典型的な特徴がある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "In the 1910s–1920s, opening as a station was approved under a different planned name, but the Great Kantō Earthquake brought the plan to a halt. After the war, a petition drive by local residents, gathering over 100,000 signatures, moved the authorities, and a joint public-private campaign brought the station into being."
+   }
+  ]
+ },
+ "retranslated": 2
 }

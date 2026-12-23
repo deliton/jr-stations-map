@@ -2,7 +2,7 @@
  "station_id": "Q857902",
  "name_ja": "土呂駅",
  "town": "Q134635",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,109 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "土呂駅",
+  "kana": "とろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "土呂駅の周辺は、大正時代から駅の設置を求める運動が行われた場所である。1966年には大宮市議会で東北本線土呂駅（仮称）設置の動議が可決され、1982年に国鉄が設置を承認した。",
+   "en": "The area around Toro Station was where a campaign to get a station built ran from the Taishō era. In 1966, the Ōmiya City Council passed a motion to set up a provisional Tōhoku Main Line Toro Station, and in 1982 JNR approved its construction.",
+   "quotes": [
+    "土呂駅の設置を求める運動は、大正時代から行われていた。",
+    "1966年（昭和41年）3月、当時の大宮市議会で東北本線土呂駅（仮称）設置の各会派共同提案の動議が可決された。",
+    "1982年（昭和57年）2月に日本国有鉄道（国鉄）が土呂駅の設置を承認し、建設工事が始まった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "土呂駅は埼玉県さいたま市北区にあるJR東日本の駅である。当駅に乗り入れる路線は、運転系統上・旅客案内上は宇都宮線として案内される。",
+   "en": "Toro Station is a JR East station in Kita Ward, Saitama, Saitama Prefecture. Lines that run into this station are called the Utsunomiya Line in operational and passenger guidance.",
+   "quotes": [
+    "土呂駅（とろえき）は、埼玉県さいたま市北区土呂町一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "東北本線",
+    "reading": null,
+    "term_en": "Tōhoku Main Line",
+    "ja": "線路名称上の路線名であり、土呂駅に乗り入れる路線は運転系統上は宇都宮線として案内される。",
+    "en": "The route name for track purposes. Lines running into Toro Station are called the Utsunomiya Line in operational terms.",
+    "quotes": [
+     "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "ICカードであり、土呂駅では2001年11月18日から利用が可能となった。",
+    "en": "An IC card, which could be used at Toro Station from 18 November 2001.",
+    "quotes": [
+     "11月18日：ICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土呂駅",
+    111902772
+   ],
+   [
+    "さいたま市",
+    112197044
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さいたま市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82",
+    "revision": 112197044,
+    "revision_time": "2026-12-18T07:08:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q134635",
+    "chars": 6079
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大宮台地と鉄道開業をめぐる歴史",
+     "quotes": [
+      "土呂駅の設置を求める運動は、大正時代から行われていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

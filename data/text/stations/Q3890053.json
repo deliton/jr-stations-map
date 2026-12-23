@@ -2,7 +2,7 @@
  "station_id": "Q3890053",
  "name_ja": "綾織駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,5 +195,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "綾織駅",
+  "kana": "あやおりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "綾織駅は岩手県遠野市綾織町新里にあり、JR東日本釜石線の駅である。駅の周りには田んぼが広がっている。",
+   "en": "Ayaori Station is in Tono, Iwate Prefecture, and is a station on the JR East Kamaishi Line. Rice paddies spread out around the station.",
+   "quotes": [
+    "綾織駅（あやおりえき）は、岩手県遠野市綾織町新里（にっさと）にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "田んぼが広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "軽便鉄道",
+    "reading": null,
+    "term_en": "light railway",
+    "ja": "軽便鉄道は762ミリメートル特殊狭軌の鉄道である。",
+    "en": "A light railway is a railway with a special 762 mm narrow gauge.",
+    "quotes": [
+     "当初は762ミリメートル特殊狭軌の軽便鉄道であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "改軌",
+    "reading": null,
+    "term_en": "gauge conversion",
+    "ja": "改軌は線路の軌間を国鉄標準の1,067ミリメートルに変える工事である。",
+    "en": "Gauge conversion is the work of changing a line's track gauge to the JNR standard of 1,067 mm.",
+    "quotes": [
+     "その後は国鉄標準の1,067ミリメートル軌間への改軌工事が進められた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "綾織駅",
+    111076695
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道から国鉄釜石線への歩み",
+     "quotes": [
+      "花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道により1914年（大正3年）12月15日に鱒沢 - 遠野間延伸と共に開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "綾織駅の周りは、花巻と釜石を結ぶ鉄道の建設とともに発展した地域である。駅は岩手軽便鉄道により1914年に開業した。",
+     "quotes": [
+      "花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道により1914年（大正3年）12月15日に鱒沢 - 遠野間延伸と共に開業した。"
+     ]
+    }
+   }
+  ]
+ }
 }

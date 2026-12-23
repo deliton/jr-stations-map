@@ -2,7 +2,7 @@
  "station_id": "Q5364270",
  "name_ja": "小野駅",
  "town": "Q202907",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -233,5 +233,100 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小野駅",
+  "kana": "おのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "びわ湖ローズタウンの最寄り駅として設置された請願駅",
+   "en": "Request station built for a lakeside housing development",
+   "quotes": [
+    "京阪電鉄が開発した「びわ湖ローズタウン」の最寄り駅として、京阪電鉄が駅用地及び駅工事費用約5億円を全額負担して設置された請願駅である（学研都市線の松井山手駅も同様）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "小野駅の周辺は、大津市小野（かつての近江国滋賀郡小野村）が小野妹子の生誕地とされる場所である。当駅は1988年に湖西線の和邇駅 - 堅田駅間に新設開業した駅である。",
+   "en": "The area around Ono Station is in Ono, Ōtsu City (formerly Ono Village), which is considered the birthplace of an ancient court envoy. This station is a newly opened station on the Kosei Line, built between Wani Station and Katata Station in 1988.",
+   "quotes": [
+    "ちなみに大津市小野（かつての近江国滋賀郡小野村）は小野妹子の生誕地とされており、それに関連した地点もある。",
+    "1988年（昭和63年）12月4日：湖西線の和邇駅 - 堅田駅間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小野駅は滋賀県大津市にあるJR西日本湖西線の駅である。駅東側を滋賀県道558号線が通り、駅西側にはびわ湖ローズタウンなどの住宅街が大きく広がる。",
+   "en": "Ono Station is a station on the Kosei Line of JR West in Ōtsu City, Shiga Prefecture. On the east side of the station runs Shiga Prefectural Route 558, and on the west side extends a large residential area, including a lakeside housing development.",
+   "quotes": [
+    "旧・志賀町の最南端にあり、駅東側を滋賀県道558号線が通る。",
+    "なお、びわ湖ローズタウンなどの住宅街は駅西側に大きく広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大津百艘船",
+    "reading": null,
+    "term_en": "Lake Biwa boat operators' guild",
+    "ja": "大津百艘船は、琵琶湖を往来する船業者の組合である。",
+    "en": "A guild of boat operators who travel on Lake Biwa.",
+    "quotes": [
+     "琵琶湖を往来する船業者の組合・大津百艘船の本拠が置かれ琵琶湖水運の拠点となる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小野駅 (滋賀県)",
+    110537422
+   ],
+   [
+    "大津市",
+    112203500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%B8%82",
+    "revision": 112203500,
+    "revision_time": "2026-12-18T16:07:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代から第二次世界大戦まで",
+     "歴史 / 終戦後",
+     "歴史 / 行政区域の変遷",
+     "出身関連著名人 / 出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q202907",
+    "chars": 2886
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Ono Station is said to be the birthplace of an ancient court diplomat. The place is in Ono, Ōtsu City, formerly Ono Village in Ōmi Province."
+   }
+  ]
+ },
+ "retranslated": 2
 }

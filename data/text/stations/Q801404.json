@@ -2,7 +2,7 @@
  "station_id": "Q801404",
  "name_ja": "札幌駅",
  "town": "Q1134013",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -754,7 +754,7 @@
   {
    "year": 1880,
    "ja": "札幌駅は官営幌内鉄道の終点に札幌停車場として開業する。",
-   "en": "Sapporo Station opens under its original name as the terminus of the government-operated Horonai railway.",
+   "en": "Sapporo Station opens as the terminus of the government-operated railway, under its original station name.",
    "quote": "1880年11月28日、手宮 - 札幌間に開通した官営幌内鉄道の終点に札幌停車場として開業した。",
    "source": "S1"
   },
@@ -874,5 +874,122 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "札幌駅",
+  "kana": "さっぽろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官営幌内鉄道の終点から始まる歴史",
+   "en": "A history beginning at the terminus of the government railway",
+   "quotes": [
+    "1880年11月28日、手宮 - 札幌間に開通した官営幌内鉄道の終点に札幌停車場として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "札幌駅は1880年に官営幌内鉄道の終点として開業した。現在に至るまで北海道の交通の中心である。",
+   "en": "Sapporo Station opened in 1880 as the terminus of the government-run railway. To this day it remains the transport hub of Hokkaido.",
+   "quotes": [
+    "1880年11月28日、手宮 - 札幌間に開通した官営幌内鉄道の終点に札幌停車場として開業した。",
+    "札幌駅は、現在に至るまで北海道の交通の中心であり、1970年代初頭頃までは青函連絡船を乗り継いだ本州方面からの長距離旅客者も多くこの駅に降り立った。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "札幌駅は札幌市並びに北海道の代表駅であり、JR北海道最大の拠点駅である。全列車が停車し、特急列車や快速「エアポート」などが多く発着する。",
+   "en": "Sapporo Station is the flagship station of Sapporo City and Hokkaido, and the largest hub station of JR Hokkaido. All trains stop here, and many limited express trains and rapid Airport services arrive and depart.",
+   "quotes": [
+    "札幌市並びに北海道の代表駅かつJR北海道最大の拠点駅であり、全列車が停車する。",
+    "道内各地とを結ぶ特急列車、北海道の空の玄関口である新千歳空港へ行く快速「エアポート」、札幌近郊の通勤・通学輸送を担う普通列車などが多く発着し、JR北海道の駅の中で最も利用客数が多い駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ステーションデパート",
+    "reading": null,
+    "term_en": "station department store",
+    "ja": "ステーションデパートは、駅の地下に置かれた店舗のことである。",
+    "en": "A station department store is a store located underground in a station.",
+    "quotes": [
+     "この駅舎は地下1階・地上4階の鉄筋コンクリート建築で、地下に店舗（ステーションデパート）、1階と2階の一部が駅、2階から4階が業務用（駅施設および国鉄北海道総局、国鉄分割民営化後はJR北海道本社）に使われた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "民衆駅",
+    "reading": null,
+    "term_en": "people's station",
+    "ja": "民衆駅は、駅以外の店舗と複合する駅のことである。",
+    "en": "A people's station is a station combined with shops other than station facilities.",
+    "quotes": [
+     "4代目駅舎は、駅以外の店舗と複合する民衆駅として計画され、3代目駅舎の南側に1951年から工事を始め、翌年に利用に供された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "札幌駅",
+    112021524
+   ],
+   [
+    "北区 (札幌市)",
+    112229311
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (札幌市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29",
+    "revision": 112229311,
+    "revision_time": "2026-12-20T15:59:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E6%9C%AD%E5%B9%8C%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1134013",
+    "chars": 1248
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "停車場",
+     "text": "停車場は、当初、駅の代わりに使われた呼称である。",
+     "quotes": [
+      "当初は駅ではなく停車場、その長を場長と称した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 2003,
+     "quote": "2003年3月6日：JRタワー開業。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

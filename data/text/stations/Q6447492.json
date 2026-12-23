@@ -2,7 +2,7 @@
  "station_id": "Q6447492",
  "name_ja": "久留里駅",
  "town": "Q637928",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,7 +214,7 @@
   {
    "year": 1912,
    "ja": "千葉県営鉄道久留里線の終点駅として開業する",
-   "en": "Kururi Station opens as the terminus of the prefectural railway's Kururi Line.",
+   "en": "Opens as the terminal station of the Kururi Line, a prefectural railway line",
    "quote": "千葉県営鉄道久留里線の終点駅として開業。",
    "source": "S1"
   },
@@ -303,5 +303,96 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久留里駅",
+  "kana": "くるりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "城下町として栄えた久留里の町並み",
+   "en": "The townscape of a former castle town that prospered as a castle town",
+   "quotes": [
+    "江戸時代の久留里藩の城下町、旧上総町の中心部として栄えた久留里の町並みや久留里商店街が広がる（[くるりのお店紹介]も参照）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は江戸時代の久留里藩の城下町、旧上総町の中心部として栄えた久留里の町並みが広がる場所である。近年は名水の里としても知られる。",
+   "en": "The area around the station is a townscape of an Edo-period castle town of a feudal domain, which prospered as the center of a former town. In recent years it has also been known as a land of famous spring water.",
+   "quotes": [
+    "小櫃川の中流に位置し、駅周辺には江戸時代の久留里藩の城下町、旧上総町の中心部として栄えた久留里の町並みや久留里商店街が広がる（[くるりのお店紹介]も参照）。",
+    "近年は名水の里としても知られ、2008年6月には環境省から平成の名水百選に選定された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "久留里駅は千葉県君津市にあり、東日本旅客鉄道（JR東日本）久留里線の駅である。駅周辺には多数の自噴井戸が設置されている。",
+   "en": "Kururi Station is in Kimitsu, Chiba Prefecture, and is a station on the Kururi Line of JR East. Many self-flowing wells have been installed around the station.",
+   "quotes": [
+    "久留里駅（くるりえき）は、千葉県君津市久留里市場にある、東日本旅客鉄道（JR東日本）久留里線の駅である。",
+    "駅周辺に多数の自噴井戸（上総行政センターの敷地内など）が設置されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久留里駅",
+    112208444
+   ],
+   [
+    "君津市",
+    111860935
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "君津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%9B%E6%B4%A5%E5%B8%82",
+    "revision": 111860935,
+    "revision_time": "2026-11-22T07:57:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%9B%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併について"
+    ],
+    "qid": "Q637928",
+    "chars": 943
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "昭和の大合併",
+     "text": "町村合併促進法に基づく町村合併を指す通称である。",
+     "quotes": [
+      "君津市の市制施行前となる君津町は1943年と1954年、1970年の3回にわたって合併が行われているが、町村合併促進法（いわゆる昭和の大合併）に基づく町村合併が行われた1954年を除く2回はいずれも国の施策と関係無く合併が行われている。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The area around the station is the castle-town district of the Kururi domain in the Edo period, and a streetscape of Kururi, the former center of Kazusa Town, spreads out here. In recent years it has also become known as a town of famous spring water."
+   }
+  ]
+ },
+ "retranslated": 2
 }

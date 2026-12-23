@@ -2,7 +2,7 @@
  "station_id": "Q81401",
  "name_ja": "造田駅",
  "town": "Q857202",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,5 +205,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "造田駅",
+  "kana": "ぞうだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開業と高徳線の歴史",
+   "en": "Railway Opening and the Kōtoku Line History",
+   "quotes": [
+    "1926年（大正15年）3月21日：鉄道省高徳線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "造田駅は1926年に鉄道省高徳線の駅として開業した駅である。駅は元長尾町の北端にあり、長尾町にある唯一のJR（国鉄）の駅であった。",
+   "en": "Zōda Station opened in 1926 as a station on the Ministry of Railways' Kōtoku Line. The station is at the northern end of former Nagao Town and was the only JR (JNR) station in Nagao Town.",
+   "quotes": [
+    "1926年（大正15年）3月21日：鉄道省高徳線の駅として開業。",
+    "駅は元長尾町の北端にあり、長尾町にある唯一のJR（国鉄）の駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "造田駅は香川県さぬき市造田野間田にあり、四国旅客鉄道（JR四国）高徳線の駅である。2017年2月10日に新駅舎の使用が始まった。駅前には「JR造田駅」停留所があり、さぬき市コミュニティバスが乗入れる。",
+   "en": "Zōda Station is in Sanuki, Kagawa Prefecture, and is a station on the JR Shikoku Kōtoku Line. The new station building came into use on 10 February 2017. In front of the station is a bus stop, and the Sanuki community bus serves it.",
+   "quotes": [
+    "造田駅（ぞうだえき）は、香川県さぬき市造田野間田にある四国旅客鉄道（JR四国）高徳線の駅である。",
+    "2017年（平成29年）2月10日：新駅舎使用開始。",
+    "駅前に「JR造田駅」停留所があり、さぬき市コミュニティバスが乗入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）2月10日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "造田駅",
+    111663072
+   ],
+   [
+    "さぬき市",
+    112225713
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "さぬき市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82",
+    "revision": 112225713,
+    "revision_time": "2026-12-20T10:37:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%95%E3%81%AC%E3%81%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q857202",
+    "chars": 182
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託駅",
+     "text": "業務委託駅とは、駅の業務を外部の事業者に委託している駅である。",
+     "quotes": [
+      "1979年（昭和54年）3月1日：業務委託駅となり、日本交通観光社が業務を担当。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人化",
+     "text": "無人化とは、駅に駅員を置かない状態になることである。",
+     "quotes": [
+      "2010年（平成22年）9月1日：無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q869533",
  "name_ja": "伊予市駅",
  "town": "Q838678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -354,5 +354,93 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊予市駅",
+  "kana": "いよしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南郡中駅から伊予市駅へ",
+   "en": "From Minami Gunchū Station to Iyoshi Station",
+   "quotes": [
+    "1930年（昭和5年）2月27日、国鉄讃予線が松山駅から当駅まで延伸したのに伴い南郡中駅（みなみぐんちゅうえき）として伊予郡郡中村（後に郡中町、現：伊予市）に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "伊予市駅は愛媛県伊予市にあり、JR四国予讃線の駅である。「伊予灘ものがたり」を除く全列車が停車する。",
+   "en": "Iyoshi Station is in Iyo, Ehime Prefecture, and is a station on the JR Shikoku Yosan Line. All trains stop here except the sightseeing train.",
+   "quotes": [
+    "伊予市駅（いよしえき）は、愛媛県伊予市米湊にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "「伊予灘ものがたり」を除く全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御替地",
+    "reading": null,
+    "term_en": "Exchange territory",
+    "ja": "大洲藩主の願いにより松山藩の村と入れ替えの対象となった地域のことで、郡中地方がこう呼ばれた。",
+    "en": "Land in the Gunchū area, known by this name, that was swapped with a village of the Matsuyama domain at the request of the lord of a neighboring domain.",
+    "quotes": [
+     "大洲藩主・加藤氏の願いにより、松山藩の伊豫・浮穴郡の37か村と、大洲藩領地の桑村、風早郡の57か村が対象となった。このため郡中地方は御替地と呼ばれるようになった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予市駅",
+    110654814
+   ],
+   [
+    "伊予市",
+    112225855
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊予市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%B8%82",
+    "revision": 112225855,
+    "revision_time": "2026-12-20T10:48:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%BA%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q838678",
+    "chars": 1346
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りの郡中地方は、江戸時代に御替地と呼ばれた地域である。1817年には大洲藩の布達により御替地から郡中に改称された。",
+     "quotes": [
+      "このため郡中地方は御替地と呼ばれるようになった。",
+      "1817年（文化13年）- 大洲藩の布達により御替地から郡中に改称。"
+     ]
+    }
+   }
+  ]
+ }
 }

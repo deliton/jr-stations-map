@@ -2,7 +2,7 @@
  "station_id": "Q7496954",
  "name_ja": "下館駅",
  "town": "Q694322",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -344,5 +344,106 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下館駅",
+  "kana": "しもだてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水戸鉄道の開通で始まった駅の歴史",
+   "en": "The station's history begins with the opening of a railway from Mito",
+   "quotes": [
+    "1889年（明治22年）1月16日：水戸鉄道 小山駅 - 水戸駅間開通と同時に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "下館駅の周りは下館市街地の南端にあたる。1889年に真壁郡下館町が発足した際、大字名に「下館」の名は用いられなかった。",
+   "en": "The area around Shimodate Station lies at the southern edge of the Shimodate urban area. When Shimodate Town was established in 1889, none of its district names used the name Shimodate.",
+   "quotes": [
+    "当駅は下館市街地の南端にある。",
+    "これは1889年に当時の真壁郡下館町が発足する際に大字名に「下館」の名が用いられず命名されて以来変化がない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "下館駅は、JR東日本・JR貨物・真岡鐵道・関東鉄道の駅である。北口・南口ともにタクシー乗り場があり、北口駅舎は1937年4月に竣工したものである。",
+   "en": "Shimodate Station is a station of JR East, JR Freight, the operator of the Moka line and a private railway company. Both the north and south exits have taxi stands, and the north station building was completed in April 1937.",
+   "quotes": [
+    "下館駅（しもだてえき）は、茨城県筑西市乙にある東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・真岡鐵道・関東鉄道の駅。筑西市の代表駅である。",
+    "北口・南口ともにタクシー乗り場がある。",
+    "1937年（昭和12年）4月：現在の北口駅舎が竣工する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "真岡軽便線",
+    "reading": null,
+    "term_en": "former light railway line",
+    "ja": "真岡軽便線は、現在の真岡鐵道真岡線にあたる。",
+    "en": "The former light railway line is today's Moka Line, run by the local railway company.",
+    "quotes": [
+     "1912年（明治45年）4月1日：真岡軽便線（現・真岡鐵道真岡線）当駅 - 真岡駅間が開通。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "甲乙丙",
+    "reading": null,
+    "term_en": "ordinal labels A, B, C",
+    "ja": "市街地の地番は、地名抜きで甲乙丙の順につけられている。",
+    "en": "Block numbers in the urban area are assigned in the order A, B, C, without the place name.",
+    "quotes": [
+     "市街地の地番は地名抜きで甲乙丙の順につけられているが、通常「大町」「稲荷町」「金井町」などの通称地名で呼ばれ、地名を示す標識には括弧書きで通称地名（例：甲（大町））が記載されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1937,
+   "quote": "1937年（昭和12年）4月：現在の北口駅舎が竣工する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下館駅",
+    111938334
+   ],
+   [
+    "筑西市",
+    112044620
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "筑西市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E8%A5%BF%E5%B8%82",
+    "revision": 112044620,
+    "revision_time": "2026-12-06T08:27:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 年表 / 筑西市発足後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q694322",
+    "chars": 422
+   }
+  ],
+  "dropped": []
+ }
 }

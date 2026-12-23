@@ -2,7 +2,7 @@
  "station_id": "Q7336803",
  "name_ja": "栗林駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,58 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "栗林駅",
+  "kana": "りつりんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "高架化以前の駅北側敷地跡には、ベルコによる結婚式場「聖ソフィア・チャーチ」が開業した。その後閉館し、同社の葬祭場「シティホール藤塚」が2016年3月にオープンした。",
+   "en": "Before the elevated tracks were built, the former site on the north side of the station hosted a wedding venue run by a wedding company, which opened a chapel there. It later closed, and in March 2016 a funeral hall run by the same company opened.",
+   "quotes": [
+    "高架化以前の当駅北側敷地跡には、ベルコによる結婚式場「聖ソフィア・チャーチ」が開業。",
+    "後に閉館し同社の葬祭場「シティホール藤塚」が2016年3月にオープンした。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "栗林駅は香川県高松市にある四国旅客鉄道（JR四国）高徳線の駅である。高架下には、駐車場、駐輪場、高松市の「レンタサイクルポート」がある。",
+   "en": "Ritsurin Station is a station on the Kōtoku Line, operated by JR Shikoku, in Takamatsu, Kagawa Prefecture. Under the elevated tracks are a car park, a bicycle parking area, and a rental cycle port run by Takamatsu.",
+   "quotes": [
+    "香川県高松市藤塚町三丁目にある四国旅客鉄道（JR四国）高徳線の駅である。",
+    "高架下には、駐車場、駐輪場、高松市の「レンタサイクルポート」がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "栗林駅",
+    110705189
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅北側敷地跡の利用の変遷",
+     "quotes": [
+      "高架化以前の当駅北側敷地跡には、ベルコによる結婚式場「聖ソフィア・チャーチ」が開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

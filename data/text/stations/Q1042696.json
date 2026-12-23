@@ -2,7 +2,7 @@
  "station_id": "Q1042696",
  "name_ja": "篠原駅",
  "town": "Q385461",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,7 +198,7 @@
   {
    "year": 1918,
    "ja": "篠原信号所が国有鉄道として開設される。",
-   "en": "Shinohara signal station opens as a national railway facility.",
+   "en": "Shinohara Signal Station opens as a state-run railway facility.",
    "quote": "1918年（大正7年）6月1日：国有鉄道の篠原信号所として開設。",
    "source": "S1"
   },
@@ -310,5 +310,109 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "篠原駅",
+  "kana": "しのはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "篠原駅は、当初は西方の野洲郡篠原村（現在の野洲市）よりに設置される予定であったが、その場所が勾配になっていたため現在の位置に設置された。開業当初は信号所であった。",
+   "en": "Shinohara Station was first planned to be set up nearer to Shinohara Village (now Yasu) to the west, but because that site was on a slope, it was built at its current location. When it opened, it was a signal station.",
+   "quotes": [
+    "当初は西方の野洲郡篠原村（現在の野洲市）よりに設置される予定であったが、その場所が勾配になっていたため現在の位置に設置された。開業当初は信号所であったが後に昇格して旅客駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "篠原駅は滋賀県近江八幡市上野町にあり、西日本旅客鉄道東海道本線の駅である。2015年9月19日から供用が始まった橋上駅舎があり、駅付近は住宅街が広がっている。",
+   "en": "Shinohara Station is in Ōmihachiman, Shiga Prefecture, and is a station on the JR West Tōkaidō Main Line. Its elevated station building has been in service since September 19, 2015, and residential neighborhoods spread out around the station.",
+   "quotes": [
+    "篠原駅（しのはらえき）は、滋賀県近江八幡市上野町にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "2015年（平成27年）9月19日、始発電車より自由通路と橋上駅舎が供用開始された。",
+    "駅付近は住宅街が広がっており、駐車場が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "琵琶湖線",
+    "reading": null,
+    "term_en": "Biwako Line",
+    "ja": "琵琶湖線は、篠原駅が含まれる路線の愛称である。",
+    "en": "The Biwako Line is the nickname of the line that includes Shinohara Station.",
+    "quotes": [
+     "「琵琶湖線」の愛称区間に含まれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）9月19日、始発電車より自由通路と橋上駅舎が供用開始された。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "篠原駅 (滋賀県)",
+    108625717
+   ],
+   [
+    "近江八幡市",
+    112203509
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "近江八幡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E5%B8%82",
+    "revision": 112203509,
+    "revision_time": "2026-12-18T16:08:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q385461",
+    "chars": 706
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "篠原信号所から駅への格上げと周辺の変化",
+     "quotes": [
+      "1921年（大正10年）4月20日：篠原信号所を駅に格上げする形で、篠原駅が開業。旅客・貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号所",
+     "text": "信号所は、篠原駅が1921年に駅に格上げされるまでの名称である。",
+     "quotes": [
+      "1918年（大正7年）6月1日：国有鉄道の篠原信号所として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

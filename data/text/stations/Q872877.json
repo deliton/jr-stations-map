@@ -2,7 +2,7 @@
  "station_id": "Q872877",
  "name_ja": "西那須野駅",
  "town": "Q498027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -399,5 +399,90 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西那須野駅",
+  "kana": "にしなすのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "那須野村の起立",
+   "en": "Founding of a Village",
+   "quotes": [
+    "1885年（明治18年）- 那須開墾社・加治屋開墾場の区域に那須野村（のち西那須野村）が起立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "那須野村は那須開墾社と加治屋開墾場の区域に起立した村である。1886年には宇都宮から黒磯までの鉄道が開通し、那須（西那須野）駅が開業した。",
+   "en": "The village was founded on land of a reclamation company and the Kaji reclamation site. In 1886 the railway from Utsunomiya to Kuroiso opened, and Nishi-Nasuno Station opened.",
+   "quotes": [
+    "1885年（明治18年） - 那須開墾社・加治屋開墾場の区域に那須野村（のち西那須野村）が起立。",
+    "1886年（明治19年） - 宇都宮～黒磯間の鉄道開通〔黒磯、那須（西那須野）駅開業〕、塩原への人力車運行。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1980,
+   "quote": "1980年（昭和55年）8月1日：三代目の現駅舎完成、5日より使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西那須野駅",
+    112025278
+   ],
+   [
+    "那須塩原市",
+    111951806
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那須塩原市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E5%A1%A9%E5%8E%9F%E5%B8%82",
+    "revision": 111951806,
+    "revision_time": "2026-11-29T08:34:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E9%A0%88%E5%A1%A9%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 縄文時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 大正時代",
+     "歴史 / 昭和時代",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q498027",
+    "chars": 6124
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "西那須野駅は那須塩原市永田町にある、東日本旅客鉄道（JR東日本）の駅である。当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線として案内される。",
+     "quotes": [
+      "西那須野駅は栃木県那須塩原市永田町にある、東日本旅客鉄道（JR東日本）の駅である。",
+      "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+     ]
+    }
+   }
+  ]
+ }
 }

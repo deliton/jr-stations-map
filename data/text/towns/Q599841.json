@@ -2,7 +2,7 @@
  "town_id": "Q599841",
  "name_ja": "音威子府村",
  "name_en": "Otoineppu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,9 @@
    "quotes": [
     "音威子府の名が初めて登場するのは1797年（寛政9年）の『松前地並西蝦夷地明細記』で、「ヲトヱ子フ」と表記されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1857年に松浦武四郎が天塩川流域を訪れ、筬島付近でアイヌの長老の元に宿泊した。",
@@ -82,7 +84,9 @@
    "quotes": [
     "1857年（安政4年）に松浦武四郎が天塩川流域を訪れ、現在の音威子府村筬島（おさしま）付近でアイヌの長老の元に宿泊。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1857年の松浦武四郎の訪問",
+   "title_en": "Matsura Takeshiro's visit in 1857"
   },
   {
    "ja": "1989年に天北線が廃止された。",
@@ -90,7 +94,9 @@
    "quotes": [
     "1989年（平成元年）：JR天北線廃止。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1989年の天北線廃止",
+   "title_en": "Abolition of the Tenhoku Line in 1989"
   }
  ],
  "dropped": [
@@ -106,5 +112,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1797年の初出記録"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1058202",
  "name_ja": "松山駅",
  "town": "Q200022",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -511,5 +511,99 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松山駅",
+  "kana": "まつやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松山駅の所在地である南江戸一丁目は低湿地帯で、大量の土砂による埋め立て工事が必要となった。開業後10年以上経っても駅周辺には耕地や空き地が至る所に見られた。",
+   "en": "Matsuyama Station's site is on low-lying ground, so landfill work using large amounts of earth and sand was needed. Even more than 10 years after the station opened, farmland and vacant lots could still be seen everywhere around it.",
+   "quotes": [
+    "南江戸一丁目（1926年までは温泉郡朝美村大字南江戸）は低湿地帯で、大量の土砂による埋め立て工事が必要となったため、駅予定地西側の大峰ヶ台東側斜面から運ばれた土で整地を行った。",
+    "開業後10年以上経過してもなお駅周辺には耕地や空き地が至る所に見られた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松山駅は愛媛県松山市にある、四国旅客鉄道（JR四国）予讃線の駅である。高架化後の駅舎は東西2カ所に出入口を設け、自動改札機やウオークイン改札を備える。",
+   "en": "Matsuyama Station is a station on the Yosan Line of JR Shikoku in Matsuyama, Ehime Prefecture. The elevated station building has entrances at two locations, east and west, and is equipped with automatic ticket gates and a walk-in ticket gate.",
+   "quotes": [
+    "松山駅（まつやまえき）は、愛媛県松山市南江戸一丁目にある、四国旅客鉄道（JR四国）予讃線の駅。",
+    "高架化後の駅舎はエレベーター、エスカレーター設置など大幅なバリアフリー化を図ったほか、東西2カ所に出入口を設け、愛媛県内のJR四国の駅では初めて自動改札機、ウオークイン改札も設置した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松山駅 (愛媛県)",
+    112220804
+   ],
+   [
+    "松山市",
+    112225802
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松山市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B1%B1%E5%B8%82",
+    "revision": 112225802,
+    "revision_time": "2026-12-20T10:44:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "出身の人物 / 歴史上の人物"
+    ],
+    "qid": "Q200022",
+    "chars": 66
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "低湿地の埋め立てで始まった駅周辺",
+     "quotes": [
+      "南江戸一丁目（1926年までは温泉郡朝美村大字南江戸）は低湿地帯で、大量の土砂による埋め立て工事が必要となったため、駅予定地西側の大峰ヶ台東側斜面から運ばれた土で整地を行った。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "連続立体交差化",
+     "text": "高架化と同じ意味で使われる事業名である。",
+     "quotes": [
+      "高架化（連続立体交差化）に当たっては、旅客ホームを含む延長2.4kmの高架化と8か所の踏切除去を行ったほか、松山環状線の南側から市坪駅までの1.7kmの区間で行き違い線（市坪駅の構内扱い）を整備し、事実上複線化した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2024,
+     "quote": "9月29日：高架化。"
+    }
+   }
+  ]
+ }
 }

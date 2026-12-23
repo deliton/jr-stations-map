@@ -2,7 +2,7 @@
  "station_id": "Q4740358",
  "name_ja": "余目駅",
  "town": "Q1348827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -307,5 +307,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "余目駅",
+  "kana": "あまるめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "酒田線の終着駅から陸羽西線の分岐点へ",
+   "en": "From a branch line terminus to the Rikuu West Line junction",
+   "quotes": [
+    "官設鉄道（後に日本国有鉄道）酒田線が狩川駅から延伸した際の終着駅として開業。",
+    "陸羽西線当駅 - 鶴岡間が開通し、分岐点となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "余目駅は庄内町にある東日本旅客鉄道（JR東日本）の駅である。陸羽西線ならびに同線からの羽越本線直通列車は2026年1月16日に運行を再開したことが記されている。",
+   "en": "Amarume Station is a JR East station in Shōnai. It records that the Rikuu West Line and the through trains from that line onto the Uetsu Main Line resumed operation on January 16, 2026.",
+   "quotes": [
+    "余目駅（あまるめえき）は、山形県東田川郡庄内町余目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "2026年（令和8年）1月16日：陸羽西線ならびに同線からの羽越本線直通列車の運行を再開。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1964,
+   "quote": "1964年（昭和39年）12月22日：現駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "余目駅",
+    111942321
+   ],
+   [
+    "庄内町",
+    112197170
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄内町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%94%BA",
+    "revision": 112197170,
+    "revision_time": "2026-12-18T07:21:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%86%85%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の選定",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1348827",
+    "chars": 763
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、酒田線の終着駅として開かれた後、陸羽西線の分岐点となった場所である。",
+     "quotes": [
+      "官設鉄道（後に日本国有鉄道）酒田線が狩川駅から延伸した際の終着駅として開業。",
+      "陸羽西線当駅 - 鶴岡間が開通し、分岐点となる。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

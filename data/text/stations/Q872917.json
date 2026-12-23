@@ -2,7 +2,7 @@
  "station_id": "Q872917",
  "name_ja": "美唄駅",
  "town": "Q817271",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -340,5 +340,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美唄駅",
+  "kana": "びばいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "度重なる浸水被害と駅舎移転",
+   "en": "Repeated Flooding and Station Relocation",
+   "quotes": [
+    "1901年（明治34年）9月1日：度重なる浸水被害のため現在位置に駅舎移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "美唄駅は北海道美唄市にある、JR北海道函館本線の駅である。今の駅舎は2002年2月5日に供用が開始された橋上駅舎であり、2024年3月16日からICカードKitacaの利用が可能となっている。",
+   "en": "Bibai Station is a station on the Hakodate Main Line operated by JR Hokkaido, located in Bibai, Hokkaido. The current station building is an elevated station building that opened for service on February 5, 2002, and since March 16, 2024, the Kitaca IC card has been usable.",
+   "quotes": [
+    "美唄駅（びばいえき）は、北海道美唄市東1条南2丁目にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "2002年（平成14年）2月5日：橋上駅舎の供用開始。",
+    "2024年（令和6年）3月16日：ICカード「Kitaca」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ピパイ",
+    "reading": null,
+    "term_en": "",
+    "ja": "アイヌ語で、カワシンジュガイと川を表す語である。",
+    "en": "An Ainu word meaning freshwater pearl mussel and river.",
+    "quotes": [
+     "アイヌ語の「ピパイ（pipa-i）」〔カワシンジュガイ・川〕、「ピパオマナイ（pipa-oma-nay）」〔カワシンジュガイ・ある・川〕、あるいは「ピパオイ（pipa-o-i）」〔カワシンジュガイ・多い・所〕のいずれかから転訛したとされる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）2月5日：橋上駅舎の供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美唄駅",
+    111025286
+   ],
+   [
+    "美唄市",
+    112163915
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美唄市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E5%94%84%E5%B8%82",
+    "revision": 112163915,
+    "revision_time": "2026-12-15T15:49:50Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E5%94%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域・町名の変遷",
+     "歴史 / 字名の変遷"
+    ],
+    "qid": "Q817271",
+    "chars": 1349
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "美唄駅周辺は、炭鉱と結びついた鉄道の拠点として発展した地域である。1915年には美唄軽便鉄道が美唄鉄道株式会社に買収され、1931年には三井鉱山の請願に基づく南美唄支線が開業する。",
+     "quotes": [
+      "1915年（大正4年）10月11日：美唄軽便鉄道が三菱合資会社の設立した美唄鉄道株式会社に買収。美唄鉄道による営業開始。",
+      "1931年（昭和6年）12月1日：三井鉱山の請願に基づいて函館本線貨物支線（南美唄支線）開業。"
+     ]
+    }
+   }
+  ]
+ }
 }

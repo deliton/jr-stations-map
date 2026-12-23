@@ -2,7 +2,7 @@
  "station_id": "Q5358666",
  "name_ja": "日代駅",
  "town": "Q840580",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -171,5 +171,88 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日代駅",
+  "kana": "ひしろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日代村から津久見市へ",
+   "en": "From Hishiro Village to Tsukumi City",
+   "quotes": [
+    "日代村 ← 日見浦、網代浦",
+    "1951年（昭和26年）4月1日 - 津久見町・日代村・四浦村・保戸島村が新設合併、市制施行し津久見市となる。つくみ港まつりの第1回が開催。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "日代駅の周りは、1889年に日見浦と網代浦を合わせて日代村が発足した地域である。日代村は1951年に津久見市へ合併された。",
+   "en": "The area around Hishiro Station is where Hishiro Village was established in 1889 by combining two coastal settlements, Ajiro and another coastal settlement.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行により、現在の市域にあたる以下の町村が発足。",
+    "日代村 ← 日見浦、網代浦",
+    "1951年（昭和26年）4月1日 - 津久見町・日代村・四浦村・保戸島村が新設合併、市制施行し津久見市となる。つくみ港まつりの第1回が開催。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日代駅",
+    110407999
+   ],
+   [
+    "津久見市",
+    112228342
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津久見市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E4%B9%85%E8%A6%8B%E5%B8%82",
+    "revision": 112228342,
+    "revision_time": "2026-12-20T14:23:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E4%B9%85%E8%A6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q840580",
+    "chars": 2492
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "日代駅は大分県津久見市にあり、九州旅客鉄道日豊本線の駅である。駅の周辺には津久見市役所日代出張所、日代郵便局、国道217号、福良港などがある。",
+     "quotes": [
+      "日代駅（ひしろえき）は、大分県津久見市大字網代字平地にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+      "津久見市役所日代出張所",
+      "日代郵便局",
+      "国道217号",
+      "福良港"
+     ]
+    }
+   }
+  ]
+ }
 }

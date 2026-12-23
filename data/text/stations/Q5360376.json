@@ -2,7 +2,7 @@
  "station_id": "Q5360376",
  "name_ja": "中津駅",
  "town": "Q861221",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -256,7 +256,7 @@
   {
    "year": 1949,
    "ja": "昭和天皇の戦後巡幸でお召し列車が中津駅に着く",
-   "en": "During Emperor Shōwa's postwar tour, the imperial special train arrives at Nakatsu Station.",
+   "en": "The imperial train arrives at Nakatsu Station during Emperor Shōwa's postwar tour",
    "quote": "1949年（昭和24年）6月9日：昭和天皇の戦後巡幸があり、別府駅発 - 中津駅着のお召し列車が運行。",
    "source": "S1"
   },
@@ -390,5 +390,101 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中津駅",
+  "kana": "なかつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南口側の再開発と駅高架化",
+   "en": "Redevelopment of South Exit and Elevated Station",
+   "quotes": [
+    "1972年（昭和47年）に南口側にあったカネボウの工場が閉鎖されて跡地の再開発が行われると共に、1977年（昭和52年）6月に駅高架化が完成し、大分交通のバスターミナルも移転も行われ、南口側が表口となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "中津市は、1587年に黒田孝高が中津城を築いたところから城下町として始まる。1897年には町内に中津駅が設置された。",
+   "en": "Nakatsu City began as a castle town in 1587, when a warlord built Nakatsu Castle there. In 1897, Nakatsu Station was set up in the town.",
+   "quotes": [
+    "城下町としての歴史は、1587年（天正15年）に黒田孝高が豊臣秀吉から豊前6郡（京都・築城・仲津・上毛・下毛・宇佐）の16万石と馬ヶ岳城（福岡県行橋市）が与えられた後に、拠点を山国川河口部に移し中津城を築城したところから始まる。",
+    "1897年（明治30年）9月25日 - 豊州鉄道（現・日豊本線）行橋駅-長洲駅（現・柳ケ浦駅）間が開業し町内に鉄道が開通。町内に中津駅を設置。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中津駅は大分県中津市にあり、九州旅客鉄道日豊本線の駅である。北九州都市圏に属する中津市の代表駅で、D&S列車「36ぷらす3」以外の全ての営業列車が停車する。",
+   "en": "Nakatsu Station is located in Nakatsu City, Ōita Prefecture, and is a station of the Nippō Main Line operated by JR Kyushu. As the representative station of Nakatsu City, which belongs to the Northern Kyushu metropolitan area, it is stopped at by all revenue trains except the D&S train \"36 Plus 3\".",
+   "quotes": [
+    "中津駅（なかつえき）は、大分県中津市大字島田にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "北九州都市圏に属する中津市の代表駅で、D&S列車「36ぷらす3」以外の全ての営業列車が停車する（「36ぷらす3」もおもてなしのために停車はするが、当駅での乗降はできない）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中津駅 (大分県)",
+    111968290
+   ],
+   [
+    "中津市",
+    112228324
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中津市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%B4%A5%E5%B8%82",
+    "revision": 112228324,
+    "revision_time": "2026-12-20T14:21:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q861221",
+    "chars": 1836
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1977,
+     "quote": "1977年（昭和52年）6月1日：駅高架化工事完成により現3代目駅本屋完工。総工費54億5000万円。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "36ぷらす3",
+     "en": "36 Purasu 3"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Nakatsu Station is in Nakatsu City, Ōita Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. As the main station of Nakatsu City, which belongs to the Northern Kyushu metropolitan area, it is stopped at by all revenue trains except the D&S train 36 Purasu 3."
+   }
+  ]
+ },
+ "retranslated": 2
 }

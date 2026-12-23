@@ -2,7 +2,7 @@
  "station_id": "Q5361722",
  "name_ja": "須恵駅",
  "town": "Q1205588",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,7 +145,7 @@
  ],
  "about": {
   "ja": "須恵駅は、福岡県須恵町にある、九州旅客鉄道（JR九州）香椎線の駅である。駅周辺は須恵町の中心部からは離れており、住宅地や農地となっている。",
-  "en": "Sue Station is a station on the Kashii Line of JR Kyushu, located in Sue, Fukuoka Prefecture. The area around the station is away from the center of Sue, and consists of residential areas and farmland.",
+  "en": "Sue Station is a station on the Kashii Line operated by JR Kyushu in Sue, Fukuoka Prefecture. The area around the station is away from the central part of Sue and consists of residential areas and farmland.",
   "quotes": [
    "須恵駅（すええき）は、福岡県糟屋郡須恵町大字植木にある、九州旅客鉄道（JR九州）香椎線の駅である。",
    "駅周辺は須恵町の中心部からは離れており、住宅地や農地となっている。"
@@ -256,5 +256,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "須恵駅",
+  "kana": "すええき"
+ },
+ "story": {
+  "title": {
+   "ja": "炭坑村として有名だった須恵",
+   "en": "Sue, once famous as a coal-mining village",
+   "quotes": [
+    "明治から昭和にかけては炭坑村として有名だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "須恵町は古墳時代に須恵器が生産された場所である。明治から昭和にかけては炭坑村として有名だった。",
+   "en": "Sue was a place where Sue ware was produced in the Kofun period. From the late 19th century through the mid-20th century, it was well known as a coal-mining village.",
+   "quotes": [
+    "須恵の町名は、古墳時代に須恵器が当地で生産されていたことに由来するといわれている。",
+    "明治から昭和にかけては炭坑村として有名だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "須恵駅は福岡県糟屋郡須恵町にある、九州旅客鉄道（JR九州）香椎線の駅である。2015年3月14日の駅遠隔案内システムの導入に伴い無人化されている。",
+   "en": "Sue Station is a station on the Kashii Line operated by JR Kyushu in Sue, Fukuoka Prefecture. Since the introduction of the remote station guidance system on March 14, 2015, the station has been unstaffed.",
+   "quotes": [
+    "須恵駅（すええき）は、福岡県糟屋郡須恵町大字植木にある、九州旅客鉄道（JR九州）香椎線の駅である。",
+    "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "須恵駅",
+    111761721
+   ],
+   [
+    "須恵町",
+    112227615
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須恵町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E6%81%B5%E7%94%BA",
+    "revision": 112227615,
+    "revision_time": "2026-12-20T13:24:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E6%81%B5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205588",
+    "chars": 465
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Sue, Once Known as a Coal-Mining Village"
+   }
+  ]
+ },
+ "retranslated": 2
 }

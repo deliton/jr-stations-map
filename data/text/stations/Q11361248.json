@@ -2,7 +2,7 @@
  "station_id": "Q11361248",
  "name_ja": "下石見信号場",
  "town": "Q1204860",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -45,7 +45,7 @@
  ],
  "about": {
   "ja": "下石見信号場は、鳥取県日南町にある伯備線の信号場である。",
-  "en": null,
+  "en": "Shimo Iwami Shingōjō is a signal station on the Hakubi Line in Nichinan, Tottori Prefecture.",
   "quotes": [
    "下石見信号場（しもいわみしんごうじょう）は、鳥取県日野郡日南町下石見にある西日本旅客鉄道（JR西日本）伯備線の信号場である。"
   ]
@@ -54,7 +54,7 @@
   {
    "year": 1973,
    "ja": "下石見信号場が開設される",
-   "en": null,
+   "en": "Shimo Iwami Shingōjō opens.",
    "quote": "1973年（昭和48年）9月28日：開設。",
    "source": "S1"
   }
@@ -79,7 +79,104 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Shimoiwami Signal Station opens."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "下石見信号場",
+    "en": "Shimoiwami Signal Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Shimoiwami Signal Station is a signal station on the Hakubi Line operated by JR West in Nichinan, Tottori Prefecture."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下石見信号場",
+  "kana": "しもいわみしんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "信号場の開設",
+   "en": "Opening of a Signal Station",
+   "quotes": [
+    "1973年（昭和48年）9月28日：開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある日南町は、1959年に日野郡の伯南町・高宮村・多里村・石見村・福栄村などが合併して発足した町である。",
+   "en": "The town of Nichinan, where the station is located, was formed in 1959 when Tari Village and other towns and villages merged.",
+   "quotes": [
+    "1959年（昭和34年）4月1日 - 日野郡伯南町・高宮村・多里村・石見村・福栄村が合併して発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下石見信号場は、鳥取県日野郡日南町にある西日本旅客鉄道（JR西日本）伯備線の信号場である。",
+   "en": null,
+   "quotes": [
+    "下石見信号場（しもいわみしんごうじょう）は、鳥取県日野郡日南町下石見にある西日本旅客鉄道（JR西日本）伯備線の信号場である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下石見信号場",
+    102184180
+   ],
+   [
+    "日南町",
+    112204379
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日南町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%8D%97%E7%94%BA",
+    "revision": 112204379,
+    "revision_time": "2026-12-18T17:58:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%8D%97%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204860",
+    "chars": 361
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "下石見信号場",
+     "en": "Shimoiwami Signal Station"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Shimoiwami Signal Station is a signal station on the Hakubi Line of JR West in Nichinan, Tottori Prefecture."
+   }
+  ]
+ },
+ "retranslated": 2
 }

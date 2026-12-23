@@ -2,7 +2,7 @@
  "station_id": "Q6449053",
  "name_ja": "桑名川駅",
  "town": "Q851097",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -221,5 +221,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "桑名川駅",
+  "kana": "くわながわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "桑名川駅がある飯山市は、近世に飯山城を本拠とした飯山藩の城下町として栄えた地域である。",
+   "en": "Iiyama, where Kuwanagawa Station is located, flourished as a castle town of the Iiyama Domain, which was based at Iiyama Castle in the early modern period.",
+   "quotes": [
+    "近世は、飯山城を本拠とした飯山藩の城下町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "桑名川駅は長野県飯山市にあり、東日本旅客鉄道の飯山線の駅である。",
+   "en": "Kuwanagawa Station is in Iiyama, Nagano Prefecture, and is a station on the Iiyama Line operated by JR East.",
+   "quotes": [
+    "桑名川駅（くわながわえき）は、長野県飯山市大字照岡にある、東日本旅客鉄道（JR東日本）飯山線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "特定駅",
+    "reading": null,
+    "term_en": "Designated station",
+    "ja": "特定駅は、駅長を置かない直営駅である。",
+    "en": "A designated station is a directly operated station with no station master.",
+    "quotes": [
+     "1983年（昭和58年）7月：直営駅（ただし、駅長を置かない特定駅）になる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）11月：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "桑名川駅",
+    110950328
+   ],
+   [
+    "飯山市",
+    112229197
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "飯山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E5%B1%B1%E5%B8%82",
+    "revision": 112229197,
+    "revision_time": "2026-12-20T15:43:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A3%AF%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q851097",
+    "chars": 238
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "飯山藩の城下町として栄えた地域の駅",
+     "quotes": [
+      "近世は、飯山城を本拠とした飯山藩の城下町として栄えた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

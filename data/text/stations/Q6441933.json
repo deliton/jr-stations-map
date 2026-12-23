@@ -2,7 +2,7 @@
  "station_id": "Q6441933",
  "name_ja": "玖珂駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -234,5 +234,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "玖珂駅",
+  "kana": "くがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "玖珂駅は1934年の新線開業に伴い設置された駅である。周辺の岩国は、吉川家が治める岩国領6万石の城下町として発展していく。",
+   "en": "Kuga Station was set up in 1934 with the opening of a new line. Iwakuni, the area around the station, grew into a castle town of the 60,000-koku Iwakuni domain ruled by the Yoshikawa family.",
+   "quotes": [
+    "1934年（昭和9年）12月1日：山陽本線岩国駅（現・西岩国駅） - 高水駅間の新線（岩徳線の前身）開業に伴い設置。",
+    "以後、岩国は、吉川家が治める岩国領6万石の城下町として発展していく。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "玖珂駅は岩国市玖珂町にあり、西日本旅客鉄道の岩徳線の駅である。駅前には岩国市生活交通バスの路線が発着する。",
+   "en": "Kuga Station is in Kuga Town, Iwakuni, and is a station on JR West's Gantoku Line. Routes of a local community bus operator in Iwakuni stop at the front of the station.",
+   "quotes": [
+    "玖珂駅（くがえき）は、山口県岩国市玖珂町（くがまち）萃石にある、西日本旅客鉄道（JR西日本）岩徳線の駅である。",
+    "駅前に「玖珂駅」停留所があり、岩国市生活交通バスの路線が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2003,
+   "quote": "3月末：駅舎を一部改築し、コミュニティ施設「玖珂町はつらつハウス」が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玖珂駅",
+    110555466
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "玖珂駅の開業から今までの歩み",
+     "quotes": [
+      "1934年（昭和9年）12月1日：山陽本線岩国駅（現・西岩国駅） - 高水駅間の新線（岩徳線の前身）開業に伴い設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q725514",
  "name_ja": "芦屋市",
  "name_en": "Ashiya",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -66,7 +66,9 @@
    "quotes": [
     "1934年（昭和9年）9月21日 - 室戸台風による暴風雨。特に海岸付近は交番などが流失するなど倒壊、浸水家屋が多数。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1938年の阪神大水害では、芦屋川が氾濫した。",
@@ -74,7 +76,9 @@
    "quotes": [
     "1938年（昭和13年） - 阪神大水害（7月3日-5日）。芦屋川が氾濫。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1938年の阪神大水害と芦屋川",
+   "title_en": "The 1938 Hanshin floods and Ashiya River"
   },
   {
    "ja": "1995年の阪神・淡路大震災では、芦屋市内で犠牲者444人を出した。",
@@ -82,7 +86,9 @@
    "quotes": [
     "1995年（平成07年）1月17日 - 阪神・淡路大震災で芦屋市内で犠牲者444人、家屋の全壊・半壊約51%の被害を出す。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1995年の阪神・淡路大震災の犠牲者",
+   "title_en": "Victims of the Great Hanshin-Awaji Earthquake in 1995"
   },
   {
    "ja": "1991年の市長選で北村春江が当選し、日本初の女性市長となった。",
@@ -90,7 +96,9 @@
    "quotes": [
     "1991年（平成03年） - 市長選で北村春江が当選、日本初の女性市長となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1991年の市長選と女性市長の誕生",
+   "title_en": "The 1991 mayoral election and a woman becoming mayor"
   }
  ],
  "dropped": [
@@ -105,5 +113,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1934年の室戸台風による被害"
+  }
+ ]
 }

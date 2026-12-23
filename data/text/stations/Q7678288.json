@@ -2,7 +2,7 @@
  "station_id": "Q7678288",
  "name_ja": "滝部駅",
  "town": "Q203308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -337,5 +337,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "滝部駅",
+  "kana": "たきべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "滝部駅は、山口県下関市豊北町にある西日本旅客鉄道山陰本線の駅である。長門市駅 - 幡生駅間における数少ない有人駅の1つである。",
+   "en": "Takibe Station is a JR West station on the San'in Main Line in Shimonoseki, Yamaguchi Prefecture. It is one of the few staffed stations between Nagatoshi Station and Hatabu Station.",
+   "quotes": [
+    "滝部駅（たきべえき）は、山口県下関市豊北町大字滝部字森友にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "長門市駅 - 幡生駅間における、数少ない有人駅の1つで、朝晩には両方向へ折返し列車が設定される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "滝部駅",
+    111143924
+   ],
+   [
+    "下関市",
+    112225253
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%96%A2%E5%B8%82",
+    "revision": 112225253,
+    "revision_time": "2026-12-20T10:00:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 戦国時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治から第二次大戦まで",
+     "歴史 / 戦後から昭和後期",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q203308",
+    "chars": 6088
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大正期の鉄道敷設と内陸の駅",
+     "quotes": [
+      "大正期に山陰本線最後の連結区間として、この地域の鉄道敷設が行われた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "滝部駅の周辺は、大正期の鉄道敷設の際に本線が日本海沿いに敷設される予定であったが、地域の要望や予算等により内陸に位置する線形となった地域である。",
+     "quotes": [
+      "当初、本線は日本海沿いに敷設される予定であったが、地域の要望や予算等により、当駅と特牛駅の2駅が内陸にあるような線形となった（鉄道と政治を参照）。"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7034710",
  "name_ja": "仁賀保駅",
  "town": "Q847550",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "仁賀保駅",
+  "kana": "にかほえき"
+ },
+ "story": {
+  "title": {
+   "ja": "羽後平沢駅として開業し仁賀保駅に改称",
+   "en": "Opened as Ugohirasawa Station, renamed Nikaho Station",
+   "quotes": [
+    "1922年（大正11年）6月30日：国鉄陸羽西線の羽後平沢駅（うごひらさわえき）として由利郡平沢町に開業。",
+    "1968年（昭和43年）4月1日：仁賀保駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "仁賀保駅の南側の側線内には帝国石油（秋田石油鉱業）の専用線とスタンドがあり、原油の積み込みと輸送が行われていた。",
+   "en": "The south-side siding at Nikaho Station holds a private line and stand of a petroleum company, where crude oil was loaded and transported.",
+   "quotes": [
+    "南側の側線内に帝国石油（秋田石油鉱業）の専用線とスタンドがあり、原油の積み込みと輸送を行っていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "仁賀保駅は秋田県にかほ市にあり、東日本旅客鉄道（JR東日本）羽越本線の駅である。特急「いなほ」が停車する。",
+   "en": "Nikaho Station is in Nikaho, Akita Prefecture, and is a station on the Uetsu Main Line operated by JR East. The limited express Inaho stops here.",
+   "quotes": [
+    "仁賀保駅（にかほえき）は、秋田県にかほ市平沢字清水にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "特急「いなほ」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "仁賀保駅",
+    111128276
+   ],
+   [
+    "にかほ市",
+    112196882
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "にかほ市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82",
+    "revision": 112196882,
+    "revision_time": "2026-12-18T06:54:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%AB%E3%81%8B%E3%81%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町名",
+     "歴史 / 合併までのいきさつ",
+     "歴史 / 新住所表示"
+    ],
+    "qid": "Q847550",
+    "chars": 1001
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2001,
+     "quote": "2001年（平成13年）6月1日：新駅舎となる。"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4904819",
  "name_ja": "美深駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,68 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美深駅",
+  "kana": "びふかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "美深駅は1911年に鉄道院名寄駅 - 恩根内駅間の開業に伴い美深駅（ぴうか）として開設された。かつては美幸線が分岐していたが、同線は1985年に廃止された。",
+   "en": "Bifuka Station opened in 1911 as Bifuka Station, along with the opening of the Railway Bureau's section between Nayoro Station and Onnenai Station. A branch line once split off here, but that line was closed in 1985.",
+   "quotes": [
+    "1911年（明治44年）11月3日：鉄道院名寄駅 - 恩根内駅間開業に伴い美深駅（ぴうか）として開設。一般駅。",
+    "1985年（昭和60年）9月17日：美幸線廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美深駅",
+    111027913
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "美幸線が分岐した駅の歴史",
+     "quotes": [
+      "特急「宗谷」「サロベツ」含む全列車が停車し、かつては美幸線が分岐した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "美深駅は北海道中川郡美深町開運町にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。特急「宗谷」「サロベツ」含む全列車が停車する。現駅舎は「美深町交通ターミナル」である。",
+     "quotes": [
+      "美深駅（びふかえき）は、北海道中川郡美深町開運町にある北海道旅客鉄道（JR北海道）宗谷本線の駅である。",
+      "特急「宗谷」「サロベツ」含む全列車が停車し、かつては美幸線が分岐した。",
+      "1987年（昭和62年）11月3日：現駅舎「美深町交通ターミナル」落成。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote not in source",
+    "item": {
+     "year": 1987,
+     "quote": "1987年（昭和62年）11月3日：現駅舎「美深町交通ターミナル」落成。"
+    }
+   }
+  ]
+ }
 }

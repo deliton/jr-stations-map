@@ -2,7 +2,7 @@
  "station_id": "Q6788020",
  "name_ja": "松原湖駅",
  "town": "Q1204222",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -143,5 +143,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松原湖駅",
+  "kana": "まつばらこえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松原湖駅は、小海線の小海駅 - 佐久海ノ口駅間の開通に伴い1932年に開業した。駅の周辺は千曲川の渓谷に沿った急勾配の区間であり、本来の予定地は八那池の集落付近だったが地形上困難であったため、当時の県道からがけ下に当たる位置に設けられた。",
+   "en": "Matsubarako Station opened in 1932 with the opening of the section between Koumi Station and Saku-Uminokuchi Station on the Koumi Line. The station area is a steep section along a river gorge. The original planned site was near a nearby settlement, but the terrain made it difficult, so the station was built at a position below the cliff from the then prefectural road.",
+   "quotes": [
+    "この付近は千曲川の渓谷に沿って急勾配の続く区間であり、本来は八那池の集落付近に駅を設けたいところであったが地形上困難であり、当時の県道（現在の国道141号）からがけ下に当たる位置に設けられることになった。",
+    "1932年（昭和7年）12月27日：鉄道省小海線（その後、小海北線を経て小海線）小海駅 - 佐久海ノ口駅間の開通に伴い、開業（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松原湖駅は、長野県南佐久郡小海町にあるJR東日本小海線の駅である。駅の標高は986 mで、JRの駅の中で9番目に高い。",
+   "en": "Matsubarako Station is a station on the Koumi Line operated by JR East, located in Koumi, Nagano Prefecture. The station's elevation is 986 m, the 9th highest among JR stations.",
+   "quotes": [
+    "松原湖駅（まつばらこえき）は、長野県南佐久郡小海町大字豊里にある、東日本旅客鉄道（JR東日本）小海線の駅である。",
+    "駅の標高は986 mで、JRの駅の中で9番目に高い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松原湖駅",
+    110971220
+   ],
+   [
+    "小海町",
+    112198503
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小海町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%B7%E7%94%BA",
+    "revision": 112198503,
+    "revision_time": "2026-12-18T08:53:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%B5%B7%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204222",
+    "chars": 143
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北牧村の地形と観光地の要請による駅の開設",
+     "quotes": [
+      "当時の北牧村に位置することから駅名は北牧が予定され、用地が限られることから簡素な停留所にする計画であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "電報取扱",
+     "text": "電報取扱とは、駅で電報を扱う業務のことである。",
+     "quotes": [
+      "1963年（昭和38年）11月1日：電報取扱廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11666111",
  "name_ja": "飯井駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -101,7 +101,7 @@
    "reading": null,
    "term_en": "",
    "ja": "萩市と長門市との市境を流れる川である",
-   "en": null,
+   "en": "It is a river that flows along the border between Hagi and a neighboring city.",
    "quotes": [
     "すぐ近くを萩市と長門市との市境である水無浴という川が流れる。"
    ],
@@ -115,5 +115,80 @@
    "item": "is a river that flows along the municipal border between Hagi and Nagato City"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "飯井駅",
+  "kana": "いいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "県議会議員の発案で新設された駅",
+   "en": "Station proposed by a prefectural assembly member",
+   "quotes": [
+    "当地出身の山口県議会議員（当時）河村定一（衆議院議員河村建夫の父）の発案によって新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは山と海に囲まれた飯井という漁港集落である。1964年1月21日に国鉄山陰本線の駅として新設された。",
+   "en": "The station stands in Ii, a fishing hamlet surrounded by mountains and sea. It opened on January 21, 1964, as a station on the JNR San'in Main Line.",
+   "quotes": [
+    "駅は山と海に囲まれた飯井という漁港集落にあり、ホームからは漁港の外に広がる日本海が一望できる。",
+    "1964年（昭和39年）1月21日：国鉄山陰本線三見駅 - 長門三隅駅間に新設。旅客営業のみの無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "飯井駅は山口県萩市にあり、西日本旅客鉄道（JR西日本）山陰本線の駅である。ホームからは漁港の外に広がる日本海が一望できる。",
+   "en": "Ii Station is in Hagi, Yamaguchi Prefecture, and is a station on the JR West San'in Main Line. From the platform, you can see the Sea of Japan spreading out beyond the fishing port.",
+   "quotes": [
+    "飯井駅（いいえき）は、山口県萩市大字三見字前水無にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "駅は山と海に囲まれた飯井という漁港集落にあり、ホームからは漁港の外に広がる日本海が一望できる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯井駅",
+    110996010
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

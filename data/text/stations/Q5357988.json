@@ -2,7 +2,7 @@
  "station_id": "Q5357988",
  "name_ja": "宇部駅",
  "town": "Q468765",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -301,7 +301,7 @@
   {
    "year": 2023,
    "ja": "山陽本線でICカード「ICOCA」の利用が可能となる",
-   "en": null,
+   "en": "IC card ICOCA becomes usable on the San’yō Main Line",
    "quote": "2023年（令和5年）4月1日：山陽本線でICカード「ICOCA」の利用が可能となる。。",
    "source": "S1"
   }
@@ -327,5 +327,112 @@
    "item": "The IC card 「ICOCA」 becomes usable on the San’yō Main Line."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宇部駅",
+  "kana": "うべえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宇部駅は1910年に鉄道院山陽本線の駅として開業した。周辺には1960年代まで競馬場や映画館などの娯楽施設が立ち並んでいたが、炭鉱の閉山とともに衰退した。",
+   "en": null,
+   "quotes": [
+    "1910年（明治43年）7月1日：鉄道院山陽本線の船木駅（現・厚東駅） - 小野田駅間に宇部駅として開業。旅客・貨物の取扱を開始。",
+    "1960年代までは駅周辺に競馬場や映画館などの娯楽施設も立ち並んでいたが、炭鉱の閉山とともに衰退し、周囲は住宅地を中心とし近隣に商業施設が立地する閑静な地域となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宇部駅は西日本旅客鉄道（JR西日本）と日本貨物鉄道（JR貨物）の駅である。駅周辺は住宅地を中心とし近隣に商業施設が立地する閑静な地域となった。",
+   "en": "Ube Station is a station of JR West and Japan Freight Railway (JR Freight). The area around the station has become a quiet neighborhood centered on housing, with commercial facilities nearby.",
+   "quotes": [
+    "宇部駅（うべえき）は、山口県宇部市西宇部南四丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "周囲は住宅地を中心とし近隣に商業施設が立地する閑静な地域となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "船木駅",
+    "reading": null,
+    "term_en": "",
+    "ja": "船木駅は山陽本線の駅で、現在は厚東駅と呼ばれている。",
+    "en": null,
+    "quotes": [
+     "1910年（明治43年）7月1日：鉄道院山陽本線の船木駅（現・厚東駅） - 小野田駅間に宇部駅として開業。旅客・貨物の取扱を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1986,
+   "quote": "4月1日：総工費1億1600万円をかけて新駅舎完成。鉄骨平屋建ての駅舎に改築される。記念切符も発売された。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇部駅",
+    111323608
+   ],
+   [
+    "宇部市",
+    112225258
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇部市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%A8%E5%B8%82",
+    "revision": 112225258,
+    "revision_time": "2026-12-20T10:01:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E9%83%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 近代",
+     "歴史 / 年表 / 現代",
+     "歴史 / 市域の変遷"
+    ],
+    "qid": "Q468765",
+    "chars": 4305
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宇部駅と西宇部の名称変遷",
+     "quotes": [
+      "1943年（昭和18年）5月1日：宇部鉄道が国有化され、当駅を含む区間は宇部東線となる。同時に西宇部駅（にしうべえき）に改称、宇部東線の宇部新川駅が宇部駅に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A station on the San'yō Main Line that is now called Kotō Station."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Ube Station opened in 1910 as a station on the Railway Agency's San'yō Main Line. Until the 1960s, the area around it was lined with entertainment facilities such as a racecourse and movie theaters, but it declined with the closure of the coal mines."
+   }
+  ]
+ },
+ "retranslated": 1
 }

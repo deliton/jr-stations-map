@@ -2,7 +2,7 @@
  "station_id": "Q900229",
  "name_ja": "相見駅",
  "town": "Q1345954",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -204,5 +204,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "相見駅",
+  "kana": "あいみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "相見駅は幸田町にあるJR東海東海道本線の駅である。駅前では家電量販店などが入った複合施設や高層マンションの建設が相次いでいる。",
+   "en": "Aimi Station is a JR Central Tōkaidō Main Line station in Kota. Around the station, mixed-use buildings housing home electronics discount stores and high-rise condominiums are being built one after another.",
+   "quotes": [
+    "愛知県額田郡幸田町大字相見字相見にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "当駅の開業に合わせて急速に開発が進んでおり、駅前には家電量販店、ホームセンター、スーパー等が入った複合施設、高層マンションの建設が相次いでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "土地区画整理事業",
+    "reading": null,
+    "term_en": "land readjustment project",
+    "ja": "幸田相見特定土地区画整理組合が、駅周辺で宅地を造成するために実施した事業である。",
+    "en": "A project carried out by a specific land readjustment association to develop residential land around the station.",
+    "quotes": [
+     "駅周辺部では「幸田相見特定土地区画整理組合」が1998年～2015年度の8年間をかけて土地区画整理事業を実施。",
+     "3,480人の人口を見込み、54.2haを対象に75億3000万円を投じて宅地を造成した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "相見駅",
+    109360017
+   ],
+   [
+    "幸田町",
+    112201119
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "幸田町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B9%B8%E7%94%B0%E7%94%BA",
+    "revision": 112201119,
+    "revision_time": "2026-12-18T12:35:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B9%B8%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1345954",
+    "chars": 4385
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "相見村の駅設置運動から開業まで",
+     "quotes": [
+      "1900年、額田郡相見村の志賀藤助村長が同志らと村内に駅設置を企画し、相見村停車場設置期成同盟会を組織した。",
+      "2012年3月17日のダイヤ改正に伴い駅が開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "相見は明治期に相見村として存在し、1906年の3村合併で広田村（後の幸田町）の一部となった。",
+     "quotes": [
+      "しかし、1906年に相見村・坂崎村・深溝村の3村が合併して広田村（後の幸田町）が発足。"
+     ]
+    }
+   }
+  ]
+ }
 }

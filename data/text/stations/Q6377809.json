@@ -2,7 +2,7 @@
  "station_id": "Q6377809",
  "name_ja": "香取駅",
  "town": "Q858357",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "香取駅",
+  "kana": "かとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "香取駅の周りは、香取市の中心駅である佐原駅が1898年に開業した地域である。駅の北側へ約500メートル進むと利根川が流れている。",
+   "en": "The area around Katori Station is where Sawara Station, the central station of Katori, opened in 1898. About 500 meters north of the station, a river flows.",
+   "quotes": [
+    "1898年（明治31年）2月3日：佐原駅が開業。",
+    "駅名は市名の「香取」であるが、香取市の中心駅は隣の佐原駅である。北側へ約500メートル進むと利根川（右岸）が流れている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "香取駅は千葉県香取市にあるJR東日本の駅である。2007年12月24日に新駅舎が完成している。",
+   "en": "Katori Station is a station in Katori, Chiba Prefecture, operated by JR East. A new station building has been completed on December 24, 2007.",
+   "quotes": [
+    "香取駅（かとりえき）は、千葉県香取市津宮（つのみや）にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "2007年（平成19年）12月24日：新駅舎完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）12月24日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "香取駅",
+    111924023
+   ],
+   [
+    "香取市",
+    111861535
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "香取市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%8F%96%E5%B8%82",
+    "revision": 111861535,
+    "revision_time": "2026-11-22T08:45:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A6%99%E5%8F%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革 / 香取市発足前",
+     "歴史 / 沿革 / 香取市発足後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q858357",
+    "chars": 898
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "香取の地名と沿革",
+     "quotes": [
+      "「かとり」という地名の語源については、「梶取」「神鳥」「鹿取」など諸説ある。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

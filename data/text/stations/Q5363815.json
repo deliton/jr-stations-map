@@ -2,7 +2,7 @@
  "station_id": "Q5363815",
  "name_ja": "下総松崎駅",
  "town": "Q273798",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,5 +186,88 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下総松崎駅",
+  "kana": "しもうさまんざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "成田市は江戸時代中期に門前町としての色を濃くした。江戸との間を結ぶ成田街道をはじめ道が集中する交通の要衝として栄え、参拝者以外の旅人でも賑わった。",
+   "en": "Narita grew into a temple town in the mid-Edo period, and its character as a temple town deepened. As a transport hub where many roads converged, including the highway linking it to the former shogunal capital, it flourished and drew travelers other than worshippers.",
+   "quotes": [
+    "江戸時代中期、成田は門前町としての色を濃くしていった。",
+    "江戸との間を結ぶ成田街道をはじめ、利根川の木下河岸（きおろしがし・現印西市）、常陸国を結ぶ滑川河川、香取・佐原・芝山・九十九里などを結ぶ道などが集中する交通の要衝として栄え、参拝者以外の旅人でも賑わった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下総松崎駅は千葉県成田市にあるJR東日本の駅である。2025年5月24日から新駅舎の使用が始まっている。",
+   "en": "Shimōsa-Manzaki Station is a JR East station in Narita, Chiba Prefecture. The new station building has been in use since May 24, 2025.",
+   "quotes": [
+    "下総松崎駅（しもうさまんざきえき）は、千葉県成田市大竹にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。",
+    "2025年（令和7年）5月24日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2025,
+   "quote": "2025年（令和7年）5月24日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下総松崎駅",
+    111924097
+   ],
+   [
+    "成田市",
+    112143616
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "成田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%90%E7%94%B0%E5%B8%82",
+    "revision": 112143616,
+    "revision_time": "2026-12-14T02:58:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%90%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 前史（古代）",
+     "歴史 / 江戸時代",
+     "歴史 / 成田山信仰",
+     "歴史 / 成田市の誕生と空港建設",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q273798",
+    "chars": 6091
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "成田鉄道の開業と駅の誕生",
+     "quotes": [
+      "1901年（明治34年）8月10日：成田鉄道成田 - 安食間に松崎駅（まんざきえき）として開業。旅客・貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

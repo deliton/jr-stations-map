@@ -2,7 +2,7 @@
  "station_id": "Q6883687",
  "name_ja": "三浦駅",
  "town": "Q841125",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,5 +90,92 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三浦駅",
+  "kana": "みうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元が負担する請願駅として建設",
+   "en": "Built as a petitioned station funded by locals",
+   "quotes": [
+    "建設費全額を地元が負担する請願駅として建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "三浦駅は、建設費全額を地元が負担する請願駅として建設された。1963年に国鉄因美線の駅として新設された。",
+   "en": "Miura Station was built as a petitioned station, with the entire construction cost borne by local residents. It was newly opened in 1963 as a station on the JNR Inbi Line.",
+   "quotes": [
+    "建設費全額を地元が負担する請願駅として建設された。",
+    "1963年（昭和38年）4月1日：日本国有鉄道（国鉄）因美線の駅として新設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三浦駅は岡山県津山市にあり、西日本旅客鉄道（JR西日本）因美線の駅である。",
+   "en": "Miura Station is in Tsuyama, Okayama Prefecture, and is a station on the JR West Inbi Line.",
+   "quotes": [
+    "三浦駅（みうらえき）は、岡山県津山市三浦にある、西日本旅客鉄道（JR西日本）因美線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三浦駅",
+    111003440
+   ],
+   [
+    "津山市",
+    112224893
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津山市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B1%B1%E5%B8%82",
+    "revision": 112224893,
+    "revision_time": "2026-12-20T09:31:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代 - 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 市町村合併",
+     "歴史 / 平成の合併"
+    ],
+    "qid": "Q841125",
+    "chars": 2610
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1963年（昭和38年）4月1日：日本国有鉄道（国鉄）因美線の駅として新設。旅客のみ取扱う無人駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

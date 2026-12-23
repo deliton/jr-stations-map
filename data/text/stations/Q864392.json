@@ -2,7 +2,7 @@
  "station_id": "Q864392",
  "name_ja": "石谷信号場",
  "town": "Q1354319",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,113 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石谷信号場",
+  "kana": "いしやしんごうじょう"
+ },
+ "story": {
+  "title": {
+   "ja": "運転上の必要から開設された信号場",
+   "en": "Signal station opened for operational needs",
+   "quotes": [
+    "その後、運転上の必要から1930年（昭和5年）に当信号場は開設されたが、ほどなく便宜的に旅客や貨物の扱いが行われるようになり、1946年（昭和21年）には正規の駅となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "沿線の濁川・本茅部・蛯谷の3集落は、森駅と石倉駅の間に駅がなかった時期から停車場の設置を請願していた。",
+   "en": "The three settlements along the line, Ebiya and others, had been requesting a stop since the time when there was no station between Mori Station and Ishikura Station.",
+   "quotes": [
+    "1903年（明治36年）に現在の函館本線森駅 - 熱郛駅間が延伸開業した当時、森駅 - 石倉駅間の約12 km に渡って駅はなく、沿線の濁川・本茅部・蛯谷（えびや）の3集落の住民は、1921年（大正10年）以降停車場の設置を請願していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "石谷信号場は森町にあるJR北海道函館本線の信号場である。2022年に旅客扱いを終了したが、待避線が存置され、信号場として稼働を続けている。",
+   "en": "Ishiya Station is a signal station in Mori on the Hakodate Main Line of JR Hokkaido. It stopped handling passengers in 2022, but its passing siding was kept, and it continues to operate as a signal station.",
+   "quotes": [
+    "石谷信号場（いしやしんごうじょう）は、北海道茅部郡森町本茅部町にある北海道旅客鉄道（JR北海道）函館本線の信号場である。",
+    "2022年（令和4年）には利用客の減少に伴い旅客扱いを終了したが、待避線が存置され、再び石谷信号場の名称で稼働を続けている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "石谷",
+    "reading": null,
+    "term_en": "Ishiya",
+    "ja": "石谷は、石倉と蛯谷の両集落から一字ずつとった信号場名である。",
+    "en": null,
+    "quotes": [
+     "結果、信号場の北方の「石倉」、南方の「蛯谷」の両集落から一字ずつとり、「石谷」となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石谷信号場",
+    107681684
+   ],
+   [
+    "森町 (北海道)",
+    112190400
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "森町 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%BA_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112190400,
+    "revision_time": "2026-12-17T17:12:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A3%AE%E7%94%BA+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史 / 森町大火"
+    ],
+    "qid": "Q1354319",
+    "chars": 3464
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "蛯谷",
+     "en": "Ebiya"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Ishiya is the name of the signal station, taking one character each from the Ishikura and Ebiya hamlets."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The three hamlets along the line, Ebiya and others, had been petitioning for a stopping place since the period when there was no station between Mori Station and Ishikura Station."
+   }
+  ]
+ },
+ "retranslated": 2
 }

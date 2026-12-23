@@ -2,7 +2,7 @@
  "station_id": "Q844148",
  "name_ja": "新日本橋駅",
  "town": "Q212704",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,7 @@
  ],
  "about": {
   "ja": "新日本橋駅は、東京都中央区にある、東日本旅客鉄道（JR東日本）総武本線の駅である。中央通り（国道17号）を7 - 8分ほど北上すると神田駅（山手線・京浜東北線・中央線・銀座線）に到着する。",
-  "en": "Shin-Nihombashi Station is a station of the Sōbu Main Line of JR East, located in Chūō Ward, Tokyo. Walking north for 7 - 8 minutes along the main road (Kokudō 17) brings you to Kanda Station, a station on the Yamanote Line and three other lines.",
+  "en": "Shin-Nihombashi Station is a station on the Sōbu Main Line operated by JR East, located in Chūō Ward, Tokyo. Walking north along the main street (National Route 17) for 7 - 8 minutes brings you to Kanda Station (Yamanote Line, Keihin-Tōhoku Line, Chūō Line and one other line).",
   "quotes": [
    "新日本橋駅（しんにほんばしえき）は、東京都中央区日本橋室町四丁目にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
    "中央通り（国道17号）を7 - 8分ほど北上すると神田駅（山手線・京浜東北線・中央線・銀座線）に到着する。"
@@ -147,5 +147,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新日本橋駅",
+  "kana": "しんにほんばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "江戸郷内前嶋の位置にあたる地",
+   "en": "Site of a former Edo-period district",
+   "quotes": [
+    "江戸郷内前嶋の位置にあたる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新日本橋駅は、東京都中央区にある東日本旅客鉄道（JR東日本）総武本線の駅である。",
+   "en": "Shin-Nihombashi Station is a station on the Sōbu Main Line in Chūō, Tokyo, operated by JR East.",
+   "quotes": [
+    "新日本橋駅（しんにほんばしえき）は、東京都中央区日本橋室町四丁目にある、東日本旅客鉄道（JR東日本）総武本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ゼロカーボンシティ",
+    "reading": null,
+    "term_en": "Zero-carbon city",
+    "ja": "ゼロカーボンシティは、二酸化炭素の排出量を2050年までに実質的にゼロをめざす都市の取り組みである。",
+    "en": "A zero-carbon city is an urban effort that aims to bring carbon dioxide emissions effectively to zero by 2050.",
+    "quotes": [
+     "温暖化ガスである二酸化炭素の排出量を2050年までに実質的にゼロをめざすゼロカーボンシティを宣言。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新日本橋駅",
+    110290166
+   ],
+   [
+    "中央区 (東京都)",
+    111915211
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中央区 (東京都)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%8C%BA_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+    "revision": 111915211,
+    "revision_time": "2026-11-26T17:44:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%A4%AE%E5%8C%BA+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q212704",
+    "chars": 802
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新日本橋駅の周辺は、近世以前には江戸郷内前嶋の位置にあたり、近世には江戸町に相当する地域である。",
+     "quotes": [
+      "江戸郷内前嶋の位置にあたる。",
+      "江戸町に相当。寛政の改革では雇用政策として石川島（現在の大川端）に人足寄場が設置された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は、日本国有鉄道の略称である。",
+     "quotes": [
+      "日本国有鉄道（国鉄）の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

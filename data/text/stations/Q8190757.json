@@ -2,7 +2,7 @@
  "station_id": "Q8190757",
  "name_ja": "金比羅前駅",
  "town": "Q460812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -152,5 +152,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "金比羅前駅",
+  "kana": "こんぴらまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "金比羅前駅のあゆみ",
+   "en": "History of Konpiramae Station",
+   "quotes": [
+    "1916年（大正5年）7月1日：阿波電気軌道（後の阿波鉄道）の金比羅前停留場として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "金比羅前駅は鳴門市にあり、JR四国鳴門線の駅である。駅の周辺には金刀比羅神社がある。",
+   "en": "Konpiramae Station is in Naruto and is a station on the JR Shikoku Naruto Line. A shrine is near the station.",
+   "quotes": [
+    "金比羅前駅（こんぴらまええき）は、徳島県鳴門市撫養町木津にある、四国旅客鉄道（JR四国）鳴門線の駅である。駅番号はN08。",
+    "金刀比羅神社"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鳴門",
+    "reading": null,
+    "term_en": "Naruto",
+    "ja": "鳴門は渦潮の轟音が鳴る瀬戸の意である。",
+    "en": "Naruto means the strait where the roar of whirlpools sounds.",
+    "quotes": [
+     "「鳴門」は渦潮の轟音が鳴る瀬戸（迫門、狭門、湍門）の意で、近世以前は「鳴戸」表記も見られたが、近代以降は稀である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "金比羅前駅",
+    110732494
+   ],
+   [
+    "鳴門市",
+    112225536
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳴門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%B8%82",
+    "revision": 112225536,
+    "revision_time": "2026-12-20T10:25:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%B4%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q460812",
+    "chars": 2871
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "金比羅前駅の周りには金刀比羅神社や旧撫養街道があり、1916年に阿波電気軌道の金比羅前停留場として開業した。",
+     "quotes": [
+      "金刀比羅神社",
+      "旧撫養街道",
+      "1916年（大正5年）7月1日：阿波電気軌道（後の阿波鉄道）の金比羅前停留場として開業。"
+     ]
+    }
+   }
+  ]
+ }
 }

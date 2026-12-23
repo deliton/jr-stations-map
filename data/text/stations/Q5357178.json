@@ -2,7 +2,7 @@
  "station_id": "Q5357178",
  "name_ja": "肥前七浦駅",
  "town": "Q684494",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -123,5 +123,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "肥前七浦駅",
+  "kana": "ひぜんななうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貨物取扱廃止と無人駅化",
+   "en": "Freight Handling Ended and Conversion to an Unstaffed Station",
+   "quotes": [
+    "1962年（昭和37年）2月15日：貨物取扱廃止。",
+    "1972年（昭和47年）2月10日：荷物扱い廃止。無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りの七浦村は1889年に町村制の施行により発足した。1955年には七浦村の一部が鹿島市に編入された。",
+   "en": null,
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行により、 藤津郡南鹿島村・北鹿島村・八本木村・古枝村・能古見村・七浦村が発足する。",
+    "1955年（昭和30年）3月1日 - 七浦村の一部を編入する。（同村の残りの地域は太良町に編入される）"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "肥前七浦駅は佐賀県鹿島市にあり、九州旅客鉄道（JR九州）長崎本線の駅である。",
+   "en": "Hizen-Nanaura Station is in Kashima, Saga Prefecture, and is a station on the Nagasaki Main Line of JR Kyushu.",
+   "quotes": [
+    "肥前七浦駅（ひぜんななうらえき）は、佐賀県鹿島市大字音成にある、九州旅客鉄道（JR九州）長崎本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前七浦駅",
+    111737867
+   ],
+   [
+    "鹿島市",
+    112227774
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B3%B6%E5%B8%82",
+    "revision": 112227774,
+    "revision_time": "2026-12-20T13:39:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q684494",
+    "chars": 337
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The village around the station, Nanaura Village, was established in 1889 with the enforcement of the town and village system. In 1955, part of Nanaura Village was merged into Kashima."
+   }
+  ]
+ }
 }

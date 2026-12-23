@@ -2,7 +2,7 @@
  "town_id": "Q1347494",
  "name_ja": "洋野町",
  "name_en": "Hirono",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -58,9 +58,19 @@
    "quotes": [
     "2011年3月11日に発生した東日本大震災による津波で、沿岸部の漁業施設などが壊滅したが、高さ12mの防潮堤が津波を大幅に減衰させたため、住宅地区の多くには被害が及ばなかった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "東日本大震災と防潮堤の効果"
+  }
+ ]
 }

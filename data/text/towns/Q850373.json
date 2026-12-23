@@ -2,7 +2,7 @@
  "town_id": "Q850373",
  "name_ja": "うきは市",
  "name_en": "Ukiha",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -59,7 +59,9 @@
     "玉井忠田 - 久留米藩侍医　※浮羽町出身 ★",
     "篠原泰之進 - 新撰組諸士調役兼監察方及び柔術師範　※生葉郡高見村 ★"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "明治生まれの菊竹六皷はジャーナリストである。後藤格次は農芸化学者である。佐藤達夫は法制官僚である。",
@@ -69,7 +71,9 @@
     "後藤格次 - 農芸化学者 ※吉井町出身｡ ★",
     "佐藤達夫 - 法制官僚　※浮羽町出身｡ ★"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -85,5 +89,19 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "江戸末期生まれの久留米藩侍医",
+    "新撰組の諸士調役兼監察方",
+    "明治生まれのジャーナリスト",
+    "農芸化学者",
+    "法制官僚"
+   ]
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4790865",
  "name_ja": "有佐駅",
  "town": "Q734479",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -210,6 +210,98 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In the town where the station is, 700 chō of Shinchi was reclaimed in 1821."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "有佐駅",
+  "kana": "ありさえき"
+ },
+ "story": {
+  "title": {
+   "ja": "八代郡有佐村と九州鉄道の開業",
+   "en": "A village and the opening of the Kyushu Railway",
+   "quotes": [
+    "開業時の地名（八代郡有佐村）が由来。",
+    "1896年（明治29年）11月21日：九州鉄道（初代）が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある鏡町では、1821年（文政5年）に七百町新地の干拓が行われた。",
+   "en": null,
+   "quotes": [
+    "熊本県八代市鏡町下有佐にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "1821年（文政5年）には、江戸時代の肥後国最大の干拓事業である七百町新地（鏡町）の干拓が行われ、米2,400石、塩1,600石の増収となった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "有佐駅は熊本県八代市鏡町下有佐にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅の周辺は住宅と田畑が混在する地域である。",
+   "en": "Arisa Station is in Yatsushiro, Kumamoto Prefecture. It is a station on the Kagoshima Main Line, operated by JR Kyushu. The area around the station is a mix of houses and fields.",
+   "quotes": [
+    "熊本県八代市鏡町下有佐にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "周辺は住宅と田畑が混在する地域で、東側約1km程の距離に旧宮原町の中心部が、西側約1 km程の距離に旧鏡町の中心部がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2014,
+   "quote": "2014年（平成26年）3月22日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有佐駅",
+    111729334
+   ],
+   [
+    "八代市",
+    112227949
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八代市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%BB%A3%E5%B8%82",
+    "revision": 112227949,
+    "revision_time": "2026-12-20T13:54:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市域の変遷（市町村制施行以後）",
+     "八代市出身の人物 / 歴史上の人物"
+    ],
+    "qid": "Q734479",
+    "chars": 2633
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The town where the station stands saw reclamation of the 700-chō Shinchi tract in 1821."
+   }
+  ]
+ },
+ "retranslated": 2
 }

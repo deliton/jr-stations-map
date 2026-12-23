@@ -2,7 +2,7 @@
  "station_id": "Q8192986",
  "name_ja": "寒川駅",
  "town": "Q1342787",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -291,5 +291,90 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "寒川駅",
+  "kana": "さむかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "中世には梶原景時が広大な館を構えていた。江戸時代には大山街道の宿場町として繁栄した。",
+   "en": "In the Middle Ages, a warrior built a vast residence here. In the Edo period, it prospered as a post town on the road to Ōyama.",
+   "quotes": [
+    "南口周辺の一之宮地区は中世において鎌倉幕府の有力御家人であり、源頼朝の最側近として活躍した梶原景時が広大な館（一宮館、一之宮城）を構えていた。",
+    "数ある大山街道の内、東海道から分岐し、大山と江の島を直接結ぶ田村通りが最も人出が多く、一之宮はその宿場町として繁栄した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "寒川駅は神奈川県高座郡寒川町にあるJR東日本相模線の駅である。",
+   "en": "Samukawa Station is a station on the Sagami Line, operated by JR East, in Samukawa Town, Kanagawa Prefecture.",
+   "quotes": [
+    "寒川駅（さむかわえき）は、神奈川県高座郡寒川町岡田一丁目にある、東日本旅客鉄道（JR東日本）相模線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "田村通り",
+    "reading": null,
+    "term_en": "Tamura Road",
+    "ja": "東海道から分岐し、大山と江の島を直接結ぶ大山街道の一つである。",
+    "en": "A branch of the Tōkai Road and one of the routes of the road to Ōyama, directly connecting Ōyama with a well-known island nearby.",
+    "quotes": [
+     "数ある大山街道の内、東海道から分岐し、大山と江の島を直接結ぶ田村通りが最も人出が多く、一之宮はその宿場町として繁栄した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "寒川駅",
+    111212716
+   ],
+   [
+    "寒川町",
+    111766992
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "寒川町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E5%B7%9D%E7%94%BA",
+    "revision": 111766992,
+    "revision_time": "2026-11-14T11:50:32Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%92%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1342787",
+    "chars": 643
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "一之宮の館跡と宿場町",
+     "quotes": [
+      "南口周辺の一之宮地区は中世において鎌倉幕府の有力御家人であり、源頼朝の最側近として活躍した梶原景時が広大な館（一宮館、一之宮城）を構えていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

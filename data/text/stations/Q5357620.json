@@ -2,7 +2,7 @@
  "station_id": "Q5357620",
  "name_ja": "二木島駅",
  "town": "Q819672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,122 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "二木島駅",
+  "kana": "にぎしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "二木島駅は三木里駅 - 新鹿駅間の延伸時に開設された駅である。紀勢本線は当地を経由するため東寄りに迂回しており、ルート変更は二木島の人々の陳情によると言われる。",
+   "en": "Nigishima Station opened when the line was extended between Mikisato Station and Atashika Station. The Kisei Main Line detours to the east to avoid passing through this area, and the change of route is said to have come from petitions by the people of Nigishima.",
+   "quotes": [
+    "三木里駅 - 新鹿駅間は紀勢本線最後の延伸区間に当たり、当駅は開設当初から同線に属した。",
+    "紀勢本線は当地を経由するため、東寄りに迂回している。",
+    "二木島の人々の陳情により、トンネルを大きく2つに分けた上、二木島峠と逢神坂峠を越える現ルートに変更したと言われる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "二木島駅は三重県熊野市二木島町にあるJR東海紀勢本線の駅である。二木島集落内にあり、港にも近い。",
+   "en": "Nigishima Station is a station on the Kisei Main Line operated by JR Central in Kumano, Mie Prefecture. It is located within the Nigishima settlement and close to the harbor.",
+   "quotes": [
+    "二木島駅（にぎしまえき）は、三重県熊野市二木島町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "二木島集落内にあり、港にも近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "貨物取扱廃止",
+    "reading": null,
+    "term_en": "Freight handling discontinued",
+    "ja": "貨物取扱廃止は、1978年4月1日に二木島駅で貨物の取り扱いがなくなったことを指す。",
+    "en": "Freight handling discontinued refers to the end of freight handling at Nigishima Station on April 1, 1978.",
+    "quotes": [
+     "1978年（昭和53年）4月1日：貨物取扱廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅化",
+    "reading": null,
+    "term_en": "Unstaffed conversion",
+    "ja": "無人駅化は、1983年12月21日に二木島駅で駅員が置かれなくなったことを指す。",
+    "en": "Unstaffed conversion refers to Nigishima Station having no station staff from December 21, 1983.",
+    "quotes": [
+     "1983年（昭和58年）12月21日：無人駅化。荷物扱い廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国鉄分割民営化",
+    "reading": null,
+    "term_en": "JNR breakup and privatization",
+    "ja": "国鉄分割民営化に伴い、1987年4月1日に二木島駅はJR東海の駅となった。",
+    "en": "With the breakup and privatization of JNR, Nigishima Station became a station of JR Central on April 1, 1987.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二木島駅",
+    111253931
+   ],
+   [
+    "熊野市",
+    112224443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%B8%82",
+    "revision": 112224443,
+    "revision_time": "2026-12-20T08:53:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q819672",
+    "chars": 178
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "紀勢本線の延伸と二木島の人々の陳情",
+     "quotes": [
+      "本来の計画では賀田駅 - 新鹿駅間を1本のトンネルで直接結ぶはずであったが、二木島の人々の陳情により、トンネルを大きく2つに分けた上、二木島峠と逢神坂峠を越える現ルートに変更したと言われる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "二木島町",
+     "en": "Nigishima Town"
+    }
+   }
+  ]
+ }
 }

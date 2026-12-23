@@ -2,7 +2,7 @@
  "station_id": "Q872616",
  "name_ja": "高砂駅",
  "town": "Q496681",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高砂駅",
+  "kana": "たかさごえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高砂臨時乗降場として開業した駅",
+   "en": "Station opened as Takasago Rinji Jōkōjō",
+   "quotes": [
+    "1986年（昭和61年）11月1日：日本国有鉄道（国鉄）函館本線の高砂臨時乗降場（たかさごりんじじょうこうじょう）として開業。旅客のみ取扱い。駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "高砂駅は北海道江別市高砂町にあり、北海道旅客鉄道（JR北海道）函館本線の駅である。高砂駅は江別市役所や江別市民会館から徒歩約7分に位置している。",
+   "en": "Takasago Station is in Ebetsu City, Hokkaido, and is a station on the Hakodate Main Line operated by JR Hokkaido. It is about a 7-minute walk from the city hall and civic hall in Ebetsu.",
+   "quotes": [
+    "高砂駅（たかさごえき）は、北海道江別市高砂町にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "江別市役所や江別市民会館から徒歩約7分に位置している最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2001,
+   "quote": "同日より南口・北口の各駅舎の供用を開始し、江別市による南北自由通路を開設。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高砂駅 (北海道)",
+    111090604
+   ],
+   [
+    "江別市",
+    112163987
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江別市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%88%A5%E5%B8%82",
+    "revision": 112163987,
+    "revision_time": "2026-12-15T16:01:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E5%88%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～近世",
+     "歴史 / 明治期",
+     "歴史 / 歴史"
+    ],
+    "qid": "Q496681",
+    "chars": 4054
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "駅の周辺は、江別市役所庁舎が1966年に移転してきた高砂町にある。1986年に高砂駅が開業し、駅名は地名から取られた。",
+     "quotes": [
+      "1966年（昭和41年）：北海道女子短期大学（後の北海道女子大学、北海道浅井学園大学。現在の北翔大学）開学。江別土地改良区（現在の新えべつ土地改良区）設立。大麻駅開業。市役所庁舎が高砂町に移転。",
+      "地名より。"
+     ]
+    }
+   }
+  ]
+ }
 }

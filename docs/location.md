@@ -1,12 +1,13 @@
 # Location
 
-The app uses the person's position for three things: the map opens on the nearest JR station, the map shows where they are and can go back there, and Search shows how far each station and place is. It asks for "when in use" only. The position stays in memory on the phone: it is never saved, logged or sent by the app.
+The app uses the person's position for four things: the map opens on the nearest JR station, the map shows where they are and can go back there, the station sheet shows how far the station is and how long the walk takes, and Search shows how far each station and place is. It asks for "when in use" only. The position stays in memory on the phone: it is never saved, logged or sent by the app.
 
 | Part | File |
 | --- | --- |
 | Core Location behind a protocol, so tests can replace it | `Location/LocationSource.swift` |
 | Access, the current position and when to read it | `Location/LocationModel.swift` |
 | Which positions are usable and which count as a move | `Location/UserFix.swift` |
+| Distance and walking time on the station sheet | `Location/StationTrip.swift` |
 | Where the map goes, and what the button does | `Stations/MapLocator.swift` |
 
 ## What the map does
@@ -28,8 +29,10 @@ flowchart TD
 
 - The button above the sheet asks for permission the first time, goes back to the person when allowed, points to Settings when denied, and says so when the nearest station is over 150 km away or no position can be found.
 - A station is selected once on opening: the nearest one, or Kyoto without a usable position. After that only a tap on a station or the button above the sheet selects another. Moving or zooming the map selects nothing, and the sheet stays on the last selected station.
+- Pulling the sheet down leaves no station selected. It stays that way while the map moves, and also when a better position arrives, until a tap on a station or the button above the sheet.
 - With approximate location the map shows a circle instead of a dot, and distances shorter than the uncertainty are left out.
 - Distances over 3,000 km are left out.
+- The walk is the straight line times 1.2 at 80 m a minute, the same rule as the walks in the data. It is left out over 60 minutes and with approximate location.
 - The position is read while the map is on screen. Opening a station or a line stops it.
 
 Apple Maps downloads the map of the area on screen, as in any app that uses MapKit.

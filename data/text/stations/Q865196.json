@@ -2,7 +2,7 @@
  "station_id": "Q865196",
  "name_ja": "馬橋駅",
  "town": "Q11667990",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -291,5 +291,112 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "馬橋駅",
+  "kana": "まばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧水戸街道の間宿と万満寺の門前町として栄えた地",
+   "en": "Prospered as a rest stop on the old Mito Road and a temple-gate town",
+   "quotes": [
+    "江戸時代には万満寺の門前町、水戸街道の間の宿として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "馬橋駅は千葉県松戸市馬橋にあり、JR東日本の常磐緩行線と流鉄流山線などが乗り入れる接続駅である。西口には2011年5月6日に開業した馬橋ステーションモールがある。",
+   "en": "Mabashi Station is located in Mabashi, Matsudo, Chiba Prefecture, and is a junction station where the Joban Line local tracks of JR East and a private railway line, among others, run through. On the west side is a shopping mall that opened on May 6, 2011.",
+   "quotes": [
+    "馬橋駅（まばしえき）は、千葉県松戸市馬橋にある、東日本旅客鉄道（JR東日本）・流鉄の駅である。",
+    "東日本旅客鉄道（JR東日本）の常磐線を走行する常磐緩行線、武蔵野線（馬橋支線）、流鉄の流鉄流山線の2社3路線が乗り入れ、接続駅となっている。",
+    "2011年5月6日、西口に建設された駅ビル「馬橋ステーションモール」が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "門前町",
+    "reading": null,
+    "term_en": "temple-gate town",
+    "ja": "馬橋は江戸時代に万満寺の門前町として栄えた。",
+    "en": "Mabashi prospered in the Edo period as the temple-gate town of a nearby temple.",
+    "quotes": [
+     "江戸時代には万満寺の門前町、水戸街道の間の宿として栄えた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "馬橋駅",
+    112198348
+   ],
+   [
+    "馬橋 (松戸市)",
+    111063054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "馬橋 (松戸市)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E6%A9%8B_%28%E6%9D%BE%E6%88%B8%E5%B8%82%29",
+    "revision": 111063054,
+    "revision_time": "2026-09-18T15:33:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A6%AC%E6%A9%8B+%28%E6%9D%BE%E6%88%B8%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q11667990",
+    "chars": 279
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "馬橋駅の周辺は江戸時代に万満寺の門前町、水戸街道の間の宿として栄えた地域である。1898年の駅開業後も、駅の東口側には古い商店街が存在した。",
+     "quotes": [
+      "江戸時代には万満寺の門前町、水戸街道の間の宿として栄えた。",
+      "駅開業時の地平駅舎は東側（現在の保守車両留置線付近）にあり、現在の東口側は駅開業以来の古い商店街が存在していたが、現在はほとんどの店が閉店している。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "間宿",
+     "text": "馬橋は江戸時代に水戸街道の間の宿として栄えた。",
+     "quotes": [
+      "江戸時代には万満寺の門前町、水戸街道の間の宿として栄えた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "2011年5月6日、西口に建設された駅ビル「馬橋ステーションモール」が開業した。"
+    }
+   }
+  ]
+ }
 }

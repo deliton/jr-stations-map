@@ -2,7 +2,7 @@
  "station_id": "Q3324528",
  "name_ja": "藤並駅",
  "town": "Q1345889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -315,7 +315,140 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Fujinami Station is a station on the JR West Kisei Main Line (Kinokuni Line) in Aridagawa, Wakayama Prefecture. Some limited express Kuroshio services now stop here."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Fujinami Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Aridagawa, Wakayama Prefecture. Currently, some limited express \"Kuroshio\" trains stop here."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "藤並駅",
+  "kana": "ふじなみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "藤並駅の場所には、元来有田鉄道の路線が敷設されていたが、ここに駅は無かった。紀勢西線の延伸を機に1926年8月に開業し、有田鉄道との接続駅となった。",
+   "en": "The site of Fujinami Station once carried a line of a local railway, but there was no station there. With the extension of the former line, the station opened in August 1926 and became a junction station with that local railway.",
+   "quotes": [
+    "藤並駅の場所には、元来有田鉄道の路線が敷設されていたものの、ここに駅は無かった。",
+    "紀勢西線が紀伊宮原駅から当駅までの延伸されたのを機に、当駅は1926年8月に開業した。有田鉄道は紀勢西線との接続を図って、同時に藤並駅を紀勢西線の駅の隣に開設したため、開業当初から有田鉄道との接続駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "藤並駅は和歌山県有田郡有田川町にあり、西日本旅客鉄道紀勢本線が通る。現在は特急「くろしお」の一部が停車する。",
+   "en": "Fujinami Station is in Aridagawa, Wakayama Prefecture, and JR West's Kisei Main Line runs through it. Some Kuroshio limited express services now stop here.",
+   "quotes": [
+    "藤並駅（ふじなみえき）は、和歌山県有田郡有田川町大字明王寺にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "現在は特急「くろしお」の一部が停車する（主に新大阪 - 白浜間を運転する停車型タイプ）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "Green Window",
+    "ja": "みどりの窓口は、2019年3月8日に営業を終了した窓口である。",
+    "en": "The Green Window was a ticket office that ended operations on March 8, 2019.",
+    "quotes": [
+     "3月8日：この日を以ってみどりの窓口の営業を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "藤並駅",
+    107108587
+   ],
+   [
+    "有田川町",
+    112204280
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "有田川町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%89%E7%94%B0%E5%B7%9D%E7%94%BA",
+    "revision": 112204280,
+    "revision_time": "2026-12-18T17:44:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%89%E7%94%B0%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "出身有名人 / 歴史上の人物"
+    ],
+    "qid": "Q1345889",
+    "chars": 206
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "紀勢西線の開業と有田鉄道の接続",
+     "quotes": [
+      "紀勢西線が紀伊宮原駅から当駅までの延伸されたのを機に、当駅は1926年8月に開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "有田鉄道",
+     "text": "有田鉄道は、藤並駅から湯浅駅などを経て海岸駅までの路線を運営していた鉄道会社である。",
+     "quotes": [
+      "かつては有田鉄道の有田鉄道線が当駅から出ていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "不要不急線",
+     "text": "不要不急線は、第2次世界大戦中に休止された路線に付けられた扱いである。",
+     "quotes": [
+      "有田鉄道の藤並駅から湯浅駅を経て海岸駅までが「不要不急線」として休止され、その後1959年4月に正式に廃止された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2008,
+     "quote": "2008年3月15日のダイヤ改正により当駅は特急停車駅に昇格し、新駅舎の使用も開始した。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

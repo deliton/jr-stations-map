@@ -2,7 +2,7 @@
  "station_id": "Q390691",
  "name_ja": "綾瀬駅",
  "town": "Q213464",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,7 +215,7 @@
  ],
  "about": {
   "ja": "綾瀬駅は、東京都足立区の東京メトロ、JR東日本、JR貨物の駅である。千代田線と常磐線が乗り入れる。",
-  "en": "Ayase Station is a station of Tokyo Metro, JR East and Japan Freight Railway in Adachi, Tokyo. The Chiyoda Line and Jōban Line run through it.",
+  "en": "Ayase Station is a station of Tokyo Metro, JR East and JR Freight in Adachi, Tokyo. A Tokyo Metro line and the Jōban Line run through it.",
   "quotes": [
    "綾瀬駅（あやせえき）は、東京都足立区綾瀬三丁目にある、東京地下鉄（東京メトロ）・東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。",
    "東京メトロの千代田線とJR東日本の常磐線が乗り入れる。"
@@ -232,7 +232,7 @@
   {
    "year": 1968,
    "ja": "綾瀬駅の位置が亀有寄りに約250メートル移転する。",
-   "en": "Ayase Station's location moves about 250 meters toward Kameari.",
+   "en": "The location of Ayase Station moves about 250 meters toward the neighboring station.",
    "quote": "1968年（昭和43年）2月1日：駅位置を亀有寄りに約250メートル移転。",
    "source": "S1"
   },
@@ -310,5 +310,89 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "綾瀬駅",
+  "kana": "あやせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "常磐線の駅として開業し、千代田線と相互直通運転を行う",
+   "en": "Opened as a Jōban Line station and now through-running with a subway line",
+   "quotes": [
+    "千代田線と常磐線は当駅を介して相互直通運転を行っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "綾瀬駅は1943年に常磐線の駅として開業した。開業時の駅は現在の位置とは異なり、北千住寄りにあった。",
+   "en": "Ayase Station opened in 1943 as a station on the Jōban Line. The original station was in a different place from the current one, closer to the neighboring station to the west.",
+   "quotes": [
+    "1943年（昭和18年）4月1日：鉄道省・常磐線の駅として開業。",
+    "開業時の駅の位置は、現在の位置とは異なり、北千住寄りの現在の綾瀬一丁目37番にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東京都足立区にある駅で、東京メトロの千代田線とJR東日本の常磐線が乗り入れる。常磐線の列車は緩行線で運行される常磐線各駅停車のみが停車する。",
+   "en": "A station in Adachi, Tokyo, where a Tokyo Metro subway line and the JR East Jōban Line run through. On the Jōban Line, only Jōban Line (Local) trains, which run on the slow tracks, stop here.",
+   "quotes": [
+    "綾瀬駅（あやせえき）は、東京都足立区綾瀬三丁目にある、東京地下鉄（東京メトロ）・東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "東京メトロの千代田線とJR東日本の常磐線が乗り入れる。常磐線の列車は緩行線で運行される常磐線各駅停車のみが停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "共同使用駅",
+    "reading": null,
+    "term_en": "shared-use station",
+    "ja": "東京メトロとJR東日本が共同で使う駅で、駅自体は東京メトロが管轄している。",
+    "en": "A station used jointly by Tokyo Metro and JR East, though the station itself is managed by Tokyo Metro.",
+    "quotes": [
+     "東京メトロとJR東日本の共同使用駅で駅自体は東京メトロが管轄しているため、当駅はJRの駅数には計上されていなかったが、現在のJR東日本の公称駅数は、当駅も含んだ数である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "綾瀬駅",
+    112118064
+   ],
+   [
+    "足立区",
+    111988403
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "足立区",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E7%AB%8B%E5%8C%BA",
+    "revision": 111988403,
+    "revision_time": "2026-12-02T03:48:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%B3%E7%AB%8B%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q213464",
+    "chars": 2526
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

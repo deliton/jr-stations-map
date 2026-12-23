@@ -2,7 +2,7 @@
  "station_id": "Q2258179",
  "name_ja": "二俣新町駅",
  "town": "Q209785",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -96,5 +96,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "二俣新町駅",
+  "kana": "ふたまたしんまちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りはかつて東京エアカーゴシティターミナルがあった場所である。その後、防衛省二俣宿舎跡地に東京湾岸地域最大規模の物流施設が完成した。",
+   "en": "The area around the station is where a Tokyo air cargo city terminal once stood. Later, the largest logistics facility in the Tokyo Bay coastal area is completed on the former site of a Ministry of Defense housing complex.",
+   "quotes": [
+    "かつて東京エアカーゴシティターミナルがあったことから東京税関東京航空貨物出張所が残るほか、現在も航空貨物フォワーダー各社の倉庫や物流センターが多い。",
+    "防衛省二俣宿舎跡地には、2019年に東京湾岸地域最大規模の物流施設となるESR市川ディストリビューションセンターが完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "二俣新町駅は、千葉県市川市二俣新町にあるJR東日本京葉線の駅である。駅の周りには現在も航空貨物フォワーダー各社の倉庫や物流センターが多い。",
+   "en": "Futamatashimmachi Station is a station on the Keiyō Line of JR East, located in Futamatashimmachi, Ichikawa, Chiba Prefecture. Around the station, there are still many warehouses and distribution centers of air freight forwarders.",
+   "quotes": [
+    "二俣新町駅（ふたまたしんまちえき）は、千葉県市川市二俣新町にある東日本旅客鉄道（JR東日本）京葉線の駅である。",
+    "現在も航空貨物フォワーダー各社の倉庫や物流センターが多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二俣新町駅",
+    111901183
+   ],
+   [
+    "市川市",
+    111847392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82",
+    "revision": 111847392,
+    "revision_time": "2026-11-21T07:33:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 下総国府",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 国府台周辺以外の地区",
+     "歴史 / 真間の手児奈伝説・江戸名所図会",
+     "歴史 / 年表",
+     "歴史 / 宿場",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q209785",
+    "chars": 4594
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "航空貨物と物流施設が集まる地域",
+     "quotes": [
+      "かつて東京エアカーゴシティターミナルがあったことから東京税関東京航空貨物出張所が残るほか、現在も航空貨物フォワーダー各社の倉庫や物流センターが多い。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Futamatashimmachi Station",
+     "intro": "The area around the station was once the site of an air cargo terminal. Afterward, the largest logistics facility in the Tokyo Bay coastal area was completed on the former site of a Ministry of Defense housing complex.",
+     "today": "Futamatashimmachi Station is a station on the JR East Keiyō Line in Futamatashimmachi, Ichikawa, Chiba Prefecture. Around the station there are still many warehouses and distribution centers of air cargo forwarding companies.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

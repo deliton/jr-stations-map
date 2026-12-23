@@ -2,7 +2,7 @@
  "station_id": "Q7496848",
  "name_ja": "島田駅",
  "town": "Q823502",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,7 +144,7 @@
  ],
  "about": {
   "ja": "島田駅は、山口県光市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
-  "en": null,
+  "en": "Shimata Station is a station on the San’yō Main Line, operated by JR West, in Hikari, Yamaguchi Prefecture.",
   "quotes": [
    "島田駅（しまたえき）は、山口県光市上島田四丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅。"
   ]
@@ -167,7 +167,7 @@
   {
    "year": 1909,
    "ja": "島田駅は、線路名称制定により山陽本線の所属となる。",
-   "en": null,
+   "en": "Shimata Station is assigned to the San’yō Main Line under the establishment of line names.",
    "quote": "1909年（明治42年）10月12日：線路名称制定。山陽本線の所属となる。",
    "source": "S1"
   },
@@ -181,7 +181,7 @@
   {
    "year": 1944,
    "ja": "線路名称改定により、島田駅は山陽本線の所属に戻る。",
-   "en": null,
+   "en": "Under the revision of line names, Shimata Station returns to the San’yō Main Line.",
    "quote": "1944年（昭和19年）10月11日：線路名称改定。山陽本線が柳井駅経由に戻され、当駅も山陽本線所属に戻る。",
    "source": "S1"
   },
@@ -247,5 +247,85 @@
    "item": "The revision of line names returns Shimata Station to the San'yō Main Line."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "島田駅",
+  "kana": "しまたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "島田駅の周辺は、戦前に光海軍工廠が置かれた地域である。戦後は海軍工廠の跡地に工場が誘致され、工業地帯に変わった。",
+   "en": "Around Shimata Station is an area where a naval arsenal was located before the war. After the war, factories were attracted to the site of the naval arsenal, and it changed into an industrial zone.",
+   "quotes": [
+    "戦前は島田川の河口部から光井川にかけての海岸を埋め立て、光海軍工廠が置かれた。",
+    "戦後海軍工廠跡地は、しばらく一部が国鉄用地として利用されるほかは未利用地となっていたが、その後八幡製鐵、武田薬品工業などの工場を誘致し、工業地帯に変わった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "島田駅は光市にあるJR西日本山陽本線の駅である。無人駅で、2022年3月12日からICOCAが利用可能である。",
+   "en": "Shimata Station is a station on the San’yō Main Line of JR West in Hikari. It is an unstaffed station, and ICOCA has been available since March 12, 2022.",
+   "quotes": [
+    "山口県光市上島田四丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "2004年（平成16年）4月1日：無人駅となる。",
+    "2022年（令和4年）3月12日：ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "島田駅 (山口県)",
+    109003859
+   ],
+   [
+    "光市",
+    112225287
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "光市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%B8%82",
+    "revision": 112225287,
+    "revision_time": "2026-12-20T10:04:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 江戸時代 - 明治",
+     "歴史 / 戦前期",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q823502",
+    "chars": 1621
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "海軍工廠跡地と企業城下町",
+     "quotes": [
+      "これにより当地は企業城下町となったとともに、瀬戸内工業地域の一角である周南工業整備特別地域を形成することになった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

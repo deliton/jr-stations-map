@@ -2,7 +2,7 @@
  "town_id": "Q858369",
  "name_ja": "十日町市",
  "name_en": "Tōkamachi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -110,14 +110,14 @@
   {
    "year": 1954,
    "ja": "中魚沼郡の川治村・中条村・六箇村と新設合併し十日町市となる。",
-   "en": "Through a new merger with Nakajō and other villages, Tōkamachi-shi is formed.",
+   "en": "Consolidates with three villages to form Tōkamachi.",
    "quote": "1954年 3月31日 - 中魚沼郡川治村・中条村・六箇村と新設合併し十日町市となる。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "合併により十日町市が再発足する。",
-   "en": "Tōkamachi-shi is re-established through a merger.",
+   "en": "Through a merger, Tōkamachi is re-established.",
    "quote": "2005年4月1日 - 合併により十日町市再発足。",
    "source": "S2"
   }
@@ -125,19 +125,23 @@
  "highlights": [
   {
    "ja": "1999年に笹山遺跡出土の火焔型土器などが、縄文土器として初の国宝に指定された。",
-   "en": null,
+   "en": "In 1999, the flame-style pottery and other items excavated from the Sasayama ruins were designated as National Treasures, the first Jomon pottery to receive that status.",
    "quotes": [
     "1999年6月7日 - 火焔型土器をはじめとする笹山遺跡出土品が、新潟県内では初、且つ縄文土器として初の国宝に指定された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "火焔型土器の国宝指定",
+   "title_en": "Designation of flame-style pottery as a National Treasure"
   },
   {
    "ja": "2004年に新潟県中越地震が発生し、市内各所で甚大な被害が発生した。",
-   "en": null,
+   "en": "In 2004, the Niigata Prefecture Chuetsu Earthquake struck, causing severe damage in many parts of the city.",
    "quotes": [
     "2004年10月23日 - 新潟県中越地震発生。市内各所で甚大な被害が発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "新潟県中越地震と被害",
+   "title_en": "Niigata Prefecture Chuetsu Earthquake and damage"
   },
   {
    "ja": "1950年に全国で初めての現代雪まつりとして十日町雪まつりが開催された。",
@@ -145,7 +149,9 @@
    "quotes": [
     "1950年 2月4日 - 現代雪まつりとしては全国で初めての雪まつり「十日町雪まつり」を開催。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1991年に十日町の積雪期用具が国の重要文化財に指定された。",
@@ -153,7 +159,9 @@
    "quotes": [
     "1991年4月 - 十日町の積雪期用具（3868点）が国の重要文化財に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "積雪期用具の重要文化財指定",
+   "title_en": "Designation of snow-season equipment as an Important Cultural Property"
   }
  ],
  "dropped": [
@@ -168,5 +176,14 @@
    "item": "In 2004, the Niigata Chūetsu Earthquake struck, causing severe damage in various parts of the city."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "十日町雪まつりの始まり"
+  }
+ ],
+ "retranslated": 2
 }

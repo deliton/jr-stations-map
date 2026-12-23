@@ -2,7 +2,7 @@
  "station_id": "Q5357673",
  "name_ja": "重岡駅",
  "town": "Q847546",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,7 +125,7 @@
  ],
  "about": {
   "ja": "重岡駅は、大分県佐伯市にある、九州旅客鉄道（JR九州）日豊本線の駅である。山間部に位置し、国道10号沿いに民家が点在する。",
-  "en": "Shigeoka Station is a station on the Nippō Main Line of JR Kyushu in Saiki, Ōita Prefecture. It is located in the mountains, and houses are scattered along Kokudō 10.",
+  "en": "Shigeoka Station is a station on the Nippō Main Line, operated by JR Kyushu, in Saiki, Ōita Prefecture. It is located in a mountainous area, and houses are scattered along National Route 10.",
   "quotes": [
    "重岡駅（しげおかえき）は、大分県佐伯市宇目大字大平にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
    "山間部に位置し、国道10号沿いに民家が点在する。"
@@ -208,5 +208,94 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "重岡駅",
+  "kana": "しげおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開設と無人駅化の歴史",
+   "en": "Railway opening and unstaffed station history",
+   "quotes": [
+    "1922年（大正11年）3月26日：鉄道省が開設。一般駅。",
+    "1985年（昭和60年）12月10日：無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "重岡駅の周りは山間部に位置し、国道10号沿いに民家が点在する。駅前には商店や大衆食堂があったが、ともに廃業した。",
+   "en": "Shigeoka Station is located in a mountainous area, and houses are scattered along National Route 10. In front of the station there were shops and a casual eatery, but both have closed down.",
+   "quotes": [
+    "山間部に位置し、国道10号沿いに民家が点在する。",
+    "駅前には商店や大衆食堂があったが、ともに廃業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "重岡駅は大分県佐伯市宇目にあり、九州旅客鉄道（JR九州）日豊本線の駅である。佐伯駅から当駅終着の普通列車が2本ある。",
+   "en": "Shigeoka Station is in Saiki, Ōita Prefecture, and is a station on the Nippō Main Line operated by JR Kyushu. There are two local trains from Saiki Station that terminate at this station.",
+   "quotes": [
+    "重岡駅（しげおかえき）は、大分県佐伯市宇目大字大平にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "佐伯駅から当駅終着の普通列車が2本あり、うち1本は折り返し大分行きの普通列車になる（残りの1本は当駅到着後、佐伯駅まで回送）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "重岡駅",
+    111762260
+   ],
+   [
+    "佐伯市",
+    112228334
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐伯市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%B8%82",
+    "revision": 112228334,
+    "revision_time": "2026-12-20T14:22:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%BC%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 椎茸",
+     "歴史 / 市制施行",
+     "歴史 / 近現代の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q847546",
+    "chars": 1183
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅とは、1985年に当駅がなったように、駅員が配置されなくなった駅のことである。",
+     "quotes": [
+      "1985年（昭和60年）12月10日：無人駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

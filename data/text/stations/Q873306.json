@@ -2,7 +2,7 @@
  "station_id": "Q873306",
  "name_ja": "大野下駅",
  "town": "Q861610",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -262,5 +262,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大野下駅",
+  "kana": "おおのしもえき"
+ },
+ "story": {
+  "title": {
+   "ja": "貨物取扱廃止から業務委託化へ",
+   "en": "From Freight Handling Discontinued to Outsourced Operation",
+   "quotes": [
+    "1961年（昭和36年）10月1日：貨物取扱廃止。",
+    "1971年（昭和46年）2月20日：業務委託駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅隣接の貸し駐車場や駅裏の平地となっている部分は、かつて貨物などの操車場があった。玉名市は菊池川の河口港として発展してきた都市である。",
+   "en": "The rental parking lot next to the station and the flat area behind the station were once a freight marshalling yard. Tamana is a city that developed as a river-mouth port on the Kikuchi River.",
+   "quotes": [
+    "現在、駅隣接の貸し駐車場や駅裏の平地となっている部分は貨物などの操車場があった。",
+    "菊池川の河口港として発展してきた都市である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大野下駅は熊本県玉名市に所在する。玉名市の南西部に位置している。現在の駅舎は2010年3月15日に使用が開始された新駅舎である。",
+   "en": "Ōnoshimo Station is located in Tamana, Kumamoto Prefecture. It is situated in the southwest of Tamana. The current station building is a new one that began use on March 15, 2010.",
+   "quotes": [
+    "大野下駅（おおのしもえき）は、熊本県玉名市岱明町大野下にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "玉名市の南西部に位置している。",
+    "3月15日：新駅舎の使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "3月15日：新駅舎の使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大野下駅",
+    111729192
+   ],
+   [
+    "玉名市",
+    112227978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉名市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%90%8D%E5%B8%82",
+    "revision": 112227978,
+    "revision_time": "2026-12-20T13:56:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861610",
+    "chars": 1279
+   }
+  ],
+  "dropped": []
+ }
 }

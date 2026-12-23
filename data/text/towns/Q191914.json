@@ -2,7 +2,7 @@
  "town_id": "Q191914",
  "name_ja": "八戸市",
  "name_en": "Hachinohe",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -143,7 +143,7 @@
   {
    "year": 1929,
    "ja": "三戸郡八戸町・小中野町・湊町・鮫村が合併し、市制施行により八戸市が発足する。",
-   "en": "Hachinohe Town, Konakano Town and others merge, and with city status Hachinohe City is established.",
+   "en": "Hachinohe and other towns and villages merge, and Hachinohe is established as a city upon gaining city status.",
    "quote": "1929年（昭和04年）5月1日 - 三戸郡八戸町・小中野町・湊町・鮫村が合併、市制施行し八戸市が発足。",
    "source": "S2"
   },
@@ -171,14 +171,14 @@
   {
    "year": 1958,
    "ja": "三戸郡大館村を編入する。",
-   "en": "Ōdate Village is annexed.",
+   "en": "A village is annexed.",
    "quote": "1958年（昭和33年）9月10日 - 三戸郡大館村を編入。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "三戸郡南郷村を編入し、地域自治区である南郷区が設置される。",
-   "en": "Nangō Village is annexed, and Nangō Ward, a local self-governing district, is established.",
+   "en": "A village is annexed, and a local self-governing ward is established.",
    "quote": "2005年（平成17年）3月31日 - 三戸郡南郷村を編入。地域自治区である南郷区を設置。",
    "source": "S2"
   }
@@ -186,11 +186,13 @@
  "highlights": [
   {
    "ja": "縄文時代の是川遺跡や風張遺跡があった。",
-   "en": null,
+   "en": "Jomon-period archaeological sites existed here, including two named sites.",
    "quotes": [
     "縄文時代の是川遺跡や風張遺跡がある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "縄文時代の遺跡",
+   "title_en": "Jomon period ruins"
   },
   {
    "ja": "1664年（寛文4年）、盛岡藩の領地が分けられ、八戸藩が始まった。",
@@ -200,7 +202,9 @@
     "江戸幕府は盛岡藩10万石を八戸2万石と盛岡8万石に分け、八戸南部氏の祖となる南部直房により八戸城が築かれた。",
     "これが八戸藩の始まりである。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1924年（大正13年）5月16日に大火があり、1223戸が焼失した。",
@@ -208,17 +212,21 @@
    "quotes": [
     "1924年（大正13年）5月16日、大火があり1223戸が焼失。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1924年の大火",
+   "title_en": "Great fire of 1924"
   },
   {
    "ja": "1961年（昭和36年）5月29日、白銀町で放火による火災が起き、死亡2名・負傷者16名が出た。",
-   "en": "On May 29, 1961, a fire caused by arson broke out in Shirogane Town, resulting in 2 deaths and 16 injured.",
+   "en": "On May 29, 1961, a fire caused by arson breaks out in a town, killing 2 people and injuring 16.",
    "quotes": [
     "1961年（昭和36年）5月28日、台風4号接近に伴いフェーン現象が発生。",
     "翌5月29日、白銀町で放火により火災が発生。",
     "フェーン現象の強風により火災が延焼し、死亡2名・負傷者16名、建物全壊2棟、半壊及び破損10,665棟、被害額3,326,020千円の被害が発生した（白銀大火）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1961年の白銀町火災",
+   "title_en": "The 1961 fire in a town"
   }
  ],
  "dropped": [
@@ -228,5 +236,14 @@
    "item": "Jōmon-period archaeological sites existed here."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "八戸藩の成立"
+  }
+ ],
+ "retranslated": 2
 }

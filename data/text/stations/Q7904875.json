@@ -2,7 +2,7 @@
  "station_id": "Q7904875",
  "name_ja": "羽前豊里駅",
  "town": "Q1347420",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,109 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "羽前豊里駅",
+  "kana": "うぜんとよさとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "鮭の新切り",
+    "reading": null,
+    "term_en": "Salmon specialty",
+    "ja": "鮭川村の郷土料理である。",
+    "en": "A local dish of Sakegawa.",
+    "quotes": [
+     "郷土料理である「鮭の新切り（ようのじんぎり）」など、鮭にまつわる話題が多い。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）3月29日：駅舎の老朽化に伴い、新駅舎に改築し、使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽前豊里駅",
+    105785680
+   ],
+   [
+    "鮭川村",
+    112197137
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鮭川村",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AE%AD%E5%B7%9D%E6%9D%91",
+    "revision": 112197137,
+    "revision_time": "2026-12-18T07:18:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AE%AD%E5%B7%9D%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1347420",
+    "chars": 374
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鮭川村と豊里駅の歴史",
+     "quotes": [
+      "羽前豊里駅（うぜんとよさとえき）は、山形県最上郡鮭川村石名坂（いしなざか）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは鮭川村である。村名は村内を流れる鮭川に由来し、鮭にまつわる史跡や話題が多い地域である。",
+     "quotes": [
+      "鮭川村の語源は村内を流れる鮭川で、村内には「鮭石」などの史跡や、郷土料理である「鮭の新切り（ようのじんぎり）」など、鮭にまつわる話題が多い。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "羽前豊里駅は東日本旅客鉄道の奥羽本線の駅である。2009年に新駅舎に改築され、現在は無人駅である。駅前には鮭川村営バスの停留所がある。",
+     "quotes": [
+      "羽前豊里駅（うぜんとよさとえき）は、山形県最上郡鮭川村石名坂（いしなざか）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+      "2007年（平成19年）4月1日：簡易委託を解除し、無人化。",
+      "鮭川村営バス（新庄輸送サービス）「豊里駅前」停留所"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "駅の業務を外部に委託する形態であり、1970年に駅員無配置駅となった豊里駅は簡易委託化された。",
+     "quotes": [
+      "1970年（昭和45年）10月1日：荷物の扱いを廃止。駅員無配置駅となり、簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

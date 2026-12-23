@@ -2,7 +2,7 @@
  "station_id": "Q2105971",
  "name_ja": "武雄温泉駅",
  "town": "Q877220",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -360,5 +360,125 @@
    "item": "An Important Preservation District for Groups of Traditional Buildings."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "武雄温泉駅",
+  "kana": "たけおおんせんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の開通と温泉の歴史",
+   "en": "Railway Opening and the History of Hot Springs",
+   "quotes": [
+    "明治以降は鉄道の開通によって交通が発達し、1915年には武雄温泉の楼門・新館が完成した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅舎は高架駅である。JR九州の佐世保線と西九州新幹線の2路線が乗り入れている。駅は武雄市の中心部にあたる。",
+   "en": "The station building is an elevated station. Two lines run through it: the JR Kyushu Sasebo Line and the Nishi Kyushu Shinkansen. The station is located in the central area of Takeo City.",
+   "quotes": [
+    "JR九州の佐世保線と、当駅を起点とする西九州新幹線の計2路線が乗り入れている。",
+    "駅周辺は武雄市の中心部にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武雄温泉駅",
+    111394343
+   ],
+   [
+    "武雄市",
+    112227763
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "武雄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E9%9B%84%E5%B8%82",
+    "revision": 112227763,
+    "revision_time": "2026-12-20T13:38:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%AD%A6%E9%9B%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代・現代",
+     "歴史 / 歴代市長"
+    ],
+    "qid": "Q877220",
+    "chars": 918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "武雄温泉駅の周辺は、古代から温泉が利用されてきた地域である。江戸時代には温泉のある塚崎宿が宿場町として栄えた。",
+     "quotes": [
+      "温泉のある塚崎宿は宿場町として栄えた。",
+      "武雄温泉は奈良時代にはすでに利用していたことが判明している。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅",
+     "text": "橋上駅とは、線路の上に駅舎が架けられた駅である。",
+     "quotes": [
+      "1975年（昭和50年）6月19日：武雄温泉駅（たけおおんせんえき）に改称。橋上駅化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "対面乗り換え",
+     "text": "対面乗り換えとは、新幹線と在来線特急列車が向かい合ったホームで乗り換えられることである。",
+     "quotes": [
+      "新幹線と在来線特急列車が相互に対面乗り換えが可能である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ICカード",
+     "text": "ICカードとは、SUGOCAなど電子的に利用できる乗車券である。",
+     "quotes": [
+      "2024年（令和6年）10月3日：佐世保線でICカード「SUGOCA」の利用を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2009,
+     "quote": "2009年（平成21年）12月5日：1番のりばホーム竣工し高架駅完全開業。"
+    }
+   }
+  ]
+ }
 }

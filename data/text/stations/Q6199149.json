@@ -2,7 +2,7 @@
  "station_id": "Q6199149",
  "name_ja": "陣場駅",
  "town": "Q329996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -240,5 +240,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陣場駅",
+  "kana": "じんばえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "陣場駅は1899年に秋田県で最初に開業した駅の一つである。複線化前は矢立峠を上るため、蒸気機関車の補機を連結する基地となっていた。",
+   "en": "Jimba Station opened in 1899, one of the first stations to open in Akita Prefecture. Before the line was double-tracked, it served as a base where helper steam locomotives were coupled to trains climbing Yatate Pass.",
+   "quotes": [
+    "1899年（明治32年）に隣の白沢駅と共に秋田県で最初に開業した駅である。",
+    "複線化前は矢立峠を上るため、蒸気機関車の補機を連結する基地となっており、多い時で25人以上の駅員がいた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "陣場駅は秋田県大館市にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。旧駅のホーム跡は現存している。",
+   "en": "Jimba Station is a station on the Ōu Main Line in Odate, Akita Prefecture, operated by JR East. The platform remains of the old station still exist.",
+   "quotes": [
+    "陣場駅（じんばえき）は、秋田県大館市大字長走（ながばしり）字相染台（そうぜんだい）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "旧駅のホーム跡は現存している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陣場駅",
+    111319273
+   ],
+   [
+    "大館市",
+    112196830
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大館市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8%E5%B8%82",
+    "revision": 112196830,
+    "revision_time": "2026-12-18T06:50:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%A4%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 明治時代以降",
+     "歴史 / 市町村合併の経緯"
+    ],
+    "qid": "Q329996",
+    "chars": 3957
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "陣場駅の周りの歴史",
+     "quotes": [
+      "1899年（明治32年）に隣の白沢駅と共に秋田県で最初に開業した駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "補機",
+     "text": "矢立峠を上る列車を後ろから押すため、蒸気機関車に連結される機関車のことである。",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

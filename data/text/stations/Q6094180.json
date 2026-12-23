@@ -2,7 +2,7 @@
  "station_id": "Q6094180",
  "name_ja": "板谷駅",
  "town": "Q734378",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,6 +269,86 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "Itaya Station is in a section of Itaya Pass. It opened on May 15, 1899 (Meiji 32) together with the opening of the Ou Minami Line between Fukushima and Yonezawa."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "板谷駅",
+  "kana": "いたやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "板谷峠の一区間",
+   "en": "A section of Itaya Pass",
+   "quotes": [
+    "板谷峠の一区間であり、当駅から峠駅（米沢方面）にかけて上り坂となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "板谷駅は板谷峠の一区間にある。1899年（明治32年）5月15日に奥羽南線福島 - 米沢間の開通と共に開業した駅である。",
+   "en": null,
+   "quotes": [
+    "板谷峠の一区間であり、当駅から峠駅（米沢方面）にかけて上り坂となっている。",
+    "1899年（明治32年）5月15日：奥羽南線福島 - 米沢間開通と共に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "板谷駅は山形県米沢市にあり、東日本旅客鉄道奥羽本線の駅である。「山形線」の愛称区間に含まれている。",
+   "en": "Itaya Station is in Yonezawa, Yamagata Prefecture, and is a station on the Ōu Main Line operated by JR East. It is included in a section with a local nickname.",
+   "quotes": [
+    "板谷駅（いたやえき）は、山形県米沢市大字板谷にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "「山形線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "板谷駅",
+    111987991
+   ],
+   [
+    "米沢市",
+    112196977
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米沢市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E6%B2%A2%E5%B8%82",
+    "revision": 112196977,
+    "revision_time": "2026-12-18T07:00:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E6%B2%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q734378",
+    "chars": 1177
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

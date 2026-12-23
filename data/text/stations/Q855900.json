@@ -2,7 +2,7 @@
  "station_id": "Q855900",
  "name_ja": "川西池田駅",
  "town": "Q609350",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -413,5 +413,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "川西池田駅",
+  "kana": "かわにしいけだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "直営駅",
+    "reading": null,
+    "term_en": "directly operated station",
+    "ja": "直営駅は、宝塚駅の被管理駅である駅を指す。",
+    "en": "A directly operated station refers to a station that is managed by Takarazuka Station.",
+    "quotes": [
+     "直営駅（宝塚駅の被管理駅）で、アーバンネットワークおよび「JR宝塚線」の愛称区間、ICOCAの利用可能エリアに含まれている（相互利用ICカードはICOCAの項を参照）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "川西池田駅",
+    111233035
+   ],
+   [
+    "川西市",
+    112214184
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川西市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%A5%BF%E5%B8%82",
+    "revision": 112214184,
+    "revision_time": "2026-12-19T13:37:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q609350",
+    "chars": 728
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "池田駅から川西池田駅への改称と移転",
+     "quotes": [
+      "摂津鉄道の終点「池田駅」として開業した当初は、猪名川に架かる呉服橋（くれはばし）の近く（当時の川西村大字小花字大畑）に設置された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは摂津鉄道の終点として開業し、阪鶴鉄道による延伸を経て発展した地域である。1925年に川西が町制を敷いて以降、所在地に合わせた駅名の改称が求められた。",
+     "quotes": [
+      "1925年に川西が町制を敷いて以降、所在地に合わせて駅名を改称する機運が高まり、数度に渡り駅名の改称を請願したが受理されなかった。",
+      "摂津鉄道の終点「池田駅」として開業した当初は、猪名川に架かる呉服橋（くれはばし）の近く（当時の川西村大字小花字大畑）に設置された。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅は橋上駅舎で、西日本旅客鉄道福知山線の駅である。川西市にあり、駅の周りには各種店舗等が集積する繁華街が広がり、その周囲に住宅地が広がっている。",
+     "quotes": [
+      "2003年（平成15年）11月1日：ICカード「ICOCA」の利用が可能となる。",
+      "川西能勢口駅にかけて各種店舗等が集積する繁華街となっており、その周囲には住宅地が広がっている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "川西池田",
+     "text": "川西池田は、川西町と池田市の両方が名を求めた結果、両者の名を組み合わせて付けられた駅名である。",
+     "quotes": [
+      "川西町の町制25周年を迎えた1950年前後に運動は盛んになり、国鉄などに陳情が行われたが、池田市もそれに反対する陳情を行ったため、間を取って両者の名を組み合わせた「川西池田」となった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

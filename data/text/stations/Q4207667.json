@@ -2,7 +2,7 @@
  "station_id": "Q4207667",
  "name_ja": "米子空港駅",
  "town": "Q496431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -233,7 +233,109 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Yonago Airport Station is a station on the Sakai Line of JR West in Sakaiminato, Tottori Prefecture. Its nickname is \"Betobetosan Station\"."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "べとべとさん",
+    "en": "Betobeto San"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yonago Airport Station is a station on the Sakai Line of JR West in Sakaiminato, Tottori Prefecture. Its nickname is Betobeto San Station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "米子空港駅",
+  "kana": "よなごくうこうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "“基地・飛行場の町”となった大篠津",
+   "en": "A Town of Bases and Airfields",
+   "quotes": [
+    "大篠津が“基地・飛行場の町”になって行くのは、1943年（昭和18年）海軍航空隊美保基地（現：美保飛行場・米子空港）と予科練が出来てからである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "境線開通に伴い大篠津駅が開設された。1943年に海軍航空隊美保基地と予科練ができてから、大篠津は“基地・飛行場の町”となっていく。",
+   "en": "With the opening of the Sakai Line, Ōshinozu Station was established. From 1943, when a naval air group base and the navy's preparatory pilot training school were set up, Ōshinozu became a town of bases and airfields.",
+   "quotes": [
+    "境線開通に伴い大篠津駅（おおしのづえき）として開設された。",
+    "大篠津が“基地・飛行場の町”になって行くのは、1943年（昭和18年）海軍航空隊美保基地（現：美保飛行場・米子空港）と予科練が出来てからである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "境港市にあるJR西日本境線の駅である。米子空港旅客ターミナルから徒歩5分の至近距離にある。",
+   "en": "A station on the Sakai Line of JR West in Sakaiminato, located a five-minute walk from the Yonago Airport passenger terminal.",
+   "quotes": [
+    "鳥取県境港市佐斐神町にある、西日本旅客鉄道（JR西日本）境線の駅である。",
+    "移転に伴い、米子空港旅客ターミナルから徒歩5分の至近距離となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "べとべとさん駅",
+    "reading": null,
+    "term_en": "Station nickname taken from a yokai",
+    "ja": "境線各駅の愛称は妖怪の名前から取られており、当駅の愛称は「べとべとさん駅」である。",
+    "en": "Each station on the Sakai Line has a nickname taken from a yokai name, and this station's nickname is a yokai name.",
+    "quotes": [
+     "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「べとべとさん駅」と名付けられている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "米子空港駅",
+    111703874
+   ],
+   [
+    "境港市",
+    112204339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "境港市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B8%AF%E5%B8%82",
+    "revision": 112204339,
+    "revision_time": "2026-12-18T17:53:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A2%83%E6%B8%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～平安時代",
+     "歴史 / 室町時代～戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 境港町発足",
+     "歴史 / 境港市発足",
+     "歴史 / 近年のエピソード"
+    ],
+    "qid": "Q496431",
+    "chars": 1212
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

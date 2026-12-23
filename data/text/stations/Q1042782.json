@@ -2,7 +2,7 @@
  "station_id": "Q1042782",
  "name_ja": "近江八幡駅",
  "town": "Q385461",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -415,5 +415,106 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "近江八幡駅",
+  "kana": "おうみはちまんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "豊臣秀次が築いた碁盤状の城下町",
+   "en": "Grid-patterned castle town built by a warlord",
+   "quotes": [
+    "豊臣秀次が八幡城を築き、碁盤状の城下町を建設するとともに、5kmほど東にあった織田信長が築いた安土城の城下町から人々を八幡（元八幡）城下に移した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "近世には豊臣秀次が八幡城を築き、碁盤状の城下町が建設された。江戸時代には中山道六十九次の武佐宿が置かれ、近江商人らが出入りした八幡花街があった。",
+   "en": "In the early modern period, a lord built a castle here and a grid-patterned castle town was laid out. In the Edo period, a post town on the highway between Edo and Kyoto was set up, and there was a geisha district frequented by Omi merchants and others.",
+   "quotes": [
+    "豊臣秀次が八幡城を築き、碁盤状の城下町を建設するとともに、5kmほど東にあった織田信長が築いた安土城の城下町から人々を八幡（元八幡）城下に移した。",
+    "江戸時代には中山道六十九次の武佐宿が置かれた。",
+    "近江商人らが出入りした巨大な八幡花街があり、江戸時代後期が最盛期であったが、昭和前半にかけて衰退し、現存しない。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "近江八幡市にある駅で、JR西日本の東海道本線と近江鉄道の八日市線が乗り入れる。八日市線は当駅が終点である。",
+   "en": "A station in Ōmihachiman City where the JR West Tōkaidō Main Line and a line of the Omi Railway run through. The Omi Railway line terminates at this station.",
+   "quotes": [
+    "近江八幡駅（おうみはちまんえき）は、滋賀県近江八幡市鷹飼町にある、西日本旅客鉄道（JR西日本）・近江鉄道の駅である。",
+    "JR西日本の東海道本線と、近江鉄道の八日市線（万葉あかね線）が乗り入れており、八日市線は当駅が終点となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "背割り",
+    "reading": null,
+    "term_en": "back-to-back drain",
+    "ja": "背割りとは、裏の家と背中合わせに下水として用いられる溝である。",
+    "en": "A back-to-back drain is a ditch used for sewage, running back to back with the house behind it.",
+    "quotes": [
+     "「背割り」と呼ばれる、裏の家と背中合わせに下水として用いられる溝が設けられ"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1981,
+   "quote": "1981年（昭和56年）8月：現在の橋上駅舎に改築（2代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近江八幡駅",
+    109907337
+   ],
+   [
+    "近江八幡市",
+    112203509
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "近江八幡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E5%B8%82",
+    "revision": 112203509,
+    "revision_time": "2026-12-18T16:08:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BF%91%E6%B1%9F%E5%85%AB%E5%B9%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q385461",
+    "chars": 706
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "In the early modern period, a Toyotomi lord built Yahata Castle, and a grid-patterned castle town was laid out. In the Edo period, Musa post town was set up as one of the sixty-nine post stations on an Edo-period highway, and Ōmi merchants came and went. There was also a pleasure quarter in Yahata."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "This station in Ōmihachiman City is where JR West's Tōkaidō Main Line and an Ohmi Railway line meet. The Ohmi Railway line ends at this station."
+   }
+  ]
+ },
+ "retranslated": 2
 }

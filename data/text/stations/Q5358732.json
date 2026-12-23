@@ -2,7 +2,7 @@
  "station_id": "Q5358732",
  "name_ja": "中川辺駅",
  "town": "Q1203748",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -159,5 +159,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中川辺駅",
+  "kana": "なかかわべえき"
+ },
+ "story": {
+  "title": {
+   "ja": "川辺町の中心地に近い駅",
+   "en": "A station near the center of Kawabe",
+   "quotes": [
+    "川辺町の中心地に近く、住宅や古くからの商店街がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "中川辺駅の周りは、1897年に川辺村と上川辺村が合併して加茂郡川辺町が発足した後も、川辺町の中心地として住宅や商店街が広がる場所である。",
+   "en": "The area around Nakakawabe Station remains the town center, with housing and shopping streets spreading, even after two villages merged in 1897 to form Kawabe.",
+   "quotes": [
+    "1897年（明治30年）4月1日 - 川辺村と上川辺村が合併し、加茂郡川辺町が発足する。",
+    "川辺町の中心地に近く、住宅や古くからの商店街がある。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中川辺駅は岐阜県加茂郡川辺町中川辺にあり、東海旅客鉄道（JR東海）高山本線の駅である。2015年に新待合所が利用開始されている。",
+   "en": "Nakakawabe Station is in Nakakawabe, Kawabe, Gifu Prefecture, and is a station on the JR Central Takayama Main Line. A new waiting room has been in use since 2015.",
+   "quotes": [
+    "中川辺駅（なかかわべえき）は、岐阜県加茂郡川辺町中川辺にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+    "2015年（平成27年）1月10日：新待合所が利用開始される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "高山本線",
+    "reading": null,
+    "term_en": "Takayama Main Line",
+    "ja": "高山本線は、高山線として1922年に美濃太田 - 下麻生間が延伸された際に開業した路線である。",
+    "en": "The line opened in 1922 when the section from Mino-Ōta to Shimoasō was extended.",
+    "quotes": [
+     "1922年（大正11年）11月25日：高山線（1934年に高山本線へ改称）美濃太田 - 下麻生間延伸時に開業。旅客及び貨物の取扱を開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中川辺駅",
+    111661176
+   ],
+   [
+    "川辺町",
+    112198980
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川辺町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%BE%BA%E7%94%BA",
+    "revision": 112198980,
+    "revision_time": "2026-12-18T09:25:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E8%BE%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q1203748",
+    "chars": 364
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅化",
+     "text": "無人駅化は、駅に駅員を置かない状態にすることである。",
+     "quotes": [
+      "1985年（昭和60年）4月1日：無人駅化。ただししばらくの間、美濃太田駅からの出張扱いで乗車券を発売。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2015,
+     "quote": "2015年（平成27年）1月10日：新待合所が利用開始される。"
+    }
+   }
+  ]
+ }
 }

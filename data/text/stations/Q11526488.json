@@ -2,7 +2,7 @@
  "station_id": "Q11526488",
  "name_ja": "東大更駅",
  "town": "Q765884",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,81 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東大更駅",
+  "kana": "ひがしおおぶけえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "東大更駅は1960年に岩手郡西根村に開業した駅である。2005年には岩手郡西根町などが合併して八幡平市となった。",
+   "en": "Higashi-Ōbuke Station opened in 1960 in a village. In 2005, a town and others merged to form Hachimantai.",
+   "quotes": [
+    "1960年（昭和35年）12月1日：国鉄の駅として岩手郡西根村に開業。",
+    "2005年（平成17年）9月1日 - 岩手郡西根町、同郡松尾村、同郡安代町が合併し、八幡平市となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東大更駅は岩手県八幡平市にある、東日本旅客鉄道（JR東日本）花輪線の駅である。2024年10月1日にえきねっとQチケのサービスを開始した。",
+   "en": "Higashi-Ōbuke Station is in Hachimantai, Iwate Prefecture, and is a station on the JR East Hanawa Line. On 1 October 2024, it started an online ticket service.",
+   "quotes": [
+    "東大更駅（ひがしおおぶけえき）は、岩手県八幡平市大更にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東大更駅",
+    111955176
+   ],
+   [
+    "八幡平市",
+    112191681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡平市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82",
+    "revision": 112191681,
+    "revision_time": "2026-12-17T20:16:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q765884",
+    "chars": 118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄の駅からJR東日本の駅へ",
+     "quotes": [
+      "1960年（昭和35年）12月1日：国鉄の駅として岩手郡西根村に開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

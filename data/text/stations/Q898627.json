@@ -2,7 +2,7 @@
  "station_id": "Q898627",
  "name_ja": "大西駅",
  "town": "Q461020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,7 +198,121 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "The station opens as Iyo Ōi Station."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "伊予大井駅",
+    "en": "Iyo Ōi Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōnishi Station is a station on the Yosan Line of JR Shikoku in Imabari, Ehime Prefecture. It was formerly named Iyo Ōi Station."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "This station opens as Iyo Ōi Station."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōnishi Town is an area that was part of the Matsuyama domain during the domain period. On December 1, 1924, the former line between Imabari Station and Iyo Ōi Station (now Ōnishi Station) opens."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大西駅",
+  "kana": "おおにしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大西町は藩政期に松山藩領だった地域である。1924年12月1日に讃予線今治駅・伊予大井駅（現:大西駅）間が開業した。",
+   "en": null,
+   "quotes": [
+    "大三島・関前諸島・菊間町・大西町・波方町・波止浜・乃万は松山藩、桜井は天領であった。",
+    "12月1日 - 讃予線今治駅・伊予大井駅（現:大西駅）間が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大西駅は愛媛県今治市にあるJR四国予讃線の駅である。",
+   "en": "Ōnishi Station is a JR Shikoku station on the Yosan Line in Imabari, Ehime Prefecture.",
+   "quotes": [
+    "大西駅（おおにしえき）は、愛媛県今治市大西町新町にある四国旅客鉄道（JR四国）予讃線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大西駅",
+    111706800
+   ],
+   [
+    "今治市",
+    112225806
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "今治市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B2%BB%E5%B8%82",
+    "revision": 112225806,
+    "revision_time": "2026-12-20T10:44:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%8A%E6%B2%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略史 / 藩政期",
+     "歴史 / 略史 / 今治町時代",
+     "歴史 / 略史 / 旧・今治市時代",
+     "歴史 / 略史 / 新市発足以降"
+    ],
+    "qid": "Q461020",
+    "chars": 6086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "伊予大井駅として開業した駅の歴史",
+     "quotes": [
+      "以前は伊予大井駅（いよおおいえき）という名称であった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "伊予大井駅",
+     "en": "Iyo Ōi Station"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōnishi Town was part of Matsuyama Domain territory in the domain period. On December 1, 1924, the section of the former line from Imabari Station to Iyo Ōi Station (now Ōnishi Station) opened."
+   }
+  ]
+ },
+ "retranslated": 2
 }

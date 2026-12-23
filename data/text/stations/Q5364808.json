@@ -2,7 +2,7 @@
  "station_id": "Q5364808",
  "name_ja": "ひたち野うしく駅",
  "town": "Q844133",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -153,5 +153,114 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "新興住宅街として開発が進んだ駅周辺",
+   "en": "Station area developed as a new residential neighborhood",
+   "quotes": [
+    "新興住宅街として開発が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は、現在の駅ができるまでは野原であった。1985年の科学万博の臨時駅・万博中央駅の跡地に1998年に駅が開業し、駅周辺は新興住宅街として開発が進んでいる。",
+   "en": "The area around the station was open fields until the current station was built. In 1998 a station opened on the site of a temporary station for the 1985 Science Expo, and the surrounding area is being developed as a new residential neighborhood.",
+   "quotes": [
+    "現在の駅ができるまでは、駅付近は野原であった。",
+    "1985年に開催された国際科学技術博覧会（科学万博）の臨時駅・万博中央駅の跡地に、1998年に開業した。",
+    "新興住宅街として開発が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "茨城県牛久市にある東日本旅客鉄道常磐線の駅である。駅周辺では新たな店舗や分譲マンション用地としての転用が進んでいる。",
+   "en": "A station in Ushiku, Ibaraki Prefecture, on the Jōban Line operated by JR East. Around the station, land is being converted to new stores and sites for condominium sales.",
+   "quotes": [
+    "茨城県牛久市ひたち野西三丁目にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "近年は新たな店舗や分譲マンション用地としての転用が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "JR東日本ステーションサービスが駅業務を受託する駅",
+    "en": "A station where a JR East station services company handles station operations under contract",
+    "quotes": [
+     "JR東日本ステーションサービスが駅業務を受託する業務委託駅（牛久駅管理）となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "ひたち野うしく駅",
+    112035453
+   ],
+   [
+    "牛久市",
+    112217934
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "牛久市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%89%9B%E4%B9%85%E5%B8%82",
+    "revision": 112217934,
+    "revision_time": "2026-12-19T22:46:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%89%9B%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革",
+     "歴史 / 地価変動"
+    ],
+    "qid": "Q844133",
+    "chars": 1052
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "パークアンドライド",
+     "text": "駅の駐車場に車を停めて、電車に乗り換えて通勤・通学すること",
+     "quotes": [
+      "パークアンドライドでつくば市方面より通勤・通学している人は少なくなかった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "ひたちのうしくえき",
+     "en": "Hitachi-no-Ushiku Station"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Hitachi-no-Ushiku Station is a station on the Jōban Line of JR East in Ushiku, Ibaraki Prefecture. Around the station, land is being converted to new shops and sites for condominium developments."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -134,6 +134,13 @@ enum StationSample {
         photos: []
     )
 
+    static func hub(lines count: Int) -> SelectedStation {
+        SelectedStation(
+            id: kyoto.id, name: kyotoSummary.name.withoutStation, coordinate: kyotoSummary.coordinate,
+            lines: Array(RailLine.kyotoStation.prefix(count))
+        )
+    }
+
     static var content: StationContent {
         StationContent(
             detail: kyoto, lines: lines, fact: TownFact(town: town), history: HistorySample.kyoto, places: []
@@ -147,4 +154,37 @@ enum StationSample {
     }
 
     static let selection = MapSelection(detail: kyoto, fact: TownFact(town: town))
+    static let nearby = MapSelection(detail: kyoto, fact: nil, hasPlaces: true)
+    static let longName = sheet(
+        LocalizedText(japanese: "上越国際スキー場前駅", english: "Jōetsu International Skiing Ground Station"),
+        lines: ["上越線"]
+    )
+    static let tallest = sheet(
+        LocalizedText(japanese: "京都鉄道博物館", english: "Railway Museum"),
+        lines: ["横須賀・総武快速線・湘南新宿ライン", "中央・総武線各駅停車・京浜東北線"], hasPlaces: true
+    )
+    static let manyLines = sheet(
+        LocalizedText(japanese: "東京駅", english: "Tokyo Station"),
+        lines: [
+            "京葉線", "東海道線", "宇都宮線", "横須賀・総武快速線", "中央線快速", "京浜東北線", "山手線", "東海道新幹線",
+            "東北新幹線", "上越新幹線", "北陸新幹線",
+        ],
+        hasPlaces: true
+    )
+    static let trip = StationTrip(distance: .meters(420), walkMinutes: 7)
+
+    static func sheet(_ name: LocalizedText, lines: [String], hasPlaces: Bool = false) -> MapSelection {
+        let stops = lines.map { title in
+            let name = LocalizedText(japanese: title, english: title)
+            return StationLine(line: line(title, name, "0072BC", (name, name)), code: nil)
+        }
+        return MapSelection(
+            detail: StationDetail(
+                summary: summary("sample", name.japanese, name.english),
+                prefecture: nil, opened: nil, buildingYear: nil, about: nil, codes: [], operators: [],
+                lines: stops, otherLines: [], photos: []
+            ),
+            fact: nil, hasPlaces: hasPlaces
+        )
+    }
 }

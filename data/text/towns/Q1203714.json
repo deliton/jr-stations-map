@@ -2,7 +2,7 @@
  "town_id": "Q1203714",
  "name_ja": "南山城村",
  "name_en": "Minamiyamashiro",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -60,7 +60,9 @@
    "quotes": [
     "1331年（元弘元年）に後醍醐天皇が挙兵した元弘の変では、当地の豪族の大河原氏と田山氏が笠置の天皇方に合流した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "元弘の変で大河原氏と田山氏が合流",
+   "title_en": null
   },
   {
    "ja": "1953年の南山城水害により甚大な被害が発生した。",
@@ -68,15 +70,19 @@
    "quotes": [
     "1953年（昭和28年）- 南山城水害により甚大な被害が発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "南山城水害で甚大な被害",
+   "title_en": "Severe damage from South Yamashiro flood"
   },
   {
    "ja": "2015年に「日本茶800年の歴史散歩」が日本遺産に認定され、南山城村の童仙房・高尾・田山・今山の茶畑（高尾）もその一部として認定された。",
-   "en": "In 2015, a walking-tour program on 800 years of Japanese tea history was certified as Japan Heritage, and the tea fields of Takao, Tayama, Imayama and others in Minamiyamashiro were also certified as part of it.",
+   "en": "In 2015, a heritage story about 800 years of Japanese tea is certified as Japan Heritage, and the tea fields in several hamlets of Minamiyamashiro are included as part of it.",
    "quotes": [
     "2015年（平成27年）-「日本茶800年の歴史散歩」が日本遺産に認定されたとき、南山城村の「童仙房・高尾・田山・今山の茶畑（高尾）」もその一部として認定された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "日本遺産に茶畑が認定",
+   "title_en": "Tea fields certified as Japan Heritage"
   }
  ],
  "dropped": [
@@ -90,7 +96,20 @@
     ],
     "source": "S2"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1331, Emperor Go-Daigo raises an army in the Genkō Incident, and two powerful local families join the imperial side at Kasagi."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Two local clans join the imperial side in the Genkō Incident"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

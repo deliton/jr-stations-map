@@ -2,7 +2,7 @@
  "station_id": "Q8190209",
  "name_ja": "小林駅",
  "town": "Q861283",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -139,5 +139,152 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小林駅",
+  "kana": "こばやしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小林城を中心とした治世と小林の歴史",
+   "en": "Governance Centered on Kobayashi Castle and the History of Kobayashi",
+   "quotes": [
+    "天正4年（1576年）に小林村の小林城が離反により島津氏に帰すると、小林城を中心とした治世が行われるようになり、地名も「小林」となり"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小林駅は宮崎県小林市にあり、九州旅客鉄道吉都線の駅である。小林市の中心駅で、吉都線内の途中駅では唯一の有人駅である。",
+   "en": "Kobayashi Station is in Kobayashi, Miyazaki Prefecture, and is a station on the Kitto Line of JR Kyushu. It is the central station of Kobayashi and the only staffed station among the intermediate stations on the Kitto Line.",
+   "quotes": [
+    "小林駅（こばやしえき）は、宮崎県小林市細野にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+    "小林市の中心駅で、吉都線内の途中駅では唯一の有人駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "夷守",
+    "reading": "ひなもり",
+    "term_en": "Hinamori",
+    "ja": "「夷守」は、小林市が当初呼ばれていた名である。",
+    "en": "Hinamori was the name by which Kobayashi was originally called.",
+    "quotes": [
+     "当初は「夷守（ひなもり）」の名で呼ばれていた。これは夷敵を討つための兵の軍役所があったことに由来する。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "外城制",
+    "reading": null,
+    "term_en": "Outer castle system",
+    "ja": "外城制は、薩摩藩において小林に地頭仮屋が設けられた制度である。",
+    "en": "The outer castle system was a system in which a local magistrate's temporary residence was set up in Kobayashi in the Satsuma domain.",
+    "quotes": [
+     "元和元年（1615年）に一国一城令が発せられると、薩摩藩の外城制に伴い、上の馬場に地頭仮屋を設けてそこを治所とした。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "大郷",
+    "reading": null,
+    "term_en": "Large village",
+    "ja": "大郷は、小林が大・中・小の郷村の区分けの内に属した区分である。",
+    "en": "The large village category was the division into which Kobayashi belonged among the large, medium and small village groupings.",
+    "quotes": [
+     "小林は大・中・小の郷村の区分けの内の大郷となり"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "野町",
+    "reading": null,
+    "term_en": "",
+    "ja": "野町は、十日町と五日町の2ヶ所が置かれた町である。",
+    "en": "Nomachi was a town designation with two sites, Tōkamachi and Itsukamachi.",
+    "quotes": [
+     "十日町と五日町の野町2ヶ所が置かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）3月15日：新駅舎と南北自由通路の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小林駅 (宮崎県)",
+    110419574
+   ],
+   [
+    "小林市",
+    112228402
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小林市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9E%97%E5%B8%82",
+    "revision": 112228402,
+    "revision_time": "2026-12-20T14:29:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%9E%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861283",
+    "chars": 1342
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小林は、かつて「夷守」と呼ばれた地である。戦国期には伊東氏と島津氏の争奪の対象となり、天正4年（1576年）に小林城が島津氏に帰して以後は、幕藩体制の終焉まで島津氏の治めるところとなる。",
+     "quotes": [
+      "当初は「夷守（ひなもり）」の名で呼ばれていた。",
+      "天正4年（1576年）に小林村の小林城が離反により島津氏に帰すると、小林城を中心とした治世が行われるようになり、地名も「小林」となり、以後は幕藩体制の終焉まで島津氏の治めるところとなる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "細野3千石",
+     "text": "細野3千石は、延宝2年の開田により細野が称された穀倉地帯の呼び名である。",
+     "quotes": [
+      "これにより細野は「細野3千石」と称される穀倉地帯となった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "有人駅",
+     "text": "有人駅は、駅員が配置されている駅である。",
+     "quotes": [
+      "吉都線内の途中駅では唯一の有人駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

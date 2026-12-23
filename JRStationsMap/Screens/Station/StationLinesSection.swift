@@ -9,7 +9,8 @@ struct StationLineItem: Identifiable, Hashable, Sendable {
     var stretch: LineStretch
 
     init?(profile: LineProfile, stationID: String) {
-        guard let stretch = LineStretch(stops: profile.stops, stationID: stationID) else { return nil }
+        let isLoop = profile.line.towardStart == nil && profile.line.towardEnd == nil
+        guard let stretch = LineStretch(stops: profile.stops, stationID: stationID, isLoop: isLoop) else { return nil }
         id = profile.line.id
         name = profile.line.name
         color = LineColor.color(profile.line.colorHex)
@@ -21,25 +22,35 @@ struct StationLineItem: Identifiable, Hashable, Sendable {
     var directions: (start: LocalizedText?, end: LocalizedText?) {
         let first = stretch.here == 0 && stretch.stops.count > 1
         let last = stretch.here == stretch.stops.count - 1 && stretch.stops.count > 1
-        return (first ? nil : towardStart, last ? nil : towardEnd)
+        let end = stretch.isOnBranch ? stretch.stops.last.map { StopName.short($0.station.name) } : towardEnd
+        return (first ? nil : towardStart, last ? nil : end)
     }
+}
+
+@MainActor
+struct StationLineActions {
+    let onDepart: @MainActor (LineStop) -> Void
+    let onLeave: @MainActor (StationDeparture) async -> Bool
+    let onOpenPage: @MainActor (String) -> Void
+
+    static let none = StationLineActions(onDepart: { _ in }, onLeave: { _ in true }, onOpenPage: { _ in })
 }
 
 struct StationLinesSection: View {
     @Binding var lines: [StationLineItem]
     let otherLines: LocalizedText?
-    let onOpen: (LineStop) -> Void
+    let actions: StationLineActions
     @State private var open: Set<String>
     @Environment(\.locale) private var locale
 
     init(
         lines: Binding<[StationLineItem]>, otherLines: LocalizedText?, open: Set<String> = [],
-        onOpen: @escaping (LineStop) -> Void
+        actions: StationLineActions
     ) {
         _lines = lines
         self.otherLines = otherLines
         _open = State(initialValue: open)
-        self.onOpen = onOpen
+        self.actions = actions
     }
 
     var body: some View {
@@ -55,7 +66,9 @@ struct StationLinesSection: View {
                         line: $line,
                         isOpen: openBinding(line.id),
                         showsDivider: line.id != lines.last?.id,
-                        onOpen: onOpen
+                        onDepart: actions.onDepart,
+                        onLeave: leave,
+                        onOpenPage: actions.onOpenPage
                     )
                 }
             }
@@ -68,6 +81,11 @@ struct StationLinesSection: View {
                     .accessibilityIdentifier("station.otherLines")
             }
         }
+    }
+
+    func leave(_ id: String, for stop: LineStop) async -> Bool {
+        guard let place = lines.firstIndex(where: { $0.id == id }) else { return false }
+        return await actions.onLeave(StationDeparture(stop: stop, line: lines[place], place: place, openLines: open))
     }
 
     func openBinding(_ id: String) -> Binding<Bool> {
@@ -87,7 +105,9 @@ struct StationLineRow: View {
     @Binding var line: StationLineItem
     @Binding var isOpen: Bool
     let showsDivider: Bool
-    let onOpen: (LineStop) -> Void
+    let onDepart: @MainActor (LineStop) -> Void
+    let onLeave: @MainActor (String, LineStop) async -> Bool
+    let onOpenPage: @MainActor (String) -> Void
     @Environment(\.locale) private var locale
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
@@ -96,8 +116,15 @@ struct StationLineRow: View {
             header
             if isOpen {
                 VStack(spacing: Space.pt10) {
-                    towards
-                    LineStretchView(lineID: line.id, color: line.color, stretch: $line.stretch, onOpen: onOpen)
+                    if !line.stretch.isLoop {
+                        towards
+                    }
+                    LineStretchView(
+                        lineID: line.id, color: line.color, stretch: $line.stretch, onDepart: onDepart, onLeave: leave
+                    )
+                    JRButton(title: "全駅と地図を見る", icon: .line, kind: .secondary, action: openPage)
+                        .accessibilityLabel(Text("全駅と地図を見る、\(name)"))
+                        .accessibilityIdentifier("station.line.\(line.id).page")
                 }
                 .padding(.horizontal, Space.pt12)
                 .padding(.bottom, Space.pt14)
@@ -163,6 +190,15 @@ struct StationLineRow: View {
             isOpen.toggle()
         }
     }
+
+    func openPage() {
+        guard !line.stretch.isLeaving else { return }
+        onOpenPage(line.id)
+    }
+
+    func leave(for stop: LineStop) async -> Bool {
+        await onLeave(line.id, stop)
+    }
 }
 
 struct LineEnd: View {
@@ -210,7 +246,7 @@ struct LineDirections: View {
             lines: .constant(StationSample.lines),
             otherLines: StationFacts.otherLines(StationSample.kyoto.otherLines),
             open: ["jr-kyoto"],
-            onOpen: { _ in }
+            actions: .none
         )
     }
 }

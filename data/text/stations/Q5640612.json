@@ -2,7 +2,7 @@
  "station_id": "Q5640612",
  "name_ja": "白馬大池駅",
  "town": "Q1204497",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,5 +211,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "白馬大池駅",
+  "kana": "はくばおおいけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千国街道と小谷3カ村の歴史",
+   "en": "History of an Old Mountain Road and Three Otari Villages",
+   "quotes": [
+    "信濃国と越後国を結ぶ千国街道の経由地となる。",
+    "1889年（明治22年）4月1日 - 町村制の施行により、北安曇郡南小谷村、中土村、北小谷村が発足。3村は通称「小谷3カ村」と呼ばれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "白馬大池駅の周辺は、中世から信濃国と越後国を結ぶ千国街道の経由地であった。江戸時代には千国宿に松本藩の千国番所が置かれ、警備や取締りが行われた。",
+   "en": "The area around Hakuba-Ōike Station was a waypoint on an old mountain road linking the former provinces of the Shinano and Echigo regions during the medieval period. In the Edo period, a checkpoint run by the Matsumoto domain was set up at the Chikuni post town, where security and controls were enforced.",
+   "quotes": [
+    "信濃国と越後国を結ぶ千国街道の経由地となる。",
+    "江戸時代 - 千国街道の宿場町である千国宿に松本藩の千国番所が置かれ、警備や取締りが行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "白馬大池駅は長野県北安曇郡小谷村にあるJR東日本大糸線の駅である。山と川に挟まれた立地にあり、住宅はほとんどない。",
+   "en": "Hakuba-Ōike Station is a station on the JR East Ōito Line in Otari, Nagano Prefecture. It sits between mountains and a river, and has almost no houses nearby.",
+   "quotes": [
+    "白馬大池駅（はくばおおいけえき）は、長野県北安曇郡小谷村大字千国にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "山と川に挟まれた立地にあり、住宅はほとんどない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託",
+    "reading": null,
+    "term_en": "Simplified commissioned ticketing",
+    "ja": "簡易委託は、地元が請け負って乗車券の発売を続ける方式である。",
+    "en": "Simplified commissioned ticketing is a system in which a local party contracts to keep selling train tickets.",
+    "quotes": [
+     "地元請負の簡易委託によって乗車券の発売を継続。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白馬大池駅",
+    111031401
+   ],
+   [
+    "小谷村",
+    112198751
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小谷村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%B0%B7%E6%9D%91",
+    "revision": 112198751,
+    "revision_time": "2026-12-18T09:09:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E8%B0%B7%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204497",
+    "chars": 846
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "仮乗降場",
+     "text": "仮乗降場は、白馬大池駅が1947年に開業した際の名称である。",
+     "quotes": [
+      "1947年（昭和22年）12月1日：国鉄の川内下仮乗降場として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

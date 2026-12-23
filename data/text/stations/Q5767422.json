@@ -2,7 +2,7 @@
  "station_id": "Q5767422",
  "name_ja": "日野春駅",
  "town": "Q825272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,108 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日野春駅",
+  "kana": "ひのはるえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中央本線開通と信玄公旗掛松事件",
+   "en": "Chūō Main Line opening and the Shingen-kō Hatakakematsu incident",
+   "quotes": [
+    "明治の終わりに中央本線が開通した。その際日本で初めての公害訴訟となる、信玄公旗掛松事件が起こった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "日野春駅の周辺は、古代には逸見筋と呼ばれ良馬の産地として知られた地域に属していた。明治の終わりに中央本線が開通した際には、信玄公旗掛松事件が起こった。",
+   "en": "The area around Hinoharu Station belonged in ancient times to a district known as a source of fine horses. At the end of the Meiji era, when the Chūō Main Line opened, the Shingen-kō Hatakakematsu incident occurred.",
+   "quotes": [
+    "当市の大部分の区域はかつて、甲斐国巨摩郡逸見筋（へみすじ）に属していた。",
+    "逸見の地は古代より良馬の産地として知られており、逸見牧（へみのまき）と呼ばれる牧が存在していた。",
+    "明治の終わりに中央本線が開通した。その際日本で初めての公害訴訟となる、信玄公旗掛松事件が起こった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "日野春駅は山梨県北杜市長坂町富岡にあり、東日本旅客鉄道（JR東日本）中央本線の駅である。駅前の通りに沿って人家が散在し、駅の北東300メートルほどにはオオムラサキ自然公園がある。",
+   "en": "Hinoharu Station is in Tomioka, Nagasaka Town, Hokuto, Yamanashi Prefecture. It is a station on the Chūō Main Line operated by JR East. Houses are scattered along the street in front of the station, and about 300 meters northeast of the station is a nature park.",
+   "quotes": [
+    "日野春駅（ひのはるえき）は、山梨県北杜市長坂町富岡にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "駅前の通りに沿って人家が散在する。",
+    "駅の北東300メートルほどのところには北杜市オオムラサキセンターを中心に、オオムラサキを観察するための施設などが整備されたオオムラサキ自然公園があり、駅前からオオムラサキ自然観察歩道（遊歩百選に選定）がのびている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "峡北",
+    "reading": null,
+    "term_en": "northern gorge area",
+    "ja": "甲斐（峡）の北部という意味で、北巨摩郡と韮崎市の総称として広く用いられた名称である。",
+    "en": "Meaning the northern part of the former province, a name widely used collectively for a northern district and Nirasaki.",
+    "quotes": [
+     "「甲斐（峡）の北部」という意味の「峡北」という言葉が使われるようになる。",
+     "峡北という名称は北杜市成立まで、北巨摩郡と韮崎市の総称として広く用いられた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日野春駅",
+    110762695
+   ],
+   [
+    "北杜市",
+    112163799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北杜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%9C%E5%B8%82",
+    "revision": 112163799,
+    "revision_time": "2026-12-15T15:38:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E6%9D%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q825272",
+    "chars": 1113
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "給水駅",
+     "text": "蒸気機関車の給水をする駅である。",
+     "quotes": [
+      "かつては蒸気機関車の給水をする駅として重要な役割を有していた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

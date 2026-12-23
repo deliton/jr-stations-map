@@ -2,7 +2,7 @@
  "station_id": "Q4207615",
  "name_ja": "高松町駅",
  "town": "Q496431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -104,7 +104,100 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Takamatsuchō Station is a station on the Sakai Line of JR West in Sakaiminato, Tottori Prefecture. As the nickname for each station on the Sakai Line, this station is named \"Sunekosuri Station\"."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "すねこすり駅",
+    "en": "Suneko Suri Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Takamatsuchō Station is a station on the Sakai Line of JR West in Sakaiminato, Tottori Prefecture. As the nickname for the stations on the Sakai Line, this station is named \"Suneko Suri Station\"."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高松町駅",
+  "kana": "たかまつちょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある境港市は、古くは夜見島と呼ばれていた。江戸時代には鳥取藩の御番所が置かれ、安来の鉄を諸国に分配する千石船の往来で賑わった。",
+   "en": "Sakaiminato, the city where the station is located, was once called by the name of a local island. In the Edo period, a Tottori domain checkpoint office was set up there, and the traffic of thousand-koku ships carrying Yasugi iron to other provinces made the town bustle.",
+   "quotes": [
+    "古くは夜見島と呼ばれていた。",
+    "江戸時代には早くから鳥取藩の御番所が置かれ、文化年間以降は御廻米役所や鉄山融通会所も設けられ、安来の鉄を諸国に分配する千石船の往来で賑わった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "高松町駅は境港市にあるJR西日本境線の駅である。駅周辺には夢みなと公園があり、そこは山陰・夢みなと博覧会の会場跡地である。",
+   "en": "Takamatsuchō Station is a station on the Sakai Line of JR West in Sakaiminato. Nearby is a park, which is the former venue site of a regional expo.",
+   "quotes": [
+    "高松町駅（たかまつちょうえき）は、鳥取県境港市高松町字五輪松にある、西日本旅客鉄道（JR西日本）境線の駅である。",
+    "夢みなと公園（山陰・夢みなと博覧会の会場跡地である）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高松町駅",
+    111703871
+   ],
+   [
+    "境港市",
+    112204339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "境港市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B8%AF%E5%B8%82",
+    "revision": 112204339,
+    "revision_time": "2026-12-18T17:53:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A2%83%E6%B8%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～平安時代",
+     "歴史 / 室町時代～戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 境港町発足",
+     "歴史 / 境港市発足",
+     "歴史 / 近年のエピソード"
+    ],
+    "qid": "Q496431",
+    "chars": 1212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "夜見島と呼ばれた境港市の歴史",
+     "quotes": [
+      "古くは夜見島と呼ばれていた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

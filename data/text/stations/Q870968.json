@@ -2,7 +2,7 @@
  "station_id": "Q870968",
  "name_ja": "吉原駅",
  "town": "Q328613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -335,5 +335,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "吉原駅",
+  "kana": "よしわらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "吉原駅は、吉原宿として栄えた市街地から離れた富士郡鈴川村に設置された駅である。富士市域は常に水害に見舞われてきた地であり、吉原宿は近世に複数回の移転を強いられた。",
+   "en": "Yoshiwara Station was built in a village far from the old post town that flourished as Yoshiwara. The Fuji area has always been struck by floods, and the post town was forced to relocate several times in the early modern period.",
+   "quotes": [
+    "吉原宿として栄えた市街地から離れた富士郡鈴川村に設置され、当初は鈴川駅（すずかわえき）と称していた。",
+    "一方で常に水害に見舞われてきた地でもあり、吉原宿は近世に複数回の移転を強いられた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "今の駅舎は2代目で、1970年に改築された。JR東海道本線と岳南電車岳南鉄道線の2路線が乗り入れている。駅前は工場が目立つ程度で閑散としている。",
+   "en": "The current station building is the second, rebuilt in 1970. Two lines run through the station: the JR Tōkaidō Main Line and a private railway line. The area in front of the station is quiet, with factories being the main thing to stand out.",
+   "quotes": [
+    "1970年（昭和45年）10月20日：2代目の駅舎に改築。",
+    "JR東海道本線と岳南電車岳南鉄道線の2路線が乗り入れている。",
+    "市街地からは離れており、駅前は工場が目立つ程度で閑散としている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1970,
+   "quote": "1970年（昭和45年）10月20日：2代目の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉原駅",
+    111894925
+   ],
+   [
+    "富士市",
+    112200399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82",
+    "revision": 112200399,
+    "revision_time": "2026-12-18T11:37:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 民俗学",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 旧・富士市",
+     "歴史 / 沿革 / 吉原市",
+     "歴史 / 沿革 / 鷹岡町",
+     "歴史 / 沿革 / 富士川町",
+     "歴史 / 沿革 / 岳南合併以降",
+     "歴史 / 沿革 / 新・富士市"
+    ],
+    "qid": "Q328613",
+    "chars": 2885
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鈴川駅から吉原駅への改称と水害に悩まされた地",
+     "quotes": [
+      "現在の東海道本線にあたる官設鉄道の国府津 - 静岡間の開通と同時に開業した、静岡県東部で最も古い駅の一つである。",
+      "吉原宿として栄えた市街地から離れた富士郡鈴川村に設置され、当初は鈴川駅（すずかわえき）と称していた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "鈴川駅",
+     "text": "吉原駅が1956年に改称されるまでの駅名であり、富士郡鈴川村に設置されていた。",
+     "quotes": [
+      "吉原駅が1956年に改称されるまでの駅名"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

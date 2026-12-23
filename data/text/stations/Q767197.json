@@ -2,7 +2,7 @@
  "station_id": "Q767197",
  "name_ja": "新岩国駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,5 +200,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新岩国駅",
+  "kana": "しんいわくにえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽新幹線の駅として開業",
+   "en": "Opened as a San'yō Shinkansen station",
+   "quotes": [
+    "1975年（昭和50年）3月10日：山陽新幹線の岡山駅 - 博多駅間延伸により、日本国有鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新岩国駅の周辺は、長大なトンネルに挟まれた岩国市西部・御庄地区の盆地である。田畑が広がる広大な土地であることから、用地買収が容易に行え、保守基地の設置が可能である場所として駅の設置が決定された。",
+   "en": "The area around Shin-Iwakuni Station is a basin in the western part of Iwakuni, surrounded by long tunnels. Because it is a vast expanse of fields and farmland, land acquisition was easy, so the station was decided upon as a place where a maintenance base could be set up.",
+   "quotes": [
+    "長大なトンネルに挟まれた岩国市西部・御庄地区の盆地の中に所在する。",
+    "当駅新設の場合、乗降客が少なくなるという点が問題となったが、田畑が広がる広大な土地であることから用地買収が容易に行え、運行上必要な保守基地の設置が可能である点を考慮し、決定された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新岩国駅は岩国市御庄にあり、西日本旅客鉄道の山陽新幹線の駅である。",
+   "en": "Shin-Iwakuni Station is located in Iwakuni and is a station on JR West's San'yō Shinkansen.",
+   "quotes": [
+    "新岩国駅（しんいわくにえき）は、山口県岩国市御庄にある、西日本旅客鉄道（JR西日本）山陽新幹線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新岩国駅",
+    111403929
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "御庄",
+     "en": "Miho"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Shin-Iwakuni Station is a basin in the Miho district of western Iwakuni City, between long tunnels. Because it is a wide area of fields that makes land purchase easy and allows a maintenance base to be built, the station was decided on for this site."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Shin-Iwakuni Station is in Miho, Iwakuni City, and is a station on JR West's San'yō Shinkansen."
+   }
+  ]
+ },
+ "retranslated": 2
 }

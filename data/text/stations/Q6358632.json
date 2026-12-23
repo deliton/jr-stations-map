@@ -2,7 +2,7 @@
  "station_id": "Q6358632",
  "name_ja": "神山駅",
  "town": "Q390466",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,5 +146,114 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "神山駅",
+  "kana": "かみやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "神山信号場から駅への昇格",
+   "en": "Kamiyama Signal Box Upgraded to Station",
+   "quotes": [
+    "1944年（昭和19年）9月28日：神山信号場として開設。",
+    "1955年（昭和30年）1月20日：駅に昇格し、神山駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "神山駅の周辺は、1944年に神山信号場として開設された場所である。1955年に駅に昇格し、神山駅が開業した。",
+   "en": "The area around Kamiyama Station is where Kamiyama Signal Box opened in 1944. In 1955 it was upgraded to a station, and Kamiyama Station opened.",
+   "quotes": [
+    "1944年（昭和19年）9月28日：神山信号場として開設。",
+    "1955年（昭和30年）1月20日：駅に昇格し、神山駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "神山駅は新潟県阿賀野市にある、JR東日本羽越本線の駅である。沿道には農家などの住宅が立ち並び、駅の北側は水田となっている。",
+   "en": "Kamiyama Station is a station on the Uetsu Main Line, operated by JR East, in Agano, Niigata Prefecture. Farmhouses and other homes line the road along the station, and rice paddies spread out to the north of the station.",
+   "quotes": [
+    "神山駅（かみやまえき）は、新潟県阿賀野市船居（ふない）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "沿道には農家などの住宅が立ち並ぶ。駅の北側は水田となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "車掌車",
+    "reading": null,
+    "term_en": "guard's van",
+    "ja": "車掌車は、1970年に突風で転覆した貨物列車に連結されていた車両である。",
+    "en": "A guard's van is a vehicle that was attached to a freight train that overturned in a strong gust of wind in 1970.",
+    "quotes": [
+     "1970年（昭和45年）2月5日：駅構内で突風により、貨物列車の車掌車が転覆。車掌車にいた列車掛2人が負傷。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神山駅",
+    108408428
+   ],
+   [
+    "阿賀野市",
+    112197917
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿賀野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82",
+    "revision": 112197917,
+    "revision_time": "2026-12-18T08:13:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q390466",
+    "chars": 368
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場は、神山駅が1944年に開設された際の名称である。",
+     "quotes": [
+      "1944年（昭和19年）9月28日：神山信号場として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人化",
+     "text": "無人化は、1972年に手荷物および小荷物の取り扱いを廃止した際に行われた措置である。",
+     "quotes": [
+      "1972年（昭和47年）9月1日：手荷物および小荷物の取り扱いを廃止。無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

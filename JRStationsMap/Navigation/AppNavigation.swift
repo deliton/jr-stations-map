@@ -23,6 +23,7 @@ struct RouteScreen: View {
     var body: some View {
         switch route {
         case .station(let id): StationScreen(id: id)
+        case .nearby(let id): StationScreen(id: id, section: Segment.explore.id)
         case .place(let id): PlaceScreen(id: id)
         case .line(let id): LineScreen(id: id)
         case .credits: CreditsScreen()

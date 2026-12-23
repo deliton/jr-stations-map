@@ -2,7 +2,7 @@
  "station_id": "Q5366259",
  "name_ja": "竜野駅",
  "town": "Q877190",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -348,5 +348,87 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "竜野駅",
+  "kana": "たつのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮駅での開業と現在地への移転",
+   "en": "Opened at a Temporary Station, Moved to Current Site",
+   "quotes": [
+    "しかしながら、揖保川を渡る鉄橋の工事が大幅に遅れていたため、川の東側に仮駅を設置し、営業開始。",
+    "翌年に有年駅まで路線が延伸されると同時に、現在の場所へ移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、揖保川沿いに出雲街道が通る交通の要衝である。駅はたつの市の中心市街から約5km離れており、旧山陽道の正條宿に近い地に位置している。",
+   "en": "The area around the station is a key transport hub, where an old road runs along a river. The station is about 5 km from the city's central urban area and sits near a former post town on an old highway.",
+   "quotes": [
+    "龍野の地は揖保川沿いに出雲街道が通る交通の要衝で、中世には赤松氏の本拠地である城山城があった。",
+    "たつの市の中心市街からは約5km離れており、旧山陽道の正條宿に近い地に位置している。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "竜野駅は兵庫県たつの市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅前の兵庫県道120号線沿いの「竜野駅」停留所には、たつの市コミュニティバスの路線が発着する。",
+   "en": "Tatsuno Station is a station on the San’yō Main Line in Tatsuno, Hyōgo Prefecture, operated by JR West. Community bus routes depart from and arrive at the Tatsuno Station bus stop on Prefectural Route 120, next to the station.",
+   "quotes": [
+    "竜野駅（たつのえき）は、兵庫県たつの市揖保川町黍田にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅前を通る兵庫県道120号線沿いに「竜野駅」停留所があり、たつの市コミュニティバスの路線が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竜野駅",
+    110792296
+   ],
+   [
+    "たつの市",
+    112203954
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "たつの市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82",
+    "revision": 112203954,
+    "revision_time": "2026-12-18T17:06:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%9F%E3%81%A4%E3%81%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / たつの市誕生前"
+    ],
+    "qid": "Q877190",
+    "chars": 812
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2025,
+     "quote": "2025年（令和7年）5月31日：新駅舎の併用を開始。"
+    }
+   }
+  ]
+ }
 }

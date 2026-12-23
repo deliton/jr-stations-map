@@ -2,7 +2,7 @@
  "town_id": "Q1357085",
  "name_ja": "当麻町",
  "name_en": "Toma",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,14 +74,14 @@
   {
    "year": 1900,
    "ja": "上川郡永山村から分村し、當麻村が誕生する",
-   "en": null,
+   "en": "Split off from Nagayama Village, Tōma Village is formed.",
    "quote": "1900年 : 上川郡永山村（現旭川市永山）から分村、當麻村（とうま）が誕生",
    "source": "S2"
   },
   {
    "year": 1958,
    "ja": "当麻村に改称し、即日町制を施行して当麻町となる",
-   "en": null,
+   "en": "Renamed Tōma Village, it gains town status the same day and becomes Toma Town.",
    "quote": "1958年 : 当麻村に改称・即日町制、当麻町",
    "source": "S2"
   }
@@ -89,11 +89,13 @@
  "highlights": [
   {
    "ja": "当麻の地名は、アイヌ語の「トオマ」（湿地の多いところ）に由来するとされる。",
-   "en": "The place name Tōma is said to derive from an Ainu word meaning marshy place.",
+   "en": "The place name Toma is said to derive from an Ainu word meaning a place with many marshes",
    "quotes": [
     "地名は、アイヌ語の「トオマ」（湿地の多いところ）からとされる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "当麻の地名の由来",
+   "title_en": "Origin of the place name Toma"
   },
   {
    "ja": "1893年に屯田兵400戸が入植した。",
@@ -101,7 +103,9 @@
    "quotes": [
     "1893年（明治26年） : 屯田兵400戸が入植"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1893年の屯田兵入植",
+   "title_en": "1893 arrival of military colonists"
   },
   {
    "ja": "1957年に当麻鍾乳洞が発見された。",
@@ -109,7 +113,9 @@
    "quotes": [
     "1957年（昭和32年） : 当麻鍾乳洞が発見される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1957年の当麻鍾乳洞の発見",
+   "title_en": "The discovery of a limestone cave in 1957"
   },
   {
    "ja": "1984年にでんすけすいかの生産が始まった。",
@@ -117,7 +123,9 @@
    "quotes": [
     "1984年（昭和59年） : でんすけすいかの生産開始"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1984年のでんすけすいかの生産開始",
+   "title_en": "1984 start of watermelon production"
   }
  ],
  "dropped": [
@@ -138,7 +146,36 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Renamed Tōma Village, town status is granted the same day and it becomes Toma Town"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "當麻村",
+    "en": "Tōma Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "当麻村",
+    "en": "Tōma Village"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Splits off from a village and Tōma Village is born"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Renamed Tōma Village, and on the same day adopts town status to become Toma Town"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

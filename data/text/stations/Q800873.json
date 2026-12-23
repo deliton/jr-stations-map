@@ -2,7 +2,7 @@
  "station_id": "Q800873",
  "name_ja": "浜松町駅",
  "town": "Q11558878",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -579,5 +579,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "浜松町駅",
+  "kana": "はままつちょうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "周辺は江戸時代に大久保忠朝の屋敷と藩邸・御鷹場・鉄砲訓練場が置かれた地である。明治末期には隅田川口改良工事で浚渫された土砂を使って海岸地区の埋め立てが始まった。",
+   "en": "The area was home in the Edo period to a Lord Ōkubo's residence and domain estate, a falconry ground, and a musket training ground. In the late Meiji period, reclamation of the Kaigan district began using soil dredged during the Sumidagawa estuary improvement works.",
+   "quotes": [
+    "1678年（延宝6年） - 老中・大久保忠朝が芝金杉の地（現在の海岸一丁目）を拝領し、屋敷を構える。幕末までの間に、この屋敷の周辺に藩邸・御鷹場・鉄砲訓練場が置かれた。",
+    "明治末期 - 隅田川口改良工事が始まり、そのとき浚渫された土砂を使って海岸地区の埋め立てが開始される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は東京都港区にあり、東日本旅客鉄道（JR東日本）の駅である。周辺は大企業から中小企業のオフィスが建ち並ぶ都内有数のオフィス街である。",
+   "en": "The station is in Minato Ward, Tokyo, and is a station of JR East. The surrounding area is one of the leading office districts in the capital, with offices of large and small companies lined up.",
+   "quotes": [
+    "浜松町駅（はままつちょうえき）は、東京都港区にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "周辺は大企業から中小企業のオフィスが建ち並ぶ都内有数のオフィス街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜松町駅",
+    111580347
+   ],
+   [
+    "海岸 (東京都港区)",
+    109037802
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海岸 (東京都港区)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%B2%B8_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29",
+    "revision": 109037802,
+    "revision_time": "2026-04-04T22:51:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E5%B2%B8+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11558878",
+    "chars": 1058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と高架鉄道の建設",
+     "quotes": [
+      "この間を連絡する高架鉄道の建設が行われることになった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "大汐線",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1984,
+     "quote": "3月：国鉄浜松町駅に橋上駅舎が設置される。"
+    }
+   }
+  ]
+ }
 }

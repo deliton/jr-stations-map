@@ -2,7 +2,7 @@
  "town_id": "Q496319",
  "name_ja": "橿原市",
  "name_en": "Kashihara",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -55,7 +55,7 @@
   {
    "year": 1956,
    "ja": "高市郡八木町・今井町・畝傍町・真菅村・鴨公村・磯城郡耳成村が合併して橿原市が発足する",
-   "en": "Yagi Town, Imai Town, Unebi Town and other villages merge to form Kashihara City.",
+   "en": "Three towns and three villages merge to form Kashihara.",
    "quote": "1956年（昭和31年）2月11日 - 高市郡八木町・今井町・畝傍町・真菅村・鴨公村・磯城郡耳成村が合併して発足。",
    "source": "S2"
   }
@@ -67,7 +67,9 @@
    "quotes": [
     "694年に持統天皇により日本最初の都城である藤原京が造営され、都が平城京に移転するまで16年存続した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "藤原京の造営と存続",
+   "title_en": "Construction and survival of the former capital"
   },
   {
    "ja": "戦国時代に今井町が一向宗の布教拠点として環濠城塞都市化し、織田信長軍と闘ったが武装解除されたものの検断権を許されて自治都市として発展し、『海の堺・陸の今井』と称された。",
@@ -75,15 +77,19 @@
    "quotes": [
     "戦国時代には今井町が一向宗の布教拠点として環濠城塞都市化し、織田信長軍と闘ったが武装解除されたものの検断権を許されて自治都市として発展し、『海の堺・陸の今井』と称された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "今井町の自治都市化",
+   "title_en": "The town's transition to self-governing city status"
   },
   {
    "ja": "神武東征の際、大和の国津神が神武天皇に抵抗したが、片居または片立で破り、大軍が満みていたので、磐余と名付けた。",
-   "en": "During the eastern expedition of the legendary first emperor, the local earthly deities of Yamato resisted him, but he defeated them at Katai or Katatachi. Because his great army filled the area, he named the place Iware.",
+   "en": "During Emperor Jimmu's eastward expedition, the earthly deities of Yamato resisted him, but he defeated them at Katai or Katatachi. Because a great army filled the area, he named it Iware.",
    "quotes": [
     "神武東征の際、大和には多くの国津神がいて、神武天皇に抵抗したが、片居（かたい）または片立（かたたち）で破り、大軍が満（いわ）みていたので、改めて磐余（いわれ）と名付けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "高度経済成長期に橿原市は大阪市や京都市、奈良市などのベッドタウンとして人口流入が続いた。",
@@ -91,9 +97,26 @@
    "quotes": [
     "高度経済成長期には大阪市や京都市、奈良市などのベッドタウンとして人口流入が続いた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "橿原市とベッドタウン化",
+   "title_en": "Kashihara and its growth as a bedroom town"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "During the Sengoku period the town became a moated fortified city as a base for the Ikkō sect's preaching, and it fought Oda Nobunaga's forces. After it gave up its weapons, it was allowed to keep the right of law enforcement and grew as a self-governing city, known as a city of the sea and a town of the land."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "神武東征と磐余の名の由来"
+  }
+ ],
+ "retranslated": 2
 }

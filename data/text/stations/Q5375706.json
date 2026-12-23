@@ -2,7 +2,7 @@
  "station_id": "Q5375706",
  "name_ja": "中福良駅",
  "town": "Q55532345",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,5 +90,81 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中福良駅",
+  "kana": "なかふくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鹿児島本線の開通と嘉例川駅の設置",
+   "en": "Opening of the Kagoshima Main Line and Establishment of Kareigawa Station",
+   "quotes": [
+    "1903年（明治36年）に鹿児島本線（のちの肥薩線）の国分駅（のちの隼人駅）から横川駅（のちの大隅横川駅）までの区間が開通し、字域内には嘉例川駅が設置された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中福良駅",
+    101147820
+   ],
+   [
+    "隼人町嘉例川",
+    99451555
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "隼人町嘉例川",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9A%BC%E4%BA%BA%E7%94%BA%E5%98%89%E4%BE%8B%E5%B7%9D",
+    "revision": 99451555,
+    "revision_time": "2024-02-29T16:05:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9A%BC%E4%BA%BA%E7%94%BA%E5%98%89%E4%BE%8B%E5%B7%9D&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 嘉例川の初見から近世",
+     "歴史 / 町村制施行以後"
+    ],
+    "qid": "Q55532345",
+    "chars": 877
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "嘉例川は鎌倉時代に大隅国桑西郷のうちであった地域である。明治以降は西襲山村の大字として、村の一部であった。",
+     "quotes": [
+      "嘉例川という地名は鎌倉時代の建治2年の大隅国在庁石築地役配符に「加礼川七段内七寸＜二反半同人（弥勒寺執当慶弁）,二反半修理執行兼禅＞」という記述が初見であり、大隅国桑西郷のうちであった。",
+      "それに伴い、それまでの嘉例川村は西襲山村の大字「嘉例川」となった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "中福良駅は霧島市隼人町嘉例川にあり、九州旅客鉄道肥薩線の駅である。駅周辺には霧島市立中福良小学校や日枝神社などがある。",
+     "quotes": [
+      "中福良駅（なかふくらえき）は、鹿児島県霧島市隼人町嘉例川にある、九州旅客鉄道（JR九州）肥薩線の駅である。",
+      "霧島市立中福良小学校",
+      "日枝神社"
+     ]
+    }
+   }
+  ]
+ }
 }

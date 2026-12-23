@@ -2,7 +2,7 @@
  "station_id": "Q5353481",
  "name_ja": "柏崎駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -401,5 +401,122 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "柏崎駅",
+  "kana": "かしわざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "柏崎駅は東日本旅客鉄道（JR東日本）と日本貨物鉄道（JR貨物）の駅である。新潟県柏崎市の代表駅で、中心市街地の南側に位置している。",
+   "en": "Kashiwazaki Station is a station of JR East and Japan Freight Railway (JR Freight). It is the main station of Kashiwazaki in Niigata Prefecture and is located on the south side of the central urban area.",
+   "quotes": [
+    "柏崎駅（かしわざきえき）は、新潟県柏崎市駅前一丁目にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）の駅である。",
+    "新潟県柏崎市の代表駅 で、中心市街地の南側に位置している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "越後鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "1912年に柏崎駅が開業し、同社線が石地駅まで開通した鉄道会社である。",
+    "en": "A railway company. In 1912 Kashiwazaki Station opened, and the company's own line was extended to Ishiji Station.",
+    "quotes": [
+     "1912年（大正元年）11月11日：越後鉄道の柏崎駅が開業し、同社線が石地駅まで開通。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "西山油田",
+    "reading": null,
+    "term_en": "",
+    "ja": "1890年に発見された油田である。",
+    "en": "An oil field discovered in 1890.",
+    "quotes": [
+     "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1967,
+   "quote": "1967年（昭和42年）10月6日：現駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柏崎駅",
+    111941067
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北越鉄道の開設と洪水に悩まされた地",
+     "quotes": [
+      "駅の設置は土地の寄付により、枇杷島村大字道楽神に決定されたが、低湿な地であり戦後まで洪水に悩まされた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "柏崎駅の周辺は、江戸時代には高田藩領や椎谷藩領の一部であった。明治期には西山油田の発見により石油の街として発展した。",
+     "quotes": [
+      "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "北越鉄道",
+     "text": "開設当初に柏崎駅の運営を行っていた鉄道会社である。",
+     "quotes": [
+      "駅の開設は1897年（明治30年）である。開設当初は北越鉄道の運営であり、柿崎方面からの終着駅だった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

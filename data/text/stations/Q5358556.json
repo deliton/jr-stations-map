@@ -2,7 +2,7 @@
  "station_id": "Q5358556",
  "name_ja": "松橋駅",
  "town": "Q782825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -333,5 +333,97 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松橋駅",
+  "kana": "まつばせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "松葉の瀬戸から松橋への改名",
+   "en": "Renaming from Pine Needle Seto to Matsubase",
+   "quotes": [
+    "古くは「松葉の瀬戸」や「松馳」と読まれていた。",
+    "この地が大野川を徒渉したところで後に橋が架かり、今の「松橋」に改名したという。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "松橋駅の周りは、不知火海と有明海が海峡で繋がっていた頃に「松葉の瀬戸」と呼ばれた地である。大野川を徒渉する地点に後に橋が架かり、今の松橋の名になったという。",
+   "en": "The area around Matsubase Station was once called the Pine Needle Seto, when a strait linked the sea with the Ariake Sea. Where people waded across a river, a bridge was later built, and it gave the place its present name, Matsubase.",
+   "quotes": [
+    "不知火海と有明海は海峡で繋がっていた。",
+    "この海峡は古くから「松葉の瀬戸」と言われ、いつしか「まつばせ」になり「松馳」と記された。",
+    "この地が大野川を徒渉したところで後に橋が架かり、今の「松橋」に改名したという。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "松橋駅は宇城市にあり、九州旅客鉄道（JR九州）鹿児島本線の駅である。駅周辺は西側が田畑と住宅が混在し、東側が松橋市街地を形成している。",
+   "en": "Matsubase Station is in Uki City and is a station on the Kagoshima Main Line operated by JR Kyushu. Around the station, fields and houses are mixed on the west side, and on the east side the Matsubase urban area has formed.",
+   "quotes": [
+    "松橋駅（まつばせえき）は、熊本県宇城市不知火町御領にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "西側は田畑と住宅が混在しているが、駅舎のある東側は松橋市街地を形成している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2016,
+   "quote": "10月1日：新駅舎（橋上駅舎）完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松橋駅",
+    111871921
+   ],
+   [
+    "宇城市",
+    112228022
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9F%8E%E5%B8%82",
+    "revision": 112228022,
+    "revision_time": "2026-12-20T13:58:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政界",
+     "歴史 / 主な出来事",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q782825",
+    "chars": 1596
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "松馳",
+     "text": "「松葉の瀬戸」が「まつばせ」になった後に「松馳」と記された表記である。",
+     "quotes": [
+      "この海峡は古くから「松葉の瀬戸」と言われ、いつしか「まつばせ」になり「松馳」と記された。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

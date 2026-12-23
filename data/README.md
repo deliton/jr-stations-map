@@ -15,7 +15,9 @@ These files are the source of the database the app ships (`JRStationsMap/Station
 | `admin.json` | The municipality each station stands in: its code, prefecture, municipality and, in a designated city, ward | MLIT 国土数値情報 N03 行政区域 | CC BY 4.0 |
 | `interchanges.json` | Stations each station is an interchange with (P833, either direction), with their Japanese labels, plus the `interchanges` of `scripts/data/station_rules.json` (connections a JR company lists and Wikidata lacks, such as 高速神戸 and ハーバーランド at 神戸) | Wikidata, JR company station pages | CC0 1.0 |
 | `other_lines.json` | Other companies' lines at each station: a N02 station within 500 m with the same name or the name of one of its interchange stations, named after the Wikidata line item (see below) | MLIT 国土数値情報 N02 鉄道, Wikidata | CC BY 4.0, CC0 1.0 |
-| `line_shapes.json` | Track geometry per line at two zoom levels, Google encoded polylines | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
+| `line_shapes.json` | Track geometry per line for the Line screen, at two zoom levels (simplified to about 200 m and 20 m), Google encoded polylines | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
+| `line_tracks.json` | The track each line runs on, for the home map: level 0 (simplified to about 200 m), 10 (20 m) and 14 (1 m, cut into pieces of about 20 km with their bounding box and side-by-side lanes) | MLIT 国土数値情報 N02 鉄道 | CC BY 4.0 |
+| `station_pins.json` | Where the pin of each station stands on the home map: on the track of its line, or between the platforms of its lines, with the link that joins them (computed, see below) | MLIT 国土数値情報 N02 鉄道, Wikidata | CC BY 4.0 |
 | `photos.json` | Up to four photos per shown station (one for the others), in carousel order: thumbnail URLs, size, Japanese and English captions, author, license, link to the file page | Wikimedia Commons | per photo, see each entry |
 | `places.json` | Temples, shrines, castles, gardens, viewpoints, museums and places to eat near the shown stations: names, kana reading (P1814), coordinates, founding year, height, World Heritage, short description, city, official website. `source` says where each place comes from | Wikidata (`source` `wikidata`) and OpenStreetMap (`source` `openstreetmap`) | CC0 1.0 for Wikidata places, ODbL 1.0 for OpenStreetMap places |
 | `station_places.json` | Which places each shown station lists, with distance, walking time, the station to ride to and the rank on its list (computed, see below) | computed from Wikidata and OpenStreetMap | ODbL 1.0 |
@@ -47,6 +49,21 @@ Some JR stations have a Wikidata item that does not name their JR company as ope
 ## Freight and BRT stations
 
 Every station has a `service`: `passenger`, `freight` or `brt`. An open or suspended station that N02 does not list as a JR station of the same name within 500 m is looked up in Wikidata, in batches of 300. It is `freight` when it is a goods station (P31 Q55493) or 日本貨物鉄道 runs it (隅田川, 東京貨物ターミナル, 越中島貨物, 横浜羽沢, 東小倉), and `brt` when it is a bus stop (P31 Q953806; 盛, where JR East runs only the 大船渡線 BRT). A goods station that N02 lists (水沢) carries passengers and stays `passenger`. Freight and BRT stations are left out of every line's order like signal stations, are not built into the database and do not count as shown.
+
+## Tracks on the home map
+
+`scripts/data/tracks.py` writes `line_tracks.json` and `station_pins.json` from `lines.json`, `stations.json` and the N02 file. The refresh calls it; it also runs alone, without the network:
+
+```sh
+python3 scripts/data/tracks.py --data data --n02 N02-25_GML.zip
+```
+
+- **The rail graph** (`rails.py`): every N02 section is an edge between its two end points, and each platform is itself a section, cut in two at its middle. A dead end with another node at most 110 m away, which track reaches only by a detour of more than three times that gap, is a digitising gap and is closed with a straight piece (35 in N02-25, the longest that a line uses is 103 m at 津山). Nothing longer is drawn that N02 does not have.
+- **The route** (`routes.py`): a line runs from platform to platform in station order, along the cheapest path over the graph. Track under another line's name costs 1.6 times its length, so a line stays on its own track when it has one. Where a station has several platforms of the line, the choice is made over the whole line, and a change of platform costs 400 m. This replaces taking every section near the stations, which gave popular lines (湘南新宿ライン, 京浜東北線) pieces of other lines and left every line sticking out past its last station by half a platform. An official line also keeps its second tracks (上越線 between 水上 and 越後中里) when both of their ends meet the line; spurs that end nowhere are dropped.
+- **Where a line is hidden:** an official line gives way to the popular line that covers it (`covered_by`) on the track they share. What is left of it without a station of its own is dropped, so 東海道本線 does not show as a second line beside JR京都線.
+- **Pins** (`pins.py`): the pin stands on the track. With several platforms it stands in the middle of those within 200 m, and `link` runs from the pin to the nearest point of each platform that is 12 m or more away (84 stations, the farthest is the 京葉線 at 東京). A line that ends at a station ends at that same point. Station rows keep Wikidata's position; only the map pin moves. A station with no N02 platform of its name gets the nearest point of its line within 300 m.
+- **Lanes** (`lanes.py`): where two to four lines run on the same N02 track, level 14 gives each a lane (`start:lane`, from that vertex on, in line widths to the right of the drawing direction). The order follows the side each line leaves on, so lines cross as little as possible. The app turns a lane into metres for the zoom on screen.
+- **Known faults of the source:** in the 常紋トンネル (石北本線, 生田原 to 西留辺蘂) N02-25 has two alignments that cross without meeting, so about 200 m of one end stays loose. 窪川 to 若井 belongs to 土佐くろしお鉄道 and is not JR track, so 予土線 starts at 若井. 奥津軽いまべつ has only a Shinkansen platform, so 海峡線 passes it. 14 branch stations (新小平 to 国立, 尻手 to 鶴見 and others) are not reached by track of their own line. `tracks.py` prints every one of these stretches.
 
 ## Language
 

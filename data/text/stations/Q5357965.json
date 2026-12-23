@@ -2,7 +2,7 @@
  "station_id": "Q5357965",
  "name_ja": "柳井駅",
  "town": "Q819678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,7 +310,7 @@
   {
    "year": 1947,
    "ja": "昭和天皇の戦後巡幸で、お召し列車が5分間停車する",
-   "en": "The imperial train stops for five minutes during Emperor Shōwa's postwar tour",
+   "en": "During Emperor Showa's postwar tour, the imperial train stops for five minutes.",
    "quote": "1947年（昭和22年）12月5日：昭和天皇の戦後巡幸。お召し列車が5分間停車し、駅前奉迎が行われる。",
    "source": "S1"
   },
@@ -383,5 +383,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "柳井駅",
+  "kana": "やないえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "柳井駅は西日本旅客鉄道（JR西日本）山陽本線の駅であり、山口県柳井市にある。出口は北側にあり、南側へは地下道で連絡している。",
+   "en": "Yanai Station is a station on the San’yō Main Line operated by JR West, located in Yanai, Yamaguchi Prefecture. The exit is on the north side, and it connects to the south side by an underground passage.",
+   "quotes": [
+    "柳井駅（やないえき）は、山口県柳井市中央二丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "出口は北側にある。南側へは地下道で連絡している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柳井駅",
+    111809024
+   ],
+   [
+    "柳井市",
+    112225318
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柳井市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%B3%E4%BA%95%E5%B8%82",
+    "revision": 112225318,
+    "revision_time": "2026-12-20T10:06:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%B3%E4%BA%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 江戸時代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q819678",
+    "chars": 1070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "柳井駅周辺の歴史",
+     "quotes": [
+      "1897年（明治30年）9月25日：山陽鉄道広島駅 - 徳山駅間開通時に、柳井津駅（やないつえき）として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "柳井駅の周辺は、室町時代に瀬戸内海交易の港町として栄えた場所である。明治以降は商業都市として発展した。",
+     "quotes": [
+      "室町時代、瀬戸内海交易の港町として栄えた（柳井川沿いの柳井湊）。",
+      "明治維新後も商業都市として発展した。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

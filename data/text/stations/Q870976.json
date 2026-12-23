@@ -2,7 +2,7 @@
  "station_id": "Q870976",
  "name_ja": "枇杷島駅",
  "town": "Q502407",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -211,7 +211,7 @@
   {
    "year": 1891,
    "ja": "濃尾地震により本屋が全壊する。",
-   "en": null,
+   "en": "The station building is completely destroyed by the Nobi Earthquake.",
    "quote": "10月28日：濃尾地震により本屋が全壊する。",
    "source": "S1"
   },
@@ -295,5 +295,97 @@
    "item": "The main building is completely destroyed in the Nōbi earthquake."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "枇杷島駅",
+  "kana": "びわじまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "清洲駅として開業した枇杷島駅の歴史",
+   "en": "History of Biwajima Station, which opened as Kiyosu Station",
+   "quotes": [
+    "4月1日：清洲駅（初代）として、現在地から3.8km離れたところに開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は江戸時代に下小田井の市（枇杷島市場）が開設された地である。",
+   "en": "The area around the station is where the Shimokodai market (Biwajima market) was opened in the Edo period.",
+   "quotes": [
+    "1611年（慶長16年）下小田井の市（枇杷島市場）が開設される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "枇杷島駅は清須市にあり、JR東海とJR東海交通事業の駅である。JR東海の東海道本線と城北線が乗り入れる接続駅であり、城北線は当駅が終点である。",
+   "en": "Biwajima Station is in Kiyosu City and is a station of JR Central and its transport subsidiary. It is a junction where the Tōkaidō Main Line and a local line meet, and the local line ends here.",
+   "quotes": [
+    "枇杷島駅（びわじまえき）は、愛知県清須市西枇杷島町七畝割にある、東海旅客鉄道（JR東海）・JR東海交通事業（TKJ)の駅である。",
+    "JR東海の東海道本線とTKJの城北線が乗り入れる接続駅であり、後者は当駅が終点である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "清洲越し",
+    "reading": null,
+    "term_en": "Kiyosu relocation",
+    "ja": "清洲越しは、清須城の城下町がまるごと名古屋に移転することである。",
+    "en": "The Kiyosu relocation is the move of the entire castle town of Kiyosu Castle to Nagoya.",
+    "quotes": [
+     "1612年（慶長17年）徳川家康が清洲越しを行い、清須城の城下町がまるごと名古屋に移転する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）12月13日：橋上駅舎の使用を開始する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "枇杷島駅",
+    110832341
+   ],
+   [
+    "清須市",
+    112200867
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "清須市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E9%A0%88%E5%B8%82",
+    "revision": 112200867,
+    "revision_time": "2026-12-18T12:13:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%85%E9%A0%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 室町時代・安土桃山時代",
+     "歴史 / 戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 近代（明治時代）以降",
+     "歴史 / 現在の清須市"
+    ],
+    "qid": "Q502407",
+    "chars": 2335
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

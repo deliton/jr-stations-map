@@ -2,7 +2,7 @@
  "station_id": "Q106517998",
  "name_ja": "前潟駅",
  "town": "Q200077",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -164,5 +164,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "前潟駅",
+  "kana": "まえがたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "盛岡の現代に至る始まり",
+   "en": "Beginnings of Modern Morioka",
+   "quotes": [
+    "これが盛岡の現代に至る始まりである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "前潟駅は岩手県盛岡市にあり、JR東日本田沢湖線の駅である。駅の南側には商業施設があり、その南を雫石川が流れる。",
+   "en": "Maegata Station is in Morioka, Iwate Prefecture, and is a station on the JR East Tazawako Line. There is a commercial facility on the south side of the station, and a river flows to the south of that.",
+   "quotes": [
+    "前潟駅（まえがたえき）は、岩手県盛岡市上厨川前潟にある、東日本旅客鉄道（JR東日本）田沢湖線の駅である。",
+    "駅南側に商業施設があり、その南を雫石川が流れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "前潟駅",
+    108740968
+   ],
+   [
+    "盛岡市",
+    112191640
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "盛岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E5%B2%A1%E5%B8%82",
+    "revision": 112191640,
+    "revision_time": "2026-12-17T20:11:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9B%9B%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 旧石器時代 - 縄文時代",
+     "歴史 / 弥生時代 - 奈良時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 明治維新以降"
+    ],
+    "qid": "Q200077",
+    "chars": 6122
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "前潟駅がある盛岡市は、平安時代に征夷大将軍の坂上田村麻呂により志波城が築かれた地域である。",
+     "quotes": [
+      "平安時代の延暦年間、征夷大将軍・坂上田村麻呂により志波城が築かれた。"
+     ]
+    }
+   }
+  ]
+ }
 }

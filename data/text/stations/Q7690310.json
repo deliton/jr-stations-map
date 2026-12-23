@@ -2,7 +2,7 @@
  "station_id": "Q7690310",
  "name_ja": "田吉駅",
  "town": "Q204308",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -151,5 +151,106 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田吉駅",
+  "kana": "たよしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宮崎交通線の廃止後、国鉄が跡地を利用して日南線を開通させ、2代目駅が開業したが、1971年に廃止された。",
+   "en": "After the former local line was abolished, JNR used its site to open the Nichinan Line, and a second station opened there, but it was closed in 1971.",
+   "quotes": [
+    "翌1963年に日本国有鉄道（国鉄）が宮崎交通線の跡地を利用して日南線を開通させたのに伴い2代目駅が開業したが、利用客が少ないために1971年に廃止された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宮崎市にあるJR九州の駅で、所属線は日南線である。宮崎空港線は当駅が起点であり、周辺は住宅地・田園地帯となっている。",
+   "en": "This JR Kyushu station is in Miyazaki and its line is the Nichinan Line. The Miyazaki Kūkō Line starts here, and the surrounding area is residential with farmland.",
+   "quotes": [
+    "宮崎県宮崎市大字田吉にある、九州旅客鉄道（JR九州）の駅である。",
+    "なお、当駅の所属線は日南線である。",
+    "宮崎空港線は当駅が起点であるが全列車が南宮崎駅まで乗り入れており、大半の列車はさらに日豊本線に乗り入れて宮崎駅あるいはその以北に直通している。",
+    "周辺は航空法による開発規制のため、住宅地・田園地帯となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田吉駅",
+    111672297
+   ],
+   [
+    "宮崎市",
+    112228388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宮崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%B4%8E%E5%B8%82",
+    "revision": 112228388,
+    "revision_time": "2026-12-20T14:28:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%AE%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代",
+     "歴史 / 現代（第二次世界大戦後）"
+    ],
+    "qid": "Q204308",
+    "chars": 6039
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宮崎交通線の駅として開業した歴史",
+     "quotes": [
+      "当駅はもともと宮崎交通線の駅として1913年に開業したが、路線の廃止に伴い1962年に廃止された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "翌1963年に日本国有鉄道（国鉄）が宮崎交通線の跡地を利用して日南線を開通させたのに伴い2代目駅が開業したが、利用客が少ないために1971年に廃止された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR九州",
+     "text": "JR九州は九州旅客鉄道の略称である。",
+     "quotes": [
+      "宮崎県宮崎市大字田吉にある、九州旅客鉄道（JR九州）の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

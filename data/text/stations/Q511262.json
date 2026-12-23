@@ -2,7 +2,7 @@
  "station_id": "Q511262",
  "name_ja": "二宮駅",
  "town": "Q1354853",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -218,5 +218,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "二宮駅",
+  "kana": "にのみやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "二宮駅の周辺は、1902年に国鉄東海道本線の駅が開業した地である。1906年には当駅と秦野駅との間に湘南馬車鉄道が開通し、1945年には米軍戦闘機による機銃掃射の被害を受けた。",
+   "en": "The area around Ninomiya Station developed when a station on the JNR Tōkaidō Main Line opened there in 1902. In 1906, a horse-drawn tramway line opened between this station and the nearby station, and in 1945 the area was hit by machine-gun strafing from US fighter aircraft.",
+   "quotes": [
+    "1902年（明治35年）4月15日：国鉄東海道本線の駅として開業。旅客・貨物の取り扱いを開始。",
+    "1906年（明治39年）8月1日：当駅と秦野駅（現在の秦野駅とは別の場所）との間に湘南馬車鉄道（後の湘南軌道）が開通。",
+    "1945年（昭和20年）8月5日：米軍戦闘機P-51による機銃掃射の被害を受け、5名が死亡。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "二宮駅は神奈川県中郡二宮町にあり、東海道線、湘南新宿ライン、上野東京ラインが停車する。商業、業務施設が集積し、町役場などの行政サービスに関する機能や商店街が形成されている。",
+   "en": "Ninomiya Station is in Ninomiya, Kanagawa Prefecture, and is served by the Tōkaidō Line, the Shōnan-Shinjuku Line, and a line linking Ueno and Tokyo. Commercial and business facilities are concentrated here, and the area has administrative service functions such as the town hall, along with a shopping street.",
+   "quotes": [
+    "二宮駅（にのみやえき）は、神奈川県中郡二宮町二宮にある、東日本旅客鉄道（JR東日本）東海道本線の駅である。",
+    "東京駅発着系統と、新宿駅経由で高崎線に直通する湘南新宿ライン、東京駅・上野駅経由で宇都宮線・高崎線に直通する上野東京ラインが停車する",
+    "商業、業務施設が集積し、町役場などの行政サービスに関する機能や商店街が形成されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1982,
+   "quote": "1982年（昭和57年）10月8日：改築し橋上駅舎になる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二宮駅",
+    111878141
+   ],
+   [
+    "二宮町",
+    111767056
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "二宮町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%8C%E5%AE%AE%E7%94%BA",
+    "revision": 111767056,
+    "revision_time": "2026-11-14T11:54:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%8C%E5%AE%AE%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1354853",
+    "chars": 260
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業から戦後までの駅の歴史",
+     "quotes": [
+      "1902年（明治35年）4月15日：国鉄東海道本線の駅として開業。旅客・貨物の取り扱いを開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "貨物取り扱い",
+     "text": "貨物取り扱いとは、駅で貨物を扱う業務である。",
+     "quotes": [
+      "1971年（昭和46年）9月25日：貨物取り扱いを廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

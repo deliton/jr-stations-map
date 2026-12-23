@@ -2,7 +2,7 @@
  "station_id": "Q3527453",
  "name_ja": "湯檜曽駅",
  "town": "Q1345518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -306,5 +306,129 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "湯檜曽駅",
+  "kana": "ゆびそえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1931年の上越線水上 - 越後湯沢間の開通で湯檜曽駅が開業した地である。当時は現在地より手前の場所にあった。",
+   "en": "This is the place where Yubiso Station opened with the opening of the Minakami to Echigo-Yuzawa section of the Jōetsu Line in 1931. At that time it was located in front of its current site.",
+   "quotes": [
+    "1931年（昭和6年）9月1日：上越線水上 - 越後湯沢間開通と共に開業。",
+    "当時の駅は施設キロで大宮起点140.73 km地点、第2湯檜曽トンネルと第3湯檜曽トンネルの間（現在の上り線ループの入口手前）にあった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は2010年1月に供用を開始した新駅舎である。駅は東日本旅客鉄道（JR東日本）上越線の駅で、所在地はみなかみ町である。",
+   "en": "The station building is a new one that began service in January 2010. The station is on the JR East Jōetsu Line and is located in Minakami.",
+   "quotes": [
+    "湯檜曽駅（ゆびそえき）は、群馬県利根郡みなかみ町湯桧曽にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "2010年（平成22年）1月：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信号場",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "信号場は、本項目で新湯檜曽信号場や北湯檜曽信号場として述べられている施設である。",
+    "en": null,
+    "quotes": [
+     "本項目では、現駅の所在地付近にかつて存在した大穴仮乗降場（おおあなかりじょうこうじょう）、新湯檜曽信号場（しんゆびそしんごうじょう）、移転前の旧駅跡地に設置されていた北湯檜曽信号場（きたゆびそしんごうじょう）についても述べる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "仮乗降場",
+    "reading": null,
+    "term_en": "temporary stop",
+    "ja": "仮乗降場は、大穴仮乗降場として1949年に現駅付近に新設され、冬季スキー客向けに運営された施設である。",
+    "en": "A temporary stop, Ōana Karijōkōjō, was newly built near the current station in 1949 and operated for winter ski visitors.",
+    "quotes": [
+     "1949年（昭和24年）12月20日：現駅付近に大穴仮乗降場を新設。冬季スキー客向けに12月20日 - 3月10日の運営。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）1月：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "湯檜曽駅",
+    110882040
+   ],
+   [
+    "みなかみ町",
+    111874021
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなかみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA",
+    "revision": 111874021,
+    "revision_time": "2026-11-23T07:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1345518",
+    "chars": 2803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上越線の開通と駅の移転",
+     "quotes": [
+      "1931年（昭和6年）9月1日：上越線水上 - 越後湯沢間開通と共に開業。",
+      "1967年（昭和42年）\n7月：駅舎が竣工。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "新湯檜曽信号場",
+     "en": "Shin-Yubiso Signal Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "北湯檜曽信号場",
+     "en": "Kita-Yubiso Signal Station"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A signal station is a facility that this entry describes as Shin-Yubiso Signal Station and Kita-Yubiso Signal Station."
+   }
+  ]
+ }
 }

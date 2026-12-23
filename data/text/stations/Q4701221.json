@@ -2,7 +2,7 @@
  "station_id": "Q4701221",
  "name_ja": "あきた白神駅",
  "town": "Q1205948",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,5 +155,77 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "旧八森町が1988年から駅設置を要望していた。駅は1997年に東日本旅客鉄道の駅として開業した。",
+   "en": "The former Hachimori town had been requesting a station since 1988. The station opened in 1997 as a station of JR East.",
+   "quotes": [
+    "旧八森町が1988年（昭和63年）から駅設置の要望を行っていた。",
+    "1997年（平成9年）",
+    "10月1日：東日本旅客鉄道の駅として山本郡八森町に開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "あきた白神駅は秋田県山本郡八峰町にある、東日本旅客鉄道（JR東日本）五能線の駅である。すべての臨時快速「リゾートしらかみ」が停車する。",
+   "en": "Akitashirakami Station is a station on the Gonō Line of JR East, in Happo, Akita Prefecture. All special rapid trains of the seasonal resort service stop here.",
+   "quotes": [
+    "あきた白神駅（あきたしらかみえき）は、秋田県山本郡八峰町八森字御所の台（ごしょのだい）にある、東日本旅客鉄道（JR東日本）五能線の駅である。",
+    "すべての臨時快速「リゾートしらかみ」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "あきた白神駅",
+    111955662
+   ],
+   [
+    "八峰町",
+    112196917
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八峰町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B3%B0%E7%94%BA",
+    "revision": 112196917,
+    "revision_time": "2026-12-18T06:57:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B3%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併の経緯",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205948",
+    "chars": 743
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅設置の要望から開業まで",
+     "quotes": [
+      "旧八森町が1988年（昭和63年）から駅設置の要望を行っていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

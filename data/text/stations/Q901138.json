@@ -2,7 +2,7 @@
  "station_id": "Q901138",
  "name_ja": "黒井駅",
  "town": "Q582289",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -272,5 +272,126 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "黒井駅",
+  "kana": "くろいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "駅はJR東日本とJR貨物の駅で、信越本線が乗り入れる。現在の駅舎と自由連絡通路は2012年に供用が開始された。駅周辺は大部分が直江津港の工業集積地である。",
+   "en": "The station is served by JR East and JR Freight, and the Shin'etsu Main Line runs through it. The current station building and free connecting passageway opened in 2012. The area around the station is mostly an industrial zone of Naoetsu Port.",
+   "quotes": [
+    "JR東日本の駅は頸城区西福島に、JR貨物の駅は大字黒井に所在する。",
+    "2012年（平成24年）：現在の駅舎と自由連絡通路・ホーム上の待合室の供用を開始。",
+    "駅周辺は一部が住宅地となっているが、大部分が直江津港の工業集積地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "駅員無配置駅は、駅員が配置されていない駅のことである。",
+    "en": "An unstaffed station is a station where no station staff are assigned.",
+    "quotes": [
+     "3月14日：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2012,
+   "quote": "2012年（平成24年）：現在の駅舎と自由連絡通路・ホーム上の待合室の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "黒井駅 (新潟県)",
+    110950556
+   ],
+   [
+    "上越市",
+    112197911
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "上越市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%B6%8A%E5%B8%82",
+    "revision": 112197911,
+    "revision_time": "2026-12-18T08:13:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8A%E8%B6%8A%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q582289",
+    "chars": 4909
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北越鉄道の貨物駅から信越本線の駅へ",
+     "quotes": [
+      "1902年（明治35年）7月1日：北越鉄道の貨物駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本とJR貨物の駅となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "黒井駅の周辺は、工業地帯として整備されてきた場所である。駅は北越鉄道の貨物駅として開業し、後に頸城鉄道線の起点ともなった。",
+     "quotes": [
+      "1902年（明治35年）7月1日：北越鉄道の貨物駅として開業。",
+      "廃止された頸城鉄道線の起点でもあった。",
+      "駅周辺は一部が住宅地となっているが、大部分が直江津港の工業集積地となっている。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "頸城鉄道線",
+     "text": "頸城鉄道線は、黒井駅を起点として運行されていた鉄道路線である。",
+     "quotes": [
+      "廃止された頸城鉄道線の起点でもあった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "車扱貨物",
+     "text": "車扱貨物は、貨車一両を単位として取り扱う貨物のことである。",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q945659",
  "name_ja": "JR難波駅",
  "town": "Q861618",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -327,5 +327,149 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "今の駅は大阪府大阪市浪速区にあり、西日本旅客鉄道の関西本線の駅である。同路線の終着駅で、大和路線の愛称区間に含まれている。駅の周りには南堀江へのアクセスが良く、最寄駅のひとつとなっている。",
+   "en": "This station is in Naniwa Ward, Osaka, Osaka Prefecture, and is a station on the Kansai Main Line operated by JR West. It is the terminus of that line and is included in the nickname section of the Yamatoji Line. Access to a nearby district is good from the station, and it is one of the nearest stations to that district.",
+   "quotes": [
+    "JR難波駅（ジェイアールなんばえき）は、大阪府大阪市浪速区湊町一丁目にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+    "同路線の終着駅であり、「大和路線」の愛称区間に含まれている。",
+    "ファッションの街である南堀江（大阪市西区）へのアクセスが良く、最寄駅のひとつとなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "湊町駅",
+    "reading": "みなとまちえき",
+    "term_en": "Minatomachi Station",
+    "ja": "1994年まで当駅が称していた駅名である。",
+    "en": "The station name this station used until 1994.",
+    "quotes": [
+     "駅開業の1889年から1994年まで湊町駅と称しており、道頓堀川八丁のひとつである道頓堀湊町（駅開業時は大阪市南区湊町）に開業したことによる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "関空快速",
+    "reading": null,
+    "term_en": "Kansai Airport Rapid",
+    "ja": "関西国際空港へのアクセス列車として1994年に運行を開始した列車である。",
+    "en": "A train service started in 1994 to provide access to Kansai International Airport.",
+    "quotes": [
+     "関西国際空港へのアクセス列車として、阪和線・関西空港線へ直通する関空快速の運行を開始する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "なにわ筋線",
+    "reading": null,
+    "term_en": "Link line to Ōsaka Station",
+    "ja": "当駅と大阪駅（地下ホーム）を結ぶ路線である。",
+    "en": "A line connecting this station with the underground platforms of Ōsaka Station.",
+    "quotes": [
+     "空港アクセス改善を目指して当駅と大阪駅（地下ホーム）を結ぶなにわ筋線が2031年3月に開業予定で、23年ぶりに関西空港駅直通列車が走ることになる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "大和路線",
+    "reading": null,
+    "term_en": "Yamatoji Line",
+    "ja": "関西本線の当駅と加茂駅の間に1988年に使用開始された路線愛称である。",
+    "en": "A line nickname introduced in 1988 for the section of the Kansai Main Line between this station and Kamo Station.",
+    "quotes": [
+     "1988年（昭和63年）3月13日：路線愛称の制定により、関西本線の当駅 - 加茂駅間で「大和路線」の愛称を使用開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "JR難波駅",
+    112212950
+   ],
+   [
+    "浪速区",
+    112229651
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浪速区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E9%80%9F%E5%8C%BA",
+    "revision": 112229651,
+    "revision_time": "2026-12-20T16:45:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%AA%E9%80%9F%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q861618",
+    "chars": 418
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大阪鉄道の開業から湊町駅の時代を経てJR難波駅へ",
+     "quotes": [
+      "1889年（明治22年）5月14日：大阪鉄道の湊町駅（みなとまちえき、一般駅）として開業し、同社の創業路線である湊町駅 - 柏原駅間の起点となる。",
+      "1994年（平成6年）9月4日：JR難波駅に改称する。これにより、JR各社では初めて「JR」を冠した駅となる。関西国際空港へのアクセス列車として、阪和線・関西空港線へ直通する関空快速の運行を開始する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは難波村の東部に形成された難波新地の繁華街から西へ外れた場所にあり、広義の難波に位置する。1889年に大阪鉄道の湊町駅として開業し、関西本線の大阪側のターミナル駅として東京・名古屋・伊勢方面からの優等列車が発着した。",
+     "quotes": [
+      "難波や道頓堀といったミナミの繁華街からは西へ外れた場所に位置しているため、南海電気鉄道（南海）の難波駅、大阪市高速電気軌道（Osaka Metro）の難波駅、近畿日本鉄道（近鉄）・阪神電気鉄道（阪神）の大阪難波駅と比べて利用者数が少ない。",
+      "当駅は広義の難波に位置する駅である",
+      "かつては関西本線における大阪側のターミナル駅として、東京・名古屋・伊勢方面からの優等列車が当駅発着で運転されていたが、東海道新幹線や東海道本線経由の優等列車および近鉄特急と競合し、1973年に全廃された。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "難波の範囲",
+     "text": "駅の所在地は広義の難波に含まれ、難波新地の繁華街を指して難波と称することが多い。",
+     "quotes": [
+      "難波村の東部に江戸時代中期以降に形成された難波新地（現在の中央区難波）の繁華街を指して「難波」と称することが多いだけであって、当駅は広義の難波に位置する駅である"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "難波の由来",
+     "text": "浪速区の区名は、王仁が詠んだと伝えられる古歌「難波津の歌」からとられた。",
+     "quotes": [
+      "区名は、王仁が詠んだと伝えられる古歌「難波津に 咲くやこの花 冬ごもり 今は春べと 咲くやこの花」（難波津の歌）からとられた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

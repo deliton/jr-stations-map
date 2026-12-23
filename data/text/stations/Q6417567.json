@@ -2,7 +2,7 @@
  "station_id": "Q6417567",
  "name_ja": "北松本駅",
  "town": "Q213324",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,7 +194,7 @@
  ],
  "about": {
   "ja": "北松本駅は、長野県松本市にあり、東日本旅客鉄道（JR東日本）大糸線の駅である。松本市街北部に位置し、松本市役所や蟻ヶ崎高等学校と深志高等学校の最寄り駅である。",
-  "en": "Kita-Matsumoto Station is in Matsumoto, Nagano Prefecture, and is a station on the Ōito Line of JR East. It is in the northern part of Matsumoto's city area and is the nearest station to Matsumoto City Hall and two high schools.",
+  "en": "Kita-Matsumoto Station is in Matsumoto in Nagano Prefecture and is a station on the Ōito Line operated by JR East. It is located in the northern part of Matsumoto's city center and is the nearest station to Matsumoto city hall and two high schools.",
   "quotes": [
    "北松本駅（きたまつもとえき）は、長野県松本市白板一丁目にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
    "松本市街北部に位置し松本市役所や蟻ヶ崎高等学校と深志高等学校の最寄り駅である。"
@@ -211,7 +211,7 @@
   {
    "year": 1915,
    "ja": "北松本駅は松本市駅として開業する。",
-   "en": "Kita-Matsumoto Station opens as Matsumoto-shi Station.",
+   "en": "Kita-Matsumoto Station opens as Matsumotoshi Station.",
    "quote": "信濃鉄道が当駅 - 豊科駅間を開通し、松本市駅（まつもとしえき）として開業。",
    "source": "S1"
   },
@@ -289,5 +289,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北松本駅",
+  "kana": "きたまつもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信濃鉄道の開業から大糸線への改称まで",
+   "en": "From a local railway's opening to its renaming as the Ōito Line",
+   "quotes": [
+    "1月6日：信濃鉄道が当駅 - 豊科駅間を開通し、松本市駅（まつもとしえき）として開業。旅客・貨物の取扱を開始。構内に車両基地を併設。",
+    "1957年（昭和32年）8月15日：中土駅 - 小滝駅間が開通して全線開通し、大糸線と改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "北松本駅は長野県松本市にあるJR東日本大糸線の駅である。駅舎は2000年に改築され橋上化された。",
+   "en": "Kita-Matsumoto Station is a station on the Ōito Line operated by JR East in Matsumoto, Nagano Prefecture. The station building was rebuilt in 2000 and has an elevated concourse.",
+   "quotes": [
+    "北松本駅（きたまつもとえき）は、長野県松本市白板一丁目にある、東日本旅客鉄道（JR東日本）大糸線の駅である。",
+    "2000年（平成12年）4月22日：駅舎の改築により、橋上化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）4月22日：駅舎の改築により、橋上化。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北松本駅",
+    111226346
+   ],
+   [
+    "松本市",
+    112198377
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松本市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%B8%82",
+    "revision": 112198377,
+    "revision_time": "2026-12-18T08:45:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 松本市と長野市の対立関係"
+    ],
+    "qid": "Q213324",
+    "chars": 364
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北松本駅の周辺は松本市街北部に位置し、北側に大門沢川が流れ城山が控える場所である。",
+     "quotes": [
+      "北側に大門沢川が流れ城山が控えて当駅はその南端に位置している。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

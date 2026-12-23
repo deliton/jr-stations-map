@@ -2,7 +2,7 @@
  "station_id": "Q871856",
  "name_ja": "新居町駅",
  "town": "Q850515",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,79 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新居町駅",
+  "kana": "あらいまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道本線の駅としての歩み",
+   "en": "A Station on the Tōkaidō Main Line",
+   "quotes": [
+    "1915年（大正4年）1月10日：国鉄東海道本線の弁天島（当時は仮停車場） - 鷲津間に新設開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、東海旅客鉄道（JR東海）の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新居町駅は、静岡県湖西市新居町新居にある東海道本線の駅である。駅番号はCA38である。",
+   "en": "Araimachi Station is a station on the Tōkaidō Main Line in Araimachi, Kosai, Shizuoka Prefecture. Its station number is CA38.",
+   "quotes": [
+    "新居町駅（あらいまちえき）は、静岡県湖西市新居町新居にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "駅番号はCA38。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新居町駅",
+    111186451
+   ],
+   [
+    "湖西市",
+    112200463
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "湖西市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B9%96%E8%A5%BF%E5%B8%82",
+    "revision": 112200463,
+    "revision_time": "2026-12-18T11:42:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B9%96%E8%A5%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q850515",
+    "chars": 527
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新居町は、2010年に湖西市へ編入合併された地域である。",
+     "quotes": [
+      "2010年（平成22年）3月23日 - 新居町を編入合併。編入した地区について、「新居町○○」と字の名称を変更。これにより浜名郡が消滅。"
+     ]
+    }
+   }
+  ]
+ }
 }

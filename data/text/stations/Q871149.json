@@ -2,7 +2,7 @@
  "station_id": "Q871149",
  "name_ja": "穂積駅",
  "town": "Q782103",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,111 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "穂積駅",
+  "kana": "ほづみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道線の開業から瑞穂市の発足まで",
+   "en": "From the Tōkaidō Line's opening to the founding of Mizuho",
+   "quotes": [
+    "1906年（明治39年）8月1日：国有鉄道東海道線（1909年に東海道本線に改称）の岐阜駅 - 大垣駅間に新設開業。",
+    "2003年（平成15年）5月1日：穂積町と巣南町が合併し瑞穂市発足。瑞穂市の代表駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "穂積駅がある瑞穂市は、中山道の宿場町として美江寺宿が整備された地域である。駅を中心に住宅地が形成されている。",
+   "en": "Mizuho, where Hozumi Station is located, is an area where one post town on the old inland highway was developed. Residential areas have formed around the station.",
+   "quotes": [
+    "中山道の宿場町として美江寺宿が整備された。",
+    "周辺では駅を中心に住宅地が形成されている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "穂積駅は岐阜県瑞穂市にある東海道本線の駅である。現在の3代目駅舎は1985年に改築された。南口のロータリーにはバスが乗り入れている。",
+   "en": "Hozumi Station is a station on the Tōkaidō Main Line in Mizuho, Gifu Prefecture. The current third station building was rebuilt in 1985. Buses run into the rotary at the south exit.",
+   "quotes": [
+    "岐阜県瑞穂市別府にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+    "1985年（昭和60年）10月22日：駅前広場整備、現在の3代目駅舎に改築。",
+    "南口、北口ともに駅前広場が整備されており、それぞれタクシーと自家用車の乗降所がある。南口のロータリーにバスが乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "瑞穂",
+    "reading": null,
+    "term_en": "Fresh rice ears (Mizuho)",
+    "ja": "古事記や日本書紀で日本国の美称として現れる「豊葦原之瑞穂国」に由来する名称で、「葦がしげり、稲穂がみずみずしく育って、豊かな国」と解釈される。",
+    "en": "A name for Japan that appears in the Kojiki and Nihon Shoki as a poetic name for the country, interpreted as a rich land where reeds grow thick and rice ears grow fresh and lush.",
+    "quotes": [
+     "市名に採用された「瑞穂」とは、古事記や日本書紀に日本国の美称として、「葦がしげり、稲穂がみずみずしく育って、豊かな国」と解釈される「豊葦原之瑞穂国」と現れるものである。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1985,
+   "quote": "1985年（昭和60年）10月22日：駅前広場整備、現在の3代目駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "穂積駅",
+    109401875
+   ],
+   [
+    "瑞穂市",
+    112198896
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "瑞穂市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E7%A9%82%E5%B8%82",
+    "revision": 112198896,
+    "revision_time": "2026-12-18T09:18:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%91%9E%E7%A9%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q782103",
+    "chars": 1048
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "呂久川",
+     "text": "中山道の整備の際に呂久の渡しが設けられた呂久川は、現在の揖斐川にあたる。",
+     "quotes": [
+      "この時呂久川（現：揖斐川）に呂久の渡しが設けられた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

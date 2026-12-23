@@ -2,7 +2,7 @@
  "town_id": "Q11610243",
  "name_ja": "羽沢町",
  "name_en": "Hazawachō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -58,7 +58,9 @@
    "quotes": [
     "江戸時代には稲作のほか、大麦、小麦、粟、大豆、稗、ソバなどが栽培され、当時の村高は享保17年261石であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1478年に太田道灌が小机城攻めの時に立ち寄り、羽沢町は戦場となる。",
@@ -66,7 +68,9 @@
    "quotes": [
     "1478年 - 太田道灌が小机城攻めの時に立ち寄り、戦場となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "太田道灌と羽沢町",
+   "title_en": "A medieval commander and Hazawa Town"
   },
   {
    "ja": "1969年に定められた都市計画法により、町内の大部分が市街化調整区域に線引きされた。",
@@ -74,7 +78,9 @@
    "quotes": [
     "戦後、1969年（昭和44年）に定められた都市計画法で町内の大部分が、市街化調整区域に線引きされたため、旧城郷村時代の農村風景が色濃く残された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "都市計画法による線引き",
+   "title_en": "Zoning under the City Planning Act"
   },
   {
    "ja": "地名の由来は解っていないが、おそらく「端沢」が転じて「羽沢」になったと考えられている。",
@@ -82,7 +88,9 @@
    "quotes": [
     "由来は解っていないが、おそらく「端沢」（沢の片側の意）が転じ、「羽沢」になったのではないかと考えられている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "羽沢の地名の由来",
+   "title_en": "Origin of the Hazawa place name"
   }
  ],
  "dropped": [
@@ -97,5 +105,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "江戸時代の農作物"
+  }
+ ]
 }

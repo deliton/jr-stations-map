@@ -2,7 +2,7 @@
  "station_id": "Q7081632",
  "name_ja": "小島谷駅",
  "town": "Q540312",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -246,5 +246,108 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小島谷駅",
+  "kana": "おじまやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越後鉄道の創始者にまつわる駅",
+   "en": "Station Linked to a Railway Company's Founder",
+   "quotes": [
+    "駅前広場には越後線の前身である越後鉄道の創始者、久須美秀三郎の胸像がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "新潟県長岡市にある、東日本旅客鉄道（JR東日本）越後線の駅である。駅前広場には久須美秀三郎の胸像がある。",
+   "en": "This is a station on the Echigo Line, operated by JR East, in Nagaoka, Niigata Prefecture. A bust of the founder of a former private railway company stands in the station plaza.",
+   "quotes": [
+    "小島谷駅（おじまやえき）は、新潟県長岡市小島谷字分田にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "駅前広場には越後線の前身である越後鉄道の創始者、久須美秀三郎の胸像がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小島谷駅",
+    111724889
+   ],
+   [
+    "長岡市",
+    112197567
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E5%B8%82",
+    "revision": 112197567,
+    "revision_time": "2026-12-18T07:48:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 縄文時代から安土桃山時代",
+     "歴史 / 明治時代",
+     "歴史 / 大正時代",
+     "歴史 / 昭和時代",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q540312",
+    "chars": 6083
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "駅は1913年に与板駅として開業した。周辺には越後鉄道の創始者・久須美家の邸宅、住雲園がある。",
+     "quotes": [
+      "1913年（大正2年）4月20日：越後鉄道・出雲崎 - 地蔵堂間開通の際に与板駅（よいたえき）として開業。",
+      "住雲園",
+      "越後線・弥彦線の前身にあたる越後鉄道の創始者・久須美家の邸宅。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "住雲園",
+     "text": "越後線・弥彦線の前身にあたる越後鉄道の創始者・久須美家の邸宅である。",
+     "quotes": [
+      "越後線・弥彦線の前身にあたる越後鉄道の創始者・久須美家の邸宅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "久須美酒造",
+     "text": "漫画「夏子の酒」のモデルとなった蔵元である。",
+     "quotes": [
+      "漫画「夏子の酒」のモデルとなった蔵元。作中にも登場し、フジテレビ系でドラマ化された際には、小島谷駅でもロケが行われた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

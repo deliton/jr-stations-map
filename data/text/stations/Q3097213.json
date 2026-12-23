@@ -2,7 +2,7 @@
  "station_id": "Q3097213",
  "name_ja": "西脇市駅",
  "town": "Q869020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西脇市駅",
+  "kana": "にしわきしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1913年に野村駅として新設開業した当駅は、1990年に鍛冶屋線の廃止に伴い西脇市駅に改称した。",
+   "en": "The station opened as Nomura Station in 1913 as a newly opened station, and in 1990, with the closure of the former line, it was renamed Nishiwakishi Station.",
+   "quotes": [
+    "1913年（大正2年）10月22日：播州鉄道の滝停留場（現在の滝駅） - 西脇駅間に野村駅（のむらえき）として新設開業。一般駅。",
+    "4月1日：鍛冶屋線廃止により加古川線単独駅となる。同時に西脇市駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西脇市にある西日本旅客鉄道（JR西日本）加古川線の駅である。駅前にはやや小さな駅前広場があり、タクシーの待ち合いが設けられている。",
+   "en": "It is a station on the Kakogawa Line of JR West in Nishiwaki. There is a somewhat small station plaza in front of the station, with a taxi waiting area.",
+   "quotes": [
+    "西脇市駅（にしわきしえき）は、兵庫県西脇市野村町にある、西日本旅客鉄道（JR西日本）加古川線の駅。",
+    "駅前にはやや小さな駅前広場があり、タクシーの待ち合いが設けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "市章",
+    "reading": null,
+    "term_en": "city emblem",
+    "ja": "「ニシ」の字を図案化して作成された、西脇市の市章である。",
+    "en": "The city emblem of Nishiwaki, designed from the stylized character for 'nishi'.",
+    "quotes": [
+     "市章は「ニシ」の字を図案化して作成された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西脇市駅",
+    111026926
+   ],
+   [
+    "西脇市",
+    112203912
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西脇市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%84%87%E5%B8%82",
+    "revision": 112203912,
+    "revision_time": "2026-12-18T16:59:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E8%84%87%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市章",
+     "歴史 / 市章 / 1950年代",
+     "歴史 / 市章 / 1960年代",
+     "歴史 / 市章 / 1970年代",
+     "歴史 / 市章 / 1980年代",
+     "歴史 / 市章 / 1990年代",
+     "歴史 / 市章 / 2000年代",
+     "歴史 / 合併後"
+    ],
+    "qid": "Q869020",
+    "chars": 2393
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "野村駅から西脇市駅への改称",
+     "quotes": [
+      "1990年（平成2年）3月31日までは鍛冶屋線の起点であり、その当時は野村駅（のむらえき）を名乗っていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

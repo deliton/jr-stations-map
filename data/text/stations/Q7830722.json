@@ -2,7 +2,7 @@
  "station_id": "Q7830722",
  "name_ja": "豊科駅",
  "town": "Q534667",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,109 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "豊科駅",
+  "kana": "とよしなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "合併によって誕生した安曇野市の中心駅",
+   "en": "Central station of Azumino, born from a merger",
+   "quotes": [
+    "駅周辺は合併によって誕生した安曇野市の中心部。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "豊科駅は長野県安曇野市豊科にあり、JR東日本大糸線の駅である。安曇野市の中心駅で、特急列車を含めて全ての列車が停車する。駅前ロータリーと駅構内ホーム上に高田博厚の作品像が展示されている。",
+   "en": "Toyoshina Station is in Toyoshina, Azumino, Nagano Prefecture, and is a station on the Ōito Line of JR East. It is the central station of Azumino, and all trains stop there, including limited express trains. A sculpture by a sculptor is displayed on the station forecourt roundabout and on the platform inside the station.",
+   "quotes": [
+    "安曇野市の中心駅で特急列車を含めて全ての列車が停車しリゾートビューふるさとなど一部列車は通過する。",
+    "駅前ロータリーと駅構内ホーム上に高田博厚の作品像が展示されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北松本駅",
+    "reading": null,
+    "term_en": "Kita-Matsumoto Station",
+    "ja": "北松本駅は、豊科駅の開業時に信濃鉄道の松本市駅として存在した駅である。",
+    "en": "Kita-Matsumoto Station was Matsumoto City Station on a former private railway when Toyoshina Station opened.",
+    "quotes": [
+     "1月6日：信濃鉄道の松本市駅（現・北松本駅） - 当駅間が開通し、開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "南豊科駅",
+    "reading": null,
+    "term_en": "Minami-Toyoshina Station",
+    "ja": "南豊科駅は、乗車人員が豊科駅より多いとされる大糸線の駅である。",
+    "en": "Minami-Toyoshina Station is a station on the Ōito Line that is said to have more boarding passengers than Toyoshina Station.",
+    "quotes": [
+     "また、乗車人員は穂高駅や南豊科駅や明科駅のほうが多い。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊科駅",
+    111070691
+   ],
+   [
+    "安曇野市",
+    112233447
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "安曇野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%9B%87%E9%87%8E%E5%B8%82",
+    "revision": 112233447,
+    "revision_time": "2026-12-21T03:58:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E6%9B%87%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 現代"
+    ],
+    "qid": "Q534667",
+    "chars": 312
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "豊科駅の周りは、2005年に南安曇郡豊科町など5町村が合併して安曇野市が発足した地域である。駅は大糸線の開通後、1915年に信濃鉄道の駅として開業した。",
+     "quotes": [
+      "2005年（平成17年）10月1日 - 南安曇郡豊科町・穂高町・堀金村・三郷村・東筑摩郡明科町が新設合併して発足。",
+      "1月6日：信濃鉄道の松本市駅（現・北松本駅） - 当駅間が開通し、開業。旅客・貨物の取扱を開始。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2007,
+     "quote": "2月26日：駅舎改良工事が終了。"
+    }
+   }
+  ]
+ }
 }

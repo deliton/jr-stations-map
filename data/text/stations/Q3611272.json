@@ -2,7 +2,7 @@
  "station_id": "Q3611272",
  "name_ja": "三石駅",
  "town": "Q863741",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三石駅",
+  "kana": "みついしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮駅から現在地へ移転した駅の歴史",
+   "en": "History of a station moved from a temporary site to its current location",
+   "quotes": [
+    "当駅が仮開業した際、兵庫県内に駅があった。",
+    "翌年に岡山駅まで路線が延伸されると同時に、現在の場所へ駅が移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "三石駅の周りは、1891年に山陽鉄道が岡山駅までの延伸と同時に現在地へ移転し、本開業した場所である。駅西側には三石耐火煉瓦工場へ続く専用線があり、製品発送を行っていた。",
+   "en": "Around Mitsuishi Station, the railway company moved the station to its current location in 1891 and opened it for service at the same time as the extension to Okayama Station. On the west side of the station, a private siding ran to a refractory brick factory, which shipped its products.",
+   "quotes": [
+    "1891年（明治24年）3月18日：山陽鉄道当駅 - 岡山駅間延伸。同時に岡山県の現在地に移転、本開業。旅客・貨物取扱開始。",
+    "駅西側にある三石耐火煉瓦工場へ専用線が続き、製品発送を行っていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三石駅は岡山県備前市三石にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。当駅は岡山支社管内の最東端の駅となっている。",
+   "en": "Mitsuishi Station is a station on the San’yō Main Line of JR West (West Japan Railway Company) in Mitsuishi, Bizen, Okayama Prefecture. It is the easternmost station under the jurisdiction of the Okayama branch office.",
+   "quotes": [
+    "三石駅（みついしえき）は、岡山県備前市三石にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "山陽本線においては、当駅が岡山支社管内の最東端の駅となっており、船坂トンネル神戸側出入口付近の支社境を挟んで隣の上郡駅からは近畿統括本部の管轄となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三石駅",
+    111671760
+   ],
+   [
+    "備前市",
+    112224929
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "備前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%82%99%E5%89%8D%E5%B8%82",
+    "revision": 112224929,
+    "revision_time": "2026-12-20T09:33:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%82%99%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q863741",
+    "chars": 414
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Mitsuishi Station is a station on the San'yō Main Line, operated by JR West, in Bizen, Okayama Prefecture. It is the easternmost station in the Okayama Branch's jurisdiction."
+   }
+  ]
+ },
+ "retranslated": 2
 }

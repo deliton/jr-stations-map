@@ -2,7 +2,7 @@
  "station_id": "Q4890935",
  "name_ja": "別府駅",
  "town": "Q273880",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -218,7 +218,7 @@
   {
    "year": 1966,
    "ja": "別府民衆駅が開業する",
-   "en": null,
+   "en": "A people's station in Beppu opens",
    "quote": "9月15日：別府民衆駅開業。（現駅舎）",
    "source": "S1"
   },
@@ -300,5 +300,105 @@
    "item": "A station-integrated commercial facility, Beppu Minshū, opens"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "別府駅",
+  "kana": "べっぷえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "別府駅の周りは別府温泉を中心に、数々の温泉施設が存在する場所である。1911年に別府駅が開設された後、別府町は1924年に市制施行で別府市となった。",
+   "en": "Around Beppu Station is a place with many hot spring facilities centered on Beppu Onsen. After Beppu Station opened in 1911, Beppu Town became Beppu in 1924 when it gained city status.",
+   "quotes": [
+    "駅周辺は別府温泉を中心に数々の温泉施設が存在する。",
+    "1911年（明治44年）7月16日 - 別府駅開設。",
+    "1924年（大正13年）4月1日 - 別府町→別府市（市制施行）"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "別府駅は、大分県別府市にある九州旅客鉄道（JR九州）日豊本線の駅である。駅舎は1966年9月15日開業の別府民衆駅が現駅舎であり、特急「ソニック」などが停車する。",
+   "en": "Beppu Station is a station on the Nippō Main Line operated by JR Kyushu in Beppu, Ōita Prefecture. The current station building is that of a station that opened on September 15, 1966, and the limited express Sonic stops here.",
+   "quotes": [
+    "別府駅（べっぷえき）は、大分県別府市駅前町にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "9月15日：別府民衆駅開業。（現駅舎）",
+    "別府市の代表駅で全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "別府温泉",
+    "reading": null,
+    "term_en": "Beppu hot springs",
+    "ja": "別府市の中心にある温泉で、駅の周りに数々の温泉施設が存在する。",
+    "en": "A hot spring in the center of Beppu City, with many hot spring facilities around the station.",
+    "quotes": [
+     "駅周辺は別府温泉を中心に数々の温泉施設が存在する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "別府駅 (大分県)",
+    111224376
+   ],
+   [
+    "別府市",
+    112236591
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "別府市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%88%A5%E5%BA%9C%E5%B8%82",
+    "revision": 112236591,
+    "revision_time": "2026-12-21T09:16:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%88%A5%E5%BA%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q273880",
+    "chars": 3507
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "別府温泉と鉄道の歴史",
+     "quotes": [
+      "1911年（明治44年）7月16日：鉄道院が開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1966,
+     "quote": "9月15日：別府民衆駅開業。（現駅舎）"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

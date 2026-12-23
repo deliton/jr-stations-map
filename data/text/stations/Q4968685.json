@@ -2,7 +2,7 @@
  "station_id": "Q4968685",
  "name_ja": "小山田駅",
  "town": "Q317827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小山田駅",
+  "kana": "おやまだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "花巻と釜石を結ぶ岩手軽便鉄道の駅",
+   "en": "Station on the light railway linking Hanamaki and Kamaishi",
+   "quotes": [
+    "花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道により、その最初の開業区間の一部として1913年（大正2年）10月25日に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "小山田駅は、花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道の最初の開業区間の一部として開業した。駅の周りは、1889年に上小山田村と下小山田村が合わさって発足した小山田村の地域である。",
+   "en": "Oyamada Station opened as part of the first section of the light railway built to link Hanamaki and Kamaishi by rail. The area around the station is that of Oyamada Village, which was formed in 1889 when two neighboring villages merged.",
+   "quotes": [
+    "花巻と釜石を鉄道連絡することを目指して建設された岩手軽便鉄道により、その最初の開業区間の一部として1913年（大正2年）10月25日に開業した。",
+    "上小山田村、下小山田村"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小山田駅は岩手県花巻市幸田にあるJR東日本釜石線の駅である。2018年2月15日に駅舎改築が行われた。",
+   "en": "Oyamada Station is a station on the Kamaishi Line operated by JR East, in Kōda, Hanamaki, Iwate Prefecture. The station building was rebuilt on February 15, 2018.",
+   "quotes": [
+    "小山田駅（おやまだえき）は、岩手県花巻市幸田にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "2018年（平成30年）2月15日：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）2月15日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小山田駅",
+    111083876
+   ],
+   [
+    "花巻市",
+    112191652
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "花巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%B7%BB%E5%B8%82",
+    "revision": 112191652,
+    "revision_time": "2026-12-17T20:13:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%B1%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q317827",
+    "chars": 1777
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "軽便鉄道",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

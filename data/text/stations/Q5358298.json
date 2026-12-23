@@ -2,7 +2,7 @@
  "station_id": "Q5358298",
  "name_ja": "大竹駅",
  "town": "Q386250",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -338,5 +338,101 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大竹駅",
+  "kana": "おおたけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "海軍の重要な拠点から石油化学の町へ",
+   "en": "From an important naval base to a petrochemical town",
+   "quotes": [
+    "海軍の重要な拠点であった。",
+    "日本で最初の石油化学コンビナートが形成される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "大竹市は古代山陽道の要路であり、遠管駅が置かれていた。近代には海軍の重要な拠点であった。",
+   "en": "Ōtake lies on a key route of the ancient San’yō road, and an ancient station is located there. In modern times, it is an important naval base.",
+   "quotes": [
+    "古代山陽道の要路となっており、遠管郷と呼ばれ、遠管駅が置かれていた。",
+    "海軍の重要な拠点であった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大竹駅は広島県大竹市にある西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）山陽本線の駅である。橋上駅舎が使用されている。",
+   "en": "Ōtake Station is a station on the San’yō Main Line in Ōtake, Hiroshima Prefecture, operated by JR West and Japan Freight Railway Company (JR Freight). It uses a station building built over the tracks.",
+   "quotes": [
+    "大竹駅（おおたけえき）は、広島県大竹市新町一丁目にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）山陽本線の駅である。",
+    "2月19日：橋上駅舎使用開始。自由通路、みどりの券売機プラス使用開始。東口が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2023,
+   "quote": "2月19日：橋上駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大竹駅",
+    110511099
+   ],
+   [
+    "大竹市",
+    112225165
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大竹市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%AB%B9%E5%B8%82",
+    "revision": 112225165,
+    "revision_time": "2026-12-20T09:53:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%AB%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q386250",
+    "chars": 618
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Naval Base to Petrochemical Town"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōtake-shi lies on an important route of the ancient San'yō road, where a post station once stood. In the modern era it was an important naval base."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōtake Station is a station on the San'yō Main Line in Ōtake-shi, Hiroshima Prefecture, operated by JR West and JR Freight. The station uses an elevated station building."
+   }
+  ]
+ },
+ "retranslated": 2
 }

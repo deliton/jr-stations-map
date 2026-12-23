@@ -1,4 +1,4 @@
-PRAGMA user_version = 7;
+PRAGMA user_version = 8;
 
 CREATE TABLE operator (
     id TEXT PRIMARY KEY,
@@ -96,6 +96,29 @@ CREATE TABLE line_shape (
     PRIMARY KEY (line_id, zoom)
 );
 
+CREATE TABLE line_track (
+    id INTEGER PRIMARY KEY,
+    line_id TEXT NOT NULL REFERENCES line (id),
+    level INTEGER NOT NULL,
+    south REAL NOT NULL,
+    north REAL NOT NULL,
+    west REAL NOT NULL,
+    east REAL NOT NULL,
+    polyline TEXT NOT NULL,
+    lanes TEXT,
+    source TEXT NOT NULL,
+    license TEXT NOT NULL
+);
+
+CREATE INDEX line_track_area ON line_track (level, south, north, west, east);
+
+CREATE TABLE station_pin (
+    station_id TEXT PRIMARY KEY REFERENCES station (id),
+    lat REAL NOT NULL,
+    lon REAL NOT NULL,
+    link TEXT
+);
+
 CREATE TABLE station_other_line (
     station_id TEXT NOT NULL REFERENCES station (id),
     operator_name_ja TEXT,
@@ -170,10 +193,13 @@ CREATE TABLE photo (
 
 CREATE TABLE story (
     id TEXT PRIMARY KEY,
-    title_ja TEXT NOT NULL,
+    title_ja TEXT,
     title_en TEXT,
     intro_ja TEXT,
-    intro_en TEXT
+    intro_en TEXT,
+    today_ja TEXT,
+    today_en TEXT,
+    source_ids TEXT NOT NULL
 );
 
 CREATE TABLE story_event (
@@ -215,6 +241,8 @@ CREATE TABLE town_event (
 CREATE TABLE town_highlight (
     town_id TEXT NOT NULL REFERENCES town (id),
     seq INTEGER NOT NULL,
+    title_ja TEXT,
+    title_en TEXT,
     body_ja TEXT NOT NULL,
     body_en TEXT,
     source_id TEXT NOT NULL,
@@ -255,7 +283,7 @@ CREATE TABLE text_notice (
 );
 
 CREATE TABLE text_source (
-    owner_type TEXT NOT NULL CHECK (owner_type IN ('station', 'town')),
+    owner_type TEXT NOT NULL CHECK (owner_type IN ('station', 'town', 'place')),
     owner_id TEXT NOT NULL,
     source_id TEXT NOT NULL,
     title TEXT NOT NULL,

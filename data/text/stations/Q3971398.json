@@ -2,7 +2,7 @@
  "station_id": "Q3971398",
  "name_ja": "大前駅",
  "town": "Q1203321",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -119,5 +119,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大前駅",
+  "kana": "おおまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "大前駅は群馬県吾妻郡嬬恋村にあり、吾妻線の終着駅である。ほとんどの列車がひとつ手前の万座・鹿沢口駅で折り返すため、当駅に乗り入れる列車は少ない。",
+   "en": "Ōmae Station is in Tsumagoi, Gunma Prefecture, and is the terminus of the Agatsuma Line. Most trains turn back at Manza-Kazawaguchi Station, the stop before it, so few trains run to this station.",
+   "quotes": [
+    "群馬県吾妻郡嬬恋村大字大前にある、東日本旅客鉄道（JR東日本）吾妻線の駅で、同線の終着駅である。",
+    "ほとんどの列車がひとつ手前の万座・鹿沢口駅で折り返すため、当駅に乗り入れる列車は少なく、日中は6時間以上発着のない時間帯もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大前橋",
+    "reading": null,
+    "term_en": "",
+    "ja": "大前橋は吾妻川に架かる橋の1つである。",
+    "en": "This is one of the bridges that span a river.",
+    "quotes": [
+     "大前橋 - 吾妻川に架かる橋の1つ。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大前駅",
+    111701967
+   ],
+   [
+    "嬬恋村",
+    111873611
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "嬬恋村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AC%AC%E6%81%8B%E6%9D%91",
+    "revision": 111873611,
+    "revision_time": "2026-11-23T06:36:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AC%AC%E6%81%8B%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1203321",
+    "chars": 1162
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吾妻線の終着駅、大前駅の歴史",
+     "quotes": [
+      "東日本旅客鉄道（JR東日本）吾妻線の駅で、同線の終着駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大前の周辺は、江戸時代の天明3年（1783年）に浅間山が噴火した際、岩屑流が大前地区などの集落を破壊した土地である。",
+     "quotes": [
+      "また、同噴火によって生じた岩屑流は、鎌原、大前、大笹地区等の集落を破壊した。"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357682",
  "name_ja": "下松駅",
  "town": "Q841316",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,116 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下松駅",
+  "kana": "くだまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道の延伸時に開設された駅",
+   "en": "Station opened during a railway extension",
+   "quotes": [
+    "1897年（明治30年）9月25日：山陽鉄道広島駅 - 徳山駅間延伸時に開設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "下松市では、松に星が降ったことから「くだまつ（下松）」と言われるとの説がある。",
+   "en": "In Kudamatsu, there is a theory that the name \"Kudamatsu\" comes from stars falling on the pine trees.",
+   "quotes": [
+    "松に星が降ったことから「くだまつ（下松）」と言われる、との説がある。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は山口県下松市にあり、西日本旅客鉄道（JR西日本）と日本貨物鉄道（JR貨物）の山陽本線の駅である。",
+   "en": "The station is in Kudamatsu, Yamaguchi Prefecture, and is a station on the San’yō Main Line, operated by JR West and JR Freight.",
+   "quotes": [
+    "下松駅（くだまつえき）は、山口県下松市大字西豊井にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）山陽本線の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "きらぼし館",
+    "reading": null,
+    "term_en": "Community hall",
+    "ja": "きらぼし館は、公民館的な機能を持つ下松市駅南市民交流センターである。",
+    "en": "This community hall-type facility is a citizens' exchange center south of the station in Kudamatsu, with functions similar to a public hall.",
+    "quotes": [
+     "ビルにはマンションの他下松市駅南市民交流センター「きらぼし館」（公民館的な機能を持つ）も設けられた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "下松空襲",
+    "reading": null,
+    "term_en": "Kudamatsu air raid",
+    "ja": "下松空襲は、太平洋戦争でアメリカ軍が行った無差別爆撃である。",
+    "en": "The Kudamatsu air raid was an indiscriminate bombing carried out by American forces during the Pacific War.",
+    "quotes": [
+     "1945年(昭和20年) - 下松空襲。太平洋戦争でアメリカ軍が行った無差別爆撃で250人以上の死傷者を出した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下松駅 (山口県)",
+    110518172
+   ],
+   [
+    "下松市",
+    112225280
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下松市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E6%9D%BE%E5%B8%82",
+    "revision": 112225280,
+    "revision_time": "2026-12-20T10:03:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E6%9D%BE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q841316",
+    "chars": 739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1965,
+     "quote": "1965年（昭和40年）11月30日：現在の橋上駅完成（山口県内で初めて完成し、なおかつ大道駅が改築するまでは県内唯一の橋上駅であった）。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "くだまつ",
+     "en": "Kudamatsu"
+    }
+   }
+  ]
+ }
 }

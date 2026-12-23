@@ -2,7 +2,7 @@
  "station_id": "Q5357550",
  "name_ja": "大泊駅",
  "town": "Q819672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -145,5 +145,102 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大泊駅",
+  "kana": "おおどまりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "紀勢西線延伸による開設と国鉄分割民営化",
+   "en": "Opening with the line extension and JNR's breakup and privatization",
+   "quotes": [
+    "1956年（昭和31年）4月1日：国鉄紀勢西線（現・紀勢本線）紀伊木本駅（現・熊野市駅） - 新鹿駅間延伸時に開設。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大泊駅は1956年に紀勢西線の延伸に伴い開設された駅である。大泊の集落から少し上がった高台にある駅である。",
+   "en": "Ōdomari Station opened in 1956 with the extension of the former line. It stands on a hilltop a little above the Ōdomari settlement.",
+   "quotes": [
+    "1956年（昭和31年）4月1日：国鉄紀勢西線（現・紀勢本線）紀伊木本駅（現・熊野市駅） - 新鹿駅間延伸時に開設。",
+    "大泊の集落から少し上がった高台にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大泊駅は三重県熊野市大泊町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。西口にある「大泊」停留所より、路線バスやコミュニティバスが発着する。",
+   "en": "Ōdomari Station is a station on the Kisei Main Line operated by JR Central, located in Ōdomari Town, Kumano, Mie Prefecture. Route buses and community buses serve the Ōdomari bus stop at the west exit.",
+   "quotes": [
+    "大泊駅（おおどまりえき）は、三重県熊野市大泊町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "西口にある「大泊」停留所より、以下の路線バスやコミュニティバスが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀勢本線",
+    "reading": null,
+    "term_en": "Kisei Main Line",
+    "ja": "紀勢本線は、1959年に紀勢西線が編入されて同線の駅となったときの路線名である。",
+    "en": "The Kisei Main Line is the line name used from 1959, when the former line was merged into it and its stations became part of the line.",
+    "quotes": [
+     "1959年（昭和34年）7月15日：線路名称改定。紀勢西線が紀勢本線へ編入、同線の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大泊駅",
+    100245521
+   ],
+   [
+    "熊野市",
+    112224443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%B8%82",
+    "revision": 112224443,
+    "revision_time": "2026-12-20T08:53:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q819672",
+    "chars": 178
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅は、1986年に駅員が置かれない駅となった大泊駅の状態を指す。",
+     "quotes": [
+      "1986年（昭和61年）11月1日：専用線発着車扱貨物取扱廃止、無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

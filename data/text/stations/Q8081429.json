@@ -2,7 +2,7 @@
  "station_id": "Q8081429",
  "name_ja": "大更駅",
  "town": "Q765884",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -236,5 +236,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大更駅",
+  "kana": "おおぶけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開業と松尾鉱業鉄道の時代",
+   "en": "The Railway Opens and the Matsuo Mining Railway Era",
+   "quotes": [
+    "1922年（大正11年）8月27日：花輪線好摩 - 平館間の開業と同時に鉄道省（のちの日本国有鉄道）の駅として岩手郡大更村に開業。",
+    "1934年（昭和9年）3月30日：松尾鉱業専用鉄道が開業（松尾村 - 大更村間）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大更駅は1922年に花輪線の駅として岩手郡大更村に開業した。1934年には松尾鉱業専用鉄道が開業し、松尾村と大更村を結んだ。",
+   "en": "Ōbuke Station opened in 1922 as a station on the Hanawa Line in Ōbuke Village. In 1934 a private railway serving a mining company opened, linking Matsuo Village and Ōbuke Village.",
+   "quotes": [
+    "1922年（大正11年）8月27日：花輪線好摩 - 平館間の開業と同時に鉄道省（のちの日本国有鉄道）の駅として岩手郡大更村に開業。",
+    "1934年（昭和9年）3月30日：松尾鉱業専用鉄道が開業（松尾村 - 大更村間）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大更駅は八幡平市大更にあるJR東日本花輪線の駅である。2018年2月23日に東西自由通路併設の新駅舎が完成した。",
+   "en": "Ōbuke Station is a JR East Hanawa Line station in Ōbuke, Hachimantai. On February 23, 2018, a new station building with an east-west free passage was completed.",
+   "quotes": [
+    "大更駅（おおぶけえき）は、岩手県八幡平市大更にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2月23日：東西自由通路併設の新駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "松尾鉱業専用鉄道",
+    "reading": null,
+    "term_en": "private mining railway",
+    "ja": "松尾鉱業専用鉄道は、1934年に松尾村と大更村の間で開業した鉄道である。",
+    "en": "The private mining railway opened in 1934 between Matsuo Village and Ōbuke Village.",
+    "quotes": [
+     "1934年（昭和9年）3月30日：松尾鉱業専用鉄道が開業（松尾村 - 大更村間）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大更駅",
+    111955180
+   ],
+   [
+    "八幡平市",
+    112191681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡平市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82",
+    "revision": 112191681,
+    "revision_time": "2026-12-17T20:16:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q765884",
+    "chars": 118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2018,
+     "quote": "2018年（平成30年）"
+    }
+   }
+  ]
+ }
 }

@@ -353,6 +353,22 @@
         }
       }
     },
+    "JRの駅 %lld件中%lld件" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%2$lld of %1$lld JR stations"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "JRの駅 %1$lld件中%2$lld件"
+          }
+        }
+      }
+    },
     "JRの駅を検索" : {
       "localizations" : {
         "en" : {
@@ -819,6 +835,38 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "位置情報を共有すると、地図はいちばん近いJRの駅から始まり、路線や歴史、訪れたい場所が見られます。アカウントは不要で、位置情報はこの端末の外に出ません。"
+          }
+        }
+      }
+    },
+    "全駅と地図を見る" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See all stations and map"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全駅と地図を見る"
+          }
+        }
+      }
+    },
+    "全駅と地図を見る、%@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See all stations and map, %@"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "全駅と地図を見る、%@"
           }
         }
       }
@@ -1347,34 +1395,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "折りたたみ"
-          }
-        }
-      }
-    },
-    "拡大するとこの範囲のJRの駅%lld件を表示します" : {
-      "localizations" : {
-        "en" : {
-          "variations" : {
-            "plural" : {
-              "one" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "Zoom in to see the %lld JR station here"
-                }
-              },
-              "other" : {
-                "stringUnit" : {
-                  "state" : "translated",
-                  "value" : "Zoom in to see the %lld JR stations here"
-                }
-              }
-            }
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "拡大するとこの範囲のJRの駅%lld件を表示します"
           }
         }
       }
@@ -2239,6 +2259,22 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "駅の詳細"
+          }
+        }
+      }
+    },
+    "駅の選択を解除" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deselect station"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "駅の選択を解除"
           }
         }
       }

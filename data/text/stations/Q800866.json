@@ -2,7 +2,7 @@
  "station_id": "Q800866",
  "name_ja": "八戸駅",
  "town": "Q191914",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -618,5 +618,93 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八戸駅",
+  "kana": "はちのへえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "八戸駅の周りは、開業当初は八戸市外の上長苗代村だった。結果として八戸市中心市街地から離れた位置に駅が開設されたが、1894年に青森線支線が開業し、八戸市中心部に八ノ戸駅が新設された。",
+   "en": "The area around Hachinohe Station was a village outside Hachinohe City when the station opened. As a result, the station was built away from the city's central urban area, but in 1894 a branch line opened and a new station was built in the center of Hachinohe City.",
+   "quotes": [
+    "当駅は開業当初は尻内駅と称し、駅の場所も駅開業当時は八戸市外の上長苗代村だった。",
+    "結果として現在の八戸市中心市街地（設置当時は八戸町）から離れた位置に駅が開設され、のち1894年（明治27年）に青森線支線（のちに八ノ戸線、八戸線に改称）が開業し当時の八戸市内に乗り入れ、八戸市中心部に八ノ戸駅（1907年（明治40年）に八戸駅に改称）が新設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "八戸駅は東日本旅客鉄道と青い森鉄道の駅である。八戸市中心市街地から西に5キロメートルの環境にあり、中心市街地との間は路線バスが15分間隔で運行されている。",
+   "en": "Hachinohe Station is a station of JR East and the Aoimori Railway. It is located 5 kilometers west of the central urban area of Hachinohe City, and route buses run at 15-minute intervals between the station and the central urban area.",
+   "quotes": [
+    "八戸駅（はちのへえき）は、青森県八戸市大字尻内町館田（たてだ）にある、東日本旅客鉄道（JR東日本）・青い森鉄道の駅である。",
+    "八戸市中心市街地から西に5キロメートルの環境にある。",
+    "中心市街地との間には、八戸市交通部・南部バスの2社により路線バスが15分間隔で運行されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八戸駅",
+    111956351
+   ],
+   [
+    "八戸市",
+    112191530
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82",
+    "revision": 112191530,
+    "revision_time": "2026-12-17T19:58:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q191914",
+    "chars": 3138
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "尻内駅の開業と八戸市中心部への乗り入れ",
+     "quotes": [
+      "日本鉄道青森線（のちに東北本線に改称）の尻内駅（しりうちえき）として開業。一般駅。東口の供用を開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2002,
+     "quote": "11月21日：駅ビル「うみねこプラザ」が開業。"
+    }
+   }
+  ]
+ }
 }

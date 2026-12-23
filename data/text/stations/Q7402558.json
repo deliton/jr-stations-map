@@ -2,7 +2,7 @@
  "station_id": "Q7402558",
  "name_ja": "西戸崎駅",
  "town": "Q26600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,121 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西戸崎駅",
+  "kana": "さいとざきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "西戸崎駅は、粕屋炭田で採掘された石炭を輸出するために建設された博多湾鉄道の石炭積出駅だった。駅の周りには西戸崎製油所や炭鉱の記念碑があり、炭鉱と石油精製の地でもあった。",
+   "en": "Saitozaki Station was a coal loading station on a railway built to export coal mined in a nearby coalfield. Around the station were the Saitozaki refinery and a monument to the coal mines, and it was also a place of coal mining and oil refining.",
+   "quotes": [
+    "粕屋炭田で採掘された石炭輸出のために建設された博多湾鉄道の石炭積出駅だった。",
+    "ロイヤル・ダッチ・シェルの日本法人「ライジングサン石油」が南洋産原油を輸入して精製する西戸崎製油所を1909年（明治42年）9月に開設したが、1915年（大正4年）に操業休止した。",
+    "西戸崎炭鉱の記念碑があり、僅かに元は炭鉱のあった地であった事が分かるものである｡"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西戸崎駅は福岡県福岡市東区にあり、九州旅客鉄道（JR九州）香椎線の起点駅である。駅は2015年3月14日の無人駅化により、駅遠隔案内システムで案内されている。",
+   "en": "Saitozaki Station is in Higashi Ward, Fukuoka, Fukuoka Prefecture, and is the starting station of the Kashii Line operated by JR Kyushu. Since it became unmanned on March 14, 2015, the station is guided by a remote station guidance system.",
+   "quotes": [
+    "西戸崎駅（さいとざきえき）は、福岡県福岡市東区西戸崎一丁目にある、九州旅客鉄道（JR九州）香椎線の駅である。",
+    "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）3月29日：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西戸崎駅",
+    111761678
+   ],
+   [
+    "福岡市",
+    112226156
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
+    "revision": 112226156,
+    "revision_time": "2026-12-20T11:12:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 原始",
+     "歴史 / 伝説時代・古代",
+     "歴史 / 中世前半",
+     "歴史 / 中世前半 / 元寇",
+     "歴史 / 中世後半",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表 / 原始 - 古墳時代",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q26600",
+    "chars": 6211
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "博多湾鉄道の石炭積出駅から始まる歴史",
+     "quotes": [
+      "粕屋炭田で採掘された石炭輸出のために建設された博多湾鉄道の石炭積出駅だった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "石積出駅",
+     "text": "石炭を積み出すための駅である。",
+     "quotes": [
+      "粕屋炭田で採掘された石炭輸出のために建設された博多湾鉄道の石炭積出駅だった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅化",
+     "text": "駅員が配置されない駅にすることである。",
+     "quotes": [
+      "2015年（平成27年）3月14日：駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

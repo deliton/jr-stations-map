@@ -2,7 +2,7 @@
  "station_id": "Q801496",
  "name_ja": "水道橋駅",
  "town": "Q3347196",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -327,5 +327,93 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "水道橋駅",
+  "kana": "すいどうばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "甲武鉄道の駅として開業した水道橋駅の歴史",
+   "en": "History of Suidōbashi Station, opened as a railway company's station",
+   "quotes": [
+    "1906年（明治39年）",
+    "9月24日：甲武鉄道の駅として開業。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅名は神田上水が神田川を渡る地点にあった水路橋である神田上水懸樋が近くにあったことに由来する。江戸時代には大名や旗本の武家屋敷が立ち並ぶ小川町と呼ばれ、明治維新後は陸軍練兵場として使用された。",
+   "en": "The station takes its name from an aqueduct bridge nearby, where the Kanda waterworks channel crossed the river. In the Edo period the area was known as Ogawa Town, lined with residences of daimyo and hatamoto samurai. After the Meiji Restoration it was used as an army drill ground.",
+   "quotes": [
+    "駅名は神田上水が神田川を渡る地点にあった水路橋である神田上水懸樋が近くにあったことに由来する。",
+    "江戸時代に徳川家康をはじめとする歴代の将軍が城下町として開発し、大名や旗本の武家屋敷が立ち並ぶ町となり、江戸時代を通じて小川町と呼ばれていた。",
+    "明治維新後は陸軍練兵場として使用された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "水道橋駅は東京都千代田区・文京区にある、JR東日本・東京都交通局（都営地下鉄）の駅である。JR東日本の1番線と2番線ではホームドアの使用が始まっている。",
+   "en": "Suidōbashi Station is in Chiyoda, Tokyo, and is a station of JR East and the Tokyo Metropolitan Bureau of Transportation (Toei Subway). Platform screen doors have come into use on platforms 1 and 2 of the JR East lines.",
+   "quotes": [
+    "水道橋駅（すいどうばしえき）は、東京都千代田区・文京区にある、東日本旅客鉄道（JR東日本）・東京都交通局（都営地下鉄）の駅である。",
+    "2月12日：JR東日本の1番線でホームドアの使用を開始。",
+    "3月18日：JR東日本の2番線でホームドアの使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "神田上水懸樋",
+    "reading": null,
+    "term_en": "Kanda waterworks aqueduct",
+    "ja": "神田上水が神田川を渡る地点にあった水路橋である。",
+    "en": "An aqueduct bridge where the Kanda waterworks channel crossed the river.",
+    "quotes": [
+     "駅名は神田上水が神田川を渡る地点にあった水路橋である神田上水懸樋が近くにあったことに由来する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "水道橋駅",
+    110686151
+   ],
+   [
+    "神田三崎町",
+    110098768
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神田三崎町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E7%94%B0%E4%B8%89%E5%B4%8E%E7%94%BA",
+    "revision": 110098768,
+    "revision_time": "2026-06-29T06:34:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E7%94%B0%E4%B8%89%E5%B4%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q3347196",
+    "chars": 1286
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q850472",
  "name_ja": "飯能市",
  "name_en": "Hannō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,7 +134,9 @@
    "quotes": [
     "江戸時代 - 江戸での相次ぐ火事により木材の需要が増え、入間川や高麗川の水運により10日ほどで運ばれる飯能の材木は「西川材」と呼ばれ栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の西川材",
+   "title_en": "Nishikawa timber in the Edo period"
   },
   {
    "ja": "1852年、当地で医者の岡部均平と秩父市の医者伊古田純道により、日本初の帝王切開が行われた。",
@@ -142,7 +144,9 @@
    "quotes": [
     "1852年 - 当地で医者の岡部均平と秩父市の医者伊古田純道により、日本初の帝王切開が行われる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "日本初の帝王切開",
+   "title_en": "Japan's first cesarean section"
   },
   {
    "ja": "1868年7月、飯能戦争で振武軍と新政府軍が戦い、民家200軒と4か寺が焼失した。",
@@ -150,7 +154,9 @@
    "quotes": [
     "1868年7月12日（旧暦5月23日） - 渋沢成一郎の率いる振武軍が当地の能仁寺などに屯集。これを追討する新政府軍と23日未明より戦闘となり、半日ほどで新政府軍が勝利。民家200軒、4か寺が焼失する被害を受けた（飯能戦争）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "飯能戦争と焼失",
+   "title_en": "Battle of Hanno and Burning"
   },
   {
    "ja": "2004年、環境省エコツーリズムモデル事業地区に選定された。",
@@ -158,9 +164,20 @@
    "quotes": [
     "2004年 - 環境省エコツーリズムモデル事業地区に選定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "エコツーリズムモデル地区",
+   "title_en": "Ecotourism model district"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1852, the first caesarean section in Japan was performed locally by doctors Okabe Kinpei and Ikoda Junmichi of Chichibu City."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

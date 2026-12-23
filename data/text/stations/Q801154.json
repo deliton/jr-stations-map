@@ -2,7 +2,7 @@
  "station_id": "Q801154",
  "name_ja": "舞浜駅",
  "town": "Q319729",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,5 +244,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "舞浜駅",
+  "kana": "まいはまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "西浦安から舞浜へ",
+   "en": "From Nishi-Urayasu to Maihama",
+   "quotes": [
+    "当初は西浦安（にしうらやす）という名称で計画されていた。",
+    "最終的には所在地の名を採って「舞浜駅」に変更された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "舞浜駅は千葉県浦安市舞浜にあり、JR東日本京葉線の駅である。京葉線の列車のほか、西船橋駅から武蔵野線に乗り入れる列車も停車する。駅南方には東京ディズニーリゾートが広がっている。",
+   "en": "Maihama Station is in Maihama, Urayasu, Chiba Prefecture, and is a JR East station on the Keiyō Line. As well as Keiyō Line trains, trains running through onto the Musashino Line from Nishi-Funabashi Station also stop here. South of the station lies a large resort complex.",
+   "quotes": [
+    "舞浜駅（まいはまえき）は、千葉県浦安市舞浜にある、東日本旅客鉄道（JR東日本）京葉線の駅。",
+    "京葉線の列車のほか、西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+    "駅南方には東京ディズニーランド(TDL)（徒歩4分）と東京ディズニーシー(TDS)（徒歩20分）をはじめとして東京ディズニーリゾート(TDR)が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ディズニーリゾートライン",
+    "reading": null,
+    "term_en": "Resort transit line",
+    "ja": "ディズニーリゾートラインは、舞浜駅の乗換駅となる路線である。",
+    "en": "A line where passengers transfer trains at Maihama Station.",
+    "quotes": [
+     "ディズニーリゾートライン（リゾートゲートウェイ・ステーション）への乗換駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "舞浜駅",
+    111901159
+   ],
+   [
+    "浦安市",
+    112237582
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浦安市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%AE%89%E5%B8%82",
+    "revision": 112237582,
+    "revision_time": "2026-12-21T10:49:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%A6%E5%AE%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q319729",
+    "chars": 3734
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "舞浜駅の周辺は、1969年に東西線の浦安駅が開業した浦安地域の一部である。駅周辺は1970年に埋立工事が完了した地区で、1975年に舞浜の町名が誕生した後、1983年に東京ディズニーランドが開業した。",
+     "quotes": [
+      "1970年（昭和45年）11月 - C地区（舞浜）の埋立工事が完了。",
+      "1975年（昭和50年）\n11月29日 - 舞浜が誕生。"
+     ]
+    }
+   }
+  ]
+ }
 }

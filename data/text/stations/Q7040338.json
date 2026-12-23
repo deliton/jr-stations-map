@@ -2,7 +2,7 @@
  "station_id": "Q7040338",
  "name_ja": "西御料駅",
  "town": "Q200740",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -90,7 +90,7 @@
   {
    "year": 1999,
    "ja": "ホームと待合室の場所が国道側から反対側に移される。",
-   "en": "The platform and waiting room are moved from the Kokudō side to the opposite side.",
+   "en": "The platform and waiting room are moved from the national highway side to the opposite side.",
    "quote": "1999年（平成11年）：国道拡幅と西御料駅付近の宅地開発に伴い、ホームと待合室の場所が、国道側から反対側に移された。",
    "source": "S1"
   }
@@ -109,5 +109,103 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西御料駅",
+  "kana": "にしごりょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮乗降場から正規の駅へ",
+   "en": "From a temporary platform to a full station",
+   "quotes": [
+    "1957年（昭和32年）12月1日：富良野線に気動車を投入。併せて西御料仮乗降場として西神楽駅 - 旭川駅間に新設。",
+    "1958年（昭和33年）3月25日：正規の駅として開業。旅客のみ取扱い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "西御料駅は、1957年に富良野線の気動車運転開始に伴い新設された駅のひとつである。当地はもともと御料地であり、「御料」と呼ばれていたが、その西方にあるため西を冠した。",
+   "en": "Nishi-Goryō Station is one of the stations newly opened in 1957 with the start of diesel railcar operations on the Furano Line. The area was originally imperial estate land, known by a name meaning imperial property, and the prefix for west was added because the station lies west of it.",
+   "quotes": [
+    "1957年（昭和32年）から富良野線の気動車列車が運転開始されたことに伴い、新設された駅のひとつである。",
+    "当地はもともと御料地であり、「御料」と呼ばれていたが、その西方にあるため西を冠した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西御料駅は北海道旭川市にあり、北海道旅客鉄道（JR北海道）富良野線の駅である。駅番号はF31である。",
+   "en": "Nishi-Goryō Station is in Asahikawa, Hokkaido, and is a station on the Furano Line operated by JR Hokkaido. Its station number is F31.",
+   "quotes": [
+    "西御料駅（にしごりょうえき）は北海道旭川市西御料4条3丁目にある北海道旅客鉄道（JR北海道）富良野線の駅である。",
+    "駅番号はF31。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仮乗降場",
+    "reading": null,
+    "term_en": "temporary platform",
+    "ja": "西御料仮乗降場は、1957年12月1日に西神楽駅と旭川駅の間に新設された仮の乗降場である。",
+    "en": "Nishi-Goryō temporary platform was a provisional stop newly opened on 1 December 1957 between Nishi-Kagura Station and Asahikawa Station.",
+    "quotes": [
+     "1957年（昭和32年）12月1日：富良野線に気動車を投入。併せて西御料仮乗降場として西神楽駅 - 旭川駅間に新設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "御料地",
+    "reading": null,
+    "term_en": "imperial estate land",
+    "ja": "当地はもともと御料地であり、「御料」と呼ばれていた。",
+    "en": "The area was originally imperial estate land, known by a name meaning imperial property.",
+    "quotes": [
+     "当地はもともと御料地であり、「御料」と呼ばれていたが、その西方にあるため西を冠した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西御料駅",
+    111786731
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

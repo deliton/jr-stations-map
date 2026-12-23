@@ -2,7 +2,7 @@
  "station_id": "Q2898306",
  "name_ja": "芳養駅",
  "town": "Q304266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,7 +182,94 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Haya Station is a station in Tanabe, Wakayama Prefecture, on the JR West Kisei Main Line (Kinokuni Line). On the Kisei Main Line it is known, along with Asso Station and Shimizuura Station, as a station with a hard-to-read name."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Haya Station is in Tanabe, Wakayama Prefecture, and is served by JR West on the Kisei Main Line (Kinokuni Line). On the Kisei Main Line, Haya Station is known, along with Asso Station and Shimizuura Station, as a station with hard-to-read name."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "芳養駅",
+  "kana": "はやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "熊野水軍の根拠地だった田辺",
+   "en": "Tanabe, Base of the Kumano Navy",
+   "quotes": [
+    "この田辺は熊野水軍の根拠地でもあった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "芳養は、1942年に下芳養村が田辺市へ合併された地である。田辺は熊野水軍の根拠地でもあった。",
+   "en": "Haya is the area where a village merges into Tanabe in 1942. Tanabe also serves as a base of the Kumano naval forces.",
+   "quotes": [
+    "1942年（昭和17年）5月20日 - 西牟婁郡田辺町 ・下芳養村が新設合併して田辺市が発足。",
+    "この田辺は熊野水軍の根拠地でもあった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "芳養駅は、和歌山県田辺市にある紀勢本線の駅である。2020年3月14日からICカード「ICOCA」が利用可能となっている。",
+   "en": "Haya Station is a station on the Kisei Main Line in Tanabe, Wakayama Prefecture. Since March 14, 2020, the IC card ICOCA has been usable here.",
+   "quotes": [
+    "芳養駅（はやえき）は、和歌山県田辺市芳養松原にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "2020年（令和2年）3月14日：ICカード「ICOCA」が利用可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芳養駅",
+    111120023
+   ],
+   [
+    "田辺市",
+    112204216
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "田辺市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E8%BE%BA%E5%B8%82",
+    "revision": 112204216,
+    "revision_time": "2026-12-18T17:40:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B0%E8%BE%BA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者及びゆかりの深い関係者 / 歴史上の人物・政治家・実業家"
+    ],
+    "qid": "Q304266",
+    "chars": 902
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

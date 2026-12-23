@@ -2,7 +2,7 @@
  "station_id": "Q988687",
  "name_ja": "伊那大島駅",
  "town": "Q222825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,5 +215,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊那大島駅",
+  "kana": "いなおおしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊那電気鉄道の延伸時に開設された駅の歴史",
+   "en": "History of a station opened during a railway extension",
+   "quotes": [
+    "1922年（大正11年）7月13日：伊那電気鉄道上片桐駅 - 当駅間延伸時に終着駅（一般駅）として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "伊那大島駅は天竜川河岸段丘の端に位置する駅である。周辺ではナシ等の果物が生産され、駅から発送されていた。",
+   "en": "Ina-Ōshima Station is located at the edge of the Tenryūgawa river terrace. Pears and other fruit were produced in the surrounding area and shipped from the station.",
+   "quotes": [
+    "天竜川河岸段丘の端に位置しており、駅前には断崖がある。",
+    "ナシ等、周辺で生産された果物の発送があった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "36災害",
+    "reading": "さぶろくさいがい",
+    "term_en": "36 disaster",
+    "ja": "1961年の大水害が、年号から36災害と呼ばれる。",
+    "en": "The great flood of 1961 is called the 36 disaster, after its year label.",
+    "quotes": [
+     "1961年（昭和36年）6月27日 − 大水害が起きる。年号から36災害（さぶろくさいがい）と呼ばれる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊那大島駅",
+    110456092
+   ],
+   [
+    "松川町",
+    112198606
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松川町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B7%9D%E7%94%BA",
+    "revision": 112198606,
+    "revision_time": "2026-12-18T09:00:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q222825",
+    "chars": 659
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "松川町にある東海旅客鉄道（JR東海）飯田線の駅である。駅の周りには松川町役場、松川町立松川中学校、大島郵便局などがある。",
+     "quotes": [
+      "伊那大島駅（いなおおしまえき）は、長野県下伊那郡松川町元大島にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+      "松川町役場",
+      "松川町立松川中学校",
+      "大島郵便局"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5360370",
  "name_ja": "志井公園駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,5 +125,97 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "志井公園駅",
+  "kana": "しいこうえんえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "志井公園駅は北九州市小倉南区にあるJR九州日田彦山線の駅である。2023年3月18日に終日無人化された。",
+   "en": "Shii-Kōen Station is a station on the Hitahikosan Line operated by JR Kyushu in Kokuraminami Ward, Kitakyūshū. On March 18, 2023, it became unstaffed all day.",
+   "quotes": [
+    "志井公園駅（しいこうえんえき）は、福岡県北九州市小倉南区志井六丁目にある、九州旅客鉄道（JR九州）日田彦山線の駅である。",
+    "2023年（令和5年）3月18日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北九州モノレール",
+    "reading": null,
+    "term_en": "",
+    "ja": "北九州モノレールは北九州高速鉄道小倉線の通称である。",
+    "en": "This monorail is the common name of a monorail line, the Kokura Line of a local high-speed rail operator.",
+    "quotes": [
+     "すぐそばに北九州高速鉄道小倉線（北九州モノレール）の企救丘駅が設置されており"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "志井公園駅",
+    108819722
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日田彦山線の駅と周辺の開発",
+     "quotes": [
+      "すぐそばに北九州高速鉄道小倉線（北九州モノレール）の企救丘駅が設置されており、小倉駅までの運賃はJR九州のほうが北九州モノレールより安いため、北九州高速鉄道の出資元である北九州市はモノレールがJRに乗客を奪われることを懸念し、当初当駅開設に反対した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "志井公園駅の周辺は、小倉南区の中央部に開発された住宅地である。駅の開設をめぐっては、北九州市が北九州モノレールの乗客減少を懸念して当初反対した。",
+     "quotes": [
+      "小倉南区の中央部に開発された住宅地に立地する。",
+      "当初当駅開設に反対した。"
+     ]
+    }
+   }
+  ]
+ }
 }

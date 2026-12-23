@@ -2,7 +2,7 @@
  "station_id": "Q5358756",
  "name_ja": "富田駅",
  "town": "Q26410",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,79 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "富田駅",
+  "kana": "とみだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "関西鉄道の延伸で開業",
+   "en": "Opened with the extension of a former railway",
+   "quotes": [
+    "1894年（明治27年）7月5日：関西鉄道桑名仮停車場 - 四日市間延伸時に開業。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "富田駅は三重県四日市市にあり、JR東海と三岐鉄道の駅である。周辺施設は近鉄富田駅と概ね重複するが、郵便局などの公共施設は当駅東口の周辺に多く点在している。",
+   "en": "Tomida Station is in Yokkaichi, Mie Prefecture, and is a station of JR Central and a private railway. Its surrounding facilities mostly overlap with those of the nearby station of another railway, but public facilities such as the post office are scattered in large numbers around the east exit of this station.",
+   "quotes": [
+    "富田駅（とみだえき）は、三重県四日市市富田三丁目にある、東海旅客鉄道（JR東海）・三岐鉄道の駅である。",
+    "周辺施設は近鉄富田駅と概ね重複するが、郵便局などの公共施設は当駅東口の周辺に多く点在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富田駅 (三重県)",
+    110264911
+   ],
+   [
+    "四日市市",
+    112203381
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "四日市市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82",
+    "revision": 112203381,
+    "revision_time": "2026-12-18T15:57:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%9B%E6%97%A5%E5%B8%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代以降の沿革",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q26410",
+    "chars": 3937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富田駅の周辺は、1941年に富田町が四日市市に編入された地域である。",
+     "quotes": [
+      "1941年（昭和16年）2月11日 - 三重郡日永村・常磐村・羽津村・富田町・富洲原町を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

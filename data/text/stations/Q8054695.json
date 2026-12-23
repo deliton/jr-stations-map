@@ -2,7 +2,7 @@
  "station_id": "Q8054695",
  "name_ja": "横山駅",
  "town": "Q846335",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,5 +214,101 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "横山駅",
+  "kana": "よこやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "七尾鉄道の駅として開業",
+   "en": "Opened as a station of a former private railway",
+   "quotes": [
+    "1901年（明治34年）6月15日：七尾鉄道の宇野気駅 - 高松駅間に新設開業（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "横山駅の周辺は、能登地方と加賀地方をつなぐ街道に位置し、江戸時代には宿場町として栄えた地域である。",
+   "en": "Yokoyama Station sits on an old road linking two regions and is an area that flourished as a post town in the Edo period.",
+   "quotes": [
+    "能登地方と加賀地方をつなぐ街道に位置し、江戸時代には宿場町として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "横山駅は石川県かほく市にあるJR西日本七尾線の駅である。現在の駅舎は2010年に建て替えられた3代目である。",
+   "en": "Yokoyama Station is a station on the Nanao Line of JR West in Kahoku, Ishikawa Prefecture. The current station building is the third generation, rebuilt in 2010.",
+   "quotes": [
+    "横山駅（よこやまえき）は、石川県かほく市横山にある、西日本旅客鉄道（JR西日本）七尾線の駅である。",
+    "2010年（平成22年）：駅舎建て替え（3代目）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "国鉄",
+    "reading": null,
+    "term_en": "Japanese National Railways",
+    "ja": "国鉄は帝国鉄道庁の略称であり、横山駅は1907年に帝国鉄道庁（国鉄）の駅となる。",
+    "en": "JNR is the abbreviation of the Imperial Railways Agency, and Yokoyama Station became a station of the Imperial Railways Agency (JNR) in 1907.",
+    "quotes": [
+     "1907年（明治40年）7月1日：七尾鉄道が鉄道国有法により国有化。帝国鉄道庁（国鉄）の駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）：駅舎建て替え（3代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "横山駅 (石川県)",
+    101601053
+   ],
+   [
+    "かほく市",
+    112205228
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "かほく市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BB%E3%81%8F%E5%B8%82",
+    "revision": 112205228,
+    "revision_time": "2026-12-18T22:01:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%8B%E3%81%BB%E3%81%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q846335",
+    "chars": 724
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "市",
+     "en": "City"
+    }
+   }
+  ]
+ }
 }

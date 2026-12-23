@@ -2,7 +2,7 @@
  "station_id": "Q7497906",
  "name_ja": "塩崎駅",
  "town": "Q577309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,5 +165,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "塩崎駅",
+  "kana": "しおざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "戦後に具体化した駅設置運動と請願駅",
+   "en": "Post-War Station Campaigns and Petition Stations",
+   "quotes": [
+    "昭和初期からの駅設置運動が戦後に具体化し、建設費を地元負担の請願駅として建設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "塩崎駅は山梨県甲斐市にあり、東日本旅客鉄道中央本線の駅である。周辺は住宅地の中にある。",
+   "en": "Shiozaki Station is in Kai, Yamanashi Prefecture, and is a station on the JR East Chūō Main Line. It is in a residential area.",
+   "quotes": [
+    "塩崎駅（しおざきえき）は、山梨県甲斐市下今井にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "住宅地の中にある駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2014,
+   "quote": "2014年（平成26年）10月8日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "塩崎駅",
+    110104874
+   ],
+   [
+    "甲斐市",
+    112163791
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "甲斐市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E6%96%90%E5%B8%82",
+    "revision": 112163791,
+    "revision_time": "2026-12-15T15:37:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B2%E6%96%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 先史 / 縄文時代",
+     "歴史 / 先史 / 弥生時代",
+     "歴史 / 古代 / 古墳時代",
+     "歴史 / 中世",
+     "歴史 / 中世 / 平安時代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 明治",
+     "歴史 / 近現代 / 大正",
+     "歴史 / 近現代 / 昭和",
+     "歴史 / 近現代 / 平成",
+     "歴史 / 近現代 / 令和"
+    ],
+    "qid": "Q577309",
+    "chars": 2390
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "駅の周りは1875年に発足した塩崎村の地域である。1955年に塩崎村と登美村が合併して双葉町が発足し、2004年に双葉町は甲斐市の発足に加わった。",
+     "quotes": [
+      "1875年（明治08年） - 1月から10月にかけて現在の市域の原型となる以下の村が発足。",
+      "塩崎村",
+      "1955年（昭和30年）3月5日 - 塩崎村と登美村が合併して双葉町が発足。",
+      "2004年（平成16年）9月1日 - 中巨摩郡竜王町・敷島町・北巨摩郡双葉町が合併して甲斐市が発足。"
+     ]
+    }
+   }
+  ]
+ }
 }

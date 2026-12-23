@@ -2,7 +2,7 @@
  "station_id": "Q3601198",
  "name_ja": "南千歳駅",
  "town": "Q693237",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -392,5 +392,83 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南千歳駅",
+  "kana": "みなみちとせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千歳空港駅の開業と南千歳駅への改称",
+   "en": "Opening of an Airport Station and Renaming to Minami-Chitose",
+   "quotes": [
+    "1992年（平成4年）、新千歳空港の新旅客ターミナルビルが開業し、合わせて当駅から新千歳空港駅までの千歳線支線が開業。これにより千歳空港時代からの旅客ターミナルビルは廃止となり、当駅の駅名も南千歳駅と改称された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "千歳は太平洋と日本海を繋ぐ交通の要衝として知られていた。駅の周りでは、1980年10月に千歳空港駅が開業した。",
+   "en": "Chitose was known as a key transport hub linking the Pacific Ocean and the Sea of Japan. Around the station, an airport station opened in October 1980.",
+   "quotes": [
+    "千歳（シコツ）は札幌の低地帯と勇払原野の間にあり、太平洋と日本海を繋ぐ交通の要衝「千歳越え、シコツ越え」として知られていた。",
+    "10月1日：日本国有鉄道（国鉄）千歳線電化開業に合わせ、千歳空港駅として開業。旅客のみ取扱い。開業セレモニーに際し、岡田奈々が「一日駅長」を務める。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南千歳駅は北海道千歳市平和にある。所属線の千歳線に加えて石勝線が乗り入れ、東室蘭・函館方面や帯広・釧路方面への特急列車なども停車する。",
+   "en": "Minami-Chitose Station is in Chitose, Hokkaido. Besides the Chitose Line it belongs to, the Sekishō Line also runs trains into it, and limited express trains toward Higashi-Muroran and Hakodate and toward Obihiro and Kushiro also stop here.",
+   "quotes": [
+    "南千歳駅（みなみちとせえき）は、北海道千歳市平和にある北海道旅客鉄道（JR北海道）の駅である。",
+    "所属線である千歳線に加えて当駅を起点とする石勝線が乗り入れ、千歳線の新千歳空港駅へ向かう支線（通称：空港支線）の分岐駅でもある。",
+    "東室蘭・函館方面への特急列車「北斗」「すずらん」、帯広・釧路方面への特急列車「おおぞら」「とかち」、快速列車「エアポート」を含む全ての旅客列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1980,
+   "quote": "9月：駅舎竣工。道内の鉄道駅では初の昇り専用エスカレーター、航空会社のサービスに準じたオープンカウンター式の案内・券売窓口、新幹線駅と同様のフラップ式発車案内板を備えた。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南千歳駅",
+    111664271
+   ],
+   [
+    "千歳市",
+    112164017
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千歳市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E6%AD%B3%E5%B8%82",
+    "revision": 112164017,
+    "revision_time": "2026-12-15T16:05:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E6%AD%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q693237",
+    "chars": 3479
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q801256",
  "name_ja": "新潟大学前駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -232,5 +232,119 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新潟大学前駅",
+  "kana": "にいがただいがくまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は住宅地であり、大学の隣接地域であることから学生向けのアパートが数多く軒を連ねる。駅は1984年に越後線の電化完成と共に開業した。",
+   "en": "The area around the station is residential, and because it borders a university, many apartments for students line the streets. The station opened in 1984 together with the completion of the Echigo Line's electrification.",
+   "quotes": [
+    "駅周辺は住宅地となっており、また大学の隣接地域であることから学生向けのアパートが数多く軒を連ねる。",
+    "1984年（昭和59年）、越後線の電化完成と共に開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "新潟県新潟市西区にある東日本旅客鉄道（JR東日本）越後線の駅である。駅構内にはキオスクやNewDaysは設置されていない。",
+   "en": "It is a station on the Echigo Line, operated by JR East, in Nishi Ward, Niigata, Niigata Prefecture. There is no kiosk or NewDays inside the station.",
+   "quotes": [
+    "新潟大学前駅（にいがただいがくまええき）は、新潟県新潟市西区坂井砂山四丁目にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "駅構内にはキオスクやNewDaysは設置されていない（ただし、前述の通り、当駅の開業時には売店が設けられていた）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新大駅",
+    "reading": null,
+    "term_en": "Niigata University Station abbreviation",
+    "ja": "新潟大学前駅の地元での略称の一つである。",
+    "en": "One of the local nicknames for Niigata University Station.",
+    "quotes": [
+     "地元では「新大前駅（しんだいまええき）」「新大前」「新大駅」などといった略称が使われている"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "指定席券売機",
+    "reading": null,
+    "term_en": "reserved seat ticket machine",
+    "ja": "2010年2月に設置された、越後線の中間駅としては初めて設置された券売機である。",
+    "en": "A ticket machine installed in February 2010, the first of its kind at Nakama Station on the Echigo Line.",
+    "quotes": [
+     "なお、2010年（平成22年）2月に設置された指定席券売機は、越後線の中間駅としては初めて設置されたものである。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "みどりの窓口",
+    "reading": null,
+    "term_en": "Green Window",
+    "ja": "1997年1月23日に設置され、2010年2月9日に営業を終了した窓口である。",
+    "en": "A ticket window that was set up on January 23, 1997, and closed on February 9, 2010.",
+    "quotes": [
+     "1997年（平成9年）1月23日：みどりの窓口を設置。",
+     "2月9日：みどりの窓口の営業を終了。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新潟大学前駅",
+    111870369
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と設備拡充の歴史",
+     "quotes": [
+      "1984年（昭和59年）、越後線の電化完成と共に開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

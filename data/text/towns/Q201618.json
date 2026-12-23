@@ -2,7 +2,7 @@
  "town_id": "Q201618",
  "name_ja": "福井市",
  "name_en": "Fukui",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,7 +310,7 @@
   {
    "year": 1942,
    "ja": "福井市に吉田郡円山西村が編入される。",
-   "en": null,
+   "en": "A village is annexed to Fukui.",
    "quote": "1942年（昭和17年）5月5日 - 吉田郡円山西村を編入する。人口が10万人を超える。",
    "source": "S2"
   },
@@ -338,14 +338,14 @@
   {
    "year": 1971,
    "ja": "福井市に足羽郡足羽町が編入される。",
-   "en": "Asuwa Town is annexed by Fukui.",
+   "en": "Asuwa Town is annexed to Fukui City.",
    "quote": "1971年（昭和46年）9月1日 - 足羽郡足羽町を編入する。",
    "source": "S2"
   },
   {
    "year": 2006,
    "ja": "足羽郡美山町・丹生郡清水町・越廼村などが編入され、足羽郡が消滅する。",
-   "en": "Miyama Town, Shimizu Town, Koshino Village and others are annexed, and the district is abolished.",
+   "en": "Another town, Shimizu, Koshino Village and others are annexed, and the district ceases to exist.",
    "quote": "2006年（平成18年）2月1日 - 足羽郡美山町、丹生郡清水町及び越廼村を編入する。これにより、足羽郡が消滅。",
    "source": "S2"
   }
@@ -357,7 +357,9 @@
    "quotes": [
     "1948年（昭和23年）6月28日 - 福井地震、36,184戸倒壊、死者3769人。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福井地震による倒壊",
+   "title_en": "Collapse in the Fukui earthquake"
   },
   {
    "ja": "1945年に福井空襲があり、36,060戸が焼失した。",
@@ -365,7 +367,9 @@
    "quotes": [
     "1945年（昭和20年）7月19日 - 福井空襲、36,060戸焼失、死者1583人。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福井空襲による焼失",
+   "title_en": "Burned in the Fukui air raid"
   },
   {
    "ja": "1963年1月の三八豪雪で、福井市内は213cmの最深積雪を記録した。",
@@ -373,7 +377,9 @@
    "quotes": [
     "1月 - 三八豪雪、福井市内で213cm（観測史上1位）の最深積雪を記録する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "三八豪雪の最深積雪",
+   "title_en": "Deepest snow in the Sanpachi heavy snowfall"
   },
   {
    "ja": "2004年の福井豪雨では、最大雨量87mm/hを記録した。",
@@ -381,7 +387,9 @@
    "quotes": [
     "2004年（平成16年）7月18日 - 福井豪雨。最大雨量87mm/hを記録。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "福井豪雨の最大雨量",
+   "title_en": "Peak rainfall of the Fukui torrential rain"
   }
  ],
  "dropped": [
@@ -391,5 +399,8 @@
    "item": "Maruyama West Village is annexed by Fukui."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

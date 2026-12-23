@@ -2,7 +2,7 @@
  "station_id": "Q4699452",
  "name_ja": "会津中川駅",
  "town": "Q1205033",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,14 +125,14 @@
   {
    "year": 2011,
    "ja": "会津中川駅を含む会津宮下 - 会津大塩間でバス代行が開始される。",
-   "en": "Bus substitute service begins between Aizu-Miyashita and Aizu-Ōshio, which includes Aizu-Nakagawa Station.",
+   "en": "Bus replacement service begins on the section that includes Aizu-Nakagawa Station, between two other stations.",
    "quote": "8月26日：会津宮下 - 当駅 - 会津大塩間でバス代行を開始。",
    "source": "S1"
   },
   {
    "year": 2011,
    "ja": "会津中川駅を含む会津宮下 - 会津川口間で運転が再開され、バス代行が終了する。",
-   "en": "Train service resumes between Aizu-Miyashita and Aizu-Kawaguchi, which includes Aizu-Nakagawa Station, and the bus substitute service ends.",
+   "en": "Train service resumes on the section that includes Aizu-Nakagawa Station, between two other stations, and bus replacement service ends.",
    "quote": "12月3日：会津宮下 - 当駅 - 会津川口間で運転を再開（バス代行終了）。",
    "source": "S1"
   },
@@ -181,5 +181,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "会津中川駅",
+  "kana": "あいづなかがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは先史時代から人の暮らしが営まれた一帯である。江戸時代には天領「南山御蔵入」と呼ばれた。",
+   "en": "The area around the station has been home to people since prehistoric times. In the Edo period it was called a shogunal domain (tenryo) under a local name.",
+   "quotes": [
+    "この一帯は先史時代から人の暮らしが営まれ、縄文、弥生の遺跡が発掘されている。",
+    "江戸時代、天領「南山御蔵入」（みなみやま おくらいり）と呼ばれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "会津中川駅は福島県大沼郡金山町にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+   "en": "Aizu-Nakagawa Station is a station on the Tadami Line of JR East, in Kaneyama, Fukushima Prefecture.",
+   "quotes": [
+    "会津中川駅（あいづなかがわえき）は、福島県大沼郡金山町大字中川字坂下にある、東日本旅客鉄道（JR東日本）只見線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "会津中川駅",
+    111318748
+   ],
+   [
+    "金山町 (福島県)",
+    112197374
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "金山町 (福島県)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%B1%B1%E7%94%BA_%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29",
+    "revision": 112197374,
+    "revision_time": "2026-12-18T07:36:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%87%91%E5%B1%B1%E7%94%BA+%28%E7%A6%8F%E5%B3%B6%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205033",
+    "chars": 332
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "天領「南山御蔵入」と呼ばれた地域",
+     "quotes": [
+      "江戸時代、天領「南山御蔵入」（みなみやま おくらいり）と呼ばれた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around the station has been home to human settlement since prehistoric times. In the Edo period it was a shogunal domain (tenryō) known by a local name."
+   }
+  ]
+ },
+ "retranslated": 2
 }

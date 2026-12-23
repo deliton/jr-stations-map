@@ -2,7 +2,7 @@
  "town_id": "Q35765",
  "name_ja": "大阪市",
  "name_en": "Osaka",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -88,15 +88,19 @@
    "quotes": [
     "1619年 - 大坂城下は天領となり復興、大坂町奉行所が管轄。以降日本の物流の中心地として繁栄し、「天下の台所」と呼ばれる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大坂城下の天領化と天下の台所",
+   "title_en": "Castle-Town Osaka Becomes Shogunate Land, Nation's Kitchen"
   },
   {
    "ja": "1730年に堂島に世界初の近代的な商品先物取引所である堂島米会所が開かれた。",
-   "en": "In 1730 the rice exchange in Dōjima opened, the world's first modern commodity futures exchange.",
+   "en": "In 1730, the Dojima Rice Exchange, the world's first modern commodity futures exchange, opened in Dojima.",
    "quotes": [
     "1730年 - 堂島に世界初の近代的な商品先物取引所たる堂島米会所が開かれる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "堂島米会所の開設",
+   "title_en": "Opening of the Dojima Rice Exchange"
   },
   {
    "ja": "1724年の享保の大火で大坂市中の三分の二が焼け失せた。",
@@ -104,7 +108,9 @@
    "quotes": [
     "1724年 - 享保の大火。大坂市中の三分の二が焼け失せる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1934年に室戸台風が襲来し、暴風と高潮で市中各所が大被害を受けた。",
@@ -112,9 +118,20 @@
    "quotes": [
     "1934年 - 室戸台風襲来。暴風と高潮で市中各所で大被害を受ける。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "室戸台風による市中の大被害",
+   "title_en": "Typhoon Causes Great Damage Across the City"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "享保の大火による大坂の被害"
+  }
+ ],
+ "retranslated": 2
 }

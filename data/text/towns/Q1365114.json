@@ -2,7 +2,7 @@
  "town_id": "Q1365114",
  "name_ja": "港区 (大阪市)",
  "name_en": "Minato Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "港区 (大阪市)",
    "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8C%BA_%28%E5%A4%A7%E9%98%AA%E5%B8%82%29",
-   "revision": 111822929,
-   "revision_time": "2026-11-19T04:01:35Z",
+   "revision": 112229645,
+   "revision_time": "2026-12-20T16:45:05Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%AF%E5%8C%BA+%28%E5%A4%A7%E9%98%AA%E5%B8%82%29&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -63,36 +63,34 @@
  "timeline": [],
  "highlights": [
   {
-   "ja": "江戸時代に当区域では10新田が開発された。",
-   "en": "In the Edo period, 10 new fields were developed in this area.",
+   "ja": "江戸時代に港区の区域では10新田が開発された。",
+   "en": "In the Edo period, 10 new fields are developed in Minato.",
    "quotes": [
     "江戸時代になると、当区域には下記の10新田が開発された（人名は開発者）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の港区の新田開発",
+   "title_en": "Edo-period Minato land reclamation"
   },
   {
-   "ja": "1945年の大阪大空襲で区のほぼ全域が焼き払われ、人口は1945年11月に8,672人へ激減した。",
-   "en": "In the Ōsaka air raids of 1945, almost the entire ward was burned down, and the population plunged to 8,672 in November 1945.",
+   "ja": "1945年の大阪大空襲で港区はほぼ全域が焼き払われた。",
+   "en": "In 1945, the Ōsaka air raids burn almost all of Minato to the ground.",
    "quotes": [
-    "1945年（昭和20年）3月と6月の大阪大空襲によってほぼ全域が焼き払われ、1940年（昭和15年）の国勢調査で268,936人（1943年以降の区域のみ。1940年当時の区域では322,231人）だった人口が1945年11月の人口調査で8,672人と激減した。"
+    "1945年（昭和20年）3月と6月の大阪大空襲によってほぼ全域が焼き払われ"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1945年の大阪大空襲と港区",
+   "title_en": "1945 Ōsaka air raid and Minato"
   },
   {
-   "ja": "かつては淀川河口の三角州である難波八十島の一画に当たる。",
-   "en": "The area was once part of Naniwa no Yasoshima, a section of the delta at the mouth of a major river.",
+   "ja": "1684年に開削された安治川の南岸が1688年に市街化され、新川南が成立した。",
+   "en": "In 1688, the south bank of the Anjigawa River, which had been dug in 1684, was built up as a town, and Shinkawa Minami was established.",
    "quotes": [
-    "かつては淀川河口の三角州、難波八十島（なにわのやそしま）と形容された無数の小島の一画に当たる。"
+    "1684年（貞享元年）に開削された安治川の南岸が1688年（元禄元年）に市街化されて成立した新川南"
    ],
-   "source": "S2"
-  },
-  {
-   "ja": "1990年代に天保山ハーバービレッジがオープンし、区はレジャー地区に変貌しつつある。",
-   "en": "In the 1990s a harbourside leisure complex opened, and the ward was transforming into a leisure district.",
-   "quotes": [
-    "大阪におけるウォーターフロント開発の先駆けとして天保山ハーバービレッジがオープンした1990年代以降はレジャー地区に変貌しつつある。"
-   ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "安治川南岸の市街化と新川南",
+   "title_en": "South bank urbanization and Kawaminami"
   }
  ],
  "dropped": [
@@ -101,11 +99,24 @@
    "reason": "town event that is not about the town's formation",
    "item": {
     "year": 1925,
-    "text": "西区と北区の一部から港区が新設される。",
+    "text": "大阪市第二次市域拡張により港区が新設される。",
     "quote": "1925年（大正14年）の大阪市第二次市域拡張によって、西区・北区のそれぞれ一部から港区が新設された。",
     "source": "S2"
    }
+  },
+  {
+   "kind": "highlights",
+   "reason": "place name not from a source",
+   "item": "During the Edo period, 10 new fields were developed in the area of Minato Ward."
+  },
+  {
+   "kind": "highlights",
+   "reason": "place name not from a source",
+   "item": "In the 1945 Osaka air raids, almost the entire area of Minato Ward was burned to the ground."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 1
 }

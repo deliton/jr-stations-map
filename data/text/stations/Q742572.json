@@ -2,7 +2,7 @@
  "station_id": "Q742572",
  "name_ja": "さくらんぼ東根駅",
  "town": "Q823927",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "1901年に奥羽南線が延伸されたが、神町駅が市の中心部からは南に外れた位置にあった。1911年に新設された東根駅も、中心部から北に外れた温泉に近い場所に作られた。",
+   "en": "In 1901 a local line was extended, but Jimmachi Station was located south of the city center. In 1911 Higashine Station was also built, in a place north of the center near the hot springs.",
+   "quotes": [
+    "現在の奥羽本線の前身、奥羽南線が1901年（明治34年）に山形駅から楯岡駅（現・村山駅）まで延伸し、東根町（当時）内にも駅が設けられることとなったが、大日本帝国陸軍神町基地（現：山形空港、陸上自衛隊神町駐屯地）の最寄りになる神町駅だけで、市の中心部からは南に外れた位置であった。",
+    "その後、要望の高まりを受けて1911年（明治44年）に東根駅が新設されたが、開業前年に東根温泉が湧出したこともあって、こちらも中心部から北に外れた温泉に近い場所に作られた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山形県東根市にあるJR東日本の奥羽本線（山形線）の駅である。周辺は東根市の中心部に当たり、東口の駅前広場から山交バスや市民バス、タクシーが発着する。",
+   "en": "Higashine, Yamagata Prefecture, is the location of the Ōu Main Line (the line's Yamagata section) station operated by JR East. The area around the station is the center of Higashine, and from the east-side station plaza, buses of a local bus company, city buses and taxis depart and arrive.",
+   "quotes": [
+    "さくらんぼ東根駅（さくらんぼひがしねえき）は、山形県東根市さくらんぼ駅前1丁目にある、東日本旅客鉄道（JR東日本）の奥羽本線（山形線）の駅。",
+    "周辺は東根市の中心部に当たり、駅の東側には市役所などの市の機関や銀行、郊外型の小売店などがある。",
+    "東口の駅前には駅前広場があり、山交バスや市民バス、タクシーなどが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天童八楯",
+    "reading": null,
+    "term_en": "Eight Shields of Tendō",
+    "ja": "天童氏の一翼として長瀞氏・六田氏などが名乗り形成したものである。",
+    "en": "Formed as one wing of the Tendō clan by other local families.",
+    "quotes": [
+     "戦国時代には、血統的には宗家に当たる最上氏と比肩する勢力を築いた天童氏の一翼として、長瀞氏・六田氏などと名乗り天童八楯を形成する。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "さくらんぼ東根駅",
+    110591217
+   ],
+   [
+    "東根市",
+    112197078
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東根市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%A0%B9%E5%B8%82",
+    "revision": 112197078,
+    "revision_time": "2026-12-18T07:12:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%A0%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市名の由来",
+     "観光 / 歴史・文化"
+    ],
+    "qid": "Q823927",
+    "chars": 2265
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "蟹沢駅の設置と現在地への移転",
+     "quotes": [
+      "第二次大戦後の1954年（昭和29年）に入ると、神町駅と東根駅の中間に蟹沢駅（かにさわえき）が設置されたが、当時は簡素な無人駅で、普通列車でも大半が通過するほどの閑散駅であった。",
+      "その核施設として蟹沢駅を福島方に約1 km移設・整備した新幹線停車駅とすることになり、1999年（平成11年）に移転の上改称し開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

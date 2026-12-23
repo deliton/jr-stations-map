@@ -2,7 +2,7 @@
  "station_id": "Q5366569",
  "name_ja": "はりま勝原駅",
  "town": "Q209801",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -206,5 +206,108 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "姫路市の要望により開設した請願駅",
+   "en": "Request station opened at Himeji's behest",
+   "quotes": [
+    "当駅は姫路市の要望により開設した請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当地は1960年ごろに姫路市による電車区誘致運動の候補地として挙げられたことがあったが、電車区は網干駅西方に設置された。",
+   "en": "Around 1960, this site was put forward as a candidate in Himeji's campaign to attract a train depot, but the depot was built west of Aboshi Station.",
+   "quotes": [
+    "当地は1960年ごろに姫路市による電車区誘致運動の候補地として挙げられたことがあったが、電車区は網干駅西方に設置された（現在の網干総合車両所）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "兵庫県姫路市にあるJR西日本山陽本線の駅であり、駅周辺は住宅開発等が著しい。",
+   "en": "This is a station on the San’yō Main Line operated by JR West, in Himeji, Hyōgo Prefecture, and the area around the station has seen extensive residential development and the like.",
+   "quotes": [
+    "はりま勝原駅（はりまかつはらえき）は、兵庫県姫路市勝原区熊見にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅周辺は住宅開発等が著しい。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ラモート合併",
+    "reading": null,
+    "term_en": "1946 merger under GHQ",
+    "ja": "GHQ指揮下でニコラス・D・ラモート中佐が関与した1946年の合併を指す名称である。",
+    "en": "A name for the 1946 merger in which a lieutenant colonel under GHQ command was involved.",
+    "quotes": [
+     "1946年の合併はGHQ指揮下でアメリカ第31軍政部部長のニコラス・D・ラモート中佐が関与したことから「ラモート合併」と称される（後述）。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "区",
+    "reading": null,
+    "term_en": "ward",
+    "ja": "姫路市の「区」は、市の一部に広域地名として存在する名称であり、区役所はなく法人格もない。",
+    "en": "In Himeji, a ku is a broad area name used for part of the city. It has no ward office and no legal personality.",
+    "quotes": [
+     "市の一部に広域地名としての「区」が存在する。",
+     "これは地名の一部であり、例えば「飾磨区○○」で一つの地名であり、区役所はなく、法人格もない。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "はりま勝原駅",
+    111307286
+   ],
+   [
+    "姫路市",
+    112203850
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姫路市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82",
+    "revision": 112203850,
+    "revision_time": "2026-12-18T16:52:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%AB%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 姫路市の「区」",
+     "歴史 / 行政区域の変遷 / 政令指定都市への移行",
+     "歴史 / 行政区域の変遷 / 本町68番地",
+     "景勝地・旧跡・文化・観光・温泉・娯楽 / その他歴史的建造物",
+     "出身者 / 歴史上の人物"
+    ],
+    "qid": "Q209801",
+    "chars": 4526
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "This station on JR West's San'yō Main Line is in Himeji, Hyōgo Prefecture, and housing development and similar projects are marked around the station."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8056180",
  "name_ja": "吉名駅",
  "town": "Q200500",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,5 +321,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "吉名駅",
+  "kana": "よしなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "吉名駅の周りは、池田勇人の出身地である吉名である。駅東方の神社近くには池田の胸像が立つ。",
+   "en": "The area around Yoshina Station is Yoshina, the birthplace of Ikeda. Near the shrine east of the station stands a bust of Ikeda.",
+   "quotes": [
+    "吉名は池田勇人の出身地であり、駅東方の神社近くに池田の胸像が立つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "吉名駅は広島県竹原市吉名町宮条にあるJR西日本呉線の駅である。駅番号はJR-Y24である。1996年に駅舎が改築されている。",
+   "en": "Yoshina Station is a station on the JR West Kure Line in Takehara, Hiroshima Prefecture. Its station number is JR-Y24. The station building was rebuilt in 1996.",
+   "quotes": [
+    "吉名駅（よしなえき）は、広島県竹原市吉名町宮条にある、西日本旅客鉄道（JR西日本）呉線の駅である。駅番号はJR-Y24。",
+    "1996年（平成8年）：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ICOCA",
+    "reading": null,
+    "term_en": "ICOCA",
+    "ja": "ICOCAは、ICカードの名称である。",
+    "en": "ICOCA is the name of an IC card.",
+    "quotes": [
+     "9月1日：ICカード「ICOCA」が利用可能となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉名駅",
+    110533746
+   ],
+   [
+    "竹原市",
+    112225068
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "竹原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8E%9F%E5%B8%82",
+    "revision": 112225068,
+    "revision_time": "2026-12-20T09:45:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AB%B9%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 災害"
+    ],
+    "qid": "Q200500",
+    "chars": 1081
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "吉名駅の周りの歴史",
+     "quotes": [
+      "吉名は池田勇人の出身地であり、駅東方の神社近くに池田の胸像が立つ。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

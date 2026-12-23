@@ -2,7 +2,7 @@
  "station_id": "Q5360340",
  "name_ja": "大神駅",
  "town": "Q1184795",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,142 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大神駅",
+  "kana": "おおがえき"
+ },
+ "story": {
+  "title": {
+   "ja": "住民の悲願から開業まで",
+   "en": "From Residents' Long Wish to Opening",
+   "quotes": [
+    "駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大神駅の周辺は、江戸時代に日出藩3万石の城下町として栄えた日出町の大字大神にある。駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。",
+   "en": null,
+   "quotes": [
+    "江戸時代には日出城があり、日出藩3万石の城下町として栄えた。",
+    "駅設置の要請は開業のおよそ30年ほど前から行われており、住民の悲願であった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "駅員無配置駅とは、1986年に駅員が置かれなくなった駅のことである。",
+    "en": "An unstaffed station is a station where no station staff have been posted since 1986.",
+    "quotes": [
+     "1986年（昭和61年）11月1日：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Simplified outsourced station",
+    "ja": "簡易委託駅とは、2022年4月1日に業務委託駅から変更された駅の区分である。",
+    "en": "A simplified outsourced station is a station category that was changed from an outsourced station on April 1, 2022.",
+    "quotes": [
+     "4月1日：業務委託駅から簡易委託駅へと変更。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大神駅",
+    110398986
+   ],
+   [
+    "日出町",
+    112228377
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日出町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%87%BA%E7%94%BA",
+    "revision": 112228377,
+    "revision_time": "2026-12-20T14:26:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%87%BA%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1184795",
+    "chars": 212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "大神駅は大分県速見郡日出町大字大神にあり、JR九州日豊本線の駅である。駅の周りには大分県立日出養護学校や大分県立日出暘谷高等学校、大分県立日出総合高等学校などがある。",
+     "quotes": [
+      "大神駅（おおがえき）は、大分県速見郡日出町大字大神にある、九州旅客鉄道（JR九州）日豊本線の駅。",
+      "大分県立日出養護学校",
+      "大分県立日出暘谷高等学校",
+      "大分県立日出総合高等学校"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大神駅",
+     "en": "Ōga Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "日出",
+     "en": "Hiji"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大神",
+     "en": "Ōga"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "日出町",
+     "en": "Hiji Town"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Ōga Station stands in Ōga, an aza of Hiji Town, which flourished as the castle town of the Hiji domain, worth 30,000 koku, in the Edo period. Requests for a station were made for about 30 years before it opened, and it was a long-held wish of the residents."
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11226302",
  "name_ja": "JR総持寺駅",
  "town": "Q502403",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -127,5 +127,89 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当駅の付近には阪急京都線の総持寺駅があるため、駅名に「JR」が冠された。1936年に総持寺前駅（現在の総持寺駅）が開業していた。",
+   "en": "Because a station on the Hankyu Kyoto Line is nearby, \"JR\" was added to this station's name. In 1936, a predecessor station (now the station of the same name) had opened.",
+   "quotes": [
+    "付近に阪急京都線の総持寺駅があるため駅名に「JR」を冠している。",
+    "1936年（昭和11年）4月15日 - 新京阪鉄道新京阪線（現在の阪急電鉄京都本線）の茨木町駅（現在の茨木市駅）~富田町駅（現在の富田駅）間に、総持寺前駅（現在の総持寺駅）が開業する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は大阪府茨木市にあり、西日本旅客鉄道の東海道本線の駅である。「JR京都線」の愛称区間に含まれている。",
+   "en": "This station is in Ibaraki, Osaka Prefecture, and is a station on the Tōkaidō Main Line of JR West. It is included in the section nicknamed the JR Kyoto Line.",
+   "quotes": [
+    "JR総持寺駅（ジェイアールそうじじえき）は、大阪府茨木市庄一丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "「JR京都線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は、西日本旅客鉄道の略称である。",
+    "en": "JR West is the abbreviation of JR West.",
+    "quotes": [
+     "JR総持寺駅（ジェイアールそうじじえき）は、大阪府茨木市庄一丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "JR総持寺駅",
+    110999281
+   ],
+   [
+    "茨木市",
+    112203748
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "茨木市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8C%A8%E6%9C%A8%E5%B8%82",
+    "revision": 112203748,
+    "revision_time": "2026-12-18T16:39:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8C%A8%E6%9C%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q502403",
+    "chars": 6017
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東海道本線初の「JR」冠駅の誕生",
+     "quotes": [
+      "東海道本線では初めてとなる、駅名に「JR」を冠した駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

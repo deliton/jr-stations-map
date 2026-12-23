@@ -2,7 +2,7 @@
  "station_id": "Q7040502",
  "name_ja": "西阿知駅",
  "town": "Q467487",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西阿知駅",
+  "kana": "にしあちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "1920年に新設された山陽本線の駅",
+   "en": "San’yō Main Line Station Opened in 1920",
+   "quotes": [
+    "1920年（大正9年）5月25日：鉄道省山陽本線倉敷駅 - 玉島駅（現・新倉敷駅）間に新設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "西阿知駅は岡山県倉敷市西阿知町にあり、JR西日本山陽本線の駅である。2020年4月11日から終日無人駅である。",
+   "en": "Nishiachi Station is in Nishiachi Town, Kurashiki, Okayama Prefecture, and is a JR West San’yō Main Line station. From April 11, 2020, it is an unstaffed station all day.",
+   "quotes": [
+    "西阿知駅（にしあちえき）は、岡山県倉敷市西阿知町にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "2020年（令和2年）",
+    "4月11日：この日より終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西阿知駅",
+    110507672
+   ],
+   [
+    "倉敷市",
+    112224881
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "倉敷市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E5%B8%82",
+    "revision": 112224881,
+    "revision_time": "2026-12-20T09:31:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%80%89%E6%95%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代 - 中世",
+     "歴史 / 近世",
+     "歴史 / 年表",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q467487",
+    "chars": 6061
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1953年に倉敷市へ編入された浅口郡西阿知町である。",
+     "quotes": [
+      "1953年（昭和28年）",
+      "1月1日 - 浅口郡西阿知町を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

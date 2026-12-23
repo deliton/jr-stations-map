@@ -2,7 +2,7 @@
  "station_id": "Q801688",
  "name_ja": "大口駅",
  "town": "Q97181671",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,88 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大口駅",
+  "kana": "おおぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本大学第四商業学校から譲渡された土地に開業した駅",
+   "en": "Station opened on land transferred from a former commercial school",
+   "quotes": [
+    "1947年（昭和22年）12月20日：日本大学第四商業学校から譲渡された土地で国鉄の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大口の地名は、師岡熊野神社へ詣でる使者が当地で大口袴に着替え、正装したからという説がある。周辺の大口通は1936年に子安町、西寺尾町の各一部を分離して新設された通りである。",
+   "en": "The place name Ōguchi is said to come from messengers who went to a local shrine changing into wide-legged hakama here and dressing formally. The nearby Ōguchi-dōri is a road that was newly created in 1936 by separating parts of two neighboring towns.",
+   "quotes": [
+    "地名の由来は、師岡熊野神社へ詣でる使者が当地で大口袴に着替え、正装したからという説（「横浜の地名」第3版 横浜市市民局他）がある。",
+    "1936年（昭和11年）11月1日 - 子安町、西寺尾町の各一部を分離し、大口通を新設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大口駅は神奈川県横浜市神奈川区にあるJR東日本横浜線の駅である。東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。東口には2013年10月25日に開業した小型の駅ビルがある。",
+   "en": "Ōguchi Station is a station on the JR East Yokohama Line in Kanagawa Ward, Yokohama, Kanagawa Prefecture. Services running to and from Higashi-Kanagawa Station and trains running through to the Negishi Line via Yokohama Station stop here. A small station building opened at the east exit on 25 October 2013.",
+   "quotes": [
+    "大口駅（おおぐちえき）は、神奈川県横浜市神奈川区大口通にある、東日本旅客鉄道（JR東日本）横浜線の駅である。",
+    "東神奈川駅発着系統と、横浜駅経由で根岸線に直通する列車が停車する。",
+    "2013年（平成25年）10月25日に地上2階建てで店舗面積685m2の小型の駅ビル「Beans Annex（ビーンズアネックス）大口」が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大口駅",
+    109916421
+   ],
+   [
+    "大口通",
+    106742541
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大口通",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8F%A3%E9%80%9A",
+    "revision": 106742541,
+    "revision_time": "2025-10-07T05:32:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%8F%A3%E9%80%9A&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q97181671",
+    "chars": 224
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2013,
+     "quote": "2013年（平成25年）10月25日に地上2階建てで店舗面積685m2の小型の駅ビル「Beans Annex（ビーンズアネックス）大口」が開業した。"
+    }
+   }
+  ]
+ }
 }

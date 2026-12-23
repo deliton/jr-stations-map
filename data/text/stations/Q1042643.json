@@ -2,7 +2,7 @@
  "station_id": "Q1042643",
  "name_ja": "東加古川駅",
  "town": "Q750569",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -214,7 +214,7 @@
  ],
  "about": {
   "ja": "東加古川駅は、兵庫県加古川市平岡町新在家にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。駅番号はJR-A78。",
-  "en": null,
+  "en": "Higashi-Kakogawa Station is a station on the San’yō Main Line of JR West (West Japan Railway Company) in Kakogawa, Hyōgo Prefecture. Its station number is JR-A78.",
   "quotes": [
    "東加古川駅（ひがしかこがわえき）は、兵庫県加古川市平岡町新在家にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
    "駅番号はJR-A78。"
@@ -331,5 +331,84 @@
    "item": "Higashi-Kakogawa Station is a station on the San'yō Main Line operated by West Japan Railway Company (JR West) in Hiraoka Town, Kakogawa City, Hyōgo Prefecture. Station number JR-A78."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東加古川駅",
+  "kana": "ひがしかこがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として建設された駅",
+   "en": "Station built as a petition station",
+   "quotes": [
+    "請願駅として建設され、地元が建設費を全額負担した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東加古川駅がある加古川市は、江戸時代に加古川宿が置かれて西国街道の宿場町として発展した。1950年には加古郡加古川町・神野村・野口村・平岡村・尾上村が合併して加古川市が発足した。",
+   "en": "Kakogawa, where Higashi-Kakogawa Station stands, is a city that developed as a post town on an old highway after a post town was set up there in the Edo period. In 1950, the town of Kakogawa and the villages of Kanno, Hiraoka and others merged to form Kakogawa City.",
+   "quotes": [
+    "江戸時代 - 加古川宿が置かれて、西国街道の宿場町として発展する。",
+    "1950年（昭和25年）6月15日 - 加古郡加古川町・神野村・野口村・平岡村・尾上村が合併して発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東加古川駅は、兵庫県加古川市平岡町にあるJR西日本山陽本線の駅である。「JR神戸線」の愛称区間に含まれている。",
+   "en": "Higashi-Kakogawa Station is a station on the San’yō Main Line operated by JR West, located in Hiraoka Town, Kakogawa, Hyōgo Prefecture. It is included in the section known as the JR Kobe Line.",
+   "quotes": [
+    "東加古川駅（ひがしかこがわえき）は、兵庫県加古川市平岡町新在家にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "「JR神戸線」の愛称区間に含まれている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "11月26日：橋上駅舎が供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東加古川駅",
+    109048604
+   ],
+   [
+    "加古川市",
+    112203892
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "加古川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%8F%A4%E5%B7%9D%E5%B8%82",
+    "revision": 112203892,
+    "revision_time": "2026-12-18T16:56:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8A%A0%E5%8F%A4%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 加古川市制前",
+     "歴史 / 加古川市制後",
+     "歴史 / 行政区域の変遷",
+     "人物 / 著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q750569",
+    "chars": 2507
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

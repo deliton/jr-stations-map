@@ -2,7 +2,7 @@
  "station_id": "Q5102598",
  "name_ja": "千綿駅",
  "town": "Q942035",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -293,5 +293,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "千綿駅",
+  "kana": "ちわたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千綿宿と長崎街道の宿場町",
+   "en": "a post station and post town on the Nagasaki road",
+   "quotes": [
+    "彼杵宿と千綿宿は大村湾に面した港町で、長崎街道の宿場町でもあった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "千綿駅は長崎県東彼杵郡東彼杵町にあり、JR九州大村線の駅である。駅前広場が整備されている。",
+   "en": "Chiwata Station is in Higashisonogi, Nagasaki Prefecture, and is a station on the JR Kyushu Ōmura Line. The plaza in front of the station has been developed.",
+   "quotes": [
+    "千綿駅（ちわたえき）は、長崎県東彼杵郡東彼杵町平似田郷にある、九州旅客鉄道（JR九州）大村線の駅である。",
+    "駅前広場が整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千綿駅",
+    111472716
+   ],
+   [
+    "東彼杵町",
+    112227900
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東彼杵町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%BD%BC%E6%9D%B5%E7%94%BA",
+    "revision": 112227900,
+    "revision_time": "2026-12-20T13:49:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%BD%BC%E6%9D%B5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代 / 昭和",
+     "歴史 / 近現代 / 平成",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q942035",
+    "chars": 1189
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "千綿駅の周辺は、長崎街道の宿場町である千綿宿の一帯にあたる。千綿宿は大村湾に面した港町でもあった。",
+     "quotes": [
+      "彼杵宿と千綿宿は大村湾に面した港町で、長崎街道の宿場町でもあった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "駅員無配置駅",
+     "text": "駅員無配置駅とは、1971年に荷物扱いを廃止した後の千綿駅の状態を指す。",
+     "quotes": [
+      "1971年（昭和46年）10月20日：荷物扱い廃止。駅員無配置駅となる（簡易委託化）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Chiwata Post Town and the Old Nagasaki Road"
+   }
+  ]
+ },
+ "retranslated": 2
 }

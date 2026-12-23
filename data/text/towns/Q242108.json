@@ -2,7 +2,7 @@
  "town_id": "Q242108",
  "name_ja": "小樽市",
  "name_en": "Otaru",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -72,14 +72,14 @@
   {
    "year": 1940,
    "ja": "小樽市が高島町と朝里村を合併し、高島郡と小樽郡が消滅する。",
-   "en": "Otaru merges with Takashima Town and Asari Village, and two districts cease to exist.",
+   "en": "Otaru City merges with Takashima Town and another village, and the Takashima and Otaru districts cease to exist.",
    "quote": "1940年（昭和15年）：高島郡高島町、小樽郡朝里村を合併。これにより、高島郡及び小樽郡が消滅。",
    "source": "S2"
   },
   {
    "year": 1958,
    "ja": "小樽市が塩谷村を合併し、忍路郡が消滅する。",
-   "en": "Otaru merges with Shioya Village, and a district ceases to exist.",
+   "en": "Otaru City merges with another village, and a district ceases to exist.",
    "quote": "1958年（昭和33年）：忍路郡塩谷村を合併。これにより、忍路郡が消滅。『北海道大博覧会』開催。",
    "source": "S2"
   }
@@ -91,7 +91,9 @@
    "quotes": [
     "1908年（明治41年）：小樽港北防波堤完成（日本国内初となる本格的なコンクリート製の防波堤。広井勇設計）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "小樽港北防波堤の完成",
+   "title_en": "Otaru Port north breakwater completed"
   },
   {
    "ja": "1924年に小樽駅構内の波止場で荷揚げ作業中の爆薬13トンが爆発し、死者・行方不明者85人が出た。",
@@ -99,7 +101,9 @@
    "quotes": [
     "1924年（大正13年）：小樽駅構内の波止場で荷揚げ作業中の爆薬13トンが爆発。死者・行方不明者85人、負傷者264人。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1963年に小樽の海岸が「ニセコ積丹小樽海岸国定公園」に指定された。",
@@ -107,7 +111,9 @@
    "quotes": [
     "1963年（昭和38年）：小樽市民会館開館。小樽の海岸が「ニセコ積丹小樽海岸国定公園」指定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "小樽海岸の国定公園指定",
+   "title_en": "Otaru coast named quasi-national park"
   }
  ],
  "dropped": [
@@ -133,5 +139,14 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "小樽駅構内の爆発事故"
+  }
+ ],
+ "retranslated": 2
 }

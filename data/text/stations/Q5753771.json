@@ -2,7 +2,7 @@
  "station_id": "Q5753771",
  "name_ja": "東新潟駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -225,5 +225,91 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東新潟駅",
+  "kana": "ひがしにいがたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新潟操車場前仮乗降場からの歴史",
+   "en": "History of the Former Temporary Stop by the Rail Yard",
+   "quotes": [
+    "1958年（昭和33年）2月1日：新潟操車場前仮乗降場（にいがたそうしゃじょうまえ-）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東新潟駅は1958年に新潟操車場前仮乗降場として開業した。新潟市は1889年の市制施行以後、周辺地域と編入合併を重ねた。",
+   "en": "Higashi-Niigata Station opened in 1958 as a temporary stop in front of a rail yard. Niigata City has repeatedly merged with surrounding areas through annexation since it gained city status in 1889.",
+   "quotes": [
+    "1958年（昭和33年）2月1日：新潟操車場前仮乗降場（にいがたそうしゃじょうまえ-）として開業。",
+    "新潟市は1889年の市制施行以後、1914年の信濃川右岸の沼垂町との合併を皮切りに周辺地域と編入合併していったが、高度経済成長期以後の20世紀の間は合併がなかった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東新潟駅は新潟市東区にある東日本旅客鉄道（JR東日本）白新線の駅である。駅前は住宅地となっている。",
+   "en": "Higashi-Niigata Station is a station on the Hakushin Line, operated by JR East, in Higashi Ward, Niigata. The area in front of the station has become a residential area.",
+   "quotes": [
+    "東新潟駅（ひがしにいがたえき）は、新潟県新潟市東区中島字浦沢にある、東日本旅客鉄道（JR東日本）白新線の駅である。",
+    "駅前は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東新潟駅",
+    111870374
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "12月25日：現駅舎が開業。"
+    }
+   }
+  ]
+ }
 }

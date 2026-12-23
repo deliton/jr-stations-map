@@ -2,7 +2,7 @@
  "station_id": "Q8056323",
  "name_ja": "吉浦駅",
  "town": "Q223439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -332,5 +332,108 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "吉浦駅",
+  "kana": "よしうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官設鉄道の駅としての開設",
+   "en": "Opening as a government railway station",
+   "quotes": [
+    "1903年（明治36年）12月27日：官設鉄道海田市駅 - 呉駅間開通時に開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "吉浦駅は1903年（明治36年）12月27日の官設鉄道海田市駅 - 呉駅間開通時に開設された駅である。周辺は1928年（昭和03年）に安芸郡警固屋町、吉浦町、賀茂郡阿賀町が編入された地域である。",
+   "en": "Yoshiura Station opened when the government railway between Kaitaichi Station and Kure Station opened on December 27, 1903. In 1928, the surrounding area was incorporated into Yoshiura Town, Aga and others.",
+   "quotes": [
+    "1903年（明治36年）12月27日：官設鉄道海田市駅 - 呉駅間開通時に開設。",
+    "1928年（昭和03年）04月01日 - 安芸郡警固屋町、吉浦町、賀茂郡阿賀町を編入。「呉市歌」を制定（呉日日新聞社より寄贈）。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "吉浦駅は呉市にある、西日本旅客鉄道呉線の駅である。現在の駅舎は1946年（昭和21年）に完成しており、2022年4月1日から無人駅となっている。",
+   "en": "Yoshiura Station is a station on the JR West Kure Line in Kure City. The current station building was completed in 1946, and the station has been unmanned since April 1, 2022.",
+   "quotes": [
+    "吉浦駅（よしうらえき）は、広島県呉市吉浦本町一丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+    "1946年（昭和21年）：現駅舎完成。",
+    "4月1日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1946,
+   "quote": "1946年（昭和21年）：現駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉浦駅",
+    110541489
+   ],
+   [
+    "呉市",
+    112234411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "呉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
+    "revision": 112234411,
+    "revision_time": "2026-12-21T05:47:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q223439",
+    "chars": 2508
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "九嶺",
+     "text": "九嶺は呉一帯を囲む連峰を指す語である。",
+     "quotes": [
+      "呉一帯を囲む連峰を「九嶺（きゅうれい）」と呼び、それが訛って「くれ」になったという説。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "榑",
+     "text": "榑は灰ヶ峰から伐採された板材を指す語である。",
+     "quotes": [
+      "灰ヶ峰から伐採したくれ（榑、板材の意）が特産品として有名になったことに由来する。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

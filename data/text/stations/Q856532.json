@@ -2,7 +2,7 @@
  "station_id": "Q856532",
  "name_ja": "大和小泉駅",
  "town": "Q118213",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -269,5 +269,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大和小泉駅",
+  "kana": "やまとこいずみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "郡山駅と法隆寺駅の間に新設開業した駅",
+   "en": "Station newly opened between Kōriyama Station and Hōryūji Station",
+   "quotes": [
+    "1920年（大正9年）8月25日：鉄道省関西本線の駅（一般駅）として、郡山駅 - 法隆寺駅間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "都市の形が形成されたのは、戦国時代末期に筒井順慶が郡山城に拠り、その城下町が発達してからである。",
+   "en": "The city took its form at the end of the Sengoku period, when a warlord based at Kōriyama Castle developed its castle town.",
+   "quotes": [
+    "都市の形が形成されたのは、戦国時代末期に筒井順慶が郡山城に拠り、その城下町が発達してからである。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大和小泉駅は奈良県大和郡山市小泉町にある、西日本旅客鉄道（JR西日本）関西本線の駅である。駅周辺では、以前は西側に小規模なロータリーがあるのみであったが、現在は東側に新たに大規模なロータリーが設けられている。",
+   "en": "Yamato-Koizumi Station is a station on the JR West Kansai Main Line in Yamatokōriyama City, Nara Prefecture. Around the station, there used to be only a small roundabout on the west side, but a large new roundabout has now been built on the east side.",
+   "quotes": [
+    "大和小泉駅（やまとこいずみえき）は、奈良県大和郡山市小泉町にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+    "以前は駅の西側に小規模なロータリーを有するのみで、平日の朝は通勤・通学客を乗せたバスや自家用車で大変混雑していたが、現在は東側に新たに大規模なロータリーが設けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大和小泉駅",
+    107758583
+   ],
+   [
+    "大和郡山市",
+    112204002
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大和郡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E9%83%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112204002,
+    "revision_time": "2026-12-18T17:12:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%92%8C%E9%83%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q118213",
+    "chars": 1361
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2001,
+     "quote": "3月3日：橋上駅舎が仮開業。"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q1185978",
  "name_ja": "浜中町",
  "name_en": "Hamanaka",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,9 @@
     "1831年(天保2年旧暦2月20日）、オーストラリアを拠点とするイギリス人ボーン・ラッセル率いる捕鯨船「レディ・ロウエナ号」が厚岸場所ウラヤコタンに碇泊。",
     "同月22日厚岸勤番谷梯小右衛門ら60人がウラヤコタンに向かい、24日に交戦。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1831年の捕鯨船と松前藩兵の交戦",
+   "title_en": "Clash of whaler and Matsumae troops, 1831"
   },
   {
    "ja": "1951年、茶内市街地の大原劇場（映画館）で火災が起き、42人が死亡した。",
@@ -82,7 +84,9 @@
    "quotes": [
     "1951年 (昭和26年）茶内市街地に存在した大原劇場（映画館）で火災。小・中学生ら39名を含む42人が死亡（救出後に死亡した者を含む）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1951年の大原劇場火災",
+   "title_en": "Ōhara Theatre fire, 1951"
   },
   {
    "ja": "1952年、十勝沖地震の津波により、村が壊滅状態となった。",
@@ -90,7 +94,9 @@
    "quotes": [
     "1952年（昭和27年） 十勝沖地震の津波により、村が壊滅状態となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1952年の十勝沖地震による津波被害",
+   "title_en": "Tsunami damage from 1952 offshore earthquake"
   },
   {
    "ja": "1960年、チリ地震の津波により、村が再び壊滅状態となり11人が死亡した。",
@@ -98,7 +104,9 @@
    "quotes": [
     "1960年（昭和35年） 1960年チリ地震の津波により、村が再び壊滅状態となり11人が死亡した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -123,5 +131,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1960年のチリ地震による津波被害"
+  }
+ ]
 }

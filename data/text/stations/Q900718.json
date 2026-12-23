@@ -2,7 +2,7 @@
  "station_id": "Q900718",
  "name_ja": "土佐北川駅",
  "town": "Q1206441",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "土佐北川駅",
+  "kana": "とさきたがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "土佐北川駅は高知県長岡郡大豊町にあり、JR四国土讃線の駅である。駅番号はD33である。",
+   "en": "Tosa-Kitagawa Station is in Ōtoyo, Kōchi Prefecture, and is a station on the JR Shikoku Dosan Line. Its station number is D33.",
+   "quotes": [
+    "土佐北川駅（とさきたがわえき）は、高知県長岡郡大豊町久寿軒にある四国旅客鉄道（JR四国）土讃線の駅である。駅番号はD33。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信号場",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "大王信号場は、土佐北川駅へ統合された信号場である。",
+    "en": "The signal station was merged into Tosa-Kitagawa Station.",
+    "quotes": [
+     "1986年（昭和61年）3月3日：防災のため実施された土讃線の経路変更に伴い、大王信号場と統合する形で現在地に移転。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "土佐北川駅",
+    110799132
+   ],
+   [
+    "大豊町",
+    112226028
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大豊町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B1%8A%E7%94%BA",
+    "revision": 112226028,
+    "revision_time": "2026-12-20T11:02:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E8%B1%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 災害",
+     "歴史 / 先史・古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 明治期",
+     "歴史 / 大正・昭和前期",
+     "歴史 / 戦後と大豊村の成立",
+     "歴史 / 高度経済成長と過疎化",
+     "歴史 / 町制施行以後"
+    ],
+    "qid": "Q1206441",
+    "chars": 6146
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開通と山間交通の変化",
+     "quotes": [
+      "1930年（昭和5年）6月に土佐山田―角茂谷間、1932年12月に角茂谷―大杉間、1934年10月に大杉―豊永間が相次いで開通した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "土佐北川駅の周辺は、吉野川沿いの山間地であった。近世には土佐と伊予を結ぶ北山越えの道の要衝となり、明治期には国道の新道が開通した。",
+     "quotes": [
+      "土佐北川駅の周辺"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

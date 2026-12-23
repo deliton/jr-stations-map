@@ -2,7 +2,7 @@
  "station_id": "Q1305576",
  "name_ja": "学田駅",
  "town": "Q654738",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -79,5 +79,79 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "学田駅",
+  "kana": "がくでんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "札幌農学校の演習田畑に由来する",
+   "en": "Named after Sapporo Agricultural College's practice fields",
+   "quotes": [
+    "地名より。1896年（明治29年）ごろ付近一帯が札幌農学校の演習田畑となっていたことに由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "学田駅は北海道富良野市にあるJR北海道富良野線の駅である。駅周辺は農村地帯で、周囲には田畑が広がるのみである。",
+   "en": "Gakuden Station is a station on the Furano Line of JR Hokkaido in Furano, Hokkaido. The area around the station is farmland, and only fields spread out around it.",
+   "quotes": [
+    "北海道旅客鉄道（JR北海道）富良野線の駅。",
+    "農村地帯で、周囲には田畑が広がるのみである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "学田駅",
+    109406558
+   ],
+   [
+    "富良野市",
+    112164054
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富良野市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82",
+    "revision": 112164054,
+    "revision_time": "2026-12-15T16:08:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E8%89%AF%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q654738",
+    "chars": 1693
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "学田駅の周辺は、1896年（明治29年）ごろ付近一帯が札幌農学校の演習田畑となっていた地域である。駅は1958年（昭和33年）に富良野線の駅として新設された。",
+     "quotes": [
+      "地名より。1896年（明治29年）ごろ付近一帯が札幌農学校の演習田畑となっていたことに由来する。",
+      "富良野線において気動車列車が運転開始となることに伴い開設された。"
+     ]
+    }
+   }
+  ]
+ }
 }

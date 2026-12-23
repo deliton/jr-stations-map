@@ -2,7 +2,7 @@
  "station_id": "Q5364920",
  "name_ja": "飯岡駅",
  "town": "Q637868",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,110 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "飯岡駅",
+  "kana": "いいおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "住民の反対運動で遠く離れた地に設置された駅",
+   "en": "Station Set Far Away Amid Residents' Opposition",
+   "quotes": [
+    "駅名は海岸沿いの飯岡地区（旧飯岡町）に由来するが、汽車の煤煙などを理由とした住民の反対運動により、当時の飯岡の街から遠く離れた当地に設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "飯岡駅の属する旭市では、総武鉄道の開通で大量輸送が可能になり、落花生の加工工場が数多く造られた。",
+   "en": "Asahi, where Iioka Station is located, saw the opening of a private railway line that made mass transport possible, and many peanut processing plants were built.",
+   "quotes": [
+    "明治に入り、政府の「畑作奨励策」の下、鎌数村の金谷総蔵が落花生栽培を普及させ、総武鉄道が開通して大量輸送が可能になると、落花生の加工工場が数多く造られた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "飯岡駅は千葉県旭市後草にあるJR東日本総武本線の駅である。現在のRC造駅舎が使われており、国道126号および千葉県道71号銚子旭線沿いに商業施設・公共施設が集約している。",
+   "en": "Iioka Station is a station on the Sōbu Main Line operated by JR East, located in Asahi, Chiba Prefecture. The current reinforced-concrete (RC) station building is in use, and commercial and public facilities are concentrated along National Route 126 and Chiba Prefectural Route 71 (Chōshi–Asahi Line).",
+   "quotes": [
+    "飯岡駅（いいおかえき）は、千葉県旭市後草（うしろぐさ）にある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+    "1997年（平成9年）9月14日：開設100周年にあわせて駅舎を改築、開業当初からの木造駅舎に代わり現在のRC造駅舎が開業。",
+    "国道126号および千葉県道71号銚子旭線沿いに商業施設・公共施設が集約している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "椿海",
+    "reading": null,
+    "term_en": "",
+    "ja": "椿海は、古代に現在の旭市周辺に広がっていた湖である。",
+    "en": "This lake spread across the area around present-day Asahi in ancient times.",
+    "quotes": [
+     "古代、現在の旭市周辺には椿海と呼ばれる湖が広がっていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1997,
+   "quote": "1997年（平成9年）9月14日：開設100周年にあわせて駅舎を改築、開業当初からの木造駅舎に代わり現在のRC造駅舎が開業。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "飯岡駅",
+    111923690
+   ],
+   [
+    "旭市",
+    111850010
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B8%82",
+    "revision": 111850010,
+    "revision_time": "2026-11-21T12:20:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 旭市の由来",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q637868",
+    "chars": 1143
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "うしろぐさ",
+     "en": "Ushirogusa"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Iioka Station is on the JR East Sōbu Main Line in Asahi, Chiba Prefecture. It uses a reinforced concrete (RC) station building, and commercial and public facilities cluster along Kokudō 126 and Chiba Prefectural Route 71, the Chōshi-Asahi Line."
+   }
+  ]
+ },
+ "retranslated": 2
 }

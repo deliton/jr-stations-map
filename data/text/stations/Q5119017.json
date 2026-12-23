@@ -2,7 +2,7 @@
  "station_id": "Q5119017",
  "name_ja": "中郡駅",
  "town": "Q1349146",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中郡駅",
+  "kana": "ちゅうぐんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中郡村から川西町へ",
+   "en": "From Chūgun Village to Kawanishi",
+   "quotes": [
+    "1955年（昭和30年）1月1日 - 南置賜郡玉庭村、東置賜郡大塚村、犬川村、小松町、中郡村が合併し、川西町誕生。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "時田村などが合併して東置賜郡中郡村が成立し、中郡村は1955年に川西町の誕生に加わった。",
+   "en": "Several villages merged to form Chūgun Village, which in 1955 joined in creating Kawanishi.",
+   "quotes": [
+    "東置賜郡中郡村（堀金村、高山村、莅村、時田村、南置賜郡下奥田村が合併）",
+    "1955年（昭和30年）1月1日 - 南置賜郡玉庭村、東置賜郡大塚村、犬川村、小松町、中郡村が合併し、川西町誕生。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "中郡駅は、東日本旅客鉄道の米坂線の駅である。所在地は山形県東置賜郡川西町である。現在の駅舎は2001年に完成した。",
+   "en": "Chūgun Station is a station on the Yonesaka Line operated by JR East. It is located in Kawanishi, Yamagata Prefecture. The current station building was completed in 2001.",
+   "quotes": [
+    "中郡駅（ちゅうぐんえき）は、山形県東置賜郡川西町時田（ときだ）にある、東日本旅客鉄道（JR東日本）米坂線の駅である。",
+    "2001年（平成13年）3月17日：現在の駅舎が完成。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "郡家",
+    "reading": null,
+    "term_en": "district government office",
+    "ja": "郡家とは、律令制によって7世紀後半から整備された国家（朝廷）による地方行政の末端機構のことである。",
+    "en": null,
+    "quotes": [
+     "郡家とは、律令制によって7世紀後半から整備された国家（朝廷）による地方行政の末端機構のことで、下小松の郡家は置賜郡最後のものと考えられている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2001,
+   "quote": "2001年（平成13年）3月17日：現在の駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中郡駅",
+    111944829
+   ],
+   [
+    "川西町 (山形県)",
+    112197149
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川西町 (山形県)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E8%A5%BF%E7%94%BA_%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29",
+    "revision": 112197149,
+    "revision_time": "2026-12-18T07:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E8%A5%BF%E7%94%BA+%28%E5%B1%B1%E5%BD%A2%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 町史",
+     "歴史 / 町史 / 古代以前",
+     "歴史 / 町史 / 古代・中世",
+     "歴史 / 町史 / 近世",
+     "歴史 / 町史 / 近現代"
+    ],
+    "qid": "Q1349146",
+    "chars": 1796
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "A district government office was the lowest level of local administration under the ritsuryō system, which the state and imperial court set up from the late 7th century."
+   }
+  ]
+ }
 }

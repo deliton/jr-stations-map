@@ -2,7 +2,7 @@
  "station_id": "Q8048091",
  "name_ja": "矢本駅",
  "town": "Q511872",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,91 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "矢本駅",
+  "kana": "やもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "矢本駅は1928年に宮城電気鉄道の駅として開業した。周辺は商店街が形成されている。",
+   "en": "Yamoto Station opened in 1928 as a station of a former local railway company. A shopping street has formed around the station.",
+   "quotes": [
+    "1928年（昭和3年）11月22日：宮城電気鉄道の駅として開業する。",
+    "駅周辺には商店街が形成され、7商店会が組織されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "矢本駅は宮城県東松島市矢本字河戸にあるJR東日本仙石線の駅である。駅周辺には商店街が形成されている。",
+   "en": "Yamoto Station is a JR East station on the Senseki Line in Higashimatsushima, Miyagi Prefecture. A shopping street has formed around the station.",
+   "quotes": [
+    "矢本駅（やもとえき）は、宮城県東松島市矢本字河戸にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "駅周辺には商店街が形成され、7商店会が組織されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "管理駅",
+    "reading": null,
+    "term_en": "controlled station",
+    "ja": "管理駅とは、2003年11月1日の管理区分見直しにより矢本駅が管理駅となったことを指す。",
+    "en": "A controlled station refers to Yamoto Station becoming a controlled station through the review of management divisions on November 1, 2003.",
+    "quotes": [
+     "11月1日：管理区分見直しにより、管理駅となる（以前は石巻駅長管理下）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "矢本駅",
+    111588218
+   ],
+   [
+    "東松島市",
+    112191755
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東松島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%9D%BE%E5%B3%B6%E5%B8%82",
+    "revision": 112191755,
+    "revision_time": "2026-12-17T20:29:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%9D%BE%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q511872",
+    "chars": 745
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宮電・国有化から震災による不通まで",
+     "quotes": [
+      "1944年（昭和19年）5月1日：宮城電気鉄道が国有化され、運輸通信省の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

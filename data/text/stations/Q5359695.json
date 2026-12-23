@@ -2,7 +2,7 @@
  "station_id": "Q5359695",
  "name_ja": "野尻駅",
  "town": "Q1204461",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "野尻駅",
+  "kana": "のじりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "野尻駅の周りは中山道野尻宿を中心としたエリアである。駅前は整備されているが目立った市街地は形成されていない。",
+   "en": "The area around Nojiri Station centers on Nojiri post town along an old highway. The area in front of the station is developed, but no notable built-up town has formed.",
+   "quotes": [
+    "中山道野尻宿を中心としたエリア。",
+    "駅前は整備されているが目立った市街地は形成されていない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "野尻駅",
+    111070572
+   ],
+   [
+    "大桑村",
+    112198689
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大桑村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A1%91%E6%9D%91",
+    "revision": 112198689,
+    "revision_time": "2026-12-18T09:05:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%A1%91%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q1204461",
+    "chars": 572
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中山道野尻宿と鉄道の歴史",
+     "quotes": [
+      "中山道野尻宿を中心としたエリア。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "野尻駅は長野県木曽郡大桑村大字野尻にある、東海旅客鉄道（JR東海）中央本線の駅である。2014年の被災に伴い仮の終着駅となった時期があった。",
+     "quotes": [
+      "野尻駅（のじりえき）は、長野県木曽郡大桑村大字野尻にある、東海旅客鉄道（JR東海）中央本線の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "駅員無配置となり、簡易委託駅となるとは、駅員を置かずに業務を外部に委託する駅になったことである。",
+     "quotes": [
+      "1985年（昭和60年）3月22日：駅員無配置となり、簡易委託駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

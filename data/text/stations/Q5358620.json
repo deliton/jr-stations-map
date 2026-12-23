@@ -2,7 +2,7 @@
  "station_id": "Q5358620",
  "name_ja": "崇城大学前駅",
  "town": "Q199889",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -159,5 +159,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "崇城大学前駅",
+  "kana": "そうじょうだいがくまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "崇城大学の改称に合わせて、駅名は熊本工大前駅から崇城大学前駅に変わった。",
+   "en": "With the university's renaming, the station name changed from Kumamoto Kōdaimae Station to Sōjōdaigakumae Station.",
+   "quotes": [
+    "1988年（昭和63年）3月13日：熊本工大前駅（くまもとこうだいまええき）として開設。",
+    "2000年（平成12年）4月に熊本工業大学が「崇城大学」に改称したことによる。当駅の改称は大学の改称から4年遅れとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "熊本市西区にある九州旅客鉄道鹿児島本線の駅で、終日無人駅となっている。",
+   "en": "It is a station on the JR Kyushu Kagoshima Main Line in Nishi Ward, Kumamoto, and is unstaffed all day.",
+   "quotes": [
+    "熊本県熊本市西区池田四丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "3月12日：終日無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "崇城大学前駅",
+    111729249
+   ],
+   [
+    "熊本市",
+    112227946
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊本市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E6%9C%AC%E5%B8%82",
+    "revision": 112227946,
+    "revision_time": "2026-12-20T13:54:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表"
+    ],
+    "qid": "Q199889",
+    "chars": 6070
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熊本工大前駅から崇城大学前駅への改称",
+     "quotes": [
+      "2004年（平成16年）3月13日：崇城大学前駅（そうじょうだいがくまええき）に改称"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q847866",
  "name_ja": "加茂駅",
  "town": "Q990352",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -397,5 +397,119 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "加茂駅",
+  "kana": "かもえき"
+ },
+ "story": {
+  "title": {
+   "ja": "木津川の港として栄えた歴史",
+   "en": "History as a river port",
+   "quotes": [
+    "奈良時代には平城京などの都城建設に伴い木材運搬用の港（木の津）として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは木津川が交通路として利用された地域である。奈良時代には平城京などの都城建設に伴い木材運搬用の港（木の津）として栄えた。",
+   "en": "The area around the station is a region where the river was used as a transport route. In the Nara period, it prospered as a harbor for transporting timber (a \"wood harbor\") as capital cities were built.",
+   "quotes": [
+    "3世紀ごろから木津川が交通路として利用される。",
+    "奈良時代には平城京などの都城建設に伴い木材運搬用の港（木の津）として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "加茂駅は京都府木津川市にある関西本線の駅である。大和路快速が発着する。",
+   "en": "Kamo Station is a station on the Kansai Main Line in Kizugawa, Kyoto Prefecture. Yamatoji Rapid services stop here.",
+   "quotes": [
+    "加茂駅（かもえき）は、京都府木津川市加茂町駅西一丁目にある、西日本旅客鉄道（JR西日本）関西本線の駅である。",
+    "大和路快速（奈良駅・天王寺駅方面）、ミジュマルトレイン（2026年11月28日運行開始、亀山駅方面）が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大和路線",
+    "reading": null,
+    "term_en": "Yamatoji Line",
+    "ja": "関西本線の電化区間に付けられた愛称である。",
+    "en": "A nickname given to the electrified section of the Kansai Main Line.",
+    "quotes": [
+     "同時に電化区間には「大和路線」の愛称が付けられた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "関西線",
+    "reading": null,
+    "term_en": "Kansai Line",
+    "ja": "当駅から亀山駅方面を旅客案内上で呼ぶ名称である。",
+    "en": "The name used in passenger guidance for the line toward Kameyama Station from this station.",
+    "quotes": [
+     "旅客案内上では当駅から亀山駅方面を「関西線」、JR難波駅方面を「大和路線」と呼称を分けており、車内放送でも当駅は「関西線」と「大和路線」の乗換駅として扱われている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1999,
+   "quote": "1999年（平成11年）12月21日：橋上駅舎使用開始および現在のホーム配置に改築（以前は、駅本屋前の単式ホーム1面1線と島式ホーム1面2線の構造だった）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加茂駅 (京都府)",
+    111861146
+   ],
+   [
+    "木津川市",
+    112203660
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "木津川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%B4%A5%E5%B7%9D%E5%B8%82",
+    "revision": 112203660,
+    "revision_time": "2026-12-18T16:28:06Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%A8%E6%B4%A5%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q990352",
+    "chars": 631
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "木の津",
+     "text": "木材運搬用の港を指す語である。",
+     "quotes": [
+      "奈良時代には平城京などの都城建設に伴い木材運搬用の港（木の津）として栄える。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

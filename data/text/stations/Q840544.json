@@ -2,7 +2,7 @@
  "station_id": "Q840544",
  "name_ja": "鳥栖駅",
  "town": "Q860674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,5 +313,104 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鳥栖駅",
+  "kana": "とすえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州最古の駅の一つ",
+   "en": "One of Kyushu's oldest stations",
+   "quotes": [
+    "九州鉄道（初代）開業時より現存する九州最古の駅の一つでもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある鳥栖市街地は、江戸時代に長崎街道轟木宿の宿場が置かれた地である。",
+   "en": "The Tosu urban area where the station stands was once a post town on an Edo-period road to Nagasaki.",
+   "quotes": [
+    "又、鳥栖市街地には、同じく長崎街道轟木宿の宿場が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鳥栖駅は、佐賀県鳥栖市にあるJR九州の駅である。鹿児島本線と長崎本線の2路線が乗り入れている。",
+   "en": "Tosu Station is a JR Kyushu station in Tosu, Saga Prefecture. Two lines run into it: the Kagoshima Main Line and the Nagasaki Main Line.",
+   "quotes": [
+    "鳥栖駅（とすえき）は、佐賀県鳥栖市京町にある、九州旅客鉄道（JR九州）の駅である。",
+    "当駅の所属線である鹿児島本線と、当駅を起点とする長崎本線の2路線が乗り入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新鳥栖駅",
+    "reading": null,
+    "term_en": "Shin-Tosu Station",
+    "ja": "新鳥栖駅は、九州新幹線開業により新幹線と長崎本線が接続する駅である。",
+    "en": "Shin-Tosu Station is a station where the Shinkansen connects with the Nagasaki Main Line following the opening of the Kyushu Shinkansen.",
+    "quotes": [
+     "なお、優等列車を介しての熊本方面と長崎方面からの接続駅としての機能は、九州新幹線開業により、新幹線と長崎本線が接続する新鳥栖駅に移行している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳥栖駅",
+    112192252
+   ],
+   [
+    "鳥栖市",
+    112227743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥栖市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%A0%96%E5%B8%82",
+    "revision": 112227743,
+    "revision_time": "2026-12-20T13:37:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E6%A0%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から江戸時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治期から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q860674",
+    "chars": 2624
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ヤード",
+     "text": "鳥栖駅操車場は、ヤードとも呼ばれる施設である。",
+     "quotes": [
+      "1984年（昭和59年） - 鳥栖駅操車場（ヤード）廃止"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

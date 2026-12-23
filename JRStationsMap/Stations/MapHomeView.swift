@@ -1,44 +1,56 @@
+import MapKit
 import SwiftUI
 
 struct MapHomeView: View {
     let map: StationMapModel
     let store: (any StationStore)?
     let location: LocationModel?
-    let openStation: (String) -> Void
+    let open: (Route) -> Void
     @State private var picker: MapSelectionModel
     @State private var locator: MapLocator
     @State private var showsStations: Bool
+    @State private var camera: SettledCamera?
+    @State private var size = CGSize.zero
+    @State private var height: CGFloat = 0
     @Environment(\.openURL) private var openURL
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(
         map: StationMapModel, store: (any StationStore)?, location: LocationModel? = nil,
-        picker: MapSelectionModel = MapSelectionModel(store: nil), openStation: @escaping (String) -> Void
+        picker: MapSelectionModel = MapSelectionModel(store: nil), open: @escaping (Route) -> Void
     ) {
         self.map = map
         self.store = store
         self.location = location
-        self.openStation = openStation
+        self.open = open
         _picker = State(initialValue: picker)
         _locator = State(initialValue: MapLocator())
         _showsStations = State(initialValue: true)
     }
 
     var body: some View {
-        StationMapView(
-            model: map,
-            locator: locator,
-            fix: location?.fix,
-            selectedID: picker.selectedID,
-            showsStations: showsStations,
-            onSelect: picker.select,
-            onSettle: picker.settle
-        )
-        .overlay(alignment: .bottomTrailing) { locateButton }
+        MapReader { proxy in
+            stationMap(proxy)
+                .overlay { MapCalloutLayer(places: places, onOpen: openPlace).ignoresSafeArea(edges: .bottom) }
+                .onGeometryChange(for: CGSize.self) {
+                    $0.size
+                } action: {
+                    size = $0
+                }
+        }
+        .onChange(of: size, arrange)
+        .onChange(of: places.layers, arrange)
+        .onChange(of: showsStations, arrange)
+        .onChange(of: picker.marked, arrange)
+        .onChange(of: location?.fix, arrange)
         .safeAreaInset(edge: .top) { controls }
-        .safeAreaInset(edge: .bottom, spacing: 0) { sheet }
-        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
-        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
+        .safeAreaInset(edge: .bottom, spacing: 0) { StationSheetReserve(onOpen: open) }
+        .overlay(alignment: .bottom) { panel }
+        .onGeometryChange(for: CGFloat.self) {
+            $0.size.height + $0.safeAreaInsets.top
+        } action: {
+            height = $0
+        }
         .modifier(LocationAlert(notice: $locator.notice, openURL: openURL))
         .onAppear(perform: appear)
         .onDisappear(perform: disappear)
@@ -53,6 +65,38 @@ struct MapHomeView: View {
 
     func disappear() {
         location?.stop()
+    }
+
+    static func projection(_ proxy: MapProxy) -> MapPlacesModel.Projection {
+        { proxy.convert($0.point, to: .global) }
+    }
+
+    func openPlace(_ id: String) {
+        open(.place(id))
+    }
+
+    private var places: MapPlacesModel { picker.places }
+
+    func loadPlaces(in region: MKCoordinateRegion) async {
+        await places.load(map.status.showsPlaces ? StationArea(region: region) : nil)
+        arrange()
+    }
+
+    func arrange() {
+        guard let camera, let flat = FlatMap(camera, size: size) else { return }
+        places.arrange(
+            around: stationPoints, hub: hub,
+            labelIsAbove: map.crowdsLabel(of: picker.marked, keeping: keptIDs, user: location?.fix?.spot),
+            project: flat.place
+        )
+    }
+
+    private var stationPoints: [Coordinate] {
+        showsStations ? map.pins(keeping: keptIDs).map { Coordinate($0.coordinate) } : []
+    }
+
+    private var hub: Coordinate? {
+        showsStations ? picker.marked?.coordinate : nil
     }
 
     func locate() {
@@ -72,27 +116,75 @@ struct MapHomeView: View {
         }
     }
 
+    private var keptIDs: Set<String> {
+        Set([picker.selectedID, picker.selection?.detail.id].compactMap(\.self))
+    }
+
     private var controls: some View {
-        HStack(spacing: Space.pt8) {
-            LayerChip(layer: .stations, isOn: $showsStations)
-                .accessibilityIdentifier("map.layer.stations")
-            Spacer(minLength: 0)
-            if let fact = picker.selection?.fact {
-                AreaChip(town: fact.town, isOn: picker.showsArea, action: picker.toggleArea)
-            }
+        MapControls(
+            showsStations: $showsStations, places: places, town: picker.selection?.fact?.town,
+            showsArea: picker.showsArea, onArea: picker.toggleArea
+        )
+        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
+    }
+
+    private var panel: some View {
+        VStack(spacing: 0) {
+            locateButton
+                .frame(maxWidth: .infinity, alignment: .trailing)
+            sheet
         }
-        .padding(.horizontal, Space.pt16)
-        .padding(.top, Space.pt8)
+        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.selection)
+        .animation(Motion.respecting(reduceMotion, Motion.snappy), value: picker.showsArea)
+    }
+
+    private var leave: AnyTransition { reduceMotion ? .opacity : .rise }
+
+    private func stationSheet(_ selection: MapSelection) -> some View {
+        let sheet = MapStationSheet(
+            selection: selection,
+            isNearest: selection.detail.id == locator.nearestID,
+            trip: StationTrip(from: location?.fix, to: selection.detail.summary.coordinate),
+            onOpen: open,
+            onDeselect: picker.deselect
+        )
+        return sheet.modifier(PullableSheet(full: height, onOpen: sheet.open, onClose: picker.deselect))
+    }
+
+    private func stationMap(_ proxy: MapProxy) -> some View {
+        let project = Self.projection(proxy)
+        return StationMapView(
+            model: map,
+            locator: locator,
+            fix: location?.fix,
+            selected: picker.marked,
+            keptIDs: keptIDs,
+            showsStations: showsStations,
+            places: MapPlacePins(
+                places: places.pins, selectedID: places.selected?.id, onSelect: picker.placeToggle(by: project)
+            ),
+            onSelect: picker.select,
+            onSettle: { settled in
+                camera = settled
+                picker.settle(Coordinate(settled.region.center))
+                Task { await loadPlaces(in: settled.region) }
+            },
+            onMove: { places.follow(project) },
+            proxy: proxy
+        )
     }
 
     @ViewBuilder private var sheet: some View {
         if let selection = picker.selection {
             if picker.showsArea, let fact = selection.fact {
                 MapAreaSheet(fact: fact, onClose: picker.closeArea)
-                    .transition(.rise)
+                    .modifier(PullableSheet(full: height, onClose: picker.closeArea))
+                    .id(picker.dismissals)
+                    .transition(leave)
             } else {
-                MapStationSheet(selection: selection, nearest: locator.nearest, onOpen: openStation)
-                    .transition(.rise)
+                stationSheet(selection)
+                    .id(picker.dismissals)
+                    .transition(leave)
             }
         }
     }

@@ -2,7 +2,7 @@
  "station_id": "Q7497155",
  "name_ja": "新大村駅",
  "town": "Q385591",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新大村駅",
+  "kana": "しんおおむらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "軍都として発展した大村",
+   "en": "Ōmura, which developed as a military city",
+   "quotes": [
+    "大村は「軍都」として発展した"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "大村は2万7千石の城下町として栄えた。1897年に熊本の歩兵第46連隊が放虎原に駐屯し、大村は軍都として発展した。",
+   "en": "Ōmura flourished as a 27,000-koku castle town. In 1897, an infantry regiment from Kumamoto was stationed at Hōkobaru, and Ōmura developed as a military city.",
+   "quotes": [
+    "2万7千石の城下町として栄えた",
+    "1897年に熊本の歩兵第46連隊（日本陸軍）が放虎原（ほうこばる）に駐屯し",
+    "大村は「軍都」として発展した"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新大村駅は長崎県大村市にある、九州旅客鉄道（JR九州）の駅である。西九州新幹線と在来線の大村線が乗り入れる。",
+   "en": "Shin-Ōmura Station is a station of JR Kyushu located in Ōmura, Nagasaki Prefecture. The Nishi Kyushu Shinkansen and the conventional Ōmura Line run through the station.",
+   "quotes": [
+    "新大村駅（しんおおむらえき）は、長崎県大村市植松三丁目にある、九州旅客鉄道（JR九州）の駅である。西九州新幹線と、在来線の大村線が乗り入れる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2022,
+   "quote": "3月11日：駅舎建設工事が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新大村駅",
+    111069870
+   ],
+   [
+    "大村市",
+    112227846
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大村市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%B8%82",
+    "revision": 112227846,
+    "revision_time": "2026-12-20T13:46:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 大村藩",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 教育史",
+     "歴史 / 主な災害"
+    ],
+    "qid": "Q385591",
+    "chars": 1923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Ōmura, Developed as a Military City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

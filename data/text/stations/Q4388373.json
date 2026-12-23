@@ -2,7 +2,7 @@
  "station_id": "Q4388373",
  "name_ja": "真土駅",
  "town": "Q1350180",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -79,5 +79,91 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "真土駅",
+  "kana": "まつちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "真土駅は愛媛県で最南端の駅であり、1つ前の西ケ方駅との間で県境を越える。駅の周りには茶畑が広がる。",
+   "en": "Matsuchi Station is the southernmost station in Ehime Prefecture, and it crosses the prefectural border with the station before it, Nishigahō Station. Tea fields spread around the station.",
+   "quotes": [
+    "愛媛県では最南端の駅で、当駅と1つ前の西ケ方駅との間で県境を越える。",
+    "附近には茶畑が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "真土駅は愛媛県北宇和郡松野町にあり、四国旅客鉄道（JR四国）予土線の駅である。駅の周りには茶畑が広がる。",
+   "en": "Matsuchi Station is in Matsuno, Ehime Prefecture, and is a station on the JR Shikoku Yodo Line. Tea fields spread around the station.",
+   "quotes": [
+    "真土駅（まつちえき）は、愛媛県北宇和郡松野町蕨生（わらびお）にある、四国旅客鉄道（JR四国）予土線の駅である。",
+    "附近には茶畑が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "気動車の旅客のみ取り扱う駅員無配置駅である。",
+    "en": "An unstaffed station that handles only passengers on diesel railcars.",
+    "quotes": [
+     "気動車の旅客のみ取り扱う駅員無配置駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "真土駅",
+    110694367
+   ],
+   [
+    "松野町",
+    112225918
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松野町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E9%87%8E%E7%94%BA",
+    "revision": 112225918,
+    "revision_time": "2026-12-20T10:52:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1350180",
+    "chars": 333
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "県境の駅と日本国有鉄道から四国旅客鉄道への移行",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、JR四国の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

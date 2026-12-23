@@ -2,7 +2,7 @@
  "station_id": "Q801510",
  "name_ja": "田町駅",
  "town": "Q2631862",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -324,5 +324,104 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田町駅",
+  "kana": "たまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅名の由来となった田町の歴史",
+   "en": "History of Tamachi, Origin of the Station Name",
+   "quotes": [
+    "田町という駅名は、三田口（西口）周辺一帯に広がっていたかつての町名からとられたものである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは明治初期に芝田町と呼ばれ、海岸に面した細長い範囲の町であった。",
+   "en": "Around the station, in the early Meiji period, the area was called Shiba-Tamachi, a long, narrow town facing the coast.",
+   "quotes": [
+    "明治初期は頭に芝を付けて「芝田町」と呼ばれていた（その後、1911年〈明治44年〉5月に「芝」の冠称が省かれる）。",
+    "海岸に面した細長い範囲の町で、この海岸線に沿った海上防波堤の上に鉄道が敷設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "田町駅は東京都港区にある、東日本旅客鉄道（JR東日本）の駅である。駅前は2004年（平成16年）に路線バスの乗り入れができるように整備され、都営バスとちぃばすのターミナルとして機能している。",
+   "en": "Tamachi Station is a JR East station in Minato, Tokyo. In 2004, the station front was developed so that route buses could enter, and it now functions as the terminal for a Tokyo Metropolitan bus service and a local community bus.",
+   "quotes": [
+    "田町駅（たまちえき）は、東京都港区芝五丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "駅前は2004年（平成16年）に路線バスの乗り入れができるように整備され、都営バスとちぃばすのターミナルとして機能している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田町駅",
+    110537377
+   ],
+   [
+    "芝 (東京都港区)",
+    109390802
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "芝 (東京都港区)",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8A%9D_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29",
+    "revision": 109390802,
+    "revision_time": "2026-05-04T17:43:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8A%9D+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "芝（地域） / 歴史",
+     "芝（町名） / 歴史",
+     "芝（町名） / 歴史 / 漁業",
+     "芝（町名） / 歴史 / 沿革"
+    ],
+    "qid": "Q2631862",
+    "chars": 1015
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "三田口",
+     "text": "三田口は駅の西口にあたる出入口である。",
+     "quotes": [
+      "「三田口（西口）」と「芝浦口（東口）」の2か所が設置されている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "芝浦口",
+     "text": "芝浦口は駅の東口にあたる出入口である。",
+     "quotes": [
+      "「三田口（西口）」と「芝浦口（東口）」の2か所が設置されている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

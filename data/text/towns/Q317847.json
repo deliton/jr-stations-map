@@ -2,7 +2,7 @@
  "town_id": "Q317847",
  "name_ja": "稲城市",
  "name_en": "Inagi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -78,7 +78,7 @@
   {
    "year": 1889,
    "ja": "矢野口・東長沼・大丸・百村・平尾・坂浜の各村が合併し、稲城村が成立する。",
-   "en": "The villages of Yanokuchi, Higashi Naganuma, Ōmaru, Momura, Hirao and Sakahama merge, and a new village is formed.",
+   "en": "The villages of Yanokuchi, Higashinaganuma, Ōmaru, Momura, Hirao and Sakahama merge to form a new village.",
    "quote": "1889年（明治22年）4月1日 - 矢野口・東長沼・大丸・百村・平尾・坂浜の各村が合併し、神奈川県南多摩郡稲城村の成立（町村制の施行）。",
    "source": "S2"
   },
@@ -105,23 +105,29 @@
     "現在稲城市がある地域は比較的古くから人間が住んだ土地であり、旧石器時代の遺跡も多数確認されている。",
     "それらの多くは、数点の石器が出土しただけの小規模な遺跡で、約2万年前から1万3千年前のものと考えられている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "旧石器時代の遺跡",
+   "title_en": "Paleolithic-era site"
   },
   {
    "ja": "江戸時代には大丸村、長沼村、押立村、矢野口村、百村、坂浜村、平尾村の6つの村落が点在していたことが、弘化2年（1845年）に制作された『調布玉川惣画図』などから確認出来る。",
-   "en": "In the Edo period, seven villages were scattered in the area, including Ōmaru, Oshitate, Yanokuchi, Momura, Sakahama, Hirao and others, as confirmed from a pictorial map produced in 1845.",
+   "en": "It is confirmed from sources such as a pictorial map made in 1845 that during the Edo period six villages were scattered: Ōmaru, Oshitate, Yanokuchi, Momura, Sakahama, Hirao and others.",
    "quotes": [
     "江戸期には大丸村、長沼村、押立村、矢野口村、百村、坂浜村、平尾村の6つの村落が点在していたことが、弘化2年（1845年）に制作された『調布玉川惣画図』などから確認出来る。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の村落",
+   "title_en": "Edo-period village"
   },
   {
    "ja": "1530年（享禄3年）に小沢城が上杉朝興の部隊に攻め落とされた。",
-   "en": "In 1530, Kozawa Castle was attacked and taken by a unit of a Uesugi lord.",
+   "en": "In 1530, a castle was captured by the forces of a Uesugi clan leader.",
    "quotes": [
     "1530年（享禄3年）には上杉朝興の部隊に攻め落とされるなど、最前線の軍事拠点となっていたことがわかる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1536年8月31日に僧侶の長信が平尾の塚に籠り入定を遂げた。",
@@ -129,9 +135,20 @@
    "quotes": [
     "なおこの時代の平尾地区では、天文5年8月15日（1536年8月31日）に長信という僧侶が塚を造って内部に籠り入定を遂げたことが解っている（平尾入定塚）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "長信の入定",
+   "title_en": "Nagonobu's entering of meditation"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "小沢城の陥落"
+  }
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q863457",
  "name_ja": "旭駅",
  "town": "Q637868",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,7 +274,7 @@
    "reading": null,
    "term_en": "Disambiguation label for Asahi Station",
    "ja": "「（総）旭」は、同名の高知県の旭駅と区別するため、定期券以外の窓口発売乗車券類に表示される表記である。",
-   "en": null,
+   "en": "The name shown with a bracketed prefix is printed on tickets sold at ticket windows other than commuter passes, to distinguish it from Asahi Station in Kōchi Prefecture, which has the same name.",
    "quotes": [
     "高知県高知市にある四国旅客鉄道（JR四国）土讃線の旭駅と同名のため、定期券以外の窓口（マルス）発売乗車券類には、区別するため「（総）旭」と表示される。"
    ],
@@ -288,5 +288,85 @@
    "item": "The label \"(Sō) Asahi\" appears on tickets sold at windows other than commuter passes, to distinguish this station from the Asahi Station in Kōchi Prefecture, which has the same name."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "旭駅",
+  "kana": "あさひえき"
+ },
+ "story": {
+  "title": {
+   "ja": "総武鉄道の開通と落花生の加工工場",
+   "en": "Railway Opening and Peanut Processing Plants",
+   "quotes": [
+    "明治に入り、政府の「畑作奨励策」の下、鎌数村の金谷総蔵が落花生栽培を普及させ、総武鉄道が開通して大量輸送が可能になると、落花生の加工工場が数多く造られた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "旭駅の周りは旭市の中心市街地である。明治に入り落花生栽培が普及し、総武鉄道の開通後は落花生の加工工場が数多く造られた。",
+   "en": "The area around Asahi Station is the central urban district of Asahi. From 1868, peanut cultivation spread, and after the railway company opened its line, many peanut processing plants were built.",
+   "quotes": [
+    "旭市の中心市街地に位置する駅である。",
+    "明治に入り、政府の「畑作奨励策」の下、鎌数村の金谷総蔵が落花生栽培を普及させ、総武鉄道が開通して大量輸送が可能になると、落花生の加工工場が数多く造られた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "旭駅は千葉県旭市にあり、JR東日本総武本線の駅である。駅の周りでは、国道126号沿いに大型ショッピングセンターなどのロードサイド店舗が出店している。",
+   "en": "Asahi Station is in Asahi, Chiba Prefecture, and is a station on the JR East Sōbu Main Line. Around the station, roadside stores such as a large shopping center have opened along National Route 126.",
+   "quotes": [
+    "旭駅（あさひえき）は、千葉県旭市ロにある、東日本旅客鉄道（JR東日本）総武本線の駅である。",
+    "代わって国道126号沿いに大型ショッピングセンターや商業施設、飲食店（チェーンストア）などのロードサイド店舗が出店している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1966,
+   "quote": "1966年（昭和41年）4月14日：現在の駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "旭駅 (千葉県)",
+    111923679
+   ],
+   [
+    "旭市",
+    111850010
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B8%82",
+    "revision": 111850010,
+    "revision_time": "2026-11-21T12:20:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 旭市の由来",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q637868",
+    "chars": 1143
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

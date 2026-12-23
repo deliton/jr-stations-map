@@ -2,7 +2,7 @@
  "town_id": "Q11668439",
  "name_ja": "駒込 (豊島区)",
  "name_en": "Komagome",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -35,20 +35,24 @@
  "highlights": [
   {
    "ja": "駒込染井村には植木職人が多く住み、村全体が花園であった。ソメイヨシノもこの地の植木職人が作り出したとされている。",
-   "en": "Many nursery gardeners lived in a village in Komagome, and the whole village was a flower garden. The popular cherry tree variety was also said to have been created by nursery gardeners of this area.",
+   "en": "The village in Komagome was home to many nursery gardeners, and the whole village was a flower garden. The popular cherry tree variety is also said to have been developed by nursery gardeners from this area.",
    "quotes": [
     "染井村には植木職人が多く住み、村全体が花園だった。",
     "ソメイヨシノもこの地の植木職人が作り出したとされている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "染井村と植木職人",
+   "title_en": "Village and tree-planting craftsmen"
   },
   {
    "ja": "駒込染井村には伊勢津藩藤堂家が下屋敷・抱屋敷（約8万坪：26万m2）を構えていた。",
-   "en": "A daimyo family of the Tsu Domain in Ise Province had a lower residence and a holding estate in a village in Komagome, covering about 80,000 tsubo (260,000 m2).",
+   "en": "A daimyo family whose domain was in Ise had a lower residence and a suburban residence in the village, covering about 80,000 tsubo (260,000 m2).",
    "quotes": [
     "駒込染井村には伊勢津藩藤堂家が下屋敷・抱屋敷（約8万坪：26万m2）を構えていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "染井村の藤堂家屋敷",
+   "title_en": "Village estate of a daimyo family"
   },
   {
    "ja": "付近の西ケ原では旧石器時代の出土品や縄文時代の集落跡が見つかっている。",
@@ -56,7 +60,9 @@
    "quotes": [
     "付近の西ケ原でも旧石器時代の出土品や縄文時代の集落跡が見つかっている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -73,5 +79,14 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "西ヶ原の遺跡"
+  }
+ ],
+ "retranslated": 2
 }

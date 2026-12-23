@@ -2,7 +2,7 @@
  "station_id": "Q5332422",
  "name_ja": "越後曽根駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -319,5 +319,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越後曽根駅",
+  "kana": "えちごそねえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越後鉄道の開業時に開設された駅",
+   "en": "Station opened with a former private railway",
+   "quotes": [
+    "1912年（大正元年）8月25日：越後鉄道 白山 - 吉田間の開業時に開設。開業時は曽根駅（そねえき）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "越後曽根駅は新潟市西蒲区にある、JR東日本越後線の駅である。現在の駅舎は1967年2月1日に竣工した。周辺は新潟市西蒲区西川出張所管内の中心街で住宅街となっている。",
+   "en": "Echigo-Sone Station is a station on the JR East Echigo Line in Nishikan Ward, Niigata. The current station building was completed on February 1, 1967. The surrounding area is the town center of a local branch office's district in Nishikan Ward, Niigata, and is a residential area.",
+   "quotes": [
+    "越後曽根駅（えちごそねえき）は、新潟県新潟市西蒲区川崎にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "1967年（昭和42年）2月1日：現在の駅舎が竣工。",
+    "周辺は新潟市西蒲区西川出張所管内の中心街で住宅街となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1967,
+   "quote": "1967年（昭和42年）2月1日：現在の駅舎が竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越後曽根駅",
+    111527266
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある新潟市は、信濃川河口の蒲原津が越後国の国津として人や物資の集まる交通の要所となった地域である。",
+     "quotes": [
+      "信濃川の河口には蒲原津があり、蒲原津は越後国の国津として人や物資の集まる交通の要所となった。"
+     ]
+    }
+   }
+  ]
+ }
 }

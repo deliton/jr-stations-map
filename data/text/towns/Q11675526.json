@@ -2,7 +2,7 @@
  "town_id": "Q11675526",
  "name_ja": "鴨居 (横浜市)",
  "name_en": "Kamoi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,7 +140,9 @@
    "quotes": [
     "2007年3月16日 - 鶴見川をはさんで対岸の都筑区池辺町にららぽーと横浜がオープン。鴨居駅の利用者数の増加につながった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -165,5 +167,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "ららぽーと横浜の開業と鴨居駅"
+  }
+ ]
 }

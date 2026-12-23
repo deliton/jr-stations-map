@@ -2,7 +2,7 @@
  "station_id": "Q5358598",
  "name_ja": "新井口駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,5 +249,118 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新井口駅",
+  "kana": "しんいのくちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "新井口駅は広島市西区にあり、西日本旅客鉄道山陽本線の駅である。隣接する広島電鉄宮島線の商工センター入口駅と駅舎が直結している。",
+   "en": "Shin-Inokuchi Station is in Nishi Ward, Hiroshima, and is a station on the San’yō Main Line of JR West. Its station building is directly connected to the adjacent station on a line run by a local railway company.",
+   "quotes": [
+    "新井口駅（しんいのくちえき）は、広島県広島市西区井口一丁目にある、西日本旅客鉄道（JR西日本）山陽本線の駅。駅番号はJR-R05。",
+    "隣接して広島電鉄宮島線の商工センター入口駅があり、両駅の駅舎が直結している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "Station built on request",
+    "ja": "新井口駅は建設費を地元が全額負担して建設された請願駅である。",
+    "en": "Shin-Inokuchi Station is a station built on request, with its construction costs fully borne by the local community.",
+    "quotes": [
+     "建設費3億7000万円全額を地元が負担して建設された請願駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "Outsourced station",
+    "ja": "2021年11月1日に業務委託駅化され、JR西日本中国交通サービスが受託している。",
+    "en": "On November 1, 2021, it became an outsourced station, with a JR West group company as the contractor.",
+    "quotes": [
+     "2021年（令和3年）11月1日：業務委託駅化（JR西日本中国交通サービス受託）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新井口駅",
+    110511039
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "広島デルタの干拓と宇品港の建設",
+     "quotes": [
+      "広島デルタの開発は1589年に毛利輝元が開始し、1601年に福島正則が入城したが、城内の建物やその周辺の補修や普請は継続し福島氏改易の原因となる1617年の普請まで城下の整備が継続された。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは太田川デルタの干拓によって広がった土地である。近世には毛利氏や福島氏の時代に干拓が進められ、デルタが拡大した。",
+     "quotes": [
+      "毛利氏により10年、福島氏により約20年が城およびデルタ開発に費やされ、干拓事業などにより広島市道霞庚午線（長束から約6km）のあたりまでデルタが拡大した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "鉄穴流し",
+     "text": "鉄穴流しは砂鉄採取の方法で、デルタ形成に寄与したが、1628年に治水のため禁止された。",
+     "quotes": [
+      "デルタ形成に寄与した「鉄穴流し」ではあるが、治水の為に1628年（寛永5年）に禁止された。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

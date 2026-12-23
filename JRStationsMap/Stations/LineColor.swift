@@ -15,4 +15,8 @@ enum LineColor {
     static func swatch(_ hex: String?) -> LineSwatch {
         LineSwatch(rgb(hex))
     }
+
+    static func tint(_ hex: String?) -> LineTint {
+        LineTint(rgb(hex))
+    }
 }

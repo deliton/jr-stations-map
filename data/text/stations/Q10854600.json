@@ -2,7 +2,7 @@
  "station_id": "Q10854600",
  "name_ja": "JR俊徳道駅",
  "town": "Q243863",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -139,6 +139,96 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The central part of Higashiōsaka City was a marshland for a long time, so development tended to lag behind. On the other hand, the Yamato River basin and the area along the Kōya Highway were settled early."
+  }
+ ],
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "湿地帯だった大和川流域の開発",
+   "en": "Development of a Former Wetland River Basin",
+   "quotes": [
+    "東大阪市の中央部は長い間、北にある深野池や西にある新開池、そこに注いでいる付け替え前の大和川のため長らく湿地帯で、東大阪市の市域で早くに開けたのは、確かにこれら大和川の流域と高野街道沿いの地域ではあるが、開発は遅れがちであった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "東大阪市の中央部は長く湿地帯で、開発は遅れがちであった。一方、大和川の流域と高野街道沿いは早くに開けた地域である。",
+   "en": null,
+   "quotes": [
+    "東大阪市の中央部は長い間、北にある深野池や西にある新開池、そこに注いでいる付け替え前の大和川のため長らく湿地帯で、東大阪市の市域で早くに開けたのは、確かにこれら大和川の流域と高野街道沿いの地域ではあるが、開発は遅れがちであった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大阪府東大阪市にある西日本旅客鉄道（JR西日本）おおさか東線の駅である。駅のすぐ隣に俊徳道駅（近鉄大阪線）がある。",
+   "en": "This is a station on the Osaka Higashi Line operated by JR West in Higashiōsaka City, Osaka Prefecture. Right next to the station is Shuntokumichi Station on the Kintetsu Osaka Line.",
+   "quotes": [
+    "JR俊徳道駅（ジェイアールしゅんとくみちえき）は、大阪府東大阪市永和一丁目にある西日本旅客鉄道（JR西日本）おおさか東線の駅。",
+    "駅のすぐ隣に俊徳道駅（近鉄大阪線）がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "深田",
+    "reading": null,
+    "term_en": "deep paddy field",
+    "ja": "底に足がつきにくい水田である。",
+    "en": "A paddy field where your feet cannot easily reach the bottom.",
+    "quotes": [
+     "こうした経緯から湿地や、底に足がつきにくい水田（深田）が多く、また洪水に見舞われやすい土地であったが、早くから開けていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "JR俊徳道駅",
+    110986663
+   ],
+   [
+    "東大阪市",
+    112203792
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東大阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82",
+    "revision": 112203792,
+    "revision_time": "2026-12-18T16:45:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%A4%A7%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市成立後の沿革",
+     "歴史 / 主な出来事",
+     "歴史 / ご当地キャラクター",
+     "歴史 / 楽曲",
+     "著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q243863",
+    "chars": 2118
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

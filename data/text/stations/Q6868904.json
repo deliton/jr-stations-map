@@ -2,7 +2,7 @@
  "station_id": "Q6868904",
  "name_ja": "美濃川合駅",
  "town": "Q857305",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -136,5 +136,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美濃川合駅",
+  "kana": "みのかわいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "美濃川合駅は1952年に日本国有鉄道の駅として開業した。駅がある美濃加茂市では、1990年代後半から外国人居住者が増加し、2000年代後半には人口の1割を超えた。",
+   "en": "Mino Kawai Station opened in 1952 as a station of the Japanese National Railways. In Minokamo City, where the station is located, the number of foreign residents rose from the late 1990s, and in the late 2000s they exceeded one tenth of the population.",
+   "quotes": [
+    "1952年（昭和27年）12月26日：日本国有鉄道の駅として開業。旅客のみ取り扱いの駅員無配置駅。",
+    "1990年代後半から日系ブラジル人をはじめとして在日フィリピン人など外国人居住者が古井地区などを中心に増加し、その数は2000年代後半には当市の人口の1割を超えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "外国人集住都市会議",
+    "reading": null,
+    "term_en": "Council of Cities with Many Foreign Residents",
+    "ja": "静岡県浜松市が中心となって設立された、外国人が多く住む街の自治体や国際交流協会などが集まる組織である。",
+    "en": "An organization founded with Hamamatsu City in Shizuoka Prefecture at its center, bringing together local governments and international exchange associations of towns where many foreigners live.",
+    "quotes": [
+     "外国人集住都市会議とは、静岡県浜松市が中心となって、日本国内の外国人が多く住む街の自治体や国際交流協会などが集まり、外国人住民が多数居住する都市の行政と地域の国際交流のために設立された組織である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美濃川合駅",
+    108383737
+   ],
+   [
+    "美濃加茂市",
+    112198864
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美濃加茂市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E6%BF%83%E5%8A%A0%E8%8C%82%E5%B8%82",
+    "revision": 112198864,
+    "revision_time": "2026-12-18T09:16:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E6%BF%83%E5%8A%A0%E8%8C%82%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 変遷表 / 昭和",
+     "歴史 / 変遷表 / 平成",
+     "歴史 / 外国人の町"
+    ],
+    "qid": "Q857305",
+    "chars": 1871
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote too short",
+    "item": {
+     "text": "木曽川と飛騨川に近い駅の歴史",
+     "quotes": [
+      "木曽川",
+      "飛騨川"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "美濃川合駅は岐阜県美濃加茂市にある、東海旅客鉄道（JR東海）太多線の駅である。駅周辺には木曽川、飛騨川、JR東海美濃太田車両区がある。",
+     "quotes": [
+      "美濃川合駅（みのかわいえき）は、岐阜県美濃加茂市川合町一丁目にある、東海旅客鉄道（JR東海）太多線の駅である。",
+      "木曽川",
+      "飛騨川",
+      "JR東海美濃太田車両区"
+     ]
+    }
+   }
+  ]
+ }
 }

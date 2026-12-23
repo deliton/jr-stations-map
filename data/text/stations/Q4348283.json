@@ -2,7 +2,7 @@
  "station_id": "Q4348283",
  "name_ja": "鯨波駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -210,5 +210,130 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鯨波駅",
+  "kana": "くじらなみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "鯨波駅は新潟県柏崎市にある、JR東日本信越本線の無人駅である。現在は通年で無人化されており、駅の近くには鯨波海水浴場がある。",
+   "en": "Kujiranami Station is an unstaffed station on the Shin'etsu Main Line operated by JR East, in Kashiwazaki, Niigata Prefecture. It is unstaffed all year round, and a nearby seawater beach lies close to the station.",
+   "quotes": [
+    "鯨波駅（くじらなみえき）は、新潟県柏崎市鯨波一丁目にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "当駅は日本海に程近い柏崎市の鯨波地区に所在する無人駅である。",
+    "現在は通年で無人化されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "北越鉄道",
+    "reading": null,
+    "term_en": "Former railway company",
+    "ja": "北越鉄道は、鯨波駅を1904年に駅として開業させた鉄道会社である。",
+    "en": "A railway company that opened Kujiranami Station as a station in 1904.",
+    "quotes": [
+     "1904年（明治37年）4月1日：北越鉄道の駅として開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "国有化",
+    "reading": null,
+    "term_en": "Nationalization",
+    "ja": "北越鉄道は1907年に国有化され、帝国鉄道庁の駅となる。",
+    "en": "The railway company was nationalized in 1907 and became a station of the Imperial Railway Agency.",
+    "quotes": [
+     "1907年（明治40年）8月1日：北越鉄道が国有化され、帝国鉄道庁（国有鉄道）の駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "鯨波駅は1971年に荷物の扱いを廃止し、無人駅となる。",
+    "en": "Kujiranami Station ended parcel handling in 1971 and became an unstaffed station.",
+    "quotes": [
+     "1971年（昭和46年）12月1日：荷物の扱いを廃止。無人駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鯨波戦争",
+    "reading": null,
+    "term_en": "Battle of Kujiranami",
+    "ja": "鯨波戦争は1868年閏4月27日に起きた、桑名藩と会津藩軍が新政府軍に抵抗して敗れた戦いである。",
+    "en": "A battle fought on the 27th day of the intercalary fourth month of 1868, in which Kuwana domain and Aizu domain forces resisted the new government army and were defeated.",
+    "quotes": [
+     "兄松平容保を藩主とする会津藩軍とともに新政府軍に抵抗したが敗れた（閏4月27日、鯨波戦争）。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鯨波駅",
+    111121312
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北越鉄道の開業と鯨波海水浴場",
+     "quotes": [
+      "1904年（明治37年）4月1日：北越鉄道の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鯨波駅は1904年に北越鉄道の駅として開業した。駅の周りは、1940年に柏崎市へ編入された鯨波村に当たる地域である。",
+     "quotes": [
+      "1904年（明治37年）4月1日：北越鉄道の駅として開業。",
+      "1940年（昭和15年）\n4月1日 - 刈羽郡鯨波村を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

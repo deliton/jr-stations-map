@@ -2,7 +2,7 @@
  "station_id": "Q801021",
  "name_ja": "北浦和駅",
  "town": "Q1154583",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -227,6 +227,108 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Urawa Ward flourished as a temple-approach town in ancient times, and during the Edo period it developed as a post town with the Urawa post station on the Nakasendo. After the Great Kanto Earthquake, its popularity as a residential area grew."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "北浦和駅",
+  "kana": "きたうらわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "門前町・宿場町として栄えた浦和",
+   "en": "Urawa, which prospered as a temple-approach town and post town",
+   "quotes": [
+    "古くは調神社や玉蔵院の門前町として栄え、六斎市が開かれた。",
+    "江戸時代になると中山道浦和宿が置かれ宿場町として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "浦和区は古くは門前町として栄え、江戸時代には中山道浦和宿が置かれ宿場町として発展した。関東大震災以後は住宅地としての人気が高まった。",
+   "en": null,
+   "quotes": [
+    "古くは調神社や玉蔵院の門前町として栄え、六斎市が開かれた。",
+    "江戸時代になると中山道浦和宿が置かれ宿場町として発展した。",
+    "住宅地としての人気は1923年（大正12年）の関東大震災以後に高まる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "北浦和駅はさいたま市浦和区にあるJR東日本の駅である。京浜東北線電車のみが停車する。駅周辺には近隣型の商業地区が形成されている。",
+   "en": "Kita-Urawa Station is a JR East station in Urawa Ward, Saitama. Only Keihin-Tōhoku Line trains stop here. Around the station, a neighborhood-style commercial area has formed.",
+   "quotes": [
+    "北浦和駅（きたうらわえき）は、埼玉県さいたま市浦和区北浦和三丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "乗り入れている路線は、線路名称上は東北本線であるが、当駅には電車線を走る京浜東北線電車のみが停車し、旅客案内では「東北（本）線」とは案内されない。",
+    "当駅周辺では駅のすぐ西側を国道17号と国道463号（併用区間）が、東側を旧中山道（埼玉県道65号さいたま幸手線）がそれぞれ鉄道に並行して南北に走っており、それぞれの周囲に近隣型の商業地区が形成されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北浦和駅",
+    109902694
+   ],
+   [
+    "浦和区",
+    112229378
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "浦和区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E5%92%8C%E5%8C%BA",
+    "revision": 112229378,
+    "revision_time": "2026-12-20T16:08:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%A6%E5%92%8C%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 住宅地として"
+    ],
+    "qid": "Q1154583",
+    "chars": 3003
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1968,
+     "quote": "1968年（昭和43年）10月：現駅舎が建築される。"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Urawa, Prospering as a Temple Town and Post Town"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Urawa-ku once prospered as a temple-approach town, and in the Edo period a post town was established on the old Nakasendō highway, developing as a post town. After the Great Kantō Earthquake, its popularity as a residential area grew."
+   }
+  ]
+ },
+ "retranslated": 2
 }

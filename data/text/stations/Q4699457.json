@@ -2,7 +2,7 @@
  "station_id": "Q4699457",
  "name_ja": "会津塩沢駅",
  "town": "Q1205514",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -136,7 +136,7 @@
   {
    "year": 2011,
    "ja": "会津川口から只見までの間で、会津塩沢駅を含むバス代行を開始する。",
-   "en": "A bus replacement service including Aizu-Shiozawa Station begins between Aizu-Kawaguchi and Tadami.",
+   "en": "Replacement bus service, including Aizu-Shiozawa Station, begins between a station on the Tadami Line and Tadami.",
    "quote": "2011年（平成23年）11月1日：会津川口 - 当駅 - 只見間でバス代行を開始。",
    "source": "S1"
   },
@@ -177,5 +177,76 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "会津塩沢駅",
+  "kana": "あいづしおざわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "養蚕や塩の生産で栄えた地",
+   "en": "Land Prospering from Silkworms and Salt Production",
+   "quotes": [
+    "只見は古くは養蚕、塩の生産などで栄えた場所で鉱山も多くあった所である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、かつて塩が産出され製塩が行われていた塩沢地区である。",
+   "en": "The area around the station is the Shiozawa district, where salt was once produced and salt-making was carried out.",
+   "quotes": [
+    "只見川沿いを下流に下った会津塩沢駅及び河井継之助記念館がある塩沢地区は、かつて地名の由来となった塩が産出され製塩が行われていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "会津塩沢駅は福島県南会津郡只見町にあるJR東日本只見線の駅である。駅の南を国道252号が走り、そのさらに南を只見川が流れている。",
+   "en": "Aizu-Shiozawa Station is a station on the Tadami Line operated by JR East, located in Tadami, Fukushima Prefecture. National Route 252 runs along the south of the station, and a river flows further south.",
+   "quotes": [
+    "会津塩沢駅（あいづしおざわえき）は、福島県南会津郡只見町大字塩沢字上田にある、東日本旅客鉄道（JR東日本）只見線の駅である。",
+    "駅の南を国道252号が走り、そのさらに南を只見川が流れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "会津塩沢駅",
+    111808056
+   ],
+   [
+    "只見町",
+    112197297
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "只見町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%AA%E8%A6%8B%E7%94%BA",
+    "revision": 112197297,
+    "revision_time": "2026-12-18T07:31:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8F%AA%E8%A6%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205514",
+    "chars": 588
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

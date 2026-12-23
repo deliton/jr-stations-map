@@ -2,7 +2,7 @@
  "station_id": "Q7334125",
  "name_ja": "陸前赤井駅",
  "town": "Q511872",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -267,5 +267,80 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸前赤井駅",
+  "kana": "りくぜんあかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "震災による不通と新駅舎の使用",
+   "en": "Quake Suspension and New Station Building",
+   "quotes": [
+    "3月11日：東北地方太平洋沖地震とそれに伴う大津波の影響により全線で不通となる。",
+    "2月4日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "2011年の東北地方太平洋沖地震に伴う大津波の影響で、陸前赤井駅がある仙石線は全線で不通となった。",
+   "en": "In 2011, the Senseki Line, which serves Rikuzen-Akai Station, was suspended along its entire length due to the great tsunami caused by the earthquake off the Pacific coast of the Tohoku region.",
+   "quotes": [
+    "3月11日：東北地方太平洋沖地震とそれに伴う大津波の影響により全線で不通となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宮城県東松島市にある東日本旅客鉄道（JR東日本）仙石線の駅で、仙石東北ラインの列車も停車する。",
+   "en": "A station on the Senseki Line operated by JR East in Higashimatsushima, Miyagi Prefecture, where trains of a through service on another line also stop.",
+   "quotes": [
+    "陸前赤井駅（りくぜんあかいえき）は、宮城県東松島市赤井川前一にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+    "高城町駅から東北本線へ直通する仙石東北ラインの列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2012,
+   "quote": "2月4日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸前赤井駅",
+    111588293
+   ],
+   [
+    "東松島市",
+    112191755
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東松島市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E6%9D%BE%E5%B3%B6%E5%B8%82",
+    "revision": 112191755,
+    "revision_time": "2026-12-17T20:29:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E6%9D%BE%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q511872",
+    "chars": 745
+   }
+  ],
+  "dropped": []
+ }
 }

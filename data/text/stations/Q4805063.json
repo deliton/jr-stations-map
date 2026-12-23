@@ -2,7 +2,7 @@
  "station_id": "Q4805063",
  "name_ja": "芦川駅",
  "town": "Q1204453",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -177,5 +177,113 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "芦川駅",
+  "kana": "あしがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "芦川駅がある上野は、1927年に上野村議会が村内への駅設置を希望した地域である。村議会は昭和3年度から昭和7年度まで富士身延鉄道に毎年寄付をすることを決議した。",
+   "en": "Ueno, where Ashigawa Station is located, is an area where the Ueno Village council requested a station be built within the village in 1927. The village council resolved to donate to the railway company every year from fiscal 1928 to fiscal 1932.",
+   "quotes": [
+    "1927年（昭和2年）、上野村議会は村内に駅を設置することを希望し昭和3年度から昭和7年度迄富士身延鉄道に対し毎年寄付をすることを決議した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "芦川駅は山梨県西八代郡市川三郷町上野にある、東海旅客鉄道（JR東海）身延線の駅である。ICカード「TOICA」の利用が可能である。",
+   "en": "Ashigawa Station is located in Ueno, Ichikawamisato, Yamanashi Prefecture. It is a station on the Minobu Line operated by JR Central. The IC card TOICA can be used.",
+   "quotes": [
+    "芦川駅（あしがわえき）は、山梨県西八代郡市川三郷町上野にある、東海旅客鉄道（JR東海）身延線の駅である。",
+    "2025年（令和7年）10月1日：ICカード「TOICA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "芦川停留場",
+    "reading": null,
+    "term_en": "",
+    "ja": "芦川停留場は、1929年2月11日に富士身延鉄道の旅客駅として開設された施設である。",
+    "en": "The stop was opened as a passenger station of the railway company on 11 February 1929.",
+    "quotes": [
+     "1929年（昭和4年）2月11日：富士身延鉄道の芦川停留場（旅客駅）として開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "借上げ",
+    "reading": null,
+    "term_en": "Leasing",
+    "ja": "借上げは、1938年10月1日に鉄道省が富士身延鉄道を借り上げたことを指す語である。",
+    "en": "Leasing refers to the Ministry of Railways leasing the railway company on 1 October 1938.",
+    "quotes": [
+     "1938年（昭和13年）10月1日：富士身延鉄道を鉄道省（国鉄の前身）が借上げ。同時に芦川駅に昇格。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "芦川駅 (山梨県)",
+    111807986
+   ],
+   [
+    "市川三郷町",
+    112163829
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市川三郷町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E4%B8%89%E9%83%B7%E7%94%BA",
+    "revision": 112163829,
+    "revision_time": "2026-12-15T15:41:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%B7%9D%E4%B8%89%E9%83%B7%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1204453",
+    "chars": 89
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "富士身延鉄道の停留場から駅への昇格",
+     "quotes": [
+      "1938年（昭和13年）10月1日：富士身延鉄道を鉄道省（国鉄の前身）が借上げ。同時に芦川駅に昇格。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄分割民営化",
+     "text": "国鉄分割民営化は、1987年4月1日に芦川駅がJR東海の駅となった際の経緯を示す語である。",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR東海の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

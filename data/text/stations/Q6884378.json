@@ -2,7 +2,7 @@
  "station_id": "Q6884378",
  "name_ja": "宮野駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,7 @@
  ],
  "about": {
   "ja": "宮野駅は、山口県山口市にある、西日本旅客鉄道（JR西日本）山口線の駅である。山口市市街地外れにある。",
-  "en": null,
+  "en": "Miyano Station is a station on the Yamaguchi Line of JR West in Yamaguchi City, Yamaguchi Prefecture. It is on the outskirts of the Yamaguchi City urban area.",
   "quotes": [
    "宮野駅（みやのえき）は、山口県山口市桜畠二丁目にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
    "山口市市街地外れにある。"
@@ -187,5 +187,81 @@
    "item": "Miyano Station is a station on the Yamaguchi Line of JR West (West Japan Railway Company) in Yamaguchi City, Yamaguchi Prefecture. It is on the outskirts of the urban area of Yamaguchi City."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宮野駅",
+  "kana": "みやのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山口市の市街地外れにある駅",
+   "en": "Station on the outskirts of Yamaguchi city",
+   "quotes": [
+    "山口市市街地外れにある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宮野駅は1917年（大正6年）に鉄道院山口線の延伸時に開設された駅である。宮野村は1941年に山口市へ編入された。",
+   "en": "Miyano Station opened in 1917, when the Yamaguchi Line was extended by the national railway agency. Miyano Village was merged into Yamaguchi in 1941.",
+   "quotes": [
+    "1917年（大正6年）7月1日：鉄道院山口線山口駅 - 篠目駅間延伸時に開設。",
+    "1941年（昭和16年）4月1日 - 吉敷郡宮野村が山口市に編入する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "宮野駅は山口県山口市にある、西日本旅客鉄道（JR西日本）山口線の駅である。駅の周りは山口市の市街地外れにあり、ここから先の益田方面は山間部となる。",
+   "en": "Miyano Station is a station on the Yamaguchi Line, operated by JR West, in Yamaguchi, Yamaguchi Prefecture. The area around the station lies on the edge of Yamaguchi's built-up area, and beyond here toward Masuda it becomes mountainous.",
+   "quotes": [
+    "宮野駅（みやのえき）は、山口県山口市桜畠二丁目にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "山口市市街地外れにある。ここから先、益田方面は山間部となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宮野駅",
+    111178417
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 1
 }

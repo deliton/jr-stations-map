@@ -2,7 +2,7 @@
  "station_id": "Q7039946",
  "name_ja": "楡原駅",
  "town": "Q204266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,97 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "楡原駅",
+  "kana": "にれはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1989,
+   "quote": "1989年（平成元年）3月18日：駅舎改築工事完了、同日当駅前で記念式典開催。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "楡原駅",
+    109389256
+   ],
+   [
+    "富山市",
+    112198029
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112198029,
+    "revision_time": "2026-12-18T08:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古墳時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 戦前",
+     "歴史 / 戦後"
+    ],
+    "qid": "Q204266",
+    "chars": 6137
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧飛越線の駅と富山市の歴史",
+     "quotes": [
+      "1930年（昭和5年）11月27日：鉄道省飛越線（現・高山本線）笹津駅 - 猪谷駅間延伸時に一般駅として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote too short",
+    "item": {
+     "text": "楡原駅は1930年に鉄道省飛越線の一般駅として開設された。駅の周辺は神通川が流れ、国道41号が通る地域である。",
+     "quotes": [
+      "1930年（昭和5年）11月27日：鉄道省飛越線（現・高山本線）笹津駅 - 猪谷駅間延伸時に一般駅として開設。",
+      "神通川",
+      "国道41号"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "楡原駅は富山市楡原にあるJR西日本高山本線の駅である。駅の周辺には富山市役所細入総合行政センター（旧・細入村役場）があり、神通川と国道41号が近くを通る。",
+     "quotes": [
+      "楡原駅（にれはらえき）は、富山県富山市楡原にある、西日本旅客鉄道（JR西日本）高山本線の駅である。",
+      "富山市役所細入総合行政センター（旧・細入村役場）",
+      "神通川",
+      "国道41号"
+     ]
+    }
+   }
+  ]
+ }
 }

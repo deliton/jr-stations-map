@@ -2,7 +2,7 @@
  "station_id": "Q11587867",
  "name_ja": "磐城塙駅",
  "town": "Q1205922",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "磐城塙駅",
+  "kana": "いわきはなわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "塙代官所が置かれた天領",
+   "en": "Shogunal domain with a magistrate's office",
+   "quotes": [
+    "江戸時代は幕府の天領で塙代官所が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある塙町は、江戸時代に幕府の天領で、塙代官所が置かれていた。",
+   "en": "Hanawa, the town where the station is, was a shogunal domain in the Edo period and housed a magistrate's office.",
+   "quotes": [
+    "江戸時代は幕府の天領で塙代官所が置かれていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "磐城塙駅は福島県東白川郡塙町にあり、東日本旅客鉄道水郡線の駅である。駅前には福島交通のバス停留所「塙駅前」があり、磐城棚倉駅などへの路線が発着している。",
+   "en": "Iwaki-Hanawa Station is in Hanawa, Fukushima Prefecture, and is a station on the Suigun Line operated by JR East. In front of the station is a bus stop of a local bus company, with routes to Iwaki-Tanakura Station and other destinations.",
+   "quotes": [
+    "磐城塙駅（いわきはなわえき）は、福島県東白川郡塙町大字塙字宮田町にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "福島交通「塙駅前」停留所があり、磐城棚倉駅・東館駅・佐ケ草・矢塚・呼石・鮫川・出戸方面への路線が発着している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Entrusted-ticketing station",
+    "ja": "駅舎内で地方公共団体に乗車券発売を委託した駅である。",
+    "en": "A station where ticket sales are entrusted to a local government inside the station building.",
+    "quotes": [
+     "行き違い設備は存続し、駅舎内で地方公共団体に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1993,
+   "quote": "1993年（平成5年）10月13日：現駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐城塙駅",
+    111938550
+   ],
+   [
+    "塙町",
+    112197427
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "塙町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A1%99%E7%94%BA",
+    "revision": 112197427,
+    "revision_time": "2026-12-18T07:39:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A1%99%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1205922",
+    "chars": 524
+   }
+  ],
+  "dropped": []
+ }
 }

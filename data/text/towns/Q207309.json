@@ -2,7 +2,7 @@
  "town_id": "Q207309",
  "name_ja": "徳島市",
  "name_en": "Tokushima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,14 +176,14 @@
   {
    "year": 1926,
    "ja": "徳島市が名東郡斎津村と沖洲村を編入する",
-   "en": null,
+   "en": "Tokushima annexes two villages.",
    "quote": "1926年（大正15年）4月1日 - 名東郡斎津村、沖洲村を編入。",
    "source": "S2"
   },
   {
    "year": 1937,
    "ja": "徳島市が名東郡加茂名町と八万村を編入する",
-   "en": null,
+   "en": "Tokushima annexes a town and a village.",
    "quote": "4月1日 - 名東郡加茂名町、八万村を編入。",
    "source": "S2"
   },
@@ -230,7 +230,9 @@
    "quotes": [
     "1892年（明治25年）7月23日 - 台風の接近に伴い高潮が新町川河口から遡上。徳島市内の約8割を浸水させる被害をもたらした。死者311人、全壊家屋2635戸、半壊家屋2559戸、流失家屋644戸などの被害。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1892年の高潮被害",
+   "title_en": "Storm surge damage of 1892"
   },
   {
    "ja": "1945年の徳島大空襲で市内の62%が焼失し、死者約1,000名の被害が出た。",
@@ -238,7 +240,9 @@
    "quotes": [
     "1945年（昭和20年）7月4日 - 徳島大空襲。未明、米軍B-29爆撃機の襲撃を受け、市内（当時）の62%を焼失し、死者約1,000名・重軽傷者約2,000名を超える被害。鷲の門焼失。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1945年の徳島大空襲",
+   "title_en": "Major Tokushima air raid of 1945"
   },
   {
    "ja": "1922年6月に徳島（吉野川河口）と堺（大浜海岸）の間で日本初の民間定期航空便が就航した。",
@@ -246,7 +250,9 @@
    "quotes": [
     "6月 - 徳島（吉野川河口）〜堺（大浜海岸）間に日本初の民間定期航空便が就航。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1922年の日本初民間定期航空便",
+   "title_en": "Japan's first scheduled civil flight, 1922"
   },
   {
    "ja": "1989年に徳島中央公園に鷲の門が再建された。",
@@ -254,7 +260,9 @@
    "quotes": [
     "9月27日 - 徳島中央公園に鷲の門再建。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "徳島中央公園の鷲の門",
+   "title_en": "Eagle Gate in a Tokushima park"
   }
  ],
  "dropped": [
@@ -267,7 +275,25 @@
    "kind": "timeline",
    "reason": "place name not from a source",
    "item": "Tokushima annexes a town and a village from Myodo District."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Tokushima City annexes Shinkai Town and other areas in Myodo District"
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Tokushima City annexes Kokufu Town in Myodo District"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In June 1922, Japan's first commercial scheduled air service begins between Tokushima (at the mouth of the Yoshino River) and Sakai (Ōhama Beach)."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

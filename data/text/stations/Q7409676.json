@@ -2,7 +2,7 @@
  "station_id": "Q7409676",
  "name_ja": "三見駅",
  "town": "Q378225",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,5 +219,106 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三見駅",
+  "kana": "さんみえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "三見駅は山口県萩市にある、西日本旅客鉄道山陰本線の駅である。周囲は住宅が密集しており、利用客は主に萩方面や長門方面への通学生である。",
+   "en": "Sammi Station is a station on the San'in Main Line of JR West in Hagi, Yamaguchi Prefecture. The surrounding area is densely packed with houses, and its users are mainly students commuting in the direction of Hagi and in the direction of a neighboring city.",
+   "quotes": [
+    "三見駅（さんみえき）は、山口県萩市大字三見字片田にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "周囲は住宅が密集しているが、利用客は主に萩方面や長門方面への通学生である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "貨物取扱廃止",
+    "reading": null,
+    "term_en": "Freight handling discontinued",
+    "ja": "貨物取扱廃止は、三見駅で貨物の取り扱いをやめたことを指す。",
+    "en": "Freight handling discontinued refers to Sammi Station ceasing to handle freight.",
+    "quotes": [
+     "1963年（昭和38年）2月1日：貨物取扱廃止。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "お試し暮らし住宅",
+    "reading": null,
+    "term_en": "Trial living residence",
+    "ja": "お試し暮らし住宅は、駅事務所だった部分を改修して提供された住宅である。",
+    "en": "A trial living residence is a house provided by renovating the part that was the station office.",
+    "quotes": [
+     "2023年 (令和5年) 4月1日 : 駅事務所だった部分を改修、「お試し暮らし住宅 #さんちゃんち」提供開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三見駅",
+    110996000
+   ],
+   [
+    "萩市",
+    112225270
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "萩市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%90%A9%E5%B8%82",
+    "revision": 112225270,
+    "revision_time": "2026-12-20T10:02:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%90%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世から第二次大戦まで",
+     "歴史 / 戦後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q378225",
+    "chars": 1403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "萩城下町と鉄道の開通",
+     "quotes": [
+      "1925年（大正14年） 4月3日 - 美禰線（当時）長門三隅駅 - 萩駅間が延伸されたことにより、萩町内初の鉄道が開通。萩駅前の椿西小学校（当時）で開通式。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三見駅の周辺は、大内氏家臣の吉見氏の領地であった。1889年に阿武郡三見村が萩市域に入る前の地域である。",
+     "quotes": [
+      "古くは大内氏家臣であった吉見氏の領地であり、津和野城の出丸が築かれていた。",
+      "1955年（昭和30年）3月1日 - 阿武郡三見村・大井村・六島村・見島村を編入。"
+     ]
+    }
+   }
+  ]
+ }
 }

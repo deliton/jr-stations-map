@@ -2,7 +2,7 @@
  "station_id": "Q848093",
  "name_ja": "目名駅",
  "town": "Q1355416",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,80 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "目名駅",
+  "kana": "めなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "目名の地名はもともと現在の名駒地区が発祥であり、当駅前の市街は当初「中目名」と称していた。",
+   "en": "The place name Mena originally came from the present-day district of the area, and the town in front of this station was initially called by a name built on Mena, meaning Middle Mena.",
+   "quotes": [
+    "地名としての「目名」はもともと現在の名駒地区（旧称：本目名）が発祥であり、当駅が磯谷駅として開業した際に整備された当駅前の市街は「中目名」と称していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "目名駅",
+    110044320
+   ],
+   [
+    "蘭越町",
+    112190453
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蘭越町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%98%AD%E8%B6%8A%E7%94%BA",
+    "revision": 112190453,
+    "revision_time": "2026-12-17T17:18:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%98%AD%E8%B6%8A%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1355416",
+    "chars": 1768
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "目名の地名の発祥と移り変わり",
+     "quotes": [
+      "地名としての「目名」はもともと現在の名駒地区（旧称：本目名）が発祥であり、当駅が磯谷駅として開業した際に整備された当駅前の市街は「中目名」と称していた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "目名駅は蘭越町にある北海道旅客鉄道（JR北海道）函館本線の駅である。駅周辺には道の駅らんこし・ふるさとの丘や目名郵便局などがある。",
+     "quotes": [
+      "目名駅（めなえき）は、北海道磯谷郡蘭越町目名にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+      "目名郵便局",
+      "道の駅らんこし・ふるさとの丘"
+     ]
+    }
+   }
+  ]
+ }
 }

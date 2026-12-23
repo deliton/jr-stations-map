@@ -2,7 +2,7 @@
  "station_id": "Q5003440",
  "name_ja": "豊前川崎駅",
  "town": "Q1206042",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "豊前川崎駅",
+  "kana": "ぶぜんかわさきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "川崎町の中心駅",
+   "en": "Kawasaki's central station",
+   "quotes": [
+    "川崎町の中心駅。かつては上山田線と接続していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは1889年に川崎村が成立した地域である。1899年に豊州鉄道の駅として川崎駅が開設された。",
+   "en": "The area around the station was the Kawasaki Village area, established in 1889. In 1899 Kawasaki Station opened as a station of a former railway company.",
+   "quotes": [
+    "1889年（明治12年）4月1日",
+    "川崎村、田原村、池尻村が合併し、川崎村が成立。",
+    "1899年（明治32年）7月10日：豊州鉄道の後藤寺駅（現・田川後藤寺駅） - 当駅間開業時に川崎駅として開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当駅は福岡県田川郡川崎町にある九州旅客鉄道の日田彦山線の駅である。現駅舎は2000年9月に竣工した。",
+   "en": "This station is a station of JR Kyushu on the Hitahikosan Line, located in Kawasaki, Fukuoka Prefecture. The current station building was completed in September 2000.",
+   "quotes": [
+    "豊前川崎駅（ぶぜんかわさきえき）は、福岡県田川郡川崎町大字川崎にある、九州旅客鉄道（JR九州）日田彦山線の駅である。",
+    "2000年（平成12年）9月：現駅舎竣工・交換設備撤去。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）9月：現駅舎竣工・交換設備撤去。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊前川崎駅",
+    108819936
+   ],
+   [
+    "川崎町 (福岡県)",
+    112227697
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎町 (福岡県)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E7%94%BA_%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29",
+    "revision": 112227697,
+    "revision_time": "2026-12-20T13:31:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E7%94%BA+%28%E7%A6%8F%E5%B2%A1%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代",
+     "歴史 / 歴代町長"
+    ],
+    "qid": "Q1206042",
+    "chars": 608
+   }
+  ],
+  "dropped": []
+ }
 }

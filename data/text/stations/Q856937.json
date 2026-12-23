@@ -2,7 +2,7 @@
  "station_id": "Q856937",
  "name_ja": "日根野駅",
  "town": "Q852018",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -376,5 +376,106 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "日根野駅",
+  "kana": "ひねのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "分岐駅",
+    "reading": null,
+    "term_en": "junction station",
+    "ja": "当駅は阪和線と関西空港線の分岐駅である。",
+    "en": "This station is a junction station where the Hanwa Line and the Kansai Airport Line meet.",
+    "quotes": [
+     "当駅の所属線である阪和線と、当駅を起点とする関西空港線の分岐駅であり、阪和線の要衝となっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "在郷町",
+    "reading": null,
+    "term_en": "rural market town",
+    "ja": "佐野村は和泉国では堺に次ぐ商業都市（在郷町）となった。",
+    "en": "Sano Village became a commercial town in Izumi Province second only to Sakai (a rural market town).",
+    "quotes": [
+     "食野・唐金らの活躍で巨万の富を得た佐野村は、和泉国では堺に次ぐ商業都市（在郷町）となり、人口も岸和田城下6町や貝塚寺内5町を上回るようになった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "日根野駅",
+    111243232
+   ],
+   [
+    "泉佐野市",
+    112203752
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "泉佐野市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82",
+    "revision": 112203752,
+    "revision_time": "2026-12-18T16:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q852018",
+    "chars": 1933
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日根野駅周辺の歴史",
+     "quotes": [
+      "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸により、日根野停留場として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日根野駅の周辺は、中世には日根荘が成立し、江戸時代には佐野村として港町・在郷町の性格を持つ地域であった。",
+     "quotes": [
+      "1234年（天福2年／文暦元年）には九条家によって広大な日根荘が成立した。",
+      "佐野村では室町時代から熊野街道筋の字市場村に定期市が立つようになった。",
+      "食野・唐金らの活躍で巨万の富を得た佐野村は、和泉国では堺に次ぐ商業都市（在郷町）となり、人口も岸和田城下6町や貝塚寺内5町を上回るようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日根野駅は西日本旅客鉄道の駅で、阪和線と関西空港線が乗り入れる。駅ビル内にみどりの券売機プラスが導入されている。",
+     "quotes": [
+      "当駅の所属線である阪和線と、当駅を起点とする関西空港線の分岐駅であり、阪和線の要衝となっている。",
+      "2026年（令和8年）\n5月31日：みどりの窓口の営業を終了。\n8月8日：みどりの券売機プラスを導入。"
+     ]
+    }
+   }
+  ]
+ }
 }

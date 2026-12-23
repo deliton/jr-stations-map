@@ -2,7 +2,7 @@
  "station_id": "Q553865",
  "name_ja": "南三原駅",
  "town": "Q873521",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,99 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南三原駅",
+  "kana": "みなみはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "合併前の南三原村に由来する駅",
+   "en": "A station named after Minamihara Village, which existed before the merger.",
+   "quotes": [
+    "この駅名は、合併で南房総市となる前のさらに前身、旧安房郡和田町に合併前の「南三原村」に所在したことから付いている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "千葉県南房総市にある南三原駅は、東日本旅客鉄道内房線の駅である。駅前は国道128号に面し、国道沿いなどには中小商店が点在する。駅入口と反対側は田園地帯が広がる。",
+   "en": "Minamihara Station is in Minamiboso, Chiba Prefecture. It is a station on the Uchibō Line operated by JR East. The front of the station faces National Route 128, and small and medium-sized shops are scattered along the road and elsewhere. The side opposite the station entrance is open farmland.",
+   "quotes": [
+    "南三原駅（みなみはらえき）は、千葉県南房総市和田町松田にある、東日本旅客鉄道（JR東日本）内房線の駅である。",
+    "駅前は国道128号に面しており、国道沿いや千葉県道297号和田丸山線沿いには中小商店などが点在する。駅入口と反対側は田園地帯が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駆け込み公共事業",
+    "reading": null,
+    "term_en": "Pre-merger rush public works",
+    "ja": "合併前に役場や小学校などの新築を行う公共事業を指す。",
+    "en": "Public works carried out before a merger, such as the new construction of town offices and elementary schools.",
+    "quotes": [
+     "合併前に役場や小学校などの新築をするいわゆる「駆け込み公共事業」についても、2003年9月30日に館山市議会が駆け込み事業の抑制促す決議をするなど、同市以外の8町村が対立した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南三原駅",
+    111927082
+   ],
+   [
+    "南房総市",
+    111861417
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南房総市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82",
+    "revision": 111861417,
+    "revision_time": "2026-11-22T08:34:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E6%88%BF%E7%B7%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 合併の経緯"
+    ],
+    "qid": "Q873521",
+    "chars": 2128
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "南三原駅の周りは、合併前の南三原村があった地域である。駅名はこの村があった地点に由来する。",
+     "quotes": [
+      "この駅名は、合併で南房総市となる前のさらに前身、旧安房郡和田町に合併前の「南三原村」に所在したことから付いている。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2003,
+     "quote": "2003年（平成15年）1月16日：新駅舎に切替。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

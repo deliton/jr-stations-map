@@ -2,7 +2,7 @@
  "station_id": "Q8192774",
  "name_ja": "北浦駅",
  "town": "Q1205284",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北浦駅",
+  "kana": "きたうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄分割民営化とJR東日本の駅",
+   "en": "JNR Privatization and JR East Stations",
+   "quotes": [
+    "1987年（昭和62年）4月1日：国鉄分割民営化により、JR東日本の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北浦駅の周辺は、住宅が道路沿いに多くあり、駅前には商店がある場所である。駅南側は田んぼである。",
+   "en": "The area around Kitaura Station has many houses along the roads, and there are shops in front of the station. The south side of the station is rice paddies.",
+   "quotes": [
+    "住宅は道路沿いに多くあり、駅前には商店がある。駅南側は田んぼである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北浦駅は宮城県遠田郡美里町にあり、東日本旅客鉄道（JR東日本）陸羽東線の駅である。周辺にある梨畑は北浦梨として有名である。",
+   "en": "Kitaura Station is in Misato, Miyagi Prefecture, and is a station on the Rikuu East Line operated by JR East. The pear orchards nearby are famous as Kitaura pears.",
+   "quotes": [
+    "北浦駅（きたうらえき）は、宮城県遠田郡美里町北浦字道祖神前にある、東日本旅客鉄道（JR東日本）陸羽東線の駅である。",
+    "周辺にある梨畑は北浦梨として有名である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1947,
+   "quote": "1947年（昭和22年）5月18日：駅舎改築落成（使用開始は5月13日から）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北浦駅",
+    111954755
+   ],
+   [
+    "美里町 (宮城県)",
+    112191817
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "美里町 (宮城県)",
+    "url": "https://ja.wikipedia.org/wiki/%E7%BE%8E%E9%87%8C%E7%94%BA_%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29",
+    "revision": 112191817,
+    "revision_time": "2026-12-17T20:36:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%BE%8E%E9%87%8C%E7%94%BA+%28%E5%AE%AE%E5%9F%8E%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205284",
+    "chars": 232
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "小口扱い",
+     "text": "小口扱いは、資料で廃止された貨物の扱いの一つとして挙げられている。",
+     "quotes": [
+      "1971年（昭和46年）11月30日：小口扱い貨物および荷物の扱いを廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

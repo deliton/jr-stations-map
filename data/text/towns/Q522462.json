@@ -2,7 +2,7 @@
  "town_id": "Q522462",
  "name_ja": "飯島町",
  "name_en": "Iijima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -67,7 +67,7 @@
   {
    "year": 1889,
    "ja": "上伊那郡の飯島村・田切村・本郷村の区域をもって飯島村が発足する",
-   "en": "Iijima Village is established from the areas of Iijima Village, Tagiri Village and Hongō Village.",
+   "en": "Iijima Village is established from the areas of Iijima Village and other villages.",
    "quote": "1889年（明治22年）4月1日 - 町村制の施行により、上伊那郡飯島村・田切村・本郷村の区域をもって飯島村が発足。",
    "source": "S2"
   },
@@ -81,7 +81,7 @@
   {
    "year": 1956,
    "ja": "飯島町が七久保村と合併し、改めて飯島町が発足する",
-   "en": "Iijima Town merges with Nanakubo Village and is re-established as Iijima Town.",
+   "en": "Iijima Town merges with another village, and Iijima Town is newly established.",
    "quote": "1956年（昭和31年）9月30日 - 七久保村と合併し、改めて飯島町が発足。",
    "source": "S2"
   }
@@ -93,7 +93,9 @@
    "quotes": [
     "江戸時代は天領取り締まりのための飯島代官所（飯島陣屋）と、三州街道の飯島宿が置かれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の飯島代官所と宿場",
+   "title_en": "Iijima magistrate's office and post town in Edo period"
   },
   {
    "ja": "明治時代には伊那県の県庁所在地となった。",
@@ -101,7 +103,9 @@
    "quotes": [
     "明治時代には伊那県の県庁所在地となった（1868年 - 1871年）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "明治時代の伊那県の県庁所在地",
+   "title_en": "Prefectural seat of a former Meiji-era prefecture"
   },
   {
    "ja": "鎌倉時代から続く清和源氏飯島氏の所領であった。",
@@ -109,7 +113,9 @@
    "quotes": [
     "鎌倉時代から続く清和源氏飯島氏の所領。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鎌倉時代からの飯島氏の所領",
+   "title_en": "Iijima clan domain from Kamakura period"
   }
  ],
  "dropped": [
@@ -120,7 +126,18 @@
     "ja": "七久保",
     "en": "Nanakubo"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "飯島村",
+    "en": "Iijima"
+   }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

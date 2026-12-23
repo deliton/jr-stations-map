@@ -2,7 +2,7 @@
  "station_id": "Q8060317",
  "name_ja": "由布院駅",
  "town": "Q990455",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -347,5 +347,86 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "由布院駅",
+  "kana": "ゆふいんえき"
+ },
+ "story": {
+  "title": {
+   "ja": "全国屈指の温泉街として栄える由布院",
+   "en": "Yufuin, Thriving as One of the Nation's Leading Hot Spring Towns",
+   "quotes": [
+    "全国屈指の温泉街として栄える由布院の市街地にあり、由布市湯布院庁舎（旧湯布院町役場）や由布院温泉にも近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "由布市では、安土桃山時代に島津軍が豊後国を侵攻した際、大友氏と大神氏庶家、地元の農民が島津軍を撤退させている。由布院駅は1925年に北由布駅として開業した。",
+   "en": "In Yufu City, during the Azuchi-Momoyama period, an invading army from a southern clan advanced into an old province, and a local clan, a branch family of the Ōga clan, together with local farmers forced the invaders to withdraw. Yufuin Station opened in 1925 under a former name.",
+   "quotes": [
+    "安土桃山時代、薩摩の島津軍が豊後国を侵攻したときには、大友氏と大神氏庶家、地元の農民がともに戦いに尽力し、島津軍を撤退させている（天正の戦）。",
+    "1925年（大正14年）7月29日：久大東線の湯平駅 - 当駅間の開通に伴い、北由布駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1990,
+   "quote": "1990年（平成2年）12月15日：現駅舎竣工。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "由布院駅",
+    111835810
+   ],
+   [
+    "由布市",
+    112228364
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "由布市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B1%E5%B8%83%E5%B8%82",
+    "revision": 112228364,
+    "revision_time": "2026-12-20T14:25:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B1%E5%B8%83%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 近現代 / 主な出来事"
+    ],
+    "qid": "Q990455",
+    "chars": 1111
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "由布院駅は大分県由布市にある、JR九州久大本線の駅である。特急「ゆふ」・「ゆふいんの森」を含め全列車が停車する。",
+     "quotes": [
+      "由布院駅は、大分県由布市湯布院町川北にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+      "由布院温泉などの観光地を擁する由布院地区の拠点となる駅で、由布市で乗降人員が最も多い駅であり、特急「ゆふ」・「ゆふいんの森」を含め全列車が停車する。"
+     ]
+    }
+   }
+  ]
+ }
 }

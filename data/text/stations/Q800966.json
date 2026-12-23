@@ -2,7 +2,7 @@
  "station_id": "Q800966",
  "name_ja": "板橋駅",
  "town": "Q235130",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,97 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "板橋駅",
+  "kana": "いたばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業",
+   "en": "Opened as a station of an early railway company",
+   "quotes": [
+    "1885年（明治18年）3月1日：日本鉄道の駅として開業し、同時に貨物の取り扱いを開始する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "板橋駅が位置する滝野川は、1889年に滝野川村などが発足し、1913年に滝野川町となった地域である。",
+   "en": "The area where Itabashi Station stands was formed in 1889, when a village and others were established, and it became a town in 1913.",
+   "quotes": [
+    "1889年（明治22年）5月1日、町村制施行により東京府北豊島郡岩淵町・王子村・滝野川村が発足。",
+    "1913年（大正2年）10月1日、滝野川村が町制を施行して滝野川町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "板橋駅は東京都北区にある、東日本旅客鉄道（JR東日本）の駅である。当駅を通る路線は、線路名称上は赤羽線であるが、運行系統上は埼京線として案内される。東口には「JR板橋東口ビル」が2020年に開業している。",
+   "en": "Itabashi Station is a station in Kita, Tokyo, operated by JR East. The line serving the station is officially the Akabane Line, but it is operated and signposted as the Saikyō Line. A building at the east exit opened in 2020.",
+   "quotes": [
+    "板橋駅（いたばしえき）は、東京都北区滝野川七丁目にある、東日本旅客鉄道（JR東日本）の駅。",
+    "当駅を通る鉄道路線は、線路名称上は赤羽線であるが、運行系統上は埼京線として案内される。",
+    "2020年（令和2年）7月3日：東口に「JR板橋東口ビル」が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2018,
+   "quote": "年度内：駅舎の整備が完了（駅事務施設の使用を開始）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "板橋駅",
+    109947709
+   ],
+   [
+    "北区 (東京都)",
+    112117031
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北区 (東京都)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%8C%BA_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29",
+    "revision": 112117031,
+    "revision_time": "2026-12-12T02:38:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E5%8C%BA+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 区の沿革",
+     "歴史 / シンボルなど",
+     "歴史 / シンボルなど / 区歌",
+     "歴史 / 区名の由来"
+    ],
+    "qid": "Q235130",
+    "chars": 1072
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "板橋駅板橋口地区第一種市街地再開発事業",
+     "text": "板橋駅西口とその周辺を対象とした再開発事業を指す。",
+     "quotes": [
+      "板橋駅板橋口地区第一種市街地再開発事業（板橋駅西口とその周辺の再開発事業）が2019年（令和元年）に東京都により認可され、進められている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

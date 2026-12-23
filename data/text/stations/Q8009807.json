@@ -2,7 +2,7 @@
  "station_id": "Q8009807",
  "name_ja": "栃原駅",
  "town": "Q1204505",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,81 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "栃原駅",
+  "kana": "とちはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "終着駅から途中駅へ",
+   "en": "From Terminus to Midway Station",
+   "quotes": [
+    "3月20日：鉄道省紀勢東線（現・紀勢本線）の終着駅として開設。",
+    "9月25日：紀勢東線当駅 - 川添駅間延伸、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "大台町は1956年に三瀬谷町と川添村が合併して発足した町である。2006年には宮川村と新設合併し、改めて大台町が発足した町である。",
+   "en": null,
+   "quotes": [
+    "1956年（昭和31年）9月30日 - 多気郡三瀬谷町・川添村が新設合併して大台町が発足。",
+    "2006年（平成18年）1月10日 - 多気郡宮川村と新設合併し、改めて大台町が発足。これにより三重県から村が消滅した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "栃原駅は三重県多気郡大台町にあり、東海旅客鉄道（JR東海）の紀勢本線の駅である。",
+   "en": null,
+   "quotes": [
+    "栃原駅（とちはらえき）は、三重県多気郡大台町栃原にある、東海旅客鉄道（JR東海）紀勢本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）2月：木造駅舎解体、簡易駅舎新築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "栃原駅",
+    101941255
+   ],
+   [
+    "大台町",
+    112203469
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大台町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%8F%B0%E7%94%BA",
+    "revision": 112203469,
+    "revision_time": "2026-12-18T16:04:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%8F%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1204505",
+    "chars": 158
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

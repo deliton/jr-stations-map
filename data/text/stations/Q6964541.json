@@ -2,7 +2,7 @@
  "station_id": "Q6964541",
  "name_ja": "直川駅",
  "town": "Q847546",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,60 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "直川駅",
+  "kana": "なおかわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "直川駅",
+    110408133
+   ],
+   [
+    "佐伯市",
+    112228334
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐伯市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%B8%82",
+    "revision": 112228334,
+    "revision_time": "2026-12-20T14:22:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E4%BC%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 椎茸",
+     "歴史 / 市制施行",
+     "歴史 / 近現代の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q847546",
+    "chars": 1183
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "神原駅から直川駅へと改称された駅の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

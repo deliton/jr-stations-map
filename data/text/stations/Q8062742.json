@@ -2,7 +2,7 @@
  "station_id": "Q8062742",
  "name_ja": "結城駅",
  "town": "Q847569",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,106 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "結城駅",
+  "kana": "ゆうきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "結城紬の特産地として発展した城下町",
+   "en": "Castle town that developed as a specialty textile center",
+   "quotes": [
+    "奈良時代頃から結城紬の特産地として発展してきた。",
+    "鎌倉以来の名家結城氏(関八家)の城下町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "結城は、奈良時代頃から結城紬の特産地として発展してきた地域である。鎌倉以来の名家結城氏(関八家)の城下町となる。",
+   "en": "Yūki developed as a producer of local silk textiles from around the Nara period. It became the castle town of a prominent family that had been influential since the Kamakura period, one of the eight leading houses of the Kanto.",
+   "quotes": [
+    "奈良時代頃から結城紬の特産地として発展してきた。",
+    "鎌倉以来の名家結城氏(関八家)の城下町となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "結城駅は茨城県結城市にある、東日本旅客鉄道（JR東日本）水戸線の駅である。結城市中心市街地の最寄駅である。",
+   "en": "Yūki Station is a station on the Mito Line operated by JR East, located in Yūki, Ibaraki Prefecture. It is the nearest station to the central urban area of Yūki.",
+   "quotes": [
+    "結城駅（ゆうきえき）は、茨城県結城市大字結城にある、東日本旅客鉄道（JR東日本）水戸線の駅である。",
+    "同市中心市街地の最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "木綿",
+    "reading": "ゆう",
+    "term_en": "cotton",
+    "ja": "木綿（ゆう）は、穀や楮などのコウゾ属の繊維を指す。",
+    "en": "The term refers to fibers from plants of the genus Broussonetia, such as paper mulberry.",
+    "quotes": [
+     "古代より、ふさ（麻の転）や木綿（ゆう）（穀や楮などのコウゾ属の繊維）の産地として総の国のゆうきと呼ばれ、令制国の下総国に属した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "結城駅",
+    111938353
+   ],
+   [
+    "結城市",
+    112168523
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "結城市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B5%90%E5%9F%8E%E5%B8%82",
+    "revision": 112168523,
+    "revision_time": "2026-12-16T04:03:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B5%90%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q847569",
+    "chars": 760
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1994,
+     "quote": "1994年（平成6年）12月9日：結城市制40周年に際しふるさと創生1億円助成金で橋上駅が完成、供用開始。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Yūki has developed as a specialty textile center since around the Nara period. It became the castle town of the Yūki clan, a prominent family since Kamakura times and one of the Kantō Eight Houses."
+   }
+  ]
+ },
+ "retranslated": 2
 }

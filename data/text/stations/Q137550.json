@@ -2,7 +2,7 @@
  "station_id": "Q137550",
  "name_ja": "武蔵境駅",
  "town": "Q210661",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -448,5 +448,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "武蔵境駅",
+  "kana": "むさしさかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "甲武鉄道の境駅開業から武蔵境駅への改称",
+   "en": "Opening as Sakai Station and renaming to Musashi-Sakai",
+   "quotes": [
+    "1889年（明治22年）4月11日：中央線の前身である甲武鉄道の新宿駅 - 立川駅間開通と同時に境駅（さかいえき）として開業。旅客および貨物の取り扱いを開始。",
+    "1919年（大正8年）7月1日：武蔵境駅に改称。駅名の重複を解消するためであり、同じ日にはそれまで当駅と同名を称していた2か所の「境駅」もそろって駅名を変えている（それぞれ境港駅、羽後境駅に改称）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "武蔵境駅は1889年に境駅として開業した。周辺は武蔵野村の境村にあたる地域であり、1919年に駅名の重複を解消するため武蔵境駅へ改称された。",
+   "en": "Musashi-Sakai Station opened in 1889 as Sakai Station. The surrounding area was part of a village, and in 1919 the station was renamed Musashi-Sakai Station to resolve a duplicate station name.",
+   "quotes": [
+    "1889年（明治22年）4月11日：中央線の前身である甲武鉄道の新宿駅 - 立川駅間開通と同時に境駅（さかいえき）として開業。旅客および貨物の取り扱いを開始。",
+    "1919年（大正8年）7月1日：武蔵境駅に改称。駅名の重複を解消するためであり、同じ日にはそれまで当駅と同名を称していた2か所の「境駅」もそろって駅名を変えている（それぞれ境港駅、羽後境駅に改称）。",
+    "1889年（明治22年）4月1日 - 4箇村と井口新田飛地（現在の境浄水場付近）が一体となり、武蔵野村が成立する。神奈川県北多摩郡武蔵野村。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "武蔵境駅は東京都武蔵野市にあり、JR東日本・JR貨物・西武鉄道の駅である。JR東日本の1・2番線（中央線快速）ホームでは2026年4月10日からスマートホームドアの使用が始まった。",
+   "en": "Musashi-Sakai Station is in Musashino, Tokyo, and is a station of JR East, JR Freight and Seibu Railway. Smart platform doors have been in use on JR East's Platforms 1 and 2 (Chūō Line (Rapid)) since April 10, 2026.",
+   "quotes": [
+    "武蔵境駅（むさしさかいえき）は、東京都武蔵野市にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・西武鉄道の駅。",
+    "2026年（令和8年）\n3月31日：JR東日本の「nonowa武蔵境EAST」が閉館。\n4月10日：JR東日本の1・2番線（中央線快速）ホームでスマートホームドアの使用を開始"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "境駅",
+    "reading": "さかいえき",
+    "term_en": "Sakai Station",
+    "ja": "武蔵境駅は1889年の開業時に境駅として営業された。",
+    "en": "Musashi-Sakai Station operated as Sakai Station when it opened in 1889.",
+    "quotes": [
+     "1889年（明治22年）4月11日：中央線の前身である甲武鉄道の新宿駅 - 立川駅間開通と同時に境駅（さかいえき）として開業。旅客および貨物の取り扱いを開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武蔵境駅",
+    111891917
+   ],
+   [
+    "武蔵野市",
+    111961310
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "武蔵野市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82",
+    "revision": 111961310,
+    "revision_time": "2026-11-30T02:18:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%AD%A6%E8%94%B5%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表 / 前史",
+     "歴史 / 年表 / 武蔵野市小史"
+    ],
+    "qid": "Q210661",
+    "chars": 5521
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "nonowa口",
+     "text": "nonowa口は、JR東日本の駅に2013年5月9日に新設された、7時から22時までのSuica専用改札口である。",
+     "quotes": [
+      "2013年5月9日開設。7時から22時までのSuica専用改札口。高架下商業施設「nonowa武蔵境WEST」に接続する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

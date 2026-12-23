@@ -2,7 +2,7 @@
  "station_id": "Q8069148",
  "name_ja": "善光寺駅",
  "town": "Q201932",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,5 +207,116 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "善光寺駅",
+  "kana": "ぜんこうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仮停車場から始まる善光寺駅の歴史",
+   "en": "History of Zenkōji Station, Starting as a Temporary Stop",
+   "quotes": [
+    "4月5日：鉄道院中央本線石和 - 甲府間に甲斐善光寺仮停車場が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "善光寺駅は甲府市にあるJR東海身延線の駅である。通常は普通列車のみが停車する。",
+   "en": "Zenkōji Station is a station on the JR Central Minobu Line in Kofu City. Usually only local trains stop here.",
+   "quotes": [
+    "善光寺駅（ぜんこうじえき）は、山梨県甲府市善光寺一丁目にある、東海旅客鉄道（JR東海）身延線の駅。",
+    "通常は普通列車のみが停車するが、甲斐善光寺の参詣が多い時期には特急「ふじかわ」が臨時停車する場合もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仮停車場",
+    "reading": null,
+    "term_en": "Temporary station",
+    "ja": "仮停車場は、期間限定で開設された臨時駅である。",
+    "en": "A temporary station is a station opened for a limited period.",
+    "quotes": [
+     "当駅開業前、併走する中央本線に期間限定で仮停車場（臨時駅）が開設されたことがあった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ガード下地蔵",
+    "reading": null,
+    "term_en": null,
+    "ja": "ガード下地蔵は、中央本線のガード下付近に祀られた地蔵である。",
+    "en": null,
+    "quotes": [
+     "参道へ向かう途中、中央本線のガード下付近に地蔵が祀られており、ガード下地蔵と呼ばれている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "善光寺駅",
+    109946481
+   ],
+   [
+    "甲府市",
+    112163751
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "甲府市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%BA%9C%E5%B8%82",
+    "revision": 112163751,
+    "revision_time": "2026-12-15T15:33:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B2%E5%BA%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q201932",
+    "chars": 4696
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅のホームから見える甲州街道は、城下町の道作りの基本とされる鍵形の道である。甲府城は慶長5年に完成し、城下町も建設された。",
+     "quotes": [
+      "道路が鍵形に曲がっていることを鍵の手と言い、これは城下町の道作りの基本とのことである。",
+      "甲府城は慶長5年（1600年）に完成し、城下町も建設されて新府中（下府中）が形成され、内郭部には武家が集住し、外郭部には町人地となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Jizō under the bridge girder"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Jizō under the bridge girder is a Jizō statue enshrined near the underpass of the Chūō Main Line."
+   }
+  ]
+ }
 }

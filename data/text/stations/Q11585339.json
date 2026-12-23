@@ -2,7 +2,7 @@
  "station_id": "Q11585339",
  "name_ja": "石地駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,84 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石地駅",
+  "kana": "いしじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "石地駅は新潟県柏崎市西山町別山にあり、JR東日本越後線の駅である。1992年の駅舎改築と同時に完全無人化された。",
+   "en": "Ishiji Station is in Nishiyama Town, Kashiwazaki, Niigata Prefecture. It is a station on the JR East Echigo Line. When the station building was rebuilt in 1992, the station became fully unstaffed.",
+   "quotes": [
+    "石地駅（いしじえき）は、新潟県柏崎市西山町別山にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "1992年（平成4年）：駅舎改築と同時に簡易委託を中止して、完全無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石地駅",
+    104699048
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石油の街として発展した西山周辺の歴史",
+     "quotes": [
+      "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石地駅の周辺は、旧石地町に由来する地域である。柏崎市では1890年に西山油田が発見され、大正時代にかけて石油の街として発展した。",
+     "quotes": [
+      "駅名の由来は当地が旧石地町にあったことに因む。",
+      "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+     ]
+    }
+   }
+  ]
+ }
 }

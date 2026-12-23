@@ -2,7 +2,7 @@
  "station_id": "Q7849963",
  "name_ja": "津軽湯の沢駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,5 +155,74 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "奥羽本線の一般駅から冬季通過駅へ",
+   "en": "Ōu Main Line regular station becomes winter pass-through station",
+   "quotes": [
+    "1949年（昭和24年）6月1日：奥羽本線の一般駅として南津軽郡碇ヶ関村に開業。",
+    "2018年（平成30年）12月1日：冬季通過駅となる（期間は12月1日から翌年3月31日まで）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは付近に住宅がほとんどない地域である。国道7号と国道282号の分岐・合流点付近には、旧碇ヶ関関所跡の岩渕公園がある。",
+   "en": "The area around the station has almost no houses nearby. Near the junction where National Route 7 and National Route 282 split and merge is Iwabuchi Park, the site of the former Ikarigaseki checkpoint.",
+   "quotes": [
+    "付近に住宅はほとんどない（いわゆる秘境駅）。",
+    "岩渕公園（旧碇ヶ関関所跡） - 国道7号と282号の分岐・合流点付近にある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "青森県平川市にある東日本旅客鉄道（JR東日本）奥羽本線の駅である。冬季間は全列車が当駅を通過する。",
+   "en": "The station is on the Ōu Main Line, operated by JR East, in Hirakawa, Aomori Prefecture. During the winter season, all trains pass through this station without stopping.",
+   "quotes": [
+    "津軽湯の沢駅（つがるゆのさわえき）は、青森県平川市碇ヶ関折橋（おりはし）にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "冬季間は全列車が当駅を通過し、それ以外の期間も一部の普通列車が当駅を通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津軽湯の沢駅",
+    111981222
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "冬季通過駅",
+     "text": "冬季間は全列車が当駅を通過する駅を指す。",
+     "quotes": [
+      "冬季間は全列車が当駅を通過し、それ以外の期間も一部の普通列車が当駅を通過する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "国道",
+     "en": "Kokudō"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

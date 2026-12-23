@@ -2,7 +2,7 @@
  "station_id": "Q4829620",
  "name_ja": "阿波中島駅",
  "town": "Q485583",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -124,7 +124,7 @@
   {
    "year": 1936,
    "ja": "この駅の駅名が阿波中島に改称される。",
-   "en": "This station's name is changed to Awa-Nakashima.",
+   "en": "This station is renamed Awa-Nakashima.",
    "quote": "10月15日：阿波中島（あわなかしま）に改称。",
    "source": "S1"
   },
@@ -197,7 +197,106 @@
     "quote": "1987年（昭和62年）4月1日：国鉄分割民営化によりJR四国の駅となる。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Awa-Nakashima Station is in Nakagawa Town, an area that was merged into Anan City on March 20, 2006."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "阿波中島駅",
+  "kana": "あわなかしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "阿波中島駅の開業と改称",
+   "en": "Awa-Nakashima Station's opening and renaming",
+   "quotes": [
+    "3月27日：阿波中島（あわなかじま）駅開業。",
+    "10月15日：阿波中島（あわなかしま）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "阿波中島駅がある那賀川町は、2006年3月20日に阿南市へ編入された地域である。",
+   "en": null,
+   "quotes": [
+    "阿波中島駅（あわなかしまえき）は、徳島県阿南市那賀川町赤池にある、四国旅客鉄道（JR四国）牟岐線の駅。駅番号はM11。",
+    "2006年（平成18年）",
+    "3月20日 - 那賀郡那賀川町、羽ノ浦町を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "阿波中島駅は阿南市那賀川町にあり、四国旅客鉄道（JR四国）牟岐線の駅である。駅舎は2021年8月6日頃に建て替えが完了した。",
+   "en": "Awa-Nakashima Station is in Nakaikawa, Anan City, and is a station on the Mugi Line of JR Shikoku. The station building was completed in a rebuild around August 6, 2021.",
+   "quotes": [
+    "阿波中島駅（あわなかしまえき）は、徳島県阿南市那賀川町赤池にある、四国旅客鉄道（JR四国）牟岐線の駅。駅番号はM11。",
+    "2021年（令和3年）",
+    "8月6日頃：駅舎の建て替えが完了。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2021,
+   "quote": "8月6日頃：駅舎の建て替えが完了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "阿波中島駅",
+    111340068
+   ],
+   [
+    "阿南市",
+    112225538
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿南市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%8D%97%E5%B8%82",
+    "revision": 112225538,
+    "revision_time": "2026-12-20T10:26:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市制前",
+     "歴史 / 市制後 / 1950年代・1960年代",
+     "歴史 / 市制後 / 1970年代",
+     "歴史 / 市制後 / 1980年代",
+     "歴史 / 市制後 / 1990年代",
+     "歴史 / 市制後 / 2000年代",
+     "歴史 / 市制後 / 2010年代",
+     "歴史 / 市制後 / 2020年代"
+    ],
+    "qid": "Q485583",
+    "chars": 4530
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Nakai River Town, where Awa-Nakashima Station is located, is a district that was incorporated into Anan City on March 20, 2006."
+   }
+  ]
+ },
+ "retranslated": 2
 }

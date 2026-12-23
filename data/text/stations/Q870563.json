@@ -2,7 +2,7 @@
  "station_id": "Q870563",
  "name_ja": "瀬々串駅",
  "town": "Q15674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,113 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "瀬々串駅",
+  "kana": "せせくしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "瀬々串駅は鹿児島県鹿児島市喜入瀬々串町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。2020年5月30日に駅遠隔案内システム（Smart Support Station）「ANSWER」が導入されている。",
+   "en": "Sesekushi Station is a station on the Ibusuki Makurazaki Line operated by JR Kyushu, located in Sesekushi Town, Kiire, Kagoshima, Kagoshima Prefecture. On May 30, 2020, the remote station guidance system (Smart Support Station) \"ANSWER\" was introduced.",
+   "quotes": [
+    "瀬々串駅（せせくしえき）は、鹿児島県鹿児島市喜入瀬々串町にある、九州旅客鉄道（JR九州）指宿枕崎線の駅である。",
+    "2020年（令和2年）5月30日：駅遠隔案内システム（Smart Support Station）「ANSWER」導入。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "指宿枕崎線",
+    "reading": null,
+    "term_en": "Ibusuki Makurazaki Line",
+    "ja": "指宿枕崎線は、指宿線が1963年10月31日に改称された路線である。",
+    "en": "The Ibusuki Makurazaki Line is the line that the Ibusuki Line was renamed to on October 31, 1963.",
+    "quotes": [
+     "1963年（昭和38年）10月31日：指宿線が指宿枕崎線へ改称、同線の駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "無人駅は、1983年3月8日に指宿枕崎線のCTC化に伴い瀬々串駅が移行した駅の形態である。",
+    "en": "An unstaffed station is the station form that Sesekushi Station changed to on March 8, 1983, when the Ibusuki Makurazaki Line was converted to CTC.",
+    "quotes": [
+     "1983年（昭和58年）3月8日：指宿枕崎線CTC化に伴い、無人駅化。荷物扱い廃止。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬々串駅",
+    110276421
+   ],
+   [
+    "鹿児島市",
+    112228508
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿児島市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82",
+    "revision": 112228508,
+    "revision_time": "2026-12-20T14:38:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 発祥",
+     "歴史 / 中近世",
+     "歴史 / 近現代",
+     "歴史 / 沿革 / 行政区域の変遷",
+     "歴史 / 沿革 / 行政区域の変遷 / 変遷表",
+     "名所・旧跡・観光スポット / 歴史的・学術的建造物"
+    ],
+    "qid": "Q15674",
+    "chars": 5276
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鹿児島市喜入地区の鉄道と駅の歴史",
+     "quotes": [
+      "1934年（昭和9年）5月20日：鉄道省指宿線（現・指宿枕崎線）の駅として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "瀬々串駅の周辺は、1889年に鹿児島市が成立した後も鹿児島市域外の喜入村として続いた地域である。1934年に駅が開設されたことで鉄道の駅がある地域となった。",
+     "quotes": [
+      "1889年4月1日 市制町村制施行に伴い、旧鹿児島城下46町及び鹿児島近在1町3村の区域より鹿児島市が発足。",
+      "同時に、現在の市域に相当する以下の各村が発足。カッコ内は郡制施行に伴う郡統廃合後の所属郡。",
+      "給黎郡（揖宿郡）：喜入村",
+      "1956年10月15日 【町制施行】喜入村⇒喜入町",
+      "2004年11月01日 【編入】吉田町・桜島町・松元町・郡山町・喜入町⇒鹿児島市",
+      "1934年5月20日：鉄道省指宿線（現・指宿枕崎線）の駅として開設。"
+     ]
+    }
+   }
+  ]
+ }
 }

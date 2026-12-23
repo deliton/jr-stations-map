@@ -40,6 +40,17 @@ enum AppLaunch {
     }
 
     @MainActor
+    static func answerLocationPrompt(_ answer: String) {
+        let choice = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons[answer]
+        XCTAssertTrue(choice.waitForExistence(timeout: 15), "no location prompt with \(answer)")
+        for _ in 0..<5 where choice.exists {
+            choice.tap()
+            if choice.waitForNonExistence(timeout: 3) { return }
+        }
+        XCTAssertFalse(choice.exists, "the location prompt stayed open after \(answer)")
+    }
+
+    @MainActor
     static func button(in app: XCUIApplication, containing text: String) -> XCUIElement {
         app.buttons.containing(NSPredicate(format: "label CONTAINS %@", text)).firstMatch
     }

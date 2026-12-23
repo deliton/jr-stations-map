@@ -2,7 +2,7 @@
  "station_id": "Q5357522",
  "name_ja": "松田駅",
  "town": "Q1202796",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -325,5 +325,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "松田駅",
+  "kana": "まつだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "松田は矢倉沢往還の宿場町として栄えた町である。駅の開業は明治に入って衰退していた町を再び活気付かせた。",
+   "en": "Matsuda thrived as a post town on an old highway. The opening of the station in the Meiji period revived the town, which had been declining.",
+   "quotes": [
+    "駅が開設されたのは矢倉沢往還の宿場町として栄えた松田であり、駅の開業は明治に入って衰退していた町を再び活気付かせた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "神奈川県足柄上郡松田町にある駅で、御殿場線の駅である。普通列車と特急「ふじさん」号が停車する。",
+   "en": "Matsuda Station is in Matsuda, Kanagawa Prefecture. It is a station on the Gotemba Line. Local trains and the limited express Fujisan stop here.",
+   "quotes": [
+    "松田駅（まつだえき）は、神奈川県足柄上郡松田町松田惣領にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）御殿場線の駅である。",
+    "普通列車と特急「ふじさん」号が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新松田駅",
+    "reading": null,
+    "term_en": "New Matsuda Station",
+    "ja": "新松田駅は、駅の南にある小田急小田原線の駅である。",
+    "en": "New Matsuda Station is a station on a private railway line, to the south of this station.",
+    "quotes": [
+     "駅の南にある小田急小田原線の新松田駅と乗り換えが可能である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "丹那トンネル",
+    "reading": null,
+    "term_en": "Tunnel",
+    "ja": "丹那トンネルは、開削されて国府津-熱海-沼津間の全通をもたらしたトンネルである。",
+    "en": "The tunnel was dug to complete the through route between Kōzu, Atami and Numazu.",
+    "quotes": [
+     "丹那トンネルが開削され、1934年（昭和9年）に国府津 - 熱海 - 沼津間が全通すると東海道本線は同区間経由に変更され、当駅を経由する路線は御殿場線とされた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "12月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "松田駅",
+    109932421
+   ],
+   [
+    "松田町",
+    111777982
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松田町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E7%94%B0%E7%94%BA",
+    "revision": 111777982,
+    "revision_time": "2026-11-15T08:25:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E7%94%B0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1202796",
+    "chars": 251
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東海道本線として開業し御殿場線となった駅",
+     "quotes": [
+      "駅が開設されたのは矢倉沢往還の宿場町として栄えた松田であり、駅の開業は明治に入って衰退していた町を再び活気付かせた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

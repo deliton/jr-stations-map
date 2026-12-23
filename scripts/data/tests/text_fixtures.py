@@ -305,3 +305,33 @@ def station_record(station_id: str, town: str | None) -> dict:
             }
         ],
     }
+
+
+def story() -> dict:
+    terms = [
+        {"term_ja": name, "reading": None, "term_en": None, "ja": "説明。", "en": None, "quotes": [], "source": "S2"}
+        for name in ("羅城門", "町村制", "語2", "語3", "語4", "語5", "語6")
+    ]
+    town_source = source("西市", 7) | {"id": "S2"}
+    return {
+        "version": 1,
+        "title": {"ja": "港の町", "en": "A harbor town", "quotes": [], "sources": ["S1", "S2"]},
+        "intro": {"ja": "港の町である。", "en": None, "quotes": [], "sources": ["S2"]},
+        "today": None,
+        "glossary": terms,
+        "building": {"year": 2019, "quote": "駅ビルが完成。", "source": "S1"},
+        "extra_sources": [town_source, source("京都駅", 42)],
+    }
+
+
+def place_record(place_id: str, ja: list[str], en: list[str | None]) -> dict:
+    return {
+        "place_id": place_id,
+        "name_ja": "東寺",
+        "status": "ai",
+        "notice": NOTICE,
+        "sources": [source("東寺", 9)],
+        "history": [
+            {"ja": text, "en": english, "quotes": [], "source": "S1"} for text, english in zip(ja, en, strict=True)
+        ],
+    }

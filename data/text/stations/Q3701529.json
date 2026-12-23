@@ -2,7 +2,7 @@
  "station_id": "Q3701529",
  "name_ja": "亀田駅",
  "town": "Q179691",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -168,7 +168,7 @@
  ],
  "about": {
   "ja": "亀田駅は、新潟県新潟市江南区にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
-  "en": "Kameda Station is a station on the Shin'etsu Main Line of JR East, located in Kōnan Ward, Niigata, Niigata Prefecture.",
+  "en": "Kameda Station is a station on the Shin'etsu Main Line operated by JR East, located in Kōnan Ward, Niigata, Niigata Prefecture.",
   "quotes": [
    "亀田駅（かめだえき）は、新潟県新潟市江南区東船場1丁目にある、東日本旅客鉄道（JR東日本）信越本線の駅である。"
   ]
@@ -275,5 +275,93 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "亀田駅",
+  "kana": "かめだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅東側の宅地化と駅舎の橋上化",
+   "en": "Eastern Side Housing Development and Station Building Elevated Concourse",
+   "quotes": [
+    "当駅周辺では1970年代中盤から駅東側でも宅地化が進められ、",
+    "その後、橋上部と東西双方のエントランス部を建設し、2005年（平成17年）10月1日に現駅舎の仮供用を開始した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "亀田駅周辺は1970年代中盤から駅東側でも宅地化が進められた。1974年には新潟県立新潟向陽高等学校が開校した。",
+   "en": "Housing development proceeds around Kameda Station from the mid-1970s, including on the east side of the station. In 1974, a prefectural high school opens.",
+   "quotes": [
+    "当駅周辺では1970年代中盤から駅東側でも宅地化が進められ、",
+    "1974年（昭和49年）には向陽（現亀田向陽）地内に新潟県立新潟向陽高等学校が開校し、"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "亀田駅は新潟県新潟市江南区にある、JR東日本信越本線の駅である。現駅舎は2005年10月1日に使用が始まった橋上駅舎である。",
+   "en": "Kameda Station is a station on the Shin'etsu Main Line operated by JR East, located in Kōnan Ward, Niigata, Niigata Prefecture. The current station building is an elevated station building, in use since October 1, 2005.",
+   "quotes": [
+    "亀田駅（かめだえき）は、新潟県新潟市江南区東船場1丁目にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "2005年（平成17年）10月1日：橋上駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2005,
+   "quote": "その後、橋上部と東西双方のエントランス部を建設し、2005年（平成17年）10月1日に現駅舎の仮供用を開始した。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "亀田駅",
+    111842266
+   ],
+   [
+    "新潟市",
+    112197564
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新潟市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E5%B8%82",
+    "revision": 112197564,
+    "revision_time": "2026-12-18T07:48:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E6%BD%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始から古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区域の変遷・市町村合併"
+    ],
+    "qid": "Q179691",
+    "chars": 2740
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Housing development on the east side of Kameda Station proceeds from the mid-1970s. In 1974, Niigata Kōyō High School, a prefectural school, opens."
+   }
+  ]
+ },
+ "retranslated": 2
 }

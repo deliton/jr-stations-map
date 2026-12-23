@@ -2,7 +2,7 @@
  "station_id": "Q873989",
  "name_ja": "貝田駅",
  "town": "Q1205612",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,77 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "貝田駅",
+  "kana": "かいだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信号場から駅への昇格運動",
+   "en": "Upgrade from Signal Station to Station",
+   "quotes": [
+    "東北本線の電化複線化の運動と並行して信号場から駅への昇格運動が行われ実現した請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "貝田駅は1922年に貝田信号場として開設され、1952年に駅に昇格して貝田駅が開業した。",
+   "en": "Kaida Station opened in 1922 as Kaida Signal Station and was upgraded to a full station in 1952, when it opened as Kaida Station.",
+   "quotes": [
+    "1922年（大正11年）6月5日：貝田信号場として開設。",
+    "1952年（昭和27年）6月10日：駅に昇格し、貝田駅が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "貝田駅は福島県伊達郡国見町にある東日本旅客鉄道東北本線の駅で、福島県最北端の駅である。駅前も広場といえるほどの場所はない。",
+   "en": "Kaida Station is a station on the Tōhoku Main Line operated by JR East in Kunimi, Fukushima Prefecture. It is the northernmost station in Fukushima Prefecture. There is hardly any space in front of the station that could be called a plaza.",
+   "quotes": [
+    "貝田駅（かいだえき）は、福島県伊達郡国見町貝田字竹ノ根にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "福島県最北端の駅である。",
+    "信号場として開業したこともあり、駅前も広場といえるほどの場所はない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "貝田駅",
+    111835594
+   ],
+   [
+    "国見町",
+    112197265
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "国見町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E8%A6%8B%E7%94%BA",
+    "revision": 112197265,
+    "revision_time": "2026-12-18T07:29:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9B%BD%E8%A6%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1205612",
+    "chars": 1097
+   }
+  ],
+  "dropped": []
+ }
 }

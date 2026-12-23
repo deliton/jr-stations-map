@@ -2,7 +2,7 @@
  "station_id": "Q2259071",
  "name_ja": "南船橋駅",
  "town": "Q271417",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -203,5 +203,86 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南船橋駅",
+  "kana": "みなみふなばしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業前の仮称は「若松町」だった",
+   "en": "Working name before opening was a town name",
+   "quotes": [
+    "開業前の仮称は「若松町」だった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "南船橋駅は、千葉県船橋市にある、JR東日本京葉線の駅である。西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+   "en": "Minami-Funabashi Station is a JR East Keiyō Line station in Funabashi, Chiba Prefecture. Trains that run onto the Musashino Line from Nishi-Funabashi also stop here.",
+   "quotes": [
+    "南船橋駅（みなみふなばしえき）は、千葉県船橋市若松二丁目にある、東日本旅客鉄道（JR東日本）京葉線の駅である。",
+    "西船橋駅から武蔵野線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南船橋駅",
+    111901193
+   ],
+   [
+    "船橋市",
+    112195520
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "船橋市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E6%A9%8B%E5%B8%82",
+    "revision": 112195520,
+    "revision_time": "2026-12-18T04:42:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%88%B9%E6%A9%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革",
+     "歴史 / 年表 / 先史時代",
+     "歴史 / 年表 / 縄文から奈良時代まで",
+     "歴史 / 年表 / 平安から戦国時代まで",
+     "歴史 / 年表 / 安土桃山から江戸時代まで",
+     "歴史 / 年表 / 明治から戦前まで",
+     "歴史 / 年表 / 明治から戦前まで / 市制後",
+     "歴史 / 年表 / 戦後から現在まで"
+    ],
+    "qid": "Q271417",
+    "chars": 6196
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "南口駅前に広がる空き地は、千葉県企業庁管理の土地だったが、2013年に船橋市に売却された。",
+     "quotes": [
+      "南口駅前に広がる空き地は千葉県企業庁 (現・千葉県企業局) 管理の土地だったが、2013年に船橋市に売却された"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5331860",
  "name_ja": "えびの駅",
  "town": "Q374701",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,75 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "加久藤駅からえびの駅へ",
+   "en": "From Kakutō Station to Ebino Station",
+   "quotes": [
+    "1912年（大正元年）10月1日：加久藤駅（かくとうえき）として開業。",
+    "1990年（平成2年）11月1日：えびの駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "えびの市は1889年に西諸県郡の飯野村・加久藤村・真幸村が発足した地域である。1966年に飯野町・加久藤町・真幸町が対等合併してえびの町が発足し、1970年に市制施行してえびの市となる。",
+   "en": "Ebino City is an area that was formed in 1889 from Masaki Village and other villages. In 1966, Masaki Town and other towns merged as equals to form Ebino Town, and in 1970 it gained city status and became Ebino City.",
+   "quotes": [
+    "1889年（明治22年）5月1日 町村制施行により、現在の市域にあたる西諸県郡飯野村・加久藤村・真幸村が発足。",
+    "1966年（昭和41年）11月3日 飯野町・加久藤町・真幸町が対等合併し、えびの町が発足。",
+    "1970年（昭和45年）12月1日 えびの町が市制施行。えびの市となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "えびの駅はえびの市にあり、九州旅客鉄道（JR九州）吉都線の駅である。駅の周辺にはえびの市役所や九州自動車道などがある。",
+   "en": "Ebino Station is in Ebino City and is a station on the Kitto Line of JR Kyushu. Around the station are the Ebino City Hall, the Kyushu Expressway and others.",
+   "quotes": [
+    "えびの駅（えびのえき）は、宮崎県えびの市大字栗下にある、九州旅客鉄道（JR九州）吉都線の駅である。",
+    "えびの市役所",
+    "九州自動車道"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "えびの駅",
+    110419803
+   ],
+   [
+    "えびの市",
+    112228420
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "えびの市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%88%E3%81%B3%E3%81%AE%E5%B8%82",
+    "revision": 112228420,
+    "revision_time": "2026-12-20T14:31:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%88%E3%81%B3%E3%81%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近現代"
+    ],
+    "qid": "Q374701",
+    "chars": 507
+   }
+  ],
+  "dropped": []
+ }
 }

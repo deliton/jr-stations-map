@@ -2,7 +2,7 @@
  "station_id": "Q871175",
  "name_ja": "養父駅",
  "town": "Q869014",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -217,5 +217,89 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "養父駅",
+  "kana": "やぶえき"
+ },
+ "story": {
+  "title": {
+   "ja": "帝国鉄道庁の駅としての開設",
+   "en": "Opened as an Imperial Railway Agency station",
+   "quotes": [
+    "1908年（明治41年）7月1日：帝国鉄道庁の駅として和田山駅 - 八鹿駅間延伸時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "養父駅は1908年に帝国鉄道庁の駅として開設された。旧・養父町の代表駅であった。",
+   "en": "Yabu Station opened in 1908 as a station of the Imperial Railway Agency. It was the main station of the former Yabu Town.",
+   "quotes": [
+    "1908年（明治41年）7月1日：帝国鉄道庁の駅として和田山駅 - 八鹿駅間延伸時に開設。客貨取扱開始。",
+    "旧・養父町の代表駅であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "養父駅は兵庫県養父市にあり、西日本旅客鉄道山陰本線の駅である。普通列車のみが停車し、特急は停車しない。",
+   "en": "Yabu Station is located in Yabu, Hyōgo Prefecture, and is a station on the San'in Main Line operated by JR West. Only local trains stop here, and limited express trains do not stop.",
+   "quotes": [
+    "養父駅（やぶえき）は、兵庫県養父市堀畑字石郡にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "普通列車のみの停車で特急は停車しない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "養父駅",
+    110934908
+   ],
+   [
+    "養父市",
+    112203933
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "養父市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A4%8A%E7%88%B6%E5%B8%82",
+    "revision": 112203933,
+    "revision_time": "2026-12-18T17:03:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A4%8A%E7%88%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q869014",
+    "chars": 159
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅とは、駅の業務を外部に委託して行う駅のことである。",
+     "quotes": [
+      "1984年（昭和59年）10月1日：簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

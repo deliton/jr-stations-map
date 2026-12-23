@@ -2,7 +2,7 @@
  "station_id": "Q5637554",
  "name_ja": "羽立駅",
  "town": "Q633935",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,5 +228,121 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "羽立駅",
+  "kana": "はだちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の駅として開業し、簡易委託から無人化へ",
+   "en": "Opened as a JNR station, later simplified consignment and then unstaffed",
+   "quotes": [
+    "1915年（大正4年）12月1日：国鉄の駅として南秋田郡船川港町大字比詰に開業。",
+    "2006年（平成18年）3月31日：簡易委託を解除し、完全無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "羽立駅は1915年に国鉄の駅として開業した。かつては男鹿市による簡易委託駅であったが、2006年に窓口の営業を終了した。",
+   "en": "Hadachi Station opened in 1915 as a JNR station. It was once a simplified consignment station run by Oga, but its ticket window closed in 2006.",
+   "quotes": [
+    "1915年（大正4年）12月1日：国鉄の駅として南秋田郡船川港町大字比詰に開業。",
+    "かつては、男鹿市による簡易委託駅であったが、2006年（平成18年）3月31日をもって窓口の営業を終了した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員無配置駅となることは、1985年に羽立駅で実施された。",
+    "en": "Hadachi Station became an unstaffed station in 1985.",
+    "quotes": [
+     "1985年（昭和60年）3月14日：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "管理駅",
+    "reading": null,
+    "term_en": "managing station",
+    "ja": "管理駅とは、2018年に羽立駅の管理を担うことになった土崎駅のような駅である。",
+    "en": "A managing station is a station like Tsuchizaki Station, which took over the management of Hadachi Station in 2018.",
+    "quotes": [
+     "2018年（平成30年）5月12日：男鹿駅の業務委託化に伴い、土崎駅に管理駅が変更となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2014,
+   "quote": "2014年（平成26年）：バリアフリー対応駅舎が改築・落成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽立駅",
+    109238195
+   ],
+   [
+    "男鹿市",
+    112196831
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "男鹿市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%94%B7%E9%B9%BF%E5%B8%82",
+    "revision": 112196831,
+    "revision_time": "2026-12-18T06:50:55Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%94%B7%E9%B9%BF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 公務員の不祥事",
+     "歴史 / 不審船漂着"
+    ],
+    "qid": "Q633935",
+    "chars": 898
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "羽立駅は秋田県男鹿市にあり、東日本旅客鉄道男鹿線の駅である。2014年にバリアフリー対応駅舎が改築・落成した。2006年に完全無人化され、2023年からICカード「Suica」の利用が可能となっている。",
+     "quotes": [
+      "羽立駅（はだちえき）は、秋田県男鹿市船川港比詰（ふながわみなとひづめ）字大巻（おおまき）にある、東日本旅客鉄道（JR東日本）男鹿線の駅である。",
+      "2014年（平成26年）：バリアフリー対応駅舎が改築・落成。",
+      "2023年（令和5年）5月27日：ICカード「Suica」の利用が可能となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託とは、男鹿市が羽立駅の窓口業務を担っていた形態である。",
+     "quotes": [
+      "かつては、男鹿市による簡易委託駅であったが、2006年（平成18年）3月31日をもって窓口の営業を終了した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

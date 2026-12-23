@@ -2,7 +2,7 @@
  "station_id": "Q857013",
  "name_ja": "熊取駅",
  "town": "Q1347195",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -215,7 +215,7 @@
   {
    "year": 1940,
    "ja": "阪和電気鉄道が南海鉄道に吸収合併され、熊取駅が南海山手線の駅となる。",
-   "en": "A private railway company is absorbed by Nankai Railway, and Kumatori Station becomes a station on the Nankai Yamate Line.",
+   "en": "A private railway company is absorbed by another railway company, and Kumatori Station becomes a station on the Yamanote Line of the absorbing railway.",
    "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる。",
    "source": "S1"
   },
@@ -327,5 +327,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "熊取駅",
+  "kana": "くまとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "近世の熊取谷は、全て岸和田藩領の村々だった。熊取駅が快速停車駅となったことを機に大規模な宅地開発が進み、大都市近郊住宅都市へと変貌した。",
+   "en": "In the early modern period, all the villages of the Kumatori valley were domain villages of a feudal domain. Following the designation of Kumatori Station as a rapid-service stop, large-scale residential development progressed, and the area transformed into a suburban residential city of a major metropolis.",
+   "quotes": [
+    "近世には熊取谷と呼ばれ、久保村、小谷村、小垣内村、七山村、野田村、五門村、紺屋村、大久保村の8村が成立し、全て岸和田藩領となっていた。",
+    "熊取駅が快速停車駅となったことで丘陵地を中心に大規模な宅地開発が活発となり、人口も急増、農村型集落から大都市近郊住宅都市へと変貌した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "熊取駅は大阪府泉南郡熊取町にある、西日本旅客鉄道阪和線の駅である。駅の一部が泉佐野市にまたがっている。",
+   "en": "Kumatori Station is a station on the JR West Hanwa Line, located in Kumatori, Osaka Prefecture. Part of the station straddles Izumisano.",
+   "quotes": [
+    "熊取駅（くまとりえき）は、大阪府泉南郡熊取町大久保中一丁目にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+    "所在地は熊取町だが、駅の一部が泉佐野市にまたがっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "七人庄屋",
+    "reading": null,
+    "term_en": "Seven village headmen",
+    "ja": "岸和田藩が領内の民政に関して設けた制度である。",
+    "en": "A system set up by a feudal domain for civil administration within its territory.",
+    "quotes": [
+     "岸和田藩は領内の民政に関して「七人庄屋」という制度を設けていたが、7人のうち2人を熊取谷が占め、五門村の中家と大久保村の降井家が任ぜられていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熊取駅",
+    111534658
+   ],
+   [
+    "熊取町",
+    112203823
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊取町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E5%8F%96%E7%94%BA",
+    "revision": 112203823,
+    "revision_time": "2026-12-18T16:48:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E5%8F%96%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1347195",
+    "chars": 905
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "熊取駅の開業と学園都市への発展",
+     "quotes": [
+      "1930年（昭和5年）6月16日：阪和電気鉄道の和泉府中駅 - 阪和東和歌山駅（現在の和歌山駅）間延伸により開業。",
+      "1964年に京都大学原子炉実験所（現・京都大学複合原子力科学研究所）が設置、1985年以降に多くの大学・短期大学などが開校し、泉南地域で屈指の学園都市となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

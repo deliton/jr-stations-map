@@ -2,7 +2,7 @@
  "station_id": "Q5364845",
  "name_ja": "北小松駅",
  "town": "Q202907",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北小松駅",
+  "kana": "きたこまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "江若鉄道の線路跡に進む国道バイパス建設",
+   "en": "Construction of a national highway bypass along the former track bed of the Kogyaku Railway",
+   "quotes": [
+    "かつては駅から少し離れた東側を江若鉄道が通っていた（先述）が、現在はその線路跡に沿って国道161号バイパス（琵琶湖西縦貫道路）の建設が進められている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "北小松駅の周りは、かつて駅から少し離れた東側を江若鉄道が通っていた地域である。",
+   "en": "The area around Kita-Komatsu Station was once a district where the Kogyaku Railway ran a little way east of the station.",
+   "quotes": [
+    "かつては駅から少し離れた東側を江若鉄道が通っていた（先述）が、現在はその線路跡に沿って国道161号バイパス（琵琶湖西縦貫道路）の建設が進められている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北小松駅は、滋賀県大津市にあり、JR西日本湖西線の駅である。駅は終日無人化されている。",
+   "en": "Kita-Komatsu Station is in Ōtsu, Shiga Prefecture, and is a station on the Kosei Line of JR West. The station is unstaffed all day.",
+   "quotes": [
+    "北小松駅（きたこまつえき）は、滋賀県大津市北小松にある、西日本旅客鉄道（JR西日本）湖西線の駅である。",
+    "8月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北小松駅",
+    111566319
+   ],
+   [
+    "大津市",
+    112203500
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%B8%82",
+    "revision": 112203500,
+    "revision_time": "2026-12-18T16:07:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代から第二次世界大戦まで",
+     "歴史 / 終戦後",
+     "歴史 / 行政区域の変遷",
+     "出身関連著名人 / 出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q202907",
+    "chars": 2886
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "Bypass Construction Along Former Ōmi Railway Track"
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Kita-Komatsu Station was once served by the Kōwaka Railway, which ran east of the station, some distance away."
+   }
+  ]
+ },
+ "retranslated": 2
 }

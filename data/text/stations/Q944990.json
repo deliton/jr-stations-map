@@ -2,7 +2,7 @@
  "station_id": "Q944990",
  "name_ja": "向井原駅",
  "town": "Q838678",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,82 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "向井原駅",
+  "kana": "むかいばらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "内子方面への分岐駅となった向井原駅",
+   "en": "Mukaibara Station Becomes Branch Point for Uchiko",
+   "quotes": [
+    "新線開通により内子方面への分岐駅となり、高架化される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "向井原駅は愛媛県伊予市市場にある四国旅客鉄道（JR四国）予讃線の駅である。駅の周りには伊予市立北山崎小学校や伊予市場郵便局がある。",
+   "en": "Mukaibara Station is a JR Shikoku station on the Yosan Line in Iyo, Ehime Prefecture. Around the station are an Iyo city elementary school and a post office.",
+   "quotes": [
+    "向井原駅（むかいばらえき）は、愛媛県伊予市市場にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "伊予市立北山崎小学校",
+    "伊予市場郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "向井原駅",
+    107624208
+   ],
+   [
+    "伊予市",
+    112225855
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊予市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%BA%88%E5%B8%82",
+    "revision": 112225855,
+    "revision_time": "2026-12-20T10:48:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%BA%88%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近代以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q838678",
+    "chars": 1346
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "向井原駅がある伊予市の地域は、江戸時代に御替地と呼ばれ、1817年に郡中と改称された。",
+     "quotes": [
+      "大洲藩主・加藤氏の願いにより、松山藩の伊豫・浮穴郡の37か村と、大洲藩領地の桑村、風早郡の57か村が対象となった。このため郡中地方は御替地と呼ばれるようになった。",
+      "1817年（文化13年）- 大洲藩の布達により御替地から郡中に改称。"
+     ]
+    }
+   }
+  ]
+ }
 }

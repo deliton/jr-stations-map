@@ -2,7 +2,7 @@
  "station_id": "Q6094820",
  "name_ja": "糸井駅",
  "town": "Q390413",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -166,6 +166,106 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "小糸魚信号所",
+    "en": "Koitoi Signal Station"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Koitoi Signal Station is established and later renamed Itoi Station."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "糸井駅",
+  "kana": "いといえき"
+ },
+ "story": {
+  "title": {
+   "ja": "小糸魚信号所の新設から糸井駅への改称",
+   "en": null,
+   "quotes": [
+    "1917年（大正6年）6月1日：小糸魚信号所（こいとい）として新設。",
+    "1956年（昭和31年）4月1日：正規の一般駅となる。糸井駅と改称。荷物扱い開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "糸井駅の周りは、時化の時に波が砂丘を崩して川や沼に流れ込む様子を表すアイヌ語に由来する土地である。",
+   "en": "The area around Itoi Station is named after an Ainu word describing how, when the sea is rough, waves break down the dunes and flow into rivers and marshes.",
+   "quotes": [
+    "アイヌ語の「コイトゥイェ」（波が・崩す）、あるいは「コイトゥイェイ」（波が・崩す・所）に由来し、これは時化の時に波が砂丘を崩して川や沼に流れ込む様子を表したものである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "糸井駅は苫小牧市にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。2022年3月31日に簡易委託が終了し、完全無人化された。",
+   "en": "Itoi Station is a station on the Muroran Main Line, operated by JR Hokkaido in Tomakomai. On March 31, 2022, its simplified contracted service ended and the station became fully unstaffed.",
+   "quotes": [
+    "糸井駅（いといえき）は、北海道苫小牧市日吉町3丁目にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+    "2022年（令和4年）3月31日：簡易委託終了、完全無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "糸井駅",
+    111873058
+   ],
+   [
+    "苫小牧市",
+    112214978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "苫小牧市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82",
+    "revision": 112214978,
+    "revision_time": "2026-12-19T14:14:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8B%AB%E5%B0%8F%E7%89%A7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q390413",
+    "chars": 2739
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "小糸魚信号所",
+     "en": "Koitoi Signal Station"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "romanized name not from a source reading",
+    "item": "From Koitoi Signal Station to Itoi Station"
+   }
+  ]
+ },
+ "retranslated": 2
 }

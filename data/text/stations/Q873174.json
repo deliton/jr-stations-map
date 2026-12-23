@@ -2,7 +2,7 @@
  "station_id": "Q873174",
  "name_ja": "久田野駅",
  "town": "Q750587",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -188,5 +188,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "久田野駅",
+  "kana": "くたのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "久田野駅は1919年に鉄道院の駅として開業した。駅の周辺は白河市街から離れている。",
+   "en": "Kutano Station opened in 1919 as a Railway Agency station. The area around the station is away from the Shirakawa urban area.",
+   "quotes": [
+    "1919年（大正8年）10月12日：鉄道院の駅として開業。",
+    "白河市街からは離れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "久田野駅は福島県白河市にあり、東日本旅客鉄道東北本線の駅である。現駅舎は1985年に改築されたものである。駅の周辺は白河市街から離れている。",
+   "en": "Kutano Station is in Shirakawa, Fukushima Prefecture, and is a station on the JR East Tōhoku Main Line. The current station building was rebuilt in 1985. The area around the station is away from the Shirakawa urban area.",
+   "quotes": [
+    "久田野駅（くたのえき）は、福島県白河市久田野田中にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "1985年（昭和60年）3月：現駅舎に改築。",
+    "白河市街からは離れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1985,
+   "quote": "1985年（昭和60年）3月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "久田野駅",
+    111396373
+   ],
+   [
+    "白河市",
+    112197203
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白河市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E5%B8%82",
+    "revision": 112197203,
+    "revision_time": "2026-12-18T07:24:21Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E6%B2%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治時代以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q750587",
+    "chars": 2205
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "東北本線の駅としての歩み",
+     "quotes": [
+      "久田野駅（くたのえき）は、福島県白河市久田野田中にある、東日本旅客鉄道（JR東日本）東北本線の駅である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

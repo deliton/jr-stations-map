@@ -2,7 +2,7 @@
  "town_id": "Q1076993",
  "name_ja": "山科区",
  "name_en": "Yamashina Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -37,14 +37,14 @@
   {
    "year": 1926,
    "ja": "山科が町制を施行する",
-   "en": "Yamashina becomes a town.",
+   "en": "The town adopts the town government system.",
    "quote": "1926年（大正15年）に町制を施行した後、1931年（昭和6年）に京都市東山区に編入されたが、この時点では住宅や工場は東海道沿いと山科駅周辺に集中しており、その他は竹やぶの散在する近郊農村だった。",
    "source": "S2"
   },
   {
    "year": 1976,
    "ja": "山科区が成立する",
-   "en": "Yamashina-ku is established.",
+   "en": "Yamashina Ward is established.",
    "quote": "1976年（昭和51年）、東山区のうち旧山科町に相当する地域が分割され、山科区が成立した。",
    "source": "S2"
   }
@@ -52,27 +52,33 @@
  "highlights": [
   {
    "ja": "672年に天智天皇の陵が山科に造営された。",
-   "en": "In 672, the mausoleum of Emperor Tenji was built in Yamashina.",
+   "en": "In 672, the mausoleum of Emperor Tenji is built here.",
    "quotes": [
     "672年に天智天皇が崩御すると、陵は山科に造営された（御廟野古墳）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "天智天皇陵の造営",
+   "title_en": "Construction of Emperor Tenji's mausoleum"
   },
   {
    "ja": "1478年に蓮如によって山科本願寺が建てられた。",
-   "en": "In 1478, Yamashina Hongan-ji was built by Rennyo.",
+   "en": "In 1478, Rennyo builds a temple here.",
    "quotes": [
     "室町時代後期の1478年、蓮如によって山科本願寺が建てられ。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "山科本願寺の建立",
+   "title_en": "Construction of the temple"
   },
   {
    "ja": "1532年に山科本願寺が細川晴元や京の日蓮宗信者らによって破壊された。",
-   "en": "In 1532, Yamashina Hongan-ji was destroyed by Hosokawa Harumoto and Nichiren Buddhist believers in Kyoto and others.",
+   "en": "In 1532, the temple is destroyed by a warlord and Nichiren sect followers from Kyoto.",
    "quotes": [
     "1532年に細川晴元や京の日蓮宗信者らによって破壊され（山科本願寺の戦い）、本願寺は大坂の石山に移った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "山科本願寺の破壊",
+   "title_en": "Destruction of the temple"
   },
   {
    "ja": "1701年に赤穂浪士の大石良雄が山科西部の西野山に移住した。",
@@ -80,7 +86,9 @@
    "quotes": [
     "1701年、赤穂浪士の大石良雄（内蔵助）は山科西部の西野山に移住し、仇討ちまでの間、夜毎東山を越えて祇園に通いながら世間の目を欺いていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大石良雄の移住",
+   "title_en": null
   }
  ],
  "dropped": [
@@ -101,7 +109,20 @@
     "ja": "山科区",
     "en": "Yamashina-ku"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 1701, one of the Akō ronin moves to a district in the west of the town."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Relocation of an Akō ronin"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q4355606",
  "name_ja": "伊勢奥津駅",
  "town": "Q203027",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,107 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊勢奥津駅",
+  "kana": "いせおきつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "名松線の終着駅として開設された奥津の歴史",
+   "en": "History of the Meishō Line's terminus station",
+   "quotes": [
+    "1935年（昭和10年）12月5日：鉄道省名松線の終着駅として開設。一般駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "名松線は名張と松阪を結ぶ計画だったが、名張側の区間は建設されないまま未成線となっている。伊勢奥津駅は名松線の終着駅である。",
+   "en": "The Meishō Line was planned to connect a city with Matsusaka, but the section on the city side was never built and the line remains unfinished. Ise-Okitsu Station is the terminus of the Meishō Line.",
+   "quotes": [
+    "名松線とは名張と松阪を結ぶ計画だったことから付けられた路線名称だが、同区間に参宮急行電鉄（後の近鉄大阪線・山田線）が先行して1930年に開通したため、名松線は1935年に松阪駅 - 当駅間開通に留まり、当駅から先、名張までの区間は建設されないまま未成線となって現在に至る。",
+    "同線の終着駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅舎は駅舎に隣接する観光案内交流施設とともに、駅の周辺に位置する。伊勢奥津駅はJR東海名松線の終着駅である。",
+   "en": "The station building, together with a tourist information and exchange facility adjoining it, is located around the station area. Ise-Okitsu Station is the terminus of JR Central's Meishō Line.",
+   "quotes": [
+    "伊勢奥津駅（いせおきつえき）は、三重県津市美杉町奥津にある、東海旅客鉄道（JR東海）名松線の駅である。同線の終着駅である。",
+    "津市伊勢奥津駅前観光案内交流施設：隣接"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "安濃津",
+    "reading": null,
+    "term_en": "Old name of Tsu",
+    "ja": "古くは良港として文献に記された、津の古い呼び名である。",
+    "en": "An old name of Tsu, recorded in documents as a good harbor long ago.",
+    "quotes": [
+     "古くは安濃津として文献にも記される良港であり、平安京にとって重要な港だったことから単に「津」とも呼ばれていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2005,
+   "quote": "2005年（平成17年）2月：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊勢奥津駅",
+    111111217
+   ],
+   [
+    "津市",
+    112203373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B8%82",
+    "revision": 112203373,
+    "revision_time": "2026-12-18T15:56:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世以前",
+     "歴史 / 近現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q203027",
+    "chars": 1945
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "未成線",
+     "text": "名松線の名張までの区間のように、建設されないまま終わった路線を指す。",
+     "quotes": [
+      "当駅から先、名張までの区間は建設されないまま未成線となって現在に至る。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

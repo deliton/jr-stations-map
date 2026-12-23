@@ -2,7 +2,7 @@
  "station_id": "Q845035",
  "name_ja": "児玉駅",
  "town": "Q873565",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -186,5 +186,81 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "児玉駅",
+  "kana": "こだまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開業当時の所在地は児玉町であった",
+   "en": "The station was in Kodama Town at opening",
+   "quotes": [
+    "開業当時の所在地は児玉町であったため、現駅名となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は旧児玉町中心部に近い。開業当時の所在地は児玉町であった。",
+   "en": "The station is near the center of the former Kodama Town. At its opening, its location was Kodama Town.",
+   "quotes": [
+    "旧児玉町中心部に近い。",
+    "開業当時の所在地は児玉町であったため、現駅名となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は埼玉県本庄市にあり、JR東日本の八高線の駅である。2015年12月23日から新駅舎が使われている。",
+   "en": "The station is in Honjō-shi, Saitama Prefecture, and is a station on the Hachikō Line operated by JR East. The new station building has been in use since December 23, 2015.",
+   "quotes": [
+    "埼玉県本庄市児玉町児玉にある、東日本旅客鉄道（JR東日本）八高線の駅である。",
+    "2015年（平成27年）12月23日：新駅舎使用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）12月23日：新駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "児玉駅",
+    111922252
+   ],
+   [
+    "本庄市",
+    111634471
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "本庄市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%BA%84%E5%B8%82",
+    "revision": 111634471,
+    "revision_time": "2026-11-04T04:30:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%AC%E5%BA%84%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q873565",
+    "chars": 1341
+   }
+  ],
+  "dropped": []
+ }
 }

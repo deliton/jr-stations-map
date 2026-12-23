@@ -2,7 +2,7 @@
  "station_id": "Q5753940",
  "name_ja": "東大館駅",
  "town": "Q329996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,5 +321,117 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東大館駅",
+  "kana": "ひがしおおだてえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東大館町と駅の開業",
+   "en": "Higashi-Ōdate Town and the Station's Opening",
+   "quotes": [
+    "1914年（大正3年）7月1日：秋田鉄道の駅として北秋田郡大館町に開業。",
+    "東大館駅の「東」は「大館駅の東」や「大館市の東」など方角を表しているのではなく、「東大館町」に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "東大館駅の周りは、江戸時代の羽州街道沿いに足軽屋敷が置かれた常盤木町にある。駅の「東」は東大館町に由来し、駅前は大館市内一の飲み屋の集積地として一番町と呼ばれた。",
+   "en": "The area around Higashi-Ōdate Station lies in a town where foot soldiers' residences were placed along an Edo-period highway. The station's \"Higashi\" comes from Higashi-Ōdate, and the station area was known as a nightlife district, the largest concentration of bars in Odate City.",
+   "quotes": [
+    "東大館駅の「東」は「大館駅の東」や「大館市の東」など方角を表しているのではなく、「東大館町」に由来する。",
+    "東大館駅がある常盤木町は江戸時代の羽州街道であり、街道沿いの警護のため常盤木町には足軽屋敷が配置された。",
+    "東大館駅前は大館市内一の飲み屋の集積地であり、一番町（国際通り）と呼ばれ、1本南の通りを二番町、さらに南を三番町と呼ばれていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "東大館駅は秋田県大館市にあり、東日本旅客鉄道（JR東日本）花輪線の駅である。2020年3月14日から無人化されている。",
+   "en": "Higashi-Ōdate Station is in Odate, Akita Prefecture, and is a station on the Hanawa Line of JR East. It has been unstaffed since March 14, 2020.",
+   "quotes": [
+    "東大館駅（ひがしおおだてえき）は、秋田県大館市常盤木町（ときわぎちょう）にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2020年（令和2年）\n3月13日：みどりの窓口の営業を終了。\n3月14日：無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "内町",
+    "reading": null,
+    "term_en": "inner town",
+    "ja": "侍屋敷の地域を指し、常盤木町は地理的には外町だが行政上は内町に区分された。",
+    "en": "Refers to the area of samurai residences. The town was geographically an outer-town area but was administratively classified as an inner town.",
+    "quotes": [
+     "侍屋敷の地域を内町、町人町を外町として区別していた。常盤木町は地理的には外町だが侍が住んでいたことから行政上は内町に区分された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東大館駅",
+    111955362
+   ],
+   [
+    "大館市",
+    112196830
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大館市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8%E5%B8%82",
+    "revision": 112196830,
+    "revision_time": "2026-12-18T06:50:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%A4%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 明治時代以降",
+     "歴史 / 市町村合併の経緯"
+    ],
+    "qid": "Q329996",
+    "chars": 3957
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "業務委託化",
+     "text": "駅の業務を外部に委託する形に変えることである。",
+     "quotes": [
+      "1999年（平成11年）12月4日：CTC化に伴い交換設備廃止、業務委託化（当直勤務廃止）。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "戸長制",
+     "text": "合併前の町の区分を改称する際に制度として用いられた制度である。",
+     "quotes": [
+      "のちに、戸長制がしかれるにあたり、内町＝東大館、外町＝西大館と改称され、内町だった常盤木町はそのまま東大館町に組み入れられた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

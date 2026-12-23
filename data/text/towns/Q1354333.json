@@ -2,7 +2,7 @@
  "town_id": "Q1354333",
  "name_ja": "長万部町",
  "name_en": "Oshamambe",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -184,7 +184,9 @@
    "quotes": [
     "1931年 - アイヌ文化展示施設「エカシケンル」（祖先の尊き家）を開設。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "アイヌ文化展示施設の開設",
+   "title_en": "Opening of an Ainu cultural exhibition facility"
   },
   {
    "ja": "1934年7月25日の長万部大火で99戸が焼失した。",
@@ -192,7 +194,9 @@
    "quotes": [
     "1934年 ‐ 7月25日に長万部大火。99戸が焼失。長万部市街地国道幅員拡張工事完了。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1955年に現在の温泉町で天然ガスと温泉が噴出した。",
@@ -200,7 +204,9 @@
    "quotes": [
     "1955年 - 現在の温泉町で天然ガス、温泉が噴出。翌々年には原油も噴出。財政再建団体に指定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "温泉町での天然ガス噴出",
+   "title_en": "Natural gas eruption in a hot spring town"
   }
  ],
  "dropped": [
@@ -226,5 +232,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "長万部大火と焼失被害"
+  }
+ ]
 }

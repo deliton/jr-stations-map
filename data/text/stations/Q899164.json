@@ -2,7 +2,7 @@
  "station_id": "Q899164",
  "name_ja": "瀬峰駅",
  "town": "Q469189",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -252,5 +252,83 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "瀬峰駅",
+  "kana": "せみねえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "瀬峰駅は1890年に日本鉄道の駅として開業した。1921年には仙北鉄道登米線が開業し、1923年には仙北鉄道築館線も開業した。",
+   "en": "Semine Station opened in 1890 as a station of a private railway company. In 1921 the Tome Line of a former private railway opened, and in 1923 another line of that railway also opened.",
+   "quotes": [
+    "1890年（明治23年）4月16日：日本鉄道の駅として開業。",
+    "1921年（大正10年）7月5日：仙北鉄道登米線が開業。",
+    "1923年（大正12年）7月22日：仙北鉄道築館線が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "瀬峰駅は宮城県栗原市にある、東日本旅客鉄道（JR東日本）東北本線の駅である。駅前には商店のほか住宅もあり、東側は田んぼである。",
+   "en": "Semine Station is a station on the Tōhoku Main Line of JR East in Kurihara, Miyagi Prefecture. In front of the station there are shops as well as houses, and to the east there are rice paddies.",
+   "quotes": [
+    "瀬峰駅（せみねえき）は、宮城県栗原市瀬峰下田にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "駅前には商店のほか、住宅もある。東側は田んぼ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "瀬峰駅",
+    109547920
+   ],
+   [
+    "栗原市",
+    112192282
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栗原市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E5%8E%9F%E5%B8%82",
+    "revision": 112192282,
+    "revision_time": "2026-12-17T22:13:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%97%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表 / 近世以前",
+     "歴史 / 年表 / 近代以降",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q469189",
+    "chars": 3028
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の開業から現在まで",
+     "quotes": [
+      "1890年（明治23年）4月16日：日本鉄道の駅として開業。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化により、東日本旅客鉄道の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

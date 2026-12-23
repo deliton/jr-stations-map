@@ -2,7 +2,7 @@
  "town_id": "Q634022",
  "name_ja": "桐生市",
  "name_en": "Kiryū",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -162,7 +162,9 @@
    "quotes": [
     "奈良時代には既に朝廷へ「あしぎぬ（絹）」を献上したと記されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "奈良時代の献上品",
+   "title_en": "Offerings from the Nara period"
   },
   {
    "ja": "1600年、桐生の村々が徳川家康の軍旗を僅かな時間で揃えた。",
@@ -170,7 +172,9 @@
    "quotes": [
     "1600年、関ヶ原の戦いを直前に控えた徳川家康が小山に在陣中、急遽西進して石田三成を討伐することを決定するが、その際に不足した軍旗を僅かの時間に揃えたのが桐生の村々であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "徳川家康の軍旗",
+   "title_en": "Tokugawa Ieyasu's battle standard"
   },
   {
    "ja": "天保年間に全国に先駆けてマニュファクチュアを導入した。",
@@ -178,7 +182,9 @@
    "quotes": [
     "天保年間に全国に先駆けてマニュファクチュアを導入。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "天保年間のマニュファクチュア",
+   "title_en": "Manufactory from the Tenpo era"
   },
   {
    "ja": "1947年9月、カスリーン台風により50人余が死亡し、流出家屋は約200戸に及んだ。",
@@ -187,9 +193,19 @@
     "1947年9月、カスリーン台風による被害を受ける。",
     "50人余が死亡、流出家屋約200戸、当時の市内の半数約10000戸が浸水。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "カスリーン台風の被害"
+  }
+ ]
 }

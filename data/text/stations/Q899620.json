@@ -2,7 +2,7 @@
  "station_id": "Q899620",
  "name_ja": "伊予平野駅",
  "town": "Q386655",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,5 +155,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊予平野駅",
+  "kana": "いよひらのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "伊予平野駅は愛媛県大洲市にあるJR四国予讃線の駅である。駅番号はU16で、無人駅である。駅の周辺には大洲市立平野中学校や大洲市立平野小学校などがある。",
+   "en": "Iyo-Hirano Station is in Ōzu, Ehime Prefecture, and is a station on the JR Shikoku Yosan Line. Its station number is U16, and it is an unstaffed station. Around the station are a municipal junior high school and a municipal elementary school, among others.",
+   "quotes": [
+    "伊予平野駅（いよひらのえき）は、愛媛県大洲市平野町野田にある、四国旅客鉄道（JR四国）予讃線の駅である。駅番号はU16。",
+    "大洲市立平野中学校\n大洲市立平野小学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊予平野駅",
+    110662420
+   ],
+   [
+    "大洲市",
+    112225854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大洲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%B2%E5%B8%82",
+    "revision": 112225854,
+    "revision_time": "2026-12-20T10:48:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B4%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q386655",
+    "chars": 699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "平野町の成り立ちと開業当時の賑わい",
+     "quotes": [
+      "駅名に「平野（ひらの）」とあるが、ここは三方を山に囲まれた狭い地域。平野（へいや）からの由来ではなく平地村と野田村の合併によってできた地名からとられている。",
+      "当駅の開業時は伊予大洲駅よりわずか4.4キロの延伸だったが、地元住民は大変な喜びようで、小学生の旗行列や花火、相撲などで初日は一日中賑わったという。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅のある平野町は三方を山に囲まれた狭い地域である。1936年の開業時には地元住民が旗行列や花火などで祝い、初日は一日中賑わった。",
+     "quotes": [
+      "駅名に「平野（ひらの）」とあるが、ここは三方を山に囲まれた狭い地域。",
+      "当駅の開業時は伊予大洲駅よりわずか4.4キロの延伸だったが、地元住民は大変な喜びようで、小学生の旗行列や花火、相撲などで初日は一日中賑わったという。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

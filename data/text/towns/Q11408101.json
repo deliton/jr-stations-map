@@ -2,7 +2,7 @@
  "town_id": "Q11408101",
  "name_ja": "南流山",
  "name_en": "Minaminagareyama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -38,7 +38,9 @@
    "quotes": [
     "先に設置された駅名より南流山とした。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1974年に土地区画整理事業が開始され、1989年に区画整理が完了する。",
@@ -47,7 +49,9 @@
     "1974年（昭和49年） - 土地区画整理事業開始",
     "1989年（平成元年）2月 - 区画整理が完了。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "土地区画整理事業の開始と完了",
+   "title_en": "Start and completion of the land readjustment project"
   },
   {
    "ja": "2005年につくばエクスプレス線の南流山駅が開業する。",
@@ -55,9 +59,19 @@
    "quotes": [
     "2005年（平成17年）8月23日 - 首都圏新都市鉄道 つくばエクスプレス線　南流山駅開業"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "つくばエクスプレス南流山駅の開業",
+   "title_en": "Opening of Tsukuba Express Minami-Nagareyama Station"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "南流山の地名の由来"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5359166",
  "name_ja": "肥前麓駅",
  "town": "Q860674",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,99 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "肥前麓駅",
+  "kana": "ひぜんふもとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "交通都市として発展した鳥栖",
+   "en": "Tosu developed as a transportation hub.",
+   "quotes": [
+    "文字通り「交通都市」となった鳥栖市は、地の利を活かした企業誘致を進めたことにより、工業都市としても発展を続けた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、鉄道網の整備により交通都市として発展した地域である。最盛期の1948年頃には「鉄道の町」と称されるほどであった。",
+   "en": "The area around the station has developed into a transport city thanks to the expansion of the rail network. At its peak, around 1948, it was called a \"railway town\".",
+   "quotes": [
+    "交通都市としての発展もみられ、鉄道網としては九州鉄道の最初の区間として博多から筑後川北岸まで開通した（現在の鹿児島本線、1889年（明治22年））のを始め、1891年（明治24年）には佐賀、1898年（明治31年）には長崎・佐世保方面（現在の長崎本線・佐世保線・大村線）までが開業し、1934年（昭和9年）の久大本線全通をもって東西南北へと整備された。",
+    "最盛期の1948年（昭和23年）頃には「鉄道の町」「煤煙の町」と称されるほどであった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "肥前麓駅は佐賀県鳥栖市にある、JR九州長崎本線の駅である。2015年（平成27年）3月14日に再度無人駅化されている。",
+   "en": "Hizen-Fumoto Station is a station on the Nagasaki Main Line operated by JR Kyushu, located in Tosu, Saga Prefecture. It was made an unstaffed station again on March 14, 2015.",
+   "quotes": [
+    "肥前麓駅（ひぜんふもとえき）は、佐賀県鳥栖市平田町にある、九州旅客鉄道（JR九州）長崎本線の駅である。",
+    "2015年（平成27年）3月14日：再度無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ヤード",
+    "reading": null,
+    "term_en": "Rail yard",
+    "ja": "ヤードは鳥栖駅の操車場のことである。",
+    "en": "The rail yard is the marshalling yard of Tosu Station.",
+    "quotes": [
+     "1984年（昭和59年） - 鳥栖駅操車場（ヤード）廃止"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前麓駅",
+    111729536
+   ],
+   [
+    "鳥栖市",
+    112227743
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳥栖市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%A0%96%E5%B8%82",
+    "revision": 112227743,
+    "revision_time": "2026-12-20T13:37:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%A5%E6%A0%96%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代から江戸時代まで",
+     "歴史 / 江戸時代",
+     "歴史 / 明治期から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q860674",
+    "chars": 2624
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Tosu, Developed as a Transport City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

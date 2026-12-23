@@ -2,7 +2,7 @@
  "station_id": "Q5359393",
  "name_ja": "釜戸駅",
  "town": "Q853821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -134,7 +134,7 @@
  ],
  "about": {
   "ja": "釜戸駅は、岐阜県瑞浪市にある、東海旅客鉄道（JR東海）中央本線の駅である。駅番号はCF15である。",
-  "en": "Kamado Station is a station on the Chūō Main Line of JR Central in Mizunami, Gifu Prefecture. Its station number is CF15.",
+  "en": "Kamado Station is on the Chūō Main Line of JR Central in Mizunami City, Gifu Prefecture. Its station number is CF15.",
   "quotes": [
    "釜戸駅（かまどえき）は、岐阜県瑞浪市釜戸町東大島にある、東海旅客鉄道（JR東海）中央本線の駅である。",
    "駅番号はCF15。"
@@ -232,5 +232,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "釜戸駅",
+  "kana": "かまどえき"
+ },
+ "story": {
+  "title": {
+   "ja": "釜戸村から瑞浪市へ",
+   "en": "From Kamado Village to Mizunami City",
+   "quotes": [
+    "1921年（大正10年）7月1日：土岐郡余戸村分村により当駅は土岐郡釜戸村となる。",
+    "1954年（昭和29年）4月1日：土岐郡釜戸村を含む合併により瑞浪市が誕生する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1921年に土岐郡釜戸村となった地域である。1954年には釜戸村を含む合併により瑞浪市が誕生しており、駅はその市内にある。",
+   "en": "The area around the station becomes Kamado Village in 1921. In 1954, a merger that includes Kamado Village creates Mizunami City, and the station is within that city.",
+   "quotes": [
+    "1921年（大正10年）7月1日：土岐郡余戸村分村により当駅は土岐郡釜戸村となる。",
+    "1954年（昭和29年）4月1日：土岐郡釜戸村を含む合併により瑞浪市が誕生する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "釜戸駅は岐阜県瑞浪市にあり、東海旅客鉄道（JR東海）の中央本線の駅である。駅は釜戸の市街地の北東の端に位置する。",
+   "en": "Kamado Station is in Mizunami City, Gifu Prefecture, and is a station on the Chūō Main Line of JR Central. The station is located at the northeast end of Kamado's urban area.",
+   "quotes": [
+    "釜戸駅（かまどえき）は、岐阜県瑞浪市釜戸町東大島にある、東海旅客鉄道（JR東海）中央本線の駅である。",
+    "釜戸の市街地の北東の端に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "釜戸駅",
+    112213356
+   ],
+   [
+    "瑞浪市",
+    112198848
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "瑞浪市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%91%9E%E6%B5%AA%E5%B8%82",
+    "revision": 112198848,
+    "revision_time": "2026-12-18T09:15:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%91%9E%E6%B5%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町村制施行以降の沿革"
+    ],
+    "qid": "Q853821",
+    "chars": 1086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The area around the station became Kamado Village in Toki District in 1921. In 1954, Mizunami City was founded through a merger that included Kamado Village, and the station is within that city."
+   }
+  ]
+ },
+ "retranslated": 2
 }

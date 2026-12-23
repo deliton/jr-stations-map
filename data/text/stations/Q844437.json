@@ -2,7 +2,7 @@
  "station_id": "Q844437",
  "name_ja": "戸田駅",
  "town": "Q823874",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,147 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "戸田駅",
+  "kana": "とだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "戸田駅は埼玉県戸田市にあるJR東日本の駅である。線路名称上は東北本線（支線）であるが、運転系統上は埼京線として案内される。駅周辺は東京のベッドタウンとされ、閑静な住宅街が広がっている。",
+   "en": "Toda Station is a JR East station in Toda, Saitama Prefecture. Officially it is part of the Tōhoku Main Line (branch line), but in operations it is advertised as the Saikyō Line. The area around the station is described as a bedroom community of Tokyo, with quiet residential streets spreading out.",
+   "quotes": [
+    "戸田駅（とだえき）は、埼玉県戸田市大字新曽字柳原にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線（支線）であるが、運転系統上は埼京線として案内される。",
+    "当駅周辺は東京のベッドタウンとされる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "陸の孤島",
+    "reading": null,
+    "term_en": "Isolated island on land",
+    "ja": "埼京線開通以前の戸田市内で、交通の便が悪かったことを表す呼び名である。",
+    "en": "A nickname for Toda before the Saikyō Line opened, reflecting its poor transport links.",
+    "quotes": [
+     "埼京線開通以前の戸田市内は「陸の孤島」と呼ばれていたほど交通の便が悪かったが"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "ビーンズ戸田",
+    "reading": null,
+    "term_en": "",
+    "ja": "1995年4月15日に開業した戸田駅の駅ビルである。",
+    "en": "The station building of Toda Station, which opened on April 15, 1995.",
+    "quotes": [
+     "1995年（平成7年）4月15日：駅ビル「ビーンズ戸田」が開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "Suica",
+    "reading": null,
+    "term_en": "Suica",
+    "ja": "2001年11月18日から戸田駅で利用が可能となったICカードである。",
+    "en": "IC card that became usable at Toda Station from November 18, 2001.",
+    "quotes": [
+     "2001年（平成13年）11月18日：ICカード「Suica」の利用が可能となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "中山道",
+    "reading": null,
+    "term_en": "",
+    "ja": "戸田市を通り、現在は国道17号となっている五街道の一つである。",
+    "en": "One of the Five Routes, which passes through Toda and is now Kokudō 17.",
+    "quotes": [
+     "五街道の一つである中山道（現国道17号）が通り、荒川の渡河のために「戸田の渡し」が置かれるなど交通の要衝として栄えてきた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "戸田の渡し",
+    "reading": null,
+    "term_en": "",
+    "ja": "荒川の渡河のために戸田市に置かれた渡しである。",
+    "en": "A ferry set up in Toda to cross the Arakawa River.",
+    "quotes": [
+     "荒川の渡河のために「戸田の渡し」が置かれるなど交通の要衝として栄えてきた。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "戸田市の市制施行60周年",
+    "reading": null,
+    "term_en": "60th anniversary of Toda becoming a city",
+    "ja": "2026年（令和8年）に迎える戸田市の市制施行60周年である。",
+    "en": "The 60th anniversary of Toda becoming a city, to be reached in 2026.",
+    "quotes": [
+     "2026年（令和8年）戸田市の市制施行60周年。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "戸田駅 (埼玉県)",
+    110584074
+   ],
+   [
+    "戸田市",
+    111600097
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "戸田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%94%B0%E5%B8%82",
+    "revision": 111600097,
+    "revision_time": "2026-11-01T08:51:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%B8%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q823874",
+    "chars": 791
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "陸の孤島から交通の要衝へ",
+     "quotes": [
+      "埼京線開通以前の戸田市内は「陸の孤島」と呼ばれていたほど交通の便が悪かったが、路線開通により市内には当駅および戸田公園駅・北戸田駅が開業し、交通の便が向上した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "戸田駅の周辺は、埼京線の開通以前は交通の便が悪く「陸の孤島」と呼ばれていた地域である。1985年の埼京線開通により市内に当駅などが開業し、交通の便が向上した。",
+     "quotes": [
+      "埼京線開通以前の戸田市内は「陸の孤島」と呼ばれていたほど交通の便が悪かったが、路線開通により市内には当駅および戸田公園駅・北戸田駅が開業し、交通の便が向上した。"
+     ]
+    }
+   }
+  ]
+ }
 }

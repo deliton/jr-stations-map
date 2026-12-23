@@ -2,7 +2,7 @@
  "station_id": "Q857423",
  "name_ja": "長滝駅",
  "town": "Q852018",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -190,7 +190,7 @@
   {
    "year": 1940,
    "ja": "阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる",
-   "en": "The former railway company is absorbed by Nankai Railway and the station becomes a station on the Nankai Yamate Line.",
+   "en": "An electric railway company is absorbed by another railway company and becomes a station on that company's Yamanote Line.",
    "quote": "1940年（昭和15年）12月1日：阪和電気鉄道が南海鉄道に吸収合併され、南海山手線の駅となる。",
    "source": "S1"
   },
@@ -285,5 +285,95 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "長滝駅",
+  "kana": "ながたきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "港町として活況を呈した佐野村",
+   "en": "Sano Village thrives as a port town.",
+   "quotes": [
+    "漁業や廻船業が発展し「佐野浦」と呼ばれる港町として活況を呈した佐野村は、集落のおよそ3分の2が浦方で、その規模も岸和田藩浦奉行支配の9ヶ浦のなかで突出していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "食野・唐金らの活躍で巨万の富を得た佐野村は、和泉国では堺に次ぐ商業都市（在郷町）となった。",
+   "en": "Thanks to the efforts of local merchants, Sano Village gained great wealth and became the second-largest rural merchant town in its province, after the nearby major port city.",
+   "quotes": [
+    "食野・唐金らの活躍で巨万の富を得た佐野村は、和泉国では堺に次ぐ商業都市（在郷町）となり、人口も岸和田城下6町や貝塚寺内5町を上回るようになった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "長滝駅は大阪府泉佐野市長滝にある、西日本旅客鉄道（JR西日本）阪和線の駅である。2019年4月1日より終日無人駅となる。",
+   "en": "Nagataki Station is in Nagataki, Izumisano, Osaka Prefecture. It is a station on the Hanwa Line of JR West. From April 1, 2019, it becomes an unstaffed station for the whole day.",
+   "quotes": [
+    "長滝駅（ながたきえき）は、大阪府泉佐野市長滝にある、西日本旅客鉄道（JR西日本）阪和線の駅である。",
+    "4月1日：この日より終日無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "七人庄屋",
+    "reading": null,
+    "term_en": "Seven village headmen",
+    "ja": "七人庄屋は、岸和田藩が領内の民政に関して設けた制度である。",
+    "en": "The seven village headmen were a system set up by a local feudal domain to manage civil affairs within its territory.",
+    "quotes": [
+     "岸和田藩は領内の民政に関して「七人庄屋」という制度を設けていたが、7人のうち2人を佐野村が占め、藤田家（西の庄屋）と吉田家（東の庄屋）が任ぜられていた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長滝駅",
+    109986899
+   ],
+   [
+    "泉佐野市",
+    112203752
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "泉佐野市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82",
+    "revision": 112203752,
+    "revision_time": "2026-12-18T16:39:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B3%89%E4%BD%90%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q852018",
+    "chars": 1933
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Sano Village Thrives as a Port Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

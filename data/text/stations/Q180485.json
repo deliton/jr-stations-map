@@ -2,7 +2,7 @@
  "station_id": "Q180485",
  "name_ja": "鴫野駅",
  "town": "Q490508",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -330,5 +330,120 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鴫野駅",
+  "kana": "しぎのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "鴫野信号場",
+    "reading": null,
+    "term_en": "Shigino signal station",
+    "ja": "鴫野信号場は、1932年に放出駅 - 京橋駅間に開設された信号場である。",
+    "en": "Shigino signal station was opened in 1932 between Hanaten Station and Kyōbashi Station as a signal station.",
+    "quotes": [
+     "1932年（昭和7年）11月1日：国有鉄道片町線の放出駅 - 京橋駅間に鴫野信号場開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "城東貨物線",
+    "reading": null,
+    "term_en": "Freight branch line",
+    "ja": "城東貨物線は、放出駅 - 吹田駅間の貨物支線であり、1987年に起点が鴫野駅に変更された。",
+    "en": "The freight branch line runs between Hanaten Station and Suita Station, and in 1987 its starting point was changed to Shigino Station.",
+    "quotes": [
+     "1987年（昭和62年）4月1日：国鉄分割民営化により、西日本旅客鉄道（JR西日本）の駅となる。放出駅 - 吹田駅間の貨物支線（城東貨物線）の起点を当駅に変更。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1964,
+   "quote": "11月5日：下り線が高架化し、新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鴫野駅",
+    109756870
+   ],
+   [
+    "城東区",
+    112229668
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "城東区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9F%8E%E6%9D%B1%E5%8C%BA",
+    "revision": 112229668,
+    "revision_time": "2026-12-20T16:47:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%9F%8E%E6%9D%B1%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q490508",
+    "chars": 563
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "城東区の歴史と鴫野駅の周辺",
+     "quotes": [
+      "1614年 - 今福の戦い・鴫野の戦い"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鴫野駅の周辺は、1614年に今福の戦い・鴫野の戦いが行われた場所である。1932年に旭区などが分かれ、1943年には城東区が発足している。",
+     "quotes": [
+      "1614年 - 今福の戦い・鴫野の戦い",
+      "1943年 - 東成区北西部と旭区南部より分離し、城東区が発足。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "JR西日本の駅は鴫野西五丁目、Osaka Metroの駅は鴫野東一丁目にある。今の駅舎は高架ホームを持ち、JR西日本の片町線（学研都市線）、おおさか東線、Osaka Metroの今里筋線が乗り入れている。",
+     "quotes": [
+      "所在地はJR西日本が鴫野西五丁目、Osaka Metroが鴫野東一丁目となっている。",
+      "2019年（平成31年）3月16日：おおさか東線の放出駅 - 新大阪駅間が開業し、乗り入れを開始。開業区間と重複する鴫野駅 - 神崎川信号場間の片町線貨物支線を廃止。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "Jスルー",
+     "text": "Jスルーは、1997年に導入された改札機の方式である。",
+     "quotes": [
+      "1997年（平成9年）3月8日：Jスルーを導入。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

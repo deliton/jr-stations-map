@@ -2,7 +2,7 @@
  "station_id": "Q11402267",
  "name_ja": "北森駅",
  "town": "Q765884",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -149,5 +149,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "北森駅",
+  "kana": "きたもりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "田園風景の中で移転した駅の歴史",
+   "en": "A Station's History of Relocation Amid Farmland",
+   "quotes": [
+    "周辺には田園風景が広がる。",
+    "2015年（平成27年）3月14日：平館駅寄りに500メートル移転し、新駅舎が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは田園風景が広がり、2005年の合併まで存在した松尾村の中心部が近い場所である。",
+   "en": "The area around the station is spread with rice fields and is near the center of Matsuo Village, which existed until the merger in 2005.",
+   "quotes": [
+    "周辺には田園風景が広がる。",
+    "2005年（平成17年）の合併まで存在した松尾村の中心部が近い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "北森駅は岩手県八幡平市にあり、JR東日本花輪線の駅である。新駅舎は隣接する新市庁舎に通路で直結されている。",
+   "en": "Kitamori Station is in Hachimantai, Iwate Prefecture, and is a station on the Hanawa Line of JR East. The new station building is directly connected by a passageway to the adjacent new city hall.",
+   "quotes": [
+    "北森駅（きたもりえき）は、岩手県八幡平市野駄（のだ）にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "新駅舎は旧駅舎【北緯39度57分33秒 東経141度3分59.7秒】から約500メートル南東に移転し、隣接する新市庁舎に通路で直結され、警備なども新市庁舎の一部として行われる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "北森駅",
+    111955212
+   ],
+   [
+    "八幡平市",
+    112191681
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八幡平市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82",
+    "revision": 112191681,
+    "revision_time": "2026-12-17T20:16:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E5%B9%A1%E5%B9%B3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q765884",
+    "chars": 118
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2015,
+     "quote": "2015年（平成27年）3月14日：平館駅寄りに500メートル移転し、新駅舎が開業。"
+    }
+   }
+  ]
+ }
 }

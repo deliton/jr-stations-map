@@ -2,7 +2,7 @@
  "station_id": "Q4701056",
  "name_ja": "安芸長浜駅",
  "town": "Q200500",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,92 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安芸長浜駅",
+  "kana": "あきながはまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "安芸長浜駅の周辺は、竹原市の中で江戸時代後期に塩田と酒造によって発展した地域である。駅は電源開発竹原火力発電所への最寄駅として新設された。",
+   "en": "The area around Akinagahama Station is in Takehara, where salt fields and sake brewing developed in the late Edo period. The station was newly built as the nearest station to a thermal power plant run by J-Power.",
+   "quotes": [
+    "江戸時代後期の「塩田」と「酒造」により発展し、忠海町には関所払いができたほどである。",
+    "電源開発竹原火力発電所への最寄駅として新設された。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "安芸長浜駅は竹原市忠海長浜にあり、西日本旅客鉄道呉線の駅である。駅は竹原火力発電所と跨線橋で直結している。",
+   "en": "Akinagahama Station is in Takehara and is a station on the JR West Kure Line. The station is directly connected to the thermal power plant by an overpass.",
+   "quotes": [
+    "安芸長浜駅（あきながはまえき）は、広島県竹原市忠海長浜一丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+    "竹原火力発電所：駅とは跨線橋で直結している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安芸長浜駅",
+    107988153
+   ],
+   [
+    "竹原市",
+    112225068
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "竹原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%8E%9F%E5%B8%82",
+    "revision": 112225068,
+    "revision_time": "2026-12-20T09:45:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AB%B9%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 災害"
+    ],
+    "qid": "Q200500",
+    "chars": 1081
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "塩田と酒造で発展した竹原の歴史",
+     "quotes": [
+      "江戸時代後期の「塩田」と「酒造」により発展し、忠海町には関所払いができたほどである。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "北陸本線長浜駅",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

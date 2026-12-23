@@ -2,7 +2,7 @@
  "town_id": "Q11398606",
  "name_ja": "加島",
  "name_en": "Kashima",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -59,7 +59,9 @@
    "quotes": [
     "奈良時代ごろ宿場町として栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "奈良時代の宿場町",
+   "title_en": "Post town in the Nara period"
   },
   {
    "ja": "江戸時代には鋳銭場が設置されていた時期があった。",
@@ -67,7 +69,9 @@
    "quotes": [
     "江戸時代までには摂津国西成郡加島村となり、鍛冶集住地の地盤を活かして鋳銭場が設置されていた時期もあった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の鋳銭場",
+   "title_en": "Coin mint in the Edo period"
   },
   {
    "ja": "鍛冶職人が多く住んでいた島から地名が転化したとする説などがあった。",
@@ -75,7 +79,9 @@
    "quotes": [
     "地名の由来については、「假島」が転化したという説や、鍛冶職人が多く住んでいた島・「鍛治島」から転化したとする説などがある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -100,5 +106,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "鍛冶職人と地名の由来"
+  }
+ ]
 }

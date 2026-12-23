@@ -2,7 +2,7 @@
  "town_id": "Q1207921",
  "name_ja": "中区 (名古屋市)",
  "name_en": "Naka Ward",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -16,8 +16,8 @@
    "site": "ja.wikipedia.org",
    "title": "中区 (名古屋市)",
    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BA_%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29",
-   "revision": 112063268,
-   "revision_time": "2026-12-07T17:36:56Z",
+   "revision": 112229590,
+   "revision_time": "2026-12-20T16:37:16Z",
    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%8C%BA+%28%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%29&action=history",
    "license": "CC BY-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
@@ -40,45 +40,52 @@
  "timeline": [
   {
    "year": 1921,
-   "ja": "隣接16カ町村が名古屋市に編入される。",
-   "en": "Sixteen neighboring towns and villages are annexed to Nagoya.",
+   "ja": "隣接する16カ町村が名古屋市に編入される。",
+   "en": "Sixteen neighboring towns and villages are annexed into Nagoya City.",
    "quote": "1921年（大正10年）隣接16カ町村を本市に編入",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "古代には尾張国愛知郡に属し、名古屋城濠で弥生時代の銅鐸が出土している。",
-   "en": "In ancient times it belonged to a former province, and a Yayoi period bronze bell was unearthed at the castle moat.",
+   "ja": "大須古墳群は5世紀成立と推定され、一部が残った。",
+   "en": "The Osu Kofun Group was estimated to have been formed in the 5th century, and part of it remained.",
    "quotes": [
-    "奈良時代以降の律令制下では、尾張国愛知郡に属した。",
-    "名古屋城濠では弥生時代の銅鐸が出土している。"
+    "特に大須二子山古墳をはじめとする大須古墳群は5世紀成立と推定され、現在では那古野山古墳、日出神社古墳、浅間神社古墳などが一部残っている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
-   "ja": "鎌倉期成立の『那古野荘領家職相伝系図』に「建春門院法花堂領尾張国那古野庄」とあり、これが「なごや」という地名の文献上の初出である。",
-   "en": "A Kamakura period genealogy records an estate in a former province, and this is the earliest written record of the place name Nagoya.",
-   "quotes": [
-    "鎌倉期成立の『那古野荘領家職相伝系図』（東洋文庫）に「建春門院法花堂領尾張国那古野庄」とあるのが古く、この記述が「なごや」という地名の文献上の初出でもある。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1610年に徳川家康が名古屋城を建設し、城南側に広大な城下町を築いた。",
-   "en": "In 1610, a shogun built the castle and laid out a large castle town on its south side.",
-   "quotes": [
-    "1610年（慶長10年）、徳川家康がこの地に目をつけ名古屋城を建設し、城南側に広大な城下町を築いた（清洲越し）。"
-   ],
-   "source": "S2"
-  },
-  {
-   "ja": "1891年に濃尾大震災が起こった。",
-   "en": null,
+   "ja": "1891年に濃尾大震災が起きた。",
+   "en": "The Nobi Great Earthquake struck in 1891.",
    "quotes": [
     "1891年（明治24年）濃尾大震災"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
+  },
+  {
+   "ja": "1945年に名古屋城天守閣と本丸御殿が空襲により焼失した。",
+   "en": "In 1945, the main keep and Honmaru Palace of Nagoya Castle were destroyed by fire in an air raid.",
+   "quotes": [
+    "1945年（昭和20年）名古屋城天守閣、本丸御殿等空襲により焼失"
+   ],
+   "source": "S2",
+   "title_ja": "名古屋城の空襲による焼失",
+   "title_en": "Destruction of Nagoya Castle by air raid"
+  },
+  {
+   "ja": "2026年9月8日の集中豪雨で、区内の道路が多数冠水した。",
+   "en": "In the torrential rain of September 8, 2026, many roads within the ward were flooded.",
+   "quotes": [
+    "2026年（令和8年）9月8日 集中豪雨により区内で冠水した道路多数。"
+   ],
+   "source": "S2",
+   "title_ja": "2026年9月の集中豪雨による冠水",
+   "title_en": "Flooding from September 2026 torrential rain"
   }
  ],
  "dropped": [
@@ -86,18 +93,8 @@
    "kind": "timeline",
    "reason": "town event that is not about the town's formation",
    "item": {
-    "year": 1878,
-    "text": "郡区町村編制法により新行政区の名古屋区が発足する。",
-    "quote": "1878年（明治11年）郡区町村編制法による新行政区名古屋区ができる",
-    "source": "S2"
-   }
-  },
-  {
-   "kind": "timeline",
-   "reason": "town event that is not about the town's formation",
-   "item": {
     "year": 1889,
-    "text": "名古屋区が名古屋市となる。",
+    "text": "名古屋区が名古屋市となり、名古屋市が成立する。",
     "quote": "1889年（明治22年）名古屋区が名古屋市となる(人口157,496人)",
     "source": "S2"
    }
@@ -107,16 +104,38 @@
    "reason": "town event that is not about the town's formation",
    "item": {
     "year": 1908,
-    "text": "4区制が施行され中区が設置される。",
+    "text": "中区が設置され、名古屋市は4区制となる。",
     "quote": "1908年（明治41年）中区設置4区制(中区、東区、西区、南区)",
     "source": "S2"
    }
   },
   {
-   "kind": "highlights",
+   "kind": "translation",
    "reason": "romanized name not from a source reading",
-   "item": "In 1891, a great earthquake struck the Nōbi region."
+   "item": {
+    "ja": "名古屋",
+    "en": "Nagoya"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Sixteen neighboring towns and villages are annexed into Nagoya City."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "大須古墳群の成立と現状"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "濃尾大震災の発生"
+  }
+ ],
+ "retranslated": 2
 }

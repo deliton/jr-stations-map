@@ -2,7 +2,7 @@
  "station_id": "Q1073400",
  "name_ja": "京橋駅",
  "town": "Q35765",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -822,7 +822,7 @@
  ],
  "about": {
   "ja": "京橋駅は、大阪府大阪市にあり、西日本旅客鉄道（JR西日本）・京阪電気鉄道・大阪市高速電気軌道（Osaka Metro）の駅である。大阪市北東部・北河内方面の玄関口・ターミナル駅である。",
-  "en": "Kyōbashi Station is located in Osaka City, Osaka Prefecture, and is a station of JR West, Keihan Electric Railway, and Osaka Metro. It is the gateway and terminal station for the northeastern part of Osaka City and the Kitagawachi area.",
+  "en": "Kyōbashi Station is in a city in Osaka Prefecture. It is a station of JR West, a private railway company and Osaka Metro. It is the gateway and terminal station for the northeastern part of the city and the northern Kawachi area.",
   "quotes": [
    "京橋駅（きょうばしえき）は、大阪府大阪市城東区新喜多一丁目及び都島区東野田町二丁目にある、西日本旅客鉄道（JR西日本）・京阪電気鉄道・大阪市高速電気軌道（Osaka Metro）の駅である。",
    "大阪市の繁華街にある乗換駅としては、キタ（大阪駅・梅田駅周辺）やミナミ（難波駅周辺）および天王寺（天王寺駅・大阪阿部野橋駅周辺）に次ぐ規模がある大阪市北東部・北河内方面の玄関口・ターミナル駅である。"
@@ -909,7 +909,7 @@
   {
    "year": 2024,
    "ja": "管理駅再編に伴い、京橋統括駅となる。",
-   "en": "With the reorganization of station management, it becomes the Kyōbashi supervisory station.",
+   "en": "With the reorganization of managed stations, it becomes the Kyōbashi supervising station.",
    "quote": "2024年（令和6年）6月1日：管理駅再編に伴い、北新地駅管区・鶴橋駅管区と合併し京橋統括駅となる。",
    "source": "S1"
   }
@@ -928,6 +928,108 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The area around Kyōbashi Station is where a town forms along the road to Kyoto in the Edo period, prospering as the gateway to the city. On the west side of the station, Aioi West Town, Aioi East Town and another town form."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "京橋駅",
+  "kana": "きょうばしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "京橋駅の周辺は、江戸時代に京街道沿いに町が形成され大坂の玄関口として賑わった場所である。駅の西側には相生西町・相生東町・野田町といった町が形成されていた。",
+   "en": null,
+   "quotes": [
+    "駅の西側は江戸時代には京街道沿いに相生西町・相生東町・野田町といった町が形成され、大坂の玄関口として賑わった場所である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "京阪本線",
+    "reading": null,
+    "term_en": "",
+    "ja": "京阪本線は京阪電気鉄道の路線で、淀屋橋駅が起点である。",
+    "en": "The main line of Keihan Electric Railway begins at a station in central Osaka.",
+    "quotes": [
+     "京阪電気鉄道（京阪電車）の駅の中では京阪本線の起点駅である淀屋橋駅を抑えて最も利用者数が多い。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "京橋駅 (大阪府)",
+    112107698
+   ],
+   [
+    "大阪市",
+    112203701
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大阪市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%B8%82",
+    "revision": 112203701,
+    "revision_time": "2026-12-18T16:33:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%98%AA%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "人口 / 人口推移の歴史",
+     "歴史 / 先史時代",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代"
+    ],
+    "qid": "Q35765",
+    "chars": 6077
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道開業と大阪大空襲の被害",
+     "quotes": [
+      "当駅所在地に鉄道が敷設されたのは、1895年8月に浪速鉄道が片町駅 - 四条畷駅間（現・片町線の一部区間）を開業させた時が最初であるが、駅は設置されなかった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "京橋駅は大阪市城東区と都島区にまたがる西日本旅客鉄道・京阪電気鉄道・Osaka Metroの駅である。大阪環状線、JR東西線、学研都市線、京阪本線などが乗り入れる。",
+     "quotes": [
+      "京橋駅（きょうばしえき）は、大阪府大阪市城東区新喜多一丁目及び都島区東野田町二丁目にある、西日本旅客鉄道（JR西日本）・京阪電気鉄道・大阪市高速電気軌道（Osaka Metro）の駅である。"
+     ]
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Around the Edo period, towns formed along an old highway, making the area around Kyōbashi Station a busy gateway to Osaka. On the west side of the station, towns such as Aioi West Town, Aioi East Town and Noda Town were formed."
+   }
+  ]
+ },
+ "retranslated": 2
 }

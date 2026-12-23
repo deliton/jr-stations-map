@@ -2,7 +2,7 @@
  "station_id": "Q6066383",
  "name_ja": "五十川駅",
  "town": "Q734416",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,87 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "五十川駅",
+  "kana": "いらがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "かつて旅館が複数あった駅周辺",
+   "en": "The area around a station that once had several inns",
+   "quotes": [
+    "かつて駅周辺の旅館は複数あった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "五十川駅は、山形県鶴岡市にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+   "en": "Iragawa Station is a station on the JR East Uetsu Main Line in Tsuruoka, Yamagata Prefecture.",
+   "quotes": [
+    "五十川駅（いらがわえき）は、山形県鶴岡市五十川にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五十川駅",
+    111395586
+   ],
+   [
+    "鶴岡市",
+    112196985
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鶴岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B6%B4%E5%B2%A1%E5%B8%82",
+    "revision": 112196985,
+    "revision_time": "2026-12-18T07:01:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B6%B4%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革 / 古代（古墳時代から平安時代まで）",
+     "歴史 / 沿革 / 中世（院政期から室町時代まで）",
+     "歴史 / 沿革 / 近世（安土桃山時代から江戸時代まで）",
+     "歴史 / 沿革 / 近代（明治時代から第二次世界大戦まで）",
+     "歴史 / 沿革 / 現代（終戦から現在まで）",
+     "歴史 / 市域の変遷",
+     "施設・観光・娯楽 / 歴史的建造物 / 寺院・宗教関連施設",
+     "施設・観光・娯楽 / 歴史的建造物 / 文化財",
+     "施設・観光・娯楽 / 歴史的建造物 / 神社",
+     "施設・観光・娯楽 / 歴史的建造物 / 城郭",
+     "施設・観光・娯楽 / 歴史的建造物 / 炭鉱跡"
+    ],
+    "qid": "Q734416",
+    "chars": 3253
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、かつて旅館が複数あった場所である。",
+     "quotes": [
+      "かつて駅周辺の旅館は複数あった。"
+     ]
+    }
+   }
+  ]
+ }
 }

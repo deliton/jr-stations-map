@@ -2,7 +2,7 @@
  "station_id": "Q93446",
  "name_ja": "山田上口駅",
  "town": "Q328067",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -286,5 +286,127 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山田上口駅",
+  "kana": "やまだかみぐちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "山田上口駅は三重県伊勢市にあり、東海旅客鉄道参宮線の駅である。快速「みえ」は伊勢市駅発着列車のみ停車する。",
+   "en": "Yamada-Kamiguchi Station is in Ise, Mie Prefecture, and is a station on the Sangū Line operated by JR Central. The Rapid Mie stops only at Iseshi Station on trains that start or end there.",
+   "quotes": [
+    "山田上口駅（やまだかみぐちえき）は、三重県伊勢市常磐一丁目にある、東海旅客鉄道（JR東海）参宮線の駅である。",
+    "快速「みえ」は、伊勢市駅発着列車（下り4本・上り1本）のみ停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山田上口駅",
+    108094947
+   ],
+   [
+    "伊勢市",
+    112203383
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊勢市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E5%B8%82",
+    "revision": 112203383,
+    "revision_time": "2026-12-18T15:57:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E5%8B%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 主な出来事",
+     "ゆかりの著名人 / 歴史上の人物"
+    ],
+    "qid": "Q328067",
+    "chars": 1767
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "筋向橋駅から山田上口駅への改称",
+     "quotes": [
+      "1917年（大正6年）10月10日：山田上口駅（やまだかみぐちえき）に改称。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山田上口駅は1897年に筋向橋駅として開設された。駅の周りは伊勢市街地の中にあり、鉄道の開通により参詣客が増加した地域である。",
+     "quotes": [
+      "1897年（明治30年）11月11日：参宮鉄道宮川駅 - 山田駅（現・伊勢市駅）間延伸時に筋向橋駅（すじかいばしえき）として開設。",
+      "明治から昭和にかけて参宮鉄道線（現在のJR東海参宮線）・参宮急行電鉄本線（現在の近鉄山田線）・伊勢電気鉄道本線（後の参宮急行電鉄伊勢線。1942年廃止）など鉄道が次々と開通したことにより参詣客が増加した。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "跨線橋",
+     "text": "跨線橋は、線路をまたいで設けられた橋である。",
+     "quotes": [
+      "1983年（昭和58年）12月21日：無人駅化。跨線橋が竣工する。荷物扱い廃止。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "暗渠",
+     "text": "暗渠は、現在は覆われて地下に流れる水路である。",
+     "quotes": [
+      "現在の清川は暗渠となっており、形だけの欄干が造られている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "御師",
+     "text": "御師は、1871年に廃止された、伊勢神宮の参詣者を世話した神職である。",
+     "quotes": [
+      "1871年には御師が廃止、神域にあった民家も撤去されるなど、古制に帰り、天皇・皇室・国家のための神社としてなお崇敬された。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "year not in quote",
+    "item": {
+     "year": 2019,
+     "quote": "2018年（平成30年）11月28日：この日限りで駅舎閉鎖。新駅舎は2019年竣工。"
+    }
+   }
+  ]
+ }
 }

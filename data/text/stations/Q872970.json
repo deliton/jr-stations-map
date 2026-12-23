@@ -2,7 +2,7 @@
  "station_id": "Q872970",
  "name_ja": "玉名駅",
  "town": "Q861610",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,79 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "玉名駅",
+  "kana": "たまなえき"
+ },
+ "story": {
+  "title": {
+   "ja": "菊池川の河口港として発展してきた都市",
+   "en": "A city that grew as a river-mouth port",
+   "quotes": [
+    "菊池川の河口港として発展してきた都市である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "玉名駅がある玉名市は、菊池川の河口港として発展してきた都市である。駅は1891年に高瀬駅として開設された。",
+   "en": "Tamana Station is in Tamana, a city that developed as a river-mouth port. The station opened in 1891 as Takase Station.",
+   "quotes": [
+    "菊池川の河口港として発展してきた都市である。",
+    "1891年（明治24年）",
+    "4月1日：今の鹿児島本線久留米駅 - 当駅間開業時に、高瀬駅（たかせえき）として九州鉄道（初代）が開設。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "玉名駅は熊本県玉名市中にある、JR九州鹿児島本線の駅である。全定期旅客列車が停車する。",
+   "en": "Tamana Station is in Tamana, Kumamoto Prefecture, and is a station on the Kagoshima Main Line operated by JR Kyushu. All scheduled passenger trains stop here.",
+   "quotes": [
+    "玉名駅（たまなえき）は、熊本県玉名市中にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "全定期旅客列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玉名駅",
+    111729199
+   ],
+   [
+    "玉名市",
+    112227978
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玉名市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E5%90%8D%E5%B8%82",
+    "revision": 112227978,
+    "revision_time": "2026-12-20T13:56:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%89%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861610",
+    "chars": 1279
+   }
+  ],
+  "dropped": []
+ }
 }

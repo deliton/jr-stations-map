@@ -2,7 +2,7 @@
  "town_id": "Q819653",
  "name_ja": "恵那市",
  "name_en": "Ena",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,7 +176,9 @@
    "quotes": [
     "古い史料には「恵奈」と表記されていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "古い史料の表記",
+   "title_en": "Old historical record spelling"
   },
   {
    "ja": "2023年6月3日、前日からの令和5年台風第2号の集中豪雨により19棟で床下浸水の被害があった。",
@@ -184,7 +186,9 @@
    "quotes": [
     "2023年（令和5年）6月3日 - 前日からの令和5年台風第2号の集中豪雨により19棟で床下浸水の被害。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2023年6月の床下浸水被害",
+   "title_en": "June 2023 underfloor flooding damage"
   }
  ],
  "dropped": [
@@ -200,7 +204,31 @@
    "kind": "timeline",
    "reason": "romanized name not from a source reading",
    "item": "Ena City is formed through a new merger of Ōi Town, Osashi Town, Takenami Village, Higashino Village and others."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "大井町",
+    "en": "Ōi"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "長島町",
+    "en": "Osashima"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōi Town, Osashima Town, Kasagi Village and others merge through a new merger to form Ena City."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

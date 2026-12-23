@@ -2,7 +2,7 @@
  "station_id": "Q5366675",
  "name_ja": "中野島駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,111 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中野島駅",
+  "kana": "なかのしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "中野島駅は1927年に中野島停留場として開設された。1929年に駅に昇格し、1947年に現在地へ移転した。",
+   "en": "Nakanoshima Station opened in 1927 as Nakanoshima stop. It was promoted to a station in 1929 and moved to its current location in 1947.",
+   "quotes": [
+    "1927年（昭和2年）11月1日：南武鉄道登戸 - 大丸（現・南多摩）間開通時に、中野島停留場として開設。",
+    "1929年（昭和4年）8月1日：中野島駅に昇格、貨物取扱開始。",
+    "1947年（昭和22年）12月15日：現在地に移転。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "中野島停留場",
+    "reading": null,
+    "term_en": "Nakanoshima stop",
+    "ja": "中野島停留場は、1927年11月1日の南武鉄道登戸 - 大丸間開通時に開設された。",
+    "en": "The Nakanoshima stop opened on November 1, 1927, when the private railway's section from Noborito to a station further along the line opened.",
+    "quotes": [
+     "1927年（昭和2年）11月1日：南武鉄道登戸 - 大丸（現・南多摩）間開通時に、中野島停留場として開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "貨物取扱",
+    "reading": null,
+    "term_en": "freight handling",
+    "ja": "貨物取扱は、1929年8月1日に中野島駅に昇格したときに開始された。",
+    "en": "Freight handling began on August 1, 1929, when Nakanoshima Station was promoted to a station.",
+    "quotes": [
+     "1929年（昭和4年）8月1日：中野島駅に昇格、貨物取扱開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中野島駅",
+    111891604
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中野島駅周辺の歴史",
+     "quotes": [
+      "1947年（昭和22年）12月15日：現在地に移転。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中野島駅は神奈川県川崎市多摩区にあるJR東日本南武線の駅である。駅北側と東側には商店街があり、駅周辺の多くは住宅地である。",
+     "quotes": [
+      "中野島駅（なかのしまえき）は、神奈川県川崎市多摩区中野島三丁目にある、東日本旅客鉄道（JR東日本）南武線の駅である。",
+      "駅周辺の多くは住宅地だが、一部には梨畑や田畑も未だに残っている。"
+     ]
+    }
+   }
+  ]
+ }
 }

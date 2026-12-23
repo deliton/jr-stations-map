@@ -2,7 +2,7 @@
  "station_id": "Q5357711",
  "name_ja": "都農駅",
  "town": "Q1205974",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -253,5 +253,83 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "都農駅",
+  "kana": "つのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "都農町は1889年に都農村と川北村が合併して児湯郡都農村が発足し、1920年に都農村が町制施行して都農町が発足した。",
+   "en": "Tsuno was formed in 1889 when Tsuno Village and Kawakita Village merged to form Tsuno Village, and in 1920 Tsuno Village became a town, forming Tsuno.",
+   "quotes": [
+    "1889年（明治22年）5月1日 - 都農村と川北村が合併して児湯郡都農村が発足。",
+    "1920年（大正9年）8月1日 - 都農村が町制施行して都農町が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "都農駅は宮崎県児湯郡都農町にあり、九州旅客鉄道日豊本線の駅である。都農町の中心駅で、早朝及び夜間に一部の特急が停車する。",
+   "en": "Tsuno Station is in Tsuno, Miyazaki Prefecture. It is a station on the Nippō Main Line operated by JR Kyushu. It is the central station of Tsuno, and some limited express trains stop there early in the morning and late at night.",
+   "quotes": [
+    "都農駅（つのえき）は、宮崎県児湯郡都農町大字川北にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "都農町の中心駅で、早朝及び夜間に一部の特急が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "2017年（平成29年）6月16日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "都農駅",
+    110413501
+   ],
+   [
+    "都農町",
+    112228463
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "都農町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E8%BE%B2%E7%94%BA",
+    "revision": 112228463,
+    "revision_time": "2026-12-20T14:34:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%BD%E8%BE%B2%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q1205974",
+    "chars": 87
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "都農町の中心駅とその歴史",
+     "quotes": [
+      "都農町の中心駅で、早朝及び夜間に一部の特急が停車する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "town_id": "Q6358670",
  "name_ja": "上大崎",
  "name_en": "Kami-Ōsaki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -37,15 +37,19 @@
    "quotes": [
     "品川区上大崎の寺院群は芝増上寺下屋敷に由来し、幕末の江戸の7大荼毘所（火葬場）の一つであった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "上大崎の寺院群の由来",
+   "title_en": "Origin of the Kamiōsaki temple group"
   },
   {
    "ja": "1999年に集中豪雨により一丁目から三丁目で床上、床下浸水が30件以上発生した。",
-   "en": null,
+   "en": "In 1999, torrential rain caused flooding above and below floor level in more than 30 cases across First to Third Chome.",
    "quotes": [
     "1999年（平成11年）8月29日 - 集中豪雨により一丁目から三丁目で床上、床下浸水が30件以上発生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -66,5 +70,14 @@
    "item": "In 1999, torrential rain caused more than 30 cases of flooding above and below floor level from the first to the third chōme."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1999年の集中豪雨による浸水被害"
+  }
+ ],
+ "retranslated": 1
 }

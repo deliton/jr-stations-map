@@ -2,7 +2,7 @@
  "station_id": "Q4851866",
  "name_ja": "バルーンさが駅",
  "town": "Q209766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -189,5 +189,162 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "佐賀インターナショナルバルーンフェスタの臨時駅",
+   "en": "Temporary station for the Saga International Balloon Fiesta",
+   "quotes": [
+    "嘉瀬川河川敷を主会場として毎年行われる佐賀インターナショナルバルーンフェスタ観覧客のために設けられる臨時駅で、10月下旬から11月上旬のうち1週間程度の開催期間のみ営業を行う。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は田畑が広がっているのみで、民家は殆ど無い。バルーンフェスタ期間中は駅前の河川敷が会場となり、多くの観客で賑わう。",
+   "en": "Apart from rice fields, the area around the station is mostly empty, with few houses. During the Balloon Fiesta, the riverbed in front of the station becomes the venue and is crowded with many visitors.",
+   "quotes": [
+    "駅周辺は田畑が広がっているのみで、民家は殆ど無い。",
+    "バルーンフェスタ期間中は駅前の河川敷が会場となり、多くの観客で賑わう。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "佐賀県佐賀市にあるJR九州長崎本線の臨時駅である。バルーンフェスタ期間中は、普通列車と臨時列車「バルーンフェスタ号」と一部の特急列車が停車する。",
+   "en": "This is a temporary station on the JR Kyushu Nagasaki Main Line in Saga, Saga Prefecture. During the Balloon Festa period, local trains, the temporary \"Balloon Festa Go\" train, and some limited express trains stop here.",
+   "quotes": [
+    "バルーンさが駅（バルーンさがえき）は、佐賀県佐賀市嘉瀬町大字荻野にある、九州旅客鉄道（JR九州）長崎本線の駅（臨時駅）。",
+    "バルーンフェスタ期間中は、朝から19時頃（夜間係留開催日は21時頃）までの普通列車とバルーンフェスタ期間中に運転される、臨時列車「バルーンフェスタ号」と一部の特急列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "バルーンフェスタ号",
+    "reading": null,
+    "term_en": "Balloon Fiesta train",
+    "ja": "バルーンフェスタ期間中に運転される臨時列車である。",
+    "en": "A temporary train operated during the Balloon Fiesta period.",
+    "quotes": [
+     "バルーンフェスタ期間中に運転される、臨時列車「バルーンフェスタ号」と一部の特急列車が停車する。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "QRチケレス",
+    "reading": null,
+    "term_en": "QR Ticketless",
+    "ja": "JR九州のチケットレス切符である。",
+    "en": "A ticketless ticket of JR Kyushu.",
+    "quotes": [
+     "JR九州のチケットレス切符「QRチケレス」対応の入出場用の専用端末が設けられた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "バルーンさが駅",
+    107122138
+   ],
+   [
+    "佐賀市",
+    112227727
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%B8%82",
+    "revision": 112227727,
+    "revision_time": "2026-12-20T13:34:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 歴史",
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 市町村合併",
+     "観光・文化 / 史跡・歴史遺産"
+    ],
+    "qid": "Q209766",
+    "chars": 6084
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "田畑",
+     "en": "Tabata"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "佐賀",
+     "en": "Saga"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "長崎",
+     "en": "Nagasaki"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "佐賀県",
+     "en": "Saga Prefecture"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "佐賀市",
+     "en": "Saga City"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "長崎本線",
+     "en": "Nagasaki Main Line"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "JR九州",
+     "en": "JR Kyushu"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "This is a temporary station on the Nagasaki Main Line operated by JR Kyushu, located in Saga City, Saga Prefecture. During the Balloon Fiesta period, local trains, the special Balloon Fiesta train, and some limited express trains stop here."
+   }
+  ]
+ },
+ "retranslated": 2
 }

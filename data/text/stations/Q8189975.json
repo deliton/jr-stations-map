@@ -2,7 +2,7 @@
  "station_id": "Q8189975",
  "name_ja": "三角駅",
  "town": "Q782825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -156,14 +156,14 @@
   {
    "year": 1949,
    "ja": "昭和天皇の戦後巡幸でお召し列車の着駅となる。",
-   "en": "It becomes the arrival station of the imperial special train during Emperor Shōwa's postwar tour.",
+   "en": "The station serves as the arrival station of the imperial train during the Emperor's postwar tour.",
    "quote": "1949年（昭和24年）5月30日：昭和天皇の戦後巡幸。お召し列車の着駅となる。",
    "source": "S1"
   },
   {
    "year": 1966,
    "ja": "昭和天皇と香淳皇后の行幸啓で三角駅着発のお召し列車が運転される。",
-   "en": "A special train for Emperor Shōwa and the Empress on their imperial visit departs from and arrives at Misumi Station.",
+   "en": "An imperial train arriving at and departing from Misumi Station is operated for the imperial visit of the Emperor and Empress.",
    "quote": "1966年（昭和41年）10月28日：昭和天皇、香淳皇后が県内を行幸啓。三角駅着発のお召し列車が運転。",
    "source": "S1"
   },
@@ -234,7 +234,119 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Misumi Station is a station on the JR Kyushu Misumi Line (Amakusa Misumi Line) in Uki, Kumamoto Prefecture. It is the terminus of the Misumi Line."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "あまくさみすみ線",
+    "en": "Amakusa Misumi Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Misumi Station is a station on the Misumi Line (Amakusa Misumi Line) of JR Kyushu in Uki, Kumamoto Prefecture. It is the terminus of the Misumi Line."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三角駅",
+  "kana": "みすみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三角港への接続駅として開設",
+   "en": "Opened as a connecting station to the port",
+   "quotes": [
+    "宇土半島先端部にある三角港へ接続する路線として三角線が建設された際に、その終着駅として開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "三角駅の前には近距離航路の港が開設され、駅に近い利便性から本来の三角港との立場が逆転した。三角島原フェリーの就航後は、長崎・熊本・別府を結ぶ観光ルートの一部となった。",
+   "en": "A port for short-distance sea routes was opened in front of Misumi Station. Because the station was so convenient, the port's position relative to the original harbor was reversed. After a local ferry company began service, Misumi Station became part of a tourist route linking Nagasaki, Kumamoto and Beppu.",
+   "quotes": [
+    "駅前に近距離航路の港が開設され、駅に近い利便性からやがて本来の三角港との立場が逆転することになった。",
+    "三角島原フェリーが1964年（昭和39年）に就航すると、これと接続して長崎 - 熊本 - 別府を結ぶ観光ルートを形成するようになった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "三角駅は、熊本県宇城市にあるJR九州三角線の終着駅である。駅前は三角港で港湾施設が点在し、駅裏及び東側は住宅や商業施設が混在している。",
+   "en": "Misumi Station is the terminus of the Misumi Line of JR Kyushu, in Uki, Kumamoto Prefecture. The area in front of the station is a harbor with scattered port facilities, while residential and commercial buildings are mixed behind and to the east of the station.",
+   "quotes": [
+    "三角駅（みすみえき）は、熊本県宇城市三角町三角浦にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅。",
+    "同線の終着駅である。",
+    "駅前は三角港で港湾施設が点在している。",
+    "駅裏及び東側は旧三角町の中心部で住宅や商業施設が混在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天門橋",
+    "reading": null,
+    "term_en": "",
+    "ja": "天門橋は天草五橋の1号橋である。",
+    "en": "This bridge is Bridge No. 1 of the Five Amakusa Bridges.",
+    "quotes": [
+     "天門橋 - 天草五橋の1号橋"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "天城橋",
+    "reading": null,
+    "term_en": "",
+    "ja": "天城橋は、天門橋に並行して建設された熊本天草幹線道路の橋である。",
+    "en": "This bridge was built alongside the No. 1 bridge of the Five Amakusa Bridges as part of a trunk road between Kumamoto and Amakusa.",
+    "quotes": [
+     "天城橋 - 天門橋に並行して建設された熊本天草幹線道路の橋"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三角駅",
+    111618006
+   ],
+   [
+    "宇城市",
+    112228022
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9F%8E%E5%B8%82",
+    "revision": 112228022,
+    "revision_time": "2026-12-20T13:58:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政界",
+     "歴史 / 主な出来事",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q782825",
+    "chars": 1596
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

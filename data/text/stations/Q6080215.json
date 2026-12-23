@@ -2,7 +2,7 @@
  "station_id": "Q6080215",
  "name_ja": "石井駅",
  "town": "Q1205943",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,5 +165,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "石井駅",
+  "kana": "いしいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "石井駅の周辺は、1907年に石井村が町制施行して石井町となった地域である。駅は1899年に開業し、徳島線内で第1位の乗降客数を誇る主要駅である。",
+   "en": "The area around Ishii Station is where Ishii Village gained town status in 1907 and became Ishii. The station opened in 1899 and is a major station with the highest number of passengers boarding and alighting within the Tokushima Line.",
+   "quotes": [
+    "1907年（明治40年）11月1日 - 石井村が町制施行して石井町となる。",
+    "1899年（明治32年）2月16日：開業。",
+    "徳島線内で第1位の乗降客数を誇る主要駅である。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "石井駅は徳島県名西郡石井町石井にある四国旅客鉄道（JR四国）徳島線の駅である。特急「剣山」（3・4号）を除く全列車が停車する。",
+   "en": "Ishii Station is a station on the JR Shikoku Tokushima Line in Ishii, Tokushima Prefecture. All trains stop here except the limited express (Nos. 3 and 4).",
+   "quotes": [
+    "石井駅（いしいえき）は、徳島県名西郡石井町石井にある四国旅客鉄道（JR四国）徳島線の駅。",
+    "特急「剣山」（3・4号）を除く全列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石井駅 (徳島県)",
+    110954831
+   ],
+   [
+    "石井町",
+    112225588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石井町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E4%BA%95%E7%94%BA",
+    "revision": 112225588,
+    "revision_time": "2026-12-20T10:28:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E4%BA%95%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1205943",
+    "chars": 1309
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石井駅の開業から現在まで",
+     "quotes": [
+      "1899年（明治32年）2月16日：開業。",
+      "2024年（令和6年）3月16日：終日無人化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

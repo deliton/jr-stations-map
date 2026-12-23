@@ -2,7 +2,7 @@
  "station_id": "Q7496008",
  "name_ja": "柴橋駅",
  "town": "Q823955",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -84,7 +84,7 @@
  ],
  "about": {
   "ja": "柴橋駅は、東日本旅客鉄道（JR東日本）左沢線の駅である。所在地は山形県寒河江市である。",
-  "en": "Shibahashi Station is a station on the Aterazawa Line of JR East. It is located in Sagae, Yamagata Prefecture.",
+  "en": "Shibahashi Station is a station on the Aterazawa Line operated by JR East. Its location is Sagae, Yamagata Prefecture.",
   "quotes": [
    "柴橋駅（しばはしえき）は、山形県寒河江市字松川大字木ノ沢にある、東日本旅客鉄道（JR東日本）左沢線の駅である。"
   ]
@@ -107,7 +107,7 @@
   {
    "year": 2001,
    "ja": "寒河江駅の移転工事に伴い、羽前長崎 - 左沢間でバス代行が実施され、柴橋駅への列車の発着が休止となる",
-   "en": "As part of the relocation work at Sagae Station, bus replacement service runs between Uzen-Nagasaki and Aterazawa, and train service to and from Shibahashi Station is suspended.",
+   "en": "With the relocation work at Sagae Station, a bus replacement service runs between two Aterazawa Line stations, and train arrivals and departures at Shibahashi Station are suspended.",
    "quote": "2001年（平成13年）7月：寒河江駅の移転工事に伴い、羽前長崎 - 左沢間でバス代行を実施。当駅への列車の発着が休止。",
    "source": "S1"
   },
@@ -129,5 +129,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "柴橋駅",
+  "kana": "しばはしえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "柴橋には宝暦5年（1760年）頃から陣屋が創設され、代官による支配体制が幕末まで続いた。",
+   "en": "A magistrate's office was established at Shibahashi around 1760, and rule by district magistrates continued until the end of the Edo period.",
+   "quotes": [
+    "貞享4年（1687年）寒河江陣屋は出張陣屋から元締陣屋に分離独立し、宝暦5年（1760年）頃から柴橋にも陣屋が創設され、代官による支配体制が幕末まで続いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "柴橋駅は山形県寒河江市にあるJR東日本左沢線の駅である。ホームからは急な階段で県道に下りる。",
+   "en": "Shibahashi Station is a station on the JR East Aterazawa Line in Sagae, Yamagata Prefecture. From the platform, steep stairs lead down to the prefectural road.",
+   "quotes": [
+    "柴橋駅（しばはしえき）は、山形県寒河江市字松川大字木ノ沢にある、東日本旅客鉄道（JR東日本）左沢線の駅である。",
+    "ホームからは急な階段で県道に下りる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柴橋駅",
+    110419943
+   ],
+   [
+    "寒河江市",
+    112196994
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "寒河江市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B8%82",
+    "revision": 112196994,
+    "revision_time": "2026-12-18T07:02:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%92%E6%B2%B3%E6%B1%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 - 近世",
+     "歴史 / 戊辰戦争",
+     "歴史 / 明治以降",
+     "歴史 / 市制施行以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q823955",
+    "chars": 5177
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "柴橋陣屋と柴橋事件",
+     "quotes": [
+      "寛永15年（1638年）白岩領主酒井忠重が、苛政による領民の出訴により庄内藩へ蟄居となり、白岩も天領となる。",
+      "宝暦5年（1760年）頃から柴橋にも陣屋が創設され、代官による支配体制が幕末まで続いた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Shibahashi Station guide",
+     "intro": "Shibahashi had a magistrate's office (jinya) established around 1760, and rule by magistrates (daikan) continued until the end of the Edo period.",
+     "today": "Shibahashi Station is a station on the Aterazawa Line of JR East in Sagae, Yamagata Prefecture. From the platform, a steep staircase leads down to the prefectural road.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

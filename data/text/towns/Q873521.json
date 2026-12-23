@@ -2,7 +2,7 @@
  "town_id": "Q873521",
  "name_ja": "南房総市",
  "name_en": "Minamiboso",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -46,7 +46,9 @@
    "quotes": [
     "本地域が位置する安房地域は718年（養老2年）に上総国から分かれ、明治初期まで安房国と呼ばれていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "718年に上総国から分立",
+   "title_en": "Split from a neighboring province in 718"
   },
   {
    "ja": "国府が旧三芳村に置かれ、条里制の遺構も見られる。",
@@ -54,7 +56,9 @@
    "quotes": [
     "国府は旧三芳村に置かれ、条里制の遺構も見られる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "国府と条里制の遺構",
+   "title_en": "Provincial capital and remains of the jori land division system"
   },
   {
    "ja": "里見氏は1614年（慶長19年）に江戸幕府により改易され、以降この地は旗本領や天領、小大名の領地として分割統治された。",
@@ -62,7 +66,9 @@
    "quotes": [
     "江戸時代初期、里見氏は江戸幕府により1614年（慶長19年）に改易され、以降この地は旗本領、天領、小大名の領地として分割統治された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "里見氏の改易と分割統治",
+   "title_en": "Clan dispossession and divided rule"
   },
   {
    "ja": "15世紀中頃に里見氏が安房を統一し、戦国末期に館山城を築城して安房国統治の拠点とした。",
@@ -70,9 +76,25 @@
    "quotes": [
     "戦国時代に入り、15世紀中頃に里見氏が安房統一を果たし、戦国末期に館山城を築城し、安房国統治の拠点とした。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "里見氏の安房統一と館山城",
+   "title_en": "Province unification and Tateyama Castle"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Towns and villages of Awa District, including Tomiura Town, merge to form Minamiboso City."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The provincial capital is placed in the former Miyoshi Village, and remains of the jori land division system can also be seen."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

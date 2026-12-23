@@ -2,7 +2,7 @@
  "station_id": "Q8189881",
  "name_ja": "伊万里駅",
  "town": "Q857266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -313,5 +313,111 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "伊万里駅",
+  "kana": "いまりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "伊万里焼の積出港として栄えた駅",
+   "en": "Station That Thrived as an Imari Ware Port",
+   "quotes": [
+    "江戸時代は有田・波佐見・三川内といった周辺地区の陶磁器の積出港として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "伊万里駅の周辺は江戸時代に周辺地区の陶磁器の積出港として栄えた場所である。明治時代から昭和30年代までは石炭の積出港としての役割を持っていた。",
+   "en": "Imari Station's surroundings prospered between 1603 and 1868 as a port shipping ceramics from the surrounding area. From 1868 through the 1955–1964 period, it also served as a port for shipping coal.",
+   "quotes": [
+    "江戸時代は有田・波佐見・三川内といった周辺地区の陶磁器の積出港として栄えた。",
+    "明治時代から昭和30年代までは石炭の積出港としての役割を持っていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "伊万里駅は佐賀県伊万里市新天町にあり、JR九州筑肥線と松浦鉄道西九州線の2路線が乗り入れる。JR筑肥線は当駅が終点である。",
+   "en": "Imari Station is located in a town in Imari, Saga Prefecture, where two lines run through it: JR Kyushu's Chikuhi Line and another line operated by a local railway company. The JR Chikuhi Line terminates at this station.",
+   "quotes": [
+    "佐賀県伊万里市新天町にある、九州旅客鉄道（JR九州）・松浦鉄道の駅である。",
+    "JR九州筑肥線と、松浦鉄道西九州線の2路線が乗入れており、このうち筑肥線は当駅が終点である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "伊万里駅",
+    111358258
+   ],
+   [
+    "伊万里市",
+    112227760
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "伊万里市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82",
+    "revision": 112227760,
+    "revision_time": "2026-12-20T13:38:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BC%8A%E4%B8%87%E9%87%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 年表"
+    ],
+    "qid": "Q857266",
+    "chars": 937
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "積出港",
+     "text": "積出港とは、陶磁器や石炭などの産品を船で送り出す港のことである。",
+     "quotes": [
+      "江戸時代は有田・波佐見・三川内といった周辺地区の陶磁器の積出港として栄えた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "スイッチバック",
+     "text": "スイッチバックとは、駅構内の配線で列車の進行方向を折り返して進む構造のことである。",
+     "quotes": [
+      "松浦線はスイッチバック構造となっており、駅構内の配線は筑肥線と松浦線の双方向が直通可能となっていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2002,
+     "quote": "2002年（平成14年）"
+    }
+   }
+  ]
+ }
 }

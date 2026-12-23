@@ -2,7 +2,7 @@
  "station_id": "Q5363166",
  "name_ja": "羽鳥駅",
  "town": "Q430584",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -340,5 +340,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "羽鳥駅",
+  "kana": "はとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "羽鳥駅は1895年に日本鉄道の駅として開業した。1906年に日本鉄道が国有化され、官設鉄道の所属となった。",
+   "en": "Hatori Station opened in 1895 as a station of the Nippon Railway. In 1906 the Nippon Railway was nationalized and the station came under the state-run railway.",
+   "quotes": [
+    "1895年（明治28年）12月1日：日本鉄道の駅として開業。",
+    "1906年（明治39年）11月1日：日本鉄道が国有化され、官設鉄道の所属となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "羽鳥駅は茨城県小美玉市羽鳥にあり、東日本旅客鉄道（JR東日本）常磐線の駅である。橋上駅舎と東西自由通路が2020年2月16日から全面供用されている。",
+   "en": "Hatori Station is in Hatori, Omitama, Ibaraki Prefecture, and is a station on the Jōban Line of JR East. The bridge-top station building and east-west free passageway have been fully open for use since February 16, 2020.",
+   "quotes": [
+    "羽鳥駅（はとりえき）は、茨城県小美玉市羽鳥にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "2020年（令和2年）",
+    "2月16日：東西自由通路および橋上駅舎が全面供用開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "常磐線",
+    "reading": null,
+    "term_en": "Jōban Line",
+    "ja": "常磐線は、羽鳥駅が所属する東日本旅客鉄道（JR東日本）の路線である。",
+    "en": "The Jōban Line is a line of JR East, to which Hatori Station belongs.",
+    "quotes": [
+     "羽鳥駅（はとりえき）は、茨城県小美玉市羽鳥にある、東日本旅客鉄道（JR東日本）常磐線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "2月16日：東西自由通路および橋上駅舎が全面供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "羽鳥駅",
+    111517860
+   ],
+   [
+    "小美玉市",
+    112044873
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小美玉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%BE%8E%E7%8E%89%E5%B8%82",
+    "revision": 112044873,
+    "revision_time": "2026-12-06T08:49:04Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E7%BE%8E%E7%8E%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q430584",
+    "chars": 242
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "日本鉄道の開業と常磐線の歴史",
+     "quotes": [
+      "1895年（明治28年）12月1日：日本鉄道の駅として開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

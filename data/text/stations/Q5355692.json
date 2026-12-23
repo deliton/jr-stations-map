@@ -2,7 +2,7 @@
  "station_id": "Q5355692",
  "name_ja": "五十猛駅",
  "town": "Q384796",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -158,6 +158,100 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The former village of Isotake was merged into Ōda on September 30, 1956, together with Ōmori and other towns."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "五十猛駅",
+  "kana": "いそたけえき"
+ },
+ "story": {
+  "title": {
+   "ja": "仁万駅間延伸時に新設された駅",
+   "en": "Station Opened During the Nima Section Extension",
+   "quotes": [
+    "1917年（大正6年）5月15日：鉄道院山陰本線石見大田駅（現・大田市駅） - 仁万駅間延伸時に新設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "五十猛村は1956年9月30日に大森町などとともに大田市へ編入された村である。",
+   "en": null,
+   "quotes": [
+    "1956年（昭和31年）9月30日 - 邇摩郡大森町・五十猛村・大屋村および邑智郡祖式村の一部（大字祖式）を編入。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "五十猛駅は島根県大田市五十猛町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。周辺は民家がほとんどで商店はない。",
+   "en": "Isotake Station is a station on the San'in Main Line, operated by JR West, in Ōda, Shimane Prefecture. The area around it is mostly private homes, and there are no shops.",
+   "quotes": [
+    "五十猛駅（いそたけえき）は、島根県大田市五十猛町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "周辺は民家がほとんどで商店はない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "天領",
+    "reading": null,
+    "term_en": "Shogunate domain",
+    "ja": "江戸時代の幕府直轄領のことである。",
+    "en": "Land directly controlled by the shogunate during the Edo period.",
+    "quotes": [
+     "江戸時代には幕府直轄領（天領）となり、石見銀山領が置かれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "五十猛駅",
+    110969259
+   ],
+   [
+    "大田市",
+    112224778
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%B8%82",
+    "revision": 112224778,
+    "revision_time": "2026-12-20T09:25:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 神話の地",
+     "歴史 / 石見銀山",
+     "歴史 / 平成の大合併",
+     "歴史 / 年表",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q384796",
+    "chars": 1678
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

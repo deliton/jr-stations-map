@@ -2,7 +2,7 @@
  "station_id": "Q5353463",
  "name_ja": "鎌取駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -229,5 +229,96 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鎌取駅",
+  "kana": "かまとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "鎌取駅の周辺は、ニュータウンおゆみ野地区の北部にあたる。駅南側には「おゆみ野モデル街区」が広がり、北側には袖ヶ浦カンツリークラブ袖ヶ浦コースがある。",
+   "en": "Kamatori Station is in the northern part of a new town district. South of the station spreads a model residential block, and to the north is the golf course of a country club.",
+   "quotes": [
+    "ニュータウンおゆみ野地区の北部に位置し、南口には緑区役所方面まで大規模なペデストリアンデッキが整備されている。",
+    "駅南側は近未来的な街並みが広がる。都市再生機構が日本住宅公団時代から開発していた「おゆみ野モデル街区」である。駅北側は、袖ヶ浦カンツリークラブ袖ヶ浦コースがあり当駅が最寄駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鎌取駅は千葉県千葉市緑区鎌取町にあり、東日本旅客鉄道（JR東日本）外房線の駅である。駅南口には緑区役所方面まで大規模なペデストリアンデッキが整備されている。",
+   "en": "Kamatori Station is in Midori Ward, Chiba, Chiba Prefecture, and is a station on the Sotobō Line of JR East. A large pedestrian deck has been built on the south side of the station, extending toward the Midori Ward office.",
+   "quotes": [
+    "鎌取駅（かまとりえき）は、千葉県千葉市緑区鎌取町にある、東日本旅客鉄道（JR東日本）外房線の駅である。",
+    "ニュータウンおゆみ野地区の北部に位置し、南口には緑区役所方面まで大規模なペデストリアンデッキが整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鎌取駅",
+    112092815
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "千葉市の歴史と鎌取駅の開業",
+     "quotes": [
+      "1952年（昭和27年）6月15日：日本国有鉄道の駅として開業。旅客のみ取り扱い。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "ニュータウン",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

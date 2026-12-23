@@ -2,7 +2,7 @@
  "town_id": "Q496702",
  "name_ja": "五所川原市",
  "name_en": "Goshogawara",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,7 +216,9 @@
    "quotes": [
     "13世紀初頭（鎌倉時代後期前葉） - 十三湊（とさみなと）が、豪族・安東氏（津軽安東氏）の本拠地として、和人と蝦夷地のアイヌとの間の重要交易拠点として栄え始め、次第に隆盛に向かう。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1909年6月19日に金木村の津島邸で、太宰治（修治）が誕生した。",
@@ -224,7 +226,9 @@
    "quotes": [
     "1909年（明治42年）6月19日 - 金木村の津島邸で、源右衛門の六男・修治（太宰治）が誕生。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "太宰治の誕生",
+   "title_en": "Birth of the writer"
   },
   {
    "ja": "2005年7月14日に十三湊遺跡が、国の史跡に指定された。",
@@ -232,7 +236,9 @@
    "quotes": [
     "7月14日 - 十三湊遺跡が、国の史跡に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "十三湊遺跡の史跡指定",
+   "title_en": "Tosa Minato ruins designated as historic site"
   },
   {
    "ja": "1935年8月22日に豪雨のため浸水家屋が多数出た。",
@@ -240,9 +246,24 @@
    "quotes": [
     "1935年（昭和10年）8月22日 - 豪雨のため浸水家屋多数。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "十三湊の交易拠点としての発展"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "豪雨による浸水被害"
+  }
+ ]
 }

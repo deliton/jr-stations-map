@@ -2,7 +2,7 @@
  "station_id": "Q7334122",
  "name_ja": "陸中大里駅",
  "town": "Q496499",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -96,5 +96,104 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸中大里駅",
+  "kana": "りくちゅうおおさとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "陸中大里駅の周辺は、古くから人が住んでいた鹿角地域に位置する。江戸時代は南部藩に属し、1871年に秋田県に落ち着いた。",
+   "en": "The area around Rikuchū-Ōsato Station is located in the Kazuno area, where people have lived since ancient times. During the Edo period it belonged to the local domain, and in 1871 it settled into Akita Prefecture.",
+   "quotes": [
+    "鹿角市付近は古くからヒトの住んでいた地域であり、縄文時代に作られた大湯環状列石も残る。",
+    "戦国時代の鹿角一帯は鹿角四頭の支配下だったが、江戸時代は南部藩に属した。その後、明治政府の松代藩取締地を経て九戸県、八戸県などに編入されたものの1871年に秋田県に落ち着いた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "陸中大里駅は秋田県鹿角市にある東日本旅客鉄道（JR東日本）花輪線の駅である。駅の周辺には鹿角市民プールや東北自動車道 鹿角八幡平インターチェンジがある。",
+   "en": "Rikuchū-Ōsato Station is a station on the Hanawa Line of JR East in Kazuno, Akita Prefecture. Around the station are a municipal pool and an interchange on the Tohoku Expressway.",
+   "quotes": [
+    "陸中大里駅（りくちゅうおおさとえき）は、秋田県鹿角市八幡平字大里にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "鹿角市民プール",
+    "東北自動車道 鹿角八幡平インターチェンジ"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸中大里駅",
+    111955266
+   ],
+   [
+    "鹿角市",
+    112196854
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿角市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E8%A7%92%E5%B8%82",
+    "revision": 112196854,
+    "revision_time": "2026-12-18T06:53:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E8%A7%92%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q496499",
+    "chars": 636
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の歴史と開業の経緯",
+     "quotes": [
+      "1960年（昭和35年）12月1日：日本国有鉄道（国鉄）の駅として鹿角郡八幡平村に開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "鹿角四頭",
+     "text": "戦国時代に鹿角一帯を支配していた勢力である。",
+     "quotes": [
+      "戦国時代の鹿角一帯は鹿角四頭の支配下だったが、江戸時代は南部藩に属した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "大湯環状列石",
+     "text": "鹿角市付近に残る、縄文時代に作られた遺跡である。",
+     "quotes": [
+      "縄文時代に作られた大湯環状列石も残る。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6962435",
  "name_ja": "七尾駅",
  "town": "Q11489238",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -359,7 +359,7 @@
   {
    "year": 1991,
    "ja": "和倉温泉以南の電化営業が始まり、七尾駅から輪島駅までの区間がのと鉄道に移管される。",
-   "en": "Electrified service begins south of Wakura-Onsen, and the section from Nanao Station to a station farther along the line is transferred to a local railway company.",
+   "en": "Electrified operation south of a hot spring resort begins, and the section from Nanao Station to another station further along the line is transferred to a local railway.",
    "quote": "和倉温泉以南の電化営業開始。当駅 - 輪島駅間をのと鉄道に移管。",
    "source": "S1"
   },
@@ -444,5 +444,104 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "七尾駅",
+  "kana": "ななおえき"
+ },
+ "story": {
+  "title": {
+   "ja": "能登地方の鉄道の中心地",
+   "en": "Hub of Noto Region's Railways",
+   "quotes": [
+    "能登地方における鉄道の中心地であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "七尾駅の周りは、七尾城と小丸山城の城下町として栄えた場所である。国鉄時代には隣接して七尾機関区が置かれ、能登地方における鉄道の中心地であった。",
+   "en": "The area around Nanao Station flourished as the castle town of Nanao Castle and another castle. In the JNR era, a locomotive depot was located next to it, and it was the hub of railways in the Noto region.",
+   "quotes": [
+    "七尾城、小丸山城の城下町として栄えた。",
+    "国鉄時代には隣接して七尾機関区が置かれたほか、七尾港までの貨物支線が敷設され、能登地方における鉄道の中心地であった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "七尾駅は石川県七尾市御祓町にあり、JR西日本とのと鉄道の駅である。金沢駅からの特急列車が発着し、七尾市の市街地中心部に位置する。",
+   "en": "Nanao Station is located in Nanao, Ishikawa Prefecture, and is a station of JR West and a local railway. Limited express trains from Kanazawa Station arrive and depart here, and the station is located in the central urban area of Nanao.",
+   "quotes": [
+    "七尾駅（ななおえき）は、石川県七尾市御祓町にある、西日本旅客鉄道（JR西日本）・のと鉄道の駅である。",
+    "能登地方の中心都市である七尾市の代表駅であり、同市の市街地中心部に位置し、石川県の鉄道駅で最も東にある。金沢駅からの特急列車が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "七尾機関区",
+    "reading": null,
+    "term_en": "locomotive depot",
+    "ja": "七尾機関区は、国鉄時代に七尾駅に隣接して置かれた施設である。",
+    "en": "A locomotive depot was a facility placed next to Nanao Station during the JNR era.",
+    "quotes": [
+     "国鉄時代には隣接して七尾機関区が置かれたほか、七尾港までの貨物支線が敷設され、能登地方における鉄道の中心地であった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "七尾駅",
+    111697790
+   ],
+   [
+    "御祓町",
+    109812151
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "御祓町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E7%A5%93%E7%94%BA",
+    "revision": 109812151,
+    "revision_time": "2026-06-05T06:45:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BE%A1%E7%A5%93%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11489238",
+    "chars": 24
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "quote too short",
+    "item": {
+     "term": "のと鉄道",
+     "text": "のと鉄道は、七尾駅から穴水駅までの七尾線を運行する事業者である。",
+     "quotes": [
+      "のと鉄道",
+      "七尾線（七尾駅 - 穴水駅間、33.1 km）"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

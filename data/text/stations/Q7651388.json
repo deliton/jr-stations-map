@@ -2,7 +2,7 @@
  "station_id": "Q7651388",
  "name_ja": "雀田駅",
  "town": "Q861239",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -244,5 +244,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "雀田駅",
+  "kana": "すずめだえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "雀田駅の周りは、1929年に宇部電気鉄道の雀田停留場が開設された場所である。1947年には宇部西線雀田駅 - 小野田港駅間が開業し、現在の小野田線に当たる路線が全通した。",
+   "en": "The area around Suzumeda Station is where the Suzumeda tram stop of a local electric railway company opened in 1929. In 1947, the section of a former Ube line between Suzumeda Station and Onodakō Station opened, completing the whole line that corresponds to the present Onoda Line.",
+   "quotes": [
+    "1929年（昭和4年）5月16日：宇部電気鉄道が沖ノ山旧鉱駅（後の宇部港駅） - 居能停留場 - 雀田停留場 - 新沖山駅間で開業した際に、雀田停留場として開設。",
+    "1947年（昭和22年）10月1日：宇部西線雀田駅 - 小野田港駅間が開業し、現在の小野田線に当たる路線が全通。同時にそれまでの宇部西線末端部であった雀田駅 - 新沖山駅間が廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "雀田駅は山口県山陽小野田市にある、西日本旅客鉄道小野田線の駅である。当駅から長門本山駅への支線が分岐している。駅の南約400mに山陽小野田市立山口東京理科大学があり、同大学への通学利用もある。",
+   "en": "Suzumeda Station is a station on the Onoda Line operated by JR West, in Sanʼyō-Onoda City, Yamaguchi Prefecture. A branch line to Nagato-Motoyama Station branches off from this station. About 400 m south of the station is a city university, and students also use the station to commute to that university.",
+   "quotes": [
+    "雀田駅（すずめだえき）は、山口県山陽小野田市大字小野田字小中原にある、西日本旅客鉄道（JR西日本）小野田線の駅。",
+    "当駅から長門本山駅への支線（本山支線又は長門本山線）が分岐している。",
+    "当駅の南約400mほどの場所に山陽小野田市立山口東京理科大学があり、同大学への通学利用もある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "本山支線",
+    "reading": null,
+    "term_en": "Motoyama branch line",
+    "ja": "雀田駅から長門本山駅への支線である。",
+    "en": "A branch line from Suzumeda Station to Nagato-Motoyama Station.",
+    "quotes": [
+     "当駅から長門本山駅への支線（本山支線又は長門本山線）が分岐している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "雀田駅",
+    110578717
+   ],
+   [
+    "山陽小野田市",
+    112225326
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山陽小野田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82",
+    "revision": 112225326,
+    "revision_time": "2026-12-20T10:07:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861239",
+    "chars": 819
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宇部電気鉄道の停留場から小野田線の駅へ",
+     "quotes": [
+      "1929年（昭和4年）5月16日：宇部電気鉄道が沖ノ山旧鉱駅（後の宇部港駅） - 居能停留場 - 雀田停留場 - 新沖山駅間で開業した際に、雀田停留場として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

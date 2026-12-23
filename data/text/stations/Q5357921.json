@@ -2,7 +2,7 @@
  "station_id": "Q5357921",
  "name_ja": "坂上駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -166,7 +166,7 @@
  ],
  "about": {
   "ja": "坂上駅は、岐阜県飛騨市にある、東海旅客鉄道（JR東海）高山本線の駅である。1933年（昭和8年）に開設された。",
-  "en": "Sakakami Station is a station on the Takayama Main Line of JR Central in Hida, Gifu Prefecture. It opened in 1933.",
+  "en": "Sakakami Station is a station on the Takayama Main Line, operated by JR Central, in Hida, Gifu Prefecture. It opens in 1933.",
   "quotes": [
    "坂上駅（さかかみえき）は、岐阜県飛騨市宮川町林にある、東海旅客鉄道（JR東海）高山本線の駅である。",
    "開設は1933年（昭和8年）である。"
@@ -261,5 +261,78 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "坂上駅",
+  "kana": "さかかみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "飛越線の新たな終着駅として開設された駅",
+   "en": "Station opened as new terminus of the Hietsu Line",
+   "quotes": [
+    "当駅は、このうち飛越線が杉原駅から先に延伸した際、その新たな終着駅として開設した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "坂上駅がある場所は、飛騨市成立前の吉城郡宮川村で村の中心部であった。駅の西側から北側にかけては宮川が流れている。",
+   "en": "The site of Sakakami Station was the center of a village before Hida was formed. To the west and north of the station, a river flows.",
+   "quotes": [
+    "この宮川地区は飛騨市成立前は吉城郡宮川村で、当時役場等があり村中心部であった場所に当駅がある。",
+    "駅西側から北側にかけて宮川が流れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "坂上駅は岐阜県飛騨市にある、東海旅客鉄道（JR東海）高山本線の駅である。駅前には岐阜県道481号が接続する。",
+   "en": "Sakakami Station is a station on the Takayama Main Line, operated by JR Central, in Hida, Gifu Prefecture. In front of the station, Gifu Prefectural Route 481 connects.",
+   "quotes": [
+    "坂上駅（さかかみえき）は、岐阜県飛騨市宮川町林にある、東海旅客鉄道（JR東海）高山本線の駅である。",
+    "駅前には岐阜県道481号が接続する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "坂上駅",
+    107249611
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "坂上駅",
+     "en": "Sakakami Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "宮川",
+     "en": "Miyagawa"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "Sakakami Station is located in what was the centre of Miyagawa Village, in Yoshiki District of Gifu Prefecture before Hida City was formed. The Miyagawa River flows from the west side of the station to the north side."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q772936",
  "name_ja": "茶臼山駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,5 +185,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "茶臼山駅",
+  "kana": "ちゃうすやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅は新城市新城地区の北部地区、旧南設楽郡東郷村域に位置する。開業時の所在地は南設楽郡東郷村富沢であった。",
+   "en": "The station is located in the northern district of Shinshiro, in the former Tōgō village area. At its opening, it was located in a district of the former Tōgō village.",
+   "quotes": [
+    "新城市新城地区の北部地区（旧・南設楽郡東郷村域）に位置する。",
+    "開業時、所在地は南設楽郡東郷村富沢であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "茶臼山駅はJR東海飯田線の駅で、愛知県新城市にある。駅舎は1996年2月26日に改築されている。",
+   "en": "Chausuyama Station is a station on the JR Central Iida Line in Shinshiro, Aichi Prefecture. The station building was rebuilt on February 26, 1996.",
+   "quotes": [
+    "茶臼山駅（ちゃうすやまえき）は、愛知県新城市富永字四条にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "1996年（平成8年）2月26日：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "山湊馬浪",
+    "reading": "さんそうばろう",
+    "term_en": "Land-and-sea junction",
+    "ja": "伊那街道を下る馬による陸運と豊川を上る海運が接合する場となった様子を表す語である。",
+    "en": "A term describing the place where horse-borne land transport coming down an old highway met river shipping going up the Toyokawa.",
+    "quotes": [
+     "新城は伊那街道を下ってきた馬による陸運と豊川を上ってきた海運が接合する場となり、その様は「山湊馬浪（さんそうばろう）」と称された。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）2月26日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "茶臼山駅",
+    109946822
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長篠の戦いの茶臼山本陣に由来する駅",
+     "quotes": [
+      "駅名にある「茶臼山」は、長篠の戦いにおいて織田信長が陣取った茶臼山本陣があったことによるものであり、愛知・長野県境にある茶臼山との関連は無い。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

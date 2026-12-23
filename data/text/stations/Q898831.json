@@ -2,7 +2,7 @@
  "station_id": "Q898831",
  "name_ja": "大河原駅",
  "town": "Q1155682",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -259,5 +259,113 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大河原駅",
+  "kana": "おおがわらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "奥州街道沿いの宿場町「大河原宿」",
+   "en": "Post town along the old highway",
+   "quotes": [
+    "藩政時代には奥州街道沿いの大河原村には大河原宿が設置され、宿場町を形成していた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "藩政時代には奥州街道沿いの大河原村に大河原宿が設置され、宿場町を形成していた。その地に「大河原宿」が設置され、人、物の交流の場となり、今日の「大河原」の基礎がつくられた。",
+   "en": "During the feudal era, a post station was set up in a village along the old highway, forming a post town. The post was established there as a place where people and goods were exchanged, and this laid the foundation of today's Ogawara.",
+   "quotes": [
+    "藩政時代には奥州街道沿いの大河原村には大河原宿が設置され、宿場町を形成していた。",
+    "その地に「大河原宿」が設置され、人、物の交流の場となり、今日の「大河原」の基礎がつくられた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "大河原駅は宮城県柴田郡大河原町にあり、東日本旅客鉄道（JR東日本）東北本線の駅である。駅周辺は住宅街があり、仙台都市圏のベッドタウンとして人口が増加している。",
+   "en": "Ōgawara Station is in Ogawara, Miyagi Prefecture, and is a station on the Tōhoku Main Line operated by JR East. The area around the station has residential neighborhoods, and the population is growing as a bedroom town for the Sendai metropolitan area.",
+   "quotes": [
+    "大河原駅（おおがわらえき）は、宮城県柴田郡大河原町大谷（おおや）字町向（まちむかい）にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "駅周辺は住宅街があり、仙台都市圏のベッドタウンとして人口が増加している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "管理駅",
+    "reading": null,
+    "term_en": "Managed station",
+    "ja": "管理駅は自駅のみを単独で管理する駅である。",
+    "en": "A managed station is a station that manages only itself, on its own.",
+    "quotes": [
+     "なお委託化直前まで管理駅（自駅のみ単独管理）で駅長が配置されていた（船岡駅・白石蔵王駅からの助勤も行われていた）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "一目千本桜",
+    "reading": null,
+    "term_en": "Cherry tree avenue along the Shiroishi River",
+    "ja": "白石川を彩る桜並木で、「一目千本桜」と呼ばれる。",
+    "en": "A cherry tree avenue along the Shiroishi River, known as a row of cherry trees where a thousand can be seen at a glance.",
+    "quotes": [
+     "これが現在、白石川を彩り「一目千本桜」と呼ばれる桜並木の起源である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大河原駅 (宮城県)",
+    111628274
+   ],
+   [
+    "大河原町",
+    112191772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大河原町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%B3%E5%8E%9F%E7%94%BA",
+    "revision": 112191772,
+    "revision_time": "2026-12-17T20:30:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%B2%B3%E5%8E%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 町名の由来"
+    ],
+    "qid": "Q1155682",
+    "chars": 786
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "大河原",
+     "text": "町名の「大河原」は、多くの河が合流する（逢う）原という意味である。",
+     "quotes": [
+      "「大きな川を有する原」という意味ではない。「多くの河が合流する（逢う）原」という意味である。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7960831",
  "name_ja": "若狭本郷駅",
  "town": "Q384981",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -187,5 +187,86 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "若狭本郷駅",
+  "kana": "わかさほんごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄分割民営化後の駅の歴史",
+   "en": "Station history after JNR privatization",
+   "quotes": [
+    "1987年（昭和62年）4月1日：国鉄分割民営化により西日本旅客鉄道の駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "若狭本郷駅は1921年に小浜線の延伸に伴い開業した駅である。開業当初は旅客および貨物の取扱を開始した。",
+   "en": "Wakasa-Hongō Station opened in 1921 along with the extension of the Obama Line. When it opened, it began handling passengers and freight.",
+   "quotes": [
+    "1921年（大正10年）4月3日：官設鉄道（後に日本国有鉄道）小浜線の小浜駅 - 若狭高浜駅間延伸に伴い開業。旅客および貨物の取扱を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "若狭本郷駅は福井県大飯郡おおい町本郷にあるJR小浜線の駅である。駅舎は1991年に移築されたものである。",
+   "en": "Wakasa-Hongō Station is a station on the JR Obama Line in Ōi, Fukui Prefecture. The station building was relocated in 1991.",
+   "quotes": [
+    "若狭本郷駅（わかさほんごうえき）は、福井県大飯郡おおい町本郷にある、西日本旅客鉄道（JR西日本）小浜線の駅である。",
+    "1991年（平成3年）7月17日：駅舎移築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "若狭本郷駅",
+    111465959
+   ],
+   [
+    "おおい町",
+    112198315
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "おおい町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%8A%E3%81%84%E7%94%BA",
+    "revision": 112198315,
+    "revision_time": "2026-12-18T08:39:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%8A%E3%81%8A%E3%81%84%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q384981",
+    "chars": 1100
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1991,
+     "quote": "1991年（平成3年）7月17日：駅舎移築。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

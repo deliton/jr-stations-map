@@ -2,7 +2,7 @@
  "station_id": "Q8191321",
  "name_ja": "撫養駅",
  "town": "Q460812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -226,5 +226,92 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "撫養駅",
+  "kana": "むやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "撫養町は鳴門市の中心市街であり、1947年の新設合併により鳴南市が発足した。",
+   "en": "Muya Town is the central urban area of Naruto, and Meinan City was formed by a consolidation merger in 1947.",
+   "quotes": [
+    "3町1村の新設合併により発足する際、中心市街の撫養町と渦潮観光の鳴門町との間で新市名の調整が難航し、撫養鳴門市の折衷案も出たが、鳴南市（めいなんし）とすることで妥協した。",
+    "3月15日 - 板野郡撫養町・瀬戸町・鳴門町・里浦村が新設合併し、鳴南市が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "撫養駅は徳島県鳴門市にあり、四国旅客鉄道（JR四国）鳴門線の駅である。",
+   "en": "Muya Station is in Naruto, Tokushima Prefecture, and is a station on the Naruto Line of JR Shikoku.",
+   "quotes": [
+    "撫養駅（むやえき）は、徳島県鳴門市撫養町南浜権現にある四国旅客鉄道（JR四国）鳴門線の駅。駅番号はN09。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鳴門",
+    "reading": null,
+    "term_en": "Sound of Whirlpools",
+    "ja": "「鳴門」は、渦潮の轟音が鳴る瀬戸（迫門、狭門、湍門）の意である。",
+    "en": "Naruto means the strait where the roar of whirlpools sounds. The strait is also written with three other characters meaning narrow passage, narrow gate and swift gate.",
+    "quotes": [
+     "「鳴門」は渦潮の轟音が鳴る瀬戸（迫門、狭門、湍門）の意で、近世以前は「鳴戸」表記も見られたが、近代以降は稀である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "撫養駅",
+    110732819
+   ],
+   [
+    "鳴門市",
+    112225536
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳴門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%B8%82",
+    "revision": 112225536,
+    "revision_time": "2026-12-20T10:25:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%B4%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q460812",
+    "chars": 2871
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅名の変遷",
+     "quotes": [
+      "1928年（昭和3年）1月18日：当駅 - 撫養（2代目）間延伸に伴い、ゑびす前駅に改称。",
+      "1948年（昭和23年）8月1日：撫養駅が鳴門駅に改称されたのに伴い、撫養駅に駅名を戻す。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

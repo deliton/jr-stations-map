@@ -2,7 +2,7 @@
  "station_id": "Q5297573",
  "name_ja": "串木野駅",
  "town": "Q15725",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -285,5 +285,92 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "串木野駅",
+  "kana": "くしきのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道院川内線の開設と鹿児島本線への編入",
+   "en": "Opening of a Railway Agency Line and Merger into the Kagoshima Main Line",
+   "quotes": [
+    "1913年（大正2年）12月15日：鉄道院川内線として当駅 - 東市来駅間開通時に開設。",
+    "1927年（昭和2年）10月17日：八代 - 川内 - 鹿児島間全通により鹿児島本線に制定命名"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1950年に串木野町が市制施行して串木野市となった地域である。",
+   "en": "The area around the station is where Kushikino Town gained city status in 1950 and became Kushikino City.",
+   "quotes": [
+    "1950年10月1日 - 串木野町が市制施行。串木野市となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "串木野駅はいちき串木野市にあり、九州旅客鉄道鹿児島本線の駅である。駅前広場が整備されている。",
+   "en": "Kushikino Station is in Ichikikushikino City and is a station on the Kagoshima Main Line of JR Kyushu. The station plaza has been developed.",
+   "quotes": [
+    "串木野駅（くしきのえき）は、鹿児島県いちき串木野市曙町にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅前広場が整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "串木野駅",
+    111729396
+   ],
+   [
+    "いちき串木野市",
+    112228555
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "いちき串木野市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%A1%E3%81%8D%E4%B8%B2%E6%9C%A8%E9%87%8E%E5%B8%82",
+    "revision": 112228555,
+    "revision_time": "2026-12-20T14:42:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%84%E3%81%A1%E3%81%8D%E4%B8%B2%E6%9C%A8%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 市名の由来 / 市名決定の経緯",
+     "歴史 / 沿革 / 明治以降",
+     "歴史 / 沿革 / 平成の大合併 / 串木野市の動向",
+     "歴史 / 沿革 / 平成の大合併 / 市来町の動向",
+     "歴史 / 沿革 / 平成の大合併 / 串木野・市来合併協議会の設置から合併まで",
+     "歴史 / 沿革 / いちき串木野市発足後",
+     "出身の人物 / 歴史上の人物"
+    ],
+    "qid": "Q15725",
+    "chars": 1926
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2007,
+     "quote": "2007年（平成19年）3月18日：新駅舎での営業を開始。"
+    }
+   }
+  ]
+ }
 }

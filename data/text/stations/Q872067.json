@@ -2,7 +2,7 @@
  "station_id": "Q872067",
  "name_ja": "二川駅",
  "town": "Q117830654",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,116 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "二川駅",
+  "kana": "ふたがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "東海道の宿場町・二川宿の歴史",
+   "en": "History of a post town on a historic highway",
+   "quotes": [
+    "江戸時代に東海道の宿場町（二川宿）として栄えた"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "二川駅の周辺は、江戸時代に東海道の宿場町（二川宿）として栄えた場所である。",
+   "en": "The area around Futagawa Station thrived in the Edo period as a post town on the old highway.",
+   "quotes": [
+    "江戸時代に東海道の宿場町（二川宿）として栄えた"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "二川宿",
+    "reading": null,
+    "term_en": null,
+    "ja": "江戸時代に東海道の宿場町として栄えた町である。",
+    "en": "A town that thrived in the Edo period as a post town on the old highway.",
+    "quotes": [
+     "江戸時代に東海道の宿場町（二川宿）として栄えた"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "TOICA",
+    "reading": null,
+    "term_en": "TOICA",
+    "ja": "JR東海が2006年に導入したIC乗車券である。",
+    "en": "An IC fare card introduced by JR Central in 2006.",
+    "quotes": [
+     "2006年（平成18年）に、JR東海ではIC乗車券「TOICA」を導入した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2002,
+   "quote": "この事業により2002年（平成14年）2月に橋上駅舎が完成、4月には南北自由通路の供用開始がなった。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二川駅",
+    111186425
+   ],
+   [
+    "大岩町 (豊橋市)",
+    111389388
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大岩町 (豊橋市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%B2%A9%E7%94%BA_%28%E8%B1%8A%E6%A9%8B%E5%B8%82%29",
+    "revision": 111389388,
+    "revision_time": "2026-10-14T21:52:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%B2%A9%E7%94%BA+%28%E8%B1%8A%E6%A9%8B%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 人口の変遷",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q117830654",
+    "chars": 253
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "二川駅は愛知県豊橋市にある東海旅客鉄道（JR東海）東海道本線の駅である。駅の周辺では、東海道本線のすぐ南に接して東海道新幹線が通過する。",
+     "quotes": [
+      "二川駅は、愛知県豊橋市大岩町字南元屋敷にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+      "駅の周辺では、東海道本線のすぐ南に接して東海道新幹線が通過する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "Futagawa Post Town"
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "History of Futagawa, a Post Town on the Old Highway"
+   }
+  ]
+ },
+ "retranslated": 2
 }

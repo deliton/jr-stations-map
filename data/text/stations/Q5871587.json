@@ -2,7 +2,7 @@
  "station_id": "Q5871587",
  "name_ja": "常陸青柳駅",
  "town": "Q696772",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,80 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "常陸青柳駅",
+  "kana": "ひたちあおやぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "太田鉄道の青柳駅として開業",
+   "en": "Opened as Aoyagi Station of a private railway",
+   "quotes": [
+    "1897年（明治30年）11月16日：太田鉄道の青柳駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "常陸青柳駅は東日本旅客鉄道（JR東日本）の水郡線の駅で、所在地はひたちなか市である。駅舎は取り壊され、ホーム上の簡単な構造の待合室のみになっている。",
+   "en": "Hitachi-Aoyagi Station is a station on the Suigun Line operated by JR East, located in Hitachinaka. The station building has been demolished, leaving only a simple waiting room on the platform.",
+   "quotes": [
+    "茨城県ひたちなか市大字枝川にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "駅舎は長らく有人時代のままであったが、その後取り壊されてホーム上の簡単な構造の待合室のみに変更された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "常陸青柳駅",
+    111938367
+   ],
+   [
+    "ひたちなか市",
+    112233140
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "ひたちなか市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%81%9F%E3%81%A1%E3%81%AA%E3%81%8B%E5%B8%82",
+    "revision": 112233140,
+    "revision_time": "2026-12-21T03:30:51Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%B2%E3%81%9F%E3%81%A1%E3%81%AA%E3%81%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / ひたちなか市発足以前",
+     "歴史 / 沿革 / ひたちなか市発足以後",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q696772",
+    "chars": 1811
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の属するひたちなか市は、近代に勝田へ日立製作所の工場が多数建ち工業が盛んになった地域である。",
+     "quotes": [
+      "近代になると勝田に日立製作所の工場が多数建ち、工業が盛んになる。"
+     ]
+    }
+   }
+  ]
+ }
 }

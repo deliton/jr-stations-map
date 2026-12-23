@@ -2,7 +2,7 @@
  "station_id": "Q7497262",
  "name_ja": "信濃川島駅",
  "town": "Q1347504",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -238,5 +238,80 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "信濃川島駅",
+  "kana": "しなのかわしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "川島の名は横川地区の川と上島地区の島に由来",
+   "en": "Kawashima's name comes from a river and an island in two districts",
+   "quotes": [
+    "駅名の「川島」は、駅の周辺部にある横川地区の川と、上島地区の島を取って名付けたことに由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "信濃川島駅は長野県上伊那郡辰野町にあり、東日本旅客鉄道の中央本線（辰野支線）の駅である。駅付近には住宅、商店がほとんどない。",
+   "en": "Shinano-Kawashima Station is in Tatsuno, Nagano Prefecture, and is a station on the Chūō Main Line, a JR East line, in its branch line to Tatsuno. There are almost no houses or shops around the station.",
+   "quotes": [
+    "信濃川島駅（しなのかわしまえき）は、長野県上伊那郡辰野町大字上島にある、東日本旅客鉄道（JR東日本）中央本線（辰野支線）の駅である。",
+    "駅付近に住宅、商店はほとんどない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "信濃川島駅",
+    110985011
+   ],
+   [
+    "辰野町",
+    112198569
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "辰野町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%BE%B0%E9%87%8E%E7%94%BA",
+    "revision": 112198569,
+    "revision_time": "2026-12-18T08:58:14Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%BE%B0%E9%87%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近代 / 明治時代",
+     "歴史 / 近現代 / 昭和時代",
+     "歴史 / 現代 / 平成時代"
+    ],
+    "qid": "Q1347504",
+    "chars": 322
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは、1956年に辰野町が川島村を編入合併した地域である。信濃川島駅は1955年に開業し、旅客営業のみで始まった。",
+     "quotes": [
+      "1956年（昭和31年）9月30日 - 川島村を編入合併する。",
+      "1955年（昭和30年）4月1日：日本国有鉄道の駅として開業。旅客営業のみ。"
+     ]
+    }
+   }
+  ]
+ }
 }

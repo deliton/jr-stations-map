@@ -2,7 +2,7 @@
  "station_id": "Q7678011",
  "name_ja": "竹松駅",
  "town": "Q385591",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,88 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "竹松駅",
+  "kana": "たけまつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "開設から無人駅となるまでの歴史",
+   "en": "History from opening to becoming an unstaffed station",
+   "quotes": [
+    "1922年（大正11年）5月25日：鉄道省の駅として開設。",
+    "2023年（令和5年）10月1日：JR九州サービスサポートへの業務委託を終了し、無人駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "竹松駅は長崎県大村市にあり、JR九州大村線の駅である。2008年に改築された駅舎があり、「シーサイドライナー」を含めた全列車が停車する。",
+   "en": "Takematsu Station is in Ōmura, Nagasaki Prefecture, and is a station on the JR Kyushu Ōmura Line. It has a station building rebuilt in 2008, and all trains stop here, including the Seaside Liner.",
+   "quotes": [
+    "竹松駅（たけまつえき）は、長崎県大村市竹松本町にある、九州旅客鉄道（JR九州）大村線の駅である。",
+    "大村駅と共に大村市内の駅の中では利用が多く、「シーサイドライナー」を含めた全列車が停車する。",
+    "2008年（平成20年）3月：駅舎を改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2008,
+   "quote": "2008年（平成20年）3月：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "竹松駅",
+    110341369
+   ],
+   [
+    "大村市",
+    112227846
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大村市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%9D%91%E5%B8%82",
+    "revision": 112227846,
+    "revision_time": "2026-12-20T13:46:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E6%9D%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 大村藩",
+     "歴史 / 近現代",
+     "歴史 / 近現代 / 行政区域の変遷",
+     "歴史 / 教育史",
+     "歴史 / 主な災害"
+    ],
+    "qid": "Q385591",
+    "chars": 1923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大村市は大村藩の城下町として栄えた後、軍都として発展した地域である。",
+     "quotes": [
+      "2万7千石の城下町として栄えたが",
+      "大村は「軍都」として発展した"
+     ]
+    }
+   }
+  ]
+ }
 }

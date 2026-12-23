@@ -2,7 +2,7 @@
  "station_id": "Q3661769",
  "name_ja": "東岡山駅",
  "town": "Q852116",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -329,5 +329,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東岡山駅",
+  "kana": "ひがしおかやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の南側にはかつて西大寺鉄道財田駅があり、赤穂線開業までは西大寺方面への乗換駅として機能していた。",
+   "en": "On the south side of the station there was once a station of a former railway company, which served as a transfer point for trips toward Saidaiji until the Akō Line opened.",
+   "quotes": [
+    "かつては駅南側に西大寺鉄道財田駅があり、赤穂線開業までは西大寺方面への乗換駅として機能していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "岡山市中区にある西日本旅客鉄道（JR西日本）の駅である。駅南側にはロータリー、バス乗り場とタクシー乗り場が整備されており、有料駐車場と有料駐輪場を完備している。",
+   "en": "It is a station of JR West in Naka Ward, Okayama. The south side of the station has a rotary, bus stop and taxi stand, and offers paid parking and paid bicycle parking.",
+   "quotes": [
+    "東岡山駅（ひがしおかやまえき）は、岡山県岡山市中区土田にある、西日本旅客鉄道（JR西日本）の駅である。",
+    "駅南側にロータリー、バス乗り場とタクシー乗り場が整備されており、有料駐車場と有料駐輪場を完備している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東岡山駅",
+    112043055
+   ],
+   [
+    "中区 (岡山市)",
+    112229764
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "中区 (岡山市)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BA_%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29",
+    "revision": 112229764,
+    "revision_time": "2026-12-20T17:00:47Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%AD%E5%8C%BA+%28%E5%B2%A1%E5%B1%B1%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区画の変遷",
+     "歴史 / 区名"
+    ],
+    "qid": "Q852116",
+    "chars": 965
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道網の整備と駅名の変遷",
+     "quotes": [
+      "明治時代に入ると、東西の幹線である山陽鉄道や軽便鉄道である西大寺鉄道、三蟠鉄道等の鉄道網が整備された。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

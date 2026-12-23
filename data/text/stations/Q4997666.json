@@ -2,7 +2,7 @@
  "station_id": "Q4997666",
  "name_ja": "豊後森駅",
  "town": "Q1184816",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -121,7 +121,7 @@
   {
    "year": 1934,
    "ja": "豊後森機関区が開設される。",
-   "en": "A locomotive depot is established at Bungo-Mori.",
+   "en": "A locomotive depot is established.",
    "quote": "1934年（昭和9年）11月15日：豊後森機関区を開設。",
    "source": "S1"
   },
@@ -164,5 +164,77 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "豊後森駅",
+  "kana": "ぶんごもりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "玖珠町の中心駅",
+   "en": "Central Station of Kusu",
+   "quotes": [
+    "玖珠町の中心駅で、久大本線の重要な拠点駅としての機能を持っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある玖珠町は、江戸時代に来島氏を藩主とする森藩の統治が行われた地域である。",
+   "en": "The town of Kusu, where the station stands, was once governed by a feudal domain whose lord came from a samurai family during the Edo period.",
+   "quotes": [
+    "1601年（慶長6年）、来島長親が現在の玖珠町内に領地を与えられ、以後の江戸時代は来島氏（→久留島氏）を藩主とする森藩による統治が行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "豊後森駅は玖珠町にあるJR九州久大本線の駅である。玖珠町の中心駅で、久大本線の重要な拠点駅としての機能を持っている。",
+   "en": "Bungo-Mori Station is a JR Kyushu station on the Kyūdai Main Line in Kusu. It is the central station of Kusu and serves as an important hub on the Kyūdai Main Line.",
+   "quotes": [
+    "豊後森駅（ぶんごもりえき）は、大分県玖珠郡玖珠町大字帆足にある、九州旅客鉄道（JR九州）久大本線の駅である。",
+    "玖珠町の中心駅で、久大本線の重要な拠点駅としての機能を持っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊後森駅",
+    110567007
+   ],
+   [
+    "玖珠町",
+    112228380
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "玖珠町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8E%96%E7%8F%A0%E7%94%BA",
+    "revision": 112228380,
+    "revision_time": "2026-12-20T14:27:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8E%96%E7%8F%A0%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1184816",
+    "chars": 338
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

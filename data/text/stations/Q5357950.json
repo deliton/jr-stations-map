@@ -2,7 +2,7 @@
  "station_id": "Q5357950",
  "name_ja": "南延岡駅",
  "town": "Q653389",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,7 +228,7 @@
   {
    "year": 2006,
    "ja": "台風13号による竜巻のため、特急「にちりん9号」が脱線し、前2両が横転する。",
-   "en": null,
+   "en": "Due to a tornado caused by Typhoon No. 13, the Limited Express Nichirin No. 9 derails and its first two cars overturn.",
    "quote": "2006年（平成18年）9月17日：台風13号による竜巻のため、特急「にちりん9号」が延岡側手前400mで脱線し、前2両横転。詳細はJR日豊本線脱線転覆事故を参照。",
    "source": "S1"
   },
@@ -302,5 +302,114 @@
    "item": "Due to a tornado caused by Typhoon No. 13, the limited express Nichirin No. 9 derails, and its first two cars overturn."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "南延岡駅",
+  "kana": "みなみのべおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "延岡市主要部の南側玄関口",
+   "en": "Southern gateway to the main urban area of Nobeoka City",
+   "quotes": [
+    "当駅は延岡市の市街地の内、旧恒富村の部分にあたる川南地区の南端付近にあり、延岡市主要部の南側玄関口にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "延岡は1923年（大正12年）に野口遵の工場建設を機に、県内屈指の工業都市として発展する。駅は延岡市主要部の南側玄関口にあたる。",
+   "en": "Nobeoka develops into one of the leading industrial cities in the prefecture, sparked by the construction in 1923 of a factory by an industrialist. The station is the southern gateway to the main urban area of Nobeoka.",
+   "quotes": [
+    "1923年（大正12年）に野口遵が日本窒素肥料（現チッソ）の工場を建設したのを機に、延岡は県内屈指の工業都市として発展する。",
+    "当駅は延岡市の市街地の内、旧恒富村の部分にあたる川南地区の南端付近にあり、延岡市主要部の南側玄関口にあたる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "南延岡駅は宮崎県延岡市にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）日豊本線の駅である。現3代目駅舎は1978年（昭和53年）4月5日に竣功した。",
+   "en": "Minami-Nobeoka Station is a station in Nobeoka, Miyazaki Prefecture, on the Nippō Main Line, operated by JR Kyushu and Japan Freight Railway Company (JR Freight). The current, third-generation station building was completed on April 5, 1978.",
+   "quotes": [
+    "南延岡駅（みなみのべおかえき）は、宮崎県延岡市構口町一丁目にある、九州旅客鉄道（JR九州）・日本貨物鉄道（JR貨物）日豊本線の駅である。",
+    "1978年（昭和53年）4月5日：現3代目駅舎竣功。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "南延岡駅",
+    111018613
+   ],
+   [
+    "延岡市",
+    112236363
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "延岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%B2%A1%E5%B8%82",
+    "revision": 112236363,
+    "revision_time": "2026-12-21T08:54:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BB%B6%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 平成の大合併に伴う住所表記の変更",
+     "歴史 / 市内の主な事件・事故・災害等"
+    ],
+    "qid": "Q653389",
+    "chars": 2432
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "南駅",
+     "text": "南延岡駅を地元で俗に呼ぶ名称である。",
+     "quotes": [
+      "地元では、南延岡駅自体は俗に「南駅」（みなみえき）と呼ぶ。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "レッドゾーン",
+     "text": "「感染状況が厳しい圏域」の別称として県が使った語である。",
+     "quotes": [
+      "2020年（令和2年） - 新型コロナウイルス感染症が拡大。同年8月、県は市内を「感染状況が厳しい圏域」（レッドゾーン）に指定、外出自粛やイベント等の中止・延期等が呼びかけられた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1978,
+     "quote": "1978年（昭和53年）4月5日：現3代目駅舎竣功。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

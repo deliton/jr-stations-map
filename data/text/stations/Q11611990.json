@@ -2,7 +2,7 @@
  "station_id": "Q11611990",
  "name_ja": "能瀬駅",
  "town": "Q432014",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -160,5 +160,115 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "能瀬駅",
+  "kana": "のせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北陸道の分岐点として栄えた宿場町",
+   "en": "Post town that prospered at a highway branch point",
+   "quotes": [
+    "古代から北陸道の能登国への分岐点として宿場町が栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "能瀬駅は石川県河北郡津幡町にあり、西日本旅客鉄道七尾線の駅である。2020年12月8日に建て替えられた駅舎が使われている。",
+   "en": "Nose Station is in Tsubata, Ishikawa Prefecture, and is a station on the JR West Nanao Line. It uses a station building rebuilt on December 8, 2020.",
+   "quotes": [
+    "能瀬駅（のせえき）は、石川県河北郡津幡町字能瀬にある、西日本旅客鉄道（JR西日本）七尾線の駅である。",
+    "2020年（令和2年）12月8日：駅舎が建て替えられる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "requested station",
+    "ja": "請願駅とは、建設費全額を地元が負担して建設された駅である。",
+    "en": "A requested station is a station whose entire construction cost was borne by the local community.",
+    "quotes": [
+     "建設費全額を地元が負担して建設された請願駅で、鉄道弘済会が駅業務を行う業務委託駅であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "業務委託駅",
+    "reading": null,
+    "term_en": "outsourced station",
+    "ja": "業務委託駅とは、鉄道弘済会が駅業務を行う駅である。",
+    "en": "An outsourced station is a station where station operations are carried out by a railway welfare organization.",
+    "quotes": [
+     "建設費全額を地元が負担して建設された請願駅で、鉄道弘済会が駅業務を行う業務委託駅であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "火牛の計",
+    "reading": null,
+    "term_en": "fire-ox stratagem",
+    "ja": "火牛の計とは、木曾義仲が倶利伽羅峠で平家を破ったとされる伝説の策である。",
+    "en": "The fire-ox stratagem is a legendary tactic said to have been used by a warlord to defeat the Taira clan at Kurikara Pass.",
+    "quotes": [
+     "倶利伽羅峠で、木曾義仲が「火牛の計」を用いて平家を破ったという伝説が残っている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）12月8日：駅舎が建て替えられる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "能瀬駅",
+    111700797
+   ],
+   [
+    "津幡町",
+    112198189
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "津幡町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B4%A5%E5%B9%A1%E7%94%BA",
+    "revision": 112198189,
+    "revision_time": "2026-12-18T08:30:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B4%A5%E5%B9%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q432014",
+    "chars": 828
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "能瀬駅の周辺は、古代から北陸道の能登国への分岐点として宿場町が栄えた津幡町にある。",
+     "quotes": [
+      "古代から北陸道の能登国への分岐点として宿場町が栄えた。"
+     ]
+    }
+   }
+  ]
+ }
 }

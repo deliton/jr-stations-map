@@ -2,7 +2,7 @@
  "station_id": "Q5366552",
  "name_ja": "布佐駅",
  "town": "Q243859",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -321,5 +321,87 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "布佐駅",
+  "kana": "ふさえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水運のまちから住宅都市へ",
+   "en": "From a waterway town to a residential city",
+   "quotes": [
+    "当駅周辺は、かつては渡船場がある水運のまちであったが、宅地開発事業が進展して住宅都市となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "布佐駅の周辺は、かつては渡船場がある水運のまちであったが、宅地開発事業が進展して住宅都市となった。",
+   "en": "Around Fusa Station, once a water-transport town with a ferry landing, has become a residential city as residential land development has progressed.",
+   "quotes": [
+    "当駅周辺は、かつては渡船場がある水運のまちであったが、宅地開発事業が進展して住宅都市となった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "布佐駅は千葉県我孫子市にあり、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。橋上駅舎は1993年に完成している。",
+   "en": "Fusa Station is in Abiko, Chiba Prefecture, and is a station on the Abiko branch of the Narita Line, operated by JR East. The overpass station building was completed in 1993.",
+   "quotes": [
+    "布佐駅（ふさえき）は、千葉県我孫子市布佐にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。",
+    "1993年（平成5年）4月12日：橋上駅舎が完成する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1993,
+   "quote": "1993年（平成5年）4月12日：橋上駅舎が完成する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "布佐駅",
+    111924159
+   ],
+   [
+    "我孫子市",
+    111860818
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "我孫子市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82",
+    "revision": 111860818,
+    "revision_time": "2026-11-22T07:47:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 自治体としての歴史"
+    ],
+    "qid": "Q243859",
+    "chars": 1556
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Waterway Town to Residential City"
+   }
+  ]
+ },
+ "retranslated": 2
 }

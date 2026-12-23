@@ -2,7 +2,7 @@
  "station_id": "Q7334117",
  "name_ja": "陸中門崎駅",
  "town": "Q390817",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,101 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸中門崎駅",
+  "kana": "りくちゅうかんざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "大船渡線の迂回「鍋弦線」のはじまり",
+   "en": "Ōfunato Line Detour: Origins of the Nabezuru Line",
+   "quotes": [
+    "これが大船渡線の迂回「鍋弦（なべづる）線」のはじまりである。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "陸中門崎駅は、岩手県一関市川崎町にあるJR東日本大船渡線の駅である。駅舎は2010年3月に改築されている。",
+   "en": "Rikuchū-Kanzaki Station is a station on the JR East Ōfunato Line, located in Kawasaki, Ichinoseki, Iwate Prefecture. The station building has been rebuilt in March 2010.",
+   "quotes": [
+    "陸中門崎駅（りくちゅうかんざきえき）は、岩手県一関市川崎町字妻神（さいじん）にある、東日本旅客鉄道（JR東日本）大船渡線の駅である。",
+    "2010年（平成22年）3月：駅舎改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）3月：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸中門崎駅",
+    109861027
+   ],
+   [
+    "一関市",
+    112191663
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "一関市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E9%96%A2%E5%B8%82",
+    "revision": 112191663,
+    "revision_time": "2026-12-17T20:14:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%80%E9%96%A2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名の由来",
+     "歴史 / 沿革 / 原始",
+     "歴史 / 沿革 / 古代",
+     "歴史 / 沿革 / 中世",
+     "歴史 / 沿革 / 近世",
+     "歴史 / 沿革 / 近代",
+     "歴史 / 沿革 / 戦後 - 現代",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q390817",
+    "chars": 4086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大船渡線は当駅を出ると北に進路を変え、その迂回区間が鍋弦線である。市域は前九年の役の戦場となり、川崎町門崎には河崎柵が築かれた。",
+     "quotes": [
+      "大船渡線は一ノ関駅からここまで東を目指して建設されたが、当駅を出ると北に進路を変える。",
+      "市域には安倍氏の砦の最南端とされる小松柵（こまつのさく、萩荘・釣山など諸説あり）、河崎柵（かわさきのさく、川崎町門崎）、石坂柵（赤萩福泉か山目赤萩）が築かれ、黄海の戦いなどの前九年の役の戦場となった。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "鍋弦線",
+     "text": "大船渡線の迂回区間の名称である。",
+     "quotes": [
+      "これが大船渡線の迂回「鍋弦（なべづる）線」のはじまりである。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

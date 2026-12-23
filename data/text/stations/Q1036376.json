@@ -2,7 +2,7 @@
  "station_id": "Q1036376",
  "name_ja": "亀戸駅",
  "town": "Q215175",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -304,7 +304,7 @@
   {
    "year": 1923,
    "ja": "関東大震災により損壊する。",
-   "en": null,
+   "en": "Damaged by the Great Kanto Earthquake.",
    "quote": "1923年（大正12年）9月1日：関東大震災により、損壊。",
    "source": "S1"
   },
@@ -379,5 +379,88 @@
    "item": "Is damaged by the Great Kantō Earthquake."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "亀戸駅",
+  "kana": "かめいどえき"
+ },
+ "story": {
+  "title": {
+   "ja": "下町から都心近くの住宅地へ変貌した駅周辺",
+   "en": "Station area transformed from old downtown into residential area near city center",
+   "quotes": [
+    "周辺はいわゆる下町として知られ、また、高度経済成長時代には京浜工業地帯の一翼を担っていた。",
+    "昭和40年代に大工場が広い敷地を求めて郊外へと移転した後、その跡地に住宅団地や学校が整備され、都心に近い住宅地として変貌を遂げた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "周辺は下町として知られ、高度経済成長時代には京浜工業地帯の一翼を担っていた。昭和40年代に大工場が郊外へ移転した後、跡地に住宅団地や学校が整備された。",
+   "en": "The area is known as an old downtown and in the high-growth era it played a part in the Keihin Industrial Zone. After large factories moved to the suburbs in the 1965–1974 period, housing complexes and schools were built on the former sites.",
+   "quotes": [
+    "周辺はいわゆる下町として知られ、また、高度経済成長時代には京浜工業地帯の一翼を担っていた。",
+    "昭和40年代に大工場が広い敷地を求めて郊外へと移転した後、その跡地に住宅団地や学校が整備され、都心に近い住宅地として変貌を遂げた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "亀戸駅はJR東日本と東武鉄道の駅であり、江東区にある。駅ビル「アトレ亀戸」が併設され、北口改札はその1階コンコースに直結している。",
+   "en": "Kameido Station is a station of JR East and Tobu Railway, located in Kōtō. A station building with a shopping complex is attached, and the North Exit ticket gates open directly onto its first-floor concourse.",
+   "quotes": [
+    "亀戸駅（かめいどえき）は、東京都江東区亀戸五丁目にある、東日本旅客鉄道（JR東日本）・東武鉄道の駅。",
+    "駅ビル「アトレ亀戸」（2006年〈平成18年〉3月に「エルナード」より改名）が併設されている。",
+    "2か所あるJRの改札のうち、北口改札はアトレ亀戸の1階コンコースに直結している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "亀戸駅",
+    111898733
+   ],
+   [
+    "江東区",
+    111769694
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江東区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%9D%B1%E5%8C%BA",
+    "revision": 111769694,
+    "revision_time": "2026-11-14T16:10:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E6%9D%B1%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q215175",
+    "chars": 2110
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2011,
+     "quote": "10月25日：駅ビル「アトレ亀戸」の第2期リニューアルに伴い、グランドオープン。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11627677",
  "name_ja": "西富山駅",
  "town": "Q204266",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -209,5 +209,88 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西富山駅",
+  "kana": "にしとやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "西富山駅は富山県富山市寺町にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）高山本線の駅である。駅の周りは水田地帯の中を通る道路沿いに住宅地が広がる。",
+   "en": "Nishi-Toyama Station is in Toyama, Toyama Prefecture, and is a station on the Takayama Main Line, operated by JR West and Japan Freight Railway (JR Freight). Around the station, residential areas spread along a road that runs through a paddy field area.",
+   "quotes": [
+    "西富山駅（にしとやまえき）は、富山県富山市寺町にある、西日本旅客鉄道（JR西日本）・日本貨物鉄道（JR貨物）高山本線の駅である。",
+    "水田地帯の中を通る道路沿いに住宅地が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西富山駅",
+    110119598
+   ],
+   [
+    "富山市",
+    112198029
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%B1%B1%E5%B8%82",
+    "revision": 112198029,
+    "revision_time": "2026-12-18T08:20:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古墳時代",
+     "歴史 / 平安時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 南北朝時代",
+     "歴史 / 室町時代",
+     "歴史 / 安土桃山時代",
+     "歴史 / 江戸時代",
+     "歴史 / 明治時代",
+     "歴史 / 戦前",
+     "歴史 / 戦後"
+    ],
+    "qid": "Q204266",
+    "chars": 6137
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "水田地帯と住宅地に囲まれた駅の歴史",
+     "quotes": [
+      "水田地帯の中を通る道路沿いに住宅地が広がる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西富山駅の周辺は、神通川下流域の水田地帯である。太田保の時代から農地として知られた地域である。",
+     "quotes": [
+      "水田地帯の中を通る道路沿いに住宅地が広がる。"
+     ]
+    }
+   }
+  ]
+ }
 }

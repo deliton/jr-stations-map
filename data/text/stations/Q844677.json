@@ -2,7 +2,7 @@
  "station_id": "Q844677",
  "name_ja": "倉敷駅",
  "town": "Q11657595",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -373,5 +373,121 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "倉敷駅",
+  "kana": "くらしきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは中世後期まで阿知の海と呼ばれる海域であった。宇喜多秀家の命により堤防が築かれて干拓が行われ、以来本土と陸続きとなっている。",
+   "en": "The area around the station was a sea area known as the Achi Sea until the late medieval period. On the orders of a Sengoku-era warlord, a seawall was built and land was reclaimed, and since then it has been connected to the mainland by land.",
+   "quotes": [
+    "中世後期までは島嶼の北端で、周囲は吉備の穴海の西部にあたる「阿知の海」と呼ばれる海域であった。",
+    "しかし、宇喜多秀家の命により家臣の岡利勝が指揮し、早島から当地のある島嶼を経て現在の倉敷市酒津付近まで堤防（通称・宇喜多堤）を築き干拓を行った。以来、本土と陸続きとなっている。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "倉敷駅は岡山県倉敷市にあるJR西日本の駅である。山陽本線と伯備線が乗り入れ、南口には駅ビルがあり、北口には高速バスが発着する。",
+   "en": "Kurashiki Station is a JR West station in Kurashiki, Okayama Prefecture. The Hakubi Line and San’yō Main Line run through it. The south exit has a station building, and highway buses depart and arrive at the north exit.",
+   "quotes": [
+    "倉敷駅（くらしきえき）は、岡山県倉敷市阿知一丁目にある、西日本旅客鉄道（JR西日本）の駅。",
+    "当駅の所属線である山陽本線と、伯備線が乗り入れ、接続駅となっている。",
+    "各地へと運行される高速バス（昼行 及び 夜行の長距離バス等）の大半と、イオン倉敷を経由する循環バスはこちら側に発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "減築",
+    "reading": null,
+    "term_en": "Building downsizing",
+    "ja": "駅ビルを8階建てから2階建てに縮小する工事を指す。",
+    "en": "Work that reduces the station building from eight floors to two.",
+    "quotes": [
+     "威容を誇っていた駅ビル「倉敷駅ビルショッピングセンター・ルブラン」「ホテル倉敷」は地上8階建てから2階建てに縮小する工事（減築）を行い、2015年3月に竣工し、その後、同年4月27日に駅ビル内に新たな商業ゾーンとして「サンステーションテラス倉敷」（さんすて倉敷）が開業した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1981,
+   "quote": "1981年（昭和56年）8月1日：3代目の現駅舎が竣工し、橋上駅になり北口ができる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "倉敷駅",
+    111990788
+   ],
+   [
+    "阿知",
+    99876114
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿知",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E7%9F%A5",
+    "revision": 99876114,
+    "revision_time": "2024-04-03T00:09:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E7%9F%A5&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11657595",
+    "chars": 273
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陽鉄道の開業と駅舎の変遷",
+     "quotes": [
+      "1891年（明治24年）",
+      "4月25日：山陽鉄道の駅として開業、旅客・貨物の取扱を開始。駅舎は木造平屋建てであった。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ペデストリアンデッキ",
+     "text": "歩行者専用の高架の通路で、駅前の市街地を結ぶものである。",
+     "quotes": [
+      "コの字に作られたペデストリアンデッキは市街地を結び、通行人が多く休日は旅行者も見受けられる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "橋上駅",
+     "text": "線路の上に駅舎が架けられた形式の駅である。",
+     "quotes": [
+      "3代目の現駅舎が竣工し、橋上駅になり北口ができる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

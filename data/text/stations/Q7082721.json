@@ -2,7 +2,7 @@
  "station_id": "Q7082721",
  "name_ja": "奥洞海駅",
  "town": "Q188806",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,118 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "奥洞海駅",
+  "kana": "おくどうかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "若松競艇場の開設と仮停車場の歴史",
+   "en": "Wakamatsu Boatrace Venue and the Temporary Stop's History",
+   "quotes": [
+    "1953年（昭和28年）11月6日：若松競艇場で開催される第1回全日本モーターボート選手権競走のための仮停車場として日本国有鉄道が開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "奥洞海駅は、1953年に若松競艇場で開催されるレースのための仮停車場として開設された。1962年に停車場となり、若松競艇場の最寄り駅である。",
+   "en": "Okudōkai Station opened in 1953 as a temporary station for races held at the Wakamatsu boatrace venue. It became a regular station in 1962 and is the nearest station to the Wakamatsu boatrace venue.",
+   "quotes": [
+    "1953年（昭和28年）11月6日：若松競艇場で開催される第1回全日本モーターボート選手権競走のための仮停車場として日本国有鉄道が開設。",
+    "1962年（昭和37年）11月1日：停車場化。",
+    "若松競艇場の最寄り駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "奥洞海駅は福岡県北九州市若松区赤岩町にあり、九州旅客鉄道（JR九州）筑豊本線（若松線）の駅である。2017年から無人化されている。",
+   "en": "Okudōkai Station is in Wakamatsu Ward, Kitakyūshū, Fukuoka Prefecture, and is a station on JR Kyushu's Chikuhō Main Line (Wakamatsu Line). Since 2017 it has been unstaffed.",
+   "quotes": [
+    "奥洞海駅（おくどうかいえき）は、福岡県北九州市若松区赤岩町にある、九州旅客鉄道（JR九州）筑豊本線（若松線）の駅である。駅番号はJE04。",
+    "2017年（平成29年）3月4日：若松駅 - 新入駅間（折尾駅を除く）の10駅と共に駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "仮停車場",
+    "reading": null,
+    "term_en": "temporary station",
+    "ja": "仮停車場とは、若松競艇場で開催される第1回全日本モーターボート選手権競走のために日本国有鉄道が開設した停車場である。",
+    "en": "A temporary station was a station that Japanese National Railways (JNR) opened for the first All Japan Motorboat Championship Race held at the Wakamatsu boatrace venue.",
+    "quotes": [
+     "1953年（昭和28年）11月6日：若松競艇場で開催される第1回全日本モーターボート選手権競走のための仮停車場として日本国有鉄道が開設。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "無人化",
+    "reading": null,
+    "term_en": "unstaffing",
+    "ja": "無人化とは、駅遠隔案内システム「ANSWER」の導入に伴い駅に駅員を置かなくなることである。",
+    "en": "Unstaffing means that stations no longer have station staff, following the introduction of the ANSWER remote station guidance system.",
+    "quotes": [
+     "2017年（平成29年）3月4日：若松駅 - 新入駅間（折尾駅を除く）の10駅と共に駅遠隔案内システム（Smart Support Station）「ANSWER」の導入に伴い無人化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奥洞海駅",
+    111761451
+   ],
+   [
+    "北九州市",
+    112226145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北九州市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82",
+    "revision": 112226145,
+    "revision_time": "2026-12-20T11:11:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革 / 古墳",
+     "歴史 / 沿革 / 近代以前",
+     "歴史 / 沿革 / 北九州市成立以前 - 明治・大正時代",
+     "歴史 / 沿革 / 昭和時代",
+     "歴史 / 沿革 / 北九州市成立以降 - 昭和時代"
+    ],
+    "qid": "Q188806",
+    "chars": 6123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "停車場化",
+     "text": "停車場化とは、駅が正式な停車場となることである。",
+     "quotes": [
+      "1962年（昭和37年）11月1日：停車場化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

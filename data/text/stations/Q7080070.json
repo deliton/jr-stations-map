@@ -2,7 +2,7 @@
  "station_id": "Q7080070",
  "name_ja": "小木ノ城駅",
  "town": "Q1204583",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -103,5 +103,77 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小木ノ城駅",
+  "kana": "おぎのじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元住民の請願により開設された駅",
+   "en": "Station opened at residents' request",
+   "quotes": [
+    "地元住民の請願により開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある出雲崎町は、近世に出雲崎と尼瀬の2つの町に分けられていた。",
+   "en": "Izumozaki Town, where the station is located, was divided in the early modern period into two towns, Izumozaki and one other town.",
+   "quotes": [
+    "近世には出雲崎・尼瀬の2つの町に分けられ、それぞれに名主（橘屋、京屋）が置かれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小木ノ城駅は出雲崎町にある、JR東日本越後線の駅である。駅周辺は出雲崎町小木地区の住宅地となっており、商店や保育園などがある。",
+   "en": "Oginojō Station is a station on the JR East Echigo Line in Izumozaki Town. The area around the station is a residential district of Izumozaki Town, with shops, nursery schools and so on.",
+   "quotes": [
+    "小木ノ城駅（おぎのじょうえき）は、新潟県三島郡出雲崎町大字小木にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "駅周辺は出雲崎町小木地区の住宅地となっており、商店や保育園などがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小木ノ城駅",
+    110363627
+   ],
+   [
+    "出雲崎町",
+    112197984
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲崎町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B4%8E%E7%94%BA",
+    "revision": 112197984,
+    "revision_time": "2026-12-18T08:17:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B4%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 市町村合併"
+    ],
+    "qid": "Q1204583",
+    "chars": 552
+   }
+  ],
+  "dropped": []
+ }
 }

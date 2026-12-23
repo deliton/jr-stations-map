@@ -2,7 +2,7 @@
  "station_id": "Q4783839",
  "name_ja": "新木駅",
  "town": "Q243859",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,5 +231,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新木駅",
+  "kana": "あらきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南口駅前の宅地造成",
+   "en": "Housing development at the south exit",
+   "quotes": [
+    "区画整理事業の対象となった南口駅前は宅地造成が進み、沿線人口も増加している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "新木村は1889年の町村制施行で湖北村に含まれた地である。",
+   "en": "Araki was a place included in Kohoku Village when the town and village system took effect in 1889.",
+   "quotes": [
+    "1889年（明治22年）4月1日 - 町村制施行により南相馬郡我孫子町、湖北村、布佐町が誕生。",
+    "湖北村 ← 中里村、中峠村、新木村、古戸村、日秀村、中里村新田、新木村下、中峠村下、日秀村新田"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新木駅は千葉県我孫子市新木にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。",
+   "en": "Araki Station is a station in Abiko, Chiba Prefecture, on JR East's Narita Line (Abiko Branch).",
+   "quotes": [
+    "新木駅（あらきえき）は、千葉県我孫子市新木にある、東日本旅客鉄道（JR東日本）成田線（我孫子支線）の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2017,
+   "quote": "1月24日：橋上駅舎の完全供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新木駅",
+    111924166
+   ],
+   [
+    "我孫子市",
+    111860818
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "我孫子市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82",
+    "revision": 111860818,
+    "revision_time": "2026-11-22T07:47:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%88%91%E5%AD%AB%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 自治体としての歴史"
+    ],
+    "qid": "Q243859",
+    "chars": 1556
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q6455082",
  "name_ja": "高知商業前駅",
  "town": "Q200251",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,7 @@
   {
    "year": 1986,
    "ja": "日本国有鉄道の高知商業前臨時乗降場として開設される。無人駅である。",
-   "en": "It opens as a temporary halt of the Japanese National Railways, Kōchi-Shōgyō-Mae. It is an unstaffed station.",
+   "en": "Opens as the Kōchi-Shōgyō-Mae temporary platform of JNR. It is an unstaffed station.",
    "quote": "1986年（昭和61年）11月1日：日本国有鉄道の高知商業前臨時乗降場として開設。無人駅。",
    "source": "S1"
   },
@@ -96,5 +96,89 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高知商業前駅",
+  "kana": "こうちしょうぎょうまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本最古の路面電車と鉄道開業の地",
+   "en": "Japan's oldest tram and birthplace of the railway",
+   "quotes": [
+    "1904年（明治37年）5月2日 - 土佐電気鉄道が開業（現存する日本最古の路面電車）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "高知商業前駅は、高知県高知市長尾山町にあるJR四国土讃線の駅である。駅番号はK04である。",
+   "en": "Kōchi-Shōgyō-Mae Station is a station on the Dosan Line operated by JR Shikoku, located in Kōchi, Kōchi Prefecture. Its station number is K04.",
+   "quotes": [
+    "高知商業前駅（こうちしょうぎょうまええき）は、高知県高知市長尾山町にある、四国旅客鉄道（JR四国）土讃線の駅である。駅番号はK04。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高知商業前駅",
+    110682182
+   ],
+   [
+    "高知市",
+    112225938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高知市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E7%9F%A5%E5%B8%82",
+    "revision": 112225938,
+    "revision_time": "2026-12-20T10:53:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E7%9F%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q200251",
+    "chars": 2755
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高知市は明治時代に市制が施行された地である。大正時代には鉄道の開業が相次ぎ、土讃線が高知駅まで延びた。",
+     "quotes": [
+      "1889年（明治22年）4月1日 - 土佐郡直轄であった上街、高知街、南街、北街が市制施行。高知市となる。当時の面積は2.80 km2、人口は21,823人 （人口密度7,794人/km2）であった。",
+      "1924年（大正13年）11月15日 - 日下駅〜高知駅間の鉄道（現在の土讃線）が開業し、須崎駅と結ばれる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "臨時乗降場",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

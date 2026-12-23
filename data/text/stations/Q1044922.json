@@ -2,7 +2,7 @@
  "station_id": "Q1044922",
  "name_ja": "発寒駅",
  "town": "Q11579030",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -182,5 +182,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "発寒駅",
+  "kana": "はっさむえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "発寒駅は札幌市西区にある北海道旅客鉄道（JR北海道）函館本線の駅である。駅周辺は工場が林立する工業地帯で、2000年代後半以降は大型商業施設の開業などで姿が変化してきている。",
+   "en": "Hassamu Station is a station on the Hakodate Main Line operated by JR Hokkaido, in Nishi Ward, Sapporo. The area around the station is an industrial zone where factories stand closely together, and since the late 2000s its appearance has been changing as large commercial facilities have opened.",
+   "quotes": [
+    "発寒駅（はっさむえき）は、北海道札幌市西区発寒9条13丁目にある、北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "工業地帯の中にあり、周辺には工場が林立しているが、2000年代後半以降は大型商業施設「イオンモール札幌発寒」の開業や、大規模マンション「パークスクエア札幌発寒」（住友不動産が分譲）の完成など、駅周辺の姿は変化してきている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "発寒駅",
+    112186242
+   ],
+   [
+    "発寒",
+    111054408
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "発寒",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BA%E5%AF%92",
+    "revision": 111054408,
+    "revision_time": "2026-09-17T21:21:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BA%E5%AF%92&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11579030",
+    "chars": 1130
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "牧場や畑が広がる地と発寒駅の開設",
+     "quotes": [
+      "もともと、この地一帯は牧場や畑が広がっていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "発寒は1876年に屯田兵32戸が入り、琴似屯田兵村の分村として開拓が始まった地である。周辺は工業地帯である。",
+     "quotes": [
+      "1876年（昭和51年）：発寒に屯田兵32戸が入る。琴似屯田兵村の分村として開拓が始まったため、在住武士、屯田兵、さらには自移民の手により開拓された。",
+      "工業地帯の中にあり、周辺には工場が林立しているが、2000年代後半以降は大型商業施設「イオンモール札幌発寒」の開業や、大規模マンション「パークスクエア札幌発寒」（住友不動産が分譲）の完成など、駅周辺の姿は変化してきている。"
+     ]
+    }
+   }
+  ]
+ }
 }

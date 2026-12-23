@@ -2,7 +2,7 @@
  "town_id": "Q1205954",
  "name_ja": "海陽町",
  "name_en": "Kaiyō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -57,7 +57,7 @@
   {
    "year": 2006,
    "ja": "海陽町は海南町、海部町、宍喰町の合併により発足する。",
-   "en": "Kaiyō-chō is formed by the merger of Kainan Town and two other towns.",
+   "en": "Kaiyō is formed through the merger of Kainan and two other towns.",
    "quote": "2006年（平成18年）3月31日 - 海南町、海部町、宍喰町が合併し海陽町が発足。同時に町章を制定する。徳島県立海南高等学校、徳島県立宍喰商業高等学校が閉校。",
    "source": "S2"
   }
@@ -70,7 +70,9 @@
     "1445年東大寺伝来史料「兵庫北関入船納帳」によれば海部船籍の船の兵庫への入港数は「四国一」、全体で見ても10位である。",
     "そして、海部と宍喰、つまり現海陽町だけで、1445年、兵庫北関通過の阿波産木材の約半数になるのである。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1575年に長宗我部元親の侵攻により海部城が落城した。城主が讃岐に出征中で戦力が不在だったため、無血開城となった。",
@@ -79,15 +81,19 @@
     "1575年長宗我部元親が陸路に侵入し、瓦を使っていた県内三城の内の一つ「海部城」が落城した。",
     "城主が姻族の加勢のため讃岐に出征中で、戦力不在のため無血開城だった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1352年に海部但馬守が細川顕氏により、山城国久世荘の乱暴人を排除するよう命じられた。",
-   "en": "In 1352, Akiuji ordered a local samurai to remove ruffians from the Kuse estate in a province near the capital.",
+   "en": "In 1352, a provincial official was ordered by Akiuji to drive ruffians out of a manor in a nearby province.",
    "quotes": [
     "海部但馬守は1352（正平7）年に細川顕氏（あきうじ）によって、山城国久世荘の乱暴人を排除するよう命じられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "大里古墳は県南最大の横穴式円墳である。",
@@ -95,9 +101,26 @@
    "quotes": [
     "大里古墳（地図 - Google マップ）は県南最大の横穴式円墳。県指定史跡。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "海部船の兵庫入港数",
+    "海部船と木材の輸送",
+    "海部城の無血開城",
+    "海部但馬守への命令",
+    "大里古墳の規模"
+   ]
+  }
+ ],
+ "retranslated": 2
 }

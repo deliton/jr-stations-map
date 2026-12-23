@@ -2,7 +2,7 @@
  "station_id": "Q7635304",
  "name_ja": "水原駅",
  "town": "Q390466",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -303,5 +303,78 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "水原駅",
+  "kana": "すいばらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信越線支線として開設された後、羽越本線へ改称",
+   "en": "Opened as a branch of an earlier line, later renamed the Uetsu Main Line",
+   "quotes": [
+    "1912年（大正元年）9月2日：信越線支線・新津 - 新発田間開業の際に開設。",
+    "1925年（大正14年）11月20日：羽越線を羽越本線に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "水原には明治初頭に越後府から水原県が置かれ、近隣の行政の中心地となっていた。駅の周辺は旧北蒲原郡水原町の中心地にあたる。",
+   "en": "In the early Meiji period, Suibara Prefecture was set up by the Echigo provincial government, and Suibara became the administrative center of the surrounding area. The area around the station is the center of the former Suibara Town.",
+   "quotes": [
+    "水原には明治初頭に越後府→水原県が置かれ、近隣の行政の中心地となっていた。",
+    "旧北蒲原郡水原町の中心地にあたる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "水原駅は新潟県阿賀野市下条町にあるJR東日本羽越本線の駅である。周辺に広がる市街地は阿賀野市の中心地である。",
+   "en": "Suibara Station is a station on the JR East Uetsu Main Line in Gejō Town, Agano, Niigata Prefecture. The built-up area spreading around the station is the center of Agano.",
+   "quotes": [
+    "水原駅（すいばらえき）は、新潟県阿賀野市下条町（げじょうちょう）にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "周辺に広がる市街地は阿賀野市の中心地。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "水原駅",
+    109715369
+   ],
+   [
+    "阿賀野市",
+    112197917
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "阿賀野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82",
+    "revision": 112197917,
+    "revision_time": "2026-12-18T08:13:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%BF%E8%B3%80%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q390466",
+    "chars": 368
+   }
+  ],
+  "dropped": []
+ }
 }

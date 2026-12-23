@@ -2,7 +2,7 @@
  "station_id": "Q1038095",
  "name_ja": "立花駅",
  "town": "Q213318",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -377,5 +377,86 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "立花駅",
+  "kana": "たちばなえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "立花駅の周辺は、七松・水堂地区境界部分への新駅設置を立花村村会が鉄道省へ請願した地域である。1934年に新設開業し、同年の電気運転開始と同時に駅が開業した。",
+   "en": "The area around Tachibana Station is where the Tachibana village assembly petitioned the Railway Ministry for a new station at the boundary of two districts. It was newly opened in 1934, and the station opened at the same time electric train operation began that year.",
+   "quotes": [
+    "1932年（昭和7年）7月：前年の電化計画発表を受け、七松・水堂地区境界部分への新駅設置を、立花村村会が鉄道省へ請願。",
+    "1934年（昭和9年）7月20日：国有鉄道東海道本線の神崎駅（現在の尼崎駅） - 西ノ宮駅（現在の西宮駅）間に新設開業（吹田駅 - 須磨駅間電気運転開始と同時、隣の甲子園口駅も同日に開業）。旅客および荷物扱いのみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "立花駅は兵庫県尼崎市にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。尼崎市役所の最寄り駅である。",
+   "en": "Tachibana Station is a station on the Tōkaidō Main Line, operated by JR West, in Amagasaki, Hyōgo Prefecture. It is the nearest station to Amagasaki City Hall.",
+   "quotes": [
+    "立花駅（たちばなえき）は、兵庫県尼崎市立花町一丁目にある、西日本旅客鉄道（JR西日本）東海道本線の駅である。",
+    "尼崎市役所の最寄り駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1970,
+   "quote": "1970年（昭和45年）10月：現在の橋上駅舎に改築（2代目）。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "立花駅",
+    110804762
+   ],
+   [
+    "尼崎市",
+    112228657
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "尼崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BC%E5%B4%8E%E5%B8%82",
+    "revision": 112228657,
+    "revision_time": "2026-12-20T14:50:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BC%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 難波七姓",
+     "歴史 / 年表",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q213318",
+    "chars": 3042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新駅設置と駅前開発の歴史",
+     "quotes": [
+      "11月：橘土地区画整理組合が認可。駅前開発に着手。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

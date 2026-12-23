@@ -2,7 +2,7 @@
  "town_id": "Q841316",
  "name_ja": "下松市",
  "name_en": "Kudamatsu",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -68,7 +68,9 @@
    "quotes": [
     "1945年(昭和20年) - 下松空襲。太平洋戦争でアメリカ軍が行った無差別爆撃で250人以上の死傷者を出した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "下松空襲と死傷者",
+   "title_en": "Air raid on the city and casualties"
   },
   {
    "ja": "推古天皇3年に鷲頭庄青柳浦の松の木に大星が降りてきて7日7晩輝き続けたとされ、これが地名の由来の一説である。",
@@ -77,7 +79,9 @@
     "推古天皇3年（595年）、鷲頭庄青柳浦の松の木に大星（北辰星ともいわれる）が降りてきて7日7晩輝き続け、「この地に百済の王子がやって来る」とのお告げがあった。",
     "松に星が降ったことから「くだまつ（下松）」と言われる、との説がある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "百済と交易する港の意味の「百済津」に由来するという説がある。",
@@ -85,9 +89,19 @@
    "quotes": [
     "他に、百済と交易する港の意味の「百済津」（くだらつ）に由来するという説もある。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "百済津に由来する説",
+   "title_en": "Theory deriving from a port name"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "青柳浦の大星伝承"
+  }
+ ]
 }

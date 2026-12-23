@@ -2,7 +2,7 @@
  "station_id": "Q5654093",
  "name_ja": "原水駅",
  "town": "Q1156423",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,7 +114,7 @@
   {
    "year": 1920,
    "ja": "原水駅が三里木 - 肥後大津間に新設開業する",
-   "en": "Haramizu Station opens as a new station between Sanrigi and Higo-Ōzu.",
+   "en": "Haramizu Station will open as a new station between two neighboring stations.",
    "quote": "1920年（大正9年）7月25日：鉄道省（後に日本国有鉄道）宮地軽便線の三里木 - 肥後大津間に新設開業。",
    "source": "S1"
   },
@@ -194,5 +194,108 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "原水駅",
+  "kana": "はらみずえき"
+ },
+ "story": {
+  "title": {
+   "ja": "1920年に開業した原水駅",
+   "en": "Haramizu Station, opened in 1920",
+   "quotes": [
+    "1920年（大正9年）7月25日：鉄道省（後に日本国有鉄道）宮地軽便線の三里木 - 肥後大津間に新設開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "原水駅の周りは、1889年の町村制施行で発足した原水村の地域である。1955年に津田村・原水村・白水村が対等合併して菊陽村が発足した。",
+   "en": "The area around Haramizu Station is the former Haramizu Village, which was established when the town and village system was introduced in 1889. In 1955, Haramizu and other villages merged as equals to form Kikuyō Village.",
+   "quotes": [
+    "1889年4月1日 町村制施行により、現在の町域にあたる以下の町村が発足。",
+    "合志郡津田村・原水村",
+    "1955年4月1日 津田村・原水村・白水村が対等合併し、菊陽村が発足。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "原水駅は熊本県菊池郡菊陽町にある、九州旅客鉄道（JR九州）豊肥本線の駅である。駅周辺は道路に沿って住宅や商店が並んでいる他は、田畑の広がる地域である。",
+   "en": "Haramizu Station is in Kikuyō, Kumamoto Prefecture. It is a station on the Hōhi Main Line operated by JR Kyushu. Besides houses and shops lining the roads around the station, the area is farmland spreading out.",
+   "quotes": [
+    "原水駅（はらみずえき）は、熊本県菊池郡菊陽町大字原水にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "道路に沿って住宅や商店が並んでいる他は、田畑の広がる地域である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "不交付団体",
+    "reading": null,
+    "term_en": "non-grant municipality",
+    "ja": "地方交付税（普通交付税）を受け取らずに財政運営できる団体である。",
+    "en": "A local government that runs its finances without receiving local allocation tax grants (ordinary allocation tax).",
+    "quotes": [
+     "税収の増加により、地方交付税（普通交付税）を受け取らずに財政運営できる不交付団体となった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "JASM",
+    "reading": null,
+    "term_en": "JASM",
+    "ja": "台湾積体電路製造（TSMC）の子会社であるJapan Advanced Semiconductor Manufacturing（JASM）である。",
+    "en": "A subsidiary of TSMC, Japan Advanced Semiconductor Manufacturing (JASM).",
+    "quotes": [
+     "台湾積体電路製造（TSMC）の子会社であるJapan Advanced Semiconductor Manufacturing（JASM）が建設開始。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "原水駅",
+    110361829
+   ],
+   [
+    "菊陽町",
+    112228145
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "菊陽町",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E9%99%BD%E7%94%BA",
+    "revision": 112228145,
+    "revision_time": "2026-12-20T14:06:56Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%8F%8A%E9%99%BD%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町の歴史（近現代）",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1156423",
+    "chars": 767
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Haramizu Station is a station on the Hōhi Main Line, operated by JR Kyushu, in Kikuyō Town, Kumamoto Prefecture. Apart from houses and shops lining the road, the area around the station is fields."
+   }
+  ]
+ },
+ "retranslated": 2
 }

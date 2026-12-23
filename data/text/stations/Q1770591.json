@@ -2,7 +2,7 @@
  "station_id": "Q1770591",
  "name_ja": "上牧駅",
  "town": "Q1345518",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,87 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上牧駅",
+  "kana": "かみもくえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "上牧駅は群馬県利根郡みなかみ町上牧にある、東日本旅客鉄道（JR東日本）上越線の駅である。駅舎は新駅舎に改築されたものである。",
+   "en": "Kamimoku Station is a station on the Jōetsu Line operated by JR East in Minakami, Gunma Prefecture. The station building has been rebuilt as a new station building.",
+   "quotes": [
+    "上牧駅（かみもくえき）は、群馬県利根郡みなかみ町上牧にある、東日本旅客鉄道（JR東日本）上越線の駅である。",
+    "新駅舎に改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2009,
+   "quote": "新駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上牧駅 (群馬県)",
+    109956828
+   ],
+   [
+    "みなかみ町",
+    111874021
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "みなかみ町",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA",
+    "revision": 111874021,
+    "revision_time": "2026-11-23T07:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%BF%E3%81%AA%E3%81%8B%E3%81%BF%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q1345518",
+    "chars": 2803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "quote not in source",
+    "item": {
+     "text": "上越線の開通と交通路の変遷",
+     "quotes": [
+      "1893年（明治26年） - 官設鉄道（後の国鉄）の信越本線、高崎駅 - 直江津駅間が開通。関東と新潟（北陸・羽越方面を含む）の主要交通路が転移し、三国街道の交通量は激減。",
+      "1931年（昭和6年） - 9月1日、水上駅 - 越後湯沢駅間の開業で上越線全線開通、再び関東と新潟を結ぶ主要ルートが現みなかみ町域を通る。湯檜曽駅・土合信号所（1936年に土合駅へ昇格、共に水上村）が開業。清水トンネルが長大なため、水上駅 - 石打駅間が当初から直流電化され、水上駅には機関区が置かれて温泉と共に後の発展の礎を築く。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "みなかみ町域は三国街道が関東と越後を結ぶ重要な交通路となった地域である。1893年に信越本線が開通すると三国街道の交通量は激減し、1931年に上越線が全線開通して再び関東と新潟を結ぶ主要ルートが町域を通るようになった。",
+     "quotes": [
+      "1631年（寛永8年） - 三国街道の猿ヶ京宿に関所が設置。三国街道では旧月夜野町内に2つ、旧新治村内に7つの宿場が置かれ、参勤交代を含め関東と越後（佐渡国を含む）を結ぶ重要な交通路となる。一方、水上経由の清水峠は江戸幕府により通行が止められる。",
+      "1893年（明治26年） - 官設鉄道（後の国鉄）の信越本線、高崎駅 - 直江津駅間が開通。関東と新潟（北陸・羽越方面を含む）の主要交通路が転移し、三国街道の交通量は激減。",
+      "1931年（昭和6年） - 9月1日、水上駅 - 越後湯沢駅間の開業で上越線全線開通、再び関東と新潟を結ぶ主要ルートが現みなかみ町域を通る。湯檜曽駅・土合信号所（1936年に土合駅へ昇格、共に水上村）が開業。清水トンネルが長大なため、水上駅 - 石打駅間が当初から直流電化され、水上駅には機関区が置かれて温泉と共に後の発展の礎を築く。"
+     ]
+    }
+   }
+  ]
+ }
 }

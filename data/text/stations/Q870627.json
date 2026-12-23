@@ -2,7 +2,7 @@
  "station_id": "Q870627",
  "name_ja": "西焼津駅",
  "town": "Q696783",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -113,5 +113,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西焼津駅",
+  "kana": "にしやいづえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "焼津市は江戸時代には田中藩の治下に置かれ、1705年には鰹節の製造が既に行われていた。",
+   "en": "Yaizu was under the rule of a feudal domain in the Edo period, and dried bonito flakes were already being produced in 1705.",
+   "quotes": [
+    "江戸時代には田中藩の治下に置かれる。",
+    "1705年（宝永2年）：古文書によれば、鰹節の製造が既に行われていた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西焼津駅は静岡県焼津市にあり、東海旅客鉄道（JR東海）東海道本線の駅である。",
+   "en": "Nishi-Yaizu Station is in Yaizu, Shizuoka Prefecture, and is a station on the Tōkaidō Main Line operated by JR Central.",
+   "quotes": [
+    "西焼津駅（にしやいづえき）は、静岡県焼津市西焼津にある、東海旅客鉄道（JR東海）東海道本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西焼津駅",
+    109921661
+   ],
+   [
+    "焼津市",
+    112200407
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "焼津市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%84%BC%E6%B4%A5%E5%B8%82",
+    "revision": 112200407,
+    "revision_time": "2026-12-18T11:37:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%84%BC%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 近現代",
+     "歴史 / 現代",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q696783",
+    "chars": 3657
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鰹節と漁業の町・焼津の歴史",
+     "quotes": [
+      "鰹節の焼津節が土佐節を抜き、東京鰹節相場の首位を確保する。",
+      "1903年（明治36年）：焼津漁業組合を設立。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

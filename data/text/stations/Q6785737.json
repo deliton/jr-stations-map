@@ -2,7 +2,7 @@
  "station_id": "Q6785737",
  "name_ja": "鱒浦駅",
  "town": "Q305640",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -177,5 +177,115 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鱒浦駅",
+  "kana": "ますうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "漁業の小さな集落と丘の上の住宅街",
+   "en": "Fishing village and hilltop residential area",
+   "quotes": [
+    "駅周辺は漁業の小さな集落やドライブインしかないが、丘の上に住宅街が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鱒浦駅の周辺は、1966年から1996年まで附近に海水浴場が開設され利用客で賑わっていた場所である。",
+   "en": "The area around Masuura Station was busy with visitors from 1966 to 1996, when a swimming beach was opened nearby.",
+   "quotes": [
+    "1966年（昭和41年）から1996年（平成8年）まで附近に海水浴場が開設され利用客で賑わっていた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鱒浦駅は北海道網走市にあるJR北海道釧網本線の駅である。2015年1月5日に駅舎改築工事が完了している。駅周辺は漁業の小さな集落やドライブインしかないが、丘の上に住宅街が広がる。",
+   "en": "Masuura Station is a station on the Senmō Main Line operated by JR Hokkaido in Abashiri, Hokkaido. The station building renovation work has been completed as of January 5, 2015. Around the station there is only a small fishing village and a drive-in, but a residential area spreads across the hill above.",
+   "quotes": [
+    "鱒浦駅（ますうらえき）は、北海道網走市字鱒浦104-1にある北海道旅客鉄道（JR北海道）釧網本線の駅である。",
+    "2015年（平成27年）1月5日：駅舎改築工事完了。",
+    "駅周辺は漁業の小さな集落やドライブインしかないが、丘の上に住宅街が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ウィルタ",
+    "reading": null,
+    "term_en": "Uilta people",
+    "ja": "ウィルタは樺太の先住民族である。",
+    "en": "The Uilta are an indigenous people of Sakhalin.",
+    "quotes": [
+     "ウィルタは樺太の先住民族でアイヌからは「オロッコ」と呼ばれ、ニヴフは「ギリヤーク」とも呼ばれていたが、それぞれ独自の言語を持っており、アイヌとも近い関係にあった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "トビニタイ文化",
+    "reading": null,
+    "term_en": "Okhotsk-Satsumon fusion culture",
+    "ja": "オホーツク文化と擦文文化の両方の文化が融合して生まれた文化である。",
+    "en": "A culture born from the fusion of the Okhotsk culture and the Satsumon culture.",
+    "quotes": [
+     "オホーツク文化後期（9世紀から13世紀ころ）になると擦文文化の影響を受け、両方の文化が融合したトビニタイ文化が生まれ、それまでの海岸居住に留まらず、内陸部への居住も見られるようになった。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "パタラ",
+    "reading": null,
+    "term_en": "Patara",
+    "ja": "流氷パタラのパタラはウィルタ語に由来し、「お嬢さん」の意味がある。",
+    "en": "Patara, as in drift-ice patara, derives from the Uilta language and means \"young lady.\"",
+    "quotes": [
+     "ミス網走といえる網走市の「流氷パタラ」のパタラとは、ウィルタ語に由来しており、「お嬢さん」の意味がある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2015,
+   "quote": "2015年（平成27年）1月5日：駅舎改築工事完了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鱒浦駅",
+    111900301
+   ],
+   [
+    "網走市",
+    112179266
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "網走市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B6%B2%E8%B5%B0%E5%B8%82",
+    "revision": 112179266,
+    "revision_time": "2026-12-16T23:47:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B6%B2%E8%B5%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q305640",
+    "chars": 4526
+   }
+  ],
+  "dropped": []
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5360294",
  "name_ja": "中山香駅",
  "town": "Q850359",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中山香駅",
+  "kana": "なかやまがえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧山香町の中心部",
+   "en": "Center of a Former Town",
+   "quotes": [
+    "旧山香町の中心部にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "中山香駅は、大分県杵築市山香町にある日豊本線の駅である。今の駅舎は2007年に落成した2代目であり、2012年からICカード「SUGOCA」が利用可能である。",
+   "en": "Naka-Yamaga Station is a station on the Nippō Main Line in Kitsuki, Ōita Prefecture, in a former town that is now part of the city. The current station building is the second one, completed in 2007. The SUGOCA IC card has been usable here since 2012.",
+   "quotes": [
+    "中山香駅（なかやまがえき）は、大分県杵築市山香町大字野原字宮ノ原にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "2007年（平成19年）9月1日：2代目駅舎落成式。",
+    "2012年（平成24年）12月1日：ICカード「SUGOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2007,
+   "quote": "2007年（平成19年）9月1日：2代目駅舎落成式。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中山香駅",
+    110398926
+   ],
+   [
+    "杵築市",
+    112228351
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "杵築市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B5%E7%AF%89%E5%B8%82",
+    "revision": 112228351,
+    "revision_time": "2026-12-20T14:23:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B5%E7%AF%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q850359",
+    "chars": 749
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、1910年に駅が開業し、1938年に中山香村が中山香町となった地域である。",
+     "quotes": [
+      "1910年（明治43年）12月15日：豊州線宇佐駅 - 当駅間開通に伴い、開業。",
+      "1938年10月1日 【町制施行】中山香村 → 中山香町"
+     ]
+    }
+   }
+  ]
+ }
 }

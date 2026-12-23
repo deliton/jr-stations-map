@@ -2,7 +2,7 @@
  "station_id": "Q8054662",
  "name_ja": "横倉駅",
  "town": "Q1204286",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -205,5 +205,88 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "横倉駅",
+  "kana": "よこくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "花の駅として知られる横倉駅の歴史",
+   "en": "The History of Yokokura Station, Known as a Station of Flowers",
+   "quotes": [
+    "しかし、2011年（平成23年）3月12日の長野県北部地震により駅舎が傾き、花壇が復旧工事の資材置き場に使われるなどしたことから一旦は花畑がなくなり、駅舎復旧後に再度の花畑の育成の取り組みが行われている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2011,
+   "quote": "8月22日：新駅舎の落成式を挙行。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "横倉駅 (長野県)",
+    106785412
+   ],
+   [
+    "栄村",
+    112198799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "栄村",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A0%84%E6%9D%91",
+    "revision": 112198799,
+    "revision_time": "2026-12-18T09:12:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A0%84%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 縄文時代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1204286",
+    "chars": 980
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "横倉駅は、1925年に飯山鉄道の駅として開業した。1944年に国鉄の駅となり、1982年に駅員無配置駅となった。駅員の委託を受けた駅長が駅周辺に花壇を造り花を育てたことから「花の駅」として知られるようになった。",
+     "quotes": [
+      "1925年（大正14年）11月19日に開業した際に合わせて開設された。",
+      "1944年（昭和19年）6月1日に国鉄の駅となった。",
+      "その後この駅長が駅周辺に花壇を造り花を育てて、「花の駅」として知られるようになった。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "横倉駅は長野県下水内郡栄村にあり、東日本旅客鉄道の飯山線の駅である。2011年の長野県北部地震で被害を受けた後に建て替えられた新駅舎が使われている。",
+     "quotes": [
+      "横倉駅（よこくらえき）は、長野県下水内郡栄村大字北信にある、東日本旅客鉄道（JR東日本）飯山線の駅である。",
+      "2011年（平成23年）8月22日に新駅舎の落成式が行われた。"
+     ]
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1137082",
  "name_ja": "天童駅",
  "town": "Q385779",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -365,6 +365,111 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Tendō was the site where a warrior established a residence in the Nanboku-chō period. In 1831, the domain lord Oda Nobuyoshi entered Tendō, and a domain based in Tendō was established."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "天童駅",
+  "kana": "てんどうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "天童駅開業と天童の歴史",
+   "en": "Opening of Tendō Station and the History of Tendō",
+   "quotes": [
+    "1901年（明治34年）8月23日 - 天童駅開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "天童は南北朝時代に北畠天童丸が居を構えた地である。1831年には藩主の織田信美が天童に入り、天童織田藩が成立した。",
+   "en": null,
+   "quotes": [
+    "南北朝時代 、北畠天童丸が居を構えた。文中年間に去る。",
+    "1831年 - 藩主の織田信美が天童に入り、天童織田藩が成立。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "天童駅は山形県天童市にある、JR東日本奥羽本線（山形線）の駅である。山形新幹線の停車駅でもある。",
+   "en": "Tendō Station is in Tendō, Yamagata Prefecture, and is a station on the Ōu Main Line operated by JR East, including the Yamagata section of the line. It is also a stop for the Shinkansen line to Yamagata.",
+   "quotes": [
+    "天童駅（てんどうえき）は、山形県天童市本町にある、東日本旅客鉄道（JR東日本）奥羽本線（山形線）の駅である。",
+    "山形新幹線の停車駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "天童駅",
+    110591224
+   ],
+   [
+    "天童市",
+    112197068
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "天童市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%AB%A5%E5%B8%82",
+    "revision": 112197068,
+    "revision_time": "2026-12-18T07:11:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A9%E7%AB%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市町村合併の経緯"
+    ],
+    "qid": "Q385779",
+    "chars": 800
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "JR東日本",
+     "text": "東日本旅客鉄道の略称である。",
+     "quotes": [
+      "天童駅（てんどうえき）は、山形県天童市本町にある、東日本旅客鉄道（JR東日本）奥羽本線（山形線）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1992,
+     "quote": "4月23日：駅ビル「ターミナルビルPALTE」がオープン。"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "Tendō was the site where a person of the Nanboku-chō period built a residence. In 1831, a lord entered Tendō, and a domain based there was established."
+   }
+  ]
+ },
+ "retranslated": 2
 }

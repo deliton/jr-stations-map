@@ -2,7 +2,7 @@
  "station_id": "Q5297389",
  "name_ja": "市来駅",
  "town": "Q15725",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -207,7 +207,7 @@
   {
    "year": 2004,
    "ja": "当時の市来町が駅の出札業務を受託し、簡易委託駅となる。",
-   "en": "Ichiki Town takes over the station's ticketing duties, and it becomes a simple entrusted station.",
+   "en": "At the time, the town takes over the station's ticket-office work, and the station becomes a simplified consignment station.",
    "quote": "12月：当時の市来町が駅の出札業務を受託し、簡易委託駅となる。",
    "source": "S1"
   },
@@ -249,5 +249,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "市来駅",
+  "kana": "いちきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市場の栄えた村から市来町へ",
+   "en": "From a village that prospered as a market, to the town.",
+   "quotes": [
+    "「市」は市場、「来」は村を意味し、文字通り「市場の栄えた村」であった。",
+    "その後、1930年に西市来村が町制施行して市来町になったため、駅名も「市来駅」に改称された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "市来は古くは市村や市来院と呼ばれ、市場の栄えた村であった。1930年には西市来村が市来町となり、駅名も市来駅に改称された。",
+   "en": "Ichiki was once called Ichiku or Ichikuin, and was a village where the market prospered. In 1930 a neighboring village became Ichiki Town, and the station was also renamed Ichiki Station.",
+   "quotes": [
+    "「市来」は古くは「市村（いちく）」や「市来院（いちくいん）」と呼ばれていた。",
+    "「市」は市場、「来」は村を意味し、文字通り「市場の栄えた村」であった。",
+    "その後、1930年に西市来村が町制施行して市来町になったため、駅名も「市来駅」に改称された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "市来駅は鹿児島県いちき串木野市にあり、JR九州鹿児島本線の駅である。旧・市来町の中心部に位置する。",
+   "en": "Ichiki Station is in Ichikikushikino, Kagoshima Prefecture, and is a station on the Kagoshima Main Line operated by JR Kyushu. It is located in the central area of the former Ichiki Town.",
+   "quotes": [
+    "市来駅（いちきえき）は、鹿児島県いちき串木野市大里にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "旧・市来町の中心部に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "市来駅",
+    111729408
+   ],
+   [
+    "いちき串木野市",
+    112228555
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "いちき串木野市",
+    "url": "https://ja.wikipedia.org/wiki/%E3%81%84%E3%81%A1%E3%81%8D%E4%B8%B2%E6%9C%A8%E9%87%8E%E5%B8%82",
+    "revision": 112228555,
+    "revision_time": "2026-12-20T14:42:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E3%81%84%E3%81%A1%E3%81%8D%E4%B8%B2%E6%9C%A8%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 市名の由来 / 市名決定の経緯",
+     "歴史 / 沿革 / 明治以降",
+     "歴史 / 沿革 / 平成の大合併 / 串木野市の動向",
+     "歴史 / 沿革 / 平成の大合併 / 市来町の動向",
+     "歴史 / 沿革 / 平成の大合併 / 串木野・市来合併協議会の設置から合併まで",
+     "歴史 / 沿革 / いちき串木野市発足後",
+     "出身の人物 / 歴史上の人物"
+    ],
+    "qid": "Q15725",
+    "chars": 1926
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From a Market Village to Ichiki Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

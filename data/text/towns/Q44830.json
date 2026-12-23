@@ -2,7 +2,7 @@
  "town_id": "Q44830",
  "name_ja": "栃木市",
  "name_en": "Tochigi",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,7 +295,9 @@
    "quotes": [
     "江戸時代には、栃木宿が設置されたこともあって、利根川水系の巴波川を利用した舟運により、江戸方面と今市・日光・足利など内陸方面とを結ぶ物資の集積所となり、商都として栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸時代の舟運と商都",
+   "title_en": "Edo-era boat transport and merchant city"
   },
   {
    "ja": "1591年に皆川広照が栃木城を本格的に構築し、皆川城は廃城となった。",
@@ -303,7 +305,9 @@
    "quotes": [
     "1591年（天正19年）：皆川広照が本格的に栃木城を構築する。皆川城は廃城となる。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "栃木城の構築と皆川城の廃城",
+   "title_en": "Tochigi Castle built, nearby castle abandoned"
   },
   {
    "ja": "1936年9月15日、新栃木駅構内で電車と貨物列車が正面衝突し、運転手・乗客など6人が死亡した。",
@@ -311,7 +315,9 @@
    "quotes": [
     "1936年（昭和11年）9月15日：新栃木駅構内で、電車と貨物列車が正面衝突。運転手・乗客など6人が死亡、5人が重傷を負った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "2015年9月の関東・東北豪雨では、市内各地で大規模な冠水が発生した。",
@@ -319,7 +325,9 @@
    "quotes": [
     "2015年（平成27年）9月9日-9月10日：平成27年9月関東・東北豪雨が発生。市内において初めて大雨特別警報が発表。市内各地において大規模な冠水が発生し、避難勧告がなされた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2015年関東・東北豪雨の冠水被害",
+   "title_en": "Flood damage from 2015 Kanto-Tohoku rain"
   }
  ],
  "dropped": [
@@ -334,5 +342,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "新栃木駅構内の正面衝突事故"
+  }
+ ]
 }

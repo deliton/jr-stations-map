@@ -2,7 +2,7 @@
  "station_id": "Q847972",
  "name_ja": "塚口駅",
  "town": "Q213318",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -430,5 +430,111 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "塚口駅",
+  "kana": "つかぐちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の開通と塚口駅の歴史",
+   "en": "Railway Opening and the History of Tsukaguchi Station",
+   "quotes": [
+    "1891年 尼崎市と伊丹市を結ぶ川辺馬車鉄道（のち摂津鉄道・阪鶴鉄道を経て、現・JR福知山線（JR宝塚線）、旧国鉄尼崎港支線）が開通し、尼ヶ崎駅（後の尼崎港駅）、大物駅、長洲駅、塚口駅が設置される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "塚口駅の周りには、かつて西に小規模な工場や牛舎などが、東に大規模な工場が存在するのみで、周辺に住宅はさほど多くなかった。1980年代以降、工場が閉鎖されて跡地にマンションが次々に建設されたことにより、住宅地に様変わりした。",
+   "en": "Around Tsukaguchi Station, there were only small factories and cattle sheds to the west and a large factory to the east, and few houses nearby. From the 1980s onward, as the factories closed and condominiums were built one after another on the former sites, the area was transformed into a residential district.",
+   "quotes": [
+    "かつては西に小規模な工場や牛舎などが、東に大規模な工場が存在するのみで、周辺に住宅はさほど多くなかったが、1980年代以降、工場が閉鎖されて跡地にマンションが次々に建設されたことにより、住宅地に様変わりした。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "塚口駅は兵庫県尼崎市にあるJR西日本福知山線の駅である。駅のすぐ東隣にはZUTTOCITYが広がり、駅ビル「ビエラ塚口」が開業している。",
+   "en": "Tsukaguchi Station is a station on the JR West Fukuchiyama Line in Amagasaki, Hyōgo Prefecture. Right next to the station on the east side, ZUTTOCITY spreads out, and a station building has opened.",
+   "quotes": [
+    "兵庫県尼崎市東塚口町一丁目にある、西日本旅客鉄道（JR西日本）福知山線の駅である。",
+    "駅のすぐ東隣には森永製菓塚口工場が存在したが、2013年6月に閉鎖された。その跡地を野村不動産・長谷工コーポレーション・JR西日本不動産開発の三者が大規模な再開発し、2016年4月9日に「ZUTTOCITY」としてまちびらきを行い、これに合わせて駅ビル「ビエラ塚口」が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "塚口駅 (JR西日本)",
+    109099478
+   ],
+   [
+    "尼崎市",
+    112228657
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "尼崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BC%E5%B4%8E%E5%B8%82",
+    "revision": 112228657,
+    "revision_time": "2026-12-20T14:50:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%BC%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 難波七姓",
+     "歴史 / 年表",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q213318",
+    "chars": 3042
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "ZUTTOCITY",
+     "text": "森永製菓塚口工場の跡地を再開発した地区で、2016年4月9日にまちびらきを行った。",
+     "quotes": [
+      "その跡地を野村不動産・長谷工コーポレーション・JR西日本不動産開発の三者が大規模な再開発し、2016年4月9日に「ZUTTOCITY」としてまちびらきを行い、これに合わせて駅ビル「ビエラ塚口」が開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "quote not in source",
+    "item": {
+     "term": "尼崎港線",
+     "text": "塚口駅から尼崎港方面へ分岐していた支線で、1984年に廃止された。",
+     "quotes": [
+      "1984年2月1日：貨物の取り扱いが廃止。尼崎港線が廃止される。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2016,
+     "quote": "その跡地を野村不動産・長谷工コーポレーション・JR西日本不動産開発の三者が大規模な再開発し、2016年4月9日に「ZUTTOCITY」としてまちびらきを行い、これに合わせて駅ビル「ビエラ塚口」が開業した。"
+    }
+   }
+  ]
+ }
 }

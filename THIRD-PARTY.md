@@ -7,7 +7,7 @@ The [PolyForm Strict License](LICENSE) covers the app's own code and design. It 
 | Where | What | Source | License |
 | --- | --- | --- | --- |
 | `data/*.json`, except the rows below | Stations, lines, codes and places | Wikidata | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| `data/admin.json`, `data/line_shapes.json`, `data/other_lines.json` | Municipalities, track geometry, other companies' lines | 国土数値情報（国土交通省）, processed | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `data/admin.json`, `data/line_shapes.json`, `data/line_tracks.json`, `data/station_pins.json`, `data/other_lines.json` | Municipalities, track geometry, other companies' lines | 国土数値情報（国土交通省）, processed | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `data/places.json` (rows with `source` `openstreetmap`), `data/station_places.json` | Food, viewpoints and the list of places near each station | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `data/photos.json`, `data/place_photos.json` | Links, authors and captions of photos. The image files are not in this repository | Wikimedia Commons | per photo, in each entry's `license` |
 | `data/text/`, except its README | Station and town texts, summarized and translated | Japanese Wikipedia, articles listed in each file | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) |
@@ -22,7 +22,7 @@ The [PolyForm Strict License](LICENSE) covers the app's own code and design. It 
 | Tables | License |
 | --- | --- |
 | `place`, `station_place`, `place_search` | ODbL 1.0 where they hold or are built with OpenStreetMap data, CC0 1.0 for the rows with `source` `wikidata` |
-| `line_shape`, `station_other_line`, and the prefecture and city of each `station` | CC BY 4.0 |
+| `line_shape`, `line_track`, `station_pin`, `station_other_line`, and the prefecture and city of each `station` | CC BY 4.0 |
 | Every text written from Wikipedia articles: `station_event`, `station_glossary_term`, `story`, `story_event`, `glossary_term`, `town`, `town_event`, `town_highlight`, and `about_ja` and `about_en` of `station` | CC BY-SA 4.0, with the articles in `text_source` |
 | `photo` | per photo, in its `license` column |
 | Everything else | the license [data/README.md](data/README.md) gives for its file, mostly CC0 1.0 |
@@ -31,10 +31,10 @@ Anyone may reuse this data under those licenses. The scripts that build it, in `
 
 ## Fonts
 
-| Files in `JRStationsMap/Resources/Fonts` | License |
+| Files in `JRStationsMap/Resources/Fonts` and `fonts` | License |
 | --- | --- |
 | Inter | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/Inter-OFL.txt) |
-| Noto Sans JP | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
+| Noto Sans JP, cut to the characters the app shows, and the complete files in `fonts/` it is cut from | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
 | Space Grotesk | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/SpaceGrotesk-OFL.txt) |
 
 ## Swift packages

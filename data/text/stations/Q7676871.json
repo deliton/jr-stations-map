@@ -2,7 +2,7 @@
  "station_id": "Q7676871",
  "name_ja": "多治見駅",
  "town": "Q819689",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -425,5 +425,107 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "多治見駅",
+  "kana": "たじみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "中央本線と太多線の接続駅",
+   "en": "Junction of the Chūō Main Line and Taita Line",
+   "quotes": [
+    "当駅の所属線である中央本線（中央西線）と、当駅を起点とする太多線との接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は、かつて土岐川南側の市役所を中心とした場所に市街地を形成していた地域である。",
+   "en": "The area around the station was once an urban area centered on the city hall on the south side of the river.",
+   "quotes": [
+    "かつては当駅からやや離れた土岐川南側の市役所を中心とした場所に市街地を形成していたが、北口界隈に多治見市役所駅北庁舎が完成し、再開発によって駅周辺に新たな市街地が形成されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "多治見駅は、岐阜県多治見市にあるJR東海とJR貨物の駅であり、中央本線と太多線が接続する。",
+   "en": "Tajimi Station is a JR Central and JR Freight station in Tajimi, Gifu Prefecture, where the Chūō Main Line and Taita Line connect.",
+   "quotes": [
+    "多治見駅（たじみえき）は、岐阜県多治見市音羽町二丁目にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）の駅である。",
+    "当駅の所属線である中央本線（中央西線）と、当駅を起点とする太多線との接続駅となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ベルマート",
+    "reading": null,
+    "term_en": "",
+    "ja": "ベルマートは、東海キヨスクが運営するコンビニエンスストアである。",
+    "en": "This convenience store chain is run by a railway station kiosk operator.",
+    "quotes": [
+     "JR子会社の名古屋ステーション開発が運営し、東海キヨスクが運営するコンビニエンスストア「ベルマート」のほか、ベーカリーが入居している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "多治見駅",
+    111834102
+   ],
+   [
+    "多治見市",
+    112198828
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多治見市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E6%B2%BB%E8%A6%8B%E5%B8%82",
+    "revision": 112198828,
+    "revision_time": "2026-12-18T09:14:20Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E6%B2%BB%E8%A6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 明治元年",
+     "歴史 / 明治8年6月",
+     "歴史 / 郡区町村編制法の施行",
+     "歴史 / 明治17年（1884年）",
+     "歴史 / 明治18年（1885年）",
+     "歴史 / 町村制の施行",
+     "歴史 / 以降の変革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q819689",
+    "chars": 1411
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "ASTY多治見",
+     "text": "ASTY多治見は、駅南口のエスカレーターと直結した通路横にある商業施設である。",
+     "quotes": [
+      "駅南口のエスカレーターと直結した通路横にある商業施設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

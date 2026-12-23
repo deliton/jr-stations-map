@@ -2,7 +2,7 @@
  "station_id": "Q4778749",
  "name_ja": "長鳥駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -138,5 +138,105 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "長鳥駅",
+  "kana": "ながとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "長鳥駅の周辺は、かつて長鳥鉱泉があり、鉄道を利用して多くの客が訪れていた。昭和40年代の信越本線複線化工事に伴い、旅館「坂田館」は立ち退きを余儀なくされ廃業した。",
+   "en": "Around Nagatori Station there was once Nagatori Spa, and many guests visited by rail. In the years 1965–1974, the doubling of the Shin'etsu Main Line forced the Sakata Inn to relocate, and it closed its business.",
+   "quotes": [
+    "かつては旅館「坂田館」があり、鉄道を利用して多くの客が訪れていたが、昭和40年代の信越本線複線化工事に伴い立ち退きを余儀なくされ、廃業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "長鳥駅は新潟県柏崎市にあり、東日本旅客鉄道（JR東日本）信越本線の駅である。駅は無人駅であり、駅前には岩の入集落が広がる。",
+   "en": "Nagatori Station is in Kashiwazaki, Niigata Prefecture, and is a station on the Shin'etsu Main Line of JR East. The station is unstaffed, and in front of it spreads a small settlement.",
+   "quotes": [
+    "長鳥駅（ながとりえき）は、新潟県柏崎市大字西長鳥字岩の入にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "駅前に広がる集落。2022年（令和4年）初めには集落の魅力を伝えるフォトギャラリーが駅の待合室に設置された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "信越本線",
+    "reading": null,
+    "term_en": "Shin'etsu Main Line",
+    "ja": "信越本線は、長鳥駅が属するJR東日本の路線である。",
+    "en": "The Shin'etsu Main Line is the JR East line to which Nagatori Station belongs.",
+    "quotes": [
+     "長鳥駅（ながとりえき）は、新潟県柏崎市大字西長鳥字岩の入にある、東日本旅客鉄道（JR東日本）信越本線の駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "信号場",
+    "reading": null,
+    "term_en": "signal station",
+    "ja": "長鳥信号場は、1943年に鉄道省が開設した施設である。",
+    "en": "Nagatori Signal Station is a facility opened by the Railway Ministry in 1943.",
+    "quotes": [
+     "1943年（昭和18年）9月1日：鉄道省の長鳥信号場として開設。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長鳥駅",
+    110012397
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石油と鉄道の駅周辺の歴史",
+     "quotes": [
+      "1943年（昭和18年）9月1日：鉄道省の長鳥信号場として開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

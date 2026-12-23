@@ -2,7 +2,7 @@
  "town_id": "Q850640",
  "name_ja": "向日市",
  "name_en": "Mukō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -56,20 +56,24 @@
  "highlights": [
   {
    "ja": "向日市は古くは山城国乙訓郡に属し、長岡京が設置された地である。市域からは大極殿跡が発掘されている。",
-   "en": "Mukō-shi was once part of a former province and was the site where Nagaokakyō was established. Remains of the Great Audience Hall have been excavated within the city's area.",
+   "en": "Mukō was once part of Yamashiro Province and is the site where Nagaokakyō was established. Remains of the Great Audience Hall have been excavated within the city.",
    "quotes": [
     "古くは山城国乙訓郡に属し、長岡京が設置された。",
     "市域からは大極殿跡が発掘されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "向日市は昭和・平成の大合併の時期を含めて一度も合併を経験していない。京都府下の「市」では唯一の存在である。",
-   "en": "Mukō-shi never experienced a merger, even during the Shōwa and Heisei mass mergers. It is the only city in Kyoto Prefecture in this respect.",
+   "en": "Mukō has never merged with another municipality, including during the Shōwa and Heisei mergers. Among the cities of Kyoto Prefecture, it is the only one of its kind.",
    "quotes": [
     "町村制施行以降、昭和・平成の大合併の時期を含めて一度も合併を経験していない自治体のひとつであり、京都府下の「市」では唯一の存在である。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -94,5 +98,19 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "向日市の歴史と長岡京"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "向日市の合併経験と府内での特徴"
+  }
+ ],
+ "retranslated": 2
 }

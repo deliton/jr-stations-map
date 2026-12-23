@@ -2,7 +2,7 @@
  "station_id": "Q211015",
  "name_ja": "津田山駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -280,5 +280,100 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "津田山駅",
+  "kana": "つだやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本ヒューム管前停留場から始まった駅",
+   "en": "Station that began as a stop in front of a concrete pipe factory",
+   "quotes": [
+    "1941年（昭和16年）2月5日：南武鉄道の日本ヒューム管前停留場（にっぽんヒュームかんまえていりゅうじょう）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "津田山駅の周辺には、開業時の駅名の由来となった日本ヒューム管の工場があった。その工場は閉鎖されており、跡地には小学校や施設が並ぶ。",
+   "en": "Near Tsudayama Station was a factory of a concrete pipe company, which gave the station its name when it opened. The factory is now closed, and the site is lined with an elementary school and other facilities.",
+   "quotes": [
+    "開業時の駅名にある「日本ヒューム管」は、1940年に横浜市鶴見区より移転してきた日本ヒューム管（現在・日本ヒューム）川崎工場のことである。",
+    "かつて存在した日本ヒューム管の工場は閉鎖されており、跡地東側は川崎市立下作延小学校、西側は日本ヒューム川崎営業所および「スノーヴァ溝の口R246」（全季節対応屋内スキー場）、マックスバリュ（食品スーパー）、川崎市子ども夢パークとなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "津田山駅は川崎市高津区にある東日本旅客鉄道（JR東日本）南武線の駅である。駅周辺には墓石や供花など霊園関連の店が多い。",
+   "en": "Tsudayama Station is a station on the Nambu Line of JR East in Takatsu Ward, Kawasaki. Around the station are many shops related to cemeteries, such as those selling gravestones and flowers for offerings.",
+   "quotes": [
+    "津田山駅（つだやまえき）は、神奈川県川崎市高津区下作延六丁目にある、東日本旅客鉄道（JR東日本）南武線の駅である。駅番号はJN 11。",
+    "駅周辺には墓石や供花など霊園関連の店が多い。喪服の利用者の乗降も目立つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2020,
+   "quote": "2020年（令和2年）5月22日：橋上駅舎南口および自由通路が供用開始。南口に仮設通路が使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津田山駅",
+    111891563
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "日本ヒューム管",
+     "text": "駅名の由来となった、1940年に横浜市鶴見区から移転してきた工場の企業名である。",
+     "quotes": [
+      "開業時の駅名にある「日本ヒューム管」は、1940年に横浜市鶴見区より移転してきた日本ヒューム管（現在・日本ヒューム）川崎工場のことである。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

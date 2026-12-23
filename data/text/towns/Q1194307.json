@@ -2,7 +2,7 @@
  "town_id": "Q1194307",
  "name_ja": "梅田",
  "name_en": "Umeda",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -45,7 +45,9 @@
    "quotes": [
     "中世は下原と呼ばれる低湿地帯で、泥土を埋め立てて田畑地を拓いたことから「埋田」と呼ばれた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "中世の低湿地と埋田",
+   "title_en": "Medieval lowlands and reclaimed fields"
   },
   {
    "ja": "後世になって字面が悪いので、露天神社や綱敷天神社にゆかりのある梅から「梅田」表記になったといわれた。",
@@ -53,7 +55,9 @@
    "quotes": [
     "後世になって字面が悪いので、西成郡曾根崎村の露天神社ならびに同郡北野村の綱敷天神社にゆかりのある梅から「梅田」表記になったといわれている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "第二次世界大戦の大阪大空襲で、ダイヤモンド地区は焼け野原となった。",
@@ -61,7 +65,9 @@
    "quotes": [
     "ダイヤモンド地区は第二次世界大戦の大阪大空襲で焼け野原となった後、バラックが立ち並ぶ雑然とした街になっていたが、ダイヤモンド地区の南半に残った梅田繊維街は1969年に新大阪センイシティーへ移転し、それ以後はダイヤモンド地区ではバラック街の整理を兼ねた再開発が本格化した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "大阪大空襲と焼け野原",
+   "title_en": "Ōsaka air raids and burned-out wasteland"
   },
   {
    "ja": "かつて曾根崎村西部の字名に過ぎなかった梅田は、広域地名となるに至った。",
@@ -69,7 +75,9 @@
    "quotes": [
     "かつて曾根崎村西部の字名に過ぎなかった梅田は、曾根崎村と北野村以外にも、豊崎町大字本庄・南浜、中津町大字光立寺・下三番、鷺洲町大字大仁なども包含する広域地名となるに至った。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "曾根崎村の字名から広域地名へ",
+   "title_en": "From village locality to regional name"
   }
  ],
  "dropped": [
@@ -84,5 +92,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "梅田表記の由来"
+  }
+ ]
 }

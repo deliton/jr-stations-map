@@ -2,7 +2,7 @@
  "station_id": "Q59520",
  "name_ja": "元町駅",
  "town": "Q48320",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -459,5 +459,78 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "三ノ宮駅移転と元町駅の設置",
+   "en": "Sannomiya Station Relocation and Motomachi Station Opening",
+   "quotes": [
+    "もともとは国鉄の三ノ宮駅が当駅の立地する場所に所在していたものの、都市計画及び東海道本線（JR神戸線）の高架化に伴い三ノ宮駅が600 m東側の現在の位置に移転し、旧三ノ宮駅跡地に元町駅が設置された経緯を持つ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "兵庫県神戸市中央区にある西日本旅客鉄道（JR西日本）と阪神電気鉄道の駅である。JR西日本は東海道本線が乗り入れ、阪神は本線と神戸高速線の終点となっている。",
+   "en": "It is a station of JR West and Hanshin Electric Railway in Chūō Ward, Kobe, Hyōgo Prefecture. JR West's Tōkaidō Main Line runs through the station, and for Hanshin it is the terminus of its main line and the Kobe high-speed line.",
+   "quotes": [
+    "元町駅 （もとまちえき）は、兵庫県神戸市中央区にある西日本旅客鉄道（JR西日本）、阪神電気鉄道の駅である。",
+    "JR西日本の駅の乗り入れ路線は東海道本線であるが、アーバンネットワークエリアに属しており、「JR神戸線」の路線愛称設定区間に含まれている。",
+    "阪神の駅は本線と神戸高速線の終点となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "元町駅 (兵庫県)",
+    112128004
+   ],
+   [
+    "神戸市",
+    112203842
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神戸市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%88%B8%E5%B8%82",
+    "revision": 112203842,
+    "revision_time": "2026-12-18T16:51:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E6%88%B8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世・近世",
+     "歴史 / 幕末・近代",
+     "歴史 / 戦後・現代"
+    ],
+    "qid": "Q48320",
+    "chars": 3923
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、旧地も市街地となっていた場所である。阪神は古くから市街地となっていた元町までを突貫で建設し、阪急への対抗とした。",
+     "quotes": [
+      "旧地も市街地となっていたことから、旧・三ノ宮駅の位置に再び駅を設置して欲しいと請願が出された。",
+      "そして免許取得区間のうち、古くから市街地となっていた元町までを突貫で建設し、当面の阪急への対抗とすることにした。"
+     ]
+    }
+   }
+  ]
+ }
 }

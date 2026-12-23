@@ -2,7 +2,7 @@
  "station_id": "Q6322221",
  "name_ja": "上戸駅",
  "town": "Q669633",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -194,5 +194,87 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上戸駅",
+  "kana": "じょうこえき"
+ },
+ "story": {
+  "title": {
+   "ja": "岩越鉄道の山潟駅として開業",
+   "en": "Opened as Yamagata Station of a former railway company",
+   "quotes": [
+    "3月10日：岩越鉄道の山潟駅（やまがたえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "この地は1899年に岩越鉄道の山潟駅として開業した場所である。1915年に上戸駅に改称された。",
+   "en": "This site opened in 1899 as Yamagata Station of a former railway company. In 1915 it was renamed Jōko Station.",
+   "quotes": [
+    "1899年（明治32年）",
+    "3月10日：岩越鉄道の山潟駅（やまがたえき）として開業。",
+    "1915年（大正4年）6月1日：上戸駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 1983,
+   "quote": "現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上戸駅 (福島県)",
+    109939971
+   ],
+   [
+    "猪苗代町",
+    112197345
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "猪苗代町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%8C%AA%E8%8B%97%E4%BB%A3%E7%94%BA",
+    "revision": 112197345,
+    "revision_time": "2026-12-18T07:34:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%8C%AA%E8%8B%97%E4%BB%A3%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q669633",
+    "chars": 1247
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "上戸駅は福島県耶麻郡猪苗代町にあり、東日本旅客鉄道（JR東日本）の磐越西線の駅である。駅の周辺には猪苗代町立山潟小学校や国道49号がある。",
+     "quotes": [
+      "上戸駅（じょうこえき）は、福島県耶麻郡猪苗代町大字山潟字大橋道西にある、東日本旅客鉄道（JR東日本）の磐越西線の駅である。",
+      "猪苗代町立山潟小学校",
+      "国道49号"
+     ]
+    }
+   }
+  ]
+ }
 }

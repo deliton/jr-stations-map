@@ -2,7 +2,7 @@
  "station_id": "Q801158",
  "name_ja": "米原駅",
  "town": "Q824020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -663,5 +663,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "米原駅",
+  "kana": "まいばらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道の町として栄えた米原",
+   "en": "Maibara, a railway town that prospered",
+   "quotes": [
+    "当駅周辺には鉄道関連の施設が多く設けられ、多くの鉄道従事者が駅周辺に在住したため「鉄道の町」として栄えた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "米原駅は滋賀県米原市にあり、JR西日本・JR東海・JR貨物・近江鉄道の駅である。東海道新幹線、東海道本線、北陸本線、近江鉄道本線が乗り入れている。",
+   "en": "Maibara Station is in Maibara, Shiga Prefecture, and is a station of JR West, JR Central, JR Freight and a private railway. The Tōkaidō Shinkansen, Tōkaidō Main Line, Hokuriku Main Line and the main line of the private railway run through it.",
+   "quotes": [
+    "米原駅（まいばらえき）は、滋賀県米原市米原にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）・近江鉄道の駅である。",
+    "JR東海に所属する東海道新幹線と、JR西日本およびJR東海に所属する東海道本線、JR西日本に所属する北陸本線、近江鉄道の本線が乗り入れている駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "米原駅",
+    111629907
+   ],
+   [
+    "米原市",
+    112203583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%8E%9F%E5%B8%82",
+    "revision": 112203583,
+    "revision_time": "2026-12-18T16:18:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q824020",
+    "chars": 478
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "米原は中山道と北国街道が分岐する交通の中継地であった。1889年の開業後は東海道本線と北陸本線の結節点として栄え、駅周辺には鉄道関連の施設が多く設けられた。",
+     "quotes": [
+      "米原はかつて中山道と北国街道が分岐し、古くから交通の中継地である。",
+      "当駅周辺には鉄道関連の施設が多く設けられ、多くの鉄道従事者が駅周辺に在住したため「鉄道の町」として栄えた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "機関区",
+     "text": "機関区は、機関車を配置して管理する施設である。",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2009,
+     "quote": "2006年から米原駅の改築に着手し、2009年（平成21年）3月21日には橋上駅として生まれ変わり東西自由通路によって西口と東口を改札に入らずに行き来できるようになった。"
+    }
+   }
+  ]
+ }
 }

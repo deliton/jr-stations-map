@@ -2,7 +2,7 @@
  "station_id": "Q11363542",
  "name_ja": "中多久駅",
  "town": "Q877177",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,113 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "中多久駅",
+  "kana": "なかたくえき"
+ },
+ "story": {
+  "title": {
+   "ja": "請願駅として開設された歴史",
+   "en": "Origins as a petition station",
+   "quotes": [
+    "1964年（昭和39年）4月1日：日本国有鉄道の駅として開設。工費330万円を地元が負担して建設された請願駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "中多久駅は佐賀県多久市にあり、JR九州唐津線の駅である。駅周辺は住宅地となっており、多久市役所は当駅が最寄り駅である。",
+   "en": "Naka-Taku Station is in Taku, Saga Prefecture, and is a station on the Karatsu Line operated by JR Kyushu. The area around the station is residential, and the nearest station to Taku City Hall is this one.",
+   "quotes": [
+    "中多久駅（なかたくえき）は、佐賀県多久市南多久町大字長尾にある、九州旅客鉄道（JR九州）唐津線の駅である。",
+    "駅周辺は住宅地となっている。多久市の中心市街地は多久駅の周辺であるが、多久市役所は多久駅では無く当駅が最寄り駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "petition station",
+    "ja": "工費を地元が負担して建設された駅である。",
+    "en": "A station whose construction costs were covered by the local community.",
+    "quotes": [
+     "工費330万円を地元が負担して建設された請願駅。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "unstaffed station",
+    "ja": "駅員を置かない駅である。",
+    "en": "A station with no station staff.",
+    "quotes": [
+     "1983年（昭和58年）9月30日：駅員無配置駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "中多久駅",
+    109140699
+   ],
+   [
+    "多久市",
+    112227745
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多久市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E4%B9%85%E5%B8%82",
+    "revision": 112227745,
+    "revision_time": "2026-12-20T13:37:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E4%B9%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q877177",
+    "chars": 130
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "中多久駅の周辺は、1964年に地元の負担で建設された請願駅として開設された場所である。駅名の通り多久市中央部に位置し、1954年の合併で多久市が発足した地域でもある。",
+     "quotes": [
+      "1964年（昭和39年）4月1日：日本国有鉄道の駅として開設。工費330万円を地元が負担して建設された請願駅。",
+      "1954年（昭和29年）5月1日、小城郡北多久町・多久村・西多久村・東多久村・南多久村が新設合併し、多久市が発足。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄分割民営化",
+     "text": "日本国有鉄道の駅がJR各社の駅となった出来事である。",
+     "quotes": [
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、JR九州の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

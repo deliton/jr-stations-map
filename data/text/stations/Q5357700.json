@@ -2,7 +2,7 @@
  "station_id": "Q5357700",
  "name_ja": "富海駅",
  "town": "Q502209",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -232,5 +232,105 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "富海駅",
+  "kana": "とのみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "富海地区（旧・富海村）の駅",
+   "en": "Station in Tonomi, former Tonomi Village",
+   "quotes": [
+    "富海地区（旧・富海村）の中心部に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "富海は三方を山に、南を海に囲まれた地域で、防府市中心部からは山を隔てた位置にある。富海村は1954年に防府市に編入された。",
+   "en": "Tonomi is an area surrounded by mountains on three sides and the sea to the south, and it lies across the mountains from the central part of Hōfu City. Tonomi Village was merged into Hōfu City in 1954.",
+   "quotes": [
+    "富海は三方を山に、南を海に囲まれた地域で、防府市中心部からは山を隔てた位置にある。",
+    "1954年（昭和29年）4月1日 - 富海村を編入。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "富海駅は山口県防府市にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。2023年12月17日に新駅舎が供用を開始し、地域交流スペースも兼ねる。",
+   "en": "Tonomi Station is a station in Hōfu City, Yamaguchi Prefecture, on the San’yō Main Line operated by JR West. On December 17, 2023, a new station building opened for service, which also serves as a community exchange space.",
+   "quotes": [
+    "富海駅（とのみえき）は、山口県防府市大字富海にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "12月17日：新駅舎の供用開始。地域交流スペースも兼ねる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "防府",
+    "reading": "ほうふ",
+    "term_en": "Hōfu",
+    "ja": "防府は周防府中の略である。",
+    "en": null,
+    "quotes": [
+     "防府（ほうふ、周防国）：周防府中の略。(「国府」より)"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2023,
+   "quote": "12月17日：新駅舎の供用開始。地域交流スペースも兼ねる。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "富海駅",
+    110313755
+   ],
+   [
+    "防府市",
+    112239373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "防府市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%98%B2%E5%BA%9C%E5%B8%82",
+    "revision": 112239373,
+    "revision_time": "2026-12-21T13:42:53Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%98%B2%E5%BA%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 市制施行後",
+     "歴史 / 地名の由来"
+    ],
+    "qid": "Q502209",
+    "chars": 2859
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Hōfu is an abbreviation of the name of the former provincial capital of Suō."
+   }
+  ]
+ },
+ "retranslated": 2
 }

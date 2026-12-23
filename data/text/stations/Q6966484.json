@@ -2,7 +2,7 @@
  "station_id": "Q6966484",
  "name_ja": "鳴門駅",
  "town": "Q460812",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -248,5 +248,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鳴門駅",
+  "kana": "なるとえき"
+ },
+ "story": {
+  "title": {
+   "ja": "阿波鉄道の撫養駅として開業",
+   "en": "Opened as Muya Station on a private railway",
+   "quotes": [
+    "1928年（昭和3年）1月18日：阿波鉄道の撫養駅（2代目）として開業（当時は今より0.2 km池谷よりにあった）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある鳴門市は、3町1村の新設合併により発足する際に新市名の調整が難航した。「鳴門」は渦潮の轟音が鳴る瀬戸の意である。",
+   "en": "Naruto City, where the station is located, is formed by a newly created merger of three towns and one village, and settling on the new city name was difficult. The name Naruto means a strait where the roar of whirlpools resounds.",
+   "quotes": [
+    "3町1村の新設合併により発足する際、中心市街の撫養町と渦潮観光の鳴門町との間で新市名の調整が難航し、撫養鳴門市の折衷案も出たが、鳴南市（めいなんし）とすることで妥協した。",
+    "「鳴門」は渦潮の轟音が鳴る瀬戸（迫門、狭門、湍門）の意で、近世以前は「鳴戸」表記も見られたが、近代以降は稀である。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鳴門駅は徳島県鳴門市にあり、JR四国鳴門線の終着駅である。徳島県では最北端の駅である。",
+   "en": "Naruto Station is located in Naruto City, Tokushima Prefecture, and is the terminus of JR Shikoku's Naruto Line. It is the northernmost station in Tokushima Prefecture.",
+   "quotes": [
+    "鳴門駅（なるとえき）は徳島県鳴門市撫養町小桑島前浜にある、四国旅客鉄道（JR四国）鳴門線の駅で、同線の終着駅である。",
+    "徳島県では最北端の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鳴門駅",
+    110796842
+   ],
+   [
+    "鳴門市",
+    112225536
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鳴門市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B3%B4%E9%96%80%E5%B8%82",
+    "revision": 112225536,
+    "revision_time": "2026-12-20T10:25:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B3%B4%E9%96%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q460812",
+    "chars": 2871
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1970,
+     "quote": "現在の駅舎はこのとき建てたもの。"
+    }
+   }
+  ]
+ }
 }

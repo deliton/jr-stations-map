@@ -2,7 +2,7 @@
  "station_id": "Q6956814",
  "name_ja": "鍋倉駅",
  "town": "Q207876",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -129,5 +129,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鍋倉駅",
+  "kana": "なべくらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄山口線の仮停車場から始まった駅",
+   "en": "A station that began as a temporary stop on the JNR Yamaguchi Line",
+   "quotes": [
+    "1962年（昭和37年）7月17日：国鉄山口線地福駅 - 徳佐駅間に仮停車場として新設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は「徳佐りんご」と呼ばれるリンゴの産地である。駅の周辺にはリンゴ園が点在する。",
+   "en": "The area around the station is a production area for apples known as \"Tokusa apples.\" Apple orchards are scattered around the station.",
+   "quotes": [
+    "「徳佐りんご」と言うリンゴの産地であり、当駅周辺にはリンゴ園が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鍋倉駅は山口県山口市にあり、西日本旅客鉄道（JR西日本）山口線の駅である。駅の周辺にはリンゴ園が点在する。",
+   "en": "Nabekura Station is in Yamaguchi, Yamaguchi Prefecture, and is a station on the Yamaguchi Line operated by JR West. Apple orchards are scattered around the station.",
+   "quotes": [
+    "鍋倉駅（なべくらえき）は、山口県山口市阿東徳佐下字鍋倉にある、西日本旅客鉄道（JR西日本）山口線の駅である。",
+    "「徳佐りんご」と言うリンゴの産地であり、当駅周辺にはリンゴ園が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鍋倉駅",
+    111178873
+   ],
+   [
+    "山口市",
+    112225269
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山口市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%B8%82",
+    "revision": 112225269,
+    "revision_time": "2026-12-20T10:02:25Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E5%8F%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 合併と分割の変遷",
+     "歴史 / 合併後の住所表記",
+     "歴史 / 市外局番"
+    ],
+    "qid": "Q207876",
+    "chars": 2067
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "徳佐りんご",
+     "text": "駅の周辺の産地で採れるリンゴの呼び名である。",
+     "quotes": [
+      "「徳佐りんご」と言うリンゴの産地であり、当駅周辺にはリンゴ園が点在する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

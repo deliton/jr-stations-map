@@ -2,7 +2,7 @@
  "station_id": "Q3381870",
  "name_ja": "加茂郷駅",
  "town": "Q841309",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,7 +193,110 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Kamogō Station is a station on the Kisei Main Line (Kinokuni Line) of JR West in Kainan, Wakayama Prefecture. The station is near the center of the former town of Shimotsu and has many users."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "きのくに線",
+    "en": "Kinokuni Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Kamogō Station is a station in Kainan, Wakayama Prefecture, on the Kisei Main Line (Kinokuni Line) operated by JR West. Kamogō Station is close to the center of the former town, and it has many passengers."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "加茂郷駅",
+  "kana": "かもごうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省紀勢西線の駅として開業した歴史",
+   "en": "History as a station on the former Kiseis Line",
+   "quotes": [
+    "1924年（大正13年）2月28日：鉄道省紀勢西線の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加茂郷駅",
+    110313643
+   ],
+   [
+    "海南市",
+    112204179
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "海南市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E5%B8%82",
+    "revision": 112204179,
+    "revision_time": "2026-12-18T17:37:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B5%B7%E5%8D%97%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "出身著名人 / 歴史上の人物"
+    ],
+    "qid": "Q841309",
+    "chars": 575
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "加茂郷駅の周りは旧下津町の中心部に近い地域である。熊野古道の中継地として古くから栄えた海南市の一角にあたる。",
+     "quotes": [
+      "旧・下津町の中心部に近く、利用者も多い。",
+      "熊野古道もあり、古くから都と白浜の湯治場の中継地として栄えていた。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "加茂郷駅は和歌山県海南市下津町黒田にある、JR西日本紀勢本線（きのくに線）の駅である。現在は終日無人駅であり、ICカード「ICOCA」の利用が可能である。",
+     "quotes": [
+      "加茂郷駅（かもごうえき）は、和歌山県海南市下津町黒田にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+      "2021年（令和3年）\n3月13日：この日より終日無人駅となる。",
+      "2020年（令和2年）3月14日：ICカード「ICOCA」の利用が可能となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "貨物取扱",
+     "text": "貨物取扱とは、駅で貨物を扱う業務のことである。",
+     "quotes": [
+      "1984年（昭和59年）2月1日：貨物取扱を廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q11587868",
  "name_ja": "磐城守山駅",
  "town": "Q264206",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -181,5 +181,114 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "磐城守山駅",
+  "kana": "いわきもりやまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江戸時代末期に奥州街道の宿場町となった郡山の周辺は、荒れた原野が広がる地であった。明治政府の国費による開発事業により、この原野の開拓が進められた。",
+   "en": "In the late Edo period, the area around Kōriyama, which had become a post town on the main road to northern Japan, was a wasteland of barren fields. A development project funded by the Meiji government then carried out the reclamation of this land.",
+   "quotes": [
+    "江戸時代末期に奥州街道の宿場町（郡山宿）となり、人々が集い始めた郡山であったが、当時の人口はおよそ5,000人に過ぎず、周辺は農家のための秣場や荒れた原野が広がる、「安積三万石」の地であった。",
+    "しかし、この原野が開墾に向いていると明治政府が注目し、1877年（明治10年）ごろから、明治政府の国費による開発事業の第一号として郡山が選ばれた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "磐城守山駅は、郡山市田村町にあるJR東日本水郡線の駅である。水戸駅から当駅までは水戸事業本部が管轄する。",
+   "en": "Iwaki-Moriyama Station is a station on the Suigun Line operated by JR East, located in Tamura Town, Kōriyama City. The Mito Operations Division manages the section from Mito Station to this station.",
+   "quotes": [
+    "磐城守山駅（いわきもりやまえき）は、福島県郡山市田村町岩作（がんさく）字西河原にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "水戸駅から当駅までが水戸事業本部管轄である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "郡衙",
+    "reading": null,
+    "term_en": "district office",
+    "ja": "郡衙とは、郡の官人（郡司）が政務を執った役所のことである。",
+    "en": "A district office was the government office where the district officials (gunji) carried out their administrative duties.",
+    "quotes": [
+     "ちなみに当時の古代律令制度の下で、郡の官人（郡司）が政務を執った役所のことを郡衙と言うが、「郡山」という現在の地名は、この郡衙が当地に置かれていたことに由来する。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "安積開拓",
+    "reading": null,
+    "term_en": "reclamation project",
+    "ja": "安積開拓とは、猪苗代湖から疏水を開削して原野を開発し、失業士族を入植させる国営事業である。",
+    "en": "The reclamation project was a state-run undertaking that drew water from Lake Inawashiro through a canal to develop wasteland and settle unemployed former samurai.",
+    "quotes": [
+     "明治政府の士族授産と殖産興業の方針のもと決まった国営安積開拓事業は、もともと水利が悪かったこの地に、山を越えて猪苗代湖から疏水を開削して原野を開発し、封建制度の廃止により職を失った失業士族を入植させようというものであった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1997,
+   "quote": "1997年（平成9年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐城守山駅",
+    111938644
+   ],
+   [
+    "郡山市",
+    112197194
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "郡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112197194,
+    "revision_time": "2026-12-18T07:23:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 現代 / 音楽都市・楽都郡山",
+     "歴史 / 現代 / 郡山市と県庁",
+     "歴史 / 年表（近代・現代）",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q264206",
+    "chars": 3918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "安積開拓で開けた郡山の駅",
+     "quotes": [
+      "しかし、この原野が開墾に向いていると明治政府が注目し、1877年（明治10年）ごろから、明治政府の国費による開発事業の第一号として郡山が選ばれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

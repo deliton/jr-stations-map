@@ -3,13 +3,18 @@ import SwiftUI
 struct StationScreen: View {
     let id: String
     var isAnimated = true
+    var section = Segment.overview.id
     @Environment(\.stationStore) private var store
 
     var body: some View {
         LoadingView(
             load: { [store, id] in try await StationContent.load(id: id, from: store) },
             isAnimated: isAnimated,
-            content: { StationOverview(content: $0, isAnimated: isAnimated) },
+            content: { content in
+                StationJourneyView(
+                    journey: StationJourney(content: content, store: store), isAnimated: isAnimated, section: section
+                )
+            },
             placeholder: { StationSkeleton() }
         )
         .background(Color(.bgPage))
@@ -24,16 +29,19 @@ struct StationOverview: View {
     @State private var lines: [StationLineItem]
     @State private var section: String
     @State private var topInset: CGFloat = 0
+    @State private var walk: StationWalk
     @Environment(Router.self) private var router
 
     init(
-        content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id, showsMap: Bool = true
+        content: StationContent, isAnimated: Bool = true, section: String = Segment.overview.id,
+        showsMap: Bool = true, walk: StationWalk? = nil
     ) {
         self.content = content
         self.isAnimated = isAnimated
         self.showsMap = showsMap
         _lines = State(initialValue: content.lines)
         _section = State(initialValue: section)
+        _walk = State(initialValue: walk ?? .alone(content))
     }
 
     private var detail: StationDetail { content.detail }
@@ -42,7 +50,7 @@ struct StationOverview: View {
         ScrollView {
             VStack(alignment: .leading, spacing: Space.pt16) {
                 StationSectionHeader(
-                    content: content, section: section, topInset: topInset, isAnimated: isAnimated, showsMap: showsMap
+                    page: walk.page, section: section, topInset: topInset, isAnimated: isAnimated, showsMap: showsMap
                 )
                 SegmentedControl(options: Segment.sections(hasHistory: content.hasHistory), selection: $section)
                     .accessibilityIdentifier("station.sections")
@@ -55,8 +63,9 @@ struct StationOverview: View {
                     .padding(.horizontal, Space.pt16)
                     .padding(.top, Space.pt16)
             }
-            .padding(.bottom, Space.pt40)
+            .padding(.bottom, Space.pt40 + walk.page.pin.filler)
         }
+        .modifier(PinnedPage(pin: walk.page.pin))
         .background(Color(.bgPage))
         .ignoresSafeArea(edges: .top)
         .onGeometryChange(for: CGFloat.self) {
@@ -84,7 +93,7 @@ struct StationOverview: View {
 
     private var overview: some View {
         VStack(alignment: .leading, spacing: Space.pt24) {
-            let stats = StationFacts.stats(for: detail, lineCount: lines.count)
+            let stats = StationFacts.stats(for: detail, lineCount: content.ownLineCount)
             if !stats.isEmpty {
                 StatGrid(stats: stats)
                     .accessibilityElement(children: .contain)
@@ -94,7 +103,11 @@ struct StationOverview: View {
                 StationLinesSection(
                     lines: $lines,
                     otherLines: StationFacts.otherLines(detail.otherLines),
-                    onOpen: router.open(stop:)
+                    open: walk.openLines,
+                    actions: StationLineActions(
+                        onDepart: walk.journey.prepare, onLeave: walk.leaving(orOpen: router.open(stop:)),
+                        onOpenPage: router.openLine
+                    )
                 )
             }
             StationAboutSection(about: detail.about, fact: content.fact)
@@ -175,12 +188,19 @@ extension Router {
         open(.station(stop.station.id))
     }
 
-    func openStation(_ id: String) {
-        open(.station(id))
+    func openLine(_ id: String) {
+        open(.line(id))
     }
 }
 
 struct StationSkeleton: View {
+    var body: some View {
+        StationSkeletonPage()
+            .ignoresSafeArea(edges: .top)
+    }
+}
+
+struct StationSkeletonPage: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Space.pt16) {
             SkeletonBlock(height: 260, radius: 0)
@@ -189,7 +209,6 @@ struct StationSkeleton: View {
             SkeletonListCard(rows: 3).padding(.horizontal, Space.pt16)
             Spacer(minLength: 0)
         }
-        .ignoresSafeArea(edges: .top)
     }
 }
 

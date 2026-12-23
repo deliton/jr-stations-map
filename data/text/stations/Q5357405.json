@@ -2,7 +2,7 @@
  "station_id": "Q5357405",
  "name_ja": "波田須駅",
  "town": "Q819672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -132,5 +132,114 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "波田須駅",
+  "kana": "はだすえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "波田須駅は三重県熊野市波田須町にあり、東海旅客鉄道（JR東海）紀勢本線の駅である。普通列車のみ停車する。",
+   "en": "Hadasu Station is in Hadasu, Kumano, Mie Prefecture, and is a station on JR Central's Kisei Main Line. Only local trains stop here.",
+   "quotes": [
+    "波田須駅（はだすえき）は、三重県熊野市波田須町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "普通列車のみ停車し、熊野大花火大会等の際に運転される臨時列車は一部通過する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "秘境駅",
+    "reading": null,
+    "term_en": null,
+    "ja": "秘境駅とは、牛山隆信による「秘境駅ランク」で評価される駅のことである。",
+    "en": null,
+    "quotes": [
+     "牛山隆信による「秘境駅ランク」では総合評価19である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "波田須駅",
+    109192814
+   ],
+   [
+    "熊野市",
+    112224443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%B8%82",
+    "revision": 112224443,
+    "revision_time": "2026-12-20T08:53:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q819672",
+    "chars": 178
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "秘境駅とされる波田須駅の歴史",
+     "quotes": [
+      "秘境駅とされる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "波田須駅は1961年12月に紀勢本線の新鹿駅 - 大泊駅間に新設された駅である。駅周辺は波田須集落南側の斜面最下部に位置し、駅前広場がない。",
+     "quotes": [
+      "1961年12月、既に全通した日本国有鉄道（国鉄）紀勢本線新鹿駅 - 大泊駅間に新設。",
+      "駅前には公衆電話と郵便ポストがあるのみで、駅前広場は無い。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Hadasu Station",
+     "intro": "",
+     "today": "Hadasu Station is in Hadasu Town, Kumano, Mie Prefecture, and is a station on JR Central's Kisei Main Line. Only local trains stop here.",
+     "glossary": [
+      {
+       "term": "remote station",
+       "text": "A remote station is a station rated in the \"Remote Station Rank\" system created by a railway writer."
+      }
+     ],
+     "romanized": [
+      {
+       "ja": "波田須町",
+       "en": "Hadasu Town"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

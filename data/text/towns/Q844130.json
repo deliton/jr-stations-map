@@ -2,7 +2,7 @@
  "town_id": "Q844130",
  "name_ja": "長浜市",
  "name_en": "Nagahama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,6 +94,13 @@
   }
  ],
  "highlights": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Nagahama City annexes Torahime Town and Kohoku Town"
+  }
+ ],
+ "corrected": [],
+ "retranslated": 2
 }

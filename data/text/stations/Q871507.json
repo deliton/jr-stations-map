@@ -2,7 +2,7 @@
  "station_id": "Q871507",
  "name_ja": "東田子の浦駅",
  "town": "Q328613",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,94 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "地元の請願で開設された駅",
+   "en": "Station opened on local petition",
+   "quotes": [
+    "当駅は、地元の請願により1949年（昭和24年）9月に開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "東田子の浦駅は、静岡県富士市にあるJR東海東海道本線の駅である。当駅はお客様サポートサービスを導入している無人駅である。",
+   "en": "Higashi-Tagonoura Station is an unstaffed station on the Tōkaidō Main Line operated by JR Central, in Fuji, Shizuoka Prefecture. This station uses a customer support service.",
+   "quotes": [
+    "東田子の浦駅（ひがしたごのうらえき）は、静岡県富士市中柏原新田にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "また、当駅はお客様サポートサービスを導入している無人駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "岳南地区",
+    "reading": null,
+    "term_en": "",
+    "ja": "岳南地区は、旧富士市、吉原市、富士郡鷹岡町を指す語である。",
+    "en": "The Gakunan area refers to the former city of Fuji, the former city of Yoshiwara, and a former town in the same district.",
+    "quotes": [
+     "1966年（昭和41年）に岳南地区（旧富士市、吉原市、富士郡鷹岡町）の産業を発展させるため、市民サービスを高めるために新設合併して誕生したのが現在の富士市である。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東田子の浦駅",
+    110365762
+   ],
+   [
+    "富士市",
+    112200399
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "富士市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%B8%82",
+    "revision": 112200399,
+    "revision_time": "2026-12-18T11:37:02Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AF%8C%E5%A3%AB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 民俗学",
+     "歴史 / 沿革",
+     "歴史 / 沿革 / 旧・富士市",
+     "歴史 / 沿革 / 吉原市",
+     "歴史 / 沿革 / 鷹岡町",
+     "歴史 / 沿革 / 富士川町",
+     "歴史 / 沿革 / 岳南合併以降",
+     "歴史 / 沿革 / 新・富士市"
+    ],
+    "qid": "Q328613",
+    "chars": 2885
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "駅のある富士市は、東海道の宿である吉原宿が位置する交通の要衝であった。一方で常に水害に見舞われてきた地でもあった。",
+     "quotes": [
+      "富士市は交通の要衝であり、東海道の宿であり中道往還や村山道（近世後期に成立）の起点でもある吉原宿が位置していた。",
+      "一方で常に水害に見舞われてきた地でもあった。"
+     ]
+    }
+   }
+  ]
+ }
 }

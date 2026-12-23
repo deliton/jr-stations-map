@@ -2,7 +2,7 @@
  "station_id": "Q7090612",
  "name_ja": "思川駅",
  "town": "Q374511",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -232,5 +232,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "思川駅",
+  "kana": "おもいがわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "思川駅と小山市の鉄道開業",
+   "en": "Omoigawa Station and the Railway Opening in Oyama",
+   "quotes": [
+    "1911年（明治44年）4月10日：鉄道院小山・栃木間に新しく開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "思川駅の周辺は、江戸期に思川の舟運で栄えた小山市域の一部である。1911年（明治44年）に鉄道院小山・栃木間の駅として開業した。",
+   "en": "The area around Omoigawa Station was part of the Oyama area, which prospered in the Edo period from boat transport on the Omoigawa River. In 1911 it opened as a station on the Railway Agency's Oyama–Tochigi section.",
+   "quotes": [
+    "1911年（明治44年）4月10日：鉄道院小山・栃木間に新しく開業。",
+    "江戸期の小山市域は日光街道の宿場町（小山宿、間々田宿、新田宿）及び、江戸川に通ずる思川の舟運によって栄えた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "思川駅は栃木県小山市にあり、東日本旅客鉄道（JR東日本）両毛線の駅である。駅舎は2011年（平成23年）5月9日に完成した南北自由通路を含む橋上駅舎である。",
+   "en": "Omoigawa Station is in Oyama, Tochigi Prefecture, and is a station on the Ryōmō Line operated by JR East. The station building is an elevated station building that includes the north-south free passage, completed on May 9, 2011.",
+   "quotes": [
+    "思川駅（おもいがわえき）は、栃木県小山市大字松沼にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
+    "2010年（平成22年）8月：橋上駅舎化。改札口を南北自由通路上に移転。",
+    "2011年（平成23年）5月9日：南北自由通路が完成し、北口開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "elevated station building",
+    "ja": "橋上駅舎とは、改札口を南北自由通路上に移転した駅舎のことである。",
+    "en": "An elevated station building is a station building where the ticket gates have been moved onto the north-south free passage.",
+    "quotes": [
+     "2010年（平成22年）8月：橋上駅舎化。改札口を南北自由通路上に移転。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "思川駅",
+    111417214
+   ],
+   [
+    "小山市",
+    111951709
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小山市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%B1%B1%E5%B8%82",
+    "revision": 111951709,
+    "revision_time": "2026-11-29T08:26:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概略",
+     "歴史 / 明治以降",
+     "歴史 / 明治以降 / 昭和時代（昭和戦後）",
+     "歴史 / 明治以降 / 平成",
+     "歴史 / 明治以降 / 令和",
+     "歴史 / 関連図表",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q374511",
+    "chars": 4537
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2010,
+     "quote": "2010年（平成22年）8月：橋上駅舎化。改札口を南北自由通路上に移転。"
+    }
+   }
+  ]
+ }
 }

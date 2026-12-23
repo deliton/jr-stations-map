@@ -2,7 +2,7 @@
  "station_id": "Q4546298",
  "name_ja": "奥津軽いまべつ駅",
  "town": "Q1362366",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -391,5 +391,119 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "津軽今別駅から奥津軽いまべつ駅へ",
+   "en": "From Tsugaru Imabetsu Station to Okutsugaru-Imabetsu Station",
+   "quotes": [
+    "津軽今別駅を前日3月25日付で廃止し、同一地点に新駅として奥津軽いまべつ駅が開業した"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "青函トンネルの計画時点では新津軽二股信号場として計画されており、今別町から旅客駅化の請願が再三あった。1988年に津軽今別駅として開業した。",
+   "en": "At the planning stage of the Seikan Tunnel, it is planned as Shin Tsugaru Futamata Shingōjō, and Imabetsu repeatedly requests that it become a passenger station. In 1988 it opens as Tsugaru Imabetsu Station.",
+   "quotes": [
+    "青函トンネルの本州側在来線取り付け部の計画時点で新津軽二股信号場（しんつがるふたまたしんごうじょう）として計画されており",
+    "所在する今別町から旅客駅化の請願が再三あり",
+    "1988年（昭和63年）の海峡線開業時には上記設備に加えて旅客の乗降設備が設けられ津軽今別駅として開業した"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "奥津軽いまべつ駅は今別町に所在する北海道新幹線・海峡線の駅である。本州最北端の新幹線停車駅であり、JR北海道の旅客駅として青森県内に唯一所在する駅である。",
+   "en": "Okutsugaru-Imabetsu Station is a station in Imabetsu on the Hokkaido Shinkansen and Kaikyō Line. It is the northernmost Shinkansen stop on the main island, and the only JR Hokkaido passenger station located in Aomori Prefecture.",
+   "quotes": [
+    "青森県東津軽郡今別町大字大川平（おおかわだい）字清川にある、北海道旅客鉄道（JR北海道）北海道新幹線・海峡線の駅",
+    "本州最北端の新幹線停車駅であり、JR北海道の管轄する旅客駅としては最南端かつ唯一北海道外（青森県内）に所在し"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "奥津軽保守基地",
+    "reading": null,
+    "term_en": "",
+    "ja": "奥津軽保守基地は、奥津軽いまべつ駅に併設された保守拠点である。",
+    "en": "A maintenance base attached to Okutsugaru-Imabetsu Station.",
+    "quotes": [
+     "避難・消火設備、保守拠点（奥津軽保守基地）を併設する"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "海峡線",
+    "reading": null,
+    "term_en": "Kaikyō Line",
+    "ja": "海峡線は、北海道新幹線と線路・施設を共用する路線である。",
+    "en": "The line shares tracks and facilities with the Hokkaido Shinkansen.",
+    "quotes": [
+     "北海道新幹線と線路・施設を共用する海峡線は定期旅客列車の運行が無く"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "奥津軽いまべつ駅",
+    110850484
+   ],
+   [
+    "今別町",
+    112191554
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "今別町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E5%88%A5%E7%94%BA",
+    "revision": 112191554,
+    "revision_time": "2026-12-17T20:01:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%8A%E5%88%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1362366",
+    "chars": 190
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2015,
+     "quote": "6月30日：奥津軽いまべつ駅建築工事が竣工。"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "新津軽二股信号場",
+     "en": "Shin-Tsugaru-Futamata Signal Station"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "During planning of the undersea tunnel, the site was planned as Shin-Tsugaru-Futamata Signal Station, and Imabetsu repeatedly petitioned for it to become a passenger station. It opened in 1988 as Tsugaru Imabetsu Station."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q3525524",
  "name_ja": "紀伊山田駅",
  "town": "Q842098",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -65,7 +65,7 @@
  ],
  "about": {
   "ja": "紀伊山田駅は、和歌山県橋本市にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
-  "en": "Kii-Yamada Station is a station on the Wakayama Line of JR West in Hashimoto, Wakayama Prefecture.",
+  "en": "Kii-Yamada Station is a station on the Wakayama Line, operated by JR West, in Hashimoto, Wakayama Prefecture.",
   "quotes": [
    "紀伊山田駅（きいやまだえき）は、和歌山県橋本市神野々（このの）にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。"
   ]
@@ -119,5 +119,94 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "紀伊山田駅",
+  "kana": "きいやまだえき"
+ },
+ "story": {
+  "title": {
+   "ja": "高野山への参詣路が通る地域として発展",
+   "en": "Grew as a region on a sacred mountain pilgrimage route",
+   "quotes": [
+    "古代には紀伊国伊都郡に属し、高野山への参詣路が通る地域として発展した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "橋本市域は古代から高野山への参詣路が通る地域として発展した。中世には高野街道や大和街道が通り、高野山への参詣や周辺地域との物資の往来に利用された。",
+   "en": "From ancient times, the Hashimoto area developed as a region through which pilgrimage routes to Mount Koya passed. In the medieval period, the roads to Mount Koya and to Yamato ran through it and were used for pilgrimages to Mount Koya and for the movement of goods with surrounding areas.",
+   "quotes": [
+    "古代には紀伊国伊都郡に属し、高野山への参詣路が通る地域として発展した。",
+    "中世には、現在の市域を高野街道や大和街道が通り、高野山への参詣や周辺地域との物資の往来に利用された。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "紀伊山田駅は和歌山県橋本市にあるJR西日本和歌山線の駅である。駅東の国道24号沿いに「紀伊山田駅前」停留所があり、各路線が発着する。",
+   "en": "Kii-Yamada Station is a station on the Wakayama Line, operated by JR West, in Hashimoto, Wakayama Prefecture. East of the station, along National Route 24, is a bus stop in front of the station, where routes depart and arrive.",
+   "quotes": [
+    "和歌山県橋本市神野々（このの）にある、西日本旅客鉄道（JR西日本）和歌山線の駅である。",
+    "駅東の国道24号沿いに「紀伊山田駅前」停留所があり、下記の各路線が発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "紀伊山田駅",
+    111955379
+   ],
+   [
+    "橋本市",
+    112204192
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "橋本市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A9%8B%E6%9C%AC%E5%B8%82",
+    "revision": 112204192,
+    "revision_time": "2026-12-18T17:38:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A9%8B%E6%9C%AC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代・現代",
+     "歴史 / 行政の沿革",
+     "著名な出身者・ゆかりの人物 / 歴史上の人物"
+    ],
+    "qid": "Q842098",
+    "chars": 1699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は日本国有鉄道の略称である。",
+     "quotes": [
+      "1952年（昭和27年）10月1日：日本国有鉄道（国鉄）和歌山線の橋本駅 - 高野口駅間に新設開業。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

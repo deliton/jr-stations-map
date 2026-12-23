@@ -2,7 +2,7 @@
  "station_id": "Q5367854",
  "name_ja": "武蔵溝ノ口駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -295,5 +295,124 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "武蔵溝ノ口駅",
+  "kana": "むさしみぞのくちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は神奈川県川崎市高津区にあり、東日本旅客鉄道（JR東日本）南武線の駅である。当駅は隣接する東急田園都市線・大井町線溝の口駅と一部区間で連絡運輸の取り扱いを行っている。",
+   "en": "The station is in Takatsu Ward, Kawasaki, Kanagawa Prefecture, and is a station on the Nambu Line operated by JR East. It handles connecting transport in some sections with the adjacent station on two nearby Tokyu lines.",
+   "quotes": [
+    "神奈川県川崎市高津区溝口一丁目にある、東日本旅客鉄道（JR東日本）南武線の駅。",
+    "当駅および隣接する東急田園都市線・大井町線溝の口駅を乗換駅とする一部区間での連絡運輸の取り扱いを行っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "溝の口",
+    "reading": null,
+    "term_en": "",
+    "ja": "溝の口駅は、当駅との乗換駅である東急田園都市線・大井町線の駅である。",
+    "en": "A station on the two nearby Tokyu lines that serves as a transfer station with this station.",
+    "quotes": [
+     "当駅との乗換駅である東急田園都市線・大井町線の溝の口駅を含む駅周辺を「ノクチ」と呼ぶことが多く"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "南武鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "南武鉄道は、1944年に国有化された鉄道会社である。",
+    "en": "The former private railway company was nationalized in 1944.",
+    "quotes": [
+     "1944年（昭和19年）4月1日：南武鉄道が国有化、運輸通信省南武線の駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "武蔵中原駅",
+    "reading": null,
+    "term_en": "Musashi-Nakahara Station",
+    "ja": "武蔵中原駅は、後に武蔵中原駅と呼ばれるようになった中原町駅である。",
+    "en": "A station that was previously named differently and was later renamed Musashi-Nakahara Station.",
+    "quotes": [
+     "当駅および中原町駅（後の武蔵中原駅）に旧国名「武蔵」を冠するよう駅名変更手続きがされ"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1998,
+   "quote": "1998年（平成10年）8月9日：南北自由通路の供用開始にあわせ橋上駅舎化。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武蔵溝ノ口駅",
+    112069840
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "溝口と川崎宿に続く地域の歴史",
+     "quotes": [
+      "川崎町で上水道整備が始まる。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅の周辺は、古くから多摩川沿いの交通の要衝であり、高津区の中心となっている。",
+     "quotes": [
+      "高津区役所の最寄り駅でもあり、商業・行政共に高津区の中心となっている。"
+     ]
+    }
+   }
+  ]
+ }
 }

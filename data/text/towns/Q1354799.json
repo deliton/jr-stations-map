@@ -2,7 +2,7 @@
  "town_id": "Q1354799",
  "name_ja": "毛呂山町",
  "name_en": "Moroyama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -93,7 +93,9 @@
    "quotes": [
     "縄文中期頃にはすでに人々が生活をしていた痕跡があり、これまでに約120ヶ所の遺跡が確認されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "縄文中期の生活痕跡と遺跡",
+   "title_en": "Middle Jomon period settlement traces and sites"
   },
   {
    "ja": "鎌倉時代には鎌倉街道上道が整備された。",
@@ -101,7 +103,9 @@
    "quotes": [
     "鎌倉時代には鎌倉街道上道が整備された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鎌倉時代の鎌倉街道上道",
+   "title_en": "Kamakura period highway, upper route"
   },
   {
    "ja": "1999年（平成11年）にゆずの里オートキャンプ場がオープンした。",
@@ -109,7 +113,9 @@
    "quotes": [
     "1999年（平成11年） - ゆずの里オートキャンプ場がオープンする。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -144,5 +150,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "ゆずの里オートキャンプ場の開業"
+  }
+ ]
 }

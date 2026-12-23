@@ -72,6 +72,7 @@ struct DataPresentationTests {
         #expect(try await store.place(id: "x") == nil)
         #expect(try await store.line(id: "x") == nil)
         #expect(try await store.search("x").isEmpty)
+        #expect(try await store.mapPlaces(.history, in: MapPlacesTests.close, limit: 1).isEmpty)
         #expect(try await store.nearestStations(to: PreviewData.kyotoSummary.coordinate, limit: 1).isEmpty)
     }
 

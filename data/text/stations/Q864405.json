@@ -2,7 +2,7 @@
  "station_id": "Q864405",
  "name_ja": "森駅",
  "town": "Q1354319",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -373,5 +373,111 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "森駅",
+  "kana": "もりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "森駅は北海道茅部郡森町にあるJR北海道函館本線の駅である。特急「北斗」が11往復運行され、新函館北斗駅で北海道新幹線と接続する。",
+   "en": "Mori Station is a station on the Hakodate Main Line operated by JR Hokkaido in Mori, Hokkaido. 11 round-trip limited express services run, and at Shin-Hakodate-Hokuto Station they connect with the Hokkaido Shinkansen.",
+   "quotes": [
+    "森駅（もりえき）は、北海道茅部郡森町字本町（ほんちょう）にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "特急「北斗」が11往復運行されていて（最短で札幌駅から2時間48分、新函館北斗駅まで26分、函館駅まで40分）、新函館北斗駅で北海道新幹線（新青森駅・東京駅方面）と接続する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "砂原支線",
+    "reading": null,
+    "term_en": "branch line to Oshima-Sawara",
+    "ja": "函館本線の大沼駅と当駅の間は、大沼公園駅経由の本線と渡島砂原駅経由の砂原支線に分かれている。",
+    "en": "Between Ōnuma Station on the Hakodate Main Line and this station, the line splits into a main line via Ōnuma-Kōen Station and a branch line via Oshima-Sawara Station.",
+    "quotes": [
+     "函館方面は大沼駅 - 当駅間が大沼公園駅経由の本線と渡島砂原駅経由の支線（砂原支線）に分かれており、両路線の乗り換え駅となっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "鯡供養塔",
+    "reading": null,
+    "term_en": "herring memorial tower",
+    "ja": "鯡供養塔は、1757年に茅部場所で大量に放置されたニシンを土中に埋め、その上に建てられた塔である。",
+    "en": "The herring memorial tower was built over herring that were dumped in large quantities at a local fishing post in 1757 and buried in the ground.",
+    "quotes": [
+     "1757年 - （宝暦7年）この頃茅部場所では、加工技術が発達していなかったことから、豊漁だったニシンが大量に放置されていた。そのため、これを土中に埋め、その上に鯡供養塔を建てた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "森駅 (北海道)",
+    111874973
+   ],
+   [
+    "森町 (北海道)",
+    112190400
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "森町 (北海道)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%AE%E7%94%BA_%28%E5%8C%97%E6%B5%B7%E9%81%93%29",
+    "revision": 112190400,
+    "revision_time": "2026-12-17T17:12:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A3%AE%E7%94%BA+%28%E5%8C%97%E6%B5%B7%E9%81%93%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 災害史 / 森町大火"
+    ],
+    "qid": "Q1354319",
+    "chars": 3464
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "北海道鉄道の開通と駅の変遷",
+     "quotes": [
+      "1903年（明治36年）",
+      "6月28日：北海道鉄道 本郷駅（現在の新函館北斗駅） - 当駅間の開通に伴い、同線の終着駅（一般駅）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "森駅の周辺は、江戸時代にニシン漁場として集落が形成された地域である。1858年に森村が鷲ノ木村から独立し、1902年に茅部郡森村が誕生した。",
+     "quotes": [
+      "1751年 - （宝暦元年）ニシンの漁場（茅部場所）として沿岸部に集落が形成された。",
+      "1858年 - （安政5年）箱館六ケ所が箱館奉行所より正式に「村」となったのをきっかけに、森・尾白内が鷲ノ木村より独立し、森村・尾白内村が成立した。",
+      "1902年 - (明治35年) 二級町村として茅部郡森村が誕生する。"
+     ]
+    }
+   }
+  ]
+ }
 }

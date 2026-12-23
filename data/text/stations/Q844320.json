@@ -2,7 +2,7 @@
  "station_id": "Q844320",
  "name_ja": "横須賀駅",
  "town": "Q200578",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -312,5 +312,104 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "横須賀駅",
+  "kana": "よこすかえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "横須賀駅は横須賀鎮守府を始めとした海軍関係施設へのアクセスや物資輸送のために開業された。第二次世界大戦後もしばらくの間、アメリカ海軍横須賀基地への物資輸送の拠点として機能した。",
+   "en": "Yokosuka Station opened to provide access to the naval headquarters and other naval facilities and to transport supplies. After World War II, it also functioned for some time as a hub for transporting supplies to the US Navy base in Yokosuka.",
+   "quotes": [
+    "当駅は、横須賀鎮守府を始めとした海軍関係施設へのアクセスや、物資輸送を行うため開業された経緯がある。",
+    "第二次世界大戦後も、しばらくの間アメリカ海軍横須賀基地への物資輸送の拠点として機能した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "横須賀駅は東日本旅客鉄道横須賀線の駅で、神奈川県横須賀市にある。貨物駅部分の大半はウェルシティ横須賀となり、横須賀市公共施設や超高層住宅が建てられている。",
+   "en": "Yokosuka Station is a station on the Yokosuka Line of JR East, located in Yokosuka City, Kanagawa Prefecture. Most of the former freight station area has become a district with city public facilities and high-rise housing.",
+   "quotes": [
+    "横須賀駅（よこすかえき）は、神奈川県横須賀市東逸見町一丁目にある、東日本旅客鉄道（JR東日本）横須賀線の駅である。",
+    "貨物駅部分の大半は、ウェルシティ横須賀として、横須賀市公共施設や超高層住宅「天空の街」等が建てられたが、当時の名残で道側（山側）と海側に数本の側線が現在も残されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ウェルシティ横須賀",
+    "reading": null,
+    "term_en": "",
+    "ja": "ウェルシティ横須賀は、横須賀駅の貨物駅部分の大半に建てられた市公共施設や超高層住宅がある一帯である。",
+    "en": "The district built on most of the former freight station area of Yokosuka Station, with city public facilities and high-rise housing.",
+    "quotes": [
+     "貨物駅部分の大半は、ウェルシティ横須賀として、横須賀市公共施設や超高層住宅「天空の街」等が建てられたが、当時の名残で道側（山側）と海側に数本の側線が現在も残されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "横須賀駅",
+    111974295
+   ],
+   [
+    "横須賀市",
+    112225391
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横須賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82",
+    "revision": 112225391,
+    "revision_time": "2026-12-20T10:12:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q200578",
+    "chars": 4195
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "海軍と貨物輸送の拠点として発展した駅",
+     "quotes": [
+      "当駅は、横須賀鎮守府を始めとした海軍関係施設へのアクセスや、物資輸送を行うため開業された経緯がある。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "車運車",
+     "text": "車運車は自動車を鉄道で運ぶための車両である。",
+     "quotes": [
+      "その後、車運車用の施設が開設され1980年頃まで利用されていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

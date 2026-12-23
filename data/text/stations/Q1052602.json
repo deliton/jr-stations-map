@@ -2,7 +2,7 @@
  "station_id": "Q1052602",
  "name_ja": "海芝浦駅",
  "town": "Q38283",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -183,5 +183,105 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "海芝浦駅",
+  "kana": "うみしばうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鶴見臨港鉄道の開業と東芝との結びつき",
+   "en": "Opening of the port railway and its link with Toshiba",
+   "quotes": [
+    "1940年（昭和15年）11月1日：鶴見臨港鉄道の駅として開業（旅客営業のみ）。",
+    "東芝の前身である「芝浦製作所」と、駅が海に接していることから名づけられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "海芝浦駅は、1940年に鶴見臨港鉄道の駅として開業した。駅名は東芝の前身である芝浦製作所と、駅が海に接していることに由来する。",
+   "en": "Umi-Shibaura Station opened in 1940 as a station of a port railway company. Its name comes from the predecessor of Toshiba and from the fact that the station sits on the sea.",
+   "quotes": [
+    "1940年（昭和15年）11月1日：鶴見臨港鉄道の駅として開業（旅客営業のみ）。",
+    "東芝の前身である「芝浦製作所」と、駅が海に接していることから名づけられた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "海芝浦駅は、神奈川県横浜市鶴見区にあるJR東日本鶴見線（海芝浦支線）の終着駅である。駅は東芝京浜事業所に隣接し、ホームは京浜運河に面している。",
+   "en": "Umi-Shibaura Station is the terminus of the Umi-Shibaura branch of the JR East Tsurumi Line in Tsurumi Ward, Yokohama, Kanagawa Prefecture. The station adjoins a Toshiba works, and its platform faces a canal.",
+   "quotes": [
+    "海芝浦駅（うみしばうらえき）は、神奈川県横浜市鶴見区末広町二丁目にある、東日本旅客鉄道（JR東日本）鶴見線（海芝浦支線）の駅。海芝浦支線の終着駅である。",
+    "駅ホームが京浜運河に面しており、東芝は敷地の一部を一般にも開放し、ホーム内に隣接して「海芝公園」が併設され、ここには一般乗客も立ち入れ、このあたりからは海や橋のある光景を電車の折り返しの時間まで楽しむことも可能であるため、そのために訪れる乗客もいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "海芝公園",
+    "reading": "うみしばこうえん",
+    "term_en": "Umishiba Park",
+    "ja": "海芝公園は、海芝浦駅に隣接する私設公園である。",
+    "en": "Umishiba Park is a private park adjoining Umi-Shibaura Station.",
+    "quotes": [
+     "海芝公園（うみしばこうえん）は、海芝浦駅に隣接する私設公園。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "海芝浦駅",
+    109812631
+   ],
+   [
+    "横浜市",
+    112098785
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82",
+    "revision": 112098785,
+    "revision_time": "2026-12-10T13:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 現市域各地の前史",
+     "歴史 / 神奈川開港と都市横浜の誕生・発展",
+     "歴史 / 震災と戦災、接収の時代",
+     "歴史 / 戦後の発展"
+    ],
+    "qid": "Q38283",
+    "chars": 6078
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "無人駅",
+     "text": "無人駅となるとは、駅に駅員が常駐しなくなることである。",
+     "quotes": [
+      "1971年（昭和46年）3月1日：無人駅となる。自動券売機を設置。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

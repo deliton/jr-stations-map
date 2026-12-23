@@ -2,7 +2,7 @@
  "station_id": "Q5358169",
  "name_ja": "神代駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -217,5 +217,98 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "神代駅",
+  "kana": "こうじろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "休止と再開を頻繁に繰り返した前身の駅",
+   "en": "Predecessor station that often closed and reopened",
+   "quotes": [
+    "現在の山陽本線上には前身となる同名の駅が存在し、休止と再開を頻繁に繰り返していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "1899年に神代駅（初代）が山陽鉄道由宇駅 - 大畠駅間に開設された。末期は臨時駅となり1916年に廃止されている。",
+   "en": "In 1899, the first Kōjiro Station was opened between Yū Station and Ōbatake Station on a former railway company's line. In its final years it became a temporary station, and it was abolished in 1916.",
+   "quotes": [
+    "1899年（明治32年）",
+    "7月23日：山陽鉄道由宇駅 - 大畠駅間に神代駅（初代）が開設。",
+    "末期は臨時駅となり1916年に廃止されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "神代駅は山口県岩国市にあるJR西日本山陽本線の駅である。駅周辺は平坦な部分が少なく、北西側はすぐ崖である。",
+   "en": "Kōjiro Station is a station on the San’yō Main Line operated by JR West in Iwakuni, Yamaguchi Prefecture. The area around the station has few flat areas, and there is a cliff right on the northwest side.",
+   "quotes": [
+    "神代駅（こうじろえき）は、山口県岩国市由宇町神東区原にある、西日本旅客鉄道（JR西日本）山陽本線の駅。",
+    "駅周辺は平坦な部分が少なく、北西側はすぐ崖である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "人絹町",
+    "reading": null,
+    "term_en": null,
+    "ja": "1925年に麻里布地区に工場が建設された後、軽工業の工場が進出して発展した工業地区の呼び名である。",
+    "en": "An industrial area that developed after a factory was built in a local district in 1925, when light industry factories moved in.",
+    "quotes": [
+     "1925年（大正14年）、現岩国駅周辺の麻里布地区に帝國人造絹糸（帝人）の工場が建設された。",
+     "以降岩国港を基盤にして山陽パルプ工業（現・日本製紙）、東洋紡績などの軽工業の工場が進出し、「人絹町」と呼ばれる工業地区が発展した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神代駅 (山口県)",
+    110567874
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "place name not from a source",
+    "item": "Rayon Town"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5356623",
  "name_ja": "出雲神西駅",
  "town": "Q825166",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -140,5 +140,110 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "出雲神西駅",
+  "kana": "いずもじんざいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "出雲神西駅は島根県出雲市東神西町にあるJR西日本山陰本線の駅である。島根県内のJRの駅としては最も新しい。",
+   "en": "Izumo-Jinzai Station is a JR West station on the San'in Main Line in Izumo, Shimane Prefecture. It is the newest JR station in Shimane Prefecture.",
+   "quotes": [
+    "出雲神西駅（いずもじんざいえき）は、島根県出雲市東神西町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "島根県内のJRの駅としては最も新しい。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "出雲大社口駅",
+    "reading": null,
+    "term_en": "",
+    "ja": "1993年3月に観光振興を目的として神西駅から改称された駅名である。",
+    "en": "The station was renamed from its former name in March 1993 to promote tourism.",
+    "quotes": [
+     "1993年3月に観光振興を目的として駅名を「出雲大社口駅」（いずもたいしゃぐちえき）に改称した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "雲州木綿",
+    "reading": null,
+    "term_en": "Local cotton cloth",
+    "ja": "近世後期以降に出雲平野で盛んに生産された木綿である。",
+    "en": "Cotton cloth widely produced on a regional plain from the late early-modern period onward.",
+    "quotes": [
+     "近世後期以降、出雲平野は「雲州木綿」の生産が盛んになり、旧平田市はその集散地として栄えた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "出雲神西駅",
+    110961606
+   ],
+   [
+    "出雲市",
+    112224772
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "出雲市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%87%BA%E9%9B%B2%E5%B8%82",
+    "revision": 112224772,
+    "revision_time": "2026-12-20T09:25:03Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%87%BA%E9%9B%B2%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世～近代",
+     "歴史 / 中世～近代 / 雲州木綿",
+     "歴史 / 中世～近代 / 繊維工業の町",
+     "歴史 / 第二次大戦以降",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q825166",
+    "chars": 3050
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業から駅名変更を重ねた歴史",
+     "quotes": [
+      "開業時の駅名は「神西駅」（じんざいえき）。1982年（昭和57年）の山陰本線伯耆大山 - 知井宮（現・西出雲駅）間の電化時に車両基地への用地提供の条件として開業した。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "出雲神西駅の周辺は、古くから出雲平野の一角として栄えた地域である。駅は1982年に神西駅として開業し、出雲大社への交通手段の不足などを理由に、1993年と1999年に駅名が変更された。",
+     "quotes": [
+      "出雲平野は古くから肥沃であり、遺跡、古墳およびその出土品の種類や数の豊富さ等から、古代から大勢力があったことは確実視されている。",
+      "1982年（昭和57年）7月1日：国鉄山陰本線の知井宮（現・西出雲駅） - 江南間に神西駅として新設開業。旅客営業のみ。",
+      "1993年（平成5年）3月18日：出雲大社口駅に改称。",
+      "1999年（平成11年）3月13日：出雲神西駅に改称。"
+     ]
+    }
+   }
+  ]
+ }
 }

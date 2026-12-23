@@ -2,7 +2,7 @@
  "station_id": "Q5643995",
  "name_ja": "浜河内駅",
  "town": "Q861239",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -91,5 +91,91 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "浜河内駅",
+  "kana": "はまごうちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "周辺は民家と田畑が点在する集落であり、特に大規模な商業施設等は無い。",
+   "en": "The area is a settlement of private houses dotted with paddies and fields, with no particularly large commercial facilities or the like.",
+   "quotes": [
+    "周辺は民家と田畑が点在する集落であり、特に大規模な商業施設等は無い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山陽小野田市にある、西日本旅客鉄道（JR西日本）小野田線支線の駅である。列車は朝夕のみしか発着が無い。",
+   "en": "It is a station on the branch of the JR West Onoda Line in Sanʼyō-Onoda City. Trains only arrive and depart in the morning and evening.",
+   "quotes": [
+    "山口県山陽小野田市大字小野田字夏目にある、西日本旅客鉄道（JR西日本）小野田線支線（通称：本山支線）の駅。",
+    "列車は朝夕のみしか発着が無い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "本山支線",
+    "reading": null,
+    "term_en": "Motoyama branch line",
+    "ja": "小野田線支線の通称である。",
+    "en": "An informal name for the branch of the Onoda Line.",
+    "quotes": [
+     "西日本旅客鉄道（JR西日本）小野田線支線（通称：本山支線）の駅。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "浜河内駅",
+    110578730
+   ],
+   [
+    "山陽小野田市",
+    112225326
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "山陽小野田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82",
+    "revision": 112225326,
+    "revision_time": "2026-12-20T10:07:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B1%B1%E9%99%BD%E5%B0%8F%E9%87%8E%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861239",
+    "chars": 819
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "国鉄時代の新設開業と民営化",
+     "quotes": [
+      "1957年（昭和32年）6月1日：国鉄小野田線雀田駅 - 長門本山駅間に新設開業。無人駅。",
+      "1987年（昭和62年）4月1日：国鉄分割民営化に伴い、西日本旅客鉄道（JR西日本）が継承。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

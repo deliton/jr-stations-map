@@ -2,7 +2,7 @@
  "station_id": "Q872845",
  "name_ja": "各務ケ原駅",
  "town": "Q641491",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -192,5 +192,97 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "各務ケ原駅",
+  "kana": "かがみがはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "各務ケ原駅は、1920年に高山線の終着駅として開業した。1921年に美濃太田駅まで延伸されて途中駅となった。駅の周りは各務原市の一部である。",
+   "en": "Kagamigahara Station opened in 1920 as the terminus of the former line. In 1921 it was extended to Mino-Ōta Station and became an intermediate station. The area around the station is part of Kakamigahara.",
+   "quotes": [
+    "1920年（大正9年）11月1日：高山線（1934年、高山本線に改称）の岐阜駅 - 各務ケ原駅間開通と同時に、その終着駅として開業し、旅客および貨物の取り扱いを開始する。",
+    "1921年（大正10年）11月12日：高山線が美濃太田駅まで延伸し、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "各務ケ原駅は岐阜県各務原市にあり、東海旅客鉄道（JR東海）高山本線の駅である。駅の周りには名古屋鉄道各務原線の名電各務原駅や、岐阜信用金庫各務原駅前支店などがある。",
+   "en": "Kagamigahara Station is in Kakamigahara, Gifu Prefecture. It is a station on JR Central's Takayama Main Line. Nearby are a Nagoya Railroad station on the Kakamigahara Line and a credit union branch in front of the station.",
+   "quotes": [
+    "各務ケ原駅（かがみがはらえき）は、岐阜県各務原市鵜沼各務原町一丁目にある、東海旅客鉄道（JR東海）高山本線の駅である。駅番号はCG04。",
+    "名古屋鉄道各務原線 名電各務原駅",
+    "岐阜信用金庫 各務原駅前支店"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "高山本線",
+    "reading": null,
+    "term_en": "Takayama Main Line",
+    "ja": "高山本線は、高山線が1934年に改称された路線である。",
+    "en": "The Takayama Main Line was renamed in 1934 from the former line.",
+    "quotes": [
+     "1920年（大正9年）11月1日：高山線（1934年、高山本線に改称）の岐阜駅 - 各務ケ原駅間開通と同時に、その終着駅として開業し、旅客および貨物の取り扱いを開始する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2018,
+   "quote": "2018年（平成30年）11月：駅舎の元テナント部分が取り壊され、駅部のみに改築される。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "各務ケ原駅",
+    108910832
+   ],
+   [
+    "各務原市",
+    112198870
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "各務原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82",
+    "revision": 112198870,
+    "revision_time": "2026-12-18T09:17:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%84%E5%8B%99%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 各務原市発足まで",
+     "歴史 / 各務原市発足後"
+    ],
+    "qid": "Q641491",
+    "chars": 2413
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "高山線開通と各務原の発展",
+     "quotes": [
+      "1920年（大正9年）11月1日：高山線（1934年、高山本線に改称）の岐阜駅 - 各務ケ原駅間開通と同時に、その終着駅として開業し、旅客および貨物の取り扱いを開始する。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

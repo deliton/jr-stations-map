@@ -2,7 +2,7 @@
  "station_id": "Q5358101",
  "name_ja": "大畠駅",
  "town": "Q329797",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -299,5 +299,111 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大畠駅",
+  "kana": "おおばたけえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは大島航路と結びついた場所だった。1899年に大島渡船用桟橋が大畠駅近辺へ造られ大島港から移った。1976年には大島連絡船が廃止された。",
+   "en": "The area around the station was tied to the ferry route to the island. In 1899 a ferry pier was built near Ōbatake Station, moving from the island's port. In 1976 the island connecting ferry was abolished.",
+   "quotes": [
+    "大島渡船用桟橋が大畠駅近辺へ造られ大島港から移った。",
+    "1921年（大正10年）7月28日：山口県営大島航路開設。",
+    "1976年（昭和51年）7月2日：大島連絡船廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大畠駅は山口県柳井市神代東瀬戸にあり、西日本旅客鉄道（JR西日本）山陽本線の駅である。2022年10月1日から無人駅となっている。",
+   "en": "Ōbatake Station is in Yanai, Yamaguchi Prefecture. It is a JR West station on the San’yō Main Line. Since 1 October 2022 it has been an unstaffed station.",
+   "quotes": [
+    "大畠駅（おおばたけえき）は、山口県柳井市神代東瀬戸にある、西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "2022年（令和4年）",
+    "10月1日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "人絹町",
+    "reading": null,
+    "term_en": "",
+    "ja": "帝人の工場などが建設されて発展した工業地区の呼び名である。",
+    "en": "An industrial district that developed after factories such as Teijin's were built there.",
+    "quotes": [
+     "1925年（大正14年）、現岩国駅周辺の麻里布地区に帝國人造絹糸（帝人）の工場が建設された。",
+     "以降岩国港を基盤にして山陽パルプ工業（現・日本製紙）、東洋紡績などの軽工業の工場が進出し、「人絹町」と呼ばれる工業地区が発展した。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "岩国領",
+    "reading": null,
+    "term_en": "",
+    "ja": "吉川家が治める6万石の領地である。",
+    "en": "A 60,000-koku domain ruled by the Yoshikawa family.",
+    "quotes": [
+     "以後、岩国は、吉川家が治める岩国領6万石の城下町として発展していく。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2025,
+   "quote": "11月1日：新駅舎部分の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大畠駅",
+    110518135
+   ],
+   [
+    "岩国市",
+    112225284
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岩国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%9B%BD%E5%B8%82",
+    "revision": 112225284,
+    "revision_time": "2026-12-20T10:03:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A9%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 災害"
+    ],
+    "qid": "Q329797",
+    "chars": 1690
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "大島航路と歩んだ駅",
+     "quotes": [
+      "1921年（大正10年）7月28日：山口県営大島航路開設。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

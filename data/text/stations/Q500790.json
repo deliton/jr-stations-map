@@ -2,7 +2,7 @@
  "station_id": "Q500790",
  "name_ja": "西八王子駅",
  "town": "Q208863",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -279,5 +279,101 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西八王子駅",
+  "kana": "にしはちおうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道省の駅として開設",
+   "en": "Opened as a Ministry of Railways station",
+   "quotes": [
+    "1939年（昭和14年）4月1日：鉄道省の駅として開設。旅客営業のみ。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある八王子は江戸時代、甲州街道中で最大の宿場町として栄えた。",
+   "en": "The Hachiōji where the station is located prospered during the Edo period as the largest post town on a major highway.",
+   "quotes": [
+    "その結果、八王子横山十五宿は甲州街道中で最大の宿場町として、また多摩地域の物資の集散地として栄えた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西八王子駅は東京都八王子市にある、JR東日本中央本線の駅である。南口方面は主に住宅街となっている。",
+   "en": "Nishi-Hachiōji Station is a station on the Chūō Main Line of JR East, located in Hachiōji, Tokyo. The area toward the south exit is mainly residential.",
+   "quotes": [
+    "西八王子駅（にしはちおうじえき）は、東京都八王子市千人町二丁目にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "南口方面はスーパーや商店が集合している場所はあるが、主に住宅街となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "絹の道",
+    "reading": null,
+    "term_en": "Silk Road",
+    "ja": "横浜と八王子を結んでいた神奈川往還が、後に研究者から「絹の道（シルクロード）」と呼ばれた道のことである。",
+    "en": "The old highway linking Yokohama and Hachiōji, which researchers later called the Silk Road.",
+    "quotes": [
+     "神奈川県の最大都市である横浜と、当時は神奈川県の第二都市であった八王子との間を結んでいた神奈川往還は、後に民俗史・郷土史研究者から「絹の道（シルクロード）」と呼ばれ、絹の道資料館はこうした歴史を伝える。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西八王子駅",
+    111898402
+   ],
+   [
+    "八王子市",
+    112232140
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八王子市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82",
+    "revision": 112232140,
+    "revision_time": "2026-12-21T01:34:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E7%8E%8B%E5%AD%90%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 安土桃山時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 明治",
+     "歴史 / 近代 / 大正",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 近代 / 平成",
+     "歴史 / 沿革 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q208863",
+    "chars": 2604
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The city where the station is located, Hachiōji, flourished in the Edo period as the largest post town on the main highway of the Kōshū region."
+   }
+  ]
+ },
+ "retranslated": 2
 }

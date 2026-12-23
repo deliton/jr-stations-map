@@ -2,7 +2,7 @@
  "station_id": "Q3611230",
  "name_ja": "白木山駅",
  "town": "Q34664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -223,5 +223,98 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "白木山駅",
+  "kana": "しらきやまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "芸備鉄道から国有化を経た駅の歴史",
+   "en": "A station's history from the Geibi Railway through nationalization",
+   "quotes": [
+    "1937年（昭和12年）7月1日：芸備鉄道国有化に伴い停車場となる。同時に白木山駅（しらきやまえき）に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "当駅は西日本旅客鉄道（JR西日本）芸備線の駅であり、広島県広島市安佐北区白木町にある。駅正面は住宅が立ち並んでおり、駅裏側は田畑が広がっている。",
+   "en": "The station is on the Geibi Line of JR West, located in a town in Asakita Ward, Hiroshima, Hiroshima Prefecture. Houses line the area in front of the station, and fields and farmland spread out behind it.",
+   "quotes": [
+    "白木山駅（しらきやまえき）は、広島県広島市安佐北区白木町大字三田にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "駅正面は住宅が立ち並んでいる。",
+    "駅裏（ホームの反対）側は道を挟み田畑が広がっており長閑である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "白木山駅",
+    110637281
+   ],
+   [
+    "広島市",
+    112226030
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "広島市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E5%B8%82",
+    "revision": 112226030,
+    "revision_time": "2026-12-20T11:02:22Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%83%E5%B3%B6%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q34664",
+    "chars": 6058
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "白木山駅の周辺は、1930年に芸備鉄道の白木山口停留場として開設された地域である。駅名は駅名にもなっている白木山に由来するものである。",
+     "quotes": [
+      "1930年（昭和5年）1月1日：芸備鉄道の白木山口停留場として開設。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "停留場",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "This station is on the Geibi Line operated by JR West, in Shiraki Town, Asakita Ward, Hiroshima, Hiroshima Prefecture. The front of the station is lined with houses, and the back of the station opens onto fields."
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q2490291",
  "name_ja": "当別駅",
  "town": "Q1348675",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -533,5 +533,97 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "当別駅",
+  "kana": "とうべつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "当別駅の周辺では、1927年に江当軌道の当別駅が開業し、1936年に廃止された。1947年に当別村が町制を施行し、当別町となる。",
+   "en": "Around Tōbetsu Station, the Tōbetsu Station of a former tramway company opened in 1927 and was abolished in 1936. In 1947 Tōbetsu Village was promoted to town status and became Tobetsu.",
+   "quotes": [
+    "1927年（昭和2年）8月18日：江当軌道 当別 - 江別間の営業開始に伴い、当別駅開業。",
+    "1936年（昭和11年）5月1日：江当軌道の廃線に伴い、当別駅廃止。",
+    "1947年（昭和22年）5月3日 - 北海道庁が地方公共団体の北海道へ変更。7月1日、当別村が町制を施行し、当別町となる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "当別駅は当別町にある北海道旅客鉄道札沼線（学園都市線）の駅である。駅周辺は市街地である。",
+   "en": "Tōbetsu Station is a station on the JR Hokkaido Sasshō Line (nicknamed the academic city line) in Tobetsu. The area around the station is built-up.",
+   "quotes": [
+    "当別駅（とうべつえき）は、北海道石狩郡当別町錦町にある北海道旅客鉄道（JR北海道）札沼線（学園都市線）の駅である。",
+    "駅周辺は市街地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "当別駅",
+    111684325
+   ],
+   [
+    "当別町",
+    112190373
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "当別町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BD%93%E5%88%A5%E7%94%BA",
+    "revision": 112190373,
+    "revision_time": "2026-12-17T17:08:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BD%93%E5%88%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q1348675",
+    "chars": 522
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "石狩当別駅としての開業から現在まで",
+     "quotes": [
+      "1934年（昭和9年）11月20日：国有鉄道札沼南線桑園駅 - 当駅間の開通に伴い、同線の石狩当別駅（いしかりとうべつえき）として開業。一般駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1994,
+     "quote": "1994年（平成6年）11月2日：橋上駅となり、北口が開設。"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "place name not from a source",
+    "item": "Tobetsu Station is a station on the JR Hokkaido Sasshō Line, whose nickname means Academic City Line, in Tobetsu. The area around the station is a built-up area."
+   }
+  ]
+ },
+ "retranslated": 2
 }

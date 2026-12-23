@@ -2,7 +2,7 @@
  "station_id": "Q4696540",
  "name_ja": "愛別駅",
  "town": "Q1355434",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -195,7 +195,7 @@
   {
    "year": 1922,
    "ja": "新旭川駅 - 愛別駅間の開業に伴い、愛別駅が一般駅として開業する",
-   "en": "Aibetsu Station opens as an ordinary station with the opening of the Shin-Asahikawa Station - Aibetsu Station section.",
+   "en": "With the opening of the Shin-Asahikawa Station to Aibetsu Station section, Aibetsu Station opens as an ordinary station.",
    "quote": "1922年（大正11年）11月4日：鉄道省石北線新旭川駅 - 当駅間開業に伴い開業（一般駅）。",
    "source": "S1"
   },
@@ -286,5 +286,123 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "愛別駅",
+  "kana": "あいべつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "石北線開業と駅の歴史",
+   "en": "Sekihoku Line opening and station history",
+   "quotes": [
+    "1922年（大正11年）11月4日：鉄道省石北線新旭川駅 - 当駅間開業に伴い開業（一般駅）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "愛別駅は1922年に鉄道省石北線の一般駅として開業した。1923年には上川駅間が延伸開業し、駅の周りは路線の拡張とともに発展した。",
+   "en": "Aibetsu Station opened in 1922 as an ordinary station on the Railway Ministry's Sekihoku Line. In 1923 the line was extended to Kamikawa Station, and the area around the station developed along with the expansion of the line.",
+   "quotes": [
+    "1922年（大正11年）11月4日：鉄道省石北線新旭川駅 - 当駅間開業に伴い開業（一般駅）。",
+    "1923年（大正12年）11月15日：当駅 - 上川駅間延伸開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "現駅舎は1976年12月6日から営業を開始している。駅は愛別町にあり、北海道旅客鉄道石北本線の駅である。",
+   "en": "The current station building has been operating since December 6, 1976. The station is in Aibetsu and is a station on the Sekihoku Main Line of JR Hokkaido.",
+   "quotes": [
+    "1976年（昭和51年）12月6日：現駅舎での営業を開始。12月15日に落成式。",
+    "愛別駅（あいべつえき）は、北海道上川郡愛別町字東町にある北海道旅客鉄道（JR北海道）石北本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1976,
+   "quote": "1976年（昭和51年）12月6日：現駅舎での営業を開始。12月15日に落成式。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "愛別駅",
+    109425932
+   ],
+   [
+    "愛別町",
+    112190607
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "愛別町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%84%9B%E5%88%A5%E7%94%BA",
+    "revision": 112190607,
+    "revision_time": "2026-12-17T17:31:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%84%9B%E5%88%A5%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1355434",
+    "chars": 144
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "駅の業務を外部に委託する形態であり、愛別駅では1984年に簡易委託化された。",
+     "quotes": [
+      "11月10日：CTC化後第2次合理化の際、駅員無配置駅となる。簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "愛別駅",
+     "en": "Aibetsu Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "上川駅",
+     "en": "Kamikawa Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "愛別町",
+     "en": "Aibetsu Town"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "The current station building has been in service since December 6, 1976. The station is in Aibetsu Town and is a station on the Sekihoku Main Line operated by JR Hokkaido."
+   }
+  ]
+ },
+ "retranslated": 2
 }

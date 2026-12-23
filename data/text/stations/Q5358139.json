@@ -2,7 +2,7 @@
  "station_id": "Q5358139",
  "name_ja": "千丁駅",
  "town": "Q734479",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,5 +130,100 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "千丁駅",
+  "kana": "せんちょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "千丁村と駅名の由来",
+   "en": "Senchō Village and the Origin of the Station Name",
+   "quotes": [
+    "開業時の地名（八代郡千丁村）が由来。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "千丁村は古閑出村など4村の合併で成立した村である。",
+   "en": "Senchō Village was formed by the merger of four villages, including one other village.",
+   "quotes": [
+    "千丁村は八代郡古閑出村・新牟田村・吉王丸村・大牟田村の4村が合併して成立した村だが、この4村の面積の合計が千町歩（約9.9平方キロ）に近かったために「千丁」と命名されたという。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "千丁駅は熊本県八代市にある、JR九州鹿児島本線の駅である。西側は田畑と住宅が混在しており、東側の駅裏にはイグサ畑が広がっている。",
+   "en": "Senchō Station is a station in Yatsushiro, Kumamoto Prefecture, on the Kagoshima Main Line of JR Kyushu. The west side has a mix of fields and houses, and behind the station on the east side, rush fields spread out.",
+   "quotes": [
+    "千丁駅（せんちょうえき）は、熊本県八代市千丁町吉王丸にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "西側は田畑と住宅が混在しているが、東側の駅裏にはイグサ畑が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "千町歩",
+    "reading": null,
+    "term_en": null,
+    "ja": "千町歩は約9.9平方キロである。",
+    "en": null,
+    "quotes": [
+     "千丁村は八代郡古閑出村・新牟田村・吉王丸村・大牟田村の4村が合併して成立した村だが、この4村の面積の合計が千町歩（約9.9平方キロ）に近かったために「千丁」と命名されたという。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "千丁駅",
+    111729345
+   ],
+   [
+    "八代市",
+    112227949
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八代市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%BB%A3%E5%B8%82",
+    "revision": 112227949,
+    "revision_time": "2026-12-20T13:54:37Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E4%BB%A3%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 市域の変遷（市町村制施行以後）",
+     "八代市出身の人物 / 歴史上の人物"
+    ],
+    "qid": "Q734479",
+    "chars": 2633
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "thousand chō of land"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "One thousand chō of land is about 9.9 square kilometers."
+   }
+  ]
+ }
 }

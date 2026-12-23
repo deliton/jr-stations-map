@@ -2,7 +2,7 @@
  "station_id": "Q844315",
  "name_ja": "潮見駅",
  "town": "Q215175",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -165,5 +165,75 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "潮見駅",
+  "kana": "しおみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "当初は建設計画がなかった駅",
+   "en": "A station not in the original plans",
+   "quotes": [
+    "京葉線の新木場 - 東京間が計画される当初、当駅を建設する計画はなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "潮見駅は、京葉線が東京駅まで延伸された1990年に開業した駅である。",
+   "en": "Shiomi Station opened in 1990, the year the Keiyō Line was extended to Tokyo Station.",
+   "quotes": [
+    "1990年（平成2年）3月10日 - 京葉線が東京駅まで延伸し、それに伴い潮見駅・越中島駅が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "潮見駅は東京都江東区にある、JR東日本京葉線の駅である。京葉線の列車のほか、西船橋駅から武蔵野線に乗り入れる列車も停車する。",
+   "en": "Shiomi Station is in Kōtō Ward, Tokyo, and is a JR East station on the Keiyō Line. Keiyō Line trains stop here, as do trains that run onto the Musashino Line from Nishi-Funabashi Station.",
+   "quotes": [
+    "潮見駅（しおみえき）は、東京都江東区潮見二丁目にある、東日本旅客鉄道（JR東日本）京葉線の駅である。",
+    "京葉線の列車のほか、西船橋駅から武蔵野線に乗り入れる列車も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "潮見駅",
+    111335124
+   ],
+   [
+    "江東区",
+    111769694
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "江東区",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E6%9D%B1%E5%8C%BA",
+    "revision": 111769694,
+    "revision_time": "2026-11-14T16:10:41Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B1%9F%E6%9D%B1%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q215175",
+    "chars": 2110
+   }
+  ],
+  "dropped": []
+ }
 }

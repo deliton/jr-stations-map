@@ -2,7 +2,7 @@
  "station_id": "Q844260",
  "name_ja": "田浦駅",
  "town": "Q200578",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -266,5 +266,91 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田浦駅",
+  "kana": "たうらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "田浦駅の周辺は、旧海軍時代に建てられた古い建築物が多く残る地域である。南口は住宅地となっている。",
+   "en": "The area around Taura Station has many old buildings from the former navy era. The south exit is a residential area.",
+   "quotes": [
+    "旧海軍時代に建てられた古い建築物も多く残っているのが特徴。",
+    "南口は住宅地となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "今の駅舎は1959年（昭和34年）に改築された橋上駅舎である。乗り入れる路線は横須賀線である。駅の北口は狭く、南口にのみ小さな駅前広場が存在し、路線バスが発着する。",
+   "en": "The current station building is a footbridge-style station building rebuilt in 1959. The Yokosuka Line runs through it. The north exit is narrow, and only the south exit has a small station plaza, where route buses arrive and depart.",
+   "quotes": [
+    "東日本旅客鉄道（JR東日本）横須賀線の駅である。",
+    "1959年（昭和34年）5月24日：駅舎改築（橋上駅舎化）。",
+    "北口は狭いため、南口にのみ小さな駅前広場が存在し、路線バスが発着する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田浦駅",
+    111880122
+   ],
+   [
+    "横須賀市",
+    112225391
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横須賀市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82",
+    "revision": 112225391,
+    "revision_time": "2026-12-20T10:12:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E9%A0%88%E8%B3%80%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q200578",
+    "chars": 4195
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "田浦駅周辺の歴史",
+     "quotes": [
+      "1904年（明治37年）5月1日：官設鉄道の逗子 - 横須賀間に駅を設置し開業する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "田浦廃村",
+     "text": "",
+     "quotes": [],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

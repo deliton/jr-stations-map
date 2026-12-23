@@ -48,6 +48,38 @@ struct MapHomeTests {
         #expect(model.selection?.detail.id == "Q801655")
     }
 
+    @Test func theMarkedStationIsTheOneOnTheSheetWithItsLines() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        #expect(model.marked == nil)
+        await model.start(near: Self.kyotoCentre)
+        let marked = try #require(model.marked)
+        #expect(marked.id == "Q801046")
+        #expect(marked.hub(at: "Q801046")?.lines.count == 5)
+        #expect(marked.hub(at: "Q283196") == nil)
+        #expect(marked.coordinate == model.selection?.detail.summary.coordinate)
+        await model.pick("Q283196")
+        #expect(model.marked?.id == "Q283196")
+        await model.start(near: Self.kyotoCentre)
+        #expect(model.marked?.id == "Q283196")
+    }
+
+    @Test func aLineRunByTwoOperatorsIsNamedOnce() async throws {
+        let inotani = try #require(try await StationLibrary.bundled().station(id: "Q5357888"))
+        #expect(inotani.lines.map(\.line.name.japanese) == ["高山本線", "高山本線"])
+        #expect(SelectedStation(inotani).lines.map(\.name.japanese) == ["高山本線"])
+    }
+
+    @Test func theSheetKnowsWhetherAStationHasPlacesNearby() async throws {
+        let model = MapSelectionModel(store: try StationLibrary.bundled())
+        await model.pick("Q801046")
+        #expect(model.selection?.hasPlaces == true)
+        await model.pick("Q1042474")
+        #expect(model.selection?.hasPlaces == false)
+        let empty = MapSelectionModel(store: FakeStationStore(town: nil))
+        await empty.pick("Q801046")
+        #expect(empty.selection?.hasPlaces == false)
+    }
+
     @Test func withoutDataNothingIsSelected() async {
         let model = MapSelectionModel(store: nil)
         await model.start(near: Self.kyotoCentre)
@@ -118,22 +150,24 @@ struct MapHomeTests {
     }
 
     @Test func sheetAndMarkerButtonsPassTheStation() {
+        var routes: [Route] = []
+        let sheet = MapStationSheet(selection: StationSample.nearby) { routes.append($0) }
+        sheet.open()
+        sheet.openNearby()
+        #expect(routes == [.station("Q801046"), .nearby("Q801046")])
         var opened: [String] = []
-        MapStationSheet(selection: StationSample.selection) { opened.append($0) }.open()
         let record = StationRecord(id: "Q1", title: "A", latitude: 35, longitude: 135)
-        StationMapMarker(station: record, isSelected: false) { opened.append($0) }.select()
-        #expect(opened == ["Q801046", "Q1"])
+        StationMapMarker(station: record, hub: nil) { opened.append($0) }.select()
+        #expect(opened == ["Q1"])
     }
 
     @Test func homeShowsTheMapWithItsSheet() async throws {
         let library = try StationLibrary.bundled()
         let map = StationMapModel.bundled()
-        let window = try Host.show(
-            VStack {
-                HostedScreenTests.screen(ContentView(), store: library)
-                MapHomeView(map: map, store: library) { _ in }
-            }
-        )
+        let content = try Host.show(HostedScreenTests.screen(ContentView(), store: library))
+        try await Host.settle()
+        content.isHidden = true
+        let window = try Host.show(MapHomeView(map: map, store: library) { _ in })
         for _ in 0..<40 where map.status == .loading {
             try await Host.settle()
         }
@@ -142,20 +176,48 @@ struct MapHomeTests {
         window.isHidden = true
     }
 
+    @Test func aSecondRowOfLinesKeepsTheirOrder() {
+        #expect(StationSheetLines.halves(of: RailLine.kyotoStation).map(\.count) == [3, 2])
+        #expect(StationSheetLines.halves(of: RailLine.kyotoStation).flatMap(\.self) == RailLine.kyotoStation)
+        #expect(StationSheetLines.halves(of: [.nara]) == [[.nara]])
+    }
+
+    @Test(arguments: [
+        "Q801046", "Q283196", "Q801692", "Q801551", "Q801293", "Q385879", "Q701753", "Q801442", "Q4981057", "Q801505",
+        "Q3660507",
+    ])
+    func theSheetKeepsToTheHeightTheMapLeavesFree(id: String) async throws {
+        let detail = try #require(try await StationLibrary.bundled().station(id: id))
+        let selection = MapSelection(detail: detail, fact: nil, hasPlaces: true)
+        for language in ["ja_JP", "en_US"] {
+            let locale = Locale(identifier: language)
+            let sheet = MapStationSheet(selection: selection, isNearest: true, trip: StationSample.trip) { _ in }
+            #expect(Self.height(sheet, locale) <= Self.height(StationSheetReserve { _ in }, locale), "\(language)")
+        }
+    }
+
+    static func height(_ view: some View, _ locale: Locale) -> CGFloat {
+        let host = UIHostingController(rootView: view.environment(\.locale, locale))
+        host.safeAreaRegions = []
+        return host.sizeThatFits(in: CGSize(width: 393, height: 852)).height
+    }
+
     @Test func sheetsRender() async throws {
         let window = try Host.show(
             VStack {
                 MapStationSheet(
-                    selection: StationSample.selection,
-                    nearest: NearestStationLabel(stationID: StationSample.kyoto.id, distance: .meters(420))
+                    selection: StationSample.nearby, isNearest: true, trip: StationSample.trip
                 ) { _ in }
+                MapStationSheet(selection: StationSample.nearby, trip: StationSample.trip) { _ in }
+                    .dynamicTypeSize(.accessibility3)
                 MapStationSheet(selection: MapSelection(detail: StationScreenTests.bare, fact: nil)) { _ in }
                 if let fact = StationSample.selection.fact {
                     MapAreaSheet(fact: fact, onClose: {})
                 }
                 AreaChip(town: StationSample.town.name, isOn: true) {}
                 StationMapMarker(
-                    station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135), isSelected: true
+                    station: StationRecord(id: "a", title: "A", latitude: 35, longitude: 135),
+                    hub: StationSample.hub(lines: 1)
                 ) { _ in }
             }
         )
@@ -167,6 +229,7 @@ struct MapHomeTests {
 struct SlowStationStore: StationStore {
     let base: any StationStore
     let slowID: String
+    var placesDelay = Duration.zero
 
     func dataset() async throws -> DatasetInfo { try await base.dataset() }
 
@@ -182,6 +245,11 @@ struct SlowStationStore: StationStore {
     func places(near stationID: String) async throws -> [PlaceSummary] { try await base.places(near: stationID) }
 
     func place(id: String) async throws -> PlaceDetail? { try await base.place(id: id) }
+
+    func mapPlaces(_ layer: PinLayer, in area: StationArea, limit: Int) async throws -> [MapPlaceRecord] {
+        try await Task.sleep(for: placesDelay)
+        return try await base.mapPlaces(layer, in: area, limit: limit)
+    }
 
     func line(id: String) async throws -> LineProfile? { try await base.line(id: id) }
 

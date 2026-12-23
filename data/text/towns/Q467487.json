@@ -2,7 +2,7 @@
  "town_id": "Q467487",
  "name_ja": "倉敷市",
  "name_en": "Kurashiki",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -249,7 +249,9 @@
    "quotes": [
     "日本最初とされる海水浴場の一つが沙美に開場。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "沙美海水浴場の開場",
+   "title_en": "Opening of a seaside swimming beach"
   },
   {
    "ja": "1934年に鷲羽山・王子が岳が瀬戸内海国立公園に指定された。",
@@ -257,7 +259,9 @@
    "quotes": [
     "1934年（昭和9年） - 鷲羽山・王子が岳が瀬戸内海国立公園に指定される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鷲羽山・王子が岳の国立公園指定",
+   "title_en": "National park designation for two peaks"
   },
   {
    "ja": "1945年に水島空襲が発生し、水島航空機製作所が破壊された。",
@@ -265,7 +269,9 @@
    "quotes": [
     "1945年（昭和20年） - 水島空襲が発生（6月22日）。水島航空機製作所が米軍の空襲により破壊される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1954年に鷲羽山遺跡が発見された。",
@@ -273,9 +279,19 @@
    "quotes": [
     "鷲羽山遺跡が発見される。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鷲羽山遺跡の発見",
+   "title_en": "Discovery of an archaeological site"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "水島空襲と航空機製作所の被害"
+  }
+ ]
 }

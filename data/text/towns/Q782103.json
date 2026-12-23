@@ -2,7 +2,7 @@
  "town_id": "Q782103",
  "name_ja": "瑞穂市",
  "name_en": "Mizuho",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -94,7 +94,9 @@
     "戦国時代から江戸時代初期にかけて赤坂から現在の瑞穂市内を通って加納に至る道が整備され、後に中山道とされる。",
     "この時呂久川（現：揖斐川）に呂久の渡しが設けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "中山道の宿場町として美江寺宿が整備された。",
@@ -102,7 +104,9 @@
    "quotes": [
     "中山道の宿場町として美江寺宿が整備された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "中山道と美江寺宿",
+   "title_en": "The Nakasendo and a post town"
   },
   {
    "ja": "倭姫命が滞在した美濃国伊久良河宮は、瑞穂市居倉の天神神社であったといわれている。",
@@ -110,7 +114,9 @@
    "quotes": [
     "倭姫命が滞在した美濃国伊久良河宮は、瑞穂市居倉の天神神社の事であったといわれている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -135,5 +141,18 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "呂久の渡しの設置"
+  },
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "伊久良河宮の伝承"
+  }
+ ]
 }

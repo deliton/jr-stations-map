@@ -2,7 +2,7 @@
  "station_id": "Q1044979",
  "name_ja": "ほしみ駅",
  "town": "Q11513010",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,5 +200,72 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "住宅地の広域化に伴い新設された請願駅",
+   "en": "Request station built as housing areas expanded",
+   "quotes": [
+    "札幌市最西端に位置し、住宅地の広域化に伴い新設された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "星置は1882年に山口県人が入植して山口村が開村した地域である。1967年に手稲町が札幌市に編入合併し、町名が手稲星置となる。",
+   "en": "Hoshioki is the area where people from Yamaguchi Prefecture settled in 1882 and Yamaguchi Village was founded. In 1967, Teine Town merged into Sapporo City, and the place name becomes a combination of Teine and Hoshioki.",
+   "quotes": [
+    "1882年（明治15年） - 手稲山口に山口県人が入植し山口村が開村。上手稲、下手稲、山口三村戸長役場を置く。",
+    "1967年（昭和42年） - 手稲町が札幌市に編入合併。町名が手稲星置となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "ほしみ駅は札幌市手稲区にある北海道旅客鉄道（JR北海道）函館本線の駅である。現在でもJR北海道の駅で唯一のひらがな駅名となっている。",
+   "en": "Hoshimi Station is a station on the Hakodate Main Line of JR Hokkaido in Teine Ward, Sapporo. Even today, it is the only JR Hokkaido station with a name written in hiragana.",
+   "quotes": [
+    "ほしみ駅（ほしみえき）は、北海道札幌市手稲区星置1条9丁目にある北海道旅客鉄道（JR北海道）函館本線の駅である。",
+    "現在でもJR北海道の駅で唯一のひらがな駅名となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "ほしみ駅",
+    110919561
+   ],
+   [
+    "星置",
+    109137584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "星置",
+    "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E7%BD%AE",
+    "revision": 109137584,
+    "revision_time": "2026-04-12T19:07:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%98%9F%E7%BD%AE&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11513010",
+    "chars": 754
+   }
+  ],
+  "dropped": []
+ }
 }

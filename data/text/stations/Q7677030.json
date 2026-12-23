@@ -2,7 +2,7 @@
  "station_id": "Q7677030",
  "name_ja": "高原駅",
  "town": "Q1206617",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -147,5 +147,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高原駅",
+  "kana": "たかはるえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "高原駅は1913年に開業した吉都線の駅である。高原町の中心駅である。",
+   "en": "Takaharu Station is a station on the Kitto Line that opened in 1913. It is the central station of Takaharu Town.",
+   "quotes": [
+    "高原町の中心駅。",
+    "1913年（大正2年）5月11日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）4月27日：駅舎改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高原駅",
+    110419491
+   ],
+   [
+    "高原町",
+    112228432
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高原町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8E%9F%E7%94%BA",
+    "revision": 112228432,
+    "revision_time": "2026-12-20T14:32:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%8E%9F%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1206617",
+    "chars": 123
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業と駅舎改築を経た高原駅の歩み",
+     "quotes": [
+      "1913年（大正2年）5月11日：開業。",
+      "2000年（平成12年）4月27日：駅舎改築。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "高原駅は宮崎県西諸県郡高原町にあり、九州旅客鉄道吉都線の駅である。駅の周りには高原町役場や高原郵便局などがある。",
+     "quotes": [
+      "高原駅（たかはるえき）は、宮崎県西諸県郡高原町大字西麓にある、九州旅客鉄道（JR九州）吉都線の駅である。高原町の中心駅。",
+      "高原町役場",
+      "高原郵便局"
+     ]
+    }
+   }
+  ]
+ }
 }

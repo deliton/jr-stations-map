@@ -2,7 +2,7 @@
  "station_id": "Q11675540",
  "name_ja": "鴨島駅",
  "town": "Q592500",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -261,5 +261,79 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鴨島駅",
+  "kana": "かもじまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧鴨島町の中心部",
+   "en": "Central Area of Former Kamojima Town",
+   "quotes": [
+    "旧鴨島町の中心部で、駅近くには各種の銀行がそろっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鴨島村は1908年に町制施行して鴨島町となり、駅周辺はその中心部である。駅近くには各種の銀行がそろっている。",
+   "en": "Kamojima Village became Kamojima Town in 1908 when it gained town status, and the area around the station is its center. Various banks are concentrated near the station.",
+   "quotes": [
+    "1908年（明治41年）7月20日、鴨島村が町制施行、鴨島町となる。",
+    "旧鴨島町の中心部で、駅近くには各種の銀行がそろっている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "吉野川市の代表駅で、全特急列車が停車する徳島線の主要駅である。",
+   "en": "It is the representative station of Yoshinogawa and a main station on the Tokushima Line, where all limited express trains stop.",
+   "quotes": [
+    "吉野川市の代表駅で、全特急列車が停車する徳島線の主要駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鴨島駅",
+    111498048
+   ],
+   [
+    "吉野川市",
+    112225542
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "吉野川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E9%87%8E%E5%B7%9D%E5%B8%82",
+    "revision": 112225542,
+    "revision_time": "2026-12-20T10:26:15Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%90%89%E9%87%8E%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革 / 市制前",
+     "歴史 / 沿革 / 市制後",
+     "歴史 / 成立に至る経緯",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q592500",
+    "chars": 1034
+   }
+  ],
+  "dropped": []
+ }
 }

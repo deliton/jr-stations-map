@@ -2,7 +2,7 @@
  "station_id": "Q4981032",
  "name_ja": "鬼無駅",
  "town": null,
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,7 +276,7 @@
    "reading": null,
    "term_en": "Kinashi Peach Boy Station",
    "ja": "鬼無の桃太郎伝説にあやかって付けられた、この駅の愛称である。",
-   "en": null,
+   "en": "This is the station's nickname, given to share in the Momotaro legend of Kinashi.",
    "quotes": [
     "この地域の「鬼無の桃太郎伝説」にあやかり鬼無桃太郎駅という愛称が付けられている。"
    ],
@@ -302,5 +302,84 @@
    "item": "A nickname of this station, taken from the Momotarō legend of Kinashi."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鬼無駅",
+  "kana": "きなしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "桃太郎伝説の地と松の盆栽畑",
+   "en": "Peach Boy Legend Site and Pine Bonsai Fields",
+   "quotes": [
+    "当駅の駅名由来の地、鬼無は桃太郎伝説の発祥地のひとつである。",
+    "駅の周辺には松の盆栽畑が広がる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鬼無駅の周辺は、桃太郎伝説の発祥地のひとつである鬼無にあり、松の盆栽畑が広がる。勝賀山には香西氏が中世にたてた勝賀城址がある。",
+   "en": "Around Kinashi Station is Kinashi, one of the birthplaces of the Peach Boy legend, and pine bonsai fields spread across the area. On a nearby mountain stand the remains of a castle that the Kōzai clan built in the medieval period.",
+   "quotes": [
+    "当駅の駅名由来の地、鬼無は桃太郎伝説の発祥地のひとつである。",
+    "駅の周辺には松の盆栽畑が広がる。",
+    "勝賀山には香西氏が中世にたてた勝賀城址がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "鬼無駅は香川県高松市にあり、四国旅客鉄道（JR四国）予讃線の駅である。岡山駅発着のマリンライナーも朝晩に限り停車する。",
+   "en": "Kinashi Station is in Takamatsu, Kagawa Prefecture, and is a station on the Yosan Line of JR Shikoku. Marine Liner trains to and from Okayama Station also stop here, but only in the morning and evening.",
+   "quotes": [
+    "鬼無駅（きなしえき）は、香川県高松市鬼無町佐藤にある、四国旅客鉄道（JR四国）予讃線の駅。",
+    "岡山駅発着のマリンライナー（宇多津駅から本四備讃線に直通）も朝晩に限り停車し、この系統には「瀬戸大橋線」の愛称がつけられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "勝賀城址",
+    "reading": null,
+    "term_en": "medieval castle ruins",
+    "ja": "香西氏が中世にたてた城の跡で、石垣などが残る。",
+    "en": "Ruins of a castle built in the medieval period by the Kōzai clan, where stone walls still remain.",
+    "quotes": [
+     "勝賀山には香西氏が中世にたてた勝賀城址がある。",
+     "石垣などが残る。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鬼無駅",
+    111144555
+   ]
+  ],
+  "extra_sources": [],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "愛称",
+     "text": "駅名に対して、この地域の鬼無の桃太郎伝説にあやかって付けられた呼び名である。",
+     "quotes": [
+      "この地域の「鬼無の桃太郎伝説」にあやかり鬼無桃太郎駅という愛称が付けられている。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

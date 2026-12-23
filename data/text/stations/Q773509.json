@@ -2,7 +2,7 @@
  "station_id": "Q773509",
  "name_ja": "本長篠駅",
  "town": "Q694923",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,116 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "本長篠駅",
+  "kana": "ほんながしのえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は愛知県新城市にあり、JR東海飯田線の駅である。現在も3つの路線バスとの乗換駅である。",
+   "en": "This station is in Shinshiro, Aichi Prefecture, and is a station on the Iida Line of JR Central. It is still a transfer station for three local bus routes.",
+   "quotes": [
+    "本長篠駅（ほんながしのえき）は、愛知県新城市長篠字具津にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "鉄道同士の乗換駅としての役目は終えたものの、現在も3つの路線バスとの乗換駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "鳳来寺鉄道",
+    "reading": null,
+    "term_en": null,
+    "ja": "鳳来寺鉄道は、現在のJR飯田線中南部に当たる大海 - 三河川合間を運営していた私鉄である。",
+    "en": null,
+    "quotes": [
+     "当駅を開設した鳳来寺鉄道は、現在のJR飯田線中南部に当たる大海 - 三河川合間を運営していた私鉄である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "田口鉄道",
+    "reading": null,
+    "term_en": "Taguchi Railway",
+    "ja": "田口鉄道は、三河田口駅までを結ぶ路線を開通させた鉄道である。",
+    "en": "The Taguchi Railway was a railway company that opened a line connecting to Mikawa-Taguchi Station.",
+    "quotes": [
+     "1929年（昭和4年）に、この路線とは別に、北設楽郡設楽町の三河田口駅までを結ぶ田口鉄道（後の豊橋鉄道田口線）が開通し乗換駅となったが、同線は1968年（昭和43年）に廃止されている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本長篠駅",
+    111421781
+   ],
+   [
+    "新城市",
+    112200801
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新城市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%9F%8E%E5%B8%82",
+    "revision": 112200801,
+    "revision_time": "2026-12-18T12:08:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q694923",
+    "chars": 1505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鳳来寺鉄道から飯田線へ、田口線との乗換駅の歴史",
+     "quotes": [
+      "1923年（大正12年）の開設当初は鳳来寺鉄道の駅であったが国有化に伴い国鉄飯田線の駅となり、国鉄分割民営化に伴いJR東海に継承されて現在に至っている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅は1923年に鳳来寺鉄道の駅として開設された。1929年に田口鉄道線が乗り入れ、鉄道同士の乗換駅となったが、同線は1968年に廃止されている。",
+     "quotes": [
+      "1923年（大正12年）2月1日：鳳来寺鉄道の鳳来寺駅（ほうらいじえき）として開設。",
+      "1929年（昭和4年）",
+      "5月22日：田口鉄道線（後の豊橋鉄道田口線）が開通。",
+      "1968年（昭和43年）9月1日：豊橋鉄道田口線全廃、国鉄単独駅となる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Hōraiji Railway"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The Hōraiji Railway was a private railway that operated the section between Ōmi and Mikawa-Kawai, which corresponds to the central and southern part of the present-day JR Iida Line."
+   }
+  ]
+ }
 }

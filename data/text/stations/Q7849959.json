@@ -2,7 +2,7 @@
  "station_id": "Q7849959",
  "name_ja": "津軽宮田駅",
  "town": "Q146790",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,5 +95,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "津軽宮田駅",
+  "kana": "つがるみやたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅がある大字奥内は、1955年に青森市へ編入された奥内村の区域である。駅は青森市の大字奥内字宮田にある。",
+   "en": "The station is in Okunai, the area of the former Okunai Village, which was merged into Aomori City in 1955. The station is in Aomori.",
+   "quotes": [
+    "津軽宮田駅（つがるみやたえき）は、青森県青森市大字奥内字宮田にある、東日本旅客鉄道（JR東日本）津軽線の駅である。",
+    "1955年（昭和30年）3月1日 - 新城村、奥内村、原別村を編入する。630.06 km2。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "仮屋",
+    "reading": null,
+    "term_en": "domain branch office",
+    "ja": "仮屋は藩の出先施設である。",
+    "en": "A branch facility of a feudal domain.",
+    "quotes": [
+     "寛文11年（1671年） - 仮屋（藩の出先施設）が設置される。元治元年（1864年）から陣屋と称し明治2年（1869年）に仮屋にもどした。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "津軽宮田駅",
+    109403246
+   ],
+   [
+    "青森市",
+    112191527
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青森市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A3%AE%E5%B8%82",
+    "revision": 112191527,
+    "revision_time": "2026-12-17T19:57:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A3%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前近代",
+     "歴史 / 近現代",
+     "歴史 / 沿革",
+     "観光 / 歴史・遺跡・社寺・記念碑"
+    ],
+    "qid": "Q146790",
+    "chars": 5907
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "奥内村を編入した青森市の歴史",
+     "quotes": [
+      "1955年（昭和30年）3月1日 - 新城村、奥内村、原別村を編入する。630.06 km2。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "津軽宮田駅は、青森県青森市にある東日本旅客鉄道（JR東日本）津軽線の駅である。駅の周辺には国道280号や青森市役所奥内支所、奥内郵便局がある。",
+     "quotes": [
+      "津軽宮田駅（つがるみやたえき）は、青森県青森市大字奥内字宮田にある、東日本旅客鉄道（JR東日本）津軽線の駅である。",
+      "国道280号",
+      "青森市役所奥内支所",
+      "奥内郵便局"
+     ]
+    }
+   }
+  ]
+ }
 }

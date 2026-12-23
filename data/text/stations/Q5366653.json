@@ -2,7 +2,7 @@
  "station_id": "Q5366653",
  "name_ja": "宿河原駅",
  "town": "Q164234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -281,5 +281,111 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宿河原駅",
+  "kana": "しゅくがわらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "宿河原付近は多摩川で採取した砂利の運搬拠点であった。1934年に砂利の機械掘りが禁止され、砂利採取が行われなくなった。",
+   "en": "The area around Shukugawara was a base for transporting gravel collected from a nearby river. In 1934, mechanical gravel digging was banned, and gravel collection stopped.",
+   "quotes": [
+    "ここ宿河原付近の多摩川で採取した砂利を南武鉄道経由で川崎河岸駅まで運搬し、そこで船に乗せ換えて東京や横浜へ運んでいた。",
+    "1934年（昭和9年）に砂利の機械掘りが禁止され、砂利採取が行われなくなった後も線路はしばらく残されていたが、現在は撤去され、川崎市道となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "宿河原駅は神奈川県川崎市多摩区にあり、JR東日本南武線の駅である。駅の周辺には藤子・F・不二雄ミュージアムや生田緑地ばら苑などがある。",
+   "en": "Shukugawara Station is in Tama Ward, Kawasaki, Kanagawa Prefecture, and is a station on the Nambu Line of JR East. Around the station are a museum devoted to a well-known manga artist and a rose garden in a large city park.",
+   "quotes": [
+    "宿河原駅（しゅくがわらえき）は、神奈川県川崎市多摩区宿河原三丁目にある、東日本旅客鉄道（JR東日本）南武線の駅である。",
+    "生田緑地ばら苑 - 最寄り駅に指定",
+    "藤子・F・不二雄ミュージアム"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "砂利採取線",
+    "reading": null,
+    "term_en": "gravel collection line",
+    "ja": "砂利採取線は、当駅から多摩川の川原まで伸びていた線路である。",
+    "en": "The gravel collection line was the track that ran from this station to the riverbed.",
+    "quotes": [
+     "かつては当駅から多摩川の川原まで砂利採取線が伸びていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "連絡線",
+    "reading": null,
+    "term_en": "connecting line",
+    "ja": "連絡線は、当駅から登戸駅付近を経て向ヶ丘遊園駅まで伸びていた線路である。",
+    "en": "The connecting line was the track that ran from this station past the area of Noborito Station to a neighboring station.",
+    "quotes": [
+     "また、同時期には当駅から登戸駅付近を経て小田急小田原線の向ヶ丘遊園駅まで連絡線が伸びていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宿河原駅",
+    111891596
+   ],
+   [
+    "川崎市",
+    112035584
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "川崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E5%B8%82",
+    "revision": 112035584,
+    "revision_time": "2026-12-05T14:33:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B7%9D%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市成立前 / 原始以前",
+     "歴史 / 市成立前 / 古代",
+     "歴史 / 市成立前 / 中世",
+     "歴史 / 市成立前 / 近世",
+     "歴史 / 市成立前 / 近代",
+     "歴史 / 市成立後 / 昭和戦前",
+     "歴史 / 市成立後 / 昭和戦後",
+     "歴史 / 市成立後 / 平成"
+    ],
+    "qid": "Q164234",
+    "chars": 6156
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "多摩川と砂利採取線の時代",
+     "quotes": [
+      "かつては当駅から多摩川の川原まで砂利採取線が伸びていた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

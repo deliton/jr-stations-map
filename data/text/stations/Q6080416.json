@@ -2,7 +2,7 @@
  "station_id": "Q6080416",
  "name_ja": "石打ダム駅",
  "town": "Q782825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -54,7 +54,7 @@
   {
    "year": 1989,
    "ja": "石打ダム駅が開業する",
-   "en": "Ishiuchi Dam Station opens",
+   "en": "Ishiuchi Dam Station opens.",
    "quote": "1989年（平成元年）3月11日：開業。",
    "source": "S1"
   }
@@ -97,7 +97,102 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Ishiuchi Dam Station is a station on the Misumi Line (Amakusa Misumi Line) of JR Kyushu in Uki, Kumamoto Prefecture. It opened on March 11, 1989."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "あまくさみすみ線",
+    "en": "Amakusa Misumi Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ishiuchi Dam Station is a station on the Misumi Line (Amakusa Misumi Line) operated by JR Kyushu in Uki, Kumamoto Prefecture. It opened on March 11, 1989."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "三角港築港百周年記念事業の一環として開業した駅",
+   "en": "A station opened as part of the centenary commemorative project for the construction of the local port.",
+   "quotes": [
+    "三角港築港百周年記念事業の一環として、三角町の住民や三角に縁のある人々から資金を1,700万円集め、この資金により開業された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "石打ダム駅の周辺は三角町石打地区の山の中である。開業当初は石打ダム来訪者について鉄道利用率の増加が期待された。",
+   "en": "The area around Ishiuchi Dam Station is in the mountains of a local district in a former town. At the time of opening, an increase in rail usage was expected from visitors to Ishiuchi Dam.",
+   "quotes": [
+    "三角町石打地区にあるが、山の中に存在するため近隣に民家はほとんど見当たらない。",
+    "開業当初は石打ダム来訪者について鉄道利用率の増加が期待された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "石打ダム駅は熊本県宇城市にあり、九州旅客鉄道三角線の駅である。駅の周辺は山の中で、近隣に民家はほとんど見当たらない。",
+   "en": "Ishiuchi Dam Station is in Uki, Kumamoto Prefecture, and is a station on the Misumi Line of JR Kyushu. The area around the station is in the mountains, and almost no houses can be seen nearby.",
+   "quotes": [
+    "石打ダム駅（いしうちダムえき）は、熊本県宇城市三角町中村にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
+    "三角町石打地区にあるが、山の中に存在するため近隣に民家はほとんど見当たらない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宇城地区",
+    "reading": null,
+    "term_en": "Uki area",
+    "ja": "宇土市、宇土郡、下益城郡をまとめて呼ぶ語である。",
+    "en": "A collective term for Uto City and other districts.",
+    "quotes": [
+     "宇土市、宇土郡、下益城郡は、総称して「宇城地区」と呼ばれており、馴染み深いということで「宇城市」となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "石打ダム駅",
+    111775754
+   ],
+   [
+    "宇城市",
+    112228022
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9F%8E%E5%B8%82",
+    "revision": 112228022,
+    "revision_time": "2026-12-20T13:58:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政界",
+     "歴史 / 主な出来事",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q782825",
+    "chars": 1596
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

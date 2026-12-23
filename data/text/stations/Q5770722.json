@@ -2,7 +2,7 @@
  "station_id": "Q5770722",
  "name_ja": "弘前駅",
  "town": "Q194087",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -405,7 +405,7 @@
  ],
  "about": {
   "ja": "弘前駅は、青森県弘前市にある、JR東日本・JR貨物・弘南鉄道の駅である。弘前市の代表駅に指定されており、特急「つがる（スーパーつがる）」の停車駅の一つである。",
-  "en": null,
+  "en": "Hirosaki Station is a station in Hirosaki, Aomori Prefecture, served by JR East, JR Freight and a private railway. It is designated as the representative station of Hirosaki City and is one of the stops of a limited express train.",
   "quotes": [
    "弘前駅（ひろさきえき）は、青森県弘前市大字表町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・弘南鉄道の駅である。",
    "弘前市の代表駅に指定されており、特急「つがる（スーパーつがる）」の停車駅の一つである。"
@@ -514,5 +514,100 @@
    "item": "Hirosaki Station is a station in Hirosaki, Aomori Prefecture, served by JR East, Japan Freight Railway Company and a private railway. It is designated as the representative station of Hirosaki and is one of the stops of the limited express Tsugaru (Super Tsugaru)."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "弘前駅",
+  "kana": "ひろさきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "弘前は津軽氏が治める弘前藩の城下町として栄えた。1894年（明治27年）12月1日に奥羽本線の弘前駅 - 青森駅間が開通した。",
+   "en": "Hirosaki flourished as a castle town of the Hirosaki Domain, ruled by a local lord family. On 1 December 1894, the Ōu Main Line section between Hirosaki Station and Aomori Station opened.",
+   "quotes": [
+    "津軽氏が治める弘前藩の城下町として栄えた。",
+    "1894年（明治27年）12月1日 - 奥羽本線弘前駅 - 青森駅間開通。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "弘前駅は青森県弘前市にあり、東日本旅客鉄道、日本貨物鉄道、弘南鉄道の駅である。特急「つがる（スーパーつがる）」の停車駅の一つである。",
+   "en": "Hirosaki Station is in Hirosaki, Aomori Prefecture, and is a station of East Japan Railway Company, Japan Freight Railway Company and a private railway. It is one of the stops of a limited express train.",
+   "quotes": [
+    "弘前駅（ひろさきえき）は、青森県弘前市大字表町にある、東日本旅客鉄道（JR東日本）・日本貨物鉄道（JR貨物）・弘南鉄道の駅である。",
+    "弘前市の代表駅に指定されており、特急「つがる（スーパーつがる）」の停車駅の一つである。臨時快速列車（観光列車）「リゾートしらかみ」（秋田駅・五能線方面 - 青森駅方面）も停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）12月12日：4代目駅舎の供用を開始し、東西自由通路が開通。発車メロディーに「津軽じょんがら節」を採用。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "弘前駅",
+    111816129
+   ],
+   [
+    "弘前市",
+    112191529
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "弘前市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BC%98%E5%89%8D%E5%B8%82",
+    "revision": 112191529,
+    "revision_time": "2026-12-17T19:57:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BC%98%E5%89%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 江戸時代まで",
+     "歴史 / 明治から第二次世界大戦まで",
+     "歴史 / 第二次世界大戦後"
+    ],
+    "qid": "Q194087",
+    "chars": 2927
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "弘前藩の城下町と鉄道の開業",
+     "quotes": [
+      "津軽氏が治める弘前藩の城下町として栄えた。",
+      "1894年（明治27年）12月1日 - 奥羽本線弘前駅 - 青森駅間開通。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "つがる",
+     "en": "Tsugaru"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Hirosaki Station is in Hirosaki, Aomori Prefecture, and serves JR East, JR Freight, and a local private railway. It is one of the stops of the limited express Tsugaru (Super Tsugaru)."
+   }
+  ]
+ },
+ "retranslated": 2
 }

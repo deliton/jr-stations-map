@@ -2,7 +2,7 @@
  "station_id": "Q873156",
  "name_ja": "自治医大駅",
  "town": "Q851804",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -275,6 +275,113 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "East of the station spreads the residential development \"Green Town Shimotsuke\", and the station opened in connection with that development. The station name was undecided until just before opening and was finally settled by taking the name of the nearby Jichi Medical University."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "The station is operated by JR East, and the Utsunomiya Line runs through it. The area around the East Exit is a new town built south of Jichi Medical University, based on the \"Green Town Shimotsuke\" development."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "自治医大駅",
+  "kana": "じちいだいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の東側には住宅地開発「グリーンタウンしもつけ」が広がり、開業は同開発に伴う駅として行われた。駅名は開業直前まで定まらず、最終的に近接する自治医科大学の名を冠することで決着した。",
+   "en": null,
+   "quotes": [
+    "駅の東側に広がる住宅地開発（グリーンタウンしもつけ）に伴う駅として、また自治医科大学附属病院への通院、見舞い客の足として開業した。",
+    "最終的には近接する自治医科大学の名を冠することで決着した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は東日本旅客鉄道の駅で、宇都宮線が乗り入れる。東口一帯は自治医科大学の南側に広がるニュータウン「グリーンタウンしもつけ」が基となった街である。",
+   "en": null,
+   "quotes": [
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。",
+    "東口一帯は自治医科大学の南側に広がる、旧住宅・都市整備公団（現・UR都市機構）が開発したニュータウン、「グリーンタウンしもつけ」が基となった街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "自治医大駅",
+    111902872
+   ],
+   [
+    "下野市",
+    112209197
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下野市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8E%E5%B8%82",
+    "revision": 112209197,
+    "revision_time": "2026-12-19T06:07:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q851804",
+    "chars": 171
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業の経緯と駅名の決着",
+     "quotes": [
+      "自治医大駅（じちいだいえき）は、栃木県下野市医大前三丁目にある、東日本旅客鉄道（JR東日本）の駅である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "no quote",
+    "item": {
+     "term": "みどりの窓口",
+     "text": "みどりの窓口は駅の切符販売窓口である。",
+     "quotes": [],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Station guide",
+     "intro": "East of the station spreads the residential development Green Town Shimotsuke, and the station opened alongside that development. The station name was not settled until just before opening, and was finally decided by taking the name of the nearby Jichi Medical University.",
+     "today": "The station is operated by JR East, and the Utsunomiya Line runs through it. The area around the east exit grew out of the new town Green Town Shimotsuke, which spreads south of Jichi Medical University.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

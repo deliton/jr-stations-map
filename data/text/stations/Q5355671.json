@@ -2,7 +2,7 @@
  "station_id": "Q5355671",
  "name_ja": "温泉津駅",
  "town": "Q384796",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -170,5 +170,111 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "温泉津駅",
+  "kana": "ゆのつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "温泉津温泉への玄関口",
+   "en": "Gateway to Yunotsu Hot Spring",
+   "quotes": [
+    "世界遺産「石見銀山遺跡とその文化的景観」の内に登録されている温泉津温泉への玄関口の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "温泉津温泉への玄関口として、1918年に鉄道院山陰本線の延伸時に開設された駅である。駅の周りは石見銀山遺跡の世界遺産登録の一部として知られる温泉津温泉への入口にあたる。",
+   "en": "Opened in 1918 as the gateway to Yunotsu Hot Spring, this station was built when the Railway Agency extended the San'in Main Line. The area around the station is the entrance to Yunotsu Hot Spring, which is known as part of the World Heritage-listed silver mine site.",
+   "quotes": [
+    "1918年（大正7年）11月25日：鉄道院山陰本線の仁万駅 - 浅利駅間延伸時に開設。客貨取扱開始。",
+    "世界遺産「石見銀山遺跡とその文化的景観」の内に登録されている温泉津温泉への玄関口の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "温泉津駅は西日本旅客鉄道の山陰本線の駅である。2004年7月1日に新駅舎が完成し、2022年3月31日の切符販売終了後は無人駅となっている。",
+   "en": "Yunotsu Station is a station on the San'in Main Line operated by JR West. A new station building was completed on July 1, 2004, and since ticket sales ended on March 31, 2022, the station has been unstaffed.",
+   "quotes": [
+    "温泉津駅（ゆのつえき）は、島根県大田市温泉津町小浜にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "2004年（平成16年）7月1日：新駅舎完成、出札業務をJA石見銀山（現・JAしまね）に委託。",
+    "2022年（令和4年）3月31日：JAしまね温泉津支店における切符販売終了。翌日から無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "石見銀山",
+    "reading": null,
+    "term_en": "Iwami Silver Mine",
+    "ja": "戦国時代から江戸時代にかけて日本最大の銀山とされた地である。",
+    "en": "A place considered the largest silver mine in Japan from the Sengoku period through the Edo period.",
+    "quotes": [
+     "市域西部の大森は、戦国時代から江戸時代にかけて日本最大の銀山とされた石見銀山の地でもある。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 2004,
+   "quote": "2004年（平成16年）7月1日：新駅舎完成、出札業務をJA石見銀山（現・JAしまね）に委託。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "温泉津駅",
+    110969331
+   ],
+   [
+    "大田市",
+    112224778
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E7%94%B0%E5%B8%82",
+    "revision": 112224778,
+    "revision_time": "2026-12-20T09:25:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 神話の地",
+     "歴史 / 石見銀山",
+     "歴史 / 平成の大合併",
+     "歴史 / 年表",
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q384796",
+    "chars": 1678
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "天領",
+     "text": "幕府直轄領を指す語である。",
+     "quotes": [
+      "江戸時代には幕府直轄領（天領）となり、石見銀山領が置かれた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

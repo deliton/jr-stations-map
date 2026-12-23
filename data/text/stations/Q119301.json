@@ -2,7 +2,7 @@
  "station_id": "Q119301",
  "name_ja": "姫路駅",
  "town": "Q209801",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -865,5 +865,97 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "姫路駅",
+  "kana": "ひめじえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "姫路駅は1888年に山陽鉄道によって設置された。市街地に隣接して置かれ、姫路市街の発展に大きく寄与することとなった。",
+   "en": "Himeji Station was opened in 1888 by the Sanyo Railway. It was built next to the urban area and greatly contributed to the development of central Himeji.",
+   "quotes": [
+    "当駅が山陽鉄道によって設置されたのは1888年（明治21年）暮れのことであり、市街地のすぐ南隣、姫路城外堀の南側の田畑の上に作られた。",
+    "これは姫路市街の発展に大きく寄与することとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "姫路駅は姫路市の中心駅で、在来線3路線と新幹線が乗り入れるターミナルである。駅の北西部には山陽電気鉄道本線の終点である山陽姫路駅が近接している。",
+   "en": "Himeji Station is the central station of Himeji City, a terminal where three conventional lines and the Shinkansen run through. Just northwest of the station is the terminus of a private railway's main line, a nearby station.",
+   "quotes": [
+    "姫路市の中心駅として、在来線3路線と新幹線が乗り入れるターミナルとなっている。",
+    "駅の北西部には山陽電気鉄道（山陽電車）本線の終点である山陽姫路駅が近接している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "新快速",
+    "reading": null,
+    "term_en": "New Rapid service",
+    "ja": "新快速は、国鉄が神姫間のシェア拡大を図るため1980年から投入した列車である。",
+    "en": "The New Rapid is a train that JNR introduced in 1980 to expand its market share in the Kobe–Himeji corridor.",
+    "quotes": [
+     "さらに、1980年（昭和55年）から国鉄側は老朽化した153系・165系の代替用として117系を新快速に投入、本格的に神姫間のシェア拡大を図るようになり"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "姫路駅",
+    112131646
+   ],
+   [
+    "姫路市",
+    112203850
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姫路市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82",
+    "revision": 112203850,
+    "revision_time": "2026-12-18T16:52:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%AB%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 姫路市の「区」",
+     "歴史 / 行政区域の変遷 / 政令指定都市への移行",
+     "歴史 / 行政区域の変遷 / 本町68番地",
+     "景勝地・旧跡・文化・観光・温泉・娯楽 / その他歴史的建造物",
+     "出身者 / 歴史上の人物"
+    ],
+    "qid": "Q209801",
+    "chars": 4526
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山陽鉄道の開業と城下町の発展",
+     "quotes": [
+      "当駅が山陽鉄道によって設置されたのは1888年（明治21年）暮れのことであり、市街地のすぐ南隣、姫路城外堀の南側の田畑の上に作られた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

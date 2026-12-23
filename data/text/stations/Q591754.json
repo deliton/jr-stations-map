@@ -2,7 +2,7 @@
  "station_id": "Q591754",
  "name_ja": "山城多賀駅",
  "town": "Q1203097",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -242,5 +242,104 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山城多賀駅",
+  "kana": "やましろたがえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは古くから人が住んだ地域である。奈良時代には有力貴族橘諸兄が井堤の地に別荘を作り、井堤寺を建立したと記録されている。",
+   "en": "The area around the station has been home to people since ancient times. In the Nara period, a powerful noble built a villa on the local land and founded a temple there, according to records.",
+   "quotes": [
+    "古くから人が住んでいた。",
+    "奈良時代の有力貴族橘諸兄は、井堤の地（いでと読む、現在の井手町）に相楽別業という別荘を作り、また井堤寺（いでじ）を建立した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西日本旅客鉄道奈良線の駅である。京都府綴喜郡井手町にあり、駅周辺には井手町立多賀小学校や山城多賀郵便局などがある。",
+   "en": "The station is on the JR West Nara Line. It is in Ide, Kyoto Prefecture, and the area around the station has a public elementary school and a post office.",
+   "quotes": [
+    "山城多賀駅（やましろたがえき）は、京都府綴喜郡井手町大字多賀小字内垣内にある、西日本旅客鉄道（JR西日本）奈良線の駅である。",
+    "井手町立多賀小学校",
+    "山城多賀郵便局"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2000,
+   "quote": "2000年（平成12年）4月7日：橋上駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山城多賀駅",
+    109493975
+   ],
+   [
+    "井手町",
+    112203671
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "井手町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%89%8B%E7%94%BA",
+    "revision": 112203671,
+    "revision_time": "2026-12-18T16:29:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BA%95%E6%89%8B%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q1203097",
+    "chars": 543
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "橘諸兄の別荘から鉄道駅へ",
+     "quotes": [
+      "奈良時代の有力貴族橘諸兄は、井堤の地（いでと読む、現在の井手町）に相楽別業という別荘を作り、また井堤寺（いでじ）を建立した。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Yamashiro-Taga Station",
+     "intro": "The area around the station has been home to people since ancient times. Records show that in the Nara period, a powerful noble built a villa there and founded Ideji temple.",
+     "today": "It is a station on the Nara Line operated by JR West. It is in Ide, Kyoto Prefecture, and the area around the station includes a municipal elementary school and the Yamashiro-Taga post office.",
+     "glossary": [],
+     "romanized": [
+      {
+       "ja": "井堤寺",
+       "en": "Ideji"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

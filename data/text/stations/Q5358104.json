@@ -2,7 +2,7 @@
  "station_id": "Q5358104",
  "name_ja": "小川駅",
  "town": "Q782825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -228,5 +228,115 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小川駅",
+  "kana": "おがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅周辺は住宅と田畑が混在している地域である。住民が砂川を「小川」と読んでいたことが地名の由来となった。",
+   "en": "The area around the station is a mix of houses and rice fields. Residents read Sunagawa as Ogawa, which became the origin of the place name.",
+   "quotes": [
+    "住宅と田畑が混在しているが、「ダイヤモンドシティ熊本南」（現・イオンモール宇城）の建設に伴い宅地化が進んでいる。",
+    "「小川」とはこの付近を流れる砂川のことで、住民達が「小川」と読んでいたのがそのまま地名となったもの。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小川駅は熊本県宇城市小川町川尻にある九州旅客鉄道鹿児島本線の駅である。2023年10月1日から九州旅客鉄道本体による直営駅である。",
+   "en": "Ogawa Station is a station on the JR Kyushu Kagoshima Main Line in Kawashiri, Ogawa Town, Uki City, Kumamoto Prefecture. Since October 1, 2023, it has been directly operated by JR Kyushu itself.",
+   "quotes": [
+    "小川駅（おがわえき）は、熊本県宇城市小川町川尻にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "2023年（令和5年）10月1日：駅営業形態をJR九州サービスサポートによる業務委託駅から、九州旅客鉄道本体による直営駅へ変更。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "ダイヤモンドシティ熊本南",
+    "reading": null,
+    "term_en": "",
+    "ja": "駅周辺の宅地化を進めた施設で、現在はイオンモール宇城と呼ばれる。",
+    "en": "A facility that promoted residential development around the station; it is now called an AEON mall.",
+    "quotes": [
+     "住宅と田畑が混在しているが、「ダイヤモンドシティ熊本南」（現・イオンモール宇城）の建設に伴い宅地化が進んでいる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "コミュニティバス",
+    "reading": null,
+    "term_en": "Community bus",
+    "ja": "宇城市が中九州観光バスに委託運行するバスである。",
+    "en": "A bus service that Uki City contracts to a local sightseeing bus company.",
+    "quotes": [
+     "JR小川駅前（宇城市が中九州観光バスに委託運行のコミュニティバス）、9時 - 18時まで下記の経路を循環運行。運賃は無料。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "宇城地区",
+    "reading": null,
+    "term_en": "",
+    "ja": "宇土市、宇土郡、下益城郡を総称した地区名で、馴染み深い呼び名として宇城市の名に生かされた。",
+    "en": "A collective name for Uto City and the surrounding area, a familiar name that was used for the name of Uki City.",
+    "quotes": [
+     "宇土市、宇土郡、下益城郡は、総称して「宇城地区」と呼ばれており、馴染み深いということで「宇城市」となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小川駅 (熊本県)",
+    111729325
+   ],
+   [
+    "宇城市",
+    112228022
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9F%8E%E5%B8%82",
+    "revision": 112228022,
+    "revision_time": "2026-12-20T13:58:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政界",
+     "歴史 / 主な出来事",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q782825",
+    "chars": 1596
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅名の由来と地名の変遷",
+     "quotes": [
+      "開業時の地名（下益城郡小川町）が由来。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

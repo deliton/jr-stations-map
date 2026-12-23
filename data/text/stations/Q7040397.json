@@ -2,7 +2,7 @@
  "station_id": "Q7040397",
  "name_ja": "西佐川駅",
  "town": "Q1205751",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -121,7 +121,7 @@
   {
    "year": 1950,
    "ja": "西佐川駅で昭和天皇のお召し列車が5分間停車し、駅前奉迎が行われる。",
-   "en": "Emperor Shōwa's special train stops at Nishi-Sakawa Station for five minutes, and a welcome ceremony is held in front of the station.",
+   "en": "At Nishi-Sakawa Station, the Emperor Showa's special train makes a five-minute stop, and a welcome ceremony is held in front of the station.",
    "quote": "1950年（昭和25年）3月22日：昭和天皇のお召し列車が5分間停車。駅前奉迎が行われた（昭和天皇の戦後巡幸）。",
    "source": "S1"
   },
@@ -164,5 +164,86 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西佐川駅",
+  "kana": "にしさかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "土佐藩筆頭家老の深尾氏の城下町として栄える",
+   "en": "Flourishes as the castle town of the Fukao family, chief retainers of the Tosa Domain",
+   "quotes": [
+    "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "江戸時代には土佐藩筆頭家老の深尾氏の城下町として栄えた。深尾氏は代々文武を奨励し、郷校「名教館」で高度な教育が行われた。",
+   "en": "During the Edo period, the town thrived as the castle town of the Fukao family, chief retainers of the Tosa Domain. The Fukao family encouraged learning and the martial arts across generations, and advanced education was given at a local school.",
+   "quotes": [
+    "江戸時代には、土佐藩筆頭家老の深尾氏の城下町として栄える。",
+    "深尾氏は代々文武を奨励し、1772年には6代領主・深尾茂澄が家塾を開き、7代深尾繁寛の時代の1802年には郷校「名教館」に発展、天文学・数学・英語なども学べる高度な教育が行われたことにより、山間の小領地ながら多くの知識人が育った。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "西佐川駅は高知県高岡郡佐川町にある、JR四国土讃線の駅である。駅舎は2016年に佐川町に譲渡され、2017年に改修工事が終了して「仁淀ブルー観光協議会」が入所する。",
+   "en": "Nishi-Sakawa Station is a JR Shikoku Dosan Line station in Sakawa, Kōchi Prefecture. The station building was handed over to Sakawa in 2016, renovation work was completed in 2017, and a local tourism association moves in.",
+   "quotes": [
+    "西佐川駅（にしさかわえき）は、高知県高岡郡佐川町にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "2016年（平成28年）10月17日：駅舎が佐川町に譲渡される。",
+    "2017年（平成29年）2月23日：改修工事が終了し、それに合わせて「仁淀ブルー観光協議会」が入所する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西佐川駅",
+    110682355
+   ],
+   [
+    "佐川町",
+    112226045
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐川町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%B7%9D%E7%94%BA",
+    "revision": 112226045,
+    "revision_time": "2026-12-20T11:04:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 近世",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q1205751",
+    "chars": 700
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Thriving as the Castle Town of the Fukao Family, Chief Retainers of the Tosa Domain"
+   }
+  ]
+ },
+ "retranslated": 2
 }

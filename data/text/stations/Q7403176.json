@@ -2,7 +2,7 @@
  "station_id": "Q7403176",
  "name_ja": "佐倉駅",
  "town": "Q498011",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,111 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "佐倉駅",
+  "kana": "さくらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "当駅は千葉県佐倉市六崎にあるJR東日本の駅であり、総武本線と成田線の2路線が乗り入れている。現在の駅舎は1985年12月の駅橋上化によるものである。",
+   "en": "This station is a JR East station in Sakura, Chiba Prefecture, where the Sōbu Main Line and the Narita Line, two lines, run through. The current station building is the result of the station's conversion to an elevated concourse in December 1985.",
+   "quotes": [
+    "佐倉駅（さくらえき）は、千葉県佐倉市六崎にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "総武本線を所属線としており、成田線を含めた2路線が乗り入れている。",
+    "1985年（昭和60年）12月：駅橋上化、現在の駅舎になる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "総武鉄道",
+    "reading": null,
+    "term_en": "Sōbu Railway",
+    "ja": "総武鉄道は、総武本線を建設した私鉄である。",
+    "en": "The private railway company that built the Sōbu Main Line.",
+    "quotes": [
+     "当駅は、総武本線を建設した私鉄である総武鉄道により、1894年（明治27年）7月20日に開設された。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "成田街道",
+    "reading": null,
+    "term_en": "Narita Road",
+    "ja": "成田参詣が隆盛するに従い、文化年間頃より成田街道という愛称で呼ばれるようになった。",
+    "en": "As pilgrimage to Narita flourished, the road came to be called the Narita Road from around the early 1800s.",
+    "quotes": [
+     "この街道を経由して成田山新勝寺へ向かう成田参詣が隆盛するに従い、文化年間頃より成田街道という愛称で呼ばれるようになった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "佐倉駅",
+    111828710
+   ],
+   [
+    "佐倉市",
+    112207157
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "佐倉市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E5%80%89%E5%B8%82",
+    "revision": 112207157,
+    "revision_time": "2026-12-19T02:21:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BD%90%E5%80%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q498011",
+    "chars": 854
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道忌避説と市街地から離れた立地",
+     "quotes": [
+      "地元が鉄道建設に反対したためにやむなく隣村の根郷村六崎に駅が建設されたとする鉄道忌避説があり、『千葉県史明治編』などにも記載されている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "佐倉は江戸時代に城下町として繁栄した場所である。",
+     "quotes": [
+      "江戸時代初期には土井利勝が鹿島城を改造して佐倉城を築き、その後、堀田氏の居城となり、老中首座となった堀田正亮が11万石とし、佐倉は城下町として繁栄した。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1985,
+     "quote": "1985年（昭和60年）12月：駅橋上化、現在の駅舎になる。"
+    }
+   }
+  ]
+ }
 }

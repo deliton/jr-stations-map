@@ -2,7 +2,7 @@
  "station_id": "Q871139",
  "name_ja": "柏原駅",
  "town": "Q824020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,7 +95,7 @@
  ],
  "about": {
   "ja": "柏原駅は、滋賀県米原市にある東海道本線の駅である。岐阜県境と1kmほどの距離にあり、滋賀県の駅、近畿2府4県の駅としては最東端に位置する。",
-  "en": "Kashiwabara Station is a station on the Tōkaidō Main Line in Maibara, Shiga Prefecture. It is about 1 km from the border with Gifu Prefecture, and among the stations of Shiga Prefecture and of the two urban prefectures and four prefectures of the Kinki region, it is located at the easternmost end.",
+  "en": "Kashiwabara Station is a station on the Tōkaidō Main Line in Maibara, Shiga Prefecture. It is about 1 km from the Gifu Prefecture border, and as a station in the Kinki region's 2 urban prefectures and 4 prefectures, it is the easternmost.",
   "quotes": [
    "柏原駅（かしわばらえき）は、滋賀県米原市柏原にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
    "岐阜県境とは1kmほどの距離であり、滋賀県の駅、近畿2府4県の駅としては最東端に位置する。"
@@ -148,5 +148,120 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "柏原駅",
+  "kana": "かしわばらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "柏原駅の周辺は、1899年の勾配緩和新線の開通により新設された駅である。中世には京極氏の本拠地である柏原館が置かれた地域である。",
+   "en": "Kashiwabara Station was newly built when the gradient-easing new line opened in 1899. In the Middle Ages, the area was the site of a manor of a local clan.",
+   "quotes": [
+    "1899年（明治32年）10月に勾配緩和新線が開通し、旧線は同年12月に廃止となった。この新線区間に新設された駅が当駅である。",
+    "中世をとおして米原市北部・西部は京極氏の本拠地として栄えた。京極氏は初め清滝の柏原館（現徳源院）を拠点に北近江を治めたが、戦国時代には伊吹山麓の上平寺に京極館を移して動乱に対応した。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "柏原駅は滋賀県米原市柏原にあり、東海旅客鉄道（JR東海）東海道本線の駅である。駅周辺に目立った市街地は無く、旧中山道柏原宿跡地に商店が点在している。",
+   "en": "Kashiwabara Station is located in Kashiwabara, Maibara, Shiga Prefecture, and is a station on the Tōkaidō Main Line operated by JR Central. There are no notable urban areas around the station, but shops are scattered on the site of a former post town on an old highway.",
+   "quotes": [
+    "柏原駅（かしわばらえき）は、滋賀県米原市柏原にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "駅周辺に目立った市街地は無く、駅の南側を線路に並行する形で旧中山道が通っており旧中山道柏原宿跡地に商店が点在している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "旧中山道",
+    "reading": null,
+    "term_en": null,
+    "ja": "旧中山道は駅の南側を線路に並行する形で通っている道である。",
+    "en": null,
+    "quotes": [
+     "駅の南側を線路に並行する形で旧中山道が通っており"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "勾配緩和新線",
+    "reading": null,
+    "term_en": "Gradient-easing new line",
+    "ja": "勾配緩和新線は1899年10月に開通した、関ケ原 - 深谷間の連続急勾配を緩和するための新しい線路である。",
+    "en": "The gradient-easing new line is a new track that opened in October 1899 to ease the continuous steep gradient between Sekigahara and Fukaya.",
+    "quotes": [
+     "関ケ原 - 深谷間には25‰の連続急勾配が残り、難所となっていた。1899年（明治32年）10月に勾配緩和新線が開通し、旧線は同年12月に廃止となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "柏原駅 (滋賀県)",
+    110696576
+   ],
+   [
+    "米原市",
+    112203583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%8E%9F%E5%B8%82",
+    "revision": 112203583,
+    "revision_time": "2026-12-18T16:18:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q824020",
+    "chars": 478
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "旧中山道柏原宿跡と東海道線の駅",
+     "quotes": [
+      "駅の南側を線路に並行する形で旧中山道が通っており旧中山道柏原宿跡地に商店が点在している。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Former Nakasendō"
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "The former Nakasendō runs along the south side of the station, parallel to the tracks."
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Kashiwabara Station is in Maibara, Shiga Prefecture, and is a station on the Tōkaidō Main Line operated by JR Central. There are no notable urban areas around the station, and shops are scattered on the site of the former post town on the Nakasendō."
+   }
+  ]
+ },
+ "retranslated": 2
 }

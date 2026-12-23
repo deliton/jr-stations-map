@@ -2,7 +2,7 @@
  "station_id": "Q1073008",
  "name_ja": "八丁堀駅",
  "town": "Q11390443",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -220,7 +220,114 @@
     "quote": "2007年（平成19年）3月18日：東京メトロでICカード「PASMO」の利用が可能となる。",
     "source": "S1"
    }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "From a temple district in Edo to the Hachōbori place name"
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hachōbori was reclaimed from land around the Keichō era. In the early Edo period, many temples were built there and it became a temple district, but in 1635 the temples were ordered to move to Asakusa."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The station is in Hachōbori, Chūō, Tokyo, and is a station of the Tokyo Metro subway and JR East. The area around the station is a corner of an office district and becomes quiet at night."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "八丁堀駅",
+  "kana": "はっちょうぼりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "江戸の寺町から八丁堀の町名へ",
+   "en": null,
+   "quotes": [
+    "このあたりは1590年（天正18年）の徳川家康の江戸入府後の慶長年間（1596年-1615年）ごろに埋立てられた土地である。",
+    "寛永年間（1624年-1644年）にこの地に開削された堀の長さが約8町（約873m）あったため「八町堀」と呼ばれ、その堀名に由来して町名がつけられた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "八丁堀は慶長年間ごろに埋め立てられた土地である。江戸時代初期には多くの寺が建立され寺町となっていたが、1635年に浅草への移転を命じられた。",
+   "en": "Hatchōbori is land reclaimed in the early 1600s. In the early Edo period many temples were built and it became a temple town, but in 1635 its temples were ordered to relocate to another area.",
+   "quotes": [
+    "このあたりは1590年（天正18年）の徳川家康の江戸入府後の慶長年間（1596年-1615年）ごろに埋立てられた土地である。",
+    "江戸時代初期には多くの寺が建立され、寺町となっていた。しかし、1635年、八丁堀にあった多くの寺は、浅草への移転を命じられた。",
+    "その後、寺のあった場所に、町奉行配下の与力、同心の組屋敷が設置されるようになったという。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は東京都中央区八丁堀にあり、東京地下鉄（東京メトロ）とJR東日本の駅である。駅周辺はオフィス街の一角であり、夜間は閑散とする。",
+   "en": "The station is in Hatchōbori, Chūō Ward, Tokyo, and is served by Tokyo Metro and JR East. The area around the station is a corner of an office district and becomes quiet at night.",
+   "quotes": [
+    "八丁堀駅（はっちょうぼりえき）は、東京都中央区八丁堀にある、東京地下鉄（東京メトロ）・東日本旅客鉄道（JR東日本）の駅である。",
+    "駅周辺はオフィス街の一角であり、夜間は閑散とする。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "八丁堀駅",
+    111901071
+   ],
+   [
+    "八丁堀 (東京都中央区)",
+    110442924
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "八丁堀 (東京都中央区)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E4%B8%81%E5%A0%80_%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%29",
+    "revision": 110442924,
+    "revision_time": "2026-07-28T10:13:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%85%AB%E4%B8%81%E5%A0%80+%28%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11390443",
+    "chars": 879
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "八丁堀",
+     "text": "八丁堀は、寛永年間に開削された堀の長さが約8町あったことに由来する町名である。",
+     "quotes": [
+      "寛永年間（1624年-1644年）にこの地に開削された堀の長さが約8町（約873m）あったため「八町堀」と呼ばれ、その堀名に由来して町名がつけられた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "From Temple Town to Hatchōbori's Town Name"
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q77872",
  "name_ja": "国道駅",
  "town": "Q38283",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -95,7 +95,7 @@
  ],
  "about": {
   "ja": "国道駅は、神奈川県横浜市鶴見区にあるJR東日本の鶴見線の駅である。",
-  "en": "Kokudō Station is a station on the Tsurumi Line of JR East in Yokohama, Kanagawa Prefecture.",
+  "en": null,
   "quotes": [
    "国道駅（こくどうえき）は、神奈川県横浜市鶴見区生麦五丁目にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。"
   ]
@@ -111,7 +111,7 @@
   {
    "year": 1943,
    "ja": "鉄道省鶴見線の駅となる",
-   "en": "Becomes a station on the Tsurumi Line under the Ministry of Railways",
+   "en": "Becomes a station on the Tsurumi Line of the Ministry of Railways",
    "quote": "1943年（昭和18年）7月1日：鶴見臨港鉄道線の国有化により、鉄道省鶴見線の駅となる。",
    "source": "S1"
   },
@@ -158,6 +158,104 @@
    "source": "S1"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kokudō Station is a station on the Tsurumi Line of JR East in Tsurumi Ward, Yokohama, Kanagawa Prefecture."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Kokudō Station is a station on the Tsurumi Line operated by JR East in Tsurumi Ward, Yokohama, Kanagawa Prefecture. From the station platform, a steel bridge over a nearby river can be seen."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "国道駅",
+  "kana": "こくどうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鶴見線と京浜国道との交点",
+   "en": "Intersection of the Tsurumi Line and the Keihin national highway",
+   "quotes": [
+    "鶴見線と京浜国道との交点にあることから命名された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は鶴見線と京浜国道との交点にあることから命名された。京浜国道は駅開業当時の国道1号のことで、現在の国道15号（第一京浜国道）の前身にあたる。",
+   "en": "The station was named after its location at the intersection of the Tsurumi Line and the Keihin national highway. The Keihin national highway was National Route 1 when the station opened, and it is the predecessor of the current National Route 15, which is a road of the same corridor.",
+   "quotes": [
+    "鶴見線と京浜国道との交点にあることから命名された。",
+    "京浜国道とは駅開業当時の国道1号のことで、現在の国道15号（第一京浜国道）の前身にあたる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "国道駅は神奈川県横浜市鶴見区にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。駅のホームから鶴見川の鉄橋が見える。",
+   "en": null,
+   "quotes": [
+    "国道駅（こくどうえき）は、神奈川県横浜市鶴見区生麦五丁目にある、東日本旅客鉄道（JR東日本）鶴見線の駅である。",
+    "駅のホームから鶴見川の鉄橋が見える。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "第一京浜国道",
+    "reading": null,
+    "term_en": "",
+    "ja": "第一京浜国道は、現在の国道15号のことである。",
+    "en": "This road is now National Route 15.",
+    "quotes": [
+     "現在の国道15号（第一京浜国道）の前身にあたる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "国道駅",
+    110308220
+   ],
+   [
+    "横浜市",
+    112098785
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "横浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E6%B5%9C%E5%B8%82",
+    "revision": 112098785,
+    "revision_time": "2026-12-10T13:56:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A8%AA%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 現市域各地の前史",
+     "歴史 / 神奈川開港と都市横浜の誕生・発展",
+     "歴史 / 震災と戦災、接収の時代",
+     "歴史 / 戦後の発展"
+    ],
+    "qid": "Q38283",
+    "chars": 6078
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8081754",
  "name_ja": "大滝駅",
  "town": "Q1349021",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -234,5 +234,154 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "大滝駅",
+  "kana": "おおたきえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "大滝駅は、1912年に大滝信号場として開設された奥羽本線の駅である。1975年の集中豪雨による土砂崩れで停車中の急行が巻き込まれ、その後の水害で周辺は集団移住の場所となった。",
+   "en": "Ōtaki Station is a station on the Ōu Main Line that opened in 1912 as Ōtaki signal box. In a torrential rain landslide in 1975, a limited express stopped at the station was caught up in it, and the floods that followed turned the surrounding area into a place for group relocation.",
+   "quotes": [
+    "1912年（大正元年）11月1日：大滝信号場として開設。",
+    "1975年（昭和50年）8月6日：集中豪雨による土砂崩れが発生し、停車中の急行「津軽2号」が巻き込まれ、乗客1人死亡。",
+    "水害で集団移住したため、周辺に民家はない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "簡易委託",
+    "reading": null,
+    "term_en": "Simple commissioning",
+    "ja": "簡易委託は、1976年に駅員無配置駅となった大滝駅の扱いを示す語である。",
+    "en": "Simple commissioning is a term indicating how Ōtaki Station was handled after it became a station with no station staff assigned in 1976.",
+    "quotes": [
+     "8月1日：荷物の扱いを廃止。駅員無配置駅となる（簡易委託化）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "完全無人化",
+    "reading": null,
+    "term_en": "Complete unmanning",
+    "ja": "完全無人化は、2004年に簡易委託を廃止して大滝駅が無人となったことを示す語である。",
+    "en": "Complete unmanning is a term indicating that in 2004 simple commissioning was abolished and Ōtaki Station became unstaffed.",
+    "quotes": [
+     "2004年（平成16年）4月1日：簡易委託を廃止し、完全無人化（実際の販売は3月30日まで）。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2010,
+   "quote": "2010年（平成22年）3月28日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "大滝駅",
+    105812696
+   ],
+   [
+    "真室川町",
+    112197129
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "真室川町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E5%AE%A4%E5%B7%9D%E7%94%BA",
+    "revision": 112197129,
+    "revision_time": "2026-12-18T07:18:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9C%9F%E5%AE%A4%E5%B7%9D%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1349021",
+    "chars": 368
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "水害と鉄道開通が重なる駅の歴史",
+     "quotes": [
+      "1975年（昭和50年）8月6日：集中豪雨による土砂崩れが発生し、停車中の急行「津軽2号」が巻き込まれ、乗客1人死亡。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "大滝駅は山形県最上郡真室川町にあるJR東日本奥羽本線の駅である。駅の周りには民家がなく、真室川町営バス「大滝駅前」停留所と不動滝がある。",
+     "quotes": [
+      "大滝駅（おおたきえき）は、山形県最上郡真室川町大字大滝にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+      "水害で集団移住したため、周辺に民家はない。",
+      "不動滝",
+      "真室川町営バス「大滝駅前」停留所"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "信号場",
+     "text": "信号場は、大滝駅が1912年に開設された時点での名称である。",
+     "quotes": [
+      "1912年（大正元年）11月1日：大滝信号場として開設。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "滝駅",
+     "en": "Taki Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大滝駅",
+     "en": "Ōtaki Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "大滝",
+     "en": "Ōtaki"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "奥羽本線",
+     "en": "Ōu Main Line"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5753600",
  "name_ja": "東柏崎駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,98 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東柏崎駅",
+  "kana": "ひがしかしわざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "越後鉄道の比角駅として開業",
+   "en": "Opened as Hisumi Station on a former local railway",
+   "quotes": [
+    "1912年（大正元年）11月11日：越後鉄道の比角駅（ひすみえき）として開業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "東柏崎駅は、新潟県柏崎市小倉町にある、東日本旅客鉄道（JR東日本）越後線の駅である。現在の木造駅舎は1953年11月に竣工したものである。",
+   "en": "Higashi-Kashiwazaki Station is a station on the Echigo Line, operated by JR East, in Kokura Town, Kashiwazaki, Niigata Prefecture. The current wooden station building was completed in November 1953.",
+   "quotes": [
+    "東柏崎駅（ひがしかしわざきえき）は、新潟県柏崎市小倉町にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "1953年（昭和28年）11月：現在の木造駅舎が竣工する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "御倉山",
+    "reading": null,
+    "term_en": "",
+    "ja": "駅南西側にかつてあった丘で、土地造成のため殆どが切り崩された。",
+    "en": "A hill that once stood southwest of the station, most of which was cut away to level the ground.",
+    "quotes": [
+     "駅南西側はかつて御倉山（御蔵山）と呼ばれる丘になっていたが、土地造成のため殆どが切り崩された。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1953,
+   "quote": "1953年（昭和28年）11月：現在の木造駅舎が竣工する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東柏崎駅",
+    112175004
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周りは柏崎市の副都心である。1890年に西山油田が発見された後、大正時代にかけて石油の街として発展した地域に位置する。",
+     "quotes": [
+      "周辺は柏崎市の副都心である。",
+      "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+     ]
+    }
+   }
+  ]
+ }
 }

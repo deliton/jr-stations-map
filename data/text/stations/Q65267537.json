@@ -2,7 +2,7 @@
  "station_id": "Q65267537",
  "name_ja": "御厨駅",
  "town": "Q386651",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,5 +176,110 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "御厨駅",
+  "kana": "みくりやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "御厨駅は磐田市にある東海道本線の駅で、2020年3月14日に開業した。駅の周りにはヤマハ関連の施設や古墳が点在している。",
+   "en": "Mikuriya Station is a station on the Tōkaidō Main Line in Iwata, opened on March 14, 2020. Around the station are scattered Yamaha-related facilities and ancient burial mounds.",
+   "quotes": [
+    "ヤマハ関連の施設や古墳が点在している。",
+    "2020年（令和2年）\n3月7日：完成記念式典を開催。南北自由通路の供用を開始。\n3月14日：開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "Petition station",
+    "ja": "住民の働き掛けで新設が決まった駅である。",
+    "en": "A station whose construction was decided after local residents petitioned for it.",
+    "quotes": [
+     "住民の働き掛けで新設が決まった請願駅で、駅名は旧御厨村に由来する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "御厨駅 (静岡県)",
+    110258560
+   ],
+   [
+    "磐田市",
+    112200404
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "磐田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A3%90%E7%94%B0%E5%B8%82",
+    "revision": 112200404,
+    "revision_time": "2026-12-18T11:37:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A3%90%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 古代",
+     "歴史 / 律令時代から室町時代まで",
+     "歴史 / 戦国時代から江戸時代まで",
+     "歴史 / 明治時代以後"
+    ],
+    "qid": "Q386651",
+    "chars": 1689
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "請願駅として新設された御厨駅の歴史",
+     "quotes": [
+      "御厨駅（みくりやえき）は、静岡県磐田市鎌田にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+      "住民の働き掛けで新設が決まった請願駅で、駅名は旧御厨村に由来する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "御厨駅がある一帯は、古代には古墳が築かれた地域であり、江戸時代には東海道の見付宿に近い地域であった。明治以降は磐田郡の町村を経て、1955年に磐田郡御厨村を含む地域が磐田市に編入された。",
+     "quotes": [
+      "銚子塚古墳附小銚子塚古墳、御厨古墳群など古墳が多く存在。",
+      "江戸時代には、東海道五十三次の一つ・見付宿の宿場町であった。",
+      "1955年（昭和30年）\n1月1日 - 磐田郡大藤村・向笠村・御厨村・南御厨村を編入。（南御厨村の一部は磐田郡福田村に編入）"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "副駅名標",
+     "text": "駅名標に加えて掲示される、補助的な駅名を示す標識である。",
+     "quotes": [
+      "2026年（令和8年）7月6日：副駅名標として「ヤマハ発動機前」が加わる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q8047860",
  "name_ja": "山本駅",
  "town": "Q738275",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -208,5 +208,88 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山本駅",
+  "kana": "やまもとえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "山本駅は1898年に唐津興業鉄道の駅として開設された。1929年には鉄道省と北九州鉄道の乗換駅となり、唐津市内の鉄道の要衝として賑わった。",
+   "en": "Yamamoto Station opened in 1898 as a station of a railway company. In 1929 it became a transfer station between the Ministry of Railways and another railway company, and it thrived as a railway hub in Karatsu.",
+   "quotes": [
+    "1898年（明治31年）12月1日：唐津興業鉄道（唐津線の前身）の駅として開設。",
+    "1929年（昭和4年）4月1日：北九州鉄道（筑肥線の前身）の東唐津駅 - 当駅間が開業。鉄道省と北九州鉄道の乗換駅となる。",
+    "かつて当駅は唐津線と筑肥線の唯一の接続駅で、加えて岸嶽駅へ至る唐津線岸嶽支線の起点でもあったため、5方向に延びる唐津市内の鉄道の要衝として賑わい、急行「平戸」も停車していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "山本駅は唐津市の郊外、山本地区に位置する。現在も唐津線と筑肥線伊万里駅方面との接続機能は残されているが、乗換客は少なく、2つの路線それぞれの中間駅としての意味合いが強くなっている。",
+   "en": "Yamamoto Station is located in the suburbs of Karatsu, in the Yamamoto district. It still has connections with the Karatsu Line and the Chikuhi Line toward Imari Station, but few passengers transfer there, and it now serves mainly as an intermediate station on each of the two lines.",
+   "quotes": [
+    "唐津市中心部から南へ6 km程離れた郊外の山本地区に位置する。",
+    "現在も唐津線と筑肥線伊万里駅方面との接続機能は残されているが乗換客は少なく、唐津市と佐賀市、伊万里市を結ぶ2つの路線それぞれの中間駅としての意味合いが強くなっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山本駅 (佐賀県)",
+    110146753
+   ],
+   [
+    "唐津市",
+    112227734
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "唐津市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B4%A5%E5%B8%82",
+    "revision": 112227734,
+    "revision_time": "2026-12-20T13:35:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%94%90%E6%B4%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 略史 / 先史時代",
+     "歴史 / 略史 / 古代から中世",
+     "歴史 / 略史 / 江戸時代",
+     "歴史 / 略史 / 明治から戦前",
+     "歴史 / 略史 / 戦後から昭和末期",
+     "歴史 / 略史 / 平成",
+     "歴史 / 略史 / 令和",
+     "歴史 / 略史 / 行政区域の変遷"
+    ],
+    "qid": "Q738275",
+    "chars": 4951
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道の要衝として賑わった時代",
+     "quotes": [
+      "5方向に延びる唐津市内の鉄道の要衝として賑わい、急行「平戸」も停車していた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

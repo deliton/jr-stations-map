@@ -2,7 +2,7 @@
  "station_id": "Q8081473",
  "name_ja": "扇田駅",
  "town": "Q329996",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -258,5 +258,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "扇田駅",
+  "kana": "おうぎたえき"
+ },
+ "story": {
+  "title": {
+   "ja": "秋田鉄道の終点として開業した駅",
+   "en": "Station Opened as the Terminus of a Railway",
+   "quotes": [
+    "1914年（大正3年）7月1日：秋田鉄道が大館駅から北秋田郡扇田町まで開業し、終点の駅として開業する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "扇田は1896年に扇田村から扇田町となり、1955年に扇田町が東館村などと合併して比内町が新設された地域である。",
+   "en": "Ōgita changed from Ōgita Village to Ōgita Town in 1896, and in 1955 Ōgita Town merged with Higashidate Village and others to form a new town, an area that is now part of Odate.",
+   "quotes": [
+    "1896年（明治29年）7月16日 - 扇田村が町制に移行し扇田町になる。",
+    "1955年（昭和30年）",
+    "3月31日 - 十二所町を編入。扇田町・東館村・西館村・大葛村が合併し、比内町が新設。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "扇田駅は秋田県大館市比内町にある、東日本旅客鉄道の花輪線の駅である。2024年10月1日からえきねっとQチケのサービスを開始している。",
+   "en": "Ōgita Station is a station on the Hanawa Line operated by JR East, located in Odate, Akita Prefecture. It has offered an online reserved-ticket service since October 1, 2024.",
+   "quotes": [
+    "扇田駅（おうぎたえき）は、秋田県大館市比内町扇田にある、東日本旅客鉄道（JR東日本）花輪線の駅である。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1937,
+   "quote": "1937年（昭和12年）5月21日：駅舎竣工式が挙行。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "扇田駅",
+    111955346
+   ],
+   [
+    "大館市",
+    112196830
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大館市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8%E5%B8%82",
+    "revision": 112196830,
+    "revision_time": "2026-12-18T06:50:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E9%A4%A8%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 明治時代以降",
+     "歴史 / 市町村合併の経緯"
+    ],
+    "qid": "Q329996",
+    "chars": 3957
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "鉄道省の略称として「国鉄」が用いられている。",
+     "quotes": [
+      "6月1日：秋田鉄道の国有化により、鉄道省（国鉄）に移管。読みを「おうぎた」に変更。同時に池内停留場は廃止。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

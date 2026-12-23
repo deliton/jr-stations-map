@@ -2,7 +2,7 @@
  "station_id": "Q898884",
  "name_ja": "太子堂駅",
  "town": "Q124290265",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,5 +114,80 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "太子堂駅",
+  "kana": "たいしどうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周辺は、1981年に郡山・長町・大野田の各一部をもって太子堂が誕生した地域である。",
+   "en": "The area around the station is the district of Taishidō, which was formed in 1981 from parts of Kōriyama, Nagamachi and others.",
+   "quotes": [
+    "1981年（昭和56年）7月6日、富沢・長町南地区の住居表示実施に伴い、郡山・長町・大野田の各一部をもって太子堂が誕生した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "太子堂駅は、宮城県仙台市太白区にある東北本線の駅である。常磐線と仙台空港鉄道仙台空港線に乗り入れる列車の利用も可能である。",
+   "en": "Taishidō Station is a station on the Tōhoku Main Line in Taihaku Ward, Sendai, Miyagi Prefecture. Trains on the Jōban Line and an airport line can also be used.",
+   "quotes": [
+    "太子堂駅（たいしどうえき）は、宮城県仙台市太白区にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "常磐線と仙台空港鉄道仙台空港線に乗り入れる列車の利用も可能である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "太子堂駅",
+    111942443
+   ],
+   [
+    "太子堂 (仙台市)",
+    109635799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "太子堂 (仙台市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E5%AD%90%E5%A0%82_%28%E4%BB%99%E5%8F%B0%E5%B8%82%29",
+    "revision": 109635799,
+    "revision_time": "2026-05-21T11:57:38Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%AA%E5%AD%90%E5%A0%82+%28%E4%BB%99%E5%8F%B0%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 町名の変遷"
+    ],
+    "qid": "Q124290265",
+    "chars": 729
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "長町副都心の区画整理と新駅開業",
+     "quotes": [
+      "また、土地区画整理事業と合わせて都市再生機構と仙台市の請願により新駅が設置されることになり、当地名から「太子堂駅」と名付けられ2007年（平成19年）3月18日に開業した。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

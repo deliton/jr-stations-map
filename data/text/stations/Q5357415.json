@@ -2,7 +2,7 @@
  "station_id": "Q5357415",
  "name_ja": "新宮駅",
  "town": "Q823526",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -328,5 +328,98 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "新宮駅",
+  "kana": "しんぐうえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "新宮駅の周辺は、紀伊浅野藩の筆頭家老や新宮藩の城代が置かれた地域である。1933年に東牟婁郡の新宮町と三輪崎町が合併して新宮市が発足した。",
+   "en": "The area around Shingū Station is where the chief retainer of a former domain and the castle deputy of the Shingū domain were posted. In 1933, Shingū Town and another town merged to form Shingu.",
+   "quotes": [
+    "1933年（昭和8年）10月1日 - 東牟婁郡新宮町・三輪崎町が対等合併して新宮市が発足。",
+    "江戸時代には紀伊浅野藩の筆頭家老として浅野家一門の浅野忠長が入るが一代で備後三原（現在の広島県三原市）へ転封。",
+    "明治維新の際、新宮藩となる。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "新宮駅は和歌山県新宮市にあり、西日本旅客鉄道と東海旅客鉄道の紀勢本線の駅である。JRの境界駅の1つである。駅周辺は新宮中心部で、当駅を中心として新宮市街地が広がっている。",
+   "en": "Shingū Station is in Shingu, Wakayama Prefecture, and is a station on the Kisei Main Line, operated by JR West and JR Central. It is one of the boundary stations of JR. The area around the station is the center of Shingu, and the Shingu urban area spreads out centered on the station.",
+   "quotes": [
+    "新宮駅（しんぐうえき）は、和歌山県新宮市徐福二丁目にある、西日本旅客鉄道（JR西日本）・東海旅客鉄道（JR東海）紀勢本線の駅である。JRの境界駅の1つ。",
+    "駅周辺は新宮中心部で市役所等も近い。当駅を中心として新宮市街地が広がっており、新宮の主な観光地も当駅から徒歩圏内に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "新宮駅",
+    111790298
+   ],
+   [
+    "新宮市",
+    112204232
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新宮市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%AE%AE%E5%B8%82",
+    "revision": 112204232,
+    "revision_time": "2026-12-18T17:41:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E5%AE%AE%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世 / 戦国時代",
+     "歴史 / 近世 / 江戸時代",
+     "歴史 / 近代 / 昭和",
+     "歴史 / 現代 / 昭和",
+     "歴史 / 現代 / 平成",
+     "出身関連著名人 / 歴史上の人物"
+    ],
+    "qid": "Q823526",
+    "chars": 1209
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "新宮駅の開設と移転の歴史",
+     "quotes": [
+      "1913年（大正2年） 3月1日：新宮鉄道の終着駅として開設。一般駅。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "新宮鉄道",
+     "text": "新宮駅が開設された当時の鉄道会社で、新宮駅はその終着駅であった。",
+     "quotes": [
+      "1913年（大正2年） 3月1日：新宮鉄道の終着駅として開設。一般駅。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

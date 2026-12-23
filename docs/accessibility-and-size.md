@@ -26,9 +26,10 @@ Rules every screen follows. The tests named here enforce them where a test can.
 - Expand/collapse buttons say "Expanded" or "Collapsed" (`展開`, `折りたたみ`), not "open"/"closed", which sounds like opening hours.
 - Arrows drawn as text (`← 京都方面`) get an `accessibilityLabel` without the arrow, or VoiceOver reads "left arrow".
 - The name in the other language (`京都` under `Kyoto`) is hidden from VoiceOver, because the current voice mispronounces it.
-- Section and screen titles carry `.isHeader`. The back button is read first (`accessibilitySortPriority(1)`).
+- Section and screen titles carry `.isHeader`. Back is read first: `ScreenChrome` puts an element that only VoiceOver sees, with the button's name, place and action, before the page (`accessibilitySortPriority(1)`), and the button itself on top of the page, so Back is read again at the end. Do not put the sort priority on the button itself: on iOS 27, once the page has scrolled, a UI test's tap on the button then lands on its rounded corner and reaches the page behind it. `StationScreenUITests` checks the order and `StationStepperUITests` taps the button after a scroll.
 - Groups that read as one thing (stat tiles, key/value rows, line badges, credits) use `.accessibilityElement(children: .combine)`.
 - The map status line has `.updatesFrequently`, so VoiceOver reads the new count when it changes.
+- The bar at the top of the station sheet is a button named "Deselect station", so nobody needs to drag the sheet down. "Open station" does the same as dragging it up.
 - Each station photo in the hero pager is an image element named "Photo 2 of 5", so VoiceOver can page through them.
 
 ## Language of numbers, dates and lists
@@ -45,8 +46,8 @@ Noto Sans JP ships cut down to the characters the app can show. The full fonts l
 
 | Font | Before | After |
 | --- | --- | --- |
-| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,640,220 bytes |
-| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,639,356 bytes |
+| NotoSansJP-Bold.ttf | 5,761,624 bytes | 2,640,880 bytes |
+| NotoSansJP-Medium.ttf | 5,763,384 bytes | 2,640,000 bytes |
 
 The glyphs, metrics and features of the kept characters are unchanged, so text looks the same. A character outside the cut would fall back to the system Japanese font. `FontCoverageTests` fails if the bundled data has a character the cut fonts don't draw: then run
 

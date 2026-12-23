@@ -2,7 +2,7 @@
  "station_id": "Q173919",
  "name_ja": "池袋駅",
  "town": "Q236680",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -1066,5 +1066,99 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "池袋駅",
+  "kana": "いけぶくろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "農村部から始まった池袋駅の歴史",
+   "en": "Ikebukuro Station's history begins in farmland",
+   "quotes": [
+    "1885年（明治18年）の日本鉄道品川線（山手線の前身）開業時には当地は純然たる農村部であり駅は設置されなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "池袋駅の周辺は1885年の品川線開業時には純然たる農村部であり、駅は設置されなかった。1903年に池袋信号所が池袋駅として開業した。",
+   "en": "When the Shinagawa Line opened in 1885, the area around Ikebukuro Station was purely farmland, and no station was built there. In 1903, a signal box opened as Ikebukuro Station.",
+   "quotes": [
+    "1885年（明治18年）の日本鉄道品川線（山手線の前身）開業時には当地は純然たる農村部であり駅は設置されなかった。",
+    "1903年（明治36年）4月1日：池袋信号所が池袋駅として開業。旅客営業のみ。山手線（支線） 池袋駅 - 田端駅間が開通。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "池袋駅は東京都豊島区にあり、JR東日本・東武鉄道・西武鉄道・東京地下鉄の駅である。JRや私鉄路線と、山手線や複数の地下鉄路線が結集している。",
+   "en": "Ikebukuro Station is in Toshima, Tokyo, and is a station of JR East, Tobu Railway, Seibu Railway and Tokyo Metro. JR and private railway lines, the Yamanote Line and several subway lines converge here.",
+   "quotes": [
+    "池袋駅（いけぶくろえき）は、東京都豊島区にある、東日本旅客鉄道（JR東日本）・東武鉄道・西武鉄道・東京地下鉄（東京メトロ）の駅である。",
+    "埼玉県方面の郊外のベッドタウンを結ぶJRや私鉄路線と、池袋駅から都心方面に伸びる山手線や複数の地下鉄路線が結集しており、多数の通勤・通学客が郊外から都心方面への乗り換えで当駅を利用する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "いけふくろう",
+    "reading": null,
+    "term_en": "owl stone statue",
+    "ja": "いけふくろうは東口北通路にある梟を模した石像である。",
+    "en": "The owl stone statue is a stone carving modeled on an owl in the north passage of the East Exit.",
+    "quotes": [
+     "いけふくろう - 東口北通路にある梟を模した石像で、待ち合わせ場所として活用されている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "メトロポリタン口",
+    "reading": null,
+    "term_en": "Metropolitan Exit",
+    "ja": "メトロポリタン口はホーム南端連絡橋の上に改札がある。",
+    "en": "The ticket gate of the Metropolitan Exit is on the connecting bridge at the south end of the platform.",
+    "quotes": [
+     "西武南口は1番ホーム南端に、JRメトロポリタン口はホーム南端連絡橋の上に改札があるが、共に営業時間が限られている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "池袋駅",
+    112169432
+   ],
+   [
+    "豊島区",
+    111689455
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊島区",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B3%B6%E5%8C%BA",
+    "revision": 111689455,
+    "revision_time": "2026-11-08T07:23:07Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B3%B6%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q236680",
+    "chars": 476
+   }
+  ],
+  "dropped": []
+ }
 }

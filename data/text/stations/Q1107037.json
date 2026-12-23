@@ -2,7 +2,7 @@
  "station_id": "Q1107037",
  "name_ja": "上道駅",
  "town": "Q496431",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -97,5 +97,96 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上道駅",
+  "kana": "あがりみちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "江戸時代の境港には鳥取藩の御番所が置かれ、安来の鉄を諸国に分配する千石船の往来で賑わった。明治以降は日本海国内航路の要衝として栄えた。",
+   "en": "In the Edo period, Sakaiminato had a checkpoint office of the Tottori domain, and it bustled with thousand-koku ships that carried Yasugi iron to provinces across the country. After the Meiji period, it prospered as a key hub on domestic coastal shipping routes along the Sea of Japan.",
+   "quotes": [
+    "江戸時代には早くから鳥取藩の御番所が置かれ、文化年間以降は御廻米役所や鉄山融通会所も設けられ、安来の鉄を諸国に分配する千石船の往来で賑わった。",
+    "明治以降は日本海国内航路の要衝として栄え、1896年には貿易港に指定され朝鮮半島の釜山、仁川、元山との大陸貿易も行われた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "上道駅は鳥取県境港市にあるJR西日本境線の駅である。境線各駅には妖怪の名前から取られた愛称があり、当駅は「一反木綿駅」と名付けられている。",
+   "en": "Agarimichi Station is a JR West station on the Sakai Line in Sakaiminato, Tottori Prefecture. Each station on the Sakai Line has a nickname taken from a yokai name, and this station is called Ittan-momen Station.",
+   "quotes": [
+    "上道駅（あがりみちえき）は、鳥取県境港市中野町字下駒ケ坪にある西日本旅客鉄道（JR西日本）境線の駅である。",
+    "境線各駅には妖怪の名前から取られた愛称が付与されており、当駅は「一反木綿駅」と名付けられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上道駅 (鳥取県)",
+    111703860
+   ],
+   [
+    "境港市",
+    112204339
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "境港市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A2%83%E6%B8%AF%E5%B8%82",
+    "revision": 112204339,
+    "revision_time": "2026-12-18T17:53:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A2%83%E6%B8%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代～平安時代",
+     "歴史 / 室町時代～戦国時代",
+     "歴史 / 江戸時代",
+     "歴史 / 境港町発足",
+     "歴史 / 境港市発足",
+     "歴史 / 近年のエピソード"
+    ],
+    "qid": "Q496431",
+    "chars": 1212
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "境港の移り変わり",
+     "quotes": [
+      "明治以降は日本海国内航路の要衝として栄え、1896年には貿易港に指定され朝鮮半島の釜山、仁川、元山との大陸貿易も行われた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "夜見ケ浜人",
+     "text": "古い地名にちなんで名付けられた、境港市の工事現場で見つかった古い骨の人類の呼び名である。",
+     "quotes": [
+      "これは古い地名にちなんで「夜見ケ浜人」と名付けられた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

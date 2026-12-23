@@ -2,7 +2,7 @@
  "town_id": "Q1205642",
  "name_ja": "北栄町",
  "name_en": "Hokuei",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -44,7 +44,7 @@
   {
    "year": 2005,
    "ja": "北条町と大栄町が合併して北栄町が発足する",
-   "en": null,
+   "en": "Two towns, Hojo and Daiei, merge to form Hokuei.",
    "quote": "2005年（平成17年）10月1日 - 北条町・大栄町が合併して北栄町が発足。",
    "source": "S2"
   }
@@ -52,27 +52,33 @@
  "highlights": [
   {
    "ja": "1719年（享保4年）に鳥取藩が藩の倉庫と船着き場を設け、由良宿として栄えた。",
-   "en": null,
+   "en": "In 1719, the Tottori Domain set up a domain warehouse and boat landing, and Yura flourished as a post town.",
    "quotes": [
     "1719年（享保4年） - 鳥取藩が藩の倉庫と船着き場を設け、年貢米等の番所として開発し由良宿として栄えた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1863年（文久3年）に由良川河口部に由良台場が築造され、計8門の大砲が設けられた。",
-   "en": null,
+   "en": "In 1863, a battery was built at the river mouth at Yura, and a total of eight cannons were installed.",
    "quotes": [
     "1863年（文久3年） - 由良川河口部に由良台場（国の史跡）が築造され、計8門の大砲が設けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "由良台場の築造",
+   "title_en": "Construction of Yura battery"
   },
   {
    "ja": "2016年（平成28年）10月21日に鳥取県中部地震が発生し、北栄町では震度6弱を観測した。",
-   "en": "On October 21, 2016 (Heisei 28), the Tottori Central Earthquake occurred, and Hokuei Town recorded a lower 6 on the seismic scale.",
+   "en": "On October 21, 2016, the central Tottori Prefecture earthquake struck, and Hokuei recorded a seismic intensity of 6-lower.",
    "quotes": [
     "2016年（平成28年）10月21日 - 鳥取県中部を震源とするM6.6の鳥取県中部地震が発生。北栄町では震度6弱を観測した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "鳥取県中部地震",
+   "title_en": "Central Tottori Prefecture earthquake"
   }
  ],
  "dropped": [
@@ -92,5 +98,14 @@
    "item": "In 1863 (Bunkyū 3) Yura Battery was built at the mouth of the Yura River, and a total of eight cannons were installed."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "由良宿の繁栄"
+  }
+ ],
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7497064",
  "name_ja": "下総神崎駅",
  "town": "Q1153721",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -204,5 +204,111 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "下総神崎駅",
+  "kana": "しもうさこうざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "郡駅から下総神崎駅へ",
+   "en": "From Kōri Station to Shimōsa-Kōzaki Station",
+   "quotes": [
+    "1898年（明治31年）2月3日：成田鉄道（初代）の郡駅（こおりえき）として開業。旅客・貨物取扱い。",
+    "1957年（昭和32年）4月1日：下総神崎駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは、1890年に神崎村が町制施行して神崎町（初代）となった地である。1898年には郡駅が開業した。",
+   "en": "The area around the station is where a village became the town of Kōzaki (first) in 1890. In 1898, Kōri Station opened.",
+   "quotes": [
+    "1890年（明治23年）3月12日 - 神崎村が町制施行し神崎町（初代）となる。",
+    "1898年（明治31年）2月3日 - 郡駅（現在の下総神崎駅）が開業。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "下総神崎駅は千葉県香取郡神崎町にあり、東日本旅客鉄道（JR東日本）成田線の駅である。現在の駅舎はRC造駅舎で、神崎町の多目的ホール「神崎ステーションホール」を併設している。",
+   "en": "Shimōsa-Kōzaki Station is in Kōzaki, Chiba Prefecture, and is a station on the Narita Line operated by JR East. The current station building is a reinforced concrete building and has a multipurpose hall for the town attached.",
+   "quotes": [
+    "下総神崎駅（しもうさこうざきえき）は、千葉県香取郡神崎町郡にある、東日本旅客鉄道（JR東日本）成田線の駅である。",
+    "10月6日：開業100周年を迎え、現RC造駅舎が開業。神崎町の多目的ホール「神崎ステーションホール」を併設している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "神崎大橋",
+    "reading": null,
+    "term_en": "Kōzaki Great Bridge",
+    "ja": "神崎町を流れる利根川に架かる橋で、駅舎のデザインのモチーフとなった橋である。",
+    "en": "A bridge over the river flowing through Kōzaki-machi, which inspired the design of the station building.",
+    "quotes": [
+     "駅舎は、神崎町を流れる利根川に架かる「神崎大橋」をモチーフにしたデザインとなっている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "神崎ステーションホール",
+    "reading": null,
+    "term_en": "Kōzaki Station Hall",
+    "ja": "神崎町の多目的ホールで、現在の駅舎に併設されている。",
+    "en": "A multipurpose hall in Kōzaki-machi, attached to the current station building.",
+    "quotes": [
+     "10月6日：開業100周年を迎え、現RC造駅舎が開業。神崎町の多目的ホール「神崎ステーションホール」を併設している。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "下総神崎駅",
+    111923938
+   ],
+   [
+    "神崎町",
+    111861938
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "神崎町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%B4%8E%E7%94%BA",
+    "revision": 111861938,
+    "revision_time": "2026-11-22T09:13:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A5%9E%E5%B4%8E%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q1153721",
+    "chars": 340
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1998,
+     "quote": "10月6日：開業100周年を迎え、現RC造駅舎が開業。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

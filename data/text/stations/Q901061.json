@@ -78,5 +78,101 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山田西町駅",
+  "kana": "やまだにしまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本国有鉄道から四国旅客鉄道へ承継された駅の歴史",
+   "en": "Station history from JNR to JR Shikoku",
+   "quotes": [
+    "1952年（昭和27年）1月27日：日本国有鉄道の駅として開業。",
+    "1987年（昭和62年）4月1日：国鉄分割民営化により四国旅客鉄道に承継。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "駅は高知県香美市土佐山田町栄町にあり、四国旅客鉄道土讃線の駅である。駅の周りは住宅地となっているが、駅西側には田畑が大きく広がる所がある。",
+   "en": "The station is in Kami, Kōchi Prefecture, and is a station on JR Shikoku's Dosan Line. The area around the station is residential, but on the west side there is a place where fields spread widely.",
+   "quotes": [
+    "山田西町駅（やまだにしまちえき）は、高知県香美市土佐山田町栄町にある、四国旅客鉄道（JR四国）土讃線の駅である。",
+    "駅付近は住宅地となっているが、駅西側には田畑が大きく広がる所がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山田西町駅",
+    110669279
+   ],
+   [
+    "南国市",
+    112225960
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南国市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E5%9B%BD%E5%B8%82",
+    "revision": 112225960,
+    "revision_time": "2026-12-20T10:55:17Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E5%9B%BD%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q861621",
+    "chars": 1064
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "no quote",
+    "item": {
+     "text": "駅の周りは、戦国時代に長宗我部氏が本拠地として岡豊城を構えた岡豊城のある地域に含まれる。",
+     "quotes": []
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国府",
+     "text": "土佐国府が置かれ、土佐の中心地となったことを示す語である。",
+     "quotes": [
+      "奈良時代の741年（天平13年）、この地に国分寺が建立され、前後して土佐国府が置かれ、土佐の中心地となった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "御免町",
+     "text": "野中兼山が新しい町を作った際に、入植者に年貢・役務を免除したことから名付けられた町である。",
+     "quotes": [
+      "その町作りに関わった入植者には年貢・役務を免除（御免）したことから、この町は諸役御免の町「御免町」、のちに「後免町」として、現在に至る町の中心市街地を形成することとなる。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

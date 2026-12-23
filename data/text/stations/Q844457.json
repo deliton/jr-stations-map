@@ -2,7 +2,7 @@
  "station_id": "Q844457",
  "name_ja": "港南台駅",
  "town": "Q11563061",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -161,5 +161,109 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "港南台駅",
+  "kana": "こうなんだいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "港南台の住宅地開発と駅の設置",
+   "en": "Kōnandai Housing Development and Station Opening",
+   "quotes": [
+    "港南台付近を住宅地として開発していた日本住宅公団との話し合いの結果、ルートの変更を公団が受け入れる代わりにこの駅の設置が決定された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、日本住宅公団が住宅地として開発していた港南台付近である。当初の計画では駅の設置予定がなかったが、ルート変更を公団が受け入れる代わりに設置が決定された。",
+   "en": "The area around the station is Kōnandai, which the Japan Housing Corporation developed as a residential area. The original plan had no station, but one was decided on in exchange for the corporation accepting a change to the route.",
+   "quotes": [
+    "当初の計画では根岸線は当駅の南方を通ることとされており、この駅も設置される予定はなかった。",
+    "港南台付近を住宅地として開発していた日本住宅公団との話し合いの結果、ルートの変更を公団が受け入れる代わりにこの駅の設置が決定された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "港南台駅は神奈川県横浜市港南区にあり、東日本旅客鉄道（JR東日本）根岸線の駅である。駅前にはバスの発着するロータリーがあり、イオン港南台や港南台バーズなどの大規模商業施設が立ち並んでいる。",
+   "en": "Kōnandai Station is in Kōnan Ward, Yokohama, Kanagawa Prefecture, and is a station on the Negishi Line operated by JR East. In front of the station is a roundabout where buses stop, and large commercial facilities such as AEON Kōnandai and Kōnandai Birds stand side by side.",
+   "quotes": [
+    "港南台駅（こうなんだいえき）は、神奈川県横浜市港南区港南台三丁目にある、東日本旅客鉄道（JR東日本）根岸線の駅である。",
+    "駅前にはバスの発着するロータリーがあり、それを囲むようにしてイオン港南台（旧・イオンフードスタイル港南台店）や港南台バーズなどの大規模商業施設が立ち並んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "港南台駅",
+    111685257
+   ],
+   [
+    "港南台",
+    112019726
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "港南台",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B8%AF%E5%8D%97%E5%8F%B0",
+    "revision": 112019726,
+    "revision_time": "2026-12-04T13:18:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B8%AF%E5%8D%97%E5%8F%B0&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11563061",
+    "chars": 824
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "港南台駅",
+     "en": "Kōnandai Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "根岸",
+     "en": "Negishi"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "横浜",
+     "en": "Yokohama"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "港南台",
+     "en": "Kōnandai"
+    }
+   }
+  ]
+ }
 }

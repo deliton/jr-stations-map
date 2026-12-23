@@ -2,7 +2,7 @@
  "station_id": "Q844193",
  "name_ja": "西大井駅",
  "town": "Q233495",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,122 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西大井駅",
+  "kana": "にしおおいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "品鶴線の旅客化と西大井駅の開業",
+   "en": "Passenger Service on the Hinkutsuru Line and the Opening of Nishi-Ōi Station",
+   "quotes": [
+    "1929年（昭和4年）：品鶴線開設。",
+    "1986年（昭和61年）4月2日：西大井駅開業（旅客営業のみ）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "西大井駅は東京都品川区にある、東日本旅客鉄道（JR東日本）の駅である。駅周辺は西大井広場公園などがあり、利便性に優れた住宅街である。",
+   "en": "Nishi-Ōi Station is a station of JR East in Shinagawa, Tokyo. Around the station are Nishi-Ōi Hiroba Park and other features, and it is a residential area with excellent convenience.",
+   "quotes": [
+    "西大井駅（にしおおいえき）は、東京都品川区西大井一丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "駅周辺は西大井広場公園やジェイタワー西大井・コアスターレ西大井ショッピングセンターがあるほか、大井町駅・下神明駅・中延駅の各路線に囲まれた立地にあり、利便性に優れた住宅街である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "旧3条件",
+    "reading": null,
+    "term_en": "Old three conditions",
+    "ja": "旧3条件は、国鉄負担による駅建設、開かずの踏切対策、騒音対策である。",
+    "en": "The old three conditions are station construction funded by JNR, measures against crossings that stay closed for long periods, and noise countermeasures.",
+    "quotes": [
+     "1973年（昭和48年）：品川区は国鉄に、国鉄負担による駅建設、開かずの踏切対策、騒音対策（旧3条件）を提示し、3条件が実現されない限り品鶴線旅客化に反対する旨を申し入れ。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "新3条件",
+    "reading": null,
+    "term_en": "New three conditions",
+    "ja": "新3条件は、地元負担による駅建設等である。",
+    "en": "The new three conditions are station construction and related works funded by local residents.",
+    "quotes": [
+     "1975年（昭和50年）：国鉄が品川区に、地元負担による駅建設案を提示。品川区議会が地元負担による駅建設等（新3条件）を可決。品川区と国鉄が覚書を締結。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西大井駅",
+    111579453
+   ],
+   [
+    "品川区",
+    112100715
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "品川区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%8C%BA",
+    "revision": 112100715,
+    "revision_time": "2026-12-10T17:36:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%93%81%E5%B7%9D%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近世以前",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q233495",
+    "chars": 1283
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西大井駅の周辺は、品鶴線の旅客化をめぐって品川区と国鉄が駅建設の条件を争った地域である。",
+     "quotes": [
+      "1973年（昭和48年）：品川区は国鉄に、国鉄負担による駅建設、開かずの踏切対策、騒音対策（旧3条件）を提示し、3条件が実現されない限り品鶴線旅客化に反対する旨を申し入れ。",
+      "1975年（昭和50年）：国鉄が品川区に、地元負担による駅建設案を提示。品川区議会が地元負担による駅建設等（新3条件）を可決。品川区と国鉄が覚書を締結。"
+     ]
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "西大井駅",
+     "en": "Nishi-Ōi Station"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "西大井広場公園",
+     "en": "Nishi-Ōi Hiroba Kōen"
+    }
+   }
+  ]
+ }
 }

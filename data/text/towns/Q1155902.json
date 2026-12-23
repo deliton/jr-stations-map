@@ -2,7 +2,7 @@
  "town_id": "Q1155902",
  "name_ja": "涌谷町",
  "name_en": "Wakuya",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -64,21 +64,21 @@
   {
    "year": 1889,
    "ja": "遠田郡の馬場谷地村が単独で町制施行し涌谷町となる。",
-   "en": null,
+   "en": "Babatanichi village becomes a town on its own and is renamed Wakuya Town.",
    "quote": "1889年（明治22年）4月1日 - 町村制施行にともない、遠田郡において馬場谷地村が単独で町制施行し涌谷町が、涌谷村・小塚村・上郡村・下郡村の計4か村が合併して元涌谷村が、箟岳村・吉住村・猪岡短台村・太田村・小里村・成沢村の6か村が合併し箆岳村が発足。",
    "source": "S2"
   },
   {
    "year": 1948,
    "ja": "涌谷町が元涌谷村と合併し、新制の涌谷町となる。",
-   "en": null,
+   "en": "Wakuya Town merges with the former Wakuya Village and becomes the new Wakuya Town.",
    "quote": "1948年（昭和23年）12月1日 - 涌谷町が元涌谷村と合併し、新制の涌谷町となる（第一次合併）。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "箆岳村と合併し、現行の涌谷町となる。",
-   "en": null,
+   "en": "Merging with Yadake village makes it the present-day Wakuya Town.",
    "quote": "1955年（昭和30年）7月15日 - 箆岳村と合併し、新制の涌谷町となる（第二次合併、現行の涌谷町となる）。",
    "source": "S2"
   }
@@ -91,7 +91,9 @@
     "天平21年（749年） - 日本で初めて金が採れる。",
     "東大寺盧舎那仏像の建立にあたり金900両（13kg）を献上する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1591年に亘理重宗が涌谷城主となり、以後幕末まで亘理氏が涌谷を治めた。",
@@ -100,7 +102,9 @@
     "天正19年（1591年） - 亘理重宗が涌谷城主となる。",
     "以後幕末に至るまで亘理氏（涌谷伊達氏）が涌谷を治める。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1591年の亘理重宗涌谷城主就任",
+   "title_en": "1591 Shigemune Watari becomes lord of Wakuya Castle"
   },
   {
    "ja": "2011年3月11日の東日本大震災で、死者・行方不明11名が出た。",
@@ -108,7 +112,9 @@
    "quotes": [
     "2011年（平成23年）3月11日 - 東日本大震災、死者・行方不明11名（町域内での死亡は1名）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "2011年東日本大震災の死者行方不明",
+   "title_en": "2011 Great East Japan Earthquake deaths and missing"
   }
  ],
  "dropped": [
@@ -155,7 +161,21 @@
    "kind": "highlights",
    "reason": "romanized name not from a source reading",
    "item": "In 749, gold was mined in Japan for the first time, and 900 ryō of gold was offered for the casting of the Great Buddha at Tōdai-ji."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "In 749, gold was first mined in Japan, and 900 ryō of gold was presented for the construction of the Great Buddha of Todai-ji."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "749年の初めての金産出"
+  }
+ ],
+ "retranslated": 2
 }

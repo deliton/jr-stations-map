@@ -2,7 +2,7 @@
  "station_id": "Q872492",
  "name_ja": "岡崎駅",
  "town": "Q242783",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -381,5 +381,109 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "岡崎駅",
+  "kana": "おかざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "市街地から南に離れた羽根村に建設された駅",
+   "en": "Station built in a village south of downtown",
+   "quotes": [
+    "当駅は岡崎市街地から南に離れた羽根村（のちの岡崎村）に建設された"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "岡崎駅は岡崎市の南郊に位置し、かつては閑散とした雰囲気を持っていた。1980年代中頃より東海道線の列車が増発されると乗降者数が増加した。",
+   "en": "Okazaki Station is located on the southern outskirts of Okazaki and was once quiet. From the mid-1980s, when Tōkaidō Line trains were increased, the number of passengers rose.",
+   "quotes": [
+    "当駅は岡崎市の南郊に位置するためかつては閑散とした雰囲気を持っていたが、1980年代中頃より東海道線の列車が増発されると乗降者数が増加し、現在では岡崎市の主要駅の1つと位置づけられている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "岡崎駅は愛知県岡崎市にあり、JR東海の東海道本線と愛知環状鉄道線が乗り入れる駅である。現在では岡崎市の主要駅の1つと位置づけられている。",
+   "en": "Okazaki Station is in Okazaki, Aichi Prefecture, where the JR Central Tōkaidō Main Line and a regional railway line run through. It is now regarded as one of the main stations of Okazaki.",
+   "quotes": [
+    "岡崎駅（おかざきえき）は、愛知県岡崎市羽根町字東荒子にある、東海旅客鉄道（JR東海）東海道本線および愛知環状鉄道愛知環状鉄道線の駅である。",
+    "現在では岡崎市の主要駅の1つと位置づけられている"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "岡多線",
+    "reading": null,
+    "term_en": "",
+    "ja": "岡多線は、現在の愛知環状鉄道線にあたる国鉄の路線である。",
+    "en": "This former JNR line is now the regional railway line mentioned above.",
+    "quotes": [
+     "国鉄岡多線（現・愛知環状鉄道線、愛環線）建設前の岡崎駅は島式2面4線のプラットホームとその両側に数本の側線、および駅本屋側に貨物ホームを有する構内配線であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "岡崎馬車鉄道",
+    "reading": null,
+    "term_en": "",
+    "ja": "岡崎馬車鉄道は、市街地と駅を結ぶための馬車鉄道である。",
+    "en": "This horse-drawn tramway linked the town centre with the station.",
+    "quotes": [
+     "1898年、市街地と駅を結ぶための馬車鉄道である岡崎馬車鉄道が開通した。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1990,
+   "quote": "1990年（平成2年）10月28日：橋上駅舎に改築し、自由通路を開設。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "岡崎駅",
+    112178991
+   ],
+   [
+    "岡崎市",
+    112200576
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "岡崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%B8%82",
+    "revision": 112200576,
+    "revision_time": "2026-12-18T11:52:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B2%A1%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 原始・古代",
+     "歴史 / 中世",
+     "歴史 / 戦国・安土桃山時代",
+     "歴史 / 近世",
+     "歴史 / 近現代",
+     "歴史 / 市名の由来",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 明治以降"
+    ],
+    "qid": "Q242783",
+    "chars": 6120
+   }
+  ],
+  "dropped": []
+ }
 }

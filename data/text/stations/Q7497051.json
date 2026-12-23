@@ -2,7 +2,7 @@
  "station_id": "Q7497051",
  "name_ja": "占冠駅",
  "town": "Q1356989",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -163,5 +163,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "占冠駅",
+  "kana": "しむかっぷえき"
+ },
+ "story": {
+  "title": {
+   "ja": "新夕張駅 - 新得駅間のほぼ中間地点の駅",
+   "en": "Station Near the Midpoint Between Shin-Yūbari and Shintoku Stations",
+   "quotes": [
+    "当地は新夕張駅 - 新得駅間のほぼ中間地点にあたり"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周辺は、沿線ではほぼ唯一の市街と言える占冠市街が付近にある場所である。金山線が当地を通過し分岐・接続駅となる計画もあった。",
+   "en": "The station area is near the urban area of Shimukappu, which is almost the only town along the line. A plan once existed for a line passing through the area, with this station as a branch and connecting point.",
+   "quotes": [
+    "付近に沿線ではほぼ唯一の市街と言える占冠村役場が置かれる占冠市街があること",
+    "富内線（1986年廃止）の延長にあたる建設線、金山線が日高町駅 - 金山駅間で当地を通過し分岐・接続駅となる計画であった"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "占冠駅は、北海道旅客鉄道（JR北海道）の石勝線の駅である。特急「とかち」の全列車と、「おおぞら」の1往復が停車する。",
+   "en": "Shimukappu Station is a station on the Sekishō Line of JR Hokkaido. All limited express Tokachi trains and one round trip of the Ōzora stop here.",
+   "quotes": [
+    "北海道勇払郡占冠村占冠にある、北海道旅客鉄道（JR北海道）石勝線の駅である。",
+    "特急「とかち」の全列車と、「おおぞら」の1往復（3・2号）が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "占冠駅",
+    111025414
+   ],
+   [
+    "占冠村",
+    112190635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "占冠村",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%A0%E5%86%A0%E6%9D%91",
+    "revision": 112190635,
+    "revision_time": "2026-12-17T17:35:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%A0%E5%86%A0%E6%9D%91&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q1356989",
+    "chars": 1306
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1981,
+     "quote": "7月：駅本屋及び旅客上屋落成。"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q872944",
  "name_ja": "豊原駅",
  "town": "Q636416",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -185,7 +185,7 @@
  ],
  "about": {
   "ja": "豊原駅は、栃木県那須町にある、東日本旅客鉄道（JR東日本）東北本線の駅である。栃木県と福島県の県境が近く、栃木県および関東地方では最北に位置する駅である。",
-  "en": null,
+  "en": "Toyohara Station is a station on the Tōhoku Main Line operated by JR East, located in Nasu, Tochigi Prefecture. The border between Tochigi Prefecture and Fukushima Prefecture is nearby, and it is the northernmost station in Tochigi Prefecture and in the Kanto region.",
   "quotes": [
    "豊原駅（とよはらえき）は、栃木県那須郡那須町大字豊原甲にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
    "栃木県と福島県の県境が近く、栃木県および関東地方では最北に位置する駅である。"
@@ -286,5 +286,105 @@
    "item": "Toyohara Station is a station on the Tōhoku Main Line of JR East, located in Nasu, Tochigi Prefecture. It is close to the prefectural border between Tochigi and Fukushima Prefectures, and is the northernmost station in Tochigi Prefecture and the Kantō region."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "豊原駅",
+  "kana": "とよはらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の中間駅として開業",
+   "en": "Opened as an intermediate station of a former private railway",
+   "quotes": [
+    "1887年（明治20年）7月16日に日本鉄道の黒磯駅から郡山駅までの開通に伴い日本鉄道の中間駅、豊原駅（とよはらえき）として開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは山の奥で林が多く、人家がまばらな場所である。幹線在来線の駅でありながら、ファンの間では秘境駅と言われることもある。",
+   "en": "The area around the station is deep in the mountains, with many forests and scattered houses. Although it is a station on a trunk conventional line, among fans it is sometimes called a remote station.",
+   "quotes": [
+    "このあたりは山の奥で林などがあり人家もまばらな場所であり、幹線在来線の駅でありながらファンの間では秘境駅と言われることもある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "豊原駅は栃木県那須町にある東日本旅客鉄道東北本線の駅である。今の駅舎は2019年2月に完成した新駅舎である。",
+   "en": "Toyohara Station is a station on the Tōhoku Main Line of JR East in Nasu, Tochigi Prefecture. The current station building is a new one completed in February 2019.",
+   "quotes": [
+    "豊原駅（とよはらえき）は、栃木県那須郡那須町大字豊原甲にある、東日本旅客鉄道（JR東日本）東北本線の駅である。",
+    "2018年（平成30年）8月より新駅舎の建設工事が進められ、2019年（平成31年）2月に完成、3月23日に完成記念式典が開催された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "下野豊原駅",
+    "reading": "しもづけとよはらえき",
+    "term_en": "Shimozuke Toyohara Station",
+    "ja": "同名駅が複数ある状況が続いたため、1925年に改称された駅名である。",
+    "en": "This station name was changed in 1925 because the situation of several stations with the same name continued.",
+    "quotes": [
+     "同名駅が複数あるという状況が続いていたため、1925年（大正14年）4月1日に下野豊原駅（しもづけとよはらえき）に改称となった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "豊原駅",
+    111428106
+   ],
+   [
+    "那須町",
+    112048313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那須町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E9%A0%88%E7%94%BA",
+    "revision": 112048313,
+    "revision_time": "2026-12-06T13:34:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E9%A0%88%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 旧石器時代",
+     "歴史 / 縄文時代",
+     "歴史 / 古墳時代",
+     "歴史 / 飛鳥時代",
+     "歴史 / 奈良時代",
+     "歴史 / 鎌倉時代",
+     "歴史 / 室町時代",
+     "歴史 / 江戸時代",
+     "歴史 / 近代"
+    ],
+    "qid": "Q636416",
+    "chars": 1699
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "year not in quote",
+    "item": {
+     "year": 2019,
+     "quote": "2018年（平成30年）8月より新駅舎の建設工事が進められ、2019年（平成31年）2月に完成、3月23日に完成記念式典が開催された。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

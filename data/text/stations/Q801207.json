@@ -2,7 +2,7 @@
  "station_id": "Q801207",
  "name_ja": "武蔵小杉駅",
  "town": "Q17991319",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -661,6 +661,145 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Musashi-Kosugi Station is in Nakahara Ward, Kawasaki, Kanagawa Prefecture, and is operated by JR East and Tokyu Corporation. The station is provisionally opened on March 13, 2010."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Musashi-Kosugi Station is in Nakahara Ward, Kawasaki, Kanagawa Prefecture, and is served by JR East and Tokyu Corporation. After opening, the Yokosuka Line and Shōnan-Shinjuku Line stop at the station, and the Narita Express limited express also stops here."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "武蔵小杉駅",
+  "kana": "むさしこすぎえき"
+ },
+ "story": {
+  "title": {
+   "ja": "南武鉄道のグラウンド前停留場から始まる駅の歴史",
+   "en": "A station history starting at a sports-ground stop",
+   "quotes": [
+    "1927年（昭和2年）11月1日：南武鉄道の向河原駅 - 武蔵中原駅間にグラウンド前停留場（グラウンドまえていりゅうじょう）が開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りは江戸時代に中原街道の小杉宿として栄えた地である。1943年に小杉町一-三丁目が成立した。",
+   "en": "In the Edo period, the area around the station prospered as a post town on a highway. In 1943, the first to third chome districts of a town here are established.",
+   "quotes": [
+    "小杉は、江戸時代には中原街道の小杉宿として栄えていた。",
+    "1943年（昭和18年） - 川崎市小杉・上丸子・市ノ坪の一部より小杉町一-三丁目が成立。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "武蔵小杉駅は神奈川県川崎市中原区にある、JR東日本と東急電鉄の駅である。開業後は横須賀線・湘南新宿ライン、特急「成田エクスプレス」などが停車している。",
+   "en": "Musashi-Kosugi Station is a station in Nakahara Ward, Kawasaki, Kanagawa Prefecture, operated by JR East and Tokyu Corporation. Since its opening, the Yokosuka Line, the Shōnan-Shinjuku Line, and the limited express Narita Express have stopped here.",
+   "quotes": [
+    "武蔵小杉駅（むさしこすぎえき）は、神奈川県川崎市中原区にある、東日本旅客鉄道（JR東日本）・東急電鉄の駅。",
+    "開業後は横須賀線・湘南新宿ライン、および横浜方面発着の特急「成田エクスプレス」全列車と新宿方面発着の特急「踊り子」系統が停車している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "品鶴線",
+    "reading": null,
+    "term_en": "freight branch line",
+    "ja": "品鶴線は東海道本線の貨物支線として品川駅から鶴見駅までの区間に開業した路線である。",
+    "en": "The freight branch line of the Tōkaidō Main Line opened between Shinagawa Station and Tsurumi Station.",
+    "quotes": [
+     "鉄道省（のち運輸通信省を経て日本国有鉄道）東海道本線の貨物支線（品鶴線）として、品川駅 - 新鶴見操車場 - 鶴見駅間が開業。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "工業都市駅",
+    "reading": null,
+    "term_en": "industrial city station",
+    "ja": "工業都市駅は駅周辺に工場が多く立地してきたため、その最寄り駅として設置された駅である。",
+    "en": "The station was set up as the nearest station to the many factories that have long been located around it.",
+    "quotes": [
+     "工業都市駅の由来は、駅周辺に工場が多く立地してきたため、その最寄り駅として設置されたことによるものである。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "グラウンド前停留場",
+    "reading": null,
+    "term_en": "ground-front stop",
+    "ja": "グラウンド前停留場は駅前にあった横浜正金銀行のグラウンドに由来する停留場の名称である。",
+    "en": "The stop was named after the sports ground of the Yokohama Specie Bank that once stood in front of it.",
+    "quotes": [
+     "グラウンド前停留場の由来は、駅前に横浜正金銀行のグラウンドがあったためである。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "SM分離",
+    "reading": null,
+    "term_en": "SM separation",
+    "ja": "SM分離は東京駅から大船駅までの区間で東海道本線と横須賀線の運転を分離したことである。",
+    "en": "SM separation was the separation of Tōkaidō Main Line and Yokosuka Line train operations between Tokyo Station and Ōfuna Station.",
+    "quotes": [
+     "1980年（昭和55年）10月1日：東京駅 - 大船駅間で東海道本線と横須賀線の運転が分離され（SM分離）、品鶴線が旅客化されて横須賀線電車が運転開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "武蔵小杉駅",
+    112141342
+   ],
+   [
+    "小杉町 (川崎市)",
+    108223047
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "小杉町 (川崎市)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%9D%89%E7%94%BA_%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29",
+    "revision": 108223047,
+    "revision_time": "2026-01-31T11:39:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B0%8F%E6%9D%89%E7%94%BA+%28%E5%B7%9D%E5%B4%8E%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 治安・風紀の維持"
+    ],
+    "qid": "Q17991319",
+    "chars": 131
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1984,
+     "quote": "10月1日：橋上駅舎となる。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

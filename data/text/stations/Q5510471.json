@@ -2,7 +2,7 @@
  "station_id": "Q5510471",
  "name_ja": "二俣尾駅",
  "town": "Q237683",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -276,5 +276,102 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "二俣尾駅",
+  "kana": "ふたまたおえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "橋上駅舎",
+    "reading": null,
+    "term_en": "Station building above the tracks",
+    "ja": "橋上駅舎とは、線路の上にかけられた駅舎のことである。",
+    "en": "A station building above the tracks is a station building built on a bridge over the railway lines.",
+    "quotes": [
+     "1989年（平成元年）5月：橋上駅舎化。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "二俣尾駅",
+    112202085
+   ],
+   [
+    "青梅市",
+    112223635
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "青梅市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%9D%92%E6%A2%85%E5%B8%82",
+    "revision": 112223635,
+    "revision_time": "2026-12-20T07:38:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%9D%92%E6%A2%85%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 地名由来"
+    ],
+    "qid": "Q237683",
+    "chars": 188
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "青梅線と石灰石採掘の歴史",
+     "quotes": [
+      "青梅線を建設した青梅鉄道（後の青梅電気鉄道）は、1895年（明治28年）に日向和田駅までを開通させ、1914年（大正3年）に日向和田駅を現在地に移転させた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "二俣尾駅の周辺は、青梅鉄道が石灰石採掘場を開設するために延伸された地域である。1920年の開業後、浅野セメントの投資により雷電山採掘場が操業を始め、石灰石輸送が鉄道に多額の利益をもたらした。",
+     "quotes": [
+      "二俣尾駅自体の新築工事は1919年（大正8年）9月19日から着手していたが、駅開業に工事が間に合わず、開業直後の1月6日に竣工届が提出された。",
+      "浅野側の投資により、1921年（大正10年）1月に雷電山採掘場は操業を開始して、ここからの石灰石輸送が青梅鉄道に多額の利益をもたらした。"
+     ]
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "二俣尾駅は東京都青梅市二俣尾四丁目にあり、JR東日本青梅線の駅である。1989年5月に橋上駅舎化された。",
+     "quotes": [
+      "二俣尾駅（ふたまたおえき）は、東京都青梅市二俣尾四丁目にある、東日本旅客鉄道（JR東日本）青梅線の駅である。",
+      "1989年（平成元年）5月：橋上駅舎化。"
+     ]
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1989,
+     "quote": "1989年（平成元年）5月：橋上駅舎化。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

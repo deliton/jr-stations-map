@@ -2,7 +2,7 @@
  "station_id": "Q5357490",
  "name_ja": "裾野駅",
  "town": "Q847577",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -264,5 +264,112 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "裾野駅",
+  "kana": "すそのえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐野駅から裾野駅への改称",
+   "en": "Renaming from Sano Station to Susono Station",
+   "quotes": [
+    "1915年（大正4年）に、栃木県などにある佐野駅と紛らわしい、という理由で現在の裾野駅に改称した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "裾野駅は静岡県裾野市にあるJR東海御殿場線の駅である。駅周辺は裾野市の中心市街地である。",
+   "en": "Susono Station is a station on the JR Central Gotemba Line in Susono, Shizuoka Prefecture. The area around the station is the central urban district of Susono.",
+   "quotes": [
+    "裾野駅（すそのえき）は、静岡県裾野市平松にある、東海旅客鉄道（JR東海）御殿場線の駅である。",
+    "駅周辺は裾野市の中心市街地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "佐野駅",
+    "reading": "さのえき",
+    "term_en": "Sano Station",
+    "ja": "開業当時の駅名であり、地名に由来する。",
+    "en": "The name the station had when it opened, taken from the place name.",
+    "quotes": [
+     "駅の開業は1889年（明治22年）で、開業当時の駅名は地名に由来する佐野駅（さのえき）であった。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "御殿場線",
+    "reading": null,
+    "term_en": "Gotemba Line",
+    "ja": "国府津駅から御殿場駅を経由し沼津駅へと向かう路線である。",
+    "en": "A line running from Kōzu Station via Gotemba Station to Numazu Station.",
+    "quotes": [
+     "国府津駅から御殿場駅を経由し沼津駅へと向かう御殿場線の中間駅であり、かつては普通列車に加え新宿駅と沼津駅を結ぶ特急「あさぎり」が停車していた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "特急「あさぎり」",
+    "reading": null,
+    "term_en": "Asagiri limited express",
+    "ja": "新宿駅と沼津駅を結ぶ特急である。",
+    "en": "A limited express linking Shinjuku Station and Numazu Station.",
+    "quotes": [
+     "かつては普通列車に加え新宿駅と沼津駅を結ぶ特急「あさぎり」が停車していた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "裾野駅",
+    112149260
+   ],
+   [
+    "裾野市",
+    112200461
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "裾野市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A3%BE%E9%87%8E%E5%B8%82",
+    "revision": 112200461,
+    "revision_time": "2026-12-18T11:42:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A3%BE%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q847577",
+    "chars": 1629
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、1889年の開業時に佐野駅と呼ばれた時代を経て、現在は裾野市の中心市街地である。",
+     "quotes": [
+      "駅の開業は1889年（明治22年）で、開業当時の駅名は地名に由来する佐野駅（さのえき）であった。",
+      "駅周辺は裾野市の中心市街地である。"
+     ]
+    }
+   }
+  ]
+ }
 }

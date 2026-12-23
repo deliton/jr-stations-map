@@ -2,7 +2,7 @@
  "station_id": "Q876953",
  "name_ja": "近文駅",
  "town": "Q200740",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -335,5 +335,92 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "近文駅",
+  "kana": "ちかぶみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "近文駅の開業と軍用引込線の歴史",
+   "en": "Chikabumi Station and Its Military Siding History",
+   "quotes": [
+    "ロシア帝国の南下政策に危機感を抱いていた明治政府は、明治32年6月から第7師団を札幌から旭川へ移動。これに併せ、兵営地建設のための軍用引込線4.6kmを設けるに当たり当駅を開設した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "近文駅は、北海道旭川市にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）函館本線の駅である。2024年3月16日からICカード「Kitaca」の利用が可能となり、交通系ICが利用できる最北駅となっている。",
+   "en": "Chikabumi Station is a station on the Hakodate Main Line in Asahikawa, Hokkaido, operated by JR Hokkaido and the Japan Freight Railway Company (JR Freight). From March 16, 2024, IC cards \"Kitaca\" can be used here, making it the northernmost station where transit IC cards can be used.",
+   "quotes": [
+    "北海道旭川市近文町20丁目にある北海道旅客鉄道（JR北海道）・日本貨物鉄道（JR貨物）函館本線の駅である。",
+    "2024年（令和6年）3月16日：ICカード「Kitaca」の利用が可能となる。交通系ICが利用できる最北駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "近文山",
+    "reading": null,
+    "term_en": "",
+    "ja": "近文山は、現在の山の川に臨む大岩にいつもタカがとまっていた岩があったことによる名称の由来となった山である。",
+    "en": "This mountain takes its name from a rock where a hawk always perched, on the large rock Ōiwa facing the present-day river.",
+    "quotes": [
+     "現在の近文山の川に臨む大岩にいつもタカがとまっていた岩があったことによる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近文駅",
+    112190438
+   ],
+   [
+    "旭川市",
+    112163588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "旭川市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%AD%E5%B7%9D%E5%B8%82",
+    "revision": 112163588,
+    "revision_time": "2026-12-15T15:17:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%AD%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q200740",
+    "chars": 4759
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "quote not in source",
+    "item": {
+     "text": "近文駅は、ロシア帝国の南下政策に備えた明治政府が第7師団を旭川へ移した際、兵営地建設のための軍用引込線を設けるに当たって開設された駅である。その後、周囲には木工場や道立林業指導所が設置され、木材貨物専用線としての性格が大きくなった。",
+     "quotes": [
+      "ロシア帝国の南下政策に危機感を抱いていた明治政府は、明治32年6月から第7師団を札幌から旭川へ移動。これに併せ、兵営地建設のための軍用引込線4.6kmを設けるに当たり当駅を開設した。",
+      "その後、周囲に多くの木工場や道立林業指導所が設置されて、軍用よりもその木材貨物専用線としての性格が既に大きくなっていたが"
+     ]
+    }
+   }
+  ]
+ }
 }

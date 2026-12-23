@@ -2,7 +2,7 @@
  "station_id": "Q5359410",
  "name_ja": "九産大前駅",
  "town": "Q26600",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -119,5 +119,127 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "九産大前駅",
+  "kana": "きゅうさんだいまええき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州産業大学が隣接する香椎線沿線",
+   "en": "Along the Kashii Line, next to a university",
+   "quotes": [
+    "駅名の由来になっている九州産業大学は香椎線の線路に隣接している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は1989年3月11日に開業し、建設費のうち半分を九州産業大学が負担した。",
+   "en": "The station opened on March 11, 1989, and a neighboring university paid for half of the construction cost.",
+   "quotes": [
+    "1989年（平成元年）3月11日：開業。建設にあたり九州産業大学が建設費（約1億2千万円）のうち半分を負担した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "福岡市東区にあるJR九州鹿児島本線の駅である。駅の西側を国道495号が鹿児島本線に並行する形で通っている。",
+   "en": "It is a station on the Kagoshima Main Line of JR Kyushu in Higashi Ward, Fukuoka. On the west side of the station, National Route 495 runs parallel to the Kagoshima Main Line.",
+   "quotes": [
+    "九産大前駅（きゅうさんだいまええき）は、福岡県福岡市東区唐原一丁目にある、九州旅客鉄道（JR九州）鹿児島本線の駅である。",
+    "駅の西側を国道495号が鹿児島本線に並行する形で通っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "双子都市",
+    "reading": null,
+    "term_en": "twin cities",
+    "ja": "町人の商業都市の博多と、武士の行政都市の福岡が機能分担しつつ隣接する都市の形である。",
+    "en": "A city form in which Hakata, a merchant city of townspeople, and Fukuoka, an administrative city of samurai, sit side by side and share functions.",
+    "quotes": [
+     "町人の商業都市・博多と武士の行政都市・福岡が機能分担しつつ隣接するという、全国的にあまり類例のない「双子都市」が誕生した。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "九産大前駅",
+    111721115
+   ],
+   [
+    "福岡市",
+    112226156
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B2%A1%E5%B8%82",
+    "revision": 112226156,
+    "revision_time": "2026-12-20T11:12:49Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 原始",
+     "歴史 / 伝説時代・古代",
+     "歴史 / 中世前半",
+     "歴史 / 中世前半 / 元寇",
+     "歴史 / 中世後半",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 年表 / 原始 - 古墳時代",
+     "歴史 / 年表 / 古代",
+     "歴史 / 年表 / 中世",
+     "歴史 / 年表 / 近世",
+     "歴史 / 年表 / 明治時代"
+    ],
+    "qid": "Q26600",
+    "chars": 6211
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "博多綱首",
+     "text": "「綱首」は「船長」の意の尊称である。",
+     "quotes": [
+      "「綱首」とは「船長」の意の尊称"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "太閤町割",
+     "text": "豊臣秀吉により行われた博多の復興を指す語である。",
+     "quotes": [
+      "九州をすべて服属させた豊臣秀吉により博多の復興がなされた。",
+      "これを太閤町割と呼ぶ。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

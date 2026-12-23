@@ -2,7 +2,7 @@
  "station_id": "Q7040516",
  "name_ja": "西袋駅",
  "town": "Q1348827",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -144,28 +144,28 @@
   {
    "year": 1918,
    "ja": "西袋新駅の設置が請願される。",
-   "en": "The installation of a new Nishibukuro Station is requested.",
+   "en": "A petition is filed for a new station near Nishibukuro.",
    "quote": "1918年（大正7年）10月：西袋新駅設置が請願される。",
    "source": "S1"
   },
   {
    "year": 1927,
    "ja": "西袋新駅の設置が再度請願される。",
-   "en": "The installation of a new Nishibukuro Station is requested again.",
+   "en": "A petition is filed again for a new station near Nishibukuro.",
    "quote": "1927年（昭和2年）3月：西袋新駅設置が再度請願される。",
    "source": "S1"
   },
   {
    "year": 1929,
    "ja": "西袋新駅の設置が再々度請願される。",
-   "en": "The installation of a new Nishibukuro Station is requested for the third time.",
+   "en": "A petition is filed for the third time for a new station near Nishibukuro.",
    "quote": "2月22日：西袋新駅設置が再々度請願される。",
    "source": "S1"
   },
   {
    "year": 1929,
    "ja": "西袋新駅の設置が採択される。",
-   "en": "The installation of a new Nishibukuro Station is adopted.",
+   "en": "The petition for a new station near Nishibukuro is adopted.",
    "quote": "3月14日：西袋新駅設置が採択される。",
    "source": "S1"
   },
@@ -208,5 +208,77 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西袋駅",
+  "kana": "にしぶくろえき"
+ },
+ "story": {
+  "title": {
+   "ja": "信号場から駅に昇格した西袋駅の歴史",
+   "en": "Nishibukuro Station's history: from signal stop to station",
+   "quotes": [
+    "信号場時代から旅客の取り扱いを行っていたが、1950年（昭和25年）に正式に駅に昇格した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅開業前は、近隣住民が信号場名や駅名を当時の村名に基づくものにするよう求めていたが、採用されなかった。",
+   "en": "Before the station opened, nearby residents asked that the signal stop and station be named after the village names of the time, but this was not adopted.",
+   "quotes": [
+    "駅開業前の近隣住民は、信号場名を当時の村名である「十六合（いざあい）」または「西袋」に、駅名を「十六合（いざあい）」または村名を読みやすくした「十六合（じゅうろくごう）」にするよう求めていたが、採用されなかった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "西袋駅は山形県東田川郡庄内町にあるJR東日本羽越本線の駅である。駅の周辺にはショウナイキンギョの養魚場が数軒あり、田んぼが多い。",
+   "en": "Nishibukuro Station is a station on the JR East Uetsu Main Line in Shōnai, Yamagata Prefecture. Several Shōnai goldfish farms are located around the station, and there are many rice paddies.",
+   "quotes": [
+    "西袋駅（にしぶくろえき）は、山形県東田川郡庄内町西袋にある、東日本旅客鉄道（JR東日本）羽越本線の駅である。",
+    "周辺にはショウナイキンギョの養魚場が数軒あり、直売にも応じている。田んぼが多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西袋駅",
+    104719436
+   ],
+   [
+    "庄内町",
+    112197170
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄内町",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%86%85%E7%94%BA",
+    "revision": 112197170,
+    "revision_time": "2026-12-18T07:21:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%86%85%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町名の選定",
+     "歴史 / 年表"
+    ],
+    "qid": "Q1348827",
+    "chars": 763
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

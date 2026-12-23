@@ -2,7 +2,7 @@
  "station_id": "Q3611018",
  "name_ja": "備後西城駅",
  "town": "Q857234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -317,6 +317,85 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Bingo-Saijō Station is a station on the Geibi Line of West Japan Railway Company (JR West), located in Taisa, Saijō Town, Shōbara City, Hiroshima Prefecture."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "備後西城駅",
+  "kana": "びんごさいじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "庄原線の終着駅として開業した駅",
+   "en": "Station that opened as the end of a branch line",
+   "quotes": [
+    "1934年（昭和9年）3月15日：庄原線（当時）が備後庄原駅から延伸し、その終着駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "備後西城駅は1934年に庄原線の終着駅として開業し、1935年に備後落合駅まで延伸されて途中駅となった。",
+   "en": "Bingo-Saijō Station opened in 1934 as the terminus of a branch line, and in 1935 the line was extended to Bingo-Ochiai Station, making it an intermediate station.",
+   "quotes": [
+    "1934年（昭和9年）3月15日：庄原線（当時）が備後庄原駅から延伸し、その終着駅として開業。",
+    "1935年（昭和10年）12月20日：庄原線が備後落合駅まで延伸、途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "備後西城駅は、広島県庄原市西城町大佐にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+   "en": null,
+   "quotes": [
+    "備後西城駅（びんごさいじょうえき）は、広島県庄原市西城町大佐にある、西日本旅客鉄道（JR西日本）芸備線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "備後西城駅",
+    110622191
+   ],
+   [
+    "庄原市",
+    112225163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%8E%9F%E5%B8%82",
+    "revision": 112225163,
+    "revision_time": "2026-12-20T09:53:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併前",
+     "歴史 / 合併後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q857234",
+    "chars": 382
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q385461",
  "name_ja": "近江八幡市",
  "name_en": "Ōmihachiman",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -75,28 +75,28 @@
   {
    "year": 1954,
    "ja": "蒲生郡八幡町などが合併して近江八幡市（第1次）が発足する",
-   "en": "Yahata Town and others merge to form the first-generation Ōmihachiman-shi",
+   "en": "Several towns merge to form the first Ōmihachiman.",
    "quote": "1954年（昭和29年）3月31日 - 蒲生郡八幡町・岡山村・金田村・桐原村・馬淵村が合併して近江八幡市（第1次）が発足。同年7月15日に市章を制定。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "近江八幡市が野洲郡北里村を編入する",
-   "en": "Ōmihachiman-shi annexes a village",
+   "en": "Ōmihachiman absorbs a village.",
    "quote": "1955年（昭和30年）3月3日 - 野洲郡北里村を編入。",
    "source": "S2"
   },
   {
    "year": 1958,
    "ja": "近江八幡市が蒲生郡武佐村を編入する",
-   "en": "Ōmihachiman-shi annexes a village",
+   "en": "Ōmihachiman absorbs a village.",
    "quote": "1958年（昭和33年）2月1日 - 蒲生郡武佐村を編入。",
    "source": "S2"
   },
   {
    "year": 2010,
    "ja": "安土町と合併し、改めて近江八幡市が発足する",
-   "en": "Merges with Azuchi Town, and Ōmihachiman-shi is newly established",
+   "en": "Merging with a town, Ōmihachiman is newly established.",
    "quote": "2010年（平成22年）3月21日 - 安土町と合併し、改めて近江八幡市が発足。旧安土町地域に安土町地域自治区が設置。市章は変更されず。",
    "source": "S2"
   }
@@ -104,11 +104,13 @@
  "highlights": [
   {
    "ja": "1585年から1590年の間に豊臣秀次が八幡城を築き、碁盤状の城下町を建設した。",
-   "en": "Between 1585 and 1590, a daimyo built Yahata Castle and developed a grid-patterned castle town.",
+   "en": "Between 1585 and 1590, Toyotomi Hidetsugu builds a castle and lays out a grid-plan castle town.",
    "quotes": [
     "安土桃山時代の1585年～1590年、豊臣秀次が八幡城を築き、碁盤状の城下町を建設するとともに、5kmほど東にあった織田信長が築いた安土城の城下町から人々を八幡（元八幡）城下に移した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "豊臣秀次と八幡城の築城",
+   "title_en": "Toyotomi Hidetsugu and the construction of a castle"
   },
   {
    "ja": "1991年に旧城下町の一部が重要伝統的建造物群保存地区として選定された。",
@@ -116,15 +118,19 @@
    "quotes": [
     "1991年（平成3年） - 旧城下町の一部が「近江八幡市八幡伝統的建造物群保存地区」の名称で国の重要伝統的建造物群保存地区として選定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "旧城下町の重要伝統的建造物群保存地区選定",
+   "title_en": null
   },
   {
    "ja": "2006年に「近江八幡の水郷」が日本で初めて重要文化的景観として選定された。",
-   "en": "In 2006, Ōmi-Hachiman's Suigō was selected as the first Important Cultural Landscape in Japan.",
+   "en": "In 2006, a waterside landscape is selected as an Important Cultural Landscape, the first such selection in Japan.",
    "quotes": [
     "2006年（平成18年）1月26日 - 「近江八幡の水郷」が日本で初めて重要文化的景観として選定。同年7月28日に集落部分が追加選定。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "近江八幡の水郷の重要文化的景観選定",
+   "title_en": "Selection of a waterside landscape as an Important Cultural Landscape"
   },
   {
    "ja": "近江商人らが出入りした八幡花街は江戸時代後期が最盛期であった。",
@@ -132,7 +138,9 @@
    "quotes": [
     "近江商人らが出入りした巨大な八幡花街があり、江戸時代後期が最盛期であったが、昭和前半にかけて衰退し、現存しない。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "八幡花街の最盛期",
+   "title_en": "Peak of the pleasure quarter"
   }
  ],
  "dropped": [
@@ -145,7 +153,25 @@
    "kind": "highlights",
    "reason": "romanized name not from a source reading",
    "item": "The Yahata geisha quarter, frequented by Ōmi merchants, peaked in the late Edo period."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "In 1991, part of the old castle town is selected as an Important Preservation District for Groups of Traditional Buildings."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The pleasure quarter frequented by Ōmi merchants reaches its peak in the late Edo period."
+  },
+  {
+   "kind": "translation",
+   "reason": "place name not from a source",
+   "item": "Selection of the old castle town as an Important Preservation District for Groups of Traditional Buildings"
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

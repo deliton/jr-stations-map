@@ -2,7 +2,7 @@
  "station_id": "Q7496841",
  "name_ja": "島尾駅",
  "town": "Q646886",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -297,5 +297,104 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "島尾駅",
+  "kana": "しまおえき"
+ },
+ "story": {
+  "title": {
+   "ja": "島尾海水浴場と密接な関係を持つ駅",
+   "en": "A station closely tied to Shimao Beach",
+   "quotes": [
+    "当駅と島尾海水浴場とは歴史的に密接なる関係を有しており"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "島尾は海水浴場と密接な関係を持つ地であった。中越鉄道は1912年度上半期に島尾遊園を開設し、浴場などの設備を施した。",
+   "en": "Shimao was once a place closely tied to a seaside bathing beach. In the first half of fiscal 1912, the Chuetsu Railway opened an amusement park there and equipped it with bathing facilities.",
+   "quotes": [
+    "当駅と島尾海水浴場とは歴史的に密接なる関係を有しており",
+    "中越鉄道は附帯事業として1912年（大正元年）度上半期に島尾遊園を開設し、四阿、浴場、料理場等の各種設備を施した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "島尾駅は富山県氷見市にある西日本旅客鉄道（JR西日本）氷見線の駅である。",
+   "en": "Shimao Station is a station on the Himi Line of JR West in Himi, Toyama Prefecture.",
+   "quotes": [
+    "島尾駅（しまおえき）は、富山県氷見市島尾にある西日本旅客鉄道（JR西日本）氷見線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "JR西日本",
+    "reading": null,
+    "term_en": "JR West",
+    "ja": "JR西日本は西日本旅客鉄道の略称である。",
+    "en": "JR West is the short name of West Japan Railway Company.",
+    "quotes": [
+     "西日本旅客鉄道（JR西日本）氷見線の駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1990,
+   "quote": "1990年（平成2年）2月26日：駅舎を改築し、その落成式を挙行する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "島尾駅",
+    109190606
+   ],
+   [
+    "氷見市",
+    112198048
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "氷見市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7%E8%A6%8B%E5%B8%82",
+    "revision": 112198048,
+    "revision_time": "2026-12-18T08:21:16Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%B0%B7%E8%A6%8B%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q646886",
+    "chars": 1782
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "国鉄",
+     "text": "国鉄は鉄道省の略称として用いられた。",
+     "quotes": [
+      "鉄道省（国鉄）氷見軽便線の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

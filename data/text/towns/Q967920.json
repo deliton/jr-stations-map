@@ -2,7 +2,7 @@
  "town_id": "Q967920",
  "name_ja": "中之条町",
  "name_en": "Nakanojō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -61,7 +61,9 @@
     "1935年（昭和10年）9月26日 - 群馬県下で台風接近に伴う集中豪雨。",
     "中之条町の山間部でも土砂災害や河川の氾濫が多発。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1935年9月の中之条町土砂災害",
+   "title_en": "Nakanojō Town landslide disaster of September 1935"
   },
   {
    "ja": "1935年9月の集中豪雨では、四万温泉と沢渡温泉の温泉旅館36戸が流失し、翌27日午後9時時点で死者55人となった。",
@@ -70,9 +72,19 @@
     "四万温泉と沢渡温泉の温泉旅館36戸が流失、一般家屋を含めると51戸が流失した。",
     "翌9月27日午後9時の時点で死者55人（うち浴客13人）、行方不明者多数という状況となった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "1935年9月の温泉旅館被害"
+  }
+ ]
 }

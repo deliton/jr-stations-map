@@ -2,7 +2,7 @@
  "station_id": "Q7040400",
  "name_ja": "西新発田駅",
  "town": "Q601950",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,5 +116,68 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "西新発田駅",
+  "kana": "にししばたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "西新発田駅",
+    111803380
+   ],
+   [
+    "新発田市",
+    112197588
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "新発田市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%99%BA%E7%94%B0%E5%B8%82",
+    "revision": 112197588,
+    "revision_time": "2026-12-18T07:49:52Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%96%B0%E7%99%BA%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革",
+     "歴史 / 平成の大合併",
+     "歴史 / 災害史"
+    ],
+    "qid": "Q601950",
+    "chars": 1803
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "軍隊の町から移転・整備を経た駅周辺",
+     "quotes": [],
+     "source": ""
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2000,
+     "quote": "2000年（平成12年）秋に完成した。"
+    }
+   }
+  ]
+ }
 }

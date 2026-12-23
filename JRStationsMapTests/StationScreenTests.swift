@@ -13,6 +13,7 @@ struct FakeStationStore: StationStore {
         LineProfile(line: StationSample.kyotoLine, stops: StationSample.stops(StationSample.kyotoLineStops))
     ]
     var fails = false
+    var onStation: @Sendable () async -> Void = {}
 
     func dataset() async throws -> DatasetInfo {
         DatasetInfo(schemaVersion: 3, fetchedOn: nil, attribution: nil, stationCount: 1, placeCount: 0)
@@ -20,6 +21,7 @@ struct FakeStationStore: StationStore {
 
     func station(id: String) async throws -> StationDetail? {
         if fails { throw FakeStoreError() }
+        await onStation()
         return detail
     }
 
@@ -30,6 +32,8 @@ struct FakeStationStore: StationStore {
     func places(near stationID: String) async throws -> [PlaceSummary] {
         []
     }
+
+    func mapPlaces(_ layer: PinLayer, in area: StationArea, limit: Int) async throws -> [MapPlaceRecord] { [] }
 
     func place(id: String) async throws -> PlaceDetail? {
         nil
@@ -149,13 +153,33 @@ struct StationScreenTests {
     @Test func lineRowsOpenAndStepAlongTheLine() async throws {
         let lines = Box(StationSample.lines)
         let isOpen = Box(false)
-        let row = StationLineRow(line: lines.binding[0], isOpen: isOpen.binding, showsDivider: true, onOpen: { _ in })
+        let opened = Box<[String]>([])
+        let left = Box<[String]>([])
+        let row = StationLineRow(
+            line: lines.binding[0], isOpen: isOpen.binding, showsDivider: true, onDepart: { _ in },
+            onLeave: { line, stop in
+                left.value += [line, stop.station.id]
+                return true
+            },
+            onOpenPage: { opened.value.append($0) }
+        )
         row.toggle()
         #expect(isOpen.value)
+        row.openPage()
+        #expect(opened.value == ["jr-kyoto"])
+        let stop = try #require(lines.value[0].stretch.stop(at: 2))
+        #expect(await row.leave(for: stop))
+        #expect(left.value == ["jr-kyoto", stop.station.id])
+        lines.value[0].stretch.depart(to: 2, leaving: true)
+        row.openPage()
+        #expect(opened.value == ["jr-kyoto"])
+        lines.value[0].stretch.returnHere()
         let window = try Host.show(
             VStack {
                 row
-                StationLinesSection(lines: lines.binding, otherLines: nil, open: ["jr-kyoto"], onOpen: { _ in })
+                StationLinesSection(
+                    lines: lines.binding, otherLines: nil, open: ["jr-kyoto"], actions: .none
+                )
                 LineDirections(start: nil, end: nil)
                 LineEnd(stop: nil, arrow: .leading)
                 LineEnd(stop: nil, arrow: .trailing)

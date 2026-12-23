@@ -2,7 +2,7 @@
  "station_id": "Q801032",
  "name_ja": "駒込駅",
  "town": "Q11668439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -358,5 +358,100 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "駒込駅",
+  "kana": "こまごめえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駒込駅の周辺は、江戸時代から明治時代にかけて市街地が形成された地域である。染井村には植木職人が多く住み、村全体が花園だった。",
+   "en": null,
+   "quotes": [
+    "現在の市街地が形成された江戸時代・明治時代から遡ってみると、市街地形成以前にも駒込の名は多く記録に残されている。",
+    "染井村には植木職人が多く住み、村全体が花園だった。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "駒込駅",
+    112169429
+   ],
+   [
+    "駒込 (豊島区)",
+    110002663
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "駒込 (豊島区)",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A7%92%E8%BE%BC_%28%E8%B1%8A%E5%B3%B6%E5%8C%BA%29",
+    "revision": 110002663,
+    "revision_time": "2026-06-20T15:58:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A7%92%E8%BE%BC+%28%E8%B1%8A%E5%B3%B6%E5%8C%BA%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来 / 遺跡",
+     "歴史 / 地名の由来 / 植木・ソメイヨシノ・ツツジ"
+    ],
+    "qid": "Q11668439",
+    "chars": 546
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駒込駅周辺の歴史と植木の里",
+     "quotes": [
+      "ソメイヨシノもこの地の植木職人が作り出したとされている。",
+      "駒込染井村には伊勢津藩藤堂家が下屋敷・抱屋敷（約8万坪：26万m2）を構えていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "address below the municipality",
+    "item": {
+     "text": "駒込駅は東京都豊島区駒込二丁目にあり、JR東日本と東京メトロの駅である。駅の周りは区境に位置する住宅街で、周囲には教育機関や庭園が多い。",
+     "quotes": [
+      "駒込駅（こまごめえき）は、東京都豊島区駒込二丁目にある、東日本旅客鉄道（JR東日本）・東京地下鉄（東京メトロ）の駅である。",
+      "区境に位置する住宅街で、周囲には教育機関や庭園が多い。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "駒込線",
+     "text": "駒込線は、東京市電の路線であり、1971年に廃止された都電19系統の一部である。",
+     "quotes": [
+      "1971年（昭和46年）3月17日：都電19系統（駒込線・飛鳥山線）廃止。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "place name not from a source",
+    "item": "The area around Komagome Station developed into a built-up district from the Edo period through the Meiji period. Many gardeners lived in Somei Village, and the whole village was a flower garden."
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q870907",
  "name_ja": "梁瀬駅",
  "town": "Q720402",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -148,5 +148,91 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "梁瀬駅",
+  "kana": "やなせえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開通と駅の開設",
+   "en": "Railway opening and station founding",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線支線福知山駅 - 和田山駅間開通時に開設。客貨取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "梁瀬駅の周辺は、1911年に福知山駅と和田山駅の間が開通した際に駅が開設された地である。朝来市は古代の但馬国朝来郡の地であり、生野銀山などの鉱山で栄えた。",
+   "en": "The area around Yanase Station is where the station opened when the section between Fukuchiyama Station and Wadayama Station opened in 1911. Asago was part of the ancient Tajima Province and prospered from mining at mines such as Ikuno Ginzan.",
+   "quotes": [
+    "1911年（明治44年）10月25日：鉄道院播但線支線福知山駅 - 和田山駅間開通時に開設。客貨取扱開始。",
+    "古代の但馬国朝来郡の地である。",
+    "生野銀山は、平安時代初期の807年（大同2年）に開坑したと伝えられる。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "梁瀬駅は兵庫県朝来市にあるJR西日本山陰本線の駅である。駅前には通学の高校生のための自転車預かり所があり、旧山東町市街地とは与布土川を挟んで離れている。",
+   "en": "Yanase Station is a station on the JR West San'in Main Line in Asago, Hyōgo Prefecture. In front of the station there is a bicycle storage facility for high school students who commute, and the station is separated from the former town's urban area by a river.",
+   "quotes": [
+    "梁瀬駅（やなせえき）は、兵庫県朝来市山東町滝田西浦にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "駅前には通学の高校生のための自転車預かり所がある。旧山東町市街地とは与布土川を挟んで離れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "梁瀬駅",
+    110934891
+   ],
+   [
+    "朝来市",
+    112203943
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "朝来市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9C%9D%E6%9D%A5%E5%B8%82",
+    "revision": 112203943,
+    "revision_time": "2026-12-18T17:04:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9C%9D%E6%9D%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q720402",
+    "chars": 1962
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託駅",
+     "text": "簡易委託駅とは、1984年10月1日に梁瀬駅が移行した駅の形態である。",
+     "quotes": [
+      "1984年（昭和59年）10月1日：簡易委託駅化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q7675127",
  "name_ja": "多賀城駅",
  "town": "Q653355",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,6 +309,113 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "era name in English",
+   "item": "The city of Tagajo, where the station is located, was a political and military center of the Tohoku region in the 8th century, when Tagajo Castle was built. The station opened on June 5, 1925 (Taisho 14) as a station of the Miyagi Electric Railway."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "多賀城駅",
+  "kana": "たがじょうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "宮城電気鉄道の駅として開業",
+   "en": "Opened as a station on a local electric railway",
+   "quotes": [
+    "1925年（大正14年）6月5日：宮城電気鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある多賀城市は、8世紀に多賀城が築かれ、東北地方の政治・軍事の中心都市であった。当駅は1925年（大正14年）6月5日に宮城電気鉄道の駅として開業した。",
+   "en": null,
+   "quotes": [
+    "8世紀に市域北西部の丘陵に多賀城が築かれた。",
+    "多賀城には9世紀初めまで鎮守府も置かれ、出羽国まで含めた東北地方の政治・軍事の中心都市であった。",
+    "1925年（大正14年）6月5日：宮城電気鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "連続立体交差事業",
+    "reading": null,
+    "term_en": "Continuous grade separation project",
+    "ja": "連続立体交差事業は、中野栄駅 - 多賀城駅 - 下馬駅の区間のうち約1.8キロメートルを高架化する事業である。",
+    "en": "The project elevates about 1.8 kilometers of the section between Nakanosakae Station, Tagajō Station and Geba Station.",
+    "quotes": [
+     "この連続立体交差事業は、中野栄駅 - 多賀城駅 - 下馬駅の区間のうち約1.8キロメートルを高架化するとともに4箇所の踏切を廃止するものであり、2006年（平成18年）5月に安全祈願祭が行われ本格的な工事が始まった。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2013,
+   "quote": "2013年（平成25年）11月17日：新しい駅舎と新3番線および周辺の線路高架化工事が完成し、始発より供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "多賀城駅",
+    111954557
+   ],
+   [
+    "多賀城市",
+    112191749
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "多賀城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%B3%80%E5%9F%8E%E5%B8%82",
+    "revision": 112191749,
+    "revision_time": "2026-12-17T20:27:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%9A%E8%B3%80%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史",
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近現代"
+    ],
+    "qid": "Q653355",
+    "chars": 2250
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当駅は宮城県多賀城市にある、東日本旅客鉄道（JR東日本）仙石線の駅である。新しい駅舎は2013年に完成し、線路の配線は工事前と同様の2面3線となった。",
+     "quotes": [
+      "多賀城駅（たがじょうえき）は、宮城県多賀城市中央2丁目にある、東日本旅客鉄道（JR東日本）仙石線の駅である。",
+      "これによって線路の配線は工事前と同様の2面3線となったが、ホームの配置は以前と異なるものとなった。"
+     ]
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The city of Tagajo, where the station is located, was the site of Tagajō, built in the 8th century, and was a political and military center of the Tōhoku region. The station opened on June 5, 1925, as a station on a local electric railway company."
+   }
+  ]
+ },
+ "retranslated": 2
 }

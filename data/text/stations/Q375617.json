@@ -2,7 +2,7 @@
  "station_id": "Q375617",
  "name_ja": "肥前竜王駅",
  "town": "Q1206958",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -85,7 +85,7 @@
   {
    "year": 1930,
    "ja": "鉄道省の駅として開設され、肥前竜王の駅名となる",
-   "en": "Opens as a Railway Ministry station and is named Hizen-Ryūō.",
+   "en": "Opened as a station of the Railway Ministry, it takes the name Hizen-Ryūō.",
    "quote": "1930年（昭和5年）3月9日：鉄道省の駅として開設。竜王駅（中央本線・山梨県）と区別するため肥前竜王（ひぜんりゅうおう）となった。",
    "source": "S1"
   },
@@ -160,5 +160,76 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "肥前竜王駅",
+  "kana": "ひぜんりゅうおうえき"
+ },
+ "story": {
+  "title": {
+   "ja": "旧竜王村に由来する駅",
+   "en": "Station named after a former village",
+   "quotes": [
+    "駅名は旧竜王村に由来する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の北東側には旧有明町の市街が広がり、その周囲は水田地帯である。",
+   "en": "To the northeast of the station lies the built-up area of a former town, and the surrounding land is rice paddies.",
+   "quotes": [
+    "旧有明町の市街が駅の北東側に広がり、その周囲は水田地帯である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "肥前竜王駅は佐賀県杵島郡白石町にあり、九州旅客鉄道（JR九州）長崎本線の駅である。",
+   "en": "Hizen-Ryūō Station is in Shiroishi, Saga Prefecture, and is a station on the Nagasaki Main Line operated by JR Kyushu.",
+   "quotes": [
+    "肥前竜王駅（ひぜんりゅうおうえき）は、佐賀県杵島郡白石町大字坂田にある、九州旅客鉄道（JR九州）長崎本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "肥前竜王駅",
+    111737850
+   ],
+   [
+    "白石町",
+    112227830
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "白石町",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E7%94%BA",
+    "revision": 112227830,
+    "revision_time": "2026-12-20T13:44:19Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BD%E7%9F%B3%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革",
+     "歴史 / 歴代町長"
+    ],
+    "qid": "Q1206958",
+    "chars": 446
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

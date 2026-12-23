@@ -26,6 +26,8 @@ struct UserFix: Equatable, Sendable {
         accuracyMeters <= Self.exactMeters
     }
 
+    var spot: Coordinate? { isExact ? coordinate : nil }
+
     func changes(_ previous: UserFix?) -> Bool {
         guard let previous else { return true }
         return coordinate.meters(to: previous.coordinate) >= Self.stepMeters

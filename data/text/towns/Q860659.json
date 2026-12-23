@@ -2,7 +2,7 @@
  "town_id": "Q860659",
  "name_ja": "行田市",
  "name_en": "Gyōda",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -169,42 +169,42 @@
   {
    "year": 1949,
    "ja": "忍市として市制を施行し、即時行田市に改称する。",
-   "en": "The town becomes a city and is immediately renamed Gyōda-shi.",
+   "en": "Becomes a city under a provisional name and is immediately renamed Gyōda City.",
    "quote": "1949年（昭和24年）5月3日 - 忍市として市制施行、即時改称し行田市となる。",
    "source": "S2"
   },
   {
    "year": 1954,
    "ja": "北埼玉郡の荒木村・須加村・北河原村が行田市に編入合併する。",
-   "en": "Araki Village and other villages merge into Gyōda-shi.",
+   "en": "Three villages merge into Gyōda City.",
    "quote": "3月31日 - 北埼玉郡荒木村・須加村・北河原村が行田市に編入合併。",
    "source": "S2"
   },
   {
    "year": 1954,
    "ja": "北埼玉郡の埼玉村が行田市に編入合併する。",
-   "en": "A village merges into Gyōda-shi.",
+   "en": "A village merges into Gyōda City.",
    "quote": "7月1日 - 北埼玉郡埼玉村が行田市に編入合併。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "北埼玉郡の星宮村が行田市に編入合併する。",
-   "en": "A village merges into Gyōda-shi.",
+   "en": "A village merges into Gyōda City.",
    "quote": "7月20日 - 北埼玉郡星宮村が行田市に編入合併。",
    "source": "S2"
   },
   {
    "year": 1957,
    "ja": "北埼玉郡の太田村が行田市に編入合併する。",
-   "en": "A village merges into Gyōda-shi.",
+   "en": "A village merges into Gyōda City.",
    "quote": "1957年（昭和32年）3月31日 - 北埼玉郡太田村が行田市に編入合併。",
    "source": "S2"
   },
   {
    "year": 2006,
    "ja": "北埼玉郡の南河原村が行田市に編入合併する。",
-   "en": "A village merges into Gyōda-shi.",
+   "en": "A village merges into Gyōda City.",
    "quote": "2006年（平成18年）1月1日 - 北埼玉郡南河原村が行田市に編入合併。",
    "source": "S2"
   }
@@ -212,11 +212,13 @@
  "highlights": [
   {
    "ja": "古墳時代には稲荷山古墳などが造成され、金文字の入った金錯銘鉄剣が出土している。",
-   "en": "During the tumulus period, mounds such as Inariyama were built, and an iron sword inscribed with gold letters was excavated.",
+   "en": "In the Kofun period a burial mound was built, and an iron sword with a gold-inlaid inscription was excavated.",
    "quotes": [
     "古墳時代には稲荷山古墳などが造成され、これらからは金文字の入った金錯銘鉄剣など貴重な文化財が出土している。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "稲荷山古墳と金錯銘鉄剣",
+   "title_en": "Burial mound and gold-inscribed iron sword"
   },
   {
    "ja": "戦国時代に後北条氏と結んだため、豊臣秀吉の小田原征伐の際に石田三成の攻撃を受けた（忍城の戦い）。",
@@ -224,7 +226,9 @@
    "quotes": [
     "戦国時代には後北条氏と結んだため、豊臣秀吉の小田原征伐の際には石田三成に攻撃を受けることとなる（忍城の戦い）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "忍城の戦い",
+   "title_en": "Battle of Oshi Castle"
   },
   {
    "ja": "明治時代に機械化されて一大産地となった行田足袋は、1938年には約8500万足の足袋を生産し、全国シェアの約8割を占めた。",
@@ -233,9 +237,20 @@
     "明治時代を迎えて機械化されたことで一大産地（行田足袋）となった。",
     "最盛期の1938年には約8500万足の足袋を生産し、全国シェアの約8割を占めた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "行田足袋の一大産地化",
+   "title_en": "Gyōda Becomes a Major Sock Center"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Because it allied with the Later Hōjō clan during the Sengoku period, it came under attack by Ishida Mitsunari during Toyotomi Hideyoshi's Odawara campaign (the Battle of Oshi Castle)."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

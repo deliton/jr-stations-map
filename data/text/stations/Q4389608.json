@@ -2,7 +2,7 @@
  "station_id": "Q4389608",
  "name_ja": "本千葉駅",
  "town": "Q170616",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -330,7 +330,7 @@
    "reading": null,
    "term_en": null,
    "ja": "関東八屋形は、室町時代に屋形号を称することが許された有力な大名である。",
-   "en": null,
+   "en": "The eight yakata houses of the Kanto region were powerful daimyo who were permitted to use the yakata title during the Muromachi period.",
    "quotes": [
     "室町時代に屋形号を称する事が許された有力な大名（関東八屋形）であった千葉氏の初代当主である千葉常重が亥鼻町に居館を構えた亥鼻城（千葉城）があり、周辺は亥鼻公園（歴史公園）として整備されている。"
    ],
@@ -349,5 +349,95 @@
    "item": "The Eight Houses of Kantō were powerful daimyō permitted to use the yakata title during the Muromachi period."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "本千葉駅は千葉市中央区にあり、東日本旅客鉄道外房線の駅である。2019年以降は「BOSO BICYCLE BASE」の停車駅になっている。",
+   "en": "Hon-Chiba Station is in Chūō Ward, Chiba, and is a station on the JR East Sotobō Line. Since 2019, it has been a stop for the BOSO BICYCLE BASE.",
+   "quotes": [
+    "本千葉駅 （ほんちばえき） は、千葉県千葉市中央区長洲一丁目にある、東日本旅客鉄道（JR東日本）外房線の駅である。",
+    "2019年以降、千葉駅・津田沼駅に代わり「BOSO BICYCLE BASE（鹿野山・内房・外房など）」の停車駅になっている（自転車を解体せずホーム・車内に持ち込める構造であるため）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本千葉駅",
+    111924230
+   ],
+   [
+    "千葉市",
+    111887307
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "千葉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%83%E8%91%89%E5%B8%82",
+    "revision": 111887307,
+    "revision_time": "2026-11-24T09:09:29Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%83%E8%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史（古代）",
+     "歴史 / 千葉氏の本拠地",
+     "歴史 / 徳川藩政時代の街道と湊整備",
+     "歴史 / 千葉市誕生と軍都",
+     "歴史 / 戦後の工業発展と開港",
+     "歴史 / 新都心計画と政令指定都市への移行",
+     "歴史 / 国際業務都市としての発展",
+     "歴史 / 年表"
+    ],
+    "qid": "Q170616",
+    "chars": 6152
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "千葉氏の本拠地から軍都、新都心へ",
+     "quotes": [
+      "平安時代に平常重が千葉郡千葉郷・池田郷一帯に千葉荘を開き、1126年（大治元年）、猪鼻台（現在の亥鼻城址・亥鼻公園周辺）に居館（亥鼻城）を築いて、千葉介を名乗り 千葉氏の実質的な初代当主となる（千葉常重）。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "本千葉駅の周辺は、室町時代に関東八屋形の一つとされた千葉氏の本拠地である。江戸時代には千葉八景に選ばれた名所旧跡となり、戦前は軍施設が集まり、戦後は文教地区として発展した。",
+     "quotes": [
+      "室町時代に屋形号を称する事が許された有力な大名（関東八屋形）であった千葉氏の初代当主である千葉常重が亥鼻町に居館を構えた亥鼻城（千葉城）があり、周辺は亥鼻公園（歴史公園）として整備されている。",
+      "江戸時代（幕末）には千葉八景「猪鼻山の望月」に選定されており、古くから名所旧跡として親しまれている。",
+      "駅東口方面は官庁街のほか、千葉大学（医学部、薬学部、看護学部）をはじめ千葉県立千葉中学校・高等学校などを有する文教地区として知られる。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term already in the glossary",
+    "item": {
+     "term": "関東八屋形",
+     "text": "",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

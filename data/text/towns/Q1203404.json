@@ -2,7 +2,7 @@
  "town_id": "Q1203404",
  "name_ja": "笠置町",
  "name_en": "Kasagi",
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -56,57 +56,65 @@
  "timeline": [
   {
    "year": 1889,
-   "ja": "相楽郡の笠置村、切山村、有市村、飛鳥路村が合併し、笠置村が誕生する。",
-   "en": null,
+   "ja": "笠置村・切山村・有市村・飛鳥路村が合併し、笠置村が誕生する。",
+   "en": "Kasagi and other villages merge to form Kasagi Village.",
    "quote": "1889年（明治22年）4月1日 - 相楽郡笠置村・切山村・有市村・飛鳥路村が合併し、笠置村が誕生。",
    "source": "S2"
   },
   {
    "year": 1934,
    "ja": "笠置町が町制を施行する。",
-   "en": null,
+   "en": "Kasagi Town adopts town status.",
    "quote": "1934年（昭和9年）1月1日 - 町制施行。",
    "source": "S2"
   }
  ],
  "highlights": [
   {
-   "ja": "古くから木津川の水運の要衝として発達していた。奈良の東大寺の造営では、木材を切り出して木津川の水運を使って運んだ。",
+   "ja": "笠置寺は良弁とその弟子実忠が来山したと伝えられる古刹である。元弘の乱（1331年）では後醍醐天皇の行在所となり、兵火で大半の建物が焼失した。",
    "en": null,
+   "quotes": [
+    "笠置寺は東大寺の造営に当たった良弁とその弟子実忠が来山したと伝えられる古刹で、南北朝の動乱時の元弘の乱（1331年）には後醍醐天皇の行在所となり、兵火にあって大半の建物が焼失した。"
+   ],
+   "source": "S2",
+   "title_ja": "笠置寺の由来と焼失",
+   "title_en": "Origins and burning of the temple"
+  },
+  {
+   "ja": "笠置町一帯は古くから木津川の水運の要衝として発達していた。奈良の東大寺の造営では木材を木津川の水運で運んだ。",
+   "en": "The Kasagi area developed early as a key point for river transport on the river. When the great temple in Nara was built, timber was carried to it by river.",
    "quotes": [
     "笠置町一帯は奈良の東大寺の造営に際し、木材を切り出して木津川の水運を使って運んだ事など古くから水運の要衝として発達していた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "笠置町と木津川の水運",
+   "title_en": "Kasagi Town and river transport"
   },
   {
-   "ja": "1331年の元弘の乱では、笠置寺が後醍醐天皇の行在所となり、兵火にあって大半の建物が焼失した。",
-   "en": null,
+   "ja": "2014年に町内の出生数がゼロとなった。",
+   "en": "In 2014, the town recorded zero births.",
    "quotes": [
-    "南北朝の動乱時の元弘の乱（1331年）には後醍醐天皇の行在所となり、兵火にあって大半の建物が焼失した。"
+    "2014年（平成26年） - この年、町内の出生数がゼロとなった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "町内の出生数ゼロ",
+   "title_en": "Zero births within the town"
   }
  ],
  "dropped": [
   {
+   "kind": "highlights",
+   "reason": "romanized name not from a source reading",
+   "item": "The temple was said to have been visited by a famous monk and his disciple. During the Genkō War (1331), it served as the emperor's temporary palace, and fire from fighting destroyed most of its buildings."
+  },
+  {
    "kind": "translation",
-   "reason": "English left out: highlights count differs",
-   "item": {
-    "about": "",
-    "timeline": [
-     "Kasagi Village forms when Kasagi and three other villages merge.",
-     "Kasagi Town gains town status."
-    ],
-    "places": [],
-    "glossary": [],
-    "highlights": [
-     "It had developed since ancient times as a key hub for river transport in the area.",
-     "Timber for the construction of a major temple in Nara was cut and transported by river.",
-     "In the Genkō War of 1331, a temple in Kasagi became the temporary residence of the emperor, and fire destroyed most of its buildings."
-    ],
-    "romanized": []
-   }
+   "reason": "romanized name not from a source reading",
+   "item": "This ancient temple is said to have been visited by a famous monk and his disciple. During the Genkō War (1331), the emperor used it as a temporary imperial residence, and fire during the fighting destroyed most of its buildings."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

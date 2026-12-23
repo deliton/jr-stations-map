@@ -2,7 +2,7 @@
  "station_id": "Q8047852",
  "name_ja": "山前駅",
  "town": "Q374477",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -198,5 +198,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "山前駅",
+  "kana": "やままええき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の開業から新駅舎までの歩み",
+   "en": "From the Opening of the Nippon Railway to the New Station Building",
+   "quotes": [
+    "1897年（明治30年）4月1日：日本鉄道の駅として足利 - 小俣間に開業。",
+    "2026年（令和8年）3月7日：新駅舎の使用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "山前駅は栃木県足利市にあり、両毛線の駅である。足利大学へのスクールバスが発着し、学生や職員の利用が多い。",
+   "en": "Yamamae Station is in Ashikaga, Tochigi Prefecture, and is a station on the Ryōmō Line. School buses to Ashikaga University depart from and arrive at the station, and it is heavily used by students and staff.",
+   "quotes": [
+    "山前駅（やままええき）は、栃木県足利市鹿島町にある、東日本旅客鉄道（JR東日本）両毛線の駅である。",
+    "足利大学へのスクールバスが発着しており、学生や職員の利用が多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2026,
+   "quote": "2026年（令和8年）3月7日：新駅舎の使用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "山前駅",
+    109302169
+   ],
+   [
+    "足利市",
+    111951574
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "足利市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%88%A9%E5%B8%82",
+    "revision": 111951574,
+    "revision_time": "2026-11-29T08:14:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%B3%E5%88%A9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 歴史"
+    ],
+    "qid": "Q374477",
+    "chars": 822
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "山前駅の周りは、1954年8月1日に足利市へ編入された山前村の地である。",
+     "quotes": [
+      "1954年（昭和29年）",
+      "8月1日 - 三重村・山前村を編入する。"
+     ]
+    }
+   }
+  ]
+ }
 }

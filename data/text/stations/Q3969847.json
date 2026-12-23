@@ -2,7 +2,7 @@
  "station_id": "Q3969847",
  "name_ja": "上野幌駅",
  "town": "Q1134346",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -136,7 +136,7 @@
  ],
  "about": {
   "ja": "上野幌駅は、北海道札幌市厚別区にある、北海道旅客鉄道（JR北海道）千歳線の駅である。千歳線における、札幌市最南端の駅である。",
-  "en": "Kami-Nopporo Station is a station on the Chitose Line of JR Hokkaido, located in Atsubetsu Ward, Sapporo, Hokkaido. It is the southernmost station in Sapporo on the Chitose Line.",
+  "en": "Kami-Nopporo Station is a station on the Chitose Line of JR Hokkaido in Atsubetsu Ward, Sapporo, Hokkaido. It is the southernmost station in Sapporo on the Chitose Line.",
   "quotes": [
    "北海道札幌市厚別区厚別町上野幌にある、北海道旅客鉄道（JR北海道）千歳線の駅である。",
    "千歳線における、札幌市最南端の駅。"
@@ -222,5 +222,83 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "上野幌駅",
+  "kana": "かみのっぽろえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは1885年に入植が始まった地である。駅は1926年の開業時に、つつじやダリアなどが多数植えられ、花の美しさで目立つとされていた。",
+   "en": "The area around the station was first settled in 1885. When the station opened in 1926, many azaleas, dahlias and other flowers were planted, and it was said to stand out for their beauty.",
+   "quotes": [
+    "1885年（明治18年）：安住勘五郎と駒林鉄五郎らが白石村内の現在の大谷地、小ヶ口石松らが現在の上野幌、石松弥七と小ヶ口石太郎が現在の厚別町下野幌に入植。",
+    "1926年に、今の位置より北西約1キロメートル離れた所に、木造駅舎の2面3線で開業した。つつじやダリアなどが多数植えられて、全国の駅の中でも花の美しさで目立つとされていた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "札幌市厚別区にあるJR北海道千歳線の駅で、千歳線における札幌市最南端の駅である。",
+   "en": "A station on the JR Hokkaido Chitose Line in Atsubetsu Ward, Sapporo, and the southernmost station in Sapporo on the Chitose Line.",
+   "quotes": [
+    "上野幌駅（かみのっぽろえき）は、北海道札幌市厚別区厚別町上野幌にある、北海道旅客鉄道（JR北海道）千歳線の駅である。",
+    "千歳線における、札幌市最南端の駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "上野幌駅",
+    111090560
+   ],
+   [
+    "厚別区",
+    112229332
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "厚別区",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8E%9A%E5%88%A5%E5%8C%BA",
+    "revision": 112229332,
+    "revision_time": "2026-12-20T16:01:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8E%9A%E5%88%A5%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 地名の由来",
+     "歴史 / 地名の変遷"
+    ],
+    "qid": "Q1134346",
+    "chars": 1900
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業から移転までの歴史",
+     "quotes": [
+      "1973年に千歳線が路線を一部変更したとき、現在地に移転した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

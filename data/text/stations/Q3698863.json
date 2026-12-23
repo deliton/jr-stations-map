@@ -2,7 +2,7 @@
  "station_id": "Q3698863",
  "name_ja": "越後川口駅",
  "town": "Q540312",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -283,7 +283,7 @@
   {
    "year": 2004,
    "ja": "新潟県中越地震により被災し、運休する",
-   "en": null,
+   "en": "Suspended service after being damaged in the Niigata Prefecture Chuetsu Earthquake",
    "quote": "10月23日：新潟県中越地震により被災し、運休。",
    "source": "S1"
   },
@@ -325,5 +325,105 @@
    "item": "The station is damaged by the Niigata Chūetsu Earthquake and suspends service."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "越後川口駅",
+  "kana": "えちごかわぐちえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "越後川口駅の周辺は、信濃川と魚野川が合流する地域である。1921年に上越北線の東小千谷 - 当駅間が開通した際に駅が設置され、上越線と飯山線が接続する駅となった。",
+   "en": "Echigo-Kawaguchi Station is in an area where two rivers meet. In 1921, the station opened with the section from the station near Ojiya to this station of the former northern Jōetsu line, and it became a station where the Jōetsu Line and the Iiyama Line connect.",
+   "quotes": [
+    "1921年（大正10年）8月5日：上越北線・東小千谷（現：小千谷） - 当駅間の開通時に設置。",
+    "長岡市川口地域において、信濃川とその支流の魚野川が合流する。当駅は上越線と飯山線が接続する駅であるが、上越線の当駅以北と飯山線は信濃川、上越線の当駅以南が魚野川に沿っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "越後川口駅は新潟県長岡市東川口にあり、JR東日本の駅である。今の駅舎は2016年に駅舎をリニューアルしたものである。",
+   "en": "Echigo-Kawaguchi Station is in Nagaoka, Niigata Prefecture, and is a station of JR East. The current station building is the one renovated in 2016.",
+   "quotes": [
+    "越後川口駅（えちごかわぐちえき）は、新潟県長岡市東川口にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "2016年（平成28年）3月15日：駅舎をリニューアル。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越後川口駅",
+    109307329
+   ],
+   [
+    "長岡市",
+    112197567
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長岡市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%B2%A1%E5%B8%82",
+    "revision": 112197567,
+    "revision_time": "2026-12-18T07:48:35Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E5%B2%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 縄文時代から安土桃山時代",
+     "歴史 / 明治時代",
+     "歴史 / 大正時代",
+     "歴史 / 昭和時代",
+     "歴史 / 平成時代"
+    ],
+    "qid": "Q540312",
+    "chars": 6083
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "上越線と飯山線が接続する駅の歴史",
+     "quotes": [
+      "長岡市川口地域において、信濃川とその支流の魚野川が合流する。当駅は上越線と飯山線が接続する駅であるが、上越線の当駅以北と飯山線は信濃川、上越線の当駅以南が魚野川に沿っている。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "上越線",
+     "text": "上越線は、上越北線や十日町線などと連絡しながら駅を結ぶ路線である。",
+     "quotes": [
+      "1931年（昭和6年）9月1日：上越線が全通し、上野発着の列車が乗り入れを開始。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2016,
+     "quote": "2016年（平成28年）3月15日：駅舎をリニューアル。"
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

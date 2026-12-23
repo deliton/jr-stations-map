@@ -35,6 +35,10 @@
       "uiTests": [
         "HomeScreenUITests",
         "MapSheetUITests",
+        "MapPlacesUITests",
+        "SelectedStationUITests",
+        "SheetPullUITests",
+        "MapDensityUITests",
         "MapPerformanceUITests"
       ]
     },
@@ -108,7 +112,8 @@
         "JRStationsMap/Screens/Station/**"
       ],
       "uiTests": [
-        "StationScreenUITests"
+        "StationScreenUITests",
+        "StationStepperUITests"
       ]
     },
     "explore": {
@@ -126,7 +131,8 @@
         "JRStationsMap/Screens/Place/**"
       ],
       "uiTests": [
-        "PlaceScreenUITests"
+        "PlaceScreenUITests",
+        "PlacePhotoUITests"
       ]
     },
     "line": {

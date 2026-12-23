@@ -2,7 +2,7 @@
  "station_id": "Q1142065",
  "name_ja": "本八幡駅",
  "town": "Q209785",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -309,5 +309,114 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "本八幡駅",
+  "kana": "もとやわたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "八幡地区は寛平年間に創建された葛飾八幡宮を中心に発展した。江戸時代には佐倉街道の宿場町である八幡宿があり、戦前は豪商の別荘地として栄えた。",
+   "en": "This district developed around a Hachiman Shrine founded between 889 and 898. In the Edo period it had a post town on the road to Sakura, and before the war it flourished as a villa area for wealthy merchants.",
+   "quotes": [
+    "八幡地区は寛平年間（西暦889年 - 898年）に創建された葛飾八幡宮を中心に発展し、中山地区は文応元年（西暦1260年）に創建された中山法華経寺の門前町として発展した。",
+    "江戸時代には、市川地区、八幡地区に佐倉街道（成田街道）の宿場町である市川宿、八幡宿があり、五街道の1つである日光街道の支線として道中奉行の支配下に置かれた。",
+    "北口に八幡一番街のような商店街やパティオ本八幡、八幡ハタビル、ガレリア・サーラ、ターミナルシティ本八幡などの超高層マンションを含む複合施設、南口にはMEGAドン・キホーテ、西友、イオンタウン、ニッケコルトンプラザなどの商業施設が林立しているため、昼夜問わず多くの人で賑わう繁華街となっている。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は総武線各駅停車と都営地下鉄新宿線が乗り入れる接続駅である。市川市の行政・商業の中心に位置し、昼夜問わず多くの人で賑わう繁華街となっている。",
+   "en": "The station is a junction where local trains on a commuter line and the Toei Subway Shinjuku Line run through. It is the administrative and commercial center of Ichikawa and a busy entertainment district that draws crowds day and night.",
+   "quotes": [
+    "東日本旅客鉄道（JR東日本）の総武本線（緩行線）を走行する中央・総武緩行線（総武線各駅停車）と東京都交通局の都営地下鉄新宿線の2社2路線が乗り入れており、接続駅となっている。",
+    "市川市の行政・商業の中心に位置している。",
+    "昼夜問わず多くの人で賑わう繁華街となっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "シャポー本八幡",
+    "reading": null,
+    "term_en": "station shopping complex",
+    "ja": "シャポー本八幡は駅ナカ商業施設であり、専用の改札口が併設されている。",
+    "en": "The station shopping complex has its own dedicated ticket gate attached.",
+    "quotes": [
+     "駅ナカ商業施設としてシャポー本八幡があり、専用の改札口が併設されている。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "葛飾八幡宮",
+    "reading": null,
+    "term_en": "town's main shrine",
+    "ja": "葛飾八幡宮は町名の由来となった下総国総鎮守である。",
+    "en": "The shrine gave its name to the town and is the chief guardian shrine of a former province.",
+    "quotes": [
+     "また、町名の由来となった下総国総鎮守「葛飾八幡宮」がある。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "本八幡駅",
+    111898848
+   ],
+   [
+    "市川市",
+    111847392
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "市川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%B7%9D%E5%B8%82",
+    "revision": 111847392,
+    "revision_time": "2026-11-21T07:33:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%B8%82%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 下総国府",
+     "歴史 / 中世・近世",
+     "歴史 / 近代・現代",
+     "歴史 / 国府台周辺以外の地区",
+     "歴史 / 真間の手児奈伝説・江戸名所図会",
+     "歴史 / 年表",
+     "歴史 / 宿場",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q209785",
+    "chars": 4594
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "都営新宿線延伸と駅ビル開業による発展",
+     "quotes": [
+      "1989年（平成元年）3月19日：都営新宿線が当駅まで延伸開業。当初は起点方に55 mの仮設ホームを設けて営業していた。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

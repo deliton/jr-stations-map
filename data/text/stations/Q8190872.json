@@ -2,7 +2,7 @@
  "station_id": "Q8190872",
  "name_ja": "盛駅",
  "town": "Q384934",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -341,5 +341,97 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "盛駅",
+  "kana": "さかりえき"
+ },
+ "story": {
+  "title": {
+   "ja": "行政施設と商店街が形成された盛町",
+   "en": "Administrative Offices and Shopping Street Formed in Sakari Town",
+   "quotes": [
+    "当駅が所在する大船渡市盛町には古くから市役所などの行政施設が設置されたほか、中心市街地として商店街が形成され、独特の文化や伝統が築かれた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "盛町には古くから市役所などの行政施設が設置され、中心市街地として商店街が形成された。毎年8月6日・7日には盛町灯ろう七夕まつりが駅周辺で行われる。",
+   "en": "Sakari Town has long had administrative facilities such as the city hall, and a shopping street has formed as its central urban area. Every year on August 6 and 7, a lantern Tanabata festival is held around the station.",
+   "quotes": [
+    "当駅が所在する大船渡市盛町には古くから市役所などの行政施設が設置されたほか、中心市街地として商店街が形成され、独特の文化や伝統が築かれた。",
+    "毎年8月6日・7日にはおよそ400年の歴史がある盛町灯ろう七夕まつりが駅周辺で行われるほか、駅近くの木町市場通りでは、毎月「5」と「0」のつく日に朝市（盛町市日）が開かれる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "盛駅は大船渡市にあり、三陸鉄道と岩手開発鉄道の鉄道駅であり、JR東日本大船渡線BRTのバス停留所でもある。",
+   "en": "Sakari Station is in Ofunato. It is a railway station for two local railway companies and is also a bus stop for the JR East Ōfunato Line BRT.",
+   "quotes": [
+    "盛駅（さかりえき）は、岩手県大船渡市盛町字東町裏にある、三陸鉄道・岩手開発鉄道の鉄道駅、および東日本旅客鉄道（JR東日本）大船渡線BRT（バス高速輸送システム）のバス停留所である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "盛町市日",
+    "reading": null,
+    "term_en": "Sakari Town Market Day",
+    "ja": "木町市場通りで毎月「5」と「0」のつく日に開かれる朝市である。",
+    "en": "A morning market held every month on Ichiba Street on days ending in \"5\" and \"0\".",
+    "quotes": [
+     "毎年8月6日・7日にはおよそ400年の歴史がある盛町灯ろう七夕まつりが駅周辺で行われるほか、駅近くの木町市場通りでは、毎月「5」と「0」のつく日に朝市（盛町市日）が開かれる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "盛駅",
+    109451149
+   ],
+   [
+    "大船渡市",
+    112191646
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大船渡市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%88%B9%E6%B8%A1%E5%B8%82",
+    "revision": 112191646,
+    "revision_time": "2026-12-17T20:12:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E8%88%B9%E6%B8%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q384934",
+    "chars": 2488
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 2012,
+     "quote": "2012年（平成24年）12月15日：「海岸のまち」を象徴する駅舎に改装。"
+    }
+   }
+  ]
+ }
 }

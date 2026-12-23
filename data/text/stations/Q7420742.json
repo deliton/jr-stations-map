@@ -2,7 +2,7 @@
  "station_id": "Q7420742",
  "name_ja": "讃岐白鳥駅",
  "town": "Q861255",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -231,5 +231,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "讃岐白鳥駅",
+  "kana": "さぬきしろとりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "讃岐白鳥駅の周辺は、明治期まで千年以上大内郡と呼ばれてきた地域に含まれる。駅は1928年に鉄道省高徳線の駅として開業し、1975年ごろまでは鉄道貨物による原料移入や製品出荷が行われていた。",
+   "en": "The area around Sanuki-Shirotori Station is part of a region that, until the Meiji period, had been called a district for over a thousand years. The station opened in 1928 as a station on the Ministry of Railways' Kōtoku Line, and until around 1975 raw materials were brought in and products shipped out by rail freight.",
+   "quotes": [
+    "大部分の地域は明治期まで千年以上、大内郡と呼ばれてきた。",
+    "1928年（昭和3年）4月15日：鉄道省高徳線の駅として開業。このときは1面1線のホームだった。",
+    "1975年（昭和50年）ごろまでは、当駅において鉄道貨物による原料移入や製品出荷が行われており、最盛期には10人を越す貨物要員が配置されていた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "讃岐白鳥駅は香川県東かがわ市にあり、四国旅客鉄道高徳線の駅である。無人駅であり、指定席券売機などの機能は隣の三本松駅が担っている。",
+   "en": "Sanuki-Shirotori Station is in Higashikagawa, Kagawa Prefecture, and is a station on JR Shikoku's Kōtoku Line. It is an unstaffed station, and functions such as the reserved-seat ticket machine are handled by the neighboring Sambommatsu Station.",
+   "quotes": [
+    "讃岐白鳥駅（さぬきしろとりえき）は、香川県東かがわ市松原にある四国旅客鉄道（JR四国）高徳線の駅である。駅番号はT11。",
+    "東かがわ市役所に近く東かがわ市の代表駅ではあるが、無人駅であるため指定席券売機などの機能は隣の三本松駅が担っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "讃岐白鳥駅",
+    110827775
+   ],
+   [
+    "東かがわ市",
+    112225731
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東かがわ市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E3%81%8B%E3%81%8C%E3%82%8F%E5%B8%82",
+    "revision": 112225731,
+    "revision_time": "2026-12-20T10:38:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E3%81%8B%E3%81%8C%E3%82%8F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q861255",
+    "chars": 140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "鉄道貨物と駅員配置の変遷",
+     "quotes": [
+      "1975年（昭和50年）ごろまでは、当駅において鉄道貨物による原料移入や製品出荷が行われており、最盛期には10人を越す貨物要員が配置されていた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "簡易委託化とは、駅員無配置駅となった讃岐白鳥駅を白鳥町が委託して管理する形態である。",
+     "quotes": [
+      "1984年（昭和59年）2月1日：荷物扱い廃止。駅員無配置駅となり、白鳥町に簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

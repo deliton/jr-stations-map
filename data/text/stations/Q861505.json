@@ -2,7 +2,7 @@
  "station_id": "Q861505",
  "name_ja": "小金井駅",
  "town": "Q851804",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,79 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小金井駅",
+  "kana": "こがねいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "日本鉄道の駅として開業した歴史",
+   "en": "Opened as a station on the Nippon Railway",
+   "quotes": [
+    "1893年（明治26年）3月25日：日本鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小金井駅は栃木県下野市小金井にあるJR東日本の駅である。駅北側には小山車両ベースがある。",
+   "en": "Koganei Station is a JR East station in Koganei, Shimotsuke, Tochigi Prefecture. To the north of the station is the Oyama Rolling Stock Base.",
+   "quotes": [
+    "小金井駅（こがねいえき）は、栃木県下野市小金井にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "駅北側には小山車両ベースがある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小金井駅",
+    111818626
+   ],
+   [
+    "下野市",
+    112209197
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "下野市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%87%8E%E5%B8%82",
+    "revision": 112209197,
+    "revision_time": "2026-12-19T06:07:01Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%8B%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q851804",
+    "chars": 171
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小金井駅の周りは、大戦中の小金井空襲で犠牲者が出た場所である。西口には犠牲者を追悼する「平和の礎」がある。",
+     "quotes": [
+      "当駅で停車後にも急襲（小金井空襲）。",
+      "乗客乗員や列車を待っていた人等30余名が死亡した。",
+      "西口にこの空襲による犠牲者を追悼する「平和の礎」がある。"
+     ]
+    }
+   }
+  ]
+ }
 }

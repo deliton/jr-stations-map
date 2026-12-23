@@ -2,7 +2,7 @@
  "station_id": "Q5359213",
  "name_ja": "長島駅",
  "town": "Q496472",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -155,6 +155,116 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The area around Nagashima Station was the site of a major Ikkō sect stronghold centered on Ganshō Temple in the Sengoku period. Afterward, in 1571, Tado Taisha and other buildings were destroyed by fire during the Nagashima Ikkō Ikki uprising."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "長島駅",
+  "kana": "ながしまえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "長島駅の周辺は、戦国時代に長島の願証寺を中心として一向宗の一大拠点が形成された地である。その後、1571年に長島一向一揆の際に多度大社などが焼失した。",
+   "en": null,
+   "quotes": [
+    "戦国時代には長島の願証寺を中心として一向宗の一大拠点が形成され、一向宗門徒らによる自治が行われていたが、やがて尾張の織田信長と対立し戦乱が起きるようになった。",
+    "1571年（元亀2年）5月 - 長島一向一揆の際、織田信長の命を受けた大垣城主氏家卜全により、多度大社の本宮並びに摂末社、神宝、古記録、多度大社の神宮寺であった宝雲寺（真言宗）の七十余りに及ぶである堂、塔、伽藍が全て焼きつくされ焼失した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "長島駅は三重県桑名市長島町西外面にあるJR東海関西本線の駅である。駅番号はCJ06である。",
+   "en": "Nagashima Station is a station on the Kansai Main Line operated by JR Central, located in Nagashima Town, Kuwana City, Mie Prefecture. Its station ID is CJ06.",
+   "quotes": [
+    "長島駅（ながしまえき）は、三重県桑名市長島町西外面にある、東海旅客鉄道（JR東海）関西本線の駅である。駅番号はCJ06。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "無人駅",
+    "reading": null,
+    "term_en": "Unstaffed station",
+    "ja": "無人駅とは、1970年10月1日に荷物の取扱いを廃止し、駅員を置かない駅となった長島駅の状態である。",
+    "en": "An unstaffed station refers to the state of Nagashima Station after it stopped handling parcels on October 1, 1970 and no longer had station staff.",
+    "quotes": [
+     "1970年（昭和45年）10月1日：荷物の取扱いを廃止し、無人駅となる。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "TOICA",
+    "reading": null,
+    "term_en": "TOICA",
+    "ja": "TOICAは、IC乗車カードの名称であり、2006年11月25日から長島駅で供用が開始された。",
+    "en": "TOICA is the name of an IC travel card, and it began service at Nagashima Station on November 25, 2006.",
+    "quotes": [
+     "2006年（平成18年）11月25日：当駅におけるIC乗車カード「TOICA」の供用を開始する。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長島駅",
+    111771233
+   ],
+   [
+    "桑名市",
+    112203396
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "桑名市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E5%90%8D%E5%B8%82",
+    "revision": 112203396,
+    "revision_time": "2026-12-18T15:58:26Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%A1%91%E5%90%8D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 近代以降の沿革",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q496472",
+    "chars": 3417
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "木曽三川の河口と長島一向一揆の地",
+     "quotes": [
+      "戦国時代には長島の願証寺を中心として一向宗の一大拠点が形成され、一向宗門徒らによる自治が行われていたが、やがて尾張の織田信長と対立し戦乱が起きるようになった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The area around Nagashima Station became a major stronghold of the Ikkō sect in the Sengoku period, centered on a temple in Nagashima. In 1571, during the Ikkō uprising at Nagashima, a major shrine and other buildings were burned down."
+   }
+  ]
+ },
+ "retranslated": 2
 }

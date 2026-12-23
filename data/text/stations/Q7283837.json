@@ -2,7 +2,7 @@
  "station_id": "Q7283837",
  "name_ja": "礼拝駅",
  "town": "Q633983",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -114,7 +114,7 @@
   {
    "year": 1913,
    "ja": "礼拝駅が越後鉄道の西山 - 石地間に新設開業する",
-   "en": "Raihai Station opens as a new station between Nishiyama and Ishiji on a private railway line.",
+   "en": "Raihai Station opens on the newly built Echigo Railway section between Nishiyama and Ishiji.",
    "quote": "1913年（大正2年）12月16日：越後鉄道の西山 - 石地間に新設開業。",
    "source": "S1"
   },
@@ -176,5 +176,126 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "礼拝駅",
+  "kana": "らいはいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "石油の街としての西山の歴史",
+   "en": "Nishiyama's history as an oil town",
+   "quotes": [
+    "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "礼拝駅は新潟県柏崎市にあるJR東日本越後線の駅である。駅周辺は住宅地となっており、駅南側には町事務所や消防署がある。",
+   "en": "Raihai Station is a station on the JR East Echigo Line in Kashiwazaki, Niigata Prefecture. The area around the station is residential, and on the south side of the station are the town office and a fire station.",
+   "quotes": [
+    "礼拝駅（らいはいえき）は、新潟県柏崎市西山町礼拝にある、東日本旅客鉄道（JR東日本）越後線の駅である。",
+    "駅周辺は住宅地となっており、駅南側には町事務所や消防署がある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "駅員無配置駅",
+    "reading": null,
+    "term_en": "Unmanned station",
+    "ja": "CTC導入に伴い駅員を配置しない駅となることを指す。",
+    "en": "Refers to a station where no staff are assigned, following the introduction of CTC.",
+    "quotes": [
+     "1982年（昭和57年）5月31日：荷物の扱いを廃止。CTC導入に伴い、駅員無配置駅となる（簡易委託化）。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "桐油屋大火",
+    "reading": null,
+    "term_en": "Tung oil shop great fire",
+    "ja": "1911年11月13日に柏崎谷町桐油屋野沢方から出火した大火である。",
+    "en": "A major fire that broke out on 13 November 1911 from a tung oil shop belonging to the Nozawa household in a district of Kashiwazaki.",
+    "quotes": [
+     "1911年（明治44年）11月13日 - 桐油屋大火。午前0時半ごろ柏崎谷町桐油屋野沢方から出火。全焼633戸、破壊5戸、半焼6戸、土蔵焼失13棟。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1992,
+   "quote": "1992年（平成4年）：現在の駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "礼拝駅",
+    108741287
+   ],
+   [
+    "柏崎市",
+    112197583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "柏崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%B4%8E%E5%B8%82",
+    "revision": 112197583,
+    "revision_time": "2026-12-18T07:49:42Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9F%8F%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q633983",
+    "chars": 2204
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "礼拝駅の周辺は、越後鉄道の開業当時は西山地域として知られていた。この地域は1890年に西山油田が発見された後、大正時代にかけて石油の街として発展したである。",
+     "quotes": [
+      "1890年（明治23年） - 西山油田発見。これ以降大正時代にかけて石油の街として発展する。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託",
+     "text": "駅業務を外部に委託する形態であり、1993年に中止され完全無人化が行われた。",
+     "quotes": [
+      "1993年（平成5年）：簡易委託を中止し、完全無人化。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "The History of Nishiyama as an Oil Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

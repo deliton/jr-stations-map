@@ -2,7 +2,7 @@
  "town_id": "Q42633763",
  "name_ja": "貝沢町",
  "name_en": "Kaizawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -46,7 +46,7 @@
   {
    "year": 1927,
    "ja": "塚沢村が片岡村とともに高崎市へ編入され、貝沢町は高崎市の大字となる。",
-   "en": "A village, together with Kataoka Village, is merged into Takasaki City, and Kaizawa-machi becomes a subdivision of Takasaki City.",
+   "en": "One village merges with another village into Takasaki, and Kaizawa Town becomes part of Takasaki.",
    "quote": "1927年（昭和2年）4月1日 塚沢村は片岡村とともに高崎市へ編入される。",
    "source": "S2"
   }
@@ -59,16 +59,20 @@
     "室町時代からある地名である。",
     "江戸時代になると高崎藩領だった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "「かいさわ」とも言い、井野川の沢地、谷間を意味する峡の「沢」に由来する地名だった。",
-   "en": null,
+   "en": "Also called Kaisawa, this place name derived from 'sawa,' meaning a valley or gorge, referring to the wetland valley of a river.",
    "quotes": [
     "「かいさわ」とも言った。",
     "地名の由来は井野川の沢地、谷間を意味する峡の「沢」に由来する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [
@@ -88,5 +92,19 @@
    "item": "It was also called Kaisawa, and the name derived from the sawa in kyō, meaning a valley or gorge, referring to the stream-valley ground of a river."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title count differs",
+   "item": [
+    "室町時代からの地名",
+    "江戸時代の高崎藩領",
+    "「かいさわ」とも言う",
+    "井野川の沢地に由来する地名"
+   ]
+  }
+ ],
+ "retranslated": 2
 }

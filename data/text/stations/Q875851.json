@@ -2,7 +2,7 @@
  "station_id": "Q875851",
  "name_ja": "玉之江駅",
  "town": "Q633945",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -96,5 +96,79 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "玉之江駅",
+  "kana": "たまのええき"
+ },
+ "story": {
+  "title": {
+   "ja": "国鉄の駅として開設された無人駅",
+   "en": "Unstaffed station opened as a JNR station",
+   "quotes": [
+    "国鉄の駅として開設。旅客のみ取扱う無人駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "玉之江駅は愛媛県西条市にある四国旅客鉄道（JR四国）予讃線の駅である。駅番号はY35である。",
+   "en": "Tamanoe Station is an unstaffed station on the Yosan Line of JR Shikoku in Saijo, Ehime Prefecture. Its station number is Y35.",
+   "quotes": [
+    "玉之江駅（たまのええき）は、愛媛県西条市石田にある四国旅客鉄道（JR四国）予讃線の駅である。",
+    "駅番号はY35。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玉之江駅",
+    101372545
+   ],
+   [
+    "西条市",
+    112225832
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "西条市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%9D%A1%E5%B8%82",
+    "revision": 112225832,
+    "revision_time": "2026-12-20T10:46:36Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%A5%BF%E6%9D%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 行政区域の変遷",
+     "出身人物 / 歴史上の人物"
+    ],
+    "qid": "Q633945",
+    "chars": 2897
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "玉之江駅がある西条市は、江戸時代に紀州徳川家の支藩である西条藩が幕末まで治めた地である。",
+     "quotes": [
+      "その後紀州徳川家より藩主徳川頼宣の二男・松平頼純を迎え、以後 紀州徳川家の支藩として幕末まで西条藩を治めた。"
+     ]
+    }
+   }
+  ]
+ }
 }

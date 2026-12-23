@@ -2,7 +2,7 @@
  "station_id": "Q1131004",
  "name_ja": "加古川駅",
  "town": "Q750569",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -527,5 +527,83 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "加古川駅",
+  "kana": "かこがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、江戸時代に加古川宿が置かれて西国街道の宿場町として発展した地域である。",
+   "en": "The area around the station developed as a post town on an old highway after a post station was set up at Kakogawa in the Edo period.",
+   "quotes": [
+    "江戸時代 - 加古川宿が置かれて、西国街道の宿場町として発展する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "加古川駅は加古川市にある西日本旅客鉄道（JR西日本）の駅で、山陽本線と加古川線が乗り入れる。駅の周りにはビエラ加古川や加古川中央市民病院などがある。",
+   "en": "Kakogawa Station is a station in Kakogawa City operated by JR West, where the San’yō Main Line and the Kakogawa Line run through. Around the station are a shopping complex and a city hospital.",
+   "quotes": [
+    "兵庫県加古川市加古川町篠原町にある、西日本旅客鉄道（JR西日本）の駅。",
+    "加古川市の代表駅であり、山陽本線と加古川線が乗り入れる。",
+    "ビエラ加古川",
+    "加古川中央市民病院"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "加古川駅",
+    109751700
+   ],
+   [
+    "加古川市",
+    112203892
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "加古川市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E5%8F%A4%E5%B7%9D%E5%B8%82",
+    "revision": 112203892,
+    "revision_time": "2026-12-18T16:56:58Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8A%A0%E5%8F%A4%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 加古川市制前",
+     "歴史 / 加古川市制後",
+     "歴史 / 行政区域の変遷",
+     "人物 / 著名な出身者 / 歴史上の人物"
+    ],
+    "qid": "Q750569",
+    "chars": 2507
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "西国街道の宿場町として発展した地域",
+     "quotes": [
+      "江戸時代 - 加古川宿が置かれて、西国街道の宿場町として発展する。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

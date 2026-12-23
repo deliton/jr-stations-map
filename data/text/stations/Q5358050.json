@@ -2,7 +2,7 @@
  "station_id": "Q5358050",
  "name_ja": "美々津駅",
  "town": "Q850388",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,85 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "美々津駅",
+  "kana": "みみつえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "美々津は1898年に美々津村から町制を施行した美々津町であり、1955年に日向市へ編入された地域である。",
+   "en": "This area is a former village that became a town in 1898 and was incorporated into Hyūga City in 1955.",
+   "quotes": [
+    "1898年（明治31年）10月26日 - 美々津村が町制施行し美々津町になる。",
+    "1955年（昭和30年）1月1日 - 美々津町を編入。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "美々津駅",
+    110413262
+   ],
+   [
+    "日向市",
+    112228408
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "日向市",
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E5%90%91%E5%B8%82",
+    "revision": 112228408,
+    "revision_time": "2026-12-20T14:30:05Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%97%A5%E5%90%91%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 日向市小史"
+    ],
+    "qid": "Q850388",
+    "chars": 1661
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "美々津駅の開設と駅舎の変遷",
+     "quotes": [
+      "1921年（大正10年）6月11日：鉄道省が開設。",
+      "1993年（平成5年）3月31日：駅舎が取り壊され、待合室が建てられる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "美々津駅は宮崎県日向市にあり、九州旅客鉄道（JR九州）日豊本線の駅である。駅の周辺には日向市立美々津中学校、美々津郵便局、美々津港などがある。",
+     "quotes": [
+      "美々津駅（みみつえき）は、宮崎県日向市美々津町にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+      "日向市立美々津中学校",
+      "美々津郵便局",
+      "美々津港"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

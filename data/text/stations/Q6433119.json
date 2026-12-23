@@ -2,7 +2,7 @@
  "station_id": "Q6433119",
  "name_ja": "越谷レイクタウン駅",
  "town": "Q497952",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -132,5 +132,113 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "story": {
+  "title": {
+   "ja": "越谷レイクタウンの街開きに合わせて開業",
+   "en": "Opened to coincide with the opening of Koshigaya-Laketown",
+   "quotes": [
+    "2008年（平成20年）3月15日：越谷レイクタウンの「街開き」とJR東日本のダイヤ改正に合わせて開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅前広場の北側には見田方遺跡公園が隣接している。越谷市の市域では、見田方遺跡の存在からも分かるように遅くとも古墳時代後期には人が定住を始めていた。",
+   "en": "A park on an archaeological site lies next to the north side of the station plaza. Within Koshigaya, as the nearby archaeological site shows, people had begun to settle by the late Kofun period at the latest.",
+   "quotes": [
+    "駅前広場の北側に見田方遺跡公園が隣接している。",
+    "見田方遺跡の存在からも分かるように、越谷の市域では遅くとも古墳時代後期（6世紀頃）には人が定住を始めていた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "駅は埼玉県越谷市にあり、JR東日本の武蔵野線が乗り入れる。駅前には北口、南口双方にロータリーが整備されている。",
+   "en": "The station is in Koshigaya, Saitama Prefecture, and the Musashino Line of JR East serves it. Both the north exit and the south exit have rotaries in front of the station.",
+   "quotes": [
+    "越谷レイクタウン駅（こしがやレイクタウンえき）は、埼玉県越谷市レイクタウン八丁目にある、東日本旅客鉄道（JR東日本）武蔵野線の駅。",
+    "駅前には北口、南口双方にロータリーが整備されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大相模調節池",
+    "reading": null,
+    "term_en": "",
+    "ja": "大相模調節池は、レイクタウン中央通りを挟んで北池があり、広大な水辺空間となっている。",
+    "en": "This regulating pond has a north pond across the town's central avenue, forming a vast waterside space.",
+    "quotes": [
+     "東西に横断するレイクタウン中央通りを挟んで大相模調節池の北池があり、広大な水辺空間となっている。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "越谷レイクタウン駅",
+    110876845
+   ],
+   [
+    "越谷市",
+    111600048
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "越谷市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B6%8A%E8%B0%B7%E5%B8%82",
+    "revision": 111600048,
+    "revision_time": "2026-11-01T08:48:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B6%8A%E8%B0%B7%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 略史",
+     "歴史 / 「国民健康保険発祥」の地",
+     "歴史 / 年表 / 越谷町成立前",
+     "歴史 / 年表 / 越谷町への合併・市制施行後"
+    ],
+    "qid": "Q497952",
+    "chars": 3585
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "北口",
+     "text": "北口は、当駅の開業時から設けられた出入口である。",
+     "quotes": [
+      "当駅の開業時から設けられた出入口である。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "南口",
+     "text": "南口は、2012年に新設された出入口である。",
+     "quotes": [
+      "2012年（平成24年）に新設された出入口である。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

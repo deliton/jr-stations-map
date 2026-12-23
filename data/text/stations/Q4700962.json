@@ -2,7 +2,7 @@
  "station_id": "Q4700962",
  "name_ja": "安芸川尻駅",
  "town": "Q223439",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -316,5 +316,108 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "安芸川尻駅",
+  "kana": "あきかわじりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "安芸川尻駅の周りは、豊田郡川尻町が2004年に呉市へ編入された地域である。駅は呉市川尻町中心部に位置する。",
+   "en": "The area around Akikawajiri Station is the former Kawashiri Town, which was merged into Kure in 2004. The station is located in the central part of Kawashiri, Kure.",
+   "quotes": [
+    "2004年（平成16年）04月01日 - 豊田郡川尻町を編入。",
+    "呉市川尻町中心部に位置する。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "安芸川尻駅は、呉市川尻町にあるJR西日本呉線の駅であり、無人駅である。",
+   "en": "Akikawajiri Station is an unstaffed station on the JR West Kure Line in Kawashiri, Kure.",
+   "quotes": [
+    "安芸川尻駅（あきかわじりえき）は、広島県呉市川尻町西二丁目にある、西日本旅客鉄道（JR西日本）呉線の駅である。",
+    "2022年（令和4年）",
+    "4月1日：無人駅化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "安芸川尻駅",
+    110849588
+   ],
+   [
+    "呉市",
+    112234411
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "呉市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%91%89%E5%B8%82",
+    "revision": 112234411,
+    "revision_time": "2026-12-21T05:47:08Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%91%89%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 市名の由来",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q223439",
+    "chars": 2508
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "豪雨で不通が繰り返された呉線の駅",
+     "quotes": [
+      "7月14日：平成22年梅雨前線豪雨に伴い呉線内で複数の土砂崩れが発生、三原駅 - 呉駅間が不通となる。",
+      "6月22日：平成28年梅雨前線豪雨に伴い仁方駅 - 当駅間で土砂崩れが発生、三原駅 - 広駅間が不通となる。",
+      "7月5日：平成30年7月豪雨に伴い、不通となる。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "くれ（榑）",
+     "text": "榑は板材の意味である。",
+     "quotes": [
+      "灰ヶ峰から伐採したくれ（榑、板材の意）が特産品として有名になったことに由来する。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "九嶺",
+     "text": "九嶺は呉一帯を囲む連峰を指す語である。",
+     "quotes": [
+      "呉一帯を囲む連峰を「九嶺（きゅうれい）」と呼び、それが訛って「くれ」になったという説。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q1037100",
  "name_ja": "田村駅",
  "town": "Q844130",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -241,5 +241,88 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "田村駅",
+  "kana": "たむらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "水田が広がる地域から都市化へ",
+   "en": "From paddy-field area to urbanization",
+   "quotes": [
+    "駅周辺は水田が広がる地域であったが、直流電化転換前後から周囲に長浜地方卸売市場・長浜ドーム・長浜バイオ大学等の各種施設が完成し、また駅前広場も1時間以内は無料の駐車場を整備するなど都市化が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅周辺は水田が広がる地域であったが、直流電化転換前後から各種施設が完成し、都市化が進んでいる。",
+   "en": "The area around the station was a region of rice paddies, but various facilities have been completed since around the switch to DC electrification, and urbanization is progressing.",
+   "quotes": [
+    "駅周辺は水田が広がる地域であったが、直流電化転換前後から周囲に長浜地方卸売市場・長浜ドーム・長浜バイオ大学等の各種施設が完成し、また駅前広場も1時間以内は無料の駐車場を整備するなど都市化が進んでいる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "田村駅は滋賀県長浜市にあるJR西日本北陸本線の駅である。琵琶湖線の愛称区間に含まれ、駅施設は西口開設などの一部を除き交流電化完成時から大きく変わっていない。",
+   "en": "Tamura Station is a JR West station on the Hokuriku Main Line in Nagahama, Shiga Prefecture. It is included in the nicknamed section of the Biwako Line, and apart from some changes such as the opening of the west exit, the station facilities have not changed much since AC electrification was completed.",
+   "quotes": [
+    "田村駅（たむらえき）は、滋賀県長浜市田村町南仙堂にある、西日本旅客鉄道（JR西日本）北陸本線の駅である。",
+    "「琵琶湖線」の愛称区間に含まれている。",
+    "駅施設は西口開設などの一部を除き、交流電化完成時から大きく変わっていない。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "運転停車",
+    "reading": null,
+    "term_en": "operational stop",
+    "ja": "乗降扉を施錠した状態で客扱いしない措置である。",
+    "en": "A measure in which passenger doors are locked and no passengers are handled.",
+    "quotes": [
+     "当駅から敦賀駅までの交流電化が行われた当時は、一般の客車列車に自動扉が装備されていなかった時代で、後年のように乗降扉を施錠した状態で客扱いしない「運転停車」措置を実効的に行うことはできず、機関車交換のために当駅に停車する急行列車の発車時刻が市販の時刻表に記載されていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "田村駅",
+    110861823
+   ],
+   [
+    "長浜市",
+    112203508
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "長浜市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%B8%82",
+    "revision": 112203508,
+    "revision_time": "2026-12-18T16:08:39Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%95%B7%E6%B5%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 年表"
+    ],
+    "qid": "Q844130",
+    "chars": 495
+   }
+  ],
+  "dropped": []
+ }
 }

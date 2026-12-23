@@ -2,7 +2,7 @@
  "town_id": "Q696388",
  "name_ja": "豊岡市",
  "name_en": "Toyooka",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -85,21 +85,21 @@
   {
    "year": 1950,
    "ja": "城下町の中心部であった城崎郡豊岡町と周辺の村が合併し、豊岡市となる。",
-   "en": null,
+   "en": "Toyooka Town, which had been the center of a castle town, merges with surrounding villages to form Toyooka.",
    "quote": "4月1日 - 城下町の中心部であった城崎郡豊岡町と周辺の村が合併し、豊岡市となる。",
    "source": "S2"
   },
   {
    "year": 1955,
    "ja": "城崎郡奈佐村・港村が豊岡市に編入となる。",
-   "en": null,
+   "en": "Two villages are annexed into Toyooka.",
    "quote": "1955年（昭和30年）4月1日 - 城崎郡奈佐村・港村が豊岡市に編入。",
    "source": "S2"
   },
   {
    "year": 2005,
    "ja": "城崎町・竹野町・日高町などと合併し、改めて豊岡市が発足する。",
-   "en": null,
+   "en": "Merging with Takeno Town, Hidaka Town and others, Toyooka is newly formed.",
    "quote": "2005年（平成17年）4月1日 - 豊岡市・城崎郡城崎町・竹野町・日高町・出石郡出石町・但東町が合併し、改めて豊岡市が発足。これにより、城崎郡及び出石郡が消滅。",
    "source": "S2"
   }
@@ -111,7 +111,9 @@
    "quotes": [
     "1925年（大正14年）5月23日 - 北但馬地震（北但大震災）により、城崎郡豊岡町、城崎郡城崎町、城崎郡港村などが被害を受ける。特に豊岡町は目抜き通りの約1500戸が全焼した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1966年に豊岡盆地に生息していた国内最後の野生コウノトリが死亡した。",
@@ -119,7 +121,9 @@
    "quotes": [
     "1966年（昭和41年） - 豊岡盆地に生息していた国内最後の野生コウノトリが死亡する。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "国内最後の野生コウノトリの死",
+   "title_en": "Death of the last wild Oriental white stork in Japan"
   },
   {
    "ja": "2004年の台風23号により円山川と出石川の堤防が決壊し、大水害となった。",
@@ -127,7 +131,9 @@
    "quotes": [
     "2004年（平成16年）10月20日 - 台風23号により円山川、出石川の堤防決壊などにより、大水害となる。死者7名、全壊333、半壊3733、床上床下浸水3843。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "台風23号による円山川の大水害",
+   "title_en": "Maruyama River flood from Typhoon 23"
   },
   {
    "ja": "2007年に野生のコウノトリが日本で46年ぶりに巣立ちをした。",
@@ -135,7 +141,9 @@
    "quotes": [
     "2007年（平成19年）7月31日 - 野生のコウノトリが日本で46年ぶりに巣立ちをする。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "野生コウノトリの46年ぶりの巣立ち",
+   "title_en": "First wild stork fledging in 46 years"
   }
  ],
  "dropped": [
@@ -203,5 +211,14 @@
    "item": "Toyooka City is re-established when it merges with Kizaki Town, Takeno Town, Hidaka Town, and others."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "北但馬地震と豊岡町の大火"
+  }
+ ],
+ "retranslated": 1
 }

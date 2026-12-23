@@ -2,7 +2,7 @@
  "station_id": "Q3611088",
  "name_ja": "網干駅",
  "town": "Q209801",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -315,7 +315,7 @@
  ],
  "about": {
   "ja": "網干駅は、兵庫県姫路市網干区にある西日本旅客鉄道（JR西日本）山陽本線の駅である。駅西側に網干総合車両所がある。",
-  "en": null,
+  "en": "Aboshi Station is a station on the San’yō Main Line operated by JR West, in Himeji, Hyōgo Prefecture. A rolling stock depot lies to the west of the station.",
   "quotes": [
    "網干駅（あぼしえき）は、兵庫県姫路市網干区和久にある西日本旅客鉄道（JR西日本）山陽本線の駅である。",
    "駅西側に網干総合車両所があり、送り込み回送を兼ねて当駅を始発・終着とする神戸・大阪方面列車が多く、夜間滞泊を行う列車も多数設定されている。"
@@ -428,5 +428,87 @@
    "item": "Aboshi Station is a station on the San'yō Main Line operated by JR West (West Japan Railway Company) in Himeji City, Hyōgo Prefecture. On the west side of the station is a general rolling stock depot."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "網干駅",
+  "kana": "あぼしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "山陽鉄道開業と網干駅の歴史",
+   "en": "Sanyo Railway Opening and Aboshi Station History",
+   "quotes": [
+    "1889年（明治22年）11月11日：山陽鉄道姫路駅 - 竜野駅間の開通と同時に開業。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "網干駅は1889年に山陽鉄道の開通と同時に開業した。駅の周りは旧網干町の中心市街から3.5km離れている。",
+   "en": "Aboshi Station opened in 1889 together with the opening of the Sanyo Railway. The station area is 3.5 km from the central urban area of the former Aboshi Town.",
+   "quotes": [
+    "1889年（明治22年）11月11日：山陽鉄道姫路駅 - 竜野駅間の開通と同時に開業。旅客・貨物取扱開始。",
+    "旧網干町の中心市街（1941年に開業した山陽網干駅付近一帯）からは3.5km離れている"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "網干駅は兵庫県姫路市網干区和久にあるJR西日本山陽本線の駅である。駅西側に網干総合車両所があり、神戸・大阪方面列車の始発・終着となる列車が多い。",
+   "en": "Aboshi Station is a station on the San’yō Main Line operated by JR West, in Himeji, Hyōgo Prefecture. A rolling stock depot lies to the west of the station, and many trains start or terminate here, serving the Kobe and Osaka directions.",
+   "quotes": [
+    "網干駅（あぼしえき）は、兵庫県姫路市網干区和久にある西日本旅客鉄道（JR西日本）山陽本線の駅である。",
+    "駅西側に網干総合車両所があり、送り込み回送を兼ねて当駅を始発・終着とする神戸・大阪方面列車が多く、夜間滞泊を行う列車も多数設定されている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1978,
+   "quote": "1978年（昭和53年）3月1日：橋上駅舎使用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "網干駅",
+    111042733
+   ],
+   [
+    "姫路市",
+    112203850
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "姫路市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A7%AB%E8%B7%AF%E5%B8%82",
+    "revision": 112203850,
+    "revision_time": "2026-12-18T16:52:00Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A7%AB%E8%B7%AF%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区域の変遷",
+     "歴史 / 行政区域の変遷 / 姫路市の「区」",
+     "歴史 / 行政区域の変遷 / 政令指定都市への移行",
+     "歴史 / 行政区域の変遷 / 本町68番地",
+     "景勝地・旧跡・文化・観光・温泉・娯楽 / その他歴史的建造物",
+     "出身者 / 歴史上の人物"
+    ],
+    "qid": "Q209801",
+    "chars": 4526
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

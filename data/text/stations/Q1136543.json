@@ -2,7 +2,7 @@
  "station_id": "Q1136543",
  "name_ja": "筑後船小屋駅",
  "town": "Q601137",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -298,5 +298,79 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "筑後船小屋駅",
+  "kana": "ちくごふなごやえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、1928年に鹿児島本線の船小屋駅として開設された場所である。2011年の九州新幹線開業に合わせて現在の位置へ移設され、新幹線駅として筑後船小屋駅に改称された。",
+   "en": "The area around the station was where Funagoya Station on the Kagoshima Main Line opened in 1928. To coincide with the opening of the Kyushu Shinkansen in 2011, it moved to its current location and was renamed Chikugo-Funagoya Station as a Shinkansen station.",
+   "quotes": [
+    "1928年（昭和3年）7月20日：鉄道省により、鹿児島本線の船小屋駅（ふなごやえき）として開設。",
+    "2011年（平成23年）3月12日：博多駅 - 新八代駅間で九州新幹線が開業し、同時に停車駅となる。その際筑後船小屋駅（ちくごふなごやえき）に改称。在来線の駅は九州新幹線と鹿児島本線の接続駅として従来の位置より南へ約500m移転され、同時に有人駅化される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は福岡県筑後市にあり、九州新幹線と鹿児島本線の2路線が乗り入れる。筑後広域公園の中にある駅である。",
+   "en": "The station is in Chikugo, Fukuoka Prefecture, where two lines, the Kyushu Shinkansen and the Kagoshima Main Line, run. It is located within a large regional park.",
+   "quotes": [
+    "筑後船小屋駅（ちくごふなごやえき）は、福岡県筑後市大字津島字東にある、九州旅客鉄道（JR九州）の駅。",
+    "筑後広域公園の中にある駅。九州新幹線と鹿児島本線の2路線が乗入れている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "筑後船小屋駅",
+    111200218
+   ],
+   [
+    "筑後市",
+    112226201
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "筑後市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AD%91%E5%BE%8C%E5%B8%82",
+    "revision": 112226201,
+    "revision_time": "2026-12-20T11:15:43Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AD%91%E5%BE%8C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q601137",
+    "chars": 403
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "スーパー特急方式で着工された九州新幹線の駅",
+     "quotes": [
+      "1998年（平成10年）3月12日：南船小屋信号場 - 新八代間着工（スーパー特急方式）。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

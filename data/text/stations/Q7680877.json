@@ -2,7 +2,7 @@
  "station_id": "Q7680877",
  "name_ja": "玉来駅",
  "town": "Q850508",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -131,5 +131,84 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "玉来駅",
+  "kana": "たまらいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "昭和30年代までは貨物の取り扱いで栄えた",
+   "en": "Freight handling made the area prosper until the 1950s and 1960s",
+   "quotes": [
+    "昭和30年代までは貨物の取り扱いで栄えたが、1962年（昭和37年）1月に営林署が閉鎖されると貨物取扱量が急減した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "玉来駅の周りは、昭和30年代まで貨物の取り扱いで栄えた場所である。1962年に営林署が閉鎖されると貨物取扱量が急減した。",
+   "en": "Until the 1950s and 1960s, the area around Tamarai Station prospered from freight handling. When the forestry office closed in 1962, freight volume dropped sharply.",
+   "quotes": [
+    "昭和30年代までは貨物の取り扱いで栄えたが、1962年（昭和37年）1月に営林署が閉鎖されると貨物取扱量が急減した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "玉来駅は大分県竹田市にあり、九州旅客鉄道豊肥本線の駅である。駅前には僅かな民家があり、駅前の県道を400mほど進むと市街地（玉来地区）が広がっている。",
+   "en": "Tamarai Station is in Taketa, Ōita Prefecture, and is a station on the Hōhi Main Line operated by JR Kyushu. Only a few houses stand in front of the station, and about 400 m along the prefectural road from the station is the urban area of the Tamarai district.",
+   "quotes": [
+    "玉来駅（たまらいえき）は、大分県竹田市大字玉来にある、九州旅客鉄道（JR九州）豊肥本線の駅である。",
+    "駅前には僅かな民家があり、駅前の県道を400mほど進むと市街地（玉来地区）が広がっている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "玉来駅",
+    110372629
+   ],
+   [
+    "竹田市",
+    112228343
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "竹田市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E7%94%B0%E5%B8%82",
+    "revision": 112228343,
+    "revision_time": "2026-12-20T14:23:18Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%AB%B9%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政区画の変遷"
+    ],
+    "qid": "Q850508",
+    "chars": 623
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1993,
+     "quote": "1993年（平成5年）3月1日：県道改良工事に伴い駅舎が20m東に移転し、新駅舎となる。同時に駅前広場を整備。"
+    }
+   }
+  ]
+ }
 }

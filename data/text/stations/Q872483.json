@@ -2,7 +2,7 @@
  "station_id": "Q872483",
  "name_ja": "近江長岡駅",
  "town": "Q824020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,7 +202,7 @@
   {
    "year": 1975,
    "ja": "昭和天皇のお召し列車が名古屋駅 - 近江長岡駅間で運行される。",
-   "en": "The Shōwa Emperor's imperial train runs between Nagoya Station and Ōmi-Nagaoka Station.",
+   "en": "An imperial train carrying the Emperor runs between Nagoya Station and Ōmi-Nagaoka Station.",
    "quote": "1975年（昭和50年）5月24日：第26回全国植樹祭開催に合わせて昭和天皇のお召し列車が名古屋駅 - 近江長岡駅間で運行。",
    "source": "S1"
   },
@@ -268,7 +268,103 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Ōmi-Nagaoka Station is a station on the Tōkaidō Main Line, operated by JR Central and JR Freight. It is the only JR Central station whose name begins with Ōmi."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Ōmi-Nagaoka Station is a station on the Tōkaidō Main Line, operated by JR Central and JR Freight. It is the only JR Central station whose name begins with Ōmi."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "近江長岡駅",
+  "kana": "おうみながおかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "関ケ原・馬場間開通と長岡駅の開業",
+   "en": "Sekigahara Section Opens and Nagaoka Station Opens",
+   "quotes": [
+    "1889年（明治22年）7月1日：関ケ原 - 馬場（現・膳所）間開通時に、長岡駅（ながおかえき）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "滋賀県米原市長岡にある東海道本線の駅である。表側にはロータリーがあり、旧山東町の中心付近に位置する。",
+   "en": "It is a station on the Tōkaidō Main Line in Nagaoka, Maibara, Shiga Prefecture. There is a rotary on the front side, and it sits near the center of the former town.",
+   "quotes": [
+    "近江長岡駅（おうみながおかえき）は、滋賀県米原市長岡にある、東海旅客鉄道（JR東海）・日本貨物鉄道（JR貨物）東海道本線の駅である。",
+    "表側にロータリーがある。旧山東町の中心付近にあり、民家や商店が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "専用線",
+    "reading": null,
+    "term_en": "Dedicated line",
+    "ja": "大阪窯業セメント（現在の住友大阪セメント）専用線は、1952年に運行を開始した線路である。",
+    "en": "The dedicated line of a cement company, now Sumitomo Osaka Cement, began operating in 1952.",
+    "quotes": [
+     "1952年（昭和27年）5月頃：大阪窯業セメント（現在の住友大阪セメント）専用線が運行開始。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1961,
+   "quote": "1961年（昭和36年）10月3日：従来の木造駅舎を鉄筋コンクリート造に改築。有効長を延ばすと同時に地下道を新設。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "近江長岡駅",
+    111205655
+   ],
+   [
+    "米原市",
+    112203583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "米原市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E5%8E%9F%E5%B8%82",
+    "revision": 112203583,
+    "revision_time": "2026-12-18T16:18:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%B1%B3%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q824020",
+    "chars": 478
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "京極氏や土肥氏が治めた地域である。1889年に長岡駅が開業し、1914年に近江長岡駅へ改称された。",
+     "quotes": [
+      "中世をとおして米原市北部・西部は京極氏の本拠地として栄えた。",
+      "1914年（大正3年）12月1日：近江長岡駅に改称。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

@@ -2,7 +2,7 @@
  "town_id": "Q387211",
  "name_ja": "鴨川市",
  "name_en": "Kamogawa",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -74,7 +74,9 @@
    "quotes": [
     "本市が位置する安房地域は718年（養老2年）に上総国から分かれ、明治初期まで安房国と呼ばれていた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1614年に里見氏が江戸幕府により改易され、以降この地は分割統治された。",
@@ -82,7 +84,9 @@
    "quotes": [
     "江戸時代初期、里見氏は江戸幕府により1614年（慶長19年）に改易され、以降この地は旗本領、天領、小大名の領地として分割統治された。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "里見氏の改易と分割統治",
+   "title_en": "Dismissal and divided rule of a clan"
   },
   {
    "ja": "1871年の廃藩置県まで花房藩が存在した。",
@@ -90,9 +94,19 @@
    "quotes": [
     "明治時代初め、1871年（明治4年）廃藩置県がされるまで花房藩が存在した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "花房藩の存在",
+   "title_en": "Existence of a feudal domain"
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "安房地域の成り立ち"
+  }
+ ]
 }

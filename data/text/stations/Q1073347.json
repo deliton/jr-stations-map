@@ -2,7 +2,7 @@
  "station_id": "Q1073347",
  "name_ja": "海老江駅",
  "town": "Q985728",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -193,5 +193,131 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "海老江駅",
+  "kana": "えびええき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "大阪府大阪市福島区にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。駅周辺には阪神電気鉄道本社やWISTE（イオンスタイル野田阪神店）などがある。",
+   "en": "A station in Fukushima Ward, Osaka, Osaka Prefecture, on the JR Tōzai Line operated by JR West. Nearby are the head office of Hanshin Electric Railway and the AEON Style Noda Hanshin store.",
+   "quotes": [
+    "海老江駅（えびええき）は、大阪府大阪市福島区海老江五丁目にある、西日本旅客鉄道（JR西日本）JR東西線の駅である。",
+    "阪神電気鉄道本社",
+    "WISTE（イオンスタイル野田阪神店）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "難波八十島",
+    "reading": null,
+    "term_en": "eighty islands",
+    "ja": "縦横に分流した川に囲まれた葦が生い茂った島々を指す。",
+    "en": "Islands surrounded by rivers that split in vertical and horizontal directions and covered with thick reeds.",
+    "quotes": [
+     "縦横に分流した川に囲まれた葦が生い茂った島々は、難波八十島と呼ばれ現在でも福島・堂島・都島・難波島などという地名にその名残をとどめている。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "野田二十一人衆",
+    "reading": null,
+    "term_en": "Noda twenty-one followers",
+    "ja": "1532年の定頼軍との戦いで戦死した野田・福島の門徒21人を指す。",
+    "en": "The 21 followers from Noda and Fukushima who were killed in a battle against another army in 1532.",
+    "quotes": [
+     "この時に定頼軍との戦いで戦死した門徒21人を野田二十一人衆という。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "南中島",
+    "reading": null,
+    "term_en": "South Nakashima",
+    "ja": "西成郡の大川と中津川に囲まれた地域のことである。",
+    "en": "The area surrounded by the Ōkawa and Nakatsugawa rivers.",
+    "quotes": [
+     "西成郡の大川と中津川に囲まれた地域を「南中島」といい、現在の北区と福島区の大部分はこの地域に属していた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "海老江駅",
+    111063097
+   ],
+   [
+    "福島区",
+    112229636
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福島区",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E5%8C%BA",
+    "revision": 112229636,
+    "revision_time": "2026-12-20T16:43:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E5%B3%B6%E5%8C%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 行政区の変遷"
+    ],
+    "qid": "Q985728",
+    "chars": 2298
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "藤の名所から川船業の地へ",
+     "quotes": [
+      "その後、玉川の藤は「吉野の桜、野田の藤」と並び称せられた。",
+      "福島区もこれらの川船業で栄えていた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅の周辺は、淀川河口の三角州であった地域である。室町時代には玉川の藤が「吉野の桜、野田の藤」と並び称せられ、後に川船業で栄えた。",
+     "quotes": [
+      "淀川（現：旧淀川）の河口に位置する福島区一帯は、河川土砂の堆積した三角州であった。",
+      "その後、玉川の藤は「吉野の桜、野田の藤」と並び称せられた。",
+      "福島区もこれらの川船業で栄えていた。"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "逆櫓論争",
+     "text": "源義経と梶原景時が軍議の評定で対立した出来事を指す。",
+     "quotes": [
+      "源義経と戦奉行の梶原景時がこの地の大きな松の下で軍議の評定を行い、対立したという。",
+      "これを逆櫓論争という。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

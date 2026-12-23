@@ -2,7 +2,7 @@
  "station_id": "Q7082067",
  "name_ja": "乙川駅",
  "town": "Q463171",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -300,5 +300,82 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "乙川駅",
+  "kana": "おっかわえき"
+ },
+ "story": {
+  "title": {
+   "ja": "乙川地区の武豊線中間駅",
+   "en": "Nakama Station on the Taketoyo Line in Okkawa",
+   "quotes": [
+    "大府駅と武豊駅を結ぶ武豊線の中間駅（途中駅）の一つで、半田市中部の乙川地区に位置する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅の南側には工場を持つ輸送機工業の専用線があった。輸送機工業の専用線は、前身の中島飛行機半田製作所であった1944年（昭和19年）に敷設された。",
+   "en": "South of the station, there was a private siding serving a manufacturer's factory. The siding was laid in 1944, when the site was the Handa Works of Nakashima Aircraft, the company's predecessor.",
+   "quotes": [
+    "駅に接続する専用線は、駅の南側に工場がある輸送機工業のものがあった。",
+    "専用線は同社が前身の中島飛行機半田製作所であった1944年（昭和19年）に敷設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": {
+   "year": 2006,
+   "quote": "3月：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "乙川駅",
+    112180690
+   ],
+   [
+    "半田市",
+    112200583
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "半田市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E7%94%B0%E5%B8%82",
+    "revision": 112200583,
+    "revision_time": "2026-12-18T11:53:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%8A%E7%94%B0%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q463171",
+    "chars": 802
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote not in source",
+    "item": {
+     "text": "乙川駅は半田市にある、JR東海の武豊線の駅である。武豊線は2015年（平成27年）に全線が電化された。",
+     "quotes": [
+      "乙川駅は、愛知県半田市乙川町にある、東海旅客鉄道（JR東海）武豊線の駅である。",
+      "なお武豊線は2015年（平成27年）に全線が電化されたが、複線化は2025年時点でも実現していない。"
+     ]
+    }
+   }
+  ]
+ }
 }

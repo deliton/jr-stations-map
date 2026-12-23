@@ -2,7 +2,7 @@
  "town_id": "Q2469308",
  "name_ja": "巣鴨",
  "name_en": "Sugamo",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -52,7 +52,9 @@
    "quotes": [
     "1897年（明治30年）11月19日、江戸幕府最後の将軍徳川慶喜が静岡の謹慎生活から28年ぶりに帰京して移り住む。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "徳川慶喜の帰京と巣鴨邸",
+   "title_en": "Tokugawa Yoshinobu's return to Tokyo and Sugamo residence"
   },
   {
    "ja": "1926年に向原から出火し、597戸が焼失した。",
@@ -60,7 +62,9 @@
    "quotes": [
     "1926年（大正15年）3月19日、向原から出火。東北の烈風で火の手が広がり597戸が焼失。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "江戸期に武蔵国豊島郡に巣鴨村が存在した。",
@@ -68,7 +72,9 @@
    "quotes": [
     "江戸期には武蔵国豊島郡に現在の豊島区の東半分を占める地域に巣鴨村が存在した。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "江戸期の巣鴨村",
+   "title_en": "Sugamo Village in the Edo period"
   }
  ],
  "dropped": [
@@ -83,5 +89,13 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "向原の火災と焼失戸数"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
  "town_id": "Q267258",
  "name_ja": "小田原市",
  "name_en": "Odawara",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -47,23 +47,29 @@
     "先史時代の小田原の中里遺跡は、縄文人と渡来人が共存共栄した数少ない遺跡（地域）として知られ",
     "他の地域と違い、点々と存在した渡来人のみの小規模の集落ではなく、縄文人と共存した大集落であった。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "中里遺跡の大集落",
+   "title_en": "A large settlement flourished at the prehistoric site."
   },
   {
    "ja": "戦国時代に伊勢盛時が小田原城を奪取し、後北条氏が関東一円に台頭した。",
-   "en": "During the Sengoku period, a warlord seized Odawara Castle, and a local clan rose to dominance across the whole Kanto region.",
+   "en": "In the Sengoku period, a warlord seizes Odawara Castle, and the Later Hojo clan rises to power across the Kanto region.",
    "quotes": [
     "戦国時代には伊勢平氏流を称する伊勢盛時が小田原城を奪取し、その子孫である後北条氏は小田原城を中心に関東一円に台頭し"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "伊勢盛時と後北条氏の台頭",
+   "title_en": "A warlord rose to power, and the Later Hojo clan came to prominence."
   },
   {
    "ja": "1590年、豊臣秀吉の小田原征伐により後北条氏が滅亡した。",
-   "en": "In 1590, Toyotomi Hideyoshi's Odawara campaign brought about the fall of the clan.",
+   "en": "In 1590, Toyotomi Hideyoshi's Odawara campaign destroys the Later Hojo clan.",
    "quotes": [
     "天正18年（1590年）、豊臣秀吉の小田原征伐による後北条氏の滅亡と徳川家康の江戸入府によって、小田原は歴史の表舞台から姿を消す。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "小田原征伐と後北条氏の滅亡",
+   "title_en": "The Odawara campaign and the fall of the Later Hojo clan."
   },
   {
    "ja": "1923年、関東大震災では直下が震源地だったために激しい被害を受けた。",
@@ -71,9 +77,20 @@
    "quotes": [
     "1923年（大正12年）9月1日 - 関東大震災では、直下が震源地だったために激しい被害を受けた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "関東大震災の被害",
+   "title_en": "Damage from the Great Kanto Earthquake"
   }
  ],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "The prehistoric site is a large settlement that coexisted with the Jōmon people."
+  }
+ ],
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [],
+ "retranslated": 2
 }

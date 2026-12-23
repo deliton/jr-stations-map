@@ -2,7 +2,7 @@
  "station_id": "Q8192114",
  "name_ja": "波多浦駅",
  "town": "Q782825",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -116,7 +116,106 @@
    "kind": "about",
    "reason": "romanized name not from a source reading",
    "item": "Hataura Station is a station on the Misumi Line (Amakusa Misumi Line) of JR Kyushu (Kyushu Passenger Railway Company) in a district of Misumi Town, Uki City, Kumamoto Prefecture. It is a request station, built with a total construction cost of 1.9 million yen borne by the local community."
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": {
+    "ja": "あまくさみすみ線",
+    "en": "Amakusa Misumi Line"
+   }
+  },
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Hataura Station is in Uki, Kumamoto Prefecture, and is a station on JR Kyushu's Misumi Line (Amakusa Misumi Line). The total construction cost of 1.9 million yen was borne by the local community, and the station was built as a petitioned station."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "波多浦駅",
+  "kana": "はたうらえき"
+ },
+ "story": {
+  "title": {
+   "ja": "地元が負担して建設された請願駅",
+   "en": "Petitioned station built with local funds",
+   "quotes": [
+    "総工費190万円を地元が負担して建設された請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "波多浦駅は、地元が総工費を負担して建設された請願駅である。1959年に日本国有鉄道が開設した。",
+   "en": "Hataura Station is a petitioned station built with local funds covering the total construction cost. It was opened by the Japanese National Railways in 1959.",
+   "quotes": [
+    "総工費190万円を地元が負担して建設された請願駅である。",
+    "1959年（昭和34年）12月25日：日本国有鉄道が開設。気動車の旅客のみを取り扱う駅員無配置駅。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "波多浦駅は、熊本県宇城市にあり、九州旅客鉄道の三角線の駅である。駅周辺は住宅地である。",
+   "en": "Hataura Station is in Uki, Kumamoto Prefecture, and is a station on JR Kyushu's Misumi Line. The area around the station is residential.",
+   "quotes": [
+    "波多浦駅（はたうらえき）は、熊本県宇城市三角町波多（塩屋地区）にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
+    "駅周辺は住宅地である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "宇城地区",
+    "reading": null,
+    "term_en": "Uki area",
+    "ja": "宇城地区とは、宇土市、宇土郡、下益城郡を総称した呼び名である。",
+    "en": "The Uki area is the collective name for Uto and the surrounding areas.",
+    "quotes": [
+     "宇土市、宇土郡、下益城郡は、総称して「宇城地区」と呼ばれており、馴染み深いということで「宇城市」となった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "波多浦駅",
+    104738237
+   ],
+   [
+    "宇城市",
+    112228022
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9F%8E%E5%B8%82",
+    "revision": 112228022,
+    "revision_time": "2026-12-20T13:58:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政界",
+     "歴史 / 主な出来事",
+     "歴史 / 市名の由来"
+    ],
+    "qid": "Q782825",
+    "chars": 1596
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

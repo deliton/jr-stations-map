@@ -2,7 +2,7 @@
  "station_id": "Q4784373",
  "name_ja": "荒島駅",
  "town": "Q851114",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -270,5 +270,102 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "荒島駅",
+  "kana": "あらしまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "官設鉄道の延伸時に開設された駅",
+   "en": "Station opened when the government railway was extended",
+   "quotes": [
+    "1908年（明治41年）11月8日：官設鉄道安来駅 - 松江駅間延伸時に開設。旅客・貨物取扱開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅のある安来市は、古代より中海に面した天然の良港であった。江戸中期以降は安来湊が山陰地区の和鉄・和鋼を一手に取り扱う一大商都と成長した。",
+   "en": "Yasugi, where the station is located, has been a natural good harbor facing Nakaumi since ancient times. From the mid-Edo period onward, the local port grew into a major trading town that handled all of the San'in region's Japanese iron and Japanese steel.",
+   "quotes": [
+    "古代より中海（錦海）に面した天然の良港、安来の港はふるくは朝鮮半島との交易も盛んであり、『万葉集』では於保の浦、時代が下ると金ヶ浦、錦ヶ浦という名などで登場している。",
+    "しかし江戸中期より日本の商品経済が発展し北前船による交易が盛んになり、鉄資源を求めて奥出雲側に移動していった製鉄地帯ではそれまでの野だたら法から量産型の永代たたらへ移行すると、安来湊が重要港となり山陰地区の和鉄・和鋼を一手に取り扱う一大商都と成長した。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "たたら製鉄",
+    "reading": null,
+    "term_en": "Ancient iron smelting",
+    "ja": "たたら製鉄は、古代製鉄法と呼ばれる製鉄の方法である。",
+    "en": "Ancient iron smelting is an iron-making method known as the ancient iron-making method.",
+    "quotes": [
+     "たたら吹き（タタラ＝多多良、鈩、踏鞴、鞴韜）、たたら製鉄と呼ばれる古代製鉄法が盛んであった"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "安来鋼",
+    "reading": null,
+    "term_en": "Steel brand produced in Yasugi",
+    "ja": "安来鋼は、安来の地で生産された鋼のブランド名である。",
+    "en": "This is the brand name of steel produced in Yasugi.",
+    "quotes": [
+     "この地で生産された鋼は安来鋼というブランド名で株式会社プロテリアル（旧:日立金属株式会社）が製造を続けており、日本有数の鉄鋼開発拠点の一つとなっている。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "荒島駅",
+    110957592
+   ],
+   [
+    "安来市",
+    112224785
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "安来市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%9D%A5%E5%B8%82",
+    "revision": 112224785,
+    "revision_time": "2026-12-20T09:25:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%89%E6%9D%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q851114",
+    "chars": 2169
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "荒島駅は島根県安来市にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。駅周辺には荒島郵便局や安来市立荒島小学校などがある。",
+     "quotes": [
+      "荒島駅（あらしまえき）は、島根県安来市荒島町にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "荒島郵便局",
+      "安来市立荒島小学校"
+     ]
+    }
+   }
+  ]
+ }
 }

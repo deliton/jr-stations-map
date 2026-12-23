@@ -38,32 +38,17 @@ final class StationScreenUITests: XCTestCase {
     }
 
     @MainActor
-    func testLinesFromHereStepAlongTheLineAndOpenTheNextStation() throws {
+    func testTheBackButtonIsReadBeforeThePage() throws {
         let app = AppLaunch.app(route: "station/Q801046")
         app.launch()
         XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 15))
+        XCTAssertTrue(app.buttons["screen.back"].waitForExistence(timeout: 5))
+        XCTAssertEqual(app.buttons["screen.back.first"].label, app.buttons["screen.back"].label)
 
-        let line = "Q1195820-jr-west"
-        let toggle = app.buttons["station.line.\(line).toggle"]
-        for _ in 0..<6 where !(toggle.exists && toggle.isHittable) {
-            app.swipeUp()
-        }
-        toggle.tap()
-        let position = app.staticTexts["station.line.\(line).position"]
-        XCTAssertTrue(position.waitForExistence(timeout: 5))
-        XCTAssertTrue(position.label.hasPrefix("Stop 1 of"), position.label)
-        XCTAssertTrue(app.staticTexts["Start of line"].exists)
-        app.buttons["station.line.\(line).next"].tap()
-        XCTAssertTrue(position.label.hasPrefix("Stop 2 of"), position.label)
-        AppLaunch.attach(app, named: "JR Kyoto Line from Kyoto", to: self)
-
-        app.buttons["station.stop.Q1071821"].tap()
-        XCTAssertTrue(AppLaunch.element(in: app, "station.Q1071821").waitForExistence(timeout: 15))
-        XCTAssertTrue(app.staticTexts["Nishiōji Station"].exists)
-        AppLaunch.attach(app, named: "Nishioji station", to: self)
-
-        app.buttons["screen.back"].firstMatch.tap()
-        XCTAssertTrue(AppLaunch.element(in: app, "station.Q801046").waitForExistence(timeout: 10))
+        let either = NSPredicate(format: "identifier IN %@", ["screen.back.first", "station.Q801046", "screen.back"])
+        let read = app.descendants(matching: .any).matching(either).allElementsBoundByIndex.map(\.identifier)
+        XCTAssertEqual(read.first, "screen.back.first", "read in this order: \(read)")
+        XCTAssertTrue(read.contains("station.Q801046"))
     }
 
     @MainActor

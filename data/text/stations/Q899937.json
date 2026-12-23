@@ -2,7 +2,7 @@
  "station_id": "Q899937",
  "name_ja": "群馬八幡駅",
  "town": "Q336438",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -197,5 +197,108 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "群馬八幡駅",
+  "kana": "ぐんまやわたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "群馬八幡駅が置かれた地域は、高崎駅 - 横川駅間の官設鉄道が開通した当時、駅が設置されていなかった。地元住民が約20年にわたり駅設置運動を行った。",
+   "en": "The area where Gumma-Yawata Station stands had no station when the government railway between Takasaki Station and a station further along the line opened. Local residents campaigned for about 20 years to have a station built.",
+   "quotes": [
+    "高崎駅 - 横川駅間の官設鉄道が開通した当時、この地には駅が設置されていなかった。",
+    "地元住民が約20年にわたり熱心に駅設置運動を行い、さらに地元八幡村の当時の村長が土地を無償提供したことにより、1924年（大正13年）10月に群馬八幡駅が開業した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "群馬八幡駅は群馬県高崎市八幡町にあり、東日本旅客鉄道信越本線の駅である。駅の入口にはだるまのモニュメントが飾られている。",
+   "en": "Gumma-Yawata Station is in Yahata Town, Takasaki, Gunma Prefecture, and is a station on the JR East Shin'etsu Main Line. A daruma monument decorates the station entrance.",
+   "quotes": [
+    "群馬八幡駅（ぐんまやわたえき）は、群馬県高崎市八幡町にある、東日本旅客鉄道（JR東日本）信越本線の駅である。",
+    "駅の入口には「いってらっしゃい」「おかえりなさい」と書かれただるまのモニュメントが飾られている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "だるま市",
+    "reading": null,
+    "term_en": "daruma fair",
+    "ja": "少林山達磨寺で毎年1月に開催されるだるま市は、高崎だるまの製造・販売業者が多い少林山周辺の催しである。",
+    "en": "The daruma fair is held every January at a well-known temple and is an event in the area around that temple, where many manufacturers and sellers of Takasaki daruma dolls are located.",
+    "quotes": [
+     "少林山達磨寺は毎年1月に開催されるだるま市で知られ、少林山周辺には高崎だるまの製造・販売業者が多い。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "八幡工業団地",
+    "reading": null,
+    "term_en": "Yahata industrial park",
+    "ja": "八幡工業団地は群馬八幡駅の周辺に広がる工業団地であり、駅の利用客である従業員が働く場所である。",
+    "en": "Yahata Industrial Park is an industrial estate spreading around Gumma-Yawata Station, and is a place where employees, who are station users, work.",
+    "quotes": [
+     "利用客は付近の住宅地に住む住民か、駅周辺に広がる八幡工業団地の従業員が中心である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "群馬八幡駅",
+    111593808
+   ],
+   [
+    "高崎市",
+    111872959
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "高崎市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B4%8E%E5%B8%82",
+    "revision": 111872959,
+    "revision_time": "2026-11-23T05:33:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%AB%98%E5%B4%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 町村制施行当時の町村",
+     "歴史 / 沿革 / 町村制施行前",
+     "歴史 / 沿革 / 高崎町",
+     "歴史 / 沿革 / 高崎市",
+     "歴史 / 都市名の由来",
+     "歴史 / 高崎市と群馬県庁",
+     "歴史 / 「平成の大合併」について （2000年代）"
+    ],
+    "qid": "Q336438",
+    "chars": 6140
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "開業までの経緯と八幡村の駅",
+     "quotes": [
+      "高崎駅 - 横川駅間の官設鉄道が開通した当時、この地には駅が設置されていなかった。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

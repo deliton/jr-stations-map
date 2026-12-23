@@ -2,7 +2,7 @@
  "station_id": "Q4790602",
  "name_ja": "有井駅",
  "town": "Q819672",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -143,5 +143,128 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "有井駅",
+  "kana": "ありいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "有井駅の周辺は、開設当初は南牟婁郡有井村に属していた。駅の北西には近畿大学工業高等専門学校があったが、2011年4月に名張市に移転した。",
+   "en": "The area around Arii Station belonged to Arii Village when the station opened. A technical college stood northwest of the station, but it moved to another city in April 2011.",
+   "quotes": [
+    "駅名の有井は有馬と井戸を合成した、開設当初所属していた南牟婁郡有井村の名前による。",
+    "以前当駅から北西に1km程進んだ所には近畿大学工業高等専門学校があったが、2011年4月に名張市に移転した。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "有井駅は三重県熊野市有馬町にあり、東海旅客鉄道（JR東海）紀勢本線の駅である。当駅は無人駅である。",
+   "en": "Arii Station is in a town in Kumano, Mie Prefecture, and is a station on the Kisei Main Line operated by JR Central. This station is an unstaffed station.",
+   "quotes": [
+    "有井駅（ありいえき）は、三重県熊野市有馬町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。",
+    "1983年（昭和58年）12月21日：無人駅化。荷物扱い廃止。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "紀勢本線",
+    "reading": null,
+    "term_en": "Kisei Main Line",
+    "ja": "紀勢本線は、有井駅が属する東海旅客鉄道（JR東海）の路線である。",
+    "en": "The Kisei Main Line is the JR Central line on which Arii Station lies.",
+    "quotes": [
+     "有井駅（ありいえき）は、三重県熊野市有馬町にある、東海旅客鉄道（JR東海）紀勢本線の駅である。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "七里御浜",
+    "reading": null,
+    "term_en": "",
+    "ja": "七里御浜は、当駅から徒歩5分程の所から鵜殿辺りまでの海岸の呼び名である。",
+    "en": "The name of the coastline from about a five-minute walk from this station to the area around Udono.",
+    "quotes": [
+     "海までは当駅から徒歩5分程の所にある。この近隣から鵜殿辺りまでの海岸は七里御浜と呼ばれ、色とりどりの御浜石のある自然海岸が美しいと言われているが、紀勢本線は若干内陸部を走っているため、車窓からその姿を見ることは出来ない。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "有井駅",
+    111835797
+   ],
+   [
+    "熊野市",
+    112224443
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "熊野市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%86%8A%E9%87%8E%E5%B8%82",
+    "revision": 112224443,
+    "revision_time": "2026-12-20T08:53:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%86%8A%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q819672",
+    "chars": 178
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "有井村の名を受け継ぐ駅の周辺",
+     "quotes": [
+      "駅名の有井は有馬と井戸を合成した、開設当初所属していた南牟婁郡有井村の名前による。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "有井村",
+     "text": "有井村は、駅名の由来となった南牟婁郡の村である。",
+     "quotes": [
+      "駅名の有井は有馬と井戸を合成した、開設当初所属していた南牟婁郡有井村の名前による。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "有馬町",
+     "en": "Arima Town"
+    }
+   },
+   {
+    "kind": "today",
+    "reason": "romanized name not from a source reading",
+    "item": "Arii Station is in Arima Town, Kumano City, Mie Prefecture. It is a station on the Kisei Main Line operated by JR Central. The station is unstaffed."
+   }
+  ]
+ },
+ "retranslated": 2
 }

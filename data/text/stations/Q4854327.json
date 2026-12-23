@@ -2,7 +2,7 @@
  "station_id": "Q4854327",
  "name_ja": "磐梯熱海駅",
  "town": "Q264206",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -270,5 +270,114 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "磐梯熱海駅",
+  "kana": "ばんだいあたみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "熱海駅から磐梯熱海駅への改称の歴史",
+   "en": "History of Atami Station's Renaming to Bandai-Atami Station",
+   "quotes": [
+    "1898年（明治31年）7月26日：岩越鉄道の熱海駅（あたみえき）として開業。",
+    "1965年（昭和40年）6月1日：磐梯熱海駅に改称。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "磐梯熱海駅は福島県郡山市熱海町にある、JR東日本磐越西線の駅である。駅のすぐ近くや南側の五百川沿いに磐梯熱海温泉の温泉街が広がっており、宿泊施設なども多い。",
+   "en": "Bandai-Atami Station is a JR East station on the Ban'etsu West Line in Kōriyama City, Fukushima Prefecture, in Atami Town. Right next to the station and along the Gohyakugawa River to the south, the Bandai-Atami Hot Spring resort area spreads out, with many accommodations and other facilities.",
+   "quotes": [
+    "磐梯熱海駅（ばんだいあたみえき）は、福島県郡山市熱海町熱海4丁目にある、東日本旅客鉄道（JR東日本）磐越西線の駅である。",
+    "1979年（昭和54年）6月：現駅舎に改築。",
+    "駅のすぐ近くや、南側の五百川沿いに磐梯熱海温泉の温泉街が広がっており、宿泊施設なども多い。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "郡衙",
+    "reading": null,
+    "term_en": "ancient district office",
+    "ja": "古代の律令制度の下で、郡の官人（郡司）が政務を執った役所のことである。",
+    "en": "In the ancient ritsuryo system, this was the government office where district governors carried out their administrative duties.",
+    "quotes": [
+     "ちなみに当時の古代律令制度の下で、郡の官人（郡司）が政務を執った役所のことを郡衙と言うが、「郡山」という現在の地名は、この郡衙が当地に置かれていたことに由来する。"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "安積開拓",
+    "reading": null,
+    "term_en": "national reclamation project",
+    "ja": "明治政府の方針で決まった国営事業で、原野を開発して失業士族を入植させようとしたものである。",
+    "en": "A national project decided on under the policy of the Meiji government, aiming to develop wasteland and settle unemployed former samurai on it.",
+    "quotes": [
+     "明治政府の士族授産と殖産興業の方針のもと決まった国営安積開拓事業は、もともと水利が悪かったこの地に、山を越えて猪苗代湖から疏水を開削して原野を開発し、封建制度の廃止により職を失った失業士族を入植させようというものであった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1979,
+   "quote": "1979年（昭和54年）6月：現駅舎に改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磐梯熱海駅",
+    109937768
+   ],
+   [
+    "郡山市",
+    112197194
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "郡山市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%83%A1%E5%B1%B1%E5%B8%82",
+    "revision": 112197194,
+    "revision_time": "2026-12-18T07:23:46Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%83%A1%E5%B1%B1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 現代 / 音楽都市・楽都郡山",
+     "歴史 / 現代 / 郡山市と県庁",
+     "歴史 / 年表（近代・現代）",
+     "歴史 / 行政区域変遷"
+    ],
+    "qid": "Q264206",
+    "chars": 3918
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅がある郡山市は、明治政府が原野の開墾に向いていると注目し、国費による開発事業の第一号として選んだ安積開拓で開けた地である。",
+     "quotes": [
+      "しかし、この原野が開墾に向いていると明治政府が注目し、1877年（明治10年）ごろから、明治政府の国費による開発事業の第一号として郡山が選ばれた。"
+     ]
+    }
+   }
+  ]
+ }
 }

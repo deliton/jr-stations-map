@@ -2,7 +2,7 @@
  "station_id": "Q7677017",
  "name_ja": "高城町駅",
  "town": "Q1349082",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -250,5 +250,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "高城町駅",
+  "kana": "たかぎまちえき"
+ },
+ "story": {
+  "title": {
+   "ja": "鉄道開業と仙石東北ラインの歴史",
+   "en": "Railway opening and the Sendai-Tohoku Line history",
+   "quotes": [
+    "1928年（昭和3年）4月10日：宮城電気鉄道の駅として開業。",
+    "2015年（平成27年）5月30日：当駅から陸前小野駅までの運行を再開。同時に松島駅への東北本線支線が開業し、接続線経由の仙石東北ラインの運行を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅は松島町市街地の中にある。1928年に宮城電気鉄道の駅として開業した。",
+   "en": "The station is in the middle of Matsushima town's urban area. It opened in 1928 as a station of the Miyagi Electric Railway.",
+   "quotes": [
+    "駅は松島町市街地の中にある。",
+    "1928年（昭和3年）4月10日：宮城電気鉄道の駅として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "駅は宮城県宮城郡松島町にあり、東日本旅客鉄道（JR東日本）の駅である。2015年から仙石東北ラインの列車が乗り入れる。",
+   "en": "The station is in Matsushima, Miyagi Prefecture, and is a station of JR East. Since 2015, trains of the Sengoku-Tohoku Line have run through it.",
+   "quotes": [
+    "高城町駅（たかぎまちえき）は、宮城県宮城郡松島町高城字元釜家（もとかまや）にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "2015年（平成27年）5月30日：当駅から陸前小野駅までの運行を再開。同時に松島駅への東北本線支線が開業し、接続線経由の仙石東北ラインの運行を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "高城町駅",
+    111576569
+   ],
+   [
+    "松島町",
+    112191796
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "松島町",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B3%B6%E7%94%BA",
+    "revision": 112191796,
+    "revision_time": "2026-12-17T20:33:11Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%BE%E5%B3%B6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷（市町村制施行以後）"
+    ],
+    "qid": "Q1349082",
+    "chars": 2419
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "term not in quote",
+    "item": {
+     "term": "仙石東北ライン",
+     "text": "接続線を経由して仙石線の石巻駅方面からの列車を東北本線に乗り入れ、仙台駅まで直通させる運行である。",
+     "quotes": [
+      "2011年（平成23年）の東日本大震災で不通となっていた当駅 - 陸前小野駅間の復旧工事の終了に時期をあわせて、当駅付近と東北本線松島駅付近の間に仙石線・東北本線接続線を設け、仙石線の石巻駅方面からの列車を東北本線に乗り入れ仙台駅まで直通させる計画が策定された。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "宮城電気鉄道",
+     "text": "1928年に高城町駅を開業させた、後に国有化された鉄道会社である。",
+     "quotes": [
+      "1928年（昭和3年）4月10日：宮城電気鉄道の駅として開業。",
+      "1944年（昭和19年）5月1日：宮城電気鉄道の国有化により、運輸通信省の駅となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

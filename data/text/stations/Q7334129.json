@@ -2,7 +2,7 @@
  "station_id": "Q7334129",
  "name_ja": "陸前稲井駅",
  "town": "Q270814",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -176,5 +176,63 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "陸前稲井駅",
+  "kana": "りくぜんいないえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "陸前稲井駅",
+    111954681
+   ],
+   [
+    "石巻市",
+    112191737
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "石巻市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%B3%E5%B7%BB%E5%B8%82",
+    "revision": 112191737,
+    "revision_time": "2026-12-17T20:24:54Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%9F%B3%E5%B7%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 先史・古代",
+     "歴史 / 中世・近世",
+     "歴史 / 中世・近世 / サン・ファン・バウティスタ号と石巻",
+     "歴史 / 中世・近世 / 若宮丸の漂流と日本人世界一周",
+     "歴史 / 近代 / 明治維新",
+     "歴史 / 近代 / 町制施行から戦時期まで",
+     "歴史 / 近代 / 戦時下における石巻"
+    ],
+    "qid": "Q270814",
+    "chars": 6164
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "no quote",
+    "item": {
+     "text": "日本の鉄道と北上川の舟運で栄えた石巻の歴史",
+     "quotes": [],
+     "source": ""
+    }
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "station_id": "Q5357483",
  "name_ja": "三股駅",
  "town": "Q769821",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -146,7 +146,7 @@
  ],
  "about": {
   "ja": "三股駅は、宮崎県三股町にある、九州旅客鉄道（JR九州）日豊本線の駅である。『みまたんえき』の愛称を持つ。",
-  "en": null,
+  "en": "Mimata Station is a station on the Nippō Main Line in Mimata, Miyazaki Prefecture, operated by JR Kyushu. It has a nickname in dialect.",
   "quotes": [
    "三股駅（みまたえき）は、宮崎県北諸県郡三股町大字樺山にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
    "『みまたんえき』（方言で「三股の駅」を意味する）の愛称を持つ。"
@@ -250,7 +250,7 @@
    "reading": null,
    "term_en": "Mimata Station nickname",
    "ja": "『みまたんえき』は、方言で「三股の駅」を意味する愛称である。",
-   "en": null,
+   "en": "The nickname is a dialect expression meaning \"Mimata Station.\"",
    "quotes": [
     "『みまたんえき』（方言で「三股の駅」を意味する）の愛称を持つ。"
    ],
@@ -277,5 +277,86 @@
    "item": "Mimatan Station is a nickname meaning 'Mimata Station' in local dialect."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三股駅",
+  "kana": "みまたえき"
+ },
+ "story": {
+  "title": null,
+  "intro": null,
+  "today": {
+   "ja": "三股駅は宮崎県北諸県郡三股町にある、JR九州日豊本線の駅である。",
+   "en": "Mimata Station is a station on the Nippō Main Line operated by JR Kyushu, in Mimata, Miyazaki Prefecture.",
+   "quotes": [
+    "三股駅（みまたえき）は、宮崎県北諸県郡三股町大字樺山にある、九州旅客鉄道（JR九州）日豊本線の駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）4月4日：駅舎の改築が完了。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三股駅",
+    110416084
+   ],
+   [
+    "三股町",
+    112228429
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "三股町",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%82%A1%E7%94%BA",
+    "revision": 112228429,
+    "revision_time": "2026-12-20T14:32:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%B8%89%E8%82%A1%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 平成の大合併"
+    ],
+    "qid": "Q769821",
+    "chars": 482
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "三股経由の線路を求めた地元運動",
+     "quotes": [
+      "当時の郡会議員宮田盛儀と岩切信一の2名が、三股村中心部を経由することが有利であると運動を行い、鉄道当局を説得し上京して関係者と直接面会して説明するなど、村民からの熱心な運動が行われた。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "1913年の日豊本線の測量では、都城駅から山之口駅への直行経路が選ばれていた。村民の運動により三股村中心部を経由する線路に決まり、1914年に開業した。",
+     "quotes": [
+      "1913年（大正2年）にこの地域で日豊本線の測量が行われた際には、都城駅から山之口駅へ直行する経路が選択され、途中では前目を経由するものとなっていた。",
+      "当時の郡会議員宮田盛儀と岩切信一の2名が、三股村中心部を経由することが有利であると運動を行い、鉄道当局を説得し上京して関係者と直接面会して説明するなど、村民からの熱心な運動が行われた。",
+      "この結果三股経由に線路を迂回させることが決定され、地元の林業会社と村で折半する形で土地購入費2,000円を負担した。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 1
 }

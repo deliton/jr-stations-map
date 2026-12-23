@@ -2,7 +2,7 @@
  "town_id": "Q3347196",
  "name_ja": "神田三崎町",
  "name_en": "Kanda-Misakichō",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -46,7 +46,9 @@
    "quotes": [
     "1860年（安政7年）2月、越後長岡藩牧野備前守上屋敷とその周辺が上知されて幕府の講武所が設けられた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   },
   {
    "ja": "1890年に陸軍練兵場跡地が三菱社に払い下げられ、跡地の開発が始められた。",
@@ -54,15 +56,19 @@
    "quotes": [
     "1890年（明治23年）3月に陸軍練兵場跡地2万2717坪（約7.6ヘクタール）は丸の内とともに三菱社に128万円（当時）で払い下げられ、跡地の開発が始められた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "陸軍練兵場跡地の払い下げ",
+   "title_en": "Sale of former army drill ground site"
   },
   {
    "ja": "1923年の関東大震災では当町域の被害が著しく、震度7と推定されている。",
-   "en": null,
+   "en": "In the 1923 Great Kanto Earthquake, damage in this town was severe, and the seismic intensity is estimated at 7.",
    "quotes": [
     "1923年（大正12年）9月1日に発生した関東大震災では当町域の被害は著しく、当町域の震度は震度7と推定されている。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "関東大震災の被害",
+   "title_en": "Damage from the Great Kanto Earthquake"
   }
  ],
  "dropped": [
@@ -112,5 +118,14 @@
    "item": "The 1923 Great Kantō Earthquake caused severe damage in this town area, and its seismic intensity is estimated at 7."
   }
  ],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "講武所の設置"
+  }
+ ],
+ "retranslated": 1
 }

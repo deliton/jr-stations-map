@@ -2,7 +2,7 @@
  "station_id": "Q7849892",
  "name_ja": "燕駅",
  "town": "Q571051",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -289,5 +289,132 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "燕駅",
+  "kana": "つばめえき"
+ },
+ "story": {
+  "title": {
+   "ja": "古くからの燕市の市街地",
+   "en": "Old Urban Area of Tsubame",
+   "quotes": [
+    "周辺は古くからの燕市の市街地。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "17世紀初頭から和釘の製造が奨励され、燕は金属加工業で発展した地域である。明治後期には銅器・鈩・煙管業界が盛況を極めた。",
+   "en": "From the early 17th century, the production of wrought nails was encouraged, and Tsubame developed as a metalworking region. In the late Meiji period, the copperware, ironworks and tobacco pipe industries flourished.",
+   "quotes": [
+    "17世紀初頭、毎年のように起こる風水害に疲弊した三条・燕地域の領民を救うため、三条城に在任していた出雲崎陣屋代官の大谷清兵衛が、江戸から和釘の鍛冶職人を招き、農民の副業として和釘製造を奨励した。",
+    "明治後期には銅器・鈩・煙管業界は盛況を極めた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "燕駅は新潟県燕市にあるJR東日本弥彦線の駅である。現在の駅舎は1968年3月5日に竣工した。2023年3月18日から終日無人化されている。",
+   "en": "Tsubame Station is a JR East station on the Yahiko Line in Tsubame, Niigata Prefecture. The current station building was completed on March 5, 1968. Since March 18, 2023, the station has been unstaffed all day.",
+   "quotes": [
+    "燕駅（つばめえき）は、新潟県燕市燕（本町）にある、東日本旅客鉄道（JR東日本）弥彦線の駅である。",
+    "1968年（昭和43年）3月5日：現在の駅舎が竣工し、完工式を挙行。",
+    "2023年（令和5年）",
+    "3月18日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "いちび",
+    "reading": null,
+    "term_en": "Regular market",
+    "ja": "3・8のつく日に中ノ口川沿いの商店街で開かれる定期市である。",
+    "en": "A regular market held on days with a 3 or 8 in the date, in the shopping street along a river.",
+    "quotes": [
+     "駅南側を流れる中ノ口川沿いには河川舟運で発達した商店街が広がり、3・8のつく日には定期市（いちび）が開かれるほか、2013年（平成25年）まではサンロード宮町商店街に全蓋式アーケードが架かっていた。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1968,
+   "quote": "1968年（昭和43年）3月5日：現在の駅舎が竣工し、完工式を挙行。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "燕駅",
+    111594556
+   ],
+   [
+    "燕市",
+    112197633
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "燕市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%87%95%E5%B8%82",
+    "revision": 112197633,
+    "revision_time": "2026-12-18T07:52:24Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%87%95%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表 / 飛鳥時代",
+     "歴史 / 年表 / 奈良時代",
+     "歴史 / 年表 / 平安時代",
+     "歴史 / 年表 / 鎌倉時代",
+     "歴史 / 年表 / 室町時代",
+     "歴史 / 年表 / 安土桃山時代",
+     "歴史 / 年表 / 江戸時代",
+     "歴史 / 年表 / 明治時代",
+     "歴史 / 年表 / 大正時代",
+     "歴史 / 年表 / 昭和時代",
+     "歴史 / 年表 / 平成時代",
+     "歴史 / 行政区域の変遷",
+     "経済 / 産業 / 燕市における金属加工業の歴史"
+    ],
+    "qid": "Q571051",
+    "chars": 3941
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "燕銅物",
+     "text": "銅製品を指す呼び名で、和釘とともに高い評価を受けてきた。",
+     "quotes": [
+      "銅製品は「燕銅物」と呼ばれ、もともと和釘とともに高い評価を受けており、明治後期には銅器・鈩・煙管業界は盛況を極めた。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "津",
+     "text": "古くは港を意味していた文字である。",
+     "quotes": [
+      "古くは「津波目」と表記され、「津」は港、「目」は中心地を意味していた。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ }
 }

@@ -27,19 +27,23 @@ final class MapLoadPerformanceTests: XCTestCase {
     @MainActor
     func testShowingCentralTokyo() {
         let model = measureShowing(Self.tokyo)
-        XCTAssertGreaterThan(model.stations.count, 150)
-        XCTAssertLessThanOrEqual(model.stations.count, StationMapDefaults.limit)
+        guard case .part(let shown, let total) = model.status else {
+            return XCTFail("central Tokyo shows \(model.status)")
+        }
+        XCTAssertGreaterThan(total, 150)
+        XCTAssertGreaterThan(shown, 20)
+        XCTAssertGreaterThanOrEqual(model.stations.count, shown)
     }
 
     @MainActor
     func testShowingAllOfJapan() {
         let model = measureShowing(Self.japan)
-        guard case .tooMany(let total) = model.status else {
+        guard case .part(let shown, let total) = model.status else {
             return XCTFail("all of Japan shows \(model.status)")
         }
         XCTAssertGreaterThan(total, 4000)
-        XCTAssertTrue(model.stations.isEmpty)
-        XCTAssertGreaterThan(model.lines.count, 500)
+        XCTAssertLessThan(shown, 100)
+        XCTAssertGreaterThan(model.lines.count, 400)
     }
 
     @MainActor

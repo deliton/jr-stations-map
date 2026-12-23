@@ -2,7 +2,7 @@
  "station_id": "Q7971497",
  "name_ja": "鷲別駅",
  "town": "Q428989",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -274,5 +274,103 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鷲別駅",
+  "kana": "わしべつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "北海道炭礦鉄道の停留場から始まる駅",
+   "en": "Station That Began as a Colliery Railway Stop",
+   "quotes": [
+    "1901年（明治34年）12月1日：北海道炭礦鉄道の停留場（簡易駅）として開業。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鷲別は1870年に片倉家の第1陣が開拓を始めた地域である。駅は1901年に北海道炭礦鉄道の停留場として開業した。",
+   "en": "Washibetsu is an area where the first group of the Katakura family began development in 1870. The station opened in 1901 as a stop on a colliery railway.",
+   "quotes": [
+    "1870年（明治03年）：片倉家の第1陣として、黒澤源一郎友清・桐軍治・榛澤蔵松・杉山与一郎らによって鷲別の開拓がはじまる。",
+    "1901年（明治34年）12月1日：北海道炭礦鉄道の停留場（簡易駅）として開業。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鷲別駅は登別市にある北海道旅客鉄道室蘭本線の駅である。全ての普通列車と特急「すずらん」が停車する。",
+   "en": "Washibetsu Station is a station in Noboribetsu on the Muroran Main Line, operated by JR Hokkaido. All local trains and the Suzuran express stop here.",
+   "quotes": [
+    "鷲別駅（わしべつえき）は、北海道登別市鷲別町2丁目にある北海道旅客鉄道（JR北海道）室蘭本線の駅である。",
+    "全ての普通列車のほか、特急「すずらん」が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鷲別駅",
+    111901050
+   ],
+   [
+    "登別市",
+    112164056
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "登別市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%99%BB%E5%88%A5%E5%B8%82",
+    "revision": 112164056,
+    "revision_time": "2026-12-15T16:08:59Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%99%BB%E5%88%A5%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q428989",
+    "chars": 3449
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易駅",
+     "text": "停留場は資料で簡易駅とも書かれる。",
+     "quotes": [
+      "1901年（明治34年）12月1日：北海道炭礦鉄道の停留場（簡易駅）として開業。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "一般駅",
+     "text": "停車場は資料で一般駅とも書かれる。",
+     "quotes": [
+      "1903年（明治36年）4月21日：駅の位置を幌別寄りに約500 m移転し、停車場（一般駅）となる。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

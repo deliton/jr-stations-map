@@ -2,7 +2,7 @@
  "station_id": "Q771874",
  "name_ja": "小坂井駅",
  "town": "Q389495",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -219,7 +219,7 @@
   {
    "year": 1963,
    "ja": "国鉄が当駅に信号扱所を設置し、平井信号場を構内に統合する",
-   "en": "JNR sets up a signal box at this station and merges Hirai Signal Station into its premises",
+   "en": "JNR installs a signal operating point at this station and merges Hirai Signal Station into its premises",
    "quote": "1963年（昭和38年）12月17日：国鉄が当駅に信号扱所を設置して平井信号場を構内に統合。",
    "source": "S1"
   },
@@ -310,5 +310,85 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小坂井駅",
+  "kana": "こざかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "私鉄の駅から国鉄・JR東海の駅へ",
+   "en": "From a private railway station to a JNR and JR Central station",
+   "quotes": [
+    "1898年（明治31年）に、私鉄・豊川鉄道の駅として開設した。",
+    "1943年（昭和18年）の国有化を経て、1987年（昭和62年）の国鉄分割民営化に伴いJR東海に継承されて現在に至っている。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "小坂井駅は、愛知県豊川市にあるJR東海飯田線の駅である。IC乗車券サービスの対応駅の一つであり、TOICAなどのICカードが利用できる。",
+   "en": "Kozakai Station is a JR Central Iida Line station in Toyokawa, Aichi Prefecture. It is one of the stations that support the IC ticket service, so IC cards such as TOICA can be used.",
+   "quotes": [
+    "小坂井駅（こざかいえき）は、愛知県豊川市小坂井町倉屋敷にある、東海旅客鉄道（JR東海）飯田線の駅である。",
+    "IC乗車券サービスの対応駅の一つであり、「TOICA」や相互利用が可能なその他ICカードの利用が可能である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2002,
+   "quote": "2002年（平成14年）2月19日：新駅舎完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小坂井駅",
+    110037633
+   ],
+   [
+    "豊川市",
+    112200596
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "豊川市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E5%B7%9D%E5%B8%82",
+    "revision": 112200596,
+    "revision_time": "2026-12-18T11:54:31Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%B1%8A%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表"
+    ],
+    "qid": "Q389495",
+    "chars": 2815
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "小坂井駅の周りは、1898年（明治31年）に豊川鉄道の途中駅として新設された後、1926年（大正15年）に愛知電気鉄道の豊橋線が到達し、2つの鉄道路線の乗換駅となった場所である。",
+     "quotes": [
+      "同鉄道線が1897年（明治30年）に豊川まで開通した際、当駅は開設されなかったが、1年後の1898年（明治31年）3月に途中駅として新設された。",
+      "また、1926年（大正15年）から1954年（昭和29年）までは、名鉄伊奈駅から当駅までを結ぶ名鉄小坂井支線が存在し、2つの鉄道路線の乗換駅となっていた。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

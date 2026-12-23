@@ -2,7 +2,7 @@
  "station_id": "Q7637171",
  "name_ja": "住吉駅",
  "town": "Q861262",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -125,7 +125,7 @@
  ],
  "about": {
   "ja": "住吉駅は、熊本県宇土市にある、九州旅客鉄道（JR九州）三角線の駅である。九州鉄道により現在の三角線が開通した当初から存在する駅である。",
-  "en": "Sumiyoshi Station is a station on the Misumi Line operated by JR Kyushu, in Uto, Kumamoto Prefecture. It has existed since the current Misumi Line first opened under a former railway company.",
+  "en": "Sumiyoshi Station is a station on the Misumi Line of JR Kyushu in Uto, Kumamoto Prefecture. It has existed since the current Misumi Line first opened under Kyushu Railway.",
   "quotes": [
    "住吉駅（すみよしえき）は、熊本県宇土市住吉町にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
    "九州鉄道により現在の三角線が開通した当初から存在する駅である。"
@@ -244,5 +244,79 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "住吉駅",
+  "kana": "すみよしえき"
+ },
+ "story": {
+  "title": {
+   "ja": "九州鉄道開通当初からの駅",
+   "en": "Station Open Since the Kyushu Railway's Early Days",
+   "quotes": [
+    "九州鉄道により現在の三角線が開通した当初から存在する駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "宇土市は中世に宇土城が築かれた地域である。近代に入っても商工業の中心であり続けた。",
+   "en": "Uto is an area where Uto Castle was built in medieval times. It remained a center of commerce and industry even after entering the modern era.",
+   "quotes": [
+    "中世宇土城は1048年に築城されたと考えられている。",
+    "近代に入ってからも九州商業銀行（肥後銀行の前身）や火力発電所・マッチ工場などが建設され、商工業の中心であり続けた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "住吉駅は、熊本県宇土市にある九州旅客鉄道（JR九州）三角線の駅である。周辺には田圃が広がっているが、国道沿いなどには住宅が点在する。",
+   "en": "Sumiyoshi Station is a station on the Misumi Line of JR Kyushu in Uto, Kumamoto Prefecture. Rice paddies spread around it, but houses are scattered along national routes and other roads.",
+   "quotes": [
+    "住吉駅（すみよしえき）は、熊本県宇土市住吉町にある、九州旅客鉄道（JR九州）三角線（あまくさみすみ線）の駅である。",
+    "周辺には田圃が広がっているが、国道沿いなどには住宅が点在する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "住吉駅 (熊本県)",
+    110266300
+   ],
+   [
+    "宇土市",
+    112228007
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "宇土市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E5%9C%9F%E5%B8%82",
+    "revision": 112228007,
+    "revision_time": "2026-12-20T13:57:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%AE%87%E5%9C%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 前史",
+     "歴史 / 宇土市発足以降",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q861262",
+    "chars": 1220
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

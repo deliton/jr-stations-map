@@ -2,7 +2,7 @@
  "station_id": "Q861532",
  "name_ja": "東大宮駅",
  "town": "Q11526458",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -282,5 +282,77 @@
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "東大宮駅",
+  "kana": "ひがしおおみやえき"
+ },
+ "story": {
+  "title": {
+   "ja": "砂村から東大宮駅の町へ",
+   "en": "From a former village to the area of Higashi-Ōmiya Station",
+   "quotes": [
+    "かつてこの一帯は江戸期より存在した武蔵国足立郡南部領の箕輪荘に属する砂村",
+    "町名は東大宮駅に由来。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "駅の周りはかつて砂村であり、1885年に日本鉄道第二区線が地内に敷設された。",
+   "en": "The area around the station was once a village, and in 1885 one of the Nippon Railway's lines was laid through its territory.",
+   "quotes": [
+    "かつてこの一帯は江戸期より存在した武蔵国足立郡南部領の箕輪荘に属する砂村",
+    "1885年（明治18年）7月16日：地内に日本鉄道第二区線（後の日本国有鉄道〈国鉄〉東北本線）が敷設され開業する。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "東大宮駅は埼玉県さいたま市見沼区にあるJR東日本の駅である。東北本線の線路を使う宇都宮線が乗り入れている。",
+   "en": "Higashi-Ōmiya Station is a JR East station in Minuma Ward, Saitama. The Utsunomiya Line runs into it using the tracks of the Tōhoku Main Line.",
+   "quotes": [
+    "東大宮駅（ひがしおおみやえき）は、埼玉県さいたま市見沼区東大宮四丁目にある、東日本旅客鉄道（JR東日本）の駅である。",
+    "当駅に乗り入れている路線は、線路名称上は東北本線であるが、運転系統上・旅客案内上は宇都宮線（または「宇都宮線（東北線）」）として案内される。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "東大宮駅",
+    112079784
+   ],
+   [
+    "東大宮 (さいたま市)",
+    107188035
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "東大宮 (さいたま市)",
+    "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%A4%A7%E5%AE%AE_%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29",
+    "revision": 107188035,
+    "revision_time": "2025-11-11T00:47:30Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E6%9D%B1%E5%A4%A7%E5%AE%AE+%28%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史"
+    ],
+    "qid": "Q11526458",
+    "chars": 2427
+   }
+  ],
+  "dropped": []
+ }
 }

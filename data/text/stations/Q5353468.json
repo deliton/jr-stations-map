@@ -2,7 +2,7 @@
  "station_id": "Q5353468",
  "name_ja": "磯原駅",
  "town": "Q838654",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -310,5 +310,85 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "磯原駅",
+  "kana": "いそはらえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "磯原駅は1897年に日本鉄道の駅として開業した。駅は北茨城市の中心駅であり、磯原温泉や野口雨情記念館の最寄駅である。",
+   "en": "Isohara Station opened in 1897 as a station on the Japan Railway Company line. The station is the central station of Kitaibaraki City and the nearest station to Isohara Hot Spring and a memorial hall for a local poet.",
+   "quotes": [
+    "1897年（明治30年）2月25日：日本鉄道の駅として 開業。",
+    "当駅は北茨城市の中心駅であり、磯原温泉、野口雨情記念館、二ツ島、花園渓谷の最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "磯原駅は茨城県北茨城市にあり、JR東日本常磐線の駅である。当駅は北茨城市の中心駅である。",
+   "en": "Isohara Station is in Kitaibaraki City, Ibaraki Prefecture, and is a station on the JR East Jōban Line. It is the central station of Kitaibaraki City.",
+   "quotes": [
+    "磯原駅（いそはらえき）は、茨城県北茨城市磯原町磯原にある、東日本旅客鉄道（JR東日本）常磐線の駅である。",
+    "当駅は北茨城市の中心駅であり、磯原温泉、野口雨情記念館、二ツ島、花園渓谷の最寄駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1997,
+   "quote": "11月1日：橋上駅舎供用開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "磯原駅",
+    111431202
+   ],
+   [
+    "北茨城市",
+    112044293
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北茨城市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E8%8C%A8%E5%9F%8E%E5%B8%82",
+    "revision": 112044293,
+    "revision_time": "2026-12-06T07:58:33Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E8%8C%A8%E5%9F%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 沿革"
+    ],
+    "qid": "Q838654",
+    "chars": 2505
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "駅周辺の整備と橋上駅舎",
+     "quotes": [
+      "1978年（昭和53年）10月：駅西土地区画整理事業起工。",
+      "1997年（平成9年）",
+      "10月：橋上駅舎竣工。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

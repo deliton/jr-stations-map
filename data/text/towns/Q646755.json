@@ -2,7 +2,7 @@
  "town_id": "Q646755",
  "name_ja": "館山市",
  "name_en": "Tateyama",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -61,14 +61,14 @@
   {
    "year": 1939,
    "ja": "館山市は、安房郡の館山北条町、那古町、船形町が合併して市制を施行し新設される。",
-   "en": "Tateyama City is newly established when Kitajō, Funakata and other towns merge and gain city status.",
+   "en": "Tateyama is newly established as a city when three towns merge and gain city status.",
    "quote": "1939年（昭和14年）11月3日 安房郡館山北条町、那古町、船形町が合併・市制施行し、館山市を新設（千葉県内では千葉市、銚子市、市川市、船橋市に次いで5番目の市制施行）。",
    "source": "S2"
   },
   {
    "year": 1954,
    "ja": "館山市は、安房郡の西岬村、富崎村、豊房村、神戸村、九重村、館野村を編入し、現在の市域となる。",
-   "en": "Tateyama City annexes Kōbe Village, Kokonoe Village and other villages, and takes its present area.",
+   "en": "Tateyama annexes Kokonoe Village and other villages and so forms its present city area.",
    "quote": "1954年（昭和29年）5月3日 安房郡西岬村、富崎村、豊房村、神戸村、九重村、館野村を編入。現在の市域となる。",
    "source": "S2"
   }
@@ -80,7 +80,9 @@
    "quotes": [
     "館山城の築城年代については諸説あるが、岡本城（南房総市）を居城としていた里見義頼が1580年（天正8年）頃に築城して城番を置き、義頼の後を継いだ里見義康が1588年（天正16年）から1590年（天正18年）にかけて改修したとされ、9万2000石の所領を治め、現在の館山地区に城下町が形成された（館山町も参照）。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "館山城と城下町の形成",
+   "title_en": "Formation of Tateyama Castle and its castle town"
   },
   {
    "ja": "館山市は1945年に、離島を除く日本では唯一、アメリカ軍による占領統治（軍政）が行われた。",
@@ -89,7 +91,9 @@
     "1945年（昭和20年）、那古地区川崎に空襲があり、館山港からアメリカ軍が上陸し、終戦を迎える。",
     "この際に一時的ながらも、離島を除く日本では唯一、アメリカ軍による占領統治（軍政）が行われた。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "1945年の軍政統治",
+   "title_en": "Military government rule in 1945"
   },
   {
    "ja": "館山市は古代の条里制の遺構がみられるなど、古代からの歴史を持つ。",
@@ -97,17 +101,30 @@
    "quotes": [
     "館山湾に面して広がっている館山低地（北条平野）に古代の条里制の遺構がみられるなど、古代からの歴史を持つ。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": "古代からの歴史",
+   "title_en": "History from ancient times"
   },
   {
    "ja": "館山市には、1620年に東条藩、1622年に安房勝山藩などが旧館山藩領に成立した。",
-   "en": "In 1620 another domain, and in 1622 the Awa-Katsuyama Domain and others, were established in the former Tateyama Domain territory.",
+   "en": "In 1620 a domain and in 1622 another domain, and others, were established in the former Tateyama domain territory of Tateyama City.",
    "quotes": [
     "旧館山藩領には、1620年（元和6年）に東条藩（1万石）、1622年（元和8年）に安房勝山藩（3万石）、1638年（寛永15年）に北条藩（1万石）と安房三枝藩（1万石）が成立している。"
    ],
-   "source": "S2"
+   "source": "S2",
+   "title_ja": null,
+   "title_en": null
   }
  ],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "titles_version": 2,
+ "titles_dropped": [
+  {
+   "kind": "titles",
+   "reason": "title not supported by its text",
+   "item": "江戸初期の藩の成立"
+  }
+ ],
+ "retranslated": 2
 }

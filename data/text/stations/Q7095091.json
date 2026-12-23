@@ -2,7 +2,7 @@
  "station_id": "Q7095091",
  "name_ja": "小奴可駅",
  "town": "Q857234",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -167,6 +167,88 @@
   }
  ],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Onuka Station is a station on the Geibi Line operated by JR West, located in Onuka, Tōjō Town, Shōbara, Hiroshima Prefecture. The station building is used by a taxi company as an office and garage."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "小奴可駅",
+  "kana": "おぬかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "三神線の終着から芸備線の途中駅へ",
+   "en": "From a line terminus to a mid-route station on the Geibi Line",
+   "quotes": [
+    "1935年（昭和10年）6月15日：国有鉄道三神線（当時）が東城駅から延伸し、その終着として開業。",
+    "1936年（昭和11年）10月10日：三神線が当駅から備後落合駅まで延伸し、備中神代 - 備後十日市（現・三次）間は全通。これに伴い途中駅となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "小奴可駅は1935年に国有鉄道三神線の終着として開業し、1936年の延伸により途中駅となる。開業時の所在地は広島県比婆郡小奴可村大字小奴可であった。",
+   "en": "Onuka Station opened in 1935 as the terminus of a national railway line, and became a mid-route station after the line was extended in 1936. When it opened, it was located in Onuka Village, Hiroshima Prefecture.",
+   "quotes": [
+    "1935年（昭和10年）6月15日：国有鉄道三神線（当時）が東城駅から延伸し、その終着として開業。",
+    "1936年（昭和11年）10月10日：三神線が当駅から備後落合駅まで延伸し、備中神代 - 備後十日市（現・三次）間は全通。これに伴い途中駅となる。",
+    "当時の所在地表示は広島県比婆郡小奴可村大字小奴可であった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "小奴可駅は西日本旅客鉄道芸備線の駅で、広島県庄原市東城町小奴可にある。駅舎は道後タクシーが事務所・車庫として使用している。",
+   "en": null,
+   "quotes": [
+    "小奴可駅（おぬかえき）は、広島県庄原市東城町小奴可にある、西日本旅客鉄道（JR西日本）芸備線の駅である。",
+    "道後タクシー（当駅の駅舎を事務所・車庫として使用）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小奴可駅",
+    112211346
+   ],
+   [
+    "庄原市",
+    112225163
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "庄原市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%84%E5%8E%9F%E5%B8%82",
+    "revision": 112225163,
+    "revision_time": "2026-12-20T09:53:40Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%84%E5%8E%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 合併前",
+     "歴史 / 合併後",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q857234",
+    "chars": 382
+   }
+  ],
+  "dropped": []
+ },
+ "retranslated": 2
 }

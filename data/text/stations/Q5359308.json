@@ -2,7 +2,7 @@
  "station_id": "Q5359308",
  "name_ja": "幸崎駅",
  "town": "Q199609",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -352,5 +352,124 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "幸崎駅",
+  "kana": "こうざきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "佐賀関鉄道と半農半漁ののどかな景色",
+   "en": "Half-Farming, Half-Fishing Scenery and a Former Local Railway",
+   "quotes": [
+    "半農半漁ののどかな景色が今も残るが、1990年代以降、公営住宅建設や住宅団地の造成が行われ、徐々に様相が変貌しつつある。",
+    "かつては佐賀関鉄道が接続していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅の周辺は、2005年に大分市と合併するまで旧佐賀関町の中心駅であった。かつては佐賀関鉄道が接続しており、佐賀関鉄道廃止後は旧佐賀関町唯一の鉄道駅であった。",
+   "en": "The area around this station was the central station of the former town until it merged with Ōita in 2005. A former local railway company once connected here, and after that railway closed, this station was the only railway station in the former town.",
+   "quotes": [
+    "2005年、大分市と合併するまで当駅が旧佐賀関町の中心駅で、佐賀関鉄道廃止後は旧佐賀関町唯一の鉄道駅であった。",
+    "かつては佐賀関鉄道が接続していた。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "幸崎駅は大分県大分市にある、JR九州日豊本線の駅である。周辺では半農半漁ののどかな景色が今も残るが、1990年代以降は公営住宅建設や住宅団地の造成が行われ、様相が変貌しつつある。",
+   "en": "Kōzaki Station is a JR Kyushu station on the Nippō Main Line in Ōita, Ōita Prefecture. The surroundings still keep a quiet scenery of part-farming, part-fishing life, but since the 1990s public housing construction and housing estate development have been carried out, and the area is gradually changing.",
+   "quotes": [
+    "大分県大分市大字本神崎にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "半農半漁ののどかな景色が今も残るが、1990年代以降、公営住宅建設や住宅団地の造成が行われ、徐々に様相が変貌しつつある。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "大分郡",
+    "reading": "おほきたのこほり",
+    "term_en": "ancient district name",
+    "ja": "古代に大分市周辺が呼ばれた郡の名である。",
+    "en": "The name of the district that covered the area around Ōita-shi in ancient times.",
+    "quotes": [
+     "古代には、現在の大分市周辺は大分郡（おほきたのこほり）と呼ばれ、"
+    ],
+    "source": "S2"
+   },
+   {
+    "term_ja": "神崎村",
+    "reading": "こうざきむら",
+    "term_en": "Kōzaki Village",
+    "ja": "1955年の旧佐賀関町成立前に、当駅の所在地域が呼ばれていた名称である。",
+    "en": "The name the area where this station stands was known by before the former town was established in 1955.",
+    "quotes": [
+     "ただし、当駅は1955年の旧佐賀関町成立前、神崎村（こうざきむら）と呼ばれていた地域に所在し、佐賀関港がある旧町中心部の佐賀関地区とは約9 km離れているため、駅周辺や沿線からはその様子をうかがうことはできない。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2009,
+   "quote": "2009年（平成21年）3月20日：新駅舎が開業し、新築記念式典が行われた。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "幸崎駅",
+    112106749
+   ],
+   [
+    "大分市",
+    112228313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大分市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E5%B8%82",
+    "revision": 112228313,
+    "revision_time": "2026-12-20T14:20:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%88%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代",
+     "歴史 / 市内の主な事件・事故・災害等",
+     "地域 / 歴史施設"
+    ],
+    "qid": "Q199609",
+    "chars": 2697
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "府内",
+     "text": "室町時代に大友氏の館の周辺に始まった城下町の名である。",
+     "quotes": [
+      "これが現在の大分市に連なる城下町のはじまりで、町の名を府内といった。"
+     ],
+     "source": "S2"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

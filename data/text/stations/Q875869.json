@@ -2,7 +2,7 @@
  "station_id": "Q875869",
  "name_ja": "今治駅",
  "town": "Q461020",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -263,5 +263,101 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "今治駅",
+  "kana": "いまばりえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "今治駅は市の中心部に立地している。駅の周りは、1889年に今治町が誕生し、1920年に市制施行で今治市となった地域である。",
+   "en": "Imabari Station is located in the center of the city. The area around the station is where Imabari Town was founded in 1889, and in 1920 it became Imabari with the start of municipal government.",
+   "quotes": [
+    "市の中心部に立地している他、島しょ部や市内各地を結ぶ路線バスや高速バスなどが発着するバス乗り場が立地している。",
+    "2月11日 - 今治町と日吉村が合併して市制施行、今治市となる。",
+    "1889年（明治22年）12月15日 - 市町村制の施行により今治町が誕生。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "今治駅は愛媛県今治市にある四国旅客鉄道（JR四国）予讃線の駅である。今治市の代表駅で、全旅客列車が停車する。",
+   "en": "Imabari Station is in Imabari, Ehime Prefecture, and is a station on the Yosan Line operated by JR Shikoku. It is the representative station of Imabari, and all passenger trains stop there.",
+   "quotes": [
+    "今治市北宝来町一丁目にある、四国旅客鉄道（JR四国）予讃線の駅である。",
+    "今治市の代表駅で、全旅客列車が停車する。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 1991,
+   "quote": "1991年（平成3年）：新駅舎が完成する。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "今治駅",
+    112059876
+   ],
+   [
+    "今治市",
+    112225806
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "今治市",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B2%BB%E5%B8%82",
+    "revision": 112225806,
+    "revision_time": "2026-12-20T10:44:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E4%BB%8A%E6%B2%BB%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 略史 / 藩政期",
+     "歴史 / 略史 / 今治町時代",
+     "歴史 / 略史 / 旧・今治市時代",
+     "歴史 / 略史 / 新市発足以降"
+    ],
+    "qid": "Q461020",
+    "chars": 6086
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "今治市の代表駅の歴史",
+     "quotes": [
+      "今治市の代表駅で、全旅客列車が停車する。"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "translation",
+    "reason": "English left out: title missing",
+    "item": {
+     "title": "Imabari Station",
+     "intro": "Imabari Station is located in the city center. The area around the station became the town of Imabari in 1889 and became Imabari City in 1920 when it gained city status.",
+     "today": "Imabari Station is a station on the Yosan Line of JR Shikoku in Imabari, Ehime Prefecture. It is the main station of Imabari City, and all passenger trains stop there.",
+     "glossary": [],
+     "romanized": []
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

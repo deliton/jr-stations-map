@@ -2,7 +2,7 @@
  "station_id": "Q871647",
  "name_ja": "三河塩津駅",
  "town": "Q694930",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -166,5 +166,93 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "三河塩津駅",
+  "kana": "みかわしおつえき"
+ },
+ "story": {
+  "title": {
+   "ja": "蒲郡競艇場の利用客を見込んで開業した駅",
+   "en": "Station opened to serve users of a boat racing venue",
+   "quotes": [
+    "蒲郡競艇場の利用客を見込んでJR化後に開業した請願駅である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": null,
+  "today": {
+   "ja": "三河塩津駅は愛知県蒲郡市竹谷町油井にあり、東海道本線の駅である。停車列車は普通列車と区間快速である。",
+   "en": "Mikawa-Shiotsu Station is in Gamagōri, Aichi Prefecture, and is a station on the Tōkaidō Main Line. The trains that stop here are local trains and section rapid trains.",
+   "quotes": [
+    "三河塩津駅（みかわしおつえき）は、愛知県蒲郡市竹谷町油井にある、東海旅客鉄道（JR東海）東海道本線の駅である。",
+    "停車列車は、普通列車と区間快速である。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "請願駅",
+    "reading": null,
+    "term_en": "Requested station",
+    "ja": "蒲郡市が駅設置を請願して開業した駅である。",
+    "en": "A station that opened after Gamagōri-shi requested its construction.",
+    "quotes": [
+     "1987年（昭和62年）8月：蒲郡市が駅設置を請願。",
+     "蒲郡競艇場の利用客を見込んでJR化後に開業した請願駅である。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "三河塩津駅",
+    109458922
+   ],
+   [
+    "蒲郡市",
+    112206606
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "蒲郡市",
+    "url": "https://ja.wikipedia.org/wiki/%E8%92%B2%E9%83%A1%E5%B8%82",
+    "revision": 112206606,
+    "revision_time": "2026-12-19T01:22:09Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E8%92%B2%E9%83%A1%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 概要",
+     "歴史 / 年表"
+    ],
+    "qid": "Q694930",
+    "chars": 3026
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "intro",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "当地は古くは西郡と呼ばれ、平安時代には藤原俊成が荘園を開発したと伝わる。江戸時代には蒲形に町ができ、西郡の町と呼ばれた。",
+     "quotes": [
+      "かつて西郡（にしのごおり）と称された蒲郡市に関する最も古い史料として、7世紀後半から8世紀の木簡に、方原（今の形原）、美養（今の三谷）の地名が見える。",
+      "江戸時代には蒲形に町ができ、西郡の町と呼ばれた。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

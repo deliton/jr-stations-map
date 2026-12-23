@@ -2,7 +2,7 @@
  "station_id": "Q1044085",
  "name_ja": "吉富駅",
  "town": "Q170421",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -216,6 +216,116 @@
  ],
  "places": [],
  "glossary": [],
- "dropped": [],
- "corrected": []
+ "dropped": [
+  {
+   "kind": "translation",
+   "reason": "romanized name not from a source reading",
+   "item": "Yagi District of Yagi Town, where the station is located, was the site of the ancient Tamba provincial capital and has long had close ties to the central government of the ritsuryō state."
+  }
+ ],
+ "corrected": [],
+ "kana": {
+  "name_ja": "吉富駅",
+  "kana": "よしとみえき"
+ },
+ "story": {
+  "title": {
+   "ja": "営業休止と再開を経た駅の歴史",
+   "en": "A station's history of suspension and reopening",
+   "quotes": [
+    "1941年（昭和16年）8月10日：営業休止。",
+    "1951年（昭和26年）10月1日：営業再開。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "駅がある八木町の八木地区は、古代に丹波国府が置かれ、古くから中央律令政府とつながりが深かった地域である。",
+   "en": null,
+   "quotes": [
+    "京都府南丹市八木町木原ヒジカ坪にある、西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+    "八木地区に丹波国府が置かれたり、今では地名となっている氷室があったりするなど古くから中央律令政府とつながりが深かった。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [
+   {
+    "term_ja": "主基田",
+    "reading": null,
+    "term_en": "Shuki-den",
+    "ja": "主基田は、大嘗祭の際に使われる神饌を収穫する斎田である。",
+    "en": null,
+    "quotes": [
+     "第126代天皇徳仁即位に伴う令和の大嘗祭の際に使われる神饌を収穫する斎田「主基田」に南丹市八木町氷所新東畑の水田が選ばれる。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "吉富駅 (京都府)",
+    110988253
+   ],
+   [
+    "南丹市",
+    112203657
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "南丹市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E4%B8%B9%E5%B8%82",
+    "revision": 112203657,
+    "revision_time": "2026-12-18T16:27:57Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8D%97%E4%B8%B9%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q170421",
+    "chars": 998
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "西日本旅客鉄道（JR西日本）山陰本線の駅で、嵯峨野線の愛称区間に含まれている。駅の周辺には国道9号や京都縦貫自動車道八木西ICがある。",
+     "quotes": [
+      "西日本旅客鉄道（JR西日本）山陰本線の駅である。",
+      "「嵯峨野線」の愛称区間に含まれている。",
+      "国道9号",
+      "京都縦貫自動車道八木西IC"
+     ]
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "romanized name not from a source reading",
+    "item": "Shuki-den is the sacred field where the rice used as divine offerings during the Daijōsai is harvested."
+   },
+   {
+    "kind": "intro",
+    "reason": "romanized name not from a source reading",
+    "item": "The station is in Yagi Town, in the Yagi area, which in ancient times was home to the Tamba provincial government office and has long had close ties to the central ritsuryō government."
+   }
+  ]
+ },
+ "retranslated": 2
 }

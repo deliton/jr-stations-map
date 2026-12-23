@@ -2,7 +2,7 @@
  "station_id": "Q7878258",
  "name_ja": "鵜飼駅",
  "town": "Q686775",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -177,5 +177,83 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鵜飼駅",
+  "kana": "うかいえき"
+ },
+ "story": {
+  "title": {
+   "ja": "両備軽便鉄道の鵜飼停留場として始まった駅",
+   "en": "The station began as the Ukai stop of a light railway.",
+   "quotes": [
+    "1914年（大正3年）7月21日：福塩線の前身である両備軽便鉄道開通時に鵜飼停留場として開設。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "鵜飼駅のある府中市では、1914年に両備軽便鉄道が府中町まで開業し、1927年に電化された。",
+   "en": "In Fuchū, where Ukai Station is, a light railway opens to Fuchū in 1914 and is electrified in 1927.",
+   "quotes": [
+    "1914年（大正3年）7月21日 : 両備軽便鉄道（現 : JR福塩線）・両備福山（1935年廃止） - 府中町（現 : 府中）間が開業。",
+    "1927年（昭和2年）6月25日 : 両備軽便鉄道・両備福山 - 府中町間が電化される（中国地方の国鉄線では初の電化）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": null,
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鵜飼駅 (広島県)",
+    112035174
+   ],
+   [
+    "府中市 (広島県)",
+    112225112
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "府中市 (広島県)",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%9C%E4%B8%AD%E5%B8%82_%28%E5%BA%83%E5%B3%B6%E7%9C%8C%29",
+    "revision": 112225112,
+    "revision_time": "2026-12-20T09:49:10Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%BA%9C%E4%B8%AD%E5%B8%82+%28%E5%BA%83%E5%B3%B6%E7%9C%8C%29&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 府中町成立前",
+     "歴史 / 市町村制施行以後",
+     "歴史 / 府中市成立後"
+    ],
+    "qid": "Q686775",
+    "chars": 2106
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "today",
+    "reason": "quote too short",
+    "item": {
+     "text": "鵜飼駅は広島県府中市鵜飼町にある、西日本旅客鉄道（JR西日本）福塩線の駅である。駅周辺では中国バスと府中ぐるっとバスが運行され、府中ぐるっとバスは40分間隔、平日・土曜のみ運行である。",
+     "quotes": [
+      "鵜飼駅（うかいえき）は、広島県府中市鵜飼町にある、西日本旅客鉄道（JR西日本）福塩線の駅。",
+      "中国バス",
+      "府中ぐるっとバス",
+      "40分間隔、平日・土曜のみ運行。"
+     ]
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

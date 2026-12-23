@@ -2,7 +2,7 @@
  "station_id": "Q11459562",
  "name_ja": "小塩江駅",
  "town": "Q819664",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -130,5 +130,105 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "小塩江駅",
+  "kana": "おしおええき"
+ },
+ "story": {
+  "title": {
+   "ja": "簡易委託駅から無人化、駅舎改築へ",
+   "en": "From Agency Station to Unstaffed, Building to Be Rebuilt",
+   "quotes": [
+    "1970年（昭和45年）10月1日：荷物の扱いを廃止。無人化。個人商店に乗車券発売を委託した簡易委託駅となる。",
+    "1996年（平成8年）：駅舎を改築。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "小塩江駅の周辺は、1954年に石川郡小塩江村が須賀川町などと新設合併して須賀川市となる前の、小塩江村の地域である。",
+   "en": "The area around Oshioe Station was once Oshioe Village, before it merged with Sukagawa Town and others in 1954 to form Sukagawa.",
+   "quotes": [
+    "1954年（昭和29年）3月、須賀川町は隣接する浜田村・西袋村・稲田村、そして石川郡小塩江村の4か村と新設合併し、市制を施行して須賀川市が誕生。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "小塩江駅は須賀川市にあるJR東日本水郡線の駅である。周辺には小塩江公民館や須賀川市立小塩江小学校などがある。",
+   "en": "Oshioe Station is a station on the Suigun Line operated by JR East in Sukagawa. Nearby are Oshioe Community Hall and Sukagawa Municipal Oshioe Elementary School.",
+   "quotes": [
+    "小塩江駅（おしおええき）は、福島県須賀川市塩田字小玉にある、東日本旅客鉄道（JR東日本）水郡線の駅である。",
+    "小塩江公民館",
+    "須賀川市立小塩江小学校"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "簡易委託駅",
+    "reading": null,
+    "term_en": "Agency station",
+    "ja": "個人商店に乗車券発売を委託した簡易委託駅である。",
+    "en": "A simple agency station, where a private shop is entrusted with selling boarding tickets.",
+    "quotes": [
+     "1970年（昭和45年）10月1日：荷物の扱いを廃止。無人化。個人商店に乗車券発売を委託した簡易委託駅となる。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 1996,
+   "quote": "1996年（平成8年）：駅舎を改築。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "小塩江駅",
+    111938623
+   ],
+   [
+    "須賀川市",
+    112197208
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "須賀川市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82",
+    "revision": 112197208,
+    "revision_time": "2026-12-18T07:24:34Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%A0%88%E8%B3%80%E5%B7%9D%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表",
+     "歴史 / 東日本大震災",
+     "歴史 / 行政区域の変遷"
+    ],
+    "qid": "Q819664",
+    "chars": 1344
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "translation",
+    "reason": "romanized name not from a source reading",
+    "item": {
+     "ja": "須賀川町",
+     "en": "Sukagawa"
+    }
+   }
+  ]
+ }
 }

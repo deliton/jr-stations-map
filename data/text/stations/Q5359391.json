@@ -2,7 +2,7 @@
  "station_id": "Q5359391",
  "name_ja": "牧駅",
  "town": "Q199609",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -149,5 +149,93 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "牧駅",
+  "kana": "まきえき"
+ },
+ "story": {
+  "title": {
+   "ja": "住民の新駅設置運動で開設された駅",
+   "en": "Station opened through a residents' campaign for a new station",
+   "quotes": [
+    "「沿線に居ながら最寄り駅まで2 kmは遠過ぎる」と言う住民の新駅設置運動によって当駅が開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "当駅が開業するまで、大分駅と高城駅の間は駅間距離が長く、大分近郊では長い区間であった。住民の新駅設置運動によって当駅が開設された。",
+   "en": "Until this station opened, the distance between Ōita Station and Takajō Station was long, one of the longest sections in the Ōita area. A residents' campaign for a new station led to the opening of this station.",
+   "quotes": [
+    "当駅が開業するまでは、大分駅 - 高城駅間は駅間距離が長く、大分近郊では長い区間であった。",
+    "「沿線に居ながら最寄り駅まで2 kmは遠過ぎる」と言う住民の新駅設置運動によって当駅が開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "大分県大分市にある、九州旅客鉄道（JR九州）日豊本線の駅である。すぐ南に大分鉄道事業部大分車両センターがあり、駅前まで乗り入れる路線はない。",
+   "en": "It is a station on the Nippō Main Line in Ōita, Ōita Prefecture, operated by JR Kyushu. Right to the south is a rolling stock depot of the company's railway division in Ōita, and no line runs into the area in front of the station.",
+   "quotes": [
+    "牧駅（まきえき）は、大分県大分市大字牧1番地にある、九州旅客鉄道（JR九州）日豊本線の駅である。",
+    "大分鉄道事業部大分車両センターがすぐ南にある。",
+    "駅の近くを大分バスの路線が通るが、駅前まで乗り入れる路線はない（後述）。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "牧駅 (大分県)",
+    111564008
+   ],
+   [
+    "大分市",
+    112228313
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大分市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%88%86%E5%B8%82",
+    "revision": 112228313,
+    "revision_time": "2026-12-20T14:20:28Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E5%88%86%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 戦後・現代",
+     "歴史 / 市内の主な事件・事故・災害等",
+     "地域 / 歴史施設"
+    ],
+    "qid": "Q199609",
+    "chars": 2697
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "building",
+    "reason": "quote is not about the station building",
+    "item": {
+     "year": 1993,
+     "quote": "12月1日：駅本屋の新築完工、業務委託化。"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

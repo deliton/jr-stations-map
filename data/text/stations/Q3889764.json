@@ -2,7 +2,7 @@
  "station_id": "Q3889764",
  "name_ja": "荒谷前駅",
  "town": "Q646766",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -200,5 +200,116 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "荒谷前駅",
+  "kana": "あらやまええき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "荒谷前駅の周りは、明治維新まで遠野南部氏の城下町として存続した遠野の一部である。駅は岩手軽便鉄道により1924年に開業し、その後国有化されて国鉄の駅となった。",
+   "en": "The area around Arayamae Station is part of Tono, which remained a castle town of the Tono lords until the Meiji Restoration. The station opened in 1924 on a local light railway company's line, which was later nationalized and became a JNR station.",
+   "quotes": [
+    "以後明治維新までの約240年間、遠野は遠野南部氏の城下町として存続した。",
+    "花巻 - 仙人峠間の762ミリメートル特殊狭軌の軽便鉄道を運営していた岩手軽便鉄道により、1924年（大正13年）12月16日に開業した。1936年（昭和11年）8月1日に国有化されて国鉄の駅となり、その後は国鉄標準の1,067ミリメートル軌間への改軌工事が進められた。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "荒谷前駅は岩手県遠野市宮守町上鱒沢にあるJR東日本釜石線の駅である。駅の周りには白山神社、国道283号、猿ヶ石川、荒谷館跡などがある。",
+   "en": "Arayamae Station is a JR East station on the Kamaishi Line in Tono, Iwate Prefecture. Nearby are Hakusan Shrine, National Route 283, a river, and the remains of a local manor house.",
+   "quotes": [
+    "荒谷前駅（あらやまええき）は、岩手県遠野市宮守町上鱒沢にある、東日本旅客鉄道（JR東日本）釜石線の駅である。",
+    "【駅周辺】\n白山神社\n国道283号\n猿ヶ石川\n荒谷館跡\n鞍迫（くらはさま）観音（福滝寺）"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "軽便鉄道",
+    "reading": null,
+    "term_en": "light railway",
+    "ja": "762ミリメートル特殊狭軌の軽便鉄道を運営していた岩手軽便鉄道により、駅は開業した。",
+    "en": "The station was opened by a light railway company that ran 762-millimeter special narrow-gauge track.",
+    "quotes": [
+     "花巻 - 仙人峠間の762ミリメートル特殊狭軌の軽便鉄道を運営していた岩手軽便鉄道により、1924年（大正13年）12月16日に開業した。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "改軌",
+    "reading": null,
+    "term_en": "gauge conversion",
+    "ja": "国鉄標準の1,067ミリメートル軌間への改軌工事が進められた。",
+    "en": "Work to convert the track to the 1,067-millimeter gauge used by JNR was carried out.",
+    "quotes": [
+     "1936年（昭和11年）8月1日に国有化されて国鉄の駅となり、その後は国鉄標準の1,067ミリメートル軌間への改軌工事が進められた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "拾戸",
+    "reading": "じゅうのへ",
+    "term_en": "Ten Households",
+    "ja": "遠野南部氏時代、遠野は拾戸とも呼ばれた。",
+    "en": "In the period of the Tōno lords, Tōno was also called Jūnohe.",
+    "quotes": [
+     "遠野南部氏時代、遠野は拾戸（じゅうのへ）とも呼ばれた。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "荒谷前駅",
+    111076691
+   ],
+   [
+    "遠野市",
+    112191656
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "遠野市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82",
+    "revision": 112191656,
+    "revision_time": "2026-12-17T20:13:45Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%81%A0%E9%87%8E%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 城下町としての遠野",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q646766",
+    "chars": 757
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "岩手軽便鉄道の開業と釜石線の改軌",
+     "quotes": [
+      "花巻 - 仙人峠間の762ミリメートル特殊狭軌の軽便鉄道を運営していた岩手軽便鉄道により、1924年（大正13年）12月16日に開業した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ },
+ "retranslated": 2
 }

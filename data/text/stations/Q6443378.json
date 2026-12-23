@@ -2,7 +2,7 @@
  "station_id": "Q6443378",
  "name_ja": "熊川駅",
  "town": "Q317813",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -202,5 +202,92 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "熊川駅",
+  "kana": "くまがわえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "熊川村は近世に旗本領と幕領が混在する相給地であった。熊川村名主石川家では幕末・明治初期に熊川分水を引き入れて酒造が行われた。",
+   "en": "Kumagawa Village was a mixed-holding area in the early modern period, where hatamoto and shogunal domains were both present. In the late Edo and early Meiji periods, the Ishikawa family, who served as village headmen of Kumagawa Village, brought in a water diversion channel and carried out sake brewing.",
+   "quotes": [
+    "江戸時代初期には両村とも旗本領と幕領の混在する相給地であったが、享保期には福生村がすべて幕領となったのに対し、熊川村は幕末に至るまで、旗本田沢氏領・長塩氏領と、幕領の相給地であった。",
+    "また、幕末・明治初期には熊川分水の引き入れにより、熊川村名主石川家でも酒造が行われるようになった（こちらも「多満自慢」の銘柄で現在も知られる）。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "熊川駅は東京都福生市にあるJR東日本五日市線の駅である。駅番号はJC 81で、八王子事業本部が管轄する。2015年4月1日から終日無人化されている。",
+   "en": "Kumagawa Station is a station on the Itsukaichi Line operated by JR East in Fussa, Tokyo. Its station number is JC 81, and it is managed by the Hachiōji Business Headquarters. Since April 1, 2015, the station has been unstaffed all day.",
+   "quotes": [
+    "熊川駅（くまがわえき）は、東京都福生市大字熊川にある、東日本旅客鉄道（JR東日本）五日市線の駅である。駅番号はJC 81。八王子事業本部管轄の駅。",
+    "2015年（平成27年）4月1日：終日無人化。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "熊川駅",
+    112153577
+   ],
+   [
+    "福生市",
+    111760851
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "福生市",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%9F%E5%B8%82",
+    "revision": 111760851,
+    "revision_time": "2026-11-14T02:59:27Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E7%A6%8F%E7%94%9F%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 年表（明治以降）"
+    ],
+    "qid": "Q317813",
+    "chars": 3014
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "五日市鉄道の開通と熊川村の停車場設置",
+     "quotes": [
+      "1925年（大正14年）4月、五日市鉄道の路線が熊川村を通過するに当たり、同社は福生村熊川村組合に対し、"
+     ],
+     "source": "S1"
+    }
+   },
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "承諾書",
+     "text": "承諾書は、五日市鉄道の路線通過に当たり福生村熊川村組合が提出した、約束事項を記した文書である。",
+     "quotes": [
+      "との承諾書を提出した。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

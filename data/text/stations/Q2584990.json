@@ -2,7 +2,7 @@
  "station_id": "Q2584990",
  "name_ja": "宇久井駅",
  "town": "Q1346730",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -196,5 +196,79 @@
  ],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "宇久井駅",
+  "kana": "うくいえき"
+ },
+ "story": {
+  "title": null,
+  "intro": {
+   "ja": "駅の周りは、東京や川崎を起点とするフェリーが寄港していた場所である。そのフェリーの発着は2005年のマリンエキスプレス京浜航路廃止を最後になくなった。",
+   "en": "The area around the station is where ferries from Tokyo and Kawasaki used to call. Those ferry services ended in 2005 with the discontinuation of the Keihin ferry route.",
+   "quotes": [
+    "岬の北端にはかつて那智勝浦フェリーターミナルがあり、東京や川崎を起点とするフェリーが寄港していたが、2005年のマリンエキスプレス京浜航路廃止を最後に発着がなくなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "当駅は那智勝浦町にあり、西日本旅客鉄道紀勢本線の駅である。ICカード「ICOCA」の利用が可能となる。",
+   "en": "The station is in Nachikatsuura and is a station on the Kisei Main Line operated by JR West. The IC card ICOCA can be used.",
+   "quotes": [
+    "宇久井駅（うくいえき）は、和歌山県東牟婁郡那智勝浦町大字宇久井（うぐい）にある、西日本旅客鉄道（JR西日本）紀勢本線（きのくに線）の駅である。",
+    "ICカード「ICOCA」の利用が可能となる。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": null,
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "宇久井駅",
+    109521882
+   ],
+   [
+    "那智勝浦町",
+    112204301
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "那智勝浦町",
+    "url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA",
+    "revision": 112204301,
+    "revision_time": "2026-12-18T17:48:48Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 行政の沿革",
+     "歴史 / 主な出来事"
+    ],
+    "qid": "Q1346730",
+    "chars": 764
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "title",
+    "reason": "text not supported by quote",
+    "item": {
+     "text": "宇久井半島の付け根に位置する駅の歴史",
+     "quotes": [
+      "当駅は陸繋島である宇久井半島の付け根に位置している。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

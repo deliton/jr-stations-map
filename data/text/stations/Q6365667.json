@@ -2,7 +2,7 @@
  "station_id": "Q6365667",
  "name_ja": "鹿沼駅",
  "town": "Q390792",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-22",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -180,5 +180,103 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "鹿沼駅",
+  "kana": "かぬまえき"
+ },
+ "story": {
+  "title": {
+   "ja": "木工の町として発展を始めた鹿沼",
+   "en": "Kanuma began to develop as a town of woodworking.",
+   "quotes": [
+    "「木工の町」として発展を始めた。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "鹿沼は城下町から宿場町として再び栄え始めた。1647年（正保4年）には日光例幣使街道の制度が整備され、鹿沼宿が設置される。",
+   "en": "Kanuma began to flourish again as a post town after its days as a castle town. In 1647 the system for the imperial messenger road to Nikkō was put in place, and a post town was established in Kanuma.",
+   "quotes": [
+    "城下町から宿場町として再び栄え始めた。",
+    "1647年（正保4年）、日光例幣使街道の制度が整備され、楡木宿、奈佐原宿とともに鹿沼宿が設置される。"
+   ],
+   "sources": [
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "鹿沼駅は栃木県鹿沼市にあり、JR東日本日光線の駅である。2014年に新駅舎の供用を開始した。",
+   "en": "Kanuma Station is in Kanuma, Tochigi Prefecture, and is a station on the Nikkō Line of JR East. In 2014 it opened its new station building.",
+   "quotes": [
+    "鹿沼駅（かぬまえき）は、栃木県鹿沼市上野町（うわのまち）にある、東日本旅客鉄道（JR東日本）日光線の駅である。",
+    "2014年（平成26年）",
+    "3月14日：新駅舎の供用を開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [],
+  "building": {
+   "year": 2014,
+   "quote": "3月14日：新駅舎の供用を開始。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "鹿沼駅",
+    111427502
+   ],
+   [
+    "鹿沼市",
+    112224246
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "鹿沼市",
+    "url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E6%B2%BC%E5%B8%82",
+    "revision": 112224246,
+    "revision_time": "2026-12-20T08:35:23Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E9%B9%BF%E6%B2%BC%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代・中世",
+     "歴史 / 近世",
+     "歴史 / 近代",
+     "歴史 / 現代"
+    ],
+    "qid": "Q390792",
+    "chars": 2047
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "相給支配",
+     "text": "一村を複数の領主が支配する形を指す。",
+     "quotes": [
+      "一村を複数の領主が支配する相給支配も多かった。"
+     ],
+     "source": "S2"
+    }
+   },
+   {
+    "kind": "title",
+    "reason": "place name not from a source",
+    "item": "Kanuma Begins to Grow as a Woodworking Town"
+   }
+  ]
+ },
+ "retranslated": 2
 }

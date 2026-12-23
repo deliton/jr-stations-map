@@ -2,7 +2,7 @@
  "station_id": "Q6202485",
  "name_ja": "神宮寺駅",
  "town": "Q695920",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -213,5 +213,110 @@
  "places": [],
  "glossary": [],
  "dropped": [],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "神宮寺駅",
+  "kana": "じんぐうじえき"
+ },
+ "story": {
+  "title": {
+   "ja": "駅の周りの歴史と市町村の沿革",
+   "en": "Station Area History and Municipal Changes",
+   "quotes": [
+    "1904年（明治37年）8月21日：官設鉄道（のちの日本国有鉄道）の駅として仙北郡神宮寺町に開業。",
+    "2005年（平成17年）3月22日 - 大曲市と仙北郡6町1村（神岡町・西仙北町・中仙町・協和町・南外村・仙北町・太田町）が合併し発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "intro": {
+   "ja": "神宮寺駅は1904年に官設鉄道の駅として仙北郡神宮寺町に開業である。駅の周りは2005年に大曲市と仙北郡の6町1村が合併して大仙市となった地域に含まれる。",
+   "en": "Jingūji Station opened in 1904 as a station on the government railway, in Jingūji Town. The area around the station is included in Daisen, which was formed in 2005 when Ōmagari City merged with six towns and one village.",
+   "quotes": [
+    "1904年（明治37年）8月21日：官設鉄道（のちの日本国有鉄道）の駅として仙北郡神宮寺町に開業。",
+    "2005年（平成17年）3月22日 - 大曲市と仙北郡6町1村（神岡町・西仙北町・中仙町・協和町・南外村・仙北町・太田町）が合併し発足。"
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "today": {
+   "ja": "神宮寺駅は秋田県大仙市にあり、東日本旅客鉄道（JR東日本）奥羽本線の駅である。2008年に完成した新駅舎が使われており、2024年10月1日からえきねっとQチケのサービスが始まっている。",
+   "en": "Jingūji Station is in Daisen, Akita Prefecture, and is a station on the Ōu Main Line operated by JR East. The new station building completed in 2008 is in use, and an electronic ticketing service has been available since October 1, 2024.",
+   "quotes": [
+    "神宮寺駅（じんぐうじえき）は、秋田県大仙市神宮寺本郷野にある、東日本旅客鉄道（JR東日本）奥羽本線の駅である。",
+    "6月30日：新駅舎が完成。",
+    "2024年（令和6年）10月1日：えきねっとQチケのサービスを開始。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "官設鉄道",
+    "reading": null,
+    "term_en": "government railway",
+    "ja": "官設鉄道は、のちの日本国有鉄道にあたる、国が設けた鉄道である。",
+    "en": "A government railway was a railway established by the state, which later became the Japanese National Railways (JNR).",
+    "quotes": [
+     "1904年（明治37年）8月21日：官設鉄道（のちの日本国有鉄道）の駅として仙北郡神宮寺町に開業。"
+    ],
+    "source": "S1"
+   }
+  ],
+  "building": {
+   "year": 2008,
+   "quote": "6月30日：新駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "神宮寺駅",
+    106609623
+   ],
+   [
+    "大仙市",
+    112196873
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "大仙市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E4%BB%99%E5%B8%82",
+    "revision": 112196873,
+    "revision_time": "2026-12-18T06:54:13Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%A4%A7%E4%BB%99%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q695920",
+    "chars": 275
+   }
+  ],
+  "dropped": [
+   {
+    "kind": "glossary",
+    "reason": "text not supported by quote",
+    "item": {
+     "term": "簡易委託化",
+     "text": "簡易委託化は、駅員を置かず駅の業務を外部に委託する形にすることである。",
+     "quotes": [
+      "1985年（昭和60年）3月14日：荷物の扱いを廃止。駅員無配置駅となり、簡易委託化。"
+     ],
+     "source": "S1"
+    }
+   }
+  ]
+ }
 }

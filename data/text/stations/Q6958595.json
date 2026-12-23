@@ -2,7 +2,7 @@
  "station_id": "Q6958595",
  "name_ja": "長坂駅",
  "town": "Q825272",
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "status": "ai",
  "model": "claude-haiku-5-5",
  "prompt_version": 8,
@@ -350,5 +350,109 @@
    }
   }
  ],
- "corrected": []
+ "corrected": [],
+ "kana": {
+  "name_ja": "長坂駅",
+  "kana": "ながさかえき"
+ },
+ "story": {
+  "title": {
+   "ja": "スイッチバック構造の駅と繭糸市場",
+   "en": "Switchback Station and Silk Cocoon Market",
+   "quotes": [
+    "開業時からスイッチバック構造を持つ駅であり",
+    "駅前には地元事業家による丸中繭糸市場と丸共繭糸市場が1932年（昭和7年）まで開設された。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "intro": {
+   "ja": "長坂駅の周りは、駅を拠点とした地域振興をねらって開設された場所である。開業後は駅前に繭糸市場が開かれ、近隣や長野県佐久からも繭が集まる場所となった。",
+   "en": "The area around Nagasaka Station was developed to promote regional growth centered on the station. After opening, a cocoon thread market was held in front of the station, and it became a place where cocoons were gathered from nearby areas and from Saku in Nagano Prefecture.",
+   "quotes": [
+    "長坂駅開設にあたっての地元のねらいは駅を拠点とした地域振興だった。",
+    "長坂の取り引き値は高値だという評判から、近隣はもとより遠くは長野県佐久からも繭が集まり、市場への人々によって駅前の商店街も活況を呈することとなった。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "today": {
+   "ja": "長坂駅は山梨県北杜市長坂町にある、東日本旅客鉄道中央本線の駅である。現在は普通列車のみが停車しており、旧折り返し線の一部のレールが保守用車の留置に使用されている。",
+   "en": "Nagasaka Station is a JR East station on the Chūō Main Line, located in Nagasaka Town, Hokuto, Yamanashi Prefecture. Currently only local trains stop here, and part of the rails of the former turnback track is used to store maintenance vehicles.",
+   "quotes": [
+    "山梨県北杜市長坂町長坂上条にある、東日本旅客鉄道（JR東日本）中央本線の駅である。",
+    "現在、レールは旧折り返し線と旧駅構内本線寄りの一部に残り、保守用車の留置に使用されている。",
+    "現在は普通列車のみが停車している。"
+   ],
+   "sources": [
+    "S1"
+   ]
+  },
+  "glossary": [
+   {
+    "term_ja": "予備給水所",
+    "reading": null,
+    "term_en": "Backup water station",
+    "ja": "日野春給水所の渇水の場合などに使用しうる、機関車への給水の役割を果たした所である。",
+    "en": "A station that supplied water to locomotives and could be used in cases such as drought at the Hinoharu water station.",
+    "quotes": [
+     "長坂駅構内に官舎飲用水の余りを揚水する水槽を設置し、下り列車停止位置付近に設けた給水柱により、日野春給水所渇水の場合などに使用しうる予備給水所としての役割を果たしていた。"
+    ],
+    "source": "S1"
+   },
+   {
+    "term_ja": "信玄公旗掛松事件",
+    "reading": null,
+    "term_en": "",
+    "ja": "中央本線の開通時に起こった、日本で初めての公害訴訟となる事件である。",
+    "en": "The first pollution lawsuit in Japan, which occurred when the Chūō Main Line opened.",
+    "quotes": [
+     "明治の終わりに中央本線が開通した。その際日本で初めての公害訴訟となる、信玄公旗掛松事件が起こった。"
+    ],
+    "source": "S2"
+   }
+  ],
+  "building": {
+   "year": 1986,
+   "quote": "1986年（昭和61年）3月15日：現駅舎が完成。",
+   "source": "S1"
+  },
+  "version": 2,
+  "model": "claude-haiku-5-5",
+  "revisions": [
+   [
+    "長坂駅",
+    109367071
+   ],
+   [
+    "北杜市",
+    112163799
+   ]
+  ],
+  "extra_sources": [
+   {
+    "id": "S2",
+    "site": "ja.wikipedia.org",
+    "title": "北杜市",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%9C%E5%B8%82",
+    "revision": 112163799,
+    "revision_time": "2026-12-15T15:38:12Z",
+    "history_url": "https://ja.wikipedia.org/w/index.php?title=%E5%8C%97%E6%9D%9C%E5%B8%82&action=history",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+    "sections": [
+     "歴史 / 古代",
+     "歴史 / 中世",
+     "歴史 / 近代",
+     "歴史 / 現代",
+     "歴史 / 沿革"
+    ],
+    "qid": "Q825272",
+    "chars": 1113
+   }
+  ],
+  "dropped": []
+ }
 }
