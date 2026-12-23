@@ -171,7 +171,7 @@ The comparison is against exactly the code the pull request merges into. The bas
 
 ## Build and simulator
 
-`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), boots it when the build has finished, and runs the tests on that simulator instead of on a parallel-testing clone. The first boot of a simulator on a fresh runner starts hundreds of processes: with the boot in the background, the same build took 345 s instead of 80 s on 22 December, and build plus boot 345 s instead of 171 s. The UI modes build the `JRStationsMapUITests` scheme, which holds the app and the UI tests; the unit mode builds the `JRStationsMap` scheme with every target, so warnings and dead code are still checked everywhere. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
+`scripts/quality/xcode.sh` builds with `build-for-testing` and then runs `test-without-building`, so the log shows how long each phase took, and prints Xcode's build timing summary after the build. It picks the simulator by name on the newest iOS runtime (`scripts/quality/simulator.py`), or on the iOS version in `SIMULATOR_OS` when it is set (`18.5`, or `18` for the newest 18), prints which one it runs, boots it when the build has finished, and runs the tests on that simulator instead of on a parallel-testing clone. The first boot of a simulator on a fresh runner starts hundreds of processes: with the boot in the background, the same build took 345 s instead of 80 s on 22 December, and build plus boot 345 s instead of 171 s. The UI modes build the `JRStationsMapUITests` scheme, which holds the app and the UI tests; the unit mode builds the `JRStationsMap` scheme with every target, so warnings and dead code are still checked everywhere. Swift packages are kept in `build/SourcePackages` and cached between runs under a key made from the package references in the Xcode project.
 
 ## On main and every night
 
@@ -184,6 +184,7 @@ flowchart TD
     L --> S
     N[every day 18:00 UTC, 03:00 JST, or by hand] --> Q2[Quality workflow, full UI suite]
     N --> M[UI suite on iPhone 16, iPhone 16 Pro Max, iPhone SE 3rd generation]
+    N --> O[UI suite once on iOS 18.5, the oldest iOS on the runners that the app supports]
     M --> R[each device runs the suite up to 3 times and stops at the first failure]
     R --> F[a test that fails once in three runs shows up as flaky]
 ```

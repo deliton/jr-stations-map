@@ -47,3 +47,24 @@ jobs:
           path: build/ui.xcresult
           if-no-files-found: ignore
           retention-days: 14
+
+  ui-oldest:
+    name: UI tests on iOS 18.5
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - name: Select Xcode
+        run: sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app"
+      - name: Run the full UI suite once
+        env:
+          SIMULATOR_OS: "18.5"
+        run: scripts/quality/xcode.sh ui-full build/ui.xcresult
+      - name: Upload test results
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: nightly-ui-ios-18
+          path: build/ui.xcresult
+          if-no-files-found: ignore
+          retention-days: 14
