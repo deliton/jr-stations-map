@@ -4,8 +4,10 @@ import java.io.File
 import kotlinx.coroutines.test.runTest
 import net.sakurabit.japanstationmap.core.data.Coordinate
 import net.sakurabit.japanstationmap.core.data.LocalizedText
+import net.sakurabit.japanstationmap.core.data.PinLayer
 import net.sakurabit.japanstationmap.core.data.PlaceDetail
 import net.sakurabit.japanstationmap.core.data.PlaceStation
+import net.sakurabit.japanstationmap.core.data.StationArea
 import net.sakurabit.japanstationmap.core.data.StationDetail
 import net.sakurabit.japanstationmap.core.data.StationLibrary
 import net.sakurabit.japanstationmap.core.data.StationSample
@@ -28,24 +30,14 @@ class PlaceFactsTest {
     private val walk = PlaceStation(StationSample.kyotoSummary, walkMinutes = 15)
 
     @Test
-    fun categoriesReadInBothLanguages() {
-        val names = mapOf(
-            "temple" to LocalizedText("寺院", "Temple"),
-            "shrine" to LocalizedText("神社", "Shrine"),
-            "museum" to LocalizedText("博物館", "Museum"),
-            "castle" to LocalizedText("城", "Castle"),
-            "food" to LocalizedText("グルメ", "Food"),
-            "view" to LocalizedText("展望", "Viewpoint"),
-            "garden" to LocalizedText("庭園", "Garden"),
-            "park" to LocalizedText("公園", "Park"),
-            "nature" to LocalizedText("自然", "Nature"),
-            "onsen" to LocalizedText("温泉", "Onsen"),
-            "leisure" to LocalizedText("レジャー", "Leisure"),
-            "roadside" to LocalizedText("道の駅", "Roadside station"),
-            "historic" to LocalizedText("史跡", "Historic site"),
-            "other" to LocalizedText("スポット", "Place")
-        )
-        for ((data, name) in names) assertEquals(name, PlaceFacts.category(data))
+    fun everyCategoryInTheDatabaseHasANameInBothLanguages() = runTest {
+        val library = StationLibrary(File(checkNotNull(System.getProperty("jr.database"))))
+        val japan = StationArea(20.0, 46.0, 122.0, 154.0)
+        val used = PinLayer.entries.flatMap { library.mapPlaces(it, japan, Int.MAX_VALUE) }.map { it.category }.toSet()
+        assertEquals(used, PlaceFacts.categories.keys)
+        assertEquals(used.size, PlaceFacts.categories.values.map { it.japanese }.toSet().size)
+        assertEquals(LocalizedText("道の駅", "Roadside station"), PlaceFacts.category("roadside"))
+        assertEquals(LocalizedText("スポット", "Place"), PlaceFacts.category("other"))
     }
 
     @Test
