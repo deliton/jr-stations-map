@@ -18,6 +18,11 @@ These rules apply to every agent and person who changes this repository. The ful
 - Merge `main` into a branch only when the pull request conflicts with it, or needs something that is only on `main`. A pull request without a conflict keeps its green checks when another one is merged, and the run on `main` checks the two together.
 - Do not remove and re-add labels to get checks to run. A workflow that commits to a PR branch starts the checks itself (see "Runs that are replaced, not waited for" in [docs/quality-pipeline.md](docs/quality-pipeline.md)). If checks are missing on the newest commit, re-run the last Quality run or push.
 
+## Which checks run
+
+- `quality/areas.json` says which checks a file can affect, and a check runs only when it is affected. An unknown path runs everything.
+- A new folder, or a build or test that starts to read a file from another folder, comes with its line in `quality/areas.json`. Never take a path out of an area to get a pull request green.
+
 ## Code
 
 - No code comments, in Swift, Kotlin, scripts or workflows. Explanations go in the PR description or in `docs/`.

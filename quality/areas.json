@@ -1,0 +1,71 @@
+{
+  "areas": {
+    "ios": [
+      ".github/workflows/quality.yml",
+      "apps/ios/**",
+      "data/**",
+      "database/**",
+      "fonts/**",
+      "quality/areas.json",
+      "quality/config.json",
+      "quality/e2e-map.json",
+      "scripts/data/schema.sql",
+      "scripts/quality/areas.py",
+      "scripts/quality/base_coverage.sh",
+      "scripts/quality/coverage_gate.py",
+      "scripts/quality/e2e_select.py",
+      "scripts/quality/evidence.py",
+      "scripts/quality/simulator.py",
+      "scripts/quality/xcode.sh"
+    ],
+    "android": [
+      ".github/workflows/android.yml",
+      ".github/workflows/quality.yml",
+      "apps/android/**",
+      "apps/ios/JRStationsMap/Assets.xcassets/**",
+      "apps/ios/JRStationsMap/Localization/**",
+      "apps/ios/JRStationsMap/Resources/Fonts/**",
+      "data/**",
+      "database/**",
+      "fonts/**",
+      "quality/areas.json",
+      "quality/config.json",
+      "scripts/data/schema.sql",
+      "scripts/quality/areas.py",
+      "scripts/quality/coverage_gate.py",
+      "scripts/quality/kotlin_comments.py",
+      "scripts/quality/kover_report.py",
+      "scripts/quality/requirements.txt",
+      "scripts/verify-android.sh"
+    ],
+    "code": [
+      ".github/workflows/quality.yml",
+      ".jscpd.json",
+      "apps/android/**",
+      "apps/ios/**",
+      "quality/areas.json",
+      "quality/config.json",
+      "scripts/quality/areas.py",
+      "scripts/quality/complexity.py",
+      "scripts/quality/requirements.txt"
+    ],
+    "scripts": [
+      ".github/workflows/**",
+      ".shellcheckrc",
+      "data/**",
+      "database/**",
+      "fonts/**",
+      "quality/**",
+      "ruff.toml",
+      "scripts/**"
+    ]
+  },
+  "common": [
+    "**/*.md",
+    "docs/**",
+    ".claude/**",
+    "LICENSE",
+    ".gitignore",
+    "apps/android/.gitignore"
+  ]
+}
