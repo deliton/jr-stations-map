@@ -18,10 +18,9 @@ class MapLook(private val phone: Phone) {
         val pins = phone.rest { inView("map.place.").filterValues { it.center.y in free } }
         val hub = phone.frame(KYOTO).center
         val dot = phone.frame(NISHIOJI).center
+        phone.until("ink where Kyoto stands") { ink(phone.picture(), hub) > 0.3f }
         val picture = phone.picture()
-        val ink = share(picture, around(hub, 14)) { it.isNear(0x0B, 0x12, 0x20) }
         val name = share(picture, around(dot + Offset(0f, 30 * phone.density), 20, 8)) { it.isNear(0, 0, 0, 70) }
-        assertTrue("ink of Kyoto $ink", ink > 0.3f)
         assertTrue("letters under Nishioji $name", name > 0.04f)
         assertTrue("no pin in view", pins.isNotEmpty())
         val warm = pins.mapValues { (_, frame) ->
@@ -29,6 +28,9 @@ class MapLook(private val phone: Phone) {
         }
         assertTrue("colour of the pins $warm", warm.values.all { it > 0.1f })
     }
+
+    private fun ink(picture: Bitmap, hub: Offset): Float =
+        share(picture, around(hub, 14)) { it.isNear(0x0B, 0x12, 0x20) }
 
     private fun around(center: Offset, wide: Int, tall: Int = wide): Rect {
         val reach = Offset(wide * phone.density, tall * phone.density)

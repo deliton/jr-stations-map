@@ -3,6 +3,7 @@ package net.sakurabit.japanstationmap.feature.map
 import android.app.AlertDialog
 import android.content.DialogInterface
 import android.provider.Settings
+import android.util.TypedValue
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
@@ -38,6 +39,7 @@ import net.sakurabit.japanstationmap.core.location.LocationModel
 import net.sakurabit.japanstationmap.core.location.LocationSource
 import net.sakurabit.japanstationmap.core.location.UserFix
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -288,6 +290,24 @@ class HomeScreenTest {
         assertNull(scene.locator.notice)
         val settings = shadowOf(rule.activity).nextStartedActivity.action
         assertTrue(settings in listOf(Settings.ACTION_LOCATION_SOURCE_SETTINGS, SETTINGS_OF_THE_APP))
+    }
+
+    @Test
+    fun theQuestionAboutTheLocationIsAsLightOrAsDarkAsTheApp() {
+        location.receive(LocationEvent.Access(LocationAccess.Denied))
+        home()
+        rule.onNodeWithTag("map.locate").performClick()
+        rule.waitForIdle()
+        assertTrue(isAlertLight())
+        isDark = true
+        rule.waitForIdle()
+        assertFalse(isAlertLight())
+    }
+
+    private fun isAlertLight(): Boolean {
+        val light = TypedValue()
+        ShadowAlertDialog.getLatestDialog().context.theme.resolveAttribute(android.R.attr.isLightTheme, light, true)
+        return light.data != 0
     }
 
     private companion object {
