@@ -5,11 +5,7 @@ import java.io.FileOutputStream
 import java.io.IOException
 import java.io.InputStream
 
-class StationFile(
-    private val directory: File,
-    private val version: String,
-    private val open: () -> InputStream,
-) {
+class StationFile(private val directory: File, private val version: String, private val open: () -> InputStream) {
     val installed: File = File(directory, "$NAME-$version.sqlite")
 
     @Synchronized

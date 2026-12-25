@@ -14,13 +14,12 @@ sealed interface Loadable<out Value : Any> {
     val value: Value? get() = null
 
     companion object {
-        suspend fun <Value : Any> from(load: suspend () -> Value?): Loadable<Value> =
-            try {
-                load()?.let { Loaded(it) } ?: Missing
-            } catch (cancellation: CancellationException) {
-                throw cancellation
-            } catch (_: Exception) {
-                Failed
-            }
+        suspend fun <Value : Any> from(load: suspend () -> Value?): Loadable<Value> = try {
+            load()?.let { Loaded(it) } ?: Missing
+        } catch (cancellation: CancellationException) {
+            throw cancellation
+        } catch (_: Exception) {
+            Failed
+        }
     }
 }

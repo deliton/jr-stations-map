@@ -58,12 +58,11 @@ internal class StationConnection(file: File) : AutoCloseable {
         }
     }
 
-    private inline fun <Value> failing(wrap: (String) -> StationDatabaseException, action: () -> Value): Value =
-        try {
-            action()
-        } catch (error: SQLiteException) {
-            throw wrap(error.message.orEmpty().substringAfter(MESSAGE_MARK))
-        }
+    private inline fun <Value> failing(wrap: (String) -> StationDatabaseException, action: () -> Value): Value = try {
+        action()
+    } catch (error: SQLiteException) {
+        throw wrap(error.message.orEmpty().substringAfter(MESSAGE_MARK))
+    }
 
     companion object {
         private const val MESSAGE_MARK = "message: "

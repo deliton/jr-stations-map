@@ -49,8 +49,7 @@ class StationLibrary(file: File, private val dispatcher: CoroutineDispatcher = D
 
     override fun close() = database.close()
 
-    private suspend fun <Value> cached(key: LibraryKey, load: () -> Value): Value =
-        reading { cache.value(key, load) }
+    private suspend fun <Value> cached(key: LibraryKey, load: () -> Value): Value = reading { cache.value(key, load) }
 
     private suspend fun <Value> reading(read: () -> Value): Value =
         mutex.withLock { withContext(dispatcher) { read() } }

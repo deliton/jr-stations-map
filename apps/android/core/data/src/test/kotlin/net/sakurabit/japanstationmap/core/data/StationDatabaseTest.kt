@@ -120,7 +120,12 @@ class StationConnectionTest {
 
     @Test
     fun nullTextReadsAsEmpty() {
-        assertEquals(listOf("", "Kyoto"), read { it.rows("SELECT NULL UNION ALL SELECT 'Kyoto'") { row -> row.text(0) } })
+        assertEquals(
+            listOf("", "Kyoto"),
+            read {
+                it.rows("SELECT NULL UNION ALL SELECT 'Kyoto'") { row -> row.text(0) }
+            }
+        )
     }
 
     @Test

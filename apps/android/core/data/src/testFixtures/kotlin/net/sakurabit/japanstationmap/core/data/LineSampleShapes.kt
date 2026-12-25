@@ -6,12 +6,12 @@ object LineSampleShapes {
         """NrBg{@fWke@td@cGfAwR?eUzFiF|FcQph@oBjCgFxCmk@vQwf@rW}IlB{FA_q@sIoRm@iVWk""",
         """SvDgG?sGyAk]oPkGcG}BcKf@ej@gAuX}CyPyIkQ}SwZcIkEaIMibBza@gf@b[cKRql@eFiE`""",
         """@wF`DoDnGcHhYcAjOvB~ZnBbGnJfOz@dGQbH}F~r@oCrG_HbG}JbCsHeBoe@sa@_^uOad@uE""",
-        """qIb@sJxDmb@h[_L~EgsAhC_IzAuThW^br@aA~S""",
+        """qIb@sJxDmb@h[_L~EgsAhC_IzAuThW^br@aA~S"""
     )
 
     val naraBorrowed = pieces(
         """}b`sEqo_|XzInDbm@fDhHtA`z@|r@|GfDnb@pLz\h^vGnC s|{rE}h}{Xnb@pLz\h^vGnCrL""",
-        """mAvWuO`k@yMve@cl@hG_E|KGz_@pO|H`H""",
+        """mAvWuO`k@yMve@cl@hG_E|KGz_@pO|H`H"""
     )
 
     val kyotoShape = pieces(
@@ -20,11 +20,11 @@ object LineSampleShapes {
         """c@de@dLpIjMbF~d@jKvFzChJpP~Hhi@hEjKzEpGvz@ft@r_Ana@|QlS`HnQnu@`sCrRtg@ji""",
         """@hkAjaCj_FfH|LdJnJrn@re@hcBhe@fiBty@pOdO`yApsBfkAduAfLfK`gAh`@jP|EtO`CxQ""",
         """Gtc@kIbd@Y`iArLpGxFnQfj@}KyWyA{KjOfd@_IaUz@iAf`@l|@uDwHmHqIqRsPeIcAsTlAs""",
-        """RsHcI}KyGw]{HgGys@Z{\`I{Ts@NxA|JS }~asEkfbzXf@nM|BxG~CtDnrAxd@lJn@mPeC""",
+        """RsHcI}KyGw]{HgGys@Z{\`I{Ts@NxA|JS }~asEkfbzXf@nM|BxG~CtDnrAxd@lJn@mPeC"""
     )
 
     val kyotoBorrowed = pieces(
-        """ybptEcmt{Xa@haAzC`}AlKdm@dHpVvz@llBrNlN""",
+        """ybptEcmt{Xa@haAzC`}AlKdm@dHpVvz@llBrNlN"""
     )
 
     val kansaiNetwork = pieces(
@@ -41,7 +41,7 @@ object LineSampleShapes {
         """Eck}{XmBqcAsd@s_AgfDelCwe@oQ aszrEsdwyXssAuAmOtOcY~lCpa@i|CbgDujDdE}`@}a@w`AxWdo@ w}_sEqc~xXN}{Khl@cuF m""",
         """q~rEkw~yXzt@dfD_Crk@_fE|iCuo@ncAuYtnApSdkJwFbkE }l`uEupg}XdsLbkLlmDvaFvFvqCi~AxvXhDtjDfq@dyBvz@tm@pnG|Mh""",
         """fAt`@tiAbpBphFhoF~fK`|HnpHznJbk@z_D~dAluBoLkf@ ocptEoyr{Xal@gfKa`AweF|NunB~nBg~A|Pob@eHodBykAeaCo\wi@iuC""",
-        """eqBgs@m_A wzxtE{~{|Xds@n~@qcEmlF suotEujw}XkxFlqLuTd|AnB`hG{\~aAnw@rnA {`irEso_|Xg}COk}BaXet@djAmc@iG""",
+        """eqBgs@m_A wzxtE{~{|Xds@n~@qcEmlF suotEujw}XkxFlqLuTd|AnB`hG{\~aAnw@rnA {`irEso_|Xg}COk}BaXet@djAmc@iG"""
     )
 
     private fun pieces(vararg chunks: String): List<String> = chunks.joinToString("").split(" ")

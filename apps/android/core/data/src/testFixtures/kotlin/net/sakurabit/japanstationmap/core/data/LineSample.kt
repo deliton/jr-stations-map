@@ -17,7 +17,7 @@ object LineSample {
     val nara = traced(
         LineProfile(naraLine, LineSampleStops.naraStops, symbol = "D", shape = LineSampleShapes.naraShape),
         LineSampleShapes.naraBorrowed,
-        network,
+        network
     )
 
     val kyoto = traced(
@@ -31,13 +31,13 @@ object LineSample {
                     sequence = 1,
                     line = tokaidoLine,
                     start = LocalizedText("京都駅", "Kyōto Station"),
-                    end = LocalizedText("大阪駅", "Ōsaka Station"),
-                ),
+                    end = LocalizedText("大阪駅", "Ōsaka Station")
+                )
             ),
-            shape = LineSampleShapes.kyotoShape,
+            shape = LineSampleShapes.kyotoShape
         ),
         LineSampleShapes.kyotoBorrowed,
-        network,
+        network
     )
 
     val tokaido = traced(
@@ -45,24 +45,26 @@ object LineSample {
             line = tokaidoLine,
             stops = LineSampleStops.tokaidoStops,
             symbol = "A",
-            covering = listOf(biwakoLine, kyotoLine, kobeLine),
-        ),
+            covering = listOf(biwakoLine, kyotoLine, kobeLine)
+        )
     )
 
     val suigun = traced(
         LineProfile(
             line = suigunLine,
             stops = LineSampleStops.suigunStops,
-            branchNames = mapOf(LineSampleStops.JUNCTION to LocalizedText("上菅谷駅", "Kami-Sugaya Station")),
-        ),
+            branchNames = mapOf(LineSampleStops.JUNCTION to LocalizedText("上菅谷駅", "Kami-Sugaya Station"))
+        )
     )
 
     fun traced(
         profile: LineProfile,
         borrowed: List<String> = emptyList(),
-        network: List<List<Coordinate>> = emptyList(),
+        network: List<List<Coordinate>> = emptyList()
     ): LineProfile {
-        val trace = LineTrace.plan(profile, TraceGeometry.pieces(profile.shape)) { _, _ -> TraceGeometry.pieces(borrowed) }
+        val trace = LineTrace.plan(profile, TraceGeometry.pieces(profile.shape)) { _, _ ->
+            TraceGeometry.pieces(borrowed)
+        }
         return profile.copy(trace = trace.copy(nearby = network))
     }
 
@@ -79,7 +81,7 @@ object LineSample {
                 LocalizedText("西日本旅客鉄道", "JR West")
             },
             towardStart = LocalizedText(startJapanese, startEnglish),
-            towardEnd = LocalizedText(endJapanese, endEnglish),
+            towardEnd = LocalizedText(endJapanese, endEnglish)
         )
     }
 }

@@ -45,6 +45,9 @@ Gradle downloads these when it builds the Android app. Their code is not in this
 | --- | --- |
 | [AndroidX and Jetpack Compose](https://developer.android.com/jetpack/androidx) | Apache License 2.0 |
 | [Kotlin](https://github.com/JetBrains/kotlin) and [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) | Apache License 2.0 |
+| [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | Apache License 2.0 |
+| [SQLite](https://sqlite.org/copyright.html), inside AndroidX SQLite | Public domain |
+| [ICU4J](https://github.com/unicode-org/icu), tests only | Unicode License v3 |
 | [MapLibre Native](https://github.com/maplibre/maplibre-native) | BSD 2-Clause |
 | [Robolectric](https://github.com/robolectric/robolectric), tests only | MIT |
 | [Roborazzi](https://github.com/takahirom/roborazzi), tests only | Apache License 2.0 |

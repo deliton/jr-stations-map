@@ -26,17 +26,16 @@ data class TraceArea(val south: Double, val north: Double, val west: Double, val
     companion object {
         private const val SMALLEST_SPAN = 1e-6
 
-        fun of(points: List<Coordinate>): TraceArea? =
-            if (points.isEmpty()) {
-                null
-            } else {
-                TraceArea(
-                    south = points.minOf { it.latitude },
-                    north = points.maxOf { it.latitude },
-                    west = points.minOf { it.longitude },
-                    east = points.maxOf { it.longitude },
-                )
-            }
+        fun of(points: List<Coordinate>): TraceArea? = if (points.isEmpty()) {
+            null
+        } else {
+            TraceArea(
+                south = points.minOf { it.latitude },
+                north = points.maxOf { it.latitude },
+                west = points.minOf { it.longitude },
+                east = points.maxOf { it.longitude }
+            )
+        }
     }
 }
 
@@ -46,7 +45,7 @@ data class TraceFrame(val area: TraceArea, val size: PlaneSize) {
     val scale: Double
         get() = min(
             max(size.width - INSET * 2, 1.0) / area.spanX,
-            (size.height - INSET * 2) / area.spanY,
+            (size.height - INSET * 2) / area.spanY
         )
 
     val visible: TraceArea
@@ -58,7 +57,7 @@ data class TraceFrame(val area: TraceArea, val size: PlaneSize) {
                 south = center.latitude - latitude,
                 north = center.latitude + latitude,
                 west = center.longitude - longitude,
-                east = center.longitude + longitude,
+                east = center.longitude + longitude
             )
         }
 
@@ -66,7 +65,7 @@ data class TraceFrame(val area: TraceArea, val size: PlaneSize) {
         val center = area.center
         return PlanePoint(
             x = size.width / 2 + (coordinate.longitude - center.longitude) * area.widthScale * scale,
-            y = size.height / 2 - (coordinate.latitude - center.latitude) * scale,
+            y = size.height / 2 - (coordinate.latitude - center.latitude) * scale
         )
     }
 

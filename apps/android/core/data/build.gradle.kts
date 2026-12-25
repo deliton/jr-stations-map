@@ -29,7 +29,6 @@ val nameDatabaseVersion = tasks.register<NameDatabaseVersion>("nameDatabaseVersi
 android {
     namespace = "net.sakurabit.japanstationmap.core.data"
     testFixtures.enable = true
-    defaultConfig.testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 }
 
 androidComponents.onVariants { variant ->
@@ -42,7 +41,4 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     testImplementation(testFixtures(project(":core:data")))
     testImplementation(libs.icu4j)
-    androidTestImplementation(libs.androidx.test.junit)
-    androidTestImplementation("androidx.test:runner:1.7.0")
-    androidTestImplementation("androidx.test:core:1.7.0")
 }

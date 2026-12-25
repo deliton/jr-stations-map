@@ -20,24 +20,23 @@ data class LinePath(
     val colorHex: String?,
     val coordinates: List<Coordinate>,
     val lanes: List<LaneMark> = emptyList(),
-    val kind: LineKind = LineKind.Conventional,
+    val kind: LineKind = LineKind.Conventional
 )
 
 enum class LineDetail(val level: Int) {
     Overview(0),
     Close(10),
-    Near(14),
+    Near(14)
     ;
 
     companion object {
         const val OVERVIEW_SPAN = 1.0
         const val NEAR_SPAN = 0.2
 
-        fun fitting(region: MapRegion): LineDetail =
-            when {
-                region.latitudeSpan <= NEAR_SPAN -> Near
-                region.latitudeSpan <= OVERVIEW_SPAN -> Close
-                else -> Overview
-            }
+        fun fitting(region: MapRegion): LineDetail = when {
+            region.latitudeSpan <= NEAR_SPAN -> Near
+            region.latitudeSpan <= OVERVIEW_SPAN -> Close
+            else -> Overview
+        }
     }
 }

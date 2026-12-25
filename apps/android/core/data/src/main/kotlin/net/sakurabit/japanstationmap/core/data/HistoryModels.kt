@@ -11,7 +11,7 @@ data class TextSource(
     val historyUrl: String?,
     val license: String,
     val licenseUrl: String?,
-    val notice: LocalizedText,
+    val notice: LocalizedText
 )
 
 data class TownHighlight(val title: LocalizedText? = null, val text: LocalizedText, val sourceId: String)
@@ -21,7 +21,7 @@ data class TownHistory(
     val name: LocalizedText,
     val events: List<HistoryEvent>,
     val highlights: List<TownHighlight>,
-    val sources: List<TextSource>,
+    val sources: List<TextSource>
 )
 
 data class StationStory(val title: LocalizedText?, val intro: LocalizedText?, val today: LocalizedText?) {
@@ -36,7 +36,7 @@ data class StationHistory(
     val glossary: List<GlossaryEntry>,
     val sources: List<TextSource>,
     val town: TownHistory?,
-    val story: StationStory? = null,
+    val story: StationStory? = null
 ) {
     val isEmpty: Boolean
         get() = events.isEmpty() && glossary.isEmpty() && town == null && story == null

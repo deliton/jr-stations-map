@@ -7,7 +7,7 @@ internal class StationQueries(private val database: StationConnection) {
             schemaVersion = database.userVersion,
             fetchedOn = meta["fetched_on"],
             stationCount = count("SELECT COUNT(*) FROM station WHERE status = 'open' AND parent_id IS NULL"),
-            placeCount = count("SELECT COUNT(*) FROM place"),
+            placeCount = count("SELECT COUNT(*) FROM place")
         )
     }
 
@@ -24,7 +24,7 @@ internal class StationQueries(private val database: StationConnection) {
             operators = operators(id),
             lines = lines(id),
             otherLines = otherLines(id),
-            photos = photos("station", id),
+            photos = photos("station", id)
         )
     }
 
@@ -38,7 +38,7 @@ internal class StationQueries(private val database: StationConnection) {
         operators = emptyList(),
         lines = emptyList(),
         otherLines = emptyList(),
-        photos = emptyList(),
+        photos = emptyList()
     )
 
     fun family(id: String): List<String> =
@@ -119,7 +119,7 @@ internal class StationQueries(private val database: StationConnection) {
             center.latitude - span,
             center.latitude + span,
             center.longitude - span,
-            center.longitude + span,
+            center.longitude + span
         )
         return database.rows(sql, bounds) { summary(it) }
     }
@@ -133,7 +133,7 @@ internal class StationQueries(private val database: StationConnection) {
             name = LocalizedText.of(row.text(1), row.optionalText(2)),
             reading = row.optionalText(3),
             coordinate = Coordinate(row.real(4), row.real(5)),
-            city = LocalizedText.either(row.optionalText(6), row.optionalText(7)),
+            city = LocalizedText.either(row.optionalText(6), row.optionalText(7))
         )
 
         fun photo(row: StationRow, first: Int = 0): Photo? {
@@ -148,7 +148,7 @@ internal class StationQueries(private val database: StationConnection) {
                 height = row.integer(first + 6),
                 author = row.text(first + 7),
                 license = row.text(first + 8),
-                sourceUrl = WebAddress.of(row.text(first + 9)),
+                sourceUrl = WebAddress.of(row.text(first + 9))
             )
         }
     }
