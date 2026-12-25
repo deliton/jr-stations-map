@@ -4,31 +4,14 @@ on:
     branches: [claude/project-thread-mwkn0s]
 permissions:
   contents: read
+  actions: read
 jobs:
-  app:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-15, macos-26]
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
+  look:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
     env:
-      SOURCE_PACKAGES: build/SourcePackages
+      ARTIFACTS: "17749399219 17748405262 17810145530 17811958476"
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
-      - if: matrix.os == 'macos-15'
-        run: sudo xcode-select -s "/Applications/Xcode_16.4.app"
-      - run: xcodebuild -version; xcrun simctl list runtimes
-      - if: matrix.os == 'macos-15'
-        uses: actions/cache/restore@v6
-        with:
-          path: build/SourcePackages
-          key: none
-          restore-keys: spm-xcode-16.4-
-      - run: |
-          for name in "iPhone 16" "iPhone 17"; do
-            udid="$(xcrun simctl list devices available --json | python3 scripts/quality/simulator.py "$name")" && break
-          done
-          echo "SIMULATOR=$name" >> "$GITHUB_ENV"
-          echo "UDID=$udid" >> "$GITHUB_ENV"
-      - run: bash docs/probe/run.sh
+      - run: bash docs/probe/look.sh
