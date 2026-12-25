@@ -5,6 +5,7 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
     static let slack: CGFloat = 10
 
     private var start: CGPoint?
+    private var owed = CGPoint.zero
 
     init(on map: MKMapView) {
         super.init(target: nil, action: nil)
@@ -24,7 +25,7 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
     static func lost(from start: CGPoint, to here: CGPoint) -> CGPoint {
         let travel = CGPoint(x: here.x - start.x, y: here.y - start.y)
         let length = hypot(travel.x, travel.y)
-        guard length > slack * 2 else { return .zero }
+        guard length > slack else { return .zero }
         let part = 1 - slack / length
         return CGPoint(x: travel.x * part, y: travel.y * part)
     }
@@ -42,11 +43,13 @@ final class MapCatchUp: UIPanGestureRecognizer, UIGestureRecognizerDelegate {
     }
 
     @objc func track(_ pan: UIPanGestureRecognizer) {
-        guard pan.state == .began, let start, let map = view as? MKMapView else { return }
-        let lost = Self.lost(from: start, to: pan.location(in: map))
-        DragProbe.log("PAN lost \(lost) camera \(map.centerCoordinate.longitude)")
-        Self.shift(map, by: lost)
-        DragProbe.log("PAN now \(map.centerCoordinate.longitude)")
+        guard let map = view as? MKMapView else { return }
+        defer { if pan.state != .changed { DragProbe.log("PAN \(pan.state.rawValue) owed \(owed) camera \(map.centerCoordinate.longitude)") } }
+        switch pan.state {
+        case .began: owed = start.map { Self.lost(from: $0, to: pan.location(in: map)) } ?? .zero
+        case .ended: Self.shift(map, by: owed)
+        default: owed = .zero
+        }
     }
 
     func gestureRecognizer(_ recognizer: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {

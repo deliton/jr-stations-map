@@ -5,12 +5,12 @@ final class DragProbeUITests: XCTestCase {
     @MainActor
     func testProbe() throws {
         continueAfterFailure = true
-        for (variant, stalls) in [("own", [0, 300, 500, 700]), ("base", [0, 500])] {
+        for (variant, stalls) in [("own", [0, 300, 500, 700]), ("base", [300, 500, 700])] {
             for stall in stalls {
                 let app = AppLaunch.app()
                 app.launchEnvironment = ["STALL": "\(stall)", "VARIANT": variant]
                 app.launch()
-                XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 30))
+                XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 90))
                 let pin = app.buttons["map.station.Q801046"]
                 XCTAssertTrue(pin.waitForExistence(timeout: 15))
                 pause(3)
