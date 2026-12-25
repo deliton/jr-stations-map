@@ -15,16 +15,15 @@ import kotlinx.serialization.json.put
 internal object PhotoIndex {
     const val NAME = "index.json"
 
-    fun read(file: File): Map<String, PhotoCacheEntry> =
-        try {
-            Json.parseToJsonElement(file.readText()).jsonObject.mapValues { (_, value) -> entry(value.jsonObject) }
-        } catch (_: IOException) {
-            emptyMap()
-        } catch (_: IllegalArgumentException) {
-            emptyMap()
-        } catch (_: NoSuchElementException) {
-            emptyMap()
-        }
+    fun read(file: File): Map<String, PhotoCacheEntry> = try {
+        Json.parseToJsonElement(file.readText()).jsonObject.mapValues { (_, value) -> entry(value.jsonObject) }
+    } catch (_: IOException) {
+        emptyMap()
+    } catch (_: IllegalArgumentException) {
+        emptyMap()
+    } catch (_: NoSuchElementException) {
+        emptyMap()
+    }
 
     fun text(entries: Map<String, PhotoCacheEntry>): String =
         JsonObject(entries.mapValues { json(it.value) }).toString()
@@ -34,7 +33,7 @@ internal object PhotoIndex {
         savedAt = json["savedAt"]?.jsonPrimitive?.long,
         lastUsed = json.getValue("lastUsed").jsonPrimitive.long,
         bytes = json.getValue("bytes").jsonPrimitive.int,
-        isPermanent = json.getValue("isPermanent").jsonPrimitive.boolean,
+        isPermanent = json.getValue("isPermanent").jsonPrimitive.boolean
     )
 
     private fun json(entry: PhotoCacheEntry): JsonObject = buildJsonObject {

@@ -9,12 +9,12 @@ data class MapScale(val origin: Coordinate, val metersPerPoint: Double) {
 
     fun offset(of: Coordinate): PlaneSize = PlaneSize(
         width = (of.longitude - origin.longitude) / longitudePerPoint,
-        height = (origin.latitude - of.latitude) / latitudePerPoint,
+        height = (origin.latitude - of.latitude) / latitudePerPoint
     )
 
     fun coordinate(at: PlaneSize): Coordinate = Coordinate(
         latitude = origin.latitude - at.height * latitudePerPoint,
-        longitude = origin.longitude + at.width * longitudePerPoint,
+        longitude = origin.longitude + at.width * longitudePerPoint
     )
 
     companion object {

@@ -4,7 +4,7 @@ enum class TraceLegKind {
     Own,
     Borrowed,
     Bridged,
-    Straight,
+    Straight
 }
 
 data class TraceLeg(val kind: TraceLegKind, val points: List<Coordinate>)
@@ -29,12 +29,7 @@ object TracePlanner {
     const val MAIN_REACH = 0.5
     const val BRANCH_REACH = 1.0
 
-    fun leg(
-        from: StationSummary,
-        to: StationSummary,
-        own: List<List<Coordinate>>,
-        borrow: Borrow,
-    ): TraceLeg {
+    fun leg(from: StationSummary, to: StationSummary, own: List<List<Coordinate>>, borrow: Borrow): TraceLeg {
         val start = from.coordinate
         val end = to.coordinate
         TraceGeometry.span(start, end, own)?.let { return track(TraceLegKind.Own, it) }
@@ -53,7 +48,7 @@ object TracePlanner {
         stations: List<StationSummary>,
         own: List<List<Coordinate>>,
         canClose: Boolean = true,
-        borrow: Borrow,
+        borrow: Borrow
     ): TraceRun {
         val run = TraceRun(stations, stations.zipWithNext { start, end -> leg(start, end, own, borrow) })
         if (!canClose || !isLoop(run)) return run

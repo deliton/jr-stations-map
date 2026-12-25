@@ -27,7 +27,7 @@ class KanaIcuTest {
             """
             SELECT name_ja FROM station UNION SELECT name_kana FROM station UNION SELECT name_ja FROM line
             UNION SELECT name_ja FROM place UNION SELECT name_formal FROM place UNION SELECT name_en FROM place
-            """,
+            """
         )
         names.forEach(::assertSame)
     }

@@ -4,7 +4,7 @@ import java.util.Locale
 
 enum class StationLanguage(val tag: String) {
     Japanese("ja"),
-    English("en"),
+    English("en")
     ;
 
     companion object {

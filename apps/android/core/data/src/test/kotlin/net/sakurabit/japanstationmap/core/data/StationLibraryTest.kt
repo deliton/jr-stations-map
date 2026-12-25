@@ -62,7 +62,7 @@ class StationLibraryTest {
             "Q800894" to "山手線",
             "Q801447" to "山手線",
             "Q1131139" to "JRゆめ咲線",
-            "Q855755" to "学研都市線",
+            "Q855755" to "学研都市線"
         )
         for ((id, line) in expected) {
             val found = checkNotNull(library.station(id)).lines.first { it.line.name.japanese == line }

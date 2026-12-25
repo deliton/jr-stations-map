@@ -42,11 +42,10 @@ class RecentSearchStore(private val storage: SettingsStorage) {
 
         private fun plain(text: String): String = Normalizer.normalize(text, Normalizer.Form.NFD).replace(marks, "")
 
-        private fun read(text: String?): List<String> =
-            try {
-                Json.parseToJsonElement(text ?: "[]").jsonArray.map { it.jsonPrimitive.content }
-            } catch (_: IllegalArgumentException) {
-                emptyList()
-            }
+        private fun read(text: String?): List<String> = try {
+            Json.parseToJsonElement(text ?: "[]").jsonArray.map { it.jsonPrimitive.content }
+        } catch (_: IllegalArgumentException) {
+            emptyList()
+        }
     }
 }
