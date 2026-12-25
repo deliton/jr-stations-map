@@ -2,7 +2,6 @@ package net.sakurabit.japanstationmap.core.data
 
 import java.io.File
 import java.io.IOException
-import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.boolean
@@ -20,8 +19,6 @@ internal object PhotoIndex {
         try {
             Json.parseToJsonElement(file.readText()).jsonObject.mapValues { (_, value) -> entry(value.jsonObject) }
         } catch (_: IOException) {
-            emptyMap()
-        } catch (_: SerializationException) {
             emptyMap()
         } catch (_: IllegalArgumentException) {
             emptyMap()

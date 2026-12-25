@@ -5,7 +5,6 @@ import java.util.Locale
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.serialization.SerializationException
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonPrimitive
@@ -46,7 +45,7 @@ class RecentSearchStore(private val storage: SettingsStorage) {
         private fun read(text: String?): List<String> =
             try {
                 Json.parseToJsonElement(text ?: "[]").jsonArray.map { it.jsonPrimitive.content }
-            } catch (_: SerializationException) {
+            } catch (_: IllegalArgumentException) {
                 emptyList()
             }
     }

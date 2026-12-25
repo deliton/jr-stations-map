@@ -39,8 +39,6 @@ internal class LibraryCache(capacity: Int) {
         return value
     }
 
-    fun clear() = values.clear()
-
     private companion object {
         const val LOAD_FACTOR = 0.75f
     }
