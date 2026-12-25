@@ -5,41 +5,64 @@ final class DragProbeUITests: XCTestCase {
     @MainActor
     func testProbe() throws {
         continueAfterFailure = true
-        for (variant, stalls) in [("own", [0, 300, 500, 700]), ("base", [300, 500, 700])] {
-            for stall in stalls {
-                let app = AppLaunch.app()
-                app.launchEnvironment = ["STALL": "\(stall)", "VARIANT": variant]
-                app.launch()
-                XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 90))
-                let pin = app.buttons["map.station.Q801046"]
-                XCTAssertTrue(pin.waitForExistence(timeout: 15))
-                pause(3)
-                var moved: [String] = []
-                let steps = [(0.2, 0.0), (-0.2, 0.0), (0.4, 0.0), (-0.4, 0.0), (0.2, 0.05), (-0.2, -0.05)]
-                for (width, tall) in steps {
-                    let before = pin.frame
-                    let map = app.maps.firstMatch
-                    let start = map.coordinate(withNormalizedOffset: CGVector(dx: width > 0 ? 0.15 : 0.85, dy: 0.3))
-                    let by = CGVector(dx: map.frame.width * width, dy: map.frame.height * tall)
-                    say("STEP \(variant) \(stall) \(width) \(tall)")
-                    AppLaunch.drag(from: start, by: by)
-                    pause(1)
-                    let after = pin.frame
-                    moved.append("\(Int(after.midX - before.midX))/\(Int(by.dx)),\(Int(after.midY - before.midY))/\(Int(by.dy))")
+        for start in ["with", "without"] {
+            let app = AppLaunch.app()
+            app.launchEnvironment = ["VARIANT": "base"]
+            app.launch()
+            XCTAssertTrue(app.staticTexts["map.sheet.name"].waitForExistence(timeout: 90))
+            app.maps.firstMatch.pinch(withScale: 2.5, velocity: 1.5)
+            pause(6)
+            var shown = true
+            var times: [String] = []
+            var parts: [String] = []
+            for index in 0..<8 {
+                let wanted = (index.isMultiple(of: 2)) == (start == "with")
+                if wanted != shown {
+                    AppLaunch.element(in: app, "map.layer.sights").tap()
+                    AppLaunch.element(in: app, "map.layer.history").tap()
+                    shown = wanted
+                    pause(3)
                 }
-                for side in [80.0, -80] where stall == 0 {
-                    let before = pin.frame
-                    let map = app.maps.firstMatch
-                    let start = map.coordinate(withNormalizedOffset: CGVector(dx: 0.4, dy: 0.3))
-                    start.press(
-                        forDuration: 0, thenDragTo: start.withOffset(CGVector(dx: side, dy: 0)),
-                        withVelocity: 3000, thenHoldForDuration: 1)
-                    pause(1)
-                    moved.append("fast \(Int(pin.frame.midX - before.midX))/\(Int(side))")
-                }
-                say("RESULT \(variant) stall \(stall) moved \(moved)")
+                if wanted { choose(app) }
+                let callout = app.buttons["map.callout"].exists
+                let taken = timeToMove(app)
+                times.append("\(wanted ? "with" : "without")\(callout ? "+callout" : "") \(rounded(taken.reduce(0, +)))")
+                parts.append("\(taken.map(rounded))")
             }
+            say("RESULT first \(start): \(times)")
+            say("RESULT parts \(parts)")
         }
+    }
+
+    @MainActor
+    private func choose(_ app: XCUIApplication) {
+        guard !app.buttons["map.callout"].exists else { return }
+        let pins = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'map.place.'"))
+        let sheet = AppLaunch.element(in: app, "map.sheet").frame.minY
+        let top = app.staticTexts["map.status"].frame.maxY
+        let free = pins.allElementsBoundByIndex.first {
+            $0.isHittable && $0.frame.minY > top + 20 && $0.frame.maxY < sheet - 80
+        }
+        free?.tap()
+        pause(2)
+    }
+
+    @MainActor
+    private func timeToMove(_ app: XCUIApplication) -> [Double] {
+        let map = app.maps.firstMatch
+        let moves: [() -> Void] = [
+            { map.swipeLeft() }, { map.swipeRight() },
+            { map.pinch(withScale: 0.5, velocity: -1) }, { map.pinch(withScale: 2, velocity: 1) },
+        ]
+        return moves.map { move in
+            let from = CACurrentMediaTime()
+            move()
+            return CACurrentMediaTime() - from
+        }
+    }
+
+    private func rounded(_ number: Double) -> String {
+        String(format: "%.1f", number)
     }
 
     @MainActor
