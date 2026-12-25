@@ -17,6 +17,8 @@ MapLibre starts a zoom only when two fingers move apart fast enough. `res/values
 
 MapLibre comes in two builds. The app uses the default one, `android-sdk`, which draws with Vulkan 1.0, so a store that reads the manifest offers the app only to phones that have it. With the other one, `android-sdk-opengl` 13.8.1, the emulator showed the lines but no names, pins or selected station.
 
+On the iPhone the name of a station disappears when it touches the frame of another mark. Here the layer `room` does that: every station, pin, the selected station and the person get an empty picture as big as that frame (`MarkRoom`), and MapLibre leaves out the names that touch one. It is in the same source as the names, and `crossSourceCollisions(false)` keeps it from hiding the names of towns, which the iPhone does not hide either.
+
 A tap is found by `MapTouch`, not by the map, so it needs no wait for a double tap. The camera is one value, `MapSight`: `MapEngine` turns it into MapLibre's and back.
 
 ## The style

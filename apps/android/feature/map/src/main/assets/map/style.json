@@ -131,9 +131,9 @@
       "layout": { "line-cap": "round", "line-join": "round" }, "paint": { "line-color": "@casing", "line-width": 7.2 } },
     { "id": "link-core", "type": "line", "source": "links",
       "layout": { "line-cap": "round", "line-join": "round" }, "paint": { "line-color": "#FFFFFF", "line-width": 3.6 } },
-    { "id": "station", "type": "circle", "source": "stations", "filter": ["!", ["get", "isHub"]],
+    { "id": "station", "type": "circle", "source": "stations", "filter": ["==", ["get", "isHub"], false],
       "paint": { "circle-color": "#FFFFFF", "circle-stroke-color": ["get", "color"], "circle-radius": 7.5, "circle-stroke-width": 4 } },
-    { "id": "station-name", "type": "symbol", "source": "stations", "filter": ["!", ["get", "isHub"]],
+    { "id": "station-name", "type": "symbol", "source": "stations", "filter": ["==", ["get", "isHub"], false],
       "layout": { "text-field": ["get", "title"], "text-font": ["InterSemiBold"], "text-size": 10, "text-max-width": 9,
         "text-anchor": "top", "text-offset": [0, 2.5], "text-padding": 2, "symbol-sort-key": ["get", "order"] },
       "paint": { "text-color": "@stationName", "text-halo-color": "@stationHalo", "text-halo-width": 1.4 } },
@@ -147,6 +147,8 @@
     { "id": "hub", "type": "symbol", "source": "hub",
       "layout": { "icon-image": ["get", "stamp"], "icon-allow-overlap": true, "icon-ignore-placement": true } },
     { "id": "user", "type": "symbol", "source": "user",
-      "layout": { "icon-image": ["get", "stamp"], "icon-allow-overlap": true, "icon-ignore-placement": true } }
+      "layout": { "icon-image": ["get", "stamp"], "icon-allow-overlap": true, "icon-ignore-placement": true } },
+    { "id": "room", "type": "symbol", "source": "stations", "filter": ["has", "room"],
+      "layout": { "icon-image": ["get", "room"], "icon-anchor": ["get", "anchor"], "icon-allow-overlap": true, "icon-padding": 0 } }
   ]
 }

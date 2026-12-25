@@ -8,6 +8,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
+import android.net.ConnectivityManager
 import android.os.Bundle
 import android.os.LocaleList
 import android.os.ParcelFileDescriptor
@@ -91,6 +92,18 @@ class Phone : TestRule {
     }
 
     fun write(scale: Float) = run("settings put system font_scale $scale")
+
+    fun connect(isOn: Boolean) {
+        val order = if (isOn) "enable" else "disable"
+        run("svc wifi $order")
+        run("svc data $order")
+        val network = checkNotNull(app.getSystemService(ConnectivityManager::class.java))
+        val end = System.currentTimeMillis() + WAIT
+        while ((network.activeNetwork != null) != isOn) {
+            check(System.currentTimeMillis() < end) { "the connection did not $order" }
+            Thread.sleep(PAUSE)
+        }
+    }
 
     fun stand(place: Coordinate) {
         run("cmd location set-location-enabled true")

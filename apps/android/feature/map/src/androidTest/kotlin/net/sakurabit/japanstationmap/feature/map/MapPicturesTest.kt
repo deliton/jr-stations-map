@@ -97,6 +97,19 @@ class MapPicturesTest {
     }
 
     @Test
+    fun names() {
+        open("names", fix = null)
+        pause(20_000)
+        val nijo = checkNotNull(scene.project(Coordinate(35.0107, 135.7424)))
+        val inari = checkNotNull(scene.project(Coordinate(34.9668, 135.7705)))
+        val grow = 154 / (inari.x - nijo.x)
+        note("grow $grow")
+        if (grow > 1) pinch(from = 70.0, to = 70 * grow) else pinch(from = 200.0, to = 200 * grow)
+        pause(6000)
+        shoot("names-1-kyoto-like-the-iphone")
+    }
+
+    @Test
     fun dark() {
         open("dark", UserFix(Coordinate(34.6937, 135.5023), 20.0), isDark = true)
         pause(20_000)

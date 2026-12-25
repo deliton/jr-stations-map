@@ -16,6 +16,8 @@ interface MapPaper {
     fun look(layer: String, vararg values: PropertyValue<*>)
 
     fun stamp(name: String, picture: Bitmap)
+
+    fun keepRoom(room: RoomSize)
 }
 
 class StylePaper(private val style: Style) : MapPaper {
@@ -30,6 +32,8 @@ class StylePaper(private val style: Style) : MapPaper {
     override fun stamp(name: String, picture: Bitmap) {
         if (style.isFullyLoaded) style.addImage(name, picture)
     }
+
+    override fun keepRoom(room: RoomSize) = stamp(room.key, room.picture())
 }
 
 data class LineFeatures(val tracks: FeatureCollection, val shades: FeatureCollection, val glow: FeatureCollection) {
@@ -40,6 +44,10 @@ data class LineFeatures(val tracks: FeatureCollection, val shades: FeatureCollec
 }
 
 class MapPainter(private val paper: MapPaper) {
+    init {
+        for (room in RoomSize.all) paper.keepRoom(room)
+    }
+
     fun lines(lines: LineFeatures) {
         paper.draw("glow", lines.glow)
         paper.draw("tracks", lines.tracks)
