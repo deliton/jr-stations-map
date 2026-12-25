@@ -11,19 +11,25 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.ParameterizedRobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
 @RunWith(ParameterizedRobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [36], qualifiers = "en-rUS-w375dp-h4000dp-480dpi")
-class MapPreviewsTest(private val name: String) {
+class MapPreviewsTest(name: String) {
+    private val preview = MapPreviews.all.first { it.name == name }
+
+    init {
+        if (preview.isJapanese) RuntimeEnvironment.setQualifiers("+ja-rJP")
+    }
+
     @get:Rule
     val rule = createAndroidComposeRule<ComponentActivity>()
 
     @Test
     fun looksLikeItsReference() {
-        val preview = MapPreviews.all.first { it.name == name }
         rule.setContent { Box(Modifier.testTag("preview")) { preview.content() } }
         rule.onNodeWithTag("preview").captureRoboImage("src/test/snapshots/${preview.fileName}")
     }

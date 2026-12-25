@@ -22,7 +22,6 @@ import net.sakurabit.japanstationmap.core.data.StationSample
 import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRPreview
 import net.sakurabit.japanstationmap.core.design.JRTextScale
-import net.sakurabit.japanstationmap.core.design.Japanese
 import net.sakurabit.japanstationmap.core.design.LocalFontScale
 import net.sakurabit.japanstationmap.core.design.MapLayer
 import net.sakurabit.japanstationmap.core.design.MapPin
@@ -38,9 +37,7 @@ object MapPreviews {
         listOf(
             station("Map · Station sheet", StationSheetState(MapSamples.selection)),
             station("Map · Nearest station sheet", MapSamples.nearest),
-            sheet("Map · Nearest station sheet in Japanese") {
-                Japanese { MapStationSheet(MapSamples.nearest, {}) }
-            },
+            station("Map · Nearest station sheet in Japanese", MapSamples.nearest),
             station("Map · Station sheet with a long name", StationSheetState(MapSamples.longName, MapSamples.trip)),
             station("Map · Station sheet with many lines", StationSheetState(MapSamples.manyLines)),
             station("Map · Station sheet at the height kept free", TallestSheet.state),
