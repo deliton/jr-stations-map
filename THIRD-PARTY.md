@@ -37,6 +37,20 @@ Anyone may reuse this data under those licenses. The scripts that build it, in `
 | Noto Sans JP, cut to the characters the app shows, and the complete files in `fonts/` it is cut from | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/NotoSansJP-OFL.txt) |
 | Space Grotesk | [SIL Open Font License 1.1](JRStationsMap/Resources/Fonts/SpaceGrotesk-OFL.txt) |
 
+## Android libraries
+
+Gradle downloads these when it builds the Android app. Their code is not in this repository, except the Gradle wrapper in `apps/android/gradle/wrapper` (Apache License 2.0).
+
+| Library | License |
+| --- | --- |
+| [AndroidX and Jetpack Compose](https://developer.android.com/jetpack/androidx) | Apache License 2.0 |
+| [Kotlin](https://github.com/JetBrains/kotlin) and [kotlinx.coroutines](https://github.com/Kotlin/kotlinx.coroutines) | Apache License 2.0 |
+| [MapLibre Native](https://github.com/maplibre/maplibre-native) | BSD 2-Clause |
+| [Robolectric](https://github.com/robolectric/robolectric), tests only | MIT |
+| [Roborazzi](https://github.com/takahirom/roborazzi), tests only | Apache License 2.0 |
+| [Composable Preview Scanner](https://github.com/sergio-sastre/ComposablePreviewScanner), tests only | MIT |
+| [JUnit 4](https://github.com/junit-team/junit4), tests only | Eclipse Public License 1.0 |
+
 ## Swift packages
 
 Xcode downloads these when it builds the project. Their code is not in this repository.
