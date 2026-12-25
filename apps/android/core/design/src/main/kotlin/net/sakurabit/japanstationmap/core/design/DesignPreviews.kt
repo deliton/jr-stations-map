@@ -188,7 +188,12 @@ object DesignPreviews {
         listOf(
             pair("Credits · Collapsed") { CreditsFooter(CreditSamples.all) },
             pair("Credits · Open") { CreditsFooter(CreditSamples.all, startsOpen = true) },
-            pair("Credits · Open, Japanese") { Japanese { CreditsFooter(CreditSamples.all, startsOpen = true) } }
+            pair("Credits · Open, Japanese") { Japanese { CreditsFooter(CreditSamples.all, startsOpen = true) } },
+            pair("Credits · Each screen, open") {
+                Column(verticalArrangement = Arrangement.spacedBy(Space.pt16)) {
+                    for (credits in CreditSamples.screens) CreditsFooter(credits, startsOpen = true)
+                }
+            }
         )
 }
 

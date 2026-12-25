@@ -30,13 +30,17 @@ This builds the app and installs it on the connected phone or the running emulat
 | `:feature:station` | The station, history and line screens |
 | `:feature:places` | The place, explore, search, onboarding and credits screens |
 
-Except for `:app`, the modules are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
+The `:feature` modules and `:core:location` are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
 
 ## The database
 
 The app bundles the same station database as the iPhone app, and git keeps a single copy. `jr.database` in `gradle.properties` says where it is. The build copies it into the assets of `:core:data`. SQLite cannot read inside an app package, so the phone copies the file once to its private storage on the first start, and again only when an update brings another database: a short version, made from the file's contents, names the copy. The app carries its own SQLite, because Android's has no FTS5, which the search needs.
 
 `:core:data` answers in the same words as the iPhone app: `StationDatabase`, `StationLibrary`, `LineTrace` and `LineLayout` follow the Swift files of the same names, with the same SQL. A change to a query belongs in both.
+
+## The components
+
+`:core:design` draws the iPhone app's components with the same names, and its pictures have the file names of the iPhone's snapshots, so the two can be laid side by side. [docs/android-components.md](../../docs/android-components.md) says how. The build copies the fonts from the iPhone app's folder, which `jr.fonts` in `gradle.properties` names.
 
 ## Checks
 
@@ -46,4 +50,4 @@ scripts/verify-android.sh
 
 Run it from the root of the repository. It runs what CI runs for this app: no code comments, formatting (Spotless with ktlint and the Compose rules), the build and Android lint with warnings as errors, unit and screenshot tests, and the coverage gate. `./gradlew spotlessApply` fixes the formatting.
 
-Every `@Preview` becomes a screenshot test, drawn by Robolectric at 375 by 812 dp and compared with the picture in the module's `src/test/snapshots`. `./gradlew recordRoborazziDebug` draws the pictures again. On a pull request, the label `snapshots:record-android` does the same on the machine CI uses and commits them.
+Every `@Preview` becomes a screenshot test, drawn by Robolectric at 375 by 812 dp, and in `:core:design` every entry of `DesignPreviews`. They are compared with the picture in the module's `src/test/snapshots`. `./gradlew recordRoborazziDebug` draws the pictures again. On a pull request, the label `snapshots:record-android` does the same on the machine CI uses and commits them.

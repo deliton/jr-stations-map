@@ -25,4 +25,5 @@ roborazzi {
 
 dependencies {
     api(project(":core:data"))
+    implementation(libs.androidx.core.ktx)
 }
