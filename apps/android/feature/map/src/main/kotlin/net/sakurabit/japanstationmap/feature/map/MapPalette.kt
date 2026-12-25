@@ -1,5 +1,8 @@
 package net.sakurabit.japanstationmap.feature.map
 
+import android.content.Context
+import com.google.gson.JsonArray
+import com.google.gson.JsonParser
 import net.sakurabit.japanstationmap.core.design.JRColor
 
 object MapPalette {
@@ -58,9 +61,13 @@ object MapPalette {
 
 object MapStyle {
     const val ASSET = "map/style.json"
+    private const val BASE = "base"
     private const val EMPTY = """{"type":"FeatureCollection","features":[]}"""
     private val japanese = listOf("name:ja", "name")
     private val english = listOf("name:en", "name:latin", "name")
+
+    fun read(context: Context, isDark: Boolean, isJapanese: Boolean): String =
+        json(context.assets.open(ASSET).bufferedReader().use { it.readText() }, isDark, isJapanese)
 
     fun json(template: String, isDark: Boolean, isJapanese: Boolean): String {
         val names = (if (isJapanese) japanese else english).joinToString(",") { """["get","$it"]""" }
@@ -68,5 +75,14 @@ object MapStyle {
         return MapPalette.colors(isDark).entries.fold(filled) { style, (name, color) ->
             style.replace("\"@$name\"", "\"$color\"")
         }
+    }
+
+    fun ground(json: String): String {
+        val style = JsonParser.parseString(json).asJsonObject
+        val layers = style.getAsJsonArray("layers").filter { it.asJsonObject["source"]?.asString in listOf(null, BASE) }
+        val sources = style.getAsJsonObject("sources")
+        for (name in sources.keySet().filter { it != BASE }) sources.remove(name)
+        style.add("layers", JsonArray().apply { layers.forEach(::add) })
+        return style.toString()
     }
 }

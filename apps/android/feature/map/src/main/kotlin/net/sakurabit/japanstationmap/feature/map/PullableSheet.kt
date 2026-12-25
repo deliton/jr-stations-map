@@ -21,6 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.NestedScrollSource
@@ -46,7 +47,7 @@ import net.sakurabit.japanstationmap.core.design.Motion
 import net.sakurabit.japanstationmap.core.design.StationSkeletonPage
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 
-data class SheetRoom(val full: Dp, val under: Dp = 0.dp)
+data class SheetRoom(val full: Dp, val under: Dp = 0.dp, val isCovered: Boolean = false)
 
 @Composable
 fun PullableSheet(
@@ -57,7 +58,10 @@ fun PullableSheet(
     content: @Composable () -> Unit
 ) {
     SideEffect { pull.full = room.full.value.toDouble() }
-    DisposableEffect(pull) { onDispose(pull::reset) }
+    DisposableEffect(pull, room.isCovered) {
+        if (room.isCovered) pull.reset()
+        onDispose(pull::reset)
+    }
     val hand = rememberSheetHand(pull, actions)
     val slide = rememberDraggableState { hand.move(it) }
     Layout(
@@ -65,7 +69,11 @@ fun PullableSheet(
             SheetGround(pull)
             HeightLimit(
                 limit = pull.ceiling.coerceAtMost(TALLEST_SHEET).dp,
-                modifier = Modifier.graphicsLayer { alpha = (1 - pull.reveal).toFloat() },
+                modifier =
+                    Modifier.graphicsLayer {
+                        alpha = (1 - pull.reveal).toFloat()
+                        compositingStrategy = CompositingStrategy.ModulateAlpha
+                    },
                 extra = { pull.drop.dp.value * hand.density }
             ) {
                 Box(Modifier.animateContentSize(Motion.respecting(reduceMotion(), Motion.snappy()))) { content() }
@@ -171,13 +179,14 @@ private class SheetHand(
     }
 
     override fun onPostScroll(consumed: Offset, available: Offset, source: NestedScrollSource): Offset {
-        if (available.y <= 0 || source != NestedScrollSource.UserInput) return Offset.Zero
+        if (source != NestedScrollSource.UserInput || available.y == 0f) return Offset.Zero
+        if (available.y < 0 && !pull.fits) return Offset.Zero
         move(available.y)
         return Offset(0f, available.y)
     }
 
     override suspend fun onPreFling(available: Velocity): Velocity {
-        if (distance >= 0) return Velocity.Zero
+        if (distance == 0.0) return Velocity.Zero
         stop(available.y)
         return available
     }

@@ -1,7 +1,12 @@
 package net.sakurabit.japanstationmap.feature.map
 
 import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.ContentTransform
 import androidx.compose.animation.SizeTransform
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -21,7 +26,6 @@ import net.sakurabit.japanstationmap.core.design.JRIconButtonKind
 import net.sakurabit.japanstationmap.core.design.JRIcons
 import net.sakurabit.japanstationmap.core.design.Motion
 import net.sakurabit.japanstationmap.core.design.Space
-import net.sakurabit.japanstationmap.core.design.Transitions
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 import net.sakurabit.japanstationmap.core.location.LocationAccess
 import net.sakurabit.japanstationmap.core.location.StationTrip
@@ -55,9 +59,7 @@ fun MapPanel(
             targetState = page to picker.dismissals,
             contentAlignment = Alignment.BottomCenter,
             transitionSpec = {
-                val rise = Transitions.rise(!isStill)
-                rise.enter togetherWith rise.exit using
-                    SizeTransform(clip = false) { _, _ -> Motion.respecting(isStill, Motion.snappy()) }
+                rise(isStill) using SizeTransform(clip = false) { _, _ -> Motion.respecting(isStill, Motion.snappy()) }
             },
             label = "panel"
         ) { (shown, _) ->
@@ -68,6 +70,12 @@ fun MapPanel(
             }
         }
     }
+}
+
+private fun rise(isStill: Boolean): ContentTransform {
+    if (isStill) return fadeIn(Motion.fade()) togetherWith fadeOut(Motion.fade())
+    val enter = fadeIn(Motion.snappy()) + slideInVertically(Motion.snappy()) { it }
+    return enter togetherWith fadeOut(Motion.snappy()) + slideOutVertically(Motion.snappy()) { it }
 }
 
 @Composable
@@ -92,7 +100,7 @@ private fun StationPanel(scene: MapScene, room: SheetRoom, onOpen: (MapRoute) ->
             trip = StationTrip.between(scene.location?.fix, selection.detail.summary.coordinate),
             isNearest = selection.detail.id == scene.locator.nearestId
         )
-    val open = { onOpen(MapRoute.Station(selection.detail.id)) }
+    val open = { onOpen(MapRoute.Station(selection.detail.id, isPulled = true)) }
     PullableSheet(room, SheetActions(open, picker::deselect)) {
         MapStationSheet(state, onOpen, onDeselect = picker::deselect)
     }

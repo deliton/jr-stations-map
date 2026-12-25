@@ -5,6 +5,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.runtime.BroadcastFrameClock
 import com.google.gson.JsonParser
 import java.io.File
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.runCurrent
@@ -25,6 +26,7 @@ import org.maplibre.geojson.LineString
 import org.maplibre.geojson.Point
 import org.maplibre.geojson.Polygon
 
+@OptIn(ExperimentalCoroutinesApi::class)
 class MapPainterTest {
     private class NotedPaper : MapPaper {
         val drawn = mutableMapOf<String, FeatureCollection>()

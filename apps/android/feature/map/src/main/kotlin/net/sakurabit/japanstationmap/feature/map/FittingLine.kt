@@ -23,16 +23,18 @@ fun LineOrStack(gap: Dp, modifier: Modifier = Modifier, content: @Composable () 
         if (wished <= constraints.maxWidth) {
             val ascent = items.maxOf { it[FirstBaseline] }
             layout(wished, ascent + items.maxOf { it.height - it[FirstBaseline] }) {
-                items.fold(0) { left, item ->
+                var left = 0
+                for (item in items) {
                     item.placeRelative(left, ascent - item[FirstBaseline])
-                    left + item.width + space
+                    left += item.width + space
                 }
             }
         } else {
             layout(items.maxOf { it.width }, items.sumOf { it.height }) {
-                items.fold(0) { top, item ->
+                var top = 0
+                for (item in items) {
                     item.placeRelative(0, top)
-                    top + item.height
+                    top += item.height
                 }
             }
         }
@@ -49,9 +51,10 @@ fun SqueezedPair(gap: Dp, modifier: Modifier = Modifier, content: @Composable ()
         val ascent = items.maxOf { it[FirstBaseline] }
         val height = ascent + items.maxOf { it.height - it[FirstBaseline] }
         layout(constraints.constrainWidth(items.sumOf { it.width } + space), height, mapOf(FirstBaseline to ascent)) {
-            items.fold(0) { left, item ->
+            var left = 0
+            for (item in items) {
                 item.placeRelative(left, ascent - item[FirstBaseline])
-                left + item.width + space
+                left += item.width + space
             }
         }
     }
@@ -87,13 +90,15 @@ fun OneOrTwoRows(gap: Dp, bleed: Dp, modifier: Modifier = Modifier, content: @Co
                 val rows = LineRows.fitting(items.map { it.width }, space, room).map(items::slice)
                 val height = rows.sumOf { row -> row.maxOf { it.height } } + space * (rows.size - 1)
                 layout(rows.maxOf { row -> LineRows.width(row.map { it.width }, space) }, height) {
-                    rows.fold(0) { top, row ->
+                    var top = 0
+                    for (row in rows) {
                         val tallest = row.maxOf { it.height }
-                        row.fold(0) { left, item ->
+                        var left = 0
+                        for (item in row) {
                             item.placeRelative(left, top + (tallest - item.height) / 2)
-                            left + item.width + space
+                            left += item.width + space
                         }
-                        top + tallest + space
+                        top += tallest + space
                     }
                 }
             }
