@@ -168,6 +168,8 @@ class StationContentTest {
         assertEquals(listOf("京都駅", "下京区"), content.credits(StationSection.History).sources.map { it.title })
         assertTrue(content.credits(StationSection.Explore).sources.isEmpty())
         assertFalse(content.credits(StationSection.Explore).lineShapes)
+        assertTrue(content.credits(StationSection.Explore).baseMap)
+        assertFalse(content.credits(StationSection.Overview).baseMap)
         val track = StationTrack("a", StationSample.kyotoLine, emptyList())
         assertTrue(content.copy(tracks = listOf(track)).credits(StationSection.Explore).lineShapes)
     }

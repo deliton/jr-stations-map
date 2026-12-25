@@ -43,7 +43,7 @@ data class StationContent(
     fun credits(section: StationSection): ScreenCredits = when (section) {
         StationSection.History -> ScreenCredits.of(sources = HistoryPage.sources(history))
 
-        StationSection.Explore -> ScreenCredits.of(places = places, lineShapes = tracks.isNotEmpty())
+        StationSection.Explore -> ScreenCredits.of(places = places, lineShapes = tracks.isNotEmpty()).withBaseMap()
 
         StationSection.Overview -> {
             val about = if (detail.about == null) emptyList() else history.sources
