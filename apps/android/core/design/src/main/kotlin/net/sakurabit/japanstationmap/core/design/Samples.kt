@@ -217,6 +217,23 @@ object CreditSamples {
             openStreetMap = true
         )
 
+    private val stationPage = ScreenCredits.of(sources = listOf(station, ward))
+    private val placePage =
+        ScreenCredits.of(
+            photos = (1..3).map { photo.copy(author = "Wikimedia Commons user $it", sourceUrl = null) },
+            sources = listOf(article("S3", "東寺", "%E6%9D%B1%E5%AF%BA"))
+        )
+
+    val screens
+        get() =
+            listOf(
+                stationPage,
+                stationPage,
+                ScreenCredits.of(openStreetMap = true),
+                placePage,
+                ScreenCredits.of(lineShapes = true)
+            )
+
     private fun article(id: String, title: String, path: String): TextSource = TextSource(
         id = id,
         title = title,
