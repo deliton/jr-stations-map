@@ -37,7 +37,7 @@ jobs:
       fail-fast: false
       matrix:
         gpu: [swiftshader_indirect]
-        test: [tokyo, kyoto, dark]
+        test: [tokyo]
         try: [1, 2]
     steps:
       - uses: actions/download-artifact@v7
@@ -56,7 +56,7 @@ jobs:
           S=$ANDROID_HOME/cmdline-tools/latest/bin
           $S/sdkmanager --install emulator platform-tools "system-images;android-35;default;x86_64" < /dev/null | tail -3
           echo no | $S/avdmanager create avd -n lab -k "system-images;android-35;default;x86_64" -d medium_phone
-          ( $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -no-snapshot -memory 4096 -gpu "$GPU" > lab/emulator.txt 2>&1; echo "emulator ended with $?" >> lab/emulator.txt; date >> lab/emulator.txt ) &
+          ( $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -no-snapshot -memory 4096 -gpu "$GPU" > lab/emulator.txt 2>&1 && C=0 || C=$?; echo "emulator ended with $C" >> lab/emulator.txt; date >> lab/emulator.txt ) &
           A=$ANDROID_HOME/platform-tools/adb
           for i in $(seq 1 100); do [ "$($A shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
           [ "$($A shell getprop sys.boot_completed | tr -d '\r')" = 1 ]
@@ -65,10 +65,12 @@ jobs:
           P=net.sakurabit.japanstationmap.feature.map.test
           ( while true; do sleep 8; timeout 20 $A pull "/sdcard/Android/data/$P/files/pictures/." lab/ > /dev/null 2>&1 || true; done ) &
           $A logcat > "$RUNNER_TEMP/log.txt" 2>/dev/null &
+          ( while true; do date +%T; free -m | sed -n 2p; ps -C qemu-system-x86_64-headless,qemu-system-x86_64 -o rss,pcpu --no-headers; timeout 8 $A shell dumpsys meminfo $P 2>/dev/null | grep -E 'Native Heap|TOTAL PSS|Graphics|Dalvik Heap' | head -5; sleep 2; done >> lab/memory.txt ) &
           date >> lab/run.txt
           timeout 300 $A shell am instrument -w -e class net.sakurabit.japanstationmap.feature.map.MapPicturesTest#$T $P/androidx.test.runner.AndroidJUnitRunner >> lab/run.txt 2>&1 || echo "stuck $T" >> lab/run.txt
           date >> lab/run.txt
           timeout 60 $A pull "/sdcard/Android/data/$P/files/pictures/." lab/ || true
+          sudo dmesg | tail -40 > lab/dmesg.txt || true
           grep -iE "Mbgl|maplibre|AndroidRuntime|ANR|Choreographer|DEBUG" "$RUNNER_TEMP/log.txt" | tail -300 > lab/log.txt || true
       - name: Show
         if: always()
