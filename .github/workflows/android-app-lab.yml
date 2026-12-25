@@ -76,7 +76,7 @@ jobs:
       - name: Lint findings
         if: "!cancelled()"
         working-directory: apps/android
-        run: cat $(find . -name 'lint-results-debug.txt') || true
+        run: find . -name lint-results-debug.txt -exec cat {} +
       - uses: actions/cache/save@v6
         if: "!cancelled()"
         with:
