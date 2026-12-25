@@ -1,6 +1,7 @@
 {
-  "swiftSourceDirs": ["JRStationsMap", "JRStationsMapTests", "JRStationsMapUITests"],
-  "appSourceDir": "JRStationsMap",
+  "swiftSourceDirs": ["apps/ios"],
+  "kotlinSourceDirs": ["apps/android"],
+  "appSourceDir": "apps/ios/JRStationsMap",
   "complexity": {
     "maxCyclomaticComplexity": 10,
     "maxFunctionLines": 40,

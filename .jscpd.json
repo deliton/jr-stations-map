@@ -2,9 +2,10 @@
   "threshold": 0,
   "minTokens": 60,
   "minLines": 6,
-  "format": ["swift"],
-  "path": ["JRStationsMap", "JRStationsMapTests", "JRStationsMapUITests"],
+  "format": ["swift", "kotlin"],
+  "path": ["apps/ios", "apps/android"],
   "reporters": ["console"],
   "absolute": false,
-  "gitignore": true
+  "gitignore": true,
+  "ignorePattern": ["import [a-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+"]
 }

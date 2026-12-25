@@ -3,7 +3,7 @@ import subprocess
 import unittest
 from unittest import mock
 
-from coverage_gate import evaluate, from_xccov, percent, uncovered_lines, with_uncovered
+from coverage_gate import evaluate, follow_renames, from_xccov, percent, renamed_paths, uncovered_lines, with_uncovered
 
 RULES = {"minTotalPercent": 80, "minChangedFilePercent": 70, "maxDropPercentPoints": 0}
 
@@ -37,6 +37,18 @@ class XccovTests(unittest.TestCase):
     def test_missing_target_fails(self):
         with self.assertRaises(SystemExit):
             from_xccov({"targets": []}, "App.app", "/r")
+
+
+class RenameTests(unittest.TestCase):
+    def test_a_moved_file_is_still_compared_with_its_old_coverage(self):
+        renames = renamed_paths("R100\tApp/A.swift\tapps/ios/App/A.swift\n")
+        baseline = follow_renames({"files": {"App/A.swift": {"covered": 9, "executable": 10}}}, renames)
+        current = {"files": {"apps/ios/App/A.swift": {"covered": 8, "executable": 10}}}
+        errors, _ = evaluate(current, baseline, [], RULES)
+        self.assertIn("apps/ios/App/A.swift coverage dropped from 90.00% to 80.00%", errors)
+
+    def test_files_that_stayed_keep_their_path(self):
+        self.assertEqual(follow_renames(data(App=(1, 1)), {"Other": "New"}), data(App=(1, 1)))
 
 
 class UncoveredLineTests(unittest.TestCase):

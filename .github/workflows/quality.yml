@@ -75,7 +75,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: scripts/quality
+          sparse-checkout: |
+            quality
+            scripts/quality
       - name: See if the snapshots are being recorded
         id: recording
         env:
@@ -105,14 +107,6 @@ jobs:
           name: coverage-current
           path: build/evidence/coverage.json
           retention-days: 1
-      - name: Keep the proof for the pull requests that start from this commit
-        if: steps.evidence.outputs.unit_evidence != ''
-        uses: actions/upload-artifact@v7
-        timeout-minutes: 5
-        with:
-          name: unit-passed-${{ steps.evidence.outputs.tree }}
-          path: build/evidence/coverage.json
-          retention-days: 30
 
   changes:
     name: Changes and e2e selection
@@ -126,6 +120,10 @@ jobs:
       only_testing: ${{ steps.select.outputs.only_testing }}
       base_sha: ${{ steps.pr.outputs.base_sha }}
       packages_key: ${{ steps.packages.outputs.key }}
+      ios: ${{ steps.areas.outputs.ios }}
+      android: ${{ steps.areas.outputs.android }}
+      code: ${{ steps.areas.outputs.code }}
+      scripts: ${{ steps.areas.outputs.scripts }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -159,6 +157,15 @@ jobs:
             echo "base_sha=$base"
             echo "full=$full"
           } >> "$GITHUB_OUTPUT"
+      - name: Find what the change can affect
+        id: areas
+        env:
+          BASE_SHA: ${{ steps.pr.outputs.base_sha || (github.event_name == 'push' && github.event.before) || '' }}
+          FULL_LABEL: ${{ steps.pr.outputs.full }}
+        run: |
+          [ "$FULL_LABEL" != "true" ] || BASE_SHA=""
+          python3 scripts/quality/areas.py affected --base "$BASE_SHA" --head HEAD \
+            --github-output "$GITHUB_OUTPUT" --summary "$GITHUB_STEP_SUMMARY"
       - name: Validate the e2e map against the tree
         run: python3 scripts/quality/e2e_select.py validate
       - name: Select UI tests
@@ -177,11 +184,13 @@ jobs:
       - name: Key the Swift package cache
         id: packages
         run: |
-          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
+          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' apps/ios/JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
           echo "key=spm-xcode-$XCODE_VERSION-$key" >> "$GITHUB_OUTPUT"
 
   scripts:
     name: Scripts and workflows
+    needs: changes
+    if: needs.changes.outputs.scripts == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -201,7 +210,7 @@ jobs:
       - name: Unit tests of the data scripts
         run: python -m unittest discover -s scripts/data/tests -t scripts/data -v
       - name: Bundled database matches data/
-        run: python scripts/data/build_db.py --data data --database JRStationsMap/Stations/jr-stations.sqlite --check
+        run: python scripts/data/build_db.py --data data --database database/jr-stations.sqlite --check
       - name: Shell scripts
         run: shellcheck scripts/*.sh scripts/quality/*.sh
       - name: Workflows
@@ -209,6 +218,8 @@ jobs:
 
   format:
     name: Swift format
+    needs: changes
+    if: needs.changes.outputs.ios == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -216,21 +227,25 @@ jobs:
       - name: swift format lint
         run: |
           docker run --rm -v "$PWD:/work" -w /work "$SWIFT_IMAGE" \
-            swift format lint --strict --recursive --parallel JRStationsMap JRStationsMapTests JRStationsMapUITests
+            swift format lint --strict --recursive --parallel apps/ios
 
   lint:
     name: SwiftLint
+    needs: changes
+    if: needs.changes.outputs.ios == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - name: swiftlint
         run: |
-          docker run --rm -v "$PWD:/work" -w /work "$SWIFTLINT_IMAGE" \
+          docker run --rm -v "$PWD:/work" -w /work/apps/ios "$SWIFTLINT_IMAGE" \
             swiftlint lint --strict --reporter github-actions-logging
 
   complexity:
     name: Complexity
+    needs: changes
+    if: needs.changes.outputs.code == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -245,6 +260,8 @@ jobs:
 
   duplication:
     name: Duplication
+    needs: changes
+    if: needs.changes.outputs.code == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -286,8 +303,10 @@ jobs:
 
   unit:
     name: Build, unit tests, dead code
-    needs: plan
-    if: needs.plan.outputs.recording != 'true' && needs.plan.outputs.unit_evidence == ''
+    needs: [plan, changes]
+    if: >-
+      needs.changes.outputs.ios == 'true' &&
+      needs.plan.outputs.recording != 'true' && needs.plan.outputs.unit_evidence == ''
     runs-on: macos-15
     timeout-minutes: 45
     steps:
@@ -297,7 +316,7 @@ jobs:
       - name: Key the Swift package cache
         id: packages
         run: |
-          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
+          key="$(grep -A6 'isa = XCRemoteSwiftPackageReference;' apps/ios/JRStationsMap.xcodeproj/project.pbxproj | shasum -a 256 | cut -c1-16)"
           echo "key=spm-xcode-$XCODE_VERSION-$key" >> "$GITHUB_OUTPUT"
       - name: Swift packages
         uses: actions/cache@v6
@@ -322,10 +341,11 @@ jobs:
         run: brew install periphery
       - name: Dead code
         if: ${{ !cancelled() && steps.tests.outcome == 'success' }}
-        run: periphery scan --skip-build --index-store-path build/DerivedData/Index.noindex/DataStore
+        working-directory: apps/ios
+        run: periphery scan --skip-build --index-store-path ../../build/DerivedData/Index.noindex/DataStore
       - name: Name the proof after the code that passed
         id: tree
-        run: echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+        run: echo "tree=$(python3 scripts/quality/areas.py key --commit HEAD)" >> "$GITHUB_OUTPUT"
       - name: Keep the proof that this code passed
         uses: actions/upload-artifact@v7
         timeout-minutes: 5
@@ -346,7 +366,9 @@ jobs:
   baseline:
     name: Base coverage from earlier runs
     needs: [plan, changes]
-    if: needs.changes.outputs.base_sha != '' && needs.plan.outputs.recording != 'true'
+    if: >-
+      needs.changes.outputs.ios == 'true' &&
+      needs.changes.outputs.base_sha != '' && needs.plan.outputs.recording != 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 110
     permissions:
@@ -357,7 +379,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          sparse-checkout: scripts/quality
+          sparse-checkout: |
+            quality
+            scripts/quality
       - name: Take the base commit's coverage from the run that tested the same code
         id: found
         env:
@@ -415,7 +439,7 @@ jobs:
           mkdir -p build/baseline
           SOURCE_PACKAGES="$PWD/$SOURCE_PACKAGES" scripts/quality/base_coverage.sh "$BASE_SHA" build/baseline/coverage.json
           python3 scripts/quality/evidence.py --github-output "$GITHUB_OUTPUT" \
-            base-name --tree "$(git rev-parse "$BASE_SHA^{tree}")"
+            base-name --tree "$(python3 scripts/quality/areas.py key --commit "$BASE_SHA")"
       - name: Hand the baseline to the coverage gate
         uses: actions/upload-artifact@v7
         timeout-minutes: 5
@@ -435,7 +459,9 @@ jobs:
   coverage:
     name: Coverage gate
     needs: [plan, changes, unit, baseline, baseline-measure]
-    if: ${{ !cancelled() && (needs.unit.result == 'success' || needs.plan.outputs.unit_evidence != '') }}
+    if: >-
+      ${{ !cancelled() && needs.changes.outputs.ios == 'true' &&
+      (needs.unit.result == 'success' || needs.plan.outputs.unit_evidence != '') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -459,8 +485,10 @@ jobs:
         run: |
           if [ -n "$BASE_SHA" ]; then
             git diff --name-only --diff-filter=AM "$BASE_SHA...HEAD" > build/changed.txt
+            git diff --name-status --find-renames -l0 --diff-filter=R "$BASE_SHA...HEAD" > build/renamed.txt
             python3 scripts/quality/coverage_gate.py check --current build/coverage.json \
-              --baseline build/baseline/coverage.json --changed-files build/changed.txt --summary "$GITHUB_STEP_SUMMARY"
+              --baseline build/baseline/coverage.json --changed-files build/changed.txt \
+              --renamed-files build/renamed.txt --summary "$GITHUB_STEP_SUMMARY"
           else
             python3 scripts/quality/coverage_gate.py check --current build/coverage.json --summary "$GITHUB_STEP_SUMMARY"
           fi
@@ -469,6 +497,7 @@ jobs:
     name: UI tests
     needs: [plan, changes]
     if: >-
+      needs.changes.outputs.ios == 'true' &&
       (needs.changes.outputs.e2e_mode == 'full' || needs.changes.outputs.e2e_mode == 'selected') &&
       needs.plan.outputs.recording != 'true' && needs.plan.outputs.ui_evidence == ''
     runs-on: macos-15
@@ -496,7 +525,7 @@ jobs:
             scripts/quality/xcode.sh ui build/ui.xcresult "${tests[@]}"
           fi
           git log -1 --format='%H %T' > build/ui-passed.txt
-          echo "tree=$(git rev-parse 'HEAD^{tree}')" >> "$GITHUB_OUTPUT"
+          echo "tree=$(python3 scripts/quality/areas.py key --commit HEAD)" >> "$GITHUB_OUTPUT"
       - name: Keep the proof that this code passed the whole suite
         if: needs.changes.outputs.e2e_mode == 'full'
         uses: actions/upload-artifact@v7
@@ -515,10 +544,18 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
+  android:
+    name: Android
+    needs: changes
+    if: needs.changes.outputs.android == 'true'
+    uses: ./.github/workflows/android.yml
+    with:
+      base_sha: ${{ needs.changes.outputs.base_sha }}
+
   gate:
     name: Quality gate
     if: always()
-    needs: [plan, changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui]
+    needs: [plan, changes, scripts, format, lint, complexity, duplication, secrets, unit, coverage, ui, android]
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

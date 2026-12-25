@@ -1,11 +1,13 @@
 # Localization
 
+This page is about the iPhone app. Source paths without a root, such as `App/` or `Screens/`, are inside `apps/ios/JRStationsMap/`.
+
 Japanese is the base of the data, the sources and the code: every text is written in Japanese first and English is its translation. People see Japanese only when their phone is in Japanese; everyone else sees English.
 
 ## Interface text
 
 - The project's development region is `en` and the known regions are `ja`, `en` and `Base`. The development region is only the fallback: it becomes `CFBundleDevelopmentRegion`, so a phone in any language other than Japanese or English gets English. The text itself is written in Japanese, as the catalogs' source language.
-- `JRStationsMap/Localization/Localizable.xcstrings` is a String Catalog with `sourceLanguage` `ja`. Its keys are the Japanese text written in Swift, for example `Text("最寄り駅")` or `JRButton(title: "駅の詳細")`. Each key carries its Japanese text as an explicit `ja` value and an English translation, both marked as translated. The `ja` values are what puts a Japanese table in `ja.lproj`: with `en` as the development region, a key without one would show its English text on a Japanese phone.
+- `apps/ios/JRStationsMap/Localization/Localizable.xcstrings` is a String Catalog with `sourceLanguage` `ja`. Its keys are the Japanese text written in Swift, for example `Text("最寄り駅")` or `JRButton(title: "駅の詳細")`. Each key carries its Japanese text as an explicit `ja` value and an English translation, both marked as translated. The `ja` values are what puts a Japanese table in `ja.lproj`: with `en` as the development region, a key without one would show its English text on a Japanese phone.
 - Components take `LocalizedStringKey` for their labels, so a literal passed to them goes through the catalog.
 - Counts use the catalog's plural variations in English (`%lld語`, `%lld駅先`, and the search summary, which uses a substitution for its count).
 - Numbers, years and distances are formatted for the view's locale: `YearSpan` for years and year ranges, `TravelDistance` for metres, kilometres, walking minutes and stops.
