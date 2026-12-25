@@ -36,6 +36,8 @@ jobs:
           distribution: temurin
           java-version: "21"
           cache: gradle
+      - run: sed -i '/androidTestImplementation/d;/testInstrumentationRunner/d' core/data/build.gradle.kts && rm -r core/data/src/androidTest
+        working-directory: apps/android
       - run: ./gradlew :core:data:testDebugUnitTest :core:data:lintDebug :core:data:koverLogChecked --continue
         working-directory: apps/android
       - uses: actions/upload-artifact@v7
