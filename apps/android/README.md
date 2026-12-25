@@ -30,7 +30,7 @@ This builds the app and installs it on the connected phone or the running emulat
 | `:feature:station` | The station, history and line screens |
 | `:feature:places` | The place, explore, search, onboarding and credits screens |
 
-The `:feature` modules and `:core:location` are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
+The other `:feature` modules are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
 
 ## The database
 
@@ -41,6 +41,10 @@ The app bundles the same station database as the iPhone app, and git keeps a sin
 ## The components
 
 `:core:design` draws the iPhone app's components with the same names, and its pictures have the file names of the iPhone's snapshots, so the two can be laid side by side. [docs/android-components.md](../../docs/android-components.md) says how. The build copies the fonts from the iPhone app's folder, which `jr.fonts` in `gradle.properties` names.
+
+## The map
+
+`:feature:map` draws the map with MapLibre and the free tiles of OpenFreeMap, dressed like the muted map of the iPhone app. [docs/android-map.md](../../docs/android-map.md) says what draws what, how to change the style and the letters, and what the tile server sees.
 
 ## Checks
 
