@@ -31,15 +31,18 @@ jobs:
           mkdir -p lab
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          export ANDROID_AVD_HOME=$HOME/avd; mkdir -p "$ANDROID_AVD_HOME"
           S=$ANDROID_HOME/cmdline-tools/latest/bin
           $S/sdkmanager --install emulator platform-tools "system-images;android-35;default;x86_64" < /dev/null | tail -3
           echo no | $S/avdmanager create avd -n lab -k "system-images;android-35;default;x86_64" -d pixel_6
-          $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect &
+          $ANDROID_HOME/emulator/emulator -avd lab -no-window -no-audio -no-boot-anim -no-snapshot -memory 4096 -gpu swiftshader_indirect > lab/emulator.txt 2>&1 &
           A=$ANDROID_HOME/platform-tools/adb
-          timeout 400 $A wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          for i in $(seq 1 100); do [ "$($A shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
+          $A devices -l | tee lab/devices.txt
+          [ "$($A shell getprop sys.boot_completed | tr -d '\r')" = 1 ]
           $A install -t "$(find apps/android/feature/map -name '*androidTest.apk')"
           P=net.sakurabit.japanstationmap.feature.map.test
-          $A shell am instrument -w $P/androidx.test.runner.AndroidJUnitRunner | tee lab/run.txt
+          $A shell am instrument -w $P/androidx.test.runner.AndroidJUnitRunner 2>&1 | tee lab/run.txt
           $A pull /sdcard/Android/data/$P/files/pictures/. lab/ || true
           $A logcat -d | grep -iE "Mbgl|maplibre|AndroidRuntime" | tail -300 > lab/log.txt || true
       - name: Keep
