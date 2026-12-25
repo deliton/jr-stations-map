@@ -28,8 +28,11 @@ import net.sakurabit.japanstationmap.core.design.LocalHoldsMotion
 import net.sakurabit.japanstationmap.core.design.reduceMotion
 
 @Composable
-fun ShinkansenWindLayer(motion: ShinkansenMotion, modifier: Modifier = Modifier) {
-    val scene = motion.scene
+fun ShinkansenWindLayer(motion: ShinkansenMotion, modifier: Modifier = Modifier) =
+    ShinkansenWind(motion.scene, { motion.drift }, modifier)
+
+@Composable
+fun ShinkansenWind(scene: ShinkansenScene, drift: () -> Affine, modifier: Modifier = Modifier) {
     if (scene.routes.isEmpty() || !scene.isClose) return
     val density = LocalDensity.current.density
     val paths = remember(scene.routes, density) { WindPaths.of(scene.routes, density) }
@@ -41,7 +44,7 @@ fun ShinkansenWindLayer(motion: ShinkansenMotion, modifier: Modifier = Modifier)
         val flow = PathEffect.dashPathEffect(pattern, phase() * (ShinkansenWind.period * density).toFloat())
         val stroke =
             Stroke(ShinkansenWind.WIDTH.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round, pathEffect = flow)
-        withTransform({ transform(WindPaths.matrix(motion.drift, density)) }) {
+        withTransform({ transform(WindPaths.matrix(drift(), density)) }) {
             clipPath(holes, ClipOp.Difference) {
                 for (path in paths) drawPath(path, color, ShinkansenWind.OPACITY.toFloat(), stroke)
             }
