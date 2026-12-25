@@ -1,0 +1,236 @@
+package net.sakurabit.japanstationmap
+
+import android.graphics.Bitmap
+import android.graphics.Color
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.performClick
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import kotlin.math.abs
+import kotlin.math.max
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class MapFlowTest {
+    @get:Rule
+    val phone = Phone()
+
+    private val look = MapLook(phone)
+    private val free get() = look.free
+
+    private fun open(isCloser: Boolean = false) {
+        phone.start()
+        phone.see("map.sheet.name", seconds = 30)
+        phone.see(KYOTO)
+        phone.rest { phone.frame(KYOTO) }
+        if (isCloser) pinch(60, 150)
+    }
+
+    private fun pinch(from: Int, to: Int, center: Offset = phone.frame(KYOTO).center) {
+        phone.finger.pinch(center, from * phone.density, to * phone.density)
+        phone.rest { phone.tagged("map.station.") }
+    }
+
+    private fun pin(): Pair<String, Rect> {
+        var found: Pair<String, Rect>? = null
+        phone.until("a pin in reach") {
+            val room = free
+            found = phone.rest { phone.tagged("map.place.") }.toList().firstOrNull { (_, frame) ->
+                frame.top > room.start && frame.bottom < room.endInclusive && frame.left > 0 &&
+                    frame.right < phone.picture().width
+            }
+            found != null
+        }
+        return checkNotNull(found)
+    }
+
+    private fun inView(prefix: String) = look.inView(prefix)
+
+    private fun lonely(): Pair<String, Rect> {
+        val room = free
+        val marks = inView("map.").filterKeys { it != "map" && it != "map.sheet" }
+        return inView("map.station.").toList().first { (tag, frame) ->
+            frame.center.y in room && marks.none { (other, taken) -> other != tag && taken.overlaps(frame) }
+        }
+    }
+
+    private fun kinds(): Set<String> = phone.tagged("map.place.").keys.mapNotNull {
+        phone.see(it).fetchSemanticsNode().config.getOrNull(SemanticsProperties.StateDescription)
+    }.toSet()
+
+    private fun shown(): Int =
+        Regex("\\d+").findAll(phone.words("map.status").replace(",", "")).maxOf { it.value.toInt() }
+
+    private fun chosen(): List<String> = phone.tagged("map.station.").keys.filter(phone::isSelected)
+
+    private fun checkCallout(pin: Rect) {
+        val callout = phone.frame("map.callout")
+        val gap = max(pin.top - callout.bottom, callout.top - pin.bottom) / phone.density
+        assertTrue("callout $callout, pin $pin, gap $gap", gap in 0f..8f)
+        assertTrue("callout $callout, pin $pin", pin.center.x in callout.left..callout.right)
+    }
+
+    @Test
+    fun theMapIsDrawnInTheColoursOfTheLines() {
+        open()
+        val picture = phone.picture()
+        assertTrue(count(picture, 0x00, 0x72, 0xBC) > 300)
+    }
+
+    @Test
+    fun theChosenStationThePinsAndTheNamesAreDrawn() {
+        open()
+        look.checkMarks("map-marks")
+    }
+
+    private fun count(picture: Bitmap, red: Int, green: Int, blue: Int): Int {
+        val pixels = IntArray(picture.width * picture.height)
+        picture.getPixels(pixels, 0, picture.width, 0, 0, picture.width, picture.height)
+        return pixels.count { it.isNear(red, green, blue, 12) }
+    }
+
+    @Test
+    fun aPinShowsItsCalloutWhichFollowsTheMapAndOpensThePlace() {
+        open(isCloser = true)
+        val (tag, before) = pin()
+        val name = phone.words(tag)
+        phone.finger.tap(before.center)
+        phone.see("map.callout")
+        Thread.sleep(2_000)
+        checkCallout(phone.frame(tag))
+        phone.shoot("map-callout")
+        val room = free
+        phone.finger.drag(Offset(30 * phone.density, room.start), Offset(0f, 40 * phone.density))
+        val after = phone.rest { phone.frame(tag) }
+        assertTrue("$name moved from $before to $after", after.top - before.top > 10 * phone.density)
+        checkCallout(after)
+        phone.finger.tap(phone.frame("map.callout").center)
+        phone.see(tag.replace("map.place.", "place."))
+        phone.tap("screen.back")
+        phone.see("map.layer.history")
+    }
+
+    @Test
+    fun theChipsShowAndHideEachLayer() {
+        val history = setOf("Temple", "Shrine", "Castle", "Garden")
+        open(isCloser = true)
+        pin()
+        phone.tap("map.layer.sights")
+        phone.until("history alone") { kinds().let { it.isNotEmpty() && history.containsAll(it) } }
+        phone.shoot("map-history")
+        phone.tap("map.layer.history")
+        phone.until("stations alone") { kinds().isEmpty() }
+        phone.tap("map.layer.sights")
+        phone.until("sights alone") { kinds().let { it.isNotEmpty() && it.none(history::contains) } }
+    }
+
+    @Test
+    fun aTapSelectsAStationAndTheMapStaysStill() {
+        open()
+        val kyoto = phone.frame(KYOTO)
+        val (other, frame) = lonely()
+        val name = phone.words(other)
+        phone.finger.tap(frame.center)
+        phone.until("$name in the sheet") { phone.words("map.sheet.name") == name }
+        assertEquals(listOf(other), chosen())
+        val after = phone.rest { phone.frame(KYOTO) }
+        assertTrue(
+            "the map moved from $kyoto to $after",
+            (after.center - kyoto.center).getDistance() < 2 * phone.density
+        )
+        phone.shoot("map-other-station")
+        phone.finger.tap(after.center)
+        phone.until("Kyoto again") { chosen() == listOf(KYOTO) }
+    }
+
+    @Test
+    fun noStationIsUnderAPinAndAStationAnswersATap() {
+        open(isCloser = true)
+        assertEquals(listOf(KYOTO), chosen())
+        for (tag in listOf(TOFUKUJI, KYOTO)) {
+            phone.finger.tap(phone.rest { phone.frame(tag) }.center)
+            phone.until("$tag alone is chosen") { chosen() == listOf(tag) }
+        }
+        val pins = phone.rest { inView("map.place.") }
+        assertTrue(pins.isNotEmpty())
+        for ((tag, frame) in inView("map.station.")) {
+            assertTrue("$tag is under a pin", pins.values.none { it.contains(frame.center) })
+        }
+    }
+
+    @Test
+    fun draggingAndPinchingFromAStationMoveTheMapAndKeepTheChoice() {
+        open()
+        val before = phone.frame(KYOTO)
+        phone.finger.drag(before.center, Offset(40f, 40f) * phone.density)
+        val after = phone.rest { phone.frame(KYOTO) }
+        assertTrue("from $before to $after", after.center.x - before.center.x > 10 * phone.density)
+        assertEquals(listOf(KYOTO), chosen())
+        val apart = after.center.x - phone.frame(NISHIOJI).center.x
+        pinch(80, 130)
+        val wider = phone.frame(KYOTO).center.x - phone.frame(NISHIOJI).center.x
+        assertTrue("from $apart to $wider", wider > apart * 1.1f)
+        assertEquals(listOf(KYOTO), chosen())
+    }
+
+    @Test
+    fun farOutTheStationsKeepTheirDistanceAndTheMapStillMoves() {
+        open()
+        val near = shown()
+        pinch(220, 50)
+        phone.until("more than ${near * 2} stations") { shown() > near * 2 }
+        val pins = phone.rest { inView("map.station.") }
+        phone.shoot("map-far")
+        assertTrue(pins.size > 5)
+        val places = pins.values.map { it.center }
+        for ((index, place) in places.withIndex()) {
+            for (other in places.drop(index + 1)) {
+                assertTrue("$place and $other", (place - other).getDistance() > 20 * phone.density)
+            }
+        }
+        val room = free
+        val (tag, frame) = pins.toList().first { (_, it) ->
+            it.center.y in room && it.center.x in 80 * phone.density..280 * phone.density
+        }
+        phone.finger.tap(frame.center)
+        phone.until("$tag is chosen") { phone.isSelected(tag) }
+        val start = phone.rest { phone.frame(tag) }
+        phone.finger.drag(start.center, Offset(80 * phone.density, 0f))
+        val end = phone.rest { phone.frame(tag) }
+        assertTrue("from $start to $end", end.center.x - start.center.x > 30 * phone.density)
+        assertTrue(phone.isSelected(tag))
+    }
+
+    @Test
+    fun kyotoSaysTheShinkansenStopsThere() {
+        open()
+        val stops = phone.tagged("map.station.").keys.associateWith {
+            phone.see(it).fetchSemanticsNode().config.getOrNull(SemanticsProperties.StateDescription)
+        }
+        assertEquals("Shinkansen stop", stops[KYOTO])
+        assertEquals(null, stops[NISHIOJI])
+    }
+
+    @Test
+    fun theSheetComesBackAfterSearch() {
+        open()
+        phone.tap("home.search")
+        phone.see("search.field")
+        phone.see(hasContentDescription("Back")).performClick()
+        phone.gone("search.field")
+        phone.see("map.sheet.name")
+    }
+
+    private companion object {
+        const val KYOTO = MapLook.KYOTO
+        const val NISHIOJI = MapLook.NISHIOJI
+        const val TOFUKUJI = "map.station.Q1044897"
+    }
+}

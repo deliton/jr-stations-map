@@ -24,6 +24,8 @@ import kotlin.math.roundToInt
 data class LineFrame(val size: Float, val ascent: Float, val height: Float, val spacing: Float) {
     val pitch: Int get() = (height + spacing).roundToInt()
 
+    val wholePitch: Float get() = (pitch - ROUNDING_SLACK) / size
+
     val relativePitch: Float get() = (height + spacing) / size
 
     fun total(measured: Int, scale: Float = 1f): Int {

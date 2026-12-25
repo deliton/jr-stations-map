@@ -33,7 +33,7 @@ These rules apply to every agent and person who changes this repository. The ful
 ## Before you open or update a PR
 
 1. Commit, then run `scripts/verify.sh` on a Mac. It runs the same checks as CI against `origin/main` and prints one line per check.
-   For a change in `apps/android`, run `scripts/verify-android.sh` on any computer with the Android SDK.
+   For a change in `apps/android`, run `scripts/verify-android.sh` on any computer with the Android SDK, and `apps/android/scripts/phone.sh` for the flows on a phone or an emulator.
 2. On a machine without Xcode, run what you can (`python3 scripts/quality/e2e_select.py validate`, `ruff`, the script tests, `shellcheck`, `actionlint`, `python3 scripts/quality/complexity.py`, `python3 scripts/quality/kotlin_comments.py`, `jscpd`) and let CI run the rest. Say in "Not verified" which checks only CI ran.
 3. For a bug fix, write the test first and show it failing on the base code and passing on the branch (see `.claude/skills/verify/SKILL.md`).
 

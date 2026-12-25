@@ -6,6 +6,7 @@ import android.content.Intent
 import android.location.LocationManager
 import android.net.Uri
 import android.provider.Settings
+import android.view.ContextThemeWrapper
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -13,6 +14,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.location.LocationManagerCompat
+import net.sakurabit.japanstationmap.core.design.isDarkMode
 
 data class AlertWords(@param:StringRes val title: Int, @param:StringRes val message: Int) {
     companion object {
@@ -36,12 +38,16 @@ object LocationSettings {
     }
 }
 
+private const val LIGHT_ALERT = android.R.style.Theme_DeviceDefault_Light_Dialog_Alert
+private const val DARK_ALERT = android.R.style.Theme_DeviceDefault_Dialog_Alert
+
 @Composable
 fun LocationAlert(notice: LocationNotice?, onDismiss: () -> Unit) {
     val context = LocalContext.current
     val dismiss by rememberUpdatedState(onDismiss)
-    DisposableEffect(notice, context) {
-        val dialog = notice?.let { alert(context, it) { dismiss() } }
+    val style = if (isDarkMode()) DARK_ALERT else LIGHT_ALERT
+    DisposableEffect(notice, context, style) {
+        val dialog = notice?.let { alert(ContextThemeWrapper(context, style), it) { dismiss() } }
         dialog?.show()
         onDispose {
             dialog?.setOnDismissListener(null)
@@ -54,7 +60,7 @@ private fun alert(context: Context, notice: LocationNotice, onDismiss: () -> Uni
     val words = AlertWords.of(notice)
     val builder =
         AlertDialog
-            .Builder(context, android.R.style.Theme_DeviceDefault_Dialog_Alert)
+            .Builder(context, 0)
             .setTitle(words.title)
             .setMessage(words.message)
             .setNegativeButton(R.string.map_close, null)

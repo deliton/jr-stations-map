@@ -1,12 +1,12 @@
 # 日本駅マップ · Japan Station Map for Android
 
-The Android version of the iPhone app, written in Kotlin and Jetpack Compose. It is in development: the project, its modules and its checks are in place, and the app opens on an empty screen with its name.
+The Android version of the iPhone app, written in Kotlin and Jetpack Compose. It has the same screens, texts, languages and data as the iPhone app. It is not on the Play Store.
 
 ## Requirements
 
 - JDK 21
 - Android SDK with platform 37.2. Android Studio installs it, and the Gradle build downloads it when the SDK licenses are accepted
-- Android 8.0 (API 26) or later to run the app
+- Android 8.0 (API 26) or later to run the app. The map needs Vulkan 1.0. On a phone without it the app says that it can't draw the map and keeps the search and the pages.
 
 ## Build and run
 
@@ -30,7 +30,25 @@ This builds the app and installs it on the connected phone or the running emulat
 | `:feature:station` | The station, history and line screens |
 | `:feature:places` | The place, explore, search, onboarding and credits screens |
 
-The other `:feature` modules are empty for now. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
+Every module stands alone: a `:feature` module knows the `:core` ones and no other feature, and `:app` joins them. `build-logic/` holds the settings the modules share, and `gradle/libs.versions.toml` every version.
+
+## How :app joins them
+
+`RootScreen` shows the splash, the first questions and then `AppNavigation`: the map stays drawn under a stack of pages, as on iOS. `Router` holds the stack and its rules, `ScreenStates` one state object per page, so a page keeps its place when you come back to it.
+
+A debug build takes launch options, which the tests use:
+
+```sh
+adb shell am start -n net.sakurabit.japanstationmap/.MainActivity --es route place/Q1046403 --ez skipSplash true
+```
+
+| Option | What it does |
+| --- | --- |
+| `--es route` | Opens `station/ID`, `nearby/ID`, `place/ID`, `line/ID` or `credits` |
+| `--ez skipSplash true` | Starts without waiting on the splash |
+| `--ef splashSeconds 6` | Holds the splash for that long |
+| `--ez drawnPhotos true` | Draws pictures instead of downloading photos |
+| `--ez playbook true` | Opens the component catalog |
 
 ## The database
 
@@ -55,3 +73,9 @@ scripts/verify-android.sh
 Run it from the root of the repository. It runs what CI runs for this app: no code comments, formatting (Spotless with ktlint and the Compose rules), the build and Android lint with warnings as errors, unit and screenshot tests, and the coverage gate. `./gradlew spotlessApply` fixes the formatting.
 
 Every `@Preview` becomes a screenshot test, drawn by Robolectric at 375 by 812 dp, and in `:core:design` every entry of `DesignPreviews`. They are compared with the picture in the module's `src/test/snapshots`. `./gradlew recordRoborazziDebug` draws the pictures again. On a pull request, the label `snapshots:record-android` does the same on the machine CI uses and commits them.
+
+```sh
+apps/android/scripts/phone.sh
+```
+
+This installs the app on the connected phone, or on an emulator that it creates, walks through every flow in `app/src/androidTest` (four walks: the app, the location, no connection, the movements) and leaves a picture of each stop in `build/android/phone`.

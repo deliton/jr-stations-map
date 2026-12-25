@@ -17,10 +17,14 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import net.sakurabit.japanstationmap.core.design.JRColor
+import kotlinx.coroutines.runBlocking
+import net.sakurabit.japanstationmap.core.data.PhotoRetry
 import net.sakurabit.japanstationmap.core.design.LocalDarkMode
+import net.sakurabit.japanstationmap.core.design.LocalPhotoRetry
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -66,19 +70,45 @@ class GroundMapTest {
     }
 
     @Test
-    fun withoutAnAnswerTheBackgroundStays() {
+    fun aPictureThatFailedIsTakenAgainWhenTheConnectionIsBack() {
+        val red = Bitmap.createBitmap(4, 4, Bitmap.Config.ARGB_8888).apply { eraseColor(Color.RED) }
+        val retry = PhotoRetry()
+        var asked = 0
+        rule.setContent {
+            CompositionLocalProvider(LocalPhotoRetry provides retry) {
+                Box(Modifier.testTag("box").size(200.dp, 100.dp)) {
+                    GroundPicture(shot, Modifier.size(200.dp, 100.dp)) {
+                        asked += 1
+                        red.asImageBitmap().takeIf { asked > 1 }
+                    }
+                }
+            }
+        }
+        rule.waitForIdle()
+        assertNotEquals(Color.RED, color())
+        retry.again()
+        rule.waitForIdle()
+        assertEquals(Color.RED, color())
+        retry.again()
+        rule.waitForIdle()
+        assertEquals(2, asked)
+    }
+
+    @Test
+    fun withoutAnAnswerTheLandStaysEmpty() {
         var isDark by mutableStateOf(false)
         ClosedCamera.starts = 0
+        rule.activity.vulkan(isThere = true)
         rule.setContent {
             CompositionLocalProvider(LocalDarkMode provides isDark) {
                 GroundMap(MapFixtures.kyotoCentre, 13.0, Modifier.testTag("box").size(200.dp, 100.dp))
             }
         }
         until { ClosedCamera.starts == 1 }
-        assertEquals(JRColor.MapBg.argb(isDark = false), color())
+        assertEquals(0xFFFAFAF2.toInt(), color())
         isDark = true
         until { ClosedCamera.starts == 2 }
-        assertEquals(JRColor.MapBg.argb(isDark = true), color())
+        assertEquals(0xFF2B2D31.toInt(), color())
     }
 
     private fun until(isDone: () -> Boolean) {
@@ -88,6 +118,14 @@ class GroundMapTest {
             Thread.sleep(10)
         }
         throw AssertionError("nothing came")
+    }
+
+    @Test
+    fun aPhoneThatCannotDrawTheMapIsAskedForNoPicture() {
+        ClosedCamera.starts = 0
+        rule.activity.vulkan(isThere = false)
+        assertNull(runBlocking { GroundCamera.shoot(rule.activity, shot) })
+        assertEquals(0, ClosedCamera.starts)
     }
 
     @Test

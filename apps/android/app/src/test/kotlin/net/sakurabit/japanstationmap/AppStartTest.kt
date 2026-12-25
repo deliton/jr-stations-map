@@ -1,40 +1,57 @@
 package net.sakurabit.japanstationmap
 
-import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
-import androidx.compose.ui.test.onNodeWithText
-import androidx.test.ext.junit.runners.AndroidJUnit4
+import android.content.Context
+import android.content.Intent
+import android.content.pm.ActivityInfo
+import android.content.pm.PackageManager
+import androidx.test.core.app.ApplicationProvider
 import java.io.File
 import java.io.OutputStream
 import org.junit.Assert.assertEquals
-import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 
-@RunWith(AndroidJUnit4::class)
+@RunWith(RobolectricTestRunner::class)
 @Config(sdk = [36])
 class AppStartTest {
-    @get:Rule
-    val app = createAndroidComposeRule<MainActivity>()
+    private val app = ApplicationProvider.getApplicationContext<Context>()
+
+    private fun name() = app.applicationInfo.loadLabel(app.packageManager).toString()
 
     @Test
-    fun opensInEnglish() {
-        app.onNodeWithText("Station Map").assertIsDisplayed()
+    fun theIconSaysStationMap() {
+        assertEquals("Station Map", name())
     }
 
     @Test
     @Config(qualifiers = "ja")
-    fun opensInJapanese() {
-        app.onNodeWithText("日本駅マップ").assertIsDisplayed()
+    fun theIconSpeaksJapanese() {
+        assertEquals("日本駅マップ", name())
+    }
+
+    @Test
+    fun theAppStandsUprightAndKeepsItsScreensWhenThePhoneChanges() {
+        val launch = Intent(app, MainActivity::class.java)
+        val activity = launch.resolveActivityInfo(app.packageManager, PackageManager.GET_META_DATA)
+        assertEquals(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT, activity.screenOrientation)
+        val kept = ActivityInfo.CONFIG_LOCALE or ActivityInfo.CONFIG_UI_MODE or ActivityInfo.CONFIG_FONT_SCALE
+        assertEquals(kept, activity.configChanges and kept)
+    }
+
+    @Test
+    fun theAppAsksOnlyForTheNetworkAndTheLocation() {
+        val info = app.packageManager.getPackageInfo(app.packageName, PackageManager.GET_PERMISSIONS)
+        val asked = info.requestedPermissions.orEmpty().filter { it.startsWith("android.permission.") }
+        val allowed = listOf("INTERNET", "ACCESS_NETWORK_STATE", "ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION")
+        assertEquals(allowed.map { "android.permission.$it" }.toSet(), asked.toSet())
     }
 
     @Test
     fun shipsTheSharedDatabaseWhole() {
         val source = File(checkNotNull(System.getProperty("jr.database")))
-        val shipped = app.activity.assets.open(source.name).use { stream ->
-            stream.copyTo(OutputStream.nullOutputStream())
-        }
+        val shipped = app.assets.open(source.name).use { it.copyTo(OutputStream.nullOutputStream()) }
         assertEquals(source.length(), shipped)
     }
 }

@@ -3,6 +3,7 @@ package net.sakurabit.japanstationmap.feature.map
 import android.app.AlertDialog
 import android.content.DialogInterface
 import android.provider.Settings
+import android.util.TypedValue
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
@@ -16,6 +17,7 @@ import androidx.compose.ui.test.click
 import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
@@ -38,6 +40,7 @@ import net.sakurabit.japanstationmap.core.location.LocationModel
 import net.sakurabit.japanstationmap.core.location.LocationSource
 import net.sakurabit.japanstationmap.core.location.UserFix
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -79,7 +82,10 @@ class HomeScreenTest {
     private var isCovered by mutableStateOf(false)
 
     @Before
-    fun clear() = PaperMap.clear()
+    fun clear() {
+        PaperMap.clear()
+        rule.activity.vulkan(isThere = true)
+    }
 
     private fun home(fontScale: Float = JRTextScale.MEDIUM) {
         rule.setContent {
@@ -288,6 +294,44 @@ class HomeScreenTest {
         assertNull(scene.locator.notice)
         val settings = shadowOf(rule.activity).nextStartedActivity.action
         assertTrue(settings in listOf(Settings.ACTION_LOCATION_SOURCE_SETTINGS, SETTINGS_OF_THE_APP))
+    }
+
+    @Test
+    fun aPhoneThatCannotDrawTheMapSaysSoAndKeepsTheStationSheet() {
+        rule.activity.vulkan(isThere = false)
+        rule.setContent { HomeScreen(scene, HomeActions({ opened += it }, {}, {})) }
+        until { scene.picker.selection != null }
+        rule.waitForIdle()
+        rule.onNodeWithText("This phone can't draw the map").assertIsDisplayed()
+        rule.onNodeWithTag("map").assertDoesNotExist()
+        assertEquals(MapFixtures.KYOTO, selectedId)
+        rule.onNodeWithTag("home.search").assertIsDisplayed()
+        val message = rule.onNodeWithTag("status.message").getUnclippedBoundsInRoot()
+        val sheet = rule.onNodeWithTag("map.sheet").getUnclippedBoundsInRoot()
+        assertTrue(
+            "the message ends at ${message.bottom}, the sheet starts at ${sheet.top}",
+            message.bottom <= sheet.top
+        )
+        rule.onNodeWithTag("map.sheet.open").performClick()
+        assertEquals(listOf<MapRoute>(MapRoute.Station(MapFixtures.KYOTO)), opened)
+    }
+
+    @Test
+    fun theQuestionAboutTheLocationIsAsLightOrAsDarkAsTheApp() {
+        location.receive(LocationEvent.Access(LocationAccess.Denied))
+        home()
+        rule.onNodeWithTag("map.locate").performClick()
+        rule.waitForIdle()
+        assertTrue(isAlertLight())
+        isDark = true
+        rule.waitForIdle()
+        assertFalse(isAlertLight())
+    }
+
+    private fun isAlertLight(): Boolean {
+        val light = TypedValue()
+        ShadowAlertDialog.getLatestDialog().context.theme.resolveAttribute(android.R.attr.isLightTheme, light, true)
+        return light.data != 0
     }
 
     private companion object {

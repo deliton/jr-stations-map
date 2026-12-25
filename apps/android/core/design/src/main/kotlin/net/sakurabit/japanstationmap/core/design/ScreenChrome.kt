@@ -3,12 +3,16 @@ package net.sakurabit.japanstationmap.core.design
 import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
+import android.view.Window
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -18,7 +22,14 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.isTraversalGroup
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.traversalIndex
+import androidx.compose.ui.unit.Dp
 import androidx.core.view.WindowCompat
+import java.util.WeakHashMap
+
+val LocalScreenIsFront = compositionLocalOf { true }
+
+@Composable
+fun topInset(): Dp = WindowInsets.safeDrawing.asPaddingValues().calculateTopPadding()
 
 @Composable
 fun ScreenChrome(
@@ -38,13 +49,13 @@ fun ScreenChrome(
             modifier =
                 Modifier
                     .align(Alignment.TopStart)
-                    .statusBarsPadding()
+                    .padding(top = topInset())
                     .padding(horizontal = Space.pt16)
                     .testTag("screen.back")
                     .semantics { traversalIndex = -1f }
         )
     }
-    if (isDark) LightStatusBar()
+    if (isDark && LocalScreenIsFront.current) LightStatusBar()
 }
 
 @Composable
@@ -54,8 +65,23 @@ fun LightStatusBar() {
     val isDark = isDarkMode()
     DisposableEffect(activity, view, isDark) {
         val bars = WindowCompat.getInsetsController(activity.window, view)
+        LightClocks.hold(activity.window)
         bars.isAppearanceLightStatusBars = false
-        onDispose { bars.isAppearanceLightStatusBars = !isDark }
+        onDispose { bars.isAppearanceLightStatusBars = LightClocks.release(activity.window) && !isDark }
+    }
+}
+
+private object LightClocks {
+    private val holders = WeakHashMap<Window, Int>()
+
+    fun hold(window: Window) {
+        holders[window] = (holders[window] ?: 0) + 1
+    }
+
+    fun release(window: Window): Boolean {
+        val left = (holders[window] ?: 1) - 1
+        holders[window] = left
+        return left == 0
     }
 }
 
