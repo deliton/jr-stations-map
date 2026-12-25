@@ -13,6 +13,7 @@ import android.os.LocaleList
 import android.os.ParcelFileDescriptor
 import android.view.accessibility.AccessibilityNodeInfo
 import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsMatcher
@@ -23,6 +24,7 @@ import androidx.compose.ui.test.junit4.v2.createEmptyComposeRule
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.unit.toSize
 import androidx.core.view.WindowCompat
 import androidx.test.core.app.ActivityScenario
 import androidx.test.platform.app.InstrumentationRegistry
@@ -127,7 +129,12 @@ class Phone : TestRule {
 
     fun frame(tag: String): Rect = frame(see(tag))
 
-    fun frame(node: SemanticsNodeInteraction): Rect = node.fetchSemanticsNode().boundsInWindow
+    fun frame(node: SemanticsNodeInteraction): Rect = place(node.fetchSemanticsNode())
+
+    private fun place(node: SemanticsNode): Rect = Rect(node.positionInWindow, node.size.toSize())
+
+    val glass: Rect
+        get() = app.resources.displayMetrics.let { Rect(0f, 0f, it.widthPixels.toFloat(), it.heightPixels.toFloat()) }
 
     fun isSelected(tag: String): Boolean =
         see(tag).fetchSemanticsNode().config.getOrNull(SemanticsProperties.Selected) == true
@@ -137,7 +144,7 @@ class Phone : TestRule {
             it.config.getOrNull(SemanticsProperties.TestTag)?.startsWith(prefix) == true
         }
         return compose.onAllNodes(matcher).fetchSemanticsNodes()
-            .associate { it.config[SemanticsProperties.TestTag] to it.boundsInWindow }
+            .associate { it.config[SemanticsProperties.TestTag] to place(it) }
     }
 
     fun until(goal: String, seconds: Long = 15, isDone: () -> Boolean) = compose.waitUntil(goal, seconds * 1000, isDone)
@@ -202,6 +209,7 @@ class Phone : TestRule {
     fun readsDialog(text: String): AccessibilityNodeInfo {
         val end = System.currentTimeMillis() + WAIT
         while (System.currentTimeMillis() < end) {
+            compose.waitForIdle()
             tests.uiAutomation.rootInActiveWindow?.findAccessibilityNodeInfosByText(text)?.firstOrNull()?.let {
                 return it
             }

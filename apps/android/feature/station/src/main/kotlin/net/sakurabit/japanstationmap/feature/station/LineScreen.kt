@@ -65,9 +65,14 @@ fun LineScreen(
     isAnimated: Boolean = true
 ) {
     LaunchedEffect(state) { state.load() }
-    ScreenChrome(actions.onBack, modifier, JRIconButtonKind.square) {
+    ScreenChrome(
+        onBack = actions.onBack,
+        modifier = modifier.fillMaxSize().background(JRColor.BgPage.color),
+        kind = JRIconButtonKind.square
+    ) {
         LoadingView(
             state = state.profile,
+            modifier = Modifier.fillMaxSize(),
             isAnimated = isAnimated,
             placeholder = {
                 Box(Modifier.padding(Space.pt16).padding(top = Space.pt40 + topInset())) {

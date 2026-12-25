@@ -1,6 +1,7 @@
 package net.sakurabit.japanstationmap.feature.station
 
 import androidx.compose.animation.core.Animatable
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
@@ -21,6 +22,7 @@ import androidx.compose.ui.zIndex
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.JRIconButtonKind
 import net.sakurabit.japanstationmap.core.design.LoadingView
 import net.sakurabit.japanstationmap.core.design.ScreenChrome
@@ -48,11 +50,16 @@ fun StationScreen(
     val topInsetPixels = with(LocalDensity.current) { topInset.roundToPx() }
     ScreenChrome(
         onBack = actions.onBack,
-        modifier = modifier,
+        modifier = modifier.fillMaxSize().background(JRColor.BgPage.color),
         kind = JRIconButtonKind.floating,
         isDark = state.hasDarkHeader(topInsetPixels)
     ) {
-        LoadingView(state.journey, isAnimated = isAnimated, placeholder = { StationSkeletonPage() }) { journey ->
+        LoadingView(
+            state = state.journey,
+            placeholder = { StationSkeletonPage() },
+            modifier = Modifier.fillMaxSize(),
+            isAnimated = isAnimated
+        ) { journey ->
             StationJourneyView(journey, StationSlots(explore, actions, topInset), isAnimated = isAnimated)
         }
     }

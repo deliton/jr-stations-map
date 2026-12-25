@@ -56,6 +56,7 @@ Gradle downloads these when it builds the Android app. Their code is not in this
 | [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) | Apache License 2.0 |
 | [SQLite](https://sqlite.org/copyright.html), inside AndroidX SQLite | Public domain |
 | [ICU4J](https://github.com/unicode-org/icu), tests only | Unicode License v3 |
+| [Khronos OpenGL interfaces](https://source.android.com) from the Android Open Source Project, tests only | Apache License 2.0 |
 | [MapLibre Native](https://github.com/maplibre/maplibre-native) | BSD 2-Clause |
 | [Robolectric](https://github.com/robolectric/robolectric), tests only | MIT |
 | [Roborazzi](https://github.com/takahirom/roborazzi), tests only | Apache License 2.0 |

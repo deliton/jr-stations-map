@@ -1,17 +1,28 @@
 package net.sakurabit.japanstationmap
 
 import androidx.activity.ComponentActivity
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.graphics.toPixelMap
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.getUnclippedBoundsInRoot
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.unit.height
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import java.io.File
 import kotlin.time.Duration
@@ -20,6 +31,7 @@ import net.sakurabit.japanstationmap.core.data.MemoryStorage
 import net.sakurabit.japanstationmap.core.data.PhotoStore
 import net.sakurabit.japanstationmap.core.data.StationLibrary
 import net.sakurabit.japanstationmap.core.data.StationStore
+import net.sakurabit.japanstationmap.core.design.JRColor
 import net.sakurabit.japanstationmap.core.design.LocalHoldsMotion
 import net.sakurabit.japanstationmap.core.location.LocationModel
 import net.sakurabit.japanstationmap.feature.map.StationMapDefaults
@@ -31,6 +43,7 @@ import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
 
 @RunWith(AndroidJUnit4::class)
 @Config(sdk = [36], qualifiers = "w375dp-h812dp-xxhdpi")
@@ -93,6 +106,31 @@ class AppScreensTest {
         for ((index, page) in pages.withIndex()) {
             entry = StackEntry(index + 1, page.first)
             waitFor(page.second)
+        }
+    }
+
+    @Test
+    @GraphicsMode(GraphicsMode.Mode.NATIVE)
+    fun anUnknownPageSaysSoInTheMiddleOnThePageColour() {
+        val states = ScreenStates(library, MainScope())
+        var entry by mutableStateOf(StackEntry(0, Route.Place("none")))
+        compose.setContent {
+            Box(Modifier.fillMaxSize().background(Color.Red).testTag("glass")) {
+                CompositionLocalProvider(LocalHoldsMotion provides true) {
+                    key(entry.key) { RouteScreen(states.of(entry), StationActions.none) }
+                }
+            }
+        }
+        for ((index, route) in listOf(entry.route, Route.Station("none"), Route.Line("none")).withIndex()) {
+            entry = StackEntry(index, route)
+            compose.waitForIdle()
+            waitFor("status.message")
+            val glass = compose.onNodeWithTag("glass")
+            val height = glass.getUnclippedBoundsInRoot().height.value
+            val message = compose.onNodeWithTag("status.message").getUnclippedBoundsInRoot()
+            assertEquals("$route", height / 2, (message.top + message.bottom).value / 2, 1f)
+            val pixels = glass.captureToImage().toPixelMap()
+            assertEquals("$route", JRColor.BgPage.argb(isDark = false), pixels[4, pixels.height - 4].toArgb())
         }
     }
 

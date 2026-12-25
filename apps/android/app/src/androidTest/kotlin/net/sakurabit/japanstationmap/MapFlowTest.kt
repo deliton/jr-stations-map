@@ -6,12 +6,12 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
-import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import kotlin.math.abs
 import kotlin.math.max
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -49,6 +49,17 @@ class MapFlowTest {
             found != null
         }
         return checkNotNull(found)
+    }
+
+    private fun inView(prefix: String): Map<String, Rect> =
+        phone.tagged(prefix).filterValues { phone.glass.contains(it.center) }
+
+    private fun lonely(): Pair<String, Rect> {
+        val room = free
+        val marks = inView("map.").filterKeys { it != "map" && it != "map.sheet" }
+        return inView("map.station.").toList().first { (tag, frame) ->
+            frame.center.y in room && marks.none { (other, taken) -> other != tag && taken.overlaps(frame) }
+        }
     }
 
     private fun kinds(): Set<String> = phone.tagged("map.place.").keys.mapNotNull {
@@ -120,13 +131,8 @@ class MapFlowTest {
     @Test
     fun aTapSelectsAStationAndTheMapStaysStill() {
         open()
-        val room = free
         val kyoto = phone.frame(KYOTO)
-        val (other, frame) = phone.tagged("map.station.").toList().first { (tag, frame) ->
-            val apart = (frame.center - kyoto.center).getDistance()
-            tag != KYOTO && frame.center.y in room && apart > 50 * phone.density &&
-                frame.center.x in 40 * phone.density..kyoto.center.x + 120 * phone.density
-        }
+        val (other, frame) = lonely()
         val name = phone.words(other)
         phone.finger.tap(frame.center)
         phone.until("$name in the sheet") { phone.words("map.sheet.name") == name }
@@ -162,7 +168,7 @@ class MapFlowTest {
         val near = shown()
         pinch(220, 50)
         phone.until("more than ${near * 2} stations") { shown() > near * 2 }
-        val pins = phone.rest { phone.tagged("map.station.") }
+        val pins = phone.rest { inView("map.station.") }
         phone.shoot("map-far")
         assertTrue(pins.size > 5)
         val places = pins.values.map { it.center }
@@ -213,9 +219,8 @@ class MapFlowTest {
         open()
         phone.tap("home.search")
         phone.see("search.field")
-        phone.tap("screen.back")
+        phone.see(hasContentDescription("Back")).performClick()
         phone.gone("search.field")
-        assertFalse(phone.has(hasTestTag("search.field")))
         phone.see("map.sheet.name")
     }
 
