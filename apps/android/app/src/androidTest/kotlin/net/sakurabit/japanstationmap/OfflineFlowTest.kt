@@ -23,8 +23,7 @@ class OfflineFlowTest {
         phone.start()
         phone.see(MapLook.KYOTO, seconds = 30)
         phone.rest { phone.frame(MapLook.KYOTO) }
-        MapLook(phone).checkMarks()
-        phone.shoot("map-offline")
+        MapLook(phone).checkMarks("map-offline")
         phone.finger.tap(phone.frame(MapLook.NISHIOJI).center)
         phone.until("Nishioji is chosen") { phone.isSelected(MapLook.NISHIOJI) }
         phone.tap("map.sheet.open")

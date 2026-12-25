@@ -14,14 +14,15 @@ class MapLook(private val phone: Phone) {
     fun inView(prefix: String): Map<String, Rect> =
         phone.tagged(prefix).filterValues { phone.glass.contains(it.center) }
 
-    fun checkMarks() {
+    fun checkMarks(name: String) {
         val pins = phone.rest { inView("map.place.").filterValues { it.center.y in free } }
-        val hub = phone.frame(KYOTO).center
-        val dot = phone.frame(NISHIOJI).center
+        val stations = inView("map.station.").filterValues { it.center.y in free }
+        val hub = phone.frame(KYOTO).center - Offset(0f, 33 * phone.density)
+        phone.shoot(name)
         phone.until("ink where Kyoto stands") { ink(phone.picture(), hub) > 0.3f }
         val picture = phone.picture()
-        val name = share(picture, around(dot + Offset(0f, 30 * phone.density), 20, 8)) { it.isNear(0, 0, 0, 70) }
-        assertTrue("letters under Nishioji $name", name > 0.04f)
+        val letters = stations.mapValues { (_, frame) -> strokes(picture, frame.center) }
+        assertTrue("strokes under the stations $letters", letters.values.any { it >= 15 })
         assertTrue("no pin in view", pins.isNotEmpty())
         val warm = pins.mapValues { (_, frame) ->
             share(picture, around(frame.center, 16)) { Color.red(it) > 200 && Color.blue(it) < 100 }
@@ -29,11 +30,23 @@ class MapLook(private val phone: Phone) {
         assertTrue("colour of the pins $warm", warm.values.all { it > 0.1f })
     }
 
+    private fun strokes(picture: Bitmap, station: Offset): Int {
+        val top = (station.y + 22 * phone.density).toInt()
+        val left = (station.x - 45 * phone.density).toInt().coerceAtLeast(0)
+        val right = (station.x + 45 * phone.density).toInt().coerceAtMost(picture.width)
+        val row = IntArray(right - left)
+        return (top until top + (18 * phone.density).toInt()).maxOf { line ->
+            picture.getPixels(row, 0, row.size, left, line, row.size, 1)
+            val dark = row.map { it.isNear(0, 0, 0, 70) }
+            dark.zipWithNext().count { (before, now) -> now && !before }
+        }
+    }
+
     private fun ink(picture: Bitmap, hub: Offset): Float =
         share(picture, around(hub, 14)) { it.isNear(0x0B, 0x12, 0x20) }
 
-    private fun around(center: Offset, wide: Int, tall: Int = wide): Rect {
-        val reach = Offset(wide * phone.density, tall * phone.density)
+    private fun around(center: Offset, side: Int): Rect {
+        val reach = Offset(side * phone.density, side * phone.density)
         return Rect(center - reach, center + reach)
     }
 

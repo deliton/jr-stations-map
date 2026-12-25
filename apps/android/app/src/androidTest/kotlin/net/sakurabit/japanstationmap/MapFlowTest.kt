@@ -87,7 +87,7 @@ class MapFlowTest {
     @Test
     fun theChosenStationThePinsAndTheNamesAreDrawn() {
         open()
-        look.checkMarks()
+        look.checkMarks("map-marks")
     }
 
     private fun count(picture: Bitmap, red: Int, green: Int, blue: Int): Int {
