@@ -14,6 +14,12 @@ on:
 permissions:
   contents: read
 
+env:
+  LIBRARIES: |
+    ~/.gradle/caches/modules-2
+    ~/.gradle/wrapper
+    ~/.m2/repository/org/robolectric
+
 jobs:
   android:
     name: Build, lint, tests, coverage
@@ -27,18 +33,25 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
-          cache: gradle
-      - name: Android versions the unit tests run on
-        uses: actions/cache@v6
+      - name: Libraries and tools from earlier runs
+        id: libraries
+        uses: actions/cache/restore@v6
         with:
-          path: ~/.m2/repository/org/robolectric
-          key: robolectric-${{ hashFiles('apps/android/gradle/libs.versions.toml') }}
+          path: ${{ env.LIBRARIES }}
+          key: gradle-${{ hashFiles('apps/android/gradle/**') }}
+          restore-keys: gradle-
       - name: Python tools
         run: pip install -r scripts/quality/requirements.txt
       - name: Format, build, lint, unit and screenshot tests, coverage
         env:
           BASE_SHA: ${{ inputs.base_sha }}
         run: scripts/verify-android.sh
+      - name: Keep the libraries for later runs
+        if: always() && steps.libraries.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: ${{ env.LIBRARIES }}
+          key: ${{ steps.libraries.outputs.cache-primary-key }}${{ job.status != 'success' && format('-partial-{0}', github.run_id) || '' }}
       - name: Draw every reference picture again to compare with the committed ones
         if: failure()
         working-directory: apps/android
