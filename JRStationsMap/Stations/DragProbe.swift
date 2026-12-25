@@ -51,6 +51,8 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
         shared.delaysTouchesEnded = false
         shared.delegate = shared
         window.addGestureRecognizer(shared)
+        link = CADisplayLink(target: DragProbe.self, selector: #selector(beat))
+        link?.add(to: .main, forMode: .common)
         for map in MapHold.maps(in: window) {
             for view in [map as UIView] + map.subviews {
                 for one in view.gestureRecognizers ?? [] {
@@ -58,6 +60,18 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
                 }
             }
         }
+    }
+
+    var moves = 0
+    var last = CGPoint.zero
+    var taken: [UIGestureRecognizer] = []
+    static var previous: CFTimeInterval = 0
+    static var link: CADisplayLink?
+
+    @objc static func beat(_ link: CADisplayLink) {
+        let now = CACurrentMediaTime()
+        if previous > 0, now - previous > 0.2 { log("STALL \(String(format: "%.2f", now - previous))") }
+        previous = now
     }
 
     func later(_ seconds: Double, _ moment: String) {
@@ -68,13 +82,12 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
     }
 
     func say(_ moment: String) {
-        guard let window = view as? UIWindow else { return }
-        for map in MapHold.maps(in: window) {
-            let all = ([map as UIView] + map.subviews).flatMap { $0.gestureRecognizers ?? [] }
-            let presses = MapHold.presses(on: map).map { "\($0.isEnabled)/\($0.minimumPressDuration)/\($0.state.rawValue)" }
-            let busy = all.filter { $0.state != .possible }.map { "\(type(of: $0)):\($0.state.rawValue)" }
-            Self.log("TOUCH \(moment) presses \(presses) busy \(busy) camera \(Self.camera) changes \(Self.changes)")
+        let states = taken.filter { $0.state != .possible || !$0.isEnabled }.map { one in
+            let name = String(describing: type(of: one)).replacingOccurrences(of: "GestureRecognizer", with: "")
+            let place = one.view.map { String(describing: type(of: $0)).prefix(24) } ?? "gone"
+            return "\(name)@\(place):\(one.state.rawValue)\(one.isEnabled ? "" : "X")"
         }
+        Self.log("TOUCH \(moment) moves \(moves) at \(Int(last.x)),\(Int(last.y)) camera \(Self.camera) changes \(Self.changes) \(states)")
     }
 
     func gestureRecognizer(
@@ -84,17 +97,31 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
     override func canBePrevented(by other: UIGestureRecognizer) -> Bool { false }
 
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
-        hasMoved = false
+        moves = 0
+        guard let touch = touches.first, let window = view as? UIWindow else { return }
+        last = touch.location(in: window)
+        taken = touch.gestureRecognizers ?? []
+        var chain: [String] = []
+        var one = touch.view
+        while let here = one, chain.count < 6 {
+            chain.append(String(describing: type(of: here)))
+            one = here.superview
+        }
+        let age = CACurrentMediaTime() - touch.timestamp
+        Self.log("TOUCH hit \(chain) age \(String(format: "%.2f", age)) touches \(event.allTouches?.count ?? 0)")
+        let names = taken.map { "\(type(of: $0))".prefix(26) }
+        Self.log("TOUCH has \(names.prefix(14))")
+        Self.log("TOUCH has \(names.dropFirst(14))")
         say("began")
-        later(0.4, "after 0.4")
     }
 
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent) {
-        guard !hasMoved, let touch = touches.first, let window = view else { return }
-        let here = touch.location(in: window)
-        guard here.x.isFinite else { return }
-        hasMoved = true
-        later(0.15, "moving")
+        guard let touch = touches.first, let window = view else { return }
+        last = touch.location(in: window)
+        moves += 1
+        if moves <= 4 || moves % 10 == 0 {
+            say("moved age \(String(format: "%.2f", CACurrentMediaTime() - touch.timestamp))")
+        }
     }
 
     override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent) {
