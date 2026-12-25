@@ -1,6 +1,8 @@
 package net.sakurabit.japanstationmap.core.design
 
 import android.graphics.Bitmap
+import android.graphics.Insets
+import android.view.WindowInsets as PhoneInsets
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -152,6 +154,21 @@ class ScreenTest {
         rule.runOnIdle { assertFalse(bars.isAppearanceLightStatusBars) }
         hasSecond = false
         rule.runOnIdle { assertTrue(bars.isAppearanceLightStatusBars) }
+    }
+
+    @Test
+    fun theBackButtonStandsBelowACutoutTallerThanTheClock() {
+        val activity = rule.activity
+        activity.runOnUiThread { WindowCompat.enableEdgeToEdge(activity.window) }
+        rule.setContent { ScreenChrome({}) { Box(Modifier.size(200.dp)) } }
+        val density = activity.resources.displayMetrics.density.toInt()
+        val insets = PhoneInsets.Builder()
+            .setInsets(PhoneInsets.Type.statusBars(), Insets.of(0, 24 * density, 0, 0))
+            .setInsets(PhoneInsets.Type.displayCutout(), Insets.of(0, 50 * density, 0, 0))
+            .build()
+        activity.runOnUiThread { activity.window.decorView.dispatchApplyWindowInsets(insets) }
+        rule.waitForIdle()
+        assertEquals(50f, rule.onNodeWithTag("screen.back").getUnclippedBoundsInRoot().top.value, 0.5f)
     }
 
     @Test

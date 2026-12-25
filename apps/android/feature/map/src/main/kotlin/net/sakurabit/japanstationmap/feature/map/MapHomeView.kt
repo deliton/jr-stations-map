@@ -10,7 +10,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBars
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
@@ -30,6 +29,7 @@ import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import net.sakurabit.japanstationmap.core.data.PlaneSize
 import net.sakurabit.japanstationmap.core.design.Space
+import net.sakurabit.japanstationmap.core.design.topInset
 
 @Composable
 fun MapHomeView(
@@ -115,7 +115,7 @@ private fun MapHead(scene: MapScene, engine: MapEngine, onHeight: (Int) -> Unit,
         Column(
             Modifier
                 .onSizeChanged { onHeight(it.height) }
-                .padding(top = WindowInsets.statusBars.asPaddingValues().calculateTopPadding())
+                .padding(top = topInset())
         ) {
             topBar()
             MapControls(scene.layers, scene::show, area, picker::toggleArea)

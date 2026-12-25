@@ -25,6 +25,7 @@ import net.sakurabit.japanstationmap.core.design.JRIconButtonKind
 import net.sakurabit.japanstationmap.core.design.LoadingView
 import net.sakurabit.japanstationmap.core.design.ScreenChrome
 import net.sakurabit.japanstationmap.core.design.StationSkeletonPage
+import net.sakurabit.japanstationmap.core.design.topInset
 
 @Immutable
 data class StationSlots(

@@ -13,7 +13,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -40,6 +39,7 @@ import net.sakurabit.japanstationmap.core.design.SearchResultsList
 import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.StatusMessage
 import net.sakurabit.japanstationmap.core.design.StatusTexts
+import net.sakurabit.japanstationmap.core.design.topInset
 import net.sakurabit.japanstationmap.core.location.UserFix
 
 class SearchSources(val store: StationStore?, val recents: RecentSearchStore, val fix: () -> UserFix?)
@@ -60,7 +60,7 @@ fun SearchScreen(
         modifier
             .fillMaxSize()
             .background(JRColor.Surface.color)
-            .statusBarsPadding()
+            .padding(top = topInset())
             .navigationBarsPadding()
             .imePadding()
     ) {

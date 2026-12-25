@@ -9,7 +9,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
@@ -41,6 +40,7 @@ import net.sakurabit.japanstationmap.core.design.UserLocationMarker
 import net.sakurabit.japanstationmap.core.design.isAccessibilitySize
 import net.sakurabit.japanstationmap.core.design.rememberReveal
 import net.sakurabit.japanstationmap.core.design.reveal
+import net.sakurabit.japanstationmap.core.design.topInset
 
 private const val COLUMNS = 15
 private const val ROWS = 14
@@ -51,7 +51,7 @@ private const val MARK_SCALE = 1.6f
 fun LocationPermissionScreen(onContinue: () -> Unit, modifier: Modifier = Modifier, isAnimated: Boolean = true) {
     Column(modifier.fillMaxSize().background(JRColor.InkSurface.color)) {
         if (isAccessibilitySize()) {
-            Column(Modifier.fillMaxSize().statusBarsPadding().verticalScroll(rememberScrollState())) {
+            Column(Modifier.fillMaxSize().padding(top = topInset()).verticalScroll(rememberScrollState())) {
                 PermissionPanel(onContinue, isAnimated, Modifier.padding(top = Space.pt24))
             }
         } else {

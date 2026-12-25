@@ -41,6 +41,7 @@ import net.sakurabit.japanstationmap.core.design.SkeletonListCard
 import net.sakurabit.japanstationmap.core.design.Space
 import net.sakurabit.japanstationmap.core.design.rememberReveal
 import net.sakurabit.japanstationmap.core.design.reveal
+import net.sakurabit.japanstationmap.core.design.topInset
 
 private const val SKELETON_ROWS = 6
 

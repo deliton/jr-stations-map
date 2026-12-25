@@ -32,9 +32,6 @@ import net.sakurabit.japanstationmap.core.design.rememberReveal
 import net.sakurabit.japanstationmap.core.design.reveal
 
 @Composable
-internal fun topInset(): Dp = WindowInsets.safeDrawing.asPaddingValues().calculateTopPadding()
-
-@Composable
 private fun bottomInset(): Dp = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
 
 @Composable

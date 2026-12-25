@@ -8,7 +8,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
@@ -43,6 +42,7 @@ import net.sakurabit.japanstationmap.core.design.ScreenChrome
 import net.sakurabit.japanstationmap.core.design.SectionTitle
 import net.sakurabit.japanstationmap.core.design.SkeletonListCard
 import net.sakurabit.japanstationmap.core.design.Space
+import net.sakurabit.japanstationmap.core.design.topInset
 
 private const val SKELETON_ROWS = 4
 private val titleTop = 64.dp
@@ -77,7 +77,7 @@ fun CreditsScreen(
             modifier = Modifier.fillMaxSize(),
             isAnimated = isAnimated,
             placeholder = {
-                Box(Modifier.statusBarsPadding().padding(Space.pt16).padding(top = Space.pt40)) {
+                Box(Modifier.padding(top = topInset()).padding(Space.pt16).padding(top = Space.pt40)) {
                     SkeletonListCard(rows = SKELETON_ROWS)
                 }
             }
@@ -93,7 +93,7 @@ fun CreditsShell(dataset: DatasetInfo, modifier: Modifier = Modifier, scroll: Sc
             .fillMaxSize()
             .testTag("credits")
             .verticalScroll(scroll)
-            .statusBarsPadding()
+            .padding(top = topInset())
             .navigationBarsPadding()
             .padding(start = Space.pt16, top = titleTop, end = Space.pt16, bottom = Space.pt40),
         verticalArrangement = Arrangement.spacedBy(Space.pt12)
