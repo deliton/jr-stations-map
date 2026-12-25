@@ -12,7 +12,7 @@ final class MapHold {
             Self.release(map)
             guard DragProbe.variant == "touch" else { continue }
             guard !(map.gestureRecognizers ?? []).contains(where: { $0 is TouchWatch }) else { continue }
-            map.addGestureRecognizer(TouchWatch { [weak map] in map.map(Self.release) })
+            map.addGestureRecognizer(TouchWatch { [weak map] in if let map { Self.release(map) } })
         }
     }
 

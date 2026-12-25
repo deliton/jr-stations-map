@@ -60,6 +60,13 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
         }
     }
 
+    func later(_ seconds: Double, _ moment: String) {
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(seconds))
+            self.say(moment)
+        }
+    }
+
     func say(_ moment: String) {
         guard let window = view as? UIWindow else { return }
         for map in MapHold.maps(in: window) {
@@ -79,7 +86,7 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
     override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {
         hasMoved = false
         say("began")
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { [weak self] in self?.say("after 0.4") }
+        later(0.4, "after 0.4")
     }
 
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent) {
@@ -87,7 +94,7 @@ final class DragProbe: UIGestureRecognizer, UIGestureRecognizerDelegate {
         let here = touch.location(in: window)
         guard here.x.isFinite else { return }
         hasMoved = true
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { [weak self] in self?.say("moving") }
+        later(0.15, "moving")
     }
 
     override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent) {
