@@ -12,10 +12,10 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import net.sakurabit.japanstationmap.core.data.StationLanguage
 import net.sakurabit.japanstationmap.core.design.Motion
+import net.sakurabit.japanstationmap.core.design.isJapanese
 import net.sakurabit.japanstationmap.feature.map.HomeActions
 import net.sakurabit.japanstationmap.feature.map.HomeScreen
 import net.sakurabit.japanstationmap.feature.map.MapRoute
@@ -47,14 +47,14 @@ fun AppNavigation(model: AppModel, modifier: Modifier = Modifier) {
 
 @Composable
 private fun rememberScene(model: AppModel): MapScene {
-    val language = StationLanguage.preferred(listOf(LocalConfiguration.current.locales[0].toLanguageTag()))
+    val language = if (isJapanese()) StationLanguage.Japanese else StationLanguage.English
     return remember(model.stores, language) {
         MapScene(MapStores(model.stores?.map, model.stores?.stations), language, model.services.location)
     }
 }
 
 private fun homeActions(router: Router): HomeActions = HomeActions(
-    onOpen = { router.open(route(it)) },
+    onOpen = { router.open(route(it), isInstant = it is MapRoute.Station && it.isPulled) },
     onSearch = router::search,
     onCredits = { router.open(Route.Credits) }
 )

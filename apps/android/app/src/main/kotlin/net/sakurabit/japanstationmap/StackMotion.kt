@@ -33,7 +33,7 @@ class StackMotion(entries: List<StackEntry>) {
             cover.snapTo(1f)
         } else {
             layers = next
-            cover.snapTo(0f)
+            cover.snapTo(if (next.last().isInstant) 1f else 0f)
             settle(1f)
         }
     }

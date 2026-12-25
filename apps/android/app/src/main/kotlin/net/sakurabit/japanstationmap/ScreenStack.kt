@@ -15,6 +15,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import kotlin.coroutines.cancellation.CancellationException
+import net.sakurabit.japanstationmap.core.design.LocalHoldsMotion
 import net.sakurabit.japanstationmap.core.design.LocalScreenIsFront
 
 private const val PARALLAX = 0.3f
@@ -56,7 +57,8 @@ private fun PeelBack(router: Router, motion: StackMotion) {
 @Composable
 private fun StackLayer(motion: StackMotion, depth: Int, content: @Composable () -> Unit) {
     val isFront = depth == motion.layers.size
-    CompositionLocalProvider(LocalScreenIsFront provides isFront) {
+    val holdsMotion = LocalHoldsMotion.current || !isFront
+    CompositionLocalProvider(LocalScreenIsFront provides isFront, LocalHoldsMotion provides holdsMotion) {
         Box(
             Modifier
                 .fillMaxSize()

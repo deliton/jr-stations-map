@@ -26,6 +26,8 @@ import net.sakurabit.japanstationmap.core.design.StatusMessage
 import net.sakurabit.japanstationmap.core.design.StatusTexts
 import net.sakurabit.japanstationmap.core.design.Transitions
 import net.sakurabit.japanstationmap.core.design.reduceMotion
+import net.sakurabit.japanstationmap.feature.map.GroundMap
+import net.sakurabit.japanstationmap.feature.places.LocalStillMap
 import net.sakurabit.japanstationmap.feature.places.LocationPermissionScreen
 import net.sakurabit.japanstationmap.feature.station.StationWarmUpPage
 
@@ -39,7 +41,11 @@ fun RootScreen(model: AppModel, modifier: Modifier = Modifier) {
     }
     val screen = Transitions.screen()
     val fade: FiniteAnimationSpec<Float> = Motion.respecting(reduceMotion(), Motion.screen())
-    CompositionLocalProvider(LocalPhotoStore provides services.photos, LocalPhotoRetry provides services.photoRetry) {
+    CompositionLocalProvider(
+        LocalPhotoStore provides services.photos,
+        LocalPhotoRetry provides services.photoRetry,
+        LocalStillMap provides { camera, place -> GroundMap(camera.center, camera.zoom, place) }
+    ) {
         AnimatedContent(
             targetState = model.phase,
             modifier = modifier.fillMaxSize().background(JRColor.InkSurface.color),
